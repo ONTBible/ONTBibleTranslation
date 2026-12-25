@@ -25,7 +25,7 @@ Alors il en change et passe aux éléments : le feu, l'eau, la terre, le soleil,
 
 ## À qui il était
 
-Les manuscrits ne sont pas d'accord. Le plus ancien nomme le maître de ce dieu *Oron*, et l'on y reconnaît [[Hāřān]]. D'autres disent *Naḥor*, l'autre frère. L'ONT suit le plus ancien.
+Les manuscrits ne sont pas d'accord. Le plus ancien nomme le maître de ce dieu *Oron*, et l'on y reconnaît [[Hāřān]]. D'autres disent *Nāḥōř*, l'autre frère. L'ONT suit le plus ancien.
 
 ## Un nom venu de loin
 
@@ -39,7 +39,7 @@ Le nom lui-même bouge d'une copie à l'autre : *zukhe*, *zukhej*, *zukhij*. La 
 
 ## Ce qu'il voulait peut-être dire
 
-Personne ne le sait. Un éditeur du texte, Ryszard Rubinkiewicz, y voit sans doute le nom de *Kōřesh*, Cyrus, le roi des Perses. D'autres noms d'idoles, dans ce livre, ont l'air de cacher un pays ou une moquerie.
+Personne ne le sait. Un éditeur du texte, Ryszard Rubinkiewicz, y voit sans doute le nom de [[Koresh|Kōřèsh]], Cyrus, le roi des Perses. D'autres noms d'idoles, dans ce livre, ont l'air de cacher un pays ou une moquerie.
 
 C'est pourquoi le nom garde ici la forme que donnent les traductions du slavon. Lui rendre des lettres hébraïques serait les inventer.
 
@@ -49,14 +49,12 @@ C'est pourquoi le nom garde ici la forme que donnent les traductions du slavon. 
 
 ## D'où nous le savons
 
-- [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918. Le passage est aux pages 40 et 41, avec les variantes *Oron* et *Naḥor*. L'histoire du texte est dans l'introduction, à partir de la page X.
+- [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918. Le passage est aux pages 40 et 41, avec les variantes *Oron* et *Nāḥōř*. L'histoire du texte est dans l'introduction, à partir de la page X.
 - ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, dans J. H. Charlesworth, *The Old Testament Pseudepigrapha*, volume 1, 1983, pages 681 à 692. Pour les dates, les formes slavonnes du nom et la lecture « Cyrus ».
-- [Alexander Kulik, traduction anglaise du même livre](https://www.marquette.edu/maqom/kuliktranslation.html). Il écrit le nom *Zoukh*, et donne ce dieu à Naḥor.
+- [Alexander Kulik, traduction anglaise du même livre](https://www.marquette.edu/maqom/kuliktranslation.html). Il écrit le nom *Zoukh*, et donne ce dieu à Nāḥōř.
 
 ## Source
 
 — · *(aucun témoin hébreu)*
 
-Le nom ne nous vient que du slavon d'église, par un grec perdu. ==Aucun numéro de Strong ne peut lui être attribué==, et aucune forme hébraïque absolue ne peut être donnée sans l'inventer.
-
-Même forme de déclaration que **təvīlāh**, dont le témoin porte la racine et non le nom : ==le tiret dit que le mot n'a pas de numéro==, et la note dit pourquoi. L'absence cesse d'être un silence.
+Le nom ne nous vient que du slavon d'église, une vieille langue de Russie et des Balkans, qui le tient d'un texte grec perdu. Aucun texte hébreu ne le porte : il n'a donc pas de numéro, et l'écrire en hébreu serait l'inventer.

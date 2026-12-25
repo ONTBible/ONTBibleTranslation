@@ -9,7 +9,7 @@
 
 ## Le pain que l'on ne mange pas
 
-Dāwid fuit Shāʾūl. Il a faim, et il entre dans un sanctuaire : « Donne-moi cinq pains. » Le **kohén** est embarrassé. « *Je n'ai pas de pain* ḥol *sous la main, il y a seulement du pain **qodèsh*** » (*1 Samuel* 21:5 (21:4)).
+[[Dawid|Dāwid]] fuit [[Shaʾul-fils-de-Qish|Shāʾūl]]. Il a faim, et il entre dans un sanctuaire : « Donne-moi cinq pains. » Le **kohén** est embarrassé. « *Je n'ai pas de pain* ḥol *sous la main, il y a seulement du pain **qodèsh*** » (*1 Samuel* 21:5 (21:4)).
 
 Deux sortes de pain. Le premier est *ḥol*, ordinaire : on le mange. Le second a été posé devant **YHWH**, et on l'en retire le jour où l'on met du pain chaud à sa place (21:7 (21:6)). C'est du pain, comme l'autre. ==Mais il n'est plus à tout le monde.==
 
@@ -17,13 +17,13 @@ Deux sortes de pain. Le premier est *ḥol*, ordinaire : on le mange. Le second 
 
 ## Séparer les deux
 
-Apprendre à distinguer les deux est un métier. C'est celui des fils d'ʾAhăřon : « *séparer entre le **qodèsh** et le* ḥol, *entre l'impur et le* **tāhōř** » (*Lévitique* 10:10).
+Apprendre à distinguer les deux est un métier. C'est celui des fils d'[[ʾAharon|ʾAhăřon]] : « *séparer entre le **qodèsh** et le* ḥol, *entre l'impur et le* **tāhōř** » (*Lévitique* 10:10).
 
 Notre mot « sainteté » fait penser à une grande qualité morale. Dans la Bible, le **qodèsh** peut être un terrain, une huile, un vêtement, une part de viande. ==On ne demande pas si la chose est bonne. On demande à qui elle est.==
 
 ## « Ôte tes sandales »
 
-La première fois que ce mot paraît, un berger marche derrière ses moutons. Un buisson brûle. Une voix l'arrête : « *Ôte tes sandales de tes pieds, car le **māqōm** où tu te tiens est un **ʾădāmāh** de* **qodèsh** » (*Exode* 3:5).
+La première fois que ce mot paraît, un berger marche derrière ses moutons. Un buisson brûle. Une voix l'arrête : « *Ôte tes sandales de tes pieds, car le **māqōm** où tu te tiens est une **ʾădāmāh** de* **qodèsh** » (*Exode* 3:5).
 
 C'est de la terre du désert, comme celle d'à côté. Personne ne l'a consacrée. ==Quelqu'un est là, et le sol n'est plus le même.==
 

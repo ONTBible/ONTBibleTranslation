@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Les gens de [[Yeriḥo|Yəřīḥō]] viennent trouver ʾĔlīshāʿ. Leur ville est bien placée, disent-ils : l'endroit est **tōv**. Mais « *les eaux sont* řāʿīm », et la terre fait avorter (2 Rois 2:19). L'eau n'a rien voulu. Elle ne donne pas la vie qu'on attend d'elle, et le mot pour cela est ==**řaʿ**== (*řaʿ* / רַע).
+Les gens de [[Yeriḥo|Yəřīḥō]] viennent trouver [[ʾElishaʿ|ʾĔlīshāʿ]]. Leur ville est bien placée, disent-ils : l'endroit est **tōv**. Mais « *les eaux sont* řāʿīm », et la terre fait avorter (2 Rois 2:19). L'eau n'a rien voulu. Elle ne donne pas la vie qu'on attend d'elle, et le mot pour cela est ==**řaʿ**== (*řaʿ* / רַע).
 
-Jérémie voit deux paniers de figues : dans l'un elles sont très bonnes, dans l'autre si *řāʿōth* qu'on ne peut pas les manger (Jérémie 24:2). Au marché, l'acheteur retourne la marchandise et répète : « **Řaʿ**, **řaʿ** ! » (Proverbes 20:14). Et Pařʿoh rêve de vaches *řāʿōth* à voir, maigres et mal en point (Genèse 41:3).
+Jérémie voit deux paniers de figues : dans l'un elles sont très bonnes, dans l'autre si *řāʿōth* qu'on ne peut pas les manger (Jérémie 24:2). Au marché, l'acheteur retourne la marchandise et répète : « **Řaʿ**, **řaʿ** ! » (Proverbes 20:14). Et [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] rêve de vaches *řāʿōth* à voir, maigres et mal en point (Genèse 41:3).
 
 Le mot couvre tout ce qui va mal : ce qui est mauvais au goût, ce qui fait souffrir, ce qui ne vaut rien, ce qui fait du tort. Il couvre aussi ==le mal qu'un homme fait à un autre==. L'hébreu ne sépare pas ces emplois, là où le français a besoin de plusieurs mots.
 
@@ -31,7 +31,7 @@ La suite est de la même veine. La terre est ruinée (6:12), et les eaux qui ava
 
 L'arbre du jardin est celui de la **daʿath** du **tōv** et du **řaʿ** (Genèse 2:9). Qui rend ce verdict ? En Genèse 1, c'est **ʾĔlohīm** : il regarde, et il « *vit que c'était* **tōv** ». Devant l'arbre, les mêmes mots changent de bouche : « *la* **ʾishshāh** *vit que l'arbre était* **tōv** » (Genèse 3:6). ==Elle dit elle-même ce qui est ajusté==, et elle prend.
 
-Plus tard, le roi Shəlomoh demandera à **YHWH** de savoir « *distinguer* **tōv** *de* **řaʿ** », pour juger son peuple (1 Rois 3:9). Lui, il le demande.
+Plus tard, le roi [[Shelomoh|Shəlomoh]] demandera à **YHWH** de savoir « *distinguer* **tōv** *de* **řaʿ** », pour juger son peuple (1 Rois 3:9). Lui, il le demande.
 
 ## D'où nous le savons
 

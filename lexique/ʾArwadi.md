@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *w* : le *w* de « week-end », lèvres arrondies.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAřwādī* / הָאַרְוָדִי) désigne l'homme d'==ʾAřwad==, une ville bâtie sur ==une île==, face à la côte de Syrie. C'est l'actuelle Rouad.
 
@@ -18,7 +18,7 @@ Le géographe grec Strabon la décrit au tournant de notre ère. Un rocher battu
 
 Les rois d'Assyrie la connaissent bien. L'un écrit qu'il est monté sur des navires d'ʾAřwad, un autre qu'il a reçu le tribut de cette ville « *qui est au milieu de la mer* ».
 
-La Genèse en fait un fils de [[Kenaʿan|Kənaʿan]] (Genèse 10:18). Puis Ézéchiel la montre au travail, dans son chant sur Tsōř, la grande ville marchande qu'il compare à un navire. ==Les gens de== [[Tsīdon]] ==et d'ʾAřwad en sont les rameurs== (Ézéchiel 27:8).
+La Genèse en fait un fils de [[Kenaʿan|Kənaʿan]] (Genèse 10:18). Puis Ézéchiel la montre au travail, dans son chant sur [[Tsor|Tsoř]], la grande ville marchande qu'il compare à un navire. ==Les gens de== [[Tsīdon]] ==et d'ʾAřwad en sont les rameurs== (Ézéchiel 27:8).
 
 Trois versets plus loin, les fils d'ʾAřwad sont sur ses murailles, tout autour. Leurs boucliers y sont accrochés, et ce sont eux qui ==achèvent sa beauté== (Ézéchiel 27:11). Une petite île prête à sa voisine ses bras et sa garde.
 

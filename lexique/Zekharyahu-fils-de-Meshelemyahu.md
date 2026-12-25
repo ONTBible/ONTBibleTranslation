@@ -1,0 +1,61 @@
+# Zəkhařyāhū, fils de Məshèlèmyāhū
+
+## Prononciation
+
+*ze-khař-YA-hou* — on appuie sur *YA*.
+
+- *ze* : un *e* très bref, presque avalé.
+- *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *h* : un vrai souffle, comme dans l'anglais *house*.
+- *ou* : comme dans « loup ».
+
+## Le **Shém**
+
+(*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu ». *Yāhū* est une forme courte de **YHWH**.
+
+## La porte du septentrion
+
+Zəkhařyāhū est le fils aîné de [[Meshelemyahu|Məshèlèmyāhū]] (*1 Chroniques* 26:2). Son poste est à l'entrée de la tente de la rencontre, là où l'on vient vers Dieu (*1 Chroniques* 9:21).
+
+Au temps de [[Dawid|Dāwid]], on tire les portes au sort. Son père reçoit l'orient, lui le septentrion. Le texte ajoute un mot sur le fils, et sur lui seul : c'est un « *conseiller avisé* » (*1 Chroniques* 26:14). ==À cette porte, on trouvait donc quelqu'un à qui demander conseil.==
+
+## Le même homme, avec une harpe ?
+
+[[Dawid|Dāwid]] fait monter le coffre de Dieu à [[Yerushalayim|Yəřūshālayim]]. Dans la fête, un Zəkhařyāhū est nommé parmi les frères « *du second rang* » (*1 Chroniques* 15:18). Il joue d'un instrument à cordes (*1 Chroniques* 15:20). Ensuite, devant le coffre, il est le second, juste après le chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 16:5).
+
+Un Zəkhařyāhū souffle aussi dans une trompette ce jour-là, mais il est **kohén**, il sert au sanctuaire (*1 Chroniques* 15:24). C'est sans doute quelqu'un d'autre. Le nom était très courant. Et rien ne prouve que le portier et le musicien soient un seul homme.
+
+## Voir aussi
+
+Sa maison : [[Meshelemyahu|Məshèlèmyāhū]] son père.
+
+Ses frères : [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] et [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+
+## Le même nom
+
+Dix autres personnes le portent.
+
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū de la tribu de Řəʾūvén]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū, au temps de ʿUzziyyāhū]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū, chef du Temple sous Yoʾshiyyāhū]]
+- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū, descendant d'ʾĀsāf]]
+- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū, fils de Bənāyāh]]
+- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū, fils de Yishshiyyāh]]
+- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū, fils de Yəhōshāfāt]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū, fils de Yəvèřèkhyāhū]]
+- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū, fils de Ḥosāh]]
+- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū, père de Yiddō]]
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît sept fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée זְכַרְיָהוּ.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 2148.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · זְכַרְיָהוּ
+
+Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.

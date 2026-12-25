@@ -20,7 +20,7 @@ Regarde ces deux mots.
 
 Ce sont ==les deux mêmes lettres==, shin et mem. Seule la voyelle les sépare, un *a* d'un côté, un *é* de l'autre. Or l'écriture ancienne ne notait pas ces voyelles : les points sont venus des siècles plus tard. Dans un vieux rouleau, « là » et « nom » ont exactement le même visage.
 
-Et ils se croisent parfois dans un même verset. « *C'est pourquoi on appela son **shém** [[Bavel|Bāvèl]], car là,* shām, *la langue de tout l'**ʾèřèts** fut mêlée par **YHWH*** » (*Genèse* 11:9). ==C'est la phrase qui te dit lequel tu lis.==
+Et ils se croisent parfois dans un même verset. « *C'est pourquoi on appela son **shém** [[Bavel|Bāvèl]], car là,* shām, *la langue de toute l'**ʾèřèts** fut mêlée par **YHWH*** » (*Genèse* 11:9). ==C'est la phrase qui te dit lequel tu lis.==
 
 ### Il termine ce que le mot « que » a commencé
 
@@ -33,11 +33,11 @@ Le « là » n'est pas une lourdeur. Le mot *ʾăshèř*, « que », ne chan
 
 Le français fait tout avec un seul mot, « où ». ==Ce sont deux machines différentes, pas une langue riche et une pauvre.==
 
-Le plus beau de ces « là » est au [[Sinai|Sīnay]]. Le peuple reste loin, et Moshèh s'approche de la nuée sombre « *où est l'**ʾĔlohīm*** » : en hébreu, *ʾăshèř shām hā-ʾĔlohīm* (*Exode* 20:21).
+Le plus beau de ces « là » est au [[Sinai|Sīnay]]. Le peuple reste loin, et [[Mosheh|Moshèh]] s'approche de la nuée sombre « *où est l'**ʾĔlohīm*** » : en hébreu, *ʾăshèř shām hā-ʾĔlohīm* (*Exode* 20:21).
 
 ## Et quand on va vers là
 
-On ajoute une terminaison et le mot devient *shāmmāh*, ==vers là==. C'est la même qui fait *Mitsřaymāh*, « vers [[Mitsrayim|Mitsřayim]] ». Elle marque un mouvement.
+On ajoute une terminaison et le mot devient *shāmmāh*, ==vers là==. C'est la même qui fait [[Mitsrayim|Mitsřaymāh]], « vers [[Mitsrayim|Mitsřayim]] ». Elle marque un mouvement.
 
 Dans la vallée de [[Siddim|Siddīm]], pleine de puits de bitume, les rois de [[Sedom|Sədom]] et de [[ʿAmorah|ʿĂmořāh]] s'enfuient, « *et ils y tombèrent* » (*wa-yippəlū shāmmāh*, *Genèse* 14:10). Le mouvement peut aussi s'user : *Genèse* 49:31 emploie *shāmmāh* pour dire simplement « là », à propos d'une tombe.
 

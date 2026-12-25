@@ -19,11 +19,11 @@ Le mot dit ==de qui l'on dépend==. Celui qui décide, pour des bêtes, une mais
 
 Les fils de [[Ḥet|Ḥéth]] disent *ʾădonī* à [[ʾAvřāhām]], qui leur demande un tombeau (Genèse 23:6). Ils ne lui obéissent pas. C'est ainsi qu'on parle à quelqu'un qu'on respecte.
 
-Bien plus tard, Yəhūdāh plaide devant l'homme qui tient le blé de [[Mitsřayim]]. Il dit *ʾădonī* neuf fois (Genèse 44:16-34). ==Il ne sait pas qu'il parle à son frère.==
+Bien plus tard, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] plaide devant l'homme qui tient le blé de [[Mitsřayim]]. Il dit *ʾădonī* neuf fois (Genèse 44:16-34). ==Il ne sait pas qu'il parle à son frère.==
 
 ## Un pluriel pour un seul homme
 
-Yōséf est jeté en prison par *ʾădoné Yōséf* (Genèse 39:20). Le mot est au pluriel : « les maîtres de Yōséf ». Or il n'en a qu'un.
+[[Yosef-fils-de-Yaʿaqov|Yōséf]] est jeté en prison par *ʾădoné [[Yosef-fils-de-Yaʿaqov|Yōséf]]* (Genèse 39:20). Le mot est au pluriel : « les maîtres de [[Yosef-fils-de-Yaʿaqov|Yōséf]] ». Or il n'en a qu'un.
 
 L'hébreu met volontiers ce mot au pluriel pour marquer le rang. Ésaïe annonce de même « *la main de maîtres dur* » (19:4) : le nom est au pluriel, l'adjectif au singulier. ==Le pluriel d'honneur n'est donc pas réservé à Dieu.== Un homme puissant y a droit aussi.
 
@@ -31,7 +31,7 @@ L'hébreu met volontiers ce mot au pluriel pour marquer le rang. Ésaïe annonce
 
 Presque toujours, le mot est tenu par un autre. Seul, il est rare : quinze fois dans la Bible.
 
-Dans la *Genèse*, il n'est seul que dans la bouche de Yōséf, deux versets de suite : « *un* ʾādōn *pour toute sa maison* », « *un* ʾādōn *pour tout* [[Mitsřayim]] » (45:8-9). Ailleurs, des orgueilleux demandent : « *Qui est maître sur nous ?* » (Psaume 12:5).
+Dans la *Genèse*, il n'est seul que dans la bouche de [[Yosef-fils-de-Yaʿaqov|Yōséf]], deux versets de suite : « *un* ʾādōn *pour toute sa maison* », « *un* ʾādōn *pour tout* [[Mitsřayim]] » (45:8-9). Ailleurs, des orgueilleux demandent : « *Qui est maître sur nous ?* » (Psaumes 12:5 (12:4)).
 
 Et avec l'article, *hā-ʾādōn*, « le Maître », c'est **YHWH** (Exode 23:17 ; Malachie 3:1). Josué l'appelle « l'ʾādōn *de toute* l'**ʾèřèts** » (3:11).
 

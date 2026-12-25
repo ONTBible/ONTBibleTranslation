@@ -19,11 +19,11 @@ Voici le verset où ce petit mot porte tout : « [[Ḥanokh-qui-marche-avec-ʾE
 
 Le texte aurait pu dire « devant ». Il le dit pour [[ʾAvřām]] : « *Marche ==devant== moi* » (17:1). Il aurait pu dire « derrière », comme on suit un maître. ==Avec== : deux qui vont du même pas.
 
-La Bible n'emploie cette tournure que pour [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] et pour [[Noaḥ]] (6:9). Bien plus tard, **YHWH** dira presque la même chose de Léwī : « *Il allait avec moi, en* **shālōm** » (Malachie 2:6).
+La Bible n'emploie cette tournure que pour [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] et pour [[Noaḥ]] (6:9). Bien plus tard, **YHWH** dira presque la même chose de [[Lewi|Léwī]] : « *Il allait avec moi, en* **shālōm** » (Malachie 2:6).
 
 ## Quand quelqu'un est avec toi
 
-C'est aussi le mot d'une promesse. **YHWH** dit à [[Yitsḥāq]], de nuit : « *N'aie pas peur, car je suis ==avec toi==* » (Genèse 26:24). Le récit le dit d'un enfant chassé au désert : « **ʾĔlohīm** *fut ==avec== le garçon, et il grandit* » (21:20). Et de Yōséf, vendu comme esclave : « **YHWH** *fut ==avec== Yōséf* » (39:2).
+C'est aussi le mot d'une promesse. **YHWH** dit à [[Yitsḥāq]], de nuit : « *N'aie pas peur, car je suis ==avec toi==* » (Genèse 26:24). Le récit le dit d'un enfant chassé au désert : « **ʾĔlohīm** *fut ==avec== le garçon, et il grandit* » (21:20). Et de [[Yosef-fils-de-Yaʿaqov|Yōséf]], vendu comme esclave : « **YHWH** *fut ==avec== [[Yosef-fils-de-Yaʿaqov|Yōséf]]* » (39:2).
 
 Il sert enfin pour la **bəřīth** : « *Je ferai tenir debout ma* **bəřīth** *==avec toi==* » (6:18).
 

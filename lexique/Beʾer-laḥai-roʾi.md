@@ -9,7 +9,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Bəʾéř Laḥay řoʾī* / בְּאֵר לַחַי רֹאִי). Un nom en trois morceaux : *bəʾéř*, ==le puits== ; *laḥay*, ==du Vivant== ; *řoʾī*, ==qui me voit==.
 
@@ -23,7 +23,7 @@ Le lieu reçoit son nom ensuite : « *c'est pourquoi on appela le puits Bəʾé
 
 Le puits garde donc ==la trace d'une rencontre== que personne n'a vue. Le récit n'y montre aucun *mizbéaḥ*. Seul le nom demeure.
 
-Et le corpus y revient deux fois. [[Yitsḥāq]] en arrive quand il voit venir Řivqāh (*Genèse* 24:62), et il s'y installe après la mort de son père (*Genèse* 25:11). ==Le fils de la promesse habite là où la servante en fuite avait été vue.==
+Et le corpus y revient deux fois. [[Yitsḥāq]] en arrive quand il voit venir [[Rivqah|Řivqāh]] (*Genèse* 24:62), et il s'y installe après la mort de son père (*Genèse* 25:11). ==Le fils de la promesse habite là où la servante en fuite avait été vue.==
 
 ## Voir aussi
 
@@ -44,10 +44,4 @@ Bəʾéř laḥay řoʾī
 
 883 · בְּאֵר לַחַי רֹאִי
 
-==Un seul numéro, pour un nom que le témoin écrit en plusieurs mots.== Il
-marque le premier segment d'un `+` et donne le numéro au dernier —
-*Bə-řéʾshīth 16:14* :
-
-    בְּאֵר[883+] לַחַי[883+] רֹאִי[883]
-
-Le `+` dit ==« ce mot continue »==, non un autre lemme.
+Le nom s'écrit en trois mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 16:14).

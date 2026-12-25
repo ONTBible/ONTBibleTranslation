@@ -1,4 +1,4 @@
-# Mahălalʾél
+# Mahălalʾél, fils de Qénān
 
 ## Prononciation
 
@@ -7,7 +7,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 *Mahălalʾél* (*Mahălalʾél* / מַהֲלַלְאֵל) réunit deux mots : *mahălāl*, la louange, et **ʾÉl**. ==« La louange d'**ʾÉl** »==. On peut aussi comprendre, avec la Septante : « celui qui loue **ʾÉl** ».
 
@@ -25,13 +25,19 @@ L'autre lignée connaît aussi des noms en **ʾÉl** : [[Meḥouyaʾel|Məḥūy
 
 Il engendre [[Yèřèd]] à soixante-cinq ans, et meurt à huit cent quatre-vingt-quinze ans (*Genèse* 5:15-17). Le texte n'ajoute rien.
 
-Son nom a continué de vivre. Bien plus tard, au temps de Nəḥèmyāh, un homme de Yəhūdāh a un ancêtre qui s'appelle lui aussi Mahălalʾél (*Néhémie* 11:4).
+Son nom a continué de vivre. Bien plus tard, au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], un homme de [[Yehudah|Yəhūdāh]] a un ancêtre qui s'appelle lui aussi [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]] (*Néhémie* 11:4).
 
 ## Voir aussi
 
 Sa ligne : [[Qénān]] son père, [[Yèřèd]] son fils.
 
 Celui au temps de qui l'on commença d'appeler : [[ʾĔnōsh]].
+
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél, père de Shəfatyāh]]
 
 ## D'où nous le savons
 
@@ -41,4 +47,6 @@ Celui au temps de qui l'on commença d'appeler : [[ʾĔnōsh]].
 
 ## Source
 
-4111 · מַהֲלַלְאֵל
+— · מַהֲלַלְאֵל
+
+Plusieurs personnes portent ce nom ; le numéro 4111 est le leur à toutes.

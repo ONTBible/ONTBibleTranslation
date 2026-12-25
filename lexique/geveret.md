@@ -28,7 +28,7 @@ Un proverbe énumère ce qui fait trembler l'**ʾèřèts**. À la fin de la lis
 
 Et un psaume en fait une prière : « *Comme les yeux d'une* **shifḥāh** *vers la main de sa* **gəvèřèth**, *ainsi nos yeux vers* **YHWH** » (*kə-ʿéné shifḥāh ʾèl yad gəviřtāh* / כְּעֵינֵי שִׁפְחָה אֶל יַד גְּבִרְתָּהּ), Psaumes 123:2. Celle qui sert guette un geste de la main. C'est cette attention que le psaume demande.
 
-Le septième emploi est plus tendre. Une fillette enlevée en Yisřāʾél sert la femme de Naʿămān, un général malade. Elle dit à sa **gəvèřèth** : ah, si mon maître allait voir le **nāvīʾ** de Shoməřōn ! (2 Rois 5:3). Le plus petit personnage de la maison ouvre le chemin de la guérison.
+Le septième emploi est plus tendre. Une fillette enlevée en [[Yisraʾel|Yisřāʾél]] sert la femme de [[Naʿaman|Naʿămān]], un général malade. Elle dit à sa **gəvèřèth** : ah, si mon maître allait voir le **nāvīʾ** de [[Shomron|Shoməřōn]] ! (2 Rois 5:3). Le plus petit personnage de la maison ouvre le chemin de la guérison.
 
 ## Quand une ville porte ce nom
 
@@ -41,7 +41,7 @@ Il cite ensuite ce qu'elle se disait : « **Lə-ʿōlām** *je serai* **gəvè�
 L'hébreu a deux autres mots tout proches, et il vaut mieux ne pas les confondre.
 
 - *Gəvīř* (גְּבִיר), le masculin, ne paraît que deux fois, dans la même scène. [[Yitsḥaq|Yitsḥāq]] dit à celui qu'il croit être son aîné : « *sois* gəvīř *pour tes frères* » (Genèse 27:29). Quand le véritable aîné arrive, il est trop tard : « *je l'ai établi* gəvīř *sur toi* » (Genèse 27:37).
-- *Gəvīřāh* (גְּבִירָה) est une dame de la cour. Il paraît six fois. À [[Mitsrayim|Mitsřayim]], c'est l'épouse de Pařʿoh (1 Rois 11:19). En Yəhūdāh, c'est d'ordinaire la mère du roi, et c'est un rang qu'on peut perdre : le roi ʾĀsāʾ le retire à Maʿăkhāh (1 Rois 15:13).
+- *Gəvīřāh* (גְּבִירָה) est une dame de la cour. Il paraît six fois. À [[Mitsrayim|Mitsřayim]], c'est l'épouse de [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] (1 Rois 11:19). En [[Yehudah|Yəhūdāh]], c'est d'ordinaire la mère du roi, et c'est un rang qu'on peut perdre : le roi [[ʾAsaʾ|ʾĀsāʾ]] le retire à [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] (1 Rois 15:13).
 
 ## D'où nous le savons
 

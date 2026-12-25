@@ -8,25 +8,25 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *ww* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥiwwī* / הַחִוִּי) est un des peuples de [[Kenaʿan|Kənaʿan]]. ==On ne le connaît que par la Bible.== Aucun autre texte ancien ne le nomme.
 
-D'où vient ce nom ? On a pensé à des « villageois », à des gens vivant en campements, à un clan du serpent. Rien n'est sûr. En *Genèse* 34:2, la traduction grecque lit même un autre peuple, les Ḥorites. Des savants en ont conclu que les deux n'en faisaient qu'un.
+D'où vient ce nom ? On a pensé à des « villageois », à des gens vivant en campements, à un clan du serpent. Rien n'est sûr. En *Genèse* 34:2, la traduction grecque lit même un autre peuple, les [[Ḥorim|Ḥorites]]. Des savants en ont conclu que les deux n'en faisaient qu'un.
 
-Le texte les place à [[Shekhem|Shəkhèm]], à Givʿōn, et plus haut, au pied du Ḥèřmōn (*Josué* 11:3).
+Le texte les place à [[Shekhem|Shəkhèm]], à [[Givʿon|Givʿōn]], et plus haut, au pied du [[Ḥermon|Ḥèřmōn]] (*Josué* 11:3).
 
 ## Le pain sec
 
-Givʿōn a peur. Ses voisins sont tombés l'un après l'autre. Alors ses habitants prennent des outres crevées, des sandales rapiécées, du pain sec qui s'émiette, et vont trouver Yəhōshuaʿ. Ils disent venir de très loin.
+[[Givʿon|Givʿōn]] a peur. Ses voisins sont tombés l'un après l'autre. Alors ses habitants prennent des outres crevées, des sandales rapiécées, du pain sec qui s'émiette, et vont trouver [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Ils disent venir de très loin.
 
-Yəhōshuaʿ fait la paix avec eux, et leur donne une **bəřīth** (*Josué* 9:15). Trois jours plus tard, on découvre qu'ils habitent à côté.
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] fait la paix avec eux, et leur donne une **bəřīth** (*Josué* 9:15). Trois jours plus tard, on découvre qu'ils habitent à côté.
 
-Et maintenant ? Ils ont menti. Mais on leur a juré par **YHWH**, et ==la parole tient==. Ils vivront, comme coupeurs de bois et porteurs d'eau pour l'autel (9:27). *Josué* 11:19 le retient : aucune autre ville n'a fait la paix avec Yisřāʾél.
+Et maintenant ? Ils ont menti. Mais on leur a juré par **YHWH**, et ==la parole tient==. Ils vivront, comme coupeurs de bois et porteurs d'eau pour l'autel (9:27). *Josué* 11:19 le retient : aucune autre ville n'a fait la paix avec [[Yisraʾel|Yisřāʾél]].
 
 ## L'autre ruse
 
-À [[Shekhem|Shəkhèm]], c'est l'inverse. Le fils de Ḥămōř le Ḥiwwī prend de force Dīnāh, la fille de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Ses frères répondent « *avec ruse* » (*Genèse* 34:13). Ils promettent de former un seul peuple. Puis deux d'entre eux tuent tous les hommes de la ville.
+À [[Shekhem|Shəkhèm]], c'est l'inverse. Le fils de [[Ḥamor|Ḥămōř]] le Ḥiwwī prend de force [[Dinah|Dīnāh]], la fille de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Ses frères répondent « *avec ruse* » (*Genèse* 34:13). Ils promettent de former un seul peuple. Puis deux d'entre eux tuent tous les hommes de la ville.
 
 Mets les deux récits côte à côte. ==Dans l'un, les Ḥiwwī trompent et on tient parole. Dans l'autre, on les trompe et on ne la tient pas.==
 
@@ -48,16 +48,4 @@ Une de leurs villes : [[Shekhem|Shəkhèm]].
 
 2340 · חִוִּי
 
-==Forme dérivée, et non attestée.== Le témoin n'écrit ce gentilé
-==qu'à l'article== — `הַחִוִּי` à *Bə-řéʾshīth 10:17* et partout ailleurs. La forme de
-dictionnaire est donc ==reconstruite==, non relevée, et la fiche le déclare
-plutôt que de le taire. Le précédent est celui de **ḥuqqāh**, dont aucun
-verset ne porte la forme de base.
-
-==Ce qui a été ôté, et selon quelle règle.== L'article hébreu redouble la
-première consonne du mot qu'il porte. On retire donc ce point — ==sauf sur
-ב ג ד כ פ ת==, qui le porteraient de toute façon en tête de mot. Mesurée sur
-les 1482 paires que le témoin écrit des deux façons, cette règle atteint
-==82,3 %== ; sur les seuls gentilés, ==70,3 %==. ==C'est la pire catégorie du
-corpus==, et c'est pourquoi chaque forme est ici vérifiée une à une plutôt que
-dérivée en masse.
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַחִוִּי, en *Genèse* 10:17 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.

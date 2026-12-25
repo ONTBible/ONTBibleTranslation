@@ -10,21 +10,21 @@
 - *sh* : le « ch » de « chat ».
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAřpakhshad* / אַרְפַּכְשַׁד) — on ne sait pas ce que ce nom veut dire, et le texte n'en propose aucune explication.
 
-Les savants y cherchent plutôt ==un pays== qu'un mot. Beaucoup ont pensé à une région au nord-est de Nīnəwéh, l'Arrapachitis des Grecs, mais la forme assyrienne du nom s'accorde mal. D'autres entendent dans la fin du nom, *-kshad*, l'écho de [[Kasdim|Kasdīm]], les gens de Chaldée. Josèphe, au premier siècle, disait déjà que les Chaldéens viennent de lui.
+Les savants y cherchent plutôt ==un pays== qu'un mot. Beaucoup ont pensé à une région au nord-orient de [[Ninweh|Nīnəwéh]], l'Arrapachitis des Grecs, mais la forme assyrienne du nom s'accorde mal. D'autres entendent dans la fin du nom, *-kshad*, l'écho de [[Kasdim|Kasdīm]], les gens de Chaldée. Josèphe, au premier siècle, disait déjà que les Chaldéens viennent de lui.
 
 ## Ce que le corpus en fait
 
 Ce qui compte ici n'est pas le sens du nom, c'est ==la position==.
 
-Il est ==l'ancêtre direct de la lignée qui conduit à [[ʾAvřāhām]]==. De lui vient [[Shèlaḥ]], puis [[ʿÉvèř]], puis [[Pèlèg]], et ainsi jusqu'à Tèřaḥ et son fils (Genèse 11:10-26). Il naît deux ans après le **mabbūl** (11:10) : la ligne repart avec lui.
+Il est ==l'ancêtre direct de la lignée qui conduit à [[ʾAvřāhām]]==. De lui vient [[Shèlaḥ]], puis [[ʿÉvèř]], puis [[Pèlèg]], et ainsi jusqu'à [[Teraḥ|Tèřaḥ]] et son fils (Genèse 11:10-26). Il naît deux ans après le **mabbūl** (11:10) : la ligne repart avec lui.
 
 La table des nations, au chapitre 10, ne le souligne pas. Elle le nomme comme les autres, entre [[ʾAssur|ʾAshshūř]] et [[Loud|Lūd]], en troisième (10:22), sans un mot pour dire que ==toute la suite passe par lui==. On ne sait ce qui compte qu'après. La table range ==tous les peuples avec le même soin==, et c'est le chapitre suivant qui choisit une branche et la suit.
 
-Luc, qui remonte la même ligne en grec, place un nom de plus entre lui et Shèlaḥ : ==Kaïnam== (Luc 3:36). Le texte hébreu de la Genèse ne le connaît pas.
+Luc, qui remonte la même ligne en grec, place un nom de plus entre lui et [[Shelaḥ|Shèlaḥ]] : ==Kaïnam== (Luc 3:36). Le texte hébreu de la Genèse ne le connaît pas.
 
 ## Voir aussi
 

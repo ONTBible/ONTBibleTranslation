@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Səřūg* / שְׂרוּג). La racine dit ==ce qui s'entrelace==. Un mot de la même famille, *sāřīg*, est le sarment de la vigne : en *Genèse* 40:10, l'échanson de [[Pařʿoh]] rêve d'un cep à « *trois sāřīgim* ». En *Job* 40:17, les nerfs du grand animal « *s'entrelacent* ».
 

@@ -28,7 +28,7 @@ Alors elle donne un nom à **YHWH** : « *Tu es* **ʾÉl Řŏʾī** » (*Genè
 
 En hébreu, celui qui voit agit souvent. [[ʾAvraham|ʾAvřāhām]] monte avec son fils et le bois. « *Où est l'agneau ?* » Il répond : « **ʾĔlohīm** *verra pour lui l'agneau, mon fils* » (*Genèse* 22:8). Il y pourvoira. Et le lieu en garde le nom : « **YHWH** *verra* » (22:14).
 
-Au buisson, [[Mosheh|Moshèh]] entend la même chose : « *Voir, j'ai vu la **ʿŏnī** de mon peuple* » (*Exode* 3:7). La phrase suivante est : je descends.
+Au buisson, [[Mosheh|Moshèh]] entend la même chose : « *Voir, j'ai vu le **ʿŏnī** de mon peuple* » (*Exode* 3:7). La phrase suivante est : je descends.
 
 ## Se laisser voir
 
@@ -38,7 +38,7 @@ Le verbe a une forme qui veut dire ==être vu, se montrer==. C'est elle qui dit 
 
 ## Ce que voit l'homme
 
-Shəmūʾél cherche un roi. Il voit un garçon grand et beau, et il croit l'avoir trouvé. « *Ce n'est pas ce que voit l'**ʾādām**. L'**ʾādām** voit ce qui est devant les yeux, et **YHWH** voit le* **lévāv** » (*1 Samuel* 16:7).
+[[Shemuʾel|Shəmūʾél]] cherche un roi. Il voit un garçon grand et beau, et il croit l'avoir trouvé. « *Ce n'est pas ce que voit l'**ʾādām**. L'**ʾādām** voit ce qui est devant les yeux, et **YHWH** voit le* **lévāv** » (*1 Samuel* 16:7).
 
 ## Voir aussi
 

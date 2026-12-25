@@ -24,7 +24,7 @@ Un psaume souhaite au roi de « *descendre comme la pluie sur le* **géz** » 
 
 Le mot reste discuté ici. Certains y entendent la tonte, comme dans les deux versets sur la laine.
 
-ʿĀmōs, lui, voit des sauterelles se former au moment où l'herbe repousse, « *après les fauches du roi* » (*ʾaḥař gizzé ha-mèlèkh* / אַחַר גִּזֵּי הַמֶּלֶךְ), Amos 7:1. Il semble que le roi prélevait la première coupe, peut-être pour nourrir ses chevaux. Le peuple attendait la seconde. Si les sauterelles la mangent, il ne lui reste rien, et ʿĀmōs supplie : « *pardonne donc !* » (Amos 7:2).
+[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], lui, voit des sauterelles se former au moment où l'herbe repousse, « *après les fauches du roi* » (*ʾaḥař gizzé ha-mèlèkh* / אַחַר גִּזֵּי הַמֶּלֶךְ), Amos 7:1. Il semble que le roi prélevait la première coupe, peut-être pour nourrir ses chevaux. Le peuple attendait la seconde. Si les sauterelles la mangent, il ne lui reste rien, et [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] supplie : « *pardonne donc !* » (Amos 7:2).
 
 ## Un seul mot pour deux récoltes
 

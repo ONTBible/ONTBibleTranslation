@@ -14,21 +14,21 @@
 
 Un homme s'en va de chez son père. Dans ce monde-là, ce n'est pas changer de logement.
 
-La maison porte son nom : il est « fils d'un tel ». La terre qu'il travaille vient de ses pères, et l'on ne s'en défait pas. « *Que **YHWH** me garde de te donner l'héritage de mes pères* », répond Nāvōth à un roi qui veut acheter sa vigne (*1 Rois* 21:3). Si on le tue, c'est à un proche de poursuivre le meurtrier (*Nombres* 35:19).
+La maison porte son nom : il est « fils d'un tel ». La terre qu'il travaille vient de ses pères, et l'on ne s'en défait pas. « *Que **YHWH** me garde de te donner l'héritage de mes pères* », répond [[Navot|Nāvōth]] à un roi qui veut acheter sa vigne (*1 Rois* 21:3). Si on le tue, c'est à un proche de poursuivre le meurtrier (*Nombres* 35:19).
 
 Et voilà ce que dit *Genèse* 2:24 :
 
 > « *C'est pourquoi un **ʾīsh** laisse son père et sa mère, il **dāvaq** à son **ʾishshāh**, et ils deviennent un **bāsāř ʾèḥād**.* »
 
-Le premier verbe est fort : *ʿāzav*, laisser, abandonner. ==Il s'en va vraiment.== C'est aussi le mot de Boʿaz devant Rūth, l'étrangère : « *tu as laissé ton père et ta mère et la terre où tu es née* » (*Ruth* 2:11).
+Le premier verbe est fort : *ʿāzav*, laisser, abandonner. ==Il s'en va vraiment.== C'est aussi le mot de [[Boʿaz]] devant [[Rut|Řūth]], l'étrangère : « *tu as laissé ton père et ta mère et la terre où tu es née* » (*Ruth* 2:11).
 
 ## « Tu es mon os et mon bāsāř »
 
 Pour comprendre la fin du verset, écoute comment les gens parlent ailleurs.
 
-- Lāvān accueille le fils de sa sœur, qui arrive à pied, sans rien : « *oui, tu es mon os et mon **bāsāř*** » (*Genèse* 29:14).
-- Yəhūdāh retient ses frères au bord de la citerne : ne le tuons pas, « *c'est notre frère, notre **bāsāř*** » (37:27).
-- Les tribus viennent à [[Ḥevron|Ḥèvřōn]] chercher Dāwid pour en faire leur roi : « *nous sommes ton os et ton **bāsāř*** » (*2 Samuel* 5:1).
+- [[Lavan|Lāvān]] accueille le fils de sa sœur, qui arrive à pied, sans rien : « *oui, tu es mon os et mon **bāsāř*** » (*Genèse* 29:14).
+- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] retient ses frères au bord de la citerne : ne le tuons pas, « *c'est notre frère, notre **bāsāř*** » (37:27).
+- Les tribus viennent à [[Ḥevron|Ḥèvřōn]] chercher [[Dawid|Dāwid]] pour en faire leur roi : « *nous sommes ton os et ton **bāsāř*** » (*2 Samuel* 5:1).
 
 Personne ici ne décrit un corps. Chacun dit : ==nous sommes de la même famille. Tu peux compter sur moi.==
 
@@ -50,7 +50,7 @@ Le corps n'en est pas absent pour autant. Le verset d'après dit qu'ils étaient
 
 C'est la traduction habituelle. Elle est juste mot à mot. Mais en français, « chair » ne fait plus penser à la famille, et l'on n'entend que la moitié.
 
-**ʾèḥād** est le nombre un, tout simplement. Il se dit aussi de plusieurs choses qu'on a jointes : cinquante tentures attachées ensemble, et « *la Demeure sera **ʾèḥād*** » (*Exode* 26:6). Aucune n'a fondu dans les autres.
+**ʾèḥād** est le nombre un, tout simplement. Il se dit aussi de plusieurs choses qu'on a jointes : des tentures jointes par cinquante agrafes, et « *la Demeure sera **ʾèḥād*** » (*Exode* 26:6). Aucune n'a fondu dans les autres.
 
 Regarde le verset : le verbe est au pluriel, « *ils deviennent* » (*wə-hāyū*), et la ligne d'après dit encore « *tous les deux* » (*shənéhèm*, 2:25). ==Ils sont un, et ils sont toujours deux.== D'ailleurs, dès la page suivante, chacun répond pour soi.
 

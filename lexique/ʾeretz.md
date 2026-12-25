@@ -30,7 +30,7 @@ Cela aide à comprendre le **mabbūl**. Les sources d'en bas s'ouvrent, et les f
 
 ## Sa voisine, l'ʾădāmāh
 
-L'**ʾădāmāh** est le sol qu'on travaille. L'**ʾèřèts** est plus large : le pays, l'étendue. Mais ==la frontière n'est pas un mur==. Quand la terre s'ouvre sous les hommes de Qořaḥ, le récit dit d'abord **ʾădāmāh**, puis **ʾèřèts** (Nombres 16:30-32). Et le mot peut dire aussi le sol, simplement : on se prosterne *ʾařtsāh*, « à terre » (Genèse 18:2).
+L'**ʾădāmāh** est le sol qu'on travaille. L'**ʾèřèts** est plus large : le pays, l'étendue. Mais ==la frontière n'est pas un mur==. Quand la terre s'ouvre sous les hommes de [[Qoraḥ|Qořaḥ]], le récit dit d'abord **ʾădāmāh**, puis **ʾèřèts** (Nombres 16:30-32). Et le mot peut dire aussi le sol, simplement : on se prosterne *ʾařtsāh*, « à terre » (Genèse 18:2).
 
 ## Une terre qui descend loin
 

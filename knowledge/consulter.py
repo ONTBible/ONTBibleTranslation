@@ -217,7 +217,8 @@ def dossier(vault, tache, limite=8, budget=24000):
         sortie["notices"].append(n)
         utilises += taille
     if mots:
-        bruts = documents.chercher(vault, " ".join(mots), limite * 3, un_des_mots=True)["resultats"]
+        bruts = documents.chercher(vault, " ".join(mots), limite * 3, un_des_mots=True,
+                                     noms_cites_seulement=True)["resultats"]
         comptes = Counter()
         for brut in bruts:
             if comptes[brut["fichier"]] >= 2:

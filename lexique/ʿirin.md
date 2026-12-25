@@ -26,7 +26,7 @@ Le texte ne dit pas de quoi ils sont faits. Il les nomme par ce qu'ils sont deva
 
 ## Ceux qui ont quitté leur place
 
-Le livre d'Hénoch raconte ce que Genèse 6 dit en quatre versets. Des **ʿīřīn** du ciel ont vu les filles des hommes et sont descendus les prendre. Ḥănōkh est envoyé leur porter la sentence : « *vous avez quitté le haut ciel, le lieu saint et éternel* ».
+Le livre d'Hénoch raconte ce que Genèse 6 dit en quatre versets. Des **ʿīřīn** du ciel ont vu les filles des hommes et sont descendus les prendre. [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] est envoyé leur porter la sentence : « *vous avez quitté le haut ciel, le lieu saint et éternel* ».
 
 Leur nom rend la faute plus lourde. ==Ceux qui ne devaient jamais fermer les yeux se sont couchés.==
 

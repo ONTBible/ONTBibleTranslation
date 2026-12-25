@@ -57,7 +57,7 @@ Si tu cherches מן sur la ligne, tu ne le trouveras donc pas toujours. Il est =
 
 ### Comparer
 
-L'hébreu n'a pas de mot pour « plus que ». Pour dire que Shāʾūl dépasse tout le peuple, il dit : *haut, ==hors de== tout le peuple* (1 Samuel 9:2). ==Une comparaison est un écart==, et l'on mesure un écart depuis un point.
+L'hébreu n'a pas de mot pour « plus que ». Pour dire que [[Shaʾul-fils-de-Qish|Shāʾūl]] dépasse tout le peuple, il dit : *haut, ==hors de== tout le peuple* (1 Samuel 9:2). ==Une comparaison est un écart==, et l'on mesure un écart depuis un point.
 
 De là vient aussi « trop ». C'est le mot de [[Qayin]] en Genèse 4:13 :
 

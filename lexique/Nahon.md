@@ -17,9 +17,9 @@ C'est tout ce qu'on saura de lui. Il était debout, l'autre était par terre, et
 
 ## Un autre dieu par terre
 
-La Bible raconte une chute semblable. Les [[Pelishtim|Pəlishtīm]] ont posé le coffre de **YHWH** à côté de Dāgōn, leur dieu. Au matin, « *voici, Dāgōn était tombé sur sa face, à terre* » (*1 Samuel* 5:3). On le relève. Le lendemain il est retombé, et ==sa tête est coupée== (5:4).
+La Bible raconte une chute semblable. Les [[Pelishtim|Pəlishtīm]] ont posé le coffre de **YHWH** à côté de [[Dagon|Dāgōn]], leur dieu. Au matin, « *voici, [[Dagon|Dāgōn]] était tombé sur sa face, à terre* » (*1 Samuel* 5:3). On le relève. Le lendemain il est retombé, et ==sa tête est coupée== (5:4).
 
-Ici aussi, le dieu de pierre est par terre, on le relève, et ==sa tête se détache==. Le livre ne cite pas ce vieux récit. Mais il y a une différence : Dāgōn est tombé devant **YHWH**. Merumath, lui, n'est tombé que devant ==un morceau de fer==.
+Ici aussi, le dieu de pierre est par terre, on le relève, et ==sa tête se détache==. Le livre ne cite pas ce vieux récit. Mais il y a une différence : [[Dagon|Dāgōn]] est tombé devant **YHWH**. [[Merumath]], lui, n'est tombé que devant ==un morceau de fer==.
 
 ## Un nom qui change de copie en copie
 

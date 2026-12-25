@@ -12,36 +12,36 @@ Un pauvre n'a qu'une petite brebis. Il l'a achetée, il la nourrit. Elle grandit
 
 > « *Et elle était pour lui comme une* bath. »
 
-C'est *2 Samuel* 12:3. *Bath* (*bath* / בַּת), ==c'est la fille==. Nāthān raconte cette histoire à un roi, pour lui faire voir ce qu'il a volé. Il n'a pas trouvé d'image plus tendre.
+C'est *2 Samuel* 12:3. *Bath* (*bath* / בַּת), ==c'est la fille==. [[Natan-le-naviʾ|Nāthān]] raconte cette histoire à un roi, pour lui faire voir ce qu'il a volé. Il n'a pas trouvé d'image plus tendre.
 
 ## Fille de qui ?
 
-« *Fille de qui es-tu ?* » C'est ce que le serviteur demande à Rivqāh, au bord du puits (*Genèse* 24:23). Elle répond par son père, puis par la mère de son père.
+« *Fille de qui es-tu ?* » C'est ce que le serviteur demande à [[Rivqah|Řivqāh]], au bord du puits (*Genèse* 24:23). Elle répond par son père, puis par la mère de son père.
 
 *Bath* est le féminin de *bén*, le fils. Comme lui, le mot dit d'abord ==de qui l'on vient==. Puis il s'élargit, et il dit ==à quoi l'on appartient==.
 
-- Les *bənōth Yəřūshālayim*, « filles de Yəřūshālayim », sont les femmes de la ville (*Cantique* 1:5).
+- Les *bənōth [[Yerushalayim|Yəřūshālayim]]*, « filles de [[Yerushalayim|Yəřūshālayim]] », sont les femmes de la ville (*Cantique* 1:5).
 - Les *bənōth* d'une ville, ce sont aussi les villages autour d'elle (*Nombres* 21:25).
-- *Bath-Tsiyyōn*, « la fille de Tsiyyōn », c'est la ville elle-même, quand on lui parle comme à quelqu'un : « *ta brisure est grande comme la mer. Qui te guérira ?* » (*Lamentations* 2:13).
-- On l'emploie même pour l'âge. [[ʾAvřāhām]] rit, le visage contre terre : « *et Sāřāh, une fille de quatre-vingt-dix ans, enfanterait ?* » (*Genèse* 17:17).
+- *Bath-[[Tsiyyon|Tsiyyōn]]*, « la fille de [[Tsiyyon|Tsiyyōn]] », c'est la ville elle-même, quand on lui parle comme à quelqu'un : « *ta brisure est grande comme la mer. Qui te guérira ?* » (*Lamentations* 2:13).
+- On l'emploie même pour l'âge. [[ʾAvřāhām]] rit, le visage contre terre : « *et [[Sarah|Sāřāh]], une fille de quatre-vingt-dix ans, enfanterait ?* » (*Genèse* 17:17).
 
-Et il y a l'usage le plus simple. Boʿaz est plus âgé que Rūth, elle est étrangère, elle n'a plus de père ici. Il lui dit : « *ne crains pas,* bittī », ma fille (*Ruth* 3:11).
+Et il y a l'usage le plus simple. [[Boʿaz]] est plus âgé que [[Rut|Řūth]], elle est étrangère, elle n'a plus de père ici. Il lui dit : « *ne crains pas,* bittī », ma fille (*Ruth* 3:11).
 
 ## Sans nom, dans la liste
 
 Les générations de la *Genèse* reviennent sur une même phrase : « *et il engendra des fils et des filles* ». On la lit neuf fois au chapitre 5, huit fois au chapitre 11. ==Les filles sont comptées. Aucune n'y est nommée.==
 
-Un nom passe parfois. La dernière de la maison de Lèmèkh s'appelle [[Naʿămāh]], « *la sœur de* [[Tuval-Qayin|Tūval-Qayin]] » (4:22). Le texte ne dit rien d'autre d'elle.
+Un nom passe parfois. La dernière de la maison de [[Lamekh-fils-de-Metoushael|Lèmèkh]] s'appelle [[Naʿămāh]], « *la sœur de* [[Tuval-Qayin|Tūval-Qayin]] » (4:22). Le texte ne dit rien d'autre d'elle.
 
-Une autre n'a pas de nom, et l'on n'oublie pas ce qui lui arrive. Yiftāḥ a fait un vœu trop vite. Elle sort de la maison à sa rencontre, avec des tambourins. « *Il n'avait qu'elle, ni fils ni* bath » (*Juges* 11:34). Chaque année, les filles de Yisřāʾél iront pleurer sur elle quatre jours (11:40).
+Une autre n'a pas de nom, et l'on n'oublie pas ce qui lui arrive. [[Yiftaḥ|Yiftāḥ]] a fait un vœu trop vite. Elle sort de la maison à sa rencontre, avec des tambourins. « *Il n'avait qu'elle, ni fils ni* bath » (*Juges* 11:34). Chaque année, les filles de [[Yisraʾel|Yisřāʾél]] iront pleurer sur elle quatre jours (11:40).
 
 ## Cinq sœurs
 
-Maḥlāh, Noʿāh, Ḥoglāh, Milkāh et Thiřtsāh. Le texte donne leurs cinq noms.
+[[Maḥlah-fille-de-Tselofḥad|Maḥlāh]], [[Noʿah|Noʿāh]], [[Ḥoglah|Ḥoglāh]], [[Milkah-fille-de-Tselofḥad|Milkāh]] et [[Tirtsah|Thiřtsāh]]. Le texte donne leurs cinq noms.
 
-Leur père est mort au désert, sans fils. Elles se présentent devant Moshèh, devant le **kohén**, devant les chefs, devant tout le monde. « *Pourquoi le **shém** de notre père disparaîtrait-il ? […] Donne-nous un domaine* » (*Nombres* 27:4).
+Leur père est mort au désert, sans fils. Elles se présentent devant [[Mosheh|Moshèh]], devant le **kohén**, devant les chefs, devant tout le monde. « *Pourquoi le **shém** de notre père disparaîtrait-il ? […] Donne-nous un domaine* » (*Nombres* 27:4).
 
-Moshèh ne sait pas répondre. Il va demander à **YHWH**. Et la réponse commence ainsi : « *elles parlent juste, les* bənōth *de Tsəlofḥād* » (27:7).
+[[Mosheh|Moshèh]] ne sait pas répondre. Il va demander à **YHWH**. Et la réponse commence ainsi : « *elles parlent juste, les* bənōth *de [[Tselofḥad|Tsəlofḥād]]* » (27:7).
 
 La loi change ce jour-là : quand un homme meurt sans fils, ==l'héritage passe à sa fille== (27:8).
 

@@ -10,13 +10,13 @@
 
 ## Les mains de Moshèh
 
-La bataille dure depuis le matin. En haut de la colline, [[Moshèh]] garde les bras levés, et ses bras sont lourds. On lui glisse une pierre pour s'asseoir. ʾAhăřon se met d'un côté, Ḥūř de l'autre, et ils le soutiennent. « *Et ses mains furent ==**ʾĕmūnāh**== jusqu'au coucher du soleil* » (*Exode* 17:12).
+La bataille dure depuis le matin. En haut de la colline, [[Moshèh]] garde les bras levés, et ses bras sont lourds. On lui glisse une pierre pour s'asseoir. [[ʾAharon|ʾAhăřon]] se met d'un côté, [[Ḥur-de-Yehudah|Ḥūř]] de l'autre, et ils le soutiennent. « *Et ses mains furent ==**ʾĕmūnāh**== jusqu'au coucher du soleil* » (*Exode* 17:12).
 
 C'est la première fois que le mot paraît dans la Bible, et il ne parle d'aucune croyance. Il parle de ==mains qui ne retombent pas==.
 
 ## Ce que la racine porte
 
-Tout ce qui vient de la même racine que ==**ʾĕmūnāh**== (*ʾĕmūnāh* / אֱמוּנָה) porte ou tient. Celle qui garde le petit garçon de Yəhōnāthān et l'emporte dans sa fuite est son *ʾomèneth*, sa nourrice (*2 Samuel* 4:4). Les montants de la porte du Temple sont des *ʾomənōth* (*2 Rois* 18:16). Et le piquet qu'on plante dans un endroit *nèʾĕmān* ne s'arrachera pas : on peut y suspendre tout le poids d'une maison (*Ésaïe* 22:23).
+Tout ce qui vient de la même racine que ==**ʾĕmūnāh**== (*ʾĕmūnāh* / אֱמוּנָה) porte ou tient. Celle qui garde le petit garçon de [[Yehonatan|Yəhōnāthān]] et l'emporte dans sa fuite est son *ʾomèneth*, sa nourrice (*2 Samuel* 4:4). Les montants de la porte du Temple sont des *ʾomənōth* (*2 Rois* 18:16). Et le piquet qu'on plante dans un endroit *nèʾĕmān* ne s'arrachera pas : on peut y suspendre tout le poids d'une maison (*Ésaïe* 22:23).
 
 De là vient aussi *ʾāmén*, le mot qui répond : ==c'est solide, je m'appuie là-dessus==.
 
@@ -24,7 +24,7 @@ De là vient aussi *ʾāmén*, le mot qui répond : ==c'est solide, je m'appuie 
 
 [[ʾAvřām]] n'a pas de fils, il est vieux, et on lui montre les étoiles. Le texte dit : *wə-hèʾĕmin ba-YHWH* (*Genèse* 15:6). C'est le verbe de la même racine, et l'ONT écrit qu'il ==**ʾĕmūnā**== en **YHWH**. Il met son poids là.
 
-Le verbe peut vouloir dire croire quelqu'un, tout simplement. Quand ses fils annoncent à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] que Yōséf est vivant, son cœur reste froid : « *il ne les crut pas* » (*Genèse* 45:26). Mais même là, l'image tient : ce qu'on lui dit ==ne peut pas encore le porter==.
+Le verbe peut vouloir dire croire quelqu'un, tout simplement. Quand ses fils annoncent à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] que [[Yosef-fils-de-Yaʿaqov|Yōséf]] est vivant, son cœur reste froid : « *il ne les crut pas* » (*Genèse* 45:26). Mais même là, l'image tient : ce qu'on lui dit ==ne peut pas encore le porter==.
 
 Le nom, lui, ne désigne jamais une liste de choses à croire. Il dit ==la solidité de quelqu'un== : on peut compter sur lui aujourd'hui, et on le pourra demain.
 

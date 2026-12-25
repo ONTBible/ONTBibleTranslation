@@ -10,7 +10,7 @@
 - *sh* : le « ch » de « chat ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 *Məthūshāʾél* (*Məthūshāʾél* / מְתוּשָׁאֵל) se découpe en trois morceaux : *məthū*, l'homme ; *shā*, « de » ; et **ʾÉl**. Le tout donnerait ==« l'homme d'**ʾÉl** »==.
 

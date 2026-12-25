@@ -7,11 +7,11 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Savtāʾ* / סַבְתָּא) est le troisième fils de [[Koush|Kūsh]]. ==On ne sait pas avec certitude où vivait ce peuple.==
 
-Une idée mène dans le midi de l'Arabie. Le royaume du Ḥaḍramaout avait pour capitale une ville que les Romains appelaient *Sabota*. C'est là qu'on rassemblait l'encens avant de l'envoyer au loin. Le son est proche. Mais les gens du pays écrivaient ce nom avec un *sh* au début, pas avec un *s*. Le rapprochement reste donc fragile.
+Une idée mène dans le midi de l'Arabie. Le royaume du [[Ḥatsarmawet|Ḥaḍramaout]] avait pour capitale une ville que les Romains appelaient *Sabota*. C'est là qu'on rassemblait l'encens avant de l'envoyer au loin. Le son est proche. Mais les gens du pays écrivaient ce nom avec un *sh* au début, pas avec un *s*. Le rapprochement reste donc fragile.
 
 Flavius Josèphe, lui, cherchait de l'autre côté de la mer Rouge, en Afrique.
 
@@ -36,5 +36,4 @@ Sa maison : [[Koush|Kūsh]] son père, [[Ḥam|Ḥām]] son grand-père ; ses fr
 
 5454 · סַבְתָּא
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 10:7*.
+On lit ce nom en *Genèse* 10:7.

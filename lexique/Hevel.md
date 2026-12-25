@@ -7,7 +7,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 Dis-le à voix basse : *Hèvèl* (*Hèvèl* / הֶבֶל). C'est à peine plus qu'un souffle. En hébreu, le même mot veut dire ==la buée, l'haleine== : ce qu'on voit un instant dans l'air froid, et qui n'est déjà plus là.
 
@@ -19,7 +19,7 @@ Le nom avait peut-être un autre sens à l'origine. On l'a rapproché d'un mot d
 
 Le mot revient souvent dans un autre livre, qui commence presque par lui :
 
-> « *Buée des buées, dit Qohèlèth, buée des buées, tout est buée.* » (*Ecclésiaste* 1:2)
+> « *Buée des buées, dit [[Qohelet|Qohèlèth]], buée des buées, tout est buée.* » (*Ecclésiaste* 1:2)
 
 Nos Bibles traduisent souvent « vanité ». Le mot hébreu est plus simple et plus concret : ==ce qu'on ne peut pas retenir dans sa main==. Sur 73 emplois dans la Bible hébraïque, 38 sont dans ce petit livre.
 

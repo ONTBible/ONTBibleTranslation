@@ -1,0 +1,41 @@
+# Zəvadyāh, kohén de la famille d'ʾImméř
+
+## Prononciation
+
+*ze-vad-YA* — on appuie sur *YA*.
+
+- *ze* : un *e* très bref, presque avalé.
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+- *h* : à la fin du mot, il ne s'entend pas.
+
+## Le **Shém**
+
+(*Zəvadyāh* / זְבַדְיָה) veut dire « Yāh a fait un cadeau ». Yāh est une forme courte de **YHWH**.
+
+## La ligne la plus courte
+
+Chez les **kohănīm**, la liste des hommes mariés à des étrangères va famille par famille. Celle d'[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] tient en une ligne. Elle ne porte que deux noms, [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] et Zəvadyāh (*Esdras* 10:20).
+
+Zəvadyāh n'est pas le [[Zevadyah-fils-de-Mikhaʾel|chef]] du même nom revenu de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Celui-là appartient à une autre famille, qui n'est pas une famille de **kohănīm**.
+
+## Le même nom
+
+Cinq autres personnes le portent.
+
+- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, fils d'ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, fils de Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, fils de Mīkhāʾél]]
+- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, fils de Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, fils de ʿĂsāhʾél]]
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît une fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée זְבַדְיָה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · זְבַדְיָה
+
+Plusieurs personnes portent ce nom ; le numéro 2069 est le leur à toutes.

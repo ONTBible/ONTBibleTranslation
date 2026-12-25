@@ -8,7 +8,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 *Tsillāh* (*Tsillāh* / צִלָּה) fait entendre *tsél* (*tsél* / צֵל), ==l'ombre==.
 

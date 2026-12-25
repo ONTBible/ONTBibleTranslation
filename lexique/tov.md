@@ -21,13 +21,13 @@ C'est un mot de tous les jours, un des plus courants de la Bible. Il dit qu'une 
 
 **ʾĔlohīm** fait la *ʾōř*, puis il ==regarde== : « *et **ʾĔlohīm** examina la* ʾōř *— et constata qu'elle était tōv* » (Genèse 1:4). La formule revient tout au long du chapitre, sept fois en tout.
 
-C'est le regard de celui qui vérifie son ouvrage. L'Exode le montre avec les mêmes mots, quand la Demeure est finie : Moshèh « *vit tout l'ouvrage, et voici, ils l'avaient fait comme* **YHWH** *l'avait ordonné* » (Exode 39:43 ; compare Genèse 1:31). Ici, la terre porte des plantes, les luminaires éclairent, les bêtes peuplent leur domaine : ==chaque chose est ajustée à ce pour quoi elle est==. Ce n'est pas un compliment, c'est un constat.
+C'est le regard de celui qui vérifie son ouvrage. L'Exode le montre avec les mêmes mots, quand la Demeure est finie : [[Mosheh|Moshèh]] « *vit tout l'ouvrage, et voici, ils l'avaient fait comme* **YHWH** *l'avait ordonné* » (Exode 39:43 ; compare Genèse 1:31). Ici, la terre porte des plantes, les luminaires éclairent, les bêtes peuplent leur domaine : ==chaque chose est ajustée à ce pour quoi elle est==. Ce n'est pas un compliment, c'est un constat.
 
 Puis vient la première note discordante : « *il n'est pas tōv que l'**ʾĀdām** soit seul* » (Genèse 2:18). Personne n'a commis de faute. Il manque quelqu'un. ==Le premier « pas tōv » de la Bible est une solitude.==
 
 ## Et la morale ?
 
-En français, « le bien » fait aussitôt penser à la morale. En hébreu, le mot part de plus bas : le goût, la qualité, la santé, l'usage. Mais il monte jusque-là. ʿĀmōs crie : « *cherchez le tōv et non le **řaʿ**, afin que vous viviez* » (Amos 5:14), et il parle de juges et de pauvres.
+En français, « le bien » fait aussitôt penser à la morale. En hébreu, le mot part de plus bas : le goût, la qualité, la santé, l'usage. Mais il monte jusque-là. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] crie : « *cherchez le tōv et non le **řaʿ**, afin que vous viviez* » (Amos 5:14), et il parle de juges et de pauvres.
 
 ==Le même mot va donc du fruit mûr à la conduite droite.== Un acte peut être tōv comme un fruit est tōv : il est ce qu'il doit être, et il fait vivre.
 

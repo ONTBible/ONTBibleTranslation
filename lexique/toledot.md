@@ -15,7 +15,7 @@
 
 La première fois que le mot paraît, il n'y a aucun ancêtre dans la phrase : « *Voici les* tōlədoth *des **shāmayim** et de l'**ʾèřèts*** » (*Genèse* 2:4). On ne dresse pas l'arbre généalogique du ciel. Le verset parle de ce qui en est ==sorti==, de ce qui leur est arrivé ensuite : un jardin, un **ʾādām**, une histoire.
 
-Va maintenant à *Genèse* 37:2 : « *Voici les* tōlədoth *de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Yōséf avait dix-sept ans…* » Tu attends une liste, et c'est un récit qui démarre. Les *tōlədoth* de Yaʿăqov, ce sont ==ses fils, et ce qui va leur arriver==.
+Va maintenant à *Genèse* 37:2 : « *Voici les* tōlədoth *de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. [[Yosef-fils-de-Yaʿaqov|Yōséf]] avait dix-sept ans…* » Tu attends une liste, et c'est un récit qui démarre. Les *tōlədoth* de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], ce sont ==ses fils, et ce qui va leur arriver==.
 
 ## La charpente du livre
 
@@ -26,7 +26,7 @@ La formule « voici les *tōlədoth* de » revient tout au long de la *Genèse
 - [[Noaḥ]] (6:9), puis ses fils (10:1).
 - [[Shem-fils-de-Noaḥ|Shém]] (11:10), puis [[Teraḥ|Tèřaḥ]] (11:27).
 - [[Yishmaʿeʾl|Yishmāʿéʾl]] (25:12), puis [[Yitsḥaq|Yitsḥāq]] (25:19).
-- ʿÉsāw (36:1 et 36:9), puis [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (37:2).
+- [[ʿEsaw|ʿÉsāw]] (36:1 et 36:9), puis [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (37:2).
 
 Regarde sur qui la porte s'ouvre. Celle de [[Teraḥ|Tèřaḥ]] mène à l'histoire d'[[ʾAvraham|ʾAvřāhām]]. Celle de [[Yitsḥaq|Yitsḥāq]] mène à celle de ses jumeaux. ==On nomme le père, et l'on raconte les enfants.==
 
@@ -34,7 +34,7 @@ Regarde sur qui la porte s'ouvre. Celle de [[Teraḥ|Tèřaḥ]] mène à l'hist
 
 Cela arrive. *Genèse* 5 et *Genèse* 10 déroulent des noms. Et le livre des *Nombres* emploie treize fois le mot, surtout pour recenser les clans. Une liste de descendants est bien une façon de dire ce qui est sorti d'un homme. ==Ce n'est pas la seule.==
 
-La dernière du genre est courte. « *Voici les* tōlədoth *de Pèřèts* », dit la fin du livre de *Ruth* (4:18) : dix noms, et le dernier est Dāwid.
+La dernière du genre est courte. « *Voici les* tōlədoth *de [[Perets-fils-de-Yehudah|Pèřèts]]* », dit la fin du livre de *Ruth* (4:18) : dix noms, et le dernier est [[Dawid|Dāwid]].
 
 ## D'où nous le savons
 

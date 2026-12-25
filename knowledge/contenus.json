@@ -2461,6 +2461,328 @@
       "consulte_le": "2026-12-24",
       "attribution": "Inokuchi Shōji (井之口章次), 日本大百科全書, et 日本国語大辞典, lus sur Kotobank",
       "limite": "Notice de folklore."
+    },
+    "gb_kcl2023": {
+      "titre": "God, heaven and hell, and life after death: data reveals UK’s low religious belief compared with other nations",
+      "url": "https://www.kcl.ac.uk/news/god-heaven-and-hell-and-life-after-death-data-reveals-uks-low-religious-belief-compared-with-other-nations",
+      "consulte_le": "2026-12-24",
+      "attribution": "King’s College London, d’après le World Values Survey (Royaume-Uni 1981-2022)",
+      "limite": "Communiqué lu, non le rapport ; l’année d’enquête varie selon les pays."
+    },
+    "gb_nones2022": {
+      "titre": "The Nones: Who are they and what do they believe?, p. 12 et 32 imprimées",
+      "url": "https://www.faraday.cam.ac.uk/wp-content/uploads/2022/11/FINAL_The-Nones-report-24.10.22.pdf",
+      "consulte_le": "2026-12-24",
+      "attribution": "Theos et Faraday Institute, enquête YouGov, 5 153 adultes, 2022",
+      "limite": "Passages sur les croyances seulement ; Theos est un groupe de réflexion chrétien."
+    },
+    "gb_theos2023": {
+      "titre": "Don’t bother with a funeral for me, say majority of poll respondents",
+      "url": "https://theosthinktank.co.uk/in-the-news/2023/11/28/dont-bother-with-a-funeral-for-me-say-majority-of-poll-respondents",
+      "consulte_le": "2026-12-24",
+      "attribution": "Theos, sur le rapport Love, Grief, and Hope (enquête YouGov), 28 novembre 2023",
+      "limite": "Article de presse repris par Theos ; le rapport n’est pas cité ici directement."
+    },
+    "gb_ons2021": {
+      "titre": "Religion, England and Wales: Census 2021",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/religionenglandandwales/census2021",
+      "consulte_le": "2026-12-24",
+      "attribution": "Office for National Statistics, 2022",
+      "limite": "Question facultative ; dit une appartenance, non une croyance ni une pratique."
+    },
+    "gb_scot2022": {
+      "titre": "Scotland’s Census 2022: ethnic group, national identity, language and religion",
+      "url": "https://www.scotlandscensus.gov.uk/2022-results/scotland-s-census-2022-ethnic-group-national-identity-language-and-religion",
+      "consulte_le": "2026-12-24",
+      "attribution": "Scotland’s Census, National Records of Scotland",
+      "limite": "Recensement fait un an après les autres nations."
+    },
+    "gb_wp_ni": {
+      "titre": "Religion in Northern Ireland, introduction",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Northern_Ireland",
+      "consulte_le": "2026-12-24",
+      "attribution": "Wikipedia, contributeurs",
+      "limite": "Encyclopédie collaborative ; chiffres du recensement de 2021 non relus à la source."
+    },
+    "gb_wp_governor": {
+      "titre": "Supreme Governor of the Church of England, introduction",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Governor_of_the_Church_of_England",
+      "consulte_le": "2026-12-24",
+      "attribution": "Wikipedia, contributeurs",
+      "limite": "Encyclopédie collaborative ; à recouper."
+    },
+    "gb_wp_kirk": {
+      "titre": "Church of Scotland, introduction",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Scotland",
+      "consulte_le": "2026-12-24",
+      "attribution": "Wikipedia, contributeurs",
+      "limite": "Encyclopédie collaborative ; à recouper."
+    },
+    "gb_wp_wales": {
+      "titre": "Church in Wales, introduction",
+      "url": "https://en.wikipedia.org/wiki/Church_in_Wales",
+      "consulte_le": "2026-12-24",
+      "attribution": "Wikipedia, contributeurs",
+      "limite": "Encyclopédie collaborative ; à recouper."
+    },
+    "gb_pew2026": {
+      "titre": "Has there been a Christian revival among young adults in the U.K.? Recent surveys may be misleading",
+      "url": "https://www.pewresearch.org/short-reads/2026/01/23/has-there-been-a-christian-revival-among-young-adults-in-the-uk-recent-surveys-may-be-misleading/",
+      "consulte_le": "2026-12-24",
+      "attribution": "Pew Research Center, 23 janvier 2026",
+      "limite": "Les chiffres de pratique viennent de la British Social Attitudes survey, citée."
+    },
+    "gb_sacre_liturgie": {
+      "titre": "The Coronation of Their Majesties King Charles III and Queen Camilla, liturgie, p. 3, 12-13 et 22",
+      "url": "https://www.royal.uk/sites/default/files/documents/2023-05/23-24132%20Coronation%20Liturgy_05%20May_0.pdf",
+      "consulte_le": "2026-12-24",
+      "attribution": "Texte de la liturgie du 6 mai 2023, publié par la maison royale",
+      "limite": "Texte préparé avant la cérémonie ; ne dit pas ce que le public en a retenu."
+    },
+    "gb_sacre_ordre": {
+      "titre": "The Coronation Service: Order of Service",
+      "url": "https://www.royal.uk/news-and-activity/2023-05-06/the-coronation-service-order-of-service",
+      "consulte_le": "2026-12-24",
+      "attribution": "Maison royale britannique, 6 mai 2023",
+      "limite": "Présentation officielle."
+    },
+    "gb_chambers_holy": {
+      "titre": "Article « holy »",
+      "url": "https://chambers.co.uk/search/?query=holy&title=21st",
+      "consulte_le": "2026-12-24",
+      "attribution": "Chambers 21st Century Dictionary",
+      "limite": "Définition."
+    },
+    "gb_serments": {
+      "titre": "Oaths",
+      "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/oaths/",
+      "consulte_le": "2026-12-24",
+      "attribution": "Courts and Tribunals Judiciary",
+      "limite": "La page parle du serment des juges ; elle ne nomme pas les magistrats bénévoles."
+    },
+    "gb_magistrats": {
+      "titre": "Magistrates",
+      "url": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/magistrates/",
+      "consulte_le": "2026-12-24",
+      "attribution": "Courts and Tribunals Judiciary",
+      "limite": "Angleterre et pays de Galles seulement."
+    },
+    "gb_oaths1978": {
+      "titre": "Oaths Act 1978, articles 1 et 3",
+      "url": "https://www.legislation.gov.uk/ukpga/1978/19",
+      "consulte_le": "2026-12-24",
+      "attribution": "legislation.gov.uk, The National Archives",
+      "limite": "La première partie ne s’applique pas à l’Écosse."
+    },
+    "gb_camb_magistrate": {
+      "titre": "Article « magistrate »",
+      "url": "https://dictionary.cambridge.org/dictionary/english/magistrate",
+      "consulte_le": "2026-12-24",
+      "attribution": "Cambridge Dictionary, Cambridge University Press (sections britannique et américaine)",
+      "limite": "Définition."
+    },
+    "gb_camb_covenant": {
+      "titre": "Article « covenant »",
+      "url": "https://dictionary.cambridge.org/dictionary/english/covenant",
+      "consulte_le": "2026-12-24",
+      "attribution": "Cambridge Dictionary, Cambridge University Press (sections britannique et américaine)",
+      "limite": "Définition ; le sens de clause vient de la partie Business English."
+    },
+    "gb_dsl_covenant": {
+      "titre": "Article « covenant »",
+      "url": "https://www.dsl.ac.uk/entry/snd/covenant",
+      "consulte_le": "2026-12-24",
+      "attribution": "Dictionaries of the Scots Language, Scottish National Dictionary",
+      "limite": "Dictionnaire du scots, à partir de 1700."
+    },
+    "gb_wp_covenanters": {
+      "titre": "Covenanters, introduction",
+      "url": "https://en.wikipedia.org/wiki/Covenanters",
+      "consulte_le": "2026-12-24",
+      "attribution": "Wikipedia, contributeurs",
+      "limite": "Encyclopédie collaborative ; à recouper."
+    },
+    "gb_wp_ulster": {
+      "titre": "Ulster Covenant, introduction",
+      "url": "https://en.wikipedia.org/wiki/Ulster_Covenant",
+      "consulte_le": "2026-12-24",
+      "attribution": "Wikipedia, contributeurs",
+      "limite": "Encyclopédie collaborative ; à recouper."
+    },
+    "gb_wp_afc": {
+      "titre": "Armed Forces Covenant",
+      "url": "https://en.wikipedia.org/wiki/Armed_Forces_Covenant",
+      "consulte_le": "2026-12-24",
+      "attribution": "Wikipedia, contributeurs",
+      "limite": "Encyclopédie collaborative ; une partie de l’article y manque de références."
+    },
+    "gb_wp_city": {
+      "titre": "City status in the United Kingdom, introduction",
+      "url": "https://en.wikipedia.org/wiki/City_status_in_the_United_Kingdom",
+      "consulte_le": "2026-12-24",
+      "attribution": "Wikipedia, contributeurs",
+      "limite": "Encyclopédie collaborative ; à recouper."
+    },
+    "gb_wp_stdavids": {
+      "titre": "St Davids, introduction",
+      "url": "https://en.wikipedia.org/wiki/St_Davids",
+      "consulte_le": "2026-12-24",
+      "attribution": "Wikipedia, contributeurs",
+      "limite": "Encyclopédie collaborative ; à recouper."
+    },
+    "gb_commons": {
+      "titre": "Common land and village greens",
+      "url": "https://www.gov.uk/common-land-village-greens",
+      "consulte_le": "2026-12-24",
+      "attribution": "GOV.UK",
+      "limite": "Guide pratique, non un texte de loi."
+    },
+    "gb_countryfile": {
+      "titre": "Who owns England?",
+      "url": "https://www.countryfile.com/environment/who-owns-england",
+      "consulte_le": "2026-12-24",
+      "attribution": "BBC Countryfile Magazine",
+      "limite": "Article de magazine ; chronologie abrégée."
+    },
+    "gb_wp_enclosure": {
+      "titre": "Enclosure",
+      "url": "https://en.wikipedia.org/wiki/Enclosure",
+      "consulte_le": "2026-12-24",
+      "attribution": "Wikipedia, contributeurs",
+      "limite": "Encyclopédie collaborative ; à recouper."
+    },
+    "gb_wp_clearances": {
+      "titre": "Highland Clearances, introduction",
+      "url": "https://en.wikipedia.org/wiki/Highland_Clearances",
+      "consulte_le": "2026-12-24",
+      "attribution": "Wikipedia, contributeurs",
+      "limite": "Encyclopédie collaborative ; à recouper."
+    },
+    "gb_wp_bcp": {
+      "titre": "Book of Common Prayer, expressions passées dans la langue",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Common_Prayer",
+      "consulte_le": "2026-12-24",
+      "attribution": "Wikipedia, contributeurs",
+      "limite": "Encyclopédie collaborative ; à recouper."
+    },
+    "gb_camb_corn": {
+      "titre": "Article « corn »",
+      "url": "https://dictionary.cambridge.org/dictionary/english/corn",
+      "consulte_le": "2026-12-24",
+      "attribution": "Cambridge Dictionary, Cambridge University Press (sections britannique et américaine)",
+      "limite": "Définition."
+    },
+    "gb_chambers_corn": {
+      "titre": "Article « corn »",
+      "url": "https://chambers.co.uk/search/?query=corn&title=21st",
+      "consulte_le": "2026-12-24",
+      "attribution": "Chambers 21st Century Dictionary",
+      "limite": "Définition."
+    },
+    "gb_camb_minister": {
+      "titre": "Article « minister »",
+      "url": "https://dictionary.cambridge.org/dictionary/english/minister",
+      "consulte_le": "2026-12-24",
+      "attribution": "Cambridge Dictionary, Cambridge University Press (sections britannique et américaine)",
+      "limite": "Définition."
+    },
+    "gb_dsl_minister": {
+      "titre": "Article « minister »",
+      "url": "https://www.dsl.ac.uk/entry/snd/minister",
+      "consulte_le": "2026-12-24",
+      "attribution": "Dictionaries of the Scots Language, Scottish National Dictionary",
+      "limite": "Dictionnaire du scots ; sa remarque sur l’anglais peut avoir vieilli."
+    },
+    "gb_quite2025": {
+      "titre": "Minding the Politeness Gap in Cross-cultural Communication, expérience 1",
+      "url": "https://arxiv.org/html/2506.15623v1",
+      "consulte_le": "2026-12-24",
+      "attribution": "Prépublication arXiv 2506.15623, 2025",
+      "limite": "49 participants dans la première expérience ; non relue par les pairs à cette adresse."
+    },
+    "gb_camb_quite": {
+      "titre": "Article « quite »",
+      "url": "https://dictionary.cambridge.org/dictionary/english/quite",
+      "consulte_le": "2026-12-24",
+      "attribution": "Cambridge Dictionary, Cambridge University Press (sections britannique et américaine)",
+      "limite": "Partie grammaticale de l’article."
+    },
+    "gb_camb_righteous": {
+      "titre": "Article « righteous »",
+      "url": "https://dictionary.cambridge.org/dictionary/english/righteous",
+      "consulte_le": "2026-12-24",
+      "attribution": "Cambridge Dictionary, Cambridge University Press (sections britannique et américaine)",
+      "limite": "Définition."
+    },
+    "gb_camb_humble": {
+      "titre": "Article « humble »",
+      "url": "https://dictionary.cambridge.org/dictionary/english/humble",
+      "consulte_le": "2026-12-24",
+      "attribution": "Cambridge Dictionary, Cambridge University Press (sections britannique et américaine)",
+      "limite": "Définition."
+    },
+    "gb_camb_lord": {
+      "titre": "Article « lord »",
+      "url": "https://dictionary.cambridge.org/dictionary/english/lord",
+      "consulte_le": "2026-12-24",
+      "attribution": "Cambridge Dictionary, Cambridge University Press (sections britannique et américaine)",
+      "limite": "Définition."
+    },
+    "gb_camb_house": {
+      "titre": "Article « house »",
+      "url": "https://dictionary.cambridge.org/dictionary/english/house",
+      "consulte_le": "2026-12-24",
+      "attribution": "Cambridge Dictionary, Cambridge University Press (sections britannique et américaine)",
+      "limite": "Définition."
+    },
+    "gb_appeler_juge": {
+      "titre": "What do I call a judge?",
+      "url": "https://www.judiciary.uk/guidance-and-resources/what-do-i-call-a-judge/",
+      "consulte_le": "2026-12-24",
+      "attribution": "Courts and Tribunals Judiciary",
+      "limite": "Usage des tribunaux d’Angleterre et du pays de Galles."
+    },
+    "gb_oald_landlord": {
+      "titre": "Article « landlord »",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/landlord",
+      "consulte_le": "2026-12-24",
+      "attribution": "Oxford Advanced Learner’s Dictionary",
+      "limite": "Dictionnaire pour apprenants."
+    },
+    "gb_birmingham2023": {
+      "titre": "Evolution, religion and science: world not as polarised as we think",
+      "url": "https://www.birmingham.ac.uk/news/2023/evolution-religion-and-science-world-not-as-polarised-as-we-think-new-study-shows",
+      "consulte_le": "2026-12-24",
+      "attribution": "Université de Birmingham et YouGov, 18 décembre 2023",
+      "limite": "Communiqué ; sept pays, plus de 2 000 personnes dans chacun."
+    },
+    "gb_camb_judgment": {
+      "titre": "Article « judgment »",
+      "url": "https://dictionary.cambridge.org/dictionary/english/judgment",
+      "consulte_le": "2026-12-24",
+      "attribution": "Cambridge Dictionary, Cambridge University Press (sections britannique et américaine)",
+      "limite": "Définition."
+    },
+    "gb_oald_judgement": {
+      "titre": "Article « judgement »",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/judgement_1",
+      "consulte_le": "2026-12-24",
+      "attribution": "Oxford Advanced Learner’s Dictionary",
+      "limite": "Dictionnaire pour apprenants."
+    },
+    "gb_wp_oxford_spelling": {
+      "titre": "Oxford spelling",
+      "url": "https://en.wikipedia.org/wiki/Oxford_spelling",
+      "consulte_le": "2026-12-24",
+      "attribution": "Wikipedia, contributeurs",
+      "limite": "Encyclopédie collaborative ; à recouper."
+    },
+    "gb_camb_colour": {
+      "titre": "Article « colour »",
+      "url": "https://dictionary.cambridge.org/dictionary/english/colour",
+      "consulte_le": "2026-12-24",
+      "attribution": "Cambridge Dictionary, Cambridge University Press (sections britannique et américaine)",
+      "limite": "Définition."
     }
   },
   "notices": [
@@ -8856,7 +9178,7 @@
         "何玉泉"
       ],
       "statut": "synthese_documentaire",
-      "texte": "Zetzsche, résumé par les United Bible Societies, retrace la dispute. Les jésuites employèrent 天主 dès 1583 ; Ricci y joignit 天 et 上帝 (Shàngdì), trouvés dans les classiques ; Rome les interdit au XVIIIe siècle. Les protestants recommencèrent dès 1847. 吴义雄 expose les camps : 麦都思 (Medhurst) et 理雅各 (Legge) pour 上帝, nom du maître suprême ; 文惠廉 (Boone) et 裨治文 (Bridgman) pour 神 (shén), nom de classe comme ʾĔlohīm. On reprochait à 上帝 d'être le chef d'un panthéon, à 神 de vouloir dire esprit. 赵稀方 montre des chrétiens chinois entrant dans le débat en 1877-1878 : 何玉泉 soutient que les classiques et la Bible parlent du même 上帝, 陆佩 le nie. La 和合本 de 1919 parut en deux éditions, 神 et 上帝. Application ONT : ʾÉl aussi est un mot partagé avec les voisins ; la querelle chinoise aide à le sentir. Ne pas la trancher : garder les noms hébreux.",
+      "texte": "Zetzsche, résumé par les United Bible Societies, retrace la dispute. Les jésuites employèrent 天主 dès 1583 ; Ricci y joignit 天 et 上帝 (Shàngdì), trouvés dans les classiques ; Rome les interdit au XVIIIe siècle. Les protestants recommencèrent dès 1847. 吴义雄 expose les camps : 麦都思 (Medhurst) et 理雅各 (Legge) pour 上帝, nom du maître suprême ; 文惠廉 (Boone) et 裨治文 (Bridgman) pour 神 (shén), nom de classe comme ʾĔlohīm. On reprochait à 上帝 d'être le chef d'un panthéon, à 神 de vouloir dire esprit. 赵稀方 montre des chrétiens chinois entrant dans le débat en 1877-1878 : 何玉泉 soutient que les classiques et la Bible parlent du même 上帝, le missionnaire américain 陆佩 (J. S. Roberts) le nie. La 和合本 de 1919 parut en deux éditions, 神 et 上帝. Application ONT : ʾÉl aussi est un mot partagé avec les voisins ; la querelle chinoise aide à le sentir. Ne pas la trancher : garder les noms hébreux.",
       "sources": [
         {
           "source": "zh_hans_tips_god"
@@ -9974,6 +10296,618 @@
         {
           "predicat": "consulter_avec",
           "objet": "KB-0180",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0194",
+      "domaine": "monde_du_lecteur",
+      "titre": "Monde du lecteur (anglais britannique) — Dieu, le ciel, l’enfer : une moitié et une moitié",
+      "aliases": [
+        "britannique",
+        "Royaume-Uni",
+        "croyance",
+        "enfer",
+        "hell",
+        "ciel",
+        "heaven",
+        "Dieu",
+        "Sheʾol",
+        "Shəʾōl"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "Selon le World Values Survey, 49 % des Britanniques disaient croire en Dieu en 2022, contre 75 % en 1981 ; 41 % croyaient au ciel, 26 % à l’enfer et 46 % à une vie après la mort (King’s College London). L’écart avec les États-Unis est net sur l’enfer : 69 % y croient là-bas. Mais cette croyance n’a presque pas bougé au Royaume-Uni depuis 1981, et les jeunes y croient plus que leurs aînés : 32 % de la génération Z, 18 % des baby-boomers. On ne peut donc pas écrire que l’enfer « ne concerne plus personne ». Limite : ce sont des réponses à une question courte ; elles ne disent pas ce que chacun met sous hell. Application ONT : aucun chiffre américain dans une fiche destinée à ce lecteur. Dans la fiche Shəʾōl, ne supposer ni la peur de l’enfer, ni son absence : dire où l’on descend et ce qu’on y trouve, sans rassurer ni menacer.",
+      "sources": [
+        {
+          "source": "gb_kcl2023"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0099",
+          "statut": "parcours_editorial"
+        },
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0195",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0195",
+      "domaine": "monde_du_lecteur",
+      "titre": "Monde du lecteur (anglais britannique) — Les morts : des fantômes plus que des anges, et la peur d’être séparé",
+      "aliases": [
+        "britannique",
+        "Royaume-Uni",
+        "morts",
+        "fantômes",
+        "ghosts",
+        "spirit",
+        "obsèques",
+        "deuil",
+        "řūaḥ",
+        "ruaḥ",
+        "řəfāʾīm",
+        "refaʾim"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "L’enquête de Theos et du Faraday Institute (2022) sépare les « sans religion » du reste. Parmi eux, 27 % croient aux fantômes, 14 % aux anges, 11 % au ciel et 9 % à l’enfer. Les fantômes ne leur sont pas propres : 36 % de toute la population y croit. Devant sa propre mort, on craint peu un jugement : 6 % des personnes interrogées par YouGov pour Theos en 2023. Le rapport conclut que, plus que le jugement ou le néant, on redoute d’être séparé de ceux qu’on aime. Limite : Theos est un groupe de réflexion chrétien, et ces enquêtes ne disent pas ce que le lecteur entend par ghost. Application ONT : dans řūaḥ et řəfāʾīm, écarter le fantôme avant l’ange, sans en rire. La séparation est une porte vers le Shəʾōl : le lieu du silence, où l’on n’est plus avec les siens. Dire ensuite que le texte n’en fait pas un sentiment.",
+      "sources": [
+        {
+          "source": "gb_nones2022"
+        },
+        {
+          "source": "gb_theos2023"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0194",
+          "statut": "parcours_editorial"
+        },
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0114",
+          "statut": "parcours_editorial"
+        },
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0099",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0196",
+      "domaine": "monde_du_lecteur",
+      "titre": "Monde du lecteur (anglais britannique) — Quatre nations, et pas une seule Église",
+      "aliases": [
+        "britannique",
+        "Royaume-Uni",
+        "Angleterre",
+        "Écosse",
+        "pays de Galles",
+        "Irlande du Nord",
+        "Église d’Angleterre",
+        "Kirk",
+        "recensement",
+        "sans religion",
+        "église",
+        "qahal",
+        "qāhāl"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "En Angleterre et au pays de Galles, 46,2 % se disaient chrétiens en 2021 et 37,2 % sans religion ; au pays de Galles seul, les sans-religion passent devant, 46,5 % contre 43,6 %. En Écosse, en 2022, 51,1 % se disent sans religion. En Irlande du Nord, 79,7 % se disent chrétiens, dont 42,3 % catholiques. Le statut des Églises diffère aussi. Le roi est gouverneur suprême de l’Église d’Angleterre ; l’Église d’Écosse, presbytérienne, a le rang d’Église nationale, et nul homme n’en est la tête ; l’Église au pays de Galles est séparée de l’État depuis 1920. Se dire chrétien n’est pas pratiquer : 9 % des adultes de Grande-Bretagne faisaient les deux en 2024, en comptant une fois par mois ; Pew met en garde contre l’annonce d’un « réveil ». Application ONT : ne pas écrire « the Church », « our vicar » ni « the English » pour tous. Pour qāhāl, partir de gens qu’on convoque, non d’une paroisse.",
+      "sources": [
+        {
+          "source": "gb_ons2021"
+        },
+        {
+          "source": "gb_scot2022"
+        },
+        {
+          "source": "gb_wp_ni"
+        },
+        {
+          "source": "gb_wp_governor"
+        },
+        {
+          "source": "gb_wp_kirk"
+        },
+        {
+          "source": "gb_wp_wales"
+        },
+        {
+          "source": "gb_pew2026"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0194",
+          "statut": "parcours_editorial"
+        },
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0204",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0197",
+      "domaine": "monde_du_lecteur",
+      "titre": "Monde du lecteur (anglais britannique) — Le sacre de 2023 : un roi oint d’huile derrière un paravent",
+      "aliases": [
+        "britannique",
+        "Royaume-Uni",
+        "sacre",
+        "couronnement",
+        "coronation",
+        "onction",
+        "anointing",
+        "Zadok the Priest",
+        "Haendel",
+        "roi",
+        "māshīaḥ",
+        "mashiaḥ",
+        "mèlèkh",
+        "melekh",
+        "kohén",
+        "kohen"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "Le 6 mai 2023, à Westminster, un paravent est placé autour du siège du couronnement ; l’archevêque de Cantorbéry touche d’huile les mains, la poitrine et la tête du roi. La maison royale appelle ce moment le plus solennel et le plus sacré du service. Le chœur chante « Zadok the Priest », composé par Haendel en 1727 : Zadok le prêtre et Nathan le prophète oignirent Salomon. Les mots de l’archevêque, dits à voix basse, reprennent la scène : « as Solomon was anointed king by Zadok the priest and Nathan the prophet, so may you be anointed ». Limites : je n’ai pas trouvé combien de gens s’en souviennent, et tous ne se reconnaissent pas dans la couronne. Application ONT : raconter la scène en deux phrases, sans la supposer connue, pour ouvrir māshīaḥ et kohén. Ligne de partage : Charles régnait déjà ; en 1 Samuel 16, l’huile tombe sur un garçon alors que Shāʾūl règne encore.",
+      "sources": [
+        {
+          "source": "gb_sacre_liturgie"
+        },
+        {
+          "source": "gb_sacre_ordre"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0198",
+          "statut": "parcours_editorial"
+        },
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0204",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0198",
+      "domaine": "monde_du_lecteur",
+      "titre": "Monde du lecteur (anglais britannique) — « Set apart and consecrated » : un mot ancien dit d’une charge",
+      "aliases": [
+        "britannique",
+        "Royaume-Uni",
+        "set apart",
+        "consecrated",
+        "holy",
+        "holier than thou",
+        "saint",
+        "sacré",
+        "consacré",
+        "sacre",
+        "qodèsh",
+        "qodesh",
+        "qādōsh",
+        "qadosh",
+        "qādash",
+        "qadash"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "Dans l’introduction du sacre de 2023, l’archevêque de Cantorbéry annonce que le roi va être couronné et oint, « as he is set apart and consecrated for the service of his people ». La phrase est de l’archevêque seul ; l’assemblée ne la dit pas. Elle ne loue pas une vertu : elle dit une mise à part, et pour quoi. Le mot holy, lui, est moins sûr. Le dictionnaire Chambers lui donne deux sens : ce qui touche à Dieu ou au sacré, puis, « souvent ironique », le moralement pur et parfait, le saint ou le faux dévot. Limite : cette phrase est une formule d’Église, écrite par des gens qui lisent la Bible ; elle montre que le sens vit encore en anglais, non que chacun l’entend. Application ONT : pour qodèsh et qādash, préférer « set apart » à « holy » dans la première phrase, et dire aussitôt « for what ». Ligne de partage : ici un homme ; dans la Bible, aussi une cuillère, un jour, une huile.",
+      "sources": [
+        {
+          "source": "gb_sacre_liturgie"
+        },
+        {
+          "source": "gb_chambers_holy"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0197",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0199",
+      "domaine": "monde_du_lecteur",
+      "titre": "Monde du lecteur (anglais britannique) — Le juge jure, et le magistrat est un voisin",
+      "aliases": [
+        "britannique",
+        "Royaume-Uni",
+        "juge",
+        "magistrat",
+        "magistrate",
+        "serment",
+        "oath",
+        "justice",
+        "judge",
+        "without fear or favour",
+        "mishpāt",
+        "mishpat",
+        "shofét",
+        "shofet",
+        "yād"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "En Angleterre et au pays de Galles, plus de 12 000 bénévoles sont magistrats, sans diplôme de droit exigé. Ils siègent à deux ou trois, et presque toutes les affaires criminelles commencent devant eux. Le mot est donc un faux ami : aux États-Unis, magistrate nomme un juge fédéral ou d’État (Cambridge). Le juge, lui, jure de « do right to all manner of people after the laws and usages of this realm, without fear or favour, affection or ill will ». Il existe des formes hindoue, sikhe et musulmane du serment, et une affirmation sans Dieu. La loi de 1978 fait tenir le livre dans la main levée ; la main levée sans livre est l’usage d’Écosse, permis ailleurs. Limite : la page du serment parle des juges, non des bénévoles ; ne pas le leur prêter sans autre source. Application ONT : pour mishpāt, ce banc de voisins rappelle les anciens à la porte, et « do right to » dit mieux l’acte que « justice ». Mais le shofét ne fait pas qu’appliquer une loi : il remet debout.",
+      "sources": [
+        {
+          "source": "gb_magistrats"
+        },
+        {
+          "source": "gb_serments"
+        },
+        {
+          "source": "gb_oaths1978"
+        },
+        {
+          "source": "gb_camb_magistrate"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0204",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0200",
+      "domaine": "monde_du_lecteur",
+      "titre": "Monde du lecteur (anglais britannique) — Covenant : une somme promise, 1638, 1912, et une dette envers les soldats",
+      "aliases": [
+        "britannique",
+        "Royaume-Uni",
+        "covenant",
+        "alliance",
+        "National Covenant",
+        "Covenanters",
+        "Ulster",
+        "Armed Forces Covenant",
+        "contrat",
+        "bəřīth",
+        "berit"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "Cambridge donne pour covenant un accord formel, et un sens marqué britannique : s’engager à verser une somme régulière, surtout à une œuvre. C’est aussi une clause de contrat, mais ce sens n’est pas propre au pays. L’histoire l’est. En Écosse, le mot s’applique d’abord au National Covenant de 1638 et au Solemn League and Covenant de 1643. En Ulster, 471 414 personnes signèrent en 1912 contre l’autonomie de l’Irlande, les hommes un Covenant, les femmes une Déclaration. Depuis 2000, l’Armed Forces Covenant nomme ce que le pays et ses soldats se doivent : une entente prise au sérieux et non exécutoire, jusqu’à ce qu’une loi de 2021 impose un devoir à certains services publics. Application ONT : pour bəřīth, la dette envers les soldats est la meilleure porte. Nommer 1638 ou 1912 sans donner raison à personne : ces mémoires peuvent encore diviser. Ligne de partage : là, on signe ; en Genèse 15, un seul passe, et l’autre dort.",
+      "sources": [
+        {
+          "source": "gb_camb_covenant"
+        },
+        {
+          "source": "gb_dsl_covenant"
+        },
+        {
+          "source": "gb_wp_covenanters"
+        },
+        {
+          "source": "gb_wp_ulster"
+        },
+        {
+          "source": "gb_wp_afc"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0196",
+          "statut": "parcours_editorial"
+        },
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0100",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0201",
+      "domaine": "monde_du_lecteur",
+      "titre": "Monde du lecteur (anglais britannique) — City : un titre donné par le roi, non une taille",
+      "aliases": [
+        "britannique",
+        "Royaume-Uni",
+        "city",
+        "ville",
+        "St Davids",
+        "titre",
+        "cathédrale",
+        "ʿīř",
+        "ʿir"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "Au Royaume-Uni, city est un statut accordé par le souverain ; il ne donne aucun droit particulier, mais du prestige. On en comptait 76 en novembre 2022 : 55 en Angleterre, huit en Écosse, sept au pays de Galles, six en Irlande du Nord. Longtemps, en Angleterre et au pays de Galles, le titre allait avec une cathédrale ; ce n’est plus une condition depuis la fin du XIXe siècle. St Davids, au pays de Galles, est la plus petite par le nombre d’habitants : 1 751 dans la commune en 2021. Elle a perdu ce rang en 1886 et l’a retrouvé en 1994. Limite : dans la conversation, beaucoup disent city pour une grande ville ; je n’ai pas de mesure de cet usage. Application ONT : pour ʿīř, l’idée anglaise d’une ville d’un million de gens est à remplacer ; St Davids montre que la taille ne décide pas. Ligne de partage : aucun roi ne nomme l’ʿīř ; ce qui compte y est souvent un mur, et une porte où l’on juge.",
+      "sources": [
+        {
+          "source": "gb_wp_city"
+        },
+        {
+          "source": "gb_wp_stdavids"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0197",
+          "statut": "parcours_editorial"
+        },
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0202",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0202",
+      "domaine": "monde_du_lecteur",
+      "titre": "Monde du lecteur (anglais britannique) — « Whose land is it? » : le common, les enclosures, les Clearances",
+      "aliases": [
+        "britannique",
+        "Royaume-Uni",
+        "terre",
+        "land",
+        "common",
+        "enclosure",
+        "Highland Clearances",
+        "propriété",
+        "pâturage",
+        "Book of Common Prayer",
+        "dust to dust",
+        "ʾèřèts",
+        "ʾeretz",
+        "ʾădāmāh",
+        "ʾadamah"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "Un common a un propriétaire, une commune, un particulier ou le National Trust, et d’autres y ont des droits : y marcher le plus souvent, parfois y faire paître. Posséder et user y sont deux choses. Cette terre partagée a fondu : selon Countryfile, elle couvrait autour de 30 % de l’Angleterre, il en reste 3 %. De 1604 à 1914, plus de 5 200 textes d’enclosure ont touché environ un cinquième du pays. Le même magazine fait partir l’histoire de 1066, quand Guillaume déclare toute la terre à la couronne et la distribue. En Écosse, surtout entre 1750 et 1860, un grand nombre de tenanciers des Highlands furent expulsés ; ils invoquaient le dùthchas, un droit à la terre du clan que la loi n’a jamais reconnu. Application ONT : « Whose land is it? » ouvre ʾèřèts sans détour. Pour ʾădāmāh, « earth to earth, ashes to ashes, dust to dust », du Book of Common Prayer, est une seconde porte. Ne pas faire de Yisřāʾél un clan expulsé.",
+      "sources": [
+        {
+          "source": "gb_commons"
+        },
+        {
+          "source": "gb_countryfile"
+        },
+        {
+          "source": "gb_wp_enclosure"
+        },
+        {
+          "source": "gb_wp_clearances"
+        },
+        {
+          "source": "gb_wp_bcp"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0105",
+          "statut": "parcours_editorial"
+        },
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0201",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0203",
+      "domaine": "monde_du_lecteur",
+      "titre": "Monde du lecteur (anglais britannique) — Corn, minister, quite : trois mots qui trompent d’une rive à l’autre",
+      "aliases": [
+        "britannique",
+        "Royaume-Uni",
+        "corn",
+        "blé",
+        "maïs",
+        "maize",
+        "minister",
+        "ministre",
+        "quite",
+        "faux amis",
+        "King James",
+        "servir",
+        "shāřath",
+        "ʿāvad"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "Corn est au Royaume-Uni le grain, blé, avoine ou orge ; Chambers précise : surtout le blé en Angleterre, l’avoine en Écosse et en Irlande. Aux États-Unis, c’est le maïs. Minister est d’abord, dans Cambridge, un membre du gouvernement, puis un responsable d’Église ; le dictionnaire américain range les deux sens dans l’ordre inverse. En Écosse, c’est couramment le pasteur de la paroisse. Quite devant un adjectif gradable veut dire « assez, sans plus » dans la grammaire de Cambridge. Une expérience de 2025 confirme que des Britanniques l’entendent plus faible que des Américains, mais elle ne trouve l’écart que devant des adjectifs négatifs, et sur 49 personnes. Application ONT : dans la variante britannique, l’avertissement « corn did not mean maize » peut tomber. Ne pas écrire « ministered in the Tabernacle » : dire « served ». Éviter quite partout, puisqu’on ne sait jamais s’il loue ou s’il retient.",
+      "sources": [
+        {
+          "source": "gb_camb_corn"
+        },
+        {
+          "source": "gb_chambers_corn"
+        },
+        {
+          "source": "gb_camb_minister"
+        },
+        {
+          "source": "gb_dsl_minister"
+        },
+        {
+          "source": "gb_quite2025"
+        },
+        {
+          "source": "gb_camb_quite"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0112",
+          "statut": "parcours_editorial"
+        },
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0205",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0204",
+      "domaine": "monde_du_lecteur",
+      "titre": "Monde du lecteur (anglais britannique) — Lord, house, humble, righteous : le rang et la morale dans les mots",
+      "aliases": [
+        "britannique",
+        "Royaume-Uni",
+        "lord",
+        "my Lord",
+        "landlord",
+        "House of Windsor",
+        "rang",
+        "classe",
+        "humble",
+        "righteous",
+        "ʾādōn",
+        "ʾĂdonāy",
+        "ʾadonai",
+        "bayith",
+        "bayit",
+        "ʿānāw",
+        "ʿanaw",
+        "tsaddīq",
+        "tsaddiq"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "Pour un Britannique, un lord existe : Cambridge donne le titre des pairs et la façon de s’adresser à un juge ; le dictionnaire américain dit « dans certains pays ». On dit encore My Lord à un juge de la Haute Cour. Landlord est celui à qui l’on loue, et, en britannique, celui qui tient le pub. House nomme une grande famille, surtout royale, emploi marqué britannique : the House of Windsor. Humble dit deux choses, sans orgueil et de rang modeste ; mais les deux sens sont aussi dans le dictionnaire américain, ce n’est pas un trait du pays. Righteous a un emploi désapprobateur : celui qui se croit juste et juge les autres. Limite : un dictionnaire ne mesure ni la fréquence, ni ce que ces mots réveillent de la classe sociale. Application ONT : pour ʾādōn, landlord, celui de qui la chose dépend, est plus proche que le pair ; My Lord fait entendre le « mon » de ʾĂdonāy. Humble garde ensemble ce que ʿānāw et ʿānī tiennent. Ne pas ouvrir tsaddīq par righteous.",
+      "sources": [
+        {
+          "source": "gb_camb_lord"
+        },
+        {
+          "source": "gb_appeler_juge"
+        },
+        {
+          "source": "gb_oald_landlord"
+        },
+        {
+          "source": "gb_camb_house"
+        },
+        {
+          "source": "gb_camb_humble"
+        },
+        {
+          "source": "gb_camb_righteous"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0197",
+          "statut": "parcours_editorial"
+        },
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0199",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0205",
+      "domaine": "monde_du_lecteur",
+      "titre": "Monde du lecteur (anglais britannique) — Sources à relire et orthographe retenue",
+      "aliases": [
+        "britannique",
+        "Royaume-Uni",
+        "orthographe",
+        "spelling",
+        "-ize",
+        "-ise",
+        "colour",
+        "centre",
+        "judgement",
+        "judgment",
+        "dictionnaire",
+        "Cambridge",
+        "Oxford",
+        "American Heritage"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "Une preuve tirée de l’American Heritage Dictionary vaut pour l’usage américain. Cambridge sépare les deux usages, Oxford signale ce qui est propre à l’un : c’est là qu’il faut relire un sens avant de le garder. Pour l’orthographe, -our et -re sont la norme (colour, centre). Judgement est admis à côté de judgment ; Oxford le donne en tête pour l’avis qu’on porte, mais note que la décision d’un tribunal s’écrit d’ordinaire judgment. Le suffixe -ize n’est pas un américanisme : attesté dans le pays depuis le XVe siècle, il est la règle d’Oxford University Press, avec analyse et advertise en -se ; -ise est courant aussi. Application ONT : écrire -our, -re, judgment, et garder -ize partout. Judgment est admis pour tous les emplois, et c’est la graphie des juristes, celle qu’il faut pour mishpāt. Ce sont des choix du projet, non des fautes corrigées. Limite : beaucoup de lecteurs écrivent judgement pour l’avis qu’on porte ; certains prendront -ize pour de l’américain.",
+      "sources": [
+        {
+          "source": "gb_camb_colour"
+        },
+        {
+          "source": "gb_camb_judgment"
+        },
+        {
+          "source": "gb_oald_judgement"
+        },
+        {
+          "source": "gb_wp_oxford_spelling"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0203",
+          "statut": "parcours_editorial"
+        },
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0199",
+          "statut": "parcours_editorial"
+        }
+      ]
+    },
+    {
+      "id": "KB-0206",
+      "domaine": "monde_du_lecteur",
+      "titre": "Monde du lecteur (anglais britannique) — L’origine du monde : peu de querelle, un autre risque",
+      "aliases": [
+        "britannique",
+        "Royaume-Uni",
+        "origine",
+        "évolution",
+        "création",
+        "créationnisme",
+        "jour",
+        "day",
+        "science",
+        "bāřāʾ",
+        "baraʾ",
+        "yōm",
+        "yom"
+      ],
+      "statut": "synthese_documentaire",
+      "texte": "En 2023, 82 % des Britanniques interrogés par YouGov pour l’université de Birmingham jugent que l’évolution peut expliquer tous les vivants, humains compris ; parmi ceux qui se disent religieux ou spirituels, 76 %. 12 % soutiennent une position créationniste, contre 24 % aux États-Unis, le taux le plus haut des sept pays étudiés. La même enquête relève un malentendu : 62 % pensent qu’une personne religieuse aurait du mal à accepter la science de l’évolution, ce que les réponses des croyants démentent. Limite : le chiffre américain est plus bas que celui de Gallup, car la question n’est pas la même ; ne pas mêler les deux. Application ONT : le mot day ne fait pas d’abord choisir un camp ici. Le risque est plutôt que le lecteur range le chapitre parmi les récits dépassés, ou croie que la fiche défend une position contre la science. Dire tôt ce que bāřāʾ fait dans la phrase, sans moquer les 12 %.",
+      "sources": [
+        {
+          "source": "gb_birmingham2023"
+        }
+      ],
+      "relations": [
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0108",
+          "statut": "parcours_editorial"
+        },
+        {
+          "predicat": "consulter_avec",
+          "objet": "KB-0194",
           "statut": "parcours_editorial"
         }
       ]

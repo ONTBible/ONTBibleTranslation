@@ -7,11 +7,11 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-## Le shém
+## Le **Shém**
 
 (*Béth-ʾÉl* / בֵּית־אֵל). Deux mots que l'hébreu garde séparés : *béth*, la maison de, et **ʾÉl**. ==La maison d'**ʾÉl**.==
 
-C'était une ville des hauteurs, à une bonne quinzaine de kilomètres au septentrion de Yəřūshālayim. On la reconnaît d'ordinaire dans le village de Beitin.
+C'était une ville des hauteurs, à une bonne quinzaine de kilomètres au septentrion de [[Yerushalayim|Yəřūshālayim]]. On la reconnaît d'ordinaire dans le village de Beitin.
 
 ## Une tente et un autel
 
@@ -31,7 +31,7 @@ Au temps d'[[ʾAvřām]], la ville s'appelait donc encore Lūz. Le récit emploi
 
 ## Ce que la maison est devenue
 
-Des siècles plus tard, le royaume se déchire. Le roi Yāřovʿām installe ==un veau d'or à Béth-ʾÉl==, et un autre à Dān (*1 Rois* 12:28-29). La maison d'**ʾÉl** devient « *un sanctuaire de roi* ». C'est ce que le prêtre du lieu répond à ʿĀmōs, en le chassant (*Amos* 7:13).
+Des siècles plus tard, le royaume se déchire. Le roi [[Yarovʿam|Yāřovʿām]] installe ==un veau d'or à Béth-ʾÉl==, et un autre à [[Dan|Dān]] (*1 Rois* 12:28-29). La maison d'**ʾÉl** devient « *un sanctuaire de roi* ». C'est ce que le **kohén** du lieu répond à [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], en le chassant (*Amos* 7:13).
 
 Même nom, même colline. ==Un lieu ne garde pas tout seul ce que son nom promet.==
 
@@ -50,10 +50,4 @@ Ceux qui y passent : [[ʾAvřām]], puis [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]
 
 1008 · בֵּית־אֵל
 
-==Un seul numéro, pour un nom que le témoin écrit en plusieurs mots.== Il
-marque le premier segment d'un `+` et donne le numéro au dernier —
-*Bə-řéʾshīth 12:8* :
-
-    לְבֵית[1008+] אֵל[1008]
-
-Le `+` dit ==« ce mot continue »==, non un autre lemme.
+Le nom s'écrit en deux mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 12:8).

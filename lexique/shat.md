@@ -19,7 +19,7 @@ Elle a eu deux garçons. L'un est mort de la main de l'autre, et l'autre est par
 
 Écoute les deux mots l'un contre l'autre (*Genèse* 4:25) :
 
-- « *elle appela son **shém*** » ==Shéth== (שֵׁת) ;
+- « *elle appela son **shém*** » [[Shet|Shéth]] (שֵׁת) ;
 - « *car **ʾĔlohīm** m'a posé* » : ==shāth== (שָׁת) *lī ʾĔlohīm*.
 
 Ce sont ==les deux mêmes consonnes==, shin et tav. Seule la voyelle change. Le nom et la raison du nom sonnent presque pareil, et le français ne peut pas le faire entendre : [[Shet|Shéth]] reste en hébreu, « posé » passe en français, et ils n'ont plus une lettre en commun.
@@ -38,17 +38,17 @@ Le texte ne dit pas que l'un répond à l'autre. Mais d'anciens lecteurs juifs s
 
 Dans la *Genèse*, trois emplois sur huit disent un geste de la main.
 
-Yaʿăqov est vieux, ses yeux sont lourds. Yōséf lui amène ses deux fils, l'aîné à sa droite, le cadet à sa gauche. Le vieil homme croise les bras et ==pose== sa droite sur la tête du cadet (*wa-yāshèth*, *Genèse* 48:14). Yōséf voit la main au mauvais endroit et essaie de la déplacer. Son père refuse : « *je sais, mon fils, je sais* » (*Genèse* 48:19).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] est vieux, ses yeux sont lourds. [[Yosef-fils-de-Yaʿaqov|Yōséf]] lui amène ses deux fils, l'aîné à sa droite, le cadet à sa gauche. Le vieil homme croise les bras et ==pose== sa droite sur la tête du cadet (*wa-yāshèth*, *Genèse* 48:14). [[Yosef-fils-de-Yaʿaqov|Yōséf]] voit la main au mauvais endroit et essaie de la déplacer. Son père refuse : « *je sais, mon fils, je sais* » (*Genèse* 48:19).
 
-Un peu plus tôt, quand il avait peur de descendre en [[Mitsrayim|Mitsřayim]], on lui avait promis : « *Yōséf posera sa main sur tes yeux* » (*Genèse* 46:4). Le texte ne l'explique pas. On y entend souvent la main d'un fils qui ferme les yeux de son père.
+Un peu plus tôt, quand il avait peur de descendre en [[Mitsrayim|Mitsřayim]], on lui avait promis : « [[Yosef-fils-de-Yaʿaqov|Yōséf]] *posera sa main sur tes yeux* » (*Genèse* 46:4). Le texte ne l'explique pas. On y entend souvent la main d'un fils qui ferme les yeux de son père.
 
 ## Ses voisins, *nāthan* et *sīm*
 
 L'hébreu a deux autres verbes pour « mettre », bien plus courants. *Nāthan*, ==donner==, paraît environ deux mille fois. *Sīm*, ==mettre à une place==, près de six cents. *Shāth* n'en a que 83, dont la moitié dans trois livres de poèmes : les *Psaumes*, *Job* et les *Proverbes*.
 
-Ne cherche pourtant pas une cloison entre eux. Yōséf conseille à Pařʿoh de *shīth* un homme sage sur le pays (*Genèse* 41:33). Pařʿoh le nomme, et dit *nāthan* (*Genèse* 41:41). Et pour la main sur la tête, le récit dit *shāth*, mais Yōséf dit *sīm* : « *mets ta droite sur sa tête* » (*Genèse* 48:18). ==Les trois se touchent.==
+Ne cherche pourtant pas une cloison entre eux. [[Yosef-fils-de-Yaʿaqov|Yōséf]] conseille à [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] de *shīth* un homme sage sur le pays (*Genèse* 41:33). [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] le nomme, et dit *nāthan* (*Genèse* 41:41). Et pour la main sur la tête, le récit dit *shāth*, mais [[Yosef-fils-de-Yaʿaqov|Yōséf]] dit *sīm* : « *mets ta droite sur sa tête* » (*Genèse* 48:18). ==Les trois se touchent.==
 
-*Shāth* sert aussi à des gestes très simples. Bōʿaz mesure de l'orge et la ==charge== sur Řūth (*Ruth* 3:15). Yaʿăqov ==met== ses troupeaux à part (*Genèse* 30:40).
+*Shāth* sert aussi à des gestes très simples. [[Boʿaz]] mesure de l'orge et la ==charge== sur [[Rut|Řūth]] (*Ruth* 3:15). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ==met== ses troupeaux à part (*Genèse* 30:40).
 
 ## D'où nous le savons
 

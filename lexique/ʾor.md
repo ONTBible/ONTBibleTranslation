@@ -19,7 +19,7 @@ Regarde ce que le texte en fait. **ʾĔlohīm** ==sépare== la lumière et le *�
 
 Séparer, puis nommer : ==ici, *ʾōř* sert à distinguer==. Avec elle, il y a un jour et une nuit, un soir et un matin. Le temps peut commencer. Un commentaire juif ancien fait dire à **ʾĔlohīm**, quand il lui donne son nom : « *le jour sera ton domaine* ». Et Job parle d'un bord tracé sur les eaux, « *jusqu'à la limite de la lumière et du* ḥoshèkh » (Job 26:10).
 
-On le voit aussi par son contraire. Quand le *ḥoshèkh* tombe sur Mitsřayim, « *ils ne se virent plus l'un l'autre* » ; et chez les fils de Yisřāʾél, il y avait *ʾōř* (Exode 10:23).
+On le voit aussi par son contraire. Quand le *ḥoshèkh* tombe sur [[Mitsrayim|Mitsřayim]], « *ils ne se virent plus l'un l'autre* » ; et chez les fils de [[Yisraʾel|Yisřāʾél]], il y avait *ʾōř* (Exode 10:23).
 
 Voilà pour la scène. Le mot lui-même est tout simple.
 

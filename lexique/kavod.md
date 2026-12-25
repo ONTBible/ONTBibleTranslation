@@ -13,9 +13,9 @@ Prends une pierre dans la main. Avant sa couleur, avant sa forme, tu sens qu'ell
 
 La même racine dit donc des choses très concrètes et des choses très hautes :
 
-- ʿÉlī, vieux prêtre, tombe de son siège et se brise la nuque, « *car l'homme était vieux et lourd* » (1 Samuel 4:18).
+- [[ʿEli-kohen-à-Shiloh|ʿÉlī]], vieux **kohén**, tombe de son siège et se brise la nuque, « *car l'homme était vieux et lourd* » (1 Samuel 4:18).
 - [[ʾAvram|ʾAvřām]] était « *très lourd en troupeaux, en argent et en or* » (Genèse 13:2) : il était riche.
-- « *Vous raconterez à mon père toute ma kāvōd en* [[Mitsrayim|Mitsřayim]] », dit Yōséf à ses frères (Genèse 45:13) : tout le poids que j'ai ici.
+- « *Vous raconterez à mon père toute ma kāvōd en* [[Mitsrayim|Mitsřayim]] », dit [[Yosef-fils-de-Yaʿaqov|Yōséf]] à ses frères (Genèse 45:13) : tout le poids que j'ai ici.
 
 ==La kāvōd, c'est ce qui fait qu'une personne ou une chose compte.==
 
@@ -27,7 +27,7 @@ Son contraire le montre. *Qālal* veut dire être léger, et sa forme forte, *qi
 
 ## La Kāvōd de YHWH
 
-Le même mot sert pour **YHWH**, et là, on la ==voit==. Au Sinaï, elle est « *comme un feu qui dévore, au sommet de la montagne* » (Exode 24:17). Dans la vision de Yəḥèzqéʾl, « *la terre fut illuminée de sa **Kāvōd*** » (Ézéchiel 43:2). Le poids et l'éclat vont ensemble.
+Le même mot sert pour **YHWH**, et là, on la ==voit==. Au Sinaï, elle est « *comme un feu qui dévore, au sommet de la montagne* » (Exode 24:17). Dans la vision de [[Yeḥezqeʾl|Yəḥèzqéʾl]], « *la terre fut illuminée de sa **Kāvōd*** » (Ézéchiel 43:2). Le poids et l'éclat vont ensemble.
 
 [[Mosheh|Moshèh]] demande : « *fais-moi voir ta **Kāvōd*** ». **YHWH** accepte à moitié. Il le met dans un creux du rocher et le couvre de sa main pendant qu'il passe (Exode 33:18-22). ==C'est trop pour un homme.==
 
@@ -35,7 +35,7 @@ Le même mot sert pour **YHWH**, et là, on la ==voit==. Au Sinaï, elle est «�
 
 Le Temple est achevé. Les **kohănīm** y déposent le coffre et ressortent. Alors une nuée emplit la maison, « *et les **kohănīm** ne purent se tenir là pour servir, à cause de la nuée, car la **Kāvōd** de **YHWH** emplissait la maison de **YHWH*** » (1 Rois 8:10-11).
 
-Moshèh avait connu la même chose devant la tente : il ne pouvait plus entrer (Exode 40:35). ==Quand elle vient, elle prend toute la place.==
+[[Mosheh|Moshèh]] avait connu la même chose devant la tente : il ne pouvait plus entrer (Exode 40:35). ==Quand elle vient, elle prend toute la place.==
 
 ## Et l'homme ?
 

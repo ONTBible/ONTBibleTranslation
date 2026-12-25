@@ -17,13 +17,13 @@ Et ce dos a été plié par quelqu'un. ==Cinquante-huit emplois sur quatre-vingt
 
 ## Un mot de roi
 
-Un voisin de Yisřāʾél l'a fait graver dans la pierre. Vers 840 avant notre ère, Méshaʿ, roi de Moab, dresse une stèle de basalte. Il y raconte que ʿOmrī, roi de Yisřāʾél, avait « *courbé Moab pendant de longs jours* ». ==C'est notre verbe==, dans une langue sœur de l'hébreu. Cette fois, c'est Yisřāʾél qui courbe.
+Un voisin de [[Yisraʾel|Yisřāʾél]] l'a fait graver dans la pierre. Vers 840 avant notre ère, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], roi de [[Moʾav|Mōʾāv]], dresse une stèle de basalte. Il y raconte que [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], roi de [[Yisraʾel|Yisřāʾél]], avait « *courbé [[Moʾav|Mōʾāv]] pendant de longs jours* ». ==C'est notre verbe==, dans une langue sœur de l'hébreu. Cette fois, c'est [[Yisraʾel|Yisřāʾél]] qui courbe.
 
 ## La maison du dormeur
 
-Un seul chapitre après l'annonce du sommeil, le verbe revient, et ce n'est pas [[Mitsřayim]] qui agit. [[Hāgāř]], la **shifḥāh** égyptienne de [[Sarai|Sāřay]], est enceinte d'[[ʾAvřām]]. Il laisse sa femme libre d'en faire ce qu'elle veut, « *et [[Sarai|Sāřay]] la courba* », et [[Hāgāř]] s'enfuit (*Genèse* 16:6).
+Un seul chapitre après l'annonce du sommeil, le verbe revient, et ce n'est pas [[Mitsřayim]] qui agit. [[Hāgāř]], la **shifḥāh** mitsřīth de [[Sarai|Sāřay]], est enceinte d'[[ʾAvřām]]. Il laisse sa femme libre d'en faire ce qu'elle veut, « *et [[Sarai|Sāřay]] la courba* », et [[Hāgāř]] s'enfuit (*Genèse* 16:6).
 
-Mets les deux phrases côte à côte. ==Des gens de [[Mitsřayim]] courberont les enfants d'[[ʾAvřām]] ; et d'abord, la maison d'[[ʾAvřām]] courbe une femme de [[Mitsřayim]].== Le texte ne le fait pas remarquer, mais le verbe est le même, et Ramban, au treizième siècle, ne l'a pas laissé passer : « *notre mère a fauté en la courbant ainsi, et ʾAvřāhām aussi, en laissant faire* ». Il ajoute que le fils de [[Hāgāř]] courbera à son tour leurs enfants.
+Mets les deux phrases côte à côte. ==Des gens de [[Mitsřayim]] courberont les enfants d'[[ʾAvřām]] ; et d'abord, la maison d'[[ʾAvřām]] courbe une femme de [[Mitsřayim]].== Le texte ne le fait pas remarquer, mais le verbe est le même, et Ramban, au treizième siècle, ne l'a pas laissé passer : « *notre mère a fauté en la courbant ainsi, et [[ʾAvraham|ʾAvřāhām]] aussi, en laissant faire* ». Il ajoute que le fils de [[Hāgāř]] courbera à son tour leurs enfants.
 
 Puis un **malʾākh** trouve la fugitive et lui dit : « *retourne vers ta maîtresse, et courbe-toi sous ses mains* » (16:9). Le verbe a changé de forme. ==Elle ne sera plus courbée, elle se courbera.==
 
@@ -33,7 +33,7 @@ L'annonce arrive à son heure. En [[Mitsřayim]], on met sur le peuple des chefs
 
 ## Le mot des violences
 
-Il faut le savoir en lisant : ce verbe dit aussi le viol. Shəkhèm prend Dīnāh, il couche avec elle, « *et il la courba* » (*Genèse* 34:2). ʾAmnōn est plus fort que sa sœur Tāmāř, « *et il la courba* » (*2 Samuel* 13:14). ==Le texte ne nomme pas un désir : il nomme ce qui est fait à quelqu'un.==
+Il faut le savoir en lisant : ce verbe dit aussi le viol. [[Shekhem-fils-de-Ḥamor|Shəkhèm]] prend [[Dinah|Dīnāh]], il couche avec elle, « *et il la courba* » (*Genèse* 34:2). [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] est plus fort que sa sœur [[Tamar-fille-de-Dawid|Tāmāř]], « *et il la courba* » (*2 Samuel* 13:14). ==Le texte ne nomme pas un désir : il nomme ce qui est fait à quelqu'un.==
 
 ## La loi et le jeûne
 
@@ -53,7 +53,7 @@ Et le désert lui-même est dit avec ce mot. **YHWH** a mené son peuple quarant
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 80 emplois, dont 27 dans la Torah. « Répondre » en compte 314.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 80 emplois, dont 27 dans la *Tōřāh*. « Répondre » en compte 314.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à la troisième entrée עָנָה : « être courbé, affligé ». Ils séparent quatre verbes écrits de la même façon, et citent la stèle de Méshaʿ.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la quatrième entrée ענה. Il compare l'arabe *ʿanā*, « être abaissé, soumis ».
 - [La stèle de Méshaʿ](https://en.wikipedia.org/wiki/Mesha_Stele), lignes 5 et 6, conservée au Louvre : texte moabite et traduction.

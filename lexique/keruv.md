@@ -20,18 +20,18 @@ Oublie les enfants joufflus et leurs petites ailes. Quand l'**ʾādām** est cha
 Suis-les dans le texte : ils sont presque toujours ==à la limite== entre le lieu de **YHWH** et le nôtre.
 
 - Ils sont figurés sur le voile du Mishkān, celui qu'on ne passe pas (Exode 26:31).
-- Deux ==kəřuvīm== d'or se font face au-dessus de l'arche. Leurs ailes la couvrent. C'est « *d'entre les deux* kəřuvīm » que **YHWH** parle à Moshèh (Exode 25:20-22).
-- Dans la maison bâtie par Shəlomoh, deux autres, hauts de dix coudées, touchent les murs de leurs ailes (1 Rois 6:23-27). On en a sculpté aussi tout autour, entre des palmiers et des fleurs (1 Rois 6:29).
+- Deux ==kəřuvīm== d'or se font face au-dessus du coffre de la **bəřīth**. Leurs ailes le couvrent. C'est « *d'entre les deux* kəřuvīm » que **YHWH** parle à [[Mosheh|Moshèh]] (Exode 25:20-22).
+- Dans la maison bâtie par [[Shelomoh|Shəlomoh]], deux autres, hauts de dix coudées, touchent les murs de leurs ailes (1 Rois 6:23-27). On en a sculpté aussi tout autour, entre des palmiers et des fleurs (1 Rois 6:29).
 
 ## Un siège, et un char
 
-Ils ne font pas que garder. On dit de **YHWH** qu'il « *siège sur les* kəřuvīm » (1 Samuel 4:4). Et quand il descend au secours de Dāwid, « *il monta sur un* kəřūv *et vola* » (Psaumes 18:11 (18:10)).
+Ils ne font pas que garder. On dit de **YHWH** qu'il « *siège sur les* kəřuvīm » (1 Samuel 4:4). Et quand il descend au secours de [[Dawid|Dāwid]], « *il monta sur un* kəřūv *et vola* » (Psaumes 18:11 (18:10)).
 
 Garder le seuil, porter celui qui est derrière : c'est toujours ==se tenir au plus près de lui==.
 
 ## À quoi ressemblent-ils ?
 
-Le texte ne donne pas partout la même figure. Ils ont des ailes. Sur les murs de la maison que voit Yəḥèzqéʾl, ils ont ==deux visages== (Ézéchiel 41:18). Dans sa grande vision, ils en ont ==quatre== (Ézéchiel 10:14), et il lui faut du temps pour comprendre ce qu'il regarde : « *et je sus que c'étaient des* kəřuvīm » (Ézéchiel 10:20).
+Le texte ne donne pas partout la même figure. Ils ont des ailes. Sur les murs de la maison que voit [[Yeḥezqeʾl|Yəḥèzqéʾl]], ils ont ==deux visages== (Ézéchiel 41:18). Dans sa grande vision, ils en ont ==quatre== (Ézéchiel 10:14), et il lui faut du temps pour comprendre ce qu'il regarde : « *et je sus que c'étaient des* kəřuvīm » (Ézéchiel 10:20).
 
 Les peuples voisins connaissaient des êtres semblables, faits de plusieurs vivants à la fois, et les postaient aux portes de leurs temples.
 

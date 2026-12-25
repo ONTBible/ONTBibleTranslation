@@ -7,7 +7,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉlām* / עֵילָם), c'est ==l'Élam==, un pays à l'orient de [[Shinʿāř]]. Il occupait la plaine de Suse et les hauteurs voisines, dans le midi-occident de l'Iran d'aujourd'hui.
 
@@ -25,15 +25,25 @@ Dès *Genèse* 14:1, un roi d'Élam, [[Kedorlaʿomer|Kədořlāʿomèř]], condu
 
 Puis vient l'oracle de *Jérémie* 49:34-39. **YHWH** y brise « *l'arc d'Élam, le meilleur de leur **gəvūřāh*** ». Il disperse le peuple aux quatre vents. Et le dernier verset retourne tout : « *dans la suite des jours, je ferai revenir les captifs d'Élam* ».
 
-==La même promesse est faite à [[Moʾav|Mōʾāv]] et aux fils de ʿAmmōn== (*Jérémie* 48:47 et 49:6). Être dispersé, puis ramené : dans ce livre, ce n'est pas réservé à Yisřāʾél.
+==La même promesse est faite à [[Moʾav|Mōʾāv]] et aux fils de [[ʿAmmon|ʿAmmōn]]== (*Jérémie* 48:47 et 49:6). Être dispersé, puis ramené : dans ce livre, ce n'est pas réservé à [[Yisraʾel|Yisřāʾél]].
 
-La dernière image est calme. Dāniyyéʾl se voit à Shūshan, « *la citadelle qui est dans le pays d'Élam* », au bord d'une rivière (*Daniel* 8:2). Shūshan, c'est Suse.
+La dernière image est calme. [[Daniyyeʾl|Dāniyyéʾl]] se voit à [[Shushan|Shūshan]], « *la citadelle qui est dans le pays d'Élam* », au bord d'une rivière (*Daniel* 8:2). [[Shushan|Shūshan]], c'est Suse.
 
 ## Voir aussi
 
 Sa maison : [[Shem-fils-de-Noaḥ|Shém]] son père ; ses frères [[ʾAssur|ʾAshshūř]], [[ʾAřpakhshad]], [[Loud|Lūd]], [[ʾĂřām]].
 
 Son roi : [[Kedorlaʿomer|Kədořlāʿomèř]].
+
+## Le même nom
+
+Cinq autres personnes le portent.
+
+- [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, ancêtre d'une famille du premier retour]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, chef du peuple sous Nəḥèmyāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, fils de Məshèlèmyāhū]]
+- [[ʿElam-fils-de-Shashaq|ʿÉlām, fils de Shāshāq]]
+- [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, présent à la fête du mur]]
 
 ## D'où nous le savons
 

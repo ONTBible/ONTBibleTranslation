@@ -12,7 +12,7 @@
 
 La montagne fume. Il y a des éclairs, un bruit de cor. Le peuple tremble et recule. « *Parle-nous, toi* », disent-ils à [[Mosheh|Moshèh]], « *mais que **ʾĔlohīm** ne nous parle pas, de peur que nous mourions.* »
 
-Moshèh répond une phrase étrange : « *n'ayez pas peur ; c'est pour vous éprouver que **ʾĔlohīm** est venu, et pour que sa yiřʾāh soit sur vos visages, afin que vous ne manquiez pas la marque* » (Exode 20:18-20).
+[[Mosheh|Moshèh]] répond une phrase étrange : « *n'ayez pas peur ; c'est pour vous éprouver que **ʾĔlohīm** est venu, et pour que sa yiřʾāh soit sur vos visages, afin que vous ne manquiez pas la marque* » (Exode 20:18-20).
 
 N'ayez pas peur, et que sa ==yiřʾāh== (*yiřʾāh* / יִרְאָה) soit sur vous. En hébreu, c'est ==la même racine== dans les deux moitiés de la phrase. Il y a donc une peur qu'il faut quitter, et une autre chose, qui lui ressemble, qu'il faut garder.
 
@@ -20,7 +20,7 @@ N'ayez pas peur, et que sa ==yiřʾāh== (*yiřʾāh* / יִרְאָה) soit sur
 
 Le mot part bien de la peur. « *La yiřʾāh et le tremblement viennent en moi* », dit un psaume, dans la bouche d'un homme trahi (Psaumes 55:6 (55:5)).
 
-Le livre de Yōnāh montre le passage, avec les mêmes mots. Dans la tempête, les marins « *eurent une grande yiřʾāh* » : ils sont terrifiés (Jonas 1:10). La mer se calme. Alors « *ils eurent une grande yiřʾāh de **YHWH*** », et ils lui offrent un sacrifice (Jonas 1:16). ==La peur les faisait crier. La yiřʾāh les met debout devant quelqu'un.==
+Le livre de [[Yonah|Yōnāh]] montre le passage, avec les mêmes mots. Dans la tempête, les marins « *eurent une grande yiřʾāh* » : ils sont terrifiés (Jonas 1:10). La mer se calme. Alors « *ils eurent une grande yiřʾāh de **YHWH*** », et ils lui offrent un sacrifice (Jonas 1:16). ==La peur les faisait crier. La yiřʾāh les met debout devant quelqu'un.==
 
 ## Une manière de se tenir
 

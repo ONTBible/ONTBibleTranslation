@@ -7,11 +7,11 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais. Il se fait bien plus en avant que le *ḥ*.
 
-## Le shém
+## Le **Shém**
 
 Une maison est finie. Les murs tiennent, le toit est posé, mais personne n'y habite encore. Puis vient le jour où l'on y entre. Ce jour-là, l'hébreu a un verbe pour le dire : *ḥānakh* (*ḥānakh* / חָנַךְ), ==commencer à s'en servir==.
 
-Le verbe est rare, cinq emplois en tout. Un homme qui a bâti une maison et ne l'a pas encore *ḥānakh* doit rentrer chez lui avant la bataille, de peur qu'un autre ne le fasse à sa place (*Deutéronome* 20:5). Shəlomoh *ḥānakh* le *Bayith* (*1 Rois* 8:63). Et un proverbe l'emploie pour ==un enfant== : mets-le en route sur son chemin, et même vieux, il ne s'en écartera pas (*Proverbes* 22:6).
+Le verbe est rare, cinq emplois en tout. Un homme qui a bâti une maison et ne l'a pas encore *ḥānakh* doit rentrer chez lui avant la bataille, de peur qu'un autre ne le fasse à sa place (*Deutéronome* 20:5). [[Shelomoh|Shəlomoh]] *ḥānakh* le *Bayith* (*1 Rois* 8:63). Et un proverbe l'emploie pour ==un enfant== : mets-le en route sur son chemin, et même vieux, il ne s'en écartera pas (*Proverbes* 22:6).
 
 Le nom *Ḥănōkh* (חֲנוֹךְ) a les mêmes lettres. ==On y entend un commencement.==
 
@@ -39,6 +39,14 @@ Son père et sa maison : [[Qayin]], [[Nōd]], [[ʿĪřād]].
 
 Ce que sa lignée donnera : [[Yāvāl]], [[Youval|Yūvāl]], [[Tūval-Qayin]], [[Lamekh-fils-de-Metoushael|Lèmèkh]].
 
+## Le même nom
+
+Trois autres personnes le portent.
+
+- [[Ḥanokh-fils-de-Midyan|Ḥănokh, fils de Midyān]]
+- [[Ḥanokh-fils-de-Reʾuven|Ḥănōkh, fils de Řəʾūvén]]
+- [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh, qui cheminait avec ʾĔlohīm]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le verbe *ḥānakh* y a été compté : cinq emplois.
@@ -49,4 +57,4 @@ Ce que sa lignée donnera : [[Yāvāl]], [[Youval|Yūvāl]], [[Tūval-Qayin]], [
 
 — · חֲנוֹךְ
 
-Le texte hébreu donne un seul numéro au nom, 2585, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.
+Les dictionnaires donnent un seul numéro à ce nom, 2585, et quatre hommes portent ce nom dans la *Genèse*. Le numéro est le leur à tous.

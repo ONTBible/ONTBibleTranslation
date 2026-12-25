@@ -19,7 +19,7 @@ L'eau vient d'en bas. L'eau vient d'en haut. Ce n'est pas seulement une grosse p
 
 ## Un mot réservé
 
-Il paraît treize fois dans la Bible hébraïque. Douze sont dans l'histoire de Noaḥ et de ses fils. Les autres crues, les fleuves qui débordent, ont d'autres noms.
+Il paraît treize fois dans la Bible hébraïque. Douze sont dans l'histoire de [[Noaḥ]] et de ses fils. Les autres crues, les fleuves qui débordent, ont d'autres noms.
 
 La treizième est dans un psaume d'orage : « **YHWH** *siégeait au* **mabbūl**, *et* **YHWH** *siège,* **mèlèkh**, **lə-ʿōlām** » (Psaume 29:10). Les eaux grondent, et lui est assis.
 
@@ -38,7 +38,7 @@ Radaq, un commentateur du Moyen Âge, le disait déjà : couverte par les eaux, 
 
 ## La promesse
 
-Alors vient la **bəřīth** : « *il n'y aura plus de* **mabbūl** » pour détruire l'**ʾèřèts** (Genèse 9:11). Bien plus tard, à un peuple qui se croit abandonné, **YHWH** rappelle ce serment : « *comme j'ai juré que les eaux de Noaḥ ne passeraient plus* […] » (Ésaïe 54:9).
+Alors vient la **bəřīth** : « *il n'y aura plus de* **mabbūl** » pour détruire l'**ʾèřèts** (Genèse 9:11). Bien plus tard, à un peuple qui se croit abandonné, **YHWH** rappelle ce serment : « *comme j'ai juré que les eaux de [[Noaḥ]] ne passeraient plus* […] » (Ésaïe 54:9).
 
 ## Voir aussi
 

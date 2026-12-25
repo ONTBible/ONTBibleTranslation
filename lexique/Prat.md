@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Pəřāth* / פְּרָת) — ==l'Euphrate==. L'hébreu n'a pas inventé ce nom : en Mésopotamie, on disait ==*Purattu*==, et chaque peuple a gardé le nom à sa façon.
 
@@ -16,7 +16,7 @@ Souvent, le corpus ne le nomme même pas. Il dit « *le grand fleuve* », ou s
 
 ## Le quatrième bras
 
-Un fleuve sort d'ʿÉdèn pour arroser le jardin, et de là il se partage en quatre. Le texte prend le temps de présenter les trois premiers : le pays qu'ils longent, l'or qu'on y trouve. Puis il arrive au dernier : « *et le quatrième fleuve, c'est Pəřāth* » (*Genèse* 2:14).
+Un fleuve sort d'[[ʿEden|ʿÉdèn]] pour arroser le jardin, et de là il se partage en quatre. Le texte prend le temps de présenter les trois premiers : le pays qu'ils longent, l'or qu'on y trouve. Puis il arrive au dernier : « *et le quatrième fleuve, c'est Pəřāth* » (*Genèse* 2:14).
 
 ==Rien de plus.== Il n'explique pas, sans doute parce que chacun savait où il coulait.
 
@@ -24,13 +24,13 @@ Un fleuve sort d'ʿÉdèn pour arroser le jardin, et de là il se partage en qua
 
 [[ʾAvřāhām]] n'a pas un champ à lui, et il n'a pas d'enfant. Ce jour-là, **YHWH** tranche avec lui une **Bəřīth** et lui dit : « *à ta semence j'ai donné cette terre, depuis le fleuve de* [[Mitsřayim]] *jusqu'au grand fleuve, le fleuve Pəřāth* » (*Genèse* 15:18).
 
-La borne est immense. *Deutéronome* 11:24 et *Josué* 1:4 la répètent. Et il est écrit de Shəlomoh qu'il dominait sur tous les royaumes, ==depuis le Fleuve== jusqu'à la frontière de [[Mitsřayim]] (*1 Rois* 5:1 (4:21)).
+La borne est immense. *Deutéronome* 11:24 et *Josué* 1:4 la répètent. Et il est écrit de [[Shelomoh|Shəlomoh]] qu'il dominait sur tous les royaumes, ==depuis le Fleuve== jusqu'à la frontière de [[Mitsřayim]] (*1 Rois* 5:1 (4:21)).
 
 ## Une pierre au milieu de l'eau
 
-Bien plus tard, Yiřməyāhū écrit sur un rouleau tout le malheur qui viendra sur [[Bāvèl]]. Celui qui l'emporte doit le lire là-bas à voix haute. Puis il y attachera une pierre, et ==il le jettera au milieu de Pəřāth== (*Jérémie* 51:63). Ainsi coulera la ville.
+Bien plus tard, [[Yirmeyahu|Yiřməyāhū]] écrit sur un rouleau tout le malheur qui viendra sur [[Bāvèl]]. Celui qui l'emporte doit le lire là-bas à voix haute. Puis il y attachera une pierre, et ==il le jettera au milieu de Pəřāth== (*Jérémie* 51:63). Ainsi coulera la ville.
 
-C'est le même nom, Pəřāth, qu'au jardin (*Genèse* 2:14). ==Le fleuve du commencement est aussi celui où l'on noie une parole de fin.== Yiřməyāhū ne le souligne pas. Mais il connaît la première page : ailleurs, pour dire un pays ruiné, il en reprend les mots, *thohū wā-vohū* (*Jérémie* 4:23).
+C'est le même nom, Pəřāth, qu'au jardin (*Genèse* 2:14). ==Le fleuve du commencement est aussi celui où l'on noie une parole de fin.== [[Yirmeyahu|Yiřməyāhū]] ne le souligne pas. Mais il connaît la première page : ailleurs, pour dire un pays ruiné, il en reprend les mots, *thohū wā-vohū* (*Jérémie* 4:23).
 
 ## Voir aussi
 

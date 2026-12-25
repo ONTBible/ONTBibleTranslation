@@ -12,9 +12,9 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*ʿAshtəřoth Qařnayim* / עַשְׁתְּרֹת קַרְנַיִם). Le premier mot est le nom d'une déesse du pays, ʿAshtart, au pluriel. Le second est un duel, la forme que l'hébreu emploie pour ce qui va par deux : ==les deux cornes==.
+(*ʿAshtəřoth Qařnayim* / עַשְׁתְּרֹת קַרְנַיִם). Le premier mot est le nom d'une déesse du pays, [[ʿAshtoret|ʿAshtart]], au pluriel. Le second est un duel, la forme que l'hébreu emploie pour ce qui va par deux : ==les deux cornes==.
 
 Une déesse à cornes ? Un auteur phénicien, Philon de Byblos, raconte justement qu'elle posa sur sa tête ==une tête de taureau, comme signe de sa royauté==. L'image va bien avec le nom. Le verset, lui, n'explique rien.
 
@@ -22,11 +22,11 @@ On peut aussi comprendre le nom autrement : ʿAshtəřoth *près de* Qařnayim, 
 
 ## Le premier coup
 
-C'est ici que la guerre des rois commence, à l'orient du lac de Galilée. La coalition frappe les **řəfāʾīm**, un peuple dont on se souvenait comme de géants (*Genèse* 14:5).
+C'est ici que la guerre des rois commence, à l'orient du lac du [[Galil|Gālīl]]. La coalition frappe les **řəfāʾīm**, un peuple dont on se souvenait comme de géants (*Genèse* 14:5).
 
-Le lieu reviendra. Dans *Deutéronome* 1:4, une ville nommée ʿAshtāřōth est celle où habite ʿŌg, roi du Bāshān. Et ʿŌg est, dit *Deutéronome* 3:11, « *le seul resté du reste des **řəfāʾīm*** ». ==Le même peuple, et presque le même nom de lieu, d'un livre à l'autre.==
+Le lieu reviendra. Dans *Deutéronome* 1:4, une ville nommée [[ʿAshtarot|ʿAshtāřōth]] est celle où habite [[ʿOg|ʿŌg]], roi du [[Bashan|Bāshān]]. Et [[ʿOg|ʿŌg]] est, dit *Deutéronome* 3:11, « *le seul resté du reste des **řəfāʾīm*** ». ==Le même peuple, et presque le même nom de lieu, d'un livre à l'autre.==
 
-Ici, le texte écrit le nom de la déesse sans un mot de reproche : c'est une adresse, il la donne. Ailleurs, il parle autrement. « *Ôtez les ʿAshtāřōth du milieu de vous* », dit Shəmūʾél au peuple (*1 Samuel* 7:3).
+Ici, le texte écrit le nom de la déesse sans un mot de reproche : c'est une adresse, il la donne. Ailleurs, il parle autrement. « *Ôtez les [[ʿAshtarot|ʿAshtāřōth]] du milieu de vous* », dit [[Shemuʾel|Shəmūʾél]] au peuple (*1 Samuel* 7:3).
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 Une femme accouche de jumeaux. Le premier sort. Puis vient le second, et ==sa main tient le talon de son frère== (*Genèse* 25:26).
 
 Le talon se dit *ʿāqév* (*ʿāqév* / עָקֵב). On l'appelle donc *Yaʿăqov* (*Yaʿăqov* / יַעֲקֹב). Son nom raconte sa naissance : ==celui du talon==.
 
-La même racine donne un verbe, *ʿāqav* : venir par derrière, prendre la place de quelqu'un. Et un jour, son frère ʿÉsāw le lui jettera au visage : « *est-ce parce qu'on l'a appelé Yaʿăqov qu'il m'a supplanté deux fois ?* » (27:36).
+La même racine donne un verbe, *ʿāqav* : venir par derrière, prendre la place de quelqu'un. Et un jour, son frère [[ʿEsaw|ʿÉsāw]] le lui jettera au visage : « *est-ce parce qu'on l'a appelé Yaʿăqov qu'il m'a supplanté deux fois ?* » (27:36).
 
 Beaucoup de savants pensent que le nom avait d'abord un autre sens. Des noms très proches existaient à Babylone, bien avant : *Yaʿqub-ʾÉl*, sans doute ==« que **ʾÉl** protège »==. La *Genèse* ne parle pas de ce sens-là. Elle entend le talon.
 
@@ -38,17 +38,17 @@ Au retour, il est seul au bord d'un gué. Un homme lutte avec lui jusqu'à l'aub
 
 Quel est ton nom ? demande l'autre. Il doit le dire : *Yaʿăqov*. ==Celui qui supplante.==
 
-« *On ne dira plus ton nom Yaʿăqov, mais* ==Yisřāʾél==*, car tu as lutté avec **ʾĔlohīm** et avec des hommes, et tu as tenu* » (*Genèse* 32:29 (32:28)).
+« *On ne dira plus ton nom Yaʿăqov, mais* [[Yisraʾel|Yisřāʾél]]*, car tu as lutté avec **ʾĔlohīm** et avec des hommes, et tu as tenu* » (*Genèse* 32:29 (32:28)).
 
-Il demande à l'autre le sien, et n'obtient qu'une question : « *pourquoi demandes-tu mon nom ?* » Un **malʾākh** de **YHWH** répondra la même chose, mot pour mot, au père de Shimshōn (*Juges* 13:18). Qui était-ce ? La *Genèse* dit « un homme ». *Osée* dira un **malʾākh** (12:5 (12:4)).
+Il demande à l'autre le sien, et n'obtient qu'une question : « *pourquoi demandes-tu mon nom ?* » Un **malʾākh** de **YHWH** répondra la même chose, mot pour mot, au père de [[Shimshon|Shimshōn]] (*Juges* 13:18). Qui était-ce ? La *Genèse* dit « un homme ». *Osée* dira un **malʾākh** (12:5 (12:4)).
 
 Au lever du soleil, ==il boite==.
 
 ## Les deux noms restent
 
-Quand ʾAvřām devient [[ʾAvřāhām]], la *Genèse* ne l'appelle plus jamais autrement. Pour Yaʿăqov, non. Bien plus tard, la nuit, **ʾĔlohīm** l'appelle encore « *Yaʿăqov, Yaʿăqov* » (*Genèse* 46:2).
+Quand [[ʾAvram|ʾAvřām]] devient [[ʾAvřāhām]], la *Genèse* ne l'appelle plus jamais autrement. Pour Yaʿăqov, non. Bien plus tard, la nuit, **ʾĔlohīm** l'appelle encore « *Yaʿăqov, Yaʿăqov* » (*Genèse* 46:2).
 
-==Yisřāʾél est devenu un peuple. Et l'homme du talon est resté dessous.==
+==[[Yisraʾel|Yisřāʾél]] est devenu un peuple. Et l'homme du talon est resté dessous.==
 
 ## Voir aussi
 
@@ -61,7 +61,7 @@ Ses haltes : [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Shekhem|Shəkhèm]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Son nom y paraît trois cent quarante-neuf fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées עָקֵב et עָקַב, pour le talon et pour le verbe. Pour le sens « supplanter » : ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987.
 - [« Jacob », *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jacob), pour l'autre sens du nom, « Dieu protège », et pour les noms babyloniens semblables.
-- [*International Standard Bible Encyclopedia*, article « Dew »](https://www.internationalstandardbible.com/D/dew.html), 1915, pour la rosée d'été.
+- [*International Standard Bible Encyclopedia*, article « Dew »](https://www.internationalstandardbible.com/D/dew.html), 1939, pour la rosée d'été.
 
 ## Source
 

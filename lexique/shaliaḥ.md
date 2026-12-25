@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Dāwid envoie des hommes porter ses condoléances à un roi voisin. Le roi les prend pour des espions. Il leur rase la moitié de la barbe, coupe leurs habits à mi-corps et les renvoie (2 Samuel 10:4). L'affaire finit en guerre. ==Qui humilie l'envoyé humilie celui qui l'envoie.==
+[[Dawid|Dāwid]] envoie des hommes porter ses condoléances à un roi voisin. Le roi les prend pour des espions. Il leur rase la moitié de la barbe, coupe leurs habits à mi-corps et les renvoie (2 Samuel 10:4). L'affaire finit en guerre. ==Qui humilie l'envoyé humilie celui qui l'envoie.==
 
 Celui qu'on envoie ainsi est un ==shālīaḥ== (*shālīaḥ* / שָׁלִיחַ), de *shālaḥ*, envoyer. Ce qu'il dit engage un autre. On ne l'écoute pas pour ce qu'il est : on l'écoute pour ==celui qui l'a envoyé==.
 
@@ -18,13 +18,13 @@ Les rabbins en ont fait une maxime : « *l'envoyé d'un homme est comme lui-mê
 
 ## Un mot plus jeune que le geste
 
-La Bible hébraïque n'emploie jamais ce nom. Elle a le verbe, 847 fois. Et une fois, elle passe tout près. Le **nāvīʾ** ʾĂḥiyyāh dit à la femme du roi : « *je suis envoyé vers toi, et c'est dur* » (1 Rois 14:6). *Shālūaḥ*, « envoyé » : presque le mot.
+La Bible hébraïque n'emploie jamais ce nom. Elle a le verbe, 847 fois. Et une fois, elle passe tout près. Le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] dit à la femme du roi : « *je suis envoyé vers toi, et c'est dur* » (1 Rois 14:6). *Shālūaḥ*, « envoyé » : presque le mot.
 
 Pour nommer l'envoyé, elle dit d'ordinaire **malʾākh**. Ce mot-là vient d'une autre racine, qui voulait dire ==envoyer== elle aussi. L'hébreu ne l'a pas gardée comme verbe ; on la retrouve à Ougarit et en arabe. Deux mots, un même geste.
 
 ## Pourquoi l'ONT n'écrit pas « apôtre »
 
-Le grec dit *apostolos*, « envoyé ». Dans la bouche de Yéshūaʿ, le mot est encore tout simple : « *l'envoyé n'est pas plus grand que celui qui l'a envoyé* » (Jean 13:16). Ensuite, l'usage chrétien l'a réservé peu à peu à quelques hommes, les Douze surtout. Il est devenu ==un titre==.
+Le grec dit *apostolos*, « envoyé ». Dans la bouche de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], le mot est encore tout simple : « *l'envoyé n'est pas plus grand que celui qui l'a envoyé* » (Jean 13:16). Ensuite, l'usage chrétien l'a réservé peu à peu à quelques hommes, les Douze surtout. Il est devenu ==un titre==.
 
 Le **shālīaḥ** fait le chemin inverse. Le mot ne dit rien du rang de l'homme, ni de ses qualités. Il dit ==par qui il est envoyé==.
 
@@ -49,9 +49,6 @@ shəlīḥīm
 
 — · שָׁלִיחַ
 
-Le témoin porte le verbe hébreu — *shālaḥ* (7971), huit cent quarante-
-sept emplois — et ==aucun nom d'agent en hébreu==. Le 7972 qu'on trouve
-parfois cité est ==de l'araméen==, et c'est un verbe. שָׁלִיחַ est postérieur.
+La Bible hébraïque n'emploie pas ce nom : il n'a donc pas de numéro. Elle emploie le verbe dont il vient, *shālaḥ* (7971), envoyer, huit cent quarante-sept fois. Le numéro 7972, parfois cité, est un verbe araméen. Le nom שָׁלִיחַ est apparu plus tard.
 
-Racine : 7971 · *shālaḥ*. ==Le tiret n'est pas un oubli== : le témoin ne
-porte pas ce nom, et la fiche le déclare plutôt que de se taire.
+Racine : 7971 · *shālaḥ*.

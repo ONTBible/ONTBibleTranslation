@@ -7,7 +7,7 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 *ʾĔnōsh* (*ʾĔnōsh* / אֱנוֹשׁ) est un nom propre, et c'est aussi un mot ordinaire : ==l'humain==. Il ressemble en cela à **ʾādām**, qui est les deux à la fois.
 

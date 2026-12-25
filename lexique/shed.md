@@ -11,7 +11,7 @@
 
 ### Deux versets, deux autels
 
-[[Moshèh]] est au bord du pays où il n'entrera pas (*Deutéronome* 32:52). Il prononce un cantique « *aux oreilles de tout le **qāhāl** de Yisřāʾél* », *Deutéronome* 31:30. Le cantique raconte un peuple nourri jusqu'à s'alourdir, qui rue : « *il délaissa* ʾĔlōah *qui l'avait fait* », *Deutéronome* 32:15.
+[[Moshèh]] est au bord du pays où il n'entrera pas (*Deutéronome* 32:52). Il prononce un cantique « *aux oreilles de tout le **qāhāl** de [[Yisraʾel|Yisřāʾél]]* », *Deutéronome* 31:30. Le cantique raconte un peuple nourri jusqu'à s'alourdir, qui rue : « *il délaissa* ʾĔlōah *qui l'avait fait* », *Deutéronome* 32:15.
 
 Puis vient le verset du mot : « *ils sacrifient aux **shédīm**, à ce qui n'est pas* ʾĕlōah *; à des **ʾĕlohīm** qu'ils ne connaissaient pas, des nouveaux, venus de près* » (*yizbəḥū la-shédīm loʾ ʾĕlōah, ʾĕlohīm loʾ yədāʿūm* / יִזְבְּחוּ לַשֵּׁדִים לֹא אֱלֹהַ אֱלֹהִים לֹא יְדָעוּם), *Deutéronome* 32:17.
 
@@ -71,4 +71,4 @@ shed · shedim · la-shedim · Shed
 
 7700 · שֵׁד
 
-Le témoin ne porte que le pluriel, deux fois, sous la forme *la-shédīm*. Le singulier שֵׁד est la forme du dictionnaire, ==dérivée et non attestée== — le précédent est celui de **ḥuqqāh**.
+Le texte hébreu n'emploie que le pluriel, deux fois, sous la forme *la-shédīm*. Le singulier שֵׁד est la forme du dictionnaire. Aucun verset ne l'écrit.

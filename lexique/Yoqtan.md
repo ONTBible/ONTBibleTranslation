@@ -7,7 +7,7 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yoqtān* / יָקְטָן). On y entend *qātān* (קָטָן), ==petit==. Et il est bien nommé en second, après son frère [[Pèlèg]].
 
@@ -15,7 +15,7 @@ L'origine du nom reste pourtant incertaine. On l'a aussi tiré d'un verbe arabe 
 
 ## Le petit aux treize fils
 
-Écoute la liste : ʾAlmōdād, Shālèf, Ḥătsařmāwèth, Yèřaḥ, et neuf autres encore (*Genèse* 10:26-29). ==Treize noms.== Aucun homme de ce chapitre n'a autant de fils. Le plus proche est [[Kenaʿan|Kənaʿan]], avec onze.
+Écoute la liste : [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shālèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], et neuf autres encore (*Genèse* 10:26-29). ==Treize noms.== Aucun homme de ce chapitre n'a autant de fils. Le plus proche est [[Kenaʿan|Kənaʿan]], avec onze.
 
 C'est pourtant le frère dont on ne reparlera plus. Au chapitre suivant, la ligne passe par [[Pèlèg]], et elle mène à [[ʾAvřām]]. Avant de prendre ce chemin, le texte s'arrête et compte l'autre maison, nom après nom.
 
@@ -23,7 +23,7 @@ C'est pourtant le frère dont on ne reparlera plus. Au chapitre suivant, la lign
 
 ## Une maison d'Arabie
 
-Plusieurs de ces noms se retrouvent dans le midi de l'Arabie. Ḥătsařmāwèth est le Hadramaout. [[Shevaʾ|Shəvāʾ]] est le royaume de Saba. Shālèf est aussi un nom de tribu au Yémen. Pour d'autres, on ne sait rien.
+Plusieurs de ces noms se retrouvent dans le midi de l'Arabie. [[Ḥatsarmawet|Ḥătsařmāwèth]] est le Hadramaout. [[Shevaʾ|Shəvāʾ]] est le royaume de Saba. [[Shelef|Shālèf]] est aussi un nom de tribu au Yémen. Pour d'autres, on ne sait rien.
 
 Bien plus tard, les savants arabes ont reconnu en Yoqtān leur propre Qaḥtān, l'ancêtre des Arabes du Yémen. C'est leur tradition, et elle est postérieure de beaucoup au texte.
 

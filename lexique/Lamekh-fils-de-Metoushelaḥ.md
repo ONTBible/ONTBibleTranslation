@@ -6,11 +6,11 @@
 
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 Le nom s'écrit (*Lèmèkh* / לֶמֶךְ), et son étymologie se dérobe — les racines proposées restent des conjectures. C'est le même **shém** que porte [[Lamekh-fils-de-Metoushael|Lèmèkh]], dans l'autre lignée. Le texte ne commente pas la rencontre.
 
-Mais elle n'est pas la seule. Les deux listes ont aussi chacune un Ḥănōkh (*Genèse* 4:17 et 5:18). Et d'autres noms s'y ressemblent : [[Qayin]] et Qénān, ʿĪřād et Yèřèd, Məthūshāʾél et [[Metoushelaḥ|Məthūshèlaḥ]]. ==La lignée de [[Shet|Shéth]] n'a pas des noms à part : plusieurs sonnent comme ceux de l'autre.==
+Mais elle n'est pas la seule. Les deux listes ont aussi chacune un Ḥănōkh (*Genèse* 4:17 et 5:18). Et d'autres noms s'y ressemblent : [[Qayin]] et [[Qenan|Qénān]], [[ʿIrad|ʿĪřād]] et [[Yered|Yèřèd]], [[Metoushaʾel|Məthūshāʾél]] et [[Metoushelaḥ|Məthūshèlaḥ]]. ==La lignée de [[Shet|Shéth]] n'a pas des noms à part : plusieurs sonnent comme ceux de l'autre.==
 
 ## Celui qui nomme le repos
 
@@ -38,6 +38,12 @@ Sa maison : [[Metoushelaḥ|Məthūshèlaḥ]] son père, [[Ḥanokh-qui-marche-
 
 Ce que sa parole touche : le **nāḥam**, dont c'est le premier emploi du corpus, et l'*ʾădāmāh* frappée depuis *Bə-řéʾshīth* 3.
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Lamekh-fils-de-Metoushael|Lèmèkh, fils de Məthūshāʾél]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Genèse* 4:15-24 et 5:6-31 y ont été lus côte à côte.
@@ -48,4 +54,4 @@ Ce que sa parole touche : le **nāḥam**, dont c'est le premier emploi du corpu
 
 — · לֶמֶךְ
 
-Le texte hébreu donne un seul numéro au nom, 3929, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.
+Les dictionnaires donnent un seul numéro à ce nom, 3929, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.

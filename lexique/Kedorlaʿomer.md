@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Kədořlāʿomèř* / כְּדָרְלָעֹמֶר), roi d'[[ʿÉlām]]. Ce n'est pas un nom hébreu : ==c'est un nom de son pays==. On y reconnaît deux morceaux qu'on trouve chacun dans les textes d'Élam : *kutir*, « serviteur », et *Lagamar*, une divinité. ==Le serviteur de Lagamar.==
 

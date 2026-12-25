@@ -34,16 +34,16 @@ Celui qui parle peut aussi tendre le doigt vers ce qu'il fait. « *Voici, je vo
 
 Suivi d'un verbe au participe, *hinnéh* annonce ce qui est sur le point d'arriver. « *Et moi, me voici : je fais venir le* **mabbūl** » (*wa-ʾănī hinənī mévīʾ ʾèth ha-mabbūl* / וַאֲנִי הִנְנִי מֵבִיא אֶת הַמַּבּוּל), Genèse 6:17. L'événement n'est pas encore là, et il est déjà certain.
 
-Au bord d'une source du désert, le **malʾakh** montre à [[Hagar|Hāgāř]] ce qu'elle porte : « *Te voici enceinte, et tu enfanteras un fils* » (*hinnākh hāřāh* / הִנָּךְ הָרָה), Genèse 16:11.
+Au bord d'une source du désert, le **malʾākh** montre à [[Hagar|Hāgāř]] ce qu'elle porte : « *Te voici enceinte, et tu enfanteras un fils* » (*hinnākh hāřāh* / הִנָּךְ הָרָה), Genèse 16:11.
 
 ## Me voici
 
 *Hinnénī* (הִנֵּנִי), « me voici », est la réponse de celui qu'on appelle par son nom. Il ne donne pas sa position. Il dit : je t'écoute.
 
-- [[ʾAvraham|ʾAvřāhām]] le dit trois fois le jour de la ligature : à **ʾĔlohīm**, à son fils, puis au **malʾakh** (Genèse 22:1, 22:7 et 22:11).
-- Moshèh le dit devant le buisson qui brûle (Exode 3:4).
-- Le petit Shəmūʾél le dit dans la nuit, et court vers la mauvaise personne (1 Samuel 3:4-5).
-- Yəshaʿyāhū le dit quand on cherche un envoyé : « *Me voici, envoie-moi* » (Ésaïe 6:8).
+- [[ʾAvraham|ʾAvřāhām]] le dit trois fois le jour de la ligature : à **ʾĔlohīm**, à son fils, puis au **malʾākh** (Genèse 22:1, 22:7 et 22:11).
+- [[Mosheh|Moshèh]] le dit devant le buisson qui brûle (Exode 3:4).
+- Le petit [[Shemuʾel|Shəmūʾél]] le dit dans la nuit, et court vers la mauvaise personne (1 Samuel 3:4-5).
+- [[Yeshaʿyahu|Yəshaʿyāhū]] le dit quand on cherche un envoyé : « *Me voici, envoie-moi* » (Ésaïe 6:8).
 
 Et un jour, la réponse vient de l'autre côté. « *Tu appelleras, et* **YHWH** *répondra. Tu crieras, et il dira : me voici* » (Ésaïe 58:9). ==Le mot de l'homme qui écoute devient celui de **YHWH**.==
 

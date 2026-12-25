@@ -7,11 +7,11 @@
 - *ke* : un *e* très bref, presque avalé.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Kənaʿănī* / הַכְּנַעֲנִי), c'est ==l'habitant de [[Kenaʿan|Kənaʿan]]==. Comme pour les autres peuples, l'hébreu dit « le Kənaʿănī », au singulier, pour les nommer tous.
 
-Parfois, c'est tout le monde dans le pays. Parfois, c'est seulement ceux du bord de la mer et du Yařdén, tandis que d'autres vivent dans la montagne (*Nombres* 13:29).
+Parfois, c'est tout le monde dans le pays. Parfois, c'est seulement ceux du bord de la mer et du [[Yarden|Yařdén]], tandis que d'autres vivent dans la montagne (*Nombres* 13:29).
 
 ## Ils se dispersent
 

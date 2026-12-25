@@ -7,7 +7,7 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾŌfīř* / אוֹפִיר). Le texte n'explique pas ce nom. Mais il lui colle un mot, presque chaque fois : ==l'or==.
 
@@ -15,15 +15,15 @@
 
 Quand un poète cherche ce qu'il y a de plus précieux, il dit ʾŌfīř. En *Job* 28:16, la **ḥokhmāh** « *ne se pèse pas avec l'or de ʾŌfīř* ». Au *Psaume* 45:10 (45:9), une reine se tient à la droite du roi, vêtue de cet or.
 
-Ce n'était pas qu'une image. À Tell Qasile, dans l'actuelle Tel-Aviv, on a trouvé un tesson de poterie. Un scribe y a noté, vers l'an 700 avant notre ère : ==« *or de ʾŌfīř, pour Béth-Ḥořōn, 30 sicles* »==. L'or de ʾŌfīř passait donc de main en main, et on l'inscrivait dans les comptes.
+Ce n'était pas qu'une image. À Tell Qasile, dans l'actuelle Tel-Aviv, on a trouvé un tesson de poterie. Un scribe y a noté, vers l'an 700 avant notre ère : ==« *or de ʾŌfīř, pour [[Bet-Ḥoron|Béth-Ḥōřōn]], 30 sicles* »==. L'or de ʾŌfīř passait donc de main en main, et on l'inscrivait dans les comptes.
 
 ## Les bateaux de Shəlomoh
 
-Shəlomoh fait construire des navires à ʿÈtsyōn-Gèvèř, sur la mer Rouge. Des marins de Tsoř montent à bord, car ils connaissent la mer. Ils vont à ʾŌfīř et rapportent quatre cent vingt talents d'or (*1 Rois* 9:26-28). Ils rapportent aussi un bois rare, dont le roi fait des appuis pour la Maison de **YHWH**, des lyres et des harpes (*1 Rois* 10:11-12).
+[[Shelomoh|Shəlomoh]] fait construire des navires à [[ʿEtsyon-Gever|ʿÈtsyōn-Gèvèř]], sur la mer Rouge. Des marins de [[Tsor|Tsoř]] montent à bord, car ils connaissent la mer. Ils vont à ʾŌfīř et rapportent quatre cent vingt talents d'or (*1 Rois* 9:26-28). Ils rapportent aussi un bois rare, dont le roi fait des appuis pour la Maison de **YHWH**, des lyres et des harpes (*1 Rois* 10:11-12).
 
-Et l'or, est-il allé à la Maison ? Les *Chroniques* racontent que Dāwid avait déjà donné « *trois mille talents d'or, de l'or de ʾŌfīř* », ==pour en couvrir les murs== (*1 Chroniques* 29:4).
+Et l'or, est-il allé à la Maison ? Les *Chroniques* racontent que [[Dawid|Dāwid]] avait déjà donné « *trois mille talents d'or, de l'or de ʾŌfīř* », ==pour en couvrir les murs== (*1 Chroniques* 29:4).
 
-Plus tard, Yəhōshāfāt voulut refaire le voyage. Ses navires se brisèrent avant même de partir (*1 Rois* 22:49 (22:48)).
+Plus tard, [[Yehoshafat|Yəhōshāfāt]] voulut refaire le voyage. Ses navires se brisèrent avant même de partir (*1 Rois* 22:49 (22:48)).
 
 ## Où est ʾŌfīř ?
 

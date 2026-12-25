@@ -27,7 +27,7 @@ Les Anciens se représentaient-ils une vraie voûte, dure ? Probablement. Les tr
 
 ## Une histoire de Babylone
 
-Les Babyloniens racontaient aussi des eaux coupées en deux. Dans leur poème, le dieu Marduk tue Tiamat, la mer. Il la fend « *comme un coquillage* ». D'une moitié il fait un toit pour le ciel, il pose un verrou et des gardes, et il leur ordonne ==de ne pas laisser sortir ses eaux==.
+Les Babyloniens racontaient aussi des eaux coupées en deux. Dans leur poème, le dieu [[Merodakh|Marduk]] tue Tiamat, la mer. Il la fend « *comme un coquillage* ». D'une moitié il fait un toit pour le ciel, il pose un verrou et des gardes, et il leur ordonne ==de ne pas laisser sortir ses eaux==.
 
 Dans la *Genèse*, il y a des eaux en haut et une séparation. ==Il n'y a ni combat, ni cadavre, ni gardes.== Une parole suffit.
 
@@ -39,7 +39,7 @@ Le mot *řāqīaʿ* n'est pas dans ce verset. Mais on reconnaît les deux réser
 
 ## Au-dessus
 
-Yəḥèzqéʾl a vu un *řāqīaʿ* de près. Il était tendu au-dessus de quatre vivants, « *comme l'éclat d'une glace redoutable* » (*Ézéchiel* 1:22). Et sur cette glace, il y avait un trône (1:26).
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] a vu un *řāqīaʿ* de près. Il était tendu au-dessus de quatre vivants, « *comme l'éclat d'une glace redoutable* » (*Ézéchiel* 1:22). Et sur cette glace, il y avait un trône (1:26).
 
 ==Ce qui est un plafond pour nous est un sol pour un autre.==
 

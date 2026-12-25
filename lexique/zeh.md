@@ -16,7 +16,7 @@
 
 Le français dit « ce lieu ». L'hébreu met le petit mot après, et répète l'article : *ha-māqōm ha-zèh* (הַמָּקוֹם הַזֶּה), « le lieu, celui-ci ».
 
-Yaʿăqov le dit en se réveillant d'un rêve, au milieu de nulle part : « *Qu'il est redoutable, ce lieu !* » (*mah nōřāʾ ha-māqōm ha-zèh* / מַה נּוֹרָא הַמָּקוֹם הַזֶּה), Genèse 28:17.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le dit en se réveillant d'un rêve, au milieu de nulle part : « *Qu'il est redoutable, ce lieu !* » (*mah nōřāʾ ha-māqōm ha-zèh* / מַה נּוֹרָא הַמָּקוֹם הַזֶּה), Genèse 28:17.
 
 Il continue, et cette fois *zèh* est seul : « *Ceci n'est rien d'autre que la maison d'**ʾĔlohīm***, *et ceci est la porte des* **shāmayim** » (*wə-zèh shaʿař ha-shāmāyim* / וְזֶה שַׁעַר הַשָּׁמָיִם). On le voit presque montrer du doigt.
 

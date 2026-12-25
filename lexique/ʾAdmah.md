@@ -7,7 +7,7 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAdmāh* / אַדְמָה) s'écrit avec les mêmes consonnes que **ʾădāmāh**, ==le sol qu'on travaille==. Le texte n'explique pas le nom, et la ressemblance ne prouve rien. On l'a aussi rapproché de la couleur rouge. Mais un lecteur hébreu pouvait voir la terre dans ce mot.
 
@@ -21,7 +21,7 @@ La ville au nom de sol est devenue un sol mort.
 
 ## Le cœur qui se retourne
 
-Dans le livre de Hōshéaʿ, **YHWH** parle de Yisřāʾél comme d'un enfant à qui il a appris à marcher, et qui est parti. Tout est prêt pour la condamnation. Et il s'arrête : « *comment ferais-je de toi une ʾAdmāh ? comment te rendrais-je pareil à* [[Tsevoyim|Tsəvoyīm]] *? Mon **lév** se retourne en moi* » (*Osée* 11:8).
+Dans le livre de [[Hosheaʿ|Hōshéaʿ]], **YHWH** parle de [[Yisraʾel|Yisřāʾél]] comme d'un enfant à qui il a appris à marcher, et qui est parti. Tout est prêt pour la condamnation. Et il s'arrête : « *comment ferais-je de toi une ʾAdmāh ? comment te rendrais-je pareil à* [[Tsevoyim|Tsəvoyīm]] *? Mon **lév** se retourne en moi* » (*Osée* 11:8).
 
 Regarde le verbe. « Se retourne », c'est *nèhpakh*. Et pour les villes, « bouleversa », c'est *hāfakh*. ==C'est le même.==
 

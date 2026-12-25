@@ -28,15 +28,15 @@ Dès le récit du **mabbūl**, on trouve « *le* shèřèts *qui grouille sur l
 
 Une souris, un criquet, des bêtes d'eau : en zoologie, rien ne les réunit. Pour l'œil, si : ==on les voit en masse, on ne les compte pas une par une==.
 
-« Reptiles », qu'on lit parfois, vient du grec. La Septante a choisi *herpeton*, « ce qui rampe ». Le mot hébreu ne parle pas de ramper, il parle de fourmiller.
+« Reptiles », qu'on lit parfois, est un mot venu du latin. Il suit le choix de la Septante, qui a écrit en grec *herpeton*, « ce qui rampe ». Le mot hébreu ne parle pas de ramper, il parle de fourmiller.
 
 ## Des grenouilles, et des enfants
 
 Suis le verbe, il va loin.
 
-- Le fleuve de [[Mitsrayim|Mitsřayim]] « *grouillera de grenouilles* », jusque dans le lit de Pařʿoh (*Exode* 7:28 (8:3)).
+- Le fleuve de [[Mitsrayim|Mitsřayim]] « *grouillera de grenouilles* », jusque dans le lit de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Exode* 7:28 (8:3)).
 - Après les eaux, **ʾĔlohīm** le dit à des hommes, à [[Noaḥ]] et à ses fils : « *grouillez sur l'**ʾèřèts*** » (*Genèse* 9:7).
-- Et l'*Exode* s'ouvre avec lui. Les fils de Yisřāʾél « *fructifièrent, grouillèrent, devinrent nombreux* », au point que « *l'**ʾèřèts** en fut remplie* » (*Exode* 1:7).
+- Et l'*Exode* s'ouvre avec lui. Les fils de [[Yisraʾel|Yisřāʾél]] « *fructifièrent, grouillèrent, devinrent nombreux* », au point que « *l'**ʾèřèts** en fut remplie* » (*Exode* 1:7).
 
 Fructifier, devenir nombreux, remplir : ce sont les mots du cinquième jour. ==Un peuple se met à croître comme les eaux du commencement.==
 

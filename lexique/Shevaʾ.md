@@ -9,7 +9,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Shəvāʾ* / שְׁבָא), c'est ==Saba==, un royaume du midi de l'Arabie, dans le Yémen d'aujourd'hui. Il s'est enrichi par le commerce de l'encens et des parfums. Deux rois assyriens disent en avoir reçu de l'or, de l'encens et des chameaux, en 733 et en 715 avant notre ère.
 
@@ -27,11 +27,11 @@ Est-ce un seul peuple, ou plusieurs ? Le texte ne le dit pas. Une explication es
 
 ## La reine
 
-Un jour, la reine de Shəvāʾ entend parler de Shəlomoh. Elle vient avec ses chameaux, de l'or, des aromates et des pierres précieuses. Elle n'est pas venue vendre. ==Elle est venue lui poser des énigmes== (*1 Rois* 10:1-2).
+Un jour, la reine de Shəvāʾ entend parler de [[Shelomoh|Shəlomoh]]. Elle vient avec ses chameaux, de l'or, des aromates et des pierres précieuses. Elle n'est pas venue vendre. ==Elle est venue lui poser des énigmes== (*1 Rois* 10:1-2).
 
 Il répond à tout. Elle regarde la maison, la table, les serviteurs, et « *il n'y eut plus en elle de* **řūaḥ** » (10:5). Elle en a le souffle coupé, dirait-on en français. L'hébreu dit presque la même chose.
 
-Puis elle parle, et c'est **YHWH** qu'elle bénit : il a fait de Shəlomoh un roi « *pour accomplir* **mishpāt** *et* **tsədāqāh** » (10:9). ==L'étrangère dit au roi à quoi sert un roi.==
+Puis elle parle, et c'est **YHWH** qu'elle bénit : il a fait de [[Shelomoh|Shəlomoh]] un roi « *pour accomplir* **mishpāt** *et* **tsədāqāh** » (10:9). ==L'étrangère dit au roi à quoi sert un roi.==
 
 ## L'encens ne suffit pas
 
@@ -39,9 +39,16 @@ Puis elle parle, et c'est **YHWH** qu'elle bénit : il a fait de Shəlomoh un ro
 
 ## Voir aussi
 
-Sa maison : [[Raʿamah|Řaʿmāh]] son père, [[Koush|Kūsh]] son grand-père ; son frère [[Dedan|Dədān]].
+Dans *Genèse* 10:7 : [[Raʿamah|Řaʿmāh]] son père, [[Koush|Kūsh]] son grand-père ; son frère [[Dedan|Dədān]].
 
 Le nom qui lui ressemble : [[Sevaʾ|Səvāʾ]].
+
+## Le même nom
+
+Deux autres personnes le portent.
+
+- [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ, fils de Yoqshān]]
+- [[Shevaʾ-fils-de-Yoqtan|Shəvāʾ, fils de Yoqtān]]
 
 ## D'où nous le savons
 

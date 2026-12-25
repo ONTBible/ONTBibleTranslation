@@ -7,9 +7,9 @@
 - *ou* : comme dans « loup ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
-*Yūvāl* (*Yūvāl* / יוּבָל) se dit presque comme *yōvél* (*yōvél* / יוֹבֵל), ==le bélier==. Avec la corne du bélier, on fait un instrument. C'est elle qui sonne au mont Sīnay (*Exode* 19:13), et c'est elle qu'on entend devant Yəřīḥō (*Josué* 6:5). Pour le père des musiciens, le nom tombe juste.
+*Yūvāl* (*Yūvāl* / יוּבָל) se dit presque comme *yōvél* (*yōvél* / יוֹבֵל), ==le bélier==. Avec la corne du bélier, on fait un instrument. C'est elle qui sonne au mont [[Sinai|Sīnay]] (*Exode* 19:13), et c'est elle qu'on entend devant [[Yeriḥo|Yəřīḥō]] (*Josué* 6:5). Pour le père des musiciens, le nom tombe juste.
 
 Il existe aussi un mot *yūval*, ==« le courant »== : l'arbre de *Jérémie* 17:8 « *étend ses racines vers le courant* ». Le texte n'explique pas le nom, et les deux échos sont possibles.
 
@@ -17,7 +17,7 @@ Il existe aussi un mot *yūval*, ==« le courant »== : l'arbre de *Jérémie*
 
 > « *Le **shém** de son frère était Yūvāl : c'est lui qui fut le père de tous ceux qui jouent de la lyre et de la flûte.* » (*Genèse* 4:21)
 
-La lyre, *kinnōř* (*kinnōř* / כִּנּוֹר), est un instrument à cordes. C'est elle que Dāwid prend pour apaiser le roi Shāʾūl (*1 Samuel* 16:23). La flûte, *ʿūgāv* (*ʿūgāv* / עוּגָב), est un instrument à vent. On ne sait pas exactement à quoi elle ressemblait : le mot n'est écrit que quatre fois dans la Bible hébraïque.
+La lyre, *kinnōř* (*kinnōř* / כִּנּוֹר), est un instrument à cordes. C'est elle que [[Dawid|Dāwid]] prend pour apaiser le roi [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 16:23). La flûte, *ʿūgāv* (*ʿūgāv* / עוּגָב), est un instrument à vent. On ne sait pas exactement à quoi elle ressemblait : le mot n'est écrit que quatre fois dans la Bible hébraïque.
 
 ==Des cordes et du souffle== : avec les deux, on tient presque toute la musique. C'est peut-être pour cela que le texte nomme ces deux-là.
 

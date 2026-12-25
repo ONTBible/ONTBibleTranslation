@@ -24,11 +24,11 @@ Puis vient la *ʾōř*. Et regarde bien ce que fait **ʾĔlohīm** : ==il ne sup
 
 Nous avons souvent dans la tête deux royaumes en guerre, la lumière contre les ténèbres. Ici, il n'y a pas de combat. Un verset le dit de la façon la plus nette : « *je façonne la* ʾōř *et je crée le ḥoshèkh… moi, **YHWH**, je fais tout cela* » (Ésaïe 45:7). ==Il n'est le royaume de personne d'autre.==
 
-Le mot n'est pourtant pas neutre. Les poètes lui donnent des gestes : il couvre la terre (Ésaïe 60:2), il réclame un jour maudit (Job 3:5). Il dit la détresse, la prison, la mort. ʾIyyōv appelle le pays des morts une terre « *sans ordre* », où même la clarté est comme la nuit (Job 10:21-22).
+Le mot n'est pourtant pas neutre. Les poètes lui donnent des gestes : il couvre la terre (Ésaïe 60:2), il réclame un jour maudit (Job 3:5). Il dit la détresse, la prison, la mort. [[ʾIyyov|ʾIyyōv]] appelle le pays des morts une terre « *sans ordre* », où même la clarté est comme la nuit (Job 10:21-22).
 
 ## Le jour qui tourne en nuit
 
-Les **nəvīʾīm** s'en servent pour le jour où **YHWH** vient juger. On l'attendait comme une fête, et ʿĀmōs répond : « *il est ḥoshèkh, et non* ʾōř » (Amos 5:18). Pour un lecteur qui a gardé en mémoire la première page, l'image est forte : ==le monde redevient ce qu'il était avant d'être séparé==.
+Les **nəvīʾīm** s'en servent pour le jour où **YHWH** vient juger. On l'attendait comme une fête, et [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] répond : « *il est ḥoshèkh, et non* ʾōř » (Amos 5:18). Pour un lecteur qui a gardé en mémoire la première page, l'image est forte : ==le monde redevient ce qu'il était avant d'être séparé==.
 
 Un psaume a le dernier mot : « *même le ḥoshèkh n'est pas obscur pour toi, et la nuit éclaire comme le jour* » (Psaumes 139:12).
 

@@ -6,7 +6,7 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Kèlaḥ* / כֶּלַח) est la ville que les Assyriens appelaient ==*Kalḫu*==, sur le Tigre. Le texte n'explique pas ce **shém**. Le verset la nomme sous la forme *Kālaḥ*, avec la voyelle longue de la fin de phrase.
 

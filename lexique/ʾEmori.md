@@ -7,17 +7,17 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔmořī* / הָאֱמֹרִי) est ==un nom venu de l'orient==. En Babylonie, *Amurru* voulait dire « l'occident », le pays où le soleil se couche. On appelait ainsi les peuples de Syrie. Le mot existait déjà plus de deux mille ans avant notre ère.
 
-Dans le texte hébreu, il a changé d'emploi. « Le ʾĔmořī » y désigne tantôt un peuple parmi ceux de [[Kenaʿan|Kənaʿan]], tantôt tous les habitants du pays à la fois. On les trouve dans les montagnes, et aussi de l'autre côté du Yařdén, où règnent Sīḥon et ʿŌg.
+Dans le texte hébreu, il a changé d'emploi. « Le ʾĔmořī » y désigne tantôt un peuple parmi ceux de [[Kenaʿan|Kənaʿan]], tantôt tous les habitants du pays à la fois. On les trouve dans les montagnes, et aussi de l'autre côté du [[Yarden|Yařdén]], où règnent [[Siḥon|Sīḥōn]] et [[ʿOg|ʿŌg]].
 
 *Amos* 2:9 s'en souvient comme de géants : hauts comme des cèdres, forts comme des chênes.
 
 ## D'abord des amis
 
-[[ʾAvraham|ʾAvřāhām]] vit sous les chênes de [[Mamreʾ|Mamřéʾ]], un ʾĔmořī. Lui et ses deux frères sont « *maîtres d'une **bəřīth** avec ʾAvřām* » (*Genèse* 14:13). Quand [[Lot|Lōt]] est capturé, ils partent avec lui. Au retour, il veille à ce qu'ils aient leur part (14:24).
+[[ʾAvraham|ʾAvřāhām]] vit sous les chênes de [[Mamreʾ|Mamřéʾ]], un ʾĔmořī. Lui et ses deux frères sont « *maîtres d'une **bəřīth** avec [[ʾAvram|ʾAvřām]]* » (*Genèse* 14:13). Quand [[Lot|Lōt]] est capturé, ils partent avec lui. Au retour, il veille à ce qu'ils aient leur part (14:24).
 
 ==Les premiers ʾĔmořī qu'on rencontre sont donc des alliés.==
 

@@ -8,7 +8,7 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *n* : il s'entend : on dit *è*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Řèsèn* / רֶסֶן) est une ville d'[[ʾAssur|ʾAshshūř]], « *entre* [[Ninweh|Nīnəwéh]] *et* [[Kelaḥ|Kèlaḥ]] » (*Genèse* 10:12). Le texte dit exactement où elle est. ==Et pourtant, on ne l'a pas retrouvée.==
 
@@ -22,7 +22,7 @@ Le verset finit sur ces mots : *hīʾ hā-ʿīř ha-gədolāh*, « *c'est la gr
 - [[Kelaḥ|Kèlaḥ]], le dernier nom avant ces mots, qui fut longtemps plus importante que [[Ninweh|Nīnəwéh]] ;
 - l'ensemble des quatre, comme une seule ville immense.
 
-==L'ONT laisse les trois ouvertes.== Dans le livre de Yōnāh, l'expression « la grande ville » reviendra, et cette fois sans hésiter : c'est [[Ninweh|Nīnəwéh]] (*Jonas* 1:2).
+==L'ONT laisse les trois ouvertes.== Dans le livre de [[Yonah|Yōnāh]], l'expression « la grande ville » reviendra, et cette fois sans hésiter : c'est [[Ninweh|Nīnəwéh]] (*Jonas* 1:2).
 
 ## Voir aussi
 

@@ -7,7 +7,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yahōʾél* / יַהוֹאֵל). Deux noms divins posés l'un contre l'autre : ==Yaho==, une forme courte de **YHWH**, et ==**ʾÉl**==.
 

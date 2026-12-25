@@ -18,7 +18,7 @@ Et la *Genèse* dit de quoi il cesse : « *de toute son œuvre, qu'il avait fai
 
 ## Et le repos ?
 
-Il est là aussi, mais il est dit avec d'autres verbes. *Exode* 20:11 emploie *nūaḥ*, se poser : « *et il se posa le septième jour* » (*wa-yānaḥ* / וַיָּנַח). Et *Exode* 31:17 va plus loin : « *le septième jour, il* shāvath*, et il reprit souffle* » (*shāvath wa-yinnāfash* / שָׁבַת וַיִּנָּפַשׁ).
+Il est là aussi, mais il est dit avec d'autres verbes. *Exode* 20:11 emploie *nūaḥ*, se poser : « *et il se posa le septième jour* » (*wa-yānaḥ* / וַיָּנַח). Et *Exode* 31:17 va plus loin : « *le septième jour, il* shāvath, *et il reprit souffle* » (*shāvath wa-yinnāfash* / שָׁבַת וַיִּנָּפַשׁ).
 
 Ce dernier verbe est de la famille de **nèfèsh**. *Exode* 23:12 l'emploie pour le fils de la servante et pour l'étranger, qui reprennent souffle ce jour-là. ==Le texte ose donc le même mot pour **YHWH** et pour ceux qui peinent.== Il ne dit pas qu'il était épuisé. Il ne cache pas non plus l'image.
 
@@ -26,7 +26,7 @@ Ce dernier verbe est de la famille de **nèfèsh**. *Exode* 23:12 l'emploie pour
 
 Regarde où l'on en est du récit. Les domaines sont séparés, les luminaires posés, chaque lieu a ses habitants. Tout fonctionne. Que fait-on quand une maison est prête ? On s'y installe.
 
-C'est la lecture de John Walton, un spécialiste du Proche-Orient ancien. Pour lui, un dieu se repose dans un temple, et là seulement : le septième jour, **ʾĔlohīm** s'installe dans le sien. Un psaume va dans ce sens. **YHWH** y dit de Tsiyyōn : « *c'est ici mon lieu de repos, pour toujours ; ici je siégerai* » (*zoʾth mənūḥāthī* / זֹאת מְנוּחָתִי), *Psaumes* 132:14. Son repos, c'est son siège.
+C'est la lecture de John Walton, un spécialiste du Proche-Orient ancien. Pour lui, un dieu se repose dans un temple, et là seulement : le septième jour, **ʾĔlohīm** s'installe dans le sien. Un psaume va dans ce sens. **YHWH** y dit de [[Tsiyyon|Tsiyyōn]] : « *c'est ici mon lieu de repos, pour toujours ; ici je siégerai* » (*zoʾth mənūḥāthī* / זֹאת מְנוּחָתִי), *Psaumes* 132:14. Son repos, c'est son siège.
 
 D'autres ne suivent pas Walton. Ronald Huggins fait remarquer que *Genèse* 2:1-3 ne nomme aucun temple, et que le repos s'y comprend par le travail qui précède. L'ONT penche pour la première lecture, et ==le texte ne tranche pas==.
 

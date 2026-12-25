@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-*Zèřaʿ* (זֶרַע), c'est ==la semence==. Le mot vient de *zāřaʿ*, semer, et il nomme d'abord ce qu'on jette dans la terre. « *Voici pour vous de la semence, et vous sèmerez le sol* » (*hé lākhèm zèřaʿ* / הֵא לָכֶם זֶרַע), dit Yōséf aux gens affamés de [[Mitsrayim|Mitsřayim]] (Genèse 47:23).
+*Zèřaʿ* (זֶרַע), c'est ==la semence==. Le mot vient de *zāřaʿ*, semer, et il nomme d'abord ce qu'on jette dans la terre. « *Voici pour vous de la semence, et vous sèmerez le sol* » (*hé lākhèm zèřaʿ* / הֵא לָכֶם זֶרַע), dit [[Yosef-fils-de-Yaʿaqov|Yōséf]] aux gens affamés de [[Mitsrayim|Mitsřayim]] (Genèse 47:23).
 
 À partir de là, il s'élargit. Il peut dire :
 
@@ -35,7 +35,7 @@ Les années passent. Il finit par se plaindre : « *Tu ne m'as pas donné de* z
 
 *Zèřaʿ* ne se met presque jamais au pluriel. On dit « la semence » pour un grain ou pour tout un sac, et de même pour les enfants.
 
-Il peut donc désigner ==un seul fils==. À la naissance de [[Shet|Shéth]], sa mère dit : « **ʾĔlohīm** *m'a accordé un autre* zèřaʿ *à la place de Hèvèl* » (Genèse 4:25). Il peut aussi désigner ==un peuple aussi nombreux que la poussière== (Genèse 13:16). Pour savoir, il faut lire la phrase.
+Il peut donc désigner ==un seul fils==. À la naissance de [[Shet|Shéth]], sa mère dit : « **ʾĔlohīm** *m'a accordé un autre* zèřaʿ *à la place de [[Hevel|Hèvèl]]* » (Genèse 4:25). Il peut aussi désigner ==un peuple aussi nombreux que la poussière== (Genèse 13:16). Pour savoir, il faut lire la phrase.
 
 ## D'où nous le savons
 

@@ -9,15 +9,15 @@
 
 ## Un peuple qu'on frappe en passant
 
-(*ha-zūzīm* / הַזּוּזִים). Des rois venus de l'est descendent vers le midi, à l'orient du Yařdén, et frappent tout ce qui se trouve sur leur route. Le texte compte les coups : les **řəfāʾīm** à [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==les Zūzīm à [[Ham|Hām]]==, les [[ʾEmim|ʾÉmīm]] à [[Shaweh-Qiryatayim|Shāwéh Qiřyāthāyim]], puis les [[Ḥorim|Ḥořīm]] dans la montagne (Genèse 14:5-6).
+(*ha-zūzīm* / הַזּוּזִים). Des rois venus de l'orient descendent vers le midi, à l'orient du [[Yarden|Yařdén]], et frappent tout ce qui se trouve sur leur route. Le texte compte les coups : les **řəfāʾīm** à [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==les Zūzīm à [[Ham|Hām]]==, les [[ʾEmim|ʾÉmīm]] à [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], puis les [[Ḥorim|Ḥořīm]] dans la montagne (Genèse 14:5-6).
 
-Ces quatre noms ont un point commun. Ce sont, dans le souvenir de Yisřāʾél, ==les habitants d'avant== : ceux qui tenaient ces terres quand ʿAmmōn, Moʾāv et ʾÈdōm n'y étaient pas encore. La guerre des rois traverse un monde plus vieux que celui des lecteurs.
+Ces quatre noms ont un point commun. Ce sont, dans le souvenir de [[Yisraʾel|Yisřāʾél]], ==les habitants d'avant== : ceux qui tenaient ces terres quand [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]] et [[ʾEdom|ʾĔdōm]] n'y étaient pas encore. La guerre des rois traverse un monde plus vieux que celui des lecteurs.
 
 ## Un seul verset, et peut-être un autre nom
 
-On ne lit ==Zūzīm== nulle part ailleurs. Mais un autre livre parle d'un peuple au nom presque semblable, au même endroit : les ==Zamzummīm==. C'est ainsi, dit-il, que les ʿAmmonīm appelaient les **řəfāʾīm** qui habitaient là avant eux, « *un peuple grand, nombreux, de haute taille* » (Deutéronome 2:20-21).
+On ne lit ==Zūzīm== nulle part ailleurs. Mais un autre livre parle d'un peuple au nom presque semblable, au même endroit : les [[Zamzummim|Zamzummīm]]. C'est ainsi, dit-il, que les [[ʿAmmon|ʿAmmonīm]] appelaient les **řəfāʾīm** qui habitaient là avant eux, « *un peuple grand, nombreux, de haute taille* » (Deutéronome 2:20-21).
 
-Est-ce le même peuple ? On le pense depuis longtemps. Un rouleau trouvé à Qumrān, qui raconte la même guerre en araméen, écrit déjà « les Zumzamim, qui étaient en ʿAmmōn », là où *Genèse* 14 a ==Zūzīm==. Mais c'est peut-être une explication, et non un souvenir.
+Est-ce le même peuple ? On le pense depuis longtemps. Un rouleau trouvé à Qumrān, qui raconte la même guerre en araméen, écrit déjà « les Zumzamim, qui étaient en [[ʿAmmon|ʿAmmōn]] », là où *Genèse* 14 a ==Zūzīm==. Mais c'est peut-être une explication, et non un souvenir.
 
 ## Ce que le nom veut dire
 
@@ -42,16 +42,4 @@ Zūzīm
 
 2104 · זוּזִים
 
-==Forme dérivée, et non attestée.== Le témoin n'écrit ce gentilé
-==qu'à l'article== — `הַזּוּזִים` à *Bə-řéʾshīth 14:5* et partout ailleurs. La forme de
-dictionnaire est donc ==reconstruite==, non relevée, et la fiche le déclare
-plutôt que de le taire. Le précédent est celui de **ḥuqqāh**, dont aucun
-verset ne porte la forme de base.
-
-==Ce qui a été ôté, et selon quelle règle.== L'article hébreu redouble la
-première consonne du mot qu'il porte. On retire donc ce point — ==sauf sur
-ב ג ד כ פ ת==, qui le porteraient de toute façon en tête de mot. Mesurée sur
-les 1482 paires que le témoin écrit des deux façons, cette règle atteint
-==82,3 %== ; sur les seuls gentilés, ==70,3 %==. ==C'est la pire catégorie du
-corpus==, et c'est pourquoi chaque forme est ici vérifiée une à une plutôt que
-dérivée en masse.
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַזּוּזִים, en *Genèse* 14:5 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.

@@ -7,9 +7,9 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*Nāḥōř* / נָחוֹר). ==Le sens du nom est obscur.== On y entend une racine rare qui dit ==le souffle bruyant des chevaux== : *Jérémie* 8:16 parle du « *naḥřath* de ses chevaux », leur ébrouement, qu'on entend depuis Dān. Le lien avec cet homme n'est pas établi, et le texte n'explique rien.
+(*Nāḥōř* / נָחוֹר). ==Le sens du nom est obscur.== On y entend une racine rare qui dit ==le souffle bruyant des chevaux== : *Jérémie* 8:16 parle du « *naḥřath* de ses chevaux », leur ébrouement, qu'on entend depuis [[Dan|Dān]]. Le lien avec cet homme n'est pas établi, et le texte n'explique rien.
 
 Ce nom était déjà celui de son grand-père, [[Naḥor-fils-de-Serug|Nāḥōř]], fils de [[Serug|Səřūg]] (*Genèse* 11:22-26). Le petit-fils l'a reçu.
 
@@ -17,15 +17,15 @@ Ce nom était déjà celui de son grand-père, [[Naḥor-fils-de-Serug|Nāḥō�
 
 [[Tèřaḥ]] quitte [[ʾŪř Kasdīm]]. Le texte nomme ceux qu'il emmène : [[ʾAvřām]], [[Lōt]], [[Sarai|Sāřay]] (*Genèse* 11:31). ==Nāḥōř n'est pas dans la phrase.==
 
-Il ne disparaît pas pour autant. Il a pris pour **ʾishshāh** sa nièce [[Milkāh]], et la nouvelle arrive un jour chez son frère : elle lui a donné huit fils (*Genèse* 22:20-23). L'un d'eux, Bəthūʾél, est le père de Řivqāh.
+Il ne disparaît pas pour autant. Il a pris pour **ʾishshāh** sa nièce [[Milkāh]], et la nouvelle arrive un jour chez son frère : elle lui a donné huit fils (*Genèse* 22:20-23). L'un d'eux, [[Betuʾel|Bəthūʾél]], est le père de [[Rivqah|Řivqāh]].
 
-Alors on revient vers lui. Le serviteur d'[[ʾAvřāhām]] charge dix chameaux et part pour « *la ville de Nāḥōř* », chercher une **ʾishshāh** pour Yitsḥāq (*Genèse* 24:10). Plus tard, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] demande à des bergers : « *connaissez-vous Lāvān, fils de Nāḥōř ?* » (*Genèse* 29:5).
+Alors on revient vers lui. Le serviteur d'[[ʾAvřāhām]] charge dix chameaux et part pour « *la ville de Nāḥōř* », chercher une **ʾishshāh** pour [[Yitsḥaq|Yitsḥāq]] (*Genèse* 24:10). Plus tard, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] demande à des bergers : « *connaissez-vous [[Lavan|Lāvān]], fils de Nāḥōř ?* » (*Genèse* 29:5).
 
 ==La maison qui n'est pas venue devient celle où l'on va chercher les épouses.==
 
 ## Le dieu de Nāḥōř
 
-Les deux branches ne se confondent pas. Quand Lāvān et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] font alliance, chacun a son garant : « *le Dieu d'[[ʾAvřāhām]] et le dieu de Nāḥōř* » (*Genèse* 31:53). Et *Josué* 24:2 le dit sans détour : au-delà du fleuve, les pères « *servaient d'autres **ʾĕlohīm*** ».
+Les deux branches ne se confondent pas. Quand [[Lavan|Lāvān]] et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] font alliance, chacun a son garant : « *le Dieu d'[[ʾAvřāhām]] et le dieu de Nāḥōř* » (*Genèse* 31:53). Et *Josué* 24:2 le dit sans détour : au-delà du fleuve, les pères « *servaient d'autres **ʾĕlohīm*** ».
 
 ## Une ville du même nom
 
@@ -34,6 +34,12 @@ Une ville nommée *Naḫur* a vraiment existé, dans la région de [[Ḥāřān]
 ## Voir aussi
 
 Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Hāřān]] ses frères, [[Milkāh]] son **ʾishshāh**. Son grand-père, du même nom : [[Naḥor-fils-de-Serug|Nāḥōř]].
+
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Naḥor-fils-de-Serug|Nāḥōř, fils de Səřūg]]
 
 ## D'où nous le savons
 
@@ -46,4 +52,4 @@ Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Hāřān]] ses frère
 
 — · נָחוֹר
 
-Le texte hébreu donne un seul numéro au nom, 5152, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.
+Les dictionnaires donnent un seul numéro à ce nom, 5152, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.

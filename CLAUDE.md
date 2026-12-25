@@ -2782,9 +2782,27 @@ devant un lieu (`# Shaʾul de Tarsos`). Le fichier, lui, garde la clé.
 
 **Ce qui en découle.**
 
-- ==Une personne n'a de fiche que si un lien la touche.== Un porteur que le
-  corpus ne fait pas paraître n'en reçoit pas ; la fiche d'un autre peut le
-  nommer en une phrase.
+- ==Chaque personne de la Bible a sa fiche, sans exception==, décision de
+  l'auteur du 23 décembre 2026 : *« je veux une fiche pour chaque personne, sans
+  exception »*. Elle remplace la règle qui n'en donnait qu'aux noms touchés par
+  un lien. Même celui dont le texte ne dit que le nom en a une, courte, qui dit
+  ce que le texte donne et où il se tait.
+- ==Une personne que le texte montre sans la nommer a sa fiche== — la femme de
+  Lōt, la Samaritaine. Son titre dit qui elle est, sa Source s'écrit
+  `— · *(le texte ne donne pas son nom)*`, et elle n'a pas de rubrique
+  Prononciation. Un nom qu'un texte plus tardif lui donne se cite avec sa source.
+- ==Quand l'hébreu nomme quelqu'un autrement, il a sa propre fiche.== Les listes
+  savantes rangent Shéshbatstsař sous Zəřubbāvèl et Bədān sous Bāřāq ; le texte
+  ne le fait pas, l'ONT non plus (§4.11). La fiche présente le rapprochement et
+  ne le tranche pas.
+- ==La carte des personnes dit qui est qui, mot par mot== :
+  `sources/personnes/he-wlc/<Livre>.json`. Elle l'emporte sur le numéro de
+  Strong, qui numérote un nom et non une personne. Un nom de peuple (« les
+  Ləwiyyīm ») n'ouvre pas la fiche de l'ancêtre, et *Ésaïe* 7:14 n'ouvre pas celle
+  de Yéshūaʿ : l'hébreu ne fait pas ce lien.
+- ==Le nom d'un fichier de personne porte une majuscule==, et ne diffère jamais
+  d'une autre clé par la seule casse : sur un Mac, `Malkah.md` et `malkah.md` sont
+  un seul fichier. `scripts/verifier-les-personnes.py` le garde.
 - ==Un numéro de Strong ne va qu'à une seule fiche, et seulement si elle est
   juste partout où le lecteur touche le nom.== Le témoin numérote le nom, non la
   personne. Quand le corpus écrit fait paraître les deux porteurs dans le texte
@@ -2800,6 +2818,26 @@ devant un lieu (`# Shaʾul de Tarsos`). Le fichier, lui, garde la clé.
   les savants s'explique dans le corps de la fiche, jamais en tête.
 - ==Un homme qui porte deux formes de son nom== n'a qu'une fiche, et les liens
   de l'autre forme s'écrivent `[[Clé|autre forme]]`.
+
+#### Chaque nom s'ouvre, et le titre dit `## Le **Shém**` — 24 décembre 2026
+
+**Décisions de l'auteur.** *« attention à bien mettre chaque prénom en
+shemot »*, puis *« vérifie tous les noms qui devraient s'ouvrir et qui ne
+s'ouvrent pas »* : ==tout nom propre qui a sa fiche est un lien, à chaque
+emploi==, dans les unités comme dans les fiches, et non à la première
+occurrence seulement. Le lecteur touche le nom là où il le lit.
+
+- ==Le nom de la fiche elle-même reste nu== : un lien vers la page qu'on lit
+  n'ouvre rien.
+- ==Entre plusieurs porteurs, on lit le passage== : le lien mène à la personne
+  ou au lieu dont la phrase parle, `[[Shaʾul-de-Tarsos|Shāʾūl]]`. Un nom qu'on
+  ne sait pas attribuer reste nu ; un lien faux envoie le lecteur ailleurs sans
+  le dire.
+- ==Un nom sans fiche en demande une==, personne ou lieu.
+- ==Un titre de livre en italique n'est pas un nom de personne== : *Yōnāh* le
+  livre ne mène pas à la fiche de Yōnāh.
+- ==La rubrique qui explique un nom s'intitule `## Le **Shém**`==, avec la
+  majuscule et le jeton : le mot est touchable jusque dans le titre.
 
 #### Une fiche de Shem n'est jamais finie
 

@@ -7,9 +7,9 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*Nāḥōř* / נָחוֹר). ==Le sens du nom est obscur.== On y entend une racine rare qui dit ==le souffle bruyant des chevaux== : *Jérémie* 8:16 parle du « *naḥřath* de ses chevaux », leur ébrouement, qu'on entend depuis Dān. Le lien avec cet homme n'est pas établi, et le texte n'explique rien.
+(*Nāḥōř* / נָחוֹר). ==Le sens du nom est obscur.== On y entend une racine rare qui dit ==le souffle bruyant des chevaux== : *Jérémie* 8:16 parle du « *naḥřath* de ses chevaux », leur ébrouement, qu'on entend depuis [[Dan|Dān]]. Le lien avec cet homme n'est pas établi, et le texte n'explique rien.
 
 ## Le grand-père
 
@@ -25,6 +25,12 @@ Il ne fait rien d'autre dans le récit : il naît, il engendre, il vit. Mais son
 
 Sa ligne : [[Serug|Səřūg]] son père, [[Tèřaḥ]] son fils, puis [[ʾAvřām]]. Son petit-fils, du même nom : [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Naḥor-fils-de-Teraḥ|Nāḥōř, fils de Tèřaḥ]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix-huit fois, pour les deux hommes.
@@ -35,4 +41,4 @@ Sa ligne : [[Serug|Səřūg]] son père, [[Tèřaḥ]] son fils, puis [[ʾAvřā
 
 — · נָחוֹר
 
-Le texte hébreu donne un seul numéro au nom, 5152, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.
+Les dictionnaires donnent un seul numéro à ce nom, 5152, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.

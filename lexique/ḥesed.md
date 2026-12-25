@@ -10,9 +10,9 @@
 
 ## Ce que le mot dit
 
-Dāwid est devenu roi. Son ami Yəhōnāthān est mort depuis des années, et la famille de cet ami est celle de son ancien ennemi. Personne ne lui demande rien. Pourtant il pose la question : « *reste-t-il encore quelqu'un de la maison de Shāʾūl, que je fasse avec lui du ḥèsèd, à cause de Yəhōnāthān ?* » (2 Samuel 9:1).
+[[Dawid|Dāwid]] est devenu roi. Son ami [[Yehonatan|Yəhōnāthān]] est mort depuis des années, et la famille de cet ami est celle de son ancien ennemi. Personne ne lui demande rien. Pourtant il pose la question : « *reste-t-il encore quelqu'un de la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]], que je fasse avec lui du ḥèsèd, à cause de [[Yehonatan|Yəhōnāthān]] ?* » (2 Samuel 9:1).
 
-On trouve un fils, infirme des deux pieds. Dāwid lui rend les terres de sa famille et le fait manger à sa table tous les jours. Il y avait une promesse : autrefois, Yəhōnāthān lui avait demandé de ne jamais retirer son ḥèsèd à sa maison (1 Samuel 20:15).
+On trouve un fils, infirme des deux pieds. [[Dawid|Dāwid]] lui rend les terres de sa famille et le fait manger à sa table tous les jours. Il y avait une promesse : autrefois, [[Yehonatan|Yəhōnāthān]] lui avait demandé de ne jamais retirer son ḥèsèd à sa maison (1 Samuel 20:15).
 
 Voilà le ==ḥèsèd== (*ḥèsèd* / חֶסֶד) : ==faire du bien à quelqu'un à qui l'on tient, et ne pas cesser==.
 
@@ -20,7 +20,7 @@ Voilà le ==ḥèsèd== (*ḥèsèd* / חֶסֶד) : ==faire du bien à quelqu'u
 
 En hébreu, on ne dit pas surtout qu'on ressent du ḥèsèd. On dit qu'on le ==fait==, et qu'on le fait ==avec== quelqu'un. Il suppose un lien : la famille, l'amitié, l'hospitalité, un serment, une **bəřīth**.
 
-Celui qui en a reçu est censé en rendre. Řāḥāv a caché les deux envoyés sur son toit, et elle leur demande aussitôt de jurer : « *j'ai fait avec vous du ḥèsèd ; vous aussi, faites-en avec la maison de mon père* » (Josué 2:12).
+Celui qui en a reçu est censé en rendre. [[Raḥav|Řāḥāv]] a caché les deux envoyés sur son toit, et elle leur demande aussitôt de jurer : « *j'ai fait avec vous du ḥèsèd ; vous aussi, faites-en avec la maison de mon père* » (Josué 2:12).
 
 ## Pourquoi nos mots manquent
 
@@ -34,7 +34,7 @@ Le mot est le même pour **YHWH** et pour les hommes.
 
 « *Car son **Ḥèsèd** est **lə-ʿōlām*** » : ce refrain revient 42 fois dans la Bible, et le psaume 136 le répète à chacun de ses versets. Plus loin que l'œil ne porte, il tient encore.
 
-Et Noʿŏmī, veuve, sans fils, dit à ses deux belles-filles : « *que **YHWH** fasse avec vous du ḥèsèd, comme vous en avez fait avec les morts et avec moi* » (Ruth 1:8). ==Elle demande à **YHWH** de faire ce que deux jeunes veuves ont déjà fait.==
+Et [[Naʿomi|Noʿŏmī]], veuve, sans fils, dit à ses deux belles-filles : « *que **YHWH** fasse avec vous du ḥèsèd, comme vous en avez fait avec les morts et avec moi* » (Ruth 1:8). ==Elle demande à **YHWH** de faire ce que deux jeunes veuves ont déjà fait.==
 
 ## La première fois
 

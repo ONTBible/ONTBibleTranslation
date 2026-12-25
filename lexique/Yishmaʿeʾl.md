@@ -1,4 +1,4 @@
-# Yishmāʿéʾl
+# Yishmāʿéʾl, fils d'ʾAvřāhām
 
 ## Prononciation
 
@@ -8,9 +8,9 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
-De *shāmaʿ* (*shāmaʿ* / שָׁמַע) — ==entendre== — et d'**ʾÉl**. ==**ʾÉl** entend==. C'est un **shém** théophore, c'est-à-dire un nom qui porte celui de Dieu. On l'a retrouvé aussi dans des inscriptions d'Arabie du sud. Et il est donné avant la naissance : ==l'existence même de cet enfant dira un acte de **YHWH**==.
+De *shāmaʿ* (*shāmaʿ* / שָׁמַע) — ==entendre== — et d'**ʾÉl**. ==**ʾÉl** entend==. C'est un **shém** théophore, c'est-à-dire un nom qui porte celui de Dieu. On l'a retrouvé aussi dans des inscriptions d'Arabie méridionale. Et il est donné avant la naissance : ==l'existence même de cet enfant dira un acte de **YHWH**==.
 
 ## Ce que le corpus en fait
 
@@ -22,15 +22,25 @@ Le récit rejoue ce nom deux fois. [[ʾAvřāhām]] plaide pour lui, et **ʾĔlo
 
 Le **malʾākh** annonce aussi ce qu'il sera : ==un onagre d'homme==, sa main contre tous et la main de tous contre lui, et il demeurera ==à la face de tous ses frères== (*Genèse* 16:12). L'onagre est l'âne sauvage du désert, celui que personne n'attelle. Le texte ne le condamne pas : il décrit une liberté rétive. « À la face de » laisse deux lectures ouvertes : en vis-à-vis, ou contre eux.
 
-[[ʾAvřāhām]] le circoncit à treize ans, le jour même où il l'est aussi (*Genèse* 17:25-26). Et c'est avec [[Yitsḥāq]] qu'il enterrera son père, dans la grotte de Makhpélāh (*Genèse* 25:9). Les deux frères sont là, côte à côte.
+[[ʾAvřāhām]] le circoncit à treize ans, le jour même où il l'est aussi (*Genèse* 17:25-26). Et c'est avec [[Yitsḥāq]] qu'il enterrera son père, dans la grotte de [[Makhpelah|Makhpélāh]] (*Genèse* 25:9). Les deux frères sont là, côte à côte.
 
-D'autres hommes porteront ce **shém**. L'un d'eux tue Gədalyāhū, le gouverneur laissé par [[Bāvèl]] (*Jérémie* 41:2).
+D'autres hommes porteront ce **shém**. L'un d'eux tue [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], le gouverneur laissé par [[Bāvèl]] (*Jérémie* 41:2).
 
 ## Voir aussi
 
 Sa maison : [[Hāgāř]] sa mère, [[ʾAvřāhām]] son père, [[Sarai|Sāřay]] la maîtresse de sa mère, [[Yitsḥāq]] son frère.
 
 Où il est nommé : près du puits de [[Beʾer-laḥai-roʾi|Bəʾéř laḥay řoʾī]], dans le désert de [[Shūř]].
+
+## Le même nom
+
+Cinq autres personnes le portent.
+
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl, fils d'ʾĀtsél]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, fils de Nəthanyāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, fils de Yəhōḥānān]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl, kohén de la famille de Pashḥūř]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, père de Zəvadyāhū]]
 
 ## D'où nous le savons
 
@@ -39,4 +49,6 @@ Où il est nommé : près du puits de [[Beʾer-laḥai-roʾi|Bəʾéř laḥay �
 
 ## Source
 
-3458 · יִשְׁמָעֵאל
+— · יִשְׁמָעֵאל
+
+Plusieurs personnes portent ce nom ; le numéro 3458 est le leur à toutes.

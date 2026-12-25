@@ -168,6 +168,13 @@ jobs:
           cd ONTBibleTranslation
           python3 scripts/verifier-les-textes-lus.py
 
+      # Une clé sans fiche, ou une liste décalée d'un mot, ouvrirait la fiche
+      # d'un autre sans que rien ne le dise.
+      - name: La carte des personnes tient
+        run: |
+          cd ONTBibleTranslation
+          python3 scripts/verifier-les-personnes.py
+
       # Une valeur recopiée qu'aucun contrôle ne rapproche de sa source finit
       # toujours par diverger. Ce pas la rapproche.
       - name: La propagation suit ce que le pipeline lit

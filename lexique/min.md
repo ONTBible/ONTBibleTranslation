@@ -20,7 +20,7 @@ Ainsi pour l'**ʾèřèts**, à qui il est demandé de « *faire sortir du viva
 
 Ce n'est pas un mot de savant. Le texte ne classe pas, il ne se demande pas qui descend de qui. Il dit que le vivant arrive en ordre, chacun reconnaissable.
 
-On pense aux jours d'avant, quand **ʾĔlohīm** sépare la lumière de l'obscurité et les eaux des eaux. Le verbe *bādal*, séparer, n'est pas dans ces versets-là. Mais la Torah le joint plus tard au même refrain. Après une longue liste d'animaux « *selon leur sorte* », elle conclut que cette loi est faite « *pour séparer* » (*lə-havdīl*) ce qui est **tāhōř** de ce qui ne l'est pas (Lévitique 11:46-47).
+On pense aux jours d'avant, quand **ʾĔlohīm** sépare la lumière de l'obscurité et les eaux des eaux. Le verbe *bādal*, séparer, n'est pas dans ces versets-là. Mais la *Tōřāh* le joint plus tard au même refrain. Après une longue liste d'animaux « *selon leur sorte* », elle conclut que cette loi est faite « *pour séparer* » (*lə-havdīl*) ce qui est **tāhōř** de ce qui ne l'est pas (Lévitique 11:46-47).
 
 ## Dans l'arche aussi
 
@@ -30,7 +30,7 @@ Tout va se mélanger, l'eau d'en haut et l'eau d'en bas. Les vivants, eux, embar
 
 ## À table, et dans les champs
 
-Les listes d'animaux permis et défendus reprennent le mot pour les oiseaux et les criquets : tel faucon « *et sa sorte* », telle sauterelle « *et sa sorte* » (Lévitique 11:14 et 11:22). Yəḥèzqéʾl s'en sert pour les poissons d'une mer Morte guérie, aussi variés que ceux de la Grande Mer (Ézéchiel 47:10).
+Les listes d'animaux permis et défendus reprennent le mot pour les oiseaux et les criquets : tel faucon « *et sa sorte* », telle sauterelle « *et sa sorte* » (Lévitique 11:14 et 11:22). [[Yeḥezqeʾl|Yəḥèzqéʾl]] s'en sert pour les poissons d'une mer Morte guérie, aussi variés que ceux de la Grande Mer (Ézéchiel 47:10).
 
 Une loi voisine demande de ne pas croiser deux espèces de bétail, ni de semer deux graines dans le même champ (Lévitique 19:19). Elle emploie un autre mot, *kilʾayim*, « deux ensemble ». Ramban, au treizième siècle, l'explique par notre refrain : chaque vivant a été fait *selon sa sorte*, et celui qui les croise change l'œuvre du commencement.
 

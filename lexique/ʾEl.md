@@ -10,9 +10,9 @@
 
 Vous allez d'Ougarit, sur la côte de Syrie, jusqu'à Babylone. Les langues changent, le mot reste presque le même : *ʾil* à Ougarit, *ilu* à Babylone, *ʾél* (*ʾÉl* / אֵל) en hébreu. ==Il veut dire « dieu ».== À Babylone, on le dit de n'importe quel dieu.
 
-À Ougarit, il est devenu aussi ==le nom de quelqu'un==. Les tablettes y montrent **ʾÉl** en vieux père à la barbe grise. On l'appelle « *père des dieux* » et « *créateur des créatures* ». Il a une compagne, ʾAthirat. Il préside le conseil des dieux, et c'est lui qui consent à ce qu'un autre règne.
+À Ougarit, il est devenu aussi ==le nom de quelqu'un==. Les tablettes y montrent **ʾÉl** en vieux père à la barbe grise. On l'appelle « *père des dieux* » et « *créateur des créatures* ». Il a une compagne, [[ʾAsherah|ʾAthirat]]. Il préside le conseil des dieux, et c'est lui qui consent à ce qu'un autre règne.
 
-==Le mot peut donc nommer une sorte d'être, ou un seul.== L'hébreu a hérité des deux emplois. Il dit *ʾÉl* du Dieu de Yisřāʾél, et il le dit aussi de la statue qu'un artisan vient de fondre (Ésaïe 44:10).
+==Le mot peut donc nommer une sorte d'être, ou un seul.== L'hébreu a hérité des deux emplois. Il dit *ʾÉl* du Dieu de [[Yisraʾel|Yisřāʾél]], et il le dit aussi de la statue qu'un artisan vient de fondre (Ésaïe 44:10).
 
 D'où vient le mot lui-même, personne ne le sait. On a proposé « être fort », « être en avant », « celui vers qui l'on tend ». Aucune de ces lectures ne s'est imposée.
 
@@ -28,7 +28,7 @@ Un texte qui aurait forgé son propre terme n'aurait rien pu faire de cette scè
 
 ## **ʾĔlohīm**, et pourquoi ce n'est pas la même chose
 
-**ʾĔlohīm** a la forme d'un pluriel, et le texte l'accorde le plus souvent au singulier quand il parle du Dieu de Yisřāʾél. Son singulier est *ʾĕlōah*, et non *ʾÉl*. Les deux mots se ressemblent ; on discute encore pour savoir s'ils sortent de la même racine.
+**ʾĔlohīm** a la forme d'un pluriel, et le texte l'accorde le plus souvent au singulier quand il parle du Dieu de [[Yisraʾel|Yisřāʾél]]. Son singulier est *ʾĕlōah*, et non *ʾÉl*. Les deux mots se ressemblent ; on discute encore pour savoir s'ils sortent de la même racine.
 
 Ils ne vivent pas aux mêmes endroits. *ʾÉl* paraît 245 fois. Il aime la poésie : 77 fois dans les *Psaumes*, 56 fois dans *Job*. Dans le récit, il vient presque toujours avec un mot qui le précise : **ʾÉl ʿÈlyōn**, **ʾÉl Shadday**, **ʾÉl Řŏʾī**. **ʾĔlohīm** est le mot de tous les jours.
 
@@ -36,11 +36,7 @@ Ils ne vivent pas aux mêmes endroits. *ʾÉl* paraît 245 fois. Il aime la poé
 
 *ʾÉl* vit surtout dans les **shémōth**. Un nom qui porte celui d'un dieu est souvent une phrase courte :
 
-[[Mīkhāʾél]] — ==qui est comme **ʾÉl**== ? Une question, pas une affirmation, et elle attend qu'on réponde « personne ».
-[[Řāfāʾél]] — ==**ʾÉl** guérit==.
-[[Yishmāʿéʾl]] — ==**ʾÉl** entend==, et le récit de [[Hāgāř]] au désert le prouve avant même que l'enfant naisse.
-[[Bařaqel]] — ==éclair d'**ʾÉl**==, et c'est un père de **gibbarayaʾ** qui le porte.
-[[Bet-ʾEl|Béth-ʾÉl]] — ==maison d'**ʾÉl**==, un lieu et non une personne.
+[[Mīkhāʾél]] — ==qui est comme **ʾÉl**== ? Une question, pas une affirmation, et elle attend qu'on réponde « personne ». [[Řāfāʾél]] — ==**ʾÉl** guérit==. [[Yishmāʿéʾl]] — ==**ʾÉl** entend==, et le récit de [[Hāgāř]] au désert le prouve avant même que l'enfant naisse. [[Bařaqel]] — ==éclair d'**ʾÉl**==, et c'est un père de **gibbarayaʾ** qui le porte. [[Bet-ʾEl|Béth-ʾÉl]] — ==maison d'**ʾÉl**==, un lieu et non une personne.
 
 Chaque fois qu'on appelle quelqu'un par son nom dans ces récits, ==on énonce une phrase sur **ʾÉl** sans y penser==. Un peuple entier porte dans ses noms propres la mémoire de ce qu'il croit — et le porte assez bas dans la langue pour ne plus l'entendre, comme nous ne pensons pas à la lumière en disant Clara.
 

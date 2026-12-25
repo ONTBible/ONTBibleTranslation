@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Mamřéʾ* / מַמְרֵא). ==On ne sait pas ce que le nom veut dire.== Le texte ne l'explique pas, et les dictionnaires non plus.
 
@@ -18,7 +18,7 @@ Il dit d'abord ==un homme== : Mamřéʾ l'[[ʾEmori|ʾĕmořī]], frère d'[[ʾE
 
 *ʾÉlōn* est un grand arbre, chêne ou térébinthe : on hésite. Les Grecs ont traduit par « le chêne ».
 
-Ces arbres-là servent de repère, et souvent on s'y tient devant **YHWH**. À Shəkhèm déjà, ʾAvřām s'était arrêté près d'un *ʾélōn* (Genèse 12:6). À ==Mamřéʾ==, il dresse sa tente et bâtit un autel (Genèse 13:18).
+Ces arbres-là servent de repère, et souvent on s'y tient devant **YHWH**. À [[Shekhem|Shəkhèm]] déjà, [[ʾAvram|ʾAvřām]] s'était arrêté près d'un *ʾélōn* (Genèse 12:6). À ==Mamřéʾ==, il dresse sa tente et bâtit un autel (Genèse 13:18).
 
 ## Ce qui s'y passe
 
@@ -26,17 +26,17 @@ Ces arbres-là servent de repère, et souvent on s'y tient devant **YHWH**. À S
 
 C'est là que la promesse d'un fils est dite à voix haute, et que [[Sarah|Sāřāh]] rit derrière l'entrée. C'est de là qu'il les raccompagne sur le chemin de [[Sedom|Sədom]]. En route, il reste debout devant **YHWH** et discute le **mishpāt** de la ville, de cinquante **tsaddīqīm** jusqu'à dix.
 
-Plus tard, le lieu devient une adresse. Le champ et la grotte où il enterre Sāřāh sont « *en face de Mamřéʾ, c'est [[Ḥevron|Ḥèvřōn]]* » (Genèse 23:19). Yitsḥāq y finit ses jours (Genèse 35:27).
+Plus tard, le lieu devient une adresse. Le champ et la grotte où il enterre [[Sarah|Sāřāh]] sont « *en face de Mamřéʾ, c'est [[Ḥevron|Ḥèvřōn]]* » (Genèse 23:19). [[Yitsḥaq|Yitsḥāq]] y finit ses jours (Genèse 35:27).
 
 ## L'arbre qu'on est venu voir
 
-On a longtemps montré cet arbre. Au premier siècle, l'historien Josèphe parle d'un térébinthe énorme, à six stades de Ḥèvřōn : on le disait là depuis la création du monde.
+On a longtemps montré cet arbre. Au premier siècle, l'historien Josèphe parle d'un térébinthe énorme, à six stades de [[Ḥevron|Ḥèvřōn]] : on le disait là depuis la création du monde.
 
-Vers 325, l'empereur Constantin apprend que des gens de plusieurs cultes y sacrifient. Il fait détruire l'autel et bâtir une église. Le lieu s'appelle aujourd'hui Ramat al-Khalil, au nord de la ville, et on le fouille encore.
+Vers 325, l'empereur Constantin apprend que des gens de plusieurs cultes y sacrifient. Il fait détruire l'autel et bâtir une église. Le lieu s'appelle aujourd'hui Ramat al-Khalil, au septentrion de la ville, et on le fouille encore.
 
 ## Voir aussi
 
-[[Ḥevron|Ḥèvřōn]], la ville ; [[ʾEshkol|ʾÈshkol]] et [[ʿAner|ʿĀnéř]], ses frères ; [[Sedom|Sədom]], dont on parle ce jour-là.
+[[Ḥevron|Ḥèvřōn]], la ville ; [[ʾEshkol|ʾÈshkol]] et [[ʿAner|ʿĀnéř]], les frères de Mamréʾ ; [[Sedom|Sədom]], dont on parle ce jour-là.
 
 ## D'où nous le savons
 

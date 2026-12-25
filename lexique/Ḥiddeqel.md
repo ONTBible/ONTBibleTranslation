@@ -8,7 +8,7 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 *Ḥiddèqèl* (*Ḥiddèqèl* / חִדֶּקֶל) est ==le Tigre==, l'un des deux grands fleuves de Mésopotamie. Il coule sur près de 1 850 kilomètres.
 
@@ -18,13 +18,13 @@ Des sages juifs ont entendu dans le nom deux mots hébreux, *ḥad* et *qal*, «
 
 ## Le troisième fleuve
 
-> « *Le nom du troisième fleuve est Ḥiddèqèl : c'est lui qui va à l'orient d'ʾAshshūř.* » (*Genèse* 2:14)
+> « *Le nom du troisième fleuve est Ḥiddèqèl : c'est lui qui va à l'orient d'[[ʾAssur|ʾAshshūř]].* » (*Genèse* 2:14)
 
-C'est ici que le récit touche une terre que ses lecteurs connaissaient. Le premier fleuve entoure un pays lointain ; celui-ci longe ʾAshshūř, l'Assyrie. ==Le jardin se raconte avec des noms du monde réel==. L'hébreu peut aussi se lire « en face d'ʾAshshūř », et la Septante l'a compris ainsi.
+C'est ici que le récit touche une terre que ses lecteurs connaissaient. Le premier fleuve entoure un pays lointain ; celui-ci longe [[ʾAssur|ʾAshshūř]], l'Assyrie. ==Le jardin se raconte avec des noms du monde réel==. L'hébreu peut aussi se lire « en face d'[[ʾAssur|ʾAshshūř]] », et la Septante l'a compris ainsi.
 
 ## La vision au bord de l'eau
 
-Le nom ne revient qu'==une seule fois==, bien plus tard. Dāniyyéʾl est loin de son pays, dans l'empire des Perses. Il est en deuil depuis trois semaines, sans viande et sans vin.
+Le nom ne revient qu'==une seule fois==, bien plus tard. [[Daniyyeʾl|Dāniyyéʾl]] est loin de son pays, dans l'empire des Perses. Il est en deuil depuis trois semaines, sans viande et sans vin.
 
 > « *J'étais au bord du grand fleuve, c'est le Ḥiddèqèl. Je levai les yeux et je vis : un **ʾīsh** vêtu de lin.* » (*Daniel* 10:4-5)
 

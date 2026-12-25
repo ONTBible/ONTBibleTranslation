@@ -7,7 +7,7 @@
 - *g* : toujours dur, comme dans « gare ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Nègèv* / נֶגֶב) — ==la terre sèche==. En araméen et dans l'hébreu plus tardif, la même racine veut dire « sécher », « essuyer ».
 
@@ -17,7 +17,7 @@ C'est d'abord le nom d'un pays, le bas de la terre de [[Kenaʿan|Kənaʿan]], de
 
 [[ʾAvřāhām]] arrive par le haut du pays et descend, « *de campement en campement, vers le Nègèv* » (*Genèse* 12:9). La faim le pousse plus bas encore, jusqu'en [[Mitsřayim]]. Puis il remonte par le même chemin : le Nègèv, et de là [[Bet-ʾEl|Béth-ʾÉl]], où sa tente était au commencement (13:1-3).
 
-Mais il y revient, et il s'y installe entre [[Qādésh]] et Shūř (20:1). Son fils [[Yitsḥāq]] y habite aussi, et c'est là que [[Yitsḥāq]] verra arriver Rivqāh (24:62). ==La terre sèche n'est pas une terre vide.==
+Mais il y revient, et il s'y installe entre [[Qādésh]] et [[Shur|Shūř]] (20:1). Son fils [[Yitsḥāq]] y habite aussi, et c'est là que [[Yitsḥāq]] verra arriver [[Rivqah|Řivqāh]] (24:62). ==La terre sèche n'est pas une terre vide.==
 
 ## L'eau dans la terre sèche
 

@@ -21,7 +21,7 @@ Ce qui rend lisible ce qui suit. Les luminaires sont installés *dans* le *řāq
 
 Et c'est de là que le **mabbūl** vient pour moitié : les écluses des ==shāmayim== s'ouvrent (*Genèse* 7:11). L'eau qui était tenue en haut retombe, celle du *təhōm* remonte, et l'espace dégagé entre les deux cesse d'exister.
 
-Le jour où il inaugure le Bayith, Shəlomoh dit que « *les **shāmayim** et les **shāmayim** des **shāmayim** ne te contiennent pas* » (*1 Rois* 8:27). La phrase n'a de force que si le mot désigne un domaine réel, avec des bords, et non l'infini.
+Le jour où il inaugure le Bayith, [[Shelomoh|Shəlomoh]] dit que « *les **shāmayim** et les **shāmayim** des **shāmayim** ne te contiennent pas* » (*1 Rois* 8:27). La phrase n'a de force que si le mot désigne un domaine réel, avec des bords, et non l'infini.
 
 ## D'où nous le savons
 

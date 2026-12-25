@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřīḥō* / יְרִיחוֹ) — ==on ne sait pas d'où vient le nom==. Deux pistes se partagent les savants.
 
@@ -19,7 +19,7 @@ Les deux mots ont les mêmes lettres, dans un autre ordre. À l'oreille, le nom 
 
 ## Le vert au milieu du sel
 
-Imagine la descente. Tout est pierre et poussière, il fait de plus en plus chaud, et tu approches de la mer du Sel. Puis, au fond, ==une tache verte==.
+Imagine la descente. Tout est pierre et poussière, il fait de plus en plus chaud, et tu approches de la mer de Sel. Puis, au fond, ==une tache verte==.
 
 Une source sort de terre. Le corpus appelle l'endroit *ʿīř ha-təmāřīm*, ==« la ville des palmiers »== (*Deutéronome* 34:3). Josèphe, au premier siècle, en parle comme d'un lieu divin : des palmiers de toutes sortes, du miel, du baume, et un air si doux qu'on y porte du lin quand il neige dans le reste du pays.
 
@@ -29,15 +29,15 @@ Là où il y a une source, des hommes viennent vivre. Au tell es-Sultan, la butt
 
 Le peuple arrive de l'orient, et le [[Yařdén]] se traverse à des gués. En face, il y a Yəřīḥō, ses murs et sa porte, que l'on ferme le soir.
 
-Yəhōshuaʿ y envoie deux hommes en secret (*Josué* 2:1). Ensuite, pendant sept jours, on ne se bat pas : ==on tourne autour de la ville==. Au son du cor, le peuple crie, et la muraille tombe (6:20).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] y envoie deux hommes en secret (*Josué* 2:1). Ensuite, pendant sept jours, on ne se bat pas : ==on tourne autour de la ville==. Au son du cor, le peuple crie, et la muraille tombe (6:20).
 
 Personne ne doit rien garder. L'argent et l'or vont au trésor de **YHWH**, le reste est brûlé (6:24). Un homme prend quand même quelque chose et le cache. ==C'est devant la ville suivante, [[ʿAi|ʿĀy]], que tout le peuple le paiera== (7:1-5).
 
 ## Une eau qu'on guérit
 
-Yəhōshuaʿ avait maudit celui qui la rebâtirait. Des siècles plus tard, un homme la rebâtit, et cela lui coûte deux fils (*Josué* 6:26 ; *1 Rois* 16:34).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] avait maudit celui qui la rebâtirait. Des siècles plus tard, un homme la rebâtit, et cela lui coûte deux fils (*Josué* 6:26 ; *1 Rois* 16:34).
 
-Puis ʾĔlīshāʿ y passe. L'endroit est bon, lui disent les habitants, mais l'eau est mauvaise. Il jette du sel à la source, et il dit au nom de **YHWH** : « *j'ai guéri ces eaux* » (*2 Rois* 2:19-22).
+Puis [[ʾElishaʿ|ʾĔlīshāʿ]] y passe. L'endroit est bon, lui disent les habitants, mais l'eau est mauvaise. Il jette du sel à la source, et il dit au nom de **YHWH** : « *j'ai guéri ces eaux* » (*2 Rois* 2:19-22).
 
 ==La première ville tombée finit avec une source guérie.==
 

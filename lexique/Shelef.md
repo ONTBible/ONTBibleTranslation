@@ -6,7 +6,7 @@
 
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Shālèf* / שָׁלֶף). On y entend *shālaf* (שָׁלַף), ==tirer dehors==. C'est le plus souvent le geste de l'épée. En *Juges* 8:20, un tout jeune homme « *ne tira pas son épée, car il avait peur* ».
 

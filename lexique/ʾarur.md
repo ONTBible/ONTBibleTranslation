@@ -26,13 +26,13 @@ Ramban, au treizième siècle, comprend de même la parole dite à [[Qayin]] : �
 
 ## Une parole prononcée devant témoins
 
-La Bible montre comment on dit ce mot. Au mont ʿÉvāl, les Lévites crient douze phrases, l'une après l'autre. « ʾĀřūř *celui qui égare un aveugle en chemin !* » « ʾĀřūř *celui qui détourne le droit de l'étranger, de l'orphelin et de la veuve !* » À chacune, tout le peuple répond : *ʾāmén* (Deutéronome 27:15-26).
+La Bible montre comment on dit ce mot. Au [[ʿEval-la-montagne|mont ʿÉvāl]], les [[Lewi|Ləwiyyim]] crient douze phrases, l'une après l'autre. « ʾĀřūř *celui qui égare un aveugle en chemin !* » « ʾĀřūř *celui qui détourne le droit de l'étranger, de l'orphelin et de la veuve !* » À chacune, tout le peuple répond : *ʾāmén* (Deutéronome 27:15-26).
 
 Ces gestes-là se font souvent en secret, contre quelqu'un qui ne peut pas se défendre. ==Là où aucun juge ne voit, la parole est déjà dite.== Elle ne vise personne par son nom. Elle dit d'avance où mène un acte.
 
 ## Béni, maudit : qui décide ?
 
-Un roi paie un devin pour maudire Yisřāʾél : « *Celui que tu maudis est maudit* » (Nombres 22:6). Il compte sur la force du mot. **ʾĔlohīm** répond au devin : « *Tu ne maudiras pas ce peuple, car il est béni* » (22:12).
+Un roi paie un devin pour maudire [[Yisraʾel|Yisřāʾél]] : « *Celui que tu maudis est maudit* » (Nombres 22:6). Il compte sur la force du mot. **ʾĔlohīm** répond au devin : « *Tu ne maudiras pas ce peuple, car il est béni* » (22:12).
 
 La promesse faite à [[ʾAvřām]] le disait déjà : « *Je bénirai ceux qui te bénissent ; celui qui te rabaisse, je le maudirai* » (Genèse 12:3). Dans ce verset, il y a deux verbes. *Qallél*, qu'on traduit aussi par « maudire », c'est traiter quelqu'un de léger, le rabaisser. *ʾĀřař*, c'est la réponse de **YHWH**.
 

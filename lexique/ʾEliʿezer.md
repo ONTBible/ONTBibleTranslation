@@ -1,4 +1,4 @@
-# ʾĔlīʿèzèř
+# ʾĔlīʿèzèř de Dammèsèq
 
 ## Prononciation
 
@@ -8,7 +8,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר), de **ʾÉl** et de *ʿézèř* (עֵזֶר), l'aide. ==Mon **ʾÉl** est mon aide.== La Bible explique elle-même ce nom, à propos d'un autre homme, un fils de [[Mosheh|Moshèh]] : « *car l'**ʾĔlohīm** de mon père est venu à mon aide* » (*Exode* 18:4).
 
@@ -24,15 +24,30 @@ La réponse tombe au verset suivant : « *celui-là n'héritera pas de toi* »
 
 ## Une phrase abîmée
 
-Entre les deux, il y a quelques mots que personne ne sait vraiment lire : *bèn mèshèq béthī hūʾ Dammèsèq ʾĔlīʿèzèř*. À peu près : « *le fils de… de ma maison, c'est [[Dammeseq|Dammèsèq]] ʾĔlīʿèzèř* ». Le mot *mèshèq* ne se trouve nulle part ailleurs.
+Entre les deux, il y a quelques mots que personne ne sait vraiment lire : *bèn mèshèq béthī hūʾ [[Dammeseq|Dammèsèq]] ʾĔlīʿèzèř*. À peu près : « *le fils de… de ma maison, c'est [[Dammeseq|Dammèsèq]] ʾĔlīʿèzèř* ». Le mot *mèshèq* ne se trouve nulle part ailleurs.
 
-On en a fait un intendant, venu de Damas. ==C'est une bonne supposition, pas ce qui est écrit.== On le reconnaît aussi, souvent, dans le vieux serviteur qui part chercher une **ʾishshāh** pour [[Yitsḥāq]], au chapitre 24. Mais là, le récit l'appelle seulement « *le serviteur* », et ne donne jamais son nom.
+On en a fait un intendant, venu de [[Dammeseq|Dammèsèq]]. ==C'est une bonne supposition, pas ce qui est écrit.== On le reconnaît aussi, souvent, dans le vieux serviteur qui part chercher une **ʾishshāh** pour [[Yitsḥāq]], au chapitre 24. Mais là, le récit l'appelle seulement « *le serviteur* », et ne donne jamais son nom.
 
 ## Voir aussi
 
-Celui qu'il sert : [[ʾAvřāhām]]. La ville attachée à son nom : [[Dammeseq|Dammāsèq]].
+Celui qu'il sert : [[ʾAvřāhām]]. La ville attachée à son nom : [[Dammeseq|Dammèsèq]].
 
 Celui qui héritera : [[Yitsḥāq]].
+
+## Le même nom
+
+Dix autres personnes le portent.
+
+- [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř de la famille de Ḥāřim]]
+- [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř, Léwī marié à une étrangère]]
+- [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř, chef de la tribu de Řəʾūvén]]
+- [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř, envoyé vers ʾIddō]]
+- [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř, fils de Bèkhèř]]
+- [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř, fils de Dodāwāhū]]
+- [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř, fils de Iōreim]]
+- [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř, fils de Moshèh]]
+- [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř, kohén de la famille de Yéshūaʿ]]
+- [[ʾEliʿezer-kohen-à-la-trompette|ʾĔlīʿèzèř, kohén à la trompette]]
 
 ## D'où nous le savons
 
@@ -43,4 +58,6 @@ Celui qui héritera : [[Yitsḥāq]].
 
 ## Source
 
-461 · אֱלִיעֶזֶר
+— · אֱלִיעֶזֶר
+
+Plusieurs personnes portent ce nom ; le numéro 461 est le leur à toutes.

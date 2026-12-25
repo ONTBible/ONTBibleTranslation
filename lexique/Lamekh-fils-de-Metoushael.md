@@ -6,7 +6,7 @@
 
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 Le nom s'écrit (*Lèmèkh* / לֶמֶךְ), et son étymologie se dérobe — c'est déjà un fait. Les racines proposées — quelque chose comme *le vigoureux* — restent des conjectures, les dictionnaires le disent, et le texte ne l'explique pas. Dans un chapitre où presque tous les **shém** s'ouvrent — l'acquisition, la buée, l'inauguration, la parure, l'ombre —, ==celui-là reste fermé==. On ne sait pas ce qu'il veut dire. On lira donc l'homme par ses actes.
 
@@ -18,8 +18,8 @@ Il est le premier dont le texte dise qu'il prend ==deux **ʾishshāh**== (*Genè
 
 Et la suite parle. Le premier chant du corpus, l'**ʾĀdām** l'avait dit devant son **ʾishshāh** : os de mes os (*Genèse* 2:23). Celui-ci aussi s'adresse à des **ʾishshāh**, et voici ce qu'il chante (*Genèse* 4:23-24) :
 
-> « *J'ai tué un **ʾīsh** pour ma blessure, un enfant pour ma meurtrissure.
-> Si [[Qayin]] est vengé sept fois, ==Lèmèkh== le sera soixante-dix-sept fois.* »
+> « *J'ai tué un **ʾīsh** pour ma blessure, un enfant pour ma meurtrissure.* »
+> « *Si [[Qayin]] est vengé sept fois, ==Lèmèkh== le sera soixante-dix-sept fois.* »
 
 Il faut mesurer ce qu'il fait là. **YHWH** avait posé un signe sur son ancêtre — une ==protection==, pour que celui qui le trouverait ne le frappe pas, et la vengeance septuple en était la garantie (*Genèse* 4:15). C'était un acte de **YHWH**, reçu par un banni qui n'avait rien demandé.
 
@@ -43,15 +43,21 @@ Sa maison : [[Metoushaʾel|Məthūshāʾél]] son père, [[ʿĀdāh]] et [[Tsill
 
 Ce que son chant touche : le signe posé sur [[Qayin]], et le *ḥāmās* qui remplira la Terre avant le **mabbūl**.
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh, fils de Məthūshèlaḥ]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît onze fois, pour les deux hommes réunis.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לֶמֶךְ. Ils disent que le sens du nom n'est que conjecture.
-- [*International Standard Bible Encyclopedia*, article « Lamech »](https://www.internationalstandardbible.com/L/lamech.html), 1915. Il propose « un jeune homme fort », avec un point d'interrogation, et note que c'est le premier homme à deux femmes dont on ait le récit.
+- [*International Standard Bible Encyclopedia*, article « Lamech »](https://www.internationalstandardbible.com/L/lamech.html), 1939. Il propose « un jeune homme fort », avec un point d'interrogation, et note que c'est le premier homme à deux femmes dont on ait le récit.
 - [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), le grand recueil des anciens maîtres sur la Genèse : Naʿămāh, femme de Noaḥ selon l'un, une autre Naʿămāh selon ses collègues.
 
 ## Source
 
 — · לֶמֶךְ
 
-Le texte hébreu donne un seul numéro au nom, 3929, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.
+Les dictionnaires donnent un seul numéro à ce nom, 3929, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.

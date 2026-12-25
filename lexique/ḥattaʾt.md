@@ -25,7 +25,7 @@ Le verset est difficile, et l'on en discute depuis l'Antiquité. En hébreu, **�
 
 Une armée comptait sept cents gauchers d'élite, qui lançaient une pierre à la fronde « *sur un cheveu, sans* **ḥātāʾ** » (*ʾèl ha-saʿăřāh wə-loʾ yaḥătiʾ* / אֶל הַשַּׂעֲרָה וְלֹא יַחֲטִא), Juges 20:16. Ils ne rataient pas leur cible. Un proverbe dit de même que celui qui se précipite **ḥātāʾ** : il manque la route (Proverbes 19:2).
 
-La **ḥattāʾth** est ce manquement, devenu une chose qu'on peut nommer, porter, reconnaître. On peut manquer à **YHWH**, ou à un homme. Yaʿăqov, poursuivi par son beau-père, lui demande : « *Quelle est ma* **ḥattāʾth**, *que tu me pourchasses ?* » (Genèse 31:36).
+La **ḥattāʾth** est ce manquement, devenu une chose qu'on peut nommer, porter, reconnaître. On peut manquer à **YHWH**, ou à un homme. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], poursuivi par son beau-père, lui demande : « *Quelle est ma* **ḥattāʾth**, *que tu me pourchasses ?* » (Genèse 31:36).
 
 On traduit d'ordinaire par « péché ». Le mot français est chargé de siècles de sermons, et il fait penser d'abord à une tache sur l'âme. L'hébreu fait penser à ==un geste qui n'est pas allé où il devait==.
 
@@ -37,7 +37,7 @@ Le même mot nomme aussi une offrande. Quand un **kohén** a commis une faute, i
 
 Deux fois, le texte écrit le mot avec une autre finale : *ḥattāʾāh* (חַטָּאָה), en Exode 34:7 et en Ésaïe 5:18. Le sens est le même.
 
-La faute de [[Sedom|Sədom]] et de ʿĂmořāh, elle, est bien une **ḥattāʾth** : « *leur* **ḥattāʾth** *est très lourde* » (*ḥattāʾthām kī khāvədāh məʾod* / חַטָּאתָם כִּי כָבְדָה מְאֹד), Genèse 18:20. L'hébreu la pèse, comme on pèse un fardeau.
+La faute de [[Sedom|Sədom]] et de [[ʿAmorah|ʿĂmořāh]], elle, est bien une **ḥattāʾth** : « *leur* **ḥattāʾth** *est très lourde* » (*ḥattāʾthām kī khāvədāh məʾod* / חַטָּאתָם כִּי כָבְדָה מְאֹד), Genèse 18:20. L'hébreu la pèse, comme on pèse un fardeau.
 
 ## D'où nous le savons
 

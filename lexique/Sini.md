@@ -4,9 +4,9 @@
 
 *si-NI* — on appuie sur *NI*.
 
-## Le shém
+## Le **Shém**
 
-(*Sīnī* / הַסִּינִי) désigne un peuple du nord de [[Kenaʿan|Kənaʿan]]. La Bible ne le nomme que ==dans deux listes==, qui sont la même : Genèse 10:17 et 1 Chroniques 1:15. Elle n'en raconte rien.
+(*Sīnī* / הַסִּינִי) désigne un peuple du septentrion de [[Kenaʿan|Kənaʿan]]. La Bible ne le nomme que ==dans deux listes==, qui sont la même : Genèse 10:17 et 1 Chroniques 1:15. Elle n'en raconte rien.
 
 ## Où le chercher
 
@@ -18,7 +18,7 @@ D'autres ont pensé à Sin, une ville en ruine que Jérôme connaissait près d'
 
 ## Un nom, et c'est tout
 
-Au neuvième siècle, un roi de *Siannu* s'est battu contre l'Assyrie à côté d'ʾAḥʾāv de Yisřāʾél. Si c'est bien lui, ce petit peuple a compté un jour parmi « douze rois ». La Genèse garde son nom, ==à sa place, entre ses voisins==.
+Au neuvième siècle, un roi de *Siannu* s'est battu contre l'Assyrie à côté d'[[ʾAḥʾav|ʾAḥʾāv]] de [[Yisraʾel|Yisřāʾél]]. Si c'est bien lui, ce petit peuple a compté un jour parmi « douze rois ». La Genèse garde son nom, ==à sa place, entre ses voisins==.
 
 ## Voir aussi
 
@@ -27,7 +27,7 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père ; ses f
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : deux emplois.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סִינִי : un peuple du nord, à comparer à la ville assyrienne de *Siânu* et à la *Sinna* de Strabon.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סִינִי : un peuple du septentrion, à comparer à la ville assyrienne de *Siânu* et à la *Sinna* de Strabon.
 - [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient-records-of-assyria-and-babylonia-vol-1), 1926, volume I : n° 611 pour les douze rois, n° 770 et 772 pour *Siannu* au bord de la mer.
 - [Strabon, *Géographie*, livre XVI, chapitre 2, 18](https://www.gutenberg.org/ebooks/44886), pour *Sinna*. Pour la ville de Jérôme, [*International Standard Bible Encyclopedia*, « Sinites »](https://www.internationalstandardbible.com/S/sinites.html).
 
@@ -35,16 +35,4 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père ; ses f
 
 5513 · סִינִי
 
-==Forme dérivée, et non attestée.== Le témoin n'écrit ce gentilé
-==qu'à l'article== — `הַסִּינִי` à *Bə-řéʾshīth 10:17* et partout ailleurs. La forme de
-dictionnaire est donc ==reconstruite==, non relevée, et la fiche le déclare
-plutôt que de le taire. Le précédent est celui de **ḥuqqāh**, dont aucun
-verset ne porte la forme de base.
-
-==Ce qui a été ôté, et selon quelle règle.== L'article hébreu redouble la
-première consonne du mot qu'il porte. On retire donc ce point — ==sauf sur
-ב ג ד כ פ ת==, qui le porteraient de toute façon en tête de mot. Mesurée sur
-les 1482 paires que le témoin écrit des deux façons, cette règle atteint
-==82,3 %== ; sur les seuls gentilés, ==70,3 %==. ==C'est la pire catégorie du
-corpus==, et c'est pourquoi chaque forme est ici vérifiée une à une plutôt que
-dérivée en masse.
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַסִּינִי, en *Genèse* 10:17 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.

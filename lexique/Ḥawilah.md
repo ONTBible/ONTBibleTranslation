@@ -8,7 +8,7 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 *Ḥăwīlāh* (*Ḥăwīlāh* / חֲוִילָה) est le pays que le fleuve [[Pīshōn]] entoure. Le sens du nom n'est pas assuré. On pense souvent à *ḥōl*, « le sable » : ==le pays des sables==. C'est possible, sans plus.
 
@@ -24,7 +24,7 @@ L'or y est **tōv** : c'est le mot du premier chapitre de la *Genèse*, celui d'
 
 Le nom revient dans la table des nations, et ==deux fois== : une fois parmi les fils de [[Koush|Kūsh]] (*Genèse* 10:7), une fois parmi les fils de [[Yoqtān]] (*Genèse* 10:29). [[Koush|Kūsh]] descend de [[Ḥām]], et [[Yoqtān]] de [[Shem-fils-de-Noaḥ|Shém]]. Le même nom se trouve donc dans deux familles.
 
-Il sert aussi de borne sur la carte. Les fils de Yishmāʿéʾl habitent « *de Ḥăwīlāh à [[Shūř]]* », en face de [[Mitsřayim]] (*Genèse* 25:18). Le roi Shāʾūl bat ʿĂmāléq sur la même étendue (*1 Samuel* 15:7).
+Il sert aussi de borne sur la carte. Les fils de [[Yishmaʿeʾl|Yishmāʿéʾl]] habitent « *de Ḥăwīlāh à [[Shūř]]* », en face de [[Mitsřayim]] (*Genèse* 25:18). Le roi [[Shaʾul-fils-de-Qish|Shāʾūl]] bat [[ʿAmaleq|ʿĂmāléq]] sur la même étendue (*1 Samuel* 15:7).
 
 Est-ce toujours le même endroit ? Le texte ne le dit pas. Les chercheurs ont proposé l'Arabie, le désert de Syrie ou la côte d'Afrique, et la question reste ouverte. ==L'ONT garde le nom tel quel, sans choisir==.
 
@@ -33,6 +33,13 @@ Est-ce toujours le même endroit ? Le texte ne le dit pas. Les chercheurs ont pr
 Le fleuve qui l'entoure : [[Pīshōn]].
 
 Dans la table des nations : [[Koush|Kūsh]] et [[Yoqtān]].
+
+## Le même nom
+
+Deux autres personnes le portent.
+
+- [[Ḥawilah-fils-de-Kush|Ḥăwīlāh, fils de Kūsh]]
+- [[Ḥawilah-fils-de-Yoqtan|Ḥăwīlāh, fils de Yoqtān]]
 
 ## D'où nous le savons
 

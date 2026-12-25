@@ -11,15 +11,15 @@
 
 [[ʾAvřām]] et [[Lōt]] ont trop de bêtes pour le même pays. Leurs bergers se disputent. [[ʾAvřām]] va trouver [[Lōt]] et lui dit : « *Qu'il n'y ait pas de querelle entre moi et toi. Nous sommes des hommes frères* » (Genèse 13:8).
 
-[[Lōt]] n'est pas son frère. Il est le fils de son frère, et le texte sait très bien le dire : *bèn ʾăḥī ʾAvřām*, « le fils du frère d'ʾAvřām » (14:12). Mais quand [[ʾAvřām]] apprend sa capture, le récit écrit : « *Son* ʾāḥ *avait été emmené captif* » (14:14). Et il part avec trois cent dix-huit hommes.
+[[Lōt]] n'est pas son frère. Il est le fils de son frère, et le texte sait très bien le dire : *bèn ʾăḥī [[ʾAvram|ʾAvřām]]*, « le fils du frère d'[[ʾAvram|ʾAvřām]] » (14:12). Mais quand [[ʾAvřām]] apprend sa capture, le récit écrit : « *Son* ʾāḥ *avait été emmené captif* » (14:14). Et il part avec trois cent dix-huit hommes.
 
-==*ʾĀḥ*, c'est donc le fils des mêmes parents, et plus largement celui de la même parenté.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se dit aussi « frère » du père de Řāḥél, qui est son oncle (29:12).
+==*ʾĀḥ*, c'est donc le fils des mêmes parents, et plus largement celui de la même parenté.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se dit aussi « frère » du père de [[Raḥel|Řāḥél]], qui est son oncle (29:12).
 
 ## Frère par alliance
 
-Le mot dépasse la famille. Le roi de Tsoř appelle Shəlomoh « *mon* ʾāḥ » (1 Rois 9:13). Un roi vaincu fait demander la vie ; le vainqueur répond : « *Il vit encore ? C'est mon* ʾāḥ » (1 Rois 20:32). Les messagers saisissent le mot au vol : ==il vaut une promesse==.
+Le mot dépasse la famille. Le roi de [[Tsor|Tsoř]] appelle [[Shelomoh|Shəlomoh]] « *mon* ʾāḥ » (1 Rois 9:13). Un roi vaincu fait demander la vie ; le vainqueur répond : « *Il vit encore ? C'est mon* ʾāḥ » (1 Rois 20:32). Les messagers saisissent le mot au vol : ==il vaut une promesse==.
 
-Les rois de l'Orient ancien s'écrivaient ainsi. On a leurs lettres sur argile. Un roi de [[Bavel|Bāvèl]] écrit au « *roi de* [[Mitsřayim]], *mon frère* ». Et quand Tsoř livre des captifs, ʿĀmōs l'accuse d'avoir oublié « *la* **bəřīth** *des frères* » (Amos 1:9).
+Les rois de l'Orient ancien s'écrivaient ainsi. On a leurs lettres sur argile. Un roi de [[Bavel|Bāvèl]] écrit au « *roi de* [[Mitsřayim]], *mon frère* ». Et quand [[Tsor|Tsoř]] livre des captifs, [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] l'accuse d'avoir oublié « *la* **bəřīth** *des frères* » (Amos 1:9).
 
 ## Ce qu'on doit à son ʾāḥ
 

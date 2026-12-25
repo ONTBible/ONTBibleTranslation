@@ -10,7 +10,7 @@
 
 Les gens de la ville lisaient son nom *Bāb-ili*, ==la porte du dieu==. C'était une revendication : ici passe ce qui vient d'en haut. Le nom est peut-être plus vieux que cette lecture, et l'on ne sait pas alors ce qu'il voulait dire au départ.
 
-L'hébreu l'entend autrement. Il y fait sonner *bālal* (*bālal* / בָּלַל), ==mêler, brouiller== : « *c'est pourquoi on appela son* **shém** *Bāvèl, car là* **YHWH** *brouilla la langue de toute la terre* » (Genèse 11:9). Ce n'est pas l'origine du mot, c'est une réplique. ==Là où la ville dit « porte du dieu », la Torah répond « brouillage ».==
+L'hébreu l'entend autrement. Il y fait sonner *bālal* (*bālal* / בָּלַל), ==mêler, brouiller== : « *c'est pourquoi on appela son* **shém** *Bāvèl, car là* **YHWH** *brouilla la langue de toute la terre* » (Genèse 11:9). Ce n'est pas l'origine du mot, c'est une réplique. ==Là où la ville dit « porte du dieu », la *Tōřāh* répond « brouillage ».==
 
 ## Deux apparitions, et l'écart entre elles
 
@@ -22,7 +22,7 @@ Au chapitre suivant, on y bâtit une ville et une tour pour ==se faire un **shé
 
 ## Ce qu'elle devient
 
-Elle devient ==le nom de l'empire qui déporte==. Son roi emmène Yəhūdāh loin de sa terre (2 Rois 25:21), et le livre de Jérémie la nomme à lui seul 169 fois.
+Elle devient ==le nom de l'empire qui déporte==. Son roi emmène [[Yehudah|Yəhūdāh]] loin de sa terre (2 Rois 25:21), et le livre de Jérémie la nomme à lui seul 169 fois.
 
 Les **nəvīʾīm** annoncent alors ce qui monte contre elle : [[Madai|Māday]] (Ésaïe 13:17), puis [[ʾĂřāřāt]] et [[ʾAshkenaz|ʾAshkənaz]] (Jérémie 51:27). Et Jérémie retrouve la vieille image de la tour : « *même si Bāvèl montait au* **shāmayim** […], *de chez moi lui viendraient des dévastateurs* » (51:53).
 

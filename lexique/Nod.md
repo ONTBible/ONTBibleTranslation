@@ -6,7 +6,7 @@
 
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 *Nōd* (*Nōd* / נוֹד) fait entendre ==l'errance==. Le même mot est un nom commun dans un psaume : « *tu as compté mes errances* » (*Psaumes* 56:9 (56:8)).
 

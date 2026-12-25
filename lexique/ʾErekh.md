@@ -8,19 +8,19 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
-(*ʾÈřèkh* / אֶרֶךְ) est ==Uruk==, une ville du sud de la plaine de [[Shinʿāř]]. Ses ruines s'appellent aujourd'hui Warka.
+(*ʾÈřèkh* / אֶרֶךְ) est ==Uruk==, une ville du midi de la plaine de [[Shinʿāř]]. Ses ruines s'appellent aujourd'hui Warka.
 
 L'archéologie la connaît bien. Vers 3200 avant notre ère, c'était la plus grande ville de la région, peut-être du monde. On y a trouvé des tablettes d'argile où l'on notait des rations et des biens avec de petits dessins : ce sont ==parmi les plus anciens écrits connus==, et l'écriture cunéiforme en est sortie.
 
 ## Ce que sa mention établit
 
-La Genèse la nomme une seule fois, dans le royaume de [[Nimřod]] : « *Le commencement de sa* **mamlākhāh** *fut Bāvèl, ʾÈřèkh, ʾAkkad et Khalnéh* » (10:10).
+La Genèse la nomme une seule fois, dans le royaume de [[Nimřod]] : « *Le commencement de sa* **mamlākhāh** *fut [[Bavel|Bāvèl]], ʾÈřèkh, [[ʾAkkad]] et Khalnéh* » (10:10).
 
 Le texte ne dit pas pourquoi il choisit ces villes. Mais il donne au premier royaume qu'il raconte ==un sol très ancien==. Une tradition de la ville attribuait d'ailleurs sa muraille au roi [[Gilgamesh]].
 
-Elle reparaît peut-être une fois, bien plus tard. Une lettre écrite au roi de Perse nomme des ==gens d'ʾÈřèkh== parmi les peuples déplacés en Samarie (Esdras 4:9). Le manuscrit écrit le mot d'une façon et demande de le lire d'une autre : c'est ce second mot que les lexiques comprennent ainsi.
+Elle reparaît peut-être une fois, bien plus tard. Une lettre écrite au roi de [[Paras|Pāřas]] nomme des ==gens d'ʾÈřèkh== parmi les peuples déplacés en Samarie (Esdras 4:9). Le manuscrit écrit le mot d'une façon et demande de le lire d'une autre : c'est ce second mot que les lexiques comprennent ainsi.
 
 ## Voir aussi
 

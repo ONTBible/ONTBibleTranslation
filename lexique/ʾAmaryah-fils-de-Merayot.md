@@ -1,0 +1,49 @@
+# ʾĂmařyāh, fils de Məřāyōth
+
+## Prononciation
+
+*ʾa-mař-YA* — on appuie sur *YA*.
+
+- *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *h* : à la fin du mot, il ne s'entend pas.
+
+## Le **Shém**
+
+(*ʾĂmařyāh* / אֲמַרְיָה). Le nom veut dire « Yāh a promis », du verbe *ʾāmař*, dire. *Yāh* est une forme courte de **YHWH**.
+
+## Le grand-père du kohén de Dāwid
+
+ʾĂmařyāh est fils de [[Merayot|Məřāyōth]], dans la famille des **kohănīm**. Il a pour fils [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], et pour petit-fils [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], qui servira au sanctuaire sous [[Dawid|Dāwid]] (*1 Chroniques* 5:33-34 (6:7-8)).
+
+Sept générations plus loin, la même liste a un second [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], lui aussi père d'un [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]] et grand-père d'un [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Chroniques* 5:37-38 (6:11-12)).
+
+## Voir aussi
+
+Sa maison : [[Merayot|Məřāyōth]] son père.
+
+Son fils : [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]].
+
+## Le même nom
+
+Six autres personnes le portent.
+
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh de la seconde famille de Bānī]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh, fils de Shəfatyāh]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh, fils de ʿĂzařyāh]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh, fils de Ḥizqiyyāh]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh, fils de Ḥèvřōn]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh, kohén chef de famille]]
+
+## D'où nous le savons
+
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît trois fois.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֲמַרְיָה.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 568.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+
+## Source
+
+— · אֲמַרְיָה
+
+Plusieurs personnes portent ce nom ; le numéro 568 est le leur à toutes.

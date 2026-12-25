@@ -9,9 +9,9 @@
 - *ou* : comme dans « loup ».
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
-(*Yəvūsī* / הַיְבוּסִי) veut dire « celui de Yəvūs ». L'hébreu dit « le Yəvūsī » au singulier pour parler de tout le peuple. Et *Yəvūs*, c'est ==Yəřūshālayim==, comme l'expliquent *Juges* 19:10 et *1 Chroniques* 11:4.
+(*Yəvūsī* / הַיְבוּסִי) veut dire « celui de Yəvūs ». L'hébreu dit « le Yəvūsī » au singulier pour parler de tout le peuple. Et *Yəvūs*, c'est [[Yerushalayim|Yəřūshālayim]], comme l'expliquent *Juges* 19:10 et *1 Chroniques* 11:4.
 
 Pourtant, la ville portait déjà son grand nom. Des lettres sur argile, écrites par un de ses chefs au quatorzième siècle avant notre ère, l'appellent *Urusalim*. *Yəvūs* est donc plutôt un second nom, tiré de celui de ses habitants.
 
@@ -19,19 +19,19 @@ Un dictionnaire classe ce nom sous *būs* (*būs* / בּוּס), ==« piétiner
 
 ## Ceux qu'on n'a pas chassés
 
-Yəhōshuaʿ passe, et les Yəvūsī restent. Les fils de Yəhūdāh ne peuvent pas les chasser (*Josué* 15:63). Ceux de Binyāmin non plus (*Juges* 1:21). Le texte ajoute les deux fois : ils habitent là « *jusqu'à ce jour* ».
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] passe, et les Yəvūsī restent. Les fils de [[Yehudah|Yəhūdāh]] ne peuvent pas les chasser (*Josué* 15:63). Ceux de [[Binyamin|Binyāmin]] non plus (*Juges* 1:21). Le texte ajoute les deux fois : ils habitent là « *jusqu'à ce jour* ».
 
 Un soir, un voyageur arrive devant leurs murs. La nuit tombe, son serviteur veut s'arrêter. Lui refuse : c'est « *une ville d'étrangers* » (*Juges* 19:12).
 
-Puis Dāwid vient, et prend la ville. Ses habitants l'avaient nargué : même des aveugles et des boiteux suffiraient à te repousser (*2 Samuel* 5:6-7).
+Puis [[Dawid|Dāwid]] vient, et prend la ville. Ses habitants l'avaient nargué : même des aveugles et des boiteux suffiraient à te repousser (*2 Samuel* 5:6-7).
 
 ## L'aire de battage
 
-La plus belle scène vient après. Le malheur frappe le pays, et le **malʾākh** de **YHWH** s'arrête près d'une aire où l'on bat le grain. Elle appartient à ʾĂřawnāh, un Yəvūsī (*2 Samuel* 24:16).
+La plus belle scène vient après. Le malheur frappe le pays, et le **malʾākh** de **YHWH** s'arrête près d'une aire où l'on bat le grain. Elle appartient à [[ʾOrnan|ʾĂřawnāh]], un Yəvūsī (*2 Samuel* 24:16).
 
-Dāwid veut y bâtir un autel. ʾĂřawnāh lui offre tout, l'aire, les bœufs, le bois. Dāwid refuse : il n'offrira pas à **YHWH** « *des **ʿolōth** qui ne coûtent rien* » (24:24). Il paie.
+[[Dawid|Dāwid]] veut y bâtir un autel. [[ʾOrnan|ʾĂřawnāh]] lui offre tout, l'aire, les bœufs, le bois. [[Dawid|Dāwid]] refuse : il n'offrira pas à **YHWH** « *des **ʿolōth** qui ne coûtent rien* » (24:24). Il paie.
 
-C'est sur cette aire que Shəlomoh bâtira la maison de **YHWH** (*2 Chroniques* 3:1). ==Le lieu du Bayith n'a pas été arraché à un Yəvūsī. Il lui a été acheté.==
+C'est sur cette aire que [[Shelomoh|Shəlomoh]] bâtira la maison de **YHWH** (*2 Chroniques* 3:1). ==Le lieu du Bayith n'a pas été arraché à un Yəvūsī. Il lui a été acheté.==
 
 ## Voir aussi
 

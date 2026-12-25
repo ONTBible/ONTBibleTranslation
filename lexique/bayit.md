@@ -22,7 +22,7 @@ Pas seulement les enfants. Quand [[ʾAvřāhām]] reçoit la **mīlāh**, « *t
 
 Un jour où il faut poursuivre des ravisseurs, il compte les hommes nés dans sa maison et formés par lui : trois cent dix-huit (14:14).
 
-==Être d'une maison, c'est être sous la même protection et porter les mêmes conséquences.== Quand Pařʿoh prend [[Sarai|Sāřay]], les coups tombent « *sur lui et sur sa maison* » (12:17). Et quand Yəhōshuaʿ doit choisir, il ne choisit pas seul : « *moi et ma maison, nous servirons **YHWH*** » (*Josué* 24:15).
+==Être d'une maison, c'est être sous la même protection et porter les mêmes conséquences.== Quand [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh]] prend [[Sarai|Sāřay]], les coups tombent « *sur lui et sur sa maison* » (12:17). Et quand [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] doit choisir, il ne choisit pas seul : « *moi et ma maison, nous servirons **YHWH*** » (*Josué* 24:15).
 
 ## Une maison pleine, et vide
 
@@ -34,15 +34,15 @@ La réponse vient au verset suivant : « *celui qui sortira de tes entrailles, 
 
 ## Qui bâtit une maison à qui ?
 
-Bien plus tard, un roi regarde autour de lui. Il habite une maison de cèdre, et l'arche est sous une tente. Dāwid veut bâtir une maison à **YHWH**. La réponse arrive la nuit même.
+Bien plus tard, un roi regarde autour de lui. Il habite une maison de cèdre, et le coffre de **ʾĔlohīm** est sous une tente. [[Dawid|Dāwid]] veut bâtir une maison à **YHWH**. La réponse arrive la nuit même.
 
 > « *Est-ce toi qui me bâtirais une maison pour que j'y habite ?* »
 
 Et plus loin : « ***YHWH** t'annonce que c'est **YHWH** qui te fera une maison* » (*2 Samuel* 7:5, 11).
 
-Le mot a glissé d'une phrase à l'autre. Dāwid pensait à du cèdre et à des pierres. **YHWH** parle ==de fils, et des fils de ces fils==. Le fils, ensuite, bâtira la maison de pierre (7:13).
+Le mot a glissé d'une phrase à l'autre. [[Dawid|Dāwid]] pensait à du cèdre et à des pierres. **YHWH** parle ==de fils, et des fils de ces fils==. Le fils, ensuite, bâtira la maison de pierre (7:13).
 
-« Maison de Dāwid » est resté le nom de cette lignée. On le lit aussi hors de la Bible. Sur une pierre gravée par un roi araméen, au 9ᵉ siècle avant notre ère, et retrouvée à Dān, un vainqueur se vante d'avoir battu un roi de Yisřāʾél et un roi de *byt dwd*. ==Pour ses ennemis aussi, c'était une maison.==
+« Maison de [[Dawid|Dāwid]] » est resté le nom de cette lignée. On le lit aussi hors de la Bible. Sur une pierre gravée par un roi araméen, au 9ᵉ siècle avant notre ère, et retrouvée à [[Dan|Dān]], un vainqueur se vante d'avoir battu un roi de [[Yisraʾel|Yisřāʾél]] et un roi de *byt dwd*. ==Pour ses ennemis aussi, c'était une maison.==
 
 ## La maison de quelqu'un
 
@@ -64,8 +64,7 @@ Et un psaume a vu quelqu'un d'autre s'y installer, sous le toit de la grande mai
 
 ## Formes
 
-bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshiq beiti ·
-kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
+bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshiq beiti · kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
 
 ## Source
 

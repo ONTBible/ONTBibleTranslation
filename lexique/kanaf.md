@@ -6,29 +6,29 @@
 
 ## Le bord du manteau
 
-Une nuit, sur une aire à blé, un homme se réveille : quelqu'un est couché à ses pieds. « *Qui es-tu ?* » Une voix de femme répond : « *Je suis Řūth, ta servante. Étends ta* kānāf *sur ta servante, car tu es un proche qui rachète* » (Ruth 3:9).
+Une nuit, sur une aire à blé, un homme se réveille : quelqu'un est couché à ses pieds. « *Qui es-tu ?* » Une voix de femme répond : « *Je suis [[Rut|Řūth]], ta servante. Étends ta* kānāf *sur ta servante, car tu es un proche qui rachète* » (Ruth 3:9).
 
-*Kānāf* (כָּנָף), c'est l'aile de l'oiseau. C'est aussi le pan du vêtement, le bord qui dépasse et qu'on peut rabattre sur quelqu'un. Řūth demande le mariage. **YHWH** emploie la même image pour Yəřūshālayim : « *j'étendis ma* kānāf *sur toi […] et j'entrai en* **bəřīth** *avec toi* » (Ézéchiel 16:8).
+*Kānāf* (כָּנָף), c'est l'aile de l'oiseau. C'est aussi le pan du vêtement, le bord qui dépasse et qu'on peut rabattre sur quelqu'un. [[Rut|Řūth]] demande le mariage. **YHWH** emploie la même image pour [[Yerushalayim|Yəřūshālayim]] : « *j'étendis ma* kānāf *sur toi […] et j'entrai en* **bəřīth** *avec toi* » (Ézéchiel 16:8).
 
-Or Boʿaz lui avait dit, un chapitre plus tôt : que **YHWH** te récompense, lui « *sous les* kənāfayim *de qui tu es venue t'abriter* » (Ruth 2:12). Elle lui rend son mot. L'aile qu'il souhaitait pour elle, elle la lui demande.
+Or [[Boʿaz]] lui avait dit, un chapitre plus tôt : que **YHWH** te récompense, lui « *sous les* kənāfayim *de qui tu es venue t'abriter* » (Ruth 2:12). Elle lui rend son mot. L'aile qu'il souhaitait pour elle, elle la lui demande.
 
 ## L'aile qui porte et qui couvre
 
-« *Je vous ai portés sur des* kanfé *d'aigles* », dit **YHWH** après la sortie d'Égypte (Exode 19:4). Et les psaumes cherchent refuge à l'ombre de ses *kənāfayim* (Psaume 17:8 ; 57:2 (57:1)). C'est l'image du petit sous l'oiseau.
+« *Je vous ai portés sur des* kanfé *d'aigles* », dit **YHWH** après la sortie de [[Mitsrayim|Mitsřayim]] (Exode 19:4). Et les psaumes cherchent refuge à l'ombre de ses *kənāfayim* (Psaume 17:8 ; 57:2 (57:1)). C'est l'image du petit sous l'oiseau.
 
 Les êtres d'en haut en ont aussi, et le nombre change selon les visions.
 
-- Les **kəřuvīm** de l'arche étendent leurs ailes et couvrent le couvercle (Exode 25:20).
+- Les **kəřuvīm** du coffre de **YHWH** étendent leurs ailes et couvrent le couvercle (Exode 25:20).
 - Les *səřāfīm* en ont six : deux pour cacher leur face, deux pour cacher leurs pieds, deux pour voler (Ésaïe 6:2).
-- Les vivants que voit Yəḥèzqéʾl en ont quatre (Ézéchiel 1:6).
+- Les vivants que voit [[Yeḥezqeʾl|Yəḥèzqéʾl]] en ont quatre (Ézéchiel 1:6).
 
 ## Le bord qu'on tient, le bord qu'on coupe
 
 Le pan du manteau parle pour celui qui le porte. Suis ce fil dans l'histoire des premiers rois.
 
-Shāʾūl attrape la *kānāf* du manteau de Shəmūʾél, et elle se déchire. « **YHWH** *a déchiré aujourd'hui de toi la royauté de Yisřāʾél* » (1 Samuel 15:27-28). Plus tard, dans une grotte, Dāwid coupe en silence la *kānāf* du manteau de Shāʾūl, puis la lui montre de loin : j'aurais pu te tuer (1 Samuel 24:5 (24:4) et 24:12 (24:4 et 24:11)).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] attrape la *kānāf* du manteau de [[Shemuʾel|Shəmūʾél]], et elle se déchire. « **YHWH** *a déchiré aujourd'hui de toi la royauté de [[Yisraʾel|Yisřāʾél]]* » (1 Samuel 15:27-28). Plus tard, dans une grotte, [[Dawid|Dāwid]] coupe en silence la *kānāf* du manteau de [[Shaʾul-fils-de-Qish|Shāʾūl]], puis la lui montre de loin : j'aurais pu te tuer (1 Samuel 24:5 (24:4) et 24:12 (24:11)).
 
-Et dix hommes de toutes les langues saisiront un jour la *kānāf* d'un homme de Yəhūdāh : « *nous irons avec vous* » (Zacharie 8:23).
+Et dix hommes de toutes les langues saisiront un jour la *kānāf* d'un homme de [[Yehudah|Yəhūdāh]] : « *nous irons avec vous* » (Zacharie 8:23).
 
 En Babylonie, le bord du vêtement avait même un rôle devant témoins. Nouer deux pans pouvait dire un accord ; couper celui d'une épouse disait le divorce. La Bible ne décrit pas cette loi, mais ses gestes y ressemblent.
 
@@ -40,7 +40,7 @@ L'aile, le pan, le coin : à chaque fois, ==ce qui s'étend jusqu'au bord==.
 
 ## Voir aussi
 
-*ʿōf*, ce qui vole. **kəřūv**, le gardien aux ailes étendues. **bəřīth**, l'engagement que le geste du manteau accompagne chez Yəḥèzqéʾl.
+*ʿōf*, ce qui vole. **kəřūv**, le gardien aux ailes étendues. **bəřīth**, l'engagement que le geste du manteau accompagne chez [[Yeḥezqeʾl|Yəḥèzqéʾl]].
 
 ## D'où nous le savons
 

@@ -6,23 +6,17 @@
 
 - *n* : il s'entend : on dit *é*, puis *n*, sans parler du nez.
 
-## Une jarre, et ceux qui en mangent
+## Une tente, et ceux qui y vivent
 
-Vous entrez sous une tente. Il y a là un vieil homme, deux femmes, des enfants,
-un intendant qui tient les comptes, des bergers qui rentrent avec les bêtes, des
-serviteurs nés ici et qui n'en sont jamais sortis. Demandez à l'un d'eux qui il
-est. Il ne vous répondra pas par un métier ni par un âge.
+Vous entrez sous une tente. Il y a là un vieil homme, deux femmes, des enfants, un intendant qui tient les comptes, des bergers qui rentrent avec les bêtes, des serviteurs nés ici et qui n'en sont jamais sortis. Demandez à l'un d'eux qui il est. Il ne vous répondra pas par un métier ni par un âge.
 
 Il vous dira ==de quelle maison il est==, et ==de qui==.
 
-*Bén* (*bén* / בֵּן) est le mot de cette réponse-là. Il nomme le fils, oui
-— mais ce qu'il nomme d'abord, et partout, c'est ==l'appartenance à un ensemble
-qui vous tient et dont vous répondez==.
+*Bén* (*bén* / בֵּן) est le mot de cette réponse-là. Il nomme le fils, oui — mais ce qu'il nomme d'abord, et partout, c'est ==l'appartenance à un ensemble qui vous tient et dont vous répondez==.
 
 ## Le mot ne demande pas qu'on vous ait engendré
 
-Le corpus le démontre sans jamais l'expliquer, et il faut aligner les emplois
-pour le voir.
+Le corpus le démontre sans jamais l'expliquer, et il faut aligner les emplois pour le voir.
 
 - *bèn-bayith*, « fils de la maison » : un serviteur né là.
 - *bèn-nékhāř*, « fils de l'étranger » : un étranger.
@@ -32,78 +26,43 @@ pour le voir.
 - *bəné hā-ʾĕlohīm*, « fils d'ʾĔlohīm » : les êtres du Conseil Divin.
 - *bin-laylāh*, « fils d'une nuit » : une plante poussée en une nuit.
 
-Regardez ce que chaque mot désigne. ==Un veau n'est pas le fils d'un troupeau.== Un
-centenaire n'est pas le fils de ses années. La plante qui donne de l'ombre à
-Yōnāh n'a pas de père : « *fils d'une nuit elle fut, fils d'une nuit elle périt* »
-(*Jonas* 4:10).
+Regardez ce que chaque mot désigne. ==Un veau n'est pas le fils d'un troupeau.== Un centenaire n'est pas le fils de ses années. La plante qui donne de l'ombre à [[Yonah|Yōnāh]] n'a pas de père : « *fils d'une nuit elle fut, fils d'une nuit elle périt* » (*Jonas* 4:10).
 
-La construction dit chaque fois la même chose : ==celui-ci relève de cet
-ensemble-là==. *Bén* pose une appartenance, et le contexte dit laquelle — une
-maison, une espèce, une classe d'âge, un ordre céleste. La filiation est
-==le cas le plus fréquent==, pas le sens du mot.
+La construction dit chaque fois la même chose : ==celui-ci relève de cet ensemble-là==. *Bén* pose une appartenance, et le contexte dit laquelle — une maison, une espèce, une classe d'âge, un ordre céleste. La filiation est ==le cas le plus fréquent==, pas le sens du mot.
 
 ## La scène qui le prouve, et c'est une plainte
 
-[[ʾAvřām]] n'a pas d'enfant. Il le dit à **YHWH** de la façon la plus nue qui
-soit — « *je m'en vais sans enfant* » — et il nomme celui qui héritera à sa place :
-*bèn-mèshèq béthī* (*Genèse* 15:2), qui est [[ʾĔlīʿèzèř]]. Le mot *mèshèq* ne paraît
-qu'ici, et son sens se devine : on comprend « l'héritier de ma maison ».
+[[ʾAvřām]] n'a pas d'enfant. Il le dit à **YHWH** de la façon la plus nue qui soit — « *je m'en vais sans enfant* » — et il nomme celui qui héritera à sa place : *bèn-mèshèq béthī* (*Genèse* 15:2), qui est [[ʾĔlīʿèzèř]]. Le mot *mèshèq* ne paraît qu'ici, et son sens se devine : on comprend « l'héritier de ma maison ».
 
-Le verset suivant le redit sans énigme : « *et voici, un fils de ma maison hérite
-de moi* » (*vèn béthī yōřésh ʾothī* / בֶּן בֵּיתִי יוֹרֵשׁ אֹתִי). Le mot qu'il
-emploie pour ce non-fils est *bén*. Il dit ==fils de ma maison== pour parler de
-l'homme qui héritera ==faute de fils==.
+Le verset suivant le redit sans énigme : « *et voici, un fils de ma maison hérite de moi* » (*vèn béthī yōřésh ʾothī* / בֶּן בֵּיתִי יוֹרֵשׁ אֹתִי). Le mot qu'il emploie pour ce non-fils est *bén*. Il dit ==fils de ma maison== pour parler de l'homme qui héritera ==faute de fils==.
 
-C'est là qu'on touche la chose. [[ʾAvřām]] ne fait pas un jeu de mots
-malheureux : il emploie ==le mot exact==. [[ʾĔlīʿèzèř]] est bien un *bén* — il
-appartient à cette maison, il en répond, elle lui reviendra. Ce qui lui manque
-n'est pas l'appartenance, ==c'est le sang==. Et la plainte d'[[ʾAvřām]] tient
-tout entière dans cet écart que le mot ne marque pas.
+C'est là qu'on touche la chose. [[ʾAvřām]] ne fait pas un jeu de mots malheureux : il emploie ==le mot exact==. [[ʾĔlīʿèzèř]] est bien un *bén* — il appartient à cette maison, il en répond, elle lui reviendra. Ce qui lui manque n'est pas l'appartenance, ==c'est le sang==. Et la plainte d'[[ʾAvřām]] tient tout entière dans cet écart que le mot ne marque pas.
 
-Le français doit choisir entre « fils » et « serviteur », et en choisissant il
-==supprime la plainte==.
+Le français doit choisir entre « fils » et « serviteur », et en choisissant il ==supprime la plainte==.
 
 ## Ce que les listes comptent
 
-Ouvrez une généalogie. Elle ne compte pas des enfants, elle compte ==des
-bəné==. C'est autre chose.
+Ouvrez une généalogie. Elle ne compte pas des enfants, elle compte ==des bəné==. C'est autre chose.
 
-Entrer dans une lignée n'est pas un fait de naissance — c'est ==être dit le
-*bén* de quelqu'un==. On y est inscrit, et l'inscription est un acte. C'est
-pourquoi le corpus peut nommer *bəné* d'un ancêtre des peuples entiers qui ne
-descendent de personne en particulier : la table des nations est une carte
-politique écrite avec ce mot-là.
+Entrer dans une lignée n'est pas un fait de naissance — c'est ==être dit le *bén* de quelqu'un==. On y est inscrit, et l'inscription est un acte. C'est pourquoi le corpus peut nommer *bəné* d'un ancêtre des peuples entiers qui ne descendent de personne en particulier : la table des nations est une carte politique écrite avec ce mot-là.
 
-Et c'est aussi pourquoi la formule fonctionne dans l'autre sens. Quand deux
-filles de [[Lōt]] enfantent, l'un des nouveau-nés reçoit pour nom
-[[Bèn-ʿAmmī]] — ==fils de mon parent== —, et le texte ajoute qu'il est l'ancêtre
-des *bəné ʿAmmōn*. ==Un peuple entier tient dans le mot qui a servi à nommer un
-nourrisson.==
+Et c'est aussi pourquoi la formule fonctionne dans l'autre sens. Quand deux filles de [[Lōt]] enfantent, l'un des nouveau-nés reçoit pour nom [[Bèn-ʿAmmī]] — ==fils de mon parent== —, et le texte ajoute qu'il est l'ancêtre des *bəné [[ʿAmmon|ʿAmmōn]]*. ==Un peuple entier tient dans le mot qui a servi à nommer un nourrisson.==
 
 ## Il n'est pas l'enfanté
 
-L'hébreu a un autre mot pour ça, et le corpus les distingue à quelques versets
-d'intervalle : *yèlèd*, l'enfanté, qui dit qu'on est venu au monde et rien de
-plus. Sa fiche est voisine, et elle montre la scène où les deux se relaient.
+L'hébreu a un autre mot pour ça, et le corpus les distingue à quelques versets d'intervalle : *yèlèd*, l'enfanté, qui dit qu'on est venu au monde et rien de plus. Sa fiche est voisine, et elle montre la scène où les deux se relaient.
 
-Tenez les deux ensemble : *yèlèd* regarde ==vers l'arrière==, vers le fait
-d'être né. *Bén* regarde ==vers le haut et autour==, vers ce dont on relève.
+Tenez les deux ensemble : *yèlèd* regarde ==vers l'arrière==, vers le fait d'être né. *Bén* regarde ==vers le haut et autour==, vers ce dont on relève.
 
 ## Un des plus vieux mots de la maison
 
-Les langues voisines l'ont presque toutes : *bn* en phénicien et à Ougarit,
-*binu* en akkadien, *ibn* en arabe. L'araméen dit *bař*, avec un *ř* que personne
-n'explique tout à fait.
+Les langues voisines l'ont presque toutes : *bn* en phénicien et à Ougarit, *binu* en akkadien, *ibn* en arabe. L'araméen dit *bař*, avec un *ř* que personne n'explique tout à fait.
 
-On l'a rapproché du verbe *bānāh*, bâtir : le fils serait ce qui bâtit la maison.
-L'idée est belle, et la langue ne la prouve pas. Les deux mots peuvent être nés
-chacun de leur côté.
+On l'a rapproché du verbe *bānāh*, bâtir : le fils serait ce qui bâtit la maison. L'idée est belle, et la langue ne la prouve pas. Les deux mots peuvent être nés chacun de leur côté.
 
 ## Voir aussi
 
-*bath*, son exact pendant féminin. *ʾāv*, qui fait le même travail par l'autre
-bout. *yèlèd*, l'enfanté. *bayith*, la maison dont on est le *bén*. *tōlədoth*,
-la formule qui structure les listes. **shém**, qui fait exister ce que la liste nomme.
+*bath*, son exact pendant féminin. *ʾāv*, qui fait le même travail par l'autre bout. *yèlèd*, l'enfanté. *bayith*, la maison dont on est le *bén*. *tōlədoth*, la formule qui structure les listes. **shém**, qui fait exister ce que la liste nomme.
 
 ## D'où nous le savons
 
@@ -114,9 +73,7 @@ la formule qui structure les listes. **shém**, qui fait exister ce que la liste
 
 ## Formes
 
-ben · benei · beno · ben-bayit · ben-baqar · ben-nekhar ·
-ben-meshiq · ben-meʾah shanah · ben-shemonim shanah · ben-shemonat yamim ·
-benei ha-ʾelohim · benei ha-ʾadam · bəné · bəné hā-ʾĕlohīm
+ben · benei · beno · ben-bayit · ben-baqar · ben-nekhar · ben-meshiq · ben-meʾah shanah · ben-shemonim shanah · ben-shemonat yamim · benei ha-ʾelohim · benei ha-ʾadam · bəné · bəné hā-ʾĕlohīm
 
 ## Source
 

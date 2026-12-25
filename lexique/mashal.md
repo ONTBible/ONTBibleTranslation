@@ -10,15 +10,15 @@
 
 Au quatrième jour, **ʾĔlohīm** installe les luminaires, et le texte dit pourquoi : « *pour gouverner le jour et la nuit, et pour séparer la lumière et la ténèbre* » (*li-mshol ba-yōm ū-va-laylāh* / לִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה, *Genèse* 1:18). ==*Māshal*, c'est gouverner== : avoir la main sur un domaine.
 
-Mesure ce que cette phrase fait, dans le monde où elle est écrite. Les peuples voisins se prosternent devant le soleil et la lune, et la Torah met en garde contre cela (*Deutéronome* 4:19). Ici, le texte ne les nomme même pas. Il dit *le grand luminaire* et *le petit luminaire*, comme on dirait la grande lampe et la petite.
+Mesure ce que cette phrase fait, dans le monde où elle est écrite. Les peuples voisins se prosternent devant le soleil et la lune, et la *Tōřāh* met en garde contre cela (*Deutéronome* 4:19). Ici, le texte ne les nomme même pas. Il dit *le grand luminaire* et *le petit luminaire*, comme on dirait la grande lampe et la petite.
 
 Et il leur donne un travail : éclairer, séparer, marquer les *mōʿădīm*, les temps fixés. ==Ils gouvernent, mais sur un domaine qu'on leur a remis.== L'homme aussi reçoit le sien, avec un autre verbe, *řādāh* (*Genèse* 1:28).
 
 ## Le serviteur, le vice-roi
 
-Le verbe sert ensuite aux hommes. Le vieux serviteur d'[[ʾAvřāhām]] est « *celui qui gouverne sur tout ce qui est à lui* » (*Genèse* 24:2). Il ne possède rien, et tout passe par lui. Yōséf dit à ses frères qu'**ʾĔlohīm** l'a fait « *gouverneur de tout le pays de [[Mitsřayim]]* » (45:8), alors que Pařʿoh est toujours sur son trône.
+Le verbe sert ensuite aux hommes. Le vieux serviteur d'[[ʾAvřāhām]] est « *celui qui gouverne sur tout ce qui est à lui* » (*Genèse* 24:2). Il ne possède rien, et tout passe par lui. [[Yosef-fils-de-Yaʿaqov|Yōséf]] dit à ses frères qu'**ʾĔlohīm** l'a fait « *gouverneur de tout le pays de [[Mitsřayim]]* » (45:8), alors que [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] est toujours sur son trône.
 
-Quand on offre à Gidʿōn de fonder une dynastie, il refuse avec ce verbe, trois fois dans une seule phrase : « *moi, je ne gouvernerai pas sur vous, et mon fils ne gouvernera pas sur vous : **YHWH** gouvernera sur vous* » (*Juges* 8:23).
+Quand on offre à [[Gidʿon|Gidʿōn]] de fonder une dynastie, il refuse avec ce verbe, trois fois dans une seule phrase : « *moi, je ne gouvernerai pas sur vous, et mon fils ne gouvernera pas sur vous : **YHWH** gouvernera sur vous* » (*Juges* 8:23).
 
 ## Ce qui est couché à la porte
 

@@ -10,7 +10,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 Il a quatre-vingt-dix-neuf ans quand on lui change son nom. « *On ne t'appellera plus [[ʾAvřām]] ; ton **shém** sera ʾAvřāhām, car je te fais père d'une multitude de* **gōyim** » (*Genèse* 17:5).
 

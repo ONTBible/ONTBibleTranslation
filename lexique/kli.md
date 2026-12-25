@@ -8,7 +8,7 @@
 
 ## Le potier et l'objet manqué
 
-Entre chez un potier. Yiřməyāhū y est descendu, et il regarde les deux pierres tourner.
+Entre chez un potier. [[Yirmeyahu|Yiřməyāhū]] y est descendu, et il regarde les deux pierres tourner.
 
 > « *Et le* **kəlī** *qu'il faisait avec l'argile fut gâté dans la main du potier. Et il recommença, et il en fit un autre* **kəlī**, *comme il était droit aux yeux du potier de le faire.* » (Jérémie 18:4)
 
@@ -38,13 +38,13 @@ La matière compte pourtant, et la loi s'en occupe. Un **kəlī** de terre deven
 
 Le mot sert aussi à parler des hommes, et c'est toujours une image. Un roi rejeté est « *un* **kəlī** *dont personne ne veut* » (Jérémie 22:28). Un homme oublié de tous dit : « *je suis comme un* **kəlī** *perdu* » (Psaume 31:13 (31:12)).
 
-La *Bəřīth Ḥădāshāh* reprend l'image en grec, avec le mot *skeuos*. Shāʾūl de Tarsos y est « *un* skeuos *de choix* », pour porter un nom devant les peuples (Actes 9:15). Et lui-même écrit : « *nous avons ce trésor dans des* skeuos *d'argile* » (2 Corinthiens 4:7).
+La *Bəřīth Ḥădāshāh* reprend l'image en grec, avec le mot *skeuos*. [[Shaʾul-de-Tarsos|Shāʾūl]] de [[Tarsos]] y est « *un* skeuos *de choix* », pour porter un nom devant les peuples (Actes 9:15). Et lui-même écrit : « *nous avons ce trésor dans des* skeuos *d'argile* » (2 Corinthiens 4:7).
 
 ## Un kəlī pour entendre, un kəlī pour voir
 
 Les maîtres du Talmud ont pris l'image pour l'écoute. Chez les hommes, dit Rabbi Zeira, « *un* **kəlī** *vide reçoit, un* **kəlī** *plein ne reçoit pas* ». Avec Dieu, c'est l'inverse : « *le plein reçoit, le vide ne reçoit pas* » (*Berakhot* 40a). Il le tire du verbe doublé de l'*Exode*, *ʾim shāmōaʿ tishmaʿ*, « *si écouter, tu écoutes* » (15:26). ==Celui qui a déjà écouté peut écouter encore.==
 
-Un récit montre quelque chose de proche pour les yeux. Le serviteur d'ʾĔlīshāʿ sort au matin et ne voit que l'armée qui encercle la ville. ʾĔlīshāʿ prie : « *ouvre ses yeux, et qu'il voie* ». Et la montagne est pleine de chevaux et de chars de feu (2 Rois 6:15-17). Le récit ne dit pas qu'ils viennent d'arriver. ==Ce qui a changé, ce sont les yeux qui regardent.== Le mot **kəlī** n'est pas dans ce récit, mais l'image y est : on reçoit selon ce qu'on est. Elle aide à comprendre l'**ʿōlām**, ce qui échappe au regard.
+Un récit montre quelque chose de proche pour les yeux. Le serviteur d'[[ʾElishaʿ|ʾĔlīshāʿ]] sort au matin et ne voit que l'armée qui encercle la ville. [[ʾElishaʿ|ʾĔlīshāʿ]] prie : « *ouvre ses yeux, et qu'il voie* ». Et la montagne est pleine de chevaux et de chars de feu (2 Rois 6:15-17). Le récit ne dit pas qu'ils viennent d'arriver. ==Ce qui a changé, ce sont les yeux qui regardent.== Le mot **kəlī** n'est pas dans ce récit, mais l'image y est : on reçoit selon ce qu'on est. Elle aide à comprendre l'**ʿōlām**, ce qui échappe au regard.
 
 Aucun verset n'emploie le mot **kəlī** pour dire où la **Řūaḥ** de **YHWH** se pose. L'image vient des hommes comparés à des **kélīm**, et du Talmud.
 

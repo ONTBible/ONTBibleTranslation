@@ -10,7 +10,7 @@
 
 ## Le verbe de tous les jours
 
-Sāřāh fait des galettes pour trois voyageurs (*Genèse* 18:6). [[Noaḥ]] fait une arche. Un père fait une belle tunique à son fils préféré (*Genèse* 37:3). En hébreu, tout cela se dit avec un seul verbe : *ʿāsāh* (עָשָׂה), ==faire==.
+[[Sarah|Sāřāh]] fait des galettes pour trois voyageurs (*Genèse* 18:6). [[Noaḥ]] fait une arche. Un père fait une belle tunique à son fils préféré (*Genèse* 37:3). En hébreu, tout cela se dit avec un seul verbe : *ʿāsāh* (עָשָׂה), ==faire==.
 
 C'est l'un des mots les plus fréquents de la Bible : il y paraît plus de deux mille six cents fois. Et ce verbe ordinaire se trouve au premier chapitre, à côté d'un verbe rare.
 

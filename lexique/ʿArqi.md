@@ -8,9 +8,9 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
-(*ha-ʿařqī* / הָעַרְקִי) : ==celui de ʿArqa==. Le mot désigne les gens d'une ville. Elle existe encore : c'est ʿArqa, au nord du Liban, non loin de la mer.
+(*ha-ʿařqī* / הָעַרְקִי) : ==celui de ʿArqa==. Le mot désigne les gens d'une ville. Elle existe encore : c'est ʿArqa, au septentrion du Liban, non loin de la mer.
 
 ## Une ville qui a écrit au roi
 
@@ -22,7 +22,7 @@ C'est le même nom. Quand *Genèse* 10 écrit ==ʿAřqī==, il parle donc d'une 
 
 ==ʿAřqī== est l'un des onze que [[Kenaʿan|Kənaʿan]] engendre (Genèse 10:15-18). On le lit une seconde fois dans les *Chroniques*, qui recopient la liste (1 Chroniques 1:15).
 
-La liste commence par [[Tsidon|Tsīdon]], le port. Elle passe par des peuples de l'intérieur, puis finit par un groupe de villes du nord : ʿArqa, [[ʾArwadi|ʾArwād]] sur son île, [[Ḥamati|Ḥămāth]] dans les terres. Ces « fils » sont ==des villes et des peuples== autant que des personnes. Le chapitre dessine une carte avec les mots d'une famille.
+La liste commence par [[Tsidon|Tsīdon]], le port. Elle passe par des peuples de l'intérieur, puis finit par un groupe de villes du septentrion : ʿArqa, [[ʾArwadi|ʾArwād]] sur son île, [[Ḥamati|Ḥămāth]] dans les terres. Ces « fils » sont ==des villes et des peuples== autant que des personnes. Le chapitre dessine une carte avec les mots d'une famille.
 
 ## Voir aussi
 
@@ -39,5 +39,4 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥam|Ḥām]] son grand-père ;
 
 6208 · עַרְקִי
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 10:17*.
+On lit ce nom en *Genèse* 10:17.

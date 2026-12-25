@@ -9,23 +9,23 @@
 
 ## Cela continue
 
-« *Je suis Yōséf. Mon père est-il ʿōd vivant ?* » (*Genèse* 45:3). Voilà le mot. *ʿŌd* (*ʿōd* / עוֹד) dit ==que cela continue== : encore, toujours, de nouveau. Le français le rend bien.
+« *Je suis [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Mon père est-il ʿōd vivant ?* » (*Genèse* 45:3). Voilà le mot. *ʿŌd* (*ʿōd* / עוֹד) dit ==que cela continue== : encore, toujours, de nouveau. Le français le rend bien.
 
 Ce qu'il faut voir, c'est ce qui se passe quand on lui met une négation.
 
 ## Avec *loʾ*, une porte se ferme
 
-*Loʾ… ʿōd* ne veut pas dire « pas encore ». Il veut dire « ==ne… plus== ». Moshèh, à cent vingt ans, dit : « *je ne peux plus sortir et entrer* » (*Deutéronome* 31:2).
+*Loʾ… ʿōd* ne veut pas dire « pas encore ». Il veut dire « ==ne… plus== ». [[Mosheh|Moshèh]], à cent vingt ans, dit : « *je ne peux plus sortir et entrer* » (*Deutéronome* 31:2).
 
 Les grandes promesses se bâtissent avec ces deux petits mots. Après les eaux, **ʾĔlohīm** dit à [[Noaḥ]] : « *toute chair ne sera plus retranchée par les eaux du **mabbūl**, et il n'y aura plus de **mabbūl** pour détruire l'**ʾèřèts*** » (*wə-loʾ yihyèh ʿōd mabbūl* / וְלֹא יִהְיֶה עוֹד מַבּוּל, *Genèse* 9:11). ==Deux fois *loʾ… ʿōd* dans un seul verset==, et une troisième quatre versets plus loin.
 
-Le même tour change un nom : « *on n'appellera plus ton **shém** [[ʾAvřām]], ton **shém** sera [[ʾAvřāhām]]* » (17:5). Et Yəshaʿyāhū s'en sert pour les armes : « *un **gōy** ne lèvera plus l'épée contre un **gōy**, et ils n'apprendront plus la guerre* » (*Ésaïe* 2:4).
+Le même tour change un nom : « *on n'appellera plus ton **shém** [[ʾAvřām]], ton **shém** sera [[ʾAvřāhām]]* » (17:5). Et [[Yeshaʿyahu|Yəshaʿyāhū]] s'en sert pour les armes : « *un **gōy** ne lèvera plus l'épée contre un **gōy**, et ils n'apprendront plus la guerre* » (*Ésaïe* 2:4).
 
 ## Sans négation, ce qui dure
 
 Juste avant la promesse à [[Noaḥ]], **YHWH** se parle à lui-même. Il dit deux fois *loʾ… ʿōd* : je ne frapperai plus (8:21). Puis il retourne le mot :
 
-> « *ʿOd tous les jours de l'**ʾèřèts**, semailles et moisson, froid et chaleur, été et hiver, jour et nuit ne cesseront pas* » (*Genèse* 8:22).
+> « *ʿŌd tous les jours de l'**ʾèřèts**, semailles et moisson, froid et chaleur, été et hiver, jour et nuit ne cesseront pas* » (*Genèse* 8:22).
 
 ==Tant que dure la Terre.== D'un verset à l'autre, le petit mot a fermé la porte aux eaux et l'a ouverte aux saisons.
 

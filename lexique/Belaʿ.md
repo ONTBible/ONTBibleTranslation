@@ -6,11 +6,11 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Bèlaʿ* / בֶּלַע), et le texte ajoute aussitôt : « *c'est [[Tsoʿař]]* ». C'est l'ancien nom de la ville.
 
-Les mêmes lettres font le verbe *bālaʿ*, ==avaler, engloutir==. *Bereshit Rabbah* en tire une histoire : la ville s'appelait ainsi parce que ses habitants avaient été engloutis. Le texte, lui, ne raconte rien de tel. D'ailleurs des hommes portent aussi ce nom, comme un roi d'ʾĔdōm (*Genèse* 36:32).
+Les mêmes lettres font le verbe *bālaʿ*, ==avaler, engloutir==. *Bereshit Rabbah* en tire une histoire : la ville s'appelait ainsi parce que ses habitants avaient été engloutis. Le texte, lui, ne raconte rien de tel. D'ailleurs des hommes portent aussi ce nom, comme un roi d'[[ʾEdom|ʾĔdōm]] (*Genèse* 36:32).
 
 ## La ville sans roi nommé
 
@@ -27,6 +27,14 @@ Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿo
 Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
 
 Ce qu'elle deviendra : [[Tsoʿař]], le refuge de [[Lōt]].
+
+## Le même nom
+
+Trois autres personnes le portent.
+
+- [[Belaʿ-fils-de-Binyamin|Bèlaʿ, fils de Binyāmin]]
+- [[Belaʿ-fils-de-Beʿor|Bèlaʿ, fils de Bəʿōř]]
+- [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ, fils de ʿĀzāz]]
 
 ## D'où nous le savons
 

@@ -7,7 +7,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais. Il se fait bien plus en avant que le *ḥ*.
 
-## Le shém
+## Le **Shém**
 
 Une maison est finie. Les murs tiennent, le toit est posé, et pourtant on n'y habite pas encore. Il manque le jour où l'on y entre. Ce jour-là s'appelle *ḥānakh* (*ḥānakh* / חָנַךְ).
 
@@ -55,6 +55,14 @@ Sa lignée : [[Metoushelaḥ|Məthūshèlaḥ]] son fils, qui vivra plus longtem
 
 Le même verbe : *hālakh*, à cette même forme, est déjà celui de **YHWH** **ʾĔlohīm** dans le Jardin (Genèse 3:8). [[Noaḥ]] *cheminera* lui aussi avec **ʾĔlohīm** (Genèse 6:9), et [[ʾAvřāhām]] s'entendra dire de cheminer ==devant== lui (Genèse 17:1).
 
+## Le même nom
+
+Trois autres personnes le portent.
+
+- [[Ḥanokh-fils-de-Midyan|Ḥănokh, fils de Midyān]]
+- [[Ḥanokh-fils-de-Qayin|Ḥănōkh, fils de Qayin]]
+- [[Ḥanokh-fils-de-Reʾuven|Ḥănōkh, fils de Řəʾūvén]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les cinq emplois du verbe et les huit « il mourut » de Genèse 5 y sont comptés un par un.
@@ -67,4 +75,4 @@ Le même verbe : *hālakh*, à cette même forme, est déjà celui de **YHWH** *
 
 — · חֲנוֹךְ
 
-Le texte hébreu donne un seul numéro au nom, 2585, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.
+Les dictionnaires donnent un seul numéro à ce nom, 2585, et quatre hommes portent ce nom dans la *Genèse*. Le numéro est le leur à tous.

@@ -6,9 +6,9 @@
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 
-## Le shém
+## Le **Shém**
 
-On lit quatre lettres araméennes sur des morceaux de cuir : ההיה. Elles n'ont pas de voyelles. ==Hahyah ou Ahyah, personne ne peut trancher==, et l'ONT garde les deux.
+On lit quatre lettres araméennes sur des morceaux de cuir : ההיה. Elles n'ont pas de voyelles. ==Hahyah ou [[Ahyah]], personne ne peut trancher==, et l'ONT garde les deux.
 
 Ce que le nom veut dire n'est pas sûr non plus. Józef Milik, qui a publié ces fragments, y entendait le verbe *être*, comme dans le nom de son frère [[ʾOhyah]]. George Nickelsburg y voyait un jeu sur le nom de **YHWH**. Loren Stuckenbruck pense plutôt que la fin, *-yah*, est une forme courte de ce Nom, comme tant d'autres noms finissent par **ʾÉl**. Il ajoute que la question reste ouverte.
 
@@ -16,7 +16,7 @@ Ce que le nom veut dire n'est pas sûr non plus. Józef Milik, qui a publié ces
 
 Hahyah est l'un des **gibbarayaʾ**, ces êtres démesurés nés des **ʿīřīn** et des filles des hommes. On le donne pour fils de [[Shemiḥazah]]. Dans les fragments, il ne va jamais loin de son frère : ils parlent ensemble du châtiment qui vient, et ils rêvent tous les deux.
 
-==Le songe du jardin est le sien.== Le morceau de cuir a perdu le nom du rêveur, mais celui qui raconte après lui est « *son frère ʾOhyah* ». Des plants, de l'eau, puis des langues de feu. Il se réveille, le souffle court. Les deux frères vont raconter leurs songes à l'assemblée.
+==Le songe du jardin est le sien.== Le morceau de cuir a perdu le nom du rêveur, mais celui qui raconte après lui est « *son frère [[ʾOhyah]]* ». Des plants, de l'eau, puis des langues de feu. Il se réveille, le souffle court. Les deux frères vont raconter leurs songes à l'assemblée.
 
 Et là, plus rien. Les **gibbarayaʾ** sont les plus forts de la terre, et ==pas un ne sait lire un rêve==. Alors on envoie [[Mahaway]] chez [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], le scribe.
 

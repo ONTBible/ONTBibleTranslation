@@ -6,13 +6,13 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Tidʿāl* / תִּדְעָל), roi de [[Goyyim|Gōyim]]. L'hébreu ne l'explique pas. Mais le nom ressemble beaucoup à *Tudhaliya*, que quatre rois hittites ont porté entre 1400 et 1200 environ avant notre ère. Leur pays était l'Anatolie, la Turquie d'aujourd'hui. ==C'est une parenté de nom== : elle ne dit pas lequel de ces rois serait le nôtre, ni même si c'est l'un d'eux.
 
 ## Roi de quoi ?
 
-Son titre est étrange. Les autres sont rois d'un pays : [[Shinʿāř]], ʾÈllāsāř, [[ʿÉlām]]. Lui est roi de *gōyim*, et **gōyim** est le mot ordinaire pour dire ==les peuples==.
+Son titre est étrange. Les autres sont rois d'un pays : [[Shinʿāř]], [[ʾEllasar|ʾÈllāsāř]], [[ʿÉlām]]. Lui est roi de *gōyim*, et **gōyim** est le mot ordinaire pour dire ==les peuples==.
 
 On l'a compris de plusieurs façons, depuis longtemps :
 
@@ -41,5 +41,4 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 
 8413 · תִּדְעָל
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 14:1*.
+On lit ce nom en *Genèse* 14:1.

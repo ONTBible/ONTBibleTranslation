@@ -6,7 +6,7 @@
 
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Dodānīm* / דֹּדָנִים), le quatrième fils de [[Yawan|Yāwān]], porte peut-être ==un nom mal recopié==.
 
@@ -36,5 +36,4 @@ Un autre nom où les deux mêmes lettres se sont mêlées : [[Rifat|Řīfath]].
 
 1721 · דֹּדָנִים
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 10:4*.
+On lit ce nom en *Genèse* 10:4.

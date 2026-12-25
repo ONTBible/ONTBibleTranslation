@@ -19,7 +19,7 @@ En français, c'est la place qui parle : « le chien mord l'homme » n'est pas
 
 *ʾÈth* aide le lecteur. Vois ce verset, où ce qui est atteint vient en premier : « ==ʾèth== *ta voix j'ai entendu dans le Jardin* » (Genèse 3:10). Sans le panneau, on hésiterait un instant.
 
-Ce n'est pas obligatoire pour autant. Les vieux poèmes s'en passent très bien. Le chant de la mer (Exode 15:2-18) et celui de Dəvōřāh (Juges 5) n'en ont pas un seul.
+Ce n'est pas obligatoire pour autant. Les vieux poèmes s'en passent très bien. Le chant de la mer (Exode 15:2-18) et celui de [[Devorah|Dəvōřāh]] (Juges 5) n'en ont pas un seul.
 
 ## Seulement devant ce qu'on connaît
 

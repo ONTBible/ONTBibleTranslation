@@ -12,7 +12,7 @@
 
 Deux hommes se disputent un puits. [[ʾAvraham|ʾAvřāhām]] l'a creusé, les gens du roi l'ont pris. Il faut s'entendre. [[ʾAvraham|ʾAvřāhām]] met alors sept agnelles à part, et le roi demande ce que cela veut dire.
 
-« *Tu prendras les sept agnelles de ma main, pour que ce soit un témoignage que j'ai creusé ce puits* » (*Genèse* 21:30). Ils se prêtent serment, et le lieu s'appelle Bəʾéř Shèvaʿ, ==le puits du sept, ou le puits du serment== (21:31).
+« *Tu prendras les sept agnelles de ma main, pour que ce soit un témoignage que j'ai creusé ce puits* » (*Genèse* 21:30). Ils se prêtent serment, et le lieu s'appelle [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], ==le puits du sept, ou le puits du serment== (21:31).
 
 Car en hébreu les deux mots sont de la même famille. *Shèvaʿ* (שֶׁבַע), c'est sept. *Nishbaʿ*, c'est jurer. Beaucoup de savants pensent que jurer, c'était à l'origine ==se lier par sept choses==.
 
@@ -22,7 +22,7 @@ La Bible aime ce nombre, et souvent il ferme quelque chose.
 
 - Le septième jour, **ʾĔlohīm** a fini son ouvrage (*Genèse* 2:2).
 - La septième année, la terre se repose, on ne sème pas (*Lévitique* 25:4).
-- Autour de Yəřīḥō, sept **kohănīm** portent sept cors, et le septième jour on fait sept fois le tour (*Josué* 6:4).
+- Autour de [[Yeriḥo|Yəřīḥō]], sept **kohănīm** portent sept cors, et le septième jour on fait sept fois le tour (*Josué* 6:4).
 - Un général malade doit se plonger sept fois dans le [[Yarden|Yařdén]]. Au bout de la septième, il est guéri (*2 Rois* 5:10-14).
 
 Aucun texte ne dit : « sept veut dire plénitude ». C'est l'usage qui le montre. ==On va jusqu'à sept, et la chose est faite.==

@@ -8,7 +8,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 Ce n'est pas un nom. C'est un bâtiment.
 
@@ -26,11 +26,11 @@ Regardez qui reçoit un nom dans ces chapitres, et le silence devient audible.
 
 [[Malkī-Tsèdèq]] est nommé, et son **shém** se laisse lire : **mèlèkh** et **tsèdèq**. [[Kedorlaʿomer|Kədořlāʿomèř]] est nommé, et [[ʾAmřāfèl]], et [[ʾAřyōkh]], et [[Tidʿāl]] — quatre rois de l'orient dont le récit n'avait aucun besoin de retenir les noms, et qui les portent. [[Bèřaʿ]] et [[Biřshaʿ]] sont nommés, et dans leurs *shémōth* on a entendu **řaʿ** et **řāshāʿ**, sans que le texte le dise.
 
-Le roi de [[Mitsřayim]], non. Dans *Genèse* et dans *Exode*, ==aucun Pařʿoh ne porte de nom==. Ni celui qui prend [[Sarai|Sāřay]], ni celui qui élève Yōséf, ni le « *roi nouveau* » d'*Exode* 1:8, ni celui à qui [[Moshèh]] parle.
+Le roi de [[Mitsřayim]], non. Dans *Genèse* et dans *Exode*, ==aucun Pařʿoh ne porte de nom==. Ni celui qui prend [[Sarai|Sāřay]], ni celui qui élève [[Yosef-fils-de-Yaʿaqov|Yōséf]], ni le « *roi nouveau* » d'*Exode* 1:8, ni celui à qui [[Moshèh]] parle.
 
-Plus tard, deux en auront un : Pařʿoh Nəkhoh, qui monte vers l'Euphrate (*2 Rois* 23:29), et Pařʿoh Ḥofřaʿ (*Jérémie* 44:30).
+Plus tard, deux en auront un : [[Nekho|Pařʿoh]] [[Nekho|Nəkhoh]], qui monte vers l'Euphrate (*2 Rois* 23:29), et Pařʿoh [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Ḥofřaʿ]] (*Jérémie* 44:30).
 
-Le silence des premiers livres peut n'être que ==l'usage égyptien==. En Égypte aussi, on a longtemps dit « Pharaon » tout court : le nom propre ne s'ajoute au titre qu'à partir du dixième siècle environ. Les deux rois nommés viennent après. Le texte, lui, ne dit pas pourquoi il se tait.
+Le silence des premiers livres peut n'être que ==l'usage égyptien==. En [[Mitsrayim|Mitsřayim]] aussi, on a longtemps dit « Pharaon » tout court : le nom propre ne s'ajoute au titre qu'à partir du dixième siècle environ. Les deux rois nommés viennent après. Le texte, lui, ne dit pas pourquoi il se tait.
 
 Mais ce silence a un effet, et on peut le lire. Celui qui demande « *qui est **YHWH**, pour que j'écoute sa voix ?* » (*Exode* 5:2) n'a pas de nom lui-même. Il est ==sa maison==. Et le nom qu'il dit ne pas connaître, lui, est écrit.
 
@@ -42,7 +42,7 @@ Elle est brève et elle donne le ton.
 
 L'écho est dans les consonnes, et il ne survit à aucune traduction. שָׂרֵי, « les **sāřīm** de », et שָׂרַי, le **shém** de [[Sarai|Sāřay]], s'écrivent ==avec les trois mêmes lettres==. Le lien de son **shém** avec *sař* est l'explication la plus répandue, non une certitude. L'écho, lui, est sur la page.
 
-Puis la maison est frappée : « **YHWH** *frappa Pařʿoh de grands* nəgāʿīm*, et sa maison* » (*Genèse* 12:17). Le mot (*nègaʿ* / נֶגַע) reviendra au singulier pour ==le dernier coup== porté à ce même pays, des générations plus bas : « *encore un* nègaʿ*, je le ferai venir sur Pařʿoh et sur [[Mitsřayim]]* » (*Exode* 11:1). ==Le premier Pařʿoh du corpus subit déjà, en petit, ce que le dernier subira en grand.==
+Puis la maison est frappée : « **YHWH** *frappa [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh]] de grands* nəgāʿīm*, et sa maison* » (*Genèse* 12:17). Le mot (*nègaʿ* / נֶגַע) reviendra au singulier pour ==le dernier coup== porté à ce même pays, des générations plus bas : « *encore un* nègaʿ*, je le ferai venir sur Pařʿoh et sur [[Mitsřayim]]* » (*Exode* 11:1). ==Le premier Pařʿoh du corpus subit déjà, en petit, ce que le dernier subira en grand.==
 
 ## Voir aussi
 
@@ -51,6 +51,20 @@ Le pays et sa maison : [[Mitsřayim]], dont le **shém** a la forme d'un duel. O
 La scène : [[ʾAvřām]] qui descend, [[Sarai|Sāřay]] qui est prise, et les trois lettres de **sař** qui les relient sans que le français l'entende.
 
 Les rois qui, eux, sont nommés : [[Malkī-Tsèdèq]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], [[Bèřaʿ]] — la comparaison est ce qui rend le silence lisible.
+
+## Le même nom
+
+Neuf autres personnes le portent.
+
+- [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh de la sortie de Mitsřayim]]
+- [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, au temps d'ʾAvřām]]
+- [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, au temps de Shəlomoh]]
+- [[Parʿoh-au-temps-de-Yosef|Pařʿoh, au temps de Yōséf]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, au temps de Ḥizqiyyāhū]]
+- [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, celui de la coupe de vin]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, père de Bithyāh]]
+- [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, qui jette les garçons au fleuve]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ au temps de Tsidqiyyāhū]]
 
 ## D'où nous le savons
 

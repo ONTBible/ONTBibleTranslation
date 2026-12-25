@@ -9,11 +9,11 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ləhāvīm* / לְהָבִים) est très probablement ==un nom des Libyens==. L'hébreu les appelle d'habitude *Lūvīm*. Entre les deux, une seule lettre change au milieu du mot : un *h* d'un côté, un *w* de l'autre. L'un des deux est peut-être une déformation de l'autre.
 
-Les Libyens vivaient à l'occident de l'Égypte. Il est donc naturel que la table les range parmi les fils de [[Mitsrayim|Mitsřayim]].
+Les Libyens vivaient à l'occident de [[Mitsrayim|Mitsřayim]]. Il est donc naturel que la table les range parmi les fils de [[Mitsrayim|Mitsřayim]].
 
 ## Des flammes ?
 
@@ -23,7 +23,7 @@ Un lecteur hébreu pouvait donc voir le feu dans ce nom. Mais c'est une rencontr
 
 ## Ce qu'ils deviennent
 
-Sous le nom de Ləhāvīm, on ne les revoit plus. Sous celui de *Lūvīm*, oui. *Nahoum* 3:9 les montre avec [[Put|Pūt]], venus au secours de Thèbes, la grande ville d'Égypte.
+Sous le nom de Ləhāvīm, on ne les revoit plus. Sous celui de *Lūvīm*, oui. *Nahoum* 3:9 les montre avec [[Put|Pūt]], venus au secours de Thèbes, la grande ville de [[Mitsrayim|Mitsřayim]].
 
 ## Voir aussi
 

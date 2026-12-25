@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Pəřizzī* / פְּרִזִּי). On y entend *pəřāzī* (פְּרָזִי), ==celui des villages ouverts==. *Deutéronome* 3:5 oppose les villes « *fortifiées, avec une haute muraille, des portes et une barre* » et les villes du *pəřāzī*, qui n'ont rien de tout cela.
 
@@ -16,11 +16,11 @@ Le Pəřizzī serait donc l'homme des hameaux, celui qui dort sans muraille. C'e
 
 ## Ceux qui étaient déjà là
 
-Les bergers d'[[ʾAvřām]] et ceux de [[Lōt]] se disputent les pâturages. Et la phrase s'interrompt : « *le Kənaʿănī et le Pəřizzī habitaient alors dans le pays* » (*Genèse* 13:7).
+Les bergers d'[[ʾAvřām]] et ceux de [[Lōt]] se disputent les pâturages. Et la phrase s'interrompt : « *le [[Kenaʿani|Kənaʿănī]] et le Pəřizzī habitaient alors dans le pays* » (*Genèse* 13:7).
 
 Pourquoi le dire ici ? Le texte ne l'explique pas. On peut l'entendre de deux façons. ==La terre est déjà occupée==, il n'y a donc pas assez de place. Ou bien : ==des gens regardent==, et la querelle de deux frères se fait devant témoins. [[ʾAvřām]] répond aussitôt : « *qu'il n'y ait pas de dispute entre moi et toi, car nous sommes des frères* » (*Genèse* 13:8).
 
-Une génération après l'autre, le regard des voisins compte. Quand ses fils ont massacré les hommes de Shəkhèm, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tremble devant « *le Kənaʿănī et le Pəřizzī* » : nous sommes peu nombreux, ils vont se rassembler contre nous (*Genèse* 34:30).
+Une génération après l'autre, le regard des voisins compte. Quand ses fils ont massacré les hommes de [[Shekhem|Shəkhèm]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tremble devant « *le [[Kenaʿani|Kənaʿănī]] et le Pəřizzī* » : nous sommes peu nombreux, ils vont se rassembler contre nous (*Genèse* 34:30).
 
 ## Un nom dans les listes
 
@@ -49,16 +49,4 @@ La scène où il paraît : la dispute entre les bergers d'[[ʾAvřām]] et de [[
 
 6522 · פְּרִזִּי
 
-==Forme dérivée, et non attestée.== Le témoin n'écrit ce gentilé
-==qu'à l'article== — `הַפְּרִזִּי` à *Bə-řéʾshīth 13:7* et partout ailleurs. La forme de
-dictionnaire est donc ==reconstruite==, non relevée, et la fiche le déclare
-plutôt que de le taire. Le précédent est celui de **ḥuqqāh**, dont aucun
-verset ne porte la forme de base.
-
-==Ce qui a été ôté, et selon quelle règle.== L'article hébreu redouble la
-première consonne du mot qu'il porte. On retire donc ce point — ==sauf sur
-ב ג ד כ פ ת==, qui le porteraient de toute façon en tête de mot. Mesurée sur
-les 1482 paires que le témoin écrit des deux façons, cette règle atteint
-==82,3 %== ; sur les seuls gentilés, ==70,3 %==. ==C'est la pire catégorie du
-corpus==, et c'est pourquoi chaque forme est ici vérifiée une à une plutôt que
-dérivée en masse.
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַפְּרִזִּי, en *Genèse* 13:7 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.

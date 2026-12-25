@@ -12,20 +12,20 @@ L'homme prend une brebis, la couche, la tient entre ses genoux. Les lames passen
 
 ## Les cheveux, et les armées
 
-On tond aussi une tête, en signe de deuil. Quand Job a tout perdu, il « *se leva, déchira son manteau et* **gāzaz** *sa tête* » (*wa-yāgoz ʾèth řoʾshō* / וַיָּגָז אֶת רֹאשׁוֹ), Job 1:20. Mīkhāh le demande à une ville dont les enfants partent en exil : « *Rase-toi,* **gāzaz**, *pour les fils que tu chérissais* » (Michée 1:16).
+On tond aussi une tête, en signe de deuil. Quand Job a tout perdu, il « *se leva, déchira son manteau et* **gāzaz** *sa tête* » (*wa-yāgoz ʾèth řoʾshō* / וַיָּגָז אֶת רֹאשׁוֹ), Job 1:20. [[Mikhah|Mīkhāh]] le demande à une ville dont les enfants partent en exil : « *Rase-toi,* **gāzaz**, *pour les fils que tu chérissais* » (Michée 1:16).
 
 Et une fois, ce sont des ennemis nombreux qui seront « *tondus* » : fauchés d'un coup, et disparus (Nahoum 1:12).
 
 ## La tonte est une fête
 
-Les récits parlent de la tonte comme on parlerait d'une moisson. On vient de loin, on mange, on boit. Nāvāl a trois mille moutons, et le soir de la tonte il y a chez lui « *un festin comme le festin du roi* » (1 Samuel 25:36). ʾAvshālōm profite de la sienne pour inviter tous les fils du roi (2 Samuel 13:23).
+Les récits parlent de la tonte comme on parlerait d'une moisson. On vient de loin, on mange, on boit. [[Naval|Nāvāl]] a trois mille moutons, et le soir de la tonte il y a chez lui « *un festin comme le festin du roi* » (1 Samuel 25:36). [[ʾAvshalom|ʾAvshālōm]] profite de la sienne pour inviter tous les fils du roi (2 Samuel 13:23).
 
 La Bible hébraïque raconte quatre tontes, et chaque fois quelqu'un en profite.
 
-- Lāvān est parti tondre : Řāḥél vole les *təřāfīm* de son père, et toute la famille s'enfuit (Genèse 31:19-20).
-- Yəhūdāh monte vers ses tondeurs : Tāmāř l'attend au bord de la route (Genèse 38:12-14).
-- Nāvāl fête sa tonte et renvoie les hommes de Dāwid les mains vides. Il en mourra (1 Samuel 25).
-- ʾAvshālōm fait tuer son frère ʾAmnōn au milieu du festin (2 Samuel 13:28).
+- [[Lavan|Lāvān]] est parti tondre : [[Raḥel|Řāḥél]] vole les *təřāfīm* de son père, et toute la famille s'enfuit (Genèse 31:19-20).
+- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] monte vers ses tondeurs : [[Tamar-belle-fille-de-Yehudah|Tāmāř]] l'attend au bord de la route (Genèse 38:12-14).
+- [[Naval|Nāvāl]] fête sa tonte et renvoie les hommes de [[Dawid|Dāwid]] les mains vides. Il en mourra (1 Samuel 25).
+- [[ʾAvshalom|ʾAvshālōm]] fait tuer son frère [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] au milieu du festin (2 Samuel 13:28).
 
 ==Le jour où tout le monde est occupé et où le vin coule est aussi le jour où l'on ne surveille plus rien.== Les récits ne le disent pas, mais ils y reviennent quatre fois.
 

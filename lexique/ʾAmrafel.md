@@ -8,7 +8,7 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 Il ouvre le récit de la guerre des rois : « *aux jours d'ʾAmřāfèl, roi de [[Shinʿāř]]…* » (*Genèse* 14:1). Puis viennent [[ʾAryokh|ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]] et [[Tidʿal|Tidʿāl]].
 
@@ -34,8 +34,7 @@ Le récit ne fait pas le lien. Mais qui a lu les chapitres dans l'ordre l'entend
 
 ## Voir aussi
 
-Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
-Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
+Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
 
 ## D'où nous le savons
 

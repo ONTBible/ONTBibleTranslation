@@ -6,7 +6,7 @@
 
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Kalnéh* / כַּלְנֵה) est la quatrième ville du royaume de [[Nimřod]], après [[Bāvèl]], [[ʾÈřèkh]] et [[ʾAkkad]], « *au pays de* [[Shinʿāř]] » (Genèse 10:10). On ne sait pas ce que veut dire son nom.
 
@@ -14,13 +14,13 @@
 
 Les trois autres villes sont connues par les tablettes. ==Celle-ci, non.== Aucun texte de Babylonie ne donne une ville de ce nom à cet endroit. Le Talmud y voyait Nippur, et des savants ont proposé d'autres lieux. Rien n'est sûr.
 
-Certains se demandent même si c'est une ville. Avec les mêmes consonnes et d'autres voyelles, on lirait *kullānāh*, ==« elles toutes »==. Le verset dirait alors : [[Bāvèl]], [[ʾÈřèkh]] et [[ʾAkkad]], ==toutes au pays de Shinʿāř==. Le texte tel que les scribes l'ont transmis porte bien un nom de ville. L'autre lecture est une proposition.
+Certains se demandent même si c'est une ville. Avec les mêmes consonnes et d'autres voyelles, on lirait *kullānāh*, ==« elles toutes »==. Le verset dirait alors : [[Bāvèl]], [[ʾÈřèkh]] et [[ʾAkkad]], ==toutes au pays de [[Shinʿar|Shinʿāř]]==. Le texte tel que les scribes l'ont transmis porte bien un nom de ville. L'autre lecture est une proposition.
 
 ## L'autre Kalnéh
 
-Amos nomme aussi une Kalnéh. Il lance aux gens tranquilles de Yisřāʾél : « *Passez à* Kalnéh *et voyez* » (Amos 6:2). ==Ce n'est probablement pas la même ville.== Il l'aligne avec Ḥămāth, loin au septentrion, en Syrie.
+[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] nomme aussi une Kalnéh. Il lance aux gens tranquilles de [[Yisraʾel|Yisřāʾél]] : « *Passez à* Kalnéh *et voyez* » (Amos 6:2). ==Ce n'est probablement pas la même ville.== Il l'aligne avec [[Ḥamat|Ḥămāth]], loin au septentrion, en Syrie.
 
-Ésaïe l'appelle *Kalnō*, à côté d'ʾAřpad et de Ḥămāth (Ésaïe 10:9). Les textes assyriens connaissent là une *Kullani*, prise par le roi Téglath-Phalasar III en 738 avant notre ère. ==Une ville puissante, tombée d'un coup== : Amos n'a qu'à la montrer du doigt.
+Ésaïe l'appelle *Kalnō*, à côté d'[[ʾArpad|ʾAřpad]] et de [[Ḥamat|Ḥămāth]] (Ésaïe 10:9). Les textes assyriens connaissent là une *Kullani*, prise par le roi Téglath-Phalasar III en 738 avant notre ère. ==Une ville puissante, tombée d'un coup== : [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] n'a qu'à la montrer du doigt.
 
 ## Voir aussi
 

@@ -8,7 +8,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Gèthèř* / גֶּתֶר). ==On ne sait ni ce que ce nom veut dire, ni où vivaient ceux qui le portaient.==
 
@@ -34,5 +34,4 @@ Sa maison : [[ʾĂřām]] son père, [[Shem-fils-de-Noaḥ|Shém]] son grand-pè
 
 1666 · גֶּתֶר
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 10:23*.
+On lit ce nom en *Genèse* 10:23.

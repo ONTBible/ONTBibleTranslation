@@ -7,13 +7,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Sāřāh* / שָׂרָה), ==la princesse, celle qui a rang de chef==. C'est le féminin de **sař**.
 
 Avant, elle s'appelait [[Sarai|Sāřay]]. **ʾĔlohīm** change son nom en même temps que celui de son **ʾīsh** : « *tu ne l'appelleras plus [[Sarai|Sāřay]], car Sāřāh est son nom* » (*Genèse* 17:15).
 
-Que change une lettre ? On a souvent entendu dans *Sāřay* « *ma* princesse », celle de quelqu'un ; et dans *Sāřāh* « *la* princesse », tout court. D'autres pensent que *-ay* est une vieille fin de mot féminine, et que les deux noms disaient la même chose. Le texte ne l'explique pas. Il dit ce qui en sort : « *elle deviendra des **gōyim**, des rois de peuples viendront d'elle* » (17:16).
+Que change une lettre ? On a souvent entendu dans [[Sarai|Sāřay]] « *ma* princesse », celle de quelqu'un ; et dans *Sāřāh* « *la* princesse », tout court. D'autres pensent que *-ay* est une vieille fin de mot féminine, et que les deux noms disaient la même chose. Le texte ne l'explique pas. Il dit ce qui en sort : « *elle deviendra des **gōyim**, des rois de peuples viendront d'elle* » (17:16).
 
 ## Celle qui rit
 
@@ -29,9 +29,9 @@ Quand l'enfant naît, on l'appelle [[Yitsḥāq]], *il rit*. Et elle rit encore,
 
 Elle meurt à cent vingt-sept ans, à [[Ḥèvřōn]] (*Genèse* 23:1-2). [[ʾAvřāhām]] la pleure. Puis il se lève, et il négocie.
 
-Il est étranger, il n'a pas un coin de terre. On lui offre une grotte pour rien. Il refuse, il pèse quatre cents sicles d'argent devant tout le monde, et le champ de Makhpélāh est à lui. ==Le premier morceau du pays promis qu'il achète, c'est pour l'y coucher, elle.==
+Il est étranger, il n'a pas un coin de terre. On lui offre une grotte pour rien. Il refuse, il pèse quatre cents sicles d'argent devant tout le monde, et le champ de [[Makhpelah|Makhpélāh]] est à lui. ==Le premier morceau du pays promis qu'il achète, c'est pour l'y coucher, elle.==
 
-Longtemps après, un prophète dira aux découragés : « *regardez vers [[ʾAvřāhām]] votre père, et vers Sāřāh qui vous a enfantés* » (*Ésaïe* 51:2).
+Longtemps après, un **nāvīʾ** dira aux découragés : « *regardez vers [[ʾAvřāhām]] votre père, et vers Sāřāh qui vous a enfantés* » (*Ésaïe* 51:2).
 
 ## Voir aussi
 

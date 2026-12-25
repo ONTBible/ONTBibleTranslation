@@ -8,17 +8,17 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Mitsřayim* / מִצְרַיִם) finit en *-ayim*, comme les mots qui vont par deux, les mains ou les yeux. On y a donc souvent lu ==les deux pays==, la Haute et la Basse vallée du fleuve. Les Égyptiens eux-mêmes disaient « les Deux Terres ».
+(*Mitsřayim* / מִצְרַיִם) finit en *-ayim*, comme les mots qui vont par deux, les mains ou les yeux. On y a donc souvent lu ==les deux pays==, la Haute et la Basse vallée du fleuve. Les Mitsřīm eux-mêmes disaient « les Deux Terres ».
 
 Mais ce n'est pas sûr. D'autres savants n'y voient ==qu'une terminaison de nom de lieu==. Les voisins, eux, disaient le mot sans cette finale : *Muṣur* ou *Miṣir* en Assyrie, et *Miṣr* aujourd'hui encore en arabe. Ce que veut dire la racine, on ne le sait pas.
 
-Les Égyptiens, eux, appelaient leur pays *Kemet*, ==la terre noire==, celle que le Nil dépose en se retirant.
+Les Mitsřīm, eux, appelaient leur pays *Kemet*, ==la terre noire==, celle que le Nil dépose en se retirant.
 
 ## Le fils de Ḥām
 
-La table des nations fait de Mitsřayim un fils de [[Ḥām]], avec [[Koush|Kūsh]] et [[Kenaʿan|Kənaʿan]] pour frères (Genèse 10:6). Les psaumes s'en souviennent. Pour dire que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] vint s'y établir, l'un d'eux chante qu'il séjourna « *au pays de* Ḥām » (Psaumes 105:23).
+La table des nations fait de Mitsřayim un fils de [[Ḥām]], avec [[Koush|Kūsh]] et [[Kenaʿan|Kənaʿan]] pour frères (Genèse 10:6). Les psaumes s'en souviennent. Pour dire que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] vint s'y établir, l'un d'eux chante qu'il séjourna « *au pays de* [[Ḥam|Ḥām]] » (Psaumes 105:23).
 
 ## Le pays où l'on descend
 
@@ -28,7 +28,7 @@ On ne va pas en Mitsřayim, on y ==descend==. C'est le verbe *yāřad*, le même
 
 ## Le même verbe, des deux côtés
 
-[[Sarai|Sāřay]] ==maltraite== Hāgāř la Mitsřīth, et celle-ci s'enfuit (Genèse 16:6). Le verbe est **ʿānāh**, courber quelqu'un.
+[[Sarai|Sāřay]] ==maltraite== [[Hagar|Hāgāř]] la Mitsřīth, et celle-ci s'enfuit (Genèse 16:6). Le verbe est **ʿānāh**, courber quelqu'un.
 
 Un chapitre plus tôt, il est annoncé que les descendants d'[[ʾAvřām]] seront étrangers dans un pays qui n'est pas à eux, et qu'on les y ==courbera== quatre cents ans (Genèse 15:13). Quand l'Exode raconte la corvée en Mitsřayim, c'est encore ce verbe (Exode 1:11). ==Ce qui fut fait à la Mitsřīth sera fait par Mitsřayim.==
 

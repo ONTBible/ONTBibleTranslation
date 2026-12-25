@@ -8,35 +8,35 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Nīnəwéh* / נִינְוֵה) est la grande ville d'[[ʾAssur|ʾAshshūř]], sur le Tigre. Ses ruines sont en face de Mossoul, en Irak. L'une des deux collines qui les couvrent s'appelle encore *Nebi Yunus*, « le **nāvīʾ** Jonas ».
 
-La ville est très ancienne. Le roi Sennachérib en a fait la capitale de l'Assyrie, vers l'an 700. En 612, les Mèdes et les Babyloniens l'ont prise et détruite.
+La ville est très ancienne. Le roi Sennachérib en a fait la capitale de l'Assyrie, vers l'an 700 avant notre ère. En 612, les Mèdes et les Babyloniens l'ont prise et détruite.
 
 *Genèse* 10:11 raconte sa fondation, et la phrase se lit de deux façons. Ou bien [[Nimrod|Nimřod]] sort vers [[ʾAssur|ʾAshshūř]] et bâtit la ville. Ou bien c'est [[ʾAssur|ʾAshshūř]] lui-même qui la bâtit.
 
 ## La ville qui se retourne
 
-**YHWH** envoie Yōnāh à Nīnəwéh. Il s'enfuit vers [[Tarshish|Tařshīsh]], à l'autre bout du monde. Un grand poisson le ramène.
+**YHWH** envoie [[Yonah|Yōnāh]] à Nīnəwéh. Il s'enfuit vers [[Tarshish|Tařshīsh]], à l'autre bout du monde. Un grand poisson le ramène.
 
 Il finit par y aller, et il annonce la ruine. Alors le roi descend de son trône, quitte son manteau et s'assoit dans la cendre (*Jonas* 3:6). ==Tout le monde change de chemin, et **YHWH** fait **nāḥam**== : le mal annoncé, il ne le fait pas (3:10).
 
-Yōnāh est furieux. Il savait que cela finirait ainsi : « *tu es un **ʾÉl** qui fait grâce et qui a compassion, lent à la colère et grand en* **ḥèsèd** » (4:2). C'était pour cela qu'il avait fui.
+[[Yonah|Yōnāh]] est furieux. Il savait que cela finirait ainsi : « *tu es un **ʾÉl** qui montre sa faveur et qui a compassion, lent à la colère et grand en* **ḥèsèd** » (4:2). C'était pour cela qu'il avait fui.
 
 Le livre se ferme sur une question que **YHWH** lui pose, sans réponse : « *et moi, je n'aurais pas pitié de Nīnəwéh, la grande ville ?* » Il y a là plus de cent vingt mille **ʾādām** « *qui ne savent pas distinguer leur droite de leur gauche, et des bêtes en grand nombre* » (4:11).
 
 ## La ville qui tombe
 
-L'autre livre est celui de Naḥūm, et il n'est pas tendre : « *malheur, ville de sangs !* » (*Nahoum* 3:1). Yəhūdāh avait des raisons de trembler. C'est à Nīnəwéh que Sennachérib rentre après avoir menacé Yəřūshālayim (*2 Rois* 19:36).
+L'autre livre est celui de [[Naḥum-le-naviʾ|Naḥūm]], et il n'est pas tendre : « *malheur, ville de sangs !* » (*Nahoum* 3:1). [[Yehudah|Yəhūdāh]] avait des raisons de trembler. C'est à Nīnəwéh que Sennachérib rentre après avoir menacé [[Yerushalayim|Yəřūshālayim]] (*2 Rois* 19:36).
 
-« *Nīnəwéh est dévastée, qui la plaindra ?* » demande Naḥūm (3:7). ==La même ville a reçu les deux paroles.== Celle qui l'épargne, et celle qui dit sa fin.
+« *Nīnəwéh est dévastée, qui la plaindra ?* » demande [[Naḥum-le-naviʾ|Naḥūm]] (3:7). ==La même ville a reçu les deux paroles.== Celle qui l'épargne, et celle qui dit sa fin.
 
 ## Voir aussi
 
 Les villes nommées avec elle : [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[Kelaḥ|Kèlaḥ]] et [[Resen|Řèsèn]].
 
-Celui qui l'a peut-être bâtie : [[Nimrod|Nimřod]]. Là où Yōnāh s'enfuyait : [[Tarshish|Tařshīsh]].
+Celui qui l'a peut-être bâtie : [[Nimrod|Nimřod]]. Là où [[Yonah|Yōnāh]] s'enfuyait : [[Tarshish|Tařshīsh]].
 
 ## D'où nous le savons
 

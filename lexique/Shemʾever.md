@@ -10,7 +10,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shèmʾévèř* / שֶׁמְאֵבֶר), roi de [[Tsevoyim|Tsəvoyīm]]. On ne sait pas ce que ce nom veut dire.
 
@@ -39,5 +39,4 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 
 8038 · שֶׁמְאֵבֶר
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 14:2*.
+On lit ce nom en *Genèse* 14:2.

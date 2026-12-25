@@ -9,7 +9,7 @@
 
 ## Dix-sept pièces d'argent
 
-Yəřūshālayim est assiégée. Le roi a fait enfermer Yiřməyāhū. Un cousin vient le voir, et il lui propose d'acheter un champ. Yiřməyāhū l'achète : il pèse l'argent, dix-sept pièces, il signe, il fait venir des témoins (*Jérémie* 32:9-10).
+[[Yerushalayim|Yəřūshālayim]] est assiégée. Le roi a fait enfermer [[Yirmeyahu|Yiřməyāhū]]. Un cousin vient le voir, et il lui propose d'acheter un champ. [[Yirmeyahu|Yiřməyāhū]] l'achète : il pèse l'argent, dix-sept pièces, il signe, il fait venir des témoins (*Jérémie* 32:9-10).
 
 Le verbe est *qānāh* (קָנָה) : ==acquérir, acheter==. C'est un mot de marché. On *qānāh* un champ, un bœuf, un pot de terre. Et même la sagesse : « *Acquiers la* **ḥokhmāh** » (*Proverbes* 4:7).
 
@@ -29,13 +29,13 @@ Faut-il lire « celui qui possède », ou « celui qui a fait » ? Les savan
 - Mais dans quelques vers de poésie, avec Dieu pour sujet, il semble dire ==créer==. « *C'est toi qui as* qānāh *mes reins, tu m'as tissé dans le ventre de ma mère* » (*Psaumes* 139:13). Et *Deutéronome* 32:6 : « *N'est-ce pas lui, ton père, ton* qonéh ? *C'est lui qui t'a fait.* »
 - À Ougarit, vieille ville de la côte syrienne, le verbe voisin *qny* veut dire créer, produire.
 
-Le titre lui-même était connu des voisins. À Karatepe, dans le sud de la Turquie, un chef a fait graver en phénicien une malédiction contre qui arracherait sa porte. Elle invoque *ʾl qn ʾrṣ*, « ==El, qui a fait la terre== ». Ce sont presque les mots de [[Malki-tsedeq|Malkī-Tsèdèq]].
+Le titre lui-même était connu des voisins. À Karatepe, dans le midi de la Turquie, un chef a fait graver en phénicien une malédiction contre qui arracherait sa porte. Elle invoque *ʾl qn ʾrṣ*, « ==El, qui a fait la terre== ». Ce sont presque les mots de [[Malki-tsedeq|Malkī-Tsèdèq]].
 
 L'ONT garde les deux sens. ==Celui qui a fait une chose, et à qui elle est.==
 
 ## Le bœuf connaît le sien
 
-Le livre d'Ésaïe s'ouvre presque sur ce mot : « *Le bœuf connaît son* qonéh, *et l'âne la mangeoire de son maître. Yisřāʾél ne connaît pas* » (*Ésaïe* 1:3).
+Le livre d'Ésaïe s'ouvre presque sur ce mot : « *Le bœuf connaît son* qonéh, *et l'âne la mangeoire de son maître. [[Yisraʾel|Yisřāʾél]] ne connaît pas* » (*Ésaïe* 1:3).
 
 Le bœuf n'a pas lu les savants. ==Il sait à qui il est, et qui le nourrit.==
 

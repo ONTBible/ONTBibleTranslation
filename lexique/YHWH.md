@@ -9,7 +9,7 @@ Quatre lettres, et ==aucun accord sur la façon de les dire==. On ne trouvera do
 - ו, *wāw* : ici, une voyelle.
 - ה, *hé* : muet, dans la lecture la plus courante.
 
-Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==. C'est la première faute, et la plus coûteuse : un francophone qui lit « Yahvé » ne fait sonner ni l'un ni l'autre des deux *h*.
+Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il se prononce — il n'est pas muet comme en français==. C'est la première faute, et la plus coûteuse : un francophone qui lit « Yahvé » ne fait pas sonner ce *h*.
 
 ==Le *W* n'est pas un *v*==, et ce n'est pas un détail. La troisième lettre est un ==waw== : le *w* de l'anglais *water*, les lèvres arrondies. L'hébreu moderne le prononce *v*, et c'est ce *v* tardif qui a donné « Yahvé » — ==une lettre remplacée par une autre==. Tardif, mais pas moderne : la tradition tibérienne de Palestine disait déjà le waw *v* aux IXᵉ-Xᵉ siècles, et un rouleau de Qumrân (4Q111) laisse penser que ce *v* existait peut-être dès le Second Temple (Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*, 2020, vol. I, p. 171-173 pour la Palestine ; p. 188 pour 4Q111, que Khan donne comme un indice possible, non comme une preuve).
 
@@ -18,7 +18,7 @@ Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il 
 - 841 fois, il porte le son « ou » : *Yiřməyāhū*, *Yəshaʿyāhū*.
 - 586 fois, il porte le son « o » : *Yəhōshuaʿ*, *Yəhōnāthān*.
 
-C'est cela, le *o* de *Yeho-* et le *ou* de *-yahu* : ==ce n'est pas une voyelle ajoutée aux consonnes, c'est la troisième lettre elle-même==. Ce qu'on prend pour un squelette de quatre consonnes en compte en réalité ==deux qui sonnent==, le yod et le premier he ; ==une qui est devenue voyelle==, le waw ; et ==une qui se tait==, le he final.
+C'est cela, le *o* de *Yəhō-* et le *ou* de *-yahu* : ==ce n'est pas une voyelle ajoutée aux consonnes, c'est la troisième lettre elle-même==. Ce qu'on prend pour un squelette de quatre consonnes en compte en réalité ==deux qui sonnent==, le yod et le premier he ; ==une qui est devenue voyelle==, le waw ; et ==une qui se tait==, le he final.
 
 ==Voilà pourquoi le Nom résiste.== La moitié de ce qui est écrit est déjà de la voyelle déguisée, et les voyelles sont précisément ce que l'hébreu ancien n'écrivait pas.
 
@@ -30,7 +30,7 @@ C'est cela, le *o* de *Yeho-* et le *ou* de *-yahu* : ==ce n'est pas une voyelle
 
 Tu es devant un buisson qui brûle sans se consumer, dans un désert où tu gardes les bêtes d'un autre. Une voix t'envoie devant un roi. Tu poses la question que poseront ceux vers qui l'on t'envoie : « *et ils me diront : quel est son nom ? Que leur dirai-je ?* » (Exode 3:13). On ne vient pas parler au nom de quelqu'un qu'on ne sait pas nommer.
 
-La réponse que tu reçois n'est pas une définition. C'est ==ʾÈhyèh ʾăshèř ʾÈhyèh==. On la traduit « Je suis celui qui suis », et l'on croit entendre l'Être qui se fonde lui-même. Le verbe *hāyāh* ne dit pas cela : il dit ce qui arrive, ce qui se tient là. Entends plutôt : ==Je serai là comme je serai là==. Deux versets plus haut, la même voix a déjà dit « *je serai avec toi* » (Exode 3:12), avec la même forme, *ʾèhyèh*. La réponse ressemble à une promesse d'accompagnement plus qu'à une définition.
+La réponse que tu reçois n'est pas une définition. C'est ==ʾÈhyèh ʾăshèř ʾÈhyèh==. On la traduit « Je suis celui qui suis », et l'on croit entendre l'Être qui se fonde lui-même. Le verbe *hāyāh* dit d'abord ce qui arrive, ce qui se tient là. L'hébreu laisse deux lectures ouvertes, « je suis qui je suis » et « je serai qui je serai ». Le récit penche vers une présence : ==je serai là comme je serai là==. Deux versets plus haut, la même voix a déjà dit « *je serai avec toi* » (Exode 3:12), avec la même forme, *ʾèhyèh*. La réponse ressemble à une promesse d'accompagnement plus qu'à une définition.
 
 Le verset suivant donne les quatre lettres, יהוה, et le récit les rattache à ce verbe. Ce que la forme voulait dire au juste reste discuté. Mais c'est un ==nom propre==, et c'est la différence qui compte : *ʾĔlohīm* peut se dire d'autres puissances, ==YHWH== ne désigne que lui.
 
@@ -69,7 +69,7 @@ Ce verbe est ==presque éteint en hébreu et bien vivant en araméen==, où la B
 
 Et voilà exactement où la mesure s'arrête. Le texte hébreu donne *yəhō-*, *-yāhū*, *-yāh*. ==Il ne donne pas la voyelle de la fin.==
 
-Le morceau de queue s'arrête à *-yahu* — il est déjà tronqué, et il ne dira jamais ce qui venait après. Ni « Yahvé » ni aucune autre reconstruction ne se lit dans le texte hébreu. Elles se tirent d'ailleurs, surtout d'auteurs grecs des premiers siècles. Les Juifs d'Éléphantine, en Égypte, au cinquième siècle avant notre ère, écrivaient le Nom avec trois lettres seulement, יהו : là non plus, la fin ne se voit pas.
+Le morceau de queue s'arrête à *-yahu* — il est déjà tronqué, et il ne dira jamais ce qui venait après. Ni « Yahvé » ni aucune autre reconstruction ne se lit dans le texte hébreu. Elles se tirent d'ailleurs, surtout d'auteurs grecs des premiers siècles. Les Juifs d'Éléphantine, en [[Mitsrayim|Mitsřayim]], au cinquième siècle avant notre ère, écrivaient le Nom avec trois lettres seulement, יהו : là non plus, la fin ne se voit pas.
 
 L'ONT ne rend pas ==YHWH== par « le Seigneur ». Le procédé est ancien : c'est celui des lecteurs qui disaient **ʾĂdonāy**. Mais il a un coût que le lecteur ne peut pas voir : il ==efface la différence entre un nom propre et un titre==, et rend illisibles les pages qui jouent précisément sur cet écart, où le texte dit **ʾĔlohīm** à un verset et ==YHWH== au suivant parce que la relation vient de changer de registre.
 

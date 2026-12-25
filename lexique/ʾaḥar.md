@@ -18,7 +18,7 @@ C'est le même mot, lettre pour lettre. Le français en prend deux. L'hébreu n'
 
 ## Le dos des choses
 
-À l'origine, c'était sans doute un nom : la partie arrière. On le voit encore dans un combat. ʾAvnéř frappe son poursuivant « *avec l'arrière de la lance* », *ʾaḥăřé ha-ḥănīth* (2 Samuel 2:23) : le talon, et non la pointe.
+À l'origine, c'était sans doute un nom : la partie arrière. On le voit encore dans un combat. [[ʾAvner|ʾAvnéř]] frappe son poursuivant « *avec l'arrière de la lance* », *ʾaḥăřé ha-ḥănīth* (2 Samuel 2:23) : le talon, et non la pointe.
 
 De là viennent les deux formes :
 
@@ -45,7 +45,7 @@ Quatre fois, la *Genèse* date un événement par ces mots : *ʾaḥař ha-**mab
 
 ## « Après ces choses »
 
-*ʾAḥař ha-dəvāřīm hā-ʾéllèh* : après ces **dəvāřīm**, ces paroles, ces choses. La formule ouvre le chapitre 15 de la *Genèse*, puis le récit de [[Yitsḥāq]] lié (22:1), puis plusieurs épisodes de la vie de Yōséf (39:7 ; 40:1 ; 48:1). Elle ne dit pas combien de temps a passé. Elle attache une histoire à la précédente.
+*ʾAḥař ha-dəvāřīm hā-ʾéllèh* : après ces **dəvāřīm**, ces paroles, ces choses. La formule ouvre le chapitre 15 de la *Genèse*, puis le récit de [[Yitsḥāq]] lié (22:1), puis plusieurs épisodes de la vie de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (39:7 ; 40:1 ; 48:1). Elle ne dit pas combien de temps a passé. Elle attache une histoire à la précédente.
 
 ## D'où nous le savons
 
@@ -55,8 +55,7 @@ Quatre fois, la *Genèse* date un événement par ces mots : *ʾaḥař ha-**mab
 
 ## Formes
 
-ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw ·
-ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
+ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw · ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
 
 ## Source
 

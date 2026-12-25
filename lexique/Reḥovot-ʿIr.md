@@ -11,7 +11,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Řəḥovoth ʿĪř* / רְחֹבֹת עִיר) veut dire, mot à mot, ==« les places de la ville »==. Une *řəḥōv* est un grand espace ouvert, souvent près de la porte. On s'y réunit, on y discute, les enfants y jouent (*Zacharie* 8:5).
 
@@ -25,7 +25,7 @@ Des savants pensent donc que *Genèse* 10:11 parle d'un quartier de [[Ninweh|Nī
 
 ## D'autres places
 
-Le même mot nomme aussi un puits. Les bergers se disputaient chaque trou d'eau, et [[Yitsḥaq|Yitsḥāq]] en creusait un nouveau plus loin. Au troisième, plus de dispute. Il l'appelle *Řəḥovōth* : « *car maintenant **YHWH** nous a mis au large* » (*Genèse* 26:22).
+Le même mot nomme aussi un puits. Les bergers se disputaient chaque trou d'eau, et [[Yitsḥaq|Yitsḥāq]] en creusait un nouveau plus loin. Au troisième, plus de dispute. Il l'appelle [[Reḥovot|Řəḥovōth]] : « *car maintenant **YHWH** nous a mis au large* » (*Genèse* 26:22).
 
 ## Voir aussi
 
@@ -44,8 +44,4 @@ Le bâtisseur, dans l'une des deux lectures : [[Nimrod|Nimřod]].
 
 7344 + 5892 b · רְחֹבֹת עִיר
 
-==Deux mots, deux numéros== — un composé, comme **YHWH ʾĔlohīm** et
-**bāsāř ʾèḥād**. Le témoin ne les unit pas : chacun porte le sien, sans
-la marque `+` qui dirait qu'un nom se continue. *Bə-řéʾshīth 10:11* :
-
-    רְחֹבֹת[7344] עִיר[5892 b]
+Le nom est fait de deux mots, et chacun a son numéro dans les dictionnaires : רְחֹבֹת (7344), puis עִיר (5892 b), « ville » (*Genèse* 10:11).
