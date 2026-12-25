@@ -1,5 +1,5 @@
 # Mot grec -> fiche du lexique. Témoin : sources/grc-byz.
-# Établi par comparaison avec la table grc-sblgnt (MACULA Greek, Clear Bible, version 076282a39266 2026-04-22, CC BY 4.0), puis par la forme et le numéro quand une seule fiche est possible.
+# Établi par comparaison avec la table grc-sblgnt (MACULA Greek, Clear Bible, version 076282a39266 2026-04-22, CC BY 4.0, donnée modifiée), puis par la forme et le numéro quand une seule fiche est possible.
 # référence	position (à partir de 0)	forme	clé (vide : pas de fiche, ou plusieurs possibles)
 1Co.1.1	0	Παῦλος	Shaʾul-de-Tarsos
 1Co.1.1	1	κλητὸς	grec/klētos

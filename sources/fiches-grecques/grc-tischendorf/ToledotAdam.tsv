@@ -1,5 +1,5 @@
 # Mot grec -> fiche du lexique. Témoin : sources/grc-tischendorf.
-# Lemmes établis par l'ONT, avec MACULA Greek (Clear Bible, version 076282a39266 2026-04-22, CC BY 4.0) pour les formes connues.
+# Lemmes établis par l'ONT, avec MACULA Greek (Clear Bible, version 076282a39266 2026-04-22, CC BY 4.0, donnée modifiée) pour les formes connues.
 # référence	position (à partir de 0)	forme	clé (vide : pas de fiche)
 ToledotAdam.0.0	0	Διήγησις	grec/diēgēsis
 ToledotAdam.0.0	1	καὶ	grec/kai

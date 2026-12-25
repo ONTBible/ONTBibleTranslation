@@ -1,5 +1,6 @@
 # Mot grec -> fiche du lexique. Témoin : sources/grc-sblgnt.
 # Identifiants et lemmes : MACULA Greek Linguistic Datasets (SBLGNT), Clear Bible, https://github.com/Clear-Bible/macula-greek, version 076282a39266 2026-04-22, CC BY 4.0.
+# Donnée MODIFIÉE par l'ONT : 135 emplois rangés sous un autre lemme (surtout δεῖ sous δέω), liste dans corrections-macula.tsv ; quelques lemmes réunis ou séparés ; noms propres reliés à une personne ou à un lieu ; lemmes remplacés par la clé d'une fiche.
 # id MACULA	référence	position (à partir de 0)	forme	clé (vide : pas de fiche)
 n50001001001	Php.1.1	0	Παῦλος	Shaʾul-de-Tarsos
 n50001001002	Php.1.1	1	καὶ	grec/kai
