@@ -25,5 +25,5 @@ korbanas · korbanan
 
 ## Source
 
-G2878 · κορβανᾶς
+— · κορβανᾶς
 Thème : Temple et offrande

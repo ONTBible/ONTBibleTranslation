@@ -1,4 +1,4 @@
-# houtō(s)
+# houtōs
 
 ## Prononciation
 
@@ -12,7 +12,7 @@
 
 ### De cette façon
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a marché, il est fatigué, et il « *était assis* houtōs *au bord de la source* » (*Jean* 4:6). Assis « ainsi » : comme il était, semble-t-il, sans rien préparer. Le mot (*houtō(s)* / οὕτω(ς)) vient de *houtos*, « celui-ci ». Il montre une manière comme l'autre montre une personne. On l'écrit *houtōs*, plus rarement *houtō*.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a marché, il est fatigué, et il « *était assis* houtōs *au bord de la source* » (*Jean* 4:6). Assis « ainsi » : comme il était, semble-t-il, sans rien préparer. Le mot (*houtōs* / οὕτως) vient de *houtos*, « celui-ci ». Il montre une manière comme l'autre montre une personne. On l'écrit *houtōs*, plus rarement *houtō*.
 
 ### Il regarde des deux côtés
 
@@ -36,14 +36,14 @@ Le second est *koh*, 156 fois. C'est le mot des messagers, celui qui ouvre la pa
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 207 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
-- Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%BF%E1%BD%95%CF%84%CF%89%28%CF%82%29), 1940, à l'entrée οὕτω(ς).
+- Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%BF%E1%BD%95%CF%84%CF%89%28%CF%82%29), 1940, à l'entrée οὕτως.
 - ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet [MACULA](https://github.com/Clear-Bible/macula-hebrew). Cet alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 
-houtō(s) · houtōs · houtō
+houtōs · houtōs · houtō
 
 ## Source
 
-G3779 · οὕτω(ς)
+G3779 · οὕτως
 Thème : petits mots
