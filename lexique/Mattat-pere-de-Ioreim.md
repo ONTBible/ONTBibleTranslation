@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Mattāth* / מַתָּת | *Matthat* / Ματθάτ). Le grec reprend un mot hébreu tout simple, qui veut dire « don », « cadeau ».
+(*Mattāth* / מַתָּת | *Maththat* / Μαθθάτ). Le grec reprend un mot hébreu tout simple, qui veut dire « don », « cadeau ».
 
 ## Le plus ancien des deux
 

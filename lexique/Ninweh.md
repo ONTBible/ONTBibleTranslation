@@ -51,11 +51,11 @@ Celui qui l'a peut-être bâtie : [[Nimrod|Nimřod]]. Là où [[Yonah|Yōnāh]] 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix-sept fois.
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nineveh), 2e éd., 2007, à l'article « Nineveh » : l'emplacement en face de Mossoul, la colline de Nebi Yunus, la capitale depuis Sennachérib, la chute en 612.
 - [W. H. Bennett, « Nimrod », *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nimrod), 1911, volume 19, page 703 : les deux lectures de *Genèse* 10:11.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 3 fois.
 
 ## Formes
 
 Nīnəwéh
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 3 fois.
 
 ## Source
 

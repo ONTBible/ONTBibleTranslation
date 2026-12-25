@@ -36,7 +36,7 @@ Une nuit, la ville croit tenir [[Shimshon|Shimshōn]]. On l'attend à la porte j
 
 *GA-za* — on appuie sur *GA*.
 
-Le Nouveau Testament la nomme une fois, sur la route qui descend de [[Yerushalayim|Yəřūshālayim]] (*Actes* 8:26). C'est (*Gaza* / Γάζα). Le *z* double de l'hébreu est devenu simple, et le *h* de la fin a disparu. Le nom se décline comme un mot grec : le verset écrit *eis Gazan*, « vers Gaza ».
+Le Nouveau Testament la nomme une fois, sur la route qui descend de [[Yerushalayim|Yəřūshālayim]] (*Actes* 8:26). C'est (*Gaza* / Γάζα). Le *ʿ* du début est devenu un *g*. Le *z* double de l'hébreu est devenu simple, et le *h* de la fin a disparu. Le nom se décline comme un mot grec : le verset écrit *eis Gazan*, « vers Gaza ».
 
 ## Voir aussi
 

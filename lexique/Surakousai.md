@@ -21,7 +21,7 @@ L'hiver est passé. [[Shaʾul-de-Tarsos|Shāʾūl]] quitte [[Melite|Melitē]], o
 
 ## La ville
 
-Surakousai est sur la côte orientale de la Sicile. Des Grecs venus de [[Korinthos]] l'ont fondée vers 734 avant notre ère, sur une petite île devant un grand port. Elle a tenu tête à [[Athenai|Athēnai]]. En 212, [[Rome|Rōmē]] l'a prise. Archimède, le savant, y était né, et il avait mené sa défense.
+Surakousai est sur la côte orientale de la Sicile. Des Grecs venus de [[Korinthos]] l'ont fondée vers 734 avant notre ère, sur une petite île devant un grand port. Elle a tenu tête à [[Athenai|Athēnai]]. En 212 avant notre ère, [[Rome|Rōmē]] l'a prise. Archimède, le savant, y était né, et il avait mené sa défense.
 
 Quand [[Shaʾul-de-Tarsos|Shāʾūl]] y passe, elle est depuis longtemps le chef-lieu romain de l'île. Cicéron l'appelait « *la plus grande des villes grecques et la plus belle de toutes* ». Elle existe toujours : c'est Siracusa, en [[Italia]].
 

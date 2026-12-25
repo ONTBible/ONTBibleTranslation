@@ -41,11 +41,11 @@ Jusqu'où l'on va : [[Ḥōvāh]], à son septentrion.
 - ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît quarante-cinq fois, dont deux dans la *Genèse*.
 - [*Encyclopaedia Judaica*, « Damascus »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/damascus) : l'origine obscure du nom, l'oasis, et la liste de Thoutmosis III.
 - [UNESCO, « Ancienne ville de Damas »](https://web.archive.org/web/2022/https://whc.unesco.org/en/list/20/) : une ville fondée au troisième millénaire avant notre ère, l'une des plus vieilles du Moyen-Orient.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 16 fois.
 
 ## Formes
 
 Dammāsèq
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 16 fois.
 
 ## Source
 

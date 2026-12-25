@@ -56,11 +56,11 @@ Ses rois : [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[
 - [L'université de Berne, *The Ivory Carvings from Samaria*](https://www.iaw.unibe.ch/forschung/vorderasiatische_archaeologie/the_ivory_carvings_from_samaria/index_ger.html). Le catalogue en préparation compte plus de 12 000 pièces d'ivoire, du neuvième et du huitième siècle avant notre ère. La plupart étaient dans des débris plus tardifs.
 - [Daniel D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/LuckenbillAncientRecordsAssyria02), tome 2, 1927, paragraphes 4 et 55 : les inscriptions de Sargon sur la prise de la ville.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שֹׁמְרוֹן. Pour eux, les « villes de Shoməřōn » de 1 Rois 13:32 parlent du point de vue de celui qui met le livre par écrit, puisque la ville n'est bâtie qu'au chapitre 16.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 20 fois.
 
 ## Formes
 
 Shoməřōn
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 20 fois.
 
 ## Source
 

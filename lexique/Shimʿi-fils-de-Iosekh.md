@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Shimʿī* / שִׁמְעִי | *Semei* / Σεμεΐ). Sous la forme grecque, on retrouve un nom hébreu fait avec le verbe *shāmaʿ*, entendre. Le sens exact n'est pas sûr.
+(*Shimʿī* / שִׁמְעִי | *Semein* / Σεμεΐν). Sous la forme grecque, on retrouve un nom hébreu fait avec le verbe *shāmaʿ*, entendre. Le sens exact n'est pas sûr.
 
 ## Un nom porté partout, sauf ici
 

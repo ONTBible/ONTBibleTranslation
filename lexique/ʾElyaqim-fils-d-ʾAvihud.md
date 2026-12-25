@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakeim* / Ἐλιακείμ). C'est un nom hébreu, écrit à la grecque. Il veut dire « **ʾÉl** relèvera » : Dieu remettra debout.
+(*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakim* / Ἐλιακίμ). C'est un nom hébreu, écrit à la grecque. Il veut dire « **ʾÉl** relèvera » : Dieu remettra debout.
 
 ## Le petit-fils de Zəřubbāvèl
 

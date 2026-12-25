@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Miřyām* / מִרְיָם | *Maria* / Μαρία). Le texte grec écrit ce nom hébreu à la grecque. On ne sait pas ce qu'il veut dire.
+(*Miřyām* / מִרְיָם | *Mariam* / Μαριάμ). Le texte grec écrit ce nom hébreu à la grecque. On ne sait pas ce qu'il veut dire.
 
 ## « Elle a beaucoup peiné pour vous »
 

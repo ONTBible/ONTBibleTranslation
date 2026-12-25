@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה | *Matthias* / Ματθίας). Le grec raccourcit un nom hébreu, « don de Yāh ». Yāh est une forme courte de **YHWH**.
+(*Mattithyāh* / מַתִּתְיָה | *Maththias* / Μαθθίας). Le grec raccourcit un nom hébreu, « don de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Le douzième
 

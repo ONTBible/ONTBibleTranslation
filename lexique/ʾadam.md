@@ -58,11 +58,11 @@ Le grec garde le mot tel quel : (*Adam* / Ἀδάμ), sans terminaison. Mais il 
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָדָם, pour les deux sens : un être humain, l'humanité.
 - ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée אָדָם. Il rapporte que des savants voient dans le lien avec le sol une explication populaire.
 - [*Bəřéʾshīth Rabbāh*, 16:5](https://www.sefaria.org/Bereishit_Rabbah.16.5), un recueil rabbinique ancien, sur Genèse 2:15 : le septième jour, puis les offrandes.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 9 fois.
 
 ## Formes
 
 ʾadam · ha-ʾadam · ba-ʾadam · benot ha-ʾadam · benei ha-ʾadam · peraʾ ʾadam · ʾadam ʾayin · Pèřèʾ ʾādām
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 9 fois.
 
 ## Source
 

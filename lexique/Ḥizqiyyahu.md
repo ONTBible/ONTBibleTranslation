@@ -71,11 +71,11 @@ D'autres portent le même **shém** : un aïeul du **nāvīʾ** [[Tsefanyah|Tsə
 - [L'inscription du canal de Siloé](https://www.kchanson.com/ANCDOCS/westsem/siloam.html), en hébreu ancien, traduite par K. C. Hanson.
 - [L'annonce de l'Université hébraïque de Jérusalem](https://www.sciencedaily.com/releases/2015/12/151202132519.htm), 2015 : une empreinte de son sceau, trouvée dans les fouilles de l'Ophel. On y lit « Appartenant à Ḥizqiyyāhū, fils d'ʾĀḥāz, roi de Yəhūdāh ».
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חִזְקִיָּהוּ. Ils traduisent « *Yah hath strengthened* » et séparent les porteurs du nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Formes
 
 Ḥizqiyyah
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 

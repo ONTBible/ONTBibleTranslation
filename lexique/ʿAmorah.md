@@ -30,7 +30,7 @@ Le verset d'avant avait pourtant laissé une ouverture. Si **YHWH** ne nous avai
 
 *GO-mor-ra* — on appuie sur *GO*.
 
-Le Nouveau Testament écrit (*Gomorra* / Γόμορρα). Le *r* de l'hébreu est doublé, et le *h* de la fin a disparu.
+Le Nouveau Testament écrit (*Gomorra* / Γόμορρα). Le *ʿ* du début est devenu un *g*. Le *r* de l'hébreu est doublé, et le *h* de la fin a disparu.
 
 Le grec décline ce nom de deux façons. *Matthieu* 10:15 dit *Gomorrōn*, comme un pluriel. *2 Pierre* 2:6 dit *Gomorras*, comme un singulier. Les quatre fois, [[Sedom|Sədom]] est nommée juste avant.
 

@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Yōḥānān* / יוֹחָנָן | *Iōannas* / Ἰωαννᾶς). Le grec abrège un nom hébreu : « **YHWH** a montré sa faveur ». *Yō* est une forme courte de **YHWH**. C'est aussi le nom de celui qui immergeait les gens dans le [[Yarden|Yařdén]].
+(*Yōḥānān* / יוֹחָנָן | *Iōanan* / Ἰωανάν). Le grec abrège un nom hébreu : « **YHWH** a montré sa faveur ». *Yō* est une forme courte de **YHWH**. C'est aussi le nom de celui qui immergeait les gens dans le [[Yarden|Yařdén]].
 
 ## Le petit-fils du gouverneur
 

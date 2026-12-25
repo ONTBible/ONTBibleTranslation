@@ -32,7 +32,7 @@ Les peuples nommés avec eux : [[Madai|Māday]] et [[ʿElam|ʿÉlām]].
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/). Le nom y paraît une seule fois : *Actes* 2:9.
 - [« Parthians », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/P/parthians.html), 1939 : le pays, l'étendue de l'empire, les familles de [[Ioudaioi|Yəhūdīm]] qui y vivaient, et le roi Antigone.
 - [« Parthia », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Parthia) : le nom perse du pays.
-- [« Parthian Empire », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Parthian_Empire) : les dates et la bataille de l'an 53.
+- [« Parthian Empire », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Parthian_Empire) : les dates et la bataille de l'an 53 avant notre ère.
 
 ## Source
 

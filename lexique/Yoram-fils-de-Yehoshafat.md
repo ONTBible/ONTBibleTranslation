@@ -51,11 +51,11 @@ Deux autres personnes le portent.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les deux formes du nom y paraissent quarante-neuf fois pour tous leurs porteurs, et vingt fois pour ce roi : *Yəhōřām* quinze fois, *Yōřām* cinq fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יְהוֹרָם : « **YHWH** est élevé ».
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jehoram), 2e éd., 2007, à l'article « Jehoram », sur l'autre Yōřām : les dates des deux règnes ne s'accordent pas d'un verset à l'autre, et l'on suppose que ce roi-ci a d'abord régné avec son père.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Formes
 
 Yehoram
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 

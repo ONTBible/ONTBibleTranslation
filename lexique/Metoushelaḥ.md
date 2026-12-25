@@ -49,11 +49,11 @@ Ce que son **shém** touche : le **mabbūl** dont le chapitre laisse calculer la
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les nombres sont ceux de *Genèse* 5:25-28 et 7:6, additionnés ici.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 132 à 134. Il donne « homme du trait » comme l'explication commune, propose d'y voir un nom divin, et compare les nombres de l'hébreu, du samaritain et de la Septante.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מְתוּשֶׁלַח. Il met un point d'interrogation à « homme du trait » et juge plus probable une origine babylonienne ; et à l'entrée שֶׁלַח, « trait, arme ».
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Formes
 
 Məthūshèlaḥ
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 

@@ -69,11 +69,11 @@ Ce qui l'entoure dans les Bəsōřōth : [[Beit-Anyah|Béth-ʿAnyāh]], [[Gat-Sh
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 643 fois en hébreu, jamais dans la *Tōřāh*, et 26 fois en araméen, dans Esdras et Daniel. La première est Josué 10:1.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/places/asia/israeli-political-geography/jerusalem), à l'article « Jerusalem » : les textes d'exécration égyptiens, dont l'écriture se lit sans doute *rushalimum* ; les lettres d'Amarna ; et le sens le plus probable, « fondation de Shalem ».
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יְרוּשָׁלַםִ. Il dit la racine et le sens douteux, donne les lectures en présence, et relève les cinq versets où le *yod* est écrit.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 141 fois.
 
 ## Formes
 
 Yeroushalayim · Yerushalaim
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 141 fois.
 
 ## Source
 

@@ -69,11 +69,11 @@ Une autre personne le porte.
 - [Eusèbe de Césarée, *Histoire ecclésiastique* III, 39](https://www.newadvent.org/fathers/250103.htm), vers l'an 325, pour la phrase de Papias.
 - [*1 Maccabées* 2](https://www.newadvent.org/bible/1ma002.htm), dans le grec : *Mattathias*, **kohén**, établi à Mōdeïn.
 - [Josèphe, *Autobiographie*](https://en.wikisource.org/wiki/The_Life_of_Flavius_Josephus), vers l'an 95, au chapitre 1, où il donne sa lignée.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 5 fois.
 
 ## Formes
 
 Mattityah
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 5 fois.
 
 ## Source
 

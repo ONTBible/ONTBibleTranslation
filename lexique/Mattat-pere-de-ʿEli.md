@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Mattāth* / מַתָּת | *Matthat* / Ματθάτ). Derrière le grec, il y a un mot hébreu courant : *mattāth*, « le don », ce qu'on offre.
+(*Mattāth* / מַתָּת | *Maththat* / Μαθθάτ). Derrière le grec, il y a un mot hébreu courant : *mattāth*, « le don », ce qu'on offre.
 
 ## Deux fois Mattāth fils de Léwī
 

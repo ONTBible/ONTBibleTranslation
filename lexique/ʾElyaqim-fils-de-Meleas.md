@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakeim* / Ἐλιακείμ). Le texte grec transcrit un nom hébreu : « **ʾÉl** relèvera », Dieu remettra debout.
+(*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakim* / Ἐλιακίμ). Le texte grec transcrit un nom hébreu : « **ʾÉl** relèvera », Dieu remettra debout.
 
 ## Un nom que portait aussi un roi
 

@@ -57,11 +57,11 @@ Un homme le porte aussi.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כּוּשׁ : la vallée du Nil au midi de Syène, que les Grecs appellent Éthiopie. Il donne aussi, pour *Genèse* 10:8, l'hypothèse des Kassites (*Kaššu*).
 - [Timothy Kendall, *Jebel Barkal and Ancient Napata: An Historical Overview*](https://sites.lsa.umich.edu/jbap/wp-content/uploads/sites/934/2021/08/1-Jebel-Barkal-and-Ancient-Napata.pdf), sur le royaume de Kush au Soudan, le roi Taharqa et sa pyramide de Nuri.
 - [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, II](https://archive.org/details/LuckenbillAncientRecordsAssyria02), 1927, où les rois d'Assyrie nomment Taharqa « roi d'Égypte et de Kush ».
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Formes
 
 Kūsh
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 

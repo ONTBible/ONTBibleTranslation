@@ -13,7 +13,7 @@
 
 ## En face de l'île
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] descend vers [[Yerushalayim|Yəřūshālayim]] avec ses compagnons, d'île en île. Partis de [[Mitulene|Mitulēnē]], ils arrivent le lendemain « *en face de Khios* » (*Actes* 20:15). Le jour d'après, ils sont à [[Samos]].
+[[Shaʾul-de-Tarsos|Shāʾūl]] fait route vers [[Yerushalayim|Yəřūshālayim]] avec ses compagnons, d'île en île. Partis de [[Mitulene|Mitulēnē]], ils arrivent le lendemain « *en face de Khios* » (*Actes* 20:15). Le jour d'après, ils sont à [[Samos]].
 
 ==Le texte dit « en face », pas « à ».== Peut-être ont-ils jeté l'ancre pour la nuit de l'autre côté du passage, le long de la côte. Il ne raconte rien de cette étape.
 

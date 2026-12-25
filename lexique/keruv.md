@@ -57,11 +57,11 @@ Le mot ne paraît qu'une fois, au pluriel : (*Kheroubin* / Χερουβίν), e
 - [Alice Wood, « כְּרוּב »](https://sahd-online.com/words/krub/), *Semantics of Ancient Hebrew Database*, 2014, revu en 2026. Elle tient l'origine pour incertaine, le lien avec *kurību* pour possible, et la garde de l'espace consacré pour leur fonction première.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume K, page 559, à l'entrée *kurību* : « figure d'un génie protecteur, aux traits non humains ». Les inscriptions d'Assarhaddon y sont citées.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כְּרוּב, pour le classement des emplois.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Formes
 
 keruvim · kəřuvīm · kəřūv
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 

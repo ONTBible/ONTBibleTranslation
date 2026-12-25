@@ -25,7 +25,7 @@ Vers l'an 111, un gouverneur romain, Pline, est envoyé dans la province. Il y t
 
 ## Où elle se trouve
 
-Au septentrion et à l'occident de la Turquie d'aujourd'hui, le long de la mer Noire. C'est un pays de montagnes et de vallées fertiles. Son dernier roi l'avait léguée à [[Rome|Rōmē]] en 74 avant notre ère.
+Au septentrion et à l'occident de la Turquie d'aujourd'hui, le long de la mer Noire. C'est un pays de montagnes et de vallées fertiles. Son dernier roi l'avait légué à [[Rome|Rōmē]] en 74 avant notre ère.
 
 ## Voir aussi
 

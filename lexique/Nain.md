@@ -24,7 +24,7 @@ En [[Galil|Gālīl]], au pied de la hauteur de [[Moreh|Mōřèh]], à environ qu
 
 ## Voir aussi
 
-Le pays : [[Galil|Gālīl]]. La ville d'où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient : [[Kefar-Naḥum|Kəfař-Naḥūm]] (*Luc* 7:1).
+Le pays : [[Galil|Gālīl]]. La ville qu'il vient de quitter : [[Kefar-Naḥum|Kəfař-Naḥūm]] (*Luc* 7:1).
 
 ## D'où nous le savons
 

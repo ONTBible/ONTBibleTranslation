@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Qénān* / קֵינָן | *Kainan* / Καϊνάν). Le grec transcrit un nom hébreu dont on ne connaît pas le sens. Un ancêtre plus vieux, [[Qenan|Qénān]] fils d'[[ʾEnosh|ʾĔnōsh]], le portait avant les eaux du temps de [[Noaḥ]].
+(*Qénān* / קֵינָן | *Kainam* / Καϊνάμ). Le grec transcrit un nom hébreu dont on ne connaît pas le sens. Un ancêtre plus vieux, [[Qenan|Qénān]] fils d'[[ʾEnosh|ʾĔnōsh]], le portait avant les eaux du temps de [[Noaḥ]].
 
 ## Un homme que l'hébreu ne connaît pas
 

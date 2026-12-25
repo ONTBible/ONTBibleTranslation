@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Shappīřāʾ* / שַׁפִּירָא | *Sapfeirē* / Σαπφείρη). Le texte grec écrit à la grecque un nom araméen qui veut dire « belle ». En grec, on y entend aussi *sapfeiros*, la pierre bleue, le saphir.
+(*Shappīřāʾ* / שַׁפִּירָא | *Sapfirē* / Σαπφίρη). Le texte grec écrit à la grecque un nom araméen qui veut dire « belle ». En grec, on y entend aussi *sapfeiros*, la pierre bleue, le saphir.
 
 ## Trois heures plus tard
 
