@@ -9,7 +9,7 @@ de l'ONT se lit **contre** un texte qu'elle n'a pas choisi.
 
 ---
 
-## Les six témoins
+## Les sept témoins
 
 | dossier | témoin | texte | analyse |
 |---|---|---|---|
@@ -19,6 +19,7 @@ de l'ONT se lit **contre** un texte qu'elle n'a pas choisi.
 | `gez-dillmann/` | Dillmann 1851 — guèze | domaine public | *(aucune)* |
 | `lat-vulgata/` | Vulgate clémentine 1592 — latin | domaine public | *(aucune)* |
 | `syr-ocp/` | Codex Ambrosianus — syriaque, saisie de l'OCP | CC BY 4.0, avec permission | *(aucune)* |
+| `grc-tischendorf/` | Tischendorf 1866 — l'*Apocalypse de Moïse*, saisie de l'OCP | CC BY 4.0, avec permission | *(aucune)* |
 
 Le guèze, le latin et le syriaque ne sont pas des langues du corpus : voir plus bas.
 
@@ -250,18 +251,49 @@ latin.
 (`Temoins.swift` range `syr` avec l'hébreu). Il lui faut une police qui porte
 l'alphabet syriaque : c'est à l'app de la fournir, et elle est prévenue.
 
+## Le grec de l'*Apocalypse de Moïse*, un témoin sans versets
+
+**Décision de Gloire du 24 décembre 2026**, au sélecteur : « Oui, avec
+l'avertissement ». *Tōlədōth ʾĀdām wə-Ḥawwāh* (n° 36) montre le grec que
+Tischendorf a édité en 1866, saisi par l'OCP (`AdamEve.xml`, la même permission
+de Ken Penner que pour Baruch). ==La phrase de `corpus-order.md` reste affichée
+au-dessus== : aucun manuscrit antique ne porte ce livre, et le grec ne nous vient
+que par des copies médiévales. Le livre a donc, seul de son espèce, une cause
+*et* un témoin.
+
+**Le grec n'a pas de versets.** Chacun de ses 43 chapitres est un seul bloc, et
+notre texte est une restitution, pas une traduction suivie : aucune plage
+biblique ne relie nos versets aux siens. Deux pièces le règlent :
+
+- `grc-tischendorf/ToledotAdam.jsonl` porte une ligne par chapitre,
+  `{"ref":"ToledotAdam.12.0","c":12,"v":0,…}` ; `v: 0` veut dire « bloc sans
+  verset », et le prologue est le chapitre 0 ;
+- `vis-a-vis/grc-tischendorf/toledot-adam-ve-chavah.json` dit, verset ONT par
+  verset ONT, quel chapitre raconte la même chose — ou rien. ==Mieux vaut rien
+  qu'un mauvais vis-à-vis.== La justification de chaque ligne est dans
+  `context/toledot-adam-ve-chavah/vis-a-vis-du-grec.md`.
+
+==L'existence de la table suffit à dire que le témoin s'accroche par blocs== :
+le manifeste n'a pas de drapeau pour cela, qui serait une seconde source de
+vérité. La liseuse écrit « chapitre N du grec » au-dessus du texte, pour que le
+lecteur ne croie pas lire le grec exact de son verset.
+
+`eprouver-les-sources.py` refuse une valeur de la table qui ne désigne aucun
+chapitre du témoin. Le compte des versets d'une unité, lui, ne se vérifie qu'au
+pipeline, qui sait les compter.
+
 ## Ce que cette couche ne couvre pas
 
-**65 livres ONT sur 70.** Les cinq qui restent sont le corpus étendu — ceux dont
+**66 livres ONT sur 70.** Les quatre qui restent sont le corpus étendu — ceux dont
 aucun témoin exploitable et librement réutilisable n'a encore été obtenu :
 
     06  Yovelim                    39  Ḥazon Avraham
-    36  Toledot Adam ve-Ḥawwah     40  Tsavaʾat Levi
-    37  Sefar Gibbaraya
+    37  Sefar Gibbaraya            40  Tsavaʾat Levi
 
 Ils survivent en guèze, en slavon, en grec et en latin médiévaux ou par
 fragments araméens. *Ḥazon Barukh* a quitté cette liste le 24 décembre 2026,
-avec son syriaque. Pour
+avec son syriaque, et *Tōlədōth* le même jour, avec le grec de
+l'*Apocalypse de Moïse* — sa phrase de transmission restant affichée. Pour
 le *Ḥazon Avraham*, ==il n'existe aucune édition slavonne ouverte et lisible
 par machine== : un appui long sur un de ses versets n'aura rien à montrer, et
 c'est précisément le livre en cours d'écriture.
@@ -502,6 +534,7 @@ reprise — seulement le lemme.
     ./scripts/importer-le-latin-de-ḥazon-ezra.py
     ./scripts/importer-l-apparat-du-sblgnt.py
     ./scripts/importer-le-syriaque-de-l-ambrosianus.py
+    ./scripts/importer-le-grec-de-l-apocalypse-de-moise.py
     ./scripts/eprouver-les-sources.py
 
 Les trois premiers écrivent chacun leur part de `MANIFEST.json` **sans toucher à

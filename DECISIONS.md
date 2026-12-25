@@ -17,7 +17,7 @@ désigné, et cet index n'en est qu'une table.*
 | `SYNCHRONISATION.md` | 4963 | À trancher par l'auteur, et par lui seul : le §2.10 le dit, un homographe est |
 | `SYNCHRONISATION.md` | 8486 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
 | `context/controle-artefact-grammaire.md` | 56 | À trancher par l'auteur. L'argument pour `ph` : il montre que la lettre est |
-| `corpus-order.md` | 212 | …e survit qu'en guèze. | fichier À confirmer par l'auteur |
+| `corpus-order.md` | 214 | …e survit qu'en guèze. | fichier À confirmer par l'auteur |
 | `passages/2-septembre-2026-le-pipeline-d-un-arbre-perime-rend-un-rappo-03.md` | 20 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
 | `passages/la-gemination-s-ecrit-quand-elle-separe-yamim-les-jours-yamm-02.md` | 41 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
 | `passages/le-het-se-rend-h-partout-finale-comprise-02.md` | 11 | À trancher par l'auteur ; |
@@ -70,6 +70,7 @@ désigné, et cet index n'en est qu'une table.*
 | `context/chantier-de-la-graphie.md` | 219 | Décision de l'auteur du 16 décembre 2026, au sélecteur : ==les blancs du scribe, |
 | `context/chantier-de-la-graphie.md` | 247 | Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot |
 | `context/malakh-en-attente.md` | 103 | qu'il est. Décision de l'auteur du 12 septembre 2026. |
+| `corpus-order.md` | 238 | sur décision de l'auteur du 24 décembre 2026 (« Oui, avec l'avertissement ») : |
 | `lexique/Moreh.md` | 231 | deux fiches le déferaient. Décision de l'auteur du 17 septembre 2026. |
 | `lexique/roʾeh.md` | 77 | …oyant, non celui du verbe voir. Décision de l'auteur du 18 septembre 2026. La fiche déclarait d'… |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-02.md` | 10 | Décision de l'auteur du 21 décembre 2026. Ni les versets ni les shemot |
@@ -682,4 +683,4 @@ se découvre pas le jour où l'ordre de lecture changera.
 
 ---
 
-*612 fichiers parcourus · 445 fiches dans `lexique/`.*
+*613 fichiers parcourus · 445 fiches dans `lexique/`.*

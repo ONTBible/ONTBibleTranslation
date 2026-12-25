@@ -33,7 +33,9 @@ SOURCES = RACINE / "sources"
 # pas n'atteint jamais le lecteur.
 # `translitterations` : tirée de he-wlc par scripts/translitterer-les-sources.py,
 # ce n'est pas un témoin.
-OUTILS = {"pont-septante", "translitterations"}
+# `vis-a-vis` : pour un témoin sans versets, quel verset ONT fait face à quel
+# bloc. C'est une table du vault, éprouvée plus bas contre le témoin qu'elle vise.
+OUTILS = {"pont-septante", "translitterations", "vis-a-vis"}
 
 # Ce qu'un mot a le droit de porter, par source. Un champ inattendu est une
 # fuite : soit une donnée amont non déclarée, soit de la couche ONT qui
@@ -47,6 +49,7 @@ CHAMPS = {
     "gez-dillmann": ({"t"}, None, set()),
     "lat-vulgata": ({"t"}, None, set()),
     "syr-ocp": ({"t"}, None, set()),
+    "grc-tischendorf": ({"t"}, None, set()),
 }
 
 
@@ -210,6 +213,29 @@ def main() -> int:
                 plainte(f"{cle}/{livre}.jsonl : {versets} versets / {mots} mots "
                         f"sur le disque, {attendu['versets']} / {attendu['mots']} "
                         f"au manifeste")
+
+    # -- les tables de vis-à-vis : chaque valeur désigne un bloc du témoin ---
+    for table in sorted((SOURCES / "vis-a-vis").glob("*/*.json")):
+        cle = table.parent.name
+        meta = doc["sources"].get(cle)
+        if meta is None:
+            plainte(f"vis-a-vis/{cle} : témoin absent du manifeste")
+            continue
+        livres = [l for l, m in meta.get("livres", {}).items() if m.get("slug") == table.stem]
+        if len(livres) != 1:
+            plainte(f"vis-a-vis/{cle}/{table.name} : aucun livre de {cle} n'a ce slug")
+            continue
+        blocs = {json.loads(l)["c"] for l in
+                 (SOURCES / cle / f"{livres[0]}.jsonl").read_text(encoding="utf-8").splitlines()}
+        for unite, valeurs in json.loads(table.read_text(encoding="utf-8")).items():
+            if not unite.startswith(f"{table.stem}-"):
+                plainte(f"vis-a-vis/{cle}/{table.name} : unité étrangère au livre — {unite}")
+            for rang, valeur in enumerate(valeurs, 1):
+                if valeur is not None and (not isinstance(valeur, str)
+                                           or not valeur.isdigit()
+                                           or int(valeur) not in blocs):
+                    plainte(f"vis-a-vis/{cle}/{table.name} : {unite} ⁽{rang}⁾ → "
+                            f"{valeur!r}, qui ne désigne aucun bloc du témoin")
 
     for p in plaintes[:40]:
         print(p, file=sys.stderr)
