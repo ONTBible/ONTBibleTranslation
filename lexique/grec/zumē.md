@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, le met sur deux mots
 
 ### Un malentendu sur du pain
 
-« *Gardez-vous de la* zumēs *des* [[Farisaioi|Pəřūshīm]] […] », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 16:6). Les disciples ont oublié de prendre des pains, et ils croient qu'il parle de cela. Ils comprennent ensuite qu'il visait un enseignement (*Matthieu* 16:12). Chez [[Loukas|Lūqās]], une mise en garde semblable dit ce qu'est cette *zumē* : l'hypocrisie (*Luc* 12:1).
+« *Gardez-vous de la* zumēs *des* [[Farisaioi|Pəřūshīm]] *et des* [[Saddoukaioi]] », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 16:6). Les disciples ont oublié de prendre des pains, et ils croient qu'il parle de cela. Ils comprennent ensuite qu'il visait un enseignement (*Matthieu* 16:12). Chez [[Loukas|Lūqās]], une mise en garde semblable dit ce qu'est cette *zumē* : l'hypocrisie (*Luc* 12:1).
 
 ==Hors de la parabole de la femme, l'image est toujours celle d'une chose dont on se garde.== Dans la parabole, c'est le règne qui lui ressemble.
 

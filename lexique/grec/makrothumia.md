@@ -14,7 +14,7 @@
 
 La (*makrothumia* / μακροθυμία) est faite de *makros*, « long », et de *thumos*, l'ardeur, la colère. Celui qui en a pourrait s'emporter, et cela ne vient pas.
 
-La Septante emploie peu ce nom, mais deux fois au moins l'hébreu placé dessous est très proche : *ʾořèkh ʾappayim* (*Proverbes* 25:15), « longueur de narines ». L'hébreu loge la colère dans le nez. ==Avoir les narines longues, c'est être lent à s'enflammer.== Sur la montagne, **YHWH** est appelé *ʾèřèkh ʾappayim* (*Exode* 34:6).
+La Septante emploie peu ce nom, mais deux fois au moins l'hébreu placé dessous est très proche : *ʾořèkh ʾappayim* (*Proverbes* 25:15), « longueur de narines ». L'hébreu loge la colère dans le nez. ==Avoir les narines longues, c'est être lent à s'enflammer.== Sur la montagne, **YHWH** est appelé *ʾèřèkh ʾappayim* (*Exode* 34:6), et le grec y met l'adjectif de la même famille, *makrothumos*.
 
 ### Celle d'**ʾĔlohīm**
 

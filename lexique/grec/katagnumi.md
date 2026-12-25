@@ -11,7 +11,7 @@
 
 Un roseau, un os : une chose raide qui casse. C'est (*katagnumi* / κατάγνυμι), « briser ».
 
-Trois emplois sur quatre se suivent, et il s'agit de jambes. Le shabbāth approche, et les corps ne doivent pas rester sur la croix. Des [[Ioudaioi|Yəhūdīm]] demandent à [[Pilatos]] « *qu'on leur* kateagōsin *les jambes et qu'on les enlève* » (*Jean* 19:31). Les soldats le font au premier, puis à l'autre. Arrivés à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], ils le voient déjà mort et « *ne lui* kateaxan *pas les jambes* » (*Jean* 19:33). Le récit y voit une Écriture accomplie : « *pas un os ne lui sera brisé* ». Pour « brisé », il change alors de verbe (*Jean* 19:36).
+Trois emplois sur quatre se suivent, et il s'agit de jambes. Le *shabbāth* approche, et les corps ne doivent pas rester sur la croix. Des [[Ioudaioi|Yəhūdīm]] demandent à [[Pilatos]] « *qu'on leur* kateagōsin *les jambes et qu'on les enlève* » (*Jean* 19:31). Les soldats le font au premier, puis à l'autre. Arrivés à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], ils le voient déjà mort et « *ne lui* kateaxan *pas les jambes* » (*Jean* 19:33). Le récit y voit une Écriture accomplie : « *pas un os ne lui sera brisé* ». Pour « brisé », il change alors de verbe (*Jean* 19:36).
 
 Le quatrième emploi est une promesse sur le serviteur d'**ʾĔlohīm** : « *un roseau froissé, il ne le* kateaxei *pas* » (*Matthieu* 12:20). C'est *Ésaïe* 42:3, où l'hébreu dit *yishbōř*, « il brisera », avec la même négation.
 

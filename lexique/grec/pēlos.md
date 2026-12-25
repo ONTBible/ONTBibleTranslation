@@ -10,7 +10,7 @@
 
 De la terre et de l'eau, pétries ensemble : le (*pēlos* / πηλός) est l'argile du potier et du maçon. C'est aussi la boue où l'on marche. Le mot ne sépare pas la matière noble de la saleté.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rencontre un homme aveugle de naissance. « *Il cracha à terre, fit du* pēlon *avec la salive et lui appliqua le* pēlon *sur les yeux* » (*Jean* 9:6). L'homme va se laver, et il voit. Ses voisins puis les [[Farisaioi|Pəřūshīm]] l'interrogent, et le mot revient à chaque fois. Le récit précise que c'était un shabbat (*Jean* 9:14).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rencontre un homme aveugle de naissance. « *Il cracha à terre, fit du* pēlon *avec la salive et lui appliqua le* pēlon *sur les yeux* » (*Jean* 9:6). L'homme va se laver, et il voit. Ses voisins puis les [[Farisaioi|Pəřūshīm]] l'interrogent, et le mot revient à chaque fois. Le récit précise que c'était un *shabbāth* (*Jean* 9:14).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] pense à l'atelier : le potier n'a-t-il pas pouvoir sur le *pēlos*, pour tirer « *de la même pâte* » un vase d'honneur et un autre sans honneur (*Romains* 9:21) ?
 

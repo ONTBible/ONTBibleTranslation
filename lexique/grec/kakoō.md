@@ -8,7 +8,7 @@
 
 « *Ils l'asserviront et le* kakōsousin *quatre cents ans* » (*Actes* 7:6). [[Stefanos]] rappelle ce qu'**ʾĔlohīm** avait annoncé à [[ʾAvraham|ʾAvřāhām]] pour sa descendance. Le verbe (*kakoō* / κακόω), tiré de *kakos*, veut dire maltraiter, mettre à mal. Les Grecs le disaient des gens, et aussi des choses qu'on abîme.
 
-L'hébreu de cette annonce emploie *ʿānāh*, « affliger » (*Genèse* 15:13). Dans la Septante, la traduction grecque de la Bible hébraïque, *kakoō* rend ce verbe (*ʿānāh* / עָנָה | *kakoō* / κακόω) 5 fois sur 13 emplois comparés. Cinq autres fois, l'hébreu a *řāʿaʿ*, « faire du mal ».
+L'hébreu de cette annonce emploie *ʿānāh*, « courber, affliger » (*Genèse* 15:13). Dans la Septante, la traduction grecque de la Bible hébraïque, *kakoō* rend ce verbe (*ʿānāh* / עָנָה | *kakoō* / κακόω) 5 fois sur 13 emplois comparés. Cinq autres fois, l'hébreu a *řāʿaʿ*, « faire du mal ».
 
 Une fois, le verbe atteint le dedans. À [[Ikonion]], des [[Ioudaioi|Yəhūdīm]] qui refusent l'annonce « ekakōsan *les* **nèfèsh** *des* **gōyim** *contre les frères* » (*Actes* 14:2). Il ne s'agit pas de coups : on les a aigris, montés contre d'autres. Le grec classique ne connaît pas cet emploi.
 

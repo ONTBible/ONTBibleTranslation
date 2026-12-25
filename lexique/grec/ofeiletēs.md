@@ -10,7 +10,7 @@
 
 Un roi fait ses comptes avec ses serviteurs. On lui amène « *un* ofeiletēs *de dix mille talents* » (*Matthieu* 18:24). L'(*ofeiletēs* / ὀφειλέτης) est le débiteur, l'homme qui doit.
 
-La dette n'est pas toujours d'argent. On peut être tenu à une tâche : « *Envers les Grecs et les barbares, envers les sages et les insensés, je suis* ofeiletēs », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romains* 1:14). Celui qui se fait circoncire, dit-il ailleurs, est « ofeiletēs *de faire la* Tōřāh *tout entière* » (*Galates* 5:3).
+La dette n'est pas toujours d'argent. On peut être tenu à une tâche : « *Envers les* [[Hellenes|Hellēnes]] *et les barbares, envers les sages et les insensés, je suis* ofeiletēs », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romains* 1:14). Celui qui se fait circoncire, dit-il ailleurs, est « ofeiletēs *de faire la* Tōřāh *tout entière* » (*Galates* 5:3).
 
 On peut l'être aussi pour un tort. À [[Shiloaḥ]], une tour est tombée et a tué dix-huit personnes. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande si ces gens étaient « ofeiletai *plus que tous les hommes qui habitent* [[Yerushalayim|Yəřūshālayim]] » (*Luc* 13:4). Il répond non. On peut traduire ici par « coupables » ; ==le grec garde l'image du compte à régler==.
 

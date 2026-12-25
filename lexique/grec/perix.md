@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-(*perix* / πέριξ) veut dire « tout autour ». C'est une forme renforcée de *peri*, « autour ». Les prosateurs d'Athènes l'emploient peu ; on le lit surtout dans la prose d'Ionie et chez les poètes tragiques.
+(*perix* / πέριξ) veut dire « tout autour ». C'est une forme renforcée de *peri*, « autour ». Les prosateurs d'[[Athenai|Athēnai]] l'emploient peu ; on le lit surtout dans la prose d'Ionie et chez les poètes tragiques.
 
 Il paraît une seule fois ici, à propos des malades que l'on porte dans les rues pour que l'ombre de [[Kefaʾ|Kéfāʾ]] les couvre au passage. On vient aussi du dehors : « *la foule des villes* perix *de* [[Yerushalayim|Yəřūshālayim]] *se rassemblait aussi, portant des malades* » (*Actes* 5:16).
 

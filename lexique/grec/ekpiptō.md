@@ -12,7 +12,7 @@ Des chaînes glissent des poignets d'un prisonnier. Un **malʾākh** vient de r�
 
 ### En mer
 
-Pour un marin, c'est ne plus tenir sa route et se faire jeter à la côte. Dans la tempête, [[Shaʾul-de-Tarsos|Shāʾūl]] l'annonce à ceux du bord : « *il nous faut* ekpesein *sur quelque île* » (*Actes* 27:26). Les marins ont eu peur de dériver vers la Syrte (*Actes* 27:17) ; ils auront peur des fonds rocheux (*Actes* 27:29).
+Pour un marin, c'est ne plus tenir sa route et se faire jeter à la côte. Dans la tempête, [[Shaʾul-de-Tarsos|Shāʾūl]] l'annonce à ceux du bord : « *il nous faut* ekpesein *sur quelque île* » (*Actes* 27:26). Les marins ont eu peur de dériver vers la [[Surtis]] (*Actes* 27:17) ; ils auront peur des fonds rocheux (*Actes* 27:29).
 
 ### La fleur et la parole
 

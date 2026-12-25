@@ -13,7 +13,7 @@ Des gens qui se tenaient ensemble se tiennent maintenant à part. C'est l'image 
 
 « Désaccord » ne dit qu'une différence d'avis. Le mot grec fait voir des gens qui se sont écartés les uns des autres.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Romains d'avoir l'œil sur « *ceux qui font les* dikhostasias *et les pièges, contre l'enseignement que vous avez appris* », et de s'écarter d'eux (*Romains* 16:17). Aux Galates, il range les *dikhostasiai* parmi les œuvres de la **bāsāř**, entre les rivalités et les *haireseis*, les partis (*Galates* 5:20).
+[[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Romains d'avoir l'œil sur « *ceux qui font les* dikhostasias *et les pièges, contre l'enseignement que vous avez appris* », et de s'écarter d'eux (*Romains* 16:17). Aux Galates, il range les *dikhostasiai* parmi les œuvres du **bāsāř**, entre les rivalités et les *haireseis*, les partis (*Galates* 5:20).
 
 ## D'où nous le savons
 

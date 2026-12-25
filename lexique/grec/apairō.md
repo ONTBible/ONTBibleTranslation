@@ -10,7 +10,7 @@
 
 Soulever une chose et l'ôter de là : (*apairō* / ἀπαίρω) est fait de *airō*, « lever », et de *apo*, « loin de ». Les Grecs le disent d'une table qu'on retire. Ils le disent aussi d'une flotte ou d'une armée qui part.
 
-La Septante, la traduction grecque de la Bible hébraïque, a gardé ce second emploi. Soixante-douze fois sur soixante-seize emplois comparés, l'hébreu a (*nāsaʿ* / נָסַע | *apairō* / ἀπαίρω), « se mettre en route ». C'est ==le verbe des départs==, celui de [[Sanḥeriv|Sanḥéřīv]], roi d'Assyrie, qui lève le camp et rentre chez lui (*2 Rois* 19:36).
+La Septante, la traduction grecque de la Bible hébraïque, a gardé ce second emploi. Soixante-douze fois sur soixante-seize emplois comparés, l'hébreu a (*nāsaʿ* / נָסַע | *apairō* / ἀπαίρω), « se mettre en route ». C'est ==le verbe des départs==, celui de [[Sanḥeriv|Sanḥéřīv]], roi d'ʾAshshūř, qui lève le camp et rentre chez lui (*2 Rois* 19:36).
 
 Dans les trois récits où il paraît, *Matthieu*, *Marc* et *Luc*, c'est presque la même phrase. On s'étonne que les disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne jeûnent pas. Il répond par une noce : « *Viendront des jours où l'époux* aparthē *loin d'eux, et alors ils jeûneront* » (*Matthieu* 9:15). Le verbe est au passif : l'époux est enlevé. La phrase ne dit pas par qui.
 

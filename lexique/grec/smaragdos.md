@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Une pierre verte, qui laisse passer la lumière. Les Grecs appelaient (*smaragdos* / σμάραγδος) plusieurs pierres de cette couleur, et l'émeraude en faisait partie. En Égypte, les mines d'émeraude portaient ce nom.
+Une pierre verte, qui laisse passer la lumière. Les Grecs appelaient (*smaragdos* / σμάραγδος) plusieurs pierres de cette couleur, et l'émeraude en faisait partie. En [[Mitsrayim|Mitsřayim]], les mines d'émeraude portaient ce nom.
 
 La ville de l'*Apocalypse* a une muraille à plusieurs fondations, toutes ornées de pierres précieuses. « *La première, jaspe* » ; « *la quatrième,* smaragdos » (*Apocalypse* 21:19).
 

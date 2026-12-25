@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un filet se referme en cercle : le grec dit de ce cercle qu'il est (*dolios* / δόλιος). C'est l'adjectif de ce qui trompe : un piège, un homme, un dieu rusé comme Hermès.
+Un filet se referme en cercle : le grec dit de ce cercle qu'il est (*dolios* / δόλιος). C'est l'adjectif de ce qui trompe : un piège, un homme, un dieu rusé comme [[Hermes-dieu-des-Grecs|Hermēs]].
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'applique à des gens au travail. Il parle de rivaux venus chez les Corinthiens : « *Ces hommes-là sont de faux* **shəlīḥīm**, *des ouvriers* dolioi, *qui se déguisent en* **shəlīḥīm** *de l'Oint* » (*2 Corinthiens* 11:13).
 

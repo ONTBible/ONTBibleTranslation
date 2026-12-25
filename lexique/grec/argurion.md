@@ -19,7 +19,7 @@
 
 L'hébreu avait déjà ce double sens. Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend presque toujours (*kèsèf* / כֶּסֶף | *argurion* / ἀργύριον) : 273 emplois sur 285. Le *kèsèf* est l'argent, métal et prix à la fois, et ==il se pèse==.
 
-Chez [[Zekharyah-le-naviʾ|Zəkhařyāh]], des hommes règlent un salaire : « *ils pesèrent mon salaire, trente* kèsèf » (*Zacharie* 11:12). Quand [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] demande ce qu'on lui donnera pour livrer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], le chiffre revient : « *ils lui fixèrent trente* arguria » (*Matthieu* 26:15).
+Chez [[Zekharyah-le-naviʾ|Zəkhařyāh]], des hommes règlent un salaire : « *ils pesèrent mon salaire, trente* kèsèf » (*Zacharie* 11:12). Quand [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] demande ce qu'on lui donnera pour livrer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], le chiffre revient : « *ils lui fixèrent trente* arguria » (*Matthieu* 26:15). Le verbe grec, *estēsan*, peut dire « fixer » ou « peser », et la Septante a le même en *Zacharie*.
 
 ### Ce qu'il n'achète pas
 

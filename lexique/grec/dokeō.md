@@ -18,7 +18,7 @@ Tourné autrement, le verbe demande un avis. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 
 
 ### Il a paru bon
 
-« Il me semble » peut aussi vouloir dire « j'ai décidé ». Au début du livre de Luc, l'auteur explique son projet : « edoxe *à moi aussi* […] *de t'écrire avec ordre* » (*Luc* 1:3). À [[Yerushalayim|Yəřūshālayim]], une assemblée envoie sa décision par lettre : « edoxen *en effet à la* **Řūaḥ ha-Qodèsh** *et à nous de ne vous imposer aucun autre poids* » que le nécessaire (*Actes* 15:28). De ce sens vient *dogma*, le décret.
+« Il me semble » peut aussi vouloir dire « j'ai décidé ». Au début de *Luc*, l'auteur explique son projet : « edoxe *à moi aussi* […] *de t'écrire avec ordre* » (*Luc* 1:3). À [[Yerushalayim|Yəřūshālayim]], une assemblée envoie sa décision par lettre : « edoxen *en effet à la* **Řūaḥ ha-Qodèsh** *et à nous de ne vous imposer aucun autre poids* » que le nécessaire (*Actes* 15:28). De ce sens vient *dogma*, le décret.
 
 La Septante, la traduction grecque de la Bible hébraïque, le prend trois fois pour (**tōv** / טוֹב | *dokeō* / δοκέω), dans des phrases du type « si c'est **tōv** pour le roi » (*Esther* 1:19). Trois emplois sur treize comparés : c'est peu.
 

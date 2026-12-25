@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Les Grecs rangent d'un côté les plantes de l'eau, de l'autre les plantes (*epigeios* / ἐπίγειος). Ils le disent aussi des oiseaux qui vivent au sol, et même du rez-de-chaussée d'une maison. Le mot est fait de *epi*, « sur », et de *gē*, la **ʾèřèts** : ce qui est posé dessus.
+Les Grecs rangent d'un côté les plantes de l'eau, de l'autre les plantes (*epigeios* / ἐπίγειος). Ils le disent aussi des oiseaux qui vivent au sol, et même du rez-de-chaussée d'une maison. Le mot est fait de *epi*, « sur », et de *gē*, l'**ʾèřèts** : ce qui est posé dessus.
 
-Il ne contient donc aucun reproche. [[Shaʾul-de-Tarsos|Shāʾūl]] parle de « *corps* epourania » et de « *corps* epigeia » (*1 Corinthiens* 15:40), ceux des **shāmayim** et ceux de la **ʾèřèts**, et il donne à chacun sa **kāvōd**. Il parle ailleurs de « *notre maison* epigeios, *celle de la tente* », qui peut être défaite (*2 Corinthiens* 5:1).
+Il ne contient donc aucun reproche. [[Shaʾul-de-Tarsos|Shāʾūl]] parle de « *corps* epourania » et de « *corps* epigeia » (*1 Corinthiens* 15:40), ceux des **shāmayim** et ceux de l'**ʾèřèts**, et il donne à chacun sa **kāvōd**. Il parle ailleurs de « *notre maison* epigeios, *celle de la tente* », qui peut être défaite (*2 Corinthiens* 5:1).
 
 Le mot devient sévère quand on s'arrête à ce niveau. Une lettre blâme « *ceux qui ont en tête les* epigeia » (*Philippiens* 3:19). *Jacques* 3:15 le dit d'une **ḥokhmāh** qui ne descend pas d'en haut.
 

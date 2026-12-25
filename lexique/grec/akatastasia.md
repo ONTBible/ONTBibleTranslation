@@ -12,7 +12,7 @@ Une foule court dans les rues, on ne sait plus qui commande. (*akatastasia* / �
 
 Au pluriel, ce sont les troubles : « *Quand vous entendrez parler de guerres et* d'akatastasiai, *ne soyez pas terrifiés* » (*Luc* 21:9). [[Shaʾul-de-Tarsos|Shāʾūl]] en a traversé ; il les compte entre les prisons et les fatigues (*2 Corinthiens* 6:5).
 
-Une réunion peut en souffrir aussi. À [[Korinthos]], plusieurs parlent en même temps. [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle qu'**ʾĔlohīm** « *n'est pas celui* de l'akatastasia, *mais de la paix* » (*1 Corinthiens* 14:33). La paix fait ici face au désordre, et non à la guerre. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] en donne la source : la jalousie et la rivalité (*Jacques* 3:16).
+Une réunion peut en souffrir aussi. À [[Korinthos]], plusieurs parlent en même temps. [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle qu'**ʾĔlohīm** « *n'est pas celui* de l'akatastasia, *mais du* **shālōm** » (*1 Corinthiens* 14:33). Le **shālōm** fait ici face au désordre, et non à la guerre. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] en donne la source : la jalousie et la rivalité (*Jacques* 3:16).
 
 ## D'où nous le savons
 

@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Un bateau avance en suivant la côte. Les marins grecs disaient (*paralegomai* / παραλέγομαι), longer la terre. Le verbe ne paraît ici que deux fois, dans le même voyage : celui qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] vers l'Italie.
+Un bateau avance en suivant la côte. Les marins grecs disaient (*paralegomai* / παραλέγομαι), longer la terre. Le verbe ne paraît ici que deux fois, dans le même voyage : celui qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] vers l'[[Italia]].
 
-La première fois, le vent est contraire. Le navire passe sous la [[Krete|Krētē]] : « *la* paralegomenoi *avec peine, nous sommes arrivés à un lieu appelé Beaux-Ports* » (*Actes* 27:8).
+La première fois, le vent est contraire. Le navire passe sous la [[Krete|Krētē]] : « *la* paralegomenoi *avec peine, nous sommes arrivés à un lieu appelé* [[Kaloi-Limenes|Kaloi Limenes]] » (*Actes* 27:8), « Beaux-Ports ».
 
 La seconde fois, un léger vent du midi se lève. On croit tenir ce qu'on voulait. On lève l'ancre et l'on « parelegonto *la* [[Krete|Krētē]] *de plus près* » (*Actes* 27:13).
 

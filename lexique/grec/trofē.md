@@ -14,7 +14,7 @@
 
 ### Sur le bateau
 
-Sept des seize emplois sont dans les Actes, dont quatre dans une seule scène. Depuis quatorze jours, les gens du bateau attendent sans manger. [[Shaʾul-de-Tarsos|Shāʾūl]] les presse « *de prendre de la* trofēs, *car cela sert à votre délivrance* » (*Actes* 27:34). Tous mangent, puis jettent le blé à la mer pour alléger le navire (*Actes* 27:38).
+Sept des seize emplois sont dans les *Actes*, dont quatre dans une seule scène. Depuis quatorze jours, les gens du bateau attendent sans manger. [[Shaʾul-de-Tarsos|Shāʾūl]] les presse « *de prendre de la* trofēs, *car cela sert à votre délivrance* » (*Actes* 27:34). Tous mangent, puis jettent le blé à la mer pour alléger le navire (*Actes* 27:38).
 
 ### Plus que manger
 

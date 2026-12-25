@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, met ce verbe 44 fois
 
 ### La Řūaḥ versée
 
-Le même verbe sert pour un don. [[Kefaʾ|Kéfāʾ]] cite [[Yoʾel|Yōʾél]] : « ekkheō *de ma* **Řūaḥ** *sur toute* **bāsāř** » (*Actes* 2:17). L'hébreu a là encore *shāfakh* (*Joël* 3:1 (2:28)).
+Le même verbe sert pour un don. [[Kefaʾ|Kéfāʾ]] cite [[Yoʾel|Yōʾél]] : « ekkheō *de ma* **Řūaḥ** *sur tout* **bāsāř** » (*Actes* 2:17). L'hébreu a là encore *shāfakh* (*Joël* 3:1 (2:28)).
 
 Dans l'*Apocalypse*, ce sont sept coupes de colère que l'on verse sur la terre (*Apocalypse* 16:1).
 

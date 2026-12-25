@@ -11,9 +11,9 @@
 
 Un père demande par écrit que son fils soit inscrit sur la liste des jeunes gens « à l'*homoiotēs* » de ses camarades : de la même manière qu'eux. Le mot (*homoiotēs* / ὁμοιότης) est le nom tiré de *homoios*, « pareil » : la ressemblance. Avec *kata*, « selon », il forme cette tournure toute faite.
 
-La lettre aux Hébreux, seule à l'employer, s'en sert deux fois. Le **kohén gādōl** dont elle parle a été « *éprouvé en tout selon* l'homoiotēs, *sans* **ḥattāʾth** » (*Hébreux* 4:15). Selon la ressemblance avec qui ? Le verset vient de parler de « *nos faiblesses* » : on entend donc « comme nous ».
+La lettre aux Hébreux, seule à l'employer, s'en sert deux fois. Le **kohén gādōl** dont elle parle a été « *éprouvé en tout selon* l'homoiotēta, *sans* **ḥattāʾth** » (*Hébreux* 4:15). Selon la ressemblance avec qui ? Le verset vient de parler de « *nos faiblesses* » : on entend donc « comme nous ».
 
-Plus loin, un autre **kohén** se lève « *selon* l'homoiotēs *de* [[Malki-tsedeq|Malkī-Tsèdèq]] » (*Hébreux* 7:15). Deux versets après, le psaume cité dit « *selon le rang de* [[Malki-tsedeq|Malkī-Tsèdèq]] ». La lettre a mis la ressemblance là où le psaume mettait le rang.
+Plus loin, un autre **kohén** se lève « *selon* l'homoiotēta *de* [[Malki-tsedeq|Malkī-Tsèdèq]] » (*Hébreux* 7:15). Deux versets après, le psaume cité dit « *selon le rang de* [[Malki-tsedeq|Malkī-Tsèdèq]] ». La lettre a mis la ressemblance là où le psaume mettait le rang.
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 On complète un équipage jusqu'au dernier rameur. On paie une dette jusqu'à la dernière pièce. (*ekplēroō* / ἐκπληρόω), c'est remplir jusqu'au bout ; *ek* renforce *plēroō*, « remplir ».
 
-À [[Antiokheia-de-Pisidia|Antiokheia]] de Pisidie, [[Shaʾul-de-Tarsos|Shāʾūl]] parle dans la synagogue de la promesse faite aux pères : « *celle-là,* **ʾĔlohīm** *l'a* ekpeplērōken *pour nos enfants, en relevant* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Actes* 13:33). La forme du verbe dit une chose faite, et qui reste faite.
+À [[Antiokheia-de-Pisidia|Antiokheia]] de [[Pisidia]], [[Shaʾul-de-Tarsos|Shāʾūl]] parle dans la synagogue de la promesse faite aux pères : « *celle-là,* **ʾĔlohīm** *l'a* ekpeplērōken *pour nos enfants, en relevant* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Actes* 13:33). La forme du verbe dit une chose faite, et qui reste faite.
 
 ## D'où nous le savons
 

@@ -16,7 +16,7 @@ Le français « prophétiser » fait penser à l'avenir. Le verbe peut aller j
 
 ### Le verbe du nāvīʾ
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 64 emplois sur 67 rendent (*nāvāʾ* / נָבָא | *profēteuō* / προφητεύω), le verbe du **nāvīʾ**. Au désert, la **Řūaḥ** se pose sur soixante-dix anciens, et ils se mettent à agir en **nəvīʾīm** (*Nombres* 11:25). ==La **Řūaḥ** vient d'abord, la parole suit.== L'annonce faite par [[Yoʾel|Yōʾél]] garde cet ordre : « *je répandrai de ma* **Řūaḥ** *sur toute* **bāsāř**, *et vos fils et vos filles* profēteusousin » (*Actes* 2:17).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 64 emplois sur 67 rendent (*nāvāʾ* / נָבָא | *profēteuō* / προφητεύω), le verbe du **nāvīʾ**. Au désert, la **Řūaḥ** se pose sur soixante-dix anciens, et ils se mettent à agir en **nəvīʾīm** (*Nombres* 11:25). ==La **Řūaḥ** vient d'abord, la parole suit.== L'annonce faite par [[Yoʾel|Yōʾél]] garde cet ordre : « *je répandrai de ma* **Řūaḥ** *sur tout* **bāsāř**, *et vos fils et vos filles* profēteusousin » (*Actes* 2:17).
 
 ### Sans le savoir, ou par moquerie
 

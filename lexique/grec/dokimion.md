@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Pour savoir ce que vaut un métal, il faut un moyen de l'essayer. Ce moyen, le grec l'appelle (*dokimion* / δοκίμιον). Dans les *Proverbes*, la Septante, la traduction grecque de la Bible hébraïque, l'emploie pour un creuset, le pot où l'on fond l'argent (*Proverbes* 27:21). Le mot y est rare.
+Pour savoir ce que vaut un métal, il faut un moyen de l'essayer. Ce moyen, le grec l'appelle (*dokimion* / δοκίμιον). Dans les *Proverbes*, la Septante, la traduction grecque de la Bible hébraïque, l'emploie pour l'argent et l'or : ce qui les éprouve, c'est le feu (*Proverbes* 27:21). L'hébreu nomme là un creuset, le pot où l'on fond le métal.
 
 Deux lettres prennent le mot, avec les mêmes paroles : « *le* dokimion *de votre* **ʾĕmūnāh** ». Il n'a peut-être pas le même sens dans les deux.
 
-Chez [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], il « *produit l'endurance* » (*Jacques* 1:3). Il s'agit plutôt de l'épreuve, de ce qui met à l'essai. Chez [[Kefaʾ|Kéfāʾ]], il est « *plus précieux que l'or qui périt, et que l'on éprouve pourtant par le feu* » (*1 Pierre* 1:7). On peut y entendre ==ce qui reste après l'épreuve==, la part de confiance reconnue bonne. Un creuset ne se compare guère à de l'or ; ce qui en sort, oui.
+Chez [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], il « *produit l'endurance* » (*Jacques* 1:3). Il s'agit plutôt de l'épreuve, de ce qui met à l'essai. Chez [[Kefaʾ|Kéfāʾ]], il est « *plus précieux que l'or qui périt, et que l'on éprouve pourtant par le feu* » (*1 Pierre* 1:7). On peut y entendre ==ce qui reste après l'épreuve==, la part de confiance reconnue bonne. Un moyen d'essai ne se compare guère à de l'or ; ce qui en sort, oui.
 
 ## D'où nous le savons
 

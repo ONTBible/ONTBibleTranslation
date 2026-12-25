@@ -14,7 +14,7 @@ L'adjectif (*dektos* / δεκτός) vient de *dekhomai*, « recevoir ». Il s
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il rend presque toujours (*řātsōn* / רָצוֹן | *dektos* / δεκτός), l'agrément : 13 emplois comparés sur 16. L'hébreu nomme l'acceptation, le grec la chose acceptée. C'est ce mot que porte le rouleau : « *une année de* řātsōn » (*Ésaïe* 61:2).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] garde la couleur du Temple. L'aide envoyée par les Philippiens est « *un sacrifice* dektēn, *qui plaît à* **ʾĔlohīm** » (*Philippiens* 4:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] garde la couleur du Temple. L'aide envoyée par les gens de [[Filippoi]] est « *un sacrifice* dektēn, *qui plaît à* **ʾĔlohīm** » (*Philippiens* 4:18).
 
 ## D'où nous le savons
 

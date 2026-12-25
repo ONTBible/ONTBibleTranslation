@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Un cheval qui traîne à la course, un homme qui met du temps à comprendre : (*bradus* / βραδύς), lent. En Égypte, on disait de ceux qui savaient mal écrire qu'ils écrivaient « lentement ».
+Un cheval qui traîne à la course, un homme qui met du temps à comprendre : (*bradus* / βραδύς), lent. En [[Mitsrayim|Mitsřayim]], on disait de ceux qui savaient mal écrire qu'ils écrivaient « lentement ».
 
 La lenteur peut être un reproche. Sur la route, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à deux marcheurs qui ne l'ont pas reconnu : « *Ô gens sans intelligence, et lents de* **lév** *à faire confiance à tout ce qu'ont dit les* **nəvīʾīm** *!* » (*Luc* 24:25). En hébreu comme ici, on pense avec le **lév**.
 

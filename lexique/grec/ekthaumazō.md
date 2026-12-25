@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-On a tendu un piège à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avec une question d'impôt. Il se fait apporter une pièce, demande de qui est l'image, et répond : « *Ce qui est à César, rendez-le à César, et ce qui est à* **ʾĔlohīm**, *à* **ʾĔlohīm** ». La suite tient en quatre mots grecs : « *et ils* exethaumazon *à son sujet* » (*Marc* 12:17).
+On a tendu un piège à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avec une question d'impôt. Il se fait apporter une pièce, demande de qui est l'image, et répond : « *Ce qui est à* Kaisar, *rendez-le à* Kaisar, *et ce qui est à* **ʾĔlohīm**, *à* **ʾĔlohīm** ». La suite tient en quatre mots grecs : « *et ils* exethaumazon *à son sujet* » (*Marc* 12:17).
 
 Le verbe (*ekthaumazō* / ἐκθαυμάζω) est *thaumazō*, « s'étonner, admirer », ==renforcé par *ek-*==. Le temps employé montre un étonnement qui dure. Le verset ne dit pas si ces gens approuvent la réponse.
 

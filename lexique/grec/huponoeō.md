@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-C'est la quatorzième nuit, et le bateau dérive sur la mer. « *Vers le milieu de la nuit, les marins* hupenooun *qu'une terre approchait d'eux* » (*Actes* 27:27). Ils ne la voient pas. Ils jettent la sonde, et le fond remonte.
+C'est la quatorzième nuit, et le bateau dérive sur l'[[Adrias]]. « *Vers le milieu de la nuit, les marins* hupenooun *qu'une terre approchait d'eux* » (*Actes* 27:27). Ils ne la voient pas. Ils jettent la sonde, et le fond remonte.
 
 Le verbe (*huponoeō* / ὑπονοέω), de *hupo*, « sous », et *noeō*, « penser », dit une idée qu'on a sans preuve : deviner, supposer, soupçonner. Elle peut être juste, comme celle des marins, ou fausse.
 

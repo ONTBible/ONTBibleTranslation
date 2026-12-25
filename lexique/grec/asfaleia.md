@@ -12,7 +12,7 @@ Marcher sur un sol où l'on ne glisse pas : c'est l'(*asfaleia* / ἀσφάλε�
 
 Ses trois emplois montrent trois côtés. Une prison d'abord : les hommes envoyés la trouvent « *fermée en toute* asfaleia », et vide (*Actes* 5:23). Un mot d'ordre ensuite : « *Quand ils diront :* **Shālōm** *et* asfaleia, *alors soudain la ruine est sur eux* » (*1 Thessaloniciens* 5:3).
 
-Une connaissance enfin. [[Loukas]] écrit pour [[Teofilos|Theofilos]], « *afin que tu reconnaisses l'*asfaleian *des paroles que l'on t'a enseignées* » (*Luc* 1:4). ==Il lui promet un sol ferme.== Dans la phrase grecque, le mot est gardé pour la fin.
+Une connaissance enfin. [[Loukas|Lūqās]] écrit pour [[Teofilos|Theofilos]], « *afin que tu reconnaisses l'*asfaleian *des paroles que l'on t'a enseignées* » (*Luc* 1:4). ==Il lui promet un sol ferme.== Dans la phrase grecque, le mot est gardé pour la fin.
 
 ## D'où nous le savons
 

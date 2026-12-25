@@ -24,7 +24,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, ce verbe est su
 
 Une seule fois, le verbe est actif. [[Shaʾul-de-Tarsos|Shāʾūl]] a décidé de ne pas retourner chez les Corinthiens dans la tristesse. S'il les attriste, demande-t-il, « *qui est* l'eufrainōn *pour moi, sinon celui que j'attriste ?* » (*2 Corinthiens* 2:2).
 
-On se réjouit aussi d'une mort. Dans l'Apocalypse, deux **nəvīʾīm** ont été tués, et les habitants de la **ʾèřèts** « eufrainontai *et s'enverront des cadeaux* » (*Apocalypse* 11:10).
+On se réjouit aussi d'une mort. Dans l'Apocalypse, deux **nəvīʾīm** ont été tués, et les habitants de l'**ʾèřèts** « eufrainontai *et s'enverront des cadeaux* » (*Apocalypse* 11:10).
 
 ## D'où nous le savons
 

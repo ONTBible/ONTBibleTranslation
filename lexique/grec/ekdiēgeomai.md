@@ -10,7 +10,7 @@
 
 Raconter d'un bout à l'autre, avec les détails : (*ekdiēgeomai* / ἐκδιηγέομαι). *Diēgeomai* veut déjà dire « raconter » ; *ek*, placé devant, ajoute l'idée d'aller jusqu'au bout.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] montent vers [[Yerushalayim|Yəřūshālayim]]. Ils traversent la Phénicie et [[Shomron|Shoməřōn]], « ekdiēgoumenoi *le retour des* **gōyim**, *et ils causaient une grande joie à tous les frères* » (*Actes* 15:3).
+[[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] montent vers [[Yerushalayim|Yəřūshālayim]]. Ils traversent la [[Foinike|Foinikē]] et [[Shomron|Shoməřōn]], « ekdiēgoumenoi *le retour des* **gōyim**, *et ils causaient une grande joie à tous les frères* » (*Actes* 15:3).
 
 L'autre emploi est une citation du **nāvīʾ** [[Ḥavaqquq|Ḥăvaqqūq]] : « *j'accomplis, moi, une œuvre en vos jours, une œuvre que vous ne croirez pas si quelqu'un vous l'*ekdiēgētai » (*Actes* 13:41). L'hébreu a ici le verbe « raconter », à la forme passive : (*yəsuppāř* / יְסֻפָּר), « elle est racontée » (*Habacuc* 1:5).
 

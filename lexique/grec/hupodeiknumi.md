@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-« *Engeance de vipères, qui vous a* hupedeixen *de fuir la colère qui vient ?* » (*Matthieu* 3:7). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] parle à des [[Farisaioi|Pəřūshīm]] et à des Sadducéens, venus là où il immerge. Le verbe (*hupodeiknumi* / ὑποδείκνυμι) est fait de *deiknumi*, « montrer ». Il veut dire indiquer, faire savoir, avertir. On l'employait aussi pour tracer d'avance le dessin d'un canal à creuser.
+« *Engeance de vipères, qui vous a* hupedeixen *de fuir la colère qui vient ?* » (*Matthieu* 3:7). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] parle à des [[Farisaioi|Pəřūshīm]] et à des [[Saddoukaioi]], venus là où il immerge. Le verbe (*hupodeiknumi* / ὑποδείκνυμι) est fait de *deiknumi*, « montrer ». Il veut dire indiquer, faire savoir, avertir. On l'employait aussi pour tracer d'avance le dessin d'un canal à creuser.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'en sert pour annoncer une image : « *je vous* hupodeixō *à qui il est semblable* » (*Luc* 6:47). Vient alors l'homme qui creuse profond pour bâtir sa maison.
 

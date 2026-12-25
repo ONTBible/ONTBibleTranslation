@@ -20,13 +20,14 @@ Des passants hochent la tête devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crucifi�
 
 ### Le **Shém** méprisé
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite l'Écriture : « *le* **Shém** d'**ʾĔlohīm** blasfēmeitai *à cause de vous parmi les* **gōyim** » (*Romains* 2:24). Chez [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** dit que son **Shém** est *minnoʾāts* (מִנֹּאָץ), traité avec mépris, tout le jour (*Ésaïe* 52:5). Là, le peuple a été emmené pour rien. Dans la lettre, le reproche va à celui qui se vante de la *Tōřāh* et la transgresse.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite l'Écriture : « *le* **Shém** d'**ʾĔlohīm** blasfēmeitai *à cause de vous parmi les* **gōyim** » (*Romains* 2:24). Chez [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** dit que son **Shém** est *minnoʾāts* (מִנֹּאָץ), traité avec mépris, tout le jour (*Ésaïe* 52:5). Là, le peuple a été emmené pour rien. Les mots « parmi les **gōyim** » viennent de la Septante, la traduction grecque de la Bible hébraïque ; l'hébreu ne les a pas. Dans la lettre, le reproche va à celui qui se vante de la *Tōřāh* et la transgresse.
 
 ## D'où nous le savons
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 34 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B2%CE%BB%CE%B1%CF%83%CF%86%CE%B7%CE%BC%CE%AD%CF%89), 1940, à l'entrée βλασφημέω.
+- ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet [MACULA](https://github.com/Clear-Bible/macula-hebrew). Cet alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 

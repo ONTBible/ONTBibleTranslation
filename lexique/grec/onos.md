@@ -12,7 +12,7 @@ L'âne, ou l'ânesse : le grec dit (*onos* / ὄνος) pour les deux, et seul l
 
 L'hébreu, lui, a deux mots. Dans la Septante, la traduction grecque de la Bible hébraïque, *onos* répond trente fois sur trente-cinq à (*ḥămōř* / חֲמוֹר | *onos* / ὄνος), l'âne, et cinq fois à *ʾāthōn*, l'ânesse, comme celle de [[Bilʿam|Bilʿām]] (*Nombres* 22:23).
 
-C'est une bête de tous les jours. On la détache de la mangeoire pour la mener boire, même le jour du shabbat (*Luc* 13:15). C'est aussi ==la monture du roi qui vient== chez [[Zekharyah-le-naviʾ|Zəkhařyāh]], et *Matthieu* le cite : « *Voici, ton roi vient à toi, doux et monté sur un* onon » (*Matthieu* 21:5).
+C'est une bête de tous les jours. On la détache de la mangeoire pour la mener boire, même le jour du *shabbāth* (*Luc* 13:15). C'est aussi ==la monture du roi qui vient== chez [[Zekharyah-le-naviʾ|Zəkhařyāh]], et *Matthieu* le cite : « *Voici, ton roi vient à toi, doux et monté sur un* onon » (*Matthieu* 21:5).
 
 ## D'où nous le savons
 

@@ -12,7 +12,7 @@
 
 Ce qui revient jour après jour : (*kathēmerinos* / καθημερινός), « quotidien ». L'adjectif est tiré de *kath' hēmeran*, « chaque jour ». Les Grecs l'ont dit du régime que l'on suit, et d'une fièvre qui revient tous les jours.
 
-Il paraît une seule fois. À [[Yerushalayim|Yəřūshālayim]], les disciples deviennent nombreux, et une plainte s'élève. Ceux que le texte appelle les Hellénistes se plaignent des Hébreux « *parce que leurs veuves étaient négligées dans le service* kathēmerinē » (*Actes* 6:1). Le verset suivant parle de servir aux tables : il s'agit donc sans doute du repas de chaque jour. Sept hommes sont alors choisis pour s'en occuper.
+Il paraît une seule fois. À [[Yerushalayim|Yəřūshālayim]], les disciples deviennent nombreux, et une plainte s'élève. Ceux que le texte appelle les [[Hellenistai|Hellēnistai]] se plaignent des [[Hebraioi|ʿIvřīm]] « *parce que leurs veuves étaient négligées dans le service* kathēmerinē » (*Actes* 6:1). Le verset suivant parle de servir aux tables : il s'agit donc sans doute du repas de chaque jour. Sept hommes sont alors choisis pour s'en occuper.
 
 ## D'où nous le savons
 

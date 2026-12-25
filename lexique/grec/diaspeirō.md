@@ -13,7 +13,7 @@
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend *pūts*, « disperser », 19 fois sur 37 emplois comparés. C'est le verbe hébreu de [[Bavel|Bāvèl]], quand **YHWH** disperse les bâtisseurs sur toute la face de l'**ʾèřèts** (*Genèse* 11:9).
 
-Les trois emplois des *Actes* parlent d'un seul événement. Après la mort de [[Stefanos]], une grande persécution s'abat sur le **qāhāl** de [[Yerushalayim|Yəřūshālayim]]. Tous « diesparēsan » dans les campagnes de [[Yehudah|Yəhūdāh]] et de [[Shomron|Shoməřōn]], sauf les **shəlīḥīm** (*Actes* 8:1). Partis malgré eux, ils parlent : « *Ceux donc qui avaient été* diasparentes *allaient de lieu en lieu, annonçant la bonne nouvelle de la parole* » (*Actes* 8:4). On les retrouve jusqu'à [[Kupros]] et [[Antiokheia-de-Syrie|Antiokheia]] (*Actes* 11:19).
+Les trois emplois des *Actes* parlent d'un seul événement. Après la mort de [[Stefanos]], une grande persécution s'abat sur le **qāhāl** de [[Yerushalayim|Yəřūshālayim]]. Tous « diesparēsan » dans les campagnes de [[Yehudah|Yəhūdāh]] et de [[Shomron|Shoməřōn]], sauf les **shəlīḥīm** (*Actes* 8:1). Partis malgré eux, ils parlent : « *Ceux donc qui avaient été* diasparentes *allaient de lieu en lieu, annonçant la bonne nouvelle du* **Dāvāř** » (*Actes* 8:4). On les retrouve jusqu'à [[Kupros]] et [[Antiokheia-de-Syrie|Antiokheia]] (*Actes* 11:19).
 
 ## D'où nous le savons
 

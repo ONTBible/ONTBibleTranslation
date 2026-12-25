@@ -11,7 +11,7 @@
 
 Deux noms sortent du verbe *thelō*, « vouloir ». *Thelēma* se dit surtout de la chose voulue. (*thelēsis* / θέλησις) dit l'acte : le fait de vouloir, et parfois la bienveillance.
 
-Il ne paraît qu'en *Hébreux* 2:4. **ʾĔlohīm** y appuie la parole de ceux qui ont entendu, par des signes, des prodiges, des actes de puissance et des parts distribuées de **Řūaḥ ha-Qodèsh**, « *selon sa* thelēsis ».
+Il ne paraît qu'en *Hébreux* 2:4. **ʾĔlohīm** y appuie la parole de ceux qui ont entendu, par des signes, des prodiges, des actes de puissance et des parts distribuées de **Řūaḥ ha-Qodèsh**, « *selon sa* thelēsin ».
 
 ## D'où nous le savons
 

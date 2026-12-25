@@ -13,7 +13,7 @@ La main touche le feu et se retire. Les Grecs appellent (*aisthēsis* / αἴσ�
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend presque toujours (**daʿath** / דַּעַת | *aisthēsis* / αἴσθησις), la connaissance : 16 fois sur 18, souvent dans les *Proverbes*.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] demande que l'amour des Philippiens abonde « *en connaissance et en toute* aisthēsis » (*Philippiens* 1:9). La phrase suivante parle de discerner ce qui compte. L'amour qu'il souhaite ==perçoit== ce qu'il a devant lui. Le français dirait peut-être : du tact.
+[[Shaʾul-de-Tarsos|Shāʾūl]] demande que l'amour des gens de [[Filippoi]] abonde « *en connaissance et en toute* aisthēsis » (*Philippiens* 1:9). La phrase suivante parle de discerner ce qui compte. L'amour qu'il souhaite ==perçoit== ce qu'il a devant lui. Le français dirait peut-être : du tact.
 
 ## D'où nous le savons
 

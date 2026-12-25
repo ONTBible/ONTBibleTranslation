@@ -14,7 +14,7 @@
 
 ### Un « mais » qui arrête
 
-Placé en tête de phrase, le mot met un frein à ce qui vient d'être dit : « seulement », « toutefois ». *Luc* l'aime particulièrement, avec 15 des 31 emplois. On y lit la prière du mont des Oliviers : « *Père, si tu veux, écarte de moi cette coupe ;* plēn *que se fasse non ma volonté, mais la tienne* » (*Luc* 22:42).
+Placé en tête de phrase, le mot met un frein à ce qui vient d'être dit : « seulement », « toutefois ». *Luc* l'aime particulièrement, avec 15 des 31 emplois. On y lit la prière du [[Mont-des-Oliviers|mont des Oliviers]] : « *Père, si tu veux, écarte de moi cette coupe ;* plēn *que se fasse non ma volonté, mais la tienne* » (*Luc* 22:42).
 
 ### Le řaq hébreu
 

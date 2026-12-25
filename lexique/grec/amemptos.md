@@ -10,7 +10,7 @@
 
 On a examiné, et personne n'a rien trouvé à dire. *Memfomai* veut dire « faire un reproche » ; (*amemptos* / ἄμεμπτος) est celui à qui l'on n'en fait pas. Le mot se place ==du côté de celui qui regarde== : un dîner peut être *amemptos*, si l'on n'y trouve rien à redire.
 
-« Irréprochable » convient bien, à condition de ne pas y mettre une perfection cachée. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] et [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] marchent, *amemptoi*, dans tous les commandements du Seigneur (*Luc* 1:6). [[Shaʾul-de-Tarsos|Shāʾūl]] le dit de son ancienne vie : « *selon la* **tsədāqāh** *qui est dans la loi, devenu* amemptos » (*Philippiens* 3:6). Dans la même phrase, il rappelle qu'il persécutait l'assemblée.
+« Irréprochable » convient bien, à condition de ne pas y mettre une perfection cachée. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] et [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] marchent, *amemptoi*, dans tous les commandements du Seigneur (*Luc* 1:6). [[Shaʾul-de-Tarsos|Shāʾūl]] le dit de son ancienne vie : « *selon la* **tsədāqāh** *qui est dans la* Tōřāh, *devenu* amemptos » (*Philippiens* 3:6). Dans la même phrase, il rappelle qu'il persécutait l'assemblée.
 
 La lettre aux Hébreux l'applique à une **bəřīth** : « *si cette première avait été* amemptos, *on n'aurait pas cherché la place d'une seconde* » (*Hébreux* 8:7). Le verset suivant reprend le verbe *memfomai*, et le reproche s'y adresse à des hommes.
 

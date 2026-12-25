@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Des femmes âgées ont quelque chose à transmettre aux plus jeunes. La lettre à Tite leur donne un titre : (*kalodidaskalos* / καλοδιδάσκαλος), « qui enseigne ce qui est beau et bon ». Le mot joint *kalos*, le beau, le bien, à *didaskalos*, celui ou celle qui enseigne.
+Des femmes âgées ont quelque chose à transmettre aux plus jeunes. La lettre à [[Titos]] leur donne un titre : (*kalodidaskalos* / καλοδιδάσκαλος), « qui enseigne ce qui est beau et bon ». Le mot joint *kalos*, le beau, le bien, à *didaskalos*, celui ou celle qui enseigne.
 
 Il vient au bout d'une liste : qu'elles ne soient « *ni médisantes, ni esclaves de beaucoup de vin,* kalodidaskalous » (*Tite* 2:3). La phrase continue aussitôt : c'est pour qu'elles apprennent aux jeunes femmes à aimer leur mari et leurs enfants (*Tite* 2:4). ==L'enseignement dont il s'agit touche à la conduite de tous les jours.==
 

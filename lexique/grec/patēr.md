@@ -20,7 +20,7 @@ Les *pateres* sont aussi les ancêtres. L'hébreu fait de même : dans la Septan
 
 On peut être père sans avoir engendré. Le grec appelle ainsi l'auteur d'une chose, celui par qui elle a commencé. [[ʾAvraham|ʾAvřāhām]] est « *père de tous ceux qui font confiance* » sans être circoncis (*Romains* 4:11). Et la ressemblance peut accuser : « *vous êtes du* patros, *le* diabolos », dont il est dit : « *il est menteur, et le* patēr *de cela* » (*Jean* 8:44).
 
-C'est enfin un titre de respect. [[Shaʾul-de-Tarsos|Shāʾūl]] commence sa défense par « *Frères et* pateres, *écoutez* » (*Actes* 22:1). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande pourtant aux foules et à ses disciples de ne donner ce titre à personne sur la **ʾèřèts**, « *car un seul est votre* patēr, *celui du* **shāmayim** » (*Matthieu* 23:9).
+C'est enfin un titre de respect. [[Shaʾul-de-Tarsos|Shāʾūl]] commence sa défense par « *Frères et* pateres, *écoutez* » (*Actes* 22:1). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande pourtant aux foules et à ses disciples de ne donner ce titre à personne sur l'**ʾèřèts**, « *car un seul est votre* patēr, *celui du* **shāmayim** » (*Matthieu* 23:9).
 
 ### Le Père
 

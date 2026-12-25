@@ -30,7 +30,7 @@ Le second *oute* manque parfois. La femme du puits commence par « ni » et co
 
 ### Sous le grec, « ne pas » et « et »
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie peu : 32 emplois comparés. L'hébreu y a 17 fois *loʾ*, « ne pas », et 9 fois *wə-*, « et ». Là où nous disons « ni », il peut répéter simplement le refus. [[Mosheh|Moshèh]] dit ainsi de **YHWH** : « *il ne te lâchera pas et il ne t'abandonnera pas* » (*Deutéronome* 31:6).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie peu : 32 emplois comparés. L'hébreu y a 17 fois *loʾ*, « ne pas », et 9 fois *wə-*, « et ». Là où nous disons « ni », il peut répéter simplement le refus. [[Mosheh|Moshèh]] dit ainsi de **YHWH** : « *il ne te lâchera pas et il ne t'abandonnera pas* » (*Deutéronome* 31:6). Le grec y met deux fois *oute*.
 
 ## D'où nous le savons
 

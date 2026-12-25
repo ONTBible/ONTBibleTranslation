@@ -21,7 +21,7 @@ Le verbe est fait de *agō*, « conduire », et de *para*, « à côté ». 
 
 ### Ce qui est en train de passer
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] tourne le verbe vers le monde entier : « *car elle* paragei*, la figure de ce monde* » (*1 Corinthiens* 7:31). La première lettre de Jean dit de même que « *l'obscurité* paragetai *et la lumière, la vraie, brille déjà* » (*1 Jean* 2:8). Le temps employé est celui de ce qui a cours : le passage a commencé.
+[[Shaʾul-de-Tarsos|Shāʾūl]] tourne le verbe vers le monde entier : « *car elle* paragei*, la figure de ce monde* » (*1 Corinthiens* 7:31). La première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] dit de même que « *l'obscurité* paragetai *et la lumière, la vraie, brille déjà* » (*1 Jean* 2:8). Le temps employé est celui de ce qui a cours : le passage a commencé.
 
 L'hébreu avait déjà cette image, avec le verbe *ʿāvař*, « passer » : les jours de l'homme sont « *comme une ombre qui passe* » (*Psaumes* 144:4).
 

@@ -10,9 +10,9 @@ Deux barques sont arrêtées au bord de l'eau, et les pêcheurs lavent leurs fil
 
 En grec, *limnē* désigne une eau qui reste : une mare laissée par le fleuve, un marais, un bassin creusé. Les poètes le disent pourtant de la mer.
 
-### Le lac de Gennēsaret
+### Un seul lac
 
-Chez *Luc*, les cinq emplois parlent du même lac. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se tient « *près de la* limnēn *de Gennēsaret* » (*Luc* 5:1). Il dit à ses disciples : « *Passons de l'autre côté de la* limnēs » (*Luc* 8:22). Pendant la traversée, un tourbillon de vent s'abat sur l'eau, et ils sont en danger (*Luc* 8:23).
+Chez *Luc*, les cinq emplois parlent du même lac. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se tient « *près de la* limnēn *de* [[Kinneret|Gennēsaret]] » (*Luc* 5:1). Il dit à ses disciples : « *Passons de l'autre côté de la* limnēs » (*Luc* 8:22). Pendant la traversée, un tourbillon de vent s'abat sur l'eau, et ils sont en danger (*Luc* 8:23).
 
 ### L'étang de feu
 

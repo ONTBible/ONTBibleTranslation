@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-[[Pontos]], c'est la mer, le large. (*katapontizomai* / καταποντίζομαι), c'est y couler, être englouti par l'eau. Les Grecs le disent d'un homme qu'on jette à la mer, et aussi d'un navire.
+*Pontos*, c'est la mer, le large. (*katapontizomai* / καταποντίζομαι), c'est y couler, être englouti par l'eau. Les Grecs le disent d'un homme qu'on jette à la mer, et aussi d'un navire.
 
 [[Kefaʾ|Kéfāʾ]] est descendu de la barque et marche sur les eaux. Il voit le vent, il prend peur. « *Commençant à* katapontizesthai, *il cria : Seigneur, sauve-moi !* » (*Matthieu* 14:30).
 

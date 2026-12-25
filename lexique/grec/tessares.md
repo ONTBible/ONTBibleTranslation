@@ -17,7 +17,7 @@ Le grec et l'hébreu comptent ici d'accord. Dans la Septante, le mot rend le plu
 
 ### Le tour du monde
 
-Quatre sert aussi à dire ==tous les côtés à la fois==. Les **malʾākhīm** rassembleront les choisis « *depuis les* tessarōn *vents* » (*Matthieu* 24:31). [[Kefaʾ|Kéfāʾ]] voit descendre du **shāmayim** un objet, semblable à une grande nappe, abaissé sur la **ʾèřèts** par ses « tessarsin » bouts (*Actes* 10:11).
+Quatre sert aussi à dire ==tous les côtés à la fois==. Les **malʾākhīm** rassembleront les choisis « *depuis les* tessarōn *vents* » (*Matthieu* 24:31). [[Kefaʾ|Kéfāʾ]] voit descendre du **shāmayim** un objet, semblable à une grande nappe, abaissé sur l'**ʾèřèts** par ses « tessarsin » bouts (*Actes* 10:11).
 
 L'Apocalypse, à elle seule, emploie le mot vingt-huit fois sur quarante. Une phrase le répète trois fois : « *Je vis* tessaras **malʾākhīm** *debout aux* tessaras *coins de la* **ʾèřèts**, *retenant les* tessaras *vents de la* **ʾèřèts** » (*Apocalypse* 7:1). Autour du trône, ce sont quatre vivants (*Apocalypse* 4:6), et vingt-quatre anciens, en grec « vingt *tessares* » (*Apocalypse* 4:4).
 

@@ -12,7 +12,7 @@ Une pierre qui laisse passer la lumière : l'(*iaspis* / ἴασπις) est comp
 
 Le nom ressemble à l'hébreu (*yāshəféh* / יָשְׁפֵה), une des pierres précieuses d'*Ézéchiel* 28:13. Il vient probablement d'une langue étrangère au grec.
 
-Celui qui est assis sur le trône est « *semblable d'aspect à une pierre* d'iaspidi *et de sardoine* » (*Apocalypse* 4:3). Le voyant ne décrit ni visage ni corps, seulement cet éclat. La même pierre revient pour [[Yerushalayim|Yəřūshālayim]] qui descend des **shāmayim** : son éclat est « *comme une pierre* d'iaspidi *au brillant de cristal* » (*Apocalypse* 21:11). Le mur de la ville en est fait, et la première de ses fondations aussi (*Apocalypse* 21:18-19).
+Celui qui est assis sur le trône est « *semblable d'aspect à une pierre* d'iaspidi *et de sardoine* » (*Apocalypse* 4:3). Le voyant ne décrit ni visage ni corps, seulement cet éclat. La même pierre revient pour [[Yerushalayim|Yəřūshālayim]] qui descend du **shāmayim** : son éclat est « *comme une pierre* d'iaspidi *au brillant de cristal* » (*Apocalypse* 21:11). Le mur de la ville en est fait, et la première de ses fondations aussi (*Apocalypse* 21:18-19).
 
 ## D'où nous le savons
 

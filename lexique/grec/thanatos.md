@@ -11,7 +11,7 @@
 
 ### La fin de la vie
 
-(*thanatos* / θάνατος) est la mort, celle du lit comme celle de l'épée. Le mot sert aussi au tribunal : c'est la peine capitale. « *Que celui qui maudit père ou mère finisse par* thanatō », rappelle [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] d'après [[Mosheh|Moshèh]] (*Marc* 7:10). L'hébreu dit là deux fois le verbe mourir (*Exode* 21:17), et le grec garde ce redoublement à sa manière.
+(*thanatos* / θάνατος) est la mort, celle du lit comme celle de l'épée. Le mot sert aussi au tribunal : c'est la peine capitale. « *Celui qui maudit père ou mère, que de* thanatō *il meure* », rappelle [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] d'après [[Mosheh|Moshèh]] (*Marc* 7:10). L'hébreu dit là deux fois le verbe mourir (*Exode* 21:17), et le grec garde ce redoublement à sa manière.
 
 ### La mort, et la peste
 

@@ -10,7 +10,7 @@
 
 Dans un compte, il y a ce qui sort et ce qui entre. La (*lēmpsis* / λῆμψις) est ce qui entre : le fait de recevoir. Le nom vient du verbe *lambanō*, « prendre, recevoir », et le grec l'emploie aussi pour une ville que l'on prend ou une fièvre qui saisit.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux gens de [[Filippoi]]. Quand il a quitté la [[Makedonia]], leur dit-il, aucun autre **qāhāl** « *n'a eu part avec moi à un compte de don et de* lēmpseōs, *sinon vous seuls* » (*Philippiens* 4:15). La formule est celle de la comptabilité. [[Shaʾul-de-Tarsos|Shāʾūl]] l'applique à l'aide qu'ils lui ont envoyée.
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux gens de [[Filippoi]]. Quand il a quitté la [[Makedonia]], leur dit-il, aucun autre **qāhāl** « *n'a eu part avec moi pour un compte de don et de* lēmpseōs, *sinon vous seuls* » (*Philippiens* 4:15). La formule est celle de la comptabilité. [[Shaʾul-de-Tarsos|Shāʾūl]] l'applique à l'aide qu'ils lui ont envoyée.
 
 ## D'où nous le savons
 

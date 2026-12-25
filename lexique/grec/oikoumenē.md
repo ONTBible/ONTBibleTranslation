@@ -12,7 +12,7 @@
 
 (*oikoumenē* / οἰκουμένη) veut dire « habitée ». Le mot « terre » est sous-entendu. C'est l'étendue des pays peuplés, par opposition aux régions où il n'y a peut-être personne.
 
-Chacun trace ce cercle à sa mesure. Les Grecs y ont d'abord mis leur propre monde, sans les barbares. Plus tard, le mot a pu désigner le monde romain. César [[Augoustos]] ordonne ainsi de recenser « *toute* l'oikoumenēn » (*Luc* 2:1) : son décret va jusqu'où va son pouvoir.
+Chacun trace ce cercle à sa mesure. Les Grecs y ont d'abord mis leur propre monde, sans les barbares. Plus tard, le mot a pu désigner le monde romain. *Kaisar* [[Augoustos]] ordonne ainsi de recenser « *toute* l'oikoumenēn » (*Luc* 2:1) : son décret va jusqu'où va son pouvoir.
 
 ### Le *tévél* de l'hébreu
 

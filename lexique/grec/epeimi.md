@@ -8,7 +8,7 @@
 
 En français, on parle du jour « qui vient ». Le grec a la même image. (*epeimi* / ἔπειμι) veut dire « venir sur », « approcher ». Ici, le verbe ne sert qu'à dater : *hē epiousa*, « celle qui vient », c'est le lendemain, car « jour » est féminin en grec.
 
-Les cinq emplois sont dans les Actes. Trois fois, le mot « jour » n'est même pas écrit : on le devine. Ainsi dans un voyage par mer : « *Ayant pris la mer depuis* [[Troas|Trōas]]*, nous avons fait voile droit vers Samothrakē, et* tē epiousē *vers* [[Neapolis]] » (*Actes* 16:11).
+Les cinq emplois sont dans les Actes. Trois fois, le mot « jour » n'est même pas écrit : on le devine. Ainsi dans un voyage par mer : « *Ayant pris la mer depuis* [[Troas|Trōas]]*, nous avons fait voile droit vers* [[Samothrake|Samothrakē]]*, et* tē epiousē *vers* [[Neapolis]] » (*Actes* 16:11).
 
 Une fois, c'est une nuit qui vient. Un débat vient de tourner à la dispute, et le tribun a fait enlever [[Shaʾul-de-Tarsos|Shāʾūl]] par ses soldats, de peur qu'on ne le mette en pièces (*Actes* 23:10). « *La nuit* epiousē, *le Seigneur se tint près de lui et dit : Courage !* » (*Actes* 23:11). Il lui annonce qu'il devra aussi rendre témoignage à [[Rome|Rōmē]].
 

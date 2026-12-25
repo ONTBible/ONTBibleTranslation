@@ -12,7 +12,7 @@
 
 Cuire un plat, cautériser une plaie, réduire un lieu en cendres, éprouver un métal : dans chaque cas, on soumet quelque chose au feu. C'est la (*purōsis* / πύρωσις), l'action de brûler. Les Grecs l'ont dite aussi d'un désir ardent et de la fièvre.
 
-Deux emplois regardent une ville en flammes. Les rois de la **ʾèřèts** pleurent sur [[Bavel|Bāvèl]] « *quand ils voient la fumée de sa* purōseōs » (*Apocalypse* 18:9). Les marins la voient de loin et crient à leur tour (18:18).
+Deux emplois regardent une ville en flammes. Les rois de l'**ʾèřèts** pleurent sur [[Bavel|Bāvèl]] « *quand ils voient la fumée de sa* purōseōs » (*Apocalypse* 18:9). Les marins la voient de loin et crient à leur tour (18:18).
 
 Le troisième parle à des gens qu'on insulte : « *ne vous étonnez pas de la* purōsei *qui est chez vous, venue pour vous éprouver* » (*1 Pierre* 4:12). La même lettre a déjà parlé de l'or « *éprouvé par le feu* » (1:7). On peut donc entendre ici l'incendie qui fait mal, ou ==le creuset qui montre ce que vaut le métal==.
 

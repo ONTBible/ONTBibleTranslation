@@ -12,7 +12,7 @@ Dans les vieux poèmes grecs, c'est la barre qui bloque la porte, ou le crochet 
 
 ### Qui tient la clé
 
-Aucune des six clés d'ici n'ouvre une porte ordinaire. Dans une vision, celui qui se nomme « le premier et le dernier » dit : « *j'ai les* kleis *de la mort et* de l'hadēs » (*Apocalypse* 1:18). [[Kefaʾ|Kéfāʾ]] reçoit la promesse des clés du règne du **shāmayim** (*Matthieu* 16:19). Aux experts de la *Tōřāh*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reproche d'avoir enlevé « *la* kleida *de la connaissance* » (*Luc* 11:52).
+Aucune des six clés d'ici n'ouvre une porte ordinaire. Dans une vision, celui qui se nomme « le premier et le dernier » dit : « *j'ai les* kleis *de la mort et de l'*hadēs » (*Apocalypse* 1:18). [[Kefaʾ|Kéfāʾ]] reçoit la promesse des clés du règne du **shāmayim** (*Matthieu* 16:19). Aux experts de la *Tōřāh*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reproche d'avoir enlevé « *la* kleida *de la connaissance* » (*Luc* 11:52).
 
 ### La clé sur l'épaule
 

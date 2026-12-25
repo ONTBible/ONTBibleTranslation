@@ -12,7 +12,7 @@
 
 Le verbe *paskhō* dit subir, souffrir. Le (*pathēma* / πάθημα) en est le résultat : la chose qui vous est arrivée. Les Grecs l'opposent à ce que l'on fait soi-même. Un de leurs jeux de mots dit que les *pathēmata* deviennent des *mathēmata*, des leçons.
 
-Il s'agit presque toujours de souffrances, et au pluriel. La deuxième lettre à Timothée les place dans des villes précises : « *les poursuites, les* pathēmata *qui me sont arrivés à* [[Antiokheia-de-Pisidia|Antiokheia]], *à* [[Ikonion|Ikonion]], *à* [[Lustra|Lustra]] » (*2 Timothée* 3:11). Le singulier ne vient qu'une fois, pour « *le* pathēma *de la mort* » de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Hébreux* 2:9).
+Il s'agit presque toujours de souffrances, et au pluriel. La deuxième lettre à [[Timoteos|Timotheos]] les place dans des villes précises : « *les poursuites, les* pathēmata *qui me sont arrivés à* [[Antiokheia-de-Pisidia|Antiokheia]], *à* [[Ikonion|Ikonion]], *à* [[Lustra|Lustra]] » (*2 Timothée* 3:11). Le singulier ne vient qu'une fois, pour « *le* pathēma *de la mort* » de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Hébreux* 2:9).
 
 ### Des souffrances partagées
 

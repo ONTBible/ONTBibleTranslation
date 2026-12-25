@@ -13,7 +13,7 @@ Une armée, une troupe, une compagnie : la (*stratia* / στρατιά) est tout
 
 C'est une vieille tournure de l'hébreu. Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend dix fois sur douze (*tsāvāʾ* / צָבָא | *stratia* / στρατιά), l'armée. L'armée du **shāmayim**, ce sont ceux qui se tiennent autour du trône de **YHWH** (*1 Rois* 22:19). Ce sont aussi les astres, quand on se met à les servir (*2 Chroniques* 33:3).
 
-Les deux emplois suivent ces deux chemins. Près des bergers, une « *multitude de la* stratia *du* **shāmayim** » loue **ʾĔlohīm** et annonce **shālōm** sur la **ʾèřèts** (*Luc* 2:13-14). Dans le discours de [[Stefanos]], **ʾĔlohīm** livre les pères « *à servir la* stratia *du* **shāmayim** » (*Actes* 7:42), après l'affaire du veau.
+Les deux emplois suivent ces deux chemins. Près des bergers, une « *multitude de la* stratia *du* **shāmayim** » loue **ʾĔlohīm** et annonce **shālōm** sur l'**ʾèřèts** (*Luc* 2:13-14). Dans le discours de [[Stefanos]], **ʾĔlohīm** livre les pères « *à servir la* stratia *du* **shāmayim** » (*Actes* 7:42), après l'affaire du veau.
 
 ## D'où nous le savons
 

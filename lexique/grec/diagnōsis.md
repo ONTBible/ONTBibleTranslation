@@ -11,7 +11,7 @@
 
 Un médecin reconnaît une maladie à ses signes : les Grecs appelaient déjà cela (*diagnōsis* / διάγνωσις), et nous disons « diagnostic ». Le mot désigne l'acte de distinguer. Au tribunal, il désigne ==la décision qui règle l'affaire==.
 
-C'est le tribunal qu'on entend ici. Le gouverneur [[Festos|Fēstos]] explique au roi [[Agrippas]] que [[Shaʾul-de-Tarsos|Shāʾūl]] a fait appel, « *pour être gardé jusqu'à la* diagnōsin *du Sebastos* » (*Actes* 25:21). *Sebastos*, « Auguste », est un titre de l'empereur. On gardera donc le prisonnier jusqu'à son envoi à César.
+C'est le tribunal qu'on entend ici. Le gouverneur [[Festos|Fēstos]] explique au roi [[Agrippas]] que [[Shaʾul-de-Tarsos|Shāʾūl]] a fait appel, « *pour être gardé jusqu'à la* diagnōsin *du Sebastos* » (*Actes* 25:21). *Sebastos*, « Auguste », est un titre de l'empereur. On gardera donc le prisonnier jusqu'à son envoi à *Kaisar*, comme on appelait aussi l'empereur.
 
 ## D'où nous le savons
 

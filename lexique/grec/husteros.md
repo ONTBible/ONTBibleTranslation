@@ -15,17 +15,17 @@ De deux choses, celle qui est derrière, ou celle qui vient en second : (*huster
 
 Une seule fois, il accompagne un nom : « *dans des temps* husterois, *certains s'éloigneront de la confiance* » (*1 Timothée* 4:1). Le grec dit « des temps qui viennent après ». Il ne dit pas forcément « les derniers ».
 
-Les huit autres emplois sont au neutre, *husteron*, « ensuite ». Presque tous sont dans *Matthieu*. Le mot peut y marquer un retournement : un fils refuse d'aller à la vigne, « *mais* husteron, *pris de regret, il y alla* » (*Matthieu* 21:29). Il ferme aussi une série : les sept maris meurent l'un après l'autre, « *et* husteron *de tous, la femme mourut* » (*Matthieu* 22:27).
+Figé au neutre, *husteron*, il devient un adverbe, « ensuite ». Il peut marquer un retournement : un fils refuse d'aller à la vigne, « *mais* husteron, *pris de regret, il y alla* » (*Matthieu* 21:29). Il ferme aussi une série : les sept maris meurent l'un après l'autre, « *et* husteron *de tous, la femme mourut* » (*Matthieu* 22:27).
 
 ## D'où nous le savons
 
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 9 fois.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot n'y paraît qu'une fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BD%95%CF%83%CF%84%CE%B5%CF%81%CE%BF%CF%82), 1940, à l'entrée ὕστερος.
 
 ## Formes
 
-husteros · husteron · husterois
+husteros · husterois
 
 ## Source
 

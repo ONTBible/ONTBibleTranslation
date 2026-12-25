@@ -8,11 +8,11 @@
 
 ### S'établir et bâtir
 
-Des colons s'installent dans un pays. Ils y élèvent des maisons, puis une ville. Le grec dit (*ktizō* / κτίζω). Le verbe sert aussi pour planter un bosquet, dresser un autel, instituer une fête ou des jeux. Dans tous les cas, ==quelque chose commence== qui n'était pas là.
+Des colons s'installent dans un pays. Ils y élèvent des maisons, puis une ville. Le grec dit (*ktizō* / κτίζω). Le verbe sert aussi pour planter un bosquet, dresser un autel, instituer une fête ou des jeux. ==Quelque chose commence== qui n'était pas là.
 
 ### Le verbe d'ʾĔlohīm
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie six fois sur dix pour (*bāřāʾ* / בָּרָא | *ktizō* / κτίζω). Ce verbe hébreu ouvre la Genèse (*Genèse* 1:1), et on le retrouve dans cette phrase : « *le jour où* **ʾĔlohīm** bāřāʾ l'**ʾādām** *sur la* **ʾèřèts** » (*Deutéronome* 4:32). Mais l'accord n'est pas constant : *bāřāʾ* reçoit moins d'une fois sur quatre ce verbe grec.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie six fois sur dix pour (*bāřāʾ* / בָּרָא | *ktizō* / κτίζω). Ce verbe hébreu ouvre la Genèse (*Genèse* 1:1) et revient plus loin : « *le jour où* **ʾĔlohīm** bāřāʾ l'**ʾādām** *sur la* **ʾèřèts** » (*Deutéronome* 4:32). Mais *bāřāʾ* reçoit moins d'une fois sur quatre ce verbe grec. Au premier verset de la Genèse, le grec met *poieō*, « faire ».
 
 Dans les textes d'ici, on ne fonde plus de ville. Celui qui agit est **ʾĔlohīm**. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'appelle *ho ktisas*, « celui qui a créé », et rappelle qu'il fit les humains mâle et femelle (*Matthieu* 19:4). [[Shaʾul-de-Tarsos|Shāʾūl]] reproche à des hommes d'avoir servi la créature « *plutôt que le* ktisanta » (*Romains* 1:25).
 

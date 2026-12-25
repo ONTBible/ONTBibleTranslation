@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Le bateau longe la [[Krete|Krētē]] à grand-peine et arrive en un lieu appelé *Kaloi Limenes*, « Beaux Ports » (*Actes* 27:8). Le (*limēn* / λιμήν) est le port, l'abri contre la mer. Les Grecs en ont fait une image du refuge : l'amitié peut être un *limēn*.
+Le bateau longe la [[Krete|Krētē]] à grand-peine et arrive en un lieu appelé [[Kaloi-Limenes|Kaloi Limenes]], « Beaux Ports » (*Actes* 27:8). Le (*limēn* / λιμήν) est le port, l'abri contre la mer. Les Grecs en ont fait une image du refuge : l'amitié peut être un *limēn*.
 
 ### Beau, mais pas pour l'hiver
 
-« *Comme le* limenos *ne convenait pas pour passer l'hiver, la plupart furent d'avis de repartir de là* » (*Actes* 27:12). Ils visent un autre *limēn* de l'île, Foinix. [[Shaʾul-de-Tarsos|Shāʾūl]] avait prévenu que la traversée ferait de grands dégâts (*Actes* 27:10), mais le centurion a écouté le pilote et l'armateur. Peu après le départ, un vent de tempête s'abat sur eux (*Actes* 27:14).
+« *Comme le* limenos *ne convenait pas pour passer l'hiver, la plupart furent d'avis de repartir de là* » (*Actes* 27:12). Ils visent un autre *limēn* de l'île, [[Foinix]]. [[Shaʾul-de-Tarsos|Shāʾūl]] avait prévenu que la traversée ferait de grands dégâts (*Actes* 27:10), mais le centurion a écouté le pilote et l'armateur. Peu après le départ, un vent de tempête s'abat sur eux (*Actes* 27:14).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, un seul emploi a pu être comparé. Il est dans un psaume de marins : la mer se calme, et ils sont conduits « *au port de leur désir* » (*Psaumes* 107:30).
 

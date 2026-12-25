@@ -8,7 +8,7 @@
 
 Le bout d'une affaire, l'issue d'un mariage, la fin d'une querelle : les Grecs disent (*teleutē* / τελευτή). Ils disent aussi « la *teleutē* de la vie », et bientôt *teleutē* seul, pour la mort.
 
-Le mot ne paraît qu'une fois. [[Yosef-epoux-de-Miryam|Yōséf]] s'est retiré de nuit en [[Mitsrayim|Mitsřayim]] avec l'enfant et sa mère, « *et il était là jusqu'à la* teleutē d'[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] » (*Matthieu* 2:15). Quelques versets plus loin, le verbe de la même famille, *teleutaō*, reprend la nouvelle.
+Le mot ne paraît qu'une fois. [[Yosef-epoux-de-Miryam|Yōséf]] s'est retiré de nuit en [[Mitsrayim|Mitsřayim]] avec l'enfant et sa mère, « *et il était là jusqu'à la* teleutēs d'[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] » (*Matthieu* 2:15). Quelques versets plus loin, le verbe de la même famille, *teleutaō*, reprend la nouvelle.
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 Quelqu'un commence, quelqu'un achève. Le (*teleiōtēs* / τελειωτής) est celui qui mène une chose à son terme. Le mot est très rare en grec, et il ne paraît ici qu'une fois.
 
-La lettre aux Hébreux parle d'une course à courir avec endurance, « *les yeux fixés sur celui qui ouvre la voie de la confiance et en est le* teleiōtēs, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Hébreux* 12:2). Les deux titres se répondent : *arkhēgos*, celui qui va devant, et *teleiōtēs*, celui qui finit. Le grec dit « la confiance », sans préciser à qui elle est : la sienne, ou celle des coureurs.
+La lettre aux Hébreux parle d'une course à courir avec endurance, « *les yeux fixés sur celui qui ouvre la voie de la confiance et en est le* teleiōtēn, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Hébreux* 12:2). Les deux titres se répondent : *arkhēgos*, celui qui va devant, et *teleiōtēs*, celui qui finit. Le grec dit « la confiance », sans préciser à qui elle est : la sienne, ou celle des coureurs.
 
 ## D'où nous le savons
 

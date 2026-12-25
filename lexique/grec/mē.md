@@ -16,7 +16,7 @@ Avec un ordre au présent, il demande d'ordinaire de cesser ce qui est déjà co
 
 Le grec a deux négations. *Ou* nie un fait : cela n'est pas. *Mē* écarte une chose que l'on pense, que l'on veut ou que l'on suppose. Le français dit « ne… pas » dans les deux cas, et la différence se perd.
 
-Une question posée à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les met côte à côte : « *Est-il permis de donner l'impôt à César, ou non ?* » Ce premier « non » est *ou*. « *Devons-nous donner, ou* mē *donner ?* » (*Marc* 12:14). Le premier porte sur ce qui est permis. ==Le second porte sur ce qu'on va décider.==
+Une question posée à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les met côte à côte : « *Est-il permis de donner l'impôt à* Kaisar, *ou non ?* » Ce premier « non » est *ou*. « *Devons-nous donner, ou* mē *donner ?* » (*Marc* 12:14). Le premier porte sur ce qui est permis. ==Le second porte sur ce qu'on va décider.==
 
 C'est pourquoi *mē* suit les mots qui posent une condition ou un but : « si… ne pas », « afin que… ne pas ». « Mē *jugez pas, afin que vous* mē *soyez pas jugés* » (*Matthieu* 7:1).
 

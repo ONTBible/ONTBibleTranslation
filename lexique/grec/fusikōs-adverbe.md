@@ -11,7 +11,7 @@
 
 Il y a ce qu'on apprend, et ce qu'on sait de naissance. Ce qu'on sait de naissance, on le sait (*fusikōs* / φυσικῶς), « par nature ».
 
-C'est l'adverbe tiré de *fusikos*, et la lettre de Jude est la seule à l'employer ici. Elle vise des gens qui se sont glissés parmi les frères (*Jude* 1:4). Ils insultent ce qu'ils ne connaissent pas ; « *et ce qu'ils savent* fusikōs, *comme les animaux sans raison, c'est en cela qu'ils se détruisent* » (*Jude* 1:10). On peut lire aussi : « ils sont détruits ».
+C'est l'adverbe tiré de *fusikos*, et la lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] est la seule à l'employer ici. Elle vise des gens qui se sont glissés parmi les frères (*Jude* 1:4). Ils insultent ce qu'ils ne connaissent pas ; « *et ce qu'ils savent* fusikōs, *comme les animaux sans raison, c'est en cela qu'ils se détruisent* » (*Jude* 1:10). On peut lire aussi : « ils sont détruits ».
 
 ## D'où nous le savons
 

@@ -30,7 +30,7 @@ Chez [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ
 
 À la croix, on le met au défi : « descends *de la croix* » (*Matthieu* 27:40).
 
-À la fin de l'Apocalypse, une ville entière descend, [[Yerushalayim|Yəřūshālayim]] nouvelle, « *préparée comme une mariée* » (*Apocalypse* 21:2).
+À la fin de l'*Apocalypse*, une ville entière descend, [[Yerushalayim|Yəřūshālayim]] nouvelle, « *préparée comme une mariée* » (*Apocalypse* 21:2).
 
 ## D'où nous le savons
 

@@ -17,17 +17,17 @@ Un homme arrive avec une nouvelle heureuse, et on le récompense. Chez les Grecs
 
 L'hébreu a un mot qui porte les deux mêmes sens : (*bəsōřāh* / בְּשׂוֹרָה), la bonne nouvelle et sa récompense. La Septante, la traduction grecque de la Bible hébraïque, ne met *euangelion* dessous que dans quelques versets de *2 Samuel*.
 
-[[Dawid|Dāwid]] rappelle l'homme venu lui annoncer la mort de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Cet homme se croyait porteur d'une bonne nouvelle. [[Dawid|Dāwid]] l'a tué, et il appelle cela « *lui donner une* bəsōřāh » (*2 Samuel* 4:10). Un autre jour, un guetteur voit un coureur seul. [[Dawid|Dāwid]] dit : « *S'il est seul, il y a une* bəsōřāh *dans sa bouche* » (*2 Samuel* 18:25).
+[[Dawid|Dāwid]] rappelle l'homme venu lui annoncer la mort de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Cet homme se croyait porteur d'une bonne nouvelle. [[Dawid|Dāwid]] l'a tué, et il parle de la *bəsōřāh* à lui donner (*2 Samuel* 4:10). L'hébreu peut se lire avec ironie : telle fut sa récompense. La Septante comprend plutôt : à lui, il aurait fallu donner une récompense. Un autre jour, un guetteur voit un coureur seul. [[Dawid|Dāwid]] dit : « *S'il est seul, il y a une* bəsōřāh *dans sa bouche* » (*2 Samuel* 18:25).
 
 ### Une nouvelle, avant un livre
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] arrive en [[Galil|Gālīl]] et proclame : « *Le moment est accompli, et le règne* d'**ʾĔlohīm** *s'est approché.* […] *Faites confiance à* l'euangeliō » (*Marc* 1:15). Quelque chose a eu lieu, et on le fait savoir.
 
-En français, « Évangile » fait penser à un livre. Dans ces textes, l'*euangelion* se proclame et s'entend. L'usage du mot pour un récit écrit est venu après. Marc ouvre pourtant le sien par « *Commencement de* l'euangeliou *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint* » (*Marc* 1:1). La phrase ne précise pas si cette nouvelle est celle qu'il porte ou celle qui parle de lui.
+En français, « Évangile » fait penser à un livre. Dans ces textes, l'*euangelion* se proclame et s'entend. L'usage du mot pour un récit écrit est venu après. *Marc* ouvre pourtant le sien par « *Commencement de* l'euangeliou *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint* » (*Marc* 1:1). La phrase ne précise pas si cette nouvelle est celle qu'il porte ou celle qui parle de lui.
 
 ### Le mot de Shāʾūl
 
-La plupart des 75 emplois sont dans les lettres de [[Shaʾul-de-Tarsos|Shāʾūl]]. Luc et Jean n'ont pas le nom dans leurs récits de la vie de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Luc préfère le verbe, *euangelizō*.
+La plupart des 75 emplois sont dans les lettres de [[Shaʾul-de-Tarsos|Shāʾūl]]. *Luc* et *Jean* n'ont pas le nom dans leurs récits de la vie de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. *Luc* préfère le verbe, *euangelizō*.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] peut dire « l'*euangelion* » sans rien ajouter, et on le comprend. Il écrit à [[Rome|Rōmē]] que c'est « *une puissance* d'**ʾĔlohīm** *pour la délivrance de quiconque fait confiance* » (*Romains* 1:16). Aux Galates, il s'étonne qu'ils passent si vite « *à un autre* euangelion » (*Galates* 1:6), et il ajoute aussitôt qu'il n'y en a pas d'autre.
 

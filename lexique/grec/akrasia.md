@@ -11,7 +11,7 @@
 
 Avoir prise sur soi, ou ne pas l'avoir. L'(*akrasia* / ἀκρασία) est le second cas. Le mot vient de *kratos*, la force qui tient, avec un *a-* qui la retire. L'envie décide, et l'on suit.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle aux scribes et aux Pharisiens de coupes et de plats bien lavés au dehors : « *au dedans ils sont pleins de rapine et d'*akrasia » (*Matthieu* 23:25). À côté de la rapine, le mot fait penser à l'avidité de qui ne sait pas s'arrêter.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle aux scribes et aux [[Farisaioi|Pəřūshīm]] de coupes et de plats bien lavés au dehors : « *au dedans ils sont pleins de rapine et d'*akrasia » (*Matthieu* 23:25). À côté de la rapine, le mot fait penser à l'avidité de qui ne sait pas s'arrêter.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour la vie à deux. Que l'**ʾīsh** et l'**ʾishshāh** ne se privent pas longtemps l'un de l'autre, écrit-il, « *pour que* **ha-sātān** *ne vous éprouve pas à cause de votre* akrasia » (*1 Corinthiens* 7:5). Il en parle comme d'une faiblesse dont il faut tenir compte. Le français « incontinence » a pris un sens médical ; « manque de maîtrise » reste plus clair.
 

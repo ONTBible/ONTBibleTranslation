@@ -13,7 +13,7 @@ De mauvais bergers ruinent un troupeau, une armée ravage des terres : le grec d
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] joue sur cette étendue. Les Corinthiens sont ensemble un temple : « *si quelqu'un* ftheirei *le temple* d'**ʾĔlohīm**, **ʾĔlohīm** *le* ftherei » (*1 Corinthiens* 3:17), « le détruira ». ==L'acte et sa réponse portent le même verbe.==
 
-Il cite plus loin ce qui ressemble à un proverbe : « *les mauvaises compagnies* ftheirousin *les bonnes mœurs* » (*1 Corinthiens* 15:33). Et il craint pour eux ce qui est arrivé à [[Ḥawwah|Ḥawwāh]], trompée par le serpent : que leurs pensées se gâtent (*2 Corinthiens* 11:3).
+Il cite plus loin ce qui ressemble à un proverbe : « *les mauvaises fréquentations* ftheirousin *les bonnes mœurs* » (*1 Corinthiens* 15:33). Et il craint pour eux ce qui est arrivé à [[Ḥawwah|Ḥawwāh]], trompée par le serpent : que leurs pensées se gâtent (*2 Corinthiens* 11:3).
 
 La lettre aux Éphésiens met le verbe au présent : la chose est en train de se défaire. C'est « *le vieil homme,* ftheiromenon *selon les désirs de la tromperie* » (*Éphésiens* 4:22).
 

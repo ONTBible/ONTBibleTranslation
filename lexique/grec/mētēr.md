@@ -24,7 +24,7 @@ Et quand la lettre aux Éphésiens parle du mariage, elle cite la *Genèse* : l'
 
 Le mot s'étend à celle qui en tient la place. On annonce à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] que sa mère et ses frères sont dehors. Il étend la main vers ses disciples : « *Voici ma* mētēr *et mes frères* » (*Matthieu* 12:49).
 
-Au poteau d'exécution, il dit au disciple qu'il aime : « *Voici ta* mētēr. » Le disciple la prend chez lui « *à partir de cette heure-là* » (*Jean* 19:27).
+Sur la croix, il dit au disciple qu'il aime : « *Voici ta* mētēr. » Le disciple la prend chez lui « *à partir de cette heure-là* » (*Jean* 19:27).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] salue [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] et « *la* mētera *de lui et de moi* » (*Romains* 16:13). Il n'explique pas ce qu'elle a été pour lui.
 

@@ -15,7 +15,7 @@ Le verbe (*stereoō* / στερεόω) veut dire rendre ferme, rendre solide. Il
 
 Quand [[Kefaʾ|Kéfāʾ]] explique à la foule ce qui s'est passé, il reprend le même mot, et il lui donne un sujet : c'est le **shém** de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui « a affermi » cet homme que tous connaissent (*Actes* 3:16).
 
-Le troisième emploi parle de groupes entiers. Après le passage de [[Shaʾul-de-Tarsos|Shāʾūl]] dans les villes, les assemblées « s'affermissaient *dans la confiance et augmentaient en nombre chaque jour* » (*Actes* 16:5).
+Le troisième emploi parle de groupes entiers. Après le passage de [[Shaʾul-de-Tarsos|Shāʾūl]] dans les villes, les **qāhāl** « s'affermissaient *dans la confiance et augmentaient en nombre chaque jour* » (*Actes* 16:5).
 
 ## D'où nous le savons
 

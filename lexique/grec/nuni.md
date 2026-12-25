@@ -10,7 +10,7 @@
 
 ### Un « maintenant » appuyé
 
-Le grec de la région d'Athènes ajoutait parfois un *-i* au bout d'un mot, comme on pointe du doigt. De *nun*, « maintenant », il a fait (*nuni* / νυνί) : ==maintenant, là==. [[Shaʾul-de-Tarsos|Shāʾūl]] commence ainsi devant la foule de [[Yerushalayim|Yəřūshālayim]] : « *écoutez la défense que je vous présente* nuni » (*Actes* 22:1).
+Le grec de la région d'[[Athenai|Athēnai]] ajoutait parfois un *-i* au bout d'un mot, comme on pointe du doigt. De *nun*, « maintenant », il a fait (*nuni* / νυνί) : ==maintenant, là==. [[Shaʾul-de-Tarsos|Shāʾūl]] commence ainsi devant la foule de [[Yerushalayim|Yəřūshālayim]] : « *écoutez la défense que je vous présente* nuni » (*Actes* 22:1).
 
 ### Avant, après
 

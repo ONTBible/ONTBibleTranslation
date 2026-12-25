@@ -11,7 +11,7 @@
 
 ### Quarante jours
 
-« *Ayant jeûné* tesserakonta *jours et* tesserakonta *nuits, après cela il eut faim* » (*Matthieu* 4:2). Le nombre est (*tesserakonta* / τεσσεράκοντα), « quarante ». Marc et Luc comptent les mêmes jours pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] au désert (*Marc* 1:13, *Luc* 4:2). Après avoir souffert, il se montre vivant à ses **shəlīḥīm** « *pendant* tesserakonta *jours* » (*Actes* 1:3).
+« *Ayant jeûné* tesserakonta *jours et* tesserakonta *nuits, après cela il eut faim* » (*Matthieu* 4:2). Le nombre est (*tesserakonta* / τεσσεράκοντα), « quarante ». *Marc* et *Luc* comptent les mêmes jours pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] au désert (*Marc* 1:13, *Luc* 4:2). Après avoir souffert, il se montre vivant à ses **shəlīḥīm** « *pendant* tesserakonta *jours* » (*Actes* 1:3).
 
 Quiconque connaît la *Tōřāh* a déjà rencontré ce compte. La pluie du **mabbūl** tombe quarante jours et quarante nuits (*Genèse* 7:12). [[Mosheh|Moshèh]] reste autant sur la montagne (*Exode* 24:18), et [[ʾEliyyahu|ʾÉliyyāhū]] marche autant jusqu'au [[Ḥorev|Ḥořév]] (*1 Rois* 19:8). L'hébreu y écrit *ʾařbāʿīm* (אַרְבָּעִים). Aucun de ces récits n'explique le nombre.
 

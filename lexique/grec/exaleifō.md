@@ -8,7 +8,7 @@
 
 ### Passer la main dessus
 
-*Aleifō*, c'est enduire. Avec *ex*, (*exaleifō* / ἐξαλείφω) peut dire qu'on couvre un mur de chaux, mais surtout qu'==on frotte jusqu'à ce qu'il ne reste rien==. À Athènes, on effaçait ainsi un nom d'une liste. On efface de même une dette.
+*Aleifō*, c'est enduire. Avec *ex*, (*exaleifō* / ἐξαλείφω) peut dire qu'on couvre un mur de chaux, mais surtout qu'==on frotte jusqu'à ce qu'il ne reste rien==. À [[Athenai|Athēnai]], on effaçait ainsi un nom d'une liste. On efface de même une dette.
 
 Les cinq emplois viennent de là : une larme, un nom, une dette écrite, des manquements (*Actes* 3:19). **ʾĔlohīm** « exaleipsei *toute larme de leurs yeux* » (*Apocalypse* 7:17). Au vainqueur, il est promis : « *je* n'exaleipsō *pas son nom du livre de la vie* » (*Apocalypse* 3:5). La lettre aux Colossiens parle de l'écrit « *qui était contre nous* », effacé lui aussi (*Colossiens* 2:14).
 

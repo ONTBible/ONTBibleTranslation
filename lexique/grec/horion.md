@@ -20,11 +20,11 @@ Dans la *Bəřīth Ḥădāshāh*, il est toujours au pluriel. [[Yeshuaʿ-de-Nat
 
 La Septante, la traduction grecque de la Bible hébraïque, s'en sert presque toujours pour (*gəvūl* / גְּבוּל | *horion* / ὅριον) : 121 fois sur 146 emplois comparés. ==L'hébreu a la même souplesse : *gəvūl* est la frontière, et aussi la région.== C'est avec ce mot que *Josué* 15 trace la part de la tribu de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
 
-*Matthieu* garde ce paysage. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient habiter à [[Kefar-Naḥum|Kəfař-Naḥūm]], « *dans les* horia *de* [[Zevulun|Zəvūlun]] *et de* [[Naftali|Naftālī]] » (*Matthieu* 4:13). Ce sont deux noms de tribus.
+*Matthieu* garde ce paysage. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient habiter à [[Kefar-Naḥum|Kəfař-Naḥūm]], « *dans les* horiois *de* [[Zevulun|Zəvūlun]] *et de* [[Naftali|Naftālī]] » (*Matthieu* 4:13). Ce sont deux noms de tribus.
 
 ### Hors du pays
 
-Le mot sert aussi quand on veut faire partir quelqu'un. Après la perte du troupeau de porcs, les habitants prient [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *de s'en aller de leurs* horia » (*Marc* 5:17 ; de même *Matthieu* 8:34). À [[Antiokheia-de-Pisidia|Antiokheia de Pisidia]], on chasse [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] : « *ils les jetèrent hors de leurs* horia » (*Actes* 13:50).
+Le mot sert aussi quand on veut faire partir quelqu'un. Après la perte du troupeau de porcs, les habitants prient [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *de s'en aller de leurs* horiōn » (*Marc* 5:17 ; de même *Matthieu* 8:34). À [[Antiokheia-de-Pisidia|Antiokheia de Pisidia]], on chasse [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] : « *ils les jetèrent hors de leurs* horiōn » (*Actes* 13:50).
 
 ## D'où nous le savons
 

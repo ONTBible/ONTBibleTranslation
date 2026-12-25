@@ -18,7 +18,7 @@ La lettre aux Éphésiens reprend cette langue. L'Oint s'est livré pour nous, �
 
 ### Une même odeur, deux effets
 
-Aux Corinthiens, [[Shaʾul-de-Tarsos|Shāʾūl]] parle de la connaissance comme d'une odeur : **ʾĔlohīm** « *manifeste par nous* l'osmēn *de sa connaissance en tout lieu* » (*2 Corinthiens* 2:14). Pour les uns elle va « *de la mort vers la mort* », pour les autres « *de la vie vers la vie* » (*2 Corinthiens* 2:16).
+Aux gens de [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] parle de la connaissance comme d'une odeur : **ʾĔlohīm** « *manifeste par nous* l'osmēn *de sa connaissance en tout lieu* » (*2 Corinthiens* 2:14). Pour les uns elle va « *de la mort vers la mort* », pour les autres « *de la vie vers la vie* » (*2 Corinthiens* 2:16).
 
 ## D'où nous le savons
 

@@ -19,7 +19,7 @@ Il sert pour tout ce qui se mesure : la taille, la quantité, la distance, la du
 
 Au pluriel, *hosoi* ouvre une porte sans dire combien passeront. « hosoi *l'ont reçu, il leur a donné pouvoir de devenir enfants* d'**ʾĔlohīm** » (*Jean* 1:12). À propos des malades qui voulaient toucher la frange de son vêtement, *Matthieu* écrit : « *et* hosoi *touchèrent furent délivrés* » (*Matthieu* 14:36).
 
-Le mot peut aussi fermer. « hosoi *ont manqué la cible sans la Tōřāh périront aussi sans la Tōřāh* » (*Romains* 2:12) : personne, dans ce groupe, n'est laissé dehors.
+Le mot peut aussi fermer. « hosoi *ont manqué la cible sans la* Tōřāh *périront aussi sans la* Tōřāh » (*Romains* 2:12) : personne, dans ce groupe, n'est laissé dehors.
 
 ### Aussi longtemps, aussi large
 

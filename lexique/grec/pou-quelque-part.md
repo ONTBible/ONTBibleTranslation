@@ -12,11 +12,11 @@
 
 Les paroles citées sont celles du *Psaume* 8. La lettre ne nomme ni le livre, ni celui qui parle : c'est écrit quelque part.
 
-En grec, le mot sert aussi à adoucir ce qu'on affirme. Il devient alors « peut-être », « à peu près », « je suppose ».
+Le mot sert aussi à adoucir ce qu'on affirme : « peut-être », « à peu près ». [[ʾAvraham|ʾAvřāhām]] était « *centenaire*, pou » (*Romains* 4:19), âgé d'environ cent ans.
 
 ## D'où nous le savons
 
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot n'y paraît qu'une fois.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 4 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CF%80%CE%BF%CF%8D), 1940, à l'entrée πού.
 

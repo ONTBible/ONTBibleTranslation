@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Le palmier-dattier, sa palme et la datte portent en grec un seul nom, (*foinix* / φοῖνιξ). C'est aussi le nom du Phénicien, et celui du rouge pourpre, dont on attribuait la découverte aux Phéniciens. D'où vient le nom de l'arbre, on ne le sait pas avec certitude.
+Le palmier-dattier, sa palme et la datte portent en grec un seul nom, (*foinix* / φοῖνιξ). C'est aussi le nom de l'homme de [[Foinike|Foinikē]], et celui du rouge pourpre, dont on attribuait la découverte aux gens de ce pays. D'où vient le nom de l'arbre, on ne le sait pas avec certitude.
 
 ### L'arbre des sources et du Temple
 

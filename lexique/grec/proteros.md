@@ -23,7 +23,7 @@ Un aveugle est guéri. Ses voisins, et ceux qui le voyaient mendier *to proteron
 
 ### Une fois, ou la première de deux
 
-« *Vous savez que c'est à cause d'une faiblesse de la* **bāsāř** *que je vous ai annoncé la bonne nouvelle* to proteron » (*Galates* 4:13). On peut lire « autrefois », sans plus. On peut lire aussi « la première fois », et alors [[Shaʾul-de-Tarsos|Shāʾūl]] serait venu deux fois en [[Galatia]]. Le mot seul ne tranche pas.
+« *Vous savez que c'est à cause d'une faiblesse du* **bāsāř** *que je vous ai annoncé la bonne nouvelle* to proteron » (*Galates* 4:13). On peut lire « autrefois », sans plus. On peut lire aussi « la première fois », et alors [[Shaʾul-de-Tarsos|Shāʾūl]] serait venu deux fois en [[Galatia]]. Le mot seul ne tranche pas.
 
 ## D'où nous le savons
 

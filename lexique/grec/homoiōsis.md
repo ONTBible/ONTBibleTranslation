@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-La même langue bénit et maudit. C'est le reproche de la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] : par elle « *nous maudissons les hommes, ceux qui sont faits selon* l'homoiōsis d'**ʾĔlohīm** » (*Jacques* 3:9).
+La même langue bénit et maudit. C'est le reproche de la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] : par elle « *nous maudissons les hommes, ceux qui sont faits selon* l'homoiōsin d'**ʾĔlohīm** » (*Jacques* 3:9).
 
 Le mot (*homoiōsis* / ὁμοίωσις) nomme l'action de rendre semblable, puis la ressemblance obtenue. Ses voisins de famille disent la qualité, *homoiotēs*, ou la figure qui en résulte, *homoiōma*.
 

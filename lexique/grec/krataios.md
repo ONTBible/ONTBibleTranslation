@@ -11,7 +11,7 @@
 
 « *Abaissez-vous donc sous la* krataian *main* d'**ʾĔlohīm**, *afin qu'il vous élève au bon moment* » (*1 Pierre* 5:6). (*krataios* / κραταιός) veut dire fort, puissant. C'est un mot de poètes : ils le disaient du destin, d'un lion, d'un homme.
 
-La « main forte » vient de la *Tōřāh*. C'est par elle que **YHWH** a fait sortir son peuple de [[Mitsrayim|Mitsřayim]] : « *la main forte et le bras étendu* » (*Deutéronome* 7:19). L'hébreu dit *ḥāzāq*, et la Septante, la traduction grecque de la Bible hébraïque, le rend ici ou là par *krataios*.
+La « main forte » vient de la *Tōřāh*. C'est par elle que **YHWH** a fait sortir son peuple de [[Mitsrayim|Mitsřayim]] : « *la main forte et le bras étendu* » (*Deutéronome* 7:19). L'hébreu dit *ḥāzāq*, et la Septante, la traduction grecque de la Bible hébraïque, écrit là *krataian*, le même mot que la lettre.
 
 ## D'où nous le savons
 

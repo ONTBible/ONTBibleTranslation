@@ -10,7 +10,7 @@
 
 Celui qui tient bien ce qu'il a pris ne le laisse pas tomber. Le mot (*eulabēs* / εὐλαβής) est fait de *eu*, « bien », et de *labein*, « prendre ». Il a servi pour l'homme prudent, qui manie les choses avec soin, puis pour ==l'homme qui prend soin de ce qu'il doit au ciel==. « Pieux » ne garde que la fin du chemin.
 
-Le Nouveau Testament l'emploie quatre fois, toutes dans *Luc* et dans les *Actes*. À [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-le-tsaddiq|Shimʿōn]] est « **tsaddīq** *et* eulabēs, *attendant la consolation* d'[[Yisraʾel|Yisřāʾél]] » (*Luc* 2:25). À [[Dammeseq|Dammèsèq]], [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] est « *un homme* eulabēs *selon la* Tōřāh » (*Actes* 22:12).
+Le Nouveau Testament l'emploie quatre fois, toutes dans *Luc* et dans les *Actes*. À [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] est « **tsaddīq** *et* eulabēs, *attendant la consolation* d'[[Yisraʾel|Yisřāʾél]] » (*Luc* 2:25). À [[Dammeseq|Dammèsèq]], [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] est « *un homme* eulabēs *selon la* Tōřāh » (*Actes* 22:12).
 
 Ailleurs, ce sont des hommes sans nom. Quand [[Stefanos]] est mort, « *des hommes* eulabeis *l'ensevelirent et firent sur lui une grande lamentation* » (*Actes* 8:2).
 

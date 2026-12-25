@@ -20,7 +20,7 @@ Les autres formes, *mou*, *moi*, *me*, « de moi, à moi, moi », sont de tous
 
 L'hébreu, lui, en a deux. Dans la Septante, la traduction grecque de la Bible hébraïque, *egō* rend 687 fois (*ʾănī* / אֲנִי | *egō* / ἐγώ) et 289 fois *ʾānokhī*, sur 1176 emplois comparés.
 
-Au buisson, **ʾĔlohīm** se présente avec le second : *ʾānokhī* (*Exode* 3:6). La phrase hébraïque n'a pas de verbe « être ». Quand [[Stefanos]] la rapporte en grec, elle n'en a pas non plus : « Egō, *le* **ʾĔlohīm** *de tes pères* » (*Actes* 7:32).
+Au buisson, **ʾĔlohīm** se présente avec le second : *ʾānokhī* (*Exode* 3:6). La phrase hébraïque n'a pas de verbe « être ». La Septante en met un, *eimi*. Quand [[Stefanos]] la rapporte en grec, elle n'en a pas : « Egō, *le* **ʾĔlohīm** *de tes pères* » (*Actes* 7:32).
 
 ### « C'est moi »
 

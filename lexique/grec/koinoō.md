@@ -16,11 +16,11 @@ Des [[Farisaioi|Pəřūshīm]] reprochent aux disciples de manger sans s'être l
 
 ### Le Temple, les bêtes, la cendre
 
-À [[Yerushalayim|Yəřūshālayim]], on accuse [[Shaʾul-de-Tarsos|Shāʾūl]] d'avoir fait entrer des Grecs dans le Temple : il « kekoinōken *ce lieu* **qādōsh** » (*Actes* 21:28).
+À [[Yerushalayim|Yəřūshālayim]], on accuse [[Shaʾul-de-Tarsos|Shāʾūl]] d'avoir fait entrer des [[Hellenes|Hellēnes]] dans le Temple : il « kekoinōken *ce lieu* **qādōsh** » (*Actes* 21:28).
 
 [[Kefaʾ|Kéfāʾ]], lui, entend une voix devant des animaux qu'il refuse de manger : « *Ce que* **ʾĔlohīm** *a purifié, toi, ne le* koinou *pas* » (*Actes* 10:15). Le verbe veut dire ici « tenir pour impur ».
 
-La lettre aux Hébreux rappelle le sang des boucs et la cendre d'une génisse, dont on aspergeait les *kekoinōmenoi* pour leur rendre la pureté de la **bāsāř** (*Hébreux* 9:13).
+La lettre aux Hébreux rappelle le sang des boucs et la cendre d'une génisse, dont on aspergeait les *kekoinōmenoi* pour leur rendre la pureté du **bāsāř** (*Hébreux* 9:13).
 
 ## D'où nous le savons
 

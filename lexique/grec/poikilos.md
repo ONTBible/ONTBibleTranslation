@@ -18,7 +18,7 @@ Dans ses dix emplois ici, la couleur n'est plus visible. Il reste la diversité.
 
 Deux lettres parlent d'épreuves *poikiloi*. Celle de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] demande de les tenir pour une joie, « *quand vous tombez sur des épreuves* poikilois » (*Jacques* 1:2). La première lettre de [[Kefaʾ|Kéfāʾ]] emploie les mêmes mots (*1 Pierre* 1:6).
 
-Plus loin, cette même lettre donne l'adjectif à la faveur. Chacun a reçu un don et le met au service des autres, « *comme de bons intendants de la* poikilēs *faveur d'**ʾĔlohīm** » (*1 Pierre* 4:10).
+Plus loin, cette même lettre donne l'adjectif à la faveur. Chacun a reçu un don et le met au service des autres, « *comme de bons intendants de la* poikilēs *faveur* d'**ʾĔlohīm** » (*1 Pierre* 4:10).
 
 ## D'où nous le savons
 

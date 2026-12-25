@@ -27,7 +27,7 @@ Une chose s'est pourtant perdue en route. En hébreu, l'**ʾādām** l'explique 
 
 À une noce, la mère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit qu'il n'y a plus de vin. Il répond : « *Qu'y a-t-il entre moi et toi,* gunai *? Mon heure n'est pas encore venue* » (*Jean* 2:4). En français, « femme » claque comme un reproche. En grec, *gunai* est une adresse courante, qui peut marquer le respect ou l'affection.
 
-Il parle de même à celle dont il loue la confiance : « *Ô* gunai, *grande est ta confiance !* » (*Matthieu* 15:28). Et il redit ce mot à sa mère, debout près du *stauros*, le poteau où il est cloué : « Gunai, *voici ton fils* » (*Jean* 19:26).
+Il parle de même à celle dont il loue la confiance : « *Ô* gunai, *grande est ta confiance !* » (*Matthieu* 15:28). Et il redit ce mot à sa mère, debout près de sa croix : « Gunai, *voici ton fils* » (*Jean* 19:26).
 
 ### Né d'une femme
 

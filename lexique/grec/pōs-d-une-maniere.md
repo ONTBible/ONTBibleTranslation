@@ -10,7 +10,7 @@
 
 ### Par un moyen ou un autre
 
-Le port n'est pas bon pour passer l'hiver. La plupart sont d'avis de reprendre la mer, « *si* pōs *ils pouvaient atteindre* Foinix *et y passer l'hiver* » (*Actes* 27:12). Le petit mot (*pōs* / πώς) dit « d'une manière quelconque ». On espère y arriver, sans dire comment.
+Le port n'est pas bon pour passer l'hiver. La plupart sont d'avis de reprendre la mer, « *si* pōs *ils pouvaient atteindre* [[Foinix]] *et y passer l'hiver* » (*Actes* 27:12). Le petit mot (*pōs* / πώς) dit « d'une manière quelconque ». On espère y arriver, sans dire comment.
 
 C'est *pōs*, « comment ? », sans l'accent de la question. ==La manière reste vide.== Dans ces textes, il ne va jamais seul. Il suit toujours *ei*, « si », ou *mē*, qui écarte une chose.
 

@@ -12,13 +12,13 @@ Un juge se moque de tout le monde et fait attendre une veuve. *Luc* l'appelle «
 
 ### Sous le grec, un poids
 
-La Septante, la traduction grecque de la Bible hébraïque, écrit *adikia* surtout pour (*ʿāwon* / עָוֺן | *adikia* / ἀδικία) : 63 fois sur 143 emplois comparés. ==Le mot hébreu tient ensemble l'acte, la culpabilité et la peine.== [[Qayin]], après son meurtre, dit que son *ʿāwon* est trop grand à porter (*Genèse* 4:13). On ne sait pas s'il parle de sa faute ou de son châtiment. L'hébreu n'oblige pas à choisir.
+La Septante, la traduction grecque de la Bible hébraïque, écrit *adikia* surtout pour (*ʿāwon* / עָוֺן | *adikia* / ἀδικία) : 63 fois sur 143 emplois comparés. ==Le mot hébreu tient ensemble l'acte, la culpabilité et la peine.== [[Qayin]], après son meurtre, dit que son *ʿāwon* est trop grand à porter (*Genèse* 4:13). On ne sait pas s'il parle de sa faute ou de son châtiment. L'hébreu n'oblige pas à choisir. Le grec, ici, change de mot et met *aitia*, la cause, le grief.
 
 ### En face, la vérité
 
 On oppose d'habitude l'injustice à la justice. Les lettres lui opposent plusieurs fois la vérité. Des hommes « *retiennent la vérité dans* l'adikia » (*Romains* 1:18). L'amour « *ne se réjouit pas de* l'adikia, *il se réjouit avec la vérité* » (*1 Corinthiens* 13:6).
 
-Une fois, [[Shaʾul-de-Tarsos|Shāʾūl]] s'en amuse. Il n'a rien coûté aux Corinthiens, et ils semblent le lui reprocher : « *Pardonnez-moi cette* adikia ! » (*2 Corinthiens* 12:13).
+Une fois, [[Shaʾul-de-Tarsos|Shāʾūl]] s'en amuse. Il n'a rien coûté aux gens de [[Korinthos]], et ils semblent le lui reprocher : « *Pardonnez-moi cette* adikia ! » (*2 Corinthiens* 12:13).
 
 ## D'où nous le savons
 

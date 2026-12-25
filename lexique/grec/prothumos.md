@@ -11,7 +11,7 @@
 
 ## Ce que le mot dit
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avait demandé à ses disciples de veiller avec lui. Il les trouve endormis. Il leur dit encore de veiller et de prier, puis il ajoute : « *la* **řūaḥ** *est* prothumos, *mais la* **bāsāř** *est faible* » (*Matthieu* 26:41). *Marc* 14:38 a la même phrase.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avait demandé à ses disciples de veiller avec lui. Il les trouve endormis. Il leur dit encore de veiller et de prier, puis il ajoute : « *la* **řūaḥ** *est* prothumos, *mais le* **bāsāř** *est faible* » (*Matthieu* 26:41). *Marc* 14:38 a la même phrase.
 
 L'adjectif (*prothumos* / πρόθυμος) unit *pro*, « en avant », et *thumos*, l'ardeur, le mouvement intérieur. Il dit celui qui est prêt et qui en a envie. « Bien disposé » est plus tiède.
 

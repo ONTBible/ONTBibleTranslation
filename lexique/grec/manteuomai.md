@@ -10,7 +10,7 @@
 
 Le verbe (*manteuomai* / μαντεύομαι) vient de *mantis*, le devin. Chez les Grecs, il se dit de celui qui prédit, de celui qui interroge un oracle, et même du chien qui flaire un pain. C'est aussi pressentir sans savoir.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour la divination que la *Tōřāh* défend (*Deutéronome* 18:10). Elle ne le dit jamais d'un **nāvīʾ** de **YHWH**. Les *Actes* suivent cet usage.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour la divination que la *Tōřāh* défend (*Deutéronome* 18:10). Elle ne le dit jamais d'un **nāvīʾ** que **YHWH** envoie, mais de ceux qui mentent en son nom (*Ézéchiel* 22:28). Les *Actes* suivent cet usage.
 
 ## D'où nous le savons
 

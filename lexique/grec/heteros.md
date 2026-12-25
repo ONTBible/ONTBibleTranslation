@@ -12,7 +12,7 @@
 
 ### Le second des deux
 
-Deux barques sont sur le lac. Les filets se déchirent tant il y a de poissons, et l'on fait signe aux compagnons « *dans l'*hetero *barque* » (*Luc* 5:7). Tel est le premier sens d'(*heteros* / ἕτερος) : ==de deux, l'autre==. Les Grecs l'emploient volontiers pour ce qui va par paire, les mains par exemple.
+Deux barques sont sur le lac. Les filets se déchirent tant il y a de poissons, et l'on fait signe aux compagnons « *dans l'*heterō *barque* » (*Luc* 5:7). Tel est le premier sens d'(*heteros* / ἕτερος) : ==de deux, l'autre==. Les Grecs l'emploient volontiers pour ce qui va par paire, les mains par exemple.
 
 « *Nul ne peut servir deux seigneurs : ou il haïra l'un et aimera l'*heteron […] » (*Matthieu* 6:24). Il n'y a pas de troisième dans la phrase.
 

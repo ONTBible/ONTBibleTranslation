@@ -17,7 +17,7 @@ On pose un vase à terre, on amène un bateau au rivage, on place des gardes. Le
 
 Le plus souvent, la place est une charge. Un maître met un esclave à la tête de sa maison « *pour leur donner la nourriture au bon moment* » (*Matthieu* 24:45). [[Titos]] doit établir des anciens, ville par ville, en [[Krete|Krētē]] (*Tite* 1:5).
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie 13 fois sur 44 pour *pāqad*, « compter, charger d'une tâche », et 11 fois pour *sīm*, « placer ». C'est *sīm* que l'on entend quand un Hébreu repousse [[Mosheh|Moshèh]] : « *qui te* katestēsen *chef et juge sur nous ?* » (*Actes* 7:27, d'après *Exode* 2:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond presque avec les mêmes mots à un homme qui lui demande de trancher un héritage (*Luc* 12:14).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie 13 fois sur 44 pour *pāqad*, « compter, charger d'une tâche », et 11 fois pour *sīm*, « placer ». C'est *sīm* que l'on entend quand un de ses frères repousse [[Mosheh|Moshèh]] : « *qui te* katestēsen *chef et juge sur nous ?* » (*Actes* 7:27, d'après *Exode* 2:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond presque avec les mêmes mots à un homme qui lui demande de trancher un héritage (*Luc* 12:14).
 
 ### Être rendu tel
 

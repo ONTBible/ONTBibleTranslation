@@ -11,7 +11,7 @@
 
 Deux personnes avancent, et leurs chemins se croisent. (*sunantaō* / συναντάω), c'est ==se trouver face à face avec quelqu'un==. La rencontre peut être voulue ou non. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'annonce à l'avance à deux disciples : « *Quand vous serez entrés dans la ville,* sunantēsei *vous un homme portant une cruche d'eau* » (*Luc* 22:10).
 
-[[Kornelios]], lui, attendait [[Kefaʾ|Kéfāʾ]] : il vient à sa rencontre et tombe à ses pieds (*Actes* 10:25). Et [[Malki-tsedeq|Malkī-Tsèdèq]] est « *celui qui a* sunantēsas [[ʾAvraham|ʾAvřāhām]] *revenant de la défaite des rois, et qui l'a béni* » (*Hébreux* 7:1).
+[[Kornelios|Kornēlios]], lui, attendait [[Kefaʾ|Kéfāʾ]] : il vient à sa rencontre et tombe à ses pieds (*Actes* 10:25). Et [[Malki-tsedeq|Malkī-Tsèdèq]] est « *celui qui a* sunantēsas [[ʾAvraham|ʾAvřāhām]] *revenant de la défaite des rois, et qui l'a béni* » (*Hébreux* 7:1).
 
 Les événements aussi viennent à la rencontre des gens. [[Shaʾul-de-Tarsos|Shāʾūl]] monte à [[Yerushalayim|Yəřūshālayim]], « *ne sachant pas ce qui, là-bas, doit me* sunantēsonta » (*Actes* 20:22). Le français dit « ce qui m'arrivera ».
 

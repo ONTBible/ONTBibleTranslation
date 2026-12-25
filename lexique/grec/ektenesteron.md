@@ -12,7 +12,7 @@
 
 Plus tendu encore. (*ektenesteron* / ἐκτενέστερον) compare : *ektenēs* veut dire « tendu », et l'adverbe dit qu'on fait la chose avec plus d'ardeur qu'avant.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie au mont des Oliviers, avant d'être arrêté. Un **malʾākh** venu des **shāmayim** lui rend des forces. Après cela, sa prière monte d'un degré : « *entré en lutte, il priait* ektenesteron, *et sa sueur devint comme des caillots de sang qui tombaient à terre* » (*Luc* 22:44).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie au [[Mont-des-Oliviers|mont des Oliviers]], avant d'être arrêté. Un **malʾākh** venu du **shāmayim** lui rend des forces. Après cela, sa prière monte d'un degré : « *entré en lutte, il priait* ektenesteron, *et sa sueur devint comme des caillots de sang qui tombaient à terre* » (*Luc* 22:44). Tous les manuscrits n'ont pas ce verset.
 
 ## D'où nous le savons
 

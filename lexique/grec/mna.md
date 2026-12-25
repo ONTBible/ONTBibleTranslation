@@ -8,7 +8,7 @@
 
 Un homme de haute naissance part au loin recevoir un royaume. Avant de s'en aller, il confie à dix serviteurs dix (*mna* / μνᾶ), et leur dit : « *Faites des affaires pendant que je viens* » (*Luc* 19:13).
 
-La *mna*, la mine, est un poids, et aussi ==une somme d'argent : cent drachmes==, chez les Grecs d'Athènes.
+La *mna*, la mine, est un poids, et aussi ==une somme d'argent : cent drachmes==, chez les Grecs d'[[Athenai|Athēnai]].
 
 ### Un mot venu des Sémites
 

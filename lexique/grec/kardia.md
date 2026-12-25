@@ -12,7 +12,7 @@
 
 Chez les poètes grecs, la (*kardia* / καρδία) cogne dans la poitrine, gonfle de colère, porte un grand deuil. Le mot désigne d'abord l'organe. Il sert aussi pour la moelle du bois et pour le fond de la mer : ce qui est le plus au-dedans.
 
-La *Bəřīth Ḥădāshāh* connaît ce dernier emploi. Le fils de l'**ʾādām** sera trois jours « *dans la* kardia *de la* **ʾèřèts** » (*Matthieu* 12:40).
+La *Bəřīth Ḥădāshāh* connaît ce dernier emploi. Le fils de l'homme sera trois jours « *dans la* kardia *de la* **ʾèřèts** » (*Matthieu* 12:40).
 
 ### Le mot hébreu dessous
 

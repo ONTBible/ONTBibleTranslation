@@ -15,7 +15,7 @@ Le (*khitōn* / χιτών) est le vêtement du dessous, celui qu'on porte à m�
 
 ### Pris, donné, tiré au sort
 
-Un homme veut te faire un procès « *et prendre ton* khitōna, *laisse-lui aussi le manteau* » (*Matthieu* 5:40). Au tribunal, on réclame la tunique, et le manteau suit. Chez Luc, l'ordre est inverse : à celui qui t'enlève le manteau, « *ne refuse pas non plus le* khitōna » (*Luc* 6:29). Celui-là se sert, et il prend d'abord ce qui est dessus.
+Un homme veut te faire un procès « *et prendre ton* khitōna, *laisse-lui aussi le manteau* » (*Matthieu* 5:40). Au tribunal, on réclame la tunique, et le manteau suit. Chez *Luc*, l'ordre est inverse : à celui qui t'enlève le manteau, « *ne refuse pas non plus le* khitōna » (*Luc* 6:29). Celui-là se sert, et il prend d'abord ce qui est dessus.
 
 Avoir deux *khitōnes*, c'est avoir de quoi donner. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] dit aux foules : « *Que celui qui a deux* khitōnas *partage avec celui qui n'en a pas* » (*Luc* 3:11).
 

@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-À Athènes, un citoyen riche paie de sa poche une dépense publique. Cette charge s'appelle (*leitourgia* / λειτουργία). Le mot s'est élargi à tout service public, puis au service des dieux. Le français en a fait « liturgie », où il ne reste que le culte.
+À [[Athenai|Athēnai]], un citoyen riche paie de sa poche une dépense publique. Cette charge s'appelle (*leitourgia* / λειτουργία). Le mot s'est élargi à tout service public, puis au service des dieux. Le français en a fait « liturgie », où il ne reste que le culte.
 
 L'hébreu dessous est presque toujours (*ʿăvodāh* / עֲבֹדָה | *leitourgia* / λειτουργία), le travail, le service : 17 fois sur 18 dans la Septante, la traduction grecque de la Bible hébraïque. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], **kohén**, rentre chez lui « *quand furent accomplis les jours de sa* leitourgias » (*Luc* 1:23). ==C'est un tour de service, avec un début et une fin.==
 

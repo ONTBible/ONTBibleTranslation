@@ -14,7 +14,7 @@ Un scribe a écouté la réponse, et il approuve d'un mot : « Kalōs, *maître
 
 Il accompagne volontiers une parole. À la femme de [[Shomron|Shoməřōn]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « Kalōs *tu as dit : je n'ai pas de mari* » (*Jean* 4:17).
 
-Avec le verbe « faire », il donne « bien agir » ou « faire du bien ». « *Il est permis, les jours de shabbat, de* kalōs *agir* » (*Matthieu* 12:12). La foule étonnée dit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « kalōs *il a tout fait* » (*Marc* 7:37).
+Avec le verbe « faire », il donne « bien agir » ou « faire du bien ». « *Il est permis, les jours de shabbāth, de* kalōs *agir* » (*Matthieu* 12:12). La foule étonnée dit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « kalōs *il a tout fait* » (*Marc* 7:37).
 
 ### L'hébreu en fait un verbe
 
@@ -28,13 +28,13 @@ Le même mot peut mordre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ceux qui l'i
 
 ## D'où nous le savons
 
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 36 fois.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 37 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet [MACULA](https://github.com/Clear-Bible/macula-hebrew). Cet alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 
-kalōs
+kalōs · kallion
 
 ## Source
 

@@ -11,7 +11,7 @@
 
 Un port peut suffire pour une halte et ne pas suffire pour l'hiver. Il est alors (*aneuthetos* / ἀνεύθετος), « mal placé, mal commode ». Le mot nie *euthetos*, « bien posé, qui convient ».
 
-Le bateau qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] s'est arrêté en [[Krete|Krētē]], dans un lieu qui s'appelle pourtant « Bons Ports ». La saison est avancée. « *Le port étant* aneuthetos *pour passer l'hiver, la plupart furent d'avis de prendre la mer* » (*Actes* 27:12). [[Shaʾul-de-Tarsos|Shāʾūl]] avait mis en garde contre le départ. La tempête vient peu après.
+Le bateau qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] s'est arrêté en [[Krete|Krētē]], à [[Kaloi-Limenes|Kaloi Limenes]], un nom qui veut pourtant dire « Bons Ports ». La saison est avancée. « *Le port étant* aneuthetos *pour passer l'hiver, la plupart furent d'avis de prendre la mer* » (*Actes* 27:12). [[Shaʾul-de-Tarsos|Shāʾūl]] avait mis en garde contre le départ. La tempête vient peu après.
 
 ## D'où nous le savons
 

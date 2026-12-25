@@ -15,7 +15,7 @@ La lettre aux Hébreux invite à s'approcher avec assurance du trône de la fave
 
 ### Bon pour qui ?
 
-Marc écrit qu'il vint « *un jour* eukairou » (*Marc* 6:21). C'est l'anniversaire d'[[Herodes-le-tetrarque-de-Galil|Hērōdēs]], et il donne un banquet. Peu avant, on a lu qu'[[Herodias|Hērōdias]] voulait faire mourir [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] et ne le pouvait pas (*Marc* 6:19). On peut donc comprendre un jour favorable à son projet. Le dictionnaire d'Abbott-Smith signale une autre lecture : un jour « vide », c'est-à-dire libre.
+*Marc* écrit qu'il vint « *un jour* eukairou » (*Marc* 6:21). C'est l'anniversaire d'[[Herodes-le-tetrarque-de-Galil|Hērōdēs]], et il donne un banquet. Peu avant, on a lu qu'[[Herodias|Hērōdias]] voulait faire mourir [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] et ne le pouvait pas (*Marc* 6:19). On peut donc comprendre un jour favorable à son projet. Le dictionnaire d'Abbott-Smith signale une autre lecture : un jour « vide », c'est-à-dire libre.
 
 ## D'où nous le savons
 

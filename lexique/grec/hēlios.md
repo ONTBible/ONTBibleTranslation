@@ -13,7 +13,7 @@
 
 Le soleil, en grec, c'est (*hēlios* / ἥλιος). Le latin *sol* est son cousin, et nous avons gardé le mot grec dans « héliotrope ».
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit du Père : « *il fait lever son* hēlios *sur des méchants et des bons* » (*Matthieu* 5:45). Le possessif compte. Pour les Grecs, Hēlios était aussi un dieu, à qui l'on prêtait serment. ==Ici, le soleil appartient à quelqu'un.==
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit du Père : « *il fait lever son* hēlion *sur des méchants et des bons* » (*Matthieu* 5:45). Le possessif compte. Pour les Grecs, Hēlios était aussi un dieu, à qui l'on prêtait serment. ==Ici, le soleil appartient à quelqu'un.==
 
 ### L'horloge et la chaleur
 
@@ -23,7 +23,7 @@ Il règle la vie. À [[Kefar-Naḥum|Kəfař-Naḥūm]], le soir venu, l'*hēlio
 
 La Septante, la traduction grecque de la Bible hébraïque, le met sur (*shèmèsh* / שֶׁמֶשׁ | *hēlios* / ἥλιος), dans 124 emplois comparés sur 133. C'est ce mot qu'on trouve chez [[Yoʾel|Yōʾél]], que [[Kefaʾ|Kéfāʾ]] cite : « l'hēlios *se changera en ténèbre et la lune en sang* » (*Actes* 2:20 ; *Joël* 3:4 (2:31)).
 
-L'*Apocalypse*, qui l'emploie treize fois, finit par une ville où il ne sert plus. Elle « *n'a pas besoin de* l'hēlios *ni de la lune pour l'éclairer, car la* **Kāvōd** d'**ʾĔlohīm** *l'a illuminée* » (*Apocalypse* 21:23).
+L'*Apocalypse*, qui l'emploie treize fois, finit par une ville où il ne sert plus. Elle « *n'a pas besoin de* l'hēliou *ni de la lune pour l'éclairer, car la* **Kāvōd** d'**ʾĔlohīm** *l'a illuminée* » (*Apocalypse* 21:23).
 
 ## D'où nous le savons
 

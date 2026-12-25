@@ -11,7 +11,7 @@
 
 Le navire avance avec peine, et c'est le vent qui décide. (*Proseaō* / προσεάω), c'est laisser aller plus loin : *eaō*, « laisser, permettre », avec *pros*.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, est en route par mer vers l'Italie. Le récit dit « nous » : on arrive péniblement à la hauteur de [[Knidos]], « *le vent ne nous* proseōntos *pas* », et l'on passe à l'abri de [[Krete|Krētē]] (*Actes* 27:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, est en route par mer vers [[Italia]]. Le récit dit « nous » : on arrive péniblement à la hauteur de [[Knidos]], « *le vent ne nous* proseōntos *pas* », et l'on passe à l'abri de [[Krete|Krētē]] (*Actes* 27:7).
 
 En grec, le verbe peut dire aussi « permettre aussi ».
 

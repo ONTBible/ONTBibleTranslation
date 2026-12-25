@@ -12,7 +12,7 @@
 
 Un serpent venimeux, un poison : les Grecs rangent les deux sous le même adjectif, (*thanasimon* / θανάσιμον), « qui fait mourir ». Il vient de *thanatos*, la mort.
 
-Il ne paraît qu'une fois ici, et justement avec des serpents. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce les signes qui suivront ceux qui auront fait confiance : « *ils prendront des serpents, et s'ils boivent quelque chose de* thanasimon, *cela ne leur fera aucun mal* » (*Marc* 16:18).
+Il ne paraît qu'une fois ici, et justement avec des serpents. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce les signes qui suivront ceux qui auront fait confiance : « *ils prendront des serpents, et s'ils boivent quelque chose de* thanasimon, *cela ne leur fera aucun mal* » (*Marc* 16:18). Ces derniers versets de *Marc* manquent dans des manuscrits anciens.
 
 Le grec ne dit pas « du poison », mais seulement *thanasimon ti*, « quelque chose de mortel ». Les Grecs employaient aussi le mot pour un coup fatal.
 

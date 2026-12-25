@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Avant de boire, les Grecs versaient de l'eau dans le vin. Ce geste se dit (*kerannumi* / κεράννυμι). Un autre verbe, *mignumi*, mêle aussi, mais comme on mêle deux sortes de grains : on peut encore les trier. ==Avec *kerannumi*, les deux choses n'en font plus qu'une.==
+Avant de boire, les Grecs versaient de l'eau dans le vin. Ce geste se dit (*kerannumi* / κεράννυμι). ==Les deux choses n'en font plus qu'une.== Un autre verbe, *mignumi*, est plus large. Il se dit de deux sortes de grains qu'on mêle, et aussi du vin mêlé de fiel (*Matthieu* 27:34).
 
-De là, le verbe en vient à dire « préparer la coupe » pour quelqu'un.
+*Kerannumi*, lui, en vient à dire « préparer la coupe » pour quelqu'un.
 
 ### La coupe de la colère
 

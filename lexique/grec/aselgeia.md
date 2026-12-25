@@ -21,7 +21,7 @@ La moitié de ses dix emplois sont dans des énumérations, et ses voisins l'éc
 
 ### Hors des listes
 
-La seconde lettre de [[Kefaʾ|Kéfāʾ]] dit que [[Lot|Lōt]], à [[Sedom|Sədom]], était accablé par la conduite de gens sans loi, vécue « *dans l'*aselgeia » (*2 Pierre* 2:7). La lettre de Jude accuse des hommes entrés en cachette : ils changent « *la faveur de notre* **ʾĔlohīm** *en* aselgeian » (*Jude* 1:4).
+La seconde lettre de [[Kefaʾ|Kéfāʾ]] dit que [[Lot|Lōt]], à [[Sedom|Sədom]], était accablé par la conduite de gens sans loi, vécue « *dans l'*aselgeia » (*2 Pierre* 2:7). La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] accuse des hommes entrés en cachette : ils changent « *la faveur de notre* **ʾĔlohīm** *en* aselgeian » (*Jude* 1:4).
 
 ## D'où nous le savons
 

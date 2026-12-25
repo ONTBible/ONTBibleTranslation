@@ -17,7 +17,7 @@ C'est l'heure où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], fatigué de la route, s'as
 
 ### L'heure sombre
 
-Le jour de la mise à mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *quand vint l'heure* hektē, *il y eut une obscurité sur toute* l'**ʾèřèts** *jusqu'à la neuvième heure* » (*Marc* 15:33). [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] place à l'heure *hektē* un autre moment : [[Pilatos]] montre le prisonnier aux [[Ioudaioi|Yəhūdīm]] (*Jean* 19:14). Chez Marc, il est en croix dès la troisième heure (*Marc* 15:25). Les deux récits ne comptent pas pareil.
+Le jour de la mise à mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *quand vint l'heure* hektē, *il y eut une obscurité sur toute* l'**ʾèřèts** *jusqu'à la neuvième heure* » (*Marc* 15:33). [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] place à l'heure *hektē* un autre moment : [[Pilatos]] montre le prisonnier aux [[Ioudaioi|Yəhūdīm]] (*Jean* 19:14). Chez *Marc*, il est en croix dès la troisième heure (*Marc* 15:25). Les deux récits ne comptent pas pareil.
 
 ### Un mois, un sceau
 

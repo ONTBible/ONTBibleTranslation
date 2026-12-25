@@ -8,13 +8,13 @@
 
 ## Ce que le mot dit
 
-### Une porte, un sceau, un ciel
+### Une porte, un coffre, un sceau
 
 Le verrou recule et la porte cède. De nuit, un **malʾākh** du Seigneur « *ouvrit les portes de la prison* » (*Actes* 5:19). Le verbe est (*anoigō* / ἀνοίγω), « ouvrir ». Il sert pour tout ce qui était fermé : un coffre, un tombeau, un puits, un rouleau scellé. Les visiteurs venus d'orient « *ouvrirent leurs trésors* » devant l'enfant et [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (*Matthieu* 2:11).
 
 L'*Apocalypse* en a le plus grand nombre, 27 emplois sur 77. On y ouvre des sceaux et des livres, et une question arrête la scène : « *Qui est digne d'ouvrir le rouleau ?* » (*Apocalypse* 5:2).
 
-Le ciel s'ouvre lui aussi. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] et aux autres : « *vous verrez le ciel ouvert et les* **malʾākhīm** d'**ʾĔlohīm** *monter et descendre* » (*Jean* 1:51). La forme grecque dit qu'il est ouvert et le reste.
+Le **shāmayim** s'ouvre lui aussi. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] et aux autres : « *vous verrez le* **shāmayim** *ouvert et les* **malʾākhīm** d'**ʾĔlohīm** *monter et descendre* » (*Jean* 1:51). La forme grecque dit qu'il est ouvert et le reste.
 
 ### Ouvrir la bouche
 

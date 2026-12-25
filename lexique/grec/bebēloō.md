@@ -12,7 +12,7 @@ L'hébreu placé dessous est presque toujours le même dans la Septante, la trad
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] est accusé d'avoir voulu le faire : « *il a même essayé de* bebēlōsai *le Temple* » (*Actes* 24:6). L'accusateur est [[Tertullos]].
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui, prend le mot à rebours. Aux jours de *shabbāth*, « *les* **kohănīm**, *dans le Temple,* bebēlousin *le* shabbāth *et ne sont pas coupables* » (*Matthieu* 12:5). Il répond ainsi à ceux qui reprochent à ses disciples de faire ce qui n'est pas permis ce jour-là.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui, prend le mot à rebours. Aux jours de *shabbāth*, « *les* **kohănīm**, *dans le Temple,* bebēlousin *le* *shabbāth* *et ne sont pas coupables* » (*Matthieu* 12:5). Il répond ainsi à ceux qui reprochent à ses disciples de faire ce qui n'est pas permis ce jour-là.
 
 ## D'où nous le savons
 

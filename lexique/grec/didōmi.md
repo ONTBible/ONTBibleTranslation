@@ -18,7 +18,7 @@ Sous ce verbe, la Septante, la traduction grecque de la Bible hébraïque, a pre
 
 Ce sens passe en grec avec le verbe, et il fait des phrases un peu étranges. « *Voici,* dedōka *devant toi une porte ouverte* » (*Apocalypse* 3:8) : nous dirions « j'ai mis ».
 
-De même, [[Kefaʾ|Kéfāʾ]] cite un psaume : « *tu n'abandonneras pas ma* **nèfèsh** *au* hadēs, *et tu ne* dōseis *pas ton fidèle à voir la corruption* » (*Actes* 2:27). Donner à voir, c'est ici laisser voir. L'hébreu du psaume a bien *nāthan* (*Psaumes* 16:10).
+De même, [[Kefaʾ|Kéfāʾ]] cite un psaume : « *tu n'abandonneras pas ma* **nèfèsh** *au* hadēn, *et tu ne* dōseis *pas ton fidèle à voir la corruption* » (*Actes* 2:27). Donner à voir, c'est ici laisser voir. L'hébreu du psaume a bien *nāthan* (*Psaumes* 16:10).
 
 ### La Tōřāh donnée au-dedans
 

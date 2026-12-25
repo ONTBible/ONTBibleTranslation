@@ -10,7 +10,7 @@
 
 ### Faire, et pas seulement sentir
 
-Un blessé gisait sur la route, et trois hommes l'ont vu. Lequel a été son prochain ? « *Celui qui a fait* l'eleos *avec lui* » (*Luc* 10:37). En grec, l'(*eleos* / ἔλεος) est d'abord la pitié, celle qui saisit devant le malheur d'un autre. À Athènes, on lui rendait même un culte, comme à une personne. Mais ici, l'*eleos* ==se fait==, et il se fait « avec » quelqu'un. L'hébreu connaît la même tournure : faire le **ḥèsèd** avec quelqu'un (*Genèse* 21:23).
+Un blessé gisait sur la route, et trois hommes l'ont vu. Lequel a été son prochain ? « *Celui qui a fait* l'eleos *avec lui* » (*Luc* 10:37). En grec, l'(*eleos* / ἔλεος) est d'abord la pitié, celle qui saisit devant le malheur d'un autre. À [[Athenai|Athēnai]], on lui rendait même un culte, comme à une personne. Mais ici, l'*eleos* ==se fait==, et il se fait « avec » quelqu'un. L'hébreu connaît la même tournure : faire le **ḥèsèd** avec quelqu'un (*Genèse* 21:23).
 
 ### Sous le mot, le ḥèsèd
 

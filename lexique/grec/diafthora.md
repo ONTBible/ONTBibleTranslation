@@ -11,7 +11,7 @@
 
 Un corps mis au tombeau se défait. Cette destruction, c'est la (*diafthora* / διαφθορά), du verbe *diaftheirō*, « abîmer jusqu'à perdre ». Les six emplois sont dans les *Actes*, et tous parlent d'un mort qui y échappe ou qui n'y échappe pas.
 
-Tout part d'un psaume : « *Tu n'abandonneras pas ma* **nèfèsh** *au* hadēn, *et tu ne laisseras pas ton fidèle voir la* diafthoran » (*Actes* 2:27). L'hébreu dit (*shaḥath* / שַׁחַת | *diafthora* / διαφθορά), « la fosse » (*Psaumes* 16:10). Sur 13 emplois comparés du mot grec dans la Septante, 7 ont cet hébreu dessous. ==L'hébreu montre un trou dans le sol, le grec ce qui arrive au corps.==
+Tout part d'un psaume : « *Tu n'abandonneras pas ma* **nèfèsh** *au* hadēn, *et tu ne laisseras pas ton fidèle voir la* diafthoran » (*Actes* 2:27). L'hébreu dit (*shaḥath* / שַׁחַת | *diafthora* / διαφθορά), « la fosse » (*Psaumes* 16:10). Sur 13 emplois comparés du mot grec dans la Septante, 7 ont cet hébreu dessous. ==L'hébreu montre un trou dans le sol, le grec ce qui arrive au corps.== Mais *shaḥath* ressemble au verbe *shāḥath*, « ruiner » : le traducteur a pu l'entendre ainsi, et l'on discute encore du sens de ce mot.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] s'appuie sur ce verset. [[Dawid|Dāwid]] est mort, « *et il a vu la* diafthoran » (*Actes* 13:36). « *Mais celui* qu'**ʾĔlohīm** *a relevé n'a pas vu la* diafthoran » (*Actes* 13:37). [[Kefaʾ|Kéfāʾ]] avait lu le psaume de la même façon (*Actes* 2:31).
 

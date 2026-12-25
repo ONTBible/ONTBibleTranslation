@@ -15,7 +15,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, six emplois sur
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de ceux qu'on reconnaît à leurs fruits : « *Cueille-t-on des* stafulas *sur des épines, ou des figues sur des chardons ?* » (*Matthieu* 7:16).
 
-Dans l'*Apocalypse*, un **malʾākh** crie de vendanger la vigne de la **ʾèřèts**, « *parce que ses* stafulai *sont mûres* » (*Apocalypse* 14:18). Le même verset nomme aussi les grappes, d'un autre mot, *botrus*.
+Dans l'*Apocalypse*, un **malʾākh** crie de vendanger la vigne de l'**ʾèřèts**, « *parce que ses* stafulai *sont mûres* » (*Apocalypse* 14:18). Le même verset nomme aussi les grappes, d'un autre mot, *botrus*.
 
 ## D'où nous le savons
 

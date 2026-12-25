@@ -20,7 +20,7 @@ Le mot vient du verbe « être ». (*ontōs* / ὄντως) est formé sur *ō
 
 ### Celle qui l'est réellement
 
-La première lettre à Timothée l'emploie quatre fois, et toujours collé à un nom, à la manière d'un adjectif. « *Honore les veuves qui sont* ontōs *des veuves* » (*1 Timothée* 5:3) : la suite explique qu'il s'agit de celles qui restent seules, sans enfants pour les soutenir. À la fin, la même lettre parle de saisir « *la vie qui l'est* ontōs » (*1 Timothée* 6:19).
+La première lettre à [[Timoteos|Timotheos]] l'emploie quatre fois, et toujours collé à un nom, à la manière d'un adjectif. « *Honore les veuves qui sont* ontōs *des veuves* » (*1 Timothée* 5:3) : la suite explique qu'il s'agit de celles qui restent seules, sans enfants pour les soutenir. À la fin, la même lettre parle de saisir « *la vie qui l'est* ontōs » (*1 Timothée* 6:19).
 
 ## D'où nous le savons
 

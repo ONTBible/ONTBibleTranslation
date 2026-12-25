@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, compte 39 emplois co
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie quand on se dispute à propos de ce qui est permis à table. « *Si, à cause d'un* brōma, *ton frère est attristé, tu ne marches plus selon l'amour* » (*Romains* 14:15).
 
-Il s'en sert aussi en image. Aux Corinthiens, il a donné du lait à boire, « *pas du* brōma, *car vous n'en étiez pas encore capables* » (*1 Corinthiens* 3:2). Ici, le mot désigne ==le solide, face au lait==.
+Il s'en sert aussi en image. Aux gens de [[Korinthos]], il a donné du lait à boire, « *pas du* brōma, *car vous n'en étiez pas encore capables* » (*1 Corinthiens* 3:2). Ici, le mot désigne ==le solide, face au lait==.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], que ses disciples pressent de manger, répond : « *Mon* brōma, *c'est que je fasse la volonté de celui qui m'a envoyé et que j'achève son œuvre* » (*Jean* 4:34).
 

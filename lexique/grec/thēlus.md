@@ -20,7 +20,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 16 des 21 emplo
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y renvoie quand on l'interroge sur le renvoi d'une épouse : « *celui qui les a créés, dès le commencement, les a faits mâle et* thēlu » (*Matthieu* 19:4).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] reprend les deux mots aux Galates. Il vient d'écrire deux fois « ni… ni », pour le [[Ioudaioi|Yəhūdī]] et le Grec, pour l'esclave et l'homme libre. Puis la tournure change : « *il n'y a pas mâle et* thēlu » (*Galates* 3:28). Ce « et » est celui de la *Genèse*.
+[[Shaʾul-de-Tarsos|Shāʾūl]] reprend les deux mots aux Galates. Il vient d'écrire deux fois « ni… ni », pour le [[Ioudaioi|Yəhūdī]] et le [[Hellenes|Hellēn]], pour l'esclave et l'homme libre. Puis la tournure change : « *il n'y a pas mâle et* thēlu » (*Galates* 3:28). Ce « et » est celui de la *Genèse*.
 
 ## D'où nous le savons
 

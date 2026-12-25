@@ -11,7 +11,7 @@
 
 À force de refaire un geste, on finit par l'avoir. L'(*hexis* / ἕξις) vient du verbe *ekhō*, « avoir, se tenir ». C'est l'état durable que laisse la pratique. Les médecins grecs le disaient de la constitution du corps.
 
-Son seul emploi est dans la lettre aux Hébreux. Le lait est pour les tout-petits, et la nourriture solide pour les adultes, « *ceux qui, par* l'hexis, *ont les sens exercés à distinguer le* **tōv** *et le* **řaʿ** » (*Hébreux* 5:14). ==Le discernement y est une chose qui s'entraîne.== « Habitude » conviendrait, si le mot ne faisait penser à ce qu'on fait sans y prendre garde.
+Son seul emploi est dans la lettre aux Hébreux. Le lait est pour les tout-petits, et la nourriture solide pour les adultes, « *ceux qui, par* l'hexin, *ont les sens exercés à distinguer le* **tōv** *et le* **řaʿ** » (*Hébreux* 5:14). ==Le discernement y est une chose qui s'entraîne.== « Habitude » conviendrait, si le mot ne faisait penser à ce qu'on fait sans y prendre garde.
 
 ## D'où nous le savons
 

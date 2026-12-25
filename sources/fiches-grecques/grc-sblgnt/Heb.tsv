@@ -260,7 +260,7 @@ n58001014012	Heb.1.14	11	κληρονομεῖν	grec/klēronomeō
 n58001014013	Heb.1.14	12	σωτηρίαν;	grec/sōtēria
 n58002001001	Heb.2.1	0	Διὰ	grec/dia
 n58002001002	Heb.2.1	1	τοῦτο	grec/houtos
-n58002001003	Heb.2.1	2	δεῖ	grec/deō
+n58002001003	Heb.2.1	2	δεῖ	grec/dei
 n58002001004	Heb.2.1	3	περισσοτέρως	grec/perissoterōs-adverbe
 n58002001005	Heb.2.1	4	⸂προσέχειν	grec/prosekhō
 n58002001006	Heb.2.1	5	ἡμᾶς⸃	grec/egō
@@ -916,7 +916,7 @@ n58004003026	Heb.4.3	25	κόσμου	grec/kosmos
 n58004003027	Heb.4.3	26	γενηθέντων,	grec/ginomai
 n58004004001	Heb.4.4	0	εἴρηκεν	grec/legō
 n58004004002	Heb.4.4	1	γάρ	grec/gar
-n58004004003	Heb.4.4	2	που	grec/pou-ou
+n58004004003	Heb.4.4	2	που	grec/pou-quelque-part
 n58004004004	Heb.4.4	3	περὶ	grec/peri
 n58004004005	Heb.4.4	4	τῆς	grec/ho
 n58004004006	Heb.4.4	5	ἑβδόμης	grec/hebdomos
@@ -1575,7 +1575,7 @@ n58006013014	Heb.6.13	13	καθ’	grec/kata
 n58006013015	Heb.6.13	14	ἑαυτοῦ,	grec/heautou
 n58006014001	Heb.6.14	0	λέγων·	grec/legō
 n58006014002	Heb.6.14	1	⸀Εἰ	grec/ei
-n58006014003	Heb.6.14	2	μὴν	grec/mēn-mois
+n58006014003	Heb.6.14	2	μὴν	grec/mēn-certes
 n58006014004	Heb.6.14	3	εὐλογῶν	grec/eulogeō
 n58006014005	Heb.6.14	4	εὐλογήσω	grec/eulogeō
 n58006014006	Heb.6.14	5	σε	grec/su
@@ -3545,7 +3545,7 @@ n58011006004	Heb.11.6	3	ἀδύνατον	grec/adunatos
 n58011006005	Heb.11.6	4	εὐαρεστῆσαι,	grec/euaresteō
 n58011006006	Heb.11.6	5	πιστεῦσαι	grec/pisteuō
 n58011006007	Heb.11.6	6	γὰρ	grec/gar
-n58011006008	Heb.11.6	7	δεῖ	grec/deō
+n58011006008	Heb.11.6	7	δεῖ	grec/dei
 n58011006009	Heb.11.6	8	τὸν	grec/ho
 n58011006010	Heb.11.6	9	προσερχόμενον	grec/proserkhomai
 n58011006011	Heb.11.6	10	τῷ	grec/ho

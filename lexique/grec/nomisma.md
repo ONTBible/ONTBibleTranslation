@@ -10,7 +10,7 @@
 
 Une pièce de métal ne vaut que si tout le monde l'accepte. Le grec le dit dans le mot : (*nomisma* / νόμισμα) est d'abord ce que l'usage a établi, une coutume. Puis c'est la monnaie qui a cours. Le mot vient de *nomizō*, « tenir pour admis ».
 
-On demande à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'il est permis de payer l'impôt à César. « *Montrez-moi le* nomisma *de l'impôt* », dit-il, et on lui apporte un denier (*Matthieu* 22:19). Il demande alors de qui sont l'image et l'inscription.
+On demande à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'il est permis de payer l'impôt à *Kaisar*, l'empereur. « *Montrez-moi le* nomisma *de l'impôt* », dit-il, et on lui apporte un denier (*Matthieu* 22:19). Il demande alors de qui sont l'image et l'inscription.
 
 ## D'où nous le savons
 

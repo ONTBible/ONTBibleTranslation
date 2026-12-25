@@ -11,7 +11,7 @@
 
 Avoir la main sur quelqu'un ou sur quelque chose. (*exousiazō* / ἐξουσιάζω) vient d'*exousia*, le pouvoir d'agir, l'autorité.
 
-Au repas, les disciples se disputent la première place. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur montre les rois des **gōyim** : « *ceux qui* exousiazontes *sur eux se font appeler bienfaiteurs* » (*Luc* 22:25). Puis il ajoute : « *Vous, pas ainsi* » (*Luc* 22:26).
+Au repas, les disciples se disputent la première place. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur montre les rois des **gōyim** : « *ceux qui* exousiazontes *sur eux sont appelés bienfaiteurs* » (*Luc* 22:25). Puis il ajoute : « *Mais vous, pas ainsi* » (*Luc* 22:26).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] joue sur la parenté du mot avec *exestin*, « il est permis » : « *Tout m'est permis, mais moi, je n'*exousiasthēsomai *par rien* » (*1 Corinthiens* 6:12). Le grec permet aussi « par personne ».
 

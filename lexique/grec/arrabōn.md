@@ -11,7 +11,7 @@
 
 On achète, et l'on ne peut pas tout payer aujourd'hui. On verse une première somme. Si l'on ne revient pas, elle est perdue. C'est l'(*arrabōn* / ἀρραβών) : les arrhes.
 
-==Ce mot grec est un mot sémitique.== Des Phéniciens l'ont sans doute apporté. L'hébreu a le même, (*ʿéřāvōn* / עֵרָבוֹן | *arrabōn* / ἀρραβών), dans une seule histoire. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] promet un chevreau à [[Tamar-belle-fille-de-Yehudah|Tāmāř]], qu'il n'a pas reconnue. En attendant, elle demande un gage : son sceau, son cordon et le bâton qu'il a en main (*Genèse* 38:17-18). Ce gage-là se rend. Les arrhes, elles, font déjà partie du prix.
+==Ce mot grec est un mot sémitique.== Il vient sans doute de [[Foinike|Foinikē]]. L'hébreu a le même, (*ʿéřāvōn* / עֵרָבוֹן | *arrabōn* / ἀρραβών), dans une seule histoire. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] promet un chevreau à [[Tamar-belle-fille-de-Yehudah|Tāmāř]], qu'il n'a pas reconnue. En attendant, elle demande un gage : son sceau, son cordon et le bâton qu'il a en main (*Genèse* 38:17-18). Ce gage-là se rend. Les arrhes, elles, font déjà partie du prix.
 
 Les lettres prennent le mot trois fois, toujours à propos de la **Řūaḥ**. **ʾĔlohīm**, écrit [[Shaʾul-de-Tarsos|Shāʾūl]], nous a marqués de son sceau et « *a donné l'*arrabōna *de la* **Řūaḥ** *dans nos* **lév** » (*2 Corinthiens* 1:22). Ailleurs, elle est « arrabōn *de notre héritage* » (*Éphésiens* 1:14).
 

@@ -21,9 +21,9 @@ L'autre côté dépend de l'endroit où l'on est. Quand la barque revient, le m�
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie presque toujours pour (*ʿévèř* / עֵבֶר | *peran* / πέραν) : 65 fois sur 69. L'hébreu dit le côté, le bord d'en face.
 
-*Matthieu* cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *terre de* [[Zevulun|Zəvūlun]] *et terre de* [[Naftali|Naftālī]], *route de la mer,* peran *du* [[Yarden|Yařdén]], [[Galil|Gālīl]] *des* **gōyim** » (*Matthieu* 4:15). Dans l'hébreu, *Ésaïe* 8:23 (9:1), on lit bien *ʿévèř ha-[[Yarden|Yařdén]].
+*Matthieu* cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *terre de* [[Zevulun|Zəvūlun]] *et terre de* [[Naftali|Naftālī]], *route de la mer,* peran *du* [[Yarden|Yařdén]], [[Galil|Gālīl]] *des* **gōyim** » (*Matthieu* 4:15). Dans l'hébreu, *Ésaïe* 8:23 (9:1), on lit bien *ʿévèř* devant le nom du [[Yarden|Yařdén]].
 
-*Des foules viennent aussi de ce pays-là, à côté de celles de [[Galil|Gālīl]] et de [[Yerushalayim|Yəřūshālayim]] (*Matthieu* 4:25). « L'autre côté du [[Yarden|Yařdén]] » y sert de nom à une région.
+Des foules viennent aussi de ce pays-là, à côté de celles de [[Galil|Gālīl]] et de [[Yerushalayim|Yəřūshālayim]] (*Matthieu* 4:25). « L'autre côté du [[Yarden|Yařdén]] » y sert de nom à une région.
 
 ## D'où nous le savons
 

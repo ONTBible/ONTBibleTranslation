@@ -11,7 +11,7 @@
 
 Un feuillage épais, des rangs de soldats serrés, un plumage dense : (*puknos* / πυκνός) dit que les parties se touchent. Le mot passe de l'espace au temps. ==Ce qui est serré dans le temps est fréquent.== Nos textes n'ont que ce second sens.
 
-*1 Timothée* conseille de ne plus boire de l'eau, mais de prendre un peu de vin, « *à cause de ton estomac et de tes* puknas *faiblesses* » (*1 Timothée* 5:23).
+La première lettre à [[Timoteos|Timotheos]] conseille de ne plus boire de l'eau, mais de prendre un peu de vin, « *à cause de ton estomac et de tes* puknas *faiblesses* » (*1 Timothée* 5:23).
 
 Le gouverneur [[Felix|Fēlix]], lui, espère que [[Shaʾul-de-Tarsos|Shāʾūl]] lui donnera de l'argent : « *c'est pourquoi, le faisant venir* puknoteron, *il parlait avec lui* » (*Actes* 24:26). La forme est un comparatif. On comprend « d'autant plus souvent », ou simplement « très souvent ».
 

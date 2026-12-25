@@ -12,7 +12,7 @@ Les humains en ont une aussi. [[Shaʾul-de-Tarsos|Shāʾūl]] parle de l'*eudoki
 
 ### La nuit des bergers
 
-Une troupe du **shāmayim** loue **ʾĔlohīm** : « **Kāvōd** *à* **ʾĔlohīm** *dans les hauteurs, et sur la* **ʾèřèts** **shālōm** *parmi les hommes* d'eudokias » (*Luc* 2:14). De qui est ce bon vouloir ? On peut comprendre ceux qu'**ʾĔlohīm** agrée, ou « les hommes de bonne volonté ». Une autre lecture du texte grec ôte une seule lettre, et donne : « parmi les hommes, *eudokia* ».
+Une troupe du **shāmayim** loue **ʾĔlohīm** : « **Kāvōd** *à* **ʾĔlohīm** *dans les hauteurs, et sur* l'**ʾèřèts** **shālōm** *parmi les hommes* d'eudokias » (*Luc* 2:14). De qui est ce bon vouloir ? On peut comprendre ceux qu'**ʾĔlohīm** agrée, ou « les hommes de bonne volonté ». Une autre lecture du texte grec ôte une seule lettre, et donne : « parmi les hommes, *eudokia* ».
 
 Dans la Septante, les emplois comparés sont peu nombreux. Quatre sur cinq ont (*řātsōn* / רָצוֹן), « l'accueil favorable ».
 

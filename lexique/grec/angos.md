@@ -13,7 +13,7 @@ Les pêcheurs tirent le grand filet sur la plage et s'assoient. Ils trient. « 
 
 Les Grecs y mettaient du vin ou de l'eau, mais aussi du solide : c'est un seau, une cuve, un coffret, un berceau. Même l'alvéole où l'abeille met son miel porte ce nom.
 
-Pour du poisson, on imagine volontiers un panier. La Septante, la traduction grecque de la Bible hébraïque, permet d'y penser : l'hébreu qu'elle a sous les yeux est parfois *kəlūv*, « le panier ».
+Pour du poisson, on imagine volontiers un panier. La Septante, la traduction grecque de la Bible hébraïque, permet d'y penser : en *Amos* 8:1, elle écrit *angos* là où l'hébreu dit *kəlūv*, « le panier ».
 
 ## D'où nous le savons
 

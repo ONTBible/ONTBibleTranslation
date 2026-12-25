@@ -10,7 +10,7 @@
 
 La montagne s'ouvre, et une fente profonde la coupe : c'est une (*faranx* / φάραγξ). « Vallée » est trop large et trop doux. Il s'agit d'un ravin, d'une gorge.
 
-« *Toute* faranx *sera comblée, et toute montagne et toute colline seront abaissées* » (*Luc* 3:5). La phrase vient d'*Ésaïe* 40:4, où l'hébreu a (*gèyʾ* / גֶּיא | *faranx* / φάραγξ). On y prépare une route pour **YHWH** : les creux montent, les hauteurs descendent, et le chemin devient plat.
+« *Toute* faranx *sera comblée, et toute montagne et toute colline seront abaissées* » (*Luc* 3:5). La phrase vient d'*Ésaïe* 40:4, où l'hébreu a (*gèʾ* / גֶּיא | *faranx* / φάραγξ). On y prépare une route pour **YHWH** : les creux montent, les hauteurs descendent, et le chemin devient plat.
 
 ## D'où nous le savons
 

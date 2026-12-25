@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout po
 
 ### Le fils
 
-« *Lui qui n'a pas* efeisato *son propre fils, mais l'a livré pour nous tous* » (*Romains* 8:32). La phrase rappelle [[ʾAvraham|ʾAvřāhām]], à qui il est dit : « *tu n'as pas retenu ton fils, ton unique* » (*Genèse* 22:12). L'hébreu y a *ḥāsakh* (חָשַׂךְ), « retenir », un autre des verbes que la Septante rend par *feidomai*.
+« *Lui qui n'a pas* efeisato *son propre fils, mais l'a livré pour nous tous* » (*Romains* 8:32). La phrase rappelle [[ʾAvraham|ʾAvřāhām]], à qui il est dit : « *tu n'as pas retenu ton fils, ton unique* » (*Genèse* 22:12). L'hébreu y a *ḥāsakh* (חָשַׂךְ), « retenir », et la Septante y met ce même *feidomai*.
 
 Il arrive aussi que [[Shaʾul-de-Tarsos|Shāʾūl]] se retienne de parler. Il aurait de quoi se vanter, « *mais je* feidomai » (*2 Corinthiens* 12:6).
 

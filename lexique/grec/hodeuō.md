@@ -10,7 +10,7 @@
 
 Être en route : (*hodeuō* / ὁδεύω) vient de *hodos*, le chemin. Le verbe dit qu'on voyage.
 
-Il paraît une seule fois. Un homme gît, à demi mort. Un **kohén** passe, puis un homme de [[Lewi|Léwī]]. « *Mais un Samaritain* hodeuōn *vint près de lui, le vit, et fut pris aux entrailles* » (*Luc* 10:33). Le récit dit du **kohén** qu'il descendait par ce chemin, et du second qu'il vint à cet endroit. ==Du Samaritain seul, il dit ce verbe : il était en voyage.==
+Il paraît une seule fois. Un homme gît, à demi mort. Un **kohén** passe, puis un homme de [[Lewi|Léwī]]. « *Mais un homme de* [[Shomron|Shoməřōn]], hodeuōn, *vint près de lui, le vit, et fut pris aux entrailles* » (*Luc* 10:33). Le récit dit du **kohén** qu'il descendait par ce chemin, et du second qu'il vint à cet endroit. ==De l'homme de [[Shomron|Shoməřōn]] seul, il dit ce verbe : il était en voyage.==
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-On court dans toute la région, et « *on se mit à* periferein *sur leurs brancards ceux qui allaient mal, là où l'on entendait dire qu'il était* » (*Marc* 6:55). Le verbe (*periferō* / περιφέρω) assemble *peri*, « autour », et *ferō*, « porter ». C'est porter çà et là, ou porter partout avec soi.
+On court dans toute la région, et « *on se mit à* periferein *sur les grabats ceux qui allaient mal, là où l'on entendait dire qu'il était* » (*Marc* 6:55). Le verbe (*periferō* / περιφέρω) assemble *peri*, « autour », et *ferō*, « porter ». C'est porter çà et là, ou porter partout avec soi.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] prend le second sens. Lui et ses compagnons sont poursuivis, abattus, « periferontes *toujours dans le corps la mise à mort de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*2 Corinthiens* 4:10). Ils vont, et ils l'ont sur eux.
 

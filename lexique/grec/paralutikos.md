@@ -18,7 +18,7 @@ L'adjectif vient de *paraluō*, délier, relâcher. C'est un corps dont les memb
 
 ### Parmi d'autres malades
 
-Le mot entre aussi dans une liste. De toute la Syrie, on amène à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] des gens tourmentés par toutes sortes de maux, dont des *paralutikoi*, « *et il les soigna* » (*Matthieu* 4:24).
+Le mot entre aussi dans une liste. On parle de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans toute la [[ʾAram|Syrie]], et on lui amène des gens tourmentés par toutes sortes de maux, dont des *paralutikoi*, « *et il les soigna* » (*Matthieu* 4:24).
 
 Un centurion parle de même de quelqu'un de sa maison : « *mon* pais *est étendu à la maison,* paralutikos, *terriblement tourmenté* » (*Matthieu* 8:6). *Pais* peut être l'enfant ou le serviteur.
 

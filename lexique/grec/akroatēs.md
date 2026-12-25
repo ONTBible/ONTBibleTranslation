@@ -11,9 +11,9 @@
 
 Un orateur parle, des gens sont assis devant lui. Chacun d'eux est un (*akroatēs* / ἀκροατής), un auditeur. Le mot sert aussi pour l'élève qui suit un maître. Rien de blâmable là-dedans : écouter est une occupation sérieuse.
 
-Le reproche vient du mot qu'on place en face. *Jacques* oppose l'auditeur au *poiētēs*, celui qui fait : « *Devenez des gens qui font la parole, et pas seulement des* akroatai » (*Jacques* 1:22). Il compare celui qui s'en tient là à un homme qui regarde son visage dans un miroir, s'en va, et oublie aussitôt à quoi il ressemble. Celui qui agit, lui, n'est pas devenu « *un* akroatēs *d'oubli* » (*Jacques* 1:25).
+Le reproche vient du mot qu'on place en face. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] oppose l'auditeur au *poiētēs*, celui qui fait : « *Devenez des gens qui font la parole, et pas seulement des* akroatai » (*Jacques* 1:22). Il compare celui qui s'en tient là à un homme qui regarde son visage dans un miroir, s'en va, et oublie aussitôt à quoi il ressemble. Celui qui agit, lui, n'est pas devenu « *un* akroatēs *d'oubli* » (*Jacques* 1:25).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] pose la même paire à propos de la Loi : « *ce ne sont pas les* akroatai *de la Loi qui sont* **tsaddīq** *devant* **ʾĔlohīm** » (*Romains* 2:13).
+[[Shaʾul-de-Tarsos|Shāʾūl]] pose la même paire à propos de la *Tōřāh* : « *ce ne sont pas les* akroatai *de la* Tōřāh *qui sont* **tsaddīq** *devant* **ʾĔlohīm** » (*Romains* 2:13).
 
 ## D'où nous le savons
 

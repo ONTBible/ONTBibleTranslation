@@ -14,7 +14,7 @@ n66001001010	Re.1.1	9	τοῖς	grec/ho
 n66001001011	Re.1.1	10	δούλοις	grec/doulos
 n66001001012	Re.1.1	11	αὐτοῦ,	grec/autos
 n66001001013	Re.1.1	12	ἃ	grec/hos
-n66001001014	Re.1.1	13	δεῖ	grec/deō
+n66001001014	Re.1.1	13	δεῖ	grec/dei
 n66001001015	Re.1.1	14	γενέσθαι	grec/ginomai
 n66001001016	Re.1.1	15	ἐν	grec/en
 n66001001017	Re.1.1	16	τάχει,	grec/takhos
@@ -1645,7 +1645,7 @@ n66004001026	Re.4.1	25	καὶ	grec/kai
 n66004001027	Re.4.1	26	δείξω	grec/deiknumi
 n66004001028	Re.4.1	27	σοι	grec/su
 n66004001029	Re.4.1	28	ἃ	grec/hos
-n66004001030	Re.4.1	29	δεῖ	grec/deō
+n66004001030	Re.4.1	29	δεῖ	grec/dei
 n66004001031	Re.4.1	30	γενέσθαι.	grec/ginomai
 n66004001032	Re.4.1	31	μετὰ	grec/meta
 n66004001033	Re.4.1	32	ταῦτα	grec/houtos
@@ -3494,7 +3494,7 @@ n66009005007	Re.9.5	6	αὐτούς,	grec/autos
 n66009005008	Re.9.5	7	ἀλλ’	grec/alla
 n66009005009	Re.9.5	8	ἵνα	grec/hina
 n66009005010	Re.9.5	9	⸀βασανισθήσονται	grec/basanizō
-n66009005011	Re.9.5	10	μῆνας	grec/mēn-mois
+n66009005011	Re.9.5	10	μῆνας	grec/mēn-certes
 n66009005012	Re.9.5	11	πέντε·	grec/pente
 n66009005013	Re.9.5	12	καὶ	grec/kai
 n66009005014	Re.9.5	13	ὁ	grec/ho
@@ -3607,7 +3607,7 @@ n66009010015	Re.9.10	14	αὐτῶν⸃	grec/autos
 n66009010016	Re.9.10	15	ἀδικῆσαι	grec/adikeō
 n66009010017	Re.9.10	16	τοὺς	grec/ho
 n66009010018	Re.9.10	17	ἀνθρώπους	grec/anthrōpos
-n66009010019	Re.9.10	18	μῆνας	grec/mēn-mois
+n66009010019	Re.9.10	18	μῆνας	grec/mēn-certes
 n66009010020	Re.9.10	19	πέντε.	grec/pente
 n66009011001	Re.9.11	0	⸂ἔχουσιν	grec/ekhō
 n66009011002	Re.9.11	1	ἐπ’	grec/epi
@@ -3693,7 +3693,7 @@ n66009015010	Re.9.15	9	ὥραν	grec/hōra
 n66009015011	Re.9.15	10	⸀καὶ	grec/kai
 n66009015012	Re.9.15	11	ἡμέραν	grec/hēmera
 n66009015013	Re.9.15	12	καὶ	grec/kai
-n66009015014	Re.9.15	13	μῆνα	grec/mēn-mois
+n66009015014	Re.9.15	13	μῆνα	grec/mēn-certes
 n66009015015	Re.9.15	14	καὶ	grec/kai
 n66009015016	Re.9.15	15	ἐνιαυτόν,	grec/eniautos
 n66009015017	Re.9.15	16	ἵνα	grec/hina
@@ -4156,7 +4156,7 @@ n66010010029	Re.10.10	28	μου.	grec/egō
 n66010011001	Re.10.11	0	Καὶ	grec/kai
 n66010011002	Re.10.11	1	λέγουσίν	grec/legō
 n66010011003	Re.10.11	2	μοι·	grec/egō
-n66010011004	Re.10.11	3	Δεῖ	grec/deō
+n66010011004	Re.10.11	3	Δεῖ	grec/dei
 n66010011005	Re.10.11	4	σε	grec/su
 n66010011006	Re.10.11	5	πάλιν	grec/palin
 n66010011007	Re.10.11	6	προφητεῦσαι	grec/profēteuō
@@ -4214,7 +4214,7 @@ n66011002020	Re.11.2	19	πόλιν	grec/polis
 n66011002021	Re.11.2	20	τὴν	grec/ho
 n66011002022	Re.11.2	21	ἁγίαν	grec/hagios
 n66011002023	Re.11.2	22	πατήσουσιν	grec/pateō
-n66011002024	Re.11.2	23	μῆνας	grec/mēn-mois
+n66011002024	Re.11.2	23	μῆνας	grec/mēn-certes
 n66011002025	Re.11.2	24	⸀τεσσεράκοντα	grec/tesserakonta
 n66011002026	Re.11.2	25	δύο.	grec/duo
 n66011003001	Re.11.3	0	καὶ	grec/kai
@@ -4271,7 +4271,7 @@ n66011005021	Re.11.5	20	⸂θελήσῃ	grec/thelō
 n66011005022	Re.11.5	21	αὐτοὺς⸃	grec/autos
 n66011005023	Re.11.5	22	ἀδικῆσαι,	grec/adikeō
 n66011005024	Re.11.5	23	οὕτως	grec/houtōs-adverbe
-n66011005025	Re.11.5	24	δεῖ	grec/deō
+n66011005025	Re.11.5	24	δεῖ	grec/dei
 n66011005026	Re.11.5	25	αὐτὸν	grec/autos
 n66011005027	Re.11.5	26	ἀποκτανθῆναι.	grec/apokteinō
 n66011006001	Re.11.6	0	οὗτοι	grec/houtos
@@ -5228,7 +5228,7 @@ n66013005010	Re.13.5	9	ἐδόθη	grec/didōmi
 n66013005011	Re.13.5	10	αὐτῷ	grec/autos
 n66013005012	Re.13.5	11	⸀ἐξουσία	grec/exousia
 n66013005013	Re.13.5	12	ποιῆσαι	grec/poieō
-n66013005014	Re.13.5	13	μῆνας	grec/mēn-mois
+n66013005014	Re.13.5	13	μῆνας	grec/mēn-certes
 n66013005015	Re.13.5	14	⸀τεσσεράκοντα	grec/tesserakonta
 n66013005016	Re.13.5	15	δύο.	grec/duo
 n66013006001	Re.13.6	0	καὶ	grec/kai
@@ -7045,7 +7045,7 @@ n66017010012	Re.17.10	11	ὅταν	grec/hotan
 n66017010013	Re.17.10	12	ἔλθῃ	grec/erkhomai
 n66017010014	Re.17.10	13	ὀλίγον	grec/oligos
 n66017010015	Re.17.10	14	⸂αὐτὸν	grec/autos
-n66017010016	Re.17.10	15	δεῖ⸃	grec/deō
+n66017010016	Re.17.10	15	δεῖ⸃	grec/dei
 n66017010017	Re.17.10	16	μεῖναι,	grec/menō
 n66017011001	Re.17.11	0	καὶ	grec/kai
 n66017011002	Re.17.11	1	τὸ	grec/ho
@@ -7286,7 +7286,7 @@ n66018003006	Re.18.3	5	θυμοῦ	grec/thumos
 n66018003007	Re.18.3	6	τῆς	grec/ho
 n66018003008	Re.18.3	7	πορνείας	grec/porneia
 n66018003009	Re.18.3	8	αὐτῆς	grec/autos
-n66018003010	Re.18.3	9	⸀πέπτωκαν	grec/pinō
+n66018003010	Re.18.3	9	⸀πέπτωκαν	grec/piptō
 n66018003011	Re.18.3	10	πάντα	grec/pas
 n66018003012	Re.18.3	11	τὰ	grec/ho
 n66018003013	Re.18.3	12	ἔθνη,	grec/ethnos
@@ -8436,7 +8436,7 @@ n66020003022	Re.20.3	21	χίλια	grec/khilioi
 n66020003023	Re.20.3	22	ἔτη·	grec/etos
 n66020003024	Re.20.3	23	⸀μετὰ	grec/meta
 n66020003025	Re.20.3	24	ταῦτα	grec/houtos
-n66020003026	Re.20.3	25	δεῖ	grec/deō
+n66020003026	Re.20.3	25	δεῖ	grec/dei
 n66020003027	Re.20.3	26	⸂λυθῆναι	grec/luō
 n66020003028	Re.20.3	27	αὐτὸν⸃	grec/autos
 n66020003029	Re.20.3	28	μικρὸν	grec/mikros
@@ -9417,7 +9417,7 @@ n66022002014	Re.22.2	13	ποιοῦν	grec/poieō
 n66022002015	Re.22.2	14	καρποὺς	grec/karpos
 n66022002016	Re.22.2	15	δώδεκα,	grec/dōdeka
 n66022002017	Re.22.2	16	κατὰ	grec/kata
-n66022002018	Re.22.2	17	μῆνα	grec/mēn-mois
+n66022002018	Re.22.2	17	μῆνα	grec/mēn-certes
 n66022002019	Re.22.2	18	ἕκαστον	grec/hekastos
 n66022002020	Re.22.2	19	⸀ἀποδιδοῦν	grec/apodidōmi
 n66022002021	Re.22.2	20	τὸν	grec/ho
@@ -9523,7 +9523,7 @@ n66022006024	Re.22.6	23	τοῖς	grec/ho
 n66022006025	Re.22.6	24	δούλοις	grec/doulos
 n66022006026	Re.22.6	25	αὐτοῦ	grec/autos
 n66022006027	Re.22.6	26	ἃ	grec/hos
-n66022006028	Re.22.6	27	δεῖ	grec/deō
+n66022006028	Re.22.6	27	δεῖ	grec/dei
 n66022006029	Re.22.6	28	γενέσθαι	grec/ginomai
 n66022006030	Re.22.6	29	ἐν	grec/en
 n66022006031	Re.22.6	30	τάχει·	grec/takhos
@@ -9628,7 +9628,7 @@ n66022011019	Re.22.11	18	ἁγιασθήτω	grec/hagiazō
 n66022011020	Re.22.11	19	ἔτι.	grec/eti
 n66022012001	Re.22.12	0	Ἰδοὺ	grec/idou
 n66022012002	Re.22.12	1	ἔρχομαι	grec/erkhomai
-n66022012003	Re.22.12	2	ταχύ,	grec/takhus
+n66022012003	Re.22.12	2	ταχύ,	grec/takhu
 n66022012004	Re.22.12	3	καὶ	grec/kai
 n66022012005	Re.22.12	4	ὁ	grec/ho
 n66022012006	Re.22.12	5	μισθός	grec/misthos

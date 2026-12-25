@@ -12,7 +12,7 @@
 
 Le grec colle *hēmi-*, « demi », devant *hōra*, « l'heure » : c'est l'(*hēmiōrion* / ἡμιώριον), la demi-heure. Le mot ne sert qu'à mesurer.
 
-Le Nouveau Testament ne l'emploie qu'une fois. L'agneau ouvre l'un après l'autre les sceaux d'un livre. « *Et quand il ouvrit le septième sceau, il se fit un silence dans les* **shāmayim**, *d'environ un* hēmiōrion » (*Apocalypse* 8:1).
+Le Nouveau Testament ne l'emploie qu'une fois. L'agneau ouvre l'un après l'autre les sceaux d'un livre. « *Et quand il ouvrit le septième sceau, il se fit un silence dans le* **shāmayim**, *d'environ un* hēmiōrion » (*Apocalypse* 8:1).
 
 Le texte met « environ » devant la durée. Il ne dit pas pourquoi l'on se tait.
 

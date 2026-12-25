@@ -10,11 +10,11 @@
 
 On y cuit les briques et la poterie, on y fond le métal : la (*kaminos* / κάμινος) est le four de l'artisan, la fournaise. Notre mot « cheminée » en descend.
 
-L'Apocalypse en garde l'éclat et la fumée. Les pieds de celui qui apparaît ressemblent à un métal brillant, « *comme embrasé dans une* kaminō » (*Apocalypse* 1:15). Du puits de l'abîme monte une fumée « *comme la fumée d'une grande* kaminou » (*Apocalypse* 9:2).
+L'*Apocalypse* en garde l'éclat et la fumée. Les pieds de celui qui apparaît ressemblent à un métal brillant, « *comme embrasé dans une* kaminō » (*Apocalypse* 1:15). Du puits de l'abîme monte une fumée « *comme la fumée d'une grande* kaminou » (*Apocalypse* 9:2).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot répond cinq fois sur neuf à (*kūř* / כּוּר | *kaminos* / κάμινος), « fournaise ». [[Mitsrayim|Mitsřayim]] est ainsi « *la fournaise de fer* » d'où **YHWH** a fait sortir son peuple (*Deutéronome* 4:20).
 
-Le livre de Daniel parle d'une autre fournaise : qui refuse de se prosterner y sera jeté (*Daniel* 3:6). Le grec y dit aussi *kaminos*. Matthieu a deux fois la même phrase pour la fin de l'âge : « *ils les jetteront dans la* kaminon *du feu* » (*Matthieu* 13:42). Là, ce sont les **malʾākhīm** qui jettent, et ceux qui font le mal qu'on jette.
+Le livre de *Daniel* parle d'une autre fournaise : qui refuse de se prosterner y sera jeté (*Daniel* 3:6). Le grec y dit aussi *kaminos*. *Matthieu* a deux fois la même phrase pour la fin de l'âge : « *ils les jetteront dans la* kaminon *du feu* » (*Matthieu* 13:42). Là, ce sont les **malʾākhīm** qui jettent, et ceux qui font le mal qu'on jette.
 
 ## D'où nous le savons
 

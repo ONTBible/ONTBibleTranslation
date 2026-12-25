@@ -28,7 +28,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 1008 emplois on
 
 ==Le grec fond ce que l'hébreu sépare.== Dans **ʾādām**, l'hébreu fait entendre **ʾădāmāh**, le sol. *Anthrōpos* ne fait rien entendre de tel. Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond « *ce n'est pas de pain seul que vivra* l'anthrōpos » (*Matthieu* 4:4), il cite le *Deutéronome*, et l'hébreu y porte **ʾādām** (*Deutéronome* 8:3).
 
-### Face à ʾĔlohīm
+### Face à **ʾĔlohīm**
 
 Le mot sert aussi à marquer un écart. « *Il faut obéir à* **ʾĔlohīm** *plutôt qu'aux* anthrōpois » (*Actes* 5:29). [[Shaʾul-de-Tarsos|Shāʾūl]] s'excuse d'une question trop hardie : « *je parle selon* l'anthrōpon » (*Romains* 3:5), à la manière des hommes.
 

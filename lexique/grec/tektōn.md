@@ -12,7 +12,7 @@ Une chambre, une maison, un navire : c'est l'ouvrage du (*tektōn* / τέκτω�
 
 Dans la Septante, huit fois sur neuf emplois comparés, le mot hébreu est (*ḥāřāsh* / חָרָשׁ | *tektōn* / τέκτων), l'artisan. Lui non plus ne dit pas la matière. Celui d'*Ésaïe* 40:19 coule une idole ; celui dont on manque en *1 Samuel* 13:19 ferait des épées et des lances.
 
-Les gens de sa patrie s'étonnent d'entendre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigner. Chez Marc, ils disent : « *N'est-ce pas lui, le* tektōn, *le fils de* [[Miryam-mère-de-Yeshuaʿ|Miřyām]] *?* » (*Marc* 6:3). Chez Matthieu, le métier est celui du père : « *N'est-ce pas lui, le fils du* tektōn *?* » (*Matthieu* 13:55).
+Les gens de sa patrie s'étonnent d'entendre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigner. Chez *Marc*, ils disent : « *N'est-ce pas lui, le* tektōn, *le fils de* [[Miryam-mère-de-Yeshuaʿ|Miřyām]] *?* » (*Marc* 6:3). Chez *Matthieu*, le métier est celui du père : « *N'est-ce pas lui, le fils du* tektōn *?* » (*Matthieu* 13:55).
 
 ## D'où nous le savons
 

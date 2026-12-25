@@ -15,7 +15,7 @@ On vanne : le grain battu est jeté en l'air et s'éparpille. C'est un des geste
 
 La Septante, la traduction grecque de la Bible hébraïque, s'en sert dix fois, sur 35 emplois comparés, pour l'hébreu *pūts*, « disperser ». C'est ce verbe hébreu que porte *Zacharie* 13:7, cité par [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Je frapperai le berger, et les brebis* diaskorpisthēsontai » (*Marc* 14:27).
 
-*Jean* 11:52 parle du mouvement inverse : rassembler en un « *les enfants d'* **ʾĔlohīm** dieskorpismena ». Et [[Miryam-mère-de-Yeshuaʿ|Miřyām]] chante celui qui « dieskorpisen *les orgueilleux* » (*Luc* 1:51).
+*Jean* 11:52 parle du mouvement inverse : rassembler en un « *les enfants* d'**ʾĔlohīm** dieskorpismena ». Et [[Miryam-mère-de-Yeshuaʿ|Miřyām]] chante celui qui « dieskorpisen *les orgueilleux* » (*Luc* 1:51).
 
 ## D'où nous le savons
 

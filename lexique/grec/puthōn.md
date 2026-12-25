@@ -12,7 +12,7 @@
 
 Python est d'abord un serpent. Les Grecs racontaient qu'Apollon l'avait tué. Son nom, (*puthōn* / πύθων), a servi ensuite pour des devins qui parlaient du ventre, les ventriloques.
 
-À [[Filippoi]], [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons rencontrent « *une servante qui avait une* **řūaḥ**, *un* puthōna » (*Actes* 16:16). Elle devine, et cela rapporte beaucoup à ses maîtres. Le récit donne le nom grec sans l'expliquer. On peut comprendre une **řūaḥ** de divination, ou une voix de ventriloque. Après bien des jours, [[Shaʾul-de-Tarsos|Shāʾūl]] ordonne à la **řūaḥ** de sortir d'elle (16:18).
+À [[Filippoi]], [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons rencontrent « [[La-servante-qui-devine-à-Filippoi|une servante]] *qui avait une* **řūaḥ**, *un* puthōna » (*Actes* 16:16). Elle devine, et cela rapporte beaucoup à ses maîtres. Le récit donne le nom grec sans l'expliquer. On peut comprendre une **řūaḥ** de divination, ou une voix de ventriloque. Après bien des jours, [[Shaʾul-de-Tarsos|Shāʾūl]] ordonne à la **řūaḥ** de sortir d'elle (16:18).
 
 ## D'où nous le savons
 

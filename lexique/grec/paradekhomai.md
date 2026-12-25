@@ -15,7 +15,7 @@ Il y a donc ==une porte, et quelqu'un qui consent à l'ouvrir==. Dans la parabol
 
 La porte peut rester fermée. « *Contre un ancien, ne* paradekhou *pas d'accusation, sauf sur deux ou trois témoins* » (*1 Timothée* 5:19).
 
-On reçoit ainsi des personnes. La lettre aux Hébreux cite les Proverbes : le Seigneur corrige celui qu'il aime, et il fouette « *tout fils qu'il* paradekhetai » (*Hébreux* 12:6). Là, le texte hébreu parle d'un père et du fils qu'il agrée (*Proverbes* 3:12).
+On reçoit ainsi des personnes. La lettre aux Hébreux cite les Proverbes : **YHWH** corrige celui qu'il aime, et il fouette « *tout fils qu'il* paradekhetai » (*Hébreux* 12:6). Là, le texte hébreu parle d'un père et du fils qu'il agrée (*Proverbes* 3:12).
 
 ## D'où nous le savons
 

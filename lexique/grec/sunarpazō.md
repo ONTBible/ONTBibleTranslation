@@ -16,7 +16,7 @@ Dans les Actes, ce sont deux fois des foules. À [[Yerushalayim|Yəřūshālayim
 
 Puis c'est le vent. [[Shaʾul-de-Tarsos|Shāʾūl]] est à bord d'un navire quand l'ouragan se lève : « *le bateau ayant été* sunarpasthentos *et ne pouvant tenir face au vent, nous nous sommes laissé porter* » (*Actes* 27:15).
 
-Luc le dit enfin d'une **řūaḥ** impure et de l'homme qu'elle tenait : « *bien des fois elle l'avait* sunērpakei » (*Luc* 8:29). On l'attachait avec des chaînes, et il les brisait.
+*Luc* le dit enfin d'une **řūaḥ** impure et de l'homme qu'elle tenait : « *bien des fois elle l'avait* sunērpakei » (*Luc* 8:29). On l'attachait avec des chaînes, et il les brisait.
 
 ## D'où nous le savons
 

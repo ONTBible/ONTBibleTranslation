@@ -15,7 +15,7 @@ Mets-toi vite d'accord avec ton adversaire, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ
 
 (*eskhatos* / ἔσχατος) désigne ce après quoi il n'y a plus rien. Les Grecs l'emploient pour l'espace autant que pour le temps : la chambre du fond, les hommes du bout du monde, le degré extrême d'un malheur. Le français « dernier » fait surtout penser à une file. Le mot grec dit ==l'extrémité==.
 
-C'est ainsi que les disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] seront ses témoins « *jusqu'à l'*eskhatou *de la* **ʾèřèts** » (*Actes* 1:8).
+C'est ainsi que les disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] seront ses témoins « *jusqu'à l'*eskhatou *de* l'**ʾèřèts** » (*Actes* 1:8).
 
 ### La dernière place
 

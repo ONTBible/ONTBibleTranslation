@@ -14,7 +14,7 @@ Verser ensemble, dans le même tas : c'est le premier sens de (*sunkheō* / συ
 
 Les cinq emplois sont dans les Actes, et presque toujours ==une foule s'y brouille==. À [[Yerushalayim|Yəřūshālayim]], chacun entend les disciples parler dans sa propre langue : « *la multitude se rassembla et* sunekhuthē » (*Actes* 2:6). À [[Efesos]], les uns crient une chose, les autres une autre, car « *l'assemblée était* sunkekhumenē » (*Actes* 19:32). La plupart ne savent même pas pourquoi ils sont venus.
 
-Il arrive qu'on le fasse exprès. Des [[Ioudaioi|Yəhūdīm]] d'Asie voient [[Shaʾul-de-Tarsos|Shāʾūl]] dans le Temple : ils « sunekheon *toute la foule et mirent les mains sur lui* » (*Actes* 21:27).
+Il arrive qu'on le fasse exprès. Des [[Ioudaioi|Yəhūdīm]] d'[[Asia]] voient [[Shaʾul-de-Tarsos|Shāʾūl]] dans le Temple : ils « sunekheon *toute la foule et mirent les mains sur lui* » (*Actes* 21:27).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] aussi avait semé ce désarroi, mais par des arguments. À [[Dammeseq|Dammèsèq]], il « sunekhunnen *les* [[Ioudaioi|Yəhūdīm]] […] *en démontrant que celui-ci est l'Oint* » (*Actes* 9:22).
 

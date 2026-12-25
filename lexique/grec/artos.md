@@ -21,7 +21,7 @@ Les Grecs réservaient le mot au pain de blé et l'opposaient à la *maza*, une 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, *artos* est presque toujours (*lèḥèm* / לֶחֶם | *artos* / ἄρτος) : 229 fois sur 247. Le mot hébreu dit le pain, et ==aussi la nourriture en général==.
 
-Le grec du Nouveau Testament en a pris le pli. Un shabbat, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre chez un chef des [[Farisaioi|Pəřūshīm]] « *pour manger l'*arton » (*Luc* 14:1) : il vient prendre un repas. Et [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle : « *nous n'avons mangé gratuitement l'*arton *de personne* » (*2 Thessaloniciens* 3:8).
+Le grec du Nouveau Testament en a pris le pli. Un jour de *shabbāth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre chez un chef des [[Farisaioi|Pəřūshīm]] « *pour manger l'*arton » (*Luc* 14:1) : il vient prendre un repas. Et [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle : « *nous n'avons mangé gratuitement l'*arton *de personne* » (*2 Thessaloniciens* 3:8).
 
 ### Les pains de la Face
 

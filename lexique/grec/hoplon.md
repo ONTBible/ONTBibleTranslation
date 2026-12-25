@@ -11,7 +11,7 @@
 
 Les cordages d'un bateau, les outils d'un forgeron, et même une gourde de vin : tout cela, un Grec peut l'appeler (*hoplon* / ὅπλον). C'est ==ce dont on s'équipe pour faire quelque chose==. Au pluriel, ce sont surtout les armes. Le mot a aussi nommé le grand bouclier, d'où l'*hoplitēs*, le soldat lourdement armé.
 
-La troupe qui vient arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] arrive « *avec des lanternes, des torches et des* hopla » (*Jean* 18:3). Là, ce sont bien des armes.
+La troupe qui vient arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] arrive « *avec des lanternes, des torches et des* hoplōn » (*Jean* 18:3). Là, ce sont bien des armes.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] joue peut-être sur les deux sens quand il parle du corps : ne livrez pas vos membres à la **ḥattāʾth** comme « hopla *d'injustice* », mais à **ʾĔlohīm** comme « hopla *de* **tsədāqāh** » (*Romains* 6:13). Outils, ou armes ? Ailleurs, l'image est celle du combat : « *revêtons les* hopla *de la lumière* » (*Romains* 13:12).
 

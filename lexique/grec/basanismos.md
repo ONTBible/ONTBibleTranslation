@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-La douleur d'un homme piqué par un scorpion : voilà l'image que l'Apocalypse donne du (*basanismos* / βασανισμός). C'est le tourment, tel qu'on l'inflige ou tel qu'on le subit. Ce livre est seul à l'employer ici, six fois.
+La douleur d'un homme piqué par un scorpion : voilà l'image que l'*Apocalypse* donne du (*basanismos* / βασανισμός). C'est le tourment, tel qu'on l'inflige ou tel qu'on le subit. Ce livre est seul à l'employer ici, six fois.
 
 La première fois, ce tourment a une mesure. À des sauterelles, il est donné de ne pas tuer, mais de faire souffrir cinq mois, « *et leur* basanismos *était comme un* basanismos *de scorpion, quand il frappe un* **ʾādām** » (*Apocalypse* 9:5).
 

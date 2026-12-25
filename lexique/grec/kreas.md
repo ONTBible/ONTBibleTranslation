@@ -13,7 +13,7 @@ La viande qu'on découpe, qu'on fait bouillir ou rôtir, c'est le (*kreas* / κ�
 
 L'hébreu dit cela avec un mot plus large. Dans la Septante, la traduction grecque de la Bible hébraïque, *kreas* rend 69 fois sur 73 (**bāsāř** / בָּשָׂר | *kreas* / κρέας). C'est du **bāsāř** que les corbeaux apportent à [[ʾEliyyahu|ʾÉliyyāhū]] matin et soir (*1 Rois* 17:6). Mais **bāsāř** dit aussi le corps vivant, le nôtre. ==*Kreas* en retient surtout ce qui se mange.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est seul à l'employer ici, et les deux fois il parle de s'en passer. À Corinthe, on discute de viandes offertes aux idoles. Il conclut : « *si un aliment fait trébucher mon frère, je ne mangerai plus de* krea, *à jamais* » (*1 Corinthiens* 8:13). Il écrit de même aux Romains : « *il est bon de ne pas manger de* krea » si un frère doit en trébucher (*Romains* 14:21).
+[[Shaʾul-de-Tarsos|Shāʾūl]] est seul à l'employer ici, et les deux fois il parle de s'en passer. À [[Korinthos]], on discute de viandes offertes aux idoles. Il conclut : « *si un aliment fait trébucher mon frère, je ne mangerai plus de* krea, *à jamais* » (*1 Corinthiens* 8:13). Il écrit de même aux Romains : « *il est bon de ne pas manger de* krea » si un frère doit en trébucher (*Romains* 14:21).
 
 ## D'où nous le savons
 

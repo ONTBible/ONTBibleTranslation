@@ -8,7 +8,7 @@
 
 Le grain est lourd, la grappe est pleine : un jour de plus et il sera trop tard. Le verbe (*akmazō* / ἀκμάζω) dit ce moment, le plus haut. Il vaut pour un homme dans sa force, une ville puissante, une fièvre à son sommet. Il vient d'*akmē*, la pointe, qui a donné notre « acmé ».
 
-Dans l'*Apocalypse*, un **malʾākh** crie à celui qui tient la faucille de vendanger la vigne de la terre, « *car ses raisins* ēkmasan » (*Apocalypse* 14:18). ==La maturité est ici ce qui déclenche la récolte.== La suite est terrible : les grappes vont au pressoir, et il en sort du sang (14:20).
+Dans l'*Apocalypse*, un **malʾākh** crie à celui qui tient la faucille de vendanger la vigne de l'**ʾèřèts**, « *car ses raisins* ēkmasan » (*Apocalypse* 14:18). ==La maturité est ici ce qui déclenche la récolte.== La suite est terrible : les grappes vont au pressoir, et il en sort du sang (14:20).
 
 ## D'où nous le savons
 

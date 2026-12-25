@@ -8,9 +8,9 @@
 
 Au tribunal, la sentence tombe, et elle tombe sur quelqu'un. (*katadikazō* / καταδικάζω), c'est juger contre : le verbe vient de *dikē*, le droit, le procès, avec *kata*, « contre ». Il a un contraire en grec, *apodikazō*, « acquitter ».
 
-Les cinq emplois parlent de gens qui se jugent entre eux, ou du jugement qui les attend. Des disciples ont faim, un jour de shabbāth, et arrachent des épis. Des [[Farisaioi|Pəřūshīm]] protestent. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur répond que s'ils savaient ce que veut dire une parole de l'Écriture, « *vous n'auriez pas* katedikasate *ceux qui sont sans faute* » (*Matthieu* 12:7). La phrase qu'il leur oppose est d'[[Hosheaʿ|Hōshéaʿ]], où l'hébreu dit : « *c'est la* **ḥèsèd** *que je veux, et non le sacrifice* » (*Osée* 6:6).
+Les cinq emplois parlent de gens qui se jugent entre eux, ou du jugement qui les attend. Des disciples ont faim, un jour de *shabbāth*, et arrachent des épis. Des [[Farisaioi|Pəřūshīm]] protestent. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur répond que s'ils savaient ce que veut dire une parole de l'Écriture, « *vous n'auriez pas* katedikasate *ceux qui sont sans faute* » (*Matthieu* 12:7). La phrase qu'il leur oppose est d'[[Hosheaʿ|Hōshéaʿ]], où l'hébreu dit : « *c'est la* **ḥèsèd** *que je veux, et non le sacrifice* » (*Osée* 6:6).
 
-La règle est posée ailleurs en une ligne : « *Ne* katadikazete *pas, et vous ne serez pas* katadikasthēte » (*Luc* 6:37). La lettre de *Jacques*, elle, accuse des riches : « *Vous avez* katedikasate, *vous avez tué le* **tsaddīq** » (*Jacques* 5:6).
+La règle est posée ailleurs en une ligne : « *Ne* katadikazete *pas, et vous ne serez pas* katadikasthēte » (*Luc* 6:37). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], elle, accuse des riches : « *Vous avez* katedikasate, *vous avez tué le* **tsaddīq** » (*Jacques* 5:6).
 
 ## D'où nous le savons
 

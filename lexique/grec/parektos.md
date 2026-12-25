@@ -13,7 +13,7 @@ On trace une limite, et une chose reste dehors. Le petit mot (*parektos* / πα�
 
 Devant [[Agrippas]], [[Shaʾul-de-Tarsos|Shāʾūl]] souhaite à tous ceux qui l'écoutent de devenir tels qu'il est, « parektos *ces liens* » (*Actes* 26:29).
 
-Dans la parole sur le renvoi d'une **ʾishshāh**, il ouvre une exception : « parektos *un motif de* porneia » (*Matthieu* 5:32). ==Le mot dit qu'il y a une exception ; il ne dit pas ce qu'elle recouvre.== Il laisse la question au mot *porneia*, l'inconduite sexuelle.
+Dans la parole sur le renvoi d'une **ʾishshāh**, il ouvre une exception : « parektos *un motif de* porneia » (*Matthieu* 5:32). ==Le mot dit qu'il y a une exception ; il ne dit pas ce qu'elle recouvre.== Il laisse la question au mot *porneia*, l'union sexuelle tenue pour interdite.
 
 Seul, avec l'article, il désigne « le reste ». [[Shaʾul-de-Tarsos|Shāʾūl]] énumère la faim, le froid, les veilles, puis il coupe : « *sans parler des* parektos » (*2 Corinthiens* 11:28). On peut comprendre les autres choses, celles qu'il ne dit pas, ou bien les choses du dehors, avant le souci qu'il porte chaque jour.
 

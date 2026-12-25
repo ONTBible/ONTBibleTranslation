@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-L'(*alōpēx* / ἀλώπηξ) est le renard. Il a un trou où rentrer le soir. À un homme qui promet de le suivre partout, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *Les* alōpekes *ont des tanières, les oiseaux du ciel ont des abris, et le fils de l'homme n'a pas où poser la tête* » (*Matthieu* 8:20).
+L'(*alōpēx* / ἀλώπηξ) est le renard. Il a un trou où rentrer le soir. À un homme qui promet de le suivre partout, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *Les* alōpekes *ont des tanières, les oiseaux du* **shāmayim** *ont des abris, et le fils de l'homme n'a pas où poser la tête* » (*Matthieu* 8:20).
 
 Les Grecs en font l'animal rusé, comme nous. La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour (*shūʿāl* / שׁוּעָל | *alōpēx* / ἀλώπηξ), six fois sur sept. Dans la Bible hébraïque, on le voit aussi rôder dans les ruines : des *shūʿālīm* vont et viennent sur le mont [[Tsiyyon|Tsiyyōn]] dévasté (*Lamentations* 5:18).
 

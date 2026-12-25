@@ -26,7 +26,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie très peu.
 
 ### Vers quelqu'un
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] fait suivre le verbe d'un petit mot, *eis*, « vers, dans ». Il demande aux Corinthiens, qui se disputent : « *Est-ce au* **shém** *de* [[Shaʾul-de-Tarsos|Shāʾūl]] *que vous* ebaptisthēte *?* » (*1 Corinthiens* 1:13). Il écrit aux Romains : « *nous tous qui avons été immergés en l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *c'est dans sa mort que nous avons été immergés* » (*Romains* 6:3).
+[[Shaʾul-de-Tarsos|Shāʾūl]] fait suivre le verbe d'un petit mot, *eis*, « vers, dans ». Il demande aux gens de [[Korinthos]], qui se disputent : « *Est-ce au* **shém** *de* [[Shaʾul-de-Tarsos|Shāʾūl]] *que vous* ebaptisthēte *?* » (*1 Corinthiens* 1:13). Il écrit aux gens de [[Rome|Rōmē]] : « *nous tous qui avons été immergés en l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *c'est dans sa mort que nous avons été immergés* » (*Romains* 6:3).
 
 Et il relit ainsi la sortie de [[Mitsrayim|Mitsřayim]] : les pères « *furent tous immergés en* [[Mosheh|Moshèh]] *dans la nuée et dans la mer* » (*1 Corinthiens* 10:2).
 

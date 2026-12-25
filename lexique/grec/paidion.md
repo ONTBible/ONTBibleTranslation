@@ -16,7 +16,7 @@ La limite n'est pas stricte. La fille que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rel
 
 ### L'enfant et sa mère
 
-Le deuxième chapitre de Matthieu le répète neuf fois, toujours pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] veut qu'on cherche le *paidion* (*Matthieu* 2:8). [[Yosef-epoux-de-Miryam|Yōséf]] reçoit l'ordre de prendre « *le* paidion *et sa mère* » et de fuir (*Matthieu* 2:13).
+Le deuxième chapitre de *Matthieu* le répète neuf fois, toujours pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] veut qu'on cherche le *paidion* (*Matthieu* 2:8). [[Yosef-epoux-de-Miryam|Yōséf]] reçoit l'ordre de prendre « *le* paidion *et sa mère* » et de fuir (*Matthieu* 2:13).
 
 ### Sous le grec, le *yèlèd*
 
@@ -26,7 +26,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, *paidion* rend 
 
 ### Appeler des adultes ainsi
 
-Des disciples ont pêché toute la nuit sans rien prendre. Du rivage, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur dit : « Paidia, *n'avez-vous pas quelque chose à manger ?* » (*Jean* 21:5). C'est un appel familier, comme notre « les enfants ». La première lettre de Jean parle de même à ceux qu'elle instruit (*1 Jean* 2:18).
+Des disciples ont pêché toute la nuit sans rien prendre. Du rivage, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur dit : « Paidia, *n'avez-vous pas quelque chose à manger ?* » (*Jean* 21:5). C'est un appel familier, comme notre « les enfants ». La première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] parle de même à ceux qu'elle instruit (*1 Jean* 2:18).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] y met une réserve : « *ne soyez pas des* paidia *par le jugement* » (*1 Corinthiens* 14:20). Pour le mal, en revanche, il veut bien que l'on soit tout petit.
 

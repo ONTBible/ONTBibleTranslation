@@ -23,7 +23,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu plac�
 
 Ailleurs, le mot sonne presque toujours comme un avertissement, et le français reçu dit alors « convoitise ». Les *epithumiai* entrent et étouffent la parole semée (*Marc* 4:19). Il y a celle du **bāsāř** et celle des yeux (*1 Jean* 2:16).
 
-La lettre de *Jacques* en fait une mère. Chacun est entraîné et appâté par la sienne ; « *puis* l'epithumia, *ayant conçu, enfante la* **ḥattāʾth** » (*Jacques* 1:15).
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] en fait une mère. Chacun est entraîné et appâté par la sienne ; « *puis* l'epithumia, *ayant conçu, enfante la* **ḥattāʾth** » (*Jacques* 1:15).
 
 ## D'où nous le savons
 

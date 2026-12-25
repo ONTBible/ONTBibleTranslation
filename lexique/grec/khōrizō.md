@@ -19,7 +19,7 @@ C'est aussi le mot des Grecs pour une épouse séparée de son mari. [[Shaʾul-d
 
 ### S'en aller
 
-Quand on se sépare d'un lieu, on part. L'empereur ordonne à tous les [[Ioudaioi|Yəhūdīm]] de *khōrizesthai* de [[Rome|Rōmē]] (*Actes* 18:2). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui, demande à ses envoyés de ne pas s'éloigner de [[Yerushalayim|Yəřūshālayim]] (*Actes* 1:4).
+Quand on se sépare d'un lieu, on part. L'empereur [[Klaudios]] ordonne à tous les [[Ioudaioi|Yəhūdīm]] de *khōrizesthai* de [[Rome|Rōmē]] (*Actes* 18:2). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui, demande à ses envoyés de ne pas s'éloigner de [[Yerushalayim|Yəřūshālayim]] (*Actes* 1:4).
 
 La lettre à [[Filemon|Filēmōn]] parle ainsi d'[[Onesimos|Onēsimos]], l'esclave absent : « *c'est peut-être pour cela qu'il* ekhōristhē *pour une heure* » (*Philémon* 1:15). La forme veut dire « il a été séparé », ou « il s'en est allé ». Le verbe ne dit pas qui en est la cause.
 

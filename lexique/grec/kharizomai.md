@@ -21,7 +21,7 @@ Deux hommes doivent de l'argent au même prêteur, l'un dix fois plus que l'autr
 
 On peut aussi faire cadeau d'une personne, et la chose devient grave. [[Kefaʾ|Kéfāʾ]] rappelle au peuple qu'il a refusé le **tsaddīq** : « *vous avez demandé qu'un meurtrier vous soit* kharisthēnai » (*Actes* 3:14). Pour celui-là, c'est la liberté.
 
-Pour [[Shaʾul-de-Tarsos|Shāʾūl]] devant [[Festos|Fēstos]], ce pourrait être la mort. Le gouverneur veut plaire à ceux qui l'accusent. L'accusé répond : « *personne ne peut me* kharisasthai *à eux ; j'en appelle à César* » (*Actes* 25:11).
+Pour [[Shaʾul-de-Tarsos|Shāʾūl]] devant [[Festos|Fēstos]], ce pourrait être la mort. Le gouverneur veut plaire à ceux qui l'accusent. L'accusé répond : « *personne ne peut me* kharisasthai *à eux ; j'en appelle à* Kaisar » (*Actes* 25:11). *Kaisar* est l'empereur.
 
 ## D'où nous le savons
 

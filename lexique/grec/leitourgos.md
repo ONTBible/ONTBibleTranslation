@@ -11,7 +11,7 @@
 
 ## Ce que le mot dit
 
-Celui qui porte une charge publique est un (*leitourgos* / λειτουργός). Dans le nom, on entend *ergon*, l'ouvrage, et un mot ancien pour ce qui est au peuple. À Athènes, il payait lui-même la dépense. Plus tard, c'est tout agent public, tout serviteur, et celui qui sert les dieux.
+Celui qui porte une charge publique est un (*leitourgos* / λειτουργός). Dans le nom, on entend *ergon*, l'ouvrage, et un mot ancien pour ce qui est au peuple. À [[Athenai|Athēnai]], il payait lui-même la dépense. Plus tard, c'est tout agent public, tout serviteur, et celui qui sert les dieux.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] couvre toute cette étendue. Les autorités à qui l'on paie l'impôt « *sont* leitourgoi » d'**ʾĔlohīm** (*Romains* 13:6). Lui-même est « leitourgon *de l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *pour les* **gōyim** », et il décrit sa tâche avec les mots de l'offrande (*Romains* 15:16). [[Epafroditos]], envoyé par les gens de [[Filippoi]], est le « leitourgon *de mon besoin* » (*Philippiens* 2:25). ==L'autorité, l'envoyé et le porteur d'aide ont le même titre.==
 

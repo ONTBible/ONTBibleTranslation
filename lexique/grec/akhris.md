@@ -12,7 +12,7 @@
 
 C'est le même mot qu'*akhri*, « jusqu'à », avec un *s* au bout. La forme (*akhris* / ἄχρις) se rencontre surtout devant une voyelle ; les poètes grecs prenaient l'une ou l'autre selon la mesure du vers. Le sens ne change pas.
 
-On la lit ici deux fois, toujours devant le petit mot *hou*, et l'ensemble veut dire « jusqu'à ce que ». [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que la loi a été ajoutée « akhris hou *vienne le* **zèřaʿ** *à qui la promesse a été faite* » (*Galates* 3:19). Le mot pose une limite dans le temps.
+On la lit ici deux fois, toujours devant le petit mot *hou*, et l'ensemble veut dire « jusqu'à ce que ». [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que la *Tōřāh* a été ajoutée « akhris hou *vienne le* **zèřaʿ** *à qui la promesse a été faite* » (*Galates* 3:19). Le mot pose une limite dans le temps.
 
 La même tournure peut couvrir toute la durée qui précède la limite. Il faut alors traduire « tant que » : « *encouragez-vous chaque jour,* akhris hou *l'on dit : Aujourd'hui* » (*Hébreux* 3:13). La lettre vient de citer un psaume : « *Aujourd'hui, si vous écoutez sa voix* » (*Hébreux* 3:7, *Psaumes* 95:7). ==Tant que cet aujourd'hui dure, il est encore temps.==
 

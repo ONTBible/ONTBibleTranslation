@@ -22,7 +22,7 @@ La Septante, la traduction grecque de la Bible hébraïque, a rendu par *pēgē*
 
 Une femme saigne depuis douze ans. Elle touche le vêtement de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *et aussitôt la* pēgē *de son sang se dessécha* » (*Marc* 5:29).
 
-*Jacques* demande si une *pēgē* peut donner par le même trou le doux et l'amer (*Jacques* 3:11). Il parle de la bouche, qui bénit et qui maudit.
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] demande si une *pēgē* peut donner par le même trou le doux et l'amer (*Jacques* 3:11). Il parle de la bouche, qui bénit et qui maudit.
 
 ## D'où nous le savons
 

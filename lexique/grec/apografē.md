@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un nom, une terre, un troupeau : on les écrit sur une liste, et l'impôt suivra. L'(*apografē* / ἀπογραφή) est le registre, et aussi l'acte de s'y faire inscrire. Le mot vaut pour les biens déclarés, pour les personnes imposables, pour les soldats d'une troupe. Au tribunal d'Athènes, c'est une déclaration déposée par écrit.
+Un nom, une terre, un troupeau : on les écrit sur une liste, et l'impôt suivra. L'(*apografē* / ἀπογραφή) est le registre, et aussi l'acte de s'y faire inscrire. Le mot vaut pour les biens déclarés, pour les personnes imposables, pour les soldats d'une troupe. Au tribunal d'[[Athenai|Athēnai]], c'est une déclaration déposée par écrit.
 
 « Recensement » fait penser à des gens que l'on compte. Le grec montre plutôt ==la feuille où l'on est écrit==.
 

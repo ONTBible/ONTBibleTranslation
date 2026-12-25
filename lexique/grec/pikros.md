@@ -13,7 +13,7 @@ Une flèche est (*pikros* / πικρός) : pointue. Le mot grec part de là, de
 
 La Septante, la traduction grecque de la Bible hébraïque, le met six fois sur sept emplois comparés pour (*mař* / מַר | *pikros* / πικρός), « amer ». À [[Marah|Māřāh]], le peuple ne peut pas boire l'eau, parce qu'elle est *mař* (*Exode* 15:23).
 
-La lettre de *Jacques* a les deux seuls emplois d'ici, à trois versets d'écart. D'abord l'eau : « *la source fait-elle jaillir par le même trou le doux et le* pikron *?* » (*Jacques* 3:11). Puis les gens : « *si vous avez une jalousie* pikron *et un esprit de rivalité dans votre* **lév**, *ne vous vantez pas* » (*Jacques* 3:14).
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] a les deux seuls emplois d'ici, à trois versets d'écart. D'abord l'eau : « *la source fait-elle jaillir par le même trou le doux et le* pikron *?* » (*Jacques* 3:11). Puis les gens : « *si vous avez une jalousie* pikron *et un esprit de rivalité dans votre* **lév**, *ne vous vantez pas* » (*Jacques* 3:14).
 
 ## D'où nous le savons
 

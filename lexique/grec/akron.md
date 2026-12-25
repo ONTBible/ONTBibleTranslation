@@ -11,11 +11,11 @@
 
 Le bout du doigt, la cime d'une montagne, la pointe d'un cap, la frontière d'un pays : le grec dit (*akron* / ἄκρον) pour tout ce qui est au bout, en haut comme au loin.
 
-Un riche tourmenté par le feu demande qu'[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] « *trempe* l'akron *de son doigt dans l'eau* » (*Luc* 16:24). Ailleurs, le mot prend toute la largeur du monde : les élus sont rassemblés « *de* l'akron *de la terre* jusqu'à l'akron *du ciel* » (*Marc* 13:27).
+Un riche tourmenté par le feu demande qu'[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] « *trempe* l'akron *de son doigt dans l'eau* » (*Luc* 16:24). Ailleurs, le mot prend toute la largeur du monde : les élus sont rassemblés « *de* l'akron *de* l'**ʾèřèts** *jusqu'à* l'akron *du* **shāmayim** » (*Marc* 13:27).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie de la même façon. Il y rend surtout (*qātsèh* / קָצֶה | *akron* / ἄκρον), « l'extrémité », 14 emplois sur 44 comparés ; et 10 fois le pouce ou le gros orteil, *bohèn*, les bouts du corps.
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] mourant se prosterne « *sur* l'akron *de son bâton* » (*Hébreux* 11:21). L'hébreu de *Genèse* 47:31, lui, parle de la tête du lit.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] mourant se prosterne « *sur* l'akron *de son bâton* » (*Hébreux* 11:21). L'hébreu de *Genèse* 47:31, lui, parle de la tête du lit. La Septante y a déjà « *le bout de son bâton* », et la lettre aux Hébreux la suit.
 
 ## D'où nous le savons
 

@@ -16,7 +16,7 @@
 
 Huit de ces dix emplois tiennent dans une seule formule : *tade legei*, « voici ce que dit… ». *Tade* est le pluriel neutre, « ces choses-ci » : ==celles que tu vas entendre==.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie sans cesse. Sur 377 emplois comparés de *hode*, 364 rendent (*koh* / כֹּה | *hode* / ὅδε), « ainsi ». C'est le mot par lequel un **nāvīʾ** ouvre son message : « Koh *a dit* **YHWH** » (*Amos* 1:3).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie sans cesse. Sur 377 emplois comparés de *hode*, 364 rendent (*koh* / כֹּה | *hode* / ὅδε), « ainsi ». C'est le mot par lequel un **nāvīʾ** ouvre son message : « Koh *a dit* **YHWH** » (*Amos* 1:6).
 
 [[Agabos]] parle de cette manière. Il s'attache les pieds et les mains avec la ceinture de [[Shaʾul-de-Tarsos|Shāʾūl]], et dit : « Tade *dit la* **Řūaḥ ha-Qodèsh** » (*Actes* 21:11). Dans l'*Apocalypse*, les sept lettres aux sept assemblées commencent toutes ainsi, et celui qui parle se décrit : « Tade *dit celui qui tient les sept étoiles dans sa main droite* » (*Apocalypse* 2:1).
 

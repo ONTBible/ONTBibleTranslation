@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Pour dater un fait, on comptait les années d'un souverain. *Luc* 3:1 commence ainsi : « *En l'an* pentekaidekatō *du gouvernement de* [[Tiberios]] *César* ».
+Pour dater un fait, on comptait les années d'un souverain. *Luc* 3:1 commence ainsi : « *En l'an* pentekaidekatō *du gouvernement de* [[Tiberios]] Kaisar ».
 
 (*pentekaidekatos* / πεντεκαιδέκατος) veut dire quinzième. On y entend ses trois morceaux : *pente*, « cinq », *kai*, « et », *dekatos*, « dixième ». ==Le grec additionne à voix haute== ce que « quinzième » a soudé.
 

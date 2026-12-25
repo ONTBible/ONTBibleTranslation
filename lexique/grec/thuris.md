@@ -13,7 +13,7 @@
 
 Une petite *thura*, une petite porte : c'est ainsi que le grec nomme la fenêtre, (*thuris* / θυρίς). Le mot sert aussi pour une meurtrière dans un rempart, ou pour l'ouverture d'une alvéole d'abeille.
 
-Dans les deux emplois, un homme passe par là. [[Eutukhos]], un jeune homme, est assis sur la *thuris* pendant que [[Shaʾul-de-Tarsos|Shāʾūl]] parle longuement. Le sommeil le prend, et il tombe du troisième étage (*Actes* 20:9).
+Dans les deux emplois, un homme passe par là. [[Eutukhos]], un jeune homme, est assis sur la *thuris* pendant que [[Shaʾul-de-Tarsos|Shāʾūl]] parle longuement. Le sommeil le prend, et il tombe du troisième niveau (*Actes* 20:9).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], lui, s'est sauvé de [[Dammeseq|Dammèsèq]], où l'on gardait la ville pour l'arrêter : « *par une* thuridos, *dans une corbeille, on m'a fait descendre à travers le mur* » (*2 Corinthiens* 11:33).
 

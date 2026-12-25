@@ -15,7 +15,7 @@ C'est la troupe elle-même, les hommes que l'on envoie. Le (*strateuma* / στρ
 
 Autour de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], le pluriel désigne ses soldats. Avec eux, il traite [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avec mépris et se moque de lui, avant de le renvoyer à [[Pilatos]] (*Luc* 23:11).
 
-La moitié des emplois est dans l'*Apocalypse*. Une cavalerie y compte « *deux myriades de myriades* », deux cents millions (*Apocalypse* 9:16). Plus loin, deux camps se font face : les armées de la bête et des rois de la **ʾèřèts**, et celle du cavalier au cheval blanc (*Apocalypse* 19:19).
+La moitié des emplois est dans l'*Apocalypse*. Une cavalerie y compte « *deux myriades de myriades* », deux cents millions (*Apocalypse* 9:16). Plus loin, deux camps se font face : les armées de la bête et des rois de l'**ʾèřèts**, et celle du cavalier au cheval blanc (*Apocalypse* 19:19).
 
 ## D'où nous le savons
 

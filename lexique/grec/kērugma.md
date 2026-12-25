@@ -12,7 +12,7 @@
 
 Le héraut a crié sur la place. Ce que la foule a entendu est le (*kērugma* / κήρυγμα) : l'annonce, l'ordre, le nom du vainqueur aux jeux. Le mot désigne ==le message proclamé==, plus que l'acte de le crier. « Prédication » fait penser à un discours d'assemblée ; le *kērugma* est d'abord public.
 
-### Yōnāh dans la ville
+### [[Yonah|Yōnāh]] dans la ville
 
 Les gens de [[Ninweh|Nīnəwéh]] ont fait *metanoia* « *au* kērugma *de* [[Yonah|Yōnāh]] » (*Matthieu* 12:41). Son annonce tenait en une ligne : encore quarante jours, et la ville est renversée (*Jonas* 3:4).
 

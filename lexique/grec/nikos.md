@@ -14,7 +14,7 @@
 
 ### « Pour la victoire », « pour toujours »
 
-« *La mort a été engloutie dans le* nikos » (*1 Corinthiens* 15:54). [[Shaʾul-de-Tarsos|Shāʾūl]] cite *Ésaïe* 25:8, où l'hébreu dit *lā-nètsaḥ*, « à jamais ». En syriaque, une langue voisine, le même mot veut dire « victoire ». La Septante, la traduction grecque de la Bible hébraïque, met déjà *eis nikos* pour *lā-nètsaḥ* quand [[ʾAvner|ʾAvnéř]] demande si l'épée dévorera à jamais (*2 Samuel* 2:26). La formule a donc pu s'entendre ==« pour toujours »== autant que « dans la victoire ».
+« *La mort a été engloutie dans le* nikos » (*1 Corinthiens* 15:54). [[Shaʾul-de-Tarsos|Shāʾūl]] cite *Ésaïe* 25:8, où l'hébreu dit *lā-nètsaḥ*, « à jamais ». La Septante, la traduction grecque de la Bible hébraïque, a là une autre phrase, sans *nikos*. En syriaque, une langue voisine, *nètsaḥ* a un parent qui veut dire « victoire ». Et la Septante met bien *eis nikos* pour *lā-nètsaḥ* quand [[ʾAvner|ʾAvnéř]] demande si l'épée dévorera à jamais (*2 Samuel* 2:26). La formule a donc pu s'entendre ==« pour toujours »== autant que « dans la victoire ».
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] garde l'idée de combat. Il interpelle la mort : « *Où est, mort, ton* nikos *?* » (*1 Corinthiens* 15:55). Puis il remercie **ʾĔlohīm**, « *qui nous donne le* nikos » (*1 Corinthiens* 15:57).
 

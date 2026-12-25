@@ -10,7 +10,7 @@
 
 De l'argent prêté qui fait des petits : c'est l'image cachée dans (*tokos* / τόκος). Le mot vient de *tiktō*, « mettre au monde ». Il dit d'abord l'accouchement, puis l'enfant ou la portée. De là, les Grecs l'ont donné à ==ce que l'argent rapporte== : l'intérêt.
 
-Les deux emplois ici sont dans la bouche d'un maître. Son serviteur a gardé l'argent sans rien en faire. « *Il fallait donc placer mon argent chez les banquiers, et à mon retour j'aurais récupéré ce qui est à moi avec* tokō » (*Matthieu* 25:27). Le reproche est presque le même en *Luc* 19:23.
+Les deux emplois ici sont dans la bouche d'un maître. Son serviteur a gardé l'argent sans rien en faire. « *Il te fallait donc jeter mon argent aux banquiers, et à mon retour j'aurais récupéré ce qui est à moi avec* tokō » (*Matthieu* 25:27). Le reproche est presque le même en *Luc* 19:23.
 
 La *Tōřāh* connaît cet intérêt et l'interdit envers le frère tombé dans la pauvreté : « *Ton argent, tu ne le lui donneras pas à intérêt* » (*Lévitique* 25:37).
 

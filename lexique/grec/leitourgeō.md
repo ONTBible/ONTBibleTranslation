@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-« *Tout* **kohén** *se tient debout chaque jour,* leitourgōn *et offrant bien des fois les mêmes offrandes* » (*Hébreux* 10:11). Le verbe (*leitourgeō* / λειτουργέω) veut dire ==remplir un service dont on a la charge==. À Athènes, c'était prendre sur ses propres biens une dépense de la cité.
+« *Tout* **kohén** *se tient debout chaque jour,* leitourgōn *et offrant bien des fois les mêmes offrandes* » (*Hébreux* 10:11). Le verbe (*leitourgeō* / λειτουργέω) veut dire ==remplir un service dont on a la charge==. À [[Athenai|Athēnai]], c'était prendre sur ses propres biens une dépense de la cité.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il rend surtout (*shāřath* / שָׁרַת | *leitourgeō* / λειτουργέω), servir auprès de quelqu'un : 25 fois sur 38. *Latreuō* parle du service que tout un peuple rend à **ʾĔlohīm** ; *leitourgeō* nomme plutôt une fonction confiée, celle des **kohănīm** et des [[Lewi|Ləwiyyim]].
 

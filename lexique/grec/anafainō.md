@@ -8,7 +8,7 @@
 
 Un navire avance, et une île sort de l'horizon. Le grec des *Actes* dit alors qu'on l'a « fait paraître ». C'est (*anafainō* / ἀναφαίνω), « amener à la lumière », le verbe qui sert aussi pour faire flamber du bois. Le compagnon de [[Shaʾul-de-Tarsos|Shāʾūl]] raconte ainsi la traversée : « *ayant fait paraître* [[Kupros]] *et l'ayant laissée à gauche, nous naviguions vers la Syrie* » (*Actes* 21:3). Nous dirions : arrivés en vue de l'île.
 
-L'autre emploi est au passif, « être rendu visible ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] approche de [[Yerushalayim|Yəřūshālayim]], et ceux qui l'écoutent pensent « *que la* **malkhūth** d'**ʾĔlohīm** *va paraître à l'instant* » (*Luc* 19:11). Ils guettent, comme on guette une côte. Il leur répond par une parabole où un homme part au loin avant de revenir roi.
+L'autre emploi est au passif, « être rendu visible ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] approche de [[Yerushalayim|Yəřūshālayim]], et ceux qui l'écoutent pensent « *que le règne* d'**ʾĔlohīm** *va paraître à l'instant* » (*Luc* 19:11). Ils guettent, comme on guette une côte. Il leur répond par une parabole où un homme part au loin avant de revenir roi.
 
 ## D'où nous le savons
 

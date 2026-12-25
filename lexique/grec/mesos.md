@@ -30,7 +30,7 @@ Le milieu peut être un danger : « *Voici que moi, je vous envoie comme des br
 
 ### Ôter du milieu
 
-On peut aussi en sortir. À Corinthe, un homme vit avec la femme de son père ; [[Shaʾul-de-Tarsos|Shāʾūl]] aurait voulu qu'il « *soit ôté du* mesou *de vous* » (*1 Corinthiens* 5:2). Être au milieu, c'est faire partie du groupe.
+On peut aussi en sortir. À [[Korinthos]], un homme vit avec la femme de son père ; [[Shaʾul-de-Tarsos|Shāʾūl]] aurait voulu qu'il « *soit ôté du* mesou *de vous* » (*1 Corinthiens* 5:2). Être au milieu, c'est faire partie du groupe.
 
 Le mot marque enfin le point de partage. Le rideau du Temple « *se déchira par le* meson » (*Luc* 23:45). Et le grec appelle *mesos* l'homme de rang moyen, ou une taille moyenne.
 

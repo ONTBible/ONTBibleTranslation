@@ -10,7 +10,7 @@
 
 On charge un bateau jusqu'à ce qu'il soit plein : c'est l'emploi premier de (*gemizō* / γεμίζω). *Marc* l'a pour une barque, mais la cargaison est de l'eau : « *les vagues se jetaient dans la barque, au point que la barque, déjà,* gemizesthai » (*Marc* 4:37).
 
-Avec le temps, on a pu *gemizō* n'importe quoi. À Kana, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit aux serviteurs : « Gemisate *les jarres d'eau* », et ils les remplissent jusqu'en haut (*Jean* 2:7). Quelqu'un remplit une éponge de vinaigre (*Marc* 15:36). Les disciples remplissent douze paniers avec les restes de cinq pains (*Jean* 6:13).
+Avec le temps, on a pu *gemizō* n'importe quoi. À [[Qanah-de-Galil|Qānāh]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit aux serviteurs : « Gemisate *les jarres d'eau* », et ils les remplissent jusqu'en haut (*Jean* 2:7). Quelqu'un remplit une éponge de vinaigre (*Marc* 15:36). Les disciples remplissent douze paniers avec les restes de cinq pains (*Jean* 6:13).
 
 Dans une parabole, il s'agit de gens. Des invités ne sont pas venus, il reste de la place, et le maître envoie son serviteur sur les chemins « *afin que* gemisthē *ma maison* » (*Luc* 14:23).
 

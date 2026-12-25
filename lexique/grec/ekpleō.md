@@ -8,7 +8,7 @@
 
 On largue les amarres, et le bateau quitte le port. (*ekpleō* / ἐκπλέω), c'est partir en mer : *pleō*, « naviguer », avec *ek*, « hors de ». Les Grecs en ont fait une image : « naviguer hors de son esprit », c'est perdre la raison.
 
-Les trois emplois sont dans les *Actes*. [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] se fâchent à propos de [[Markos|Mařqūs]] ; [[Barnabas]] le prend avec lui et part pour [[Kupros]] (*Actes* 15:39). [[Shaʾul-de-Tarsos|Shāʾūl]] dit adieu aux frères de [[Korinthos]] et s'embarque pour la Syrie, avec [[Priskilla]] et [[Akulas]] (*Actes* 18:18).
+Les trois emplois sont dans les *Actes*. [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] se fâchent à propos de [[Markos|Mařqūs]] ; [[Barnabas]] le prend avec lui et part pour [[Kupros]] (*Actes* 15:39). [[Shaʾul-de-Tarsos|Shāʾūl]] dit adieu aux frères de [[Korinthos]] et s'embarque pour la [[ʾAram|Syrie]], avec [[Priskilla]] et [[Akulas]] (*Actes* 18:18).
 
 La troisième fois, celui qui raconte est à bord : « *Nous,* exepleusamen *de* [[Filippoi]] *après les jours des pains sans levain* » (*Actes* 20:6). Il faut cinq jours pour rejoindre ceux qui attendent à [[Troas|Trōas]].
 

@@ -16,13 +16,14 @@ C'est ce dernier sens qui est le plus concret. « *Si quelqu'un ne* pronoei *pa
 
 ### Sous le regard des autres
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] s'occupe avec d'autres d'un don abondant, et ils ne veulent donner prise à aucun reproche : « pronooumen *ce qui est beau, non seulement devant le Seigneur, mais aussi devant les hommes* » (*2 Corinthiens* 8:21). Il conseille la même chose aux Romains, juste après leur avoir demandé de ne rendre à personne le mal pour le mal (*Romains* 12:17).
+[[Shaʾul-de-Tarsos|Shāʾūl]] s'occupe avec d'autres d'un don abondant, et ils ne veulent donner prise à aucun reproche : « pronooumen *ce qui est beau, non seulement devant le Seigneur, mais aussi devant les hommes* » (*2 Corinthiens* 8:21). La phrase reprend presque mot pour mot *Proverbes* 3:4 dans la Septante, la traduction grecque de la Bible hébraïque. Il conseille la même chose aux Romains, juste après leur avoir demandé de ne rendre à personne le mal pour le mal (*Romains* 12:17).
 
 ## D'où nous le savons
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 3 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CF%80%CF%81%CE%BF%CE%BD%CE%BF%CE%AD%CF%89), 1940, à l'entrée προνοέω.
+- ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet [MACULA](https://github.com/Clear-Bible/macula-hebrew). Cet alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 

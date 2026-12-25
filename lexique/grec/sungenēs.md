@@ -22,7 +22,7 @@ Le lien ne garantit rien. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit qu'un **nāvī�
 
 ### Tout un peuple
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] élargit le mot jusqu'à [[Yisraʾel|Yisřāʾél]] entier. Il voudrait être lui-même séparé de l'Oint « *pour mes frères, mes* sungenōn *selon la* **bāsāř** » (*Romains* 9:3). Dans les salutations de la même lettre, il appelle ainsi [[Herodion|Hērōdiōn]] et quelques autres (*Romains* 16:11). Des cousins, ou des gens de son peuple ? Le mot permet les deux, et un dictionnaire retient ici la parenté de peuple.
+[[Shaʾul-de-Tarsos|Shāʾūl]] élargit le mot jusqu'à [[Yisraʾel|Yisřāʾél]] entier. Il voudrait être lui-même séparé de l'Oint « *pour mes frères, mes* sungenōn *selon le* **bāsāř** » (*Romains* 9:3). Dans les salutations de la même lettre, il appelle ainsi [[Herodion|Hērōdiōn]] et quelques autres (*Romains* 16:11). Des cousins, ou des gens de son peuple ? Le mot permet les deux, et un dictionnaire retient ici la parenté de peuple.
 
 ## D'où nous le savons
 

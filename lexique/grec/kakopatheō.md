@@ -14,7 +14,7 @@
 
 Le verbe regarde l'épreuve du côté de celui qui la traverse, sans nommer de coupable. Plus loin, la même lettre en fait une consigne : « kakopathēson », endure la peine (*2 Timothée* 4:5).
 
-*Jacques* demande : « Kakopathei *quelqu'un parmi vous ? Qu'il prie* » (*Jacques* 5:13).
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] demande : « Kakopathei *quelqu'un parmi vous ? Qu'il prie* » (*Jacques* 5:13).
 
 ## D'où nous le savons
 

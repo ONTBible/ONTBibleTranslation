@@ -12,7 +12,7 @@
 
 Le soir venu, à [[Kefar-Naḥum|Kəfař-Naḥūm]], « *toute la* polis *était rassemblée à la porte* » (*Marc* 1:33). Les maisons n'ont pas bougé : ce sont les habitants qui sont venus. La (*polis* / πόλις) est la ville, et aussi ==ceux qui l'habitent==.
 
-Chez les Grecs, le mot a une longue histoire. Il a désigné la citadelle, la hauteur fortifiée : à Athènes, l'Acropole s'est appelée simplement *polis*. Il a désigné le pays qui dépend d'une ville, puis la communauté des citoyens, ce que nous appelons un État. Notre mot « politique » vient de cette famille.
+Chez les Grecs, le mot a une longue histoire. Il a désigné la citadelle, la hauteur fortifiée : à [[Athenai|Athēnai]], l'Acropole s'est appelée simplement *polis*. Il a désigné le pays qui dépend d'une ville, puis la communauté des citoyens, ce que nous appelons un État. Notre mot « politique » vient de cette famille.
 
 ### Ville ou village
 

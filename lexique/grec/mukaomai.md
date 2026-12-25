@@ -10,7 +10,7 @@
 
 Dites *mu* en traînant : c'est la vache. (*Mukaomai* / μυκάομαι) imite le cri des bœufs, comme notre « meugler ». Les poètes l'ont étendu à ce qui rend un son grave et long : des portes qui gémissent, un bouclier que frappe la lance, un tambour.
 
-L'Apocalypse le donne au lion. Un **malʾākh** puissant pose un pied sur la mer et l'autre sur la **ʾèřèts**, « *et il cria d'une voix forte, comme un lion* mukatai » (*Apocalypse* 10:3). On traduit « rugit ». Le verbe, lui, vient de l'étable. Sept tonnerres parlent aussitôt après.
+L'Apocalypse le donne au lion. Un **malʾākh** puissant pose un pied sur la mer et l'autre sur l'**ʾèřèts**, « *et il cria d'une voix forte, comme un lion* mukatai » (*Apocalypse* 10:3). On traduit « rugit ». Le verbe, lui, vient de l'étable. Sept tonnerres parlent aussitôt après.
 
 ## D'où nous le savons
 

@@ -12,7 +12,7 @@
 
 Notre mot « apologie » en vient, mais il a glissé vers l'éloge. En grec, ==il faut d'abord que quelqu'un accuse ou questionne==.
 
-[[Festos|Fēstos]] en fait un droit. Chez les Romains, dit-il, on ne livre personne avant que l'accusé ait eu ses accusateurs en face de lui et qu'il ait reçu « *l'occasion d'une* apologias *sur ce qu'on lui reproche* » (*Actes* 25:16).
+[[Festos|Fēstos]] en fait un droit. À [[Rome|Rōmē]], dit-il, on ne livre personne avant que l'accusé ait eu ses accusateurs en face de lui et qu'il ait reçu « *l'occasion d'une* apologias *sur ce qu'on lui reproche* » (*Actes* 25:16).
 
 ### Hors du tribunal
 

@@ -11,7 +11,7 @@
 
 ## Ce que le mot dit
 
-Des hommes âgés siègent ensemble et décident pour tous. Les Grecs appelaient ce conseil la (*gerousia* / γερουσία), de *gerōn*, le vieil homme. Ils ont donné ce nom au sénat de Rome aussi.
+Des hommes âgés siègent ensemble et décident pour tous. Les Grecs appelaient ce conseil la (*gerousia* / γερουσία), de *gerōn*, le vieil homme. Ils ont donné ce nom au sénat de [[Rome|Rōmē]] aussi.
 
 À [[Yerushalayim|Yəřūshālayim]], le **kohén gādōl** et les siens convoquent « *le Sanhédrin et toute la* gerousian *des fils* d'[[Yisraʾel|Yisřāʾél]] » et envoient chercher les **shəlīḥīm** à la prison (*Actes* 5:21). Le grec met « et » entre les deux noms, mais les dictionnaires y voient une seule assemblée, dite de deux façons.
 

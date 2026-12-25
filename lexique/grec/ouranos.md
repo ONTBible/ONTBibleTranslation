@@ -12,7 +12,7 @@
 
 ### Ce qu'on voit en levant les yeux
 
-« *Le soir venu, vous dites : Beau temps, car l'*ouranos *est rouge* » (*Matthieu* 16:2). L'(*ouranos* / οὐρανός) est d'abord ce que chacun voit au-dessus de lui. Les oiseaux y volent, les nuages y passent, les étoiles y tiennent. Les Grecs l'imaginaient comme une voûte, et donnaient le même nom à un plafond arrondi et au palais de la bouche.
+« *Le soir venu, vous dites : Beau temps, car l'*ouranos *est rouge* » (*Matthieu* 16:2). L'(*ouranos* / οὐρανός) est d'abord ce que chacun voit au-dessus de lui. Les oiseaux y volent, les nuages y passent, les étoiles y tiennent. Les Grecs l'imaginaient comme une voûte, et donnaient le même nom à un plafond arrondi et au palais de la bouche. Le verset cité est discuté : Westcott et Hort, des éditeurs du texte grec, le mettent entre crochets.
 
 ### Sous le grec, le **shāmayim**
 

@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-« *Armez-vous, vous aussi, de la même* ennoian » (*1 Pierre* 4:1). L'arme est une pensée. L'Oint a souffert dans la **bāsāř**, dit la lettre ; que chacun prenne en lui la même manière de voir les choses.
+« *Armez-vous, vous aussi, de la même* ennoian » (*1 Pierre* 4:1). L'arme est une pensée. L'Oint a souffert dans le **bāsāř**, dit la lettre ; que chacun prenne en lui la même manière de voir les choses.
 
 Le mot (*ennoia* / ἔννοια) contient (*nous* / νοῦς), l'intelligence. Les Grecs l'emploient pour l'idée que l'on se fait d'une chose, par différence avec ce que l'on en perçoit par les sens. Il désigne aussi l'intention : ce que l'on a en tête de faire.
 

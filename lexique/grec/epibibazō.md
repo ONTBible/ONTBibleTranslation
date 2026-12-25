@@ -8,7 +8,7 @@
 
 Il y a ceux qui montent tout seuls, et ceux qu'on fait monter. (*epibibazō* / ἐπιβιβάζω), c'est installer quelqu'un sur une bête. L'action vient d'un autre.
 
-Un Samaritain trouve un homme laissé à demi mort par des brigands. Il bande ses plaies, « *puis,* epibibasas-*le sur sa propre bête, il le conduisit à une auberge et prit soin de lui* » (*Luc* 10:34).
+Un homme de [[Shomron|Shoməřōn]] trouve un homme laissé à demi mort par des brigands. Il bande ses plaies, « *puis,* epibibasas-*le sur sa propre bête, il le conduisit à une auberge et prit soin de lui* » (*Luc* 10:34).
 
 Des disciples jettent leurs vêtements sur un ânon, « *et* epebibasan [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Luc* 19:35).
 

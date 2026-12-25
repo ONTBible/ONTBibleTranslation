@@ -10,7 +10,7 @@
 
 Le verbe *froneō* dit une pensée qui penche d'un côté. Le (*fronēma* / φρόνημα) est ce qu'elle a produit : l'intention, le dessein, le parti pris. En grec, le mot peut être flatteur, et c'est la fierté d'un homme décidé. Il peut aussi blâmer, et c'est l'arrogance.
 
-Dans le Nouveau Testament, ses quatre emplois tiennent dans un seul chapitre. [[Shaʾul-de-Tarsos|Shāʾūl]] y met deux *fronēmata* face à face : « *le* fronēma *de la* **bāsāř**, *c'est la mort ; le* fronēma *de la* **Řūaḥ**, *c'est la vie et le* **shālōm** » (*Romains* 8:6). Le premier, dit-il ensuite, est hostile à **ʾĔlohīm** et ne se range pas sous sa *Tōřāh* (*Romains* 8:7).
+Dans le Nouveau Testament, ses quatre emplois tiennent dans un seul chapitre. [[Shaʾul-de-Tarsos|Shāʾūl]] y met deux *fronēmata* face à face : « *le* fronēma *du* **bāsāř**, *c'est la mort ; le* fronēma *de la* **Řūaḥ**, *c'est la vie et le* **shālōm** » (*Romains* 8:6). Le premier, dit-il ensuite, est hostile à **ʾĔlohīm** et ne se range pas sous sa *Tōřāh* (*Romains* 8:7).
 
 Le mot revient plus loin, dans une phrase sur la prière. Nous ne savons pas que demander. La **Řūaḥ** intercède alors par des gémissements, et « *celui qui sonde les* **lév** *sait quel est le* fronēma *de la* **Řūaḥ** » (*Romains* 8:27).
 

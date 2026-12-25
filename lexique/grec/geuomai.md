@@ -20,7 +20,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, les six emplois
 
 ### Goûter la mort
 
-« *Certains de ceux qui se tiennent ici ne* geusōntai *pas la mort avant d'avoir vu le Fils de l'homme venir dans son règne* » (*Matthieu* 16:28). Goûter la mort, c'est mourir soi-même, en faire l'expérience. Les Grecs disaient déjà goûter à la peine, à la liberté, au pouvoir. Le Talmud, plus tardif, connaît aussi le « goût de la mort ».
+« *Certains de ceux qui se tiennent ici ne* geusōntai *pas la mort avant d'avoir vu le fils de l'homme venir dans son règne* » (*Matthieu* 16:28). Goûter la mort, c'est mourir soi-même, en faire l'expérience. Les Grecs disaient déjà goûter à la peine, à la liberté, au pouvoir. Le Talmud, plus tardif, connaît aussi le « goût de la mort ».
 
 ## D'où nous le savons
 

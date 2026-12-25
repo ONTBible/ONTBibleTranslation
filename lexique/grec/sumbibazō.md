@@ -13,7 +13,7 @@ On rapproche deux morceaux et on les fait tenir. (*Sumbibazō* / συμβιβά�
 
 Le corps d'abord. Il grandit, « *ajusté et* sumbibazomenon *par toute jointure* » (*Éphésiens* 4:16). Les Colossiens doivent être eux aussi « sumbibasthentes *dans l'amour* » (*Colossiens* 2:2).
 
-La pensée ensuite. ==On met les faits bout à bout, et une conclusion apparaît.== [[Shaʾul-de-Tarsos|Shāʾūl]] a vu la nuit un Macédonien qui l'appelle ; ses compagnons et lui partent, « sumbibazontes *que* **ʾĔlohīm** *nous avait appelés* » (*Actes* 16:10). À [[Dammeseq|Dammèsèq]], il confond ses adversaires en « sumbibazōn », en démontrant, que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est l'Oint (*Actes* 9:22).
+La pensée ensuite. ==On met les faits bout à bout, et une conclusion apparaît.== [[Shaʾul-de-Tarsos|Shāʾūl]] a vu la nuit un homme de [[Makedonia]] qui l'appelle ; ses compagnons et lui partent, « sumbibazontes *que* **ʾĔlohīm** *nous avait appelés* » (*Actes* 16:10). À [[Dammeseq|Dammèsèq]], il confond ses adversaires en « sumbibazōn », en démontrant, que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est l'Oint (*Actes* 9:22).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le verbe veut dire « instruire ». C'est ce sens que garde [[Shaʾul-de-Tarsos|Shāʾūl]] quand il cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Qui a connu la pensée de* **YHWH**, *pour le* sumbibasei *?* » (*1 Corinthiens* 2:16).
 

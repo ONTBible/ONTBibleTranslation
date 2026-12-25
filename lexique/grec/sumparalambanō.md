@@ -12,7 +12,7 @@
 
 On part, et l'on prend quelqu'un avec soi. (*sumparalambanō* / συμπαραλαμβάνω) dit ce choix d'un compagnon. Chez les Grecs, on « prend avec » un associé, un conseiller, un ami dont on veut l'avis.
 
-Trois emplois sur quatre concernent le même homme, [[Markos|Yōḥānān]] surnommé [[Markos|Mařqūs]]. [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] l'emmènent une première fois, « sumparalabontes [[Markos|Yōḥānān]], *celui qu'on surnomme* [[Markos|Mařqūs]] » (*Actes* 12:25). Plus tard, ils veulent repartir. [[Barnabas]] veut le prendre encore. [[Shaʾul-de-Tarsos|Shāʾūl]] juge que celui qui les a quittés en Pamphylie, il ne faut pas « sumparalambanein *celui-là* » (*Actes* 15:38).
+Trois emplois sur quatre concernent le même homme, [[Markos|Yōḥānān]] surnommé [[Markos|Mařqūs]]. [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] l'emmènent une première fois, « sumparalabontes [[Markos|Yōḥānān]], *celui qu'on surnomme* [[Markos|Mařqūs]] » (*Actes* 12:25). Plus tard, ils veulent repartir. [[Barnabas]] veut le prendre encore. [[Shaʾul-de-Tarsos|Shāʾūl]] juge que celui qui les a quittés en [[Pamfulia]], il ne faut pas « sumparalambanein *celui-là* » (*Actes* 15:38).
 
 Le verset suivant raconte la suite : les deux hommes se séparent. [[Barnabas]] s'embarque avec [[Markos|Mařqūs]].
 

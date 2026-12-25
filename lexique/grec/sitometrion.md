@@ -12,7 +12,7 @@
 
 *Sitos*, le blé ; *metron*, la mesure. Le (*sitometrion* / σιτομέτριον) est la part de nourriture mesurée pour chacun, la ration.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande quel est l'intendant digne de confiance, celui que le maître établira sur ses gens « *pour donner au bon moment le* sitometrion » (*Luc* 12:42). Le mot est de grec récent. Les Athéniens d'autrefois disaient la chose en deux mots : mesurer le *sitos*.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande quel est l'intendant digne de confiance, celui que le maître établira sur ses gens « *pour donner au bon moment le* sitometrion » (*Luc* 12:42). Le mot est de grec récent. À [[Athenai|Athēnai]], autrefois, on disait la chose en deux mots : mesurer le *sitos*.
 
 La Septante, la traduction grecque de la Bible hébraïque, a le verbe de la même famille quand [[Yosef-fils-de-Yaʿaqov|Yōséf]] nourrit la maison de son père (*Genèse* 47:12).
 

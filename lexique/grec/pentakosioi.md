@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-À Athènes, *hoi pentakosioi*, « les Cinq Cents », étaient un conseil. Le nombre suffisait à le nommer. (*pentakosioi* / πεντακόσιοι) veut dire cinq cents, en un seul mot. L'hébreu en met deux, « cinq » et « centaines » : ainsi *ḥămésh méʾōth* pour des hommes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:42).
+À [[Athenai|Athēnai]], *hoi pentakosioi*, « les Cinq Cents », étaient un conseil. Le nombre suffisait à le nommer. (*pentakosioi* / πεντακόσιοι) veut dire cinq cents, en un seul mot. L'hébreu en met deux, « cinq » et « centaines » : ainsi *ḥămésh méʾōth* pour des hommes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:42).
 
 Le mot sert deux fois ici. La première est ==une dette==. Un prêteur a deux débiteurs : « *l'un devait* pentakosia *deniers, l'autre cinquante* » (*Luc* 7:41). Aucun ne peut payer, et il remet la somme aux deux. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande lequel l'aimera le plus.
 

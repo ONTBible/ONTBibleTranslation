@@ -10,7 +10,7 @@
 
 Un objet, un autel : tout ce que des gens vénèrent. Le mot (*sebasma* / σέβασμα) nomme la chose qui reçoit la vénération, non le geste de celui qui vénère.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie debout devant les Athéniens. Il a parcouru leur ville, « *regardant vos* sebasmata », et il y a trouvé un autel avec ces mots : « *À un* **ʾĕlohīm** *inconnu* » (*Actes* 17:23). Le mot désigne ce que ces gens honorent. Il ne dit pas s'ils ont raison.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie debout devant les gens d'[[Athenai|Athēnai]]. Il a parcouru leur ville, « *regardant vos* sebasmata », et il y a trouvé un autel avec ces mots : « *À un* **ʾĕlohīm** *inconnu* » (*Actes* 17:23). Le mot désigne ce que ces gens honorent. Il ne dit pas s'ils ont raison.
 
 L'autre emploi parle d'un homme qui s'oppose et s'élève au-dessus de « *tout ce qui est appelé* **ʾĕlohīm** *ou* sebasma », et qui va s'asseoir dans le Temple en se montrant lui-même comme **ʾĔlohīm** (*2 Thessaloniciens* 2:4).
 

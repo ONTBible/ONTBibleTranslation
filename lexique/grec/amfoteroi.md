@@ -22,7 +22,7 @@ La lettre aux Éphésiens parle des **gōyim** et d'[[Yisraʾel|Yisřāʾél]], 
 
 ### Quand ils sont plus de deux
 
-Le grec tardif étend parfois le mot à plusieurs : « tous ensemble ». En *Actes* 23:8, on vient de nommer trois choses, le relèvement des morts, le **malʾākh** et la **řūaḥ**, et les Pharisiens admettent *ta amfotera*.
+Le grec tardif étend parfois le mot à plusieurs : « tous ensemble ». En *Actes* 23:8, on vient de nommer trois choses, le relèvement des morts, le **malʾākh** et la **řūaḥ**, et les [[Farisaioi|Pəřūshīm]] admettent *ta amfotera*.
 
 En *Actes* 19:16, un homme se jette sur les fils de [[Skeuas]] et maîtrise les *amfoteroi*. Ils étaient sept, deux versets plus haut. Faut-il lire « tous », ou bien deux seulement étaient-ils là ? Le récit ne le précise pas.
 

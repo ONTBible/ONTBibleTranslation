@@ -8,7 +8,7 @@
 
 Un trait lancé arrive jusqu'à sa cible. Un son entre par les oreilles et va jusqu'à la **nèfèsh**. Pour les deux, le grec a (*diikneomai* / διϊκνέομαι) : traverser et atteindre.
 
-La lettre aux Hébreux le dit du **dāvāř** d'**ʾĔlohīm**, plus tranchant qu'une épée à deux tranchants, « *et* diiknoumenos *jusqu'au partage de la* **nèfèsh** *et de la* **řūaḥ**, *des jointures et des moelles* » (*Hébreux* 4:12). Dans la Septante, le verbe décrit une pièce de bois : la barre du milieu, qui traverse les planches du sanctuaire d'un bout à l'autre (*Exode* 26:28).
+La lettre aux Hébreux le dit du **Dāvāř** d'**ʾĔlohīm**, plus tranchant qu'une épée à deux tranchants, « *et* diiknoumenos *jusqu'au partage de la* **nèfèsh** *et de la* **řūaḥ**, *des jointures et des moelles* » (*Hébreux* 4:12). Dans la Septante, le verbe décrit une pièce de bois : la barre du milieu, qui traverse les planches du sanctuaire d'un bout à l'autre (*Exode* 26:28).
 
 ## D'où nous le savons
 

@@ -16,7 +16,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie le plus so
 
 ### L'ami du roi
 
-À la cour des rois grecs d'Égypte, « ami du roi » était un titre. L'écho s'entend devant [[Pilatos]] : « *Si tu relâches cet homme, tu n'es pas* filos *de Kaisar* » (*Jean* 19:12). C'est une menace.
+À la cour des rois grecs de [[Mitsrayim|Mitsřayim]], « ami du roi » était un titre. L'écho s'entend devant [[Pilatos]] : « *Si tu relâches cet homme, tu n'es pas* filos *de* Kaisar » (*Jean* 19:12). C'est une menace.
 
 Une lettre rappelle qu'[[ʾAvraham|ʾAvřāhām]] « *fut appelé* filos d'**ʾĔlohīm** » (*Jacques* 2:23). En *Ésaïe* 41:8, **YHWH** l'appelle déjà *ʾohăvī* (אֹהֲבִי), « celui qui m'aime ».
 

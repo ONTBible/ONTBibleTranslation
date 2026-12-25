@@ -11,7 +11,7 @@
 
 ### La mer, et le lac
 
-« *Passant le long de la* thalassa *de* [[Galil|Gālīl]], *il vit* [[Kefaʾ|Shimʿōn]] *et* [[Andreas]] […] *qui jetaient le filet dans la* thalassa » (*Marc* 1:16). C'est un lac, avec ses barques et ses pêcheurs. Le grec dispose pourtant d'un mot pour « lac », *limnē*, et *Luc* 5:1 s'en sert pour cette même eau. Les trois fois où il écrit (*thalassa* / θάλασσα), ce n'est pas pour nommer ce lac.
+« *Passant le long de la* thalassan *de* [[Galil|Gālīl]], *il vit* [[Kefaʾ|Shimʿōn]] *et* [[Andreas]] […] *qui jetaient le filet dans la* thalassē » (*Marc* 1:16). C'est un lac, avec ses barques et ses pêcheurs. Le grec dispose pourtant d'un mot pour « lac », *limnē*, et *Luc* 5:1 s'en sert pour cette même eau. Les trois fois où il écrit (*thalassa* / θάλασσα), ce n'est pas pour nommer ce lac.
 
 Derrière « la mer de [[Galil|Gālīl]] », il y a l'hébreu : (*yām* / יָם | *thalassa* / θάλασσα). Dans la Septante, la traduction grecque de la Bible hébraïque, 285 emplois comparés sur 326 rendent ce mot. ==*Yām* dit la mer, et il dit aussi le lac.==
 

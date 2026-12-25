@@ -21,7 +21,7 @@ Une jarre qui n'est pas percée, un bateau en bon état : le grec les dit (*hugi
 
 Six des onze emplois sont dans *Jean*, et tous parlent du même homme. Il est malade depuis trente-huit ans, couché près d'une piscine de [[Yerushalayim|Yəřūshālayim]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui demande : « *Veux-tu devenir* hugiēs *?* » (*Jean* 5:6). L'homme ne dit pas oui. Il répond qu'il n'a personne pour le porter dans l'eau.
 
-Cela se passe un *shabbāth*, et on le reproche à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il y revient plus tard : on circoncit bien ce jour-là, et vous m'en voulez « *parce que j'ai rendu un homme tout entier* hugiē *pendant le* shabbāth ? » (*Jean* 7:23).
+Cela se passe un *shabbāth*, et on le reproche à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il y revient plus tard : on circoncit bien ce jour-là, et vous m'en voulez « *parce que j'ai rendu un homme tout entier* hugiē *pendant le* *shabbāth* ? » (*Jean* 7:23).
 
 ### Une parole intacte
 

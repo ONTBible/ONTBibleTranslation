@@ -12,7 +12,7 @@
 
 Deux soldats servent dans la même armée. L'un est pour l'autre un (*sustratiōtēs* / συστρατιώτης), un compagnon d'armes.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] donne ce nom à deux hommes, et rien autour ne parle d'armée. [[Epafroditos]] est « *mon frère, mon compagnon de travail et mon* sustratiōtēs » (*Philippiens* 2:25). Il a été malade, tout près de la mort (*Philippiens* 2:27), et [[Shaʾul-de-Tarsos|Shāʾūl]] le renvoie chez lui. [[Arkhippos]] est « *notre* sustratiōtēs », dans l'adresse de la lettre à [[Filemon|Filēmōn]] (*Philémon* 1:2). De lui, cette lettre ne dit rien de plus.
+[[Shaʾul-de-Tarsos|Shāʾūl]] donne ce nom à deux hommes, et rien autour ne parle d'armée. [[Epafroditos]] est « *mon frère, mon compagnon de travail et mon* sustratiōtēn » (*Philippiens* 2:25). Il a été malade, tout près de la mort (*Philippiens* 2:27), et [[Shaʾul-de-Tarsos|Shāʾūl]] le renvoie chez lui. [[Arkhippos]] est « *notre* sustratiōtē », dans l'adresse de la lettre à [[Filemon|Filēmōn]] (*Philémon* 1:2). De lui, cette lettre ne dit rien de plus.
 
 ==Le mot vient des camps, et il est rangé ici à côté de « frère » et de « sœur ».==
 

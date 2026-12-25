@@ -20,7 +20,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu plac�
 
 ### Les deux bords
 
-Le mot marche souvent en couple avec son contraire, le juste. **ʾĔlohīm** « *fait pleuvoir sur les justes et sur les* adikoi » (*Matthieu* 5:45). [[Shaʾul-de-Tarsos|Shāʾūl]] attend que se relèvent « *les justes et les* adikoi » (*Actes* 24:15).
+Le mot marche souvent en couple avec son contraire, le **tsaddīq**. **ʾĔlohīm** « *fait pleuvoir sur les* **tsaddīqīm** *et sur les* adikoi » (*Matthieu* 5:45). [[Shaʾul-de-Tarsos|Shāʾūl]] attend que se relèvent « *les* **tsaddīqīm** *et les* adikoi » (*Actes* 24:15).
 
 Il ose aussi la question la plus rude : **ʾĔlohīm** serait-il *adikos*, lui qui fait venir la colère ? Il s'excuse aussitôt de parler « *à la manière d'un homme* » (*Romains* 3:5).
 

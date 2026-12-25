@@ -2,16 +2,15 @@
 
 ## Prononciation
 
-*É-xé-stin* — on appuie sur *É*.
+*É-xé-sti* — on appuie sur *É*.
 
 - *s* : toujours celui de « sac ».
-- *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
 ## Ce que le mot dit
 
 ### La voie est libre
 
-Des disciples arrachent des épis un jour de shabbat. Des [[Farisaioi|Pəřūshīm]] s'en plaignent à leur maître : ils font « *ce qu'il n'*exestin *pas de faire* » (*Matthieu* 12:2). Le verbe (*exesti* / ἔξεστι) n'a pas de personne pour sujet, comme notre « il faut ». Il dit que la chose est permise, ou simplement possible. Il est fait d'*ex*, « hors de », et du verbe « être ».
+Des disciples arrachent des épis un jour de *shabbāth*. Des [[Farisaioi|Pəřūshīm]] s'en plaignent à leur maître : ils font « *ce qu'il n'*exestin *pas de faire* » (*Matthieu* 12:2). Le verbe (*exesti* / ἔξεστι) n'a pas de personne pour sujet, comme notre « il faut ». Il dit que la chose est permise, ou simplement possible. Il est fait d'*ex*, « hors de », et du verbe « être ».
 
 « Il est légal » serait trop étroit. Le mot ne nomme pas la règle. Il dit seulement si l'on peut.
 
@@ -19,7 +18,7 @@ Des disciples arrachent des épis un jour de shabbat. Des [[Farisaioi|Pəřūsh�
 
 Dans les récits, on discute surtout de ce que la *Tōřāh* laisse faire. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] le dit à [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] : « *Il ne t'*exestin *pas d'avoir la* **ʾishshāh** *de ton frère* » (*Marc* 6:18).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] retourne la question devant un homme à la main desséchée : « Exestin, *le shabbat, de faire du bien ou de faire du mal, de sauver une* **nèfèsh** *ou de tuer ?* » On se tait (*Marc* 3:4).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] retourne la question devant un homme à la main desséchée : « Exestin, *le shabbāth, de faire du bien ou de faire du mal, de sauver une* **nèfèsh** *ou de tuer ?* » On se tait (*Marc* 3:4).
 
 ### D'autres maîtres
 

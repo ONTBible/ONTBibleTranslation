@@ -10,7 +10,7 @@
 
 On essuie une chose tout autour. La saleté qu'on en retire, et qu'on jette, c'est le (*peripsēma* / περίψημα).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] énumère ce que vivent les **shəlīḥīm** : la faim, les coups, les insultes. Il finit ainsi : « *nous sommes devenus comme les balayures du monde, le* peripsēma *de tous, jusqu'à présent* » (*1 Corinthiens* 4:13).
+[[Shaʾul-de-Tarsos|Shāʾūl]] énumère ce que vivent les **shəlīḥīm** : la faim, les coups, les insultes. Il finit ainsi : « *nous sommes devenus comme les balayures du monde, le* peripsēma *de tous, jusqu'à maintenant* » (*1 Corinthiens* 4:13).
 
 Le mot servait d'injure pour un homme de rien. On lui donne aussi parfois le sens de « bouc émissaire », celui qui porte le mal des autres. Le verset ne dit pas si [[Shaʾul-de-Tarsos|Shāʾūl]] y pense.
 

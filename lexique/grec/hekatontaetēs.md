@@ -13,7 +13,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le montre qui regarde les choses en face : « *sans faiblir dans la confiance, il considéra son propre corps, rendu comme mort, lui qui était à peu près* hekatontaetēs » (*Romains* 4:19).
 
-Selon Abbott-Smith, la Septante, la traduction grecque de la Bible hébraïque, a ce mot dans la *Genèse*, au moment où [[ʾAvraham|ʾAvřāhām]] rit. L'hébreu dit là « *fils de cent ans* » (*Genèse* 17:17).
+La Septante, la traduction grecque de la Bible hébraïque, a déjà ce mot dans la *Genèse*, au moment où [[ʾAvraham|ʾAvřāhām]] rit. L'hébreu dit là « *fils de cent ans* » (*Genèse* 17:17).
 
 ## D'où nous le savons
 

@@ -10,9 +10,9 @@ Une corde est tendue, et on lui donne du mou. (*Aniēmi* / ἀνίημι) dit ce
 
 Sur le bateau en perdition, les marins « *relâchent les attaches des gouvernails* » et tentent d'aller à la plage (*Actes* 27:40). Dans une prison, la terre tremble et « *les liens de tous* anethē », furent relâchés (*Actes* 16:26). On peut relâcher aussi une façon de parler : les maîtres doivent traiter leurs esclaves « *en laissant là la menace* » (*Éphésiens* 6:9).
 
-Quand la main qui tient quelqu'un se desserre, le mot devient « lâcher », « abandonner ». « *Je ne te* lâcherai *pas, je ne t'abandonnerai pas* » (*Hébreux* 13:5). La promesse est ancienne : **YHWH** la fait à [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], avec le verbe *řāfāh*, « se relâcher » (*Josué* 1:5).
+Quand la main qui tient quelqu'un se desserre, le mot devient « lâcher », « abandonner ». « *Je ne te* lâcherai *pas, je ne t'abandonnerai pas* » (*Hébreux* 13:5). La promesse est ancienne : **YHWH** la fait à [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], avec le verbe *řāfāh*, « se relâcher » (*Josué* 1:5). [[Mosheh|Moshèh]] l'avait déjà dite au peuple, et là, la Septante, la traduction grecque de la Bible hébraïque, emploie *aniēmi* (*Deutéronome* 31:6).
 
-C'est ce verbe hébreu qu'on trouve le plus souvent derrière *aniēmi* dans la Septante, la traduction grecque de la Bible hébraïque : (*řāfāh* / רָפָה | *aniēmi* / ἀνίημι), huit fois sur 23. ==Les deux langues voient une main qui s'ouvre.==
+C'est ce verbe hébreu qu'on y trouve le plus souvent derrière *aniēmi* : (*řāfāh* / רָפָה | *aniēmi* / ἀνίημι), huit fois sur 23. ==Les deux langues voient une main qui s'ouvre.==
 
 ## D'où nous le savons
 

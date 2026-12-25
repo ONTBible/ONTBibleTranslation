@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-On dresse un poteau, et l'on y élève un homme. Chez les auteurs grecs, (*anastauroō* / ἀνασταυρόω) veut dire empaler, puis, à l'époque romaine, mettre en croix. *Ana* y dit « en haut ».
+On dresse un poteau, et l'on y élève un homme. Ce poteau est le *stauros*, que nous appelons la croix. Chez les auteurs grecs, (*anastauroō* / ἀνασταυρόω) veut dire empaler, puis, à l'époque romaine, mettre en croix. *Ana* y dit « en haut ».
 
 Mais *ana* peut aussi dire « de nouveau ». La lettre aux Hébreux parle de gens qui ont goûté à la parole d'**ʾĔlohīm** et qui sont tombés : ils sont « *mettant en croix, pour leur compte, le Fils* d'**ʾĔlohīm**, *et l'exposant à la honte* » (*Hébreux* 6:6). On lit donc « mettre en croix » ou « remettre en croix ». La seconde lecture s'appuie sur la phrase, qui vient de dire « de nouveau » ; l'usage courant du verbe va vers la première.
 

@@ -18,7 +18,7 @@ Les Grecs en faisaient aussi un salut. *Hugiaine*, « porte-toi bien », se di
 
 ### Un souhait
 
-L'ancien écrit à [[Gaios-à-qui-ecrit-l-ancien|Gaios]] : « *je souhaite, en toutes choses, te voir réussir et* hugiainein, *comme ta* **nèfèsh** *réussit* » (*3 Jean* 1:2). Dans la Septante, la traduction grecque de la Bible hébraïque, un seul emploi a pu être comparé, et c'est aussi une salutation. [[Dawid|Dāwid]] fait dire à [[Naval|Nāvāl]] : « *toi,* **shālōm**, *et ta maison,* **shālōm** » (*1 Samuel* 25:6). Un seul verset ne suffit pas pour conclure.
+L'ancien écrit à [[Gaios-à-qui-ecrit-l-ancien|Gaios]] : « *je souhaite, en toutes choses, te voir réussir et* hugiainein, *comme ta* **nèfèsh** *réussit* » (*3 Jean* 1:2). La Septante, la traduction grecque de la Bible hébraïque, prend ce verbe là où l'hébreu parle de **shālōm**, dans des salutations. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] demande des nouvelles de [[Lavan|Lāvān]] : en hébreu, « *a-t-il* **shālōm** *?* », en grec, *hugiainei* (*Genèse* 29:6). [[Dawid|Dāwid]] fait dire à [[Naval|Nāvāl]] : « *toi,* **shālōm**, *et ta maison,* **shālōm** » (*1 Samuel* 25:6).
 
 ### Un enseignement en bonne santé
 

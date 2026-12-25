@@ -11,7 +11,7 @@
 
 « Naviguer sous » une île n'a rien d'une plongée. Le bateau longe la côte du côté où ==la terre arrête le vent==. C'est (*hupopleō* / ὑποπλέω), de *hupo*, « sous », et *pleō*, « naviguer ». Le français dit « passer sous le vent » d'une île.
 
-Les deux emplois sont dans le voyage qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, vers l'Italie. En quittant [[Tsidon|Tsīdon]], « *nous* hupepleusamen [[Kupros]], *parce que les vents étaient contraires* » (*Actes* 27:4). Plus loin, le vent les empêche encore d'avancer, et ils passent de même à l'abri de [[Krete|Krētē]], après bien des jours de lenteur (*Actes* 27:7).
+Les deux emplois sont dans le voyage qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, vers l'[[Italia]]. En quittant [[Tsidon|Tsīdon]], « *nous* hupepleusamen [[Kupros]], *parce que les vents étaient contraires* » (*Actes* 27:4). Plus loin, le vent les empêche encore d'avancer, et ils passent de même à l'abri de [[Krete|Krētē]], après bien des jours de lenteur (*Actes* 27:7).
 
 Le récit dit « nous » : celui qui raconte se met parmi les passagers.
 

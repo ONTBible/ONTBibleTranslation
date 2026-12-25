@@ -14,9 +14,9 @@ Celui qui coupe le blé mûr, c'est le (*theristēs* / θεριστής), le moi
 
 On ne le rencontre que dans une parabole de *Matthieu* et dans son explication. De la mauvaise herbe a poussé au milieu du blé. Le maître refuse qu'on l'arrache tout de suite : on déracinerait le blé avec elle. Il faut laisser grandir les deux ensemble.
 
-C'est au moment de la moisson qu'il donnera ses ordres : « *je dirai aux* theristai *: ramassez d'abord la mauvaise herbe, et liez-la en bottes pour la brûler ; quant au blé, rassemblez-le dans mon grenier* » (*Matthieu* 13:30). ==Le tri leur revient==, le moment venu.
+C'est au moment de la moisson qu'il donnera ses ordres : « *je dirai aux* theristais *: ramassez d'abord la mauvaise herbe, et liez-la en bottes pour la brûler ; quant au blé, rassemblez-le dans mon grenier* » (*Matthieu* 13:30). ==Le tri leur revient==, le moment venu.
 
-L'explication donne à chacun son identité : « *la moisson est l'achèvement de l'âge, et les* theristai *sont des* **malʾākhīm** » (*Matthieu* 13:39).
+L'explication donne à chacun son identité : « *la moisson, c'est l'achèvement de l'âge, et les* theristai *sont des* **malʾākhīm** » (*Matthieu* 13:39).
 
 ## D'où nous le savons
 

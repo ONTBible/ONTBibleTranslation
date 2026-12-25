@@ -12,7 +12,7 @@
 
 ### À portée
 
-Le mont des Oliviers est « engus *de* [[Yerushalayim|Yəřūshālayim]], *à un chemin de* shabbāth » (*Actes* 1:12). Le petit mot (*engus* / ἐγγύς) veut dire « près ». Il vaut pour le lieu, pour le temps, et chez les Grecs pour la parenté : le proche est aussi celui de la famille.
+Le [[Mont-des-Oliviers|mont des Oliviers]] est « engus *de* [[Yerushalayim|Yəřūshālayim]], *à un chemin de* *shabbāth* » (*Actes* 1:12). Le petit mot (*engus* / ἐγγύς) veut dire « près ». Il vaut pour le lieu, pour le temps, et chez les Grecs pour la parenté : le proche est aussi celui de la famille.
 
 *Jean* s'en sert plus que tout autre livre, onze fois sur trente, surtout pour situer un lieu ou annoncer une fête : « *la* Pèsaḥ *des* [[Ioudaioi|Yəhūdīm]] *était* engus » (*Jean* 2:13).
 

@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Un tournant du récit de Luc tient dans une phrase : « *comme s'accomplissaient les jours de son* analēmpsis, *il affermit son visage pour aller à* [[Yerushalayim|Yəřūshālayim]] » (*Luc* 9:51).
+Un tournant du récit de [[Loukas|Lūqās]] tient dans une phrase : « *comme s'accomplissaient les jours de son* analēmpsis, *il affermit son visage pour aller à* [[Yerushalayim|Yəřūshālayim]] » (*Luc* 9:51).
 
 L'(*analēmpsis* / ἀνάλημψις) est le fait de prendre, ou d'être pris. Les Grecs l'employaient pour un bras mis en écharpe, pour une vigne qu'on attache, pour des forces que l'on retrouve. Ici, quelqu'un est enlevé. Le verbe de la même famille dira, dans les *Actes*, que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est emporté vers le **shāmayim**.
 
-Luc écrit « *les jours* », au pluriel, ==comme si le départ commençait déjà avec la route==.
+[[Loukas|Lūqās]] écrit « *les jours* », au pluriel, ==comme si le départ commençait déjà avec la route==.
 
 ## D'où nous le savons
 

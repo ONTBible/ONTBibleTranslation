@@ -14,7 +14,7 @@ Un visage s'éclaire, une nouvelle réjouit : cela est (*hilaros* / ἱλαρό�
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] organise une collecte. Que chacun donne ce qu'il a décidé dans son **lév**, sans tristesse et sans contrainte, « *car c'est celui qui donne* hilaron *qu'aime* **ʾĔlohīm** » (*2 Corinthiens* 9:7).
 
-La phrase fait écho à une ligne de *Proverbes* 22:8 dans la Septante, la traduction grecque. L'hébreu de ce verset n'a pas cette ligne.
+La phrase fait écho à une ligne que la Septante, la traduction grecque, porte en *Proverbes* 22:8 : « *l'homme* hilaron *et qui donne,* **ʾĔlohīm** *le bénit* ». L'hébreu de ce verset n'a pas cette ligne.
 
 ## D'où nous le savons
 

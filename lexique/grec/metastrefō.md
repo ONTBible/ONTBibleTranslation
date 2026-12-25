@@ -11,7 +11,7 @@
 
 Un guerrier fait volte-face, pour affronter l'ennemi ou pour fuir. On retourne une accusation contre celui qui l'a lancée. Le verbe (*metastrefō* / μεταστρέφω) dit ce demi-tour, puis tout ce qui change du tout au tout.
 
-[[Kefaʾ|Kéfāʾ]] le prononce en citant [[Yoʾel|Yōʾél]] : « *le soleil* metastrafēsetai *en ténèbre, et la lune en sang* » (*Actes* 2:20). L'hébreu de ce verset (*Joël* 3:4) a le verbe *hāfakh* (הָפַךְ), « renverser ». Selon Abbott-Smith, c'est lui que la Septante, la traduction grecque de la Bible hébraïque, rend le plus souvent par *metastrefō*.
+[[Kefaʾ|Kéfāʾ]] le prononce en citant [[Yoʾel|Yōʾél]] : « *le soleil* metastrafēsetai *en ténèbre, et la lune en sang* » (*Actes* 2:20). L'hébreu de ce verset (*Joël* 3:4 (2:31)) a le verbe *hāfakh* (הָפַךְ), « renverser ». Selon Abbott-Smith, c'est lui que la Septante, la traduction grecque de la Bible hébraïque, rend le plus souvent par *metastrefō*.
 
 On peut aussi retourner une chose en mal, jusqu'à la fausser. Aux Galates, [[Shaʾul-de-Tarsos|Shāʾūl]] parle de gens qui les troublent « *et qui veulent* metastrepsai *la bonne nouvelle de l'Oint* » (*Galates* 1:7).
 

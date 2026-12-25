@@ -25,7 +25,7 @@ Dans la bouche de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], les deux ordres 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, *prōtos* répond d'ordinaire à (*řiʾshōn* / רִאשׁוֹן | *prōtos* / πρῶτος) : 95 emplois sur les 127 comparés. *Řiʾshōn* dit lui aussi « premier », « précédent », « chef ». Dix fois, l'hébreu a **ʾèḥād**, « un ».
 
-En hébreu, **YHWH** dit chez [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Je suis* řiʾshōn *et je suis dernier* » (*Ésaïe* 44:6). Dans l'*Apocalypse*, celui qui a été mort et qui vit pose la main sur le voyant tombé à ses pieds : « *Ne crains pas. Je suis le* prōtos *et le dernier* » (*Apocalypse* 1:17).
+En hébreu, **YHWH** dit chez [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Je suis* řiʾshōn *et je suis dernier* » (*Ésaïe* 44:6). La Septante y met *prōtos* pour *řiʾshōn*. Dans l'*Apocalypse*, celui qui a été mort et qui vit pose la main sur le voyant tombé à ses pieds : « *Ne crains pas. Je suis le* prōtos *et le dernier* » (*Apocalypse* 1:17).
 
 ### Les rangs retournés
 

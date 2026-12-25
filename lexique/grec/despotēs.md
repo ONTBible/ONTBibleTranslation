@@ -16,7 +16,7 @@ Quatre fois, il s'agit de maîtres ordinaires. Les domestiques doivent se soumet
 
 ### Quand on parle à ʾĔlohīm
 
-[[Shimʿon-le-tsaddiq|Shimʿōn, le tsaddīq]], tient l'enfant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans ses bras et parle à **ʾĔlohīm** : « *Maintenant tu laisses aller ton esclave,* despota, *selon ta parole, en* **shālōm** » (*Luc* 2:29). Les deux mots se répondent, l'esclave et son maître.
+[[Shimʿon-qui-attend-au-Temple|Shimʿōn, le tsaddīq]], tient l'enfant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans ses bras et parle à **ʾĔlohīm** : « *Maintenant tu laisses aller ton esclave,* despota, *selon ta parole, en* **shālōm** » (*Luc* 2:29). Les deux mots se répondent, l'esclave et son maître.
 
 Les disciples de [[Yerushalayim|Yəřūshālayim]] prient de même : « Despota, *toi qui as fait le* **shāmayim** *et la* **ʾèřèts** » (*Actes* 4:24). Et les égorgés, sous l'autel, crient : « *Jusqu'à quand, ô* despotēs […], *ne juges-tu pas ?* » (*Apocalypse* 6:10).
 

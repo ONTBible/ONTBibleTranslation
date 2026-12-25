@@ -14,7 +14,7 @@ Quelqu'un est prêt à agir, et il en a envie. La (*prothumia* / προθυμί�
 
 Les gens de [[Beroia]] reçoivent la parole « *avec toute* prothumia », et ils examinent chaque jour les Écritures pour voir « *s'il en était ainsi* » (*Actes* 17:11).
 
-Les quatre autres emplois sont dans une même affaire : une collecte que les Corinthiens ont voulue dès l'année d'avant, et qui n'est pas finie. [[Shaʾul-de-Tarsos|Shāʾūl]] leur demande que l'achèvement réponde à « *la* prothumia *du vouloir* » (*2 Corinthiens* 8:11). Il les rassure aussi : quand elle est là, elle est agréée « *selon ce que l'on a, non selon ce que l'on n'a pas* » (*2 Corinthiens* 8:12).
+Les quatre autres emplois sont dans une même affaire : une collecte que les gens de [[Korinthos]] ont voulue dès l'année d'avant, et qui n'est pas finie. [[Shaʾul-de-Tarsos|Shāʾūl]] leur demande que l'achèvement réponde à « *la* prothumia *du vouloir* » (*2 Corinthiens* 8:11). Il les rassure aussi : quand elle est là, elle est agréée « *selon ce que l'on a, non selon ce que l'on n'a pas* » (*2 Corinthiens* 8:12).
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Une province relève du Sénat de Rome. Un homme la gouverne à la place d'un consul. En latin, c'est le *proconsul*. En grec, c'est l'(*anthupatos* / ἀνθύπατος) : *anti*, « à la place de », et *hupatos*, « le plus haut », le nom grec du consul.
+Une province relève du Sénat de [[Rome|Rōmē]]. Un homme la gouverne à la place d'un consul. En latin, c'est le *proconsul*. En grec, c'est l'(*anthupatos* / ἀνθύπατος) : *anti*, « à la place de », et *hupatos*, « le plus haut », le nom grec du consul.
 
 Le mot ne paraît que dans les *Actes*. Deux hommes y portent ce titre. Le premier est [[Sergios-Paulos|Sergios Paulos]], sur l'île de [[Kupros]], « *homme intelligent* », qui fait venir [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] et veut entendre le **dāvāř** d'**ʾĔlohīm** (*Actes* 13:7). Le second est [[Gallion|Galliōn]], « anthupatou de l'[[Akhaia]] », devant qui l'on traîne [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 18:12).
 

@@ -19,11 +19,11 @@ C'est, presque sans exception, la (*bath* / בַּת | *thugatēr* / θυγάτ�
 
 ### Un nom qu'on donne
 
-Une femme malade a touché le manteau de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Elle n'est pas de sa famille, et il lui dit : « Thugatēr, *ta confiance t'a sauvée ; va en* **shālōm** » (*Marc* 5:34). Le grec classique ne parlait pas ainsi. L'hébreu, si : [[Boʿaz]] appelle [[Rut|Řūth]] « *ma* bath » (*Ruth* 2:8). Dans le récit de *Marc*, la phrase suivante annonce à un père que sa *thugatēr* est morte (*Marc* 5:35).
+Une femme malade a touché le manteau de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Rien ne dit qu'elle soit de sa famille, et il lui dit : « Thugatēr, *ta confiance t'a sauvée ; va en* **shālōm** » (*Marc* 5:34). Le grec classique ne parlait pas ainsi. L'hébreu, si : [[Boʿaz]] appelle [[Rut|Řūth]] « *ma* bath » (*Ruth* 2:8). Dans le récit de *Marc*, la phrase suivante annonce à un père que sa *thugatēr* est morte (*Marc* 5:35).
 
 ### La lignée et la ville
 
-==Une fille peut avoir un ancêtre pour père.== [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] est une « *des* thugaterōn d'[[ʾAharon|ʾAhăřon]] » (*Luc* 1:5). Une femme courbée, un jour de shabbat, est une *thugatēr* d'[[ʾAvraham|ʾAvřāhām]] (*Luc* 13:16).
+==Une fille peut avoir un ancêtre pour père.== [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] est une « *des* thugaterōn d'[[ʾAharon|ʾAhăřon]] » (*Luc* 1:5). Une femme courbée, un jour de *shabbāth*, est une *thugatēr* d'[[ʾAvraham|ʾAvřāhām]] (*Luc* 13:16).
 
 Une ville aussi porte ce nom : « *N'aie pas peur*, thugatēr [[Tsiyyon|Tsiyyōn]] ; *voici, ton roi vient* » (*Jean* 12:15). L'hébreu qui est dessous dit *bath* [[Tsiyyon|Tsiyyōn]] (*Zacharie* 9:9).
 

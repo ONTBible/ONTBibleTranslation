@@ -20,7 +20,7 @@ Le verbe peut avoir pour objet une personne. Un frère a manqué la cible envers
 
 ### Gagner un dommage
 
-Un navire est pris dans la tempête. [[Shaʾul-de-Tarsos|Shāʾūl]] dit aux hommes du bord qu'il fallait l'écouter, ne pas quitter [[Krete|Krētē]], « *et* kerdēsai *ce dommage et cette perte* » (*Actes* 27:21). En français, c'est absurde. ==En grec, « gagner » une perte peut vouloir dire se l'épargner.==
+Un navire est pris dans la tempête. [[Shaʾul-de-Tarsos|Shāʾūl]] dit aux hommes du bord qu'il fallait l'écouter, ne pas quitter [[Krete|Krētē]], « *et* kerdēsai *ce dommage et cette perte* » (*Actes* 27:21). En français, c'est absurde. ==En grec, « gagner » une perte peut vouloir dire se l'épargner.== D'autres exemples grecs ont le sens inverse, récolter un mal, et l'on peut hésiter.
 
 ## D'où nous le savons
 

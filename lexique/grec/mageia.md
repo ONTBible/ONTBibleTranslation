@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Le mot a d'abord nommé un savoir : l'enseignement des mages de Perse, celui que les Grecs rattachaient à Zoroastre. Puis il a glissé. La (*mageia* / μαγεία) est devenue ce que nous appelons la magie.
+Le mot a d'abord nommé un savoir : l'enseignement des mages de [[Paras|Pāřas]], celui que les Grecs rattachaient à Zoroastre. Puis il a glissé. La (*mageia* / μαγεία) est devenue ce que nous appelons la magie.
 
 Il paraît une fois, au pluriel. Dans une ville de [[Shomron|Shoməřōn]], [[Shimʿon-le-magicien|Shimʿōn]] a la foule pour lui : « *Ils s'attachaient à lui, parce que depuis longtemps il les avait stupéfaits par ses* mageiais » (*Actes* 8:11). Le récit ne décrit aucun de ces actes. Il n'en montre que l'effet.
 

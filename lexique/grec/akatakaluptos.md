@@ -11,7 +11,7 @@
 
 Une femme prie au milieu des autres, sans rien sur la tête. Sa tête est (*akatakaluptos* / ἀκατακάλυπτος), « non couverte » : *a-*, « sans », et *katakaluptō*, « couvrir ».
 
-Le mot ne paraît que dans une page de [[Shaʾul-de-Tarsos|Shāʾūl]] aux Corinthiens. L'homme qui prie la tête couverte fait honte à sa tête, dit-il, et la femme qui prie « *la tête* akatakaluptos » fait honte à la sienne (*1 Corinthiens* 11:5). Plus loin, il leur laisse la question : « *Jugez-en vous-mêmes : convient-il qu'une femme prie* **ʾĔlohīm** akatakaluptos *?* » (*1 Corinthiens* 11:13).
+Le mot ne paraît que dans une page de [[Shaʾul-de-Tarsos|Shāʾūl]] aux gens de [[Korinthos]]. L'homme qui prie la tête couverte fait honte à sa tête, dit-il, et la femme qui prie « *la tête* akatakaluptos » fait honte à la sienne (*1 Corinthiens* 11:5). Plus loin, il leur laisse la question : « *Jugez-en vous-mêmes : convient-il qu'une femme prie* **ʾĔlohīm** akatakaluptos *?* » (*1 Corinthiens* 11:13).
 
 On traduit souvent « sans voile ». Le grec est plus large : il ne nomme aucun tissu. Il dit seulement que ==rien ne couvre==. Et la page ne discute pas si une femme peut prier ou parler au nom d'**ʾĔlohīm** : elle le suppose.
 

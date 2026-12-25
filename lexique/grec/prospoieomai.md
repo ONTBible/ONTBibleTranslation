@@ -11,7 +11,7 @@
 
 Deux marcheurs approchent du village où ils vont. Un inconnu fait route avec eux depuis un moment. « *Et lui* prosepoiēsato *aller plus loin* » (*Luc* 24:28). Ils insistent, le jour baisse, et il entre avec eux. L'inconnu est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], qu'ils n'ont pas reconnu.
 
-Le verbe (*prospoieomai* / προσποιέομαι) veut dire « ajouter à soi », « s'attribuer ». On peut ainsi s'attacher des amis, ou réclamer ce qui n'est pas à soi. De là vient le sens qu'on lit ici : se donner l'air de, « faire comme si ». « Feindre » serait un peu dur. Rien ne dit qu'il serait resté si personne n'avait insisté.
+Le verbe (*prospoieomai* / προσποιέομαι) veut dire « ajouter à soi », « s'attribuer ». On peut ainsi s'attacher des amis, ou réclamer ce qui n'est pas à soi. De là vient le sens qu'on lit ici : se donner l'air de, « faire comme si ».
 
 ## D'où nous le savons
 

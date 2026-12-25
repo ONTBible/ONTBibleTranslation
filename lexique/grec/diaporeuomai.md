@@ -10,7 +10,7 @@
 
 Un aveugle est assis au bord de la route. Il entend « *une foule* diaporeuomenou » (*Luc* 18:36) et demande ce que c'est. Le verbe (*diaporeuomai* / διαπορεύομαι) joint *dia*, « à travers », et *poreuomai*, « faire route » : on passe par un endroit, et l'on continue.
 
-On passe ainsi à travers des champs de blé (*Luc* 6:1), de ville en ville (*Actes* 16:4). [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à ceux de [[Rome|Rōmē]] : « *j'espère vous voir* diaporeuomenos » (*Romains* 15:24), en passant, sur le chemin de l'Espagne.
+On passe ainsi à travers des champs de blé (*Luc* 6:1), de ville en ville (*Actes* 16:4). [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à ceux de [[Rome|Rōmē]] : « *j'espère vous voir* diaporeuomenos » (*Romains* 15:24), en passant, sur le chemin de la [[Spania]].
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 23 emplois ont été comparés. Deux verbes hébreux en couvrent dix-sept : *hālakh*, « aller, marcher », dix fois, et *ʿāvař*, « passer », sept fois. Le mot grec tient des deux : on marche, et l'on passe.
 

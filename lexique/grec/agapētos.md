@@ -25,7 +25,7 @@ La voix au-dessus de l'eau rappelle-t-elle ce fils-là ? Beaucoup le pensent. Le
 
 ### Le nom qu'on se donne
 
-Dans les lettres, le mot passe au pluriel et change de place. Il sert à appeler ceux à qui l'on écrit : « agapētoi, *aimons-nous les uns les autres* » (*1 Jean* 4:7). Les Grecs l'écrivaient aussi dans leurs lettres. L'usage est courant, et il garde du poids. [[Shaʾul-de-Tarsos|Shāʾūl]] parle aux Corinthiens « *comme à mes enfants* agapēta » (*1 Corinthiens* 4:14), et il vient de se moquer de leur orgueil.
+Dans les lettres, le mot passe au pluriel et change de place. Il sert à appeler ceux à qui l'on écrit : « agapētoi, *aimons-nous les uns les autres* » (*1 Jean* 4:7). Les Grecs l'écrivaient aussi dans leurs lettres. L'usage est courant, et il garde du poids. [[Shaʾul-de-Tarsos|Shāʾūl]] parle aux gens de [[Korinthos]] « *comme à mes enfants* agapēta » (*1 Corinthiens* 4:14), et il vient de se moquer de leur orgueil.
 
 Il renvoie aussi un esclave, [[Onesimos|Onēsimos]], à son maître [[Filemon|Filēmōn]], « *non plus comme un esclave, mais mieux qu'un esclave : un frère* agapētos » (*Philémon* 1:16). Le mot, ici, demande une autre place dans la maison.
 

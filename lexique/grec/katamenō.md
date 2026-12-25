@@ -8,7 +8,7 @@
 
 On ne passe pas, on demeure. (*katamenō* / καταμένω) renforce *menō*, « rester » : séjourner quelque part, y habiter, ou rester dans le même état.
 
-Il paraît une fois. Les disciples reviennent à [[Yerushalayim|Yəřūshālayim]] depuis le mont des Oliviers. « *Ils montèrent à la chambre haute où ils étaient* katamenontes » (*Actes* 1:13). Suivent onze noms, celui de [[Kefaʾ|Kéfāʾ]] en tête. La tournure du grec, « étaient demeurant », montre un séjour qui dure. Le mot ne dit pas depuis quand.
+Il paraît une fois. Les disciples reviennent à [[Yerushalayim|Yəřūshālayim]] depuis le [[Mont-des-Oliviers|mont des Oliviers]]. « *Ils montèrent à la chambre haute où ils étaient* katamenontes » (*Actes* 1:13). Suivent onze noms, celui de [[Kefaʾ|Kéfāʾ]] en tête. La tournure du grec, « étaient demeurant », montre un séjour qui dure. Le mot ne dit pas depuis quand.
 
 ## D'où nous le savons
 

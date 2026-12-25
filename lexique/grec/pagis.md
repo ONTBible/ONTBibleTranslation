@@ -15,7 +15,7 @@ La Septante, la traduction grecque de la Bible hébraïque, y met surtout (*pa�
 
 Le piège surprend. Prenez garde que ce jour-là ne fonde sur vous soudain, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *comme une* pagis » (*Luc* 21:35).
 
-Il peut aussi être là où l'on se croit chez soi. [[Shaʾul-de-Tarsos|Shāʾūl]] cite un psaume de [[Dawid|Dāwid]] : « *Que leur table devienne une* pagida » (*Romains* 11:9). L'hébreu de *Psaumes* 69:23 dit bien *paḥ*.
+Il peut aussi être là où l'on se croit chez soi. [[Shaʾul-de-Tarsos|Shāʾūl]] cite un psaume de [[Dawid|Dāwid]] : « *Que leur table devienne une* pagida » (*Romains* 11:9). L'hébreu de *Psaumes* 69:23 (69:22) dit bien *paḥ*.
 
 Trois autres emplois sont dans les lettres à [[Timoteos|Timotheos]]. Deux y parlent de la *pagis* du *diabolos*.
 

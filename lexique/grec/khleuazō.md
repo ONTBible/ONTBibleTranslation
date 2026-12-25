@@ -10,7 +10,7 @@
 
 Rire de quelqu'un, tourner sa parole en plaisanterie : c'est (*khleuazō* / χλευάζω), de *khleuē*, la moquerie.
 
-À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] parle debout au milieu de l'Aréopage. On l'écoute jusqu'à ce qu'il dise qu'un homme a été relevé d'entre les morts. « *Ayant entendu “résurrection des morts”, les uns* ekhleuazon, *les autres dirent : Nous t'entendrons là-dessus encore une fois* » (*Actes* 17:32). Le temps du verbe montre une moquerie qui dure. La seconde réponse est plus polie. Le récit ne dit pas si elle est un intérêt réel ou une façon de le congédier.
+À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] parle debout au milieu de l'[[Areios-Pagos|Areios Pagos]]. On l'écoute jusqu'à ce qu'il dise qu'un homme a été relevé d'entre les morts. « *Ayant entendu “résurrection des morts”, les uns* ekhleuazon, *les autres dirent : Nous t'entendrons là-dessus encore une fois* » (*Actes* 17:32). Le temps du verbe montre une moquerie qui dure. La seconde réponse est plus polie. Le récit ne dit pas si elle est un intérêt réel ou une façon de le congédier.
 
 ## D'où nous le savons
 

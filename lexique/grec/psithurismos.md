@@ -13,7 +13,7 @@
 
 Des mots passés de bouche à oreille, tout bas. Le (*psithurismos* / ψιθυρισμός) est un chuchotement. Le grec le dit aussi du sifflement d'un charmeur de serpents. Et parce qu'on baisse la voix pour dire du mal d'un absent, le mot désigne la calomnie qui circule en secret.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] craint d'en trouver à son retour chez les Corinthiens. Sa liste comprend « *médisances*, psithurismoi, *enflures, désordres* » (*2 Corinthiens* 12:20). Plus haut dans la même liste viennent la querelle, la jalousie et la colère.
+[[Shaʾul-de-Tarsos|Shāʾūl]] craint d'en trouver à son retour à [[Korinthos]]. Sa liste comprend « *médisances*, psithurismoi, *enflures, désordres* » (*2 Corinthiens* 12:20). Plus haut dans la même liste viennent la querelle, la jalousie et la colère.
 
 ## D'où nous le savons
 

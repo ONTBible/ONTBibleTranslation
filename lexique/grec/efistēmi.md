@@ -12,11 +12,11 @@
 
 La nuit, des bergers gardent leur troupeau. « *Un* **malʾākh** *du Seigneur* se tint près *d'eux* » (*Luc* 2:9). Le récit ne le montre pas en chemin. (*efistēmi* / ἐφίστημι), c'est se tenir sur, ou tout près : *epi*, « sur », et *histēmi*, « se tenir ». Le verbe saisit souvent l'instant où quelqu'un est là.
 
-Luc et les *Actes* ont dix-huit des vingt et un emplois. Un **malʾākh** se tient ainsi dans la prison de [[Kefaʾ|Kéfāʾ]] (*Actes* 12:7), et le Seigneur, une nuit, près de [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 23:11). [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], très âgée, s'approche à l'heure même où l'on présente l'enfant au Temple (*Luc* 2:38).
+*Luc* et les *Actes* ont dix-huit des vingt et un emplois. Un **malʾākh** se tient ainsi dans la prison de [[Kefaʾ|Kéfāʾ]] (*Actes* 12:7), et le Seigneur, une nuit, près de [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 23:11). [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], très âgée, s'approche à l'heure même où l'on présente l'enfant au Temple (*Luc* 2:38).
 
 ### Tomber sur quelqu'un
 
-L'arrivée peut être hostile. Des **kohănīm**, le chef de la garde du Temple et les Sadducéens surviennent pendant que [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] parlent au peuple (*Actes* 4:1). D'autres fondent sur [[Stefanos]] et l'emmènent (*Actes* 6:12).
+L'arrivée peut être hostile. Des **kohănīm**, le chef de la garde du Temple et les [[Saddoukaioi]] surviennent pendant que [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] parlent au peuple (*Actes* 4:1). D'autres fondent sur [[Stefanos]] et l'emmènent (*Actes* 6:12).
 
 Un malheur fait de même : quand les gens diront « **shālōm** *et sécurité, alors une ruine soudaine* fond sur *eux* » (*1 Thessaloniciens* 5:3).
 

@@ -10,7 +10,7 @@
 
 Des gens sont assis « *autour de lui*, kuklō ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promène son regard sur eux et dit : « *Voici ma mère et mes frères* » (*Marc* 3:34). Le mot (*kuklō* / κύκλῳ) veut dire « en cercle ». C'est une forme du nom *kuklos*, le cercle, d'où vient notre « cycle ». Elle s'est figée et sert d'adverbe : « autour », « à la ronde ».
 
-Le cercle n'est pas toujours bien rond. Les villages « kuklō » sont simplement ceux des environs (*Luc* 9:12). Et quand [[Shaʾul-de-Tarsos|Shāʾūl]] dit avoir annoncé la bonne nouvelle « *depuis* [[Yerushalayim|Yəřūshālayim]] *et* kuklō *jusqu'à l'Illyrie* » (*Romains* 15:19), on hésite : la région autour de la ville, ou un grand arc de cercle jusqu'à cette province.
+Le cercle n'est pas toujours bien rond. Les villages « kuklō » sont simplement ceux des environs (*Luc* 9:12). Et quand [[Shaʾul-de-Tarsos|Shāʾūl]] dit avoir annoncé la bonne nouvelle « *depuis* [[Yerushalayim|Yəřūshālayim]] *et* kuklō *jusqu'à* l'[[Illurikon]] » (*Romains* 15:19), on hésite : la région autour de la ville, ou un grand arc de cercle jusqu'à cette province.
 
 La Septante, la traduction grecque de la Bible hébraïque, en fait le mot courant pour (*sāvīv* / סָבִיב | *kuklō* / κύκλῳ), « autour » : 182 fois sur 192 emplois comparés.
 

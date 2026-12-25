@@ -11,7 +11,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] revient chez lui et enseigne dans la synagogue du lieu. L'endroit est sa (*patris* / πατρίς). Le mot vient de *patēr*, « père » : c'est ==l'endroit des pères==. « Patrie » nous fait penser à un pays entier. Le grec le dit aussi d'une simple ville, ou d'un village.
 
-Six des huit emplois parlent de cette visite. Le récit de Luc nomme la ville, [[Natsrat|Nātsəřath]], et y place cette parole : « *aucun* **nāvīʾ** *n'est bien reçu dans sa* patridi » (*Luc* 4:24).
+Six des huit emplois parlent de cette visite. Le récit de *Luc* nomme la ville, [[Natsrat|Nātsəřath]], et y place cette parole : « *aucun* **nāvīʾ** *n'est bien reçu dans sa* patridi » (*Luc* 4:24).
 
 La lettre aux Hébreux élargit le mot. Ceux dont elle parle ont reconnu qu'ils étaient étrangers et de passage sur la terre. « *Ceux qui parlent ainsi montrent qu'ils cherchent une* patrida » (*Hébreux* 11:14). Ils auraient pu retourner dans le pays d'où ils étaient sortis. Ils en désirent un meilleur, « *c'est-à-dire du* **shāmayim** » (*Hébreux* 11:16).
 

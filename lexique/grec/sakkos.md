@@ -10,7 +10,7 @@
 
 Un tissu rude, en poil, surtout de chèvre. On en fait un sac, un filtre à vin, un vêtement. En grec, l'étoffe et l'objet portent le même nom : (*sakkos* / σάκκος).
 
-Le mot a voyagé avec la chose. Il vient sans doute de Phénicie, et l'hébreu le connaît : (*saq* / שַׂק | *sakkos* / σάκκος). Dans la Septante, les 41 emplois comparés sont tous ce *saq*. C'est le sac où [[Yosef-fils-de-Yaʿaqov|Yōséf]] fait remettre l'argent de chacun de ses frères (*Genèse* 42:25). C'est aussi ce dont se couvre le **mèlèkh** de [[Ninweh|Nīnəwéh]] quand il quitte son manteau et s'assied sur la cendre (*Jonas* 3:6).
+Le mot a voyagé avec la chose. Il vient sans doute de [[Foinike|Foinikē]], et l'hébreu le connaît : (*saq* / שַׂק | *sakkos* / σάκκος). Dans la Septante, les 41 emplois comparés sont tous ce *saq*. C'est le sac où [[Yosef-fils-de-Yaʿaqov|Yōséf]] fait remettre l'argent de chacun de ses frères (*Genèse* 42:25). C'est aussi ce dont se couvre le **mèlèkh** de [[Ninweh|Nīnəwéh]] quand il quitte son manteau et s'assied sur la cendre (*Jonas* 3:6).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle comme ce récit. Devant les mêmes actes de puissance, dit-il, [[Tsor|Tsoř]] et [[Tsidon|Tsīdon]] auraient fait *metanoia* depuis longtemps, « *dans le* sakkos *et la cendre* » (*Matthieu* 11:21).
 

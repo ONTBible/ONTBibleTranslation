@@ -17,13 +17,13 @@ Le grec a pris le mot des [[Ioudaioi|Yəhūdīm]] : (*shabbāth* / שַׁבָּ�
 
 ### Un pluriel pour un seul jour
 
-« *Le jour des* sabbata » : le mot est au pluriel, et il s'agit d'un seul jour. Abbott-Smith l'explique par l'araméen *shabbātāʾ*, « le shabbāth ». Il finit en *-a*, comme un pluriel grec. On l'a pris pour un pluriel, et l'on en a tiré un singulier, *sabbaton*.
+« *Le jour des* sabbata » : le mot est au pluriel, et il s'agit d'un seul jour. Abbott-Smith l'explique par l'araméen *shabbātāʾ*, « le *shabbāth* ». Il finit en *-a*, comme un pluriel grec. On l'a pris pour un pluriel, et l'on en a tiré un singulier, *sabbaton*.
 
 ### Une semaine entière
 
-Le jour a donné son nom aux sept. Un homme prie et dit : « *je jeûne deux fois par* sabbaton » (*Luc* 18:12), c'est-à-dire par semaine. « *Le premier des* sabbata » est le lendemain du shabbāth, quand [[Miryam-de-Migdal|Miřyām]] vient au tombeau, « *alors qu'il fait encore sombre* » (*Jean* 20:1).
+Le jour a donné son nom aux sept. Un homme prie et dit : « *je jeûne deux fois par* sabbaton » (*Luc* 18:12), c'est-à-dire par semaine. « *Le premier des* sabbata » est le lendemain du *shabbāth*, quand [[Miryam-de-Migdal|Miřyām]] vient au tombeau, « *alors qu'il fait encore sombre* » (*Jean* 20:1).
 
-Même une distance se compte ainsi. Le mont des Oliviers est près de [[Yerushalayim|Yəřūshālayim]], à « *un chemin de* sabbaton » (*Actes* 1:12).
+Même une distance se compte ainsi. Le [[Mont-des-Oliviers|mont des Oliviers]] est près de [[Yerushalayim|Yəřūshālayim]], à « *un chemin de* sabbaton » (*Actes* 1:12).
 
 ### Ce qu'il est permis de faire
 

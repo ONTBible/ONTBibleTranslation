@@ -16,7 +16,7 @@ Est (*afthartos* / ἄφθαρτος) ce que le temps n'entame pas. Le mot march
 
 La première lettre de [[Kefaʾ|Kéfāʾ]] l'emploie trois fois : pour un héritage gardé dans les **shāmayim** (*1 Pierre* 1:4), pour une semence, celle de la parole vivante (*1 Pierre* 1:23), pour la parure d'une **řūaḥ** douce et tranquille (*1 Pierre* 3:4). L'or et les tresses, au verset d'avant, passent.
 
-Une courte fin de l'évangile de Marc, que l'édition byzantine n'a pas, le dit aussi de l'annonce portée au monde.
+Une courte fin de l'évangile de *Marc*, que l'édition byzantine n'a pas, le dit aussi de l'annonce portée au monde.
 
 ## D'où nous le savons
 

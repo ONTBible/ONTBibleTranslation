@@ -11,7 +11,7 @@
 
 On met deux choses côte à côte pour les comparer. Ou bien le regard passe à côté d'une chose et ne s'y arrête pas. Le verbe (*paratheōreō* / παραθεωρέω), de *theōreō*, regarder, a les deux sens.
 
-Les *Actes* l'emploient dans le second. Les disciples deviennent nombreux, et un murmure monte : ceux de langue grecque se plaignent des Hébreux, « *parce que leurs veuves* paretheōrounto *dans le service de chaque jour* » (*Actes* 6:1). Il s'agit de servir aux tables, précise la suite. Le verset ne dit pas si l'oubli était voulu.
+Les *Actes* l'emploient dans le second. Les disciples deviennent nombreux, et un murmure monte : les [[Hellenistai|Hellēnistai]], ceux qui parlent grec, se plaignent des [[Hebraioi|ʿIvřīm]], « *parce que leurs veuves* paretheōrounto *dans le service de chaque jour* » (*Actes* 6:1). Il s'agit de servir aux tables, précise la suite. Le verset ne dit pas si l'oubli était voulu.
 
 ## D'où nous le savons
 

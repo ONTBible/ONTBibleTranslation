@@ -12,7 +12,7 @@ Une armée avance par corps, et chaque corps a sa place. L'un de ces corps est u
 
 La Septante, la traduction grecque de la Bible hébraïque, le met surtout pour (*dègèl* / דֶּגֶל | *tagma* / τάγμα), la bannière près de laquelle chacun campe au désert (*Nombres* 2:2).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parle des morts qui reprendront vie, « *mais chacun dans son propre* tagma *: en prémices l'Oint, ensuite ceux de l'Oint, à sa venue* » (*1 Corinthiens* 15:23). On peut entendre des troupes qui passent l'une après l'autre, ou simplement un ordre à respecter.
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle des morts qui reprendront vie, « *mais chacun dans son propre* tagmati *: en prémices l'Oint, ensuite ceux de l'Oint, à sa venue* » (*1 Corinthiens* 15:23). On peut entendre des troupes qui passent l'une après l'autre, ou simplement un ordre à respecter.
 
 ## D'où nous le savons
 

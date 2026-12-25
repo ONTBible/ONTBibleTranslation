@@ -14,7 +14,7 @@ Le corps a beaucoup de membres, et le mal de l'un gagne les autres. [[Shaʾul-de
 
 Les Grecs s'en servaient déjà ainsi, pour un organe touché par le mal d'un autre, ou pour le corps qui ressent ce qui arrive à la **nèfèsh**. Plus largement, c'est ==être atteint par la même chose==. Le mot peut aussi vouloir dire que l'on compatit.
 
-Dans la lettre aux Romains, c'est avec l'Oint que l'on souffre. Nous sommes ses cohéritiers, écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « *si du moins nous* sumpaskhomen, *afin de recevoir aussi la* **kāvōd** *avec lui* » (*Romains* 8:17). La phrase grecque met trois fois « avec » : hériter avec, souffrir avec, recevoir la **kāvōd** avec.
+Dans la lettre aux Romains, c'est la souffrance de l'Oint que l'on partage. Nous sommes ses cohéritiers, écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « *si du moins nous* sumpaskhomen, *afin de recevoir aussi la* **kāvōd** *ensemble* » (*Romains* 8:17). La phrase grecque met trois fois « avec » : hériter avec, souffrir avec, recevoir la **kāvōd** avec.
 
 La lettre aux Corinthiens va de même jusqu'à la joie : si un membre est honoré, tous se réjouissent avec lui.
 

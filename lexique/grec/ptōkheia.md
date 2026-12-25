@@ -12,7 +12,7 @@ Mendier, n'avoir plus rien à soi : l'état du *ptōkhos*, le mendiant, s'appell
 
 Chacun de ses trois emplois est placé tout contre une richesse. Les assemblées de [[Makedonia]] sont dans une épreuve, et « *leur* ptōkheia *profonde a débordé dans la richesse de leur générosité* » (*2 Corinthiens* 8:2). [[Shaʾul-de-Tarsos|Shāʾūl]] pense alors à l'Oint, qui était riche : « *afin que vous, par sa* ptōkheia, *vous deveniez riches* » (*2 Corinthiens* 8:9).
 
-La lettre au **qāhāl** de Smyrne dit : « *Je connais ta détresse et ta* ptōkheian, *mais tu es riche* » (*Apocalypse* 2:9).
+La lettre au **qāhāl** de [[Smurna]] dit : « *Je connais ta détresse et ta* ptōkheian, *mais tu es riche* » (*Apocalypse* 2:9).
 
 ## D'où nous le savons
 

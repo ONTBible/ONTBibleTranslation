@@ -12,7 +12,7 @@ Un homme de cent ans environ attend un fils. Son corps est déjà comme mort, di
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] dit d'où elle lui vient : « *Je peux tout en celui qui* m'endunamounti » (*Philippiens* 4:13). La phrase d'avant parle de choses très simples : savoir être rassasié et avoir faim, être dans l'abondance et manquer.
 
-Le même verbe se dit comme un ordre : « endunamousthe *dans le Seigneur* » (*Éphésiens* 6:10). Le verset suivant demande de revêtir une armure. Or, quand la **Řūaḥ** de **YHWH** vient sur [[Gidʿon|Gidʿōn]], l'hébreu dit qu'elle le « revêtit » (*Juges* 6:34), et la Septante, la traduction grecque de la Bible hébraïque, y met notre verbe.
+Le même verbe se dit comme un ordre : « endunamousthe *dans le Seigneur* » (*Éphésiens* 6:10). Le verset suivant demande de revêtir une armure. Or, quand la **Řūaḥ** de **YHWH** vient sur [[Gidʿon|Gidʿōn]], l'hébreu dit qu'elle le « revêtit » (*Juges* 6:34), et la Septante, la traduction grecque de la Bible hébraïque, y met notre verbe, selon Abbott-Smith. Une autre édition y lit le verbe « revêtir ».
 
 ## D'où nous le savons
 

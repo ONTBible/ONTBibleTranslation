@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-[[Shimʿon-le-tsaddiq|Shimʿōn]] prend dans ses bras l'enfant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il dit à **ʾĔlohīm** : « *mes yeux ont vu ton* sōtērion » (*Luc* 2:30). L'adjectif (*sōtērios* / σωτήριος) veut dire « qui délivre ». Au neutre, avec l'article, il devient un nom : la délivrance.
+[[Shimʿon-qui-attend-au-Temple|Shimʿōn]] prend dans ses bras l'enfant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il dit à **ʾĔlohīm** : « *mes yeux ont vu ton* sōtērion » (*Luc* 2:30). L'adjectif (*sōtērios* / σωτήριος) veut dire « qui délivre ». Au neutre, avec l'article, il devient un nom : la délivrance.
 
 La Septante, la traduction grecque de la Bible hébraïque, lui a donné un emploi surprenant. Sur 70 emplois comparés, 47 rendent (*shèlèm* / שֶׁלֶם | *sōtērios* / σωτήριος), l'une des offrandes, qu'on appelle en français « offrande de paix ». Les Grecs avaient un usage voisin : *ta sōtēria*, au pluriel, étaient les offrandes qu'on faisait pour remercier d'avoir été délivré.
 

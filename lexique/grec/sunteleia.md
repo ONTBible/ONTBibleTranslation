@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-À Athènes, des citoyens se mettent à plusieurs pour payer une dépense publique : cette contribution commune s'appelle (*sunteleia* / συντέλεια). Plus tard, le mot dit surtout l'achèvement, le moment où une chose arrive à son terme.
+À [[Athenai|Athēnai]], des citoyens se mettent à plusieurs pour payer une dépense publique : cette contribution commune s'appelle (*sunteleia* / συντέλεια). Plus tard, le mot dit surtout l'achèvement, le moment où une chose arrive à son terme.
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie d'abord pour (*qéts* / קֵץ | *sunteleia* / συντέλεια), « la fin » : neuf fois sur vingt-neuf, avec des exemples dans *Daniel*. Ce livre se termine en hébreu sur cette expression : « *à la fin des jours* » (*Daniel* 12:13).
 

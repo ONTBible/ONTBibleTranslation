@@ -13,7 +13,7 @@
 
 Un homme entre, un anneau d'or au doigt. Le grec dit tout cela d'un seul adjectif, (*khrusodaktulios* / χρυσοδακτύλιος), fait de *khrusos*, l'or, et de *daktulios*, l'anneau.
 
-La lettre de Jacques place cet homme dans une *sunagōgē*, une assemblée : « *un homme* khrusodaktulios, *en habit éclatant* » (*Jacques* 2:2). Un pauvre entre aussi, en habit sale. Au premier, on offre une bonne place. Au second, on dit de rester debout, ou de s'asseoir près du marchepied (*Jacques* 2:3).
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] place cet homme dans une *sunagōgē*, une assemblée : « *un homme* khrusodaktulios, *en habit éclatant* » (*Jacques* 2:2). Un pauvre entre aussi, en habit sale. Au premier, on offre une bonne place. Au second, on dit de rester debout, ou de s'asseoir près du marchepied (*Jacques* 2:3).
 
 Le verset ne dit pas « riche » : il montre l'anneau et l'habit.
 

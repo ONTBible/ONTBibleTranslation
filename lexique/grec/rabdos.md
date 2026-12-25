@@ -23,9 +23,9 @@ La Septante, la traduction grecque de la Bible hébraïque, s'en sert surtout po
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envoie les Douze. Selon *Matthieu* 10:10 et *Luc* 9:3, ils ne doivent pas emporter de *rabdos*. Selon *Marc* 6:8, ils ne doivent rien prendre « *sinon une* rabdon *seulement* ». Les récits diffèrent.
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] mourant s'incline « *sur le haut de sa* rabdou » (*Hébreux* 11:21). L'hébreu de *Genèse* 47:31, avec les voyelles que nous lisons, dit « le lit », *mittāh*. Les consonnes sont les mêmes que celles de *mattèh*, le bâton.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] mourant s'incline « *sur le haut de sa* rabdou » (*Hébreux* 11:21). L'hébreu de *Genèse* 47:31, avec les voyelles que nous lisons, dit « le lit », *mittāh*. Les consonnes sont les mêmes que celles de *mattèh*, le bâton, et la Septante a déjà lu *rabdos*.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Corinthiens : « *Que voulez-vous ? Que je vienne chez vous avec une* rabdō, *ou avec amour […] ?* » (*1 Corinthiens* 4:21).
+[[Shaʾul-de-Tarsos|Shāʾūl]] demande aux gens de [[Korinthos]] : « *Que voulez-vous ? Que je vienne chez vous avec une* rabdō, *ou avec amour […] ?* » (*1 Corinthiens* 4:21).
 
 ## D'où nous le savons
 

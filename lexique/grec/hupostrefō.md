@@ -23,7 +23,7 @@ Dix lépreux sont purifiés en chemin. L'un d'eux voit qu'il est guéri. Il « 
 
 ### Le retour hébreu
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 9 emplois ont pu être comparés. Huit fois, l'hébreu a (*shūv* / שׁוּב | *hupostrefō* / ὑποστρέφω), revenir. C'est le verbe de la colombe qui rentre vers l'arche (*Genèse* 8:9). Mais *shūv* est très fréquent, et le grec le rend presque toujours par d'autres verbes.
+Dans la Septante, la traduction grecque de la Bible hébraïque, 9 emplois ont pu être comparés. Huit fois, l'hébreu a (*shūv* / שׁוּב | *hupostrefō* / ὑποστρέφω), revenir. C'est le verbe hébreu de la colombe qui rentre vers l'arche (*Genèse* 8:9). Mais *shūv* est très fréquent, et le grec le rend presque toujours par d'autres verbes.
 
 On peut aussi revenir du mauvais côté. Une lettre parle de ceux qui ont connu la voie de la **tsədāqāh** : mieux valait ne pas la connaître que « hupostrepsai *loin du commandement* **qādōsh** *qui leur avait été transmis* » (*2 Pierre* 2:21).
 

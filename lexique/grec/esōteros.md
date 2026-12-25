@@ -13,7 +13,7 @@ Dedans, puis plus loin encore dedans : (*esōteros* / ἐσώτερος) est le 
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie 18 fois sur 27 pour (*pənīmī* / פְּנִימִי | *esōteros* / ἐσώτερος), « intérieur ». C'est le mot de la cour du roi où l'on n'entre pas sans être appelé, sous peine de mort, sauf si le roi tend son sceptre d'or (*Esther* 4:11).
 
-Dans la lettre aux Hébreux, l'espérance est une ancre qui entre « *dans l'*esōteron *du voile* » (*Hébreux* 6:19). La *Tōřāh* nomme déjà ce lieu, derrière le rideau : [[ʾAharon|ʾAhăřon]] ne doit pas y venir à tout moment (*Lévitique* 16:2).
+Dans la lettre aux Hébreux, l'espérance est une ancre qui entre « *dans l'*esōteron *du voile* » (*Hébreux* 6:19). La *Tōřāh* nomme déjà ce lieu, derrière le rideau : [[ʾAharon|ʾAhăřon]] ne doit pas y venir à tout moment (*Lévitique* 16:2). La Septante y a la même tournure : *esōteron* du voile.
 
 ## D'où nous le savons
 

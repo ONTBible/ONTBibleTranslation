@@ -13,7 +13,7 @@
 
 Le lanceur envoie son trait plus loin que la marque. De ce verbe, *huperballō*, le grec a tiré un adverbe : (*huperballontōs* / ὑπερβαλλόντως), « en dépassant », donc au-delà de la mesure.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] se compare à d'autres, qui se disent serviteurs de l'Oint. Il avertit qu'il parle comme un homme qui déraisonne, puis il compte : « *dans les peines, davantage ; dans les prisons, davantage ; dans les coups,* huperballontōs ; *dans des morts, souvent* » (*2 Corinthiens* 11:23). Les deux premiers mots comparent. ==Pour les coups, il ne compare plus.==
+[[Shaʾul-de-Tarsos|Shāʾūl]] se compare à d'autres, qui se disent serviteurs de l'Oint. Il avertit qu'il parle comme un homme qui déraisonne, puis il compte : « *dans les peines, davantage ; dans les prisons, davantage ; dans les coups,* huperballontōs ; *dans des morts, souvent* » (*2 Corinthiens* 11:23). Les deux premiers mots comparent. « Dans des morts », c'est-à-dire en danger de mort. ==Pour les coups, il ne compare plus.==
 
 ## D'où nous le savons
 

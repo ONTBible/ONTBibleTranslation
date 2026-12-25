@@ -11,7 +11,7 @@
 
 Une mesure pour le grain et la farine. Le mot (*saton* / σάτον) n'est pas grec : c'est l'araméen *sāʾthāʾ*, en hébreu *səʾāh*, habillé d'une fin grecque. On l'évaluait à vingt-quatre setiers romains, à peu près treize litres.
 
-Il ne sert qu'à une parabole, que Matthieu et Luc racontent tous deux : « *Le règne* du **shāmayim** *est semblable à du levain, qu'une femme prit et cacha dans trois* sata *de farine, jusqu'à ce que le tout ait levé* » (*Matthieu* 13:33 ; voir *Luc* 13:21).
+Il ne sert qu'à une parabole, que *Matthieu* et *Luc* racontent tous deux : « *Le règne* du **shāmayim** *est semblable à du levain, qu'une femme prit et cacha dans trois* sata *de farine, jusqu'à ce que le tout ait levé* » (*Matthieu* 13:33 ; voir *Luc* 13:21).
 
 Trois *sata*, cela fait près de quarante litres de farine. C'est la quantité qu'[[ʾAvraham|ʾAvřāhām]] demande à [[Sarah|Sāřāh]] de pétrir pour ses trois visiteurs, trois *səʾīm* (*Genèse* 18:6). La parabole ne dit pas si elle y pense.
 

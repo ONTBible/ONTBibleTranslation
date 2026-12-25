@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Le mot vient de Rome. Le *speculator* latin était un éclaireur, quelqu'un qui observe. Dans l'armée impériale, il est devenu un soldat attaché à un chef ou à un gouverneur, et parmi ses tâches il y avait les exécutions. Le grec l'a pris tel quel : (*spekoulatōr* / σπεκουλάτωρ).
+Le mot vient de [[Rome|Rōmē]]. Le *speculator* latin était un éclaireur, quelqu'un qui observe. Dans l'armée impériale, il est devenu un soldat attaché à un chef ou à un gouverneur, et parmi ses tâches il y avait les exécutions. Le grec l'a pris tel quel : (*spekoulatōr* / σπεκουλάτωρ).
 
 [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] a juré devant ses invités et ne veut pas revenir sur sa parole. « *Aussitôt le roi envoya un* spekoulatora *et ordonna d'apporter sa tête* » (*Marc* 6:27). C'est celle de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], en prison. « Bourreau » dit ce que l'homme fait ce jour-là. Son titre, lui, disait un soldat de l'entourage du chef.
 

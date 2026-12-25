@@ -15,7 +15,7 @@ Dans les autres emplois, personne ne marche. Une veuve peut être inscrite sur u
 
 Plus loin, la même lettre parle des manquements des gens. Ceux de certains sont évidents et les précèdent au jugement ; « *d'autres, ils les* epakolouthousin » (*1 Timothée* 5:24). ==Ils arrivent après, mais ils arrivent.==
 
-Enfin, le Seigneur confirme la parole « *par les signes qui accompagnaient* » (*Marc* 16:20). Le verbe se disait aussi de celui qui vérifie un compte, et ce sens éclaire peut-être la phrase.
+Enfin, dans la longue finale de Marc, le Seigneur confirme la parole « *par les signes qui accompagnaient* » (*Marc* 16:20). Le verbe se disait aussi de celui qui vérifie un compte, et ce sens éclaire peut-être la phrase.
 
 ## D'où nous le savons
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Est-ce un compliment ? Debout au milieu de l'Aréopage, [[Shaʾul-de-Tarsos|Shāʾūl]] commence ainsi : « *Athéniens, en toutes choses je vous vois comme plutôt* deisidaimonesterous » (*Actes* 17:22).
+Est-ce un compliment ? Debout au milieu de l'[[Areios-Pagos|Areios Pagos]], [[Shaʾul-de-Tarsos|Shāʾūl]] commence ainsi : « *Hommes* d'[[Athenai|Athēnai]], *en toutes choses je vous vois comme plutôt* deisidaimonesterous » (*Actes* 17:22).
 
 L'adjectif (*deisidaimōn* / δεισιδαίμων) réunit le verbe « craindre » et *daimōn*, une puissance divine. Il se dit de l'homme pieux, et aussi du superstitieux. La phrase emploie la forme « plus que d'autres ». Elle peut donc flatter ou piquer, et ==rien n'oblige à choisir==.
 

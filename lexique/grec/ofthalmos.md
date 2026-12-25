@@ -11,7 +11,7 @@
 
 ### L'œil qu'on a, et ce qu'il fait
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait de la boue avec sa salive et la met sur les *ofthalmous* d'un homme né aveugle (*Jean* 9:6). L'(*ofthalmos* / ὀφθαλμός) est l'œil. Les Grecs en peignaient à l'avant de leurs bateaux. Ils appelaient aussi de ce nom le bourgeon d'une plante, et la lune, « œil de la nuit ». En Perse, un homme de confiance était « l'œil du roi » : le souverain voyait par lui.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait de la boue avec sa salive et la met sur les *ofthalmous* d'un homme né aveugle (*Jean* 9:6). L'(*ofthalmos* / ὀφθαλμός) est l'œil. Les Grecs en peignaient à l'avant de leurs bateaux. Ils appelaient aussi de ce nom le bourgeon d'une plante, et la lune, « œil de la nuit ». En [[Paras|Pāřas]], un homme de confiance était « l'œil du roi » : le souverain voyait par lui.
 
 ### Ce que l'hébreu dit avec *ʿayin*
 

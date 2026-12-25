@@ -12,7 +12,7 @@ Des parents veillent, une cité prend ses mesures, un homme prépare son coup : 
 
 [[Tertullos]], l'avocat venu accuser [[Shaʾul-de-Tarsos|Shāʾūl]], commence par flatter le gouverneur [[Felix|Fēlix]] : des réformes ont été faites « *pour cette nation grâce à ta* pronoias » (*Actes* 24:2).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] prend le mot du côté du soin : « *de la* **bāsāř**, *ne faites pas* pronoian *pour ses désirs* » (*Romains* 13:14).
+[[Shaʾul-de-Tarsos|Shāʾūl]] prend le mot du côté du soin : « *du* **bāsāř**, *ne faites pas* pronoian *pour ses désirs* » (*Romains* 13:14).
 
 ## D'où nous le savons
 

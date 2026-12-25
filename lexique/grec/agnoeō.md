@@ -12,13 +12,13 @@
 
 Sur la route, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce qu'il sera livré et tué. Ses disciples l'entendent très bien. Pourtant « *ils* ēgnooun *cette parole, et ils avaient peur de l'interroger* » (*Marc* 9:32). Le verbe (*agnoeō* / ἀγνοέω) couvre donc plus que le manque d'information. On peut avoir la chose devant soi et ne pas la reconnaître.
 
-C'est ce qui arrive aux habitants de [[Yerushalayim|Yəřūshālayim]] devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui-même. [[Shaʾul-de-Tarsos|Shāʾūl]] dit qu'ils l'ont condamné « *en* l'agnoēsantes, *lui et les voix des* **nəvīʾīm** *qu'on lit chaque shabbat* » (*Actes* 13:27).
+C'est ce qui arrive aux habitants de [[Yerushalayim|Yəřūshālayim]] devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui-même. [[Shaʾul-de-Tarsos|Shāʾūl]] dit qu'ils l'ont condamné « *en* l'agnoēsantes, *lui et les voix des* **nəvīʾīm** *qu'on lit chaque shabbāth* » (*Actes* 13:27).
 
 « Ignorer quelqu'un », en français, c'est faire exprès de ne pas le voir. ==Dans ces textes, le verbe ne dit pas ce mépris-là.==
 
 ### « Je ne veux pas que vous ignoriez »
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] a fait du verbe une formule à lui. Quand une chose lui importe, il écrit : « *Je ne veux pas que vous* agnoein, *frères* ». Vient ensuite un projet de voyage empêché (*Romains* 1:13), une épreuve subie en Asie (*2 Corinthiens* 1:8), ou la nuée au-dessus des pères (*1 Corinthiens* 10:1). Deux négations, pour dire : sachez-le bien.
+[[Shaʾul-de-Tarsos|Shāʾūl]] a fait du verbe une formule à lui. Quand une chose lui importe, il écrit : « *Je ne veux pas que vous* agnoein, *frères* ». Vient ensuite un projet de voyage empêché (*Romains* 1:13), une épreuve subie en [[Asia]] (*2 Corinthiens* 1:8), ou la nuée au-dessus des pères (*1 Corinthiens* 10:1). Deux négations, pour dire : sachez-le bien.
 
 ### Se tromper sans le savoir
 

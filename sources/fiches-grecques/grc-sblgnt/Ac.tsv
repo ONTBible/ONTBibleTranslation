@@ -407,7 +407,7 @@ n44001020020	Ac.1.20	19	ἐπισκοπὴν	grec/episkopē
 n44001020021	Ac.1.20	20	αὐτοῦ	grec/autos
 n44001020022	Ac.1.20	21	⸀λαβέτω	grec/lambanō
 n44001020023	Ac.1.20	22	ἕτερος.	grec/heteros
-n44001021001	Ac.1.21	0	δεῖ	grec/deō
+n44001021001	Ac.1.21	0	δεῖ	grec/dei
 n44001021002	Ac.1.21	1	οὖν	grec/oun
 n44001021003	Ac.1.21	2	τῶν	grec/ho
 n44001021004	Ac.1.21	3	συνελθόντων	grec/sunerkhomai
@@ -1201,7 +1201,7 @@ n44002039010	Ac.2.39	9	καὶ	grec/kai
 n44002039011	Ac.2.39	10	πᾶσι	grec/pas
 n44002039012	Ac.2.39	11	τοῖς	grec/ho
 n44002039013	Ac.2.39	12	εἰς	grec/eis
-n44002039014	Ac.2.39	13	μακρὰν	grec/makros
+n44002039014	Ac.2.39	13	μακρὰν	grec/makran
 n44002039015	Ac.2.39	14	ὅσους	grec/hosos
 n44002039016	Ac.2.39	15	ἂν	grec/an
 n44002039017	Ac.2.39	16	προσκαλέσηται	grec/proskaleomai
@@ -1710,7 +1710,7 @@ n44003020014	Ac.3.20	13	ὑμῖν	grec/su
 n44003020015	Ac.3.20	14	χριστὸν	grec/Khristos
 n44003020016	Ac.3.20	15	Ἰησοῦν,	Yeshuaʿ-de-Natsrat
 n44003021001	Ac.3.21	0	ὃν	grec/hos
-n44003021002	Ac.3.21	1	δεῖ	grec/deō
+n44003021002	Ac.3.21	1	δεῖ	grec/dei
 n44003021003	Ac.3.21	2	οὐρανὸν	grec/ouranos
 n44003021004	Ac.3.21	3	μὲν	grec/men
 n44003021005	Ac.3.21	4	δέξασθαι	grec/dekhomai
@@ -2050,7 +2050,7 @@ n44004012019	Ac.4.12	18	ἐν	grec/en
 n44004012020	Ac.4.12	19	ἀνθρώποις	grec/anthrōpos
 n44004012021	Ac.4.12	20	ἐν	grec/en
 n44004012022	Ac.4.12	21	ᾧ	grec/hos
-n44004012023	Ac.4.12	22	δεῖ	grec/deō
+n44004012023	Ac.4.12	22	δεῖ	grec/dei
 n44004012024	Ac.4.12	23	σωθῆναι	grec/sōzō
 n44004012025	Ac.4.12	24	ἡμᾶς.	grec/egō
 n44004013001	Ac.4.13	0	Θεωροῦντες	grec/theōreō
@@ -2344,7 +2344,7 @@ n44004028005	Ac.4.28	4	σου	grec/su
 n44004028006	Ac.4.28	5	καὶ	grec/kai
 n44004028007	Ac.4.28	6	ἡ	grec/ho
 n44004028008	Ac.4.28	7	⸀βουλὴ	grec/boulē
-n44004028009	Ac.4.28	8	προώρισεν	grec/prooraō
+n44004028009	Ac.4.28	8	προώρισεν	grec/proorizō
 n44004028010	Ac.4.28	9	γενέσθαι.	grec/ginomai
 n44004029001	Ac.4.29	0	καὶ	grec/kai
 n44004029002	Ac.4.29	1	τὰ	grec/ho
@@ -3055,7 +3055,7 @@ n44005029005	Ac.5.29	4	οἱ	grec/ho
 n44005029006	Ac.5.29	5	ἀπόστολοι	grec/apostolos
 n44005029007	Ac.5.29	6	εἶπαν·	grec/legō
 n44005029008	Ac.5.29	7	Πειθαρχεῖν	grec/peitharkheō
-n44005029009	Ac.5.29	8	δεῖ	grec/deō
+n44005029009	Ac.5.29	8	δεῖ	grec/dei
 n44005029010	Ac.5.29	9	θεῷ	grec/theos
 n44005029011	Ac.5.29	10	μᾶλλον	grec/mallon
 n44005029012	Ac.5.29	11	ἢ	grec/ē
@@ -3955,7 +3955,7 @@ n44007020009	Ac.7.20	8	τῷ	grec/ho
 n44007020010	Ac.7.20	9	θεῷ·	grec/theos
 n44007020011	Ac.7.20	10	ὃς	grec/hos
 n44007020012	Ac.7.20	11	ἀνετράφη	grec/anatrefō
-n44007020013	Ac.7.20	12	μῆνας	grec/mēn-mois
+n44007020013	Ac.7.20	12	μῆνας	grec/mēn-certes
 n44007020014	Ac.7.20	13	τρεῖς	grec/treis
 n44007020015	Ac.7.20	14	ἐν	grec/en
 n44007020016	Ac.7.20	15	τῷ	grec/ho
@@ -5072,7 +5072,7 @@ n44008024002	Ac.8.24	1	δὲ	grec/de
 n44008024003	Ac.8.24	2	ὁ	grec/ho
 n44008024004	Ac.8.24	3	Σίμων	Shimʿon-le-magicien
 n44008024005	Ac.8.24	4	εἶπεν·	grec/legō
-n44008024006	Ac.8.24	5	Δεήθητε	grec/deō
+n44008024006	Ac.8.24	5	Δεήθητε	grec/deomai
 n44008024007	Ac.8.24	6	ὑμεῖς	grec/su
 n44008024008	Ac.8.24	7	ὑπὲρ	grec/huper
 n44008024009	Ac.8.24	8	ἐμοῦ	grec/egō
@@ -5480,7 +5480,7 @@ n44009006010	Ac.9.6	9	σοι	grec/su
 n44009006011	Ac.9.6	10	⸂ὅ	grec/hos
 n44009006012	Ac.9.6	11	τί⸃	grec/tis-qui
 n44009006013	Ac.9.6	12	σε	grec/su
-n44009006014	Ac.9.6	13	δεῖ	grec/deō
+n44009006014	Ac.9.6	13	δεῖ	grec/dei
 n44009006015	Ac.9.6	14	ποιεῖν.	grec/poieō
 n44009007001	Ac.9.7	0	οἱ	grec/ho
 n44009007002	Ac.9.7	1	δὲ	grec/de
@@ -5652,7 +5652,7 @@ n44009016002	Ac.9.16	1	γὰρ	grec/gar
 n44009016003	Ac.9.16	2	ὑποδείξω	grec/hupodeiknumi
 n44009016004	Ac.9.16	3	αὐτῷ	grec/autos
 n44009016005	Ac.9.16	4	ὅσα	grec/hosos
-n44009016006	Ac.9.16	5	δεῖ	grec/deō
+n44009016006	Ac.9.16	5	δεῖ	grec/dei
 n44009016007	Ac.9.16	6	αὐτὸν	grec/autos
 n44009016008	Ac.9.16	7	ὑπὲρ	grec/huper
 n44009016009	Ac.9.16	8	τοῦ	grec/ho
@@ -6198,7 +6198,7 @@ n44010002013	Ac.10.2	12	πολλὰς	grec/polus
 n44010002014	Ac.10.2	13	τῷ	grec/ho
 n44010002015	Ac.10.2	14	λαῷ	grec/laos
 n44010002016	Ac.10.2	15	καὶ	grec/kai
-n44010002017	Ac.10.2	16	δεόμενος	grec/deō
+n44010002017	Ac.10.2	16	δεόμενος	grec/deomai
 n44010002018	Ac.10.2	17	τοῦ	grec/ho
 n44010002019	Ac.10.2	18	θεοῦ	grec/theos
 n44010002020	Ac.10.2	19	διὰ	grec/dia
@@ -9343,7 +9343,7 @@ n44014022011	Ac.14.22	10	ὅτι	grec/hoti
 n44014022012	Ac.14.22	11	διὰ	grec/dia
 n44014022013	Ac.14.22	12	πολλῶν	grec/polus
 n44014022014	Ac.14.22	13	θλίψεων	grec/thlipsis
-n44014022015	Ac.14.22	14	δεῖ	grec/deō
+n44014022015	Ac.14.22	14	δεῖ	grec/dei
 n44014022016	Ac.14.22	15	ἡμᾶς	grec/egō
 n44014022017	Ac.14.22	16	εἰσελθεῖν	grec/eiserkhomai
 n44014022018	Ac.14.22	17	εἰς	grec/eis
@@ -9542,7 +9542,7 @@ n44015005009	Ac.15.5	8	Φαρισαίων	Farisaioi
 n44015005010	Ac.15.5	9	πεπιστευκότες,	grec/pisteuō
 n44015005011	Ac.15.5	10	λέγοντες	grec/legō
 n44015005012	Ac.15.5	11	ὅτι	grec/hoti
-n44015005013	Ac.15.5	12	δεῖ	grec/deō
+n44015005013	Ac.15.5	12	δεῖ	grec/dei
 n44015005014	Ac.15.5	13	περιτέμνειν	grec/peritemnō
 n44015005015	Ac.15.5	14	αὐτοὺς	grec/autos
 n44015005016	Ac.15.5	15	παραγγέλλειν	grec/parangellō
@@ -10668,7 +10668,7 @@ n44016030005	Ac.16.30	4	ἔφη·	grec/fēmi
 n44016030006	Ac.16.30	5	Κύριοι,	grec/kurios
 n44016030007	Ac.16.30	6	τί	grec/tis-qui
 n44016030008	Ac.16.30	7	με	grec/egō
-n44016030009	Ac.16.30	8	δεῖ	grec/deō
+n44016030009	Ac.16.30	8	δεῖ	grec/dei
 n44016030010	Ac.16.30	9	ποιεῖν	grec/poieō
 n44016030011	Ac.16.30	10	ἵνα	grec/hina
 n44016030012	Ac.16.30	11	σωθῶ;	grec/sōzō
@@ -11385,7 +11385,7 @@ n44017027010	Ac.17.27	9	εὕροιεν,	grec/heuriskō
 n44017027011	Ac.17.27	10	καί	grec/kai
 n44017027012	Ac.17.27	11	γε	grec/ge-du-moins
 n44017027013	Ac.17.27	12	οὐ	grec/ou
-n44017027014	Ac.17.27	13	μακρὰν	grec/makros
+n44017027014	Ac.17.27	13	μακρὰν	grec/makran
 n44017027015	Ac.17.27	14	ἀπὸ	grec/apo
 n44017027016	Ac.17.27	15	ἑνὸς	grec/heis
 n44017027017	Ac.17.27	16	ἑκάστου	grec/hekastos
@@ -11717,7 +11717,7 @@ n44018011001	Ac.18.11	0	ἐκάθισεν	grec/kathizō
 n44018011002	Ac.18.11	1	⸀δὲ	grec/de
 n44018011003	Ac.18.11	2	ἐνιαυτὸν	grec/eniautos
 n44018011004	Ac.18.11	3	καὶ	grec/kai
-n44018011005	Ac.18.11	4	μῆνας	grec/mēn-mois
+n44018011005	Ac.18.11	4	μῆνας	grec/mēn-certes
 n44018011006	Ac.18.11	5	ἓξ	grec/hex
 n44018011007	Ac.18.11	6	διδάσκων	grec/didaskō
 n44018011008	Ac.18.11	7	ἐν	grec/en
@@ -12143,7 +12143,7 @@ n44019008004	Ac.19.8	3	τὴν	grec/ho
 n44019008005	Ac.19.8	4	συναγωγὴν	grec/sunagōgē
 n44019008006	Ac.19.8	5	ἐπαρρησιάζετο	grec/parrēsiazomai
 n44019008007	Ac.19.8	6	ἐπὶ	grec/epi
-n44019008008	Ac.19.8	7	μῆνας	grec/mēn-mois
+n44019008008	Ac.19.8	7	μῆνας	grec/mēn-certes
 n44019008009	Ac.19.8	8	τρεῖς	grec/treis
 n44019008010	Ac.19.8	9	διαλεγόμενος	grec/dialegomai
 n44019008011	Ac.19.8	10	καὶ	grec/kai
@@ -12415,7 +12415,7 @@ n44019021022	Ac.19.21	21	τὸ	grec/ho
 n44019021023	Ac.19.21	22	γενέσθαι	grec/ginomai
 n44019021024	Ac.19.21	23	με	grec/egō
 n44019021025	Ac.19.21	24	ἐκεῖ	grec/ekei
-n44019021026	Ac.19.21	25	δεῖ	grec/deō
+n44019021026	Ac.19.21	25	δεῖ	grec/dei
 n44019021027	Ac.19.21	26	με	grec/egō
 n44019021028	Ac.19.21	27	καὶ	grec/kai
 n44019021029	Ac.19.21	28	Ῥώμην	Rome
@@ -12701,7 +12701,7 @@ n44019036001	Ac.19.36	0	ἀναντιρρήτων	grec/anantirrētos
 n44019036002	Ac.19.36	1	οὖν	grec/oun
 n44019036003	Ac.19.36	2	ὄντων	grec/eimi
 n44019036004	Ac.19.36	3	τούτων	grec/houtos
-n44019036005	Ac.19.36	4	δέον	grec/deō
+n44019036005	Ac.19.36	4	δέον	grec/dei
 n44019036006	Ac.19.36	5	ἐστὶν	grec/eimi
 n44019036007	Ac.19.36	6	ὑμᾶς	grec/su
 n44019036008	Ac.19.36	7	κατεσταλμένους	grec/katastellō
@@ -12813,7 +12813,7 @@ n44020002013	Ac.20.2	12	τὴν	grec/ho
 n44020002014	Ac.20.2	13	Ἑλλάδα	Yawan
 n44020003001	Ac.20.3	0	ποιήσας	grec/poieō
 n44020003002	Ac.20.3	1	τε	grec/te
-n44020003003	Ac.20.3	2	μῆνας	grec/mēn-mois
+n44020003003	Ac.20.3	2	μῆνας	grec/mēn-certes
 n44020003004	Ac.20.3	3	τρεῖς·	grec/treis
 n44020003005	Ac.20.3	4	γενομένης	grec/ginomai
 n44020003006	Ac.20.3	5	⸂ἐπιβουλῆς	grec/epiboulē
@@ -13390,7 +13390,7 @@ n44020035003	Ac.20.35	2	ὑμῖν	grec/su
 n44020035004	Ac.20.35	3	ὅτι	grec/hoti
 n44020035005	Ac.20.35	4	οὕτως	grec/houtōs-adverbe
 n44020035006	Ac.20.35	5	κοπιῶντας	grec/kopiaō
-n44020035007	Ac.20.35	6	δεῖ	grec/deō
+n44020035007	Ac.20.35	6	δεῖ	grec/dei
 n44020035008	Ac.20.35	7	ἀντιλαμβάνεσθαι	grec/antilambanomai
 n44020035009	Ac.20.35	8	τῶν	grec/ho
 n44020035010	Ac.20.35	9	ἀσθενούντων,	grec/astheneō
@@ -13555,7 +13555,7 @@ n44021005025	Ac.21.5	24	ἐπὶ	grec/epi
 n44021005026	Ac.21.5	25	τὸν	grec/ho
 n44021005027	Ac.21.5	26	αἰγιαλὸν	grec/aigialos
 n44021005028	Ac.21.5	27	⸀προσευξάμενοι	grec/proseukhomai
-n44021006001	Ac.21.6	0	⸂ἀπησπασάμεθα	grec/apospaō
+n44021006001	Ac.21.6	0	⸂ἀπησπασάμεθα	grec/apaspazomai
 n44021006002	Ac.21.6	1	ἀλλήλους,	grec/allēlōn
 n44021006003	Ac.21.6	2	καὶ⸃	grec/kai
 n44021006004	Ac.21.6	3	⸀ἐνέβημεν	grec/embainō
@@ -14635,7 +14635,7 @@ n44022021006	Ac.22.21	5	ὅτι	grec/hoti
 n44022021007	Ac.22.21	6	ἐγὼ	grec/egō
 n44022021008	Ac.22.21	7	εἰς	grec/eis
 n44022021009	Ac.22.21	8	ἔθνη	grec/ethnos
-n44022021010	Ac.22.21	9	μακρὰν	grec/makros
+n44022021010	Ac.22.21	9	μακρὰν	grec/makran
 n44022021011	Ac.22.21	10	ἐξαποστελῶ	grec/exapostellō
 n44022021012	Ac.22.21	11	σε.	grec/su
 n44022022001	Ac.22.22	0	Ἤκουον	grec/akouō
@@ -14705,7 +14705,7 @@ n44022025007	Ac.22.25	6	εἶπεν	grec/legō
 n44022025008	Ac.22.25	7	πρὸς	grec/pros
 n44022025009	Ac.22.25	8	τὸν	grec/ho
 n44022025010	Ac.22.25	9	ἑστῶτα	grec/histēmi
-n44022025011	Ac.22.25	10	ἑκατόνταρχον	grec/hekatontarkhēs
+n44022025011	Ac.22.25	10	ἑκατόνταρχον	grec/hekatontarkhos
 n44022025012	Ac.22.25	11	ὁ	grec/ho
 n44022025013	Ac.22.25	12	Παῦλος·	Shaʾul-de-Tarsos
 n44022025014	Ac.22.25	13	Εἰ	grec/ei
@@ -15047,7 +15047,7 @@ n44023011017	Ac.23.11	16	εἰς	grec/eis
 n44023011018	Ac.23.11	17	Ἰερουσαλὴμ	Yerushalayim
 n44023011019	Ac.23.11	18	οὕτω	grec/houtōs-adverbe
 n44023011020	Ac.23.11	19	σε	grec/su
-n44023011021	Ac.23.11	20	δεῖ	grec/deō
+n44023011021	Ac.23.11	20	δεῖ	grec/dei
 n44023011022	Ac.23.11	21	καὶ	grec/kai
 n44023011023	Ac.23.11	22	εἰς	grec/eis
 n44023011024	Ac.23.11	23	Ῥώμην	Rome
@@ -16113,7 +16113,7 @@ n44025010009	Ac.25.10	8	ἑστώς⸃	grec/histēmi
 n44025010010	Ac.25.10	9	εἰμι,	grec/eimi
 n44025010011	Ac.25.10	10	οὗ	grec/hou
 n44025010012	Ac.25.10	11	με	grec/egō
-n44025010013	Ac.25.10	12	δεῖ	grec/deō
+n44025010013	Ac.25.10	12	δεῖ	grec/dei
 n44025010014	Ac.25.10	13	κρίνεσθαι.	grec/krinō
 n44025010015	Ac.25.10	14	Ἰουδαίους	Ioudaioi
 n44025010016	Ac.25.10	15	οὐδὲν	grec/oudeis
@@ -16121,7 +16121,7 @@ n44025010017	Ac.25.10	16	⸀ἠδίκησα,	grec/adikeō
 n44025010018	Ac.25.10	17	ὡς	grec/hōs-comme
 n44025010019	Ac.25.10	18	καὶ	grec/kai
 n44025010020	Ac.25.10	19	σὺ	grec/su
-n44025010021	Ac.25.10	20	κάλλιον	grec/kalos
+n44025010021	Ac.25.10	20	κάλλιον	grec/kalōs-adverbe
 n44025010022	Ac.25.10	21	ἐπιγινώσκεις.	grec/epiginōskō
 n44025011001	Ac.25.11	0	εἰ	grec/ei
 n44025011002	Ac.25.11	1	μὲν	grec/men
@@ -16411,7 +16411,7 @@ n44025024027	Ac.25.24	26	καὶ	grec/kai
 n44025024028	Ac.25.24	27	ἐνθάδε,	grec/enthade
 n44025024029	Ac.25.24	28	⸀βοῶντες	grec/boaō
 n44025024030	Ac.25.24	29	μὴ	grec/mē
-n44025024031	Ac.25.24	30	δεῖν	grec/deō
+n44025024031	Ac.25.24	30	δεῖν	grec/dei
 n44025024032	Ac.25.24	31	⸂αὐτὸν	grec/autos
 n44025024033	Ac.25.24	32	ζῆν⸃	grec/zaō
 n44025024034	Ac.25.24	33	μηκέτι.	grec/mēketi
@@ -16617,7 +16617,7 @@ n44026009008	Ac.26.9	7	ὄνομα	grec/onoma
 n44026009009	Ac.26.9	8	Ἰησοῦ	Yeshuaʿ-de-Natsrat
 n44026009010	Ac.26.9	9	τοῦ	grec/ho
 n44026009011	Ac.26.9	10	Ναζωραίου	Natsrat
-n44026009012	Ac.26.9	11	δεῖν	grec/deō
+n44026009012	Ac.26.9	11	δεῖν	grec/dei
 n44026009013	Ac.26.9	12	πολλὰ	grec/polus
 n44026009014	Ac.26.9	13	ἐναντία	grec/enantios
 n44026009015	Ac.26.9	14	πρᾶξαι·	grec/prassō
@@ -17315,7 +17315,7 @@ n44027014008	Ac.27.14	7	ἄνεμος	grec/anemos
 n44027014009	Ac.27.14	8	τυφωνικὸς	grec/tufōnikos
 n44027014010	Ac.27.14	9	ὁ	grec/ho
 n44027014011	Ac.27.14	10	καλούμενος	grec/kaleō
-n44027014012	Ac.27.14	11	⸀Εὐρακύλων·	
+n44027014012	Ac.27.14	11	⸀Εὐρακύλων·	grec/eurakulōn
 n44027015001	Ac.27.15	0	συναρπασθέντος	grec/sunarpazō
 n44027015002	Ac.27.15	1	δὲ	grec/de
 n44027015003	Ac.27.15	2	τοῦ	grec/ho
@@ -17464,7 +17464,7 @@ n44027024003	Ac.27.24	2	φοβοῦ,	grec/fobeomai
 n44027024004	Ac.27.24	3	Παῦλε·	Shaʾul-de-Tarsos
 n44027024005	Ac.27.24	4	Καίσαρί	Neron
 n44027024006	Ac.27.24	5	σε	grec/su
-n44027024007	Ac.27.24	6	δεῖ	grec/deō
+n44027024007	Ac.27.24	6	δεῖ	grec/dei
 n44027024008	Ac.27.24	7	παραστῆναι,	grec/paristēmi
 n44027024009	Ac.27.24	8	καὶ	grec/kai
 n44027024010	Ac.27.24	9	ἰδοὺ	grec/idou
@@ -17496,7 +17496,7 @@ n44027026001	Ac.27.26	0	εἰς	grec/eis
 n44027026002	Ac.27.26	1	νῆσον	grec/nēsos
 n44027026003	Ac.27.26	2	δέ	grec/de
 n44027026004	Ac.27.26	3	τινα	grec/tis-quelqu-un
-n44027026005	Ac.27.26	4	δεῖ	grec/deō
+n44027026005	Ac.27.26	4	δεῖ	grec/dei
 n44027026006	Ac.27.26	5	ἡμᾶς	grec/egō
 n44027026007	Ac.27.26	6	ἐκπεσεῖν.	grec/ekpiptō
 n44027027001	Ac.27.27	0	Ὡς	grec/hōs-comme
@@ -17537,7 +17537,7 @@ n44027028014	Ac.27.28	13	δεκαπέντε·	grec/dekapente
 n44027029001	Ac.27.29	0	φοβούμενοί	grec/fobeomai
 n44027029002	Ac.27.29	1	τε	grec/te
 n44027029003	Ac.27.29	2	⸂μή	grec/mē
-n44027029004	Ac.27.29	3	που	grec/pou-ou
+n44027029004	Ac.27.29	3	που	grec/pou-quelque-part
 n44027029005	Ac.27.29	4	κατὰ⸃	grec/kata
 n44027029006	Ac.27.29	5	τραχεῖς	grec/trakhus
 n44027029007	Ac.27.29	6	τόπους	grec/topos
@@ -18017,7 +18017,7 @@ n44028010013	Ac.28.10	12	χρείας⸃.	grec/khreia
 n44028011001	Ac.28.11	0	Μετὰ	grec/meta
 n44028011002	Ac.28.11	1	δὲ	grec/de
 n44028011003	Ac.28.11	2	τρεῖς	grec/treis
-n44028011004	Ac.28.11	3	μῆνας	grec/mēn-mois
+n44028011004	Ac.28.11	3	μῆνας	grec/mēn-certes
 n44028011005	Ac.28.11	4	⸀ἀνήχθημεν	grec/anagō
 n44028011006	Ac.28.11	5	ἐν	grec/en
 n44028011007	Ac.28.11	6	πλοίῳ	grec/ploion

@@ -10,7 +10,7 @@
 
 Des yeux cherchent le défaut et n'en trouvent pas. Les Grecs disaient (*amōmētos* / ἀμώμητος) d'un petit poème bien fait, d'un discours, ou d'une bête sans tare choisie pour l'autel. Le mot nie un verbe, *mōmaomai*, « trouver à redire ».
 
-*2 Pierre* 3:14 parle de ceux qui attendent des cieux nouveaux et une terre nouvelle : « *efforcez-vous d'être trouvés par lui sans tache et* amōmētoi*, en* **shālōm** ». Le mot va bien avec « être trouvés ». Il suppose un regard qui examine, et qui n'a rien à reprendre.
+*2 Pierre* 3:14 parle de ceux qui attendent des **shāmayim** nouveaux et une **ʾèřèts** nouvelle : « *efforcez-vous d'être trouvés par lui sans tache et* amōmētoi*, en* **shālōm** ». Le mot va bien avec « être trouvés ». Il suppose un regard qui examine, et qui n'a rien à reprendre.
 
 Son proche parent *amōmos*, plus courant, dit presque la même chose.
 

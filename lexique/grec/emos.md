@@ -14,7 +14,7 @@ Le grec a deux façons de dire « mon ». La plus légère est *mou*, « de m
 
 On l'entend dans l'ordre des mots. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] se compare à l'ami du marié, qui se réjouit d'entendre sa voix : « *Cette joie*, *la* emē, *est donc remplie* » (*Jean* 3:29). Le grec dit mot à mot : la joie, la mienne.
 
-### Le mot de Jean
+### Le mot de *Jean*
 
 Sur 76 emplois, 41 sont dans la *bonne nouvelle* selon [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y parle souvent de ce qui est à lui, et de qui il le tient : « *L'enseignement* emē *n'est pas* emē, *mais de celui qui m'a envoyé* » (*Jean* 7:16). La phrase joue sur le mot. Elle dit « mien », puis elle le retire.
 

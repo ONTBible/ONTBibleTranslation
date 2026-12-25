@@ -10,7 +10,7 @@
 
 Du laurier ou de la laine, tressés en guirlande : ce sont les *stemmata*, au singulier (*stemma* / στέμμα). Chez les Grecs, le **kohén** en enroule autour de son bâton. On en pare aussi la bête qu'on va offrir. Le mot vient du même verbe que *stefanos*, la couronne.
 
-À [[Lustra]], la foule prend [[Barnabas]] pour [[Zeus]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour Hermès. Alors le **kohén** de [[Zeus]] apporte « *des taureaux et des* stemmata *devant les portes* » et veut sacrifier avec la foule (*Actes* 14:13). Les deux hommes déchirent leurs vêtements et se jettent au milieu des gens.
+À [[Lustra]], la foule prend [[Barnabas]] pour [[Zeus]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour [[Hermes-dieu-des-Grecs|Hermēs]]. Alors le **kohén** de [[Zeus]] apporte « *des taureaux et des* stemmata *devant les portes* » et veut sacrifier avec la foule (*Actes* 14:13). Les deux hommes déchirent leurs vêtements et se jettent au milieu des gens.
 
 ## D'où nous le savons
 

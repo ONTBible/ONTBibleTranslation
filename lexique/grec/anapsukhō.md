@@ -11,7 +11,7 @@
 
 Des pieds brûlants dans l'eau fraîche. Des navires tirés au sec, qu'on laisse reposer. Un vent qui monte de la mer. Les Grecs mettent tout cela sous (*anapsukhō* / ἀναψύχω), « rafraîchir », de *psukhō*, « refroidir ». ==La fraîcheur rend des forces à qui étouffait.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est enchaîné. Tous ceux d'Asie, dit-il, se sont détournés de lui. Un homme a fait autrement : [[Onesiforos|Onēsiforos]] « *souvent m'a* anepsuxen, *et il n'a pas eu honte de ma chaîne* » (*2 Timothée* 1:16). La lettre ne dit pas s'il apportait à manger, des nouvelles ou sa seule présence.
+[[Shaʾul-de-Tarsos|Shāʾūl]] est enchaîné. Tous ceux d'[[Asia]], dit-il, se sont détournés de lui. Un homme a fait autrement : [[Onesiforos|Onēsiforos]] « *souvent m'a* anepsuxen, *et il n'a pas eu honte de ma chaîne* » (*2 Timothée* 1:16). La lettre ne dit pas s'il apportait à manger, des nouvelles ou sa seule présence.
 
 ## D'où nous le savons
 

@@ -26,7 +26,7 @@ Puis il désigne ==les gens eux-mêmes==. Les nations sont « *ceux qu'on appel
 
 ### Le signe retourné
 
-« *Si tu transgresses la Loi, ta* **mīlāh** *est devenue* akrobustia » (*Romains* 2:25). La peau ne repousse pas. [[Shaʾul-de-Tarsos|Shāʾūl]] parle donc d'autre chose : le signe engageait à quelque chose, et celui qui ne le tient pas se retrouve comme s'il ne l'avait jamais reçu.
+« *Si tu transgresses la* Tōřāh, *ta* **mīlāh** *est devenue* akrobustia » (*Romains* 2:25). La peau ne repousse pas. [[Shaʾul-de-Tarsos|Shāʾūl]] parle donc d'autre chose : le signe engageait à quelque chose, et celui qui ne le tient pas se retrouve comme s'il ne l'avait jamais reçu.
 
 ## D'où nous le savons
 

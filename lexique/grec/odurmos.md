@@ -12,7 +12,7 @@
 
 « *Une voix dans* [[Ramah|Řāmāh]] *a été entendue, pleurs et grand* odurmos *:* [[Raḥel|Řāḥél]] *pleurant ses enfants* » (*Matthieu* 2:18). L'(*odurmos* / ὀδυρμός) est la lamentation, la plainte qu'on fait entendre. Le verbe d'où il vient veut dire « se lamenter ».
 
-Le verset cite [[Yirmeyahu|Yiřməyāhū]]. L'hébreu y dit « *une plainte, des pleurs d'amertume* » (*Jérémie* 31:15). Matthieu met d'abord les pleurs, puis la plainte, et ne garde pas l'amertume.
+Le verset cite [[Yirmeyahu|Yiřməyāhū]]. L'hébreu y dit « *une plainte, des pleurs d'amertume* » (*Jérémie* 31:15). *Matthieu* met d'abord les pleurs, puis la plainte, et ne garde pas l'amertume.
 
 L'autre emploi ne parle d'aucun mort. [[Titos]] revient de [[Korinthos]] et raconte à [[Shaʾul-de-Tarsos|Shāʾūl]] ce qu'il a vu chez les gens de là-bas : « *votre vif désir, votre* odurmos, *votre zèle pour moi* » (*2 Corinthiens* 7:7). Une lettre de [[Shaʾul-de-Tarsos|Shāʾūl]] les avait attristés, dit le verset suivant. À entendre le récit de [[Titos]], il se réjouit.
 

@@ -12,7 +12,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois, chaque fois contre des hommes qui s'imposent parmi les frères. Aux Corinthiens, il écrit avec ironie : « *Vous supportez qu'on vous* katadouloi, *qu'on vous dévore, qu'on vous prenne, qu'on s'élève, qu'on vous frappe au visage* » (*2 Corinthiens* 11:20).
 
-Aux Galates, il raconte une visite à [[Yerushalayim|Yəřūshālayim]]. On n'y a pas forcé [[Titos]], un Grec, à recevoir la **mīlāh**. Mais il y avait de faux frères, « *qui s'étaient glissés pour épier notre liberté, celle que nous avons dans l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *afin de nous* katadoulōsousin » (*Galates* 2:4).
+Aux Galates, il raconte une visite à [[Yerushalayim|Yəřūshālayim]]. On n'y a pas forcé [[Titos]], un [[Hellenes|Hellēn]], à recevoir la **mīlāh**. Mais il y avait de faux frères, « *qui s'étaient glissés pour épier notre liberté, celle que nous avons dans l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *afin de nous* katadoulōsousin » (*Galates* 2:4).
 
 ## D'où nous le savons
 

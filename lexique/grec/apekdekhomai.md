@@ -10,7 +10,7 @@
 
 Quelque chose doit venir, et l'on guette. Le grec avait déjà un verbe pour attendre, *ekdekhomai*. Avec *apo* devant, (*apekdekhomai* / ἀπεκδέχομαι) dit une attente plus vive, une attente ardente.
 
-Six des huit emplois sont dans les lettres de [[Shaʾul-de-Tarsos|Shāʾūl]]. Il y attend une espérance, l'Oint, le jour où ce qui est caché se découvrira. Et il n'attend pas seul : « *l'attente impatiente de la création* apekdekhetai *la révélation des fils* d'**ʾĔlohīm** » (*Romains* 8:19).
+Six des huit emplois sont dans les lettres de [[Shaʾul-de-Tarsos|Shāʾūl]]. Il y attend une espérance, l'Oint, le jour où ce qui est caché se découvrira. Et il n'attend pas seul : « *l'attente impatiente de la création* apekdekhetai *le dévoilement des fils* d'**ʾĔlohīm** » (*Romains* 8:19).
 
 Quelques lignes plus loin, l'attente dure : « *si nous espérons ce que nous ne voyons pas, nous* l'apekdekhometha *avec* hupomonē » (*Romains* 8:25). L'*hupomonē* est l'endurance.
 

@@ -10,7 +10,7 @@ L'argent sort de la bourse, le feu mange le bois : pour le grec, c'est un seul v
 
 Une femme malade depuis douze ans a beaucoup souffert entre les mains de bien des médecins, « dapanēsasa *tout ce qu'elle avait* », ayant tout dépensé sans aller mieux (*Marc* 5:26). Un fils parti au loin a tout dépensé quand arrive une famine (*Luc* 15:14).
 
-On peut aussi dépenser pour quelqu'un. À [[Yerushalayim|Yəřūshālayim]], on demande à [[Shaʾul-de-Tarsos|Shāʾūl]] de payer pour quatre hommes liés par un vœu, afin qu'ils se rasent la tête (*Actes* 21:24). Lui-même pousse le verbe jusqu'à sa propre personne. Il écrit aux Corinthiens : « *Moi, très volontiers, je* dapanēsō, *et je serai dépensé jusqu'au bout* » (*2 Corinthiens* 12:15).
+On peut aussi dépenser pour quelqu'un. À [[Yerushalayim|Yəřūshālayim]], on demande à [[Shaʾul-de-Tarsos|Shāʾūl]] de payer pour quatre hommes liés par un vœu, afin qu'ils se rasent la tête (*Actes* 21:24). Lui-même pousse le verbe jusqu'à sa propre personne. Il écrit aux gens de [[Korinthos]] : « *Moi, très volontiers, je* dapanēsō, *et je serai dépensé jusqu'au bout* » (*2 Corinthiens* 12:15).
 
 ## D'où nous le savons
 

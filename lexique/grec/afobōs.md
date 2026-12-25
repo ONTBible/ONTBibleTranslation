@@ -14,7 +14,7 @@ Pour [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], c'est la vie d'un peuple que
 
 ### Quand il faudrait craindre
 
-La lettre de Jude retourne le mot. Des hommes s'assoient aux repas communs et « *se paissent eux-mêmes* afobōs » (*Jude* 1:12). Ce sont des bergers qui se nourrissent au lieu de nourrir. Rien ne les arrête. ==Le même mot dit la paix de l'un et le sans-gêne de l'autre.==
+La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] retourne le mot. Des hommes s'assoient aux repas communs et « *se paissent eux-mêmes* afobōs » (*Jude* 1:12). Ce sont des bergers qui se nourrissent au lieu de nourrir. Rien ne les arrête. ==Le même mot dit la paix de l'un et le sans-gêne de l'autre.==
 
 ## D'où nous le savons
 

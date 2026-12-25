@@ -14,7 +14,7 @@
 
 Le mot n'excuse pas toujours. Une lettre parle de gens tenus loin de la vie d'**ʾĔlohīm** « *à cause de* l'agnoia *qui est en eux, à cause de l'endurcissement de leur* **lév** » (*Éphésiens* 4:18). Là, on ne sait pas, et quelque chose en soi s'est fermé.
 
-La Septante, la traduction grecque de la Bible hébraïque, n'offre que sept emplois comparés. Trois ont *shəgāgāh*, l'acte fait sans le vouloir, un mot de la Torah. C'est peu.
+La Septante, la traduction grecque de la Bible hébraïque, n'offre que sept emplois comparés. Trois ont *shəgāgāh*, l'acte fait sans le vouloir, un mot de la *Tōřāh*. C'est peu.
 
 ## D'où nous le savons
 

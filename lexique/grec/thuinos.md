@@ -12,7 +12,7 @@
 
 Un arbre d'Afrique, au bois odorant, veiné, de couleurs changeantes : les Grecs l'appelaient *thuon* ou *thua*. Ce qui vient de lui, ou ce qui est fait de son bois, est (*thuinos* / θύϊνος).
 
-Le mot paraît dans une liste de marchandises. [[Bavel|Bāvèl]] la grande est tombée, et les marchands de la **ʾèřèts** pleurent : plus personne n'achète leur cargaison. Il y a là de l'or, des perles, de la pourpre, « *et tout bois* thuinon, *et tout objet d'ivoire* » (*Apocalypse* 18:12).
+Le mot paraît dans une liste de marchandises. [[Bavel|Bāvèl]] la grande est tombée, et les marchands de l'**ʾèřèts** pleurent : plus personne n'achète leur cargaison. Il y a là de l'or, des perles, de la pourpre, « *et tout bois* thuinon, *et tout objet d'ivoire* » (*Apocalypse* 18:12).
 
 ## D'où nous le savons
 

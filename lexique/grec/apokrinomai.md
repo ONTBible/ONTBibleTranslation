@@ -22,7 +22,7 @@ Le mot revient 232 fois, et il étonne souvent. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ
 
 La clé est dans la Septante. Sur 198 emplois comparés, 153 rendent (*ʿānāh* / עָנָה | *apokrinomai* / ἀποκρίνομαι), répondre. L'hébreu aime la paire « il répondit et il dit » (*wa-yaʿan wa-yoʾmèř*), et elle n'exige pas de question.
 
-Les amis d'[[ʾIyyov|ʾIyyōv]] sont assis par terre avec lui. Pendant sept jours et sept nuits, aucun ne lui dit un mot. Puis il ouvre la bouche, et l'hébreu écrit : « [[ʾIyyov|ʾIyyōv]] *répondit et il dit* » (*Job* 3:2). ==Il prend la parole devant ce qui est arrivé.== Les récits grecs gardent cette tournure : « apokritheis*, il dit* » peut vouloir dire que quelqu'un se met à parler, à cause de ce qu'il vient de voir ou d'entendre.
+Les amis d'[[ʾIyyov|ʾIyyōv]] sont assis par terre avec lui. Pendant sept jours et sept nuits, aucun ne lui dit un mot. Puis il ouvre la bouche, et l'hébreu écrit : « [[ʾIyyov|ʾIyyōv]] *répondit et il dit* » (*Job* 3:2). La Septante saute ces mots à cet endroit. ==Il prend la parole devant ce qui est arrivé.== Les récits grecs gardent cette tournure : « apokritheis*, il dit* » peut vouloir dire que quelqu'un se met à parler, à cause de ce qu'il vient de voir ou d'entendre.
 
 ### Ne pas répondre
 

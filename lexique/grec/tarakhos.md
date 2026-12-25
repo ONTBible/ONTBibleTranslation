@@ -14,7 +14,7 @@ Le (*tarakhos* / τάραχος) est l'agitation, le désordre qui gagne des gen
 
 Il paraît deux fois, dans les *Actes*, et les deux fois avec la même tournure : « pas petit », pour dire grand. Au matin, [[Kefaʾ|Kéfāʾ]] a disparu de sa prison. « *Le jour venu, il y eut parmi les soldats un* tarakhos *pas petit : qu'était donc devenu* [[Kefaʾ|Kéfāʾ]] *?* » (*Actes* 12:18).
 
-Plus tard, pendant que [[Shaʾul-de-Tarsos|Shāʾūl]] s'attarde en Asie, « *il y eut un* tarakhos *pas petit au sujet de la Voie* » (*Actes* 19:23). « La Voie » est ici le nom que le récit donne au chemin des disciples. La suite raconte comment les artisans de l'argent se soulèvent.
+Plus tard, pendant que [[Shaʾul-de-Tarsos|Shāʾūl]] s'attarde en [[Asia]], « *il y eut un* tarakhos *pas petit au sujet de la Voie* » (*Actes* 19:23). « La Voie » est ici le nom que le récit donne au chemin des disciples. La suite raconte comment les artisans de l'argent se soulèvent.
 
 ## D'où nous le savons
 

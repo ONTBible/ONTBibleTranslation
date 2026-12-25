@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un bateau emmène [[Shaʾul-de-Tarsos|Shāʾūl]] vers l'Italie, et le vent est contraire. « *Pendant bien des jours, naviguant lentement et arrivant* molis *à la hauteur de* [[Knidos]] […] » (*Actes* 27:7). (*Molis* / μόλις), c'est « avec peine », « tout juste ». La chose se fait, mais elle a failli ne pas se faire.
+Un bateau emmène [[Shaʾul-de-Tarsos|Shāʾūl]] vers l'[[Italia]], et le vent est contraire. « *Pendant bien des jours, naviguant lentement et arrivant* molis *à la hauteur de* [[Knidos]] […] » (*Actes* 27:7). (*Molis* / μόλις), c'est « avec peine », « tout juste ». La chose se fait, mais elle a failli ne pas se faire.
 
 Le récit de ce voyage l'emploie trois fois en dix versets. On longe [[Krete|Krētē]] *molis*. Puis, sous une petite île, on se rend *molis* maître de la chaloupe (*Actes* 27:16).
 

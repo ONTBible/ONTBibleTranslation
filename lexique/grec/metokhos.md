@@ -11,7 +11,7 @@
 
 Les filets se déchirent, tant il y a de poissons. Les pêcheurs « *firent signe aux* metokhois *qui étaient dans l'autre bateau de venir les aider* » (*Luc* 5:7). Le (*metokhos* / μέτοχος) est un associé. Le grec le disait de partenaires en affaires, de copropriétaires d'une maison, et même d'un complice.
 
-La lettre aux Hébreux emploie le mot cinq fois. Une fois, elle cite un psaume adressé au roi, que **ʾĔlohīm** a oint d'huile « *plus que tes* metokhous » (*Hébreux* 1:9). L'hébreu de *Psaumes* 45:8 a là le mot *ḥāvéř* (חָבֵר), « compagnon ».
+La lettre aux Hébreux emploie le mot cinq fois. Une fois, elle cite un psaume adressé au roi, que **ʾĔlohīm** a oint d'huile « *plus que tes* metokhous » (*Hébreux* 1:9). L'hébreu de *Psaumes* 45:8 (45:7) a là le mot *ḥāvéř* (חָבֵר), « compagnon ».
 
 Les autres fois, elle parle de ceux à qui elle écrit, ou de gens comme eux : « metokhoi *d'un appel céleste* » (*Hébreux* 3:1). Puis elle écrit : « *nous sommes devenus* metokhoi *de l'Oint* » (*Hébreux* 3:14). On peut comprendre « associés à lui », comme les pêcheurs entre eux, ou « ayant part à lui ».
 

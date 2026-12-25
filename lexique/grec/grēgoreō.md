@@ -11,7 +11,7 @@
 
 ### Le portier
 
-Un homme part en voyage. Il laisse sa maison, donne à chacun de ses serviteurs son travail, « *et au portier il a commandé de* grēgorein » (*Marc* 13:34) : ne pas dormir. C'est (*grēgoreō* / γρηγορέω), être éveillé, rester éveillé.
+Un homme part en voyage. Il laisse sa maison, donne à chacun de ses serviteurs son travail, « *et au portier il a commandé* qu'il grēgorē » (*Marc* 13:34) : ne pas dormir. C'est (*grēgoreō* / γρηγορέω), être éveillé, rester éveillé.
 
 Le verbe est tardif. Il s'est formé sur un temps du verbe *egeirō*, « réveiller », celui qui dit l'état où l'on se trouve une fois réveillé. « Veiller » le rend bien, si l'on y entend d'abord les yeux ouverts.
 

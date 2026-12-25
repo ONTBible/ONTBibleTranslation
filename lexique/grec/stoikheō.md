@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Des soldats avancent en file, chacun à sa place. Des plantes poussent en rangs. Être aligné, marcher dans le rang, c'est (*stoikheō* / στοιχέω), de *stoikhos*, « la file ». Les citoyens d'Athènes juraient de ne pas abandonner celui à côté de qui ils seraient rangés.
+Des soldats avancent en file, chacun à sa place. Des plantes poussent en rangs. Être aligné, marcher dans le rang, c'est (*stoikheō* / στοιχέω), de *stoikhos*, « la file ». Les citoyens d'[[Athenai|Athēnai]] juraient de ne pas abandonner celui à côté de qui ils seraient rangés.
 
 « Marcher » est donc un peu court : il y a une ligne, et l'on s'y tient. L'image est nette quand [[Shaʾul-de-Tarsos|Shāʾūl]] parle de « *ceux qui* marchent *sur les traces de la confiance* […] *de notre père* [[ʾAvraham|ʾAvřāhām]] » (*Romains* 4:12). On met le pied où il a mis le sien.
 

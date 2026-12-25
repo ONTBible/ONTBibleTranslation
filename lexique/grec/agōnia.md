@@ -10,7 +10,7 @@
 
 L'(*agōnia* / ἀγωνία) est d'abord l'effort de l'athlète, la lutte pour gagner. Le mot vient d'*agōn*, le concours. Les Grecs l'ont dit ensuite de ce qui se passe au-dedans : l'angoisse.
 
-Il paraît une seule fois ici. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie, la nuit de son arrestation : « *entré en* agōnia, *il priait plus intensément, et sa sueur devint comme des caillots de sang qui descendent sur la terre* » (*Luc* 22:44).
+Il paraît une seule fois ici. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie, la nuit de son arrestation : « *entré en* agōnia, *il priait plus intensément, et sa sueur devint comme des caillots de sang qui descendent sur la terre* » (*Luc* 22:44). Tous les manuscrits n'ont pas cette phrase, et des éditeurs la mettent entre crochets.
 
 Notre mot « agonie » en vient, mais il a changé de sens. Pour nous, c'est le moment où l'on meurt. ==Ici, l'homme est à genoux et il prie== (*Luc* 22:41). La phrase laisse entendre l'angoisse, et peut-être encore la lutte.
 

@@ -10,7 +10,7 @@
 
 Ce qui vole : (*ptēnon* / πτηνόν), de la famille du verbe « voler ». L'adjectif veut dire « ailé ». Les Grecs le donnaient aux oiseaux, aux flèches, et aussi aux paroles qui s'envolent. Employé seul, au pluriel, il nomme les oiseaux, face aux bêtes qui marchent et à celles qui nagent.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] fait ce même classement : « *autre est celle des hommes, autre la* **bāsāř** *des bêtes, autre la* **bāsāř** *des* ptēnōn, *autre celle des poissons* » (*1 Corinthiens* 15:39).
+[[Shaʾul-de-Tarsos|Shāʾūl]] fait ce même classement : « *autre est celui des hommes, autre le* **bāsāř** *des bêtes, autre le* **bāsāř** *des* ptēnōn, *autre celui des poissons* » (*1 Corinthiens* 15:39).
 
 ## D'où nous le savons
 

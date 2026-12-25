@@ -11,7 +11,7 @@
 
 ### Celui qui départage
 
-À Athènes, des poètes concourent, et des hommes désignent le vainqueur. Chacun d'eux est un (*kritēs* / κριτής), un arbitre, un juge. Le mot convient à toute personne qui tranche, au tribunal ou ailleurs.
+À [[Athenai|Athēnai]], des poètes concourent, et des hommes désignent le vainqueur. Chacun d'eux est un (*kritēs* / κριτής), un arbitre, un juge. Le mot convient à toute personne qui tranche, au tribunal ou ailleurs.
 
 On peut refuser la place. À un homme qui se plaint de son frère pour un héritage, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *qui m'a établi* kritēn *ou faiseur de parts sur vous ?* » (*Luc* 12:14). [[Gallion|Galliōn]] la refuse aussi, devant une querelle de mots et de noms : « kritēs *de ces choses, je ne veux pas l'être* » (*Actes* 18:15).
 

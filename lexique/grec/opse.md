@@ -10,7 +10,7 @@ Tard. (*opse* / ὀψέ) se dit de ce qui vient après un long temps, et surtout
 
 Le mot nomme aussi un moment de la nuit. Le maître de la maison peut rentrer « *ou* opse, *ou à minuit, ou au chant du coq, ou au matin* » (*Marc* 13:35) : le soir ouvre la liste.
 
-Un verset fait difficulté. Deux femmes viennent voir le tombeau « opse *du* shabbat, *à l'heure où cela s'éclairait vers le premier jour de la semaine* » (*Matthieu* 28:1). Mot à mot, ce serait « tard le jour du shabbat ». Mais le grec tardif emploie aussi *opse* pour « après », et ce sens paraît nécessaire ici à Abbott-Smith. Liddell et Scott disent seulement « peut-être ».
+Un verset fait difficulté. Deux femmes viennent voir le tombeau « opse *du* *shabbāth*, *à l'heure où cela s'éclairait vers le premier jour de la semaine* » (*Matthieu* 28:1). Mot à mot, ce serait « tard le jour du *shabbāth* ». Mais le grec tardif emploie aussi *opse* pour « après », et ce sens paraît nécessaire ici à Abbott-Smith. Liddell et Scott disent seulement « peut-être ».
 
 ## D'où nous le savons
 

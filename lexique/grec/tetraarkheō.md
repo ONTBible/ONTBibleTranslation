@@ -11,7 +11,7 @@
 
 Gouverner un territoire sans avoir rang de roi : (*tetraarkheō* / τετρααρχέω), c'est « être tétrarque ». Le verbe vient du titre, *tetraarkhēs*, fait de « quatre » et de « commander ».
 
-Il paraît trois fois, toutes dans le même verset. Luc y date le début de l'activité de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] par ceux qui gouvernaient alors. [[Tiberios]] César en est à sa quinzième année, [[Pilatos]] gouverne la [[Yehudah|Yəhūdāh]]. Puis viennent [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], « tetraarkhountos *du* [[Galil|Gālīl]] », son frère [[Filippos-tetrarque-de-l-Itouraia|Filippos]], pour l'Itouraia et la [[Trakhonitis|Trakhōnitis]], et [[Lusanias]], pour l'[[Abilene|Abilēnē]] (*Luc* 3:1). Trois hommes tiennent ici ce rang, et non quatre : le titre ne compte plus vraiment.
+Il paraît trois fois, toutes dans le même verset. *Luc* y date le début de l'activité de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] par ceux qui gouvernaient alors. [[Tiberios]] *Kaisar* en est à sa quinzième année, [[Pilatos]] gouverne la [[Yehudah|Yəhūdāh]]. Puis viennent [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], « tetraarkhountos *du* [[Galil|Gālīl]] », son frère [[Filippos-tetrarque-de-l-Itouraia|Filippos]], pour l'[[Yetur|Itouraia]] et la [[Trakhonitis|Trakhōnitis]], et [[Lusanias]], pour l'[[Abilene|Abilēnē]] (*Luc* 3:1). Trois hommes tiennent ici ce rang, et non quatre : le titre ne compte plus vraiment.
 
 ## D'où nous le savons
 

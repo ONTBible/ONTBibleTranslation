@@ -13,7 +13,7 @@
 
 Une jambe enfle et devient énorme. Les Grecs la disent (*huperonkos* / ὑπέρογκος) : *onkos* est la masse, le volume, et *huper* dit qu'il y en a trop. Le mot convient aussi à une fortune démesurée, ou à un style lourd et bavard.
 
-Deux lettres l'emploient, et seulement pour des paroles. Jude décrit des gens qui murmurent et se plaignent : « *leur bouche dit des* huperonka », et ils flattent les gens quand ils y ont intérêt (*Jude* 1:16).
+Deux lettres l'emploient, et seulement pour des paroles. [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] décrit des gens qui murmurent et se plaignent : « *leur bouche dit des* huperonka », et ils flattent les gens quand ils y ont intérêt (*Jude* 1:16).
 
 L'autre lettre montre l'enflure et le vide ensemble. Ces hommes sont « *des sources sans eau* » (*2 Pierre* 2:17). Ils prennent les autres à l'appât « *en proférant des* huperonka *de vanité* » (*2 Pierre* 2:18). ==Très gros, et rien dedans.==
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Le grec a deux adjectifs tirés de *sarx*, la **bāsāř**. L'un, *sarkinos*, dit de quoi une chose est faite. L'autre, (*sarkikos* / σαρκικός), dit de quel côté elle se range : ce qui relève de la **bāsāř**, ce qui marche à sa manière.
+Le grec a deux adjectifs tirés de *sarx*, le **bāsāř**. L'un, *sarkinos*, dit de quoi une chose est faite. L'autre, (*sarkikos* / σαρκικός), dit de quel côté elle se range : ce qui relève du **bāsāř**, ce qui marche à sa manière.
 
 ### Des biens et des façons de faire
 

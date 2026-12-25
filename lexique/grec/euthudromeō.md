@@ -12,9 +12,9 @@
 
 Un bateau quitte le port et file droit vers une île, sans détour. (*euthudromeō* / εὐθυδρομέω) est un mot de marins, fait de *euthus*, « droit », et de *dromos*, « course ».
 
-Il paraît deux fois, dans les passages des *Actes* où le récit dit « nous ». La première fois, [[Shaʾul-de-Tarsos|Shāʾūl]] a eu, de nuit, la vision d'un homme de [[Makedonia]] qui l'appelle au secours. On cherche aussitôt à partir : « *Ayant pris la mer depuis* [[Troas|Trōas]], *nous* euthudromēsamen *vers Samothrakē, et le lendemain vers* [[Neapolis]] » (*Actes* 16:11).
+Il paraît deux fois, dans les passages des *Actes* où le récit dit « nous ». La première fois, [[Shaʾul-de-Tarsos|Shāʾūl]] a eu, de nuit, la vision d'un homme de [[Makedonia]] qui l'appelle au secours. On cherche aussitôt à partir : « *Ayant pris la mer depuis* [[Troas|Trōas]], *nous* euthudromēsamen *vers* [[Samothrake|Samothrakē]], *et le lendemain vers* [[Neapolis]] » (*Actes* 16:11).
 
-La seconde fois, il vient de quitter les anciens d'[[Efesos]]. « *Quand nous nous fûmes arrachés à eux et que nous eûmes pris la mer,* euthudromēsantes *nous arrivâmes à [[Kos|Kōs]], le jour suivant à Rhodos, et de là à* [[Patara]] » (*Actes* 21:1). Avant de monter à bord, tous avaient beaucoup pleuré (*Actes* 20:37).
+La seconde fois, il vient de quitter les anciens d'[[Efesos]]. « *Quand nous nous fûmes arrachés à eux et que nous eûmes pris la mer,* euthudromēsantes *nous arrivâmes à* [[Kos|Kōs]], *le jour suivant à* [[Rodos]], *et de là à* [[Patara]] » (*Actes* 21:1). Avant de monter à bord, tous avaient beaucoup pleuré (*Actes* 20:37).
 
 ## D'où nous le savons
 

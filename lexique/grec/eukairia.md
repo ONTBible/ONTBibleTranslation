@@ -10,7 +10,7 @@
 
 Trente pièces d'argent sont comptées. « *Et depuis lors, il cherchait une* eukairian *pour le livrer* » (*Matthieu* 26:16). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] a l'accord et l'argent. Il lui manque l'(*eukairia* / εὐκαιρία), l'occasion : le moment où la chose devient faisable.
 
-Luc dit quel moment il lui fallait. Il cherchait une *eukairian* « *pour le leur livrer à l'écart de la foule* » (*Luc* 22:6).
+*Luc* dit quel moment il lui fallait. Il cherchait une *eukairian* « *pour le leur livrer à l'écart de la foule* » (*Luc* 22:6).
 
 Le mot n'a rien de sombre par lui-même. Les Grecs l'emploient pour une saison favorable, pour une ville bien placée, pour l'eau qui arrive quand on l'attend. Mais ses deux seuls emplois dans le Nouveau Testament parlent de cette recherche-là.
 

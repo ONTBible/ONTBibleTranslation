@@ -10,7 +10,7 @@
 
 ### La guerre et la bataille
 
-Un roi a dix mille hommes. Un autre vient sur lui avec vingt mille. Avant d'aller au (*polemos* / πόλεμος), il s'assied et se demande s'il en est capable (*Luc* 14:31). Sinon, il envoie demander la paix pendant que l'autre est encore loin.
+Un roi a dix mille hommes. Un autre vient sur lui avec vingt mille. Avant d'aller au (*polemos* / πόλεμος), il s'assied et se demande s'il en est capable (*Luc* 14:31). Sinon, il envoie demander ce qui mène au **shālōm**, pendant que l'autre est encore loin.
 
 Le français sépare la guerre, qui dure, et la bataille, qui se livre un jour. Le *polemos* grec couvre les deux. Il se dit même d'un combat d'homme à homme. « *Si la trompette donne un son qui n'est pas clair, qui se préparera au* polemos *?* » (*1 Corinthiens* 14:8) : ici, c'est le combat tout proche.
 

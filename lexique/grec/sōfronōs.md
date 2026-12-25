@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Vivre avec une tête saine et des désirs tenus : c'est vivre (*sōfronōs* / σωφρόνως). Le mot est l'adverbe de *sōfrōn*, « sain d'esprit », puis « prudent ». À Athènes, *sōfrōn* se disait surtout de celui dont les désirs restent mesurés.
+Vivre avec une tête saine et des désirs tenus : c'est vivre (*sōfronōs* / σωφρόνως). Le mot est l'adverbe de *sōfrōn*, « sain d'esprit », puis « prudent ». À [[Athenai|Athēnai]], *sōfrōn* se disait surtout de celui dont les désirs restent mesurés.
 
 La lettre à [[Titos]] pose trois adverbes à la suite. La faveur d'**ʾĔlohīm** nous éduque, pour que « *nous vivions* sōfronōs, *avec justice et avec piété dans l'âge présent* » (*Tite* 2:12). Juste avant, il s'agit de renoncer aux « *désirs du monde* ». Ce voisinage fait penser à la maîtrise des désirs.
 

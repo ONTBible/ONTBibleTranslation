@@ -24,7 +24,7 @@ Elle compte ailleurs. « *Tout est venu à l'existence* di'*lui* », dit *Jean
 
 ### À cause de
 
-Quand le mot qui suit change de forme, *dia* change de sens : il donne la raison. « *Le* shabbāth *est venu à l'existence* dia *l'homme, et non l'homme* dia *le* shabbāth » (*Marc* 2:27) : à cause de lui, pour lui. De là deux tournures très courantes, *dia touto*, « c'est pourquoi », et *dia ti*, « pourquoi ? ».
+Quand le mot qui suit change de forme, *dia* change de sens : il donne la raison. « *Le* *shabbāth* *est venu à l'existence* dia *l'homme, et non l'homme* dia *le* *shabbāth* » (*Marc* 2:27) : à cause de lui, pour lui. De là deux tournures très courantes, *dia touto*, « c'est pourquoi », et *dia ti*, « pourquoi ? ».
 
 La Septante, la traduction grecque de la Bible hébraïque, met *dia* 193 fois sur 629 là où l'hébreu a (*ʿal* / עַל | *dia* / διά), « sur ». L'hébreu pose la conséquence sur sa cause. Pour « c'est pourquoi on l'appela ville de [[Dawid|Dāwid]] » (*1 Chroniques* 11:7), il dit *ʿal kén*, mot à mot « sur ainsi ». Mais *ʿal* sert à bien d'autres choses, et *dia* n'est qu'un de ses rendus.
 

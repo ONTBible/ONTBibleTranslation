@@ -20,7 +20,7 @@ Au théâtre, à la revue des troupes, devant une ville que l'on étudie : on s'
 
 ### Ceux qui ont vu
 
-« *Et la parole est devenue* **bāsāř**, *et elle a dressé sa tente parmi nous, et nous* etheasametha *sa* **kāvōd** » (*Jean* 1:14). La première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] place ce verbe entre les yeux et les mains : « *ce que nous avons vu de nos yeux, ce que nous* etheasametha *et que nos mains ont touché* » (*1 Jean* 1:1).
+« *Et le* **dāvāř** *est devenu* **bāsāř**, *et il a dressé sa tente parmi nous, et nous* etheasametha *sa* **kāvōd** » (*Jean* 1:14). La première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] place ce verbe entre les yeux et les mains : « *ce que nous avons vu de nos yeux, ce que nous* etheasametha *et que nos mains ont touché* » (*1 Jean* 1:1).
 
 La même lettre pose aussi la limite : « **ʾĔlohīm**, *personne jamais ne le* tetheatai » (*1 Jean* 4:12).
 

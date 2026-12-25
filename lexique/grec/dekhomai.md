@@ -12,17 +12,17 @@
 
 Un intendant dit à celui qui doit de l'huile : « Dexai *ton billet, assieds-toi vite et écris cinquante* » (*Luc* 16:6). Le verbe (*dekhomai* / δέχομαι) veut dire prendre, mais ==prendre ce que l'on vous présente==. On le dit aussi d'un liquide que l'on recueille dans un vase.
 
-Au Temple, [[Shimʿon-le-tsaddiq|Shimʿōn]] est là quand les parents font entrer le petit enfant, « *et lui-même le* edexato *dans ses bras* » (*Luc* 2:28).
+Au Temple, [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] est là quand les parents font entrer le petit enfant, « *et lui-même le* edexato *dans ses bras* » (*Luc* 2:28).
 
 ### Ouvrir sa porte
 
 Quand on reçoit quelqu'un, le mot devient celui de l'accueil. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prévient ses envoyés : « *si quelqu'un ne vous* dexētai *pas et n'écoute pas vos paroles* », qu'ils sortent en secouant la poussière de leurs pieds (*Matthieu* 10:14).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] était affaibli dans sa **bāsāř** quand il est venu chez les Galates. Ils ne l'ont pas méprisé. « *Comme un* **malʾākh** d'**ʾĔlohīm** *vous m'avez* edexasthe » (*Galates* 4:14).
+[[Shaʾul-de-Tarsos|Shāʾūl]] était affaibli dans son **bāsāř** quand il est venu chez les gens de [[Galatia]]. Ils ne l'ont pas méprisé. « *Comme un* **malʾākh** d'**ʾĔlohīm** *vous m'avez* edexasthe » (*Galates* 4:14).
 
 ### Recevoir une parole
 
-Une parole aussi se reçoit. Les Thessaloniciens l'ont entendue de [[Shaʾul-de-Tarsos|Shāʾūl]] et de ses compagnons, et « edexasthe *non une parole d'hommes, mais, comme elle l'est en vérité, une parole* d'**ʾĔlohīm** » (*1 Thessaloniciens* 2:13).
+Une parole aussi se reçoit. Les gens de [[Thessalonike|Thessalonikē]] l'ont entendue de [[Shaʾul-de-Tarsos|Shāʾūl]] et de ses compagnons, et « edexasthe *non une parole d'hommes, mais, comme elle l'est en vérité, une parole* d'**ʾĔlohīm** » (*1 Thessaloniciens* 2:13).
 
 Une phrase reste ouverte : « *celui qui ne* dexētai *pas le règne* d'**ʾĔlohīm** *comme un petit enfant n'y entrera pas* » (*Marc* 10:15). Est-ce le recevoir comme un enfant reçoit, ou comme on accueille un enfant ? Le grec permet les deux. Au verset suivant, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend les enfants dans ses bras.
 

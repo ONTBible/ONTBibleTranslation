@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-La vigne lance ses vrilles et s'accroche. Les Grecs nommaient cette prise (*antilēmpsis* / ἀντίλημψις). Plus tard, le mot a voulu dire « secours » : en Égypte, on l'écrivait dans les demandes adressées aux rois.
+La vigne lance ses vrilles et s'accroche. Les Grecs nommaient cette prise (*antilēmpsis* / ἀντίλημψις). Plus tard, le mot a voulu dire « secours » : en [[Mitsrayim|Mitsřayim]], on l'écrivait dans les demandes adressées aux rois.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] énumère ce qu'**ʾĔlohīm** a placé dans le **qāhāl**. Après les guérisons viennent les « antilēmpseis » (*1 Corinthiens* 12:28), au pluriel : des actes d'aide. Il ne dit pas lesquels. Ils sont dans la même liste que les **shəlīḥīm** et les **nəvīʾīm**.
 

@@ -10,7 +10,7 @@ Dans les vieux poèmes grecs, des chevaux se prennent dans une branche ; ailleur
 
 Les deux emplois sont des phrases négatives : le mal attendu n'arrive pas. À [[Kefar-Naḥum|Kəfař-Naḥūm]], un *daimonion* jette un homme au milieu, puis « *il sortit de lui sans lui faire aucun mal* », *mēden blapsan* (*Luc* 4:35).
 
-L'autre emploi est une promesse faite à ceux qui auront fait confiance : « *s'ils boivent quelque chose de mortel, cela ne leur fera aucun mal* », *ou mē blapsē* (*Marc* 16:18).
+L'autre emploi est dans les derniers versets de *Marc*, absents d'une partie des manuscrits anciens. C'est une promesse faite à ceux qui auront fait confiance : « *s'ils boivent quelque chose de mortel, cela ne leur fera aucun mal* », *ou mē blapsē* (*Marc* 16:18).
 
 ## D'où nous le savons
 

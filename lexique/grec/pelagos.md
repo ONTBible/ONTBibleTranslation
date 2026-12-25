@@ -11,7 +11,7 @@
 
 Quand un bateau quitte la côte, il gagne le (*pelagos* / πέλαγος), ==le large==. Les Grecs l'opposaient à la route qui longe la terre. *Thalassa* est la mer en général ; *pelagos*, son étendue ouverte. Ils en tiraient des images : une mer de richesses, une mer de malheurs. On ne sait pas d'où vient le mot.
 
-Il nommait aussi une partie de mer précise. Sur la route de [[Rome|Rōmē]], le navire de [[Shaʾul-de-Tarsos|Shāʾūl]] traverse « *le* pelagos *qui borde la* [[Kilikia]] *et la Pamphylie* » (*Actes* 27:5).
+Il nommait aussi une partie de mer précise. Sur la route de [[Rome|Rōmē]], le navire de [[Shaʾul-de-Tarsos|Shāʾūl]] traverse « *le* pelagos *qui borde la* [[Kilikia]] *et la* [[Pamfulia]] » (*Actes* 27:5).
 
 L'autre emploi met les deux noms ensemble. Pour qui ferait trébucher « *un de ces petits qui me font confiance* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], mieux vaudrait une meule d'âne au cou « *et qu'il soit englouti dans le* pelagei *de la mer* » (*Matthieu* 18:6).
 

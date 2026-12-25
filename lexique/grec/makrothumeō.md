@@ -26,7 +26,7 @@ Le verbe sert aussi pour l'attente, sans colère à retenir. « *Voici, le cult
 
 La seconde lettre de [[Kefaʾ|Kéfāʾ]] répond à ceux qui parlent de retard : le Seigneur « makrothumei *envers vous, ne voulant pas que certains se perdent* » (*2 Pierre* 3:9).
 
-Une phrase de Luc reste difficile. **ʾĔlohīm** fera justice à ceux qui crient vers lui jour et nuit, « *et il* makrothumei *à leur sujet ?* » (*Luc* 18:7). On peut comprendre qu'il est patient avec eux, ou se demander s'il les fait attendre : le grec connaît aussi le sens « tarder à secourir ».
+Une phrase de [[Loukas|Lūqās]] reste difficile. **ʾĔlohīm** fera justice à ceux qui crient vers lui jour et nuit, « *et il* makrothumei *à leur sujet ?* » (*Luc* 18:7). On peut comprendre qu'il est patient avec eux, ou se demander s'il les fait attendre : le grec connaît aussi le sens « tarder à secourir ».
 
 ## D'où nous le savons
 

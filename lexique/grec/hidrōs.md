@@ -12,7 +12,7 @@
 
 La sueur coule sur celui qui peine : c'est (*hidrōs* / ἱδρώς). Les Grecs y voyaient le signe de l'effort. Ils appelaient aussi « sueur » la gomme qui perle sur un arbre.
 
-Au mont des Oliviers, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie à genoux, dans l'angoisse. « *Et sa* hidrōs *devint comme des caillots de sang qui descendaient sur la terre* » (*Luc* 22:44). Le texte dit « comme ». Certaines éditions du grec mettent ce verset en doute.
+Au [[Mont-des-Oliviers|mont des Oliviers]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie à genoux, dans l'angoisse. « *Et sa* hidrōs *devint comme des caillots de sang qui descendaient sur la terre* » (*Luc* 22:44). Le texte dit « comme ». Certaines éditions du grec mettent ce verset en doute.
 
 La Septante emploie ce mot dans *Genèse* 3:19, pour l'hébreu *zéʿāh* : « *à la sueur de ton visage tu mangeras du pain* ».
 

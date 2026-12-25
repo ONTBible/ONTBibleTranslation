@@ -12,7 +12,7 @@ Un forgeron, un charpentier de navires, un devin ont chacun leur (*tekhnē* / τ
 
 À [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] loge chez [[Akulas]] et travaille avec lui, parce qu'ils ont le même métier : « *ils étaient fabricants de tentes, de* tekhnē » (*Actes* 18:3).
 
-Peu avant, devant les Athéniens, il a parlé des images qu'on façonne. Le divin, dit-il, n'est pas semblable à de l'or, de l'argent ou de la pierre, « *gravure de la* tekhnēs *et de la pensée d'un homme* » (*Actes* 17:29).
+Peu avant, à [[Athenai|Athēnai]], il a parlé des images qu'on façonne. Le divin, dit-il, n'est pas semblable à de l'or, de l'argent ou de la pierre, « *gravure de la* tekhnēs *et de la pensée d'un homme* » (*Actes* 17:29).
 
 Quand [[Bavel|Bāvèl]] tombe, dans l'*Apocalypse*, un **malʾākh** lui annonce : « *aucun artisan, de quelque* tekhnēs *que ce soit, ne se trouvera plus chez toi* » (*Apocalypse* 18:22).
 

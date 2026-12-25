@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-« *La quinzième année de* l'hēgemonia *de* [[Tiberios]] *César* » (*Luc* 3:1). C'est ainsi que *Luc* date la venue de la parole à [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], dans le désert.
+« *La quinzième année de* l'hēgemonias *de* [[Tiberios]] Kaisar » (*Luc* 3:1). C'est ainsi que *Luc* date la venue de la parole à [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], dans le désert.
 
 L'(*hēgemonia* / ἡγεμονία) est d'abord le fait de marcher en tête. Le mot a pris le sens de commandement : celui d'un général, celui d'une cité sur les autres, celui d'un empereur. Notre « hégémonie » en est sorti. Ici, il s'agit ==du temps qu'un homme a passé au pouvoir==.
 

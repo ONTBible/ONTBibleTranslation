@@ -15,7 +15,7 @@ Sur l'île de [[Melite|Melitē]], le père de [[Poplios]] est couché. Il est «
 
 L'auteur emploie une forme tardive ; le grec plus ancien disait *dusenteria*. Il met aussi « fièvres » au pluriel, et nomme les deux maux ensemble.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] entre chez le malade, prie, pose les mains sur lui et le guérit. Le mot ne paraît nulle part ailleurs dans la Bəřīth Ḥădāshāh.
+[[Shaʾul-de-Tarsos|Shāʾūl]] entre chez le malade, prie, pose les mains sur lui et le guérit. Le mot ne paraît nulle part ailleurs dans la *Bəřīth Ḥădāshāh*.
 
 ## D'où nous le savons
 

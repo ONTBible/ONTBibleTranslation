@@ -10,7 +10,7 @@
 
 Une tache rougeâtre ronge le fer, une croûte verte couvre le bronze : c'est l'(*ios* / ἰός), la rouille. Le même mot, écrit pareil, désigne aussi le venin du serpent, et même une flèche. Seule la phrase permet de choisir.
 
-La lettre de *Jacques* emploie les deux premiers sens. La langue, dit-elle, est « *un mal sans repos, pleine d'un* ios *qui porte la mort* » (*Jacques* 3:8) : du venin. Plus loin, elle s'adresse aux riches : « *Votre or et votre argent sont rouillés, et leur* ios *vous sera un témoignage* » (*Jacques* 5:3). Cette rouille, ajoute-t-elle, leur mangera le **bāsāř**.
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] emploie les deux premiers sens. La langue, dit-elle, est « *un mal sans repos, pleine d'un* ios *qui porte la mort* » (*Jacques* 3:8) : du venin. Plus loin, elle s'adresse aux riches : « *Votre or et votre argent sont rouillés, et leur* ios *vous sera un témoignage* » (*Jacques* 5:3). Cette rouille, ajoute-t-elle, leur mangera le **bāsāř**.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] cite un psaume contre les langues trompeuses : « *un* ios *d'aspics est sous leurs lèvres* » (*Romains* 3:13). La Septante, la traduction grecque de la Bible hébraïque, avait déjà mis *ios* dans ce psaume. L'hébreu y a (*ḥémāh* / חֵמָה), un mot qui dit aussi la rage (*Psaumes* 140:4 (140:3)).
 

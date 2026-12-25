@@ -10,7 +10,7 @@
 
 Partout, de tous côtés : (*pantakhē* / πανταχῇ) est un adverbe tiré de *pas*, « tout ». Il ne paraît ici qu'une fois. Son proche parent *pantakhou*, de même sens, revient sept fois.
 
-Des [[Ioudaioi|Yəhūdīm]] venus d'Asie ont mis la main sur [[Shaʾul-de-Tarsos|Shāʾūl]] dans le Temple. Ils crient : « *Voici l'homme qui, contre le peuple et la* Tōřāh *et ce* **māqōm**, *enseigne tout le monde* pantakhē » (*Actes* 21:28). En grec, les deux mots se touchent, *pantas pantakhē* : tous, partout.
+Des [[Ioudaioi|Yəhūdīm]] venus d'[[Asia]] ont mis la main sur [[Shaʾul-de-Tarsos|Shāʾūl]] dans le Temple. Ils crient : « *Voici l'homme qui, contre le peuple et la* Tōřāh *et ce* **māqōm**, *enseigne tout le monde* pantakhē » (*Actes* 21:28). En grec, les deux mots se touchent, *pantas pantakhē* : tous, partout.
 
 ## D'où nous le savons
 

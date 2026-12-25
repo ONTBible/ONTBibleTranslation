@@ -12,7 +12,7 @@
 
 Celui qui détruit. (*olothreutēs* / ὀλοθρευτής) est le nom tiré du verbe *olothreuō*, « détruire ». Abbott-Smith ne le trouve nulle part ailleurs que dans ce verset.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] rappelle aux Corinthiens ce qui est arrivé aux pères dans le désert : « *Ne murmurez pas non plus, comme certains d'entre eux ont murmuré, et ils ont péri par* l'olothreutou » (*1 Corinthiens* 10:10).
+[[Shaʾul-de-Tarsos|Shāʾūl]] rappelle aux gens de [[Korinthos]] ce qui est arrivé aux pères dans le désert : « *Ne murmurez pas non plus, comme certains d'entre eux ont murmuré, et ils ont péri par* l'olothreutou » (*1 Corinthiens* 10:10).
 
 L'article dit « le » destructeur, comme si chacun savait de qui il s'agit. La lettre ne l'explique pas.
 

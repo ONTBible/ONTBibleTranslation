@@ -12,7 +12,7 @@
 
 À [[Laodikeia]], le souhait est un reproche : « *tu n'es ni froid ni bouillant.* Ofelon *tu étais froid ou bouillant !* » (*Apocalypse* 3:15).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert trois fois, et le ton est vif. Aux Corinthiens, qui se croient déjà comblés : « *sans nous vous êtes devenus rois ; et* ofelon *vous l'étiez devenus, pour que nous aussi nous soyons rois avec vous !* » (*1 Corinthiens* 4:8). Aux Galates, à propos de ceux qui les poussent à la circoncision : « Ofelon *ils iront jusqu'à se mutiler, ceux qui vous bouleversent !* » (*Galates* 5:12). Cette fois le verbe est au futur, et la chose est faisable.
+[[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert trois fois, et le ton est vif. Aux gens de [[Korinthos]], qui se croient déjà comblés : « *sans nous vous êtes devenus rois ; et* ofelon *vous l'étiez devenus, pour que nous aussi nous soyons rois avec vous !* » (*1 Corinthiens* 4:8). Aux gens de [[Galatia]], à propos de ceux qui les poussent à la circoncision : « Ofelon *ils iront jusqu'à se mutiler, ceux qui vous bouleversent !* » (*Galates* 5:12). Cette fois le verbe est au futur, et la chose est faisable.
 
 ## D'où nous le savons
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Des Sadducéens interrogent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : une femme a eu sept maris, duquel sera-t-elle l'épouse au relèvement des morts ? Il répond qu'on ne s'y marie pas. Puis il donne la raison : « *Ils ne peuvent plus mourir, car ils sont* isangeloi, *et ils sont fils* d'**ʾĔlohīm** » (*Luc* 20:36).
+Des [[Saddoukaioi]] interrogent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : une femme a eu sept maris, duquel sera-t-elle l'épouse au relèvement des morts ? Il répond qu'on ne s'y marie pas. Puis il donne la raison : « *Ils ne peuvent plus mourir, car ils sont* isangeloi, *et ils sont fils* d'**ʾĔlohīm** » (*Luc* 20:36).
 
 (*Isangelos* / ἰσάγγελος) réunit *isos*, « égal », et *angelos*, l'envoyé, le **malʾākh**. On comprend « semblables aux **malʾākhīm** » ou « égaux à eux ». La phrase ne nomme qu'un point commun, la mort qui n'a plus prise. Elle ne dit pas qu'ils deviennent des **malʾākhīm**.
 

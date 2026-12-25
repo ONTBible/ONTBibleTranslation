@@ -11,7 +11,7 @@
 
 Détruire sans rien laisser : (*exolethreuō* / ἐξολεθρεύω) est rare chez les écrivains grecs, et la Septante, la traduction grecque de la Bible hébraïque, en est pleine. Sur 109 emplois comparés, 51 rendent (*kāřath* / כָּרַת | *exolethreuō* / ἐξολεθρεύω), « couper ». L'hébreu voit ==une coupure== là où le grec voit une ruine.
 
-Au Temple, [[Kefaʾ|Kéfāʾ]] cite [[Mosheh|Moshèh]] sur le **nāvīʾ** à venir : « *toute* **nèfèsh** *qui n'écoutera pas ce* **nāvīʾ** exolethreuthēsetai *du peuple* » (*Actes* 3:23). La fin ressemble à *Lévitique* 23:29, où l'hébreu a justement *kāřath* : être coupé de son peuple.
+Au Temple, [[Kefaʾ|Kéfāʾ]] cite [[Mosheh|Moshèh]] sur le **nāvīʾ** à venir : « *toute* **nèfèsh** *qui n'écoutera pas ce* **nāvīʾ** exolethreuthēsetai *du peuple* » (*Actes* 3:23). La fin ressemble à *Lévitique* 23:29, où l'hébreu a justement *kāřath*, être coupé de son peuple, et la Septante ce même verbe grec.
 
 ## D'où nous le savons
 

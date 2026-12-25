@@ -13,7 +13,7 @@ Nettoyer à fond, et jeter dehors. (*ekkathairō* / ἐκκαθαίρω) ajoute 
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] nomme ce qu'on jette : « ekkatharate *le vieux levain, afin que vous soyez une pâte nouvelle* » (*1 Corinthiens* 5:7). Il pense à *Pèsaḥ*, qu'il cite aussitôt après, et à ses pains sans levain.
 
-La deuxième lettre à Timothée nomme ce qu'on nettoie, et c'est soi-même. Dans une grande maison, certains objets servent à l'honneur et d'autres au déshonneur. « *Si donc quelqu'un* ekkatharēi *lui-même de ces choses, il sera un objet pour l'honneur* » (*2 Timothée* 2:21).
+La deuxième lettre à [[Timoteos|Timotheos]] nomme ce qu'on nettoie, et c'est soi-même. Dans une grande maison, certains objets servent à l'honneur et d'autres au déshonneur. « *Si donc quelqu'un* ekkatharēi *lui-même de ces choses, il sera un objet pour l'honneur* » (*2 Timothée* 2:21).
 
 ## D'où nous le savons
 

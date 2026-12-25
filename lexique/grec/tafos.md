@@ -10,7 +10,7 @@
 
 Chez Homère, le (*tafos* / τάφος) est ce qu'on fait pour un mort, les rites et jusqu'au repas des funérailles. Ensuite, c'est le lieu : la tombe. Dans le Nouveau Testament, il ne reste que le lieu.
 
-Six des sept emplois sont dans *Matthieu*. [[Miryam-de-Migdal|Miřyām]] et l'autre [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]] sont « *assises en face du* tafos » où l'on vient de déposer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 27:61). Plus tôt, il disait aux scribes et aux [[Farisaioi|Pəřūshīm]] : « *vous ressemblez à des* tafois *blanchis à la chaux* », beaux dehors, pleins d'os au dedans (*Matthieu* 23:27).
+Six des sept emplois sont dans *Matthieu*. [[Miryam-de-Migdal|Miřyām]] et l'autre [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]] sont « *assises en face du* tafou » où l'on vient de déposer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 27:61). Plus tôt, il disait aux scribes et aux [[Farisaioi|Pəřūshīm]] : « *vous ressemblez à des* tafois *blanchis à la chaux* », beaux dehors, pleins d'os au dedans (*Matthieu* 23:27).
 
 ### Une gorge ouverte
 

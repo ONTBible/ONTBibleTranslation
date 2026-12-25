@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier à [[Rome|Rōmē]], reçoit les premiers des [[Ioudaioi|Yəhūdīm]] de la ville. « *C'est à cause de l'espérance d'[[Yisraʾel|Yisřāʾél]] **que je* perikeimai *cette chaîne* » (*Actes* 28:20) : je l'ai autour de moi.
+[[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier à [[Rome|Rōmē]], reçoit les premiers des [[Ioudaioi|Yəhūdīm]] de la ville. « *C'est à cause de l'espérance* d'[[Yisraʾel|Yisřāʾél]] *que je* perikeimai *cette chaîne* » (*Actes* 28:20) : je l'ai autour de moi.
 
 Le verbe (*perikeimai* / περίκειμαι) dit une chose posée tout autour, ou celui qui la porte. *Keimai*, c'est « être étendu, être posé ». Une meule peut ainsi entourer un cou. Mieux vaudrait cela, et la mer, que de faire trébucher un de ces petits (*Marc* 9:42).
 

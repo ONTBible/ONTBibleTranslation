@@ -10,7 +10,7 @@
 
 Des gens se placent tout autour de quelqu'un, et le cercle se ferme. C'est (*kukloō* / κυκλόω), « entourer », de *kuklos*, le cercle. Le verbe ne dit pas dans quelle intention. À [[Yerushalayim|Yəřūshālayim]], les [[Ioudaioi|Yəhūdīm]] entourent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour obtenir une réponse (*Jean* 10:24). À [[Lustra]], [[Shaʾul-de-Tarsos|Shāʾūl]] vient d'être lapidé et laissé pour mort ; les disciples l'entourent, il se lève et rentre dans la ville (*Actes* 14:20). Ailleurs, ce sont des armées autour de [[Yerushalayim|Yəřūshālayim]] (*Luc* 21:20).
 
-Le verbe peut aussi dire qu'on fait le tour. La Septante, la traduction grecque de la Bible hébraïque, le met 31 fois sur 39 pour (*sāvav* / סָבַב | *kukloō* / κυκλόω), tourner, entourer. C'est le verbe de l'ordre donné devant [[Yeriḥo|Yəřīḥō]] : « *vous ferez le tour de la ville* » (*Josué* 6:3). La lettre aux Hébreux s'en souvient : « *par la confiance, les murs de* [[Yeriḥo|Yəřīḥō]] *tombèrent, après avoir été* kuklōthenta *pendant sept jours* » (*Hébreux* 11:30).
+Le verbe peut aussi dire qu'on fait le tour. La Septante, la traduction grecque de la Bible hébraïque, le met 31 fois sur 39 pour (*sāvav* / סָבַב | *kukloō* / κυκλόω), tourner, entourer. C'est le verbe hébreu de l'ordre donné devant [[Yeriḥo|Yəřīḥō]] : « *vous ferez le tour de la ville* » (*Josué* 6:3). La lettre aux Hébreux s'en souvient : « *par la confiance, les murs de* [[Yeriḥo|Yəřīḥō]] *tombèrent, après avoir été* kuklōthenta *pendant sept jours* » (*Hébreux* 11:30).
 
 ## D'où nous le savons
 

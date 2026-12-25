@@ -17,13 +17,13 @@ On ne trouve presque pas ce verbe ailleurs en grec. On a supposé qu'il s'était
 
 ### Voir, puis faire
 
-Il ne paraît que chez *Matthieu*, *Marc* et *Luc*, onze fois. Huit fois, il s'agit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Souvent, il vient de voir quelqu'un. Devant une veuve qui enterre son fils unique, « *le Seigneur, l'ayant vue,* esplankhnisthē *sur elle et lui dit : Ne pleure pas* » (*Luc* 7:13). Aussitôt après, il touche le cercueil.
+Il ne paraît que chez *Matthieu*, *Marc* et *Luc*, onze fois. Huit fois, il s'agit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Souvent, il vient de voir quelqu'un. Devant une veuve qui enterre son fils unique, « *le Seigneur, l'ayant vue,* esplankhnisthē *sur elle et lui dit : Ne pleure pas* » (*Luc* 7:13). Aussitôt après, il touche la civière où l'on porte le mort.
 
 Il le dit aussi de lui-même, devant des gens restés trois jours avec lui : « Splankhnizomai *sur la foule* […] *ils n'ont pas de quoi manger* » (*Marc* 8:2).
 
 ### Trois hommes dans des histoires
 
-Les trois autres emplois sont dans des paraboles. Un maître remet sa dette à un serviteur (*Matthieu* 18:27). Un Samaritain voit un blessé, et il s'approche (*Luc* 10:33). Un père aperçoit son fils qui revient : « *comme il était encore loin, son père le vit et* esplankhnisthē, *et courant, il se jeta à son cou* » (*Luc* 15:20).
+Les trois autres emplois sont dans des paraboles. Un maître remet sa dette à un serviteur (*Matthieu* 18:27). Un homme de [[Shomron|Shoməřōn]] voit un blessé, et il s'approche (*Luc* 10:33). Un père aperçoit son fils qui revient : « *comme il était encore loin, son père le vit et* esplankhnisthē, *et courant, il se jeta à son cou* » (*Luc* 15:20).
 
 ## D'où nous le savons
 

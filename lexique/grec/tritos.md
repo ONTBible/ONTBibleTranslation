@@ -25,7 +25,7 @@ Au neutre, le mot peut vouloir dire « pour la troisième fois ». Au bord du 
 
 ### Le tiers, et une hauteur
 
-L'Apocalypse emploie le mot 23 fois, dont 15 pour une fraction, le tiers. À la quatrième trompette, « *fut frappé le* triton *du soleil et le* triton *de la lune et le* triton *des étoiles* » (*Apocalypse* 8:12).
+L'*Apocalypse* emploie le mot 23 fois, dont 15 pour une fraction, le tiers. À la quatrième trompette, « *fut frappé le* triton *du soleil et le* triton *de la lune et le* triton *des étoiles* » (*Apocalypse* 8:12).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], lui, connaît un homme « *saisi jusqu'au* tritou **shāmayim** » (*2 Corinthiens* 12:2). Il ne dit pas combien il y en a, ni ce qu'est ce troisième. Un peu plus loin, il parle du paradis (*2 Corinthiens* 12:4).
 

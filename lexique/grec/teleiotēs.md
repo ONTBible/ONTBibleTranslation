@@ -10,9 +10,9 @@
 
 Quand rien ne manque plus à une chose, cet état porte un nom : la (*teleiotēs* / τελειότης). C'est la qualité de ce qui est *teleios*, complet, arrivé à sa taille.
 
-La lettre aux Colossiens prend l'image du vêtement. Elle demande de revêtir la bonté, l'humilité, la patience, puis d'ajouter une dernière pièce : « *et par-dessus tout cela, l'amour, qui est le lien de la* teleiotēs » (*Colossiens* 3:14). On peut comprendre que l'amour attache tout le reste en un ensemble complet, ou qu'il est le lien le plus achevé. La phrase permet les deux.
+La lettre aux Colossiens prend l'image du vêtement. Elle demande de revêtir la bonté, l'humilité, la patience, puis d'ajouter une dernière pièce : « *et par-dessus tout cela, l'amour, qui est le lien de la* teleiotētos » (*Colossiens* 3:14). On peut comprendre que l'amour attache tout le reste en un ensemble complet, ou qu'il est le lien le plus achevé. La phrase permet les deux.
 
-La lettre aux Hébreux vient de reprocher à ses destinataires d'en être encore au lait des tout-petits. Elle les entraîne alors plus loin : « *portons-nous vers la* teleiotēs », sans poser de nouveau les fondations (*Hébreux* 6:1). Ici, « maturité » convient bien.
+La lettre aux Hébreux vient de reprocher à ses destinataires d'en être encore au lait des tout-petits. Elle les entraîne alors plus loin : « *portons-nous vers la* teleiotēta », sans poser de nouveau les fondations (*Hébreux* 6:1). Ici, « maturité » convient bien.
 
 ## D'où nous le savons
 

@@ -15,7 +15,7 @@ L'(*huakinthos* / ὑάκινθος) est d'abord une fleur bleue. Les Grecs la d
 
 Le nom est passé à une pierre précieuse de la même couleur, peut-être le saphir. C'est elle qu'on trouve ici : elle est la onzième des douze pierres qui ornent les fondations de la muraille, dans la ville que décrit l'Apocalypse (*Apocalypse* 21:20).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, ce mot rend surtout *təkhélèth*, le bleu des tentures du sanctuaire (*Exode* 36:8).
+Dans la Septante, la traduction grecque de la Bible hébraïque, ce mot rend surtout *təkhélèth*, le bleu des tentures du sanctuaire (*Exode* 26:1).
 
 ## D'où nous le savons
 

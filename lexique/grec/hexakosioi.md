@@ -13,7 +13,7 @@
 
 La première, c'est le nombre de la bête : « hexakosioi *soixante-six* » (*Apocalypse* 13:18). Le texte invite celui qui a de l'intelligence à le calculer, « *car c'est un nombre d'homme* ». On peut comprendre : le nombre d'un homme précis, ou un nombre à la mesure des hommes. ==Le verset ne donne pas la solution.==
 
-La seconde, c'est une distance. Du pressoir foulé hors de la ville sort du sang « *jusqu'aux mors des chevaux, sur mille* hexakosioi *stades* » (*Apocalypse* 14:20).
+La seconde, c'est une distance. Du pressoir foulé hors de la ville sort du sang « *jusqu'aux mors des chevaux, sur mille* hexakosiōn *stades* » (*Apocalypse* 14:20).
 
 L'hébreu écrit ce nombre en deux mots, *shésh méʾōth*, « six centaines ». La Septante, la traduction grecque de la Bible hébraïque, les réunit en un seul. Les 18 emplois comparés répondent tous à (*méʾāh* / מֵאָה | *hexakosioi* / ἑξακόσιοι), « cent », accompagné de son six.
 

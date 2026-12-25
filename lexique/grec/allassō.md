@@ -12,7 +12,7 @@ On ôte un vêtement, on en met un autre. On donne une chose, on en reçoit une 
 
 La Septante, la traduction grecque de la Bible hébraïque, le met souvent sur (*ḥālaf* / חָלַף | *allassō* / ἀλλάσσω), « passer ». En *Genèse* 35:2, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] demande aux siens de changer leurs habits : l'hébreu dit « *faites passer vos vêtements* ». ==Changer d'habit, c'est laisser passer l'ancien.==
 
-*Hébreux* 1:12 reprend cette image d'un psaume : les cieux, « *comme un vêtement, seront changés* ». Et [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour les morts et les vivants du dernier jour : « *nous ne nous endormirons pas tous, mais tous nous serons changés* » (*1 Corinthiens* 15:51).
+*Hébreux* 1:12 reprend cette image d'un psaume : les **shāmayim**, « *comme un vêtement, seront changés* ». Et [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour les morts et les vivants du dernier jour : « *nous ne nous endormirons pas tous, mais tous nous serons changés* » (*1 Corinthiens* 15:51).
 
 Le verbe dit aussi l'échange, et l'on peut y perdre. Des hommes « *ont changé la* **kāvōd** *de l'incorruptible* **ʾĔlohīm** » contre l'image d'un homme, d'oiseaux, de bêtes (*Romains* 1:23).
 

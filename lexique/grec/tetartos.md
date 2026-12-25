@@ -15,7 +15,7 @@ Après le troisième vient le (*tetartos* / τέταρτος), « quatrième �
 
 ### La dernière partie de la nuit
 
-La nuit se découpait en tours de garde. C'est « *à la* tetartē *garde de la nuit* » que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient vers ses disciples en marchant sur la mer (*Matthieu* 14:25). Marc ajoute qu'il les a vus peiner à ramer, le vent contre eux (*Marc* 6:48).
+La nuit se découpait en tours de garde. C'est « *à la* tetartē *garde de la nuit* » que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient vers ses disciples en marchant sur la mer (*Matthieu* 14:25). *Marc* ajoute qu'il les a vus peiner à ramer, le vent contre eux (*Marc* 6:48).
 
 [[Kornelios|Kornēlios]] compte des jours avec le même mot. Il raconte ce qui lui est arrivé « *depuis le* tetartēs *jour* », c'est-à-dire trois ou quatre jours plus tôt, selon qu'on compte ou non celui où il parle (*Actes* 10:30).
 

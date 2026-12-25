@@ -19,7 +19,7 @@ C'est le sens ancien : être au service de quelqu'un, d'un maître, de ses paren
 
 Dans le Nouveau Testament, sur quarante-trois emplois, presque tous parlent de malades. En français, soigner n'est pas encore guérir. Le verbe grec couvre les deux, et le verset dit où l'on en est. L'homme de *Jean* 5:10 est « *celui qui a été guéri* » : il porte déjà son lit.
 
-On épie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour savoir « *s'il le* therapeusei *le jour du* shabbāth » (*Marc* 3:2). Lui-même s'attend à ce qu'on lui lance un proverbe : « *Médecin*, therapeuson-*toi toi-même* » (*Luc* 4:23).
+On épie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour savoir « *s'il le* therapeusei *le jour du* *shabbāth* » (*Marc* 3:2). Lui-même s'attend à ce qu'on lui lance un proverbe : « *Médecin*, therapeuson-*toi toi-même* » (*Luc* 4:23).
 
 ### La plaie de la bête
 

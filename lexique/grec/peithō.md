@@ -10,7 +10,7 @@
 
 ### Gagner quelqu'un
 
-On peut forcer un homme, ou le gagner. Le verbe (*peithō* / πείθω) dit la seconde manière, et les Grecs l'opposaient à la violence. Il sert pour le bon et pour le mauvais. À [[Korinthos]], chaque shabbat, [[Shaʾul-de-Tarsos|Shāʾūl]] discute dans la synagogue, « *et il* epeithen *des* [[Ioudaioi|Yəhūdīm]] *et des Grecs* » (*Actes* 18:4). À [[Yerushalayim|Yəřūshālayim]], les chefs des **kohănīm** et les anciens « epeisan *les foules de demander* [[Bar-ʾAbbaʾ|Bař-ʾAbbāʾ]] » (*Matthieu* 27:20).
+On peut forcer un homme, ou le gagner. Le verbe (*peithō* / πείθω) dit la seconde manière, et les Grecs l'opposaient à la violence. Il sert pour le bon et pour le mauvais. À [[Korinthos]], chaque *shabbāth*, [[Shaʾul-de-Tarsos|Shāʾūl]] discute dans la synagogue, « *et il* epeithen *des* [[Ioudaioi|Yəhūdīm]] *et des* [[Hellenes|Hellēnes]] » (*Actes* 18:4). À [[Yerushalayim|Yəřūshālayim]], les chefs des **kohănīm** et les anciens « epeisan *les foules de demander* [[Bar-ʾAbbaʾ|Bař-ʾAbbāʾ]] » (*Matthieu* 27:20).
 
 Au présent, le verbe peut dire l'effort seul, sans le résultat. Le roi [[Agrippas]] répond à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *Pour un peu, tu me* peitheis *de me faire* khristianos » (*Actes* 26:28). Le verset ne dit pas sur quel ton.
 

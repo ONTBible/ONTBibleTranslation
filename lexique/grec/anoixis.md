@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est enchaîné, et il demande qu'on prie pour lui : « *qu'une parole me soit donnée à* l'anoixis *de ma bouche, pour faire connaître avec assurance le secret de la bonne annonce* » (*Éphésiens* 6:19).
+[[Shaʾul-de-Tarsos|Shāʾūl]] est enchaîné, et il demande qu'on prie pour lui : « *qu'une parole me soit donnée à* l'anoixis *de ma bouche, pour faire connaître avec assurance le secret de la bonne nouvelle* » (*Éphésiens* 6:19).
 
 L'(*anoixis* / ἄνοιξις) est le fait d'ouvrir, du verbe *anoigō*. Les Grecs le disent d'une grande porte. « Ouvrir la bouche », pour prendre la parole, est une tournure venue de l'hébreu. Il ne demande pas qu'on ouvre sa prison : il demande des mots.
 

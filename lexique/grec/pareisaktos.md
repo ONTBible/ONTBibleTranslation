@@ -11,7 +11,7 @@
 
 Un homme qu'on a fait entrer sans le dire : il est (*pareisaktos* / παρείσακτος), « introduit en cachette ». L'adjectif vient du verbe *pareisagō*, faire entrer à côté.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie une fois, contre « *les* pareisaktous *faux frères* » (*Galates* 2:4), entrés pour espionner « *notre liberté* ». L'affaire touche à la **mīlāh** : la phrase d'avant dit que [[Titos]], un Grec, n'y fut pas contraint.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie une fois, contre « *les* pareisaktous *faux frères* » (*Galates* 2:4), entrés pour espionner « *notre liberté* ». L'affaire touche à la **mīlāh** : la phrase d'avant dit que [[Titos]], qui est des [[Hellenes|Hellēnes]], n'y fut pas contraint.
 
 ==Le mot laisse voir une main derrière eux== : à la lettre, ils ont été introduits. Par qui, le verset ne le dit pas.
 

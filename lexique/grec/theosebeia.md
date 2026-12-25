@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Des femmes, et ce qui les pare : non pas les tresses, l'or, les perles ou les habits coûteux, mais de bonnes actions, « *ce qui convient à des femmes qui font profession de* theosebeia » (*1 Timothée* 2:10).
+Des femmes, et ce qui les pare : non pas les tresses, l'or, les perles ou les habits coûteux, mais de bonnes actions, « *ce qui convient à des femmes qui font profession de* theosebeian » (*1 Timothée* 2:10).
 
 La (*theosebeia* / θεοσέβεια) est la qualité du *theosebēs*, celui qui honore **ʾĔlohīm**. Le grec l'emploie pour le service qu'on lui rend autant que pour la crainte.
 

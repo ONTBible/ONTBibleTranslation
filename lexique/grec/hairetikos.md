@@ -12,7 +12,7 @@
 
 Celui qui sait choisir, disaient d'abord les Grecs. Puis celui qui divise, qui fait un parti à lui. (*hairetikos* / αἱρετικός) se forme sur le verbe « choisir », comme *hairesis*, le parti. Le français en a fait « hérétique », celui qui croit de travers.
 
-La lettre à [[Titos]] vient d'écarter les recherches folles, les querelles et les combats autour de la *Tōřāh*. Elle ajoute : « *l'homme* hairetikos, *après un premier et un second avertissement, écarte-le* » (*Tite* 3:10). Le mot ne paraît que là, et le verset ne dit pas ce que cet homme enseigne. Le voisinage parle de disputes.
+La lettre à [[Titos]] vient d'écarter les recherches folles, les querelles et les combats autour de la *Tōřāh*. Elle ajoute : « *l'homme* hairetikon, *après un premier et un second avertissement, écarte-le* » (*Tite* 3:10). Le mot ne paraît que là, et le verset ne dit pas ce que cet homme enseigne. Le voisinage parle de disputes.
 
 ## D'où nous le savons
 

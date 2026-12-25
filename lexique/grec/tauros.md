@@ -13,7 +13,7 @@ Le (*tauros* / ταῦρος) est le taureau. Le latin *taurus* est de la même 
 
 Les quatre emplois de ces livres parlent de bêtes tuées ou qu'on va tuer. Un roi prépare des noces : « *mes* tauroi *et mes bêtes grasses sont abattus, et tout est prêt* » (*Matthieu* 22:4).
 
-À [[Lustra]], la foule prend [[Barnabas]] pour [[Zeus]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour [[Hermes|Hermēs]]. Le **kohén** de [[Zeus]] amène aux portes « *des* taurous *et des couronnes* » pour les leur offrir (*Actes* 14:13).
+À [[Lustra]], la foule prend [[Barnabas]] pour [[Zeus]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour [[Hermes-dieu-des-Grecs|Hermēs]]. Le **kohén** de [[Zeus]] amène aux portes « *des* taurous *et des couronnes* » pour les leur offrir (*Actes* 14:13).
 
 La lettre aux Hébreux pense aux offrandes du sanctuaire : « *il est impossible que du sang de* taurōn *et de boucs enlève des manquements* » (*Hébreux* 10:4). Le verset d'avant explique que ces offrandes les rappellent chaque année.
 

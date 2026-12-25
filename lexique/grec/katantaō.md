@@ -8,13 +8,13 @@
 
 ### Toucher au but
 
-Un bateau entre au port, des voyageurs atteignent une ville : ils y « arrivent », (*katantaō* / καταντάω). Le livre des Actes emploie ce verbe comme on tient un carnet de route. On arrive à [[Derbe|Derbē]], puis à [[Lustra]] (*Actes* 16:1). On arrive à [[Efesos]] (*Actes* 18:19). Sur le chemin de [[Rome|Rōmē]], le bateau touche à Rhēgion (*Actes* 28:13).
+Un bateau entre au port, des voyageurs atteignent une ville : ils y « arrivent », (*katantaō* / καταντάω). Le livre des Actes emploie ce verbe comme on tient un carnet de route. On arrive à [[Derbe|Derbē]], puis à [[Lustra]] (*Actes* 16:1). On arrive à [[Efesos]] (*Actes* 18:19). Sur le chemin de [[Rome|Rōmē]], le bateau touche à [[Region|Rēgion]] (*Actes* 28:13).
 
 ### Arriver à plusieurs
 
 Le verbe sert aussi quand le but n'est pas un lieu. La lettre aux Éphésiens parle du temps qu'il faut « *jusqu'à ce que nous* katantēsōmen *tous à l'unité de la confiance* » (*Éphésiens* 4:13). [[Shaʾul-de-Tarsos|Shāʾūl]], devant le roi [[Agrippas]], dit que les douze tribus servent nuit et jour et espèrent *katantēsai* à la promesse (*Actes* 26:7).
 
-Quand il parle de lui, il reste prudent : « *si, d'une manière ou d'une autre, je* katantēsō *à la résurrection d'entre les morts* » (*Philippiens* 3:11).
+Quand il parle de lui, il reste prudent : « *si, d'une manière ou d'une autre, je* katantēsō *au relèvement d'entre les morts* » (*Philippiens* 3:11).
 
 ### Ce qui arrive jusqu'à nous
 

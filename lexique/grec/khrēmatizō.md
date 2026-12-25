@@ -13,7 +13,7 @@ Au début, (*khrēmatizō* / χρηματίζω) est un verbe d'affaires : négo
 
 Ici, sept emplois sur neuf parlent d'une instruction ou d'un avertissement de source divine. Les mages repartent par un autre chemin, « khrēmatisthentes *en songe de ne pas retourner vers* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] » (*Matthieu* 2:12). Dans la Septante, la traduction grecque de la Bible hébraïque, cinq emplois sur huit rendent (*dibbèř* / דִּבֶּר | *khrēmatizō* / χρηματίζω), « parler ». On le lit dans le livre de [[Yirmeyahu|Yiřməyāhū]], quand **YHWH** lui parle (*Jérémie* 30:2), ou quand il doit dire au peuple ce que **YHWH** a ordonné (*Jérémie* 26:2).
 
-Les deux autres emplois surprennent : le verbe y veut dire « porter un nom », peut-être le nom sous lequel on fait ses affaires. C'est à [[Antiokheia-de-Syrie|Antiokheia]] que les disciples ont porté pour la première fois le nom de *khristianoi* (*Actes* 11:26).
+Les deux autres emplois surprennent : le verbe y veut dire « porter un nom », peut-être le nom sous lequel on fait ses affaires. C'est à [[Antiokheia-de-Syrie|Antiokheia]] que les disciples ont porté pour la première fois le nom de [[Khristianoi]] (*Actes* 11:26).
 
 ## D'où nous le savons
 

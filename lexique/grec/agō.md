@@ -10,7 +10,7 @@
 
 ### Un blessé qu'on emmène
 
-Un homme de Samarie trouve un blessé au bord de la route. Il le panse, le hisse sur sa bête, et « *il* l'ēgagen *à l'auberge* » (*Luc* 10:34). C'est le verbe (*agō* / ἄγω) : ==faire aller quelqu'un avec soi==. On mène, on amène, on emmène.
+Un homme de [[Shomron|Shoməřōn]] trouve un blessé au bord de la route. Il le panse, le hisse sur sa bête, et « *il* l'ēgagen *à l'auberge* » (*Luc* 10:34). C'est le verbe (*agō* / ἄγω) : ==faire aller quelqu'un avec soi==. On mène, on amène, on emmène.
 
 Le grec a un autre verbe, *ferō*, pour ce qu'on porte. En principe, *agō* se dit des vivants, qui ont des pieds, et *ferō* des choses. C'est à peu près notre différence entre « amener » et « apporter ».
 

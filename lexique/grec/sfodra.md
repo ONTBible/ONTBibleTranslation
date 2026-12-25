@@ -17,7 +17,7 @@ Le petit mot garde quelque chose de cette force. Ici, il se pose après le mot q
 
 ### Le « beaucoup » de l'hébreu
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie 263 fois dans les passages comparés. L'hébreu a presque toujours (*məʾod* / מְאֹד | *sfodra* / σφόδρα), beaucoup : 249 fois. Dans l'autre sens, l'accord est aussi serré : *məʾod* devient *sfodra* 94 fois sur 100. Lui aussi suit le mot qu'il renforce, comme dans **tōv** *məʾod* (*Genèse* 1:31).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie 263 fois dans les passages comparés. L'hébreu a presque toujours (*məʾod* / מְאֹד | *sfodra* / σφόδρα), beaucoup : 249 fois. Dans l'autre sens, l'accord est aussi serré : *məʾod* devient *sfodra* 94 fois sur 100. Lui aussi suit le mot qu'il renforce, comme dans **tōv** *məʾod* (*Genèse* 1:31), où la Septante choisit pourtant un autre mot, *lian*.
 
 ### Peur, joie, tristesse
 

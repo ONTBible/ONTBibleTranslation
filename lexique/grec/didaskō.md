@@ -22,7 +22,7 @@ Et ce qu'il transmet s'exerce. **YHWH** « *enseigne mes mains au combat* » (
 
 ### Dans la synagogue, et ailleurs
 
-Plus de la moitié des emplois sont dans les quatre récits de la vie de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Tous les quatre le montrent à la synagogue : un jour de shabbat, à [[Kefar-Naḥum|Kəfař-Naḥūm]], il « edidasken *à la synagogue* » (*Marc* 1:21). Il enseigne aussi assis sur une montagne (*Matthieu* 5:2).
+Plus de la moitié des emplois sont dans les quatre récits de la vie de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Tous les quatre le montrent à la synagogue : un jour de *shabbāth*, à [[Kefar-Naḥum|Kəfař-Naḥūm]], il « edidasken *à la synagogue* » (*Marc* 1:21). Il enseigne aussi assis sur une montagne (*Matthieu* 5:2).
 
 ### Qui a appris cela à qui ?
 

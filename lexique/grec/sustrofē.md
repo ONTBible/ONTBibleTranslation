@@ -12,7 +12,7 @@
 
 Des fils tordus en un seul brin, un essaim en boule, une averse qui tourbillonne : la (*sustrofē* / συστροφή) est ce qui s'est enroulé et serré. Des gens aussi peuvent s'agglutiner. Le mot nomme alors un attroupement, et vite un attroupement qui inquiète.
 
-À [[Efesos]], la foule a crié deux heures dans le théâtre. Le secrétaire de la ville la renvoie chez elle : on risque d'être accusés d'émeute, dit-il, sans pouvoir « *rendre compte de cette* sustrofē » (*Actes* 19:40).
+À [[Efesos]], la foule a crié deux heures dans le théâtre. Le secrétaire de la ville la renvoie chez elle : on risque d'être accusés d'émeute, dit-il, sans pouvoir « *rendre compte de cette* sustrofēs » (*Actes* 19:40).
 
 À [[Yerushalayim|Yəřūshālayim]], le mot est plus sombre. Au lever du jour, des [[Ioudaioi|Yəhūdīm]] font une *sustrofē* : ils jurent de ne rien manger ni boire avant d'avoir tué [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 23:12). C'est ==un complot==. La Septante, la traduction grecque de la Bible hébraïque, avait déjà cette tournure, quand on accuse [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] de comploter contre le roi (*Amos* 7:10).
 

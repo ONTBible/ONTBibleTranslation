@@ -13,7 +13,7 @@
 
 Une pièce de monnaie, frappée chez les Romains : (*dēnarion* / δηνάριον), du latin *denarius*. Notre vieux « denier » en vient aussi. Les Grecs la comptaient à peu près comme leur drachme.
 
-Celle que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande à voir porte une image et une inscription. « *Apportez-moi un* dēnarion, *que je voie* » (*Marc* 12:15). On lui répond que l'image est celle de César.
+Celle que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande à voir porte une image et une inscription. « *Apportez-moi un* dēnarion, *que je voie* » (*Marc* 12:15). On lui répond que l'image est celle de *Kaisar*, l'empereur (*Marc* 12:16).
 
 ### Une journée de travail
 

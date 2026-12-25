@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Des rois et des reines ont porté ce titre : (*filadelfos* / φιλάδελφος), « qui aime son frère », ou « sa sœur ». Une reine d'Égypte, Arsinoé, l'a reçu. Le grec le dit même de larmes fraternelles.
+Des rois et des reines ont porté ce titre : (*filadelfos* / φιλάδελφος), « qui aime son frère », ou « sa sœur ». Une reine de [[Mitsrayim|Mitsřayim]], Arsinoé, l'a reçu. Le grec le dit même de larmes fraternelles.
 
 Dans la première lettre de [[Kefaʾ|Kéfāʾ]], plus de couronne. Le mot s'adresse à tous, au milieu d'une courte liste : « *tous d'un même avis, compatissants,* filadelfoi, *tendres, humbles* » (*1 Pierre* 3:8). La suite demande de ne pas rendre l'insulte pour l'insulte.
 

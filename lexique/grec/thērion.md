@@ -18,7 +18,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'a posé sur un mot
 
 ### Au désert et sur une île
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe quarante jours au désert, « *et il était avec les* thēria » (*Marc* 1:13). Le texte ne dit pas si elles menacent. La vipère pendue à la main de [[Shaʾul-de-Tarsos|Shāʾūl]] est aussi un *thērion* (*Actes* 28:4). Et le mot sert d'insulte : un Crétois traite les siens de « *mauvaises bêtes* » (*Tite* 1:12).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe quarante jours au désert, « *et il était avec les* thēria » (*Marc* 1:13). Le texte ne dit pas si elles menacent. La vipère pendue à la main de [[Shaʾul-de-Tarsos|Shāʾūl]] est aussi un *thērion* (*Actes* 28:4). Et le mot sert d'insulte : un homme de [[Krete|Krētē]] traite les siens de « *mauvaises bêtes* » (*Tite* 1:12).
 
 ### Celle qui monte de la mer
 

@@ -10,7 +10,7 @@
 
 Une rivière qui serpente, un sentier tortueux, un fer tordu : le grec dit (*skolios* / σκολιός), courbe, de travers. Le contraire est *euthus*, droit. Les Grecs l'ont dit aussi d'un jugement injuste.
 
-Luc garde l'image de la route. Il cite [[Yeshaʿyahu|Yəshaʿyāhū]] sur le chemin à préparer dans le désert : « *les endroits* skolia *deviendront une voie droite* » (*Luc* 3:5).
+*Luc* garde l'image de la route. Il cite [[Yeshaʿyahu|Yəshaʿyāhū]] sur le chemin à préparer dans le désert : « *les endroits* skolia *deviendront une voie droite* » (*Luc* 3:5).
 
 Ailleurs, ce sont des gens. [[Kefaʾ|Kéfāʾ]] presse ses auditeurs : « *Soyez sauvés de cette génération* skolias » (*Actes* 2:40). [[Shaʾul-de-Tarsos|Shāʾūl]] écrit presque la même chose aux Philippiens, qui vivent « *au milieu d'une génération* skolias *et pervertie* » (*Philippiens* 2:15). L'expression vient du chant de [[Mosheh|Moshèh]], où l'hébreu dit *dōř ʿiqqésh*, une génération tordue (*Deutéronome* 32:5).
 

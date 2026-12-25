@@ -12,7 +12,7 @@
 
 L'(*ekhthra* / ἔχθρα) est la haine installée entre deux personnes, ou entre deux camps. Le mot vient d'*ekhthros*, l'ennemi. [[Pilatos]] et [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] vivaient ainsi. Ils deviennent amis le jour où ils se renvoient [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *car auparavant ils étaient en* ekhthra *l'un envers l'autre* » (*Luc* 23:12).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] met le mot au pluriel dans la liste des œuvres de la **bāsāř**, entre la magie et la querelle (*Galates* 5:20).
+[[Shaʾul-de-Tarsos|Shāʾūl]] met le mot au pluriel dans la liste des œuvres du **bāsāř**, entre la magie et la querelle (*Galates* 5:20).
 
 La lettre aux Éphésiens le met à côté d'un mur. Entre ceux qui étaient loin et ceux qui étaient près, il y avait une clôture. L'Oint « *est notre* **shālōm** » : il a défait « *le mur qui sépare* » (*Éphésiens* 2:14). Deux versets plus loin, la phrase est rude : il a « *tué* l'ekhthra » (*Éphésiens* 2:16).
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Le verbe *sabbatizō* veut dire « garder le shabbāth ». Le (*sabbatismos* / σαββατισμός) est le fait de le garder : un temps où l'on cesse.
+Le verbe *sabbatizō* veut dire « garder le *shabbāth* ». Le (*sabbatismos* / σαββατισμός) est le fait de le garder : un temps où l'on cesse.
 
 La lettre aux Hébreux parle d'un repos promis, où le peuple au désert n'est pas entré. Elle rappelle qu'**ʾĔlohīm** s'est reposé le septième jour. Puis elle change de mot : « *il reste donc un* sabbatismos *pour le peuple* d'**ʾĔlohīm** » (*Hébreux* 4:9). Celui qui est entré dans ce repos « *s'est reposé lui aussi de ses œuvres, comme* **ʾĔlohīm** *des siennes* » (4:10).
 

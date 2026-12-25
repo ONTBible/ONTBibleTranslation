@@ -15,7 +15,7 @@ On peut aussi agrandir quelqu'un par la parole, en disant sa grandeur. [[Miryam-
 
 Quelques lignes plus bas, le sujet change de côté. Les voisins d'[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] apprennent « *que le Seigneur* emegalunen *sa bonté envers elle* » (*Luc* 1:58).
 
-L'hébreu tient les deux sens dans un seul verbe. Dans la Septante, la traduction grecque de la Bible hébraïque, 10 emplois comparés sur 11 rendent (*gādal* / גָּדַל | *megalunō* / μεγαλύνω), « rendre grand ». **YHWH** agrandit ainsi [[Shelomoh|Shəlomoh]] aux yeux de tout [[Yisraʾel|Yisřāʾél]] (*1 Chroniques* 29:25). Et un psaume invite à faire de même par la parole : « gaddəlū **YHWH** *avec moi* » (*Psaumes* 34:4).
+L'hébreu tient les deux sens dans un seul verbe. Dans la Septante, la traduction grecque de la Bible hébraïque, 10 emplois comparés sur 11 rendent (*gādal* / גָּדַל | *megalunō* / μεγαλύνω), « rendre grand ». **YHWH** agrandit ainsi [[Shelomoh|Shəlomoh]] aux yeux de tout [[Yisraʾel|Yisřāʾél]] (*1 Chroniques* 29:25). Et un psaume invite à faire de même par la parole : « gaddəlū **YHWH** *avec moi* » (*Psaumes* 34:4 (34:3)).
 
 ## D'où nous le savons
 

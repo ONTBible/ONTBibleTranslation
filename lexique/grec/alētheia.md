@@ -22,7 +22,7 @@ Là, on peut s'appuyer. Quand [[Mosheh|Moshèh]] a les bras soutenus jusqu'au so
 
 ### On la fait
 
-D'où des tournures étranges en français. « *Celui qui fait* l'alētheia *vient vers la lumière* » (*Jean* 3:21). On ne fait pas une vérité si elle n'est qu'une opinion juste. On la fait si elle est une manière de tenir parole. Du diviseur, il est dit qu'il « *ne se tenait pas dans* l'alētheia » (*Jean* 8:44), comme on se tient sur un sol.
+D'où des tournures étranges en français. « *Celui qui fait* l'alētheia *vient vers la lumière* » (*Jean* 3:21). On ne fait pas une vérité si elle n'est qu'une opinion juste. On la fait si elle est une manière de tenir parole. Du *diabolos*, l'accusateur, il est dit qu'il « *ne se tenait pas dans* l'alētheia » (*Jean* 8:44), comme on se tient sur un sol.
 
 On peut aussi la retenir. [[Shaʾul-de-Tarsos|Shāʾūl]] parle de gens qui « *tiennent* l'alētheia *captive dans l'injustice* » (*Romains* 1:18). Elle est là, et on l'empêche de sortir.
 

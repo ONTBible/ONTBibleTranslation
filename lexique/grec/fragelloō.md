@@ -11,7 +11,7 @@
 
 Le fouet romain avait un nom latin, *flagellum*. Le grec l'a pris, il a dit *fragellion*, et il en a tiré un verbe : (*fragelloō* / φραγελλόω), fouetter.
 
-Il paraît deux fois, pour la même scène et dans la même tournure. [[Pilatos]] relâche Barabbas, « *et il livra* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], fragellōsas, *pour qu'il soit crucifié* » (*Marc* 15:15) : « ayant fouetté ». *Matthieu* 27:26 dit de même. ==Un seul mot, posé entre deux décisions.== Aucun des deux récits ne compte les coups ni ne décrit la peine.
+Il paraît deux fois, pour la même scène et dans la même tournure. [[Pilatos]] relâche [[Bar-ʾAbbaʾ|Bař-ʾAbbāʾ]], « *et il livra* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], fragellōsas, *pour qu'il soit crucifié* » (*Marc* 15:15) : « ayant fouetté ». *Matthieu* 27:26 dit de même. ==Un seul mot, posé entre deux décisions.== Aucun des deux récits ne compte les coups ni ne décrit la peine.
 
 Le grec avait pourtant ses propres mots pour fouetter. *Jean* 19:1 raconte la scène avec l'un d'eux, *mastigoō*. *Matthieu* 20:19 l'emploie aussi, quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce ce qui l'attend. Le mot emprunté au latin ne vient qu'au moment où la chose se fait, chez [[Pilatos]].
 

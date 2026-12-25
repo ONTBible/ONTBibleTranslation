@@ -22,7 +22,7 @@ Dans les *Proverbes*, la **Ḥokhmāh** bâtit sa maison (*Proverbes* 9:1). Elle
 
 ### Deux sagesses qui se heurtent
 
-Un tiers des emplois du Nouveau Testament est dans la première lettre aux Corinthiens : 17 sur 51. [[Shaʾul-de-Tarsos|Shāʾūl]] y dit que « *les Grecs cherchent la* sofia » (*1 Corinthiens* 1:22). Lui annonce un Oint mis en croix, qui passe pour une folie. ==C'est pourtant cet Oint qu'il nomme== « sofian d'**ʾĔlohīm** » (*1 Corinthiens* 1:24).
+Un tiers des emplois du Nouveau Testament est dans la première lettre aux Corinthiens : 17 sur 51. [[Shaʾul-de-Tarsos|Shāʾūl]] y dit que « *les* [[Hellenes|Hellēnes]] *cherchent la* sofia » (*1 Corinthiens* 1:22). Lui annonce un Oint mis en croix, qui passe pour une folie. ==C'est pourtant cet Oint qu'il nomme== « sofian d'**ʾĔlohīm** » (*1 Corinthiens* 1:24).
 
 ### D'en haut
 

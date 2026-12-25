@@ -10,7 +10,7 @@
 
 Des yeux fermés s'ouvrent, et le jour revient : (*anablepsis* / ἀνάβλεψις), le retour de la vue. C'est le nom tiré du verbe *anablepō*.
 
-À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit dans le rouleau d'Ésaïe. Celui qui parle dans ce passage est envoyé « *annoncer aux captifs la délivrance et aux aveugles l'*anablepsis » (*Luc* 4:18).
+À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit dans le rouleau de [[Yeshaʿyahu|Yəshaʿyāhū]]. Celui qui parle dans ce passage est envoyé « *annoncer aux captifs la délivrance et aux aveugles l'*anablepsis » (*Luc* 4:18).
 
 L'hébreu dit autre chose à cet endroit. Il ne parle pas d'aveugles, mais de prisonniers attachés, à qui l'on annonce *pəqaḥ-qōaḥ* (פְּקַח קוֹחַ), une « ouverture » (*Ésaïe* 61:1). La Septante, la traduction grecque ancienne, y avait entendu des yeux qui s'ouvrent, et *Luc* a le même mot qu'elle.
 

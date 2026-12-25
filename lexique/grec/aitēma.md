@@ -10,7 +10,7 @@
 
 (*aitēma* / αἴτημα) est ==la chose demandée==, le contenu de la demande. Le verbe *aiteō* dit le geste de demander ; le nom, ce qu'on veut avoir au bout.
 
-Les deux autres emplois visent **ʾĔlohīm**. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Philippiens de ne s'inquiéter de rien : « *que vos* aitēmata *soient connus auprès* d'**ʾĔlohīm** » (*Philippiens* 4:6). Dire précisément ce qu'on veut prend la place du souci. Et la première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] assure : « *nous avons les* aitēmata *que nous lui avons demandés* » (*1 Jean* 5:15).
+Les deux autres emplois visent **ʾĔlohīm**. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux gens de [[Filippoi]] de ne s'inquiéter de rien : « *que vos* aitēmata *soient connus auprès* d'**ʾĔlohīm** » (*Philippiens* 4:6). Dire précisément ce qu'on veut prend la place du souci. Et la première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] assure : « *nous avons les* aitēmata *que nous lui avons demandés* » (*1 Jean* 5:15).
 
 ## D'où nous le savons
 

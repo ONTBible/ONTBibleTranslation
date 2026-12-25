@@ -20,7 +20,7 @@ Son contraire est donc le **tsaddīq**. La première lettre de [[Kefaʾ|Kéfāʾ
 
 ### Une phrase qui heurte
 
-**YHWH** dit dans l'*Exode* : « *je ne déclarerai pas* **tsaddīq** *un* **řāshāʿ** » (*Exode* 23:7). [[Shaʾul-de-Tarsos|Shāʾūl]] parle pourtant de celui qui fait confiance « *à celui qui déclare* **tsaddīq** l'asebē » (*Romains* 4:5). Il prend pour exemple [[ʾAvraham|ʾAvřāhām]], dont la confiance fut comptée comme **tsədāqāh**. Un peu plus loin, il écrit que l'Oint est mort « *pour des* asebōn » (*Romains* 5:6).
+**YHWH** dit dans l'*Exode* : « *je ne déclarerai pas* **tsaddīq** *un* **řāshāʿ** » (*Exode* 23:7). La Septante en fait un ordre : « *tu ne déclareras pas* **tsaddīq** l'asebē ». [[Shaʾul-de-Tarsos|Shāʾūl]] parle pourtant de celui qui fait confiance « *à celui qui déclare* **tsaddīq** l'asebē » (*Romains* 4:5). Il prend pour exemple [[ʾAvraham|ʾAvřāhām]], dont la confiance fut comptée comme **tsədāqāh**. Un peu plus loin, il écrit que l'Oint est mort « *pour des* asebōn » (*Romains* 5:6).
 
 ## D'où nous le savons
 

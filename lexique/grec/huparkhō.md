@@ -15,7 +15,7 @@
 
 Une cité grecque veut des bateaux. Il y a ceux qu'elle va construire, et ceux qui *huparkhousin*, qui sont déjà là. Dans (*huparkhō* / ὑπάρχω) on entend *arkhō*, « commencer ». Le verbe a d'abord voulu dire prendre l'initiative, puis ==être là au départ, être déjà là==, et enfin, tout simplement, être.
 
-Le français n'a que « être » pour tout cela. Le grec avait *einai*, le verbe le plus simple, et celui-ci, qui regarde souvent vers une situation déjà établie. [[Shaʾul-de-Tarsos|Shāʾūl]] veut emmener [[Timoteos|Timotheos]] ; tous savaient, dans la région, « *que son père* hupērkhen *Grec* » (*Actes* 16:3). [[ʾAvraham|ʾAvřāhām]] regarde son corps, « huparkhōn *âgé d'environ cent ans* » (*Romains* 4:19).
+Le français n'a que « être » pour tout cela. Le grec avait *einai*, le verbe le plus simple, et celui-ci, qui regarde souvent vers une situation déjà établie. [[Shaʾul-de-Tarsos|Shāʾūl]] veut emmener [[Timoteos|Timotheos]] ; tous savaient, dans la région, « *que son père* hupērkhen [[Hellenes|Hellēn]] » (*Actes* 16:3). [[ʾAvraham|ʾAvřāhām]] regarde son corps, « huparkhōn *âgé d'environ cent ans* » (*Romains* 4:19).
 
 ### Ce qu'on a sous la main
 

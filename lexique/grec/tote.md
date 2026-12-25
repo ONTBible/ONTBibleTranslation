@@ -18,7 +18,7 @@ Il peut être à venir : « *nous voyons à présent dans un miroir, de façon 
 
 Le mot sert aussi à enchaîner : ceci arriva, « alors » cela suivit. Sur 159 emplois, 90 sont dans *Matthieu*, qui en fait la charnière de son récit. « Tote [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] *appela en secret les mages* » (*Matthieu* 2:7). *Marc* ne l'a que six fois.
 
-Avec *apo*, « à partir de », il marque un tournant. « *À partir de* tote, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *commença à proclamer* » (*Matthieu* 4:17). Plus loin, la même formule suit les trente pièces d'argent données pour le livrer : « *à partir de* tote, *il cherchait un bon moment pour le livrer* » (*Matthieu* 26:16).
+Avec *apo*, « à partir de », il marque un tournant. « *À partir de* tote, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *commença à proclamer* » (*Matthieu* 4:17). Plus loin, la même formule suit les trente pièces d'argent données à [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] : « *à partir de* tote, *il cherchait un bon moment pour le livrer* » (*Matthieu* 26:16).
 
 ### L'hébreu *ʾāz*
 

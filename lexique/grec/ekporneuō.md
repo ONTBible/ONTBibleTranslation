@@ -10,7 +10,7 @@
 
 *Porneuō*, c'est coucher hors de tout lien reconnu, ou se vendre. Avec *ek* devant, (*ekporneuō* / ἐκπορνεύω) semble dire qu'on s'y livre sans frein. La Septante, la traduction grecque de la Bible hébraïque, l'emploie souvent en image, pour ceux qui courent après d'autres **ʾĕlohīm**.
 
-La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] parle de [[Sedom|Sədom]], de [[ʿAmorah|ʿĂmořāh]] et des villes voisines, « ekporneusasai *de la même manière que ceux-ci et parties derrière une autre* **bāsāř** » (*Jude* 1:7). « Ceux-ci » peut viser les **malʾākhīm** du verset précédent, ou les hommes que la lettre accuse. Le texte ne tranche pas.
+La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] parle de [[Sedom|Sədom]], de [[ʿAmorah|ʿĂmořāh]] et des villes voisines, « ekporneusasai *de la même manière que ceux-ci et parties derrière un autre* **bāsāř** » (*Jude* 1:7). « Ceux-ci » peut viser les **malʾākhīm** du verset précédent, ou les hommes que la lettre accuse. Le texte ne tranche pas.
 
 ## D'où nous le savons
 

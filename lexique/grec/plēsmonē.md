@@ -10,7 +10,7 @@
 
 On a mangé, et l'on n'a plus faim. La (*plēsmonē* / πλησμονή) est cet état, parfois jusqu'à l'excès. Dans la Septante, la traduction grecque de la Bible hébraïque, 12 emplois comparés sur 18 rendent des mots de la famille de « rassasier ». Au désert, le peuple regrette le pain qu'il mangeait à satiété en [[Mitsrayim|Mitsřayim]] (*Exode* 16:3).
 
-Le seul emploi du mot ici est difficile. Des règles sévères pour le corps sont, dit la lettre, « *sans aucune valeur* pros plēsmonēn *de la* **bāsāř** » (*Colossiens* 2:23). On comprend soit qu'elles ne valent rien contre les excès de la **bāsāř**, soit qu'elles ne servent qu'à la rassasier.
+Le seul emploi du mot ici est difficile. Des règles sévères pour le corps sont, dit la lettre, « *sans aucune valeur* pros plēsmonēn *du* **bāsāř** » (*Colossiens* 2:23). On comprend soit qu'elles ne valent rien contre les excès du **bāsāř**, soit qu'elles ne servent qu'à le rassasier.
 
 ## D'où nous le savons
 

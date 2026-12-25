@@ -13,7 +13,7 @@
 
 Il peut dire qu'on est en avance, comme à la course : avons-nous l'avantage ? On peut l'entendre à l'inverse : sommes-nous dépassés ? Il peut dire aussi qu'on tient quelque chose devant soi pour se couvrir : avons-nous une excuse ?
 
-La réponse, elle, est nette : [[Ioudaioi|Yəhūdīm]] et Grecs sont tous sous la **ḥattāʾth**.
+La réponse, elle, est nette : [[Ioudaioi|Yəhūdīm]] et [[Hellenes|Hellēnes]] sont tous sous la **ḥattāʾth**.
 
 ## D'où nous le savons
 

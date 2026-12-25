@@ -12,7 +12,7 @@ Une maladie frappe toute une ville : c'est la peste, (*loimos* / λοιμός). 
 
 ### L'homme-peste
 
-Le grec le dit aussi d'une personne, comme nous disons « cette peste ». Devant le gouverneur [[Felix|Fēlix]], l'accusateur de [[Shaʾul-de-Tarsos|Shāʾūl]] commence par là : « *nous avons trouvé cet homme,* loimon, *qui soulève des troubles* » (*Actes* 24:5).
+Le grec le dit aussi d'une personne, comme nous disons « cette peste ». Devant le gouverneur [[Felix|Fēlix]], [[Tertullos]], qui accuse [[Shaʾul-de-Tarsos|Shāʾūl]], commence par là : « *nous avons trouvé cet homme,* loimon, *qui soulève des troubles* » (*Actes* 24:5).
 
 La Septante, la traduction grecque de la Bible hébraïque, connaît bien cet emploi. Sur douze cas comparés, trois rendent *bəliyyaʿal*, le vaurien, et trois *ʿāřīts*, le brutal. ==La maladie est devenue un caractère.==
 

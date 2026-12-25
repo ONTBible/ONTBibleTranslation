@@ -12,7 +12,7 @@
 
 Le (*fluaros* / φλύαρος) parle beaucoup et ne dit rien. En grec, le mot nomme d'abord le bavardage lui-même, les balivernes, puis la personne qui les débite. On l'a même dit d'une philosophie jugée creuse.
 
-La première lettre à Timothée parle de jeunes veuves qui vont de maison en maison : « *non seulement oisives, mais aussi* fluaroi *et indiscrètes, disant ce qu'il ne faut pas* » (*1 Timothée* 5:13). Le mot vise des paroles en l'air. L'indiscrétion a son propre mot, juste après, *periergos* : celui qui se mêle de ce qui ne le regarde pas.
+La première lettre à [[Timoteos|Timotheos]] parle de jeunes veuves qui vont de maison en maison : « *non seulement oisives, mais aussi* fluaroi *et indiscrètes, disant ce qu'il ne faut pas* » (*1 Timothée* 5:13). Le mot vise des paroles en l'air. L'indiscrétion a son propre mot, juste après, *periergos* : celui qui se mêle de ce qui ne le regarde pas.
 
 ## D'où nous le savons
 

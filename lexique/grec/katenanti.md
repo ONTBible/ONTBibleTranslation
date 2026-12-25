@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Le village est là, juste en face. « *Allez au village qui est* katenanti *vous* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à deux disciples, et ils y trouveront une ânesse attachée (*Matthieu* 21:2). Le mot (*katenanti* / κατέναντι) veut dire « en face de », « devant ». Lui-même s'assied en face du tronc des offrandes (*Marc* 12:41), puis sur le mont des Oliviers, en face du Temple (*Marc* 13:3).
+Le village est là, juste en face. « *Allez au village qui est* katenanti *vous* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à deux disciples, et ils y trouveront une ânesse attachée (*Matthieu* 21:2). Le mot (*katenanti* / κατέναντι) veut dire « en face de », « devant ». Lui-même s'assied en face du tronc des offrandes (*Marc* 12:41), puis sur le [[Mont-des-Oliviers|mont des Oliviers]], en face du Temple (*Marc* 13:3).
 
 ### Devant un visage
 

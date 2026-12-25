@@ -12,7 +12,7 @@ Celui qui donne, le grec l'appelle (*dotēs* / δότης), sur le verbe *didōm
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] organise une collecte. Que chacun donne comme il l'a décidé dans son **lév**, écrit-il, sans tristesse et sans contrainte, « *car c'est un* dotēn *joyeux qu'aime* **ʾĔlohīm** » (*2 Corinthiens* 9:7).
 
-La phrase fait écho aux *Proverbes* dans leur version grecque (*Proverbes* 22:8). L'hébreu de ce verset n'a rien de tel : il parle de semer l'injustice et de récolter le malheur. [[Shaʾul-de-Tarsos|Shāʾūl]], juste avant, parlait lui aussi de semer et de récolter.
+La phrase fait écho aux *Proverbes* dans leur version grecque : « *Un homme joyeux et* dotēn, **ʾĔlohīm** *le bénit* » (*Proverbes* 22:8). L'hébreu de ce verset n'a rien de tel : il parle de semer l'injustice et de récolter le malheur. [[Shaʾul-de-Tarsos|Shāʾūl]], juste avant, parlait lui aussi de semer et de récolter.
 
 ## D'où nous le savons
 

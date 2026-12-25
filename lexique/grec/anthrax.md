@@ -11,7 +11,7 @@
 
 Le charbon du forgeron, noir ou allumé, c'est l'(*anthrax* / ἄνθραξ). Les Grecs ont donné le même nom à une pierre rouge sombre, comme le rubis ou le grenat, et à un bouton malin sur la peau.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, douze des 23 emplois comparés répondent à l'hébreu (*gèḥāl* / גֶּחָל | *anthrax* / ἄνθραξ), la braise. C'est le mot des *Proverbes*, que [[Shaʾul-de-Tarsos|Shāʾūl]] cite. Si ton ennemi a faim, donne-lui à manger : « *en faisant cela, tu entasseras des* anthrakas *de feu sur sa tête* » (*Romains* 12:20). Le verset n'explique pas l'image. Le suivant demande de vaincre le mal par le bien.
+Dans la Septante, la traduction grecque de la Bible hébraïque, douze des 23 emplois comparés répondent à l'hébreu (*gèḥālīm* / גֶּחָלִים | *anthrakes* / ἄνθρακες), les braises. C'est le mot des *Proverbes*, que [[Shaʾul-de-Tarsos|Shāʾūl]] cite. Si ton ennemi a faim, donne-lui à manger : « *en faisant cela, tu entasseras des* anthrakas *de feu sur sa tête* » (*Romains* 12:20). Le verset n'explique pas l'image. Le suivant demande de vaincre le mal par le bien.
 
 ## D'où nous le savons
 

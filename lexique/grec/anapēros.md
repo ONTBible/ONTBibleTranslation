@@ -11,7 +11,7 @@
 
 Qui met-on sur la liste des invités ? D'ordinaire ses amis, ses frères, ses riches voisins, qui inviteront à leur tour. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], à table chez un hôte, propose une autre liste : « *quand tu donnes un festin, invite des pauvres, des* anapeirous, *des boiteux, des aveugles* » (*Luc* 14:13).
 
-L'(*anapēros* / ἀνάπηρος) est la personne mutilée, estropiée , celle qui a perdu un membre ou son usage. Le mot vient de *pēros*, qui dit déjà la mutilation. Les manuscrits de Luc l'écrivent aussi *anapeiros*, simple différence d'orthographe.
+L'(*anapēros* / ἀνάπηρος) est la personne mutilée, estropiée, celle qui a perdu un membre ou son usage. Le mot vient de *pēros*, qui dit déjà la mutilation. Les manuscrits de [[Loukas|Lūqās]] l'écrivent aussi *anapeiros*, simple différence d'orthographe.
 
 ==La liste revient presque telle quelle dans la parabole qui suit.== Les premiers invités se sont excusés. Le maître envoie son serviteur dans les places et les ruelles chercher « *les pauvres, les* anapeirous, *les aveugles et les boiteux* » (*Luc* 14:21). Ceux-là n'ont rien à rendre.
 

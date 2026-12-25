@@ -13,7 +13,7 @@
 
 [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] demande où l'Oint doit naître. On lui récite un **nāvīʾ** : « *Et toi,* [[Beit-Leḥem|Béth Lèḥèm]], *terre de* [[Yehudah|Yəhūdāh]], *tu n'es* oudamōs *la moindre parmi les gouverneurs de* [[Yehudah|Yəhūdāh]] » (*Matthieu* 2:6).
 
-==L'hébreu, à cet endroit, n'a pas de négation.== Il dit à la ville qu'elle est *tsāʿīř*, « petite », pour être parmi les clans de [[Yehudah|Yəhūdāh]] (*Michée* 5:1). Et il poursuit comme le grec : c'est d'elle que sortira celui qui gouverne.
+==L'hébreu, à cet endroit, n'a pas de négation.== Il dit à la ville qu'elle est *tsāʿīř*, « petite », pour être parmi les clans de [[Yehudah|Yəhūdāh]] (*Michée* 5:1 (5:2)). Et il poursuit comme le grec : c'est d'elle que sortira celui qui gouverne.
 
 ## D'où nous le savons
 

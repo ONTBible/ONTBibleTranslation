@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-[[Dawid|Dāwid]] parle de [[Golyat|Golyāth]] : « *ce Philistin* ʿāřél » (*1 Samuel* 17:36). L'*ʿāřél* est celui dont le **bāsāř** n'a pas reçu la **mīlāh**. La Septante, la traduction grecque de la Bible hébraïque, le rend par (*aperitmētos* / ἀπερίτμητος), « non coupé autour » : dans les 27 emplois comparés, l'hébreu est toujours (*ʿāřél* / עָרֵל | *aperitmētos* / ἀπερίτμητος).
+[[Dawid|Dāwid]] parle de [[Golyat|Golyāth]] : « *ce* [[Pelishtim|Pəlishtī]] ʿāřél » (*1 Samuel* 17:36). L'*ʿāřél* est celui dont le **bāsāř** n'a pas reçu la **mīlāh**. La Septante, la traduction grecque de la Bible hébraïque, le rend par (*aperitmētos* / ἀπερίτμητος), « non coupé autour » : dans les 27 emplois comparés, l'hébreu est toujours (*ʿāřél* / עָרֵל | *aperitmētos* / ἀπερίτμητος).
 
-[[Yirmeyahu|Yiřməyāhū]] disait déjà la maison d'[[Yisraʾel|Yisřāʾél]] *ʿāřél* de **lév** (*Jérémie* 9:25). [[Stefanos]] lance le mot à ses juges, en y ajoutant l'oreille : « *Nuques raides,* aperitmētoi *de* **lév** *et d'oreilles, vous résistez toujours à la* **Řūaḥ ha-Qodèsh** » (*Actes* 7:51).
+[[Yirmeyahu|Yiřməyāhū]] disait déjà la maison d'[[Yisraʾel|Yisřāʾél]] *ʿāřél* de **lév** (*Jérémie* 9:25 (9:26)). [[Stefanos]] lance le mot à ses juges, en y ajoutant l'oreille : « *Nuques raides,* aperitmētoi *de* **lév** *et d'oreilles, vous résistez toujours à la* **Řūaḥ ha-Qodèsh** » (*Actes* 7:51).
 
 ## D'où nous le savons
 

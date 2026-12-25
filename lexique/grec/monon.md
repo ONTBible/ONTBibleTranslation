@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une coupe d'eau fraîche, et rien d'autre. « *Celui qui donnera à boire à l'un de ces petits* monon *une coupe d'eau fraîche, à titre de disciple, amen, je vous le dis, il ne perdra pas son salaire* » (*Matthieu* 10:42). (*Monon* / μόνον), « seulement », pose une limite. C'est l'adjectif *monos*, seul, figé au neutre et devenu adverbe.
+Une coupe d'eau fraîche, et rien d'autre. « *Celui qui donnera à boire à l'un de ces petits* monon *une coupe d'eau fraîche, au nom de disciple, amen, je vous le dis, il ne perdra pas son salaire* » (*Matthieu* 10:42). (*Monon* / μόνον), « seulement », pose une limite. C'est l'adjectif *monos*, seul, figé au neutre et devenu adverbe.
 
 Avec une négation devant, le même mot ouvre au lieu de fermer. *Ou monon… alla kai* veut dire « non seulement… mais aussi ». [[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Philippiens qu'il leur a été accordé, pour l'Oint, « *non* monon *de lui faire confiance, mais aussi de souffrir pour lui* » (*Philippiens* 1:29).
 

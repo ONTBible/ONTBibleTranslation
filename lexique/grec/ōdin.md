@@ -14,7 +14,7 @@ On ne choisit pas l'heure. Le désastre surprendra ceux qui se croient en paix �
 
 ### Les liens de la mort
 
-[[Kefaʾ|Kéfāʾ]] dit qu'**ʾĔlohīm** a relevé [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *en déliant les* ōdinas *de la mort* » (*Actes* 2:24). Délier des douleurs, l'image étonne. Elle s'éclaire par l'hébreu de *Psaumes* 18:5, *ḥèvlé māwèth* (חֶבְלֵי מָוֶת) : le même mot y peut dire « cordes » ou « douleurs ». La Septante, la traduction grecque de la Bible hébraïque, a pris les douleurs. Les dictionnaires y voient une confusion entre les deux sens.
+[[Kefaʾ|Kéfāʾ]] dit qu'**ʾĔlohīm** a relevé [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *en déliant les* ōdinas *de la mort* » (*Actes* 2:24). Délier des douleurs, l'image étonne. Elle s'éclaire par l'hébreu de *Psaumes* 18:5 (18:4), *ḥèvlé māwèth* (חֶבְלֵי מָוֶת) : le même mot y peut dire « cordes » ou « douleurs ». La Septante, la traduction grecque de la Bible hébraïque, a pris les douleurs. Les dictionnaires y voient une confusion entre les deux sens.
 
 ## D'où nous le savons
 

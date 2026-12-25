@@ -12,7 +12,7 @@
 
 Vert comme l'émeraude, ou fait de cette pierre : (*smaragdinos* / σμαράγδινος) dit les deux. Il est tiré de *smaragdos*, le nom de la pierre. Dans des papyrus, il sert simplement de nom de couleur.
 
-[[Yoḥanan-fils-de-Zavdai|Yōḥānān]] voit un trône dans le **shāmayim**. Celui qui y est assis ressemble à des pierres, le jaspe et la sardoine. Autour du trône, il y a un arc, « *semblable d'aspect à du* smaragdinō » (*Apocalypse* 4:3). Le mot grec pour cet arc est *iris*, l'arc-en-ciel. Le texte ne lui donne ici qu'une seule couleur.
+[[Yoḥanan-fils-de-Zavdai|Yōḥānān]] voit un trône dans le **shāmayim**. Celui qui y est assis ressemble à des pierres, le jaspe et le *sardion*. Autour du trône, il y a un arc, « *semblable d'aspect à du* smaragdinō » (*Apocalypse* 4:3). Le mot grec pour cet arc est *iris*, l'arc-en-ciel. Le texte ne lui donne ici qu'une seule couleur.
 
 ## D'où nous le savons
 

@@ -11,7 +11,7 @@
 
 Des feuilles fines comme des fils, une odeur forte : (*anēthon* / ἄνηθον) est l'aneth, qu'on met dans la cuisine. On a parfois traduit « anis ». C'est une autre plante.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'en prend à des hommes très exacts : « *vous donnez la dîme de la menthe, de* l'anēthon *et du cumin, et vous avez laissé ce qui pèse le plus dans la Loi : le jugement, la pitié et la fidélité* » (*Matthieu* 23:23). La dîme est la dixième part. Il faut imaginer ==un dixième de quelques brins d'herbe==. Il ne leur demande pas d'y renoncer, mais de faire l'un sans laisser l'autre.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'en prend à des hommes très exacts : « *vous donnez la dîme de la menthe, de* l'anēthon *et du cumin, et vous avez laissé ce qui pèse le plus dans la* Tōřāh, *le jugement, la pitié et la* **ʾĕmūnāh** » (*Matthieu* 23:23). La dîme est la dixième part. Il faut imaginer ==un dixième de quelques brins d'herbe==. Il ne leur demande pas d'y renoncer, mais de faire l'un sans laisser l'autre.
 
 ## D'où nous le savons
 

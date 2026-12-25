@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Ce qui reste quand la **bāsāř** a disparu : l'(*osteon* / ὀστέον), l'os. Les poètes grecs parlent des os blanchis des morts, et appellent même les rochers « os de la terre ».
+Ce qui reste quand le **bāsāř** a disparu : l'(*osteon* / ὀστέον), l'os. Les poètes grecs parlent des os blanchis des morts, et appellent même les rochers « os de la terre ».
 
 Des tombeaux blanchis au-dehors sont, au-dedans, « *pleins* d'osteōn *de morts* » (*Matthieu* 23:27). Mais [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], relevé, dit à ses disciples effrayés : « *Une* **řūaḥ** *n'a pas de* **bāsāř** *ni* d'ostea, *comme vous voyez que j'en ai* » (*Luc* 24:39).
 

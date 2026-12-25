@@ -13,7 +13,7 @@ Du sang colle l'épée à la main qui la tient. Un escargot adhère à son buiss
 
 Les deux emplois citent la même phrase de la *Genèse*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la dit à propos du renvoi d'une épouse : « *l'homme laissera son père et sa mère et* proskollēthēsetai *à sa* **ʾishshāh** » (*Marc* 10:7). La lettre aux Éphésiens la reprend jusqu'au bout, « *et les deux seront un seul* **bāsāř** » (*Éphésiens* 5:31).
 
-L'hébreu a là (*dāvaq* / דָּבַק | *proskollaomai* / προσκολλάομαι), adhérer (*Genèse* 2:24). *Matthieu* 19:5 cite le même verset avec le verbe simple, *kollaomai*.
+L'hébreu a là (*dāvaq* / דָּבַק | *proskollaomai* / προσκολλάομαι), adhérer (*Genèse* 2:24). La Septante, la traduction grecque de la Bible hébraïque, y met déjà le verbe grec. *Matthieu* 19:5 cite le même verset avec le verbe simple, *kollaomai*.
 
 ## D'où nous le savons
 

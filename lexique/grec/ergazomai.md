@@ -21,7 +21,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, deux verbes se 
 
 Le verbe prend aussi pour objet ce qui ne se touche pas. [[Kefaʾ|Kéfāʾ]] dit d'**ʾĔlohīm** : « *en tout* **gōy**, *celui qui le craint et* ergazomenos *la* **tsədāqāh** *lui est agréable* » (*Actes* 10:35). À d'autres, il sera dit : « *éloignez-vous de moi, vous qui* ergazomenoi l'anomian » (*Matthieu* 7:23), ce qui se fait contre la loi.
 
-On reproche à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ce qu'il fait le jour du shabbat. Il répond : « *Mon père* ergazetai *jusqu'à maintenant, et moi aussi* j'ergazomai » (*Jean* 5:17).
+On reproche à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ce qu'il fait le jour du *shabbāth*. Il répond : « *Mon père* ergazetai *jusqu'à maintenant, et moi aussi* j'ergazomai » (*Jean* 5:17).
 
 ## D'où nous le savons
 

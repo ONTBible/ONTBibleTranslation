@@ -18,7 +18,7 @@ Le peuple attend [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] qui est entré au
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aussi s'étonne. Devant un officier : « *il* ethaumasen *et dit à ceux qui le suivaient* […] *: chez personne en* [[Yisraʾel|Yisřāʾél]] *je n'ai trouvé une telle confiance* » (*Matthieu* 8:10). Et dans son propre pays, « *il* ethaumazen *de leur manque de confiance* » (*Marc* 6:6).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] en fait un reproche : « Thaumazō *que vous passiez si vite* […] *à une autre bonne nouvelle* » (*Galates* 1:6).
+[[Shaʾul-de-Tarsos|Shāʾūl]] en fait un reproche : « Thaumazō *que vous vous détourniez si vite* […] *vers une autre bonne nouvelle* » (*Galates* 1:6).
 
 ### « Admirer un visage »
 

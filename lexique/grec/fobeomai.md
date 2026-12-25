@@ -20,7 +20,7 @@ L'ordre revient, dans la bouche d'un **malʾākh** ou de [[Yeshuaʿ-de-Natsrat|Y
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 213 emplois ont pu être comparés. Dans 191 d'entre eux, l'hébreu a (*yāréʾ* / יָרֵא | *fobeomai* / φοβέομαι) : craindre, et aussi révérer. C'est de lui que vient la **yiřʾāh**.
 
-Un verset de l'*Exode* tient les deux ensemble. Au pied de la montagne qui fume, [[Mosheh|Moshèh]] dit au peuple de ne pas craindre, *yāréʾ* ; et il ajoute qu'**ʾĔlohīm** est venu pour que sa **yiřʾāh** soit sur leurs visages (*Exode* 20:20).
+En hébreu, un verset de l'*Exode* tient les deux ensemble. Au pied de la montagne qui fume, [[Mosheh|Moshèh]] dit au peuple de ne pas craindre, *yāréʾ* ; et il ajoute qu'**ʾĔlohīm** est venu pour que sa **yiřʾāh** soit sur leurs visages (*Exode* 20:20).
 
 ### Craindre ʾĔlohīm
 

@@ -10,7 +10,7 @@
 
 *Katartizō* dit qu'on met une chose en état de servir. Ajoutez *pro*, « avant » : (*prokatartizō* / προκαταρτίζω), c'est tout préparer pour que rien ne manque le jour venu.
 
-Les Corinthiens ont promis un don. [[Shaʾul-de-Tarsos|Shāʾūl]] craint d'arriver chez eux avec des Macédoniens et de trouver la collecte en retard. Il envoie donc des frères « *pour qu'ils aillent d'avance chez vous et* prokatartisōsi *votre bénédiction déjà promise* » (*2 Corinthiens* 9:5). En grec, trois mots de cette phrase commencent par *pro*. ==« Bénédiction » est le nom qu'il donne au don.==
+Les Corinthiens ont promis un don. [[Shaʾul-de-Tarsos|Shāʾūl]] craint d'arriver chez eux avec des gens de [[Makedonia]] et de trouver la collecte en retard. Il envoie donc des frères « *pour qu'ils aillent d'avance chez vous et* prokatartisōsi *votre bénédiction déjà promise* » (*2 Corinthiens* 9:5). En grec, trois mots de cette phrase commencent par *pro*. ==« Bénédiction » est le nom qu'il donne au don.==
 
 ## D'où nous le savons
 

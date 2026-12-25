@@ -12,11 +12,11 @@
 
 C'est l'état de celui à qui le bon sens a manqué : (*afrosunē* / ἀφροσύνη). Les Grecs lui opposaient *sofia*, la sagesse, et *sōfrosunē*, la mesure.
 
-Marc la met au bout d'une liste de ce qui sort du **lév** des hommes : vols, meurtres, ruse, orgueil, « afrosunē » (*Marc* 7:22). En pareille compagnie, elle pèse plus lourd qu'une étourderie. Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend plusieurs noms de la folie, sans qu'un seul domine.
+*Marc* la met au bout d'une liste de ce qui sort du **lév** des hommes : vols, meurtres, ruse, orgueil, « afrosunē » (*Marc* 7:22). En pareille compagnie, elle pèse plus lourd qu'une étourderie. Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend plusieurs noms de la folie, sans qu'un seul domine.
 
 ### Une folie jouée
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie trois fois, et chaque fois pour lui-même. Des rivaux se vantent devant les Corinthiens. Il va donc se vanter aussi, et il prévient : « *si seulement vous supportiez de moi un peu* d'afrosunē » (*2 Corinthiens* 11:1). Ce qu'il va dire, il le dit « *comme dans* l'afrosunē », non selon le Seigneur (*2 Corinthiens* 11:17). ==Il entre dans le rôle en le montrant du doigt.==
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie trois fois, et chaque fois pour lui-même. Des rivaux se vantent devant les gens de [[Korinthos]]. Il va donc se vanter aussi, et il prévient : « *si seulement vous supportiez de moi un peu* d'afrosunē » (*2 Corinthiens* 11:1). Ce qu'il va dire, il le dit « *comme dans* l'afrosunē », non selon le Seigneur (*2 Corinthiens* 11:17). ==Il entre dans le rôle en le montrant du doigt.==
 
 ## D'où nous le savons
 

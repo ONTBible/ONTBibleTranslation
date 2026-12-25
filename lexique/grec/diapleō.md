@@ -8,7 +8,7 @@
 
 Un bateau quitte l'abri d'une côte et passe de l'autre côté : c'est (*diapleō* / διαπλέω). *Pleō* veut dire « naviguer », et *dia*, « à travers ». Les Grecs le disent d'un détroit que l'on franchit. Ils le disent aussi de la vie, que l'on traverse comme une mer.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier, en route vers l'Italie. Les vents sont contraires, et le navire a d'abord longé [[Kupros]]. Puis il faut passer au large : « *ayant* diapleusantes *la mer qui borde* [[Kilikia]] *et la [[Pamfulia]], nous sommes descendus à [[Mura]] de Lukia* » (*Actes* 27:5). Celui qui raconte dit « nous » : il est à bord.
+[[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier, en route vers l'[[Italia]]. Les vents sont contraires, et le navire a d'abord longé [[Kupros]]. Puis il faut passer au large : « *ayant* diapleusantes *la mer qui borde* [[Kilikia]] *et la* [[Pamfulia]], *nous sommes descendus à* [[Mura]] *de* [[Lukia]] » (*Actes* 27:5). Celui qui raconte dit « nous » : il est à bord.
 
 ## D'où nous le savons
 

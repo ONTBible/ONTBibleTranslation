@@ -26,7 +26,7 @@ Le récit de [[Yeriḥo|Yəřīḥō]] répète ce nombre : sept **kohănīm** p
 
 ### Le livre des sept
 
-Plus de la moitié des emplois, 55 sur 88, sont dans l'*Apocalypse*. L'auteur écrit « *aux* hepta **qāhāl** *qui sont en Asie* » et parle des « hepta **řūaḥ** *qui sont devant son trône* » (*Apocalypse* 1:4). Il voit sept étoiles et sept porte-lampes d'or (1:20), puis un livre fermé de sept sceaux (5:1).
+Plus de la moitié des emplois, 55 sur 88, sont dans l'*Apocalypse*. L'auteur écrit « *aux* hepta **qāhāl** *qui sont en* [[Asia]] » et parle des « hepta **řūaḥ** *qui sont devant son trône* » (*Apocalypse* 1:4). Il voit sept étoiles et sept porte-lampes d'or (1:20), puis un livre fermé de sept sceaux (5:1).
 
 Le livre explique parfois ce que sont ces choses : « *les* hepta *étoiles sont les* **malʾākhīm** *des* hepta **qāhāl** » (1:20). Il ne dit pas, dans ces versets, ==pourquoi elles sont sept==. Chez les Grecs aussi, sept passait pour un nombre chargé de mystère.
 

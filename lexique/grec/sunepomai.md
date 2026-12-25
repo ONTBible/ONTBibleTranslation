@@ -11,7 +11,7 @@
 
 Un berger marche avec ses bêtes, et les suivre, c'est les garder. Un texte grec le dit avec (*sunepomai* / συνέπομαι), « suivre en compagnie ». Le mot se dit aussi de ce qui vient à la suite d'une chose, de ses conséquences.
 
-Le Nouveau Testament l'emploie une fois, pour un voyage. [[Shaʾul-de-Tarsos|Shāʾūl]] allait embarquer pour la Syrie. Un complot se forme contre lui, et il décide de repartir par la [[Makedonia]]. « L'accompagnait [[Sopatros|Sōpatros]], *fils de* [[Purros]], *de* [[Beroia]] » (*Actes* 20:4). Le verbe est au singulier, mais six autres noms suivent, dont [[Timoteos|Timotheos]] et [[Trofimos]].
+Le Nouveau Testament l'emploie une fois, pour un voyage. [[Shaʾul-de-Tarsos|Shāʾūl]] allait embarquer pour la [[ʾAram|Syrie]]. Un complot se forme contre lui, et il décide de repartir par la [[Makedonia]]. « L'accompagnait [[Sopatros|Sōpatros]], *fils de* [[Purros]], *de* [[Beroia]] » (*Actes* 20:4). Le verbe est au singulier, mais six autres noms suivent, dont [[Timoteos|Timotheos]] et [[Trofimos]].
 
 ## D'où nous le savons
 

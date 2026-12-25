@@ -20,7 +20,7 @@ Les *Actes* et *Matthieu* réunissent quarante de ses soixante-cinq emplois.
 
 ### Qui parle ?
 
-Parfois, *fēsin* n'a pas de sujet exprimé. [[Shaʾul-de-Tarsos|Shāʾūl]] cite *Genèse* 2:24 : « *Les deux, en effet,* fēsin, *seront une seule* **bāsāř** » (*1 Corinthiens* 6:16). Est-ce **ʾĔlohīm** qui parle, ou le texte ? La phrase ne le précise pas.
+Parfois, *fēsin* n'a pas de sujet exprimé. [[Shaʾul-de-Tarsos|Shāʾūl]] cite *Genèse* 2:24 : « *Les deux, en effet,* fēsin, *seront un seul* **bāsāř** » (*1 Corinthiens* 6:16). Est-ce **ʾĔlohīm** qui parle, ou le texte ? La phrase ne le précise pas.
 
 Ailleurs, ce sont ses critiques qu'il laisse entendre : « *Ses lettres,* fēsin, *sont lourdes et fortes, mais sa présence de corps est faible* » (*2 Corinthiens* 10:10). « Dit-il », un homme précis ? Ou « dit-on » ? Une autre lecture du texte a le pluriel, *fasin*, « disent-ils ».
 

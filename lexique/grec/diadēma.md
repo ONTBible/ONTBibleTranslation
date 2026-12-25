@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Une bande nouée autour de la tête. Le (*diadēma* / διάδημα) vient d'un verbe qui veut dire « lier autour ». C'était la bande que le roi de Perse portait autour de sa coiffure. Ses successeurs la gardèrent, et d'autres rois la prirent.
+Une bande nouée autour de la tête. Le (*diadēma* / διάδημα) vient d'un verbe qui veut dire « lier autour ». C'était la bande que le roi de [[Paras|Pāřas]] portait autour de sa coiffure. Ses successeurs la gardèrent, et d'autres rois la prirent.
 
 Le grec a un autre mot, *stefanos*, pour la couronne du vainqueur, de la noce ou de la fête. Le français dit « couronne » pour les deux. Le *diadēma*, lui, est ==la marque de celui qui règne==.
 

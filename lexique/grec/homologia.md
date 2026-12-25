@@ -11,9 +11,9 @@
 
 Deux armées cessent le combat et fixent leurs conditions ; deux hommes passent un contrat : dans les deux cas, les Grecs parlent d'(*homologia* / ὁμολογία). C'est le nom tiré de *homologeō*, « dire la même chose » : l'accord, l'engagement, l'aveu.
 
-Dans les lettres, c'est ==la parole par laquelle on s'est déclaré==. [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle à [[Timoteos|Timotheos]] « *la belle* homologia » dite « *devant beaucoup de témoins* » (*1 Timothée* 6:12). Au verset suivant, la même expression désigne ce dont l'Oint [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a témoigné devant [[Pilatos]].
+Dans les lettres, c'est ==la parole par laquelle on s'est déclaré==. [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle à [[Timoteos|Timotheos]] « *la belle* homologian » dite « *devant beaucoup de témoins* » (*1 Timothée* 6:12). Au verset suivant, la même expression désigne ce dont l'Oint [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a témoigné devant [[Pilatos]].
 
-La lettre aux Hébreux demande de la tenir : « *Tenons ferme* l'homologia *de l'espérance, sans qu'elle penche* » (*Hébreux* 10:23).
+La lettre aux Hébreux demande de la tenir : « *Tenons ferme* l'homologian *de l'espérance, sans qu'elle penche* » (*Hébreux* 10:23).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie peu : trois emplois comparés, pour des dons faits de plein gré ou pour un vœu.
 

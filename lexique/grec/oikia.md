@@ -10,7 +10,7 @@
 
 La pluie tombe, les rivières montent, les vents soufflent. L'une des maisons tient, parce qu'elle est bâtie sur le roc. L'autre, sur le sable, s'écroule (*Matthieu* 7:24-27). L'(*oikia* / οἰκία) est d'abord cela : le bâtiment où l'on vit. On y entre, on y mange, on y couche un malade, comme dans celle de [[Kefaʾ|Shimʿōn]] et d'[[Andreas]] (*Marc* 1:29).
 
-Le grec a un mot plus court, *oikos*. Le droit d'Athènes les séparait : *oikos*, tout ce qu'un homme laisse à sa mort ; *oikia*, l'habitation seule. Plus tard, ==la limite se brouille==. À quelques mots près, la même phrase sur le voleur qui perce le mur a *oikian* chez l'un (*Matthieu* 24:43) et *oikon* chez l'autre (*Luc* 12:39).
+Le grec a un mot plus court, *oikos*. Le droit d'[[Athenai|Athēnai]] les séparait : *oikos*, tout ce qu'un homme laisse à sa mort ; *oikia*, l'habitation seule. Plus tard, ==la limite se brouille==. À quelques mots près, la même phrase sur le voleur qui perce le mur a *oikian* chez l'un (*Matthieu* 24:43) et *oikon* chez l'autre (*Luc* 12:39).
 
 ### Un seul mot en hébreu
 
@@ -20,7 +20,7 @@ L'hébreu ne fait pas cette différence. Dans la Septante, la traduction grecque
 
 Le mot passe des murs à ceux qui vivent dedans. Un père apprend que son fils est guéri, « *et il fit confiance, lui et son* oikia *entière* » (*Jean* 4:53). « *Toute ville ou* oikia *divisée contre elle-même ne tiendra pas* » (*Matthieu* 12:25) : ce sont bien les habitants qui se divisent.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] transmet aux gens de [[Filippoi]] un salut de la part de « *ceux de* l'oikias *de César* » (*Philippiens* 4:22). La phrase ne dit pas quelle place ils y tiennent.
+[[Shaʾul-de-Tarsos|Shāʾūl]] transmet aux gens de [[Filippoi]] un salut de la part de « *ceux de* l'oikias *de* Kaisar » (*Philippiens* 4:22). *Kaisar* est le titre de l'empereur. La phrase ne dit pas quelle place ces gens tiennent chez lui.
 
 ### Ce qu'on possède
 

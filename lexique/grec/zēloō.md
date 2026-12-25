@@ -10,7 +10,7 @@
 
 « *Le voisin* zēloi *le voisin* », dit une phrase grecque. Il veut l'égaler, ou il lui en veut. (*Zēloō* / ζηλόω) couvre tout cela : rivaliser, admirer, envier. ==Le verbe donne la chaleur, et la phrase dit de quel côté elle va.==
 
-Les frères de [[Yosef-fils-de-Yaʿaqov|Yōséf]], « zēlōsantes », le vendent pour [[Mitsrayim|Mitsřayim]] (*Actes* 7:9). La Genèse le disait avec un verbe hébreu de même force : « *ses frères* yəqanʾū *contre lui* » (*Genèse* 37:11). L'amour, lui, « *ne* zēloi *pas* » (*1 Corinthiens* 13:4).
+Les frères de [[Yosef-fils-de-Yaʿaqov|Yōséf]], « zēlōsantes », le vendent pour [[Mitsrayim|Mitsřayim]] (*Actes* 7:9). La *Genèse* le disait avec un verbe hébreu de même force : « *ses frères* yəqanʾū *contre lui* » (*Genèse* 37:11). La Septante, la traduction grecque de la Bible hébraïque, y met déjà *zēloō*. L'amour, lui, « *ne* zēloi *pas* » (*1 Corinthiens* 13:4).
 
 ### Le désirer de toutes ses forces
 
@@ -27,6 +27,7 @@ Il dit pourtant le faire lui aussi, comme un homme qui a promis une jeune fille 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 11 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B6%CE%B7%CE%BB%CF%8C%CF%89), 1940, à l'entrée ζηλόω.
+- ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet [MACULA](https://github.com/Clear-Bible/macula-hebrew). Cet alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 

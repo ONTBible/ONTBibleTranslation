@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-À [[Korinthos]], quand on se réunit, chacun apporte quelque chose : l'un a un psaume, un autre un enseignement, un autre « *a une langue* », un autre « *a une* hermēneia » (*1 Corinthiens* 14:26). S'il n'y a personne pour faire comprendre, celui qui parle en langue doit se taire dans l'assemblée (14:28).
+À [[Korinthos]], quand on se réunit, chacun apporte quelque chose : l'un a un psaume, un autre un enseignement, un autre « *a une langue* », un autre « *a une* hermēneian » (*1 Corinthiens* 14:26). S'il n'y a personne pour faire comprendre, celui qui parle en langue doit se taire dans l'assemblée (14:28).
 
 L'(*hermēneia* / ἑρμηνεία) fait passer un sens à celui qui ne l'avait pas. Les Grecs l'ont dit de la traduction, de l'explication, et aussi de l'expression : mettre une pensée en mots, c'est déjà une *hermēneia*. En musique aussi, le mot disait l'expression.
 

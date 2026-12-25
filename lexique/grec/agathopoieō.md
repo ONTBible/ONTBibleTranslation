@@ -11,7 +11,7 @@
 
 ### Une question dans la synagogue
 
-Un homme à la main desséchée se tient au milieu. C'est le shabbat, et on guette ce que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] va faire. Il demande : « *Est-il permis, le shabbat,* d'agathopoiēsai *ou de faire du mal, de sauver une* **nèfèsh** *ou de tuer ?* » (*Marc* 3:4). Personne ne répond.
+Un homme à la main desséchée se tient au milieu. C'est le *shabbāth*, et on guette ce que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] va faire. Il demande : « *Est-il permis, le shabbāth,* d'agathopoiēsai *ou de faire du mal, de sauver une* **nèfèsh** *ou de tuer ?* » (*Marc* 3:4). Personne ne répond.
 
 (*agathopoieō* / ἀγαθοποιέω), c'est *agathos*, bon, et *poieō*, faire. Le grec classique le disait en deux mots. Soudé, le verbe a son contraire exact, *kakopoieō*, faire du mal. La question ne laisse ==pas de case vide entre les deux== : ne rien faire pour cet homme serait déjà choisir.
 

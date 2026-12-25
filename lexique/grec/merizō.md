@@ -18,7 +18,7 @@ De là, il dit aussi ==donner à chacun ce qui lui revient==. [[ʾAvraham|ʾAvř
 
 Une part suppose un tout qu'on a coupé. Quand ce tout devait rester entier, le verbe dit une ruine : « *si un règne est* meristhē *contre lui-même, ce règne ne peut pas tenir* » (*Marc* 3:24). Six des quatorze emplois sont dans cette réponse, chez [[Mattityahu|Mattithyāhū]] et [[Markos|Mařqūs]].
 
-À Corinthe, l'un se dit de [[Shaʾul-de-Tarsos|Shāʾūl]], l'autre d'[[Apollos|Apollōs]], un autre de [[Kefaʾ|Kéfāʾ]]. [[Shaʾul-de-Tarsos|Shāʾūl]] demande si l'Oint a été mis en morceaux : « Memeristai *l'Oint ? Est-ce* [[Shaʾul-de-Tarsos|Shāʾūl]] *qui a été crucifié pour vous ?* » (*1 Corinthiens* 1:13).
+À [[Korinthos]], l'un se dit de [[Shaʾul-de-Tarsos|Shāʾūl]], l'autre d'[[Apollos|Apollōs]], un autre de [[Kefaʾ|Kéfāʾ]]. [[Shaʾul-de-Tarsos|Shāʾūl]] demande si l'Oint a été mis en morceaux : « Memeristai *l'Oint ? Est-ce* [[Shaʾul-de-Tarsos|Shāʾūl]] *qui a été crucifié pour vous ?* » (*1 Corinthiens* 1:13).
 
 La même lettre l'emploie pour un seul homme. Celui qui est marié pense aux affaires du monde et à plaire à son **ʾishshāh**, « *et* memeristai » (*1 Corinthiens* 7:34) : le voilà partagé. Les éditions ne coupent pas toutes cette phrase au même endroit.
 

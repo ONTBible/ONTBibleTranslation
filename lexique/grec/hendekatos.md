@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-La journée de travail touche à sa fin. Un maître de vigne sort encore une fois et trouve des hommes debout, sans ouvrage. C'est « *vers la* hendekatē » (*Matthieu* 20:6), la onzième heure : (*hendekatos* / ἑνδέκατος) veut dire « onzième ». La parabole donne elle-même la mesure de ce retard : ces hommes n'ont travaillé qu'une heure (*Matthieu* 20:12). Le soir, « *ils reçurent chacun un denier* » (*Matthieu* 20:9), autant que ceux du matin.
+La journée de travail touche à sa fin. Un maître de vigne sort encore une fois et trouve des hommes debout, sans ouvrage. C'est « *vers la* hendekatēn » (*Matthieu* 20:6), la onzième heure : (*hendekatos* / ἑνδέκατος) veut dire « onzième ». La parabole donne elle-même la mesure de ce retard : ces hommes n'ont travaillé qu'une heure (*Matthieu* 20:12). Le soir, « *ils reçurent chacun un denier* » (*Matthieu* 20:9), autant que ceux du matin.
 
 De là vient l'expression française « les ouvriers de la onzième heure ».
 

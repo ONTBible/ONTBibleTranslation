@@ -16,7 +16,7 @@ Il y a le raisonnement, qui calcule. Et il y a ce que l'on a en tête toute la j
 
 ### Un mot des lettres
 
-Sur vingt-six emplois, dix sont dans la lettre aux Philippiens et neuf dans la lettre aux Romains. [[Shaʾul-de-Tarsos|Shāʾūl]] oppose ainsi ceux qui *fronousin* les choses de la **bāsāř** et ceux qui se tournent vers celles de la **Řūaḥ** (*Romains* 8:5).
+Sur vingt-six emplois, dix sont dans la lettre aux Philippiens et neuf dans la lettre aux Romains. [[Shaʾul-de-Tarsos|Shāʾūl]] oppose ainsi ceux qui *fronousin* les choses du **bāsāř** et ceux qui se tournent vers celles de la **Řūaḥ** (*Romains* 8:5).
 
 Il demande aussi de *fronein* « la même chose ». Il l'écrit aux Corinthiens : « froneite *la même chose, vivez en paix* » (*2 Corinthiens* 13:11). Aux Philippiens, il donne le modèle : « Froneite *en vous ceci, qui est aussi dans l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Philippiens* 2:5).
 

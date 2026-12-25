@@ -13,7 +13,7 @@ La pluie descend, les torrents viennent, les vents soufflent « *et* prosepesan
 
 Dans les sept autres emplois, c'est quelqu'un qui tombe devant quelqu'un. Une femme guérie vient, « *effrayée et tremblante* », et tombe devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 5:33). Une mère se jette à ses pieds pour sa fille (*Marc* 7:25). Les **řūaḥ** impures aussi, chaque fois qu'elles le voyaient, « prosepipton *devant lui et criaient* » (*Marc* 3:11). Devant une pêche qui fait enfoncer les barques, [[Kefaʾ|Kéfāʾ]] tombe aux genoux de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et lui demande de s'éloigner (*Luc* 5:8).
 
-Une fois, le geste s'adresse à des prisonniers : le geôlier se jette, tout tremblant, devant [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]] (*Actes* 16:29).
+Une fois, le geste s'adresse à des prisonniers : [[Le-gardien-de-la-prison-de-Filippoi|le gardien de la prison]] se jette, tout tremblant, devant [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]] (*Actes* 16:29).
 
 ## D'où nous le savons
 

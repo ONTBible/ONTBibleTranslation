@@ -10,7 +10,7 @@
 
 Un battement qui prend tout le corps, une émotion trop forte : la (*ptoēsis* / πτόησις) peut venir de bien des causes. On l'entend surtout de la peur.
 
-*1 Pierre* parle à des femmes mariées, et leur donne [[Sarah|Sāřāh]] pour mère : « *vous êtes devenues ses enfants, en faisant le bien et en ne craignant aucune* ptoēsin » (*1 Pierre* 3:6). On peut comprendre : sans craindre ce qui effraie, ou sans vous laisser prendre par l'effroi.
+La première lettre de [[Kefaʾ|Kéfāʾ]] parle à des femmes mariées, et leur donne [[Sarah|Sāřāh]] pour mère : « *vous êtes devenues ses enfants, en faisant le bien et en ne craignant aucune* ptoēsin » (*1 Pierre* 3:6). On peut comprendre : sans craindre ce qui effraie, ou sans vous laisser prendre par l'effroi.
 
 La Septante, la traduction grecque de la Bible hébraïque, a ce mot dans une phrase proche, dont l'hébreu dit : « *Ne crains pas un effroi soudain* » (*Proverbes* 3:25).
 

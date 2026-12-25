@@ -20,7 +20,7 @@ Il peut aussi vouloir dire « sans compter ». Ceux qui ont mangé étaient en
 
 ### Ce qui se détache
 
-Le mot garde l'idée d'une séparation. Jacques compare : « *comme le corps* khōris **řūaḥ** *est mort, ainsi la confiance* khōris *les actes est morte* » (*Jacques* 2:26).
+Le mot garde l'idée d'une séparation. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] compare : « *comme le corps* khōris **řūaḥ** *est mort, ainsi la confiance* khōris *les actes est morte* » (*Jacques* 2:26).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que la **tsədāqāh** d'**ʾĔlohīm** s'est montrée « khōris *la loi* », et il ajoute aussitôt : « *attestée par la* Tōřāh *et les* **nəvīʾīm** » (*Romains* 3:21). Elle paraît à part de la loi, et l'Écriture parle pourtant pour elle. Le même mot grec, *nomos*, sert aux deux endroits.
 

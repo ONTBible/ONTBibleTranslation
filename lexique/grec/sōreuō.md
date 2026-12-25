@@ -11,7 +11,7 @@
 
 On pose une chose sur une autre, puis encore une, et cela fait un tas. C'est (*sōreuō* / σωρεύω), entasser. Le verbe dit aussi le résultat : une chose couverte de ce qu'on a entassé dessus.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie avec des braises. « *Si ton ennemi a faim, donne-lui à manger ; s'il a soif, donne-lui à boire ; car en faisant cela, tu* sōreuseis *des charbons de feu sur sa tête* » (*Romains* 12:20). Il cite *Proverbes* 25:21-22. L'hébreu y a un autre geste : *ḥāthāh*, saisir des braises. Que font-elles sur la tête de l'ennemi ? La phrase ne le dit pas. Elle suit de près une consigne : ne pas se venger soi-même.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie avec des braises. « *Si ton ennemi a faim, donne-lui à manger ; s'il a soif, donne-lui à boire ; car en faisant cela, tu* sōreuseis *des charbons de feu sur sa tête* » (*Romains* 12:20). Il cite *Proverbes* 25:21-22. La Septante, la traduction grecque, y écrit déjà *sōreuseis*. L'hébreu a un autre geste : *ḥāthāh*, saisir des braises. Que font-elles sur la tête de l'ennemi ? La phrase ne le dit pas. Elle suit de près une consigne : ne pas se venger soi-même.
 
 L'autre emploi est au passif. Des gens se glissent dans les maisons et font captives des femmes « sesōreumena *de manquements* » (*2 Timothée* 3:6) : la charge s'est accumulée sur elles.
 

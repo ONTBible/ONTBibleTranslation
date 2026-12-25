@@ -11,7 +11,7 @@
 
 ### Des noces, une table
 
-« *Le troisième jour, il y eut un* gamos *à* Kana *de* [[Galil|Gālīl]] » (*Jean* 2:1). On y est invité, on y boit, et le vin manque. Le (*gamos* / γάμος) est la noce, et d'abord ==la fête qu'on y donne==. Le grec le met volontiers au pluriel pour un seul mariage, comme nous disons « les noces ».
+« *Le troisième jour, il y eut un* gamos *à* [[Qanah-de-Galil|Qānāh]] *de* [[Galil|Gālīl]] » (*Jean* 2:1). On y est invité, on y boit, et le vin manque. Le (*gamos* / γάμος) est la noce, et d'abord ==la fête qu'on y donne==. Le grec le met volontiers au pluriel pour un seul mariage, comme nous disons « les noces ».
 
 Dans la Septante, trois emplois seulement ont pu être comparés. Deux fois, l'hébreu a *mishtèh*, « le festin ». C'est peu, mais cela va du même côté.
 

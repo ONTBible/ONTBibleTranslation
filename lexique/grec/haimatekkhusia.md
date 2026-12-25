@@ -13,7 +13,7 @@
 
 Du sang que l'on verse : trois morceaux de grec soudés en un seul mot, *haima*, « le sang », *ek*, « hors de », et *kheō*, « verser ». La (*haimatekkhusia* / αἱματεκχυσία) nomme le geste même, le sang qui coule au-dehors.
 
-Le mot n'a qu'un emploi ici, et le grand dictionnaire du grec ancien ne cite que ce verset. La lettre aux Hébreux vient de rappeler l'aspersion de la tente et de ses objets. Elle résume la règle : « *presque tout est purifié dans le sang, selon la* Tōřāh, *et sans* haimatekkhusia *il n'y a pas de remise* » (*Hébreux* 9:22). « Remise » rend *afesis*, le fait de laisser aller.
+Le mot n'a qu'un emploi ici, et le grand dictionnaire du grec ancien ne cite que ce verset. La lettre aux Hébreux vient de rappeler l'aspersion de la tente et de ses objets. Elle résume la règle : « *presque tout est purifié dans le sang, selon la* Tōřāh, *et sans* haimatekkhusias *il n'y a pas de remise* » (*Hébreux* 9:22). « Remise » rend *afesis*, le fait de laisser aller.
 
 ## D'où nous le savons
 

@@ -14,7 +14,7 @@ On regarde quelqu'un et on dit de lui : en voilà un d'heureux. Le verbe (*makar
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] choisit des gens qu'on plaindrait plutôt : « *Voici, nous* makarizomen *ceux qui ont tenu* » (*Jacques* 5:11). L'exemple qui suit est [[ʾIyyov|ʾIyyōv]].
 
-La Septante n'offre qu'un emploi comparable, dans un verset amer. L'hébreu y dit : « *maintenant, nous déclarons heureux les arrogants* » (*Malachie* 3:15).
+La Septante, la traduction grecque de la Bible hébraïque, l'a aussi dans un verset amer. L'hébreu dit : « *maintenant, nous déclarons heureux les arrogants* » (*Malachie* 3:15). Le grec met « *des étrangers* » à la place des arrogants.
 
 ## D'où nous le savons
 

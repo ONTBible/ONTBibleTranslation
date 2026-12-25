@@ -10,7 +10,7 @@
 
 Accuser avant, mettre en cause d'avance : c'est (*proaitiaomai* / προαιτιάομαι), avec *pro*, « avant », et un verbe qui veut dire « accuser ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit dans la lettre aux Romains. Il vient de poser une question d'un seul mot, *proekhometha*, dont le sens se discute : « avons-nous l'avantage ? », ou « avons-nous une excuse ? ». Il répond : « *Pas du tout, car nous avons* proētiasametha [[Ioudaioi|Yəhūdīm]] *et Grecs, tous, d'être sous la* **ḥattāʾth** » (*Romains* 3:9). « Avant » renvoie à ==ce que la lettre a déjà dit== des uns et des autres.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit dans la lettre aux Romains. Il vient de poser une question d'un seul mot, *proekhometha*, dont le sens se discute : « avons-nous l'avantage ? », ou « avons-nous une excuse ? ». Il répond : « *Pas du tout, car nous avons* proētiasametha [[Ioudaioi|Yəhūdīm]] *et* [[Hellenes|Hellēnes]], *tous, d'être sous la* **ḥattāʾth** » (*Romains* 3:9). « Avant » renvoie à ==ce que la lettre a déjà dit== des uns et des autres.
 
 ## D'où nous le savons
 

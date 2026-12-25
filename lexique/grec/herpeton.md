@@ -14,7 +14,7 @@
 
 ### Le řèmès de la création
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend neuf fois sur dix-sept (*řèmès* / רֶמֶשׂ | *herpeton* / ἑρπετόν), ce qui rampe, et six fois *shèřèts*, ce qui grouille. Le *řèmès* est l'une des familles de vivants que la **ʾèřèts** fait sortir, avec le bétail et les bêtes sauvages (*Genèse* 1:24).
+Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend neuf fois sur dix-sept (*řèmès* / רֶמֶשׂ | *herpeton* / ἑρπετόν), ce qui rampe, et six fois *shèřèts*, ce qui grouille. Le *řèmès* est l'une des familles de vivants que l'**ʾèřèts** fait sortir, avec le bétail et les bêtes sauvages (*Genèse* 1:24).
 
 Les emplois grecs gardent cette façon de ranger. À [[Yafo|Yāfō]], [[Kefaʾ|Kéfāʾ]] voit descendre comme une grande toile, et dedans « *tous les quadrupèdes et les* herpeta *de la* **ʾèřèts**, *et les oiseaux du* **shāmayim** » (*Actes* 10:12). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] nomme les bêtes sauvages, les oiseaux, les *herpeta* et les animaux marins : l'homme dompte tout cela, mais pas sa langue (*Jacques* 3:7-8).
 

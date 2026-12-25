@@ -10,7 +10,7 @@ Une planche. Voilà d'abord le (*pinax* / πίναξ). Les Grecs en ont tiré be
 
 Dans les cinq emplois d'ici, c'est le plat. Quatre fois, il porte la même chose. Devant [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], une jeune fille, poussée par sa mère, demande : « *Donne-moi ici, sur un* pinaki, *la tête de* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], *celui qui immerge* » (*Matthieu* 14:8). On est au milieu d'un repas, avec des convives. ==Le plat de la table sert à porter la tête d'un mort.==
 
-Le cinquième est un plat ordinaire. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond au *Pəřūshī* qui s'étonne qu'il ne se soit pas lavé avant de manger : « *vous purifiez le dehors de la coupe et du* pinakos, *mais votre dedans est plein de rapine et de méchanceté* » (*Luc* 11:39).
+Le cinquième est un plat ordinaire. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond à l'un des [[Farisaioi|Pəřūshīm]], étonné qu'il ne se soit pas lavé avant de manger : « *vous purifiez le dehors de la coupe et du* pinakos, *mais votre dedans est plein de rapine et de méchanceté* » (*Luc* 11:39).
 
 ## D'où nous le savons
 

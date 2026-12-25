@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Sur un chantier grec, l'(*arkhitektōn* / ἀρχιτέκτων) dirige les *tektones*, ceux qui bâtissent de leurs mains. On donnait ce nom au responsable d'un pont, d'une tranchée, d'une flotte à construire. À Athènes, c'était aussi celui qui gérait le théâtre. Notre « architecte » en vient.
+Sur un chantier grec, l'(*arkhitektōn* / ἀρχιτέκτων) dirige les *tektones*, ceux qui bâtissent de leurs mains. On donnait ce nom au responsable d'un pont, d'une tranchée, d'une flotte à construire. À [[Athenai|Athēnai]], c'était aussi celui qui gérait le théâtre. Notre « architecte » en vient.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] prend le mot pour lui : « *comme un sage* arkhitektōn, *j'ai posé un fondement, et un autre bâtit dessus* » (*1 Corinthiens* 3:10). Il vient de dire aux Corinthiens qu'ils sont la construction d'**ʾĔlohīm**. Il nomme ensuite ce fondement : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'Oint.
 

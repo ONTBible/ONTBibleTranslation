@@ -11,7 +11,7 @@
 
 Un fruit mûr avant les autres, un hiver qui arrive tôt, un agneau né en avance : tout cela est (*proimos* / πρόϊμος), précoce.
 
-Dans la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], c'est la pluie. Le cultivateur attend le fruit de la **ʾèřèts** avec patience, « *jusqu'à ce qu'il reçoive* proimon *et tardive* » (*Jacques* 5:7). Le mot « pluie » n'est pas écrit : ces deux adjectifs suffisent.
+Dans la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], c'est la pluie. Le cultivateur attend le fruit de l'**ʾèřèts** avec patience, « *jusqu'à ce qu'il reçoive* proimon *et tardive* » (*Jacques* 5:7). Le mot « pluie » n'est pas écrit : ces deux adjectifs suffisent.
 
 Ils viennent de loin. En *Deutéronome* 11:14, **YHWH** promet la pluie en son temps, et l'hébreu nomme le *yōřèh*, celle d'automne, puis le *malqōsh*, celle du printemps. La Septante, la traduction grecque, y rend le premier par *proimos*.
 

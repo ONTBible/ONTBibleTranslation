@@ -10,7 +10,7 @@
 
 *Fōnē*, c'est la voix, et aussi le son. Avec *a-*, « sans », on obtient (*afōnos* / ἄφωνος) : ce qui n'en a pas.
 
-Les idoles sont ainsi, « *les idoles* afōna » vers lesquelles les Corinthiens se laissaient entraîner (*1 Corinthiens* 12:2). L'ânesse de [[Bilʿam|Bilʿām]] aussi, par nature. Et c'est elle, « *bête de joug* afōnos », qui parle « *d'une voix d'homme* » pour arrêter son maître (*2 Pierre* 2:16).
+Les idoles sont ainsi, « *les idoles* afōna » vers lesquelles les gens de [[Korinthos]] se laissaient entraîner (*1 Corinthiens* 12:2). L'ânesse de [[Bilʿam|Bilʿām]] aussi, par nature. Et c'est elle, « *bête de joug* afōnos », qui parle « *d'une voix d'homme* » pour arrêter son maître (*2 Pierre* 2:16).
 
 ### Se taire quand on a une voix
 

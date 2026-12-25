@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un poignard caché sous le vêtement : les Romains l'appellent *sica*. L'homme qui le porte est un (*sikarios* / σικάριος). Le mot est latin, écrit en lettres grecques. Il veut dire « assassin », et l'historien Josèphe l'emploie pour un groupe d'hommes armés de son temps, les sicaires.
+Un poignard caché sous le vêtement : à [[Rome|Rōmē]], on l'appelle *sica*. L'homme qui le porte est un (*sikarios* / σικάριος). Le mot est latin, écrit en lettres grecques. Il veut dire « assassin », et l'historien Josèphe l'emploie pour un groupe d'hommes armés de son temps, les sicaires.
 
 Un officier a fait arrêter [[Shaʾul-de-Tarsos|Shāʾūl]], qu'il prenait pour un autre. Il l'entend parler grec et s'étonne : il n'est donc pas l'homme de [[Mitsrayim|Mitsřayim]] qui a provoqué un soulèvement et « *emmené au désert les quatre mille hommes des* sikariōn » (*Actes* 21:38) ?
 

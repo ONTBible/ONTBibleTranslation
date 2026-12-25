@@ -8,7 +8,7 @@
 
 ### Ce qui vient après
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] raconte sa vie aux Galates, et il compte les années. « Epeita, *après trois ans, je suis monté à* [[Yerushalayim|Yəřūshālayim]] *faire la connaissance de* [[Kefaʾ|Kéfāʾ]] » (*Galates* 1:18). Il recommence deux fois, avec le même mot : *epeita* il part pour la Syrie et la [[Kilikia]], *epeita* il remonte au bout de quatorze ans (*Galates* 1:21 et 2:1).
+[[Shaʾul-de-Tarsos|Shāʾūl]] raconte sa vie aux Galates, et il compte les années. « Epeita, *après trois ans, je suis monté à* [[Yerushalayim|Yəřūshālayim]] *faire la connaissance de* [[Kefaʾ|Kéfāʾ]] » (*Galates* 1:18). Il recommence deux fois, avec le même mot : *epeita* il part pour la [[ʾAram|Syrie]] et la [[Kilikia]], *epeita* il remonte au bout de quatorze ans (*Galates* 1:21 et 2:1).
 
 (*epeita* / ἔπειτα) veut dire « ensuite ». Il pose un fait après un autre. À lui seul, il ne dit pas que le premier a causé le second.
 
@@ -20,7 +20,7 @@ Une liste peut aussi changer d'allure avec lui. [[Shaʾul-de-Tarsos|Shāʾūl]] 
 
 ### Une buée
 
-Jacques parle à ceux qui disent : nous irons dans telle ville, nous y passerons un an, nous ferons du commerce. Il leur répond : « *vous êtes une buée qui paraît pour peu de temps,* epeita *disparaît* » (*Jacques* 4:14).
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] parle à ceux qui disent : nous irons dans telle ville, nous y passerons un an, nous ferons du commerce. Il leur répond : « *vous êtes une buée qui paraît pour peu de temps,* epeita *disparaît* » (*Jacques* 4:14).
 
 ## D'où nous le savons
 

@@ -22,7 +22,7 @@ Le français n'a qu'un mot, « homme », pour deux choses que le grec sépare.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot placé dessous est presque toujours le même, 1 086 fois sur 1 224 : (**ʾīsh** / אִישׁ | *anēr* / ἀνήρ). L'**ʾīsh** aussi est l'homme et le mari, celui qui se tient en face de l'**ʾishshāh**. Plus rarement, 34 fois, l'hébreu a *gèvèř*, l'homme dans sa force.
 
-Mais le grec peut aussi resserrer. « *Heureux* l'anēr *à qui* **YHWH** *ne compte pas sa faute* » (*Romains* 4:8) : la phrase vient d'un psaume, et l'hébreu y dit **ʾādām**, l'être humain (*Psaumes* 32:2).
+Mais le grec peut aussi resserrer. « *Heureux* l'anēr *à qui* **YHWH** *ne comptera pas de manquement* » (*Romains* 4:8) : la phrase vient d'un psaume, et l'hébreu y dit **ʾādām**, l'être humain (*Psaumes* 32:2).
 
 ### S'adresser à une assemblée
 

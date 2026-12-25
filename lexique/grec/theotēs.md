@@ -11,7 +11,7 @@
 
 Du nom *theos*, le grec tire (*theotēs* / θεότης), comme le français tire « royauté » de « roi » : le fait d'être **ʾĔlohīm**.
 
-La lettre aux Colossiens met en garde contre celui qui voudrait faire d'eux son butin, selon la tradition des hommes, et non selon l'Oint. Puis elle donne sa raison : « *car en lui habite toute la plénitude de la* theotēs, *corporellement* » (*Colossiens* 2:9).
+La lettre aux Colossiens met en garde contre celui qui voudrait faire d'eux son butin, selon la tradition des hommes, et non selon l'Oint. Puis elle donne sa raison : « *car en lui habite toute la plénitude de la* theotētos, *corporellement* » (*Colossiens* 2:9).
 
 Un mot voisin, *theiotēs*, vient de l'adjectif « divin ». Abbott-Smith les sépare ainsi : *theiotēs* dit les traits, *theotēs* dit ce que l'on est.
 

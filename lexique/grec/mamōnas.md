@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Le mot n'est pas grec. C'est de l'araméen, *māmōnāʾ*, l'avoir, la richesse. Matthieu et Luc le laissent tel quel, avec une finale grecque : (*mamōnas* / μαμωνᾶς).
+Le mot n'est pas grec. C'est de l'araméen, *māmōnāʾ*, l'avoir, la richesse. [[Mattityahu|Mattithyāhū]] et [[Loukas|Lūqās]] le laissent tel quel, avec une finale grecque : (*mamōnas* / μαμωνᾶς).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le met à la place d'un maître : « *Vous ne pouvez pas servir* **ʾĔlohīm** *et* mamōna » (*Matthieu* 6:24). ==L'argent devient quelqu'un à qui l'on obéit.== Luc rapporte la même parole (*Luc* 16:13). On a parfois fait de « Mammon » le nom d'un dieu ; le texte ne dit pas qu'un tel dieu existait.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le met à la place d'un maître : « *Vous ne pouvez pas servir* **ʾĔlohīm** *et* mamōna » (*Matthieu* 6:24). ==L'argent devient quelqu'un à qui l'on obéit.== [[Loukas|Lūqās]] rapporte la même parole (*Luc* 16:13). On a parfois fait de « Mammon » le nom d'un dieu ; le texte ne dit pas qu'un tel dieu existait.
 
-Juste avant, chez Luc, c'est une chose dont on se sert : « *Faites-vous des amis avec le* mamōna *de l'injustice* » (*Luc* 16:9). Puis vient une question : « *Si vous n'avez pas été dignes de confiance avec l'injuste* mamōna, *qui vous confiera le vrai ?* » (*Luc* 16:11). Des [[Farisaioi|Pəřūshīm]] qui aiment l'argent écoutent, et se moquent (*Luc* 16:14).
+Juste avant, chez [[Loukas|Lūqās]], c'est une chose dont on se sert : « *Faites-vous des amis avec le* mamōna *de l'injustice* » (*Luc* 16:9). Puis vient une question : « *Si vous n'avez pas été dignes de confiance avec l'injuste* mamōna, *qui vous confiera le vrai ?* » (*Luc* 16:11). Des [[Farisaioi|Pəřūshīm]] qui aiment l'argent écoutent, et se moquent (*Luc* 16:14).
 
 ## D'où nous le savons
 

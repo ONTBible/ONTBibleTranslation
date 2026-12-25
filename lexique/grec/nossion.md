@@ -13,7 +13,7 @@ Un oisillon : le (*nossion* / νοσσίον) est le diminutif de *nossos*, le p
 
 Matthieu et Luc rapportent la même plainte de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur [[Yerushalayim|Yəřūshālayim]]. Luc écrit *nossia*, la nichée, au singulier. Matthieu compte les petits : « *comme un oiseau rassemble ses* nossia *sous ses ailes* » (*Matthieu* 23:37). C'est ici le pluriel de *nossion*. ==Les deux mots s'écrivent avec les mêmes lettres ; seul l'accent les sépare.==
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le mot ne paraît que dans un psaume. L'hébreu y parle d'une hirondelle qui a mis ses petits près des autels de **YHWH** (*Psaumes* 84:4).
+Dans la Septante, la traduction grecque de la Bible hébraïque, le mot ne paraît que dans un psaume. Un oiseau y met ses petits près des autels de **YHWH** (*Psaumes* 84:4) : une hirondelle dans l'hébreu, une tourterelle dans le grec.
 
 ## D'où nous le savons
 

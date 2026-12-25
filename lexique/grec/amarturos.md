@@ -14,7 +14,7 @@ Au tribunal, une affaire sans témoin ne tient pas. Les Grecs la disent (*amartu
 
 À [[Lustra]], la foule prend [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour des dieux et veut leur offrir des taureaux. Ils crient que non. **ʾĔlohīm**, disent-ils, a laissé tous les **gōyim** suivre leurs chemins, et pourtant « *il ne s'est pas laissé* amarturon » (*Actes* 14:17).
 
-Quels témoins cite-t-il ? La suite de la phrase les nomme : les pluies venues du ciel, les saisons qui portent du fruit, la nourriture.
+Quels témoins cite-t-il ? La suite de la phrase les nomme : les pluies venues du **shāmayim**, les saisons qui portent du fruit, la nourriture.
 
 ## D'où nous le savons
 

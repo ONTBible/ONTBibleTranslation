@@ -20,7 +20,7 @@ Le grec a deux verbes courants pour « vouloir » : *thelō* et (*boulomai* / 
 
 ### Sous le grec, l'hébreu
 
-La Septante est la traduction grecque de la Bible hébraïque. Sur 47 emplois comparés, 15 rendent (*ḥāféts* / חָפֵץ | *boulomai* / βούλομαι), « prendre plaisir à ». Treize rendent *ʾāvāh*, « consentir ». *Deutéronome* 25:7 a les deux, pour un homme qui ne veut pas épouser la veuve de son frère.
+La Septante est la traduction grecque de la Bible hébraïque. Sur 47 emplois comparés, 15 rendent (*ḥāféts* / חָפֵץ | *boulomai* / βούλομαι), « prendre plaisir à ». Treize rendent *ʾāvāh*, « consentir ». En *Deutéronome* 25:7, un homme ne veut pas épouser la veuve de son frère, et l'hébreu a les deux verbes. Le grec met *boulomai* pour le premier, *thelō* pour le second.
 
 ### Selon ce qu'elle veut
 

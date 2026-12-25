@@ -12,9 +12,9 @@ Les vaches rentrées pour la nuit dans l'*aulē*, l'enclos : voilà d'abord ce q
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il rend presque toujours, 28 fois sur 32, l'hébreu (*līn* / לִין | *aulizomai* / αὐλίζομαι), « loger, passer la nuit ». Un psaume le dit même des larmes : « *le soir, les pleurs passent la nuit, et au matin, un cri de joie* » (*Psaumes* 30:6 (30:5)).
 
-### Les nuits de Yéshūaʿ
+### Les nuits de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]
 
-Les deux emplois du Nouveau Testament racontent ses derniers jours à [[Yerushalayim|Yəřūshālayim]]. Le soir, il en sort. Il va à *Bēthania* « *et* ēulisthē *là* » (*Matthieu* 21:17). Chez *Luc*, il enseigne le jour dans le Temple, et « *les nuits, il sortait et* ēulizeto *au mont appelé des Oliviers* » (*Luc* 21:37).
+Les deux emplois du Nouveau Testament racontent ses derniers jours à [[Yerushalayim|Yəřūshālayim]]. Le soir, il en sort. Il va à [[Beit-Anyah|Béth-ʿAnyāh]] « *et* ēulisthē *là* » (*Matthieu* 21:17). Chez *Luc*, il enseigne le jour dans le Temple, et « *les nuits, il sortait et* ēulizeto *au* [[Mont-des-Oliviers|mont appelé des Oliviers]] » (*Luc* 21:37).
 
 ## D'où nous le savons
 

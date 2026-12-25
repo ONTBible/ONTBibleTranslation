@@ -11,7 +11,7 @@
 
 On court de tous côtés : (*peritrekhō* / περιτρέχω), de *peri*, « autour », et *trekhō*, « courir ». En grec, un homme ivre peut dire que la maison « court autour » de lui. Un mot à la mode « court » de la même façon.
 
-Dans *Marc*, ce sont des gens qui courent. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de descendre du bateau, et on le reconnaît aussitôt. « *Ils* periedramon *tout ce pays-là, et se mirent à transporter sur les lits ceux qui allaient mal, là où ils entendaient dire qu'il était* » (*Marc* 6:55).
+Dans *Marc*, ce sont des gens qui courent. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de descendre du bateau, et on le reconnaît aussitôt. « *Ils* periedramon *tout ce pays-là, et se mirent à transporter sur les grabats ceux qui allaient mal, là où ils entendaient dire qu'il était* » (*Marc* 6:55).
 
 ## D'où nous le savons
 

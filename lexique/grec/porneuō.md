@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-C'est le verbe de la *porneia*. (*porneuō* / πορνεύω) veut dire se prostituer, puis avoir une union interdite, puis, par image, ==servir d'autres dieux==. La Septante n'offre que quatre emplois comparés. C'est peu, mais tous les quatre ont le verbe hébreu *zānāh*, qui porte déjà cette image.
+C'est le verbe de la *porneia*. (*porneuō* / πορνεύω) veut dire se prostituer, puis avoir une union interdite, puis, par image, ==servir d'autres **ʾĕlohīm**==. La Septante n'offre que quatre emplois comparés. C'est peu, mais tous les quatre ont le verbe hébreu *zānāh*, qui porte déjà cette image.
 
 Les deux sens se touchent parfois. [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle les pères au désert : « *ne* porneuōmen *pas, comme certains d'entre eux* eporneusan » (*1 Corinthiens* 10:8). Le verset d'avant parlait des idoles.
 

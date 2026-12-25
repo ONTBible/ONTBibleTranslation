@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Connaître se dit *ginōskō*. Avec *dia*, qui sépare, le verbe (*diaginōskō* / διαγινώσκω) veut dire distinguer une chose d'une autre, établir exactement ce qu'il en est. Dans le droit d'Athènes, c'était le mot du juge qui tranche une affaire.
+Connaître se dit *ginōskō*. Avec *dia*, qui sépare, le verbe (*diaginōskō* / διαγινώσκω) veut dire distinguer une chose d'une autre, établir exactement ce qu'il en est. Dans le droit d'[[Athenai|Athēnai]], c'était le mot du juge qui tranche une affaire.
 
 Les deux emplois concernent le même accusé, [[Shaʾul-de-Tarsos|Shāʾūl]]. Des hommes ont juré de le tuer. Ils demandent aux chefs des **kohănīm** et aux anciens de le faire amener, « *comme si vous alliez* diaginōskein *plus exactement ce qui le concerne* » (*Actes* 23:15). ==L'enquête sert de piège.==
 

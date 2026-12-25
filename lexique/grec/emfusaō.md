@@ -13,7 +13,7 @@ Une joueuse de flûte souffle dans son instrument. On souffle aussi dans une cho
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient d'envoyer ses disciples. « *Ayant dit cela, il* enefusēsen *et leur dit : recevez* **Řūaḥ ha-Qodèsh** » (*Jean* 20:22).
 
-La Septante, la traduction grecque de la Bible hébraïque, a le même verbe pour le souffle donné au premier homme (*Genèse* 2:7). Il y rend (*nāfaḥ* / נָפַח | *emfusaō* / ἐμφυσάω) : dans l'hébreu, **YHWH** **ʾĔlohīm** souffle dans les narines de l'**ʾādām**.
+La Septante, la traduction grecque de la Bible hébraïque, a le même verbe pour le souffle donné au premier homme (*Genèse* 2:7). Il y rend (*nāfaḥ* / נָפַח | *emfusaō* / ἐμφυσάω) : dans l'hébreu, **YHWH** **ʾĔlohīm** souffle dans les narines de l'**ʾādām** ; en grec, sur son visage.
 
 ## D'où nous le savons
 

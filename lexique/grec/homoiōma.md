@@ -12,7 +12,7 @@ L'(*homoiōma* / ὁμοίωμα) est la chose faite à la ressemblance d'une au
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il rend surtout (*dəmūth* / דְּמוּת | *homoiōma* / ὁμοίωμα), « ressemblance », 14 fois sur 32. Il rend aussi *tavnīth*, « modèle », et *təmūnāh*, la forme visible. Au jour du feu, dit [[Mosheh|Moshèh]], vous entendiez une voix, mais vous ne voyiez aucune *təmūnāh* (*Deutéronome* 4:12).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie de l'Oint, « *devenu en* homoiōma *d'hommes* » (*Philippiens* 2:7), et du fils envoyé « *en* homoiōma *de* **bāsāř** *de* **ḥattāʾth** » (*Romains* 8:3). Le mot dit qu'il y a ressemblance. Il ne dit pas, à lui seul, jusqu'où elle va.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie de l'Oint, « *devenu en* homoiōmati *d'hommes* » (*Philippiens* 2:7), et du fils envoyé « *en* homoiōmati *de* **bāsāř** *de* **ḥattāʾth** » (*Romains* 8:3). Le mot dit qu'il y a ressemblance. Il ne dit pas, à lui seul, jusqu'où elle va.
 
 ## D'où nous le savons
 

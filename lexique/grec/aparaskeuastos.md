@@ -11,7 +11,7 @@
 
 Rien n'est prêt, et les visiteurs arrivent. Le mot (*aparaskeuastos* / ἀπαρασκεύαστος) nie le verbe *paraskeuazō*, « préparer ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] a vanté les Corinthiens devant les gens de [[Makedonia]] : ils sont prêts depuis un an pour le don promis. Il envoie donc des frères en avant. Si des Macédoniens venaient avec lui « *et vous trouvaient* aparaskeuastous, *nous serions couverts de honte, nous, pour ne pas dire vous* » (*2 Corinthiens* 9:4). Dans les deux versets d'avant, il avait employé deux fois le verbe contraire, « être prêt ».
+[[Shaʾul-de-Tarsos|Shāʾūl]] a vanté les Corinthiens devant les gens de [[Makedonia]] : ils sont prêts depuis un an pour le don promis. Il envoie donc des frères en avant. Si des gens de [[Makedonia]] venaient avec lui « *et vous trouvaient* aparaskeuastous, *nous serions couverts de honte, nous, pour ne pas dire vous* » (*2 Corinthiens* 9:4). Dans les deux versets d'avant, il avait employé deux fois le verbe contraire, « être prêt ».
 
 ## D'où nous le savons
 

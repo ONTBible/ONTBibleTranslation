@@ -10,13 +10,13 @@
 
 ### Couper autour
 
-On coupe tout autour. (*peritomē* / περιτομή) se compose de *peri*, « autour », et du verbe « couper ». Les Grecs se servent aussi du mot pour une incision circulaire. Ici, c'est la **mīlāh**, le signe reçu dans la **bāsāř**, au huitième jour.
+On coupe tout autour. (*peritomē* / περιτομή) se compose de *peri*, « autour », et du verbe « couper ». Les Grecs se servent aussi du mot pour une incision circulaire. Ici, c'est la **mīlāh**, le signe reçu dans le **bāsāř**, au huitième jour.
 
 [[Stefanos]] rappelle qu'**ʾĔlohīm** donna à [[ʾAvraham|ʾAvřāhām]] « *une* **bəřīth** *de* peritomēs » (*Actes* 7:8). Le mot grec décrit la coupure. Ce qu'elle engage est dans l'autre mot, **bəřīth**.
 
 ### Le nom d'un peuple
 
-Le mot désigne aussi ==ceux qui portent le signe==. [[Shaʾul-de-Tarsos|Shāʾūl]] dit avoir reçu la bonne nouvelle pour l'**ʿořlāh**, « *comme* [[Kefaʾ|Kéfāʾ]] *pour la* peritomēs » (*Galates* 2:7). D'un côté les **gōyim**, de l'autre les [[Ioudaioi|Yəhūdīm]], chacun nommé par ce qu'il porte ou non dans sa **bāsāř**.
+Le mot désigne aussi ==ceux qui portent le signe==. [[Shaʾul-de-Tarsos|Shāʾūl]] dit avoir reçu la bonne nouvelle pour l'**ʿořlāh**, « *comme* [[Kefaʾ|Kéfāʾ]] *pour la* peritomēs » (*Galates* 2:7). D'un côté les **gōyim**, de l'autre les [[Ioudaioi|Yəhūdīm]], chacun nommé par ce qu'il porte ou non dans son **bāsāř**.
 
 ### Le signe et ce qu'il signifie
 

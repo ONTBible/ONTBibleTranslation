@@ -22,7 +22,7 @@ Le verbe sert beaucoup à donner un ordre. *Hupage*, dit [[Yeshuaʿ-de-Natsrat|Y
 
 Un second ordre suit souvent, sans « et » entre les deux. « Hupage, *lave-toi* », entend l'aveugle (*Jean* 9:7). Le premier verbe met en route, le second dit quoi faire.
 
-Le même mot peut chasser. À l'accusateur qui l'éprouve, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « Hupage, *Satana !* » (*Matthieu* 4:10). À [[Kefaʾ|Kéfāʾ]], il dit : « Hupage *derrière moi, Satana !* » (*Matthieu* 16:23). Les deux mots de plus changent la phrase. On y entend « hors de ma vue », ou bien « reprends ta place, derrière », là où marche un disciple. Le verset suivant parle justement de venir « *derrière moi* ».
+Le même mot peut chasser. À l'accusateur qui l'éprouve, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « Hupage, Satana ! » (*Matthieu* 4:10). À [[Kefaʾ|Kéfāʾ]], il dit : « Hupage *derrière moi*, Satana ! » (*Matthieu* 16:23). Les deux mots de plus changent la phrase. On y entend « hors de ma vue », ou bien « reprends ta place, derrière », là où marche un disciple. Le verset suivant parle justement de venir « *derrière moi* ».
 
 ### Où il va
 

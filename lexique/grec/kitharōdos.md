@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Il joue de la lyre, et il chante en même temps. Le nom (*kitharōdos* / κιθαρῳδός) réunit *kithara*, la lyre, et *aoidos*, le chanteur. « Joueur de harpe » laisse donc tomber ==la voix==. Les Grecs ont donné ce nom à un poisson de la mer Rouge, au corps rayé comme les cordes d'une lyre.
+Il joue de la lyre, et il chante en même temps. Le nom (*kitharōdos* / κιθαρῳδός) réunit *kithara*, la lyre, et *aoidos*, le chanteur. « Joueur de harpe » laisse donc tomber ==la voix==. Les Grecs ont donné ce nom à un poisson de la [[Suf|mer Rouge]], au corps rayé comme les cordes d'une lyre.
 
 L'*Apocalypse* a deux fois le mot, et deux fois avec une voix. La première descend du **shāmayim** : « *la voix que j'entendis était comme celle de* kitharōdōn » (*Apocalypse* 14:2). Des gens chantent alors un chant nouveau devant le trône (*Apocalypse* 14:3).
 

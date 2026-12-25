@@ -11,7 +11,7 @@
 
 « Quatre-et-dixième » : le grec dit « quatorzième » en alignant ses morceaux, *tessares*, *kai*, *dekatos*. Cela donne (*tessareskaidekatos* / τεσσαρεσκαιδέκατος).
 
-Les deux emplois comptent les jours d'une même tempête. [[Shaʾul-de-Tarsos|Shāʾūl]] est à bord d'un navire qui dérive. « *Quand fut venue la* tessareskaidekatē *nuit que nous étions ballottés dans l'Adria, vers le milieu de la nuit, les marins soupçonnaient qu'une terre approchait d'eux* » (*Actes* 27:27). Ils jettent la sonde, et le fond remonte.
+Les deux emplois comptent les jours d'une même tempête. [[Shaʾul-de-Tarsos|Shāʾūl]] est à bord d'un navire qui dérive. « *Quand fut venue la* tessareskaidekatē *nuit que nous étions ballottés dans* l'[[Adrias]], *vers le milieu de la nuit, les marins soupçonnaient qu'une terre approchait d'eux* » (*Actes* 27:27). Ils jettent la sonde, et le fond remonte.
 
 Avant le lever du jour, [[Shaʾul-de-Tarsos|Shāʾūl]] presse tout le monde de manger. C'est aujourd'hui, dit-il, le « tessareskaidekatēn *jour que, dans l'attente, vous restez à jeun, sans avoir rien pris* » (*Actes* 27:33).
 

@@ -12,7 +12,7 @@ Porter un titre est une chose, exercer le pouvoir en est une autre. Le verbe (*b
 
 ### Commencer à régner
 
-À certains temps, le verbe grec dit l'entrée dans la royauté : devenir roi. C'est ainsi qu'Abbott-Smith entend le cri de l'Apocalypse, « ebasileusen *le Seigneur* » (*Apocalypse* 19:6) : il s'est mis à régner.
+À certains temps, le verbe grec dit l'entrée dans la royauté : devenir roi. C'est ainsi qu'Abbott-Smith entend le cri de l'*Apocalypse*, « ebasileusen *le Seigneur* » (*Apocalypse* 19:6) : il s'est mis à régner.
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie presque toujours pour (*mālakh* / מָלַךְ | *basileuō* / βασιλεύω), 247 emplois comparés sur 268. C'est le verbe que le psaume donne à **YHWH** : « **YHWH** mālākh », il règne (*Psaumes* 93:1).
 
@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie presque to
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] fait régner des puissances. « *La mort* ebasileusen, *depuis* **ʾĀdām** *jusqu'à* [[Mosheh|Moshèh]] » (*Romains* 5:14). La **ḥattāʾth** a régné aussi, et la faveur doit régner à son tour (*Romains* 5:21). ==Chacune prend la place d'un souverain.== D'où l'ordre donné plus loin : que la **ḥattāʾth** ne règne pas dans votre corps mortel (*Romains* 6:12).
 
-Aux Corinthiens, il emploie le verbe avec une pointe : « *sans nous,* ebasileusate *!* » Il ajoute qu'il voudrait bien que ce soit vrai (*1 Corinthiens* 4:8).
+Aux gens de [[Korinthos]], il emploie le verbe avec une pointe : « *sans nous,* ebasileusate *!* » Il ajoute qu'il voudrait bien que ce soit vrai (*1 Corinthiens* 4:8).
 
 ## D'où nous le savons
 

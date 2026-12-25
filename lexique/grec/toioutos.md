@@ -17,13 +17,13 @@ Voilà le travail de (*toioutos* / τοιοῦτος), « tel », « de ce ge
 
 ### Si grand, si grave
 
-Seul, le mot laisse souvent entendre un degré, que le ton ou la scène précise. Les foules voient un paralysé se lever, et elles donnent **kāvōd** à **ʾĔlohīm** « *qui a donné* toiautēn *autorité aux êtres humains* » (*Matthieu* 9:8) : une autorité pareille ! À Corinthe, c'est le reproche qui parle : on y trouve « toiautē *inconduite qu'il n'y en a pas même chez les* **gōyim** » (*1 Corinthiens* 5:1).
+Seul, le mot laisse souvent entendre un degré, que le ton ou la scène précise. Les foules voient un paralysé se lever, et elles donnent **kāvōd** à **ʾĔlohīm** « *qui a donné* toiautēn *autorité aux êtres humains* » (*Matthieu* 9:8) : une autorité pareille ! À [[Korinthos]], c'est le reproche qui parle : on y trouve « toiautē *inconduite qu'il n'y en a pas même chez les* **gōyim** » (*1 Corinthiens* 5:1).
 
 ### Un tel
 
 Avec l'article, *ho toioutos* désigne quelqu'un qu'on ne nomme pas : « un tel », « cet homme-là ». La foule de [[Yerushalayim|Yəřūshālayim]] le crie contre [[Shaʾul-de-Tarsos|Shāʾūl]] : « *Ôte de la terre* ton toiouton ! » (*Actes* 22:22). Elle ne veut plus qu'il vive.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert avec plus de douceur. Un homme a causé de la peine à Corinthe, et il a été blâmé : « *pour* tō toioutō, *ce blâme de la plupart est suffisant* » (*2 Corinthiens* 2:6). Le nom n'est pas écrit.
+[[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert avec plus de douceur. Un homme a causé de la peine à [[Korinthos]], et il a été blâmé : « *pour* tō toioutō, *ce blâme de la plupart est suffisant* » (*2 Corinthiens* 2:6). Le nom n'est pas écrit.
 
 Il l'emploie encore pour un homme emporté jusqu'au troisième **shāmayim** : « *je connais* ton toiouton *être humain* » (*2 Corinthiens* 12:3). La suite laisse entendre qu'il parle de lui-même (*2 Corinthiens* 12:7).
 

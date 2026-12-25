@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un grain « *plus petit que toutes les semences* » (*Matthieu* 13:32) : c'est celui de la moutarde. Le (*sinapi* / σίναπι) est cette plante, et le mot pourrait venir de [[Mitsrayim|Mitsřayim]] ; les Athéniens disaient *napu*. Les cinq emplois parlent tous d'un *kokkos sinapeōs*, un « grain de moutarde ».
+Un grain « *plus petit que toutes les semences* » (*Matthieu* 13:32) : c'est celui de la moutarde. Le (*sinapi* / σίναπι) est cette plante, et le mot pourrait venir de [[Mitsrayim|Mitsřayim]] ; à [[Athenai|Athēnai]], on disait *napu*. Les cinq emplois parlent tous d'un *kokkos sinapeōs*, un « grain de moutarde ».
 
 Trois fois, le grain est mis en terre, et c'est à lui que ressemble le règne. « *Quand il est semé, il monte et devient plus grand que toutes les plantes du potager* » (*Marc* 4:32). Des oiseaux s'abritent sous son ombre. *Matthieu* et *Luc* disent qu'il devient un arbre.
 

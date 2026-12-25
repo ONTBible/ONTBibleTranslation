@@ -12,7 +12,7 @@
 
 « *La ville fut remplie de* sunkhuseōs » (*Actes* 19:29). Nous sommes à [[Efesos]]. Des gens en colère viennent de crier la grandeur d'[[Artemis|Artémis]]. Ils courent tous ensemble au théâtre et y entraînent deux compagnons de [[Shaʾul-de-Tarsos|Shāʾūl]]. La (*sunkhusis* / σύγχυσις) est le nom tiré de *sunkheō*, « verser ensemble » : la confusion, le tumulte.
 
-Une autre ville portait déjà ce nom en grec. En *Genèse* 11:9, l'hébreu rapproche [[Bavel|Bāvèl]] de *bālal*, « mêler », car **YHWH** y mêla la langue de toute la **ʾèřèts**. Pour garder le jeu de mots, la Septante, la traduction grecque de la Bible hébraïque, a traduit le nom de la ville : *Sunkhusis*.
+Une autre ville portait déjà ce nom en grec. En *Genèse* 11:9, l'hébreu rapproche [[Bavel|Bāvèl]] de *bālal*, « mêler », car **YHWH** y mêla la langue de toute l'**ʾèřèts**. Pour garder le jeu de mots, la Septante, la traduction grecque de la Bible hébraïque, a traduit le nom de la ville : *Sunkhusis*.
 
 ## D'où nous le savons
 

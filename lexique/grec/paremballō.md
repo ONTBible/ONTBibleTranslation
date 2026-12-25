@@ -10,7 +10,7 @@
 
 Glisser une chose entre deux autres, c'est le premier sens de (*paremballō* / παρεμβάλλω). À l'armée, le verbe devient technique : on insère des hommes dans un rang, on range la troupe, on dresse le camp. De lui vient *parembolē*, le camp.
 
-En voyant [[Yerushalayim|Yəřūshālayim]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pleure et lui dit : « *tes ennemis* parembalousin *un retranchement contre toi, ils t'encercleront et te presseront de toutes parts* » (*Luc* 19:43). ==C'est le vocabulaire d'un siège.== Le retranchement, *kharax*, est l'ouvrage que l'assiégeant élève autour d'une ville.
+En voyant [[Yerushalayim|Yəřūshālayim]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pleure et lui dit : « *tes ennemis* parembalousin *un retranchement contre toi, ils t'encercleront et te serreront de tous côtés* » (*Luc* 19:43). ==C'est le vocabulaire d'un siège.== Le retranchement, *kharax*, est l'ouvrage que l'assiégeant élève autour d'une ville.
 
 ## D'où nous le savons
 

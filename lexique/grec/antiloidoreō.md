@@ -10,7 +10,7 @@
 
 On t'insulte, tu rends l'insulte : c'est (*antiloidoreō* / ἀντιλοιδορέω). *Anti* a ici le sens de « en retour », et *loidoreō* veut dire injurier.
 
-Le Nouveau Testament ne l'emploie que pour dire que cela n'a pas eu lieu. La lettre de [[Kefaʾ|Kéfāʾ]] parle de l'Oint devant des serviteurs maltraités : « *lui qui, insulté,* n'anteloidorei *pas, qui, souffrant, ne menaçait pas* » (*1 Pierre* 2:23). La phrase continue : il s'en remettait à celui qui juge avec justice.
+Le Nouveau Testament ne l'emploie que pour dire que cela n'a pas eu lieu. La lettre de [[Kefaʾ|Kéfāʾ]] parle de l'Oint devant des serviteurs maltraités : « *lui qui, insulté,* n'anteloidorei *pas, qui, souffrant, ne menaçait pas* » (*1 Pierre* 2:23). La phrase continue : il s'en remettait à celui qui juge avec **tsədāqāh**.
 
 ## D'où nous le savons
 

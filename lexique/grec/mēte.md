@@ -16,7 +16,7 @@ Son voisin *mēde* ajoute un refus à un autre refus. *Mēte* détaille plutôt 
 
 ### Fermer toutes les portes
 
-Répété, le mot ne laisse pas d'exception. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande de ne pas jurer du tout. Puis il énumère : *mēte* par le **shāmayim**, *mēte* par l'**ʾèřèts**, *mēte* par [[Yerushalayim|Yəřūshālayim]], *mēte* par ta tête (*Matthieu* 5:34-36). La lettre de *Jacques* interdit de même : « *ne jurez pas,* mēte *par le* **shāmayim**, mēte *par* l'**ʾèřèts**, mēte *par aucun autre serment* » (*Jacques* 5:12).
+Répété, le mot ne laisse pas d'exception. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande de ne pas jurer du tout. Puis il énumère : *mēte* par le **shāmayim**, *mēte* par l'**ʾèřèts**, *mēte* par [[Yerushalayim|Yəřūshālayim]], *mēte* par ta tête (*Matthieu* 5:34-36). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] interdit de même : « *ne jurez pas,* mēte *par le* **shāmayim**, mēte *par* l'**ʾèřèts**, mēte *par aucun autre serment* » (*Jacques* 5:12).
 
 Des conjurés, à l'inverse, se lient par un serment : ils jurent de « mēte *manger* mēte *boire* » avant d'avoir tué [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 23:12).
 

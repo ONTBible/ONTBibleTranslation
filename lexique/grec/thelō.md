@@ -10,7 +10,7 @@
 
 ### Un lépreux et un mot
 
-Un lépreux tombe à genoux devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Si tu* thelēis, *tu peux me rendre* **tāhōř** » (*Marc* 1:40). Il ne doute pas de la capacité. Il laisse ouverte l'autre question, celle du vouloir. La réponse tient en deux mots grecs : « Thelō, *sois rendu* **tāhōř** » (*Marc* 1:41).
+Un lépreux tombe à genoux devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Si tu* thelēs, *tu peux me rendre* **tāhōř** » (*Marc* 1:40). Il ne doute pas de la capacité. Il laisse ouverte l'autre question, celle du vouloir. La réponse tient en deux mots grecs : « Thelō, *sois rendu* **tāhōř** » (*Marc* 1:41).
 
 (*thelō* / θέλω) est le verbe ordinaire pour vouloir : consentir, avoir envie, être décidé. Le français choisit entre « vouloir », « désirer » et « accepter ». Le grec laisse le contexte le dire.
 

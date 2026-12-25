@@ -12,7 +12,7 @@ Laisser une marque, tacher, salir : c'est (*spiloō* / σπιλόω). Le verbe v
 
 [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] le dit de la langue. Elle est petite, elle est un feu, et parmi nos membres c'est elle « *qui* spilousa *tout le corps* » (*Jacques* 3:6).
 
-La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] parle d'une tunique, le vêtement porté sur la peau. Il faut avoir pitié de certains avec crainte, « *en haïssant jusqu'à la tunique* espilōmenon *par la* **bāsāř** » (*Jude* 1:23).
+La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] parle d'une tunique, le vêtement porté sur la peau. Il faut avoir pitié de certains avec crainte, « *en haïssant jusqu'à la tunique* espilōmenon *par le* **bāsāř** » (*Jude* 1:23).
 
 ## D'où nous le savons
 

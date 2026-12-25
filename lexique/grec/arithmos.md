@@ -14,7 +14,7 @@
 
 « *Le nombre des hommes devint d'environ cinq mille* » (*Actes* 4:4). (*arithmos* / ἀριθμός) est le nombre, le total quand on a fini de compter. Notre « arithmétique » en vient.
 
-Chez les Grecs, être « dans le nombre », c'était aussi avoir un rang. Les lâches, dit l'un d'eux, n'ont pas d'*arithmos* au combat : personne n'en tient compte. Luc écrit de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] qu'il était « *du nombre des Douze* » (*Luc* 22:3).
+Chez les Grecs, être « dans le nombre », c'était aussi avoir un rang. Les lâches, dit l'un d'eux, n'ont pas d'*arithmos* au combat : personne n'en tient compte. [[Loukas|Lūqās]] écrit de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] qu'il était « *du nombre des Douze* » (*Luc* 22:3).
 
 ### Le sable de la mer
 

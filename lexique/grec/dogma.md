@@ -10,7 +10,7 @@
 
 Une assemblée délibère, puis elle arrête sa décision. Ce qui lui a « semblé bon » devient un texte auquel on obéit : c'est un (*dogma* / δόγμα). Le mot vient de *dokeō*, sembler, juger. Il va de l'opinion d'un homme à la doctrine d'un philosophe, et jusqu'au décret d'un État.
 
-« Dogme », en français, fait penser à une croyance qu'on n'a pas le droit de discuter. Ici, il s'agit de ==décisions publiées==. Un *dogma* sort de chez César Auguste pour faire recenser le monde habité (*Luc* 2:1). [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons, de ville en ville, transmettent « *les* dogmata *décidés par les* **shəlīḥīm** *et les anciens qui étaient à* [[Yerushalayim|Yəřūshālayim]] » (*Actes* 16:4).
+« Dogme », en français, fait penser à une croyance qu'on n'a pas le droit de discuter. Ici, il s'agit de ==décisions publiées==. Un *dogma* sort de chez *Kaisar* Augoustos, l'empereur, pour faire recenser le monde habité (*Luc* 2:1). [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons, de ville en ville, transmettent « *les* dogmata *décidés par les* **shəlīḥīm** *et les anciens qui étaient à* [[Yerushalayim|Yəřūshālayim]] » (*Actes* 16:4).
 
 Deux lettres prennent le mot pour des prescriptions. L'une parle de « *la* Tōřāh *des commandements en* dogmasin » (*Éphésiens* 2:15). L'autre dit qu'**ʾĔlohīm** a effacé « *l'acte écrit à la main contre nous, avec ses* dogmasin » (*Colossiens* 2:14).
 

@@ -19,7 +19,7 @@ Le chien des bergers, celui qui garde la porte, celui de la chasse : le grec le
 
 Ailleurs, le mot vise surtout des hommes. « *Prenez garde aux* kunas, *prenez garde aux mauvais ouvriers* » (*Philippiens* 3:2). « *Ne donnez pas aux* kusin *ce qui est* **qādōsh** » (*Matthieu* 7:6) : ici, l'animal et l'image se tiennent ensemble.
 
-L'hébreu a le même animal derrière lui. Dans la Septante, la traduction grecque de la Bible hébraïque, *kuōn* rend (*kèlèv* / כֶּלֶב | *kuōn* / κύων) 19 fois sur 22. Dans les récits des rois, des chiens lèchent le sang de [[Navot|Nāvōth]], un homme tué (*1 Rois* 21:19). Et le Philistin qui défie [[Yisraʾel|Yisřāʾél]] demande à [[Dawid|Dāwid]] : « *Suis-je un* kèlèv, *pour que tu viennes à moi avec des bâtons ?* » (*1 Samuel* 17:43).
+L'hébreu a le même animal derrière lui. Dans la Septante, la traduction grecque de la Bible hébraïque, *kuōn* rend (*kèlèv* / כֶּלֶב | *kuōn* / κύων) 19 fois sur 22. Dans les récits des rois, des chiens lèchent le sang de [[Navot|Nāvōth]], un homme tué (*1 Rois* 21:19). Et [[Golyat|Golyāth]], qui défie [[Yisraʾel|Yisřāʾél]], demande à [[Dawid|Dāwid]] : « *Suis-je un* kèlèv, *pour que tu viennes à moi avec des bâtons ?* » (*1 Samuel* 17:43).
 
 ## D'où nous le savons
 

@@ -14,7 +14,7 @@ Dans les vieux poèmes grecs, un bouclier « tient » : il écarte la mort de 
 
 [[Filippos-l-un-des-Douze|Filippos]] l'emploie deux fois chez [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. Devant la foule : deux cents deniers de pain « *ne leur suffisent pas* » (*Jean* 6:7). Puis à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Montre-nous le Père, et cela nous suffit* » (*Jean* 14:8).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] a demandé trois fois que soit écartée l'écharde plantée dans sa **bāsāř**. La réponse est : « *Ma faveur te suffit, car la puissance s'accomplit dans la faiblesse* » (*2 Corinthiens* 12:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] a demandé trois fois que soit écartée l'écharde plantée dans son **bāsāř**. La réponse est : « *Ma faveur te suffit, car la puissance s'accomplit dans la faiblesse* » (*2 Corinthiens* 12:9).
 
 ### S'en tenir à ce qu'on a
 

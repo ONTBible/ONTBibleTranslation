@@ -13,7 +13,7 @@
 
 Un grand rectangle d'étoffe, jeté par-dessus la tunique : voilà l'(*himation* / ἱμάτιον), le manteau. Dessous, on porte le *khitōn*, la tunique. Au pluriel, *himatia* devient plus large et dit les vêtements en général, manteau et tunique ensemble.
 
-Le manteau s'enlève vite, et les récits s'en servent. L'aveugle de [[Yeriḥo|Yəřīḥō]] jette le sien, bondit et vient vers [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 10:50). Beaucoup étendent les leurs sur le chemin où il va passer (*Marc* 11:8). Ceux qui lapident [[Stefanos]] déposent les leurs « *aux pieds d'un jeune homme appelé* [[Shaʾul-de-Tarsos|Shāʾūl]] » (*Actes* 7:58).
+Le manteau s'enlève vite, et les récits s'en servent. [[Bar-Timai|Bař-Tīmay]], l'aveugle de [[Yeriḥo|Yəřīḥō]], jette le sien, bondit et vient vers [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 10:50). Beaucoup étendent les leurs sur le chemin où il va passer (*Marc* 11:8). Ceux qui lapident [[Stefanos]] déposent les leurs « *aux pieds d'un jeune homme appelé* [[Shaʾul-de-Tarsos|Shāʾūl]] » (*Actes* 7:58).
 
 ### Ce qu'on ne garde pas pour la nuit
 
@@ -27,7 +27,7 @@ Cette règle peut éclairer une parole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : �
 
 Une étoffe vieillit. Personne ne coud une pièce neuve « *sur un vieil* himation » : elle tire, et la déchirure devient pire (*Marc* 2:21). Aux riches, la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] dit : « *vos* himatia *sont mangés des mites* » (*Jacques* 5:2).
 
-La lettre aux Hébreux reprend un psaume qui voit ainsi la **ʾèřèts** et les **shāmayim** : « *tous vieilliront comme un* himation » (*Hébreux* 1:11). L'hébreu de ce psaume a bien *bègèd* à cet endroit (*Psaumes* 102:27 (102:26)).
+La lettre aux Hébreux reprend un psaume qui voit ainsi l'**ʾèřèts** et les **shāmayim** : « *tous vieilliront comme un* himation » (*Hébreux* 1:11). L'hébreu de ce psaume a bien *bègèd* à cet endroit (*Psaumes* 102:27 (102:26)).
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 Une ville envoie des hommes à l'empereur. Il rend sa réponse, et elle est mise par écrit. C'est un (*apokrima* / ἀπόκριμα) : ==une réponse qui tranche==. Le mot se dit aussi d'une sentence de juge.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit une fois. En Asie, le poids a été tel qu'on y désespérait même de vivre : « *nous avons eu en nous-mêmes* l'apokrima *de la mort* » (*2 Corinthiens* 1:9). On peut comprendre qu'ils se sentaient condamnés, lui et les siens. On peut aussi comprendre qu'à sa question, vivre ou mourir, la réponse était : mourir. Au verset suivant, il raconte qu'**ʾĔlohīm** les a délivrés.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit une fois. En [[Asia]], le poids a été tel qu'on y désespérait même de vivre : « *nous avons eu en nous-mêmes* l'apokrima *de la mort* » (*2 Corinthiens* 1:9). On peut comprendre qu'ils se sentaient condamnés, lui et les siens. On peut aussi comprendre qu'à sa question, vivre ou mourir, la réponse était : mourir. Au verset suivant, il raconte qu'**ʾĔlohīm** les a délivrés.
 
 ## D'où nous le savons
 

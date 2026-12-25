@@ -18,7 +18,7 @@ Les descendants d'[[ʾAvraham|ʾAvřāhām]], nés d'un seul homme, sont « *co
 
 Pour des marins, les étoiles sont un repère. Dans la tempête, « *ni soleil ni* astrōn *ne paraissaient pendant plusieurs jours* », et l'espoir s'en va (*Actes* 27:20).
 
-Au singulier, le mot désigne une étoile remarquable, ou son image. [[Stefanos]] cite les **nəvīʾīm** : « l'astron de l'**ʾĕlohīm** *Raifan* », une figure fabriquée pour se prosterner devant elle (*Actes* 7:43).
+Au singulier, le mot désigne une étoile remarquable, ou son image. [[Stefanos]] cite les **nəvīʾīm** : « l'astron de l'**ʾĕlohīm** [[Raifan]] », une figure fabriquée pour se prosterner devant elle (*Actes* 7:43).
 
 ## D'où nous le savons
 

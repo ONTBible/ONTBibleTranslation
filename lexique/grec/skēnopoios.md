@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-À [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] rencontre [[Akulas]] et sa femme [[Priskilla]], récemment arrivés d'Italie. Il loge chez eux et travaille avec eux, parce qu'ils ont le même métier : « *ils étaient* skēnopoioi *de leur métier* » (*Actes* 18:3).
+À [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] rencontre [[Akulas]] et sa femme [[Priskilla]], récemment arrivés d'[[Italia]]. Il loge chez eux et travaille avec eux, parce qu'ils ont le même métier : « *ils étaient* skēnopoioi *de leur métier* » (*Actes* 18:3).
 
 (*skēnopoios* / σκηνοποιός) se décompose sans peine : *skēnē*, la tente, et *poieō*, faire. C'est un fabricant de tentes. Le verset ne dit pas en quelle matière. Le mot a aussi désigné, chez les Grecs, celui qui fabrique des accessoires de théâtre, car *skēnē* est également la scène.
 

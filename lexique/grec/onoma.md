@@ -20,11 +20,11 @@ Le **shém** fait plus que désigner : il porte aussi le rang et l'autorité de 
 
 ### Des noms qui sont des gens
 
-« *Il y avait une foule* d'onomatōn, *environ cent vingt* » (*Actes* 1:15). On compte ici des noms comme nous dirions « cent vingt têtes ». L'Apocalypse fait de même : « *tu as quelques* onomata *à Sardes qui n'ont pas sali leurs vêtements* » (*Apocalypse* 3:4).
+« *Il y avait une foule* d'onomatōn, *environ cent vingt* » (*Actes* 1:15). On compte ici des noms comme nous dirions « cent vingt têtes ». L'Apocalypse fait de même : « *tu as quelques* onomata *à* [[Sardeis]] *qui n'ont pas sali leurs vêtements* » (*Apocalypse* 3:4).
 
 ### Le nom sans la chose
 
-Les Grecs opposaient volontiers le nom à la réalité. La même lettre à Sardes le fait aussi : « *tu as* l'onoma *de vivre, et tu es mort* » (*Apocalypse* 3:1).
+Les Grecs opposaient volontiers le nom à la réalité. La même lettre à [[Sardeis]] le fait aussi : « *tu as* l'onoma *de vivre, et tu es mort* » (*Apocalypse* 3:1).
 
 ## D'où nous le savons
 

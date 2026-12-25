@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-*Tetra-*, « quatre », et une finale qui marque les centaines : (*tetrakosioi* / τετρακόσιοι) veut dire « quatre cents ». À Athènes, « les Quatre-Cents » était le nom d'un conseil.
+*Tetra-*, « quatre », et une finale qui marque les centaines : (*tetrakosioi* / τετρακόσιοι) veut dire « quatre cents ». À [[Athenai|Athēnai]], « les Quatre-Cents » était le nom d'un conseil.
 
 L'hébreu le dit en deux mots, *ʾařbaʿ méʾōth* (אַרְבַּע מֵאוֹת), « quatre centaines ». On les lit dans l'annonce faite à [[ʾAvraham|ʾAvřāhām]], en *Genèse* 15:13. [[Stefanos]] la rappelle : sa descendance sera étrangère sur une terre qui n'est pas à elle, et on la maltraitera « tetrakosia *ans* » (*Actes* 7:6).
 

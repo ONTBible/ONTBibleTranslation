@@ -8,7 +8,7 @@
 
 ### Trouver bon
 
-La [[Makedonia]] et l'Akhaia ont décidé d'aider les pauvres de [[Yerushalayim|Yəřūshālayim]]. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *elles ont* eudokēsan » (*Romains* 15:26). Elles l'ont voulu, et volontiers. Le verbe (*eudokeō* / εὐδοκέω) tient les deux ensemble : ==décider et y prendre plaisir==. Des contrats grecs l'emploient pour dire qu'une partie consent.
+La [[Makedonia]] et l'[[Akhaia]] ont décidé d'aider les pauvres de [[Yerushalayim|Yəřūshālayim]]. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *elles ont* eudokēsan » (*Romains* 15:26). Elles l'ont voulu, et volontiers. Le verbe (*eudokeō* / εὐδοκέω) tient les deux ensemble : ==décider et y prendre plaisir==. Des contrats grecs l'emploient pour dire qu'une partie consent.
 
 Le français doit choisir. Devant une action, on traduit « juger bon ». Devant une personne, « prendre plaisir en ».
 
@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, offre 17 emplois com
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sort de l'eau, et une voix vient des **shāmayim** : « *Tu es mon fils, le bien-aimé ; en toi* eudokēsa » (*Marc* 1:11). Le verbe est au passé : j'ai pris plaisir, je t'ai agréé.
 
-Matthieu, lui, cite [[Yeshaʿyahu|Yəshaʿyāhū]] avec le même verbe : « *mon bien-aimé, en qui mon* **Nèfèsh** eudokēsen » (*Matthieu* 12:18). L'hébreu de ce verset a *řātsāh*, et il parle du serviteur (*Ésaïe* 42:1).
+*Matthieu*, lui, cite [[Yeshaʿyahu|Yəshaʿyāhū]] avec le même verbe : « *mon bien-aimé, en qui mon* **Nèfèsh** eudokēsen » (*Matthieu* 12:18). L'hébreu de ce verset a *řātsāh*, et il parle du serviteur (*Ésaïe* 42:1).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] met après ce verbe des choses pénibles : « eudokō *dans les faiblesses, dans les outrages* […] *pour l'Oint* » (*2 Corinthiens* 12:10).
 

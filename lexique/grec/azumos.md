@@ -17,7 +17,7 @@ La Septante, la traduction grecque de la Bible hébraïque, lui donne un seul vi
 
 Au pluriel, *ta azuma* devient le nom de la fête, sept jours sans levain (*Exode* 12:15). « *Approchait la fête des* azumōn, *qu'on appelle* Pèsaḥ » (*Luc* 22:1).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] retourne le mot vers les gens. Il demande aux Corinthiens d'ôter le vieux levain, « *afin que vous soyez une pâte nouvelle, comme vous êtes* azumoi » (*1 Corinthiens* 5:7). Le levain, dans la phrase suivante, est celui de la méchanceté.
+[[Shaʾul-de-Tarsos|Shāʾūl]] retourne le mot vers les gens. Il demande aux gens de [[Korinthos]] d'ôter le vieux levain, « *afin que vous soyez une pâte nouvelle, comme vous êtes* azumoi » (*1 Corinthiens* 5:7). Le levain, dans la phrase suivante, est celui de la méchanceté.
 
 ## D'où nous le savons
 

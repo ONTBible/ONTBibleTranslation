@@ -12,19 +12,19 @@ On laisse aussi des gens. [[Trofimos]] est resté malade à [[Miletos|Milētos]]
 
 ### Ce qui reste, ce qu'on quitte
 
-Vu depuis la chose laissée, le verbe devient « rester ». La lettre aux Hébreux l'emploie ainsi trois fois : « *il* apoleipetai *donc un repos de shabbath pour le peuple* d'**ʾĔlohīm** » (*Hébreux* 4:9).
+Vu depuis la chose laissée, le verbe devient « rester ». La lettre aux Hébreux l'emploie ainsi trois fois : « *il* apoleipetai *donc un repos de* *shabbāth* *pour le peuple* d'**ʾĔlohīm** » (*Hébreux* 4:9).
 
 Vu depuis celui qui part, il peut devenir « déserter ». Les Grecs le disent du marin qui quitte son navire. *Jude* 1:6 le dit de **malʾākhīm** qui ont abandonné « *leur propre demeure* ».
 
 ## D'où nous le savons
 
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 9 fois.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 7 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%80%CF%80%CE%BF%CE%BB%CE%B5%CE%AF%CF%80%CF%89), 1940, à l'entrée ἀπολείπω.
 
 ## Formes
 
-apoleipō · apoleipetai · apolelumenēn · apelipon · apolipontas
+apoleipō · apoleipetai · apelipon · apolipontas
 
 ## Source
 

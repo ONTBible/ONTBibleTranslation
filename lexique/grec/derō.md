@@ -10,7 +10,7 @@
 
 ### De la peau aux coups
 
-Écorcher une bête, lui ôter la peau : voilà le premier sens de (*derō* / δέρω). La Septante, la traduction grecque de la Bible hébraïque, s'en sert ainsi pour l'offrande qu'on dépouille avant de la découper (*Lévitique* 1:6).
+Écorcher une bête, lui ôter la peau : voilà le premier sens de (*derō* / δέρω). La Septante, la traduction grecque de la Bible hébraïque, s'en sert ainsi pour l'offrande qu'on dépouille avant de la découper (*Lévitique* 1:6 ; certaines éditions y ont une forme renforcée du même verbe, *ekderō*).
 
 Dans la langue familière, les Grecs l'ont dit aussi des coups, un peu comme nous disons « tanner le cuir » à quelqu'un. ==Dans le Nouveau Testament, il ne reste que les coups==, quinze fois sur quinze.
 

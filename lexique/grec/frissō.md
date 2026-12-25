@@ -11,7 +11,7 @@
 
 Un champ d'épis se dresse, une crinière se hérisse, le poil se lève sur la peau. Tout cela est (*frissō* / φρίσσω). De là, le verbe passe au frisson, celui de la peur.
 
-La Septante l'emploie dans une vision de nuit, quand une **řūaḥ** passe devant un visage. L'hébreu y fait se hérisser « *le poil de ma* **bāsāř** » (*Job* 4:15).
+La Septante l'emploie dans une vision de nuit, quand une **řūaḥ** passe devant un visage. L'hébreu y fait se hérisser « *le poil de mon* **bāsāř** » (*Job* 4:15).
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] s'adresse à quelqu'un qui tient qu'**ʾĔlohīm** est un : « *Tu fais bien. Les* daimonia *aussi font confiance, et ils* frissousin » (*Jacques* 2:19). Le verbe grec est le même pour eux et pour lui : *pisteuō*, croire, faire confiance.
 

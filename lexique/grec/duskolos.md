@@ -11,7 +11,7 @@
 
 Quelqu'un est à table, et rien ne lui plaît. Le grec le dit (*duskolos* / δύσκολος) : *dus-*, « avec peine », et *kolon*, la nourriture. C'est d'abord l'homme difficile à nourrir, puis le grincheux que rien ne contente. Dit d'une chose, le mot devient « difficile ».
 
-La Bəřīth Ḥădāshāh n'a que ce dernier sens. Les disciples viennent d'entendre une parole sur les riches, et ils sont stupéfaits. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend, sans plus parler des riches : « *Enfants, comme il est* duskolon *d'entrer dans le règne* d'**ʾĔlohīm** » (*Marc* 10:24).
+La *Bəřīth Ḥădāshāh* n'a que ce dernier sens. Les disciples viennent d'entendre une parole sur les riches, et ils sont stupéfaits. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend, sans plus parler des riches : « *Enfants, comme il est* duskolon *d'entrer dans le règne* d'**ʾĔlohīm** » (*Marc* 10:24).
 
 ## D'où nous le savons
 

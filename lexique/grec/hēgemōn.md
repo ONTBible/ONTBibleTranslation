@@ -16,15 +16,15 @@ Le bélier qui mène le troupeau, la reine des abeilles, le guide sur une route,
 
 ### Le gouverneur
 
-Ici, le mot désigne presque partout l'homme qui gouverne une province pour [[Rome|Rōmē]]. *Matthieu* en porte la moitié, dix emplois sur vingt, surtout dans le procès : « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *fut placé devant* l'hēgemōn » (*Matthieu* 27:11). C'est [[Pilatos]]. Dans les *Actes*, [[Shaʾul-de-Tarsos|Shāʾūl]] est conduit à [[Felix|Fēlix]], qui porte le même titre (*Actes* 23:24).
+Ici, le mot désigne presque partout l'homme qui gouverne une province pour [[Rome|Rōmē]]. *Matthieu* en porte la moitié, dix emplois sur vingt, surtout dans le procès : « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *fut placé devant* l'hēgemonos » (*Matthieu* 27:11). C'est [[Pilatos]]. Dans les *Actes*, [[Shaʾul-de-Tarsos|Shāʾūl]] est conduit à [[Felix|Fēlix]], qui porte le même titre (*Actes* 23:24).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'avait dit aux siens : « *vous serez menés devant des* hēgemones *et des rois à cause de moi* » (*Matthieu* 10:18).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'avait dit aux siens : « *vous serez menés devant des* hēgemonas *et des rois à cause de moi* » (*Matthieu* 10:18).
 
 ### Les chefs d'autrefois
 
 La Septante, la traduction grecque de la Bible hébraïque, le met surtout sur un vieux titre : (*ʾallūf* / אַלּוּף | *hēgemōn* / ἡγεμών), « chef », 52 fois sur 66 emplois comparés. Ce sont par exemple les chefs issus d'[[ʿEsaw|ʿÉsāw]] (*Genèse* 36:15).
 
-*Matthieu* 2:6 dit à [[Beit-Leḥem|Béth Lèḥèm]] : « *tu n'es pas du tout la moindre parmi les* hēgemones *de* [[Yehudah|Yəhūdāh]] ». Or l'hébreu de [[Mikhah|Mīkhāh]] parle là des *ʾalfé* [[Yehudah|Yəhūdāh]], ses milliers, ses clans (*Michée* 5:1 (5:2)). Une explication est que l'on a lu *ʾallufé*, « les chefs » : ==les consonnes sont les mêmes==.
+*Matthieu* 2:6 dit à [[Beit-Leḥem|Béth Lèḥèm]] : « *tu n'es pas du tout la moindre parmi les* hēgemosin *de* [[Yehudah|Yəhūdāh]] ». Or l'hébreu de [[Mikhah|Mīkhāh]] parle là des *ʾalfé* [[Yehudah|Yəhūdāh]], ses milliers, ses clans (*Michée* 5:1 (5:2)). Une explication est que l'on a lu *ʾallufé*, « les chefs » : ==les consonnes sont les mêmes==.
 
 ## D'où nous le savons
 

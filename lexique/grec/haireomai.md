@@ -11,7 +11,7 @@
 
 La main se referme sur une chose : c'est le premier sens du verbe (*haireomai* / αἱρέομαι) quand il est à sa forme active, prendre, saisir. Ici il n'a que l'autre forme, celle où l'on agit pour soi. ==Prendre pour soi, c'est choisir.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est en prison et ne sait pas s'il doit souhaiter vivre ou mourir. Il écrit : « *que* hairēsomai *?* » (*Philippiens* 1:22).
+[[Shaʾul-de-Tarsos|Shāʾūl]] est en prison et ne sait pas s'il doit souhaiter vivre ou mourir. Il écrit : « *et ce que* hairēsomai, *je ne le* gnōrizō *pas* » (*Philippiens* 1:22). Il ne le sait pas, ou il ne le dit pas : le verbe *gnōrizō* permet les deux.
 
 La lettre aux Hébreux raconte le choix de [[Mosheh|Moshèh]], qui refuse d'être appelé fils de la fille de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]], « helomenos *plutôt d'être maltraité avec le peuple* d'**ʾĔlohīm** *que d'avoir pour un temps la jouissance de la* **ḥattāʾth** » (*Hébreux* 11:25). *Helomenos*, « ayant choisi », vient du même verbe : le grec change ici de racine selon le temps.
 

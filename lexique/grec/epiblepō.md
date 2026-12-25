@@ -12,7 +12,7 @@ Un père crie du milieu de la foule : « *Maître, je te prie* d'epiblepsai *su
 
 Dans la Septante, l'hébreu placé dessous est 16 fois sur 32 (*pānāh* / פָּנָה | *epiblepō* / ἐπιβλέπω), « se tourner ». [[Shelomoh|Shəlomoh]] demande ainsi à **YHWH** de se tourner vers sa prière (*1 Rois* 8:28). L'hébreu voit quelqu'un qui se retourne.
 
-Cette attention peut aussi aller au plus riche. Jacques imagine une assemblée qui a des égards pour celui qui porte l'habit éclatant, et qui dit au pauvre : « *toi, tiens-toi debout* » (*Jacques* 2:3).
+Cette attention peut aussi aller au plus riche. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagine une assemblée qui a des égards pour celui qui porte l'habit éclatant, et qui dit au pauvre : « *toi, tiens-toi debout* » (*Jacques* 2:3).
 
 ## D'où nous le savons
 

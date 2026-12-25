@@ -18,9 +18,9 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, huit emplois co
 
 ### La question des **gōyim**
 
-Certains veulent l'exiger des **gōyim** qui font confiance : « *Si vous n'êtes pas* peritmēthēte *selon la coutume de* [[Mosheh|Moshèh]], *vous ne pouvez pas être sauvés* » (*Actes* 15:1). Dans la lettre aux Galates, [[Shaʾul-de-Tarsos|Shāʾūl]] s'y oppose. Il rappelle que [[Titos]], un Grec, « *n'a pas été forcé d'être* peritmēthēnai » (*Galates* 2:3).
+Certains veulent l'exiger des **gōyim** qui font confiance : « *Si vous n'êtes pas* peritmēthēte *selon la coutume de* [[Mosheh|Moshèh]], *vous ne pouvez pas être sauvés* » (*Actes* 15:1). Dans la lettre aux Galates, [[Shaʾul-de-Tarsos|Shāʾūl]] s'y oppose. Il rappelle que [[Titos]], qui est [[Hellenes|Hellēn]], un Grec, « *n'a pas été forcé d'être* peritmēthēnai » (*Galates* 2:3).
 
-Il n'en fait pas un refus du geste : il circoncit lui-même [[Timoteos|Timotheos]], né d'un père grec, à cause des [[Ioudaioi|Yəhūdīm]] de la région (*Actes* 16:3).
+Il n'en fait pas un refus du geste : il circoncit lui-même [[Timoteos|Timotheos]], dont le père est [[Hellenes|Hellēn]], à cause des [[Ioudaioi|Yəhūdīm]] de la région (*Actes* 16:3).
 
 ### Une **mīlāh** sans main
 

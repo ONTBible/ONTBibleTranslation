@@ -9,13 +9,13 @@
 
 ## Ce que le mot dit
 
-Aux portes d'une ville, on emporte un mort, « *fils* monogenēs *de sa mère, et elle était veuve* » (*Luc* 7:12). (*Monogenēs* / μονογενής) unit *monos*, seul, et *genos*, la lignée, l'espèce. C'est celui dont il n'existe pas deux. Luc le dit aussi de la fille de [[Yaʾir-chef-de-synagogue|Yāʾīř]], douze ans, qui se meurt (*Luc* 8:42), et d'un garçon tourmenté par une **řūaḥ** (*Luc* 9:38).
+Aux portes de [[Nain]], on emporte un mort, « *fils* monogenēs *de sa mère, et elle était veuve* » (*Luc* 7:12). (*Monogenēs* / μονογενής) unit *monos*, seul, et *genos*, la lignée, l'espèce. C'est celui dont il n'existe pas deux. Luc le dit aussi de la fille de [[Yaʾir-chef-de-synagogue|Yāʾīř]], douze ans, qui se meurt (*Luc* 8:42), et d'un garçon tourmenté par une **řūaḥ** (*Luc* 9:38).
 
 La tradition a souvent traduit « unique engendré ». Le grec dit d'abord l'unique.
 
 ### L'unique
 
-La lettre aux Hébreux le dit de [[Yitsḥaq|Yitsḥāq]], que [[ʾAvraham|ʾAvřāhām]] offrait (*Hébreux* 11:17). Il avait pourtant un premier fils, [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 16:15). Dans la *Genèse*, l'hébreu appelle [[Yitsḥaq|Yitsḥāq]] *yāḥīd* (יָחִיד), l'unique (*Genèse* 22:2). Ce même mot hébreu se trouve sous les quatre emplois de *monogenēs* que l'on a pu comparer dans la Septante, la traduction grecque de la Bible hébraïque. Quatre, c'est peu.
+La lettre aux Hébreux le dit de [[Yitsḥaq|Yitsḥāq]], que [[ʾAvraham|ʾAvřāhām]] offrait (*Hébreux* 11:17). Il avait pourtant un premier fils, [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 16:15). Dans la *Genèse*, l'hébreu appelle [[Yitsḥaq|Yitsḥāq]] *yāḥīd* (יָחִיד), l'unique (*Genèse* 22:2). La Septante, la traduction grecque de la Bible hébraïque, y met un autre mot, *agapētos*, « aimé ». Mais *yāḥīd* se trouve sous les quatre emplois de *monogenēs* que l'on a pu comparer dans cette traduction. Quatre, c'est peu.
 
 Dans les écrits de Jean, le mot est pour le Fils : « **ʾĔlohīm** *a envoyé son fils, le* monogenē, *dans le monde, afin que nous vivions par lui* » (*1 Jean* 4:9).
 

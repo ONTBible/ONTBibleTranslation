@@ -16,7 +16,7 @@ Un officier explique ses pouvoirs : il a des soldats « *sous* emauton » (*Ma
 
 ### « De moi-même, je ne peux rien »
 
-Seize des trente-sept emplois sont chez [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. Plusieurs fois, le mot y suit *apo*, « à partir de ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle : « *Moi, je ne peux rien faire à partir* d'emautou* ; comme j'entends, je juge* » (*Jean* 5:30). ==Le mot dit alors d'où part une parole ou un acte.== Ailleurs, il parle de son **nèfèsh**, et l'acte part bien de lui : « *personne ne me l'enlève, mais je le dépose à partir* d'emautou » (*Jean* 10:18).
+Seize des trente-sept emplois sont chez [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. Plusieurs fois, le mot y suit *apo*, « à partir de ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle : « *Moi, je ne peux rien faire à partir* d'emautou* ; comme j'entends, je juge* » (*Jean* 5:30). ==Le mot dit alors d'où part une parole ou un acte.== Ailleurs, il parle de sa **nèfèsh**, et l'acte part bien de lui : « *personne ne me l'enlève, mais je la dépose à partir* d'emautou » (*Jean* 10:18).
 
 ### Sept mille hommes gardés
 

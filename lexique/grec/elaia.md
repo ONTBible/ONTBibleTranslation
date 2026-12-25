@@ -8,13 +8,13 @@
 
 ### L'arbre et le fruit
 
-(*elaia* / ἐλαία) nomme l'olivier, et aussi l'olive. La lettre de Jacques pense au fruit : « *un figuier peut-il, mes frères, donner des* elaias, *ou une vigne des figues ?* » (*Jacques* 3:12).
+(*elaia* / ἐλαία) nomme l'olivier, et aussi l'olive. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] pense au fruit : « *un figuier peut-il, mes frères, donner des* elaias, *ou une vigne des figues ?* » (*Jacques* 3:12).
 
 La Septante, la traduction grecque de la Bible hébraïque, le pose chaque fois sur (*zayith* / זַיִת | *elaia* / ἐλαία), dans les 18 emplois comparés. L'hébreu, lui aussi, donne un seul nom à l'arbre et à ce qu'on y cueille. *Deutéronome* 8:8 compte l'olivier parmi les richesses du pays promis.
 
 ### Le mont
 
-Huit emplois sur douze nomment un lieu, le « mont des Oliviers », près de [[Yerushalayim|Yəřūshālayim]]. [[Dawid|Dāwid]] monte en pleurant « *la montée des Oliviers* » (*2 Samuel* 15:30). À la descente de ce mont, quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] approche, les disciples se mettent à louer **ʾĔlohīm** à grande voix (*Luc* 19:37).
+Le plus souvent, le mot sert à nommer un lieu, le [[Mont-des-Oliviers|mont des Oliviers]], près de [[Yerushalayim|Yəřūshālayim]]. [[Dawid|Dāwid]] monte en pleurant « *la montée des Oliviers* » (*2 Samuel* 15:30). À la descente de ce mont, quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] approche, les disciples se mettent à louer **ʾĔlohīm** à grande voix (*Luc* 19:37).
 
 ### L'arbre greffé
 

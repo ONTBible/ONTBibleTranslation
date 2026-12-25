@@ -12,11 +12,11 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « ēngisen *de la porte de la ville* », et voici qu'on porte dehors un mort, le fils unique d'une veuve (*Luc* 7:12). Le verbe (*engizō* / ἐγγίζω) vient d'*engus*, « près ». Il dit que la distance se réduit. *Luc* l'aime : 18 emplois sur 42 sont chez lui.
 
-On s'approche d'une ville, d'une personne, et même de la mort. Un compagnon de [[Shaʾul-de-Tarsos|Shāʾūl]] a été si malade qu'« *il* ēngisen *jusqu'à la mort* » (*Philippiens* 2:30).
+On s'approche d'une ville, d'une personne, et même de la mort. [[Epafroditos]], un compagnon de [[Shaʾul-de-Tarsos|Shāʾūl]], a été si malade qu'« *il* ēngisen *jusqu'à la mort* » (*Philippiens* 2:30).
 
 ### Le verbe de l'approche en hébreu
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 86 emplois ont pu être comparés. Le plus souvent, l'hébreu a (*nāgash* / נָגַשׁ | *engizō* / ἐγγίζω), s'approcher, ou *qārav*, approcher et présenter. Ce ne sont pas seulement des mots de route. Au [[Sinai|Sīnay]], *nāgash* se dit des **kohănīm** qui s'approchent de **YHWH** (*Exode* 19:22). La lettre de Jacques parle dans ce sens : « Engisate d'**ʾĔlohīm**, *et il* engiei *de vous* » (*Jacques* 4:8).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 86 emplois ont pu être comparés. Le plus souvent, l'hébreu a (*nāgash* / נָגַשׁ | *engizō* / ἐγγίζω), s'approcher, ou *qārav*, approcher et présenter. Ce ne sont pas seulement des mots de route. Au [[Sinai|Sīnay]], *nāgash* se dit des **kohănīm** qui s'approchent de **YHWH** (*Exode* 19:22). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] parle dans ce sens : « Engisate d'**ʾĔlohīm**, *et il* engiei *de vous* » (*Jacques* 4:8).
 
 ### Quand c'est le temps qui avance
 

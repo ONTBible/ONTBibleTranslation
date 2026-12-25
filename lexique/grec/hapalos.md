@@ -11,7 +11,7 @@
 
 Le doigt appuie et la chose cède : (*hapalos* / ἁπαλός), c'est tendre au toucher. Les Grecs le disent surtout du corps humain, d'une joue, d'un cou. Ils le disent aussi des fleurs, d'une viande tendre, d'un feu doux et même de l'œuf à la coque.
 
-Ici, il ne sert qu'au figuier, deux fois, dans la même parole. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à ses disciples sur le mont des Oliviers : « *quand déjà sa branche devient* hapalos *et que les feuilles poussent, vous savez que l'été est proche* » (*Matthieu* 24:32).
+Ici, il ne sert qu'au figuier, deux fois, dans la même parole. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à ses disciples sur le [[Mont-des-Oliviers|mont des Oliviers]] : « *quand déjà sa branche devient* hapalos *et que les feuilles poussent, vous savez que l'été est proche* » (*Matthieu* 24:32).
 
 *Marc* 13:28 a la même phrase, à un ou deux mots près. Dans les deux récits, elle commence ainsi : « *Du figuier, apprenez la parabole* ».
 

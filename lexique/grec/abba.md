@@ -12,7 +12,7 @@ Au lieu-dit [[Gat-Shemanim|Gath-Shəmānīm]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]
 
 Le mot paraît trois fois, et chaque fois le grec ajoute aussitôt *ho patēr*, « le Père ». ==Le même appel est dit deux fois, dans deux langues.== Rien n'explique pourquoi l'araméen est resté.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit à des gens qui lisent le grec. Aux Romains, il dit d'une **řūaḥ** d'adoption : « *en elle nous crions :* Abba, *Père* » (*Romains* 8:15). Aux Galates, c'est la **Řūaḥ** du Fils, envoyée dans les cœurs, qui crie elle-même (*Galates* 4:6).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit à des gens qui lisent le grec. À ceux de [[Rome|Rōmē]], il dit d'une **řūaḥ** d'adoption : « *en elle nous crions :* Abba, *Père* » (*Romains* 8:15). À ceux de [[Galatia]], c'est la **Řūaḥ** du Fils, envoyée dans nos **lév**, qui crie elle-même (*Galates* 4:6).
 
 ## D'où nous le savons
 

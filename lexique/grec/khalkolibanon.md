@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Personne ne sait au juste ce que c'est. Le mot (*khalkolibanon* / χαλκολίβανον) commence par *khalkos*, le cuivre ou le bronze. La suite est *libanos*, qui est le nom de l'encens et aussi celui du Liban. D'où des avis partagés : un laiton fin, un bronze du Liban, un encens jaune, ou un alliage très brillant.
+Personne ne sait au juste ce que c'est. Le mot (*khalkolibanon* / χαλκολίβανον) commence par *khalkos*, le cuivre ou le bronze. La suite est *libanos*, qui est le nom de l'encens et aussi celui du [[Levanon|Ləvānōn]]. D'où des avis partagés : un laiton fin, un bronze du [[Levanon|Ləvānōn]], un encens jaune, ou un alliage très brillant.
 
 Il ne paraît que dans l'*Apocalypse*, deux fois, pour les mêmes pieds. Quelqu'un « *de semblable à un fils d'homme* » se tient au milieu des porte-lampes (*Apocalypse* 1:13) : « *et ses pieds étaient semblables à du* khalkolibanō, *comme embrasé dans une fournaise* » (*Apocalypse* 1:15). Le feu de la fournaise fait pencher pour un métal.
 

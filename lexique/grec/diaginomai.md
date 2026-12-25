@@ -10,7 +10,7 @@
 
 Du temps a passé, et l'on reprend le récit. Le verbe (*diaginomai* / διαγίνομαι) est fait de *dia*, « à travers », et de *ginomai*, « devenir, arriver ». Les Grecs le disent d'un homme qui traverse les années, qui reste en vie. Ils le disent aussi du temps qui s'écoule entre deux moments.
 
-C'est ce second sens qu'on trouve ici, trois fois, toujours en début de phrase. « *Le* shabbāth diagenomenou, [[Miryam-de-Migdal|Miřyām de Migdāl]] » et deux autres femmes achètent des aromates (*Marc* 16:1). Elles attendent que ce jour soit fini.
+C'est ce second sens qu'on trouve ici, trois fois, toujours en début de phrase. « *Le* *shabbāth* diagenomenou, [[Miryam-de-Migdal|Miřyām de Migdāl]] » et deux autres femmes achètent des aromates (*Marc* 16:1). Elles attendent que ce jour soit fini.
 
 « *Quelques jours* diagenomenōn », et le roi [[Agrippas]] arrive à [[Kaisareia-au-bord-de-la-mer|Kaisareia]] (*Actes* 25:13). « *Un temps assez long* diagenomenou », et la navigation devient dangereuse (*Actes* 27:9). Chaque fois, ==une durée se ferme== et une action commence.
 

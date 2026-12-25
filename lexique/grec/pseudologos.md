@@ -11,7 +11,7 @@
 
 Celui dont la parole est fausse : (*pseudologos* / ψευδολόγος) vient de *pseudēs*, « faux », et de *legō*, « dire ». Le grec l'emploie comme adjectif, « qui parle faux », ou pour l'homme lui-même.
 
-La première lettre à Timothée annonce que certains quitteront la confiance et suivront des **řūaḥ** trompeuses, « *par l'hypocrisie de* pseudologoi *marqués au fer dans leur propre conscience* » (*1 Timothée* 4:2). Le verset suivant dit ce qu'ils enseignent : ils interdisent de se marier et font éviter des aliments qu'**ʾĔlohīm** a créés pour qu'on les prenne en remerciant.
+La première lettre à [[Timoteos|Timotheos]] annonce que certains quitteront la confiance et suivront des **řūaḥ** trompeuses, « *par l'hypocrisie de* pseudologoi *marqués au fer dans leur propre conscience* » (*1 Timothée* 4:2). Le verset suivant dit ce qu'ils enseignent : ils interdisent de se marier et font éviter des aliments qu'**ʾĔlohīm** a créés pour qu'on les prenne en remerciant.
 
 ## D'où nous le savons
 

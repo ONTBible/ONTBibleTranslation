@@ -19,13 +19,13 @@ L'adjectif (*allotrios* / ἀλλότριος) vient d'*allos*, « autre », e
 
 De là, le mot glisse vers les personnes. Les brebis ne suivront pas un *allotrios* ; elles fuiront, « *parce qu'elles ne connaissent pas la voix des* allotrioi » (*Jean* 10:5). L'étranger, ici, est celui dont on ne connaît pas la voix. Il n'est pas forcément d'un autre peuple.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande de même à [[Kefaʾ|Shimʿōn]] de qui les rois de la terre prennent l'impôt : « *de leurs fils, ou des* allotrioi ? » (*Matthieu* 17:25). Les *allotrioi* sont tous ceux qui ne sont pas de la maison.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande de même à [[Kefaʾ|Shimʿōn]] de qui les rois de l'**ʾèřèts** prennent l'impôt : « *de leurs fils, ou des* allotrioi ? » (*Matthieu* 17:25). Les *allotrioi* sont tous ceux qui ne sont pas de la maison.
 
 ### Trois mots hébreux dessous
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot est fréquent. Sur 110 emplois comparés, il rend 31 fois (*nokhřī* / נָכְרִי | *allotrios* / ἀλλότριος), « étranger », 31 fois *zāř*, celui qui n'est pas du dedans, et 24 fois *nékhāř*, « étranger » lui aussi. Le *nokhřī* de *1 Rois* 8:41 est l'homme qui n'est pas d'[[Yisraʾel|Yisřāʾél]] et qui vient d'un pays lointain.
 
-*Actes* 7:6 rappelle la parole dite à [[ʾAvraham|ʾAvřāhām]] : son **zèřaʿ** séjournera « *dans une terre* allotria ». L'hébreu de *Genèse* 15:13 dit la chose tout simplement : « *dans une* **ʾèřèts** *qui n'est pas à eux* ».
+*Actes* 7:6 rappelle la parole dite à [[ʾAvraham|ʾAvřāhām]] : son **zèřaʿ** séjournera « *dans une* **ʾèřèts** allotria ». L'hébreu de *Genèse* 15:13 dit la chose tout simplement : « *dans une* **ʾèřèts** *qui n'est pas à eux* ».
 
 ## D'où nous le savons
 

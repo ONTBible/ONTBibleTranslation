@@ -8,7 +8,7 @@
 
 La (*boē* / βοή) est un grand cri, et bien des fois le cri de guerre. C'est aussi la clameur d'une foule, le grondement de la mer, la prière lancée à voix haute, et même l'appel au secours.
 
-La lettre de *Jacques* parle aux riches qui ont retenu le salaire de leurs ouvriers. Ce salaire crie, dit-elle, « *et les* boai *de ceux qui ont moissonné sont entrées dans les oreilles du Seigneur* Sabaōth » (*Jacques* 5:4). *Sabaōth* est de l'hébreu écrit en lettres grecques : *tsəvāʾōth*, « les armées ».
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] parle aux riches qui ont retenu le salaire de leurs ouvriers. Ce salaire crie, dit-elle, « *et les* boai *de ceux qui ont moissonné sont entrées dans les oreilles du Seigneur* Sabaōth » (*Jacques* 5:4). *Sabaōth* est de l'hébreu écrit en lettres grecques : *tsəvāʾōth*, « les armées ».
 
 ## D'où nous le savons
 

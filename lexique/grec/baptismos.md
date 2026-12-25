@@ -12,7 +12,7 @@ Tremper une coupe, une cruche, un vase de bronze, et les ressortir : c'est un (*
 
 La lettre aux Hébreux met le mot au pluriel. Elle range parmi les règles du **bāsāř**, valables pour un temps, « *des aliments, des boissons et divers* baptismois » (*Hébreux* 9:10). Elle cite aussi, parmi les premières choses qu'on apprend, « *un enseignement sur les* baptismōn » (*Hébreux* 6:2). ==Pourquoi plusieurs ?== Selon une lecture, l'auteur y met ensemble l'immersion des disciples et les autres purifications.
 
-Le dernier emploi varie selon les éditions. Aux Colossiens, il est dit qu'ils ont été « *ensevelis avec lui dans le* baptismō » (*Colossiens* 2:12) ; d'autres lisent *baptisma*, le nom voisin.
+Le dernier emploi varie selon les éditions. Aux gens de [[Kolossai]], il est dit qu'ils ont été « *ensevelis avec lui dans le* baptismō » (*Colossiens* 2:12) ; d'autres lisent *baptisma*, le nom voisin.
 
 ## D'où nous le savons
 

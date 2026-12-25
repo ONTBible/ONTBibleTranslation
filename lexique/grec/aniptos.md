@@ -10,7 +10,7 @@
 
 Des hommes se mettent à table et prennent le pain sans être passés par l'eau. Leurs mains sont (*aniptos* / ἄνιπτος), « non lavées » : *a-* qui nie, et *niptō*, « laver ».
 
-Il ne s'agit pas de crasse. Se laver les mains avant le pain est un usage reçu des anciens. [[Markos|Mařqūs]] l'explique à ceux qui ne le connaissent pas. Des *Farisaioi* voient des disciples manger « *avec des mains* communes, *c'est-à-dire* aniptoi » (*Marc* 7:2). ==« Commun » s'oppose ici à ce qui est mis à part.== Les Grecs aussi hésitaient à verser le vin à [[Zeus]] avec des mains *aniptoi*.
+Il ne s'agit pas de crasse. Se laver les mains avant le pain est un usage reçu des anciens. [[Markos|Mařqūs]] l'explique à ceux qui ne le connaissent pas. Des [[Farisaioi|Pəřūshīm]] voient des disciples manger « *avec des mains* communes, *c'est-à-dire* aniptoi » (*Marc* 7:2). ==« Commun » s'oppose ici à ce qui est mis à part.== Un vieux vers grec dit une gêne semblable : on n'ose pas verser une offrande à [[Zeus]] avec des mains *aniptoi*.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond en déplaçant la question vers ce qui sort du **lév** : meurtres, vols, faux témoignages. « *Voilà ce qui rend l'être humain commun ; mais manger avec des mains* aniptoi *ne le rend pas commun* » (*Matthieu* 15:20).
 

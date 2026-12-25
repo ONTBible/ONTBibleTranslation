@@ -12,7 +12,7 @@ Un oiseau couvre ses œufs et les tient au chaud. Le verbe (*thalpō* / θάλπ
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert pour dire comment ses compagnons et lui se sont tenus chez les Thessaloniciens : « *comme une nourrice* thalpē *ses propres enfants* » (*1 Thessaloniciens* 2:7).
 
-« Prendre soin » convient, mais ce soin-là passe par la chaleur. Dans la lettre aux Éphésiens, c'est ce que chacun fait pour son propre corps : « *personne n'a jamais haï sa propre* **bāsāř**, *mais il la nourrit et la* thalpei, *comme aussi l'Oint pour le* **qāhāl** » (*Éphésiens* 5:29). Les maris sont invités à aimer ainsi leur **ʾishshāh**.
+« Prendre soin » convient, mais ce soin-là passe par la chaleur. Dans la lettre aux Éphésiens, c'est ce que chacun fait pour son propre corps : « *personne n'a jamais haï son propre* **bāsāř**, *mais il le nourrit et le* thalpei, *comme aussi l'Oint pour le* **qāhāl** » (*Éphésiens* 5:29). Les maris sont invités à aimer ainsi leur **ʾishshāh**.
 
 ## D'où nous le savons
 

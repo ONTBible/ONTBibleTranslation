@@ -14,7 +14,7 @@ L'*aikhmalōtos* est le captif, celui que la guerre a fait prisonnier. Avec *sun
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] donne ce nom à quatre personnes, toujours dans les salutations d'une lettre. Il fait saluer [[Andronikos]] et [[Iounia]], « *mes parents et mes* sunaikhmalōtous » (*Romains* 16:7). [[Aristarkhos]] est « *mon* sunaikhmalōtos » (*Colossiens* 4:10). [[Epafras]] l'est aussi, « *dans l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Philémon* 1:23).
 
-Le mot est plus fort que « compagnon de prison » : il garde la couleur de la guerre. Ont-ils été enfermés avec lui, et quand ? Les lettres ne le racontent pas. [[Shaʾul-de-Tarsos|Shāʾūl]] parle bien de ses propres liens à la fin de la lettre aux Colossiens (*Colossiens* 4:18). Mais dans le billet à Philémon, [[Aristarkhos]] est rangé parmi les compagnons de travail, et seul [[Epafras]] reçoit le nom de captif.
+Le mot est plus fort que « compagnon de prison » : il garde la couleur de la guerre. Ont-ils été enfermés avec lui, et quand ? Les lettres ne le racontent pas. [[Shaʾul-de-Tarsos|Shāʾūl]] parle bien de ses propres liens à la fin de la lettre aux Colossiens (*Colossiens* 4:18). Mais dans le billet à [[Filemon|Filēmōn]], [[Aristarkhos]] est rangé parmi les compagnons de travail, et seul [[Epafras]] reçoit le nom de captif.
 
 ## D'où nous le savons
 

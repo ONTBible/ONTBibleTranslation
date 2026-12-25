@@ -14,9 +14,9 @@ Un et dix, *hen* et *deka* : (*hendeka* / ἕνδεκα), onze. Le grec soude le
 
 Dans la *Bəřīth Ḥădāshāh*, ce nombre ne compte qu'une chose : les disciples, une fois [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] parti. Ils étaient douze. Maintenant « *les* hendeka *disciples* » vont en [[Galil|Gālīl]] (*Matthieu* 28:16). On dit même « les Onze », sans rien ajouter : les femmes revenues du tombeau racontent tout « *aux* hendeka *et à tous les autres* » (*Luc* 24:9).
 
-Le vide est comblé peu après. Le sort tombe sur Maththias, « *et il fut compté avec les* hendeka **shəlīḥīm** » (*Actes* 1:26).
+Le vide est comblé peu après. Le sort tombe sur [[Mattityah-choisi-par-le-sort|Mattithyāh]], « *et il fut compté avec les* hendeka **shəlīḥīm** » (*Actes* 1:26).
 
-À Athènes aussi, « les Onze » était un titre : celui des magistrats chargés de la police.
+À [[Athenai|Athēnai]] aussi, « les Onze » était un titre : celui des magistrats chargés de la police.
 
 ## D'où nous le savons
 

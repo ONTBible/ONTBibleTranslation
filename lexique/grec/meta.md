@@ -8,7 +8,7 @@
 
 ### Avec, ou après
 
-Au désert, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *était* meta *les bêtes sauvages* » (*Marc* 1:13) : avec elles. Après une noce, « Meta *cela, il descendit à* [[Kefar-Naḥum|Kəfař-Naḥūm]] » (*Jean* 2:12) : après cela.
+Au désert, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *était* meta *les bêtes sauvages* » (*Marc* 1:13) : avec elles. Après une noce à [[Qanah-de-Galil|Qānāh]], « Meta *cela, il descendit à* [[Kefar-Naḥum|Kəfař-Naḥūm]] » (*Jean* 2:12) : après cela.
 
 Le même mot, (*meta* / μετά), dit les deux. C'est la forme du nom qui suit qui tranche. Au génitif, le cas qui en français se rend par « de », il veut dire « avec », « parmi ». À l'accusatif, le cas du complément d'objet, il veut dire « après ». « Avec » est de loin le plus courant.
 

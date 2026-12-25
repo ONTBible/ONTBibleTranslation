@@ -21,9 +21,9 @@ Une personne aussi peut devenir *faneros* : on sait qui elle est, on parle d'ell
 
 ### Le dehors et le dedans
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] en fait un mot du dehors : « *Car n'est pas [[Ioudaioi|Yəhūdī]] celui qui l'est* en tō fanerō » (*Romains* 2:28). L'autre l'est dans le secret, et sa **mīlāh** est celle du **lév**.
+[[Shaʾul-de-Tarsos|Shāʾūl]] en fait un mot du dehors : « *Car n'est pas* [[Ioudaioi|Yəhūdī]] *celui qui l'est* en tō fanerō » (*Romains* 2:28). L'autre l'est dans le secret, et sa **mīlāh** est celle du **lév**.
 
-La Septante, la traduction grecque de la Bible hébraïque, a peu d'emplois comparables, cinq en tout. L'un d'eux porte la même opposition. Les choses voilées sont à **YHWH** ; les choses découvertes, *ha-nigloth* en hébreu, sont à nous et à nos fils (*Deutéronome* 29:28).
+La Septante, la traduction grecque de la Bible hébraïque, a peu d'emplois comparables, cinq en tout. L'un d'eux porte la même opposition, avec ce mot même. Les choses voilées sont à **YHWH** ; les choses découvertes, *ha-nigloth* en hébreu, sont à nous et à nos fils (*Deutéronome* 29:28).
 
 ## D'où nous le savons
 

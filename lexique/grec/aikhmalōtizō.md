@@ -12,7 +12,7 @@ Une ville tombe. Ceux qui survivent sont emmenés. [[Yeshuaʿ-de-Natsrat|Yéshū
 
 Dans les trois autres emplois, la guerre est une image. [[Shaʾul-de-Tarsos|Shāʾūl]] voit dans son propre corps une loi étrangère « *qui fait campagne contre la loi de mon intelligence et qui me fait captif* » (*Romains* 7:23). ==Ici, le captif est celui qui parle.==
 
-Ailleurs, il est du côté des vainqueurs. Il renverse des raisonnements comme on abat des remparts, et il fait « *toute pensée* » prisonnière (*2 Corinthiens* 10:5). Enfin, des hommes se glissent dans les maisons et font captives des femmes chargées de fautes (*2 Timothée* 3:6).
+Ailleurs, il est du côté des vainqueurs. Il renverse des raisonnements comme on abat des remparts, et il fait « *toute pensée* » prisonnière (*2 Corinthiens* 10:5). Enfin, des hommes se glissent dans les maisons et font captives des femmes chargées de **ḥattāʾth** (*2 Timothée* 3:6).
 
 ## D'où nous le savons
 

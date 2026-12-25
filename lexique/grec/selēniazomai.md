@@ -12,7 +12,7 @@ Un père se met à genoux et parle de son fils : il « selēniazetai *et il sou
 
 Le verbe (*selēniazomai* / σεληνιάζομαι) est bâti sur *selēnē*, la lune : être pris par la lune. Les Anciens nommaient ainsi ce que nous appelons l'épilepsie, parce qu'ils y voyaient une influence de la lune. Le français « lunatique » est fait de la même façon, mais il ne dit plus qu'une humeur changeante.
 
-Matthieu est seul à employer ce verbe. Dans une liste de malades, il nomme l'un après l'autre ceux que tourmente un *daimonion*, les *selēniazomenoi* et les paralysés (*Matthieu* 4:24). Pour le fils, pourtant, c'est un *daimonion* qui sort de lui (*Matthieu* 17:18, où le verbe n'est plus).
+*Matthieu* est seul à employer ce verbe. Dans une liste de malades, il nomme l'un après l'autre ceux que tourmente un *daimonion*, les *selēniazomenoi* et les paralysés (*Matthieu* 4:24). Pour le fils, pourtant, c'est un *daimonion* qui sort de lui (*Matthieu* 17:18, où le verbe n'est plus).
 
 ## D'où nous le savons
 

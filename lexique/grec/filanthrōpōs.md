@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] part pour l'Italie, prisonnier, sous la garde du centurion [[Ioulios]]. Le lendemain, le bateau touche [[Tsidon|Tsīdon]]. « [[Ioulios]], *traitant* [[Shaʾul-de-Tarsos|Shāʾūl]] filanthrōpōs, *lui permit d'aller chez ses amis et de recevoir leurs soins* » (*Actes* 27:3).
+[[Shaʾul-de-Tarsos|Shāʾūl]] part pour l'[[Italia]], prisonnier, sous la garde du centurion [[Ioulios]]. Le lendemain, le bateau touche [[Tsidon|Tsīdon]]. « [[Ioulios]], *traitant* [[Shaʾul-de-Tarsos|Shāʾūl]] filanthrōpōs, *lui permit d'aller chez ses amis et de recevoir leurs soins* » (*Actes* 27:3).
 
 L'adverbe (*filanthrōpōs* / φιλανθρώπως) veut dire « avec humanité ». Il est fait de « aimer » et d'*anthrōpos*, l'être humain. Il peut dire une grande bonté, ou une simple obligeance. Ici, il tient dans une permission.
 

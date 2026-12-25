@@ -19,7 +19,7 @@ En français, « immortalité » fait penser à une part de nous qui survivrai
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] parle du corps, au moment où sonne la dernière trompette : « *il faut que* […] *ce mortel revête* l'athanasian » (*1 Corinthiens* 15:53). On la met sur soi, comme un habit. ==C'est bien le mortel qui la reçoit==, et la phrase revient presque telle quelle au verset suivant.
 
-La première lettre à Timothée dit de **ʾĔlohīm** qu'il est « *le seul qui possède* l'athanasian, *lui qui habite une lumière inaccessible* » (*1 Timothée* 6:16).
+La première lettre à [[Timoteos|Timotheos]] dit de **ʾĔlohīm** qu'il est « *le seul qui possède* l'athanasian, *lui qui habite une lumière inaccessible* » (*1 Timothée* 6:16).
 
 Dans la Bible grecque, on ne trouve le mot que dans la *Sagesse* et le quatrième livre des *Maccabées*.
 

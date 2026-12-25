@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-À Rome, le *census* est le recensement. Le mot latin est passé en grec, (*kēnsos* / κῆνσος), et il y nomme aussi l'impôt dû par personne. Il se distingue du *telos*, la taxe, placé juste à côté de lui dans *Matthieu* 17:25.
+À [[Rome|Rōmē]], le *census* est le recensement. Le mot latin est passé en grec, (*kēnsos* / κῆνσος), et il y nomme aussi l'impôt dû par personne. Il se distingue du *telos*, la taxe, placé juste à côté de lui dans *Matthieu* 17:25.
 
 ### Une question pour le prendre au piège
 
-« *Est-il permis de donner le* kēnson *à César, ou non ?* » (*Marc* 12:14). Ceux qui la posent sont venus prendre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] au mot. Il demande à voir « *la monnaie du* kēnsou », et on lui apporte un denier (*Matthieu* 22:19). La pièce porte l'image et le nom de César.
+« *Est-il permis de donner le* kēnson *à* Kaisar, *ou non ?* » (*Marc* 12:14). Ceux qui la posent sont venus prendre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] au mot. Il demande à voir « *la monnaie du* kēnsou », et on lui apporte un denier (*Matthieu* 22:19). La pièce porte l'image et le nom de *Kaisar*, l'empereur.
 
 ### Les fils ne paient pas
 

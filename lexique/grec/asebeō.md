@@ -10,7 +10,7 @@
 
 Agir en *asebēs*, sans égard pour ce qu'on doit révérer : (*asebeō* / ἀσεβέω). Les Grecs le disent de celui qui profane un lieu ou un rite, ou qui maltraite un hôte.
 
-Le verbe ne paraît qu'une fois, dans une phrase qui martèle sa famille. La lettre de Jude cite [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] : le Seigneur est venu pour convaincre tous les *asebeis* « *de toutes leurs œuvres d'*asebeias *qu'ils* ēsebēsan » (*Jude* 1:15). À la fin du verset, *asebeis* revient encore. ==Quatre mots de la même racine en une phrase.==
+Le verbe ne paraît qu'une fois, dans une phrase qui martèle sa famille. La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] cite [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] : le Seigneur est venu pour convaincre tous les *asebeis* « *de toutes leurs œuvres d'*asebeias *qu'ils* ēsebēsan » (*Jude* 1:15). À la fin du verset, *asebeis* revient encore. ==Quatre mots de la même racine en une phrase.==
 
 ## D'où nous le savons
 

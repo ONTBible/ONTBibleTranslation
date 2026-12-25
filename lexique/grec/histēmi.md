@@ -29,7 +29,7 @@ Il le dit aussi de la *Tōřāh*. Est-ce que nous l'annulons par la confiance ? 
 
 ### Trente pièces
 
-Pour peser, on place le métal sur la balance, et le même verbe sert. Les chefs des **kohănīm** traitent avec [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] : « *ils lui* estēsan *trente pièces d'argent* » (*Matthieu* 26:15). On peut comprendre « ils lui pesèrent », ou « ils lui fixèrent ». Chez [[Zekharyah-le-naviʾ|Zəkhařyāh]], l'hébreu dit bien : « *ils pesèrent mon salaire, trente d'argent* » (*Zacharie* 11:12).
+Pour peser, on place le métal sur la balance, et le même verbe sert. Les chefs des **kohănīm** traitent avec [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] : « *ils lui* estēsan *trente pièces d'argent* » (*Matthieu* 26:15). On peut comprendre « ils lui pesèrent », ou « ils lui fixèrent ». Chez [[Zekharyah-le-naviʾ|Zəkhařyāh]], l'hébreu dit bien : « *ils pesèrent mon salaire, trente d'argent* » (*Zacharie* 11:12), et la Septante y écrit déjà *estēsan*.
 
 ## D'où nous le savons
 

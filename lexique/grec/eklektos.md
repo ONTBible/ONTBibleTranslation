@@ -16,7 +16,7 @@ La Septante, la traduction grecque de la Bible hébraïque, garde les deux. Sur 
 
 ### Un seul, ou un peuple
 
-En *Ésaïe* 42:1, **YHWH** présente son serviteur : « *mon* bāḥīř, *en qui ma* **Nèfèsh** *se plaît* ». Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est sur le poteau, les chefs reprennent ce titre pour se moquer : qu'il se sauve lui-même, « *si celui-ci est l'Oint* d'**ʾĔlohīm**, l'eklektos » (*Luc* 23:35).
+En *Ésaïe* 42:1, **YHWH** présente son serviteur : « *mon* bāḥīř, *en qui ma* **Nèfèsh** *se plaît* ». Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est sur la croix, les chefs reprennent ce titre pour se moquer : qu'il se sauve lui-même, « *si celui-ci est l'Oint* d'**ʾĔlohīm**, l'eklektos » (*Luc* 23:35).
 
 Le plus souvent, le mot est au pluriel. **ʾĔlohīm** ne fera-t-il pas justice à « *ses* eklektoi *qui crient vers lui jour et nuit* » (*Luc* 18:7) ? Une parabole finit ainsi : « *Car beaucoup sont appelés, mais peu sont* eklektoi » (*Matthieu* 22:14).
 

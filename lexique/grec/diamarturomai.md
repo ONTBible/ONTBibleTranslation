@@ -19,13 +19,13 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 22 emplois sur 
 
 Un riche, dans les tourments, pense à ses cinq frères. Il demande qu'on aille les trouver « *pour qu'il les* diamarturētai, *afin qu'ils ne viennent pas, eux aussi, dans ce lieu de tourment* » (*Luc* 16:28).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] reçoit à son tour l'avertissement : de ville en ville, **Řūaḥ ha-Qodèsh** *diamarturetai* que des liens l'attendent (*Actes* 20:23).
+[[Shaʾul-de-Tarsos|Shāʾūl]] reçoit à son tour l'avertissement : de ville en ville, la **Řūaḥ ha-Qodèsh** *diamarturetai* que des liens l'attendent (*Actes* 20:23).
 
 ### Affirmer, adjurer
 
 Neuf emplois sur quinze sont dans les *Actes*. Il s'agit surtout d'affirmer avec force ce que l'on annonce, comme à [[Korinthos]], que l'Oint est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Actes* 18:5).
 
-Dans les lettres à Timothée, le témoin est nommé : « Diamarturomai *devant* **ʾĔlohīm** *et l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *et les* **malʾākhīm** *choisis* » (*1 Timothée* 5:21). Suit la consigne à garder.
+Dans les lettres à [[Timoteos|Timotheos]], le témoin est nommé : « Diamarturomai *devant* **ʾĔlohīm** *et l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *et les* **malʾākhīm** *choisis* » (*1 Timothée* 5:21). Suit la consigne à garder.
 
 ## D'où nous le savons
 

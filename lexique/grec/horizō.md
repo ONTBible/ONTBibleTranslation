@@ -17,7 +17,7 @@ On peut fixer un jour. **ʾĔlohīm** « horizei *de nouveau un certain jour,* 
 
 *Romains* 1:4 le dit « horistheis *fils* d'**ʾĔlohīm** *en puissance* […] *à partir du relèvement des morts* ». Les uns entendent « établi », les autres « déclaré ». Le verbe grec admet les deux.
 
-En *Luc* 22:22, le Fils de l'**ʾādām** s'en va « *selon ce qui a été* hōrismenon », puis vient un « malheur » pour l'homme qui le livre.
+En *Luc* 22:22, le fils de l'homme s'en va « *selon ce qui a été* hōrismenon », puis vient un « malheur » pour l'homme qui le livre.
 
 ## D'où nous le savons
 

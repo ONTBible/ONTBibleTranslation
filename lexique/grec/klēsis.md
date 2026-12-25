@@ -16,7 +16,7 @@ Dans les lettres, les seuls textes qui l'emploient ici, celui qui appelle est to
 
 ### Ce que l'on était ce jour-là
 
-« *Regardez votre* klēsis, *frères* », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] aux Corinthiens : « *pas beaucoup de sages selon la* **bāsāř**, *pas beaucoup de puissants, pas beaucoup de gens bien nés* » (*1 Corinthiens* 1:26). Il leur demande de se rappeler qui ils étaient quand l'appel est venu.
+« *Regardez votre* klēsis, *frères* », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] aux Corinthiens : « *pas beaucoup de sages selon le* **bāsāř**, *pas beaucoup de puissants, pas beaucoup de gens bien nés* » (*1 Corinthiens* 1:26). Il leur demande de se rappeler qui ils étaient quand l'appel est venu.
 
 Plus loin, il écrit : « *Que chacun demeure dans la* klēsis *où il a été appelé* » (*1 Corinthiens* 7:20). La phrase vient entre la **mīlāh** et l'esclavage. On peut y lire l'appel lui-même, ou la condition où il a trouvé chacun.
 

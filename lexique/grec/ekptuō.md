@@ -10,7 +10,7 @@
 
 L'eau de mer remplit la bouche du nageur, et il la recrache. (*ekptuō* / ἐκπτύω), c'est cracher dehors. On crache aussi par dégoût, et le verbe finit par vouloir dire : avoir en horreur.
 
-C'est à cause d'une faiblesse du corps que [[Shaʾul-de-Tarsos|Shāʾūl]] avait annoncé la bonne nouvelle aux Galates. Il s'en souvient : « *votre épreuve, dans ma* **bāsāř**, *vous ne l'avez ni méprisée ni* exeptusate, *mais vous m'avez reçu comme un* **malʾākh** d'**ʾĔlohīm** » (*Galates* 4:14). Le mot peut garder le geste, ou ne dire que le dégoût.
+C'est à cause d'une faiblesse du corps que [[Shaʾul-de-Tarsos|Shāʾūl]] avait annoncé la bonne nouvelle aux Galates. Il s'en souvient : « *votre épreuve, dans mon* **bāsāř**, *vous ne l'avez ni méprisée ni* exeptusate, *mais vous m'avez reçu comme un* **malʾākh** d'**ʾĔlohīm** » (*Galates* 4:14). Le mot peut garder le geste, ou ne dire que le dégoût.
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 Du vin fermente dans la cuve. Le froid mord la peau. Le grec dit des deux (*aganakteō* / ἀγανακτέω) : quelque chose travaille au-dedans, et cela monte. Appliqué à une personne, c'est ==l'irritation qui ne reste pas cachée==.
 
-Le mot vise presque toujours une chose qu'on trouve déplacée. Dix disciples s'échauffent contre les deux frères qui ont demandé les meilleures places (*Matthieu* 20:24). Des gens à table grondent devant un parfum versé : « *Pourquoi cette perte ?* » (*Marc* 14:4). Un chef de synagogue proteste parce que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a guéri un jour de shabbat (*Luc* 13:14).
+Le mot vise presque toujours une chose qu'on trouve déplacée. Dix disciples s'échauffent contre les deux frères qui ont demandé les meilleures places (*Matthieu* 20:24). Des gens à table grondent devant un parfum versé : « *Pourquoi cette perte ?* » (*Marc* 14:4). Un chef de synagogue proteste parce que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a guéri un jour de *shabbāth* (*Luc* 13:14).
 
 Une seule fois, c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui-même. Ses disciples repoussent des enfants qu'on lui amène. « *Voyant cela, il* ēganaktēsen *et leur dit : Laissez les enfants venir à moi* » (*Marc* 10:14).
 

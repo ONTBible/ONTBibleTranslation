@@ -11,7 +11,7 @@
 
 Un homme s'en va, triste : il avait beaucoup de biens. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] regarde autour de lui et dit à ses disciples : « *Comme* duskolōs *ceux qui ont les richesses entreront dans le règne* d'**ʾĔlohīm** » (*Marc* 10:23).
 
-(*duskolōs* / δυσκόλως) veut dire « difficilement ». C'est l'adverbe de *duskolos*, difficile. Il paraît trois fois, chaque fois dans cette parole. Matthieu parle d'« *un riche* » (*Matthieu* 19:23), Luc, comme Marc, de ceux qui ont les richesses (*Luc* 18:24).
+(*duskolōs* / δυσκόλως) veut dire « difficilement ». C'est l'adverbe de *duskolos*, difficile. Il paraît trois fois, chaque fois dans cette parole. *Matthieu* parle d'« *un riche* » (*Matthieu* 19:23), *Luc*, comme *Marc*, de ceux qui ont les richesses (*Luc* 18:24).
 
 « Difficilement » laisse encore passer quelqu'un. Mais l'image qui suit est celle d'un chameau devant le trou d'une aiguille. Ceux qui écoutent demandent alors : « *Et qui peut être délivré ?* » (*Marc* 10:26).
 

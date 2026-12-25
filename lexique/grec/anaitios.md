@@ -10,7 +10,7 @@
 
 Quelque chose est arrivé, et l'on cherche à qui la faute. *Aitia*, c'est la cause, et le motif d'accusation. L'homme (*anaitios* / ἀναίτιος) est ==celui qui n'y est pour rien==.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] emploie le mot deux fois, dans une même réponse. Ses disciples ont cueilli des épis un jour de *shabbāt*, et on les accuse. Il rappelle que le **kohén** de service au Temple « *profane* » ce jour en travaillant, et reste pourtant *anaitios* (*Matthieu* 12:5). Puis il cite [[Hosheaʿ|Hōshéaʿ]], où l'hébreu a **ḥèsèd** : « *Si vous saviez ce que veut dire : je veux la bonté et non l'offrande, vous n'auriez pas condamné les* anaitioi » (*Matthieu* 12:7).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] emploie le mot deux fois, dans une même réponse. Ses disciples ont cueilli des épis un jour de *shabbāth*, et on les accuse. Il rappelle que le **kohén** de service au Temple « *profane* » ce jour, et reste pourtant *anaitios* (*Matthieu* 12:5). Puis il cite [[Hosheaʿ|Hōshéaʿ]], où l'hébreu a **ḥèsèd** : « *Si vous saviez ce que veut dire : je veux la bonté et non l'offrande, vous n'auriez pas condamné les* anaitioi » (*Matthieu* 12:7).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot est rare. Il y qualifie toujours le sang, « le sang innocent » qu'on n'a pas le droit de verser (*Deutéronome* 19:10). L'hébreu est (*nāqī* / נָקִי | *anaitios* / ἀναίτιος), « innocent ».
 

@@ -12,7 +12,7 @@
 
 Pour un Grec, la haute mer est en haut. Un navire qui quitte le port monte vers le large, et quand il arrive, il descend. Le premier mouvement se dit (*anagō* / ἀνάγω) : *agō*, « mener », et *ana*, « vers le haut ».
 
-C'est l'emploi le plus fréquent ici, quatorze fois sur vingt-trois, presque toujours dans les voyages de [[Shaʾul-de-Tarsos|Shāʾūl]]. « *Trouvant un navire qui traversait vers la Phénicie, nous sommes montés à bord et nous avons gagné le large* » (*Actes* 21:2).
+C'est l'emploi le plus fréquent ici, quatorze fois sur vingt-trois, presque toujours dans les voyages de [[Shaʾul-de-Tarsos|Shāʾūl]]. « *Trouvant un navire qui traversait vers la* [[Foinike|Foinikē]], *nous sommes montés à bord et nous avons gagné le large* » (*Actes* 21:2).
 
 ### Mener en haut
 

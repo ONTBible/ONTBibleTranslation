@@ -15,7 +15,7 @@ Ce qui sert à quelqu'un, ce qu'il a avantage à avoir : le (*sumforon* / σύμ
 
 La première fois, il parle du mariage et de ceux qui restent sans époux. Il ne veut pas les contraindre : « *Je dis cela pour votre propre* sumforon, *non pour vous jeter un lacet* » (*1 Corinthiens* 7:35). Le lacet est la corde à nœud qui attrape une bête.
 
-La seconde fois, il parle de lui. Il s'efforce de plaire à tous en tout, « *ne cherchant pas mon propre* sumforon, *mais celui du grand nombre, afin qu'ils soient délivrés* » (*1 Corinthiens* 10:33). La phrase d'avant nommait ceux qu'il ne faut pas faire trébucher : des [[Ioudaioi|Yəhūdīm]], des Grecs et le **qāhāl** d'**ʾĔlohīm**.
+La seconde fois, il parle de lui. Il s'efforce de plaire à tous en tout, « *ne cherchant pas mon propre* sumforon, *mais celui du grand nombre, afin qu'ils soient délivrés* » (*1 Corinthiens* 10:33). La phrase d'avant nommait ceux qu'il ne faut pas faire trébucher : des [[Ioudaioi|Yəhūdīm]], des [[Hellenes|Hellēnes]] et le **qāhāl** d'**ʾĔlohīm**.
 
 ## D'où nous le savons
 

@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-[[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]] cherche à voir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et n'y arrive pas à cause de la foule, « *parce qu'il était petit par* l'hēlikia » (*Luc* 19:3). C'est la taille. Les parents d'un aveugle guéri disent de leur fils : « *Interrogez-le, il a* l'hēlikia, *il parlera lui-même* » (*Jean* 9:21). C'est l'âge, celui où l'on répond pour soi.
+[[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]] cherche à voir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et n'y arrive pas à cause de la foule, « *parce qu'il était petit par* l'hēlikia » (*Luc* 19:3). C'est la taille. Les parents d'un aveugle guéri disent de leur fils : « *Interrogez-le, il a* l'hēlikian, *il parlera lui-même* » (*Jean* 9:21). C'est l'âge, celui où l'on répond pour soi.
 
 L'(*hēlikia* / ἡλικία) est ==le point où l'on en est de sa croissance==. On peut le mesurer en années ou en hauteur. En grec, l'âge est de loin le sens courant.
 
-D'où une phrase qu'on lit de deux façons : « *Qui de vous, en s'inquiétant, peut ajouter à son* hēlikia *une seule coudée ?* » (*Matthieu* 6:27). La coudée est une longueur, ce qui fait penser à la taille. Mais on peut aussi comprendre : allonger sa vie, ne serait-ce qu'un peu.
+D'où une phrase qu'on lit de deux façons : « *Qui de vous, en s'inquiétant, peut ajouter à son* hēlikian *une seule coudée ?* » (*Matthieu* 6:27). La coudée est une longueur, ce qui fait penser à la taille. Mais on peut aussi comprendre : allonger sa vie, ne serait-ce qu'un peu.
 
 Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avance « *en sagesse et en* hēlikia » (*Luc* 2:52), rien n'oblige à choisir. L'enfant grandit.
 

@@ -10,9 +10,9 @@
 
 ## Ce que le mot dit
 
-Deux personnes sont du même avis et le disent : il y a entre elles (*sunkatathesis* / συγκατάθεσις), « accord, assentiment ». Des philosophes grecs, les stoïciens, prenaient le mot pour le oui que l'esprit donne à ce qu'il perçoit.
+Deux personnes sont du même avis et le disent : il y a entre elles (*sunkatathesis* / συγκατάθεσις), « accord, assentiment ». Des philosophes grecs, les [[Stoikoi]], prenaient le mot pour le oui que l'esprit donne à ce qu'il perçoit.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie une fois, au bout d'une série de questions. La lumière et les ténèbres, l'Oint et Beliar : qu'ont-ils en commun ? Et pour finir : « *Quel* accord *entre le temple* d'**ʾĔlohīm** *et des idoles ? Car nous, nous sommes le temple* d'**ʾĔlohīm** *vivant* » (*2 Corinthiens* 6:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie une fois, au bout d'une série de questions. La lumière et les ténèbres, l'Oint et [[Beliar]] : qu'ont-ils en commun ? Et pour finir : « *Quel* accord *entre le temple* d'**ʾĔlohīm** *et des idoles ? Car nous, nous sommes le temple* d'**ʾĔlohīm** *vivant* » (*2 Corinthiens* 6:16).
 
 ## D'où nous le savons
 

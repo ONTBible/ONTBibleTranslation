@@ -13,7 +13,7 @@ Un moustique bourdonne, et le dormeur s'éveille : c'est un exemple grec de (*ex
 
 La Septante, la traduction grecque de la Bible hébraïque, le met 21 fois sur 29 pour (*ʿūř* / עוּר | *exegeirō* / ἐξεγείρω), « éveiller ». Le psaume ose ce verbe envers le Seigneur : « *Éveille-toi, pourquoi dors-tu ?* » (*Psaumes* 44:24).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois. À [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], l'Écriture dit : « *Pour cela même je t'*exēgeira » (*Romains* 9:17). L'hébreu du verset cité dit « je t'ai fait tenir debout » (*Exode* 9:16). On peut comprendre : je t'ai suscité, ou je t'ai maintenu.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois. À [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], l'Écriture dit : « *Pour cela même je t'*exēgeira » (*Romains* 9:17). L'hébreu du verset cité dit « je t'ai fait tenir debout » (*Exode* 9:16) ; la Septante, « tu as été gardé ». On peut comprendre : je t'ai suscité, ou je t'ai maintenu.
 
 L'autre emploi regarde les morts. **ʾĔlohīm** a relevé le Seigneur, « *et nous aussi, il nous* exegerei *par sa puissance* » (*1 Corinthiens* 6:14).
 

@@ -12,7 +12,7 @@
 
 Un trou dans le sol, assez profond pour qu'on y tombe : le (*bothunos* / βόθυνος). Les trois emplois d'ici parlent d'une chute.
 
-La première est celle d'une bête. « *Quel homme parmi vous, s'il n'a qu'une brebis et qu'elle tombe dans un* bothunos *un jour de* shabbāth, *ne la saisira pas pour la relever ?* » (*Matthieu* 12:11). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond ainsi à ceux qui demandent s'il est permis de guérir ce jour-là. Les deux autres sont celles des aveugles : « *si un aveugle guide un aveugle, tous deux tomberont dans un* bothunos » (*Matthieu* 15:14, et de même *Luc* 6:39).
+La première est celle d'une bête. « *Quel homme parmi vous, s'il n'a qu'une brebis et qu'elle tombe dans un* bothunos *un jour de* *shabbāth*, *ne la saisira pas pour la relever ?* » (*Matthieu* 12:11). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond ainsi à ceux qui demandent s'il est permis de guérir ce jour-là. Les deux autres sont celles des aveugles : « *si un aveugle guide un aveugle, tous deux tomberont dans un* bothunos » (*Matthieu* 15:14, et de même *Luc* 6:39).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, deux mots hébreux dominent. Huit fois sur 28, c'est (*bōř* / בּוֹר | *bothunos* / βόθυνος), la citerne ou la fosse. Sept fois, c'est *paḥath*, le trou où l'on tombe en fuyant (*Ésaïe* 24:18).
 

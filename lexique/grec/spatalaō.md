@@ -12,7 +12,7 @@ Un enfant à qui l'on passe tout, le grec le disait avec ce verbe. (*Spatalaō* 
 
 La première lettre à [[Timoteos|Timotheos]] parle des veuves. L'une est restée seule et prie nuit et jour. L'autre, « *celle qui* spatalōsa, *vivante, est morte* » (*1 Timothée* 5:6). Le grec le dit en cinq mots.
 
-[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] s'adresse à des riches. Le salaire des ouvriers qui ont moissonné leurs champs n'a pas été payé, et il crie. « *Vous avez vécu dans le luxe sur la terre et vous avez* espatalēsate » (*Jacques* 5:5). La Septante, la traduction grecque de la Bible hébraïque, emploie aussi ce verbe dans *Ézéchiel* 16:49, à propos de [[Sedom|Sədom]], rassasiée de pain, et qui ne prenait pas la main du pauvre.
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] s'adresse à des riches. Le salaire des ouvriers qui ont moissonné leurs champs n'a pas été payé, et il crie. « *Vous avez vécu dans le luxe sur la* **ʾèřèts** *et vous avez* espatalēsate » (*Jacques* 5:5). La Septante, la traduction grecque de la Bible hébraïque, emploie aussi ce verbe dans *Ézéchiel* 16:49, à propos de [[Sedom|Sədom]], rassasiée de pain, et qui ne prenait pas la main du pauvre.
 
 ## D'où nous le savons
 

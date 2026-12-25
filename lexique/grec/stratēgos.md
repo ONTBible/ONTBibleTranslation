@@ -12,7 +12,7 @@
 
 ### Celui qui mène l'armée
 
-*Stratos*, l'armée, et *agō*, conduire : le (*stratēgos* / στρατηγός) est le général. Notre « stratégie » vient de lui. À Athènes, on en élisait dix chaque année. Mais le titre a glissé vers la ville. On a appelé ainsi des gouverneurs et des magistrats, qui ne menaient personne au combat.
+*Stratos*, l'armée, et *agō*, conduire : le (*stratēgos* / στρατηγός) est le général. Notre « stratégie » vient de lui. À [[Athenai|Athēnai]], on en élisait dix chaque année. Mais le titre a glissé vers la ville. On a appelé ainsi des gouverneurs et des magistrats, qui ne menaient personne au combat.
 
 Dans le Nouveau Testament, aucun *stratēgos* n'est un général.
 

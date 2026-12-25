@@ -13,7 +13,7 @@ C'est le lieu à l'écart où l'on se soulage : la fosse, les latrines. En grec,
 
 On discute de ce qui rend un homme impur, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] suit le chemin de la nourriture. Ce qui entre dans la bouche « *va dans le ventre et est jeté dans* l'afedrōn » (*Matthieu* 15:17).
 
-Chez Marc, la phrase précise l'endroit que l'aliment ne traverse pas : « *cela n'entre pas dans son* **lév**, *mais dans le ventre, et s'en va dans* l'afedrōn » (*Marc* 7:19). Le **lév** est le lieu où l'on décide. ==Le repas passe à côté.== Le mot cru sert donc l'argument : tout le monde sait où finit un repas.
+Chez *Marc*, la phrase précise l'endroit que l'aliment ne traverse pas : « *cela n'entre pas dans son* **lév**, *mais dans le ventre, et s'en va dans* l'afedrōn » (*Marc* 7:19). Le **lév** est le lieu où l'on décide. ==Le repas passe à côté.== Le mot cru sert donc l'argument : tout le monde sait où finit un repas.
 
 ## D'où nous le savons
 

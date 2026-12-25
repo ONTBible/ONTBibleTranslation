@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un enfant né d'une esclave ou d'une concubine est (*nothos* / νόθος). À Athènes, on le disait aussi de celui dont le père était citoyen et la mère étrangère. Son contraire est *gnēsios*, l'enfant légitime. Le mot a gagné ensuite tout ce qui n'est pas authentique : les Grecs appelaient *nothai* les côtes que nous disons « fausses ».
+Un enfant né d'une esclave ou d'une concubine est (*nothos* / νόθος). À [[Athenai|Athēnai]], on le disait aussi de celui dont le père était citoyen et la mère étrangère. Son contraire est *gnēsios*, l'enfant légitime. Le mot a gagné ensuite tout ce qui n'est pas authentique : les Grecs appelaient *nothai* les côtes que nous disons « fausses ».
 
 La lettre aux Hébreux vient de rappeler qu'un père corrige son fils. Elle continue : « *si vous êtes sans cette correction, à laquelle tous ont eu part, alors vous êtes des* nothoi, *et non des fils* » (*Hébreux* 12:8).
 

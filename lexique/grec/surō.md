@@ -12,7 +12,7 @@
 
 Une robe trop longue balaie le sol. Des bœufs tirent du bois. Un fleuve emporte ce qu'il trouve. Dans les trois cas, quelque chose frotte ou glisse et suit de force : c'est (*surō* / σύρω), traîner.
 
-Les disciples reviennent en barque, à deux cents coudées de la terre, « surontes *le filet des poissons* » (*Jean* 21:8). Dans l'*Apocalypse*, la queue du dragon « surei *le tiers des étoiles du* **shāmayim** » et les jette sur la **ʾèřèts** (*Apocalypse* 12:4).
+Les disciples reviennent en barque, à deux cents coudées de la terre, « surontes *le filet des poissons* » (*Jean* 21:8). Dans l'*Apocalypse*, la queue du dragon « surei *le tiers des étoiles du* **shāmayim** » et les jette sur l'**ʾèřèts** (*Apocalypse* 12:4).
 
 ### Des gens qu'on traîne
 

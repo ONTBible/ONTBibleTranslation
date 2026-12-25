@@ -1246,7 +1246,7 @@ n40004002004	Mt.4.2	3	τεσσεράκοντα	grec/tesserakonta
 n40004002005	Mt.4.2	4	καὶ	grec/kai
 n40004002006	Mt.4.2	5	νύκτας	grec/nux
 n40004002007	Mt.4.2	6	τεσσεράκοντα	grec/tesserakonta
-n40004002008	Mt.4.2	7	ὕστερον	grec/husteros
+n40004002008	Mt.4.2	7	ὕστερον	grec/husteron
 n40004002009	Mt.4.2	8	ἐπείνασεν.	grec/peinaō
 n40004003001	Mt.4.3	0	καὶ	grec/kai
 n40004003002	Mt.4.3	1	προσελθὼν	grec/proserkhomai
@@ -2067,7 +2067,7 @@ n40005025002	Mt.5.25	1	εὐνοῶν	grec/eunoeō
 n40005025003	Mt.5.25	2	τῷ	grec/ho
 n40005025004	Mt.5.25	3	ἀντιδίκῳ	grec/antidikos
 n40005025005	Mt.5.25	4	σου	grec/su
-n40005025006	Mt.5.25	5	ταχὺ	grec/takhus
+n40005025006	Mt.5.25	5	ταχὺ	grec/takhu
 n40005025007	Mt.5.25	6	ἕως	grec/heōs
 n40005025008	Mt.5.25	7	ὅτου	grec/hostis
 n40005025009	Mt.5.25	8	εἶ	grec/eimi
@@ -2226,7 +2226,7 @@ n40005032017	Mt.5.32	16	⸀μοιχευθῆναι,	grec/moikheuō
 n40005032018	Mt.5.32	17	καὶ	grec/kai
 n40005032019	Mt.5.32	18	ὃς	grec/hos
 n40005032020	Mt.5.32	19	ἐὰν	grec/ean
-n40005032021	Mt.5.32	20	ἀπολελυμένην	grec/apoleipō
+n40005032021	Mt.5.32	20	ἀπολελυμένην	grec/apoluō
 n40005032022	Mt.5.32	21	γαμήσῃ	grec/gameō
 n40005032023	Mt.5.32	22	μοιχᾶται.	grec/moikhaomai
 n40005033001	Mt.5.33	0	Πάλιν	grec/palin
@@ -2585,7 +2585,7 @@ n40006005015	Mt.6.5	14	ἐν	grec/en
 n40006005016	Mt.6.5	15	ταῖς	grec/ho
 n40006005017	Mt.6.5	16	γωνίαις	grec/gōnia
 n40006005018	Mt.6.5	17	τῶν	grec/ho
-n40006005019	Mt.6.5	18	πλατειῶν	grec/platus
+n40006005019	Mt.6.5	18	πλατειῶν	grec/plateia
 n40006005020	Mt.6.5	19	ἑστῶτες	grec/histēmi
 n40006005021	Mt.6.5	20	προσεύχεσθαι,	grec/proseukhomai
 n40006005022	Mt.6.5	21	⸀ὅπως	grec/hopōs
@@ -3332,7 +3332,7 @@ n40007013003	Mt.7.13	2	τῆς	grec/ho
 n40007013004	Mt.7.13	3	στενῆς	grec/stenos
 n40007013005	Mt.7.13	4	πύλης·	grec/pulē
 n40007013006	Mt.7.13	5	ὅτι	grec/hoti
-n40007013007	Mt.7.13	6	πλατεῖα	grec/plateia
+n40007013007	Mt.7.13	6	πλατεῖα	grec/platus
 n40007013008	Mt.7.13	7	⸂ἡ	grec/ho
 n40007013009	Mt.7.13	8	πύλη⸃	grec/pulē
 n40007013010	Mt.7.13	9	καὶ	grec/kai
@@ -4135,7 +4135,7 @@ n40008029016	Mt.8.29	15	βασανίσαι	grec/basanizō
 n40008029017	Mt.8.29	16	ἡμᾶς;	grec/egō
 n40008030001	Mt.8.30	0	ἦν	grec/eimi
 n40008030002	Mt.8.30	1	δὲ	grec/de
-n40008030003	Mt.8.30	2	μακρὰν	grec/makros
+n40008030003	Mt.8.30	2	μακρὰν	grec/makran
 n40008030004	Mt.8.30	3	ἀπ’	grec/apo
 n40008030005	Mt.8.30	4	αὐτῶν	grec/autos
 n40008030006	Mt.8.30	5	ἀγέλη	grec/agelē
@@ -4855,7 +4855,7 @@ n40009037010	Mt.9.37	9	οἱ	grec/ho
 n40009037011	Mt.9.37	10	δὲ	grec/de
 n40009037012	Mt.9.37	11	ἐργάται	grec/ergatēs
 n40009037013	Mt.9.37	12	ὀλίγοι·	grec/oligos
-n40009038001	Mt.9.38	0	δεήθητε	grec/deō
+n40009038001	Mt.9.38	0	δεήθητε	grec/deomai
 n40009038002	Mt.9.38	1	οὖν	grec/oun
 n40009038003	Mt.9.38	2	τοῦ	grec/ho
 n40009038004	Mt.9.38	3	κυρίου	grec/kurios
@@ -6373,7 +6373,7 @@ n40012019006	Mt.12.19	5	ἀκούσει	grec/akouō
 n40012019007	Mt.12.19	6	τις	grec/tis-quelqu-un
 n40012019008	Mt.12.19	7	ἐν	grec/en
 n40012019009	Mt.12.19	8	ταῖς	grec/ho
-n40012019010	Mt.12.19	9	πλατείαις	grec/platus
+n40012019010	Mt.12.19	9	πλατείαις	grec/plateia
 n40012019011	Mt.12.19	10	τὴν	grec/ho
 n40012019012	Mt.12.19	11	φωνὴν	grec/fōnē
 n40012019013	Mt.12.19	12	αὐτοῦ.	grec/autos
@@ -9578,7 +9578,7 @@ n40016021007	Mt.16.21	6	τοῖς	grec/ho
 n40016021008	Mt.16.21	7	μαθηταῖς	grec/mathētēs
 n40016021009	Mt.16.21	8	αὐτοῦ	grec/autos
 n40016021010	Mt.16.21	9	ὅτι	grec/hoti
-n40016021011	Mt.16.21	10	δεῖ	grec/deō
+n40016021011	Mt.16.21	10	δεῖ	grec/dei
 n40016021012	Mt.16.21	11	αὐτὸν	grec/autos
 n40016021013	Mt.16.21	12	⸂εἰς	grec/eis
 n40016021014	Mt.16.21	13	Ἱεροσόλυμα	Yerushalayim
@@ -9938,7 +9938,7 @@ n40017010010	Mt.17.10	9	γραμματεῖς	grec/grammateus
 n40017010011	Mt.17.10	10	λέγουσιν	grec/legō
 n40017010012	Mt.17.10	11	ὅτι	grec/hoti
 n40017010013	Mt.17.10	12	Ἠλίαν	ʾEliyyahu
-n40017010014	Mt.17.10	13	δεῖ	grec/deō
+n40017010014	Mt.17.10	13	δεῖ	grec/dei
 n40017010015	Mt.17.10	14	ἐλθεῖν	grec/erkhomai
 n40017010016	Mt.17.10	15	πρῶτον;	grec/prōtos
 n40017011001	Mt.17.11	0	ὁ	grec/ho
@@ -12543,7 +12543,7 @@ n40021029003	Mt.21.29	2	ἀποκριθεὶς	grec/apokrinomai
 n40021029004	Mt.21.29	3	εἶπεν·	grec/legō
 n40021029005	Mt.21.29	4	⸂Οὐ	grec/ou
 n40021029006	Mt.21.29	5	θέλω·	grec/thelō
-n40021029007	Mt.21.29	6	ὕστερον	grec/husteros
+n40021029007	Mt.21.29	6	ὕστερον	grec/husteron
 n40021029008	Mt.21.29	7	δὲ	grec/de
 n40021029009	Mt.21.29	8	μεταμεληθεὶς⸃	grec/metamelomai
 n40021029010	Mt.21.29	9	ἀπῆλθεν.	grec/aperkhomai
@@ -12619,7 +12619,7 @@ n40021032022	Mt.21.32	21	δὲ	grec/de
 n40021032023	Mt.21.32	22	ἰδόντες	grec/horaō
 n40021032024	Mt.21.32	23	⸀οὐδὲ	grec/oude
 n40021032025	Mt.21.32	24	μετεμελήθητε	grec/metamelomai
-n40021032026	Mt.21.32	25	ὕστερον	grec/husteros
+n40021032026	Mt.21.32	25	ὕστερον	grec/husteron
 n40021032027	Mt.21.32	26	τοῦ	grec/ho
 n40021032028	Mt.21.32	27	πιστεῦσαι	grec/pisteuō
 n40021032029	Mt.21.32	28	αὐτῷ.	grec/autos
@@ -12695,7 +12695,7 @@ n40021036008	Mt.21.36	7	καὶ	grec/kai
 n40021036009	Mt.21.36	8	ἐποίησαν	grec/poieō
 n40021036010	Mt.21.36	9	αὐτοῖς	grec/autos
 n40021036011	Mt.21.36	10	ὡσαύτως.	grec/hōsautōs
-n40021037001	Mt.21.37	0	ὕστερον	grec/husteros
+n40021037001	Mt.21.37	0	ὕστερον	grec/husteron
 n40021037002	Mt.21.37	1	δὲ	grec/de
 n40021037003	Mt.21.37	2	ἀπέστειλεν	grec/apostellō
 n40021037004	Mt.21.37	3	πρὸς	grec/pros
@@ -13268,7 +13268,7 @@ n40022026007	Mt.22.26	6	τρίτος,	grec/tritos
 n40022026008	Mt.22.26	7	ἕως	grec/heōs
 n40022026009	Mt.22.26	8	τῶν	grec/ho
 n40022026010	Mt.22.26	9	ἑπτά·	grec/hepta
-n40022027001	Mt.22.27	0	ὕστερον	grec/husteros
+n40022027001	Mt.22.27	0	ὕστερον	grec/husteron
 n40022027002	Mt.22.27	1	δὲ	grec/de
 n40022027003	Mt.22.27	2	πάντων	grec/pas
 n40022027004	Mt.22.27	3	ἀπέθανεν	grec/apothnēskō
@@ -14286,7 +14286,7 @@ n40024006007	Mt.24.6	6	πολέμων·	grec/polemos
 n40024006008	Mt.24.6	7	ὁρᾶτε,	grec/horaō
 n40024006009	Mt.24.6	8	μὴ	grec/mē
 n40024006010	Mt.24.6	9	θροεῖσθε·	grec/throeomai
-n40024006011	Mt.24.6	10	δεῖ	grec/deō
+n40024006011	Mt.24.6	10	δεῖ	grec/dei
 n40024006012	Mt.24.6	11	⸀γὰρ	grec/gar
 n40024006013	Mt.24.6	12	γενέσθαι,	grec/ginomai
 n40024006014	Mt.24.6	13	ἀλλ’	grec/alla
@@ -15141,7 +15141,7 @@ n40025010017	Mt.25.10	16	καὶ	grec/kai
 n40025010018	Mt.25.10	17	ἐκλείσθη	grec/kleiō
 n40025010019	Mt.25.10	18	ἡ	grec/ho
 n40025010020	Mt.25.10	19	θύρα.	grec/thura
-n40025011001	Mt.25.11	0	ὕστερον	grec/husteros
+n40025011001	Mt.25.11	0	ὕστερον	grec/husteron
 n40025011002	Mt.25.11	1	δὲ	grec/de
 n40025011003	Mt.25.11	2	ἔρχονται	grec/erkhomai
 n40025011004	Mt.25.11	3	καὶ	grec/kai
@@ -16284,7 +16284,7 @@ n40026035002	Mt.26.35	1	αὐτῷ	grec/autos
 n40026035003	Mt.26.35	2	ὁ	grec/ho
 n40026035004	Mt.26.35	3	Πέτρος·	Kefaʾ
 n40026035005	Mt.26.35	4	Κἂν	grec/kan
-n40026035006	Mt.26.35	5	δέῃ	grec/deō
+n40026035006	Mt.26.35	5	δέῃ	grec/dei
 n40026035007	Mt.26.35	6	με	grec/egō
 n40026035008	Mt.26.35	7	σὺν	grec/sun
 n40026035009	Mt.26.35	8	σοὶ	grec/su
@@ -16634,7 +16634,7 @@ n40026054004	Mt.26.54	3	αἱ	grec/ho
 n40026054005	Mt.26.54	4	γραφαὶ	grec/grafē
 n40026054006	Mt.26.54	5	ὅτι	grec/hoti
 n40026054007	Mt.26.54	6	οὕτως	grec/houtōs-adverbe
-n40026054008	Mt.26.54	7	δεῖ	grec/deō
+n40026054008	Mt.26.54	7	δεῖ	grec/dei
 n40026054009	Mt.26.54	8	γενέσθαι;	grec/ginomai
 n40026055001	Mt.26.55	0	ἐν	grec/en
 n40026055002	Mt.26.55	1	ἐκείνῃ	grec/ekeinos
@@ -16743,7 +16743,7 @@ n40026060003	Mt.26.60	2	εὗρον	grec/heuriskō
 n40026060004	Mt.26.60	3	⸂πολλῶν	grec/polus
 n40026060005	Mt.26.60	4	προσελθόντων	grec/proserkhomai
 n40026060006	Mt.26.60	5	ψευδομαρτύρων.	grec/pseudomartus
-n40026060007	Mt.26.60	6	ὕστερον	grec/husteros
+n40026060007	Mt.26.60	6	ὕστερον	grec/husteron
 n40026060008	Mt.26.60	7	δὲ	grec/de
 n40026060009	Mt.26.60	8	προσελθόντες	grec/proserkhomai
 n40026060010	Mt.26.60	9	δύο⸃	grec/duo
@@ -17669,8 +17669,8 @@ n40027046008	Mt.27.46	7	Ἰησοῦς	Yeshuaʿ-de-Natsrat
 n40027046009	Mt.27.46	8	φωνῇ	grec/fōnē
 n40027046010	Mt.27.46	9	μεγάλῃ	grec/megas
 n40027046011	Mt.27.46	10	λέγων·	grec/legō
-n40027046012	Mt.27.46	11	⸂Ἠλὶ	
-n40027046013	Mt.27.46	12	ἠλὶ⸃	
+n40027046012	Mt.27.46	11	⸂Ἠλὶ	grec/ēli
+n40027046013	Mt.27.46	12	ἠλὶ⸃	grec/ēli
 n40027046014	Mt.27.46	13	λεμὰ	grec/lema
 n40027046015	Mt.27.46	14	σαβαχθάνι;	grec/sabakhthani
 n40027046016	Mt.27.46	15	τοῦτ’	grec/houtos

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-« *Et il arriva, quand* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *eut achevé ces paraboles, qu'il* metēren *de là* » (*Matthieu* 13:53). Six chapitres plus loin, la même tournure revient : il a achevé « ces paroles », et il quitte la [[Galil|Gālīl]] pour le territoire de [[Yehudah|Yəhūdāh]] (*Matthieu* 19:1). Le verbe (*metairō* / μεταίρω) ne paraît que là. Il clôt un temps de parole et remet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en route.
+« *Et il arriva, quand* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *eut achevé ces paraboles, qu'il* metēren *de là* » (*Matthieu* 13:53). Six chapitres plus loin, la même tournure revient : il a achevé « ces paroles », et il quitte le [[Galil|Gālīl]] pour le territoire de [[Yehudah|Yəhūdāh]] (*Matthieu* 19:1). Le verbe (*metairō* / μεταίρω) ne paraît que là. Il clôt un temps de parole et remet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en route.
 
 Il est fait de *meta*, qui marque le changement, et d'*airō*, « soulever ». Son premier sens est d'enlever une chose de sa place, une statue de son socle par exemple. La Septante, la traduction grecque de la Bible hébraïque, le dit d'une vigne prise en [[Mitsrayim|Mitsřayim]] pour être plantée ailleurs (*Psaumes* 80:9 (80:8)). Chez [[Mattityahu|Mattithyāhū]], le verbe dit simplement « partir ».
 

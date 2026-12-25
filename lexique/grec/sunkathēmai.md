@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Un feu éclaire la cour du **kohén gādōl**. [[Kefaʾ|Kéfāʾ]] a suivi de loin. Il « *était* assis avec *les gardes et se chauffait à la lumière du feu* » (*Marc* 14:54). Le verbe est (*sunkathēmai* / συγκάθημαι), « être assis avec ». Pendant ce temps, le conseil cherche un témoignage contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+Un feu éclaire la cour du **kohén gādōl**. [[Kefaʾ|Kéfāʾ]] a suivi de loin. Il « *était* assis avec *les gardes et se chauffait à la lumière* » (*Marc* 14:54). Le verbe est (*sunkathēmai* / συγκάθημαι), « être assis avec ». Pendant ce temps, le conseil cherche un témoignage contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 Les Grecs l'emploient beaucoup pour des gens qui siègent : une assemblée, un conseil, ceux qui assistent un juge. L'autre emploi du Nouveau Testament est proche de cela. [[Shaʾul-de-Tarsos|Shāʾūl]], enchaîné, a parlé devant des notables. Alors « *le roi se leva, et le gouverneur, et* [[Bernike|Bernikē]], *et* ceux qui étaient assis avec *eux* » (*Actes* 26:30). Entre eux, ils conviennent que cet homme ne fait rien qui mérite la mort ou les chaînes.
 

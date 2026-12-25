@@ -15,7 +15,7 @@ Les quatre emplois du Nouveau Testament sont au pluriel, *logia*. Trois fois, le
 
 [[Stefanos]] dit de [[Mosheh|Moshèh]], au mont [[Sinai|Sīnay]], qu'il « *reçut des* logia *vivants pour nous les donner* » (*Actes* 7:38).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le mot nomme aussi un objet : le pectoral du **kohén gādōl**, par lequel on interrogeait **ʾĔlohīm** (*Exode* 28:15).
+Dans la Septante, la traduction grecque de la Bible hébraïque, un objet porte presque le même nom, *logeion*, que l'on trouve aussi écrit *logion* : le pectoral du **kohén gādōl**, par lequel on interrogeait **ʾĔlohīm** (*Exode* 28:15).
 
 ## D'où nous le savons
 

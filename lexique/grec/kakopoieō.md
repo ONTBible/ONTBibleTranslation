@@ -6,11 +6,11 @@
 
 ## Ce que le mot dit
 
-« *Est-il permis, le shabbat, de faire du bien ou de* kakopoiēsai, *de sauver une* **nèfèsh** *ou de la perdre ?* » (*Luc* 6:9). Un homme à la main sèche attend debout, au milieu. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met en face l'un de l'autre deux verbes bâtis pareil : *agathopoieō*, faire le bien, et (*kakopoieō* / κακοποιέω), faire le mal.
+« *Est-il permis, le shabbāth, de faire du bien ou de* kakopoiēsai, *de sauver une* **nèfèsh** *ou de la perdre ?* » (*Luc* 6:9). Un homme à la main sèche attend debout, au milieu. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met en face l'un de l'autre deux verbes bâtis pareil : *agathopoieō*, faire le bien, et (*kakopoieō* / κακοποιέω), faire le mal.
 
 En grec, ce verbe va de la faute au simple gâchis. Il peut dire qu'on nuit à quelqu'un, qu'on se conduit en vaurien, ou qu'on ==mène mal ses affaires==.
 
-Ici, il est toujours face à son contraire. « *Mieux vaut souffrir en faisant le bien, si la volonté* d'**ʾĔlohīm** *le voulait, qu'en* kakopoiountas » (*1 Pierre* 3:17). La troisième lettre de Jean oppose de même celui qui fait le bien et celui qui fait le mal : ce dernier « *n'a pas vu* **ʾĔlohīm** » (*3 Jean* 1:11).
+Ici, il est toujours face à son contraire. « *Mieux vaut souffrir en faisant le bien, si la volonté* d'**ʾĔlohīm** *le voulait, qu'en* kakopoiountas » (*1 Pierre* 3:17). La troisième lettre de *Jean* oppose de même celui qui fait le bien et celui qui fait le mal : ce dernier « *n'a pas vu* **ʾĔlohīm** » (*3 Jean* 1:11).
 
 ## D'où nous le savons
 

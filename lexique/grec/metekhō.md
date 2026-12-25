@@ -12,7 +12,7 @@ Le grain est sur l'aire, et l'on travaille dans l'espoir d'en avoir sa part. «�
 
 Cette part, souvent, se mange. « *Tous, nous* metekhomen *de l'unique pain* » (*1 Corinthiens* 10:17). Dans la lettre aux Hébreux, « *quiconque est* metekhōn *au lait* » est encore un tout-petit (*Hébreux* 5:13) : le lait est sa nourriture.
 
-On a part aussi à une condition. Les enfants ont en commun le sang et la **bāsāř** ; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *lui aussi, pareillement,* meteskhen *des mêmes choses* » (*Hébreux* 2:14). Et l'on a part à une tribu quand on lui appartient (*Hébreux* 7:13).
+On a part aussi à une condition. Les enfants ont en commun le sang et le **bāsāř** ; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *lui aussi, pareillement,* meteskhen *des mêmes choses* » (*Hébreux* 2:14). Et l'on a part à une tribu quand on lui appartient (*Hébreux* 7:13).
 
 ## D'où nous le savons
 

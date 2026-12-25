@@ -11,7 +11,7 @@
 
 Le soleil se déplace dans le ciel, un astre en dépasse un autre. Les Grecs avaient pour cela le mot (*parallagē* / παραλλαγή) : un changement de place, un passage. Il disait aussi l'alternance de deux mouvements, comme les pas d'un danseur, et la différence entre deux choses.
 
-Le mot ne vient ici qu'une fois, et c'est encore à propos de lumières. Tout don parfait, écrit Jacques, descend « *du Père des lumières, chez qui il n'y a pas de* parallagē, *ni d'ombre due à une rotation* » (*Jacques* 1:17). Le vocabulaire paraît pris au ciel des astres. Le mot peut aussi se lire plus simplement : aucun changement.
+Le mot ne vient ici qu'une fois, et c'est encore à propos de lumières. Tout don parfait, écrit [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], descend « *du Père des lumières, chez qui il n'y a pas de* parallagē, *ni d'ombre due à une rotation* » (*Jacques* 1:17). Le vocabulaire paraît pris au ciel des astres. Le mot peut aussi se lire plus simplement : aucun changement.
 
 ## D'où nous le savons
 

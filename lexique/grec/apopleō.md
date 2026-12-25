@@ -8,9 +8,9 @@
 
 Le bateau quitte le port. Le grec a un verbe pour cela, (*apopleō* / ἀποπλέω) : *pleō*, naviguer, *apo*, en s'éloignant. Notre « lever l'ancre » regarde le bateau ; *apopleō* regarde ==la côte qu'on laisse==.
 
-Seul le livre des Actes l'emploie, quatre fois. [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] partent de Seleukeia vers [[Kupros]] (*Actes* 13:4). Le voyage fini, « *de là ils* apepleusan *vers* [[Antiokheia-de-Syrie|Antiokheia]], *d'où ils avaient été confiés à la faveur* d'**ʾĔlohīm** » (*Actes* 14:26).
+Seul le livre des Actes l'emploie, quatre fois. [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] partent de [[Seleukeia]] vers [[Kupros]] (*Actes* 13:4). Le voyage fini, « *de là ils* apepleusan *vers* [[Antiokheia-de-Syrie|Antiokheia]], *d'où ils avaient été confiés à la faveur* d'**ʾĔlohīm** » (*Actes* 14:26).
 
-Dans les deux autres emplois, celui qui raconte dit « nous » : il est à bord. Au dernier départ, des prisonniers embarquent aussi : « *Quand il fut décidé pour nous* d'apoplein *vers l'Italie, on remit* [[Shaʾul-de-Tarsos|Shāʾūl]] *et quelques autres prisonniers à un centurion* » (*Actes* 27:1).
+Dans les deux autres emplois, celui qui raconte dit « nous » : il est à bord. Au dernier départ, des prisonniers embarquent aussi : « *Quand il fut décidé pour nous* d'apoplein *vers* l'[[Italia]]*, on remit* [[Shaʾul-de-Tarsos|Shāʾūl]] *et quelques autres prisonniers à un centurion* » (*Actes* 27:1).
 
 ## D'où nous le savons
 

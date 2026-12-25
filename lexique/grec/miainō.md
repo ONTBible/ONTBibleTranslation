@@ -18,7 +18,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, le verbe rend (
 
 ### Ce qui gagne
 
-Ailleurs, la tache passe au-dedans. « *Leur pensée et leur conscience sont souillées* » (*Tite* 1:15). Elle peut aussi s'étendre : la lettre aux Hébreux craint une racine d'amertume qui pousse, « *et que par elle beaucoup ne soient souillés* » (*Hébreux* 12:15). *Jude* 1:8 parle de rêveurs qui « *souillent la* **bāsāř** ».
+Ailleurs, la tache passe au-dedans. « *Leur pensée et leur conscience sont souillées* » (*Tite* 1:15). Elle peut aussi s'étendre : la lettre aux Hébreux craint une racine d'amertume qui pousse, « *et que par elle beaucoup ne soient souillés* » (*Hébreux* 12:15). *Jude* 1:8 parle de rêveurs qui « *souillent le* **bāsāř** ».
 
 ## D'où nous le savons
 

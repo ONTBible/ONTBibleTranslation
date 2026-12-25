@@ -10,7 +10,7 @@
 
 Des mots qu'on jette sur quelqu'un pour lui faire honte. L'(*oneidismos* / ὀνειδισμός) est l'insulte, le reproche lancé à quelqu'un.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, il rend presque toujours (*ḥèřpāh* / חֶרְפָּה | *oneidismos* / ὀνειδισμός) : 25 fois sur 28 emplois comparés. [[Shaʾul-de-Tarsos|Shāʾūl]] cite un psaume où ce mot hébreu se lit : « *Les* oneidismoi *de ceux qui t'insultent sont tombés sur moi* » (*Romains* 15:3, d'après *Psaumes* 69:10).
+Dans la Septante, la traduction grecque de la Bible hébraïque, il rend presque toujours (*ḥèřpāh* / חֶרְפָּה | *oneidismos* / ὀνειδισμός) : 25 fois sur 28 emplois comparés. [[Shaʾul-de-Tarsos|Shāʾūl]] cite un psaume où ce mot hébreu se lit : « *Les* oneidismoi *de ceux qui t'insultent sont tombés sur moi* » (*Romains* 15:3, d'après *Psaumes* 69:10 (69:9)).
 
 La lettre aux Hébreux en fait ==une chose qu'on porte==. [[Mosheh|Moshèh]] a estimé que l'« oneidismon *de l'Oint* » était une richesse plus grande que les trésors de [[Mitsrayim|Mitsřayim]] (*Hébreux* 11:26). Et plus loin : « *Sortons donc vers lui hors du camp, en portant son* oneidismon » (*Hébreux* 13:13).
 

@@ -12,7 +12,7 @@
 
 Une vie d'homme, de la naissance à la mort : voilà un (*aiōn* / αἰών) pour les vieux poètes grecs. Puis le mot s'élargit. C'est une génération, une longue durée, une époque. Notre mot « éon » en vient. Le français hésite entre « siècle », « monde » et « éternité ». Aucun des trois ne couvre tout.
 
-### L'ʿōlām des Hébreux
+### Le mot hébreu dessous
 
 La Septante, la traduction grecque de la Bible hébraïque, a fixé l'emploi. Sur 321 emplois comparés, 307 fois l'hébreu a (**ʿōlām** / עוֹלָם | *aiōn* / αἰών). Derrière le grec de ces livres, c'est ce mot qu'on entend.
 

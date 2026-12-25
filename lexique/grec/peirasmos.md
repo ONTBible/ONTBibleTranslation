@@ -15,7 +15,7 @@ En français, il faut choisir. L'épreuve vient du dehors et pèse. La tentation
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] parle de ses larmes « *et des* peirasmōn *qui me sont arrivés par les complots des* [[Ioudaioi|Yəhūdīm]] » (*Actes* 20:19). C'est l'épreuve. Mais quand le *diabolos* a « *achevé tout* peirasmon » auprès de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luc* 4:13), le français parle de tentation.
 
-Un corps affaibli peut en être un pour les autres. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Galates : « *votre* peirasmon *dans ma* **bāsāř**, *vous ne l'avez pas méprisé* » (*Galates* 4:14).
+Un corps affaibli peut en être un pour les autres. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Galates : « *votre* peirasmon *dans mon* **bāsāř**, *vous ne l'avez pas méprisé* » (*Galates* 4:14).
 
 ### Le lieu qui porte ce nom
 

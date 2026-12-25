@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Le (*proskefalaion* / προσκεφάλαιον) se met sous la tête, *kefalē* : c'est un oreiller. Le mot s'est étendu à n'importe quel coussin. Une chambre du trésor des rois de Perse a même porté ce nom.
+Le (*proskefalaion* / προσκεφάλαιον) se met sous la tête, *kefalē* : c'est un oreiller. Le mot s'est étendu à n'importe quel coussin. Une chambre du trésor des rois de [[Paras|Pāřas]] a même porté ce nom.
 
 Une tempête de vent se lève, les vagues se jettent dans la barque, elle se remplit déjà. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui, est à l'arrière, « *dormant sur le* proskefalaion » (*Marc* 4:38). Les disciples le réveillent : « *Maître, cela ne te fait rien que nous périssions ?* »
 

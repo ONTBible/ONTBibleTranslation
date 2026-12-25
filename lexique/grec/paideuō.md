@@ -16,7 +16,7 @@ Un enfant est confié à ceux qui l'élèvent et l'instruisent. Le verbe (*paide
 
 Le verbe a une autre face, que l'on trouve dans la Septante, la traduction grecque de la Bible hébraïque : corriger, punir. [[Pilatos]] ne trouve chez [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rien qui mérite la mort. Il annonce : « *l'ayant donc* paideusas, *je le relâcherai* » (*Luc* 23:16).
 
-La lettre aux Hébreux met le verbe à côté du fouet : « *celui que* **YHWH** *aime, il le* paideuei, *et il fouette tout fils qu'il accueille* » (*Hébreux* 12:6). C'est une citation de *Proverbes* 3:12. Le fouet n'est pas dans l'hébreu : **YHWH** y reprend celui qu'il aime, « *comme un père le fils qu'il agrée* ».
+La lettre aux Hébreux met le verbe à côté du fouet : « *celui que* **YHWH** *aime, il le* paideuei, *et il fouette tout fils qu'il accueille* » (*Hébreux* 12:6). C'est une citation de *Proverbes* 3:12. Le fouet vient de la Septante. Il n'est pas dans l'hébreu : **YHWH** y reprend celui qu'il aime, « *comme un père le fils qu'il agrée* ».
 
 ### Avec douceur
 

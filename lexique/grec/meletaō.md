@@ -10,7 +10,7 @@ Un orateur répète son discours dans sa tête, un apprenti refait les gestes de
 
 Une lettre à [[Timoteos|Timotheos]] lui parle de lecture publique et d'enseignement, puis ajoute : « *ces choses,* meleta-*les ; sois en elles* » (*1 Timothée* 4:15). Faut-il les pratiquer, ou y réfléchir ? Les deux se défendent.
 
-L'autre emploi est une citation : « *Pourquoi les* **gōyim** *se sont-ils agités, et des peuples* emeletēsan-*ils des choses vides ?* » (*Actes* 4:25). L'hébreu du psaume a là le verbe *hāgāh* (*Psaumes* 2:1), qui se fait avec la bouche : ==murmurer à mi-voix==. Le même verbe sert à celui qui, sur sa couche, se souvient d'**ʾĔlohīm** pendant les veilles (*Psaumes* 63:7).
+L'autre emploi est une citation : « *Pourquoi les* **gōyim** *se sont-ils agités, et des peuples* emeletēsan-*ils des choses vides ?* » (*Actes* 4:25). L'hébreu du psaume a là le verbe *hāgāh* (*Psaumes* 2:1), qui se fait avec la bouche : ==murmurer à mi-voix==. Le même verbe sert à celui qui, sur sa couche, se souvient d'**ʾĔlohīm** pendant les veilles (*Psaumes* 63:7 (63:6)).
 
 ## D'où nous le savons
 

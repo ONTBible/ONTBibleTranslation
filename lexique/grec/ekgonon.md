@@ -11,7 +11,7 @@
 
 « Né de » : voilà le mot à mot. L'(*ekgonon* / ἔκγονον) est celui qui sort de quelqu'un. En grec, ce peut être l'enfant, ou plus largement le descendant, le petit-enfant.
 
-La première lettre à Timothée parle d'une veuve qui a « *des enfants ou des* ekgona » (*1 Timothée* 5:4). Comme les enfants viennent d'être nommés, il s'agit ici des petits-enfants. Qu'ils apprennent d'abord à honorer leur propre maison, dit la lettre, et à rendre ce qu'ils doivent à leurs *progonoi*, « ceux qui sont nés avant ».
+La première lettre à [[Timoteos|Timotheos]] parle d'une veuve qui a « *des enfants ou des* ekgona » (*1 Timothée* 5:4). Comme les enfants viennent d'être nommés, il s'agit ici des petits-enfants. Qu'ils apprennent d'abord à honorer leur propre maison, dit la lettre, et à rendre ce qu'ils doivent à leurs *progonoi*, « ceux qui sont nés avant ».
 
 ## D'où nous le savons
 

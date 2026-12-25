@@ -28,7 +28,7 @@ C'est ainsi que [[Mosheh|Moshèh]], à quarante ans, se met en route : il lui «
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] avait vu en rêve des **malʾākhīm** qui montaient et descendaient (*Genèse* 28:12). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend ces deux verbes, dans le même ordre, devant [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*Jean* 1:51).
 
-[[Yoḥanan-fils-de-Zavdai|Yōḥānān]] les garde liés jusqu'au bout : personne n'est monté au ciel, sinon celui qui en est descendu (*Jean* 3:13). Et le matin où [[Miryam-de-Migdal|Miřyām de Migdāl]] retrouve [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], il lui dit : « *Je* monte *vers mon père et votre père* » (*Jean* 20:17).
+[[Yoḥanan-fils-de-Zavdai|Yōḥānān]] les garde liés jusqu'au bout : personne n'est monté au **shāmayim**, sinon celui qui en est descendu (*Jean* 3:13). Et le matin où [[Miryam-de-Migdal|Miřyām de Migdāl]] retrouve [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], il lui dit : « *Je* monte *vers mon père et votre père* » (*Jean* 20:17).
 
 ## D'où nous le savons
 

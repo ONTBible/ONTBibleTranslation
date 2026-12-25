@@ -17,7 +17,7 @@ Dans la Septante, sept emplois sur huit rendent (*mas* / מַס | *foros* / φό
 
 ### La question piégée
 
-« *Nous est-il permis de donner le* foron *à César, ou non ?* » (*Luc* 20:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande à voir une pièce, et répond de rendre à César ce qui est à César. Devant [[Pilatos]], on l'accuse pourtant d'empêcher de donner « *les* forous *à César* » (*Luc* 23:2).
+« *Nous est-il permis de donner le* foron *à* Kaisar, *ou non ?* » (*Luc* 20:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande à voir une pièce, et répond de rendre à *Kaisar* ce qui est à *Kaisar*, l'empereur. Devant [[Pilatos]], on l'accuse pourtant d'empêcher de donner « *les* forous *à* Kaisar » (*Luc* 23:2).
 
 ## D'où nous le savons
 

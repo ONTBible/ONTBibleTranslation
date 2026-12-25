@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, emploie *skeuos* 211
 
 Le potier tire de la même pâte « *un* skeuos *pour l'honneur et un autre pour le mépris* » (*Romains* 9:21). C'est l'usage qui les sépare.
 
-Le Seigneur dit de [[Shaʾul-de-Tarsos|Shāʾūl]] : « *celui-ci est pour moi un* skeuos *choisi, pour porter mon nom devant des* **gōyim** […] » (*Actes* 9:15). Et [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *nous avons ce trésor dans des* skeuesin *de terre cuite* » (*2 Corinthiens* 4:7).
+Le Seigneur dit de [[Shaʾul-de-Tarsos|Shāʾūl]] : « *celui-ci est pour moi un* skeuos *choisi, pour porter mon* **Shém** *devant des* **gōyim** […] » (*Actes* 9:15). Et [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *nous avons ce trésor dans des* skeuesin *de terre cuite* » (*2 Corinthiens* 4:7).
 
 Un verset reste discuté. Que chacun sache « *prendre possession de son propre* skeuos » (*1 Thessaloniciens* 4:4) : son corps pour les uns, sa femme pour les autres.
 

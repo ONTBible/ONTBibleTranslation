@@ -8,7 +8,7 @@
 
 Le marin nomme les directions d'après les vents. Le (*lips* / λίψ) est le vent du midi-occident, et le mot désigne aussi le côté d'où il souffle.
 
-Il paraît une fois, dans un voyage en mer. On veut passer l'hiver à Foinix, un port de [[Krete|Krētē]] « *qui regarde vers le* liba *et vers le* khōron » (*Actes* 27:12). Le *khōros* est un autre nom de vent.
+Il paraît une fois, dans un voyage en mer. On veut passer l'hiver à [[Foinix]], un port de [[Krete|Krētē]] « *qui regarde vers le* liba *et vers le* khōron » (*Actes* 27:12). Le *khōros* est un autre nom de vent.
 
 Selon les auteurs, *lips* peut glisser vers le midi ou vers l'occident. La Septante, la traduction grecque de la Bible hébraïque, le prend plusieurs fois pour le midi, là où l'hébreu dit *nègèv*.
 

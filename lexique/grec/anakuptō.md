@@ -12,7 +12,7 @@ Une femme est pliée en deux depuis dix-huit ans. Elle est « *courbée, et ne 
 
 Les Grecs le disent d'un cheval qui porte la tête haute, ou d'un nageur qui ressort de l'eau. Ils le disent aussi de quelqu'un qui sort d'un mauvais pas et qui respire à nouveau.
 
-Luc l'emploie une seconde fois, et l'image s'ouvre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de décrire des jours d'angoisse. Il ajoute : « anakupsate *et relevez vos têtes, car votre délivrance approche* » (*Luc* 21:28). ==La peur courbe, elle aussi.== Est-ce le corps qui se redresse, ou le courage ? La phrase permet les deux.
+[[Loukas|Lūqās]] l'emploie une seconde fois, et l'image s'ouvre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de décrire des jours d'angoisse. Il ajoute : « anakupsate *et relevez vos têtes, car votre délivrance approche* » (*Luc* 21:28). ==La peur courbe, elle aussi.== Est-ce le corps qui se redresse, ou le courage ? La phrase permet les deux.
 
 ## D'où nous le savons
 

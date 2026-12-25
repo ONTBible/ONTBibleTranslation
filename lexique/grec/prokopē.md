@@ -10,7 +10,7 @@
 
 Un voyageur gagne du terrain. Un malade va mieux. Un soldat monte en grade. Une suite de nombres s'allonge. Pour chacun, on peut dire (*prokopē* / προκοπή) : on est ==plus loin qu'avant==. Les Grecs l'emploient souvent aussi pour les progrès de la conduite.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], enchaîné, écrit aux frères de [[Filippoi]] que ce qui lui arrive « *a plutôt tourné à la* prokopēn *de la bonne nouvelle* » (*Philippiens* 1:12). On sait dans tout le prétoire que c'est pour l'Oint qu'il est enchaîné (1:13). Il pense rester encore avec eux, « *pour votre* prokopēn *et la joie de la confiance* » (1:25).
+[[Shaʾul-de-Tarsos|Shāʾūl]], enchaîné, écrit aux frères de [[Filippoi]] que ce qui lui arrive « *a plutôt tourné à la* prokopēn *de la bonne nouvelle* » (*Philippiens* 1:12). On sait dans tout le *praitōrion* que c'est pour l'Oint qu'il est enchaîné (1:13). Il pense rester encore avec eux, « *pour votre* prokopēn *et la joie de la confiance* » (1:25).
 
 [[Timoteos|Timotheos]], lui, doit s'appliquer à sa tâche et y être tout entier, « *afin que ta* prokopē *soit visible à tous* » (*1 Timothée* 4:15).
 

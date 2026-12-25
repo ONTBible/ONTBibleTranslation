@@ -20,7 +20,7 @@ Un homme voit une paille dans l'œil de son frère. Il ne remarque pas la poutre
 
 ### Le miroir
 
-On peut aussi bien regarder et ne rien garder. La lettre de Jacques parle d'un homme qui *katanoei* son visage dans un miroir : « *il s'est observé, il est parti, et aussitôt il a oublié comment il était* » (*Jacques* 1:24).
+On peut aussi bien regarder et ne rien garder. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] parle d'un homme qui *katanoei* son visage dans un miroir : « *il s'est observé, il est parti, et aussitôt il a oublié comment il était* » (*Jacques* 1:24).
 
 Et le regard peut se tourner vers les autres : « katanoōmen *les uns les autres, pour nous exciter à l'amour et aux belles œuvres* » (*Hébreux* 10:24).
 

@@ -16,7 +16,7 @@ Un cheval de moindre valeur, un médecin moins habile, une maladie plus dure : l
 
 ### Quand le remède aggrave
 
-On coud une pièce neuve sur un vieux manteau. La pièce tire, « *et la déchirure devient* kheiron » (*Marc* 2:21). Chez le même Marc, une femme perd son sang depuis douze ans. Elle a beaucoup souffert entre les mains des médecins et dépensé tout ce qu'elle avait. Rien n'y a fait : elle est « *allée plutôt vers le* kheiron » (*Marc* 5:26).
+On coud une pièce neuve sur un vieux manteau. La pièce tire, « *et la déchirure devient* kheiron » (*Marc* 2:21). Chez le même *Marc*, une femme perd son sang depuis douze ans. Elle a beaucoup souffert entre les mains des médecins et dépensé tout ce qu'elle avait. Rien n'y a fait : elle est « *allée plutôt vers le* kheiron » (*Marc* 5:26).
 
 ### La fin comparée au début
 

@@ -17,7 +17,7 @@ Le printemps, l'été, l'hiver : pour les Grecs, chacun est une (*hōra* / ὥρ
 
 « *N'y a-t-il pas douze* hōrai *dans le jour ?* » demande [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 11:9). On compte à partir du matin, non de minuit. Quand on accuse les disciples d'être ivres, [[Kefaʾ|Kéfāʾ]] répond : « *c'est la troisième* hōra *du jour* » (*Actes* 2:15). La matinée n'est pas finie.
 
-Parfois l'*hōra* n'est pas mesurée. « *Pour une* hōra » peut vouloir dire « un moment ». [[Shaʾul-de-Tarsos|Shāʾūl]] écrit ainsi que sa lettre a attristé les Corinthiens, « *même si c'est pour une* hōra » (*2 Corinthiens* 7:8).
+Parfois l'*hōra* n'est pas mesurée. « *Pour une* hōra » peut vouloir dire « un moment ». [[Shaʾul-de-Tarsos|Shāʾūl]] écrit ainsi que sa lettre a attristé les Corinthiens, « *même si c'est pour une* hōran » (*2 Corinthiens* 7:8).
 
 Et l'heure peut être simplement celle qu'il est temps de saisir : « *c'est déjà l'*hōra *de vous réveiller du sommeil* » (*Romains* 13:11).
 

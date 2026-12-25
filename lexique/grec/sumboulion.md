@@ -15,9 +15,9 @@ Des hommes sortent, se réunissent et décident ensemble. Le (*sumboulion* / σ�
 
 *Matthieu* a une tournure à lui : on « prend » un *sumboulion*. Cinq fois sur cinq, ce sont des adversaires de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui le font. Des [[Farisaioi|Pəřūshīm]], après une guérison, « sumboulion *prirent contre lui, pour le faire périr* » (*Matthieu* 12:14). Les derniers « prennent » un *sumboulion* pour payer le silence des soldats (*Matthieu* 28:12).
 
-Chez *Marc*, l'expression change un peu. Des [[Farisaioi|Pəřūshīm]] le « donnent », avec les [[Herodianoi|Hērōdianoi]], des partisans d'Hērōdēs (*Marc* 3:6).
+Chez *Marc*, l'expression change un peu. Des [[Farisaioi|Pəřūshīm]] le « donnent », avec les [[Herodianoi|Hērōdianoi]] (*Marc* 3:6).
 
-Une seule fois, le mot désigne ==les conseillers eux-mêmes==. [[Festos|Fēstos]], le gouverneur romain, parle « *avec le* sumbouliou » avant de répondre à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *Tu en as appelé à César, tu iras devant César* » (*Actes* 25:12).
+Une seule fois, le mot désigne ==les conseillers eux-mêmes==. [[Festos|Fēstos]], le gouverneur romain, parle « *avec le* sumbouliou » avant de répondre à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *Tu en as appelé à* Kaisar, *tu iras devant* Kaisar » (*Actes* 25:12).
 
 ## D'où nous le savons
 

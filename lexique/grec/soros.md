@@ -11,7 +11,7 @@
 
 L'urne qui garde les cendres, le cercueil de bois ou de pierre, la civière où l'on porte le mort : la (*soros* / σορός) est ce qui reçoit un corps humain après la mort. Chez Homère, une seule *soros* doit réunir les os de deux hommes.
 
-À la porte d'une ville, on emporte le fils unique d'une [[La-veuve-de-Naïn|veuve]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'approche, et « *il toucha la* sorou, *et ceux qui portaient s'arrêtèrent* » (*Luc* 7:14). Il parle au jeune homme, qui se redresse et s'assied : c'était donc sans doute une civière ouverte.
+À la porte de [[Nain]], on emporte le fils unique d'une [[La-veuve-de-Naïn|veuve]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'approche, et « *il toucha la* sorou, *et ceux qui portaient s'arrêtèrent* » (*Luc* 7:14). Il parle au jeune homme, qui se redresse et s'assied : c'était donc sans doute une civière ouverte.
 
 ## D'où nous le savons
 

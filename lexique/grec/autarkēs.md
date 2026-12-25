@@ -11,7 +11,7 @@
 
 Un homme seul ne suffit pas à tout. Une maison y arrive mieux, et une cité mieux encore. Les Grecs disent de celui qui n'a pas besoin des autres qu'il est (*autarkēs* / αὐτάρκης). Ils le disent aussi d'une somme qui suffit pour acheter le blé. Le mot assemble *autos*, « soi-même », et *arkeō*, « suffire ».
 
-Les philosophes en ont fait la qualité de l'homme indépendant. [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie une fois, en remerciant les Philippiens de leur aide : « *moi, j'ai appris à être* autarkēs *dans la situation où je suis* » (*Philippiens* 4:11). Il dit l'avoir appris. Et il ajoute deux versets plus loin d'où lui vient sa force : « *en celui qui me rend fort* » (4:13).
+Les philosophes en ont fait la qualité de l'homme indépendant. [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie une fois, en remerciant les gens de [[Filippoi]] de leur aide : « *moi, j'ai appris à être* autarkēs *dans la situation où je suis* » (*Philippiens* 4:11). Il dit l'avoir appris. Et il ajoute deux versets plus loin d'où lui vient sa force : « *en celui qui me rend fort* » (*Philippiens* 4:13).
 
 ## D'où nous le savons
 

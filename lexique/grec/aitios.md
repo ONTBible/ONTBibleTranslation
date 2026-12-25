@@ -12,7 +12,7 @@ Quand un malheur arrive, on cherche qui en répond. Celui-là est (*aitios* / α
 
 [[Pilatos]] emploie le mot au neutre, « de quoi condamner ». Il a interrogé [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et il le répète par trois fois : « *Je ne trouve aucun* aition *en cet homme* » (*Luc* 23:4, puis 23:14 et 23:22).
 
-Mais on peut être responsable ==d'un bien==. La lettre aux Hébreux dit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qu'il est devenu, pour tous ceux qui lui obéissent, « aitios *d'une délivrance pour toujours* » (*Hébreux* 5:9). C'est par lui qu'elle arrive. Le même mot sert donc à dire qu'il n'est cause d'aucun crime, et qu'il est cause de la délivrance.
+Mais on peut être responsable ==d'un bien==. La lettre aux Hébreux dit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qu'il est devenu, pour tous ceux qui lui obéissent, « aitios *d'une délivrance* aiōnios » (*Hébreux* 5:9). C'est par lui qu'elle arrive. Le même mot sert donc à dire qu'il n'est cause d'aucun crime, et qu'il est cause de la délivrance.
 
 ## D'où nous le savons
 

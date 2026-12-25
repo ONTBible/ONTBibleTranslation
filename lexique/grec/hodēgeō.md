@@ -13,7 +13,7 @@ Marcher devant quelqu'un qui ne connaît pas la route, ou qui ne la voit pas : c
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie 7 fois sur 10 pour (*nāḥāh* / נָחָה | *hodēgeō* / ὁδηγέω), conduire. Après la mer, on chante à **YHWH** : « *Tu as conduit par ton* **ḥèsèd** *ce peuple que tu as racheté* » (*Exode* 15:13).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande : « *Un aveugle peut-il* hodēgein *un aveugle ? Ne tomberont-ils pas tous les deux dans un trou ?* » (*Luc* 6:39). Un Éthiopien lit [[Yeshaʿyahu|Yəshaʿyāhū]] sur la route du retour. On lui demande s'il comprend, et il répond : « *Comment donc le pourrais-je, si quelqu'un ne me guide pas ?* » (*Actes* 8:31). La **Řūaḥ** de la vérité « *vous guidera dans toute la vérité* » (*Jean* 16:13). Et l'Agneau conduira les siens « *vers des sources d'eaux de la vie* » (*Apocalypse* 7:17).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande : « *Un aveugle peut-il* hodēgein *un aveugle ? Ne tomberont-ils pas tous les deux dans un trou ?* » (*Luc* 6:39). [[Le-ministre-venu-de-Kush|Le ministre venu de Kūsh]] lit [[Yeshaʿyahu|Yəshaʿyāhū]] sur la route du retour. On lui demande s'il comprend, et il répond : « *Comment donc le pourrais-je, si quelqu'un ne me guide pas ?* » (*Actes* 8:31). La **Řūaḥ** de la vérité « *vous guidera dans toute la vérité* » (*Jean* 16:13). Et l'Agneau conduira les siens « *vers des sources d'eaux de la vie* » (*Apocalypse* 7:17).
 
 ## D'où nous le savons
 

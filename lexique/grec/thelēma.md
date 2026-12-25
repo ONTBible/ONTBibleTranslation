@@ -28,7 +28,7 @@ Dans *Jean*, il dit être descendu « *non pour faire mon* thelēma *à moi, ma
 
 ### Le vouloir des hommes
 
-Le mot sert pour tout le monde. [[Pilatos]] livre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *à leur* thelēma » (*Luc* 23:25) : à ce qu'on réclamait. Et ceux que *Jean* appelle enfants d'**ʾĔlohīm** ne sont nés « *ni d'un* thelēma *de* **bāsāř**, *ni d'un* thelēma *d'homme* » (*Jean* 1:13).
+Le mot sert pour tout le monde. [[Pilatos]] livre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *à leur* thelēmati » (*Luc* 23:25) : à ce qu'on réclamait. Et ceux que *Jean* appelle enfants d'**ʾĔlohīm** ne sont nés « *ni d'un* thelēmatos *de* **bāsāř**, *ni d'un* thelēmatos *d'homme* » (*Jean* 1:13).
 
 ## D'où nous le savons
 

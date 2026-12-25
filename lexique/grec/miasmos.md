@@ -10,7 +10,7 @@
 
 À dix versets de *miasma*, la même lettre emploie son frère, (*miasmos* / μιασμός). La finale en *-mos* dit plutôt ==l'action de souiller== ; celle en *-ma*, la tache qui en reste. Mais les Grecs ne tenaient pas toujours la différence, et les deux mots peuvent se confondre.
 
-Il ne paraît qu'une fois. La lettre annonce un jugement contre ceux « *qui marchent derrière la* **bāsāř**, *dans un désir de* miasmou, *et méprisent la seigneurie* » (*2 Pierre* 2:10). Est-ce un désir qui souille, ou un désir de ce qui est souillé ? Le grec permet les deux.
+Il ne paraît qu'une fois. La lettre annonce un jugement contre ceux « *qui marchent derrière le* **bāsāř**, *dans un désir de* miasmou, *et méprisent la seigneurie* » (*2 Pierre* 2:10). Est-ce un désir qui souille, ou un désir de ce qui est souillé ? Le grec permet les deux.
 
 ## D'où nous le savons
 

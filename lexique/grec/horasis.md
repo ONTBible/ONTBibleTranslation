@@ -12,7 +12,7 @@
 
 Ce qu'on voit peut être devant les yeux de tous, ou seulement devant les yeux de celui à qui on le montre. L'(*horasis* / ὅρασις) dit les deux. Le mot vient du verbe *horaō*, « voir ». C'est l'acte de voir, et les Grecs l'emploient même au pluriel pour les yeux. C'est aussi l'aspect d'une chose, puis la vision.
 
-L'aspect : celui qui est assis sur le trône est « *semblable, d'*horasis, *à une pierre de jaspe et de sardoine* » (*Apocalypse* 4:3).
+L'aspect : celui qui est assis sur le trône est « *semblable, d'*horasei, *à une pierre de jaspe et de sardoine* » (*Apocalypse* 4:3).
 
 La vision : « *vos jeunes gens verront des* horaseis » (*Actes* 2:17). [[Kefaʾ|Kéfāʾ]] cite là [[Yoʾel|Yōʾél]].
 

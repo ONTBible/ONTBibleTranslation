@@ -2,12 +2,11 @@
 
 ## Prononciation
 
-*PÉ-ru-sin* — on appuie sur *PÉ*.
+*PÉ-ru-si* — on appuie sur *PÉ*.
 
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *u* : le *u* de « lune ».
 - *s* : toujours celui de « sac ».
-- *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
 ## Ce que le mot dit
 

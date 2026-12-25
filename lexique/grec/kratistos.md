@@ -11,9 +11,9 @@
 
 « *Il m'a paru bon, à moi aussi* […] *de t'écrire,* kratiste [[Teofilos|Theofilos]] » (*Luc* 1:3). On s'adresse à quelqu'un de haut placé, ou qu'on veut honorer. Nous dirions « Excellence ».
 
-Le mot (*kratistos* / κράτιστος) est un superlatif : il a d'abord voulu dire « le plus fort ». Il a servi ensuite pour « le meilleur », et enfin comme ==titre de politesse==. Sous Rome, il traduit des titres latins officiels.
+Le mot (*kratistos* / κράτιστος) est un superlatif : il a d'abord voulu dire « le plus fort ». Il a servi ensuite pour « le meilleur », et enfin comme ==titre de politesse==. Sous [[Rome|Rōmē]], il traduit des titres latins officiels.
 
-Les trois autres emplois vont à des gouverneurs romains. [[Klaudios]] [[Lusias]] écrit « *au* kratistō *gouverneur* [[Felix|Fēlix]] » (*Actes* 23:26). Un orateur qui accuse [[Shaʾul-de-Tarsos|Shāʾūl]] flatte le même homme (*Actes* 24:3).
+Les trois autres emplois vont à des gouverneurs romains. [[Lusias|Klaudios Lusias]] écrit « *au* kratistō *gouverneur* [[Felix|Fēlix]] » (*Actes* 23:26). L'orateur [[Tertullos]], qui accuse [[Shaʾul-de-Tarsos|Shāʾūl]], flatte le même homme (*Actes* 24:3).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert à son tour. [[Festos|Fēstos]] vient de lui crier qu'il est fou. Il répond : « *Je ne suis pas fou,* kratiste [[Festos|Fēstos]] » (*Actes* 26:25).
 

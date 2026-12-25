@@ -8,9 +8,9 @@
 
 Un orateur arrive au bout de sa plaidoirie. Il reprend tout en quelques mots, pour que les juges l'emportent avec eux. Ce geste se dit (*anakefalaioō* / ἀνακεφαλαιόω). On y entend *kefalaion*, le point principal, la somme, un mot tiré de *kefalē*, « la tête ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] fait cela avec les paroles de la *tōřāh*. Il en cite quatre, puis ajoute que tout autre commandement « *se résume dans cette parole : tu aimeras ton prochain comme toi-même* » (*Romains* 13:9). La phrase vient du *Lévitique* (19:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] fait cela avec les paroles de la *Tōřāh*. Il en cite quatre, puis ajoute que tout autre commandement « *se résume dans cette parole : tu aimeras ton prochain comme toi-même* » (*Romains* 13:9). La phrase vient du *Lévitique* (19:18).
 
-La lettre aux Éphésiens emploie le mot pour bien plus grand : « *récapituler toutes choses dans l'Oint, celles qui sont sur les* **shāmayim** *et celles qui sont sur* l'**ʾèřèts** » (*Éphésiens* 1:10). On comprend : les rassembler en un tout. Certains y entendent aussi la tête, puisque l'Oint est appelé ainsi un peu plus bas (1:22).
+La lettre aux Éphésiens emploie le mot pour bien plus grand : « *récapituler toutes choses dans l'Oint, celles qui sont sur les* **shāmayim** *et celles qui sont sur* l'**ʾèřèts** » (*Éphésiens* 1:10). On comprend : les rassembler en un tout. Certains y entendent aussi la tête, puisque l'Oint est appelé ainsi un peu plus bas (*Éphésiens* 1:22).
 
 ## D'où nous le savons
 

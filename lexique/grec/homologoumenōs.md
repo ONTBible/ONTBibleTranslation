@@ -13,7 +13,7 @@
 
 Personne ne le conteste, tout le monde l'accorde : voilà ce que les Grecs mettent dans l'adverbe (*homologoumenōs* / ὁμολογουμένως). On dira par exemple que tel peuple est, *homologoumenōs*, le plus combatif. Le mot vient de *homologeō*, « dire la même chose », « reconnaître ».
 
-Il ouvre un court passage aux phrases brèves et parallèles : « *Et* homologoumenōs, *grand est le mystère de* l'eusebeia » (*1 Timothée* 3:16). L'*eusebeia* est le respect dû à **ʾĔlohīm**. La suite énumère six choses dites de l'Oint, de « *manifesté dans le* **bāsāř** » à « *enlevé dans la* **kāvōd** ».
+Il ouvre un court passage aux phrases brèves et parallèles : « *Et* homologoumenōs, *grand est le mystère de* l'eusebeias » (*1 Timothée* 3:16). L'*eusebeia* est le respect dû à **ʾĔlohīm**. La suite énumère six choses dites de l'Oint, de « *manifesté dans le* **bāsāř** » à « *enlevé dans la* **kāvōd** ».
 
 ## D'où nous le savons
 

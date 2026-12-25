@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-L'adjectif (*sōfrōn* / σώφρων) réunit deux mots : *sōs*, « sain, intact », et *frēn*, la pensée. Celui qui est *sōfrōn* a toute sa tête. Les Grecs l'opposaient à l'*afrōn*, l'insensé, et parfois au tout-petit. À Athènes, le mot a pris un sens plus précis : celui qui a des désirs mesurés et qui les tient.
+L'adjectif (*sōfrōn* / σώφρων) réunit deux mots : *sōs*, « sain, intact », et *frēn*, la pensée. Celui qui est *sōfrōn* a toute sa tête. Les Grecs l'opposaient à l'*afrōn*, l'insensé, et parfois au tout-petit. À [[Athenai|Athēnai]], le mot a pris un sens plus précis : celui qui a des désirs mesurés et qui les tient.
 
 Ici, on le trouve seulement dans deux lettres, à [[Titos]] et à [[Timoteos|Timotheos]]. C'est chaque fois une qualité que l'on demande à quelqu'un. Celui qui surveille la communauté doit être « *sobre,* sōfrona, *ordonné, accueillant* » (*1 Timothée* 3:2). La lettre à [[Titos]] le demande aussi aux hommes âgés (*Tite* 2:2), puis aux jeunes femmes (*Tite* 2:5).
 

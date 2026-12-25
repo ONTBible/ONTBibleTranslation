@@ -12,9 +12,9 @@ Les disciples de la ville sortent tous avec les voyageurs, les femmes et les enf
 
 ### Escorter, équiper
 
-==Accompagner peut vouloir dire aussi fournir la route.== La lettre à Tite le demande pour [[Zenas|Zēnas]] et [[Apollos|Apollōs]] : « propempson *avec soin, pour que rien ne leur manque* » (*Tite* 3:13).
+==Accompagner peut vouloir dire aussi fournir la route.== La lettre à [[Titos]] le demande pour [[Zenas|Zēnas]] et [[Apollos|Apollōs]] : « propempson *avec soin, pour que rien ne leur manque* » (*Tite* 3:13).
 
-Quand [[Shaʾul-de-Tarsos|Shāʾūl]] annonce ses voyages, il compte sur ce geste. Il espère voir les Romains en passant, « *et par vous* propemfthēnai *là-bas* », vers l'Espagne (*Romains* 15:24). La phrase ne précise pas ce qu'il attend : des compagnons, des provisions, ou les deux.
+Quand [[Shaʾul-de-Tarsos|Shāʾūl]] annonce ses voyages, il compte sur ce geste. Il espère voir les Romains en passant, « *et par vous* propemfthēnai *là-bas* », vers [[Spania]] (*Romains* 15:24). La phrase ne précise pas ce qu'il attend : des compagnons, des provisions, ou les deux.
 
 ## D'où nous le savons
 

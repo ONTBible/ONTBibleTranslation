@@ -13,7 +13,7 @@ On peut avoir des oreilles et entendre avec peine. L'adverbe (*bareōs* / βαρ
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la cite à ses disciples, qui lui demandent pourquoi il parle en paraboles. [[Shaʾul-de-Tarsos|Shāʾūl]] la cite à [[Rome|Rōmē]], devant des [[Ioudaioi|Yəhūdīm]] qui se séparent sans être d'accord entre eux (*Actes* 28:27).
 
-L'hébreu dit la chose autrement. C'est un ordre donné au **nāvīʾ** : (*hakhbéd* / הַכְבֵּד), « alourdis », rends lourdes ses oreilles (*Ésaïe* 6:10). Le grec, lui, constate : ils ont entendu pesamment.
+L'hébreu dit la chose autrement. C'est un ordre donné au **nāvīʾ** : (*hakhbéd* / הַכְבֵּד), « alourdis », rends lourdes ses oreilles (*Ésaïe* 6:10). Le grec constate : ils ont entendu pesamment. C'était déjà le texte de la Septante, la traduction grecque de la Bible hébraïque.
 
 Chez les Grecs, « entendre *bareōs* » veut dire aussi entendre avec dégoût, mal prendre ce qu'on vous dit. L'oreille est-elle dure, ou fâchée ? L'image du verset porte plutôt vers la première lecture.
 

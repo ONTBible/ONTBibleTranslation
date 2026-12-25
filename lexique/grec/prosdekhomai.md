@@ -20,7 +20,7 @@ On peut recevoir aussi ce que personne ne voudrait. La lettre aux Hébreux rappe
 
 Le même verbe veut dire attendre. ==On est déjà prêt à recevoir ce qui n'est pas encore là.== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] veut ses disciples, lampes allumées, « *semblables à des hommes* prosdekhomenois *leur seigneur* », pour lui ouvrir dès qu'il frappera (*Luc* 12:36).
 
-À [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-le-tsaddiq|Shimʿōn]] est « **tsaddīq** *et pieux*, prosdekhomenos *la consolation* d'[[Yisraʾel|Yisřāʾél]] » (*Luc* 2:25). [[Yosef-de-Harimataia|Yōséf de Harimathaia]] attend le règne d'**ʾĔlohīm** (*Marc* 15:43).
+À [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] est « **tsaddīq** *et pieux*, prosdekhomenos *la consolation* d'[[Yisraʾel|Yisřāʾél]] » (*Luc* 2:25). [[Yosef-de-Harimataia|Yōséf de Harimathaia]] attend le règne d'**ʾĔlohīm** (*Marc* 15:43).
 
 L'attente n'est pas toujours bonne. Plus de quarante hommes veulent tuer [[Shaʾul-de-Tarsos|Shāʾūl]]. Son neveu prévient le tribun : ils sont prêts, « prosdekhomenoi *la promesse qui viendra de toi* » (*Actes* 23:21).
 

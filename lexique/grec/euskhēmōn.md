@@ -12,7 +12,7 @@
 
 ### Belle allure
 
-Un corps qui se tient bien, un geste gracieux : le grec les dit (*euskhēmōn* / εὐσχήμων), de *eu*, « bien », et *skhēma*, « allure ». De là, le mot passe à ce qui convient. [[Shaʾul-de-Tarsos|Shāʾūl]] donne un conseil sur le mariage, non pour tendre un piège, « *mais en vue de ce qui est* euskhēmon » (*1 Corinthiens* 7:35).
+Un corps qui se tient bien, un geste gracieux : le grec les dit (*euskhēmōn* / εὐσχήμων), de *eu*, « bien », et *skhēma*, « allure ». De là, le mot passe à ce qui convient. [[Shaʾul-de-Tarsos|Shāʾūl]] donne un conseil sur le mariage, non pour jeter un lacet, « *mais en vue de ce qui est* euskhēmon » (*1 Corinthiens* 7:35).
 
 ### Une personne en vue
 

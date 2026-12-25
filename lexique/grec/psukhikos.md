@@ -16,7 +16,7 @@ L'adjectif (*psukhikos* / ψυχικός) dit ce qui tient de la *psukhē*, la v
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le dit aussi du corps que l'on met en terre, « *semé corps* psukhikon » (*1 Corinthiens* 15:44). Au verset suivant, il rappelle que **ʾĀdām** devint une *psukhē* vivante.
 
-*Jacques* parle d'une sagesse *psukhikē*, qui ne descend pas d'en haut (*Jacques* 3:15). *Jude* est le plus net : « psukhikoi, *n'ayant pas de* **řūaḥ** » (*Jude* 1:19).
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] parle d'une sagesse *psukhikē*, qui ne descend pas d'en haut (*Jacques* 3:15). La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] est la plus nette : « psukhikoi, *n'ayant pas de* **řūaḥ** » (*Jude* 1:19).
 
 ## D'où nous le savons
 

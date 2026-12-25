@@ -15,7 +15,7 @@ De la vraie pourpre, et non une teinture qui l'imite. L'objet lui-même, et non 
 
 ### Ce que l'autre annonçait
 
-*Jean* aime ce mot. La manne était bien du pain, et les pères l'ont mangée au désert. Pourtant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle d'un autre pain, « *le pain du ciel,* l'alēthinos » (*Jean* 6:32). Il dit aussi : « *Je suis la vigne* alēthinē » (*Jean* 15:1). La première chose n'était pas fausse ; elle faisait signe vers la seconde.
+*Jean* aime ce mot. La manne était bien du pain, et les pères l'ont mangée au désert. Pourtant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle d'un autre pain, « *le pain du* **shāmayim**, l'alēthinos » (*Jean* 6:32). Il dit aussi : « *Je suis la vigne* alēthinē » (*Jean* 15:1). La première chose n'était pas fausse ; elle faisait signe vers la seconde.
 
 La lettre aux Hébreux parle dans le même sens de la tente « alēthinē, *que le Seigneur a dressée, et non un homme* » (*Hébreux* 8:2).
 

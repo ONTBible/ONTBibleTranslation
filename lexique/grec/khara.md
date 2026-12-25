@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-### Rodē oublie la porte
+### [[Rode|Rodē]] oublie la porte
 
 On frappe, la nuit. La servante [[Rode|Rodē]] va voir et reconnaît la voix de [[Kefaʾ|Kéfāʾ]], qu'on croyait en prison : « *dans sa* kharas, *elle n'ouvrit pas le portail, mais elle rentra en courant* » (*Actes* 12:14). La joie, (*khara* / χαρά), l'a fait courir et lui a fait oublier l'essentiel.
 

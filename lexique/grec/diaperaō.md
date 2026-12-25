@@ -10,7 +10,7 @@
 
 « *Et montant dans une barque, il* dieperasen *et vint dans sa propre ville* » (*Matthieu* 9:1). Le verbe (*diaperaō* / διαπεράω) veut dire passer de l'autre côté : d'un cours d'eau, d'une ville, d'une vie entière. Chez les Grecs, il se dit même de la lance qui transperce une jambe.
 
-Cinq emplois sur six sont des traversées en bateau. Quatre se font sur la mer de [[Galil|Gālīl]] ; la cinquième est celle d'un navire qui va vers la Phénicie, et [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons y montent (*Actes* 21:2).
+Cinq emplois sur six sont des traversées en bateau. Quatre se font sur la mer de [[Galil|Gālīl]] ; la cinquième est celle d'un navire qui va vers la [[Foinike|Foinikē]], et [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons y montent (*Actes* 21:2).
 
 ### Le passage impossible
 

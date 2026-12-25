@@ -15,7 +15,7 @@ Un chef place un homme à un poste, ou le met sous les ordres d'un autre : c'est
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, sept des quatorze emplois comparés rendent (*tsāwāh* / צָוָה | *prostassō* / προστάσσω), « commander ».
 
-À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour le temps lui-même : **ʾĔlohīm** a fixé aux nations « *des moments* prostetagmenous *et les bornes de leur demeure* » (*Actes* 17:26).
+À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour le temps lui-même : **ʾĔlohīm** a fixé aux **gōyim** « *des moments* prostetagmenous *et les bornes de leur demeure* » (*Actes* 17:26).
 
 ## D'où nous le savons
 

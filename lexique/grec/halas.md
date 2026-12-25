@@ -13,7 +13,7 @@ C'est le sel : (*halas* / ἅλας) est le nom récent de ce que l'ancien grec 
 
 « *Vous êtes* l'halas *de* l'**ʾèřèts** », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à ses disciples (*Matthieu* 5:13). Il ne précise pas à quel usage du sel il pense. La suite regarde seulement ce qui arrive s'il perd son goût : il n'est plus bon qu'à être jeté dehors et foulé aux pieds. *Marc* 9:50 et *Luc* 14:34 demandent aussi avec quoi on pourrait l'assaisonner.
 
-Les Grecs parlaient aussi du sel d'une conversation, comme nous disons d'une histoire qu'elle « manque de sel ». La lettre aux Colossiens l'entend ainsi : « *que votre parole soit toujours avec faveur, assaisonnée* d'halas, *pour savoir comment il vous faut répondre à chacun* » (*Colossiens* 4:6).
+Les Grecs parlaient aussi du sel d'une conversation, comme nous disons d'une histoire qu'elle « manque de sel ». La lettre aux Colossiens l'entend ainsi : « *que votre parole soit toujours avec faveur, assaisonnée* d'halati, *pour savoir comment il vous faut répondre à chacun* » (*Colossiens* 4:6).
 
 ## D'où nous le savons
 

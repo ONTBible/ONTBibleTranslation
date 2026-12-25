@@ -11,7 +11,7 @@
 
 Une plaie qui ronge et qui gagne la chair autour d'elle : c'est la (*gangraina* / γάγγραινα), notre « gangrène ». On rapproche le mot, sans certitude, d'un verbe qui veut dire « ronger ».
 
-La deuxième lettre à [[Timoteos|Timotheos]] parle de deux hommes qui disent que la résurrection a déjà eu lieu. « *Leur parole aura pâture, comme une* gangraina » (*2 Timothée* 2:17). Le grec dit bien « pâture », *nomē*, le mot de *Jean* 10:9 pour ce que trouvent les brebis : ==le mal mange de proche en proche==.
+La deuxième lettre à [[Timoteos|Timotheos]] parle de deux hommes, [[Humenaios]] et [[Filetos|Filētos]], qui disent que la résurrection a déjà eu lieu. « *Leur parole aura pâture, comme une* gangraina » (*2 Timothée* 2:17). Le grec dit bien « pâture », *nomē*, le mot de *Jean* 10:9 pour ce que trouvent les brebis : ==le mal mange de proche en proche==.
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un petit mot glissé près du début de la phrase : (*dēpou* / δήπου). Il dit « bien sûr », « nous le savons ». Celui qui l'emploie ne prouve rien : il compte sur l'accord de l'autre. Chez les poètes et les Athéniens, il introduit aussi une question dont on attend déjà la réponse.
+Un petit mot glissé près du début de la phrase : (*dēpou* / δήπου). Il dit « bien sûr », « nous le savons ». Celui qui l'emploie ne prouve rien : il compte sur l'accord de l'autre. Chez les poètes et à [[Athenai|Athēnai]], il introduit aussi une question dont on attend déjà la réponse.
 
 La lettre aux Hébreux s'en sert une seule fois : « *Car ce n'est* dēpou *pas de* **malʾākhīm** *qu'il se saisit, mais c'est de la* **zèřaʿ** d'[[ʾAvraham|ʾAvřāhām]] *qu'il se saisit* » (*Hébreux* 2:16). Certaines éditions l'écrivent en deux mots, *dē pou*.
 

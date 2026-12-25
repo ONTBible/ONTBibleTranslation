@@ -12,9 +12,9 @@
 
 Le mot est long parce qu'il contient deux fois la même affaire : *horkos*, le serment, et *omnumi*, jurer. L'(*horkōmosia* / ὁρκωμοσία) est ==l'acte de jurer, la parole donnée sous serment==.
 
-Les quatre emplois tiennent dans un seul chapitre, *Hébreux* 7, qui compare deux sortes de **kohén**. Les uns « *sont devenus* **kohănīm** *sans* horkōmosia » (*Hébreux* 7:20). L'autre l'est devenu avec une *horkōmosia*, « *par celui qui lui dit :* **YHWH** *a juré, et il ne le regrettera pas : tu es* **kohén** *pour l'âge* » (*Hébreux* 7:21). La phrase citée vient de *Psaumes* 110:4.
+Les quatre emplois tiennent dans un seul chapitre, *Hébreux* 7, qui compare deux sortes de **kohén**. Les uns « *sont devenus* **kohănīm** *sans* horkōmosias » (*Hébreux* 7:20). L'autre l'est devenu avec une *horkōmosia*, « *par celui qui lui dit :* **YHWH** *a juré, et il ne le regrettera pas : tu es* **kohén** *pour l'âge* » (*Hébreux* 7:21). La phrase citée vient de *Psaumes* 110:4.
 
-Le chapitre se ferme sur la même opposition : la *Tōřāh* établit des hommes qui ont une faiblesse, « *la parole de* l'horkōmosia, *venue après la* Tōřāh, *un fils accompli pour l'âge* » (*Hébreux* 7:28).
+Le chapitre se ferme sur la même opposition : la *Tōřāh* établit des hommes qui ont une faiblesse, « *la parole de* l'horkōmosias, *venue après la* Tōřāh, *un fils accompli pour l'âge* » (*Hébreux* 7:28).
 
 ## D'où nous le savons
 

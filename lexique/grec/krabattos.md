@@ -11,7 +11,7 @@
 
 ### Un lit léger
 
-Une paillasse, un lit de camp qu'un homme peut porter seul : c'est le (*krabattos* / κράβαττος). Le mot n'est pas du beau grec : on le dit venu de Macédoine, et les amateurs de bon style le condamnaient. Le latin a le même mot, *grabatus*, et nous « grabat ».
+Une paillasse, un lit de camp qu'un homme peut porter seul : c'est le (*krabattos* / κράβαττος). Le mot n'est pas du beau grec : on le dit venu de [[Makedonia]], et les amateurs de bon style le condamnaient. Le latin a le même mot, *grabatus*, et nous « grabat ».
 
 *Marc* l'emploie sans gêne. Quatre hommes portent un paralysé ; la foule bloque la porte ; ils ouvrent le toit et « *descendent le* krabatton *où le paralysé était couché* » (*Marc* 2:4). *Luc* raconte la même scène avec d'autres mots, *klinē* et *klinidion*, « lit » et « petit lit » (*Luc* 5:18-19).
 
@@ -23,7 +23,7 @@ Chez *Jean*, le lit fait aussitôt une affaire. C'est le *shabbāth*, et on dit 
 
 ### Dans la rue
 
-À [[Yerushalayim|Yəřūshālayim]], on sort les malades sur les places, « *sur des petits lits et des* krabattōn », pour que l'ombre de [[Kefaʾ|Kéfāʾ]], au moins, en couvre l'un ou l'autre (*Actes* 5:15). Plus tard, [[Kefaʾ|Kéfāʾ]] trouve un homme couché depuis huit ans « *sur un* krabattou » (*Actes* 9:33). Il lui dit de se lever et de faire son lit lui-même.
+À [[Yerushalayim|Yəřūshālayim]], on sort les malades sur les places, « *sur des petits lits et des* krabattōn », pour que l'ombre de [[Kefaʾ|Kéfāʾ]], au moins, en couvre l'un ou l'autre (*Actes* 5:15). Plus tard, [[Kefaʾ|Kéfāʾ]] trouve [[Aineas]], couché depuis huit ans « *sur un* krabattou » (*Actes* 9:33). Il lui dit de se lever et de faire son lit lui-même.
 
 ## D'où nous le savons
 

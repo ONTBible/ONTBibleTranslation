@@ -23,7 +23,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, un seul verbe s
 
 ### Ce qui sort sans avoir de pieds
 
-Un décret sort de chez César (*Luc* 2:1). Une nouvelle sort dans tout un pays (*Matthieu* 9:26). Dans la foule, une femme touche un vêtement, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sent « *la puissance* exelthousan *de lui* » (*Marc* 5:30).
+Un décret sort de chez le *Kaisar* (*Luc* 2:1). Une nouvelle sort dans tout un pays (*Matthieu* 9:26). Dans la foule, une femme touche un vêtement, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sent « *la puissance* exelthousan *de lui* » (*Marc* 5:30).
 
 Une **řūaḥ** impure sort elle aussi, sur un ordre : « *Tais-toi, et* exelthe *de lui* » (*Marc* 1:25). À [[Filippoi]], [[Shaʾul-de-Tarsos|Shāʾūl]] en chasse une d'une servante dont les maîtres tiraient profit. La **řūaḥ** sort sur l'heure ; les maîtres voient alors « *que l'espoir de leur gain* exēlthen » (*Actes* 16:19). ==Le même verbe sert pour les deux départs==, à une phrase de distance.
 

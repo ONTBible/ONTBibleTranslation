@@ -17,9 +17,11 @@ Dans la Septante, sur 38 emplois comparés, 34 rendent la même racine hébraïq
 
 On peut mesurer ainsi autre chose qu'un chemin. À un scribe qui a bien répondu, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Tu n'es pas* makran *du règne* d'**ʾĔlohīm** » (*Marc* 12:34).
 
+Le mot finit par désigner des gens. Aux Éphésiens, on écrit : « *vous qui autrefois étiez* makran, *vous êtes devenus proches* » (*Éphésiens* 2:13). Derrière ces mots, on peut entendre [[Yeshaʿyahu|Yəshaʿyāhū]] : « **Shālōm**, **shālōm** *au lointain et au proche* » (*Ésaïe* 57:19).
+
 ## D'où nous le savons
 
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 3 fois.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 10 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet [MACULA](https://github.com/Clear-Bible/macula-hebrew). Cet alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 

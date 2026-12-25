@@ -14,13 +14,13 @@ Quelqu'un était assis, couché ou tombé, et le voilà debout. C'est (*anastasi
 
 La Septante, la traduction grecque de la Bible hébraïque, l'a très peu : trois emplois comparés. L'un d'eux rend *qīmāh*, le fait de se lever (*Lamentations* 3:63).
 
-[[Shimʿon-le-tsaddiq|Shimʿōn]] garde ce sens simple. Il a pris l'enfant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans ses bras, et il dit : « *Celui-ci est là pour la chute et* l'anastasis *de beaucoup en* [[Yisraʾel|Yisřāʾél]] » (*Luc* 2:34). Les mêmes tombent-ils avant de se relever, ou s'agit-il de deux groupes ? La phrase ne le dit pas.
+[[Shimʿon-qui-attend-au-Temple|Shimʿōn]] garde ce sens simple. Il a pris l'enfant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans ses bras, et il dit : « *Celui-ci est là pour la chute et* l'anastasis *de beaucoup en* [[Yisraʾel|Yisřāʾél]] » (*Luc* 2:34). Les mêmes tombent-ils avant de se relever, ou s'agit-il de deux groupes ? La phrase ne le dit pas.
 
 ### Se lever d'entre les morts
 
 Presque partout ailleurs, ceux qui se lèvent sont des morts. « Résurrection » rend bien l'idée, mais on n'y entend plus ==un corps qui se remet debout==.
 
-La chose est discutée. Des Sadducéens viennent trouver [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *disant qu'il n'y a pas* d'anastasis » (*Matthieu* 22:23). À [[Athenai|Athēnai]], au mot d'« anastasis *des morts* », les uns se moquent, les autres remettent la discussion à plus tard (*Actes* 17:32).
+La chose est discutée. Des [[Saddoukaioi]] viennent trouver [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *disant qu'il n'y a pas* d'anastasis » (*Matthieu* 22:23). À [[Athenai|Athēnai]], au mot d'« anastasis *des morts* », les uns se moquent, les autres remettent la discussion à plus tard (*Actes* 17:32).
 
 [[Martaʾ|Māřthāʾ]], elle, l'attend pour le dernier jour. Son frère vient de mourir. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui répond au présent : « *Je suis* l'anastasis *et la vie* » (*Jean* 11:25).
 

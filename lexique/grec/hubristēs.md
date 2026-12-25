@@ -15,7 +15,7 @@ L'(*hubristēs* / ὑβριστής) est l'homme de l'*hubris* : il humilie les 
 
 Dans une liste de la lettre aux Romains, les *hubristai* viennent juste avant les orgueilleux et les vantards (*Romains* 1:30). Les trois mots se touchent : l'un blesse, les autres se haussent ou se vantent.
 
-L'autre emploi est un aveu. Dans la première lettre à [[Timoteos|Timotheos]], [[Shaʾul-de-Tarsos|Shāʾūl]] dit de lui-même : « *moi qui étais auparavant insulteur, persécuteur et* hubristēs ; *mais il m'a été fait miséricorde* » (*1 Timothée* 1:13).
+L'autre emploi est un aveu. Dans la première lettre à [[Timoteos|Timotheos]], [[Shaʾul-de-Tarsos|Shāʾūl]] dit de lui-même : « *moi qui étais auparavant insulteur, persécuteur et* hubristēn ; *mais il m'a été fait miséricorde* » (*1 Timothée* 1:13).
 
 ## D'où nous le savons
 

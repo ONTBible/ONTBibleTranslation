@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-[[Kefaʾ|Kéfāʾ]] veut un chiffre : « *Seigneur,* posakis *mon frère manquera-t-il la cible envers moi, et lui pardonnerai-je ? Jusqu'à sept fois ?* » (*Matthieu* 18:21). (*posakis* / ποσάκις) demande « combien de fois ? ». Il vient de *posos*, « combien ». La réponse de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] garde un nombre, mais beaucoup plus grand : « *jusqu'à soixante-dix fois sept* » (*Matthieu* 18:22).
+[[Kefaʾ|Kéfāʾ]] veut un chiffre : « *Seigneur,* posakis *mon frère manquera-t-il la cible envers moi, et lui pardonnerai-je ? Jusqu'à sept fois ?* » (*Matthieu* 18:21). (*posakis* / ποσάκις) demande « combien de fois ? ». Il vient de *posos*, « combien ». La réponse de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] garde un nombre, mais beaucoup plus grand : « *jusqu'à soixante-dix fois sept* » (*Matthieu* 18:22). On peut lire aussi soixante-dix-sept fois.
 
 Les deux autres emplois n'attendent pas de réponse. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'adresse à la ville : « [[Yerushalayim|Yəřūshālayim]], [[Yerushalayim|Yəřūshālayim]] […] posakis *ai-je voulu rassembler tes enfants, comme une poule rassemble ses petits sous ses ailes, et vous n'avez pas voulu ?* » (*Matthieu* 23:37 ; de même *Luc* 13:34). ==La question est devenue une plainte.==
 

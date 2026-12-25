@@ -14,7 +14,7 @@ Deux lettres très proches l'une de l'autre, *2 Pierre* et *Jude*, en ont quatre
 
 Puis elles y destinent des hommes, presque dans les mêmes termes : « *à qui le* zofos *de l'obscurité est gardé* » (*2 Pierre* 2:17). Le grec empile là deux noms de l'ombre.
 
-Le cinquième emploi est dans la lettre aux Hébreux. Elle énumère ce dont ils ne se sont pas approchés : un feu qui brûle, la nuée sombre, le *zofos*, la tempête (*Hébreux* 12:18).
+Le cinquième emploi est dans la lettre aux Hébreux. Elle énumère ce dont ils ne se sont pas approchés : un feu qui brûle, l'obscurité, le *zofos*, la tempête (*Hébreux* 12:18).
 
 ## D'où nous le savons
 

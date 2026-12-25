@@ -12,7 +12,7 @@ Une femme a vu beaucoup de médecins. Elle a dépensé tout ce qu'elle avait, «
 
 ### Surtout pour dire que non
 
-Sur quinze emplois, huit portent une négation. [[Pilatos]] voit « *que cela* n'ōfelei *en rien* », et il se lave les mains (*Matthieu* 27:24). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *c'est la* **řūaḥ** *qui fait vivre, la* **bāsāř** n'ōfelei *en rien* » (*Jean* 6:63).
+Sur quinze emplois, huit portent une négation. [[Pilatos]] voit « *que cela* n'ōfelei *en rien* », et il se lave les mains (*Matthieu* 27:24). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *c'est la* **řūaḥ** *qui fait vivre, le* **bāsāř** n'ōfelei *en rien* » (*Jean* 6:63).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] distribue en pensée tous ses biens, livre son corps, et conclut : « *si je n'ai pas d'amour, je* n'ōfeloumai *en rien* » (*1 Corinthiens* 13:3).
 

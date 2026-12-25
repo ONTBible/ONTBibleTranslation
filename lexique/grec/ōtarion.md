@@ -11,9 +11,9 @@
 
 Le mot (*ōtarion* / ὠτάριον) est fait sur *ous*, l'oreille, avec une terminaison qui rapetisse : « petite oreille ». Les Grecs l'ont donné aussi à l'anse d'un vase, et à un coquillage, l'ormeau.
 
-Il vient deux fois, pour la même blessure, au moment où l'on arrête [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Marc ne nomme personne : l'un de ceux qui étaient là tire l'épée, frappe le serviteur du **kohén gādōl** « *et lui enleva* l'ōtarion » (*Marc* 14:47).
+Il vient deux fois, pour la même blessure, au moment où l'on arrête [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. *Marc* ne nomme personne : l'un de ceux qui étaient là tire l'épée, frappe le serviteur du **kohén gādōl** « *et lui enleva* l'ōtarion » (*Marc* 14:47).
 
-Jean donne les deux noms et le côté. [[Kefaʾ|Kéfāʾ]] frappe, et il « *lui trancha* l'ōtarion *droit ; le nom du serviteur était* [[Malkhos]] » (*Jean* 18:10).
+*Jean* donne les deux noms et le côté. [[Kefaʾ|Kéfāʾ]] frappe, et il « *lui trancha* l'ōtarion *droit ; le nom du serviteur était* [[Malkhos]] » (*Jean* 18:10).
 
 Est-ce seulement un morceau de l'oreille ? Le mot seul ne le dit pas. Il est voisin d'*ōtion*, autre diminutif, qui désigne d'ordinaire l'oreille entière.
 

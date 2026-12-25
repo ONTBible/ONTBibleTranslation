@@ -10,7 +10,7 @@
 
 « Folie », traduit-on d'ordinaire. La (*mōria* / μωρία) est plutôt la sottise, du mot *mōros*, sot. Les Grecs en accusaient quelqu'un comme d'une faute.
 
-Le mot n'a que cinq emplois, tous dans les trois premiers chapitres d'une même lettre. [[Shaʾul-de-Tarsos|Shāʾūl]] y annonce un Oint cloué sur un poteau : « *pour les* [[Ioudaioi|Yəhūdīm]] *un piège, pour les* **gōyim** *une* mōrian » (*1 Corinthiens* 1:23). Il reprend leur mot à son compte : c'est « *par la* mōrias *de l'annonce* » qu'il a plu à **ʾĔlohīm** de sauver ceux qui font confiance (*1 Corinthiens* 1:21).
+Le mot n'a que cinq emplois, tous dans les trois premiers chapitres d'une même lettre. [[Shaʾul-de-Tarsos|Shāʾūl]] y annonce un Oint mis en croix : « *pour les* [[Ioudaioi|Yəhūdīm]] *un piège, pour les* **gōyim** *une* mōrian » (*1 Corinthiens* 1:23). Il reprend leur mot à son compte : c'est « *par la* mōrias *de l'annonce* » qu'il a plu à **ʾĔlohīm** de sauver ceux qui font confiance (*1 Corinthiens* 1:21).
 
 Deux chapitres plus loin, le jugement est retourné : « *la sagesse de ce monde est* mōria *auprès* d'**ʾĔlohīm** » (*1 Corinthiens* 3:19).
 

@@ -14,7 +14,7 @@ Un homme détache son bœuf ou son âne de la mangeoire, puis, « apagagōn »
 
 ### Le mot de l'arrestation
 
-À Athènes, c'était aussi un terme de droit : saisir quelqu'un et le conduire devant le magistrat, ou en prison. Les récits de la dernière nuit s'en servent ainsi. Celui qui livre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a prévenu : « *Saisissez-le et* apagete *sous bonne garde* » (*Marc* 14:44). On l'emmène chez le **kohén gādōl** (*Matthieu* 26:57), puis « *pour le mettre en croix* » (*Matthieu* 27:31). Le mot peut aussi se passer de liens : les Corinthiens, quand ils étaient des **gōyim**, étaient *apagomenoi* vers les idoles muettes, comme on les y menait (*1 Corinthiens* 12:2).
+À [[Athenai|Athēnai]], c'était aussi un terme de droit : saisir quelqu'un et le conduire devant le magistrat, ou en prison. Les récits de la dernière nuit s'en servent ainsi. Celui qui livre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a prévenu : « *Saisissez-le et* apagete *sous bonne garde* » (*Marc* 14:44). On l'emmène chez le **kohén gādōl** (*Matthieu* 26:57), puis « *pour le mettre en croix* » (*Matthieu* 27:31). Le mot peut aussi se passer de liens : les Corinthiens, quand ils étaient des **gōyim**, étaient *apagomenoi* vers les idoles muettes, comme on les y menait (*1 Corinthiens* 12:2).
 
 ### Une route qui emmène
 

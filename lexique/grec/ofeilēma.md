@@ -8,7 +8,7 @@
 
 « *Remets-nous nos* ofeilēmata, *comme nous aussi avons remis à nos débiteurs* » (*Matthieu* 6:12). Un (*ofeilēma* / ὀφείλημα) est ce qui est dû, la chose même qu'il faut rendre. En grec, c'est un mot de prêt et de remboursement.
 
-Dans la prière, il désigne les torts. La même demande, chez [[Loukas|Loukas]], dit d'ailleurs « *nos manquements* » (*Luc* 11:4), puis garde l'image de la dette pour ceux qui nous doivent. L'araméen explique sans doute ce passage de l'un à l'autre : son mot *ḥōvāʾ* dit à la fois la dette et la faute.
+Dans la prière, il désigne les torts. La même demande, chez [[Loukas|Lūqās]], dit d'ailleurs « *nos manquements* » (*Luc* 11:4), puis garde l'image de la dette pour ceux qui nous doivent. L'araméen explique sans doute ce passage de l'un à l'autre : son mot *ḥōvāʾ* dit à la fois la dette et la faute.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] revient au sens du travail payé : « *À celui qui travaille, le salaire n'est pas compté selon la faveur, mais selon* l'ofeilēma » (*Romains* 4:4).
 

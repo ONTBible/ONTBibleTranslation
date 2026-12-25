@@ -10,9 +10,9 @@
 
 ## Ce que le mot dit
 
-Une pierre laisse passer la lumière : c'est d'abord cela, l'(*hualos* / ὕαλος), une sorte de cristal de roche. Les Éthiopiens, dit-on, y enfermaient leurs momies. On en taillait aussi une lentille pour allumer du feu au soleil. Plus tard, le nom est passé au verre que l'on fabrique.
+Une pierre laisse passer la lumière : c'est d'abord cela, l'(*hualos* / ὕαλος), une sorte de cristal de roche. Les gens de [[Koush|Kūsh]], dit-on, y enfermaient leurs momies. On en taillait aussi une lentille pour allumer du feu au soleil. Plus tard, le nom est passé au verre que l'on fabrique.
 
-L'Apocalypse l'emploie pour décrire une ville, et elle réunit deux matières qui ne vont pas ensemble : « *la ville était d'or pur, semblable à de l'*hualos *pur* » (*Apocalypse* 21:18). Trois versets plus loin, la grande rue est « *d'or pur, comme de l'*hualos *transparent* » (*Apocalypse* 21:21). ==L'or arrête le regard, et celui-ci le laisse passer.==
+L'Apocalypse l'emploie pour décrire une ville, et elle réunit deux matières qui ne vont pas ensemble : « *la ville était d'or pur, semblable à de l'*hualō *pur* » (*Apocalypse* 21:18). Trois versets plus loin, la grande rue est « *d'or pur, comme de l'*hualos *transparent* » (*Apocalypse* 21:21). ==L'or arrête le regard, et celui-ci le laisse passer.==
 
 Le livre de [[ʾIyyov|ʾIyyōv]] mettait déjà les deux côte à côte : ni l'or ni le verre n'égalent la **ḥokhmāh** (*Job* 28:17).
 

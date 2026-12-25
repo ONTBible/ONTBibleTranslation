@@ -12,7 +12,7 @@ Une bête morte étouffée, dont on va manger la viande : elle est (*pniktos* / 
 
 Il paraît trois fois, toujours dans la même liste. Des **gōyim** se tournent vers **ʾĔlohīm**. Que faut-il leur demander ? [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] propose de leur écrire de s'abstenir « *des souillures des idoles, de la* porneia, *du* pniktou *et du sang* » (*Actes* 15:20). La *porneia* est un mot large : la prostitution, et toute union sexuelle tenue pour interdite. La lettre envoyée reprend ces quatre points (15:29), et on les rappelle plus tard à [[Shaʾul-de-Tarsos|Shāʾūl]] (21:25).
 
-Le *pnikton* voisine avec le sang. La *Tōřāh* demande à celui qui prend une bête à la chasse d'en verser le sang et de le couvrir de poussière, car « *la* **nèfèsh** *de toute* **bāsāř**, *c'est son sang* » (*Lévitique* 17:13-14). La règle vaut aussi pour l'étranger qui séjourne en [[Yisraʾel|Yisřāʾél]].
+Le *pnikton* voisine avec le sang. La *Tōřāh* demande à celui qui prend une bête à la chasse d'en verser le sang et de le couvrir de poussière, car « *la* **nèfèsh** *de tout* **bāsāř**, *c'est son sang* » (*Lévitique* 17:13-14). La règle vaut aussi pour l'étranger qui séjourne en [[Yisraʾel|Yisřāʾél]].
 
 ## D'où nous le savons
 

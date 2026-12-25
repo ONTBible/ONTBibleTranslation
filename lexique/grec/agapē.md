@@ -26,7 +26,7 @@ Une autre lettre écrit : « *Qui n'aime pas n'a pas connu* **ʾĔlohīm**, *ca
 
 ### De qui, envers qui
 
-« L'agapē d'**ʾĔlohīm** » peut vouloir dire celle qu'il porte ou celle qu'on lui porte. Quand elle « *a été versée dans nos* **lév** » (*Romains* 5:5), on entend d'ordinaire la sienne. Quand on reproche aux *Farisaioi* de la négliger (*Luc* 11:42), les deux sens se tiennent.
+« L'agapē d'**ʾĔlohīm** » peut vouloir dire celle qu'il porte ou celle qu'on lui porte. Quand elle « *a été versée dans nos* **lév** » (*Romains* 5:5), on entend d'ordinaire la sienne. Quand on reproche aux [[Farisaioi|Pəřūshīm]] de la négliger (*Luc* 11:42), les deux sens se tiennent.
 
 Au pluriel, le mot désigne une fois tout autre chose : des repas pris en commun. Des intrus y festoient sans gêne, « *dans vos* agapai » (*Jude* 1:12). Le français en a gardé « des agapes ».
 

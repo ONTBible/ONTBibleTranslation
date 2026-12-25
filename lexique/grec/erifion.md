@@ -11,7 +11,7 @@
 
 Le fils de l'homme séparera les **gōyim** comme un berger trie son troupeau. « *Il placera les brebis à sa droite, et les* erifia *à sa gauche* » (*Matthieu* 25:33).
 
-(*Erifion* / ἐρίφιον) est un diminutif d'*erifos*, le chevreau : mot à mot, un petit chevreau. Le verset d'avant disait *erifōn*, et celui-ci dit *erifia* pour les mêmes bêtes. Aucune différence de sens ne se voit entre les deux. Les traductions disent d'ordinaire « les boucs », qui fait penser à de vieux mâles ; le grec nomme des jeunes.
+(*Erifion* / ἐρίφιον) est un diminutif d'*erifos*, le chevreau : mot à mot, un petit chevreau. Le verset d'avant disait *erifōn*, et celui-ci dit *erifia* pour les mêmes bêtes. Aucune différence de sens ne se voit entre les deux. Des traductions disent « les boucs », ce qui fait penser à de vieux mâles ; le grec nomme des jeunes.
 
 ## D'où nous le savons
 

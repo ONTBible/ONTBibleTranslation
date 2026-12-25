@@ -22,7 +22,7 @@ La Septante, la traduction grecque de la Bible hébraïque, garde rarement *amē
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] connaît l'usage des assemblées. Si tu parles sans qu'on te comprenne, dit-il, comment celui qui écoute « *dira-t-il l'*amēn *sur ton action de grâces, puisqu'il ne sait pas ce que tu dis ?* » (*1 Corinthiens* 14:16). On ne peut pas appuyer ce qu'on n'a pas compris.
 
-Dans ses lettres, le mot ferme aussi une louange : « *à lui la* **kāvōd** *pour les* **ʿōlām** *des* **ʿōlām** », puis vient *amēn* (*Galates* 1:5).
+Dans ses lettres, le mot ferme aussi une louange : « *à lui la* **kāvōd** *pour les âges des âges* », puis vient *amēn* (*Galates* 1:5).
 
 ### Placé en tête
 

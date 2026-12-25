@@ -10,7 +10,7 @@
 
 Des libations versées jusqu'à la dernière, un acte rendu valable parce qu'on l'a complété, un fruit qui a fini de mûrir : les Grecs disent (*teleioō* / τελειόω). Le verbe vient de *teleios*, « arrivé à son terme ». « Rendre parfait » fait penser à une chose sans défaut. Le grec regarde plutôt ==si elle est allée jusqu'au bout==.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle ainsi de sa tâche : « *Ma nourriture, c'est que je fasse la volonté de celui qui m'a envoyé et que je* teleiōsō *son œuvre* » (*Jean* 4:34). [[Shaʾul-de-Tarsos|Shāʾūl]] le dit d'une course à finir (*Actes* 20:24), et Luc de jours de fête arrivés à leur fin (*Luc* 2:43).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle ainsi de sa tâche : « *Ma nourriture, c'est que je fasse la volonté de celui qui m'a envoyé et que je* teleiōsō *son œuvre* » (*Jean* 4:34). [[Shaʾul-de-Tarsos|Shāʾūl]] le dit d'une course à finir (*Actes* 20:24), et *Luc* de jours de fête arrivés à leur fin (*Luc* 2:43).
 
 ### Quand il s'agit de quelqu'un
 

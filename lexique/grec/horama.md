@@ -21,7 +21,7 @@ Les onze autres emplois sont tous dans les *Actes*. La nuit, un homme de [[Maked
 
 ### L'hébreu derrière
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend d'abord (*ḥāzōn* / חָזוֹן | *horama* / ὅραμα), « vision », 6 fois sur 14, puis *marʾèh*, « ce qui paraît », 4 fois. Le livre de *Daniel* en donne plusieurs. *Marʾèh* vient du verbe *řāʾāh*, « voir », comme *horama* vient de *horaō*.
+Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend d'abord (*ḥāzōn* / חָזוֹן | *horama* / ὅραμα), « vision », 6 fois sur 14, puis *mařʾèh*, « ce qui paraît », 4 fois. Le livre de *Daniel* en donne plusieurs. *Mařʾèh* vient du verbe *řāʾāh*, « voir », comme *horama* vient de *horaō*.
 
 ## D'où nous le savons
 

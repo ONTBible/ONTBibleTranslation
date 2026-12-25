@@ -11,7 +11,7 @@
 
 ### Ce que l'on fait d'ordinaire
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sort et va « *selon l'*ethos *au mont des Oliviers* » (*Luc* 22:39). Il en a l'habitude. L'(*ethos* / ἔθος) est ce que l'on refait sans avoir à le décider chaque fois. Les Grecs l'opposaient à ce que l'on tient de la nature.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sort et va « *selon l'*ethos *au* [[Mont-des-Oliviers|mont des Oliviers]] » (*Luc* 22:39). Il en a l'habitude. L'(*ethos* / ἔθος) est ce que l'on refait sans avoir à le décider chaque fois. Les Grecs l'opposaient à ce que l'on tient de la nature.
 
 Une personne a son *ethos*, bon ou mauvais. Certains délaissent les réunions, « *comme c'est l'*ethos *de quelques-uns* » (*Hébreux* 10:25).
 

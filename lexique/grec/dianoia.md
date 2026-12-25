@@ -14,7 +14,7 @@ La (*dianoia* / διάνοια) est la pensée : la faculté de comprendre, le c
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le vis-à-vis le plus fréquent est le **lév**, écrit *lév* ou *lévāv* : cinq emplois sur douze, (**lév** / לֵב | *dianoia* / διάνοια). ==Pour l'hébreu, on pense avec le== **lév**.
 
-Le grand commandement le laisse voir. *Deutéronome* 6:5 nomme trois choses : le *lévāv*, la **nèfèsh**, et le *məʾod*, un mot qui veut dire « beaucoup ». *Matthieu* 22:37 donne le **lév**, la **nèfèsh** « *et toute ta* dianoia ». *Marc* 12:30 en a quatre, avec la force à la fin.
+Le grand commandement le laisse voir. *Deutéronome* 6:5 nomme trois choses : le *lévāv*, la **nèfèsh**, et le *məʾod*, un mot qui veut dire « beaucoup ». *Matthieu* 22:37 donne le **lév**, la **nèfèsh** et la *dianoia*. *Marc* 12:30 en a quatre, avec la force à la fin.
 
 De même pour la **bəřīth** annoncée : « *mettant mes lois dans leur* dianoian, *et sur leurs* **lév** *je les écrirai* » (*Hébreux* 8:10). L'hébreu de *Jérémie* 31:33 dit d'abord « au-dedans d'eux ».
 

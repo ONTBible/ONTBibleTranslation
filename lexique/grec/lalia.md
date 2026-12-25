@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Des gens s'approchent de [[Kefaʾ|Kéfāʾ]] : « *Toi aussi, tu es vraiment des leurs, car ta* lalia *te rend reconnaissable* » (*Matthieu* 26:73). La (*lalia* / λαλιά), nom tiré de *laleō*, « parler », est ici la façon de parler. *Marc* précise ce qu'on y entend : « *tu es Galiléen, et ta* lalia *ressemble* » (*Marc* 14:70). ==C'est le parler d'une région.==
+Des gens s'approchent de [[Kefaʾ|Kéfāʾ]] : « *Toi aussi, tu es vraiment des leurs, car ta* lalia *te rend reconnaissable* » (*Matthieu* 26:73). La (*lalia* / λαλιά), nom tiré de *laleō*, « parler », est ici la façon de parler. *Marc* précise ce qu'on y entend : « *tu es de* [[Galil|Gālīl]], *et ta* lalia *ressemble* » (*Marc* 14:70). ==C'est le parler d'une région.==
 
 Chez les Grecs, c'est d'abord le bavardage, la causerie, la rumeur, puis la conversation et la façon de s'exprimer. Les gens de [[Shomron|Shoməřōn]] disent à [[La-Samaritaine|la femme du puits]] : « *Ce n'est plus à cause de ta* lalia *que nous faisons confiance* » (*Jean* 4:42). Ils ont entendu eux-mêmes. Le mot n'est pas forcément méprisant : il désigne ce qu'elle a raconté.
 

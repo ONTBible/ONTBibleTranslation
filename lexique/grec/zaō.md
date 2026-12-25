@@ -8,7 +8,7 @@
 
 ### Ne pas être mort
 
-Une petite fille est au plus mal. Son père, [[Yaʾir-chef-de-synagogue|Yāʾīř]], demande qu'on vienne poser les mains sur elle, « *afin qu'elle soit délivrée et* zēsē » (*Marc* 5:23). (*Zaō* / ζάω), c'est d'abord cela : vivre, être en vie. Le grec le dit des bêtes, des hommes, et même des plantes.
+Une petite fille est au plus mal. Son père, [[Yaʾir-chef-de-synagogue|Yāʾīř]], demande qu'on vienne poser les mains sur elle, « *afin qu'elle soit sauvée et* zēsē » (*Marc* 5:23). (*Zaō* / ζάω), c'est d'abord cela : vivre, être en vie. Le grec le dit des bêtes, des hommes, et même des plantes.
 
 Le verbe dit aussi passer sa vie. [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] était très âgée, « zēsasa *avec un mari sept ans* » (*Luc* 2:36).
 

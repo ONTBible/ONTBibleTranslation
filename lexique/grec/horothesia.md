@@ -13,7 +13,7 @@
 
 Poser une borne : l'(*horothesia* / ὁροθεσία) est faite de *horos*, la borne, et du verbe *tithēmi*, « poser ». C'est l'acte de fixer des limites. Au pluriel, ce sont les limites elles-mêmes.
 
-À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] dit d'**ʾĔlohīm** qu'il a fait habiter tout **gōy** humain sur toute la face de la **ʾèřèts**, « *ayant fixé des temps ordonnés et les* horothesiai *de leur habitation* » (*Actes* 17:26). « Fixer » est ici *horizō*, bâti lui aussi sur la borne : la phrase dit deux fois le même geste.
+À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] dit d'**ʾĔlohīm** qu'il a fait habiter tout **gōy** humain sur toute la face de l'**ʾèřèts**, « *ayant fixé des temps ordonnés et les* horothesias *de leur habitation* » (*Actes* 17:26). « Fixer » est ici *horizō*, bâti lui aussi sur la borne : la phrase dit deux fois le même geste.
 
 ## D'où nous le savons
 

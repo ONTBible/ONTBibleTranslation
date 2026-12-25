@@ -11,7 +11,7 @@
 
 Un auteur grec dit d'une population qu'elle est restée grecque (*eilikrinēs* / εἰλικρινής), sans mélange de barbares. D'autres le disent du feu, de l'eau, du plaisir : ==la chose seule, sans rien d'étranger dedans==. Même l'injustice peut être *eilikrinēs*, quand elle est totale. Le mot n'est donc pas toujours un compliment.
 
-On l'a parfois expliqué par la lumière du soleil, à laquelle on juge un objet. Les autres dictionnaires consultés ne reprennent pas cette origine, et elle reste incertaine.
+On l'a parfois expliqué par la lumière du soleil, à laquelle on juge un objet. Cette origine reste incertaine.
 
 Dans les lettres, il parle de personnes. [[Shaʾul-de-Tarsos|Shāʾūl]] demande pour les Philippiens que leur amour grandisse en connaissance et en discernement, « *afin que vous soyez* eilikrineis *et sans faux pas pour le jour de l'Oint* » (*Philippiens* 1:10). *2 Pierre* 3:1 veut réveiller chez les siens leur « eilikrinē *pensée* », une pensée sans mélange.
 

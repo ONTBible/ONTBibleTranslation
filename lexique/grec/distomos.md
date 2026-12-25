@@ -10,7 +10,7 @@
 
 Un fleuve se jette dans la mer par deux embouchures. Un chemin se divise en deux. Une grotte a deux entrées. Pour tout cela, le grec dit (*distomos* / δίστομος), « à deux bouches » : *dis*, deux fois, et *stoma*, la bouche.
 
-Une épée aussi peut être *distomos*. Elle coupe des deux côtés : la « bouche » de l'arme, c'est son tranchant. Le français « à deux tranchants » dit bien la chose, mais il perd la bouche. L'hébreu a la même image : l'épée d'[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] a deux tranchants (*Juges* 3:16), et le mot est celui de la bouche, *pèh*.
+Une épée aussi peut être *distomos*. Elle coupe des deux côtés : la « bouche » de l'arme, c'est son tranchant. Le français « à deux tranchants » dit bien la chose, mais il perd la bouche. L'hébreu a la même image : l'épée d'[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] a deux tranchants (*Juges* 3:16), et le mot est celui de la bouche, *pèh*. La Septante, la traduction grecque de la Bible hébraïque, y met justement *distomos*.
 
 Or les trois emplois du mot sont tout près de la parole. « *Car il est vivant, le* **dāvāř** d'**ʾĔlohīm**, *et agissant, et plus coupant que toute épée* distomon » (*Hébreux* 4:12). Dans la vision de l'Apocalypse, l'arme sort d'une bouche : « *de sa bouche sortait une épée* distomos, *acérée* » (*Apocalypse* 1:16). Celui qui la tient dicte ensuite une lettre pour [[Pergamos]] (*Apocalypse* 2:12).
 

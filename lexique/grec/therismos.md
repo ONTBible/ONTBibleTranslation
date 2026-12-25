@@ -24,7 +24,7 @@ Dans *Jean*, on compte encore quatre mois avant la moisson. [[Yeshuaʿ-de-Natsra
 
 ### La fin de l'âge
 
-Dans la parabole, le bon grain et l'ivraie poussent ensemble « *jusqu'au* therismos » (*Matthieu* 13:30). On ne trie qu'à ce moment. L'explication le dit en clair : « *le* therismos, *c'est la fin de l'âge* » (*Matthieu* 13:39). L'*Apocalypse* reprend la faucille : « *l'heure est venue de moissonner, car le* therismos *de* l'**ʾèřèts** *est desséché* » (*Apocalypse* 14:15).
+Dans la parabole, le bon grain et l'ivraie poussent ensemble « *jusqu'au* therismos » (*Matthieu* 13:30). On ne trie qu'à ce moment. L'explication le dit en clair : « *le* therismos, *c'est l'achèvement de l'âge* » (*Matthieu* 13:39). L'*Apocalypse* reprend la faucille : « *l'heure est venue de moissonner, car le* therismos *de* l'**ʾèřèts** *est desséché* » (*Apocalypse* 14:15).
 
 ## D'où nous le savons
 

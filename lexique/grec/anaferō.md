@@ -20,7 +20,7 @@ Le français « offrir » n'a pas cette hauteur. Elle s'entend quand on dit d'
 
 ### Porter une charge
 
-Le verbe dit aussi prendre un poids sur soi. « *Lui-même a porté nos manquements dans son corps sur le bois* » (*1 Pierre* 2:24). On peut comprendre qu'il les a portés, ou qu'il les a montés jusque-là. Derrière la phrase, on entend [[Yeshaʿyahu|Yəshaʿyāhū]], où le serviteur a « *porté le manquement d'un grand nombre* » (*Ésaïe* 53:12) ; l'hébreu y a *nāsāʾ*, « lever, porter ».
+Le verbe dit aussi prendre un poids sur soi. « *Lui-même a porté nos manquements dans son corps sur le bois* » (*1 Pierre* 2:24). On peut comprendre qu'il les a portés, ou qu'il les a montés jusque-là. Derrière la phrase, on entend [[Yeshaʿyahu|Yəshaʿyāhū]], où le serviteur a « *porté le manquement d'un grand nombre* » (*Ésaïe* 53:12) ; la Septante y emploie déjà ce verbe, et l'hébreu a *nāsāʾ*, « lever, porter ».
 
 ## D'où nous le savons
 

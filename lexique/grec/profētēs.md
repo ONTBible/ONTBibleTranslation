@@ -27,7 +27,7 @@ Le mot désigne d'abord ceux d'autrefois, par qui **ʾĔlohīm** a parlé : ains
 
 Il y en a de vivants. [[Yehudah-surnomme-Barsabbas|Yəhūdāh]] et [[Silas]], « *étant eux aussi* profētai », encouragent longuement les frères (*Actes* 15:32). Dans la liste de [[Shaʾul-de-Tarsos|Shāʾūl]], ils viennent en deuxième, après les **shəlīḥīm** (*1 Corinthiens* 12:28).
 
-Une fois, le mot va à un Crétois, cité contre les Crétois : « *l'un d'entre eux, leur propre* profētēs » (*Tite* 1:12).
+Une fois, le mot va à un homme de [[Krete|Krētē]], cité contre les gens de son île : « *l'un d'entre eux, leur propre* profētēs » (*Tite* 1:12).
 
 ### Chez lui
 

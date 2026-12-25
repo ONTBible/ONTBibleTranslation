@@ -12,7 +12,7 @@
 
 En grec, la (*porneia* / πορνεία) est d'abord la prostitution. Le mot s'élargit ensuite à toute union sexuelle tenue pour interdite. On le rend par « fornication », ou par « immoralité sexuelle ».
 
-À Corinthe, le cas est précis : un homme vit avec « *la femme de son père* », et [[Shaʾul-de-Tarsos|Shāʾūl]] appelle cela « *une* porneia *telle qu'il n'y en a pas même chez les* **gōyim** » (*1 Corinthiens* 5:1). Ailleurs, le mot reste ouvert. Une liste le pose à côté de l'adultère, comme une autre chose (*Matthieu* 15:19). Mais quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de renvoyer sa femme, « *hors le cas de* porneia » (*Matthieu* 5:32), un dictionnaire comprend l'adultère. Le verset ne précise pas.
+À [[Korinthos]], le cas est précis : un homme vit avec « *la femme de son père* », et [[Shaʾul-de-Tarsos|Shāʾūl]] appelle cela « *une* porneia *telle qu'il n'y en a pas même chez les* **gōyim** » (*1 Corinthiens* 5:1). Ailleurs, le mot reste ouvert. Une liste le pose à côté de l'adultère, comme une autre chose (*Matthieu* 15:19). Mais quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de renvoyer sa femme, « *hors le cas de* porneia » (*Matthieu* 5:32), un dictionnaire comprend l'adultère. Le verset ne précise pas.
 
 ### L'infidélité d'un peuple
 

@@ -10,7 +10,7 @@
 
 Quelqu'un parle bien, il flatte, et l'autre le croit. Cet autre est (*akakos* / ἄκακος). Le mot est fait d'*a-*, « sans », et de *kakos*, « mauvais » : il n'a pas de malice, et il ne la soupçonne pas chez autrui.
 
-C'est une qualité et un danger. [[Shaʾul-de-Tarsos|Shāʾūl]] avertit contre ceux qui, « *par de belles paroles et des éloges, trompent les cœurs des* akakoi » (*Romains* 16:18). Là, ce sont les gens sans méfiance.
+C'est une qualité et un danger. [[Shaʾul-de-Tarsos|Shāʾūl]] avertit contre ceux qui, « *par de belles paroles et des éloges, trompent les* **lév** *des* akakoi » (*Romains* 16:18). Là, ce sont les gens sans méfiance.
 
 La lettre aux Hébreux garde le côté clair. Elle décrit le **kohén gādōl** qu'il nous fallait : « *fidèle,* akakos, *sans souillure* » (*Hébreux* 7:26). ==Rien de mauvais en lui==, et aucune naïveté dans la phrase.
 

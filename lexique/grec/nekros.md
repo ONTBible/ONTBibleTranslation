@@ -13,7 +13,7 @@
 
 Chez les vieux auteurs grecs, le (*nekros* / νεκρός) est un cadavre d'homme, bien souvent celui d'un soldat : on conclut une trêve pour relever les siens. Plus tard, le mot devient aussi un adjectif, « mort ». Il se dit alors d'un poisson, d'une pierre, d'une mer.
 
-Dans les Actes, [[Eutukhos]] tombe du troisième étage, et on le relève *nekros* (*Actes* 20:9). [[Shaʾul-de-Tarsos|Shāʾūl]] l'étreint et dit que sa **nèfèsh** est en lui. À Naïn, celui qu'on portait en terre se redresse : « *Le* nekros *s'assit et se mit à parler* » (*Luc* 7:15).
+Dans les Actes, [[Eutukhos]] tombe du troisième étage, et on le relève *nekros* (*Actes* 20:9). [[Shaʾul-de-Tarsos|Shāʾūl]] l'étreint et dit que sa **nèfèsh** est en lui. À [[Nain]], celui qu'on portait en terre se redresse : « *Le* nekros *s'assit et se mit à parler* » (*Luc* 7:15).
 
 ### Le verbe de l'hébreu
 

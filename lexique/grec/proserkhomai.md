@@ -22,7 +22,7 @@ Un lépreux s'approche de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et se prosterne (*M
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, deux verbes se partagent l'essentiel des 39 emplois comparés : (*qāřav* / קָרַב | *proserkhomai* / προσέρχομαι), 17 fois, et (*nāgash* / נָגַשׁ | *proserkhomai* / προσέρχομαι), 14 fois. Les deux disent « s'approcher ».
 
-Le second dit aussi qui peut approcher, et qui ne le peut pas. Au [[Sinai|Sīnay]], « [[Mosheh|Moshèh]] *seul s'approchera de* **YHWH** ; *eux ne s'approcheront pas* » (*Exode* 24:2).
+Le second dit aussi qui peut approcher, et qui ne le peut pas. Au [[Sinai|Sīnay]], « [[Mosheh|Moshèh]] *seul s'approchera de* **YHWH** ; *eux ne s'approcheront pas* » (*Exode* 24:2). La Septante met là un autre verbe, *engizō*.
 
 ### Approchons-nous
 

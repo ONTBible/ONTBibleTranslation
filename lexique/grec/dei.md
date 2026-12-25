@@ -8,28 +8,40 @@
 
 ### Il faut
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quitte la [[Yehudah|Yəhūdāh]] pour la [[Galil|Gālīl]]. « *Il lui fallait passer par la* [[Shomron|Shoməřōn]] » (*Jean* 4:4). Le verbe est (*dei* / δεῖ), et au passé, comme ici, *edei*. Il n'a pas de « je » ni de « tu » : c'est toujours « il faut ». Le verset ne dit pas ce qui l'exige. Est-ce le chemin, ou autre chose ? La phrase laisse la place aux deux.
+[[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]] a grimpé dans un arbre pour voir passer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Celui-ci lève les yeux : « *Hâte-toi de descendre, car aujourd'hui* dei *que je reste dans ta maison* » (*Luc* 19:5). Le verbe est (*dei* / δεῖ), « il faut », et au passé *edei*. Il n'a pas de « je » ni de « tu » : c'est toujours « il ».
 
-### Il aurait fallu
+On le lit une centaine de fois, dont près de quarante dans *Luc* et les *Actes*. Il ne dit pas d'où vient la nécessité. Pour aller de [[Yehudah|Yəhūdāh]] en [[Galil|Gālīl]], « edei *qu'il passe par la* [[Shomron|Shoməřōn]] » (*Jean* 4:4). Est-ce le chemin, ou autre chose ? La phrase laisse la place aux deux.
 
-*Edei* peut servir de reproche, quand une chose due n'a pas été faite. Un maître a remis toute sa dette à un serviteur. Celui-ci ne remet rien à son compagnon. « *Ne fallait-il pas que toi aussi tu aies pitié de ton compagnon, comme moi j'ai eu pitié de toi ?* » (*Matthieu* 18:33).
+### Ce qu'on doit faire
 
-Mais c'est aussi le mot d'un père qui défend sa joie devant son fils aîné : « *il fallait faire la fête et se réjouir* » (*Luc* 15:32).
+Un gardien de prison demande : « *Que* dei *que je fasse pour être sauvé ?* » (*Actes* 16:30). [[Kefaʾ|Kéfāʾ]] et les **shəlīḥīm** répondent à ceux qui les jugent : « Dei *obéir à* **ʾĔlohīm** *plutôt qu'aux hommes* » (*Actes* 5:29).
 
-### Ce qui devait arriver
+Au passé, le mot peut être un reproche. Un maître a remis toute sa dette à un serviteur, qui n'a rien remis à son compagnon : « *Ne* edei *pas que toi aussi tu aies pitié de ton compagnon […] ?* » (*Matthieu* 18:33). Mais un père s'en sert pour défendre sa joie devant son fils aîné : « edei *faire la fête et se réjouir* » (*Luc* 15:32).
 
-Quand il s'agit de l'Écriture, *dei* dit ==ce qui ne pouvait pas manquer d'avoir lieu==. [[Kefaʾ|Kéfāʾ]] le dit de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], devenu le guide de ceux qui ont arrêté [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *il fallait que s'accomplisse l'Écriture* » annoncée par la bouche de [[Dawid|Dāwid]] (*Actes* 1:16).
+### Ce qui doit arriver
 
-Le grec a un autre verbe, *ofeilei*, pour la dette qu'on a envers quelqu'un. *Dei* regarde plutôt la nécessité des choses. La limite n'est pas nette : dans la parabole du serviteur, il touche bien au devoir.
+*Dei* dit aussi ==ce qui ne peut pas manquer d'avoir lieu==. Des guerres viendront : « *ne vous alarmez pas, car* dei *que cela arrive* » (*Matthieu* 24:6). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] apprend à ses disciples que « dei *que le fils de l'homme souffre beaucoup* », qu'il soit tué et qu'il se relève (*Marc* 8:31).
+
+Après sa mort, il en donne la raison : « dei *que s'accomplisse tout ce qui est écrit* » à son sujet dans la *Tōřāh* de [[Mosheh|Moshèh]], les **nəvīʾīm** et les psaumes (*Luc* 24:44). Le « il faut » vient alors de l'Écriture.
+
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour le corps qui meurt : « dei *que ce qui est périssable revête l'impérissable* » (*1 Corinthiens* 15:53).
+
+### Deux fois à Nikodēmos
+
+La nuit où [[Naqdimon|Nikodēmos]] vient le voir, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit : « Dei *que vous naissiez d'en haut* », ou « de nouveau » (*Jean* 3:7). Puis il parle du serpent que [[Mosheh|Moshèh]] a élevé dans le désert : « *ainsi* dei *que soit élevé le fils de l'homme* » (*Jean* 3:14). Le même mot porte sur eux, puis sur lui.
+
+### Un voisin
+
+Le grec a un autre verbe, *ofeilei*, pour l'obligation morale. *Dei* regarde plutôt la nécessité des choses. La limite n'est pas nette : dans la parabole du serviteur, il touche bien au devoir.
 
 ## D'où nous le savons
 
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 16 fois.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 101 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 
 ## Formes
 
-dei · edei
+dei · edei · deē · dein · deon · deonta
 
 ## Source
 

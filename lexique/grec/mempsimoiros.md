@@ -11,7 +11,7 @@
 
 Il y a toujours quelque chose qui ne va pas. Le (*mempsimoiros* / μεμψίμοιρος) est ==celui qui se plaint de son lot==. Le mot le dit en deux morceaux : *memfomai*, « trouver à redire », et *moira*, la part que le sort donne à chacun. Les Grecs l'emploient plus largement pour une personne qui critique tout.
 
-La lettre de Jude le lance contre des hommes qu'elle accuse : « *Ce sont des gens qui murmurent, des* mempsimoiroi, *marchant selon leurs désirs* » (*Jude* 1:16). Leur bouche, dit la suite, parle avec enflure, et ils flattent par intérêt.
+La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] le lance contre des hommes qu'elle accuse : « *Ce sont des gens qui murmurent, des* mempsimoiroi, *marchant selon leurs désirs* » (*Jude* 1:16). Leur bouche, dit la suite, parle avec enflure, et ils flattent par intérêt.
 
 ## D'où nous le savons
 

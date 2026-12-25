@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, y réunit deux mots.
 
 ### L'eau vivante
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de celui qui lui fait confiance : « *des* potamoi *d'eau vivante couleront de son ventre* » (*Jean* 7:38). Le récit explique qu'il parlait de la **Řūaḥ**. À la fin de l'*Apocalypse* paraît encore « *un* potamos *d'eau de vie* », qui sort du trône d'**ʾĔlohīm** et de l'Agneau (*Apocalypse* 22:1).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de celui qui lui fait confiance : « *des* potamoi *d'eau vivante couleront de son ventre* » (*Jean* 7:38). On coupe parfois la phrase autrement, et ce ventre peut alors être celui de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : on en discute. Le récit explique qu'il parlait de la **Řūaḥ**. À la fin de l'*Apocalypse* paraît encore « *un* potamos *d'eau de vie* », qui sort du trône d'**ʾĔlohīm** et de l'Agneau (*Apocalypse* 22:1).
 
 ## D'où nous le savons
 

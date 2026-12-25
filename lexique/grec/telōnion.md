@@ -10,7 +10,7 @@
 
 Un homme est assis à son poste de péage. Ce poste est le (*telōnion* / τελώνιον) : l'endroit où l'on paie la taxe, *telos*, au percepteur, le *telōnēs*. Les Grecs donnent parfois le même nom à la taxe elle-même.
 
-Le mot paraît trois fois, et c'est chaque fois la même rencontre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe et « *vit* [[Lewi-fils-de-Ḥalfay|Léwī]], *le fils de* [[Ḥalfay|Ḥalfay]], *assis au* telōnion, *et il lui dit : Suis-moi. Et, s'étant levé, il le suivit* » (*Marc* 2:14). Luc le nomme aussi [[Lewi-fils-de-Ḥalfay|Léwī]] (*Luc* 5:27). Dans *Matthieu* 9:9, l'homme assis là s'appelle [[Mattityahu|Mattithyāhū]].
+Le mot paraît trois fois, et c'est chaque fois la même rencontre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe et « *vit* [[Lewi-fils-de-Ḥalfay|Léwī]], *le fils de* [[Ḥalfay|Ḥalfay]], *assis au* telōnion, *et il lui dit : Suis-moi. Et, s'étant levé, il le suivit* » (*Marc* 2:14). *Luc* le nomme aussi [[Lewi-fils-de-Ḥalfay|Léwī]] (*Luc* 5:27). Dans *Matthieu* 9:9, l'homme assis là s'appelle [[Mattityahu|Mattithyāhū]].
 
 ## D'où nous le savons
 

@@ -12,7 +12,7 @@
 
 Un maître fait venir ses serviteurs, et l'on règle ce qui est dû. Le grec dit alors (*sunairō* / συναίρω) *logon* : mot à mot, « lever ensemble le compte ». *Airō*, c'est soulever, et *sun*, « avec ». Les papyrus emploient la même formule pour ==arrêter les comptes== entre deux personnes.
 
-Seul Matthieu a ce verbe, trois fois, dans deux paraboles d'argent. « *Le règne des* **shāmayim** *a été comparé à un roi qui voulut* sunarai *le compte avec ses serviteurs* » (*Matthieu* 18:23). À peine a-t-il commencé qu'on lui amène un homme qui doit dix mille talents. Dans l'autre récit, le maître revient « *après un long temps* » et règle ses comptes avec ceux à qui il avait confié son argent (*Matthieu* 25:19).
+Seul *Matthieu* a ce verbe, trois fois, dans deux paraboles d'argent. « *Le règne des* **shāmayim** *a été comparé à un roi qui voulut* sunarai *le compte avec ses serviteurs* » (*Matthieu* 18:23). À peine a-t-il commencé qu'on lui amène un homme qui doit dix mille talents. Dans l'autre récit, le maître revient « *après un long temps* » et règle ses comptes avec ceux à qui il avait confié son argent (*Matthieu* 25:19).
 
 Le geste de soulever à deux n'est pas perdu ailleurs. La Septante, la traduction grecque de la Bible hébraïque, prend ce verbe pour l'âne d'un ennemi, couché sous sa charge, qu'il faut aider à relever (*Exode* 23:5).
 

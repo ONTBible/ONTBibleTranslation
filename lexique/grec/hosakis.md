@@ -15,7 +15,7 @@ Dans ses trois emplois ici, il est suivi de *ean*, qui laisse la chose ouverte :
 
 Deux sont autour de la coupe. « *Faites ceci,* hosakis *vous buvez, en mémoire de moi* » (*1 Corinthiens* 11:25). Puis : « hosakis *vous mangez ce pain et buvez la coupe, vous proclamez la mort du Seigneur, jusqu'à ce qu'il vienne* » (*1 Corinthiens* 11:26). Aucun rythme n'est fixé dans ces deux phrases.
 
-Le troisième parle de deux témoins. Ils ont le pouvoir de frapper la **ʾèřèts** de toute plaie « hosakis *ils le voudront* » (*Apocalypse* 11:6).
+Le troisième parle de deux témoins. Ils ont le pouvoir de frapper l'**ʾèřèts** de toute plaie « hosakis *ils le voudront* » (*Apocalypse* 11:6).
 
 ## D'où nous le savons
 

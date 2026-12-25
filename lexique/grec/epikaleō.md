@@ -12,7 +12,7 @@
 
 ### Appeler quelqu'un sur soi
 
-Quand on le fait pour soi-même, le verbe devient un appel : on fait venir un secours, un témoin, un juge plus haut. Devant [[Festos|Fēstos]], [[Shaʾul-de-Tarsos|Shāʾūl]] prononce deux mots qui arrêtent le procès : « *À César* j'epikaloumai » (*Actes* 25:11). Il prend aussi **ʾĔlohīm** à témoin (*2 Corinthiens* 1:23). Et [[Stefanos]], sous les pierres, appelle ainsi : « *Seigneur* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *reçois ma* **řūaḥ** » (*Actes* 7:59).
+Quand on le fait pour soi-même, le verbe devient un appel : on fait venir un secours, un témoin, un juge plus haut. Devant [[Festos|Fēstos]], [[Shaʾul-de-Tarsos|Shāʾūl]] prononce deux mots qui arrêtent le procès : « *À* Kaisar j'epikaloumai » (*Actes* 25:11). Il prend aussi **ʾĔlohīm** à témoin (*2 Corinthiens* 1:23). Et [[Stefanos]], sous les pierres, appelle ainsi : « *Seigneur* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *reçois ma* **řūaḥ** » (*Actes* 7:59).
 
 ### L'hébreu derrière
 

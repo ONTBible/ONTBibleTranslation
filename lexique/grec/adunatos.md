@@ -21,7 +21,7 @@ Dit d'une chose, *adunatos* devient notre « impossible ». Un riche peut-il e
 
 ### Quatre fois aux Hébreux
 
-La lettre aux Hébreux a presque la moitié des emplois, et le mot y sert de borne. Il est impossible qu'**ʾĔlohīm** mente (*Hébreux* 6:18). Impossible que du sang de taureaux et de boucs enlève les fautes (*Hébreux* 10:4). Impossible de lui plaire sans *pistis*, sans se fier à lui (*Hébreux* 11:6). Impossible enfin de renouveler ceux qui sont tombés après avoir goûté au don (*Hébreux* 6:4-6).
+La lettre aux Hébreux a presque la moitié des emplois, et le mot y sert de borne. Il est impossible qu'**ʾĔlohīm** mente (*Hébreux* 6:18). Impossible que du sang de taureaux et de boucs enlève les **ḥattāʾth** (*Hébreux* 10:4). Impossible de lui plaire sans *pistis*, sans se fier à lui (*Hébreux* 11:6). Impossible enfin de renouveler ceux qui sont tombés après avoir goûté au don (*Hébreux* 6:4-6).
 
 ## D'où nous le savons
 

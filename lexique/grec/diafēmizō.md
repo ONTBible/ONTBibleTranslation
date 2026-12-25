@@ -12,7 +12,7 @@ Deux fois sur trois, la nouvelle court ==malgré un ordre==. [[Yeshuaʿ-de-Natsr
 
 Un lépreux purifié reçoit une consigne semblable. Il se met « *à proclamer beaucoup et à* diafēmizein *la chose* » (*Marc* 1:45). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne peut plus entrer ouvertement dans une ville.
 
-La troisième fois, le bruit est payé. Des soldats ont reçu de l'argent pour dire que ses disciples l'ont volé, et « *cette parole* diefēmisthē *chez des [[Ioudaioi|Yəhūdīm]] jusqu'au jour d'aujourd'hui* » (*Matthieu* 28:15).
+La troisième fois, le bruit est payé. Des soldats ont reçu de l'argent pour dire que ses disciples l'ont volé, et « *cette parole* diefēmisthē *chez des* [[Ioudaioi|Yəhūdīm]] *jusqu'au jour d'aujourd'hui* » (*Matthieu* 28:15).
 
 ## D'où nous le savons
 

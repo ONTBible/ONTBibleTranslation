@@ -26,7 +26,7 @@ Un lépreux vient vers [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *le* parakalōn *
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 30 emplois sur les 43 comparés répondent à (*nāḥam* / נָחַם | *parakaleō* / παρακαλέω). Ce verbe hébreu dit la consolation ; il dit aussi le regret de celui qui revient sur ce qu'il a décidé.
 
-*Matthieu* fait entendre ce fond quand il cite Jérémie : [[Raḥel|Řāḥél]] pleure ses enfants « *et ne voulait pas* paraklēthēnai*, parce qu'ils ne sont plus* » (*Matthieu* 2:18). L'hébreu a là *nāḥam* (*Jérémie* 31:15).
+*Matthieu* fait entendre ce fond quand il cite [[Yirmeyahu|Yiřməyāhū]] : [[Raḥel|Řāḥél]] pleure ses enfants « *et ne voulait pas* paraklēthēnai*, parce qu'ils ne sont plus* » (*Matthieu* 2:18). L'hébreu a là *nāḥam* (*Jérémie* 31:15).
 
 Ceux qui sont consolés peuvent alors consoler à leur tour. **ʾĔlohīm** est « *celui qui nous* parakalōn *dans toute notre détresse, pour que nous puissions* parakalein *ceux qui sont en toute détresse* » (*2 Corinthiens* 1:4).
 

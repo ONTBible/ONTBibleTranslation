@@ -14,7 +14,7 @@ Un homme va chez son ami au milieu de la nuit et demande trois pains, « epeid�
 
 ### Des raisons très diverses
 
-À [[Lustra]], la foule prend les deux voyageurs pour des dieux. Elle appelle [[Shaʾul-de-Tarsos|Shāʾūl]] Hermès, « epeidē *c'était lui qui menait la parole* » (*Actes* 14:12).
+À [[Lustra]], la foule prend les deux voyageurs pour des dieux. Elle appelle [[Barnabas]] [[Zeus]], et [[Shaʾul-de-Tarsos|Shāʾūl]] [[Hermes-dieu-des-Grecs|Hermēs]], « epeidē *c'était lui qui menait la parole* » (*Actes* 14:12).
 
 Ailleurs, c'est l'affection. [[Shaʾul-de-Tarsos|Shāʾūl]] renvoie [[Epafroditos]] aux Philippiens, « epeidē *il se languissait de vous tous* » (*Philippiens* 2:26).
 

@@ -15,11 +15,11 @@ Un homme né aveugle voit maintenant. Ses voisins discutent. C'est lui, disent l
 
 ### Dire ce qu'on n'a jamais vu
 
-Près de la moitié de ses emplois, 21 sur 45, sont dans l'*Apocalypse*. Celui qui voit n'a pas de nom pour ce qu'il voit, alors il le rapproche de ce qu'il connaît. Au milieu des porte-lampes se tient quelqu'un « homoios *à un fils d'homme* » (*Apocalypse* 1:13). Les paraboles font de même avec le règne : il est « homoia *à un grain de moutarde* » (*Matthieu* 13:31).
+Près de la moitié de ses emplois, 21 sur 45, sont dans l'*Apocalypse*. Celui qui voit n'a pas de nom pour ce qu'il voit, alors il le rapproche de ce qu'il connaît. Au milieu des porte-lampes se tient quelqu'un « homoion *à un fils d'homme* » (*Apocalypse* 1:13). Les paraboles font de même avec le règne : il est « homoia *à un grain de moutarde* » (*Matthieu* 13:31).
 
 ### Personne comme toi
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu placé dessous est le plus souvent (*kəmō* / כְּמוֹ | *homoios* / ὅμοιος), « comme » : 25 emplois comparés sur 31. **ʾĔlohīm** dit ainsi à [[Shelomoh|Shəlomoh]] qu'avant lui il n'y a eu personne « comme toi », *kāmōkhā* (*1 Rois* 3:12).
+Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu placé dessous est le plus souvent (*kəmō* / כְּמוֹ | *homoios* / ὅμοιος), « comme » : 25 emplois comparés sur 31. **ʾĔlohīm** dit ainsi à [[Shelomoh|Shəlomoh]] qu'après lui nul ne se lèvera « comme toi », *kāmōkhā* (*1 Rois* 3:12).
 
 La première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] parle de ce qui n'est pas encore visible : « *nous lui serons* homoioi, *parce que nous le verrons tel qu'il est* » (*1 Jean* 3:2).
 

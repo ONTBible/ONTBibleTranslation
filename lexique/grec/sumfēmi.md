@@ -11,7 +11,7 @@
 
 « Dis oui ou dis non », demande-t-on dans les dialogues de Platon. Pour « dire oui », le grec a (*sumfēmi* / σύμφημι) : *fēmi*, « dire », et *sun*, « avec ». C'est joindre sa parole à celle d'un autre, lui accorder ce qu'il affirme.
 
-Chez [[Shaʾul-de-Tarsos|Shāʾūl]], l'autre est la *Tōřāh*. « *Si ce que je ne veux pas, je le fais,* sumfēmi *à la Tōřāh qu'elle est belle* » (*Romains* 7:16).
+Chez [[Shaʾul-de-Tarsos|Shāʾūl]], l'autre est la *Tōřāh*. « *Si ce que je ne veux pas, je le fais,* sumfēmi *à la* Tōřāh *qu'elle est belle* » (*Romains* 7:16).
 
 Il fait ce qu'il déteste, et ==ce refus même lui donne raison, à elle==. Le verbe ne paraît nulle part ailleurs dans le Nouveau Testament.
 

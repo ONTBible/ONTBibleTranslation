@@ -11,7 +11,7 @@
 
 Une pièce porte une fausse marque : elle est (*parasēmos* / παράσημος), contrefaite. Le mot vient de *sēma*, le signe, et de *para*, à côté. Plus tard, il se dit aussi de ce qui porte simplement un signe, une marque qui le fait reconnaître.
 
-C'est le cas d'un navire. Après trois mois à [[Melite|Melitē]], [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons repartent « *dans un bateau* d'[[Alexandreia]] *qui avait passé l'hiver dans l'île,* parasēmō *aux Dioscures* » (*Actes* 28:11). Les Dioscures sont deux jumeaux que les Grecs honoraient. Le verset ne dit pas si leur signe était peint ou sculpté.
+C'est le cas d'un navire. Après trois mois à [[Melite|Melitē]], [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons repartent « *dans un bateau* d'[[Alexandreia]] *qui avait passé l'hiver dans l'île,* parasēmō *aux* [[Dioskouroi]] » (*Actes* 28:11). Les [[Dioskouroi]] sont deux jumeaux que les Grecs honoraient. Le verset ne dit pas si leur signe était peint ou sculpté.
 
 ## D'où nous le savons
 

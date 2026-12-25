@@ -11,7 +11,7 @@
 
 Le fuseau tourne, la baie s'incurve, le navire vire de bord : tout cela est une (*epistrofē* / ἐπιστροφή). Le nom vient d'*epistrefō*, « se retourner, revenir ».
 
-Le seul emploi d'ici est une nouvelle qu'on raconte en chemin. [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] montent à [[Yerushalayim|Yəřūshālayim]]. Ils traversent la Phénicie et [[Shomron|Shoməřōn]], « *racontant en détail* l'epistrofē *des* **gōyim**, *et ils causaient une grande joie à tous les frères* » (*Actes* 15:3).
+Le seul emploi d'ici est une nouvelle qu'on raconte en chemin. [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] montent à [[Yerushalayim|Yəřūshālayim]]. Ils traversent la [[Foinike|Foinikē]] et [[Shomron|Shoməřōn]], « *racontant en détail* l'epistrofē *des* **gōyim**, *et ils causaient une grande joie à tous les frères* » (*Actes* 15:3).
 
 On traduit d'habitude « conversion ». Le mot garde l'image d'un corps qui se retourne.
 

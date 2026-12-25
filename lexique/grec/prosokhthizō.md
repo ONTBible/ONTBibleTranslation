@@ -15,7 +15,7 @@ On n'en peut plus de quelqu'un. La colère y est, avec le dégoût : (*prosokhth
 
 La Septante, la traduction grecque de la Bible hébraïque, n'en donne que huit emplois comparés, répartis sur plusieurs verbes hébreux. Deux fois, c'est « vomir » : une **ʾèřèts** souillée vomit ceux qui l'habitent (*Lévitique* 18:28).
 
-La lettre aux Hébreux cite un psaume, où **YHWH** parle du peuple au désert : « *C'est pourquoi* prosōkhthisa *contre cette génération* » (*Hébreux* 3:10). L'hébreu du psaume a un verbe de dégoût, *ʾāqūt* (*Psaumes* 95:10). La lettre demande ensuite contre qui il l'a éprouvé quarante ans. Elle répond : ceux qui ont manqué la cible, « *dont les corps tombèrent au désert* » (*Hébreux* 3:17).
+La lettre aux Hébreux cite un psaume, où **YHWH** parle du peuple au désert : « *C'est pourquoi* prosōkhthisa *contre cette génération* » (*Hébreux* 3:10). Dans le psaume, l'hébreu a un verbe de dégoût, *ʾāqūt* (*Psaumes* 95:10), et la Septante a déjà *prosokhthizō*. La lettre demande ensuite contre qui il l'a éprouvé quarante ans. Elle répond : ceux qui ont manqué la cible, « *dont les corps tombèrent au désert* » (*Hébreux* 3:17).
 
 ## D'où nous le savons
 

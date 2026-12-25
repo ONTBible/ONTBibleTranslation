@@ -11,7 +11,7 @@
 
 Le soleil s'enfonce : c'est la (*dusis* / δύσις), du verbe *dunō*, « plonger ». Le mot dit le coucher, puis le côté du ciel où il a lieu, l'occident. Son vis-à-vis est *anatolē*, le lever, l'orient.
 
-Il paraît une seule fois, dans une fin brève de Marc que toutes les éditions n'ont pas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y envoie par ses disciples, « *du levant jusqu'à la* duseōs », l'annonce sainte et impérissable de la délivrance (après *Marc* 16:8).
+Il paraît une seule fois, dans une fin brève de *Marc* que toutes les éditions n'ont pas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y envoie par ses disciples, « *du levant jusqu'à la* duseōs », l'annonce sainte et impérissable de la délivrance (après *Marc* 16:8).
 
 ## D'où nous le savons
 

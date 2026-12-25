@@ -22,7 +22,7 @@ Le français doit choisir, et les traductions varient. *Jean* oppose deux hommes
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu est le plus souvent un verbe de révolte. Huit fois sur vingt-huit emplois comparés, c'est (*māřāh* / מָרָה | *apeitheō* / ἀπειθέω) ; six fois, *sāřař*. Les deux veulent dire « se rebeller ».
 
-*Sāřař* est sous le verset d'Ésaïe que cite la lettre aux Romains : « *Tout le jour j'ai tendu mes mains vers un peuple* apeithounta *et qui contredit* » (*Romains* 10:21 ; *Ésaïe* 65:2).
+*Sāřař* est sous le verset d'*Ésaïe* que cite la lettre aux Romains : « *Tout le jour j'ai tendu mes mains vers un peuple* apeithounta *et qui contredit* » (*Romains* 10:21 ; *Ésaïe* 65:2).
 
 ## D'où nous le savons
 

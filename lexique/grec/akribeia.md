@@ -10,7 +10,7 @@
 
 C'est le soin de celui qui va jusqu'au détail. L'(*akribeia* / ἀκρίβεια) est la précision, et aussi la rigueur : celle d'une flotte bien tenue, celle d'une loi appliquée strictement. Pour l'argent, c'est l'épargne, parfois l'avarice.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] se présente à la foule de [[Yerushalayim|Yəřūshālayim]]. Né à [[Tarsos]], il a grandi ici, « *aux pieds de* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], *instruit selon l'*akribeia *de la loi des pères* » (*Actes* 22:3). Le mot est pour lui un titre d'honneur. Il peut parler de l'exactitude de l'enseignement reçu, ou de la rigueur de la loi elle-même.
+[[Shaʾul-de-Tarsos|Shāʾūl]] se présente à la foule de [[Yerushalayim|Yəřūshālayim]]. Né à [[Tarsos]], il a grandi ici, « *aux pieds de* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], *instruit selon l'*akribeia *de la* Tōřāh *des pères* » (*Actes* 22:3). Le mot est pour lui un titre d'honneur. Il peut parler de l'exactitude de l'enseignement reçu, ou de la rigueur de la *Tōřāh* elle-même.
 
 ## D'où nous le savons
 

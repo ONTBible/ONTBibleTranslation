@@ -14,7 +14,7 @@ La Septante, la traduction grecque de la Bible hébraïque, n'offre que cinq emp
 
 ### La cuve foulée
 
-L'*Apocalypse* garde le geste et change ce qui coule. Un **malʾākh** vendange la vigne de la **ʾèřèts** et la jette dans la grande *lēnos* de la fureur d'**ʾĔlohīm**. « *Et la* lēnos *fut foulée hors de la ville, et du sang sortit de la* lēnou » (*Apocalypse* 14:20). Plus loin, un cavalier « *foule la* lēnon » lui-même (*Apocalypse* 19:15).
+L'*Apocalypse* garde le geste et change ce qui coule. Un **malʾākh** vendange la vigne de l'**ʾèřèts** et la jette dans la grande *lēnos* de la fureur d'**ʾĔlohīm**. « *Et la* lēnos *fut foulée hors de la ville, et du sang sortit de la* lēnou » (*Apocalypse* 14:20). Plus loin, un cavalier « *foule la* lēnon » lui-même (*Apocalypse* 19:15).
 
 ## D'où nous le savons
 

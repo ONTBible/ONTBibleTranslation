@@ -10,7 +10,7 @@
 
 Une route arrive en haut d'une colline et commence à descendre. Cet endroit est la (*katabasis* / κατάβασις), du verbe *katabainō*, « descendre ». Le mot dit l'action de descendre, et aussi la pente elle-même. Les Grecs l'employaient pour la marche de l'intérieur de l'Asie vers la mer, et pour la descente chez les morts.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient vers [[Yerushalayim|Yəřūshālayim]], assis sur un ânon, et l'on étend des manteaux devant lui sur la route. « *Comme il approchait déjà de la* katabasei *du mont des Oliviers, toute la multitude des disciples, dans la joie, se mit à louer* **ʾĔlohīm** *d'une voix forte* » (*Luc* 19:37).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient vers [[Yerushalayim|Yəřūshālayim]], assis sur un ânon, et l'on étend des manteaux devant lui sur la route. « *Comme il approchait déjà de la* katabasei *du* [[Mont-des-Oliviers|mont des Oliviers]], *toute la multitude des disciples, dans la joie, se mit à louer* **ʾĔlohīm** *d'une voix forte* » (*Luc* 19:37).
 
 ## D'où nous le savons
 

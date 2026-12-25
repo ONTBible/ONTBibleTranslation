@@ -10,7 +10,7 @@
 
 On ne quitte pas quelqu'un des yeux. Le verbe (*paratēreō* / παρατηρέω) joint *tēreō*, garder, surveiller, à *para*, auprès de. Un général observe ainsi le terrain, quelqu'un observe un oiseau. Le regard peut aussi ==attendre la faute==.
 
-C'est le cas dans la synagogue, autour de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et d'un homme à la main sèche : « *ils* paretēroun *s'il le soignerait le jour du* shabbāth, *afin de l'accuser* » (*Marc* 3:2). *Luc* nomme ceux qui guettent : les scribes et les [[Farisaioi|Pəřūshīm]] (*Luc* 6:7).
+C'est le cas dans la synagogue, autour de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et d'un homme à la main sèche : « *ils* paretēroun *s'il le soignerait le jour du* *shabbāth*, *afin de l'accuser* » (*Marc* 3:2). *Luc* nomme ceux qui guettent : les scribes et les [[Farisaioi|Pəřūshīm]] (*Luc* 6:7).
 
 À [[Dammeseq|Dammèsèq]], on surveille les portes de la ville « *jour et nuit* » pour tuer [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 9:24).
 

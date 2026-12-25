@@ -16,7 +16,7 @@ Au procès de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], des témoins, faux selon le r�
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le dit du corps. Si notre demeure terrestre, une tente, est défaite, nous avons « *une maison* akheiropoiētos » dans les **shāmayim** (*2 Corinthiens* 5:1). ==Le mot ne dit pas qui a bâti ; la phrase le dit : l'édifice vient d'**ʾĔlohīm**.==
 
-Il y a enfin une **mīlāh** « akheiropoiētos » (*Colossiens* 2:11). Pour un signe que l'on taille dans la **bāsāř**, avec un couteau tenu en main, l'expression surprend, et elle est faite pour cela.
+Il y a enfin une **mīlāh** « akheiropoiētos » (*Colossiens* 2:11). Pour un signe que l'on taille dans le **bāsāř**, avec un couteau tenu en main, l'expression surprend, et elle est faite pour cela.
 
 ## D'où nous le savons
 

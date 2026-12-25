@@ -8,7 +8,7 @@
 
 De l'argent dans un sac de cuir, du blé dans un pays : pour dire qu'une chose se trouve à l'intérieur d'une autre, le grec a (*eneimi* / ἔνειμι), « être dans ». Il en a tiré un second sens : si une chose y est, c'est qu'elle est possible.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à un *Pəřūshī* de la coupe et du plat, propres au-dehors, et du dedans de l'homme. Il ajoute : « *Donnez plutôt en aumône* ta enonta » (*Luc* 11:41). Ce sont « les choses qui sont dedans » : ce que contiennent la coupe et le plat, ou ce qu'on a en soi. On a aussi compris : « ce qui vous est possible ».
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à l'un des [[Farisaioi|Pəřūshīm]] de la coupe et du plat, propres au-dehors, et du dedans de l'homme. Il ajoute : « *Donnez plutôt en aumône* ta enonta » (*Luc* 11:41). Ce sont « les choses qui sont dedans » : ce que contiennent la coupe et le plat, ou ce qu'on a en soi. On a aussi compris : « ce qui vous est possible ».
 
 ## D'où nous le savons
 

@@ -11,7 +11,7 @@
 
 ## Ce que le mot dit
 
-La pluie tombe, les récoltes viennent en leur saison, et personne n'a vu qui les envoyait. Une foule prend [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour des dieux. Ils lui répondent que **ʾĔlohīm** ne s'est pas laissé sans témoin : « agathourgōn, *vous donnant du ciel des pluies et des saisons fertiles* » (*Actes* 14:17).
+La pluie tombe, les récoltes viennent en leur saison, et personne n'a vu qui les envoyait. Une foule prend [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour des dieux. Ils lui répondent que **ʾĔlohīm** ne s'est pas laissé sans témoin : « agathourgōn, *vous donnant depuis les* **shāmayim** *des pluies et des saisons fertiles* » (*Actes* 14:17).
 
 (*agathourgeō* / ἀγαθουργέω) veut dire faire du bien, faire œuvre bonne. C'est la forme resserrée d'*agathoergeō*. Ici, ==le bien fait sert de témoignage== : il se voit dans un champ et dans une assiette.
 

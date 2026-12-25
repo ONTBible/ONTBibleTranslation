@@ -8,7 +8,7 @@
 
 Deux corps s'empoignent, et chacun cherche à renverser l'autre : c'est la (*palē* / πάλη), la lutte. Les Grecs en faisaient un concours, avec des épreuves pour les garçons, pour les jeunes gens et pour les hommes. Le mot a pris ensuite le sens large de combat.
 
-La lettre aux Éphésiens dit contre qui l'on se bat : « *La* palē, *pour nous, n'est pas contre du sang et de la* **bāsāř** » (*Éphésiens* 6:12). Suivent les adversaires, dont les autorités, les pouvoirs, ceux qui dominent cette obscurité. Le verset d'avant et celui d'après parlent d'une armure complète. L'image passe donc du soldat au lutteur, puis revient au soldat.
+La lettre aux Éphésiens dit contre qui l'on se bat : « *La* palē, *pour nous, n'est pas contre du sang et du* **bāsāř** » (*Éphésiens* 6:12). Suivent les adversaires, dont les autorités, les pouvoirs, ceux qui dominent cette obscurité. Le verset d'avant et celui d'après parlent d'une armure complète. L'image passe donc du soldat au lutteur, puis revient au soldat.
 
 ## D'où nous le savons
 

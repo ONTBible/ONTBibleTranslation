@@ -8,7 +8,7 @@
 
 Un bouclier, un casque, une cuirasse, des jambières, une épée, une lance : l'équipement entier du fantassin grec s'appelle (*panoplia* / πανοπλία). Le mot assemble *pas*, « tout », et *hoplon*, « l'arme ». Notre « panoplie » en vient, mais elle peut n'être qu'une collection. ==La *panoplia* se porte sur le corps, et il n'y manque rien.==
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte un homme fort et armé qui garde sa cour. Un plus fort arrive, le vainc, « *lui enlève sa* panoplian, *en laquelle il s'était confié* », et partage le butin (*Luc* 11:22).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte un homme fort et armé qui garde sa cour. Un plus fort arrive, le vainc, « *lui enlève sa* panoplian, *sur laquelle il comptait* », et partage le butin (*Luc* 11:22).
 
 La lettre aux Éphésiens dit à deux reprises de prendre « *la* panoplian » d'**ʾĔlohīm** (*Éphésiens* 6:11 et 6:13). Puis elle nomme les pièces : la ceinture, la cuirasse, les chaussures, le bouclier, le casque, l'épée. La lance n'est pas dans la liste. Et le but est dit avec un verbe simple, répété : tenir debout.
 

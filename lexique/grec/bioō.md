@@ -8,7 +8,7 @@
 
 Passer sa vie, la mener d'un bout à l'autre : (*bioō* / βιόω) est le verbe de *bios*, la vie qui a une durée et une manière. Pour dire simplement « être en vie », le grec a un autre verbe, *zaō*.
 
-La première lettre de [[Kefaʾ|Kéfāʾ]] l'emploie avec le mot « temps » : il s'agit, « *pour le temps qui reste dans la* **bāsāř**, *de ne plus* biōsai *selon les désirs des hommes, mais selon la volonté* d'**ʾĔlohīm** » (*1 Pierre* 4:2). Le verset suivant parle du temps déjà passé : il a suffi.
+La première lettre de [[Kefaʾ|Kéfāʾ]] l'emploie avec le mot « temps » : il s'agit, « *pour le temps qui reste dans le* **bāsāř**, *de ne plus* biōsai *selon les désirs des hommes, mais selon la volonté* d'**ʾĔlohīm** » (*1 Pierre* 4:2). Le verset suivant parle du temps déjà passé : il a suffi.
 
 ## D'où nous le savons
 

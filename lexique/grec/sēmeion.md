@@ -25,7 +25,7 @@ La Septante, la traduction grecque de la Bible hébraïque, fait de ce mot le r�
 
 Le français reçu traduit parfois par « miracle ». Le mot fait regarder l'exploit. *Sēmeion* fait regarder ce que l'exploit montre. Pour l'étonnement, le grec a un autre nom, *teras*, le prodige. Dans le Nouveau Testament, *teras* ne vient jamais seul : ses seize emplois sont tous à côté de *sēmeion*.
 
-Jean n'emploie qu'une fois cette paire (*Jean* 4:48). Il préfère *sēmeion*, dix-sept fois. L'eau devenue vin à [[Qanah-de-Galil|Qānāh]] est « *le commencement des* sēmeiōn » (*Jean* 2:11). Après le pain, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à la foule : « *vous me cherchez, non parce que vous avez vu des* sēmeia, *mais parce que vous avez mangé des pains* » (*Jean* 6:26).
+*Jean* n'emploie qu'une fois cette paire (*Jean* 4:48). Il préfère *sēmeion*, dix-sept fois. L'eau devenue vin à [[Qanah-de-Galil|Qānāh]] est « *le commencement des* sēmeiōn » (*Jean* 2:11). Après le pain, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à la foule : « *vous me cherchez, non parce que vous avez vu des* sēmeia, *mais parce que vous avez mangé des pains* » (*Jean* 6:26).
 
 ### Le signe qu'on réclame
 

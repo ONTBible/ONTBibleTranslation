@@ -13,7 +13,7 @@
 
 Le soir venu, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit aux siens : « dielthōmen *sur l'autre rive* » (*Marc* 4:35). Le verbe (*dierkhomai* / διέρχομαι) est fait de *dia*, « à travers », et de *erkhomai*, « aller, venir ». On entre d'un côté, on ressort de l'autre.
 
-C'est un verbe de route. Les *Actes* en ont vingt emplois sur quarante et un. Les disciples dispersés « diēlthon *en annonçant la bonne nouvelle du* **dāvāř** » (*Actes* 8:4). Ils vont de lieu en lieu.
+C'est un verbe de route. Les *Actes* en ont vingt emplois sur quarante et un. Les disciples dispersés « diēlthon *en annonçant la bonne nouvelle du* **Dāvāř** » (*Actes* 8:4). Ils vont de lieu en lieu.
 
 ### Le verbe de la traversée
 
@@ -21,7 +21,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu a le 
 
 ### Ce qui traverse les corps et les foules
 
-Tout ce qui passe n'est pas un marcheur. [[Shimʿon-le-tsaddiq|Shimʿōn]] annonce à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « *et toi-même, une épée te* dieleusetai *la* **nèfèsh** » (*Luc* 2:35). Une nouvelle aussi passe et se répand (*Luc* 5:15). Et la mort : entrée dans le monde par la **ḥattāʾth**, elle « diēlthen *à tous les hommes* » (*Romains* 5:12).
+Tout ce qui passe n'est pas un marcheur. [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] annonce à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « *et toi-même, une épée te* dieleusetai *la* **nèfèsh** » (*Luc* 2:35). Une nouvelle aussi passe et se répand (*Luc* 5:15). Et la mort : entrée dans le monde par la **ḥattāʾth**, elle « diēlthen *à tous les hommes* » (*Romains* 5:12).
 
 La lettre aux Hébreux élargit le trajet. Elle parle d'un **kohén gādōl** « dielēluthota *les* **shāmayim** », qui les a traversés (*Hébreux* 4:14).
 

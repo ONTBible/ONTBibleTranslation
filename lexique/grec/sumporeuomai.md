@@ -12,7 +12,7 @@
 
 Deux hommes marchent vers [[Emmaous]]. Ils parlent de ce qui vient d'arriver. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui-même s'approche « *et* suneporeueto *avec eux* » (*Luc* 24:15). Ils ne le reconnaissent pas. Le verbe (*sumporeuomai* / συμπορεύομαι) veut dire « faire route avec ».
 
-*Luc* l'emploie trois fois. Avant cette scène, ce sont les autres qui marchent avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : ses disciples et une foule nombreuse, en allant vers Naïn (*Luc* 7:11), puis « *des foules nombreuses* » vers lesquelles il se retourne pour leur parler (*Luc* 14:25). Sur la route d'[[Emmaous]], ==c'est lui qui rejoint les marcheurs==.
+*Luc* l'emploie trois fois. Avant cette scène, ce sont les autres qui marchent avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : ses disciples et une foule nombreuse, en allant vers [[Nain]] (*Luc* 7:11), puis « *des foules nombreuses* » vers lesquelles il se retourne pour leur parler (*Luc* 14:25). Sur la route d'[[Emmaous]], ==c'est lui qui rejoint les marcheurs==.
 
 Dans *Marc*, le sens glisse un peu : « *des foules* sumporeuontai *de nouveau vers lui* » (*Marc* 10:1). On marche ensemble pour se réunir. Les Grecs disaient de même d'un conseil qui s'assemble.
 

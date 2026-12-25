@@ -12,7 +12,7 @@ Une chose vient se poser sur une autre et y trouve son repos. (*epanapauomai* / 
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] emploie le verbe pour un appui. Il s'adresse à un homme : « *si toi, tu portes le nom de* [[Ioudaioi|Yəhūdī]], *si tu* epanapauē *sur la* Tōřāh *et te vantes en* **ʾĔlohīm** » (*Romains* 2:17). Se reposer sur elle, c'est compter sur elle. La suite de la lettre demande à cet homme s'il fait ce qu'il enseigne.
 
-Abbott-Smith signale que la Septante rend ainsi un verbe hébreu qui veut dire « s'appuyer », *shāʿan*.
+La Septante, la traduction grecque de la Bible hébraïque, le met en *Michée* 3:11 pour *shāʿan*, « s'appuyer ». Des chefs qui jugent contre des cadeaux s'y reposent sur **YHWH** : il est parmi nous, disent-ils, aucun malheur ne viendra.
 
 ## D'où nous le savons
 

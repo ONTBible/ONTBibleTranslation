@@ -6,13 +6,13 @@
 
 ## Ce que le mot dit
 
-Devant le tribunal de [[Korinthos]], des accusateurs amènent [[Shaʾul-de-Tarsos|Shāʾūl]]. Le gouverneur [[Gallion|Galliōn]] les arrête avant même la défense : « *S'il y avait quelque* adikēma *ou quelque mauvais coup, ô [[Ioudaioi|Yəhūdīm]], j'aurais raison de vous supporter* » (*Actes* 18:14). Il n'y voit qu'une querelle de mots, de noms et de loi entre eux, et il les renvoie.
+Devant le tribunal de [[Korinthos]], des accusateurs amènent [[Shaʾul-de-Tarsos|Shāʾūl]]. Le gouverneur [[Gallion|Galliōn]] les arrête avant même la défense : « *S'il y avait quelque* adikēma *ou quelque mauvais coup, ô* [[Ioudaioi|Yəhūdīm]], *j'aurais raison de vous supporter* » (*Actes* 18:14). Il n'y voit qu'une querelle de mots, de noms et de loi entre eux, et il les renvoie.
 
 (*adikēma* / ἀδίκημα) est ==le tort une fois commis==, un acte qu'on peut nommer et juger. Il vient d'*adikeō*, « faire tort ». Les Grecs le distinguaient de l'erreur et de la malchance : l'*adikēma* est voulu.
 
 Plus tard, devant un autre gouverneur, [[Shaʾul-de-Tarsos|Shāʾūl]] prend le mot à son compte. Que ses accusateurs disent « *quel* adikēma *ils ont trouvé* » (*Actes* 24:20).
 
-Le dernier emploi change d'échelle. Les fautes de [[Bavel|Bāvèl]] se sont entassées jusqu'aux **shāmayim**, « *et* **ʾĔlohīm** *s'est souvenu de ses* adikēmata » (*Apocalypse* 18:5).
+Le dernier emploi change d'échelle. Les **ḥattāʾth** de [[Bavel|Bāvèl]] se sont entassées jusqu'aux **shāmayim**, « *et* **ʾĔlohīm** *s'est souvenu de ses* adikēmata » (*Apocalypse* 18:5).
 
 ## D'où nous le savons
 

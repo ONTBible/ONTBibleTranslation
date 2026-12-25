@@ -12,7 +12,7 @@
 
 Le ciel du matin est rouge et se couvre. Le visage d'un homme se ferme. Pour les deux, le grec a le même verbe : (*stugnazō* / στυγνάζω), s'assombrir, prendre un air lourd et menaçant.
 
-Le ciel d'abord. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rappelle à des [[Farisaioi|Pəřūshīm]] et à des Sadducéens ce qu'ils savent dire le matin : « *Aujourd'hui, mauvais temps, car le ciel est rouge et* stugnazōn » (*Matthieu* 16:3). Certaines éditions du texte grec tiennent ce verset pour douteux.
+Le ciel d'abord. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rappelle à des [[Farisaioi|Pəřūshīm]] et à des [[Saddoukaioi]] ce qu'ils savent dire le matin : « *Aujourd'hui, mauvais temps, car le ciel est rouge et* stugnazōn » (*Matthieu* 16:3). Certaines éditions du texte grec tiennent ce verset pour douteux.
 
 Le visage ensuite. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de dire à un homme de vendre ce qu'il a et de le donner aux pauvres. « *Lui,* stugnasas *à cette parole, s'en alla attristé, car il avait de grands biens* » (*Marc* 10:22).
 

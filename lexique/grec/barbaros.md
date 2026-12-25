@@ -9,13 +9,13 @@
 
 ## Ce que le mot dit
 
-Quelqu'un parle, et l'on n'entend que des sons. Le mot (*barbaros* / βάρβαρος) imite sans doute ce bruit, « bar-bar ». Pour les Grecs, c'est d'abord ==celui qui ne parle pas grec==. Le sens de « brutal » est venu plus tard, après la guerre contre les Perses.
+Quelqu'un parle, et l'on n'entend que des sons. Le mot (*barbaros* / βάρβαρος) imite sans doute ce bruit, « bar-bar ». Pour les Grecs, c'est d'abord ==celui qui ne parle pas grec==. Le sens de « brutal » est venu plus tard, après la guerre contre [[Paras|Pāřas]], la Perse.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] garde le sens premier : « *Si donc je ne connais pas la valeur du son, je serai pour celui qui parle un* barbaros, *et celui qui parle sera pour moi un* barbaros » (*1 Corinthiens* 14:11). Chacun l'est pour l'autre.
 
 Le français « barbare » trompe donc, surtout à [[Melite|Melitē]]. Les *barbaroi* de l'île accueillent les naufragés : ils allument un feu et les reçoivent tous, à cause de la pluie et du froid, avec « *une humanité peu ordinaire* » (*Actes* 28:2).
 
-Ailleurs, « *Aux Grecs et aux* barbarois » veut dire à tout le monde (*Romains* 1:14).
+Ailleurs, « *Aux* [[Hellenes|Hellēnes]] *et aux* barbarois » veut dire à tout le monde (*Romains* 1:14).
 
 La Septante, la traduction grecque de la Bible hébraïque, n'offre que deux emplois comparés. Dans l'un, l'hébreu a *loʿéz*, un verbe qui dit marmonner : c'est le peuple étranger d'où sort [[Yisraʾel|Yisřāʾél]] (*Psaumes* 114:1).
 

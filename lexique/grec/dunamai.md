@@ -22,7 +22,7 @@ L'hébreu peut aussi le dire d'une lutte. L'**ʾīsh** qui se bat avec [[Yaʿaqo
 
 ### « Si tu veux, tu peux »
 
-Un lépreux se met à genoux devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Si tu veux, tu* dunasai *me purifier* » (*Marc* 1:40). Il ne doute pas du pouvoir ; il s'en remet au vouloir.
+Un lépreux se met à genoux devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Si tu veux, tu* dunasai *me rendre* **tāhōř** » (*Marc* 1:40). Il ne doute pas du pouvoir ; il s'en remet au vouloir.
 
 Le père d'un garçon malade parle à l'inverse : « *si tu* dunē *quelque chose, secours-nous* » (*Marc* 9:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] relève aussitôt ce « si tu peux ».
 
@@ -30,7 +30,7 @@ Le même livre dit aussi ce qu'il n'a pas pu. Dans sa patrie, « *il ne* edunat
 
 ### Ce qui ne se peut pas
 
-Avec une négation, le mot pose une limite. ==Il y a des choses qui ne tiennent pas ensemble== : « *Vous ne* dunasthe *pas servir* **ʾĔlohīm** *et Mamōnas* », l'argent (*Matthieu* 6:24).
+Avec une négation, le mot pose une limite. ==Il y a des choses qui ne tiennent pas ensemble== : « *Vous ne* dunasthe *pas servir* **ʾĔlohīm** *et* mamōna », l'argent (*Matthieu* 6:24).
 
 Mais la limite peut être un simple embarras. Après une guérison connue de toute la ville, les chefs de [[Yerushalayim|Yəřūshālayim]] se disent entre eux : « *nous ne* dunametha *pas le nier* » (*Actes* 4:16).
 

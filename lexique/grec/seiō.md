@@ -12,7 +12,7 @@ On secoue une lance, une porte, une crinière. Le verbe (*seiō* / σείω) dit
 
 La Septante le met neuf fois sur onze à la place de (*řāʿash* / רָעַשׁ | *seiō* / σείω), trembler, secouer. C'est ce verbe qu'on lit chez [[Ḥaggai|Ḥaggay]], et que la lettre aux Hébreux reprend : « *Une fois encore, moi, je* seisō *non seulement* l'**ʾèřèts**, *mais aussi le* **shāmayim** » (*Hébreux* 12:26 ; *Aggée* 2:6).
 
-Chez Matthieu, ce qui tremble change. Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre à [[Yerushalayim|Yəřūshālayim]], c'est la ville entière, qui demande : « *Qui est celui-ci ?* » (*Matthieu* 21:10). À sa mort, c'est l'**ʾèřèts** (*Matthieu* 27:51). Devant le tombeau, ce sont les gardes : de peur, ils « eseisthēsan *et devinrent comme morts* » (*Matthieu* 28:4).
+Chez *Matthieu*, ce qui tremble change. Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre à [[Yerushalayim|Yəřūshālayim]], c'est la ville entière, qui demande : « *Qui est celui-ci ?* » (*Matthieu* 21:10). À sa mort, c'est l'**ʾèřèts** (*Matthieu* 27:51). Devant le tombeau, ce sont les gardes : de peur, ils « eseisthēsan *et devinrent comme morts* » (*Matthieu* 28:4).
 
 ## D'où nous le savons
 

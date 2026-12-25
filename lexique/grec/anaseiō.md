@@ -12,7 +12,7 @@ On secoue une chevelure en arrière, on brandit une arme, on vide une jarre en l
 
 Le mot paraît deux fois, le même jour, devant [[Pilatos]]. Il propose de relâcher [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Alors les chefs des **kohănīm** « *secouèrent la foule, pour qu'il leur relâche plutôt* [[Bar-ʾAbbaʾ|Bař-ʾAbbāʾ]] » (*Marc* 15:11).
 
-Chez Luc, ce sont les accusateurs qui emploient le mot, contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Il secoue le peuple, en enseignant par toute la* [[Yehudah|Yəhūdāh]]*, depuis le* [[Galil|Gālīl]] *où il a commencé jusqu'ici* » (*Luc* 23:5). ==Un récit montre les chefs qui agitent la foule ; l'autre les montre qui en accusent un homme.== Luc précise le moyen reproché : il enseigne.
+Chez [[Loukas|Lūqās]], ce sont les accusateurs qui emploient le mot, contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Il secoue le peuple, en enseignant par toute la* [[Yehudah|Yəhūdāh]]*, depuis le* [[Galil|Gālīl]] *où il a commencé jusqu'ici* » (*Luc* 23:5). ==Un récit montre les chefs qui agitent la foule ; l'autre les montre qui en accusent un homme.== [[Loukas|Lūqās]] précise le moyen reproché : il enseigne.
 
 ## D'où nous le savons
 

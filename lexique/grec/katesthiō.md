@@ -17,7 +17,7 @@ Du grain tombe au bord du chemin. « *Les oiseaux vinrent et le dévorèrent* 
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie presque toujours pour (*ʾākhal* / אָכַל | *katesthiō* / κατεσθίω), « manger » : 98 emplois sur 105 comparés. L'hébreu dit d'un seul verbe le repas et la destruction. ==Le feu tombe, il « mange » l'offrande, le bois, les pierres== (*1 Rois* 18:38). Le grec choisit là « dévorer ».
 
-Un psaume le dit d'une ardeur. Les disciples s'en souviennent devant les tables renversées : « *l'ardeur pour ta maison me dévorera* » (*Jean* 2:17, d'après *Psaumes* 69:10).
+Un psaume le dit d'une ardeur. Les disciples s'en souviennent devant les tables renversées : « *l'ardeur pour ta maison me dévorera* » (*Jean* 2:17, d'après *Psaumes* 69:10 (69:9)).
 
 ### Manger des gens
 

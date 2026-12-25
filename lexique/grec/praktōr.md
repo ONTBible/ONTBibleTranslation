@@ -10,7 +10,7 @@
 
 Tu marches vers le magistrat avec ton adversaire. Arrange-toi avec lui en route, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], sinon il te traînera devant le juge, « *et le juge te livrera au* praktōr, *et le* praktōr *te jettera en prison* » (*Luc* 12:58).
 
-Le (*praktōr* / πράκτωρ) est celui qui fait payer. Le mot vient de *prassō*, « faire », qui veut dire aussi « exiger une somme ». À Athènes, il recouvrait l'argent dû. Ailleurs, il levait l'impôt. Les poètes en ont fait un vengeur, qui réclame le prix d'une faute.
+Le (*praktōr* / πράκτωρ) est celui qui fait payer. Le mot vient de *prassō*, « faire », qui veut dire aussi « exiger une somme ». À [[Athenai|Athēnai]], il recouvrait l'argent dû. Ailleurs, il levait l'impôt. Les poètes en ont fait un vengeur, qui réclame le prix d'une faute.
 
 « Officier de justice » convient, mais efface l'argent. La suite le rend : on ne sort pas de là avant d'avoir payé la dernière petite pièce (*Luc* 12:59).
 

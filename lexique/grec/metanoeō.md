@@ -16,7 +16,7 @@ La Septante, la traduction grecque de la Bible hébraïque, le prend trois fois 
 
 Dans la bouche de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], puis de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], le verbe est un appel : « Metanoeite, *car il s'est approché, le règne des* **shāmayim** » (*Matthieu* 3:2 et 4:17). Le français reçu dit « repentez-vous », et l'on pense à des larmes. Le verbe grec parle d'abord de la pensée qui change.
 
-Le changement se voit ensuite dans ce qu'on fait. Une lettre de l'*Apocalypse* le demande à l'assemblée d'[[Efesos]] : « *Souviens-toi donc d'où tu es tombé,* metanoēson, *et fais les premières œuvres* » (*Apocalypse* 2:5). Ce livre compte à lui seul 12 des 34 emplois.
+Le changement se voit ensuite dans ce qu'on fait. Une lettre de l'*Apocalypse* le demande au **qāhāl** d'[[Efesos]] : « *Souviens-toi donc d'où tu es tombé,* metanoēson, *et fais les premières œuvres* » (*Apocalypse* 2:5). Ce livre compte à lui seul 12 des 34 emplois.
 
 ### Entre deux frères
 

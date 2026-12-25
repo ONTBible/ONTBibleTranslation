@@ -11,7 +11,7 @@
 
 Un homme fort garde sa cour, bien armé. Mais un plus fort « epelthōn *le vainc* » et prend ses armes (*Luc* 11:22). (*eperkhomai* / ἐπέρχομαι), c'est venir, avec *epi*, « sur », devant : ==arriver sur quelqu'un==. Les Grecs le disent de l'assaillant, du malheur, de ce qui survient d'un coup.
 
-Ce qui arrive ainsi est souvent redouté. Jacques écrit aux riches : « *pleurez à grands cris sur vos misères* eperkhomenais » (*Jacques* 5:1).
+Ce qui arrive ainsi est souvent redouté. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] écrit aux riches : « *pleurez à grands cris sur vos misères* eperkhomenais » (*Jacques* 5:1).
 
 La même image sert pour un don. Le **malʾākh** répond à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « *la* **Řūaḥ ha-Qodèsh** epeleusetai *sur toi* » (*Luc* 1:35). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de même à ses envoyés en *Actes* 1:8.
 

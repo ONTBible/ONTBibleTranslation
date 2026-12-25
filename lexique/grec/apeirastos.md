@@ -11,7 +11,7 @@
 
 *Peirazō*, c'est mettre à l'épreuve, tenter. (*apeirastos* / ἀπείραστος) nie ce verbe, et l'on peut l'entendre de deux façons : celui que rien ne peut tenter, ou celui qui n'a pas l'expérience d'une chose.
 
-La lettre de Jacques répond à l'homme qui dit : c'est **ʾĔlohīm** qui me tente. « *Car* **ʾĔlohīm** *est* apeirastos *des maux, et lui-même ne tente personne* » (*Jacques* 1:13). ==Le mal ne le tente pas, ou il lui est étranger== : les dictionnaires donnent les deux.
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] répond à l'homme qui dit : c'est **ʾĔlohīm** qui me tente. « *Car* **ʾĔlohīm** *est* apeirastos *des maux, et lui-même ne tente personne* » (*Jacques* 1:13). ==Le mal ne le tente pas, ou il lui est étranger== : les dictionnaires donnent les deux.
 
 ## D'où nous le savons
 

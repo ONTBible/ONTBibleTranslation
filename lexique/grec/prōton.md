@@ -11,7 +11,7 @@
 
 « D'abord » : avant toute autre chose. (*prōton* / πρῶτον) est l'adjectif *prōtos*, « premier », pris au neutre, la forme des choses, et employé comme un adverbe. Il range les actes dans l'ordre.
 
-La première lettre à Timothée demande d'honorer les veuves qui n'ont personne (*1 Timothée* 5:3 et 5). Mais si l'une d'elles a des enfants ou des petits-enfants, « *qu'ils apprennent* prōton *à honorer leur propre maison et à rendre à leurs parents ce qu'ils ont reçu d'eux* » (*1 Timothée* 5:4).
+La première lettre à [[Timoteos|Timotheos]] demande d'honorer les veuves qui n'ont personne (*1 Timothée* 5:3 et 5). Mais si l'une d'elles a des enfants ou des petits-enfants, « *qu'ils apprennent* prōton *à honorer leur propre maison et à rendre à leurs parents ce qu'ils ont reçu d'eux* » (*1 Timothée* 5:4).
 
 ## D'où nous le savons
 

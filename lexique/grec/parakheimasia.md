@@ -12,7 +12,7 @@
 
 En hiver, un bateau antique cherche un port et y attend la belle saison. Ce séjour, c'est la (*parakheimasia* / παραχειμασία), l'hivernage. Le nom vient du verbe *parakheimazō*, « passer l'hiver quelque part ».
 
-Il paraît une seule fois, dans le voyage de [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Rome|Rōmē]]. Le navire est à l'abri en [[Krete|Krētē]], mais « *le port n'étant pas bien situé pour la* parakheimasia*, la plupart décidèrent de prendre la mer* » (*Actes* 27:12). Ils espèrent atteindre un autre port de la même île. [[Shaʾul-de-Tarsos|Shāʾūl]] avait déconseillé de repartir. La tempête les prend peu après.
+Il paraît une seule fois, dans le voyage de [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Rome|Rōmē]]. Le navire est à l'abri en [[Krete|Krētē]], mais « *le port n'étant pas bien situé pour la* parakheimasia*, la plupart décidèrent de prendre la mer* » (*Actes* 27:12). Ils espèrent atteindre [[Foinix]], un autre port de la même île. [[Shaʾul-de-Tarsos|Shāʾūl]] avait déconseillé de repartir. La tempête les prend peu après.
 
 ## D'où nous le savons
 

@@ -13,7 +13,7 @@ Quelqu'un tient les comptes et s'arrange pour que la somme soit fausse. C'est un
 
 C'est bien ce que craint la lettre aux Colossiens : « *Je dis cela pour que personne ne vous* paralogizētai *par un discours persuasif* » (*Colossiens* 2:4).
 
-Chez Jacques, celui qui trompe et celui qui est trompé sont la même personne : « *Devenez de ceux qui font la parole, et non pas seulement des auditeurs* paralogizomenoi *vous-mêmes* » (*Jacques* 1:22). La suite compare cet auditeur à un homme qui regarde son visage dans un miroir, puis s'en va et oublie comment il était.
+Chez [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], celui qui trompe et celui qui est trompé sont la même personne : « *Devenez de ceux qui font la parole, et non pas seulement des auditeurs* paralogizomenoi *vous-mêmes* » (*Jacques* 1:22). La suite compare cet auditeur à un homme qui regarde son visage dans un miroir, puis s'en va et oublie comment il était.
 
 ## D'où nous le savons
 

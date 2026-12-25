@@ -12,7 +12,7 @@
 
 On soulève un bateau pour le passer par-dessus des rochers. *Huper*, « au-dessus », et *airō*, « lever » : le verbe dit ce geste. À la forme où l'on agit sur soi, (*huperairomai* / ὑπεραίρομαι), c'est soi-même qu'on hisse au-dessus des autres.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit deux fois dans le même verset. Il vient de parler de révélations extraordinaires. « *Afin que je ne* huperairōmai *pas, il m'a été donné une épine dans la* **bāsāř**, *un* **malʾākh** *de* **ha-sātān**, *pour me frapper, afin que je ne* huperairōmai *pas* » (*2 Corinthiens* 12:7). Le but encadre la phrase, avant et après la douleur.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit deux fois dans le même verset. Il vient de parler de révélations extraordinaires. « *Afin que je ne* huperairōmai *pas, il m'a été donné une épine dans le* **bāsāř**, *un* **malʾākh** *de* **ha-sātān**, *pour me frapper, afin que je ne* huperairōmai *pas* » (*2 Corinthiens* 12:7). Le but encadre la phrase, avant et après la douleur.
 
 L'autre emploi décrit l'homme sans loi, celui qui « huperairomenos *au-dessus de tout ce qu'on appelle* **ʾĕlohīm** *ou qu'on vénère* » va jusqu'à s'asseoir dans le Temple (*2 Thessaloniciens* 2:4).
 

@@ -24,7 +24,7 @@ Après « si », il marque le doute : « si jamais », « peut-être » (*
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] double volontiers la conclusion : *ara oun*, « ainsi donc ». On le lit en *Romains* 5:18, et plusieurs fois encore dans ses lettres.
 
-La Septante n'offre que 14 emplois comparés. Cinq fois, l'hébreu a (*ʾakh* / אַךְ | *ara* / ἄρα), « sûrement ». Ainsi [[ʾAvimelekh|ʾĂvīmèlèkh]] dit à [[Yitsḥaq|Yitsḥāq]] : « *Sûrement, la voilà, c'est ta femme !* » (*Genèse* 26:9).
+La Septante n'offre que 14 emplois comparés. Cinq fois, l'hébreu a (*ʾakh* / אַךְ | *ara* / ἄρα), « sûrement ». Ainsi [[ʾAvimelekh|ʾĂvīmèlèkh]] dit à [[Yitsḥaq|Yitsḥāq]] : « *Sûrement, la voilà, c'est ta femme !* » (*Genèse* 26:9). Une édition de la Septante y lit plutôt l'autre *ara*, celui qui interroge : « *Est-ce donc ta femme ?* »
 
 ## D'où nous le savons
 

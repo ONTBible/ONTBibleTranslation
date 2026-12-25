@@ -13,7 +13,7 @@ Des ouvriers ont travaillé depuis le matin. D'autres arrivent pour la dernière
 
 Ce poids se partage : « *Portez les* barē *les uns des autres* » (*Galates* 6:2). Il se limite aussi. La lettre envoyée de [[Yerushalayim|Yəřūshālayim]] aux disciples des **gōyim** promet de ne leur imposer aucun autre *baros* que le nécessaire (*Actes* 15:28).
 
-Le grec connaît encore un bon poids, celui de l'abondance ou de l'autorité. [[Shaʾul-de-Tarsos|Shāʾūl]] oppose ainsi la détresse, légère et d'un moment, à « *un* baros *éternel de* **kāvōd** » (*2 Corinthiens* 4:17). ==En hébreu, le **kāvōd** vient justement d'une racine qui dit le poids.== Le mot grec de ce verset, *doxa*, ne le laisse pas entendre.
+Le grec connaît encore un bon poids, celui de l'abondance ou de l'autorité. [[Shaʾul-de-Tarsos|Shāʾūl]] oppose ainsi la détresse, légère et d'un moment, à « *un* baros aiōnion *de* **kāvōd** », un poids « de l'âge » (*2 Corinthiens* 4:17). ==En hébreu, le **kāvōd** vient justement d'une racine qui dit le poids.== Le mot grec de ce verset, *doxa*, ne le laisse pas entendre.
 
 ## D'où nous le savons
 

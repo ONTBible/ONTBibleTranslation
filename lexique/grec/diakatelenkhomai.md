@@ -10,7 +10,7 @@
 
 Dans un débat, on montre à l'autre qu'il a tort. Le verbe (*diakatelenkhomai* / διακατελέγχομαι) empile deux petits mots, *dia* et *kata*, sur le verbe *elenkhō*, « convaincre d'erreur ». Les deux renforcent : c'est réfuter jusqu'au bout.
 
-L'homme s'appelle [[Apollos|Apollōs]]. Il est arrivé en [[Akhaia]], « *car avec vigueur il* diakatēlenkheto *les [[Ioudaioi|Yəhūdīm]] en public, montrant par les Écritures que l'Oint est* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Actes* 18:28). Lui-même est [[Ioudaioi|Yəhūdī]], et « *puissant dans les Écritures* » (*Actes* 18:24).
+L'homme s'appelle [[Apollos|Apollōs]]. Il est arrivé en [[Akhaia]], « *car avec vigueur il* diakatēlenkheto *les* [[Ioudaioi|Yəhūdīm]] *en public, montrant par les Écritures que l'Oint est* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Actes* 18:28). Lui-même est [[Ioudaioi|Yəhūdī]], et « *puissant dans les Écritures* » (*Actes* 18:24).
 
 ## D'où nous le savons
 

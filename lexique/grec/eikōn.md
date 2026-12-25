@@ -10,7 +10,7 @@
 
 ### La tête sur la pièce
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande qu'on lui montre un denier. « *De qui porte-t-il* l'eikona *et l'inscription ?* » On répond : « *De César* » (*Luc* 20:24). L'(*eikōn* / εἰκών) est une image, peinte, sculptée ou frappée. Notre « icône » en vient.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande qu'on lui montre un denier. « *De qui porte-t-il* l'eikona *et l'inscription ?* » On répond : « *De* Kaisar », l'empereur (*Luc* 20:24). L'(*eikōn* / εἰκών) est une image, peinte, sculptée ou frappée. Notre « icône » en vient.
 
 Une ressemblance peut être due au hasard. L'*eikōn*, elle, ==tient de quelqu'un== : la pièce tient de l'empereur, l'enfant tient de ses parents.
 

@@ -23,7 +23,7 @@ On voit une étoile (*Matthieu* 2:2). On voit aussi ce qui ne se voit pas avec l
 
 ### Traverser une chose
 
-« *Voir la mort* », c'est mourir. [[Shimʿon-le-tsaddiq|Shimʿōn]] sait qu'il ne la verra pas « *avant d'avoir vu l'Oint du Seigneur* » (*Luc* 2:26). Le même verset met les deux emplois côte à côte.
+« *Voir la mort* », c'est mourir. [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] sait qu'il ne la verra pas « *avant d'avoir vu l'Oint du Seigneur* » (*Luc* 2:26). Le même verset met les deux emplois côte à côte.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu placé dessous est (*řāʾāh* / רָאָה | *horaō* / ὁράω), « voir » : 108 emplois comparés sur 130. C'est le verbe de *Genèse* 1:4, où **ʾĔlohīm** voit que la lumière est **tōv**.
 
@@ -31,7 +31,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu plac�
 
 Au passif, *ōfthē* se dit de celui qui apparaît : il « fut vu », ou « se fit voir ». Un **malʾākh** du Seigneur *ōfthē* à [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], debout près de l'autel (*Luc* 1:11). « *Le* **ʾĔlohīm** *de la* **kāvōd** ōfthē *à notre père* [[ʾAvraham|ʾAvřāhām]] », dit [[Stefanos]] (*Actes* 7:2).
 
-L'hébreu fait de même : en *Genèse* 12:7, **YHWH** *wa-yyéřāʾ* à [[ʾAvraham|ʾAvřām]], du même verbe *řāʾāh*, tourné vers celui qui se montre.
+L'hébreu fait de même : en *Genèse* 12:7, **YHWH** *wa-yéřāʾ* à [[ʾAvraham|ʾAvřām]], du même verbe *řāʾāh*, tourné vers celui qui se montre.
 
 *Jean* pose pourtant une limite : « **ʾĔlohīm**, *personne ne l'a jamais vu* » (*Jean* 1:18). La phrase continue avec celui qui l'a fait connaître.
 

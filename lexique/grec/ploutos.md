@@ -21,7 +21,7 @@ Dans l'explication de la parabole du semeur, une part du grain tombe parmi les �
 
 ### Une profondeur
 
-Les lettres de [[Shaʾul-de-Tarsos|Shāʾūl]] prennent le même mot pour ce qu'**ʾĔlohīm** a en abondance : le *ploutos* de sa bonté (*Romains* 2:4), ou « *le* ploutos *de sa faveur* » (*Éphésiens* 1:7). Une exclamation en fait un abîme : « *Ô profondeur du* ploutos, *de la* **ḥokhmāh** *et de la connaissance d'**ʾĔlohīm** *!* » (*Romains* 11:33).
+Les lettres de [[Shaʾul-de-Tarsos|Shāʾūl]] prennent le même mot pour ce qu'**ʾĔlohīm** a en abondance : le *ploutos* de sa bonté (*Romains* 2:4), ou « *le* ploutos *de sa faveur* » (*Éphésiens* 1:7). Une exclamation en fait un abîme : « *Ô profondeur du* ploutos, *de la* **ḥokhmāh** *et de la connaissance* d'**ʾĔlohīm** *!* » (*Romains* 11:33).
 
 ## D'où nous le savons
 

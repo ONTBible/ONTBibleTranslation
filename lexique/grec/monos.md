@@ -22,7 +22,7 @@ Le même mot veut dire « le seul ». Il ne parle plus d'isolement : il écart
 
 Au neutre, *monon* devient « seulement ». Un homme apprend que sa fille est morte, et il entend : « *N'aie pas peur,* monon *fais confiance* » (*Marc* 5:36).
 
-Avec une négation, la limite saute : « non seulement… mais encore ». Selon Jean, on cherche à tuer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parce que « *non* monon *il défaisait le* shabbat, *mais encore il appelait* **ʾĔlohīm** *son propre père* » (*Jean* 5:18).
+Avec une négation, la limite saute : « non seulement… mais encore ». Selon Jean, on cherche à tuer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parce que « *non* monon *il défaisait le* *shabbāth*, *mais encore il appelait* **ʾĔlohīm** *son propre père* » (*Jean* 5:18).
 
 ### Ce que l'hébreu met à part
 

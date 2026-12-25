@@ -12,7 +12,7 @@
 
 On met de la myrrhe dans du vin : c'est (*smurnizō* / σμυρνίζω). Le verbe est fait sur *smurna*, la myrrhe. On peut le comprendre de deux façons, parfumer le vin ou le droguer.
 
-Des soldats emmènent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] au lieu du Crâne. « *Et ils lui donnaient du vin* esmurnismenon, *mais lui n'en prit pas* » (*Marc* 15:23). La phrase suivante dit qu'on le met en croix. *Marc* n'explique ni pourquoi on lui tend ce vin, ni pourquoi il le refuse.
+Des soldats emmènent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à [[Golgotha]], le lieu du Crâne. « *Et ils lui donnaient du vin* esmurnismenon, *mais lui n'en prit pas* » (*Marc* 15:23). La phrase suivante dit qu'on le met en croix. *Marc* n'explique ni pourquoi on lui tend ce vin, ni pourquoi il le refuse.
 
 ## D'où nous le savons
 

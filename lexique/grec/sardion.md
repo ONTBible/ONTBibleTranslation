@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Une pierre rouge, un peu transparente, qui servait de sceau et que l'on portait en bijou. Son nom, (*sardion* / σάρδιον), veut dire « la pierre de Sardes ». Les Anciens en distinguaient deux : la rouge, notre cornaline, et la brune, notre sardoine.
+Une pierre rouge, un peu transparente, qui servait de sceau et que l'on portait en bijou. Son nom, (*sardion* / σάρδιον), veut dire « la pierre de [[Sardeis]] ». Les Anciens en distinguaient deux : la rouge, notre cornaline, et la brune, notre sardoine.
 
 La Septante l'emploie pour l'hébreu *ʾodèm*. C'est la toute première pierre du pectoral que porte le **kohén gādōl** (*Exode* 28:17).
 

@@ -18,7 +18,7 @@ L'intendant voit son maître lui retirer sa charge (*Luc* 16:3). [[Miryam-de-Bei
 
 ### Écarter la faute
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie d'abord pour (*sūř* / סוּר | *afaireō* / ἀφαιρέω), « s'écarter », et ici « faire s'écarter » : 32 fois sur 117 emplois comparés. La faute s'enlève de la même façon, comme une chose qu'on ôte de quelqu'un. Le sang des taureaux et des boucs ne peut pas l'enlever (*Hébreux* 10:4). **ʾĔlohīm** annonce qu'il le fera : « *quand j'enlèverai leurs fautes* » (*Romains* 11:27).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie d'abord pour (*sūř* / סוּר | *afaireō* / ἀφαιρέω), « s'écarter », et ici « faire s'écarter » : 32 fois sur 117 emplois comparés. La faute s'enlève de la même façon, comme une chose qu'on ôte de quelqu'un. Le sang des taureaux et des boucs ne peut pas l'enlever (*Hébreux* 10:4). **ʾĔlohīm** annonce qu'il le fera : « *quand j'enlèverai leurs* **ḥattāʾth** » (*Romains* 11:27).
 
 ### Ni ajouter ni retrancher
 

@@ -21,7 +21,7 @@ Les Grecs ont sans doute emprunté ce nom à une langue sémitique, de la famill
 
 Plusieurs versets mesurent l'or à ce qui le dépasse. Des guides disent qu'un serment par le Temple ne compte pas, mais qu'un serment par son or engage. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur demande : « *qu'est-ce qui est plus grand, le* khrusos, *ou le Temple qui a rendu* **qādōsh** *le* khrusos *?* » (*Matthieu* 23:17).
 
-À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] dit que le divin n'est pas semblable « *à du* khrusos, *à de l'argent ou à de la pierre* », travaillés par l'art de l'homme (*Actes* 17:29). Et la lettre de Jacques écrit aux riches : « *votre* khrusos *et votre argent sont rouillés* » (*Jacques* 5:3).
+À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] dit que le divin n'est pas semblable « *à du* khrusos, *à de l'argent ou à de la pierre* », travaillés par l'art de l'homme (*Actes* 17:29). Et la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] écrit aux riches : « *votre* khrusos *et votre argent sont rouillés* » (*Jacques* 5:3).
 
 ## D'où nous le savons
 

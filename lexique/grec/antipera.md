@@ -10,7 +10,7 @@
 
 Il y a de l'eau, et une autre rive. Ce qui se trouve là-bas, de l'autre côté, est (*antipera* / ἀντιπέρα) : *anti*, « en face », et *pera*, « au-delà ». Les Grecs disaient ainsi l'Asie « et la côte d'en face ».
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et ses disciples ont traversé le lac dans la tempête. « *Ils abordèrent au pays des Géraséniens, qui est* antipera *du* [[Galil|Gālīl]] » (*Luc* 8:26).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et ses disciples ont traversé le lac dans la tempête. « *Ils abordèrent au pays des gens de* [[Gerasa]], *qui est* antipera *du* [[Galil|Gālīl]] » (*Luc* 8:26).
 
 ## D'où nous le savons
 

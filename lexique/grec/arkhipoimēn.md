@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Plusieurs bergers, et l'un d'eux répond de tous : c'est l'(*arkhipoimēn* / ἀρχιποίμην), le premier berger. Le mot a servi en dehors des textes bibliques : on l'a lu en Égypte, sur l'étiquette d'une momie.
+Plusieurs bergers, et l'un d'eux répond de tous : c'est l'(*arkhipoimēn* / ἀρχιποίμην), le premier berger. Le mot a servi en dehors des textes bibliques : on l'a lu en [[Mitsrayim|Mitsřayim]], sur l'étiquette d'une momie.
 
 La lettre s'adresse aux anciens. Elle leur demande de faire paître le troupeau d'**ʾĔlohīm** sans dominer ceux qui leur sont confiés. Puis elle ajoute : « *Et quand paraîtra l'*arkhipoimēn, *vous recevrez la couronne de* **kāvōd** *qui ne se fane pas* » (*1 Pierre* 5:4). ==Les anciens sont donc eux-mêmes des bergers placés sous un autre.== On y reconnaît [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], que la lettre aux Hébreux appelle « *le grand berger des brebis* » (*Hébreux* 13:20).
 

@@ -20,7 +20,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, dix emplois sur
 
 ### Une lettre s'écoute
 
-« Épître » fait penser à un livre qu'on lit seul. Ces lettres-là se dictent et se lisent à voix haute. Une main tient la plume pour un autre : « *moi,* [[Tertios]], *qui ai écrit* l'epistolē » (*Romains* 16:22). Et une fois lue chez les Colossiens, la lettre doit circuler : « *faites qu'elle soit lue aussi dans le* **qāhāl** *des Laodicéens* » (*Colossiens* 4:16).
+« Épître » fait penser à un livre qu'on lit seul. Ces lettres-là se dictent et se lisent à voix haute. Une main tient la plume pour un autre : « *moi,* [[Tertios]], *qui ai écrit* l'epistolē » (*Romains* 16:22). Et une fois lue à [[Kolossai]], la lettre doit circuler : « *faites qu'elle soit lue aussi dans le* **qāhāl** *de ceux de* [[Laodikeia]] » (*Colossiens* 4:16).
 
 ### Des gens en guise de lettre
 

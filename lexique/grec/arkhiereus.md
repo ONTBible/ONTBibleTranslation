@@ -14,13 +14,13 @@
 
 Un seul homme entre dans la partie la plus retirée du sanctuaire, et une seule fois dans l'année. Dans la seconde tente entre, « *une fois l'an, l'*arkhiereus *seul, non sans du sang* » (*Hébreux* 9:7). Le mot (*arkhiereus* / ἀρχιερεύς) met devant *hiereus*, le **kohén**, l'élément *arkhi-*, qui dit le premier rang.
 
-Les cités grecques avaient leurs *arkhiereis*, et l'on nommait ainsi en grec le grand pontife de Rome. À [[Yerushalayim|Yəřūshālayim]], c'est le **kohén gādōl**, « le grand **kohén** ». La *Tōřāh* le décrit comme « *le* **kohén** *plus grand que ses frères, sur la tête de qui est versée l'huile de l'onction* » (*Lévitique* 21:10). La Septante, la traduction grecque de la Bible hébraïque, n'emploie presque pas *arkhiereus* : deux cas seulement ont pu être comparés.
+Les cités grecques avaient leurs *arkhiereis*, et l'on nommait ainsi en grec le grand pontife de [[Rome|Rōmē]]. À [[Yerushalayim|Yəřūshālayim]], c'est le **kohén gādōl**, « le grand **kohén** ». La *Tōřāh* le décrit comme « *le* **kohén** *plus grand que ses frères, sur la tête de qui est versée l'huile de l'onction* » (*Lévitique* 21:10). La Septante, la traduction grecque de la Bible hébraïque, n'emploie presque pas *arkhiereus* : deux cas seulement ont pu être comparés.
 
 ### Pourquoi ils sont plusieurs
 
 Dans la *Tōřāh*, le **kohén** qui reçoit l'onction officie « *à la place de son père* » (*Lévitique* 16:32) : ils se succèdent, un à la fois. Or le mot est au pluriel dans plus de la moitié de ses emplois, 66 sur 122. [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] réunit « *tous les* arkhiereis *et les scribes du peuple* » (*Matthieu* 2:4).
 
-On comprend d'ordinaire que ce pluriel réunit celui qui est en charge, ceux qui l'ont été, et les hommes de leurs familles. Luc date même son récit « *sous l'*arkhiereus [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān]] *et* [[Qayafa|Qayyāfāʾ]] » (*Luc* 3:2) : un titre au singulier, deux noms.
+On comprend d'ordinaire que ce pluriel réunit celui qui est en charge, ceux qui l'ont été, et les hommes de leurs familles. [[Loukas|Lūqās]] date même son récit « *sous l'*arkhiereus [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān]] *et* [[Qayafa|Qayyāfāʾ]] » (*Luc* 3:2) : un titre au singulier, deux noms.
 
 Au pluriel, le mot désigne donc surtout un groupe qui décide. Avec les anciens et les scribes, il forme la liste de ceux par qui [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce qu'il doit être « *rejeté* » (*Marc* 8:31).
 

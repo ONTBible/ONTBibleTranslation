@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un étranger meurt loin de chez lui, et il faut une place pour l'enterrer. À [[Yerushalayim|Yəřūshālayim]], les chefs des **kohănīm** ont sur les bras l'argent rendu par [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], et ils disent qu'il n'est pas permis de le verser au trésor du Temple. « *Ils achetèrent avec cela le champ du Potier, pour la* tafē *des étrangers* » (*Matthieu* 27:7).
+Un étranger meurt loin de chez lui, et il faut une place pour l'enterrer. À [[Yerushalayim|Yəřūshālayim]], les chefs des **kohănīm** ont sur les bras l'argent rendu par [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], et ils disent qu'il n'est pas permis de le verser au trésor du Temple. « *Ils achetèrent avec cela le champ du Potier, pour la* tafēn *des étrangers* » (*Matthieu* 27:7).
 
 La (*tafē* / ταφή) est l'enterrement, l'acte de mettre un mort en terre. Les Grecs l'ont dit aussi du lieu, et, en [[Mitsrayim|Mitsřayim]], de la momie elle-même. Le mot est parent de *tafos*, la tombe.
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un homme aux liens, un détenu : (*desmōtēs* / δεσμώτης). Le mot dit la même chose que *desmios*, et il vient de la même famille. Ici, il ne paraît que dans un chapitre, celui de la traversée vers l'Italie, où [[Shaʾul-de-Tarsos|Shāʾūl]] n'est pas le seul prisonnier à bord : on remet « [[Shaʾul-de-Tarsos|Shāʾūl]] *et quelques autres* desmōtas *à un centurion du nom* d'[[Ioulios]] » (*Actes* 27:1).
+Un homme aux liens, un détenu : (*desmōtēs* / δεσμώτης). Le mot dit la même chose que *desmios*, et il vient de la même famille. Ici, il ne paraît que dans un chapitre, celui de la traversée vers l'[[Italia]], où [[Shaʾul-de-Tarsos|Shāʾūl]] n'est pas le seul prisonnier à bord : on remet « [[Shaʾul-de-Tarsos|Shāʾūl]] *et quelques autres* desmōtas *à un centurion du nom* d'[[Ioulios]] » (*Actes* 27:1).
 
 Quand le bateau s'échoue et que l'arrière se disloque, les soldats craignent une évasion : « *Le projet des soldats fut de tuer les* desmōtas, *de peur que l'un d'eux ne s'enfuie à la nage* » (*Actes* 27:42). Le centurion les en empêche, parce qu'il veut sauver [[Shaʾul-de-Tarsos|Shāʾūl]]. Tous arrivent à terre (*Actes* 27:44).
 

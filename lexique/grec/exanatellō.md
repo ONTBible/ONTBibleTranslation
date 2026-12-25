@@ -10,7 +10,7 @@ Un grain tombe sur un sol pierreux, avec très peu de terre. Il lève tout de su
 
 (*exanatellō* / ἐξανατέλλω) empile deux petits mots devant le verbe : *ex*, « hors de », et *ana*, « vers le haut ». ==La pousse sort et monte.== Sans *ex*, *anatellō* se dit du soleil, dans la phrase d'après.
 
-Dans ces deux versets, la plante pousse d'elle-même. Le verbe peut aussi vouloir dire « faire pousser ». La Septante, la traduction grecque de la Bible hébraïque, l'emploie ainsi au Jardin, en *Genèse* 2:9 : **YHWH** **ʾĔlohīm** fait sortir de l'**ʾădāmāh** toutes sortes d'arbres.
+Dans ces deux versets, la plante pousse d'elle-même. Le verbe peut aussi vouloir dire « faire pousser ». La Septante, la traduction grecque de la Bible hébraïque, l'emploie ainsi au Jardin, en *Genèse* 2:9 : **ʾĔlohīm** y fait sortir de la terre toutes sortes d'arbres.
 
 ## D'où nous le savons
 

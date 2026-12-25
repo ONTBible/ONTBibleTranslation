@@ -11,7 +11,7 @@
 
 La roche s'ouvre, on peut y entrer, y dormir, s'y cacher, y poser un mort. Le (*spēlaion* / σπήλαιον) est la grotte. Dans la Septante, la traduction grecque de la Bible hébraïque, c'est le plus souvent (*məʿāřāh* / מְעָרָה | *spēlaion* / σπήλαιον) : 22 fois sur 29 emplois comparés. [[ʾEliyyahu|ʾÉliyyāhū]] y passe la nuit quand on en veut à sa vie (*1 Rois* 19:9).
 
-La lettre aux Hébreux se souvient d'hommes errants « *dans les déserts, les montagnes, les* spēlaiois *et les trous de la terre* » (*Hébreux* 11:38). Le tombeau d'[[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] en est un aussi : « *c'était un* spēlaion, *et une pierre était posée dessus* » (*Jean* 11:38).
+La lettre aux Hébreux se souvient d'hommes errants « *dans les déserts, les montagnes, les* spēlaiois *et les trous de la* **ʾèřèts** » (*Hébreux* 11:38). Le tombeau d'[[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] en est un aussi : « *c'était un* spēlaion, *et une pierre était posée dessus* » (*Jean* 11:38).
 
 Trois des six emplois répètent une même parole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans le Temple : « *vous en faites un* spēlaion *de brigands* » (*Matthieu* 21:13). Elle reprend *Jérémie* 7:11, où l'hébreu a bien *məʿāřāh*. **YHWH** y parle de la Maison sur laquelle son **Shém** est proclamé.
 

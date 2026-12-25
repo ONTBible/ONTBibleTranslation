@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Dix-huit personnes sont mortes sous une tour, à Siloam. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande : « *ces* dekaoktō *sur qui la tour est tombée* […], *pensez-vous qu'ils étaient débiteurs plus que tous les habitants de* [[Yerushalayim|Yəřūshālayim]] *?* » (*Luc* 13:4). Il répond non.
+Dix-huit personnes sont mortes sous une tour, à [[Shiloaḥ]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande : « *ces* dekaoktō *sur qui la tour est tombée* […], *pensez-vous qu'ils étaient débiteurs plus que tous les habitants de* [[Yerushalayim|Yəřūshālayim]] *?* » (*Luc* 13:4). Il répond non.
 
 Le nombre (*dekaoktō* / δεκαοκτώ) se construit comme le nôtre : *deka*, dix, et *oktō*, huit. Certaines éditions l'écrivent en deux mots.
 

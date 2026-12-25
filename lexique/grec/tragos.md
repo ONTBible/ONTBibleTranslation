@@ -14,7 +14,7 @@ Le (*tragos* / τράγος) est le bouc, le mâle de la chèvre. Les Grecs conn
 
 La lettre aux Hébreux est seule à l'employer ici, et chaque fois avec le mot « sang ». Elle pense aux offrandes de la *Tōřāh*. Au jour où le **kohén gādōl** entre derrière le voile, il y porte le sang d'un bouc (*Lévitique* 16:15).
 
-L'Oint, dit la lettre, est entré « *non par le sang de* tragōn *et de veaux, mais par son propre sang* » (*Hébreux* 9:12). Le sang des bêtes met à part « *pour la pureté de la* **bāsāř** » (*Hébreux* 9:13). Mais « *il est impossible que le sang de taureaux et de* tragōn *enlève des manquements* » (*Hébreux* 10:4).
+L'Oint, dit la lettre, est entré « *non par le sang de* tragōn *et de veaux, mais par son propre sang* » (*Hébreux* 9:12). Le sang des bêtes met à part « *pour la pureté du* **bāsāř** » (*Hébreux* 9:13). Mais « *il est impossible que le sang de taureaux et de* tragōn *enlève des manquements* » (*Hébreux* 10:4).
 
 ## D'où nous le savons
 

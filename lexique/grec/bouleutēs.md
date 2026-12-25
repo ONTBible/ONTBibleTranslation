@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Le (*bouleutēs* / βουλευτής) siège dans un conseil. À Athènes, il était l'un des membres du Conseil de la ville, la *boulē*. Pour Rome, le grec appelait ainsi un sénateur. Le mot peut aussi désigner, en mauvaise part, celui qui trame un coup.
+Le (*bouleutēs* / βουλευτής) siège dans un conseil. À [[Athenai|Athēnai]], il était l'un des membres du Conseil de la ville, la *boulē*. Pour [[Rome|Rōmē]], le grec appelait ainsi un sénateur. Le mot peut aussi désigner, en mauvaise part, celui qui trame un coup.
 
 Un seul homme porte ce titre ici, dans deux récits : [[Yosef-de-Harimataia|Yōséf de Harimathaia]]. *Marc* le dit « bouleutēs *en vue* ». Il ose entrer chez [[Pilatos]] et lui demande le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 15:43).
 

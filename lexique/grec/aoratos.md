@@ -13,7 +13,7 @@ Le verbe *horaō* veut dire « voir ». Avec le petit *a-* qui nie, (*aoratos*
 
 Dans la *Bəřīth Ḥădāshāh*, le mot arrive presque chaque fois avec son contraire. Les choses *aorata* d'**ʾĔlohīm** « *se laissent voir* » depuis la création du monde, à travers ce qu'il a fait (*Romains* 1:20). Le Fils est « *l'image* d'**ʾĔlohīm** aoratou » (*Colossiens* 1:15). Et [[Mosheh|Moshèh]], quittant [[Mitsrayim|Mitsřayim]], tint bon « *comme voyant l'*aoraton » (*Hébreux* 11:27). ==On ne le voit pas, et il est question de voir.==
 
-La Septante, la traduction grecque de la Bible hébraïque, ne l'emploie que deux fois dans les livres comparés. L'une est au tout début : la **ʾèřèts** y est *aoratos* là où l'hébreu dit *thohū*, sans forme (*Genèse* 1:2).
+La Septante, la traduction grecque de la Bible hébraïque, ne l'emploie que deux fois dans les livres comparés. L'une est au tout début : l'**ʾèřèts** y est *aoratos* là où l'hébreu dit *thohū*, sans forme (*Genèse* 1:2).
 
 ## D'où nous le savons
 

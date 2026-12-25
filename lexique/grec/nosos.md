@@ -20,9 +20,9 @@ Plusieurs versets nomment à côté les **řūaḥ** mauvaises ou les *daimonia*
 
 ### Porter les maladies
 
-*Matthieu* 8:17 cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Lui, il a pris nos faiblesses, et il a porté les* nosoi ». L'hébreu d'*Ésaïe* 53:4 a deux mots, la maladie puis la douleur, et c'est la douleur qui est portée en second. La citation ne suit donc pas l'hébreu mot pour mot.
+*Matthieu* 8:17 cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Lui, il a pris nos faiblesses, et il a porté les* nosoi ». L'hébreu d'*Ésaïe* 53:4 a deux mots, la maladie puis la douleur, et c'est la douleur qui est portée en second. La citation ne suit donc pas l'hébreu mot pour mot. Elle ne suit pas non plus la Septante, la traduction grecque de la Bible hébraïque, où il porte « nos manquements ».
 
-La Septante, la traduction grecque de la Bible hébraïque, n'offre que sept emplois comparés, répartis sur plusieurs mots hébreux de la maladie.
+Celle-ci n'offre, pour *nosos*, que sept emplois comparés, répartis sur plusieurs mots hébreux de la maladie.
 
 ## D'où nous le savons
 

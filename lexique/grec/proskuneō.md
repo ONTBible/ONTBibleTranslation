@@ -30,7 +30,7 @@ Ce livre a 24 des 60 emplois. Les vingt-quatre anciens s'y prosternent devant ce
 
 ### En quel lieu ?
 
-Une femme de [[Shomron|Shoməřōn]] pose la question à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Nos pères* prosekunēsan *sur cette montagne, et vous, vous dites que c'est à* [[Yerushalayim|Yəřūshālayim]] *qu'est le lieu où il faut* proskunein » (*Jean* 4:20). On montait en effet de loin à [[Yerushalayim|Yəřūshālayim]] pour cela, comme cet Éthiopien qui en revient sur son char (*Actes* 8:27-28). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond que l'heure vient de le faire « *en* **řūaḥ** *et vérité* » (*Jean* 4:23).
+Une femme de [[Shomron|Shoməřōn]] pose la question à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Nos pères* prosekunēsan *sur cette montagne, et vous, vous dites que c'est à* [[Yerushalayim|Yəřūshālayim]] *qu'est le lieu où il faut* proskunein » (*Jean* 4:20). On montait en effet de loin à [[Yerushalayim|Yəřūshālayim]] pour cela, comme [[Le-ministre-venu-de-Kush|cet Éthiopien]] qui en revient sur son char (*Actes* 8:27-28). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond que l'heure vient de le faire « *en* **řūaḥ** *et vérité* » (*Jean* 4:23).
 
 ## D'où nous le savons
 

@@ -13,7 +13,7 @@ Un corps engraisse, un jus de fruit se concentre, l'huile épaissit. Le grec dit
 
 Les deux emplois d'ici sont la même phrase, prise à [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Car le* **lév** *de ce peuple* epakhunthē, *et de leurs oreilles ils ont entendu lourdement* » (*Matthieu* 13:15, *Actes* 28:27). Le **lév** est le lieu où l'on comprend et où l'on décide. ==Devenu épais, il ne comprend plus.==
 
-L'hébreu d'*Ésaïe* 6:10 est plus rude. C'est un ordre, donné à celui qu'on envoie parler : « *Rends gras le* **lév** *de ce peuple* ». Le grec constate ce qui est arrivé, l'hébreu commande de le faire arriver.
+L'hébreu d'*Ésaïe* 6:10 est plus rude. C'est un ordre, donné à celui qu'on envoie parler : « *Rends gras le* **lév** *de ce peuple* ». La Septante, la traduction grecque, en avait déjà fait un constat, et c'est elle que les deux récits suivent : l'hébreu commande, le grec dit ce qui est arrivé.
 
 ## D'où nous le savons
 

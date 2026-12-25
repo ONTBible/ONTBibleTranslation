@@ -12,7 +12,7 @@
 
 Deux personnes du même métier, qui exercent la même *tekhnē*, le même savoir-faire : chacune est pour l'autre (*homotekhnos* / ὁμότεχνος). Les Grecs le disent d'un compagnon de travail, et la forme neutre a servi à nommer une corporation, celle des ouvriers de la laine.
 
-À [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] rencontre [[Akulas]] et [[Priskilla]], venus d'Italie. « *Et parce qu'il était* homotekhnos, *il demeurait chez eux et travaillait ; car ils étaient, de métier, faiseurs de tentes* » (*Actes* 18:3).
+À [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] rencontre [[Akulas]] et [[Priskilla]], venus d'[[Italia]]. « *Et parce qu'il était* homotekhnon, *il demeurait chez eux et travaillait ; car ils étaient, de métier, faiseurs de tentes* » (*Actes* 18:3).
 
 ## D'où nous le savons
 

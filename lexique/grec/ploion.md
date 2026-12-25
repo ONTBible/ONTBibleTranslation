@@ -20,9 +20,9 @@ La barque devient aussi un siège. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] monte dans
 
 ### En haute mer
 
-Les *Actes* ont le plus grand nombre d'emplois, 19 sur 67. Le *ploion* y est un navire de mer. Celui qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] vers l'Italie porte du blé et 276 **nèfèsh** (*Actes* 27:37-38). La tempête le brise, et des hommes gagnent la terre sur ses débris (27:44). Dans ce récit, *naus* apparaît une fois, au moment où le bateau s'échoue (27:41).
+Les *Actes* ont le plus grand nombre d'emplois, 19 sur 67. Le *ploion* y est un navire de mer. Celui qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] vers l'[[Italia]] porte du blé et 276 **nèfèsh** (*Actes* 27:37-38). La tempête le brise, et des hommes gagnent la terre sur ses débris (27:44). Dans ce récit, *naus* apparaît une fois, au moment où le bateau s'échoue (27:41).
 
-*Jacques* regarde ces grandes coques poussées par des vents violents : elles « *sont dirigées par un tout petit gouvernail, là où veut l'élan de celui qui tient la barre* » (*Jacques* 3:4). Il parle de la langue.
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] regarde ces grandes coques poussées par des vents violents : elles « *sont dirigées par un tout petit gouvernail, là où le veut l'élan de celui qui gouverne* » (*Jacques* 3:4). Il parle de la langue.
 
 ### Le navire de Yōnāh
 

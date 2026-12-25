@@ -20,7 +20,7 @@ Giflé pour une réponse, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Si j'ai 
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] cite l'Écriture : « *Du chef de ton peuple tu ne parleras pas* kakōs » (*Actes* 23:5). L'hébreu est plus dur : « tu ne maudiras pas » (*Exode* 22:27 (22:28)).
 
-*Jacques* l'applique à la demande : « *Vous demandez et vous ne recevez pas, parce que vous demandez* kakōs » (*Jacques* 4:3). On demande pour dépenser dans ses plaisirs.
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] l'applique à la demande : « *Vous demandez et vous ne recevez pas, parce que vous demandez* kakōs » (*Jacques* 4:3). On demande pour dépenser dans ses plaisirs.
 
 ### Un jeu de mots
 

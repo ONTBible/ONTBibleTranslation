@@ -15,7 +15,7 @@
 
 L'hébreu passe plutôt par le nom : il dit « la **Řūaḥ** d'**ʾĔlohīm** » en *Exode* 31:3, là où la Septante, la traduction grecque, met l'adjectif *theios*. Elle ne le fait que rarement.
 
-Les deux autres emplois se suivent, dans la même lettre : la « theia *puissance* » (*2 Pierre* 1:3), puis la promesse de devenir « *participants d'une* theia *nature* » (*2 Pierre* 1:4).
+Les deux autres emplois se suivent, dans la même lettre : la « theias *puissance* » (*2 Pierre* 1:3), puis la promesse de devenir « *participants d'une* theias *nature* » (*2 Pierre* 1:4).
 
 ## D'où nous le savons
 

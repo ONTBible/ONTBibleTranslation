@@ -11,7 +11,7 @@
 
 De jeunes chevaux, des chèvres font des bonds. C'est (*skirtaō* / σκιρτάω), sauter, bondir. Des poètes grecs l'ont dit aussi du vent.
 
-Luc est seul à l'employer. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] entre et salue [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], qui est enceinte. « *Quand elle entendit la salutation* […], *le petit enfant* eskirtēsen *dans son ventre* » (*Luc* 1:41). Elle dit ensuite qu'il a bondi « *dans l'allégresse* » (*Luc* 1:44). La Septante, la traduction grecque, avait le même verbe pour les deux fils que portait [[Rivqah|Řivqāh]] ; mais l'hébreu dit là qu'ils se heurtaient (*Genèse* 25:22).
+*Luc* est seul à l'employer. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] entre et salue [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], qui est enceinte. « *Quand elle entendit la salutation* […], *le petit enfant* eskirtēsen *dans son ventre* » (*Luc* 1:41). Elle dit ensuite qu'il a bondi « *dans l'allégresse* » (*Luc* 1:44). La Septante, la traduction grecque, avait le même verbe pour les deux fils que portait [[Rivqah|Řivqāh]] ; mais l'hébreu dit là qu'ils se heurtaient (*Genèse* 25:22).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le donne comme un ordre à ses disciples, pour le jour où on les haïra, où on les insultera : « *Réjouissez-vous ce jour-là et* skirtēsate, *car voici, votre salaire est grand dans le* **shāmayim** » (*Luc* 6:23).
 

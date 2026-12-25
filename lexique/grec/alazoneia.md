@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un homme annonce son programme : demain, telle ville ; j'y passe un an, je fais du commerce, je gagne de l'argent. *Jacques* l'arrête : tu ne sais pas ce que sera ta vie demain. « *Vous vous vantez dans vos* alazoneiai » (*Jacques* 4:16).
+Un homme annonce son programme : demain, telle ville ; j'y passe un an, je fais du commerce, je gagne de l'argent. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] l'arrête : vous ne savez pas ce que sera demain. « *Vous vous vantez dans vos* alazoneiai » (*Jacques* 4:16).
 
 L'(*alazoneia* / ἀλαζονεία) est la prétention de celui qui s'attribue plus qu'il n'a. En grec, le mot va de la vantardise jusqu'à l'imposture. « Orgueil » dit ce qu'un homme pense de lui-même. Ici, il y a en plus ==une affirmation fausse== : le marchand parle comme si l'année à venir lui appartenait.
 

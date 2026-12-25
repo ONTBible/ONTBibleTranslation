@@ -17,7 +17,7 @@ Dans l'Apocalypse, « *grêle et feu* memigmena *dans du sang* » sont jetés 
 
 ### Le sang avec les sacrifices
 
-Des gens viennent parler à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de Galiléens « *dont* [[Pilatos]] emixen *le sang avec leurs sacrifices* » (*Luc* 13:1). On peut entendre que ces hommes ont été tués pendant qu'ils offraient leurs bêtes. Le verset n'en raconte pas plus : ni combien ils étaient, ni ce qu'on leur reprochait.
+Des gens viennent parler à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de gens de [[Galil|Gālīl]] « *dont* [[Pilatos]] emixen *le sang avec leurs sacrifices* » (*Luc* 13:1). On peut entendre que ces hommes ont été tués pendant qu'ils offraient leurs bêtes. Le verset n'en raconte pas plus : ni combien ils étaient, ni ce qu'on leur reprochait.
 
 ## D'où nous le savons
 

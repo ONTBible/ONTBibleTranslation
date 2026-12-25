@@ -12,7 +12,7 @@
 
 Un oiseau va d'un endroit à l'autre et picore des graines. Le grec l'appelle (*spermologos* / σπερμολόγος), de *sperma*, « graine », et *legō*, ici « ramasser ». Le mot est devenu une moquerie : celui qui ramasse des bouts de savoir et les répète.
 
-À [[Athenai|Athēnai]], des philosophes discutent avec [[Shaʾul-de-Tarsos|Shāʾūl]]. Certains demandent : « *Que veut donc dire ce* spermologos ? » (*Actes* 17:18). « Bavard » garde l'insulte et perd l'oiseau.
+À [[Athenai|Athēnai]], des philosophes, [[Epikoureioi]] et [[Stoikoi]], discutent avec [[Shaʾul-de-Tarsos|Shāʾūl]]. Certains demandent : « *Que veut donc dire ce* spermologos ? » (*Actes* 17:18). « Bavard » garde l'insulte et perd l'oiseau.
 
 ## D'où nous le savons
 

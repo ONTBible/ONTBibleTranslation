@@ -13,7 +13,7 @@ Au tribunal, un accusé fait venir quelqu'un à ses côtés : un ami qui parlera
 
 ### Un défenseur auprès du père
 
-La première lettre de Jean garde ce sens : « *si quelqu'un manque la cible, nous avons un* paraklētos *auprès du père,* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint,* **tsaddīq** » (*1 Jean* 2:1).
+La première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] garde ce sens : « *si quelqu'un manque la cible, nous avons un* paraklētos *auprès du père,* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint,* **tsaddīq** » (*1 Jean* 2:1).
 
 Dans *Jean*, c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui parle, avant de partir. Le père, dit-il, « *vous donnera un autre* paraklētos*, pour qu'il soit avec vous* » (*Jean* 14:16). Il le nomme ensuite : c'est la **Řūaḥ ha-Qodèsh**, qui enseignera et fera souvenir (*Jean* 14:26).
 

@@ -10,7 +10,7 @@
 
 On remonte de père en père jusqu'à celui dont toute la famille est sortie : c'est le (*propatōr* / προπάτωρ), « le père d'avant ». Les Grecs le disaient du fondateur d'une lignée ou d'une tribu, et parfois d'un dieu qu'une cité tenait pour son ancêtre.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] demande : « *Que dirons-nous donc qu'a trouvé* [[ʾAvraham|ʾAvřāhām]], *notre* propatora *selon la* **bāsāř** *?* » (*Romains* 4:1). « Selon la **bāsāř** » peut se lire avec *propatora* : l'ancêtre par la naissance. La suite du chapitre l'appelle « *père de tous ceux qui font confiance* » (4:11), et le mot est alors le simple *patēr*.
+[[Shaʾul-de-Tarsos|Shāʾūl]] demande : « *Que dirons-nous donc qu'a trouvé* [[ʾAvraham|ʾAvřāhām]], *notre* propatora *selon le* **bāsāř** *?* » (*Romains* 4:1). « Selon le **bāsāř** » peut se lire avec *propatora* : l'ancêtre par la naissance. La suite du chapitre l'appelle « *père de tous ceux qui font confiance* » (4:11), et le mot est alors le simple *patēr*.
 
 ## D'où nous le savons
 

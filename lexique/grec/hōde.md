@@ -18,9 +18,9 @@ Il dit aussi le mouvement vers cet endroit. Les deux hommes tourmentés par des 
 
 Dans le grec ancien, *hōde* veut surtout dire « de cette façon ». Le sens de lieu y est rare, et certains le contestaient. Dans le Nouveau Testament, c'est l'inverse : le lieu l'emporte presque partout.
 
-L'hébreu connaît la même parenté. *Koh* veut dire « ainsi » ; mais quand [[Mosheh|Moshèh]] regarde de tous côtés avant de frapper, il se tourne « koh *et* koh », par ici et par là (*Exode* 2:12).
+L'hébreu connaît la même parenté. *Koh* veut dire « ainsi » ; mais quand [[Mosheh|Moshèh]] regarde de tous côtés avant de frapper, il se tourne « koh *et* koh », par ici et par là (*Exode* 2:12). La Septante, la traduction grecque de la Bible hébraïque, y écrit *hōde kai hōde*.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, *hōde* rend le plus souvent (*poh* / פֹּה | *hōde* / ὧδε), « ici », 28 fois sur 76 emplois comparés. Puis vient *hénnāh*, « par ici », 23 fois. Le grec a donc réuni les deux mots de l'hébreu, celui du lieu où l'on est et celui du lieu où l'on vient.
+Dans la Septante, *hōde* rend le plus souvent (*poh* / פֹּה | *hōde* / ὧδε), « ici », 28 fois sur 76 emplois comparés. Puis vient *hénnāh*, « par ici », 23 fois. Le grec a donc réuni les deux mots de l'hébreu, celui du lieu où l'on est et celui du lieu où l'on vient.
 
 ### Ici, dans cette affaire
 

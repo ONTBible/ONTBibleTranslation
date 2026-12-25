@@ -13,7 +13,7 @@ Un oiseau ramasse des brindilles, des brins de paille, des flocons de laine pour
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en met un dans un œil, et une poutre dans l'autre : « *Pourquoi regardes-tu le* karfos *qui est dans l'œil de ton frère, et la poutre qui est dans ton œil, tu ne la remarques pas ?* » (*Matthieu* 7:3). ==Un fétu devant une poutre : tout est dans la taille.== « Paille » convient, si l'on pense à un seul brin.
 
-Les six emplois sont dans cette parole, chez Matthieu et chez Luc. La fin donne l'ordre des gestes : « *Ôte d'abord la poutre de ton œil, et alors tu verras clair pour ôter le* karfos » (*Luc* 6:42).
+Les six emplois sont dans cette parole, chez *Matthieu* et chez *Luc*. La fin donne l'ordre des gestes : « *Ôte d'abord la poutre de ton œil, et alors tu verras clair pour ôter le* karfos » (*Luc* 6:42).
 
 ## D'où nous le savons
 

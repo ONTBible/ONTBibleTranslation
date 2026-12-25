@@ -11,7 +11,7 @@
 
 Un homme déroule le livre, debout, et l'assemblée écoute. Ce moment s'appelle (*anagnōsis* / ἀνάγνωσις), « la lecture ». Le grec connaît ce mot pour toute lecture. Ici, les trois emplois visent ==une lecture faite devant les autres==.
 
-À [[Antiokheia-de-Pisidia|Antiokheia de Pisidia]], « *après la lecture de la* tōřāh *et des* **nəvīʾīm** », les chefs de la synagogue font demander aux visiteurs s'ils ont un mot pour le peuple (*Actes* 13:15). [[Timoteos|Timotheos]] reçoit la consigne de s'y tenir : « *applique-toi à la lecture, à l'encouragement, à l'enseignement* » (*1 Timothée* 4:13). [[Shaʾul-de-Tarsos|Shāʾūl]] parle enfin d'un voile qui reste posé « *sur la lecture de l'ancienne* **bəřīth** » (*2 Corinthiens* 3:14).
+À [[Antiokheia-de-Pisidia|Antiokheia de Pisidia]], « *après la lecture de la* Tōřāh *et des* **nəvīʾīm** », les chefs de la synagogue font demander aux visiteurs s'ils ont un mot pour le peuple (*Actes* 13:15). [[Timoteos|Timotheos]] reçoit la consigne de s'y tenir : « *applique-toi à la lecture, à l'encouragement, à l'enseignement* » (*1 Timothée* 4:13). [[Shaʾul-de-Tarsos|Shāʾūl]] parle enfin d'un voile qui reste posé « *sur la lecture de l'ancienne* **bəřīth** » (*2 Corinthiens* 3:14).
 
 La scène est ancienne. Au retour de [[Bavel|Bāvèl]], on lit le livre au peuple rassemblé, et la Septante, la traduction grecque, y a déjà ce mot (*Néhémie* 8:8). L'hébreu dit *miqřāʾ*, de *qāřāʾ*, « appeler ».
 

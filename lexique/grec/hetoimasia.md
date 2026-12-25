@@ -13,7 +13,7 @@ La lettre aux Éphésiens dit de tenir debout, équipé comme un soldat : la cei
 
 L'(*hetoimasia* / ἑτοιμασία) est d'abord le fait d'être prêt, ou ce qu'on a préparé. On comprend alors : prêt à porter la bonne nouvelle, ou rendu prêt par elle.
 
-Une autre lecture part de la Septante, la traduction grecque de la Bible hébraïque, où le mot dit parfois une base solide. Les pieds auraient alors un appui ferme. Cette lecture est discutée.
+Une autre lecture part de la Septante, la traduction grecque de la Bible hébraïque, où le mot dit parfois une base solide : dans *Esdras* 2:68, on veut redresser la maison d'**ʾĔlohīm** « *sur son* hetoimasian », et l'hébreu dit *məkhōnō*, son emplacement. Les pieds auraient alors un appui ferme. Cette lecture est discutée.
 
 ## D'où nous le savons
 

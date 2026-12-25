@@ -11,9 +11,9 @@
 
 Il y en a sur la mer agitée, sur les fleuves, dans le vin, à la gueule des bêtes. C'est l'écume, (*afros* / ἀφρός). On rapproche le mot du sanskrit *abhrám*, « nuage », et du latin *imber*, « pluie ».
 
-Luc est le seul à l'employer. Un homme supplie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de regarder son fils unique. Une **řūaḥ** le saisit, dit-il, « *elle le secoue avec* afros *et ne le quitte qu'à grand-peine, en le brisant* » (*Luc* 9:39).
+*Luc* est le seul à l'employer. Un homme supplie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de regarder son fils unique. Une **řūaḥ** le saisit, dit-il, « *elle le secoue avec* afros *et ne le quitte qu'à grand-peine, en le brisant* » (*Luc* 9:39).
 
-Marc raconte la même scène avec le verbe tiré de ce nom, *afrizō*.
+*Marc* raconte la même scène avec le verbe tiré de ce nom, *afrizō*.
 
 ## D'où nous le savons
 

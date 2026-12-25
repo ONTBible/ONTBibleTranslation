@@ -10,11 +10,11 @@
 
 ### Acheter l'impôt
 
-En Grèce, une cité pouvait vendre le droit de lever une taxe. L'acheteur payait, puis se remboursait sur les gens. C'est le (*telōnēs* / τελώνης) : *telos*, « la taxe », et *ōneomai*, « acheter ». Les Romains avaient les leurs, les *publicani*, d'où notre vieux mot « publicain ». Ceux que l'on croise ici sont plutôt des agents du dessous, qui perçoivent taxes et péages dans un district.
+En Grèce, une cité pouvait vendre le droit de lever une taxe. L'acheteur payait, puis se remboursait sur les gens. C'est le (*telōnēs* / τελώνης) : *telos*, « la taxe », et *ōneomai*, « acheter ». [[Rome|Rōmē]] avait les siens, les *publicani*, d'où notre vieux mot « publicain ». Ceux que l'on croise ici sont plutôt des agents du dessous, qui perçoivent taxes et péages dans un district.
 
 ### Le voisin mal vu
 
-Le mot paraît vingt et une fois, dans trois livres seulement : Luc, Matthieu et Marc. Il vient volontiers en couple. On lit « *beaucoup de* telōnai *et de gens qui manquent la cible* » (*Matthieu* 9:10), ou l'on met le *telōnēs* à côté de celui des **gōyim** (*Matthieu* 18:17). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'appuie sur cette réputation : « *Si vous aimez ceux qui vous aiment, quel salaire avez-vous ? Les* telōnai *aussi ne font-ils pas de même ?* » (*Matthieu* 5:46).
+Le mot paraît vingt et une fois, dans trois livres seulement : *Luc*, *Matthieu* et *Marc*. Il vient volontiers en couple. On lit « *beaucoup de* telōnai *et de gens qui manquent la cible* » (*Matthieu* 9:10), ou l'on met le *telōnēs* à côté de celui des **gōyim** (*Matthieu* 18:17). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'appuie sur cette réputation : « *Si vous aimez ceux qui vous aiment, quel salaire avez-vous ? Les* telōnai *aussi ne font-ils pas de même ?* » (*Matthieu* 5:46).
 
 Le reproche se devine dans une réponse de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. Des *telōnai* viennent se faire immerger et demandent quoi faire (*Luc* 3:12). Il leur dit de ne rien exiger de plus que ce qui leur est fixé. Il ne leur dit pas de quitter leur métier.
 

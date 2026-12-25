@@ -13,7 +13,7 @@ Une mule broute du chiendent, un porc croque des pois chiches. Le verbe grec est
 
 ### Croquer, ou manger tout court
 
-Plus tard, dans la langue parlée, le mot veut dire simplement « manger ». Il sert alors de présent à *efagon*, « j'ai mangé ». C'est ce qui rend *Jean* 6 délicat. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y dit d'abord « *si vous ne mangez pas* », avec *fagein* (*Jean* 6:53). Puis il change de verbe : « *Celui qui* trōgōn *ma* **bāsāř** *et boit mon sang a une vie de l'âge* » (*Jean* 6:54). On peut y entendre un geste plus cru, celui des dents. On peut aussi n'y voir que le présent ordinaire du même verbe.
+Plus tard, dans la langue parlée, le mot veut dire simplement « manger ». Il sert alors de présent à *efagon*, « j'ai mangé ». C'est ce qui rend *Jean* 6 délicat. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y dit d'abord « *si vous ne mangez pas* », avec *fagein* (*Jean* 6:53). Puis il change de verbe : « *Celui qui* trōgōn *mon* **bāsāř** *et boit mon sang a une vie de l'âge* » (*Jean* 6:54). On peut y entendre un geste plus cru, celui des dents. On peut aussi n'y voir que le présent ordinaire du même verbe.
 
 *Jean* 13:18 cite un psaume : « *Celui qui* trōgōn *mon pain a levé contre moi son talon.* » L'hébreu a là le verbe courant, « manger » (*Psaumes* 41:10 (41:9)).
 

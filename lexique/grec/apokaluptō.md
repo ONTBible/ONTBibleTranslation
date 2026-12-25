@@ -20,7 +20,7 @@ Dans la Septante, 57 des 66 emplois comparés rendent (*gālāh* / גָּלָה 
 
 ### Qui ôte le voile
 
-« *il n'y a rien de couvert qui ne* apokalufthēsetai » (*Matthieu* 10:26) : la phrase vaut pour toute chose cachée. Ailleurs, celui qui découvre est nommé. [[Kefaʾ|Kéfāʾ]] vient de dire qui est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et il s'entend répondre : « **bāsāř** *et sang ne te l'ont pas* apekalupsen*, mais mon père qui est dans les* **shāmayim** » (*Matthieu* 16:17).
+« *Il n'y a rien de couvert qui ne* apokalufthēsetai » (*Matthieu* 10:26) : la phrase vaut pour toute chose cachée. Ailleurs, celui qui découvre est nommé. [[Kefaʾ|Kéfāʾ]] vient de dire qui est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et il s'entend répondre : « **bāsāř** *et sang ne te l'ont pas* apekalupsen*, mais mon père qui est dans les* **shāmayim** » (*Matthieu* 16:17).
 
 Le mot sert encore pour ce qui paraît au grand jour : la **tsədāqāh** d'**ʾĔlohīm** (*Romains* 1:17) et, au verset suivant, sa colère.
 

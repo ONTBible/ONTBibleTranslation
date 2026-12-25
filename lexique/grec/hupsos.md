@@ -12,9 +12,9 @@
 
 On mesure une ville avec un roseau d'or : longueur, largeur, puis (*hupsos* / ὕψος), la hauteur. Les trois sont égales (*Apocalypse* 21:16). Le mot peut aussi dire d'où vient une chose : « d'en haut ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande aux siens d'attendre dans la ville, « *jusqu'à ce que vous soyez revêtus d'une puissance* ex hupsous » (*Luc* 24:49).
 
-La Septante, la traduction grecque de la Bible hébraïque, connaît ces deux emplois. Sur 56 passages comparés, 22 ont (*qōmāh* / קוֹמָה | *hupsos* / ὕψος), la hauteur qu'on mesure : trente coudées pour la maison bâtie par [[Shelomoh|Shəlomoh]] (*1 Rois* 6:2). Et 19 ont *mārōm*, les hauteurs. C'est le mot du Psaume cité par la lettre aux Éphésiens : « *Monté vers le* hupsos, *il a emmené des captifs* » (*Éphésiens* 4:8 ; *Psaumes* 68:19 (68:18)).
+La Septante, la traduction grecque de la Bible hébraïque, connaît ces deux emplois. Sur 56 passages comparés, 22 ont (*qōmāh* / קוֹמָה | *hupsos* / ὕψος), la hauteur qu'on mesure : trente coudées, dans l'hébreu, pour la maison bâtie par [[Shelomoh|Shəlomoh]] (*1 Rois* 6:2). Et 19 ont *mārōm*, les hauteurs. C'est le mot du Psaume cité par la lettre aux Éphésiens : « *Monté vers le* hupsos, *il a emmené des captifs* » (*Éphésiens* 4:8 ; *Psaumes* 68:19 (68:18)).
 
-La lettre de *Jacques* retourne la mesure : « *Que le frère abaissé mette sa fierté dans son* hupsei » (*Jacques* 1:9).
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] retourne la mesure : « *Que le frère abaissé mette sa fierté dans son* hupsei » (*Jacques* 1:9).
 
 ## D'où nous le savons
 

@@ -11,7 +11,7 @@
 
 Un corps qui ne pèse rien, une affaire légère : le grec dit (*abarēs* / ἀβαρής). Le mot se compose de *a-*, « sans », et de *baros*, « poids ». D'une personne, il dit qu'==elle n'est à la charge de personne==.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parle ici d'argent. Quand il était chez les Corinthiens, il a manqué du nécessaire. Des frères venus de [[Makedonia]] y ont pourvu, et il n'a rien demandé à ses hôtes : « *en tout je me suis gardé* abarēs *pour vous, et je continuerai* » (*2 Corinthiens* 11:9). Il a vécu chez eux sans leur peser.
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle ici d'argent. Quand il était à [[Korinthos]], il a manqué du nécessaire. Des frères venus de [[Makedonia]] y ont pourvu, et il n'a rien demandé à ses hôtes : « *en tout je me suis gardé* abarēs *pour vous, et je continuerai* » (*2 Corinthiens* 11:9). Il a vécu chez eux sans leur peser.
 
 ## D'où nous le savons
 

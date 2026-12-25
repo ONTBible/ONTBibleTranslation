@@ -11,7 +11,7 @@
 
 ## Ce que le mot dit
 
-À Athènes, on donnait au dieu Hermès le surnom de « Chuchoteur » : (*psithuristēs* / ψιθυριστής). On le donnait aussi à Éros. Pour un homme, le mot tourne mal : c'est celui qui souffle à l'oreille de quoi salir quelqu'un.
+À [[Athenai|Athēnai]], on donnait au dieu [[Hermes-dieu-des-Grecs|Hermēs]] le surnom de « Chuchoteur » : (*psithuristēs* / ψιθυριστής). On le donnait aussi à Éros. Pour un homme, le mot tourne mal : c'est celui qui souffle à l'oreille de quoi salir quelqu'un.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le met dans une longue liste. Il y décrit des gens qui n'ont pas jugé bon de garder la connaissance d'**ʾĔlohīm**. Ils sont « *pleins de jalousie, de meurtre, de querelle, de ruse, de malveillance*, psithuristas » (*Romains* 1:29). Le chuchoteur arrive quelques mots après le meurtre, dans la même phrase.
 

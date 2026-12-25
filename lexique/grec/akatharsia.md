@@ -12,7 +12,7 @@
 
 ### Ce que la chaux cache
 
-Un tombeau blanchi à la chaux est beau à voir. Dedans, il y a des os de morts « *et toute* akatharsia » (*Matthieu* 23:27). C'est l'image que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend pour les scribes et les Pharisiens. Le mot (*akatharsia* / ἀκαθαρσία) se compose de *a-*, « sans », et d'une famille qui dit le nettoyage : c'est ce qui n'a pas été nettoyé. Les Grecs le disaient aussi de la saleté d'une plaie.
+Un tombeau blanchi à la chaux est beau à voir. Dedans, il y a des os de morts « *et toute* akatharsia » (*Matthieu* 23:27). C'est l'image que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend pour les scribes et les [[Farisaioi|Pəřūshīm]]. Le mot (*akatharsia* / ἀκαθαρσία) se compose de *a-*, « sans », et d'une famille qui dit le nettoyage : c'est ce qui n'a pas été nettoyé. Les Grecs le disaient aussi de la saleté d'une plaie.
 
 ### Le mot du corps et du Temple
 
@@ -20,7 +20,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, il rend surtout
 
 ### Le mot de la conduite
 
-Dans les lettres, l'*akatharsia* se loge dans ce que l'on fait. [[Shaʾul-de-Tarsos|Shāʾūl]] la range parmi « *les œuvres de la* **bāsāř** », à côté des unions interdites et de la débauche (*Galates* 5:19). Il l'oppose à la mise à part : « **ʾĔlohīm** *ne nous a pas appelés pour l'*akatharsia » (*1 Thessaloniciens* 4:7).
+Dans les lettres, l'*akatharsia* se loge dans ce que l'on fait. [[Shaʾul-de-Tarsos|Shāʾūl]] la range parmi « *les œuvres du* **bāsāř** », à côté des unions interdites et de la débauche (*Galates* 5:19). Il l'oppose à la mise à part : « **ʾĔlohīm** *ne nous a pas appelés pour l'*akatharsia » (*1 Thessaloniciens* 4:7).
 
 « Impureté » fait aussitôt penser au sexe. Le mot est plus large. Quand [[Shaʾul-de-Tarsos|Shāʾūl]] assure que ses encouragements ne viennent pas de l'*akatharsia* (*1 Thessaloniciens* 2:3), il se défend plutôt d'une intention trouble : il parle aussi d'égarement et de ruse.
 

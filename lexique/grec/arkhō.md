@@ -35,14 +35,14 @@ Le verbe marque aussi le point de départ d'une série. En chemin, [[Yeshuaʿ-de
 
 ## D'où nous le savons
 
-- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 87 fois.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 86 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%84%CF%81%CF%87%CF%89), 1940, à l'entrée ἄρχω.
 - ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet [MACULA](https://github.com/Clear-Bible/macula-hebrew). Cet alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 
-arkhō · ērxato · ērxanto · arxamenos · arxētai · arkhein · arxēsthe · ērkhonto · arxamenou · arkhomenos · arxesthe · arxē · arxōntai · arkhomenōn · arxontai · arxamenoi · arxasthai · arkhometha
+arkhō · ērxato · ērxanto · arxamenos · arxētai · arkhein · arxēsthe · arxamenou · arkhomenos · arxesthe · arxē · arxōntai · arkhomenōn · arxontai · arxamenoi · arxasthai · arkhometha
 
 ## Source
 

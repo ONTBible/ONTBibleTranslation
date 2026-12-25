@@ -24,7 +24,7 @@ Chez [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], elle a même un contenu : « *l
 
 ### Le feu, et la question ouverte
 
-Le même adjectif qualifie un feu (*Matthieu* 18:8) et un châtiment. Une phrase met les deux destins en face : « *ceux-ci s'en iront vers un châtiment* aiōnios, *et les* **tsaddīq** *vers une vie* aiōnios » (*Matthieu* 25:46).
+Le même adjectif qualifie un feu (*Matthieu* 18:8) et un châtiment. Une phrase met les deux destins en face : « *ceux-ci s'en iront vers un châtiment* aiōnios, *et les* **tsaddīqīm** *vers une vie* aiōnios » (*Matthieu* 25:46).
 
 Les uns comprennent une durée sans fin, la même des deux côtés. D'autres comprennent le châtiment et la vie « de l'âge qui vient », sans que le mot mesure leur longueur. L'adjectif permet les deux.
 

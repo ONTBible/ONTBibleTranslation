@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Au-dessus du coffre de la **bəřīth**, couvert d'or de tous côtés, il y a des figures. « Huperanō *de lui, des* kheroubin *de* **kāvōd**, *couvrant de leur ombre le* hilastērion », le couvercle du coffre (*Hébreux* 9:5). Le mot (*huperanō* / ὑπεράνω) réunit *huper*, « au-dessus », et *anō*, « en haut ». Son contraire est *hupokatō*, « en dessous ».
+Au-dessus du coffre de la **bəřīth**, couvert d'or de tous côtés, il y a des figures, celles que l'hébreu appelle **kəřūv**. « Huperanō *de lui, des* kheroubin *de* **kāvōd**, *couvrant de leur ombre le* hilastērion », le couvercle du coffre (*Hébreux* 9:5). Le mot (*huperanō* / ὑπεράνω) réunit *huper*, « au-dessus », et *anō*, « en haut ». Son contraire est *hupokatō*, « en dessous ».
 
 La Septante, la traduction grecque de la Bible hébraïque, le met le plus souvent là où l'hébreu dit simplement « sur » : (*ʿal* / עַל | *huperanō* / ὑπεράνω), huit fois sur douze emplois comparés.
 

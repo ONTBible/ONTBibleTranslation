@@ -10,7 +10,7 @@
 
 Un éclaireur observe un camp ou une ville, pour rapporter ce qu'il a vu : (*kataskopeō* / κατασκοπέω), c'est examiner de près, et souvent espionner. Le mot n'est pas mauvais en lui-même. Un médecin peut aussi examiner ainsi un malade.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie contre de faux frères, « *qui se sont glissés pour* kataskopēsai *notre liberté, celle que nous avons dans l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Galates* 2:4). Il dit aussitôt leur but : asservir. La phrase d'avant parlait de [[Titos]], un Grec qu'on n'a pas forcé à recevoir la **mīlāh**.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie contre de faux frères, « *qui se sont glissés pour* kataskopēsai *notre liberté, celle que nous avons dans l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Galates* 2:4). Il dit aussitôt leur but : asservir. La phrase d'avant parlait de [[Titos]], un [[Hellenes|Hellēn]] qu'on n'a pas forcé à recevoir la **mīlāh**.
 
 ## D'où nous le savons
 

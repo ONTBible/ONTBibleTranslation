@@ -18,7 +18,7 @@ Le fleuve se jette contre une maison bien bâtie « *et il n'eut pas la force d
 
 Dans les *Psaumes*, être secoué, c'est perdre pied. La Septante emploie *saleuō* pour (*mōt* / מוֹט | *saleuō* / σαλεύω), « chanceler », 7 fois sur 19 emplois comparés. [[Kefaʾ|Kéfāʾ]] cite une parole de [[Dawid|Dāwid]] : « *il est à ma droite, afin que je ne sois pas secoué* » (*Actes* 2:25). L'hébreu a bien ce verbe (*Psaumes* 16:8).
 
-Une foule aussi se laisse secouer (*Actes* 17:13), et la raison de même. [[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Thessaloniciens de ne pas se laisser « *vite secouer hors de* [leur] *bon sens* » (*2 Thessaloniciens* 2:2).
+Une foule aussi se laisse secouer (*Actes* 17:13), et la raison de même. [[Shaʾul-de-Tarsos|Shāʾūl]] demande aux gens de [[Thessalonike|Thessalonikē]] de ne pas se laisser « *vite secouer hors de* [leur] *bon sens* » (*2 Thessaloniciens* 2:2).
 
 ### Ce qui reste
 

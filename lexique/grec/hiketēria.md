@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Le suppliant grec s'avançait avec une branche d'olivier à la main. Elle montrait qu'il venait demander secours. Cette branche s'appelait (*hiketēria* / ἱκετηρία). À Athènes, on la déposait devant le peuple pour appuyer une requête. Puis le nom de la branche est passé à la demande elle-même.
+Le suppliant grec s'avançait avec une branche d'olivier à la main. Elle montrait qu'il venait demander secours. Cette branche s'appelait (*hiketēria* / ἱκετηρία). À [[Athenai|Athēnai]], on la déposait devant le peuple pour appuyer une requête. Puis le nom de la branche est passé à la demande elle-même.
 
-La lettre aux Hébreux dit de l'Oint que, « *aux jours de sa* **bāsāř** », il présenta « *des prières et des* hiketērias, *avec un grand cri et des larmes, à celui qui pouvait le sauver de la mort* » (*Hébreux* 5:7). Le rameau n'y est plus : le mot, au pluriel, dit des supplications.
+La lettre aux Hébreux dit de l'Oint que, « *aux jours de son* **bāsāř** », il présenta « *des prières et des* hiketērias, *avec un grand cri et des larmes, à celui qui pouvait le sauver de la mort* » (*Hébreux* 5:7). Le rameau n'y est plus : le mot, au pluriel, dit des supplications.
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@
 
 ### Lever les yeux
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tient cinq pains et deux poissons. « *Levant les yeux vers le ciel, il prononça la bénédiction* » (*Marc* 6:41). C'est (*anablepō* / ἀναβλέπω) : *blepō*, « regarder », et *ana*, « vers le haut ». Le même verbe sert quand il lève les yeux vers [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]], monté dans un arbre (*Luc* 19:5).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tient cinq pains et deux poissons. « *Levant les yeux vers le* **shāmayim**, *il prononça la bénédiction* » (*Marc* 6:41). C'est (*anablepō* / ἀναβλέπω) : *blepō*, « regarder », et *ana*, « vers le haut ». Le même verbe sert quand il lève les yeux vers [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]], monté dans un arbre (*Luc* 19:5).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour une vieille tournure. L'hébreu dit « lever ses yeux », avec (*nāsāʾ* / נָשָׂא | *anablepō* / ἀναβλέπω), « lever » : 21 fois sur 27. Là où l'hébreu montre le geste des yeux, le grec a un verbe tout fait.
 

@@ -19,7 +19,7 @@ Le grec appelle d'abord (*makhaira* / μάχαιρα) un grand couteau : celui q
 
 Dans la Septante, *makhaira* rend le plus souvent l'épée : (*ḥèřèv* / חֶרֶב | *makhaira* / μάχαιρα), 130 emplois sur les 147 qu'on a pu comparer. Or l'hébreu dit qu'on frappe *lə-fī ḥāřèv*, « ==à la bouche de l'épée== » (*Genèse* 34:26).
 
-Luc garde l'image en grec : « *ils tomberont par la bouche de la* makhairēs » (*Luc* 21:24). Nos traductions disent « le tranchant ».
+[[Loukas|Lūqās]] garde l'image en grec : « *ils tomberont par la bouche de la* makhairēs » (*Luc* 21:24). Nos traductions disent « le tranchant ».
 
 ### Ce qu'elle représente
 

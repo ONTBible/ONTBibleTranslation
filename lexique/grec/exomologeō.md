@@ -18,7 +18,7 @@ Dans le [[Yarden|Yařdén]], des gens se font immerger « exomologoumenoi *leur
 
 « Confesser » fait penser à une faute. Or, dans la Septante, la traduction grecque de la Bible hébraïque, le verbe rend 46 fois sur 50 (*yādāh* / יָדָה | *exomologeō* / ἐξομολογέω), « remercier ». Le psaume dit : « *Je te louerai parmi les* **gōyim**, **YHWH** » (*Psaumes* 18:50), et [[Shaʾul-de-Tarsos|Shāʾūl]] le cite avec *exomologeō* (*Romains* 15:9).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie de cette façon : « Exomologoumai *à toi, Père, Seigneur du* **shāmayim** *et de la* **ʾèřèts** » (*Luc* 10:21). Il n'avoue rien ; il reconnaît à voix haute ce que son Père a fait.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie de cette façon : « Exomologoumai *à toi, Père, Seigneur du* **shāmayim** *et de* l'**ʾèřèts** » (*Luc* 10:21). Il n'avoue rien ; il reconnaît à voix haute ce que son Père a fait.
 
 ### Les uns aux autres, et toute langue
 

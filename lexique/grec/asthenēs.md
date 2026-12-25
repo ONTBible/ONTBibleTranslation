@@ -13,9 +13,9 @@
 
 Le *sthenos*, c'est la vigueur. Celui à qui elle manque est (*asthenēs* / ἀσθενής). Le mot se dit d'un corps malade, d'un pauvre, d'un argument qui ne tient pas, d'un petit cours d'eau.
 
-« *J'étais* […] asthenēs *et en prison, et vous ne m'avez pas visité* » (*Matthieu* 25:43) : ici, c'est le malade. Mais quand les disciples s'endorment, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *la* **řūaḥ** *est prête, mais la* **bāsāř** *est* asthenēs » (*Marc* 14:38). Personne n'est malade. ==La force ne suit pas.==
+« *J'étais* […] asthenēs *et en prison, et vous ne m'avez pas visité* » (*Matthieu* 25:43) : ici, c'est le malade. Mais quand les disciples s'endorment, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *la* **řūaḥ** *est prête, mais le* **bāsāř** *est* asthenēs » (*Marc* 14:38). Personne n'est malade. ==La force ne suit pas.==
 
-### Le mot de Corinthe
+### Le mot de [[Korinthos]]
 
 Onze emplois sur 26 sont dans la première lettre aux Corinthiens. [[Shaʾul-de-Tarsos|Shāʾūl]] y parle de ceux qui mangent encore la viande offerte aux idoles en pensant à l'idole : « *leur conscience, étant* asthenēs, *est souillée* » (*1 Corinthiens* 8:7). Il demande aux autres d'y prendre garde.
 

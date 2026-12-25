@@ -10,7 +10,7 @@
 
 Une parole appelle le malheur sur quelqu'un : c'est la (*katara* / κατάρα), la malédiction. Dans la Septante, la traduction grecque de la Bible hébraïque, elle rend vingt-trois fois sur vingt-huit (*qəlālāh* / קְלָלָה | *katara* / κατάρα). *Deutéronome* 11:26 la pose devant [[Yisraʾel|Yisřāʾél]], face à la bénédiction.
 
-La lettre de Jacques garde le même face-à-face : « *De la même bouche sortent bénédiction et* katara » (*Jacques* 3:10). La lettre aux Hébreux le montre sur un champ. La terre qui boit la pluie et nourrit reçoit la bénédiction ; celle qui porte des épines est « *proche de la* kataras » (*Hébreux* 6:8).
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] garde le même face-à-face : « *De la même bouche sortent bénédiction et* katara » (*Jacques* 3:10). La lettre aux Hébreux le montre sur un champ. La terre qui boit la pluie et nourrit reçoit la bénédiction ; celle qui porte des épines est « *proche de la* kataras » (*Hébreux* 6:8).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] va plus loin. L'Oint nous a rachetés « *de la* kataras *de la* Tōřāh, *étant devenu pour nous* katara » (*Galates* 3:13). Il s'appuie sur *Deutéronome* 21:23, qui parle d'un homme pendu à un bois ; l'hébreu y a bien *qəlālāh*.
 

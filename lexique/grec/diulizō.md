@@ -12,7 +12,7 @@ On verse du vin à travers un filtre, et ce qui flottait reste dessus. (*diuliz�
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de reprocher aux scribes et aux [[Farisaioi|Pəřūshīm]] de payer la dîme sur la menthe et le cumin, en laissant de côté ce qui pèse le plus dans la *Tōřāh*. Il ajoute : « *Guides aveugles, qui* diulizontes *le moucheron, mais avalez le chameau !* » (*Matthieu* 23:24).
 
-La Septante, la traduction grecque de la Bible hébraïque, n'a ce verbe qu'une fois, dans *Amos* 6:6. Il y est aussi question de buveurs de vin.
+La Septante, la traduction grecque de la Bible hébraïque, n'a ce verbe qu'une fois, dans *Amos* 6:6. Il s'agit encore de vin : des gens à l'aise boivent le leur filtré.
 
 ## D'où nous le savons
 

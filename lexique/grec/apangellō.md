@@ -16,7 +16,7 @@ Celui qui parle a vu, ou entendu, ou bien on l'a chargé de parler. Les femmes c
 
 ### L'hébreu dessous
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, c'est presque toujours le même mot : (*higgīd* / הִגִּיד | *apangellō* / ἀπαγγέλλω), 165 fois sur 181 emplois comparés. Il veut dire « raconter, faire savoir ». [[Yosef-fils-de-Yaʿaqov|Yōséf]] fait un rêve et le raconte à ses frères : c'est ce verbe hébreu (*Genèse* 37:5).
+Dans la Septante, la traduction grecque de la Bible hébraïque, c'est presque toujours le même mot : (*higgīd* / הִגִּיד | *apangellō* / ἀπαγγέλλω), 165 fois sur 181 emplois comparés. Il veut dire « raconter, faire savoir ». [[Yosef-fils-de-Yaʿaqov|Yōséf]] fait un rêve et le raconte à ses frères : c'est *higgīd* en hébreu, *apangellō* en grec (*Genèse* 37:5).
 
 ### Dire tout haut
 

@@ -11,9 +11,9 @@
 
 ### La route
 
-Un semeur lance son grain. Une partie tombe « *le long de* l'hodon », et les oiseaux la mangent (*Matthieu* 13:4). L'(*hodos* / ὁδός) est d'abord cela : le chemin, la route où l'on passe. Un mendiant aveugle est assis au bord (*Marc* 10:46).
+Un semeur lance son grain. Une partie tombe « *le long de* l'hodon », et les oiseaux la mangent (*Matthieu* 13:4). L'(*hodos* / ὁδός) est d'abord cela : le chemin, la route où l'on passe. [[Bar-Timai|Bař-Tīmay]], un mendiant aveugle, est assis au bord (*Marc* 10:46).
 
-Le mot dit aussi le trajet. Les Douze ne doivent rien prendre « *pour* l'hodon », sinon un bâton (*Marc* 6:8). Et l'on compte par lui les distances : la montagne des Oliviers est près de [[Yerushalayim|Yəřūshālayim]], « *à un* hodon *de shabbat* » (*Actes* 1:12).
+Le mot dit aussi le trajet. Les Douze ne doivent rien prendre « *pour* l'hodon », sinon un bâton (*Marc* 6:8). Et l'on compte par lui les distances : le [[Mont-des-Oliviers|mont des Oliviers]] est près de [[Yerushalayim|Yəřūshālayim]], « *à un* hodon *de shabbāth* » (*Actes* 1:12).
 
 ### Le chemin d'une vie
 

@@ -12,7 +12,7 @@ Faire une chose à la hauteur d'une autre : c'est ce que dit l'adverbe (*axiōs*
 
 Trois fois, il accompagne le verbe « marcher », qui veut dire ici se conduire. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Je vous exhorte donc, moi, le prisonnier dans le Seigneur, à marcher* axiōs *de l'appel dont vous avez été appelés* » (*Éphésiens* 4:1). Ailleurs, la mesure est le Seigneur (*Colossiens* 1:10), ou **ʾĔlohīm** (*1 Thessaloniciens* 2:12).
 
-Le mot sert aussi à recommander des voyageurs. [[Foibe|Foibē]] arrive : que les Romains l'accueillent « *dans le Seigneur,* axiōs *de ceux qui sont* **qādōsh** » (*Romains* 16:2). Et des frères reprennent la route : il est bon de les aider à partir « axiōs » d'**ʾĔlohīm** (*3 Jean* 1:6).
+Le mot sert aussi à recommander des voyageurs. [[Foibe|Foibē]] arrive : que les gens de [[Rome|Rōmē]] l'accueillent « *dans le Seigneur,* axiōs *de ceux qui sont* **qādōsh** » (*Romains* 16:2). Et des frères reprennent la route : il est bon de les aider à partir « axiōs » d'**ʾĔlohīm** (*3 Jean* 1:6).
 
 ## D'où nous le savons
 

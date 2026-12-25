@@ -18,7 +18,7 @@ Dans les plus vieux poèmes grecs, un (*thronos* / θρόνος) est un siège, 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu placé dessous est presque toujours le même : (*kisséʾ* / כִּסֵּא | *thronos* / θρόνος), 116 fois sur 119. C'est le siège de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Exode* 11:5). C'est aussi celui que [[Shelomoh|Shəlomoh]] place pour sa mère, [[Bat-Shevaʿ|Bath-Shèvaʿ]], et elle s'y assoit à sa droite (*1 Rois* 2:19).
 
-### Celui de Dāwid
+### Celui de [[Dawid|Dāwid]]
 
 Le mot peut dire la royauté elle-même, qui passe d'un homme à l'autre. Un **malʾākh** annonce à [[Miryam-mère-de-Yeshuaʿ|Miřyām]], au sujet de son fils : « *le Seigneur* **ʾĔlohīm** *lui donnera le* thronon *de* [[Dawid|Dāwid]] *son père* » (*Luc* 1:32). Un peu plus loin, elle-même chante qu'**ʾĔlohīm** « *a fait descendre des puissants de leurs* thronōn *et il a élevé des humbles* » (*Luc* 1:52).
 

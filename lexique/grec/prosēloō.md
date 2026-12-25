@@ -11,7 +11,7 @@
 
 Un clou traverse le bois, et la chose ne bouge plus. Clouer sur quelque chose, c'est (*prosēloō* / προσηλόω), où l'on entend *hēlos*, le clou. Les Grecs le disent d'un homme fixé à une croix, et aussi d'une boutique dont on ferme l'entrée avec des planches.
 
-La lettre aux Colossiens cloue un papier. C'est un écrit de dette, « *qui nous était contraire* ». Celui qui remet les fautes l'a effacé, « *et il l'a ôté du milieu,* prosēlōsas *cela à la croix* » (*Colossiens* 2:14).
+La lettre aux Colossiens cloue un écrit de dette, « *qui nous était contraire* ». Celui qui remet les fautes l'a effacé, « *et il l'a ôté du milieu,* prosēlōsas *cela à la croix* » (*Colossiens* 2:14).
 
 ## D'où nous le savons
 

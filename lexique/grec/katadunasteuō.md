@@ -11,7 +11,7 @@
 
 Le *dunastēs* est celui qui a le pouvoir. Quand il en use contre ceux d'en dessous, c'est (*katadunasteuō* / καταδυναστεύω), « opprimer ». Le grec peut dire aussi, sans reproche, que des districts sont chacun sous leur maître. Ici, les deux emplois parlent de gens écrasés.
 
-La lettre de *Jacques* vise l'argent et les tribunaux. On y fait bon accueil au riche, on humilie le pauvre, et elle demande : « *Les riches ne vous* katadunasteuousin-*ils pas, et ne vous traînent-ils pas, eux, devant les tribunaux ?* » (*Jacques* 2:6).
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] vise l'argent et les tribunaux. On y fait bon accueil au riche, on humilie le pauvre, et elle demande : « *Les riches ne vous* katadunasteuousin-*ils pas, et ne vous traînent-ils pas, eux, devant les tribunaux ?* » (*Jacques* 2:6).
 
 Dans la bouche de [[Kefaʾ|Kéfāʾ]], ==les malades sont des opprimés==, et celui qui les tient est l'accusateur. Il raconte [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *qui a passé en faisant du bien et en guérissant tous les* katadunasteuomenous *par le* diabolos, *car* **ʾĔlohīm** *était avec lui* » (*Actes* 10:38).
 

@@ -10,7 +10,7 @@
 
 La (*paranomia* / παρανομία) est l'acte de celui qui passe outre la loi. Les Grecs y mettent aussi ce qui blesse la décence ou l'ordre, jusqu'à une manière de vivre sans règle.
 
-Ici le mot vise un seul homme, [[Bilʿam|Bilʿām]], qui « *aima un salaire d'injustice* » (*2 Pierre* 2:15). Le reproche lui vint de sa monture : « *il fut repris pour sa propre* paranomias : *une bête de somme sans parole, parlant d'une voix d'homme, arrêta la folie du* **nāvīʾ** » (*2 Pierre* 2:16). Le récit hébreu est en *Nombres* 22, où l'ânesse se plaint d'avoir été battue trois fois.
+Ici le mot vise un seul homme, [[Bilʿam|Bilʿām]], qui « *aima un salaire d'injustice* » (*2 Pierre* 2:15). Le reproche lui vint de sa monture : « *il fut repris pour sa propre* paranomias : *une bête de somme sans voix, parlant d'une voix d'homme, empêcha la folie du* **nāvīʾ** » (*2 Pierre* 2:16). Le récit hébreu est en *Nombres* 22, où l'ânesse se plaint d'avoir été battue trois fois.
 
 ## D'où nous le savons
 

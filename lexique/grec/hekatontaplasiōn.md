@@ -14,7 +14,7 @@ Un grain tombe dans la bonne terre, il pousse, et il donne du fruit « hekatont
 
 Il sort du champ dans une réponse de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à ceux qui ont tout laissé pour lui. Celui qui a quitté maison, famille ou terres « *recevra* hekatontaplasiona *et héritera la vie de l'âge* » (*Matthieu* 19:29).
 
-Le récit de Marc est plus précis. Il place ce centuple « *maintenant, en ce temps-ci* », et il en donne le détail : maisons, frères, sœurs, mères, enfants, champs, « *avec des persécutions* » (*Marc* 10:30).
+Le récit de *Marc* est plus précis. Il place ce centuple « *maintenant, en ce temps-ci* », et il en donne le détail : maisons, frères, sœurs, mères, enfants, champs, « *avec des persécutions* » (*Marc* 10:30).
 
 ## D'où nous le savons
 

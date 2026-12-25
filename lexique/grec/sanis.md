@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une planche, et tout ce qu'on fait avec des planches. En grec, (*sanis* / σανίς) peut être un battant de porte, une estrade, un banc, le pont d'un bateau. À Athènes, c'étaient aussi des panneaux de bois blanchis au plâtre, où l'on écrivait les annonces publiques.
+Une planche, et tout ce qu'on fait avec des planches. En grec, (*sanis* / σανίς) peut être un battant de porte, une estrade, un banc, le pont d'un bateau. À [[Athenai|Athēnai]], c'étaient aussi des panneaux de bois blanchis au plâtre, où l'on écrivait les annonces publiques.
 
 Dans les Actes, un bateau se brise près d'une côte. Ceux qui savent nager se jettent à l'eau les premiers. Les autres suivent, « *les uns sur des* sanisin, *les autres sur des choses venues du bateau* », et tous arrivent sains et saufs à terre (*Actes* 27:44).
 

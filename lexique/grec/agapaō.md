@@ -18,7 +18,7 @@ Chez les Grecs, il se dit d'abord d'un accueil affectueux. Puis il se dit d'un p
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il répond le plus souvent à (*ʾāhév* / אָהֵב | *agapaō* / ἀγαπάω) : 149 fois sur 183. L'hébreu emploie ce verbe pour l'amant, pour l'ami, et aussi pour l'allié. Le roi [[Ḥiram-roi-de-Tsor|Ḥīřām]] de [[Tsor|Tsoř]] « aimait » [[Dawid|Dāwid]] (*1 Rois* 5:15) : on parle là de deux maisons royales en bons termes.
 
-On comprend alors que ce verbe puisse se donner en ordre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite la Torah : « *Tu aimeras* **YHWH** *ton* **ʾĔlohīm** *de tout ton* **lév** » (*Marc* 12:30). Puis : « *Tu aimeras ton prochain comme toi-même* » (*Marc* 12:31). ==Un sentiment ne se commande pas ; un attachement qui se montre, oui.== Il étend l'ordre jusqu'au bout : « *Aimez vos ennemis, faites du bien à ceux qui vous haïssent* » (*Luc* 6:27). La seconde moitié de la phrase dit à quoi cela ressemble.
+On comprend alors que ce verbe puisse se donner en ordre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite la *Tōřāh* : « *Tu aimeras* **YHWH** *ton* **ʾĔlohīm** *de tout ton* **lév** » (*Marc* 12:30). Puis : « *Tu aimeras ton prochain comme toi-même* » (*Marc* 12:31). ==Un sentiment ne se commande pas ; un attachement qui se montre, oui.== Il étend l'ordre jusqu'au bout : « *Aimez vos ennemis, faites du bien à ceux qui vous haïssent* » (*Luc* 6:27). La seconde moitié de la phrase dit à quoi cela ressemble.
 
 ### Un verbe qui n'est pas toujours beau
 

@@ -11,7 +11,7 @@
 
 Un petit enfant fait ses dents, et la gencive le tourmente. Un auteur grec appelle cela (*aganaktēsis* / ἀγανάκτησις) : l'irritation, d'abord celle du corps, puis celle de l'humeur.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] emploie le mot une seule fois. Une lettre de lui a attristé les Corinthiens, et il regarde ce que cette tristesse a produit chez eux : « *quel empressement, et quelle défense, et quelle* aganaktēsis, *et quelle crainte* » (*2 Corinthiens* 7:11). Contre qui s'irritent-ils ? Contre celui qui a mal agi, ou contre eux-mêmes ? La phrase ne le précise pas.
+[[Shaʾul-de-Tarsos|Shāʾūl]] emploie le mot une seule fois. Une lettre de lui a attristé les gens de [[Korinthos]], et il regarde ce que cette tristesse a produit chez eux : « *quel empressement, et quelle défense, et quelle* aganaktēsis, *et quelle crainte* » (*2 Corinthiens* 7:11). Contre qui s'irritent-ils ? Contre celui qui a mal agi, ou contre eux-mêmes ? La phrase ne le précise pas.
 
 ## D'où nous le savons
 

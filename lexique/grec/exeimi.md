@@ -8,9 +8,9 @@
 
 Le navire s'est échoué et la poupe se disloque. Le centurion ordonne à ceux qui savent nager de se jeter les premiers à l'eau et d'« exienai *vers la terre* » (*Actes* 27:43).
 
-(*exeimi* / ἔξειμι) réunit *ex*, « hors de », et un vieux verbe « aller ». C'est sortir, s'en aller. À Athènes, il prêtait certains temps à *exerkhomai*, le verbe courant pour « sortir ». Le grec du Nouveau Testament ne l'a plus que dans les *Actes*, quatre fois.
+(*exeimi* / ἔξειμι) réunit *ex*, « hors de », et un vieux verbe « aller ». C'est sortir, s'en aller. À [[Athenai|Athēnai]], il prêtait certains temps à *exerkhomai*, le verbe courant pour « sortir ». Le grec du Nouveau Testament ne l'a plus que dans les *Actes*, quatre fois.
 
-Il y marque surtout des départs. [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] quittent une synagogue : « exiontōn, *on les priait* » de redire ces paroles au shabbat suivant (*Actes* 13:42). À [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] doit « exienai *le lendemain* » ; alors il prolonge son discours jusqu'au milieu de la nuit (*Actes* 20:7).
+Il y marque surtout des départs. [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] quittent une synagogue : « exiontōn, *on les priait* » de redire ces paroles au *shabbāth* suivant (*Actes* 13:42). À [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] doit « exienai *le lendemain* » ; alors il prolonge son discours jusqu'au milieu de la nuit (*Actes* 20:7).
 
 ## D'où nous le savons
 

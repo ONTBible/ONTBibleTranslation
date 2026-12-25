@@ -8,7 +8,7 @@
 
 Un coup de vent, l'air qui sort d'un soufflet de forge, l'haleine d'un cheval essoufflé : tout cela est (*pnoē* / πνοή), du verbe *pneō*, souffler.
 
-Le mot n'a que deux emplois, tous deux dans les *Actes*, et ils en montrent les deux côtés. À la fête de la Pentecôte, « *il y eut soudain, venant du* **shāmayim**, *un bruit comme celui d'une* pnoēs *violente qui passe* » (*Actes* 2:2). C'est le vent. À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] dit d'**ʾĔlohīm** : « *lui qui donne à tous vie et* pnoēn *et toutes choses* » (*Actes* 17:25). C'est la respiration.
+Le mot n'a que deux emplois, tous deux dans les *Actes*, et ils en montrent les deux côtés. Le jour de la *pentēkostē*, la fête du cinquantième jour, « *il y eut soudain, venant du* **shāmayim**, *un bruit comme celui d'une* pnoēs *violente qui passe* » (*Actes* 2:2). C'est le vent. À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] dit d'**ʾĔlohīm** : « *lui qui donne à tous vie et* pnoēn *et toutes choses* » (*Actes* 17:25). C'est la respiration.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, sept emplois comparés sur onze rendent (**nəshāmāh** / נְשָׁמָה | *pnoē* / πνοή), le souffle. ==C'est le mot du premier homme== : **YHWH** **ʾĔlohīm** souffle dans ses narines une **nəshāmāh** de vie (*Genèse* 2:7).
 

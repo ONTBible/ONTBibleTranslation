@@ -10,9 +10,9 @@
 
 Le verbe (*afupnoō* / ἀφυπνόω) contient *hupnos*, « le sommeil », et *apo*, « à partir de ». Il a deux sens opposés. Chez certains auteurs, on sort du sommeil : on se réveille. Chez d'autres, on y part : on s'endort.
 
-Luc tranche par la scène. La barque a quitté la rive. « *Pendant qu'ils naviguaient, il* afupnōsen » (*Luc* 8:23). Le vent s'abat sur le lac, l'eau entre, et les disciples viennent réveiller [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il s'était donc endormi.
+*Luc* tranche par la scène. La barque a quitté la rive. « *Pendant qu'ils naviguaient, il* afupnōsen » (*Luc* 8:23). Le vent s'abat sur le lac, l'eau entre, et les disciples viennent réveiller [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il s'était donc endormi.
 
-Le grec classique avait pour cela un autre composé, *kathupnoō*. Le Nouveau Testament n'emploie le verbe de Luc que dans cette barque.
+Le grec classique avait pour cela un autre composé, *kathupnoō*. Le Nouveau Testament n'emploie le verbe de *Luc* que dans cette barque.
 
 ## D'où nous le savons
 

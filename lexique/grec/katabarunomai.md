@@ -13,7 +13,7 @@ Des paupières qui tombent toutes seules. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rev
 
 Le verbe (*katabarunomai* / καταβαρύνομαι) veut dire « être alourdi ». On y entend *barus*, « lourd ». Le verbe simple, *barunō*, se disait déjà des membres fatigués, du trop-plein d'un repas, et de l'œil d'un mourant.
 
-==La forme est passive : le poids vient sur eux.== Un peu plus tôt, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avait dit : « *la* **řūaḥ** *est pleine d'élan, mais la* **bāsāř** *est faible* » (*Marc* 14:38).
+==La forme est passive : le poids vient sur eux.== Un peu plus tôt, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avait dit : « *la* **řūaḥ** *est pleine d'élan, mais le* **bāsāř** *est faible* » (*Marc* 14:38).
 
 ## D'où nous le savons
 

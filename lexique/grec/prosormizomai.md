@@ -11,7 +11,7 @@
 
 Un *hormos* est un mouillage, l'endroit où un bateau jette l'ancre. Le verbe (*prosormizomai* / προσορμίζομαι) dit qu'on vient s'y ranger : le bateau s'arrête près de la côte, et l'on n'est plus en mer.
 
-Il ne sert qu'une fois. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et ses disciples ont passé une nuit de vent contraire sur le lac : « *Ayant traversé jusqu'à la terre, ils vinrent à Gennēsaret et* prosōrmisthēsan » (*Marc* 6:53). *Matthieu* 14:34 raconte la même arrivée sans ce verbe. *Marc* seul note le mouillage. La phrase d'après les fait sortir du bateau.
+Il ne sert qu'une fois. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et ses disciples ont passé une nuit de vent contraire sur le lac : « *Ayant traversé jusqu'à la terre, ils vinrent à* [[Kinneret|Gennēsaret]] *et* prosōrmisthēsan » (*Marc* 6:53). *Matthieu* 14:34 raconte la même arrivée sans ce verbe. *Marc* seul note le mouillage. La phrase d'après les fait sortir du bateau.
 
 ## D'où nous le savons
 

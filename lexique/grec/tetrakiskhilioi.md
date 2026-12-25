@@ -12,7 +12,7 @@
 
 « Quatre fois mille » : le grec compte ainsi ses milliers, *tetrakis*, « quatre fois », et *khilioi*, « mille ». Cela fait (*tetrakiskhilioi* / τετρακισχίλιοι).
 
-Quatre emplois sur cinq parlent d'un même repas. Une foule est restée trois jours auprès de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sans avoir de quoi manger. Sept pains suffisent, et il reste sept corbeilles. « *Ils étaient environ* tetrakiskhilioi, *et il les renvoya* » (*Marc* 8:9). Matthieu compte « tetrakiskhilioi **ʾănāshīm**, *sans les* **nāshīm** *et les petits enfants* » (*Matthieu* 15:38). Un autre repas en a nourri cinq mille, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rappelle les deux à ses disciples (*Matthieu* 16:10).
+Quatre emplois sur cinq parlent d'un même repas. Une foule est restée trois jours auprès de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sans avoir de quoi manger. Sept pains suffisent, et il reste sept corbeilles. « *Ils étaient environ* tetrakiskhilioi, *et il les renvoya* » (*Marc* 8:9). *Matthieu* compte « tetrakiskhilioi **ʾănāshīm**, *sans les* **nāshīm** *et les petits enfants* » (*Matthieu* 15:38). Un autre repas en a nourri cinq mille, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rappelle les deux à ses disciples (*Matthieu* 16:10).
 
 Le dernier emploi vient d'un officier. Il prend [[Shaʾul-de-Tarsos|Shāʾūl]] pour un [[Mitsri|Mitsřī]] qui avait soulevé et mené au désert « *les* tetrakiskhilious *hommes des sicaires* », les hommes au poignard (*Actes* 21:38).
 

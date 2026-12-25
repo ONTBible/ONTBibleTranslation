@@ -12,7 +12,7 @@
 
 [[Stefanos]] reprend une vieille phrase de refus et en change un mot. « *Ce* [[Mosheh|Moshèh]] *qu'ils avaient renié en disant : Qui t'a établi chef et juge ?, c'est lui* qu'**ʾĔlohīm** *a envoyé comme chef et* lutrōtēn » (*Actes* 7:35). ==« Juge » est tombé, « libérateur » a pris sa place.==
 
-Le (*lutrōtēs* / λυτρωτής) est celui qui rachète. Dans la Septante, la traduction grecque de la Bible hébraïque, le nom est donné à **YHWH** lui-même : là où l'hébreu prie « *mon rocher et mon* goʾél » (*Psaumes* 19:15), le grec a ce mot. Le *goʾél* est le parent qui rachète les siens.
+Le (*lutrōtēs* / λυτρωτής) est celui qui rachète. Dans la Septante, la traduction grecque de la Bible hébraïque, le nom est donné à **YHWH** lui-même : là où l'hébreu prie « *mon rocher et mon* goʾél » (*Psaumes* 19:15 (19:14)), le grec a ce mot. Le *goʾél* est le parent qui rachète les siens.
 
 ## D'où nous le savons
 

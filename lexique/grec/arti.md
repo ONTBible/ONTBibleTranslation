@@ -10,7 +10,7 @@
 
 ### Juste maintenant
 
-« *Aveugle que j'étais,* arti *je vois* » : ainsi répond l'homme qu'on interroge sur sa guérison (*Jean* 9:25). Le petit mot (*arti* / ἄρτι) montre l'instant présent, ==celui-ci et pas un autre==. Il peut aussi dire « à l'instant, tout juste ». [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie ainsi quand [[Timoteos|Timotheos]] vient d'arriver de Thessalonique avec des nouvelles (*1 Thessaloniciens* 3:6).
+« *Aveugle que j'étais,* arti *je vois* » : ainsi répond l'homme qu'on interroge sur sa guérison (*Jean* 9:25). Le petit mot (*arti* / ἄρτι) montre l'instant présent, ==celui-ci et pas un autre==. Il peut aussi dire « à l'instant, tout juste ». [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie ainsi quand [[Timoteos|Timotheos]] vient d'arriver de [[Thessalonike|Thessalonikē]] avec des nouvelles (*1 Thessaloniciens* 3:6).
 
 Le grec a un autre « maintenant », *nun*. Avec le temps, les deux ont fini par se confondre.
 

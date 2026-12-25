@@ -13,7 +13,7 @@ Une bande de cuir, coupée longue et étroite : c'est un (*himas* / ἱμάς). 
 
 Trois récits l'attachent à une sandale. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] annonce quelqu'un de plus fort que lui, « *dont je ne suis pas digne de délier, en me baissant, le* himanta *des sandales* » (*Marc* 1:7). *Luc* 3:16 et *Jean* 1:27 gardent la lanière et la sandale, sans dire qu'il se baisse.
 
-La quatrième fois, le cuir est dans une caserne de soldats romains. Le tribun a ordonné d'interroger [[Shaʾul-de-Tarsos|Shāʾūl]] par le fouet, et on l'étend *tois himasin* (*Actes* 22:25). Le grec permet deux lectures : « avec les lanières », des courroies qui l'attachent, ou « pour les lanières », celles du fouet. [[Shaʾul-de-Tarsos|Shāʾūl]] demande alors s'il est permis de fouetter un citoyen romain sans jugement.
+La quatrième fois, le cuir est dans une caserne de soldats de [[Rome|Rōmē]]. Le tribun a ordonné d'interroger [[Shaʾul-de-Tarsos|Shāʾūl]] par le fouet, et on l'étend *tois himasin* (*Actes* 22:25). Le grec permet deux lectures : « avec les lanières », des courroies qui l'attachent, ou « pour les lanières », celles du fouet. [[Shaʾul-de-Tarsos|Shāʾūl]] demande alors s'il est permis de fouetter un citoyen de [[Rome|Rōmē]] sans jugement.
 
 ## D'où nous le savons
 

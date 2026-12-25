@@ -14,7 +14,7 @@ Les envoyés, eux, ne doivent pas changer de toit : « *Ne* metabainete *pas de
 
 ### Passer d'un domaine à un autre
 
-Chez [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], le lieu quitté devient plus vaste. Avant la fête de Pèsaḥ, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sait que son heure est venue « *de* metabē *de ce monde vers le Père* » (*Jean* 13:1).
+Chez [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], le lieu quitté devient plus vaste. Avant la fête de *Pèsaḥ*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sait que son heure est venue « *de* metabē *de ce monde vers le Père* » (*Jean* 13:1).
 
 La mort et la vie sont alors comme deux lieux : on sort de l'une, on entre dans l'autre. Celui qui écoute et fait confiance « metabebēken *de la mort à la vie* » (*Jean* 5:24). Cette forme du verbe dit un acte accompli dont l'effet dure : ==il est déjà passé==.
 

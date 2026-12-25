@@ -8,7 +8,7 @@
 
 On pose le pied dessus, et l'on y est. (*epibainō* / ἐπιβαίνω) se dit de celui qui monte sur une bête, qui embarque, ou qui met le pied sur une terre. Le français a besoin de trois verbes.
 
-Dans les Actes, c'est un mot de voyageurs. « *Ayant trouvé un navire qui faisait la traversée vers la Phénicie,* epibantes, *nous prîmes la mer* » (*Actes* 21:2). [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle le premier jour où il a mis le pied en Asie (*Actes* 20:18).
+Dans les Actes, c'est un mot de voyageurs. « *Ayant trouvé un navire qui faisait la traversée vers la* [[Foinike|Foinikē]]*,* epibantes, *nous prîmes la mer* » (*Actes* 21:2). [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle le premier jour où il a mis le pied en [[Asia]] (*Actes* 20:18).
 
 Matthieu cite un **nāvīʾ** : « *Voici, ton roi vient à toi, doux et* epibebēkōs *sur un âne* » (*Matthieu* 21:5). Le texte hébreu, *Zacharie* 9:9, a là le verbe (*řākhav* / רָכַב | *epibainō* / ἐπιβαίνω), « aller sur une monture ». C'est aussi lui que la Septante rend le plus par *epibainō* : 6 emplois sur les 12 comparés.
 

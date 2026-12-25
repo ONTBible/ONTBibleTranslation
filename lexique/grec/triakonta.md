@@ -20,7 +20,7 @@ Du grain tombe dans la bonne terre, « *et il donnait du fruit, l'un cent, l'au
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] commence, et il a « *environ* triakonta *ans* » (*Luc* 3:23). Près d'un bassin, un homme est malade depuis « triakonta-*huit ans* » (*Jean* 5:5).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] compte plus large : la *Tōřāh* est venue « *quatre cent* triakonta *ans après* » la **bəřīth** faite à [[ʾAvraham|ʾAvřāhām]] (*Galates* 3:17). Quatre cent trente ans, c'est aussi la durée que l'Exode donne au séjour en [[Mitsrayim|Mitsřayim]] (*Exode* 12:40).
+[[Shaʾul-de-Tarsos|Shāʾūl]] compte plus large : la *Tōřāh* est venue « *quatre cent* triakonta *ans après* » la **bəřīth** faite à [[ʾAvraham|ʾAvřāhām]] (*Galates* 3:17). Quatre cent trente ans, c'est aussi la durée que l'*Exode* donne au séjour en [[Mitsrayim|Mitsřayim]] (*Exode* 12:40).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend 129 fois sur 143 (*shəloshīm* / שְׁלֹשִׁים | *triakonta* / τριάκοντα), « trente ».
 

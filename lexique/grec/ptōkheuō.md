@@ -10,7 +10,7 @@
 
 Demander aux autres de quoi vivre : c'est le premier sens de (*ptōkheuō* / πτωχεύω), vivre en mendiant. Le verbe dit aussi, plus largement, être pauvre comme un mendiant.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Corinthiens de l'argent pour d'autres. Il leur rappelle ce que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], l'Oint, a fait : « *à cause de vous il* eptōkheusen, *lui qui était riche* » (*2 Corinthiens* 8:9). La forme du verbe marque un passage : il est devenu pauvre. La phrase ne dit pas comment.
+[[Shaʾul-de-Tarsos|Shāʾūl]] demande aux gens de [[Korinthos]] de l'argent pour d'autres. Il leur rappelle ce que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], l'Oint, a fait : « *à cause de vous il* eptōkheusen, *lui qui était riche* » (*2 Corinthiens* 8:9). La forme du verbe marque un passage : il est devenu pauvre. La phrase ne dit pas comment.
 
 ## D'où nous le savons
 

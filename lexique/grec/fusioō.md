@@ -15,7 +15,7 @@ Six emplois sur sept sont dans la première lettre aux Corinthiens. Certains, l�
 
 Plus loin, il oppose deux façons de grandir : « *La connaissance* fusioi, *mais l'amour bâtit* » (*1 Corinthiens* 8:1). ==L'une prend du volume, l'autre monte un mur.== Et l'amour, dit-il encore, « *ne* fusioutai *pas* » (*1 Corinthiens* 13:4).
 
-La lettre aux Colossiens a le dernier emploi. Elle parle d'un homme attaché à ce qu'il a vu, « fusioumenos *pour rien par la pensée de sa* **bāsāř** » (*Colossiens* 2:18).
+La lettre aux Colossiens a le dernier emploi. Elle parle d'un homme attaché à ce qu'il a vu, « fusioumenos *pour rien par la pensée de son* **bāsāř** » (*Colossiens* 2:18).
 
 ## D'où nous le savons
 

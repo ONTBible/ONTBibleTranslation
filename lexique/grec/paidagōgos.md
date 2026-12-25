@@ -13,7 +13,7 @@ Un garçon part à l'école. Un esclave marche avec lui, puis le ramène à la m
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert pour parler de la *Tōřāh* : « *la* Tōřāh *est devenue notre* paidagōgos *vers l'Oint* » (*Galates* 3:24). Le petit mot *eis*, rendu ici par « vers », peut aussi s'entendre « jusqu'à l'Oint ». Le verset suivant dit la fin de la garde : « *la confiance étant venue, nous ne sommes plus sous un* paidagōgon » (*Galates* 3:25).
 
-Aux Corinthiens, il l'oppose au père : « *Auriez-vous dix mille* paidagōgous *dans l'Oint, vous n'avez pourtant pas beaucoup de pères* » (*1 Corinthiens* 4:15).
+Aux gens de [[Korinthos]], il l'oppose au père : « *Auriez-vous dix mille* paidagōgous *dans l'Oint, vous n'avez pourtant pas beaucoup de pères* » (*1 Corinthiens* 4:15).
 
 ## D'où nous le savons
 

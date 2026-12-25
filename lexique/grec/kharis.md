@@ -26,7 +26,7 @@ C'est presque la phrase que [[Miryam-mère-de-Yeshuaʿ|Miřyām]] entend du **ma
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] oppose le mot à ce qui est dû : « *à celui qui travaille, le salaire n'est pas compté selon la* kharin, *mais selon la dette* » (*Romains* 4:4). ==Un salaire se réclame. Une faveur dépend de celui qui la fait.==
 
-Elle peut se voir dans un acte. Des Macédoniens demandent comme une *kharis* de prendre part à une collecte (*2 Corinthiens* 8:4). Et de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] il écrit : « *vous connaissez la* kharin *de notre Seigneur* […] : *pour vous il s'est fait pauvre, lui qui était riche* » (*2 Corinthiens* 8:9).
+Elle peut se voir dans un acte. Des gens de [[Makedonia]] demandent comme une *kharis* de prendre part à une collecte (*2 Corinthiens* 8:4). Et de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] il écrit : « *vous connaissez la* kharin *de notre Seigneur* […] : *pour vous il s'est fait pauvre, lui qui était riche* » (*2 Corinthiens* 8:9).
 
 ### Dire merci
 

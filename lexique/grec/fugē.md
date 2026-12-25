@@ -11,7 +11,7 @@
 
 Une armée lâche pied, des paysans courent se mettre à l'abri dans la ville : c'est la (*fugē* / φυγή), la fuite, du verbe *feugō*, fuir. Les Grecs disaient aussi *fugē* pour l'exil, et parfois pour le refuge où l'on arrive.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de dire que ceux de [[Yehudah|Yəhūdāh]] devront fuir vers les montagnes. Il ajoute : « *priez pour que votre* fugē *n'arrive pas en hiver, ni un sabbat* » (*Matthieu* 24:20). Il venait de plaindre les femmes enceintes et à celles qui allaitent.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de dire que ceux de [[Yehudah|Yəhūdāh]] devront fuir vers les montagnes. Il ajoute : « *priez pour que votre* fugē *n'arrive pas en hiver, ni un sabbat* » (*Matthieu* 24:20). Il venait de plaindre les femmes enceintes et celles qui allaitent.
 
 ## D'où nous le savons
 

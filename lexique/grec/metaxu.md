@@ -14,7 +14,7 @@ L'intervalle peut séparer deux personnes, ou les réunir à l'écart des autres
 
 Il peut être aussi un morceau de temps. Une femme est partie vers la ville, les gens arrivent ; « *dans le* metaxu, *les disciples le priaient, disant : Rabbi, mange* » (*Jean* 4:31). Nous dirions « entre-temps ».
 
-En grec tardif, le mot glisse encore : il désigne ce qui vient après. Dans *Actes* 13:42, « *le shabbat* metaxu » est, selon les dictionnaires, le shabbat suivant.
+En grec tardif, le mot glisse encore : il désigne ce qui vient après. Dans *Actes* 13:42, « *le shabbāth* metaxu » est, selon les dictionnaires, le *shabbāth* suivant.
 
 ## D'où nous le savons
 

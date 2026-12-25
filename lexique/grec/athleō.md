@@ -10,7 +10,7 @@
 
 Deux hommes se mesurent, à la guerre ou aux jeux. Le concours s'appelle *athlos*, et y prendre part se dit (*athleō* / ἀθλέω). Notre mot « athlète » est de cette famille. Le grec va plus loin que le sport : le verbe se dit aussi du combat et des dangers qu'on affronte.
 
-La seconde lettre à Timothée emploie le verbe deux fois dans une seule phrase : « *Si quelqu'un* athlē, *il n'est pas couronné s'il n'a pas* athlēsē *selon les règles* » (*2 Timothée* 2:5). Concourir ne suffit pas pour la couronne, il y a une façon de concourir.
+La seconde lettre à [[Timoteos|Timotheos]] emploie le verbe deux fois dans une seule phrase : « *Si quelqu'un* athlē, *il n'est pas couronné s'il n'a pas* athlēsē *selon les règles* » (*2 Timothée* 2:5). Concourir ne suffit pas pour la couronne, il y a une façon de concourir.
 
 La phrase est la deuxième de trois images. Avant elle vient le soldat, qui ne s'embarrasse pas des affaires de la vie ; après elle, le cultivateur qui peine, et qui doit le premier avoir part aux fruits.
 

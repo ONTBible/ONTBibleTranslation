@@ -13,7 +13,7 @@ Le roi fait la guerre, et le soldat la fait aussi. Pour l'un comme pour l'autre,
 
 Trois emplois sur sept parlent du métier. Des hommes « *qui* servaient *à l'armée* » demandent à [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] ce qu'ils doivent faire. Il leur répond de ne rien extorquer et de se contenter de leur solde (*Luc* 3:14). [[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Corinthiens : « *Qui donc* sert à l'armée *à ses propres frais ?* » (*1 Corinthiens* 9:7).
 
-Les quatre autres sont des images, et l'ennemi y est parfois au-dedans. D'où viennent les guerres entre vous ? « *De vos plaisirs, qui* font campagne *dans vos membres* » (*Jacques* 4:1). La première lettre de [[Kefaʾ|Kéfāʾ]] parle de même des désirs de la **bāsāř**, qui « *font la guerre à la* **nèfèsh** » (*1 Pierre* 2:11).
+Les quatre autres sont des images, et l'ennemi y est parfois au-dedans. D'où viennent les guerres entre vous ? « *De vos plaisirs, qui* font campagne *dans vos membres* » (*Jacques* 4:1). La première lettre de [[Kefaʾ|Kéfāʾ]] parle de même des désirs du **bāsāř**, qui « *font la guerre à la* **nèfèsh** » (*1 Pierre* 2:11).
 
 ## D'où nous le savons
 

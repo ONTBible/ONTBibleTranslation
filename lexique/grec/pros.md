@@ -23,7 +23,7 @@ La Septante, la traduction grecque de la Bible hébraïque, a posé ce mot sur (
 
 La direction peut devenir une simple proximité. Les gens de son pays disent de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *ses sœurs ne sont-elles pas ici* pros *nous ?* » (*Marc* 6:3), c'est-à-dire chez nous. Abbott-Smith, dans son dictionnaire, range au même endroit l'ouverture de *Jean* : « *et le* **Dāvāř** *était* pros **ʾĔlohīm** » (*Jean* 1:1). On traduit donc « auprès de » ou « avec ». Le sens premier, « vers », peut encore s'y entendre.
 
-Faire face à quelqu'un, c'est aussi parfois lutter : « *notre combat n'est pas* pros *le sang et la* **bāsāř** » (*Éphésiens* 6:12). Là, il faut traduire « contre ».
+Faire face à quelqu'un, c'est aussi parfois lutter : « *notre combat n'est pas* pros *le sang et le* **bāsāř** » (*Éphésiens* 6:12). Là, il faut traduire « contre ».
 
 Une action regarde vers son but. D'une femme qui a versé du parfum sur lui, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *elle l'a fait* pros *m'ensevelir* » (*Matthieu* 26:12), pour ma mise au tombeau.
 

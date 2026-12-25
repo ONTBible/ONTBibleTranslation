@@ -15,7 +15,7 @@ Il a sans doute été forgé dans la Bible grecque. En deux endroits, l'hébreu 
 
 On interroge [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur l'acte de divorce permis par [[Mosheh|Moshèh]]. Il répond : « *C'est à cause de votre* sklērokardian *qu'il vous a écrit ce commandement* » (*Marc* 10:5).
 
-Dans la longue finale de Marc, il reproche aux onze leur manque de confiance et leur *sklērokardian*, parce qu'ils n'ont pas cru ceux qui l'avaient vu relevé (*Marc* 16:14).
+Dans la longue finale de *Marc*, il reproche aux onze leur manque de confiance et leur *sklērokardian*, parce qu'ils n'ont pas cru ceux qui l'avaient vu relevé (*Marc* 16:14).
 
 ## D'où nous le savons
 

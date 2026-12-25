@@ -10,9 +10,9 @@
 
 ## Ce que le mot dit
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier. Un ami venu de [[Filippoi]] est tombé malade auprès de lui et a failli mourir. Il guérit, et [[Shaʾul-de-Tarsos|Shāʾūl]] le renvoie chez les siens : « *afin qu'en le voyant vous vous réjouissiez de nouveau, et que moi je sois* alupoteros » (*Philippiens* 2:28).
+[[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier. [[Epafroditos]], venu de [[Filippoi]], est tombé malade auprès de lui et a failli mourir. Il guérit, et [[Shaʾul-de-Tarsos|Shāʾūl]] le renvoie chez les siens : « *afin qu'en le voyant vous vous réjouissiez de nouveau, et que moi je sois* alupoteros » (*Philippiens* 2:28).
 
-*Lupē* est la peine. *Alupos* se dit de qui n'en a pas. La forme (*alupoteros* / ἀλυπότερος) compare : « plus dégagé de peine ». [[Shaʾul-de-Tarsos|Shāʾūl]] ne prétend pas être sans tristesse. Il en aura moins. Juste avant, il disait que la guérison de cet ami lui avait épargné « *peine sur peine* » (*Philippiens* 2:27).
+*Lupē* est la peine. *Alupos* se dit de qui n'en a pas. La forme (*alupoteros* / ἀλυπότερος) compare : « plus dégagé de peine ». [[Shaʾul-de-Tarsos|Shāʾūl]] ne prétend pas être sans tristesse. Il en aura moins. Juste avant, il disait que cette guérison lui avait épargné « *peine sur peine* » (*Philippiens* 2:27).
 
 ## D'où nous le savons
 

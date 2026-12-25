@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Deux voix qui ne peuvent pas chanter ensemble : c'est l'image cachée dans la question de [[Shaʾul-de-Tarsos|Shāʾūl]]. « *Quelle* sumfōnēsis *de l'Oint avec Beliar ?* » (*2 Corinthiens* 6:15).
+Deux voix qui ne peuvent pas chanter ensemble : c'est l'image cachée dans la question de [[Shaʾul-de-Tarsos|Shāʾūl]]. « *Quelle* sumfōnēsis *de l'Oint avec* [[Beliar]] *?* » (*2 Corinthiens* 6:15).
 
 La (*sumfōnēsis* / συμφώνησις) est l'accord. Le nom vient du verbe *sumfōneō*, « sonner ensemble ».
 

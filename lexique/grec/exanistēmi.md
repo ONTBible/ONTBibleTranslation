@@ -14,7 +14,7 @@ On fait lever un homme de son siège, des soldats de leur cachette, une bête de
 
 ### Faire lever une descendance
 
-Des Sadducéens citent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] une règle de [[Mosheh|Moshèh]]. Si un homme meurt sans enfant, son frère doit prendre sa femme « *et* exanastēsē *une* **zèřaʿ** *à son frère* » (*Marc* 12:19 ; *Luc* 20:28).
+Des [[Saddoukaioi]] citent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] une règle de [[Mosheh|Moshèh]]. Si un homme meurt sans enfant, son frère doit prendre sa femme « *et* exanastēsē *une* **zèřaʿ** *à son frère* » (*Marc* 12:19 ; *Luc* 20:28).
 
 L'image est hébraïque. En *Genèse* 38:8, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] dit la même chose à [[ʾOnan|ʾŌnān]] avec le verbe *qūm*, « se lever » : *hāqém zèřaʿ*, ==« fais lever une semence »==. Ceux qui posent la question ne croient pas que les morts se lèvent.
 

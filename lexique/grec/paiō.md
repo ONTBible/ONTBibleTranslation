@@ -8,7 +8,7 @@
 
 Un coup part : de la main, du bâton, de l'épée. Le verbe (*paiō* / παίω) les prend tous. Chez les Grecs, les rameurs « frappent » ainsi la mer.
 
-Les récits de l'arrestation l'emploient pour l'épée tirée contre le serviteur du **kohén gādōl** (*Marc* 14:47), puis pour la main levée sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Luc précise qu'on lui a couvert le visage. On lui demande : « *Parle en* **nāvīʾ** : *qui est celui qui t'a* paisas *?* » (*Luc* 22:64).
+Les récits de l'arrestation l'emploient pour l'épée tirée contre le serviteur du **kohén gādōl** (*Marc* 14:47), puis pour la main levée sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. *Luc* précise qu'on lui a couvert le visage. On lui demande : « *Parle en* **nāvīʾ** : *qui est celui qui t'a* paisas *?* » (*Luc* 22:64).
 
 L'Apocalypse a un cinquième emploi. Le tourment qu'elle décrit est comme celui du scorpion, « *quand il* paisē *un* **ʾādām** » (*Apocalypse* 9:5). Le français dirait « piquer ».
 

@@ -15,7 +15,7 @@ Sur la montagne, trois disciples voient [[Mosheh|Moshèh]] et [[ʾEliyyahu|ʾÉl
 
 Dans la synagogue, après la sortie d'un *daimonion*, les gens stupéfaits « sunelaloun *les uns avec les autres* » (*Luc* 4:36).
 
-Le mot sert aussi quand on règle une affaire. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] s'en va et « sunelalēsen » avec les chefs des **kohănīm** et des officiers sur la manière de leur livrer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luc* 22:4). Et [[Festos|Fēstos]], le gouverneur, « sullalēsas *avec le conseil* », répond à [[Shaʾul-de-Tarsos|Shāʾūl]] qu'il ira devant César (*Actes* 25:12).
+Le mot sert aussi quand on règle une affaire. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] s'en va et « sunelalēsen » avec les chefs des **kohănīm** et des officiers sur la manière de leur livrer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luc* 22:4). Et [[Festos|Fēstos]], le gouverneur, « sullalēsas *avec le conseil* », répond à [[Shaʾul-de-Tarsos|Shāʾūl]] qu'il ira devant *Kaisar* (*Actes* 25:12).
 
 ## D'où nous le savons
 

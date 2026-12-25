@@ -11,9 +11,9 @@
 
 Le (*boēthos* / βοηθός) est celui qui aide. Le nom a gardé une vieille image : chez les poètes grecs, il qualifie celui qui se hâte vers l'appel aux armes. Un char peut être *boēthos* quand il fonce vers la bataille.
 
-« **YHWH** *est pour moi un* boēthos, *je n'aurai pas peur* » (*Hébreux* 13:6). La phrase reprend le *Psaume* 118. En hébreu, le verset dit plus court : « **YHWH** *est pour moi* » (*Psaumes* 118:6).
+« **YHWH** *est pour moi un* boēthos, *je n'aurai pas peur* » (*Hébreux* 13:6). La phrase reprend le *Psaume* 118. En hébreu, le verset dit plus court : « **YHWH** *est pour moi* » (*Psaumes* 118:6). La lettre suit la Septante, la traduction grecque de la Bible hébraïque, où *boēthos* est déjà.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend surtout (*ʿézèř* / עֵזֶר | *boēthos* / βοηθός), « celui qui aide », 11 fois sur 39, et le verbe de même racine, 9 fois.
+Dans cette traduction, le mot rend surtout (*ʿézèř* / עֵזֶר | *boēthos* / βοηθός), « celui qui aide », 11 fois sur 39, et le verbe de même racine, 9 fois.
 
 ## D'où nous le savons
 

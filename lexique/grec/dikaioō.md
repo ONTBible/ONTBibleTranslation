@@ -14,9 +14,9 @@ On peut le faire pour plus grand que soi. Le peuple et les collecteurs d'impôts
 
 ### Le verbe du tribunal
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu a douze fois sur quatorze (*tsādéq* / צָדֵק | *dikaioō* / δικαιόω), être **tsaddīq**, ou déclarer **tsaddīq**. *Ésaïe* 5:23 l'emploie contre ceux qui, pour un cadeau, donnent raison au **řāshāʿ**.
+Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu a douze fois sur quatorze (*tsādéq* / צָדֵק | *dikaioō* / δικαιόω), être **tsaddīq**, ou déclarer **tsaddīq**. *Ésaïe* 5:23 l'emploie contre ceux qui, pour un cadeau, donnent raison au **řāshāʿ** ; le grec y dit *asebēs*, « l'impie ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parle pourtant de faire confiance « *à celui* dikaiounta *l'impie* », celui qui donne raison à l'impie (*Romains* 4:5). ==Le geste reproché au juge qu'on achète est ici celui d'**ʾĔlohīm**.==
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle pourtant de faire confiance « *à celui* dikaiounta *l'impie* », celui qui donne raison à l'impie (*Romains* 4:5) : ce sont le verbe et le nom grecs du verset d'*Ésaïe*. ==Le geste reproché au juge qu'on achète est ici celui d'**ʾĔlohīm**.==
 
 ### Par quoi ?
 

@@ -11,11 +11,11 @@
 
 L'ouvrier achève une corniche. Le verbe (*sunteleō* / συντελέω) dit mener une chose jusqu'au bout : un travail, une dépense, une fête.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*kālāh* / כָּלָה | *sunteleō* / συντελέω) : 26 emplois sur 41. L'hébreu y entend aussi bien « achever » que « détruire ». C'est le verbe hébreu d'**ʾĔlohīm** qui achève son ouvrage au septième jour (*Genèse* 2:2).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*kālāh* / כָּלָה | *sunteleō* / συντελέω) : 26 emplois sur 41. L'hébreu y entend aussi bien « achever » que « détruire ». Les deux verbes se répondent quand **ʾĔlohīm** achève son ouvrage (*Genèse* 2:2) : au septième jour en hébreu, au sixième en grec.
 
 Dans le Nouveau Testament, des jours s'achèvent ainsi. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe quarante jours au désert sans manger : « *quand ils furent* suntelestheisōn, *il eut faim* » (*Luc* 4:2). Quatre disciples demandent le signe « *quand tout cela sera sur le point de* sunteleisthai » (*Marc* 13:4).
 
-La lettre aux Hébreux cite [[Yirmeyahu|Yiřməyāhū]] : « *je* suntelesō […] *une* **bəřīth** *nouvelle* » (*Hébreux* 8:8). En *Jérémie* 31:31, l'hébreu dit *kārath*, « couper », qui se dit aussi pour conclure une **bəřīth**.
+La lettre aux Hébreux cite [[Yirmeyahu|Yiřməyāhū]] : « *je* suntelesō […] *une* **bəřīth** *nouvelle* » (*Hébreux* 8:8). En *Jérémie* 31:31, l'hébreu dit *kārath*, « couper », qui se dit aussi pour conclure une **bəřīth**. La Septante, à cet endroit, a encore un autre verbe.
 
 ## D'où nous le savons
 

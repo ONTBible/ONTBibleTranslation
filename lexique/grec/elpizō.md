@@ -20,7 +20,7 @@ On peut aussi « espérer en » une personne, tour que les Grecs connaissaient
 
 ### Les gōyim et son nom
 
-Matthieu cite le **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] : « *et en son* **shém** *des* **gōyim** elpiousin » (*Matthieu* 12:21). L'hébreu disait autrement : « *et sa* Tōřāh*, les îles l'attendront* » (*Ésaïe* 42:4). Le verbe y est *yāḥal*.
+*Matthieu* cite le **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] : « *et en son* **shém** *des* **gōyim** elpiousin » (*Matthieu* 12:21). Ces mots sont ceux de la Septante. L'hébreu disait autrement : « *et sa* Tōřāh*, les îles l'attendront* » (*Ésaïe* 42:4). Le verbe y est *yāḥal*.
 
 ## D'où nous le savons
 

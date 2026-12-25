@@ -11,7 +11,7 @@
 
 [[Kefaʾ|Kéfāʾ]] demande s'il doit pardonner à son frère jusqu'à sept fois. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *Je ne te dis pas jusqu'à sept fois, mais jusqu'à* hebdomēkontakis *sept* » (*Matthieu* 18:22). Le mot (*hebdomēkontakis* / ἑβδομηκοντάκις) veut dire « soixante-dix fois ». Avec le « sept » qui suit, on lit soixante-dix fois sept, ou soixante-dix-sept fois : les deux sont possibles.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'avait déjà employé une fois, dans le chant de [[Lamekh-fils-de-Metoushael|Lèmèkh]] : [[Qayin|Qāyin]] est vengé sept fois, et lui soixante-dix-sept (*Genèse* 4:24). Le nombre y mesurait une vengeance.
+La Septante, la traduction grecque de la Bible hébraïque, l'avait déjà employé une fois, dans le chant de [[Lamekh-fils-de-Metoushael|Lèmèkh]] : [[Qayin]] est vengé sept fois, et lui soixante-dix-sept (*Genèse* 4:24). Le nombre y mesurait une vengeance.
 
 ## D'où nous le savons
 

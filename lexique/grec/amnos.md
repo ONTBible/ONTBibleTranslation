@@ -12,7 +12,7 @@ Un petit mouton de l'année, qu'on tond ou qu'on offre : (*amnos* / ἀμνός)
 
 Le Nouveau Testament n'a le mot que quatre fois, et chaque fois l'image sert à parler de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] le voit venir et dit : « *Voici l'*amnos d'**ʾĔlohīm**, *celui qui enlève la* **ḥattāʾth** *du monde* » (*Jean* 1:29). Le verbe peut dire « enlever » ou « porter ». Et rien ne précise à quel agneau il pense.
 
-Le ministre venu de [[Koush|Kūsh]] lit un passage d'Ésaïe : « *comme un* amnos *sans voix devant celui qui le tond* » (*Actes* 8:32). L'hébreu parle là d'une brebis, *řāḥél* (*Ésaïe* 53:7). L'Agneau de l'Apocalypse, lui, porte un autre nom grec, *arnion* (*Apocalypse* 5:6).
+Le ministre venu de [[Koush|Kūsh]] lit un passage de [[Yeshaʿyahu|Yəshaʿyāhū]] : « *comme un* amnos *sans voix devant celui qui le tond* » (*Actes* 8:32). L'hébreu parle là d'une brebis, *řāḥél* (*Ésaïe* 53:7). L'Agneau de l'Apocalypse, lui, porte un autre nom grec, *arnion* (*Apocalypse* 5:6).
 
 ## D'où nous le savons
 

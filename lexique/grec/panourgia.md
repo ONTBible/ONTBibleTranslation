@@ -12,7 +12,7 @@
 
 Il est prêt à tout faire : de là vient la (*panourgia* / πανουργία), le savoir-faire de celui qu'aucun moyen n'arrête. En grec, c'est presque toujours un reproche. On le disait aussi du marchand qui falsifie le miel ou les remèdes.
 
-Des gens demandent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'il est permis de payer l'impôt à César. Il s'aperçoit de leur *panourgia* (*Luc* 20:23) : la question est un piège. [[Shaʾul-de-Tarsos|Shāʾūl]] craint pour les Corinthiens, « *comme le serpent trompa* [[Ḥawwah|Ḥawwāh]] *par sa* panourgia » (*2 Corinthiens* 11:3). Lui-même assure ne pas marcher ainsi (*2 Corinthiens* 4:2).
+Des gens demandent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'il est permis de payer l'impôt à *Kaisar*, l'empereur. Il s'aperçoit de leur *panourgia* (*Luc* 20:23) : la question est un piège. [[Shaʾul-de-Tarsos|Shāʾūl]] craint pour les Corinthiens, « *comme le serpent trompa* [[Ḥawwah|Ḥawwāh]] *par sa* panourgia » (*2 Corinthiens* 11:3). Lui-même assure ne pas marcher ainsi (*2 Corinthiens* 4:2).
 
 Dans les *Proverbes*, la Septante lui donne un meilleur visage. Deux fois, elle l'écrit pour *ʿořmāh*, l'habileté qu'il faut donner aux naïfs (*Proverbes* 1:4 et 8:5). C'est peu, mais on voit que le mot pouvait servir à louer.
 

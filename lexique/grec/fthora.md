@@ -13,7 +13,7 @@ Une récolte se gâte, un navire se perd, une épidémie emporte des gens. Le gr
 
 Le mot n'est donc pas d'abord un reproche. Certains défendent de goûter ou de toucher des choses qui sont toutes « *destinées à la* fthora *par l'usage qu'on en fait* » (*Colossiens* 2:22) : on s'en sert, elles disparaissent.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] en fait une image de champ. Celui qui sème pour sa **bāsāř** en « *moissonnera la* fthora » (*Galates* 6:8). Pour les morts, « *on sème dans la* fthora, *on relève dans ce qui ne se gâte pas* » (*1 Corinthiens* 15:42).
+[[Shaʾul-de-Tarsos|Shāʾūl]] en fait une image de champ. Celui qui sème pour son **bāsāř** en « *moissonnera la* fthora » (*Galates* 6:8). Pour les morts, « *on sème dans la* fthora, *on relève dans ce qui ne se gâte pas* » (*1 Corinthiens* 15:42).
 
 Il l'étend à tout ce qui a été créé : la création « *sera libérée de l'esclavage de la* fthora » (*Romains* 8:21). La deuxième lettre de [[Kefaʾ|Kéfāʾ]] garde l'esclavage et le tourne vers la conduite. Des maîtres promettent la liberté, alors qu'ils sont « *esclaves de la* fthora » (*2 Pierre* 2:19).
 

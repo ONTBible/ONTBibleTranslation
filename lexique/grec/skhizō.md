@@ -15,11 +15,11 @@ La Septante, la traduction grecque de la Bible hébraïque, n'offre que deux emp
 
 ### Les **shāmayim** et le voile
 
-Marc place ce verbe au début et vers la fin de son récit. Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] remonte de l'eau, il voit « *les* **shāmayim** skhizomenous *et la* **Řūaḥ** *descendre vers lui comme une colombe* » (*Marc* 1:10). À sa mort, « *le voile du Temple* eskhisthē *en deux, du haut jusqu'en bas* » (*Marc* 15:38). Matthieu ajoute que la terre trembla et que les rochers se fendirent (*Matthieu* 27:51).
+*Marc* place ce verbe au début et vers la fin de son récit. Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] remonte de l'eau, il voit « *les* **shāmayim** skhizomenous *et la* **Řūaḥ** *descendre vers lui comme une colombe* » (*Marc* 1:10). À sa mort, « *le voile du Temple* eskhisthē *en deux, du haut jusqu'en bas* » (*Marc* 15:38). *Matthieu* ajoute que l'**ʾèřèts** trembla et que les rochers se fendirent (*Matthieu* 27:51).
 
 ### Ce qui ne se déchire pas
 
-Jean emploie deux fois le verbe, et les deux fois avec une négation. Les soldats regardent la tunique de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], tissée d'une pièce : « *Ne la* skhisōmen *pas, tirons au sort à qui elle sera* » (*Jean* 19:24). Plus tard, le filet est plein de cent cinquante-trois gros poissons, et il « *ne* eskhisthē *pas* » (*Jean* 21:11).
+*Jean* emploie deux fois le verbe, et les deux fois avec une négation. Les soldats regardent la tunique de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], tissée d'une pièce : « *Ne la* skhisōmen *pas, tirons au sort à qui elle sera* » (*Jean* 19:24). Plus tard, le filet est plein de cent cinquante-trois gros poissons, et il « *ne* eskhisthē *pas* » (*Jean* 21:11).
 
 ### Une ville fendue
 

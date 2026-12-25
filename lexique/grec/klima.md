@@ -8,7 +8,7 @@
 
 Le flanc d'une colline penche. C'est le premier sens de (*klima* / κλίμα) : la pente. Le mot vient de *klinō*, « incliner ». Les géographes grecs l'ont pris pour la Terre entière, qu'ils découpaient en bandes selon la latitude. De là, *klima* a fini par dire simplement une région. Notre mot « climat » en vient, mais il ne s'agit pas ici du temps qu'il fait.
 
-Les trois emplois sont au pluriel, dans des lettres de [[Shaʾul-de-Tarsos|Shāʾūl]], et il s'agit toujours des pays où il passe ou travaille. Il part « *vers les* klimata *de la Syrie et de la* [[Kilikia]] » (*Galates* 1:21). Il se vante de n'avoir rien coûté à personne dans « *les* klimasi *de l'[[Akhaia]] *» (*2 Corinthiens* 11:10). Aux gens de [[Rome|Rōmē]], il écrit qu'il n'a « *plus de place dans ces* klimasi » (*Romains* 15:23). Il veut maintenant passer les voir, en route vers l'Espagne.
+Les trois emplois sont au pluriel, dans des lettres de [[Shaʾul-de-Tarsos|Shāʾūl]], et il s'agit toujours des pays où il passe ou travaille. Il part « *vers les* klimata *de la Syrie et de la* [[Kilikia]] » (*Galates* 1:21). Il se vante de n'avoir rien coûté à personne dans « *les* klimasi *de l'*[[Akhaia]] » (*2 Corinthiens* 11:10). Aux gens de [[Rome|Rōmē]], il écrit qu'il n'a « *plus de place dans ces* klimasi » (*Romains* 15:23). Il veut maintenant passer les voir, en route vers l'[[Spania]].
 
 ## D'où nous le savons
 

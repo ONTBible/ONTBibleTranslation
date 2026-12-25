@@ -11,9 +11,9 @@
 
 Se lever avant le jour pour aller trouver quelqu'un : le grec le dit d'un seul verbe, (*orthrizō* / ὀρθρίζω), tiré d'*orthros*, l'aube.
 
-Dans ses derniers jours à [[Yerushalayim|Yəřūshālayim]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigne le jour dans le Temple et passe ses nuits au mont des Oliviers. « *Et tout le peuple* ōrthrizen *vers lui, dans le Temple, pour l'écouter* » (*Luc* 21:38).
+Dans ses derniers jours à [[Yerushalayim|Yəřūshālayim]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigne le jour dans le Temple et passe ses nuits au [[Mont-des-Oliviers|mont des Oliviers]]. « *Et tout le peuple* ōrthrizen *vers lui, dans le Temple, pour l'écouter* » (*Luc* 21:38).
 
-La Septante, la traduction grecque de la Bible hébraïque, connaît la même tournure, « se lever à l'aube vers ». Elle s'en sert dans un psaume adressé à **ʾĔlohīm**, là où l'hébreu dit : « *je te cherche dès l'aube, mon* **nèfèsh** *a soif de toi* » (*Psaumes* 63:2 (63:1)).
+La Septante, la traduction grecque de la Bible hébraïque, connaît la même tournure, « se lever à l'aube vers ». Elle s'en sert dans un psaume adressé à **ʾĔlohīm**, là où l'hébreu dit : « *je te cherche dès l'aube, ma* **nèfèsh** *a soif de toi* » (*Psaumes* 63:2 (63:1)).
 
 ## D'où nous le savons
 

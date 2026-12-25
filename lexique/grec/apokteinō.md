@@ -8,9 +8,9 @@
 
 C'est le mot courant pour ôter la vie. (*apokteinō* / ἀποκτείνω) renforce un verbe plus simple, *kteinō*, qui voulait déjà dire tuer. Les Grecs l'emploient pour le meurtrier, et aussi pour le juge qui condamne à mort, pour l'accusateur qui obtient cette mort, pour la loi elle-même. Une chose peut le faire : à [[Shiloaḥ|Shiloaḥ]], une tour tombe sur dix-huit personnes « *et les* apekteinen » (*Luc* 13:4).
 
-### Le verbe hébreu de Qayin
+### Le verbe du premier meurtre
 
-Dans la Septante, 102 des 151 emplois comparés rendent (*hāřag* / הָרַג | *apokteinō* / ἀποκτείνω), tuer. Trente-cinq autres rendent *mūth*, mourir. En hébreu, *hāřag* est le verbe du premier meurtre : [[Qayin]] se lève contre [[Hevel|Hèvèl]], son frère, et le tue (*Genèse* 4:8).
+Dans la Septante, 102 des 151 emplois comparés rendent (*hāřag* / הָרַג | *apokteinō* / ἀποκτείνω), tuer. Trente-cinq autres rendent *mūth*, mourir. En hébreu, *hāřag* est le verbe du premier meurtre : [[Qayin]] se lève contre [[Hevel|Hèvèl]], son frère, et le tue (*Genèse* 4:8). La Septante y met *apokteinō*.
 
 ### On cherche à le tuer
 

@@ -11,7 +11,7 @@
 
 Un homme change d'allure et se fait passer pour un autre. *Skhēma*, en grec, c'est l'allure, l'aspect que l'on présente. Le verbe (*metaskhēmatizō* / μετασχηματίζω) dit que cet aspect change.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie dans trois versets de suite. De faux envoyés prennent l'aspect d'envoyés de l'Oint. « *Et ce n'est pas étonnant, car* **ha-sātān** *lui-même* metaskhēmatizetai *en* **malʾākh** *de lumière* » (*2 Corinthiens* 11:14).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie dans trois versets de suite. De faux **shəlīḥīm** prennent l'aspect de **shəlīḥīm** de l'Oint. « *Et ce n'est pas étonnant, car* **ha-sātān** *lui-même* metaskhēmatizetai *en* **malʾākh** *de lumière* » (*2 Corinthiens* 11:14).
 
 La tromperie vient pourtant de la phrase, et non du verbe seul. Ailleurs, c'est le Seigneur attendu des **shāmayim** « *qui* metaskhēmatisei *le corps de notre abaissement, rendu conforme au corps de sa* **kāvōd** » (*Philippiens* 3:21).
 

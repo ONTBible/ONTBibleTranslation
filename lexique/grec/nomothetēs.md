@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Celui qui pose la loi : (*nomothetēs* / νομοθέτης), de *nomos*, « loi », et d'une racine qui veut dire « poser ». À Athènes, le pluriel désignait une commission chargée de réviser les lois.
+Celui qui pose la loi : (*nomothetēs* / νομοθέτης), de *nomos*, « loi », et d'une racine qui veut dire « poser ». À [[Athenai|Athēnai]], le pluriel désignait une commission chargée de réviser les lois.
 
-La lettre de *Jacques* n'en connaît qu'un : « *Un seul est* nomothetēs *et juge, celui qui peut sauver et faire périr. Mais toi, qui es-tu, toi qui juges ton prochain ?* » (*Jacques* 4:12). Le verset d'avant prépare la question. Dire du mal de son frère ou le juger, c'est juger la loi elle-même. On quitte alors sa place, qui est de la pratiquer.
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] n'en connaît qu'un : « *Un seul est* nomothetēs *et juge, celui qui peut sauver et faire périr. Mais toi, qui es-tu, toi qui juges ton prochain ?* » (*Jacques* 4:12). Le verset d'avant prépare la question. Dire du mal de son frère ou le juger, c'est juger la loi elle-même. On quitte alors sa place, qui est de la pratiquer.
 
 ## D'où nous le savons
 

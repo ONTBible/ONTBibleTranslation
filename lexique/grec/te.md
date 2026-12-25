@@ -28,7 +28,7 @@ La Septante, la traduction grecque de la Bible hébraïque, n'aide guère : quin
 
 ### Ce qu'il change
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] nomme ceux qui sont appelés, « [[Ioudaioi|Yəhūdīm]] te *et Grecs* » (*1 Corinthiens* 1:24). Le mot réunit les deux.
+[[Shaʾul-de-Tarsos|Shāʾūl]] nomme ceux qui sont appelés, « [[Ioudaioi|Yəhūdīm]] te *et* [[Hellenes|Hellēnes]] » (*1 Corinthiens* 1:24). Le mot réunit les deux.
 
 Dans le Temple, le mot pose une question. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait un fouet de cordes, « *il les chassa tous du Temple, les* te *brebis et les bœufs* » (*Jean* 2:15). On peut comprendre que « tous », ce sont les bêtes, détaillées ensuite. On peut comprendre aussi : les vendeurs, avec les brebis et les bœufs. Le grec permet les deux.
 

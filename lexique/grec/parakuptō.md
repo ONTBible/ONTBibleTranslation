@@ -15,7 +15,7 @@ Chez les Grecs, le regard peut être rapide, un simple coup d'œil. Il peut auss
 
 Au tombeau, c'est du dehors vers le dedans. Le disciple arrivé le premier, « parakupsas, *voit les bandes de lin posées là ; pourtant il n'entra pas* » (*Jean* 20:5). [[Miryam-de-Migdal|Miřyām de Migdāl]] fait le même geste en pleurant (*Jean* 20:11).
 
-Deux lettres prennent l'image pour une autre sorte de regard. Jacques parle de celui qui s'est penché vers « *la loi parfaite, celle de la liberté* » (*Jacques* 1:25). Il l'oppose à l'homme qui se voit dans un miroir, s'en va et oublie. Et la première lettre de [[Kefaʾ|Kéfāʾ]] évoque des choses annoncées « *vers lesquelles des* **malʾākhīm** *désirent* parakupsai » (*1 Pierre* 1:12).
+Deux lettres prennent l'image pour une autre sorte de regard. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] parle de celui qui s'est penché vers « *la loi parfaite, celle de la liberté* » (*Jacques* 1:25). Il l'oppose à l'homme qui se voit dans un miroir, s'en va et oublie. Et la première lettre de [[Kefaʾ|Kéfāʾ]] évoque des choses annoncées « *vers lesquelles des* **malʾākhīm** *désirent* parakupsai » (*1 Pierre* 1:12).
 
 ## D'où nous le savons
 

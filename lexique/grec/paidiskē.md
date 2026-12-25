@@ -12,7 +12,7 @@
 
 Le mot (*paidiskē* / παιδίσκη) est le féminin de « petit enfant » : une fillette, une jeune fille. L'usage en a fait surtout ==la jeune esclave==, la servante. Le français a fait de même avec « fille de ferme ».
 
-[[Kefaʾ|Kéfāʾ]] en rencontre plusieurs. Il est assis dans la cour, et « *une* paidiskē *s'approcha de lui, disant : “Toi aussi, tu étais avec* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *le Galiléen”* » (*Matthieu* 26:69). En *Jean* 18:17, celle qui l'interroge garde l'entrée. Plus tard, il frappe à une autre porte, et une *paidiskē* vient écouter. Celle-là a un nom, [[Rode|Rodē]] (*Actes* 12:13).
+[[Kefaʾ|Kéfāʾ]] en rencontre plusieurs. Il est assis dans la cour, et « *une* paidiskē *s'approcha de lui, disant : “Toi aussi, tu étais avec* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de* [[Galil|Gālīl]]” » (*Matthieu* 26:69). En *Jean* 18:17, celle qui l'interroge garde l'entrée. Plus tard, il frappe à une autre porte, et une *paidiskē* vient écouter. Celle-là a un nom, [[Rode|Rodē]] (*Actes* 12:13).
 
 ### Deux mots hébreux pour un
 

@@ -19,7 +19,7 @@ Une femme aussi « prend » : elle devient enceinte. « *Après ces jours-là
 
 La Septante, la traduction grecque de la Bible hébraïque, avait déjà réuni les deux sens. Sur 41 emplois comparés, 22 répondent à (*hāřāh* / הָרָה | *sullambanō* / συλλαμβάνω), « concevoir », et 14 à *tāfas*, « capturer ». ==L'hébreu a deux verbes sans rapport, le grec un seul.==
 
-La lettre de *Jacques* fait de cette grossesse une image : « *le désir,* sullabousa, *enfante la* **ḥattāʾth** » (*Jacques* 1:15).
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] fait de cette grossesse une image : « *le désir,* sullabousa, *enfante la* **ḥattāʾth** » (*Jacques* 1:15).
 
 ### Donner la main
 

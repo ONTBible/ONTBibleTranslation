@@ -11,7 +11,7 @@
 
 Un enfant qui dit « plus meilleur » ajoute une comparaison à une comparaison. Le grec l'a fait aussi. *Meizōn* veut déjà dire « plus grand » ; on lui a remis la terminaison *-teros*, qui veut dire « plus ». Cela donne (*meizoteros* / μειζότερος), ==« plus plus grand »==.
 
-La troisième lettre de Jean est seule à l'employer ici, et c'est pour une joie. L'ancien écrit à [[Gaios-à-qui-ecrit-l-ancien|Gaios]] : « *Je n'ai pas de joie* meizoteran *que cela : entendre dire que mes enfants marchent dans la vérité* » (*3 Jean* 1:4).
+La troisième lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] est seule à l'employer ici, et c'est pour une joie. L'ancien écrit à [[Gaios-à-qui-ecrit-l-ancien|Gaios]] : « *Je n'ai pas de joie* meizoteran *que cela : entendre dire que mes enfants marchent dans la vérité* » (*3 Jean* 1:4).
 
 ## D'où nous le savons
 

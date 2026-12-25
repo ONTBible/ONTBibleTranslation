@@ -20,7 +20,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu plac�
 
 ### Pour un autre
 
-On la fait aussi pour autrui. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit des siens, [[Yisraʾel|Yisřāʾél]] : « *le désir de mon* **lév** *et ma* deēsis *à* **ʾĔlohīm** *pour eux visent la délivrance* » (*Romains* 10:1). Et il compte sur celle des Corinthiens, qui l'aident ainsi (*2 Corinthiens* 1:11).
+On la fait aussi pour autrui. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit des siens, [[Yisraʾel|Yisřāʾél]] : « *le désir de mon* **lév** *et ma* deēsis *à* **ʾĔlohīm** *pour eux visent la délivrance* » (*Romains* 10:1). Et il compte sur celle des gens de [[Korinthos]], qui l'aident ainsi (*2 Corinthiens* 1:11).
 
 ## D'où nous le savons
 

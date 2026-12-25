@@ -10,7 +10,7 @@
 
 Un chien remue la queue devant son maître. C'est le premier sens de *sainō*, et l'on est passé de là aux gens : faire fête à quelqu'un, le flatter, l'amadouer. La forme (*sainomai* / σαίνομαι) dit qu'on le subit.
 
-Elle paraît une fois. [[Timoteos|Timotheos]] est envoyé aux Thessaloniciens pour les affermir, afin « *que personne ne se laisse* sainesthai *dans ces détresses* » (*1 Thessaloniciens* 3:3). On traduit d'ordinaire « ébranlé ». Le sens grec connu ferait plutôt attendre « séduit, enjôlé ». Certains ont proposé de corriger le texte.
+Elle paraît une fois. [[Timoteos|Timotheos]] est envoyé à [[Thessalonike|Thessalonikē]] pour affermir les disciples, afin « *que personne ne se laisse* sainesthai *dans ces détresses* » (*1 Thessaloniciens* 3:3). On traduit d'ordinaire « ébranlé ». Le sens grec connu ferait plutôt attendre « séduit, enjôlé ». Certains ont proposé de corriger le texte.
 
 ## D'où nous le savons
 

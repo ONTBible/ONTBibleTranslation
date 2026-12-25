@@ -25,7 +25,7 @@ Les deux sens ne se mêlent pas, car le nom qui suit change de forme. C'est cett
 
 Un centurion explique ce qu'est un ordre : « *moi aussi, je suis un homme* hupo *une autorité, ayant* hup' *moi des soldats* » (*Matthieu* 8:9). Au-dessus de lui, quelqu'un commande ; au-dessous, on obéit.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] se sert beaucoup de cette image. Tous, [[Ioudaioi|Yəhūdīm]] et Grecs, sont « huf' **ḥattāʾth** » (*Romains* 3:9), comme on est sous un maître. Et il écrit aux mêmes : « *vous n'êtes pas* hupo *la* Tōřāh, *mais* hupo *la faveur* » (*Romains* 6:14).
+[[Shaʾul-de-Tarsos|Shāʾūl]] se sert beaucoup de cette image. Tous, [[Ioudaioi|Yəhūdīm]] et [[Hellenes|Hellēnes]], sont « huf' **ḥattāʾth** » (*Romains* 3:9), comme on est sous un maître. Et il écrit aux mêmes : « *vous n'êtes pas* hupo *la* Tōřāh, *mais* hupo *la faveur* » (*Romains* 6:14).
 
 ### L'hébreu du dessous
 

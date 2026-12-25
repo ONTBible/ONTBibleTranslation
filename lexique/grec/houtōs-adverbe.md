@@ -12,7 +12,7 @@
 
 ### De cette façon
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a marché, il est fatigué, et il « *était assis* houtōs *au bord de la source* » (*Jean* 4:6). Assis « ainsi » : comme il était, semble-t-il, sans rien préparer. Le mot (*houtōs* / οὕτως) vient de *houtos*, « celui-ci ». Il montre une manière comme l'autre montre une personne. On l'écrit *houtōs*, plus rarement *houtō*.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a marché, il est fatigué, et il « *était assis* houtōs *près de la source* » (*Jean* 4:6). Assis « ainsi » : comme il était, semble-t-il, sans rien préparer. Le mot (*houtōs* / οὕτως) vient de *houtos*, « celui-ci ». Il montre une manière comme l'autre montre une personne. On l'écrit *houtōs*, plus rarement *houtō* ; les dictionnaires notent les deux d'un coup, οὕτως.
 
 ### Il regarde des deux côtés
 

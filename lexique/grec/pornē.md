@@ -22,7 +22,7 @@ Dans la Septante, 25 emplois comparés sur 29 ont un mot de la famille de (*zōn
 
 ### La ville
 
-Dans une vision, « *la grande* pornē » est assise sur des eaux nombreuses (*Apocalypse* 17:1). Son front porte le nom de [[Bavel|Bāvèl]], et le chapitre finit par dire ce qu'elle est : « *la grande ville* » qui règne sur les rois de la **ʾèřèts** (*Apocalypse* 17:18).
+Dans une vision, « *la grande* pornē » est assise sur des eaux nombreuses (*Apocalypse* 17:1). Son front porte le nom de [[Bavel|Bāvèl]], et le chapitre finit par dire ce qu'elle est : « *la grande ville* » qui règne sur les rois de l'**ʾèřèts** (*Apocalypse* 17:18).
 
 ## D'où nous le savons
 

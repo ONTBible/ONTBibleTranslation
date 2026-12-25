@@ -14,7 +14,7 @@ La lettre aux Hébreux dit auprès de qui le Fils a pris place, mais elle ne le 
 
 La (*megalōsunē* / μεγαλωσύνη) est la grandeur, celle de *megas*, « grand », devenue un nom. Dans ces deux phrases, ==la qualité tient la place de la personne== : on dit « la Grandeur » et l'on entend **ʾĔlohīm**. Le français a gardé un tour semblable avec « Sa Majesté ».
 
-Le troisième emploi ferme la lettre de Jude. La grandeur y est offerte, dans une louange : « *au seul* **ʾĔlohīm**, *notre sauveur* […], **kāvōd**, megalōsunē, *force et autorité* » (*Jude* 1:25).
+Le troisième emploi ferme la lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]]. La grandeur y est offerte, dans une louange : « *au seul* **ʾĔlohīm**, *notre sauveur* […], **kāvōd**, megalōsunē, *force et autorité* » (*Jude* 1:25).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, deux emplois seulement ont pu être comparés, et l'hébreu y dit aussi la grandeur. L'un est dans un psaume adressé à **YHWH** (*Psaumes* 145:3).
 

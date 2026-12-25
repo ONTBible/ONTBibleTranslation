@@ -16,9 +16,9 @@ Quinze emplois sur vingt-six sont dans la première lettre aux Corinthiens. *Pne
 
 « Spirituel » fait penser à ce qui n'a pas de corps, ou à une vie intérieure. Pourtant [[Shaʾul-de-Tarsos|Shāʾūl]] parle d'un corps : « *il est semé corps* psukhikon, *il est relevé corps* pneumatikon » (*1 Corinthiens* 15:44). *Psukhikon* vient de *psukhē*, la **nèfèsh**. Les deux sont des corps.
 
-### En face de la bāsāř
+### En face du **bāsāř**
 
-L'autre contraire est ce qui relève de la **bāsāř**. « *Nous savons que la* Tōřāh *est* pneumatikos ; *mais moi, je suis de* **bāsāř** » (*Romains* 7:14). Aux Corinthiens, il dit n'avoir pas pu leur parler « *comme à des* pneumatikois, *mais comme à des gens de* **bāsāř**, *comme à de petits enfants dans l'Oint* » (*1 Corinthiens* 3:1).
+L'autre contraire est ce qui relève du **bāsāř**. « *Nous savons que la* Tōřāh *est* pneumatikos ; *mais moi, je suis de* **bāsāř** » (*Romains* 7:14). Aux Corinthiens, il dit n'avoir pas pu leur parler « *comme à des* pneumatikois, *mais comme à des gens de* **bāsāř**, *comme à de petits enfants dans l'Oint* » (*1 Corinthiens* 3:1).
 
 Le mot n'est pas toujours bon signe. La lettre aux Éphésiens parle d'une lutte contre « *les* pneumatika *de la méchanceté* » (*Éphésiens* 6:12), où l'on comprend d'ordinaire des puissances invisibles.
 

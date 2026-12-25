@@ -13,7 +13,7 @@ Une cité a voté un décret, puis elle le casse. Le texte existe encore ; il n'
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend un cas. Un homme déclare offert à **ʾĔlohīm** ce qui aurait servi à ses parents, et on ne le laisse plus rien faire pour eux. Personne n'a effacé l'ordre d'honorer père et mère. Mais « *vous annulez la parole* d'**ʾĔlohīm** *par votre tradition* » (*Marc* 7:13).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] garde le terme de droit. Une **bəřīth** déjà validée par **ʾĔlohīm**, la Loi, venue quatre cent trente ans après, « *ne l'annule pas* » (*Galates* 3:17). Dans cette phrase, « validée » vient de la même racine : ce qui a reçu force d'un côté, ce qui la perdrait de l'autre.
+[[Shaʾul-de-Tarsos|Shāʾūl]] garde le terme de droit. Une **bəřīth** déjà validée par **ʾĔlohīm**, la *Tōřāh*, venue quatre cent trente ans après, « *ne l'annule pas* » (*Galates* 3:17). Dans cette phrase, « validée » vient de la même racine : ce qui a reçu force d'un côté, ce qui la perdrait de l'autre.
 
 ## D'où nous le savons
 

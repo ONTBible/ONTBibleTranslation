@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] arrive prisonnier en Italie. Des frères de [[Rome|Rōmē]] ont eu de ses nouvelles, et ils viennent à sa rencontre sur la route, jusqu'au Forum d'Appius et aux Trois Tavernes. « *En les voyant,* [[Shaʾul-de-Tarsos|Shāʾūl]] *rendit grâce à* **ʾĔlohīm** *et prit* tharsos » (*Actes* 28:15).
+[[Shaʾul-de-Tarsos|Shāʾūl]] arrive prisonnier en [[Italia]]. Des frères de [[Rome|Rōmē]] ont eu de ses nouvelles, et ils viennent à sa rencontre sur la route, jusqu'à [[Appiou-Foron|Appiou Foron]] et à [[Treis-Tabernai|Treis Tabernai]]. « *En les voyant,* [[Shaʾul-de-Tarsos|Shāʾūl]] *remercia* **ʾĔlohīm** *et prit* tharsos » (*Actes* 28:15).
 
 (*tharsos* / θάρσος) est le courage. En grec, on le « prend », il « entre » en quelqu'un, on peut le lui donner. Le mot nomme aussi ce qui rend courageux. Plus rarement, il tourne mal et dit l'effronterie : on l'a dit d'une mouche qui revient toujours.
 

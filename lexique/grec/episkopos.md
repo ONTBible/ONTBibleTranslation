@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Athènes envoyait dans les cités soumises des inspecteurs. La poésie appelle du même nom Hector, le gardien de sa ville. Un (*episkopos* / ἐπίσκοπος) est quelqu'un qui a l'œil sur les autres, pour les protéger ou pour les contrôler. *Skopos*, c'est le guetteur.
+[[Athenai|Athēnai]] envoyait dans les cités soumises des inspecteurs. La poésie appelle du même nom Hector, le gardien de sa ville. Un (*episkopos* / ἐπίσκοπος) est quelqu'un qui a l'œil sur les autres, pour les protéger ou pour les contrôler. *Skopos*, c'est le guetteur.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] parle aux anciens d'[[Efesos]] : « *Prenez garde à vous-mêmes et à tout le troupeau où la* **Řūaḥ ha-Qodèsh** *vous a établis* episkopous » (*Actes* 20:28). ==Les anciens et les gardiens sont ici les mêmes hommes.== La lettre à [[Titos]] passe de même des uns à l'autre en trois versets (*Tite* 1:5-7).
 

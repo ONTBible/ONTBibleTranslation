@@ -16,7 +16,7 @@ Le contraire du plaisir, pour un Grec, c'est la (*lupē* / λύπη) : une doule
 
 ### Une tristesse qui pèse
 
-Elle endort les disciples pendant que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie : il les trouve « *endormis à cause de la* lupēs » (*Luc* 22:45). Elle s'empile : un compagnon de [[Shaʾul-de-Tarsos|Shāʾūl]] a failli mourir, et sa guérison lui a évité « lupēn *sur* lupēn » (*Philippiens* 2:27).
+Elle endort les disciples pendant que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie : il les trouve « *endormis à cause de la* lupēs » (*Luc* 22:45). Elle s'empile : [[Epafroditos]] a failli mourir, et sa guérison a évité à [[Shaʾul-de-Tarsos|Shāʾūl]] « lupēn *sur* lupēn » (*Philippiens* 2:27).
 
 ### Deux tristesses
 

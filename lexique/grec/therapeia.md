@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Quel est l'intendant digne de confiance, que le maître établira « *sur sa* therapeia, *pour donner la ration de blé au bon moment* » (*Luc* 12:42) ? La (*therapeia* / θεραπεία) désigne là les serviteurs de la maison, tous ensemble.
+Quel est l'intendant digne de confiance, que le maître établira « *sur sa* therapeias, *pour donner la ration de blé au bon moment* » (*Luc* 12:42) ? La (*therapeia* / θεραπεία) désigne là les serviteurs de la maison, tous ensemble.
 
 C'est d'abord le service, les soins qu'on donne. Les Grecs le disaient des dieux, des parents, des enfants, des bêtes et même des plantes. Le soin du malade n'en est qu'un cas, d'où notre « thérapie ».
 
-Les deux autres emplois sont de ce côté. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] guérit « *ceux qui avaient besoin de* therapeia » (*Luc* 9:11). Dans la vision de la ville, l'arbre de vie a des feuilles « *pour la* therapeia *des* **gōyim** » (*Apocalypse* 22:2).
+Les deux autres emplois sont de ce côté. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] guérit « *ceux qui avaient besoin de* therapeias » (*Luc* 9:11). Dans la vision de la ville, l'arbre de vie a des feuilles « *pour la* therapeian *des* **gōyim** » (*Apocalypse* 22:2).
 
 ## D'où nous le savons
 

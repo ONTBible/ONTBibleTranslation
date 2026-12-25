@@ -20,11 +20,11 @@ Chez les Grecs anciens, le (*horkos* / ὅρκος) est d'abord la chose par laq
 
 La Septante, la traduction grecque de la Bible hébraïque, y met presque toujours (*shəvūʿāh* / שְׁבוּעָה | *horkos* / ὅρκος), le serment : 20 fois sur 24 emplois comparés. En hébreu, le nom ressemble à son verbe, *nishbaʿ*, « jurer ». Le grec prend deux mots différents.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] rappelle ainsi « l'horkos *qu'il a juré à* [[ʾAvraham|ʾAvřāhām]] *notre père* » (*Luc* 1:73).
+[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] rappelle ainsi « l'horkon *qu'il a juré à* [[ʾAvraham|ʾAvřāhām]] *notre père* » (*Luc* 1:73).
 
 ### Un roi pris au mot
 
-[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] a juré à une jeune fille de lui donner ce qu'elle voudrait. Elle demande la tête de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. Le roi est tout triste, mais « *à cause des* horkoi *et des convives, il ne voulut pas la repousser* » (*Marc* 6:26).
+[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] a juré à une jeune fille de lui donner ce qu'elle voudrait. Elle demande la tête de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. Le roi est tout triste, mais « *à cause des* horkous *et des convives, il ne voulut pas la repousser* » (*Marc* 6:26).
 
 ### Ne pas jurer
 

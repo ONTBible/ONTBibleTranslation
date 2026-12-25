@@ -10,7 +10,7 @@
 
 On pose un piège sur le passage d'une bête, puis on attend. Le verbe (*pagideuō* / παγιδεύω) est fait sur *pagis*, le piège. Le piège, ici, sera une phrase.
 
-Des [[Farisaioi|Pəřūshīm]] tiennent conseil contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *pour qu'ils le* pagideusōsin *en parole* » (*Matthieu* 22:15). Ils lui envoient leurs disciples, avec un compliment d'abord, puis une question sur l'impôt à César.
+Des [[Farisaioi|Pəřūshīm]] tiennent conseil contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *pour qu'ils le* pagideusōsin *en parole* » (*Matthieu* 22:15). Ils lui envoient leurs disciples, avec un compliment d'abord, puis une question sur l'impôt dû à *Kaisar*, l'empereur.
 
 La Septante, la traduction grecque de la Bible hébraïque, a ce verbe en *Ecclésiaste* 9:12. Les fils de l'**ʾādām** y sont pris comme des oiseaux au piège, quand le mauvais moment tombe sur eux.
 

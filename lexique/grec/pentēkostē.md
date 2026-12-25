@@ -10,7 +10,7 @@
 
 On compte les jours, et l'on arrive au cinquantième. (*pentēkostē* / πεντηκοστή) veut dire « cinquantième », au féminin, parce que le mot « jour » est sous-entendu et qu'il est féminin en grec. Le français en a fait « Pentecôte », où l'on n'entend plus le nombre.
 
-Le même mot servait dans les ports. À Athènes, la *pentēkostē* était aussi la « cinquantième part », une taxe de deux pour cent sur ce qui entrait et sortait.
+Le même mot servait dans les ports. À [[Athenai|Athēnai]], la *pentēkostē* était aussi la « cinquantième part », une taxe de deux pour cent sur ce qui entrait et sortait.
 
 Le compte vient de la *Tōřāh* : « *vous compterez cinquante jours* », puis l'on apporte une offrande nouvelle à **YHWH** (*Lévitique* 23:16). L'hébreu appelle cette fête *Shāvuʿōth*, « semaines » : il compte les semaines, le grec compte les jours.
 

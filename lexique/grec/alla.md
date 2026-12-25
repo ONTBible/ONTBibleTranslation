@@ -16,9 +16,9 @@ Son emploi le plus courant suit une négation. On écarte, puis on pose. Un gar�
 
 Le premier terme n'est pas toujours rejeté. « *L'homme ne vivra pas de pain seulement,* alla *de toute parole qui sort de la bouche* d'**ʾĔlohīm** » (*Matthieu* 4:4) : le pain reste sur la table. Le petit mot « seulement » fait la différence, et il faut le guetter.
 
-### Le *ki* hébreu
+### Le *kī* hébreu
 
-Ce verset cite *Deutéronome* 8:3, et l'hébreu y a *ki*. Dans la Septante, la traduction grecque de la Bible hébraïque, c'est lui qui répond le plus souvent à notre mot : (*ki* / כִּי | *alla* / ἀλλά), 134 emplois sur 238 comparés. Ce *ki* veut dire « car », « que », « si ». Après un « non », il devient « mais plutôt ». L'hébreu garde un seul mot là où le grec en choisit un exprès pour l'opposition.
+Ce verset cite *Deutéronome* 8:3, et l'hébreu y a *kī*. Dans la Septante, la traduction grecque de la Bible hébraïque, c'est lui qui répond le plus souvent à notre mot : (*kī* / כִּי | *alla* / ἀλλά), 134 emplois sur 238 comparés. Ce *kī* veut dire « car », « que », « si ». Après un « non », il devient « mais plutôt ». L'hébreu garde un seul mot là où le grec en choisit un exprès pour l'opposition.
 
 ### Couper court
 
@@ -28,7 +28,7 @@ Il sert aussi à répondre à une objection, ou à un slogan. « *Tout est perm
 
 ### « Au moins »
 
-Après un « si » ou un « même si », il marque ce qui résiste : « *même si notre homme du dehors se détruit,* alla *celui du dedans se renouvelle* » (*2 Corinthiens* 4:16). Le français dirait « du moins » ou « pourtant ».
+Après un « si » ou un « même si », il marque ce qui résiste : « *même si notre homme du dehors se détruit,* alla *celui du dedans est renouvelé* » (*2 Corinthiens* 4:16). Le français dirait « du moins » ou « pourtant ».
 
 À [[Gat-Shemanim|Gath-Shəmānīm]], il paraît deux fois de suite. « alla *non ce que je veux,* alla *ce que tu veux* » (*Marc* 14:36). Le premier arrête la demande que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de faire. Le second met la volonté d'un autre à la place de la sienne.
 

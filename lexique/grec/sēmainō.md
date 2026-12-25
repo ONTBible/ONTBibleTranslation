@@ -10,7 +10,7 @@
 
 De la fumée au loin, une lumière, un son convenu : quelqu'un fait signe. Le verbe (*sēmainō* / σημαίνω) vient de *sēma*, le signe. Une phrase grecque l'emploie pour l'oracle de Delphes : il ne dit pas, il ne cache pas, il *sēmainei*. ==Entre dire et cacher, il y a faire signe.==
 
-Jean garde cet entre-deux. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de parler d'être élevé de terre. « *Il disait cela*, sēmainōn *de quelle mort il allait mourir* » (*Jean* 12:33). La même tournure revient pour la mort de [[Kefaʾ|Kéfāʾ]] (*Jean* 21:19).
+*Jean* garde cet entre-deux. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de parler d'être élevé de terre. « *Il disait cela*, sēmainōn *de quelle mort il allait mourir* » (*Jean* 12:33). La même tournure revient pour la mort de [[Kefaʾ|Kéfāʾ]] (*Jean* 21:19).
 
 Le verbe peut aussi être tout simple. [[Festos|Fēstos]] trouve absurde d'envoyer un prisonnier sans *sēmanai* ce dont on l'accuse (*Actes* 25:27). Et [[Agabos]], « *par la* **Řūaḥ** », annonce une grande famine (*Actes* 11:28).
 

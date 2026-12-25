@@ -11,7 +11,7 @@
 
 Chez les Grecs, on part en (*theōria* / θεωρία) : une cité envoie des délégués aux jeux ou à un oracle, un voyageur s'en va voir le monde. Le mot dit l'action de regarder, puis ce qu'on regarde. Il a dit aussi le regard de l'esprit, et c'est de là que vient notre « théorie ».
 
-*Luc* 23:48 l'emploie à la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Des foules sont venues ensemble « *pour cette* theōria ». Puis elles ont vu ce qui est arrivé, « *et elles s'en retournaient en se frappant la poitrine* ».
+*Luc* 23:48 l'emploie à la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Des foules sont venues ensemble « *pour cette* theōrian ». Puis elles ont vu ce qui est arrivé, « *et elles s'en retournaient en se frappant la poitrine* ».
 
 ## D'où nous le savons
 

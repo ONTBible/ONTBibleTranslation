@@ -15,7 +15,7 @@
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, les six emplois comparés ont tous le même mot dessous : (*shəḥīn* / שְׁחִין | *helkos* / ἕλκος), l'ulcère. C'est lui qui éclate sur les hommes et les bêtes en [[Mitsrayim|Mitsřayim]] (*Exode* 9:9). C'est lui qui frappe [[ʾIyyov|ʾIyyōv]] « *de la plante de son pied jusqu'à son crâne* » (*Job* 2:7).
 
-Dans l'*Apocalypse*, une coupe est versée sur la **ʾèřèts**, et vient « *un* helkos *mauvais et malfaisant* » sur ceux qui portent la marque de la bête (*Apocalypse* 16:2). Une des plaies de [[Mitsrayim|Mitsřayim]] portait déjà ce nom en grec.
+Dans l'*Apocalypse*, une coupe est versée sur l'**ʾèřèts**, et vient « *un* helkos *mauvais et malfaisant* » sur ceux qui portent la marque de la bête (*Apocalypse* 16:2). Une des plaies de [[Mitsrayim|Mitsřayim]] portait déjà ce nom en grec.
 
 ## D'où nous le savons
 

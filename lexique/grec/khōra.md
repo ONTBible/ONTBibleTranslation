@@ -23,7 +23,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 64 emplois ont 
 
 ### Des champs qu'on moissonne
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ses disciples : « *Levez vos yeux et regardez les* khōras : *elles sont blanches pour la moisson* » (*Jean* 4:35). La lettre de Jacques s'adresse à des riches et leur parle du « *salaire des ouvriers qui ont fauché vos* khōras » (*Jacques* 5:4). Ce salaire, ils l'ont retenu, et il crie.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ses disciples : « *Levez vos yeux et regardez les* khōras : *elles sont blanches pour la moisson* » (*Jean* 4:35). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] s'adresse à des riches et leur parle du « *salaire des ouvriers qui ont fauché vos* khōras » (*Jacques* 5:4). Ce salaire, ils l'ont retenu, et il crie.
 
 ## D'où nous le savons
 

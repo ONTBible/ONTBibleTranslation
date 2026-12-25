@@ -13,7 +13,7 @@ Le coup est parti, il a manqué, et il en reste quelque chose : un manquement pr
 
 Son voisin *hamartia* est bien plus courant. *Hamartēma* n'a que cinq emplois ici, et regarde plutôt l'acte : « *tout* hamartēma *qu'un homme peut commettre est hors du corps* » (*1 Corinthiens* 6:18).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit que tout sera remis aux fils des hommes, « *les* hamartēmata *et les blasphèmes* » (*Marc* 3:28). Il pose aussitôt une limite : qui blasphème contre la **Řūaḥ ha-Qodèsh** est « *coupable d'un* hamartēma aiōnios » (*Marc* 3:29), « de l'âge ».
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit que tout sera remis aux fils des hommes, « *les* hamartēmata *et les blasphèmes* » (*Marc* 3:28). Il pose aussitôt une limite : qui blasphème contre la **Řūaḥ ha-Qodèsh** est « *coupable d'un* hamartēmatos aiōnios » (*Marc* 3:29), « de l'âge ».
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il rend la **ḥattāʾth** cinq fois sur neuf emplois comparés.
 

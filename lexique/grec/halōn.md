@@ -11,7 +11,7 @@
 
 Un sol dégagé où l'on bat le blé et où on le vanne : c'est l'aire, (*halōn* / ἅλων). Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend presque toujours (*gořèn* / גֹּרֶן | *halōn* / ἅλων), 25 fois sur 33 emplois comparés. C'est sur l'une de ces aires, celle d'[[ʾOrnan|ʾOřnān]], que [[Dawid|Dāwid]] doit dresser un autel pour **YHWH** (*1 Chroniques* 21:18).
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] annonce celui qui vient après lui : « *Sa pelle à vanner est dans sa main, et il nettoiera à fond son* halōn, *et il rassemblera son blé dans le grenier, mais la paille, il la brûlera d'un feu qui ne s'éteint pas* » (*Matthieu* 3:12).
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] annonce celui qui vient après lui : « *Sa pelle à vanner est dans sa main, et il nettoiera à fond son* halōna, *et il rassemblera son blé dans le grenier, mais la paille, il la brûlera d'un feu qui ne s'éteint pas* » (*Matthieu* 3:12).
 
 *Luc* 3:17 dit presque la même phrase. Nettoyer l'aire, c'est peut-être nettoyer ce qui s'y trouve : le mot du lieu servirait alors pour le tas de grain.
 

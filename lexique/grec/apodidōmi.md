@@ -10,7 +10,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a fini de lire. Il roule le livre et le rend au serviteur, *apodous*, puis il s'assoit (*Luc* 4:20). (*apodidōmi* / ἀποδίδωμι), c'est donner, *didōmi*, avec *apo* : la chose repart vers celui à qui elle revient.
 
-De là, payer une dette. À celui qui irait en prison, il est dit : « *tu ne sortiras pas de là jusqu'à ce que tu* apodōs *le dernier sou* » (*Matthieu* 5:26). On rend de même un compte, un serment, un salaire. « *Ce qui est à César,* apodote-*le à César, et ce qui est à* **ʾĔlohīm**, *à* **ʾĔlohīm** » (*Marc* 12:17). ==D'ordinaire, ce qu'on rend ainsi, on le devait.==
+De là, payer une dette. À celui qui irait en prison, il est dit : « *tu ne sortiras pas de là jusqu'à ce que tu* apodōs *le dernier sou* » (*Matthieu* 5:26). On rend de même un compte, un serment, un salaire. « *Ce qui est à* Kaisar, apodote*-le à* Kaisar, *et ce qui est à* **ʾĔlohīm**, *à* **ʾĔlohīm** » (*Marc* 12:17). ==D'ordinaire, ce qu'on rend ainsi, on le devait.==
 
 ### Faire revenir
 

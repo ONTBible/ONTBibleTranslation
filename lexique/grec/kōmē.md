@@ -18,7 +18,7 @@ La Septante, la traduction grecque de la Bible hébraïque, réserve une surpris
 
 ### Accueillir ou non
 
-Des messagers entrent « *dans une* kōmēn *de Samaritains* » pour préparer la venue de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et on ne le reçoit pas (*Luc* 9:52). Ils vont dans une autre. Dans les Actes, [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] annoncent la bonne nouvelle « *à beaucoup de* kōmas *des Samaritains* » (*Actes* 8:25).
+Des messagers entrent « *dans une* kōmēn *de gens de* [[Shomron|Shoməřōn]] » pour préparer la venue de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et on ne le reçoit pas (*Luc* 9:52). Ils vont dans une autre. Dans les Actes, [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] annoncent la bonne nouvelle « *à beaucoup de* kōmas *des gens de* [[Shomron|Shoməřōn]] » (*Actes* 8:25).
 
 ## D'où nous le savons
 

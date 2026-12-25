@@ -12,7 +12,7 @@ Dans les cités grecques, l'(*atimia* / ἀτιμία) pouvait être une peine :
 
 La Septante, la traduction grecque de la Bible hébraïque, a trente et un emplois comparés. Quinze fois, l'hébreu a (*qālōn* / קָלוֹן | *atimia* / ἀτιμία), « déshonneur », et neuf fois *kəlimmāh*, « honte ». Chez [[Hosheaʿ|Hōshéaʿ]], *qālōn* fait face à la **kāvōd**, le poids de quelqu'un : « *leur* **kāvōd**, *en* qālōn *je la changerai* » (*Osée* 4:7).
 
-### Le même couple chez Shāʾūl
+### Le même couple chez [[Shaʾul-de-Tarsos|Shāʾūl]]
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] oppose de la même façon *doxa*, la **kāvōd**, et *atimia*. Le corps « *est semé dans* l'atimia, *il se relève dans la* **kāvōd** » (*1 Corinthiens* 15:43). Et il se présente, avec les siens, comme serviteur d'**ʾĔlohīm** « *à travers* **kāvōd** *et* atimias » (*2 Corinthiens* 6:8).
 

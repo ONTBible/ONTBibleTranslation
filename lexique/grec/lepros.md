@@ -13,7 +13,7 @@
 
 En grec, l'adjectif veut d'abord dire « écailleux, rugueux ». On le disait d'un rivage aussi bien que d'une peau. Pris comme nom, il désigne l'homme atteint de *lepra*. Dans la Septante, la traduction grecque de la Bible hébraïque, il traduit sept fois sur sept le verbe (*tsāřaʿ* / צָרַע | *lepros* / λεπρός), être atteint de ce mal.
 
-À la synagogue, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rappelle qu'il y avait beaucoup de *leproi* en [[Yisraʾel|Yisřāʾél]] au temps d'[[ʾElishaʿ|ʾĔlīshāʿ]], « *et aucun d'eux ne fut purifié, sinon* [[Naʿaman|Naʿămān]] *le Syrien* » (*Luc* 4:27).
+À la synagogue, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rappelle qu'il y avait beaucoup de *leproi* en [[Yisraʾel|Yisřāʾél]] au temps d'[[ʾElishaʿ|ʾĔlīshāʿ]], « *et aucun d'eux ne fut purifié, sinon* [[Naʿaman|Naʿămān]], *l'homme* d'[[ʾAram|ʾĂřām]] » (*Luc* 4:27).
 
 Le mot peut aussi rester attaché à un nom. À [[Beit-Anyah|Béth-ʿAnyāh]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est dans la maison de « [[Shimʿon-le-lepreux|Shimʿōn]] *le* leprou » (*Matthieu* 26:6). Le verset ne dit pas s'il l'était encore.
 

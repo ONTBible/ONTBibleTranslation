@@ -14,7 +14,7 @@ Un os cassé, une peau écorchée : le (*suntrimma* / σύντριμμα) est ce
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il rend surtout (*shèvèř* / שֶׁבֶר | *suntrimma* / σύντριμμα), la brisure : 10 emplois comparés sur 16.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] aligne des paroles de l'Écriture sur des gens dont les pieds courent verser le sang : « Suntrimma *et misère sur leurs chemins* » (*Romains* 3:16). La phrase vient de [[Yeshaʿyahu|Yəshaʿyāhū]], où l'hébreu met côte à côte la violence et la brisure (*Ésaïe* 59:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] aligne des paroles de l'Écriture sur des gens dont les pieds courent verser le sang : « Suntrimma *et misère dans leurs chemins* » (*Romains* 3:16). La phrase vient de [[Yeshaʿyahu|Yəshaʿyāhū]], où l'hébreu met côte à côte la violence et la brisure (*Ésaïe* 59:7).
 
 ## D'où nous le savons
 

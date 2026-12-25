@@ -12,7 +12,7 @@
 
 Près des appartements des femmes, dans les palais, un homme veille. Le mot (*eunoukhos* / εὐνοῦχος) vient de là : *eunē*, le lit, et *ekhō*, tenir. C'est ==le gardien du lit==. On confiait cette charge à des hommes castrés, et le mot a fini par dire cela.
 
-La Septante, la traduction grecque de la Bible hébraïque, le met pour (*sāřīs* / סָרִיס | *eunoukhos* / εὐνοῦχος), 9 emplois comparés sur 10. Le *sāřīs* est un homme de cour. [[Potifar|Pōtīfař]], qui a une **ʾishshāh**, est *sāřīs* de Pharaon (*Genèse* 39:1) : on se demande donc si tous étaient castrés.
+La Septante, la traduction grecque de la Bible hébraïque, le met pour (*sāřīs* / סָרִיס | *eunoukhos* / εὐνοῦχος), 9 emplois comparés sur 10. Le *sāřīs* est un homme de cour. [[Potifar|Pōtīfař]], qui a une **ʾishshāh**, est *sāřīs* de [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] (*Genèse* 39:1) : on se demande donc si tous étaient castrés.
 
 Celui des *Actes* vient de [[Koush|Kūsh]]. Il a la charge de tout le trésor de la reine [[Kandake|Kandakē]] et rentre de [[Yerushalayim|Yəřūshālayim]], en lisant [[Yeshaʿyahu|Yəshaʿyāhū]] sur son char. [[Filippos-un-des-Sept|Filippos]] le rejoint. Plus loin, « l'eunoukhos *dit : voici de l'eau ; qu'est-ce qui empêche que je sois immergé ?* » (*Actes* 8:36).
 

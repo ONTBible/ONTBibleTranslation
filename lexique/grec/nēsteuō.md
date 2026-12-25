@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'a surtout pour l'h
 
 ### Pas pendant la noce
 
-On lui demande pourquoi ses disciples ne jeûnent pas, quand ceux de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] et des [[Farisaioi|Pəřūshīm]] le font. Il répond par une question : « *Les compagnons de noce peuvent-ils* nēsteuein *pendant que l'époux est avec eux ?* » (*Marc* 2:19). Un temps viendra où l'époux leur sera enlevé, « *et alors ils* jeûneront » (*Matthieu* 9:15). Dans la question elle-même, *Matthieu* a mis « être en deuil » là où *Marc* a « jeûner ».
+On lui demande pourquoi ses disciples ne jeûnent pas, quand ceux de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] et des [[Farisaioi|Pəřūshīm]] le font. Il répond par une question : « *Les fils de la chambre de noce peuvent-ils* nēsteuein *pendant que le marié est avec eux ?* » (*Marc* 2:19). Un temps viendra où le marié leur sera enlevé, « *et alors ils* jeûneront » (*Matthieu* 9:15). Dans la question elle-même, *Matthieu* a mis « être en deuil » là où *Marc* a « jeûner ».
 
 À [[Antiokheia-de-Syrie|Antiokheia]], le jeûne accompagne le service du Seigneur. C'est à ce moment que la **Řūaḥ ha-Qodèsh** fait mettre à part [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 13:2).
 

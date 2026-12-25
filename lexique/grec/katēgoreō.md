@@ -15,7 +15,7 @@ Un homme se lève devant les juges et dit ce qu'un autre a fait. C'est (*katēgo
 
 ### Chercher de quoi accuser
 
-Un homme à la main desséchée se trouve là, un jour de shabbat. On observe [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : le guérira-t-il ? On regarde « *afin de l'accuser* » (*Marc* 3:2 ; *Matthieu* 12:10 ; *Luc* 6:7). ==L'accusation est prête avant l'acte.== Plus tard, devant [[Pilatos]], les chefs des **kohănīm** l'accusent de beaucoup de choses (*Marc* 15:3).
+Un homme à la main desséchée se trouve là, un jour de *shabbāth*. On observe [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : le guérira-t-il ? On regarde « *afin de l'accuser* » (*Marc* 3:2 ; *Matthieu* 12:10 ; *Luc* 6:7). ==L'accusation est prête avant l'acte.== Plus tard, devant [[Pilatos]], les chefs des **kohănīm** l'accusent de beaucoup de choses (*Marc* 15:3).
 
 Neuf des 22 emplois sont dans les *Actes*. Là, tout tourne autour du procès de [[Shaʾul-de-Tarsos|Shāʾūl]]. À [[Rome|Rōmē]], il assure qu'il n'a, lui, aucune accusation à porter contre sa nation (*Actes* 28:19).
 

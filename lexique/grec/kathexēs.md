@@ -17,7 +17,7 @@ L'auteur annonce à [[Teofilos|Theofilos]] qu'il a tout suivi avec soin depuis l
 
 ### Ce qui vient après
 
-Le mot sert aussi pour un trajet : [[Shaʾul-de-Tarsos|Shāʾūl]] traverse *kathexēs* la région galate et la Phrygie (*Actes* 18:23). Il sert pour des personnes : les **nəvīʾīm**, depuis [[Shemuʾel|Shəmūʾél]] « *et ceux qui viennent* kathexēs » (*Actes* 3:24). Et pour le temps : « *dans la suite* », [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] va de ville en ville (*Luc* 8:1).
+Le mot sert aussi pour un trajet : [[Shaʾul-de-Tarsos|Shāʾūl]] traverse *kathexēs* la région de [[Galatia]] et la [[Frugia]] (*Actes* 18:23). Il sert pour des personnes : les **nəvīʾīm**, depuis [[Shemuʾel|Shəmūʾél]] « *et ceux qui viennent* kathexēs » (*Actes* 3:24). Et pour le temps : « *dans la suite* », [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] va de ville en ville (*Luc* 8:1).
 
 ## D'où nous le savons
 

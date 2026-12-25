@@ -12,7 +12,7 @@ Deux adversaires sont en route vers le magistrat. « *En chemin, donne-toi de l
 
 Une maladie peut s'en aller de la même façon. À [[Efesos]], on porte aux malades des linges qui ont touché la peau de [[Shaʾul-de-Tarsos|Shāʾūl]], et les maladies « apallassesthai *d'eux* », les quittent (*Actes* 19:12).
 
-La lettre aux Hébreux le dit d'une peur. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a eu part au sang et à la **bāsāř**, comme les hommes, afin qu'il « apallaxē *tous ceux qui, par peur de la mort, étaient toute leur vie tenus en esclavage* » (*Hébreux* 2:15).
+La lettre aux Hébreux le dit d'une peur. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a eu part au sang et au **bāsāř**, comme les hommes, afin qu'il « apallaxē *tous ceux qui, par peur de la mort, étaient toute leur vie tenus en esclavage* » (*Hébreux* 2:15).
 
 ## D'où nous le savons
 

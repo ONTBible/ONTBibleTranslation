@@ -15,7 +15,7 @@ Il paraît deux fois, chez [[Shaʾul-de-Tarsos|Shāʾūl]], et chaque fois avec 
 
 Aux Philippiens, il écrit sa confiance : « *celui qui* enarxamenos *en vous une œuvre* **tōv** *la mènera à terme jusqu'au jour de l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Philippiens* 1:6).
 
-Aux Galates, le ton est vif : « *Êtes-vous si insensés ?* Enarxamenoi *par la* **Řūaḥ**, *finissez-vous maintenant par la* **bāsāř** *?* » (*Galates* 3:3).
+Aux Galates, le ton est vif : « *Êtes-vous si insensés ?* Enarxamenoi *par la* **Řūaḥ**, *finissez-vous maintenant par le* **bāsāř** *?* » (*Galates* 3:3).
 
 ## D'où nous le savons
 

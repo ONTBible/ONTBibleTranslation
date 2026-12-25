@@ -12,7 +12,7 @@ On l'appelle « frère », et il ne l'est pas. Le (*pseudadelfos* / ψευδά
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] énumère les dangers de ses voyages : les fleuves, les brigands, la ville, puis « *dangers dans le désert, dangers en mer, dangers parmi les* pseudadelfoi » (*2 Corinthiens* 11:26). ==Le faux frère ferme la liste des dangers, après la mer.==
 
-Aux Galates, il raconte une affaire précise. [[Titos]], un Grec, était avec lui, et on ne l'a pas forcé à recevoir la **mīlāh**. Mais il y avait là des *pseudadelfoi* introduits en secret, « *qui se sont glissés pour épier la liberté que nous avons en l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *afin de nous réduire en esclavage* » (*Galates* 2:4). Le verbe « épier » est de la même famille que *kataskopos*, « l'espion » (*Hébreux* 11:31). « *Nous ne leur avons pas cédé, même une heure* », ajoute-t-il au verset suivant.
+Aux Galates, il raconte une affaire précise. [[Titos]], un [[Hellenes|Hellēn]], était avec lui, et on ne l'a pas forcé à recevoir la **mīlāh**. Mais il y avait là des *pseudadelfoi* introduits en secret, « *qui se sont glissés pour épier la liberté que nous avons en l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *afin de nous réduire en esclavage* » (*Galates* 2:4). Le verbe « épier » est de la même famille que *kataskopos*, « l'espion » (*Hébreux* 11:31). « *Nous ne leur avons pas cédé, même une heure* », ajoute-t-il au verset suivant.
 
 ## D'où nous le savons
 

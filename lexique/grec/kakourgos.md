@@ -13,7 +13,7 @@
 
 À [[Athenai|Athēnai]], une loi portait leur nom. Le (*kakourgos* / κακοῦργος) y était le malfaiteur au sens du tribunal, surtout le voleur, le détrousseur. Le mot réunit *kakos*, mauvais, et *ergon*, l'acte.
 
-Trois des quatre emplois d'ici sont dans la scène de la croix chez Luc. « *On menait aussi d'autres,* kakourgoi, *deux, avec lui, pour être mis à mort* » (*Luc* 23:32). L'ordre des mots grecs surprend. On peut lire « deux autres, des malfaiteurs », ou bien « deux autres malfaiteurs », comme si [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] était compté parmi eux.
+Trois des quatre emplois d'ici sont dans la scène de la croix chez *Luc*. « *On menait aussi d'autres,* kakourgoi, *deux, avec lui, pour être mis à mort* » (*Luc* 23:32). L'ordre des mots grecs surprend. On peut lire « deux autres, des malfaiteurs », ou bien « deux autres malfaiteurs », comme si [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] était compté parmi eux.
 
 Le dernier emploi est de [[Shaʾul-de-Tarsos|Shāʾūl]], enchaîné « *comme un* kakourgos » (*2 Timothée* 2:9). Le petit mot « comme » fait la différence : il en a les chaînes.
 

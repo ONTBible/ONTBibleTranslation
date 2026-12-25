@@ -16,7 +16,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour le pa
 
 ### Une course, une joie, un exemple
 
-La lettre aux Hébreux est du côté du concours : « *courons avec endurance la course qui nous est* prokeimenon » (*Hébreux* 12:1). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui, a enduré le poteau « *pour la joie qui lui était* prokeimenēs » (12:2). Le grec dit *anti*, « en échange de ». On comprend la joie qu'il devait recevoir, ou celle qu'il a laissée.
+La lettre aux Hébreux est du côté du concours : « *courons avec endurance la course qui nous est* prokeimenon » (*Hébreux* 12:1). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui, a enduré le *stauros*, la croix, « *pour la joie qui lui était* prokeimenēs » (12:2). Le grec dit *anti*, « en échange de ». On comprend la joie qu'il devait recevoir, ou celle qu'il a laissée.
 
 [[Sedom|Sədom]] et [[ʿAmorah|ʿĂmořāh]], elles, « prokeintai *en exemple* » (*Jude* 1:7).
 

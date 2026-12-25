@@ -10,7 +10,7 @@
 
 ### Ce que l'on arrête
 
-Des soldats craignent que leurs prisonniers s'échappent à la nage. « *Ce fut la* boulē *des soldats de tuer les prisonniers* » (*Actes* 27:42). La (*boulē* / βουλή) est ce qu'on a décidé après réflexion : un plan, une résolution. En amont, c'est le conseil que l'on donne ou que l'on tient. À Athènes, c'était aussi le nom du Conseil lui-même, avec ses cinq cents membres.
+Des soldats craignent que leurs prisonniers s'échappent à la nage. « *Ce fut la* boulē *des soldats de tuer les prisonniers* » (*Actes* 27:42). La (*boulē* / βουλή) est ce qu'on a décidé après réflexion : un plan, une résolution. En amont, c'est le conseil que l'on donne ou que l'on tient. À [[Athenai|Athēnai]], c'était aussi le nom du Conseil lui-même, avec ses cinq cents membres.
 
 [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] emploie le mot pour les compagnons de [[Kefaʾ|Kéfāʾ]] : « *si cette* boulē *ou cette œuvre vient des hommes, elle sera détruite* » (*Actes* 5:38). Et [[Shaʾul-de-Tarsos|Shāʾūl]] annonce que le Seigneur rendra visibles « *les* boulai *des* **lév** » (*1 Corinthiens* 4:5).
 
@@ -18,7 +18,7 @@ Des soldats craignent que leurs prisonniers s'échappent à la nage. « *Ce fut
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 67 emplois sur 88 rendent (*ʿétsāh* / עֵצָה | *boulē* / βουλή), « conseil ». L'accord est presque parfait dans l'autre sens : quand l'hébreu a *ʿétsāh*, le grec a *boulē* 97 fois sur cent.
 
-### Le dessein d'ʾĔlohīm
+### Le dessein d'**ʾĔlohīm**
 
 Sept emplois sur douze parlent de ce qu'**ʾĔlohīm** a résolu. [[Dawid|Dāwid]] a servi, en son temps, « *la* boulē d'**ʾĔlohīm** » (*Actes* 13:36). Les [[Farisaioi|Pəřūshīm]] et les hommes de loi, eux, l'ont rejetée pour eux-mêmes (*Luc* 7:30). La lettre aux Hébreux parle du « *caractère immuable de sa* boulē » (*Hébreux* 6:17).
 

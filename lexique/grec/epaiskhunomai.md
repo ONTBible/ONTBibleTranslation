@@ -18,7 +18,7 @@ Le verbe (*epaiskhunomai* / ἐπαισχύνομαι) ajoute *epi*, « sur »
 
 ### Une honte qui se rend
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] emploie le verbe deux fois dans la même phrase. « *Celui qui aura honte de moi et de mes paroles* […], *le fils de* l'**ʾādām** *aussi aura honte de lui* » (*Marc* 8:38). *Luc* 9:26 garde ce double emploi.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] emploie le verbe deux fois dans la même phrase. « *Celui qui aura honte de moi et de mes paroles* […], *le fils de l'homme aussi aura honte de lui* » (*Marc* 8:38). *Luc* 9:26 garde ce double emploi.
 
 ### Le plus souvent, un refus
 

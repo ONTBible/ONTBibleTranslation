@@ -14,7 +14,7 @@
 
 Le nom vient de *khriō*, « oindre ». Désigne-t-il l'huile, ou l'onction reçue ? On en discute. Chez les Grecs, il peut même s'agir de l'enduit d'un mur.
 
-Il ne paraît ici que dans la première lettre de Jean, trois fois en deux versets. « *Vous, vous avez un* khrisma *qui vient du* **qādōsh** » (*1 Jean* 2:20). Ce *khrisma* reste en eux, dit la lettre, et ils n'ont pas besoin qu'on les instruise : « *son* khrisma *vous enseigne sur toutes choses* » (*1 Jean* 2:27).
+Il ne paraît ici que dans la première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], trois fois en deux versets. « *Vous, vous avez un* khrisma *qui vient du* **qādōsh** » (*1 Jean* 2:20). Ce *khrisma* reste en eux, dit la lettre, et ils n'ont pas besoin qu'on les instruise : « *son* khrisma *vous enseigne sur toutes choses* » (*1 Jean* 2:27).
 
 ## D'où nous le savons
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Une clôture, et derrière elle des arbres de toutes sortes, parfois des bêtes sauvages : les rois de Perse avaient de tels parcs, et les Grecs les ont appelés (*paradeisos* / παράδεισος). Le mot vient d'Orient. On le rapproche d'un mot de l'ancien iranien qui veut dire « enclos ». Il a fini par désigner un jardin ou un verger.
+Une clôture, et derrière elle des arbres de toutes sortes, parfois des bêtes sauvages : les rois de [[Paras|Pāřas]] avaient de tels parcs, et les Grecs les ont appelés (*paradeisos* / παράδεισος). Le mot vient d'Orient. On le rapproche d'un mot de l'ancien iranien qui veut dire « enclos ». Il a fini par désigner un jardin ou un verger.
 
 ### Le jardin de Genèse
 

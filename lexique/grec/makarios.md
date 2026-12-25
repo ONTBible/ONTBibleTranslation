@@ -25,7 +25,7 @@ C'est le mot qui ouvre les Psaumes : *ʾashřé hā-ʾīsh*, « *heureux* l'**�
 
 ### Des gens qu'on n'aurait pas félicités
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend la formule sur la montagne : « Makarioi *les pauvres par la* **řūaḥ**, *car le règne des* **shāmayim** *est à eux* » (*Matthieu* 5:3). Chez Luc, il regarde ses disciples et leur dit : « Makarioi, *les pauvres, car le règne* d'**ʾĔlohīm** *est à vous* » (*Luc* 6:20). Viennent ensuite ceux qui ont faim et ceux qui pleurent.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend la formule sur la montagne : « Makarioi *les pauvres par la* **řūaḥ**, *car le règne des* **shāmayim** *est à eux* » (*Matthieu* 5:3). Chez [[Loukas|Lūqās]], il regarde ses disciples et leur dit : « Makarioi, *les pauvres, car le règne* d'**ʾĔlohīm** *est à vous* » (*Luc* 6:20). Viennent ensuite ceux qui ont faim et ceux qui pleurent.
 
 En face, dans le même passage, il y a « *malheur à vous, les riches* » (*Luc* 6:24).
 

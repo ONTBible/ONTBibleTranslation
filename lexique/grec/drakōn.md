@@ -17,7 +17,7 @@ Notre « dragon » vient de là, avec des ailes et des flammes que ce récit n
 
 ### Le monstre des eaux
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, il rend huit fois sur quatorze (*tannīn* / תַּנִּין | *drakōn* / δράκων) : le serpent, le monstre. C'est ce que devient le bâton d'[[ʾAharon|ʾAhăřon]] devant [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Exode* 7:10). Quatre fois, il rend [[Liwyatan|Liwyāthān]]. Le livre d'Ésaïe les réunit tous deux dans un même verset, où **YHWH**, avec son épée, tuera « *le* tannīn *qui est dans la mer* » (*Ésaïe* 27:1).
+Dans la Septante, la traduction grecque de la Bible hébraïque, il rend huit fois sur quatorze (*tannīn* / תַּנִּין | *drakōn* / δράκων) : le serpent, le monstre. C'est ce que devient le bâton d'[[ʾAharon|ʾAhăřon]] devant [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Exode* 7:10). Quatre fois, il rend [[Liwyatan|Liwyāthān]]. Le livre d'*Ésaïe* les réunit tous deux dans un même verset, où **YHWH**, avec son épée, tuera « *le* tannīn *qui est dans la mer* » (*Ésaïe* 27:1).
 
 ### Nommé quatre fois
 

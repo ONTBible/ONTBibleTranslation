@@ -10,7 +10,7 @@
 
 Le mot ne dit pas si ce retour est bon ou mauvais. Il appartient surtout à la Septante, la traduction grecque de la Bible hébraïque, où il rend 7 fois sur 9 (*gəmūl* / גְּמוּל | *antapodoma* / ἀνταπόδομα), ce qu'un acte fait revenir sur son auteur.
 
-Le second emploi est sombre. [[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Dawid|Dāwid]] : « *que leur table devienne un piège* […] *et un* antapodoma *pour eux* » (*Romains* 11:9). ==Encore une table==, et cette fois c'est elle qui se referme. L'hébreu de ce psaume ne parle pas de *gəmūl* : il a un mot de la famille de **shālōm** (*Psaumes* 69:23). Le grec y entend ce qui est rendu.
+Le second emploi est sombre. [[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Dawid|Dāwid]] : « *que leur table devienne un piège* […] *et un* antapodoma *pour eux* » (*Romains* 11:9). ==Encore une table==, et cette fois c'est elle qui se referme. L'hébreu de ce psaume ne parle pas de *gəmūl* : il a un mot de la famille de **shālōm** (*Psaumes* 69:23). La Septante l'a rendu par le mot voisin, *antapodosis*, « ce qui est rendu en retour ».
 
 ## D'où nous le savons
 

@@ -14,7 +14,7 @@ Devant un trône, « *comme une mer* hualinē, *semblable à du cristal* » (*
 
 Le texte dit « *comme* une mer ». Il compare, et le cristal ajoute la transparence.
 
-Une mer pareille revient plus loin, avec autre chose dedans : « *comme une mer* hualinē *mêlée de feu* » (*Apocalypse* 15:2). Ceux qui ont vaincu la bête s'y tiennent debout, avec des cithares. Sont-ils sur la mer ou au bord ? La petite préposition grecque, *epi*, permet les deux.
+Une mer pareille revient plus loin, avec autre chose dedans : « *comme une mer* hualinēn *mêlée de feu* » (*Apocalypse* 15:2). Ceux qui ont vaincu la bête s'y tiennent debout, avec des cithares. Sont-ils sur la mer ou au bord ? La petite préposition grecque, *epi*, permet les deux.
 
 ## D'où nous le savons
 

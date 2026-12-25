@@ -11,9 +11,9 @@
 
 *Heis* veut dire « un ». L'(*henotēs* / ἑνότης) est le fait d'être un : l'unité. Les Grecs le disent aussi d'une union, d'un accord entre des gens.
 
-Le mot ne paraît que dans la lettre aux Éphésiens, deux fois, à dix versets d'écart. La première fois, l'unité est là, et il faut la garder : « *vous empressant de garder l'*henotēs *de la* **Řūaḥ** *par le lien du* **shālōm** » (*Éphésiens* 4:3). La phrase suivante répète « un » : un corps, une **Řūaḥ**, une espérance.
+Le mot ne paraît que dans la lettre aux Éphésiens, deux fois, à dix versets d'écart. La première fois, l'unité est là, et il faut la garder : « *vous empressant de garder l'*henotēta *de la* **Řūaḥ** *par le lien du* **shālōm** » (*Éphésiens* 4:3). La phrase suivante répète « un » : un corps, une **Řūaḥ**, une espérance.
 
-La seconde fois, l'unité est devant, et l'on marche vers elle : « *jusqu'à ce que nous parvenions tous à l'*henotēs *de la confiance et de la connaissance du fils* d'**ʾĔlohīm** » (*Éphésiens* 4:13).
+La seconde fois, l'unité est devant, et l'on marche vers elle : « *jusqu'à ce que nous parvenions tous à l'*henotēta *de la confiance et de la connaissance du fils* d'**ʾĔlohīm** » (*Éphésiens* 4:13).
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 ### Ce qui monte du feu
 
-La fumée, (*kapnos* / καπνός), est un mot de l'Apocalypse : 12 emplois sur 13 y sont. Elle y vient le plus souvent d'un lieu redoutable. Elle sort du puits de l'abîme et noircit le soleil (*Apocalypse* 9:2). Elle sort, avec le feu et le soufre, de la bouche des chevaux (*Apocalypse* 9:17). Elle monte de la grande ville qui brûle, sous les yeux des rois (*Apocalypse* 18:9).
+La fumée, (*kapnos* / καπνός), est un mot de l'*Apocalypse* : 12 emplois sur 13 y sont. Elle y vient le plus souvent d'un lieu redoutable. Elle sort du puits de l'abîme et noircit le soleil (*Apocalypse* 9:2). Elle sort, avec le feu et le soufre, de la bouche des chevaux (*Apocalypse* 9:17). Elle monte de la grande ville qui brûle, sous les yeux des rois (*Apocalypse* 18:9).
 
 ### La montagne et la Maison
 
@@ -18,7 +18,7 @@ La Septante, la traduction grecque de la Bible hébraïque, fait répondre au mo
 
 Or cette fumée-là peut signaler une venue. Au [[Sinai|Sīnay]], **YHWH** descend dans le feu, et la fumée monte « *comme la fumée de la fournaise* » (*Exode* 19:18). Quand [[Yeshaʿyahu|Yəshaʿyāhū]] entend les voix qui crient **qādōsh**, « *la Maison se remplit de fumée* » (*Ésaïe* 6:4).
 
-L'Apocalypse reprend l'image : « *le Temple fut rempli de* kapnou, *venant de la* **kāvōd** d'**ʾĔlohīm** *et de sa puissance, et nul ne pouvait entrer* » (*Apocalypse* 15:8). ==La fumée y dit une présence.==
+L'*Apocalypse* reprend l'image : « *le Temple fut rempli de* kapnou, *venant de la* **kāvōd** d'**ʾĔlohīm** *et de sa puissance, et nul ne pouvait entrer* » (*Apocalypse* 15:8). ==La fumée y dit une présence.==
 
 ### Avec les prières
 

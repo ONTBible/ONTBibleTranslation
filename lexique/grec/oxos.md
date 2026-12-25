@@ -14,7 +14,7 @@ C'est le vin du pauvre : un vin aigre, bon marché, celui que buvaient d'ordinai
 
 Les six emplois sont tous à la croix. En *Luc* 23:36, des soldats en présentent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour se moquer de lui. En *Jean* 19:28, c'est lui qui dit : « *J'ai soif* ». Et voici la suite : « *Un vase était posé là, plein* d'oxous *; ils mirent donc une éponge pleine de* l'oxous *autour d'une hysope et l'approchèrent de sa bouche* » (*Jean* 19:29).
 
-Un psaume disait : « *pour ma soif, ils me font boire du* ḥomèts » (*Psaumes* 69:22). Dans les trois emplois comparés de la Septante, la traduction grecque de la Bible hébraïque, *oxos* rend ce mot-là (*ḥomèts* / חֹמֶץ | *oxos* / ὄξος).
+Un psaume disait : « *pour ma soif, ils me font boire du* ḥomèts » (*Psaumes* 69:22 (69:21)). Dans les trois emplois comparés de la Septante, la traduction grecque de la Bible hébraïque, *oxos* rend ce mot-là (*ḥomèts* / חֹמֶץ | *oxos* / ὄξος).
 
 ## D'où nous le savons
 

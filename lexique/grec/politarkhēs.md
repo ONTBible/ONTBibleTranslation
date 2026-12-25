@@ -14,7 +14,7 @@
 
 Le (*politarkhēs* / πολιτάρχης) est un magistrat de la ville. Le mot réunit *polis*, la ville, et *arkhō*, être à la tête. Ici ils sont plusieurs. C'est un ==titre local== : on le connaît pour [[Thessalonike|Thessalonikē]], et aussi en [[Mitsrayim|Mitsřayim]]. À [[Filippoi]], un chapitre plus tôt, ceux qui jugent portent un autre nom, *stratēgoi* (*Actes* 16:20).
 
-On accuse les frères d'agir contre les décrets de César et de dire qu'il y a un autre roi, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. La foule et les *politarkhai* en sont troublés (*Actes* 17:8). Ils prennent une caution à [[Iason|Iasōn]] et aux autres, puis les laissent aller.
+On accuse les frères d'agir contre les décrets de *Kaisar*, l'empereur, et de dire qu'il y a un autre roi, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. La foule et les *politarkhai* en sont troublés (*Actes* 17:8). Ils prennent une caution à [[Iason|Iasōn]] et aux autres, puis les laissent aller.
 
 ## D'où nous le savons
 

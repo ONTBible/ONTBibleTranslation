@@ -2,11 +2,10 @@
 
 ## Prononciation
 
-*MÉ-khris* — on appuie sur *MÉ*.
+*MÉ-khri* — on appuie sur *MÉ*.
 
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
 ## Ce que le mot dit
 
@@ -14,7 +13,7 @@
 
 « *Laissez-les croître ensemble tous les deux* mekhri *la moisson* » (*Matthieu* 13:30). Le blé et l'ivraie ont un temps devant eux, et ce temps a une fin. Le mot (*mekhri* / μέχρι) dit « jusqu'à ». Devant une voyelle, il prend d'ordinaire un *s*.
 
-Il marque un moment : à [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] prolonge son discours « mekhri *minuit* » (*Actes* 20:7). Il marque un lieu, une seule fois ici : « *depuis* [[Yerushalayim|Yəřūshālayim]] *et alentour,* mekhri *l'Illyrie* » (*Romains* 15:19). Avec le petit mot *hou*, il annonce un événement : « *mes enfants, que j'enfante de nouveau dans la douleur* mekhris hou *l'Oint prenne forme en vous* » (*Galates* 4:19).
+Il marque un moment : à [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] prolonge son discours « mekhri *minuit* » (*Actes* 20:7). Il marque un lieu, une seule fois ici : « *depuis* [[Yerushalayim|Yəřūshālayim]] *et alentour,* mekhri l'[[Illurikon]] » (*Romains* 15:19). Avec le petit mot *hou*, il annonce un événement : « *mes enfants, que j'enfante de nouveau dans la douleur* mekhris hou *l'Oint prenne forme en vous* » (*Galates* 4:19).
 
 ### Jusqu'à quel point
 

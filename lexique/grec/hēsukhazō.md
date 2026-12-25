@@ -13,9 +13,9 @@
 
 On cesse de parler, on cesse de travailler, on cesse de s'agiter : le grec dit les trois avec (*hēsukhazō* / ἡσυχάζω), se tenir tranquille. Il le disait aussi de navires au repos, et du plus calme de la nuit.
 
-Chez Luc et dans les Actes, le mot dit trois fois que des gens se taisent. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande aux experts de la *Tōřāh* et aux [[Farisaioi|Pəřūshīm]] s'il est permis de guérir le shabbat. « *Mais eux* hēsukhasan » (*Luc* 14:4) : personne ne répond. À [[Yerushalayim|Yəřūshālayim]], ceux qui critiquaient [[Kefaʾ|Kéfāʾ]] l'écoutent, « hēsukhasan *et rendirent* **kāvōd** *à* **ʾĔlohīm** » (*Actes* 11:18).
+Chez Luc et dans les Actes, le mot dit trois fois que des gens se taisent. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande aux experts de la *Tōřāh* et aux [[Farisaioi|Pəřūshīm]] s'il est permis de guérir le *shabbāth*. « *Mais eux* hēsukhasan » (*Luc* 14:4) : personne ne répond. À [[Yerushalayim|Yəřūshālayim]], ceux qui critiquaient [[Kefaʾ|Kéfāʾ]] l'écoutent, « hēsukhasan *et rendirent* **kāvōd** *à* **ʾĔlohīm** » (*Actes* 11:18).
 
-Les femmes venues de [[Galil|Gālīl]] ont vu le tombeau. Elles préparent des aromates, puis « *le shabbat, elles* hēsukhasan *selon le commandement* » (*Luc* 23:56). Ici, c'est le travail qui s'arrête.
+Les femmes venues de [[Galil|Gālīl]] ont vu le tombeau. Elles préparent des aromates, puis « *le shabbāth, elles* hēsukhasan *selon le commandement* » (*Luc* 23:56). Ici, c'est le travail qui s'arrête.
 
 La première lettre aux Thessaloniciens en fait un but : « *mettre votre honneur à* hēsukhazein, *à vous occuper de vos affaires et à travailler de vos mains* » (*1 Thessaloniciens* 4:11). ==Le calme y va avec le travail.==
 

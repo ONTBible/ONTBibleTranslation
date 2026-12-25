@@ -10,7 +10,7 @@
 
 Quarante jours sans manger, et « *ensuite, il* epeinasen » (*Matthieu* 4:2). (*peinaō* / πεινάω), c'est avoir faim. Le mot peut aller plus loin : le grec le dit de gens affamés, d'un lion, et de celui qui manque d'une chose ou la désire fort.
 
-La faim suffit parfois à expliquer un geste. Les disciples « epeinasan, *et ils se mirent à arracher des épis et à manger* » (*Matthieu* 12:1). Comme c'est un shabbat, on le leur reproche. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rappelle alors ce que fit [[Dawid|Dāwid]] « *quand il fut dans le besoin et qu'il* epeinasen, *lui et ceux qui étaient avec lui* » (*Marc* 2:25).
+La faim suffit parfois à expliquer un geste. Les disciples « epeinasan, *et ils se mirent à arracher des épis et à manger* » (*Matthieu* 12:1). Comme c'est un *shabbāth*, on le leur reproche. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rappelle alors ce que fit [[Dawid|Dāwid]] « *quand il fut dans le besoin et qu'il* epeinasen, *lui et ceux qui étaient avec lui* » (*Marc* 2:25).
 
 ### L'hébreu *řāʿév*
 

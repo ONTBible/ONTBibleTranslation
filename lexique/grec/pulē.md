@@ -20,7 +20,7 @@ On la surveille aussi. Ceux qui veulent tuer [[Shaʾul-de-Tarsos|Shāʾūl]] «�
 
 La Septante, la traduction grecque de la Bible hébraïque, a posé ce mot sur (*shaʿař* / שַׁעַר | *pulē* / πύλη), la porte de la ville, 250 fois sur 281 emplois comparés. L'accord entre les deux langues est presque complet.
 
-L'hébreu connaît aussi les portes du **shəʾōl** (*Ésaïe* 38:10). Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle des « pulai *du* hadēs » (*Matthieu* 16:18), l'image est la même.
+L'hébreu connaît aussi les portes du **shəʾōl** (*Ésaïe* 38:10), que la Septante rend par *pulai* du *hadēs*. Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle des « pulai *du* hadēs » (*Matthieu* 16:18), les mots sont les mêmes.
 
 ### Large ou étroite
 

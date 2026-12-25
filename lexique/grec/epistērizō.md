@@ -13,7 +13,7 @@ Un poids repose sur des colonnes. (*epistērizō* / ἐπιστηρίζω), c'es
 
 Ses trois emplois sont dans les *Actes*, et chaque fois on affermit des disciples déjà gagnés. [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] repassent par des villes où ils ont annoncé la bonne nouvelle, « epistērizontes *les* **nèfèsh** *des disciples, les encourageant à demeurer dans la confiance* » (*Actes* 14:22). Ils ne cachent pas que la route passe par beaucoup de détresses.
 
-L'appui, c'est la parole. À [[Antiokheia-de-Syrie|Antiokheia]], [[Yehudah-surnomme-Barsabbas|Yəhūdāh]] et [[Silas]], qui sont **nəvīʾīm**, parlent longuement aux frères, les encouragent et les affermissent (*Actes* 15:32). Plus loin, [[Shaʾul-de-Tarsos|Shāʾūl]] traverse la Syrie et la [[Kilikia]], « epistērizōn *les* **qāhāl** » (*Actes* 15:41).
+L'appui, c'est la parole. À [[Antiokheia-de-Syrie|Antiokheia]], [[Yehudah-surnomme-Barsabbas|Yəhūdāh]] et [[Silas]], qui sont **nəvīʾīm**, parlent longuement aux frères, les encouragent et les affermissent (*Actes* 15:32). Plus loin, [[Shaʾul-de-Tarsos|Shāʾūl]] traverse la [[ʾAram|Syrie]] et la [[Kilikia]], « epistērizōn *les* **qāhāl** » (*Actes* 15:41).
 
 ## D'où nous le savons
 

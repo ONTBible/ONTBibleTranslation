@@ -10,7 +10,7 @@
 
 Faire descendre, remettre en place : une mèche de cheveux qu'on arrange, un vêtement qu'on ajuste, un mouvement qu'on retient. Voilà ce que les Grecs font avec (*katastellō* / καταστέλλω). Appliqué à des gens, le verbe veut dire les ramener au calme.
 
-À [[Efesos]], la foule crie depuis environ deux heures : « *Grande est* [[Artemis|Artémis]] *des Éphésiens !* » Le secrétaire de la ville intervient, « *ayant calmé la foule* » (*Actes* 19:35). C'est notre verbe.
+À [[Efesos]], la foule crie depuis environ deux heures : « *Grande est* [[Artemis|Artémis]] *des* [[Efesos|Efesioi]] *!* » Le secrétaire de la ville intervient, « *ayant calmé la foule* » (*Actes* 19:35). C'est notre verbe.
 
 Il le reprend aussitôt dans son discours. Puisque personne ne peut contredire l'honneur de la ville, dit-il, « *il faut que vous restiez* katestalmenous *et que vous ne fassiez rien de précipité* » (*Actes* 19:36). ==Le mot nomme d'abord ce qu'il vient d'obtenir, puis ce qu'il demande.== En face, il place l'acte précipité, celui qu'on fait tête en avant.
 

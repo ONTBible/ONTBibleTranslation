@@ -14,7 +14,7 @@ La terre bouge sous les pieds. C'est l'emploi le plus courant de (*seismos* / σ
 
 ### Sur l'eau
 
-Matthieu l'emploie pour une tempête : « *il y eut un grand* seismos *dans la mer, au point que la barque était couverte par les vagues* » (*Matthieu* 8:24). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui, dort. Traduire « tempête » est juste, mais on perd le mot qui revient plus loin dans le même livre, quand il meurt (27:54) et quand la pierre du tombeau est roulée (28:2).
+*Matthieu* l'emploie pour une tempête : « *il y eut un grand* seismos *dans la mer, au point que la barque était couverte par les vagues* » (*Matthieu* 8:24). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui, dort. Traduire « tempête » est juste, mais on perd le mot qui revient plus loin dans le même livre, quand il meurt (27:54) et quand la pierre du tombeau est roulée (28:2).
 
 ### Ce qui s'ouvre
 

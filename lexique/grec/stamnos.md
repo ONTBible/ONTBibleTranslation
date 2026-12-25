@@ -12,7 +12,7 @@ Le vin fait, on le tire dans une jarre de terre : c'est la (*stamnos* / στάμ
 
 La lettre aux Hébreux décrit ce que contenait le coffre de la **bəřīth** : « *une* stamnos *d'or contenant la manne, le bâton* d'[[ʾAharon|ʾAhăřon]] *qui avait bourgeonné et les tablettes de la* **bəřīth** » (*Hébreux* 9:4).
 
-Dans l'*Exode*, [[Mosheh|Moshèh]] fait mettre la manne dans une *tsintsènèth* (*Exode* 16:33). L'hébreu ne dit pas qu'elle est en or. La Septante y écrit déjà *stamnos*.
+Dans l'*Exode*, [[Mosheh|Moshèh]] fait mettre la manne dans une *tsintsènèth* (*Exode* 16:33). L'hébreu ne dit pas qu'elle est en or. La Septante y écrit déjà *stamnos*, et c'est elle qui ajoute « d'or ».
 
 ## D'où nous le savons
 

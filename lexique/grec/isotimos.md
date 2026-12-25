@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-À la cour des rois grecs d'Égypte, un titre distinguait ceux qui avaient le même rang que les premiers amis du roi : ils étaient *isotimoi*. (*Isotimos* / ἰσότιμος) réunit *isos*, « égal », et *timē*, l'honneur ou le prix.
+À la cour des rois grecs de [[Mitsrayim|Mitsřayim]], un titre distinguait ceux qui avaient le même rang que les premiers amis du roi : ils étaient *isotimoi*. (*Isotimos* / ἰσότιμος) réunit *isos*, « égal », et *timē*, l'honneur ou le prix.
 
 La seconde lettre de [[Kefaʾ|Kéfāʾ]] salue « *ceux qui ont reçu en partage une confiance* isotimon *à la nôtre* » (*2 Pierre* 1:1). Deux lectures se tiennent. Ou bien cette confiance a autant de prix que celle de l'auteur. Ou bien elle donne le même rang, les mêmes droits. Le mot sert aux deux.
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] vient de recevoir un secours des Philippiens. Il se réjouit que leur attention pour lui ait refleuri. Puis il se reprend, pour qu'ils n'y entendent pas un reproche : « *vous y pensiez bien, mais vous* n'aviez pas l'occasion » (*Philippiens* 4:10).
+[[Shaʾul-de-Tarsos|Shāʾūl]] vient de recevoir un secours des gens de [[Filippoi]]. Il se réjouit que leur attention pour lui ait refleuri. Puis il se reprend, pour qu'ils n'y entendent pas un reproche : « *vous y pensiez bien, mais vous* n'aviez pas l'occasion » (*Philippiens* 4:10).
 
 La fin de la phrase rend un seul verbe, (*akaireomai* / ἀκαιρέομαι). On y voit *a-*, « sans », et *kairos*, le moment favorable. Il ne dit pas que l'envie manquait, ni l'argent : ==le moment ne s'est pas présenté==. Le verbe contraire, *eukaireō*, c'est avoir le temps ou l'occasion.
 

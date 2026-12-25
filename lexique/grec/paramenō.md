@@ -14,7 +14,7 @@ Un esclave pourrait s'enfuir, et il reste. Un soldat tient sa place. Un vin se g
 
 C'est aussi la vie qui manque aux **kohănīm** : ils ont été nombreux, « *parce que la mort les empêchait de* paramenein » (*Hébreux* 7:23).
 
-Jacques l'emploie pour celui qui se penche vers la loi parfaite et qui y demeure (*Jacques* 1:25). L'autre, l'homme au miroir, s'était regardé puis était parti.
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] l'emploie pour celui qui se penche vers la loi parfaite et qui y demeure (*Jacques* 1:25). L'autre, l'homme au miroir, s'était regardé puis était parti.
 
 ## D'où nous le savons
 

@@ -10,9 +10,9 @@
 
 Le ciel tourne vers le jour : (*epifōskō* / ἐπιφώσκω), « commencer à luire ». C'est une autre forme d'*epifauskō*, et l'on y entend *fōs*, la lumière.
 
-Pourtant, dans *Luc*, on vient de déposer un corps dans un tombeau, et le texte ajoute : « *C'était le jour de la préparation, et le shabbat* epefōsken » (*Luc* 23:54). L'aube est loin, si ce shabbat commence le soir, comme en *Lévitique* 23:32, « *du soir jusqu'au soir* ». ==Le verbe de l'aube dit alors qu'un jour approche, même à la nuit tombante.==
+Pourtant, dans *Luc*, on vient de déposer un corps dans un tombeau, et le texte ajoute : « *C'était le jour de la préparation, et le* *shabbāth* epefōsken » (*Luc* 23:54). L'aube est loin, si ce *shabbāth* commence le soir, comme en *Lévitique* 23:32, « *du soir jusqu'au soir* ». ==Le verbe de l'aube dit alors qu'un jour approche, même à la nuit tombante.==
 
-*Matthieu* l'emploie après ce même shabbat, « *à* l'epifōskousē *vers le premier jour de la semaine* » (*Matthieu* 28:1), quand deux femmes viennent voir le tombeau. On comprend d'ordinaire le lever du jour. Avec l'emploi de *Luc*, on peut aussi penser au soir où le jour nouveau commence. Le verbe seul ne tranche pas.
+*Matthieu* l'emploie après ce même *shabbāth*, « *à* l'epifōskousē *vers le premier jour de la semaine* » (*Matthieu* 28:1), quand deux femmes viennent voir le tombeau. On comprend d'ordinaire le lever du jour. Avec l'emploi de *Luc*, on peut aussi penser au soir où le jour nouveau commence. Le verbe seul ne tranche pas.
 
 ## D'où nous le savons
 

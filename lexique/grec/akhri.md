@@ -11,7 +11,7 @@
 
 ### Aller jusqu'au bord
 
-Des frères sortent de [[Rome|Rōmē]] pour accueillir [[Shaʾul-de-Tarsos|Shāʾūl]]. Ils viennent à sa rencontre « akhri *le Forum d'Appius et les Trois Tavernes* » (*Actes* 28:15). Le mot (*akhri* / ἄχρι) marque le point où l'on arrive : « jusqu'à ». Les Grecs l'ont d'abord employé seul, au sens de « jusqu'au bout », « tout à fait ».
+Des frères sortent de [[Rome|Rōmē]] pour accueillir [[Shaʾul-de-Tarsos|Shāʾūl]]. Ils viennent à sa rencontre « akhri [[Appiou-Foron|Appiou Foron]] *et* [[Treis-Tabernai|Treis Tabernai]] », le marché d'Appius et les Trois Tavernes (*Actes* 28:15). Le mot (*akhri* / ἄχρι) marque le point où l'on arrive : « jusqu'à ». Les Grecs l'ont d'abord employé seul, au sens de « jusqu'au bout », « tout à fait ».
 
 Il mesure la distance, et aussi la profondeur. Le **dāvāř** d'**ʾĔlohīm** pénètre « akhri *la séparation de la* **nèfèsh** *et de la* **řūaḥ** » (*Hébreux* 4:12).
 
@@ -23,7 +23,7 @@ Devant un verbe, souvent avec le petit mot *hou*, *akhri* devient « jusqu'à c
 
 ### Jusqu'à la mort
 
-L'expression *akhri thanatou*, « jusqu'à la mort », dit un degré autant qu'une date. [[Shaʾul-de-Tarsos|Shāʾūl]] avoue avoir poursuivi cette voie « akhri *la mort* » (*Actes* 22:4) : il est allé jusqu'à faire mourir. À ceux de Smyrne, il est demandé d'être fidèles « akhri *la mort* » (*Apocalypse* 2:10). On peut comprendre « toute la vie », ou « même s'il faut en mourir ». Le mot permet les deux.
+L'expression *akhri thanatou*, « jusqu'à la mort », dit un degré autant qu'une date. [[Shaʾul-de-Tarsos|Shāʾūl]] avoue avoir poursuivi cette voie « akhri *la mort* » (*Actes* 22:4) : il est allé jusqu'à faire mourir. À ceux de [[Smurna]], il est demandé d'être fidèles « akhri *la mort* » (*Apocalypse* 2:10). On peut comprendre « toute la vie », ou « même s'il faut en mourir ». Le mot permet les deux.
 
 ## D'où nous le savons
 

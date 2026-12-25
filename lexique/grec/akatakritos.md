@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Le matin, à [[Filippoi]], le gardien de la prison annonce à [[Shaʾul-de-Tarsos|Shāʾūl]] qu'il est libre et peut partir. Il refuse de s'en aller en cachette : « *Ils nous ont battus en public,* akatakritous, *nous qui sommes des Romains, et ils nous ont jetés en prison* » (*Actes* 16:37).
+Le matin, à [[Filippoi]], [[Le-gardien-de-la-prison-de-Filippoi|le gardien de la prison]] annonce à [[Shaʾul-de-Tarsos|Shāʾūl]] qu'il est libre et peut partir. Il refuse de s'en aller en cachette : « *Ils nous ont battus en public,* akatakritous, *nous qui sommes des Romains, et ils nous ont jetés en prison* » (*Actes* 16:37).
 
 (*akatakritos* / ἀκατάκριτος) se compose d'*a-*, « sans », et de *katakrinō*, « condamner ». Aucun jugement n'a été rendu. Le mot ne dit pas « innocent » : il dit que ==personne n'a encore jugé==. Les coups sont venus avant le procès.
 

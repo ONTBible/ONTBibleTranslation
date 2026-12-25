@@ -10,7 +10,7 @@
 
 ### Celui qui tient tout
 
-Le nom est bâti sur *pas*, « tout », et sur *krateō*, « dominer, tenir en son pouvoir » : (*pantokratōr* / παντοκράτωρ). Les Grecs l'ont donné aussi à leur dieu Hermès. « Tout-puissant », en français, fait penser à quelqu'un qui peut tout faire. Le grec montre plutôt quelqu'un ==qui a tout dans la main==.
+Le nom est bâti sur *pas*, « tout », et sur *krateō*, « dominer, tenir en son pouvoir » : (*pantokratōr* / παντοκράτωρ). Les Grecs l'ont donné aussi à leur dieu [[Hermes-dieu-des-Grecs|Hermēs]]. « Tout-puissant », en français, fait penser à quelqu'un qui peut tout faire. Le grec montre plutôt quelqu'un ==qui a tout dans la main==.
 
 ### Les armées
 

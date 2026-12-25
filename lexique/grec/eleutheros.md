@@ -26,7 +26,7 @@ De qui les rois prennent-ils l'impôt, de leurs fils ou des étrangers ? Des ét
 
 ### Une phrase restée ouverte
 
-Aux esclaves de Corinthe, [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *si tu peux aussi devenir* eleutheros*, fais plutôt usage* » (*1 Corinthiens* 7:21). Usage de quoi ? De la liberté offerte, ou de la condition où l'on est ? Le grec ne le dit pas.
+Aux esclaves de [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *si tu peux aussi devenir* eleutheros*, fais plutôt usage* » (*1 Corinthiens* 7:21). Usage de quoi ? De la liberté offerte, ou de la condition où l'on est ? Le grec ne le dit pas.
 
 ## D'où nous le savons
 

@@ -11,7 +11,7 @@
 
 « Depuis peu », « tout récemment » : c'est l'adverbe (*prosfatōs* / προσφάτως), tiré de l'adjectif *prosfatos*, « frais ». Les Grecs disent « frais » d'un événement récent, comme ils le disent du poisson.
 
-À [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] rencontre [[Akulas]], « prosfatōs *venu d'Italie* » avec [[Priskilla]], sa **ʾishshāh** (*Actes* 18:2). Le verset donne la raison de ce départ encore proche : [[Klaudios]] avait ordonné à tous les [[Ioudaioi|Yəhūdīm]] de quitter [[Rome|Rōmē]].
+À [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] rencontre [[Akulas]], « prosfatōs *venu* d'[[Italia]] » avec [[Priskilla]], sa **ʾishshāh** (*Actes* 18:2). Le verset donne la raison de ce départ encore proche : [[Klaudios]] avait ordonné à tous les [[Ioudaioi|Yəhūdīm]] de quitter [[Rome|Rōmē]].
 
 ## D'où nous le savons
 

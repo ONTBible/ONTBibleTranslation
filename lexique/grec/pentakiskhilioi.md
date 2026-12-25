@@ -11,7 +11,7 @@
 
 « *Il y avait beaucoup d'herbe à cet endroit. Les hommes s'installèrent donc, au nombre d'environ* pentakiskhilioi » (*Jean* 6:10). (*pentakiskhilioi* / πεντακισχίλιοι), c'est cinq mille. Le mot se construit comme une petite multiplication : *pentakis*, « cinq fois », et *khilioi*, « mille ».
 
-Les six emplois parlent ==du même repas==, celui des cinq pains et des deux poissons. Les quatre récits donnent le même nombre. Matthieu, Luc et Jean disent « environ ». On ne compte que les hommes, et seul Matthieu le précise : « *environ* pentakiskhilioi *hommes, sans les femmes et les enfants* » (*Matthieu* 14:21).
+Les six emplois parlent ==du même repas==, celui des cinq pains et des deux poissons. Les quatre récits donnent le même nombre. *Matthieu*, *Luc* et *Jean* disent « environ ». On ne compte que les hommes, et seul *Matthieu* le précise : « *environ* pentakiskhilioi *hommes, sans les femmes et les enfants* » (*Matthieu* 14:21).
 
 Plus tard, dans la barque, les disciples s'inquiètent de n'avoir pas pris de pain. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur rappelle le chiffre : « *quand j'ai rompu les cinq pains pour les* pentakiskhilious, *combien de paniers pleins de morceaux avez-vous emportés ?* » Ils répondent : douze (*Marc* 8:19).
 

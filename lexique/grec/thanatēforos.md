@@ -12,7 +12,7 @@
 
 Une plante d'Éthiopie servait à empoisonner les flèches. Les Grecs disaient sa racine (*thanatēforos* / θανατηφόρος) : « qui porte la mort ». Le mot est fait de *thanatos*, la mort, et de *ferō*, porter.
 
-La lettre de Jacques l'emploie pour la langue. Toutes les espèces de bêtes ont été domptées par l'homme, « *mais la langue, aucun homme ne peut la dompter : mal sans repos, pleine d'un venin* thanatēforou » (*Jacques* 3:8).
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] l'emploie pour la langue. Toutes les espèces de bêtes ont été domptées par l'homme, « *mais la langue, aucun homme ne peut la dompter : mal sans repos, pleine d'un venin* thanatēforou » (*Jacques* 3:8).
 
 « Mortel » suffirait pour le sens. Le grec garde l'image d'un transport : ==la mort est apportée==, comme par la flèche.
 

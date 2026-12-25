@@ -11,7 +11,7 @@
 
 Donner la bonne place au riche et laisser le pauvre debout : c'est (*prosōpolēmpteō* / προσωπολημπτέω), « prendre le visage », juger les gens à leur apparence. Le verbe est tiré du nom de celui qui agit ainsi, *prosōpolēmptēs*.
 
-La lettre de Jacques l'oppose à une phrase de la *Tōřāh*, « *Tu aimeras ton prochain comme toi-même* » (*Jacques* 2:8). Puis elle continue : « *Mais si vous* prosōpolēmpteite, *c'est une* **ḥattāʾth** *que vous commettez, et la loi vous convainc d'être des transgresseurs* » (*Jacques* 2:9). Le verbe est au pluriel : la lettre s'adresse à toute l'assemblée.
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] l'oppose à une phrase de la *Tōřāh*, « *Tu aimeras ton prochain comme toi-même* » (*Jacques* 2:8). Puis elle continue : « *Mais si vous* prosōpolēmpteite, *c'est une* **ḥattāʾth** *que vous commettez, et la loi vous convainc d'être des transgresseurs* » (*Jacques* 2:9). Le verbe est au pluriel : la lettre s'adresse à toute l'assemblée.
 
 ## D'où nous le savons
 

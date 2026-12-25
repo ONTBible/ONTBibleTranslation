@@ -13,7 +13,7 @@ Un soldat arrête un passant sur la route : tu portes ça, tu viens. Le passant 
 
 « Forcer » ne suffit pas : ==celui qui réquisitionne a l'autorité pour lui.== La consigne de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] suppose cette scène : « *si quelqu'un* t'angareuei *pour un mille, fais-en deux avec lui* » (*Matthieu* 5:41). Le premier mille est pris. Le second est donné.
 
-Plus tard, des soldats emmènent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vers la mort. Un homme revient des champs, [[Shimʿon-de-Kurene|Shimʿōn]] de [[Kurene|Kurēnē]]. « *Ils* angareuousin *un passant* » pour qu'il porte le poteau (*Marc* 15:21). Le verbe est le même.
+Plus tard, des soldats emmènent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vers la mort. Un homme revient des champs, [[Shimʿon-de-Kurene|Shimʿōn]] de [[Kurene|Kurēnē]]. « *Ils* angareuousin *un passant* » pour qu'il porte la croix (*Marc* 15:21). Le verbe est le même.
 
 ## D'où nous le savons
 

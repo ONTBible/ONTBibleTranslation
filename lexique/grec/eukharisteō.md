@@ -18,7 +18,7 @@ Dix lépreux sont guéris. Un seul revient, et il tombe aux pieds de [[Yeshuaʿ-
 
 Au moins dix des 38 emplois sont liés à un repas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend les sept pains, « *et*, eukharistēsas, *il les rompit* » (*Marc* 8:6). [[Shaʾul-de-Tarsos|Shāʾūl]] fait de même sur un navire en perdition, devant des gens qui n'ont pas mangé depuis quatorze jours (*Actes* 27:35).
 
-==Un autre verbe se tient tout près==, *eulogeō*, « bénir ». Marc a l'un pour les pains et l'autre pour les poissons (*Marc* 8:6-7). Au dernier repas, il a « bénir » sur le pain et *eukharisteō* sur la coupe (*Marc* 14:22-23). Luc met *eukharisteō* aussi sur le pain (*Luc* 22:19).
+==Un autre verbe se tient tout près==, *eulogeō*, « bénir ». *Marc* a l'un pour les pains et l'autre pour les poissons (*Marc* 8:6-7). Au dernier repas, il a « bénir » sur le pain et *eukharisteō* sur la coupe (*Marc* 14:22-23). *Luc* met *eukharisteō* aussi sur le pain (*Luc* 22:19).
 
 ### En tête des lettres
 

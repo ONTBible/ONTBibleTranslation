@@ -11,7 +11,7 @@
 
 Une fièvre revient à son heure, un juge ne laisse rien passer, un œil voit le moindre détail : chacun est (*akribēs* / ἀκριβής), exact. On rapproche parfois ce mot d'*akros*, « au bout, à l'extrême », mais son origine se discute.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] se défend devant le roi [[Agrippas]]. Tous savent, dit-il, qu'il a vécu en Pharisien, « *selon le parti le plus* akribēs *de notre culte* » (*Actes* 26:5). Il emploie la forme la plus haute, *akribestatē*. « Strict » convient, si l'on y entend le soin : ce sont des gens qui veulent observer la loi avec précision.
+[[Shaʾul-de-Tarsos|Shāʾūl]] se défend devant le roi [[Agrippas]]. Tous savent, dit-il, qu'il a vécu comme l'un des [[Farisaioi|Pəřūshīm]], « *selon le parti le plus* akribēs *de notre culte* » (*Actes* 26:5). Il emploie la forme la plus haute, *akribestatē*. « Strict » convient, si l'on y entend le soin : ce sont des gens qui veulent observer la *Tōřāh* avec précision.
 
 ## D'où nous le savons
 

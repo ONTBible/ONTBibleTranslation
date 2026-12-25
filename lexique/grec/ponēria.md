@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-On demande à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'il est permis de payer l'impôt à César. Avant de répondre, il a reconnu leur *ponēria* : « *Pourquoi me mettez-vous à l'épreuve ?* » (*Matthieu* 22:18).
+On demande à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'il est permis de payer l'impôt à *Kaisar*, l'empereur. Avant de répondre, il a reconnu leur *ponēria* : « *Pourquoi me mettez-vous à l'épreuve ?* » (*Matthieu* 22:18).
 
 La (*ponēria* / πονηρία) est le mauvais état d'une chose. Les Grecs l'ont dit des yeux malades. Pour une conduite, c'est la méchanceté, avec parfois une part de ==rouerie== : au pluriel, les mauvais tours d'un coquin.
 

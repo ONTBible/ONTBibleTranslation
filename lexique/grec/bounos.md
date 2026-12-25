@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Une butte, une colline : le (*bounos* / βουνός). Hérodote le donne pour un mot de Cyrène, en Afrique. On pense qu'il vient d'une autre langue que le grec, sans en être sûr. On l'a dit aussi d'un tas de pierres.
+Une butte, une colline : le (*bounos* / βουνός). Hérodote le donne pour un mot de [[Kurene|Kurēnē]], en Afrique. On pense qu'il vient d'une autre langue que le grec, sans en être sûr. On l'a dit aussi d'un tas de pierres.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il rend surtout (*givʿāh* / גִּבְעָה | *bounos* / βουνός), la colline, 51 fois sur 72.
 
-Les deux emplois d'ici viennent des **nəvīʾīm**, et la colline y suit la montagne. Le premier reprend *Ésaïe* 40:4 : « *toute montagne et tout* bounos *seront abaissés* » (*Luc* 3:5). Le second fait entendre *Osée* 10:8 : « *Alors ils se mettront à dire aux montagnes : Tombez sur nous ! et aux* bounoi *: Couvrez-nous !* » (*Luc* 23:30). En hébreu, c'est l'inverse : les montagnes doivent couvrir, et les collines tomber.
+Les deux emplois d'ici viennent des **nəvīʾīm**, et la colline y suit la montagne. Le premier reprend *Ésaïe* 40:4 : « *toute montagne et tout* bounos *seront abaissés* » (*Luc* 3:5). Le second fait entendre *Osée* 10:8 : « *Alors ils se mettront à dire aux montagnes : Tombez sur nous ! et aux* bounoi *: Couvrez-nous !* » (*Luc* 23:30). En hébreu, c'est l'inverse : les montagnes doivent couvrir, et les collines tomber. La Septante d'*Osée* garde l'ordre de l'hébreu.
 
 ## D'où nous le savons
 

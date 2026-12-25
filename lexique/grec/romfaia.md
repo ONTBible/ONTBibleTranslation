@@ -14,7 +14,7 @@ La Septante lui fait rendre presque toujours un seul mot : (*ḥèřèv* / חֶ�
 
 Six emplois sur sept sont dans l'Apocalypse, et là, quatre fois, ==l'épée sort d'une bouche== : « *de sa bouche sortait une* romfaia *à deux tranchants, acérée* » (*Apocalypse* 1:16). Le grec dit « à deux bouches » pour « à deux tranchants ».
 
-Le septième est une parole de [[Shimʿon-le-tsaddiq|Shimʿōn]] à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « *et toi-même, une* romfaia *te traversera la* **nèfèsh** » (*Luc* 2:35).
+Le septième est une parole de [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « *et toi-même, une* romfaia *te traversera la* **nèfèsh** » (*Luc* 2:35).
 
 ## D'où nous le savons
 

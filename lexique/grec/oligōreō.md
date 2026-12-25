@@ -11,7 +11,7 @@
 
 On vous parle, et vous n'en faites pas grand cas. Le verbe (*oligōreō* / ὀλιγωρέω) réunit *oligos*, « peu », et *ōra*, « le soin, l'attention » : ==accorder peu de soin==. Les Grecs le disent aussi d'une vigne qu'on néglige.
 
-Il ne paraît qu'une fois ici, dans une parole tirée des Proverbes : « *Mon fils, n'*oligōrei *pas l'éducation du Seigneur, et ne te décourage pas quand il te reprend* » (*Hébreux* 12:5). L'hébreu y est plus dur. Il emploie *māʾas*, « rejeter » : « *l'éducation de* **YHWH**, *mon fils, ne la rejette pas* » (*Proverbes* 3:11).
+Il ne paraît qu'une fois ici, dans une parole tirée des Proverbes : « *Mon fils, n'*oligōrei *pas l'éducation de* **YHWH**, *et ne te décourage pas quand il te reprend* » (*Hébreux* 12:5). L'hébreu y est plus dur. Il emploie *māʾas*, « rejeter » : « *l'éducation de* **YHWH**, *mon fils, ne la rejette pas* » (*Proverbes* 3:11).
 
 ## D'où nous le savons
 

@@ -13,7 +13,7 @@ Des loups hurlent, des chiens aussi : c'est d'abord leur cri que dit (*ōruomai*
 
 « *Votre adversaire, le* diabolos, *comme un lion* ōruomenos, *marche, cherchant qui dévorer* » (*1 Pierre* 5:8). Le mot rendu par « adversaire » désigne la partie adverse dans un procès, et *diabolos* veut dire « accusateur ».
 
-Un psaume comparait déjà des ennemis à « *un lion qui déchire et rugit* » (*Psaumes* 22:14). La Septante, la traduction grecque de la Bible hébraïque, y emploie ce verbe.
+Un psaume comparait déjà des ennemis à « *un lion qui déchire et rugit* » (*Psaumes* 22:14 (22:13)). La Septante, la traduction grecque de la Bible hébraïque, y emploie ce verbe.
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 C'est *kaitoi*, « et pourtant », avec une syllabe de plus : *ge*, qui appuie sur ce qu'on dit. (*kaitoige* / καίτοιγε) se rend bien par « à vrai dire » ou « encore que ».
 
-L'évangile de Jean s'en sert une fois, pour se corriger lui-même en pleine phrase. Les [[Farisaioi|Pəřūshīm]] ont entendu dire que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait et immerge plus de disciples que [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. Le récit s'interrompt : « kaitoige [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *lui-même n'immergeait pas, mais ses disciples* » (*Jean* 4:2). Puis la phrase reprend son cours.
+Le livre de *Jean* s'en sert une fois, pour se corriger lui-même en pleine phrase. Les [[Farisaioi|Pəřūshīm]] ont entendu dire que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait et immerge plus de disciples que [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. Le récit s'interrompt : « kaitoige [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *lui-même n'immergeait pas, mais ses disciples* » (*Jean* 4:2). Puis la phrase reprend son cours.
 
 ## D'où nous le savons
 

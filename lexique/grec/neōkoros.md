@@ -11,7 +11,7 @@
 
 Un temple grec avait son gardien, chargé de l'entretenir : le (*neōkoros* / νεωκόρος). À l'origine, c'était probablement celui qui balaie.
 
-Sous les empereurs, des villes d'Asie en ont fait un titre d'honneur, quand elles avaient bâti un temple à leur dieu ou à l'empereur. À [[Efesos]], la foule vient de crier pendant deux heures. Le secrétaire de la ville la calme : « *Quel homme ne sait pas que la ville des* [[Efesos|Efesioi]] *est* neōkoron *de la grande* [[Artemis|Artémis]] […] *?* » (*Actes* 19:35).
+Sous les empereurs, des villes d'[[Asia]] en ont fait un titre d'honneur, quand elles avaient bâti un temple à leur dieu ou à l'empereur. À [[Efesos]], la foule vient de crier pendant deux heures. Le secrétaire de la ville la calme : « *Quel homme ne sait pas que la ville des* [[Efesos|Efesioi]] *est* neōkoron *de la grande* [[Artemis|Artémis]] […] *?* » (*Actes* 19:35).
 
 ## D'où nous le savons
 

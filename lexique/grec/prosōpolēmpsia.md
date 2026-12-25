@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-La lettre de Jacques imagine deux hommes qui entrent dans une assemblée. L'un porte un anneau d'or et un habit brillant, l'autre un habit sale. On offre au premier une bonne place. Au second on dit : reste debout. Le tableau (*Jacques* 2:2-3) suit aussitôt le nom de la faute : la (*prosōpolēmpsia* / προσωπολημψία).
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagine deux hommes qui entrent dans une assemblée. L'un porte un anneau d'or et un habit brillant, l'autre un habit sale. On offre au premier une bonne place. Au second on dit : reste debout. Le tableau (*Jacques* 2:2-3) suit aussitôt le nom de la faute : la (*prosōpolēmpsia* / προσωπολημψία).
 
 Le mot est fait de *prosōpon*, le visage, et de *lambanō*, prendre. ==On « prend le visage » de quelqu'un quand on le juge sur ce qu'il montre== : son rang, sa bourse, son habit. L'image vient de l'hébreu, qui dit « lever le visage » : « *Tu ne lèveras pas le visage du pauvre* » (*Lévitique* 19:15). Le verset vise le juge, et il ajoute aussitôt le cas du grand.
 

@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, avait pris l'autre p
 
 ### Celui qui m'a envoyé
 
-Le livre de Jean a 32 des 79 emplois. La plupart sont une seule et même tournure dans la bouche de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : *ho pempsas me*, ==« celui qui m'a envoyé »==. Elle revient vingt-deux fois. C'est presque un nom : « *Ma nourriture est de faire la volonté de celui qui m'a* pempsantos » (*Jean* 4:34).
+Le livre de *Jean* a 32 des 79 emplois. La plupart sont une seule et même tournure dans la bouche de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : *ho pempsas me*, ==« celui qui m'a envoyé »==. Elle revient vingt-deux fois. C'est presque un nom : « *Ma nourriture est de faire la volonté de celui qui m'a* pempsantos » (*Jean* 4:34).
 
 L'envoyé y vaut pour celui qui l'envoie, et la chaîne continue : « *celui qui reçoit quelqu'un que* pempsō *me reçoit, et celui qui me reçoit reçoit celui qui m'a* pempsanta » (*Jean* 13:20).
 

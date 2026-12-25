@@ -14,7 +14,7 @@ Quelque chose comme une grande toile descend du **shāmayim**, tenu par quatre c
 
 Le mot (*tetrapous* / τετράπους) se lit tout seul : *tetra*, « quatre », et *pous*, « pied ». C'est notre « quadrupède », et le grec le dit aussi bien d'un siège à quatre pieds.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, il rend huit fois sur dix (*bəhémāh* / בְּהֵמָה | *tetrapous* / τετράπους), l'animal. ==L'hébreu ne compte pas les pattes ; le grec, si.== Ce mot hébreu est l'un de ceux du sixième jour, quand la **ʾèřèts** fait sortir les vivants (*Genèse* 1:24).
+Dans la Septante, la traduction grecque de la Bible hébraïque, il rend huit fois sur dix (*bəhémāh* / בְּהֵמָה | *tetrapous* / τετράπους), l'animal. ==L'hébreu ne compte pas les pattes ; le grec, si.== Ce mot hébreu est l'un de ceux du sixième jour, quand l'**ʾèřèts** fait sortir les vivants (*Genèse* 1:24).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] nomme les mêmes bêtes, oiseaux, quadrupèdes, rampants, pour parler des images que les hommes ont mises à la place de la **kāvōd** d'**ʾĔlohīm** (*Romains* 1:23).
 

@@ -12,7 +12,7 @@ Après le partage des pains, « *quand ils* eneplēsthēsan, *il dit à ses dis
 
 La Septante, la traduction grecque de la Bible hébraïque, s'en sert pour deux verbes hébreux : (*māléʾ* / מָלֵא | *empimplēmi* / ἐμπίμπλημι), remplir, huit fois sur quatorze emplois comparés, et *sāvéaʿ*, être rassasié, six fois. ==Le plein et la satiété tiennent dans un seul mot grec.==
 
-On peut aussi se rassasier de quelqu'un. [[Shaʾul-de-Tarsos|Shāʾūl]], en route vers l'Espagne, veut s'arrêter chez les Romains et repartir « *si d'abord je me suis un peu* emplēsthō *de vous* » (*Romains* 15:24).
+On peut aussi se rassasier de quelqu'un. [[Shaʾul-de-Tarsos|Shāʾūl]], en route vers l'[[Spania]], veut s'arrêter chez les Romains et repartir « *si d'abord je me suis un peu* emplēsthō *de vous* » (*Romains* 15:24).
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@ Un plat est sur la table, et l'on y plonge la main. (*embaptō* / ἐμβάπτ�
 
 Au dernier repas, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce que l'un des siens va le livrer. Chacun demande : « *Est-ce moi ?* » Il répond : « *Celui qui a* embapsas *avec moi la main dans le plat, c'est lui qui me livrera* » (*Matthieu* 26:23).
 
-Chez Marc, la réponse ne parle pas de la main, mais elle précise : « *l'un des Douze, celui qui* embaptomenos *avec moi dans le plat* » (*Marc* 14:20). Aucune des deux phrases ne donne de nom.
+Chez *Marc*, la réponse ne parle pas de la main, mais elle précise : « *l'un des Douze, celui qui* embaptomenos *avec moi dans le plat* » (*Marc* 14:20). Aucune des deux phrases ne donne de nom.
 
 ## D'où nous le savons
 

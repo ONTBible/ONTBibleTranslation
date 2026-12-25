@@ -14,7 +14,7 @@ Un animal (*teleios* / τέλειος) a fini de grandir : ce n'est plus un peti
 
 ### Des adultes
 
-Plusieurs versets l'opposent au petit enfant. « *Pour le mal, soyez des tout-petits ; mais pour la pensée, devenez* teleioi » (*1 Corinthiens* 14:20). La nourriture solide est pour les *teleioi* ; le lait, pour le tout-petit (*Hébreux* 5:14). La lettre aux Éphésiens parle d'arriver « *à l'homme* teleios » (*Éphésiens* 4:13).
+Plusieurs versets l'opposent au petit enfant. « *Pour le mal, soyez des tout-petits ; mais pour la pensée, devenez* teleioi » (*1 Corinthiens* 14:20). La nourriture solide est pour les *teleioi* ; le lait, pour le tout-petit (*Hébreux* 5:14). La lettre aux Éphésiens parle d'arriver « *à l'homme* teleion » (*Éphésiens* 4:13).
 
 ### Entier
 

@@ -13,7 +13,7 @@ Briller comme l'éclair : (*exastraptō* / ἐξαστράπτω) ajoute *ex*, �
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est monté sur la montagne pour prier. Pendant qu'il prie, son visage devient autre, « *et son vêtement, blanc,* exastraptōn » (*Luc* 9:29).
 
-La Septante, la traduction grecque de la Bible hébraïque, a très peu ce verbe. Dans deux visions, elle le met pour l'éclat du bronze poli, celui des pieds des quatre vivants (*Ézéchiel* 1:7) et celui des bras et des pieds d'un homme (*Daniel* 10:6).
+La Septante, la traduction grecque de la Bible hébraïque, a très peu ce verbe. Il y dit l'éclat du bronze dans la vision des quatre vivants (*Ézéchiel* 1:7). *Daniel* existe en deux versions grecques ; l'une des deux l'a aussi, pour le bronze poli des bras et des pieds d'un homme (*Daniel* 10:6).
 
 ## D'où nous le savons
 

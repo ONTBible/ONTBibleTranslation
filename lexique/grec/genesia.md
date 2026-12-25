@@ -13,7 +13,7 @@
 
 « *Aux* genesiois *de* [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], *la fille de* [[Herodias|Hērōdias]] *dansa au milieu, et elle plut à* [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] » (*Matthieu* 14:6). La suite est la demande de la tête de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
 
-Le mot a une histoire curieuse. En Attique, le pays d'Athènes, les *genesia* étaient ==un jour gardé en souvenir des morts==. La fête d'un vivant s'appelait autrement, *genethlia*. Plus tard, l'usage a mêlé les deux noms, et c'est le sens tardif, celui de la fête, qu'il faut entendre ici.
+Le mot a une histoire curieuse. En Attique, le pays d'[[Athenai|Athēnai]], les *genesia* étaient ==un jour gardé en souvenir des morts==. La fête d'un vivant s'appelait autrement, *genethlia*. Plus tard, l'usage a mêlé les deux noms, et c'est le sens tardif, celui de la fête, qu'il faut entendre ici.
 
 ## D'où nous le savons
 

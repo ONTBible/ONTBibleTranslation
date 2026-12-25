@@ -8,7 +8,7 @@
 
 On croise des brins, et ils tiennent ensemble : une corde, un panier, une natte. C'est (*plekō* / πλέκω), tresser. Les Grecs l'ont dit aussi de ce qui se combine avec adresse, une ruse, un hymne, l'intrigue d'une tragédie.
 
-Ici, le verbe ne sert que pour un seul objet, et la matière en est l'épine. Des soldats ont passé à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] un manteau rouge. « *Et* plexantes *une couronne d'épines, ils la posèrent sur sa tête, et un roseau dans sa main droite* » (*Matthieu* 27:29). *Plexantes* : « ayant tressé ». Ils s'agenouillent ensuite devant lui et le saluent comme roi, pour se moquer.
+Ici, le verbe ne sert que pour un seul objet, et la matière en est l'épine. Des soldats ont passé à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] un manteau écarlate. « *Et* plexantes *une couronne d'épines, ils la posèrent sur sa tête, et un roseau dans sa main droite* » (*Matthieu* 27:29). *Plexantes* : « ayant tressé ». Ils s'agenouillent ensuite devant lui et le saluent comme roi, pour se moquer.
 
 *Marc* 15:17 et *Jean* 19:2 racontent le geste avec le même verbe. Aucun des trois ne dit de quelle plante venaient les épines.
 

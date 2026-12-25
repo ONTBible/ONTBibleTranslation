@@ -14,7 +14,7 @@ Une fortune est détruite, un homme meurt : le grec a pour les deux le mot (*ole
 
 La ruine peut tomber d'un coup. Les gens disent : « **shālōm** *et sécurité* », et « *alors soudain survient sur eux* l'olethros, *comme la douleur à la femme enceinte* » (*1 Thessaloniciens* 5:3). Elle peut aussi être un gouffre : les désirs de ceux qui veulent s'enrichir les font sombrer « *dans* l'olethron *et la perte* » (*1 Timothée* 6:9).
 
-Un emploi reste difficile. [[Shaʾul-de-Tarsos|Shāʾūl]] veut livrer un homme à **ha-sātān** « *pour* l'olethron *de la* **bāsāř**, *afin que la* **řūaḥ** *soit sauvée* » (*1 Corinthiens* 5:5). On peut comprendre que son corps sera frappé, ou que ses désirs seront détruits. Le verset ne l'explique pas.
+Un emploi reste difficile. [[Shaʾul-de-Tarsos|Shāʾūl]] veut livrer un homme à **ha-sātān** « *pour* l'olethron *du* **bāsāř**, *afin que la* **řūaḥ** *soit sauvée* » (*1 Corinthiens* 5:5). On peut comprendre que son corps sera frappé, ou que ses désirs seront détruits. Le verset ne l'explique pas.
 
 ## D'où nous le savons
 

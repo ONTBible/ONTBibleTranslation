@@ -10,7 +10,7 @@
 
 Soixante-dix personnes : l'hébreu compte ainsi la maison de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] descendue en [[Mitsrayim|Mitsřayim]] (*Genèse* 46:27). Le nombre s'y dit *shivʿīm*, fait sur « sept ». Le grec fait pareil avec (*hebdomēkonta* / ἑβδομήκοντα), de *hepta*, « sept ». Dans la Septante, la traduction grecque de la Bible hébraïque, les deux se répondent 80 fois sur 89 emplois comparés : (*shivʿīm* / שִׁבְעִים | *hebdomēkonta* / ἑβδομήκοντα).
 
-Dans la *Bəřīth Ḥădāshāh*, il est rarement seul. [[Stefanos]], qui raconte la même descente, dit « *en* **nèfèsh**, hebdomēkonta *cinq* » (*Actes* 7:14) : soixante-quinze, et non soixante-dix. Le bateau qui emporte [[Shaʾul-de-Tarsos|Shāʾūl]] vers l'Italie a deux cent soixante-seize personnes à bord (*Actes* 27:37).
+Dans la *Bəřīth Ḥădāshāh*, il est rarement seul. [[Stefanos]], qui raconte la même descente, dit « *en* **nèfèsh**, hebdomēkonta *cinq* » (*Actes* 7:14) : soixante-quinze, et non soixante-dix. La Septante de *Genèse* 46:27 compte déjà ainsi. Le bateau qui emporte [[Shaʾul-de-Tarsos|Shāʾūl]] vers l'[[Italia]] a deux cent soixante-seize personnes à bord (*Actes* 27:37).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envoie devant lui, deux par deux, « *encore* hebdomēkonta *deux autres* » (*Luc* 10:1). Au retour, « *les* hebdomēkonta *deux revinrent avec joie* » (10:17).
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Changer de maison, partir habiter ailleurs : le mot (*metoikesia* / μετοικεσία) est construit sur *oikos*, la maison. Il peut nommer un simple déménagement. Dans l'évangile selon Matthieu, il nomme une seule chose, l'exil à [[Bavel|Bāvèl]].
+Changer de maison, partir habiter ailleurs : le mot (*metoikesia* / μετοικεσία) est construit sur *oikos*, la maison. Il peut nommer un simple déménagement. Chez [[Mattityahu|Mattithyāhū]], il nomme une seule chose, l'exil à [[Bavel|Bāvèl]].
 
 La liste des ancêtres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'en sert comme d'une borne : « *depuis* [[Dawid|Dāwid]] *jusqu'à la* metoikesia *de* [[Bavel|Bāvèl]], *quatorze générations* » (*Matthieu* 1:17). Quatre emplois en tout, tous dans ce premier chapitre.
 

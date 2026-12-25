@@ -12,15 +12,15 @@
 
 ### Faire perdre la face
 
-Un chef de synagogue reproche une guérison faite le jour du shabbāth. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond, et « *tous ses adversaires* katēskhunonto » (*Luc* 13:17). Le verbe (*kataiskhunō* / καταισχύνω) est de la famille d'*aiskhunē*, la honte. Il met quelqu'un dans la honte, ou il abîme ce qu'il avait d'honneur.
+Un chef de synagogue reproche une guérison faite le jour du *shabbāth*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond, et « *tous ses adversaires* katēskhunonto » (*Luc* 13:17). Le verbe (*kataiskhunō* / καταισχύνω) est de la famille d'*aiskhunē*, la honte. Il met quelqu'un dans la honte, ou il abîme ce qu'il avait d'honneur.
 
-À Corinthe, ceux qui mangent sans attendre « kataiskhunete *ceux qui n'ont rien* » (*1 Corinthiens* 11:22). Ailleurs, c'est l'ordre du monde qui est retourné : **ʾĔlohīm** a choisi ce que le monde a de fou « *pour* kataiskhunē *les sages* » (*1 Corinthiens* 1:27).
+À [[Korinthos]], ceux qui mangent sans attendre « kataiskhunete *ceux qui n'ont rien* » (*1 Corinthiens* 11:22). Ailleurs, c'est l'ordre du monde qui est retourné : **ʾĔlohīm** a choisi ce que le monde a de fou « *pour* kataiskhunē *les sages* » (*1 Corinthiens* 1:27).
 
 ### L'espoir déçu
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie six fois sur onze pour (*bōsh* / בּוֹשׁ | *kataiskhunō* / καταισχύνω), « avoir honte ». Dans tel psaume, ==cette honte est celle de l'homme qui a compté sur quelqu'un pour rien== : « *en toi j'ai mis ma confiance, que je n'aie pas honte* » (*Psaumes* 25:2).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] écrit dans ce sens : « *l'espérance ne* kataiskhunei *pas* » (*Romains* 5:5). Et deux lettres citent *Ésaïe* 28:16 : « *celui qui met sa confiance en lui ne* kataiskhunthēsetai *pas* » (*Romains* 9:33 ; de même *1 Pierre* 2:6). L'hébreu de ce verset dit autre chose, *loʾ yāḥīsh*, « il ne se hâtera pas ».
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit dans ce sens : « *l'espérance ne* kataiskhunei *pas* » (*Romains* 5:5). Et deux lettres citent *Ésaïe* 28:16 : « *celui qui met sa confiance en lui ne* kataiskhunthēsetai *pas* » (*Romains* 9:33 ; de même *1 Pierre* 2:6). C'est le verbe de la Septante. L'hébreu de ce verset dit autre chose, *loʾ yāḥīsh*, « il ne se hâtera pas ».
 
 ## D'où nous le savons
 

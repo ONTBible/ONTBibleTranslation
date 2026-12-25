@@ -11,7 +11,7 @@
 
 « Au contraire » : (*tounantion* / τοὐναντίον) est fait de deux mots prononcés d'un trait, *to enantion*, « l'opposé ». Il retourne ce qu'on attendait.
 
-À Corinthe, un homme a été blâmé. On pourrait continuer. [[Shaʾul-de-Tarsos|Shāʾūl]] demande l'inverse : « *si bien que,* tounantion, *vous devriez plutôt lui faire faveur et l'encourager* », de peur que la tristesse ne l'engloutisse (*2 Corinthiens* 2:7).
+À [[Korinthos]], un homme a été blâmé. On pourrait continuer. [[Shaʾul-de-Tarsos|Shāʾūl]] demande l'inverse : « *si bien que,* tounantion, *vous devriez plutôt lui faire faveur et l'encourager* », de peur que la tristesse ne l'engloutisse (*2 Corinthiens* 2:7).
 
 [[Kefaʾ|Kéfāʾ]] fait de même avec l'insulte. Ceux à qui il écrit ne doivent pas rendre « *insulte pour insulte,* tounantion, *en bénissant* » (*1 Pierre* 3:9).
 

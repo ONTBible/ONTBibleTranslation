@@ -16,7 +16,7 @@ Avec le temps, l'idée de retour s'efface souvent. Il reste : annoncer, faire sa
 
 ### Ne rien garder pour soi
 
-La femme de [[Shomron|Shoməřōn]], au puits, attend l'Oint : « *quand il viendra, il nous* anangelei *tout* » (*Jean* 4:25). Plus loin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dit de la **řūaḥ** de vérité. Elle ne parle pas d'elle-même : elle dit ce qu'elle entend, et elle fait savoir ce qui vient (*Jean* 16:13). Celui qui annonce ainsi transmet : la parole lui vient d'un autre.
+La femme de [[Shomron|Shoməřōn]], au puits, attend l'Oint : « *quand il viendra, il nous* anangelei *tout* » (*Jean* 4:25). Plus loin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dit de la **Řūaḥ** de vérité. Elle ne parle pas d'elle-même : elle dit ce qu'elle entend, et elle fait savoir ce qui vient (*Jean* 16:13). Celui qui annonce ainsi transmet : la parole lui vient d'un autre.
 
 ### Dire ce qu'on sait
 

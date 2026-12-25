@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Faire une chose (*eukairōs* / εὐκαίρως), c'est la faire quand le moment s'y prête. Les grands **kohănīm** promettent de l'argent à [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]], « *et il cherchait comment le livrer* eukairōs » (*Marc* 14:11). Ils craignaient un tumulte du peuple si l'on agissait pendant la fête (*Marc* 14:2) : le moment comptait.
+Faire une chose (*eukairōs* / εὐκαίρως), c'est la faire quand le moment s'y prête. Les chefs des **kohănīm** promettent de l'argent à [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]], « *et il cherchait comment le livrer* eukairōs » (*Marc* 14:11). Ils craignaient un tumulte du peuple si l'on agissait pendant la fête (*Marc* 14:2) : le moment comptait.
 
 ### Avec son contraire
 

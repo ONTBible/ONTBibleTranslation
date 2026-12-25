@@ -16,7 +16,7 @@ Des [[Farisaioi|Pəřūshīm]] et des scribes murmurent contre [[Yeshuaʿ-de-Nat
 
 À [[Antiokheia-de-Syrie|Antiokheia]], il « mangeait avec *les* **gōyim** », puis il se retire quand arrivent des gens venus d'auprès de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Galates* 2:12). [[Shaʾul-de-Tarsos|Shāʾūl]] le lui reproche en face. Lui-même demande pourtant aux Corinthiens de ne pas manger avec un frère qui vit dans la débauche, le vol ou d'autres conduites qu'il énumère (*1 Corinthiens* 5:11).
 
-Une fois, le mot sert de preuve. [[Kefaʾ|Kéfāʾ]] parle de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *nous avons* mangé *et bu* avec *lui après qu'il s'est relevé d'entre les morts* » (*Actes* 10:41).
+Une fois, le mot sert de preuve. [[Kefaʾ|Kéfāʾ]] parle de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *nous avons* mangé *et bu* avec *lui après qu'il se fut relevé d'entre les morts* » (*Actes* 10:41).
 
 ## D'où nous le savons
 

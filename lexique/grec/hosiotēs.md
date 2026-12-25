@@ -11,9 +11,9 @@
 
 Respecter ce que l'on doit au divin, et aussi à ses parents : les Grecs rangent les deux sous le mot (*hosiotēs* / ὁσιότης). C'est la qualité de celui qui est *hosios*, fidèle à la loi divine.
 
-Dans ses deux emplois ici, ==elle marche avec la **tsədāqāh**==. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] chante le serment qui nous donne de servir **ʾĔlohīm** sans peur, « *dans l'*hosiotēs *et la* **tsədāqāh**, *devant lui, tous nos jours* » (*Luc* 1:75).
+Dans ses deux emplois ici, ==elle marche avec la **tsədāqāh**==. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] chante le serment qui nous donne de servir **ʾĔlohīm** sans peur, « *dans l'*hosiotēti *et la* **tsədāqāh**, *devant lui, tous nos jours* » (*Luc* 1:75).
 
-*Éphésiens* renverse l'ordre des deux mots. Il faut revêtir l'homme nouveau, « *créé selon* **ʾĔlohīm** *dans la* **tsədāqāh** *et l'*hosiotēs *de la vérité* » (*Éphésiens* 4:24). « De la vérité » peut porter sur les deux qualités, ou sur la dernière seule.
+*Éphésiens* renverse l'ordre des deux mots. Il faut revêtir l'homme nouveau, « *créé selon* **ʾĔlohīm** *dans la* **tsədāqāh** *et l'*hosiotēti *de la vérité* » (*Éphésiens* 4:24). « De la vérité » peut porter sur les deux qualités, ou sur la dernière seule.
 
 La Septante n'offre que deux emplois comparés, trop peu pour dire quel hébreu ce mot porte.
 

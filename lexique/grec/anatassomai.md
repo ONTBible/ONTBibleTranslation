@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Des faits, des souvenirs, des témoins : il faut mettre tout cela en ordre. (*anatassomai* / ἀνατάσσομαι) vient de *tassō*, « ranger, mettre à sa place ». Luc ouvre son livre avec ce mot : « *Puisque beaucoup ont entrepris de mettre en ordre un récit des faits accomplis parmi nous…* » (*Luc* 1:1).
+Des faits, des souvenirs, des témoins : il faut mettre tout cela en ordre. (*anatassomai* / ἀνατάσσομαι) vient de *tassō*, « ranger, mettre à sa place ». [[Loukas|Lūqās]] ouvre son livre avec ce mot : « *Puisque beaucoup ont entrepris de mettre en ordre un récit des faits accomplis parmi nous…* » (*Luc* 1:1).
 
-Le verbe est rare. Un autre emploi grec le montre pour quelqu'un qui repasse dans l'ordre ce qu'il a appris, comme on révise. Certains entendent donc ici ==un récit rassemblé de mémoire==. D'autres comprennent simplement « composer ». Luc, en tout cas, n'est pas le premier à s'y mettre, et il le dit.
+Le verbe est rare. Un autre emploi grec le montre pour quelqu'un qui repasse dans l'ordre ce qu'il a appris, comme on révise. Certains entendent donc ici ==un récit rassemblé de mémoire==. D'autres comprennent simplement « composer ». [[Loukas|Lūqās]], en tout cas, n'est pas le premier à s'y mettre, et il le dit.
 
 ## D'où nous le savons
 

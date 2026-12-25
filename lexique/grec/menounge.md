@@ -13,7 +13,7 @@ Prenez *menoun*, « plutôt », et ajoutez-lui *ge*, une petite syllabe qui ap
 
 Une fois, il arrête un adversaire. L'homme vient de demander comment **ʾĔlohīm** peut encore faire des reproches. Réponse : « *Ô homme,* menounge, *qui es-tu, toi qui répliques à* **ʾĔlohīm** *?* » (*Romains* 9:20).
 
-Une autre fois, il répond à sa propre question. « *N'ont-ils pas entendu ?* Menounge ! » (*Romains* 10:18). Mais si, au contraire. Un psaume suit, où la voix va par toute la **ʾèřèts**.
+Une autre fois, il répond à sa propre question. « *N'ont-ils pas entendu ?* Menounge ! » (*Romains* 10:18). Mais si, au contraire. Un psaume suit, où la voix va par toute l'**ʾèřèts**.
 
 La troisième fois, il renchérit sur lui-même. Il vient d'écrire que ses anciens gains, il les tient pour une perte. Il reprend plus haut : « *mais* menounge, *je tiens même tout pour une perte* » (*Philippiens* 3:8).
 

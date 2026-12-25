@@ -12,7 +12,7 @@ On porte un plat jusqu'à la table, près des convives : (*paraferō* / παρα
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie, tombé à terre : « *Abba, père, tout t'est possible :* parenenke *cette coupe loin de moi* » (*Marc* 14:36). *Luc* garde le même verbe (*Luc* 22:42).
 
-Les deux autres emplois montrent ce qui se laisse emporter. La lettre de Jude compare certains hommes à « *des nuages sans eau,* paraferomenai *par des vents* » (*Jude* 1:12). Et la lettre aux Hébreux demande de ne pas être ainsi déplacé « *par des enseignements variés et étrangers* » ; il est beau, dit-elle, que le **lév** soit affermi par la faveur (*Hébreux* 13:9).
+Les deux autres emplois montrent ce qui se laisse emporter. La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] compare certains hommes à « *des nuages sans eau,* paraferomenai *par des vents* » (*Jude* 1:12). Et la lettre aux Hébreux demande de ne pas être ainsi déplacé « *par des enseignements variés et étrangers* » ; il est beau, dit-elle, que le **lév** soit affermi par la faveur (*Hébreux* 13:9).
 
 ## D'où nous le savons
 

@@ -15,7 +15,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, les douze emplo
 
 Les lettres parlent d'un surplus reçu. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit de « *ceux qui reçoivent la* perisseia *de la faveur* » (*Romains* 5:17). Il dit des **qāhāl** de [[Makedonia]] que « *la* perisseia *de leur joie et leur profonde pauvreté* » ont débordé en générosité (*2 Corinthiens* 8:2).
 
-Le surplus peut être de trop. La lettre de *Jacques* demande de déposer « *toute saleté et* perisseia *de méchanceté* » (*Jacques* 1:21).
+Le surplus peut être de trop. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] demande de déposer « *toute saleté et* perisseia *de méchanceté* » (*Jacques* 1:21).
 
 ## D'où nous le savons
 

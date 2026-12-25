@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie d'abord po
 
 ### Le lév
 
-« *Heureux les* katharoi *de* **lév**, *car ils verront* **ʾĔlohīm** » (*Matthieu* 5:8). Un psaume demandait déjà « *un* **lév** **tāhōř** » (*Psaumes* 51:12).
+« *Heureux les* katharoi *de* **lév**, *car ils verront* **ʾĔlohīm** » (*Matthieu* 5:8). Un psaume demandait déjà « *un* **lév** **tāhōř** » (*Psaumes* 51:12 (51:10)).
 
 Le mot peut aussi vouloir dire « innocent, quitte ». À [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] secoue ses vêtements devant ceux qui s'opposent à lui : « *votre sang sur votre tête ! Moi, je suis* katharos » (*Actes* 18:6).
 

@@ -12,7 +12,7 @@ Sur un bateau grec, on gouverne avec une rame à pale. C'est le (*pēdalion* / �
 
 Le bateau qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] en a lui aussi plusieurs. Au matin du naufrage, on laisse aller les ancres, on relâche « *les attaches des* pēdaliōn », on hisse une voile au vent et l'on vise la plage (*Actes* 27:40).
 
-La lettre de *Jacques* regarde la taille. Les navires sont grands, des vents rudes les poussent, et pourtant ils sont dirigés « *par un tout petit* pēdaliou, *là où le veut l'élan de celui qui gouverne* » (*Jacques* 3:4). L'image sert à parler de la langue, « *un petit membre* » qui se vante de grandes choses.
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] regarde la taille. Les navires sont grands, des vents rudes les poussent, et pourtant ils sont dirigés « *par un tout petit* pēdaliou, *là où le veut l'élan de celui qui gouverne* » (*Jacques* 3:4). L'image sert à parler de la langue, « *un petit membre* » qui se vante de grandes choses.
 
 ## D'où nous le savons
 

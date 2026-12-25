@@ -10,9 +10,9 @@
 
 Amère, jaune ou noire : la (*kholē* / χολή) est la bile, le fiel. Pour sevrer un enfant, des mères grecques en mettaient sur le sein. Le mot sert aussi pour la colère, pour le venin, pour une boisson amère.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'a posé cinq fois sur huit emplois comparés pour (*řoʾsh* / רֹאשׁ | *kholē* / χολή), « le poison » : « *leurs raisins sont des raisins de* řoʾsh » (*Deutéronome* 32:32). ==Sous l'amertume, il y a donc ce qui tue.==
+La Septante, la traduction grecque de la Bible hébraïque, l'a posé cinq fois sur huit emplois comparés pour (*řoʾsh* / רֹאשׁ | *kholē* / χολή), « le poison » : « *leurs raisins sont des raisins de* řoʾsh » (*Deutéronome* 32:32). ==L'amertume touche ici au poison.==
 
-À [[Golgotha]], on donne à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *du vin mêlé de* kholēs » (*Matthieu* 27:34). Il goûte et refuse. Marc parle d'un vin à la myrrhe (*Marc* 15:23). Un psaume se plaignait déjà : on a mis du *řoʾsh* dans ma nourriture (*Psaumes* 69:22).
+À [[Golgotha]], on donne à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *du vin mêlé de* kholēs » (*Matthieu* 27:34). Il goûte et refuse. *Marc* parle d'un vin à la myrrhe (*Marc* 15:23). Un psaume se plaignait déjà : on a mis du *řoʾsh* dans ma nourriture (*Psaumes* 69:22). La Septante y a écrit *kholē*.
 
 À [[Shimʿon-le-magicien|Shimʿōn]], qui a voulu acheter le don d'**ʾĔlohīm**, [[Kefaʾ|Kéfāʾ]] dit qu'il le voit « *dans une* kholēn *d'amertume* » (*Actes* 8:23).
 

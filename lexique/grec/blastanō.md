@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Le grain est en terre, une pousse sort. C'est (*blastanō* / βλαστάνω) : bourgeonner, germer. Les poètes grecs l'ont dit aussi d'un enfant qui naît, et de l'île de Rhodes sortie de la mer.
+Le grain est en terre, une pousse sort. C'est (*blastanō* / βλαστάνω) : bourgeonner, germer. Les poètes grecs l'ont dit aussi d'un enfant qui naît, et de l'île de [[Rodos]] sortie de la mer.
 
 Dans une parabole, un homme a jeté la semence. Il dort, il se lève, nuit et jour, « *et la semence* blasta *et s'allonge, il ne sait pas lui-même comment* » (*Marc* 4:27).
 

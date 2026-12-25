@@ -11,7 +11,7 @@
 
 Un cheval prend peur et fait un écart. Le grec a pour cela (*pturomai* / πτύρομαι) : s'effaroucher. Le verbe se dit surtout des chevaux, mais aussi d'une personne que quelque chose épouvante, comme la mort.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] veut apprendre que les Philippiens tiennent bon et luttent ensemble, d'une seule **nèfèsh**. Il ajoute : « *et sans être* pturomenoi *en rien par ceux qui s'opposent* » (*Philippiens* 1:28).
+[[Shaʾul-de-Tarsos|Shāʾūl]] veut apprendre que les gens de [[Filippoi]] tiennent bon et luttent ensemble, d'une seule **nèfèsh**. Il ajoute : « *et sans être* pturomenoi *en rien par ceux qui s'opposent* » (*Philippiens* 1:28).
 
 ## D'où nous le savons
 
