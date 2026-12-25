@@ -44,3 +44,5 @@ Des copies de Qumrân datent du premier siècle avant notre ère. Au troisième 
 ## Source
 
 1400 · גֻּבְרַיָּא
+Langue : araméen
+Thème : royauté et guerre

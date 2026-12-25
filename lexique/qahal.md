@@ -112,3 +112,5 @@ qehillah · qehillat
 ## Source
 
 6951 + 6950 · קָהָל
+Nature : mot et verbe
+Thème : parole

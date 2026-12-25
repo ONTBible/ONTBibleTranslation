@@ -58,3 +58,4 @@ Ce que son **shém** touche : la **Bəřīth**, la **mīlāh**, **ʾÉl Shadday*
 ## Source
 
 85 · אַבְרָהָם
+G11 · Ἀβραάμ

@@ -46,3 +46,5 @@ Sous une autre forme, les mêmes lettres disent ==couper, déboiser==, et là, l
 ## Source
 
 1254 a · בָּרָא
+Nature : verbe
+Thème : mouvement et geste
