@@ -68,3 +68,6 @@ tardemah · tardemat · we-tardemah
 ## Source
 
 8639 · תַּרְדֵּמָה
+
+Nature : mot
+Thème : vie et mort

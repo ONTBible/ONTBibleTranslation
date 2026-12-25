@@ -13,7 +13,7 @@ Des femmes reviennent du tombeau et racontent aux **shəlīḥīm** ce qu'elles 
 
 Le (*lēros* / λῆρος) est ce qui ne vaut rien : une babiole qui brille, un propos creux. Crié seul, le mot veut dire « sottises ! ». Il peut aussi désigner le délire d'un malade.
 
-Il ne paraît qu'ici. *Luc* rapporte ce que les **shəlīḥīm** pensent des femmes, sans l'approuver : dans le même chapitre, leur annonce se révèle vraie (*Luc* 24:34).
+Il ne paraît qu'ici. Un peu plus loin dans le même récit, les disciples réunis disent à leur tour : « *Réellement, le Seigneur s'est relevé* » (*Luc* 24:34).
 
 ## D'où nous le savons
 

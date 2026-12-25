@@ -67,4 +67,7 @@ parashiyyot · pāřāshiyyōth
 
 6575 · פָּרָשָׁה
 
+Nature : mot
+Thème : parole
+
 Le mot ne paraît que deux fois dans la Bible hébraïque, dans *Esther*, où il veut dire ==l'exposé exact== d'une somme ou d'une grandeur. L'ONT l'emploie dans l'autre sens qu'il a pris ensuite : une division du texte.

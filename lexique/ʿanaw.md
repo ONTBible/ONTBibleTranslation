@@ -57,3 +57,6 @@ Le français choisit : d'un côté une misère, de l'autre une vertu. L'hébreu 
 ## Source
 
 6035 · עָנָו
+
+Nature : mot
+Thème : taille et qualité

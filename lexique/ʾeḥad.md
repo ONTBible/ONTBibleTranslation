@@ -51,3 +51,6 @@ Le choix du mot ne prouve rien à lui seul, puisque **ʾèḥād** est le « un
 ## Source
 
 259 · אֶחָד
+
+Nature : mot
+Thème : temps et nombres

@@ -56,3 +56,6 @@ qomah · qomato · qomatah · qomatam · qomatekh · qomat · be-qomah · ha-qom
 ## Source
 
 6967 · קוֹמָה
+
+Nature : mot
+Thème : taille et qualité

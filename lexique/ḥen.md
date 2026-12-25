@@ -49,3 +49,6 @@ Les deux sens se touchent. Dans un cas comme dans l'autre, tout se joue dans l'�
 ## Source
 
 2580 · חֵן
+
+Nature : mot
+Thème : pensée et désir

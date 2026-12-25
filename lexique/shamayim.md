@@ -38,3 +38,6 @@ shamayim · ha-shamayim · va-shamayim · we-roʾsho va-shamayim · me-ʿof ha-s
 ## Source
 
 8064 · שָׁמַיִם
+
+Nature : mot
+Thème : terre et ciel

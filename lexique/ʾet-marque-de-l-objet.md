@@ -57,3 +57,6 @@ Avec une fin, on les reconnaît d'ordinaire à l'oreille : *ʾothō*, « lui �
 ## Source
 
 853 · אֵת
+
+Nature : mot
+Thème : petits mots

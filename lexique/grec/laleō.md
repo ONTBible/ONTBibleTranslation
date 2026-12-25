@@ -8,7 +8,7 @@
 
 ### La bouche qui parle
 
-Une cigale stridule à midi, une flûte joue, deux voisins bavardent dans la rue. Le grec ancien a un verbe pour tout cela : (*laleō* / λαλέω). C'est d'abord ==faire entendre sa voix==. Un vieux trait grec se moque d'un homme excellent pour *lalein* et tout à fait incapable de *legein*, c'est-à-dire de dire quelque chose.
+Une cigale stridule à midi, une flûte joue, deux voisins bavardent dans la rue. Le grec ancien a un verbe pour tout cela : (*laleō* / λαλέω). C'est d'abord ==faire entendre sa voix==. Un vieux trait grec se moque d'un homme excellent pour *lalein*, bavarder, et tout à fait incapable de *legein*, dire.
 
 Avec le temps, la moquerie s'efface. *Laleō* devient un verbe courant pour « parler ». Il garde pourtant une nuance. *Legō* s'attache à ce qui est dit. *Laleō* regarde plutôt l'acte de parler. Une phrase de [[Shaʾul-de-Tarsos|Shāʾūl]] emploie les deux : « *tout ce que la* Tōřāh *dit, elle le* lalei *à ceux qui sont dans la* Tōřāh » (*Romains* 3:19).
 
@@ -16,13 +16,13 @@ Avec le temps, la moquerie s'efface. *Laleō* devient un verbe courant pour « 
 
 On peut donc *lalein* sans que le contenu soit donné. « *Quand j'étais petit enfant, je* laloun *comme un petit enfant* » (*1 Corinthiens* 13:11). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait sortir des *daimonia*, et « *il ne laissait pas* lalein *les* daimonia, *parce qu'ils le connaissaient* » (*Marc* 1:34).
 
-Le verbe convient aussi à ce qui n'a pas de bouche. Dans l'*Apocalypse*, sept tonnerres parlent, et une voix défend d'écrire ce qu'ils ont dit (*Apocalypse* 10:4). [[Hevel|Hèvèl]], par sa confiance, « *étant mort,* lalei *encore* » (*Hébreux* 11:4).
+Le verbe convient aussi à ce qui n'a pas de bouche, ou n'en a plus. Dans l'*Apocalypse*, sept tonnerres parlent, et une voix défend d'écrire ce qu'ils ont dit (*Apocalypse* 10:4). [[Hevel|Hèvèl]], par sa confiance, « *étant mort,* lalei *encore* » (*Hébreux* 11:4).
 
 ### Le verbe de la parole qui vient de YHWH
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, *laleō* rend le plus souvent (*dibbèř* / דִּבֶּר | *laleō* / λαλέω), « parler » : 813 fois sur 891. ==Ce verbe hébreu a les consonnes de **dāvāř**==, la parole et la chose. Le grec, lui, prend deux familles différentes, et cette parenté ne s'entend plus.
 
-Une formule hébraïque met deux verbes de parole à la suite : « **YHWH** *parla à* [[Mosheh|Moshèh]] *en disant* » (*Exode* 6:10). Le grec des récits garde ce pli. Sur le lac, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « elalēsen » à ses disciples « *en disant : Courage, c'est moi* » (*Matthieu* 14:27).
+Une formule hébraïque met deux verbes de parole à la suite : « **YHWH** *parla à* [[Mosheh|Moshèh]] *en disant* » (*Exode* 6:10). Le grec des récits garde ce pli. En marchant sur la mer, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « elalēsen » à ses disciples « *en disant : Courage, c'est moi* » (*Matthieu* 14:27).
 
 ### Être envoyé pour parler
 

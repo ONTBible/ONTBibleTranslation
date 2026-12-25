@@ -53,3 +53,6 @@ Le bœuf n'a pas lu les savants. ==Il sait à qui il est, et qui le nourrit.==
 ## Source
 
 7069 · קָנָה
+
+Nature : verbe
+Thème : métiers et commerce

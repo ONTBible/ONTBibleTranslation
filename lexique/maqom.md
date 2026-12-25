@@ -55,3 +55,6 @@ La différence est dans l'image de départ. Aristote compare le lieu à un vase,
 ## Source
 
 4725 · מָקוֹם
+
+Nature : mot
+Thème : maison et objets

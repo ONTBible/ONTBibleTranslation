@@ -65,3 +65,5 @@ Ce qu'il n'est pas : *ʾĕlīlīm*, les riens.
 ## Source
 
 410 · אֵל
+
+Nature : mot

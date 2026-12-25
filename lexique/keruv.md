@@ -67,3 +67,6 @@ keruvim · kəřuvīm · kəřūv
 
 3742 · כְּרוּב
 G5502 · Χερούβ
+
+Nature : mot
+Thème : Temple et offrande

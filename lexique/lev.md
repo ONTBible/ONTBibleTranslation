@@ -78,3 +78,6 @@ lev · levav · libbo · ʾel-libbo · bi-libbo · wa-yoʾmer bi-libbo · maḥs
 ## Source
 
 3820 a + 3824 · לֵב
+
+Nature : mot
+Thème : pensée et désir

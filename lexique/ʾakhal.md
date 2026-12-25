@@ -52,3 +52,6 @@ Manger scelle aussi une paix. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et [[Lava
 ## Source
 
 398 · אָכַל
+
+Nature : verbe
+Thème : nourriture

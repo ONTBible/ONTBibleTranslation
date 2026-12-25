@@ -56,3 +56,6 @@ L'hébreu a d'autres mots qui s'écrivent ע־ד :
 ## Source
 
 5704 · עַד
+
+Nature : mot
+Thème : petits mots

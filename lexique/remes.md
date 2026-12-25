@@ -52,3 +52,6 @@ Un jour, dit **YHWH** chez Osée, je couperai pour eux une **bəřīth** « *av
 ## Source
 
 7431 · רֶמֶשׂ
+
+Nature : mot
+Thème : bêtes et plantes

@@ -61,3 +61,6 @@ L'ONT reconnaît ce geste dès la première page de la *Genèse*, avant que le m
 ## Source
 
 998 · בִּינָה
+
+Nature : mot
+Thème : pensée et désir

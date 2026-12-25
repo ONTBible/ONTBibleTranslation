@@ -54,3 +54,6 @@ Le graveur, lui, ne peut rien ==ajouter==. S'il se trompe, il creuse davantage, 
 ## Source
 
 2708 · חֻקָּה
+
+Nature : mot
+Thème : justice et faute

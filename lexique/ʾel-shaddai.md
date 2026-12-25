@@ -51,3 +51,5 @@ Le nom fonctionne comme les autres composés avec *El*. **ʾÉl ʿÈlyōn**, cel
 ## Source
 
 410 + 7706 · אֵל שַׁדַּי
+
+Nature : mot

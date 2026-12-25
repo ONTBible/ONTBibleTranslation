@@ -52,3 +52,6 @@ matsaʾ · wa-yimtsaʾ · wa-yimtsaʾah · ʾemtsaʾ · matsaʾti · yimmatseʾu
 ## Source
 
 4672 · מָצָא
+
+Nature : verbe
+Thème : mouvement et geste

@@ -41,3 +41,6 @@ gan · ha-gan · be-gan · gan-ʿeden · mi-gan
 ## Source
 
 1588 · גַּן
+
+Nature : mot
+Thème : terre et ciel

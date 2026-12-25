@@ -78,3 +78,6 @@ ben · benei · beno · ben-bayit · ben-baqar · ben-nekhar · ben-meshiq · be
 ## Source
 
 1121 a · בֵּן
+
+Nature : mot
+Thème : famille

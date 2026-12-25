@@ -132,4 +132,7 @@ L'ONT range donc l'enseignement parmi les cinq tâches qu'elle compte au **nāv�
 
 4175 + 4176 · מוֹרֶה
 
+Nature : mot
+Thème : parole
+
 Les dictionnaires donnent deux numéros à ce mot. 4176 : le lieu (*Genèse* 12:6 ; *Deutéronome* 11:30 ; *Juges* 7:1). 4175 : le nom commun (*Joël* 2:23, deux fois ; *Psaumes* 84:7 (84:6)). Cette page réunit les deux, parce que ==le lieu porte le nom de la chose==.

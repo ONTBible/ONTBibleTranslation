@@ -15,7 +15,7 @@ En grec, l'adjectif veut d'abord dire « écailleux, rugueux ». On le disait 
 
 À la synagogue, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rappelle qu'il y avait beaucoup de *leproi* en [[Yisraʾel|Yisřāʾél]] au temps d'[[ʾElishaʿ|ʾĔlīshāʿ]], « *et aucun d'eux ne fut purifié, sinon* [[Naʿaman|Naʿămān]] *le Syrien* » (*Luc* 4:27).
 
-Le mot peut aussi rester attaché à un nom. À [[Miryam-de-Beit-Anyah|Béth-ʿAnyāh]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est dans la maison de « [[Shimʿon-le-lepreux|Shimʿōn]] *le* lepros » (*Matthieu* 26:6). Le verset ne dit pas s'il l'était encore.
+Le mot peut aussi rester attaché à un nom. À *Béth-ʿAnyāh*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est dans la maison de « [[Shimʿon-le-lepreux|Shimʿōn]] *le* lepros » (*Matthieu* 26:6). Le verset ne dit pas s'il l'était encore.
 
 ## D'où nous le savons
 

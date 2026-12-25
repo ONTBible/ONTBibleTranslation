@@ -8,7 +8,7 @@
 
 Le rocher est là, et l'on y creuse une chambre en enlevant la pierre. C'est (*latomeō* / λατομέω), le travail du carrier : tailler la pierre, creuser dans le roc. Le mot est fait de *las*, « pierre », et de *temnō*, « couper ».
 
-Ses deux emplois parlent du même tombeau. [[Yosef-de-Harimataia|Yōséf de Harimathaia]] dépose le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *dans son tombeau neuf, qu'il avait* elatomēsen *dans le rocher* » (*Matthieu* 27:60). *Marc* dit que ce tombeau « *avait été* lelatomēmenon *dans le rocher* » (*Marc* 15:46), sans nommer celui qui l'a creusé.
+Ses deux emplois parlent du même tombeau. [[Yosef-de-Harimataia|Yōséf de Harimathaia]] dépose le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *dans son tombeau neuf, qu'il* elatomēsen *dans le rocher* » (*Matthieu* 27:60). *Marc* parle d'« *un tombeau qui était* lelatomēmenon *dans le rocher* » (*Marc* 15:46), sans nommer celui qui l'a creusé.
 
 Rien n'est bâti : ==on ôte, et le vide devient une place.== La Septante, la traduction grecque de la Bible hébraïque, emploie ce verbe pour les citernes que le roi [[ʿUzziyyahu|ʿUzziyyāhū]] fait creuser (*2 Chroniques* 26:10).
 

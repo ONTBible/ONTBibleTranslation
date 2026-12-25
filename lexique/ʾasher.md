@@ -50,3 +50,6 @@ On n'est pas d'accord. Pour beaucoup, c'était d'abord un nom, « la trace, le 
 ## Source
 
 834 a · אֲשֶׁר
+
+Nature : mot
+Thème : petits mots

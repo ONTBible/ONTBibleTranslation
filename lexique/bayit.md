@@ -69,3 +69,6 @@ bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshi
 ## Source
 
 1004 b · בַּיִת
+
+Nature : mot
+Thème : maison et objets

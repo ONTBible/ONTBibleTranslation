@@ -72,3 +72,6 @@ boʾ · wa-yavoʾ · baʾah · boʾakhah · wa-yaveʾ · wa-yeviʾeha · baʾim 
 ## Source
 
 935 · בּוֹא
+
+Nature : verbe
+Thème : mouvement et geste

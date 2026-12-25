@@ -68,3 +68,6 @@ shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · ben-meʾah sha
 ## Source
 
 8141 · שָׁנָה
+
+Nature : mot
+Thème : temps et nombres

@@ -50,3 +50,6 @@ La table est dressée, et personne n'a faim. À quoi sert-elle, alors ? L'offran
 ## Source
 
 4196 · מִזְבֵּחַ
+
+Nature : mot
+Thème : Temple et offrande

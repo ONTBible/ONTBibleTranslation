@@ -12,7 +12,7 @@ La neige, la laine, un cheveu de vieillard, un champ mûr : tout cela est (*leuk
 
 ### Blanc comme la lumière
 
-Sur la montagne, les vêtements de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] deviennent « leuka *comme la lumière* » (*Matthieu* 17:2). *Luc* dit : « leukos, *lançant des éclairs* » (*Luc* 9:29). Notre « blanc » nomme une couleur calme. Ici, le blanc éclaire.
+Sur la montagne, les vêtements de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] deviennent « leuka *comme la lumière* » (*Matthieu* 17:2). *Luc* dit : « leukos, *lançant des éclairs* » (*Luc* 9:29). Ici, le blanc éclaire.
 
 C'est aussi l'habit de ceux qui apparaissent : les deux hommes qui se tiennent près des disciples quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] monte vers les **shāmayim** (*Actes* 1:10), les deux **malʾākhīm** assis dans le tombeau (*Jean* 20:12).
 

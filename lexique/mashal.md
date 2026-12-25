@@ -50,3 +50,6 @@ Un maître de sagesse retourne le verbe vers l'intérieur : « *mieux vaut qui 
 ## Source
 
 4910 · מָשַׁל
+
+Nature : verbe
+Thème : royauté et guerre

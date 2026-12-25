@@ -63,3 +63,6 @@ gavar · gavru · gaveru · wa-yigberu · we-gavar · yigbar · yitgabbar · yit
 ## Source
 
 1396 · גָּבַר
+
+Nature : verbe
+Thème : royauté et guerre

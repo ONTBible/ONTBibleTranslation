@@ -43,3 +43,6 @@ gam · we-gam
 ## Source
 
 1571 · גַּם
+
+Nature : mot
+Thème : petits mots

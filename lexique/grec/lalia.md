@@ -6,11 +6,11 @@
 
 ## Ce que le mot dit
 
-Dans une cour, la nuit, des gens s'approchent de [[Kefaʾ|Kéfāʾ]] : « *Toi aussi, tu es vraiment des leurs, car ta* lalia *te rend reconnaissable* » (*Matthieu* 26:73). Il n'a pas à dire d'où il vient. ==Sa façon de parler l'a dit pour lui.== La (*lalia* / λαλιά), nom tiré de *laleō*, « parler », est ici le parler d'une région, l'accent.
+Des gens s'approchent de [[Kefaʾ|Kéfāʾ]] : « *Toi aussi, tu es vraiment des leurs, car ta* lalia *te rend reconnaissable* » (*Matthieu* 26:73). Il n'a pas à dire d'où il vient. ==Sa façon de parler l'a dit pour lui.== La (*lalia* / λαλιά), nom tiré de *laleō*, « parler », est ici le parler d'une région, l'accent.
 
 Chez les Grecs, c'est d'abord le bavardage, la causerie, la rumeur, puis la conversation et la façon de s'exprimer. Les gens de [[Shomron|Shoməřōn]] disent à [[La-Samaritaine|la femme du puits]] : « *Ce n'est plus à cause de ta* lalia *que nous faisons confiance* » (*Jean* 4:42). Ils ont entendu eux-mêmes. Le mot n'est pas forcément méprisant : il désigne ce qu'elle a raconté.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sépare la *lalia* et le *logos*, la parole : « *Pourquoi ne comprenez-vous pas ma* lalia *? Parce que vous ne pouvez pas entendre ma parole* » (*Jean* 8:43). La première est le langage qu'on entend, la seconde ce qu'il porte.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sépare la *lalia*, le langage qu'on entend, et le *logos*, la parole qu'il porte : « *Pourquoi ne comprenez-vous pas ma* lalia *? Parce que vous ne pouvez pas entendre ma parole* » (*Jean* 8:43).
 
 ## D'où nous le savons
 

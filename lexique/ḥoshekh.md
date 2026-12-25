@@ -41,3 +41,6 @@ Un psaume a le dernier mot : « *même le ḥoshèkh n'est pas obscur pour toi,
 ## Source
 
 2822 · חֹשֶׁךְ
+
+Nature : mot
+Thème : terre et ciel

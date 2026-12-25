@@ -56,3 +56,6 @@ geveret · gevaret · gevirtah · gevirti · gevirtekh · ka-gevirtah · gəvè�
 ## Source
 
 1404 · גְּבֶרֶת
+
+Nature : mot
+Thème : famille

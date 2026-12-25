@@ -51,3 +51,6 @@ shémōth
 ## Source
 
 8034 · שֵׁם
+
+Nature : mot
+Thème : parole

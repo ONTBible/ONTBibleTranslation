@@ -45,3 +45,6 @@ Sur le roi promis repose la **Řūaḥ** de **YHWH**, et elle porte six capacit�
 ## Source
 
 2451 · חָכְמָה
+
+Nature : mot
+Thème : pensée et désir

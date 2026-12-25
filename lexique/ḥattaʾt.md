@@ -53,3 +53,6 @@ La faute de [[Sedom|Sədom]] et de [[ʿAmorah|ʿĂmořāh]], elle, est bien une 
 ## Source
 
 2403 b · חַטָּאת
+
+Nature : mot
+Thème : justice et faute

@@ -50,3 +50,6 @@ Un chapitre plus loin, le texte s'explique lui-même : « *Je vous ai séparés
 ## Source
 
 6918 · קָדוֹשׁ
+
+Nature : mot
+Thème : Temple et offrande

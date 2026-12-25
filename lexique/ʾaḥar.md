@@ -60,3 +60,6 @@ Quatre fois, la *Genèse* date un événement par ces mots : *ʾaḥař ha-**mab
 ## Source
 
 310 a · אַחַר
+
+Nature : mot
+Thème : petits mots

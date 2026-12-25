@@ -12,7 +12,7 @@ Une flamme au bout d'un bâton, ou une lampe nourrie d'huile : la (*lampas* / λ
 
 Dans la parabole des dix jeunes filles, les *lampades* ont besoin d'huile : « *Donnez-nous de votre huile, car nos* lampades *s'éteignent* » (*Matthieu* 25:8). « Lampes » est la traduction habituelle ; des torches qu'on imbibe d'huile sont possibles aussi. La troupe qui vient arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] porte « *des lanternes, des* lampades *et des armes* » (*Jean* 18:3).
 
-L'hébreu dessous est (*lappīd* / לַפִּיד | *lampas* / λαμπάς), la torche : sept fois sur huit dans la Septante, la traduction grecque de la Bible hébraïque. À la montagne, le peuple voit les voix « *et les* lappīdim » (*Exode* 20:18). ==Des torches brûlent là où **YHWH** parle.== L'*Apocalypse* en voit sept « *de feu, qui brûlent devant le trône* » (*Apocalypse* 4:5).
+L'hébreu dessous est (*lappīd* / לַפִּיד | *lampas* / λαμπάς), la torche : sept fois sur huit dans la Septante, la traduction grecque de la Bible hébraïque. À la montagne, quand **YHWH** parle, le peuple voit les voix et les *lappīdim* (*Exode* 20:18). L'*Apocalypse* voit « *sept* lampades *de feu, qui brûlent devant le trône* » (*Apocalypse* 4:5).
 
 ## D'où nous le savons
 

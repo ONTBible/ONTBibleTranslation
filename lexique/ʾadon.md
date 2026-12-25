@@ -68,3 +68,6 @@ Trois hommes se tiennent devant [[ʾAvřāhām]]. Il court vers eux et dit אֲ�
 ## Source
 
 113 · אָדוֹן
+
+Nature : mot
+Thème : royauté et guerre

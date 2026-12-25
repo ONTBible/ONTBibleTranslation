@@ -58,3 +58,5 @@ La statue disait, là où le roi n'était pas : ==ici, c'est lui qui règne==. T
 ## Source
 
 430 · אֱלֹהִים
+
+Nature : mot

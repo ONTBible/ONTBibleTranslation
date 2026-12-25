@@ -44,3 +44,6 @@ Ajoute *loʾ*, « ne pas », et le serment se retourne. *ʾIm loʾ* veut dire 
 ## Source
 
 518 a · אִם
+
+Nature : mot
+Thème : petits mots

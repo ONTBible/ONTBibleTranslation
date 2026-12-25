@@ -48,3 +48,6 @@ Le même mot dit donc l'écart et ce qui le répare. Et celui qui s'est écarté
 ## Source
 
 2398 · חָטָא
+
+Nature : verbe
+Thème : justice et faute

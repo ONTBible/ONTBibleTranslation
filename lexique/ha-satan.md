@@ -67,3 +67,6 @@ Le grec reprend le mot hébreu au lieu de le traduire : (*Satanas* / Σαταν
 
 7854 · הַשָּׂטָן
 G4567 · Σατανᾶς
+
+Nature : mot
+Thème : justice et faute

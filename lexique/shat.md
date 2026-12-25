@@ -63,3 +63,6 @@ shat · ʾashit · yashit · wa-yashet · shatam · wi-shitehu
 ## Source
 
 7896 · שָׁת
+
+Nature : verbe
+Thème : mouvement et geste

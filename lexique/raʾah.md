@@ -56,3 +56,6 @@ wa-yarʾ · wa-yirʾu · raʾah · marʾeh · wa-yeraʾ · raʾiti · u-reʾitih
 ## Source
 
 7200 · רָאָה
+
+Nature : verbe
+Thème : pensée et désir

@@ -45,3 +45,6 @@ Plus tard, c'est lui qui plaide avec ce mot, devant [[Sedom|Sədom]] : « *vas-
 ## Source
 
 6662 · צַדִּיק
+
+Nature : mot
+Thème : justice et faute

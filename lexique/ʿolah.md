@@ -47,3 +47,6 @@ Alors **YHWH** « *respira l'odeur apaisante* » (*Genèse* 8:21). Écoute l'h
 ## Source
 
 5930 a · עֹלָה
+
+Nature : mot
+Thème : Temple et offrande

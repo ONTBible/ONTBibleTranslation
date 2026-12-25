@@ -57,3 +57,6 @@ sim · wa-yasem · sam · lasim · yasim
 ## Source
 
 7760 a · שָׂם
+
+Nature : verbe
+Thème : mouvement et geste

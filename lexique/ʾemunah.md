@@ -49,3 +49,6 @@ Elle est de la même famille d'idées que la **təshūvāh**, qui est un demi-to
 ## Source
 
 530 · אֱמוּנָה
+
+Nature : mot
+Thème : pensée et désir

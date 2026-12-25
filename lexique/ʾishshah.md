@@ -54,3 +54,6 @@ En français, l'ONT écrit « *sa* **ʾishshāh** », « *ma* **ʾishshāh**�
 ## Source
 
 802 · אִשָּׁה
+
+Nature : mot
+Thème : famille

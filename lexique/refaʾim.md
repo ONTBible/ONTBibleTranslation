@@ -62,4 +62,7 @@ Un peuple dont il ne subsiste qu'un lit. La Bible le rapproche des **nəfīlīm*
 
 7496 + 7497 b · רְפָאִים
 
+Nature : mot
+Thème : Temple et offrande
+
 Les dictionnaires donnent deux numéros à ce mot, selon ce qu'il désigne. 7496 : les ombres des morts, huit fois (*Psaumes* 88:11 (88:10) ; *Ésaïe* 14:9, 26:14 et 26:19 ; *Proverbes* 2:18, 9:18 et 21:16 ; *Job* 26:5). 7497 b : le peuple ancien, dix-neuf fois (*Genèse* 14:5 et 15:20, puis surtout *Deutéronome*, *Josué*, *Samuel* et *Chroniques*).

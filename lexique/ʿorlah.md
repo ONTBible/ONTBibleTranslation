@@ -46,3 +46,6 @@ Mais [[Yirmeyahu|Yiřməyāhū]] retourne l'insulte contre les siens. Il nomme [
 ## Source
 
 6190 · עָרְלָה
+
+Nature : mot
+Thème : corps

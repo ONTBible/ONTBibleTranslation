@@ -40,3 +40,6 @@ L'ancien geste n'est pas loin. On vient devant plus grand que soi, et on ne vien
 ## Source
 
 4503 · מִנְחָה
+
+Nature : mot
+Thème : Temple et offrande

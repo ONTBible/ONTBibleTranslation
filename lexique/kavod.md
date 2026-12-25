@@ -54,3 +54,6 @@ kavod · kevodi
 ## Source
 
 3519 · כָּבוֹד
+
+Nature : mot
+Thème : taille et qualité

@@ -77,3 +77,6 @@ seter · ba-seter · be-seter · va-seter · ba-sater · sitro · sitri · setar
 ## Source
 
 5643 a · סֵתֶר
+
+Nature : mot
+Thème : pensée et désir

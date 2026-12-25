@@ -63,3 +63,6 @@ kalil · kelil · kelilat · we-khalil · u-khelil
 ## Source
 
 3632 · כָּלִיל
+
+Nature : mot
+Thème : taille et qualité

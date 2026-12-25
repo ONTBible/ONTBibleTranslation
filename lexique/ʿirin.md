@@ -44,3 +44,7 @@ Tous n'ont pas failli. Le même livre d'Hénoch nomme sept saints **malʾākhīm
 ## Source
 
 5894 · עִירִין
+
+Langue : araméen
+Nature : mot
+Thème : Temple et offrande

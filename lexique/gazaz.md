@@ -59,3 +59,6 @@ gazaz · gozez · gozezim · gozezei · li-gzoz · bi-gzoz · la-goz · tagoz ·
 ## Source
 
 1494 · גָּזַז
+
+Nature : verbe
+Thème : métiers et commerce

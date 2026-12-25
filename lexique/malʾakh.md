@@ -38,3 +38,6 @@ C'est aussi ce qui donne son poids à la scène la plus dénuée du corpus. Une 
 ## Source
 
 4397 · מַלְאַךְ
+
+Nature : mot
+Thème : Temple et offrande

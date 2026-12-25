@@ -53,3 +53,6 @@ Rashi, au onzième siècle, a rassemblé des versets comme ceux-là et leur donn
 ## Source
 
 6189 · עָרֵל
+
+Nature : mot
+Thème : corps

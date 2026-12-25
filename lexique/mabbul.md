@@ -56,3 +56,6 @@ Alors vient la **bəřīth** : « *il n'y aura plus de* **mabbūl** » pour d�
 ## Source
 
 3999 · מַבּוּל
+
+Nature : mot
+Thème : terre et ciel

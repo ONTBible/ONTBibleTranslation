@@ -57,3 +57,6 @@ Le « si » est nécessaire. Le même chant est copié dans le livre de *Samuel*
 ## Source
 
 6038 · עֲנָוָה
+
+Nature : mot
+Thème : taille et qualité

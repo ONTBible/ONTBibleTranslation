@@ -73,3 +73,6 @@ wa-tishshaḥet ha-ʾaretz · we-hinneh nishḥatah · hishḥit · mashḥitam 
 ## Source
 
 7843 · שָׁחַת
+
+Nature : verbe
+Thème : vie et mort

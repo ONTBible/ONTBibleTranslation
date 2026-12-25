@@ -61,3 +61,6 @@ basar · kol-basar · u-vasar mi-bshari · basar ʿarlatkhem · bəsař ʿořlat
 ## Source
 
 1320 · בָּשָׂר
+
+Nature : mot
+Thème : corps

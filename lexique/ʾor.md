@@ -57,3 +57,6 @@ Le même livre dit d'un serviteur : « *Je fais de toi la lumière des* **gōyi
 ## Source
 
 216 · אוֹר
+
+Nature : mot
+Thème : terre et ciel

@@ -50,3 +50,6 @@ Au bord de la mer, le peuple a peur et le dit crûment : « *laisse-nous, que n
 ## Source
 
 5647 · עָבַד
+
+Nature : verbe
+Thème : métiers et commerce

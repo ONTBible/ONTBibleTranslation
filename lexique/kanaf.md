@@ -52,3 +52,6 @@ L'aile, le pan, le coin : à chaque fois, ==ce qui s'étend jusqu'au bord==.
 ## Source
 
 3671 · כָּנָף
+
+Nature : mot
+Thème : corps

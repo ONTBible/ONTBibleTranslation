@@ -68,3 +68,6 @@ Le grec garde le mot tel quel : (*Adam* / Ἀδάμ), sans terminaison. Mais il 
 
 120 · אָדָם
 G76 · Ἀδάμ
+
+Nature : mot
+Thème : famille

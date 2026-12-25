@@ -53,3 +53,6 @@ wa-yitser · yatsar
 ## Source
 
 3335 · יָצַר
+
+Nature : verbe
+Thème : métiers et commerce

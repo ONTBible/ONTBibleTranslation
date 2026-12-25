@@ -55,3 +55,6 @@ neqevah · neqevot · ha-neqevah · u-neqevah · nəqévāh
 ## Source
 
 5347 · נְקֵבָה
+
+Nature : mot
+Thème : famille

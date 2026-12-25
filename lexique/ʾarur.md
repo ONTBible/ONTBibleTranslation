@@ -46,3 +46,6 @@ La promesse faite à [[ʾAvřām]] le disait déjà : « *Je bénirai ceux qui 
 ## Source
 
 779 · אָרוּר
+
+Nature : mot
+Thème : justice et faute

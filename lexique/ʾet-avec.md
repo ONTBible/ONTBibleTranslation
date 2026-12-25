@@ -53,3 +53,6 @@ L'hébreu a un second mot pour « avec » : *ʿim*. Les deux se remplacent sou
 ## Source
 
 854 · אֵת
+
+Nature : mot
+Thème : petits mots

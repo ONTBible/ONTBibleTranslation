@@ -41,3 +41,6 @@ Plus tard, le roi [[Shelomoh|Shəlomoh]] demandera à **YHWH** de savoir « *di
 ## Source
 
 7451 a · רַע
+
+Nature : mot
+Thème : taille et qualité

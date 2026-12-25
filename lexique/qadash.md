@@ -51,3 +51,6 @@ Dans les dix paroles, le verbe revient, et cette fois il est pour l'homme : « 
 ## Source
 
 6942 · קָדַשׁ
+
+Nature : verbe
+Thème : Temple et offrande

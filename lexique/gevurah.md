@@ -68,3 +68,6 @@ gəvūřāh · gəvūřōth
 ## Source
 
 1369 · גְּבוּרָה
+
+Nature : mot
+Thème : royauté et guerre

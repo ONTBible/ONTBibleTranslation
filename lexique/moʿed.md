@@ -55,3 +55,6 @@ L'oiseau migrateur est à l'heure. Le peuple a oublié la sienne.
 ## Source
 
 4150 · מוֹעֵד
+
+Nature : mot
+Thème : temps et nombres

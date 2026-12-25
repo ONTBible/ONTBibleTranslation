@@ -43,3 +43,6 @@ Son contraire est **řaʿ**, qui suit le même chemin : de la figue immangeable 
 ## Source
 
 2896 a · טוֹב
+
+Nature : mot
+Thème : taille et qualité
