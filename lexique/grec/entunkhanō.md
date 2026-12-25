@@ -13,7 +13,7 @@ On tombe sur quelqu'un au détour d'un chemin : c'est (*entunkhanō* / ἐντυ
 
 On traduit ailleurs « intercéder », qui fait penser à une faveur. Mais on peut aussi plaider contre. [[ʾEliyyahu|ʾÉliyyāhū]], écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « entunkhanei *auprès* d'**ʾĔlohīm** *contre* [[Yisraʾel|Yisřāʾél]] » (*Romains* 11:2). C'est le petit mot d'après qui donne la direction.
 
-Les trois autres emplois disent « pour ». La **Řūaḥ** plaide « *pour des* **qādōsh** » (*Romains* 8:27). L'Oint, à la droite d'**ʾĔlohīm**, « entunkhanei *pour nous* » (*Romains* 8:34). Et la lettre aux Hébreux dit qu'il est toujours vivant « *pour* entunkhanein *en leur faveur* » (*Hébreux* 7:25).
+Les trois autres emplois disent « pour ». La **Řūaḥ** plaide « *pour des* **qədōshīm** » (*Romains* 8:27). L'Oint, à la droite d'**ʾĔlohīm**, « entunkhanei *pour nous* » (*Romains* 8:34). Et la lettre aux Hébreux dit qu'il est toujours vivant « *pour* entunkhanein *en leur faveur* » (*Hébreux* 7:25).
 
 ## D'où nous le savons
 

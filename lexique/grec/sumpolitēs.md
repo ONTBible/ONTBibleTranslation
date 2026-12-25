@@ -11,7 +11,7 @@
 
 Dans une ville grecque, tout le monde n'est pas citoyen. Il y a l'étranger de passage. Il y a celui qui habite là sans avoir les droits des autres. Et il y a le (*sumpolitēs* / συμπολίτης), celui qui partage avec moi la même cité, *polis*.
 
-La lettre aux Éphésiens s'adresse à des **gōyim**, et elle reprend ces rangs : « *vous n'êtes donc plus des étrangers ni des résidents, mais vous êtes* sumpolitai *des* **qādōsh** *et gens de la maison* d'**ʾĔlohīm** » (*Éphésiens* 2:19).
+La lettre aux Éphésiens s'adresse à des **gōyim**, et elle reprend ces rangs : « *vous n'êtes donc plus des étrangers ni des résidents, mais vous êtes* sumpolitai *des* **qədōshīm** *et gens de la maison* d'**ʾĔlohīm** » (*Éphésiens* 2:19).
 
 La phrase va de plus en plus près : du dehors à la ville, puis ==de la ville à la maison==.
 

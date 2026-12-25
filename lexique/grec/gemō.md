@@ -20,7 +20,7 @@
 
 ### Les visions
 
-L'*Apocalypse* a 7 des 11 emplois. Autour du trône, quatre vivants « gemonta *d'yeux devant et derrière* » (*Apocalypse* 4:6). Des coupes d'or y sont pleines aussi, et leur contenu change. Les premières « gemousas *de parfums, qui sont les prières des* **qādōsh** » (*Apocalypse* 5:8). D'autres viennent plus tard, « gemousas *de la colère* d'**ʾĔlohīm** » (*Apocalypse* 15:7).
+L'*Apocalypse* a 7 des 11 emplois. Autour du trône, quatre vivants « gemonta *d'yeux devant et derrière* » (*Apocalypse* 4:6). Des coupes d'or y sont pleines aussi, et leur contenu change. Les premières « gemousas *de parfums, qui sont les prières des* **qədōshīm** » (*Apocalypse* 5:8). D'autres viennent plus tard, « gemousas *de la colère* d'**ʾĔlohīm** » (*Apocalypse* 15:7).
 
 ## D'où nous le savons
 

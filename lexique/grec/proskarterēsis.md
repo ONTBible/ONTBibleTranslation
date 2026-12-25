@@ -11,7 +11,7 @@
 
 Rester à une tâche sans la lâcher : le nom de cette constance est (*proskarterēsis* / προσκαρτέρησις), tiré du verbe *proskartereō*, « tenir bon auprès de ». Ces textes ne l'emploient qu'une fois.
 
-La lettre aux Éphésiens l'associe à la veille. Elle vient de décrire l'équipement d'un combattant, le casque et l'épée. Elle demande ensuite de prier en tout temps, « *en veillant pour cela en toute* proskarterēsei *et demande pour tous les* **qādōsh** » (*Éphésiens* 6:18). Le verbe traduit par « veiller » dit au départ qu'on ne dort pas.
+La lettre aux Éphésiens l'associe à la veille. Elle vient de décrire l'équipement d'un combattant, le casque et l'épée. Elle demande ensuite de prier en tout temps, « *en veillant pour cela en toute* proskarterēsei *et demande pour tous les* **qədōshīm** » (*Éphésiens* 6:18). Le verbe traduit par « veiller » dit au départ qu'on ne dort pas.
 
 ## D'où nous le savons
 

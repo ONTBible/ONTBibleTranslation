@@ -16,7 +16,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour (*miz
 
 ### Pleines de parfum, pleines de colère
 
-Les douze emplois du mot sont dans l'*Apocalypse*. Les premières coupes sont tenues par des anciens, devant l'Agneau : des « fialas *d'or pleines de parfums, qui sont les prières des* **qādōsh** » (*Apocalypse* 5:8).
+Les douze emplois du mot sont dans l'*Apocalypse*. Les premières coupes sont tenues par des anciens, devant l'Agneau : des « fialas *d'or pleines de parfums, qui sont les prières des* **qədōshīm** » (*Apocalypse* 5:8).
 
 Plus loin, sept **malʾākhīm** reçoivent « *sept* fialas *d'or pleines de la colère* d'**ʾĔlohīm** » (*Apocalypse* 15:7). ==La même coupe d'or, avec un autre contenu.== Puis une voix sort du Temple : « *Allez, et versez les sept* fialas » (*Apocalypse* 16:1). La première est versée sur l'**ʾèřèts**, la deuxième dans la mer, la troisième dans les fleuves, la septième dans l'air.
 

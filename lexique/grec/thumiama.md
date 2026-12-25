@@ -15,7 +15,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, c'est le mot de
 
 [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] fait ce service dans le Temple, pendant que tout le peuple « *priait dehors, à l'heure du* thumiamatos » (*Luc* 1:10). ==La fumée dedans, la prière dehors, à la même heure.==
 
-L'*Apocalypse* rapproche les deux plus encore. Des anciens tiennent des coupes d'or « *pleines de* thumiamatōn, *qui sont les prières des* **qādōsh** » (*Apocalypse* 5:8). Plus loin, la fumée monte avec ces prières (*Apocalypse* 8:4). Le même livre met aussi le *thumiama* dans la cargaison des marchands, entre des épices et du parfum (*Apocalypse* 18:13).
+L'*Apocalypse* rapproche les deux plus encore. Des anciens tiennent des coupes d'or « *pleines de* thumiamatōn, *qui sont les prières des* **qədōshīm** » (*Apocalypse* 5:8). Plus loin, la fumée monte avec ces prières (*Apocalypse* 8:4). Le même livre met aussi le *thumiama* dans la cargaison des marchands, entre des épices et du parfum (*Apocalypse* 18:13).
 
 ## D'où nous le savons
 

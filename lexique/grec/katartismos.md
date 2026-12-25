@@ -11,7 +11,7 @@
 
 Préparer, équiper, former : le (*katartismos* / καταρτισμός) est ce travail qui rend quelqu'un ou quelque chose apte. Le mot est tout proche de *katartisis* ; on l'emploie pour un équipement qu'on fournit comme pour un apprentissage.
 
-La lettre aux Éphésiens vient de nommer ceux que l'Oint a donnés : **shəlīḥīm**, **nəvīʾīm**, porteurs de la bonne nouvelle, bergers et enseignants. Puis elle dit dans quel but : « *en vue du* katartismon *des* **qādōsh**, *pour une œuvre de service* » (*Éphésiens* 4:12). Ces gens-là ne font donc pas tout. ==Ils équipent les autres==, si l'on suit cette lecture ; on peut aussi comprendre que le service est leur tâche à eux.
+La lettre aux Éphésiens vient de nommer ceux que l'Oint a donnés : **shəlīḥīm**, **nəvīʾīm**, porteurs de la bonne nouvelle, bergers et enseignants. Puis elle dit dans quel but : « *en vue du* katartismon *des* **qədōshīm**, *pour une œuvre de service* » (*Éphésiens* 4:12). Ces gens-là ne font donc pas tout. ==Ils équipent les autres==, si l'on suit cette lecture ; on peut aussi comprendre que le service est leur tâche à eux.
 
 ## D'où nous le savons
 

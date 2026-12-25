@@ -12,7 +12,7 @@ Des membres d'une même communauté se font des procès devant des juges du deho
 
 Le mot n'était pas toujours aussi rude. Il vient d'*entrepō*, « se tourner vers », et chez les Grecs il pouvait dire le respect qu'on a pour quelqu'un, ou la pudeur.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] n'emploie ce nom que deux fois, dans la même lettre et avec la même tournure. La seconde, c'est au sujet de le relèvement des morts, que certains contestent : « *quelques-uns ont une ignorance* d'**ʾĔlohīm** *; c'est pour votre* entropēn *que je parle* » (*1 Corinthiens* 15:34).
+[[Shaʾul-de-Tarsos|Shāʾūl]] n'emploie ce nom que deux fois, dans la même lettre et avec la même tournure. La seconde, c'est au sujet du relèvement des morts, que certains contestent : « *quelques-uns ont une ignorance* d'**ʾĔlohīm** *; c'est pour votre* entropēn *que je parle* » (*1 Corinthiens* 15:34).
 
 ## D'où nous le savons
 

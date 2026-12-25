@@ -16,7 +16,7 @@ Une phrase de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] repose sur cette différence : 
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie 7 fois sur 8 pour (*řāḥats* / רָחַץ | *niptō* / νίπτω), laver. Mais ce verbe hébreu reçoit le plus souvent un autre mot en grec.
 
-Dans l'hébreu, [[ʾAvraham|ʾAvřāhām]] dit déjà à ses visiteurs : « *lavez vos pieds* » (*Genèse* 18:4). Une lettre demande à propos d'une veuve « *si elle a* lavé *les pieds des* **qādōsh** » (*1 Timothée* 5:10).
+Dans l'hébreu, [[ʾAvraham|ʾAvřāhām]] dit déjà à ses visiteurs : « *lavez vos pieds* » (*Genèse* 18:4). Une lettre demande à propos d'une veuve « *si elle a* lavé *les pieds des* **qədōshīm** » (*1 Timothée* 5:10).
 
 ### Les mains, les yeux
 

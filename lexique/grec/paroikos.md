@@ -15,7 +15,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'a pris dans ce sen
 
 [[Stefanos]] rappelle la parole dite à [[ʾAvraham|ʾAvřāhām]] : sa **zèřaʿ** « *sera* paroikon *dans une* **ʾèřèts** *étrangère* » (*Actes* 7:6). L'hébreu a bien *géř* à cet endroit (*Genèse* 15:13). [[Mosheh|Moshèh]] l'est à son tour en [[Midyan|Midyān]], où il a deux fils (*Actes* 7:29).
 
-La lettre aux Éphésiens retourne le mot : « *vous n'êtes plus des étrangers ni des* paroikoi, *mais vous êtes concitoyens des* **qādōsh** *et gens de la maison* d'**ʾĔlohīm** » (*Éphésiens* 2:19). ==La phrase fait passer d'à côté de la maison à l'intérieur.==
+La lettre aux Éphésiens retourne le mot : « *vous n'êtes plus des étrangers ni des* paroikoi, *mais vous êtes concitoyens des* **qədōshīm** *et gens de la maison* d'**ʾĔlohīm** » (*Éphésiens* 2:19). ==La phrase fait passer d'à côté de la maison à l'intérieur.==
 
 ## D'où nous le savons
 

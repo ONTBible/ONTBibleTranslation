@@ -10,7 +10,7 @@ Un inconnu est à la porte, et on lui ouvre. Le grec a pour cela un mot en deux 
 
 La lettre aux Hébreux la place juste après l'affection entre frères, *filadelfia* : « *N'oubliez pas la* filoxenia, *car par elle certains ont logé des* **malʾākhīm** *sans le savoir* » (*Hébreux* 13:2). Le verbe « loger », *xenizō*, est lui aussi tiré de *xenos*.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], lui, demande de lui courir après : « *prenant part aux besoins des* **qādōsh**, *poursuivant la* filoxenia » (*Romains* 12:13). Le verbe est fort. Au verset suivant, le même désigne ceux qui persécutent.
+[[Shaʾul-de-Tarsos|Shāʾūl]], lui, demande de lui courir après : « *prenant part aux besoins des* **qədōshīm**, *poursuivant la* filoxenia » (*Romains* 12:13). Le verbe est fort. Au verset suivant, le même désigne ceux qui persécutent.
 
 ## D'où nous le savons
 

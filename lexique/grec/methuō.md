@@ -13,7 +13,7 @@ Il est neuf heures du matin, et des moqueurs croient voir des hommes pris de vin
 
 À [[Korinthos]], chacun prend d'avance son propre dîner, « *et l'un a faim, l'autre* methuei » (*1 Corinthiens* 11:21).
 
-Les Grecs l'étendaient à ce qui est imbibé, comme une peau trempée de graisse, et à l'homme étourdi de coups. L'*Apocalypse* montre ainsi une femme « methuousan *du sang des* **qādōsh** » (*Apocalypse* 17:6).
+Les Grecs l'étendaient à ce qui est imbibé, comme une peau trempée de graisse, et à l'homme étourdi de coups. L'*Apocalypse* montre ainsi une femme « methuousan *du sang des* **qədōshīm** » (*Apocalypse* 17:6).
 
 ## D'où nous le savons
 

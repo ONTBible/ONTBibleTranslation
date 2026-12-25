@@ -25,7 +25,7 @@ La Septante, la traduction grecque de la Bible hébraïque, garde les deux sens.
 
 ### Une part parmi les autres
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Colossiens que le Père les a rendus capables d'avoir part « *au* klēros *des* **qādōsh** *dans la lumière* » (*Colossiens* 1:12). *1 Pierre* 5:3 demande aux anciens de ne pas dominer sur les *klēroi* : sans doute les groupes confiés à chacun.
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Colossiens que le Père les a rendus capables d'avoir part « *au* klēros *des* **qədōshīm** *dans la lumière* » (*Colossiens* 1:12). *1 Pierre* 5:3 demande aux anciens de ne pas dominer sur les *klēroi* : sans doute les groupes confiés à chacun.
 
 ## D'où nous le savons
 

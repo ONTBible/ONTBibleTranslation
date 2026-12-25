@@ -18,7 +18,7 @@ Un auteur grec demande quelle *koinōnia* les bouviers ont avec la mer. [[Shaʾu
 
 ### Une somme d'argent
 
-==Le mot peut nommer aussi ce que l'on donne.== La [[Makedonia]] et l'[[Akhaia]] ont trouvé bon « *de faire une certaine* koinōnian *pour les pauvres parmi les* **qādōsh** *de* [[Yerushalayim|Yəřūshālayim]] » (*Romains* 15:26). C'est une collecte.
+==Le mot peut nommer aussi ce que l'on donne.== La [[Makedonia]] et l'[[Akhaia]] ont trouvé bon « *de faire une certaine* koinōnian *pour les pauvres parmi les* **qədōshīm** *de* [[Yerushalayim|Yəřūshālayim]] » (*Romains* 15:26). C'est une collecte.
 
 Le français « communion » garde surtout le lien intérieur, ou le repas du culte. Ce repas est bien là : « *la coupe de la bénédiction que nous bénissons n'est-elle pas* koinōnia *du sang de l'Oint ?* » (*1 Corinthiens* 10:16). Mais la collecte porte le même nom.
 

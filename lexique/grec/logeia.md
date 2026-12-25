@@ -10,7 +10,7 @@
 
 De l'argent qu'on rassemble, un peu chez chacun : voilà la (*logeia* / λογεία). Les Grecs emploient le mot pour un impôt, pour des contributions volontaires, pour un don charitable ou pour les besoins d'un culte. « Collecte » le rend bien.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit deux fois, à la fin d'une lettre aux Corinthiens : « *Pour la* logeia *destinée aux* **qādōsh**, *comme je l'ai prescrit aux* **qāhāl** *de* [[Galatia]], *faites ainsi vous aussi* » (*1 Corinthiens* 16:1).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit deux fois, à la fin d'une lettre aux Corinthiens : « *Pour la* logeia *destinée aux* **qədōshīm**, *comme je l'ai prescrit aux* **qāhāl** *de* [[Galatia]], *faites ainsi vous aussi* » (*1 Corinthiens* 16:1).
 
 La méthode suit. Le premier jour de la semaine, chacun met de côté chez lui ce qu'il a pu gagner, « *afin que les* logeiai *ne se fassent pas quand je viendrai* » (*1 Corinthiens* 16:2). ==La somme doit être prête avant son arrivée.== Des hommes choisis par les Corinthiens la porteront à [[Yerushalayim|Yəřūshālayim]]. À cet endroit, [[Shaʾul-de-Tarsos|Shāʾūl]] change de mot : il appelle cet argent leur « faveur » (*1 Corinthiens* 16:3, où *logeia* ne paraît pas).
 

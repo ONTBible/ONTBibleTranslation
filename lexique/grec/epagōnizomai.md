@@ -10,7 +10,7 @@
 
 Le verbe (*epagōnizomai* / ἐπαγωνίζομαι) contient *agōn*, le concours, la lutte. Il se disait dans les jeux de celui qui concourt encore une fois, et ailleurs de celui qui se bat pour une cause.
 
-La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] demande à ceux qui la reçoivent d'« epagōnizesthai *pour la confiance transmise une fois pour toutes aux* **qādōsh** » (*Jude* 1:3). Il mettait tout son zèle à leur écrire au sujet de « *notre commune délivrance* », et il s'est vu obligé de leur adresser cet appel. Il en donne la raison : certains se sont glissés parmi eux (*Jude* 1:4).
+La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] demande à ceux qui la reçoivent d'« epagōnizesthai *pour la confiance transmise une fois pour toutes aux* **qədōshīm** » (*Jude* 1:3). Il mettait tout son zèle à leur écrire au sujet de « *notre commune délivrance* », et il s'est vu obligé de leur adresser cet appel. Il en donne la raison : certains se sont glissés parmi eux (*Jude* 1:4).
 
 ## D'où nous le savons
 

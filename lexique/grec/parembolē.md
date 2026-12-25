@@ -24,7 +24,7 @@ La *Tōřāh* fait brûler certaines bêtes « *hors du camp* » (*Exode* 29:1
 
 ### L'armée et les **qədōshīm**
 
-Le mot garde aussi le sens de troupe. Des hommes d'autrefois, par confiance, « *firent plier des* parembolas *étrangères* » (*Hébreux* 11:34). Et dans la dernière guerre de l'*Apocalypse*, les **gōyim** encerclent « *la* parembolēn *des* **qādōsh** *et la ville aimée* » (*Apocalypse* 20:9). Le camp et la ville sont nommés ensemble.
+Le mot garde aussi le sens de troupe. Des hommes d'autrefois, par confiance, « *firent plier des* parembolas *étrangères* » (*Hébreux* 11:34). Et dans la dernière guerre de l'*Apocalypse*, les **gōyim** encerclent « *la* parembolēn *des* **qədōshīm** *et la ville aimée* » (*Apocalypse* 20:9). Le camp et la ville sont nommés ensemble.
 
 ## D'où nous le savons
 

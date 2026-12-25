@@ -12,7 +12,7 @@ Il y a les gens du dehors, et il y a ceux de la maison. (*oikeios* / οἰκε�
 
 La lettre à [[Timoteos|Timotheos]] le prend au sens premier. Celui qui ne prend pas soin des siens, « *et surtout des* oikeiōn », a renié la confiance (*1 Timothée* 5:8).
 
-Les deux autres emplois agrandissent la maison. Le bien se fait envers tous, « *mais surtout envers les* oikeious *de la confiance* » (*Galates* 6:10). Et à des **gōyim** qui étaient au-dehors, il est écrit : « *vous n'êtes plus des étrangers ni des résidents venus d'ailleurs, mais vous êtes concitoyens des* **qādōsh** *et* oikeioi d'**ʾĔlohīm** » (*Éphésiens* 2:19).
+Les deux autres emplois agrandissent la maison. Le bien se fait envers tous, « *mais surtout envers les* oikeious *de la confiance* » (*Galates* 6:10). Et à des **gōyim** qui étaient au-dehors, il est écrit : « *vous n'êtes plus des étrangers ni des résidents venus d'ailleurs, mais vous êtes concitoyens des* **qədōshīm** *et* oikeioi d'**ʾĔlohīm** » (*Éphésiens* 2:19).
 
 ## D'où nous le savons
 

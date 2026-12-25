@@ -22,7 +22,7 @@ L'hébreu retourne aussi l'image. [[Shelomoh|Shəlomoh]] prie **YHWH** pour [[Yi
 
 [[Stefanos]] rappelle qu'**ʾĔlohīm** n'a donné à [[ʾAvraham|ʾAvřāhām]] « *aucune* klēronomia *dans ce pays, pas même de quoi poser le pied* » (*Actes* 7:5). Il la lui a seulement promise, quand il n'avait pas d'enfant.
 
-La lettre aux Éphésiens parle encore d'un bien attendu. La **Řūaḥ** de la promesse y est « *les arrhes de notre* klēronomia » (*Éphésiens* 1:14), le premier versement qui engage le reste. La même lettre nomme plus loin « *sa* klēronomia *parmi les* **qādōsh** » (*Éphésiens* 1:18). « Sa » renvoie à **ʾĔlohīm** : on peut y lire l'héritage qu'il donne, ou celui qu'il a lui-même en eux.
+La lettre aux Éphésiens parle encore d'un bien attendu. La **Řūaḥ** de la promesse y est « *les arrhes de notre* klēronomia » (*Éphésiens* 1:14), le premier versement qui engage le reste. La même lettre nomme plus loin « *sa* klēronomia *parmi les* **qədōshīm** » (*Éphésiens* 1:18). « Sa » renvoie à **ʾĔlohīm** : on peut y lire l'héritage qu'il donne, ou celui qu'il a lui-même en eux.
 
 ## D'où nous le savons
 

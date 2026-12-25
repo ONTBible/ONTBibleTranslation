@@ -10,7 +10,7 @@
 
 Deux mots collés, *xenos*, « étranger », et *dekhomai*, « recevoir » : (*xenodokheō* / ξενοδοχέω), c'est ouvrir sa maison à des gens de passage.
 
-La première lettre à [[Timoteos|Timotheos]] parle des veuves de soixante ans au moins qu'on inscrit sur une liste. On regarde ce que chacune a fait de sa vie : « *si elle a élevé des enfants, si elle* exenodokhēsen, *si elle a lavé les pieds des* **qādōsh** » (*1 Timothée* 5:10).
+La première lettre à [[Timoteos|Timotheos]] parle des veuves de soixante ans au moins qu'on inscrit sur une liste. On regarde ce que chacune a fait de sa vie : « *si elle a élevé des enfants, si elle* exenodokhēsen, *si elle a lavé les pieds des* **qədōshīm** » (*1 Timothée* 5:10).
 
 ## D'où nous le savons
 
