@@ -4,14 +4,14 @@
 
 *AR-kos* — on appuie sur *AR*.
 
-- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
+- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
 ## Ce que le mot dit
 
 L'ours : (*arkos* / ἄρκος). Les Grecs disent plus anciennement *arktos* ; *arkos* est une forme plus courte du même nom.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie dix fois, et toujours pour (*dov* / דֹּב | *arkos* / ἄρκος). C'est l'animal que [[Dawid|Dāwid]] berger voyait venir, avec le lion, prendre un mouton du troupeau (*1 Samuel* 17:34).
+La Septante, la traduction grecque de la Bible hébraïque, offre dix emplois comparés, et tous rendent (*dov* / דֹּב | *arkos* / ἄρκος). C'est l'animal que [[Dawid|Dāwid]] berger voyait venir, avec le lion, prendre un mouton du troupeau (*1 Samuel* 17:34).
 
 Dans l'Apocalypse, une bête monte de la mer. Elle ressemble à une panthère, « *ses pieds comme ceux d'un* arkou, *et sa bouche comme une bouche de lion* » (*Apocalypse* 13:2). Chez [[Daniyyeʾl|Dāniyyéʾl]], le lion, l'ours et la panthère étaient trois bêtes séparées (*Daniel* 7:4-6).
 

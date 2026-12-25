@@ -20,7 +20,7 @@ Le même verbe dit aussi ==détruire== : « *détruisez ce Temple, et en trois 
 
 ### Ôter ses sandales
 
-La Septante met *luō* sur plusieurs verbes hébreux : *pāthaḥ*, ouvrir (3 fois), *nāshal*, faire glisser (2 fois), *nāthař*, délier (2 fois), *nāsāʾ*, soulever (1 fois). Le buisson brûle, et [[Mosheh|Moshèh]] entend : « *ôte tes sandales de tes pieds, car le **māqōm** où tu te tiens est une **ʾădāmāh** de **qodèsh*** » (*shal nəʿālèkhā méʿal řaglèkhā kī ha-māqōm ʾăshèř ʾattāh ʿōméd ʿālāw ʾadmath qodèsh hūʾ* / שַׁל נְעָלֶיךָ מֵעַל רַגְלֶיךָ כִּי הַמָּקוֹם אֲשֶׁר אַתָּה עוֹמֵד עָלָיו אַדְמַת קֹדֶשׁ הוּא), *Exode* 3:5.
+La Septante met *luō* sur plusieurs verbes hébreux. Dans les passages comparés, on trouve *pāthaḥ*, ouvrir (3 fois), *nāshal*, faire glisser (2 fois), *nāthař*, délier (2 fois), *nāsāʾ*, soulever (1 fois). Le buisson brûle, et [[Mosheh|Moshèh]] entend : « *ôte tes sandales de tes pieds, car le **māqōm** où tu te tiens est une **ʾădāmāh** de **qodèsh*** » (*shal nəʿālèkhā méʿal řaglèkhā kī ha-māqōm ʾăshèř ʾattāh ʿōméd ʿālāw ʾadmath qodèsh hūʾ* / שַׁל נְעָלֶיךָ מֵעַל רַגְלֶיךָ כִּי הַמָּקוֹם אֲשֶׁר אַתָּה עוֹמֵד עָלָיו אַדְמַת קֹדֶשׁ הוּא), *Exode* 3:5.
 
 La Septante traduit ce *nāshal* par *luō* (*nāshal* / נָשַׁל | *luō* / λύω), et de même quand [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] entend la même parole (*Josué* 5:15).
 

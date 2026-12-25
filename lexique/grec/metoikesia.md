@@ -4,7 +4,7 @@
 
 *mé-toï-ké-SI-a* — on appuie sur *SI*.
 
-- *s* : toujours celui de « sac ».
+- *s* : toujours celui de « sac ».
 
 ## Ce que le mot dit
 
@@ -12,7 +12,7 @@ Changer de maison, partir habiter ailleurs : le mot (*metoikesia* / μετοικ
 
 La liste des ancêtres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'en sert comme d'une borne : « *depuis* [[Dawid|Dāwid]] *jusqu'à la* metoikesia *de* [[Bavel|Bāvèl]], *quatorze générations* » (*Matthieu* 1:17). Quatre emplois en tout, tous dans ce premier chapitre.
 
-==Le mot grec est plus doux que la chose.== La Septante, la traduction grecque de la Bible hébraïque, le met trois fois pour *gōlāh* et une fois pour *gālūth*, deux mots de la captivité. C'est ainsi qu'elle nomme le départ des hommes de guerre que le **mèlèkh** de [[Bavel|Bāvèl]] emmène chez lui (*2 Rois* 24:16).
+==Le mot grec est plus doux que la chose.== La Septante, la traduction grecque de la Bible hébraïque, le met le plus souvent pour *gōlāh*, et une fois pour *gālūth*, deux mots de la captivité. C'est ainsi qu'elle nomme le départ des hommes de guerre que le **mèlèkh** de [[Bavel|Bāvèl]] emmène chez lui (*2 Rois* 24:16).
 
 ## D'où nous le savons
 

@@ -22,7 +22,7 @@ La *Tōřāh* fait brûler certaines bêtes « *hors du camp* » (*Exode* 29:1
 
 À [[Yerushalayim|Yəřūshālayim]], le même mot désigne le bâtiment des soldats romains. Une foule crie autour de [[Shaʾul-de-Tarsos|Shāʾūl]], l'officier n'arrive pas à savoir pourquoi, et il « *ordonna de le conduire dans la* parembolēn » (*Actes* 21:34). Les six emplois du livre des *Actes* parlent de ce lieu.
 
-### L'armée et les **qādōsh**
+### L'armée et les **qədōshīm**
 
 Le mot garde aussi le sens de troupe. Des hommes d'autrefois, par confiance, « *firent plier des* parembolas *étrangères* » (*Hébreux* 11:34). Et dans la dernière guerre de l'*Apocalypse*, les **gōyim** encerclent « *la* parembolēn *des* **qādōsh** *et la ville aimée* » (*Apocalypse* 20:9). Le camp et la ville sont nommés ensemble.
 

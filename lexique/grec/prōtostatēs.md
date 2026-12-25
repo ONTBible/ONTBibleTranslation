@@ -4,14 +4,14 @@
 
 *pro-to-STA-tès* — on appuie sur *STA*.
 
-- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
+- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
 ## Ce que le mot dit
 
 Une troupe se range pour le combat. Le (*prōtostatēs* / πρωτοστάτης) est « celui qui se tient premier » : le soldat du premier rang, ou celui qui se place tout à droite de la ligne. On l'a dit ensuite du chef d'un parti.
 
-À [[Kaisareia-au-bord-de-la-mer|Kaisareia]], un orateur, [[Tertullos]], accuse [[Shaʾul-de-Tarsos|Shāʾūl]] devant le gouverneur [[Felix|Fēlix]]. Il le dit fauteur de troubles chez tous les [[Ioudaioi|Yəhūdīm]], et « prōtostatēs *du parti des* Nazōraioi » (*Actes* 24:5). Le mot vient donc de l'adversaire. [[Shaʾul-de-Tarsos|Shāʾūl]] répond en parlant de « la voie », « *qu'ils appellent un parti* » (*Actes* 24:14).
+À [[Kaisareia-au-bord-de-la-mer|Kaisareia]], un orateur, [[Tertullos]], accuse [[Shaʾul-de-Tarsos|Shāʾūl]] devant le gouverneur [[Felix|Fēlix]]. Il le dit fauteur de troubles chez tous les [[Ioudaioi|Yəhūdīm]], et « prōtostatēs *du parti des* Nazōraioi » (*Actes* 24:5). Le mot vient donc de l'adversaire. [[Shaʾul-de-Tarsos|Shāʾūl]] répond en parlant de « la Voie », « *qu'ils appellent un parti* » (*Actes* 24:14).
 
 ## D'où nous le savons
 

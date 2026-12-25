@@ -4,7 +4,7 @@
 
 *DOU-lè* — on appuie sur *DOU*.
 
-- *ou* : comme dans « loup ».
+- *ou* : comme dans « loup ».
 
 ## Ce que le mot dit
 
@@ -12,7 +12,7 @@
 
 Elle reprend le mot dans son chant : **ʾĔlohīm** « *a regardé l'abaissement de sa* doulēs » (*Luc* 1:48). Une autre femme avait parlé ainsi. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], sans enfant, demande à **YHWH** de voir la misère de « *ta servante* » (*1 Samuel* 1:11) ; l'hébreu dit *ʾāmāh*.
 
-La Septante, la traduction grecque de la Bible hébraïque, prend *doulē* pour *shifḥāh* quatre fois et pour *ʾāmāh* trois fois. C'est peu, mais ce sont les deux noms hébreux de la servante.
+La Septante, la traduction grecque de la Bible hébraïque, n'offre que quelques emplois comparés : *doulē* y rend quatre fois *shifḥāh* et trois fois *ʾāmāh*. C'est peu, mais ce sont les deux noms hébreux de la servante.
 
 Au jour où la **Řūaḥ** est répandue, [[Kefaʾ|Kéfāʾ]] cite [[Yoʾel|Yōʾél]] : « *sur mes esclaves et sur mes* doulas » (*Actes* 2:18). L'hébreu disait « les servantes », sans « mes » (*Joël* 3:2).
 

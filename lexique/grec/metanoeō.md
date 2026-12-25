@@ -10,7 +10,7 @@
 
 On a jugé, on a choisi, et l'on comprend ensuite qu'il fallait faire autrement. Le grec a un verbe pour cela : (*metanoeō* / μετανοέω), « penser après ». Il l'oppose à *pronoeō*, « penser avant », prévoir. De là viennent les autres sens : changer d'avis, regretter.
 
-La Septante, la traduction grecque de la Bible hébraïque, le prend trois fois pour l'hébreu *nāḥam*. C'est peu. Mais dans ces trois versets, c'est **YHWH** qui revient sur une décision, ou qui n'y revient pas (*Amos* 7:3 et 7:6, *1 Samuel* 15:29).
+La Septante, la traduction grecque de la Bible hébraïque, le met plusieurs fois pour l'hébreu *nāḥam*. C'est le plus souvent **YHWH** qui revient alors sur une décision, ou qui n'y revient pas (*Amos* 7:3 et 7:6, *Jonas* 3:10, *1 Samuel* 15:29).
 
 ### Un ordre
 

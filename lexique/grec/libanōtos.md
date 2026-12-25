@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un **malʾākh** se tient près de l'autel, « *ayant un* libanōton *d'or* » (*Apocalypse* 8:3). On lui donne beaucoup de parfums à brûler, avec les prières de tous les **qādōsh**.
+Un **malʾākh** se tient près de l'autel, « *ayant un* libanōton *d'or* » (*Apocalypse* 8:3). On lui donne beaucoup de parfums à brûler, avec les prières de tous les **qədōshīm**.
 
 Chez les auteurs grecs, le (*libanōtos* / λιβανωτός) est la résine elle-même, l'encens en grains qu'on brûle aux sacrifices. Le mot vient de *libanos*, l'arbre à encens. ==Ici, le nom du contenu est passé au récipient== : c'est l'encensoir. Le verset le montre, puisque l'objet est en or et qu'on va le remplir. Des inscriptions grecques emploient aussi cette forme pour l'encensoir.
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-« *Et je m'étonnai, en la voyant, d'un grand* thauma » (*Apocalypse* 17:6). Celui qui parle voit une femme ivre du sang des **qādōsh**. Le **malʾākh** lui demande aussitôt pourquoi il s'étonne.
+« *Et je m'étonnai, en la voyant, d'un grand* thauma » (*Apocalypse* 17:6). Celui qui parle voit une femme ivre du sang des **qədōshīm**. Le **malʾākh** lui demande aussitôt pourquoi il s'étonne.
 
 (*thauma* / θαῦμα) a deux faces : la chose qui étonne, et l'étonnement qu'elle cause. Les Grecs le disaient d'un géant ou d'un héros. Au pluriel, c'étaient aussi les marionnettes et les tours des bateleurs.
 

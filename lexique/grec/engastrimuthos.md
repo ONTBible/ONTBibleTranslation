@@ -20,9 +20,9 @@ C'est ce mot que la Septante met sur l'*ʾōv* (אוֹב). [[Shaʾul-fils-de-Qis
 
 ### Ce que l'hébreu nomme : un creux
 
-D'où vient *ʾōv* ? On ne le sait pas avec certitude. Les uns partent de ==l'outre==, le récipient de peau ; d'autres d'un mot hittite pour ==la fosse== d'où l'on faisait monter les morts ; d'autres encore du mort lui-même, « celui qui revient ».
+D'où vient *ʾōv* ? On ne le sait pas avec certitude. Les uns partent de ==l'outre==, le récipient de peau ; d'autres d'un mot hittite pour ==la fosse== d'où l'on faisait monter les morts ; d'autres encore du mort lui-même, « celui qui revient ».
 
-Un verset, en tout cas, écrit *ʾovōth* pour des outres, sans aucun rapport avec les morts. ʾĔlīhūʾ, plein de paroles qui le pressent, dit : « *voici, mon ventre est comme un vin qu'on n'a pas ouvert ; comme des* ʾovoth *neuves, il va éclater* » (*hinnéh vitnī kə-yayin loʾ yippāthéaḥ kə-ʾovōth ḥădāshīm yibbāqéaʿ* / הִנֵּה בִטְנִי כְּיַיִן לֹא יִפָּתֵחַ כְּאֹבוֹת חֲדָשִׁים יִבָּקֵעַ), *Job* 32:19. ==Le ventre et l'outre, et une parole dedans.==
+Un verset, en tout cas, écrit *ʾovōth* pour des outres, sans aucun rapport avec les morts. ʾĔlīhūʾ, plein de paroles qui le pressent, dit : « *voici, mon ventre est comme un vin qu'on n'a pas ouvert ; comme des* ʾovōth *neuves, il va éclater* » (*hinnéh vitnī kə-yayin loʾ yippāthéaḥ kə-ʾovōth ḥădāshīm yibbāqéaʿ* / הִנֵּה בִטְנִי כְּיַיִן לֹא יִפָּתֵחַ כְּאֹבוֹת חֲדָשִׁים יִבָּקֵעַ), *Job* 32:19. ==Le ventre et l'outre, et une parole dedans.==
 
 Le **nāvīʾ** fait entendre la voix de l'*ʾōv* : « *ta voix sera, depuis l'**ʾèřèts**, comme un* ʾōv, *et depuis la poussière ta parole pépiera* » (*wə-hāyāh kə-ʾōv mé-ʾèřèts qōlékh* / וְהָיָה כְּאוֹב מֵאֶרֶץ קוֹלֵךְ), *Ésaïe* 29:4. Ceux qui le consultent « *pépient et murmurent* », *Ésaïe* 8:19. ==L'hébreu entend une voix qui monte d'un creux== ; le grec la loge dans le ventre de celui qui parle.
 

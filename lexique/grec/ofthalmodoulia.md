@@ -5,13 +5,13 @@
 *of-thal-mo-dou-LI-a* — on appuie sur *LI*.
 
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
-- *ou* : comme dans « loup ».
+- *ou* : comme dans « loup ».
 
 ## Ce que le mot dit
 
 L'(*ofthalmodoulia* / ὀφθαλμοδουλία) réunit deux mots, « œil » et « service ». C'est ==un service pour l'œil== : on travaille pour être vu du maître. Abbott-Smith ne connaît le mot nulle part ailleurs que dans ces deux lettres.
 
-Toutes deux disent aux serviteurs comment obéir à leurs maîtres : « *non pas selon* l'ofthalmodoulian, *comme des gens qui veulent plaire aux hommes, mais comme des serviteurs de l'Oint, en faisant la volonté* d'**ʾĔlohīm** » (*Éphésiens* 6:6). L'autre lettre met le mot au pluriel et lui oppose la « *simplicité de* **lév** » (*Colossiens* 3:22).
+Toutes deux disent aux esclaves comment obéir à leurs maîtres : « *non pas selon* l'ofthalmodoulian, *comme des gens qui veulent plaire aux hommes, mais comme des esclaves de l'Oint, en faisant la volonté* d'**ʾĔlohīm** » (*Éphésiens* 6:6). L'autre lettre met le mot au pluriel et lui oppose la « *simplicité de* **lév** » (*Colossiens* 3:22).
 
 Elle continue ainsi : « *Quoi que vous fassiez, travaillez-y du fond de la* **nèfèsh**, *comme pour le Seigneur et non pour des hommes* » (*Colossiens* 3:23).
 

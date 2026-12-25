@@ -14,7 +14,7 @@
 
 L'hébreu dessous est presque toujours (*ʿăvodāh* / עֲבֹדָה | *leitourgia* / λειτουργία), le travail, le service : 17 fois sur 18 dans la Septante, la traduction grecque de la Bible hébraïque. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], **kohén**, rentre chez lui « *quand furent accomplis les jours de sa* leitourgias » (*Luc* 1:23). ==C'est un tour de service, avec un début et une fin.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] appelle ainsi une collecte pour les **qādōsh** dans le besoin (*2 Corinthiens* 9:12). Il envisage aussi d'être lui-même versé, comme une boisson d'offrande, « *sur l'offrande et la* leitourgia *de votre confiance* » (*Philippiens* 2:17).
+[[Shaʾul-de-Tarsos|Shāʾūl]] appelle ainsi une collecte pour les **qədōshīm** dans le besoin (*2 Corinthiens* 9:12). Il envisage aussi d'être lui-même versé, comme une boisson d'offrande, « *sur l'offrande et la* leitourgia *de votre confiance* » (*Philippiens* 2:17).
 
 ## D'où nous le savons
 

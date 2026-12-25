@@ -4,7 +4,7 @@
 
 *pro-to-ka-thé-DRI-a* — on appuie sur *DRI*.
 
-- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
+- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
 ## Ce que le mot dit
@@ -13,7 +13,7 @@ Dans un lieu public, tous les sièges ne se valent pas. La (*prōtokathedria* / 
 
 Il paraît quatre fois, et c'est toujours [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui parle, toujours pour un reproche. Aux [[Farisaioi|Pəřūshīm]], il dit : « *Vous aimez la* prōtokathedria *dans les synagogues et les salutations sur les places* » (*Luc* 11:43). Ailleurs, il met ses disciples en garde contre les scribes qui veulent marcher en longues robes et avoir ces sièges (*Luc* 20:46).
 
-Le siège n'est jamais nommé seul. Il va avec le salut qu'on reçoit dehors, ou avec la meilleure place au repas. *Matthieu* donne le lien entre ces choses : « *Toutes leurs œuvres, ils les font pour être regardés par les hommes* » (*Matthieu* 23:5, le verset d'avant).
+Le siège n'est jamais nommé seul. Il va avec le salut qu'on reçoit dehors, ou avec la meilleure place au repas. *Matthieu* donne le lien entre ces choses : « *Toutes leurs œuvres, ils les font pour être regardés par les hommes* » (*Matthieu* 23:5).
 
 ## D'où nous le savons
 

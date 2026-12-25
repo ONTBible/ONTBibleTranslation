@@ -24,7 +24,7 @@ Les *méʿīm*, ce sont les entrailles. Et la compassion, ce sont les *řaḥăm
 
 ### Le ventre qui brûle
 
-Le corpus montre ce que font les *řaḥămīm* quand ils montent. Yōséf, gouverneur en [[Mitsrayim|Mitsřayim]], voit son frère : « *kī nikhməřū řaḥămāw ʾèl ʾāḥīw* », ses *řaḥămīm* s'échauffent pour son frère, et il sort en hâte pleurer dans une chambre (*Genèse* 43:30). Devant [[Shelomoh|Shəlomoh]], la vraie mère renonce à son enfant pour qu'il vive, parce que ses *řaḥămīm* se sont échauffés pour son fils (*1 Rois* 3:26).
+Le corpus montre ce que font les *řaḥămīm* quand ils montent. [[Yosef-fils-de-Yaʿaqov|Yōséf]], gouverneur en [[Mitsrayim|Mitsřayim]], voit son frère : « *kī nikhməřū řaḥămāw ʾèl ʾāḥīw* », ses *řaḥămīm* s'échauffent pour son frère, et il sort en hâte pleurer dans une chambre (*Genèse* 43:30). Devant [[Shelomoh|Shəlomoh]], la vraie mère renonce à son enfant pour qu'il vive, parce que ses *řaḥămīm* se sont échauffés pour son fils (*1 Rois* 3:26).
 
 ==Ce n'est pas un sentiment qu'on éprouve : c'est le corps qui brûle==, et l'acte qui suit.
 

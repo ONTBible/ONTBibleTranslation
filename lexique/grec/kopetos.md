@@ -4,13 +4,13 @@
 
 *ko-pé-TOS* — on appuie sur *TOS*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
 ## Ce que le mot dit
 
 Pour un mort, on se frappe la poitrine et la tête. Ces coups donnent son nom au deuil : le (*kopetos* / κοπετός) vient de *koptō*, frapper.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie six fois en face de l'hébreu, et toujours pour (*mispéd* / מִסְפֵּד | *kopetos* / κοπετός), la lamentation. C'est celle que l'on fait pour [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] au-delà du [[Yarden|Yařdén]] (*Genèse* 50:10).
+La Septante, la traduction grecque de la Bible hébraïque, n'offre que six emplois comparés, et tous rendent (*mispéd* / מִסְפֵּד | *kopetos* / κοπετός), la lamentation. C'est celle que l'on fait pour [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] au-delà du [[Yarden|Yařdén]] (*Genèse* 50:10).
 
 [[Stefanos]] vient d'être tué. Des hommes pieux l'emportent, « *et ils firent sur lui un grand* kopeton » (*Actes* 8:2). Le même jour, une persécution disperse le **qāhāl**.
 

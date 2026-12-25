@@ -16,7 +16,7 @@
 
 Dix-sept des vingt-huit emplois sont dans l'Apocalypse. Une promesse y revient de lettre en lettre : « *Au* vainqueur *je donnerai à manger de l'arbre de la vie* » (*Apocalypse* 2:7). Le grec dit plus exactement « à celui qui vainc », au présent.
 
-Puis un ancien annonce qu'un lion « a vaincu » (*Apocalypse* 5:5). Celui qui raconte regarde, et il voit un agneau comme égorgé. Plus loin, c'est la bête qui reçoit de vaincre les **qādōsh** (*Apocalypse* 13:7). ==Le même verbe sert aux deux camps.==
+Puis un ancien annonce qu'un lion « a vaincu » (*Apocalypse* 5:5). Celui qui raconte regarde, et il voit un agneau comme égorgé. Plus loin, c'est la bête qui reçoit de vaincre les **qədōshīm** (*Apocalypse* 13:7). ==Le même verbe sert aux deux camps.==
 
 ### C'est déjà fait
 

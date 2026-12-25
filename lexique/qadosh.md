@@ -47,6 +47,10 @@ Un chapitre plus loin, le texte s'explique lui-même : « *Je vous ai séparés
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קָדוֹשׁ : sacré, saint ; Dieu, comme séparé et élevé ; puis les lieux, les personnes, les jours. À la racine : peut-être, à l'origine, l'idée de séparer.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la racine קדשׁ : le premier sens est « probablement » séparer.
 
+## Formes
+
+qədōshīm
+
 ## Source
 
 6918 · קָדוֹשׁ

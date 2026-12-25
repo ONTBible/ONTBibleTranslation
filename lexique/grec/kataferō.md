@@ -16,7 +16,7 @@
 
 Les deux autres emplois visent des accusés. Des [[Ioudaioi|Yəhūdīm]] entourent [[Shaʾul-de-Tarsos|Shāʾūl]], « kataferontes *des accusations nombreuses et lourdes* » qu'ils ne peuvent prouver (*Actes* 25:7). Le grec dit de même qu'on abat une pioche ou un marteau.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] raconte enfin ce qu'il faisait avant, à [[Yerushalayim|Yəřūshālayim]], quand on mettait à mort des **qādōsh** : « katēnenka *un vote* », j'apportais ma voix (*Actes* 26:10).
+[[Shaʾul-de-Tarsos|Shāʾūl]] raconte enfin ce qu'il faisait avant, à [[Yerushalayim|Yəřūshālayim]], quand on mettait à mort des **qədōshīm** : « katēnenka *un vote* », j'apportais ma voix (*Actes* 26:10).
 
 ## D'où nous le savons
 

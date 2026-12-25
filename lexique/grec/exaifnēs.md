@@ -4,13 +4,13 @@
 
 *é-XAÏF-nès* — on appuie sur *XAÏF*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
 ## Ce que le mot dit
 
 Des bergers écoutent un **malʾākh**, « *et* exaifnēs *il y eut avec le* **malʾākh** *une multitude de l'armée des* **shāmayim** » (*Luc* 2:13). (*exaifnēs* / ἐξαίφνης) veut dire « soudain ». ==Rien ne prévient.==
 
-*Eutheōs*, « aussitôt », attache un fait à celui d'avant. *Exaifnēs* le détache. Ainsi la lumière sur la route de [[Dammeseq|Dammèsèq]] : elle enveloppe [[Shaʾul-de-Tarsos|Shāʾūl]] *exaifnēs*, dans le récit (*Actes* 9:3) et quand il raconte lui-même (*Actes* 22:6). Un père dit aussi de la **řūaḥ** qui saisit son fils : « exaifnēs *il crie* » (*Luc* 9:39).
+*Eutheōs*, « aussitôt », attache un fait à celui d'avant. *Exaifnēs* le détache. Ainsi la lumière sur la route de [[Dammeseq|Dammèsèq]] : elle enveloppe [[Shaʾul-de-Tarsos|Shāʾūl]] *exaifnēs*, dans le récit (*Actes* 9:3) et quand il raconte lui-même (*Actes* 22:6). Un père dit aussi qu'une **řūaḥ** saisit son fils, et qu'« exaifnēs » on entend crier (*Luc* 9:39) : le grec ne dit pas si c'est la **řūaḥ** ou l'enfant.
 
 Dans la parabole du portier, les serviteurs doivent veiller, car le maître de la maison viendra à une heure inconnue : « *qu'en venant* exaifnēs *il ne vous trouve pas endormis* » (*Marc* 13:36).
 

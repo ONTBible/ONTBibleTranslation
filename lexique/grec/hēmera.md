@@ -5,13 +5,13 @@
 *hè-MÉ-ra* — on appuie sur *MÉ*.
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
-- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
+- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 
 ## Ce que le mot dit
 
 ### La clarté, ou les vingt-quatre heures
 
-« *N'y a-t-il pas douze heures dans* l'hēmera *?* » demande [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 11:9). C'est le jour clair, le contraire de la nuit, celui où l'on marche sans trébucher. Mais quand il reste à [[Kefar-Naḥum|Kəfař-Naḥūm]] « *pas beaucoup* d'hēmeras » (*Jean* 2:12), on compte des jours entiers, nuits comprises. Comme notre « jour », (*hēmera* / ἡμέρα) dit les deux.
+« *N'y a-t-il pas douze heures dans* l'hēmera *?* » demande [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 11:9). C'est le jour clair, le contraire de la nuit, celui où l'on marche sans trébucher. Mais quand il reste avec les siens à [[Kefar-Naḥum|Kəfař-Naḥūm]] « *pas beaucoup* d'hēmeras » (*Jean* 2:12), on compte des jours entiers, nuits comprises. Comme notre « jour », (*hēmera* / ἡμέρα) dit les deux.
 
 L'hébreu fait de même, et dès le début. **ʾĔlohīm** appelle la lumière *yōm*, puis vient un soir, puis un matin, et l'ensemble est encore un *yōm* (*Genèse* 1:5). La Septante, la traduction grecque de la Bible hébraïque, garde ce mot avec constance : (*yōm* / יוֹם | *hēmera* / ἡμέρα), 1 714 fois sur 1 803 emplois comparés.
 

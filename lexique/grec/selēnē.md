@@ -4,13 +4,13 @@
 
 *sé-LÈ-nè* — on appuie sur *LÈ*.
 
-- *s* : toujours celui de « sac ».
+- *s* : toujours celui de « sac ».
 
 ## Ce que le mot dit
 
 La lune. Son nom grec, (*selēnē* / σελήνη), est parent de *selas*, l'éclat. Il compte aussi les mois, puisque la lune les mesure. Et c'est une déesse : Selēnē.
 
-La Septante l'emploie pour les deux noms hébreux de la lune, dix fois *yāřéaḥ* (יָרֵחַ) et deux fois *ləvānāh*.
+La Septante l'emploie pour les deux noms hébreux de la lune : dans les passages comparés, dix fois *yāřéaḥ* (יָרֵחַ) et deux fois *ləvānāh*.
 
 Dans le Nouveau Testament, la *selēnē* est une lumière qui peut manquer. « *La* selēnē *ne donnera pas sa clarté* » (*Matthieu* 24:29). [[Kefaʾ|Kéfāʾ]] cite [[Yoʾel|Yōʾél]] : elle sera changée en sang, avant que vienne le jour de **YHWH** (*Actes* 2:20). La ville de l'Apocalypse n'en a plus besoin : la **Kāvōd** d'**ʾĔlohīm** l'éclaire (*Apocalypse* 21:23).
 

@@ -16,7 +16,7 @@ Au bord du lac, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigne depuis une barque. �
 
 ### Arrêter quelque chose
 
-Dans ces phrases, celui qui agit s'arrête lui-même. Une seule fois, le verbe a un objet : « *qu'il* pausatō *sa langue loin du mal* » (*1 Pierre* 3:10). La lettre reprend un psaume. L'hébreu y dit autre chose : « *Garde ta langue du* **řaʿ** » (*Psaumes* 34:14).
+Dans ces phrases, celui qui agit s'arrête lui-même. Une seule fois, le verbe a un objet : « *qu'il* pausatō *sa langue loin du mal* » (*1 Pierre* 3:10). La lettre reprend un psaume. L'hébreu y dit autre chose : « *Garde ta langue du* **řaʿ** » (*Psaumes* 34:14 (34:13)).
 
 La Septante, la traduction grecque de la Bible hébraïque, partage ce verbe entre plusieurs mots hébreux. Aucun ne domine.
 

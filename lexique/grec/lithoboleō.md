@@ -12,7 +12,7 @@ On fait sortir [[Stefanos]] de la ville, et « *ils* elithoboloun » (*Actes* 
 
 ### Une peine dite en deux mots
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour deux verbes hébreux, six fois chacun : (*sāqal* / סָקַל | *lithoboleō* / λιθοβολέω) et *řāgam*. Tous deux veulent dire « lapider ». La lettre aux Hébreux rappelle ainsi l'interdit du [[Sinai|Sīnay]] : « *Même si une bête touche la montagne, elle* lithobolēthēsetai » (*Hébreux* 12:20). L'ordre vient d'*Exode* 19:13, où l'hébreu a *sāqal*.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour deux verbes hébreux, six fois chacun dans les passages comparés : (*sāqal* / סָקַל | *lithoboleō* / λιθοβολέω) et *řāgam*. Tous deux veulent dire « lapider ». La lettre aux Hébreux rappelle ainsi l'interdit du [[Sinai|Sīnay]] : « *Même si une bête touche la montagne, elle* lithobolēthēsetai » (*Hébreux* 12:20). L'ordre vient d'*Exode* 19:13, où l'hébreu a *sāqal*.
 
 ### Ceux qu'on envoie
 

@@ -4,7 +4,7 @@
 
 *aou-TO-ma-tos* — on appuie sur *TO*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
 ## Ce que le mot dit
 
@@ -14,7 +14,7 @@ Dans les vieux poèmes grecs, les portes de l'Olympe s'ouvrent seules, et les tr
 
 [[Kefaʾ|Kéfāʾ]] sort de prison derrière un **malʾākh**. Ils arrivent à la porte de fer qui mène à la ville, « *et elle s'ouvrit à eux,* automatē » (*Actes* 12:10).
 
-L'autre emploi est plus calme. Un homme a jeté la semence. Il dort, il se lève, et il ne sait pas comment elle pousse. « Automatē, *la terre porte du fruit : d'abord l'herbe, puis l'épi, puis plein de blé dans l'épi* » (*Marc* 4:28). « Automatique » ferait penser à une machine. ==Ici, c'est la terre qui travaille.==
+L'autre emploi est plus calme. Un homme a jeté la semence. Il dort, il se lève, et il ne sait pas comment elle pousse. « Automatē, *la terre porte du fruit : d'abord l'herbe, puis l'épi, puis le blé plein dans l'épi* » (*Marc* 4:28). « Automatique » ferait penser à une machine. ==Ici, c'est la terre qui travaille.==
 
 La Septante, la traduction grecque de la Bible hébraïque, emploie rarement ce mot : deux emplois seulement ont pu être comparés. Les deux fois, l'hébreu a (*sāfīaḥ* / סָפִיחַ), ce qui repousse tout seul après la récolte (*Lévitique* 25:11 ; *2 Rois* 19:29).
 

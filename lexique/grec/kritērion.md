@@ -13,7 +13,7 @@ Il faut une règle pour mesurer, une épreuve pour savoir si une chose est vraie
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] parle des riches : « *ne vous traînent-ils pas, eux, devant les* kritēria *?* » (*Jacques* 2:6).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] reproche aux Corinthiens de porter leurs litiges devant d'autres que les **qādōsh**. « *Si c'est par vous que le monde est jugé, êtes-vous indignes des plus petits* kritēriōn *?* » (*1 Corinthiens* 6:2). Certains comprennent « tribunaux », d'autres « affaires à juger ». La même hésitation revient deux versets plus loin, avec les *kritēria* de la vie courante (*1 Corinthiens* 6:4).
+[[Shaʾul-de-Tarsos|Shāʾūl]] reproche aux Corinthiens de porter leurs litiges devant d'autres que les **qədōshīm**. « *Si c'est par vous que le monde est jugé, êtes-vous indignes des plus petits* kritēriōn *?* » (*1 Corinthiens* 6:2). Certains comprennent « tribunaux », d'autres « affaires à juger ». La même hésitation revient deux versets plus loin, avec les *kritēria* de la vie courante (*1 Corinthiens* 6:4).
 
 ## D'où nous le savons
 

@@ -18,7 +18,7 @@ Le sommeil et la mort se confondent aussi dans les mots. [[Yeshuaʿ-de-Natsrat|Y
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] en fait une image du temps : « *c'est déjà l'heure pour vous d'être réveillés de l'*hupnos » (*Romains* 13:11). La nuit, écrit-il ensuite, est avancée.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie quelques fois pour le sommeil, et deux fois pour le rêve.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie souvent pour le sommeil, et quelquefois pour le rêve.
 
 ## D'où nous le savons
 

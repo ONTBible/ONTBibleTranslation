@@ -12,7 +12,7 @@
 
 « L'an dernier » se dit en grec d'un seul petit mot, (*perusi* / πέρυσι). Le *n* final s'ajoute devant une voyelle. On retrouve ce mot dans des langues parentes, en sanskrit et en arménien, avec le même sens. On l'a aussi tiré du nom grec *peras*.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit deux fois, dans la même affaire : une collecte destinée aux **qādōsh**. Les Corinthiens ont commencé « *depuis* perusi », non seulement à la faire mais aussi à la vouloir (*2 Corinthiens* 8:10). Il leur demande maintenant de la terminer.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit deux fois, dans la même affaire : une collecte destinée aux **qədōshīm**. Les Corinthiens ont commencé « *depuis* perusi », non seulement à la faire mais aussi à la vouloir (*2 Corinthiens* 8:10). Il leur demande maintenant de la terminer.
 
 Un peu plus loin, on apprend qu'il s'est servi d'eux comme exemple. Il s'est vanté auprès des gens de [[Makedonia]] que l'[[Akhaia]] « *est prête depuis* perusi », et leur ardeur a entraîné la plupart (*2 Corinthiens* 9:2). Il envoie donc des frères devant lui, pour que ce soit vrai à son arrivée.
 

@@ -36,9 +36,9 @@ Ce verbe n'a pas voyagé seul. Le nom *doxa* rend la **kāvōd** : *mèlèkh ha-
 
 ### Un accompli pour ce qui vient
 
-Une phrase de [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie à un temps qui étonne : *hous de edikaiōsen, toutous kai edoxasen*, *Romains* 8:30, « *ceux qu'il a déclarés* **tsaddīqīm**, *il les a aussi glorifiés* ». Le verbe est à l'aoriste, le temps grec du ==fait accompli==. Pourtant, quelques versets plus haut, cette **kāvōd** « *va être dévoilée* » (8:18).
+Une phrase de [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie à un temps qui étonne : *hous de edikaiōsen, toutous kai edoxasen*, *Romains* 8:30, « *ceux qu'il a déclarés* **tsaddīqīm**, *il les a aussi glorifiés* ». Le verbe est à l'aoriste, le temps grec du ==fait accompli==. Pourtant, quelques versets plus haut, cette **kāvōd** « *va être dévoilée* » (*Romains* 8:18).
 
-L'hébreu connaît une tournure semblable. Il emploie l'accompli pour ce qui est résolu et n'a pas encore paru : « *le peuple qui marche dans la ténèbre ==a vu== une grande lumière* » (*hā-ʿām ha-holəkhīm ba-ḥoshèkh řāʾū ʾōř gādōl* / הָעָם הַהֹלְכִים בַּחֹשֶׁךְ רָאוּ אוֹר גָּדוֹל), *Ésaïe* 9:1 (9:2). Shāʾūl y pensait-il ? Rien ne le dit.
+L'hébreu connaît une tournure semblable. Il emploie l'accompli pour ce qui est résolu et n'a pas encore paru : « *le peuple qui marche dans la ténèbre ==a vu== une grande lumière* » (*hā-ʿām ha-holəkhīm ba-ḥoshèkh řāʾū ʾōř gādōl* / הָעָם הַהֹלְכִים בַּחֹשֶׁךְ רָאוּ אוֹר גָּדוֹל), *Ésaïe* 9:1 (9:2). Shāʾūl y pensait-il ? Rien ne le dit.
 
 ## D'où nous le savons
 

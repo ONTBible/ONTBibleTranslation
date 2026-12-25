@@ -15,7 +15,7 @@ Fait de lin fin, tissé dans la fibre qu'on nomme *bussos* : tel est le sens de 
 
 Les cinq emplois sont dans l'*Apocalypse*, et ==deux femmes en sont vêtues==. La première est [[Bavel|Bāvèl]], « *la grande ville, celle qui était vêtue de* bussinon, *de pourpre et d'écarlate* » (*Apocalypse* 18:16). Le tissu est aussi dans la cargaison que ses marchands ne vendent plus (*Apocalypse* 18:12).
 
-La seconde est la femme de l'agneau : « *il lui a été donné de se vêtir de* bussinon *éclatant et pur* » (*Apocalypse* 19:8). Le verset dit ce qu'est cette étoffe : les actes justes des **qādōsh**. Les armées du **shāmayim** la portent aussi, blanche, sur des chevaux blancs (*Apocalypse* 19:14).
+La seconde est la femme de l'agneau : « *il lui a été donné de se vêtir de* bussinon *éclatant et pur* » (*Apocalypse* 19:8). Le verset dit ce qu'est cette étoffe : les actes justes des **qədōshīm**. Les armées du **shāmayim** la portent aussi, blanche, sur des chevaux blancs (*Apocalypse* 19:14).
 
 ## D'où nous le savons
 

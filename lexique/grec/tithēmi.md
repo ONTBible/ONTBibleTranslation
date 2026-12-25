@@ -18,7 +18,7 @@ On pose ainsi un fondement (*1 Corinthiens* 3:10), ou un mort dans son tombeau (
 
 Poser, c'est aussi se défaire de ce qu'on porte. Au dernier repas, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se lève, « tithēsin *ses vêtements* » et prend un linge (*Jean* 13:4).
 
-Le même récit emploie ce verbe pour une vie. « *Personne ne me l'enlève, mais moi, je la* tithēmi *de moi-même* » (*Jean* 10:18) : il parle de sa **nèfèsh**.
+Le même livre emploie ce verbe pour une vie. « *Personne ne me l'enlève, mais moi, je la* tithēmi *de moi-même* » (*Jean* 10:18) : il parle de sa **nèfèsh**.
 
 ### Mettre dans son **lév**
 

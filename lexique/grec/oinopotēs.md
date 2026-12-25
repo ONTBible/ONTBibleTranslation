@@ -4,13 +4,13 @@
 
 *oï-no-PO-tès* — on appuie sur *PO*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
 ## Ce que le mot dit
 
 Un buveur de vin : (*oinopotēs* / οἰνοπότης) joint *oinos*, le vin, et *potēs*, celui qui boit. Les deux fois, ici, c'est un reproche.
 
-Elle vise [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et c'est lui qui la répète. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] ne mangeait ni ne buvait, et l'on a dit : il a un *daimonion*. Le fils de l'homme mange et boit, et l'on dit : « *Voilà un homme glouton et* oinopotēs, *ami des collecteurs de taxes et de ceux qui manquent la cible* » (*Matthieu* 11:19). *Luc* 7:34 a presque la même parole.
+La parole vise [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et c'est lui qui la répète. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] ne mangeait ni ne buvait, et l'on a dit : il a un *daimonion*. Le fils de l'homme mange et boit, et l'on dit : « *Voilà un homme glouton et* oinopotēs, *ami des collecteurs de taxes et de ceux qui manquent la cible* » (*Matthieu* 11:19). *Luc* 7:34 a presque la même parole.
 
 ==Les deux hommes font le contraire l'un de l'autre, et on leur en veut à tous deux.==
 

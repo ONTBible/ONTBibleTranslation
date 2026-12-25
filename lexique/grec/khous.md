@@ -30,7 +30,7 @@ Qohèlèth, lui, garde la boucle en grec. « *Tout était du* ʿāfāř, *et to
 
 ### Le geste du deuil
 
-Quand [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] apprend la défaite d'ʿAy, il déchire ses vêtements, tombe face contre terre devant l'arche, et les anciens avec lui « *firent monter de* l'ʿāfāř *sur leur tête* » (*wa-yaʿălū ʿāfāř ʿal řoʾshām* / וַיַּעֲלוּ עָפָר עַל רֹאשָׁם), *Josué* 7:6. La Septante y écrit *khous*. ==Le geste de l'Apocalypse est celui-là==, avec le même mot grec.
+Quand [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] apprend la défaite d'ʿAy, il déchire ses vêtements, tombe face contre terre devant le coffre de **YHWH**, et les anciens avec lui « *firent monter de* l'ʿāfāř *sur leur tête* » (*wa-yaʿălū ʿāfāř ʿal řoʾshām* / וַיַּעֲלוּ עָפָר עַל רֹאשָׁם), *Josué* 7:6. La Septante y écrit *khous*. ==Le geste de l'Apocalypse est celui-là==, avec le même mot grec.
 
 ### D'où vient khoikos
 

@@ -4,7 +4,7 @@
 
 *TIS* — une seule syllabe.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
 ## Ce que le mot dit
 
@@ -16,11 +16,11 @@ Seul, il veut dire « quelqu'un ». Au neutre, la forme des choses, *ti* veut 
 
 ### Un mot qui s'appuie
 
-*Tis* ne porte pas d'accent à lui, d'ordinaire : il se prononce collé au mot qui précède. Les grammairiens l'appellent *enclitique*, « qui s'appuie ». C'est ce qui le distingue à l'écrit de τίς, « qui ? », le même mot chargé d'une question.
+*Tis* ne porte pas d'accent à lui, d'ordinaire : il se prononce collé au mot qui précède. Les grammairiens l'appellent *enclitique*, « qui s'appuie ». C'est ce qui le distingue à l'écrit de τίς, « qui ? », le même mot chargé d'une question.
 
 ### L'hébreu dit « un homme »
 
-La Septante, la traduction grecque de la Bible hébraïque, n'offre que 56 emplois comparés, peu pour un mot si courant. Le plus souvent, 25 fois, l'hébreu a (**ʾīsh** / אִישׁ | *tis* / τις). ==Pour dire « quelqu'un », l'hébreu peut dire « un **ʾīsh** ».== Mais ce mot reçoit presque toujours un autre nom en grec : *tis* n'en est qu'un rendu rare.
+La Septante, la traduction grecque de la Bible hébraïque, n'offre que 56 emplois comparés, peu pour un mot si courant. Le plus souvent, 25 fois, l'hébreu a (**ʾīsh** / אִישׁ | *tis* / τις). ==Pour dire « quelqu'un », l'hébreu peut dire « un **ʾīsh** ».== Mais ce mot reçoit presque toujours un autre mot en grec : *tis* n'en est qu'un rendu rare.
 
 ### Ce qu'on laisse dans le vague
 

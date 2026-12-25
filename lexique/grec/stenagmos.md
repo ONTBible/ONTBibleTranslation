@@ -30,7 +30,7 @@ Le verbe est **nāḥam** : être saisi au fond des entrailles, et reconsidérer
 
 ### Stefanos et le buisson
 
-Devant le Sanhedrin, Stefanos raconte l'appel de [[Mosheh|Moshèh]] : « *j'ai vu la misère de mon peuple… et j'ai entendu leur* stenagmos », *Actes* 7:34. Or l'hébreu du buisson dit autre chose : *ʾèth-tsaʿăqāthām shāmaʿtī*, « *leur cri, je l'ai entendu* », *Exode* 3:7. La Septante du buisson dit « cri », elle aussi. Le mot de Stefanos est celui de la scène d'avant, *Exode* 2:24 : non le cri, mais le gémissement. ==Il raconte les deux scènes d'un seul souffle==, et l'hébreu les tient distinctes.
+Devant le Sanhedrin, [[Stefanos]] raconte l'appel de [[Mosheh|Moshèh]] : « *j'ai vu la misère de mon peuple… et j'ai entendu leur* stenagmos », *Actes* 7:34. Or l'hébreu du buisson dit autre chose : *ʾèth-tsaʿăqāthām shāmaʿtī*, « *leur cri, je l'ai entendu* », *Exode* 3:7. La Septante du buisson dit « cri », elle aussi. Le mot de Stefanos est celui de la scène d'avant, *Exode* 2:24 : non le cri, mais le gémissement. ==Il raconte les deux scènes d'un seul souffle==, et l'hébreu les tient distinctes.
 
 ### Un gémissement sans paroles
 
