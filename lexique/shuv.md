@@ -53,7 +53,7 @@ Un visiteur annonce un fils à [[ʾAvraham|ʾAvřāhām]] : *shōv ʾāshūv*, �
 
 ## Formes
 
-shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · yatsoʾ wa-shuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
+shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
 
 ## Source
 
