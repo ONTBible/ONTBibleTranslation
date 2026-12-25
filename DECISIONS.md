@@ -18,7 +18,6 @@ désigné, et cet index n'en est qu'une table.*
 | `SYNCHRONISATION.md` | 8486 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
 | `context/controle-artefact-grammaire.md` | 56 | À trancher par l'auteur. L'argument pour `ph` : il montre que la lettre est |
 | `corpus-order.md` | 212 | …e survit qu'en guèze. | fichier À confirmer par l'auteur |
-| `corpus-order.md` | 217 | … son hébreu est perdu. | témoin À confirmer par l'auteur |
 | `passages/2-septembre-2026-le-pipeline-d-un-arbre-perime-rend-un-rappo-03.md` | 20 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
 | `passages/la-gemination-s-ecrit-quand-elle-separe-yamim-les-jours-yamm-02.md` | 41 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
 | `passages/le-het-se-rend-h-partout-finale-comprise-02.md` | 11 | À trancher par l'auteur ; |
@@ -246,7 +245,7 @@ se découvre pas le jour où l'ordre de lecture changera.
 - *Igeret ha-Ivrim* — Lettre aux Hébreux
 - *Maḥazeh Yohanan* — Apocalypse
 
-## Les 425 leçons du journal
+## Les 428 leçons du journal
 
 *Dans `SYNCHRONISATION.md`, et portées à l'identique dans les trois dépôts.*
 
@@ -674,6 +673,9 @@ se découvre pas le jour où l'ordre de lecture changera.
 - Ce que ça change pour les voisins
 - Ce que ça change pour les voisins
 - Ce que ça change pour les voisins
+- Ce que ça change pour les voisins
+- Pourquoi l'émission des droits ne change pas encore
+- L'ordre
 - Ce que ça change pour les voisins
 
 ---

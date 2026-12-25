@@ -718,11 +718,11 @@
       },
       "attribution": "Vulgata Clementina (1592), domaine public ; transcription de Wikisource latin.",
       "perimetre": "chapitres 3-14 seulement. Les ch. 1-2 et 15-16 sont des additions chrétiennes hellénisées, écartées par le critère d'inclusion de l'ONT.",
-      "numerotation": "moderne, celle des éditions qui restaurent le fragment (7:1-140). La Clémentine numérote 1-69 sans trou ; la correspondance a été établie et appliquée : 7:1-35 inchangés, clémentine 36-68 décalés de +70 vers 106-138, et le dernier verset clémentin défusionné en 139+140 — il portait deux propositions et faisait 171 signes contre 96 de moyenne. Décalage contrôlé sur quatre ancres (36, 44, 50, 68 → 106, 114, 120, 138). Les versets 36-105 n'existent pas dans ce fichier : ils manquent au témoin latin.",
-      "lacune": "Le fragment de 36 à 105 en numérotation moderne, soit 70 versets, est absent de tout manuscrit latin ordinaire : il en a été retranché au Moyen Âge parce qu'il refusait l'intercession pour les morts. Bensly l'a retrouvé en 1875 dans un manuscrit du IXᵉ siècle d'Amiens qui avait échappé au couteau, mais son édition n'existe qu'en fac-similé et son OCR est illisible. Le syriaque, lui, n'a jamais subi cette censure.",
+      "numerotation": "moderne, celle des éditions qui restaurent le fragment (7:1-140). La Clémentine numérote 1-69 sans trou ; la correspondance a été établie et appliquée : 7:1-35 inchangés, clémentine 36-68 décalés de +70 vers 106-138, et le dernier verset clémentin défusionné en 139+140 — il portait deux propositions et faisait 171 signes contre 96 de moyenne. Décalage contrôlé sur quatre ancres (36, 44, 50, 68 → 106, 114, 120, 138). Le ch. 5 aussi : la Clémentine fusionne 5:55 et 5:56, défusionnés à « Et dixi ». Les versets 36-105 n'existent pas dans ce fichier : ils manquent au témoin latin.",
+      "lacune": "Le fragment de 36 à 105 en numérotation moderne, soit 70 versets, est absent de tout manuscrit latin ordinaire : il en a été retranché au Moyen Âge parce qu'il refusait l'intercession pour les morts. Bensly l'a retrouvé en 1875 dans un manuscrit du IXᵉ siècle d'Amiens qui avait échappé au couteau, mais son édition n'existe qu'en fac-similé et son OCR est illisible. Le syriaque, lui, n'a jamais subi cette censure : le passage se lit dans syr-ocp/, le second témoin de ce livre.",
       "totaux": {
         "livres": 1,
-        "versets": 644,
+        "versets": 645,
         "mots": 10790,
         "chapitres": 12
       },
@@ -730,9 +730,72 @@
         "ChazonEzra": {
           "ont": 42,
           "slug": "chazon-ezra",
-          "versets": 644,
+          "versets": 645,
           "mots": 10790,
           "chapitres": 12
+        }
+      }
+    },
+    "syr-ocp": {
+      "nom": "Le syriaque de l'Ambrosianus — 2 Baruch et 4 Esdras",
+      "langue": "syr",
+      "temoin": "second degré : le syriaque traduit un grec perdu, qui traduisait vraisemblablement un hébreu perdu. Le manuscrit le dit lui-même pour Baruch, dans sa suscription.",
+      "texte": {
+        "oeuvre": "Codex Ambrosianus B 21 inf. (Milan, VIᵉ-VIIᵉ s.), sigle 7a1",
+        "licence": "domaine public"
+      },
+      "saisie": {
+        "oeuvre": "Online Critical Pseudepigrapha — 2Bar-Syr.xml, et la version syriaque de 4Ezra.xml (Andy Chi Kit Wong) ; texte établi avec apparat",
+        "url": "https://github.com/OnlineCriticalPseudepigrapha/Online-Critical-Pseudepigrapha/tree/95da2588e0bf9caaf3dce924ecd55d187c139f49/static/docs",
+        "commit": "95da2588e0bf9caaf3dce924ecd55d187c139f49",
+        "licence": "CC BY 4.0",
+        "permission": "accordée par Ken Penner le 2 septembre 2026, pour l'app et le site de l'ONT (issue #34 de leur dépôt), en nommant 2Bar-Syr.xml"
+      },
+      "analyse": {
+        "champ": null,
+        "oeuvre": null,
+        "licence": "aucune — ce témoin ne porte pas de morphologie",
+        "copyleft": false
+      },
+      "attribution": "Texte syriaque de 2 Baruch et de 4 Esdras, Online Critical Pseudepigrapha (dir. Ken Penner ; 4 Esdras saisi par Andy Chi Kit Wong), CC BY 4.0 ; d'après le Codex Ambrosianus.",
+      "lecon": "le texte établi par l'éditeur (option 0 de chaque unité) ; l'apparat n'est pas importé.",
+      "decoupage": "les versets de l'édition ; les signes d'édition ([.], <…>, †…†, _) tombent au découpage en mots, les mots d'une rubrique restent.",
+      "totaux": {
+        "livres": 2,
+        "versets": 1324,
+        "mots": 19244,
+        "chapitres": 89
+      },
+      "livres": {
+        "ChazonBarukh": {
+          "ont": 43,
+          "slug": "chazon-barukh",
+          "fichier_amont": "2Bar-Syr.xml",
+          "sha256": "dfe78f7281d807c4a174881c63e71ad538bde3853bb2959cfd5dfd1545b4f340",
+          "versets": 611,
+          "mots": 8838,
+          "chapitres": 77,
+          "perimetre": "chapitres 1-77, l'apocalypse. La Lettre de Baruch (78-87), transmise à part, n'est pas dans le fichier amont.",
+          "versets_sans_texte": {
+            "27:8": "le manuscrit n'y porte que des blancs, et l'édition garde le numéro"
+          },
+          "suscription": "ܟܬܒܐ ܕܓܠܝܢܗ ܕܒܪܘܟ ܒܪ ܢܪܝܐ ܀ ܕܡܦܩ ܡܢ ܝܘܢܝܐ ܠܣܘܪܝܝܐ."
+        },
+        "ChazonEzra": {
+          "ont": 42,
+          "slug": "chazon-ezra",
+          "fichier_amont": "4Ezra.xml",
+          "sha256": "cc7cf5787d1764b8a5307164f9f6cb8573429dd76a2cb8873c03fc9a9d5ad9aa",
+          "versets": 713,
+          "mots": 10406,
+          "chapitres": 12,
+          "perimetre": "chapitres 3-14, comme le latin. Les ch. 1-2 et 15-16 sont des additions chrétiennes que l'ONT écarte, et le syriaque ne les porte pas.",
+          "versets_sans_texte": {
+            "14:11": "le syriaque ne porte pas ce verset",
+            "14:12": "le syriaque ne porte pas ce verset"
+          },
+          "numerotation": "moderne, la même que lat-vulgata/. Ramenés : le second 10:4 de l'amont est 10:44 ; 7:139 est défusionné en 139 + 140 à « ܘܐܠܐ ܠܐ ܡܫܬܚܪ » ; 14:11-12 n'existent pas dans le syriaque. Vérifié contre la traduction anglaise de l'OCP.",
+          "lacune_comblee": "7:36-105, que le latin a perdu, est ici."
         }
       }
     }

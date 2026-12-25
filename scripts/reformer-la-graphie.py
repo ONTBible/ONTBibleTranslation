@@ -66,6 +66,9 @@ import unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from vault_trees import DRAFTS, LOCKED  # noqa: E402
+
 VAULT = Path(__file__).resolve().parent.parent
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -1544,7 +1547,7 @@ def scan_inline(s: str, offset: int = 0) -> list[Span]:
 
 def scope_files(vault: Path) -> list[Path]:
     files = []
-    for top in ("locked", "brouillons"):
+    for top in LOCKED + DRAFTS:
         files += sorted((vault / top).rglob("*.md"))
     files += sorted((vault / "lexique").glob("*.md"))
     return files
