@@ -1,4 +1,4 @@
-# mekhri(s)
+# mekhri
 
 ## Prononciation
 
@@ -12,7 +12,7 @@
 
 ### Une borne, et le chemin qui y mène
 
-« *Laissez-les croître ensemble tous les deux* mekhri *la moisson* » (*Matthieu* 13:30). Le blé et l'ivraie ont un temps devant eux, et ce temps a une fin. Le mot (*mekhri(s)* / μέχρι(ς)) dit « jusqu'à ». Devant une voyelle, il prend d'ordinaire un *s*.
+« *Laissez-les croître ensemble tous les deux* mekhri *la moisson* » (*Matthieu* 13:30). Le blé et l'ivraie ont un temps devant eux, et ce temps a une fin. Le mot (*mekhri* / μέχρι) dit « jusqu'à ». Devant une voyelle, il prend d'ordinaire un *s*.
 
 Il marque un moment : à [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] prolonge son discours « mekhri *minuit* » (*Actes* 20:7). Il marque un lieu, une seule fois ici : « *depuis* [[Yerushalayim|Yəřūshālayim]] *et alentour,* mekhri *l'Illyrie* » (*Romains* 15:19). Avec le petit mot *hou*, il annonce un événement : « *mes enfants, que j'enfante de nouveau dans la douleur* mekhris hou *l'Oint prenne forme en vous* » (*Galates* 4:19).
 
@@ -22,20 +22,20 @@ Le mot mesure aussi un degré. L'Oint s'est abaissé, « *devenu obéissant* me
 
 ### Des voisins
 
-*Heōs* et *akhri* disent eux aussi « jusqu'à ». Dans la Septante, la traduction grecque de la Bible hébraïque, *mekhri* rend 12 fois sur 13 emplois comparés le mot hébreu (*ʿad* / עַד | *mekhri(s)* / μέχρι(ς)), « jusqu'à ». Mais ce *ʿad* passe bien plus souvent par *heōs*.
+*Heōs* et *akhri* disent eux aussi « jusqu'à ». Dans la Septante, la traduction grecque de la Bible hébraïque, *mekhri* rend 12 fois sur 13 emplois comparés le mot hébreu (*ʿad* / עַד | *mekhri* / μέχρι), « jusqu'à ». Mais ce *ʿad* passe bien plus souvent par *heōs*.
 
 ## D'où nous le savons
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 18 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
-- Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%BC%CE%AD%CF%87%CF%81%CE%B9%28%CF%82%29), 1940, à l'entrée μέχρι(ς).
+- Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%BC%CE%AD%CF%87%CF%81%CE%B9%28%CF%82%29), 1940, à l'entrée μέχρι.
 - ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet [MACULA](https://github.com/Clear-Bible/macula-hebrew). Cet alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 
-mekhri(s) · mekhri · mekhris
+mekhri · mekhri · mekhris
 
 ## Source
 
-G3360 · μέχρι(ς)
+G3360 · μέχρι
 Thème : petits mots

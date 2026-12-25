@@ -310,7 +310,7 @@ Ac.1.15	17	τὸ	grec/ho
 Ac.1.15	18	αὐτὸ	grec/autos
 Ac.1.15	19	ὡς	grec/hōs-comme
 Ac.1.15	20	ἑκατὸν	grec/hekaton
-Ac.1.15	21	εἴκοσι-	grec/eikosi(n)
+Ac.1.15	21	εἴκοσι-	grec/eikosi
 Ac.1.16	0	Ἄνδρες	grec/anēr
 Ac.1.16	1	ἀδελφοί,	grec/adelfos
 Ac.1.16	2	ἔδει	grec/dei
@@ -1005,7 +1005,7 @@ Ac.2.28	9	προσώπου	grec/prosōpon
 Ac.2.28	10	σου.	grec/su
 Ac.2.29	0	Ἄνδρες	grec/anēr
 Ac.2.29	1	ἀδελφοί,	grec/adelfos
-Ac.2.29	2	ἐξὸν	grec/exesti(n)
+Ac.2.29	2	ἐξὸν	grec/exesti
 Ac.2.29	3	εἰπεῖν	grec/legō
 Ac.2.29	4	μετὰ	grec/meta
 Ac.2.29	5	παρρησίας	grec/parrēsia
@@ -6724,7 +6724,7 @@ Ac.10.30	3	ἔφη,	grec/fēmi
 Ac.10.30	4	Ἀπὸ	grec/apo
 Ac.10.30	5	τετάρτης	grec/tetartos
 Ac.10.30	6	ἡμέρας	grec/hēmera
-Ac.10.30	7	μέχρι	grec/mekhri(s)
+Ac.10.30	7	μέχρι	grec/mekhri
 Ac.10.30	8	ταύτης	grec/houtos
 Ac.10.30	9	τῆς	grec/ho
 Ac.10.30	10	ὥρας	grec/hōra
@@ -10644,7 +10644,7 @@ Ac.16.21	1	καταγγέλλουσιν	grec/katangellō
 Ac.16.21	2	ἔθη	grec/ethos
 Ac.16.21	3	ἃ	grec/hos
 Ac.16.21	4	οὐκ	grec/ou
-Ac.16.21	5	ἔξεστιν	grec/exesti(n)
+Ac.16.21	5	ἔξεστιν	grec/exesti
 Ac.16.21	6	ἡμῖν	grec/egō
 Ac.16.21	7	παραδέχεσθαι	grec/paradekhomai
 Ac.16.21	8	οὐδὲ	grec/oude
@@ -13069,7 +13069,7 @@ Ac.20.7	19	παρέτεινέν	grec/parateinō
 Ac.20.7	20	τε	grec/te
 Ac.20.7	21	τὸν	grec/ho
 Ac.20.7	22	λόγον	grec/logos
-Ac.20.7	23	μέχρι	grec/mekhri(s)
+Ac.20.7	23	μέχρι	grec/mekhri
 Ac.20.7	24	μεσονυκτίου.	grec/mesonuktion
 Ac.20.8	0	Ἦσαν	grec/eimi
 Ac.20.8	1	δὲ	grec/de
@@ -14364,7 +14364,7 @@ Ac.21.37	8	λέγει	grec/legō
 Ac.21.37	9	τῷ	grec/ho
 Ac.21.37	10	χιλιάρχῳ,	grec/khiliarkhos
 Ac.21.37	11	Εἰ	grec/ei
-Ac.21.37	12	ἔξεστίν	grec/exesti(n)
+Ac.21.37	12	ἔξεστίν	grec/exesti
 Ac.21.37	13	μοι	grec/egō
 Ac.21.37	14	εἰπεῖν	grec/legō
 Ac.21.37	15	πρός	grec/pros
@@ -14912,7 +14912,7 @@ Ac.22.25	14	ἄνθρωπον	grec/anthrōpos
 Ac.22.25	15	Ῥωμαῖον	Rome
 Ac.22.25	16	καὶ	grec/kai
 Ac.22.25	17	ἀκατάκριτον	grec/akatakritos
-Ac.22.25	18	ἔξεστιν	grec/exesti(n)
+Ac.22.25	18	ἔξεστιν	grec/exesti
 Ac.22.25	19	ὑμῖν	grec/su
 Ac.22.25	20	μαστίζειν;	grec/mastizō
 Ac.22.26	0	Ἀκούσας	grec/akouō
@@ -17759,7 +17759,7 @@ Ac.27.28	0	καὶ	grec/kai
 Ac.27.28	1	βολίσαντες	grec/bolizō
 Ac.27.28	2	εὗρον	grec/heuriskō
 Ac.27.28	3	ὀργυιὰς	grec/orguia
-Ac.27.28	4	εἴκοσι·	grec/eikosi(n)
+Ac.27.28	4	εἴκοσι·	grec/eikosi
 Ac.27.28	5	βραχὺ	grec/brakhus
 Ac.27.28	6	δὲ	grec/de
 Ac.27.28	7	διαστήσαντες,	grec/diistēmi

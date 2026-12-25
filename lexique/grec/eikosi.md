@@ -1,4 +1,4 @@
-# eikosi(n)
+# eikosi
 
 ## Prononciation
 
@@ -11,7 +11,7 @@
 
 ### Le nombre vingt
 
-(*eikosi(n)* / εἴκοσι(ν)), c'est vingt. Le mot ne change jamais de forme, quel que soit ce qu'on compte. Il est parent du latin *viginti*, d'où vient notre « vingt ». Un *n* peut s'ajouter à la fin.
+(*eikosi* / εἴκοσι), c'est vingt. Le mot ne change jamais de forme, quel que soit ce qu'on compte. Il est parent du latin *viginti*, d'où vient notre « vingt ». Un *n* peut s'ajouter à la fin.
 
 La Septante, la traduction grecque de la Bible hébraïque, le met presque toujours là où l'hébreu a (*ʿèsřīm* / עֶשְׂרִים | *eikosi* / εἴκοσι) : 191 fois sur 218 emplois comparés.
 
@@ -31,14 +31,14 @@ Dans l'*Apocalypse*, le nombre s'accroche à quatre. Autour du trône il y a vin
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 11 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
-- Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B5%E1%BC%B4%CE%BA%CE%BF%CF%83%CE%B9%28%CE%BD%29), 1940, à l'entrée εἴκοσι(ν).
+- Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B5%E1%BC%B4%CE%BA%CE%BF%CF%83%CE%B9%28%CE%BD%29), 1940, à l'entrée εἴκοσι.
 - ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet [MACULA](https://github.com/Clear-Bible/macula-hebrew). Cet alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 
 ## Formes
 
-eikosi(n) · eikosi
+eikosi · eikosi
 
 ## Source
 
-G1501 · εἴκοσι(ν)
+G1501 · εἴκοσι
 Thème : temps et nombres

@@ -1,4 +1,4 @@
-# perusi(n)
+# perusi
 
 ## Prononciation
 
@@ -11,7 +11,7 @@
 
 ## Ce que le mot dit
 
-« L'an dernier » se dit en grec d'un seul petit mot, (*perusi(n)* / πέρυσι(ν)). Le *n* final s'ajoute devant une voyelle. On retrouve ce mot dans des langues parentes, en sanskrit et en arménien, avec le même sens. On l'a aussi tiré du nom grec *peras*.
+« L'an dernier » se dit en grec d'un seul petit mot, (*perusi* / πέρυσι). Le *n* final s'ajoute devant une voyelle. On retrouve ce mot dans des langues parentes, en sanskrit et en arménien, avec le même sens. On l'a aussi tiré du nom grec *peras*.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit deux fois, dans la même affaire : une collecte destinée aux **qādōsh**. Les Corinthiens ont commencé « *depuis* perusi », non seulement à la faire mais aussi à la vouloir (*2 Corinthiens* 8:10). Il leur demande maintenant de la terminer.
 
@@ -21,13 +21,13 @@ Un peu plus loin, on apprend qu'il s'est servi d'eux comme exemple. Il s'est van
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 2 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
-- Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CF%80%CE%AD%CF%81%CF%85%CF%83%CE%B9%28%CE%BD%29), 1940, à l'entrée πέρυσι(ν).
+- Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CF%80%CE%AD%CF%81%CF%85%CF%83%CE%B9%28%CE%BD%29), 1940, à l'entrée πέρυσι.
 
 ## Formes
 
-perusi(n) · perusi
+perusi · perusi
 
 ## Source
 
-G4070 · πέρυσι(ν)
+G4070 · πέρυσι
 Thème : temps et nombres

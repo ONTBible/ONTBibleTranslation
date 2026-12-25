@@ -1,4 +1,4 @@
-# exesti(n)
+# exesti
 
 ## Prononciation
 
@@ -11,7 +11,7 @@
 
 ### La voie est libre
 
-Des disciples arrachent des épis un jour de shabbat. Des [[Farisaioi|Pəřūshīm]] s'en plaignent à leur maître : ils font « *ce qu'il n'*exestin *pas de faire* » (*Matthieu* 12:2). Le verbe (*exesti(n)* / ἔξεστι(ν)) n'a pas de personne pour sujet, comme notre « il faut ». Il dit que la chose est permise, ou simplement possible. Il est fait d'*ex*, « hors de », et du verbe « être ».
+Des disciples arrachent des épis un jour de shabbat. Des [[Farisaioi|Pəřūshīm]] s'en plaignent à leur maître : ils font « *ce qu'il n'*exestin *pas de faire* » (*Matthieu* 12:2). Le verbe (*exesti* / ἔξεστι) n'a pas de personne pour sujet, comme notre « il faut ». Il dit que la chose est permise, ou simplement possible. Il est fait d'*ex*, « hors de », et du verbe « être ».
 
 « Il est légal » serait trop étroit. Le mot ne nomme pas la règle. Il dit seulement si l'on peut.
 
@@ -31,14 +31,14 @@ Aux Corinthiens, il reprend une formule qui semble être la leur, puis la borne 
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 31 fois.
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
-- Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%94%CE%BE%CE%B5%CF%83%CF%84%CE%B9%28%CE%BD%29), 1940, à l'entrée ἔξεστι(ν).
+- Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%94%CE%BE%CE%B5%CF%83%CF%84%CE%B9%28%CE%BD%29), 1940, à l'entrée ἔξεστι.
 
 ## Formes
 
-exesti(n) · exestin · exon · exesti
+exesti · exestin · exon · exesti
 
 ## Source
 
-G1832 · ἔξεστι(ν)
+G1832 · ἔξεστι
 Nature : verbe
 Thème : justice et faute
