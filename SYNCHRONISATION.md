@@ -14442,7 +14442,7 @@ Et une suite à l'entrée du 24 décembre sur les transcriptions : le pendant d'
 
 | dépôt | ce que ça engage |
 |---|---|
-| `ONTBibleTranslation` | ==`grec-de-toledot` n'entre dans `lambda-corpus` qu'au signal d'iOS==, quand le pipeline de #1008 sera sur `webapp` et sur `app-store` |
+| `ONTBibleTranslation` | ==`grec-de-toledot` (vault #351) n'entre dans `lambda-corpus` que quand #1008 et #1005 sont à la fois sur `webapp` et dans la version des testeurs (`beta-test`)==. Le détail et la raison sont dans l'entrée suivante, sur le grec lui-même |
 | `ONTBibleApp` | fait — #1008 et #1005, dans `device` |
 | `ONTBibleWebapp` | rien ne casse, `bloc` étant facultatif. Le site n'affiche pas les témoins ; le jour où il le fera, il lira `transmission` au manifeste et `bloc` dans les fichiers d'unité |
 
@@ -14474,4 +14474,4 @@ affichée au-dessus.
 |---|---|
 | `ONTBibleApp` | fait — #1008 (issue #1007) et #1005, dans `device` ; le contrat est dans l'entrée précédente. Côté pipeline : une clé de table inconnue du livre, ou un chapitre absent du témoin, arrête le build. Les apps annoncent « Chapitre 12 · Apocalypse de Moïse » |
 | `ONTBibleWebapp` | rien aujourd'hui. Mais `bloc` est un champ neuf du contrat de `dist/sources/` : à lire le jour où le site affichera les témoins |
-| `ONTBibleTranslation` | la branche `grec-de-toledot`. ==Elle n'entre dans `lambda-corpus` qu'au signal d'iOS== : il faut d'abord que le pipeline de #1008 soit sur `webapp` et sur `app-store`, sinon leur build refuse le livre ou l'ignore |
+| `ONTBibleTranslation` | vault #351, branche `grec-de-toledot`. ==Elle n'entre dans `lambda-corpus` que quand #1008 et #1005 sont à la fois sur `webapp` et dans la version des testeurs (`beta-test`)== — décision du Vault du 25 décembre. Les apps des testeurs téléchargent les sources du site (#963, #975) : sans #1008, elles montreraient le grec à l'envers et sans la phrase de transmission, alors que Gloire a voulu l'avertissement. `app-store` n'est pas attendue : l'app publiée ne télécharge pas les sources, et l'ancien pipeline ignore la table (mesuré : code 0, le livre 36 garde sa phrase seule). Ceux qui n'auront pas mis à jour l'app des testeurs restent un cas accepté. Voir l'entrée précédente pour le contrat des apps |
