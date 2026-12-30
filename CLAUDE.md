@@ -4096,6 +4096,19 @@ et son pied passe de « à valider » à « Version X — verrouillée ». Seuls
 fichiers de `locked/` font **référence** au sens du §12 : c'est sur eux qu'on
 aligne une traduction nouvelle.
 
+**Les notes de fin quittent le texte à la sortie de l'atelier — décision de
+l'auteur du 30 décembre 2026.** Les notes de fin (« Décisions terminologiques »,
+« Notes de la ḥuqqāh ») servent à écrire. Un texte les garde tant qu'il est à
+l'atelier (`in-writing/`), et les perd quand il passe en draft ou en locked.
+
+- ==Une copie complète est gardée d'abord==, notes comprises, dans `archive/` du
+  dépôt privé : `<id>/<date>-<état>.md`. Une note d'atelier peut nommer ce qui
+  n'est pas public.
+- ==Ce qui relie le texte au corpus reste== : « Ce que la ḥuqqāh engage dans le
+  corpus », « Ancrages », « Parallèles bibliques », et la ligne d'état.
+- `scripts/end_notes.py --strip … --archive …` fait le geste, et la CI lance le
+  contrôle.
+
 **Mais `brouillons/` voyage, et ce document a longtemps dit le contraire.**
 Corrigé le 9 septembre 2026, après que l'auteur eut remarqué que ==ses parashiot
 en brouillon paraissaient dans l'app==. Vérification faite dans le code plutôt
