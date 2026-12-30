@@ -657,10 +657,11 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   et le domaine de la royauté== (מַלְכוּת · מַמְלָכָה · מְלוּכָה). Trois mots
   pour ce que le français dit par « royaume » et « royauté ». ==La répartition est mesurée, et
   elle est grammaticale avant d'être sémantique== — relevée sur les 232 emplois
-  du témoin le 12 septembre 2026 :
+  du témoin le 12 septembre 2026, les pluriels recomptés le 30 décembre sur la
+  morphologie du témoin (un seul sur 91, et 49 sur 117) :
 
-      malkhut     91    4 % de pluriels ·  48 % de suffixes possessifs
-      mamlakhah  117   31 %             ·  11 %
+      malkhut     91    1 % de pluriels ·  48 % de suffixes possessifs
+      mamlakhah  117   42 %             ·  11 %
       melukhah    24    0 %             ·   0 %
 
   La **malkhut** est ==la charge== : près d'un emploi sur deux la rattache à
