@@ -14522,3 +14522,17 @@ Le codex écrit certaines lettres hors du gabarit ordinaire : le ע et le ד de 
 | `ONTBibleTranslation` | fait. `eprouver-les-sources.py` refuse une lettre placée hors de son mot. Le maqqef et le paseq restent perdus à l'import, et c'est une question à part |
 | `ONTBibleApp` | rien d'obligatoire : le pipeline ignore les deux champs. S'il veut les montrer dans l'appui long, la forme est dans `sources/README.md` |
 | `ONTBibleWebapp` | rien. Le site n'affiche pas les témoins |
+
+## 30 décembre 2026 — le témoin hébreu garde le maqqef et le paseq
+
+`sources/he-wlc/` perdait aussi ce que le scribe écrit entre deux mots : **42 570 maqqef** (`־`, qui lie deux mots en une seule unité d'accent) et **2 273 paseq** (`׀`, une courte pause). Les mots liés s'affichaient donc séparés par une espace. Il les garde maintenant (vault, issue #360), dans la forme convenue avec iOS (app #1093).
+
+- **Sur le mot qui précède le signe**, `"apres": "maqqef"` ou `"paseq"`. ==`t` ne change pas== : les places de `lettres` et les correspondances s'y comptent.
+- Régénéré depuis le commit amont épinglé : le texte est le même, octet pour octet, et le diff n'ajoute que ce champ.
+- Les douze signes qui sont à l'intérieur d'une lecture *qere* restent dans `oshb.qere`.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | fait. `eprouver-les-sources.py` refuse une autre valeur |
+| `ONTBibleApp` | l'import est fait ; restent le pipeline puis l'affichage (app #1093), sans urgence, après le lexique grec |
+| `ONTBibleWebapp` | rien. Le site n'affiche pas les témoins |

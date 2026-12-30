@@ -1,4 +1,4 @@
-"""Épreuves des lettres que le codex marque, sur un livre de papier."""
+"""Épreuves de ce que le codex marque hors des lettres ordinaires, sur un livre de papier."""
 import importlib.util
 import pathlib
 import tempfile
@@ -17,6 +17,7 @@ BOOK = f"""<?xml version="1.0" encoding="utf-8"?>
 <verse osisID="Deut.6.5"><w lemma="c/5372" id="c">וְ֝/נִרְגָּ֗<seg type="x-small">ן</seg></w><w id="d">רְשָׁ<seg type="x-suspended">עִ֣</seg>ים</w><seg type="x-sof-pasuq">׃</seg>
 <seg type="x-reversednun">׆</seg></verse>
 <verse osisID="Deut.6.6"><w id="e">דָּבָר</w></verse>
+<verse osisID="Deut.6.7"><w id="f">עַל</w><seg type="x-maqqef">־</seg><w id="g">יְהוָ֥ה</w><note type="x-note">n</note><seg type="x-paseq">׀</seg><w id="h">אֶחָד</w></verse>
 </chapter></div></osisText></osis>
 """
 
@@ -54,7 +55,7 @@ class LettresDuCodex(unittest.TestCase):
     def test_the_inverted_nun_belongs_to_the_verse_before_it(self):
         versets = self.lire()
         self.assertEqual([extra for *_, extra in versets],
-                         [{}, {"nun_inverse": True}, {}])
+                         [{}, {"nun_inverse": True}, {}, {}])
 
     def test_a_plain_word_carries_no_letters_field(self):
         _, _, mots, _ = self.lire()[2]
@@ -68,6 +69,28 @@ class LettresDuCodex(unittest.TestCase):
             chemin.write_text(livre, encoding="utf-8")
             with self.assertRaises(ValueError):
                 importer.lire_hebreu(chemin)
+
+
+class SignesEntreLesMots(unittest.TestCase):
+    def lire(self, livre=BOOK):
+        with tempfile.TemporaryDirectory() as dossier:
+            chemin = pathlib.Path(dossier) / "Deut.xml"
+            chemin.write_text(livre, encoding="utf-8")
+            return importer.lire_hebreu(chemin)
+
+    def test_maqqef_and_paseq_go_to_the_word_before_them(self):
+        _, _, mots, _ = self.lire()[3]
+        self.assertEqual([m.get("apres") for m in mots], ["maqqef", "paseq", None])
+
+    def test_the_text_of_the_word_is_untouched(self):
+        _, _, mots, _ = self.lire()[3]
+        self.assertEqual([m["t"] for m in mots], ["עַל", "יְהוָ֥ה", "אֶחָד"])
+
+    def test_a_sign_with_no_word_before_it_stops_the_import(self):
+        livre = BOOK.replace('<verse osisID="Deut.6.7"><w id="f">',
+                             '<verse osisID="Deut.6.7"><seg type="x-paseq">׀</seg><w id="f">')
+        with self.assertRaises(ValueError):
+            self.lire(livre)
 
 
 if __name__ == "__main__":
