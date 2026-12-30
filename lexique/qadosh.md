@@ -41,6 +41,10 @@ Un chapitre plus loin, le texte s'explique lui-même : « *Je vous ai séparés
 
 **qodèsh**, ce qui est réservé. *qādash*, le verbe : mettre à part. **tāhōř**, l'état qui permet de s'approcher. **Řūaḥ ha-Qodèsh**.
 
+## Le pluriel
+
+Au pluriel : **qədoshīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 118 fois, dont 38 dans *Ésaïe*, où « *le* qādōsh *de Yisřāʾél* » revient 25 fois.

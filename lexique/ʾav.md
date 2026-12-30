@@ -47,6 +47,10 @@ L'origine : « *N'est-ce pas lui, ton père ? C'est lui qui t'a fait* » (Deut
 
 *bén* et *bath*, le fils et la fille, l'autre bout du lien. *tōlədoth*, les engendrements.
 
+## Le pluriel
+
+Au pluriel : **ʾāvōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 1 213 fois, dont 208 dans la *Genèse*, comptées une par une.
@@ -56,7 +60,7 @@ L'origine : « *N'est-ce pas lui, ton père ? C'est lui qui t'a fait* » (Deut
 
 ## Formes
 
-ʾav · ʾavi · ʾavot · ʾavotekha · ʾav hamon goyim
+ʾav · ʾavi · ʾav hamon goyim
 
 ## Source
 

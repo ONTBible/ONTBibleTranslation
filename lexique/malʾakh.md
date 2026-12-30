@@ -27,6 +27,10 @@ Le plus souvent, l'envoyé n'a pas de nom. L'un d'eux refuse même de dire le si
 
 C'est aussi ce qui donne son poids à la scène la plus dénuée du corpus. Une servante de Mitsřayim, sans droits, enceinte, en fuite dans un désert (*Genèse* 16). Le ==malʾākh== de **YHWH** la trouve près d'une source — et c'est elle, ==Hāgāř==, qui donnera à **YHWH** un nom que personne d'autre ne lui donne dans toute la Bible : **ʾÉl Řŏʾī**, l'**ʾÉl** qui me voit.
 
+## Le pluriel
+
+Au pluriel : **malʾākhīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y est compté 213 fois.

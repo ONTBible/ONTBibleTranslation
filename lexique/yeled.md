@@ -111,6 +111,10 @@ tendres==, et il règle sur eux l'allure de tout un peuple en marche.
 
 *Yālad*, le verbe dont ce mot sort. Les *tōlədoth*, qui viennent de la même racine.
 
+## Le pluriel
+
+Au pluriel : **yəlādīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y est compté 89 fois, dont 19 dans la *Genèse*, et aucune dans *Nombres* ni dans *1 Chroniques*.
@@ -120,7 +124,7 @@ tendres==, et il règle sur eux l'allure de tout un peuple en marche.
 
 ## Formes
 
-yeled · ha-yeled · yeladim · ha-yeladim · yaldeihen · yeladaw
+yeled · ha-yeled
 
 ## Source
 

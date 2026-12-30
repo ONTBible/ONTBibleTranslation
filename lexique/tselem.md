@@ -49,6 +49,10 @@ Un commentaire juif ancien de l'*Exode*, la *Mekhilta*, l'a raconté. Un roi ent
 
 *dəmūth*, la ressemblance, sa compagne. *řādāh* et *kāvash*, les deux verbes de la charge. **ʾādām**, celui qui la reçoit.
 
+## Le pluriel
+
+Au pluriel : **tsalmé**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 17 fois, dont cinq dans la *Genèse*.

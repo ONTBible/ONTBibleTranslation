@@ -38,6 +38,10 @@ Là, un **malʾākh** de **YHWH** la trouve, et l'appelle par son **shém**, pui
 
 Il la renvoie chez sa maîtresse. Mais il lui fait aussi une promesse, et ==c'est elle, la **shifḥāh** en fuite, qui donne un **shém** à celui qui lui parle== : « *tu es **ʾÉl Řŏʾī*** », *Genèse* 16:13.
 
+## Le pluriel
+
+Au pluriel : **shəfāḥōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. **shifḥāh** y paraît 63 fois, *ʾāmāh* 56 fois. Les deux mots désignent la même femme en *Genèse* 30:3-4, et [[Hāgāř]] en *Genèse* 16 et 21:10.
@@ -45,9 +49,6 @@ Il la renvoie chez sa maîtresse. Mais il lui fait aussi une promesse, et ==c'es
 - [*Lexham Bible Dictionary*, « Adoption »](https://biblia.com/books/lbd/offset/450431), 2016, qui cite la tablette de Nuzi dans la traduction de Speiser : si l'épouse n'enfante pas, elle prendra une autre femme pour son mari. La page avertit que la tablette est abîmée et sa lecture en partie incertaine.
 - [*The Code of Hammurabi*, traduction de Robert Francis Harper](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, lois 144 à 147.
 
-## Formes
-
-shəfāḥōth
 
 ## Source
 

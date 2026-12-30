@@ -61,6 +61,10 @@ Il existe un autre *bath*, une mesure pour les liquides, l'huile ou le vin (*És
 
 *Bén*, le fils. *ʾāv*, le père. *shānāh*, l'année. *yèlèd*, l'enfant. **ʾishshāh**. *naḥălāh*, l'héritage.
 
+## Le pluriel
+
+Au pluriel : **bānōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 587 fois ; la mesure, 13 fois.
@@ -70,7 +74,7 @@ Il existe un autre *bath*, une mesure pour les liquides, l'huile ou le vin (*És
 
 ## Formes
 
-bat · banot · benot · bat-tishʿim shanah · benot ha-ʾadam
+bat · bat-tishʿim shanah
 
 ## Source
 

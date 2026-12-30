@@ -55,6 +55,10 @@ L'ONT compte dans le **nāvīʾ** cinq dimensions : le **řoʿèh**, le **shāl�
 
 Hōshéaʿ, lui, passe du berger au **nāvīʾ** avec un seul verbe. Yaʿăqov, pour une **ʾishshāh**, « *garda* » les troupeaux de Lāvān ; et Yisřāʾél, « *par un* **nāvīʾ**, *fut gardé* » (*Osée* 12:13-14 (12:12-13)). ==Le **nāvīʾ** porte ceux qu'on lui confie.== L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
 
+## Le pluriel
+
+Au pluriel : **řoʿīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Sous le verbe « paître », 91 emplois disent le berger et 65 l'action.
@@ -63,7 +67,7 @@ Hōshéaʿ, lui, passe du berger au **nāvīʾ** avec un seul verbe. Yaʿăqov, 
 
 ## Formes
 
-roʿim · roʿeh tsoʾn · Roʿeh
+roʿeh tsoʾn · Roʿeh
 
 ## Source
 

@@ -53,6 +53,10 @@ Elle frappe : « *la main de **YHWH** pesa sur les gens d'Ashdōd* » (1 Samue
 
 **Nèfèsh**, dont le compte est demandé à une main. **mishpāt**, l'acte de juger. *Nāthān*, le verbe qui donne et qui installe.
 
+## Le pluriel
+
+Au duel : **yādayim**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 1 617 fois.
@@ -61,7 +65,7 @@ Elle frappe : « *la main de **YHWH** pesa sur les gens d'Ashdōd* » (1 Samue
 
 ## Formes
 
-yad · yadi · yado · yadeha · yadeinu · yadayim · be-yad · be-yadekha ·
+yad · yadi · yado · be-yad · be-yadekha · 
 be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
 
 ## Source

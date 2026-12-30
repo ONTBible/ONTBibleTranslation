@@ -43,6 +43,10 @@ Le français « prêtre », lui, vient d'un mot grec qui veut dire « ancien�
 
 Au pluriel, on dit **kohănīm**. Le *kohén gādōl*, « grand kohén », est celui qui a la charge principale.
 
+## Le pluriel
+
+Au pluriel : **kohănīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 750 fois.

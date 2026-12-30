@@ -24,6 +24,10 @@ Ce *təhōm* n'est donc pas un ennemi. Il est couché sous la terre et il la nou
 
 Ce qui donne au **mabbūl** sa véritable ampleur. « *Toutes les sources du grand* təhōm *se fendirent, et les écluses des **shāmayim** s'ouvrirent* » (*Genèse* 7:11). Il pleut, bien sûr. Mais l'eau monte aussi d'en bas : c'est ==l'eau d'avant qui revient==. La séparation lâche, et le monde retourne à l'état où rien n'a de bord.
 
+## Le pluriel
+
+Au pluriel : **təhōmōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 36 emplois y sont lus un par un.

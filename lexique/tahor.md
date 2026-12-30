@@ -37,6 +37,10 @@ La distinction est plus vieille que le Sinaï dans le récit. Avant les eaux, [[
 
 Les **kohănīm** ont pour charge de « *séparer entre… le tāméʾ et le tāhōř* », et d'enseigner cela au peuple (Lévitique 10:10-11). Yəḥèzqéʾl le redit bien plus tard (Ézéchiel 44:23). Séparer entre deux choses qui se touchent, c'est le geste même de la **bīnāh**.
 
+## Le pluriel
+
+Au pluriel : **təhōřīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. L'adjectif *tāhōř* y paraît 93 fois, et *tāméʾ* 88 fois. « L'or *tāhōř* » revient 27 fois.
@@ -45,7 +49,7 @@ Les **kohănīm** ont pour charge de « *séparer entre… le tāméʾ et le t�
 
 ## Formes
 
-tahor · tehorah · təhōřāh · təhořāh · tehorim · təhōřīm
+tahor · tehorah · təhōřāh · təhořāh
 
 ## Source
 

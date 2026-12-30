@@ -105,6 +105,10 @@ chacun de leur côté.
 bout. *yèlèd*, l'enfanté. *bayith*, la maison dont on est le *bén*. *tōlədoth*,
 la formule qui structure les listes. **shém**, qui fait exister ce que la liste nomme.
 
+## Le pluriel
+
+Au pluriel : **bānīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît près de 5 000 fois. Pour les emplois du tableau : *Ecclésiaste* 2:7 et *Genèse* 15:3, 17:12, 18:7, 17:17, 11:5, 6:2, puis *Jonas* 4:10.
@@ -114,7 +118,7 @@ la formule qui structure les listes. **shém**, qui fait exister ce que la liste
 
 ## Formes
 
-ben · benei · beno · ben-bayit · ben-baqar · ben-nekhar ·
+ben · beno · ben-bayit · ben-baqar · ben-nekhar · 
 ben-meshiq · ben-meʾah shanah · ben-shemonim shanah · ben-shemonat yamim ·
 benei ha-ʾelohim · benei ha-ʾadam · bəné · bəné hā-ʾĕlohīm
 

@@ -54,6 +54,10 @@ On n'en est pas sûr. Les dictionnaires le rapprochent d'un verbe *shānāh*, «
 
 *bén* et *bath*, le fils et la fille. *yōm*, le jour. *shənayim*, le sosie. *tōlədoth*, la formule qui organise les listes. **ʿōlām**, la durée dont on ne voit pas le bout.
 
+## Le pluriel
+
+Au pluriel : **shānīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 877 fois, dont 161 dans la *Genèse*. Les deux *shəné* y ont été comptés séparément.
@@ -63,7 +67,7 @@ On n'en est pas sûr. Les dictionnaires le rapprochent d'un verbe *shānāh*, «
 
 ## Formes
 
-shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · 
+shanah · shenat · ʾarbaʿ-meʾot shanah · 
 ben-shemonim shanah we-shesh shanim
 
 ## Source

@@ -45,6 +45,10 @@ On ne le sait pas avec certitude. Le rapprochement le plus suivi est avec l'assy
 
 [[ʿEden|ʿÉdèn]] et [[gan|le Jardin]], dont ils gardent le chemin. **Malʾākh**, une autre catégorie d'êtres, qui se définit par l'envoi et non par la garde.
 
+## Le pluriel
+
+Au pluriel : **kəřūvīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 91 fois, dont 31 chez Yəḥèzqéʾl.
@@ -54,7 +58,7 @@ On ne le sait pas avec certitude. Le rapprochement le plus suivi est avec l'assy
 
 ## Formes
 
-keruvim · kəřuvīm · kəřūv
+kəřūv
 
 ## Source
 

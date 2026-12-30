@@ -73,6 +73,10 @@ Une *bəřīth-ʿōlām* n'est donc pas un « contrat éternel ». C'est ==un 
 
 **malʾākh**, qu'on ne reconnaît pas toujours. **nāvīʾ**, qui voit plus loin que les autres. **kāvōd**, pour qui les vieilles portes se lèvent. **bəřīth**, dont la durée se dit par ce mot.
 
+## Le pluriel
+
+Au pluriel : **ʿōlāmīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 438 fois, comptées une par une, dont 143 dans les *Psaumes*.

@@ -48,6 +48,10 @@ Le Deutéronome avait posé la limite d'avance. Le *mèlèkh* sera ==un frère p
 
 **tsèdèq**, l'ordre juste. **kohén**, l'autre office, que [[Malkī-Tsèdèq]] tient avec celui-ci. *māshal* et *řādāh*, les deux verbes qui disent « gouverner ».
 
+## Le pluriel
+
+Au pluriel : **məlākhīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 2 522 emplois, araméen de Daniel et d'Esdras compris.
@@ -57,7 +61,7 @@ Le Deutéronome avait posé la limite d'avance. Le *mèlèkh* sera ==un frère p
 
 ## Formes
 
-melekh · melakhim · məlākhīm · malkhei · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
+melekh · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
 
 ## Source
 

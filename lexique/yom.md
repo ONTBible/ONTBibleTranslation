@@ -39,6 +39,10 @@ Les jours suivants sont « deuxième », « troisième », « quatrième �
 
 Au pluriel, *yāmīm*, le mot dit la durée d'une vie : « *tous les jours de* [[Noaḥ]] » (Genèse 9:29).
 
+## Le pluriel
+
+Au pluriel : **yāmīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 2 303 fois.
@@ -48,7 +52,7 @@ Au pluriel, *yāmīm*, le mot dit la durée d'une vie : « *tous les jours de* 
 
 ## Formes
 
-yom · be-yom · yamim · yāmīm
+yom · be-yom
 
 ## Source
 

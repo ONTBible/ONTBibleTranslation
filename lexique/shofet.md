@@ -37,6 +37,10 @@ C'est ainsi qu'[[ʾAvraham|ʾAvřāhām]] l'appelle, quand il plaide pour [[Sedo
 
 Regarde comment la question est faite. Il ne demande pas une faveur. Il nomme la charge de celui à qui il parle, et il lui demande ==de la tenir==.
 
+## Le pluriel
+
+Au pluriel : **shofətīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe et le titre y paraissent ensemble 203 fois. Les emplois du livre des *Juges* y ont été lus un par un.
@@ -44,9 +48,6 @@ Regarde comment la question est faite. Il ne demande pas une faveur. Il nomme la
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée שׁפט : le punique qui a donné le latin *sufes*, et le verbe akkadien parent.
 - [Tite-Live, *Histoire romaine*, livre 30, chapitre 7](https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_30), pour les *sufetes* de Carthage comparés aux consuls.
 
-## Formes
-
-shofətīm
 
 ## Source
 

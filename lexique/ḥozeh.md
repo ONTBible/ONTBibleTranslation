@@ -58,6 +58,10 @@ Les trois portent le même habit.
 > C'est le cas où la perte se mesure le mieux : ==trois mots entrent, un seul
 > sort==, et rien dans le mot qui sort ne dit qu'il en a avalé deux.
 
+## Le pluriel
+
+Au pluriel : **ḥozīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 21 emplois de **ḥozèh** y sont lus un par un.

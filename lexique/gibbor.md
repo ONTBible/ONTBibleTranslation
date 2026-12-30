@@ -40,6 +40,10 @@ La **gəvūřāh** vient de la même racine. Le **gibbōř** est ==l'homme== qui
 
 L'hébreu écrit le mot avec ou sans la lettre *waw*, גבור ou גבר. C'est toujours le même mot.
 
+## Le pluriel
+
+Au pluriel : **gibbōřīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 159 emplois y sont comptés.

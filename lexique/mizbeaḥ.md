@@ -41,6 +41,10 @@ La table est dressée, et personne n'a faim. À quoi sert-elle, alors ? L'offran
 
 **ʿolāh**, l'offrande qui monte. **kohén**, celui qui sert à l'autel. **kālīl**, ce qui brûle en entier. **bəřīth**, qui suit le premier autel.
 
+## Le pluriel
+
+Au pluriel : **mizbəḥōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 401 fois.

@@ -36,6 +36,10 @@ Après les eaux, on retrouve les mêmes mots. La **Bəřīth** n'est pas dressé
 
 Au bord d'un fleuve étranger, Yəḥèzqéʾl voit quatre formes à quatre faces. Il ne sait pas comment les nommer, et il écrit seulement : quatre *ḥayyōth*, quatre ==vivants== (Ézéchiel 1:5). Le nom viendra plus tard, devant le Temple : « *et je sus que c'étaient des **kəřūvīm*** » (Ézéchiel 10:20). D'abord il a vu qu'ils vivaient. Ensuite il a compris ce qu'ils étaient.
 
+## Le pluriel
+
+Au pluriel : **ḥayyōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour tous les versets cités.
@@ -45,8 +49,8 @@ Au bord d'un fleuve étranger, Yəḥèzqéʾl voit quatre formes à quatre face
 
 ## Formes
 
-ḥayyah · ḥayyim · ḥayyat ha-sadeh · ʿetz ha-ḥayyim · ruaḥ ḥayyim · ʿéts ha-ḥayyīm
+ḥayyah · ḥayyat ha-sadeh · ʿetz ha-ḥayyim · ruaḥ ḥayyim · ʿéts ha-ḥayyīm
 
 ## Source
 
-2416 a · חַיָּה
+2416 c · חַיָּה

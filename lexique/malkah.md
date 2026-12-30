@@ -54,6 +54,10 @@ La *gəvīřāh* a un vrai rang. Le roi ʾĀsāʾ le retire à Maʿăkhāh à ca
 
 **mèlèkh**, dont ce mot est le féminin. **gəvèřèth**, celle qui commande dans une maison. **malkhūth**, la royauté. **shifḥāh**, la servante.
 
+## Le pluriel
+
+Au pluriel : **məlākhōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 35 fois : huit pour Shəvāʾ, vingt-cinq dans Esther, deux dans le Cantique, aucune dans la *Tōřāh*. Le nom de ʿĂthalyāhū a été suivi dans 2 Rois et 2 Chroniques.
@@ -62,7 +66,7 @@ La *gəvīřāh* a un vrai rang. Le roi ʾĀsāʾ le retire à Maʿăkhāh à ca
 
 ## Formes
 
-malkah · ha-malkah · malkat · melakhot · məlākhōth
+malkah · ha-malkah · malkat
 
 ## Source
 

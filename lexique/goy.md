@@ -38,6 +38,10 @@ Plus tard, dans l'hébreu des rabbins, **gōy** désignera un seul homme : un no
 
 Dans le *Sefar Gibbaraya*, [[Gilgamesh]] est rangé parmi les **gibbarayaʾ** jugés. ==Ce que des **gōyim** ont chanté en héros, le livre le classe dans la démesure.== Il ne juge pas les peuples. Il juge ce qu'ils élèvent.
 
+## Le pluriel
+
+Au pluriel : **gōyim**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 561 fois.
@@ -48,7 +52,7 @@ Dans le *Sefar Gibbaraya*, [[Gilgamesh]] est rangé parmi les **gibbarayaʾ** ju
 
 ## Formes
 
-goy · goyim · goyei · be-goyeihem · goy gadol · ʾiyyei ha-goyim · kol goyei ha-ʾarets · bə-gōyéhèm · kol gōyé hā-ʾāřèts · ʾIyyé ha-gōyim
+goy · goy gadol · ʾiyyei ha-goyim · kol goyei ha-ʾarets · kol gōyé hā-ʾāřèts · ʾIyyé ha-gōyim
 
 ## Source
 
