@@ -197,6 +197,15 @@ def lire_hebreu(chemin: Path):
                 # L écrit un nun retourné entre deux versets ; OSHB le pose à
                 # la fin de celui qui le précède.
                 nun_inverse = True
+            elif balise == "seg" and enfant.get("type") in SIGNES_ENTRE_LES_MOTS:
+                # Le signe va au mot qu'il suit, sans toucher à `t` : les places
+                # de `lettres` et les correspondances se comptent dans `t`.
+                signe = SIGNES_ENTRE_LES_MOTS[enfant.get("type")]
+                if not mots or "apres" in mots[-1]:
+                    raise ValueError(
+                        f"{osis_id} : {signe} sans mot libre avant lui — "
+                        f"le poser ailleurs le déplacerait en silence.")
+                mots[-1]["apres"] = signe
             elif balise == "w":
                 brut, lettres = _mot_et_lettres(enfant, OSIS)
                 if not brut:
@@ -227,6 +236,10 @@ def lire_hebreu(chemin: Path):
 
 
 # La forme que le scribe a donnée à une lettre, hors du gabarit ordinaire.
+# Ce que le scribe écrit entre deux mots d'un verset : le maqqef les lie en
+# une seule unité d'accent, le paseq marque une courte pause.
+SIGNES_ENTRE_LES_MOTS = {"x-maqqef": "maqqef", "x-paseq": "paseq"}
+
 FORMES_DE_LETTRE = {"x-large": "grande", "x-small": "petite",
                     "x-suspended": "suspendue"}
 

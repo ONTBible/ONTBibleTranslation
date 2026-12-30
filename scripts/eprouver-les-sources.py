@@ -43,7 +43,8 @@ OUTILS = {"pont-septante", "translitterations", "vis-a-vis"}
 CHAMPS = {
     # `lettres` : la grande, petite ou suspendue lettre du codex, qui est une
     # marque de L et non une analyse d'OSHB — d'où sa place hors de l'îlot.
-    "he-wlc": ({"t", "oshb", "lettres"}, "oshb", {"seg", "lem", "morph", "id", "qere"}),
+    # `apres` : le maqqef ou le paseq que le codex écrit après le mot.
+    "he-wlc": ({"t", "oshb", "lettres", "apres"}, "oshb", {"seg", "lem", "morph", "id", "qere"}),
     "grc-sblgnt": ({"t", "mgnt"}, "mgnt", {"pos", "parse", "mot", "norm", "lem"}),
     "grc-byz": ({"t", "strong", "parse"}, None, set()),
     # Le guèze ne porte aucune morphologie : rien à cloisonner, mais la liste
@@ -55,6 +56,7 @@ CHAMPS = {
 }
 
 FORMES_DE_LETTRE = {"grande", "petite", "suspendue"}
+SIGNES_APRES = {"maqqef", "paseq"}
 
 
 def main() -> int:
@@ -213,6 +215,9 @@ def main() -> int:
                                     f"étrangère doit rester fermé")
                     if not mot.get("t"):
                         plainte(f"{cle}/{livre}.jsonl:{n} : mot sans texte")
+                    if "apres" in mot and mot["apres"] not in SIGNES_APRES:
+                        plainte(f"{cle}/{livre}.jsonl:{n} : `apres` vaut "
+                                f"{mot['apres']!r} — attendu {sorted(SIGNES_APRES)}")
                     for lettre in mot.get("lettres", []):
                         debut, fin = lettre.get("debut"), lettre.get("fin")
                         if (lettre.get("forme") not in FORMES_DE_LETTRE

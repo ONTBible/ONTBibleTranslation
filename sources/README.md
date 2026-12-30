@@ -134,14 +134,21 @@ Il y en a vingt en tout : quatre grandes (les deux de *Dəvāřīm* 6:4, *Wa-yiq
 WLC n'en marque pas davantage : d'autres listes en comptent plus, et ce
 dossier ne garde que ce que son témoin écrit.
 
-Les deux champs sont facultatifs : un lecteur qui les ignore lit le même texte
+Ces champs sont facultatifs : un lecteur qui les ignore lit le même texte
 qu'avant. `scripts/eprouver-les-sources.py` refuse une lettre placée hors de
-son mot.
+son mot, et un `apres` qui n'est ni `maqqef` ni `paseq`.
 
-==Relevé et non gardé== : le maqqef et le paseq, que l'import laisse tomber
-comme il laissait tomber ces lettres. Les mots liés par un maqqef s'affichent
-donc séparés par une espace. Leur rendu engage la forme que le pipeline
-affiche, et se décide avec lui.
+**Le maqqef et le paseq** — depuis le 30 décembre 2026 aussi. Le maqqef (`־`)
+lie deux mots en une seule unité d'accent ; le paseq (`׀`) marque une courte
+pause. Le signe va sur le mot **qu'il suit**, et `t` ne change pas :
+
+    {"t":"עַל","apres":"maqqef",…}
+
+`apres` vaut `maqqef` ou `paseq`, jamais les deux : 42 570 maqqef et 2 273
+paseq, chacun après un mot du même verset. Le maqqef se colle aux deux mots,
+sans espace (`עַל־גָּחוֹן`) ; le paseq s'écrit entre deux espaces (`יְהוָה ׀ אֶחָד`).
+Les douze qui sont à l'intérieur d'une lecture *qere* restent dans la chaîne
+`oshb.qere`, qui appartient à OSHB.
 
 ## Ce que le byzantin a demandé de coudre
 
