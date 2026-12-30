@@ -55,7 +55,8 @@ Quatre fois, la *Genèse* date un événement par ces mots : *ʾaḥař ha-**mab
 
 ## Formes
 
-ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw · ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
+ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw ·
+ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
 
 ## Source
 

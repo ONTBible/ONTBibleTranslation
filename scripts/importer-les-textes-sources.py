@@ -190,15 +190,29 @@ def lire_hebreu(chemin: Path):
             continue
         _, ch, vs = parties
         mots = []
+        nun_inverse = False
         for enfant in v:
             balise = enfant.tag.replace(OSIS, "")
-            if balise == "w":
-                # Une lettre agrandie, réduite ou suspendue par le scribe est dans
-                # une balise à elle : `enfant.text` s'arrêterait avant (le ד du Shəmaʿ).
-                brut = "".join(enfant.itertext()).strip()
+            if balise == "seg" and enfant.get("type") == "x-reversednun":
+                # L écrit un nun retourné entre deux versets ; OSHB le pose à
+                # la fin de celui qui le précède.
+                nun_inverse = True
+            elif balise == "seg" and enfant.get("type") in SIGNES_ENTRE_LES_MOTS:
+                # Le signe va au mot qu'il suit, sans toucher à `t` : les places
+                # de `lettres` et les correspondances se comptent dans `t`.
+                signe = SIGNES_ENTRE_LES_MOTS[enfant.get("type")]
+                if not mots or "apres" in mots[-1]:
+                    raise ValueError(
+                        f"{osis_id} : {signe} sans mot libre avant lui — "
+                        f"le poser ailleurs le déplacerait en silence.")
+                mots[-1]["apres"] = signe
+            elif balise == "w":
+                brut, lettres = _mot_et_lettres(enfant, OSIS)
                 if not brut:
                     continue
                 mot = {"t": brut.replace("/", "")}
+                if lettres:
+                    mot["lettres"] = lettres
                 oshb = {}
                 if "/" in brut:
                     oshb["seg"] = brut
@@ -216,8 +230,47 @@ def lire_hebreu(chemin: Path):
                 if qere and mots:
                     mots[-1].setdefault("oshb", {})["qere"] = " ".join(qere)
         if mots:
-            versets.append((int(ch), int(vs), mots))
+            extra = {"nun_inverse": True} if nun_inverse else {}
+            versets.append((int(ch), int(vs), mots, extra))
     return versets
+
+
+# La forme que le scribe a donnée à une lettre, hors du gabarit ordinaire.
+# Ce que le scribe écrit entre deux mots d'un verset : le maqqef les lie en
+# une seule unité d'accent, le paseq marque une courte pause.
+SIGNES_ENTRE_LES_MOTS = {"x-maqqef": "maqqef", "x-paseq": "paseq"}
+
+FORMES_DE_LETTRE = {"x-large": "grande", "x-small": "petite",
+                    "x-suspended": "suspendue"}
+
+
+def _mot_et_lettres(w, OSIS: str):
+    """Le texte entier d'un `<w>`, et la place des lettres marquées.
+
+    Une lettre agrandie, réduite ou suspendue par le scribe est dans une
+    balise à elle : `w.text` s'arrêterait avant (le ד du Shəmaʿ). Le texte se
+    recoud donc balise par balise, et la forme de chaque lettre se garde —
+    `itertext()` seul rendait le mot entier mais perdait ce que le codex
+    montre.
+
+    Les places se comptent en points de code dans `t`, donc **après** le
+    retrait des `/` d'OSHB : un lecteur du champ n'a jamais à savoir qu'ils
+    ont existé.
+    """
+    brut, lettres = w.text or "", []
+    for seg in w:
+        forme = FORMES_DE_LETTRE.get(seg.get("type", ""))
+        texte = "".join(seg.itertext())
+        if seg.tag.replace(OSIS, "") != "seg" or forme is None:
+            raise ValueError(
+                f"{w.get('id')} : balise inattendue dans un mot — "
+                f"{seg.tag} {seg.attrib}. La lire en silence la perdrait.")
+        debut = len(brut.lstrip().replace("/", ""))
+        brut += texte
+        lettres.append({"forme": forme, "debut": debut,
+                        "fin": debut + len(texte.replace("/", ""))})
+        brut += seg.tail or ""
+    return brut.strip(), lettres
 
 
 # --------------------------------------------------------------------------
@@ -325,10 +378,11 @@ def ecrire(sortie: Path, versets, livre: str) -> dict:
     sortie.parent.mkdir(parents=True, exist_ok=True)
     mots = 0
     with sortie.open("w", encoding="utf-8") as f:
-        for ch, vs, ws in versets:
+        for ch, vs, ws, *extra in versets:
             mots += len(ws)
-            f.write(json.dumps({"ref": f"{livre}.{ch}.{vs}", "c": ch, "v": vs, "w": ws},
-                               ensure_ascii=False, separators=(",", ":")) + "\n")
+            ligne = {"ref": f"{livre}.{ch}.{vs}", "c": ch, "v": vs, "w": ws}
+            ligne.update(extra[0] if extra else {})
+            f.write(json.dumps(ligne, ensure_ascii=False, separators=(",", ":")) + "\n")
     return {"versets": len(versets), "mots": mots}
 
 

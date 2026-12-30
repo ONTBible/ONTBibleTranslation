@@ -64,6 +64,8 @@ massorétique==, et leur hébreu n'a donc rien à quoi se comparer.
 import json, re, glob, os, sys, unicodedata
 from collections import defaultdict
 
+from vault_trees import DRAFTS, LOCKED
+
 EXPO = {"⁰":"0","¹":"1","²":"2","³":"3","⁴":"4","⁵":"5","⁶":"6","⁷":"7","⁸":"8","⁹":"9"}
 NIV3 = re.compile(r"\(\*([^*()]+)\*\s*/\s*([^)]*[א-ת][^)]*)\)")
 SEP  = re.compile(r"[\s־\-–—]+")
@@ -291,8 +293,8 @@ print("instrument éprouvé : 6 témoins, dont 3 qui doivent être signalés\n")
 
 ecartes, total, fautes = [], 0, 0
 par_classe = {}
-for chemin in sorted(glob.glob("locked/**/*.md", recursive=True) +
-                     glob.glob("brouillons/**/*.md", recursive=True)):
+for chemin in sorted(chemin for arbre in LOCKED + DRAFTS
+                     for chemin in glob.glob(f"{arbre}/**/*.md", recursive=True)):
     r = controler(chemin)
     if r is None:
         continue

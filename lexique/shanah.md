@@ -63,7 +63,8 @@ Son origine n'est pas sûre. Les dictionnaires rapprochent le mot d'un verbe *sh
 
 ## Formes
 
-shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · ben-meʾah shanah · bat-tishʿim shanah · ben-shemonim shanah we-shesh shanim
+shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · 
+ben-shemonim shanah we-shesh shanim
 
 ## Source
 

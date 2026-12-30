@@ -51,6 +51,8 @@ import sys
 import unicodedata
 from pathlib import Path
 
+from vault_trees import DRAFTS, LOCKED, is_under
+
 RACINE = Path(__file__).resolve().parent.parent
 
 # Les dossiers qu'on ne parcourt pas : ni le `.git`, ni les sources bibliques —
@@ -347,8 +349,8 @@ def chercher(terme: str) -> int:
             else "une fiche" if rel.startswith("lexique/")
             else "un dossier de travail" if rel.startswith("context/")
             else "l'ordre du corpus" if rel == "corpus-order.md"
-            else "un brouillon" if rel.startswith("brouillons/")
-            else "un texte verrouillé" if rel.startswith("locked/")
+            else "un brouillon" if is_under(rel, DRAFTS)
+            else "un texte verrouillé" if is_under(rel, LOCKED)
             else "ailleurs"
         )
         for n, ligne in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):

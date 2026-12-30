@@ -11,8 +11,10 @@ import re
 import sys
 from pathlib import Path
 
+from vault_trees import DRAFTS, IN_WRITING, LOCKED
+
 ROOT = Path(__file__).resolve().parent.parent
-READ = ("locked", "brouillons", "in-writing", "huqqot", "lexique")
+READ = LOCKED + DRAFTS + IN_WRITING + ("huqqot", "lexique")
 INTERNAL = re.compile(r"§\s?[\dA-Z]|CLAUDE\.md|qui est la règle générale")
 # Le pipeline découpe une ligne de tableau à chaque `|` : `[[Clé|Nom]]` y sort en
 # crochets bruts. Vu sur ontbible.com le 23 décembre 2026.

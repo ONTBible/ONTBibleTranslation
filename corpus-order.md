@@ -187,7 +187,9 @@ Conteneur : `62. igerot-aharei-hahurban`
 
 Le lecteur qui appuie longuement sur un verset reçoit le texte **dans sa
 langue** — l'hébreu du Westminster, le grec du SBLGNT, le guèze de Dillmann.
-Six livres ne peuvent rien lui donner, et il faut qu'il sache ==pourquoi==.
+Quatre livres ne peuvent rien lui donner. Un cinquième, *Tōlədōth*, ne lui donne
+qu'un témoin tardif, et pour une partie de ses versets. Dans les deux cas, il
+faut qu'il sache ==pourquoi==.
 
 **Ce n'est pas une erreur, c'est un fait d'histoire de la transmission.** Un
 écran vide laisserait croire à une lacune du corpus ; ces phrases disent ce qui
@@ -214,16 +216,28 @@ c'est l'erreur exacte qu'une session a commise trois jours de suite : ==dire
 | 37 | *Sefar Gibbarayaʾ* | Ses fragments araméens de Qumrân existent bien ; aucune édition n'en est encore librement réutilisable. | fichier |
 | 39 | *Ḥăzōn ʾAvřāhām* | Il ne nous est parvenu qu'en slavon, et aucune édition n'en est lisible par machine. | fichier |
 | 40 | *Tsawwāʾath Léwī* | Son araméen est attesté à Qumrân ; aucune édition n'en est encore librement réutilisable. | fichier |
-| 43 | *Ḥăzōn Bāřūkh* | Il ne survit qu'en syriaque ; son hébreu est perdu. | témoin ==À confirmer par l'auteur== |
 
-**Quatre de ces six phrases reposent sur la feuille d'introduction du livre**,
+**Quatre de ces cinq phrases reposent sur la feuille d'introduction du livre**,
 qui est l'organe où le §2.7 établit sa chaîne de transmission — *Tōlədōth*
 (« aucun manuscrit antique »), *Sefar Gibbaraya* (« 1Q23-24, 2Q26, 4Q203,
 4Q530-533, 6Q8 »), *Ḥăzōn ʾAvřāhām* (« quatre maillons du slavon »), et
 *Tsawwāʾath Léwī* par sa parenté de dossier avec le *Gibbaraya*.
 
-**Les deux autres n'ont pas encore d'introduction**, donc leur chaîne n'a pas
-encore été établie par le projet. Écrire au lecteur une phrase sur une assise
+**La cinquième, celle des *Yōvəlīm*, n'a pas encore d'introduction**, donc sa
+chaîne n'a pas encore été établie par le projet. Écrire au lecteur une phrase sur une assise
 textuelle que le dossier n'a pas posée, ce serait ==prendre un plan pour une
-source== — l'erreur que le journal a inscrite le 2 septembre. Elles sont donc
-proposées et marquées, non arrêtées.
+source== — l'erreur que le journal a inscrite le 2 septembre. Elle est donc
+proposée et marquée, non arrêtée.
+
+*Ḥăzōn Bāřūkh* a quitté ce tableau le 24 décembre 2026 : son syriaque est
+importé (`sources/syr-ocp/`), sur décision de l'auteur. Quand ses **parashiyyot**
+seront écrites, le lecteur recevra le texte, et non plus une phrase sur son
+absence.
+
+*Tōlədōth ʾĀdām wə-Ḥawwāh*, lui, ==reste dans ce tableau et reçoit un texte==,
+sur décision de l'auteur du 24 décembre 2026 (« Oui, avec l'avertissement ») :
+le grec de l'*Apocalypse de Moïse*, édité par Tischendorf
+(`sources/grc-tischendorf/`). La phrase demeure vraie et reste affichée
+au-dessus du grec — ce grec est l'un des témoins médiévaux qu'elle nomme. Le
+grec n'a pas de versets : une table dit quel chapitre fait face à quel verset
+(`sources/vis-a-vis/`), et un verset sans vis-à-vis ne montre rien.

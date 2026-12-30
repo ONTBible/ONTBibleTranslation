@@ -9,7 +9,7 @@ de l'ONT se lit **contre** un texte qu'elle n'a pas choisi.
 
 ---
 
-## Les cinq témoins
+## Les sept témoins
 
 | dossier | témoin | texte | analyse |
 |---|---|---|---|
@@ -18,8 +18,10 @@ de l'ONT se lit **contre** un texte qu'elle n'a pas choisi.
 | `grc-byz/` | Robinson-Pierpont, RP2018 | domaine public | domaine public |
 | `gez-dillmann/` | Dillmann 1851 — guèze | domaine public | *(aucune)* |
 | `lat-vulgata/` | Vulgate clémentine 1592 — latin | domaine public | *(aucune)* |
+| `syr-ocp/` | Codex Ambrosianus — syriaque, saisie de l'OCP | CC BY 4.0, avec permission | *(aucune)* |
+| `grc-tischendorf/` | Tischendorf 1866 — l'*Apocalypse de Moïse*, saisie de l'OCP | CC BY 4.0, avec permission | *(aucune)* |
 
-Le guèze et le latin ne sont pas des langues du corpus : voir plus bas.
+Le guèze, le latin et le syriaque ne sont pas des langues du corpus : voir plus bas.
 
 Les deux témoins grecs sont **côte à côte, sans marquage des divergences** —
 décision de l'auteur du 30 août 2026. L'un est éclectique, l'autre byzantin ;
@@ -123,6 +125,45 @@ L'ONT réunit ce que les éditions séparent — *Shemuel*, *Melakhim*,
 *Ezra-Nehemyah*, *Divrei Hayamim* — d'où plusieurs livres-sources sur un même
 numéro. Les références restent distinctes (`1Sam.1.1` et `2Sam.1.1`).
 
+## Les lettres que le scribe a écrites autrement — 30 décembre 2026
+
+Le codex écrit certaines lettres plus grandes, plus petites ou suspendues
+au-dessus de la ligne, et il retourne neuf nun entre deux versets. Le
+Westminster Leningrad Codex les marque, et `he-wlc/` les garde :
+
+    {"t":"שְׁמַ֖ע","lettres":[{"forme":"grande","debut":6,"fin":7}],"oshb":{…}}
+    {"ref":"Num.10.34",…,"nun_inverse":true}
+
+- `lettres` est sur le mot, à côté de `t` et **hors de l'îlot `oshb`** : c'est
+  une marque du codex, non une analyse d'OSHB ;
+- `debut` et `fin` comptent des **points de code** dans `t`, la fin exclue —
+  `t[debut:fin]` rend la lettre avec ses points et ses accents (`עִ֣`) ;
+- `forme` vaut `grande`, `petite` ou `suspendue` ;
+- `nun_inverse` est sur le verset **après lequel** le nun est écrit, comme
+  OSHB le place. Il est absent ailleurs.
+
+Il y en a vingt en tout : quatre grandes (les deux de *Dəvāřīm* 6:4, *Wa-yiqřāʾ*
+11:42, *Bə-midbař* 27:5), trois petites, quatre suspendues (dont le נ de
+*Shofətīm* 18:30) et neuf nun inversés (*Bə-midbař* 10, *Təhillīm* 107). Le
+WLC n'en marque pas davantage : d'autres listes en comptent plus, et ce
+dossier ne garde que ce que son témoin écrit.
+
+Ces champs sont facultatifs : un lecteur qui les ignore lit le même texte
+qu'avant. `scripts/eprouver-les-sources.py` refuse une lettre placée hors de
+son mot, et un `apres` qui n'est ni `maqqef` ni `paseq`.
+
+**Le maqqef et le paseq** — depuis le 30 décembre 2026 aussi. Le maqqef (`־`)
+lie deux mots en une seule unité d'accent ; le paseq (`׀`) marque une courte
+pause. Le signe va sur le mot **qu'il suit**, et `t` ne change pas :
+
+    {"t":"עַל","apres":"maqqef",…}
+
+`apres` vaut `maqqef` ou `paseq`, jamais les deux : 42 570 maqqef et 2 273
+paseq, chacun après un mot du même verset. Le maqqef se colle aux deux mots,
+sans espace (`עַל־גָּחוֹן`) ; le paseq s'écrit entre deux espaces (`יְהוָה ׀ אֶחָד`).
+Les douze qui sont à l'intérieur d'une lecture *qere* restent dans la chaîne
+`oshb.qere`, qui appartient à OSHB.
+
 ## Ce que le byzantin a demandé de coudre
 
 Robinson-Pierpont est publié en deux jeux disjoints, et aucun ne suffit :
@@ -178,8 +219,8 @@ critère d'inclusion de l'ONT écarte.
 manuscrits latins au Moyen Âge== parce qu'il la refusait. Robert Bensly l'a
 retrouvé en 1875 dans un manuscrit du IXᵉ siècle d'Amiens qui avait échappé au
 couteau — mais son édition n'existe qu'en fac-similé, et son OCR est illisible.
-Le syriaque, lui, n'a jamais subi cette censure : c'est par là que la lacune se
-comblera.
+Le syriaque, lui, n'a jamais subi cette censure : depuis le 24 décembre 2026,
+le passage se lit dans `syr-ocp/`, le second témoin de ce livre (plus bas).
 
 **Et la numérotation est celle de la norme, parce qu'un numéro de verset est un
 système de renvoi.** « Ḥazon Ezra 7:120 » doit désigner la même chose ici et
@@ -198,6 +239,11 @@ tenu sur quatre ancres — 7:36, 44, 50 et 68 tombant sur 7:106, 114, 120 et 138
     clémentine 7:1-35    →  7:1-35            inchangé
     clémentine 7:36-68   →  7:106-138         décalé de +70
     clémentine 7:69      →  7:139 + 7:140     défusionné
+    clémentine 5:55      →  5:55 + 5:56       défusionné à « Et dixi »
+
+La seconde fusion a été trouvée le 24 décembre 2026, en alignant le syriaque :
+lui portait un 5:56, et la réponse d'Ezra — *« Et dixi : Rogo Domine… »* — était
+collée à la fin du 5:55 latin.
 
 Les versets 36 à 105 n'existent donc pas dans ce fichier, et c'est la vérité :
 ils manquent au témoin latin.
@@ -205,16 +251,102 @@ ils manquent au témoin latin.
 L'épreuve garde la règle qui va avec : une source qui déclare une lacune doit
 dire ce que sa numérotation en fait.
 
+## Le syriaque, un manuscrit pour deux livres
+
+Le Codex Ambrosianus de Milan (B 21 inf., VIᵉ-VIIᵉ siècle), sigle `7a1`, porte
+les deux apocalypses que `syr-ocp/` contient :
+
+- ==*Ḥazon Barukh*==, dont c'est le seul témoin complet. Son hébreu est perdu.
+  Le manuscrit le dit lui-même dans sa suscription, gardée au manifeste : *« le
+  livre de la révélation de Baruch fils de Nériah, traduit du grec en
+  syriaque »* ;
+- ==*Ḥazon Ezra*==, à côté du latin : les deux témoins sont côte à côte, comme
+  les deux grecs, et le syriaque porte les 70 versets que le latin a perdus.
+  Décision de l'auteur du 24 décembre 2026.
+
+==C'est un témoin de second degré==, comme le guèze et le latin.
+
+**La saisie est celle de l'*Online Critical Pseudepigrapha*** (`2Bar-Syr.xml`,
+et la version syriaque de `4Ezra.xml`, saisie par Andy Chi Kit Wong), publiée
+sous CC BY 4.0. Ken Penner, qui dirige le projet, nous a en plus accordé une
+permission écrite le 2 septembre 2026 qui nomme `2Bar-Syr.xml` (issue #34 de
+leur dépôt ; `context/etat-des-sources.md`). Chaque fichier est épinglé par
+commit et par empreinte : un amont qui change arrête l'import.
+
+**On prend le texte établi, non l'apparat.** Chaque unité du fichier porte une
+ou plusieurs leçons ; l'`option="0"` est celle que l'éditeur a retenue — le
+manuscrit presque toujours, une correction savante parfois (Dedering, Ceriani,
+Charles). L'apparat n'est pas importé.
+
+**Pour Baruch, trois choses sont déclarées plutôt que masquées :**
+
+- ==les chapitres 1 à 77 seulement==. La Lettre de Baruch (78-87) a eu sa
+  propre transmission, et le fichier amont ne la porte pas ;
+- ==le verset 27:8 n'a pas de ligne==. Le manuscrit n'y porte que des blancs, et
+  l'édition garde le numéro ; le manifeste le nomme (`versets_sans_texte`) ;
+- ==la suscription n'est pas un verset==. Elle va au manifeste, où elle se lit.
+
+**Pour Ezra, la numérotation est celle du latin**, la moderne, pour qu'un renvoi
+désigne le même verset dans les deux témoins. Trois écarts de l'amont y sont
+ramenés, chacun vérifié contre la traduction anglaise que l'OCP publie à côté :
+
+    second 10:4      →  10:44            un chiffre perdu : « la femme que tu
+                                          as vue, c'est Sion » est 10:44
+    7:139            →  7:139 + 7:140    défusionné à « ܘܐܠܐ ܠܐ ܡܫܬܚܪ »,
+                                          « sinon, il ne resterait »
+    14:11-12         absents              le syriaque ne les porte pas
+
+Les deux témoins ont ainsi les mêmes numéros, à deux exceptions près, et elles
+sont dans les manuscrits : 7:36-105 n'est que syriaque, 14:11-12 n'est que
+latin.
+
+**Le syriaque s'écrit de droite à gauche**, et la liseuse le sait déjà
+(`Temoins.swift` range `syr` avec l'hébreu). Il lui faut une police qui porte
+l'alphabet syriaque : c'est à l'app de la fournir, et elle est prévenue.
+
+## Le grec de l'*Apocalypse de Moïse*, un témoin sans versets
+
+**Décision de Gloire du 24 décembre 2026**, au sélecteur : « Oui, avec
+l'avertissement ». *Tōlədōth ʾĀdām wə-Ḥawwāh* (n° 36) montre le grec que
+Tischendorf a édité en 1866, saisi par l'OCP (`AdamEve.xml`, la même permission
+de Ken Penner que pour Baruch). ==La phrase de `corpus-order.md` reste affichée
+au-dessus== : aucun manuscrit antique ne porte ce livre, et le grec ne nous vient
+que par des copies médiévales. Le livre a donc, seul de son espèce, une cause
+*et* un témoin.
+
+**Le grec n'a pas de versets.** Chacun de ses 43 chapitres est un seul bloc, et
+notre texte est une restitution, pas une traduction suivie : aucune plage
+biblique ne relie nos versets aux siens. Deux pièces le règlent :
+
+- `grc-tischendorf/ToledotAdam.jsonl` porte une ligne par chapitre,
+  `{"ref":"ToledotAdam.12.0","c":12,"v":0,…}` ; `v: 0` veut dire « bloc sans
+  verset », et le prologue est le chapitre 0 ;
+- `vis-a-vis/grc-tischendorf/toledot-adam-ve-chavah.json` dit, verset ONT par
+  verset ONT, quel chapitre raconte la même chose — ou rien. ==Mieux vaut rien
+  qu'un mauvais vis-à-vis.== La justification de chaque ligne est dans
+  `context/toledot-adam-ve-chavah/vis-a-vis-du-grec.md`.
+
+==L'existence de la table suffit à dire que le témoin s'accroche par blocs== :
+le manifeste n'a pas de drapeau pour cela, qui serait une seconde source de
+vérité. La liseuse écrit « chapitre N du grec » au-dessus du texte, pour que le
+lecteur ne croie pas lire le grec exact de son verset.
+
+`eprouver-les-sources.py` refuse une valeur de la table qui ne désigne aucun
+chapitre du témoin. Le compte des versets d'une unité, lui, ne se vérifie qu'au
+pipeline, qui sait les compter.
+
 ## Ce que cette couche ne couvre pas
 
-**64 livres ONT sur 70.** Les six qui restent sont le corpus étendu — ceux dont
+**66 livres ONT sur 70.** Les quatre qui restent sont le corpus étendu — ceux dont
 aucun témoin exploitable et librement réutilisable n'a encore été obtenu :
 
     06  Yovelim                    39  Ḥazon Avraham
-    36  Toledot Adam ve-Ḥawwah     40  Tsavaʾat Levi
-    37  Sefar Gibbaraya            43  Ḥazon Barukh
+    37  Sefar Gibbaraya            40  Tsavaʾat Levi
 
-Ils survivent en guèze, en slavon, en syriaque ou par fragments araméens. Pour
+Ils survivent en guèze, en slavon, en grec et en latin médiévaux ou par
+fragments araméens. *Ḥazon Barukh* a quitté cette liste le 24 décembre 2026,
+avec son syriaque, et *Tōlədōth* le même jour, avec le grec de
+l'*Apocalypse de Moïse* — sa phrase de transmission restant affichée. Pour
 le *Ḥazon Avraham*, ==il n'existe aucune édition slavonne ouverte et lisible
 par machine== : un appui long sur un de ses versets n'aura rien à montrer, et
 c'est précisément le livre en cours d'écriture.
@@ -454,6 +586,8 @@ reprise — seulement le lemme.
     ./scripts/importer-le-gueze-de-chanokh.py
     ./scripts/importer-le-latin-de-ḥazon-ezra.py
     ./scripts/importer-l-apparat-du-sblgnt.py
+    ./scripts/importer-le-syriaque-de-l-ambrosianus.py
+    ./scripts/importer-le-grec-de-l-apocalypse-de-moise.py
     ./scripts/eprouver-les-sources.py
 
 Les trois premiers écrivent chacun leur part de `MANIFEST.json` **sans toucher à

@@ -33,20 +33,30 @@ SOURCES = RACINE / "sources"
 # pas n'atteint jamais le lecteur.
 # `translitterations` : tirée de he-wlc par scripts/translitterer-les-sources.py,
 # ce n'est pas un témoin.
-OUTILS = {"pont-septante", "translitterations"}
+# `vis-a-vis` : pour un témoin sans versets, quel verset ONT fait face à quel
+# bloc. C'est une table du vault, éprouvée plus bas contre le témoin qu'elle vise.
+OUTILS = {"pont-septante", "translitterations", "vis-a-vis"}
 
 # Ce qu'un mot a le droit de porter, par source. Un champ inattendu est une
 # fuite : soit une donnée amont non déclarée, soit de la couche ONT qui
 # descend dans un espace sous licence étrangère.
 CHAMPS = {
-    "he-wlc": ({"t", "oshb"}, "oshb", {"seg", "lem", "morph", "id", "qere"}),
+    # `lettres` : la grande, petite ou suspendue lettre du codex, qui est une
+    # marque de L et non une analyse d'OSHB — d'où sa place hors de l'îlot.
+    # `apres` : le maqqef ou le paseq que le codex écrit après le mot.
+    "he-wlc": ({"t", "oshb", "lettres", "apres"}, "oshb", {"seg", "lem", "morph", "id", "qere"}),
     "grc-sblgnt": ({"t", "mgnt"}, "mgnt", {"pos", "parse", "mot", "norm", "lem"}),
     "grc-byz": ({"t", "strong", "parse"}, None, set()),
     # Le guèze ne porte aucune morphologie : rien à cloisonner, mais la liste
     # reste fermée — un champ inattendu resterait une fuite.
     "gez-dillmann": ({"t"}, None, set()),
     "lat-vulgata": ({"t"}, None, set()),
+    "syr-ocp": ({"t"}, None, set()),
+    "grc-tischendorf": ({"t"}, None, set()),
 }
+
+FORMES_DE_LETTRE = {"grande", "petite", "suspendue"}
+SIGNES_APRES = {"maqqef", "paseq"}
 
 
 def main() -> int:
@@ -205,10 +215,48 @@ def main() -> int:
                                     f"étrangère doit rester fermé")
                     if not mot.get("t"):
                         plainte(f"{cle}/{livre}.jsonl:{n} : mot sans texte")
+                    if "apres" in mot and mot["apres"] not in SIGNES_APRES:
+                        plainte(f"{cle}/{livre}.jsonl:{n} : `apres` vaut "
+                                f"{mot['apres']!r} — attendu {sorted(SIGNES_APRES)}")
+                    for lettre in mot.get("lettres", []):
+                        debut, fin = lettre.get("debut"), lettre.get("fin")
+                        if (lettre.get("forme") not in FORMES_DE_LETTRE
+                                or not isinstance(debut, int)
+                                or not isinstance(fin, int)
+                                or not 0 <= debut < fin <= len(mot.get("t", ""))):
+                            plainte(f"{cle}/{livre}.jsonl:{n} : lettre marquée "
+                                    f"hors du mot ou de forme inconnue — {lettre}")
+                if "nun_inverse" in v and v["nun_inverse"] is not True:
+                    plainte(f"{cle}/{livre}.jsonl:{n} : `nun_inverse` vaut "
+                            f"{v['nun_inverse']!r} ; il est présent et vrai, "
+                            f"ou absent")
             if versets != attendu["versets"] or mots != attendu["mots"]:
                 plainte(f"{cle}/{livre}.jsonl : {versets} versets / {mots} mots "
                         f"sur le disque, {attendu['versets']} / {attendu['mots']} "
                         f"au manifeste")
+
+    # -- les tables de vis-à-vis : chaque valeur désigne un bloc du témoin ---
+    for table in sorted((SOURCES / "vis-a-vis").glob("*/*.json")):
+        cle = table.parent.name
+        meta = doc["sources"].get(cle)
+        if meta is None:
+            plainte(f"vis-a-vis/{cle} : témoin absent du manifeste")
+            continue
+        livres = [l for l, m in meta.get("livres", {}).items() if m.get("slug") == table.stem]
+        if len(livres) != 1:
+            plainte(f"vis-a-vis/{cle}/{table.name} : aucun livre de {cle} n'a ce slug")
+            continue
+        blocs = {json.loads(l)["c"] for l in
+                 (SOURCES / cle / f"{livres[0]}.jsonl").read_text(encoding="utf-8").splitlines()}
+        for unite, valeurs in json.loads(table.read_text(encoding="utf-8")).items():
+            if not unite.startswith(f"{table.stem}-"):
+                plainte(f"vis-a-vis/{cle}/{table.name} : unité étrangère au livre — {unite}")
+            for rang, valeur in enumerate(valeurs, 1):
+                if valeur is not None and (not isinstance(valeur, str)
+                                           or not valeur.isdigit()
+                                           or int(valeur) not in blocs):
+                    plainte(f"vis-a-vis/{cle}/{table.name} : {unite} ⁽{rang}⁾ → "
+                            f"{valeur!r}, qui ne désigne aucun bloc du témoin")
 
     for p in plaintes[:40]:
         print(p, file=sys.stderr)

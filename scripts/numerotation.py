@@ -11,6 +11,8 @@ import glob
 import re
 import sys
 
+from vault_trees import DRAFTS, IN_WRITING, LOCKED
+
 # livre: (chapitre, premier, dernier) hébreu -> (chapitre, premier) français
 SHIFTS = {
     "Genèse": [((32, 1, 1), (31, 55)), ((32, 2, 33), (32, 1))],
@@ -84,7 +86,7 @@ def single_numbers(text):
 def main():
     with_context = "--context" in sys.argv
     count = 0
-    for root in ("locked", "brouillons", "lexique", "huqqot", "in-writing"):
+    for root in LOCKED + DRAFTS + IN_WRITING + ("lexique", "huqqot"):
         for path in sorted(glob.glob(f"{root}/**/*.md", recursive=True)):
             for number, reference, expected, around in single_numbers(open(path, encoding="utf-8").read()):
                 count += 1
