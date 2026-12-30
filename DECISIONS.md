@@ -82,12 +82,14 @@ désigné, et cet index n'en est qu'une table.*
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 59 | Le construit ne s'absorbe pas — décision de l'auteur du 26 septembre 2026. |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 81 | …ne. Premier emploi Genèse 3:24. Décision de l'auteur du 16 décembre 2026 : un intraduisible, non… |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 83 | …`parashiyyot` (פָּרָשִׁיּוֹת) — décision de l'auteur du 16 décembre 2026 : le yod porte un dages… |
-| `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 167 | Le mot d'or s'écrira *ʾèřèts*, décision de l'auteur du 23 décembre 2026 : |
-| `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 204 | …r. Le profil de Haran et Ḥaran. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, … |
+| `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 136 | lire : décision de l'auteur du 30 décembre 2026 (« Tout mot translittéré |
+| `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 161 | Le mot d'or s'écrira *ʾèřèts*, décision de l'auteur du 23 décembre 2026 : |
+| `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 198 | …r. Le profil de Haran et Ḥaran. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, … |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-05.md` | 17 | … plus que ce qui est d'ʾElohim (décision de l'auteur du 16 décembre 2026, après cette liste). C'… |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-05.md` | 18 | …3). Premier emploi Genèse 14:5. Décision de l'auteur du 16 décembre 2026 : un intraduisible, non… |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-06.md` | 17 | intraduisibles, décision de l'auteur du 20 août 2026, et se balisent partout où |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-10.md` | 5 | La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026. |
+| `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-11.md` | 26 | Tout mot translittéré s'ouvre — décision de l'auteur du 30 décembre 2026. |
 | `passages/2-5-ter-les-fiches-de-lexique-lexique-lemme-md-06.md` | 40 | Aucun lecteur ne voit nos règles — décision de l'auteur du 23 décembre 2026 : |
 | `passages/2-5-ter-les-fiches-de-lexique-lexique-lemme-md-07.md` | 16 | La fiche dit d'où elle le sait — décision de l'auteur du 23 décembre 2026 : |
 | `passages/3-1-verbes-fondamentaux-02.md` | 9 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
