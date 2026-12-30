@@ -14554,3 +14554,23 @@ Les fiches grecques traduites attendent sur `traductions-essai`, sous
 `traductions/<langue>/lexique/grec/` ; le pipeline ne les lit pas encore
 (app #1125). Les tables mot → fiche (`sources/fiches-grecques/`) viendront avec
 les fiches « une par personne ».
+
+## 30 décembre 2026 — les textes du vault passent sous `corpus/`, et les ḥuqqot suivent
+
+Décisions de l'auteur des 10, 24 et 30 décembre. Seuls les dossiers changent,
+aucun texte :
+
+    locked/              →  corpus/locked/
+    brouillons/          →  corpus/drafts/
+    in-writing/          →  corpus/in-writing/
+    huqqot/brouillons/   →  huqqot/drafts/
+
+Le corpus construit avant et après, par les pipelines de `webapp` et de
+`device`, ne diffère que par le champ `source` des unités à valider :
+`brouillons/…` y devient `drafts/…`.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | ==ne se fusionne qu'une fois `app-store` capable de lire ces noms== : la CI du vault juge avec son pipeline. Une branche ouverte avant le déplacement y porte ses nouveaux textes, sinon le pipeline refuse de construire et nomme les fichiers |
+| `ONTBibleApp` | rien de plus : #926 et #928 lisent les deux rangements |
+| `ONTBibleWebapp` | rien |

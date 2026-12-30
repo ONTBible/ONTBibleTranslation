@@ -5,10 +5,10 @@ direction: down
 texte: "Le cycle d'une unité" {
   class: group
   inwriting: "in-writing/\nl'atelier : au dépôt privé\nici, les 70 dossiers vides" {class: detail}
-  brouillons: "brouillons/\nattend la relecture\nvoyage déjà" {class: reader}
+  drafts: "drafts/\nattend la relecture\nvoyage déjà" {class: reader}
   locked: "locked/\nverrouillé\nla référence" {class: source}
-  inwriting -> brouillons: "sorti\nde l'atelier" {class: arrow}
-  brouillons -> locked: "validé,\nmême chemin" {class: arrow-gold}
+  inwriting -> drafts: "sorti\nde l'atelier" {class: arrow}
+  drafts -> locked: "validé,\nmême chemin" {class: arrow-gold}
 }
 
 appui: "Ce qui donne sa forme au texte" {
