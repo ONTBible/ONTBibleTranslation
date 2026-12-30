@@ -14508,3 +14508,17 @@ Le programme du site portait tout le texte, 8,6 Mo, et chaque livre l'alourdissa
 | `ONTBibleTranslation` | rien. Une correction arrive en ligne par le même chemin, au même moment |
 | `ONTBibleApp` | rien. Le contrat du pipeline et `dist/` sont lus comme avant |
 | `ONTBibleWebapp` | fait. Le droit de lecture et l'adresse sont posés par `infra/`, que la CI n'applique pas : `deployer.yml` refuse de livrer sans eux |
+
+## 30 décembre 2026 — le témoin hébreu garde les grandes, petites et suspendues lettres du codex
+
+Le codex écrit certaines lettres hors du gabarit ordinaire : le ע et le ד de *Dəvāřīm* 6:4 en grand, le נ de *Shofətīm* 18:30 suspendu au-dessus de la ligne, neuf nun retournés entre deux versets. `sources/he-wlc/` ne les gardait pas. Il les garde maintenant (vault, issue #358) : vingt marques en tout, celles que le Westminster Leningrad Codex écrit.
+
+- **Sur le mot**, un champ `lettres` : `[{"forme":"grande","debut":6,"fin":7}]`, en points de code dans `t`. Il est hors de l'îlot `oshb`, parce que c'est une marque du codex et non une analyse.
+- **Sur le verset**, `"nun_inverse": true` après lequel le nun est écrit.
+- ==Rien d'autre ne change== : le texte est le même, octet pour octet, sur les 23 213 versets, et l'import régénéré depuis le commit amont épinglé n'a ajouté que ces deux champs.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | fait. `eprouver-les-sources.py` refuse une lettre placée hors de son mot. Le maqqef et le paseq restent perdus à l'import, et c'est une question à part |
+| `ONTBibleApp` | rien d'obligatoire : le pipeline ignore les deux champs. S'il veut les montrer dans l'appui long, la forme est dans `sources/README.md` |
+| `ONTBibleWebapp` | rien. Le site n'affiche pas les témoins |

@@ -111,6 +111,38 @@ L'ONT réunit ce que les éditions séparent — *Shemuel*, *Melakhim*,
 *Ezra-Nehemyah*, *Divrei Hayamim* — d'où plusieurs livres-sources sur un même
 numéro. Les références restent distinctes (`1Sam.1.1` et `2Sam.1.1`).
 
+## Les lettres que le scribe a écrites autrement — 30 décembre 2026
+
+Le codex écrit certaines lettres plus grandes, plus petites ou suspendues
+au-dessus de la ligne, et il retourne neuf nun entre deux versets. Le
+Westminster Leningrad Codex les marque, et `he-wlc/` les garde :
+
+    {"t":"שְׁמַ֖ע","lettres":[{"forme":"grande","debut":6,"fin":7}],"oshb":{…}}
+    {"ref":"Num.10.34",…,"nun_inverse":true}
+
+- `lettres` est sur le mot, à côté de `t` et **hors de l'îlot `oshb`** : c'est
+  une marque du codex, non une analyse d'OSHB ;
+- `debut` et `fin` comptent des **points de code** dans `t`, la fin exclue —
+  `t[debut:fin]` rend la lettre avec ses points et ses accents (`עִ֣`) ;
+- `forme` vaut `grande`, `petite` ou `suspendue` ;
+- `nun_inverse` est sur le verset **après lequel** le nun est écrit, comme
+  OSHB le place. Il est absent ailleurs.
+
+Il y en a vingt en tout : quatre grandes (les deux de *Dəvāřīm* 6:4, *Wa-yiqřāʾ*
+11:42, *Bə-midbař* 27:5), trois petites, quatre suspendues (dont le נ de
+*Shofətīm* 18:30) et neuf nun inversés (*Bə-midbař* 10, *Təhillīm* 107). Le
+WLC n'en marque pas davantage : d'autres listes en comptent plus, et ce
+dossier ne garde que ce que son témoin écrit.
+
+Les deux champs sont facultatifs : un lecteur qui les ignore lit le même texte
+qu'avant. `scripts/eprouver-les-sources.py` refuse une lettre placée hors de
+son mot.
+
+==Relevé et non gardé== : le maqqef et le paseq, que l'import laisse tomber
+comme il laissait tomber ces lettres. Les mots liés par un maqqef s'affichent
+donc séparés par une espace. Leur rendu engage la forme que le pipeline
+affiche, et se décide avec lui.
+
 ## Ce que le byzantin a demandé de coudre
 
 Robinson-Pierpont est publié en deux jeux disjoints, et aucun ne suffit :
