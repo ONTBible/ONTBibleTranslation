@@ -41,14 +41,3 @@
 ---
 
 *Bə-řéʾshīth 12 — Version 1.0 — verrouillée*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 12 :*
-- *Lèkh-ləkhā — "va vers toi-même" : le départ et le chemin vers soi, ensemble. Le* ləkhā*, « à toi », porte le second ; Rashi et le Zohar s'y arrêtent déjà*
-- *Nivřəkhū — niphal de bāřakh : passif ("seront dotées en toi") ou réflexif ("se doteront par toi") — les deux lectures maintenues dans le corps ; la LXX et les écrits apostoliques ont retenu le passif (réception, non résolution)*
-- *Wa-yéřāʾ — "se laissa voir" (niphal de řāʾāh : mode de la révélation divine aux patriarches — distinct de "descendre")*
-- *Zèřaʿ — "descendance" (de zāřaʿ : semer — premier emploi dans le contexte de la promesse à [[ʾAvřāhām]])*
-- *Yāfāh — "belle" (yāfāh + mařʾèh : beauté comme réalité fonctionnelle visible)*
-- *Gūř/ger — "séjourner comme étranger" (statut de vulnérabilité sans ancrage — anticipe le séjour de Yisřāʾél en [[Mitsřayim]])*
-- *Řāʿāv — "famine" (rupture fonctionnelle de l'alimentation)*
-- *Nəgāʿīm — "plaies" (premier emploi — le mot revient au singulier en Exode 11:1)*
-- *Wā-lékh ([[Pařʿoh]]) vs lèkh-ləkhā (YHWH) : même racine, sens opposés — renvoi vs vocation*
-- *Bə-řéʾshīth 13 : Genèse 13:1-18 — retour de [[Kenaʿan|Kənaʿan]], séparation d'[[ʾAvřāhām]] et [[Lōt]], renouvellement de la promesse*

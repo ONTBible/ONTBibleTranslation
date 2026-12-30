@@ -77,11 +77,3 @@
 ---
 
 *Bə-řéʾshīth 18 — Version 1.0 — verrouillée*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 18 :*
-- *==Mishpāt== (מִשְׁפָּט) — intraduisible. L'acte de jugement rendu dans l'ordre cosmique — concret, situationnel. Souvent uni à **tsədāqāh** : *tsədāqāh ū-mishpāt* est le couple constitutif du droit divin hébraïque, posé en v.19 — traversera tout le corpus des Nəvīʾīm (*Ésaïe* 1:27, *Amos* 5:24, *Jérémie* 22:3). Pluriel : **mishpātīm**. Premier emploi dans l'ONT*
-- *==Řāshāʿ== (רָשָׁע) / ==řəshāʿīm== — intraduisible. Le vis-à-vis de **tsaddīq** (posé en *Genèse* 6:9) : au tribunal, celui qui est dans son tort. Le mot dit un verdict (*Deutéronome* 25:1) avant de dire un caractère. La paire **tsaddīq**/**řāshāʿ** est constitutive de tout le droit divin hébraïque. Premier emploi dans l'ONT (v.23)*
-- *==Shofét== (שֹׁפֵט) / ==shofətīm== — intraduisible. De *shāfat* (שָׁפַט) — même racine que **mishpāt**. Celui qui exerce le **mishpāt** dans une situation concrète, non le magistrat de tribunal au sens moderne. *Shofét kol-hā-ʾāřèts* (v.25) — titre de souveraineté cosmique universelle de **YHWH**. Écho vers le livre *Shofətīm* : les **shofətīm** de Yisřāʾél exercent le **Mishpāt** de **YHWH** dans l'histoire concrète. Premier emploi dans l'ONT*
-- *Ambiguïté des trois **ʾīsh** maintenue tout au long : nommés *ʾănāshīm* (v.2, 16, 22), jamais **malʾākhīm** dans ce texte — ils ne recevront ce titre qu'en *Genèse* 19:1. L'identification entre **YHWH** et les visiteurs n'est pas résolue par le texte*
-- *==Zaʿăqāh== (זַעֲקָה) — le cri, souvent celui de l'opprimé, que **YHWH** entend (*Exode* 22:22 (22:23)) ; Ézéchiel reproche à [[Sedom|Sədom]] d'avoir laissé le pauvre sans soutien (16:49). Écho de *Genèse* 4:10 (le sang d'Hèvèl qui crie depuis l'**ʾădāmāh**) et anticipation de *Exode* 3:7 (le cri de Yisřāʾél en Mitsřayim). La *zaʿăqāh* appelle le **mishpāt** — c'est elle qui déclenche la descente (v.21)*
-- *Intercession (v.23-32) — structure décroissante 50→45→40→30→20→10. [[ʾAvřāhām]] ne demande pas la suspension du **mishpāt** : il demande que le **mishpāt** soit exercé dans sa plénitude en tenant compte des **tsaddīqīm**. *Ḥālīlāh ləkhā* (v.25) : formule de protestation théologique. La limite à dix reste sans réponse — le texte ne dit pas ce qui se serait passé en dessous*
-

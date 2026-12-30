@@ -44,14 +44,3 @@
 ---
 
 *Bə-řéʾshīth 16 — Version 1.0 — verrouillée*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 16 :*
-- *==malʾākh== (מַלְאַךְ) — intraduisible. L'envoyé-fonctionnaire de **YHWH** — non pas "ange". Ambiguïté délibérée entre le **malʾākh** et **YHWH** lui-même maintenue tout au long du récit. Forme combinée : **malʾakh** **YHWH**. Premier emploi dans l'ONT*
-- *==ʾÉl Řŏʾī== (אֵל רֳאִי) — intraduisible. "**ʾÉl** qui me voit", "**ʾÉl** de la vue". Nom divin unique dans toute la Bible — donné par ==Hāgāř==. Premier emploi dans l'ONT*
-- *==Bəʾéř laḥay řoʾī== (בְּאֵר לַחַי רֹאִי) — "le puits du Vivant qui me voit". Porte le **shém** de la rencontre avec **ʾÉl Řŏʾī***
-- *==Yishmāʿéʾl== (יִשְׁמָעֵאל) — "**ʾÉl** entend". **Shém** théophore construit sur *shāmaʿ* (entendre). Premier emploi dans l'ONT*
-- *==Shifḥāh== (שִׁפְחָה) — intraduisible. La servante attachée à la sphère d'une **ʾishshāh**, qui peut être donnée en **ʾishshāh** seconde pour engendrer au nom de la maîtresse. L'hébreu a un second mot, *ʾāmāh*, qu'il emploie pour les mêmes femmes : [[Hagar|Hāgāř]] le portera au chapitre 21 de la *Genèse*. « Servante » nomme un emploi ; la **shifḥāh** est une position dans une maison, et c'est cette position que le récit met en mouvement. C'est pourquoi l'ONT garde le mot hébreu*
-- *Gəvèřèth (גְּבֶרֶת) — celle qui l'emporte dans sa maison, la maîtresse de maison. Traduit "maîtresse" avec niveau 3*
-- *Ḥāmās (חָמָס) — déjà posé en Genèse 6:11. Violence structurelle, injustice renversant l'ordre — ici au niveau personnel et légal*
-- *ʿĀnāh (עָנָה) — affliger, accabler. Écho interne : [[Sarai|Sāřay]] afflige [[Hāgāř]] (v.6) → **YHWH** entend son affliction *ʿonyékh* (v.11) → inscrit dans le **shém** d'Yishmāʿéʾl. Même terme décrit l'affliction de Yisřāʾél en [[Mitsřayim]]*
-- *Pèřèʾ ʾādām (פֶּרֶא אָדָם) — "l'**ʾĀdām** onagre" : l'être humain à l'état d'onagre sauvage. Pas une malédiction : dans Job 39:5-6, c'est **YHWH** qui donne à l'onagre sa liberté*
-- *Bə-řéʾshīth 17 : Genèse 17:1-27 — la **Bəřīth** de la circoncision, [[ʾAvřāhām]] et [[Sāřāh]] (reformulation des **shém**), la promesse sur [[Yishmāʿéʾl]]. Un nouveau nom divin y paraît, **ʾÉl Shadday**, et la **mīlāh** y devient le signe de la **Bəřīth**.*

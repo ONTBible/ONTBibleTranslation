@@ -36,15 +36,3 @@ et que [[Kenaʿan|Kənaʿan]] soit serviteur pour lui. »
 ---
 
 *Bə-řéʾshīth 9 — Version 1.1 — verrouillée*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 9 :*
-- *ʾĪsh hā-ʾădāmāh — "l'**ʾīsh** de la *ʾădāmāh*" — [[Noaḥ]] s'établit dans la relation à la *ʾădāmāh* que [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] avait espérée*
-- *Gālāh — "se découvrir" (de gālāh : mettre à nu / aller en exil — deux sens d'une seule racine)*
-- *ʿÈřwāh — "nudité exposée" — dimension de transgression : ce qui ne doit pas être vu*
-- *Nāfats — "se disperser" — verbe voisin de celui de Bāvèl (pūts, Bə-řéʾshīth 11)*
-- *ʾĀřūř — "frappé de dysfonctionnement" — confirmé (Bə-řéʾshīth 3, 4, 9)*
-- *ʿÈvèd ʿăvādīm — superlatif sémitique : serviteur en degré absolu*
-- *Bāřūkh dirigé vers YHWH — "acclamé soit" : acclamation de la **Kāvōd** divine, non dotation humaine (l'être humain ne dote pas YHWH)*
-- *Shākhan — "demeurer" — même racine que mishkān : ambiguïté du sujet en v.10 maintenue délibérément*
-- *Wa-yāmoth — refrain de Bə-řéʾshīth 5 revenant pour clore le cycle de [[Noaḥ]]*
-- *Dotation de [[Yafet|Yèfèth]] (v.10) — les tentes restent à Shém. [[Yāwān]], la Grèce, est fils de [[Yafet|Yèfèth]] (10:2) : deux paroles anciennes sur la Tōřāh en grec, l'une qui l'accueille (*Bereshit Rabbah* 36, 8), l'autre qui la pleure (*Soferim* 1:7). Fil repris en Bə-řéʾshīth 10 (glose de [[Yāwān]])*
-- *Bə-řéʾshīth 10 : Genèse 10:1-32 — la table des nations (tōlədoth de Shém, [[Ḥām]], [[Yafet|Yèfèth]])*

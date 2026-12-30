@@ -57,24 +57,6 @@
 
 ---
 
-### Notes de la **pāřāshāh**
-
-- [[Barisat]] *n'est pas dans ce chapitre : il paraît dans la **pāřāshāh** ②, au chapitre V du livre.*
-
-- *==Sur quoi cette pāřāshāh repose==, nommément. Le slavon d'église n'existe dans aucune édition lisible par machine, et aucun manuscrit n'en est transcrit en accès ouvert. On travaille donc sur ==deux traductions savantes du domaine public==, dont la seconde connaît la première : celle de ==Box et Landsman, 1918== (anglaise, faite sur le Codex Sylvester, avec les variantes en note), et celle de ==Bonwetsch, 1897== (allemande, avec les variantes des manuscrits que l'auteur connaît). La feuille d'introduction donne la chaîne entière — hébreu, grec, slavon, éditions, ONT — et la façon dont elle se remonte.*
-
-- *==Merumath porte peut-être un nom qui parle==, et c'est l'éditeur de 1918 — hébraïsant de formation — qui le propose : *ʾèvèn məřūmāh* (אֶבֶן מְרוּמָה), ==la pierre de tromperie==. [[Barisat]], qui paraîtra à la **pāřāshāh** ②, se lit *bař ʾishtāʾ* (בַּר אִשְׁתָּא) en araméen : ==fils du feu== — et c'est le feu qui le mangera. Cette seconde lecture est la mieux reçue ; la première est discutée. Si elles sont justes, ces idoles portent des noms qui annoncent leur sort, ce qui dispense le récit de tout commentaire.*
-
-- *==Les ʾĕlohīm de Tèřaḥ, et pourquoi le mot n'est pas changé.== L'hébreu emploie *ʾĕlohīm* pour le Créateur et pour les dieux d'une maison, sans marque qui les sépare, et l'ONT ne s'autorise pas à en ajouter une : ce serait trancher à la place du texte. Ce qui les sépare, le v.37 le dit, et c'est une place : est **ʾĔlohīm** ==celui qui assigne==. L'hébreu emploie d'ailleurs le mot pour une place tenue devant quelqu'un, celle de [[Mosheh|Moshèh]] devant [[Parʿoh|Pařʿoh]] (*Exode* 7:1). C'est ici le premier emploi de **ʾĕlohīm** pour des dieux fabriqués.*
-
-- *==Une divergence entre témoins est restituée et signalée, jamais harmonisée.== Le raisonnement intérieur des v.36-38 manque au manuscrit le plus ancien et se lit dans d'autres ; l'éditeur y voit une addition. L'ONT le rend et le signale en glose. Le fait notable est que ==la même pensée se trouve dans le manuscrit ancien au v.54==, dite tout haut : l'addition anticipe, elle n'invente pas. Même traitement pour le nom du dieu de fer, qui flotte entre trois formes, et pour le fleuve, qu'un témoin remplace par la mer Salée.*
-
-- *==Ce que la restitution du niveau 3 s'autorise ici.== Ce livre ne nous parvient dans aucune langue qui soit la sienne, et toute translittération y est ==une restitution raisonnée== (intro). Sont restitués les mots que le corpus fixe déjà — *ʿāvad*, *qūm*, *lév*, *ʾèvèn*, *řoʾsh*, **ḥokhmāh** — plus *pāsal*, que la chaîne donne par le grec et qui porte l'étymologie de *pèsèl*, *bāqash* pour la quête du v.2, et *ḥămōř* pour l'âne. ==Aucun **shém** hébreu n'est proposé== pour [[Nahon]], [[Fandana]] ni [[Gūř]], dont les formes ne nous viennent que du slavon — et dont les manuscrits divergent entre eux.*
-
-- *==Aram et non « Syrie ».== Les deux traductions écrivent « Syrie » ; l'ONT garde la forme du corpus, et [[ʾĂřām]] est le nom que *Genèse* 10:22 emploie. De même [[Mitsřayim]] et non « Égypte ».*
-
-- *==L'ordre du raisonnement.== Cette **pāřāshāh** ne démontre pas, elle ==discerne==. Les v.43-46 ne sont pas des prémisses menant à une conclusion sur l'existence d'un être : ce sont quatre constats de charge non tenue, et le v.47 en tire une question. Le registre de la démonstration — la remontée des effets vers une cause — est proscrit dans tout ce livre : c'est ce qui sépare cette page d'une *theologia naturalis* grecque, et c'est aussi pourquoi [[ʾAvřāhām]] n'aboutira pas seul. ==Il faudra qu'une voix l'appelle==, et c'est la **pāřāshāh** ③.*
-
 ### Ancrages dans le corpus ONT
 
 - *Genèse* 11:26-32 (verrouillé) — [[Tèřaḥ]], [[Naḥor-fils-de-Teraḥ|Nāḥōř]], [[Hāřān]], [[ʾŪř Kasdīm]] : la maison où cette scène se tient.

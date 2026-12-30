@@ -88,17 +88,3 @@ ne marqueront pas de cessation (*loʾ yishbothū* / לֹא יִשְׁבֹּתו�
 ---
 
 *Bə-řéʾshīth 7 — Version 1.1 — en cours*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 7 :*
-- *==Tāhōř== / ==loʾ tāhōř== — laissé en hébreu (pureté fonctionnelle rituelle — intraduisible)*
-- *==ʾIshshāh== / ==ʾishtō== / ==ʾéshèth== / ==nəshé== — laissé en hébreu (déjà en pratique depuis Bə-řéʾshīth 2)*
-- *Tsippōř — "petit oiseau" (l'individu concret, distinct de ʿōf, la catégorie fonctionnelle)*
-- *Yəqūm — "ce qui se tient dans l'existence" (de qūm : tout ce qui a une stature dans le cosmos créé)*
-- *Zākhař — "se souvint" (un acte suit toujours — tournant du récit en *Genèse* 8:1)*
-- *Řéaḥ ha-nīḥoaḥ — "arôme de repos" (de nūaḥ, que le nom de [[Noaḥ]] fait entendre ; même famille que l'arche qui se pose, 8:4, et le lieu de repos de la colombe, 8:9)*
-- *==ʿOloth== — laissé en hébreu (offrandes ascendantes — de ʿālāh : monter. Jamais "holocauste")*
-- *Mizbéaḥ — "autel" + niveau 3 (de zāvaḥ : le lieu d'égorgement)*
-- *==Kāvōd== — laissé en hébreu (de kāvéd : pesanteur fonctionnelle d'une réalité dans l'ordre cosmique)*
-- *Qillél — "retirer de sa **kāvōd**" (de qālal : être léger — traiter comme une chose sans poids. Dit aussi maudire)*
-- *Loʾ yishbothū — "ne marqueront pas de cessation" (de shāvath — même racine que le Shabbat)*
-- *Lə-mishpəḥothéhèm — "selon leurs familles" (distinct de lə-mīnéhū, « selon son espèce », en Bə-řéʾshīth 1)*
-- *==Nəshāmāh== — laissé en hébreu (ici, le souffle de tout ce qui respire, bêtes comprises)*
