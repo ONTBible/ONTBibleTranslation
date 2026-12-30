@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*ʿUzzāʾ* / עֻזָּא). Le nom vient de *ʿoz*, « la force ». Le texte l'écrit aussi [[ʿUzzah|ʿUzzāh]], avec une autre lettre à la fin.
+(*ʿUzzāʾ* / עֻזָּא). Le nom vient de *ʿoz*, « la force ». Le texte l'écrit aussi *ʿUzzāh*, avec une autre lettre à la fin.
 
 ## La main tendue
 
@@ -27,7 +27,7 @@ Plus tard, [[Dawid|Dāwid]] reconnaît une erreur dès le départ. Le coffre dev
 
 ## Le nom d'un lieu
 
-Sur le moment, [[Dawid|Dāwid]] se fâche, puis il a peur. Le coffre n'ira pas plus loin ce jour-là. L'endroit reçoit un nom, Pèřèts [[ʿUzzah|ʿUzzāh]], « la brèche d'[[ʿUzzah|ʿUzzāh]] », parce que **YHWH** y a ouvert une brèche (*2 Samuel* 6:8).
+Sur le moment, [[Dawid|Dāwid]] se fâche, puis il a peur. Le coffre n'ira pas plus loin ce jour-là. L'endroit reçoit un nom, Pèřèts ʿUzzāh, « la brèche d'ʿUzzāh », parce que **YHWH** y a ouvert une brèche (*2 Samuel* 6:8).
 
 ## Voir aussi
 

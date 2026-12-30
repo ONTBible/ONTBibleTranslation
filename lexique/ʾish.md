@@ -17,7 +17,7 @@ Puis il s'éveille devant quelqu'un, et il parle : « *Celle-ci sera appelée* 
 
 *ʾĪsh*, *ʾishshāh* : à l'oreille, l'un semble le féminin de l'autre. Le verset joue de cette ressemblance, et l'ONT garde les deux mots pour qu'on l'entende.
 
-Les spécialistes disent pourtant que ==ce ne sont pas des mots de la même famille==. *ʾIshshāh* a des cousins partout : *aššatu* en akkadien, *ʾittətā* en araméen, *ʾunthā* en arabe. *ʾĪsh*, lui, est d'origine incertaine ; le phénicien et le moabite l'avaient aussi.
+Les spécialistes disent pourtant que ==ce ne sont pas des mots de la même famille==. *ʾIshshāh* a des cousins partout : *aššatu* en akkadien, *ʾittəthāʾ* en araméen, *ʾunthā* en arabe. *ʾĪsh*, lui, est d'origine incertaine ; le phénicien et le moabite l'avaient aussi.
 
 Le lien ne vient donc pas du dictionnaire. ==C'est le verset qui le crée.==
 

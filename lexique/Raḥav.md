@@ -16,7 +16,7 @@
 
 ## Ce que le corpus en fait
 
-Le texte l'appelle d'emblée *ʾishshāh zōnāh* (*zōnāh* / זוֹנָה) — ==celle qui se donne contre paiement==. Il ne l'adoucit pas. Le Targum araméen, plus tard, écrira *pundəqītā*, une aubergiste.
+Le texte l'appelle d'emblée *ʾishshāh zōnāh* (*zōnāh* / זוֹנָה) — ==celle qui se donne contre paiement==. Il ne l'adoucit pas. Le Targum araméen, plus tard, écrira *pundəqīthā*, une aubergiste.
 
 Sa maison est ==dans le mur même== de [[Yeriḥo|Yəřīḥō]] : elle habite l'enceinte. Deux hommes envoyés par [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] y entrent. Le roi le sait et envoie les chercher. Elle les cache sur le toit, sous des tiges de lin qui sèchent, et renvoie les gens du roi sur une fausse piste.
 

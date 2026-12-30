@@ -61,7 +61,7 @@ Regarde les voyelles, et non les lettres. Le morceau de queue porte un ==a== fra
 
 C'est ici que ==l'oral aide==. En hébreu, une voyelle qui se trouve loin de l'accent, dans une syllabe ouverte, ==s'affaiblit en passant dans la bouche== : c'est ce qui fait *dəvāřīm* au pluriel de **dāvāř**, et *nəvīʾīm* au pluriel de **nāvīʾ**. Le *a* de *yāh*, placé en tête d'un long nom, se trouve loin de l'accent, et il devient ce *e* très bref : *yeho-*. On explique donc les deux par un seul et même nom, entendu à deux places.
 
-Un dernier indice, et il est minuscule. Le verbe dont le Nom paraît sortir — *hăwāh*, être, devenir — ==ne subsiste qu'à six exemplaires== dans tout le corpus hébreu, l'usage courant disant *hāyāh*. Et de ces six, ==un seul== porte la forme qu'aurait le Nom :
+Un dernier indice, et il est minuscule. Le verbe dont le Nom paraît sortir — *hăwāh*, être, devenir — ==ne subsiste qu'à cinq exemplaires== dans tout le corpus hébreu, l'usage courant disant *hāyāh*. Et de ces cinq, ==un seul== porte la forme qu'aurait le Nom :
 
 > *yəhūʾ* (יְהוּא), « *là il sera* » (Ecclésiaste 11:3).
 

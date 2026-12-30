@@ -31,7 +31,7 @@ Avant elle, **YHWH** **ʾĔlohīm** avait dit : « *Je lui ferai un* ʿézèř 
 
 ## ʾĪsh, ʾishshāh
 
-Le verset joue avec deux sons qui se ressemblent. On croirait que l'un est le féminin de l'autre. ==Les savants disent que non== : les deux mots n'ont pas la même origine. *ʾIshshāh* a pour cousins *aššatu* en akkadien, *ʾittətā* en araméen, *ʾunthā* en arabe.
+Le verset joue avec deux sons qui se ressemblent. On croirait que l'un est le féminin de l'autre. ==Les savants disent que non== : les deux mots n'ont pas la même origine. *ʾIshshāh* a pour cousins *aššatu* en akkadien, *ʾittəthāʾ* en araméen, *ʾunthā* en arabe.
 
 Le jeu est donc voulu. Le texte rapproche deux mots étrangers l'un à l'autre, comme il rapproche deux êtres. Le français ne peut pas le rendre ; l'ONT garde les mots hébreux.
 

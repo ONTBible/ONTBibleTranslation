@@ -11,7 +11,7 @@
 
 Une nuit, au gué du [[Yabboq]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a fait passer de l'autre côté sa maison, ses troupeaux, tout ce qu'il a. Lui reste en arrière, ==seul== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). Et un **ʾīsh** lutte avec lui jusqu'à ce que monte l'aube.
 
-Le verbe de la lutte est *wa-yéʾāvéq* (וַיֵּאָבֵק) — de *ʾāvāq*, la poussière : on s'empoigne au ras du sol, on roule. Et le texte fait sonner trois mots ensemble : [[Yabboq|Yabboq]] le gué, *yéʾāvéq* il lutte, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] l'homme.
+Le verbe de la lutte est *wa-yéʾāvéq* (וַיֵּאָבֵק) — peut-être de *ʾāvāq*, la poussière : on s'empoigne au ras du sol, on roule. Et le texte fait sonner trois mots ensemble : [[Yabboq|Yabboq]] le gué, *yéʾāvéq* il lutte, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] l'homme.
 
 L'**ʾīsh** ne l'emporte pas. Il touche le creux de la hanche, et la hanche se démet. Il demande à partir, parce que l'aube monte ; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] refuse : « *je ne te laisserai pas aller que tu ne m'aies doté* ».
 
