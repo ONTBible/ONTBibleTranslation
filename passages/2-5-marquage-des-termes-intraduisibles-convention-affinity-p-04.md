@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `fe053d2bfd1d3300`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 4. Empreinte de la section : `e6a450a4a6c36ca1`. Régénérer : `python3 knowledge/decouper.py`.*
 
 ==Passe du 12 septembre 2026== : 45 en forme nue, 29 avec l'article français,
   15 avec le `ha-`. Le personnage de *Toledot Adam ve-Ḥawwah* s'écrivait jusque-là
@@ -132,15 +132,9 @@
   n'est pas attestée dans le témoin, qui n'en porte que des dérivés :
   `מְחֹקֵק` le législateur, `חֲקֻקִים` gravés, `מְחֻקָּק` inscrit. C'est une forme
   de dictionnaire, et elle est gardée comme telle.)* Non « loi » ni « décret » : ce qui est gravé ==tient de soi-même==, on ne le rediscute pas, et le reste s'y appuie. Son jumeau masculin, *ḥoq* (חֹק), a le même sens de départ et ses emplois à lui : la part qui revient à quelqu'un, la limite qu'on ne passe pas. ==La différence ne se force pas== : aucun verset ne porte les deux (mesuré le 23 décembre 2026), et *Jérémie* 31:35-36 dit l'un puis l'autre de la même chose. C'est le nom ONT des énoncés permanents du corpus, et le pluriel donne son nom au dossier.
-  ==Un mot qui nomme le texte qu'on lit ne se balise pas.== *« la première
-  ḥuqqah »*, *« cette ḥuqqah dit »* restent nus : le mot y désigne ==le genre
-  du texte sous les yeux==, non le concept. Le gras est une promesse — *ce mot
-  cache quelque chose que le français rate* —, et il n'y a rien à apprendre en
-  touchant le nom de ce qu'on est en train de lire. ==Une marque qui promet sans
-  tenir s'use.== Même principe que le §2.10 : *le niveau 3 ne double pas la
-  marque*, parce que le contexte porte déjà la chose. On balise donc `**ḥuqqah**`
-  ==là où il désigne la chose elle-même== — la feuille d'introduction, une fiche,
-  un passage qui l'explique —, et nulle part ailleurs.
+  ==Le mot s'ouvre partout==, même quand il nomme le texte qu'on est en train de
+  lire : décision de l'auteur du 30 décembre 2026 (« Tout mot translittéré
+  s'ouvre », avant le §2.5 bis). La règle inverse, du 8 septembre, est retirée.
 - `**tevel**` — intraduisible : la terre ==en tant qu'elle est habitée et
   productive== (תֵּבֵל). Non « le monde », qui importe le *kosmos* grec — un tout
   ordonné qu'on contemple du dehors —, ni « l'univers ». Le mot ==ne prend jamais
