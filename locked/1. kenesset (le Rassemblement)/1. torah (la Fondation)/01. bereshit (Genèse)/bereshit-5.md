@@ -58,11 +58,3 @@
 ---
 
 *Bə-řéʾshīth 5 — Version 1.0 — verrouillée*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 5 :*
-- *Tōlədōth — "engendrements" (de yālad : ce qui sort d'un être et le prolonge dans le temps — marqueur structurel de *Bə-řéʾshīth*)*
-- *Wa-yāmoth — "et il mourut" (refrain de Bə-řéʾshīth 5 — présent pour chaque vie sauf [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]])*
-- *Hithhallékh — "cheminait" (hitpael : mode d'existence continu avec **ʾĔlohīm**, non acte ponctuel)*
-- *Wə-ʾénènnū — "il n'était plus" (à la place du refrain wa-yāmoth pour [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] — le silence est l'information)*
-- *Prénoms hébreux : [[Qénān]], [[Mahălalʾél]], [[Yèřèd]], [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Metoushelaḥ|Məthūshèlaḥ]], [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], [[Noaḥ]], [[Shem-fils-de-Noaḥ|Shém]], [[Ḥām]],* [[Yafet|Yèfèth]]
-- *[[Noaḥ]] — fait entendre nūaḥ (se poser) / yənaḥăménū — de nāḥam (consoler) : jeu de mots intraduisible noté en crochet*
-- *Bə-řéʾshīth 6 : commence avec *Genèse* 6:1 — les fils d'**ʾĔlohīm**, les **nəfīlīm**, et l'arche*

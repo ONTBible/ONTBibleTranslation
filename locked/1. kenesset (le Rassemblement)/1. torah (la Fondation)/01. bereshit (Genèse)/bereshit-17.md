@@ -47,12 +47,3 @@
 ---
 
 *Bə-řéʾshīth 17 — Version 1.0 — verrouillée*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 17 :*
-- *==ʾÉl Shadday== (אֵל שַׁדַּי) — intraduisible. Nouveau nom divin, que la *Genèse* lie cinq fois sur six à la fécondité (17:1 ; 28:3 ; 35:11 ; 48:3 ; 49:25). Distinct d'**ʾĔlohīm** (fonction cosmique), **YHWH** (nom personnel), **ʾÉl ʿÈlyōn** (souveraineté cosmique) et **ʾÉl Řŏʾī** (vision). Premier emploi dans l'ONT*
-- *==Mīlāh== (מִילָה) — intraduisible. L'inscription covenantale dans la chair — le signe de la **Bəřīth** gravé dans le corps. Non pas "circoncision" seul : la dimension de l'inscription covenantale permanente est constitutive du terme. Premier emploi dans l'ONT*
-- *==ʿOřlāh== (עָרְלָה) / ==ʿāřél== (עָרֵל) — intraduisibles. Au sens propre, le prépuce ; de là, selon Rashi, tout ce qui est fermé, comme l'oreille qui ne peut pas écouter (*Jérémie* 6:10). **ʿāřél** : celui dont l'**ʿořlāh** n'a pas été ôtée. Portée métaphorique large : **ʿořlāh** du **lévāv** (*Deutéronome* 10:16), des lèvres (*Exode* 6:12), du fruit (*Lévitique* 19:23). Premier emploi dans l'ONT*
-- *==Gōyim== (גּוֹיִם) / ==gōy== (גּוֹי) — intraduisibles. Le peuple-nation constitué dans sa réalité territoriale, ethnique et politique. Présent depuis *Bə-řéʾshīth* 10 (passe rétroactive accomplie) ; terme actif de la promesse ici : *ʾav-hămōn gōyim* — père d'une multitude de **gōyim** (v.4)*
-- *[[ʾAvřām]] → [[ʾAvřāhām]] / [[Sarai|Sāřay]] → [[Sāřāh]] — reformulation des **shém** covenantaux. *ʾAv-hămōn* (père d'une multitude) inscrit dans [[ʾAvřāhām]] ; *sāřāh* (souveraine) remplace [[Sarai|Sāřay]], où l'on entend "ma princesse". Non pas des changements administratifs : les **shém** disent ce qu'ils sont dans l'ordre de la **Bəřīth***
-- *==Tāmīm== (תָּמִים) = "intègre" — entier, sans fissure interne. Cohérence avec [[Noaḥ]] intègre (*tāmīm*) en *Genèse* 6:9. Non pas perfection morale abstraite*
-- *==Kāřéth== (כָּרֵת) = "retranché de son peuple" — l'une des peines les plus lourdes de la *Tōřāh*, que les rabbins nommeront ainsi. Du verbe *kāřath*, celui par lequel on « coupe » une **Bəřīth**. Pour Rashi, mourir sans enfant, avant son temps*
-- *==Li-hyōth ləkhā lé-ʾLohīm== (לִהְיוֹת לְךָ לֵאלֹהִים) — formule covenantale (v.7) : **YHWH** s'engage à être l'**ʾĔlohīm** d'[[ʾAvřāhām]]. Le nom fonctionnel cosmique devient objet d'un engagement de relation personnelle. Traverse tout le corpus : *Exode* 6:7, *Lévitique* 26:12, *Jérémie* 31:33*

@@ -64,28 +64,6 @@
 
 ---
 
-### Notes de la **pāřāshāh**
-
-- *L'échelle des éléments est ==prononcée à voix haute devant [[Tèřaḥ]]== : l'enfant ne rumine pas, il ==parle à son père==, et il le fait après avoir décidé de parler (v.35).*
-
-- *==Sur quoi cette pāřāshāh repose.== Le slavon d'église n'existe dans aucune édition lisible par machine, et aucun de ses manuscrits n'est transcrit en accès ouvert. On travaille sur ==deux traductions savantes du domaine public==, dont la seconde connaît la première : celle de ==Box et Landsman, 1918== (anglaise, faite sur le Codex Sylvester, avec les variantes en note), et celle de ==Bonwetsch, 1897== (allemande, avec les variantes des manuscrits que l'auteur connaît). La chaîne entière est donnée dans la feuille d'introduction.*
-
-- *==Le v.33 est écrit comme un hébreu ancien l'aurait pu l'écrire.== Le témoin y porte *« le corps soumis à son âme, l'âme à l'esprit, et l'esprit à la folie »*. On ne retrouve pas cet empilement dans la Bible hébraïque : les bêtes aussi y sont **nèfèsh** vivante (*Genèse* 1:24), et la **řūaḥ**, souffle et vent avant d'être un esprit, y est la même pour l'homme et pour la bête (*Qohèlèth* 3:19). L'ONT y voit donc la marque du passage par le grec.*
-
-    *Et la relecture a montré que ==la pensée, elle, n'est pas grecque==. Le verset est une exclamation d'impossibilité : les deux premiers maillons sont l'ordre normal, et c'est le troisième qui est absurde — l'esprit soumis à la folie. Ce que le texte fait est ==un renversement de l'ordre assigné==, exactement celui de la **pāřāshāh** ① : le sculpteur qui se trouve être l'**ʾĔlohīm** de ses **ʾĕlohīm**.*
-
-    *Le grec était donc dans le vocabulaire, non dans la figure. On garde la figure entière — trois subordinations dont la dernière est impossible — et on la dit dans les mots du corpus : l'ouvrage, l'ouvrier, la **ḥokhmāh** qui fait aboutir. ==L'empilement tombe avec les mots qui le portaient==, et rien de ce que le verset voulait dire ne se perd.*
-
-    *==C'est une restitution, et elle est déclarée comme telle== dans la glose du verset. L'ONT restitue le témoin ; elle n'importe pas une catégorie grecque. Quand les deux se contredisent, c'est le second qui l'emporte, parce que l'ONT n'est pas une édition du témoin slavon : elle cherche ce que le texte disait ==avant que le grec ne le traverse==. Aucun manuscrit ne porte sa formulation.*
-
-- *==Les divergences sont restituées et signalées, jamais harmonisées.== Le long passage des v.42-49 — la comparaison de [[Joavon]] et de [[Barisat]], et le pin abattu — manque au manuscrit le plus ancien ; l'éditeur y voit une addition et le juge obscur. On le rend et on le dit. De même pour le **shém** du frère, [[Haran|Ora]] / [[Haran|Oron]] dans un témoin et [[Naḥor-fils-de-Teraḥ|Nāḥōř]] dans d'autres ; et pour le v.53, où d'autres manuscrits ajoutent que le feu brûle les **ʾĕlohīm** de [[Tèřaḥ]] — l'ONT ne l'ajoute pas.*
-
-- *==Deux hébraïsmes que l'éditeur de 1918 propose, et ce qu'ils font apparaître.== *La-ʿăsōth ʿétsāh* au v.15 — accomplir un dessein, l'expression de *Ésaïe* 30:1 — met l'**ʿétsāh** dans la bouche d'un enfant qui sort d'une cour d'atelier : un mot des rois et de leurs conseillers, employé pour une besogne de maison. Le slavon n'est pas sûr à cet endroit. Et *la-ʿăvod* au v.61 — la terre assignée à **hā-ʾĀdām** pour qu'il la serve — ==referme la boucle ouverte au v.4 de la **pāřāshāh** ①== : le même verbe *ʿāvad* qui décrivait le service rendu aux **ʾĕlohīm** de [[Tèřaḥ]] disqualifie ici la terre, parce qu'elle est ce qu'on sert et non ce qui se sert. ==Aucune de ces deux résonances n'est visible dans le slavon== : c'est l'hébreu proposé qui les rend, et elles valent ce que vaut la proposition.*
-
-- *==« Je ne l'appelle pas El » — la forme du raisonnement.== Le refrain des v.57, 59, 64 et 66 n'est pas une réfutation mais ==un refus de nommer==. Dire d'une chose qu'elle est **ʾÉl**, c'est lui en donner la place : l'homme d'*Ésaïe* 44:17 le dit à son morceau de bois, et *Osée* 14:4 (14:3) fait promettre de ne plus le dire « *à l'ouvrage de nos mains* ». L'enfant ne prouve donc l'inexistence de rien — ==il s'abstient de conférer un office==, candidat après candidat, et finit par constater qu'il n'a personne à qui le conférer. C'est ce qui sépare cette page d'une *theologia naturalis* grecque, où l'on remonterait des effets vers une cause. Ici la remontée ==échoue==, et c'est le v.76 qui le dit.*
-
-- *==Ce que la restitution du niveau 3 s'autorise ici.== Sont restitués les mots que le corpus fixe déjà — *ʾākhal*, *sāvaʿ*, *tsāḥaq*, *ʾéfèř*, *ʾésh*, *ʾèřèts*, *mayim*, **kāvōd**, **ʿétsāh**, **řaʿ** — plus *métsaḥ* pour le front, et les deux hébraïsmes que l'éditeur signale lui-même, *la-ʿăsōth ʿétsāh* et *la-ʿăvod*. ==Aucun **shém** hébreu n'est proposé== pour [[Barisat]], [[Zucheus]] ni [[Joavon]], dont les formes ne nous viennent que du slavon et dont les manuscrits divergent : [[Joavon]] s'écrit aussi *Joauv*, *Joav* et *Jav* selon le témoin. [[Haran|Ora]] / [[Haran|Oron]] est glosé comme [[Hāřān]] sans être remplacé par lui.*
-
 ### Ancrages dans le corpus ONT
 
 - *Genèse* 1:16 (verrouillé) — les luminaires que le texte ne nomme pas : la démythologisation par le dedans, dont cette **pāřāshāh** fait le dernier barreau de son échelle.

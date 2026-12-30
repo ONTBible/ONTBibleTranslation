@@ -51,17 +51,3 @@
 ---
 
 *Bə-řéʾshīth 15 — Version 1.0 — verrouillée*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 15 :*
-- *==ʾĕmūnāh== (אֱמוּנָה) — intraduisible. Forme verbale *hèʾĕmin* rendue par "**ʾĕmūnā**" (verbe construit sur la même racine : [[ʾAvřām]] **ʾĕmūnā** en **YHWH**)*
-- *==tsədāqāh== (צְדָקָה) — intraduisible. Forme nominale de *tsèdèq* — ce qui est droit, ajusté. L'**ʾĕmūnāh** d'[[ʾAvřām]] est comptée comme **tsədāqāh***
-- *Maḥăzèh (מַחֲזֶה) — la vision ; ici aucune image n'est décrite, ce qui y vient est un **dāvāř**. De *ḥāzāh* : voir. Distinct de *wa-yéřāʾ* (« se laissa voir »)*
-- *Māgén (מָגֵן) — bouclier : **YHWH** se pose lui-même comme bouclier d'[[ʾAvřām]]. Écho de *miggén* en Genèse 14:20*
-- ***tařdémāh** (תַּרְדֵּמָה) — intraduisible : non « sommeil profond », qui est un sommeil qu'on a. Écho délibéré de Genèse 2:21, où elle tombe sur l'**ʾĀdām***
-- *ʾÉmāh (אֵמָה) — l'effroi, la terreur qui saisit*
-- *Ger (גֵּר) / gūř (גּוּר) — l'étranger résident sans droits de citoyen. La descendance d'[[ʾAvřām]] vivra dans le statut même d'[[ʾAvřām]]*
-- *ʿĀwon (עָוֹן) — la faute et son poids ; l'oreille y entend *ʿāwāh*, tordre, et le v.16 la montre qui s'accumule jusqu'à être complète. Distinct de *ḥātāʾ* et **řaʿ**. Déjà en Genèse 4:13*
-- *Kāřath bəřīth — couper une alliance : tournure ordinaire, qu'on explique d'habitude par la découpe des animaux*
-- *Tannūř ʿāshān / lappīd ʾésh — four fumant et torche de feu : théophanie de feu et de fumée, anticipe le* [[Sinai|Sīnay]]
-- *Bəřīth unilatérale confirmée : seul **YHWH** passe entre les morceaux — même logique que Bə-řéʾshīth 8*
-- *==ʾĂdonāy== (אֲדֹנָי) — intraduisible. De *ʾādōn* : le maître, le seigneur. Titre de maîtrise souveraine adressé à **YHWH** — distinct d'**ʾĔlohīm** et de **YHWH**. Combiné : **ʾĂdonāy** **YHWH** (v.2 et v.8). Premier emploi dans l'ONT*
-- *Bə-řéʾshīth 16 : Genèse 16:1-16 — [[Hāgāř]] et [[Yishmāʿéʾl]]. Le **malʾākh** **YHWH** y paraît pour la première fois, et [[Hāgāř]] y donne un nom divin que personne d'autre n'emploie, **ʾÉl Řŏʾī***

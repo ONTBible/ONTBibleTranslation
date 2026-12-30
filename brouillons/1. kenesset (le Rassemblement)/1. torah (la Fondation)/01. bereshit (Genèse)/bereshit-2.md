@@ -55,14 +55,3 @@ Celle-ci sera nommée **ʾishshāh** (*ʾishshāh* / אִשָּׁה), car de l'*
 ---
 
 *Bə-řéʾshīth 2 — Version 1.0 — en cours de révision*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 2 :*
-- *==YHWH== / יְהוָה — laissé en hébreu (décision de l'auteur)*
-- *==YHWH ʾĔlohīm== — les deux noms laissés en hébreu, juxtaposés sans ponctuation*
-- *Tōlədōth — "Voici les engendrements de"*
-- *==Nəshāmāh== (nishmath ḥayyīm) — laissée en hébreu*
-- *Tsélāʿ — "flanc" (non "côte")*
-- *ʿĀvad — "servir" (dimension sacerdotale)*
-- *Bānāh — "édifia" (terme architectural pour la femme)*
-- *ʿÉzèř kə-nègdō — "soutien qui lui corresponde"*
-- *Mōth tāmūth — "mourir, tu mourras" (infinitif absolu — la mort attachée à l'acte, comme en *1 Rois* 2:37)*
-- *==řaʿ== — intraduisible : opposé fonctionnel de **tōv**, ce qui rate sa destination. Premier emploi au verset 6*

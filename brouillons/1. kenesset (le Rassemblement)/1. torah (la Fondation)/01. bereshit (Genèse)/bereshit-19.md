@@ -66,14 +66,3 @@
 ---
 
 *Bə-řéʾshīth 19 — Version 1.0 — à valider (en attente de relecture de l'auteur)*
-*Décisions terminologiques et points à trancher, propres à ce Bə-řéʾshīth 19 :*
-- *Les **malʾākhīm** enfin nommés (v.1) : résolution de l'ambiguïté maintenue tout au long de *Bə-řéʾshīth* 18 (trois **ʾīsh**/**ʾănāshīm**, jamais **malʾākhīm**). Le titre oscille encore : **malʾākhīm** (v.1, 15) / **ʾănāshīm** (v.10, 12, 16) — oscillation restituée, non résolue*
-- *==Renversement== (*mahpékhāh* / מַהְפֵּכָה), de *hāfakh* (v.21, 25, 29) — traduit « renversement ». Il devient le terme technique de la catastrophe de [[Sedom|Sədom]] dans tout le corpus (*Deutéronome* 29:22 (29:23), *Ésaïe* 13:19, *Amos* 4:11, *Jérémie* 49:18)*
-- *==Ḥèsèd== (חֶסֶד, v.19) — ==premier emploi dans l'ONT==, décidé ==intraduisible== (comme **ʾĕmūnāh**, **tsədāqāh**) : la fidélité loyale envers celui à qui l'on est lié. Traitement définitif (plus ample) réservé à son locus central — *Exode* 34:6-7 (*řav ḥèsèd*) et *Ruth*.*
-- *==Sanwéřīm== (סַנְוֵרִים, v.11) — aveuglement soudain ; l'origine du mot est discutée. Mot rare (ici et *2 Rois* 6:18)*
-- *Double **YHWH** (v.24) : « **YHWH** fit pleuvoir… de la part de **YHWH** depuis les shāmayim » — redoublement du Nom, restitué sans être résolu*
-- *==Gofřīth wā-ʾésh== (soufre et feu, v.24), *nətsīv mèlaḥ* (colonne de sel, v.26) — traduits + niveau 3*
-- *Étiologies : [[Tsoʿař]] (jeu avec *mitsʿāř*, v.22), [[Mōʾāv]] (entendu *mé-ʾāv*, v.37), [[Bèn-ʿAmmī]] / [[ʿAmmōn]] (v.38) — noms au niveau 3 + glose ; *ʿad-ha-yōm* = regard du consignateur*
-- *Échos structurels : hospitalité de [[Lōt]] ↔ [[ʾAvřāhām]] (v.1-3 ↔ 18:2-8) ; *sāfāh* (v.15, 17) ↔ 18:23 ; *nāsāʾ pānīm* (v.21) ↔ *tissāʾ/nāsāʾthī* de l'intercession (18:24-26) ; *tsāḥaq* des gendres (v.14) ↔ rire de [[Sāřāh]] (18:12) ; *zākhař* (v.29) ↔ [[Noaḥ]] (8:1) ; la fournaise (v.28) ↔ [[Sinai|Sīnay]] (Exode 19:18) et la **Bəřīth** des morceaux (15:17)*
-- *La scène des filles (v.30-38) restituée sobrement, sans moralisation ni justification — le texte affirme l'origine des deux **gōyim**, il ne la juge pas*
-- *Le **mishpāt** de *Bə-řéʾshīth* 18 accompli : la cité entière se lève (v.4 — l'écho des dix **tsaddīqīm** demandés par [[ʾAvřāhām]]) ; **ʾĔlohīm** se souvient d'[[ʾAvřāhām]], et [[Lōt]] est renvoyé hors du renversement (v.29, *zākhař*)*

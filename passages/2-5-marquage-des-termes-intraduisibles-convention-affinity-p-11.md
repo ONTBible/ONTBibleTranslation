@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 11. Empreinte de la section : `121a7d2650b638c4`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 11. Empreinte de la section : `e6a450a4a6c36ca1`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - ==*Genèse* 2:7== — *« Majuscule à Gn 2:7 seulement »*. Au moment où **YHWH**
   **ʾElohim** la donne, c'est son souffle : **Neshamah**. Une fois donnée, c'est
@@ -23,16 +23,24 @@ plus maintenant ==qu'une seule chose==.
 
 **Appliquer dès la rédaction** — ne pas attendre une passe séparée.
 
-**`**...**` est EXCLUSIVEMENT réservé aux intraduisibles** — jamais pour l'emphase (mettre en valeur une phrase, un mot ordinaire ou un titre), **y compris dans les feuilles d'introduction et les notes** : le gras déclencherait à tort le style « Transliteration » d'Affinity au copier-coller, et l'app afficherait le mot en or, touchable, ouvrant une fiche de lexique vide. Pour l'emphase ordinaire, utiliser l'italique `*...*` ; pour une **accentuation**, voir §2.5 bis.
+**Tout mot translittéré s'ouvre — décision de l'auteur du 30 décembre 2026.**
+Ses mots, devant un *ha-Māshīaḥ* resté en italique : *« tout ce que tu repères
+dans mes fiches qui est directement écrit en translittération, aie le réflexe de
+lui donner une fiche et de le rendre cliquable »*. Le lecteur qui rencontre un
+mot hébreu ou grec au milieu d'une phrase française doit pouvoir le toucher.
 
-**Jusqu'où porte cet interdit — écrit le 8 septembre 2026, parce qu'il ne
-l'était pas.** La règle vaut pour ==ce qui est distribué== : le corps des
-traductions, les gloses, les notes de bas de section, les feuilles
-d'introduction, et les fiches de `lexique/`. Elle ne vaut pas pour les documents
-de travail du dépôt — ce `CLAUDE.md`, `SYNCHRONISATION.md`, les plans, les
-rapports —, où le gras d'insistance reste permis.
+*(Pas de liste ici : le pipeline lirait chaque tiret du §2.5 comme une entrée.)*
 
-Le motif n'est pas une tolérance, c'est ==la raison d'être de l'interdit==. Les
-deux dégâts qu'il prévient sont mécaniques : Affinity applique son style au
-copier-coller, et l'app affiche le mot en or et le rend touchable. ==Un fichier
-qui ne passe ni dans l'un ni dans l'autre ne peut produire ni l'un ni l'autre.==
+==Un mot== s'écrit `**mot**`, un nom de personne ou de lieu `[[clé|nom]]`.
+Deux mots qui se suivent s'ouvrent chacun.
+
+==Un mot sans fiche en reçoit une== (§2.5 ter), dans le même travail.
+
+==Une forme que deux fiches revendiquent== nomme la sienne :
+`**clé|mot**`. *Bənōth* est « les filles » ou « bâtir », et la phrase dit
+laquelle : `**bat|bənōth**`. ==Pas encore dans le corpus publié== : la
+branche `app-store`, qui bâtit l'app en vente, ne la lit pas.
+
+==Un mot grec== ouvre le lexique grec par `**grec/psukhē|psukhē**`. Même
+réserve : pas dans le corpus publié avant que la version de l'app qui l'ouvre
+soit en vente.

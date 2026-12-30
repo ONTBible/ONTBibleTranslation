@@ -59,16 +59,3 @@
 ---
 
 *Bə-řéʾshīth 11 — Version 1.0 — verrouillée*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 11 :*
-- *Sāfāh — "lèvre" (organe concret de la parole, non terme abstrait pour "langue")*
-- *Migdāl — "tour" (hauteur fortifiée)*
-- *Bālal — "confondre" → [[Bāvèl]] : étymologie hébraïque polémique contre "Bāb-ili" (la porte du dieu)*
-- *Ḥādal — "cessèrent" (cessation forcée de l'inachevé — distinct de shāvath, cessation souveraine de l'accompli)*
-- *Bātsař — "retenu/inaccessible" (de la même racine que forteresse)*
-- *ʿĂqāřāh — "stérile" (on y entend ʿāqař : arracher, déraciner — l'image d'une racine arrachée)*
-- *[[ʾAvřām]] — "père élevé" → [[ʾAvřāhām]] en Bə-řéʾshīth 17*
-- *[[Sarai|Sāřay]] — "ma souveraine" → [[Sāřāh]] en Bə-řéʾshīth 17*
-- *[[Tèřaḥ]] — sens non assuré : le bouquetin (akkadien *turāḫu*) ou la lune (yāřéaḥ) — contexte du culte lunaire d'Ur*
-- *[[Hāřān]] (personne, הָרָן) / [[Ḥāřān]] (ville, חָרָן) — deux **shém** distincts en hébreu, distingués dans l'ONT : he contre het*
-- *[[Yiskāh]] — non identifiée par le texte lui-même (tradition d'identification à [[Sarai|Sāřay]] non tranchée)*
-- *Bə-řéʾshīth 12 : Genèse 12:1-20 — la parole de YHWH à [[ʾAvřāhām]] et la promesse de [[Kenaʿan|Kənaʿan]]*

@@ -22,40 +22,14 @@
 
 ## Le feu
 
-¹² que le feu (*ʾésh* / אֵשׁ) descendit *[il ==descend==, comme la voix. Toute cette **pāřāshāh** est faite de choses qui viennent d'en haut, après deux **pāřāshiyyōth** où l'enfant essayait de remonter]*, ¹³ et il mangea (*ʾākhal* / אָכַל) *[le feu « mange » en hébreu — verbe ordinaire, non métaphore. Le même qu'à la **pāřāshāh** ②, où le feu avait mangé [[Barisat]], le dieu de bois posé pour le garder. ==Ce qui avait consumé un dieu consume maintenant la maison qui les fabriquait==]* [[Tèřaḥ]] mon père, et sa maison, et tout ce qui était dedans *[le témoin le plus ancien dit que [[Tèřaḥ]] périt, et l'ONT le rend — ==il ne corrige pas un témoin sur la foi d'un autre==.]* *[Ce que *Genèse* 11:32 dit par ailleurs de la fin de [[Tèřaḥ]] est une tension réelle, et elle est portée en note plutôt qu'effacée ici]*, ¹⁴ jusqu'au sol, quarante coudées *[==quarante== — la Torah compte souvent ainsi le temps d'un passage : quarante jours de pluie, quarante ans de désert. C'est aussi le délai donné à [[Ninweh|Nīnəwéh]] avant d'être « *retournée* » (*Jonas* 3:4), et le verbe est celui de [[Sedom|Sədom]] retournée sous le feu (*Genèse* 19:25).]* *[Ici le nombre compte des coudées, non des jours ; mais c'est encore du feu, et encore ==un lieu retourné jusqu'au bout==. Ce n'est pas la maison qui brûle, c'est le sol sous elle qui cesse d'être un lieu. Le chapitre s'arrête là. Le fils ne dit rien de ce qu'il voit]*.
+¹² que le feu (*ʾésh* / אֵשׁ) descendit *[il ==descend==, comme la voix. Toute cette **pāřāshāh** est faite de choses qui viennent d'en haut, après deux **pāřāshiyyōth** où l'enfant essayait de remonter]*, ¹³ et il mangea (*ʾākhal* / אָכַל) *[le feu « mange » en hébreu — verbe ordinaire, non métaphore. Le même qu'à la **pāřāshāh** ②, où le feu avait mangé [[Barisat]], le dieu de bois posé pour le garder. ==Ce qui avait consumé un dieu consume maintenant la maison qui les fabriquait==]* [[Tèřaḥ]] mon père, et sa maison, et tout ce qui était dedans *[le témoin le plus ancien dit que [[Tèřaḥ]] périt, et l'ONT le rend — ==il ne corrige pas un témoin sur la foi d'un autre==.]* *[*Genèse* 11:32 dit autre chose : [[Tèřaḥ]] meurt à [[Ḥāřān]] la ville, à deux cent cinq ans. ==Les deux récits ne s'accordent pas, et l'ONT ne les accorde pas==]*, ¹⁴ jusqu'au sol, quarante coudées *[==quarante== — la Torah compte souvent ainsi le temps d'un passage : quarante jours de pluie, quarante ans de désert. C'est aussi le délai donné à [[Ninweh|Nīnəwéh]] avant d'être « *retournée* » (*Jonas* 3:4), et le verbe est celui de [[Sedom|Sədom]] retournée sous le feu (*Genèse* 19:25).]* *[Ici le nombre compte des coudées, non des jours ; mais c'est encore du feu, et encore ==un lieu retourné jusqu'au bout==. Ce n'est pas la maison qui brûle, c'est le sol sous elle qui cesse d'être un lieu. Le chapitre s'arrête là. Le fils ne dit rien de ce qu'il voit]*.
 
 ---
-
-### Notes de la **pāřāshāh**
-
-- *==Ce qui descend, et pourquoi c'est la charnière du livre.== Les deux **pāřāshiyyōth** précédentes montent : l'enfant porte, éprouve, remonte une échelle d'échelon en échelon — et échoue. Celle-ci ne contient que des mouvements descendants : la voix vient, le feu descend. ==La structure du corpus est là tout entière== — **YHWH** descend et prend, on ne gravit pas jusqu'à lui. Le livre paraît raconter une ascension ; il raconte en réalité un homme qui est porté, et cette **pāřāshāh** est l'endroit où ça se décide.*
-
-- *==Ce que la voix ne fait pas== (v.6). Elle répond « c'est moi » et ne donne aucun **Shém**. Le rendu s'y tient strictement : aucune formule d'auto-présentation, aucun jeu sur *ʾèhyèh*. La question du Nom relève de *Shəmōth* 3, qui est ==la décision la plus importante du projet après **ʾĔlohīm**==, et un livre des Nistāřōth n'a pas à la trancher par la bande.*
-
-- *==« Afin que toi non plus tu ne sois pas tué »== (v.9). La tournure se lit deux fois dans la Torah : sors, « *de peur que tu ne sois emporté* » (*Genèse* 19:15), écartez-vous de leurs tentes, « *de peur que vous ne soyez emportés* » (*Nombres* 16:26). Elle avertit celui qui peut encore partir ; elle ne le condamne pas. ==Il n'y a pas de sentence contre [[ʾAvřāhām]]==, il y a un lot dont il sortirait ou non. Rester, c'est partager le sort de ce à quoi l'on tient.*
-
-- *==Le feu qui avait déjà mangé.== Le même verbe *ʾākhal* revient de la **pāřāshāh** ②, où le feu avait mangé [[Barisat]], le dieu de bois qu'on avait posé pour le garder. ==Ce qui a consumé un dieu consume la maison qui les fabriquait== : le récit n'a pas besoin de le dire, il lui suffit de reprendre le mot.*
-
-- *==Le feu prend [[Tèřaḥ]], et c'est le témoin ancien qui le dit.== La question s'est posée en écrivant, et elle a été tranchée sur les manuscrits plutôt que sur la vraisemblance.*
-
-    *Le ==Codex Sylvester==, le plus ancien des témoins slavons, porte : un bruit de tonnerre vint, « et ==le== brûla, lui et sa maison, et tout ce qui était dans sa maison, jusqu'au sol, quarante coudées ». Le pronom vise [[Tèřaḥ]], et le texte ne l'atténue pas. C'est un autre manuscrit, plus tardif, qui dit que le feu tomba des Cieux.*
-
-    *==Et la version où [[Hāřān]] périt est une insertion.== D'autres manuscrits — A, K, R —, copiés dans la *Paleja*, ajoutent dans ce chapitre la légende d'[[ʾAvřāhām]] incendiant le temple d'idoles, son frère avec. Elle est ==absente du Sylvester==. Les éditeurs y voient une addition de copiste, et une addition qui ==harmonise== : elle vient combler le silence de *Genèse* 11:28 sur la mort de [[Hāřān]], et rejoindre *Jubilés* 12:12-14. Exactement le genre d'ajout que le filtre de ce livre écarte.*
-
-    *Il faut en tirer la conséquence pour la stratigraphie : la lecture selon laquelle ce livre ==répondrait== au silence de *Bə-řéʾshīth* sur [[Hāřān]] ==repose sur les manuscrits interpolés, non sur le texte de base==. Le témoin ancien ne parle pas de [[Hāřān]].*
-
-- *==La divergence avec Genèse 11:32, restituée et non résolue.== *Bə-řéʾshīth* est verrouillé : [[Tèřaḥ]] meurt à [[Ḥāřān]] la ville, âgé de deux cent cinq ans. Ce livre le fait périr à [[ʾŪř Kasdīm]], dans le feu. ==Les deux ne s'accordent pas, et l'ONT ne les accorde pas==.*
-
-    *La raison tient en une phrase : ==on ne corrige pas un témoin sur la foi d'un autre==. Écarter le motif reviendrait à réécrire ce livre d'après la Torah, ce que l'ONT ne fait nulle part ailleurs ; l'harmoniser reviendrait à faire ce que les copistes de A, K et R ont fait, et que nous venons d'écarter.*
-
-    *Distinguer l'émergence de la consignation permet de tenir les deux sans les confondre. Ce livre ne fait pas de chronologie — il dit ==ce que la maison est devenue==, et il le dit depuis une consignation postérieure au Ḥurban, portant une tradition et non un registre. La Torah dit où et quand [[Tèřaḥ]] meurt ; ce témoin-ci dit ce que le feu a pris. Le lecteur reçoit les deux, et l'apparat lui dit qu'ils divergent.*
-
-- *==Restitution du niveau 3== — le livre ne nous parvient dans aucune langue qui soit la sienne (intro). Restitués ici : *ʾākhal* et *lév*, que le corpus fixe déjà ; *qōl*, *bāqash*, *yātsāʾ* ; et *ʾésh*.*
 
 ### Ancrages dans le corpus ONT
 
 - *Genèse* 11:28 (verrouillé) — [[Hāřān]] meurt du vivant de son père, à [[ʾŪř Kasdīm]], et le texte se tait : ==un fils y meurt avant son père==.
-- *Genèse* 11:32 (verrouillé) — [[Tèřaḥ]] meurt à [[Ḥāřān]] la ville, à deux cent cinq ans. C'est ce fait qui rend la tension ci-dessus réelle.
+- *Genèse* 11:32 (verrouillé) — [[Tèřaḥ]] meurt à [[Ḥāřān]] la ville, à deux cent cinq ans. Ici, il périt dans le feu : les deux récits ne s'accordent pas.
 - *Genèse* 12:1 (verrouillé) — *lèkh-ləkhā* : « va vers toi-même, loin de ton pays, de ta parenté et de ==la maison de ton père== ». La voix de cette **pāřāshāh** dit elle aussi de sortir de la maison du père.
 - *Jubilés* 12:12-14 (livre n° 06) — [[ʾAvřāhām]] met le feu à la maison d'idoles et [[Hāřān]] y périt. Témoin juif du IIᵉ siècle avant l'ère, plus ancien que ce livre.
 

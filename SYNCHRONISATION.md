@@ -14656,8 +14656,8 @@ grec aussi complet que l'hébreu.
 
 | point | ce que ça engage |
 |---|---|
-| le lexique grec | le site le lit (site #502) ; le corpus des apps, bâti par le pipeline d'`app-store`, sort identique avec `lexique/grec/` seul |
-| `natures` et `theme` (app #1109, #1112, #1114 ; site #504 et #506) | un pipeline ancien imprime la ligne « Nature : … » telle quelle au bas des fiches : elle part donc dans une **seconde fusion**, quand le pipeline neuf aura atteint `app-store` |
+| le lexique grec | le site le lit (site #502) ; les apps installées téléchargent `ontbible.com/corpus/`, que le site bâtit avec le pipeline de `webapp`. Les versions `app-store` (1.0.10) et `beta-test` lisent sans erreur les fichiers publiés ; le grec n'est lu que par les apps bâties depuis `device` |
+| `natures` et `theme` (app #1109, #1112, #1114 ; site #504 et #506) | elle part dans une **seconde fusion**, à cause du poids : les noms publiés passeraient de 220 à 3 755 et `shemot.json` de 1,6 à environ 21 Mo, que la 1.0.10, qui ne lit pas les parts, retéléchargerait à chaque changement d'un nom. Elle attend que les lecteurs aient une version qui lit les parts, sur décision de l'auteur (mesures de la session iOS, 30 décembre) |
 | « Noms de YHWH » | le Nom s'écrit YHWH, jamais « l'Éternel », sauf quand on parle de ce mot-là |
 | les comptes | le site compte les fiches hébraïques et grecques à part (site #508) |
 
@@ -14665,3 +14665,58 @@ Les fiches grecques traduites attendent sur `traductions-essai`, sous
 `traductions/<langue>/lexique/grec/` ; le pipeline ne les lit pas encore
 (app #1125). Les tables mot → fiche (`sources/fiches-grecques/`) viendront avec
 les fiches « une par personne ».
+
+## 30 décembre 2026 — un mot doré sans fiche dans une ḥuqqah fait échouer la construction
+
+Les ḥuqqot passent maintenant par les mêmes étapes que les chapitres et les
+fiches (app #1173) : une forme fléchie mène à la fiche qui la déclare, et une
+translittération entre parenthèses s'ouvre quand sa fiche existe. Avant, ces
+mots étaient dorés et n'ouvraient rien, et aucun contrôle ne le voyait.
+
+==Qui écrit une ḥuqqah doit le savoir== : un `**mot**` ou un `[[nom]]` dont la
+fiche n'existe pas arrête la construction du corpus. Il faut écrire la fiche, ou
+déclarer la forme dans les `## Formes` de celle qui existe.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | rien à reprendre : le corpus public sort identique, octet pour octet |
+| `ONTBibleApp` | fusionné sur `device`, à promouvoir avec la suite |
+| `ONTBibleWebapp` | rien. Il n'appelle pas le contrôle dont la signature a changé |
+
+## 30 décembre 2026 — tout mot translittéré s'ouvre
+
+**Ce qui traverse** : Gloire a lu un *ha-Māshīaḥ* en italique, qui n'ouvrait
+rien, et a posé la règle : un mot écrit directement en translittération a sa
+fiche et s'ouvre (`CLAUDE.md` §2.5). Une unité peut donc porter bien plus de
+mots d'or qu'avant.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | la règle, et des marques à poser dans les textes publics quand la prochaine version de l'app sera en vente |
+| `ONTBibleApp` | #1175 : `**clé|mot**` nomme la fiche d'une forme que plusieurs revendiquent. #1180 : `**grec/psukhē|psukhē**` donne le lemme `grc-psukhe`, que l'app ouvre depuis #1177 |
+| `ONTBibleWebapp` | un mot d'or peut porter un lemme `grc-…` : il ouvre la fiche du lexique grec. Aucun n'est publié avant la 1.1.0 |
+
+## 30 décembre 2026 — les notes de fin quittent les textes en draft et en locked
+
+Décision de l'auteur : les notes de fin servent à écrire. Elles restent tant que
+le texte est en in-writing, et partent quand il passe en draft ou en locked.
+Trente-deux unités déjà publiées en portaient ; elles n'en portent plus.
+
+- **Ce qui part** : les « Décisions terminologiques » du pied, et les sections
+  « Notes… » qui suivent le dernier verset.
+- **Ce qui reste** : la ligne d'état, et ce qui relie le texte au corpus —
+  « Ancrages dans le corpus ONT », « Parallèles bibliques », et dans une ḥuqqah
+  « Ce que la ḥuqqāh engage dans le corpus ».
+- **Comment** : `scripts/end_notes.py` garde d'abord une copie complète dans une
+  archive privée, puis retire. Sans argument, il contrôle, et la CI le lance.
+
+L'introduction de *Tōlədōth ʾĀdām wə-Ḥawwāh* était lue tout entière comme un pied
+de page, parce qu'elle contient le mot « versions » : ses titres et ses tableaux
+sortaient en petit, sous « Décisions terminologiques ». Son filet est retiré, elle
+redevient le corps de la feuille.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | fait. Une unité qui passe en draft ou en locked passe d'abord par le script |
+| `ONTBibleApp` | rien d'obligatoire : un pied sans notes n'affiche déjà que l'état. Le mot « version » ne devrait compter pour un pied que suivi d'un numéro |
+| `ONTBibleWebapp` | rien |

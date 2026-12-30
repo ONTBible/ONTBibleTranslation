@@ -91,22 +91,3 @@ Il y eut un soir (*ʿèřèv* / עֶרֶב), puis un matin (*boqèř* / בֹּק
 ---
 
 *Bə-řéʾshīth 1 — Version 3.1, à valider*
-
-*Le silence du deuxième jour.* Le texte n'y déclare rien **tōv**, et ne dit pas
-pourquoi. La raison de Rashi, un ouvrage encore inachevé, s'appuie sur les deux
-**tōv** du troisième jour ; le midřash en donne d'autres (*Bereshit Rabbah* 4:6).
-
-*Mâle et femelle.* On a parfois lu au verset 27 une seule créature, mâle et
-femelle à la fois, que le chapitre suivant viendrait séparer. C'est le mythe du
-*Banquet* de Platon, et le midřash en raconte une version (*Bereshit Rabbah*
-8:1). L'ONT ne l'importe pas : le texte passe du singulier au pluriel en une
-ligne ==sans dire comment==, et elle garde ce silence.
-
-*Décisions terminologiques fondatrices :*
-- **ʾĔlohīm** / אֱלֹהִים — laissé en hébreu (intraduisible sans perte)
-- **Řūaḥ** / רוּחַ — laissé en hébreu
-- **Nèfèsh** / נֶפֶשׁ — laissé en hébreu
-- *bāřāʾ* — orchestrer
-- **tōv** — intraduisible : ce qui est pleinement ajusté à sa destination dans l'ordre cosmique
-- **tōv məʾod** — intraduisible : plénitude totale, employé une seule fois pour le cosmos entier
-- *tsèlèm* — représentant fonctionnel
