@@ -1,6 +1,25 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 4. Empreinte de la section : `1a249a635cb480e7`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 4. Empreinte de la section : `656aef84e4d6cab1`. Régénérer : `python3 knowledge/decouper.py`.*
+
+Le tiret dit ==le mot n'a pas de numéro==, la racine dit ==d'où il vient==, et
+la note dit ==pourquoi==. Trois choses vraies, et aucune fausse jointure : le
+pipeline ne lit aucun numéro sur cette ligne, donc il n'en affirme aucun.
+
+==L'absence cesse d'être un silence.== Sans cette forme, rien ne distingue « le
+témoin ne l'a pas » de « personne n'a cherché », et c'est exactement l'écart que
+le contrôle doit pouvoir voir.
+
+**Le cas est plus rare qu'il n'y paraît, et je m'y suis trompé.** Trois mots que
+j'avais rangés ici ==ont bel et bien leur numéro== :
+
+    YHWH Elohim   3068 + 430   deux mots, deux numéros — un composé
+    teshuvah      8666         8 emplois, tous au construit ou préfixés
+    parashah      6575         2 emplois dans Esther, « l'exposé exact »
+
+Ma recherche cherchait ==la forme absolue vocalisée==, que le témoin n'écrit pas
+toujours : `תְּשׁוּבָה` n'y paraît jamais nue, mais `לִתְשׁוּבַת` porte le lemme
+8666. ==Chercher une forme n'est pas chercher un mot.==
 
 Et pour les deux derniers, le §2.5 ter tranche seul : ==le numéro dit quel mot
 c'est, il ne dit pas ce qu'il veut dire==. *Esther* emploie `parashah` pour
@@ -23,27 +42,3 @@ pas, et de compter. Mille quatre cent quatre-vingt-deux paires étaient
 disponibles ; personne ne les avait regardées.
 
 **Le protocole, et il faut les trois étapes :**
-
-1. ==dériver sur les cas dont le témoin donne la réponse==, et compter ;
-2. ==regarder ce qui reste faux==, et chercher sa cause dominante — pas la
-   supposer. Deux hypothèses ont été formées puis réfutées avant la bonne ;
-3. ==séparer l'erreur de la variation d'orthographe==. Un scribe note une
-   voyelle par une lettre-support ou par un point seul, et les deux graphies
-   sont le même mot. Sans cette distinction on mesure le manuscrit, pas la règle.
-
-    ôter le point systématiquement            70,0 %
-    garder le point sur ב ג ד כ פ ת          82,3 %   ← le plafond
-
-**Aucun de ces chiffres n'est une certitude, et un audit indépendant l'a
-établi le jour même.** Ils répondent à ==trois questions distinctes==, que la
-mesure confondait :
-
-    la forme dérivée égale-t-elle la forme nue LA PLUS FRÉQUENTE ?     82,3 %
-    égale-t-elle UNE forme nue attestée ?                              89,5 %
-    est-elle LA FORME DE CITATION ?                                    non mesuré
-
-==C'est la troisième qui était posée==, et aucune mesure ne l'a approchée. Cent
-six fois, la dérivation produit une forme que le témoin écrit bel et bien —
-comptée fausse parce qu'elle n'était pas la majoritaire. Et sur ==soixante
-clés la cible était ex æquo== : c'est l'ordre des livres qui tranchait, non la
-langue.

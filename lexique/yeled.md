@@ -77,7 +77,7 @@ dit le fils.==
 Le corpus prononce ce mot pour la première fois dans la bouche d'un homme qui
 se vante.
 
-[[Lamekh-fils-de-Metoushael|Lèmèkh]] convoque ses deux **ʾishshāh** — [[ʿĀdāh]]
+[[Lamekh-fils-de-Metoushael|Lèmèkh]] convoque ses deux **nāshīm** — [[ʿĀdāh]]
 et [[Tsillāh]] — et leur demande d'écouter (*Genèse* 4:23). Son chant est bâti comme les
 poèmes hébreux : deux fois la même phrase, la seconde ==montant d'un cran== sur la
 première.

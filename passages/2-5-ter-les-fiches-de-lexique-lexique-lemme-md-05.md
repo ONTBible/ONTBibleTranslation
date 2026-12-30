@@ -1,6 +1,30 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 5. Empreinte de la section : `1a249a635cb480e7`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 5. Empreinte de la section : `656aef84e4d6cab1`. Régénérer : `python3 knowledge/decouper.py`.*
+
+1. ==dériver sur les cas dont le témoin donne la réponse==, et compter ;
+2. ==regarder ce qui reste faux==, et chercher sa cause dominante — pas la
+   supposer. Deux hypothèses ont été formées puis réfutées avant la bonne ;
+3. ==séparer l'erreur de la variation d'orthographe==. Un scribe note une
+   voyelle par une lettre-support ou par un point seul, et les deux graphies
+   sont le même mot. Sans cette distinction on mesure le manuscrit, pas la règle.
+
+    ôter le point systématiquement            70,0 %
+    garder le point sur ב ג ד כ פ ת          82,3 %   ← le plafond
+
+**Aucun de ces chiffres n'est une certitude, et un audit indépendant l'a
+établi le jour même.** Ils répondent à ==trois questions distinctes==, que la
+mesure confondait :
+
+    la forme dérivée égale-t-elle la forme nue LA PLUS FRÉQUENTE ?     82,3 %
+    égale-t-elle UNE forme nue attestée ?                              89,5 %
+    est-elle LA FORME DE CITATION ?                                    non mesuré
+
+==C'est la troisième qui était posée==, et aucune mesure ne l'a approchée. Cent
+six fois, la dérivation produit une forme que le témoin écrit bel et bien —
+comptée fausse parce qu'elle n'était pas la majoritaire. Et sur ==soixante
+clés la cible était ex æquo== : c'est l'ordre des livres qui tranchait, non la
+langue.
 
 ==Une occurrence n'est pas une forme de citation.== Le dagesh initial d'un mot
 dépend de ce qui le précède et des accents (Gesenius §21) ; le choisir comme
@@ -24,26 +48,3 @@ programme puisse rendre.
 ==82,3 % sur l'ensemble, 70,3 % sur les gentilés==, la population qui importait.
 Un taux se calcule sur ==la bonne population== ; ici elle se trouve être la
 moins bonne, et c'est le contraire de ce qu'on attendait.
-
-==Un 98,1 % a été publié une heure, et il était faux.== La comparaison ôtait
-==tous== les points-voyelles pour juger si deux graphies étaient le même mot :
-`עָם` et `עַם` y passaient pour identiques alors que ce sont deux sons. Un
-instrument trop indulgent ne rend pas un chiffre approximatif — il rend ==un
-chiffre faux, et toujours dans le sens qui arrange==.
-
-Le résidu honnête se répartit ainsi, et seule la troisième ligne est du bruit :
-
-    82,3 %   exact au caractère près
-     7,4 %   voyelle différente      l'écrit ne dit pas si elle a été allongée
-     7,4 %   lettre-support seule    le scribe note la voyelle autrement
-     2,9 %   autre forme             deux pluriels, deux lieux
-
-**Et la limite est structurelle**, non un défaut de la règle. L'auteur l'a
-nommée en rappelant que ==l'hébreu est d'abord une langue orale== : les
-points-voyelles sont une notation tardive, posée sur un texte qui se
-transmettait par la voix. Quand l'article allonge la voyelle d'un mot, ==l'écrit
-garde le résultat et perd l'opération== — `הָעָם` et `הֶעָשׂוּי` portent le même
-signe, l'un l'a reçu de l'article et l'autre l'avait déjà. Un lecteur qui savait
-la langue entendait la différence ; la page ne la porte pas. Trois règles
-phonétiques ont été essayées sur ce résidu : elles ont gagné ==trois cas sur
-1482==.

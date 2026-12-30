@@ -1,6 +1,23 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 3. Empreinte de la section : `1a249a635cb480e7`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 3. Empreinte de la section : `656aef84e4d6cab1`. Régénérer : `python3 knowledge/decouper.py`.*
+
+**Ce qu'est un numéro de Strong.** L'identifiant qu'une concordance de 1890 a
+attribué à chaque mot du vocabulaire hébreu, araméen et grec de la Bible — un
+par lemme, 1 à 8674 pour l'hébreu. Ton témoin le porte déjà : `sources/he-wlc/`
+écrit `lem=1254 a` sous בָּרָא et `lem=430` sous אֱלֹהִים.
+
+==Il dit quel mot c'est. Il ne dit pas ce qu'il veut dire.== Le sens reste au §3
+et à la fiche ; le numéro n'est qu'une clé. L'abus classique — *« Strong dit que
+ce mot signifie X »* — confond un index avec une autorité, et l'ONT ne l'emploie
+jamais ainsi.
+
+**Pourquoi la fiche, et non le §3.** Parce que le §3 est un glossaire
+d'==arbitrages de traduction== : il porte les intraduisibles et les rendus
+fixés, et il n'a aucune raison de grossir de huit cents entrées pour accueillir
+le vocabulaire ordinaire du corpus. Mesuré le 11 septembre : ==133 fiches sur
+357== ont une entrée de glossaire. Les 224 autres seraient restées hors
+d'atteinte.
 
 La fiche, elle, ==existe pour chaque mot qui en mérite une==, et elle sait ce
 qui l'identifie. C'est le même raisonnement qui avait placé les Formes ici
@@ -36,22 +53,3 @@ La Source le ==déclare== au lieu de se taire :
     Le témoin porte le verbe — *taval* (2881) — et aucun nom.
 
     Racine : 2881 · *taval*.
-
-Le tiret dit ==le mot n'a pas de numéro==, la racine dit ==d'où il vient==, et
-la note dit ==pourquoi==. Trois choses vraies, et aucune fausse jointure : le
-pipeline ne lit aucun numéro sur cette ligne, donc il n'en affirme aucun.
-
-==L'absence cesse d'être un silence.== Sans cette forme, rien ne distingue « le
-témoin ne l'a pas » de « personne n'a cherché », et c'est exactement l'écart que
-le contrôle doit pouvoir voir.
-
-**Le cas est plus rare qu'il n'y paraît, et je m'y suis trompé.** Trois mots que
-j'avais rangés ici ==ont bel et bien leur numéro== :
-
-    YHWH Elohim   3068 + 430   deux mots, deux numéros — un composé
-    teshuvah      8666         8 emplois, tous au construit ou préfixés
-    parashah      6575         2 emplois dans Esther, « l'exposé exact »
-
-Ma recherche cherchait ==la forme absolue vocalisée==, que le témoin n'écrit pas
-toujours : `תְּשׁוּבָה` n'y paraît jamais nue, mais `לִתְשׁוּבַת` porte le lemme
-8666. ==Chercher une forme n'est pas chercher un mot.==
