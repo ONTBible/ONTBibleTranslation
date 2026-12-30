@@ -41,7 +41,9 @@ OUTILS = {"pont-septante", "translitterations", "vis-a-vis"}
 # fuite : soit une donnée amont non déclarée, soit de la couche ONT qui
 # descend dans un espace sous licence étrangère.
 CHAMPS = {
-    "he-wlc": ({"t", "oshb"}, "oshb", {"seg", "lem", "morph", "id", "qere"}),
+    # `lettres` : la grande, petite ou suspendue lettre du codex, qui est une
+    # marque de L et non une analyse d'OSHB — d'où sa place hors de l'îlot.
+    "he-wlc": ({"t", "oshb", "lettres"}, "oshb", {"seg", "lem", "morph", "id", "qere"}),
     "grc-sblgnt": ({"t", "mgnt"}, "mgnt", {"pos", "parse", "mot", "norm", "lem"}),
     "grc-byz": ({"t", "strong", "parse"}, None, set()),
     # Le guèze ne porte aucune morphologie : rien à cloisonner, mais la liste
@@ -51,6 +53,8 @@ CHAMPS = {
     "syr-ocp": ({"t"}, None, set()),
     "grc-tischendorf": ({"t"}, None, set()),
 }
+
+FORMES_DE_LETTRE = {"grande", "petite", "suspendue"}
 
 
 def main() -> int:
@@ -209,6 +213,18 @@ def main() -> int:
                                     f"étrangère doit rester fermé")
                     if not mot.get("t"):
                         plainte(f"{cle}/{livre}.jsonl:{n} : mot sans texte")
+                    for lettre in mot.get("lettres", []):
+                        debut, fin = lettre.get("debut"), lettre.get("fin")
+                        if (lettre.get("forme") not in FORMES_DE_LETTRE
+                                or not isinstance(debut, int)
+                                or not isinstance(fin, int)
+                                or not 0 <= debut < fin <= len(mot.get("t", ""))):
+                            plainte(f"{cle}/{livre}.jsonl:{n} : lettre marquée "
+                                    f"hors du mot ou de forme inconnue — {lettre}")
+                if "nun_inverse" in v and v["nun_inverse"] is not True:
+                    plainte(f"{cle}/{livre}.jsonl:{n} : `nun_inverse` vaut "
+                            f"{v['nun_inverse']!r} ; il est présent et vrai, "
+                            f"ou absent")
             if versets != attendu["versets"] or mots != attendu["mots"]:
                 plainte(f"{cle}/{livre}.jsonl : {versets} versets / {mots} mots "
                         f"sur le disque, {attendu['versets']} / {attendu['mots']} "
