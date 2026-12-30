@@ -51,3 +51,5 @@ Son fils : [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]].
 ## Source
 
 296 · אֲחִיקָם
+
+Nature : personne

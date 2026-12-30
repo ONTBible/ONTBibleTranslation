@@ -47,3 +47,5 @@ Puis [[Mefivoshet|Məfīvoshèth]] se présente. Il n'a lavé ni ses pieds ni se
 ## Source
 
 6717 · צִיבָא
+
+Nature : personne

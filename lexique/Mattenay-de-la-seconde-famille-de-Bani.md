@@ -34,3 +34,5 @@ Deux autres personnes le portent.
 — · מַתְּנַי
 
 Plusieurs personnes portent ce nom ; le numéro 4982 est le leur à toutes.
+
+Nature : personne

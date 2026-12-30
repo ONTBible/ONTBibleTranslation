@@ -43,3 +43,5 @@ Six autres personnes le portent.
 — · יְרִימוֹת
 
 Plusieurs personnes portent ce nom ; le numéro 3406 est le leur à toutes.
+
+Nature : personne

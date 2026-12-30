@@ -29,3 +29,5 @@ Son fils : [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]].
 ## Source
 
 2382 · חֲזָיָה
+
+Nature : personne

@@ -34,3 +34,5 @@ Sa maison : [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]] son père.
 — · שְׂרָיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 8304 est le leur à toutes.
+
+Nature : personne

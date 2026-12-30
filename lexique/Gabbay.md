@@ -23,3 +23,5 @@ La liste des habitants de [[Yerushalayim|Yəřūshālayim]] vient de présenter 
 ## Source
 
 1373 · גַּבַּי
+
+Nature : personne

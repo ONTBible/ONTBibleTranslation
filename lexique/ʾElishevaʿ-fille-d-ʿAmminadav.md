@@ -55,3 +55,5 @@ Une autre personne le porte.
 — · אֱלִישֶׁבַע
 
 Plusieurs personnes portent ce nom ; le numéro 472 est le leur à toutes.
+
+Nature : personne

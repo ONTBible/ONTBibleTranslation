@@ -36,3 +36,5 @@ L'autre ville du même nom, bien plus célèbre : [[Givʿah-de-Binyamin|Givʿāh
 — · גִּבְעָה
 
 Le numéro 1390 sert aussi à [[Givʿah-de-Binyamin|Givʿāh]], la ville de [[Binyamin|Binyāmin]].
+
+Nature : lieu

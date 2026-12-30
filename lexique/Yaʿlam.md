@@ -36,3 +36,5 @@ Ses frères : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|
 ## Source
 
 3281 · יַעְלָם
+
+Nature : personne

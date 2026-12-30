@@ -32,3 +32,5 @@ Deux lieux portent encore un nom proche, Irbid : l'un dans le [[Galil|Gālīl]],
 ## Source
 
 1009 · בֵּית אַרְבֵאל
+
+Nature : lieu

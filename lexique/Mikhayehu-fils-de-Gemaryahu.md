@@ -55,3 +55,5 @@ Une autre personne le porte.
 — · מִיכָיְהוּ
 
 Ce nom a le numéro 4321, qui va à Mīkhāyhū fils de Yimlāh, le plus nommé des deux. En *Jérémie* 36:11 et 13, il est écrit sans le premier *yod* : מִכָיְהוּ.
+
+Nature : personne

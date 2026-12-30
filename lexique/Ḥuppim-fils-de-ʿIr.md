@@ -43,3 +43,5 @@ Une autre personne le porte.
 — · חֻפִּם
 
 Plusieurs personnes portent ce nom ; le numéro 2650 est le leur à toutes.
+
+Nature : personne

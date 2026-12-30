@@ -34,3 +34,5 @@ Le pays voisin : [[Pisidia]]. L'autre ville du même nom : [[Antiokheia-de-Syrie
 ## Source
 
 G490 · Ἀντιόχεια
+
+Nature : lieu

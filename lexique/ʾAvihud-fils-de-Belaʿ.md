@@ -40,3 +40,5 @@ Une autre personne le porte.
 ## Source
 
 31 · אֲבִיהוּד
+
+Nature : personne

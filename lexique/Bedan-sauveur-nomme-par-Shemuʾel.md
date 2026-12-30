@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · בְּדָן
 
 Plusieurs personnes portent ce nom ; le numéro 917 est le leur à toutes.
+
+Nature : personne

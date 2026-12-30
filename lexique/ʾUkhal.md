@@ -27,3 +27,5 @@ L'hébreu ancien s'écrivait sans voyelles. Avec d'autres voyelles, les lettres 
 ## Source
 
 401 · אֻכָל
+
+Nature : personne

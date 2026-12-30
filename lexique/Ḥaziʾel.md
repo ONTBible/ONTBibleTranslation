@@ -29,3 +29,5 @@ Ses frères : [[Shelomot-fils-de-Shimʿi|Shəlomōth]] et [[Haran-fils-de-Shimʿ
 ## Source
 
 2381 · חֲזִיאֵל
+
+Nature : personne

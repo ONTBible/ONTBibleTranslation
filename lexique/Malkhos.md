@@ -27,3 +27,5 @@ Quatre livres racontent ce coup d'épée, et seul *Jean* donne les deux noms. *L
 G3124 · Μάλχος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Μάλχος.
+
+Nature : personne

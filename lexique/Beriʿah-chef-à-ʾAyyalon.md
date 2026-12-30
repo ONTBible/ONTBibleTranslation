@@ -47,3 +47,5 @@ Trois autres personnes le portent.
 — · בְּרִעָה
 
 Plusieurs personnes portent ce nom ; le numéro 1283 est le leur à toutes.
+
+Nature : personne

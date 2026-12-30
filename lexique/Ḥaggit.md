@@ -39,3 +39,5 @@ Son fils : [[ʾAdoniyyah|ʾĂdoniyyāhū]].
 ## Source
 
 2294 · חַגִּית
+
+Nature : personne

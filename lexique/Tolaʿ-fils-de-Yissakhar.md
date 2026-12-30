@@ -48,3 +48,5 @@ Une autre personne le porte.
 — · תּוֹלָע
 
 Plusieurs personnes portent ce nom ; le numéro 8439 est le leur à toutes.
+
+Nature : personne

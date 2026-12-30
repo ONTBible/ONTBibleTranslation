@@ -44,3 +44,5 @@ Trois autres personnes le portent.
 — · גֵּרָא
 
 Plusieurs personnes portent ce nom ; le numéro 1617 est le leur à toutes.
+
+Nature : personne

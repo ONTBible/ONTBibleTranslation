@@ -33,3 +33,5 @@ Ses frères : [[Shamsheray|Shamshəřay]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂtha
 ## Source
 
 7841 · שְׁחַרְיָה
+
+Nature : personne

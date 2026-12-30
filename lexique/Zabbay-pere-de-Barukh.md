@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · זַבַּי
 
 Plusieurs personnes portent ce nom ; le numéro 2079 est le leur à toutes.
+
+Nature : personne

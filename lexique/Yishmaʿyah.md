@@ -29,3 +29,5 @@ Sa ville a une longue histoire. Au temps de [[Yehoshuaʿ-fils-de-Nun|Yəhōshua�
 — · יִשְׁמַעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 3460 est le leur à toutes.
+
+Nature : personne

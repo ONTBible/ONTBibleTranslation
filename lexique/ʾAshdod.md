@@ -52,3 +52,5 @@ Les cinq villes : [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAsh
 
 795 · אַשְׁדּוֹד
 G108 · Ἄζωτος
+
+Nature : lieu

@@ -42,3 +42,5 @@ Cinq autres personnes le portent.
 — · פְּדָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6305 est le leur à toutes.
+
+Nature : personne

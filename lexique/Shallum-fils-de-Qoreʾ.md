@@ -57,3 +57,5 @@ Douze autres personnes le portent.
 — · שַׁלּוּם
 
 Plusieurs personnes portent ce nom ; le numéro 7967 est le leur à toutes.
+
+Nature : personne

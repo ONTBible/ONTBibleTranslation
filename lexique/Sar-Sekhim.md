@@ -28,3 +28,5 @@ Sař-Səkhīm est dans la liste, suivi du titre *řav-sāřīs*, « chef des ge
 ## Source
 
 8310 · שַׂרְ־סְכִים
+
+Nature : personne

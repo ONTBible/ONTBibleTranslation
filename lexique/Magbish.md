@@ -31,3 +31,5 @@ Un nom qui lui ressemble : [[Magpiʿash|Magpīʿāsh]], un chef du peuple. On s'
 ## Source
 
 4019 · מַגְבִּישׁ
+
+Nature : personne · lieu

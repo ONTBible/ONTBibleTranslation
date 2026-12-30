@@ -45,3 +45,5 @@ Une autre personne le porte.
 — · אֱלִיעָם
 
 Plusieurs personnes portent ce nom ; le numéro 463 est le leur à toutes.
+
+Nature : personne

@@ -45,3 +45,5 @@ Neuf autres personnes le portent.
 — · יוֹסֵף
 
 Plusieurs personnes portent ce nom ; le numéro 3130 est le leur à toutes.
+
+Nature : personne

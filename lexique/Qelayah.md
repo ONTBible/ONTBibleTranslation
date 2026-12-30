@@ -25,3 +25,5 @@ Un [[Qelitaʾ|Qəlītāʾ]] explique plus tard au peuple les instructions de [[M
 ## Source
 
 7041 · קֵלָיָה
+
+Nature : personne

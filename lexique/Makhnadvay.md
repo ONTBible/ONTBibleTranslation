@@ -24,3 +24,5 @@ Makhnadvay ne ressemble à aucun autre nom de la Bible, et on ne le lit qu'ici. 
 ## Source
 
 4367 · מַכְנַדְבַי
+
+Nature : personne

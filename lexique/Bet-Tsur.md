@@ -37,3 +37,5 @@ Sur la colline de Khirbet et-Tubeiqa, à environ six kilomètres au septentrion 
 ## Source
 
 1049 · בֵּית צוּר
+
+Nature : lieu

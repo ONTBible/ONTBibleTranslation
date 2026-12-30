@@ -80,3 +80,5 @@ Ceux avec qui il meurt : les rois de [[Midyan|Midyān]], dont [[Ḥur-melekh-de-
 G903 · Βαλαάμ
 
 Les dictionnaires comptent à part, sous la lettre *b*, une ville lévitique du même nom (*1 Chroniques* 6:55 (6:70)).
+
+Nature : personne

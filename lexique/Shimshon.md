@@ -51,3 +51,5 @@ Sa maison : [[Mānōaḥ]] son père. Celle qui le livre : [[Delilah|Dəlīlāh]
 
 8123 · שִׁמְשׁוֹן
 G4546 · Σαμψών
+
+Nature : personne

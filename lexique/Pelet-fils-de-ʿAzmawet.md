@@ -42,3 +42,5 @@ Trois autres personnes le portent.
 — · פֶּלֶט
 
 Plusieurs personnes portent ce nom ; le numéro 6404 est le leur à toutes.
+
+Nature : personne

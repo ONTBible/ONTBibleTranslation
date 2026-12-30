@@ -36,3 +36,5 @@ Deux autres personnes le portent.
 — · אֵלוֹן
 
 Plusieurs personnes portent ce nom ; le numéro 356 est le leur à toutes.
+
+Nature : personne

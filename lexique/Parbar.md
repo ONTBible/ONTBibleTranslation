@@ -29,3 +29,5 @@ Ceux qui gardent ce côté : [[Shuppim-le-portier|Shuppīm]] et [[Ḥosah|Ḥos�
 ## Source
 
 6503 · פַּרְבָּר
+
+Nature : lieu

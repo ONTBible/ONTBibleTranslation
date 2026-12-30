@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · גְּדַלְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 1436 est le leur à toutes.
+
+Nature : personne

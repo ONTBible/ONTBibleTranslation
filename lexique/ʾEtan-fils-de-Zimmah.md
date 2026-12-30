@@ -46,3 +46,5 @@ Trois autres personnes le portent.
 — · אֵיתָן
 
 Plusieurs personnes portent ce nom ; le numéro 387 est le leur à toutes.
+
+Nature : personne

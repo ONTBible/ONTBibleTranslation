@@ -55,3 +55,5 @@ Trois autres personnes le portent.
 — · חוּר
 
 Dans le texte hébreu, ce nom porte le numéro 2354, le même que pour Ḥūř de Yəhūdāh.
+
+Nature : personne

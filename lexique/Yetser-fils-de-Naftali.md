@@ -36,3 +36,5 @@ Ses frères : [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] e
 ## Source
 
 3337 · יֵצֶר
+
+Nature : personne

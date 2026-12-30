@@ -30,3 +30,5 @@ Le pays : [[Yehudah|Yəhūdāh]]. Le voisin : [[ʾEdom|ʾĔdōm]].
 ## Source
 
 3497 · יִתְנָן
+
+Nature : lieu

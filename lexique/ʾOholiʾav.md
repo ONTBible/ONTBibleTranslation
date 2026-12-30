@@ -38,3 +38,5 @@ Sa maison : [[ʾAḥisamakh|ʾĂḥīsāmākh]] son père.
 ## Source
 
 171 · אׇהֳלִיאָב
+
+Nature : personne

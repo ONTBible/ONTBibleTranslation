@@ -36,3 +36,5 @@ Son fils : [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]].
 ## Source
 
 1845 · דְּעוּאֵל
+
+Nature : personne

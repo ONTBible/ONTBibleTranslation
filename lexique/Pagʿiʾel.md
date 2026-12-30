@@ -36,3 +36,5 @@ Sa maison : [[ʿOkhran|ʿOkhřān]] son père.
 ## Source
 
 6295 · פַּגְעִיאֵל
+
+Nature : personne

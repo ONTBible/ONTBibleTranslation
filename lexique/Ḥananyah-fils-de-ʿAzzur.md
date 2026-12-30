@@ -74,3 +74,5 @@ Quinze autres personnes le portent.
 Plusieurs personnes portent ce nom ; le numéro 2608 est le leur à toutes.
 
 C'est cet homme que le texte nomme le plus souvent ainsi : neuf fois.
+
+Nature : personne

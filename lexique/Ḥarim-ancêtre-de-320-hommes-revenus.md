@@ -35,3 +35,5 @@ Trois autres personnes le portent.
 — · חָרִם
 
 Plusieurs personnes portent ce nom ; le numéro 2766 est le leur à toutes.
+
+Nature : personne

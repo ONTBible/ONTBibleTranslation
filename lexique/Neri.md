@@ -41,3 +41,5 @@ Son fils : [[Sheʾaltiʾel|Shəʾaltīʾél]].
 G3518 · Νηρί
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

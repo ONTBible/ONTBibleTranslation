@@ -36,3 +36,5 @@ Son fils : [[ʿIraʾ-fils-d-ʿIqqesh|ʿĪřāʾ]].
 ## Source
 
 6142 · עִקֵּשׁ
+
+Nature : personne

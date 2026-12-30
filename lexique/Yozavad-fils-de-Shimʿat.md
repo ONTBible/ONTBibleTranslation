@@ -44,3 +44,5 @@ Dix autres personnes le portent.
 ## Source
 
 3108 · יוֹזָבָד
+
+Nature : personne

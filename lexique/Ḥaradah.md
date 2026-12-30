@@ -33,3 +33,5 @@ L'étape suivante : [[Maqhelot|Maqhéloth]]. Celui qui tremble : [[Yitsḥaq|Yit
 ## Source
 
 2732 · חֲרָדָה
+
+Nature : lieu

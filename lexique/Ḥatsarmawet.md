@@ -36,3 +36,5 @@ Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père. Le frère le p
 ## Source
 
 2700 · חֲצַרְמָוֶת
+
+Nature : personne · lieu

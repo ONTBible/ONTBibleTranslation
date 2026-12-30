@@ -32,3 +32,5 @@ Sa ville : [[Tarsos]]. Son homme : [[Shaʾul-de-Tarsos|Shāʾūl]]. La grande vi
 ## Source
 
 G2791 · Κιλικία
+
+Nature : lieu

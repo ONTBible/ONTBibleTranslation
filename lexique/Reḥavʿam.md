@@ -74,3 +74,5 @@ Ses enfants : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-R
 
 7346 · רְחַבְעָם
 G4497 · Ῥοβοάμ
+
+Nature : personne

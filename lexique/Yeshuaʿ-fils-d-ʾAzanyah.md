@@ -55,3 +55,5 @@ Huit autres personnes le portent.
 — · יֵשׁוּעַ
 
 Plusieurs personnes portent ce nom ; le numéro 3442 est le leur à toutes.
+
+Nature : personne · peuple

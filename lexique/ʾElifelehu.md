@@ -25,3 +25,5 @@ Les musiciens qui accompagnent le coffre de **YHWH** forment deux groupes. Huit 
 ## Source
 
 466 · אֱלִיפְלֵהוּ
+
+Nature : personne

@@ -26,3 +26,5 @@ Un homme au nom très proche, [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]] fils de [[Ye
 ## Source
 
 5827 · עָזֶר
+
+Nature : personne

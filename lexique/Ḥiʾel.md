@@ -29,3 +29,5 @@ Ses enfants : [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] et [[Seguv-fils-de-Ḥi
 ## Source
 
 2419 · חִיאֵל
+
+Nature : personne

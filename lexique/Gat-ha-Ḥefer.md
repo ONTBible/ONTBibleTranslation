@@ -39,3 +39,5 @@ Celui qui en vient : [[Yonah|Yōnāh]]. Son père : [[ʾAmittay|ʾĂmittay]]. Un
 ## Source
 
 1662 · גַּת הַחֵפֶר
+
+Nature : lieu

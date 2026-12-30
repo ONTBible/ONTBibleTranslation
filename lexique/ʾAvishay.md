@@ -52,3 +52,5 @@ Ses frères : [[Yoʾav|Yōʾāv]] et [[ʿAsahʾel|ʿĂsāhʾél]].
 ## Source
 
 52 · אֲבִישַׁי
+
+Nature : personne

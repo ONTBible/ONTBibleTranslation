@@ -36,3 +36,5 @@ Trois autres personnes le portent.
 — · יִשִּׁיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 3449 est le leur à toutes.
+
+Nature : personne

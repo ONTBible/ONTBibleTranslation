@@ -35,3 +35,5 @@ La ville d'avant : [[Filippoi]]. Les villes d'après : [[Apollonia]] et [[Thessa
 ## Source
 
 G295 · Ἀμφίπολις
+
+Nature : lieu

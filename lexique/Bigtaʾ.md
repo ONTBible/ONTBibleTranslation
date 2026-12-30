@@ -26,3 +26,5 @@ Un autre serviteur du même palais s'appelle [[Bigtan|Bigthān]]. Il gardera la 
 ## Source
 
 903 · בִּגְתָא
+
+Nature : personne

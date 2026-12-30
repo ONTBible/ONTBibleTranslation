@@ -31,3 +31,5 @@ Ses frères : [[Piton|Pīthōn]], [[Taʾreaʿ|Taʾřéaʿ]] et [[ʾAḥaz-fils-d
 — · מֶלֶךְ
 
 Le numéro 4429 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

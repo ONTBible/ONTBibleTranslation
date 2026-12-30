@@ -49,3 +49,5 @@ Son fils : [[Yarovʿam|Yāřovʿām]].
 ## Source
 
 5028 · נְבָט
+
+Nature : personne

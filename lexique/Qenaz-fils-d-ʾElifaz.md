@@ -48,3 +48,5 @@ Deux autres personnes le portent.
 — · קְנַז
 
 Plusieurs personnes portent ce nom ; le numéro 7073 est le leur à toutes.
+
+Nature : personne

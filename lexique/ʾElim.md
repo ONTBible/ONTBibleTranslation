@@ -36,3 +36,5 @@ L'étape d'avant : [[Marah|Māřāh]]. Le désert qu'on vient de traverser : [[S
 ## Source
 
 362 · אֵילִם
+
+Nature : lieu

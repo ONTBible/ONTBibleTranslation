@@ -32,3 +32,5 @@ Sa maison : [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]] son père.
 ## Source
 
 2364 · חוּשָׁה
+
+Nature : personne · lieu

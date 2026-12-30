@@ -40,3 +40,5 @@ Ceux avec qui il monte : [[ʾĂřāřāt]], contre [[Bāvèl]].
 813 · אַשְׁכְּנַז
 
 On lit ce nom en *Genèse* 10:3.
+
+Nature : personne · peuple

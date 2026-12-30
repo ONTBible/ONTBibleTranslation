@@ -26,3 +26,5 @@ Sous [[Sanḥeriv|Sanḥéřīv]], un Tařtān arrive devant [[Yerushalayim|Yə�
 ## Source
 
 8661 · תַּרְתָּן
+
+Nature : personne

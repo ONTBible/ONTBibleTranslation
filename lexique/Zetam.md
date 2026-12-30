@@ -29,3 +29,5 @@ Ses frères : [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] et [[Yoʾel-gard
 ## Source
 
 2241 · זֵתָם
+
+Nature : personne

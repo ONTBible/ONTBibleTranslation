@@ -30,3 +30,5 @@ Une autre personne le porte.
 ## Source
 
 4992 · מַתַּתָּה
+
+Nature : personne

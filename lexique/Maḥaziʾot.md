@@ -30,3 +30,5 @@ Ses frères : [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāh
 ## Source
 
 4238 · מַחֲזִיאוֹת
+
+Nature : personne

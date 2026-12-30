@@ -38,3 +38,5 @@ Ses enfants : [[ʾAḥyan|ʾAḥyān]], [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]],
 ## Source
 
 8061 · שְׁמִידָע
+
+Nature : personne

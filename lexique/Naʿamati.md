@@ -30,3 +30,5 @@ L'homme qui porte ce surnom : [[Tsofar|Tsofař]]. Celui qu'il vient voir : [[ʾI
 ## Source
 
 5284 · נַעֲמָתִי
+
+Nature : peuple

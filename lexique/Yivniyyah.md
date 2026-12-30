@@ -29,3 +29,5 @@ Son fils : [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]].
 ## Source
 
 2998 · יִבְנִיָּה
+
+Nature : personne

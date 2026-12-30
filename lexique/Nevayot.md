@@ -40,3 +40,5 @@ Ses frères et sœurs : [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsa
 ## Source
 
 5032 · נְבָיוֹת
+
+Nature : personne · peuple

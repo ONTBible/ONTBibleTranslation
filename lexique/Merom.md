@@ -36,3 +36,5 @@ Celui qui réunit les rois : [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]]. Sa prem
 ## Source
 
 4792 · מֵרוֹם
+
+Nature : lieu

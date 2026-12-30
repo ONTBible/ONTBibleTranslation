@@ -33,3 +33,5 @@ Ses frères : [[Golyat|Golyath]], [[Saf]] et [[Laḥmi|Laḥmī]].
 ## Source
 
 3430 · יִשְׁבּוֹ בְּנֹב
+
+Nature : personne

@@ -43,3 +43,5 @@ Celui qui accueille : [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]]. Cel
 ## Source
 
 5011 · נֹב
+
+Nature : lieu

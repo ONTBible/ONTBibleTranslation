@@ -39,3 +39,5 @@ Celle qui y vit : [[La-femme-de-ʿEn-Dor|la femme de ʿÉn-Dōř]]. Ceux qui s'y
 ## Source
 
 5874 · עֵין דּוֹר
+
+Nature : lieu

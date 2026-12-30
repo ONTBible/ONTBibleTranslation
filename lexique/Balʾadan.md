@@ -29,3 +29,5 @@ Son fils : [[Merodakh-Balʾadan|Məřodakh Balʾădān]].
 ## Source
 
 1081 · בַּלְאֲדָן
+
+Nature : personne

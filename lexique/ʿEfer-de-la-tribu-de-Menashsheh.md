@@ -36,3 +36,5 @@ Deux autres personnes le portent.
 — · עֵפֶר
 
 Plusieurs personnes portent ce nom ; le numéro 6081 est le leur à toutes.
+
+Nature : personne

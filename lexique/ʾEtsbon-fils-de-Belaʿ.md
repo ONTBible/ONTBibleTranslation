@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · אֶצְבּוֹן
 
 Plusieurs personnes portent ce nom ; le numéro 675 est le leur à toutes.
+
+Nature : personne

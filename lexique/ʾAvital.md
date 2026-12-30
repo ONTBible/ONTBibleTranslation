@@ -31,3 +31,5 @@ Son fils : [[Shefatyah-fils-de-Dawid|Shəfatyāh]].
 ## Source
 
 37 · אֲבִיטָל
+
+Nature : personne

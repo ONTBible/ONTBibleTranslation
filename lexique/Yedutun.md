@@ -62,3 +62,5 @@ Une autre personne le porte.
 — · יְדוּתוּן
 
 Plusieurs personnes portent ce nom ; le numéro 3038 est le leur à toutes.
+
+Nature : personne

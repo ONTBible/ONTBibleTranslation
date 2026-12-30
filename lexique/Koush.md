@@ -67,3 +67,5 @@ Kūsh
 
 3568 a · כּוּשׁ
 G128 · Αἰθίοψ
+
+Nature : personne · lieu

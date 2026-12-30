@@ -30,3 +30,5 @@ Ses frères : [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhř
 ## Source
 
 462 · אֱלִיעֵינַי
+
+Nature : personne

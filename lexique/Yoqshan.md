@@ -41,3 +41,5 @@ Ses enfants : [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]] et [[Dedan-fils-de-Yoqshan|D
 ## Source
 
 3370 · יׇקְשָׁן
+
+Nature : personne

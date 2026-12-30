@@ -31,3 +31,5 @@ Ses frères : [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyr
 ## Source
 
 6874 · צְרִי
+
+Nature : personne

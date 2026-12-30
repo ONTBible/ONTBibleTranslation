@@ -36,3 +36,5 @@ Trois autres personnes le portent.
 — · שִׁמְרִי
 
 Plusieurs personnes portent ce nom ; le numéro 8113 est le leur à toutes.
+
+Nature : personne

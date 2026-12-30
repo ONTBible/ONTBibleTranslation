@@ -45,3 +45,5 @@ Une autre personne le porte.
 Plusieurs personnes portent ce nom ; le numéro 4505 est le leur à toutes.
 
 Le texte hébreu ne porte que ce roi, huit fois, toutes en *2 Rois* 15.
+
+Nature : personne

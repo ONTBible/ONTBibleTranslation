@@ -57,3 +57,5 @@ Celle qui reprend le nom : [[Naʿomi|Noʿŏmī]]. Une autre porteuse de la racin
 ## Source
 
 4785 · מָרָה
+
+Nature : lieu

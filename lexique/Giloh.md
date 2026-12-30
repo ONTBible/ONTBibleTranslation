@@ -37,3 +37,5 @@ Celui qui en vient : [[ʾAḥitofel|ʾĂḥīthofèl]]. Son fils : [[ʾEliʿam-f
 ## Source
 
 1542 · גִּלֹה
+
+Nature : lieu

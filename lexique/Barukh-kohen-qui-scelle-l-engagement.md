@@ -37,3 +37,5 @@ Trois autres personnes le portent.
 — · בָּרוּךְ
 
 Plusieurs personnes portent ce nom ; le numéro 1263 est le leur à toutes.
+
+Nature : personne

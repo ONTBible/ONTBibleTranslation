@@ -44,3 +44,5 @@ Celui qui creuse : [[Yitsḥaq|Yitsḥāq]]. Ceux qui réclament l'eau : [[Gerar
 — · רְחֹבוֹת
 
 Le numéro 7344 sert aussi à [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]].
+
+Nature : lieu

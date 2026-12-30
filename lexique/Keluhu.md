@@ -25,3 +25,5 @@ Dans le texte hébreu, les lettres de son nom sont כלהי. Une note des copist
 ## Source
 
 3622 · כְּלוּהוּ
+
+Nature : personne

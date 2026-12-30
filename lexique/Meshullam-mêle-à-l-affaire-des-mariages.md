@@ -56,3 +56,5 @@ Un [[Meshullam-de-la-famille-de-Bani|Məshullām]] figure ensuite sur la liste d
 — · מְשֻׁלָּם
 
 Plusieurs personnes portent ce nom ; le numéro 4918 est le leur à toutes.
+
+Nature : personne

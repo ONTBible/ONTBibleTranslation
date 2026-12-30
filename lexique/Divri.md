@@ -30,3 +30,5 @@ Sa fille : [[Shelomit-fille-de-Divri|Shəlomīth]].
 ## Source
 
 1704 · דִּבְרִי
+
+Nature : personne

@@ -47,3 +47,5 @@ Le peuple se tait. [[Ḥizqiyyahu|Ḥizqiyyāhū]] l'a ordonné : « *Vous ne l
 ## Source
 
 7262 · רַבְשָׁקֵה
+
+Nature : personne

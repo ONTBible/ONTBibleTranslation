@@ -39,3 +39,5 @@ Six autres personnes le portent.
 — · יְהוֹנָתָן
 
 Plusieurs personnes portent ce nom ; le numéro 3083 est le leur à toutes.
+
+Nature : personne

@@ -44,3 +44,5 @@ Ce que fut [[ʿŌg]] : le dernier roi issu des **řəfāʾīm**.
 ## Source
 
 154 · אֶדְרֶעִי
+
+Nature : lieu

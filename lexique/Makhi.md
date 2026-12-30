@@ -29,3 +29,5 @@ Son fils : [[Geʾuʾel|Gəʾūʾél]].
 ## Source
 
 4352 · מָכִי
+
+Nature : personne

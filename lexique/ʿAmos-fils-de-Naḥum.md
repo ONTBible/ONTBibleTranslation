@@ -46,3 +46,5 @@ Une autre personne le porte.
 G301 · Ἀμώς
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

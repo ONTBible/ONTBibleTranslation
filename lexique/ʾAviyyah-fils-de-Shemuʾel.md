@@ -54,3 +54,5 @@ Six autres personnes le portent.
 — · אֲבִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 29 est le leur à toutes.
+
+Nature : personne

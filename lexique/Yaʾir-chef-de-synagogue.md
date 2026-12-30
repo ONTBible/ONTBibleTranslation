@@ -66,3 +66,5 @@ Trois autres personnes le portent.
 G2383 · Ἰάϊρος
 
 Les dictionnaires rangent ce nom sous le numéro 2971 : six de ses neuf emplois sont Yāʾīř fils de Mənashshèh. Le chef de synagogue ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Ἰάϊρος. L'identification avec *Yāʾīř* est la lecture ordinaire, mais le grec ne distingue pas l'alef de l'ayin, et *Yāʿīř*, il éveillera, reste possible.
+
+Nature : personne

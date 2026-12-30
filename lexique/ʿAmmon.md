@@ -53,3 +53,5 @@ Son ancêtre : [[Bèn-ʿAmmī]], fils de [[Lōt]]. Son demi-frère : [[Mōʾāv]
 5983 · עַמּוֹן
 
 L'habitant, l'ʿAmmōnī, a son propre mot, comme [[Kenaʿani|Kənaʿănī]] à côté de [[Kenaʿan|Kənaʿan]].
+
+Nature : peuple · lieu

@@ -50,3 +50,5 @@ Deux autres personnes le portent.
 — · הֲדַד
 
 Plusieurs personnes portent ce nom ; le numéro 1908 est le leur à toutes.
+
+Nature : personne

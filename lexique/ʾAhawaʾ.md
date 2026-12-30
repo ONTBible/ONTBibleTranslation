@@ -37,3 +37,5 @@ Celui qui conduit le voyage : [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Celui qu
 ## Source
 
 163 · אַהֲוָא
+
+Nature : lieu

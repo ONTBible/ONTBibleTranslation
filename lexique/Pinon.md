@@ -25,3 +25,5 @@ Bien après, [[Yisraʾel|Yisřāʾél]] sort de [[Mitsrayim|Mitsřayim]] et cont
 ## Source
 
 6373 · פִּינֹן
+
+Nature : personne

@@ -27,3 +27,5 @@ Un peu plus haut, il écrivait que [[Loukas]] était seul avec lui. Voici pourta
 G2103 · Εὔβουλος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Εὔβουλος.
+
+Nature : personne

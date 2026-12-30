@@ -56,3 +56,5 @@ G2501 · Ἰωσήφ
 Langue : araméen
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Βαρνάβας.
+
+Nature : personne

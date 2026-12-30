@@ -47,3 +47,5 @@ Une autre personne le porte.
 — · עַכְבּוֹר
 
 Plusieurs personnes portent ce nom ; le numéro 5907 est le leur à toutes.
+
+Nature : personne

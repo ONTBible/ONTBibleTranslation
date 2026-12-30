@@ -32,3 +32,5 @@ Son fils : [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī]].
 ## Source
 
 5661 · עַבְדִּיאֵל
+
+Nature : personne

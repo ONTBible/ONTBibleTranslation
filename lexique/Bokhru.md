@@ -33,3 +33,5 @@ Ses frères : [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Yishmaʿeʾl-fils-d-�
 ## Source
 
 1074 · בֹּכְרוּ
+
+Nature : personne

@@ -38,3 +38,5 @@ Deux autres personnes le portent.
 — · מְשֵׁיזַבְאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 4898 est le leur à toutes.
+
+Nature : personne

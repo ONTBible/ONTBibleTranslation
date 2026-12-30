@@ -37,3 +37,5 @@ Le chef au nom presque pareil : [[Pinon|Pīnon]]. Le pays : [[ʾEdom|ʾĔdōm]].
 ## Source
 
 6325 · פּוּנֹן
+
+Nature : lieu

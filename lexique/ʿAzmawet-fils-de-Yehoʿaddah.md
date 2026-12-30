@@ -44,3 +44,5 @@ Trois autres personnes le portent.
 — · עַזְמָוֶת
 
 Plusieurs personnes portent ce nom ; le numéro 5820 est le leur à toutes.
+
+Nature : personne

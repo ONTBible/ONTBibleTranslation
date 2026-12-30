@@ -28,3 +28,5 @@ Avec les autres, il s'engage pour ses fils et pour ses bêtes. Les premiers-nés
 ## Source
 
 2812 · חֲשַׁבְנָה
+
+Nature : personne

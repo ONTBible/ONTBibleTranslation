@@ -32,3 +32,5 @@ Ses frères : [[ʿAlwan|ʿAlwān]], [[Manaḥat|Mānaḥath]], [[ʿEval|ʿÉvāl
 ## Source
 
 8195 · שְׁפוֹ
+
+Nature : personne

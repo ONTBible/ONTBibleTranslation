@@ -62,3 +62,5 @@ G3478 · Ναζαρέτ
 G3478 · Ναζαρά
 
 Le nom ne nous vient que du grec des Bəsōřōth, qui l'écrit Ναζαρέτ, Ναζαρέθ ou Ναζαρά selon les passages. Aucun livre de la Bible hébraïque ne le porte. Ses consonnes hébraïques, נצרת, ne sont attestées que plus tard, sur une inscription de Césarée (IIIe-IVe siècle) qui énumère les classes de **kohănīm** — ==sans voyelles==. Aucune forme pointée ne peut donc être donnée sans l'inventer.
+
+Nature : lieu

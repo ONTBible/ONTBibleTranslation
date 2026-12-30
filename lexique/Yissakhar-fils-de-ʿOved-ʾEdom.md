@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · יִשָּׂשכָר
 
 Plusieurs personnes portent ce nom ; le numéro 3485 est le leur à toutes.
+
+Nature : personne

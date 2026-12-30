@@ -45,3 +45,5 @@ Ceux qui s'y affrontent : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et [[Lāvān]
 1568 · גִּלְעָד
 
 Le monceau-témoin de *Genèse* 31, *Galʿéd*, porte un autre numéro (1567) : c'est un autre nom, même quand le récit les rapproche.
+
+Nature : lieu

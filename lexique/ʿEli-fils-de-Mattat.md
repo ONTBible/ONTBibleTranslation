@@ -44,3 +44,5 @@ Une autre personne le porte.
 G2242 · Ἠλί
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

@@ -27,3 +27,5 @@ Presque toute la lettre aux *Romains* dit « je », et ce « je » est [[Sha
 G5060 · Τέρτιος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Τέρτιος.
+
+Nature : personne

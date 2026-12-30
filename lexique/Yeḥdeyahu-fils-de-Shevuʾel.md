@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · יֶחְדְּיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 3165 est le leur à toutes.
+
+Nature : personne

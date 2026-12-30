@@ -32,3 +32,5 @@ Son fils : [[Shimʿi-fils-de-Iosekh|Shimʿī]].
 G2501 · Ἰωσήχ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰωσήχ.
+
+Nature : personne

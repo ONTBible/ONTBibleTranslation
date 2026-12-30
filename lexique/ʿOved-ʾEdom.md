@@ -62,3 +62,5 @@ Ses enfants : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fil
 ## Source
 
 5654 · עֹבֵד אֱדוֹם
+
+Nature : personne

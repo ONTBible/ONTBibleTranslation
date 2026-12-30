@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · חֵפֶר
 
 Plusieurs personnes portent ce nom ; le numéro 2660 est le leur à toutes.
+
+Nature : personne

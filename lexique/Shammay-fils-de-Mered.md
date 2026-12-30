@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · שַׁמַּי
 
 Plusieurs personnes portent ce nom ; le numéro 8060 est le leur à toutes.
+
+Nature : personne

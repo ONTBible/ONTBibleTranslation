@@ -60,3 +60,5 @@ Deux autres personnes le portent.
 — · בֶּן־הֲדַד
 
 Plusieurs personnes portent ce nom ; le numéro 1130 est le leur à toutes.
+
+Nature : personne

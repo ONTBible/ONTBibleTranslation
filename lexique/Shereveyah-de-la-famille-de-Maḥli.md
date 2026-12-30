@@ -45,3 +45,5 @@ Une autre personne le porte.
 — · שֵׁרֵבְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8274 est le leur à toutes.
+
+Nature : personne

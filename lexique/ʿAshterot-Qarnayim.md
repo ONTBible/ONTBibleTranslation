@@ -45,3 +45,5 @@ Les étapes suivantes : [[Hām]], [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], 
 ## Source
 
 6255 · עַשְׁתְּרֹת קַרְנַיִם
+
+Nature : lieu

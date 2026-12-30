@@ -25,3 +25,5 @@ L'autre livre qui donne cette liste a un texte plus clair. Le chef s'y appelle [
 ## Source
 
 5722 · עֲדִינוֹ
+
+Nature : personne

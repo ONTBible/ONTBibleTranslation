@@ -37,3 +37,5 @@ Celui qui en vient : [[Yosef-de-Harimataia|Yōséf]]. La ville de [[Shemuʾel|Sh
 G707 · Ἁριμαθαία
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

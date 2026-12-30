@@ -41,3 +41,5 @@ Ceux qui montent sur le sommet : [[Balaq|Bālāq]] et [[Bilʿam|Bilʿām]]. Le p
 ## Source
 
 6465 · פְּעוֹר
+
+Nature : lieu

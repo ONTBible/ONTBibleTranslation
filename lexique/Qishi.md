@@ -32,3 +32,5 @@ Ses enfants : [[Yedutun|Yədūthūn]] et [[ʾEtan-fils-de-Qishi|ʾÉthān]].
 ## Source
 
 7029 · קִישִׁי
+
+Nature : personne

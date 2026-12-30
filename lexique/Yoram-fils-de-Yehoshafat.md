@@ -65,3 +65,5 @@ G2496 · Ἰωράμ
 Plusieurs personnes portent ce nom ; le numéro 3088 est le leur à toutes.
 
 C'est sous cette forme longue que le texte le nomme le plus, quinze fois. La forme brève, *Yōřām*, désigne plus souvent l'autre roi, le fils d'ʾAḥʾāv : treize fois contre cinq pour celui-ci.
+
+Nature : personne

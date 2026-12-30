@@ -36,3 +36,5 @@ Le **nāvīʾ** qui joue sur son nom : [[Mikhah|Mīkhāh]]. Une ville voisine da
 ## Source
 
 392 · אַכְזִיב
+
+Nature : lieu

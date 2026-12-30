@@ -38,3 +38,5 @@ Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾe
 ## Source
 
 6929 · קֵדְמָה
+
+Nature : personne · peuple

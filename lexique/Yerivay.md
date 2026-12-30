@@ -33,3 +33,5 @@ Son frère : [[Yoshawyah|Yōshawyāh]].
 ## Source
 
 3403 · יְרִיבַי
+
+Nature : personne

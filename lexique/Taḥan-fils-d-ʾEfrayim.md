@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · תַּחַן
 
 Plusieurs personnes portent ce nom ; le numéro 8465 est le leur à toutes.
+
+Nature : personne

@@ -61,3 +61,5 @@ Les lieux : [[Sedom|Sədom]] où il s'installe, [[Tsoʿař]] où il se réfugie.
 
 3876 · לוֹט
 G3091 · Λώτ
+
+Nature : personne

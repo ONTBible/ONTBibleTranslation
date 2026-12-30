@@ -31,3 +31,5 @@ Ses frères : [[ʿAnuv|ʿĀnūv]], [[Harum|Hāřūm]] et [[Yaʿbets|Yaʿbéts]].
 ## Source
 
 6637 · צֹבֵבָה
+
+Nature : personne

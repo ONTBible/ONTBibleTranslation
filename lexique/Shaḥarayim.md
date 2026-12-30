@@ -34,3 +34,5 @@ Ses enfants : [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[
 ## Source
 
 7842 · שַׁחֲרַיִם
+
+Nature : personne

@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · גּוּנִי
 
 Plusieurs personnes portent ce nom ; le numéro 1476 est le leur à toutes.
+
+Nature : personne

@@ -36,3 +36,5 @@ Trois autres personnes le portent.
 — · הוֹדִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 1941 est le leur à toutes.
+
+Nature : personne

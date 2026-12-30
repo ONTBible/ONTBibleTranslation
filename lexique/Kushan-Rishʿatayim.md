@@ -37,3 +37,5 @@ Le récit est très court. Il ne dit pas où l'on s'est battu, ni ce que le roi 
 ## Source
 
 3573 · כּוּשַׁן רִשְׁעָתַיִם
+
+Nature : personne

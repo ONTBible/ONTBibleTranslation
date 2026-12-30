@@ -34,3 +34,5 @@ Ses frères : [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] et [[Loʾ-ʿAmmi|L
 ## Source
 
 3819 · לֹא רֻחָמָה
+
+Nature : personne

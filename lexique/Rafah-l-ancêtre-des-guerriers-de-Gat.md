@@ -47,3 +47,5 @@ Une autre personne le porte.
 — · רָפָה
 
 Plusieurs personnes portent ce nom ; le numéro 7497 est le leur à toutes.
+
+Nature : personne · peuple

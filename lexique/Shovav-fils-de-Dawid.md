@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · שׁוֹבָב
 
 Plusieurs personnes portent ce nom ; le numéro 7727 est le leur à toutes.
+
+Nature : personne

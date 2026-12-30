@@ -36,3 +36,5 @@ Quatre autres personnes le portent.
 — · בְּנָיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 1141 est le leur à toutes.
+
+Nature : personne

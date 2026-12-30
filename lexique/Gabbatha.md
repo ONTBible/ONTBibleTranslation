@@ -42,3 +42,5 @@ G1042 · Γαββαθα
 Langue : araméen
 
 La forme araméenne est donnée sans ses voyelles.
+
+Nature : lieu

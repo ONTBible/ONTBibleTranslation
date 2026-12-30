@@ -60,3 +60,5 @@ Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[
 — · מְשֻׁלָּם
 
 Plusieurs personnes portent ce nom ; le numéro 4918 est le leur à toutes.
+
+Nature : personne

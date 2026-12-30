@@ -39,3 +39,5 @@ Celui qui y monte : [[Mosheh|Moshèh]]. Le sommet : [[Nevo|Nəvō]]. Ceux de l'a
 ## Source
 
 6449 · פִּסְגָּה
+
+Nature : lieu

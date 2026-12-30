@@ -47,4 +47,4 @@ Le puits prend le nom de [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay Řoʾī]], «�
 
 410 + 7210 · אֵל רֳאִי
 
-Nature : mot
+Nature : nom divin

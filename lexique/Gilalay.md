@@ -29,3 +29,5 @@ Ses frères : [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-
 ## Source
 
 1562 · גִּלֲלַי
+
+Nature : personne

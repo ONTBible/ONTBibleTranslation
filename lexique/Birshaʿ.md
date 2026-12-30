@@ -36,3 +36,5 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 ## Source
 
 1306 · בִּרְשַׁע
+
+Nature : personne

@@ -31,3 +31,5 @@ Ses frères : [[Beno|Bənō]], [[Shoham]] et [[Zakkur-fils-de-Yaʿaziyyahu|Zakk�
 ## Source
 
 5681 · עִבְרִי
+
+Nature : personne

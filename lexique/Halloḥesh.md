@@ -29,3 +29,5 @@ Son fils : [[Shallum-fils-de-Halloḥesh|Shallūm]].
 ## Source
 
 3873 · הַלּוֹחֵשׁ
+
+Nature : personne

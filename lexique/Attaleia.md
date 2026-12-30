@@ -31,3 +31,5 @@ La ville d'avant : [[Perge|Pergē]]. Son pays : [[Pamfulia]]. La ville où va le
 ## Source
 
 G825 · Ἀττάλεια
+
+Nature : lieu

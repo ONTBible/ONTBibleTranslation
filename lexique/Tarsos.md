@@ -39,3 +39,5 @@ Celui qui y est né : [[Shaʾul-de-Tarsos|Shāʾūl]]. Celui qui vient l'y cherc
 ## Source
 
 G5019 · Ταρσός
+
+Nature : lieu

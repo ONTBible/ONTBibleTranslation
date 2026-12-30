@@ -37,3 +37,5 @@ Son fils : [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]].
 ## Source
 
 6686 · צוּעָר
+
+Nature : personne

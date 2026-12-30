@@ -31,3 +31,5 @@ L'arrêt suivant : [[Taḥat-etape-du-desert|Taḥath]]. Deux arrêts plus loin 
 ## Source
 
 4722 · מַקְהֵלֹת
+
+Nature : lieu

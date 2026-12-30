@@ -39,3 +39,5 @@ Deux autres personnes le portent.
 — · יְהוֹשֻׁעַ
 
 Plusieurs personnes portent ce nom ; le numéro 3091 est le leur à toutes.
+
+Nature : personne

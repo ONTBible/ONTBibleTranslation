@@ -55,3 +55,5 @@ Un autre puits du midi : [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay Řoʾī]].
 ## Source
 
 884 · בְּאֵר שֶׁבַע
+
+Nature : lieu

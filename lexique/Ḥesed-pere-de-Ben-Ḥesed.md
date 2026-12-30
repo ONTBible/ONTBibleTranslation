@@ -28,3 +28,5 @@ Son fils : [[Ben-Ḥesed|Bèn-Ḥèsèd]].
 ## Source
 
 2618 · חֶסֶד
+
+Nature : personne

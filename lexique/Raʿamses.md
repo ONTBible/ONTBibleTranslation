@@ -39,3 +39,5 @@ Celui qui la fait bâtir : [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]
 ## Source
 
 7486 · רַעַמְסֵס
+
+Nature : lieu

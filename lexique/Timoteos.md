@@ -53,3 +53,5 @@ Sa maison : [[Eunike|Eunikē]] sa mère.
 G5095 · Τιμόθεος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Τιμόθεος.
+
+Nature : personne

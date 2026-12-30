@@ -51,3 +51,5 @@ Ceux qui se tiennent avec son fils : [[Moshèh]], [[Kālév]].
 5126 · נוּן
 
 Le texte hébreu porte une fois la forme *Nōn* (נוֹן) de *1 Chroniques* 7:27.
+
+Nature : personne

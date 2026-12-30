@@ -56,3 +56,5 @@ Où [[ʾEliyyahu|ʾÉliyyāhū]] fuit ensuite : [[Ḥořév]].
 ## Source
 
 3760 · כַּרְמֶל
+
+Nature : lieu

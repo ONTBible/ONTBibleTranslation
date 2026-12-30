@@ -47,3 +47,5 @@ Le roi qui le souilla : [[Yoʾshiyyāhū]]. Le **nāvīʾ** qui en fit une sente
 ## Source
 
 8612 · תֹּפֶת
+
+Nature : lieu

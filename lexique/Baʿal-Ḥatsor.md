@@ -37,3 +37,5 @@ On propose le Tell ʿAsur, une hauteur de plus de mille mètres, à environ huit
 ## Source
 
 1178 · בַּעַל חָצוֹר
+
+Nature : lieu

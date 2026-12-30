@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · עוֹדֵד
 
 Plusieurs personnes portent ce nom ; le numéro 5752 est le leur à toutes.
+
+Nature : personne

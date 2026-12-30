@@ -35,3 +35,5 @@ G2424 · Ἰησοῦς
 G2459 · Ἰοῦστος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰοῦστος.
+
+Nature : personne

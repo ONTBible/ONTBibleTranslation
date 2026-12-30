@@ -59,3 +59,5 @@ Ses frères : [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzar�
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

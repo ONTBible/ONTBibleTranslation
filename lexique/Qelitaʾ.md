@@ -29,3 +29,5 @@ Le livre d'*Esdras* parle aussi d'un [[Lewi|Léwī]] appelé [[Qelayah|Qélāyā
 — · קְלִיטָא
 
 Le numéro 7042 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

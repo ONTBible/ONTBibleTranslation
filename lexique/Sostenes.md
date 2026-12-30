@@ -27,3 +27,5 @@ Plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à [[Korinthos]] avec un « *
 G4988 · Σωσθένης
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Σωσθένης.
+
+Nature : personne

@@ -39,3 +39,5 @@ Le peuple qui en vient : [[ʾAram|ʾĂřām]]. Sa ville : [[Dammeseq|Dammèsèq]
 ## Source
 
 7024 b · קִיר
+
+Nature : lieu

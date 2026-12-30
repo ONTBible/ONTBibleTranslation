@@ -31,3 +31,5 @@ Ses frères : [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾ
 ## Source
 
 4443 · מַלְכִּירָם
+
+Nature : personne

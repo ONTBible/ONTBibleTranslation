@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · בִּלְגָּה
 
 Plusieurs personnes portent ce nom ; le numéro 1083 est le leur à toutes.
+
+Nature : personne

@@ -40,3 +40,5 @@ Ses frères : [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], [[Puwwah|Puwwāh]] et [[Yas
 — · שִׁמְרוֹן
 
 Le numéro 8110 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne · lieu

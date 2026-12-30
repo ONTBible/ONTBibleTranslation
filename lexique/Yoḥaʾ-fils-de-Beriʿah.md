@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · יוֹחָא
 
 Plusieurs personnes portent ce nom ; le numéro 3109 est le leur à toutes.
+
+Nature : personne

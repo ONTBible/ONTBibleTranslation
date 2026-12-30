@@ -38,3 +38,5 @@ L'étape d'avant : [[ʾOvot|ʾOvoth]]. Les montagnes : [[ʿAvarim|ʿĂvāřīm]]
 ## Source
 
 5863 · עִיֵּי הָעֲבָרִים
+
+Nature : lieu

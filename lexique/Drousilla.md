@@ -33,3 +33,5 @@ Son **ʾīsh** : [[Felix|Fēlix]].
 G1409 · Δρούσιλλα
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Δρούσιλλα.
+
+Nature : personne

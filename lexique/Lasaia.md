@@ -35,3 +35,5 @@ Le port voisin : [[Kaloi-Limenes|Kaloi Limenes]]. L'île : [[Krete|Krētē]].
 ## Source
 
 G2996 · Λασαία
+
+Nature : lieu

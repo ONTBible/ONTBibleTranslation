@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · בֶּכֶר
 
 Plusieurs personnes portent ce nom ; le numéro 1071 est le leur à toutes.
+
+Nature : personne

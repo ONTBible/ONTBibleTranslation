@@ -46,3 +46,5 @@ Ceux qui habitaient là avant lui : les [[ʾÉmīm]].
 ## Source
 
 4124 · מוֹאָב
+
+Nature : personne · peuple · lieu

@@ -31,3 +31,5 @@ Son **mèlèkh** : [[Samlah|Samlāh]]. Le pays : [[ʾEdom|ʾĔdōm]].
 ## Source
 
 4957 · מַשְׂרֵקָה
+
+Nature : lieu

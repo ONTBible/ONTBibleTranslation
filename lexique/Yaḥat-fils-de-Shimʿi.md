@@ -42,3 +42,5 @@ Quatre autres personnes le portent.
 — · יַחַת
 
 Plusieurs personnes portent ce nom ; le numéro 3189 est le leur à toutes.
+
+Nature : personne

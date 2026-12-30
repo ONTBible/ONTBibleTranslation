@@ -60,3 +60,5 @@ Peut-être ses enfants : [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|
 — · שִׁמְעִי
 
 Plusieurs personnes portent ce nom ; le numéro 8096 est le leur à toutes.
+
+Nature : personne

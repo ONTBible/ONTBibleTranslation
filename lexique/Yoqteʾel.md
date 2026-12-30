@@ -43,3 +43,5 @@ Celui qui la nomme : [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]]. Le pays pris :
 ## Source
 
 3371 · יָקְתְאֵל
+
+Nature : lieu

@@ -70,3 +70,5 @@ Quatre autres personnes le portent.
 G1443 · Ἔβερ
 
 Plusieurs personnes portent ce nom ; le numéro 5677 est le leur à toutes.
+
+Nature : personne

@@ -51,3 +51,5 @@ Dix autres personnes le portent.
 — · נְתַנְאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 5417 est le leur à toutes.
+
+Nature : personne

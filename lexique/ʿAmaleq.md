@@ -61,3 +61,5 @@ Ceux qui l'affrontent : [[Moshèh]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[
 ## Source
 
 6002 · עֲמָלֵק
+
+Nature : personne · peuple

@@ -29,3 +29,5 @@ Il suffisait alors de dire son nom. Aujourd'hui, plus personne ne sait. On a pen
 ## Source
 
 8020 · שַׁלְמָן
+
+Nature : personne

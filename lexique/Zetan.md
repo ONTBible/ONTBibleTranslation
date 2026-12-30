@@ -29,3 +29,5 @@ Ses frères : [[Yeʿush-fils-de-Bilhan|Yəʿūsh]], [[Binyamin-fils-de-Bilhan|Bi
 ## Source
 
 2133 · זֵיתָן
+
+Nature : personne

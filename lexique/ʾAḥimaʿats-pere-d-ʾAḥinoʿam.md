@@ -41,3 +41,5 @@ Deux autres personnes le portent.
 — · אֲחִימַעַץ
 
 Plusieurs personnes portent ce nom ; le numéro 290 est le leur à toutes.
+
+Nature : personne

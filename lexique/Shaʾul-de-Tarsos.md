@@ -113,3 +113,5 @@ G4569 · Σαῦλος
 G4549 · Σαούλ
 
 Le nom hébreu porte le numéro 7586, celui de Shāʾūl, fils de Qīsh. L'homme de Tarsos ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Σαῦλος et Σαούλ.
+
+Nature : personne

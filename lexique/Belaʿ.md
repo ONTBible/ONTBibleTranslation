@@ -45,3 +45,5 @@ Trois autres personnes le portent.
 ## Source
 
 1106 b · בֶּלַע
+
+Nature : lieu

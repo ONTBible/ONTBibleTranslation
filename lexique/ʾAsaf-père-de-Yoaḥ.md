@@ -52,3 +52,5 @@ Trois autres personnes le portent.
 — · אָסָף
 
 Le nom est classé sous 623, avec celui du chantre, ʾĀsāf fils de Bèřèkhyāhū.
+
+Nature : personne

@@ -36,3 +36,5 @@ Son fils : [[Yehoshafat-fils-de-Nimshi|Yəhōshāfāt]].
 ## Source
 
 5250 · נִמְשִׁי
+
+Nature : personne

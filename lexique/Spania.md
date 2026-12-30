@@ -36,3 +36,5 @@ La ville où il espère passer : [[Rome|Rōmē]]. La ville où il va d'abord : [
 ## Source
 
 G4681 · Σπανία
+
+Nature : lieu

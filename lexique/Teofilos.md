@@ -27,3 +27,5 @@ L'auteur l'appelle « *très excellent* » (*Luc* 1:3). Dans *Actes*, on parle
 G2321 · Θεόφιλος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Θεόφιλος.
+
+Nature : personne

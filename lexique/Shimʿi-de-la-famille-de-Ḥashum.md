@@ -50,3 +50,5 @@ Trois Shimʿī sont relevés dans l'enquête de [[ʿEzraʾ-fils-de-Serayah|ʿÈz
 — · שִׁמְעִי
 
 Plusieurs personnes portent ce nom ; le numéro 8096 est le leur à toutes.
+
+Nature : personne

@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · גֵּרְשֹׁם
 
 Plusieurs personnes portent ce nom ; le numéro 1647 est le leur à toutes.
+
+Nature : personne

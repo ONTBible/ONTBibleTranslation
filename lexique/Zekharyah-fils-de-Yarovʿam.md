@@ -63,3 +63,5 @@ Sa maison : [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] son père.
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

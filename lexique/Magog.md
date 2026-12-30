@@ -46,3 +46,5 @@ Avec lui chez *Yəḥèzqéʾl* : [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Go
 G3098 · Μαγώγ
 
 On lit ce nom en *Genèse* 10:2.
+
+Nature : personne · peuple · lieu

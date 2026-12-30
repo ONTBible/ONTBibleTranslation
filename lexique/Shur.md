@@ -38,3 +38,5 @@ Le puits de cette route : [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾī]].
 ## Source
 
 7793 · שׁוּר
+
+Nature : lieu

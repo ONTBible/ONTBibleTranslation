@@ -35,3 +35,5 @@ Ses fils : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿa
 ## Source
 
 5925 · עֻלָּא
+
+Nature : personne

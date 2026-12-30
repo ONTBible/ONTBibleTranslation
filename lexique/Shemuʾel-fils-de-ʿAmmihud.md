@@ -41,3 +41,5 @@ Deux autres personnes le portent.
 — · שְׁמוּאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 8050 est le leur à toutes.
+
+Nature : personne

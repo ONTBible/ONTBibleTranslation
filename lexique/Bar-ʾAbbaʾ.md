@@ -54,3 +54,5 @@ G2424 · Ἰησοῦς
 Langue : araméen
 
 Les lettres hébraïques données ici écrivent le nom araméen qui se tient derrière.
+
+Nature : personne

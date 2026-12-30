@@ -60,3 +60,5 @@ Le roi qui l'interroge : [[Yoʾshiyyāhū]]. Ceux qu'on ne consulte pas ce jour-
 ## Source
 
 2468 · חֻלְדָּה
+
+Nature : personne

@@ -59,3 +59,5 @@ G3017 · Λευί
 G3018 · Λευίς
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

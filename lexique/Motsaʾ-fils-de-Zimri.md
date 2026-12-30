@@ -47,3 +47,5 @@ Une autre personne le porte.
 — · מוֹצָא
 
 Plusieurs personnes portent ce nom ; le numéro 4162 est le leur à toutes.
+
+Nature : personne

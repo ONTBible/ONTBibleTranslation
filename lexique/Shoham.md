@@ -31,3 +31,5 @@ Ses frères : [[Beno|Bənō]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] et [[ʿI
 ## Source
 
 7719 · שֹׁהַם
+
+Nature : personne

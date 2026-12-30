@@ -88,3 +88,5 @@ G2491 · Ἰωάννης
 Il ne paraît dans aucun verset hébreu : son nom ne nous vient que du grec, Ἰωάννης. Les dictionnaires numérotent le nom hébreu 3110 ; quinze de ses vingt-deux emplois sont Yōḥānān fils de Qāřéaḥ.
 
 La forme longue, *Yəhōḥānān* (יְהוֹחָנָן), a son propre numéro, 3076.
+
+Nature : personne

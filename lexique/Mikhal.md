@@ -41,3 +41,5 @@ Son père : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Son frère : [[Yehonatan|Yəhōn
 ## Source
 
 4324 · מִיכַל
+
+Nature : personne

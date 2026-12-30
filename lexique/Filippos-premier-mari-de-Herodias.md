@@ -47,3 +47,5 @@ Trois autres personnes le portent.
 G5376 · Φίλιππος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φίλιππος.
+
+Nature : personne

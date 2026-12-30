@@ -42,3 +42,5 @@ Son maître : [[ʾĔlīshāʿ]]. Celui qu'il poursuit : [[Naʿămān]]. Le lieu 
 ## Source
 
 1522 · גֵּיחֲזִי
+
+Nature : personne

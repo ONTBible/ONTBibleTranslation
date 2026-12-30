@@ -39,3 +39,5 @@ Des années après, c'est [[Dawid|Dāwid]] qui fuit. À [[Maḥanayim|Maḥănay
 ## Source
 
 3810 · לֹא דְבָר
+
+Nature : lieu

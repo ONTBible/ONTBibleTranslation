@@ -30,3 +30,5 @@ Ses enfants : [[Shuppim-fils-de-ʿIr|Shuppim]], [[Ḥuppim-fils-de-ʿIr|Ḥuppim
 ## Source
 
 5893 · עִיר
+
+Nature : personne

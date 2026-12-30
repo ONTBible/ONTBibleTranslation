@@ -50,3 +50,5 @@ Cinq autres personnes le portent.
 — · יוֹאָח
 
 Plusieurs personnes portent ce nom ; le numéro 3098 est le leur à toutes.
+
+Nature : personne

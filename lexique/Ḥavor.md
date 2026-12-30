@@ -32,3 +32,5 @@ C'est le Khabour. Il naît dans la Turquie d'aujourd'hui, descend vers le midi �
 ## Source
 
 2249 · חָבוֹר
+
+Nature : lieu

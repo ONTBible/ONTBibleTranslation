@@ -53,3 +53,5 @@ La *tōřāh* dit à quoi servent ces trompettes les jours de joie : quand elles
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

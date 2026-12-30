@@ -24,3 +24,5 @@ La famille de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] es
 ## Source
 
 3413 · יְרֵמַי
+
+Nature : personne

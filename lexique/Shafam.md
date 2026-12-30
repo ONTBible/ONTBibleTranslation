@@ -26,3 +26,5 @@ Il vit au pays de [[Bashan|Bāshān]], au septentrion des terres de [[Reʾuven|�
 ## Source
 
 8223 · שָׁפָם
+
+Nature : personne

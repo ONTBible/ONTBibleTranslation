@@ -35,3 +35,5 @@ Chanteur ou portier ? Il a pu faire les deux. Mais un long temps sépare le prem
 ## Source
 
 1229 · בַּקְבֻּקְיָה
+
+Nature : personne

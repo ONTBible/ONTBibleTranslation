@@ -35,3 +35,5 @@ Quatre autres personnes le portent.
 — · יַחֲזִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3166 est le leur à toutes.
+
+Nature : personne

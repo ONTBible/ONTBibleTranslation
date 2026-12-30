@@ -57,3 +57,5 @@ Une autre personne le porte.
 ## Source
 
 5941 · עֵלִי
+
+Nature : personne

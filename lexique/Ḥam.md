@@ -47,3 +47,5 @@ Dans les chants, son nom finit par désigner un seul de ces pays. [[Yaʿaqov-fil
 ## Source
 
 2526 · חָם
+
+Nature : personne · lieu

@@ -32,3 +32,5 @@ Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[Mivsam-fi
 ## Source
 
 110 · אַדְבְּאֵל
+
+Nature : personne

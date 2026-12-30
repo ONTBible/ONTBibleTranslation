@@ -48,3 +48,5 @@ Le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] en fait un chant moqueur. On y crie 
 ## Source
 
 5224 · נְכוֹ
+
+Nature : personne

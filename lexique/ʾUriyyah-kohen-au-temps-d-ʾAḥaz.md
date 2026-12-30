@@ -47,3 +47,5 @@ Trois autres personnes le portent.
 — · אוּרִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 223 est le leur à toutes.
+
+Nature : personne

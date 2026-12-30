@@ -46,3 +46,5 @@ Le nom voisin : [[Qayin]], et [[Tūval-Qayin]] qui travaille le bronze et le fer
 ## Source
 
 7017 · קֵינִי
+
+Nature : peuple

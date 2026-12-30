@@ -51,3 +51,5 @@ Le lieu où on les rencontrera : [[Ḥèvřōn]], premier ancrage durable d'[[ʾ
 ## Source
 
 2850 · הַחִתִּי
+
+Nature : peuple

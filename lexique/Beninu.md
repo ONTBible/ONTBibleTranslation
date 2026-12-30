@@ -25,3 +25,5 @@ Dans son verset, les trois noms sont courts et se suivent sans explication : [[H
 ## Source
 
 1148 · בְּנִינוּ
+
+Nature : personne

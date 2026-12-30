@@ -31,3 +31,5 @@ Plusieurs [[Lewi|Ləwiyyim]] s'appellent aussi Yishshiyyāh, une forme un peu pl
 — · יִשִּׁיָּהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 3449 est le leur à toutes.
+
+Nature : personne

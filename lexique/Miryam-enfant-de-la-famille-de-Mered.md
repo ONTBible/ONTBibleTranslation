@@ -46,3 +46,5 @@ Sept autres personnes le portent.
 — · מִרְיָם
 
 Plusieurs personnes portent ce nom ; le numéro 4813 est le leur à toutes.
+
+Nature : personne

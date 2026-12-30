@@ -46,3 +46,5 @@ Le pays d'où ils sortent : [[ʿÉdèn]].
 ## Source
 
 2313 · חִדֶּקֶל
+
+Nature : lieu

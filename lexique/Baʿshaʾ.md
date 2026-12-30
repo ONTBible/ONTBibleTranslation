@@ -57,3 +57,5 @@ Son fils : [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]].
 ## Source
 
 1201 · בַּעְשָׁא
+
+Nature : personne

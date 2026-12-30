@@ -59,3 +59,5 @@ Celui qui étend la main : [[Mosheh|Moshèh]]. Le pays qu'on quitte : [[Mitsrayi
 5488 · סוּף
 G2063 · Ἐρυθρός
 G2281 · Θάλασσα
+
+Nature : lieu

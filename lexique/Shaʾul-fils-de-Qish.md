@@ -93,3 +93,5 @@ G4549 · Σαούλ
 Plusieurs personnes portent ce nom ; le numéro 7586 est le leur à toutes.
 
 Le numéro est celui du nom, et les trois autres porteurs le partagent. Le fils de Qīsh tient 397 des 406 emplois.
+
+Nature : personne

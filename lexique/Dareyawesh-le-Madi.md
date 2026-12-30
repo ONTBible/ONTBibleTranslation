@@ -69,3 +69,5 @@ Deux autres personnes le portent.
 — · דָּרְיָוֶשׁ
 
 Le texte hébreu range ce nom sous 1867 en hébreu (*Daniel* 9:1 ; 11:1) et sous 1868 en araméen (*Daniel* 6). Les deux numéros sont donnés à Dāřəyāwèsh mèlèkh de Pāřas, que le texte nomme davantage sous l'un comme sous l'autre : deux emplois contre sept sous 1867, six contre neuf sous 1868.
+
+Nature : personne

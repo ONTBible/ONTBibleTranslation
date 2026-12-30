@@ -31,3 +31,5 @@ Les deux récits ne comptent pas les pertes de la même façon. *2 Samuel* 10:18
 ## Source
 
 7731 · שׁוֹבַךְ
+
+Nature : personne

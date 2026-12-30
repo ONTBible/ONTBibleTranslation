@@ -26,3 +26,5 @@ D'autres y vivaient déjà. Les gens de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] 
 ## Source
 
 3230 · יַמְלֵךְ
+
+Nature : personne

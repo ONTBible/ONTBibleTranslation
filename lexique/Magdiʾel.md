@@ -25,3 +25,5 @@ Parmi les onze chefs de cette liste, il est le seul dont le nom porte **ʾÉl**.
 ## Source
 
 4025 · מַגְדִּיאֵל
+
+Nature : personne

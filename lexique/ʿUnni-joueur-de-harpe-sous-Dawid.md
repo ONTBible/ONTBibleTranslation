@@ -34,3 +34,5 @@ Une autre personne le porte.
 — · עֻנִּי
 
 Plusieurs personnes portent ce nom ; le numéro 6042 est le leur à toutes.
+
+Nature : personne

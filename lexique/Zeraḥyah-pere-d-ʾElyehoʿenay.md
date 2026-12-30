@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · זְרַחְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2228 est le leur à toutes.
+
+Nature : personne

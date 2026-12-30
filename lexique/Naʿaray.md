@@ -30,3 +30,5 @@ Sa maison : [[ʾEzbay|ʾÈzbāy]] son père.
 ## Source
 
 5293 · נַעֲרַי
+
+Nature : personne

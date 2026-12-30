@@ -42,3 +42,5 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 8413 · תִּדְעָל
 
 On lit ce nom en *Genèse* 14:1.
+
+Nature : personne

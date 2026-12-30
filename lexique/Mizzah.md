@@ -38,3 +38,5 @@ Ses frères : [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾe
 ## Source
 
 4199 · מִזָּה
+
+Nature : personne

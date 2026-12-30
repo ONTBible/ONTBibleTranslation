@@ -50,3 +50,5 @@ Quatre autres personnes le portent.
 — · שָׁאוּל
 
 Plusieurs personnes portent ce nom ; le numéro 7586 est le leur à toutes.
+
+Nature : personne

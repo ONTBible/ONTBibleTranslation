@@ -33,3 +33,5 @@ Ses frères : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fil
 ## Source
 
 6469 · פְּעֻלְּתַי
+
+Nature : personne

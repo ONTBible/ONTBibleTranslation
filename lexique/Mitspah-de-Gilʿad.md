@@ -42,3 +42,5 @@ Ceux qui s'y quittent : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et [[Lavan|Lāv
 — · מִצְפָּה
 
 Le numéro 4709 sert aussi à la Mitspāh de Binyāmin.
+
+Nature : lieu

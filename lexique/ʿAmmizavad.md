@@ -29,3 +29,5 @@ Sa maison : [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] son père.
 ## Source
 
 5990 · עַמִּיזָבָד
+
+Nature : personne

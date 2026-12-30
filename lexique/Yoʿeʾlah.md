@@ -32,3 +32,5 @@ Son frère : [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]].
 ## Source
 
 3132 · יוֹעֵאלָה
+
+Nature : personne

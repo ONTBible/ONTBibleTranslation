@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · אוֹנָם
 
 Plusieurs personnes portent ce nom ; le numéro 208 est le leur à toutes.
+
+Nature : personne

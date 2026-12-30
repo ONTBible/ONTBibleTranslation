@@ -54,3 +54,5 @@ Six autres personnes le portent.
 — · שְׂרָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8304 est le leur à toutes.
+
+Nature : personne

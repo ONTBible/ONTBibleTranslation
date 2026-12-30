@@ -46,3 +46,5 @@ Dans une autre lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] est en prison et presque 
 G5103 · Τίτος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Τίτος.
+
+Nature : personne

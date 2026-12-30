@@ -34,3 +34,5 @@ Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[ʾAvshalom|ʾAvsh�
 ## Source
 
 3609 · כִּלְאָב
+
+Nature : personne

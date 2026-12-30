@@ -68,3 +68,5 @@ Une autre personne le porte.
 G2536 · Καϊνάμ
 
 Plusieurs personnes portent ce nom ; le numéro 7018 est le leur à toutes.
+
+Nature : personne

@@ -28,3 +28,5 @@ Ils le confient à [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], pour qu'il rent
 ## Source
 
 5021 · נְבוּשַׁזְבָּן
+
+Nature : personne

@@ -39,3 +39,5 @@ Ses frères : [[Guni-fils-de-Naftali|Gūnī]], [[Yetser-fils-de-Naftali|Yétsè�
 ## Source
 
 3183 · יַחְצְאֵל
+
+Nature : personne

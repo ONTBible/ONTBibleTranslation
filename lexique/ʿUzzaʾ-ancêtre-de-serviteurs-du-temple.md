@@ -36,3 +36,5 @@ Deux autres personnes le portent.
 — · עֻזָּא
 
 Plusieurs personnes portent ce nom ; le numéro 5798 est le leur à toutes.
+
+Nature : personne

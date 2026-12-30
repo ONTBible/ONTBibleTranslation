@@ -49,3 +49,5 @@ Deux autres personnes le portent.
 — · עֹבַדְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 5662 est le leur à toutes.
+
+Nature : personne

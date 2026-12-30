@@ -26,3 +26,5 @@ Le nom ressemble à celui de [[Kleopas]], le marcheur d'[[Emmaous]]. L'un est é
 G2832 · Κλωπᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κλωπᾶς.
+
+Nature : personne

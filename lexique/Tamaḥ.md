@@ -23,3 +23,5 @@ La liste des serviteurs du temple revenus de [[Bavel|Bāvèl]] compte plus de tr
 ## Source
 
 8547 · תָּמַח
+
+Nature : personne

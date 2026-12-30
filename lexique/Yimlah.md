@@ -34,3 +34,5 @@ Son fils : [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]].
 ## Source
 
 3229 · יִמְלָה
+
+Nature : personne

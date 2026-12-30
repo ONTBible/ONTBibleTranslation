@@ -46,3 +46,5 @@ Ceux à qui la grotte est achetée : les fils de [[Ḥet|Ḥéth]].
 ## Source
 
 2275 a · חֶבְרוֹן
+
+Nature : lieu

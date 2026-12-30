@@ -56,3 +56,5 @@ Deux autres personnes le portent.
 — · רֵכָב
 
 Plusieurs personnes portent ce nom ; le numéro 7394 est le leur à toutes.
+
+Nature : personne

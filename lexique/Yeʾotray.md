@@ -34,3 +34,5 @@ Son fils : [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]].
 ## Source
 
 2979 · יְאָתְרַי
+
+Nature : personne

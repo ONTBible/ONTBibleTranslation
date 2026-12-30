@@ -39,3 +39,5 @@ Sa maison : [[Netanyahu-pere-de-Yehudi|Nəthanyāhū]] son père.
 ## Source
 
 3065 · יְהוּדִי
+
+Nature : personne

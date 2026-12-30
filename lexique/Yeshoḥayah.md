@@ -27,3 +27,5 @@ Leur territoire est au midi, autour de [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], au
 ## Source
 
 3439 · יְשׁוֹחָיָה
+
+Nature : personne

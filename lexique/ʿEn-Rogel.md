@@ -43,3 +43,5 @@ Celle qui passe la nouvelle : [[La-servante-de-ʿEn-Rogel|la servante]]. Celui q
 ## Source
 
 5883 · עֵין רֹגֵל
+
+Nature : lieu

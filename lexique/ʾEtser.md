@@ -40,3 +40,5 @@ Ses enfants : [[Bilhan-fils-de-ʾEtser|Bilhān]], [[Zaʿawan|Zaʿăwān]] et [[Y
 ## Source
 
 687 · אֵצֶר
+
+Nature : personne

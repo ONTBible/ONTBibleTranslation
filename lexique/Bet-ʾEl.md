@@ -51,3 +51,5 @@ Ceux qui y passent : [[ʾAvřām]], puis [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]
 1008 · בֵּית־אֵל
 
 Le nom s'écrit en deux mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 12:8).
+
+Nature : lieu

@@ -78,3 +78,5 @@ G3137 · Μαριάμ
 G3137 · Μαρία
 
 Dans le texte hébreu, ce nom porte le numéro 4813, et il y désigne la sœur de Moshèh. Celle-ci ne paraît dans aucun verset hébreu : elle ne nous vient que du grec, Μαριάμ. C'est le même nom.
+
+Nature : personne

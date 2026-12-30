@@ -32,3 +32,5 @@ Ses deux hommes : [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]] 
 ## Source
 
 4824 · מֵרֹנֹתִי
+
+Nature : lieu

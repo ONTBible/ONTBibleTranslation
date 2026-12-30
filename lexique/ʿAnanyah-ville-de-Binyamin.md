@@ -34,3 +34,5 @@ Les villages voisins : [[ʿAnatot|ʿĂnāthōth]] et peut-être [[Beit-Anyah|Bé
 — · עֲנָנְיָה
 
 Le numéro 6055 sert aussi à un homme, ʿĂnanyāh, en *Néhémie* 3:23.
+
+Nature : lieu

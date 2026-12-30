@@ -30,3 +30,5 @@ Sa maison : [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh]] son père.
 ## Source
 
 6265 · עֲתָיָה
+
+Nature : personne

@@ -32,3 +32,5 @@ Elle prend soin du roi et le sert. Le récit ajoute : « *et le **mèlèkh** ne
 ## Source
 
 49 · אֲבִישַׁג
+
+Nature : personne

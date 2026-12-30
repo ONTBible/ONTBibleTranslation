@@ -32,3 +32,5 @@ Ses frères : [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-a�
 ## Source
 
 2144 · זֶכֶר
+
+Nature : personne

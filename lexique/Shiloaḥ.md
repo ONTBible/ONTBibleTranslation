@@ -67,3 +67,5 @@ L'autre eau de la ville où l'on attend une guérison : [[Beit-Ḥesda|Béth-Ḥ
 
 7975 b · שִׁלֹחַ
 G4611 · Σιλωάμ
+
+Nature : lieu

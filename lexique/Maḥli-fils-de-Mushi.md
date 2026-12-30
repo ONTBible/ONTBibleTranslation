@@ -52,3 +52,5 @@ Une autre personne le porte.
 — · מַחְלִי
 
 Plusieurs personnes portent ce nom ; le numéro 4249 est le leur à toutes.
+
+Nature : personne

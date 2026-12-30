@@ -34,3 +34,5 @@ Sa maison : [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]] son père.
 — · יֹאשִׁיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 2977 est le leur à toutes.
+
+Nature : personne

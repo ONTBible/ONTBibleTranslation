@@ -60,3 +60,5 @@ Une autre personne le porte.
 — · יָרָבְעָם
 
 Plusieurs personnes portent ce nom ; le numéro 3379 est le leur à toutes.
+
+Nature : personne

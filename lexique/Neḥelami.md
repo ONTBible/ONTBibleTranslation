@@ -31,3 +31,5 @@ L'homme qui porte ce surnom : [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]]. Celui q
 ## Source
 
 5161 · נֶחֱלָמִי
+
+Nature : personne

@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · בִּלְהָן
 
 Plusieurs personnes portent ce nom ; le numéro 1092 est le leur à toutes.
+
+Nature : personne

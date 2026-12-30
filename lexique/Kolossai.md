@@ -34,3 +34,5 @@ Ses gens : [[Epafras]], [[Onesimos|Onēsimos]], [[Arkhippos]], et sans doute [[F
 ## Source
 
 G2857 · Κολοσσαί
+
+Nature : lieu

@@ -39,4 +39,4 @@ L'ONT garde le nom en hébreu. « Le Très-Haut » en fait un compliment. Dans
 
 410 + 5945 b · אֵל עֶלְיוֹן
 
-Nature : mot
+Nature : nom divin

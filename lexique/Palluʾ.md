@@ -39,3 +39,5 @@ Son fils : [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]].
 ## Source
 
 6396 · פַּלּוּא
+
+Nature : personne

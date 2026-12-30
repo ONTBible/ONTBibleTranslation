@@ -37,3 +37,5 @@ Son fils : [[Yehoyakhin|Yəhōyākhīn]].
 ## Source
 
 5179 · נְחֻשְׁתָּא
+
+Nature : personne

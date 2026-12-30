@@ -32,3 +32,5 @@ Ses frères : [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOtsem-
 ## Source
 
 767 · אֹרֶן
+
+Nature : personne

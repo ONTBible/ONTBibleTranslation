@@ -32,3 +32,5 @@ Son fils : [[Yoʾel|Yōʾél]].
 ## Source
 
 6602 · פְּתוּאֵל
+
+Nature : personne

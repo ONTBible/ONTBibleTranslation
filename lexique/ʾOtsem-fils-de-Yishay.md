@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · אֹצֶם
 
 Plusieurs personnes portent ce nom ; le numéro 684 est le leur à toutes.
+
+Nature : personne

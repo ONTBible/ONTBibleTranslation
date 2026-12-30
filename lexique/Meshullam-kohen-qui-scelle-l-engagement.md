@@ -56,3 +56,5 @@ Le jour où l'on fête la muraille achevée, deux chœurs partent dessus, chacun
 — · מְשֻׁלָּם
 
 Plusieurs personnes portent ce nom ; le numéro 4918 est le leur à toutes.
+
+Nature : personne

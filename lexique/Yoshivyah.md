@@ -32,3 +32,5 @@ Son fils : [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]].
 ## Source
 
 3143 · יוֹשִׁבְיָה
+
+Nature : personne

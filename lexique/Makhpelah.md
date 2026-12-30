@@ -43,3 +43,5 @@ Le vendeur : [[ʿEfron|ʿÈfřōn]]. Le lieu en face : [[Mamreʾ|Mamřéʾ]]. Ce
 ## Source
 
 4375 · מַכְפֵּלָה
+
+Nature : lieu

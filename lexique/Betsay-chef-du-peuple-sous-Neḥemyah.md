@@ -34,3 +34,5 @@ Une autre personne le porte.
 — · בֵּצָי
 
 Plusieurs personnes portent ce nom ; le numéro 1209 est le leur à toutes.
+
+Nature : personne

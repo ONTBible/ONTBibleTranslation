@@ -45,3 +45,5 @@ C'est Tell ed-Duweir, au midi de [[Gat|Gath]], dans les collines. L'idée date d
 ## Source
 
 3923 · לָכִישׁ
+
+Nature : lieu

@@ -67,3 +67,5 @@ Trois autres personnes le portent.
 G2498 · Ἰωσαφάτ
 
 Plusieurs personnes portent ce nom ; le numéro 3092 est le leur à toutes.
+
+Nature : personne

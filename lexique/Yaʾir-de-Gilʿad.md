@@ -49,3 +49,5 @@ Son pays : [[Gilʿād]], et [[Bāshān]] au septentrion. **shofét**, pour la fo
 — · יָאִיר
 
 Ce nom a le numéro 2971. Sur ses neuf emplois, six vont à Yāʾīř fils de Mənashshèh ou fils de Səgūv, un au père de Mořdŏkhay, et deux seulement au **shofét** (*Juges* 10:3, 5).
+
+Nature : personne

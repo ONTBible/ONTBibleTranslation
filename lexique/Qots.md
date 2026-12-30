@@ -37,3 +37,5 @@ Ses enfants : [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]], [[Harum|Hāřūm]] e
 — · קוֹץ
 
 Plusieurs personnes portent ce nom ; le numéro 6976 est le leur à toutes.
+
+Nature : personne

@@ -29,3 +29,5 @@ Son fils : [[Meshullam-fils-de-Yoʿed|Məshullām]].
 ## Source
 
 3133 · יוֹעֵד
+
+Nature : personne

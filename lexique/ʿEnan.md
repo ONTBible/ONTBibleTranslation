@@ -34,3 +34,5 @@ Son fils : [[ʾAḥiraʿ|ʾĂḥīřaʿ]].
 ## Source
 
 5881 · עֵינָן
+
+Nature : personne

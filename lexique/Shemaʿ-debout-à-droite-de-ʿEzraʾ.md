@@ -37,3 +37,5 @@ Trois autres personnes le portent.
 — · שֶׁמַע
 
 Plusieurs personnes portent ce nom ; le numéro 8087 est le leur à toutes.
+
+Nature : personne

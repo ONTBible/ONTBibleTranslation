@@ -46,3 +46,5 @@ Langue : araméen
 Le nom ne nous vient que du grec de *Marc*, Βαρτιμαῖος, que *Marc* déplie lui-même en « fils de Timaios ». ==Aucun numéro hébreu ne peut lui être attribué==, et aucune forme araméenne pointée ne peut être donnée sans l'inventer.
 
 Le premier élément, *bař*, est dans la Bible hébraïque : 1247, dans les chapitres araméens d'*Esdras* et de *Daniel*.
+
+Nature : personne

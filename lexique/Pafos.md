@@ -43,3 +43,5 @@ L'île : [[Kupros]]. L'autre port : [[Salamis]]. Les gens du récit : [[Sergios-
 G3974 · Πάφος
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

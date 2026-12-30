@@ -35,3 +35,5 @@ Une autre personne le porte.
 — · שֶׁמֶר
 
 Plusieurs personnes portent ce nom ; le numéro 8106 est le leur à toutes.
+
+Nature : personne

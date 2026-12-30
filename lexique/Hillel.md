@@ -29,3 +29,5 @@ Son fils : [[ʿAvdon-fils-de-Hillel|ʿAvdōn]].
 ## Source
 
 1985 · הִלֵּל
+
+Nature : personne

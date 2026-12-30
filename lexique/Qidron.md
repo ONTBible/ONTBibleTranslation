@@ -62,3 +62,5 @@ La ville : [[Yerushalayim|Yəřūshālayim]]. Le jardin : [[Gat-Shemanim|Gath-Sh
 
 6939 · קִדְרוֹן
 G2748 · Κεδρών
+
+Nature : lieu

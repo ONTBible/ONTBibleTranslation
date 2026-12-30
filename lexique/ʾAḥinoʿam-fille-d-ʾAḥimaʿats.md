@@ -44,3 +44,5 @@ Une autre personne le porte.
 — · אֲחִינֹעַם
 
 Plusieurs personnes portent ce nom ; le numéro 293 est le leur à toutes.
+
+Nature : personne

@@ -56,3 +56,5 @@ Un [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]] vient justement d'êtr
 — · שְׁמַעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8098 est le leur à toutes.
+
+Nature : personne

@@ -34,3 +34,5 @@ L'autre camp au nom semblable : [[Maqhelot|Maqhéloth]]. Celui qui écrit la lis
 ## Source
 
 6954 · קְהֵלָתָה
+
+Nature : lieu

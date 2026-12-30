@@ -59,3 +59,5 @@ Sa maison : [[ʾAvinoʿam|ʾĂvīnoʿam]] son père.
 
 1301 · בָּרָק
 G913 · Βαράκ
+
+Nature : personne

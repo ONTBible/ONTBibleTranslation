@@ -57,3 +57,5 @@ Ses frères : [[Nadav|Nādāv]], [[ʾAvihuʾ|ʾĂvīhūʾ]] et [[ʾElʿazar-fils
 ## Source
 
 385 · אִיתָמָר
+
+Nature : personne

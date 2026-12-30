@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · חֲנַנְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 2608 est le leur à toutes.
+
+Nature : personne

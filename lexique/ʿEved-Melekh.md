@@ -37,3 +37,5 @@ Le **mèlèkh** lui donne trente hommes. ʿÈvèd Mèlèkh passe d'abord dans un
 ## Source
 
 5663 · עֶבֶד מֶלֶךְ
+
+Nature : personne

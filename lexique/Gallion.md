@@ -31,3 +31,5 @@ Alors tous attrapent [[Sostenes|Sōsthenēs]], le chef de la synagogue, et le fr
 G1058 · Γαλλίων
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Γαλλίων.
+
+Nature : personne

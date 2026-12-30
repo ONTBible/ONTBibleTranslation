@@ -34,3 +34,5 @@ L'intendant : [[Ben-Ḥesed|Bèn-Ḥèsèd]]. Le roi : [[Shelomoh|Shəlomoh]].
 ## Source
 
 700 · אֲרֻבּוֹת
+
+Nature : lieu

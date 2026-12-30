@@ -89,3 +89,5 @@ Neuf autres personnes le portent.
 G2501 · Ἰωσήφ
 
 Plusieurs personnes portent ce nom ; le numéro 3130 est le leur à toutes.
+
+Nature : personne

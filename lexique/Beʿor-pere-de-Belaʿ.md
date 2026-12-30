@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · בְּעוֹר
 
 Plusieurs personnes portent ce nom ; le numéro 1160 est le leur à toutes.
+
+Nature : personne

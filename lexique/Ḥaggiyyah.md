@@ -33,3 +33,5 @@ Son fils : [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh]].
 ## Source
 
 2293 · חַגִּיָּה
+
+Nature : personne

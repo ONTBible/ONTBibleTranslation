@@ -40,3 +40,5 @@ Un homme qu'on fait parfois venir d'ici : [[Sanvallat]], « le [[Ḥoroni|Ḥo�
 ## Source
 
 2773 · חוֹרֹנַיִם
+
+Nature : lieu

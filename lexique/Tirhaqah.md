@@ -27,3 +27,5 @@ Aussitôt, [[Sanḥeriv|Sanḥéřīv]] renvoie des messagers à [[Ḥizqiyyahu|
 ## Source
 
 8640 · תִּרְהָקָה
+
+Nature : personne

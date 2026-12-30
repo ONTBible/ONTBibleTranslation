@@ -46,3 +46,5 @@ Une autre personne le porte.
 — · חִירָם
 
 Plusieurs personnes portent ce nom ; le numéro 2438 est le leur à toutes.
+
+Nature : personne

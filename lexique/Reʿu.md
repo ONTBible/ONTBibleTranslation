@@ -54,3 +54,5 @@ Sa ligne : [[Pèlèg]] son père, [[Serug|Səřūg]] son fils, puis [[Naḥor-fi
 
 7466 · רְעוּ
 G4466 · Ῥαγαύ
+
+Nature : personne

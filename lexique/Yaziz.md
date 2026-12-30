@@ -21,3 +21,5 @@ Les moutons et les chèvres de [[Dawid|Dāwid]] sont gardés par Yāzīz, un [[H
 ## Source
 
 3151 · יָזִיז
+
+Nature : personne

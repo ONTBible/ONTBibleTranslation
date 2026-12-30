@@ -49,3 +49,5 @@ On y retrouve le *nn*, le *r* et le *t* de (*Kinnèřèth* / כִּנֶּרֶת)
 
 3672 · כִּנֶּרֶת
 G1082 · Γεννησαρέτ
+
+Nature : lieu

@@ -31,3 +31,5 @@ Son frère : [[ʾAḥban|ʾAḥbān]].
 ## Source
 
 4140 · מוֹלִיד
+
+Nature : personne

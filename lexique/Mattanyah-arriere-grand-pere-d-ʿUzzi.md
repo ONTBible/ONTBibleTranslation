@@ -48,3 +48,5 @@ Sept autres personnes le portent.
 — · מַתַּנְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 4983 est le leur à toutes.
+
+Nature : personne

@@ -40,3 +40,5 @@ Ses enfants : [[Qish|Qīsh]] et [[Ner-fils-de-ʾAviʾel|Néř]].
 ## Source
 
 22 · אֲבִיאֵל
+
+Nature : personne

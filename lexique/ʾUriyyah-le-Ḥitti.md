@@ -77,3 +77,5 @@ Trois autres personnes le portent.
 G3774 · Οὐρίας
 
 Plusieurs personnes portent ce nom ; le numéro 223 est le leur à toutes.
+
+Nature : personne

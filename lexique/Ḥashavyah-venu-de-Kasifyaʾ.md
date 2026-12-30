@@ -48,3 +48,5 @@ Six autres personnes le portent.
 — · חֲשַׁבְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2811 est le leur à toutes.
+
+Nature : personne

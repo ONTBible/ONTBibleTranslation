@@ -30,3 +30,5 @@ Sa maison : [[Zikhri-pere-de-ʿAmasyah|Zikhřī]] son père.
 ## Source
 
 6007 · עֲמַסְיָה
+
+Nature : personne

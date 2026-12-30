@@ -29,3 +29,5 @@ L'hébreu ne dit pas clairement leur rôle. Ils peuvent être deux fidèles du *
 — · אַרְגֹּב
 
 Le numéro 709 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne · lieu

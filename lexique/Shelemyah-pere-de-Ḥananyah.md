@@ -41,3 +41,5 @@ Quatre autres personnes le portent.
 — · שֶׁלֶמְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8018 est le leur à toutes.
+
+Nature : personne

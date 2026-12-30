@@ -36,3 +36,5 @@ Ses frères : [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]
 ## Source
 
 8137 · שֶׁנְאַצַּר
+
+Nature : personne

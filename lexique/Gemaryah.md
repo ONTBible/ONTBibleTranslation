@@ -34,3 +34,5 @@ Sa maison : [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]] son père.
 — · גְּמַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 1587 est le leur à toutes.
+
+Nature : personne

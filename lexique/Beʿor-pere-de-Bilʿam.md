@@ -57,3 +57,5 @@ Une autre personne le porte.
 G1007 · Βοσόρ
 
 Plusieurs personnes portent ce nom ; le numéro 1160 est le leur à toutes.
+
+Nature : personne

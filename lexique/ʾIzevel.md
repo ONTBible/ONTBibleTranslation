@@ -55,3 +55,5 @@ Les dieux qu'elle sert : [[Baʿal]], [[ʾĂshéřāh]].
 ## Source
 
 348 · אִיזֶבֶל
+
+Nature : personne

@@ -26,3 +26,5 @@ Leur parole s'étend comme une plaie qui ronge, dit-il, et elle fait tomber des 
 G5372 · Φίλητος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φίλητος.
+
+Nature : personne

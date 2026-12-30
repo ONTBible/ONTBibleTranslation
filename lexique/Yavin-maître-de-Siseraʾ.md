@@ -46,3 +46,5 @@ Une autre personne le porte.
 — · יָבִין
 
 Plusieurs personnes portent ce nom ; le numéro 2985 est le leur à toutes.
+
+Nature : personne

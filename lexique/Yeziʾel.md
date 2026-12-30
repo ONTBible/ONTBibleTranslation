@@ -32,3 +32,5 @@ Son frère : [[Pelet-fils-de-ʿAzmawet|Pèlèt]].
 ## Source
 
 3149 · יְזִיאֵל
+
+Nature : personne

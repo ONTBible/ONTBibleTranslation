@@ -28,3 +28,5 @@ Son fils : [[Meshullam-fils-de-Besodeyah|Məshullām]].
 ## Source
 
 1152 · בְּסוֹדְיָה
+
+Nature : personne

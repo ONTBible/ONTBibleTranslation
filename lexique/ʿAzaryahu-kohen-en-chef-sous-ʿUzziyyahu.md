@@ -43,3 +43,5 @@ Huit autres personnes le portent.
 — · עֲזַרְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 5838 est le leur à toutes.
+
+Nature : personne

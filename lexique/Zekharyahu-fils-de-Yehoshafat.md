@@ -53,3 +53,5 @@ Dix autres personnes le portent.
 — · זְכַרְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

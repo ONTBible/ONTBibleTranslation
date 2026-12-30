@@ -36,3 +36,5 @@ Sa sœur : [[ʾOholah|ʾOhŏlāh]].
 ## Source
 
 172 · אׇהֳלִיבָה
+
+Nature : personne · lieu

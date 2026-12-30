@@ -51,3 +51,5 @@ Zəkhařyāh est nommé au milieu des cinq **sāřīm**, les chefs que [[Yehosha
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

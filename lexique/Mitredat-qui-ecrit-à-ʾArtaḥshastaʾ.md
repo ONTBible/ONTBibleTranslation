@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · מִתְרְדָת
 
 Plusieurs personnes portent ce nom ; le numéro 4990 est le leur à toutes.
+
+Nature : personne

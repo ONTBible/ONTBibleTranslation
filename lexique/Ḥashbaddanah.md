@@ -28,3 +28,5 @@ La lecture dure longtemps : « *depuis la lumière jusqu'au milieu du jour* »
 ## Source
 
 2806 · חַשְׁבַּדָּנָה
+
+Nature : personne

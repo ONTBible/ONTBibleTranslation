@@ -39,3 +39,5 @@ Ses fils : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾ
 ## Source
 
 261 · אֵחוּד
+
+Nature : personne

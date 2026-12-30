@@ -66,3 +66,5 @@ Ce que son **shém** touche : la **Bəřīth**, la **mīlāh**, **ʾÉl Shadday*
 
 85 · אַבְרָהָם
 G11 · Ἀβραάμ
+
+Nature : personne

@@ -33,3 +33,5 @@ Sa maison : [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]] son père.
 ## Source
 
 3376 · יִרְאִיָּיה
+
+Nature : personne

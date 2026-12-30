@@ -59,3 +59,5 @@ Efrayim
 669 · אֶפְרַיִם
 
 Le même numéro vaut pour l'homme, le second fils de Yōséf.
+
+Nature : personne · peuple · lieu

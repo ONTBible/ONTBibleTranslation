@@ -56,3 +56,5 @@ Ses enfants : [[Maḥli-fils-de-Merari|Maḥlī]], [[Mushi|Mūshī]] et [[Yaʿaz
 ## Source
 
 4847 · מְרָרִי
+
+Nature : personne

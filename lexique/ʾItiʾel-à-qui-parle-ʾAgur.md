@@ -35,3 +35,5 @@ Une autre personne le porte.
 — · אִיתִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 384 est le leur à toutes.
+
+Nature : personne

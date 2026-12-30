@@ -35,3 +35,5 @@ On ne le sait pas. Le récit la veut assez près du [[Qishon|Qīshōn]]. On a pr
 ## Source
 
 2800 · חֲרֹשֶׁת הַגּוֹיִם
+
+Nature : lieu

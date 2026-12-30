@@ -30,3 +30,5 @@ Ses frères : [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]], [[Liqḥi|Liqḥī]] et [
 ## Source
 
 291 · אַחְיָן
+
+Nature : personne

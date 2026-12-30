@@ -30,3 +30,5 @@ La Bible ne le nomme jamais sans son compagnon. [[Gidʿon|Gidʿōn]] les cite en
 ## Source
 
 2062 · זְאֵב
+
+Nature : personne

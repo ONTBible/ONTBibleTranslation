@@ -37,3 +37,5 @@ Ses enfants : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[
 ## Source
 
 508 · אֶלְפַּעַל
+
+Nature : personne

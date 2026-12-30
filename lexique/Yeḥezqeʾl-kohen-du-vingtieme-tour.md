@@ -34,3 +34,5 @@ Une autre personne le porte.
 — · יְחֶזְקֵאל
 
 Plusieurs personnes portent ce nom ; le numéro 3168 est le leur à toutes.
+
+Nature : personne

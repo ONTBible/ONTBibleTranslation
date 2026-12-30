@@ -35,3 +35,5 @@ Son fils : [[Mivḥar|Mivḥāř]].
 ## Source
 
 1905 · הַגְרִי
+
+Nature : personne · peuple

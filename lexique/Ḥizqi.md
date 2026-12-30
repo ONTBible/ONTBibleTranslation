@@ -30,3 +30,5 @@ Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[
 ## Source
 
 2395 · חִזְקִי
+
+Nature : personne

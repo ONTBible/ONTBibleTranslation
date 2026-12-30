@@ -137,4 +137,4 @@ la-YHWH · ba-YHWH · wa-YHWH · me-YHWH · ka-YHWH · u-me-YHWH · u-va-YHWH ·
 
 3068 · יְהוָה
 
-Nature : mot
+Nature : nom divin

@@ -51,3 +51,5 @@ Un homme nommé [[Yavesh|Yāvésh]], père de [[Shallum-fils-de-Yavesh|Shallūm]
 ## Source
 
 3003 · יָבֵשׁ גִּלְעָד
+
+Nature : lieu

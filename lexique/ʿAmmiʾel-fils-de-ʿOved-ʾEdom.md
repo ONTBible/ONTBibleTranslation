@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · עַמִּיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 5988 est le leur à toutes.
+
+Nature : personne

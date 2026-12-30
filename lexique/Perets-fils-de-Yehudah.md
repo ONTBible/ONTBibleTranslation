@@ -62,3 +62,5 @@ Ses enfants : [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] et [[Ḥamul|Ḥāmūl]]
 
 6557 · פֶּרֶץ
 G5329 · Φαρές
+
+Nature : personne

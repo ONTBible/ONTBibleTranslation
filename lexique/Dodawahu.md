@@ -31,3 +31,5 @@ Son fils : [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]].
 ## Source
 
 1735 · דֹּדָוָהוּ
+
+Nature : personne

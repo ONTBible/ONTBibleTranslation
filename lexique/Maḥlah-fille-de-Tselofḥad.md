@@ -50,3 +50,5 @@ Une autre personne le porte.
 — · מַחְלָה
 
 Plusieurs personnes portent ce nom ; le numéro 4244 est le leur à toutes.
+
+Nature : personne

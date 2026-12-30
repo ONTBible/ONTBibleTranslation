@@ -35,3 +35,5 @@ Une autre personne le porte.
 — · עֲנָתוֹת
 
 Plusieurs personnes portent ce nom ; le numéro 6068 est le leur à toutes.
+
+Nature : personne

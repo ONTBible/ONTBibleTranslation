@@ -47,3 +47,5 @@ Où le corpus les reprend : *Amos* 9, et tout le cycle des Juges et des rois.
 ## Source
 
 6430 · פְּלִשְׁתִּים
+
+Nature : peuple

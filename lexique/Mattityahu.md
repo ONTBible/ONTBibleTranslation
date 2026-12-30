@@ -81,3 +81,5 @@ Mattityah
 G3156 · Μαθθαῖος
 
 Plusieurs personnes portent ce nom ; le numéro 4993 est le leur à toutes.
+
+Nature : personne

@@ -35,3 +35,5 @@ Son fils : [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ]].
 ## Source
 
 6934 · קַדְמִיאֵל
+
+Nature : personne

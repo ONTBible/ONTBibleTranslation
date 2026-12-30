@@ -61,3 +61,5 @@ Le frère en face : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yisřāʾél]].
 
 123 · אֱדוֹם
 G2401 · Ἰδουμαία
+
+Nature : personne · peuple · lieu

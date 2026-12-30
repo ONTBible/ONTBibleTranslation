@@ -34,3 +34,5 @@ Deux autres personnes le portent.
 — · עֲזַזְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 5812 est le leur à toutes.
+
+Nature : personne

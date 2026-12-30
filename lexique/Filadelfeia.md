@@ -45,3 +45,5 @@ L'autre assemblée sans reproche : [[Smurna]]. La ville d'avant dans la liste : 
 ## Source
 
 G5359 · Φιλαδέλφεια
+
+Nature : lieu

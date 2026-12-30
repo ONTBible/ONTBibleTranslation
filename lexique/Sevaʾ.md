@@ -37,3 +37,5 @@ Le nom qui lui ressemble : [[Shevaʾ|Shəvāʾ]].
 ## Source
 
 5434 · סְבָא
+
+Nature : personne · peuple

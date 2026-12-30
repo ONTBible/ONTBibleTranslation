@@ -31,3 +31,5 @@ Une autre personne le porte.
 ## Source
 
 3568 b · כּוּשׁ
+
+Nature : personne

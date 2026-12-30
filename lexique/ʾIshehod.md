@@ -34,3 +34,5 @@ Ses frères et sœurs : [[ʾAviʿezer-fils-de-ha-Molekhet|ʾĂvīʿèzèř]] et 
 ## Source
 
 379 · אִישְׁהוֹד
+
+Nature : personne

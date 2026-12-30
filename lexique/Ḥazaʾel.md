@@ -53,3 +53,5 @@ Son fils : [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad]].
 ## Source
 
 2371 · חֲזָאֵל
+
+Nature : personne

@@ -66,3 +66,5 @@ Son fils : [[Mattityah-fils-de-Shimʿi|Mattithyāh]].
 G4584 · Σεμεΐν
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

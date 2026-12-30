@@ -46,3 +46,5 @@ Trois autres personnes le portent.
 — · יֶתֶר
 
 Plusieurs personnes portent ce nom ; le numéro 3500 est le leur à toutes.
+
+Nature : personne

@@ -37,3 +37,5 @@ Ses enfants : [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-
 ## Source
 
 4920 · מְשֶׁלֶמְיָהוּ
+
+Nature : personne

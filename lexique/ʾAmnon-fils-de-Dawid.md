@@ -61,3 +61,5 @@ Une autre personne le porte.
 — · אַמְנוֹן
 
 Plusieurs personnes portent ce nom ; le numéro 550 est le leur à toutes.
+
+Nature : personne

@@ -48,3 +48,5 @@ Sa région : [[Gālīl]]. Sa voisine : [[Natsrat|Nātsəřath]]. La ville d'en b
 G2580 · Κανά
 
 Le village ne nous vient que du grec de *Jean*, Κανὰ τῆς Γαλιλαίας. Le texte hébreu nomme bien des lieux appelés Qānāh, mais ce sont d'autres lieux.
+
+Nature : lieu

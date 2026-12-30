@@ -23,3 +23,5 @@ Pour ses chameaux, [[Dawid|Dāwid]] choisit un homme qui les connaît. ʾŌvīl 
 ## Source
 
 179 · אוֹבִיל
+
+Nature : personne

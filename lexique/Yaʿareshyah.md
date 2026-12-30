@@ -32,3 +32,5 @@ Ses frères : [[Shamsheray|Shamshəřay]], [[Sheḥaryah|Shəḥařyāh]], [[ʿA
 ## Source
 
 3298 · יַעֲרֶשְׁיָה
+
+Nature : personne

@@ -26,3 +26,5 @@ Après lui, on quitte les noms pour l'action. La troupe passe le [[Yarden|Yařd�
 ## Source
 
 4344 · מַכְבַּנַּי
+
+Nature : personne

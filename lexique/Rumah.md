@@ -30,3 +30,5 @@ Ses gens : [[Pedayah-pere-de-Zevudah|Pədāyāh]], [[Zevudah|Zəvūdāh]]. Le fi
 ## Source
 
 7316 · רוּמָה
+
+Nature : lieu

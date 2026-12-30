@@ -47,3 +47,5 @@ Deux autres personnes le portent.
 — · אֲחִיטוּב
 
 Plusieurs personnes portent ce nom ; le numéro 285 est le leur à toutes.
+
+Nature : personne

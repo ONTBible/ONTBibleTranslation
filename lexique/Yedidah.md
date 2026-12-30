@@ -31,3 +31,5 @@ Son fils : [[Yoʾshiyyahu|Yoʾshiyyāhū]].
 ## Source
 
 3040 · יְדִידָה
+
+Nature : personne

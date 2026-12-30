@@ -32,3 +32,5 @@ Une autre personne le porte.
 — · יִדּוֹ
 
 Plusieurs personnes portent ce nom ; le numéro 3035 est le leur à toutes.
+
+Nature : personne

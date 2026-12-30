@@ -46,3 +46,5 @@ Où le **shém** revient : *Wa-yiqřāʾ* 16, le bouc envoyé au désert.
 5799 · עֲזָאזֵל
 
 On lit ce nom en *Lévitique* 16:8.
+
+Nature : messager

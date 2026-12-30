@@ -54,3 +54,5 @@ Shəmaʿyāh est le deuxième des huit hommes cités après les joueurs de tromp
 — · שְׁמַעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8098 est le leur à toutes.
+
+Nature : personne

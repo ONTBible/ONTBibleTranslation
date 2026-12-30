@@ -34,3 +34,5 @@ De sa prison, [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à la ville de [[Kolossai]]
 G708 · Ἀρίσταρχος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀρίσταρχος.
+
+Nature : personne

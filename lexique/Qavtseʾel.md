@@ -35,3 +35,5 @@ Celui qui en vient : [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. Le pays : [[Y
 ## Source
 
 6909 · קַבְצְאֵל
+
+Nature : lieu

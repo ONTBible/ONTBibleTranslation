@@ -42,3 +42,5 @@ Son roi : [[Shinʾav|Shinʾāv]]. Le mot qu'on entend dans son nom : **ʾădām�
 ## Source
 
 126 · אַדְמָה
+
+Nature : lieu

@@ -34,3 +34,5 @@ Les deux familles : [[Shoval-fils-de-Ḥur|Shōvāl]] et [[Salmaʾ-pere-de-Bet-L
 ## Source
 
 2679 · מְנֻחוֹת
+
+Nature : peuple

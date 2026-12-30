@@ -43,3 +43,5 @@ Ceux qui en viennent : [[Aristarkhos]], [[Sekoundos]]. Celui qui ouvre sa maison
 ## Source
 
 G2332 · Θεσσαλονίκη
+
+Nature : personne · lieu

@@ -39,3 +39,5 @@ Où il paraît : la lettre de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] �
 7501 · רָפָאֵל
 
 On lit ce nom en *1 Chroniques* 26:7.
+
+Nature : messager

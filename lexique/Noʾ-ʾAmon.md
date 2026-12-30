@@ -38,3 +38,5 @@ Le pays : [[Mitsrayim|Mitsřayim]]. Ses alliés : [[Koush|Kūsh]] et [[Put|Pūt]
 ## Source
 
 4996 · נֹא
+
+Nature : lieu

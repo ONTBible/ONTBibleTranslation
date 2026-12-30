@@ -37,3 +37,5 @@ Ceux qui bâtissent : [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]
 ## Source
 
 2606 · חֲנַנְאֵל
+
+Nature : lieu

@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · אָרַח
 
 Plusieurs personnes portent ce nom ; le numéro 733 est le leur à toutes.
+
+Nature : personne

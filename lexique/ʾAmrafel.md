@@ -46,3 +46,5 @@ Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿo
 ## Source
 
 569 · אַמְרָפֶל
+
+Nature : personne

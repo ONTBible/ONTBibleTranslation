@@ -51,3 +51,5 @@ Une autre personne le porte.
 — · אֲגָג
 
 Plusieurs personnes portent ce nom ; le numéro 90 est le leur à toutes.
+
+Nature : personne

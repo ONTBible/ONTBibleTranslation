@@ -61,3 +61,5 @@ Huit autres personnes le portent.
 — · פַּרְעֹה
 
 Plusieurs personnes portent ce nom ; le numéro 6547 est le leur à toutes.
+
+Nature : personne

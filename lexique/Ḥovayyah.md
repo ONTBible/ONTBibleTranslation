@@ -26,3 +26,5 @@ Trois familles rentrées de [[Bavel|Bāvèl]] se disent familles de **kohănīm*
 ## Source
 
 2252 · חֳבַיָּה
+
+Nature : personne

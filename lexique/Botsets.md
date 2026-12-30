@@ -35,3 +35,5 @@ Le rocher d'en face : [[Senneh|Sènnèh]]. Le lieu du combat : [[Mikhmas|Mikhmā
 ## Source
 
 949 · בּוֹצֵץ
+
+Nature : lieu

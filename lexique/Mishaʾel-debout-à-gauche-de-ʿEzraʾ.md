@@ -35,3 +35,5 @@ Deux autres personnes le portent.
 — · מִישָׁאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 4332 est le leur à toutes.
+
+Nature : personne

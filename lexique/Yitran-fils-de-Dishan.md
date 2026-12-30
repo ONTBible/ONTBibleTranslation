@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · יִתְרָן
 
 Plusieurs personnes portent ce nom ; le numéro 3506 est le leur à toutes.
+
+Nature : personne

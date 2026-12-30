@@ -33,3 +33,5 @@ On propose souvent Ramat Rahel, une colline au midi de [[Yerushalayim|Yəřūsh�
 ## Source
 
 1021 · בֵּית הַכֶּרֶם
+
+Nature : lieu

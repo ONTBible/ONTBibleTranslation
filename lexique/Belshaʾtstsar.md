@@ -42,3 +42,5 @@ Sa maison : [[Nevukhadnettsar|Nəvūkhadnètstsař]] son père.
 ## Source
 
 1112 · בֵּלְשַׁאצַּר
+
+Nature : personne

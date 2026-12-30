@@ -40,3 +40,5 @@ Celui qui y meurt : [[ʿAkhan|ʿĀkhān]]. La ville voisine : [[Yeriḥo|Yəřī
 ## Source
 
 5911 · עָכוֹר
+
+Nature : lieu

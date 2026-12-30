@@ -30,3 +30,5 @@ Sa maison : [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] son père.
 — · שָׁמִיר
 
 Le numéro 8069 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

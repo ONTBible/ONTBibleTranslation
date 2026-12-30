@@ -30,3 +30,5 @@ Ses frères : [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d
 ## Source
 
 3140 · יוֹרַי
+
+Nature : personne

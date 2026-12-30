@@ -37,3 +37,5 @@ L'autre ville : [[Raʿamses|Řaʿamsés]]. Celui qui la fait bâtir : [[Parʿoh-
 ## Source
 
 6619 · פִּתֹם
+
+Nature : lieu

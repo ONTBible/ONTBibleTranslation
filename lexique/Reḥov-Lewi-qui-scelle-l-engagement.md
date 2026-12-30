@@ -37,3 +37,5 @@ Une autre personne le porte.
 — · רְחוֹב
 
 Plusieurs personnes portent ce nom ; le numéro 7340 est le leur à toutes.
+
+Nature : personne

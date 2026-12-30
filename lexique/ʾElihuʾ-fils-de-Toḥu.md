@@ -49,3 +49,5 @@ Deux autres personnes le portent.
 — · אֱלִיהוּא
 
 Plusieurs personnes portent ce nom ; le numéro 453 est le leur à toutes.
+
+Nature : personne

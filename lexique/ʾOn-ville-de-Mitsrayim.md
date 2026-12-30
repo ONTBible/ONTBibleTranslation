@@ -34,3 +34,5 @@ Ceux qui en viennent : [[ʾAsenat|ʾĀsənath]] et [[Poti-Feraʿ|Pōtī-Fèřaʿ
 ## Source
 
 204 · אוֹן
+
+Nature : lieu

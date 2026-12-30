@@ -44,3 +44,5 @@ Le fils mort avec [[Shaʾul-fils-de-Qish|Shāʾūl]] : [[Yehonatan|Yəhōnāthā
 ## Source
 
 1052 · בֵּית שְׁאָן
+
+Nature : lieu

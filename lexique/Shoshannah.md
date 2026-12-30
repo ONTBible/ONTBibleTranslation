@@ -37,3 +37,5 @@ Le mot hébreu est un nom de fleur, le lis. Le grec en garde les sons et ne le t
 G4677 · Σουσάννα
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

@@ -69,3 +69,5 @@ Sa maison : [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]] son père.
 G2422 · Ἰεφθάε
 
 Le numéro 3316 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne · lieu

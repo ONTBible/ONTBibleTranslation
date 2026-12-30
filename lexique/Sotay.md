@@ -21,3 +21,5 @@ Le roi [[Shelomoh|Shəlomoh]] avait soumis au travail forcé les peuples restés
 ## Source
 
 5479 · סֹטַי
+
+Nature : personne

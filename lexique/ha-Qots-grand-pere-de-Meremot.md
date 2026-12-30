@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · הַקּוֹץ
 
 Plusieurs personnes portent ce nom ; le numéro 6976 est le leur à toutes.
+
+Nature : personne

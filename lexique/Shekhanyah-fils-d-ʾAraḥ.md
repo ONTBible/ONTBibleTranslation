@@ -44,3 +44,5 @@ Quatre autres personnes le portent.
 — · שְׁכַנְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 7935 est le leur à toutes.
+
+Nature : personne

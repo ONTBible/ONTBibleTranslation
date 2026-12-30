@@ -37,3 +37,5 @@ Ses frères : [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Gaʿtam|Gaʿtām]], [[Q
 ## Source
 
 6825 · צְפוֹ
+
+Nature : personne

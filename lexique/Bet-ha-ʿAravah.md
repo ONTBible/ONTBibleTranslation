@@ -36,3 +36,5 @@ Le guerrier : [[ʾAvi-ʿAlvon|ʾĂvī-ʿAlvōn]]. La ville voisine : [[Yeriḥo|
 ## Source
 
 1026 · בֵּית הָעֲרָבָה
+
+Nature : lieu

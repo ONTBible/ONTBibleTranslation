@@ -30,3 +30,5 @@ Son fils : [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]].
 ## Source
 
 1292 · בַּרַכְאֵל
+
+Nature : personne

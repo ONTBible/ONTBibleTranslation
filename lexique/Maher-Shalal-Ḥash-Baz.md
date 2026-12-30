@@ -27,3 +27,5 @@ Ensuite seulement, un fils est conçu et naît. **YHWH** dit : appelle-le ainsi.
 ## Source
 
 4122 · מַהֵר שָׁלָל חָשׁ בַּז
+
+Nature : personne

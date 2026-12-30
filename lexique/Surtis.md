@@ -38,3 +38,5 @@ L'île d'où l'on dérive : [[Kauda]]. La mer où l'on est emporté : [[Adrias]]
 ## Source
 
 G4950 · Σύρτις
+
+Nature : lieu

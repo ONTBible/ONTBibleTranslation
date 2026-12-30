@@ -35,3 +35,5 @@ Les deux tribus voisines : [[Yehudah|Yəhūdāh]] et [[Binyamin|Binyāmin]]. La 
 ## Source
 
 5318 · נֶפְתּוֹחַ
+
+Nature : lieu

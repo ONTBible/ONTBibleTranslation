@@ -36,3 +36,5 @@ Le sommet : [[Nevo|Nəvō]]. Celui qui y monte : [[Mosheh|Moshèh]]. Le pays : [
 ## Source
 
 5682 · עֲבָרִים
+
+Nature : lieu

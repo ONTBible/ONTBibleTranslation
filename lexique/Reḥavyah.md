@@ -39,3 +39,5 @@ Son fils : [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]].
 ## Source
 
 7345 · רְחַבְיָה
+
+Nature : personne

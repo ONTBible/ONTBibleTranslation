@@ -71,3 +71,5 @@ Son peuple d'origine : [[Mōʾāv]]. Ce qu'elle fait : **ḥèsèd**, **dāvaq**
 
 7327 · רוּת
 G4503 · Ῥούθ
+
+Nature : personne

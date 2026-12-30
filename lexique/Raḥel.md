@@ -59,3 +59,5 @@ Le verbe de ceux qui tondent les brebis : **gāzaz**.
 
 7354 · רָחֵל
 G4478 · Ῥαχήλ
+
+Nature : personne

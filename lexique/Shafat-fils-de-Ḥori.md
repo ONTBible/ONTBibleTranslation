@@ -41,3 +41,5 @@ Quatre autres personnes le portent.
 — · שָׁפָט
 
 Plusieurs personnes portent ce nom ; le numéro 8202 est le leur à toutes.
+
+Nature : personne

@@ -48,3 +48,5 @@ Deux autres personnes le portent.
 G3157 · Ματθάν
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

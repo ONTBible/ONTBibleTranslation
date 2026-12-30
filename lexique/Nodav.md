@@ -33,3 +33,5 @@ Ses alliés : les [[Hagri|Hagřīʾīm]], [[Yetur|Yətūř]] et [[Nafish|Nāfīs
 ## Source
 
 5114 · נוֹדָב
+
+Nature : peuple

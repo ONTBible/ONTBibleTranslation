@@ -60,3 +60,5 @@ Une autre personne le porte.
 — · בְּצַלְאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 1212 est le leur à toutes.
+
+Nature : personne

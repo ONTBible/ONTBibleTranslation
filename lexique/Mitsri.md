@@ -70,3 +70,5 @@ Mitsri · Mitsrit · Mitsrim
 
 4713 · מִצְרִי
 G124 · Αἰγύπτιος
+
+Nature : peuple

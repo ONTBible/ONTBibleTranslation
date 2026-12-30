@@ -37,3 +37,5 @@ Son frère : [[Shimʿi-frere-de-Konanyahu|Shimʿī]].
 ## Source
 
 3562 · כּוֹנַנְיָהוּ
+
+Nature : personne

@@ -40,3 +40,5 @@ Le nom qui lui ressemble, avant le **mabbūl** : [[Tuval-Qayin|Tūval-Qayin]].
 ## Source
 
 8422 · תֻּבַל
+
+Nature : personne · peuple

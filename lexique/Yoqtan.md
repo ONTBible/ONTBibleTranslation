@@ -42,3 +42,5 @@ Ses fils : [[ʾAlmōdād]], [[Shelef|Shālèf]], [[Ḥatsarmawet|Ḥătsařmāw�
 ## Source
 
 3355 · יָקְטָן
+
+Nature : personne

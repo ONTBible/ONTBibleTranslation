@@ -91,3 +91,5 @@ Huit autres personnes le portent.
 Plusieurs personnes portent ce nom ; le numéro 3442 est le leur à toutes.
 
 Le texte hébreu l'écrit sous trois formes, qui ont chacune leur numéro, et c'est un seul homme. La forme brève de l'hébreu, celle d'*Esdras* et de *Néhémie*, est 3442 : il en est le porteur que le texte hébreu nomme le plus, dix emplois sur vingt-neuf. La forme araméenne d'*Esdras* 5:2 est 3443, le même nom dans l'autre langue du livre. La forme longue, celle d'*Aggée* et de *Zacharie*, est 3091 : c'est aussi le numéro du fils de Nūn, que le texte hébreu nomme ainsi plus de deux cents fois.
+
+Nature : personne

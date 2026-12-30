@@ -51,3 +51,5 @@ Une autre personne le porte.
 — · מַחֲלַת
 
 Plusieurs personnes portent ce nom ; le numéro 4258 est le leur à toutes.
+
+Nature : personne

@@ -65,3 +65,5 @@ Cinq autres personnes le portent.
 
 5867 a · עֵילָם
 G1639 · Ἐλαμίτης
+
+Nature : personne · peuple · lieu

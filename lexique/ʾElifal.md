@@ -28,3 +28,5 @@ Sa maison : [[ʾUr|ʾŪř]] son père.
 ## Source
 
 465 · אֱלִיפַל
+
+Nature : personne

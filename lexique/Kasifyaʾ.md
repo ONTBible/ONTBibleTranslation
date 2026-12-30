@@ -30,3 +30,5 @@ Le texte dit deux fois « *le lieu* ». C'était peut-être un endroit où l'o
 ## Source
 
 3703 · כָּסִפְיָא
+
+Nature : lieu

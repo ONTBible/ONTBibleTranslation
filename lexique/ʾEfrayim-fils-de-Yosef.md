@@ -48,3 +48,5 @@ Le mot que son **shém** porte : **ʿŏnī**, la courbure du pays où le fruit e
 — · אֶפְרַיִם
 
 Le nom désigne bien plus souvent la tribu et le royaume que l'homme dont ils le tiennent.
+
+Nature : personne · peuple

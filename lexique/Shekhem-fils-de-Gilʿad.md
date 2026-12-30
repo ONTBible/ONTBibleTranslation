@@ -43,3 +43,5 @@ Deux autres personnes le portent.
 — · שֶׁכֶם
 
 Plusieurs personnes portent ce nom ; le numéro 7928 est le leur à toutes.
+
+Nature : personne

@@ -64,3 +64,5 @@ Ceux qui en sortent : [[Shaʾul-fils-de-Qish|Shāʾūl, fils de Qīsh]], le prem
 G958 · Βενιαμίν
 
 Les dictionnaires rangent sous ce numéro trois emplois du nom. Le plus souvent, plus de cent trente fois, il désigne la tribu et son territoire ; une vingtaine de fois, l'homme ; parfois, la porte de Binyāmin à Yəřūshālayim.
+
+Nature : personne · peuple · lieu

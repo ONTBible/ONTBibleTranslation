@@ -45,3 +45,5 @@ Ceux qui en montent : [[Pelishtim|Pəlishtīm]], selon *Amos* 9.
 ## Source
 
 3732 · כַּפְתֹּרִים
+
+Nature : peuple

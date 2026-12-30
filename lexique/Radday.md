@@ -32,3 +32,5 @@ Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾā
 ## Source
 
 7288 · רַדַּי
+
+Nature : personne

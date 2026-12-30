@@ -27,3 +27,5 @@ Plus tard, il croit le pilote plutôt que [[Shaʾul-de-Tarsos|Shāʾūl]], et la
 G2457 · Ἰούλιος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰούλιος.
+
+Nature : personne

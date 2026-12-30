@@ -52,3 +52,5 @@ Une autre personne le porte.
 — · עַכְסָה
 
 Plusieurs personnes portent ce nom ; le numéro 5915 est le leur à toutes.
+
+Nature : personne

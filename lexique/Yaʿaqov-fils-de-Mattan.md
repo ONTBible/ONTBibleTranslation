@@ -51,3 +51,5 @@ Quatre autres personnes le portent.
 G2384 · Ἰακώβ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

@@ -31,3 +31,5 @@ Aucun de ces lieux n'a été retrouvé.
 ## Source
 
 1175 · בְּעָלוֹת
+
+Nature : lieu

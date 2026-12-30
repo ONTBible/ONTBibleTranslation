@@ -38,3 +38,5 @@ Celui qui y campe : [[Mosheh|Moshèh]]. La ville voisine : [[Taḥpanḥes|Taḥ
 ## Source
 
 4024 · מִגְדֹּל
+
+Nature : lieu

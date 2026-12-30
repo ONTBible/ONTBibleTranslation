@@ -82,3 +82,5 @@ Ses lieux : [[Givʿōn]], [[Mořiyyāh]], [[Yerushalayim|Yəřūshālayim]]. Ce 
 8010 · שְׁלֹמֹה
 G4672 · Σολομών
 G4672 · Σολομῶν
+
+Nature : personne

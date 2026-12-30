@@ -79,3 +79,5 @@ Une autre personne le porte.
 G881 · Ἀχάζ
 
 Plusieurs personnes portent ce nom ; le numéro 271 est le leur à toutes.
+
+Nature : personne

@@ -33,3 +33,5 @@ Son fils : [[ʿUzziyyahu|ʿUzziyyāhū]].
 ## Source
 
 3203 · יְכָלְיָהוּ
+
+Nature : personne

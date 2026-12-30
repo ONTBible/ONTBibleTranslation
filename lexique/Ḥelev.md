@@ -34,3 +34,5 @@ Sa maison : [[Baʿanah-pere-de-Ḥelev|Baʿănāh]] son père.
 ## Source
 
 2460 · חֵלֶב
+
+Nature : personne

@@ -35,3 +35,5 @@ Son roi : [[ʾAryokh|ʾAřyōkh]]. Ses alliés viennent de [[Shinʿar|Shinʿāř
 ## Source
 
 495 · אֶלָּסָר
+
+Nature : lieu

@@ -36,3 +36,5 @@ Le nom qu'il porte : **ʾÉl**.
 ## Source
 
 39 · אֲבִימָאֵל
+
+Nature : personne

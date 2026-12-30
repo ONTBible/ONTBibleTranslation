@@ -33,3 +33,5 @@ Son fils : [[Tseror|Tsəřōř]].
 ## Source
 
 1064 · בְּכוֹרַת
+
+Nature : personne

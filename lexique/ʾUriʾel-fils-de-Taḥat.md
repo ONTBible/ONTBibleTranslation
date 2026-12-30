@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · אוּרִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 222 est le leur à toutes.
+
+Nature : personne

@@ -37,3 +37,5 @@ Le pays : [[ʿElam|ʿÉlām]].
 ## Source
 
 195 · אוּלַי
+
+Nature : lieu

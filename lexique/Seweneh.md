@@ -36,3 +36,5 @@ Le pays qui finit là : [[Mitsrayim|Mitsřayim]]. Celui qui commence : [[Koush|K
 ## Source
 
 5482 · סְוֵנֵה
+
+Nature : lieu

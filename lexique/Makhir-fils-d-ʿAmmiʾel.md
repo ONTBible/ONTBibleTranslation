@@ -45,3 +45,5 @@ Une autre personne le porte.
 — · מָכִיר
 
 Plusieurs personnes portent ce nom ; le numéro 4353 est le leur à toutes.
+
+Nature : personne

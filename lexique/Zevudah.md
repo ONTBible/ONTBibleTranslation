@@ -36,3 +36,5 @@ Son fils : [[Yehoyaqim|Yəhōyāqīm]].
 ## Source
 
 2080 · זְבוּדָה
+
+Nature : personne

@@ -28,3 +28,5 @@ Ce n'est peut-être pas une personne. Les noms de cette liste se suivent sans s�
 ## Source
 
 5562 · סַמְגַּר נְבוֹ
+
+Nature : personne

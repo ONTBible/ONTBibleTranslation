@@ -45,3 +45,5 @@ Une autre personne le porte.
 G1059 · Γαμαλιήλ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

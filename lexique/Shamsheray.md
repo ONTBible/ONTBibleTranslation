@@ -32,3 +32,5 @@ Ses frères : [[Sheḥaryah|Shəḥařyāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂ
 ## Source
 
 8125 · שַׁמְשְׁרַי
+
+Nature : personne

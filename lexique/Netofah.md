@@ -43,3 +43,5 @@ Le village voisin : [[Beit-Leḥem|Béth Lèḥèm]]. Ses hommes : [[Mahray|Mah�
 5199 · נְטֹפָה
 
 Le nom de l'habitant, *Nətofāthī*, a son propre numéro : 5200.
+
+Nature : lieu

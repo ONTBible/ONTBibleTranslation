@@ -30,3 +30,5 @@ Il joue de la harpe pendant que le coffre de **YHWH** monte à [[Yerushalayim|Y�
 ## Source
 
 3268 · יַעֲזִיאֵל
+
+Nature : personne

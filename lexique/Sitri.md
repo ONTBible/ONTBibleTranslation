@@ -32,3 +32,5 @@ Ses frères : [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-
 ## Source
 
 5644 · סִתְרִי
+
+Nature : personne

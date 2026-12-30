@@ -26,3 +26,5 @@ C'est tout ce qu'on sait de Řéʿī. Sa charge n'est pas dite. Mais son nom est
 ## Source
 
 7472 · רֵעִי
+
+Nature : personne

@@ -33,3 +33,5 @@ Une autre personne le porte.
 — · מַחַת
 
 Plusieurs personnes portent ce nom ; le numéro 4287 est le leur à toutes.
+
+Nature : personne

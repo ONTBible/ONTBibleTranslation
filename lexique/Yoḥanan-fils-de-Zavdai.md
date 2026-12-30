@@ -85,3 +85,5 @@ G2491 · Ἰωάννης
 Le texte hébreu range ce nom sous 3110 : quinze de ses vingt-deux emplois sont Yōḥānān fils de Qāřéaḥ, un chef de troupe. Le fils de Zavday, lui, ne paraît dans aucun verset hébreu. Il ne nous vient que du grec, Ἰωάννης.
 
 Le nom du père, Ζεβεδαῖος, n'est pas non plus écrit en hébreu. Sa racine l'est : *zāvad* (2064).
+
+Nature : personne

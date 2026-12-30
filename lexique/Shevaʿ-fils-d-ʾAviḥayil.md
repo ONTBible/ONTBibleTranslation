@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · שֶׁבַע
 
 Plusieurs personnes portent ce nom ; le numéro 7652 est le leur à toutes.
+
+Nature : personne

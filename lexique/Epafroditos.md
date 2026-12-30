@@ -37,3 +37,5 @@ Il guérit. [[Shaʾul-de-Tarsos|Shāʾūl]] le renvoie chez lui plus vite que pr
 G1891 · Ἐπαφρόδιτος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἐπαφρόδιτος.
+
+Nature : personne

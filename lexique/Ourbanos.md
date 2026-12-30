@@ -28,3 +28,5 @@ L'Oint, c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Le mot grec employé ici, *sun
 G3773 · Οὐρβανός
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Οὐρβανός.
+
+Nature : personne

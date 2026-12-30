@@ -55,3 +55,5 @@ Quatre autres personnes le portent.
 — · אֱלִיאָב
 
 Plusieurs personnes portent ce nom ; le numéro 446 est le leur à toutes.
+
+Nature : personne

@@ -37,3 +37,5 @@ Les peuples nommés avec eux : [[Madai|Māday]] et [[ʿElam|ʿÉlām]].
 ## Source
 
 G3934 · Πάρθος
+
+Nature : peuple

@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · מִשְׁמָע
 
 Plusieurs personnes portent ce nom ; le numéro 4927 est le leur à toutes.
+
+Nature : personne

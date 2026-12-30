@@ -44,3 +44,5 @@ Trois autres personnes le portent.
 — · אֶלְעָשָׂה
 
 Plusieurs personnes portent ce nom ; le numéro 501 est le leur à toutes.
+
+Nature : personne

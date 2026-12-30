@@ -36,3 +36,5 @@ Celui qui n'y va pas : [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Ceux qu
 ## Source
 
 207 · אוֹנוֹ
+
+Nature : lieu

@@ -54,3 +54,5 @@ Son fils : [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél]].
 ## Source
 
 74 · אַבְנֵר
+
+Nature : personne

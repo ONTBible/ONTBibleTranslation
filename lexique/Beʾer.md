@@ -39,3 +39,5 @@ Un homme dont le nom vient du même mot : [[Beʾeraʾ|Bəʾéřāʾ]]. Le puits 
 ## Source
 
 876 · בְּאֵר
+
+Nature : lieu

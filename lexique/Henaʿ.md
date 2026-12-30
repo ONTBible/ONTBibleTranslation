@@ -38,3 +38,5 @@ Les villes citées avec elle : [[Sefarwayim|Səfařwayim]], [[ʿAwwaʾ|ʿIwwāh]
 ## Source
 
 2012 · הֵנַע
+
+Nature : lieu

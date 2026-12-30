@@ -31,3 +31,5 @@ On hésite entre deux lieux. Les uns pensent à [[Bet-Ḥoron|Béth Ḥōřōn]]
 ## Source
 
 2772 · חֹרֹנִי
+
+Nature : peuple

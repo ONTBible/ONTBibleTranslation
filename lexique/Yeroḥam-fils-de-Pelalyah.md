@@ -47,3 +47,5 @@ Six autres personnes le portent.
 — · יְרֹחָם
 
 Plusieurs personnes portent ce nom ; le numéro 3395 est le leur à toutes.
+
+Nature : personne

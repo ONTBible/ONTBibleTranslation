@@ -30,3 +30,5 @@ Son fils : [[ʾAkhish|ʾĀkhīsh]].
 ## Source
 
 4582 · מָעוֹךְ
+
+Nature : personne

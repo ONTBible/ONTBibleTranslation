@@ -53,3 +53,5 @@ Quinze autres personnes le portent.
 — · חֲנַנְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2608 est le leur à toutes.
+
+Nature : personne

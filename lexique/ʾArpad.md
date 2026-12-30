@@ -36,3 +36,5 @@ Celui qui crie son nom : le [[Ravshaqeh|Řavshāqéh]]. L'empire qui l'a prise :
 ## Source
 
 774 · אַרְפָּד
+
+Nature : lieu

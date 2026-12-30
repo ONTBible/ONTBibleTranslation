@@ -55,3 +55,5 @@ Celui qui reçoit le signe : [[ʾAḥaz|ʾĀḥāz]].
 
 6005 · עִמָּנוּ אֵל
 G1694 · Ἐμμανουήλ
+
+Nature : personne

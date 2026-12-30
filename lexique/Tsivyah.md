@@ -30,3 +30,5 @@ Son fils : [[Yoʾash|Yōʾāsh]].
 ## Source
 
 6645 · צִבְיָה
+
+Nature : personne

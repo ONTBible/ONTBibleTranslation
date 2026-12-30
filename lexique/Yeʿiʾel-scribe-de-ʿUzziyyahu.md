@@ -43,3 +43,5 @@ Huit autres personnes le portent.
 — · יְעִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3273 est le leur à toutes.
+
+Nature : personne

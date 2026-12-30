@@ -33,3 +33,5 @@ Son fils : [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]].
 ## Source
 
 3170 · יַחְזֵרָה
+
+Nature : personne

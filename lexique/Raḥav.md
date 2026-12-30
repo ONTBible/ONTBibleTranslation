@@ -71,3 +71,5 @@ G4460 · Ῥαάβ
 G4477 · Ῥαχάβ
 
 Le monstre des eaux est un autre mot, et les dictionnaires le numérotent à part (7294, et 7293 dans *ʾIyyōv* et en *Ésaïe* 30:7) : un he, non un het.
+
+Nature : personne

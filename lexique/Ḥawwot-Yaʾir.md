@@ -36,3 +36,5 @@ Sous [[Shelomoh|Shəlomoh]], ils dépendent de [[Ben-Gever|Bèn-Gèvèř]], qui 
 ## Source
 
 2334 · חַוֺּת יָאִיר
+
+Nature : lieu

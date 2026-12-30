@@ -53,3 +53,5 @@ Sa maison : [[ʾAvřāhām]] son père, [[Sāřāh]] sa mère, [[Yishmāʿéʾl]
 
 3327 · יִצְחָק
 G2464 · Ἰσαάκ
+
+Nature : personne

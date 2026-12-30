@@ -37,3 +37,5 @@ Depuis très longtemps, on attribue à Loukas deux livres : celui qui s'appelle 
 G3065 · Λουκᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Λουκᾶς.
+
+Nature : personne

@@ -29,3 +29,5 @@ Ses frères : [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-
 ## Source
 
 4597 · מָעַי
+
+Nature : personne

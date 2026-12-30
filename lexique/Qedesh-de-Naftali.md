@@ -45,3 +45,5 @@ Celui qui y habite : [[Baraq|Bāřāq]]. Celle qui l'appelle : [[Devorah|Dəvō�
 ## Source
 
 6943 · קֶדֶשׁ
+
+Nature : lieu

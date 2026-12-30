@@ -52,3 +52,5 @@ Une autre personne le porte.
 — · יְהוֹאָחָז
 
 Plusieurs personnes portent ce nom ; le numéro 3059 est le leur à toutes.
+
+Nature : personne

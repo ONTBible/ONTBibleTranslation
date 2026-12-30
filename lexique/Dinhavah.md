@@ -33,3 +33,5 @@ Son roi : [[Belaʿ-fils-de-Beʿor|Bèlaʿ]]. Son pays : [[ʾEdom|ʾĔdōm]].
 ## Source
 
 1838 · דִּנְהָבָה
+
+Nature : lieu

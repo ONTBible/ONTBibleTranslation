@@ -64,3 +64,5 @@ Trois autres personnes le portent.
 G2797 · Κίς
 
 Plusieurs personnes portent ce nom ; le numéro 7027 est le leur à toutes.
+
+Nature : personne

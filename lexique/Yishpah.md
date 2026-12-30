@@ -30,3 +30,5 @@ Ses frères : [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[S
 ## Source
 
 3472 · יִשְׁפָּה
+
+Nature : personne

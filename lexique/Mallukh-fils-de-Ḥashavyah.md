@@ -45,3 +45,5 @@ Quatre autres personnes le portent.
 — · מַלּוּךְ
 
 Plusieurs personnes portent ce nom ; le numéro 4409 est le leur à toutes.
+
+Nature : personne

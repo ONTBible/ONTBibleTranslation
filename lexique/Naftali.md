@@ -61,3 +61,5 @@ Ses enfants : [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]], 
 
 5321 · נַפְתָּלִי
 G3508 · Νεφθαλίμ
+
+Nature : personne · peuple

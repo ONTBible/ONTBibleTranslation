@@ -37,3 +37,5 @@ Celui qu'on dit son père : [[Yishbaḥ|Yishbāḥ]]. Celle dont la famille s'y 
 ## Source
 
 851 · אֶשְׁתְּמֹעַ
+
+Nature : lieu

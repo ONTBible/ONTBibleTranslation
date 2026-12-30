@@ -39,3 +39,5 @@ Celui qui y meurt : [[ʾAharon|ʾAhăřon]]. La montagne où l'autre récit plac
 ## Source
 
 4149 · מֹסֵרוֹת
+
+Nature : lieu

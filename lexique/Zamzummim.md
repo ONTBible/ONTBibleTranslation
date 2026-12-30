@@ -50,3 +50,5 @@ Ceux qui les nomment : les fils d'[[ʿAmmōn]]. Ce qu'ils étaient : des **řəf
 2157 · זַמְזֻמִּים
 
 Le nom ne paraît qu'une fois dans tout le texte hébreu, en *Deutéronome* 2:20, et au pluriel.
+
+Nature : peuple

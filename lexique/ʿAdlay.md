@@ -27,3 +27,5 @@ Son fils : [[Shafat-fils-de-ʿAdlay|Shāfāt]].
 ## Source
 
 5724 · עַדְלָי
+
+Nature : personne

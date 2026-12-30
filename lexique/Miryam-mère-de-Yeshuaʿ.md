@@ -80,3 +80,5 @@ G3137 · Μαριάμ
 G3137 · Μαρία
 
 Les dictionnaires rangent ce nom sous le numéro 4813, celui de Miřyām, sœur de Moshèh. La mère de Yéshūaʿ ne paraît dans aucun verset hébreu : elle ne nous vient que du grec, Μαριάμ ou Μαρία. C'est le même nom.
+
+Nature : personne

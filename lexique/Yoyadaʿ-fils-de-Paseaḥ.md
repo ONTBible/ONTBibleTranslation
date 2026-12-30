@@ -35,3 +35,5 @@ Une autre personne le porte.
 — · יוֹיָדָע
 
 Plusieurs personnes portent ce nom ; le numéro 3111 est le leur à toutes.
+
+Nature : personne

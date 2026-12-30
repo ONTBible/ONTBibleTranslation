@@ -31,3 +31,5 @@ Ses frères : [[ʿOtni|ʿOthnī]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾE
 ## Source
 
 7501 · רְפָאֵל
+
+Nature : personne

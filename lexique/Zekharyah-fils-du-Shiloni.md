@@ -59,3 +59,5 @@ Son fils : [[Yoyariv-fils-de-Zekharyah|Yōyāřīv]].
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

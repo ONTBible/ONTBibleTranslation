@@ -43,3 +43,5 @@ Une autre personne le porte.
 — · נְעַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 5294 est le leur à toutes.
+
+Nature : personne

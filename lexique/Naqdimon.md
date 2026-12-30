@@ -47,3 +47,5 @@ Nakdimon
 G3530 · Νικόδημος
 
 Le nom ne nous vient que du grec de *Jean*, Νικόδημος. Le Talmud l'écrit en lettres hébraïques, נקדימון, mais sans voyelles, et la Bible hébraïque ne le porte pas : ==il n'a donc pas de numéro==.
+
+Nature : personne

@@ -47,3 +47,5 @@ Son fils : [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]].
 — · גְּמַרְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 1587 est le leur à toutes.
+
+Nature : personne

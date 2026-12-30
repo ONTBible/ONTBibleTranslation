@@ -36,3 +36,5 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père ; ses f
 ## Source
 
 721 · הָאַרְוָדִי
+
+Nature : peuple

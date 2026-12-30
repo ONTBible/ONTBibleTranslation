@@ -31,3 +31,5 @@ Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]]
 ## Source
 
 5052 · נֹגַהּ
+
+Nature : personne

@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · יַדּוּעַ
 
 Plusieurs personnes portent ce nom ; le numéro 3037 est le leur à toutes.
+
+Nature : personne

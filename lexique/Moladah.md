@@ -36,3 +36,5 @@ La grande ville voisine : [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]. Celle qui la pr
 ## Source
 
 4137 · מוֹלָדָה
+
+Nature : lieu

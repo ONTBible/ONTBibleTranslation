@@ -24,3 +24,5 @@ Pourquoi appeler un enfant « acheté » ? La Bible ne le dit pas, et ne cite 
 ## Source
 
 2081 · זְבִינָא
+
+Nature : personne

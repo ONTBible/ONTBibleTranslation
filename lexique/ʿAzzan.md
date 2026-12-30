@@ -31,3 +31,5 @@ Son fils : [[Paltiʾel|Paltīʾél]].
 ## Source
 
 5821 · עַזָּן
+
+Nature : personne

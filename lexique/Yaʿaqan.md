@@ -33,3 +33,5 @@ Ses frères : [[Bilhan-fils-de-ʾEtser|Bilhān]] et [[Zaʿawan|Zaʿăwān]].
 ## Source
 
 3292 · יַעֲקָן
+
+Nature : personne

@@ -33,3 +33,5 @@ Il vide les trésors de la maison de **YHWH** et ceux du **mèlèkh**. « *Il p
 ## Source
 
 7895 · שִׁישַׁק
+
+Nature : personne

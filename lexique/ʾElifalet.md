@@ -40,3 +40,5 @@ Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]]
 — · אֱלִיפָלֶט
 
 Plusieurs personnes portent ce nom ; le numéro 467 est le leur à toutes.
+
+Nature : personne

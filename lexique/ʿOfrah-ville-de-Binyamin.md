@@ -35,3 +35,5 @@ La ville du même nom, plus connue : [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], cel
 — · עָפְרָה
 
 Le numéro 6084 sert aussi à la ville de [[Gidʿon|Gidʿōn]] et à un homme.
+
+Nature : lieu

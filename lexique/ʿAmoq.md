@@ -26,3 +26,5 @@ Sa famille se retrouve à la génération suivante. Son chef s'appelle alors [[�
 ## Source
 
 5987 · עָמוֹק
+
+Nature : personne

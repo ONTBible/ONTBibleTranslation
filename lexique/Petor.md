@@ -32,3 +32,5 @@ Celui qui y vit : [[Bilʿam|Bilʿām]], fils de [[Beʿor-pere-de-Bilʿam|Bəʿō
 ## Source
 
 6604 · פְּתוֹר
+
+Nature : lieu

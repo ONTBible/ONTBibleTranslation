@@ -41,3 +41,5 @@ Sa **ʾishshāh** : [[Priskilla]].
 G207 · Ἀκύλας
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀκύλας.
+
+Nature : personne

@@ -47,3 +47,5 @@ Son fils : [[ʿAmaleq|ʿĂmāléq]].
 ## Source
 
 8555 · תִּמְנָע
+
+Nature : personne

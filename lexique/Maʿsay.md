@@ -28,3 +28,5 @@ Sa maison : [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] son père.
 ## Source
 
 4640 · מַעְשַׂי
+
+Nature : personne

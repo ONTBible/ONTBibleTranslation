@@ -59,3 +59,5 @@ Sa maison : [[ʾAvřāhām]] son **ʾīsh**, [[Yitsḥāq]] son fils, [[Hāgāř
 
 8283 · שָׂרָה
 G4564 · Σάρρα
+
+Nature : personne

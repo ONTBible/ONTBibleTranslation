@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · בֶּרֶכְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 1296 est le leur à toutes.
+
+Nature : personne

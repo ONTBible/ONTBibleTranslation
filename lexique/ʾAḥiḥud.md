@@ -34,3 +34,5 @@ Ses frères : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud
 ## Source
 
 284 · אֲחִיחֻד
+
+Nature : personne

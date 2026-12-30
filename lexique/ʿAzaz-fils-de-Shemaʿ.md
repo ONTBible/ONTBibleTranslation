@@ -31,3 +31,5 @@ Son fils : [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]].
 ## Source
 
 5811 · עָזָז
+
+Nature : personne

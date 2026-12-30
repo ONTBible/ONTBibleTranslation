@@ -58,3 +58,5 @@ Dix autres personnes le portent.
 — · אֱלִיעֶזֶר
 
 Plusieurs personnes portent ce nom ; le numéro 461 est le leur à toutes.
+
+Nature : personne

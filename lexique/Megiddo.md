@@ -68,3 +68,5 @@ Megiddon
 
 4023 · מְגִדּוֹ
 G717 · Ἁρμαγεδών
+
+Nature : lieu

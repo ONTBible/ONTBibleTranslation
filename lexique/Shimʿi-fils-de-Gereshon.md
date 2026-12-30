@@ -66,3 +66,5 @@ Ses enfants : [[Yaḥat-fils-de-Shimʿi|Yaḥath]], [[Zizah|Zīzāh]], [[Yeʿush
 — · שִׁמְעִי
 
 Plusieurs personnes portent ce nom ; le numéro 8096 est le leur à toutes.
+
+Nature : personne

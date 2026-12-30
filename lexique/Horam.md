@@ -27,3 +27,5 @@ Le texte ne dit pas que [[Gezer|Gèzèř]] elle-même ait été prise ce jour-l�
 ## Source
 
 2036 · הֹרָם
+
+Nature : personne

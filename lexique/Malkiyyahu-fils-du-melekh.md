@@ -54,3 +54,5 @@ Treize autres personnes le portent.
 — · מַלְכִּיָּהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 4441 est le leur à toutes.
+
+Nature : personne

@@ -49,3 +49,5 @@ Quatre autres personnes le portent.
 — · אֵלָה
 
 Plusieurs personnes portent ce nom ; le numéro 425 est le leur à toutes.
+
+Nature : personne

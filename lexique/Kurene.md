@@ -34,3 +34,5 @@ Ses ruines sont près de Shahhat, dans la Libye d'aujourd'hui, à une quinzaine 
 ## Source
 
 G2957 · Κυρήνη
+
+Nature : lieu

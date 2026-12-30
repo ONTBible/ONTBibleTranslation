@@ -31,3 +31,5 @@ Ses frères : [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-He
 ## Source
 
 1232 · בֻּקִּיָּהוּ
+
+Nature : personne

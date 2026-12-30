@@ -46,3 +46,5 @@ L'ancêtre dont il porte le nom : [[Qayin]]. Le peuple au nom voisin : [[Tūval]
 ## Source
 
 8423 · תּוּבַל קַיִן
+
+Nature : personne

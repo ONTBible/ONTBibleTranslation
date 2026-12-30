@@ -29,3 +29,5 @@ Ses frères : [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[
 ## Source
 
 1514 · גַּחַם
+
+Nature : personne

@@ -64,3 +64,5 @@ Sa maison : [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]] son père.
 — · מְשֻׁלָּם
 
 Plusieurs personnes portent ce nom ; le numéro 4918 est le leur à toutes.
+
+Nature : personne

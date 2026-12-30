@@ -31,3 +31,5 @@ Son fils : [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél]].
 ## Source
 
 1582 · גְּמַלִּי
+
+Nature : personne

@@ -41,3 +41,5 @@ Trois autres personnes le portent.
 — · חַטּוּשׁ
 
 Plusieurs personnes portent ce nom ; le numéro 2407 est le leur à toutes.
+
+Nature : personne

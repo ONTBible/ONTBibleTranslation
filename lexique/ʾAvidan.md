@@ -38,3 +38,5 @@ Sa maison : [[Gidʿoni|Gidʿonī]] son père.
 ## Source
 
 27 · אֲבִידָן
+
+Nature : personne

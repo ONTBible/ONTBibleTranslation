@@ -55,3 +55,5 @@ Son maître : [[ʾÉliyyāhū]]. Son serviteur : [[Géḥăzī]]. Celui qu'il fa
 
 477 · אֱלִישָׁע
 G1666 · Ἐλισαῖος
+
+Nature : personne

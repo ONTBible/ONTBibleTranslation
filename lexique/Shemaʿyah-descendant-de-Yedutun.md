@@ -60,3 +60,5 @@ Son frère : [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél]].
 — · שְׁמַעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8098 est le leur à toutes.
+
+Nature : personne

@@ -48,3 +48,5 @@ Une autre personne le porte.
 — · עֲמָשָׂא
 
 Plusieurs personnes portent ce nom ; le numéro 6021 est le leur à toutes.
+
+Nature : personne

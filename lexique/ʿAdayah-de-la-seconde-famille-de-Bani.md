@@ -36,3 +36,5 @@ Cinq autres personnes le portent.
 — · עֲדָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 5718 est le leur à toutes.
+
+Nature : personne

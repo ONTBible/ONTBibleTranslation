@@ -37,3 +37,5 @@ Ses frères : [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Yakhin-fils-de-S
 ## Source
 
 3223 · יְמוּאֵל
+
+Nature : personne

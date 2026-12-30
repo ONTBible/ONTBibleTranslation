@@ -38,3 +38,5 @@ Cinq autres personnes le portent.
 — · יוֹאָשׁ
 
 Plusieurs personnes portent ce nom ; le numéro 3101 est le leur à toutes.
+
+Nature : personne

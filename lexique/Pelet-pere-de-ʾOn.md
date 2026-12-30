@@ -40,3 +40,5 @@ Trois autres personnes le portent.
 — · פֶּלֶת
 
 Plusieurs personnes portent ce nom ; le numéro 6431 est le leur à toutes.
+
+Nature : personne

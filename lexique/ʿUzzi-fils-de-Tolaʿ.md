@@ -49,3 +49,5 @@ Six autres personnes le portent.
 — · עֻזִּי
 
 Plusieurs personnes portent ce nom ; le numéro 5813 est le leur à toutes.
+
+Nature : personne

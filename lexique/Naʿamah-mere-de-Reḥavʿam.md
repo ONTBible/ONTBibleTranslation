@@ -47,3 +47,5 @@ Une autre personne le porte.
 — · נַעֲמָה
 
 Plusieurs personnes portent ce nom ; le numéro 5279 est le leur à toutes.
+
+Nature : personne

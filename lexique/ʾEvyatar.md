@@ -65,3 +65,5 @@ Ses enfants : [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]] et [[Yonatan-
 
 54 · אֶבְיָתָר
 G8 · Ἀβιαθάρ
+
+Nature : personne

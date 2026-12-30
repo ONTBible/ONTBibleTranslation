@@ -83,3 +83,5 @@ D'autres portent le même **shém** : un aïeul du **nāvīʾ** [[Tsefanyah|Tsə
 G1478 · Ἑζεκίας
 
 Le même numéro porte les quatre graphies du texte : *Ḥizqiyyāhū* (74 emplois), *Yəḥizqiyyāhū* (40), *Ḥizqiyyāh* (13) et *Yəḥizqiyyāh* (3).
+
+Nature : personne

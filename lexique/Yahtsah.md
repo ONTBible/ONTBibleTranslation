@@ -40,3 +40,5 @@ La tribu : [[Reʾuven|Řəʾūvén]]. Le pays : [[Moʾav|Mōʾāv]].
 ## Source
 
 3096 · יַהְצָה
+
+Nature : lieu

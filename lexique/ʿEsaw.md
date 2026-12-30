@@ -65,3 +65,5 @@ Ce que son portrait a nommé : [[ʾĔdōm]], le roux ; [[Séʿīř]], le velu.
 
 6215 · עֵשָׂו
 G2269 · Ἠσαῦ
+
+Nature : personne

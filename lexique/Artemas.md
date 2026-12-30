@@ -27,3 +27,5 @@ Il hésite donc entre deux hommes, Artemas et [[Tukhikos]]. Il faisait assez con
 G734 · Ἀρτεμᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀρτεμάς.
+
+Nature : personne

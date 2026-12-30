@@ -53,3 +53,5 @@ Trois autres personnes le portent.
 — · אָסָף
 
 Le nom est le même que celui du chantre, ʾĀsāf fils de Bèřèkhyāhū ; l'homme est un autre.
+
+Nature : personne

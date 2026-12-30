@@ -53,3 +53,5 @@ C'est un chef, dit le verset. Il peut s'agir de l'un des deux, ou d'un troisièm
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

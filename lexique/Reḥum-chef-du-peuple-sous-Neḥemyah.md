@@ -39,3 +39,5 @@ Trois autres personnes le portent.
 — · רְחוּם
 
 Plusieurs personnes portent ce nom ; le numéro 7348 est le leur à toutes.
+
+Nature : personne

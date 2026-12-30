@@ -23,3 +23,5 @@ Yizziyyāh appartient à la famille de [[Parʿosh-ancêtre-d-une-famille-du-prem
 ## Source
 
 3150 · יִזִּיָּה
+
+Nature : personne

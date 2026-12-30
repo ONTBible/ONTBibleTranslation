@@ -36,3 +36,5 @@ Celui dont il porte le nom : [[Kimham|Kimhām]]. La ville voisine : [[Beit-Leḥ
 ## Source
 
 1628 · גֵּרוּת כִּמְהָם
+
+Nature : lieu

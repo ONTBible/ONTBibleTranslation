@@ -32,3 +32,5 @@ Ses frères : [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de
 — · פְּלָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6411 est le leur à toutes.
+
+Nature : personne

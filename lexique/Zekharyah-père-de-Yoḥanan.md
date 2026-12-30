@@ -71,3 +71,5 @@ Le même **shém**, porté par d'autres : [[Zekharyah-le-naviʾ|Zəkhařyāh, le
 G2197 · Ζαχαρίας
 
 Les dictionnaires rangent ce nom sous le numéro `2148 a`, celui de Zəkhařyāh, le nāvīʾ. Le père de Yōḥānān ne paraît dans aucun verset hébreu : il ne nous vient que du grec, Ζαχαρίας.
+
+Nature : personne

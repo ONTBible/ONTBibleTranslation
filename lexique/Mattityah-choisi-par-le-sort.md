@@ -50,3 +50,5 @@ Cinq autres personnes le portent.
 G3159 · Μαθθίας
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

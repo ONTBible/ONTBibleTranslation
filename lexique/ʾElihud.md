@@ -42,3 +42,5 @@ Son fils : [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]].
 G1664 · Ἐλιούδ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

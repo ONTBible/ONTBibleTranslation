@@ -57,3 +57,5 @@ La ville d'où vient le butin : [[Yeriḥo|Yəřīḥō]]. La ville où l'on éc
 5912 · עָכָן
 
 L'autre forme, ʿĀkhāř, porte le numéro 5917, et c'est le même homme. Le verbe *ʿākhāř*, troubler, est le 5916.
+
+Nature : personne

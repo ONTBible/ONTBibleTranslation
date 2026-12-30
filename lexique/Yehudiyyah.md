@@ -34,3 +34,5 @@ Ses enfants : [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvè
 ## Source
 
 3057 · יְהֻדִיָּה
+
+Nature : personne

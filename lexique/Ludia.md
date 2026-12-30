@@ -26,3 +26,5 @@ Elle et sa maison reçoivent la **təvīlāh**, l'immersion. ==Puis elle oblige 
 G3070 · Λυδία
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Λυδία.
+
+Nature : personne

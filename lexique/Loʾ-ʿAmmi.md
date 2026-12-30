@@ -30,3 +30,5 @@ Ses frères et sœurs : [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] et [[Lo�
 ## Source
 
 3818 · לֹא עַמִּי
+
+Nature : personne

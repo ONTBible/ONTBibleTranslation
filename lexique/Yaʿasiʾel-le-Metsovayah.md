@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · יַעֲשִׂיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3300 est le leur à toutes.
+
+Nature : personne

@@ -30,3 +30,5 @@ Sa maison : [[Ḥenadad-pere-de-Bawway|Ḥénādād]] son père.
 ## Source
 
 942 · בַּוַּי
+
+Nature : personne

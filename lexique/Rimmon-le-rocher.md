@@ -41,3 +41,5 @@ La tribu : [[Binyamin|Binyāmin]]. La ville où tout commence : [[Givʿah-de-Bin
 — · רִמּוֹן
 
 Le numéro 7417 sert aussi à la ville du midi.
+
+Nature : lieu

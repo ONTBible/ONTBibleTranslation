@@ -61,3 +61,5 @@ Une autre personne le porte.
 — · אֱלִיפַז
 
 Les dictionnaires rangent ce nom sous le numéro 464, celui d'ʾĔlīfaz fils d'ʿÉsāw : celui-ci y paraît neuf fois, l'ami d'ʾIyyōv six.
+
+Nature : personne

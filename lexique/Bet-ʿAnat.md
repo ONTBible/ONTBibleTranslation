@@ -34,3 +34,5 @@ Un nom d'homme pareil à celui de la déesse : [[ʿAnat|ʿĂnāth]], dont [[Sham
 ## Source
 
 1043 · בֵּית עֲנָת
+
+Nature : lieu

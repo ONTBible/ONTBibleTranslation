@@ -28,3 +28,5 @@ Quelqu'un devait être le vingt-quatrième. C'est Maʿazyāhū (*1 Chroniques* 2
 — · מַעַזְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 4590 est le leur à toutes.
+
+Nature : personne

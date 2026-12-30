@@ -59,3 +59,5 @@ Deux autres personnes le portent.
 — · תָּמָר
 
 Plusieurs personnes portent ce nom ; le numéro 8559 est le leur à toutes.
+
+Nature : personne

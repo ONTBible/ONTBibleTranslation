@@ -23,3 +23,5 @@ Bařqōs est l'ancêtre de serviteurs du temple. Sa famille est comptée avant c
 ## Source
 
 1302 · בַּרְקוֹס
+
+Nature : personne

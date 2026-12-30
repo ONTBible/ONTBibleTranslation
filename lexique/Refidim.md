@@ -47,3 +47,5 @@ L'eau : [[Mosheh|Moshèh]], [[Merivah|Məřīvāh]]. Le combat : [[Yehoshuaʿ-fi
 ## Source
 
 7508 · רְפִידִים
+
+Nature : lieu

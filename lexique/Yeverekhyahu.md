@@ -33,3 +33,5 @@ Son fils : [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]].
 ## Source
 
 3000 · יְבֶרֶכְיָהוּ
+
+Nature : personne

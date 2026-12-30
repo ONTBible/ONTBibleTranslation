@@ -65,3 +65,5 @@ Le [[Yařdén]], qu'on traverse pour l'atteindre. [[ʿAi|ʿĀy]], la ville d'apr
 
 3405 · יְרִיחוֹ
 G2410 · Ἰεριχώ
+
+Nature : lieu

@@ -48,3 +48,5 @@ Une autre personne le porte.
 — · בֻּקִּי
 
 Plusieurs personnes portent ce nom ; le numéro 1231 est le leur à toutes.
+
+Nature : personne

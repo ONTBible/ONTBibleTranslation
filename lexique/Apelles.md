@@ -26,3 +26,5 @@ Quatre mots grecs suffisent à [[Shaʾul-de-Tarsos|Shāʾūl]] pour le présente
 G559 · Ἀπελλῆς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀπελλῆς.
+
+Nature : personne

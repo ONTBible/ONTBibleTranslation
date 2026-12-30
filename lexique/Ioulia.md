@@ -26,3 +26,5 @@ La phrase continue avec [[Nereus|Nēreus]] et sa sœur, puis [[Olumpas]], et tou
 G2456 · Ἰουλία
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰουλία.
+
+Nature : personne

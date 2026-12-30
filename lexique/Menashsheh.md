@@ -71,3 +71,5 @@ Les maîtres du Talmud ont expliqué cette lettre. L'homme était bien le petit-
 G3128 · Μανασσῆς
 
 Ce numéro suit le nom, non la personne. Sur ses cent quarante-six emplois, la tribu et son pays en portent près des deux tiers ; le fils de Yōséf et le roi, chacun environ un sixième. Le numéro va donc à la tribu.
+
+Nature : peuple · lieu

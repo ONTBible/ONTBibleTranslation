@@ -23,3 +23,5 @@ Pour accompagner le coffre de **YHWH**, les [[Lewi|Ləwiyyim]] choisissent des m
 ## Source
 
 1122 · בֵּן
+
+Nature : personne

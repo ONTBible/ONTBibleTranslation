@@ -54,3 +54,5 @@ Shəmaʿyāh conduit deux cents hommes, les fils d'[[ʾElitsafan-fils-de-ʿUzzi�
 — · שְׁמַעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8098 est le leur à toutes.
+
+Nature : personne

@@ -27,3 +27,5 @@ Le document qu'il scelle se termine par ces mots : « *nous n'abandonnerons pas
 ## Source
 
 7733 · שׁוֹבֵק
+
+Nature : personne

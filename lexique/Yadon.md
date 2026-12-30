@@ -25,3 +25,5 @@ La fin du verset parle du siège du gouverneur d'au-delà du Fleuve. L'hébreu p
 ## Source
 
 3036 · יָדוֹן
+
+Nature : personne

@@ -44,3 +44,5 @@ Une autre personne le porte.
 — · יִמְנָה
 
 Plusieurs personnes portent ce nom ; le numéro 3232 est le leur à toutes.
+
+Nature : personne · peuple

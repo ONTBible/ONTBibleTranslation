@@ -31,3 +31,5 @@ Son fils : [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]].
 ## Source
 
 5655 · עַבְדְּאֵל
+
+Nature : personne

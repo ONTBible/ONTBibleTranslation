@@ -30,3 +30,5 @@ C'est sans doute le même endroit qu'[[ʾAkhziv-de-Yehudah|ʾAkhzīv]], une vill
 ## Source
 
 3580 · כְּזִיב
+
+Nature : lieu

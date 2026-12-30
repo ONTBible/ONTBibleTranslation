@@ -50,3 +50,5 @@ Les villages de ses pentes : [[Bethfage|Bēthfagē]] et [[Beit-Anyah|Béth-ʿAny
 — · הַר הַזֵּיתִים
 
 G1638 · Ἐλαιών
+
+Nature : lieu

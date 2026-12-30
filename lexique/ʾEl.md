@@ -66,4 +66,4 @@ Ce qu'il n'est pas : *ʾĕlīlīm*, les riens.
 
 410 · אֵל
 
-Nature : mot
+Nature : nom divin

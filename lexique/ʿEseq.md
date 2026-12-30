@@ -33,3 +33,5 @@ Le deuxième puits : [[Sitnah|Sitnāh]]. Le troisième, sans dispute : [[Reḥov
 ## Source
 
 6230 · עֵשֶׂק
+
+Nature : lieu

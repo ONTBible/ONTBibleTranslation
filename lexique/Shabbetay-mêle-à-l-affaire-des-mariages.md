@@ -38,3 +38,5 @@ Deux autres personnes le portent.
 — · שַׁבְּתַי
 
 Plusieurs personnes portent ce nom ; le numéro 7678 est le leur à toutes.
+
+Nature : personne

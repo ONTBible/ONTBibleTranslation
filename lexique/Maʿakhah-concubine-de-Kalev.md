@@ -48,3 +48,5 @@ Sept autres personnes le portent.
 — · מַעֲכָה
 
 Plusieurs personnes portent ce nom ; le numéro 4601 est le leur à toutes.
+
+Nature : personne

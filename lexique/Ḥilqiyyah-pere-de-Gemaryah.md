@@ -43,3 +43,5 @@ Trois autres personnes le portent.
 — · חִלְקִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 2518 est le leur à toutes.
+
+Nature : personne

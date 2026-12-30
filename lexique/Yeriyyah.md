@@ -29,3 +29,5 @@ C'est la quarantième année du règne de [[Dawid|Dāwid]], la dernière. On fai
 — · יְרִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 3404 est le leur à toutes.
+
+Nature : personne

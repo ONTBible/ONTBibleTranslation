@@ -32,3 +32,5 @@ Sa maison : [[Balʾadan|Balʾădān]] son père.
 ## Source
 
 1255 · מְרֹדַךְ בַּלְאֲדָן
+
+Nature : personne

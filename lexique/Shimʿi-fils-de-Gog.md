@@ -58,3 +58,5 @@ Son fils : [[Mikhah-fils-de-Shimʿi|Mīkhāh]].
 — · שִׁמְעִי
 
 Plusieurs personnes portent ce nom ; le numéro 8096 est le leur à toutes.
+
+Nature : personne

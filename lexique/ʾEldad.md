@@ -67,3 +67,5 @@ Celui qui annonce le vœu accompli : [[Yōʾél]].
 ## Source
 
 419 · אֶלְדָּד
+
+Nature : personne

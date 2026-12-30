@@ -53,3 +53,5 @@ Deux autres personnes le portent.
 — · אֲמַצְיָה
 
 Le texte hébreu porte ce nom quarante fois (558) : le roi de Yəhūdāh trente-cinq fois, le **kohén** trois, toutes en *Amos* 7, et deux autres hommes une fois chacun (*1 Chroniques* 4:34 et 6:30 (6:45)).
+
+Nature : personne

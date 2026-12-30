@@ -45,3 +45,5 @@ Cinq autres personnes le portent.
 — · שְׁפַטְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8203 est le leur à toutes.
+
+Nature : personne

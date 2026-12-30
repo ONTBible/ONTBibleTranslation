@@ -52,3 +52,5 @@ Une autre personne le porte.
 — · רְעוּאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 7467 est le leur à toutes.
+
+Nature : personne

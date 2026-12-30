@@ -35,3 +35,5 @@ Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾe
 ## Source
 
 5305 · נָפִישׁ
+
+Nature : personne

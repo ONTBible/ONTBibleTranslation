@@ -31,3 +31,5 @@ Ses frères : [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-She
 ## Source
 
 1282 · בָּרִיחַ
+
+Nature : personne

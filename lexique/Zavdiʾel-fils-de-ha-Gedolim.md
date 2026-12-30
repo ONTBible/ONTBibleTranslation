@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · זַבְדִּיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 2068 est le leur à toutes.
+
+Nature : personne

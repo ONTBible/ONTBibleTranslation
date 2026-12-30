@@ -26,3 +26,5 @@ Blastos est chargé de la chambre du **mèlèkh** [[Herodes-roi-qui-arrête-Kefa
 G986 · Βλάστος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Βλάστος.
+
+Nature : personne

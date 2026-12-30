@@ -26,3 +26,5 @@ Ces hommes viennent à [[Tsiqlag|Tsīqəlag]] se battre pour [[Dawid|Dāwid]]. L
 ## Source
 
 498 · אֶלְעוּזַי
+
+Nature : personne

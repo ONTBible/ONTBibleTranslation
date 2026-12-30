@@ -79,3 +79,5 @@ Ses lieux : [[Bet-ʾEl|Béth-ʾÉl]], [[Tofet|Tofèth]], [[Megiddo|Məgiddō]].
 
 2977 · יֹאשִׁיָּהוּ
 G2502 · Ἰωσίας
+
+Nature : personne

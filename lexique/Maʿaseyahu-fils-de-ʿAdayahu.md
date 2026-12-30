@@ -44,3 +44,5 @@ Cinq autres personnes le portent.
 — · מַעֲשֵׂיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 4641 est le leur à toutes.
+
+Nature : personne

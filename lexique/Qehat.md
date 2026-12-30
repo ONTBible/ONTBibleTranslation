@@ -58,3 +58,5 @@ Ses enfants : [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Yitshar|Yitshāř]], [[Ḥe
 ## Source
 
 6955 · קְהָת
+
+Nature : personne

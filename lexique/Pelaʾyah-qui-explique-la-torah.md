@@ -29,3 +29,5 @@ Il est aussi parmi les [[Lewi|Ləwiyyim]] qui scellent l'engagement du peuple. [
 — · פְּלָאיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6411 est le leur à toutes.
+
+Nature : personne

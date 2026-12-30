@@ -36,3 +36,5 @@ On la reconnaît dans les ruines de Maʿin, à environ six kilomètres de Madaba
 ## Source
 
 1186 · בַּעַל מְעוֹן
+
+Nature : lieu

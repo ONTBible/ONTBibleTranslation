@@ -33,3 +33,5 @@ Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], Maʿazyāh est par
 — · מַעַזְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 4590 est le leur à toutes.
+
+Nature : personne

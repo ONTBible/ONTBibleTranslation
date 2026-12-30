@@ -47,3 +47,5 @@ Deux autres personnes le portent.
 — · אוּרִי
 
 Les dictionnaires rangent ce nom sous le numéro 221, celui d'ʾŪřī fils de Ḥūř. En *1 Rois* 4:19, le texte l'écrit sans le *waw*, אֻרִי.
+
+Nature : personne

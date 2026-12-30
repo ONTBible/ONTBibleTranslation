@@ -57,3 +57,5 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père, [[Ḥe
 
 6721 · צִידֹן
 G4605 · Σιδών
+
+Nature : lieu

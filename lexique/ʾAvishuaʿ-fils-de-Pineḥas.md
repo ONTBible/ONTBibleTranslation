@@ -50,3 +50,5 @@ Une autre personne le porte.
 — · אֲבִישׁוּעַ
 
 Plusieurs personnes portent ce nom ; le numéro 50 est le leur à toutes.
+
+Nature : personne

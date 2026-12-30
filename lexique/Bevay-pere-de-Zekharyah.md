@@ -39,3 +39,5 @@ Deux autres personnes le portent.
 — · בֵּבַי
 
 Plusieurs personnes portent ce nom ; le numéro 893 est le leur à toutes.
+
+Nature : personne

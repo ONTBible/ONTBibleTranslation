@@ -40,3 +40,5 @@ Ce que porte son **shém** : **ʾÉl**, **mèlèkh**.
 ## Source
 
 458 · אֱלִימֶלֶךְ
+
+Nature : personne

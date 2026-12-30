@@ -43,3 +43,5 @@ Ayalon
 ## Source
 
 357 · אַיָּלוֹן
+
+Nature : lieu

@@ -69,3 +69,5 @@ Huit autres personnes le portent.
 G5328 · Φαραώ
 
 Plusieurs personnes portent ce nom ; le numéro 6547 est le leur à toutes.
+
+Nature : personne

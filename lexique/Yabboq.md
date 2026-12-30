@@ -41,3 +41,5 @@ Celui qui le passe : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Le lieu de la lut
 ## Source
 
 2999 · יַבֹּק
+
+Nature : lieu

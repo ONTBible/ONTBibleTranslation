@@ -48,3 +48,5 @@ Celui qui la sauve : [[Dawid|Dāwid]]. Celui qui l'y cherche : [[Shaʾul-fils-de
 ## Source
 
 7084 · קְעִילָה
+
+Nature : lieu

@@ -75,3 +75,5 @@ Neuf autres personnes le portent.
 Plusieurs personnes portent ce nom ; le numéro 499 est le leur à toutes.
 
 Ce numéro vaut pour tous les porteurs du nom.
+
+Nature : personne

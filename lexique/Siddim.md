@@ -40,3 +40,5 @@ Ceux qui s'y battent : [[Kedorlaʿomer|Kədořlāʿomèř]] et ses alliés, cont
 ## Source
 
 7708 · שִׂדִּים
+
+Nature : lieu

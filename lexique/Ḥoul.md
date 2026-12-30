@@ -39,3 +39,5 @@ Sa maison : [[ʾĂřām]] son père, [[Shem-fils-de-Noaḥ|Shém]] son grand-pè
 ## Source
 
 2343 · חוּל
+
+Nature : personne

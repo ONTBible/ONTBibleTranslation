@@ -49,3 +49,5 @@ L'autre assemblée sans reproche : [[Filadelfeia]]. La ville d'avant dans la lis
 ## Source
 
 G4668 · Σμύρνα
+
+Nature : lieu

@@ -26,3 +26,5 @@ Les gens qui vivaient là avant eux étaient de la famille de [[Ḥam|Ḥām]], 
 ## Source
 
 3450 · יְשִׂימִאֵל
+
+Nature : personne

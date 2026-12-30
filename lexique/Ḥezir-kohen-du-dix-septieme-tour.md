@@ -32,3 +32,5 @@ Une autre personne le porte.
 — · חֵזִיר
 
 Plusieurs personnes portent ce nom ; le numéro 2387 est le leur à toutes.
+
+Nature : personne

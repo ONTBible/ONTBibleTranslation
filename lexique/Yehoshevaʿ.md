@@ -38,3 +38,5 @@ Son **ʾīsh** : [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]].
 ## Source
 
 3089 · יְהוֹשֶׁבַע
+
+Nature : personne

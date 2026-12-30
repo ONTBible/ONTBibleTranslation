@@ -69,3 +69,5 @@ Quatre autres personnes le portent.
 — · מִיכָה
 
 Plusieurs personnes portent ce nom ; le numéro 4318 est le leur à toutes.
+
+Nature : personne

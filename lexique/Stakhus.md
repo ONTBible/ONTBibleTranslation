@@ -28,3 +28,5 @@ C'est donc un ami. Où se sont-ils connus, puisque [[Shaʾul-de-Tarsos|Shāʾūl
 G4720 · Στάχυς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Στάχυς.
+
+Nature : personne

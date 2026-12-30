@@ -51,3 +51,5 @@ Le peuple : [[ʾAram|ʾĂřām]]. Celle qui part de là pour toujours : [[Rivqah
 
 763 · אֲרַם נַהֲרַיִם
 G3318 · Μεσοποταμία
+
+Nature : lieu

@@ -55,3 +55,5 @@ Le pays : [[Yehudah|Yəhūdāh]]. Les autres noms du même peuple : [[Yisraʾel|
 3064 · יְהוּדִים
 
 G2453 · Ἰουδαῖος
+
+Nature : peuple

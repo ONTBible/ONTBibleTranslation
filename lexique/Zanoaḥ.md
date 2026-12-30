@@ -39,3 +39,5 @@ Des villages voisins : [[Tsorʿah|Tsořʿāh]] et [[Yarmut|Yařmūth]].
 ## Source
 
 2182 · זָנוֹחַ
+
+Nature : lieu

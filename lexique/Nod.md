@@ -46,3 +46,5 @@ Le repère : [[ʿÉdèn]].
 ## Source
 
 5113 · נוֹד
+
+Nature : lieu

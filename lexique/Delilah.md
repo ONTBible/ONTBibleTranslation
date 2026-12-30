@@ -44,3 +44,5 @@ Celui qu'elle livre : [[Shimshōn]]. Ceux qui la paient : les [[Pelishtim|Pəlis
 ## Source
 
 1807 · דְּלִילָה
+
+Nature : personne

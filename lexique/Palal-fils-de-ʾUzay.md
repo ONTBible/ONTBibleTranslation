@@ -25,3 +25,5 @@ Sa maison : [[ʾUzay|ʾŪzay]] son père.
 ## Source
 
 6420 · פָּלָל
+
+Nature : personne

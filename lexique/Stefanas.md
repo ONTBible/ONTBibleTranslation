@@ -34,3 +34,5 @@ Stefanas est venu trouver [[Shaʾul-de-Tarsos|Shāʾūl]] à [[Efesos]], de l'au
 G4734 · Στεφανᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Στεφανᾶς.
+
+Nature : personne

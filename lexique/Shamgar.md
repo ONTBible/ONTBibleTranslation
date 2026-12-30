@@ -33,3 +33,5 @@ Sa maison : [[ʿAnat|ʿĂnāth]] son père.
 ## Source
 
 8044 · שַׁמְגַּר
+
+Nature : personne

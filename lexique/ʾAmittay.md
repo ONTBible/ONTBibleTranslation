@@ -29,3 +29,5 @@ Son fils : [[Yonah|Yōnāh]].
 ## Source
 
 573 · אֲמִתַּי
+
+Nature : personne

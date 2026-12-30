@@ -45,3 +45,5 @@ Deux autres personnes le portent.
 — · יָמִין
 
 Plusieurs personnes portent ce nom ; le numéro 3226 est le leur à toutes.
+
+Nature : personne

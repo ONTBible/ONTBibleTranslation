@@ -47,3 +47,5 @@ Ceux qui y montent : [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]]. Celui qui les 
 ## Source
 
 8396 · תָּבוֹר
+
+Nature : lieu

@@ -38,3 +38,5 @@ Beaucoup plus tard, le roi d'[[ʾAssur|ʾAshshūř]] installe dans les villes de
 5761 · עַוִּים
 
 Le numéro 5757 sert aux gens venus de ʿAwwā, et aussi à ceux de *Josué* 13:3.
+
+Nature : peuple

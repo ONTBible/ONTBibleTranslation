@@ -41,3 +41,5 @@ Deux autres personnes le portent.
 — · עַזֻּר
 
 Plusieurs personnes portent ce nom ; le numéro 5809 est le leur à toutes.
+
+Nature : personne

@@ -25,3 +25,5 @@ Au verset suivant, huit [[Lewi|Ləwiyyim]] appellent la foule à se lever. Cinq 
 ## Source
 
 3662 · כְּנָנִי
+
+Nature : personne

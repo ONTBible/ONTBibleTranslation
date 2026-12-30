@@ -31,3 +31,5 @@ C'est l'époque où l'on reconstruit [[Yerushalayim|Yəřūshālayim]], et où l
 Langue : araméen
 
 Plusieurs personnes portent ce nom ; le numéro 2870 est le leur à toutes.
+
+Nature : personne

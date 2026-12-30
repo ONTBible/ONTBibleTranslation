@@ -48,3 +48,5 @@ Ceux qui le reçoivent : [[Menashsheh|Mənashshèh]]. Ceux qui l'habitaient : le
 ## Source
 
 1316 · בָּשָׁן
+
+Nature : lieu

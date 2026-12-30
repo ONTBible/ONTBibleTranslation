@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · תִּקְוָה
 
 Plusieurs personnes portent ce nom ; le numéro 8616 est le leur à toutes.
+
+Nature : personne

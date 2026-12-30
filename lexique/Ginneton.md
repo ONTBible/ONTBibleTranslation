@@ -33,3 +33,5 @@ Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], un Ginnəthōn met
 ## Source
 
 1599 · גִּנְּתוֹן
+
+Nature : personne

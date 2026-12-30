@@ -54,3 +54,5 @@ Cinq autres personnes le portent.
 G3161 · Ματταθίας
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

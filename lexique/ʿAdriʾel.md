@@ -33,3 +33,5 @@ Sa **ʾishshāh** : [[Merav|Méřav]].
 ## Source
 
 5741 · עַדְרִיאֵל
+
+Nature : personne

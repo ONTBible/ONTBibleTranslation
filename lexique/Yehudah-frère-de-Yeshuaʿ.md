@@ -85,3 +85,5 @@ Onze autres personnes le portent.
 G2455 · Ἰούδας
 
 Cet homme-ci ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Ἰούδας.
+
+Nature : personne

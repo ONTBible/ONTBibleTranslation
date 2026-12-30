@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · חוֹתָם
 
 Plusieurs personnes portent ce nom ; le numéro 2369 est le leur à toutes.
+
+Nature : personne

@@ -53,3 +53,5 @@ Le lendemain de cette lecture, les chefs de famille reviennent étudier le livre
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

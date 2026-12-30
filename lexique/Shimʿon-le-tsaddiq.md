@@ -62,3 +62,5 @@ Onze autres personnes le portent.
 — · שִׁמְעוֹן
 
 Cet homme ne paraît dans aucun verset hébreu ; il ne nous vient que de la *Mishnah*, du Talmud, de *Yōséf bén Mattithyāhū* et de Ben Sira. Dans la Bible hébraïque, le nom est celui du fils de Yaʿăqov et de la tribu qui sort de lui.
+
+Nature : personne

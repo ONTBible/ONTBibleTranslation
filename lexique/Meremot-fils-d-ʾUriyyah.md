@@ -48,3 +48,5 @@ Une autre personne le porte.
 — · מְרֵמוֹת
 
 Plusieurs personnes portent ce nom ; le numéro 4822 est le leur à toutes.
+
+Nature : personne

@@ -48,3 +48,5 @@ Ses rois : [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Son vo
 ## Source
 
 6539 + 6540 · פָּרַס
+
+Nature : peuple · lieu

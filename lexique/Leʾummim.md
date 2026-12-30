@@ -33,3 +33,5 @@ Le père : [[Dedan-fils-de-Yoqshan|Dədān]]. Les deux autres groupes : [[ʾAshs
 ## Source
 
 3817 · לְאֻמִּים
+
+Nature : peuple

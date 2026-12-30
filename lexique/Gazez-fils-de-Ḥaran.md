@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · גָּזֵז
 
 Plusieurs personnes portent ce nom ; le numéro 1495 est le leur à toutes.
+
+Nature : personne

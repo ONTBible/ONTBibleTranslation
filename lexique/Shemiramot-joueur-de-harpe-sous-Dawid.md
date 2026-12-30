@@ -43,3 +43,5 @@ Une autre personne le porte.
 — · שְׁמִירָמוֹת
 
 Plusieurs personnes portent ce nom ; le numéro 8070 est le leur à toutes.
+
+Nature : personne

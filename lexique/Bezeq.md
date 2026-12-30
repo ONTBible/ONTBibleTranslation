@@ -42,3 +42,5 @@ Le vaincu : [[ʾAdoni-Vezeq|ʾĂdonī-Vèzèq]]. Celui qui y compte ses hommes :
 ## Source
 
 966 · בֶּזֶק
+
+Nature : lieu

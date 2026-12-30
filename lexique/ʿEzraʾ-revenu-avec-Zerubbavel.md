@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · עֶזְרָא
 
 Plusieurs personnes portent ce nom ; le numéro 5830 est le leur à toutes.
+
+Nature : personne

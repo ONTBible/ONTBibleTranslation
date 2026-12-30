@@ -55,3 +55,5 @@ Ce que le nom fait sonner : **ʿānī**. Ce qui garde l'acte : **kəlī**.
 ## Source
 
 6068 · עֲנָתוֹת
+
+Nature : lieu

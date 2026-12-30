@@ -57,3 +57,5 @@ Son fils : [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī]].
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

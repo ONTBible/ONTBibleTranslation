@@ -32,3 +32,5 @@ Son fils : [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]].
 G2497 · Ἰωρίμ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰωρείμ.
+
+Nature : personne

@@ -33,3 +33,5 @@ Ses frères : [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[
 ## Source
 
 8187 · שְׁעַרְיָה
+
+Nature : personne

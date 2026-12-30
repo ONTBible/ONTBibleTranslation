@@ -30,3 +30,5 @@ Ses frères : [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]],
 ## Source
 
 6273 · עׇתְנִי
+
+Nature : personne

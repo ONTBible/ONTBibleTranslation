@@ -61,3 +61,5 @@ Sāřay
 ## Source
 
 8297 · שָׂרַי
+
+Nature : personne

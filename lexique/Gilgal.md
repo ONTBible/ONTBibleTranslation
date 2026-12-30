@@ -47,3 +47,5 @@ Ceux qui y passent : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Shemuʾel|Shəm�
 ## Source
 
 1537 · גִּלְגָּל
+
+Nature : lieu

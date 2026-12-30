@@ -26,3 +26,5 @@ La liste semblable de *Néhémie* 11 n'a pas Baqbaqqař. À côté de [[Mattanya
 ## Source
 
 1230 · בַּקְבַּקַּר
+
+Nature : personne

@@ -57,3 +57,5 @@ Ceux qui se souviennent de lui : [[Řāḥāv]]. L'intendant qui gouvernera son 
 ## Source
 
 5747 · עוֹג
+
+Nature : personne

@@ -46,3 +46,5 @@ Les cinq villes : [[ʿAzzāh]], [[ʾAshdōd]], [[Gat|Gath]], [[ʾAshqelon|ʾAshq
 ## Source
 
 6138 · עֶקְרוֹן
+
+Nature : lieu

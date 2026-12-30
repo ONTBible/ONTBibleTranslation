@@ -64,3 +64,5 @@ Quinze autres personnes le portent.
 G367 · Ἁνανίας
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

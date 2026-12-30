@@ -39,3 +39,5 @@ Dix autres personnes le portent.
 — · בָּנִי
 
 Plusieurs personnes portent ce nom ; le numéro 1137 est le leur à toutes.
+
+Nature : personne

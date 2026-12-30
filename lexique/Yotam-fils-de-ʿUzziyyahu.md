@@ -71,3 +71,5 @@ Deux autres personnes le portent.
 G2488 · Ἰωαθάμ
 
 Plusieurs personnes portent ce nom ; le numéro 3147 est le leur à toutes.
+
+Nature : personne

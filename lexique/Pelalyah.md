@@ -29,3 +29,5 @@ Son fils : [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]].
 ## Source
 
 6421 · פְּלַלְיָה
+
+Nature : personne

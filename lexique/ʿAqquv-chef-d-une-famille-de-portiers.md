@@ -46,3 +46,5 @@ Trois autres personnes le portent.
 — · עַקּוּב
 
 Plusieurs personnes portent ce nom ; le numéro 6126 est le leur à toutes.
+
+Nature : personne

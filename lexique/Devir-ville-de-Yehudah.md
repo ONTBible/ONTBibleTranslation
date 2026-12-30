@@ -49,3 +49,5 @@ Celui qui la prend : [[ʿOtniʾel|ʿOthnīʾél]]. Celle qui demande l'eau : [[�
 1688 · דְּבִיר
 
 Le numéro 1688 sert aussi à deux autres lieux et au roi d'ʿÈglōn.
+
+Nature : lieu

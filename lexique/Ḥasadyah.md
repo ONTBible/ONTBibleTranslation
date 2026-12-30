@@ -30,3 +30,5 @@ Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥanany
 ## Source
 
 2619 · חֲסַדְיָה
+
+Nature : personne

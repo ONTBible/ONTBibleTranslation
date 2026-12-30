@@ -49,3 +49,5 @@ Celui qui la prend et la brûle : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Celle
 ## Source
 
 2674 · חָצוֹר
+
+Nature : lieu

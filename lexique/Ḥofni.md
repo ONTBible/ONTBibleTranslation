@@ -37,3 +37,5 @@ Son frère : [[Pineḥas-fils-de-ʿEli|Pīnəḥās]].
 ## Source
 
 2652 · חׇפְנִי
+
+Nature : personne

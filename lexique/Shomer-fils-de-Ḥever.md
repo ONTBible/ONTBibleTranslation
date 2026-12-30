@@ -43,3 +43,5 @@ Une autre personne le porte.
 — · שׁוֹמֵר
 
 Plusieurs personnes portent ce nom ; le numéro 7763 est le leur à toutes.
+
+Nature : personne

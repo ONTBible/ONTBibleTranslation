@@ -27,3 +27,5 @@ Son fils : [[Gaddiʾel|Gaddīʾél]].
 ## Source
 
 5476 · סוֹדִי
+
+Nature : personne

@@ -80,3 +80,5 @@ Yeroushalayim · Yerushalaim
 3389 · יְרוּשָׁלַיִם
 G2419 · Ἰερουσαλήμ
 G2414 · Ἱεροσόλυμα
+
+Nature : lieu

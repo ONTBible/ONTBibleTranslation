@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · בַּעַל
 
 Plusieurs personnes portent ce nom ; le numéro 1168 est le leur à toutes.
+
+Nature : personne

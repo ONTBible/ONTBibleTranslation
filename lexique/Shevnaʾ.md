@@ -46,3 +46,5 @@ Ce qu'il a voulu peser : **kāvōd**.
 ## Source
 
 7644 · שֶׁבְנָא
+
+Nature : personne

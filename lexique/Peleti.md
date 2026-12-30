@@ -39,3 +39,5 @@ Leur chef : [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. Leur roi : [[Dawid|Dā
 ## Source
 
 6432 · פְּלֵתִי
+
+Nature : peuple

@@ -29,3 +29,5 @@ Sa maison : [[Ginat|Gīnath]] son père.
 ## Source
 
 8402 · תִּבְנִי
+
+Nature : personne

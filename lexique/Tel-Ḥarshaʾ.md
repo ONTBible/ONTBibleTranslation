@@ -34,3 +34,5 @@ L'autre butte : [[Tel-Melaḥ|Tél Mèlaḥ]]. Les familles : [[Delayah-ancêtre
 ## Source
 
 8521 · תֵּל חַרְשָׁא
+
+Nature : lieu

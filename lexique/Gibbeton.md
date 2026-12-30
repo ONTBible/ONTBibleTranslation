@@ -37,3 +37,5 @@ Ceux qui l'assiègent : [[Nadav-fils-de-Yarovʿam|Nādāv]], [[ʿOmri-melekh-d-Y
 ## Source
 
 1405 · גִּבְּתוֹן
+
+Nature : lieu

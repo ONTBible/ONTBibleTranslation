@@ -37,3 +37,5 @@ La ville : [[Yerushalayim|Yəřūshālayim]]. Ceux qui en sont responsables : [[
 ## Source
 
 6077 · עֹפֶל
+
+Nature : lieu

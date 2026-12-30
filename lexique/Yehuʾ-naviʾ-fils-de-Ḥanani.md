@@ -55,3 +55,5 @@ Quatre autres personnes le portent.
 — · יֵהוּא
 
 Plusieurs personnes portent ce nom ; le numéro 3058 est le leur à toutes.
+
+Nature : personne

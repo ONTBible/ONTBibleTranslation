@@ -43,3 +43,5 @@ Une autre personne le porte.
 — · שְׁלֹמוֹת
 
 Plusieurs personnes portent ce nom ; le numéro 8013 est le leur à toutes.
+
+Nature : personne

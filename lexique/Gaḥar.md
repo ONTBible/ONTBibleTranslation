@@ -24,3 +24,5 @@ Gaḥař est l'ancêtre d'une famille de serviteurs du temple, revenue de [[Bave
 ## Source
 
 1515 · גַּחַר
+
+Nature : personne

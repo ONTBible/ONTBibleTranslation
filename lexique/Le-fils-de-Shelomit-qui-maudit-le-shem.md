@@ -25,3 +25,5 @@ On le fait sortir du camp, et on le tue à coups de pierres (*Lévitique* 24:23)
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

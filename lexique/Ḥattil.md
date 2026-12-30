@@ -24,3 +24,5 @@ Dix familles sont rangées sous le titre « *les fils des serviteurs de [[Shelo
 ## Source
 
 2411 · חַטִּיל
+
+Nature : personne

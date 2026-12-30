@@ -30,3 +30,5 @@ Son fils : [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]].
 ## Source
 
 245 · אֲזַנְיָה
+
+Nature : personne

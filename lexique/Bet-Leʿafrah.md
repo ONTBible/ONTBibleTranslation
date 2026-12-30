@@ -33,3 +33,5 @@ On ne sait pas où était cette ville. On la cherche du côté de la plaine des 
 ## Source
 
 1036 · בֵּית לְעַפְרָה
+
+Nature : lieu

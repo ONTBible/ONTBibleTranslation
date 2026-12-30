@@ -31,3 +31,5 @@ L'autre butte : [[Tel-Ḥarshaʾ|Tél Ḥařshāʾ]]. Les familles : [[Delayah-a
 ## Source
 
 8528 · תֵּל מֶלַח
+
+Nature : lieu

@@ -64,3 +64,5 @@ Ses enfants : [[Yimnah-fils-d-ʾAsher|Yimnāh]], [[Yishwah|Yishwāh]], [[Yishwi-
 
 836 · אָשֵׁר
 G768 · Ἀσήρ
+
+Nature : personne · peuple

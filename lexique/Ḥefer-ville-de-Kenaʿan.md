@@ -28,3 +28,5 @@ Dans la liste des rois, la ville vient juste après [[Tappuaḥ|Tappūaḥ]]. On
 ## Source
 
 2660 b · חֵפֶר
+
+Nature : lieu

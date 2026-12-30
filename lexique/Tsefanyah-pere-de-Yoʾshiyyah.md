@@ -41,3 +41,5 @@ Deux autres personnes le portent.
 — · צְפַנְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6846 est le leur à toutes.
+
+Nature : personne

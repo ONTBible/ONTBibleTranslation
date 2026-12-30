@@ -56,3 +56,5 @@ Celui qu'il annonce : [[ʾÉliyyāhū]]. Celui en qui les Bəsōřōth le voient
 ## Source
 
 4401 · מַלְאָכִי
+
+Nature : personne

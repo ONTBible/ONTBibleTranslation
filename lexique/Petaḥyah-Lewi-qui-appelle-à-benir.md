@@ -39,3 +39,5 @@ Trois autres personnes le portent.
 — · פְּתַחְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6611 est le leur à toutes.
+
+Nature : personne

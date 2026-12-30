@@ -69,3 +69,5 @@ Mořdŏkhay
 — · מָרְדֳּכַי
 
 Plusieurs personnes portent ce nom ; le numéro 4782 est le leur à toutes.
+
+Nature : personne

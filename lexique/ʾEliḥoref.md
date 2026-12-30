@@ -32,3 +32,5 @@ Son frère : [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]].
 ## Source
 
 456 · אֱלִיחֹרֶף
+
+Nature : personne

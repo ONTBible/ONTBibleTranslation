@@ -32,3 +32,5 @@ Ses frères : [[Sered|Sèřèd]] et [[ʾElon-fils-de-Zevulun|ʾÉlōn]].
 ## Source
 
 3177 · יַחְלְאֵל
+
+Nature : personne

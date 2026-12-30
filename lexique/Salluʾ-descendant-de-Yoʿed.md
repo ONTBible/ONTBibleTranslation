@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · סַלֻּא
 
 Plusieurs personnes portent ce nom ; le numéro 5543 est le leur à toutes.
+
+Nature : personne

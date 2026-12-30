@@ -34,3 +34,5 @@ Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père. Ses voisins da
 ## Source
 
 5745 · עוֹבָל
+
+Nature : personne

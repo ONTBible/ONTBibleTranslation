@@ -36,3 +36,5 @@ Celui qui l'a bâtie : [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]. Les d
 ## Source
 
 G494 · Ἀντιπατρίς
+
+Nature : lieu

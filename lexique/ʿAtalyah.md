@@ -51,3 +51,5 @@ Sa maison d'origine : [[ʾAḥʾāv]], [[ʾĪzèvèl]]. Sa maison d'alliance : [
 ## Source
 
 6271 · עֲתַלְיָה
+
+Nature : personne

@@ -25,3 +25,5 @@ Quatre versets plus loin, la liste des donateurs revient. À la place de Ḥèld
 ## Source
 
 2469 · חֶלְדַּי
+
+Nature : personne

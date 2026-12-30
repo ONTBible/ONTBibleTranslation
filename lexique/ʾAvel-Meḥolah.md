@@ -42,3 +42,5 @@ Un homme appelé « le Məḥolāthī », sans doute d'ici : [[ʿAdriʾel|ʿAd
 ## Source
 
 65 · אָבֵל מְחוֹלָה
+
+Nature : lieu

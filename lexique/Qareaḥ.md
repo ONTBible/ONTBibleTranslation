@@ -41,3 +41,5 @@ Ses enfants : [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] et [[Yonatan-fils-de-Q
 ## Source
 
 7143 · קָרֵחַ
+
+Nature : personne

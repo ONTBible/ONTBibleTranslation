@@ -53,3 +53,5 @@ Ses enfants : [[ʿEfah-fils-de-Midyan|ʿÉfāh]], [[ʿEfer-fils-de-Midyan|ʿÉf�
 G3099 · Μαδιάμ
 
 Le numéro 4080 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne · peuple · lieu

@@ -34,3 +34,5 @@ La source toute proche : [[ʿEn-Rogel|ʿÉn-Řogél]]. Celui qui invite : [[ʾAd
 ## Source
 
 2120 · זֹחֶלֶת
+
+Nature : lieu

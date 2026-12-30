@@ -28,3 +28,5 @@ Son fils : [[Palal-fils-de-ʾUzay|Pālāl]].
 ## Source
 
 186 · אוּזַי
+
+Nature : personne

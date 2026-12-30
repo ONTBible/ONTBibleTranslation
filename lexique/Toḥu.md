@@ -36,3 +36,5 @@ Son fils : [[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ]].
 ## Source
 
 8459 · תֹּחוּ
+
+Nature : personne

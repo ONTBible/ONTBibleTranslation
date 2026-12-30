@@ -50,3 +50,5 @@ Sa maison : [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] son père.
 ## Source
 
 783 · אַרְתַּחְשַׁשְׂתָּא
+
+Nature : personne

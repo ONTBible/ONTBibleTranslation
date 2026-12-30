@@ -33,3 +33,5 @@ Ses frères : [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher
 ## Source
 
 2160 · זְמִירָה
+
+Nature : personne

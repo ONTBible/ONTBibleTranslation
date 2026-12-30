@@ -33,3 +33,5 @@ Ses frères : [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[Ya
 ## Source
 
 161 · אֹהַד
+
+Nature : personne

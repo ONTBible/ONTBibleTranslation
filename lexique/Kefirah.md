@@ -38,3 +38,5 @@ Les trois autres villes : [[Givʿon|Givʿōn]], [[Beʾerot|Bəʾéřōth]], [[Qi
 ## Source
 
 3716 · כְּפִירָה
+
+Nature : lieu

@@ -26,3 +26,5 @@ Yithmāh est « *le [[Moʾav|Mōʾāvī]]* » : il est de [[Moʾav|Mōʾāv]]
 ## Source
 
 3495 · יִתְמָה
+
+Nature : personne

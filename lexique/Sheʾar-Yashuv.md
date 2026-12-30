@@ -35,3 +35,5 @@ Sa maison : [[Yeshaʿyahu|Yəshaʿyāhū]] son père.
 ## Source
 
 7610 · שְׁאָר יָשׁוּב
+
+Nature : personne

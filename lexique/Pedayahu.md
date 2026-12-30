@@ -31,3 +31,5 @@ Son fils : [[Yoʾel-fils-de-Pedayahu|Yōʾél]].
 — · פְּדָיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 6305 est le leur à toutes.
+
+Nature : personne

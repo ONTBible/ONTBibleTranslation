@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · גֹּמֶר
 
 Plusieurs personnes portent ce nom ; le numéro 1586 est le leur à toutes.
+
+Nature : personne

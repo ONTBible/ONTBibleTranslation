@@ -67,3 +67,5 @@ Une autre personne le porte.
 G1045 · Γάδ
 
 Plusieurs personnes portent ce nom ; le numéro 1410 est le leur à toutes.
+
+Nature : personne · peuple

@@ -37,3 +37,5 @@ Le roi à qui il parle : [[ʾAḥʾav|ʾAḥʾāv]].
 ## Source
 
 8664 · תִּשְׁבִּי
+
+Nature : peuple

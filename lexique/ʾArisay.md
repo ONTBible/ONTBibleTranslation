@@ -33,3 +33,5 @@ Ses frères : [[Parshandataʾ|Pařshandāthāʾ]], [[Dalfon|Dalfōn]], [[ʾAspat
 ## Source
 
 747 · אֲרִיסַי
+
+Nature : personne

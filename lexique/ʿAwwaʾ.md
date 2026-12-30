@@ -42,3 +42,5 @@ Un autre peuple au nom semblable : les [[ʿAwwim|ʿAwwīm]] du bord de la mer. C
 ## Source
 
 5755 · עַוָּא
+
+Nature : lieu

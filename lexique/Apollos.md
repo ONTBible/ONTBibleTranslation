@@ -44,3 +44,5 @@ Son nom revient une dernière fois dans la lettre à Tite. Il est en voyage avec
 G625 · Ἀπολλῶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀπολλῶς.
+
+Nature : personne

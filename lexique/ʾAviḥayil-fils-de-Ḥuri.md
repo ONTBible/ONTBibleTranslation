@@ -44,3 +44,5 @@ Quatre autres personnes le portent.
 — · אֲבִיחַיִל
 
 Plusieurs personnes portent ce nom ; le numéro 32 est le leur à toutes.
+
+Nature : personne

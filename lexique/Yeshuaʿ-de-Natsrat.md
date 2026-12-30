@@ -76,3 +76,5 @@ Yéshūaʿ de Nātsəřath
 G2424 · Ἰησοῦς
 
 Cet homme ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Ἰησοῦς. Le nom, lui, est bien dans le texte hébreu, sous le numéro 3442 : vingt-neuf fois, dont dix pour le **kohén gādōl** du retour, à qui va ce numéro. La forme longue, יְהוֹשֻׁעַ, a le numéro 3091 ; elle va au fils de Nūn.
+
+Nature : personne

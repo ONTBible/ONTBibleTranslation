@@ -35,3 +35,5 @@ Peut-être ses enfants : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-
 ## Source
 
 7777 · שׁוּעָל
+
+Nature : personne · lieu

@@ -86,3 +86,5 @@ Deux autres personnes le portent.
 — · נְחֶמְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 5166 est le leur à toutes.
+
+Nature : personne

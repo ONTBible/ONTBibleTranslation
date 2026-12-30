@@ -28,3 +28,5 @@ Il est chef d'un clan de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], une de ces dou
 ## Source
 
 3291 · יַעֲקֹבָה
+
+Nature : personne

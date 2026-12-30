@@ -35,3 +35,5 @@ Celui qui s'y assoit : [[Yeḥezqeʾl|Yəḥèzqéʾl]]. L'eau qui passe là : l
 ## Source
 
 8512 · תֵּל אָבִיב
+
+Nature : lieu

@@ -34,3 +34,5 @@ Deux autres personnes le portent.
 — · עַמִּינָדָב
 
 Plusieurs personnes portent ce nom ; le numéro 5992 est le leur à toutes.
+
+Nature : personne

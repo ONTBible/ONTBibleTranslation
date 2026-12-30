@@ -41,3 +41,5 @@ Deux autres personnes le portent.
 — · הֵימָן
 
 Plusieurs personnes portent ce nom ; le numéro 1968 est le leur à toutes.
+
+Nature : personne

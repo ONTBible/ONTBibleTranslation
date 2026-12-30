@@ -43,3 +43,5 @@ Ceux qui y arrivent : [[Yirmeyahu|Yiřməyāhū]], [[Barukh|Bāřūkh]], [[Yoḥ
 ## Source
 
 8471 · תַּחְפַּנְחֵס
+
+Nature : lieu

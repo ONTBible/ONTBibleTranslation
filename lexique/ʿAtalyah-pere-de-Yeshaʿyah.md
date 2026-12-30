@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · עֲתַלְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6271 est le leur à toutes.
+
+Nature : personne

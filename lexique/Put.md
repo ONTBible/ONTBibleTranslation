@@ -44,3 +44,5 @@ Des Libyens aussi, sans doute, sous un autre nom : [[Lehavim|Ləhāvīm]].
 ## Source
 
 6316 · פּוּט
+
+Nature : personne · peuple

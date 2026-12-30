@@ -61,3 +61,5 @@ Une autre personne le porte.
 Plusieurs personnes portent ce nom ; le numéro 2584 est le leur à toutes.
 
 Le texte hébreu ne donne ce nom qu'à elle, treize fois, toutes en *1 Samuel* 1-2.
+
+Nature : personne

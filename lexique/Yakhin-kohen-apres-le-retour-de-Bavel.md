@@ -35,3 +35,5 @@ Deux autres personnes le portent.
 — · יָכִין
 
 Plusieurs personnes portent ce nom ; le numéro 3199 est le leur à toutes.
+
+Nature : personne

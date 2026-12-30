@@ -30,3 +30,5 @@ Son frère : [[Keluv-pere-de-Meḥir|Kəlūv]].
 ## Source
 
 7746 · שׁוּחָה
+
+Nature : personne

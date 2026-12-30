@@ -49,3 +49,5 @@ Une autre personne le porte.
 — · עָדָה
 
 Plusieurs personnes portent ce nom ; le numéro 5711 est le leur à toutes.
+
+Nature : personne

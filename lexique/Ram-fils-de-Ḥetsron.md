@@ -64,3 +64,5 @@ Deux autres personnes le portent.
 G689 · Ἀράμ
 
 Plusieurs personnes portent ce nom ; le numéro 7410 est le leur à toutes.
+
+Nature : personne

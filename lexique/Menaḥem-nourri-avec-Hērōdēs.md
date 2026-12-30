@@ -54,3 +54,5 @@ Une autre personne le porte.
 G3127 · Μαναήν
 
 Il ne nous vient que du grec des *Gevurot*, Μαναήν ; le nom hébreu qu'on y reconnaît est celui-ci. Les dictionnaires rangent ce nom sous le numéro 4505, celui de Mənaḥém fils de Gadi, le seul que le texte hébreu nomme.
+
+Nature : personne

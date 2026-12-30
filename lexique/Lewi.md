@@ -59,3 +59,5 @@ L'autre maison des fils de [[Leʾah|Léʾāh]], celle des rois : [[Yehudah|Yəh�
 G3017 · Λευί
 
 Ce numéro vaut aussi pour l'homme, une vingtaine de fois. Le texte hébreu nomme plus souvent la tribu, une quarantaine de fois. Le *léwī*, « celui de Léwī », est un autre mot pour lui, 3881.
+
+Nature : personne · peuple

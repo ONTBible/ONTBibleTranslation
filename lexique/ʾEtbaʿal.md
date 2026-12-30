@@ -37,3 +37,5 @@ Sa fille : [[ʾĪzèvèl]]. Son gendre : [[ʾAḥʾāv]]. Son pays : [[Tsīdon]]
 ## Source
 
 856 · אֶתְבַּעַל
+
+Nature : personne

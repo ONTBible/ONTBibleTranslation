@@ -57,3 +57,5 @@ Le même geste, *tāqaʿ* : le piquet d'[[ʾÈlyāqīm]].
 8620 · תְּקוֹעַ
 
 Les gens de Təqōaʿ ont leur propre numéro, 8621 : *ha-Təqōʿī*, le Teqoïte.
+
+Nature : lieu

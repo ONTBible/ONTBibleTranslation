@@ -30,3 +30,5 @@ Sa maison : [[Malkiʾel|Malkīʾél]] son père.
 ## Source
 
 1269 · בִּרְזָיִת
+
+Nature : personne · lieu

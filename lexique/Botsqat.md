@@ -34,3 +34,5 @@ Ses gens : [[Yedidah|Yədīdāh]] et son père [[ʿAdayah-pere-de-Yedidah|ʿĂd�
 ## Source
 
 1218 · בָּצְקַת
+
+Nature : lieu

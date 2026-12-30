@@ -45,3 +45,5 @@ Sa voisine : [[Megiddo|Məgiddō]]. Celle qui la chante : [[Devorah|Dəvōřāh]
 ## Source
 
 8590 · תַּעְנַךְ
+
+Nature : lieu

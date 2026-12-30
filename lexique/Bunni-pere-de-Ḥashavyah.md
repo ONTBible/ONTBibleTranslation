@@ -38,3 +38,5 @@ Deux autres personnes le portent.
 — · בּוּנִּי
 
 Plusieurs personnes portent ce nom ; le numéro 1138 est le leur à toutes.
+
+Nature : personne

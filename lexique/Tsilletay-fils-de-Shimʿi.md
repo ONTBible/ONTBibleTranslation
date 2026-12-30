@@ -43,3 +43,5 @@ Une autre personne le porte.
 — · צִלְּתַי
 
 Plusieurs personnes portent ce nom ; le numéro 6769 est le leur à toutes.
+
+Nature : personne

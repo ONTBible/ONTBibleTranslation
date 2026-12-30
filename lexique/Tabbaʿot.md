@@ -25,3 +25,5 @@ Les fils de Tabbāʿōth sont des [[Netinim|nəthīnīm]], des « donnés » :
 ## Source
 
 2884 · טַבָּעוֹת
+
+Nature : personne

@@ -33,3 +33,5 @@ L'étape d'avant : [[Teraḥ-etape-du-desert|Tāřaḥ]]. L'eau amère : [[Marah
 ## Source
 
 4989 · מִתְקָה
+
+Nature : lieu

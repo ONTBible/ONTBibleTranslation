@@ -32,3 +32,5 @@ Ses frères : [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d
 ## Source
 
 2127 · זִיעַ
+
+Nature : personne

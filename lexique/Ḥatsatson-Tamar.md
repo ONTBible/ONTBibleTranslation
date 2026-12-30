@@ -46,3 +46,5 @@ L'étape d'avant : [[ʿÉn Mishpāt]]. La bataille : la vallée de [[Siddīm]].
 2688 · חַצְצֹן תָּמָר
 
 Le nom s'écrit en deux mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 14:7).
+
+Nature : lieu

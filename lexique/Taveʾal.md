@@ -29,3 +29,5 @@ On ne sait pas qui est Tāvəʾal, ni même comment s'appelle son fils. C'était
 — · טָבְאַל
 
 Plusieurs personnes portent ce nom ; le numéro 2870 est le leur à toutes.
+
+Nature : personne

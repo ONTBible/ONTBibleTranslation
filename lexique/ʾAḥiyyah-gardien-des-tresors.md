@@ -41,3 +41,5 @@ Huit autres personnes le portent.
 — · אֲחִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 281 est le leur à toutes.
+
+Nature : personne

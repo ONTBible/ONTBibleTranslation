@@ -66,3 +66,5 @@ G5601 · Ἰωβήδ
 G5601 · Ἰωβήλ
 
 Plusieurs personnes portent ce nom ; le numéro 5744 est le leur à toutes.
+
+Nature : personne

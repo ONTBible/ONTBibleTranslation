@@ -46,3 +46,5 @@ Ses enfants : [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]], [[Yaʿlam|Yaʿlām]] et [[Qo
 ## Source
 
 173 · אׇהֳלִיבָמָה
+
+Nature : personne

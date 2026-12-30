@@ -41,3 +41,5 @@ Celui qui y est tué : [[Antipas|Antipas]]. Les deux noms d'autrefois : [[Bilʿa
 G4010 · Πέργαμος
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

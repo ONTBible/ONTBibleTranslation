@@ -42,3 +42,5 @@ Le roi que ses **sāřīm** conseillent, sans doute : [[Parʿoh-au-temps-de-Ḥi
 ## Source
 
 6814 · צֹעַן
+
+Nature : lieu

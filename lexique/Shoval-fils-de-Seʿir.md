@@ -53,3 +53,5 @@ Une autre personne le porte.
 — · שׁוֹבָל
 
 Plusieurs personnes portent ce nom ; le numéro 7732 est le leur à toutes.
+
+Nature : personne

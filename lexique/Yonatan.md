@@ -58,3 +58,5 @@ Quinze autres personnes le portent, sous sa forme courte ou sa forme longue.
 — · יוֹנָתָן
 
 Yōnāthān ben ʿUzzīʾél n'est pas dans le texte hébreu ; il ne nous vient que du Talmud. Le numéro 3129 identifie le nom, non cet homme. Celui que le texte hébreu nomme le plus ainsi est [[Yehonatan|Yəhōnāthān, fils de Shāʾūl]].
+
+Nature : personne

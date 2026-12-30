@@ -32,3 +32,5 @@ Ses frères : [[Tsifyon|Tsifyōn]], [[Ḥaggi|Ḥaggī]], [[Shuni|Shūnī]], [[�
 ## Source
 
 692 · אַרְאֵלִי
+
+Nature : personne · peuple

@@ -29,3 +29,5 @@ Des hommes portent le même nom : [[Taḥat-fils-d-ʾAssir|un fils d'ʾAssīř]]
 — · תַּחַת
 
 Le numéro 8480 sert aussi aux hommes qui portent ce nom.
+
+Nature : lieu

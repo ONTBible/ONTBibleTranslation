@@ -54,3 +54,5 @@ Près des portes, il y a des pièces où l'on range des réserves. Il faut quelq
 — · מְשֻׁלָּם
 
 Plusieurs personnes portent ce nom ; le numéro 4918 est le leur à toutes.
+
+Nature : personne

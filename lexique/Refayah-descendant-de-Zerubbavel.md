@@ -42,3 +42,5 @@ Trois autres personnes le portent.
 — · רְפָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 7509 est le leur à toutes.
+
+Nature : personne

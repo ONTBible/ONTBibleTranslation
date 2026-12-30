@@ -29,3 +29,5 @@ Sa maison : [[Sodi|Sōdī]] son père.
 ## Source
 
 1427 · גַּדִּיאֵל
+
+Nature : personne

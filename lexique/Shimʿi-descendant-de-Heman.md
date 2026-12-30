@@ -56,3 +56,5 @@ Son frère : [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]].
 — · שִׁמְעִי
 
 Plusieurs personnes portent ce nom ; le numéro 8096 est le leur à toutes.
+
+Nature : personne

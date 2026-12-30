@@ -30,3 +30,5 @@ Ses enfants : [[Yerivay|Yəřīvay]] et [[Yoshawyah|Yōshawyāh]].
 ## Source
 
 493 · אֶלְנָעַם
+
+Nature : personne

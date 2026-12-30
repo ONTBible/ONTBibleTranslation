@@ -25,3 +25,5 @@ Le petit royaume de [[Yisraʾel|Yisřāʾél]] paie chaque année un tribut à [
 ## Source
 
 5471 · סוֹא
+
+Nature : personne

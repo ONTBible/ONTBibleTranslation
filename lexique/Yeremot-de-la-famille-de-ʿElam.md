@@ -37,3 +37,5 @@ Quatre autres personnes le portent.
 — · יְרֵמוֹת
 
 Plusieurs personnes portent ce nom ; le numéro 3406 est le leur à toutes.
+
+Nature : personne

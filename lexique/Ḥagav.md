@@ -24,3 +24,5 @@ Les fils de Ḥāgāv sont des serviteurs du temple revenus de [[Bavel|Bāvèl]]
 ## Source
 
 2285 · חָגָב
+
+Nature : personne

@@ -43,3 +43,5 @@ Quatre autres personnes le portent.
 — · עֲשָׂיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6222 est le leur à toutes.
+
+Nature : personne

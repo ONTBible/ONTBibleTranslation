@@ -56,3 +56,5 @@ Une autre personne le porte.
 — · חֶבְרוֹן
 
 Plusieurs personnes portent ce nom ; le numéro 2275 est le leur à toutes.
+
+Nature : personne

@@ -46,3 +46,5 @@ L'ancêtre : [[ʿEver|ʿÉvèř]]. Un homme qui a ce mot pour nom : [[ʿIvri-fil
 5680 · עִבְרִים
 
 G1445 · Ἑβραῖος
+
+Nature : peuple

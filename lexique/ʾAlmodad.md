@@ -37,3 +37,5 @@ Sa maison : [[Yoqtan|Yoqtān]] son père, [[ʿEver|ʿÉvèř]] son grand-père ;
 ## Source
 
 486 · אַלְמוֹדָד
+
+Nature : personne · peuple · lieu

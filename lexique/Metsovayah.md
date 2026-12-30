@@ -31,3 +31,5 @@ L'homme qui porte ce surnom : [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]].
 ## Source
 
 4677 · מְצֹבָיָה
+
+Nature : personne

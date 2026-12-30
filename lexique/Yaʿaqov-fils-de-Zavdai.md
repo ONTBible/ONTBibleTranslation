@@ -74,3 +74,5 @@ G2385 · Ἰάκωβος
 Dans un verset hébreu, יַעֲקֹב désigne le patriarche. Cet homme-ci ne nous vient que du grec, Ἰάκωβος.
 
 Le nom du père, Ζεβεδαῖος, n'a pas non plus de forme hébraïque attestée.
+
+Nature : personne

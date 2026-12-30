@@ -38,3 +38,5 @@ Deux autres personnes le portent.
 — · עַזְרִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 5837 est le leur à toutes.
+
+Nature : personne

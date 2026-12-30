@@ -40,3 +40,5 @@ Huit autres personnes le portent.
 — · אֶלְיָשִׁיב
 
 Plusieurs personnes portent ce nom ; le numéro 475 est le leur à toutes.
+
+Nature : personne

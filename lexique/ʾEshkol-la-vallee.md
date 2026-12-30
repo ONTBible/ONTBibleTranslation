@@ -38,3 +38,5 @@ La ville voisine : [[Ḥevron|Ḥèvřōn]]. L'homme du même nom : [[ʾEshkol|�
 — · אֶשְׁכּוֹל
 
 Le numéro 812 sert aussi à ʾÈshkol, le voisin d'ʾAvřām.
+
+Nature : lieu

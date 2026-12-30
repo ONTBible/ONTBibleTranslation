@@ -42,3 +42,5 @@ La grande halte : [[Qadesh|Qādésh]]. Les eaux de la dispute : [[Merivah|Məř�
 ## Source
 
 6790 · צִן
+
+Nature : lieu

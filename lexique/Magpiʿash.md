@@ -26,3 +26,5 @@ Dans la liste du premier retour de [[Bavel|Bāvèl]], on compte 156 « *fils de
 ## Source
 
 4047 · מַגְפִּיעָשׁ
+
+Nature : personne

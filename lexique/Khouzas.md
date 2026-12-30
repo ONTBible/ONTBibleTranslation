@@ -32,3 +32,5 @@ Sa **ʾishshāh** : [[Yoḥanah|Yōḥānāh]].
 G5529 · Χουζᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Χουζᾶς.
+
+Nature : personne

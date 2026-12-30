@@ -34,3 +34,5 @@ Une autre personne le porte.
 — · נְקוֹדָא
 
 Plusieurs personnes portent ce nom ; le numéro 5353 est le leur à toutes.
+
+Nature : personne

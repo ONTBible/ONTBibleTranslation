@@ -34,3 +34,5 @@ Ses enfants : [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEl
 ## Source
 
 8349 · שָׁשָׁק
+
+Nature : personne

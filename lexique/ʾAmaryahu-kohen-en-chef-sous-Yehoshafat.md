@@ -37,3 +37,5 @@ Une autre personne le porte.
 — · אֲמַרְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 568 est le leur à toutes.
+
+Nature : personne

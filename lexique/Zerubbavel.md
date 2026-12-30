@@ -73,3 +73,5 @@ Ce qu'on lui promet : **lāqaḥ**, **řūaḥ**.
 
 2216 · זְרֻבָּבֶל
 G2216 · Ζοροβαβέλ
+
+Nature : personne

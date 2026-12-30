@@ -36,3 +36,5 @@ Dans la lettre à ceux de [[Kolossai]], Onēsimos voyage avec [[Tukhikos]]. Ils 
 G3682 · Ὀνήσιμος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ὀνήσιμος.
+
+Nature : personne

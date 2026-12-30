@@ -29,3 +29,5 @@ Ses frères : [[ʿEr-fils-de-Shelah|ʿÉř]], [[Laʿdah|Laʿdāh]], [[Yoqim|Yōq
 ## Source
 
 8315 · שָׂרָף
+
+Nature : personne

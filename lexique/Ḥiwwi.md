@@ -49,3 +49,5 @@ Une de leurs villes : [[Shekhem|Shəkhèm]].
 2340 · חִוִּי
 
 Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַחִוִּי, en *Genèse* 10:17 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+
+Nature : peuple

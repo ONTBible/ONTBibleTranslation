@@ -25,3 +25,5 @@ L'autre liste met à cette place « [[Naʿaray|Naʿăřay]]*, fils d'[[ʾEzbay|
 ## Source
 
 6474 · פַּעֲרַי
+
+Nature : personne

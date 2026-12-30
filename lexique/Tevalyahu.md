@@ -31,3 +31,5 @@ Ses frères : [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosa
 ## Source
 
 2882 · טְבַלְיָהוּ
+
+Nature : personne

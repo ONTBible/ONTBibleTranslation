@@ -40,3 +40,5 @@ Son roi : [[Devir-melekh-de-ʿEglon|Dəvīř]]. Les villes prises avec elle : [[
 5700 · עֶגְלוֹן
 
 Le numéro 5700 sert aussi au roi de Mōʾāv.
+
+Nature : lieu

@@ -36,3 +36,5 @@ Sa maison : [[ʿAvdaʾ|ʿAvdāʾ]] son père.
 ## Source
 
 151 · אֲדֹרָם
+
+Nature : personne

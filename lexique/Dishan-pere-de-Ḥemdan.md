@@ -51,3 +51,5 @@ Une autre personne le porte.
 — · דִּישָׁן
 
 Plusieurs personnes portent ce nom ; le numéro 1787 est le leur à toutes.
+
+Nature : personne

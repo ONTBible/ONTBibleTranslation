@@ -45,3 +45,5 @@ Le bâtisseur, dans l'une des deux lectures : [[Nimrod|Nimřod]].
 7344 + 5892 b · רְחֹבֹת עִיר
 
 Le nom est fait de deux mots, et chacun a son numéro dans les dictionnaires : רְחֹבֹת (7344), puis עִיר (5892 b), « ville » (*Genèse* 10:11).
+
+Nature : lieu

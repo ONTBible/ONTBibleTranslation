@@ -29,3 +29,5 @@ Son fils : [[Neriyyahu|Néřiyyāh]].
 ## Source
 
 4271 · מַחְסֵיָה
+
+Nature : personne

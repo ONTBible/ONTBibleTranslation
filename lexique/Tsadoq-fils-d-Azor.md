@@ -55,3 +55,5 @@ Sept autres personnes le portent.
 G4524 · Σαδώκ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

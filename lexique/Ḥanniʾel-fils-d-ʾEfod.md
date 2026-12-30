@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · חַנִּיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 2592 est le leur à toutes.
+
+Nature : personne

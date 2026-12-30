@@ -44,3 +44,5 @@ Vers qui : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]].
 Langue : araméen
 
 Le nom est araméen. Il se lit sur les fragments de Qumrân, sans voyelles (4Q203, 4Q530). Il ne paraît dans aucun livre du texte hébreu : il n'a donc pas de numéro.
+
+Nature : personne

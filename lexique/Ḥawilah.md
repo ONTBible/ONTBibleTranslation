@@ -50,3 +50,5 @@ Deux autres personnes le portent.
 ## Source
 
 2341 · חֲוִילָה
+
+Nature : lieu

@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · כְּלוּב
 
 Plusieurs personnes portent ce nom ; le numéro 3620 est le leur à toutes.
+
+Nature : personne

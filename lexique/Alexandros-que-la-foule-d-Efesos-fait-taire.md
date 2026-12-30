@@ -36,3 +36,5 @@ Trois autres personnes le portent.
 G223 · Ἀλέξανδρος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀλέξανδρος.
+
+Nature : personne

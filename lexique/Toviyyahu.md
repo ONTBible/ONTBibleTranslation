@@ -31,3 +31,5 @@ Ces hommes ne restent pas à [[Yerushalayim|Yəřūshālayim]]. Ils vont chez le
 — · טוֹבִיָּהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 2900 est le leur à toutes.
+
+Nature : personne

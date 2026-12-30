@@ -38,3 +38,5 @@ Les tribus : [[Yehudah|Yəhūdāh]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[
 ## Source
 
 7417 c · רִמּוֹן
+
+Nature : lieu

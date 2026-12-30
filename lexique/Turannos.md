@@ -28,3 +28,5 @@ Le mot grec, *skholē*, désigne une salle où l'on enseigne. Turannos y donnait
 G5181 · Τύραννος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Τύραννος.
+
+Nature : personne

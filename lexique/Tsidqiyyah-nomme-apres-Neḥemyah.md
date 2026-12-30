@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · צִדְקִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 6667 est le leur à toutes.
+
+Nature : personne

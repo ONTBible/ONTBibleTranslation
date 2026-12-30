@@ -38,3 +38,5 @@ Ses ruines sont sur la rive occidentale du [[Prat|Pəřāth]], à la frontière 
 ## Source
 
 3751 · כַּרְכְּמִישׁ
+
+Nature : lieu

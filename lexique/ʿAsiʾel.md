@@ -29,3 +29,5 @@ Son fils : [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]].
 ## Source
 
 6221 · עֲשִׂיאֵל
+
+Nature : personne

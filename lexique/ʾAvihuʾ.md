@@ -46,3 +46,5 @@ Son frère, avec qui il paraît toujours : [[Nādāv]]. Sa maison : [[ʾAhăřon
 ## Source
 
 30 · אֲבִיהוּא
+
+Nature : personne

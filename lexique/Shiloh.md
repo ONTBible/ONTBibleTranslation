@@ -56,3 +56,5 @@ Shilo
 7887 · שִׁלֹה
 
 Le mot de *Genèse* 49:10, écrit שילה, est un autre mot, et les dictionnaires les séparent.
+
+Nature : lieu

@@ -29,3 +29,5 @@ Sa fille : [[Shelomit-fils-de-Yosifyah|Shəlōmīth]].
 ## Source
 
 3131 · יוֹסִפְיָה
+
+Nature : personne

@@ -27,3 +27,5 @@ Tous deux font partie d'un groupe de [[Rome|Rōmē]], avec [[Filologos]], [[Ioul
 G3517 · Νηρεύς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Νηρεύς.
+
+Nature : personne

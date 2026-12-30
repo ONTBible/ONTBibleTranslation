@@ -28,3 +28,5 @@ Le peuple va quitter le [[Sinai|Sīnay]]. [[Mosheh|Moshèh]] se tourne vers Ḥo
 ## Source
 
 2246 · חֹבָב
+
+Nature : personne

@@ -39,3 +39,5 @@ Le bâtisseur, dans l'une des deux lectures : [[Nimrod|Nimřod]].
 ## Source
 
 7449 · רֶסֶן
+
+Nature : lieu

@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · אֱלִיצָפָן
 
 Plusieurs personnes portent ce nom ; le numéro 469 est le leur à toutes.
+
+Nature : personne

@@ -32,3 +32,5 @@ Celui qui y passe : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Celle dont le tombeau es
 ## Source
 
 6766 · צֶלְצַח
+
+Nature : lieu

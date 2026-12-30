@@ -42,3 +42,5 @@ Au midi et à l'orient de la mer de Sel, sur un éperon entouré de ravins, le v
 ## Source
 
 1224 · בָּצְרָה
+
+Nature : lieu

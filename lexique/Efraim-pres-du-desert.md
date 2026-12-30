@@ -35,3 +35,5 @@ Celui qui a repris vie : [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]]. La tribu :
 ## Source
 
 G2187 · Ἐφραίμ
+
+Nature : lieu

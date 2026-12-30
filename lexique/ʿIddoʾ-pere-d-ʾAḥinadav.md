@@ -39,3 +39,5 @@ Deux autres personnes le portent.
 — · עִדֹּא
 
 Plusieurs personnes portent ce nom ; le numéro 5714 est le leur à toutes.
+
+Nature : personne

@@ -30,3 +30,5 @@ Son fils : [[ʾElitsafan-fils-de-Parnakh|ʾĔlītsāfān]].
 ## Source
 
 6535 · פַּרְנָךְ
+
+Nature : personne

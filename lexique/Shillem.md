@@ -37,3 +37,5 @@ Ses frères : [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] e
 ## Source
 
 8006 · שִׁלֵּם
+
+Nature : personne

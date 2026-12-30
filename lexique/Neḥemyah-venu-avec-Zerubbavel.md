@@ -46,3 +46,5 @@ Deux autres personnes le portent.
 — · נְחֶמְיָה
 
 Les dictionnaires rangent ce nom sous le numéro 5166, celui du gouverneur, Nəḥèmyāh fils de Ḥăkhalyāh.
+
+Nature : personne

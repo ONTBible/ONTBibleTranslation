@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · מִיכָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 4320 est le leur à toutes.
+
+Nature : personne

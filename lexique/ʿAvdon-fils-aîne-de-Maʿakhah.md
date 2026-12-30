@@ -43,3 +43,5 @@ Deux autres personnes le portent.
 — · עַבְדּוֹן
 
 Plusieurs personnes portent ce nom ; le numéro 5658 est le leur à toutes.
+
+Nature : personne

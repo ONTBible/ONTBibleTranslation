@@ -51,3 +51,5 @@ Son père : [[Dāwid]]. Celui qui le ramène et celui qui le tue : [[Yōʾāv]].
 ## Source
 
 53 · אַבְשָׁלוֹם
+
+Nature : personne

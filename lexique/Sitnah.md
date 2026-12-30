@@ -35,3 +35,5 @@ Le puits d'avant : [[ʿEseq|ʿÉsèq]]. Le puits d'après : [[Reḥovot|Řəḥo
 ## Source
 
 7856 · שִׂטְנָה
+
+Nature : lieu

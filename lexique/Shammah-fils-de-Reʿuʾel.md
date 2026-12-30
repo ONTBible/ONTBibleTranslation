@@ -47,3 +47,5 @@ Deux autres personnes le portent.
 — · שַׁמָּה
 
 Plusieurs personnes portent ce nom ; le numéro 8048 est le leur à toutes.
+
+Nature : personne

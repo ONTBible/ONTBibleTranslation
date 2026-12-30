@@ -30,3 +30,5 @@ Ses frères : [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] et [[ʿIvri-f
 — · בְּנוֹ
 
 Le numéro 1121 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

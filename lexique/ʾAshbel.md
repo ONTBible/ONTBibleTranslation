@@ -38,3 +38,5 @@ Ses frères : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bè
 ## Source
 
 788 · אַשְׁבֵּל
+
+Nature : personne

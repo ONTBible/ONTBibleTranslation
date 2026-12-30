@@ -42,3 +42,5 @@ Quatre autres personnes le portent.
 — · בִּנְיָמִן
 
 Plusieurs personnes portent ce nom ; le numéro 1144 est le leur à toutes.
+
+Nature : personne

@@ -30,3 +30,5 @@ Sa maison : [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh]] son père.
 ## Source
 
 3167 · יַחְזְיָה
+
+Nature : personne

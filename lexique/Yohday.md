@@ -31,3 +31,5 @@ Ses enfants : [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|G�
 ## Source
 
 3056 · יָהְדָּי
+
+Nature : personne

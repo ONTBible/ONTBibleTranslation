@@ -53,3 +53,5 @@ Un livre de la Bible porte le même nom, celui du [[Zekharyah-le-naviʾ|nāvīʾ
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

@@ -28,3 +28,5 @@ Le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] fait enlever les chevaux. « *L
 ## Source
 
 5419 · נְתַן־מֶלֶךְ
+
+Nature : personne

@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · הָרָן
 
 Plusieurs personnes portent ce nom ; le numéro 2039 est le leur à toutes.
+
+Nature : personne

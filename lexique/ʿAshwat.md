@@ -32,3 +32,5 @@ Ses frères : [[Pasakh|Pāsakh]] et [[Bimhal|Bimhāl]].
 ## Source
 
 6220 · עַשְׁוָת
+
+Nature : personne

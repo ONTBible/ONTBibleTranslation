@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · מִבְשָׂם
 
 Plusieurs personnes portent ce nom ; le numéro 4017 est le leur à toutes.
+
+Nature : personne

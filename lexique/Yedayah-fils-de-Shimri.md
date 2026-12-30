@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · יְדָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 3042 est le leur à toutes.
+
+Nature : personne

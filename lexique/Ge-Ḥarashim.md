@@ -34,3 +34,5 @@ Celui qu'on dit son père : [[Yoʾav-fils-de-Serayah|Yōʾāv]]. Le village vois
 ## Source
 
 2798 · גֵּיא חֲרָשִׁים
+
+Nature : lieu

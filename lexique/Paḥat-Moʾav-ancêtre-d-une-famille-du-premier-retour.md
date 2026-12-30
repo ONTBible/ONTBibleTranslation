@@ -44,3 +44,5 @@ Deux autres personnes le portent.
 — · פַּחַת מוֹאָב
 
 Plusieurs personnes portent ce nom ; le numéro 6355 est le leur à toutes.
+
+Nature : personne · peuple

@@ -46,3 +46,5 @@ Ce que la plaine porte : la ville et la tour, le **shém** que les hommes se fon
 ## Source
 
 8152 · שִׁנְעָר
+
+Nature : lieu

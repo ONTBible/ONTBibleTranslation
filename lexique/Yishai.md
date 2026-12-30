@@ -50,3 +50,5 @@ Son fils : [[Dāwid]]. Sa lignée : [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. Sa
 
 3448 · יִשַׁי
 G2421 · Ἰεσσαί
+
+Nature : personne

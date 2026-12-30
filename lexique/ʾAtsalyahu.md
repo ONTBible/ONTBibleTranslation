@@ -33,3 +33,5 @@ Son fils : [[Shafan-fils-d-ʾAtsalyahu|Shāfān]].
 ## Source
 
 683 · אֲצַלְיָהוּ
+
+Nature : personne

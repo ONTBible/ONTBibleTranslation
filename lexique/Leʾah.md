@@ -51,3 +51,5 @@ Ses fils : [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Lewi-fils-de-Yaʿaqov|L
 ## Source
 
 3812 · לֵאָה
+
+Nature : personne

@@ -27,3 +27,5 @@ Sa maison : [[Tsur-pere-de-Kozbi|Tsūř]] son père.
 ## Source
 
 3579 · כָּזְבִּי
+
+Nature : personne

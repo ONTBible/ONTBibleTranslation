@@ -28,3 +28,5 @@ Trois hommes arrivent de [[Gerar|Gəřāř]] chez [[Yitsḥaq|Yitsḥāq]] : [[�
 ## Source
 
 276 · אֲחֻזַּת
+
+Nature : personne

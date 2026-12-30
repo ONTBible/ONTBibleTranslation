@@ -46,3 +46,5 @@ Douze autres personnes le portent.
 — · יוֹחָנָן
 
 Plusieurs personnes portent ce nom ; le numéro 3076 est le leur à toutes.
+
+Nature : personne

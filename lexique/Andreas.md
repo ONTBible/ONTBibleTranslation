@@ -55,3 +55,5 @@ Son frère : [[Kefaʾ|Kéfāʾ]].
 G406 · Ἀνδρέας
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀνδρέας.
+
+Nature : personne

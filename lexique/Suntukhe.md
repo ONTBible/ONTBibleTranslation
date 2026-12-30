@@ -28,3 +28,5 @@ Il dit aussi pourquoi elles comptent : « *Elles ont combattu avec moi pour l'a
 G4941 · Συντύχη
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Συντύχη.
+
+Nature : personne

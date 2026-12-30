@@ -39,3 +39,5 @@ Ceux qui y meurent : [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Yehonatan|Yəhōnāth
 ## Source
 
 1533 · גִּלְבֹּעַ
+
+Nature : lieu

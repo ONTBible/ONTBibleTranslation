@@ -43,3 +43,5 @@ Trois autres personnes le portent.
 — · עֲמָשַׂי
 
 Plusieurs personnes portent ce nom ; le numéro 6022 est le leur à toutes.
+
+Nature : personne

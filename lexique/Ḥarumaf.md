@@ -29,3 +29,5 @@ Son fils : [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]].
 ## Source
 
 2739 · חֲרוּמַף
+
+Nature : personne

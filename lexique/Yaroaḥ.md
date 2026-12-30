@@ -33,3 +33,5 @@ Son fils : [[Ḥuri|Ḥūřī]].
 ## Source
 
 3386 · יָרוֹחַ
+
+Nature : personne

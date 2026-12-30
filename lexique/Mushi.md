@@ -50,3 +50,5 @@ Ses enfants : [[Maḥli-fils-de-Mushi|Maḥlī]], [[ʿEder-fils-de-Mushi|ʿÉdè
 ## Source
 
 4187 · מוּשִׁי
+
+Nature : personne

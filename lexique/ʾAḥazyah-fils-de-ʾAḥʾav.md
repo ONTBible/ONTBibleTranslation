@@ -49,3 +49,5 @@ Le même **shém**, porté par un autre : [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazy
 — · אֲחַזְיָה
 
 Le texte hébreu porte ce nom trente-sept fois (274) : trente pour le roi de Yəhūdāh, sept pour celui de Yisřāʾél.
+
+Nature : personne

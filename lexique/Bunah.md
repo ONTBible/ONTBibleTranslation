@@ -29,3 +29,5 @@ Ses frères : [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[ʾOren|ʾOřèn]], [[ʾOtse
 ## Source
 
 946 · בּוּנָה
+
+Nature : personne

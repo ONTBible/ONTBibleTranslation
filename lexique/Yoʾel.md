@@ -92,3 +92,5 @@ Treize autres personnes le portent.
 G2493 · Ἰωήλ
 
 Plusieurs personnes portent ce nom ; le numéro 3100 est le leur à toutes.
+
+Nature : personne

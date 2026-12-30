@@ -47,3 +47,5 @@ Dix autres personnes le portent.
 — · מִיכָאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 4317 est le leur à toutes.
+
+Nature : personne

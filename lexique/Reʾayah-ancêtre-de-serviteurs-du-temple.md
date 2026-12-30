@@ -34,3 +34,5 @@ Une autre personne le porte.
 — · רְאָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 7211 est le leur à toutes.
+
+Nature : personne

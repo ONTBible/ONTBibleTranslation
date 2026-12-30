@@ -29,3 +29,5 @@ Ses frères : [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de
 ## Source
 
 6054 · עֲנָנִי
+
+Nature : personne

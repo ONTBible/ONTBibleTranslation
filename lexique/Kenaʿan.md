@@ -62,3 +62,5 @@ Un des peuples du pays : l'[[ʾEmori|ʾĔmořī]].
 
 3667 a · כְּנָעַן
 G5477 · Χανάαν
+
+Nature : personne · peuple · lieu

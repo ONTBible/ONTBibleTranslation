@@ -34,3 +34,5 @@ Le fils : [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
 ## Source
 
 3192 · יָטְבָה
+
+Nature : lieu

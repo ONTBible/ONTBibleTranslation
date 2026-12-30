@@ -40,3 +40,5 @@ Trois autres personnes le portent.
 — · פַּרְעֹשׁ
 
 Plusieurs personnes portent ce nom ; le numéro 6551 est le leur à toutes.
+
+Nature : personne · peuple

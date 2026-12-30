@@ -46,3 +46,5 @@ Le pays au midi : [[Moʾav|Mōʾāv]]. Le roi battu : [[Siḥon|Sīḥōn]]. La 
 ## Source
 
 769 · אַרְנוֹן
+
+Nature : lieu

@@ -53,3 +53,5 @@ Une autre personne le porte.
 — · אֵהוּד
 
 Plusieurs personnes portent ce nom ; le numéro 164 est le leur à toutes.
+
+Nature : personne

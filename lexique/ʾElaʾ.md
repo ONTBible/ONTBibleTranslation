@@ -29,3 +29,5 @@ Son fils : [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]].
 ## Source
 
 414 · אֵלָא
+
+Nature : personne

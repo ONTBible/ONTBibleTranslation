@@ -44,3 +44,5 @@ Une autre personne le porte.
 — · נְתַנְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 5418 est le leur à toutes.
+
+Nature : personne

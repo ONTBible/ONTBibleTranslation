@@ -35,3 +35,5 @@ Sa maison : [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh]] son père.
 ## Source
 
 3081 · יְהוּכַל
+
+Nature : personne

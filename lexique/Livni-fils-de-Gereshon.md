@@ -50,3 +50,5 @@ Une autre personne le porte.
 — · לִבְנִי
 
 Plusieurs personnes portent ce nom ; le numéro 3845 est le leur à toutes.
+
+Nature : personne

@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · יָפִיעַ
 
 Plusieurs personnes portent ce nom ; le numéro 3309 est le leur à toutes.
+
+Nature : personne

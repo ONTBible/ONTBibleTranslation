@@ -47,3 +47,5 @@ Les villes prises avec elle : [[Ḥatsor|Ḥātsōř]], et le pays de [[Naftali|
 ## Source
 
 62 · אָבֵל בֵּית מַעֲכָה
+
+Nature : lieu

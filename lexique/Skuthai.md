@@ -39,3 +39,5 @@ Ceux qui sont nommés avec eux : [[Hellenes|Hellēnes]] et [[Ioudaioi|Yəhūdīm
 ## Source
 
 G4658 · Σκύθης
+
+Nature : peuple

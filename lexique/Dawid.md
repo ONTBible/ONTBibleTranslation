@@ -96,3 +96,5 @@ Ce qu'il est : **řoʿèh**, **mèlèkh**. Ceux qui chantent avec lui : [[ʾAsaf
 
 1732 · דָּוִד
 G1138 · Δαυίδ
+
+Nature : personne

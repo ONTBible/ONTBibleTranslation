@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · כְּנַעֲנָה
 
 Plusieurs personnes portent ce nom ; le numéro 3668 est le leur à toutes.
+
+Nature : personne

@@ -28,3 +28,5 @@ Son fils : [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]].
 ## Source
 
 3815 · לָאֵל
+
+Nature : personne

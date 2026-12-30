@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · אַרְדְּ
 
 Plusieurs personnes portent ce nom ; le numéro 714 est le leur à toutes.
+
+Nature : personne

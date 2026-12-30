@@ -59,3 +59,5 @@ Les villes voisines : [[Tsidon|Tsīdon]] et [[Tsor|Tsoř]].
 
 6886 · צָרְפַת
 G4558 · Σάρεπτα
+
+Nature : lieu

@@ -46,3 +46,5 @@ Le pays : [[ʾAram|ʾĂřām]]. Sa voisine : [[Dammeseq|Dammèsèq]].
 ## Source
 
 6678 · צוֹבָה
+
+Nature : lieu

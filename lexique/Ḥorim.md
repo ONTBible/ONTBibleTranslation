@@ -52,3 +52,5 @@ Un homme le porte aussi.
 ## Source
 
 2752 · חֹרִי
+
+Nature : peuple

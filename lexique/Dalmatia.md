@@ -33,3 +33,5 @@ Celui qui y part : [[Titos|Titos]]. Les autres absents : [[Demas|Dēmas]] et [[K
 G1149 · Δαλματία
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

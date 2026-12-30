@@ -61,3 +61,5 @@ Sa voisine : [[Tsīdon]]. Ce qu'elle a fourni : les cèdres du [[Levanon|Ləvān
 
 6865 · צֹר
 G5184 · Τύρος
+
+Nature : lieu

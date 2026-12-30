@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · צוּר
 
 Plusieurs personnes portent ce nom ; le numéro 6698 est le leur à toutes.
+
+Nature : personne

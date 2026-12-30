@@ -59,3 +59,5 @@ Deux autres personnes le portent.
 Plusieurs personnes portent ce nom ; le numéro 3141 est le leur à toutes.
 
 Le texte hébreu l'appelle aussi Yəhōřām, un nom que les dictionnaires numérotent à part, 3088. Cette forme longue désigne plus souvent l'autre roi, [[Yoram-fils-de-Yehoshafat|Yōřām, fils de Yəhōshāfāt]] : quinze fois contre treize.
+
+Nature : personne

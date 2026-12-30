@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · פְּנוּאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 6439 est le leur à toutes.
+
+Nature : personne

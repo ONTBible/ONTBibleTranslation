@@ -62,3 +62,5 @@ Le mur : [[Baʿshaʾ|Baʿshāʾ]], [[ʾAsaʾ|ʾĀsāʾ]]. La voix : [[Raḥel|Ř
 
 7414 · רָמָה
 G4471 · Ῥαμά
+
+Nature : lieu

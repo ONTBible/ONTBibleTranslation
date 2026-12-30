@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · עֵדֶן
 
 Plusieurs personnes portent ce nom ; le numéro 5731 est le leur à toutes.
+
+Nature : personne

@@ -36,3 +36,5 @@ Son fils : [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]].
 — · פּוּאָה
 
 Plusieurs personnes portent ce nom ; le numéro 6312 est le leur à toutes.
+
+Nature : personne

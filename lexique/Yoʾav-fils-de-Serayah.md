@@ -40,3 +40,5 @@ Trois autres personnes le portent.
 — · יוֹאָב
 
 Plusieurs personnes portent ce nom ; le numéro 3097 est le leur à toutes.
+
+Nature : personne

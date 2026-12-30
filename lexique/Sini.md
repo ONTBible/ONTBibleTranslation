@@ -36,3 +36,5 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père ; ses f
 5513 · סִינִי
 
 Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַסִּינִי, en *Genèse* 10:17 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+
+Nature : peuple

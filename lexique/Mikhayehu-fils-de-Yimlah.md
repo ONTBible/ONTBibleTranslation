@@ -82,3 +82,5 @@ Mīkhāyhū fils de Yimlah
 Plusieurs personnes portent ce nom ; le numéro 4321 est le leur à toutes.
 
 Deux emplois de *Jérémie* 36 portent le même nom, et nomment un autre homme : Mīkhāyhū fils de Gəmařyāhū.
+
+Nature : personne

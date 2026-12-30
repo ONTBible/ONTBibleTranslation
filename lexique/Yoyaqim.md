@@ -35,3 +35,5 @@ Son fils : [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]].
 ## Source
 
 3113 · יוֹיָקִים
+
+Nature : personne

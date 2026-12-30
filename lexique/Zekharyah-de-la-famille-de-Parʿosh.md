@@ -53,3 +53,5 @@ Un autre [[Zekharyah-fils-de-Bevay|Zəkhařyāh]] fait la même route. Il condui
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

@@ -39,3 +39,5 @@ Une autre personne le porte.
 ## Source
 
 5986 · עָמוֹס
+
+Nature : personne

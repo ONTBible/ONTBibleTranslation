@@ -51,3 +51,5 @@ Məthūshāʾél
 ## Source
 
 4967 · מְתוּשָׁאֵל
+
+Nature : personne

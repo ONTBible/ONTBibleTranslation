@@ -33,3 +33,5 @@ Son fils : [[Yaḥat-fils-de-Reʾayah|Yaḥath]].
 ## Source
 
 7204 · הָרֹאֶה
+
+Nature : personne

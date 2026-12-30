@@ -46,3 +46,5 @@ Son royaume : [[Pāřas]], et [[Madai|Māday]] à ses côtés. Celui dont il dé
 ## Source
 
 3566 + 3567 · כּוֹרֶשׁ
+
+Nature : personne

@@ -69,3 +69,5 @@ Trois autres personnes le portent.
 — · יְהוֹיָדָע
 
 Plusieurs personnes portent ce nom ; le numéro 3077 est le leur à toutes.
+
+Nature : personne

@@ -45,3 +45,5 @@ Ce que son nom deviendra : [[Dān]], la ville du septentrion, et la tribu qui la
 — · דָּן
 
 Les dictionnaires rangent ce nom sous le numéro 1835, celui de Dan : le texte hébreu y nomme la tribu et sa ville bien plus souvent que l'homme dont elles tiennent leur nom.
+
+Nature : personne · peuple · lieu

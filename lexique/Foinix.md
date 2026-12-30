@@ -33,3 +33,5 @@ Le port quitté : [[Kaloi-Limenes|Kaloi Limenes]]. L'île où le vent les pousse
 ## Source
 
 G5405 · Φοῖνιξ
+
+Nature : lieu

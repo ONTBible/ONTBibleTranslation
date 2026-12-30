@@ -36,3 +36,5 @@ Cinq autres personnes le portent.
 — · זָבָד
 
 Plusieurs personnes portent ce nom ; le numéro 2066 est le leur à toutes.
+
+Nature : personne

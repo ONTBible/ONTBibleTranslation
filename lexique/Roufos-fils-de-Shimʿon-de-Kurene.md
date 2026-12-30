@@ -41,3 +41,5 @@ Une autre personne le porte.
 G4504 · Ῥοῦφος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ῥοῦφος.
+
+Nature : personne

@@ -32,3 +32,5 @@ Son fils : [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]].
 G3190 · Μελεά
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Μελεᾶς.
+
+Nature : personne

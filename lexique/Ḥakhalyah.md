@@ -30,3 +30,5 @@ Ses enfants : [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] et [[Ḥanani-fre
 ## Source
 
 2446 · חֲכַלְיָה
+
+Nature : personne

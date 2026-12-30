@@ -30,3 +30,5 @@ Ses familles : [[Keluv-pere-de-Meḥir|Kəlūv]], [[Meḥir|Məḥīř]], [[ʾEs
 ## Source
 
 7397 b · רֵכָה
+
+Nature : lieu

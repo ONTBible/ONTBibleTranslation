@@ -38,3 +38,5 @@ Son fils : [[Toḥu|Toḥū]].
 — · צוּף
 
 Le numéro 6689 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne · lieu

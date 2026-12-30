@@ -59,3 +59,5 @@ Deux autres personnes le portent.
 1867 + 1868 · דָּרְיָוֶשׁ
 
 1867 pour l'hébreu, 1868 pour l'araméen. Sous l'un comme sous l'autre, c'est lui que le texte nomme le plus — sept fois sur dix sous 1867, neuf sur quinze sous 1868.
+
+Nature : personne

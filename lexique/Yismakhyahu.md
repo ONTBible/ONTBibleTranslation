@@ -24,3 +24,5 @@ Dans la liste des dix surveillants du Temple, presque tous les noms sont courant
 ## Source
 
 3253 · יִסְמַכְיָהוּ
+
+Nature : personne

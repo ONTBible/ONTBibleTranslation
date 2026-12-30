@@ -50,3 +50,5 @@ On trouve des Shimʿī à toutes les époques de la Bible. [[Shimʿi-fils-de-Ger
 — · שִׁמְעִי
 
 Plusieurs personnes portent ce nom ; le numéro 8096 est le leur à toutes.
+
+Nature : personne

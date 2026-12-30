@@ -81,3 +81,5 @@ Trois autres personnes le portent.
 G5617 · Ὡσηέ
 
 Plusieurs personnes portent ce nom ; le numéro 1954 est le leur à toutes.
+
+Nature : personne

@@ -25,3 +25,5 @@ Matřī est donc le nom d'une famille, sans doute celui d'un ancêtre. Il ne par
 ## Source
 
 4309 · מַטְרִי
+
+Nature : peuple

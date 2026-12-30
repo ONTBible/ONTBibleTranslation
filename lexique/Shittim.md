@@ -45,3 +45,5 @@ Ceux qui y meurent : [[Zimri-fils-de-Saluʾ|Zimřī]], [[Kozbi|Kozbī]]. Celui q
 ## Source
 
 7851 · שִׁטִּים
+
+Nature : lieu

@@ -45,3 +45,5 @@ Celui qui lui donne son nom : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Celui à
 ## Source
 
 5523 · סֻכּוֹת
+
+Nature : lieu

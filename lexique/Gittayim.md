@@ -27,3 +27,5 @@ Le père des deux frères : [[Rimmon|Řimmōn]]. La ville qu'ils ont quittée : 
 ## Source
 
 1664 · גִּתַּיִם
+
+Nature : lieu

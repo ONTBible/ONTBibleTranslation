@@ -29,3 +29,5 @@ Ceux qui portent ce surnom : [[Ḥelets-le-Peloni|Ḥèlèts]] et [[ʾAḥiyyah-
 ## Source
 
 6397 · פְּלוֹנִי
+
+Nature : personne

@@ -30,3 +30,5 @@ Son fils : [[Timoteos|Timotheos]].
 G2131 · Εὐνίκη
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Εὐνίκη.
+
+Nature : personne

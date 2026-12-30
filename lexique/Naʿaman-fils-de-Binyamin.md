@@ -43,3 +43,5 @@ Trois autres personnes le portent.
 — · נַעֲמָן
 
 Plusieurs personnes portent ce nom ; le numéro 5283 est le leur à toutes.
+
+Nature : personne

@@ -51,3 +51,5 @@ Quatre autres personnes le portent.
 G2385 · Ἰάκωβος
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

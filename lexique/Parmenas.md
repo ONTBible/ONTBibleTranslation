@@ -27,3 +27,5 @@ On choisit sept hommes pour y veiller. Parmenas est le sixième, juste avant [[N
 G3937 · Παρμενᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Παρμενᾶς.
+
+Nature : personne

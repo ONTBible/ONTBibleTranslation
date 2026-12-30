@@ -57,3 +57,5 @@ Ses enfants : [[Livni-fils-de-Gereshon|Livnī]] et [[Shimʿi-fils-de-Gereshon|Sh
 ## Source
 
 1648 · גֵּרְשׁוֹן
+
+Nature : personne

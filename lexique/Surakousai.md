@@ -38,3 +38,5 @@ L'île d'avant : [[Melite|Melitē]]. L'étape d'après : [[Region|Rēgion]].
 ## Source
 
 G4946 · Συράκουσαι
+
+Nature : lieu

@@ -35,3 +35,5 @@ Trois autres personnes le portent.
 — · עֲזַרְאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 5832 est le leur à toutes.
+
+Nature : personne

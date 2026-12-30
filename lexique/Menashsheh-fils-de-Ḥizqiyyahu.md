@@ -74,3 +74,5 @@ Trois autres personnes le portent.
 G3128 · Μανασσῆς
 
 Le texte hébreu porte ce nom cent quarante-six fois (4519), pour le fils de Yōséf, la tribu et quelques autres : le roi en a vingt-quatre.
+
+Nature : personne

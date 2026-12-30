@@ -52,3 +52,5 @@ Ce que son **shém** touche : les **gibbořīm** et les **nəfīlīm** d'avant l
 ## Source
 
 5248 · נִמְרֹד
+
+Nature : personne

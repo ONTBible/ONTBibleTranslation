@@ -51,3 +51,5 @@ Ses enfants : [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]], [[Sarʾetse
 ## Source
 
 5576 · סַנְחֵרִיב
+
+Nature : personne

@@ -27,3 +27,5 @@ Theudas s'est levé en disant « *qu'il était quelqu'un* » (*Actes* 5:36). E
 G2333 · Θευδᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Θευδᾶς.
+
+Nature : personne

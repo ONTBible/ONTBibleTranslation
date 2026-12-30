@@ -59,3 +59,5 @@ Une autre personne le porte.
 G1665 · Ἐλισάβετ
 
 Elle ne nous vient que par le grec des Bəsōřōth, Ἐλισάβετ. Dans le texte hébreu, ce nom porte le numéro 472, et il n'y paraît qu'une fois, pour la femme d'ʾAhăřon.
+
+Nature : personne

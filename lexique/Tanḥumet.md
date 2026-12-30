@@ -32,3 +32,5 @@ Son fils : [[Serayah-fils-de-Tanḥumet|Səřāyāh]].
 ## Source
 
 8576 · תַּנְחֻמֶת
+
+Nature : personne

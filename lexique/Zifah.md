@@ -29,3 +29,5 @@ Ses frères : [[Zif|Zīf]], [[Tireyaʾ|Tīřəyāʾ]] et [[ʾAsarʾel|ʾĂsařʾ
 ## Source
 
 2129 · זִיפָה
+
+Nature : personne

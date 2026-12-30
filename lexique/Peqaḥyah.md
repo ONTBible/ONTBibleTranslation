@@ -35,3 +35,5 @@ Sa maison : [[Menaḥem-fils-de-Gadi|Mənaḥém]] son père.
 ## Source
 
 6494 · פְּקַחְיָה
+
+Nature : personne

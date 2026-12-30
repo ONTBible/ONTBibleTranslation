@@ -29,3 +29,5 @@ Sa sœur : [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
 ## Source
 
 5163 · נַחַם
+
+Nature : personne

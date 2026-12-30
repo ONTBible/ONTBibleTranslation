@@ -37,3 +37,5 @@ Son fils : [[Haman|Hāmān]].
 ## Source
 
 4099 · הַמְּדָתָא
+
+Nature : personne

@@ -33,3 +33,5 @@ Là où étaient leurs os : [[Yavesh-Gilʿad|Yāvésh Gilʿād]].
 ## Source
 
 6762 · צֵלַע
+
+Nature : lieu

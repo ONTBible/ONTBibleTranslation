@@ -41,3 +41,5 @@ Sa maison : [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]] son père.
 — · אוּרִיָּהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 223 est le leur à toutes.
+
+Nature : personne

@@ -26,3 +26,5 @@ L'autre liste écrit *Ḥūřay* au lieu de Hidday (*1 Chroniques* 11:32). Le li
 ## Source
 
 1914 · הִדַּי
+
+Nature : personne

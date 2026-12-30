@@ -45,3 +45,5 @@ Une autre personne le porte.
 — · שֻׁפִּם
 
 Plusieurs personnes portent ce nom ; le numéro 8206 est le leur à toutes.
+
+Nature : personne

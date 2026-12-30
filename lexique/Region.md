@@ -35,3 +35,5 @@ L'étape d'avant : [[Surakousai]]. L'étape d'après : [[Potioloi]]. Le pays : [
 ## Source
 
 G4484 · Ῥήγιον
+
+Nature : lieu

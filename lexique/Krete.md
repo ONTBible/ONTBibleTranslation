@@ -37,3 +37,5 @@ C'est la Crète, la plus grande des îles grecques, longue de 260 kilomètres. D
 ## Source
 
 G2914 · Κρήτη
+
+Nature : lieu

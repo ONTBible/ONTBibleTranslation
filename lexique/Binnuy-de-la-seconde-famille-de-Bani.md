@@ -35,3 +35,5 @@ Trois autres personnes le portent.
 — · בִּנּוּי
 
 Plusieurs personnes portent ce nom ; le numéro 1131 est le leur à toutes.
+
+Nature : personne

@@ -56,3 +56,5 @@ Des hommes appelés Məshullām, il y en a partout autour d'[[ʿEzraʾ-fils-de-S
 — · מְשֻׁלָּם
 
 Plusieurs personnes portent ce nom ; le numéro 4918 est le leur à toutes.
+
+Nature : personne

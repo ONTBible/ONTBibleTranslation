@@ -62,3 +62,5 @@ Son fils : [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]].
 — · שְׁמַעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8098 est le leur à toutes.
+
+Nature : personne

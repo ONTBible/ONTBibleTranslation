@@ -45,3 +45,5 @@ Une autre personne le porte.
 — · עֲזוּבָה
 
 Plusieurs personnes portent ce nom ; le numéro 5806 est le leur à toutes.
+
+Nature : personne

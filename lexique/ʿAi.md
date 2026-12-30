@@ -50,3 +50,5 @@ Où le corpus la reprend : la campagne de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]
 ## Source
 
 5857 · עַי
+
+Nature : lieu

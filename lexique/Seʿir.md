@@ -43,3 +43,5 @@ Ceux qui l'habitaient : les [[Ḥořīm]]. Celui dont le frère y habite : [[Ya�
 ## Source
 
 8165 a · שֵׂעִיר
+
+Nature : personne · lieu

@@ -41,3 +41,5 @@ Trois autres personnes le portent.
 — · הוֹדַוְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 1938 est le leur à toutes.
+
+Nature : personne

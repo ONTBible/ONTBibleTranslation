@@ -67,3 +67,5 @@ Ses enfants : [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh]] et [[Sheʾalt
 
 3078 · יְהוֹיָכִין
 G2423 · Ἰεχονίας
+
+Nature : personne

@@ -50,3 +50,5 @@ Ses gens : [[Talmay-roi-de-Geshur|Talmay]], [[Maʿakhah-fille-de-Talmay|Maʿăkh
 ## Source
 
 1650 · גְּשׁוּר
+
+Nature : peuple · lieu

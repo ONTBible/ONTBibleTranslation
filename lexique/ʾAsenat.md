@@ -42,3 +42,5 @@ Ses enfants : [[Menashsheh-fils-de-Yosef|Mənashshèh]] et [[ʾEfrayim-fils-de-Y
 ## Source
 
 621 · אָסְנַת
+
+Nature : personne

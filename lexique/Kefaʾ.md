@@ -83,3 +83,5 @@ Langue : araméen
 Le nom ne nous vient que du grec des *Bəsōřōth* et des *ʾIggəřōth*, Κηφᾶς, qui transcrit l'araméen. ==Aucun numéro hébreu ne peut lui être attribué== : le texte hébreu ne porte pas ce mot araméen.
 
 Il porte en revanche son parent hébreu, *kéf* (3710), au pluriel et deux fois seulement : *Jérémie* 4:29 et *Job* 30:6.
+
+Nature : personne

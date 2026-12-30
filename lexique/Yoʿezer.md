@@ -25,3 +25,5 @@ Yōʿèzèř est l'un des cinq [[Qoraḥ|Qořḥīm]] de la troupe (*1 Chronique
 ## Source
 
 3134 · יוֹעֶזֶר
+
+Nature : personne

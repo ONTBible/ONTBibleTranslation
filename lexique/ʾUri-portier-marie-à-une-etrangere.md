@@ -36,3 +36,5 @@ Deux autres personnes le portent.
 — · אוּרִי
 
 Plusieurs personnes portent ce nom ; le numéro 221 est le leur à toutes.
+
+Nature : personne

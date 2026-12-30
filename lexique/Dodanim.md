@@ -37,3 +37,5 @@ Un autre nom où les deux mêmes lettres se sont mêlées : [[Rifat|Řīfath]].
 1721 · דֹּדָנִים
 
 On lit ce nom en *Genèse* 10:4.
+
+Nature : personne · peuple

@@ -61,3 +61,5 @@ Le signe : **gizzāh**. Le fils au **shém** de roi : [[ʾĂvīmèlèkh]]. Ce qu
 
 1439 · גִּדְעוֹן
 G1066 · Γεδεών
+
+Nature : personne

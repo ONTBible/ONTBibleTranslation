@@ -38,3 +38,5 @@ Deux autres personnes le portent.
 — · אֲמַצְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 558 est le leur à toutes.
+
+Nature : personne

@@ -68,3 +68,5 @@ Trois autres personnes le portent.
 — · אֶלְיָקִים
 
 Plusieurs personnes portent ce nom ; le numéro 471 est le leur à toutes.
+
+Nature : personne

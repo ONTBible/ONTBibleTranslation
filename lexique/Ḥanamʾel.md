@@ -39,3 +39,5 @@ Sa maison : [[Shallum-oncle-de-Yirmeyahu|Shallum]] son père.
 ## Source
 
 2601 · חֲנַמְאֵל
+
+Nature : personne

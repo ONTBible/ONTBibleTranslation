@@ -44,3 +44,5 @@ Un homme le porte aussi.
 ## Source
 
 1586 · גֹּמֶר
+
+Nature : personne · peuple

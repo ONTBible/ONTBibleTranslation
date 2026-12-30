@@ -43,3 +43,5 @@ Treize autres personnes le portent.
 — · יוֹאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3100 est le leur à toutes.
+
+Nature : personne

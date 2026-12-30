@@ -33,3 +33,5 @@ Ses frères : [[Tsovevah|Tsovévāh]], [[Harum|Hāřūm]] et [[Yaʿbets|Yaʿbét
 ## Source
 
 6036 · עָנוּב
+
+Nature : personne

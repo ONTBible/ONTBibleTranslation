@@ -30,3 +30,5 @@ Son intendant : [[Ben-Deqer|bèn Dèqèř]]. Son **mèlèkh** : [[Shelomoh|Shəl
 ## Source
 
 4739 · מָקַץ
+
+Nature : lieu

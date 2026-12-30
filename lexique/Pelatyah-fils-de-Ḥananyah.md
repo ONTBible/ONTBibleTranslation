@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · פְּלַטְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6410 est le leur à toutes.
+
+Nature : personne

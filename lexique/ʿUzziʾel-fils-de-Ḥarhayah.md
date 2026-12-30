@@ -42,3 +42,5 @@ Cinq autres personnes le portent.
 — · עֻזִּיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 5816 est le leur à toutes.
+
+Nature : personne

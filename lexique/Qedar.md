@@ -49,3 +49,5 @@ Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[ʾAdbeʾel|ʾAdbəʾél]], [[
 ## Source
 
 6938 · קֵדָר
+
+Nature : personne · peuple

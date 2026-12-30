@@ -66,3 +66,5 @@ Dix autres personnes le portent.
 G3482 · Ναθαναήλ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

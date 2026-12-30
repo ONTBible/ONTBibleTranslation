@@ -64,3 +64,5 @@ Celui dont le nom est le mot de l'envoyé : [[Malʾākhī]].
 2292 a · חַגַּי
 
 Le nom paraît aussi dans deux versets araméens d'Esdras (5:1 et 6:14).
+
+Nature : personne

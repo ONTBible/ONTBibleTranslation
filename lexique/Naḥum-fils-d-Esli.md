@@ -50,3 +50,5 @@ Une autre personne le porte.
 G3486 · Ναούμ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

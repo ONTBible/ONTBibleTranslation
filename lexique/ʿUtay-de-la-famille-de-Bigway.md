@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · עוּתַי
 
 Plusieurs personnes portent ce nom ; le numéro 5793 est le leur à toutes.
+
+Nature : personne

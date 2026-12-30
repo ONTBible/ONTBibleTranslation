@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · זִיזָא
 
 Plusieurs personnes portent ce nom ; le numéro 2124 est le leur à toutes.
+
+Nature : personne

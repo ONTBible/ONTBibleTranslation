@@ -29,3 +29,5 @@ Ses frères et sœurs : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush
 ## Source
 
 2093 · זָהַם
+
+Nature : personne

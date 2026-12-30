@@ -29,3 +29,5 @@ Ses frères et sœurs : [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur
 ## Source
 
 3031 · יִדְבָּשׁ
+
+Nature : personne

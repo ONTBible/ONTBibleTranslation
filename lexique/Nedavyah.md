@@ -32,3 +32,5 @@ Ses frères : [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]
 ## Source
 
 5072 · נְדַבְיָה
+
+Nature : personne

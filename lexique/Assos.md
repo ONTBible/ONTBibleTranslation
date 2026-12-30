@@ -37,3 +37,5 @@ L'étape d'avant : [[Troas|Trōas]]. Celle d'après : [[Mitulene|Mitulēnē]]. S
 ## Source
 
 G789 · Ἆσσος
+
+Nature : lieu

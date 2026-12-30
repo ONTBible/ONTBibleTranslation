@@ -37,3 +37,5 @@ Les cinq qui se sont révoltés : [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [
 ## Source
 
 1471 b · גּוֹיִם
+
+Nature : peuple · lieu

@@ -35,3 +35,5 @@ Le pays : [[Galil|Gālīl]]. La ville qu'il vient de quitter : [[Kefar-Naḥum|K
 ## Source
 
 G3484 · Ναΐν
+
+Nature : lieu

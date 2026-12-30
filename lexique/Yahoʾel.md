@@ -52,3 +52,5 @@ Ce qu'il est : un **malʾākh**, un envoyé. Et le **shém**, pour ce que porter
 — · *(aucun témoin hébreu)*
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. Aucune forme hébraïque n'est attestée, et aucun numéro ne peut lui être attribué. יַהוֹאֵל est une restitution des savants, d'après le slavon *Iaoil*.
+
+Nature : messager

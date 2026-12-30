@@ -27,3 +27,5 @@ Des femmes de [[Midyan|Midyān]] avaient entraîné [[Yisraʾel|Yisřāʾél]] v
 ## Source
 
 7254 · רֶבַע
+
+Nature : personne

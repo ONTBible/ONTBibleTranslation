@@ -32,3 +32,5 @@ Son frère : [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]].
 ## Source
 
 2071 · זָבוּד
+
+Nature : personne

@@ -50,3 +50,5 @@ Trois autres personnes le portent.
 G1662 · Ἐλιακίμ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

@@ -26,3 +26,5 @@ Puis il lui rappelle leur passé : « *Souviens-toi : moi et toi, nous étions 
 ## Source
 
 920 · בִּדְקַר
+
+Nature : personne

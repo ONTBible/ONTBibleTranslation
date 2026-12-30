@@ -26,3 +26,5 @@ Dans *Esdras*, le cinquième homme du groupe qui ramène le peuple de [[Bavel|B�
 ## Source
 
 7480 · רְעֵלָיָה
+
+Nature : personne

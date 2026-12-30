@@ -36,3 +36,5 @@ Celui qui lui donne son nom : [[Filippos-tetrarque-de-l-Itouraia|Filippos]]. Cel
 
 G2542 · Καισάρεια
 G5376 · Φίλιππος
+
+Nature : lieu

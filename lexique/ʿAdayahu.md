@@ -33,3 +33,5 @@ Son fils : [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū]].
 — · עֲדָיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 5718 est le leur à toutes.
+
+Nature : personne

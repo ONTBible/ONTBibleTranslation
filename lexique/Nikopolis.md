@@ -35,3 +35,5 @@ Celui qu'on y attend : [[Titos]]. Ceux qu'on lui envoie : [[Artemas]] ou [[Tukhi
 ## Source
 
 G3533 · Νικόπολις
+
+Nature : lieu

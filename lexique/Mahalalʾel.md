@@ -58,3 +58,5 @@ Une autre personne le porte.
 G3121 · Μαλελεήλ
 
 Plusieurs personnes portent ce nom ; le numéro 4111 est le leur à toutes.
+
+Nature : personne

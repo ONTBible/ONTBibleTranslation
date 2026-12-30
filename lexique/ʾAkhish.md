@@ -53,3 +53,5 @@ Sa maison : [[Maʿokh|Māʿōkh]] son père.
 ## Source
 
 397 · אָכִישׁ
+
+Nature : personne

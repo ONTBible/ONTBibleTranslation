@@ -32,3 +32,5 @@ Ses frères : [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimra
 ## Source
 
 4091 · מְדָן
+
+Nature : personne · peuple

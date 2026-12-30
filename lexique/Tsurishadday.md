@@ -38,3 +38,5 @@ Son fils : [[Shelumiʾel|Shəlumīʾél]].
 ## Source
 
 6701 · צוּרִישַׁדָּי
+
+Nature : personne

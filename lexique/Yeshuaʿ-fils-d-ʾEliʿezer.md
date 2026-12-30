@@ -58,3 +58,5 @@ Huit autres personnes le portent.
 G2424 · Ἰησοῦς
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

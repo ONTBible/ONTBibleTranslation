@@ -44,3 +44,5 @@ Son **ʾīsh** : [[ʿAdriʾel|ʿAdřīʾél]].
 ## Source
 
 4764 · מֵרַב
+
+Nature : personne

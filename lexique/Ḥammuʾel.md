@@ -32,3 +32,5 @@ Son fils : [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]].
 ## Source
 
 2536 · חַמּוּאֵל
+
+Nature : personne

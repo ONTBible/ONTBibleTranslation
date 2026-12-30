@@ -33,3 +33,5 @@ Son fils : [[ʿOfrah|ʿOfřāh]].
 ## Source
 
 4587 · מְעוֹנֹתַי
+
+Nature : personne

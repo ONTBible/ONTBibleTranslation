@@ -34,3 +34,5 @@ Une autre personne le porte.
 — · יָרִיב
 
 Plusieurs personnes portent ce nom ; le numéro 3402 est le leur à toutes.
+
+Nature : personne

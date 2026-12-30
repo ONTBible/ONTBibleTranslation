@@ -50,3 +50,5 @@ Une autre personne le porte.
 — · אֲבִיגַיִל
 
 Plusieurs personnes portent ce nom ; le numéro 26 est le leur à toutes.
+
+Nature : personne

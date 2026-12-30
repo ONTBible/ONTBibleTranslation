@@ -35,3 +35,5 @@ Deux autres personnes le portent.
 — · אָטֵר
 
 Plusieurs personnes portent ce nom ; le numéro 333 est le leur à toutes.
+
+Nature : personne

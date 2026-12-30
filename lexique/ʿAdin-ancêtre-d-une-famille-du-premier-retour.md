@@ -37,3 +37,5 @@ Une autre personne le porte.
 — · עָדִין
 
 Plusieurs personnes portent ce nom ; le numéro 5720 est le leur à toutes.
+
+Nature : personne

@@ -57,3 +57,5 @@ Tsevoʾyim
 6636 · צְבֹיִים
 
 Le nom n'est écrit avec ses voyelles qu'une fois dans la *Genèse*, en 10:19 : וּצְבֹיִם. En 14:2 et 14:8, on n'en a que les consonnes, צביים. *Osée* 11:8 l'écrit avec un *ʾālèf* de plus : כִּצְבֹאיִם.
+
+Nature : lieu

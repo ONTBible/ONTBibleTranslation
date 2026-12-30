@@ -41,3 +41,5 @@ Ses frères : [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], [[Yashuv-fils-de-Yissakhar|
 — · פֻּוָּה
 
 Plusieurs personnes portent ce nom ; le numéro 6312 est le leur à toutes.
+
+Nature : personne

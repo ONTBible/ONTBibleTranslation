@@ -38,3 +38,5 @@ Une autre personne le porte.
 ## Source
 
 5738 · עֶדֶר
+
+Nature : personne

@@ -43,3 +43,5 @@ Son fils : [[Yeshaʿyahu|Yəshaʿyāhū]].
 ## Source
 
 531 · אָמוֹץ
+
+Nature : personne

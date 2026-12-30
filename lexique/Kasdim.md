@@ -59,3 +59,5 @@ L'autre nom donné trop tôt : [[ʿĂmāléqīm]], par le même procédé de nar
 
 3778 · כַּשְׂדִּים
 G5466 · Χαλδαῖος
+
+Nature : peuple

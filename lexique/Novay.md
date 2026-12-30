@@ -25,3 +25,5 @@ Son voisin s'appelle [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]], 
 ## Source
 
 5109 · נוֹבָי
+
+Nature : personne

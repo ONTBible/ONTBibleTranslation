@@ -29,3 +29,5 @@ Son fils : [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]].
 ## Source
 
 5802 · עַזְבּוּק
+
+Nature : personne

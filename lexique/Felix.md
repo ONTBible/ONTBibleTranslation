@@ -38,3 +38,5 @@ Sa **ʾishshāh** : [[Drousilla]].
 G5344 · Φῆλιξ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φῆλιξ.
+
+Nature : personne

@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · אַשְׂרִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 844 est le leur à toutes.
+
+Nature : personne

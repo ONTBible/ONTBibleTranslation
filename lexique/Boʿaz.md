@@ -68,3 +68,5 @@ Celle qui l'a mis en mouvement : [[Naʿomi|Noʿŏmī]].
 1162 · בֹּעַז
 G1003 · Βόες
 G1003 · Βόος
+
+Nature : personne

@@ -40,3 +40,5 @@ Le roi : [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]]. D'autres lieux au même nom : le
 — · רְחֹבוֹת הַנָּהָר
 
 Le numéro 7344 sert aussi à [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] et au puits de [[Reḥovot|Řəḥovōth]].
+
+Nature : lieu

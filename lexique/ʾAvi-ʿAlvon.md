@@ -28,3 +28,5 @@ L'autre liste donne, à la même place, « *ʾĂvīʾél l'[[Bet-ha-ʿAravah|ʿ
 ## Source
 
 45 · אֲבִי־עַלְבוֹן
+
+Nature : personne

@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · אֲחִי
 
 Plusieurs personnes portent ce nom ; le numéro 277 est le leur à toutes.
+
+Nature : personne

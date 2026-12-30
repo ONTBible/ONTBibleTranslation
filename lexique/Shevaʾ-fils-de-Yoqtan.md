@@ -44,3 +44,5 @@ Deux autres personnes le portent.
 — · שְׁבָא
 
 Plusieurs personnes portent ce nom ; le numéro 7614 est le leur à toutes.
+
+Nature : personne · peuple · lieu

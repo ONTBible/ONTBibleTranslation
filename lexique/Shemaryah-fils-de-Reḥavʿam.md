@@ -41,3 +41,5 @@ Deux autres personnes le portent.
 — · שְׁמַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8114 est le leur à toutes.
+
+Nature : personne

@@ -33,3 +33,5 @@ Les cinq rois se cachent dans une grotte, à [[Maqqedah|Maqqédāh]]. On roule d
 ## Source
 
 139 · אֲדֹנִי־צֶדֶק
+
+Nature : personne

@@ -49,3 +49,5 @@ Une autre personne le porte.
 — · מִקְלוֹת
 
 Plusieurs personnes portent ce nom ; le numéro 4732 est le leur à toutes.
+
+Nature : personne

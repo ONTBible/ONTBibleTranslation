@@ -63,3 +63,5 @@ Une autre personne le porte.
 G2984 · Λάμεχ
 
 Les dictionnaires donnent un seul numéro à ce nom, 3929, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.
+
+Nature : personne

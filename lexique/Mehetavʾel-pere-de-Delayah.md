@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · מְהֵיטַבְאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 4105 est le leur à toutes.
+
+Nature : personne

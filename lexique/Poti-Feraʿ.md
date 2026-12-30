@@ -36,3 +36,5 @@ Sa fille : [[ʾAsenat|ʾĀsənath]].
 ## Source
 
 6319 · פּוֹטִי־פֶרַע
+
+Nature : personne

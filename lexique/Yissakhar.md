@@ -59,3 +59,5 @@ Le mot de son verset le plus cité : **bīnāh**.
 G2466 · Ἰσσαχάρ
 
 Ce numéro vaut aussi pour l'homme, sept fois, et un portier de la maison d'ʿOved-ʾEdom (*1 Chroniques* 26:5) ; le texte hébreu y nomme la tribu bien plus souvent, trente-cinq fois.
+
+Nature : personne · peuple

@@ -32,3 +32,5 @@ Son frère : [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]].
 ## Source
 
 8091 · שָׁמָע
+
+Nature : personne

@@ -35,3 +35,5 @@ Une autre personne le porte.
 — · אֶלְזָבָד
 
 Plusieurs personnes portent ce nom ; le numéro 443 est le leur à toutes.
+
+Nature : personne

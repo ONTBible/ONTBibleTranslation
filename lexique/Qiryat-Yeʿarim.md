@@ -54,3 +54,5 @@ Ceux qui gardent le coffre : [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], [
 ## Source
 
 7157 · קִרְיַת יְעָרִים
+
+Nature : lieu

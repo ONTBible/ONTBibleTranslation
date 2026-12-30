@@ -24,3 +24,5 @@ Son nom vient tout de suite après celui de [[Filemon|Filēmōn]]. Elle était p
 G682 · Ἀπφία
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀπφία.
+
+Nature : personne

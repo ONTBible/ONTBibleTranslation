@@ -93,3 +93,5 @@ Yirmeyah
 G2408 · Ἰερεμίας
 
 Plusieurs personnes portent ce nom ; le numéro 3414 est le leur à toutes.
+
+Nature : personne

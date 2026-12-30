@@ -60,3 +60,5 @@ Une autre personne le porte.
 — · שָׁפָן
 
 Plusieurs personnes portent ce nom ; le numéro 8227 est le leur à toutes.
+
+Nature : personne

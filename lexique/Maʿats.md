@@ -32,3 +32,5 @@ Ses frères : [[Yamin-fils-de-Ram|Yāmīn]] et [[ʿEqer|ʿÉqèř]].
 ## Source
 
 4619 · מַעַץ
+
+Nature : personne

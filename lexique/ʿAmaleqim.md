@@ -54,3 +54,5 @@ Ceux qui les frappent : [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], 
 6003 · עֲמָלֵקִי
 
 On lit ce nom en *Genèse* 14:7.
+
+Nature : peuple

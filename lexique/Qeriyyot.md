@@ -40,3 +40,5 @@ L'homme dont le nom y ressemble : [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qə
 ## Source
 
 7152 · קְרִיּוֹת
+
+Nature : lieu

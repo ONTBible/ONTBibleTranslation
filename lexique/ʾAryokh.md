@@ -46,3 +46,5 @@ Une autre personne le porte.
 — · אַרְיוֹךְ
 
 Plusieurs personnes portent ce nom ; le numéro 746 est le leur à toutes.
+
+Nature : personne

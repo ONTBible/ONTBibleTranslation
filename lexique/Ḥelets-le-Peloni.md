@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · חֶלֶץ
 
 Plusieurs personnes portent ce nom ; le numéro 2503 est le leur à toutes.
+
+Nature : personne

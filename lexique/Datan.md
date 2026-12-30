@@ -42,3 +42,5 @@ Ses frères : [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] et [[Nemuʾel|Nəmūʾ
 ## Source
 
 1885 · דָּתָן
+
+Nature : personne

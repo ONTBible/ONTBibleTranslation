@@ -29,3 +29,5 @@ Ses frères : [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|Řəf�
 ## Source
 
 3181 · יַחְמַי
+
+Nature : personne

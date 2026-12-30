@@ -30,3 +30,5 @@ Ses frères : [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|
 ## Source
 
 3473 · יִשְׁפָּן
+
+Nature : personne

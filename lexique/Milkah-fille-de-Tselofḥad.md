@@ -45,3 +45,5 @@ Une autre personne le porte.
 — · מִלְכָּה
 
 Plusieurs personnes portent ce nom ; le numéro 4435 est le leur à toutes.
+
+Nature : personne

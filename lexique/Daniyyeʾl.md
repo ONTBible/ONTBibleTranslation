@@ -83,3 +83,5 @@ G1158 · Δανιήλ
 Plusieurs personnes portent ce nom ; le numéro 1840 est le leur à toutes.
 
 Les chapitres araméens écrivent le même nom, et les dictionnaires le rangent sous le numéro de l'araméen, `1841`.
+
+Nature : personne

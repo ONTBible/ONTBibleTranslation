@@ -41,3 +41,5 @@ Ses enfants : [[Gad-fils-de-Yaʿaqov|Gād]] et [[ʾAsher-fils-de-Yisraʾel|ʾĀs
 ## Source
 
 2153 · זִלְפָּה
+
+Nature : personne

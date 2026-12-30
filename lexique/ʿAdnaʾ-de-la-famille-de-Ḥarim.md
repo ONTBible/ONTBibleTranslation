@@ -33,3 +33,5 @@ Une autre personne le porte.
 — · עַדְנָא
 
 Plusieurs personnes portent ce nom ; le numéro 5733 est le leur à toutes.
+
+Nature : personne

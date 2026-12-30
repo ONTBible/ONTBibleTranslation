@@ -39,3 +39,5 @@ Ses gens : [[Barnabas]], [[Mnason|Mnasōn]]. Son gouverneur : [[Sergios-Paulos|S
 ## Source
 
 G2954 · Κύπρος
+
+Nature : lieu

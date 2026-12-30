@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · אֶלְיָסָף
 
 Plusieurs personnes portent ce nom ; le numéro 460 est le leur à toutes.
+
+Nature : personne

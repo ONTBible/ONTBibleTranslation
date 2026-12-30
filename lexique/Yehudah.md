@@ -73,3 +73,5 @@ G2449 · Ἰουδαία
 G2455 · Ἰούδας
 
 Ce numéro vaut aussi pour l'homme, le fils de Yaʿăqov. L'araméen de *Daniel* et d'*Esdras* écrit le pays יְהוּד, *Yəhūd*, sous son propre numéro, 3061.
+
+Nature : personne · peuple · lieu

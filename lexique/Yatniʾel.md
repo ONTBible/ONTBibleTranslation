@@ -29,3 +29,5 @@ Ses frères : [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-
 ## Source
 
 3496 · יַתְנִיאֵל
+
+Nature : personne

@@ -33,3 +33,5 @@ Il encercle ensuite [[Shomron|Shoməřōn]] (*2 Rois* 18:9). La ville tombe au b
 ## Source
 
 8022 · שַׁלְמַנְאֶסֶר
+
+Nature : personne

@@ -30,3 +30,5 @@ Son fils : [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]].
 ## Source
 
 3012 · יִגְדַּלְיָהוּ
+
+Nature : personne

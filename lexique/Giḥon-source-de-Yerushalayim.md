@@ -44,3 +44,5 @@ Le fleuve du jardin d'[[ʿEden|ʿÉdèn]] qui porte le même nom : [[Giḥon|Gī
 — · גִּחוֹן
 
 Le numéro 1521 sert aussi à [[Giḥon|Gīḥōn]], le fleuve.
+
+Nature : lieu

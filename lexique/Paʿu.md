@@ -30,3 +30,5 @@ Ceux qui y vivent : [[Hadad-mari-de-Mehetavʾel|Hădad]] et [[Mehetavʾel-fille-
 ## Source
 
 6464 · פָּעוּ
+
+Nature : lieu

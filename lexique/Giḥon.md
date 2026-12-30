@@ -45,3 +45,5 @@ Le pays qu'il entoure : [[Koush|Kūsh]].
 ## Source
 
 1521 · גִּיחוֹן
+
+Nature : lieu

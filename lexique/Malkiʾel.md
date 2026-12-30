@@ -38,3 +38,5 @@ Son fils : [[Birzayit|Biřzāyith]].
 ## Source
 
 4439 · מַלְכִּיאֵל
+
+Nature : personne

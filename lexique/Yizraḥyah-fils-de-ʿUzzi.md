@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · יִזְרַחְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 3156 est le leur à toutes.
+
+Nature : personne

@@ -38,3 +38,5 @@ La grande ville voisine : [[Dammeseq|Dammèsèq]].
 ## Source
 
 2327 · חוֹבָה
+
+Nature : lieu

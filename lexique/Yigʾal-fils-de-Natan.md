@@ -38,3 +38,5 @@ Deux autres personnes le portent.
 — · יִגְאָל
 
 Plusieurs personnes portent ce nom ; le numéro 3008 est le leur à toutes.
+
+Nature : personne

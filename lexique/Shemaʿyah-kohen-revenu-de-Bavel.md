@@ -64,3 +64,5 @@ Du retour à cette fête, deux générations ont passé. Il y a donc sans doute 
 — · שְׁמַעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8098 est le leur à toutes.
+
+Nature : personne

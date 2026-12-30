@@ -63,3 +63,5 @@ Cinq autres personnes le portent.
 G3481 · Ναθάμ
 
 Plusieurs personnes portent ce nom ; le numéro 5416 est le leur à toutes.
+
+Nature : personne

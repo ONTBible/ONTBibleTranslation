@@ -45,3 +45,5 @@ Ses enfants : [[Ḥatat|Ḥăthath]] et [[Meʿonotay|Məʿōnothay]].
 ## Source
 
 6274 · עׇתְנִיאֵל
+
+Nature : personne

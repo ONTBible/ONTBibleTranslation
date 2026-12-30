@@ -39,3 +39,5 @@ Ses enfants : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéf
 ## Source
 
 806 · אַשְׁחוּר
+
+Nature : personne

@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · שְׂגוּב
 
 Plusieurs personnes portent ce nom ; le numéro 7687 est le leur à toutes.
+
+Nature : personne

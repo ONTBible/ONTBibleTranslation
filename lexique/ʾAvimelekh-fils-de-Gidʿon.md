@@ -57,3 +57,5 @@ Une autre personne le porte.
 — · אֲבִימֶלֶךְ
 
 Plusieurs personnes portent ce nom ; le numéro 40 est le leur à toutes.
+
+Nature : personne

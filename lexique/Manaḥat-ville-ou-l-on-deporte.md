@@ -34,3 +34,5 @@ La ville qu'ils quittent : [[Gevaʿ|Gèvaʿ]]. Une personne qui porte le même n
 — · מָנָחַת
 
 Le numéro 4506 sert aussi à une personne.
+
+Nature : lieu

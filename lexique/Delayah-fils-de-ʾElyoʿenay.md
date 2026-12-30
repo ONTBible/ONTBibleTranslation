@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · דְּלָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 1806 est le leur à toutes.
+
+Nature : personne

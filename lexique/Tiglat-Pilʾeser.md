@@ -40,3 +40,5 @@ Tiglath Pilʾèsèř accepte. Il prend [[Dammeseq|Dammèsèq]] et tue son **mèl
 ## Source
 
 8407 · תִּגְלַת פִּלְאֶסֶר
+
+Nature : personne

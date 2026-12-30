@@ -53,3 +53,5 @@ Une autre personne le porte.
 Plusieurs personnes portent ce nom ; le numéro 464 est le leur à toutes.
 
 Le fils d'ʿÉsāw y paraît neuf fois, l'ami d'ʾIyyōv six.
+
+Nature : personne

@@ -29,3 +29,5 @@ La tribu : [[Naftali|Naftālī]]. Un autre nom fait avec le même mot : [[Migdal
 ## Source
 
 4027 · מִגְדַּל־אֵל
+
+Nature : lieu

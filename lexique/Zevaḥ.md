@@ -38,3 +38,5 @@ Le butin montre leur richesse : des anneaux d'or, des pendants, des vêtements d
 ## Source
 
 2078 · זֶבַח
+
+Nature : personne

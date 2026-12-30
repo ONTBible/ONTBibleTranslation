@@ -31,3 +31,5 @@ Une autre personne le porte.
 ## Source
 
 4338 · מֵישַׁע
+
+Nature : personne

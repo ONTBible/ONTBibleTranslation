@@ -40,3 +40,5 @@ Ceux qui les combattent : [[ʿUzziyyahu|ʿUzziyyāhū]] et [[Shimʿon-fils-de-Ya
 ## Source
 
 4586 · מְעוּנִים
+
+Nature : peuple

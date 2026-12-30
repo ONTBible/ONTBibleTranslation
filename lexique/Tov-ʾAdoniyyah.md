@@ -27,3 +27,5 @@ Certains se demandent donc si un copiste n'a pas écrit deux fois les mêmes nom
 ## Source
 
 2899 · טוֹב אֲדֹנִיָּה
+
+Nature : personne

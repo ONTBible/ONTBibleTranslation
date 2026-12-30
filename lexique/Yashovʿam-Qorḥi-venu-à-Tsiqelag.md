@@ -37,3 +37,5 @@ Une autre personne le porte.
 — · יָשׇׁבְעָם
 
 Plusieurs personnes portent ce nom ; le numéro 3434 est le leur à toutes.
+
+Nature : personne

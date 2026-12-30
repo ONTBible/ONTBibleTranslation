@@ -55,3 +55,5 @@ Sa maison : [[Reḥov-pere-de-Hadadʿezer|Řəḥov]] son père.
 ## Source
 
 1909 · הֲדַדְעֶזֶר
+
+Nature : personne

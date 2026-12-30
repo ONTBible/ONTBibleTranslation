@@ -49,3 +49,5 @@ Un autre homme porte ce nom : [[Gog|Gōg]], de la famille de [[Reʾuven|Řəʾū
 
 1463 · גּוֹג
 G1136 · Γώγ
+
+Nature : personne

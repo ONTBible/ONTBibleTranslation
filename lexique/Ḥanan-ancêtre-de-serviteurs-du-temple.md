@@ -40,3 +40,5 @@ Neuf autres personnes le portent.
 — · חָנָן
 
 Plusieurs personnes portent ce nom ; le numéro 2605 est le leur à toutes.
+
+Nature : personne

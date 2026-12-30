@@ -29,3 +29,5 @@ Son fils : [[Qemuʾel-fils-de-Shiftan|Qəmūʾél]].
 ## Source
 
 8204 · שִׁפְטָן
+
+Nature : personne

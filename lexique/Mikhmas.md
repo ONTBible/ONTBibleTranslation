@@ -44,3 +44,5 @@ Ceux du récit : [[Yehonatan|Yōnāthān]], [[Shaʾul-fils-de-Qish|Shāʾūl]], 
 ## Source
 
 4363 · מִכְמָשׂ
+
+Nature : lieu

@@ -46,3 +46,5 @@ Deux autres personnes le portent.
 — · קְמוּאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 7055 est le leur à toutes.
+
+Nature : personne

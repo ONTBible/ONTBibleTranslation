@@ -89,3 +89,5 @@ G3604 · Ὀζίας
 Plusieurs personnes portent ce nom ; le numéro 5818 est le leur à toutes.
 
 Le même numéro porte aussi la forme courte *ʿUzziyyāh* (עֻזִּיָּה), et il désigne d'autres hommes de ce nom dans les listes. Son autre nom, *ʿĂzařyāh*, a son propre numéro, 5838, que partagent plus de vingt hommes.
+
+Nature : personne

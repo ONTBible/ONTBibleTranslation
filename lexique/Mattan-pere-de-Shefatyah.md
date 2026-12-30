@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · מַתָּן
 
 Plusieurs personnes portent ce nom ; le numéro 4977 est le leur à toutes.
+
+Nature : personne

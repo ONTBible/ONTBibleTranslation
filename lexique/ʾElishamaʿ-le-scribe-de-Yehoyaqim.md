@@ -45,3 +45,5 @@ Cinq autres personnes le portent.
 — · אֱלִישָׁמָע
 
 Plusieurs personnes portent ce nom ; le numéro 476 est le leur à toutes.
+
+Nature : personne

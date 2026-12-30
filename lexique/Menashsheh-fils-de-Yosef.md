@@ -59,3 +59,5 @@ Trois autres personnes le portent.
 — · מְנַשֶּׁה
 
 Les dictionnaires rangent ce nom sous le numéro 4519, celui de la tribu, Mənashshèh : sur cent quarante-six emplois, la tribu et son pays en portent près des deux tiers, l'homme lui-même environ un sixième.
+
+Nature : personne

@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · מִיָּמִן
 
 Plusieurs personnes portent ce nom ; le numéro 4326 est le leur à toutes.
+
+Nature : personne

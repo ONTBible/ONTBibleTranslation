@@ -54,3 +54,5 @@ G923 · Βαρσαββᾶς
 G2459 · Ἰοῦστος
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

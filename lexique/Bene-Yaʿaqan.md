@@ -32,3 +32,5 @@ L'endroit n'est pas retrouvé.
 ## Source
 
 1142 · בְּנֵי יַעֲקָן
+
+Nature : peuple · lieu

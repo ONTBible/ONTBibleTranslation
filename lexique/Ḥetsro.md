@@ -27,3 +27,5 @@ Pour une fois, les deux listes d'hommes forts de [[Dawid|Dāwid]] sont d'accord�
 ## Source
 
 2695 · חֶצְרוֹ
+
+Nature : personne

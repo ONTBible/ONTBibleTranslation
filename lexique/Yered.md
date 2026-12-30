@@ -65,3 +65,5 @@ Une autre personne le porte.
 G2391 · Ἰάρετ
 
 Plusieurs personnes portent ce nom ; le numéro 3382 est le leur à toutes.
+
+Nature : personne

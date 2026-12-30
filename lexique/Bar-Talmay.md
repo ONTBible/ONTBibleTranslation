@@ -41,3 +41,5 @@ G918 · Βαρθολομαῖος
 Langue : araméen
 
 Les lettres hébraïques données ici écrivent le nom araméen qui se tient derrière.
+
+Nature : personne

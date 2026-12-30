@@ -46,3 +46,5 @@ Celui qui s'y lève : [[Aineas]]. Celui qui y passe : [[Kefaʾ|Kéfāʾ]]. Les v
 
 3850 · לֹד
 G3069 · Λύδδα
+
+Nature : lieu

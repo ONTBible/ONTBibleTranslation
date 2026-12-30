@@ -37,3 +37,5 @@ Le même désert : [[Shur|Shūř]]. L'étape qui suit la mer : [[Marah|Māřāh]
 ## Source
 
 864 · אֵתָם
+
+Nature : lieu

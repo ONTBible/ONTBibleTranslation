@@ -38,3 +38,5 @@ Celui qui s'y cache : [[Shimshon|Shimshōn]]. Celui qui la fortifie : [[Reḥav�
 ## Source
 
 5862 · עֵיטָם
+
+Nature : lieu

@@ -25,3 +25,5 @@ Tout réussit à ce jeune esclave, et son maître le voit. Il lui confie sa mais
 ## Source
 
 6318 · פּוֹטִיפַר
+
+Nature : personne

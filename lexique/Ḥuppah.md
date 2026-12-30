@@ -26,3 +26,5 @@ Ce beau nom est celui d'un **kohén**, un homme qui sert à l'autel. Le sort ouv
 ## Source
 
 2647 · חֻפָּה
+
+Nature : personne

@@ -42,3 +42,5 @@ Dix autres personnes le portent.
 — · יוֹזָבָד
 
 Plusieurs personnes portent ce nom ; le numéro 3107 est le leur à toutes.
+
+Nature : personne

@@ -36,3 +36,5 @@ Deux autres personnes le portent.
 — · בִּגְוַי
 
 Plusieurs personnes portent ce nom ; le numéro 902 est le leur à toutes.
+
+Nature : personne

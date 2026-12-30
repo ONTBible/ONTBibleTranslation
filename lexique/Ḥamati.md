@@ -37,3 +37,5 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥam|Ḥām]] son grand-père ;
 ## Source
 
 2577 · הַחֲמָתִי
+
+Nature : peuple

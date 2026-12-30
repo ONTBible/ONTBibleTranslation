@@ -42,3 +42,5 @@ Trois autres personnes le portent.
 — · יְדִיעֲאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3043 est le leur à toutes.
+
+Nature : personne

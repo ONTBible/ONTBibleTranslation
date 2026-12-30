@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · שְׁכַנְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 7935 est le leur à toutes.
+
+Nature : personne

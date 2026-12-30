@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · עֻזִּיָּהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 5818 est le leur à toutes.
+
+Nature : personne

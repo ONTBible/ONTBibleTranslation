@@ -27,3 +27,5 @@ On ne sait pas de quel côté il était. Il a pu mourir en défendant le **mèl�
 ## Source
 
 745 · אַרְיֵה
+
+Nature : personne

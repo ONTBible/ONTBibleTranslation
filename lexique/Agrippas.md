@@ -45,3 +45,5 @@ Le roi se lève, et tout le monde avec lui. À l'écart, ils se disent que cet h
 G67 · Ἀγρίππας
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀγρίππας.
+
+Nature : personne

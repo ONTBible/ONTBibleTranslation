@@ -35,3 +35,5 @@ Deux autres personnes le portent.
 — · בַּרְזִלַּי
 
 Plusieurs personnes portent ce nom ; le numéro 1271 est le leur à toutes.
+
+Nature : personne

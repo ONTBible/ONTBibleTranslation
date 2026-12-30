@@ -81,3 +81,5 @@ Trois autres personnes le portent.
 G2879 · Κόρε
 
 Plusieurs personnes portent ce nom ; le numéro 7141 est le leur à toutes.
+
+Nature : personne

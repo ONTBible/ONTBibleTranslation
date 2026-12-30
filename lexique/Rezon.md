@@ -31,3 +31,5 @@ Sa maison : [[ʾElyadaʿ-pere-de-Rezon|ʾÈlyādāʿ]] son père.
 ## Source
 
 7331 · רְזוֹן
+
+Nature : personne

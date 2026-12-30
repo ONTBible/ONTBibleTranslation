@@ -37,3 +37,5 @@ Six autres personnes le portent.
 — · יוֹנָתָן
 
 Plusieurs personnes portent ce nom ; le numéro 3129 est le leur à toutes.
+
+Nature : personne

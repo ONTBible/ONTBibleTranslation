@@ -43,3 +43,5 @@ Une autre personne le porte.
 — · אַיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 345 est le leur à toutes.
+
+Nature : personne

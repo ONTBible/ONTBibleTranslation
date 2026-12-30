@@ -76,3 +76,5 @@ Ses haltes : [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Shekhem|Shəkhèm]].
 
 3290 · יַעֲקֹב
 G2384 · Ἰακώβ
+
+Nature : personne

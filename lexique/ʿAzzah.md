@@ -56,3 +56,5 @@ Ceux qui l'ont habitée : le [[Kenaʿani|Kənaʿănī]], puis les [[Pelishtim|P�
 
 5804 · עַזָּה
 G1048 · Γάζα
+
+Nature : lieu

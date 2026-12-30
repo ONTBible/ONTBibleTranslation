@@ -31,3 +31,5 @@ La muraille est finie, sauf les portes. Gèshèm et [[Sanvallat]] proposent à [
 ## Source
 
 1654 · גֶּשֶׁם
+
+Nature : personne

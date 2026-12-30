@@ -31,3 +31,5 @@ Son fils : [[Palti-fils-de-Rafuʾ|Paltī]].
 ## Source
 
 7505 · רָפוּא
+
+Nature : personne

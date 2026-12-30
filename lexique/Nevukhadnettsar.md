@@ -58,3 +58,5 @@ Nevukhadneʾttsar · Nevukhadreʾttsar · Nevukhadnetsar
 ## Source
 
 5019 + 5020 · נְבוּכַדְנֶאצַּר
+
+Nature : personne

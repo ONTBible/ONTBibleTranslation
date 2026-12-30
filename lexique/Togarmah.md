@@ -41,3 +41,5 @@ Où le corpus le reprend : *Yəḥèzqéʾl* 27 pour le marché, 38 pour l'armé
 8425 · תֹּגַרְמָה
 
 On lit ce nom en *Genèse* 10:3.
+
+Nature : personne · peuple

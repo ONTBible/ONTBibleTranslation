@@ -50,3 +50,5 @@ Des années plus tard, on apprend que Sanvallat avait un gendre dans la ville. C
 ## Source
 
 5571 · סַנְבַלַּט
+
+Nature : personne

@@ -44,3 +44,5 @@ Quatre autres personnes le portent.
 — · עֵבֶר
 
 Plusieurs personnes portent ce nom ; le numéro 5677 est le leur à toutes.
+
+Nature : personne

@@ -32,3 +32,5 @@ Ses frères et sœurs : [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], [[ʿIru|ʿĪ
 ## Source
 
 5277 · נָעַם
+
+Nature : personne

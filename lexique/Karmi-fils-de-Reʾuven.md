@@ -46,3 +46,5 @@ Une autre personne le porte.
 — · כַּרְמִי
 
 Plusieurs personnes portent ce nom ; le numéro 3756 est le leur à toutes.
+
+Nature : personne

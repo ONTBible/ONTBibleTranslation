@@ -32,3 +32,5 @@ Sa maison : [[Hāřān]] son père, [[Lōt]] et [[Milkāh]] son frère et sa sœ
 ## Source
 
 3252 · יִסְכָּה
+
+Nature : personne

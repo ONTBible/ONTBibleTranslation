@@ -27,3 +27,5 @@ Elle lui déconseille le vin. Un roi qui boit oublie la loi et fausse le droit d
 ## Source
 
 3927 · לְמוּאֵל
+
+Nature : personne

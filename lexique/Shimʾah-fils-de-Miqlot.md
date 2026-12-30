@@ -30,3 +30,5 @@ Sa maison : [[Miqlot-pere-de-Shimʾah|Miqlōth]] son père.
 ## Source
 
 8039 · שִׁמְאָה
+
+Nature : personne

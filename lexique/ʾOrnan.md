@@ -53,3 +53,5 @@ C'est son fils [[Shelomoh|Shəlomoh]] qui la construit, « *sur l'aire d'ʾOřn
 ## Source
 
 771 · אׇרְנָן
+
+Nature : personne

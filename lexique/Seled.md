@@ -31,3 +31,5 @@ Son frère : [[ʾAppayim|ʾAppāyim]].
 ## Source
 
 5540 · סֶלֶד
+
+Nature : personne

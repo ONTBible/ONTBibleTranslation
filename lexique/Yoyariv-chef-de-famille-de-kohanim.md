@@ -45,3 +45,5 @@ Deux autres personnes le portent.
 — · יוֹיָרִיב
 
 Plusieurs personnes portent ce nom ; le numéro 3114 est le leur à toutes.
+
+Nature : personne

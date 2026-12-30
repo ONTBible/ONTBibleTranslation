@@ -34,3 +34,5 @@ Une autre personne le porte.
 — · אֲדֹנִיָּהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 138 est le leur à toutes.
+
+Nature : personne

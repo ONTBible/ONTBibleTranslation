@@ -45,3 +45,5 @@ La racine : **qāhāl**. Ce qu'il cherche : **ḥokhmāh**, **daʿath**. Celui q
 ## Source
 
 6953 · קֹהֶלֶת
+
+Nature : personne

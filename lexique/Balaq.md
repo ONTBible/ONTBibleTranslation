@@ -61,3 +61,5 @@ Le sommet partagé : [[Nevo|Nəvō]].
 
 1111 · בָּלָק
 G904 · Βαλάκ
+
+Nature : personne

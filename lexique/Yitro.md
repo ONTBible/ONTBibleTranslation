@@ -81,3 +81,5 @@ L'autre **kohén** venu d'ailleurs : [[Malkī-Tsèdèq]]. Sa descendance : les [
 3503 · יִתְרוֹ
 
 Les dictionnaires comptent sous un autre numéro (3500) la forme *Yèthèř* d'*Exode* 4:18, avec les autres hommes nommés Yèthèř.
+
+Nature : personne

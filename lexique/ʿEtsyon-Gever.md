@@ -45,3 +45,5 @@ La ville voisine : [[ʾElat|ʾÉlath]]. Là où vont les bateaux : [[ʾOfir|ʾŌ
 ## Source
 
 6100 · עֶצְיוֹן גֶּבֶר
+
+Nature : lieu

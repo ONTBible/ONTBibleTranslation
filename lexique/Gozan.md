@@ -36,3 +36,5 @@ Un chef emmené en exil : [[Beʾerah|Bəʾéřāh]]. Le dernier **mèlèkh** de 
 ## Source
 
 1470 · גּוֹזָן
+
+Nature : lieu

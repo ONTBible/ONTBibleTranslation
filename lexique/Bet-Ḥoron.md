@@ -43,3 +43,5 @@ Ce sont deux villages arabes, Beit Ur el-Foqa, « la haute », et Beit Ur et-T
 ## Source
 
 1032 · בֵּית חוֹרֹן
+
+Nature : lieu

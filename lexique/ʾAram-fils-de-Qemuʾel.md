@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · אֲרָם
 
 Plusieurs personnes portent ce nom ; le numéro 758 est le leur à toutes.
+
+Nature : personne

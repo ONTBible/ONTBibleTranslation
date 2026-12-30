@@ -30,3 +30,5 @@ On ne sait pas où il se trouvait, seulement que c'est à l'orient du [[Yarden|Y
 ## Source
 
 2431 · חֵילָם
+
+Nature : lieu

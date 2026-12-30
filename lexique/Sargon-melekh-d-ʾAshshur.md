@@ -33,3 +33,5 @@ Le livre des *Rois* raconte aussi la fin de [[Shomron|Shoməřōn]], mais il dit
 ## Source
 
 5623 · סַרְגוֹן
+
+Nature : personne

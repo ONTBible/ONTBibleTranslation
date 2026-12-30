@@ -50,3 +50,5 @@ Bat-Sheva
 ## Source
 
 1339 · בַּת־שֶׁבַע
+
+Nature : personne

@@ -40,3 +40,5 @@ Les deux rois : [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] et [[ʾAḥʾav|ʾA�
 ## Source
 
 663 · אֲפֵק
+
+Nature : lieu

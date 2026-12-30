@@ -42,3 +42,5 @@ L'homme au même nom : [[Bilʿam|Bilʿām]]. Là où meurt le roi blessé : [[Me
 1109 b · בִּלְעָם
 
 Le numéro 1109 a est celui de l'homme, [[Bilʿam|Bilʿām]]. Sous la forme *Yivləʿām*, la ville porte le numéro 2991.
+
+Nature : lieu

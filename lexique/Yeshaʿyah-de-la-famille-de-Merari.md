@@ -38,3 +38,5 @@ Trois autres personnes le portent.
 — · יְשַׁעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 3470 est le leur à toutes.
+
+Nature : personne

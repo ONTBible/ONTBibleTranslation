@@ -30,3 +30,5 @@ Sa maison : [[Kol-Ḥozeh-pere-de-Shallun|Kol-Ḥozèh]] son père.
 ## Source
 
 7968 · שַׁלּוּן
+
+Nature : personne

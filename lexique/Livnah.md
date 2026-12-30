@@ -39,3 +39,5 @@ Un autre Livnāh est une étape du désert (*Nombres* 33:20-21).
 ## Source
 
 3841 · לִבְנָה
+
+Nature : lieu

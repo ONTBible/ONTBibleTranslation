@@ -35,3 +35,5 @@ Ses enfants : [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-
 ## Source
 
 1332 · בִּתְיָה
+
+Nature : personne

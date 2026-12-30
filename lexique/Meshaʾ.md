@@ -39,3 +39,5 @@ L'autre borne : [[Sefar|Səfāř]]. Ceux qui habitent entre les deux : les fils 
 ## Source
 
 4852 · מֵשָׁא
+
+Nature : lieu

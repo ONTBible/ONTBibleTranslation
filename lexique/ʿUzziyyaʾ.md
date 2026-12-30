@@ -27,3 +27,5 @@ Et de cette ville sort un homme dont le nom dit que Yāh est sa force. Il se bat
 ## Source
 
 5814 · עֻזִּיָּא
+
+Nature : personne

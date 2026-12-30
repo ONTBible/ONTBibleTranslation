@@ -89,3 +89,5 @@ Une autre personne le porte.
 G2268 · Ἠσαΐας
 
 Plusieurs personnes portent ce nom ; le numéro 3470 est le leur à toutes.
+
+Nature : personne

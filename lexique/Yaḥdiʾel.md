@@ -25,3 +25,5 @@ La suite est moins joyeuse que son nom. La demi-tribu est emmenée en exil par [
 ## Source
 
 3164 · יַחְדִּיאֵל
+
+Nature : personne

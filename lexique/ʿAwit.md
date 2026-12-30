@@ -31,3 +31,5 @@ La ville était sans doute en [[ʾEdom|ʾĔdōm]]. On ne sait pas où.
 ## Source
 
 5762 · עֲוִית
+
+Nature : lieu

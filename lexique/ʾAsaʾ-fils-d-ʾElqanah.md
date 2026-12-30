@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · אָסָא
 
 Plusieurs personnes portent ce nom ; le numéro 609 est le leur à toutes.
+
+Nature : personne

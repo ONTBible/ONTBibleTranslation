@@ -40,3 +40,5 @@ Trois autres personnes le portent.
 — · חוּר
 
 Plusieurs personnes portent ce nom ; le numéro 2354 est le leur à toutes.
+
+Nature : personne

@@ -31,3 +31,5 @@ Ses frères : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] et [[Ḥanniʾel-fils-de-S
 ## Source
 
 7525 · רִצְיָא
+
+Nature : personne

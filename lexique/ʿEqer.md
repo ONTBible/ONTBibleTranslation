@@ -33,3 +33,5 @@ Ses frères : [[Maʿats]] et [[Yamin-fils-de-Ram|Yāmīn]].
 ## Source
 
 6134 · עֵקֶר
+
+Nature : personne

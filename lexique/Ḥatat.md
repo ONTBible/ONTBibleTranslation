@@ -31,3 +31,5 @@ Son frère : [[Meʿonotay|Məʿōnothay]].
 ## Source
 
 2867 · חֲתַת
+
+Nature : personne

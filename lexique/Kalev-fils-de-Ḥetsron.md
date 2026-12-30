@@ -66,3 +66,5 @@ Une autre personne le porte.
 — · כָּלֵב
 
 Plusieurs personnes portent ce nom ; le numéro 3612 est le leur à toutes.
+
+Nature : personne

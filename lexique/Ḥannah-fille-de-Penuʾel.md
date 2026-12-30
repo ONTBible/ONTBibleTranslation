@@ -51,3 +51,5 @@ Une autre personne le porte.
 G451 · Ἅννα
 
 Elle ne nous vient que du grec de Lūqās, Ἅννα. Le nom hébreu porte le numéro 2584, celui de Ḥannāh mère de Shəmūʾél, la seule que le texte hébreu nomme.
+
+Nature : personne

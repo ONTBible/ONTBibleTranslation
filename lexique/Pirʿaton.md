@@ -40,3 +40,5 @@ Ses hommes : [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], [[Hillel|Hillél]] et [[Benaya
 6552 · פִּרְעָתוֹן
 
 Le nom de l'habitant, *Piřʿāthōnī*, a son propre numéro : 6553.
+
+Nature : lieu

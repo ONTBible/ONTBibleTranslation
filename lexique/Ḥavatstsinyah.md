@@ -34,3 +34,5 @@ Son fils : [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]].
 ## Source
 
 2262 · חֲבַצִּנְיָה
+
+Nature : personne

@@ -52,3 +52,5 @@ Cinq autres personnes le portent.
 — · יִשְׁמָעֵאל
 
 Plusieurs personnes portent ce nom ; le numéro 3458 est le leur à toutes.
+
+Nature : personne

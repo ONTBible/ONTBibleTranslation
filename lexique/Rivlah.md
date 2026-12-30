@@ -45,3 +45,5 @@ Les rois amenés : [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], [[Tsi
 ## Source
 
 7247 · רִבְלָה
+
+Nature : lieu

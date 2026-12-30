@@ -64,3 +64,5 @@ Trois autres personnes le portent.
 — · אָסָף
 
 Plusieurs personnes portent ce nom ; le numéro 623 est le leur à toutes.
+
+Nature : personne

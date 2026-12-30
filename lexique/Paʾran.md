@@ -45,3 +45,5 @@ Qui l'habite : [[Yishmāʿéʾl]], avec [[Hāgāř]] sa mère.
 ## Source
 
 364 · פָּארָן
+
+Nature : lieu

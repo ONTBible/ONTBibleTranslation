@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · נוֹעַדְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 5129 est le leur à toutes.
+
+Nature : personne

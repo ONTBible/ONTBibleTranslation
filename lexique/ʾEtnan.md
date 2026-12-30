@@ -31,3 +31,5 @@ Ses frères : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéf
 ## Source
 
 869 · אֶתְנַן
+
+Nature : personne

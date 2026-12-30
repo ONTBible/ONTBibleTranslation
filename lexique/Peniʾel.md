@@ -50,3 +50,5 @@ Même nom, autre porteur : [[Penuʾel|Pənūʾél]], le père de [[Ḥannah-fill
 ## Source
 
 6439 · פְּנִיאֵל
+
+Nature : lieu

@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · אֶלְיְהוֹעֵינַי
 
 Plusieurs personnes portent ce nom ; le numéro 454 est le leur à toutes.
+
+Nature : personne

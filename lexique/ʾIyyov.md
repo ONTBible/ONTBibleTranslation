@@ -68,3 +68,5 @@ Ce que son livre touche : **ha-sātān**, la **yiřʾāh**, la **tsədāqāh**.
 
 347 · אִיּוֹב
 G2492 · Ἰώβ
+
+Nature : personne

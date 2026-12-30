@@ -24,3 +24,5 @@ Un verset de trois mots, et ce sont trois noms : [[Benayah-de-la-seconde-famille
 ## Source
 
 912 · בֵּדְיָה
+
+Nature : personne

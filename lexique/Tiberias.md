@@ -46,3 +46,5 @@ L'empereur : [[Tiberios]]. Le fondateur : [[Herodes-le-tetrarque-de-Galil|Hērō
 G5085 · Τιβεριάς
 
 La ville est trop récente pour les livres de la Bible hébraïque : aucun ne la nomme.
+
+Nature : lieu

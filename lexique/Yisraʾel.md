@@ -112,3 +112,5 @@ Les noms de même forme : [[Yishmāʿéʾl]] et [[Yeḥezqeʾl|Yəḥèzqéʾl]]
 G2474 · Ἰσραήλ
 
 L'araméen d'*Esdras* l'écrit de même, sous son propre numéro, 3479.
+
+Nature : personne · peuple · lieu

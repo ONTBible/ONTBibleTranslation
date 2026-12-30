@@ -49,3 +49,5 @@ Ses frères et sœurs : [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾ
 ## Source
 
 378 · אִישׁ־בֹּשֶׁת
+
+Nature : personne

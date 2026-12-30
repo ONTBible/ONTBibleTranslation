@@ -51,3 +51,5 @@ Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] monte de [[Bavel|Bāvèl]] à [[Y
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

@@ -54,3 +54,5 @@ Neuf autres personnes le portent.
 G2501 · Ἰωσήφ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

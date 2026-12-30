@@ -44,3 +44,5 @@ Son fils : [[Peqaḥ|Pèqaḥ]].
 ## Source
 
 7425 · רְמַלְיָהוּ
+
+Nature : personne

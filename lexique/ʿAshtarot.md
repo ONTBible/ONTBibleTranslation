@@ -45,3 +45,5 @@ Son roi : [[ʿŌg]] ; sa ville jumelle : [[ʾÈdřèʿī]] ; sa région : [[Bās
 6252 · עַשְׁתָּרוֹת
 
 Le même numéro porte la ville et le pluriel de la déesse (*Juges* 2:13 ; 10:6 ; *1 Samuel* 7:3-4 ; 12:10 ; 31:10). L'homme d'ʿAshtāřōth, *hā-ʿĂshtəřāthī*, porte le sien, 6254.
+
+Nature : lieu

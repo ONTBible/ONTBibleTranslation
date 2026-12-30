@@ -27,3 +27,5 @@ La tribu de [[Gad-fils-de-Yaʿaqov|Gād]] a de bons pâturages, à l'orient du [
 ## Source
 
 4925 · מִשְׁמַנָּה
+
+Nature : personne

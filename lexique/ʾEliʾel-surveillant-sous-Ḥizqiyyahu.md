@@ -38,3 +38,5 @@ Sept autres personnes le portent.
 — · אֱלִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 447 est le leur à toutes.
+
+Nature : personne

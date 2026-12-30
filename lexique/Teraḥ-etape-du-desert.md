@@ -31,3 +31,5 @@ L'arrêt d'avant : [[Taḥat-etape-du-desert|Taḥath]]. L'homme au même nom : 
 — · תָּרַח
 
 Le numéro 8646 sert aussi à [[Teraḥ|Tèřaḥ]], le père d'[[ʾAvraham|ʾAvřāhām]].
+
+Nature : lieu

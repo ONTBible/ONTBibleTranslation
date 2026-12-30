@@ -37,3 +37,5 @@ L'étape d'avant : [[Punon|Pūnon]]. Le pays que l'on contourne : [[ʾEdom|ʾĔd
 ## Source
 
 88 · אֹבֹת
+
+Nature : lieu

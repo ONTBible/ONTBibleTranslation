@@ -47,3 +47,5 @@ L'homme nommé : [[Geshem|Gèshèm]]. Le roi aux béliers : [[Yehoshafat|Yəhōs
 
 6163 · עַרְבִי
 G688 · Ἀραβία
+
+Nature : peuple

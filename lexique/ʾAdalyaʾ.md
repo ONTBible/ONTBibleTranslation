@@ -30,3 +30,5 @@ Ses frères : [[Parshandataʾ|Pařshandāthāʾ]], [[Dalfon|Dalfōn]], [[ʾAspat
 ## Source
 
 118 · אֲדַלְיָא
+
+Nature : personne

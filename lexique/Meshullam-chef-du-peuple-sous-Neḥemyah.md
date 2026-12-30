@@ -56,3 +56,5 @@ Deux hommes de ce nom ont travaillé à la muraille : [[Meshullam-fils-de-Berekh
 — · מְשֻׁלָּם
 
 Plusieurs personnes portent ce nom ; le numéro 4918 est le leur à toutes.
+
+Nature : personne

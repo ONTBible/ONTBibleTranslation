@@ -34,3 +34,5 @@ Ses sœurs : [[Yemimah|Yəmīmāh]] et [[Qeren-Happukh|Qèřèn Happūkh]].
 ## Source
 
 7103 · קְצִיעָה
+
+Nature : personne

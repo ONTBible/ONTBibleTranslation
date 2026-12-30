@@ -43,3 +43,5 @@ La tribu de cette côte : [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Les autres p
 
 5910 · עַכּוֹ
 G4424 · Πτολεμαΐς
+
+Nature : lieu

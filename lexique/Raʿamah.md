@@ -38,3 +38,5 @@ Ses fils : [[Shevaʾ|Shəvāʾ]] et [[Dedan|Dədān]].
 ## Source
 
 7484 · רַעְמָה
+
+Nature : personne · peuple

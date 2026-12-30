@@ -65,3 +65,5 @@ Ce que son **shém** touche : **ʾÉl Řŏʾī** qu'elle nomme, le **malʾākh**
 
 1904 · הָגָר
 G28 · Ἁγάρ
+
+Nature : personne

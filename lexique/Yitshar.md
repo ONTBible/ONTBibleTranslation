@@ -47,3 +47,5 @@ Ses enfants : [[Qoraḥ|Qořaḥ]], [[Nefeg-fils-de-Yitshar|Nèfèg]], [[Zikhri-
 ## Source
 
 3324 · יִצְהָר
+
+Nature : personne

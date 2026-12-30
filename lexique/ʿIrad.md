@@ -37,3 +37,5 @@ Sa ligne : [[Qayin]], [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] son père, [[Meḥou
 ## Source
 
 5897 · עִירָד
+
+Nature : personne

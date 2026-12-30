@@ -31,3 +31,5 @@ Sa maison : [[Shallum-pere-de-Yeḥizqiyyahu|Shallum]] son père.
 ## Source
 
 3169 · יְחִזְקִיָּהוּ
+
+Nature : personne

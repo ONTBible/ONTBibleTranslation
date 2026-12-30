@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · שַׂלְמָא
 
 Plusieurs personnes portent ce nom ; le numéro 8007 est le leur à toutes.
+
+Nature : personne

@@ -31,3 +31,5 @@ Celui qui y vit : [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]. Sa région : [[ʾEfrayim|�
 ## Source
 
 8069 · שָׁמִיר
+
+Nature : lieu

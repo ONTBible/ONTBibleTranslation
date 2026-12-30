@@ -34,3 +34,5 @@ Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[
 — · שָׁמֶד
 
 Plusieurs personnes portent ce nom ; le numéro 8106 est le leur à toutes.
+
+Nature : personne

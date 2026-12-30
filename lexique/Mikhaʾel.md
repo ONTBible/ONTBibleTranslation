@@ -79,3 +79,5 @@ Dix autres personnes le portent.
 G3413 · Μιχαήλ
 
 Plusieurs personnes portent ce nom ; le numéro 4317 est le leur à toutes.
+
+Nature : messager

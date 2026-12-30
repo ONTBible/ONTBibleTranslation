@@ -38,3 +38,5 @@ Deux autres personnes le portent.
 — · חָשֻׁם
 
 Plusieurs personnes portent ce nom ; le numéro 2828 est le leur à toutes.
+
+Nature : personne

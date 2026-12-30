@@ -39,3 +39,5 @@ Ceux qui prennent sa vigne : [[ʾAḥʾāv]] et [[ʾĪzèvèl]]. Celui qui la r�
 ## Source
 
 5022 · נָבוֹת
+
+Nature : personne

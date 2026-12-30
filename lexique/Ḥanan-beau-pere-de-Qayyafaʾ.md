@@ -55,3 +55,5 @@ Neuf autres personnes le portent.
 G452 · Ἅννας
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

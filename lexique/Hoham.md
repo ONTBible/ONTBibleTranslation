@@ -26,3 +26,5 @@ Il finit comme les quatre autres, sorti d'une grotte et tué à [[Maqqedah|Maqq�
 ## Source
 
 1944 · הוֹהָם
+
+Nature : personne

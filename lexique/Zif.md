@@ -31,3 +31,5 @@ Ses frères : [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] et [[ʾAsarʾel|ʾĂs
 — · זִיף
 
 Le numéro 2128 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne · lieu

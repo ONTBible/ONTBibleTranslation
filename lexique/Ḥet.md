@@ -42,3 +42,5 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père, [[Tsid
 ## Source
 
 2845 · חֵת
+
+Nature : personne

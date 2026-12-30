@@ -30,3 +30,5 @@ Sa maison : [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh]] son père.
 ## Source
 
 3144 · יוֹשָׁה
+
+Nature : personne

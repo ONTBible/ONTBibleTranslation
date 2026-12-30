@@ -26,3 +26,5 @@ Quelqu'un y est mort : « *Antipas, mon témoin, mon fidèle, qui a été tué 
 G493 · Ἀντιπᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀντίπας.
+
+Nature : personne

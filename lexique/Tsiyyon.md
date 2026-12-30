@@ -64,3 +64,5 @@ Celui qui la prend : [[Dāwid]]. Ceux qui la tenaient : les [[Yevousi|Yəvūsī]
 
 6726 · צִיּוֹן
 G4622 · Σιών
+
+Nature : lieu

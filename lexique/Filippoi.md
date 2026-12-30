@@ -40,3 +40,5 @@ Ses gens : [[Ludia]], [[Le-gardien-de-la-prison-de-Filippoi|le gardien de la pri
 ## Source
 
 G5375 · Φίλιπποι
+
+Nature : lieu

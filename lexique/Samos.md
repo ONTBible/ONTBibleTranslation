@@ -35,3 +35,5 @@ L'étape d'avant : [[Khios]]. L'étape d'après : [[Miletos|Milētos]].
 ## Source
 
 G4544 · Σάμος
+
+Nature : lieu

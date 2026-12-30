@@ -29,3 +29,5 @@ Son fils : [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]].
 ## Source
 
 2736 · חַרְהֲיָה
+
+Nature : personne

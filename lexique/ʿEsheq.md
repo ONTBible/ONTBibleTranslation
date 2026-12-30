@@ -36,3 +36,5 @@ Ses fils : [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], [[Yeʿush-fils-de-ʿEsheq|Yəʿ�
 ## Source
 
 6232 · עֵשֶׁק
+
+Nature : personne

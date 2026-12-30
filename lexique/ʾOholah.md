@@ -37,3 +37,5 @@ Sa sœur : [[ʾOholivah|ʾOhŏlīvāh]].
 ## Source
 
 170 · אׇהֳלָה
+
+Nature : personne · lieu

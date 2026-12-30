@@ -38,3 +38,5 @@ Sa maison : [[Tsurishadday|Tsūřīshaddāy]] son père.
 ## Source
 
 8017 · שְׁלֻמִיאֵל
+
+Nature : personne

@@ -35,3 +35,5 @@ Le lieu voisin : [[Ainon|Ainōn]].
 ## Source
 
 G4530 · Σαλείμ
+
+Nature : lieu

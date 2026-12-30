@@ -79,3 +79,5 @@ Une autre personne le porte.
 G2074 · Ἑσρώμ
 
 Plusieurs personnes portent ce nom ; le numéro 2696 est le leur à toutes.
+
+Nature : personne

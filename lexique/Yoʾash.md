@@ -72,3 +72,5 @@ Cinq autres personnes le portent.
 Plusieurs personnes portent ce nom ; le numéro 3101 est le leur à toutes.
 
 La forme longue, *Yəhōʾāsh* (יְהוֹאָשׁ), paraît dix-sept fois, toutes en *2 Rois*, pour les deux rois de ce nom.
+
+Nature : personne

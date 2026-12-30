@@ -45,3 +45,5 @@ L'homme qui bondit : [[L-infirme-de-Lustra|l'infirme de Lustra]]. Celui qui part
 G3082 · Λύστρα
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

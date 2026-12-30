@@ -37,3 +37,5 @@ Le port d'avant : [[Mura]]. Le cap d'après : [[Salmone|Salmōnē]].
 ## Source
 
 G2834 · Κνίδος
+
+Nature : lieu

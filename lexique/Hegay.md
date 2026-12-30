@@ -31,3 +31,5 @@ Quand vient son tour d'aller chez le roi, chaque jeune fille peut emporter ce qu
 ## Source
 
 1896 · הֵגַי
+
+Nature : personne

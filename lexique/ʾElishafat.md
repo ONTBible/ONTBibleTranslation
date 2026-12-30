@@ -30,3 +30,5 @@ Sa maison : [[Zikhri-pere-d-ʾElishafat|Zikhřī]] son père.
 ## Source
 
 478 · אֱלִישָׁפָט
+
+Nature : personne

@@ -56,3 +56,5 @@ Ceux qui y vivent : [[ʾEster|ʾÈstéř]], [[Mordekhai|Mořdŏkhay]], [[Haman|H
 ## Source
 
 7800 · שׁוּשַׁן
+
+Nature : lieu

@@ -33,3 +33,5 @@ Ses frères : [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEl
 ## Source
 
 6070 · עַנְתֹתִיָּה
+
+Nature : personne

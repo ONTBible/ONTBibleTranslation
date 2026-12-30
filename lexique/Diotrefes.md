@@ -27,3 +27,5 @@ Il raconte la suite. Diotrefēs dit du mal de lui. Il refuse de loger les frère
 G1361 · Διοτρέφης
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Διοτρεφής.
+
+Nature : personne

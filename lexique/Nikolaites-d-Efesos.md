@@ -41,3 +41,5 @@ Les deux villes où on les nomme : [[Efesos]] et [[Pergamos]]. La femme de [[Thu
 ## Source
 
 G3531 · Νικολαΐτης
+
+Nature : peuple

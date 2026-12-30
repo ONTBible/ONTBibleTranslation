@@ -50,3 +50,5 @@ Ceux qui y sont jugés : [[Mosheh|Moshèh]] et [[ʾAharon|ʾAhăřon]]. Les deux
 ## Source
 
 4809 · מְרִיבָה
+
+Nature : lieu

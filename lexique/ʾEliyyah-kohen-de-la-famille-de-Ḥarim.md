@@ -37,3 +37,5 @@ Deux autres personnes le portent.
 — · אֵלִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 452 est le leur à toutes.
+
+Nature : personne

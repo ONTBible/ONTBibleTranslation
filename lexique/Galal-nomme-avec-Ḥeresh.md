@@ -30,3 +30,5 @@ Une autre personne le porte.
 — · גָּלָל
 
 Plusieurs personnes portent ce nom ; le numéro 1559 est le leur à toutes.
+
+Nature : personne

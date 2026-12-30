@@ -26,3 +26,5 @@ Ses sept fils chassent des **řūaḥ** mauvaises, des souffles qui tourmentent 
 G4630 · Σκευᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Σκευᾶς.
+
+Nature : personne

@@ -24,3 +24,5 @@ Miqnéyāhū paraît deux fois, à trois versets de distance, et toujours entre 
 ## Source
 
 4737 · מִקְנֵיָהוּ
+
+Nature : personne

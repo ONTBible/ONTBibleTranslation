@@ -40,3 +40,5 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥam|Ḥām]] son grand-père ;
 6208 · עַרְקִי
 
 On lit ce nom en *Genèse* 10:17.
+
+Nature : peuple

@@ -29,3 +29,5 @@ Son fils : [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]].
 — · יוֹאָחָז
 
 Le numéro 3099 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

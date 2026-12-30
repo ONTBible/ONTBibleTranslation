@@ -59,3 +59,5 @@ Celui qui s'y installe : [[Lot|Lōt]]. Celui qui plaide : [[ʾAvraham|ʾAvřāh�
 
 5467 · סְדֹם
 G4670 · Σόδομα
+
+Nature : lieu

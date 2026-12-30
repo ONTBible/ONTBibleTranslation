@@ -40,3 +40,5 @@ Ses enfants : [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] et [[Tsidqi
 ## Source
 
 2537 · חֲמוּטַל
+
+Nature : personne

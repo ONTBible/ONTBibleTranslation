@@ -41,3 +41,5 @@ La marchande de pourpre : [[Ludia|Ludia]]. Le nom donné à la femme qui enseign
 G2363 · Θυάτειρα
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

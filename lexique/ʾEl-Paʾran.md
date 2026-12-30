@@ -39,3 +39,5 @@ Les étapes voisines : [[Séʿīř]] avant, [[ʿÉn Mishpāt]] après.
 ## Source
 
 364 · אֵיל פָּארָן
+
+Nature : lieu

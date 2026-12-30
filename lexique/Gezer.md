@@ -47,3 +47,5 @@ Son roi : [[Horam|Hořām]]. Celui qui la rebâtit : [[Shelomoh|Shəlomoh]]. Les
 ## Source
 
 1507 · גֶּזֶר
+
+Nature : lieu

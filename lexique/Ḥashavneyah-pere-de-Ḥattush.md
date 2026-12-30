@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · חֲשַׁבְנְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2813 est le leur à toutes.
+
+Nature : personne

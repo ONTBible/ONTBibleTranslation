@@ -31,3 +31,5 @@ Sa maison : [[Ḥever-pere-de-Sokho|Ḥèvèř]] son père.
 — · שׂוֹכוֹ
 
 Le numéro 7755 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : lieu

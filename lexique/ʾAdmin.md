@@ -39,3 +39,5 @@ Son fils dans la liste : [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]]. L'homme des
 — · Ἀδμίν
 
 Ce nom ne nous vient que du grec.
+
+Nature : personne

@@ -30,3 +30,5 @@ Son fils : [[Bekhorat|Bəkhōřath]].
 ## Source
 
 647 · אֲפִיחַ
+
+Nature : personne

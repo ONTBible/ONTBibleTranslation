@@ -39,3 +39,5 @@ Le bourg voisin : [[Tsorʿah|Tsořʿāh]]. Ses gens : [[Shimshon|Shimshōn]] et 
 ## Source
 
 847 · אֶשְׁתָּאֹל
+
+Nature : lieu

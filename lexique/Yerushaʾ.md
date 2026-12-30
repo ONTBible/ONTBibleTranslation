@@ -36,3 +36,5 @@ Son fils : [[Yotam-fils-de-ʿUzziyyahu|Yōthām]].
 ## Source
 
 3388 · יְרוּשָׁא
+
+Nature : personne

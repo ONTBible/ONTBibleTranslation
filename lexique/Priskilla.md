@@ -42,3 +42,5 @@ G4252 · Πρίσκιλλα
 G4251 · Πρίσκα
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Πρίσκιλλα.
+
+Nature : personne

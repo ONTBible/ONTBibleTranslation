@@ -31,3 +31,5 @@ Shəvanyāhū est **kohén** : il sert au sanctuaire. Quand [[Dawid|Dāwid]] fai
 — · שְׁבַנְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 7645 est le leur à toutes.
+
+Nature : personne

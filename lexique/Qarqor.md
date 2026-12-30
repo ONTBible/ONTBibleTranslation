@@ -32,3 +32,5 @@ Ceux qui s'y cachent : [[Zevaḥ|Zèvaḥ]] et [[Tsalmunnaʿ|Tsalmunnāʿ]]. Cel
 ## Source
 
 7174 · קַרְקֹר
+
+Nature : lieu

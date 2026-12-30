@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · יִזְרְעֶאל
 
 Plusieurs personnes portent ce nom ; le numéro 3157 est le leur à toutes.
+
+Nature : personne

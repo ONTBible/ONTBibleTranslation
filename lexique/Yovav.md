@@ -53,3 +53,5 @@ Quatre autres personnes le portent.
 — · יוֹבָב
 
 Plusieurs personnes portent ce nom ; le numéro 3103 est le leur à toutes.
+
+Nature : personne · peuple

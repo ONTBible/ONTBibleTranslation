@@ -37,3 +37,5 @@ Ceux qui le suivent : [[Dionusios|Dionusios]] et [[Damaris|Damaris]]. Ceux qu'il
 G116 · Ἀθῆναι
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

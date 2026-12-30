@@ -56,3 +56,5 @@ Trois versets plus loin, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] choisit des ch
 — · שְׁמַעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8098 est le leur à toutes.
+
+Nature : personne

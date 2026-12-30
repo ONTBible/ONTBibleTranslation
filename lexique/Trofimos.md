@@ -33,3 +33,5 @@ On le retrouve dans une lettre. [[Shaʾul-de-Tarsos|Shāʾūl]] donne des nouvel
 G5161 · Τρόφιμος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Τρόφιμος.
+
+Nature : personne

@@ -44,3 +44,5 @@ Celles qui en viennent : [[La-femme-de-Shunem|la femme de Shūném]], [[ʾAvisha
 ## Source
 
 7766 · שׁוּנֵם
+
+Nature : lieu

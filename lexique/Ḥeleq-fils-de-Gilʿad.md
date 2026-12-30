@@ -31,3 +31,5 @@ Ses frères : [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[ʾAsriʾel-fil
 ## Source
 
 2507 · חֵלֶק
+
+Nature : personne

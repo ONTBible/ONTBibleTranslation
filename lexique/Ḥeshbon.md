@@ -42,3 +42,5 @@ C'est Tell Hesban, à une vingtaine de kilomètres au midi-occident d'Amman, en 
 ## Source
 
 2809 · חֶשְׁבּוֹן
+
+Nature : lieu

@@ -32,3 +32,5 @@ Le **mèlèkh** qu'ils servent : [[Dawid|Dāwid]]. Un surnom qui ressemble : [[�
 ## Source
 
 2043 · הֲרָרִי
+
+Nature : peuple

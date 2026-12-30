@@ -31,3 +31,5 @@ Ses frères : [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]
 ## Source
 
 1953 · יְהוֹשָׁמָע
+
+Nature : personne

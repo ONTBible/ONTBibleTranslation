@@ -62,3 +62,5 @@ Trois autres personnes le portent.
 — · צִדְקִיָּהוּ
 
 Les dictionnaires rangent ce nom sous le numéro 6667, celui de Tsidqiyyāhū fils de Yoʾshiyyāhū : le roi y paraît plus de cinquante fois, le fils de Kənaʿănāh quatre. La forme longue est retenue ici ; elle porte trois de ses quatre emplois.
+
+Nature : personne

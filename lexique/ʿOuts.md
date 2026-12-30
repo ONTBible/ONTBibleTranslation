@@ -50,3 +50,5 @@ Deux autres personnes le portent.
 ## Source
 
 5780 · עוּץ
+
+Nature : personne · lieu

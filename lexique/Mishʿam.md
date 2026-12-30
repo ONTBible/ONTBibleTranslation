@@ -31,3 +31,5 @@ Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Shamed|Shāmèd]], [[Ber
 ## Source
 
 4936 · מִשְׁעָם
+
+Nature : personne

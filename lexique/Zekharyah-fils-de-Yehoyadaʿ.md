@@ -87,3 +87,5 @@ Le roi qui le fait lapider : [[Yōʾāsh]]. Le premier sang : [[Hèvèl]]. Celui
 G2197 · Ζαχαρίας
 
 Le texte hébreu le nomme une fois (*2 Chroniques* 24:20). Son nom est celui du **nāvīʾ**, que les dictionnaires numérotent 2148.
+
+Nature : personne

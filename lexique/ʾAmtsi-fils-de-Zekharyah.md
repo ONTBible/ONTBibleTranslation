@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · אַמְצִי
 
 Plusieurs personnes portent ce nom ; le numéro 557 est le leur à toutes.
+
+Nature : personne

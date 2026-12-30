@@ -32,3 +32,5 @@ Ses frères : [[Yeriyyahu|Yəřiyyāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmař
 ## Source
 
 3360 · יְקַמְעָם
+
+Nature : personne

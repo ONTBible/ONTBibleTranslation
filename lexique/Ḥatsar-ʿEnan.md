@@ -30,3 +30,5 @@ On ne sait pas où il se trouvait.
 ## Source
 
 2704 · חֲצַר עֵינָן
+
+Nature : lieu

@@ -25,3 +25,5 @@ La terre de [[Reʾuven|Řəʾūvén]] se trouve pourtant de l'autre côté du [[
 ## Source
 
 932 · בֹּהַן
+
+Nature : personne

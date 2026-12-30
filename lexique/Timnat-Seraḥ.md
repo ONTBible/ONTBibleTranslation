@@ -45,3 +45,5 @@ Celui qui y repose : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. La montagne voisin
 ## Source
 
 8556 · תִּמְנַת סֶרַח
+
+Nature : lieu

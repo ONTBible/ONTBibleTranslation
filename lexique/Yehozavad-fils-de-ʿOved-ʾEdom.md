@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · יְהוֹזָבָד
 
 Plusieurs personnes portent ce nom ; le numéro 3075 est le leur à toutes.
+
+Nature : personne

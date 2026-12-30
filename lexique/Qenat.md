@@ -33,3 +33,5 @@ Celui qui la prend : [[Novaḥ]]. Ceux qui la reprennent : [[Geshur|Gəshūř]],
 ## Source
 
 7079 · קְנָת
+
+Nature : lieu

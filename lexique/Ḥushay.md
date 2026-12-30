@@ -53,3 +53,5 @@ Son fils : [[Baʿanaʾ-fils-de-Ḥushay|Baʿănāʾ]].
 ## Source
 
 2365 · חוּשַׁי
+
+Nature : personne

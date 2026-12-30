@@ -31,3 +31,5 @@ Sa maison : [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil]] son père.
 ## Source
 
 6700 · צוּרִיאֵל
+
+Nature : personne

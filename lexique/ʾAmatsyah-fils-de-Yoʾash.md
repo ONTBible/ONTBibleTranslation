@@ -62,3 +62,5 @@ Ce qu'il refuse, et ce qui est arrêté contre lui : l'**ʿétsāh**. Ce que son
 558 · אֲמַצְיָה
 
 Le même numéro porte la forme longue, *ʾĂmatsyāhū* (אֲמַצְיָהוּ), que le texte hébreu donne presque partout à ce roi. Sur quarante emplois du nom, trente-cinq sont pour lui.
+
+Nature : personne

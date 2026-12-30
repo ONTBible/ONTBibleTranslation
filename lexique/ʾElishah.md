@@ -36,3 +36,5 @@ Dans le même chant sur [[Tsor|Tsoř]] : [[ʾArwadi|ʾAřwādī]] aux rames, [[T
 ## Source
 
 473 · אֱלִישָׁה
+
+Nature : personne · lieu

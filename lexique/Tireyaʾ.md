@@ -30,3 +30,5 @@ Ses frères : [[Zif|Zīf]], [[Zifah|Zīfāh]] et [[ʾAsarʾel|ʾĂsařʾél]].
 ## Source
 
 8493 · תִּירְיָא
+
+Nature : personne

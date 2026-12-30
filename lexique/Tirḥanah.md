@@ -33,3 +33,5 @@ Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Sh
 ## Source
 
 8647 · תִּרְחֲנָה
+
+Nature : personne

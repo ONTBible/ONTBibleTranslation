@@ -32,3 +32,5 @@ Celui qui repose tout près : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Celui qui
 ## Source
 
 1608 · גָּעַשׁ
+
+Nature : lieu

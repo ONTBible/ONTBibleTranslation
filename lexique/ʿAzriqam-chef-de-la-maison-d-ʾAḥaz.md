@@ -37,3 +37,5 @@ Trois autres personnes le portent.
 — · עַזְרִיקָם
 
 Plusieurs personnes portent ce nom ; le numéro 5840 est le leur à toutes.
+
+Nature : personne

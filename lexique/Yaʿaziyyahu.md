@@ -34,3 +34,5 @@ Ses enfants : [[Beno|Bənō]], [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkū�
 ## Source
 
 3269 · יַעֲזִיָּהוּ
+
+Nature : personne

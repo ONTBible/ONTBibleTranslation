@@ -36,3 +36,5 @@ Son fils : [[Garmi|Gařmī]].
 ## Source
 
 3431 · יִשְׁבַּח
+
+Nature : personne

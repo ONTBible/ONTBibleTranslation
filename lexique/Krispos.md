@@ -27,3 +27,5 @@ Plus tard, les disciples de [[Korinthos]] se disputent : chacun se réclame d'un
 G2921 · Κρίσπος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κρίσπος.
+
+Nature : personne

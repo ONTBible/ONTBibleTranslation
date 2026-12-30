@@ -43,3 +43,5 @@ Neuf autres personnes le portent.
 — · אֶלְעָזָר
 
 Plusieurs personnes portent ce nom ; le numéro 499 est le leur à toutes.
+
+Nature : personne

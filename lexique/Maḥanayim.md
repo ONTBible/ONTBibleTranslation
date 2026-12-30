@@ -46,3 +46,5 @@ Ceux qui s'y réfugient : [[Dāwid]], fuyant [[ʾAvshālōm]].
 ## Source
 
 4266 · מַחֲנַיִם
+
+Nature : lieu

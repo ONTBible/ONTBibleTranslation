@@ -36,3 +36,5 @@ Celui qui fuit : [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]. Celui qui le pours
 ## Source
 
 1483 · גּוּר
+
+Nature : lieu

@@ -36,3 +36,5 @@ Son fils : [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél]].
 ## Source
 
 6301 · פְּדָה־צוּר
+
+Nature : personne

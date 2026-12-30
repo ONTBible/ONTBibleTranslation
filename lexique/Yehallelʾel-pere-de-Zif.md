@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · יְהַלֶּלְאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3094 est le leur à toutes.
+
+Nature : personne

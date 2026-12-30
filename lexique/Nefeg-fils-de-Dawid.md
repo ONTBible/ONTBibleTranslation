@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · נֶפֶג
 
 Plusieurs personnes portent ce nom ; le numéro 5298 est le leur à toutes.
+
+Nature : personne

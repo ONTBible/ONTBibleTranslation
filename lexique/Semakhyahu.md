@@ -31,3 +31,5 @@ Ses frères : [[ʿOtni|ʿOthnī]], [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-S
 ## Source
 
 5565 · סְמַכְיָהוּ
+
+Nature : personne

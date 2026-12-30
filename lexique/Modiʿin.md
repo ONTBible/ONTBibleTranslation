@@ -43,3 +43,5 @@ La ville d'où vient la famille : [[Yerushalayim|Yəřūshālayim]].
 — · מודיעין
 
 Le mot n'est pas dans la Bible hébraïque : il n'a pas de numéro. On l'écrit ici comme on l'écrit aujourd'hui.
+
+Nature : lieu

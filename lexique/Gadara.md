@@ -39,3 +39,5 @@ Ses pièces de monnaie portent souvent un bateau. On en a conclu que ses terres 
 ## Source
 
 G1046 · Γαδαρηνός
+
+Nature : lieu

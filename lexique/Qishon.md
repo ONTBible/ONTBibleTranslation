@@ -39,3 +39,5 @@ La bataille : [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]], [[Siseraʾ-chef-de-l-
 ## Source
 
 7028 · קִישׁוֹן
+
+Nature : lieu

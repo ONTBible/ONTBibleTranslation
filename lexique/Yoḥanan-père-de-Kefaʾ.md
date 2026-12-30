@@ -65,3 +65,5 @@ Douze autres personnes le portent.
 G2491 · Ἰωάννης
 
 Le nom existe en hébreu (3110), mais pour d'autres hommes, d'abord Yōḥānān fils de Qāřéaḥ. Celui-ci ne nous vient que du grec, Ἰωάννου.
+
+Nature : personne

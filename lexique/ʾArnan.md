@@ -31,3 +31,5 @@ Ses frères : [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], [[Yeshaʿyah-fils-de-�
 ## Source
 
 770 · אַרְנָן
+
+Nature : personne

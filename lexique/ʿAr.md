@@ -39,3 +39,5 @@ Le pays : [[Moʾav|Mōʾāv]]. Son ancêtre : [[Lot|Lōt]]. Le torrent : l'[[ʾA
 ## Source
 
 6144 · עָר
+
+Nature : lieu

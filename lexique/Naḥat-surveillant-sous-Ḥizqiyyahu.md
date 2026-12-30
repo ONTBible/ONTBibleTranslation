@@ -33,3 +33,5 @@ Une autre personne le porte.
 — · נַחַת
 
 Plusieurs personnes portent ce nom ; le numéro 5184 est le leur à toutes.
+
+Nature : personne

@@ -35,3 +35,5 @@ Une autre personne le porte.
 — · עֲנָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6043 est le leur à toutes.
+
+Nature : personne

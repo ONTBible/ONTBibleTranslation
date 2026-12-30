@@ -52,3 +52,5 @@ La femme du même nom : [[Tirtsah|Tiřtsāh]], fille de [[Tselofḥad|Tsəlofḥ
 ## Source
 
 8656 · תִּרְצָה
+
+Nature : lieu

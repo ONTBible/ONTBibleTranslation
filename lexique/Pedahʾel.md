@@ -30,3 +30,5 @@ Sa maison : [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]] son père.
 ## Source
 
 6300 · פְּדַהְאֵל
+
+Nature : personne

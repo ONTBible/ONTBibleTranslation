@@ -51,3 +51,5 @@ Il faut refaire la charpente des bâtiments que les rois de [[Yehudah|Yəhūdāh
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

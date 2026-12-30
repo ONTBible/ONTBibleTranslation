@@ -28,3 +28,5 @@ Le nom de Sallāy ressemble à celui de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]
 — · סַלָּי
 
 Plusieurs personnes portent ce nom ; le numéro 5543 est le leur à toutes.
+
+Nature : personne

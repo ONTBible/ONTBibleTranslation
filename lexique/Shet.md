@@ -62,3 +62,5 @@ Sa maison : [[Ḥawwāh]] sa mère, [[Qayin]] et [[Hèvèl]] ses frères, [[ʾĔ
 
 8352 · שֵׁת
 G4589 · Σήθ
+
+Nature : personne

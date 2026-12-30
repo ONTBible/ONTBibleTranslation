@@ -53,3 +53,5 @@ Ses enfants : [[ʾAvishay|ʾĂvīshay]], [[Yoʾav|Yōʾāv]] et [[ʿAsahʾel|ʿ�
 ## Source
 
 6870 · צְרוּיָה
+
+Nature : personne

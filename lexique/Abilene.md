@@ -28,3 +28,5 @@ Son prince : [[Lusanias|Lusanias]]. Celui qui parle au désert cette année-là 
 G9 · Ἀβιληνή
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

@@ -26,3 +26,5 @@ Bəʿalyāh est un des hommes de [[Binyamin|Binyāmin]] venus à [[Tsiqlag|Tsīq
 ## Source
 
 1183 · בְּעַלְיָה
+
+Nature : personne

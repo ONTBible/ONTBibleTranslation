@@ -31,3 +31,5 @@ Il est de [[Binyamin|Binyāmin]]. Il rejoint [[Dawid|Dāwid]] à [[Tsiqlag|Tsīq
 — · שְׁמַרְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 8114 est le leur à toutes.
+
+Nature : personne

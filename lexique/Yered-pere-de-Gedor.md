@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · יֶרֶד
 
 Plusieurs personnes portent ce nom ; le numéro 3382 est le leur à toutes.
+
+Nature : personne

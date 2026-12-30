@@ -37,3 +37,5 @@ Un homme porte le même nom : [[Gedor|Gədōř]], de [[Givʿon|Givʿōn]].
 ## Source
 
 1446 · גְּדוֹר
+
+Nature : lieu

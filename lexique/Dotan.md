@@ -49,3 +49,5 @@ Dotaynah
 ## Source
 
 1886 · דֹּתָן
+
+Nature : lieu

@@ -58,3 +58,5 @@ Douze autres personnes le portent.
 G2490 · Ἰωανάν
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

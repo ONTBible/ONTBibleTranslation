@@ -39,3 +39,5 @@ Sa maison : [[Shedeʾur|Shədéʾūř]] son père.
 ## Source
 
 468 · אֱלִיצוּר
+
+Nature : personne

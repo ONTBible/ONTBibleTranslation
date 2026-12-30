@@ -32,3 +32,5 @@ Ses frères : [[ʿEfah-fils-de-Midyan|ʿÉfāh]], [[ʿEfer-fils-de-Midyan|ʿÉf�
 ## Source
 
 28 · אֲבִידָע
+
+Nature : personne

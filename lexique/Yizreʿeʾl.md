@@ -65,3 +65,5 @@ Les personnes du même nom : [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl, fils
 ## Source
 
 3157 · יִזְרְעֶאל
+
+Nature : lieu

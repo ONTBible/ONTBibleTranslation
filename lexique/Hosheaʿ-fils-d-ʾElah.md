@@ -48,3 +48,5 @@ Trois autres personnes le portent.
 — · הוֹשֵׁעַ
 
 Plusieurs personnes portent ce nom ; le numéro 1954 est le leur à toutes.
+
+Nature : personne

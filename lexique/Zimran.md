@@ -33,3 +33,5 @@ Ses frères : [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Yoqsh
 ## Source
 
 2175 · זִמְרָן
+
+Nature : personne

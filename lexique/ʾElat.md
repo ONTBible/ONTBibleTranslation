@@ -41,3 +41,5 @@ Le port voisin : [[ʿEtsyon-Gever|ʿÈtsyōn Gèvèř]]. Celui qui la rebâtit :
 ## Source
 
 359 · אֵילַת
+
+Nature : lieu

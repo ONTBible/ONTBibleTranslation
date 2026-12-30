@@ -31,3 +31,5 @@ Ses frères : [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]
 ## Source
 
 6753 · הַצְלֶלְפּוֹנִי
+
+Nature : personne

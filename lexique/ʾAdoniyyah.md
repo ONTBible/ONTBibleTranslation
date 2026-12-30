@@ -62,3 +62,5 @@ Une autre personne le porte.
 Plusieurs personnes portent ce nom ; le numéro 138 est le leur à toutes.
 
 Le même numéro porte la forme longue, *ʾĂdoniyyāhū* (אֲדֹנִיָּהוּ), que le texte hébreu emploie dix-neuf fois sur vingt-six.
+
+Nature : personne

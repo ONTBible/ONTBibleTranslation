@@ -52,3 +52,5 @@ Un psaume chante aussi cette victoire. Chaque ligne y finit par le même refrain
 ## Source
 
 5511 · סִיחוֹן
+
+Nature : personne

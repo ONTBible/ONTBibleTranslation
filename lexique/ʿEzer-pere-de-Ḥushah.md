@@ -45,3 +45,5 @@ Trois autres personnes le portent.
 — · עֵזֶר
 
 Plusieurs personnes portent ce nom ; le numéro 5829 est le leur à toutes.
+
+Nature : personne

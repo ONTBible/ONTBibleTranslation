@@ -56,3 +56,5 @@ Le mot du jour qui s'y tient : **qāhāl**. Ce qu'on y conclut : **bəřīth**.
 ## Source
 
 2722 · חֹרֵב
+
+Nature : lieu

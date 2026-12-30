@@ -35,3 +35,5 @@ Son domaine : [[Nimřod]], dans [[Shinʿāř]], avec [[Bāvèl]], [[ʾÈřèkh]]
 ## Source
 
 3641 a · כַּלְנֵה
+
+Nature : lieu

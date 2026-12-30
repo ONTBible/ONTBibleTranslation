@@ -38,3 +38,5 @@ Sa fille : [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]].
 ## Source
 
 8348 · שֵׁשָׁן
+
+Nature : personne

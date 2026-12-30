@@ -33,3 +33,5 @@ Ses frères : [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|Řəf�
 ## Source
 
 3400 · יְרִיאֵל
+
+Nature : personne

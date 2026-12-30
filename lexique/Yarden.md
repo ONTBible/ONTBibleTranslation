@@ -55,3 +55,5 @@ La ville qu'on trouve après l'avoir passé : [[Yeriḥo|Yəřīḥō]].
 
 3383 · יַרְדֵּן
 G2446 · Ἰορδάνης
+
+Nature : lieu

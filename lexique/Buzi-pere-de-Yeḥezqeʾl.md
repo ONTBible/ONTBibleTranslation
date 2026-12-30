@@ -29,3 +29,5 @@ Son fils : [[Yeḥezqeʾl|Yəḥèzqéʾl]].
 ## Source
 
 941 · בּוּזִי
+
+Nature : personne

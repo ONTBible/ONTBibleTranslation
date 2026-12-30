@@ -48,3 +48,5 @@ Une autre personne le porte.
 — · בָּשְׂמַת
 
 Plusieurs personnes portent ce nom ; le numéro 1315 est le leur à toutes.
+
+Nature : personne

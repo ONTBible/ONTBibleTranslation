@@ -46,3 +46,5 @@ Deux autres personnes le portent.
 — · זִמְרִי
 
 Plusieurs personnes portent ce nom ; le numéro 2174 est le leur à toutes.
+
+Nature : personne

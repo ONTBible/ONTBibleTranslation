@@ -63,3 +63,5 @@ Une autre personne le porte.
 — · סִיסְרָא
 
 Plusieurs personnes portent ce nom ; le numéro 5516 est le leur à toutes.
+
+Nature : personne

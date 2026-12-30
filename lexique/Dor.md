@@ -39,3 +39,5 @@ Celui qui en a la charge : [[Ben-ʾAvinadav|Ben-ʾĂvīnādāv]]. Les villes nom
 ## Source
 
 1756 · דּוֹר
+
+Nature : lieu

@@ -30,3 +30,5 @@ Son fils : [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél]].
 ## Source
 
 641 · אֵפֹד
+
+Nature : personne

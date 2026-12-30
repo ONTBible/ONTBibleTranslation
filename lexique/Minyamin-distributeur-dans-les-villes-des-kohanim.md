@@ -32,3 +32,5 @@ Une autre personne le porte.
 — · מִנְיָמִן
 
 Plusieurs personnes portent ce nom ; le numéro 4509 est le leur à toutes.
+
+Nature : personne

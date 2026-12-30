@@ -38,3 +38,5 @@ Sa maison : [[Rekhav-pere-de-Yehonadav|Řékhāv]] son père.
 ## Source
 
 3082 · יְהוֹנָדָב
+
+Nature : personne

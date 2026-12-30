@@ -37,3 +37,5 @@ Ceux qui y vivent : [[Betuʾel|Bəthūʾél]], [[Lavan|Lāvān]], [[Rivqah|Řivq
 ## Source
 
 6307 · פַּדַּן אֲרָם
+
+Nature : lieu

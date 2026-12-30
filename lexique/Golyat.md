@@ -43,3 +43,5 @@ Sa ville : [[Gat|Gath]]. Son peuple : [[Pelishtim|Pəlishtīm]]. Celui qui le tu
 ## Source
 
 1555 · גָּלְיָת
+
+Nature : personne

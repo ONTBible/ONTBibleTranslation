@@ -36,3 +36,5 @@ Ses frères : [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]], [[Yaḥaziʾel-fils-d
 — · יְרִיָּהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 3404 est le leur à toutes.
+
+Nature : personne

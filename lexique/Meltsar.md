@@ -26,3 +26,5 @@ Le chef, lui, avait eu peur de perdre la tête. Le gardien dit oui. L'essai réu
 ## Source
 
 4453 · מֶּלְצַר
+
+Nature : personne

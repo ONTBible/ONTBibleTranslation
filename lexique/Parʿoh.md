@@ -75,3 +75,5 @@ Neuf autres personnes le portent.
 ## Source
 
 6547 · פַּרְעֹה
+
+Nature : personne

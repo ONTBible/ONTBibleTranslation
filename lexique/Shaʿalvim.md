@@ -43,3 +43,5 @@ Ses voisins : [[Dan|Dān]], [[ʾAyyalon|ʾAyyālōn]]. Ceux qui y restent : les 
 ## Source
 
 8169 · שַׁעַלְבִים
+
+Nature : lieu

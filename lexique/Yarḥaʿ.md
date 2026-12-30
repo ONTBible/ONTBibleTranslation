@@ -33,3 +33,5 @@ Son fils : [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]].
 ## Source
 
 3398 · יַרְחָע
+
+Nature : personne

@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · זִמָּה
 
 Plusieurs personnes portent ce nom ; le numéro 2155 est le leur à toutes.
+
+Nature : personne

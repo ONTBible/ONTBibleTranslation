@@ -34,3 +34,5 @@ Son fils : [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 ## Source
 
 21 · אֲבִי
+
+Nature : personne

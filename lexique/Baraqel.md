@@ -50,3 +50,5 @@ Ce qu'il est : un des **ʿīřīn**. Et ceux qui sont nés d'eux : les **gibbara
 Langue : araméen
 
 Le nom est araméen. Il se lit sur les fragments de Qumrân, sans voyelles (4Q203, et la liste des chefs dans le livre d'Hénoch araméen). Il ne paraît dans aucun livre du texte hébreu : il n'a donc pas de numéro.
+
+Nature : messager

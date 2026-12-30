@@ -70,3 +70,5 @@ L'oiseau de son nom : [[Noaḥ]] et la **tévāh**.
 
 3124 · יוֹנָה
 G2495 · Ἰωνᾶς
+
+Nature : personne

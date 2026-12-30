@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · קוֹלָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6964 est le leur à toutes.
+
+Nature : personne

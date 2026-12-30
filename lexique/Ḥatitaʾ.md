@@ -24,3 +24,5 @@ Les fils de Ḥătītāʾ sont des portiers. Ils rentrent de [[Bavel|Bāvèl]] a
 ## Source
 
 2410 · חֲטִיטָא
+
+Nature : personne

@@ -65,3 +65,5 @@ Ses maîtres : [[Pařʿoh]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Son nom d
 ## Source
 
 3079 · יְהוֹיָקִים
+
+Nature : personne

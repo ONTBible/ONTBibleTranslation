@@ -84,3 +84,5 @@ Quinze autres personnes le portent.
 Plusieurs personnes portent ce nom ; le numéro 2608 est le leur à toutes.
 
 Les dictionnaires donnent cette lettre à l'unique emploi araméen du nom, en *Daniel* 2:17, et c'est lui. Ses quatre emplois hébreux (*Daniel* 1:6, 7, 11, 19) sont rangés sous 2608 a, le numéro de Ḥănanyāh fils de ʿAzzūř.
+
+Nature : personne

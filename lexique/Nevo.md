@@ -65,3 +65,5 @@ Le pays qu'on y voit : [[Kenaʿan|Kənaʿan]], et la ville d'en face, [[Yeriḥo
 5015 a · נְבוֹ
 
 On compte sous la lettre *b* le dieu babylonien de même nom (*Ésaïe* 46:1).
+
+Nature : lieu

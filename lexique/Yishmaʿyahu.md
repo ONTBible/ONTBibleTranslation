@@ -32,3 +32,5 @@ Sa maison : [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]] son père.
 — · יִשְׁמַעְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 3460 est le leur à toutes.
+
+Nature : personne

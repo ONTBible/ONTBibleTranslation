@@ -62,3 +62,5 @@ Deux autres personnes le portent.
 G284 · Ἀμιναδάβ
 
 Plusieurs personnes portent ce nom ; le numéro 5992 est le leur à toutes.
+
+Nature : personne

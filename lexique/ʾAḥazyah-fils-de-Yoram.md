@@ -56,3 +56,5 @@ Une autre personne le porte.
 Plusieurs personnes portent ce nom ; le numéro 274 est le leur à toutes.
 
 Le même numéro vaut pour le roi de Yisřāʾél du même nom.
+
+Nature : personne

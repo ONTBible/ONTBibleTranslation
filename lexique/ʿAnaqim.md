@@ -43,3 +43,5 @@ Leur ancêtre : [[ʿĂnāq]]. Ceux à qui on les compare : [[ʾÉmīm]], [[Zamzu
 6062 · עֲנָקִים
 
 Le nom du peuple (6062) est compté à part de celui de son ancêtre, [[ʿĂnāq]] (6061).
+
+Nature : peuple

@@ -24,3 +24,5 @@ La liste des hommes mariés à des étrangères suit un ordre. Elle commence par
 ## Source
 
 7422 · רַמְיָה
+
+Nature : personne

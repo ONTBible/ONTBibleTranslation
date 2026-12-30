@@ -33,3 +33,5 @@ Ses frères : [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]] et [[Gazez-fils-de-Kalev|Gāz�
 ## Source
 
 2771 b · חָרָן
+
+Nature : personne

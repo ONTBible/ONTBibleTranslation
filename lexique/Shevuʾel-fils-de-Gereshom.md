@@ -48,3 +48,5 @@ Une autre personne le porte.
 — · שְׁבוּאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 7619 est le leur à toutes.
+
+Nature : personne

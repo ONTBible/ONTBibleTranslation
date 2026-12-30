@@ -35,3 +35,5 @@ Plus tard, un Kənanyāhū de la famille de [[Yitshar|Yitshāř]] reçoit avec s
 ## Source
 
 3663 · כְּנַנְיָהוּ
+
+Nature : personne

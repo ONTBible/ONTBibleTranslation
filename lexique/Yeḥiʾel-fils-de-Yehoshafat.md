@@ -50,3 +50,5 @@ Dix autres personnes le portent.
 — · יְחִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3171 est le leur à toutes.
+
+Nature : personne

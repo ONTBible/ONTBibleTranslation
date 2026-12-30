@@ -48,3 +48,5 @@ Ses habitants : [[Ḥiwwī]]. La vallée au-dessous : [[ʾAyyālōn]]. Celui qui
 ## Source
 
 1391 · גִּבְעוֹן
+
+Nature : lieu

@@ -46,3 +46,5 @@ Celui qui ne s'incline pas : [[Mordekhai|Mořdŏkhay]]. Celle qui le nomme : [[�
 ## Source
 
 2001 · הָמָן
+
+Nature : personne

@@ -81,3 +81,5 @@ Cinq autres personnes le portent.
 G2196 · Ζάρα
 
 Plusieurs personnes portent ce nom ; le numéro 2226 est le leur à toutes.
+
+Nature : personne

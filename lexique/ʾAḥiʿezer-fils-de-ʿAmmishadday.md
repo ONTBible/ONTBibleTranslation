@@ -46,3 +46,5 @@ Une autre personne le porte.
 — · אֲחִיעֶזֶר
 
 Plusieurs personnes portent ce nom ; le numéro 295 est le leur à toutes.
+
+Nature : personne

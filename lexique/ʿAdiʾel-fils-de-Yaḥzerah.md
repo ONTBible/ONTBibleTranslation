@@ -41,3 +41,5 @@ Deux autres personnes le portent.
 — · עֲדִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 5717 est le leur à toutes.
+
+Nature : personne

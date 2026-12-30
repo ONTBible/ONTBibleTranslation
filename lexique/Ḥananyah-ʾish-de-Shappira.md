@@ -78,3 +78,5 @@ Quinze autres personnes le portent.
 G367 · Ἁνανίας
 
 Il ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Ἁνανίας. Le nom hébreu a le numéro 2608 a, donné à Ḥănanyāh fils de ʿAzzūř.
+
+Nature : personne

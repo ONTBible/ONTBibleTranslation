@@ -26,3 +26,5 @@ Le verset de Nətsīaḥ est très court : « *les fils de Nətsīaḥ, les fil
 ## Source
 
 5335 · נְצִיחַ
+
+Nature : personne

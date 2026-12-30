@@ -46,3 +46,5 @@ Ses gens : [[Toʿi|Toʿī]], [[Yoram-fils-de-Toʿi|Yōřām]], et dans la table 
 ## Source
 
 2574 · חֲמָת
+
+Nature : lieu

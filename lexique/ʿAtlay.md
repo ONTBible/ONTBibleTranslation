@@ -23,3 +23,5 @@ Dans la famille de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], qu
 ## Source
 
 6270 · עַתְלַי
+
+Nature : personne

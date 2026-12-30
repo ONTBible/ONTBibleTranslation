@@ -33,3 +33,5 @@ Son fils : [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 ## Source
 
 5851 · עֲטָרָה
+
+Nature : personne

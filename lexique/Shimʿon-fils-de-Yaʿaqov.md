@@ -89,3 +89,5 @@ Onze autres personnes le portent.
 G4826 · Συμεών
 
 Plusieurs personnes portent ce nom ; le numéro 8095 est le leur à toutes.
+
+Nature : personne · peuple

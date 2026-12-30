@@ -25,3 +25,5 @@ Au sanctuaire, il y a des serviteurs qu'on appelle les [[Netinim|nəthīnīm]], 
 ## Source
 
 1658 · גִּשְׁפָּא
+
+Nature : personne

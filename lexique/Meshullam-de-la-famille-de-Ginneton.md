@@ -54,3 +54,5 @@ Au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]], Məshullām est chef de la 
 — · מְשֻׁלָּם
 
 Plusieurs personnes portent ce nom ; le numéro 4918 est le leur à toutes.
+
+Nature : personne

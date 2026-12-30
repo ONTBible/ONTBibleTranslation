@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · גִּלְעָד
 
 Plusieurs personnes portent ce nom ; le numéro 1568 est le leur à toutes.
+
+Nature : personne

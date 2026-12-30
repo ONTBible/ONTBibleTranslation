@@ -58,3 +58,5 @@ L'autre parti du conseil : [[Saddoukaioi]]. Ceux qui se joignent parfois à eux 
 — · פְּרוּשִׁים
 
 G5330 · Φαρισαῖος
+
+Nature : peuple

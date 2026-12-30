@@ -39,3 +39,5 @@ Son frère : [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]].
 ## Source
 
 350 · אִי־כָבוֹד
+
+Nature : personne

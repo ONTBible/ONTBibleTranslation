@@ -52,3 +52,5 @@ La bataille : [[ʾAḥʾav|ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]], [[Mikha
 ## Source
 
 7433 · רָמֹת גִּלְעָד
+
+Nature : lieu

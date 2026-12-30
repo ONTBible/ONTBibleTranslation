@@ -48,3 +48,5 @@ Sa maison : [[Lōt]], et [[Mōʾāv]] son demi-frère. La ville d'où ils ont fu
 1151 · בֶּן־עַמִּי
 
 Les dictionnaires comptent ce nom comme un seul, sous le numéro 1151, même s'il s'écrit en deux mots : בֶּן, « fils de », puis עַמִּי, « mon peuple » (*Genèse* 19:38).
+
+Nature : personne · peuple

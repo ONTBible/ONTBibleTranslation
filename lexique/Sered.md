@@ -32,3 +32,5 @@ Ses frères : [[ʾElon-fils-de-Zevulun|ʾÉlōn]] et [[Yaḥleʾel|Yaḥləʾél
 ## Source
 
 5624 · סֶרֶד
+
+Nature : personne

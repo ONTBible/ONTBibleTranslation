@@ -50,3 +50,5 @@ Ce qui le borde : le [[Levanon|Ləvānōn]] au septentrion, le [[Yařdén]] qui 
 
 1551 · גָּלִיל
 G1056 · Γαλιλαία
+
+Nature : lieu

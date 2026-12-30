@@ -34,3 +34,5 @@ La ville d'avant : [[Amfipolis]]. La ville d'après : [[Thessalonike|Thessalonik
 ## Source
 
 G624 · Ἀπολλωνία
+
+Nature : lieu

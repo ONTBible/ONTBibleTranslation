@@ -47,3 +47,5 @@ Quatre ans plus tard, on le retrouve dans le pays. Il emmène encore sept cent q
 ## Source
 
 5018 · נְבוּזַרְאֲדָן
+
+Nature : personne

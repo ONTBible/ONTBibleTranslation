@@ -24,3 +24,5 @@
 ## Source
 
 1227 · בַּקְבּוּק
+
+Nature : personne

@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · עָלֶמֶת
 
 Plusieurs personnes portent ce nom ; le numéro 5964 est le leur à toutes.
+
+Nature : personne

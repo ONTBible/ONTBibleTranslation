@@ -34,3 +34,5 @@ Le frère de sa mère : [[Naḥam-fils-de-Hodiyyah|Naḥam]].
 ## Source
 
 1636 · גַּרְמִי
+
+Nature : peuple

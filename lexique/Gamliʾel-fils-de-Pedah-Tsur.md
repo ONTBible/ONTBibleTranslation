@@ -41,3 +41,5 @@ Une autre personne le porte.
 ## Source
 
 1583 · גַּמְלִיאֵל
+
+Nature : personne

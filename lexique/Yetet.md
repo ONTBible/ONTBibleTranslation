@@ -26,3 +26,5 @@ Yəthéth est le troisième des onze chefs d'[[ʾEdom|ʾĔdōm]] nommés à la f
 ## Source
 
 3509 · יְתֵת
+
+Nature : personne

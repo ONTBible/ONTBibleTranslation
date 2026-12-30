@@ -43,3 +43,5 @@ Une autre personne le porte.
 — · שִׁמְעָא
 
 Plusieurs personnes portent ce nom ; le numéro 8092 est le leur à toutes.
+
+Nature : personne

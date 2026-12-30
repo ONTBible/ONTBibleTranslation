@@ -39,3 +39,5 @@ Le peuple : [[ʾAram|ʾĂřām]]. Le royaume voisin : [[Geshur|Gəshūř]]. La m
 — · מַעֲכָה
 
 Le numéro 4601 sert aussi aux personnes qui portent ce nom.
+
+Nature : lieu

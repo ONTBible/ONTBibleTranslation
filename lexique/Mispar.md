@@ -23,3 +23,5 @@ Mispāř rentre de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]] et les a
 ## Source
 
 4558 · מִסְפָּר
+
+Nature : personne

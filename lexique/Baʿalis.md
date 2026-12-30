@@ -25,3 +25,5 @@ Baʿălīs est **mèlèkh** des fils de [[ʿAmmon|ʿAmmōn]], à l'orient du [[Y
 ## Source
 
 1185 · בַּעֲלִיס
+
+Nature : personne

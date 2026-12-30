@@ -45,3 +45,5 @@ Ses enfants : [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] et peut-être [[Mattityahu
 G256 · Ἁλφαῖος
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

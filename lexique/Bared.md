@@ -37,3 +37,5 @@ Celle qui s'y est arrêtée : [[Hāgāř]].
 ## Source
 
 1260 · בָּרֶד
+
+Nature : lieu

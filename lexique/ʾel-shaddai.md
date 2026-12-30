@@ -52,4 +52,4 @@ Le nom fonctionne comme les autres composés avec *El*. **ʾÉl ʿÈlyōn**, cel
 
 410 + 7706 · אֵל שַׁדַּי
 
-Nature : mot
+Nature : nom divin

@@ -57,3 +57,5 @@ G1115 · Γολγοθᾶ
 Langue : araméen
 
 La forme araméenne est donnée sans ses voyelles.
+
+Nature : lieu

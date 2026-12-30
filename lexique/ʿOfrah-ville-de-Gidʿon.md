@@ -43,3 +43,5 @@ Sa maison : [[Yoʾash-pere-de-Gidʿon|Yōʾāsh]], [[Gidʿon|Gidʿōn]], [[ʾAvi
 ## Source
 
 6084 · עָפְרָה
+
+Nature : lieu

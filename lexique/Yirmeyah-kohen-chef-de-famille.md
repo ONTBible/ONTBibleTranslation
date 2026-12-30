@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · יִרְמְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 3414 est le leur à toutes.
+
+Nature : personne

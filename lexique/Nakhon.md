@@ -26,3 +26,5 @@ Nākhōn est peut-être le propriétaire de cette aire. Ce peut être aussi le n
 ## Source
 
 5225 · נָכוֹן
+
+Nature : personne · lieu

@@ -44,3 +44,5 @@ Trois autres personnes le portent.
 — · עׇמְרִי
 
 Plusieurs personnes portent ce nom ; le numéro 6018 est le leur à toutes.
+
+Nature : personne

@@ -43,3 +43,5 @@ En face : [[Mikhmas|Mikhmās]]. Ceux qui y campent : [[Shaʾul-fils-de-Qish|Shā
 ## Source
 
 1387 · גֶּבַע
+
+Nature : lieu

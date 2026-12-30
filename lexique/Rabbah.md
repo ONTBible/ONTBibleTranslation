@@ -47,3 +47,5 @@ Le peuple : [[ʿAmmon|ʿAmmōn]]. Le siège : [[Dawid|Dāwid]], [[Yoʾav|Yōʾā
 ## Source
 
 7237 · רַבָּה
+
+Nature : lieu

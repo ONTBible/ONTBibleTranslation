@@ -60,3 +60,5 @@ Onze autres personnes le portent.
 G2455 · Ἰούδας
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

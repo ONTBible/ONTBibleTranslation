@@ -32,3 +32,5 @@ Celui qui répare en face : [[Malkiyyah-l-orfevre|Malkiyyāh]]. Celui qui dirige
 ## Source
 
 4663 · מִפְקָד
+
+Nature : lieu

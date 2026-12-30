@@ -26,3 +26,5 @@ Elle met au monde [[Pinḥas|Pīnəḥās]], qui deviendra **kohén** à son tou
 ## Source
 
 6317 · פּוּטִיאֵל
+
+Nature : personne

@@ -21,3 +21,5 @@ La liste des chefs de **kohănīm** suit un rythme simple : pour telle famille, 
 ## Source
 
 6408 · פִּלְטָי
+
+Nature : personne

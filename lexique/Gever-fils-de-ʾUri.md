@@ -33,3 +33,5 @@ Sa maison : [[ʾUri-père-de-Gever|ʾUřī]] son père.
 ## Source
 
 1398 · גֶּבֶר
+
+Nature : personne

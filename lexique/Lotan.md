@@ -41,3 +41,5 @@ Ses enfants : [[Ḥorim|Ḥořī]] et [[Hemam|Hémām]].
 ## Source
 
 3877 · לוֹטָן
+
+Nature : personne

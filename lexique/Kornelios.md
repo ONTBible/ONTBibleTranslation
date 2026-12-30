@@ -49,3 +49,5 @@ Les [[Ioudaioi|Yəhūdīm]] venus avec lui n'en reviennent pas : elle est donné
 G2883 · Κορνήλιος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κορνήλιος.
+
+Nature : personne

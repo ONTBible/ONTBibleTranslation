@@ -32,3 +32,5 @@ Ses frères : [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿăm
 ## Source
 
 5901 · עִירִי
+
+Nature : personne

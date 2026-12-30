@@ -42,3 +42,5 @@ Celui qui n'y était pas : [[Titos]].
 G5174 · Τρῳάς
 
 Ce nom ne nous vient que du grec du Nouveau Testament.
+
+Nature : lieu

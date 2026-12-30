@@ -109,3 +109,5 @@ G2469 · Ἰσκαριώτης
 G2469 · Ἰσκαριώθ
 
 Dans un verset hébreu, יְהוּדָה désigne le fils de Yaʿăqov, sa tribu ou son pays, ou un autre homme. Celui-ci ne nous vient que du grec, Ἰούδας.
+
+Nature : personne

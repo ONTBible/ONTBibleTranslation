@@ -30,3 +30,5 @@ Son fils : [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt]].
 ## Source
 
 308 · אֲחַסְבַּי
+
+Nature : personne

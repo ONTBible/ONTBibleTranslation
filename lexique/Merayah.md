@@ -25,3 +25,5 @@ Vingt-deux chefs de **kohănīm** étaient rentrés de [[Bavel|Bāvèl]]. Le tem
 ## Source
 
 4811 · מְרָיָה
+
+Nature : personne

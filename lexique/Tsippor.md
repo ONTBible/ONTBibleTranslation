@@ -38,3 +38,5 @@ Son fils : [[Balaq|Bālāq]].
 ## Source
 
 6834 · צִפּוֹר
+
+Nature : personne

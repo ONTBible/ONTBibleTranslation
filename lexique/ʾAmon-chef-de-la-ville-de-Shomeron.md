@@ -34,3 +34,5 @@ Une autre personne le porte.
 — · אָמֹן
 
 Plusieurs personnes portent ce nom ; le numéro 526 est le leur à toutes.
+
+Nature : personne

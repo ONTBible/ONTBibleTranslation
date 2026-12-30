@@ -55,3 +55,5 @@ L'autre *ʾōnī* : [[Bèn-ʾŌnī]].
 — · רְאוּבֵן
 
 Les dictionnaires rangent ce nom sous le numéro 7205, celui de Řəʾūvén, la tribu : le texte hébreu y nomme la tribu plus souvent que l'homme dont elle tient son nom.
+
+Nature : personne

@@ -30,3 +30,5 @@ Son fils : [[Malki-fils-d-Ianna|Malkī]].
 G2388 · Ἰανναί
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰαννά.
+
+Nature : personne

@@ -54,3 +54,5 @@ Neriyyah
 ## Source
 
 5374 · נֵרִיָּהוּ
+
+Nature : personne

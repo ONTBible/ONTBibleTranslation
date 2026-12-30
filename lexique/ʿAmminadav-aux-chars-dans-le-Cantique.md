@@ -34,3 +34,5 @@ Deux autres personnes le portent.
 ## Source
 
 5993 · עַמִּינָדָב
+
+Nature : personne

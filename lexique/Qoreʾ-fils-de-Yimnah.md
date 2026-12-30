@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · קוֹרֵא
 
 Plusieurs personnes portent ce nom ; le numéro 6981 est le leur à toutes.
+
+Nature : personne

@@ -52,3 +52,5 @@ Son fils : [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]].
 ## Source
 
 302 · אֲחִיתֹפֶל
+
+Nature : personne

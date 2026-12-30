@@ -37,3 +37,5 @@ Ceux qui sont en face d'eux : [[Hebraioi|ʿIvřīm]]. Le peuple dont leur nom es
 ## Source
 
 G1675 · Ἑλληνιστής
+
+Nature : peuple

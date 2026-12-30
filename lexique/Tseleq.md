@@ -26,3 +26,5 @@ Comment cet homme est-il arrivé là ? Le texte ne l'explique pas. Il n'est pas 
 ## Source
 
 6768 · צֶלֶק
+
+Nature : personne

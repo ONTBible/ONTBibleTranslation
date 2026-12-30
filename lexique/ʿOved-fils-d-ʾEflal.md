@@ -44,3 +44,5 @@ Quatre autres personnes le portent.
 — · עוֹבֵד
 
 Plusieurs personnes portent ce nom ; le numéro 5744 est le leur à toutes.
+
+Nature : personne

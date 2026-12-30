@@ -58,3 +58,5 @@ Deux autres personnes le portent.
 G3017 · Λευί
 
 Les dictionnaires rangent ce nom sous le numéro 3878, celui de Léwī, la tribu : le texte hébreu y nomme la tribu plus souvent que l'homme dont elle tient son nom.
+
+Nature : personne

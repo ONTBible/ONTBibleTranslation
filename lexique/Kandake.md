@@ -30,3 +30,5 @@ Celui qui garde son trésor : [[Le-ministre-venu-de-Kush|le ministre venu de Kū
 G2582 · Κανδάκη
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κανδάκη.
+
+Nature : personne

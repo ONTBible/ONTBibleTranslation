@@ -35,3 +35,5 @@ Celui qui règne jusque-là : [[Shelomoh|Shəlomoh]]. Celui qui la frappe : [[Me
 ## Source
 
 8607 · תִּפְסַח
+
+Nature : lieu

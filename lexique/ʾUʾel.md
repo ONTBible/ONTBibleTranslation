@@ -23,3 +23,5 @@
 ## Source
 
 177 · אוּאֵל
+
+Nature : personne

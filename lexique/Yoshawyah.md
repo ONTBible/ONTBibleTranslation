@@ -33,3 +33,5 @@ Son frère : [[Yerivay|Yəřīvay]].
 ## Source
 
 3145 · יוֹשַׁוְיָה
+
+Nature : personne

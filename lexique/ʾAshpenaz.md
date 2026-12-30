@@ -26,3 +26,5 @@ Le chef des serviteurs leur donne aussi de nouveaux noms (*Daniel* 1:7). [[Daniy
 ## Source
 
 828 · אַשְׁפְּנַז
+
+Nature : personne

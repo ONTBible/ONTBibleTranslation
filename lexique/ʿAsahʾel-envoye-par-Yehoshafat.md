@@ -37,3 +37,5 @@ Trois autres personnes le portent.
 — · עֲשָׂהאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 6214 est le leur à toutes.
+
+Nature : personne

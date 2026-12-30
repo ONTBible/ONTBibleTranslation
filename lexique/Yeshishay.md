@@ -32,3 +32,5 @@ Son fils : [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]].
 ## Source
 
 3454 · יְשִׁישַׁי
+
+Nature : personne

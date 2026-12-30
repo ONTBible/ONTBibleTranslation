@@ -30,3 +30,5 @@ Sa maison : [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām]] son père.
 ## Source
 
 2997 · יִבְנְיָה
+
+Nature : personne

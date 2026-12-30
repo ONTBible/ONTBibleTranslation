@@ -53,3 +53,5 @@ Ses frères : [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿtam|Gaʿtām]], [[Q
 ## Source
 
 8487 · תֵּימָן
+
+Nature : personne · peuple · lieu

@@ -25,3 +25,5 @@ Le livre ne recopie pas cette lettre. Il la cite entre deux autres plaintes, tou
 ## Source
 
 1312 · בִּשְׁלָם
+
+Nature : personne

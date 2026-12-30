@@ -59,3 +59,5 @@ Ses chefs au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] : [[Shall
 4709 · מִצְפָּה
 
 L'autre forme du nom, *Mitspèh*, a le numéro 4708.
+
+Nature : lieu

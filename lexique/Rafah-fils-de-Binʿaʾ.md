@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · רָפָה
 
 Plusieurs personnes portent ce nom ; le numéro 7498 est le leur à toutes.
+
+Nature : personne

@@ -28,3 +28,5 @@ Revenus de [[Bavel|Bāvèl]], Yəʿūʾél et les siens s'installent à [[Yerush
 ## Source
 
 3262 · יְעוּאֵל
+
+Nature : personne

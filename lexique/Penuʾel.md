@@ -64,3 +64,5 @@ Deux autres personnes le portent.
 G5323 · Φανουήλ
 
 Cet homme-ci ne nous vient que du grec de *Luc* 2:36, Φανουήλ. Le nom hébreu est celui du lieu de *Genèse* 32, où [[Peniʾel|Pənīʾél]] est expliqué.
+
+Nature : personne

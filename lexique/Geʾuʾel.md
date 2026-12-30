@@ -31,3 +31,5 @@ Sa maison : [[Makhi|Mākhī]] son père.
 ## Source
 
 1345 · גְּאוּאֵל
+
+Nature : personne

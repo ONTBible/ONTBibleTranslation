@@ -31,3 +31,5 @@ Son frère : [[Pelet-fils-de-Yonatan|Pèlèth]].
 ## Source
 
 2117 · זָזָא
+
+Nature : personne

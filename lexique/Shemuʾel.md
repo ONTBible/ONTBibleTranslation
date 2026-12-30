@@ -70,3 +70,5 @@ Deux autres personnes le portent.
 G4545 · Σαμουήλ
 
 Plusieurs personnes portent ce nom ; le numéro 8050 est le leur à toutes.
+
+Nature : personne

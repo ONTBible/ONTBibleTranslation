@@ -35,3 +35,5 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père ; ses f
 6786 · צְמָרִי
 
 Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַצְּמָרִי, en *Genèse* 10:18 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+
+Nature : peuple

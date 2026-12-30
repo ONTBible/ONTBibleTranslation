@@ -28,3 +28,5 @@ Il commence par flatter le gouverneur, à qui le pays doit « *une grande paix*
 G5061 · Τέρτυλλος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Τέρτυλλος.
+
+Nature : personne

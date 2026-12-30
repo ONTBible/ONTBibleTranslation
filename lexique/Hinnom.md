@@ -61,3 +61,5 @@ Ben-Hinnom
 ## Source
 
 2011 · הִנֹּם
+
+Nature : personne · lieu

@@ -54,3 +54,5 @@ Les villes : [[Ninweh|Nīnəwéh]], [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[K�
 ## Source
 
 804 · אַשּׁוּר
+
+Nature : personne · peuple · lieu

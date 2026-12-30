@@ -33,3 +33,5 @@ Ses frères et sœurs : [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokh
 ## Source
 
 3354 · יְקוּתִיאֵל
+
+Nature : personne

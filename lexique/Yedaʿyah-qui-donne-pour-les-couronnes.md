@@ -38,3 +38,5 @@ Trois autres personnes le portent.
 — · יְדַעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 3048 est le leur à toutes.
+
+Nature : personne

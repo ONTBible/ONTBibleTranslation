@@ -25,3 +25,5 @@ Le texte ne dit ni leurs noms, ni combien ils étaient. *2 Rois* 25:23 raconte l
 ## Source
 
 5778 · עוֹפַי
+
+Nature : personne

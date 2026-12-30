@@ -39,3 +39,5 @@ Deux autres personnes le portent.
 — · אִמֵּר
 
 Plusieurs personnes portent ce nom ; le numéro 564 est le leur à toutes.
+
+Nature : personne

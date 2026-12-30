@@ -57,3 +57,5 @@ Le champ où le chariot s'arrête : [[Yehoshuaʿ-de-Bet-Shemesh|Yəhōshuaʿ]]. 
 ## Source
 
 1053 · בֵּית שֶׁמֶשׁ
+
+Nature : lieu

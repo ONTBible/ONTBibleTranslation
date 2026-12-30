@@ -41,3 +41,5 @@ Deux autres personnes le portent.
 — · זַבְדִּי
 
 Plusieurs personnes portent ce nom ; le numéro 2067 est le leur à toutes.
+
+Nature : personne

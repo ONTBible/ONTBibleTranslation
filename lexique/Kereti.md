@@ -34,3 +34,5 @@ Et pourtant, ==ce sont eux qui gardent le roi==. Avec les [[Peleti|Pəléthī]],
 ## Source
 
 3774 · כְּרֵתִי
+
+Nature : peuple

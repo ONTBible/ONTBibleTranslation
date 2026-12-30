@@ -36,3 +36,5 @@ Le dieu : [[Dagon|Dāgōn]]. L'autre ville du même nom : [[Bet-Dagon-de-Yehudah
 — · בֵּית דָּגֹן
 
 Le numéro 1016 sert aussi à [[Bet-Dagon-de-Yehudah|Béth Dāgōn, ville de Yəhūdāh]].
+
+Nature : lieu

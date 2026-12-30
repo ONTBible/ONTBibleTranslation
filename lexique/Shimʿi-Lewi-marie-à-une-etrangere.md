@@ -52,3 +52,5 @@ Celui-ci vit au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Il a épousé
 — · שִׁמְעִי
 
 Plusieurs personnes portent ce nom ; le numéro 8096 est le leur à toutes.
+
+Nature : personne

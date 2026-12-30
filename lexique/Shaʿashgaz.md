@@ -26,3 +26,5 @@ Elle y reste. Elle ne reverra le roi que s'il en a envie et « *l'appelle par s
 ## Source
 
 8190 · שַׁעֲשְׁגַז
+
+Nature : personne

@@ -49,3 +49,5 @@ Les cinq villes : [[ʿAzzāh]], [[ʾAshdōd]], [[ʿÈqřōn]], et Gath avec [[ʾ
 ## Source
 
 1661 · גַּת
+
+Nature : lieu

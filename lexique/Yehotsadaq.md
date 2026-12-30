@@ -53,3 +53,5 @@ Son fils : [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
 ## Source
 
 3087 · יְהוֹצָדָק
+
+Nature : personne

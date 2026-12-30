@@ -31,3 +31,5 @@ Sa fille : [[Mehetavʾel-fille-de-Matred|Məhétavʾél]].
 ## Source
 
 4308 · מַטְרֵד
+
+Nature : personne

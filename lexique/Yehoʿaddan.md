@@ -35,3 +35,5 @@ Son fils : [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]].
 ## Source
 
 3086 · יְהוֹעַדָּן
+
+Nature : personne

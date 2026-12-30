@@ -67,3 +67,5 @@ Quinze autres personnes le portent, sous sa forme courte ou sa forme longue.
 — · יוֹנָתָן
 
 Plusieurs personnes portent ce nom ; les numéros 3129 (forme courte) et 3083 (forme longue) sont les leurs à toutes. Celui que le texte nomme le plus est [[Yehonatan|Yəhōnāthān, fils de Shāʾūl]].
+
+Nature : personne

@@ -32,3 +32,5 @@ Ses frères : [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Yosef-fils-d-ʾAsaf|Yōséf]]
 ## Source
 
 841 · אֲשַׂרְאֵלָה
+
+Nature : personne

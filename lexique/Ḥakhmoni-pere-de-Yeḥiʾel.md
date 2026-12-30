@@ -30,3 +30,5 @@ Son fils : [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél]].
 — · חַכְמוֹנִי
 
 Plusieurs personnes portent ce nom ; le numéro 2453 est le leur à toutes.
+
+Nature : personne · peuple

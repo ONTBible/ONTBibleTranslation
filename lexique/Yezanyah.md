@@ -36,3 +36,5 @@ Sa maison : [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]] son père.
 ## Source
 
 3153 · יְזַנְיָה
+
+Nature : personne

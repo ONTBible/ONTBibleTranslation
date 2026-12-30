@@ -42,3 +42,5 @@ Le chef dont on retrouve les hommes à Yaʿzéř, sous [[Dawid|Dāwid]] : [[Yeri
 ## Source
 
 3270 · יַעְזֵר
+
+Nature : lieu

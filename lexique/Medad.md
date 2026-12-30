@@ -27,3 +27,5 @@ Un garçon court le dire à [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōs
 ## Source
 
 4312 · מֵידָד
+
+Nature : personne

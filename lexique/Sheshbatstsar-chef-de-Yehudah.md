@@ -35,3 +35,5 @@ Un autre homme est aussi gouverneur, et on dit aussi que ses mains ont fondé la
 ## Source
 
 8339 · שֵׁשְׁבַּצַּר
+
+Nature : personne

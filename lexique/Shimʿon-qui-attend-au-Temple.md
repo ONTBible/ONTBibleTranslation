@@ -74,3 +74,5 @@ Treize autres personnes le portent, sans compter [[Kefaʾ|Kéfāʾ]], qui s'appe
 G4826 · Συμεών
 
 Cet homme ne nous vient que du grec de *Luc*, Συμεών. L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

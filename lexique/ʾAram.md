@@ -61,3 +61,5 @@ Deux autres personnes le portent.
 
 758 · אֲרָם
 G4947 · Συρία
+
+Nature : personne · peuple

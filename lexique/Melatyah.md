@@ -23,3 +23,5 @@ Məlatyāh est « *le [[Givʿon|Givʿōnī]]* », l'homme de [[Givʿon|Givʿō
 ## Source
 
 4424 · מְלַטְיָה
+
+Nature : personne

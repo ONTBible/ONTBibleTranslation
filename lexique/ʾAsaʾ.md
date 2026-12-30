@@ -68,3 +68,5 @@ G760 · Ἀσάφ
 Plusieurs personnes portent ce nom ; le numéro 609 est le leur à toutes.
 
 Le même numéro désigne aussi un Léwī des listes (*1 Chroniques* 9:16).
+
+Nature : personne

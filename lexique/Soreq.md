@@ -37,3 +37,5 @@ Celle qui y vit : [[Delilah|Dəlīlāh]]. Celui qui y descend : [[Shimshon|Shims
 ## Source
 
 7796 · שֹׂרֵק
+
+Nature : lieu

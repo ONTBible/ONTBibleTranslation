@@ -42,3 +42,5 @@ Six autres personnes le portent.
 — · עֵילָם
 
 Plusieurs personnes portent ce nom ; le numéro 5867 est le leur à toutes.
+
+Nature : personne

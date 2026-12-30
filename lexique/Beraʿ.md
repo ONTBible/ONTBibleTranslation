@@ -32,3 +32,5 @@ Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿo
 ## Source
 
 1298 · בֶּרַע
+
+Nature : personne

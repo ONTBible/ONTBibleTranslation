@@ -31,3 +31,5 @@ Son fils : [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]].
 ## Source
 
 1202 · בַּעֲשֵׂיָה
+
+Nature : personne

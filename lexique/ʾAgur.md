@@ -53,3 +53,5 @@ Ce qu'il avoue ne pas avoir : **ḥokhmāh**. Celui que la tradition y reconnaî
 ## Source
 
 94 · אָגוּר
+
+Nature : personne

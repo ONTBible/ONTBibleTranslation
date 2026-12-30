@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · כַּלְכֹּל
 
 Plusieurs personnes portent ce nom ; le numéro 3633 est le leur à toutes.
+
+Nature : personne

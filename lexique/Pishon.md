@@ -47,3 +47,5 @@ Le pays qu'il entoure : [[Ḥăwīlāh]].
 ## Source
 
 6376 · פִּישׁוֹן
+
+Nature : lieu

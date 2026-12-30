@@ -39,3 +39,5 @@ L'homme guéri à [[Lustra]] : [[L-infirme-de-Lustra|l'infirme de Lustra]].
 ## Source
 
 G1191 · Δέρβη
+
+Nature : lieu

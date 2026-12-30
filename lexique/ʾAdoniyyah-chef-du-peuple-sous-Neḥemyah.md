@@ -29,3 +29,5 @@ Dans la liste du premier retour, la famille placée juste avant [[Bigway-ancêtr
 — · אֲדֹנִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 138 est le leur à toutes.
+
+Nature : personne

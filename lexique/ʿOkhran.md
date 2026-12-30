@@ -36,3 +36,5 @@ Son fils : [[Pagʿiʾel|Pagʿīʾél]].
 ## Source
 
 5918 · עׇכְרָן
+
+Nature : personne

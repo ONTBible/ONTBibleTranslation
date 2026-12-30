@@ -36,3 +36,5 @@ Ses enfants : [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] et [[Yehudah-second-sur-
 ## Source
 
 5570 · סְנָאָה
+
+Nature : peuple · lieu

@@ -28,3 +28,5 @@ Bien des années après, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] part à son to
 ## Source
 
 140 · אֲדֹנִיקָם
+
+Nature : personne

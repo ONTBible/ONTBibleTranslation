@@ -32,3 +32,5 @@ Son fils : [[Nangai]].
 G3092 · Μάαθ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Μαάθ.
+
+Nature : personne

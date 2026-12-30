@@ -27,3 +27,5 @@ Akhaikos est nommé en dernier. Il appartenait peut-être à la maison de [[Stef
 G883 · Ἀχαϊκός
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀχαϊκός.
+
+Nature : personne

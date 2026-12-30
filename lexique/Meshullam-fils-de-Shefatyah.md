@@ -60,3 +60,5 @@ Sa maison : [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]] son père.
 — · מְשֻׁלָּם
 
 Plusieurs personnes portent ce nom ; le numéro 4918 est le leur à toutes.
+
+Nature : personne

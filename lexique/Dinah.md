@@ -41,3 +41,5 @@ Ses frères : [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Ya�
 ## Source
 
 1783 · דִּינָה
+
+Nature : personne

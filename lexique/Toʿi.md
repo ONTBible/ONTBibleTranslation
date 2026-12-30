@@ -35,3 +35,5 @@ Son fils : [[Yoram-fils-de-Toʿi|Yōřām]].
 ## Source
 
 8583 · תֹּעִי
+
+Nature : personne

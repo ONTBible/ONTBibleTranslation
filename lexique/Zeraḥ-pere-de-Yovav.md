@@ -43,3 +43,5 @@ Cinq autres personnes le portent.
 — · זֶרַח
 
 Plusieurs personnes portent ce nom ; le numéro 2226 est le leur à toutes.
+
+Nature : personne

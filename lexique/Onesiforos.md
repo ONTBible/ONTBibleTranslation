@@ -27,3 +27,5 @@
 G3683 · Ὀνησίφορος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ὀνησίφορος.
+
+Nature : personne

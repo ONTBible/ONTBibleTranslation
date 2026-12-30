@@ -68,3 +68,5 @@ Ses enfants : [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]
 
 7597 · שְׁאַלְתִּיאֵל
 G4528 · Σαλαθιήλ
+
+Nature : personne

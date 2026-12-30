@@ -37,3 +37,5 @@ Deux autres personnes le portent.
 — · בַּעֲנָא
 
 Plusieurs personnes portent ce nom ; le numéro 1195 est le leur à toutes.
+
+Nature : personne

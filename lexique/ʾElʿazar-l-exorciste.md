@@ -45,3 +45,5 @@ Celui dont il invoque le nom : [[Shelomoh|Shəlomoh]].
 — · אֶלְעָזָר
 
 Son nom ne nous vient que du grec de *Yōséf bén Mattithyāhū*, Ἐλεάζαρος. Les dictionnaires numérotent le nom hébreu 499.
+
+Nature : personne

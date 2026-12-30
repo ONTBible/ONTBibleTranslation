@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · מָרֵשָׁה
 
 Plusieurs personnes portent ce nom ; le numéro 4762 est le leur à toutes.
+
+Nature : personne · lieu

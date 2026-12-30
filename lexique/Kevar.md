@@ -48,3 +48,5 @@ Celui qui y voit : [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Le pays : [[Bāvèl]], les 
 ## Source
 
 3529 · כְּבָר
+
+Nature : lieu

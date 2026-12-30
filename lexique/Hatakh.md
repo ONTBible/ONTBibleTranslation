@@ -35,3 +35,5 @@ Ensuite, le récit dit seulement qu'« *on rapporta* » les paroles d'[[ʾEste
 ## Source
 
 2047 · הֲתָךְ
+
+Nature : personne

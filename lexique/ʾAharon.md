@@ -87,3 +87,5 @@ Sa tribu : [[Léwī]]. L'autre **kohén** : [[Malkī-Tsèdèq]].
 
 175 · אַהֲרֹן
 G2 · Ἀαρών
+
+Nature : personne
