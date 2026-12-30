@@ -445,15 +445,9 @@ unités, sans changer une lettre : *Bereshit* passe de 483 blocs de versets à
   n'est pas attestée dans le témoin, qui n'en porte que des dérivés :
   `מְחֹקֵק` le législateur, `חֲקֻקִים` gravés, `מְחֻקָּק` inscrit. C'est une forme
   de dictionnaire, et elle est gardée comme telle.)* Non « loi » ni « décret » : ce qui est gravé ==tient de soi-même==, on ne le rediscute pas, et le reste s'y appuie. Son jumeau masculin, *ḥoq* (חֹק), a le même sens de départ et ses emplois à lui : la part qui revient à quelqu'un, la limite qu'on ne passe pas. ==La différence ne se force pas== : aucun verset ne porte les deux (mesuré le 23 décembre 2026), et *Jérémie* 31:35-36 dit l'un puis l'autre de la même chose. C'est le nom ONT des énoncés permanents du corpus, et le pluriel donne son nom au dossier.
-  ==Un mot qui nomme le texte qu'on lit ne se balise pas.== *« la première
-  ḥuqqah »*, *« cette ḥuqqah dit »* restent nus : le mot y désigne ==le genre
-  du texte sous les yeux==, non le concept. Le gras est une promesse — *ce mot
-  cache quelque chose que le français rate* —, et il n'y a rien à apprendre en
-  touchant le nom de ce qu'on est en train de lire. ==Une marque qui promet sans
-  tenir s'use.== Même principe que le §2.10 : *le niveau 3 ne double pas la
-  marque*, parce que le contexte porte déjà la chose. On balise donc `**ḥuqqah**`
-  ==là où il désigne la chose elle-même== — la feuille d'introduction, une fiche,
-  un passage qui l'explique —, et nulle part ailleurs.
+  ==Le mot s'ouvre partout==, même quand il nomme le texte qu'on est en train de
+  lire : décision de l'auteur du 30 décembre 2026 (« Tout mot translittéré
+  s'ouvre », avant le §2.5 bis). La règle inverse, du 8 septembre, est retirée.
 - `**tevel**` — intraduisible : la terre ==en tant qu'elle est habitée et
   productive== (תֵּבֵל). Non « le monde », qui importe le *kosmos* grec — un tout
   ordonné qu'on contemple du dehors —, ni « l'univers ». Le mot ==ne prend jamais
@@ -657,10 +651,11 @@ opérations distinctes, et les synonymes français les écrasent en une seule.
   et le domaine de la royauté== (מַלְכוּת · מַמְלָכָה · מְלוּכָה). Trois mots
   pour ce que le français dit par « royaume » et « royauté ». ==La répartition est mesurée, et
   elle est grammaticale avant d'être sémantique== — relevée sur les 232 emplois
-  du témoin le 12 septembre 2026 :
+  du témoin le 12 septembre 2026, les pluriels recomptés le 30 décembre sur la
+  morphologie du témoin (un seul sur 91, et 49 sur 117) :
 
-      malkhut     91    4 % de pluriels ·  48 % de suffixes possessifs
-      mamlakhah  117   31 %             ·  11 %
+      malkhut     91    1 % de pluriels ·  48 % de suffixes possessifs
+      mamlakhah  117   42 %             ·  11 %
       melukhah    24    0 %             ·   0 %
 
   La **malkhut** est ==la charge== : près d'un emploi sur deux la rattache à
@@ -841,7 +836,37 @@ plus maintenant ==qu'une seule chose==.
 
 **Appliquer dès la rédaction** — ne pas attendre une passe séparée.
 
-**`**...**` est EXCLUSIVEMENT réservé aux intraduisibles** — jamais pour l'emphase (mettre en valeur une phrase, un mot ordinaire ou un titre), **y compris dans les feuilles d'introduction et les notes** : le gras déclencherait à tort le style « Transliteration » d'Affinity au copier-coller, et l'app afficherait le mot en or, touchable, ouvrant une fiche de lexique vide. Pour l'emphase ordinaire, utiliser l'italique `*...*` ; pour une **accentuation**, voir §2.5 bis.
+**Tout mot translittéré s'ouvre — décision de l'auteur du 30 décembre 2026.**
+Ses mots, devant un *ha-Māshīaḥ* resté en italique : *« tout ce que tu repères
+dans mes fiches qui est directement écrit en translittération, aie le réflexe de
+lui donner une fiche et de le rendre cliquable »*. Le lecteur qui rencontre un
+mot hébreu ou grec au milieu d'une phrase française doit pouvoir le toucher.
+
+*(Pas de liste ici : le pipeline lirait chaque tiret du §2.5 comme une entrée.)*
+
+==Un mot== s'écrit `**mot**`, un nom de personne ou de lieu `[[clé|nom]]`.
+Deux mots qui se suivent s'ouvrent chacun.
+
+==Un mot sans fiche en reçoit une== (§2.5 ter), dans le même travail.
+
+==Une forme que deux fiches revendiquent== nomme la sienne :
+`**clé|mot**`. *Bənōth* est « les filles » ou « bâtir », et la phrase dit
+laquelle : `**bat|bənōth**`. ==Pas encore dans le corpus publié== : la
+branche `app-store`, qui bâtit l'app en vente, ne la lit pas.
+
+==Un mot grec== ouvre le lexique grec par `**grec/psukhē|psukhē**`. Même
+réserve : pas dans le corpus publié avant que la version de l'app qui l'ouvre
+soit en vente.
+
+Restent en italique : une phrase hébraïque citée (trois mots ou plus), le titre
+d'un livre, les consonnes d'une racine (*q-d-sh*), le nom d'une lettre ou d'une
+forme de grammaire (*piel*), et, dans une fiche, le mot dont elle est la fiche.
+
+Ce que ça étend : « intraduisible » n'est plus le critère du gras. Un mot que
+l'ONT traduit (*bāřāʾ*, « orchestrer ») s'ouvre lui aussi quand le texte
+l'écrit en translittération. Le gras d'insistance, lui, reste interdit.
+
+**`**...**` est EXCLUSIVEMENT réservé aux mots translittérés** — jamais pour l'emphase (mettre en valeur une phrase, un mot ordinaire ou un titre), **y compris dans les feuilles d'introduction et les notes** : le gras déclencherait à tort le style « Transliteration » d'Affinity au copier-coller, et l'app afficherait le mot en or, touchable, ouvrant une fiche de lexique vide. Pour l'emphase ordinaire, utiliser l'italique `*...*` ; pour une **accentuation**, voir §2.5 bis.
 
 **Jusqu'où porte cet interdit — écrit le 8 septembre 2026, parce qu'il ne
 l'était pas.** La règle vaut pour ==ce qui est distribué== : le corps des

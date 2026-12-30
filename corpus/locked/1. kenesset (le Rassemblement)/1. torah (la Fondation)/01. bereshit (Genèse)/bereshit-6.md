@@ -45,19 +45,3 @@
 ---
 
 *Bə-řéʾshīth 6 — Version 1.0 — verrouillée*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 6 :*
-- *Bəné hā-ʾĕlohīm — "les fils d'**ʾĔlohīm**" (des êtres célestes, comme en *Job* 1:6, 2:1 et 38:7 ; l'autre lecture ancienne : les fils des juges)*
-- *==Nəfīlīm== — laissé en hébreu (intraduisible — ambiguïté délibérée du texte)*
-- *Bəřīth — "alliance" (première occurrence — cadre d'existence établi unilatéralement par **ʾĔlohīm**, [[Noaḥ]] entre dedans sans en être le co-signataire)*
-- *Nāḥam — laissé en hébreu (intraduisible — au-dedans, quelque chose change de côté)*
-- *Ḥén — "faveur" (initiative du donneur — le texte ne dit rien de plus)*
-- *Tsaddīq — "juste" (conformité fonctionnelle à la relation)*
-- *Tāmīm — "intègre" (entier, sans fissure — non "parfait" au sens moral)*
-- *Ḥāmās — "la brutalité" (violence destructrice de l'ordre fonctionnel)*
-- *Tévāh — "l'arche" (coffre flottant — non un navire qui se gouverne)*
-- *Mabbūl — "le déluge" (terme technique — retour des eaux primordiales, décréation)*
-- *Shāḥath — "se corrompre / détruire" (même racine pour la corruption humaine et l'acte divin)*
-- *Yétsèř — "ce que forme" (ce qu'on façonne au-dedans de soi — de yātsař, le potier)*
-- *Bāsāř — "la chair" (dimension mortelle et créaturelle de l'être)*
-- *Kofèř — "poix" (l'akkadien kupru ; écho de kāfař/expiation, non parenté)*
-- *Bə-řéʾshīth 7 : *Bə-řéʾshīth* 7-8 — le déluge lui-même (décréation et re-création)*

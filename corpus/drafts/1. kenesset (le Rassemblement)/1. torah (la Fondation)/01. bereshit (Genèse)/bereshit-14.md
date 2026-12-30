@@ -48,15 +48,3 @@
 ---
 
 *Bə-řéʾshīth 14 — Version 1.0 — en cours*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 14 :*
-- *==ʾÉl ʿÈlyōn== (אֵל עֶלְיוֹן) — intraduisible, laissé en hébreu. *ʿÈlyōn* de *ʿālāh* (monter, s'élever) — **ʾÉl** le Souverain élevé. Combiné avec **YHWH** au v.22 : **YHWH** **ʾÉl ʿÈlyōn** — identification explicite par [[ʾAvřām]] des deux noms divins*
-- *==Kohén== (כֹּהֵן) — intraduisible. Non pas "prêtre" : l'homme de l'entre-deux, tourné vers [[ʾAvřām]] (v.19) puis vers **ʾÉl ʿÈlyōn** (v.20). Premier emploi — [[Malkī-Tsèdèq]], roi-**kohén** de [[Shālém]]*
-- *Tsèdèq (צֶדֶק) — l'ordre juste. Dans le shém de [[Malkī-Tsèdèq]] : "mon roi est tsèdèq" ou "roi de tsèdèq"*
-- *Qonéh shāmayim wā-ʾāřèts — "fondateur et maître des **shāmayim** et de l'**ʾèřèts**" : double dimension de *qānāh* (fonder/créer ET posséder/maîtriser)*
-- *Hā-ʿivřī (הָעִבְרִי) — "l'Hébreu". Première occurrence. Deux explications proposées : celui qui vient de l'autre côté (*ʿāvař*, traverser) ou le descendant d'*==ʿÉvèř==* (Bə-řéʾshīth 10). L'ONT ne tranche pas*
-- *Ḥānīkh (חֲנִיכָיו) — "hommes d'armes entraînés". De *ḥānakh* (initier, dédier) — même racine que Ḥănukkāh*
-- *Baʿălé vəřīth (בַּעֲלֵי בְרִית) — "maîtres-de-l'alliance" : les alliés d'[[ʾAvřām]] dans une structure de traité formel*
-- *Maʿăséř (מַעֲשֵׂר) — "dîme" : le dixième comme reconnaissance d'une autorité. Ambiguïté du sujet au v.20 maintenue*
-- *Miggén (מִגֵּן) — "a livré" : l'oreille y entend *māgén*, le bouclier*
-- *[[Dān]] (דָּן) — anachronisme signalé : nom futur projeté sur le lieu présent (s'appelait Layish)*
-- *Bə-řéʾshīth 15 : Genèse 15:1-21 — l'alliance entre les morceaux (*bəřīth bén ha-bəthāřīm*). [[ʾAvřām]] s'y appuie sur **YHWH** (**ʾĕmūnāh**), et cela lui est compté comme **tsədāqāh***

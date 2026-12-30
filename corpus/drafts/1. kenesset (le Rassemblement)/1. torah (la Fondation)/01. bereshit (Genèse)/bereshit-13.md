@@ -41,17 +41,3 @@
 ---
 
 *Bə-řéʾshīth 13 — Version 1.0 — en cours*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 13 :*
-- *Kāvéd məʾod — "très lourd" : même racine que **kāvōd**, le mot qui dira les troupeaux de Yaʿăqov (Genèse 31:1)*
-- *Miqnèh — "bétail, cheptel" : de qānāh (acquérir)*
-- *Řīv — "contention" : terme juridico-pastoral du conflit de ressources*
-- *Kikkař — "plaine/disque" : la forme plate et circulaire du bassin du [[Yařdén]]*
-- *Mashqèh — "irriguée" : de shāqāh (abreuver)*
-- *Mi-qèdèm — "vers l'Orient" ; mot à mot "depuis l'orient", ou "du côté de l'orient" (Genèse 2:8). La tournure accompagne ceux qui s'éloignent (Genèse 3:24 ; 11:2)*
-- *Řāʿīm wə-ḥattāʾīm — foncièrement **řaʿ** et **ḥattāʾīm** : **řaʿ** (état) + **ḥātāʾ** (acte) — les deux dimensions cumulées*
-- *==ʿAd-ʿōlām== — intraduisible : jusqu'à l'**ʿōlām**, jusqu'au bout d'un temps dont on ne voit pas la fin (construit translittéré en entier ; **ʿōlām** posé en *Genèse* 3:22)*
-- *Ka-ʿăfař hā-ʾāřèts — "comme la poussière de l'**ʾèřèts**" : ʿāfāř = même terme que la matière d'où l'**ʾĀdām** a été façonné*
-- *Hithhallékh bā-ʾāřèts — "parcours l'**ʾèřèts**" : même verbe que le cheminement de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] et [[Noaḥ]] avec YHWH — ici appliqué à la Terre promise*
-- *ʾÉloné [[Mamřéʾ]] — "chênes/térébinthes de [[Mamřéʾ]]" : de grands arbres qui servent de repère*
-- *[[Ḥèvřōn]] — "[[Ḥèvřōn]]" : on y entend ḥāvéř (le compagnon) — premier ancrage durable d'[[ʾAvřāhām]] dans le pays*
-- *Bə-řéʾshīth 14 : Genèse 14:1-24 — la guerre des rois et [[Malkī-Tsèdèq]]. [[Malkī-Tsèdèq]] ("mon roi est tsèdèq" ou "roi de tsèdèq") est **kohén** de **ʾÉl ʿÈlyōn** — premier emploi de ce nom divin dans l'ONT*

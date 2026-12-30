@@ -14573,4 +14573,59 @@ Le corpus construit avant et après, par les pipelines de `webapp` et de
 |---|---|
 | `ONTBibleTranslation` | ==ne se fusionne qu'une fois `app-store` capable de lire ces noms== : la CI du vault juge avec son pipeline. Une branche ouverte avant le déplacement y porte ses nouveaux textes, sinon le pipeline refuse de construire et nomme les fichiers |
 | `ONTBibleApp` | rien de plus : #926 et #928 lisent les deux rangements |
+
+## 30 décembre 2026 — un mot doré sans fiche dans une ḥuqqah fait échouer la construction
+
+Les ḥuqqot passent maintenant par les mêmes étapes que les chapitres et les
+fiches (app #1173) : une forme fléchie mène à la fiche qui la déclare, et une
+translittération entre parenthèses s'ouvre quand sa fiche existe. Avant, ces
+mots étaient dorés et n'ouvraient rien, et aucun contrôle ne le voyait.
+
+==Qui écrit une ḥuqqah doit le savoir== : un `**mot**` ou un `[[nom]]` dont la
+fiche n'existe pas arrête la construction du corpus. Il faut écrire la fiche, ou
+déclarer la forme dans les `## Formes` de celle qui existe.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | rien à reprendre : le corpus public sort identique, octet pour octet |
+| `ONTBibleApp` | fusionné sur `device`, à promouvoir avec la suite |
+| `ONTBibleWebapp` | rien. Il n'appelle pas le contrôle dont la signature a changé |
+
+## 30 décembre 2026 — tout mot translittéré s'ouvre
+
+**Ce qui traverse** : Gloire a lu un *ha-Māshīaḥ* en italique, qui n'ouvrait
+rien, et a posé la règle : un mot écrit directement en translittération a sa
+fiche et s'ouvre (`CLAUDE.md` §2.5). Une unité peut donc porter bien plus de
+mots d'or qu'avant.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | la règle, et des marques à poser dans les textes publics quand la prochaine version de l'app sera en vente |
+| `ONTBibleApp` | #1175 : `**clé|mot**` nomme la fiche d'une forme que plusieurs revendiquent. #1180 : `**grec/psukhē|psukhē**` donne le lemme `grc-psukhe`, que l'app ouvre depuis #1177 |
+| `ONTBibleWebapp` | un mot d'or peut porter un lemme `grc-…` : il ouvre la fiche du lexique grec. Aucun n'est publié avant la 1.1.0 |
+
+## 30 décembre 2026 — les notes de fin quittent les textes en draft et en locked
+
+Décision de l'auteur : les notes de fin servent à écrire. Elles restent tant que
+le texte est en in-writing, et partent quand il passe en draft ou en locked.
+Trente-deux unités déjà publiées en portaient ; elles n'en portent plus.
+
+- **Ce qui part** : les « Décisions terminologiques » du pied, et les sections
+  « Notes… » qui suivent le dernier verset.
+- **Ce qui reste** : la ligne d'état, et ce qui relie le texte au corpus —
+  « Ancrages dans le corpus ONT », « Parallèles bibliques », et dans une ḥuqqah
+  « Ce que la ḥuqqāh engage dans le corpus ».
+- **Comment** : `scripts/end_notes.py` garde d'abord une copie complète dans une
+  archive privée, puis retire. Sans argument, il contrôle, et la CI le lance.
+
+L'introduction de *Tōlədōth ʾĀdām wə-Ḥawwāh* était lue tout entière comme un pied
+de page, parce qu'elle contient le mot « versions » : ses titres et ses tableaux
+sortaient en petit, sous « Décisions terminologiques ». Son filet est retiré, elle
+redevient le corps de la feuille.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | fait. Une unité qui passe en draft ou en locked passe d'abord par le script |
+| `ONTBibleApp` | rien d'obligatoire : un pied sans notes n'affiche déjà que l'état. Le mot « version » ne devrait compter pour un pied que suivi d'un numéro |
+
 | `ONTBibleWebapp` | rien |

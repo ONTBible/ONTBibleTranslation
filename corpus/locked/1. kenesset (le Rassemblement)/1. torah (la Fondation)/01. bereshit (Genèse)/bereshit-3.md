@@ -76,14 +76,3 @@ Frappé de dysfonctionnement (*ʾăřūřāh* / אֲרוּרָה) *[de *ʾāřa�
 ---
 
 *Bə-řéʾshīth 3 — Version 1.0 — verrouillée*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 3 :*
-- *Nāḥāsh — "serpent" (traduit — pas un intraduisible)*
-- *ʿĀřūm — "habile" (capacité fonctionnelle neutre, non jugement moral)*
-- *ʾĀřūř — "frappé de dysfonctionnement" (la dotation demeure mais devient dysfonctionnelle — non son absence totale)*
-- *==ʾĪsh== / ==ʾishshāh== — (*ʾīsh* / אִישׁ) et (*ʾishshāh* / אִשָּׁה) — niveau 3 appliqué systématiquement en corps de texte*
-- *Kothnōth ʿōř — "enveloppes de peau" (ʿōř = peau, sans doute d'un animal ; *kothnōth*, le mot des tuniques des **kohănīm** ; geste non commenté par le texte)*
-- *Təshūqāh — "aspiration" (orientation profonde de l'être vers)*
-- *ʿItstsāvōn — "douleur" (travail douloureux / gestation douloureuse)*
-- *[[Ḥawwāh]] — laissé en hébreu (mère de tout vivant)*
-- ***kəřuvīm** — laissés en hébreu*
-- *Māshal (v.16) — "exercer une domination" (même terme que gouvernance des luminaires, réorganisation dysfonctionnelle)*

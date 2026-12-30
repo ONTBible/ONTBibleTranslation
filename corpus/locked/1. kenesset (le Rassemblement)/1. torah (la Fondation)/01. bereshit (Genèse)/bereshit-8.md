@@ -35,15 +35,3 @@
 ---
 
 *Bə-řéʾshīth 8 — Version 1.0 — verrouillée*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 8 :*
-- *Qèshèth — "arc" (arc de guerre et arc-en-ciel : un seul mot hébreu. **ʾĔlohīm** dit « mon arc », et il le pose dans le nuage ; ailleurs, son arc est tendu, *Lamentations* 2:4. Niveau 3 : arc (*qèshèth* / קֶשֶׁת))*
-- *Bəřīth — "alliance" confirmé. Première occurrence développée : unilatérale, **ʾĔlohīm** seul s'engage. Niveau 3 : **bəřīth** (*bəřīthī* / בְּרִיתִי))*
-- *Méqīm — "établissant" (qūm : faire se tenir — non kāřath : couper)*
-- *Zākhař — "porter attention à" (se souvenir, et un acte suit)*
-- *Li-zkoř — "porter attention à" (*li-zkoř* / לִזְכֹּר) : se tourner vers quelqu'un et agir pour lui. L'arc en est le mémorial vivant*
-- *==ʿŌlām== — intraduisible : l'horizon temporel que le regard humain ne peut pas discerner. Non pas l'éternité abstraite des Grecs. Construits translittérés en entier : **bəřīth-ʿōlām**, **lə-dořoth-ʿōlām***
-- *Mōřāʾ / Ḥath — "crainte / terreur" — les deux termes de la nouvelle relation humains-animaux post-déluge*
-- *Dam — "sang" identifié à la **nèfèsh** : prohibition universelle et ante-Sinai*
-- *Hinənī — "me voici" — même ouverture qu'en *Genèse* 6:17, où **ʾĔlohīm** annonçait les eaux*
-- *==ʾĀdām== — intraduisible. Dans les paroles de droit de Bə-řéʾshīth 8, l'hébreu dit *hā-ʾādām*, avec l'article : toute l'humanité. Et le mot garde le miroir du v.6 (*shofékh dam hā-ʾādām, bā-ʾādām dāmō yishshāfékh*)*
-- *Bə-řéʾshīth 9 : Genèse 9:18-29 — l'incident de la vigne, la malédiction de [[Kenaʿan|Kənaʿan]]*

@@ -15,18 +15,6 @@
 ¹³ Alors les **gibbarayaʾ** tombèrent, les uns par les autres, les autres par le jugement qui venait *[==deux voies, un seul terme==. Les uns tombent sous la main d'un frère, les autres sous ce qui vient d'en haut : la violence qu'ils ont déchaînée et le décret qui la borne aboutissent au même endroit. ==Ce ne sont pas deux fins mais une seule==, atteinte par deux chemins — leur force les défait, et ce qui les défait était déjà prononcé]* *[==et leur chute fait entendre un autre nom==. *Genèse* 6:4 parle des **nəfīlīm**, sans dire s'ils sont ces enfants-là ; le mot ressemble à *nāfal* — tomber —, sans que l'origine soit sûre, et l'ONT ==maintient l'ambiguïté== : ceux qui sont tombés, ceux qui font tomber, les êtres de la chute. Rien n'a jamais tranché entre les trois, et rien ne les tranche ici : ==les trois lectures restent ouvertes==, y compris la plus nue — un corps qui va à terre]*. ¹⁴ Leur chair fut retirée de la Terre *[==ce qui est ôté n'est pas ce qu'on hait==, c'est ce qui encombre un lieu. Leur **bāsāř** n'était pas mauvais en lui-même : il était ==de trop sur une Terre qui n'avait pas de place pour lui==, faute d'y avoir jamais reçu la sienne]*. ¹⁵ Mais leurs esprits, issus d'une naissance impossible, ne reçurent pas repos parmi les morts *[==et c'est la conséquence la plus lourde du livre==. Le **Shəʾōl** reçoit les morts — **tsaddīq** comme **řāshāʿ**, il ne trie pas. Mais il reçoit ==ceux qui ont une place dans l'ordre des vivants==, et les **gibbarayaʾ** n'en ont jamais eu : nés d'un franchissement, ils ne relèvent ni du domaine d'en haut ni de celui d'en bas. ==Ne pas pouvoir mourir n'est pas ici un privilège== — c'est n'avoir nulle part où aller]* comme les fils de l'**ʾĀdām**.
 ¹⁶ Et la Terre, qui avait été alourdie, attendit d'être lavée *[==la Terre est ici quelqu'un==, non un décor : elle subit, elle attend. *Bə-řéʾshīth* 4 l'avait déjà montrée ainsi — un sol qui ouvre la bouche, et qu'on peut charger. Et le poids dont il s'agit n'est pas une masse : ce corpus mesure toute chose à ce qu'elle pèse dans l'ordre, c'est la logique du **kāvōd**, et ==un poids qu'on n'a pas reçu en charge n'est pas une **kāvōd**, c'est une surcharge==. Une Terre chargée de ce qu'elle ne peut pas tenir cesse de pouvoir tenir le reste]*. ¹⁷ Non parce que les eaux seraient douces, mais parce que la confusion avait atteint le lieu même où les vivants devaient habiter *[==les eaux ne rachètent rien==, et c'est la lecture qu'il faut écarter. Elles ne lavent pas au sens où une épreuve paierait quelque chose : il n'y a ici ni mérite acquis, ni satisfaction offerte, ni purification par la souffrance. Ce qu'elles font est plus simple et plus dur — ==elles reprennent une surface devenue inhabitable==, comme on vide une maison dont le sol a cédé]*.
 
-### Notes philologiques
-
-- Le décret détaillé dépend surtout de *==Ḥănōkh==* 10, présupposé par le Livre des Géants.
-- [[ʿĂzāʾzél]] et [[Shemiḥazah]] sont intégrés par cohérence avec le cycle des **ʿīřīn**.
-- Les esprits des **gibbarayaʾ** viennent surtout de *==Ḥănōkh==* 15-16.
-
-### Notes ontologiques
-
-- L'enchaînement corrige la sortie de domaine.
-- La destruction mutuelle montre que la force sans ordre devient auto-destruction.
-- La Terre doit être lavée parce qu'elle ne peut plus porter sa fonction d'habitation.
-
 ### Parallèles bibliques éventuels
 
 - *==Ḥănōkh==* 10 : jugement des **ʿīřīn** et destruction des **gibbarayaʾ**.

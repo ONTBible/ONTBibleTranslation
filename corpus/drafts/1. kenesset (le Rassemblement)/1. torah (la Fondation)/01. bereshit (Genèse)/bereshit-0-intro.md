@@ -165,8 +165,8 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿÉsāw
 - *Une convergence.* John H. Walton, *The Lost World of Genesis One* : le cosmos comme Temple, et la création comme assignation de fonctions.
 - *Les livres qui le relèvent.* *Yōvəlīm* (n° 06), *Tōlədōth ʾĀdām wə-Ḥawwāh* (n° 36), *Sefar Gibbaraya* (n° 37), *Ḥănōkh* (n° 38), *Ḥăzōn ʾAvřāhām* (n° 39).
 
----
-
 Cette feuille porte sur les dix-neuf premières **pāřāshiyyōth**. Elle sera reprise à mesure que le livre s'écrira.
+
+---
 
 *Bə-řéʾshīth — feuille d'introduction, à valider.*
