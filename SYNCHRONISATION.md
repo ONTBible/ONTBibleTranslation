@@ -14609,3 +14609,21 @@ redevient le corps de la feuille.
 | `ONTBibleTranslation` | fait. Une unité qui passe en draft ou en locked passe d'abord par le script |
 | `ONTBibleApp` | rien d'obligatoire : un pied sans notes n'affiche déjà que l'état. Le mot « version » ne devrait compter pour un pied que suivi d'un numéro |
 | `ONTBibleWebapp` | rien |
+
+## 31 décembre 2026 — chaque pluriel a sa fiche
+
+**Ce qui traverse** : Gloire veut une fiche pour chaque pluriel hébreu, même
+courte. **nāshīm** n'ouvre plus la fiche de **ʾishshāh** : il ouvre la sienne, et
+les deux se renvoient l'une à l'autre (`CLAUDE.md` §2.5 ter). Soixante et une
+fiches s'ajoutent.
+
+- Un pluriel n'a pas de numéro de Strong à lui. Sa section `## Source` écrit
+  `— · נָשִׁים`, puis « Pluriel de 802 · *ʾishshāh*. » : cette forme est stable.
+- Un pluriel n'est plus listé au §2.5. Le pipeline doit donc savoir ouvrir une
+  fiche qu'aucune puce ne déclare.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | à fusionner quand la branche `app-store` de l'app porte le pipeline actuel : celui du 10 décembre compte 467 liens morts |
+| `ONTBibleApp` | #1200 : dans « Verset d'origine », un mot au pluriel pourra ouvrir la fiche du pluriel |
+| `ONTBibleWebapp` | rien : la branche `webapp` ouvre déjà ces fiches, 0 lien mort |
