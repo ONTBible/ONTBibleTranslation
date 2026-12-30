@@ -52,6 +52,14 @@ Ben Sira, qui écrit en hébreu au IIᵉ siècle avant notre ère, dit qu'il ==v
 
 Une tradition ancienne veut qu'il soit mort scié, sous le roi [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]. L'*ʾIggèřèth hā-ʿIvřīm* compte parmi les fidèles des hommes « *sciés* », sans les nommer (*Hébreux* 11:37). ==La Bible hébraïque ne raconte pas sa mort.==
 
+## En grec
+
+*è-sa-I-as* — on appuie sur *I*.
+
+Le Nouveau Testament l'appelle (*Ēsaias* / Ἠσαΐας). Le *y* du début n'est plus là, le *sh* est devenu un *s*, et le *ʿ* n'est pas écrit. La fin, *-yāhū*, est devenue *-ias*, qui se décline.
+
+Ce *-yāhū* portait le nom de **YHWH**. En grec, on ne l'entend plus. Notre « Ésaïe » vient de cette forme.
+
 ## Voir aussi
 
 La même racine : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Hōshéaʿ]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
@@ -73,9 +81,11 @@ Une autre personne le porte.
 - [« The Great Isaiah Scroll »](http://dss.collections.imj.org.il/isaiah), Musée d'Israël. La page montre le rouleau entier et donne la date, vers 125 avant notre ère, et les cinquante-quatre colonnes.
 - [*Siracide* 48:24](https://www.sefaria.org/Ben_Sira.48.24), dans son texte hébreu : « d'une **řūaḥ** de **gəvūřāh** il vit la fin ».
 - [*Le Martyre d'Isaïe*, chapitre 5](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/the-martyrdom-of-isaiah/), traduit par R. H. Charles, 1913 : il y est scié avec une scie à bois. Le [Talmud de Babylone, *Yevamot* 49b](https://www.sefaria.org/Yevamot.49b) raconte aussi cette mort : Yəshaʿyāhū s'est caché dans un cèdre, et le roi fait scier l'arbre.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 22 fois.
 
 ## Source
 
 — · יְשַׁעְיָהוּ
+G2268 · Ἠσαΐας
 
 Plusieurs personnes portent ce nom ; le numéro 3470 est le leur à toutes.

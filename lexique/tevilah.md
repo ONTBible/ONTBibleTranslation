@@ -44,6 +44,9 @@ təvīlāh
 
 — · טְבִילָה
 
+Nature : mot
+Thème : Temple et offrande
+
 La Bible hébraïque n'emploie pas ce nom : il n'a donc pas de numéro. Elle emploie le verbe dont il vient, *tāval* (2881), tremper, plonger, seize fois. Le nom **təvīlāh** est apparu plus tard, pour parler du *miqwèh*, le bain où l'on s'immerge.
 
 Racine : 2881 · *tāval*.

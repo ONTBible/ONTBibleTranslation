@@ -17,6 +17,14 @@ Parmi les fils de [[Dawid|Dāwid]] nés à [[Yerushalayim|Yəřūshālayim]], il
 
 ==C'est ici que les deux listes se séparent.== Les livres hébreux ne suivent pas la descendance de [[Natan-fils-de-Dawid|Nāthān]]. *Luc* est le seul à parler de ce Mattattāh.
 
+## En grec
+
+*mat-ta-THA* — on appuie sur *THA*.
+
+*Luc* l'appelle (*Mattatha* / Ματταθά). L'hébreu a deux fois un *t* double. Le grec garde le premier et rend le second par *th*.
+
+Le *h* de la fin, qui ne s'entend pas en hébreu, n'est pas écrit. Le nom finit sur sa voyelle, sans terminaison ajoutée.
+
 ## Voir aussi
 
 Sa maison : [[Natan-fils-de-Dawid|Nāthān]] son père.
@@ -38,5 +46,6 @@ Une autre personne le porte.
 ## Source
 
 — · מַתַּתָּה
+G3160 · Ματταθά
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ματταθά. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

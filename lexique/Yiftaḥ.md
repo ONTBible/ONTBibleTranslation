@@ -44,6 +44,14 @@ Les gens de [[Gilʿad|Gilʿād]] gardent les passages du [[Yarden|Yařdén]]. À
 
 Yiftāḥ juge [[Yisraʾel|Yisřāʾél]] six ans, puis il meurt. *1 Samuel* 12:11 le nomme parmi ceux que **YHWH** a envoyés pour délivrer le peuple. La lettre aux *Hébreux* le cite aussi (*Hébreux* 11:32).
 
+## En grec
+
+*i-éf-THA-é* — on appuie sur *THA*.
+
+La lettre aux *Hébreux* l'appelle (*Iefthae* / Ἰεφθάε). Le *f* est resté, et le *t* de *Yiftāḥ* est devenu *th*.
+
+Le grec n'a pas le son *ḥ*. À la fin du nom, là où l'hébreu souffle du fond de la gorge, on lit une voyelle, *e*. Le verbe « ouvrir » ne s'y entend plus.
+
 ## Voir aussi
 
 Sa maison : [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]] son père.
@@ -53,9 +61,11 @@ Sa maison : [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]] son père.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît 29 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יִפְתָּח.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 3316.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · יִפְתָּח
+G2422 · Ἰεφθάε
 
 Le numéro 3316 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.

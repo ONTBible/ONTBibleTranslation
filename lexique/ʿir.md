@@ -67,3 +67,6 @@ Deux façons d'être quelque part. L'une se replie ; l'autre reste.
 ## Source
 
 5892 b · עִיר
+
+Nature : mot
+Thème : maison et objets

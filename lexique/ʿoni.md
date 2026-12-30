@@ -59,3 +59,6 @@ Le mot devient alors une demande qu'on adresse. [[Ḥannah-mère-de-Shemuʾel|�
 ## Source
 
 6040 · עֳנִי
+
+Nature : mot
+Thème : taille et qualité

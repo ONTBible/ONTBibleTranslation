@@ -38,6 +38,14 @@ Et bien plus tard, dans la *Bəřīth Ḥădāshāh*, l'assemblée du désert et
 
 Une montagne, puis une tente. Le but, lui, avait été dit : « *je demeurerai au milieu des fils de [[Yisraʾel|Yisřāʾél]]* » (*Exode* 29:45). ==Le sommet n'était pas le terme.==
 
+## En grec
+
+*si-NA* — on appuie sur *NA*.
+
+Le Nouveau Testament écrit (*Sina* / Σινᾶ). Le *s* et le *n* de *Sīnay* sont restés. Le *y* de la fin est tombé.
+
+Le nom n'a pas reçu de terminaison grecque. Il garde la même forme dans les *Actes* (7:30 et 38) et dans *Galates* (4:24-25).
+
 ## Voir aussi
 
 [[Moshèh]], qui y monte. **qāhāl**, pour ce que ce jour a fait du peuple. **kāvōd**, pour ce qui pèse sur la montagne. [[Séʿīř]], l'autre montagne d'où l'on voit venir **YHWH**.
@@ -57,3 +65,4 @@ Sīnay
 ## Source
 
 5514 · סִינַי
+G4614 · Σινᾶ

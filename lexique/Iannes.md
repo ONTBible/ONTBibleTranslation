@@ -23,6 +23,6 @@ Le bâton d'[[ʾAharon|ʾAhăřon]], frère de [[Mosheh|Moshèh]], devient un se
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2389 · Ἰάννης
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰαννῆς.

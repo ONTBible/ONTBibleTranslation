@@ -18,7 +18,7 @@ Trois jours après son arrivée dans le pays, il monte à [[Yerushalayim|Yəřū
 
 ## « Tu iras devant l'empereur »
 
-Le jugement s'ouvre dès le lendemain de son retour. Les accusations sont graves, et aucune n'est prouvée. Fēstos veut alors plaire aux [[Yehudah|Yəhūdīm]]. Il demande à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *Veux-tu monter à [[Yerushalayim|Yəřūshālayim]] et y être jugé là-dessus devant moi ?* » (*Actes* 25:9).
+Le jugement s'ouvre dès le lendemain de son retour. Les accusations sont graves, et aucune n'est prouvée. Fēstos veut alors plaire aux [[Ioudaioi|Yəhūdīm]]. Il demande à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *Veux-tu monter à [[Yerushalayim|Yəřūshālayim]] et y être jugé là-dessus devant moi ?* » (*Actes* 25:9).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] comprend le danger. Il est citoyen romain, et il se sert de son droit : il en appelle à l'empereur. Fēstos parle avec ses conseillers, puis répond : « *Tu en as appelé à l'empereur, devant l'empereur tu iras* » (*Actes* 25:12).
 
@@ -41,6 +41,7 @@ La séance se termine. Tous sont d'accord : cet homme ne mérite ni la mort ni 
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G5347 · Φῆστος
+G4201 · Πόρκιος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φῆστος.

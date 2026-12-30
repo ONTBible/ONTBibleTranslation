@@ -53,3 +53,6 @@ shenayim · shnei · shney · shtayim · shtey · shneim · shəné
 ## Source
 
 8147 · שְׁנַיִם
+
+Nature : mot
+Thème : temps et nombres

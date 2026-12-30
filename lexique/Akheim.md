@@ -29,6 +29,6 @@ Son fils : [[ʾElihud|ʾĔlīhūd]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G885 · Ἀχίμ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀχείμ.

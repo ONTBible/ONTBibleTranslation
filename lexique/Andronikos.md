@@ -24,6 +24,6 @@ Il ajoute : « *ils étaient dans l'Oint avant moi* » (*Romains* 16:7). Andr
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G408 · Ἀνδρόνικος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀνδρόνικος.

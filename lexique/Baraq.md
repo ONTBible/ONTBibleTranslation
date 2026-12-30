@@ -39,6 +39,12 @@ Ce jour-là, [[Devorah|Dəvōřāh]] et Bāřāq chantent ensemble (*Juges* 5:1)
 
 La lettre aux *Hébreux* le nomme, bien plus tard, dans une liste de gens qui ont fait confiance à Dieu (*Hébreux* 11:32). Dans *1 Samuel* 12:11, l'hébreu cite un sauveur nommé [[Bedan-sauveur-nomme-par-Shemuʾel|Bədān]]. Le livre des *Juges* ne parle d'aucun [[Bedan-sauveur-nomme-par-Shemuʾel|Bədān]], et certains pensent qu'il s'agit de Bāřāq. Le texte ne permet pas d'en être sûr.
 
+## En grec
+
+*ba-RAK* — on appuie sur *RAK*.
+
+La lettre aux Hébreux l'appelle (*Barak* / Βαράκ), dans une liste de noms (*Hébreux* 11:32). Le *q* de (*Bāřāq* / בָּרָק) devient un simple *k*, car le grec n'a pas ce son. Rien n'est ajouté à la fin. Mais celui qui ne sait que le grec n'entend plus « éclair » dans ce nom.
+
 ## Voir aussi
 
 Sa maison : [[ʾAvinoʿam|ʾĂvīnoʿam]] son père.
@@ -47,7 +53,9 @@ Sa maison : [[ʾAvinoʿam|ʾĂvīnoʿam]] son père.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît treize fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בָּרָק.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 1301 · בָּרָק
+G913 · Βαράκ

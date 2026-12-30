@@ -18,6 +18,12 @@
 
 Cinq jours plus tard, Ḥănanyāh descend à [[Kaisareia-au-bord-de-la-mer|Kaisareia]] avec des anciens et un avocat, [[Tertullos]]. Il vient accuser [[Shaʾul-de-Tarsos|Shāʾūl]] devant le gouverneur (*Actes* 24:1).
 
+## En grec
+
+*ha-na-NI-as* — on appuie sur *NI*.
+
+Les *Actes* l'appellent (*Hananias* / Ἁνανίας), en 23:2 et en 24:1. Le grec n'a pas le *ḥ* de l'hébreu : il garde seulement un souffle, *h*, au début. On trouve aussi *Ananias*, sans ce souffle. La fin *-yāh* est devenue *-ias*, une terminaison grecque. *Yāh*, la forme courte de **YHWH**, ne s'y entend plus.
+
 ## Le même nom
 
 Quinze autres personnes le portent.
@@ -47,5 +53,6 @@ Quinze autres personnes le portent.
 ## Source
 
 — · חֲנַנְיָה
+G367 · Ἁνανίας
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἀνανίας. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

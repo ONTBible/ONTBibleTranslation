@@ -23,7 +23,7 @@ Et elle ne dit pas d'où elle vient. ==[[Mordekhai|Mořdŏkhay]] le lui a ordonn
 
 Quand [[Hāmān]] obtient le décret qui doit faire disparaître son peuple, [[Mordekhai|Mořdŏkhay]] lui demande d'aller au roi. Elle répond par la loi : quiconque entre dans la cour intérieure sans être appelé meurt, sauf si le roi tend vers lui son sceptre d'or. ==Et elle n'a pas été appelée depuis trente jours== (*Esther* 4:11).
 
-Puis elle décide. « *Va, rassemble tous les [[Yehudah|Yəhūdīm]] de [[Shushan|Shūshan]], et jeûnez pour moi trois jours, nuit et jour… et ainsi j'entrerai chez le roi, ce qui n'est pas selon la loi ; et si je péris, je péris* » (*Esther* 4:16).
+Puis elle décide. « *Va, rassemble tous les [[Ioudaioi|Yəhūdīm]] de [[Shushan|Shūshan]], et jeûnez pour moi trois jours, nuit et jour… et ainsi j'entrerai chez le roi, ce qui n'est pas selon la loi ; et si je péris, je péris* » (*Esther* 4:16).
 
 Le troisième jour, le texte dit : *wa-tilbash ʾÈstéř malkhūth* — « *ʾÈstéř revêtit la* **malkhūth** » (*Esther* 5:1). Il ne dit pas « robe » : ==elle se vêt de la charge elle-même==, et entre.
 

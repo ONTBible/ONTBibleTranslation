@@ -63,4 +63,6 @@ On ne le sait pas avec certitude. On a proposé que deux récits, l'un disant **
 
 3068 + 430 · יְהוָה אֱלֹהִים
 
+Nature : mot
+
 Ce sont deux mots, et chacun a son numéro. *Genèse* 2 et 3 les disent ensemble.

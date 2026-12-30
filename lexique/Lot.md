@@ -37,6 +37,12 @@ Ce soir-là, il ouvre sa maison à deux inconnus. Il les protège, au point d'of
 
 Il finit dans une grotte, avec ses filles. Elles croient qu'il ne reste plus d'homme sur la terre, l'enivrent, et ont de lui deux fils : [[Moʾav|Mōʾāv]] et [[Ben-ʿAmmi|Bèn-ʿAmmī]] (*Genèse* 19:30-38). Deux peuples en sortiront. Et **YHWH** interdira à [[Yisraʾel|Yisřāʾél]] de toucher à leur pays, car il l'a donné « *aux fils de Lōt* » (*Deutéronome* 2:9 et 2:19).
 
+## En grec
+
+*LOT* — une seule syllabe.
+
+Le Nouveau Testament l'appelle (*Lōt* / Λώτ). Le grec a une lettre pour chaque son de (*Lōt* / לוֹט), et il n'ajoute rien à la fin. Le nom ne change donc jamais, même dans « *la femme de Lōt* » (*Luc* 17:32). Mais le verbe *lūt*, « envelopper », ne s'y entend plus.
+
 ## Voir aussi
 
 Sa maison : [[Hāřān]] son père, [[ʾAvřāhām]] son oncle, [[Milkāh]] et [[Yiskāh]] ses sœurs, [[Moʾav|Mōʾāv]] son fils.
@@ -49,7 +55,9 @@ Les lieux : [[Sedom|Sədom]] où il s'installe, [[Tsoʿař]] où il se réfugie.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées לוט et לוֹט : envelopper, le voile, l'homme.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 236 : un nom obscur ; p. 307 : la porte, lieu de rencontre et d'affaires.
 - [« Lot », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lot) : le récit suivi pas à pas, et les « fils de Lōt », [[Moʾav|Mōʾāv]] et ʿAmmōn.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 4 fois.
 
 ## Source
 
 3876 · לוֹט
+G3091 · Λώτ

@@ -67,6 +67,14 @@ En 1993, on a trouvé à Tél [[Dan|Dān]], au septentrion du pays, les morceaux
 
 La pierre est du neuvième ou du huitième siècle avant notre ère. Quelques savants ont proposé de lire ces lettres autrement ; la plupart y reconnaissent son nom. Le mot qu'on y lit est celui de *2 Samuel* 7 : ==la maison==.
 
+## En grec
+
+*daou-ID* — on appuie sur *ID*.
+
+Le Nouveau Testament l'appelle (*Dauid* / Δαυίδ). Là où (*Dāwid* / דָּוִד) porte un *w*, le grec écrit un *u*. Il n'ajoute pas de terminaison.
+
+« Fils de Dāwid » se dit donc *huiou Dauid* en *Matthieu* 1:1 : le nom ne bouge pas, et c'est le mot « fils » qui change de forme.
+
 ## Voir aussi
 
 Sa maison : [[Yishai|Yishay]] son père, [[ʿŌvéd]] et [[Rut|Řūth]] avant lui, [[Mīkhal]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], [[ʾAvshālōm]], [[ʾĂdoniyyāh]], [[Shelomoh|Shəlomoh]].
@@ -87,3 +95,4 @@ Ce qu'il est : **řoʿèh**, **mèlèkh**. Ceux qui chantent avec lui : [[ʾAsaf
 ## Source
 
 1732 · דָּוִד
+G1138 · Δαυίδ

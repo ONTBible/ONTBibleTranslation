@@ -44,6 +44,16 @@ L'exil ne la fait pas oublier : il la fait regarder. [[Dāniyyéʾl]], à [[Bāv
 
 Les ʾIggəřōth en font une ville dédoublée : « la Yəřūshālayim d'en haut », qui n'est pas la ville présente (Galates 4:25-26). Et le *Maḥăzéh Yōḥānān* la montre ==descendant== des **shāmayim**, d'auprès d'**ʾĔlohīm** (Apocalypse 21:2). Personne n'y monte : elle vient.
 
+## En grec
+
+*i-é-rou-sa-LÈM* — on appuie sur *LÈM*.
+
+*hi-é-ro-SO-lu-ma* — on appuie sur *SO*.
+
+Le Nouveau Testament a deux formes. (*Ierousalēm* / Ἰερουσαλήμ) reste sans terminaison, comme en *Luc* 10:30. (*Hierosoluma* / Ἱεροσόλυμα) commence par un *h* que l'hébreu n'a pas, et se décline : *Hierosolumōn* en *Matthieu* 4:25. Ses habitants sont les (*Hierosolumitai* / Ἱεροσολυμῖται).
+
+Partout, le *sh* est devenu un *s*. Aucune des deux ne garde le *-ayim* de la fin.
+
 ## Voir aussi
 
 Ses noms et ses hauteurs : [[Tsiyyōn]], [[Mořiyyāh]], [[Shālém]].
@@ -59,6 +69,7 @@ Ce qui l'entoure dans les Bəsōřōth : [[Beit-Anyah|Béth-ʿAnyāh]], [[Gat-Sh
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 643 fois en hébreu, jamais dans la *Tōřāh*, et 26 fois en araméen, dans Esdras et Daniel. La première est Josué 10:1.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/places/asia/israeli-political-geography/jerusalem), à l'article « Jerusalem » : les textes d'exécration égyptiens, dont l'écriture se lit sans doute *rushalimum* ; les lettres d'Amarna ; et le sens le plus probable, « fondation de Shalem ».
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יְרוּשָׁלַםִ. Il dit la racine et le sens douteux, donne les lectures en présence, et relève les cinq versets où le *yod* est écrit.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 141 fois.
 
 ## Formes
 
@@ -67,3 +78,5 @@ Yeroushalayim · Yerushalaim
 ## Source
 
 3389 · יְרוּשָׁלַיִם
+G2419 · Ἰερουσαλήμ
+G2414 · Ἱεροσόλυμα

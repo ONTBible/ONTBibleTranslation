@@ -67,3 +67,6 @@ Et le roi que l'on attend ? *Zacharie* 9:9 le montre qui entre dans la ville : �
 ## Source
 
 6041 · עָנִי
+
+Nature : mot
+Thème : taille et qualité

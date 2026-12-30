@@ -30,6 +30,12 @@ Au retour de l'exil, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] trouve des
 
 Dans la *Bəřīth Ḥădāshāh*, [[Filippos-un-des-Sept|Filippos]], après avoir quitté l'eunuque sur la route de [[ʿAzzāh]], « *se trouva à Azōtos* », et il annonça la bonne nouvelle de ville en ville le long de la côte (*Actes des apôtres* 8:40).
 
+## En grec
+
+*A-zo-tos* — on appuie sur *A*.
+
+En face de (*ʾAshdōd* / אַשְׁדּוֹד), le grec (*Azōtos* / Ἄζωτος) se reconnaît à peine. Il n'a pas de *sh* : un seul *z* tient la place de *sh* et *d*. Le dernier *d* devient un *t*, et la terminaison *-os* permet de décliner le nom : *Azōton*, en *Actes des apôtres* 8:40.
+
 ## Voir aussi
 
 Les cinq villes : [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshqəlōn]] et ʾAshdōd. Le champion qui tombe de même, sur sa face : [[Golyat|Golyāth]]. Le **nāvīʾ** qui marche nu pour elle : [[Yeshaʿyahu|Yəshaʿyāhū]].
@@ -40,7 +46,9 @@ Les cinq villes : [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAsh
 - [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, tome II](https://archive.org/details/ancient_records_assyria2), 1927, paragraphes 30 et 62 : le récit de Sařgōn, traduit de l'assyrien.
 - [*Encyclopaedia Judaica*, à l'entrée « Ashdod »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ashdod) : l'emplacement, les tablettes d'Ougarit, la date de la campagne.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אַשְׁדּוֹד : le nom assyrien *Asdudu*, et le rapprochement ancien avec *shādad*.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 795 · אַשְׁדּוֹד
+G108 · Ἄζωτος

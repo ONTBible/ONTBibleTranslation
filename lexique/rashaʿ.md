@@ -63,3 +63,6 @@ L'ONT garde cette image du chemin. ==Le **řāshāʿ** est un homme qui marche d
 ## Source
 
 7563 · רָשָׁע
+
+Nature : mot
+Thème : justice et faute

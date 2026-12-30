@@ -23,7 +23,7 @@ Un village des collines du bas [[Gālīl]], au septentrion de [[Natsrat|Nātsə�
 
 On y célèbre des noces. La mère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est là, et lui aussi, avec les siens. ==Le vin vient à manquer== — un embarras pour la maison qui reçoit.
 
-Il y a là six jarres de pierre, ==« pour la purification des [[Yehudah|Yəhūdīm]] »==. De pierre, parce que la pierre ==ne reçoit pas l'impureté==, à la différence de l'argile : l'eau qu'elle garde peut servir à se purifier. Les fouilles du pays ont rendu beaucoup de ces vases de pierre, taillés au temps même du récit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « remplissez d'eau les jarres ». On les remplit jusqu'au bord. « Puisez maintenant, et portez-en au maître du repas. »
+Il y a là six jarres de pierre, ==« pour la purification des [[Ioudaioi|Yəhūdīm]] »==. De pierre, parce que la pierre ==ne reçoit pas l'impureté==, à la différence de l'argile : l'eau qu'elle garde peut servir à se purifier. Les fouilles du pays ont rendu beaucoup de ces vases de pierre, taillés au temps même du récit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « remplissez d'eau les jarres ». On les remplit jusqu'au bord. « Puisez maintenant, et portez-en au maître du repas. »
 
 Celui-ci goûte, ignore d'où cela vient, et appelle l'époux : ==« tout le monde sert d'abord le bon vin ; toi, tu as gardé le bon jusqu'à maintenant. »== *Jean* conclut : ==« ce fut le commencement des signes »==, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y manifesta sa **kāvōd** (*Jean* 2:1-11).
 
@@ -45,6 +45,6 @@ Sa région : [[Gālīl]]. Sa voisine : [[Natsrat|Nātsəřath]]. La ville d'en b
 
 ## Source
 
-— · *(aucun texte hébreu ancien ne porte ce nom)*
+G2580 · Κανά
 
 Le village ne nous vient que du grec de *Jean*, Κανὰ τῆς Γαλιλαίας. Le texte hébreu nomme bien des lieux appelés Qānāh, mais ce sont d'autres lieux.

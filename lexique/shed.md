@@ -71,4 +71,7 @@ shed · shedim · la-shedim · Shed
 
 7700 · שֵׁד
 
+Nature : mot
+Thème : Temple et offrande
+
 Le texte hébreu n'emploie que le pluriel, deux fois, sous la forme *la-shédīm*. Le singulier שֵׁד est la forme du dictionnaire. Aucun verset ne l'écrit.

@@ -44,6 +44,14 @@ Un messager apporte la nouvelle. [[Dawid|Dāwid]] fait dire à [[Yoʾav|Yōʾāv
 
 Bien plus tard, le livre de *Matthieu* énumère les ancêtres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il ne nomme pas la mère de [[Shelomoh|Shəlomoh]]. Il l'appelle « *celle d'ʾŪřiyyāh* » (*Matthieu* 1:6).
 
+## En grec
+
+*ou-RI-as* — on appuie sur *RI*.
+
+*Matthieu* 1:6 le nomme dans la liste des ancêtres : « *celle d'Ouriou* ». C'est la forme que prend (*Ourias* / Οὐρίας) après « de ». Le grec écrit le son *ou* avec deux lettres, et *-iyyāh* est devenu *-ias*, une fin qui se décline.
+
+On n'y entend plus *Yāh*, la forme courte de **YHWH**.
+
 ## Voir aussi
 
 Sa **ʾishshāh** : [[Bat-Shevaʿ|Bath-Shèvaʿ]].
@@ -61,9 +69,11 @@ Trois autres personnes le portent.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît 26 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אוּרִיָּה.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · אוּרִיָּה
+G3774 · Οὐρίας
 
 Plusieurs personnes portent ce nom ; le numéro 223 est le leur à toutes.

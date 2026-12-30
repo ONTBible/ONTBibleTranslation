@@ -41,6 +41,12 @@ On ne le sait pas avec certitude. Le rapprochement le plus suivi est avec l'assy
 
 *Kurību* vient d'un verbe qui veut dire prier, bénir. On a donc parfois traduit ==kəřūv== par « celui qui intercède ». Le texte hébreu ne montre pourtant jamais un ==kəřūv== qui prie pour quelqu'un.
 
+## En grec
+
+*khé-ROUB* — on appuie sur *ROUB*.
+
+Le mot ne paraît qu'une fois, au pluriel : (*Kheroubin* / Χερουβίν), en *Hébreux* 9:5. Le grec ne traduit pas, il recopie (*kəřuvīm* / כְּרֻבִים). Le *k* devient un *kh*, le *v* un *b*. Il garde même la fin hébraïque du pluriel, avec un *n* au lieu du *m*. Au singulier, cela donne *Kheroub*.
+
 ## Voir aussi
 
 [[ʿEden|ʿÉdèn]] et [[gan|le Jardin]], dont ils gardent le chemin. **Malʾākh**, une autre catégorie d'êtres, qui se définit par l'envoi et non par la garde.
@@ -51,6 +57,7 @@ On ne le sait pas avec certitude. Le rapprochement le plus suivi est avec l'assy
 - [Alice Wood, « כְּרוּב »](https://sahd-online.com/words/krub/), *Semantics of Ancient Hebrew Database*, 2014, revu en 2026. Elle tient l'origine pour incertaine, le lien avec *kurību* pour possible, et la garde de l'espace consacré pour leur fonction première.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume K, page 559, à l'entrée *kurību* : « figure d'un génie protecteur, aux traits non humains ». Les inscriptions d'Assarhaddon y sont citées.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כְּרוּב, pour le classement des emplois.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Formes
 
@@ -59,3 +66,7 @@ keruvim · kəřuvīm · kəřūv
 ## Source
 
 3742 · כְּרוּב
+G5502 · Χερούβ
+
+Nature : mot
+Thème : Temple et offrande

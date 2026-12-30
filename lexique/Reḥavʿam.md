@@ -45,6 +45,14 @@ La cinquième année, [[Shishaq|Shīshaq]], roi de [[Mitsrayim|Mitsřayim]], mon
 
 Il règne dix-sept ans. *2 Chroniques* le juge en une phrase : il fit le **řaʿ**, « *car il n'avait pas affermi son **lév** pour chercher **YHWH*** » (*2 Chroniques* 12:14). Son nom est aussi dans la liste des ancêtres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 1:7).
 
+## En grec
+
+*ro-bo-AM* — on appuie sur *AM*.
+
+*Matthieu* écrit (*Roboam* / Ῥοβοάμ). L'hébreu a deux sons de gorge que le grec n'a pas, le *ḥ* et le *ʿ* : tous deux ont disparu. Le *v* est écrit avec la lettre *b*, et les voyelles du début sont devenues des *o*.
+
+La fin *-am* est toujours là, mais en grec elle ne dit plus « le peuple », *ʿam*. Notre « Roboam » vient de là.
+
 ## Voir aussi
 
 Ses parents : [[Shelomoh|Shəlomoh]] son père et [[Naʿamah-mere-de-Reḥavʿam|Naʿămāh]] sa mère.
@@ -60,7 +68,9 @@ Ses enfants : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-R
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît 50 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רְחַבְעָם.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 7346.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 7346 · רְחַבְעָם
+G4497 · Ῥοβοάμ

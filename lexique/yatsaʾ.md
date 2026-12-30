@@ -51,3 +51,6 @@ yatsaʾ · wa-yetseʾ · yatsoʾ wa-shuv · totseʾ ha-ʾaretz · wa-totseʾ ha-
 ## Source
 
 3318 · יָצָא
+
+Nature : verbe
+Thème : mouvement et geste

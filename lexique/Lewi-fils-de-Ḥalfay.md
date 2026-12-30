@@ -24,6 +24,16 @@ Léwī donne alors un grand repas dans sa maison. Beaucoup de collecteurs de tax
 
 Un des Douze est aussi « *fils de [[Ḥalfay|Ḥalfay]]* » : [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] (*Marc* 3:18). Étaient-ils frères ? On ne le sait pas.
 
+## En grec
+
+*léou-I* — on appuie sur *I*.
+
+*léou-IS* — on appuie sur *IS*.
+
+Pour lui, le grec décline le nom. *Luc* 5:29 écrit (*Leuis* / Λευίς) quand il agit : il donne un repas. *Marc* 2:14 et *Luc* 5:27 écrivent *Leuin* (Λευίν) quand on le voit au péage. Le *-s* et le *-n* sont des fins grecques.
+
+Le [[Lewi-fils-de-Yaʿaqov|fils de Yaʿăqov]] garde, lui, un nom sans fin ajoutée : (*Leui* / Λευί).
+
 ## Voir aussi
 
 Sa maison : [[Ḥalfay|Ḥalfay]] son père.
@@ -45,5 +55,7 @@ Trois autres personnes le portent.
 ## Source
 
 — · לֵוִי
+G3017 · Λευί
+G3018 · Λευίς
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Λευί. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

@@ -35,6 +35,14 @@ Quand vient l'heure de la dotation, c'est elle qui entend, qui prépare le plat,
 
 ==Après ce départ, elle disparaît du récit.== Sa mort n'est pas racontée. Le texte dit seulement la mort de sa nourrice, [[Devorah-nourrice-de-Rivqah|Dəvōřāh]], sous un chêne près de [[Bet-ʾEl|Béth-ʾÉl]] (*Genèse* 35:8), et, par la bouche de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] mourant, qu'elle repose à [[Makhpelah|Makhpélāh]] avec [[Yitsḥāq]] (49:31).
 
+## En grec
+
+*ré-BÉK-ka* — on appuie sur *BÉK*.
+
+L'épître aux *Romains* écrit (*Rebekka* / Ῥεβέκκα). Le *v* est écrit avec la lettre *b*. Le *q*, que le grec n'a pas, devient un *k*, et ce *k* est double.
+
+En hébreu, les deux consonnes du milieu se touchent : *Řiv-qāh*. Le grec a glissé un *e* entre elles. Notre « Rébecca » vient de là.
+
 ## Voir aussi
 
 Sa maison d'origine : [[Lāvān]] son frère, [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et [[Milkāh]] ses grands-parents, [[Ḥāřān]].
@@ -50,3 +58,4 @@ Sa maison : [[Yitsḥāq]] son **ʾīsh**, [[ʿÉsāw]] et [[Yaʿaqov-fils-de-Yi
 ## Source
 
 7259 · רִבְקָה
+G4479 · Ῥεβέκκα

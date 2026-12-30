@@ -17,6 +17,12 @@ Ce matin-là, il y a deux Yōḥānān dans la salle. [[Yoḥanan-fils-de-Zavdai
 
 Les juges constatent que l'homme guéri est là, et ils ne trouvent rien à répondre. Ils menacent les deux disciples, puis les relâchent (*Actes* 4:14-21). De ce Yōḥānān, on sait seulement qu'il était de la famille du **kohén gādōl**, ou proche d'elle.
 
+## En grec
+
+*i-o-AN-nès* — on appuie sur *AN*.
+
+En *Actes des apôtres* 4:6, il s'écrit (*Iōannēs* / Ἰωάννης). Le grec n'a pas de *ḥ* : ce son tombe. Et là où l'hébreu finit par *-ān*, le grec finit par *-ēs*, une terminaison qui permet de décliner le nom.
+
 ## Le même nom
 
 Douze autres personnes le portent.
@@ -43,5 +49,6 @@ Douze autres personnes le portent.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰωάννης. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

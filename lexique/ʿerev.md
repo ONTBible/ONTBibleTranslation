@@ -52,3 +52,6 @@ L'agneau de la Pâque est égorgé *bén hā-ʿařbāyim*, « *entre les deux s
 ## Source
 
 6153 · עֶרֶב
+
+Nature : mot
+Thème : temps et nombres

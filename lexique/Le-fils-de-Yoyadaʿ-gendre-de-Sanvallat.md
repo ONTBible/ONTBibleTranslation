@@ -6,7 +6,7 @@ Cet homme est de la plus haute famille de **kohănīm**, ceux qui servent au san
 
 ## Chassé
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] gouverne alors le pays. Il vient de reprocher à des [[Yehudah|Yəhūdīm]] d'avoir pris des femmes chez les peuples voisins. Puis il arrive à ce gendre, et raconte la suite en peu de mots : « *je l'ai chassé loin de moi* » (*Néhémie* 13:28). Il demande à **ʾĔlohīm** de se souvenir de ceux qui ont sali la charge de **kohén** (*Néhémie* 13:29). Où l'homme est allé ensuite, le texte ne le dit pas.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] gouverne alors le pays. Il vient de reprocher à des [[Ioudaioi|Yəhūdīm]] d'avoir pris des femmes chez les peuples voisins. Puis il arrive à ce gendre, et raconte la suite en peu de mots : « *je l'ai chassé loin de moi* » (*Néhémie* 13:28). Il demande à **ʾĔlohīm** de se souvenir de ceux qui ont sali la charge de **kohén** (*Néhémie* 13:29). Où l'homme est allé ensuite, le texte ne le dit pas.
 
 ## D'où nous le savons
 

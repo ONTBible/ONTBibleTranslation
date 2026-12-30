@@ -24,6 +24,14 @@ Puis son nom devient, dans la bouche des adversaires, ==une manière de rabaisse
 
 [[Yeshaʿyahu|Yəshaʿyāhū]] reprend ce nom-là. « *Un rameau sortira de la souche de Yishay* » (*Ésaïe* 11:1) : la *gèzaʿ*, ce qui reste d'un arbre abattu. Le **nāvīʾ** ne dit pas « la souche de [[Dawid|Dāwid]] ». Il remonte ==jusqu'à l'homme de [[Beit-Leḥem|Béth Lèḥèm]]==, celui d'avant la royauté, et c'est de là qu'il fait repartir la pousse. Plus loin, « *la racine de Yishay* » se dresse comme un étendard pour les peuples (*Ésaïe* 11:10) — un verset que *Romains* 15:12 cite.
 
+## En grec
+
+*i-és-SAÏ* — on appuie sur *SAÏ*.
+
+Le Nouveau Testament l'appelle (*Iessai* / Ἰεσσαί). Le grec n'a pas le son *sh* : il a mis un double *s*. Le *yi* du début s'écrit *ie*.
+
+La fin, *-ay*, s'entend encore. Le nom n'a pas de terminaison grecque : il garde la même forme partout, de *Matthieu* à la lettre aux *Romains*.
+
 ## Voir aussi
 
 Son fils : [[Dāwid]]. Sa lignée : [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. Sa ville : [[Beit-Leḥem|Béth Lèḥèm]]. Celui qui vient chez lui : [[Shemuʾel|Shəmūʾél]]. Le **nāvīʾ** de la souche : [[Yeshaʿyahu|Yəshaʿyāhū]].
@@ -41,3 +49,4 @@ Son fils : [[Dāwid]]. Sa lignée : [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. Sa
 ## Source
 
 3448 · יִשַׁי
+G2421 · Ἰεσσαί

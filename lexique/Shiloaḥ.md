@@ -42,6 +42,14 @@ Avec [[Shiloh]], le sanctuaire d'[[ʾÈfřayim]] où se tenait le Mishkān : ==u
 
 *Néhémie* 3:15 nomme un « bassin du *Shèlaḥ* », près du jardin du roi. C'est très probablement le même lieu, mais les voyelles sont autres, et les dictionnaires le comptent à part. Et ce *Shèlaḥ* n'est pas [[Shèlaḥ]], le fils d'[[ʾAřpakhshad]], qui s'écrit pourtant avec les mêmes lettres et les mêmes voyelles.
 
+## En grec
+
+*si-lo-AM* — on appuie sur *AM*.
+
+Le grec écrit (*Silōam* / Σιλωάμ). Il n'a ni le *sh* ni le *ḥ* : le premier est devenu un *s*, le second n'y est plus. À la fin, on trouve un *m*, que l'hébreu n'a pas.
+
+Le mot « envoyer », que l'hébreu fait entendre, est perdu. *Jean* 9:7 doit donc traduire le nom : (*Apestalmenos* / Ἀπεσταλμένος), « envoyé ».
+
 ## Voir aussi
 
 La ville : [[Yerushalayim|Yəřūshālayim]]. Le roi qui creusa : [[Ḥizqiyyāhū]]. Le fleuve du Jardin dont la source porte le **shém** : [[Gīḥōn]].
@@ -58,3 +66,4 @@ L'autre eau de la ville où l'on attend une guérison : [[Beit-Ḥesda|Béth-Ḥ
 ## Source
 
 7975 b · שִׁלֹחַ
+G4611 · Σιλωάμ

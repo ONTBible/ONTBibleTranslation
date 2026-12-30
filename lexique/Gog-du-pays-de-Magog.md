@@ -24,6 +24,14 @@ Il faut sept mois pour enterrer les morts. La vallée s'appellera *Gé Hămōn G
 
 La vision ne donne pas de date. Elle parle de « la fin des années » (*Ézéchiel* 38:8). Dans l'*Apocalypse*, *Gōg* et [[Magog|Māgōg]] deviennent les noms de tous les peuples rassemblés pour la dernière guerre (*Apocalypse* 20:8).
 
+## En grec
+
+*GOG* — une seule syllabe.
+
+Le Nouveau Testament l'appelle (*Gōg* / Γώγ), en *Apocalypse* 20:8. Le grec a une lettre pour chaque son de (*Gōg* / גּוֹג), et le nom passe sans changer.
+
+Ce qui change, c'est la phrase. Chez *Yəḥèzqéʾl*, Gōg est un chef et [[Magog|Māgōg]] une terre. L'*Apocalypse* met les deux noms côte à côte : « *Gōg et Māgōg* ».
+
 ## Voir aussi
 
 Son pays : [[Magog|Māgōg]]. Celui qui le voit : [[Yeḥezqeʾl|Yəḥèzqéʾl]].
@@ -40,3 +48,4 @@ Un autre homme porte ce nom : [[Gog|Gōg]], de la famille de [[Reʾuven|Řəʾū
 ## Source
 
 1463 · גּוֹג
+G1136 · Γώγ

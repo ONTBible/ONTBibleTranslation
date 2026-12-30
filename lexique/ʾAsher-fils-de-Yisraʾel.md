@@ -38,6 +38,14 @@ Bien plus tard, le **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]] invite tout [
 
 L'Évangile de *Luc* connaît encore une femme de cette tribu : [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], une veuve très âgée, qui ne quitte pas le Temple (*Luc* 2:36-37).
 
+## En grec
+
+*a-SÈR* — on appuie sur *SÈR*.
+
+Le grec écrit (*Asēr* / Ἀσήρ) pour (*ʾĀshéř* / אָשֵׁר). Il n'a pas de *sh* : il met un *s*. Rien n'est ajouté à la fin. *Luc* 2:36 et *Apocalypse* 7:6 emploient la même forme, pour nommer la tribu.
+
+En hébreu, le nom fait entendre le bonheur. Le grec ne garde que le son.
+
 ## Voir aussi
 
 Ses parents : [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] son père et [[Zilpah|Zilpāh]] sa mère.
@@ -50,7 +58,9 @@ Ses enfants : [[Yimnah-fils-d-ʾAsher|Yimnāh]], [[Yishwah|Yishwāh]], [[Yishwi-
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît 45 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָשֵׁר.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 836 · אָשֵׁר
+G768 · Ἀσήρ

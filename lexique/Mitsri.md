@@ -41,6 +41,14 @@ Après l'esclavage, on attendrait une loi de vengeance. *Deutéronome* 23:8 (23:
 
 « Égyptien » fait penser à un passeport. Le mot hébreu dit seulement ==d'où l'on vient==. L'ONT écrit donc Mitsřī, [[Mitsrayim|Mitsřīth]], [[Mitsrayim|Mitsřīm]]. Pour une chose, une langue ou un titre, il dit « de [[Mitsřayim]] ».
 
+## En grec
+
+*aï-GUP-ti-os* — on appuie sur *GUP*.
+
+L'habitant s'appelle (*Aiguptios* / Αἰγύπτιος). Ce n'est pas le mot hébreu transcrit : le grec part de son propre nom pour le pays, *Aiguptos* (Αἴγυπτος).
+
+Mais il fait le même geste que l'hébreu. L'un ajoute *-ī* au nom du pays, l'autre met *-ios* à la fin du sien. Notre « Égyptien » suit le grec.
+
 ## Voir aussi
 
 Le pays : [[Mitsřayim]]. Celle qui porte ce mot la première : [[Hāgāř]].
@@ -52,6 +60,7 @@ Le même procédé : [[Kenaʿani|Kənaʿănī]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. L'habitant y est nommé trente fois : dix-neuf fois un homme, quatre fois une femme, sept fois plusieurs.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées מִצְרִי et מִצְרַיִם : toutes les formes, et la discussion sur la fin en *-ayim*.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, au mot מִצְרִי : le nom du pays, et le *-ī* de l'origine.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 5 fois.
 
 ## Formes
 
@@ -60,3 +69,4 @@ Mitsri · Mitsrit · Mitsrim
 ## Source
 
 4713 · מִצְרִי
+G124 · Αἰγύπτιος

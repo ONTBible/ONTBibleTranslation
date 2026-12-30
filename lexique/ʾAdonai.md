@@ -36,3 +36,5 @@ En lisant, on dit donc **ʾĂdonāy**. Quand les massorètes ajoutent les voyell
 ## Source
 
 136 · אֲדֹנָי
+
+Nature : mot

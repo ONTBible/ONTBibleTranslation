@@ -24,6 +24,6 @@ Plus tard, les disciples de [[Korinthos]] se disputent : chacun se réclame d'un
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2921 · Κρίσπος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κρίσπος.

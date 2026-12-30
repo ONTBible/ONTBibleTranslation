@@ -24,6 +24,6 @@ Quelques personnes, pourtant, le rejoignent. Le texte en nomme deux : [[Dionusio
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G1152 · Δάμαρις
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Δάμαρις.

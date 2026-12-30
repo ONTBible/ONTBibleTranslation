@@ -39,6 +39,14 @@ Est-ce la même que celle de [[Binyamin|Binyāmin]] ? Le texte ne tranche pas. O
 
 *Josué* nomme une Řāmāh chez [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (19:29) et une chez [[Naftali|Naftālī]] (19:36). Une autre encore est dans le midi (19:8). Et en *2 Rois* 8:29, « Řāmāh » est un nom court pour [[Ramot-Gilʿad|Řāmoth Gilʿād]].
 
+## En grec
+
+*ra-MA* — on appuie sur *MA*.
+
+*Matthieu* écrit (*Rama* / Ῥαμά). Le nom est passé presque sans changer. Seule la lettre *h* de la fin n'est plus écrite ; en hébreu non plus, elle ne s'entendait pas.
+
+L'hébreu dit presque toujours « la Řāmāh », c'est-à-dire « la hauteur ». *Matthieu* n'a pas d'article, mais le verset de *Jérémie* qu'il cite (31:15) n'en a pas non plus. En grec, le nom ne veut plus rien dire : c'est seulement celui d'un lieu.
+
 ## Voir aussi
 
 Le mur : [[Baʿshaʾ|Baʿshāʾ]], [[ʾAsaʾ|ʾĀsāʾ]]. La voix : [[Raḥel|Řāḥél]], [[Yirmeyahu|Yiřməyāhū]]. La maison : [[Shemuʾel|Shəmūʾél]], [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]. La route : [[Bet-ʾEl|Béth-ʾÉl]].
@@ -53,3 +61,4 @@ Le mur : [[Baʿshaʾ|Baʿshāʾ]], [[ʾAsaʾ|ʾĀsāʾ]]. La voix : [[Raḥel|Ř
 ## Source
 
 7414 · רָמָה
+G4471 · Ῥαμά

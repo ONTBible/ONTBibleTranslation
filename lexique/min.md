@@ -57,3 +57,6 @@ le-mino · le-minah · le-minehem · le-minehu · le-mi-Noʾ
 ## Source
 
 4327 · לְמִינוֹ
+
+Nature : mot
+Thème : bêtes et plantes

@@ -24,6 +24,6 @@ Flegōn vient en deuxième dans un groupe de cinq, après [[Asunkritos]] et avan
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G5393 · Φλέγων
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φλέγων.

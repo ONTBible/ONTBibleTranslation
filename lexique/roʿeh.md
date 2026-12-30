@@ -69,4 +69,7 @@ roʿim · roʿeh tsoʾn · Roʿeh
 
 7462 b · רָעָה
 
+Nature : mot
+Thème : métiers et commerce
+
 Le berger n'a pas de numéro à lui. Les dictionnaires le rangent sous le verbe *řāʿāh*, « paître », dont il est une forme. Sous ce numéro, ==91 emplois== disent le berger, et 65 le verbe.

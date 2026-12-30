@@ -24,6 +24,6 @@ Des hommes curieux d'idées nouvelles y amènent [[Shaʾul-de-Tarsos|Shāʾūl]]
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G1354 · Διονύσιος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Διονύσιος.

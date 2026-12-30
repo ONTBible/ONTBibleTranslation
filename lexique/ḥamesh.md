@@ -50,3 +50,6 @@ Quand le nombre s'accroche à ce qu'il compte, *ḥămishshāh* devient *ḥăm�
 ## Source
 
 2568 · חָמֵשׁ
+
+Nature : mot
+Thème : temps et nombres

@@ -32,6 +32,14 @@ Bien plus tard, [[Yirmeyahu|Yiřməyāhū]] écrit sur un rouleau tout le malheu
 
 C'est le même nom, Pəřāth, qu'au jardin (*Genèse* 2:14). ==Le fleuve du commencement est aussi celui où l'on noie une parole de fin.== [[Yirmeyahu|Yiřməyāhū]] ne le souligne pas. Mais il connaît la première page : ailleurs, pour dire un pays ruiné, il en reprend les mots, *thohū wā-vohū* (*Jérémie* 4:23).
 
+## En grec
+
+*éou-FRA-tès* — on appuie sur *FRA*.
+
+L'*Apocalypse* appelle le fleuve (*Eufratēs* / Εὐφράτης). On y retrouve les consonnes de l'hébreu dans le même ordre : *p*, *ř*, *th* d'un côté, *f*, *r*, *t* de l'autre.
+
+Le grec a deux choses que l'hébreu n'a pas : *eu-* devant, et la fin *-ēs*, qui se décline. Notre « Euphrate » vient de là.
+
 ## Voir aussi
 
 Son voisin : le [[Ḥiddèqèl]]. L'autre borne : le fleuve de [[Mitsřayim]]. La ville sur ses rives : [[Bāvèl]].
@@ -42,6 +50,7 @@ Ce qui se tranche ce jour-là : la **Bəřīth**.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le nom y paraît dix-huit fois, dont huit dans *Jérémie*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée פְּרָת, pour le nom assyrien *Purattu* et les autres façons de nommer le fleuve.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Formes
 
@@ -50,3 +59,4 @@ Pəřāth
 ## Source
 
 6578 · פְּרָת
+G2166 · Εὐφράτης

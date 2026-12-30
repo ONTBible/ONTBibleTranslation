@@ -18,6 +18,14 @@
 
 Celui-ci est bien plus récent. Il vient après [[Dawid|Dāwid]], au temps des rois. Son père est [[Yosef-fils-de-Ionan|Yōséf]] et son fils [[Shimʿon-fils-de-Yehudah|Shimʿōn]] (*Luc* 3:30).
 
+## En grec
+
+*i-OU-das* — on appuie sur *OU*.
+
+*Luc* écrit (*Iouda* / Ἰούδα), « de Yəhūdāh », car sa liste avance de fils en père (3:30). Le nom seul serait *Ioudas*, avec un *s* à la fin.
+
+Les deux *h* de l'hébreu ne sont plus écrits. Trois versets plus loin, l'ancêtre de la tribu porte la même forme, *Iouda* (3:33).
+
 ## Voir aussi
 
 Sa maison : [[Yosef-fils-de-Ionan|Yōséf]] son père.
@@ -49,5 +57,6 @@ Onze autres personnes le portent.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰούδας. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

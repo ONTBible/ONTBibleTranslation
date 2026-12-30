@@ -26,7 +26,7 @@ Des gens de Krētē étaient aussi à [[Yerushalayim|Yəřūshālayim]], le jour
 
 ## Où elle se trouve
 
-C'est la Crète, la plus grande des îles grecques, longue de 260 kilomètres. Des [[Yehudah|Yəhūdīm]], des gens venus de [[Yehudah|Yəhūdāh]], y vivaient depuis longtemps.
+C'est la Crète, la plus grande des îles grecques, longue de 260 kilomètres. Des [[Ioudaioi|Yəhūdīm]], des gens venus de [[Yehudah|Yəhūdāh]], y vivaient depuis longtemps.
 
 ## D'où nous le savons
 
@@ -36,4 +36,4 @@ C'est la Crète, la plus grande des îles grecques, longue de 260 kilomètres. D
 
 ## Source
 
-— · Κρήτη
+G2914 · Κρήτη

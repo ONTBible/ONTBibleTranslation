@@ -16,6 +16,12 @@ La liste de *Luc* 3 en contient trois. Le premier est [[Yosef-epoux-de-Miryam|l'
 
 Dans les familles, on reprenait volontiers les noms des anciens. Celui-ci est le fils de [[Mattityah-fils-de-ʿAmos|Mattithyāh]] et le père d'[[Ianna]]. On ne sait rien de plus sur lui.
 
+## En grec
+
+*i-o-SÈF* — on appuie sur *SÈF*.
+
+*Luc* 3:24 écrit (*Iōsēf* / Ἰωσήφ). Le *y* hébreu devient un *i*, et rien n'est ajouté à la fin. Dans cette longue liste, un petit mot, *tou*, « du », passe devant chaque nom et relie le fils au père.
+
 ## Voir aussi
 
 Sa maison : [[Mattityah-fils-de-ʿAmos|Mattithyāh]] son père.
@@ -45,5 +51,6 @@ Neuf autres personnes le portent.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰωσήφ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

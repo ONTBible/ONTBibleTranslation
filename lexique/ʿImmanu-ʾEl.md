@@ -29,6 +29,14 @@ Le texte ne nomme ni son père ni sa mère, et il ne raconte pas sa naissance. O
 
 L'hébreu dit *ʿalmāh*, une jeune femme. La traduction grecque a mis *parthenos*, une vierge. C'est elle que cite *Matthieu* quand il raconte la naissance de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et il explique le nom à ses lecteurs : « *avec nous Dieu* » (*Matthieu* 1:23).
 
+## En grec
+
+*ém-ma-nou-ÈL* — on appuie sur *ÈL*.
+
+*Matthieu* 1:23 l'écrit en un seul mot : (*Emmanouēl* / Ἐμμανουήλ). L'hébreu en a deux. Le *ʿ* et le *ʾ* ne sont pas écrits, et le premier *i* est devenu *e*.
+
+Le grec garde le son, pas le sens. *Matthieu* traduit donc aussitôt : (*meth' hēmōn ho theos* / μεθ’ ἡμῶν ὁ θεός), « avec nous, Dieu ».
+
 ## Voir aussi
 
 Celui qui l'annonce : [[Yeshaʿyahu|Yəshaʿyāhū]].
@@ -46,3 +54,4 @@ Celui qui reçoit le signe : [[ʾAḥaz|ʾĀḥāz]].
 ## Source
 
 6005 · עִמָּנוּ אֵל
+G1694 · Ἐμμανουήλ

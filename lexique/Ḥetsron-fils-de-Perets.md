@@ -41,6 +41,14 @@ L'enfant serait donc né quand son père n'était déjà plus là. [[Teqoaʿ|Tə
 
 *1 Chroniques* 2 suit ensuite les enfants de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], son premier-né. Presque toute la liste de la tribu, dans ce chapitre, descend de Ḥètsřōn.
 
+## En grec
+
+*hés-ROM* — on appuie sur *ROM*.
+
+*Matthieu* 1:3 et *Luc* 3:33 écrivent (*Hesrōm* / Ἑσρώμ). Le grec n'a ni le *ḥ* ni le *ts* : le premier devient un souffle, *h*, le second un *s*. À la fin, le *n* de l'hébreu est devenu un *m*. Aucune terminaison n'est ajoutée.
+
+On n'y reconnaît plus *ḥātséř*, la cour fermée.
+
 ## Voir aussi
 
 Sa maison : [[Perets-fils-de-Yehudah|Pèřèts]] son père.
@@ -63,9 +71,11 @@ Une autre personne le porte.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֶצְרוֹן.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 2696.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 3 fois.
 
 ## Source
 
 — · חֶצְרוֹן
+G2074 · Ἑσρώμ
 
 Plusieurs personnes portent ce nom ; le numéro 2696 est le leur à toutes.

@@ -29,6 +29,14 @@ Puis vient l'oracle de *Jérémie* 49:34-39. **YHWH** y brise « *l'arc d'Élam
 
 La dernière image est calme. [[Daniyyeʾl|Dāniyyéʾl]] se voit à [[Shushan|Shūshan]], « *la citadelle qui est dans le pays d'Élam* », au bord d'une rivière (*Daniel* 8:2). [[Shushan|Shūshan]], c'est Suse.
 
+## En grec
+
+*é-la-MI-tès* — on appuie sur *MI*.
+
+Le Nouveau Testament ne nomme pas le pays, mais ses gens : (*Elamitai* / Ἐλαμῖται), « ceux d'Élam ». Ils sont dans la foule d'*Actes* 2:9, à côté des Parthes et des Mèdes.
+
+Le *ʿ* du début n'a pas de lettre en grec. Le reste du nom est entier, et le grec y ajoute *-itai*, « les habitants de ».
+
 ## Voir aussi
 
 Sa maison : [[Shem-fils-de-Noaḥ|Shém]] son père ; ses frères [[ʾAssur|ʾAshshūř]], [[ʾAřpakhshad]], [[Loud|Lūd]], [[ʾĂřām]].
@@ -51,7 +59,9 @@ Cinq autres personnes le portent.
 - [« Elam », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/elam) : le nom élamite et le nom mésopotamien, Suse, l'histoire du pays, et sa langue qui n'entre dans aucune famille connue.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֵילָם : l'assyrien *Elamtu*, et les emplois du nom.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 204-205 : un peuple d'une autre langue, rangé chez [[Shem-fils-de-Noaḥ|Shém]] pour une raison de géographie ou de politique.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 5867 a · עֵילָם
+G1639 · Ἐλαμίτης

@@ -38,6 +38,12 @@ Pourquoi attendre ? **YHWH** le lui dit : « *l'ʿāwon de l'[[ʾEmori|ʾĔmoř
 
 Les gens de la côte étaient de grands commerçants. Le nom a fini par vouloir dire ==« marchand »==. Quand *Sophonie* 1:11 écrit « *tout le peuple de Kənaʿan est anéanti* », il parle des marchands de [[Yerushalayim|Yəřūshālayim]].
 
+## En grec
+
+*kha-NA-an* — on appuie sur *NA*.
+
+Le Nouveau Testament appelle le pays (*Khanaan* / Χανάαν), dans les *Actes* (7:11 et 13:19). Le *k* de (*Kənaʿan* / כְּנַעַן) est devenu *kh*, et la voyelle très brève qui le suit est devenue un *a*. Le *ʿ* n'a pas de lettre en grec : il tombe, et deux *a* se touchent. Le nom n'a pas de terminaison grecque.
+
 ## Voir aussi
 
 Sa maison : [[Ḥām]] son père, [[Noaḥ]] son grand-père, [[Shem-fils-de-Noaḥ|Shém]] et [[Yafet|Yèfèth]] ses oncles.
@@ -50,7 +56,9 @@ Un des peuples du pays : l'[[ʾEmori|ʾĔmořī]].
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כְּנַעַן, pour l'origine douteuse du nom et pour les formes *Kinaḫna* et *Kinaḫḫi*.
 - [*Encyclopaedia Judaica*, « Canaan, Land of »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/canaan-land), pour les lettres d'el-Amarna, la pourpre et le sens « marchand ».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 184 à 201, pour la parole de *Genèse* 9:25 et pour « le bas pays ».
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 3667 a · כְּנָעַן
+G5477 · Χανάαν

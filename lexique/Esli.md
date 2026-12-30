@@ -4,7 +4,7 @@
 
 *és-LI* — on appuie sur *LI*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Le **Shém**
 
@@ -29,6 +29,6 @@ Son fils : [[Naḥum-fils-d-Esli|Naḥūm]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2069 · Ἑσλί
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἐσλί.

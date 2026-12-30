@@ -46,6 +46,14 @@ Et puis le texte se tait. Quand la maison est achevée, la sixième année de [[
 
 *Matthieu* 1:12-13 et *Luc* 3:27 le gardent dans la lignée de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
+## En grec
+
+*zo-ro-ba-BÉL* — on appuie sur *BÉL*.
+
+Le grec écrit (*Zorobabel* / Ζοροβαβέλ) pour (*Zəřubbāvèl* / זְרֻבָּבֶל). Les deux premières voyelles deviennent des *o*, et le *v* devient un *b*. Rien n'est ajouté à la fin.
+
+L'hébreu y fait entendre [[Bavel|Bāvèl]]. Mais *Matthieu* 1:12 appelle ce lieu *Babulōn* : dans le même verset, le nom de l'homme et celui de la ville ne se répondent plus tout à fait.
+
 ## Voir aussi
 
 Ceux qui lui parlent : [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Ceux qui le laissent partir : [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
@@ -59,7 +67,9 @@ Ce qu'on lui promet : **lāqaḥ**, **řūaḥ**.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît vingt et une fois : sept dans *Aggée*, cinq dans *Esdras*, quatre dans *Zacharie*, trois dans *Néhémie*, deux dans *1 Chroniques*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée זְרֻבָּבֶל. Sans doute le babylonien *Zēr-Bābili*, « *semence de Babylone* », un nom fréquent dans les inscriptions.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée פֶּחָה. Le titre de gouverneur vient de l'akkadien *paḫātu*.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 3 fois.
 
 ## Source
 
 2216 · זְרֻבָּבֶל
+G2216 · Ζοροβαβέλ

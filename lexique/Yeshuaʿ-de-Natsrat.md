@@ -43,6 +43,14 @@ Comptons dans le grec. Dans les quatre *Bəsōřōth*, le nom revient environ ci
 
 Ce mot grec traduit *māshīaḥ* (מָשִׁיחַ) : ==l'oint==, celui sur la tête de qui on a versé l'huile. *Jean* 1:41 fait lui-même le chemin : « *nous avons trouvé le* Messias » — l'araméen *məshīḥāʾ* à peine habillé en grec —, ce qui se traduit, précise le texte, *Khristos*. Le titre a pris la même route que le nom, et il est arrivé en français tout aussi méconnaissable.
 
+## En grec
+
+*i-è-SOUS* — on appuie sur *SOUS*.
+
+Son nom grec est (*Iēsous* / Ἰησοῦς). Le grec n'a pas le son *sh* : il écrit *s*. Il n'a pas non plus de lettre pour le *ʿ* de la fin.
+
+Le dernier *s* n'est pas dans l'hébreu. C'est une terminaison, et elle bouge : *Iēsous* quand il agit, *Iēsoun* quand on parle de lui donner ce nom (*Matthieu* 1:21), *Iēsou* pour dire « de Yéshūaʿ ».
+
 ## Voir aussi
 
 Le même **shém**, porté par d'autres : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ, fils de Nūn]], la forme longue, et le premier à l'avoir porté ; [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, fils de Yəhōtsādāq]], le **kohén gādōl** du retour, que le texte hébreu appelle des deux formes.
@@ -65,5 +73,6 @@ Yéshūaʿ de Nātsəřath
 ## Source
 
 — · יֵשׁוּעַ
+G2424 · Ἰησοῦς
 
 Cet homme ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Ἰησοῦς. Le nom, lui, est bien dans le texte hébreu, sous le numéro 3442 : vingt-neuf fois, dont dix pour le **kohén gādōl** du retour, à qui va ce numéro. La forme longue, יְהוֹשֻׁעַ, a le numéro 3091 ; elle va au fils de Nūn.

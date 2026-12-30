@@ -54,3 +54,6 @@ Regarde ce que ce mot unique retient : ==une fonction de porte-voix==. Quelqu'un
 ## Source
 
 2374 · חֹזֶה
+
+Nature : mot
+Thème : parole

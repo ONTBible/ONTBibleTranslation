@@ -47,6 +47,14 @@ Le Chroniste, expliquant pourquoi [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] a p
 
 La *Bəřīth Ḥădāshāh* garde l'homme et l'image. La lignée de *Matthieu* passe par lui, et nomme Tamar avec lui (*Matthieu* 1:2-3). Et le *Maḥăzéh Yōḥānān* reprend le lion : on annonce au voyant ==le lion de la tribu de Yəhūdāh== — il regarde, et voit un agneau debout, comme égorgé (*Apocalypse* 5:5-6).
 
+## En grec
+
+*i-OU-das* — on appuie sur *OU*.
+
+*Matthieu* l'appelle (*Ioudas* / Ἰούδας). Le grec n'écrit pas de *h* au milieu d'un mot : *Yəhū-* s'est resserré en *Iou-*. Un *s* termine le nom et permet de le décliner : *Ioudan* en *Matthieu* 1:2, *Iouda* en *Luc* 3:33.
+
+L'hommage que sa mère rendait à **YHWH** en le nommant ne s'entend plus.
+
 ## Voir aussi
 
 Sa maison : [[Léʾāh]] sa mère, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son père ; ses frères [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], et [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] pour qui il se porte garant. Le lieu de la vente : [[Dotan|Dothān]].
@@ -79,9 +87,11 @@ Onze autres personnes le portent.
 - [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN49.htm), *Genèse* 49:10 : *ta apokeimena autō*, « ce qui lui est réservé ».
 - [Targoum d'Onqelos, *Genèse* 49:10](https://www.sefaria.org/Onkelos_Genesis.49.10) : le roi attendu, « à qui est la royauté », et [Rachi, sur le même verset](https://www.sefaria.org/Rashi_on_Genesis.49.10) : la même lecture, puis *shay lō*, « un présent pour lui ».
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יָדָה : lancer, puis, à la forme causative, rendre hommage, reconnaître.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 3 fois.
 
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
 Dans le texte hébreu, ce nom porte le numéro 3063 : il y nomme la tribu, le pays et le royaume bien plus souvent que l'homme dont ils tiennent leur nom.

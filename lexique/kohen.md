@@ -53,3 +53,6 @@ Au pluriel, on dit **kohănīm**. Le *kohén gādōl*, « grand kohén », est
 ## Source
 
 3548 · כֹּהֵן
+
+Nature : mot
+Thème : Temple et offrande

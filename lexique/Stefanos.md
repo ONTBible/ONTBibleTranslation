@@ -37,6 +37,6 @@ Des hommes pieux enterrent Stefanos et le pleurent. Les disciples, eux, se dispe
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G4736 · Στέφανος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Στέφανος.

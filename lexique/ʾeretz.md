@@ -50,3 +50,6 @@ En akkadien, le même mot est *erṣetu*. Il dit la terre, le pays, le sol. Il d
 ## Source
 
 776 · אֶרֶץ
+
+Nature : mot
+Thème : terre et ciel

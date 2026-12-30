@@ -20,6 +20,12 @@
 
 *Matthieu* le nomme pourtant juste après lui, dans la liste qui va d'[[ʾAvraham|ʾAvřāhām]] à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « [[Zerubbavel|Zəřubbāvèl]] *engendra ʾĂvīhūd* » (*Matthieu* 1:13). Rien n'explique la différence. Dans ces listes, « engendrer » peut aussi sauter une ou plusieurs générations. À partir de lui, jusqu'au père de [[Yosef-epoux-de-Miryam|Yōséf]], tous les noms de la liste sont ceux d'inconnus.
 
+## En grec
+
+*a-bi-OUD* — on appuie sur *OUD*.
+
+*Matthieu* 1:13 le nomme (*Abioud* / Ἀβιούδ). Le *v* de l'hébreu devient un *b*. Le *h* du milieu tombe, car le grec n'écrit pas ce souffle à l'intérieur d'un mot : le *i* et le *ou* se touchent. Le nom ne reçoit pas de terminaison.
+
 ## Voir aussi
 
 Sa maison : [[Zerubbavel|Zəřubbāvèl]] son père.
@@ -43,5 +49,6 @@ Une autre personne le porte.
 ## Source
 
 — · אֲבִיהוּד
+G10 · Ἀβιούδ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἀβιούδ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

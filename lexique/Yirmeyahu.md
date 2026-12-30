@@ -49,6 +49,14 @@ Mais on ne l'oublie pas. [[Dāniyyéʾl]] lit dans les livres ==les soixante-dix
 
 *Yiřməyāhū*, que l'ONT range dans les **Nəvīʾīm**, ==et *ʾÉkhāh* juste après lui== : *2 Chroniques* 35:25 le montre composant des lamentations sur [[Yoʾshiyyāhū]], et l'ONT attache les Lamentations à son nom.
 
+## En grec
+
+*i-é-ré-MI-as* — on appuie sur *MI*.
+
+*Matthieu* l'appelle (*Ieremias* / Ἰερεμίας). Les consonnes *ř* et *m* sont restées, avec d'autres voyelles. La fin, *-yāhū*, est devenue *-ias*, qui se décline : *Ieremiou*, *Ieremian*.
+
+Ce *-yāhū* portait le nom de **YHWH**. En grec, on ne l'entend plus. Notre « Jérémie » vient de cette forme.
+
 ## Voir aussi
 
 Celui qui écrit pour lui : [[Bāřūkh]], fils de [[Néřiyyāhū]] (*Jérémie* 36:4, 36:32, 45:1).
@@ -82,5 +90,6 @@ Yirmeyah
 ## Source
 
 — · יִרְמְיָהוּ
+G2408 · Ἰερεμίας
 
 Plusieurs personnes portent ce nom ; le numéro 3414 est le leur à toutes.

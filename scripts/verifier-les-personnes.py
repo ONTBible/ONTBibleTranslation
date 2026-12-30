@@ -5,7 +5,8 @@ Pour chaque verset hébreu, une liste alignée sur les mots du témoin : la clé
 la fiche de la personne nommée, ou `null`. Ce contrôle refuse une clé sans
 fiche, un verset inconnu, une liste d'une autre longueur que le verset, et deux
 fiches dont le nom ne diffère que par la casse : sur APFS, `Malkah.md` et
-`malkah.md` sont un seul fichier.
+`malkah.md` sont un seul fichier. Il refuse aussi une fiche qui prend l'ancienne adresse
+d'une autre : `ʿAnav`, la ville, recevait les vieux liens de `ʿanav`, l'humble.
 """
 import json
 import pathlib
@@ -16,6 +17,7 @@ from collections import defaultdict
 VAULT = pathlib.Path(__file__).resolve().parent.parent
 PEOPLE = VAULT / "sources/personnes/he-wlc"
 WITNESS = VAULT / "sources/he-wlc"
+RENAMED = VAULT / "context/renommages-de-la-graphie.json"
 
 
 def nfc(text):
@@ -56,9 +58,17 @@ def twin_errors(keys):
             yield "même clé à la casse près : " + ", ".join(sorted(group))
 
 
+def retired_address_errors(keys):
+    by_address = {key.casefold().replace(" ", "-"): key for key in keys}
+    for renamed in json.loads(RENAMED.read_text("utf-8"))["lexicon"]:
+        taker = by_address.get(nfc(renamed["from"]).casefold())
+        if taker:
+            yield f"« {taker} » prend l'ancienne adresse de « {renamed['to']} »"
+
+
 def main():
     keys = entry_keys()
-    errors = [*map_errors(keys), *twin_errors(keys)]
+    errors = [*map_errors(keys), *twin_errors(keys), *retired_address_errors(keys)]
     print(*errors, sep="\n", end="\n" if errors else "")
     print(f"personnes : {len(errors)} erreur(s)")
     return 1 if errors else 0

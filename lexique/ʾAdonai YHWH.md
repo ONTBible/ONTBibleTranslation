@@ -57,4 +57,6 @@ Plus des deux tiers des emplois sont dans un seul livre : 217 fois dans *Ézéch
 
 136 + 3069 · אֲדֹנָי יְהוִה
 
+Nature : mot
+
 Ce sont deux mots, et chacun a son numéro.

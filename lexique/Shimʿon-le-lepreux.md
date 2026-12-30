@@ -27,6 +27,14 @@ Une femme entre, brise un flacon de parfum très cher et le verse sur la tête d
 
 Est-ce le même Shimʿōn ? *Luc* ne parle ni de lèpre ni de [[Beit-Anyah|Béth-ʿAnyāh]], et place la scène bien plus tôt. Le texte ne permet pas de l'affirmer.
 
+## En grec
+
+*SI-mon* — on appuie sur *SI*.
+
+*Matthieu* et *Marc* écrivent tous deux (*Simōnos* / Σίμωνος), « de Shimʿōn », car ils parlent de sa maison. La fin *-os* est une terminaison grecque ; sans elle, le nom est *Simōn*.
+
+Le *sh* de l'hébreu est devenu un *s*, et le *ʿ*, un son serré au fond de la gorge, est tombé : le grec n'a ni l'un ni l'autre.
+
 ## Le même nom
 
 Onze autres personnes le portent.
@@ -52,5 +60,6 @@ Onze autres personnes le portent.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Σίμων. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

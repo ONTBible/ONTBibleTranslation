@@ -23,6 +23,6 @@ Elle et sa maison reçoivent la **təvīlāh**, l'immersion. ==Puis elle oblige 
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G3070 · Λυδία
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Λυδία.

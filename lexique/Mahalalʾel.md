@@ -27,6 +27,12 @@ Il engendre [[Yèřèd]] à soixante-cinq ans, et meurt à huit cent quatre-ving
 
 Son nom a continué de vivre. Bien plus tard, au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], un homme de [[Yehudah|Yəhūdāh]] a un ancêtre qui s'appelle lui aussi [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]] (*Néhémie* 11:4).
 
+## En grec
+
+*ma-lé-lé-ÈL* — on appuie sur *ÈL*.
+
+*Luc* 3:37 l'appelle (*Maleleēl* / Μαλελεήλ). Le grec n'écrit pas de *h* au milieu d'un mot : celui de (*Mahălalʾél* / מַהֲלַלְאֵל) est tombé. Le *ʾ* aussi, et deux voyelles se suivent à sa place. Les trois *l* sont restés. Mais ni la louange, ni **ʾÉl** ne s'entendent plus.
+
 ## Voir aussi
 
 Sa ligne : [[Qénān]] son père, [[Yèřèd]] son fils.
@@ -44,9 +50,11 @@ Une autre personne le porte.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît sept fois : cinq dans *Genèse* 5, puis *1 Chroniques* 1:2 et *Néhémie* 11:4.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מַהֲלַלְאֵל : « louange de Dieu ».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, page 131, pour l'autre lecture, « celui qui loue », celle de la Septante.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · מַהֲלַלְאֵל
+G3121 · Μαλελεήλ
 
 Plusieurs personnes portent ce nom ; le numéro 4111 est le leur à toutes.

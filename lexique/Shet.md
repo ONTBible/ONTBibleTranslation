@@ -37,6 +37,14 @@ Des récits plus tardifs lui ont donné un rôle. Dans la Vie d'Adam et Ève, qu
 
 Josèphe raconte autre chose. Les enfants de Shéth auraient gravé leur savoir sur deux colonnes, une de brique et une de pierre, pour que ni l'eau ni le feu ne l'effacent.
 
+## En grec
+
+*SÈTH* — une seule syllabe.
+
+*Luc* écrit (*Sēth* / Σήθ). Le grec n'a pas le son *sh* : il a mis un *s*. Le *th* de la fin est resté, et le nom ne reçoit pas de terminaison.
+
+En hébreu, il fait entendre le verbe « poser », et sa mère l'explique ainsi. En grec, ce jeu de sons ne s'entend plus.
+
 ## Voir aussi
 
 Sa maison : [[Ḥawwāh]] sa mère, [[Qayin]] et [[Hèvèl]] ses frères, [[ʾĔnōsh]] son fils.
@@ -48,7 +56,9 @@ Sa maison : [[Ḥawwāh]] sa mère, [[Qayin]] et [[Hèvèl]] ses frères, [[ʾĔ
 - [*Encyclopaedia Judaica*, « Seth »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/seth), qui distingue les deux traditions, celle du chapitre 4 et celle du chapitre 5.
 - [*La Vie d'Adam et Ève*, version grecque](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html), chapitres 9 à 14.
 - [Josèphe, *Antiquités juives* 1, 70](https://lexundria.com/j_aj/1.70/wst), pour les deux colonnes.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 8352 · שֵׁת
+G4589 · Σήθ

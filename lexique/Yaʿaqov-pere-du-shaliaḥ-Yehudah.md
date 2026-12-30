@@ -18,6 +18,14 @@ Parmi les Douze que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] choisit, deux s'appellent
 
 Ce Yaʿăqov ne sert qu'à cela. Le grec dit seulement « de Yaʿăqov », ce qui veut dire d'habitude « fils de ». On a parfois compris « frère de », mais c'est moins courant. Le texte ne dit rien d'autre de cet homme.
 
+## En grec
+
+*i-A-ko-bos* — on appuie sur *A*.
+
+On ne lit son nom que sous la forme (*Iakōbou* / Ἰακώβου), « de Yaʿăqov » (*Luc* 6:16 ; *Actes* 1:13). C'est la terminaison qui dit ce « de » : le nom seul serait *Iakōbos*.
+
+Le *ʿ* de l'hébreu n'est pas écrit, faute de lettre grecque, et le *q* est devenu un *k*.
+
 ## Voir aussi
 
 Son fils : [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]].
@@ -40,5 +48,6 @@ Quatre autres personnes le portent.
 ## Source
 
 — · יַעֲקֹב
+G2385 · Ἰάκωβος
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰάκωβος. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

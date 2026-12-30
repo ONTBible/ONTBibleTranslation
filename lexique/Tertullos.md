@@ -16,7 +16,7 @@
 
 Le **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] et des anciens descendent à [[Kaisareia-au-bord-de-la-mer|Kaisareia]] accuser [[Shaʾul-de-Tarsos|Shāʾūl]]. Ils amènent un homme dont parler est le métier : Tertullos.
 
-Il commence par flatter le gouverneur, à qui le pays doit « *une grande paix* » (*Actes* 24:2). Il promet d'être bref. Puis il accuse : cet homme est « *une peste* », il soulève les [[Yehudah|Yəhūdīm]] partout, il a tenté de souiller le Temple (*Actes* 24:5-6). [[Shaʾul-de-Tarsos|Shāʾūl]] répond que personne ne peut le prouver. Le gouverneur ne tranche pas.
+Il commence par flatter le gouverneur, à qui le pays doit « *une grande paix* » (*Actes* 24:2). Il promet d'être bref. Puis il accuse : cet homme est « *une peste* », il soulève les [[Ioudaioi|Yəhūdīm]] partout, il a tenté de souiller le Temple (*Actes* 24:5-6). [[Shaʾul-de-Tarsos|Shāʾūl]] répond que personne ne peut le prouver. Le gouverneur ne tranche pas.
 
 ## D'où nous le savons
 
@@ -25,6 +25,6 @@ Il commence par flatter le gouverneur, à qui le pays doit « *une grande paix*
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G5061 · Τέρτυλλος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Τέρτυλλος.

@@ -45,6 +45,14 @@ On apprend là quelque chose sur la **řūaḥ**. ==Elle est à quelqu'un, elle 
 
 Il n'est pas mort, on l'a vu monter. Alors on l'attend. Les derniers mots des **nəvīʾīm** annoncent sa venue « *avant que vienne le jour de **YHWH*** » (*Malachie* 3:23 (4:5)). Il ramènera le **lév** des pères vers leurs fils, et le **lév** des fils vers leurs pères.
 
+## En grec
+
+*è-LI-as* — on appuie sur *LI*.
+
+Le Nouveau Testament l'appelle (*Ēlias* / Ἠλίας). Le début du nom se reconnaît. La fin a changé : *-iyyāhū* est devenu *-ias*, une terminaison que le grec peut décliner. On lit *Ēlias*, *Ēlian*, *Ēliou*, selon la place du nom dans la phrase.
+
+L'hébreu finissait par la forme courte de **YHWH**. En grec, on ne l'entend plus.
+
 ## Voir aussi
 
 **řūaḥ**, ce qui passe de lui à [[ʾElishaʿ|ʾĔlīshāʿ]]. **ʾÉl** et **YHWH**, qui sont dans son nom. **nāvīʾ**, ce qu'il est. Le [[Yařdén]], qu'il ouvre avec son manteau. [[Yeriḥo|Yəřīḥō]], d'où on le regarde partir.
@@ -53,7 +61,9 @@ Il n'est pas mort, on l'a vu monter. Alors on l'attend. Les derniers mots des **
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités : *1 Rois* 17 à 19, *2 Rois* 2, *Malachie* 3 et *Deutéronome* 21:17.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֵלִיָּה, pour le sens du nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 29 fois.
 
 ## Source
 
 452 · אֵלִיָּהוּ
+G2243 · Ἠλίας

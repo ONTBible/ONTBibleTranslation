@@ -27,6 +27,14 @@ Chez *Matthieu*, un **malʾākh** leur dit : « *Il n'est pas ici, il s'est rel
 
 *Jean* nomme près de la croix une « *Miřyām, celle de [[Klopas|Klōpas]]* » (*Jean* 19:25). On comprend d'ordinaire : l'**ʾishshāh** de [[Klopas|Klōpas]]. C'est peut-être la même femme. Le texte ne le dit pas.
 
+## En grec
+
+*ma-RI-a* — on appuie sur *RI*.
+
+Pour elle, le Nouveau Testament écrit toujours (*Maria* / Μαρία), sans le *m* final de l'hébreu.
+
+En *Matthieu* 27:61, deux femmes du même nom sont assises devant le tombeau, et le grec les écrit autrement : *Mariam* pour [[Miryam-de-Migdal|celle de Migdāl]], « l'autre *Maria* » pour elle. En hébreu, c'est un seul nom.
+
 ## Voir aussi
 
 Peut-être son **ʾīsh** : [[Ḥalfay]].
@@ -54,5 +62,6 @@ Sept autres personnes le portent.
 ## Source
 
 — · מִרְיָם
+G3137 · Μαρία
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Μαρία. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

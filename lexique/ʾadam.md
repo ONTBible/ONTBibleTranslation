@@ -43,6 +43,14 @@ Pour dire « un humain », l'hébreu dit aussi *bèn ʾādām*, « fils d'**�
 
 Un psaume s'en étonne : « *Qu'est-ce que le fils* d'**ʾādām**, *que tu prennes soin de lui ?* » (Psaumes 8:5 (8:4)). Le mot rappelle d'où l'on vient. Le psaume s'émerveille qu'on ne soit pas oublié pour autant.
 
+## En grec
+
+*a-DAM* — on appuie sur *DAM*.
+
+Le grec garde le mot tel quel : (*Adam* / Ἀδάμ), sans terminaison. Mais il n'en fait qu'un nom propre. Pour dire « l'être humain », il a un autre mot, (*anthrōpos* / ἄνθρωπος).
+
+*1 Corinthiens* 15:45 met les deux côte à côte : « *le premier* anthrōpos, *Adam* ». L'hébreu dit les deux d'un seul mot, **ʾādām**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 552 fois, comptées une par une.
@@ -50,6 +58,7 @@ Un psaume s'en étonne : « *Qu'est-ce que le fils* d'**ʾādām**, *que tu pre
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָדָם, pour les deux sens : un être humain, l'humanité.
 - ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée אָדָם. Il rapporte que des savants voient dans le lien avec le sol une explication populaire.
 - [*Bəřéʾshīth Rabbāh*, 16:5](https://www.sefaria.org/Bereishit_Rabbah.16.5), un recueil rabbinique ancien, sur Genèse 2:15 : le septième jour, puis les offrandes.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 9 fois.
 
 ## Formes
 
@@ -58,3 +67,7 @@ Un psaume s'en étonne : « *Qu'est-ce que le fils* d'**ʾādām**, *que tu pre
 ## Source
 
 120 · אָדָם
+G76 · Ἀδάμ
+
+Nature : mot
+Thème : famille

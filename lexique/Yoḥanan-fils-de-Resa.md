@@ -9,13 +9,19 @@
 
 ## Le **Shém**
 
-(*Yōḥānān* / יוֹחָנָן | *Iōannas* / Ἰωαννᾶς). Le grec abrège un nom hébreu : « **YHWH** a montré sa faveur ». *Yō* est une forme courte de **YHWH**. C'est aussi le nom de celui qui immergeait les gens dans le [[Yarden|Yařdén]].
+(*Yōḥānān* / יוֹחָנָן | *Iōanan* / Ἰωανάν). Le grec abrège un nom hébreu : « **YHWH** a montré sa faveur ». *Yō* est une forme courte de **YHWH**. C'est aussi le nom de celui qui immergeait les gens dans le [[Yarden|Yařdén]].
 
 ## Le petit-fils du gouverneur
 
 Son grand-père [[Zerubbavel|Zəřubbāvèl]] avait ramené une partie du peuple de [[Bavel|Bāvèl]] et rebâti le Temple. Yōḥānān est le fils de [[Resa|Rēsa]] (*Luc* 3:27).
 
 Les *Chroniques* donnent d'autres descendants à [[Zerubbavel|Zəřubbāvèl]], et Yōḥānān n'en fait pas partie. De [[Resa|Rēsa]] jusqu'à [[ʿEli-fils-de-Mattat|ʿÉlī]], le père de [[Yosef-epoux-de-Miryam|Yōséf]], *Luc* est seul à donner les noms.
+
+## En grec
+
+*i-o-a-NAN* — on appuie sur *NAN*.
+
+En *Luc* 3:27, l'édition de la Society of Biblical Literature écrit (*Iōanan* / Ἰωανάν). C'est l'hébreu presque entier : seul le *ḥ*, que le grec n'a pas, est tombé. Rien n'est ajouté à la fin. L'autre forme, *Iōannas*, remplace la fin de l'hébreu par *-as*.
 
 ## Voir aussi
 
@@ -49,5 +55,6 @@ Douze autres personnes le portent.
 ## Source
 
 — · יוֹחָנָן
+G2490 · Ἰωανάν
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰωαννᾶς. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

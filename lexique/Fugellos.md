@@ -25,6 +25,6 @@ Fugellos est un homme d'[[Asia]], la région d'[[Efesos]]. Tout ce qu'on sait de
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G5436 · Φύγελος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φύγελλος.

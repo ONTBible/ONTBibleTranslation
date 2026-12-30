@@ -40,6 +40,14 @@ Puis un dernier texte reprend le **shém**. *Apocalypse* 16:16 rassemble les roi
 
 La première lecture a pour elle les lettres : le grec écrit le nom presque comme *Zacharie*, avec son *n*. La seconde a pour elle la montagne, et le *g* du grec peut y rendre l'ayin de *mōʿéd*, comme il le fait dans le nom de [[ʿAzzah|ʿAzzāh]], Gaza. ==Le texte dit que le nom est hébreu, et il ne l'explique pas.==
 
+## En grec
+
+*har-ma-gé-DON* — on appuie sur *DON*.
+
+Le nom ne paraît qu'une fois, dans un mot composé : (*Harmagedōn* / Ἁρμαγεδών). Si l'on y lit *Hař Məgiddōn*, le grec a collé les deux mots en un seul, et le *d* double est devenu simple.
+
+Le *n* de la fin n'est pas dans la forme *Məgiddō*, mais *Zacharie* l'écrit lui aussi. Notre « Armageddon » vient de là.
+
 ## Voir aussi
 
 Ceux qui y combattent : [[Devorah|Dəvōřāh]], [[Yoʾshiyyāhū]]. Celui qui la bâtit : [[Shelomoh|Shəlomoh]], avec [[Ḥātsōř]].
@@ -59,3 +67,4 @@ Megiddon
 ## Source
 
 4023 · מְגִדּוֹ
+G717 · Ἁρμαγεδών

@@ -38,6 +38,12 @@ Près d'un puits, il demande à des bergers d'où ils sont. « *De Ḥāřān, 
 
 La ville reparaît ensuite chez les **nəvīʾīm** et dans les *Rois*. Un roi d'[[ʾAssur|ʾAshshūř]] se vante que ses pères l'ont détruite (*2 Rois* 19:12). Et ses marchands vendent à [[Tsor|Tsoř]] (*Ézéchiel* 27:23) : le carrefour travaille toujours.
 
+## En grec
+
+*khar-RAN* — on appuie sur *RAN*.
+
+*Actes* 7:2 et 7:4 écrivent (*Kharran* / Χαρράν). Le grec n'a pas le *ḥ* : ici, il le rend par *kh*. Il écrit aussi deux *r*, là où l'hébreu n'en montre qu'un ; le mot akkadien *ḫarrānu*, « la route », en a deux. Le nom n'a pas reçu de terminaison grecque.
+
 ## Voir aussi
 
 Ceux qui s'y arrêtent : [[Tèřaḥ]] qui y meurt, [[ʾAvřām]], [[Sarai|Sāřay]] et [[Lōt]] qui en repartent.
@@ -51,7 +57,9 @@ D'où ils venaient : [[ʾŪř Kasdīm]]. Où ils allaient : [[Kenaʿan|Kənaʿan
 - [« Haran », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haran) : le carrefour, le temple de Sin dès l'époque de Mari, et les deux noms qui s'écrivent autrement en hébreu.
 - [« Harran », *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Harran), 11e édition, 1911 : la jonction des routes, et le temple rebâti par plusieurs rois.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 238 : Ḥāřān et Ur, les deux grandes villes de Sin.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 2771 a · חָרָן
+G5488 · Χαρράν

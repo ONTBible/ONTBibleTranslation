@@ -24,6 +24,14 @@ Dans la *Bəřīth Ḥădāshāh*, une disciple y meurt, *Tabita* — *Dorkas* e
 
 Le corpus place donc ==deux envoyés au même port==. L'un y descend pour fuir une ville des **gōyim** ; l'autre y reçoit l'ordre d'entrer chez l'un d'eux. Et la *bəsōřāh* de [[Mattityahu|Mattithyāhū]] appelle [[Kefaʾ|Kéfāʾ]] « *fils de [[Yonah|Yōnāh]]* » (*Matthieu* 16:17) ; en *Jean* 1:42, les éditions se partagent entre « fils de [[Yonah|Yōnāh]] » et « fils de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]] ». Le texte ne relève pas la rencontre ; il la laisse là.
 
+## En grec
+
+*i-OP-pè* — on appuie sur *OP*.
+
+Les *Actes* écrivent (*Ioppē* / Ἰόππη). Le *y* de *Yāfō* est devenu un *i*, et le *f* un double *p*. Les voyelles ont changé aussi. La terminaison *-ē* permet de décliner le nom : *Ioppēn*, *Ioppēs*.
+
+Notre « Joppé » vient de cette forme.
+
 ## Voir aussi
 
 Celui qui y descend pour fuir : [[Yōnāh]], vers [[Tařshīsh]]. Celui qui y est envoyé : [[Kéfāʾ]]. D'où vient le bois : [[Levanon|Ləvānōn]].
@@ -42,3 +50,4 @@ Yafoʾ
 ## Source
 
 3305 · יָפוֹ
+G2445 · Ἰόππη

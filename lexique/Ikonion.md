@@ -14,13 +14,13 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] sont chassés d'[[Antiokheia-de-Pisidia|Antiokheia]]. Ils secouent la poussière de leurs pieds et vont à Ikonion (*Actes* 13:51).
 
-Ils entrent à la synagogue et ils parlent. Beaucoup les croient, des [[Yehudah|Yəhūdīm]] et des Grecs. D'autres montent les gens contre eux. Ils restent longtemps malgré tout.
+Ils entrent à la synagogue et ils parlent. Beaucoup les croient, des [[Ioudaioi|Yəhūdīm]] et des Grecs. D'autres montent les gens contre eux. Ils restent longtemps malgré tout.
 
 « *La foule de la ville se divisa* » : les uns pour eux, les autres contre (*Actes* 14:4). Puis un coup se prépare. On veut les maltraiter et leur jeter des pierres. Ils l'apprennent et s'enfuient vers les villes de [[Lukaonia]], [[Lustra]] et [[Derbe|Derbē]] (14:5-6).
 
 ## La colère les suit
 
-Des [[Yehudah|Yəhūdīm]] d'[[Antiokheia-de-Pisidia|Antiokheia]] et d'Ikonion font la route jusqu'à [[Lustra]] et retournent la foule. ==Les pierres évitées à Ikonion tombent à [[Lustra]].== [[Shaʾul-de-Tarsos|Shāʾūl]] est laissé pour mort (*Actes* 14:19).
+Des [[Ioudaioi|Yəhūdīm]] d'[[Antiokheia-de-Pisidia|Antiokheia]] et d'Ikonion font la route jusqu'à [[Lustra]] et retournent la foule. ==Les pierres évitées à Ikonion tombent à [[Lustra]].== [[Shaʾul-de-Tarsos|Shāʾūl]] est laissé pour mort (*Actes* 14:19).
 
 Il se relève. Plus tard dans le même voyage, il revient à Ikonion, pour encourager les disciples (14:21-22).
 
@@ -44,6 +44,6 @@ D'où ils viennent : [[Antiokheia-de-Pisidia|Antiokheia]]. Où ils fuient : [[Lu
 
 ## Source
 
-— · Ἰκόνιον
+G2430 · Ἰκόνιον
 
 Ce nom ne nous vient que du grec.

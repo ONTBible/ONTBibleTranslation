@@ -51,3 +51,6 @@ Au pluriel, le mot change de visage : *ʾănāshīm*. Il est pris à une autre r
 ## Source
 
 376 · אִישׁ
+
+Nature : mot
+Thème : famille

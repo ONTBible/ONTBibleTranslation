@@ -17,6 +17,14 @@ Le [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] le plus connu était le **kohén** de [
 
 Il est le fils d'[[Azor|Azōr]] et le père d'[[Akheim]] (*Matthieu* 1:14). Le texte ne dit rien d'autre de lui.
 
+## En grec
+
+*sa-DOK* — on appuie sur *DOK*.
+
+*Matthieu* écrit (*Sadōk* / Σαδώκ). Le grec n'a pas les sons *ts* et *q* : le premier est devenu *s*, le second *k*. Aucune terminaison grecque n'a été ajoutée.
+
+Celui qui lit *Sadōk* n'entend plus le mot « juste » que l'hébreu porte dans *Tsādōq*.
+
 ## Voir aussi
 
 Sa maison : [[Azor|Azōr]] son père.
@@ -44,5 +52,6 @@ Sept autres personnes le portent.
 ## Source
 
 — · צָדוֹק
+G4524 · Σαδώκ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Σαδώκ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

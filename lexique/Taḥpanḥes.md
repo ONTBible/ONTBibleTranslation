@@ -27,7 +27,7 @@ Puis il doit parler : [[Nevukhadnettsar|Nəvūkhadnètstsař]] viendra jusqu'ici
 
 ## La terrasse de briques
 
-En 1886, l'archéologue Flinders Petrie a fouillé la butte. Il y a trouvé un fort, et devant le fort une grande terrasse de briques. Il a pensé que c'était le pavé de [[Yirmeyahu|Yiřməyāhū]]. C'est possible, ce n'est pas prouvé. Les gens de l'endroit appelaient la ruine « le château de la fille du [[Yehudah|Yəhūdī]] ».
+En 1886, l'archéologue Flinders Petrie a fouillé la butte. Il y a trouvé un fort, et devant le fort une grande terrasse de briques. Il a pensé que c'était le pavé de [[Yirmeyahu|Yiřməyāhū]]. C'est possible, ce n'est pas prouvé. Les gens de l'endroit appelaient la ruine « le château de la fille du [[Ioudaioi|Yəhūdī]] ».
 
 ## Voir aussi
 

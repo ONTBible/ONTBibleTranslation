@@ -23,6 +23,6 @@ Ces gens sont peut-être ses serviteurs, ou sa famille. Khloē était assez conn
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G5514 · Χλόη
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Χλόη.

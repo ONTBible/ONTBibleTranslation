@@ -22,7 +22,15 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] est aveugle depuis trois jours. Ḥănanyāh entre dans la maison, pose les mains sur lui et l'appelle « [[Shaʾul-de-Tarsos|Shāʾūl]]*, frère* » (*Actes* 9:17). Quelque chose comme des écailles tombe des yeux de [[Shaʾul-de-Tarsos|Shāʾūl]]. Il voit, se lève et reçoit la **təvīlāh**, l'immersion.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] racontera plus tard cette visite devant la foule de [[Yerushalayim|Yəřūshālayim]]. Il présente Ḥănanyāh comme un homme fidèle à la *tōřāh*, dont tous les [[Yehudah|Yəhūdīm]] de [[Dammeseq|Dammèsèq]] disaient du bien (*Actes* 22:12).
+[[Shaʾul-de-Tarsos|Shāʾūl]] racontera plus tard cette visite devant la foule de [[Yerushalayim|Yəřūshālayim]]. Il présente Ḥănanyāh comme un homme fidèle à la *tōřāh*, dont tous les [[Ioudaioi|Yəhūdīm]] de [[Dammeseq|Dammèsèq]] disaient du bien (*Actes* 22:12).
+
+## En grec
+
+*ha-na-NI-as* — on appuie sur *NI*.
+
+Les *Actes* l'appellent (*Hananias* / Ἁνανίας). Le grec n'a pas le *ḥ* de l'hébreu : il garde seulement un souffle, *h*, au début. On trouve aussi *Ananias*, sans ce souffle. La fin *-yāh* est devenue *-ias*, et elle se décline. Dans la vision, il est appelé par son nom : *Hanania* (*Actes* 9:10). C'est la forme pour s'adresser à quelqu'un.
+
+*Yāh*, la forme courte de **YHWH**, ne s'entend plus.
 
 ## Le même nom
 
@@ -53,5 +61,6 @@ Quinze autres personnes le portent.
 ## Source
 
 — · חֲנַנְיָה
+G367 · Ἁνανίας
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἀνανίας. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

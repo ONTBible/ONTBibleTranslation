@@ -66,3 +66,6 @@ Et le désert lui-même est dit avec ce mot. **YHWH** a mené son peuple quarant
 ## Source
 
 6031 b · עָנָה
+
+Nature : verbe
+Thème : mouvement et geste

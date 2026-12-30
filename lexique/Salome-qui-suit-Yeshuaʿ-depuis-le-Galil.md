@@ -4,7 +4,7 @@
 
 *sa-LO-mè* — on appuie sur *LO*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Le **Shém**
 
@@ -42,6 +42,6 @@ Une autre personne le porte.
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G4539 · Σαλώμη
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Σαλώμη.

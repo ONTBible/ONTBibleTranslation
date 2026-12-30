@@ -4,7 +4,7 @@
 
 *i-o-SÈKH* — on appuie sur *SÈKH*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
 ## Le **Shém**
@@ -29,6 +29,6 @@ Son fils : [[Shimʿi-fils-de-Iosekh|Shimʿī]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2501 · Ἰωσήχ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰωσήχ.

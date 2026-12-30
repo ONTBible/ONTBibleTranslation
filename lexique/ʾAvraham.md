@@ -40,6 +40,12 @@ Deux fois, il fait passer sa **ʾishshāh** pour sa sœur, parce qu'il a peur qu
 
 C'est pourtant de lui qu'il est écrit qu'il s'est appuyé sur **YHWH**, et que cela lui fut compté comme **tsədāqāh** (*Genèse* 15:6). Il portait encore son premier nom. L'**ʾĕmūnāh** n'est pas une bonne note donnée à un homme sans défaut. ==C'est le poids d'un homme posé sur celui qui le porte.==
 
+## En grec
+
+*a-bra-AM* — on appuie sur *AM*.
+
+Le grec l'appelle (*Abraam* / Ἀβραάμ). En face de l'hébreu (*ʾAvřāhām* / אַבְרָהָם), le *v* devient un *b*. Le *h* du milieu tombe, car le grec n'écrit pas ce souffle à l'intérieur d'un mot : les deux *a* se touchent. Rien n'est ajouté à la fin, et le nom garde partout la même forme.
+
 ## Voir aussi
 
 Ce qu'il était : [[ʾAvřām]].
@@ -54,7 +60,9 @@ Ce que son **shém** touche : la **Bəřīth**, la **mīlāh**, **ʾÉl Shadday*
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom ʾAvřāhām y paraît 175 fois, dont 133 dans la *Genèse*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אַבְרָם. ʾAvřām y est rendu par « père élevé ». Pour ʾAvřāhām, il voit dans *Genèse* 17:5 un jeu de mots avec *hămōn*, et rapporte plusieurs explications sans en retenir une comme sûre.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 73 fois.
 
 ## Source
 
 85 · אַבְרָהָם
+G11 · Ἀβραάμ

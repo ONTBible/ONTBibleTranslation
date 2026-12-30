@@ -34,6 +34,14 @@ Elles viennent pourtant du même homme (*Genèse* 4:1 et 4:25), et un maître an
 
 Il meurt à neuf cent dix ans. Aucune parole, aucun geste. Il est un maillon, et sans lui la chaîne se rompt.
 
+## En grec
+
+*ka-i-NAM* — on appuie sur *NAM*.
+
+*Luc* l'appelle (*Kainam* / Καϊνάμ). Le *q* devient *k*, car le grec n'a pas ce son. Là où l'hébreu écrit un yod après la première consonne, le grec fait entendre un *i*. Le *n* de la fin est devenu *m*.
+
+*Luc* donne le même nom à un autre homme, un verset plus haut : [[Qenan-fils-d-ʾArpakhshad|Qénān, fils d'ʾAřpakhshad]] (*Luc* 3:36).
+
 ## Voir aussi
 
 Sa ligne : [[ʾĔnōsh]] son père, [[Mahălalʾél]] son fils.
@@ -52,9 +60,11 @@ Une autre personne le porte.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 131 à 138, pour le lien avec Qayin et pour la comparaison des deux listes.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קֵינָן, pour la divinité d'Arabie méridionale.
 - [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), le grand recueil des anciens maîtres sur la Genèse : Naʿămāh, femme de Noaḥ selon l'un, une autre Naʿămāh selon ses collègues.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · קֵינָן
+G2536 · Καϊνάμ
 
 Plusieurs personnes portent ce nom ; le numéro 7018 est le leur à toutes.

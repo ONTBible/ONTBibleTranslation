@@ -10,7 +10,7 @@ Il leur dit seulement d'aller se montrer aux **kohănīm**. C'est un **kohén** 
 
 L'un des dix voit qu'il est guéri. Il revient sur ses pas en criant, cette fois pour rendre **kāvōd** à **ʾĔlohīm**, dire à haute voix ce qu'il pèse. Il tombe le visage contre terre aux pieds de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et le remercie.
 
-Le récit ajoute alors un détail gardé jusque-là : « *et lui, c'était un Samaritain* » (*Luc* 17:16), un homme de [[Shomron|Shoməřōn]]. Entre ces gens et les [[Yehudah|Yəhūdīm]], on ne se fréquente pas (*Jean* 4:9).
+Le récit ajoute alors un détail gardé jusque-là : « *et lui, c'était un Samaritain* » (*Luc* 17:16), un homme de [[Shomron|Shoməřōn]]. Entre ces gens et les [[Ioudaioi|Yəhūdīm]], on ne se fréquente pas (*Jean* 4:9).
 
 ## Où sont les neuf ?
 

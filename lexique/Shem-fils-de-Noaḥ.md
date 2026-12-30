@@ -37,6 +37,14 @@ Le texte dit deux fois qu'ils avaient le dos tourné. ==Ne pas regarder était l
 
 De lui descendra [[ʿÉvèř]], et plus loin [[Tèřaḥ]], puis [[ʾAvřāhām]] (*Genèse* 11:10-26).
 
+## En grec
+
+*SÈM* — une seule syllabe.
+
+*Luc* écrit (*Sēm* / Σήμ). Une seule chose a changé : le grec n'a pas le son *sh*, et il a mis un *s*. Le nom ne reçoit pas de terminaison.
+
+Mais ce qu'il disait est perdu. En hébreu, cet homme s'appelle « Nom ». En grec, *sēm* n'est pas le mot pour « nom », qui se dit (*onoma* / ὄνομα).
+
 ## Voir aussi
 
 Le mot qu'il porte : **shém**.
@@ -47,7 +55,9 @@ Sa maison : [[Noaḥ]] son père, [[Ḥām]] et [[Yafet|Yèfèth]] ses frères. 
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. L'homme y est nommé dix-sept fois : quatorze dans la *Genèse*, trois dans *1 Chroniques*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux deux entrées שֵׁם, le mot et l'homme.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 8035 · שֵׁם
+G4590 · Σήμ

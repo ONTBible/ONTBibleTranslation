@@ -40,6 +40,14 @@ Les Douze comptent un autre [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]]
 
 Sous l'empereur *Domitianus* (Domitien), on dénonce les petits-fils de Yəhūdāh, qu'on disait frère du maître par le sang : ils sont de la maison de [[Dāwid]]. On les amène devant lui. Il leur demande ce qu'ils possèdent. Une terre de trente-neuf arpents, répondent-ils, qu'ils travaillent eux-mêmes et dont ils paient l'impôt. ==Ils montrent leurs mains==, durcies par le travail. L'empereur les tient pour des gens simples, et les renvoie.
 
+## En grec
+
+*i-OU-das* — on appuie sur *OU*.
+
+Son nom grec est (*Ioudas* / Ἰούδας). Les deux *h* de *Yəhūdāh* ne sont plus écrits, et un *s* termine le nom. *Marc* 6:3 écrit *Iouda*, « de Yəhūdāh ».
+
+La lettre qui porte ce nom s'ouvre par ce mot, *Ioudas* (*Jude* 1:1). Notre « Jude » vient de là.
+
 ## Voir aussi
 
 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, fils de Yaʿăqov]], le fils de [[Leʾah|Léʾāh]] dont il porte le **shém** ; [[Yehudah|Yəhūdāh]], la tribu et le pays qui le portent aussi. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]], l'autre [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] des *Bəsōřōth*, à ne pas confondre avec lui.
@@ -74,5 +82,6 @@ Onze autres personnes le portent.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
 Cet homme-ci ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Ἰούδας.

@@ -19,6 +19,14 @@ Le texte hébreu ne la nomme qu'une fois, pour dire un échec. Le pays a été p
 
 Plus tard, des rois grecs lui donnent un autre nom, *Ptolemais*. C'est sous ce nom que [[Shaʾul-de-Tarsos|Shāʾūl]] y passe une journée chez des frères, sur la route de [[Yerushalayim|Yəřūshālayim]] (*Actes* 21:7).
 
+## En grec
+
+*pto-lé-ma-IS* — on appuie sur *IS*.
+
+Le Nouveau Testament ne transcrit pas ce nom. Il emploie celui que des rois grecs ont donné à la ville : (*Ptolemais* / Πτολεμαΐς). On y lit le nom de Ptolémée.
+
+Dans *Actes* 21:7, on arrive de Tyr par la mer, et on y passe un jour. Aucun son du nom hébreu n'est resté.
+
 ## Voir aussi
 
 La tribu de cette côte : [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Les autres ports, au septentrion : [[Tsor|Tsoř]] et [[Tsidon|Tsīdon]].
@@ -34,3 +42,4 @@ La tribu de cette côte : [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Les autres p
 ## Source
 
 5910 · עַכּוֹ
+G4424 · Πτολεμαΐς

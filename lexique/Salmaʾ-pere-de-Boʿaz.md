@@ -22,6 +22,16 @@ Les listes en hébreu ne disent pas avec qui Salmāʾ a eu ce fils. Un texte éc
 
 On pense aussitôt à la femme de [[Yeriḥo|Yəřīḥō]] qui cacha les deux hommes envoyés par [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. *Matthieu* ne donne aucune précision. ==Si c'est elle, [[Boʿaz]] aurait eu une mère étrangère avant d'épouser une étrangère.==
 
+## En grec
+
+*sal-MON* — on appuie sur *MON*.
+
+*sa-LA* — on appuie sur *LA*.
+
+Les deux listes du Nouveau Testament n'écrivent pas le nom pareil. *Matthieu* 1:4-5 a (*Salmōn* / Σαλμών), *Luc* 3:32 a (*Sala* / Σαλά), où il n'y a plus de *m*.
+
+La forme de *Matthieu* n'est pas une invention du grec : l'hébreu du livre de *Ruth* écrit déjà *Salmōn* (4:21), à côté de *Salmāh* (4:20).
+
 ## Voir aussi
 
 Sa maison : [[Naḥshon|Naḥshōn]] son père.
@@ -42,9 +52,12 @@ Une autre personne le porte.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שַׂלְמָא.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 8007.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 3 fois.
 
 ## Source
 
 — · שַׂלְמָא
+G4533 · Σαλμών
+G4527 · Σαλά
 
 Plusieurs personnes portent ce nom ; le numéro 8007 est le leur à toutes.

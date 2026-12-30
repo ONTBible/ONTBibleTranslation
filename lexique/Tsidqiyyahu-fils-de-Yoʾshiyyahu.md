@@ -36,7 +36,7 @@ Puis il le fait chercher dans la maison-citerne où on l'a jeté, et l'interroge
 
 Quand les *sāřīm* réclament la mort du **nāvīʾ**, il répond : « *Le voici entre vos mains, car le roi ne peut rien contre vous* » (38:5). On descend [[Yirmeyahu|Yiřməyāhū]] dans une citerne sans eau, et il s'enfonce dans la boue.
 
-La dernière fois, il le fait venir à la troisième entrée de la maison de **YHWH**, et lui jure ==dans le **séthèř**== de ne pas le livrer. [[Yirmeyahu|Yiřməyāhū]] lui dit : sors vers les chefs du roi de [[Bavel|Bāvèl]], et tu vivras, et la ville ne sera pas brûlée. Le roi répond par une phrase que le texte lui laisse entière : « *J'ai peur des [[Yehudah|Yəhūdīm]] qui sont passés aux [[Kasdim|Kasdīm]] : qu'on ne me livre entre leurs mains* » (38:17-19). Et il conclut : « *Que personne ne sache rien de ces paroles* » (38:24).
+La dernière fois, il le fait venir à la troisième entrée de la maison de **YHWH**, et lui jure ==dans le **séthèř**== de ne pas le livrer. [[Yirmeyahu|Yiřməyāhū]] lui dit : sors vers les chefs du roi de [[Bavel|Bāvèl]], et tu vivras, et la ville ne sera pas brûlée. Le roi répond par une phrase que le texte lui laisse entière : « *J'ai peur des [[Ioudaioi|Yəhūdīm]] qui sont passés aux [[Kasdim|Kasdīm]] : qu'on ne me livre entre leurs mains* » (38:17-19). Et il conclut : « *Que personne ne sache rien de ces paroles* » (38:24).
 
 *2 Chroniques* dit la même chose d'un trait : ==il ne s'est pas courbé devant [[Yirmeyahu|Yiřməyāhū]] le **nāvīʾ**== (*2 Chroniques* 36:12).
 

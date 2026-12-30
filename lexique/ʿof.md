@@ -47,3 +47,6 @@ Bien plus tard, [[Yirmeyahu|Yiřməyāhū]] voit son pays dévasté comme un mon
 ## Source
 
 5775 · עוֹף
+
+Nature : mot
+Thème : bêtes et plantes

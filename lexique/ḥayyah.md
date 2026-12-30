@@ -50,3 +50,6 @@ Au bord d'un fleuve étranger, [[Yeḥezqeʾl|Yəḥèzqéʾl]] voit quatre form
 ## Source
 
 2416 a · חַיָּה
+
+Nature : mot
+Thème : bêtes et plantes

@@ -29,6 +29,14 @@ Tu le retrouves une page plus loin, à [[Bavel|Bāvèl]] : **YHWH** *disperse* l
 
 Le mot a fini par vouloir dire autre chose : ==un marchand==. La femme de *Proverbes* 31:24 tisse des ceintures et les vend « *au kənaʿănī* ». Les gens de la côte faisaient tant de commerce que leur nom était devenu un métier.
 
+## En grec
+
+*kha-na-NAÏ-os* — on appuie sur *NAÏ*.
+
+En grec, l'habitant de [[Kenaʿan|Kənaʿan]] est un (*Khananaios* / Χαναναῖος). Le *k* est devenu *kh*, et le *ʿ* a disparu. La fin *-aios* est grecque : *Galilaios*, l'homme de [[Galil|Gālīl]], a la même.
+
+*Matthieu* 15:22 emploie la forme féminine, *Khananaia* (Χαναναία), pour une femme qui vient demander de l'aide pour sa fille.
+
 ## Voir aussi
 
 Le pays : [[Kenaʿan|Kənaʿan]], et ses onze fils, de [[Tsidon|Tsīdon]] à [[Ḥamati|Ḥămāthī]].
@@ -39,7 +47,9 @@ Le verbe de la dispersion : [[Bavel|Bāvèl]].
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît soixante-treize fois, le marchand compris.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כְּנַעֲנִי : les deux sens, l'habitant et le marchand, avec leurs passages.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 3669 a · הַכְּנַעֲנִי
+G5478 · Χαναναῖος

@@ -40,6 +40,14 @@ Les deux frères enseveliront ensemble leur père (*Genèse* 35:29).
 
 Bien plus tard, [[Malʾākhī]] reprend la paire des deux frères : « *j'ai aimé [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], et ʿÉsāw, je l'ai haï* » (*Malachie* 1:2-3). Les deux verbes sont ceux que *Genèse* 29:30-31 emploie pour ==l'épouse préférée et l'autre== : ils disent un choix dans une maison, et le texte ne les commente pas davantage. *Romains* 9:13 cite le verset, et *Hébreux* 12:16-17 rappelle le droit d'aînesse vendu pour un plat.
 
+## En grec
+
+*è-SAOU* — on appuie sur *SAOU*.
+
+Le Nouveau Testament l'appelle (*Ēsau* / Ἠσαῦ). Le *ʿ* du début est tombé, faute de lettre pour l'écrire. Le *w* de la fin est devenu la voyelle *u*.
+
+Le nom n'a pas de terminaison grecque, et il ne change jamais : c'est la même forme quand son père le bénit (*Hébreux* 11:20) et quand il vend son droit d'aîné (*Hébreux* 12:16).
+
 ## Voir aussi
 
 Sa maison : [[Yitsḥāq]] son père, [[Řivqāh]] sa mère, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son frère ; [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] son fils, [[ʿĂmāléq]] son petit-fils.
@@ -56,3 +64,4 @@ Ce que son portrait a nommé : [[ʾĔdōm]], le roux ; [[Séʿīř]], le velu.
 ## Source
 
 6215 · עֵשָׂו
+G2269 · Ἠσαῦ

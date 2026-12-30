@@ -37,6 +37,14 @@ La *bəsōřāh* de [[Mattityahu|Mattithyāhū]] l'appelle *fils de [[Berekhyah-
 
 Le Talmud a gardé la mémoire de ce sang (*Gittin* 57b). Quand le chef des gardes de [[Bavel|Bāvèl]] entre dans la maison, il voit ==du sang qui bout sur le sol==. On finit par le lui avouer : « *il y avait parmi nous un* **nāvīʾ** *qui nous reprenait ; nous nous sommes levés contre lui, et nous l'avons tué* ». Le récit le tient donc lui aussi pour un **nāvīʾ**, et il fait voir ce que « réclamer » veut dire : le sang ne se repose pas.
 
+## En grec
+
+*za-kha-RI-as* — on appuie sur *RI*.
+
+Son nom grec est (*Zakharias* / Ζαχαρίας). La fin de l'hébreu, *-yāh*, devient *-ias*, qui se décline. Les deux versets qui le nomment ont la même forme, *Zakhariou*, car ils parlent tous deux du sang « de Zəkhařyāh » (*Matthieu* 23:35 ; *Luc* 11:51).
+
+En hébreu, le nom dit que **YHWH** s'est souvenu. Le grec ne le laisse plus entendre.
+
 ## Voir aussi
 
 Le même **shém**, porté par d'autres : [[Zekharyah-le-naviʾ|Zəkhařyāh, le nāvīʾ]], dont *Matthieu* lui donne le père ; [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, père de Yōḥānān]].
@@ -76,5 +84,6 @@ Le roi qui le fait lapider : [[Yōʾāsh]]. Le premier sang : [[Hèvèl]]. Celui
 ## Source
 
 — · זְכַרְיָה
+G2197 · Ζαχαρίας
 
 Le texte hébreu le nomme une fois (*2 Chroniques* 24:20). Son nom est celui du **nāvīʾ**, que les dictionnaires numérotent 2148.

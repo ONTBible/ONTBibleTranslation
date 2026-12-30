@@ -24,6 +24,6 @@ Pour les deux du milieu, il dit « *qui peinent* », au présent. Pour Persis,
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G4069 · Περσίς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Περσίς.

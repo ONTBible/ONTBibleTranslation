@@ -48,3 +48,6 @@ Au singulier, l'hébreu distingue *zèh*, celui-ci, et *zoʾth*, celle-ci. Au pl
 ## Source
 
 428 · אֵלֶּה
+
+Nature : mot
+Thème : petits mots

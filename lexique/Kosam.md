@@ -4,7 +4,7 @@
 
 *ko-SAM* — on appuie sur *SAM*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Le **Shém**
 
@@ -29,6 +29,6 @@ Son fils : [[Addi]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2973 · Κωσάμ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κωσάμ.

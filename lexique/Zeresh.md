@@ -21,7 +21,7 @@ Zèřèsh est nommée la première à répondre : qu'on dresse un poteau de cinq
 
 Le lendemain, tout s'est retourné. Le roi a obligé [[Haman|Hāmān]] à conduire [[Mordekhai|Mořdŏkhay]] à cheval par la ville, en criant ses honneurs. [[Haman|Hāmān]] revient la tête couverte.
 
-Zèřèsh et les conseillers changent alors de ton. Si [[Mordekhai|Mořdŏkhay]] est de la descendance des [[Yehudah|Yəhūdīm]], « *tu ne pourras rien contre lui, tu tomberas devant lui* » (*Esther* 6:13). Ils parlent encore quand les serviteurs du roi viennent chercher [[Haman|Hāmān]]. Il finit sur le poteau que Zèřèsh avait conseillé. Le livre ne dit pas ce qu'elle est devenue.
+Zèřèsh et les conseillers changent alors de ton. Si [[Mordekhai|Mořdŏkhay]] est de la descendance des [[Ioudaioi|Yəhūdīm]], « *tu ne pourras rien contre lui, tu tomberas devant lui* » (*Esther* 6:13). Ils parlent encore quand les serviteurs du roi viennent chercher [[Haman|Hāmān]]. Il finit sur le poteau que Zèřèsh avait conseillé. Le livre ne dit pas ce qu'elle est devenue.
 
 ## Voir aussi
 

@@ -34,6 +34,12 @@ Mettez les deux bouts côte à côte : ==la famille de la promesse sort du pays 
 
 Au retour de l'exil, une prière rappelle encore que **YHWH** a fait sortir [[ʾAvram|ʾAvřām]] d'[[ʾŪř Kasdīm]] (*Néhémie* 9:7). Elle ne dit pas que le peuple en revient lui aussi. Le corpus ne commente pas cette symétrie. Il se contente d'employer le même mot aux deux extrémités, et de laisser celui qui lit tout entendre le faire. ==C'est sa manière== : quand le texte se tait, le silence est le message.
 
+## En grec
+
+*khal-DAÏ-os* — on appuie sur *DAÏ*.
+
+Le Nouveau Testament ne les nomme qu'une fois, quand [[ʾAvraham|ʾAvřāhām]] quitte « *la terre des Kasdīm* » (*Actes* 7:4). Le grec écrit *Khaldaiōn* (Χαλδαίων), de (*Khaldaios* / Χαλδαῖος). Un *l* s'y trouve là où (*Kasdīm* / כַּשְׂדִּים) porte un *s*. La fin *-īm*, qui dit « plusieurs » en hébreu, a laissé la place à une fin grecque.
+
 ## Voir aussi
 
 La ville et le départ : [[ʾŪř Kasdīm]], d'où sort la maison de [[Tèřaḥ]] — [[ʾAvřām]], [[Sarai|Sāřay]], [[Lōt]], et [[Hāřān]] qui y meurt avant le voyage.
@@ -47,7 +53,9 @@ L'autre nom donné trop tôt : [[ʿĂmāléqīm]], par le même procédé de nar
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dans 80 versets, dont 46 de *Jérémie*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כַּשְׂדִּים. Ils expliquent l'assyrien *Kaldu* par un plus ancien *Kašdu*, et citent Kèsèd comme un ancêtre peut-être supposé.
 - [Muhammad Dandamayev, « Chaldeans », *Encyclopædia Iranica*](https://web.archive.org/web/20241209014158/https://www.iranicaonline.org/articles/chaldeans-kaldu-west-semitic-tribes), volume V, 1991, p. 353-354. Il donne la première mention au début du IXᵉ siècle avant notre ère, la révolte de Nabopolassar en 626 avant notre ère, et le sens d'« astrologues » chez les auteurs grecs et latins.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 3778 · כַּשְׂדִּים
+G5466 · Χαλδαῖος

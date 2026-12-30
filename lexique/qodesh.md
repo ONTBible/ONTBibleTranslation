@@ -48,3 +48,6 @@ Un jour, deux cent cinquante hommes présentent de l'encens sans en avoir le dro
 ## Source
 
 6944 · קֹדֶשׁ
+
+Nature : mot
+Thème : Temple et offrande

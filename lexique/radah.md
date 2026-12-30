@@ -53,3 +53,6 @@ Et au chapitre suivant, la charge change de mots. Il est placé dans le Jardin p
 ## Source
 
 7287 a · רָדָה
+
+Nature : verbe
+Thème : royauté et guerre

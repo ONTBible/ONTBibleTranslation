@@ -27,6 +27,6 @@ Son fils : [[Malki-fils-d-Addi|Malkī]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G78 · Ἀδδί
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀδδί.

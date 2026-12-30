@@ -21,7 +21,7 @@ Un jour, vers trois heures de l'après-midi, il voit clairement un **malʾākh**
 
 Kornēlios appelle deux serviteurs et un soldat pieux. Il leur raconte tout et les envoie à [[Yafo|Yāfō]] (*Actes* 10:7-8).
 
-[[Kefaʾ|Kéfāʾ]] loge là, chez [[Shimʿon-le-tanneur|Shimʿōn]] le tanneur. Les hommes lui présentent leur maître comme un **tsaddīq**, un homme droit, dont tout le peuple des [[Yehudah|Yəhūdīm]] dit du bien (*Actes* 10:22).
+[[Kefaʾ|Kéfāʾ]] loge là, chez [[Shimʿon-le-tanneur|Shimʿōn]] le tanneur. Les hommes lui présentent leur maître comme un **tsaddīq**, un homme droit, dont tout le peuple des [[Ioudaioi|Yəhūdīm]] dit du bien (*Actes* 10:22).
 
 La démarche est délicate. Un Yəhūdī n'entre pas chez un homme d'un autre peuple. Mais [[Kefaʾ|Kéfāʾ]] vient d'avoir une vision, et la **Řūaḥ** lui dit de les suivre sans hésiter (*Actes* 10:20).
 
@@ -35,7 +35,7 @@ La maison est pleine. [[Kefaʾ|Kéfāʾ]] explique ce qu'**ʾĔlohīm** lui a mo
 
 [[Kefaʾ|Kéfāʾ]] parle de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], de sa mort et de son relèvement. ==Il n'a pas fini quand la **Řūaḥ ha-Qodèsh** tombe sur tous ceux qui l'écoutent== (*Actes* 10:44).
 
-Les [[Yehudah|Yəhūdīm]] venus avec lui n'en reviennent pas : elle est donnée aussi aux **gōyim**, les autres peuples. [[Kefaʾ|Kéfāʾ]] demande qui pourrait leur refuser l'eau. Kornēlios et les siens reçoivent la **təvīlāh**, l'immersion. Puis ils le prient de rester quelques jours.
+Les [[Ioudaioi|Yəhūdīm]] venus avec lui n'en reviennent pas : elle est donnée aussi aux **gōyim**, les autres peuples. [[Kefaʾ|Kéfāʾ]] demande qui pourrait leur refuser l'eau. Kornēlios et les siens reçoivent la **təvīlāh**, l'immersion. Puis ils le prient de rester quelques jours.
 
 À [[Yerushalayim|Yəřūshālayim]], on reproche à [[Kefaʾ|Kéfāʾ]] d'être entré chez des gens sans la **mīlāh**, le signe incisé dans la chair, et d'avoir mangé avec eux (*Actes* 11:3). Il raconte tout depuis le début, et ils se calment.
 
@@ -46,6 +46,6 @@ Les [[Yehudah|Yəhūdīm]] venus avec lui n'en reviennent pas : elle est donnée
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2883 · Κορνήλιος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κορνήλιος.

@@ -26,6 +26,6 @@ Dans une lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] transmet le salut d'un Loukios,
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G3066 · Λούκιος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Λούκιος.

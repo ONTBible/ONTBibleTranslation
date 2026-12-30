@@ -13,7 +13,7 @@
 
 ## Chassé de Rōmē
 
-Akulas est un Yəhūdī né dans le [[Pontos]], au bord de la mer Noire. Il vit à [[Rome|Rōmē]] avec [[Priskilla]], sa **ʾishshāh**. L'empereur [[Klaudios]] ordonne à tous les [[Yehudah|Yəhūdīm]] de quitter la ville. Ils partent et arrivent à [[Korinthos]] (*Actes* 18:2).
+Akulas est un Yəhūdī né dans le [[Pontos]], au bord de la mer Noire. Il vit à [[Rome|Rōmē]] avec [[Priskilla]], sa **ʾishshāh**. L'empereur [[Klaudios]] ordonne à tous les [[Ioudaioi|Yəhūdīm]] de quitter la ville. Ils partent et arrivent à [[Korinthos]] (*Actes* 18:2).
 
 ## Le même métier que Shāʾūl
 
@@ -38,6 +38,6 @@ Sa **ʾishshāh** : [[Priskilla]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G207 · Ἀκύλας
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀκύλας.

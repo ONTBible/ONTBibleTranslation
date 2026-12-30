@@ -33,6 +33,14 @@ Et pourtant, quand la faim couvre le pays, c'est là que **YHWH** envoie [[ʾEli
 
 ==Le texte garde tout cela ensemble== : le bois du Temple, les dieux qu'on y fait entrer, et le pain de la veuve.
 
+## En grec
+
+*si-DON* — on appuie sur *DON*.
+
+La ville s'appelle (*Sidōn* / Σιδών). Le grec n'a pas le son *ts* : il ne garde que le *s*. Il décline le nom : *Sidōni*, *Sidōnos*, *Sidōna*.
+
+De la ville vient un second mot, (*Sidōnios* / Σιδώνιος), pour ce qui est de Tsīdon. *Luc* 4:26 s'en sert pour nommer le pays autour d'elle.
+
 ## Voir aussi
 
 Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père, [[Ḥet|Ḥéth]] son frère. Les autres peuples sortis de [[Kenaʿan|Kənaʿan]] : [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
@@ -43,7 +51,9 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père, [[Ḥe
 - [Homère, *Iliade*, chant 6](https://www.theoi.com/Text/HomerIliad6.html), vers 289-291, et [chant 23](https://www.theoi.com/Text/HomerIliad23.html), vers 740-745, traduction anglaise d'A. T. Murray : les robes et la coupe.
 - [Justin, *Abrégé des Histoires philippiques*, XVIII, 3](https://www.tertullian.org/fathers/justinus_04_books11to20.htm) : la ville nommée d'après le poisson.
 - [« Sidon », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sidon) : le verbe « chasser, pêcher », l'autre explication par un nom de dieu, et « Sidonien » dit pour tout Phénicien.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 11 fois.
 
 ## Source
 
 6721 · צִידֹן
+G4605 · Σιδών

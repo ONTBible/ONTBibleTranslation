@@ -16,6 +16,14 @@ Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à la synagogue de sa ville, les 
 
 Un autre [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] est cité près de la croix, comme fils d'une autre [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]. On s'est demandé si c'était le même. Le texte ne le dit pas.
 
+## En grec
+
+*i-o-SÈF* — on appuie sur *SÈF*.
+
+*i-o-SÈS* — on appuie sur *SÈS*.
+
+Les deux listes de ses frères ne l'écrivent pas pareil. *Marc* 6:3 a la forme courte, (*Iōsēs* / Ἰωσῆς), avec une terminaison grecque ; elle y est déclinée, *Iōsētos*, « de Yōsé ». *Matthieu* 13:55 a la forme longue, (*Iōsēf* / Ἰωσήφ), sans rien d'ajouté.
+
 ## Voir aussi
 
 Sa maison : [[Miryam-mère-de-Yeshuaʿ|Miřyām]] sa mère.
@@ -37,5 +45,7 @@ Une autre personne le porte.
 ## Source
 
 — · יוֹסֵי
+G2501 · Ἰωσήφ
+G2500 · Ἰωσῆς
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰωσῆς. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

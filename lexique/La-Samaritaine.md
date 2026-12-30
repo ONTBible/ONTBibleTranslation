@@ -32,4 +32,4 @@ Les gens sortent et viennent. Beaucoup s'appuient sur [[Yeshuaʿ-de-Natsrat|Yés
 
 ## Source
 
-— · *(le texte ne donne pas son nom)*
+G4542 · Σαμαρῖτις

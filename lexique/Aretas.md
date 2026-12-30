@@ -24,6 +24,6 @@ Aretas est **mèlèkh** : il règne sur les Nabatéens, un peuple d'Arabie. À [
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G702 · Ἁρέτας
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀρέτας.

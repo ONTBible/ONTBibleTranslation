@@ -38,6 +38,14 @@ Et il survit à l'exil comme un chant qu'on refuse : « *au bord des fleuves de
 
 Les Bəsōřōth reprennent *Zacharie* 9:9 quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre dans la ville monté sur un ânon : « *ne crains pas, fille de Tsiyyōn, voici ton* **mèlèkh** » (*Jean* 12:15). Et le *Maḥăzéh Yōḥānān* montre l'agneau ==debout sur le mont Tsiyyōn== (*Apocalypse* 14:1).
 
+## En grec
+
+*si-ON* — on appuie sur *ON*.
+
+Le Nouveau Testament écrit (*Siōn* / Σιών). Le grec n'a pas le son *ts* : il ne garde que le *s*. Le *yy* de *Tsiyyōn* n'est plus écrit, il reste la voyelle *i*.
+
+Le nom n'a pas de terminaison grecque et ne change jamais de forme. Notre « Sion » vient de là.
+
 ## Voir aussi
 
 La ville dont elle est le cœur : [[Yerushalayim|Yəřūshālayim]]. L'autre hauteur de la ville : [[Mořiyyāh]].
@@ -55,3 +63,4 @@ Celui qui la prend : [[Dāwid]]. Ceux qui la tenaient : les [[Yevousi|Yəvūsī]
 ## Source
 
 6726 · צִיּוֹן
+G4622 · Σιών

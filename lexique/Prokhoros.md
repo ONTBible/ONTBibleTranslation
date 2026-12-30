@@ -25,6 +25,6 @@ Ce sont tous les disciples ensemble qui font ce choix. Ils présentent les sept 
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G4402 · Πρόχορος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Πρόχορος.

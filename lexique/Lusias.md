@@ -30,6 +30,7 @@ Il écrit au gouverneur, [[Felix|Fēlix]]. ==Dans sa lettre, il dit avoir sauvé
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G3079 · Λυσίας
+G2804 · Κλαύδιος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Λυσίας.

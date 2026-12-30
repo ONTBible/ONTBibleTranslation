@@ -18,6 +18,14 @@ Sur la route de [[Dammeseq|Dammèsèq]], une lumière a rendu [[Shaʾul-de-Tarso
 
 Il loge chez Yəhūdāh. On l'apprend par l'ordre que le Seigneur donne à un disciple : va « *dans la rue appelée Droite* », et cherche [[Shaʾul-de-Tarsos|Shāʾūl]] « *dans la maison de Yəhūdāh* » (*Actes* 9:11). Yəhūdāh était-il lui-même disciple ? Le texte n'en dit rien.
 
+## En grec
+
+*i-OU-das* — on appuie sur *OU*.
+
+On ne lit son nom qu'une fois, sous la forme (*Iouda* / Ἰούδα) : « *dans la maison de Yəhūdāh* » (*Actes* 9:11). Sans ce « de », on dirait *Ioudas*, avec un *s* à la fin.
+
+Les deux *h* du nom hébreu ne sont plus écrits.
+
 ## Le même nom
 
 Onze autres personnes le portent.
@@ -43,5 +51,6 @@ Onze autres personnes le portent.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰούδας. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

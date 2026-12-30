@@ -42,6 +42,14 @@ Un sceau était souvent un anneau. On l'appuyait dans l'argile pour signer. **YH
 
 *Matthieu* 1:12 cite les trois hommes à la suite, le roi, Shəʾaltīʾél et [[Zerubbavel|Zəřubbāvèl]], parmi les ancêtres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
+## En grec
+
+*sa-la-thi-ÈL* — on appuie sur *ÈL*.
+
+Le grec écrit (*Salathiēl* / Σαλαθιήλ). Le *sh* est devenu un *s*. Les deux *ʾ*, ces petits arrêts de la voix, ne sont plus écrits. Entre le *l* et le *t*, qui se touchent en hébreu, le grec a mis un *a*, et le *t* est devenu *th*.
+
+La fin *-ēl* est **ʾÉl**. Mais « je l'ai demandé », que l'hébreu dit avant, ne s'entend plus.
+
 ## Voir aussi
 
 Sa maison : [[Yehoyakhin|Yəhōyākhīn]] son père.
@@ -54,7 +62,9 @@ Ses enfants : [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît dix fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שְׁאַלְתִּיאֵל.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 3 fois.
 
 ## Source
 
 7597 · שְׁאַלְתִּיאֵל
+G4528 · Σαλαθιήλ

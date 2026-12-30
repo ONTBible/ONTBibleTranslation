@@ -24,6 +24,14 @@ Un seul verset fait de ce district autre chose qu'une frontière, et il est d'[[
 
 Le Gālīl devient alors ==le pays des Bəsōřōth==. C'est là que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] grandit, appelle des pêcheurs sur la rive, et fait la plupart de ce qu'elles racontent. À [[Yerushalayim|Yəřūshālayim]], on le sait, et on le dit sans bienveillance. Quand [[Naqdimon]] demande qu'on l'écoute avant de le juger, on lui répond : « examine, et vois : ==du Gālīl, il ne se lève pas de **nāvīʾ**== » (*Jean* 7:52).
 
+## En grec
+
+*ga-li-LAÏ-a* — on appuie sur *LAÏ*.
+
+Le grec dit (*Galilaia* / Γαλιλαία). Il garde *Gālīl* (גָּלִיל) en entier et y ajoute une fin, *-aia*. Elle change avec la phrase : *Galilaias*, *Galilaian*. Notre « Galilée » vient de là.
+
+Celui qui vient de ce pays est un (*Galilaios* / Γαλιλαῖος). Le grec en a fait un nom propre : on n'y entend plus « le cercle ».
+
 ## Voir aussi
 
 Ses villes dans les Bəsōřōth : [[Natsrat|Nātsəřath]], [[Qanah-de-Galil|Qānāh]], [[Kefar-Naḥum|Kəfař-Naḥūm]], [[Beit-Tsaida|Béth-Tsaydāʾ]], [[Migdāl]].
@@ -41,3 +49,4 @@ Ce qui le borde : le [[Levanon|Ləvānōn]] au septentrion, le [[Yařdén]] qui 
 ## Source
 
 1551 · גָּלִיל
+G1056 · Γαλιλαία

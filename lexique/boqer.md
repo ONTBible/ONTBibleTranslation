@@ -66,3 +66,6 @@ boqer · ha-boqer · vaboqer · li-vqarim
 ## Source
 
 1242 · בֹּקֶר
+
+Nature : mot
+Thème : temps et nombres

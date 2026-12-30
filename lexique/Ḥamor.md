@@ -35,6 +35,14 @@ Le terrain, lui, ne change pas de nom. Quand on ramène de [[Mitsrayim|Mitsřayi
 
 Bien plus tard, les gens de [[Shekhem|Shəkhèm]] ne sont plus d'accord sur le maître à suivre. Un certain [[Gaʿal]], qui a bu, se moque d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] et lance : « *Servez les hommes de Ḥămōř, père de [[Shekhem-fils-de-Ḥamor|Shəkhèm]] !* » (*Juges* 9:28). Dans cette ville, on n'a pas oublié son nom.
 
+## En grec
+
+*hém-MOR* — on appuie sur *MOR*.
+
+*Actes* 7:16 parle des fils de (*Hemmōr* / Ἑμμώρ). Le *ḥ*, que le grec n'a pas, est devenu un simple souffle, *h*. La première voyelle est un *e*, et le *m* est doublé. Le nom garde son *r* final.
+
+En hébreu, chacun entendait « âne ». Le grec garde le son, et le mot de tous les jours a disparu.
+
 ## Voir aussi
 
 Son fils : [[Shekhem-fils-de-Ḥamor|Shəkhèm]].
@@ -44,7 +52,9 @@ Son fils : [[Shekhem-fils-de-Ḥamor|Shəkhèm]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît treize fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֲמוֹר.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 2544.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 2544 · חֲמוֹר
+G1697 · Ἑμμώρ

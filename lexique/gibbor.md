@@ -49,3 +49,6 @@ L'hébreu écrit le mot avec ou sans la lettre *waw*, גבור ou גבר. C'est 
 ## Source
 
 1368 · גִּבּוֹר
+
+Nature : mot
+Thème : royauté et guerre

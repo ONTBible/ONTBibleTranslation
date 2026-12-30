@@ -33,6 +33,14 @@ Le nom est ancien. Un papyrus de [[Mitsrayim|Mitsřayim]], à la fin du XIIIe si
 
 ==Au temps du Second Temple==, le nom s'est déplacé. Poussés vers l'occident, des gens d'ʾĔdōm se sont établis au midi de [[Yehudah|Yəhūdāh]], jusque vers [[Ḥevron|Ḥèvřōn]], et c'est cette contrée que le grec appelle l'Idumée. Parmi les foules qui viennent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en [[Gālīl]], *Marc* 3:8 compte des gens venus d'Idumée.
 
+## En grec
+
+*i-dou-MAÏ-a* — on appuie sur *MAÏ*.
+
+Le grec appelle ce pays (*Idoumaia* / Ἰδουμαία), en *Marc* 3:8. On y retrouve le *d* et le *m* de (*ʾĔdōm* / אֱדוֹם). Mais les voyelles ont changé, et une longue fin, *-aia*, s'est ajoutée.
+
+En hébreu, le nom fait entendre le rouge. Dans *Idoumaia*, cette couleur ne se voit plus.
+
 ## Voir aussi
 
 L'homme dont il porte le nom : [[ʿÉsāw]].
@@ -47,7 +55,9 @@ Le frère en face : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yisřāʾél]].
 - [« Edom », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/edom) : les frontières, la route du roi, le papyrus *Anastasi VI*, et l'Idumée.
 - [*Petra*, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Petra), 1911 : les parois roses, et les routes vers Damas et la mer Rouge.
 - ==Le texte grec== de l'édition SBL (2010). *Marc* 3:8 est le seul verset où l'Idumée est nommée.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 123 · אֱדוֹם
+G2401 · Ἰδουμαία

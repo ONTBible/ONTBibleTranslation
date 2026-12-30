@@ -39,6 +39,6 @@ Les deux marcheurs : [[Kleopas|Kleopas]] et [[Le-compagnon-de-Kleopas|son compag
 
 ## Source
 
-— · Ἐμμαοῦς
+G1695 · Ἐμμαοῦς
 
 Ce nom ne nous vient que du grec.

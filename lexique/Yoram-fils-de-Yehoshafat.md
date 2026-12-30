@@ -27,6 +27,12 @@ Puis lui arrive un écrit — ==un écrit d'[[ʾÉliyyāhū]] le **nāvīʾ**==.
 
 On ne fait pas de feu pour lui, comme on en avait fait pour ses pères. ==Il s'en va sans être regretté== — *bə-loʾ ḥèmdāh* (בְּלֹא חֶמְדָּה). *2 Chroniques* 21:20 l'enterre dans la ville de [[Dawid|Dāwid]], mais pas dans les tombeaux des rois ; *2 Rois* 8:24 dit qu'il fut enseveli « *avec ses pères, dans la ville de [[Dawid|Dāwid]]* ». Les deux récits sont gardés.
 
+## En grec
+
+*i-o-RAM* — on appuie sur *RAM*.
+
+*Matthieu* 1:8 l'appelle (*Iōram* / Ἰωράμ). L'hébreu a deux formes de ce nom, une courte, (*Yōřām* / יוֹרָם), et une longue, (*Yəhōřām* / יְהוֹרָם). Comme le grec n'écrit pas de *h* au milieu d'un mot, *Iōram* peut rendre l'une ou l'autre. Le *y* du début devient un *i*. Le reste passe presque tel quel, et le grec n'ajoute pas de terminaison.
+
 ## Voir aussi
 
 Sa maison : [[Yehoshafat|Yəhōshāfāt]] son père, [[ʿAtalyah|ʿĂthalyāh]] sa femme, [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] son fils. Celui qui lui écrit : [[ʾÉliyyāhū]].
@@ -45,6 +51,7 @@ Deux autres personnes le portent.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les deux formes du nom y paraissent quarante-neuf fois pour tous leurs porteurs, et vingt fois pour ce roi : *Yəhōřām* quinze fois, *Yōřām* cinq fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יְהוֹרָם : « **YHWH** est élevé ».
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jehoram), 2e éd., 2007, à l'article « Jehoram », sur l'autre Yōřām : les dates des deux règnes ne s'accordent pas d'un verset à l'autre, et l'on suppose que ce roi-ci a d'abord régné avec son père.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Formes
 
@@ -53,6 +60,7 @@ Yehoram
 ## Source
 
 — · יְהוֹרָם
+G2496 · Ἰωράμ
 
 Plusieurs personnes portent ce nom ; le numéro 3088 est le leur à toutes.
 

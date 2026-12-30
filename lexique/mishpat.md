@@ -59,3 +59,6 @@ Et c'est lui qui dit ce que **YHWH** cherche, en une ligne : « *faire le **mis
 ## Source
 
 4941 · מִשְׁפָּט
+
+Nature : mot
+Thème : justice et faute

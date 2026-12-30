@@ -18,7 +18,7 @@ Pilatos gouverne [[Yehudah|Yəhūdāh]] pour [[Rome|Rōmē]], au temps de l'empe
 
 Un matin, on lui amène [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], attaché. Ceux qui l'accusent n'ont pas le droit de mettre quelqu'un à mort. Il leur faut donc la décision du gouverneur (*Jean* 18:31).
 
-Pilatos lui pose la question qui intéresse [[Rome|Rōmē]] : « *Es-tu le roi des [[Yehudah|Yəhūdīm]] ?* » [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *C'est toi qui le dis* » (*Marc* 15:2). Puis il se tait, et Pilatos s'en étonne.
+Pilatos lui pose la question qui intéresse [[Rome|Rōmē]] : « *Es-tu le roi des [[Ioudaioi|Yəhūdīm]] ?* » [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *C'est toi qui le dis* » (*Marc* 15:2). Puis il se tait, et Pilatos s'en étonne.
 
 Chez *Jean*, ils se parlent plus longuement. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit qu'il est venu pour témoigner de la vérité. « *Qu'est-ce que la vérité ?* » demande Pilatos (*Jean* 18:38). Il sort sans attendre la réponse.
 
@@ -36,7 +36,7 @@ Le tumulte grandit. Pilatos prend de l'eau et se lave les mains devant la foule 
 
 ## L'écriteau
 
-Sur la croix, il fait mettre : « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de [[Natsrat|Nātsəřath]], le roi des [[Yehudah|Yəhūdīm]]* », en hébreu, en latin et en grec. Les chefs des **kohănīm** voudraient corriger : c'est lui qui prétendait être roi. Pilatos refuse : « *Ce que j'ai écrit, je l'ai écrit* » (*Jean* 19:22).
+Sur la croix, il fait mettre : « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de [[Natsrat|Nātsəřath]], le roi des [[Ioudaioi|Yəhūdīm]]* », en hébreu, en latin et en grec. Les chefs des **kohănīm** voudraient corriger : c'est lui qui prétendait être roi. Pilatos refuse : « *Ce que j'ai écrit, je l'ai écrit* » (*Jean* 19:22).
 
 Le soir, [[Yosef-de-Harimataia|Yōséf]] de [[Harimathaia]] vient demander le corps. Pilatos s'étonne que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] soit déjà mort. Il interroge le centurion, puis accorde le corps (*Marc* 15:44-45). Le lendemain, il laisse mettre une garde au tombeau.
 
@@ -49,6 +49,7 @@ Les disciples garderont son nom. [[Kefaʾ|Kéfāʾ]] rappelle au peuple que Pila
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G4091 · Πιλᾶτος
+G4194 · Πόντιος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Πιλᾶτος.

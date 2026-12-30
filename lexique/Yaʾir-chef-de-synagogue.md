@@ -31,6 +31,12 @@ Elle se lève et marche. Elle avait ==douze ans==. Et il dit de lui donner à ma
 
 Ἰάϊρος ne peut pas montrer quelle gorge l'hébreu faisait entendre. Le grec n'a ni alef ni ayin : derrière lui, on peut lire *Yāʾīř*, ==il fait luire==, ou *Yāʿīř* (*Yāʿīř* / יָעִיר), ==il éveillera== — un autre **shém**, que la tradition lit pour le père d'[[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]] en *1 Chroniques* 20:5. Le récit est celui d'un réveil, et la seconde lecture y attire. ==Rien ne la démontre== : presque tous lisent Yāʾīř, et l'ONT garde cette forme sans tenir l'autre pour impossible.
 
+## En grec
+
+*i-A-i-ros* — on appuie sur *A*.
+
+Le nom grec est (*Iairos* / Ἰάϊρος). Le *y* de *Yāʾīř* s'écrit *i*, et la terminaison *-os* s'est ajoutée. L'alef du milieu n'est pas écrit. Deux points sur le second *i* indiquent seulement qu'il se prononce à part.
+
 ## Voir aussi
 
 Le même **shém**, porté par d'autres : [[Yaʾir-de-Gilʿad|Yāʾīř]], le **shofét**. La Bible hébraïque le donne encore à un [[Yaʾir-fils-de-Seguv|Yāʾīř]] fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]], qui nomme les campements de [[Gilʿad|Gilʿād]], et au père de [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5).
@@ -57,5 +63,6 @@ Trois autres personnes le portent.
 ## Source
 
 — · יָאִיר
+G2383 · Ἰάϊρος
 
 Les dictionnaires rangent ce nom sous le numéro 2971 : six de ses neuf emplois sont Yāʾīř fils de Mənashshèh. Le chef de synagogue ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Ἰάϊρος. L'identification avec *Yāʾīř* est la lecture ordinaire, mais le grec ne distingue pas l'alef de l'ayin, et *Yāʿīř*, il éveillera, reste possible.

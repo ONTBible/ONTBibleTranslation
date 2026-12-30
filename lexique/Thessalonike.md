@@ -5,7 +5,7 @@
 *thés-sa-lo-NI-kè* — on appuie sur *NI*.
 
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Le **Shém**
 
@@ -42,4 +42,4 @@ Ceux qui en viennent : [[Aristarkhos]], [[Sekoundos]]. Celui qui ouvre sa maison
 
 ## Source
 
-— · Θεσσαλονίκη
+G2332 · Θεσσαλονίκη

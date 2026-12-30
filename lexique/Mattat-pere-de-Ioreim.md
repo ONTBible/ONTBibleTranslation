@@ -9,13 +9,21 @@
 
 ## Le **Shém**
 
-(*Mattāth* / מַתָּת | *Matthat* / Ματθάτ). Le grec reprend un mot hébreu tout simple, qui veut dire « don », « cadeau ».
+(*Mattāth* / מַתָּת | *Maththat* / Μαθθάτ). Le grec reprend un mot hébreu tout simple, qui veut dire « don », « cadeau ».
 
 ## Le plus ancien des deux
 
 Ce Mattāth vit au temps des rois de [[Yehudah|Yəhūdāh]], onze générations après [[Dawid|Dāwid]] selon la liste. Il est le fils de [[Lewi-fils-de-Shimʿon|Léwī]] et le père de [[Ioreim|Iōreim]] (*Luc* 3:29).
 
 Un [[Mattat-pere-de-ʿEli|second Mattāth]], fils lui aussi d'un [[Lewi-fils-de-Malki|Léwī]], est le grand-père de [[Yosef-epoux-de-Miryam|Yōséf]], l'époux de [[Miryam-mère-de-Yeshuaʿ|Miřyām]]. Certains se sont demandé si la liste ne répétait pas une ligne par erreur. On ne peut pas le savoir.
+
+## En grec
+
+*math-THAT* — on appuie sur *THAT*.
+
+*Luc* l'écrit (*Maththat* / Μαθθάτ) ; on trouve aussi la forme *Matthat* (Ματθάτ).
+
+Dans *Maththat*, les deux sons ont échangé leurs places. L'hébreu a un *t* double au milieu et un *th* à la fin ; le grec met un *th* double au milieu et un *t* à la fin. Il n'ajoute pas de terminaison.
 
 ## Voir aussi
 
@@ -38,5 +46,6 @@ Une autre personne le porte.
 ## Source
 
 — · מַתָּת
+G3158 · Μαθθάτ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ματθάτ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

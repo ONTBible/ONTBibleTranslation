@@ -21,6 +21,12 @@ Il rappelle deux hommes qui avaient entraîné des foules, puis qui sont morts, 
 
 Plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] dit avoir été élevé à [[Yerushalayim|Yəřūshālayim]] et instruit « *aux pieds de Gamlīʾél* » (*Actes* 22:3). L'élève était assis par terre, devant le maître.
 
+## En grec
+
+*ga-ma-li-ÈL* — on appuie sur *ÈL*.
+
+Le nom grec est (*Gamaliēl* / Γαμαλιήλ). Il a une voyelle de plus que l'hébreu : un *a* se glisse entre le *m* et le *l*. Le *ʾ* de (*Gamlīʾél* / גַּמְלִיאֵל) ne s'écrit plus, et *i* et *ē* se suivent. Il n'y a pas de terminaison grecque : la forme est la même en *Actes* 5:34 et 22:3.
+
 ## Le même nom
 
 Une autre personne le porte.
@@ -36,5 +42,6 @@ Une autre personne le porte.
 ## Source
 
 — · גַּמְלִיאֵל
+G1059 · Γαμαλιήλ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Γαμαλιήλ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

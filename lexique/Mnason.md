@@ -4,7 +4,7 @@
 
 *MNA-son* — on appuie sur *MNA*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
 ## Le **Shém**
@@ -24,6 +24,6 @@
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G3416 · Μνάσων
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Μνάσων.

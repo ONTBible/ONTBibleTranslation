@@ -29,6 +29,14 @@ Le texte dit lui-même à quoi cela ressemble : **YHWH** a fait ici ==ce qu'il a
 
 D'autres le passeront. [[ʾÉliyyāhū]] frappe l'eau de son manteau, et elle s'ouvre (*2 Rois* 2:8). [[Naʿaman|Naʿămān]], un chef d'armée malade, y descend sept fois, et sa peau redevient ==celle d'un petit garçon== (*2 Rois* 5:14).
 
+## En grec
+
+*i-or-DA-nès* — on appuie sur *DA*.
+
+Le fleuve s'appelle (*Iordanēs* / Ἰορδάνης). Les quatre consonnes de *Yařdén* sont là, le *y* écrit *i*. Les voyelles ont changé, et la terminaison *-ēs* permet de décliner le nom.
+
+Comme l'hébreu *ha-Yařdén*, le grec dit « le » *Iordanēs* (*Matthieu* 3:13). Mais on n'y entend plus le verbe « descendre ».
+
 ## Voir aussi
 
 La plaine que [[Lōt]] choisit : [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]].
@@ -41,7 +49,9 @@ La ville qu'on trouve après l'avoir passé : [[Yeriḥo|Yəřīḥō]].
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יַרְדֵּן, pour « celui qui descend » et pour l'avis contraire de Bernhard Stade.
 - [*International Standard Bible Encyclopedia*, article « Jordan »](https://www.internationalstandardbible.com/J/jordan.html), 1939, pour les sources au pied du Ḥèřmōn et le cours du fleuve.
 - [Geology.com, « Land Below Sea Level »](https://geology.com/below-sea-level/), pour la mer de Sel, le rivage le plus bas du monde.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 15 fois.
 
 ## Source
 
 3383 · יַרְדֵּן
+G2446 · Ἰορδάνης

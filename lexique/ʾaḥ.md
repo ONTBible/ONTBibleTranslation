@@ -52,3 +52,6 @@ Après les eaux, la réponse devient une règle pour tous : la vie de l'**ʾĀd�
 ## Source
 
 251 · אָח
+
+Nature : mot
+Thème : famille

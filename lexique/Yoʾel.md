@@ -44,6 +44,14 @@ Le jour de Shāvuʿoth, à [[Yerushalayim|Yəřūshālayim]], [[Kéfāʾ]] se l�
 
 *Yōʾél*, le deuxième des Douze, que l'ONT range dans les **Nəvīʾīm**.
 
+## En grec
+
+*i-o-ÈL* — on appuie sur *ÈL*.
+
+Le grec écrit (*Iōēl* / Ἰωήλ) pour (*Yōʾél* / יוֹאֵל). Il n'a pas de lettre pour l'arrêt de la voix, *ʾ*, au milieu du nom : les deux voyelles se suivent. Rien n'est ajouté à la fin.
+
+En hébreu, ces deux moitiés sont deux noms divins. Le grec garde leurs sons, mais ne les fait plus reconnaître.
+
 ## Voir aussi
 
 Son nom à l'envers : [[ʾÉliyyāhū]].
@@ -81,5 +89,6 @@ Treize autres personnes le portent.
 ## Source
 
 — · יוֹאֵל
+G2493 · Ἰωήλ
 
 Plusieurs personnes portent ce nom ; le numéro 3100 est le leur à toutes.

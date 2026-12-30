@@ -41,3 +41,6 @@ Le second récit dit la charge avec deux autres verbes. L'homme est placé dans 
 ## Source
 
 3533 · כָּבַשׁ
+
+Nature : verbe
+Thème : royauté et guerre

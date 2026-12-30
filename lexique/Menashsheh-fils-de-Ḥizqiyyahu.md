@@ -37,6 +37,14 @@ Les Assyriens l'ont nommé. Leur roi [[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]] fait
 
 Il paraît encore dans la lignée de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], entre son père et son fils [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] (*Matthieu* 1:10).
 
+## En grec
+
+*ma-nas-SÈS* — on appuie sur *SÈS*.
+
+Dans la liste de *Matthieu*, le roi s'appelle (*Manassēs* / Μανασσῆς). Le grec n'a pas le son *sh* : il écrit deux *s* à la place. Il donne aussi au nom une fin en *-ēs*.
+
+Les deux formes se suivent dans le même verset : *Manassē* quand son père l'engendre, *Manassēs* quand il engendre à son tour (*Matthieu* 1:10).
+
 ## Voir aussi
 
 Le même **shém** : [[Menashsheh-fils-de-Yosef|Mənashshèh, fils de Yōséf]], le fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]], et la tribu qui sort de lui, [[Menashsheh|Mənashshèh]].
@@ -58,9 +66,11 @@ Trois autres personnes le portent.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le roi y est nommé vingt-quatre fois : onze dans *2 Rois*, onze dans *2 Chroniques*, une dans *1 Chroniques* 3:13, une dans *Jérémie* 15:4.
 - [Inscription d'Esarhaddon, Ninive A, colonne V, lignes 54-55](https://web.archive.org/web/2023/http://oracc.museum.upenn.edu/rinap/rinap4/Q003230/html), dans l'édition RINAP 4 de l'université de Pennsylvanie : la liste des rois. Présentation et traduction aussi [chez Livius](https://www.livius.org/sources/content/anet/291-esarhaddons-prism-b/).
 - [Geza Vermes, *The Complete Dead Sea Scrolls in English*](https://archive.org/details/pdfy-Uy_BZ_QGsaLiJ4Zs), Penguin : la « Prière de Manassé », parmi les psaumes du manuscrit 4Q381.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 — · מְנַשֶּׁה
+G3128 · Μανασσῆς
 
 Le texte hébreu porte ce nom cent quarante-six fois (4519), pour le fils de Yōséf, la tribu et quelques autres : le roi en a vingt-quatre.

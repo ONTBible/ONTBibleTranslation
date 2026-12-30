@@ -47,6 +47,12 @@ Et quand le jugement devrait tomber, **YHWH** se retourne contre lui-même : «�
 
 On y puisera longtemps. « *De* [[Mitsřayim]] *j'ai appelé mon fils* » (*Osée* 11:1) est repris en *Matthieu* 2:15. Et « *où sont tes pestes, mort ? où est ton fléau,* **Shəʾōl** ? » (*Osée* 13:14) revient chez [[Shaʾul-de-Tarsos|Shāʾūl]] : « *où est, mort, ton aiguillon ?* » (*1 Corinthiens* 15:55).
 
+## En grec
+
+*ho-sè-É* — on appuie sur *É*.
+
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle (*Hōsēe* / Ὡσηέ), en *Romains* 9:25. Le grec n'a pas le *sh* de (*Hōshéaʿ* / הוֹשֵׁעַ) : il écrit *s*. Il n'a pas non plus le *ʿ* final, et le nom finit sur une voyelle. Le *h* du début n'est qu'un petit signe devant le Ὡ. Notre « Osée » vient de là.
+
 ## Voir aussi
 
 La même racine : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui le portait d'abord ; [[Yeshaʿyahu|Yəshaʿyāhū]] ; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
@@ -72,5 +78,6 @@ Trois autres personnes le portent.
 ## Source
 
 — · הוֹשֵׁעַ
+G5617 · Ὡσηέ
 
 Plusieurs personnes portent ce nom ; le numéro 1954 est le leur à toutes.

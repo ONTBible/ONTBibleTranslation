@@ -33,6 +33,14 @@ Des siècles plus tard, quand les fils sont emmenés en exil, [[Yirmeyahu|Yiřm�
 
 Et quand, à la porte de [[Beit-Leḥem|Béth Lèḥèm]], les anciens forment leur vœu pour la maison de [[Boʿaz]] et de [[Rut|Řūth]], ils nomment les deux sœurs ensemble : « *comme Řāḥél et comme [[Leʾah|Léʾāh]], qui toutes deux ont bâti la maison de [[Yisřāʾél]]* » (*Ruth* 4:11).
 
+## En grec
+
+*ra-KHÈL* — on appuie sur *KHÈL*.
+
+*Matthieu* écrit (*Rakhēl* / Ῥαχήλ). Le grec n'a pas le *ḥ*, ce souffle du fond de la gorge. Il a mis à sa place sa lettre *kh*. Le reste n'a pas bougé, et le nom ne reçoit pas de terminaison.
+
+En hébreu, *Řāḥél* est aussi le mot de tous les jours pour la brebis. En grec, ce n'est plus qu'un nom. Notre « Rachel » garde la trace de ce *kh*.
+
 ## Voir aussi
 
 Sa maison : [[Lāvān]] son père, [[Léʾāh]] sa sœur, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son **ʾīsh** ; [[Yosef-fils-de-Yaʿaqov|Yōséf]] et [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] ses fils.
@@ -50,3 +58,4 @@ Le verbe de ceux qui tondent les brebis : **gāzaz**.
 ## Source
 
 7354 · רָחֵל
+G4478 · Ῥαχήλ

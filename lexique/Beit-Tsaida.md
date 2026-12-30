@@ -50,6 +50,7 @@ Béth-Tsaydāʾ
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G966 · Βηθσαϊδά
+G966 · Βηθσαϊδάν
 
 Le village ne nous vient que du grec des Bəsōřōth, Βηθσαϊδά. Aucun livre du texte hébreu ne le nomme. La forme araméenne qu'on lui suppose n'est attestée nulle part : ==la donner ici serait la reconstruire==.

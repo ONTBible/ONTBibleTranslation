@@ -73,3 +73,6 @@ nistar · nistarot · Nistarot · ha-nistarot · ha-nistarim · mi-nistarot · n
 ## Source
 
 5641 · נִסְתָּר
+
+Nature : mot
+Thème : pensée et désir

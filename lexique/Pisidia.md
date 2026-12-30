@@ -4,7 +4,7 @@
 
 *pi-si-DI-a* — on appuie sur *DI*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Le **Shém**
 
@@ -32,6 +32,6 @@ La ville d'où part la route : [[Perge|Pergē]]. Celle où elle arrive : [[Antio
 
 ## Source
 
-— · Πισιδία
+G4099 · Πισιδία
 
 Ce nom ne nous vient que du grec.

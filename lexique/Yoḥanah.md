@@ -21,6 +21,12 @@
 
 *Luc* nomme alors trois d'entre elles : [[Miryam-de-Migdal|Miřyām de Migdāl]], Yōḥānāh et [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām, mère de Yaʿăqov]]. Elles racontent tout aux **shəlīḥīm**, les envoyés. ==Eux trouvent que ce sont des paroles en l'air, et ne les croient pas== (*Luc* 24:10-11).
 
+## En grec
+
+*i-o-AN-na* — on appuie sur *AN*.
+
+*Luc* l'appelle (*Iōanna* / Ἰωάννα). Le *ḥ* de l'hébreu tombe, car le grec n'a pas ce son. Le *n* s'écrit deux fois, et le *h* muet de la fin disparaît. Le nom finit en *-a* dans les deux langues.
+
 ## Voir aussi
 
 Son **ʾīsh** : [[Khouzas]].
@@ -33,5 +39,6 @@ Son **ʾīsh** : [[Khouzas]].
 ## Source
 
 — · יוֹחָנָה
+G2489 · Ἰωάννα
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰωάννα. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

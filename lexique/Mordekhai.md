@@ -27,7 +27,7 @@ Quand [[Hāmān]] est élevé et que tous s'inclinent devant lui, Mořdŏkhay re
 
 ### D'un autre lieu
 
-Quand le décret tombe, il déchire ses vêtements, revêt le sac et la cendre, et crie dans la ville ==un cri grand et amer== (*Esther* 4:1). Puis il fait dire à [[ʾEster|ʾÈstéř]] : « *si, te taire, tu te tais en ce temps-ci, le soulagement et la délivrance surgiront pour les [[Yehudah|Yəhūdīm]] d'un autre* **māqōm** » (*Esther* 4:14).
+Quand le décret tombe, il déchire ses vêtements, revêt le sac et la cendre, et crie dans la ville ==un cri grand et amer== (*Esther* 4:1). Puis il fait dire à [[ʾEster|ʾÈstéř]] : « *si, te taire, tu te tais en ce temps-ci, le soulagement et la délivrance surgiront pour les [[Ioudaioi|Yəhūdīm]] d'un autre* **māqōm** » (*Esther* 4:14).
 
 Le livre ne nomme jamais **YHWH**, ni **ʾĔlohīm** — pas une fois. Cet « *autre* **māqōm** » est ce qui s'en approche le plus. Désigne-t-il **YHWH**, comme le fera plus tard l'usage des sages, qui l'appellent *ha-Māqōm*, « le Lieu » ? Désigne-t-il seulement un autre secours ? ==Le texte laisse la phrase ouverte.==
 

@@ -16,7 +16,7 @@
 
 ## Dehors, tous les Yəhūdīm
 
-Klaudios ordonne à tous les [[Yehudah|Yəhūdīm]] de quitter [[Rome|Rōmē]] (*Actes* 18:2). Le texte ne dit pas pourquoi.
+Klaudios ordonne à tous les [[Ioudaioi|Yəhūdīm]] de quitter [[Rome|Rōmē]] (*Actes* 18:2). Le texte ne dit pas pourquoi.
 
 ==Cet ordre jette sur les routes un homme et sa **ʾishshāh** : [[Akulas]] et [[Priskilla]].== Ils quittent l'Italie et s'installent à [[Korinthos]]. C'est là que [[Shaʾul-de-Tarsos|Shāʾūl]] les rencontre et travaille avec eux.
 
@@ -37,6 +37,7 @@ Ces chapitres disent seulement « César ». Ils ne donnent pas son nom. Il s'
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2804 · Κλαύδιος
+G2541 · Καῖσαρ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κλαύδιος.

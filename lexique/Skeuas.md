@@ -23,6 +23,6 @@ Ses sept fils chassent des **řūaḥ** mauvaises, des souffles qui tourmentent 
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G4630 · Σκευᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Σκευᾶς.

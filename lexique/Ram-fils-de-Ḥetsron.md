@@ -25,6 +25,16 @@ Il n'a pas d'histoire à lui, mais ses descendants en ont une. Son petit-fils [[
 
 *Matthieu* 1:3-4 reprend cette liste pour présenter la famille de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. *Luc* 3:33 fait de même en remontant de fils en père. En grec, le nom devient Aram chez *Matthieu*. Chez *Luc*, les éditions du texte grec ne l'écrivent pas toutes de la même façon.
 
+## En grec
+
+*a-RAM* — on appuie sur *RAM*.
+
+*ar-NI* — on appuie sur *NI*.
+
+Le nom a deux formes. *Matthieu* 1:3-4 écrit (*Aram* / Ἀράμ) : les sons de l'hébreu sont là, avec un *a* de plus devant.
+
+*Luc* 3:33, dans le texte grec que nous lisons, écrit (*Arni* / Ἀρνί), plus loin de l'hébreu : le *m* n'y est plus, et un *n* suivi d'un *i* ferme le nom. Dans les deux listes, il est pourtant à la même place : c'est le fils de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]].
+
 ## Voir aussi
 
 Sa maison : [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] son père.
@@ -46,9 +56,11 @@ Deux autres personnes le portent.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רָם.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 7410.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 3 fois.
 
 ## Source
 
 — · רָם
+G689 · Ἀράμ
 
 Plusieurs personnes portent ce nom ; le numéro 7410 est le leur à toutes.

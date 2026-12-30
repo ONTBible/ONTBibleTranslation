@@ -36,7 +36,7 @@ Le mépris vient aussi d'à côté. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]],
 
 ## Un nom qui devient un titre
 
-L'écriteau posé sur la croix porte, en hébreu, en latin et en grec : ==« [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le *Nazōraios*, le **mèlèkh** des [[Yehudah|Yəhūdīm]] »== (*Jean* 19:19-20). C'est le mot de *Matthieu* 2:23, que les Bibles rendent d'ordinaire par « de Nazareth ».
+L'écriteau posé sur la croix porte, en hébreu, en latin et en grec : ==« [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le *Nazōraios*, le **mèlèkh** des [[Ioudaioi|Yəhūdīm]] »== (*Jean* 19:19-20). C'est le mot de *Matthieu* 2:23, que les Bibles rendent d'ordinaire par « de Nazareth ».
 
 Et ceux qui le suivent reçoivent le même nom : « la secte des *Nazōraioi* » (*Actes des apôtres* 24:5).
 
@@ -57,6 +57,8 @@ Nātsəřath
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G3478 · Ναζαρέθ
+G3478 · Ναζαρέτ
+G3478 · Ναζαρά
 
 Le nom ne nous vient que du grec des Bəsōřōth, qui l'écrit Ναζαρέτ, Ναζαρέθ ou Ναζαρά selon les passages. Aucun livre de la Bible hébraïque ne le porte. Ses consonnes hébraïques, נצרת, ne sont attestées que plus tard, sur une inscription de Césarée (IIIe-IVe siècle) qui énumère les classes de **kohănīm** — ==sans voyelles==. Aucune forme pointée ne peut donc être donnée sans l'inventer.

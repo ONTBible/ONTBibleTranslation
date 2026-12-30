@@ -28,6 +28,14 @@ Le [[Yarden|Yařdén]] y entre au septentrion et en sort au midi. Le lac fait un
 
 La ville était à Tell el-ʿOreimeh, sur la rive, au septentrion-occident. Un roi de [[Mitsrayim|Mitsřayim]], Thoutmôsis III, la nomme déjà dans ses annales, au quinzième siècle avant notre ère.
 
+## En grec
+
+*gén-nè-sa-RÉT* — on appuie sur *RÉT*.
+
+Le Nouveau Testament dit (*Gennēsaret* / Γεννησαρέτ). *Matthieu* et *Marc* nomment ainsi l'endroit où la barque aborde ; *Luc* 5:1, le lac.
+
+On y retrouve le *nn*, le *r* et le *t* de (*Kinnèřèth* / כִּנֶּרֶת). Mais le grec commence par un *g*, non par un *k*, et il porte au milieu un *s* que l'hébreu n'a pas. Les textes n'expliquent pas cet écart.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît sept fois, pour la ville, le lac et la région. Versets relus : *Nombres* 34:11 ; *Deutéronome* 3:17 ; *Josué* 11:2, 12:3, 13:27 et 19:35 ; *1 Rois* 15:20.
@@ -40,3 +48,4 @@ La ville était à Tell el-ʿOreimeh, sur la rive, au septentrion-occident. Un r
 ## Source
 
 3672 · כִּנֶּרֶת
+G1082 · Γεννησαρέτ

@@ -53,3 +53,6 @@ Un mot de la même famille, *killāyōn*, dit l'usure et la ruine : les yeux qui
 ## Source
 
 3615 + 3617 · כָּלָה
+
+Nature : verbe
+Thème : vie et mort

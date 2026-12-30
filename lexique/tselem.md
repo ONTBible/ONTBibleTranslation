@@ -61,3 +61,6 @@ Un commentaire juif ancien de l'*Exode*, la *Mekhilta*, l'a raconté. Un roi ent
 ## Source
 
 6754 · צֶלֶם
+
+Nature : mot
+Thème : taille et qualité

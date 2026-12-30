@@ -27,6 +27,7 @@ C'est à ce moment du récit que [[Shaʾul-de-Tarsos|Shāʾūl]] est appelé pou
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G4588 · Σέργιος
+G3972 · Παῦλος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Σέργιος Παῦλος.

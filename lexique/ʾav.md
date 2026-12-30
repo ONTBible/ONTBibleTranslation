@@ -61,3 +61,6 @@ L'origine : « *N'est-ce pas lui, ton père ? C'est lui qui t'a fait* » (Deut
 ## Source
 
 1 · אָב
+
+Nature : mot
+Thème : famille

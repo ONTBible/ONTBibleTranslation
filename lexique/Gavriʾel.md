@@ -42,6 +42,12 @@ Les anciens lecteurs juifs l'ont dit des **malʾākhīm** : « *nous n'avons pa
 
 Un autre récit va dans ce sens. [[Manoaḥ|Mānōaḥ]] demande son nom au **malʾākh** de **YHWH**, et il s'entend répondre : « *Pourquoi demandes-tu mon* **shém** ? *Il est* pèlīʾ », hors de ce qu'on peut saisir (Juges 13:17-18). Celui-là garde son nom. Gavřīʾél, lui, porte le même dans Daniel et dans Luc ; il dit le sien, et ==ce nom parle d'**ʾÉl**==.
 
+## En grec
+
+*ga-bri-ÈL* — on appuie sur *ÈL*.
+
+*Luc* l'appelle (*Gabriēl* / Γαβριήλ). Le *ʾ* de (*Gavřīʾél* / גַּבְרִיאֵל) n'a pas de lettre en grec : il tombe, et *i* et *ē* se suivent sans arrêt de la voix. Le nom n'a pas de terminaison grecque. Il s'écrit de la même façon en *Luc* 1:19 et 1:26.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad. Le nom y paraît deux fois, en Daniel 8:16 et 9:21. Dans le grec de la *Bəřīth Ḥădāshāh* (édition SBL), il paraît deux fois aussi, en Luc 1:19 et 1:26.
@@ -49,7 +55,9 @@ Un autre récit va dans ce sens. [[Manoaḥ|Mānōaḥ]] demande son nom au **ma
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, à la même entrée. C'est de là que vient « force divine ».
 - [R. H. Charles, *The Book of Enoch*, chapitre 20](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_20) et [chapitre 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). C'est la traduction lue ici pour la charge de Gavřīʾél dans 1 Hénoch.
 - [Rashi, *Commentaire de la Genèse*, 32:30](https://www.sefaria.org/Rashi_on_Genesis.32.30), onzième siècle, pour les noms qui changent avec le service. [*Bəřéʾshīth Řabbāh*, 78:4](https://www.sefaria.org/Bereishit_Rabbah.78.4), un recueil rabbinique plus ancien, le disait déjà, en citant Juges 13:18.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 1403 · גַּבְרִיאֵל
+G1043 · Γαβριήλ

@@ -51,3 +51,6 @@ Les traducteurs grecs, eux, ont presque toujours écrit le même mot pour les de
 ## Source
 
 127 · אֲדָמָה
+
+Nature : mot
+Thème : terre et ciel

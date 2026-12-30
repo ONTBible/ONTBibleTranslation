@@ -27,6 +27,6 @@ Sa fille : [[Eunike|Eunikē]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G3090 · Λωΐς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Λωΐς.

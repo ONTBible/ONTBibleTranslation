@@ -29,6 +29,6 @@ Sa maison : [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] son père.
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G745 · Ἀρχέλαος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀρχέλαος.

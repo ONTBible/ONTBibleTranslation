@@ -44,6 +44,14 @@ Yōséf ne tient plus. « *Je suis Yōséf. Mon père vit-il encore ?* » (*Ge
 
 Il meurt à cent dix ans. Il a fait jurer aux siens d'emporter ses os le jour où ils partiraient (*Genèse* 50:25-26). Des générations passent. La nuit du départ, [[Mosheh|Moshèh]] les prend avec lui (*Exode* 13:19). On les enterre à [[Shekhem|Shəkhèm]], dans le champ que son père avait acheté (*Josué* 24:32).
 
+## En grec
+
+*i-o-SÈF* — on appuie sur *SÈF*.
+
+Le grec l'appelle (*Iōsēf* / Ἰωσήφ). Il suit l'hébreu (*Yōséf* / יוֹסֵף) presque lettre pour lettre : le *y* devient un *i*, et aucune terminaison ne vient s'ajouter.
+
+« Il ajoute », dit le nom en hébreu, et sa mère [[Raḥel|Řāḥél]] en faisait une demande. Le grec garde le son ; la demande ne s'y entend plus.
+
 ## Voir aussi
 
 Ses parents : [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] son père et [[Raḥel|Řāḥél]] sa mère.
@@ -73,9 +81,11 @@ Neuf autres personnes le portent.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît 211 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יוֹסֵף.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 9 fois.
 
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
 Plusieurs personnes portent ce nom ; le numéro 3130 est le leur à toutes.

@@ -54,3 +54,6 @@ Le mot paraît d'abord dans la bouche d'un homme qui fuit. [[Lot|Lōt]] sort de 
 ## Source
 
 2617 a · חֶסֶד
+
+Nature : mot
+Thème : pensée et désir

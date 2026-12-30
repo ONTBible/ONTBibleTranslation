@@ -91,3 +91,6 @@ le-ʿolam · ʿad-ʿolam · bəřīth-ʿōlām · lə-ʿolām · lə-dořoth-ʿ�
 ## Source
 
 5769 · עוֹלָם
+
+Nature : mot
+Thème : temps et nombres

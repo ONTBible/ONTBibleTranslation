@@ -63,3 +63,6 @@ malkhut · ha-malkhut · malkhuto · malkhutekha · malkhuti · malkhutam · mal
 ## Source
 
 4438 · מַלְכוּת
+
+Nature : mot
+Thème : royauté et guerre

@@ -28,6 +28,16 @@ Il fallait sans cesse les distinguer. Quand *Jean* le cite, il ajoute aussitôt 
 
 Après le départ de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], il est avec les autres dans la chambre haute, à [[Yerushalayim|Yəřūshālayim]] (*Actes* 1:13).
 
+## En grec
+
+*i-OU-das* — on appuie sur *OU*.
+
+*thad-DAÏ-os* — on appuie sur *DAÏ*.
+
+*Luc* et *Jean* l'appellent (*Ioudas* / Ἰούδας). Les deux *h* de *Yəhūdāh* ne sont plus écrits, et un *s* termine le nom.
+
+Dans les listes de *Matthieu* et de *Marc*, on lit à cette place (*Thaddaios* / Θαδδαῖος). Ce n'est pas une autre façon d'écrire Yəhūdāh : c'est un autre nom.
+
 ## Voir aussi
 
 Sa maison : [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov]] son père.
@@ -57,5 +67,7 @@ Onze autres personnes le portent.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
+G2280 · Θαδδαῖος
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰούδας. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

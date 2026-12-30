@@ -50,6 +50,14 @@ Quand [[ʾAvram|ʾAvřām]] devient [[ʾAvřāhām]], la *Genèse* ne l'appelle 
 
 ==[[Yisraʾel|Yisřāʾél]] est devenu un peuple. Et l'homme du talon est resté dessous.==
 
+## En grec
+
+*i-a-KOB* — on appuie sur *KOB*.
+
+Le Nouveau Testament l'appelle (*Iakōb* / Ἰακώβ). Le grec n'a pas de lettre pour le *ʿ*, et son *k* remplace le *q*. Le talon, *ʿāqév*, ne s'y entend donc plus.
+
+Son nom reste sans terminaison. D'autres hommes du même nom en ont reçu une : le fils de [[Zavday]] s'appelle *Iakōbos*. L'hébreu, lui, n'a qu'une forme.
+
 ## Voir aussi
 
 Sa maison : [[Yitsḥāq]] son père, [[ʾAvřāhām]] son grand-père. La montagne de son frère : [[Séʿīř]].
@@ -62,7 +70,9 @@ Ses haltes : [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Shekhem|Shəkhèm]].
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées עָקֵב et עָקַב, pour le talon et pour le verbe. Pour le sens « supplanter » : ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987.
 - [« Jacob », *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jacob), pour l'autre sens du nom, « Dieu protège », et pour les noms babyloniens semblables.
 - [*International Standard Bible Encyclopedia*, article « Dew »](https://www.internationalstandardbible.com/D/dew.html), 1939, pour la rosée d'été.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 25 fois.
 
 ## Source
 
 3290 · יַעֲקֹב
+G2384 · Ἰακώβ

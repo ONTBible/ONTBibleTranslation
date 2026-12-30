@@ -81,6 +81,14 @@ Le nom reste, et il garde son étendue. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est e
 
 Le nom paraît sur une stèle de [[Mitsřayim]], celle du [[Pařʿoh]] Merneptah, vers 1208 avant notre ère. Il y est écrit avec le signe qui marque ==un peuple, et non un pays==. Au IXᵉ siècle avant notre ère, la stèle de [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** de [[Mōʾāv]], nomme [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** de Yisřāʾél.
 
+## En grec
+
+*is-ra-ÈL* — on appuie sur *ÈL*.
+
+Le Nouveau Testament écrit (*Israēl* / Ἰσραήλ). Le *yi* du début est devenu un simple *i*. L'alef n'est pas écrit : *a* et *ē* se suivent. Le nom n'a pas de terminaison et ne change jamais de forme.
+
+Un homme de ce peuple est un (*Israēlitēs* / Ἰσραηλίτης). Ce mot-là se décline.
+
 ## Voir aussi
 
 L'homme : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], dont c'est le second nom. Les lieux de la nuit : [[Peniʾel|Pənīʾél]] et [[Peniʾel|Pənūʾél]]. Les lieux du nom : [[Bet-ʾEl|Béth-ʾÉl]] et [[Shekhem|Shəkhèm]].
@@ -96,9 +104,11 @@ Les noms de même forme : [[Yishmāʿéʾl]] et [[Yeḥezqeʾl|Yəḥèzqéʾl]]
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la même entrée : « il lutte avec **ʾÉl** », d'après *Genèse* 32:29 (32:28). Les deux dictionnaires ne donnent donc pas le même sujet au verbe.
 - [Philon d'Alexandrie, *De Abrahamo*, 57](https://www.earlychristianwritings.com/yonge/book22.html), traduction anglaise de Yonge : « Israël », dit-il, veut dire « *voyant Dieu* ».
 - [« Merneptah Stele »](https://en.wikipedia.org/wiki/Merneptah_Stele) et [« Mesha Stele »](https://en.wikipedia.org/wiki/Mesha_Stele), *Wikipedia* : la stèle de Merneptah, vers 1208, et le signe du peuple ; la stèle de Méshaʿ, au Louvre, et « *ʿOmřī, roi de Yisřāʾél* ».
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 77 fois.
 
 ## Source
 
 3478 · יִשְׂרָאֵל
+G2474 · Ἰσραήλ
 
 L'araméen d'*Esdras* l'écrit de même, sous son propre numéro, 3479.

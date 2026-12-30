@@ -29,6 +29,6 @@ Son fils : [[Meleas]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G3104 · Μεννά
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Μαϊνάν.

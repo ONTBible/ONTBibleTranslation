@@ -16,6 +16,12 @@
 
 *Matthieu* donne un autre père à [[Yosef-epoux-de-Miryam|Yōséf]] : [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] (*Matthieu* 1:16). On a proposé beaucoup d'explications. Aucun des deux livres n'en donne une.
 
+## En grec
+
+*è-LI* — on appuie sur *LI*.
+
+*Luc* 3:23 l'écrit (*Ēli* / Ἠλί). Le *ʿ* du début n'a pas de lettre en grec, et il n'en reste rien ici. On trouve aussi *Hēli*, avec un souffle à cette place. Les deux voyelles et le *l* sont ceux de l'hébreu, sans terminaison ajoutée.
+
 ## Voir aussi
 
 Sa maison : [[Mattat-pere-de-ʿEli|Mattāth]] son père.
@@ -35,5 +41,6 @@ Une autre personne le porte.
 ## Source
 
 — · עֵלִי
+G2242 · Ἠλί
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἡλί. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

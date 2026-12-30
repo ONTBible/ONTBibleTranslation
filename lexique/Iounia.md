@@ -23,6 +23,6 @@ Il dit encore qu'ils sont « *remarquables* » parmi les **shəlīḥīm**, le
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2458 · Ἰουνία
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰουνία.

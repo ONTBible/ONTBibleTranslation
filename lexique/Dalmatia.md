@@ -30,6 +30,6 @@ Celui qui y part : [[Titos|Titos]]. Les autres absents : [[Demas|Dēmas]] et [[K
 
 ## Source
 
-— · Δαλματία
+G1149 · Δαλματία
 
 Ce nom ne nous vient que du grec.

@@ -28,6 +28,14 @@ Le narrateur ne commente pas. Il note : *wə-ʾén qōl wə-ʾén ʿonèh* — =
 
 ==Et il le met au pluriel.== *Ha-Bəʿālīm*, les Baʿal (*Juges* 2:11) : le titre que chaque lieu donnait à son maître — Baʿal-[[Peʿor|Pəʿōř]], Baʿal-Bəřīth, [[Baʿal-Zevuv|Baʿal Zəvūv]] à [[ʿÈqřōn]]. Un nom de personne, en hébreu, ne prend ni article ni pluriel ; celui-ci a les deux. Il se comporte comme *ha-mèlèkh*, « le roi » : ==c'est un rang==, et non quelqu'un.
 
+## En grec
+
+*BA-al* — on appuie sur *BA*.
+
+Le Nouveau Testament écrit (*Baal* / Βάαλ), une seule fois, en *Romains* 11:4. Le *ʿ* de (*Baʿal* / בַּעַל) n'a pas de lettre en grec : il tombe, et les deux *a* se touchent.
+
+Devant le nom, le grec met l'article féminin, *tē* (τῇ), alors que le mot hébreu est masculin. Le verset n'explique pas pourquoi.
+
 ## Voir aussi
 
 Un maître local : [[Baʿal-Zevuv|Baʿal Zəvūv]], le dieu d'[[ʿÈqřōn]].
@@ -41,9 +49,11 @@ Ceux qui l'ont servi en [[Yisřāʾél]] : [[ʾAḥʾāv]] et [[ʾĪzèvèl]], f
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le dieu y paraît soixante-seize fois, toujours avec l'article, dont vingt-quatre dans *2 Rois* et treize dans *1 Rois*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בַּעַל. Le mot dit le propriétaire, le mari, l'habitant d'une ville, puis le dieu.
 - [« Baal », *Encyclopedia of Religion*](https://www.encyclopedia.com/philosophy-and-religion/ancient-religions/ancient-religion/baal), en ligne chez Encyclopedia.com : le dieu des tablettes d'Ougarit, retrouvées à partir de 1929. L'article cite « *the rider of the clouds* » et « *the heavens rain oil and the wadis run with honey* ». Il précise que le texte est abîmé, et qu'on ne sait pas si Baʿal meurt vraiment.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 1168 a · בַּעַל
+G896 · Βάαλ
 
 Le texte hébreu a aussi un homographe, *1168 b* : deux hommes et une localité du même nom dans les *Chroniques* (*1 Chroniques* 4:33 ; 5:5 ; 8:30). Le mot commun, « maître », porte un autre numéro, 1167.

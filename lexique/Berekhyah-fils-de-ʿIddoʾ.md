@@ -18,6 +18,14 @@ Bèřèkhyāh est le père de [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Le livre de 
 
 *Esdras* 5:1 présente le même [[Zekharyah-le-naviʾ|Zəkhařyāh]] autrement : « *fils de [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]* ». Bèřèkhyāh n'y est pas. En hébreu, « fils » peut vouloir dire petit-fils, et [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] est le grand-père. Le texte n'explique pas pourquoi le père manque.
 
+## En grec
+
+*ba-ra-KHI-as* — on appuie sur *KHI*.
+
+*Matthieu* 23:35 écrit *Barakhiou* (Βαραχίου), « de Barakhias ». Le nom est (*Barakhias* / Βαραχίας). Le *kh* de (*Bèřèkhyāh* / בֶּרֶכְיָה) est resté, mais les deux premières voyelles sont devenues des *a*.
+
+La fin *-yāh* est devenue *-ias*, une terminaison grecque. *Yāh*, la forme courte de **YHWH**, ne s'y reconnaît plus.
+
 ## Voir aussi
 
 Sa maison : [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] son père.
@@ -37,9 +45,11 @@ Trois autres personnes le portent.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît deux fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בֶּרֶכְיָה.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · בֶּרֶכְיָה
+G914 · Βαραχίας
 
 Plusieurs personnes portent ce nom ; le numéro 1296 est le leur à toutes.
