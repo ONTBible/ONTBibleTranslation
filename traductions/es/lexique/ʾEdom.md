@@ -33,6 +33,14 @@ El nombre es antiguo. Un papiro de [[Mitsrayim|Mitsřayim]], de finales del sigl
 
 ==En tiempos del Segundo Templo==, el nombre se desplazó. Empujada hacia el occidente, gente de ʾĔdōm se estableció al mediodía de [[Yehudah|Yəhūdāh]], hasta cerca de [[Ḥevron|Ḥèvřōn]], y es esa comarca la que el griego llama Idumea. Entre las multitudes que vienen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en [[Gālīl]], *Marcos* 3:8 cuenta a gente venida de Idumea.
 
+## En griego
+
+*i-du-MAI-a* — el acento va en *MAI*.
+
+El griego llama a este país (*Idoumaia* / Ἰδουμαία), en *Marcos* 3:8. Se reconocen la *d* y la *m* de (*ʾĔdōm* / אֱדוֹם). Pero las vocales han cambiado, y se ha añadido un final largo, *-aia*.
+
+En hebreo, el nombre deja oír el rojo. En *Idoumaia*, ese color ya no se ve.
+
 ## Ver también
 
 El hombre cuyo nombre lleva: [[ʿÉsāw]].
@@ -47,7 +55,9 @@ El hermano de enfrente: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yisřāʾél
 - [«Edom», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/edom): las fronteras, el camino del rey, el papiro *Anastasi VI*, e Idumea.
 - [*Petra*, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Petra), 1911: las paredes rosadas, y los caminos hacia Damasco y el mar Rojo.
 - ==El texto griego== de la edición SBL (2010). *Marcos* 3:8 es el único versículo donde se nombra Idumea.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 123 · אֱדוֹם
+G2401 · Ἰδουμαία

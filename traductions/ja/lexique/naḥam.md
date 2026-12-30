@@ -65,3 +65,6 @@
 ## Source
 
 5162 · נָחַם
+
+Nature : verbe
+Thème : pensée et désir

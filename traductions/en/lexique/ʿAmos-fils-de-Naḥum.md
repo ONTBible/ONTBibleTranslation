@@ -16,6 +16,12 @@ Two small books of the Bible have the names of two **nəvīʾīm**, men who carr
 
 Here, the two names follow each other again: ʿĀmōs, son of [[Naḥum-fils-d-Esli|Naḥūm]] (*Luke* 3:25). But they are other men, a father and a son, who lived long after the return from [[Bavel|Bāvèl]]. Their family may have chosen these names with the books in mind. The text says nothing about it.
 
+## In Greek
+
+*ah-MOHS* — the stress is on *MOHS*.
+
+Only *Luke* 3:25 names him: (*Amōs* / Ἀμώς). Just one thing is missing, the *ʿ* at the beginning, which Greek has no way to write. Without it, you no longer see the resemblance to *ʿāmas*, “to carry a load”. The *s* at the end is that of the Hebrew: it is not an added ending.
+
 ## See also
 
 House: [[Naḥum-fils-d-Esli|Naḥūm]], the father.
@@ -37,5 +43,6 @@ One other person bears it.
 ## Source
 
 — · עָמוֹס
+G301 · Ἀμώς
 
-The New Testament is in Greek and writes this name only this way: Ἀμώς. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

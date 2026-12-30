@@ -39,6 +39,12 @@
 
 稍晚一些，[[Ḥizqiyyahu|Yəḥizqiyyāhū]]（耶希兹季伊雅¯胡¯）的信差一直跑到 Zəvūlun（泽武¯鲁恩），请人来过 Pèsaḥ 节。人家笑话他们。不过还是有几个人来了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*历代志下* 30:10-11）。
 
+## 在希腊文里
+
+*za-bu-LON*——重音在 *LON*。
+
+这个名字，希腊文写作（*Zaboulōn* / Ζαβουλών）。和希伯来文的（*Zəvūlun* / זְבוּלֻן）（泽武¯鲁恩）对着看，*v* 变成 *b*，最后一个 *u* 变成 *ō*（欧¯）。后面没有接上词尾。在 *马太福音* 4:13 和 4:15，它指一片土地；在 *启示录* 7:8，它指一个支派，写法却不变。
+
 ## 另见
 
 父母：父亲 [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（易斯喇¯埃勒），母亲 [[Leʾah|Léʾāh]]（莱阿¯°）。
@@ -52,7 +58,9 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 48 次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 זְבוּלֻן 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 2074。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Source
 
 2074 · זְבוּלֻן
+G2194 · Ζαβουλών

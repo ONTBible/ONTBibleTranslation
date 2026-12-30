@@ -71,3 +71,6 @@ naviʾ · neviʾim · Neviʾim · nəvīʾīm
 ## Source
 
 5030 · נָבִיא
+
+Nature : mot
+Thème : parole

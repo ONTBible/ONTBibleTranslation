@@ -55,3 +55,6 @@
 ## Source
 
 2398 · חָטָא
+
+Nature : verbe
+Thème : justice et faute

@@ -21,6 +21,12 @@ In [[Yerushalayim|Yəřūshālayim]], at daybreak, women carry spices to the tom
 
 *Luke* then names three of them: [[Miryam-de-Migdal|Miřyām of Migdāl]], Yōḥānāh and [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām, mother of Yaʿăqov]]. They tell everything to the **shəlīḥīm**, the envoys. ==The men think it is idle talk, and do not believe them== (*Luke* 24:10-11).
 
+## In Greek
+
+*ee-oh-AHN-nah* — the stress is on *AHN*.
+
+*Luke* calls her (*Iōanna* / Ἰωάννα). The *ḥ* of the Hebrew falls away, because Greek does not have this sound. The *n* is written twice, and the silent *h* at the end disappears. The name ends in *-a* in both languages.
+
 ## See also
 
 **ʾīsh**: [[Khouzas]].
@@ -33,5 +39,6 @@ In [[Yerushalayim|Yəřūshālayim]], at daybreak, women carry spices to the tom
 ## Source
 
 — · יוֹחָנָה
+G2489 · Ἰωάννα
 
-The New Testament is in Greek and writes this name only this way: Ἰωάννα. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

@@ -56,3 +56,6 @@ La Septuaginta empieza el trabajo y no lo termina. Al **nāvīʾ** lo llama casi
 ## Source
 
 2374 · חֹזֶה
+
+Nature : mot
+Thème : parole

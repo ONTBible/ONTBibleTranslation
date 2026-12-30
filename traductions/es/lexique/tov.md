@@ -43,3 +43,6 @@ Su contrario es **řaʿ**, que sigue el mismo camino: desde el higo que no se pu
 ## Source
 
 2896 a · טוֹב
+
+Nature : mot
+Thème : taille et qualité

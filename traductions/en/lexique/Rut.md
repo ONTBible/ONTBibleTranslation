@@ -45,6 +45,14 @@ She gleans in a field, and ==her chance fell== — the text insists — on the p
 
 *Matthew* 1:5 keeps her in the line of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “[[Boʿaz]] *fathered [[ʿOved|ʿŌvéd]], by Řūth*”.
 
+## In Greek
+
+*ROOTH* — a single syllable.
+
+*Matthew* writes (*Routh* / Ῥούθ). The name has hardly changed. The Greek *ou* stands for the Hebrew *ū*, and the *th* at the end has stayed.
+
+The name takes no ending. In the list in *Matthew*, it is the small word placed in front, “of the”, that shows a woman is meant.
+
 ## See also
 
 Her house: [[Naʿomi|Noʿŏmī]] her mother-in-law, [[ʾĔlīmèlèkh]] whose house she raises up again, [[Boʿaz]] her *goʾél*, [[ʿŌvéd]] her son.
@@ -62,3 +70,4 @@ The people she comes from: [[Mōʾāv]]. What she does: **ḥèsèd**, **dāvaq*
 ## Source
 
 7327 · רוּת
+G4503 · Ῥούθ

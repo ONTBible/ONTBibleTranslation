@@ -8,7 +8,7 @@
 
 His son had not received the **mīlāh**, the cut in the flesh that the boys of [[Yisraʾel|Yisřāʾél]] bear. Had the father refused it? One may think so, but the text does not explain it.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] wants to take [[Timoteos|Timotheos]] with him. He gives him the **mīlāh**, because of the [[Yehudah|Yəhūdīm]] of the region, “*for they all knew that his father was Greek*” (*Acts of the Apostles* 16:3). The father plays no part in the scene. The verb is in the past, “was”: perhaps he is already dead. The Greek does not allow us to say so for sure.
+[[Shaʾul-de-Tarsos|Shāʾūl]] wants to take [[Timoteos|Timotheos]] with him. He gives him the **mīlāh**, because of the [[Ioudaioi|Yəhūdīm]] of the region, “*for they all knew that his father was Greek*” (*Acts of the Apostles* 16:3). The father plays no part in the scene. The verb is in the past, “was”: perhaps he is already dead. The Greek does not allow us to say so for sure.
 
 When [[Shaʾul-de-Tarsos|Shāʾūl]] later recalls where the **ʾĕmūnāh** of [[Timoteos|Timotheos]] comes from, he names his grandmother and his mother. He does not mention the father.
 

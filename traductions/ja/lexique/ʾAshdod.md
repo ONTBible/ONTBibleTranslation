@@ -30,6 +30,12 @@
 
 *Bəřīth Ḥădāshāh*（ベ˘リーㇲ゚・ʿハ˘ダーシャー）では、[[Filippos-un-des-Sept|フィリポス]]が、[[ʿAzzāh]]（ʿアッザー）への道で宦官と別れた後、「*Azōtosにいた*」とあります。そして海岸に沿って、町から町へと良い知らせを告げました（*使徒言行録* 8:40）。
 
+## ギリシア語で
+
+*A-zo-tos* — *A*を強く発音します。
+
+(*ʾAshdōd* / אַשְׁדּוֹד)（アㇱドーㇳ゙）と並べても、ギリシア語の(*Azōtos* / Ἄζωτος)はほとんど同じ名に見えません。ギリシア語には*sh*がありません。*z*一つが、*sh*と*d*の代わりをしています。最後の*d*は*t*になり、語尾*-os*のおかげで、名は文の中で形を変えられます。*使徒言行録* 8:40では*Azōton*です。
+
 ## あわせて読む
 
 五つの町：[[ʿAzzāh]]（ʿアッザー）、[[Gat|Gath]]（ガㇲ゚）、[[ʿÈqřōn]]（ʿエʿㇰローン）、[[ʾAshqelon|ʾAshqəlōn]]（アㇱʿケ˘ロ゚ーン）、ʾAshdōd（アㇱドーㇳ゙）。同じようにうつぶせに倒れる勇士：[[Golyat|Golyāth]]（ゴㇽ゚ヤーㇲ゚）。この町のために裸で歩く**nāvīʾ**（ナーヴィーʾ）：[[Yeshaʿyahu|Yəshaʿyāhū]]（イェ˘シャʿァヤーフー）。
@@ -40,7 +46,9 @@
 - [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, tome II](https://archive.org/details/ancient_records_assyria2)、1927年、30節と62節：Sařgōn（サㇽゴーン）の記録、アッシリア語からの訳。
 - [*Encyclopaedia Judaica*, 「Ashdod」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ashdod)の項：町の場所、ウガリトの粘土板、戦いの年代。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אַשְׁדּוֹדの項：アッシリア語の名*Asdudu*と、*shādad*との古くからの結びつけ。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 795 · אַשְׁדּוֹד
+G108 · Ἄζωτος

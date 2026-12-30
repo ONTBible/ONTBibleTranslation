@@ -4,7 +4,7 @@
 
 *kahy-SAH-rayee-ah* — the stress is on *SAH*.
 
-- *s*: always the one in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 
 ## The **Shém**
@@ -34,4 +34,5 @@ The one who gives it his name: [[Filippos-tetrarque-de-l-Itouraia|Filippos]]. Th
 
 ## Source
 
-— · Καισάρεια ἡ Φιλίππου
+G2542 · Καισάρεια
+G5376 · Φίλιππος

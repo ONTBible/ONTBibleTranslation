@@ -24,6 +24,6 @@ Der Freund eines Gefangenen zu sein, konnte gefährlich werden. Onēsiforos komm
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3683 · Ὀνησίφορος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ὀνησίφορος.

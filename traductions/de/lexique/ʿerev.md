@@ -60,3 +60,6 @@ Das Pessachlamm wird *bén hā-ʿařbāyim* geschlachtet, „*zwischen den beide
 ## Source
 
 6153 · עֶרֶב
+
+Nature : mot
+Thème : temps et nombres

@@ -23,6 +23,6 @@ Klēmēs ist der Einzige von diesen Gefährten, der genannt wird. Von den andere
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2815 · Κλήμης
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κλήμης.

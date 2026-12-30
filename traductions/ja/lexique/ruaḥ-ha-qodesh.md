@@ -59,3 +59,10 @@
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*、1903年、*řūaḥ*（ルーァʿㇵ）の項。師たちのもとでの*řūaḥ（ルーァʿㇵ） ha-qodèsh*という形を、**nəvīʾīm**（ネ˘ヴィーイーㇺ）の息という意味で挙げています。
 - [Kotobank、「精霊」の項](https://kotobank.jp/word/%E7%B2%BE%E9%9C%8A-79974)、『デジタル大辞泉』：あらゆる生物や無生物に宿り、さまざまな働きをするとされる存在。また、死者のたましい。
 - [長澤志穂「日本正教会訳聖書における「神」の漢語としての奥行き」](https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/e8d537bb-29d5-4649-9384-7cf017580492/content)、『アジア・キリスト教・多元性』14号、2016年、35-54ページ。「神゜」という字について。
+
+## Source
+
+7307 + 6944 · רוּחַ הַקֹּדֶשׁ
+
+Nature : mot
+Thème : Temple et offrande

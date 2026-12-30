@@ -40,6 +40,16 @@ Cuando la ciudad cae, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] la hace salir con 
 
 *Hebreos* 11:31 la cuenta entre los que se sostuvieron por la **ʾĕmūnāh**: no pereció con los demás, habiendo recibido a los espías con **shālōm**. *Santiago* 2:25 la cita por sus actos: recibió a los enviados y ==los hizo salir por otro camino==. Estos dos escriben Ῥαάβ, sin huella de la het.
 
+## En griego
+
+*ra-AB* — el acento va en *AB*.
+
+*ra-KHAB* — el acento va en *KHAB*.
+
+El griego tiene dos maneras de escribir este nombre: (*Rakhab* / Ῥαχάβ) en *Mateo*, (*Raab* / Ῥαάβ) en *Hebreos* y en *Santiago*. En la segunda, las dos *a* se tocan, allí donde el hebreo tenía su soplo.
+
+Las dos formas acaban en *b*. El hebreo escribe con la misma letra la *b* y la *v* del inglés *very*, y aquí suena *v*.
+
 ## Ver también
 
 La ciudad: [[Yeriḥo|Yəřīḥō]]. El que le perdona la vida: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Su hijo según *Mattithyāhū*: [[Boʿaz]].
@@ -52,9 +62,12 @@ No hay que confundirla con *řahav*, el monstruo de las aguas, con una he.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas רָחָב, «*ancho*», y רַהַב, «*tempestad, arrogancia*»: dos raíces diferentes.
 - [El Targum Jonathan de *Josué* 2:1](https://www.sefaria.org/Targum_Jonathan_on_Joshua.2.1), para la posadera.
 - ==El texto griego== de la edición SBL (2010). Ῥαχάβ en *Mateo* 1:5, Ῥαάβ en *Hebreos* 11:31 y *Santiago* 2:25.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 3 veces.
 
 ## Source
 
 7343 · רָחָב
+G4460 · Ῥαάβ
+G4477 · Ῥαχάβ
 
 El monstruo de las aguas es otra palabra, y los diccionarios lo numeran aparte (7294, y 7293 en *ʾIyyōv* y en *Isaías* 30:7): una he, no una het.

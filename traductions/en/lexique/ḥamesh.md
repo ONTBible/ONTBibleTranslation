@@ -52,3 +52,6 @@ When the number leans directly on what it counts, *ḥămishshāh* becomes *ḥ�
 ## Source
 
 2568 · חָמֵשׁ
+
+Nature : mot
+Thème : temps et nombres

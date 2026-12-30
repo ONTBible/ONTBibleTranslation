@@ -74,3 +74,6 @@ The desert itself is told with this word. **YHWH** led his people for forty year
 ## Source
 
 6031 b · עָנָה
+
+Nature : verbe
+Thème : mouvement et geste

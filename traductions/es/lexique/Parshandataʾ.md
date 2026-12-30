@@ -18,7 +18,7 @@
 
 Pařshandāthāʾ abre la lista de los diez hijos de [[Haman|Hāmān]] (*Ester* 9:7). Es quizá el mayor. El libro no lo dice.
 
-Su padre fue colgado meses antes, y su casa dada a la reina [[ʾEster|ʾÈstéř]] (*Ester* 8:1). Los hijos caen el trece de ʾĂdāř, el día que el propio [[Haman|Hāmān]] había elegido para destruir a los [[Yehudah|Yəhūdīm]]. El texto no cuenta si combatían.
+Su padre fue colgado meses antes, y su casa dada a la reina [[ʾEster|ʾÈstéř]] (*Ester* 8:1). Los hijos caen el trece de ʾĂdāř, el día que el propio [[Haman|Hāmān]] había elegido para destruir a los [[Ioudaioi|Yəhūdīm]]. El texto no cuenta si combatían.
 
 ## Ver también
 

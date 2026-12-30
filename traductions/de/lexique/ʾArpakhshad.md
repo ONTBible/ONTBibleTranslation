@@ -26,6 +26,12 @@ Die Völkertafel in Kapitel 10 hebt es nicht hervor. Sie nennt ihn wie die ander
 
 Lukas, der dieselbe Linie auf Griechisch zurückgeht, setzt einen Namen mehr zwischen ihn und [[Shelaḥ|Shèlaḥ]]: ==Kainam== (Lukas 3:36). Der hebräische Text der Genesis kennt ihn nicht.
 
+## Auf Griechisch
+
+*ar-fa-XAD* — betont wird *XAD*.
+
+*Lukas* 3:36 nennt ihn (*Arfaxad* / Ἀρφαξάδ). Das *p* des Hebräischen (*ʾAřpakhshad* / אַרְפַּכְשַׁד) wird zu einem *f*. In der Mitte folgen zwei Laute aufeinander, *kh* und *sh*. Das Griechische hat kein *sh*: Es schreibt einen einzigen Buchstaben, ξ, den man *ks* spricht. Eine Endung hängt es nicht an.
+
 ## Siehe auch
 
 Das Haus: [[Shem-fils-de-Noaḥ|Shém]], der Vater; die Brüder [[ʿÉlām]], [[ʾAssur|ʾAshshūř]], [[Loud|Lūd]], [[ʾĂřām]].
@@ -37,7 +43,9 @@ Seine Linie: [[Shèlaḥ]], sein Sohn, dann [[ʿÉvèř]], [[Pèlèg]], und bis 
 - ==Der hebräische Text== des Codex Leningradensis: Der Name steht dort neunmal, sechsmal in der Genesis und dreimal im ersten Buch der Chronik. Für Lukas 3:36 der griechische Text der SBL-Ausgabe.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort *ʾAřpakhshad*. Das Lexikon sieht darin den Namen eines Landes, nennt seine Bedeutung zweifelhaft und erörtert die beiden Vermutungen.
 - [Flavius Josephus, *Jüdische Altertümer*, Buch I, Kapitel 6](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_I), gelesen in der Übersetzung von William Whiston.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 775 · אַרְפַּכְשַׁד
+G742 · Ἀρφαξάδ

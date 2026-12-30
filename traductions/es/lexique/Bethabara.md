@@ -32,4 +32,4 @@ En el siglo IV, Eusebio escribe que se muestra el lugar, y que unos hermanos tod
 
 ## Source
 
-— · Βηθαβαρά
+G963 · Βηθανία

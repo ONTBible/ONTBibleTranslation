@@ -59,3 +59,6 @@ shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · yatsoʾ wa
 ## Source
 
 7725 · שׁוּב
+
+Nature : verbe
+Thème : mouvement et geste

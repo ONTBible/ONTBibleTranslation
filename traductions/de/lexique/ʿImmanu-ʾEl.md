@@ -29,6 +29,14 @@ Der Text nennt weder seinen Vater noch seine Mutter, und er erzählt seine Gebur
 
 Das Hebräische sagt *ʿalmāh*, eine junge Frau. Die griechische Übersetzung schreibt *parthenos*, eine Jungfrau. Sie ist es, die *Matthäus* anführt, wenn er die Geburt von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt, und er erklärt seinen Lesern den Namen: „*mit uns Gott*“ (*Matthäus* 1:23).
 
+## Auf Griechisch
+
+*ém-ma-nu-ÄL* — betont wird *ÄL*.
+
+*Matthäus* 1:23 schreibt ihn in einem einzigen Wort: (*Emmanouēl* / Ἐμμανουήλ). Das Hebräische hat zwei. Das *ʿ* und das *ʾ* werden nicht geschrieben, und das erste *i* ist zu *e* geworden.
+
+Das Griechische behält den Klang, nicht den Sinn. *Matthäus* übersetzt deshalb sofort: (*meth' hēmōn ho theos* / μεθ’ ἡμῶν ὁ θεός), „mit uns, Gott“.
+
 ## Siehe auch
 
 Der, der ihn ankündigt: [[Yeshaʿyahu|Yəshaʿyāhū]].
@@ -46,3 +54,4 @@ Der, der das Zeichen bekommt: [[ʾAḥaz|ʾĀḥāz]].
 ## Source
 
 6005 · עִמָּנוּ אֵל
+G1694 · Ἐμμανουήλ

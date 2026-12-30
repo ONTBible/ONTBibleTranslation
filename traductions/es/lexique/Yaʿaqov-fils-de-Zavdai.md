@@ -36,6 +36,14 @@ Para él, la frase se cumple pronto. Herodes Agripa «*hizo morir a espada a Ya�
 
 Su madre, en cambio, estaba entre las mujeres que miraban de lejos la muerte de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (Mateo 27:55-56).
 
+## En griego
+
+*i-A-ko-bos* — el acento va en *A*.
+
+Se llama (*Iakōbos* / Ἰάκωβος). El griego no tiene letra para la *ʿ*, y la *q* de *Yaʿăqov* se ha vuelto una *k*. La terminación *-os* permite declinar el nombre: *Iakōbon*, *Iakōbou*.
+
+El [[Yaʿaqov-fils-de-Yitsḥaq|patriarca]], en cambio, sigue siendo *Iakōb*, sin terminación. A la vista, el griego separa, pues, a dos hombres que llevan el mismo nombre hebreo.
+
 ## Ver también
 
 [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], su hermano. [[Kéfāʾ]], el tercero de los cercanos.
@@ -61,6 +69,7 @@ Otras cuatro personas lo llevan.
 ## Source
 
 — · יַעֲקֹב
+G2385 · Ἰάκωβος
 
 En un versículo hebreo, יַעֲקֹב designa al patriarca. Este hombre solo nos llega por el griego, Ἰάκωβος.
 

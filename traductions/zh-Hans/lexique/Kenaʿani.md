@@ -29,6 +29,14 @@
 
 这个词后来有了别的意思：==商人==。*箴言* 31:24 的那位妇人织腰带，卖“*给 kənaʿănī*（柯纳亚˘尼¯）”。海边的人做的买卖太多，他们的名字就成了一种行业的名称。
 
+## 在希腊文里
+
+*kha-na-NAI-os*——重音在 *NAI*。
+
+在希腊文里，[[Kenaʿan|Kənaʿan]]（柯纳亚恩）的居民是（*Khananaios* / Χαναναῖος）。*k* 变成了 *kh*，*ʿ* 不见了。词尾 *-aios* 是希腊文的：*Galilaios*，[[Galil|Gālīl]]（加¯利¯勒）人，词尾也是这个。
+
+*马太福音* 15:22 用的是阴性形式 *Khananaia*（Χαναναία），说的是一个来为女儿求助的女人。
+
 ## 另见
 
 那片土地：[[Kenaʿan|Kənaʿan]]（柯纳亚恩），和他的十一个儿子，从 [[Tsidon|Tsīdon]]（齐¯多恩）到 [[Ḥamati|Ḥămāthī]]（海˘玛¯锡¯）。
@@ -39,7 +47,9 @@
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个词在其中出现七十三次，“商人”也算在内。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 כְּנַעֲנִי 条：两个意思，居民和商人，以及各自的经文。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 3669 a · הַכְּנַעֲנִי
+G5478 · Χαναναῖος

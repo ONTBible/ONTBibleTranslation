@@ -37,6 +37,12 @@
 
 הוא מסיים במערה, עם בנותיו. הן חושבות שלא נשאר עוד גבר על הארץ, משקות אותו יין, ויולדות לו שני בנים: [[Moʾav|מואב]] ו[[Ben-ʿAmmi|בן־עמי]] (*בראשית* 19:30-38). שני עמים ייצאו מהם. ו־**YHWH** יאסור על [[Yisraʾel|ישראל]] לגעת בארצם, כי הוא נתן אותה "*לבני לוט*" (*דברים* 2:9 ו־2:19).
 
+## ביוונית
+
+הוגים *LOT*, בהברה אחת.
+
+הברית החדשה קוראת לו (*Lōt* / Λώτ). ליוונית יש אות לכל צליל של (*Lōt* / לוֹט), והיא אינה מוסיפה דבר בסוף. השם אינו משתנה אפוא לעולם, גם לא ב"*אשת לוט*" (*לוקס* 17:32). אבל הפועל *לוּט*, לעטוף, כבר אינו נשמע בו.
+
 ## ראו גם
 
 הבית: האב [[Hāřān|הרן]], הדוד [[ʾAvřāhām|אברהם]], האחיות [[Milkāh|מלכה]] ו[[Yiskāh|יסכה]], הבן [[Moʾav|מואב]].
@@ -49,7 +55,9 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערכים לוט ולוֹט: לעטוף, הצעיף, האיש.
 - [ג'ון סקינר, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, עמ' 236: שם סתום; עמ' 307: השער, מקום של פגישות ועניינים.
 - הערך ["Lot", *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lot): הסיפור צעד אחר צעד, ו"בני לוט", [[Moʾav|מואב]] ועמון.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 4.
 
 ## Source
 
 3876 · לוֹט
+G3091 · Λώτ

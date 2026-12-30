@@ -8,7 +8,7 @@ In his house, someone is lying ill and is going to die. *Luke* 7:2 says that it 
 
 ## Two ways of telling it
 
-In *Matthew*, the centurion himself comes to find [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and speaks to him. In *Luke*, he never meets him. He first sends elders of the [[Yehudah|Yəhūdīm]]. They plead for him: “*He deserves that you do this for him, for he loves our nation*” (*Luke* 7:4-5). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sets out. When he is very near the house, the centurion sends friends to stop him.
+In *Matthew*, the centurion himself comes to find [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and speaks to him. In *Luke*, he never meets him. He first sends elders of the [[Ioudaioi|Yəhūdīm]]. They plead for him: “*He deserves that you do this for him, for he loves our nation*” (*Luke* 7:4-5). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sets out. When he is very near the house, the centurion sends friends to stop him.
 
 They said: he deserves it. He sends word of the opposite.
 

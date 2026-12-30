@@ -38,6 +38,12 @@ Cuando le ofrecen reinar, a él y a sus hijos después de él, se niega en tres 
 
 Y al hijo que tiene de una concubina de [[Shekhem|Shəkhèm]], ==le da por **shém** [[ʾĂvīmèlèkh]]== — mi padre es **mèlèkh**. El hombre que se negó a reinar llama así a su hijo, y ese hijo querrá reinar. El texto pone las dos cosas a ocho versículos de distancia, y no dice nada de ello.
 
+## En griego
+
+*gue-de-ON* — el acento va en *ON*.
+
+La carta a los Hebreos lo llama (*Gedeōn* / Γεδεών), en una lista de nombres (*Hebreos* 11:32). La *i* de (*Gidʿōn* / גִּדְעוֹן) se ha vuelto *e*. El *ʿ* no tiene letra en griego: en su lugar se lee una segunda *e*. De esta forma viene «Gedeón» en español. En ella ya no se oye *gādaʿ*, «derribar».
+
 ## Ver también
 
 La señal: **gizzāh**. El hijo con **shém** de rey: [[ʾĂvīmèlèkh]]. Lo que derriba: [[Baʿal]] y la [[ʾĂshéřāh]].
@@ -49,7 +55,9 @@ La señal: **gizzāh**. El hijo con **shém** de rey: [[ʾĂvīmèlèkh]]. Lo qu
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí treinta y nueve veces, todas en *Jueces* 6 a 8.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada גדע: «*derribar, cortar*». La entrada del nombre no propone ningún sentido.
 - [Christopher Rollston, Yosef Garfinkel y otros, *The Jerubbaʿal Inscription from Khirbet al-Raʿi*](https://jjar.huji.ac.il/sites/default/files/jjar/files/rollston_et_al._2021_jjar_2_1-15.pdf), *Jerusalem Journal of Archaeology* 2, 2021, páginas 1 a 15: el cántaro, su fecha, y las dos explicaciones del nombre. Los autores escriben que no se puede reconocer en él al hombre del relato, a falta del nombre de su padre.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 1439 · גִּדְעוֹן
+G1066 · Γεδεών

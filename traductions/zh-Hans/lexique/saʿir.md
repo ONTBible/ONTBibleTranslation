@@ -90,4 +90,7 @@ saʿir · seʿirim · la-seʿirim · u-seʿirim · we-saʿir · we-la-seʿirim �
 
 8163 c · שָׂעִיר
 
+Nature : mot
+Thème : bêtes et plantes
+
 三个词写法一样，词典用一个字母把它们分开。8163 a：“多毛的”，说的是*创世记* 27:11 和 27:23 的那个人。8163 b：公山羊，53 处。8163 c，就是这一页的词：四处，指的是有人给他们献祭的，和在废墟里出没的那些。

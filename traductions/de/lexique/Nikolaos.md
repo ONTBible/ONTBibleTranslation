@@ -23,6 +23,6 @@ Ein Proselyt ist ein Mann, der bei den **gōyim** geboren ist, den anderen Völk
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3532 · Νικόλαος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Νικόλαος.

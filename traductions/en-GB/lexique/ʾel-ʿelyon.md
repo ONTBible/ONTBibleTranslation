@@ -22,7 +22,7 @@ The name is made of two simple words. **ʾÉl** means “god”, and it is also 
 
 He does not say that [[Malki-tsedeq|Malkī-Tsèdèq]] has the wrong god. He says that ==the one whom the other calls by this name, he himself calls **YHWH**==. The title stays, and the proper name says who is being spoken of.
 
-Some readers know a meeting like this from their own history. In Kenya, the first Kikuyu readers of the Bible wanted to say that Ngai, the God of their fathers, was the one the missionaries were speaking of; and the missionaries had taken their advice, and were using that name too. The two meetings are not the same. There, a book and the British Empire had arrived with the newcomers. Here, [[ʾAvram|ʾAvřām]] is the foreigner, and a **kohén** of the land blesses him.
+Some readers know a meeting like this from their own history. In Kenya, the first Kikuyu readers of the Bible wanted to say that Ngai, the God of their fathers, was the one the missionaries were speaking of; and the missionaries had taken their advice, and were using that name too. The two meetings are not the same. There, a book and an empire had arrived with the newcomers. Here, [[ʾAvram|ʾAvřām]] is the foreigner, and a **kohén** of the land blesses him.
 
 ## Where it comes back
 
@@ -30,7 +30,7 @@ The two words together appear only five times: four times in this scene, once in
 
 ## Why it stays in Hebrew
 
-“The Most High”, say English Bibles, and in church it has the sound of praise. In the scene, nobody is singing. It is ==a name that two men from two countries recognise==. The ONT keeps it in Hebrew so that you can hear them recognise it.
+“The Most High”, say English Bibles, and in church it has the sound of praise. In the scene, nobody is singing. It is ==a name that two men from two countries recognize==. The ONT keeps it in Hebrew so that you can hear them recognize it.
 
 ## How we know this
 
@@ -39,8 +39,10 @@ The two words together appear only five times: four times in this scene, once in
 - [Neal H. Walls, *El*, *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/el), 2005. For **ʾÉl** at Ugarit, and for the comparison between Karatepe and the blessing of Malkī-Tsèdèq.
 - [The Karatepe inscription, text and translation](https://deaps.osu.edu/text_objects/11466), in the database of Phoenician texts of Ohio State University.
 - [English versions of *Genesis* 14:19, side by side](https://biblehub.com/genesis/14-19.htm), for “Creator” and “Possessor”.
-- [John Lonsdale, “Kikuyu Christianities”](https://www.african.cam.ac.uk/sites/default/files/lonsdale.pdf), for the name Ngai among the first Kikuyu readers of the Bible, and for the British in Kenya.
+- [John Lonsdale, “Kikuyu Christianities”](https://www.african.cam.ac.uk/sites/default/files/lonsdale.pdf), for the name Ngai among the first Kikuyu readers of the Bible.
 
 ## Source
 
 410 + 5945 b · אֵל עֶלְיוֹן
+
+Nature : mot

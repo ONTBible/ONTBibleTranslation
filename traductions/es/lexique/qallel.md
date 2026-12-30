@@ -60,3 +60,6 @@ qillél
 ## Source
 
 7043 · קִלֵּל
+
+Nature : verbe
+Thème : vie et mort

@@ -24,6 +24,12 @@ The text counts his years, which it does not do for all his brothers: ==a hundre
 
 *Yōvəlīm* reads the scene at [[Shekhem|Shəkhèm]] differently: it is for their zeal that the descendants of Léwī are chosen to be **kohén** (*Jubilees* 30:18). In it Léwī dreams that he is made **kohén** (*Jubilees* 32:1), and [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], as he is dying, hands him his books and those of his fathers, to keep (*Jubilees* 45:16). Qumran has kept in Aramaic a text placed under his name, which the ONT puts among the *Nistāřōth*: the *Tsawwāʾath Léwī*.
 
+## In Greek
+
+*layoo-EE* — the stress is on *EE*.
+
+The letter to the Hebrews calls him (*Leui* / Λευί), in 7:5 and 7:9. The *w* of the Hebrew became a *u* in it. The name has no Greek ending: it has the same form in “*the sons of Léwī*” and when Léwī is the subject of the sentence. The link with *lāwāh*, “to attach oneself”, can no longer be heard.
+
 ## See also
 
 His house: [[Léʾāh]] his mother, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] his father; [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], his companion at [[Shekhem|Shəkhèm]]; his brothers [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] and [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
@@ -44,9 +50,11 @@ Two other people bear it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 64 times, and the tribe takes up more room there than the man. In Genesis 29:32-35, three verbs “she called” are feminine; the one for Léwī is masculine.
 - [*Book of Jubilees*, translation by R. H. Charles](https://www.pseudepigrapha.com/jubilees/30.htm), chapter 30; likewise chapters [32](https://www.pseudepigrapha.com/jubilees/32.htm) and [45](https://www.pseudepigrapha.com/jubilees/45.htm). There you can read of the choice of his descendants, his dream at [[Bet-ʾEl|Béth-ʾÉl]] and the gift of the books.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under לֵוִי. For them, the root and the meaning of the name remain doubtful: the link with “to attach oneself” is the one the verse gives. Others connect the name with that of Léʾāh, or with a South Arabian word for a priest.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 — · לֵוִי
+G3017 · Λευί
 
 The dictionaries place this name under the number 3878, that of Léwī, the tribe: the Hebrew text names the tribe there more often than the man from whom it takes its name.

@@ -45,6 +45,14 @@
 
 他作王十七年。*历代志下*用一句话评断他：他行了 **řaʿ**（喇鄂），“*因为他没有立定他的* **lév**（莱弗）*去寻求* **YHWH**”（*历代志下* 12:14）。他的名字也在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）祖先的名单里（*马太福音* 1:7）。
 
+## 在希腊文里
+
+*ro-bo-AM*——重音在 *AM*。
+
+*马太福音* 写作（*Roboam* / Ῥοβοάμ）。希伯来文有两个喉音是希腊文没有的，*ḥ* 和 *ʿ*：两个都不见了。*v* 是用字母 *b* 写的，前面的元音都变成了 *o*。
+
+末尾的 *-am* 还在，可是在希腊文里，它不再说“百姓”，*ʿam*。中文圣经里的“罗波安”，听起来就很像 *Roboam*。
+
 ## 另见
 
 父母：父亲 [[Shelomoh|Shəlomoh]]（舍罗摩°），母亲 [[Naʿamah-mere-de-Reḥavʿam|Naʿămāh]]（纳亚˘玛¯°）。
@@ -60,7 +68,9 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 50 次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 רְחַבְעָם 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 7346。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 7346 · רְחַבְעָם
+G4497 · Ῥοβοάμ

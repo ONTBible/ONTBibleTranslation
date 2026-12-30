@@ -43,6 +43,14 @@ Las *Crónicas* cuentan la batalla y no hacen ningún reproche. Cuentan también
 
 Lo entierran en la ciudad de [[Dawid|Dāwid]]. Su hijo [[ʾAsaʾ|ʾĀsāʾ]] le sucede, y el país queda tranquilo diez años. *Mateo* lo nombra entre los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 1:7).
 
+## En griego
+
+*a-bi-A* — el acento va en *A*.
+
+*Mateo* 1:7 lo llama (*Abia* / Ἀβιά). El hebreo es (*ʾĂviyyāh* / אֲבִיָּה). La *v* se vuelve *b*, y la *h* del final, que no se oye, desaparece. El griego no añade nada.
+
+En hebreo, el nombre dice «Yāh es mi padre». El griego ya no deja oírlo.
+
 ## Ver también
 
 Sus padres: [[Reḥavʿam|Řəḥavʿām]], su padre, y [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], su madre.
@@ -68,9 +76,11 @@ Otras seis personas lo llevan.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֲבִיָּה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 29.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 — · אֲבִיָּה
+G7 · Ἀβιά
 
 Varias personas llevan este nombre; el número 29 es el de todas ellas.

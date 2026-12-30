@@ -38,6 +38,12 @@ Cerca de un pozo, pregunta a unos pastores de dónde son. «*De Ḥāřān, noso
 
 La ciudad reaparece después en los **nəvīʾīm** y en los *Reyes*. Un rey de [[ʾAssur|ʾAshshūř]] presume de que sus padres la destruyeron (*2 Reyes* 19:12). Y sus mercaderes venden en [[Tsor|Tsoř]] (*Ezequiel* 27:23): el cruce sigue trabajando.
 
+## En griego
+
+*khar-RAN* — el acento va en *RAN*.
+
+*Hechos de los Apóstoles* 7:2 y 7:4 escriben (*Kharran* / Χαρράν). El griego no tiene la *ḥ*: aquí la escribe *kh*. Escribe también dos *r*, donde el hebreo solo muestra una; la palabra acadia *ḫarrānu*, «el camino», tiene dos. El nombre no ha recibido terminación griega.
+
 ## Ver también
 
 Los que se detienen en ella: [[Tèřaḥ]], que muere allí, [[ʾAvřām]], [[Sarai|Sāřay]] y [[Lōt]], que vuelven a partir.
@@ -51,7 +57,9 @@ De dónde venían: [[ʾŪř Kasdīm]]. Adónde iban: [[Kenaʿan|Kənaʿan]]. No 
 - [«Haran», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haran): el cruce, el templo de Sin desde la época de Mari, y los dos nombres que se escriben de forma distinta en hebreo.
 - [«Harran», *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Harran), 11.ª edición, 1911: la unión de los caminos, y el templo reedificado por varios reyes.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 238: Ḥāřān y Ur, las dos grandes ciudades de Sin.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 2771 a · חָרָן
+G5488 · Χαρράν

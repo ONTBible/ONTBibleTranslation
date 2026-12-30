@@ -53,3 +53,6 @@ Hier stehen im Hebräischen zwei verschiedene Verben. *Qallél*, das oft ebenfal
 ## Source
 
 779 · אָרוּר
+
+Nature : mot
+Thème : justice et faute

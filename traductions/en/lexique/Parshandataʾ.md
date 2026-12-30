@@ -18,7 +18,7 @@
 
 Pařshandāthāʾ opens the list of the ten sons of [[Haman|Hāmān]] (*Esther* 9:7). He may be the eldest. The book does not say.
 
-Their father was hanged months earlier, and his house given to Queen [[ʾEster|ʾÈstéř]] (*Esther* 8:1). The sons fall on the thirteenth of ʾĂdāř, the day that [[Haman|Hāmān]] himself had chosen for destroying the [[Yehudah|Yəhūdīm]]. The text does not tell whether they were fighting.
+Their father was hanged months earlier, and his house given to Queen [[ʾEster|ʾÈstéř]] (*Esther* 8:1). The sons fall on the thirteenth of ʾĂdāř, the day that [[Haman|Hāmān]] himself had chosen for destroying the [[Ioudaioi|Yəhūdīm]]. The text does not tell whether they were fighting.
 
 ## See also
 

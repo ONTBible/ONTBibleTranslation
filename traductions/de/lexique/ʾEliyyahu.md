@@ -45,6 +45,14 @@ Man lernt hier etwas über die **řūaḥ**. ==Sie gehört jemandem, sie kommt v
 
 Er ist nicht gestorben, man hat ihn aufsteigen sehen. Also wartet man auf ihn. Die letzten Worte der **nəvīʾīm** kündigen sein Kommen an, „*bevor der Tag von **YHWH** kommt*“ (*Maleachi* 3:23 (4:5)). Er wird den **lév** der Väter zu ihren Söhnen zurückführen und den **lév** der Söhne zu ihren Vätern.
 
+## Auf Griechisch
+
+*ä-LI-ass* — betont wird *LI*.
+
+Das Neue Testament nennt ihn (*Ēlias* / Ἠλίας). Den Anfang des Namens erkennt man wieder. Das Ende hat sich geändert: *-iyyāhū* ist zu *-ias* geworden, einer Endung, die das Griechische beugen kann. Man liest *Ēlias*, *Ēlian*, *Ēliou*, je nach dem Platz des Namens im Satz.
+
+Das Hebräische endete auf die Kurzform von **YHWH**. Im Griechischen hört man sie nicht mehr.
+
 ## Siehe auch
 
 **řūaḥ**, was von ihm auf [[ʾElishaʿ|ʾĔlīshāʿ]] übergeht. **ʾÉl** und **YHWH**, die in seinem Namen stehen. **nāvīʾ**, was er ist. Der [[Yařdén]], den er mit seinem Mantel öffnet. [[Yeriḥo|Yəřīḥō]], von wo aus man ihn fortgehen sieht.
@@ -53,7 +61,9 @@ Er ist nicht gestorben, man hat ihn aufsteigen sehen. Also wartet man auf ihn. D
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008, gelesen für alle angeführten Verse: *1. Könige* 17 bis 19, *2. Könige* 2, *Maleachi* 3 und *Deuteronomium* 21:17.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אֵלִיָּה, für die Bedeutung des Namens.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 29-mal.
 
 ## Source
 
 452 · אֵלִיָּהוּ
+G2243 · Ἠλίας

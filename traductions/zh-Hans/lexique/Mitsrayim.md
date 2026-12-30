@@ -32,6 +32,14 @@ Mitsřīm（米茨哩¯姆）自己把他们的国土叫作 *Kemet*，==黑色�
 
 前一章里已经预告：[[ʾAvřām]]（阿弗喇¯姆）的后代要在不属于自己的地上作外人，在那里被人==压弯==四百年（创世记 15:13）。到了《出埃及记》讲 Mitsřayim（米茨喇易姆）的苦役，用的还是这个动词（出埃及记 1:11）。==人怎样对待了那个 Mitsřīth（米茨哩¯思），Mitsřayim（米茨喇易姆）就要怎样对待他们。==
 
+## 在希腊文里
+
+*AI-güp-tos*——重音在 *AI*。
+
+新约没有照声音写这个名字。它用的是希腊人给这片土地的名字：（*Aiguptos* / Αἴγυπτος）。把 *Mitsřayim*（米茨喇易姆）和 *Aiguptos* 放在一起就看得出来：同一片土地，两个不同的名字。
+
+中文的“埃及”是从希腊文这个名字来的，不是从希伯来文那个来的。
+
 ## 另见
 
 他的家：父亲 [[Ḥām]]（海¯姆），兄弟 [[Koush|Kūsh]]（库¯什）和 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）。南边、河上游的那块地：[[Patrusim|Pathřusīm]]（帕思噜西¯姆）。
@@ -41,7 +49,9 @@ Mitsřīm（米茨哩¯姆）自己把他们的国土叫作 *Kemet*，==黑色�
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年，用于所有引用的经节。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מִצְרַיִם 条。书中列出亚述语和阿拉伯语的名称，也列出对词尾的两种解释：表示成双，或者是地名的词尾。
 - [Salima Ikram，*Ancient Egypt*](https://assets.cambridge.org/97805218/59073/excerpt/9780521859073_excerpt.pdf)，剑桥大学出版社，第 1 章，附栏“Egypt's Name”，讲 *Kemet* 和“两地”。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 25 次。
 
 ## Source
 
 4714 · מִצְרַיִם
+G125 · Αἴγυπτος

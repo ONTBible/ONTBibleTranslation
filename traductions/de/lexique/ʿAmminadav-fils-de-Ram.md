@@ -30,6 +30,12 @@ Er ist auch der Vorfahre eines **mèlèkh**. Das Buch *Rut* endet mit einer List
 
 ʿAmmīnādāv steht an vierter Stelle von zehn. Dieselbe Folge steht noch einmal in *1. Chronik* 2:10. Viel später wird sie in den beiden Listen der Vorfahren von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wieder aufgenommen (*Matthäus* 1:4, *Lukas* 3:33).
 
+## Auf Griechisch
+
+*a-mi-na-DAB* — betont wird *DAB*.
+
+*Matthäus* 1:4 und *Lukas* 3:33 schreiben beide (*Aminadab* / Ἀμιναδάβ). Für das *ʿ* am Anfang gibt es im Griechischen keinen Buchstaben: Es fällt weg. Das doppelte *m* ist einfach geworden, und das *v* am Ende ist zu *b* geworden. Das Griechische hat keine Endung angehängt.
+
 ## Siehe auch
 
 Das Haus: [[Ram-fils-de-Ḥetsron|Řām]], der Vater.
@@ -48,9 +54,11 @@ Zwei weitere Personen tragen ihn.
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort zehnmal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort עַמִּינָדָב.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 3-mal.
 
 ## Source
 
 — · עַמִּינָדָב
+G284 · Ἀμιναδάβ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5992 gehört ihnen allen.

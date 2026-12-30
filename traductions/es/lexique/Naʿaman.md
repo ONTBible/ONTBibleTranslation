@@ -31,6 +31,14 @@ Vuelve a ponerse ante el **nāvīʾ**: «Ahora sé que no hay **ʾĔlohīm** en 
 
 En las *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo nombra en [[Natsrat|Nātsəřath]]: en tiempos de [[ʾElishaʿ|ʾĔlīshāʿ]], muchos hombres de [[Yisraʾel|Yisřāʾél]] tenían la *tsāřaʿath*, ==y ninguno fue vuelto **tāhōř**, sino Naʿămān el arameo== (*Lucas* 4:27).
 
+## En griego
+
+*nai-MAN* — el acento va en *MAN*.
+
+*Lucas* lo llama (*Naiman* / Ναιμάν), «*Naiman* el sirio». El griego no tiene letra para la *ʿ*, el sonido apretado del medio del nombre. Ha caído, y allí donde el hebreo hace oír dos *a* a su alrededor, el griego escribe *ai*.
+
+El resto está ahí, sin terminación añadida.
+
 ## Ver también
 
 El que lo envía al río: [[ʾĔlīshāʿ]]. El que corre detrás de su carro, y a quien se le pega su *tsāřaʿath*: [[Géḥăzī]]. Su país: [[ʾĂřām]], y su capital [[Dammeseq|Dammèsèq]].
@@ -52,5 +60,6 @@ Otras tres personas lo llevan.
 ## Source
 
 — · נַעֲמָן
+G3497 · Ναιμάν
 
 Varias personas llevan este nombre; el número 5283 es el de todas ellas.

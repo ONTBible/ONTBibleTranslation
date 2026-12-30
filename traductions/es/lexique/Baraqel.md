@@ -47,4 +47,6 @@ Lo que es: uno de los **ʿīřīn**. Y los que nacieron de ellos: los **gibbaray
 
 — · ברקאל
 
+Langue : araméen
+
 El nombre es arameo. Se lee en los fragmentos de Qumrán, sin vocales (4Q203, y la lista de los jefes en el libro de Henoc arameo). No aparece en ningún libro del texto hebreo: por eso no tiene número.

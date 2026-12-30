@@ -31,6 +31,14 @@
 
 彼は九百六十二年生きます（*創世記* 5:20）。一覧の中で、彼より長く生きるのは一人だけ、孫の[[Metoushelaḥ|Məthūshèlaḥ]]（メ˘ス゚ーシェラ゚ʿㇵ）です。
 
+## ギリシア語で
+
+*i-A-ret* — *A*を強く発音します。
+
+*ルカ福音書*は先祖の一覧の中で(*Iaret* / Ἰάρετ)と書きます（3:37）。*Yèřèd*（イェレㇳ゙）の*y*は*i*に、終わりの*d*は*t*になりました。ギリシア語の語尾は加えられていません。
+
+ヘブライ語で響いていた「下る」という動詞は、もう聞こえません。
+
 ## あわせて読む
 
 家系：父[[Mahălalʾél]]（マハ˘ラ゚ㇽ゚エーㇽ゚）、息子[[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]（ʿハ˘ノーッㇹ）。
@@ -49,9 +57,11 @@
 - [*ヨベル書*、R. H. Charles訳](https://www.pseudepigrapha.com/jubilees/4.htm)、第4章15節。
 - [R. H. Charles, *The Book of Enoch*、第6章](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06)、6節。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、131ページ。この名を「下る」と結びつけ、上の二つの書を挙げています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · יֶרֶד
+G2391 · Ἰάρετ
 
 この名を持つ人は何人もいます。3382番は、その全員に共通の番号です。

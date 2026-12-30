@@ -27,6 +27,6 @@ Son: [[Timoteos|Timotheos]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2131 · Εὐνίκη
 
 This name comes to us only from the Greek of the New Testament: Εὐνίκη.

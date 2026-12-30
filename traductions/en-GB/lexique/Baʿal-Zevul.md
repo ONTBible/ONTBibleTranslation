@@ -42,6 +42,6 @@ The title alone: [[Baʿal]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G954 · Βεελζεβούλ
 
 The name comes to us only from the Greek of the *Bəsōřōth*, Βεελζεβούλ. Hebrew does carry *zəvul*, “dwelling”, but never the compound name: the Hebrew form is the most widely followed reading, not the only one.

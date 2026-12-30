@@ -59,3 +59,6 @@ With an ending, the ear can usually tell them apart: *ʾothō*, “him”, and *
 ## Source
 
 853 · אֵת
+
+Nature : mot
+Thème : petits mots

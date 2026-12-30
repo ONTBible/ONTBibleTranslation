@@ -36,6 +36,14 @@
 
 这座城今天叫纳布卢斯，来自希腊文 [[Neapolis|Neapolis]]（内˘娅波利斯），“新城”。
 
+## 在希腊文里
+
+*sü-KHÊM*——重音在 *KHÊM*。
+
+*使徒行传* 写作（*Sukhem* / Συχέμ）。希腊文没有 *sh* 这个音，就用了 *s*。中间的 *kh* 留下了。第一个元音在希伯来文里极短，到这里成了 *u*。
+
+在希伯来文里，这个名字也是“肩膀”这个词。在希腊文里，它只是一座城的名字了。
+
 ## 另见
 
 在这里停留过的人：[[ʾAvřāhām]]（阿弗喇¯哈¯姆）、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）。下一站：[[Bet-ʾEl|Béth-ʾÉl]]（贝思-埃勒）。所在的地方：[[Kenaʿan|Kənaʿan]]（柯纳亚恩）。
@@ -45,7 +53,9 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年，这里引用的每一节都查对过。这座城的名字在其中出现六十三次，另外还有几个人也叫这个名字。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见两个 שְׁכֶם 条：讲肩膀，讲山的肩膀，也讲纳布卢斯。
 - [*International Standard Bible Encyclopedia*，“Shechem”条](https://www.internationalstandardbible.com/S/shechem.html)，1939 年，关于两座山之间的那条通道。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 7927 · שְׁכֶם
+G4966 · Συχέμ

@@ -37,6 +37,6 @@ Elsewhere, the decision has been made: “*Tukhikos, I have sent him to [[Efesos
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5190 · Τυχικός
 
 This name comes to us only from the Greek of the New Testament: Τυχικός.

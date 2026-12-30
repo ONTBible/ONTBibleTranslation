@@ -21,6 +21,12 @@ Recuerda a dos hombres que habían arrastrado multitudes, y que luego murieron, 
 
 Más tarde, [[Shaʾul-de-Tarsos|Shāʾūl]] dice que fue criado en [[Yerushalayim|Yəřūshālayim]] e instruido «*a los pies de Gamlīʾél*» (*Hechos de los Apóstoles* 22:3). El alumno estaba sentado en el suelo, delante del maestro.
 
+## En griego
+
+*ga-ma-li-EL* — el acento va en *EL*.
+
+El nombre griego es (*Gamaliēl* / Γαμαλιήλ). Tiene una vocal más que el hebreo: una *a* se mete entre la *m* y la *l*. El *ʾ* de (*Gamlīʾél* / גַּמְלִיאֵל) ya no se escribe, y la *i* y la *ē* van seguidas. No hay terminación griega: la forma es la misma en *Hechos de los Apóstoles* 5:34 y 22:3.
+
 ## El mismo nombre
 
 Otra persona lo lleva.
@@ -36,5 +42,6 @@ Otra persona lo lleva.
 ## Source
 
 — · גַּמְלִיאֵל
+G1059 · Γαμαλιήλ
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Γαμαλιήλ. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

@@ -51,3 +51,10 @@
 - Marcus Jastrow，*A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*，1903 年，见 *řūaḥ*（噜¯娅合）条。他举出老师们使用的 *řūaḥ（噜¯娅合） ha-qodèsh*，意思是 **nəvīʾīm**（讷维¯以¯姆）的气息。
 - [汉典，“圣”条](https://www.zdic.net/hans/%E5%9C%A3)：人格最高尚、智慧最高超的人；最崇高的；称学问、技术有特高成就的，如棋圣。
 - [信望爱，中文圣经版本对照](https://bible.fhl.net/)：“圣灵”见和合本（1919 年）诗篇 51:11、以赛亚书 63:10-11；“分别为圣”见出埃及记 13:2。
+
+## Source
+
+7307 + 6944 · רוּחַ הַקֹּדֶשׁ
+
+Nature : mot
+Thème : Temple et offrande

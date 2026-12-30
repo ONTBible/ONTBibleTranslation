@@ -52,3 +52,10 @@ El versículo siguiente añade *wa-hăřīḥō*, una palabra en la que todavía
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas *qodèsh* («puesta aparte») y *řūaḥ*. Para Isaías 11:3, el léxico se inclina por el error de copista.
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, en la entrada *řūaḥ*. Da la forma *řūaḥ ha-qodèsh* en los maestros, con el sentido de soplo de los **nəvīʾīm**.
 - [La Biblia Reina-Valera de 1960](https://www.biblegateway.com/passage/?search=Salmos+51%3A11&version=RVR1960), leída en el salmo 51.
+
+## Source
+
+7307 + 6944 · רוּחַ הַקֹּדֶשׁ
+
+Nature : mot
+Thème : Temple et offrande

@@ -24,6 +24,12 @@ Der Text zählt seine Jahre, was er nicht bei allen seinen Brüdern tut: ==hunde
 
 *Yōvəlīm* liest die Szene von [[Shekhem|Shəkhèm]] anders: Wegen ihres Eifers werden die Nachkommen von Léwī ausgewählt, **kohén** zu sein (*Jubiläen* 30:18). Léwī träumt dort, dass man ihn als **kohén** einsetzt (*Jubiläen* 32:1), und der sterbende [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] übergibt ihm seine Bücher und die seiner Väter, damit er sie hütet (*Jubiläen* 45:16). Qumran hat auf Aramäisch einen Text bewahrt, der unter seinem Namen steht und den die ONT zu den *Nistāřōth* zählt: die *Tsawwāʾath Léwī*.
 
+## Auf Griechisch
+
+*léu-I* — betont wird *I*.
+
+Der Brief an die Hebräer nennt ihn (*Leui* / Λευί), in 7:5 und 7:9. Das *w* des Hebräischen ist dort zu einem *u* geworden. Der Name hat keine griechische Endung: Er hat dieselbe Form in „*die Söhne von Léwī*“ und dort, wo Léwī das Subjekt des Satzes ist. Die Verbindung mit *lāwāh*, „sich anschließen“, hört man nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Léʾāh]], die Mutter, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], der Vater; [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], der Gefährte in [[Shekhem|Shəkhèm]]; die Brüder [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] und [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
@@ -44,9 +50,11 @@ Zwei weitere Personen tragen ihn.
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort 64-mal, und der Stamm nimmt mehr Raum ein als der Mann. In Genesis 29:32-35 stehen drei Verben „sie nannte“ im Femininum; das von Léwī steht im Maskulinum.
 - [*Buch der Jubiläen*, Übersetzung von R. H. Charles](https://www.pseudepigrapha.com/jubilees/30.htm), Kapitel 30; ebenso die Kapitel [32](https://www.pseudepigrapha.com/jubilees/32.htm) und [45](https://www.pseudepigrapha.com/jubilees/45.htm). Dort liest man von der Erwählung seiner Nachkommen, von seinem Traum in [[Bet-ʾEl|Béth-ʾÉl]] und von der Gabe der Bücher.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort לֵוִי. Für sie bleiben Wurzel und Bedeutung des Namens zweifelhaft: Die Verbindung mit „sich anschließen“ ist die, die der Vers gibt. Andere bringen den Namen mit dem von Léʾāh zusammen oder mit einem südarabischen Wort für einen Priester.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 — · לֵוִי
+G3017 · Λευί
 
 Die Wörterbücher führen diesen Namen unter der Nummer 3878, der von Léwī, dem Stamm: Der hebräische Text nennt dort den Stamm öfter als den Mann, von dem er seinen Namen hat.

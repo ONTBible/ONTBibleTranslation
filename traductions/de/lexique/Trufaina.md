@@ -24,6 +24,6 @@ Sie wird zusammen mit [[Trufosa|Trufōsa]] genannt, deren Name vom selben Wort k
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5170 · Τρύφαινα
 
 Diesen Namen kennen wir nur aus dem Griechischen des Neuen Testaments: Τρύφαινα.

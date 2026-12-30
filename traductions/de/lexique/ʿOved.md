@@ -30,6 +30,16 @@ Die Erzählung hat darauf hingearbeitet, den **shém** eines Toten im Haus von [
 
 Vier andere Männer tragen diesen **shém**, alle in *Divřé ha-Yāmīm*: ein Nachkomme von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] (*1. Chronik* 2:37), ein Krieger von [[Dāwid]] (11:47), ein Torhüter des Hauses von **YHWH** (26:7) und der Vater eines Anführers von hundert Mann (*2. Chronik* 23:1).
 
+## Auf Griechisch
+
+*i-o-BÄD* — betont wird *BÄD*.
+
+*i-o-BÄL* — betont wird *BÄL*.
+
+Die beiden Listen schreiben ihn nicht gleich. *Matthäus* 1:5 sagt (*Iōbēd* / Ἰωβήδ), *Lukas* 3:32 sagt (*Iōbēl* / Ἰωβήλ), mit einem *l* am Ende.
+
+Das *ʿ* wird nicht geschrieben, und das *v* ist zu *b* geworden. Das *i* am Anfang steht nicht im Hebräischen. In diesen Formen hört man „der, der dient“ nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Boʿaz]] und [[Rut|Řūth]], [[Naʿomi|Noʿŏmī]], die ihn trägt, [[Yishai|Yishay]], sein Sohn, [[Dāwid]], sein Enkel.
@@ -52,5 +62,7 @@ Vier weitere Personen tragen ihn.
 ## Source
 
 — · עוֹבֵד
+G5601 · Ἰωβήδ
+G5601 · Ἰωβήλ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5744 gehört ihnen allen.

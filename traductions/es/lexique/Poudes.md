@@ -24,6 +24,6 @@ La carta termina una línea más adelante. De Poudēs solo se sabe, pues, esto: 
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4227 · Πούδης
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Πούδης.

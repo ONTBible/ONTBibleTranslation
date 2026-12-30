@@ -67,8 +67,11 @@
 
 ## Formes
 
-שָׁנָה · שָׁנִים · שְׁנַת · שְׁנֵי · אַרְבַּע מֵאוֹת שָׁנָה · בֶּן מֵאָה שָׁנָה · בַּת תִּשְׁעִים שָׁנָה · בֶּן שְׁמֹנִים שָׁנָה וְשֵׁשׁ שָׁנִים
+shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · ben-meʾah shanah · bat-tishʿim shanah · ben-shemonim shanah we-shesh shanim
 
 ## Source
 
 8141 · שָׁנָה
+
+Nature : mot
+Thème : temps et nombres

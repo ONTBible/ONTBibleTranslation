@@ -16,6 +16,14 @@ Wer war der Vater von [[Sheʾaltiʾel|Shəʾaltīʾél]]? *1. Chronik* 3:17 stel
 
 *Lukas* schreibt: „*von [[Sheʾaltiʾel|Shəʾaltīʾél]], von Néřī*“ (*Lukas* 3:27). Nach ihm läuft die Familie also nicht über die Könige von [[Yehudah|Yəhūdāh]]. Der Text erklärt diesen Unterschied nicht.
 
+## Auf Griechisch
+
+*nä-RI* — betont wird *RI*.
+
+In der Liste von *Lukas* heißt er (*Nēri* / Νηρί). Der Name ist kurz, und alle seine Laute gibt es auch im Griechischen: Er kommt ganz hinüber, mit seinem langen Vokal.
+
+Das Griechische hängt keine Endung an. Das kleine Wort *tou*, „des“, das davorsteht, verbindet den Sohn mit dem Vater.
+
 ## Siehe auch
 
 Das Haus: [[Malki-fils-d-Addi|Malkī]], der Vater.
@@ -30,5 +38,6 @@ Der Sohn: [[Sheʾaltiʾel|Shəʾaltīʾél]].
 ## Source
 
 — · נֵרִי
+G3518 · Νηρί
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Νηρί. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

@@ -39,6 +39,12 @@ Yōthām（ヨーサ゚ーㇺ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）�
 
 彼の生きている間に、三人の**nəvīʾīm**（ネ˘ヴィーイーㇺ）が語ります。[[Yeshaʿyahu|Yəshaʿyāhū]]（イェ˘シャʿァヤーフー）、[[Hosheaʿ|Hōshéaʿ]]（ホーシェーァʿ）、[[Mikhah|Mīkhāh]]（ミーッハー）です。そして彼の名は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の先祖の一覧に載っています（*マタイ福音書* 1:9）。
 
+## ギリシア語で
+
+*i-o-a-THAM* — *THAM*を強く発音します。
+
+(*Yōthām* / יוֹתָם)（ヨーサ゚ーㇺ）を、*マタイ福音書* 1:9は(*Iōatham* / Ἰωαθάμ)と書きます。*y*は*i*になり、*th*は残り、ギリシア語は語尾を加えません。けれども、真ん中に*a*が一つ増えています。ヘブライ語が二つの音節で言うところを、ギリシア語は四つの音節で言います。
+
 ## あわせて読む
 
 両親：父[[ʿUzziyyahu|ʿUzziyyāhū]]（ʿウッズィッヤーフー）、母[[Yerushaʾ|Yəřūshāʾ]]（イェ˘ルーシャーʾ）。
@@ -57,9 +63,11 @@ Yōthām（ヨーサ゚ーㇺ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）�
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は19回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יוֹתָםの項。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 — · יוֹתָם
+G2488 · Ἰωαθάμ
 
 この名を持つ人は何人もいます。3147番は、その全員に共通の番号です。

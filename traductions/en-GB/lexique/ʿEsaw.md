@@ -40,6 +40,14 @@ The two brothers will bury their father together (*Genesis* 35:29).
 
 Much later, [[Malʾākhī]] takes up the pair of brothers again: “*I loved [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], and ʿÉsāw, I hated him*” (*Malachi* 1:2-3). The two verbs are those that *Genesis* 29:30-31 uses for ==the preferred wife and the other one==: they express a choice within a house, and the text does not comment on them further. *Romans* 9:13 quotes the verse, and *Hebrews* 12:16-17 recalls the birthright sold for a dish.
 
+## In Greek
+
+*eh-SAHOO* — the stress is on *SAHOO*.
+
+The New Testament calls him (*Ēsau* / Ἠσαῦ). The *ʿ* at the beginning has dropped out, for lack of a letter to write it. The *w* at the end has become the vowel *u*.
+
+The name has no Greek ending, and it never changes: it has the same form when his father blesses him (*Hebrews* 11:20) and when he sells his birthright (*Hebrews* 12:16).
+
 ## See also
 
 His house: [[Yitsḥāq]] his father, [[Řivqāh]] his mother, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] his brother; [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] his son, [[ʿĂmāléq]] his grandson.
@@ -56,3 +64,4 @@ What his portrait named: [[ʾĔdōm]], the red; [[Séʿīř]], the hairy.
 ## Source
 
 6215 · עֵשָׂו
+G2269 · Ἠσαῦ

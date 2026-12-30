@@ -25,6 +25,16 @@
 
 *马太福音* 1:3-4 用这份名单介绍 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的家族。*路加福音* 3:33 也用了，只是从儿子往父亲倒着数。希腊文里，这个名字在*马太福音*中成了 Aram。在*路加福音*中，各种希腊文版本的写法不完全相同。
 
+## 在希腊文里
+
+*a-RAM*——重音在 *RAM*。
+
+*ar-NI*——重音在 *NI*。
+
+这个名字有两种写法。*马太福音* 1:3-4 写作（*Aram* / Ἀράμ）：希伯来文的音都在，前面多了一个 *a*。
+
+在我们所读的希腊文本里，*路加福音* 3:33 写作（*Arni* / Ἀρνί），离希伯来文更远：*m* 不见了，名字以 *n* 加 *i* 收尾。可是在两份名单里，他的位置是一样的：他是 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）的儿子。
+
 ## 另见
 
 家人：父亲 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）。
@@ -46,9 +56,11 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 רָם 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 7410。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Source
 
 — · רָם
+G689 · Ἀράμ
 
 叫这个名字的不止一个人；编号 7410 是他们共用的。

@@ -55,8 +55,11 @@
 
 ## Formes
 
-טוֹב וָרָע
+tov wa-raʿ · Tov wa-raʿ
 
 ## Source
 
 2896 b + 7451 b · טוֹב וָרָע
+
+Nature : mot
+Thème : taille et qualité

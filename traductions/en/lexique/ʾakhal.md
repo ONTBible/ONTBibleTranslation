@@ -52,3 +52,6 @@ Eating also seals a peace. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] and [[Lavan|
 ## Source
 
 398 · אָכַל
+
+Nature : verbe
+Thème : nourriture

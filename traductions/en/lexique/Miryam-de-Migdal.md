@@ -35,6 +35,18 @@ In *John*, she is ==the first to see him==, and the first sent to tell the other
 
 ==The text does not say what a later tradition attributed to her.== In Rome, about the year 591, a homily of Pope Gregory merged her with the nameless sinner of *Luke* 7:36-50 and with [[Miryam-de-Beit-Anyah|Miřyām]], and the West read her that way for almost fourteen centuries. That is where the repentant prostitute of the paintings comes from. The texts themselves give each woman her name, her place and her scene.
 
+## In Greek
+
+*mahg-dah-leh-NEH* — the stress is on *NEH*.
+
+*mah-REE-ah* — the stress is on *REE*.
+
+*mah-ree-AHM* — the stress is on *AHM*.
+
+Her name is written (*Maria* / Μαρία) or (*Mariam* / Μαριάμ); only the second form keeps the final *m* of the Hebrew. *Matthew* uses both: *Maria* in 27:56, *Mariam* in 27:61.
+
+She is also called (*Magdalēnē* / Μαγδαληνή), “the one from Migdāl”. The *i* of *Migdāl* became *a* in it, and the ending *-ēnē* ties her to this place. Our “Magdalene” comes from there.
+
 ## See also
 
 The same **shém**, borne by others: [[Miryam-sœur-de-Mosheh|Miřyām, sister of Moshèh]], the first; [[Miryam-mère-de-Yeshuaʿ|Miřyām, mother of Yéshūaʿ]]; [[Miryam-de-Beit-Anyah|Miřyām of Béth-ʿAnyāh]].
@@ -62,5 +74,8 @@ Seven other people bear it.
 ## Source
 
 — · מִרְיָם
+G3094 · Μαγδαληνή
+G3137 · Μαρία
+G3137 · Μαριάμ
 
 Hebrew knows this name through the sister of Moshèh (4813). The Miřyām of Migdal does not appear in any Hebrew verse: she comes to us only from the Greek, Μαρία or Μαριάμ. It is the same name.

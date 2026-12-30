@@ -6,7 +6,7 @@
 
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *ü*: a sound English does not have: say *ee*, and round your lips as if for *oo*.
-- *s*: always as in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 
 ## The **Shém**
 
@@ -25,6 +25,6 @@ The same sentence goes on with [[Persis]], a third woman, greeted for the same r
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5173 · Τρυφῶσα
 
 This name comes to us only from the Greek of the New Testament: Τρυφῶσα.

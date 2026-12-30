@@ -50,3 +50,10 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערכים קֹדֶשׁ ("הבדלה") ו־רוּחַ. על ישעיהו 11:3 המילון נוטה לחשוב שזו טעות של מעתיק.
 - מרכוס יסטרוב, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, בערך רוּחַ. הוא מביא את הצורה *רוח הקודש* אצל חכמים, במובן של הרוח שמדברת ב־**nəvīʾīm**.
 - [תלמוד בבלי, סנהדרין יא ע"א](https://www.sefaria.org/Sanhedrin_11a), על רוח הקודש שנסתלקה מישראל אחרי הנביאים האחרונים.
+
+## Source
+
+7307 + 6944 · רוּחַ הַקֹּדֶשׁ
+
+Nature : mot
+Thème : Temple et offrande

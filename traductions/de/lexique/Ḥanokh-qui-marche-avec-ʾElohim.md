@@ -47,6 +47,14 @@ Acht Verse weiter oben spricht derselbe Brief von den **malʾākhīm**, „*die 
 
 Ein Brief der *Bəřīth Ḥădāshāh* nimmt also ein Wort aus diesem Buch als echte Prophezeiung auf. ==Es ist nur ein einziger Brief, und er reicht aus, um zu zeigen, dass der Name Ḥănōkh Gewicht hatte.==
 
+## Auf Griechisch
+
+*hé-NOCH* — betont wird *NOCH*.
+
+*Lukas* 3:37, *Hebräer* 11:5 und *Judas* 1:14 schreiben alle (*Henōkh* / Ἑνώχ). Der hebräische Name beginnt und endet mit zwei verschiedenen Buchstaben, *ḥ* und *kh*. Das Griechische hält sie auseinander: ein Hauch, *h*, am Anfang, und ein *kh* am Ende.
+
+Eine Endung hat es nicht angehängt. Daher kommt unser Name „Henoch“.
+
 ## Siehe auch
 
 Derselbe **shém**, von einem anderen getragen: [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], der Sohn von [[Qayin]], dessen Vater einer Stadt diesen Namen gibt.
@@ -70,9 +78,11 @@ Drei weitere Personen tragen ihn.
 - [R. H. Charles, *The Book of Enoch*](https://www.gutenberg.org/ebooks/77935), 1917. Das Gericht, das der Judasbrief anführt, steht in 1:9, die Wächter, die den Himmel verlassen haben, in 12:4 und 15:3, wo Ḥănōkh „*Schreiber der Gerechtigkeit*“ genannt wird.
 - [*Book of Giants*, Übersetzung der Fragmente aus Qumran](https://www.datapacrat.com/Art/LBHOST/lbks/dsea/012.htm), für den Schreiber, den Flug von Mahaway und die zweite Tafel (4Q530 und 4Q203).
 - [*Encyclopaedia Judaica*, „Ethiopic Book of Enoch“](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-ethiopic-book): Die in Qumran gefundenen Fragmente des Buches sind alle auf Aramäisch.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 3-mal.
 
 ## Source
 
 — · חֲנוֹךְ
+G1802 · Ἑνώχ
 
 Die Wörterbücher geben diesem Namen eine einzige Nummer, 2585, und in der *Genesis* tragen vier Männer diesen Namen. Die Nummer gehört ihnen allen.

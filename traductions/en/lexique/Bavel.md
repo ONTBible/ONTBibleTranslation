@@ -26,6 +26,14 @@ It becomes ==the name of the empire that deports==. Its king takes [[Yehudah|Yə
 
 The **nəvīʾīm** then announce what rises against it: [[Madai|Māday]] (Isaiah 13:17), then [[ʾĂřāřāt]] and [[ʾAshkenaz|ʾAshkənaz]] (Jeremiah 51:27). And Jeremiah takes up again the old image of the tower: “*even if Bāvèl went up to the* **shāmayim** […], *devastators would come to it from me*” (51:53).
 
+## In Greek
+
+*bah-bü-LOHN* — the stress is on *LOHN*.
+
+Greek says (*Babulōn* / Βαβυλών). Its two *b*'s stand for the same Hebrew letter: in (*Bāvèl* / בָּבֶל), you hear it first as *b*, then as *v*. The ending *-ōn* is not in the Hebrew. It lets the name change with the sentence: *Babulōnos*, “of Babylon” (*Matthew* 1:11).
+
+Our “Babylon” comes from this form. You no longer hear *bālal*, “to scramble”, in it.
+
 ## See also
 
 Who founds it: [[Nimřod]], in [[Shinʿāř]] — with [[ʾÈřèkh]] and [[ʾAkkad]].
@@ -40,7 +48,9 @@ What its **shém** touches: the *bālal* and the **shém** that men make for the
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under *Bāvèl* and *bālal*, “to mix, to confuse”.
 - [*Babel*, in the *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Babel), 11th edition, 1911, volume 3, page 91: “gate of the god” in the singular, and the play with *bālal*.
 - [*Babylon, City of*, in the *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/babylon-city). The article explains that *Bāb-ili* is probably already a rereading of an older name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 12 times.
 
 ## Source
 
 894 · בָּבֶל
+G897 · Βαβυλών

@@ -44,6 +44,14 @@ Pařʿoh（パㇽʿオ）は、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセー
 
 のちに、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）に別の**mèlèkh**（メレ゚ッㇸ）が立ちます。「[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）*を知らなかった*」王です（*出エジプト記* 1:8）。
 
+## ギリシア語で
+
+*fa-ra-O* — *O*を強く発音します。
+
+*使徒言行録*では、(*Faraō* / Φαραώ)と呼ばれています。ヘブライ語の*p*は*f*になりました。ギリシア語では書けない*ʿ*（ʿァ）は落ちて、その場所に*a*があります。
+
+この語の形は、文の中でも変わりません。ギリシア語はこれを人の名のように扱い、称号を横に添えます。「エジプトの王*Faraō*」です（*使徒言行録* 7:10）。
+
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
@@ -63,9 +71,11 @@ Pařʿoh（パㇽʿオ）は、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセー
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、פַּרְעֹהの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、6547番。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 この名を持つ人は何人もいます。6547番は、その全員に共通の番号です。

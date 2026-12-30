@@ -81,6 +81,14 @@
 
 この名は、[[Mitsřayim]]（ミツライィㇺ）の一つの石碑に現れます。[[Pařʿoh]]（パㇽʿオ）のメルエンプタハの、紀元前1208年頃のものです。そこでは、==国ではなく民を表すしるし==をつけて書かれています。紀元前9世紀には、[[Mōʾāv]]（モーアーヴ）の**mèlèkh**（メレ゚ッㇸ）である[[Meshaʿ-roi-de-Moʾav|Méshaʿ]]（メーシャʿァ）の石碑が、Yisřāʾél（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）である[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（ʿオㇺリー）の名を挙げています。
 
+## ギリシア語で
+
+*is-ra-EL* — *EL*を強く発音します。
+
+新約聖書は(*Israēl* / Ἰσραήλ)と書きます。初めの*yi*は、ただの*i*になりました。alefは書かれず、*a*と*ē*（エー′）がそのまま続きます。この名には語尾がなく、形はけっして変わりません。
+
+この民の人は(*Israēlitēs* / Ἰσραηλίτης)といいます。こちらの語は、文の中の働きによって終わりの形が変わります。
+
 ## あわせて読む
 
 この人：[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）。これは彼の二つ目の名です。夜の場所：[[Peniʾel|Pənīʾél]]（ペ˘ニーエーㇽ゚）と[[Peniʾel|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。名の場所：[[Bet-ʾEl|Béth-ʾÉl]]（ベーㇲ゚＝エーㇽ゚）と[[Shekhem|Shəkhèm]]（シェ˘ッヘㇺ）。
@@ -96,9 +104,11 @@
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、同じ項：*創世記* 32:29 (32:28)に基づいて「彼は**ʾÉl**（エーㇽ゚）と組み合う」。ですから二つの辞典は、動詞の主語が同じではありません。
 - [アレクサンドリアのフィロン、*De Abrahamo*、57](https://www.earlychristianwritings.com/yonge/book22.html)、Yongeの英訳：「イスラエル」とは「*神を見る者*」という意味だ、と述べています。
 - [「Merneptah Stele」](https://en.wikipedia.org/wiki/Merneptah_Stele)と[「Mesha Stele」](https://en.wikipedia.org/wiki/Mesha_Stele)、*Wikipedia*：1208年頃のメルエンプタハの石碑と、民を表すしるし。ルーヴルにあるMéshaʿ（メーシャʿァ）の石碑と、「*Yisřāʾél（イィㇲラーエーㇽ゚）の王ʿOmřī*（ʿオㇺリー）」。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は77回出てきます。
 
 ## Source
 
 3478 · יִשְׂרָאֵל
+G2474 · Ἰσραήλ
 
 *エズラ記*のアラム語も同じように書き、独自の番号3479がついています。

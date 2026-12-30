@@ -20,6 +20,16 @@ Bař-Yéshūaʿ es un Yəhūdī que vive en [[Pafos]], en la isla de [[Kupros]].
 
 Cuando el gobernador quiere oír a [[Barnabas]] y a [[Shaʾul-de-Tarsos|Shāʾūl]], él hace todo lo posible por apartarlo de ello. [[Shaʾul-de-Tarsos|Shāʾūl]] clava los ojos en él y le anuncia que estará ciego por un tiempo. ==La oscuridad cae sobre él, y busca una mano que lo guíe== (*Hechos de los Apóstoles* 13:11).
 
+## En griego
+
+*ba-ri-e-SUS* — el acento va en *SUS*.
+
+*e-LÜ-mas* — el acento va en *LÜ*.
+
+*Hechos de los Apóstoles* 13:6 escribe su nombre *Bariēsou* (Βαριησοῦ), una forma de (*Bariēsous* / Βαριησοῦς). La *sh* de *Yéshūaʿ* se vuelve *s*, y la *ʿ* final desaparece.
+
+Dos versículos más adelante, se llama (*Elumas* / Ἐλύμας). El texto dice que su nombre «*se traduce así*», sin explicar cómo. Los dos nombres no se parecen.
+
 ## Cómo lo sabemos
 
 - ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
@@ -28,5 +38,9 @@ Cuando el gobernador quiere oír a [[Barnabas]] y a [[Shaʾul-de-Tarsos|Shāʾū
 ## Source
 
 — · בַּר־יֵשׁוּעַ
+G919 · Βαριησοῦς
+G1681 · Ἐλύμας
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Βαριησοῦς. Las letras hebreas que se dan aquí escriben el nombre arameo que está detrás.
+Langue : araméen
+
+Las letras hebreas que se dan aquí escriben el nombre arameo que está detrás.

@@ -24,6 +24,14 @@
 
 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を建て直すとき、彼らの一人[[Geshem|Gèshèm]]（ゲシェㇺ）は、[[Sanvallat|Sanvallat]]（サンヴァッラ゚ㇳ）や[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（トーヴィッヤー）といっしょに彼をあざ笑います（*ネヘミヤ記* 2:19）。城壁は高くなり、怒りも高まります（*ネヘミヤ記* 4:1 (4:7)）。
 
+## ギリシア語で
+
+*a-ra-BI-a* — *BI*を強く発音します。
+
+ギリシア語には語が二つあります。人々を言うのは(*Araps* / Ἄραψ)、複数形は*Arabes*です。彼らは*使徒言行録* 2:11の群衆の中にいます。国を言うのは(*Arabia* / Ἀραβία)です。[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）はそこへ出かけ（*ガラテヤ書* 1:17）、[[Sinai|Sīnay]]（スィーナィ）の山もそこにあるとしています（*ガラテヤ書* 4:25）。
+
+初めの*ʿ*（ʿァ）は書かれません。ヘブライ語で*v*のところは、*Arabes*と*Arabia*では*b*です。単数形の*Araps*では、この*b*が終わりの*s*ととけ合って、*ps*と書かれます。
+
 ## あわせて読む
 
 名の挙がる人：[[Geshem|Gèshèm]]（ゲシェㇺ）。雄羊を受け取る王：[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）。
@@ -33,7 +41,9 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この語は9回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עֲרָבִיの項「草原に住む者」と、עַרְבִיの項「アラブ人」。
 - [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/arabia.html)、*Arabia*の項：ヘブライ語でこの語がまず指すのは人々、とりわけ遊牧の民であって、国ではありません。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 6163 · עַרְבִי
+G688 · Ἀραβία

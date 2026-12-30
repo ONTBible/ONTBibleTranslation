@@ -23,6 +23,6 @@ Ihr Wort breitet sich aus wie eine fressende Wunde, sagt er, und es bringt Mensc
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5372 · Φίλητος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Φίλητος.

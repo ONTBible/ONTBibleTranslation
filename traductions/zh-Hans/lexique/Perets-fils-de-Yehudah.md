@@ -35,6 +35,14 @@ Pèřèts（派咧茨）有两个儿子，[[Ḥetsron-fils-de-Perets|Ḥètsřō
 
 *马太福音* 1:3 和 *路加福音* 3:33 也把 Pèřèts（派咧茨）列在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的祖先里。
 
+## 在希腊文里
+
+*fa-RÊS*——重音在 *RÊS*。
+
+*马太福音* 和 *路加福音* 叫他（*Fares* / Φαρές）。*p* 变成了 *f*。希腊文没有字母可以写 *ts* 这个音，就只写一个 *s*。第一个 *è* 变成了 *a*。
+
+所以末尾的 *s* 是名字里原有的字母，不是加上去的词尾。他出生时的那个“缺口”，却听不出来了。
+
 ## 另见
 
 父母：父亲 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°），母亲 [[Tamar-belle-fille-de-Yehudah|Tāmāř]]（塔¯玛¯尔）。
@@ -48,7 +56,9 @@ Pèřèts（派咧茨）有两个儿子，[[Ḥetsron-fils-de-Perets|Ḥètsřō
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现十六次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 פֶּרֶץ 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 6557。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Source
 
 6557 · פֶּרֶץ
+G5329 · Φαρές

@@ -23,6 +23,6 @@ Sein Vater liegt im Bett, mit Fieber und krankem Bauch. [[Shaʾul-de-Tarsos|Shā
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4196 · Πόπλιος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Πόπλιος.

@@ -25,6 +25,12 @@ He is filled with **Řūaḥ ha-Qodèsh**, and he speaks as the **nəvīʾīm** 
 
 *Zəkhařyāh*, **YHWH** remembers. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], his wife, ==my **ʾÉl** is an oath==. ==Both names are in the sentence.== [[Loukas|Lūqās]] writes in Greek and does not point it out; it is the Hebrew behind the names that lets the ONT hear it.
 
+## In Greek
+
+*zah-khah-REE-ahs* — the stress is on *REE*.
+
+With (*Zakharias* / Ζαχαρίας), Greek keeps the *z*, the *kh* and the *r* of the Hebrew. Only the ending changes: *-yāh* becomes *-ias*, which changes with the sentence. When the envoy speaks to him, the *s* goes away, *Zakharia* (*Luke* 1:13): this is the form for calling someone.
+
 ## See also
 
 His son: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. His wife: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ, mother of Yōḥānān]], who bears the name of [[ʾAharon|ʾAhăřon]]'s wife, [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ, daughter of ʿAmmīnādāv]]. The one who speaks to him in the *hékhāl*: [[Gavřīʾél]]. The relative who comes to their home: [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
@@ -62,5 +68,6 @@ The same **shém**, borne by others: [[Zekharyah-le-naviʾ|Zəkhařyāh, the nā
 ## Source
 
 — · זְכַרְיָה
+G2197 · Ζαχαρίας
 
 Dictionaries list this name under the number `2148 a`, that of Zəkhařyāh, the nāvīʾ. The father of Yōḥānān appears in no Hebrew verse: he comes to us only from the Greek, Ζαχαρίας.

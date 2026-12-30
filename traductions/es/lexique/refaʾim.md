@@ -69,4 +69,7 @@ Los antiguos maestros hicieron de todos ellos un solo pueblo con siete nombres, 
 
 7496 + 7497 b · רְפָאִים
 
+Nature : mot
+Thème : Temple et offrande
+
 Los diccionarios dan dos números a esta palabra, según lo que designa. 7496: las sombras de los muertos, ocho veces (*Salmos* 88:11 (88:10); *Isaías* 14:9, 26:14 y 26:19; *Proverbios* 2:18, 9:18 y 21:16; *Job* 26:5). 7497 b: el pueblo antiguo, diecinueve veces (*Génesis* 14:5 y 15:20, luego sobre todo *Deuteronomio*, *Josué*, *Samuel* y *Crónicas*).

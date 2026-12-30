@@ -35,6 +35,14 @@ The ONT keeps the sentence open, as in Hebrew. It only notes that this call is t
 
 Very little. At ninety years old, he fathers [[Qénān]], then sons and daughters. He lives nine hundred and five years (*Genesis* 5:9-11).
 
+## In Greek
+
+*ay-NOHS* — the stress is on *NOHS*.
+
+*Luke* 3:38 writes it (*Enōs* / Ἐνώς). Greek does not have the sound *sh*: it uses an *s* instead. The vowels stay close, and nothing is added at the end.
+
+In Hebrew, this name is also a word, “the human being”. In Greek, it is only a name in a list.
+
 ## See also
 
 His house: [[Shet|Shéth]] his father, [[Qénān]] his son.
@@ -48,7 +56,9 @@ The neighboring word: **ʾĀdām**.
 - [The Septuagint, Greek text of the Brenton edition](https://ebible.org/grcbrent/GEN04.htm), *Genesis* 4:26.
 - [*Book of Jubilees*, translation by R. H. Charles](https://www.pseudepigrapha.com/jubilees/4.htm), chapter 4, verse 12.
 - [*Bereshit Rabbah*, 23, 6](https://www.sefaria.org/Bereshit_Rabbah.23.6), for the other reading of the verse, with [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 126 to 127, who judges it contrary to the grammar.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 583 · אֱנוֹשׁ
+G1800 · Ἐνώς

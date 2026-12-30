@@ -22,7 +22,7 @@ La estancia se alarga. [[Festos|Fēstos]] le habla de un prisionero incómodo, [
 
 Agrippas y [[Bernike|Bernikē]] entran en la sala con gran pompa, en medio de los oficiales y los notables. Traen a [[Shaʾul-de-Tarsos|Shāʾūl]], que lleva cadenas. El gobernador presenta el asunto, pero es el rey quien da la palabra: «*Se te permite hablar en tu favor*» (*Hechos de los Apóstoles* 26:1).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] extiende la mano y empieza. Se declara feliz de explicarse ante Agrippas, porque este conoce bien las costumbres de los [[Yehudah|Yəhūdīm]] y sus debates (*Hechos de los Apóstoles* 26:3). Le cuenta su vida. Persiguió a los discípulos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Luego, en el camino de [[Dammeseq|Dammèsèq]], en pleno mediodía, una luz más fuerte que el sol lo derribó a tierra. Varias veces se detiene para dirigirse a él: «*rey Agrippas*».
+[[Shaʾul-de-Tarsos|Shāʾūl]] extiende la mano y empieza. Se declara feliz de explicarse ante Agrippas, porque este conoce bien las costumbres de los [[Ioudaioi|Yəhūdīm]] y sus debates (*Hechos de los Apóstoles* 26:3). Le cuenta su vida. Persiguió a los discípulos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Luego, en el camino de [[Dammeseq|Dammèsèq]], en pleno mediodía, una luz más fuerte que el sol lo derribó a tierra. Varias veces se detiene para dirigirse a él: «*rey Agrippas*».
 
 ## Una pregunta a la que el rey no responde
 
@@ -42,6 +42,6 @@ El rey se levanta, y todos con él. Aparte, se dicen que ese hombre no ha hecho 
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G67 · Ἀγρίππας
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀγρίππας.

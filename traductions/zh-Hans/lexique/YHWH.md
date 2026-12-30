@@ -150,3 +150,5 @@ la-YHWH · ba-YHWH · wa-YHWH · me-YHWH · ka-YHWH · u-me-YHWH · u-va-YHWH ·
 ## Source
 
 3068 · יְהוָה
+
+Nature : mot

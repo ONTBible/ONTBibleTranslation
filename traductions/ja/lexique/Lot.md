@@ -37,6 +37,12 @@ Lōt（ロ゚ーㇳ）は目を上げます。[[Yařdén]]（ヤㇽデーン）�
 
 彼の最後の住まいは洞穴で、娘たちといっしょです。娘たちは、地上にはもう男がいないと思いこみ、彼を酔わせ、彼によって二人の息子をもうけます。[[Moʾav|Mōʾāv]]（モーアーヴ）と[[Ben-ʿAmmi|Bèn-ʿAmmī]]（ベン＝ʿアㇺミー）です（*創世記* 19:30-38）。そこから二つの民が出ます。そして**YHWH**は、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）にその地に手を出すことを禁じます。「*Lōt（ロ゚ーㇳ）の子らに*」与えたからです（*申命記* 2:9と2:19）。
 
+## ギリシア語で
+
+*LOT* — 一音節です。
+
+新約聖書は、彼を(*Lōt* / Λώτ)（ロ゚ーㇳ）と呼びます。(*Lōt* / לוֹט)（ロ゚ーㇳ）のどの音にもギリシア語の文字があり、終わりには何も足されません。ですから、この名は決して形を変えません。「*Lōt（ロ゚ーㇳ）の妻*」（*ルカ福音書* 17:32）と言うときも同じです。けれども、*lūt*、「包む」という動詞は、もう聞こえません。
+
 ## あわせて読む
 
 家：父[[Hāřān]]（ハーラーン）、おじ[[ʾAvřāhām]]（アヴラーハーㇺ）、姉妹[[Milkāh]]（ミㇽ゚カー）と[[Yiskāh]]（イィㇲカー）、息子[[Moʾav|Mōʾāv]]（モーアーヴ）。
@@ -49,7 +55,9 @@ Lōt（ロ゚ーㇳ）は目を上げます。[[Yařdén]]（ヤㇽデーン）�
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、לוטとלוֹטの項：包む、おおい、人物。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、236ページ：はっきりしない名。307ページ：集まりと取り引きの場所である門。
 - [「Lot」、*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lot)：一歩ずつたどった物語と、「Lōt（ロ゚ーㇳ）の子ら」である[[Moʾav|Mōʾāv]]（モーアーヴ）とʿAmmōn（ʿアㇺモーン）。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は4回出てきます。
 
 ## Source
 
 3876 · לוֹט
+G3091 · Λώτ

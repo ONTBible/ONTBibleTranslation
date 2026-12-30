@@ -34,6 +34,12 @@ Put the two ends side by side: ==the family of the promise comes out of the land
 
 On the return from exile, a prayer recalls once more that **YHWH** brought [[ʾAvram|ʾAvřām]] out of [[ʾŪř Kasdīm]] (*Nehemiah* 9:7). It does not say that the people too are coming back from there. The corpus does not comment on this symmetry. It is content to use the same word at both ends, and to let the one who reads everything hear it. ==That is its way==: when the text is silent, the silence is the message.
 
+## In Greek
+
+*khahl-DAHY-ohs* — the stress is on *DAHY*.
+
+The New Testament names them only once, when [[ʾAvraham|ʾAvřāhām]] leaves “*the land of the Kasdīm*” (*Acts of the Apostles* 7:4). The Greek writes *Khaldaiōn* (Χαλδαίων), from (*Khaldaios* / Χαλδαῖος). It has an *l* where (*Kasdīm* / כַּשְׂדִּים) has an *s*. The ending *-īm*, which marks the plural in Hebrew, has given way to a Greek ending.
+
 ## See also
 
 The city and the departure: [[ʾŪř Kasdīm]], from which the house of [[Tèřaḥ]] comes out — [[ʾAvřām]], [[Sarai|Sāřay]], [[Lōt]], and [[Hāřān]], who dies there before the journey.
@@ -47,7 +53,9 @@ The other name given too early: [[ʿĂmāléqīm]], by the same device of the na
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it in 80 verses, 46 of them in *Jeremiah*.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כַּשְׂדִּים. They explain the Assyrian *Kaldu* by an older *Kašdu*, and mention Kèsèd as an ancestor who was perhaps only supposed.
 - [Muhammad Dandamayev, “Chaldeans”, *Encyclopædia Iranica*](https://web.archive.org/web/20241209014158/https://www.iranicaonline.org/articles/chaldeans-kaldu-west-semitic-tribes), volume V, 1991, p. 353-354. He gives the first mention at the beginning of the 9th century BCE, the revolt of Nabopolassar in 626 BCE, and the meaning “astrologers” in the Greek and Latin authors.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 3778 · כַּשְׂדִּים
+G5466 · Χαλδαῖος

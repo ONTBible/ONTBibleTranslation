@@ -53,3 +53,6 @@
 ## Source
 
 3671 · כָּנָף
+
+Nature : mot
+Thème : corps

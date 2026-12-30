@@ -49,3 +49,5 @@ El pozo toma el nombre de [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay Řoʾī]], «
 ## Source
 
 410 + 7210 · אֵל רֳאִי
+
+Nature : mot

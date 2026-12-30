@@ -25,6 +25,6 @@ The name comes back in a second letter, with [[Filetos|Filētos]]. Both of them 
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5211 · Ὑμέναιος
 
 This name comes to us only from the Greek of the New Testament: Ὑμεναῖος.

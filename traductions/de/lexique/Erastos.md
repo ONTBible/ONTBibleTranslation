@@ -30,6 +30,6 @@ Ist es in diesen drei Stellen ein einziger Mann? Der aus der *Apostelgeschichte*
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2037 · Ἔραστος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Ἔραστος.

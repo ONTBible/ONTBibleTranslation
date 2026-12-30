@@ -14,7 +14,7 @@
 
 Yōséf is rich. He comes from [[Harimathaia]], a town of [[Yehudah|Yəhūdāh]], and he sits on the council, in [[Yerushalayim|Yəřūshālayim]]. This council handed [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] over to the governor. He did not agree. *Luke* calls him good and **tsaddīq**, an upright man (*Luke* 23:50-51).
 
-*John* adds that he was a disciple of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], “*but in secret, for fear of the [[Yehudah|Yəhūdīm]]*” (*John* 19:38).
+*John* adds that he was a disciple of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], “*but in secret, for fear of the [[Ioudaioi|Yəhūdīm]]*” (*John* 19:38).
 
 ## He dares
 
@@ -25,6 +25,12 @@ Yōséf is rich. He comes from [[Harimathaia]], a town of [[Yehudah|Yəhūdāh]]
 Yōséf buys a linen cloth and wraps the body in it. [[Naqdimon|Nikodēmos]] brings myrrh and aloes (*John* 19:39). They lay him in a tomb cut into the rock, where no one had yet been placed.
 
 *Matthew* adds that it was Yōséf's own new tomb. He rolls a large stone in front of the entrance, “*and he went away*” (*Matthew* 27:60). Some women watched where the body was laid.
+
+## In Greek
+
+*ee-oh-SEHF* — the stress is on *SEHF*.
+
+Greek writes (*Iōsēf* / Ἰωσήφ) and adds nothing at the end. So the name keeps the same form everywhere. When the body is handed over “to Yōséf” (*Mark* 15:45), only the little word placed in front, *tō*, “to the”, says that he receives it.
 
 ## The same name
 
@@ -49,5 +55,6 @@ Nine other people bear it.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
-The New Testament is in Greek and writes this name only this way: Ἰωσήφ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

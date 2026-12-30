@@ -60,3 +60,6 @@ Y el niño nace «*al* mōʿéd *del que* **ʾĔlohīm** *le había hablado*» (
 ## Source
 
 4150 · מוֹעֵד
+
+Nature : mot
+Thème : temps et nombres

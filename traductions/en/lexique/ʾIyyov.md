@@ -40,6 +40,14 @@ Everything he has is taken from him: the herds, the servants, the sons, then his
 
 The Septuagint adds a note at the end of the book. It says that he was first called [[Yovav|Iōbab]], that he was descended from [[ʿÉsāw]], and that he was king in [[ʾĔdōm]]. The Hebrew does not have it.
 
+## In Greek
+
+*ee-OHB* — the stress is on *OHB*.
+
+*James* 5:11 calls him (*Iōb* / Ἰώβ). The name has grown shorter: *iyy* is now only an *i*. The *v* at the end has become *b*, and Greek has added nothing after it.
+
+Our “Job” comes from this form. In it you no longer see the four letters that the Hebrew shares with *ʾōyév*, “the enemy”.
+
 ## See also
 
 His country: [[ʿOuts|ʿŪts]].
@@ -54,7 +62,9 @@ What his book touches: **ha-sātān**, **yiřʾāh**, **tsədāqāh**.
 - [*Encyclopaedia Judaica*, under “Job”](https://encyclopedia.com/philosophy-and-religion/bible/old-testament/job): the two etymologies, and the tablets where the name is written.
 - ==The Septuagint==, the ancient Greek translation: the note that follows [Job 42:17](https://ebible.org/grcbrent/JOB42.htm).
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אִיּוֹב: the meaning of the name is said to be unknown.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 347 · אִיּוֹב
+G2492 · Ἰώβ

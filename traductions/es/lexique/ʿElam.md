@@ -29,6 +29,14 @@ Luego viene el oráculo de *Jeremías* 49:34-39. En él, **YHWH** rompe «*el ar
 
 La última imagen es tranquila. [[Daniyyeʾl|Dāniyyéʾl]] se ve en [[Shushan|Shūshan]], «*la ciudadela que está en el país de Elam*», al borde de un río (*Daniel* 8:2). [[Shushan|Shūshan]] es Susa.
 
+## En griego
+
+*e-la-MI-tes* — el acento va en *MI*.
+
+El Nuevo Testamento no nombra el país, sino a su gente: (*Elamitai* / Ἐλαμῖται), «los de Elam». Están en la multitud de *Hechos de los Apóstoles* 2:9, al lado de los partos y los medos.
+
+La *ʿ* del comienzo no tiene letra en griego. El resto del nombre está entero, y el griego le añade *-itai*, «los habitantes de».
+
 ## Ver también
 
 Su casa: [[Shem-fils-de-Noaḥ|Shém]], su padre; sus hermanos [[ʾAssur|ʾAshshūř]], [[ʾAřpakhshad]], [[Loud|Lūd]], [[ʾĂřām]].
@@ -51,7 +59,9 @@ Otras cinco personas lo llevan.
 - [«Elam», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/elam): el nombre elamita y el nombre mesopotámico, Susa, la historia del país, y su lengua, que no entra en ninguna familia conocida.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עֵילָם: el asirio *Elamtu*, y los usos del nombre.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, páginas 204-205: un pueblo de otra lengua, colocado con [[Shem-fils-de-Noaḥ|Shém]] por una razón de geografía o de política.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 5867 a · עֵילָם
+G1639 · Ἐλαμίτης

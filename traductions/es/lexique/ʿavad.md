@@ -53,3 +53,6 @@ A la orilla del mar, el pueblo tiene miedo y lo dice sin rodeos: «*déjanos, qu
 ## Source
 
 5647 · עָבַד
+
+Nature : verbe
+Thème : métiers et commerce

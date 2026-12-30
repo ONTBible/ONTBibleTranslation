@@ -26,6 +26,14 @@ Səřūg（セ˘ルーㇰ゙）は三十年生き、[[Naḥor-fils-de-Serug|Nā�
 
 ここで*創世記* 5章の一覧を読み返してみてください。ほとんどの人の後に、同じ文が落ちてきます。「*そして彼は死んだ*」。こちらの一覧では、[[Shem-fils-de-Noaḥ|Shém]]（シェーㇺ）から[[Naḥor-fils-de-Serug|Nāḥōř]]（ナーʿホーㇽ）まで、==その文が消えています==。戻って来るのは、章の終わりの[[Tèřaḥ]]（テラʿㇵ）のときだけです（*創世記* 11:32）。なぜなのか、本文は語っていません。ただ、誰かに向かって進んで行くのです。
 
+## ギリシア語で
+
+*se-RUKH* — *RUKH*を強く発音します。
+
+*ルカ福音書*は(*Seroukh* / Σερούχ)と書きます。変わったのは終わりです。ヘブライ語の*g*のところに、ギリシア語は*kh*を置きました。ほかはヘブライ語にほぼそのまま従い、ギリシア語の*ou*（ウー′）が*ū*を写しています。
+
+名に語尾はつきません。*ルカ福音書*の一覧でまわりに並ぶ古い名にも、語尾のないものがいくつもあります。
+
 ## あわせて読む
 
 彼の系図：父[[Reʿu|Řəʿū]]（レ˘ʿウー）、息子[[Naḥor-fils-de-Serug|Nāḥōř]]（ナーʿホーㇽ）、それから[[Tèřaḥ]]（テラʿㇵ）と[[ʾAvřām]]（アヴラーㇺ）。
@@ -38,7 +46,9 @@ Səřūg（セ˘ルーㇰ゙）は三十年生き、[[Naḥor-fils-de-Serug|Nā�
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שׂרגの項：絡み合う、ぶどうのつる、若い枝と受けとられる名。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、232ページ：カルケミシュと[[Ḥāřān]]（ʿハーラーン）の間の町Sarugと、アッシリアの人口調査の*Sarugi*。
 - [「Haran」、*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haran)：[[Ḥāřān]]（ʿハーラーン）の西およそ50キロメートルの*Sarugi*と、一族の名と土地の名の比較。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 8286 · שְׂרוּג
+G4562 · Σερούχ

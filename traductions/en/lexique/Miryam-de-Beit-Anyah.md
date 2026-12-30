@@ -37,6 +37,16 @@ Six days before the Pèsaḥ, in [[Beit-Anyah|Béth-ʿAnyāh]], a meal is given 
 
 Most Latin authors saw only one woman where there are three: she herself, the unnamed woman who anoints the feet of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in [[Galil|Gālīl]] (*Luke* 7:36-50), and [[Miryam-de-Migdal|Miřyām of Migdāl]]. The Greek authors, on the other hand, tell them apart. ==Nowhere does the text make them one==: it gives each her place and her scene.
 
+## In Greek
+
+*mah-ree-AHM* — the stress is on *AHM*.
+
+*mah-REE-ah* — the stress is on *REE*.
+
+Her name has two forms: (*Mariam* / Μαριάμ) and (*Maria* / Μαρία). The first keeps the final *m* of the Hebrew. The second loses it and ends in *-a*, which lets the ending change with the sentence.
+
+*Luke* writes *Mariam*. *John* goes from one to the other in two verses: *Marias*, “of Maria” (*John* 11:1), then *Mariam* (*John* 11:2).
+
 ## See also
 
 The same **shém**, borne by others: [[Miryam-sœur-de-Mosheh|Miřyām, sister of Moshèh]], the first; [[Miryam-mère-de-Yeshuaʿ|Miřyām, mother of Yéshūaʿ]]; [[Miryam-de-Migdal|Miřyām of Migdāl]].
@@ -64,5 +74,7 @@ Seven other people bear it.
 ## Source
 
 — · מִרְיָם
+G3137 · Μαριάμ
+G3137 · Μαρία
 
 In the Hebrew text, this name has the number 4813, and there it refers to the sister of Moshèh. This Miřyām does not appear in any Hebrew verse: she comes to us only from the Greek, Μαριάμ. It is the same name.

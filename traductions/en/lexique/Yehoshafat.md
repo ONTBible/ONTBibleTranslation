@@ -35,6 +35,14 @@ The **řūaḥ** of **YHWH** comes on a man of [[Lewi|Léwī]], [[Yaḥăzīʾé
 
 *Joel* 4:2 and 4:12 (3:2 and 3:12) name ==the valley of Yəhōshāfāt==, where **YHWH** will gather all the **gōyim**: “==there I will sit to judge==”. The text plays on the verb of the name. Two explanations hold together. The valley may bear the king's name, because of the victory of *2 Chronicles* 20. Or else the name is a sign, ==the valley where **YHWH** judges==, chosen for what is to happen there. *Joel* does not speak of the king, and does not say where this valley is.
 
+## In Greek
+
+*ee-oh-sah-FAHT* — the stress is on *FAHT*.
+
+*Matthew* writes (*Iōsafat* / Ἰωσαφάτ). The beginning, *Yəhō-*, has tightened into *Iō-*: Greek does not write an *h* in the middle of a word. The *sh* has become an *s*. There is no Greek ending.
+
+*Yəhō-* carried the name of **YHWH**. In Greek, it is no longer heard.
+
 ## See also
 
 His house: [[ʾĀsāʾ]] his father, [[Yoram-fils-de-Yehoshafat|Yōřām]] his son, [[ʿAtalyah|ʿĂthalyāh]] his daughter-in-law, [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] his grandson. His ally: [[ʾAḥʾāv]]. Those who speak to him on behalf of **YHWH**: [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], [[Yaḥăzīʾél]], [[ʾĔlīshāʿ]].
@@ -51,9 +59,11 @@ Three other people bear it.
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it eighty-four times, forty-one of them in *2 Chronicles* and twenty-five in *1 Kings*.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יְהוֹשָׁפָט: “**YHWH** has judged”, the list of those who bear the name, and the valley, which they hold to be “a symbolic name”.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 — · יְהוֹשָׁפָט
+G2498 · Ἰωσαφάτ
 
 Several people bear this name; the number 3092 belongs to all of them.

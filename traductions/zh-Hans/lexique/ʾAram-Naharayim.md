@@ -30,6 +30,12 @@
 
 还有，[[ʿAmmon|ʿAmmōn]]（亚姆摩¯恩）的王 [[Ḥanun-fils-de-Naḥash|Ḥānūn]]（海¯努¯恩）和 [[Dawid|Dāwid]]（达¯威德）翻脸以后，拿出一千他连得银子，送到那里，送到 [[Maʿakhah-royaume-arameen|Maʿăkhāh]]（玛亚˘桦¯°）和 [[Tsovah|Tsōvāh]]（措¯瓦¯°），去雇战车和骑兵（*历代志上* 19:6）。
 
+## 在希腊文里
+
+*mê-so-po-ta-MI-a*——重音在 *MI*。
+
+希腊文给了这个地方一个自己的名字：（*Mesopotamia* / Μεσοποταμία）。里面有 *mesos*（梅˘索斯），“在中间”，和 *potamos*（波塔摩斯），“河”：两河之间的地方。希伯来文（*ʾĂřam Nahăřayim* / אֲרַם נַהֲרַיִם）（阿˘喇姆·纳哈˘喇易姆）也说到河，而且说是两条。不过它先说出 [[ʾAram|ʾĂřām]]（阿˘喇¯姆），希腊文却没有提。
+
 ## 另见
 
 民族：[[ʾAram|ʾĂřām]]（阿˘喇¯姆）。从那里一去不回的女子：[[Rivqah|Řivqāh]]（哩弗喀¯°）。从那里请来的人：[[Bilʿam|Bilʿām]]（比勒亚¯姆）。
@@ -39,7 +45,9 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现五次：*创世记* 24:10，*申命记* 23:5，*士师记* 3:8，*诗篇* 60:2（在标题里），*历代志上* 19:6。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אֲרַם נַהֲרַיִם 条，提出是幼发拉底河和哈布尔河。
 - [OpenBible.info](https://www.openbible.info/geo/ancient/a43f60f/mesopotamia)，汇集了各种地图集和词典：这个地区放在北方，离两河入海的海湾很远。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 763 · אֲרַם נַהֲרַיִם
+G3318 · Μεσοποταμία

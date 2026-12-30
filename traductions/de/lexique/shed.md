@@ -76,4 +76,7 @@ shed · shedim · la-shedim · Shed
 
 7700 · שֵׁד
 
+Nature : mot
+Thème : Temple et offrande
+
 Der hebräische Text verwendet nur die Mehrzahl, zweimal, in der Form *la-shédīm*. Die Einzahl שֵׁד ist die Form des Wörterbuchs. Kein Vers schreibt sie.

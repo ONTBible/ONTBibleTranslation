@@ -25,6 +25,6 @@ Did they bring this letter? Did they go back with the answer? It is possible, bu
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5415 · Φορτουνᾶτος
 
 This name comes to us only from the Greek of the New Testament: Φορτουνᾶτος.

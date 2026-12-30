@@ -55,3 +55,6 @@
 ## Source
 
 5647 · עָבַד
+
+Nature : verbe
+Thème : métiers et commerce

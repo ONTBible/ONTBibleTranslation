@@ -38,6 +38,14 @@ Und viel später, in der *Bəřīth Ḥădāshāh*, tragen die Versammlung in de
 
 Ein Berg, dann ein Zelt. Das Ziel aber war schon genannt worden: „*Ich werde mitten unter den Söhnen von [[Yisraʾel|Yisřāʾél]] wohnen*“ (*Exodus* 29:45). ==Der Gipfel war nicht das Ende des Weges.==
 
+## Auf Griechisch
+
+*ssi-NA* — betont wird *NA*.
+
+Das Neue Testament schreibt (*Sina* / Σινᾶ). Das *s* und das *n* von *Sīnay* sind geblieben. Das *y* am Ende ist weggefallen.
+
+Der Name hat keine griechische Endung bekommen. Er behält dieselbe Form in der *Apostelgeschichte* (7:30 und 38) und in *Galater* (4:24-25).
+
 ## Siehe auch
 
 [[Moshèh]], der dort hinaufsteigt. **qāhāl**, für das, was dieser Tag aus dem Volk gemacht hat. **kāvōd**, für das, was auf dem Berg lastet. [[Séʿīř]], der andere Berg, von dem her man **YHWH** kommen sieht.
@@ -57,3 +65,4 @@ Sīnay
 ## Source
 
 5514 · סִינַי
+G4614 · Σινᾶ

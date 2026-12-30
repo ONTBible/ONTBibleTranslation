@@ -36,6 +36,12 @@ Three times, [[Bilʿam|Bilʿām]] endows instead of striking. Bālāq flies into
 
 In *Micah* 6:5, we read: “*my people, remember what Bālāq, the **mèlèkh** of [[Moʾav|Mōʾāv]], had resolved, and what [[Bilʿam|Bilʿām]] answered him*”. The verb, *yāʿats*, is that of the **ʿétsāh**, the settled plan. And *Revelation* 2:14 remembers the teaching of [[Bilʿam|Bilʿām]], “*who taught Bālāq to throw a stumbling block before the sons of [[Yisraʾel|Yisřāʾél]]*”.
 
+## In Greek
+
+*bah-LAHK* — the stress is on *LAHK*.
+
+The New Testament calls him (*Balak* / Βαλάκ), only once, in *Revelation* 2:14. Greek has no letter for the *q* of (*Bālāq* / בָּלָק), made at the back of the mouth: it writes a *k*. It adds no ending. So the name keeps its two syllables, and [[Bilʿam|Bilʿām]] is named in the same verse.
+
 ## See also
 
 The one he pays: [[Bilʿām]]. Those he wants to have defeated: [[Yisřāʾél]]. His country: [[Mōʾāv]].
@@ -49,7 +55,9 @@ The shared summit: [[Nevo|Nəvō]].
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 43 times: forty in *Numbers* 22 to 24, then once each in *Joshua* 24:9, *Judges* 11:25 and *Micah* 6:5. The verb *bālaq* appears in it only twice, in *Isaiah* 24:1 and in *Nahum* 2:11.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בָּלָק: “the devastator”, after this verb.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/balak), 2nd ed., 2007, in the article “Balak”. He is the first **mèlèkh** of Mōʾāv whose name is known, and no explanation of this name is judged satisfactory there.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 1111 · בָּלָק
+G904 · Βαλάκ

@@ -41,6 +41,8 @@ Schließlich schreibt [[Kefaʾ|Kéfāʾ]] einen Brief „*durch Silouanos, den t
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4609 · Σίλας
+G4609 · Σιλᾶς
+G4610 · Σιλουανός
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Σίλας.

@@ -4,7 +4,7 @@
 
 *i-A-son* — el acento va en *A*.
 
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
 ## El **Shém**
@@ -13,7 +13,7 @@
 
 ## La multitud a su puerta
 
-Iasōn vive en [[Thessalonike|Thessalonikē]]. Aloja a [[Shaʾul-de-Tarsos|Shāʾūl]] y a [[Silas]], venidos a anunciar que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] es el Ungido. Varios los siguen. Unos [[Yehudah|Yəhūdīm]] de la ciudad están celosos. Juntan a unos hombres que andan sin hacer nada por la plaza, forman una banda y se lanzan sobre la casa de Iasōn (*Hechos de los Apóstoles* 17:5).
+Iasōn vive en [[Thessalonike|Thessalonikē]]. Aloja a [[Shaʾul-de-Tarsos|Shāʾūl]] y a [[Silas]], venidos a anunciar que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] es el Ungido. Varios los siguen. Unos [[Ioudaioi|Yəhūdīm]] de la ciudad están celosos. Juntan a unos hombres que andan sin hacer nada por la plaza, forman una banda y se lanzan sobre la casa de Iasōn (*Hechos de los Apóstoles* 17:5).
 
 Los dos hombres no están allí. ==Así que arrastran a Iasōn en su lugar, con algunos hermanos, ante los jefes de la ciudad.== «*Esa gente que ha puesto el mundo patas arriba está aquí también*», gritan, e Iasōn los ha recibido (*Hechos de los Apóstoles* 17:6-7). Los acusan de actuar contra los decretos de César, diciendo que hay otro rey, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
@@ -30,6 +30,6 @@ Un Iasōn saluda a los discípulos de [[Rome|Rōmē]] al final de una carta de [
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2394 · Ἰάσων
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἰάσων.

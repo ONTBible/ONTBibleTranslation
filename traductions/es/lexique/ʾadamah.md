@@ -56,3 +56,6 @@ Los traductores griegos hicieron como el español: casi siempre escribieron una 
 ## Source
 
 127 · אֲדָמָה
+
+Nature : mot
+Thème : terre et ciel

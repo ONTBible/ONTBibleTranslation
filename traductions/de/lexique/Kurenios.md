@@ -25,6 +25,6 @@ Auch die *Apostelgeschichte* erinnert an „*die Tage der Eintragung*“: Ein ge
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2958 · Κυρήνιος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κυρήνιος.

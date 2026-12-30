@@ -23,6 +23,6 @@ Nikanōr is the fourth, between [[Prokhoros]] and [[Timon|Timōn]] (*Acts of the
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3527 · Νικάνωρ
 
 This name comes to us only from the Greek of the New Testament: Νικάνωρ.

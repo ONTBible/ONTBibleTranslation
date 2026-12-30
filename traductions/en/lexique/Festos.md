@@ -18,7 +18,7 @@ Three days after his arrival in the country, he goes up to [[Yerushalayim|Yəř�
 
 ## “You will go before the emperor”
 
-The trial opens the very day after his return. The charges are serious, and none is proven. Fēstos then wants to please the [[Yehudah|Yəhūdīm]]. He asks [[Shaʾul-de-Tarsos|Shāʾūl]]: “*Do you want to go up to [[Yerushalayim|Yəřūshālayim]] and be judged there on this before me?*” (*Acts of the Apostles* 25:9).
+The trial opens the very day after his return. The charges are serious, and none is proven. Fēstos then wants to please the [[Ioudaioi|Yəhūdīm]]. He asks [[Shaʾul-de-Tarsos|Shāʾūl]]: “*Do you want to go up to [[Yerushalayim|Yəřūshālayim]] and be judged there on this before me?*” (*Acts of the Apostles* 25:9).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] understands the danger. He is a Roman citizen, and he makes use of his right: he appeals to the emperor. Fēstos talks with his advisers, then answers: “*You have appealed to the emperor, to the emperor you will go*” (*Acts of the Apostles* 25:12).
 
@@ -41,6 +41,7 @@ The session ends. All agree: this man deserves neither death nor chains. [[Agrip
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5347 · Φῆστος
+G4201 · Πόρκιος
 
 This name comes to us only from the Greek of the New Testament: Φῆστος.

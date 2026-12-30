@@ -19,6 +19,14 @@
 
 כאלף שנה אחר כך, בימי הורדוס, המשמרות עדיין קיימות. הפסוק *לוקס* 1:5 מציג כך **kohén** בשם [[Zekharyah-père-de-Yoḥanan|זכריה]]: הוא "*ממשמרת אביה*". הוא יהיה אביו של [[Yoḥanan-fils-de-Zekharyah|יוחנן]], זה שמטביל אנשים ב[[Yarden|ירדן]]. בזמן התורנות של מחלקתו הוא נכנס לבית **YHWH** להקטיר את הקטורת (*לוקס* 1:8-9).
 
+## ביוונית
+
+הוגים *a-bi-A*, וההטעמה על *A*.
+
+בפסוק *לוקס* 1:5 כתוב (*Abia* / Ἀβιά) במקום (*ʾĂviyyāh* / אֲבִיָּה). ה־*v* נעשית *b*, והאות ה שבסוף, שאינה נשמעת, נעלמת.
+
+אותו פסוק מזכיר את [[Zekharyah-père-de-Yoḥanan|זכריה]]. בעברית שני השמות מסתיימים ב*־יָה*, אבל ביוונית הם אינם מסתיימים באותה דרך: *Zakharias* קיבל *s*, ואילו *Abia* לא קיבל דבר.
+
 ## אותו השם
 
 עוד שישה אנשים נושאים אותו.
@@ -36,9 +44,11 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך אֲבִיָּה.
 - [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 29.
 - [אתר STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), בית טינדייל, קיימברידג'. הרשימה הזאת מפרידה בין אנשים שנושאים אותו שם.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): השם מופיע שם פעם אחת.
 
 ## Source
 
 — · אֲבִיָּה
+G7 · Ἀβιά
 
 כמה אנשים נושאים את השם הזה; המספר 29 משותף לכולם.

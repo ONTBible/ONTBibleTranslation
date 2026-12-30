@@ -14,7 +14,7 @@
 
 Städte mit griechischer Sprache und griechischen Bräuchen hatten sich miteinander verbündet. Fast alle liegen östlich des [[Yarden|Yařdén]]. Plinius, ein römischer Autor, nennt zehn. Auf seiner Liste stehen [[Bet-Sheʾan|Béth Shəʾān]], das die Griechen Skuthopolis nannten, dann [[Dammeseq|Dammèsèq]], Gerasa und die Stadt [[Rabbah|Řabbāh]], die damals Filadelfeia hieß.
 
-Die Bewohner leben dort nicht wie die [[Yehudah|Yəhūdīm]], die kein Schweinefleisch essen. Man hält dort Schweine in großen Herden (*Markus* 5:11).
+Die Bewohner leben dort nicht wie die [[Ioudaioi|Yəhūdīm]], die kein Schweinefleisch essen. Man hält dort Schweine in großen Herden (*Markus* 5:11).
 
 ## Der Erste, der davon erzählt
 
@@ -34,6 +34,6 @@ Die, denen er dort begegnet: [[L-homme-des-tombes-de-Gerasa|der Mann aus den Gr�
 
 ## Source
 
-— · Δεκάπολις
+G1179 · Δεκάπολις
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

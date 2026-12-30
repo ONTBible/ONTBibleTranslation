@@ -22,6 +22,16 @@
 
 人们马上会想到 [[Yeriḥo|Yəřīḥō]]（耶哩¯豁¯）的那个女人，她把 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）派来的两个人藏了起来。*马太福音* 没有作任何说明。==如果就是她，那么 [[Boʿaz]]（博亚兹）娶外族女子以前，自己的母亲就已经是外族人了。==
 
+## 在希腊文里
+
+*sal-MON*——重音在 *MON*。
+
+*sa-LA*——重音在 *LA*。
+
+新约有两份名单，这个名字的写法不一样。*马太福音* 1:4-5 写作（*Salmōn* / Σαλμών），*路加福音* 3:32 写作（*Sala* / Σαλά），里面的 *m* 不见了。
+
+*马太福音* 的写法不是希腊文自己造出来的：*路得记* 的希伯来文已经写过 *Salmōn*（4:21），旁边的一节写的是 *Salmāh*（4:20）。
+
 ## 另见
 
 家人：父亲 [[Naḥshon|Naḥshōn]]（纳合硕¯恩）。
@@ -42,9 +52,12 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 שַׂלְמָא 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 8007。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Source
 
 — · שַׂלְמָא
+G4533 · Σαλμών
+G4527 · Σαλά
 
 叫这个名字的不止一个人；编号 8007 是他们共用的。

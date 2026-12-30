@@ -73,4 +73,7 @@ tsiyyi · tsiyyim · le-tsiyyim
 
 6728 · צִיִּי
 
+Nature : mot
+Thème : bêtes et plantes
+
 Der hebräische Text verwendet nur die Mehrzahl: *tsiyyīm* viermal, *lə-tsiyyīm* zweimal. Die Einzahl צִיִּי ist die Form des Wörterbuchs. Kein Vers schreibt sie. *Tsī*, das Schiff, ist ein anderes Wort (6716).

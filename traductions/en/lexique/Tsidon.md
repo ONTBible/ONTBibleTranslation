@@ -33,6 +33,14 @@ And yet, when hunger covers the land, it is there that **YHWH** sends [[ʾEliyya
 
 ==The text keeps all of this together==: the wood of the Temple, the gods that are brought into it, and the widow's bread.
 
+## In Greek
+
+*see-DOHN* — the stress is on *DOHN*.
+
+The city is called (*Sidōn* / Σιδών). Greek does not have the sound *ts*: it keeps only the *s*. It changes the ending of the name with its role in the sentence: *Sidōni*, *Sidōnos*, *Sidōna*.
+
+From the city comes a second word, (*Sidōnios* / Σιδώνιος), for what belongs to Tsīdon. *Luke* 4:26 uses it to name the country around the city.
+
 ## See also
 
 Its house: [[Kenaʿan|Kənaʿan]] its father, [[Ḥām]] its grandfather, [[Ḥet|Ḥéth]] its brother. The other peoples that came from [[Kenaʿan|Kənaʿan]]: [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
@@ -43,7 +51,9 @@ Its house: [[Kenaʿan|Kənaʿan]] its father, [[Ḥām]] its grandfather, [[Ḥe
 - [Homer, *Iliad*, book 6](https://www.theoi.com/Text/HomerIliad6.html), lines 289-291, and [book 23](https://www.theoi.com/Text/HomerIliad23.html), lines 740-745, English translation by A. T. Murray: the robes and the bowl.
 - [Justin, *Epitome of the Philippic History*, XVIII, 3](https://www.tertullian.org/fathers/justinus_04_books11to20.htm): the city named after the fish.
 - [“Sidon”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sidon): the verb “to hunt, to fish”, the other explanation by the name of a god, and “Sidonian” used for any Phoenician.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 11 times.
 
 ## Source
 
 6721 · צִידֹן
+G4605 · Σιδών

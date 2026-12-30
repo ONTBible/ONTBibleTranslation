@@ -29,6 +29,14 @@
 
 最后一个画面是平静的。[[Daniyyeʾl|Dāniyyéʾl]]（达¯尼伊叶′勒）看见自己在 [[Shushan|Shūshan]]（舒¯沙恩），“*埃兰地的城堡*”，在一条河边（*但以理书* 8:2）。[[Shushan|Shūshan]]（舒¯沙恩）就是苏萨。
 
+## 在希腊文里
+
+*ê-la-MI-tês*——重音在 *MI*。
+
+新约没有提到这个国家，只提到它的人：（*Elamitai* / Ἐλαμῖται），“埃兰的人”。他们在 *使徒行传* 2:9 的人群里，和帕提亚人、米底人在一起。
+
+开头的 *ʿ* 在希腊文里没有字母可写。名字其余的部分都在，希腊文又加上 *-itai*，“……的居民”。
+
 ## 另见
 
 家人：父亲 [[Shem-fils-de-Noaḥ|Shém]]（谢姆）；兄弟 [[ʾAssur|ʾAshshūř]]（阿什舒¯尔）、[[ʾAřpakhshad]]（阿尔帕赫沙德）、[[Loud|Lūd]]（鲁¯德）、[[ʾĂřām]]（阿˘喇¯姆）。
@@ -51,7 +59,9 @@
 - [“Elam”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/elam)：埃兰人自己的叫法和美索不达米亚的叫法，苏萨，这个国家的历史，以及它那不属于任何已知语系的语言。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עֵילָם 条：亚述文的 *Elamtu*，以及这个名字的各处用法。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 204 至 205 页：一个说另一种语言的民族，因为地理或政治的缘故，归在 [[Shem-fils-de-Noaḥ|Shém]]（谢姆）名下。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 5867 a · עֵילָם
+G1639 · Ἐλαμίτης

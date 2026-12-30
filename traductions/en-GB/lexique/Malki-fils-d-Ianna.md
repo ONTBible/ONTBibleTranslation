@@ -14,6 +14,12 @@ Malkī is the son of [[Ianna]] and the father of [[Lewi-fils-de-Malki|Léwī]] (
 
 In his time, no one from this family reigns any more. The last **mèlèkh** of the house of [[Dawid|Dāwid]] fell centuries earlier, when [[Bavel|Bāvèl]] took [[Yerushalayim|Yəřūshālayim]]. The text does not say which king those who chose this name were thinking of. [[Malki-fils-d-Addi|Another Malkī]] appears higher up in the same list.
 
+## In Greek
+
+*mayl-KHEE* — the stress is on *KHEE*.
+
+In *Luke* 3:24, his name is (*Melkhi* / Μελχί). The first vowel of the Hebrew, *a*, turned into *e*, and the *k* into *kh*. Nothing is added at the end: the article *tou* (τοῦ), placed before it, says “of Malkī”. The Greek word for “king” is *basileus*; so “my king” can no longer be heard.
+
 ## See also
 
 House: [[Ianna]], the father.
@@ -35,5 +41,6 @@ One other person bears it.
 ## Source
 
 — · מַלְכִּי
+G3197 · Μελχί
 
-The New Testament is in Greek and writes this name only this way: Μελχί. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

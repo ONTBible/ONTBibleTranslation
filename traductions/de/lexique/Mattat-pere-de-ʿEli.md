@@ -9,13 +9,21 @@
 
 ## Der **Shém**
 
-(*Mattāth* / מַתָּת | *Matthat* / Ματθάτ). Hinter dem Griechischen steht ein gewöhnliches hebräisches Wort: *mattāth*, „die Gabe“, das, was man schenkt.
+(*Mattāth* / מַתָּת | *Maththat* / Μαθθάτ). Hinter dem Griechischen steht ein gewöhnliches hebräisches Wort: *mattāth*, „die Gabe“, das, was man schenkt.
 
 ## Zweimal Mattāth, Sohn von Léwī
 
 Dieser hier ist der Vater von [[ʿEli-fils-de-Mattat|ʿÉlī]]. Er ist also der Großvater von [[Yosef-epoux-de-Miryam|Yōséf]], wenn man der Liste von *Lukas* folgt (*Lukas* 3:24).
 
 Fünf Verse weiter liest man genau dasselbe Paar: einen [[Mattat-pere-de-Ioreim|Mattāth]], Sohn eines [[Lewi-fils-de-Shimʿon|Léwī]] (*Lukas* 3:29). Achtundzwanzig Generationen trennen sie. Es sind wirklich zwei Männer, aber die beiden Namenspaare ähneln sich so sehr, dass man sie beim Lesen verwechseln kann.
+
+## Auf Griechisch
+
+*math-THAT* — betont wird *THAT*.
+
+Das Griechische von *Lukas* hat (*Maththat* / Μαθθάτ); man findet auch die Form *Matthat* (Ματθάτ).
+
+In *Maththat* ist das doppelte *t* des Hebräischen zu einem doppelten *th* geworden, und das *th* am Ende zu *t*. Der Name bleibt ohne griechische Endung. Die „Gabe“, die er auf Hebräisch sagt, hört man darin nicht mehr.
 
 ## Siehe auch
 
@@ -38,5 +46,6 @@ Eine weitere Person trägt ihn.
 ## Source
 
 — · מַתָּת
+G3158 · Μαθθάτ
 
-Das Neue Testament ist griechisch und schreibt diesen Namen nur so: Ματθάτ. Das Hebräische, das hier steht, ist der Name, der dahinter steht.
+Das Hebräische hier ist der Name, der dahintersteht.

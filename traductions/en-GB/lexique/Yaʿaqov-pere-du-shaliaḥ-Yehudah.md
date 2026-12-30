@@ -18,6 +18,14 @@ Among the Twelve whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] chooses, two are called
 
 This Yaʿăqov serves only for that. The Greek says only “of Yaʿăqov”, which usually means “son of”. It has sometimes been understood as “brother of”, but that is less common. The text says nothing else about this man.
 
+## In Greek
+
+*ee-AH-koh-bohs* — the stress is on *AH*.
+
+His name is found only in the form (*Iakōbou* / Ἰακώβου), “of Yaʿăqov” (*Luke* 6:16; *Acts of the Apostles* 1:13). The ending itself says this “of”: the name alone would be *Iakōbos*.
+
+The *ʿ* of the Hebrew is not written, since there is no Greek letter for it, and the *q* has become a *k*.
+
 ## See also
 
 Son: [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]].
@@ -40,5 +48,6 @@ Four other people bear it.
 ## Source
 
 — · יַעֲקֹב
+G2385 · Ἰάκωβος
 
-The New Testament is in Greek and writes this name only this way: Ἰάκωβος. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

@@ -44,6 +44,6 @@ Sus vecinas en el lago: [[Kefar-Naḥum|Kəfař-Naḥūm]], [[Beit-Tsaida|Béth-
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G3093 · Μαγαδάν
 
 La ciudad solo nos llega por el griego de las Bəsōřōth, a través del sobrenombre *Magdalēnē*. En *Mateo* 15:39, la edición de la SBL lee *Magadan*, y el texto bizantino *Magdala*. Ningún libro hebreo la nombra. La palabra *migdāl* sí está en ellos, pero ==es una palabra, no esta ciudad==.

@@ -14,7 +14,7 @@
 
 ## Die Stadt eines einzigen Mannes
 
-In den Evangelien geschieht in Harimathaia nichts. Man kennt die Stadt nur durch einen Mann, [[Yosef-de-Harimataia|Yōséf]]. *Lukas* sagt, sie sei „*eine Stadt der [[Yehudah|Yəhūdīm]]*“ (*Lukas* 23:51).
+In den Evangelien geschieht in Harimathaia nichts. Man kennt die Stadt nur durch einen Mann, [[Yosef-de-Harimataia|Yōséf]]. *Lukas* sagt, sie sei „*eine Stadt der [[Ioudaioi|Yəhūdīm]]*“ (*Lukas* 23:51).
 
 [[Yosef-de-Harimataia|Yōséf]] ist reich und sitzt im Rat, in [[Yerushalayim|Yəřūshālayim]]. Er geht zu [[Pilatos|Pilatos]] und bittet um den Leichnam von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], und er legt ihn in ein Grab, das in den Fels gehauen ist. Alle vier Evangelien erzählen diese Szene. ==Alle vier sagen, woher er kam.==
 
@@ -34,6 +34,6 @@ Der von dort kommt: [[Yosef-de-Harimataia|Yōséf]]. Die Stadt von [[Shemuʾel|S
 
 ## Source
 
-— · Ἁριμαθαία
+G707 · Ἁριμαθαία
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

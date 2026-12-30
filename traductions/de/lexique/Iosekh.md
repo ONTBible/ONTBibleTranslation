@@ -4,7 +4,7 @@
 
 *i-o-SSÄCH* — betont wird *SSÄCH*.
 
-- *ss* (geschrieben *s*): immer scharf, wie in „Wasser“, und auch am Wortende zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 - *ch* (geschrieben *kh*): immer wie in „Bach“, auch nach *e* und *i*: Die Luft reibt hinten am Gaumen.
 
 ## Der **Shém**
@@ -29,6 +29,6 @@ Der Sohn: [[Shimʿi-fils-de-Iosekh|Shimʿī]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2501 · Ἰωσήχ
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἰωσήχ.

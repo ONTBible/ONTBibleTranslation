@@ -72,3 +72,6 @@ shivʿah · shivʿat
 ## Source
 
 7651 · שֶׁבַע
+
+Nature : mot
+Thème : temps et nombres

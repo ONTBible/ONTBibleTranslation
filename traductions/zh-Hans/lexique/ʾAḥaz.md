@@ -43,6 +43,14 @@
 
 有一道台阶叫他的名字：==ʾĀḥāz（阿¯海¯兹）的台阶==。影子在上面一级级上去，一级级下来，也许人们就靠它看时辰。后来，他的儿子 [[Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）病了，影子正是在那里倒退了十级（*列王纪下* 20:11）。他又像祖父 [[ʿUzziyyāhū]]（伍兹济伊雅¯胡¯）一样，被人用来记年：==ʾĀḥāz（阿¯海¯兹）王死的那一年==，有话临到 [[Yeshaʿyahu|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯；*以赛亚书* 14:28）。
 
+## 在希腊文里
+
+*a-KHAZ*——重音在 *KHAZ*。
+
+*马太福音* 1:9 叫他（*Akhaz* / Ἀχάζ）。希伯来文是（*ʾĀḥāz* / אָחָז）（阿¯海¯兹）。希腊文没有 *ḥ*：在这里，它没有让这个音掉下去，而是换上 *kh*。末尾什么也没加。
+
+在希伯来文里，这个名字说的是“他抓住了”。希腊文只留下了声音。
+
 ## 另见
 
 他的世系：祖父 [[ʿUzziyyāhū]]（伍兹济伊雅¯胡¯），儿子 [[Ḥizqiyyāhū]]（希兹季伊雅¯胡¯），祖先 [[Dāwid]]（达¯威德）。
@@ -63,9 +71,11 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אָחָז 条：“*他抓住了*”。
 - [提格拉特-帕拉沙尔三世，*Kalḫu 王宫铭文*](https://cojs.org/tiglath-pileser_iii_and_the_syro-ephraimite_war-_kalah_palace_summary_inscription-_729_bce/)，大英博物馆，英译：纳贡诸王的名单，其中有“*犹大的 Yauḫazi*”。
 - [“Ahaz”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ahaz)，把 ʾĀḥāz（阿¯海¯兹）的台阶看作日晷。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 — · אָחָז
+G881 · Ἀχάζ
 
 叫这个名字的不止一个人；编号 271 是他们共用的。

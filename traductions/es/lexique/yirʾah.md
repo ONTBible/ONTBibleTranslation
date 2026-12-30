@@ -59,3 +59,6 @@ yiřʾath YHWH
 ## Source
 
 3374 · יִרְאָה
+
+Nature : mot
+Thème : pensée et désir

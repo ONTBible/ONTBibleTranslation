@@ -24,6 +24,6 @@ Luego [[Shaʾul-de-Tarsos|Shāʾūl]] amplía: «*Salúdense unos a otros*» (*R
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G3652 · Ὀλυμπᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ὀλυμπᾶς.

@@ -23,7 +23,7 @@ Ein Dorf in den Hügeln des unteren [[Gālīl]], nördlich von [[Natsrat|Nātsə
 
 Man feiert dort eine Hochzeit. Die Mutter von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist da, und er auch, mit den Seinen. ==Der Wein geht aus== — eine Verlegenheit für das Haus, das einlädt.
 
-Dort stehen sechs Krüge aus Stein, ==„für die Reinigung der [[Yehudah|Yəhūdīm]]“==. Aus Stein, weil Stein ==die Unreinheit nicht annimmt==, anders als Ton: Das Wasser, das er enthält, kann zur Reinigung dienen. Die Ausgrabungen im Land haben viele solcher Steingefäße ans Licht gebracht, gehauen in eben der Zeit der Erzählung. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt: „Füllt die Krüge mit Wasser“. Man füllt sie bis zum Rand. „Schöpft jetzt und bringt es dem, der das Mahl leitet.“
+Dort stehen sechs Krüge aus Stein, ==„für die Reinigung der [[Ioudaioi|Yəhūdīm]]“==. Aus Stein, weil Stein ==die Unreinheit nicht annimmt==, anders als Ton: Das Wasser, das er enthält, kann zur Reinigung dienen. Die Ausgrabungen im Land haben viele solcher Steingefäße ans Licht gebracht, gehauen in eben der Zeit der Erzählung. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt: „Füllt die Krüge mit Wasser“. Man füllt sie bis zum Rand. „Schöpft jetzt und bringt es dem, der das Mahl leitet.“
 
 Der kostet, weiß nicht, woher es kommt, und ruft den Bräutigam: ==„Jeder schenkt zuerst den guten Wein aus; du hast den guten bis jetzt aufgehoben.“== *Johannes* schließt: ==„Das war der Anfang der Zeichen“==, und [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] machte dort seine **kāvōd** offenbar (*Johannes* 2:1-11).
 
@@ -45,6 +45,6 @@ Die Gegend: [[Gālīl]]. Der Nachbarort: [[Natsrat|Nātsəřath]]. Die Stadt unt
 
 ## Source
 
-— · *(kein alter hebräischer Text enthält diesen Namen)*
+G2580 · Κανά
 
 Das Dorf ist uns nur aus dem Griechischen von *Johannes* bekannt, Κανὰ τῆς Γαλιλαίας. Der hebräische Text nennt zwar Orte, die Qānāh heißen, aber es sind andere Orte.

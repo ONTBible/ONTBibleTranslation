@@ -4,7 +4,7 @@
 
 *ko-SSAM* — betont wird *SSAM*.
 
-- *ss* (geschrieben *s*): immer scharf, wie in „Wasser“, und auch am Wortende zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 
 ## Der **Shém**
 
@@ -29,6 +29,6 @@ Der Sohn: [[Addi]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2973 · Κωσάμ
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κωσάμ.

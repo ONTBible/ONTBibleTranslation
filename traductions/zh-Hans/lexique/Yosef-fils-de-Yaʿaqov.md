@@ -44,6 +44,14 @@ Yōséf（约¯塞夫）再也忍不住了。“*我是 Yōséf（约¯塞夫）
 
 他一百一十岁去世。他叫家人起誓，离开的那一天，要把他的骨头带走（*创世记* 50:25-26）。过了好多代。离开的那天夜里，[[Mosheh|Moshèh]]（摩榭°）带上了它（*出埃及记* 13:19）。他们把它葬在 [[Shekhem|Shəkhèm]]（舍淮姆），在他父亲买下的那块田里（*约书亚记* 24:32）。
 
+## 在希腊文里
+
+*i-o-SÊF*——重音在 *SÊF*。
+
+希腊文叫他（*Iōsēf* / Ἰωσήφ）（怡欧¯塞¯夫）。它几乎一个字母一个字母地跟着希伯来文的（*Yōséf* / יוֹסֵף）（约¯塞夫）：*y* 变成了 *i*，没有加上词尾。
+
+在希伯来文里，这个名字说的是“他添加”，他的母亲 [[Raḥel|Řāḥél]]（喇¯黑勒）是拿它来祈求的。希腊文留住了声音；那声祈求，听不到了。
+
 ## 另见
 
 父母：父亲 [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（易斯喇¯埃勒），母亲 [[Raḥel|Řāḥél]]（喇¯黑勒）。
@@ -73,9 +81,11 @@ Yōséf（约¯塞夫）再也忍不住了。“*我是 Yōséf（约¯塞夫）
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 211 次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יוֹסֵף 条。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 9 次。
 
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
 叫这个名字的不止一个人；编号 3130 是他们共用的。

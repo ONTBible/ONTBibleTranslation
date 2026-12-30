@@ -16,7 +16,7 @@
 
 The **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] and some elders go down to [[Kaisareia-au-bord-de-la-mer|Kaisareia]] to accuse [[Shaʾul-de-Tarsos|Shāʾūl]]. They bring a man whose trade is speaking: Tertullos.
 
-He begins by flattering the governor, to whom the country owes “*a great peace*” (*Acts of the Apostles* 24:2). He promises to be brief. Then he accuses: this man is “*a plague*”, he stirs up the [[Yehudah|Yəhūdīm]] everywhere, he tried to defile the Temple (*Acts of the Apostles* 24:5-6). [[Shaʾul-de-Tarsos|Shāʾūl]] answers that no one can prove it. The governor does not decide.
+He begins by flattering the governor, to whom the country owes “*a great peace*” (*Acts of the Apostles* 24:2). He promises to be brief. Then he accuses: this man is “*a plague*”, he stirs up the [[Ioudaioi|Yəhūdīm]] everywhere, he tried to defile the Temple (*Acts of the Apostles* 24:5-6). [[Shaʾul-de-Tarsos|Shāʾūl]] answers that no one can prove it. The governor does not decide.
 
 ## How we know this
 
@@ -25,6 +25,6 @@ He begins by flattering the governor, to whom the country owes “*a great peace
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5061 · Τέρτυλλος
 
 This name comes to us only from the Greek of the New Testament: Τέρτυλλος.

@@ -16,7 +16,7 @@
 
 [[Barnabas]] stammt aus einer Familie der Insel (*Apostelgeschichte* 4:36). ==Die große Reise beginnt also auf seiner Insel.==
 
-„*Sie verkündeten das Wort von **ʾĔlohīm** in den Synagogen der* [[Yehudah|Yəhūdīm]]“ (*Apostelgeschichte* 13:5). Der Text sagt *Synagogen*, in der Mehrzahl: Es gab mehrere, und also viele [[Yehudah|Yəhūdīm]]. Mehr erzählt er nicht. Dann durchqueren sie die ganze Insel, bis nach [[Pafos]].
+„*Sie verkündeten das Wort von **ʾĔlohīm** in den Synagogen der* [[Ioudaioi|Yəhūdīm]]“ (*Apostelgeschichte* 13:5). Der Text sagt *Synagogen*, in der Mehrzahl: Es gab mehrere, und also viele [[Ioudaioi|Yəhūdīm]]. Mehr erzählt er nicht. Dann durchqueren sie die ganze Insel, bis nach [[Pafos]].
 
 ## Die Stadt
 
@@ -34,6 +34,6 @@ Die Insel: [[Kupros]]. Das andere Ende der Insel: [[Pafos]]. Die Reisenden: [[Ba
 
 ## Source
 
-— · Σαλαμίς
+G4529 · Σαλαμίς
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

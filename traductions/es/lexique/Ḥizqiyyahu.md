@@ -48,6 +48,14 @@ Manda excavar un canal que lleva el agua a la ciudad (20:20): tapa la fuente alt
 
 Cerca de un siglo más tarde, cuando quieren matar a [[Yirmeyahu|Yiřməyāhū]], unos ancianos recuerdan que [[Mīkhāh]] había anunciado, en tiempos de este rey, la ruina de [[Tsiyyōn]]. ==¿Acaso Ḥizqiyyāhū lo hizo morir?== Temió a **YHWH**, y **YHWH** se volvió atrás del mal anunciado — el verbo es **nāḥam** (*Jeremías* 26:18-19).
 
+## En griego
+
+*he-ze-KI-as* — el acento va en *KI*.
+
+*Mateo* 1:9-10 lo llama (*Hezekias* / Ἑζεκίας). La *ḥ* se ha vuelto un soplo, *h*, y la *q*, una *k*: el griego no tiene ni la una ni la otra. Una vocal separa ahora la *z* y la *k*. El final *-iyyāhū* se ha reducido a *-ias*, que se declina.
+
+La forma corta de **YHWH** ya no se oye en él.
+
 ## Ver también
 
 Su linaje: [[ʾĀḥāz]], su padre, [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], su hijo, [[Dāwid]], su antepasado.
@@ -63,6 +71,7 @@ Otros llevan el mismo **shém**: un antepasado del **nāvīʾ** [[Tsefanyah|Tsə
 - [La inscripción del canal de Siloé](https://www.kchanson.com/ANCDOCS/westsem/siloam.html), en hebreo antiguo, traducida por K. C. Hanson.
 - [El anuncio de la Universidad Hebrea de Jerusalén](https://www.sciencedaily.com/releases/2015/12/151202132519.htm), 2015: una impresión de su sello, encontrada en las excavaciones del Ofel. En ella se lee «Perteneciente a Ḥizqiyyāhū, hijo de ʾĀḥāz, rey de Yəhūdāh».
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada חִזְקִיָּהוּ. Traducen «*Yah hath strengthened*» y separan a los que llevan el nombre.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Formes
 
@@ -71,5 +80,6 @@ Otros llevan el mismo **shém**: un antepasado del **nāvīʾ** [[Tsefanyah|Tsə
 ## Source
 
 2396 · חִזְקִיָּהוּ
+G1478 · Ἑζεκίας
 
 El mismo número lleva las cuatro grafías del texto: *Ḥizqiyyāhū* (74 usos), *Yəḥizqiyyāhū* (40), *Ḥizqiyyāh* (13) y *Yəḥizqiyyāh* (3).

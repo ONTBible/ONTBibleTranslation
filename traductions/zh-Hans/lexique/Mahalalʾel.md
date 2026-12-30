@@ -27,6 +27,12 @@
 
 他的名字继续活着。很久以后，在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的时代，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派有一个人，他的祖先里也有一个叫 [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]]（玛哈˘拉勒埃勒；*尼希米记* 11:4）。
 
+## 在希腊文里
+
+*ma-lê-lê-ÊL*——重音在 *ÊL*。
+
+*路加福音* 3:37 叫他（*Maleleēl* / Μαλελεήλ）。希腊文不在词的中间写 *h*，所以（*Mahălalʾél* / מַהֲלַלְאֵל）（玛哈˘拉勒埃勒）里的那个 *h* 掉了。*ʾ* 也掉了，那里只剩两个元音挨在一起。三个 *l* 都还在。可是不管是赞美，还是 **ʾÉl**（埃勒），都听不出来了。
+
 ## 另见
 
 世系：父亲 [[Qénān]]（楷纳¯恩），儿子 [[Yèřèd]]（业咧德）。
@@ -44,9 +50,11 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现七次：五次在 *创世记* 5，然后是 *历代志上* 1:2 和 *尼希米记* 11:4。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מַהֲלַלְאֵל 条：“对上帝的赞美”。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 131 页，关于另一种读法，“赞美的人”，即七十士译本的读法。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · מַהֲלַלְאֵל
+G3121 · Μαλελεήλ
 
 叫这个名字的不止一个人；编号 4111 是他们共用的。

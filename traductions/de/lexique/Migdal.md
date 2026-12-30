@@ -44,6 +44,6 @@ Ihre Nachbarorte am See: [[Kefar-Naḥum|Kəfař-Naḥūm]], [[Beit-Tsaida|Béth
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3093 · Μαγαδάν
 
 Die Stadt erreicht uns nur aus dem Griechischen der Bəsōřōth, durch den Beinamen *Magdalēnē*. In *Matthäus* 15:39 liest die Ausgabe der SBL *Magadan* und der byzantinische Text *Magdala*. Kein hebräisches Buch nennt sie. Das Wort *migdāl* steht dort zwar, aber ==es ist ein Wort, nicht diese Stadt==.

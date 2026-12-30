@@ -29,6 +29,6 @@ Der Sohn: [[Nangai]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3092 · Μάαθ
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Μαάθ.

@@ -37,6 +37,14 @@ Die Assyrer haben ihn genannt. Ihr König [[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]]
 
 Er kommt noch einmal in der Abstammungslinie von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vor, zwischen seinem Vater und seinem Sohn [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] (*Matthäus* 1:10).
 
+## Auf Griechisch
+
+*ma-nass-SSÄSS* — betont wird *SSÄSS*.
+
+In der Liste von *Matthäus* heißt der König (*Manassēs* / Μανασσῆς). Das Griechische hat den Laut *sh* nicht: Es schreibt stattdessen zwei *s*. Es gibt dem Namen auch eine Endung auf *-ēs*.
+
+Die beiden Formen folgen im selben Vers aufeinander: *Manassē*, wenn sein Vater ihn zeugt, *Manassēs*, wenn er selbst zeugt (*Matthäus* 1:10).
+
 ## Siehe auch
 
 Derselbe **shém**: [[Menashsheh-fils-de-Yosef|Mənashshèh, Sohn von Yōséf]], der Sohn von [[Yosef-fils-de-Yaʿaqov|Yōséf]], und der Stamm, der aus ihm hervorgeht, [[Menashsheh|Mənashshèh]].
@@ -58,9 +66,11 @@ Drei weitere Personen tragen ihn.
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der König wird dort vierundzwanzigmal genannt: elfmal in *2. Könige*, elfmal in *2. Chronik*, einmal in *1. Chronik* 3:13, einmal in *Jeremia* 15:4.
 - [Inschrift von Asarhaddon, Ninive A, Kolumne V, Zeilen 54-55](https://web.archive.org/web/2023/http://oracc.museum.upenn.edu/rinap/rinap4/Q003230/html), in der Ausgabe RINAP 4 der Universität von Pennsylvania: die Liste der Könige. Vorstellung und Übersetzung auch [bei Livius](https://www.livius.org/sources/content/anet/291-esarhaddons-prism-b/).
 - [Geza Vermes, *The Complete Dead Sea Scrolls in English*](https://archive.org/details/pdfy-Uy_BZ_QGsaLiJ4Zs), Penguin: das „Gebet Manasses“, unter den Psalmen der Handschrift 4Q381.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 — · מְנַשֶּׁה
+G3128 · Μανασσῆς
 
 Der hebräische Text enthält diesen Namen hundertsechsundvierzigmal (4519), für den Sohn von Yōséf, den Stamm und einige andere: Auf den König entfallen vierundzwanzig.

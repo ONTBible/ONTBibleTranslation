@@ -48,3 +48,6 @@ Warum bleibt das Wort hebräisch? „Wagen“ wäre zu klein, und du denkst dabe
 ## Source
 
 4818 · מֶרְכָּבָה
+
+Nature : mot
+Thème : Temple et offrande

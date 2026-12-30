@@ -14,9 +14,9 @@ A household of tents, somewhere between [[Kenaʿan|Kənaʿan]] and the desert. T
 
 She did not take a job. No one asks her what she wants to do, or whether she wants to stay. ==She is counted among what belongs to the house.== When [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh]] showers [[ʾAvram|ʾAvřām]] with goods, the list says: sheep and cattle, donkeys, male slaves, **shəfāḥōth**, female donkeys and camels, *Genesis* 12:16.
 
-English Bibles have never agreed on what to call her. The King James Version says “handmaid”. Others say “servant”, or “slave”. “Servant” sounds like a job, one she could leave. She could not. ==She is a slave.==
+English Bibles have never agreed on what to call her. The King James Version says “handmaid”. Others say “servant”, or “slave”. “Servant” sounds like a job, one she could quit. She could not. ==She is a slave.==
 
-That word is heavy in English, and it should be. In the Caribbean, British owners held people as slaves until the 1830s, and many families in Britain carry that in their own history. The laws of this household are not the laws of a sugar plantation in Jamaica or Barbados, and the centuries between them are long. But nothing in the story asks you to find her life gentle.
+That word is heavy in English, and it should be. Many families carry it in their own history. The laws of this household are not the laws of an American plantation, and the centuries between them are long. But nothing in the story asks you to find her life gentle.
 
 ### The other word, *ʾāmāh*
 
@@ -50,7 +50,6 @@ Black American women who are theologians, Delores Williams among them, have read
 - [*The Code of Hammurabi*, translated by Robert Francis Harper](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, laws 144 to 147.
 - [BibleHub, *Genesis* 16:1](https://biblehub.com/genesis/16-1.htm), for “handmaid”, “servant” and “slave” in English Bibles.
 - Wikipedia, [“Hagar”](https://en.wikipedia.org/wiki/Hagar) and [“Delores S. Williams”](https://en.wikipedia.org/wiki/Delores_S._Williams), for the readings of Black American theologians.
-- Wikipedia, [“Slavery Abolition Act 1833”](https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833) and [“British African-Caribbean people”](https://en.wikipedia.org/wiki/British_African-Caribbean_people), for slavery in the British Caribbean and the families who descend from it.
 
 ## Formes
 
@@ -59,3 +58,6 @@ shəfāḥōth
 ## Source
 
 8198 · שִׁפְחָה
+
+Nature : mot
+Thème : métiers et commerce

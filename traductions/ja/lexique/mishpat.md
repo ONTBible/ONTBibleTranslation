@@ -61,3 +61,6 @@
 ## Source
 
 4941 · מִשְׁפָּט
+
+Nature : mot
+Thème : justice et faute

@@ -34,6 +34,14 @@ Naftālī lebt ganz oben auf der Karte. Wenn ein Feind aus dem Norden herabkommt
 
 Das Buch *Jesaja* spricht von diesem gedemütigten Land und kündigt an, dass es wieder Gewicht bekommen wird (*Jesaja* 8:23 (9:1)). Das Evangelium nach *Matthäus* nimmt diese Zeilen wieder auf, als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sich am See niederlässt (*Matthäus* 4:13-15).
 
+## Auf Griechisch
+
+*néf-tha-LIM* — betont wird *LIM*.
+
+Das Neue Testament schreibt (*Nefthalim* / Νεφθαλίμ). Das erste *a* ist zu *e* geworden, und das *t* zu *th*. Am Ende ist ein *m* dazugekommen, das das Hebräische nicht hat.
+
+Die Form ändert sich nie, ob es um das Land geht (*Matthäus* 4:15) oder um den Stamm (*Offenbarung* 7:6). Das „Ringen“, von dem der hebräische Name spricht, hört man darin nicht mehr.
+
 ## Siehe auch
 
 Die Eltern: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], der Vater, und [[Bilhah|Bilhāh]], die Mutter.
@@ -47,7 +55,9 @@ Die Kinder: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]], [[
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort 51-mal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort נַפְתָּלִי.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, hebräisches Wörterbuch, Nummer 5321.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 3-mal.
 
 ## Source
 
 5321 · נַפְתָּלִי
+G3508 · Νεφθαλίμ

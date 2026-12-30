@@ -33,6 +33,14 @@
 
 ==这些，文本一起留了下来==：圣殿的木料，被带进圣殿的那些神，还有寡妇的饼。
 
+## 在希腊文里
+
+*si-DON*——重音在 *DON*。
+
+这座城叫（*Sidōn* / Σιδών）。希腊文没有 *ts* 这个音，只留下 *s*。这个名字会随句子改变词尾：*Sidōni*、*Sidōnos*、*Sidōna*。
+
+从城名又生出另一个词，（*Sidōnios* / Σιδώνιος），指属于 Tsīdon（齐¯多恩）的人和物。*路加福音* 4:26 用它来称呼城周围的地方。
+
 ## 另见
 
 他的家：父亲 [[Kenaʿan|Kənaʿan]]（柯纳亚恩），祖父 [[Ḥām]]（海¯姆），兄弟 [[Ḥet|Ḥéth]]（黑思）。[[Kenaʿan|Kənaʿan]]（柯纳亚恩）生出的其他各族：[[Yevousi|Yəvūsī]]（耶武¯西¯）、[[ʾĔmořī]]（艾˘摩哩¯）、[[Giřgāshī]]（吉尔加¯席¯）、[[Ḥiwwī]]（希邬威¯）、[[ʿAřqī]]（亚尔季¯）、[[Sīnī]]（西¯尼¯）、[[ʾAřwādī]]（阿尔娃¯迪¯）、[[Tsemari|Tsəmāřī]]（策玛¯哩¯）、[[Ḥamati|Ḥămāthī]]（海˘玛¯锡¯）。
@@ -43,7 +51,9 @@
 - [荷马《伊利亚特》第 6 卷](https://www.theoi.com/Text/HomerIliad6.html)，第 289 至 291 行；[第 23 卷](https://www.theoi.com/Text/HomerIliad23.html)，第 740 至 745 行，A. T. Murray 的英译本：长袍和银杯。
 - [查士丁，*Abrégé des Histoires philippiques*，XVIII, 3](https://www.tertullian.org/fathers/justinus_04_books11to20.htm)：这座城因鱼得名。
 - [“Sidon”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sidon)：动词“打猎、捕鱼”，另一种用神名来解释的说法，以及用“西顿人”称呼所有腓尼基人。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 11 次。
 
 ## Source
 
 6721 · צִידֹן
+G4605 · Σιδών

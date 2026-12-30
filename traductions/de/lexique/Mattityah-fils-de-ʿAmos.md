@@ -18,6 +18,14 @@ Mattithyāh ist der Sohn von [[ʿAmos-fils-de-Naḥum|ʿĀmōs]] und der Vater d
 
 Ein [[Mattityah-fils-de-Shimʿi|zweiter Mattithyāh]] steht im folgenden Vers. Er ist ein Vorfahre von diesem hier. Nur ihr Vater erlaubt es, sie zu unterscheiden.
 
+## Auf Griechisch
+
+*mat-ta-THI-ass* — betont wird *THI*.
+
+*Lukas* nennt ihn (*Mattathias* / Ματταθίας). Das hebräische *-yāh* ist zu *-ias* geworden, einer Endung, die gebeugt wird: In der Liste liest man *Mattathiou*, „von Mattathias“. Das erste *i* ist zu *a* geworden.
+
+Dieselbe Liste gibt denselben Namen auch [[Mattityah-fils-de-Shimʿi|Mattithyāh, Sohn von Shimʿī]].
+
 ## Siehe auch
 
 Das Haus: [[ʿAmos-fils-de-Naḥum|ʿĀmōs]], der Vater.
@@ -43,5 +51,6 @@ Fünf weitere Personen tragen ihn.
 ## Source
 
 — · מַתִּתְיָה
+G3161 · Ματταθίας
 
-Das Neue Testament ist griechisch und schreibt diesen Namen nur so: Ματταθίας. Das Hebräische, das hier steht, ist der Name, der dahinter steht.
+Das Hebräische hier ist der Name, der dahintersteht.

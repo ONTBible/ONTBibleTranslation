@@ -72,3 +72,5 @@ Was er nicht ist: *ʾĕlīlīm*, die Nichtse.
 ## Source
 
 410 · אֵל
+
+Nature : mot

@@ -81,6 +81,14 @@ Durch *Johannes* 1:47-51 schimmert die Nacht von [[Yaʿaqov-fils-de-Yitsḥaq|Ya
 
 Der Name steht auf einer Stele aus [[Mitsřayim]], der des [[Pařʿoh]] Merenptah, um 1208 vor unserer Zeitrechnung. Er ist dort mit dem Zeichen geschrieben, das ==ein Volk und nicht ein Land== kennzeichnet. Im 9. Jahrhundert vor unserer Zeitrechnung nennt die Stele von [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** von [[Mōʾāv]], [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** von Yisřāʾél.
 
+## Auf Griechisch
+
+*iss-ra-ÄL* — betont wird *ÄL*.
+
+Das Neue Testament schreibt (*Israēl* / Ἰσραήλ). Aus dem *yi* am Anfang ist ein einfaches *i* geworden. Das Alef wird nicht geschrieben: *a* und *ē* folgen direkt aufeinander. Der Name hat keine Endung und ändert nie seine Form.
+
+Ein Mann aus diesem Volk ist ein (*Israēlitēs* / Ἰσραηλίτης). Dieses Wort wird dekliniert.
+
 ## Siehe auch
 
 Der Mann: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], dessen zweiter Name es ist. Die Orte der Nacht: [[Peniʾel|Pənīʾél]] und [[Peniʾel|Pənūʾél]]. Die Orte des Namens: [[Bet-ʾEl|Béth-ʾÉl]] und [[Shekhem|Shəkhèm]].
@@ -96,9 +104,11 @@ Die Namen mit derselben Form: [[Yishmāʿéʾl]] und [[Yeḥezqeʾl|Yəḥèzqé
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, unter demselben Stichwort: „er ringt mit **ʾÉl**“, nach *Genesis* 32:29 (32:28). Die beiden Wörterbücher geben dem Verb also nicht dasselbe Subjekt.
 - [Philon von Alexandria, *De Abrahamo*, 57](https://www.earlychristianwritings.com/yonge/book22.html), englische Übersetzung von Yonge: „Israel“, sagt er, bedeutet „*Gott sehend*“.
 - [„Merneptah Stele“](https://en.wikipedia.org/wiki/Merneptah_Stele) und [„Mesha Stele“](https://en.wikipedia.org/wiki/Mesha_Stele), *Wikipedia*: die Stele von Merenptah, um 1208, und das Zeichen für das Volk; die Stele von Méshaʿ, im Louvre, und „*ʿOmřī, König von Yisřāʾél*“.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 77-mal.
 
 ## Source
 
 3478 · יִשְׂרָאֵל
+G2474 · Ἰσραήλ
 
 Das Aramäisch des Buches *Esra* schreibt ihn ebenso, unter einer eigenen Nummer, 3479.

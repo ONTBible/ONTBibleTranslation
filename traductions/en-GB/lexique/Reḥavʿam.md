@@ -45,6 +45,14 @@ In the fifth year, [[Shishaq|Shīshaq]], king of [[Mitsrayim|Mitsřayim]], march
 
 He reigns seventeen years. *2 Chronicles* judges him in one sentence: he did **řaʿ**, “*for he had not made his **lév** firm to seek **YHWH***” (*2 Chronicles* 12:14). His name is also in the list of the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:7).
 
+## In Greek
+
+*roh-boh-AHM* — the stress is on *AHM*.
+
+*Matthew* writes (*Roboam* / Ῥοβοάμ). The Hebrew has two throat sounds that Greek does not have, the *ḥ* and the *ʿ*: both have disappeared. The *v* is written with the letter *b*, and the vowels at the beginning have become *o*.
+
+The ending *-am* is still there, but in Greek it no longer says “the people”, *ʿam*. The “Roboam” that the King James Version writes in the New Testament comes from there.
+
 ## See also
 
 Parents: [[Shelomoh|Shəlomoh]], the father, and [[Naʿamah-mere-de-Reḥavʿam|Naʿămāh]], the mother.
@@ -60,7 +68,9 @@ Children: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥ
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 50 times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under רְחַבְעָם.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 7346.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 7346 · רְחַבְעָם
+G4497 · Ῥοβοάμ

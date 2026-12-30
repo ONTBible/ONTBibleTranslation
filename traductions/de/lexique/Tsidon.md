@@ -33,6 +33,14 @@ Und doch: Als der Hunger das Land bedeckt, schickt **YHWH** [[ʾEliyyahu|ʾÉliy
 
 ==Der Text bewahrt das alles zusammen==: das Holz des Tempels, die Götter, die man dort hineinbringt, und das Brot der Witwe.
 
+## Auf Griechisch
+
+*ssi-DON* — betont wird *DON*.
+
+Die Stadt heißt (*Sidōn* / Σιδών). Das Griechische hat den Laut *ts* nicht: Es behält nur das *s*. Den Namen dekliniert es: *Sidōni*, *Sidōnos*, *Sidōna*.
+
+Von der Stadt kommt ein zweites Wort, (*Sidōnios* / Σιδώνιος), für alles, was zu Tsīdon gehört. *Lukas* 4:26 nennt damit das Land um sie herum.
+
 ## Siehe auch
 
 Das Haus: [[Kenaʿan|Kənaʿan]], der Vater, [[Ḥām]], der Großvater, [[Ḥet|Ḥéth]], der Bruder. Die anderen Völker, die aus [[Kenaʿan|Kənaʿan]] hervorgingen: [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
@@ -43,7 +51,9 @@ Das Haus: [[Kenaʿan|Kənaʿan]], der Vater, [[Ḥām]], der Großvater, [[Ḥet
 - [Homer, *Ilias*, 6. Gesang](https://www.theoi.com/Text/HomerIliad6.html), Verse 289-291, und [23. Gesang](https://www.theoi.com/Text/HomerIliad23.html), Verse 740-745, englische Übersetzung von A. T. Murray: die Gewänder und der Becher.
 - [Justin, *Auszug aus den Philippischen Geschichten*, XVIII, 3](https://www.tertullian.org/fathers/justinus_04_books11to20.htm): die Stadt, die nach dem Fisch benannt ist.
 - [„Sidon“, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sidon): das Verb „jagen, fischen“, die andere Erklärung durch einen Götternamen und „Sidonier“ als Wort für jeden Phönizier.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 11-mal.
 
 ## Source
 
 6721 · צִידֹן
+G4605 · Σιδών

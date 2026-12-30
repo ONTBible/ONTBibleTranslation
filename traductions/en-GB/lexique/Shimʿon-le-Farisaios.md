@@ -29,6 +29,14 @@ Then [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compares. Shimʿōn gave no water for hi
 
 *Mark* tells of a meal at the house of [[Shimʿon-le-lepreux|Shimʿōn the leper]], where a woman also pours perfume (*Mark* 14:3). But there, she pours it on the head, and the argument is about the price of the perfume (*Mark* 14:4-5). Some see in them two accounts of one and the same scene. The text does not say so.
 
+## In Greek
+
+*SEE-mohn* — the stress is on *SEE*.
+
+In *Luke*, he is called (*Simōn* / Σίμων). Greek has neither the *sh* nor the *ʿ* of the Hebrew: the first has become an *s*, the second has dropped out.
+
+The name changes its ending like a Greek name. When he is called, we read *Simōn* (*Luke* 7:40); when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] shows him the woman, we read *Simōni*, “to Shimʿōn” (7:44).
+
 ## See also
 
 His guest: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
@@ -61,5 +69,6 @@ Twelve other people bear it.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-The New Testament is in Greek and writes this name only this way: Σίμων. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

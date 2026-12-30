@@ -28,4 +28,6 @@ It is the time when [[Yerushalayim|Yəřūshālayim]] is being rebuilt, and when
 
 — · טָבְאֵל
 
+Langue : araméen
+
 Several people bear this name; the number 2870 belongs to all of them.

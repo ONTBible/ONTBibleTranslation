@@ -44,6 +44,14 @@
 
 Bəřīth Ḥădāshāh（ベ˘リーㇲ゚・ʿハ˘ダーシャー）は、戒めを並べた中で、一度だけ彼に触れます。「*Qořaḥ（ʿコラʿㇵ）の言い逆らい*」です（*ユダ書* 11）。
 
+## ギリシア語で
+
+*KO-re* — *KO*を強く発音します。
+
+*ユダ書*は(*Kore* / Κόρε)と書きます。*q*は*k*になりました。終わりの*ḥ*、喉の奥から吐くあの息は、消えました。ギリシア語にはそれを書く文字がなく、名は母音で終わります。
+
+ヘブライ語では、「はげた者」とも「氷」とも聞くことができます。ギリシア語の*Kore*は、もうそのどちらも言いません。
+
 ## あわせて読む
 
 部族：[[Léwī]]（レ゚ーウィー）。彼が言い逆らう相手：[[Mosheh|Moshèh]]（モシェ）と[[ʾAhăřon]]（アハ˘ロン）。彼とともに立ち上がる人々：[[Reʾuven|Řəʾūvén]]（レ˘ウーヴェーン）の部族。
@@ -65,9 +73,11 @@ Bəřīth Ḥădāshāh（ベ˘リーㇲ゚・ʿハ˘ダーシャー）は、戒
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は、何人もの人について37回現れます。そのうち11回は、詩編の表題です。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、קֹרַחの項：「はげ」。疑問符がついています。
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/korah)、第2版、2007年、「Korah」の項：物語は二つの言い逆らいを編み合わせています。Qořaḥ（ʿコラʿㇵ）がʾAhăřon（アハ˘ロン）に向けたものと、Dāthān（ダーサ゚ーン）とʾĂvīřām（ア˘ヴィーラーㇺ）がMoshèh（モシェ）に向けたものです。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · קֹרַח
+G2879 · Κόρε
 
 この名を持つ人は何人もいます。7141番は、その全員に共通の番号です。

@@ -44,6 +44,14 @@ El día de Shāvuʿoth, en [[Yerushalayim|Yəřūshālayim]], [[Kéfāʾ]] se le
 
 *Yōʾél*, el segundo de los Doce, que la ONT coloca entre los **Nəvīʾīm**.
 
+## En griego
+
+*i-o-EL* — el acento va en *EL*.
+
+El griego escribe (*Iōēl* / Ἰωήλ) por (*Yōʾél* / יוֹאֵל). No tiene letra para el corte de la voz, *ʾ*, en medio del nombre: las dos vocales van seguidas. No se añade nada al final.
+
+En hebreo, esas dos mitades son dos nombres divinos. El griego conserva sus sonidos, pero ya no deja reconocerlos.
+
 ## Ver también
 
 Su nombre al revés: [[ʾÉliyyāhū]].
@@ -81,5 +89,6 @@ Otras trece personas lo llevan.
 ## Source
 
 — · יוֹאֵל
+G2493 · Ἰωήλ
 
 Varias personas llevan este nombre; el número 3100 es el de todas ellas.

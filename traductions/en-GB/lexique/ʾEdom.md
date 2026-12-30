@@ -33,6 +33,14 @@ The name is ancient. A papyrus from [[Mitsrayim|Mitsřayim]], at the end of the 
 
 ==In the time of the Second Temple==, the name moved. Pushed westward, people from ʾĔdōm settled in the south of [[Yehudah|Yəhūdāh]], as far as [[Ḥevron|Ḥèvřōn]], and it is this region that Greek calls Idumea. Among the crowds that come to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in [[Gālīl]], *Mark* 3:8 counts people who came from Idumea.
 
+## In Greek
+
+*ee-doo-MAHY-ah* — the stress is on *MAHY*.
+
+Greek calls this land (*Idoumaia* / Ἰδουμαία), in *Mark* 3:8. You can still find in it the *d* and the *m* of (*ʾĔdōm* / אֱדוֹם). But the vowels have changed, and a long ending, *-aia*, has been added.
+
+In Hebrew, you hear red in the name. In *Idoumaia*, you no longer see this colour.
+
 ## See also
 
 The man whose name it bears: [[ʿÉsāw]].
@@ -47,7 +55,9 @@ The brother across from it: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yisřā�
 - [“Edom”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/edom): the borders, the king's road, the papyrus *Anastasi VI*, and Idumea.
 - [*Petra*, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Petra), 1911: the pink rock walls, and the roads to Damascus and the Red Sea.
 - ==The Greek text== of the SBL edition (2010). *Mark* 3:8 is the only verse where Idumea is named.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 123 · אֱדוֹם
+G2401 · Ἰδουμαία

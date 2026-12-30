@@ -66,3 +66,6 @@
 ## Source
 
 3027 · יָד
+
+Nature : mot
+Thème : corps

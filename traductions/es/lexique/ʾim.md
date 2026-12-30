@@ -46,3 +46,6 @@ Añade *loʾ*, «no», y el juramento se da la vuelta. *ʾIm loʾ* significa «s
 ## Source
 
 518 a · אִם
+
+Nature : mot
+Thème : petits mots

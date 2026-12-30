@@ -20,6 +20,12 @@ Der zweite ist ein Sturz, der von [[Bavel|Bāvèl]]. *Jesaja* 13:17 kündigt ihn
 
 So kommt der **mishpāt** über [[Bavel|Bāvèl]] durch ein Volk, das vielleicht nichts davon weiß. Als der Tag da ist, sagt es *Daniel* 5:28 in einem Satz: Das Reich wird „*Māday und [[Paras|Pāřas]] gegeben*“.
 
+## Auf Griechisch
+
+*MÄ-doss* — betont wird *MÄ*.
+
+Das Neue Testament nennt die Leute, nicht das Land: *Mēdoi* (Μῆδοι), „die Meder“, in *Apostelgeschichte* 2:9. Ein Einzelner ist ein (*Mēdos* / Μῆδος). Von (*Māday* / מָדַי) behält das Griechische das *m* und das *d*. Das *ā* ist zu *ē* geworden, und das Ende ist griechisch. Unser Wort „Meder“ kommt von dort.
+
 ## Siehe auch
 
 Das Haus: [[Yafet|Yèfèth]], der Vater; die Brüder [[Gomer|Gomèř]], [[Magog|Māgōg]], [[Yawan|Yāwān]], [[Tuval|Tūvāl]], [[Meshekh|Mèshèkh]] und [[Tiras|Tīřās]].
@@ -32,6 +38,7 @@ Die Städte, die es berührt: [[Bavel|Bāvèl]] und [[Ninweh|Nīnəwéh]].
 - [Jona Lendering, „Medes“, *Livius*](https://www.livius.org/articles/people/medes/): das Land, die Sippen, die erste Erwähnung unter Salmanassar III. (858-824), die Niederlage gegen Kyros im Jahr 550 oder 549. Er warnt, dass die Quellen über ihr Reich wenig sicher sind.
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nineveh), 2. Aufl., 2007, im Artikel „Nineveh“: die Einnahme der Stadt im Jahr 612.
 - [Josephus, *Jüdische Altertümer*, I, 6](https://www.gutenberg.org/ebooks/2848), englische Übersetzung von William Whiston: Von Madai stammen die, die die Griechen Meder nennen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Formes
 
@@ -40,3 +47,4 @@ Māday
 ## Source
 
 4074 · מָדַי
+G3370 · Μῆδος

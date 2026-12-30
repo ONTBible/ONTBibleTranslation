@@ -87,3 +87,6 @@
 ## Source
 
 859 a · אַתָּה
+
+Nature : mot
+Thème : petits mots

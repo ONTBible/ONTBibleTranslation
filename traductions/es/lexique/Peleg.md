@@ -28,6 +28,14 @@ Pèlèg vive doscientos treinta y nueve años, más o menos la mitad que su padr
 
 ==La casa que recibirá la promesa desciende del hombre que se llama «reparto».==
 
+## En griego
+
+*FA-lek* — el acento va en *FA*.
+
+*Lucas* lo llama (*Falek* / Φάλεκ). En los dos extremos del nombre, la consonante ha cambiado: la *p* se ha vuelto *f*, y la *g* se ha vuelto *k*. La primera *è* se ha vuelto *a*.
+
+El hebreo hacía oír en el nombre el reparto de la tierra. En griego, *Falek* ya no es más que un nombre en una lista.
+
 ## Ver también
 
 Su casa: [[ʿÉvèř]], su padre; [[Yoqtān]], su hermano; [[Reʿu|Řəʿū]], su hijo.
@@ -41,7 +49,9 @@ La dispersión: [[Bāvèl]].
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 220: el acadio *palgu*, las distintas lecturas del reparto, y la idea de un país de canales.
 - [*Libro de los Jubileos*, capítulo 8](https://www.pseudepigrapha.com/jubilees/8.htm), traducción inglesa de R. H. Charles: Pèlèg nace cuando los hijos de [[Noaḥ]] se reparten la tierra.
 - [Flavio Josefo, *Antigüedades judías*, I, 6](https://www.gutenberg.org/ebooks/2848), siglo I, en la traducción inglesa de William Whiston: «*nació en la dispersión de las naciones*».
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 6389 · פֶּלֶג
+G5317 · Φάλεκ

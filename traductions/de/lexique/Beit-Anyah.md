@@ -57,6 +57,6 @@ Béth-ʿAnyāh
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G963 · Βηθανία
 
 Das Dorf ist uns nur aus dem Griechisch der Bəsōřōth bekannt, Βηθανία. Kein hebräisches Buch nennt es, und ==keine hebräische Form lässt sich angeben, ohne zu wählen== zwischen den Lesarten oben.

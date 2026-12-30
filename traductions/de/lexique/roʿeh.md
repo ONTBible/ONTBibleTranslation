@@ -78,4 +78,7 @@ roʿim · roʿeh tsoʾn · Roʿeh
 
 7462 b · רָעָה
 
+Nature : mot
+Thème : métiers et commerce
+
 Der Hirte hat keine eigene Nummer. Die Wörterbücher ordnen ihn unter das Verb *řāʿāh* ein, „weiden“, von dem er eine Form ist. Unter dieser Nummer meinen ==91 Stellen== den Hirten und 65 das Verb.

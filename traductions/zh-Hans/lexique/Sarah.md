@@ -33,6 +33,14 @@
 
 很久以后，一位 **nāvīʾ**（纳¯维¯′）会对灰心的人说：“*你们要看你们的父亲 [[ʾAvřāhām]]（阿弗喇¯哈¯姆），看生养你们的 Sāřāh*（萨¯喇¯°）”（*以赛亚书* 51:2）。
 
+## 在希腊文里
+
+*SAR-ra*——重音在 *SAR*。
+
+希腊文写作（*Sarra* / Σάρρα），有两个 *r*，希伯来文只写一个。末尾的 *h* 本来就不发音，这里不再写了。
+
+名字以 *a* 结尾，就像希腊名字一样变格：*Sarras* 的意思是“Sāřāh（萨¯喇¯°）的”（*罗马书* 4:19）。在希伯来文里，它的意思是“公主”。到了希腊文，这一层就听不出来了。
+
 ## 另见
 
 她从前的名字：[[Sarai|Sāřay]]（萨¯喇伊）。
@@ -45,7 +53,9 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 שָׂרָה 条：“*公主*”。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft)，1910 年，第 295 页：*Sāřay*（萨¯喇伊）和 *Sāřāh*（萨¯喇¯°），以及古老的阴性词尾。
 - [*Encyclopaedia Judaica*，“Sarah”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sarah)：人们为这个名字提出的几种意思，以及按正式手续买下坟地的经过。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 4 次。
 
 ## Source
 
 8283 · שָׂרָה
+G4564 · Σάρρα

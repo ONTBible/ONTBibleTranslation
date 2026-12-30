@@ -34,6 +34,12 @@ Seis días antes del Pèsaḥ, se da una comida en [[Beit-Anyah|Béth-ʿAnyāh]]
 
 El texto no dice qué fue de él.
 
+## En griego
+
+*LA-za-ros* — el acento va en *LA*.
+
+*Juan* lo llama (*Lazaros* / Λάζαρος). La *ʿ* no tiene letra en griego, y ha desaparecido. El griego ha añadido *-os*, y ese final se mueve con la frase: *Lazaros* cuando está enfermo, *Lazaron* cuando se dice que lo aman, *Lazare* cuando lo llaman fuera de la tumba (*Juan* 11:1, 11:5, 11:43).
+
 ## Ver también
 
 El mismo **shém**: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, hijo de ʾAhăřon]], el **kohén** cuyo nombre lleva; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]], el personaje de una parábola — otro distinto de él; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, el exorcista]].
@@ -63,5 +69,6 @@ Otras nueve personas lo llevan.
 ## Source
 
 — · אֶלְעָזָר
+G2976 · Λάζαρος
 
 Su nombre solo nos llega del griego de *Juan*, Λάζαρος, según la forma corta *Laʿzāř* (לעזר), que el texto hebreo de la Biblia no lleva. Los diccionarios numeran este nombre 499.

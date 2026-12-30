@@ -52,3 +52,6 @@ The promise made to [[ʾAvřām]] already said it: “*I will bless those who bl
 ## Source
 
 779 · אָרוּר
+
+Nature : mot
+Thème : justice et faute

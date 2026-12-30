@@ -57,3 +57,6 @@ kol · khol · kullah · le-khullam · kol-basar · kol ha-ʾaretz · kol ʾashe
 ## Source
 
 3605 · כֹּל
+
+Nature : mot
+Thème : petits mots

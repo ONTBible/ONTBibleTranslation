@@ -32,4 +32,4 @@ Der Mann: [[Sopatros|Sōpatros]]. Das Land: [[Makedonia]]. Die Stadt davor: [[Th
 
 ## Source
 
-— · Βέροια
+G960 · Βέροια

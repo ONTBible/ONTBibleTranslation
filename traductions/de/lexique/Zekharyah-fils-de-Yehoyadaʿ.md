@@ -37,6 +37,14 @@ Die *bəsōřāh* von [[Mattityahu|Mattithyāhū]] nennt ihn *Sohn von [[Berekhy
 
 Der Talmud hat die Erinnerung an dieses Blut bewahrt (*Gittin* 57b). Als der Befehlshaber der Wachen von [[Bavel|Bāvèl]] das Haus betritt, sieht er ==Blut, das auf dem Boden kocht==. Schließlich gesteht man es ihm: „*Es gab unter uns einen* **nāvīʾ**, *der uns zurechtwies; wir haben uns gegen ihn erhoben, und wir haben ihn getötet*“. Auch diese Erzählung hält ihn also für einen **nāvīʾ**, und sie zeigt, was „fordern“ bedeutet: Das Blut kommt nicht zur Ruhe.
 
+## Auf Griechisch
+
+*sa-cha-RI-ass* — betont wird *RI*.
+
+Sein griechischer Name ist (*Zakharias* / Ζαχαρίας). Das Ende des Hebräischen, *-yāh*, wird zu *-ias*, und das lässt sich beugen. Die beiden Verse, die ihn nennen, haben dieselbe Form, *Zakhariou*, denn beide sprechen vom Blut „von Zəkhařyāh“ (*Matthäus* 23:35; *Lukas* 11:51).
+
+Im Hebräischen sagt der Name, dass **YHWH** sich erinnert hat. Im Griechischen hört man das nicht mehr.
+
 ## Siehe auch
 
 Derselbe **shém**, von anderen getragen: [[Zekharyah-le-naviʾ|Zəkhařyāh, der nāvīʾ]], dessen Vater *Matthäus* ihm gibt; [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, Vater von Yōḥānān]].
@@ -76,5 +84,6 @@ Der König, der ihn steinigen lässt: [[Yōʾāsh]]. Das erste Blut: [[Hèvèl]]
 ## Source
 
 — · זְכַרְיָה
+G2197 · Ζαχαρίας
 
 Der hebräische Text nennt ihn einmal (*2. Chronik* 24:20). Sein Name ist der des **nāvīʾ**, dem die Wörterbücher die Nummer 2148 geben.

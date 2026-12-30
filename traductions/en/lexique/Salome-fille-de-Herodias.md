@@ -4,7 +4,7 @@
 
 *sah-LOH-meh* — the stress is on *LOH*.
 
-- *s*: always as in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 
 ## The **Shém**
 

@@ -28,6 +28,14 @@ He fathers [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], who fathers [[Noaḥ]]. Co
 
 The other ancient texts count differently. The Samaritan Pentateuch gives him 720 years, and he still dies in the year of the waters. Some old manuscripts of the Septuagint have him father a son at 167, and then he would have lived ==fourteen years after the **mabbūl**==, without having gone into the ark. Other manuscripts have 187, like the Hebrew: it is probably the correction of a copyist who had done the count.
 
+## In Greek
+
+*mah-thoo-sah-LAH* — the stress is on *LAH*.
+
+*Luke* calls him (*Mathousala* / Μαθουσαλά). Two sounds of the Hebrew are missing in Greek. The *sh* becomes *s*. The *ḥ* at the end drops out, and the name stops on the vowel *a*.
+
+No ending is added. French “Mathusalem” kept the beginning of this form; English “Methuselah”, with its *e*, is closer to the Hebrew.
+
 ## See also
 
 His house: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] his father, [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] his son, [[Noaḥ]] his grandson.
@@ -41,6 +49,7 @@ What his **shém** touches: the **mabbūl**, whose date the chapter lets you wor
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The numbers are those of *Genesis* 5:25-28 and 7:6, added up here.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 132 to 134. He gives “man of the dart” as the common explanation, proposes seeing a divine name in it, and compares the numbers of the Hebrew, the Samaritan and the Septuagint.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מְתוּשֶׁלַח. It puts a question mark on “man of the dart” and judges a Babylonian origin more likely; and under שֶׁלַח, “dart, weapon”.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Formes
 
@@ -49,3 +58,4 @@ Məthūshèlaḥ
 ## Source
 
 4968 · מְתוּשֶׁלַח
+G3103 · Μαθουσαλά

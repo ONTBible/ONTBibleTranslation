@@ -47,3 +47,6 @@
 ## Source
 
 2451 · חָכְמָה
+
+Nature : mot
+Thème : pensée et désir

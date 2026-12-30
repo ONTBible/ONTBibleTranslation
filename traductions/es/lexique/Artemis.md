@@ -44,6 +44,6 @@ Su ciudad: [[Efesos]]. El que vive de ella: [[Demetrios-l-orfevre-d-Efesos|Dēm�
 
 ## Source
 
-— · Ἄρτεμις
+G735 · Ἄρτεμις
 
 Este nombre solo nos llega por el griego.

@@ -58,3 +58,6 @@
 ## Source
 
 2708 · חֻקָּה
+
+Nature : mot
+Thème : justice et faute

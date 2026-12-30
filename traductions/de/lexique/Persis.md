@@ -24,6 +24,6 @@ Von den beiden mittleren sagt er „*die sich mühen*“, in der Gegenwart. Von 
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4069 · Περσίς
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Περσίς.

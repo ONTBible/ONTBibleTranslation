@@ -47,6 +47,12 @@ And when the judgment should fall, **YHWH** turns against himself: “*how could
 
 People will draw from it for a long time. “*Out of* [[Mitsřayim]] *I called my son*” (*Hosea* 11:1) is taken up in *Matthew* 2:15. And “*where are your plagues, death? where is your scourge,* **Shəʾōl**?” (*Hosea* 13:14) comes back in [[Shaʾul-de-Tarsos|Shāʾūl]]: “*where, death, is your sting?*” (*1 Corinthians* 15:55).
 
+## In Greek
+
+*hoh-seh-AY* — the stress is on *AY*.
+
+[[Shaʾul-de-Tarsos|Shāʾūl]] calls him (*Hōsēe* / Ὡσηέ), in *Romans* 9:25. Greek does not have the *sh* of (*Hōshéaʿ* / הוֹשֵׁעַ): it writes *s*. It does not have the final *ʿ* either, and the name ends on a vowel. The *h* at the beginning is only a small mark in front of the Ὡ. In this verse, the King James Version follows the Greek and writes “Osee”.
+
 ## See also
 
 The same root: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], who first bore it; [[Yeshaʿyahu|Yəshaʿyāhū]]; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
@@ -72,5 +78,6 @@ Three other people bear it.
 ## Source
 
 — · הוֹשֵׁעַ
+G5617 · Ὡσηέ
 
 Several people bear this name; the number 1954 belongs to all of them.

@@ -51,3 +51,6 @@
 ## Source
 
 2568 · חָמֵשׁ
+
+Nature : mot
+Thème : temps et nombres

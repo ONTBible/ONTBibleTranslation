@@ -14,13 +14,13 @@
 
 A [[Shaʾul-de-Tarsos|Shāʾūl]] y a [[Barnabas]] los echan de [[Antiokheia-de-Pisidia|Antiokheia]]. Se sacuden el polvo de los pies y van a Ikonion (*Hechos de los Apóstoles* 13:51).
 
-Entran en la sinagoga y hablan. Muchos les creen, [[Yehudah|Yəhūdīm]] y griegos. Otros ponen a la gente en su contra. Ellos se quedan mucho tiempo a pesar de todo.
+Entran en la sinagoga y hablan. Muchos les creen, [[Ioudaioi|Yəhūdīm]] y griegos. Otros ponen a la gente en su contra. Ellos se quedan mucho tiempo a pesar de todo.
 
 «*La multitud de la ciudad se dividió*»: unos a favor de ellos, los otros en contra (*Hechos de los Apóstoles* 14:4). Después se prepara un ataque. Quieren maltratarlos y tirarles piedras. Ellos se enteran y huyen hacia las ciudades de [[Lukaonia]], [[Lustra]] y [[Derbe|Derbē]] (14:5-6).
 
 ## La ira los sigue
 
-Unos [[Yehudah|Yəhūdīm]] de [[Antiokheia-de-Pisidia|Antiokheia]] y de Ikonion hacen el camino hasta [[Lustra]] y ponen a la multitud de su lado. ==Las piedras evitadas en Ikonion caen en [[Lustra]].== A [[Shaʾul-de-Tarsos|Shāʾūl]] lo dejan por muerto (*Hechos de los Apóstoles* 14:19).
+Unos [[Ioudaioi|Yəhūdīm]] de [[Antiokheia-de-Pisidia|Antiokheia]] y de Ikonion hacen el camino hasta [[Lustra]] y ponen a la multitud de su lado. ==Las piedras evitadas en Ikonion caen en [[Lustra]].== A [[Shaʾul-de-Tarsos|Shāʾūl]] lo dejan por muerto (*Hechos de los Apóstoles* 14:19).
 
 Se levanta. Más tarde, en el mismo viaje, vuelve a Ikonion para dar ánimo a los discípulos (14:21-22).
 
@@ -44,6 +44,6 @@ De dónde vienen: [[Antiokheia-de-Pisidia|Antiokheia]]. Adónde huyen: [[Lustra]
 
 ## Source
 
-— · Ἰκόνιον
+G2430 · Ἰκόνιον
 
 Este nombre solo nos llega por el griego.

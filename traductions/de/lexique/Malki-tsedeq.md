@@ -34,6 +34,14 @@ Die *Genesis* sagt gern, wessen Sohn jemand ist. Von ihm nichts: kein Vater, kei
 
 Diese Leere hat die Fantasie angeregt. Manche Targume sagen, er sei [[Shem-fils-de-Noaḥ|Shém]] gewesen, der Sohn von [[Noaḥ]]. Der Brief an die Hebräer (7:3) bleibt bei diesem Schweigen stehen. ==Die ONT lässt die Leere offen.==
 
+## Auf Griechisch
+
+*mél-chi-SSÉ-dék* — betont wird *SSÉ*.
+
+Der Brief an die Hebräer nennt ihn (*Melkhisedek* / Μελχισέδεκ). Die zwei Wörter von (*Malkī-Tsèdèq* / מַלְכִּי־צֶדֶק) sind nur noch eines. Das *ts* ist zu *s* geworden, das *q* zu *k*, und das *k* von *malkī* zu *kh*.
+
+Im Griechischen hört man weder „König“ noch **tsèdèq** heraus. Der Brief übersetzt den Namen deshalb für seine Leser (*Hebräer* 7:2).
+
 ## Siehe auch
 
 Was er trägt: **ʾÉl ʿÈlyōn**, **kohén**, **tsèdèq**.
@@ -49,9 +57,11 @@ Die Stadt: [[Shālém]].
 - [Die Septuaginta, *Genesis*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), die alte griechische Übersetzung, im Vers 14:20: „*Abram gab ihm den Zehnten*“. [Das *Genesis-Apokryphon*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), eine aramäische Rolle aus Qumran, englische Übersetzung von John C. Reeves, Spalte 22, sagt dasselbe.
 - [Josephus, *Jüdische Altertümer*, I, 10](https://www.gutenberg.org/ebooks/2848), englische Übersetzung von William Whiston: „*der gerechte König*“.
 - [*Encyclopaedia Judaica*, „Melchizedek“](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/melchizedek): der Streit um den Zehnten und die Überlieferungen über seine Herkunft.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 8-mal.
 
 ## Source
 
 4442 · מַלְכִּי־צֶדֶק
+G3198 · Μελχισέδεκ
 
 Der Name wird in zwei Wörtern geschrieben, aber die Wörterbücher zählen ihn als einen einzigen Namen, mit einer einzigen Nummer (*Genesis* 14:18).

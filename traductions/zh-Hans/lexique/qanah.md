@@ -57,3 +57,6 @@ ONT 把两个意思都留着。==东西是他造的，东西也是他的。==
 ## Source
 
 7069 · קָנָה
+
+Nature : verbe
+Thème : métiers et commerce

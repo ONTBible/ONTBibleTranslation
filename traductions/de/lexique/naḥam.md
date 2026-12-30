@@ -59,3 +59,6 @@ Das Volk ist im Exil. Niemand verlangt von ihm, weniger traurig zu sein. ==Es er
 ## Source
 
 5162 · נָחַם
+
+Nature : verbe
+Thème : pensée et désir

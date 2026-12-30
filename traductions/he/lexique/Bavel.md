@@ -26,6 +26,14 @@
 
 אז ה־**nəvīʾīm** מודיעים מה עולה עליה: [[Madai|מדי]] (ישעיהו 13:17), ואחר כך [[ʾĂřāřāt|אררט]] ו[[ʾAshkenaz|אשכנז]] (ירמיהו 51:27). וירמיהו חוזר אל התמונה הישנה של המגדל: "*כִּי תַעֲלֶה בָבֶל הַ־* **shāmayim** […] *מֵאִתִּי יָבֹאוּ שֹׁדְדִים לָהּ*" (51:53).
 
+## ביוונית
+
+הוגים *ba-bü-LON*, וההטעמה על *LON*.
+
+היוונית אומרת (*Babulōn* / Βαβυλών). שתי ה־*b* עומדות במקום אותה אות, ב, שבשם (*Bāvèl* / בָּבֶל) נשמעת קודם *b* ואחר כך *v*. הסוף *-ōn* אינו נמצא בעברית. הוא מאפשר לשם להשתנות לפי המשפט: *Babulōnos*, "של בבל" (*מתי* 1:11).
+
+מן הצורה הזאת בא השם הצרפתי Babylone. כבר לא שומעים בו את *בָּלַל*, "לבלבל".
+
 ## ראו גם
 
 מי שמייסד אותה: [[Nimřod|נמרוד]], ב[[Shinʿāř|שנער]] – עם [[ʾÈřèkh|ארך]] ו[[ʾAkkad|אכד]].
@@ -40,7 +48,9 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערכים *Bāvèl* ו־*bālal*, "לערבב, לבלבל".
 - [הערך *Babel*, בתוך *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Babel), מהדורה 11, 1911, כרך 3, עמוד 91: "שער האל" בלשון יחיד, ומשחק המילים עם *bālal*.
 - [הערך *Babylon, City of*, בתוך *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/babylon-city). המאמר מסביר שהשם *Bāb-ili* הוא כנראה כבר קריאה חדשה של שם עתיק יותר.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 12.
 
 ## Source
 
 894 · בָּבֶל
+G897 · Βαβυλών

@@ -34,6 +34,14 @@
 
 ה־**mèlèkh** מת זמן רב אחר כך. ובני [[Yisraʾel|ישראל]] עדיין עבדים, והם זועקים (*שמות* 2:23).
 
+## ביוונית
+
+הוגים *fa-ra-O*, וההטעמה על *O*.
+
+בברית החדשה כתוב (*Faraō* / Φαραώ). ה־פּ נעשתה *f*, וה־ע, שאין לה אות ביוונית, פינתה את מקומה ל־*a*.
+
+המילה אינה נוטה: "בת *Faraō*" נכתב בלי לשנות דבר בסוף (*גבורות הנביאים* 7:21). גם כאן לא נמסר שמו האמיתי של המלך.
+
 ## אותו השם
 
 עוד שמונה אנשים נושאים אותו.
@@ -53,9 +61,11 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך פַּרְעֹה.
 - [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 6547.
 - [אתר STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), בית טינדייל, קיימברידג'. הרשימה הזאת מפרידה בין אנשים שנושאים אותו שם.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 2.
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 כמה אנשים נושאים את השם הזה; המספר 6547 משותף לכולם.

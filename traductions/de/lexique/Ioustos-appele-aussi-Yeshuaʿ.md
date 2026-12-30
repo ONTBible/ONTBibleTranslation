@@ -31,6 +31,7 @@ Eine weitere Person trägt ihn.
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2424 · Ἰησοῦς
+G2459 · Ἰοῦστος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἰοῦστος.

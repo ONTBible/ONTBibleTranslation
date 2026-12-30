@@ -42,6 +42,12 @@ Später dient sein Name vor allem dazu, zu sagen, woher [[Yeshuaʿ-de-Natsrat|Y�
 
 *Lukas* schreibt, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] der Sohn von Yōséf war, „*wie man meinte*“ (*Lukas* 3:23).
 
+## Auf Griechisch
+
+*i-o-SSÄF* — betont wird *SSÄF*.
+
+(*Iōsēf* / Ἰωσήφ) folgt dem Hebräischen genau: Aus dem *y* am Anfang wird ein *i*, und das Griechische fügt keine Endung an. Der Name wird nicht dekliniert. Ob er der ist, der handelt (*Matthäus* 1:19), oder der, dem [[Miryam-mère-de-Yeshuaʿ|Miřyām]] versprochen ist (1:18): Geschrieben wird er immer gleich.
+
 ## Siehe auch
 
 Das Haus: [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]], der Vater.
@@ -73,5 +79,6 @@ Neun weitere Personen tragen ihn.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἰωσήφ. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

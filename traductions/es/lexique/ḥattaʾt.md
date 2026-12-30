@@ -54,3 +54,6 @@ La falta de [[Sedom|Sədom]] y de [[ʿAmorah|ʿĂmořāh]], en cambio, sí es un
 ## Source
 
 2403 b · חַטָּאת
+
+Nature : mot
+Thème : justice et faute

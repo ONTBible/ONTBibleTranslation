@@ -38,6 +38,14 @@ Y sobrevive al exilio como un canto que uno se niega a cantar: «*a orillas de l
 
 Las Bəsōřōth retoman *Zacarías* 9:9 cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entra en la ciudad montado en un asnillo: «*no temas, hija de Tsiyyōn, mira a tu* **mèlèkh**» (*Juan* 12:15). Y el *Maḥăzéh Yōḥānān* muestra al cordero ==de pie sobre el monte Tsiyyōn== (*Apocalipsis* 14:1).
 
+## En griego
+
+*si-ON* — el acento va en *ON*.
+
+El Nuevo Testamento escribe (*Siōn* / Σιών). El griego no tiene el sonido *ts*: solo conserva la *s*. La *yy* de *Tsiyyōn* ya no se escribe, queda la vocal *i*.
+
+El nombre no tiene terminación griega y nunca cambia de forma. Nuestro «Sion» viene de ahí.
+
 ## Ver también
 
 La ciudad de la que es el corazón: [[Yerushalayim|Yəřūshālayim]]. La otra altura de la ciudad: [[Mořiyyāh]].
@@ -55,3 +63,4 @@ El que la toma: [[Dāwid]]. Los que la tenían: los [[Yevousi|Yəvūsī]].
 ## Source
 
 6726 · צִיּוֹן
+G4622 · Σιών

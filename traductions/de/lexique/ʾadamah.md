@@ -54,3 +54,6 @@ Die griechischen Übersetzer schrieben für beide fast immer dasselbe Wort: *gē
 ## Source
 
 127 · אֲדָמָה
+
+Nature : mot
+Thème : terre et ciel

@@ -14,7 +14,7 @@
 
 Unas ciudades de lengua y costumbres griegas se habían aliado entre sí. Casi todas están a oriente del [[Yarden|Yařdén]]. Plinio, un autor romano, nombra diez. En su lista están [[Bet-Sheʾan|Béth Shəʾān]], que los griegos llamaban Skuthopolis, y luego [[Dammeseq|Dammèsèq]], Gerasa, y la ciudad de [[Rabbah|Řabbāh]], que entonces se llamaba Filadelfeia.
 
-Sus habitantes no viven como los [[Yehudah|Yəhūdīm]], que no comen cerdo. Allí se crían cerdos en grandes piaras (*Marcos* 5:11).
+Sus habitantes no viven como los [[Ioudaioi|Yəhūdīm]], que no comen cerdo. Allí se crían cerdos en grandes piaras (*Marcos* 5:11).
 
 ## El primero en contarlo
 
@@ -34,6 +34,6 @@ Aquellos a quienes encuentra allí: [[L-homme-des-tombes-de-Gerasa|el hombre de 
 
 ## Source
 
-— · Δεκάπολις
+G1179 · Δεκάπολις
 
 Este nombre solo nos llega por el griego.

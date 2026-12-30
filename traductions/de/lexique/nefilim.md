@@ -53,3 +53,6 @@ nəfīlīm
 ## Source
 
 5303 · נְפִלִים
+
+Nature : mot
+Thème : Temple et offrande

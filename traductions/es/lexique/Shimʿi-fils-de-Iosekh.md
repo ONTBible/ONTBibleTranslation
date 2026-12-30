@@ -10,13 +10,21 @@
 
 ## El **Shém**
 
-(*Shimʿī* / שִׁמְעִי | *Semei* / Σεμεΐ). Bajo la forma griega se encuentra un nombre hebreo hecho con el verbo *shāmaʿ*, oír. El sentido exacto no es seguro.
+(*Shimʿī* / שִׁמְעִי | *Semein* / Σεμεΐν). Bajo la forma griega se encuentra un nombre hebreo hecho con el verbo *shāmaʿ*, oír. El sentido exacto no es seguro.
 
 ## Un nombre que está en todas partes, salvo aquí
 
 Otros dieciséis hombres de la Biblia se llaman Shimʿī. Entre ellos hay hombres del santuario, un guardián de viñas, y el que tiraba piedras a [[Dawid|Dāwid]] insultándolo (*2 Samuel* 16:5-6).
 
 Este desciende de [[Dawid|Dāwid]], según *Lucas*. Su padre es [[Iosekh|Iōsēkh]] y su hijo [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Lucas* 3:26).
+
+## En griego
+
+*se-me-IN* — el acento va en *IN*.
+
+En el texto que leemos, *Lucas* escribe (*Semein* / Σεμεΐν). La *sh* se convirtió en una *s*. La *ʿ*, ese sonido apretado en el fondo de la garganta, no tiene letra en griego: desapareció, y en su lugar quedan dos vocales seguidas.
+
+La *n* del final no está en el hebreo.
 
 ## Ver también
 
@@ -55,5 +63,6 @@ Otras 17 personas lo llevan.
 ## Source
 
 — · שִׁמְעִי
+G4584 · Σεμεΐν
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Σεμεΐ. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

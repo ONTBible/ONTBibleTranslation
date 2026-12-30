@@ -25,6 +25,14 @@
 
 ==息子がやりとげることになる旅を、父が始めるのです。==ですから、*Bə-řéʾshīth* 12章を開く*lèkh-ləkhā*は、新しい動きを始めるのではありません：==止まっていた動きを、また始めるのです==。
 
+## ギリシア語で
+
+*THA-ra* — *THA*を強く発音します。
+
+*ルカ福音書*は先祖の一覧の中で(*Thara* / Θάρα)と書きます（3:34）。*Tèřaḥ*（テラʿㇵ）の*t*は*th*になり、母音は二つとも*a*です。
+
+終わりの*ḥ*、喉の奥から吐くあの息は消えました。ギリシア語の名は、母音で止まります。
+
 ## あわせて読む
 
 家：父[[Naḥor-fils-de-Serug|Nāḥōř]]（ナーʿホーㇽ）、息子の[[ʾAvřāhām]]（アヴラーハーㇺ）、[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）、[[Hāřān]]（ハーラーン）、孫の[[Lōt]]（ロ゚ーㇳ）。
@@ -38,7 +46,9 @@
 - [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary)、第18巻、T、483-484ページ、*turāḫu*、「アイベックス」の項。
 - [*Encyclopaedia Judaica*、「Terah」の項](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/terah)。月の説と、Ḥāřān（ʿハーラーン）の近くの町について。
 - [*Ancient Mesopotamian Gods and Goddesses*、「Nanna/Suen」の項](https://web.archive.org/web/20250115131043/https://oracc.museum.upenn.edu/amgg/listofdeities/nannasuen/index.html)、Oraccプロジェクト。ウルとḤāřān（ʿハーラーン）の月の神について。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 8646 · תֶּרַח
+G2291 · Θάρα

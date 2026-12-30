@@ -33,6 +33,14 @@
 
 ==第二神殿の時代==には、名は場所を移していました。西へ押されたʾĔdōm（エ˘ドーㇺ）の人々は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の南、[[Ḥevron|Ḥèvřōn]]（ʿヘヴローン）のあたりまで住みつきました。ギリシア語がイドマヤと呼ぶのは、この地方です。[[Gālīl]]（ガーリ゚ーㇽ゚）で[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）のもとに来る群衆の中に、*マルコ福音書* 3:8はイドマヤから来た人々を数えています。
 
+## ギリシア語で
+
+*i-du-MAI-a* — *MAI*を強く発音します。
+
+ギリシア語は、*マルコ福音書* 3:8で、この国を(*Idoumaia* / Ἰδουμαία)と呼びます。(*ʾĔdōm* / אֱדוֹם)（エ˘ドーㇺ）の*d*と*m*は残っています。けれども母音は変わり、*-aia*という長い終わりが足されました。
+
+ヘブライ語では、この名の中に赤が聞こえます。*Idoumaia*には、その色はもう見えません。
+
 ## あわせて読む
 
 名の持ち主：[[ʿÉsāw]]（ʿエーサーゥ）。
@@ -47,7 +55,9 @@
 - [「Edom」、*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/edom)。国境、王の道、パピルス*Anastasi VI*、そしてイドマヤについて。
 - [*Petra*, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Petra)、1911年。ばら色の岩壁と、ダマスカスや紅海へ向かう道について。
 - SBL版（2010年）の==ギリシア語本文==。イドマヤの名が出てくる節は、*マルコ福音書* 3:8だけです。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 123 · אֱדוֹם
+G2401 · Ἰδουμαία

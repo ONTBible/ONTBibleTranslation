@@ -17,6 +17,12 @@ That morning, there are two Yōḥānān in the room. [[Yoḥanan-fils-de-Zavdai
 
 The judges see that the healed man is there, and they find nothing to answer. They threaten the two disciples, then let them go (*Acts of the Apostles* 4:14-21). Of this Yōḥānān, we know only that he was of the family of the **kohén gādōl**, or close to it.
 
+## In Greek
+
+*ee-oh-AHN-nehs* — the stress is on *AHN*.
+
+In *Acts of the Apostles* 4:6, it is written (*Iōannēs* / Ἰωάννης). Greek has no *ḥ*: this sound falls away. And where the Hebrew ends in *-ān*, the Greek ends in *-ēs*, an ending that can change with the role of the name in the sentence.
+
 ## The same name
 
 Twelve other people bear it.
@@ -43,5 +49,6 @@ Twelve other people bear it.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
-The New Testament is in Greek and writes this name only this way: Ἰωάννης. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

@@ -35,6 +35,12 @@ We meet ʾĀmōn again each time his son is introduced. [[Yirmeyahu|Yiřməyāh�
 
 Much later, the Gospel of *Matthew* counts him among the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:10).
 
+## In Greek
+
+*ah-MOHS* — the stress is on *MOHS*.
+
+In *Matthew* 1:10, the Society of Biblical Literature edition writes (*Amōs* / Ἀμώς). Yet the Hebrew (*ʾĀmōn* / אָמוֹן) ends in an *n*. The Byzantine edition has this *n*: (*Amōn* / Ἀμών). His place in the list tells us who he is: he stands between [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], his father, and [[Yoʾshiyyahu|Yoʾshiyyāhū]], his son.
+
 ## See also
 
 Parents: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], the father, and [[Meshullemet|Məshullèmèth]], the mother.
@@ -52,9 +58,11 @@ One other person bears it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it fourteen times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אָמוֹן.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 — · אָמוֹן
+G301 · Ἀμώς
 
 Several people bear this name; the number 526 belongs to all of them.

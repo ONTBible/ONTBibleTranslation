@@ -50,6 +50,14 @@ Cuando [[ʾAvram|ʾAvřām]] se convierte en [[ʾAvřāhām]], el *Génesis* no 
 
 ==[[Yisraʾel|Yisřāʾél]] llegó a ser un pueblo. Y el hombre del talón se quedó debajo.==
 
+## En griego
+
+*i-a-KOB* — el acento va en *KOB*.
+
+El Nuevo Testamento lo llama (*Iakōb* / Ἰακώβ). El griego no tiene letra para la *ʿ*, y su *k* reemplaza a la *q*. El talón, *ʿāqév*, ya no se oye, pues, en su nombre.
+
+Su nombre se queda sin terminación. Otros hombres del mismo nombre recibieron una: el hijo de [[Zavday]] se llama *Iakōbos*. El hebreo, en cambio, solo tiene una forma.
+
 ## Ver también
 
 Su casa: [[Yitsḥāq]], su padre; [[ʾAvřāhām]], su abuelo. La montaña de su hermano: [[Séʿīř]].
@@ -62,7 +70,9 @@ Sus paradas: [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Shekhem|Shəkhèm]].
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas עָקֵב y עָקַב, para el talón y para el verbo. Para el sentido «suplantar»: ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987.
 - [«Jacob», *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jacob), para el otro sentido del nombre, «Dios protege», y para los nombres babilonios semejantes.
 - [*International Standard Bible Encyclopedia*, artículo «Dew»](https://www.internationalstandardbible.com/D/dew.html), 1939, para el rocío de verano.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 25 veces.
 
 ## Source
 
 3290 · יַעֲקֹב
+G2384 · Ἰακώβ

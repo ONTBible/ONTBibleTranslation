@@ -52,3 +52,6 @@ An old Jewish commentary reports something surprising. According to Rabbi Simon,
 ## Source
 
 5750 · עוֹד
+
+Nature : mot
+Thème : petits mots

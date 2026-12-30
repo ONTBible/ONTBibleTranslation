@@ -37,6 +37,14 @@
 
 彼は[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の家系の中にも、父と息子[[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]（アーモーン）の間に出てきます（*マタイ福音書* 1:10）。
 
+## ギリシア語で
+
+*ma-nas-SES* — *SES*を強く発音します。
+
+*マタイ福音書*の一覧では、この王は(*Manassēs* / Μανασσῆς)といいます。ギリシア語には*sh*の音がないので、代わりに*s*を二つ書きます。名の終わりも*-ēs*にしています。
+
+同じ節の中に、二つの形が続いて出てきます。父が彼をもうけるときは*Manassē*、今度は彼が息子をもうけるときは*Manassēs*です（*マタイ福音書* 1:10）。
+
 ## あわせて読む
 
 同じ**shém**（シェーㇺ）：[[Menashsheh-fils-de-Yosef|Yōséf（ヨーセーㇷ）の子Mənashshèh（メ˘ナッシェ）]]と、彼から出る部族[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）。
@@ -58,9 +66,11 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この王の名は24回現れます。*列王記下*に11回、*歴代誌下*に11回、*歴代誌上* 3:13に1回、*エレミヤ書* 15:4に1回です。
 - [エサルハドンの碑文、ニネベA、第5欄、54-55行](https://web.archive.org/web/2023/http://oracc.museum.upenn.edu/rinap/rinap4/Q003230/html)、ペンシルベニア大学のRINAP 4版：王たちの一覧。紹介と翻訳は[Livius](https://www.livius.org/sources/content/anet/291-esarhaddons-prism-b/)にもあります。
 - [Geza Vermes, *The Complete Dead Sea Scrolls in English*](https://archive.org/details/pdfy-Uy_BZ_QGsaLiJ4Zs)、Penguin：写本4Q381の詩編の中にある「マナセの祈り」。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 — · מְנַשֶּׁה
+G3128 · Μανασσῆς
 
 ヘブライ語本文には、この名が146回現れます（4519番）。Yōséfの息子、部族、そのほか何人かの名です。王を指すのは24回です。

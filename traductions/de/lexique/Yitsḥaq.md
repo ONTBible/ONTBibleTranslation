@@ -30,6 +30,14 @@ Sein Leben ist ruhiger als das seines Vaters. Er verlässt das Land nicht. Er s�
 
 Und als [[ʾAvřāhām]] stirbt, begräbt er ihn in [[Makhpelah|Makhpélāh]], zusammen mit [[Yishmāʿéʾl]] (25:9). An diesem Tag sind die beiden Brüder beieinander.
 
+## Auf Griechisch
+
+*i-ssa-AK* — betont wird *AK*.
+
+Das Griechische schreibt (*Isaak* / Ἰσαάκ) für (*Yitsḥāq* / יִצְחָק). Es hat weder *ts* noch *ḥ*: Aus dem ersten wird ein einfaches *s*, das zweite fällt weg. Aus dem *q* ganz hinten im Mund wird ein *k*, und am Ende kommt nichts dazu.
+
+Das Hebräische sagt „er lacht“. In *Isaak* hört man das Lachen nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[ʾAvřāhām]], der Vater, [[Sāřāh]], die Mutter, [[Yishmāʿéʾl]], der Bruder. Der Sohn: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
@@ -39,7 +47,9 @@ Das Haus: [[ʾAvřāhām]], der Vater, [[Sāřāh]], die Mutter, [[Yishmāʿéʾ
 - ==Der hebräische Text== des Codex Leningradensis, durchgezählt: Der Name steht dort hundertachtmal in dieser Form. Viermal wird er anders geschrieben, *Yisḥāq*, mit einem anderen *s*, wie in *Amos* 7:9.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort יִצְחָק: „*er lacht*“.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, S. 295: der Name, dreimal durch das Lachen erklärt, in *Genesis* 17, 18 und 21.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 20-mal.
 
 ## Source
 
 3327 · יִצְחָק
+G2464 · Ἰσαάκ

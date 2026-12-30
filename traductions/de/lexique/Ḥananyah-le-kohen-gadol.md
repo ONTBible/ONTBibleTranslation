@@ -18,6 +18,12 @@
 
 Fünf Tage später kommt Ḥănanyāh mit Ältesten und einem Anwalt, [[Tertullos]], nach [[Kaisareia-au-bord-de-la-mer|Kaisareia]] hinab. Er will [[Shaʾul-de-Tarsos|Shāʾūl]] vor dem Statthalter anklagen (*Apostelgeschichte* 24:1).
 
+## Auf Griechisch
+
+*ha-na-NI-ass* — betont wird *NI*.
+
+Die *Apostelgeschichte* nennt ihn (*Hananias* / Ἁνανίας), in 23:2 und in 24:1. Das Griechische hat das *ḥ* des Hebräischen nicht: Es behält nur einen Hauch, *h*, am Anfang. Man findet auch *Ananias*, ohne diesen Hauch. Das Ende *-yāh* ist zu *-ias* geworden, einer griechischen Endung. *Yāh*, die Kurzform von **YHWH**, hört man darin nicht mehr.
+
 ## Derselbe Name
 
 Fünfzehn weitere Personen tragen ihn.
@@ -47,5 +53,6 @@ Fünfzehn weitere Personen tragen ihn.
 ## Source
 
 — · חֲנַנְיָה
+G367 · Ἁνανίας
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἀνανίας. Das Hebräische, das hier steht, ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

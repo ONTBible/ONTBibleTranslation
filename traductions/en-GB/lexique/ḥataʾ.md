@@ -56,3 +56,6 @@ So one verb tells of the gap and of its repair. And the one who has moved away c
 ## Source
 
 2398 · חָטָא
+
+Nature : verbe
+Thème : justice et faute

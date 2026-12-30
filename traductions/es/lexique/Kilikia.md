@@ -14,7 +14,7 @@ Es una costa, al mediodía de la Turquía de hoy, muy cerca de Siria. La encierr
 
 ## El país de Shāʾūl
 
-Su gran ciudad es [[Tarsos]], donde nació [[Shaʾul-de-Tarsos|Shāʾūl]] (*Hechos de los Apóstoles* 22:3). Cuando unos soldados lo detienen en [[Yerushalayim|Yəřūshālayim]], se presenta por ahí: «*Soy un* [[Yehudah|Yəhūdī]]*, de* [[Tarsos]] *en Kilikia*» (*Hechos de los Apóstoles* 21:39).
+Su gran ciudad es [[Tarsos]], donde nació [[Shaʾul-de-Tarsos|Shāʾūl]] (*Hechos de los Apóstoles* 22:3). Cuando unos soldados lo detienen en [[Yerushalayim|Yəřūshālayim]], se presenta por ahí: «*Soy un* [[Ioudaioi|Yəhūdī]]*, de* [[Tarsos]] *en Kilikia*» (*Hechos de los Apóstoles* 21:39).
 
 También hay gente de Kilikia entre los que discuten con [[Stefanos]], justo antes de su muerte (*Hechos de los Apóstoles* 6:9). El texto no dice si [[Shaʾul-de-Tarsos|Shāʾūl]] estaba con ellos ese día.
 
@@ -31,4 +31,4 @@ Su ciudad: [[Tarsos]]. Su hombre: [[Shaʾul-de-Tarsos|Shāʾūl]]. La gran ciuda
 
 ## Source
 
-— · Κιλικία
+G2791 · Κιλικία

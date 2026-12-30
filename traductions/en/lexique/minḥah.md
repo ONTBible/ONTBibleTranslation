@@ -46,3 +46,6 @@ The old gesture is not far away. You come before someone greater than you, and y
 ## Source
 
 4503 · מִנְחָה
+
+Nature : mot
+Thème : Temple et offrande

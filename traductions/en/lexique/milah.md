@@ -44,6 +44,9 @@ One detail is easy to miss. [[ʾAvraham|ʾAvřāhām]] does it to himself, to [[
 
 — · מִילָה
 
+Nature : mot
+Thème : Temple et offrande
+
 The Hebrew Bible does not use this noun in this form: so it has no number. It uses the verb the noun comes from, *mūl* (4135 a), thirty-four times, including *Genesis* 17:10. It also has a related noun, מוּלָה (4139), only once, in *Exodus* 4:26. The form **mīlāh** comes from the rabbis, who give this name to the act.
 
 Root: 4135 a · *mūl*.

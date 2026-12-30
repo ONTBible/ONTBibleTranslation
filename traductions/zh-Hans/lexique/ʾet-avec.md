@@ -53,3 +53,6 @@
 ## Source
 
 854 · אֵת
+
+Nature : mot
+Thème : petits mots

@@ -35,6 +35,14 @@ When the hour of the endowment comes, she is the one who hears, who prepares the
 
 ==After this departure, she disappears from the story.== Her death is not told. The text tells only of the death of her nurse, [[Devorah-nourrice-de-Rivqah|Dəvōřāh]], under an oak near [[Bet-ʾEl|Béth-ʾÉl]] (*Genesis* 35:8), and, through the mouth of the dying [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], that she rests at [[Makhpelah|Makhpélāh]] with [[Yitsḥāq]] (49:31).
 
+## In Greek
+
+*ray-BAYK-kah* — the stress is on *BAYK*.
+
+The letter to the *Romans* writes (*Rebekka* / Ῥεβέκκα). The *v* is written with the letter *b*. The *q*, which Greek does not have, becomes a *k*, and this *k* is double.
+
+In Hebrew, the two consonants in the middle touch: *Řiv-qāh*. The Greek has slipped an *e* between them. Our “Rebecca” comes from there.
+
 ## See also
 
 The house she comes from: [[Lāvān]] her brother, [[Naḥor-fils-de-Teraḥ|Nāḥōř]] and [[Milkāh]] her grandparents, [[Ḥāřān]].
@@ -50,3 +58,4 @@ Her house: [[Yitsḥāq]] her **ʾīsh**, [[ʿÉsāw]] and [[Yaʿaqov-fils-de-Yi
 ## Source
 
 7259 · רִבְקָה
+G4479 · Ῥεβέκκα

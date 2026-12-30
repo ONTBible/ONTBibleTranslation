@@ -23,6 +23,12 @@ The texts do not agree on this name. *Matthew* calls [[Kefaʾ|Shimʿōn]] [[Kefa
 
 Two readings: two names for one man, or *Yōnāh* understood as a short form of *Yōḥānān*. The two names did get mixed in Greek: some of the manuscripts of the Septuagint write *Iōnas* for a [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]], in *1 Chronicles* 26:3. ==The ONT does not decide.== *Yōnāh*, the dove, is the name of the **nāvīʾ** whom the sea throws back.
 
+## In Greek
+
+*ee-oh-AHN-nehs* — the stress is on *AHN*.
+
+In *John*, his Greek name is (*Iōannēs* / Ἰωάννης), but you read it only in the form *Iōannou*, “of Yōḥānān”. Greek has no *ḥ*: the sound has dropped out. The name was given a Greek ending, and this ending is what changes here to say “of”.
+
 ## See also
 
 Son: [[Kéfāʾ]].
@@ -56,5 +62,6 @@ Twelve other people bear it.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
 The name exists in Hebrew (3110), but for other men, first of all Yōḥānān son of Qāřéaḥ. This one comes to us only from the Greek, Ἰωάννου.

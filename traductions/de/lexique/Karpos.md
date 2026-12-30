@@ -24,6 +24,6 @@ Der Winter naht, und [[Shaʾul-de-Tarsos|Shāʾūl]] ist im Gefängnis. Er bitte
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2591 · Κάρπος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κάρπος.

@@ -79,6 +79,9 @@ ha-roʾeh · Roʾeh
 
 7203 a · רֹאֶה
 
+Nature : mot
+Thème : parole
+
 This number is that of the seer, a title. The five uses are in *1 Samuel* 9 (9:9 twice, 9:11, 9:18 and 9:19), always with the article: הָרֹאֶה, “the seer”. The same word without the article means “seeing”, in the sense of “in the act of seeing”. It is then a form of the verb *řāʾāh* (7200), as in *Genesis* 13:15.
 
 The dictionaries also place under the verb five other verses where the word is nevertheless a title: Shəmūʾél the **řoʾèh** (*1 Chronicles* 9:22, 26:28 and 29:29) and Ḥănānī the **řoʾèh** (*2 Chronicles* 16:7 and 16:10).

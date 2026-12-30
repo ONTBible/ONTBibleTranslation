@@ -43,6 +43,12 @@
 
 最後に、*マルコ福音書* 2:26は、パンの出来事を、**kohén gādōl**（コヘーン・ガードーㇽ゚）、つまり**kohănīm**（コハ˘ニーㇺ）の第一の者であるʾÈvyāthāř（エヴヤーサ゚ーㇽ）の時代のこととしています。*サムエル記上* 21章では、パンを与えるのは彼の父です。
 
+## ギリシア語で
+
+*a-bi-a-THAR* — *THAR*を強く発音します。
+
+*マルコ福音書* 2:26は彼を(*Abiathar* / Ἀβιαθάρ)と呼びます。新約聖書で彼が出てくるのは、ここだけです。名は*è*ではなく、*a*で始まります。*v*は*b*になりました。*y*は母音の*i*になり、その後に*a*が続きます。終わりの*r*は残り、ギリシア語の語尾はついていません。
+
 ## あわせて読む
 
 家：父[[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]]（ア˘ʿヒーメレ゚ッㇸ）。
@@ -53,7 +59,9 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は30回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֶבְיָתָרの項。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 54 · אֶבְיָתָר
+G8 · Ἀβιαθάρ

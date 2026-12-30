@@ -35,6 +35,12 @@ Entierran a ʾĀmōn en el jardín de [[ʿUzzaʾ-du-jardin|ʿUzzāʾ]], donde ya
 
 Mucho más tarde, el Evangelio de *Mateo* lo cuenta entre los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 1:10).
 
+## En griego
+
+*a-MOS* — el acento va en *MOS*.
+
+En *Mateo* 1:10, la edición de la Society of Biblical Literature escribe (*Amōs* / Ἀμώς). Sin embargo, el hebreo (*ʾĀmōn* / אָמוֹן) termina en *n*. La edición bizantina tiene esa *n*: (*Amōn* / Ἀμών). Es el lugar en la lista lo que dice de quién se trata: entre [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], su padre, y [[Yoʾshiyyahu|Yoʾshiyyāhū]], su hijo.
+
 ## Ver también
 
 Sus padres: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], su padre, y [[Meshullemet|Məshullèmèth]], su madre.
@@ -52,9 +58,11 @@ Otra persona lo lleva.
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí catorce veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אָמוֹן.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 — · אָמוֹן
+G301 · Ἀμώς
 
 Varias personas llevan este nombre; el número 526 es el de todas ellas.

@@ -34,6 +34,14 @@ The second starts from the word: ==the Hebrew is the one who comes from the othe
 
 *ʿIvřī* has also been compared with the *Ḫabiru*, mentioned in more than two hundred and fifty texts of the Near East. They are displaced people, who depend on a master, and who are found in several lands: a condition, not a people. The link with the Hebrews has been discussed for more than a century, and we cannot simply say that they are the same.
 
+## In Greek
+
+*AY-bayr* — the stress is on *AY*.
+
+*Luke* 3:35 writes (*Eber* / Ἔβερ). The *ʿ* at the beginning has no letter in Greek: it drops out. The *v* becomes *b*, and nothing is added at the end.
+
+In Hebrew, the name is also an everyday word, “the other side”. Greek keeps the sound, and this meaning can no longer be heard.
+
 ## See also
 
 His house: [[Shelaḥ|Shèlaḥ]] his father, [[ʾAřpakhshad]] his grandfather; his sons [[Peleg|Pèlèg]] and [[Yoqtān]].
@@ -54,9 +62,11 @@ Four other people bear it.
 - [==The Greek Bible, the Septuagint==, *Genesis* 14](https://www.ellopos.net/elpenor/physis/septuagint-genesis/14.asp?pg=2), verse 13: Ἄβραμ τῷ περάτῃ.
 - [Flavius Josephus, *Jewish Antiquities*, I, 6](https://www.gutenberg.org/ebooks/2848), English translation by William Whiston: it is from Heber that the Jews were first called “Hebrews”.
 - [“Ḫabiru”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/habiru): Moshe Greenberg describes these people in it, then the article sums up the debate about the Hebrews.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · עֵבֶר
+G1443 · Ἔβερ
 
 Several people bear this name; the number 5677 belongs to all of them.

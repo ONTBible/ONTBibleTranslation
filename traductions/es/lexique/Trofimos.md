@@ -30,6 +30,6 @@ Lo volvemos a encontrar en una carta. [[Shaʾul-de-Tarsos|Shāʾūl]] da noticia
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5161 · Τρόφιμος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Τρόφιμος.

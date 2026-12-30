@@ -132,4 +132,7 @@ La ONT coloca, pues, la enseñanza entre las cinco tareas que cuenta para el **n
 
 4175 + 4176 · מוֹרֶה
 
+Nature : mot
+Thème : parole
+
 Los diccionarios dan dos números a esta palabra. 4176: el lugar (*Génesis* 12:6; *Deuteronomio* 11:30; *Jueces* 7:1). 4175: el nombre común (*Joel* 2:23, dos veces; *Salmos* 84:7 (84:6)). Esta página reúne los dos, porque ==el lugar lleva el nombre de la cosa==.

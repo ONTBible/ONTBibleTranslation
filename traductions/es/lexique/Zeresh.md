@@ -21,7 +21,7 @@ A Zèřèsh se la nombra la primera en responder: que levanten un poste de cincu
 
 Al día siguiente, todo se ha dado la vuelta. El rey ha obligado a [[Haman|Hāmān]] a conducir a [[Mordekhai|Mořdŏkhay]] a caballo por la ciudad, gritando sus honores. [[Haman|Hāmān]] vuelve con la cabeza cubierta.
 
-Zèřèsh y los consejeros cambian entonces de tono. Si [[Mordekhai|Mořdŏkhay]] es de la descendencia de los [[Yehudah|Yəhūdīm]], «*no podrás nada contra él, caerás ante él*» (*Ester* 6:13). Todavía están hablando cuando los servidores del rey vienen a buscar a [[Haman|Hāmān]]. Él termina en el poste que Zèřèsh había aconsejado. El libro no dice qué fue de ella.
+Zèřèsh y los consejeros cambian entonces de tono. Si [[Mordekhai|Mořdŏkhay]] es de la descendencia de los [[Ioudaioi|Yəhūdīm]], «*no podrás nada contra él, caerás ante él*» (*Ester* 6:13). Todavía están hablando cuando los servidores del rey vienen a buscar a [[Haman|Hāmān]]. Él termina en el poste que Zèřèsh había aconsejado. El libro no dice qué fue de ella.
 
 ## Ver también
 

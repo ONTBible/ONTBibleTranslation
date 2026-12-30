@@ -53,3 +53,6 @@ Das Hebräische hat ein zweites Wort für „mit“: *ʿim*. Oft kann eines für
 ## Source
 
 854 · אֵת
+
+Nature : mot
+Thème : petits mots

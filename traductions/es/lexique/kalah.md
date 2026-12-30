@@ -61,3 +61,6 @@ Una palabra de la misma familia, *killāyōn*, dice el desgaste y la ruina: los 
 ## Source
 
 3615 + 3617 · כָּלָה
+
+Nature : verbe
+Thème : vie et mort

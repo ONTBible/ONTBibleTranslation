@@ -25,6 +25,14 @@ Sie wird schwanger, und sie verbirgt sich fünf Monate (1:24). Dann kommt [[Miry
 
 Nach der Geburt, am achten Tag, wollen die Angehörigen das Kind wie seinen Vater nennen. ==Sie lehnt ab==: „*Nein, er wird* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *heißen*“ (1:60). Man hält ihr entgegen, dass niemand in ihrer Verwandtschaft diesen Namen trägt. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], der stumm ist, schreibt ihn auf eine Tafel, und sein Mund öffnet sich (1:61-64).
 
+## Auf Griechisch
+
+*é-li-SSA-bét* — betont wird *SSA*.
+
+Nur *Lukas* nennt sie: (*Elisabet* / Ἐλισάβετ). Das *sh* ist zu *s* geworden, das *v* zu *b*, und das *ʿ* am Ende ist verschwunden. An seiner Stelle hat das Griechische ein *t*, das im Hebräischen nicht steht.
+
+Daher kommt unser Name „Elisabeth“. In dieser Form hört man weder *shèvaʿ*, „sieben“, noch den Gedanken an das Schwören.
+
 ## Siehe auch
 
 Ihr Haus: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], ihr **ʾīsh**, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], ihr Sohn; ihre Verwandte [[Miryam-mère-de-Yeshuaʿ|Miřyām]]; [[Sāřāh]], deren Alter bei ihr wiederkehrt.
@@ -48,5 +56,6 @@ Eine weitere Person trägt ihn.
 ## Source
 
 — · אֱלִישֶׁבַע
+G1665 · Ἐλισάβετ
 
 Sie kommt nur durch das Griechische der Bəsōřōth zu uns, Ἐλισάβετ. Im hebräischen Text hat dieser Name die Nummer 472, und er steht dort nur einmal, für die Frau von ʾAhăřon.

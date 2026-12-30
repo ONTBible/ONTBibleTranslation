@@ -32,6 +32,12 @@ Eines Nachts glaubt die Stadt, [[Shimshon|Shimshōn]] in der Hand zu haben. Man 
 
 *Zefanja* 2:4 spielt mit ihrem Namen: *ʿAzzāh ʿăzūvāh thihyèh*, „*ʿAzzāh wird verlassen sein*“. Für das Ohr liegen die beiden Wörter ganz nah beieinander. ==Wenn der Name an die Stärke denken ließ, so lässt der **nāvīʾ** darin die Verlassenheit hören.==
 
+## Auf Griechisch
+
+*GA-sa* — betont wird *GA*.
+
+Das Neue Testament nennt die Stadt einmal, an der Straße, die von [[Yerushalayim|Yəřūshālayim]] hinabführt (*Apostelgeschichte* 8:26). Es schreibt (*Gaza* / Γάζα). Das *ʿ* am Anfang ist zu einem *g* geworden. Das doppelte *z* des Hebräischen ist einfach geworden, und das *h* am Ende ist verschwunden. Der Name wird gebeugt wie ein griechisches Wort: Der Vers schreibt *eis Gazan*, „nach Gaza“.
+
 ## Siehe auch
 
 Ihre Nachbarin: [[Gerar|Gəřāř]].
@@ -44,7 +50,9 @@ Die dort gewohnt haben: der [[Kenaʿani|Kənaʿănī]], dann die [[Pelishtim|Pə
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/gaza), 2. Aufl., 2007, im Artikel „Gaza“: der ägyptische Stützpunkt seit Thutmosis III., dann die Philisterstadt.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort עַזָּה: die griechische, die arabische und die assyrische Form, und die südlichste der fünf Städte.
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Gaza), Verlag Zondervan, im Artikel „Gaza“: die Bedeutung „stark“ und die Straße der Karawanen und der Heere.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 5804 · עַזָּה
+G1048 · Γάζα

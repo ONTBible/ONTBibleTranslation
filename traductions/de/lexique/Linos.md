@@ -23,6 +23,6 @@ Die Bibel überliefert von ihm nur diesen Gruß. Sie sagt weder, welchen Beruf e
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3044 · Λίνος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Λίνος.

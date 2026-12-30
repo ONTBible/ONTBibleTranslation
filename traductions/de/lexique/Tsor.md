@@ -37,6 +37,14 @@ Der Text spricht zum König einer wirklichen Stadt und schreibt ihm eine Geschic
 
 Zur Zeit von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist die Stadt immer noch da. Leute kommen aus der Gegend von Tsoř und [[Tsidon|Tsīdon]], um ihn zu hören (*Markus* 3:8). Er selbst kommt durch dieses Gebiet, und eine Frau, die nicht aus [[Yisřāʾél]] ist, bittet ihn dort um die Krümel, die vom Tisch fallen (*Markus* 7:24-30). Später löscht ein Schiff seine Ladung in Tsoř; man findet dort Jünger, man bleibt sieben Tage, dann begleiten alle, ==auch Frauen und Kinder==, die Reisenden aus der Stadt hinaus und knien am Ufer nieder, um zu beten (*Apostelgeschichte* 21:3-6).
 
+## Auf Griechisch
+
+*TÜ-ross* — betont wird *TÜ*.
+
+Auf Griechisch heißt die Stadt (*Turos* / Τύρος). Aus dem *ts* von *Tsoř* ist ein *t* geworden, aus dem *o* ein *u*. Mit der Endung *-os* lässt sich der Name deklinieren. Die Bewohner sind die (*Turioi* / Τύριοι).
+
+*Matthäus* 11:21 nennt sie neben [[Tsidon|Tsīdon]]. Die beiden hebräischen Namen beginnen mit demselben Buchstaben, *ts*. Auf Griechisch beginnt der eine mit *t*, der andere mit *s*.
+
 ## Siehe auch
 
 Ihre Nachbarin: [[Tsīdon]]. Was sie geliefert hat: die Zedern des [[Levanon|Ləvānōn]]. Der sie belagert hat: [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Ihre Soldaten von weit her: [[Pāřas]]. Was sie von sich sagte: **kālīl**.
@@ -47,7 +55,9 @@ Ihre Nachbarin: [[Tsīdon]]. Was sie geliefert hat: die Zedern des [[Levanon|Lə
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort צֹר. Der Name schreibt sich im Phönizischen genauso, und im Assyrischen *Ṣurru*, schon seit den Amarna-Briefen. Klein gibt dem gewöhnlichen Wort *tsoř* die Bedeutung „*Fels, Feuerstein*“.
 - [Plinius der Ältere, *Naturgeschichte*, V, 76](https://en.wikisource.org/wiki/Natural_History_%28Rackham,_Jones,_%26_Eichholz%29/Book_5): Die Insel war vom Land durch einen sehr tiefen Meeresarm getrennt, siebenhundert Schritt breit. [Strabon, *Geographie*, XVI, 2, 23](https://www.gutenberg.org/ebooks/44886), erzählt vom Damm Alexanders und von den beiden Häfen.
 - [Die Septuaginta, griechischer Text der Ausgabe Brenton](https://ebible.org/grcbrent/EZK28.htm), *Ezechiel* 28:14 — „*Zu dem Cherub habe ich dich gestellt auf den heiligen Berg Gottes*“.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 12-mal.
 
 ## Source
 
 6865 · צֹר
+G5184 · Τύρος

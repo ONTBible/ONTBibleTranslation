@@ -28,6 +28,14 @@ Engendra a [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], que engendra a [[Noaḥ]].
 
 Los otros textos antiguos cuentan de otra manera. El Pentateuco samaritano le da 720 años, y muere también el año de las aguas. Antiguos manuscritos de la Septuaginta lo hacen engendrar a los 167 años, y entonces habría vivido ==catorce años después del **mabbūl**==, sin haber subido al arca. Otros manuscritos llevan 187, como el hebreo: es probablemente la corrección de un copista que había hecho la cuenta.
 
+## En griego
+
+*ma-thu-sa-LA* — el acento va en *LA*.
+
+*Lucas* lo llama (*Mathousala* / Μαθουσαλά). Al griego le faltan dos sonidos del hebreo. La *sh* se vuelve *s*. La *ḥ* del final cae, y el nombre termina en la vocal *a*.
+
+No se añade ninguna terminación. Nuestro «Matusalén» conserva casi entera esta forma.
+
 ## Ver también
 
 Su casa: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], su padre; [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], su hijo; [[Noaḥ]], su nieto.
@@ -41,6 +49,7 @@ Lo que toca su **shém**: el **mabbūl**, cuya fecha el capítulo deja calcular,
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los números son los de *Génesis* 5:25-28 y 7:6, sumados aquí.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, páginas 132 a 134. Da «hombre del dardo» como la explicación común, propone ver en él un nombre divino, y compara los números del hebreo, del samaritano y de la Septuaginta.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מְתוּשֶׁלַח. Pone un signo de interrogación a «hombre del dardo» y considera más probable un origen babilonio; y en la entrada שֶׁלַח, «dardo, arma».
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Formes
 
@@ -49,3 +58,4 @@ Məthūshèlaḥ
 ## Source
 
 4968 · מְתוּשֶׁלַח
+G3103 · Μαθουσαλά

@@ -15,7 +15,7 @@
 
 Timotheos vive en [[Lustra]]. Su madre, [[Eunike|Eunikē]], es del pueblo de [[Yisraʾel|Yisřāʾél]] y se ha unido a los discípulos. Su padre es griego. En las ciudades vecinas se habla bien de él.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quiere llevarlo consigo. Pero todos los [[Yehudah|Yəhūdīm]] de la región saben que su padre es griego. [[Shaʾul-de-Tarsos|Shāʾūl]] le hace, pues, recibir la **mīlāh**, el signo inciso en la carne (*Hechos de los Apóstoles* 16:3). Luego parten.
+[[Shaʾul-de-Tarsos|Shāʾūl]] quiere llevarlo consigo. Pero todos los [[Ioudaioi|Yəhūdīm]] de la región saben que su padre es griego. [[Shaʾul-de-Tarsos|Shāʾūl]] le hace, pues, recibir la **mīlāh**, el signo inciso en la carne (*Hechos de los Apóstoles* 16:3). Luego parten.
 
 Una carta se remonta más lejos. Antes que él, su abuela [[Lois|Lōis]] y su madre se apoyaban ya en **ʾĔlohīm** (*2 Timoteo* 1:5). Desde muy pequeño, conoce los textos de [[Yisraʾel|Yisřāʾél]] (*2 Timoteo* 3:15).
 
@@ -50,6 +50,6 @@ Su casa: [[Eunike|Eunikē]], su madre.
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5095 · Τιμόθεος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Τιμόθεος.

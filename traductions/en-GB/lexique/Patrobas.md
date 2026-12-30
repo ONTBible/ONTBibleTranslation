@@ -24,6 +24,6 @@ They were with other brothers, whom the letter greets without naming them. We kn
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3969 · Πατροβᾶς
 
 This name comes to us only from the Greek of the New Testament: Πατροβᾶς.

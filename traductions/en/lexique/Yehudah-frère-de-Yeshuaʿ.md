@@ -40,6 +40,14 @@ The Twelve include another [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]],
 
 Under the emperor *Domitianus* (Domitian), the grandsons of Yəhūdāh, who was said to be the master's brother by blood, are denounced: they are of the house of [[Dāwid]]. They are brought before him. He asks them what they own. A piece of land of thirty-nine acres, they answer, which they work themselves and on which they pay the tax. ==They show their hands==, hardened by work. The emperor takes them for simple people, and sends them away.
 
+## In Greek
+
+*ee-OO-dahs* — the stress is on *OO*.
+
+His Greek name is (*Ioudas* / Ἰούδας). The two *h*'s of *Yəhūdāh* are no longer written, and an *s* finishes the name. *Mark* 6:3 writes *Iouda*, “of Yəhūdāh”.
+
+The letter that bears this name opens with this word, *Ioudas* (*Jude* 1:1). Our “Jude” comes from there.
+
 ## See also
 
 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, son of Yaʿăqov]], the son of [[Leʾah|Léʾāh]] whose **shém** he bears; [[Yehudah|Yəhūdāh]], the tribe and the country that also bear it. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]], the other [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] of the *Bəsōřōth*, not to be confused with him.
@@ -74,5 +82,6 @@ Eleven other people bear it.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
 This man does not appear in any Hebrew verse; he comes to us only from the Greek, Ἰούδας.

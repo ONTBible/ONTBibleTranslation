@@ -16,7 +16,7 @@ At [[Antiokheia-de-Syrie|Antiokheia]], a **nāvīʾ** named [[Agabos]] announces
 
 ## Out, all the Yəhūdīm
 
-Klaudios orders all the [[Yehudah|Yəhūdīm]] to leave [[Rome|Rōmē]] (*Acts of the Apostles* 18:2). The text does not say why.
+Klaudios orders all the [[Ioudaioi|Yəhūdīm]] to leave [[Rome|Rōmē]] (*Acts of the Apostles* 18:2). The text does not say why.
 
 ==This order throws a man and his **ʾishshāh** onto the roads: [[Akulas]] and [[Priskilla]].== They leave Italy and settle in [[Korinthos]]. It is there that [[Shaʾul-de-Tarsos|Shāʾūl]] meets them and works with them.
 
@@ -37,6 +37,7 @@ These chapters say only “Caesar”. They do not give his name. It may already 
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2804 · Κλαύδιος
+G2541 · Καῖσαρ
 
 This name comes to us only from the Greek of the New Testament: Κλαύδιος.

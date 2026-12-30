@@ -6,7 +6,7 @@
 
 - *r*: mit der Zungenspitze gerollt, „rrr“, wie im Spanischen, Italienischen oder Arabischen.
 - *ü*: wie in „grün“.
-- *ss* (geschrieben *s*): immer scharf, wie in „Wasser“, und auch am Wortende zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 
 ## Der **Shém**
 
@@ -25,6 +25,6 @@ Derselbe Satz geht weiter mit [[Persis]], einer dritten Frau, die aus demselben 
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5173 · Τρυφῶσα
 
 Diesen Namen kennen wir nur aus dem Griechischen des Neuen Testaments: Τρυφῶσα.

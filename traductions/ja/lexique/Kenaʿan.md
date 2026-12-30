@@ -38,6 +38,12 @@
 
 海岸の人々は、盛んに商いをする人々でした。この名は、ついには==「商人」==を意味するようになりました。*ゼファニヤ書* 1:11が「*Kənaʿan（ケ˘ナʿアン）の民はみな滅ぼされた*」と書くとき、それは[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の商人たちのことです。
 
+## ギリシア語で
+
+*kha-NA-an* — *NA*を強く発音します。
+
+新約聖書は、この地を(*Khanaan* / Χανάαν)と呼びます。*使徒言行録*の中です（7:11と13:19）。(*Kənaʿan* / כְּנַעַן)（ケ˘ナʿアン）の*k*は*kh*になり、そのあとのごく短い母音は*a*になりました。*ʿ*（ʿァ）にあたる文字は、ギリシア語にはありません。それが落ちて、二つの*a*が隣り合っています。この名に、ギリシア語の語尾はついていません。
+
 ## あわせて読む
 
 家：父[[Ḥām]]（ʿハーㇺ）、祖父[[Noaḥ]]（ノァʿㇵ）、おじの[[Shem-fils-de-Noaḥ|Shém]]（シェーㇺ）と[[Yafet|Yèfèth]]（イェフェㇲ゚）。
@@ -50,7 +56,9 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、כְּנַעַןの項。名の起源がはっきりしないことと、*Kinaḫna*、*Kinaḫḫi*という形について。
 - [*Encyclopaedia Judaica*、「Canaan, Land of」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/canaan-land)。el-Amarnaの手紙、紫の染料、「商人」という意味について。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、184ページから201ページ。*創世記* 9:25の言葉と、「低い地」について。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 3667 a · כְּנָעַן
+G5477 · Χανάαν

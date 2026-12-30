@@ -30,6 +30,7 @@ He writes to the governor, [[Felix|Fēlix]]. ==In his letter, he says that he re
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3079 · Λυσίας
+G2804 · Κλαύδιος
 
 This name comes to us only from the Greek of the New Testament: Λυσίας.

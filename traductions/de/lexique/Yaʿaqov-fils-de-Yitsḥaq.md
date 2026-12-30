@@ -50,6 +50,14 @@ Als [[ʾAvram|ʾAvřām]] zu [[ʾAvřāhām]] wird, nennt die *Genesis* ihn nie 
 
 ==[[Yisraʾel|Yisřāʾél]] ist ein Volk geworden. Und der Mann mit der Ferse ist darunter geblieben.==
 
+## Auf Griechisch
+
+*i-a-KOB* — betont wird *KOB*.
+
+Das Neue Testament nennt ihn (*Iakōb* / Ἰακώβ). Das Griechische hat keinen Buchstaben für das *ʿ*, und statt des *q* steht dort ein *k*. Die Ferse, *ʿāqév*, hört man darin also nicht mehr.
+
+Sein Name bleibt ohne Endung. Andere Männer mit demselben Namen haben eine bekommen: Der Sohn von [[Zavday]] heißt *Iakōbos*. Das Hebräische dagegen kennt nur eine Form.
+
 ## Siehe auch
 
 Das Haus: [[Yitsḥāq]], der Vater, [[ʾAvřāhām]], der Großvater. Der Berg des Bruders: [[Séʿīř]].
@@ -62,7 +70,9 @@ Seine Stationen: [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Shekhem|Shəkhèm]]
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter den Stichwörtern עָקֵב und עָקַב, für die Ferse und für das Verb. Für die Bedeutung „verdrängen“: ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987.
 - [„Jacob“, *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jacob), für die andere Bedeutung des Namens, „Gott schützt“, und für die ähnlichen babylonischen Namen.
 - [*International Standard Bible Encyclopedia*, Artikel „Dew“](https://www.internationalstandardbible.com/D/dew.html), 1939, zum Tau im Sommer.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 25-mal.
 
 ## Source
 
 3290 · יַעֲקֹב
+G2384 · Ἰακώβ

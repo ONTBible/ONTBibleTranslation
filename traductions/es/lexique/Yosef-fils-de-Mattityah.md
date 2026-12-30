@@ -16,6 +16,12 @@ La lista de *Lucas* 3 contiene tres. El primero es [[Yosef-epoux-de-Miryam|el es
 
 En las familias se retomaban de buena gana los nombres de los mayores. Este es el hijo de [[Mattityah-fils-de-ʿAmos|Mattithyāh]] y el padre de [[Ianna]]. No se sabe nada más sobre él.
 
+## En griego
+
+*i-o-SEF* — el acento va en *SEF*.
+
+*Lucas* 3:24 escribe (*Iōsēf* / Ἰωσήφ). La *y* hebrea se vuelve una *i*, y no se añade nada al final. En esa larga lista, una palabrita, *tou*, «del», va delante de cada nombre y une al hijo con el padre.
+
 ## Ver también
 
 Su casa: [[Mattityah-fils-de-ʿAmos|Mattithyāh]], su padre.
@@ -45,5 +51,6 @@ Otras nueve personas lo llevan.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰωσήφ. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

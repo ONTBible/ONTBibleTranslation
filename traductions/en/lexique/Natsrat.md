@@ -36,7 +36,7 @@ The scorn also comes from next door. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]
 
 ## A name that becomes a title
 
-The sign placed on the cross says, in Hebrew, in Latin and in Greek: ==“[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] the *Nazōraios*, the **mèlèkh** of the [[Yehudah|Yəhūdīm]]”== (*John* 19:19-20). It is the word of *Matthew* 2:23, which Bibles usually render “of Nazareth”.
+The sign placed on the cross says, in Hebrew, in Latin and in Greek: ==“[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] the *Nazōraios*, the **mèlèkh** of the [[Ioudaioi|Yəhūdīm]]”== (*John* 19:19-20). It is the word of *Matthew* 2:23, which Bibles usually render “of Nazareth”.
 
 And those who follow him receive the same name: “the sect of the *Nazōraioi*” (*Acts of the Apostles* 24:5).
 
@@ -57,6 +57,8 @@ Nātsəřath
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3478 · Ναζαρέθ
+G3478 · Ναζαρέτ
+G3478 · Ναζαρά
 
 The name comes to us only from the Greek of the Bəsōřōth, which writes it Ναζαρέτ, Ναζαρέθ or Ναζαρά depending on the passage. No book of the Hebrew Bible has it. Its Hebrew consonants, נצרת, are attested only later, on an inscription from Caesarea (3rd-4th century) that lists the divisions of the **kohănīm** — ==without vowels==. So no form with vowel points can be given without inventing it.

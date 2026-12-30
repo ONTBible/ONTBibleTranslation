@@ -51,3 +51,6 @@ Bei „schaffen“ gibt es übrigens eine ähnliche Vermutung: Vielleicht hat da
 ## Source
 
 1254 a · בָּרָא
+
+Nature : verbe
+Thème : vie et mort

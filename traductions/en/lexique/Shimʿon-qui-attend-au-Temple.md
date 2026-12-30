@@ -33,6 +33,14 @@ Then he turns to [[Miryam-mère-de-Yeshuaʿ|Miřyām]]. Because of this child, m
 
 The story does not speak of him again. People often imagine him as very old, because he speaks of going away. The text does not say so. Some Christians still sing his prayer.
 
+## In Greek
+
+*sü-may-OHN* — the stress is on *OHN*.
+
+In (*Sumeōn* / Συμεών), the Hebrew *sh* has become an *s*, because Greek does not have this sound. The *ʿ*, tight and deep in the throat, has disappeared, but an *e* is read at that spot: the name has three syllables, where the Hebrew has two.
+
+It takes no ending. Our “Simeon” comes from this form, and our “Simon” from the other.
+
 ## See also
 
 The child: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. His parents: [[Miryam-mère-de-Yeshuaʿ|Miřyām]] and [[Yosef-epoux-de-Miryam|Yōséf]]. The woman who arrives at the same hour, and who is eighty-four years old or more: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]].
@@ -63,5 +71,6 @@ Thirteen other people bear it, not counting [[Kefaʾ|Kéfāʾ]], who was first c
 ## Source
 
 — · שִׁמְעוֹן
+G4826 · Συμεών
 
 This man comes to us only from the Greek of *Luke*, Συμεών. The Hebrew given here is the name that stands behind it.

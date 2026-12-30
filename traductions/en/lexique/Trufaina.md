@@ -24,6 +24,6 @@ She is named with [[Trufosa|Trufōsa]], whose name comes from the same word. Wer
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5170 · Τρύφαινα
 
 This name comes to us only from the Greek of the New Testament: Τρύφαινα.

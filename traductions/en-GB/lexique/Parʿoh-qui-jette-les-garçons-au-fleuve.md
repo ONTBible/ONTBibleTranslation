@@ -34,6 +34,14 @@ When he has become a man, [[Mosheh|Moshèh]] kills a [[Mitsri|Mitsřī]] who was
 
 The **mèlèkh** dies long afterwards. The sons of [[Yisraʾel|Yisřāʾél]] are still slaves, and they cry out (*Exodus* 2:23).
 
+## In Greek
+
+*fah-rah-OH* — the stress is on *OH*.
+
+The New Testament writes (*Faraō* / Φαραώ). The *p* has become *f*, and the *ʿ*, which has no letter in Greek, has given way to an *a*.
+
+The word never changes its form: “the daughter of *Faraō*” is written with nothing changed at the end (*Acts of the Apostles* 7:21). Here too, the king's real name is not given.
+
 ## The same name
 
 Eight other people bear it.
@@ -53,9 +61,11 @@ Eight other people bear it.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under פַּרְעֹה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 6547.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 Several people bear this name; the number 6547 belongs to all of them.

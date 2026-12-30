@@ -27,6 +27,14 @@ A woman comes in, breaks a flask of very costly perfume and pours it on the head
 
 Is it the same Shimʿōn? *Luke* speaks neither of leprosy nor of [[Beit-Anyah|Béth-ʿAnyāh]], and places the scene much earlier. The text does not allow us to say that it is.
 
+## In Greek
+
+*SEE-mohn* — the stress is on *SEE*.
+
+*Matthew* and *Mark* both write (*Simōnos* / Σίμωνος), “of Shimʿōn”, because they are speaking of his house. The final *-os* is a Greek ending; without it, the name is *Simōn*.
+
+The Hebrew *sh* has become an *s*, and the *ʿ*, a tight sound deep in the throat, has dropped out: Greek has neither one.
+
 ## The same name
 
 Eleven other people bear it.
@@ -52,5 +60,6 @@ Eleven other people bear it.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-The New Testament is in Greek and writes this name only this way: Σίμων. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

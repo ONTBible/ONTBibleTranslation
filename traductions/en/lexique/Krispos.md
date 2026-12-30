@@ -24,6 +24,6 @@ Later, the disciples of [[Korinthos]] quarrel: each one claims to follow a certa
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2921 · Κρίσπος
 
 This name comes to us only from the Greek of the New Testament: Κρίσπος.

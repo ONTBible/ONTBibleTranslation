@@ -36,6 +36,12 @@ Als das Land sich teilt, bleibt Binyāmin bei [[Yehudah|Yəhūdāh]]: [[Reḥav�
 
 Ein anderer [[Shaʾul-de-Tarsos|Shāʾūl]] wird den Namen des Königs tragen und sich zu demselben Stamm rechnen: [[Shaʾul-de-Tarsos|Shāʾūl]], „*aus dem Stamm Binyāmin*“ (*Römer* 11:1; *Philipper* 3:5).
 
+## Auf Griechisch
+
+*bé-ni-a-MIN* — betont wird *MIN*.
+
+Das Neue Testament schreibt (*Beniamin* / Βενιαμίν). Das erste *i* von (*Binyāmīn* / בִּנְיָמִין) ist zu *e* geworden, und das *y* zu *i*. Am Ende kommt nichts dazu. Der Name bezeichnet jedes Mal den Stamm, in der *Apostelgeschichte*, bei [[Shaʾul-de-Tarsos|Shāʾūl]] und in der *Offenbarung*. Im Griechischen hört man *yāmīn*, „die Rechte“, nicht mehr.
+
 ## Siehe auch
 
 Der Mann, dessen Namen der Stamm trägt: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], und seine Mutter [[Řāḥél]].
@@ -50,9 +56,11 @@ Die, die aus ihm hervorgehen: [[Shaʾul-fils-de-Qish|Shāʾūl, Sohn von Qīsh]]
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort בִּנְיָמִין: „Sohn der rechten Hand“; unter dem Stichwort אִטֵּר: „geschlossen, gebunden“.
 - [Die Septuaginta, griechischer Text der Ausgabe Brenton](https://ebible.org/grcbrent/JDG03.htm), Richter 3:15 und 20:16: *amfoterodexios*, „mit beiden Händen geschickt“.
 - [*Encyclopaedia Judaica*, „Benjamin“](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin): der Anteil des Stammes, ein schmaler Streifen Hügelland zwischen ʾÈfřayim, Dān und Yəhūdāh.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 4-mal.
 
 ## Source
 
 1144 · בִּנְיָמִין
+G958 · Βενιαμίν
 
 Die Wörterbücher führen unter dieser Nummer drei Verwendungen des Namens auf. Am häufigsten, mehr als hundertdreißigmal, bezeichnet er den Stamm und sein Gebiet; etwa zwanzigmal den Mann; manchmal das Tor von Binyāmin in Yəřūshālayim.

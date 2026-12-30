@@ -37,6 +37,14 @@
 
 **malʾākh**（玛勒阿¯赫）是被派来的：这个词说的是他的使命，不是他由什么构成。Mīkhāʾél（米¯桦¯埃勒）是他的名字。==一个说的是职责，一个说的是叫的是谁。==
 
+## 在希腊文里
+
+*mi-kha-ÊL*——重音在 *ÊL*。
+
+新约叫他（*Mikhaēl* / Μιχαήλ）。希腊文有一个写 *kh* 的字母，所以这个音留了下来。alef 没有写：*a* 和 *ē*（皑¯）直接连着。也没有加词尾。
+
+名字听起来和希伯来文差不多，但是它的那个问题，“谁像 **ʾÉl**（埃勒）？”，在希腊文里已经听不出来了。
+
 ## 另见
 
 另外几位有名字的受派者：[[Řāfāʾél]]（喇¯法¯埃勒）、[[Gavřīʾél]]（加弗哩¯埃勒），还有 *Ḥăzōn ʾAvřāhām*（海˘佐¯恩·阿弗喇¯哈¯姆）里的 [[Yahōʾél]]（雅荷¯埃勒）。
@@ -63,9 +71,11 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中数过：十三次，其中三次在 *但以理书*。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מִיכָאֵל 条，讲名字的意思，以及相似的亚述名字。
 - [*The Book of Enoch*，R. H. Charles 的译本，第 9 章](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_09)，讲看着大地的那四位。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 — · מִיכָאֵל
+G3413 · Μιχαήλ
 
 叫这个名字的不止一个人；编号 4317 是他们共用的。

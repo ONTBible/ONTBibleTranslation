@@ -44,6 +44,14 @@
 
 ずっと後、*マタイ福音書*は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の先祖を数え上げます。[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）の母の名は挙げません。「*ʾŪřiyyāh（ウーリッヤー）の女*」と呼びます（*マタイ福音書* 1:6）。
 
+## ギリシア語で
+
+*u-RI-as* — *RI*を強く発音します。
+
+*マタイ福音書* 1:6は、先祖の一覧の中で彼の名を挙げます。「*Ouriouの女*」という書き方です。これは、(*Ourias* / Οὐρίας)が「〜の」を言うときにとる形です。ギリシア語は「ウ」の音を二つの文字*ou*（ウー′）で書きます。*-iyyāh*は*-ias*になりました。文の中で形が変わる終わりです。
+
+**YHWH**の短い形、*Yāh*は、もう聞こえません。
+
 ## あわせて読む
 
 この人の**ʾishshāh**（イッシャー）：[[Bat-Shevaʿ|Bath-Shèvaʿ]]（バㇲ゚＝シェヴァʿァ）。
@@ -61,9 +69,11 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は26回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אוּרִיָּהの項。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · אוּרִיָּה
+G3774 · Οὐρίας
 
 この名を持つ人は何人もいます。223番は、その全員に共通の番号です。

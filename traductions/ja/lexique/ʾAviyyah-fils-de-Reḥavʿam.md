@@ -43,6 +43,14 @@
 
 彼は[[Dawid|Dāwid]]（ダーウィㇳ゙）の町に葬られます。息子の[[ʾAsaʾ|ʾĀsāʾ]]（アーサーʾ）が後を継ぎ、国は十年のあいだ穏やかです。*マタイ福音書*は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の先祖の中に彼の名を挙げています（*マタイ福音書* 1:7）。
 
+## ギリシア語で
+
+*a-bi-A* — *A*を強く発音します。
+
+*マタイ福音書* 1:7は彼を(*Abia* / Ἀβιά)と呼びます。ヘブライ語は(*ʾĂviyyāh* / אֲבִיָּה)（ア˘ヴィッヤー）です。*v*は*b*になり、終わりの、耳には聞こえない*h*は消えます。ギリシア語は何も足していません。
+
+ヘブライ語では、この名は「Yāhはわたしの父だ」と言っています。ギリシア語では、それがもう聞こえません。
+
 ## あわせて読む
 
 両親：父[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）、母[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（マʿア˘ッハー）。
@@ -68,9 +76,11 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֲבִיָּהの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、29番。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 — · אֲבִיָּה
+G7 · Ἀβιά
 
 この名を持つ人は何人もいます。29番は、その全員に共通の番号です。

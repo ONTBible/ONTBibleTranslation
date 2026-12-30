@@ -36,7 +36,7 @@ El desprecio viene también de al lado. [[Netanʾel-de-Kana-en-Galil|Nəthanʾé
 
 ## Un nombre que se vuelve título
 
-El letrero puesto sobre la cruz lleva, en hebreo, en latín y en griego: ==«[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] el *Nazōraios*, el **mèlèkh** de los [[Yehudah|Yəhūdīm]]»== (*Juan* 19:19-20). Es la palabra de *Mateo* 2:23, que las Biblias traducen por lo común «de Nazaret» o «nazareno».
+El letrero puesto sobre la cruz lleva, en hebreo, en latín y en griego: ==«[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] el *Nazōraios*, el **mèlèkh** de los [[Ioudaioi|Yəhūdīm]]»== (*Juan* 19:19-20). Es la palabra de *Mateo* 2:23, que las Biblias traducen por lo común «de Nazaret» o «nazareno».
 
 Y los que lo siguen reciben el mismo nombre: «la secta de los *Nazōraioi*» (*Hechos de los Apóstoles* 24:5).
 
@@ -57,6 +57,8 @@ Nātsəřath
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G3478 · Ναζαρέθ
+G3478 · Ναζαρέτ
+G3478 · Ναζαρά
 
 El nombre solo nos llega por el griego de las Bəsōřōth, que lo escribe Ναζαρέτ, Ναζαρέθ o Ναζαρά según los pasajes. Ningún libro de la Biblia hebrea lo lleva. Sus consonantes hebreas, נצרת, solo están atestiguadas más tarde, en una inscripción de Cesarea (siglos III-IV) que enumera las clases de **kohănīm** — ==sin vocales==. No se puede dar, por tanto, ninguna forma con vocales sin inventarla.

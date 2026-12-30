@@ -7,7 +7,6 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *řuh*: a very short *uh*, almost swallowed. The *fah* after it is said in full.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
-
 ## Kings sitting under the earth
 
 The king of Babylon dies. A song goes down with him, and it is a song of mockery. Below, there is a stir to receive him: **Shəʾōl** “*wakes the **řəfāʾīm** for you, all the leaders of the earth, it makes all the kings of the* **gōyim** *rise from their thrones*” (*Isaiah* 14:9).
@@ -31,8 +30,8 @@ A valley near [[Yerushalayim|Yəřūshālayim]] has kept their name (*Joshua* 15
 ==We do not know.== The letters are the same.
 
 - For the dead, people often think of a verb that means to weaken, to lose one's strength. The kings of *Isaiah* 14 say just that: “without strength like us”.
-- For the people, the origin is unknown. Giants who had vanished may have been given the name of the dead.
 
+- For the people, the origin is unknown. Giants who had vanished may have been given the name of the dead.
 The word for the dead was not Israel's alone. A king of [[Tsidon|Tsīdon]], in Phoenicia, had a warning to thieves carved on his coffin: may the one who opens it have “*no resting place with the* rpʾm”.
 
 ## What is left from before
@@ -62,5 +61,8 @@ The ancient masters made them a single people with seven names, and these three 
 ## Source
 
 7496 + 7497 b · רְפָאִים
+
+Nature : mot
+Thème : Temple et offrande
 
 The dictionaries give this word two numbers, depending on what it refers to. 7496: the shades of the dead, eight times (*Psalms* 88:11 (88:10); *Isaiah* 14:9, 26:14 and 26:19; *Proverbs* 2:18, 9:18 and 21:16; *Job* 26:5). 7497 b: the ancient people, nineteen times (*Genesis* 14:5 and 15:20, then mostly *Deuteronomy*, *Joshua*, *Samuel* and *Chronicles*).

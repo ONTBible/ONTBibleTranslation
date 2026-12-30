@@ -20,6 +20,12 @@
 
 对 [[Bavel|Bāvèl]]（巴¯苇勒）的 **mishpāt**（米什帕¯特），就这样经过一个也许什么都不知道的民族。那一天到了，*但以理书* 5:28 用一句话说出来：国度“*给了 Māday（玛¯达伊）和 [[Paras|Pāřas]]*（帕¯喇斯）”。
 
+## 在希腊文里
+
+*MÊ-dos*——重音在 *MÊ*。
+
+新约说的是人，不是地方：*使徒行传* 2:9 写的是 *Mēdoi*（Μῆδοι），“米底人”。只说一个人，就是（*Mēdos* / Μῆδος）。（*Māday* / מָדַי）（玛¯达伊）里的 *m* 和 *d*，希腊文都留下了。*ā* 成了 *ē*（皑¯），词尾是希腊文的。中文说的“米底人”，追上去就是这个词。
+
 ## 另见
 
 家人：父亲 [[Yafet|Yèfèth]]（业斐思）；兄弟 [[Gomer|Gomèř]]（戈麦尔）、[[Magog|Māgōg]]（玛¯戈¯格）、[[Yawan|Yāwān]]（雅¯娃¯恩）、[[Tuval|Tūvāl]]（图¯瓦¯勒）、[[Meshekh|Mèshèkh]]（麦榭赫）和 [[Tiras|Tīřās]]（提¯喇¯斯）。
@@ -32,6 +38,7 @@
 - [Jona Lendering，“Medes”，*Livius*](https://www.livius.org/articles/people/medes/)：讲这片地方，这些宗族，撒缦以色三世（公元前 858-824 年）时第一次被提到，以及公元前 550 或 549 年败在居鲁士手下。他提醒说，关于他们王国的资料不太可靠。
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nineveh)，第 2 版，2007 年，“Nineveh”条：公元前 612 年这座城被攻下。
 - [约瑟夫斯《犹太古史》，I, 6](https://www.gutenberg.org/ebooks/2848)，William Whiston 的英译本：希腊人称为米底人的，就是从 Madai 来的。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Formes
 
@@ -40,3 +47,4 @@ Māday
 ## Source
 
 4074 · מָדַי
+G3370 · Μῆδος

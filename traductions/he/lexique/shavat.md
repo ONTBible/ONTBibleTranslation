@@ -54,8 +54,11 @@
 
 ## Formes
 
-שָׁבַת
+shāvath
 
 ## Source
 
 7673 a · שָׁבַת
+
+Nature : verbe
+Thème : vie et mort

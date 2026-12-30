@@ -64,8 +64,11 @@
 
 ## Formes
 
-עֲנָוָה
+ʿanawah
 
 ## Source
 
 6038 · עֲנָוָה
+
+Nature : mot
+Thème : taille et qualité

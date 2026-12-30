@@ -68,6 +68,18 @@ Dicta sus cartas. Al final de *Romanos*, el que sostiene la pluma se nombra: «*
 
 La ONT coloca bajo su nombre diez *ʾIggəřōth* escritas antes del *Ḥurban*, la destrucción del Templo, de *Romanos* a *Filemón* — señalando que dos de ellas, *Efesios* y *Colosenses*, podrían venir de los que lo siguieron. Coloca después del *Ḥurban* las tres cartas a [[Timoteos|Timotheos]] y a [[Titos|Titos]], como escritas en su línea más que de su mano.
 
+## En griego
+
+*PAU-los* — el acento va en *PAU*.
+
+*SAU-los* — el acento va en *SAU*.
+
+*sa-UL* — el acento va en *UL*.
+
+Tanto en (*Saoul* / Σαούλ) como en (*Saulos* / Σαῦλος), la *sh* del hebreo se convirtió en una *s*. La primera forma conserva los dos tiempos del nombre, *sa-oul*, que suena *sa-ul*. La segunda los funde en uno solo y añade *-os*.
+
+(*Paulos* / Παῦλος) es otra cosa: no es Shāʾūl escrito en griego, es su segundo nombre. Solo se diferencia de *Saulos* en la primera letra.
+
 ## Ver también
 
 El mismo **shém**, en la misma tribu: [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh** de [[Yisřāʾél]], de [[Binyāmin]] como él — aquel a quien nombra en [[Antiokheia-de-Pisidia|Antiokheia]].
@@ -96,5 +108,8 @@ Otras cuatro personas lo llevan.
 ## Source
 
 — · שָׁאוּל
+G3972 · Παῦλος
+G4569 · Σαῦλος
+G4549 · Σαούλ
 
 El nombre hebreo lleva el número 7586, el de Shāʾūl, hijo de Qīsh. El hombre de Tarsos no aparece en ningún versículo hebreo; solo nos llega por el griego, Σαῦλος y Σαούλ.

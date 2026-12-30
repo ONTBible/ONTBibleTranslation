@@ -39,6 +39,14 @@ Then the song repeats the reproach, ==changing a single letter==: the *ḥiqəq�
 
 And *Deuteronomy* 33:6 says to it only: “*may Řəʾūvén live, and not die*”.
 
+## In Greek
+
+*roo-BEHN* — the stress is on *BEHN*.
+
+*Revelation* writes (*Roubēn* / Ῥουβήν). The beginning has been squeezed together: the Hebrew sounds two beats, *řə* then *ʾū*, and the Greek has only one, *rou*. The *v* is written with the letter *b*.
+
+In Hebrew, you hear a sentence in this name, “see, a son!”. In Greek, it can no longer be heard.
+
 ## See also
 
 The man whose name the tribe bears: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]].
@@ -52,9 +60,11 @@ The word of his birth: **ʿŏnī**, the bending low that **YHWH** has seen.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it seventy-two times: the man about twenty times, the tribe about fifty.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under רְאוּבֵן: “behold, a son”. [The *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/reuben) warns that the explanation given by *Genesis* 29:32 is a play on sounds, and not the proven origin of the name.
 - [The stele of Mesha](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/), king of Mōʾāv, 9th century BCE: the towns he says he built, and the people of Gad.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 7205 · רְאוּבֵן
+G4502 · Ῥουβήν
 
 This number also stands for the man, about twenty times; the Hebrew text names the tribe there more often, about fifty times.

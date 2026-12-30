@@ -63,3 +63,6 @@ Er sagt auch in einer Zeile, was **YHWH** sucht: „*den **mishpāt** tun, den *
 ## Source
 
 4941 · מִשְׁפָּט
+
+Nature : mot
+Thème : justice et faute

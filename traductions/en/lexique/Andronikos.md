@@ -24,6 +24,6 @@ He adds: “*they were in the Anointed One before me*” (*Romans* 16:7). So And
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G408 · Ἀνδρόνικος
 
 This name comes to us only from the Greek of the New Testament: Ἀνδρόνικος.

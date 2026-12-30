@@ -47,3 +47,7 @@ Abschriften aus Qumran stammen aus dem ersten Jahrhundert vor unserer Zeitrechnu
 ## Source
 
 1400 · גֻּבְרַיָּא
+
+Langue : araméen
+Nature : mot
+Thème : Temple et offrande

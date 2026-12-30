@@ -43,6 +43,14 @@
 
 死ぬ前に部族たちに力を授けるとき、[[Moshèh]]（モシェ）は==Shimʿōn（シㇺʿオーン）の名を挙げません==（*申命記* 33章）。その数章前には、民に力を授けるために[[Gerizim|Gəřizīm]]（ゲ˘リズィーㇺ）山に立つ者の中に、Shimʿōn（シㇺʿオーン）を入れていたのにです（27:12）。一方、**nāvīʾ**（ナーヴィーʾ）の[[Yeḥezqeʾl|Yəḥèzqéʾl]]（イェ˘ʿヘㇲ゙ʿケーʾㇽ゚）は、土地があらためて部族に分けられるのを見て、東から西まで続く==ひと続きの地==をShimʿōn（シㇺʿオーン）に返します。町の南側には、その名のついた門もあります（*エゼキエル書* 48:24-25, 33）。
 
+## ギリシア語で
+
+*sü-me-ON* — *ON*を強く発音します。
+
+*ヨハネの黙示録*は、ヘブライ語聖書の古いギリシア語訳と同じく、(*Sumeōn* / Συμεών)（スメオーン′）と書きます。*sh*は*s*になり、ギリシア語にない*ʿ*（ʿァ）は消えました。その場所には*e*が入り、ヘブライ語では二音節の名が、三音節になっています。
+
+語尾はつきません。同じ名のほかの人たちは、もっと短い(*Simōn* / Σίμων)で呼ばれています。
+
 ## あわせて読む
 
 同じ**shém**（シェーㇺ）を持つほかの人：もとの名が[[Kefaʾ|Shimʿōn]]（シㇺʿオーン）だった[[Kéfāʾ]]（ケーファーʾ）、[[Shimʿon-le-magicien|魔術師Shimʿōn（シㇺʿオーン）]]、[[Shimʿon-appelé-Niger|Shimʿōn（シㇺʿオーン）、Niger（ニゲㇽ′）と呼ばれる人]]、[[Shimʿon-le-tsaddiq|tsaddīq（ツァッディーʿㇰ）のShimʿōn（シㇺʿオーン）]]。
@@ -73,9 +81,11 @@
 - [七十人訳、Brenton版のギリシア語本文](https://ebible.org/grcbrent/GEN29.htm)、*創世記* 29:33。Συμεώνという形について。
 - [Luuk van de Weghe、「Name Recall in the Synoptic Gospels」、*New Testament Studies* 69](https://www.cambridge.org/core/product/9507AEED21DACD1E1AC096B5321699C5/core-reader)、2023年。Tal Ilanの目録をもとに、紀元前330年から紀元200年までのこの地のユダヤ人の名を数えた結果を取り上げています。Shimʿōn（シㇺʿオーン）が243人で一番多く、Yōséf（ヨーセーㇷ）がそれに続きます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שמעוןの項。本文と同じく、この名を「聞く」と結びつけ、もとの意味は確かではないとしています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · שִׁמְעוֹן
+G4826 · Συμεών
 
 この名を持つ人は何人もいます。8095番は、その全員に共通の番号です。

@@ -22,6 +22,16 @@
 
 すぐに思い浮かぶのは、[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）が送った二人の男をかくまった、[[Yeriḥo|Yəřīḥō]]（イェ˘リーʿホー）の女です。*マタイ福音書*は何も説明していません。==もし彼女なら、[[Boʿaz]]（ボʿアㇲ゙）は、よその国の女性をめとる前に、よその国の母を持っていたことになります。==
 
+## ギリシア語で
+
+*sal-MON* — *MON*を強く発音します。
+
+*sa-LA* — *LA*を強く発音します。
+
+新約聖書の二つの一覧は、この名を同じようには書きません。*マタイ福音書* 1:4-5では(*Salmōn* / Σαλμών)、*ルカ福音書* 3:32では(*Sala* / Σαλά)で、こちらには*m*がもうありません。
+
+*マタイ福音書*の形は、ギリシア語が作り出したものではありません。*ルツ記*のヘブライ語が、*Salmāh*（4:20）と並べて、すでに*Salmōn*（4:21）と書いています。
+
 ## あわせて読む
 
 家：父[[Naḥshon|Naḥshōn]]（ナʿㇵショーン）。
@@ -42,9 +52,12 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שַׂלְמָאの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、8007番。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 — · שַׂלְמָא
+G4533 · Σαλμών
+G4527 · Σαλά
 
 この名を持つ人は何人もいます。8007番は、その全員に共通の番号です。

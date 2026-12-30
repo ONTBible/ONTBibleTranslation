@@ -24,6 +24,6 @@ Then [[Shaʾul-de-Tarsos|Shāʾūl]] widens it: “*Greet one another*” (*Roma
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3652 · Ὀλυμπᾶς
 
 This name comes to us only from the Greek of the New Testament: Ὀλυμπᾶς.

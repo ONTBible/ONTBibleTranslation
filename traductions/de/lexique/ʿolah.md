@@ -48,3 +48,6 @@ Da „*atmete*“ **YHWH** „*den besänftigenden Duft ein*“ (*Genesis* 8:21)
 ## Source
 
 5930 a · עֹלָה
+
+Nature : mot
+Thème : Temple et offrande

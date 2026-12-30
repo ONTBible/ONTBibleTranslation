@@ -67,3 +67,6 @@ gavah · we-gavah · wa-yigbah · wa-tigbah · yigbah · gavhu · yigbehu · wa-
 ## Source
 
 1361 · גָּבַהּ
+
+Nature : verbe
+Thème : taille et qualité

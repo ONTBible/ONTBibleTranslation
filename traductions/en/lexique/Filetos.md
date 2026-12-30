@@ -23,6 +23,6 @@ Their word spreads like a sore that eats away, he says, and it makes people fall
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5372 · Φίλητος
 
 This name comes to us only from the Greek of the New Testament: Φίλητος.

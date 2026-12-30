@@ -86,4 +86,7 @@ saʿir · seʿirim · la-seʿirim · u-seʿirim · we-saʿir · we-la-seʿirim �
 
 8163 c · שָׂעִיר
 
+Nature : mot
+Thème : bêtes et plantes
+
 Three words are written the same way, and the dictionaries separate them with a letter. 8163 a: “hairy”, said of the man in *Genesis* 27:11 and 27:23. 8163 b: the goat, 53 uses. 8163 c, the one on this page: the four uses where the word refers to beings, those to whom people sacrificed and those who haunt the ruins.

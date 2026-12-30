@@ -29,6 +29,14 @@
 
 最後の光景は静かです。[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）は、「*エラムの地にある城塞*」[[Shushan|Shūshan]]（シューシャン）の、川のほとりに自分がいるのを見ます（*ダニエル書* 8:2）。[[Shushan|Shūshan]]（シューシャン）とは、スサのことです。
 
+## ギリシア語で
+
+*e-la-MI-tes* — *MI*を強く発音します。
+
+新約聖書は、国の名ではなく、その人々の名を挙げます。(*Elamitai* / Ἐλαμῖται)、「エラムの人々」です。*使徒言行録* 2:9の群衆の中に、パルティア人やメディア人と並んでいます。
+
+初めの*ʿ*（ʿァ）は、ギリシア語に文字がありません。名の残りはそっくりそろっていて、ギリシア語はそこに*-itai*、「〜に住む人々」を足しています。
+
 ## あわせて読む
 
 家：父[[Shem-fils-de-Noaḥ|Shém]]（シェーㇺ）、兄弟は[[ʾAssur|ʾAshshūř]]（アッシューㇽ）、[[ʾAřpakhshad]]（アㇽパッㇵシャㇳ゙）、[[Loud|Lūd]]（ル゚ーㇳ゙）、[[ʾĂřām]]（ア˘ラーㇺ）。
@@ -51,7 +59,9 @@
 - [「Elam」、*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/elam)：エラム人自身の呼び名とメソポタミアの呼び名、スサ、国の歴史、そして、知られているどの語族にも入らないその言葉。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עֵילָםの項：アッシリア語の*Elamtu*と、この名の使われ方。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、204-205ページ：別の言葉を話す民が[[Shem-fils-de-Noaḥ|Shém]]（シェーㇺ）のもとに置かれたのは、地理か政治の理由による。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 5867 a · עֵילָם
+G1639 · Ἐλαμίτης

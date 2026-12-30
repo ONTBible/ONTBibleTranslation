@@ -42,6 +42,14 @@ A [[Zerubbavel|Zəřubbāvèl]] le dice lo contrario: «*te tomaré, [[Zerubbave
 
 *Mateo* 1:12 cita a los tres hombres seguidos, el rey, Shəʾaltīʾél y [[Zerubbavel|Zəřubbāvèl]], entre los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
+## En griego
+
+*sa-la-thi-EL* — el acento va en *EL*.
+
+El griego escribe (*Salathiēl* / Σαλαθιήλ). La *sh* se convirtió en una *s*. Los dos *ʾ*, esas pequeñas paradas de la voz, ya no se escriben. Entre la *l* y la *t*, que en hebreo se tocan, el griego puso una *a*, y la *t* se convirtió en *th*.
+
+El final *-ēl* es **ʾÉl**. Pero «se lo pedí», que el hebreo dice antes, ya no se oye.
+
 ## Ver también
 
 Su casa: [[Yehoyakhin|Yəhōyākhīn]], su padre.
@@ -54,7 +62,9 @@ Sus hijos: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], 
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí diez veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada שְׁאַלְתִּיאֵל.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 3 veces.
 
 ## Source
 
 7597 · שְׁאַלְתִּיאֵל
+G4528 · Σαλαθιήλ

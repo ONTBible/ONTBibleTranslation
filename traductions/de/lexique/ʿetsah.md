@@ -59,3 +59,6 @@ Die beiden hebräischen Wörter stehen in vier weiteren Versen zusammen. Ein ass
 ## Source
 
 6098 · עֵצָה
+
+Nature : mot
+Thème : pensée et désir

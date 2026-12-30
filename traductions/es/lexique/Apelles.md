@@ -23,6 +23,6 @@ A [[Shaʾul-de-Tarsos|Shāʾūl]] le bastan cuatro palabras griegas para present
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G559 · Ἀπελλῆς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀπελλῆς.

@@ -37,6 +37,14 @@
 
 それから*Gəvūřōth*（ゲ˘ヴゥーローㇲ゚）は、この地方を道の途中に置きます。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）全土で、==そしてShoməřōn（ショメ˘ローン）で==、地の果てまで（*使徒言行録* 1:8）。言葉はそこで受け入れられ、[[Kéfāʾ]]（ケーファーʾ）と[[Yoḥanan-fils-de-Zavdai|Yōḥānān]]（ヨーʿハーナーン）がそこへ下って行きます（*使徒言行録* 8:14）。
 
+## ギリシア語で
+
+*sa-MA-rei-a* — *MA*を強く発音します。
+
+この地方は、ギリシア語で(*Samareia* / Σαμάρεια)といいます。*sh*は*s*になりました。ギリシア語にこの音がないからです。終わりの*ōn*は、ギリシア語の語尾*-eia*に場所をゆずりました。そこに住む人は(*Samaritēs* / Σαμαρίτης)です。
+
+ヘブライ語では、この名に「守る」が聞こえます。ギリシア語では、もう聞こえません。日本語の聖書の「サマリア」は、このギリシア語の形に当たります。
+
 ## あわせて読む
 
 ここの王たち：[[ʾAḥʾāv]]（アʿㇵアーヴ）、[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]]（ア˘ʿハㇲ゙ヤー）、[[Yoram-fils-de-ʾAḥʾav|Yōřām]]（ヨーラーㇺ）、[[Yéhūʾ]]（イェーフーʾ）、[[Menaḥem-fils-de-Gadi|Mənaḥém]]（メ˘ナʿヘーㇺ）。ここに住み、[[Naʿămān]]（ナʿア˘マーン）がたずねて来る**nāvīʾ**（ナーヴィーʾ）：[[ʾĔlīshāʿ]]（エ˘リ゚ーシャーʿァ）。町を取る帝国：[[ʾAssur|ʾAshshūř]]（アッシューㇽ）。
@@ -48,6 +56,7 @@
 - [ベルン大学、*The Ivory Carvings from Samaria*](https://www.iaw.unibe.ch/forschung/vorderasiatische_archaeologie/the_ivory_carvings_from_samaria/index_ger.html)。準備中の目録には、紀元前9世紀と8世紀の象牙が12000点以上載っています。多くは、もっと後の時代の瓦礫の中にありました。
 - [Daniel D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/LuckenbillAncientRecordsAssyria02)、第2巻、1927年、4段と55段：町を取ったことを記すサルゴンの碑文。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שֹׁמְרוֹןの項。この辞典によれば、列王記上 13:32の「Shoməřōn（ショメ˘ローン）の町々」は、この書を書きとめた人の時代から見た言い方です。町が建てられるのは、やっと16章だからです。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は20回出てきます。
 
 ## Formes
 
@@ -56,3 +65,4 @@ Shoməřōn
 ## Source
 
 8111 · שֹׁמְרוֹן
+G4540 · Σαμάρεια

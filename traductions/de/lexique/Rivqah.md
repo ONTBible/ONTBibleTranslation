@@ -35,6 +35,14 @@ Als die Stunde der Ausstattung kommt, ist sie es, die zuhört, die das Essen zub
 
 ==Nach diesem Aufbruch verschwindet sie aus der Erzählung.== Ihr Tod wird nicht erzählt. Der Text nennt nur den Tod ihrer Amme, [[Devorah-nourrice-de-Rivqah|Dəvōřāh]], unter einer Eiche bei [[Bet-ʾEl|Béth-ʾÉl]] (*Genesis* 35:8), und durch den Mund von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], der im Sterben liegt, dass sie in [[Makhpelah|Makhpélāh]] ruht, mit [[Yitsḥāq]] (49:31).
 
+## Auf Griechisch
+
+*ré-BÉK-ka* — betont wird *BÉK*.
+
+Der Brief an die *Römer* schreibt (*Rebekka* / Ῥεβέκκα). Das *v* wird mit dem Buchstaben *b* geschrieben. Das *q*, das das Griechische nicht hat, wird zu einem *k*, und dieses *k* ist doppelt.
+
+Im Hebräischen berühren sich die beiden Konsonanten in der Mitte: *Řiv-qāh*. Das Griechische hat ein *e* dazwischengeschoben. Das deutsche „Rebekka“ kommt daher.
+
 ## Siehe auch
 
 Das Haus, aus dem sie kommt: [[Lāvān]], ihr Bruder, [[Naḥor-fils-de-Teraḥ|Nāḥōř]] und [[Milkāh]], ihre Großeltern, [[Ḥāřān]].
@@ -50,3 +58,4 @@ Das Haus: [[Yitsḥāq]], ihr **ʾīsh**, [[ʿÉsāw]] und [[Yaʿaqov-fils-de-Yi
 ## Source
 
 7259 · רִבְקָה
+G4479 · Ῥεβέκκα

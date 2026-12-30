@@ -49,3 +49,6 @@ Entonces **YHWH** «*respiró el olor que apacigua*» (*Génesis* 8:21). Escucha
 ## Source
 
 5930 a · עֹלָה
+
+Nature : mot
+Thème : Temple et offrande

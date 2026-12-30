@@ -38,6 +38,14 @@
 
 *路加福音*里还有这支派的一个女人：[[Ḥannah-fille-de-Penuʾel|Ḥannāh]]（海恩纳¯°），一位年纪很老的寡妇，她不离开圣殿（*路加福音* 2:36-37）。
 
+## 在希腊文里
+
+*a-SÊR*——重音在 *SÊR*。
+
+希伯来文的（*ʾĀshéř* / אָשֵׁר）（阿¯谢尔），希腊文写作（*Asēr* / Ἀσήρ）。希腊文没有 *sh*，就写 *s*。末尾什么也没加。*路加福音* 2:36 和 *启示录* 7:6 用的是同一个形式，说的都是这个支派。
+
+在希伯来文里，这个名字让人听见“有福”。希腊文只留下了声音。
+
 ## 另见
 
 父母：父亲 [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（易斯喇¯埃勒），母亲 [[Zilpah|Zilpāh]]（济勒帕¯°）。
@@ -50,7 +58,9 @@
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 45 次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אָשֵׁר 条。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 836 · אָשֵׁר
+G768 · Ἀσήρ

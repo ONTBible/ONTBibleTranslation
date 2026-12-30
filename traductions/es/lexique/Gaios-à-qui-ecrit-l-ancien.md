@@ -33,6 +33,6 @@ Otras tres personas lo llevan.
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G1050 · Γάϊος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Γάϊος.

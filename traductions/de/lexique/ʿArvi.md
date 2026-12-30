@@ -24,6 +24,14 @@ Unter [[Yoram-fils-de-Yehoshafat|Yəhōřām]], dem Sohn von [[Yehoshafat|Yəhō
 
 Als [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] die Mauern von [[Yerushalayim|Yəřūshālayim]] wieder aufrichtet, verspottet ihn einer von ihnen, [[Geshem|Gèshèm]], zusammen mit [[Sanvallat|Sanvallat]] und [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] (*Nehemia* 2:19). Die Mauern wachsen, und der Zorn wächst mit (*Nehemia* 4:1 (4:7)).
 
+## Auf Griechisch
+
+*a-ra-BI-a* — betont wird *BI*.
+
+Das Griechische hat zwei Wörter. Für die Leute (*Araps* / Ἄραψ), in der Mehrzahl *Arabes*: Sie sind in der Menge von *Apostelgeschichte* 2:11. Für das Land (*Arabia* / Ἀραβία): [[Shaʾul-de-Tarsos|Shāʾūl]] geht dorthin (*Galater* 1:17), und er setzt den Berg [[Sinai|Sīnay]] dort an (*Galater* 4:25).
+
+Das *ʿ* am Anfang wird nicht geschrieben, und wo das Hebräische *v* sagt, haben *Arabes* und *Arabia* ein *b*. In der Einzahl, *Araps*, verschmilzt dieses *b* mit dem *s* am Ende und wird *ps* geschrieben.
+
 ## Siehe auch
 
 Der mit Namen genannte Mann: [[Geshem|Gèshèm]]. Der König mit den Widdern: [[Yehoshafat|Yəhōshāfāt]].
@@ -33,7 +41,9 @@ Der mit Namen genannte Mann: [[Geshem|Gèshèm]]. Der König mit den Widdern: [[
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort neunmal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter den Stichwörtern עֲרָבִי, „Bewohner der Steppe“, und עַרְבִי, „Araber“.
 - [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/arabia.html), Artikel *Arabia*: Im Hebräischen meint das Wort zuerst die Menschen, vor allem die Nomaden, und nicht ein Land.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 3-mal.
 
 ## Source
 
 6163 · עַרְבִי
+G688 · Ἀραβία

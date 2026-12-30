@@ -14,7 +14,7 @@
 
 Yōséf es rico. Viene de [[Harimathaia]], una ciudad de [[Yehudah|Yəhūdāh]], y se sienta en el consejo, en [[Yerushalayim|Yəřūshālayim]]. Ese consejo entregó a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] al gobernador. Él no estaba de acuerdo. *Lucas* lo llama bueno y **tsaddīq**, un hombre recto (*Lucas* 23:50-51).
 
-*Juan* añade que era discípulo de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], «*pero en secreto, por miedo a los [[Yehudah|Yəhūdīm]]*» (*Juan* 19:38).
+*Juan* añade que era discípulo de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], «*pero en secreto, por miedo a los [[Ioudaioi|Yəhūdīm]]*» (*Juan* 19:38).
 
 ## Se atreve
 
@@ -25,6 +25,12 @@ Yōséf es rico. Viene de [[Harimathaia]], una ciudad de [[Yehudah|Yəhūdāh]],
 Yōséf compra una sábana de lino y envuelve en ella el cuerpo. [[Naqdimon|Nikodēmos]] trae mirra y áloe (*Juan* 19:39). Lo depositan en una tumba tallada en la roca, donde todavía no habían puesto a nadie.
 
 *Mateo* precisa que era la tumba nueva del propio Yōséf. Hace rodar una gran piedra delante de la entrada, «*y se fue*» (*Mateo* 27:60). Unas mujeres miraron dónde quedaba el cuerpo.
+
+## En griego
+
+*i-o-SEF* — el acento va en *SEF*.
+
+El griego escribe (*Iōsēf* / Ἰωσήφ) y no añade nada al final. El nombre conserva, pues, la misma forma en todas partes. Cuando entregan el cuerpo «a Yōséf» (*Marcos* 15:45), solo la palabrita puesta delante, *tō*, «al», dice que es él quien lo recibe.
 
 ## El mismo nombre
 
@@ -49,5 +55,6 @@ Otras nueve personas lo llevan.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰωσήφ. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

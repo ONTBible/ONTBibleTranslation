@@ -47,6 +47,12 @@ Y cuando el juicio debería caer, **YHWH** se vuelve contra sí mismo: «*¿cóm
 
 Se beberá de él durante mucho tiempo. «*De* [[Mitsřayim]] *llamé a mi hijo*» (*Oseas* 11:1) se retoma en *Mateo* 2:15. Y «*¿dónde están tus pestes, muerte? ¿dónde está tu azote,* **Shəʾōl**?» (*Oseas* 13:14) vuelve en [[Shaʾul-de-Tarsos|Shāʾūl]]: «*¿dónde está, muerte, tu aguijón?*» (*1 Corintios* 15:55).
 
+## En griego
+
+*ho-se-E* — el acento va en *E*.
+
+[[Shaʾul-de-Tarsos|Shāʾūl]] lo llama (*Hōsēe* / Ὡσηέ), en *Romanos* 9:25. El griego no tiene la *sh* de (*Hōshéaʿ* / הוֹשֵׁעַ): escribe *s*. Tampoco tiene la *ʿ* final, y el nombre termina en vocal. La *h* del principio no es más que un pequeño signo delante de la Ὡ. Nuestro «Oseas» viene de ahí, con otro final.
+
 ## Ver también
 
 La misma raíz: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], que lo llevaba primero; [[Yeshaʿyahu|Yəshaʿyāhū]]; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
@@ -72,5 +78,6 @@ Otras tres personas lo llevan.
 ## Source
 
 — · הוֹשֵׁעַ
+G5617 · Ὡσηέ
 
 Varias personas llevan este nombre; el número 1954 es el de todas ellas.

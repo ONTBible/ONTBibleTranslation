@@ -4,7 +4,7 @@
 
 *i-o-SEKH* — el acento va en *SEKH*.
 
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
 ## El **Shém**
@@ -29,6 +29,6 @@ Su hijo: [[Shimʿi-fils-de-Iosekh|Shimʿī]].
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2501 · Ἰωσήχ
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἰωσήχ.

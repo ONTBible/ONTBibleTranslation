@@ -23,6 +23,14 @@ Nāthān（ナーサ゚ーン）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）�
 
 *ルカ福音書*は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の先祖の一覧を載せています。それはNāthān（ナーサ゚ーン）を通って[[Dawid|Dāwid]]（ダーウィㇳ゙）までさかのぼります（*ルカ福音書* 3:31）。*マタイ福音書*の一覧は、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）を通ります（*マタイ福音書* 1:6）。
 
+## ギリシア語で
+
+*na-THAM* — *THAM*を強く発音します。
+
+*ルカ福音書*では、(*Natham* / Ναθάμ)と呼ばれています。終わりの一字のほかは、すべてそろっています。ヘブライ語の*n*が、*m*になりました。
+
+この名にはギリシア語の語尾がつきません。父とのつながりを示すのは、「〜の」にあたる冠詞*tou*だけです。ヘブライ語の名の意味、「彼は与えた」は、もう聞こえません。
+
 ## あわせて読む
 
 両親：父[[Dawid|Dāwid]]（ダーウィㇳ゙）、母[[Bat-Shevaʿ|Bath-Shèvaʿ]]（バㇲ゚＝シェヴァʿァ）。
@@ -47,9 +55,11 @@ Nāthān（ナーサ゚ーン）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）�
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、נָתָןの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、5416番。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · נָתָן
+G3481 · Ναθάμ
 
 この名を持つ人は何人もいます。5416番は、その全員に共通の番号です。

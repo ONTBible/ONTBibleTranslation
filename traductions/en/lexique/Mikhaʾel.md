@@ -37,6 +37,14 @@ And in *Tōlədōth ʾĀdām wə-Ḥawwāh*, he is ==the first **malʾākh** who
 
 A **malʾākh** is someone sent: the word says his mission, not what he is made of. Mīkhāʾél is his name. ==One says the task, the other says who is being called.==
 
+## In Greek
+
+*mee-khah-EHL* — the stress is on *EHL*.
+
+The New Testament calls him (*Mikhaēl* / Μιχαήλ). Greek has a letter for *kh*, so it keeps this sound. The alef is not written: the *a* and the *ē* follow each other. There is no added ending.
+
+The name sounds almost as it does in Hebrew, but its question, “who is like **ʾÉl**?”, can no longer be heard in Greek.
+
 ## See also
 
 The other sent ones who are named: [[Řāfāʾél]], [[Gavřīʾél]], and [[Yahōʾél]] in the *Ḥăzōn ʾAvřāhām*.
@@ -63,9 +71,11 @@ Ten other people bear it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name has been counted in it: thirteen uses, three of them in *Daniel*.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִיכָאֵל, for the meaning and for the similar Assyrian names.
 - [*The Book of Enoch*, translation by R. H. Charles, chapter 9](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_09), for the four who look at the earth.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 — · מִיכָאֵל
+G3413 · Μιχαήλ
 
 Several people bear this name; the number 4317 belongs to all of them.

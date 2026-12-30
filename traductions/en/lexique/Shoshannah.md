@@ -18,6 +18,14 @@ Some women walk with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and the Twelve. *Luke* n
 
 All of them help the group with what they own. *Luke* says that these women had been healed of evil spirits or of illnesses. What was Shōshannāh healed of? He does not say. He does not speak of her again.
 
+## In Greek
+
+*soo-SAHN-nah* — the stress is on *SAHN*.
+
+In *Luke*, she is called (*Sousanna* / Σουσάννα). Greek does not have the sound *sh*: each *sh* in *Shōshannāh* has become an *s*. The *ō* has become *ou*, and the *h* at the end is no longer written.
+
+The Hebrew word is the name of a flower, the lily. Greek keeps its sounds and does not translate it.
+
 ## How we know this
 
 - ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/).
@@ -26,5 +34,6 @@ All of them help the group with what they own. *Luke* says that these women had 
 ## Source
 
 — · שׁוֹשַׁנָּה
+G4677 · Σουσάννα
 
-The New Testament is in Greek and writes this name only like this: Σουσάννα. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

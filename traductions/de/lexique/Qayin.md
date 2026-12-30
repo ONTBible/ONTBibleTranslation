@@ -49,6 +49,14 @@ Qayin lässt sich im Land [[Nōd]] nieder. Dann baut er eine Stadt, ==die erste,
 
 In der siebten Generation, seine eigene mitgezählt, bringt seine Familie drei Anfänge hervor: das Zelt und die Herden mit [[Yāvāl]], die Leier und die Flöte mit [[Youval|Yūvāl]], Bronze und Eisen mit [[Tūval-Qayin]]. Ihr Vater [[Lamekh-fils-de-Metoushael|Lèmèkh]] singt, dass er für eine Wunde getötet hat: „*Siebenmal wird Qayin gerächt, und [[Lamekh-fils-de-Metoushael|Lèmèkh]] siebenundsiebzigmal*“ (*Genesis* 4:24).
 
+## Auf Griechisch
+
+*KA-in* — betont wird *KA*.
+
+Das Neue Testament nennt ihn (*Kain* / Κάϊν). Das Griechische hat den Laut *q* nicht, der ganz hinten im Mund entsteht: Es setzt ein *k*. Auch für das *y* hat es keinen Buchstaben, und die beiden Vokale folgen aufeinander, erst *a*, dann *i*.
+
+Der Name bekommt keine Endung. In den deutschen Bibeln heißt er genauso: „Kain“.
+
 ## Siehe auch
 
 Das Haus: [[Ḥawwāh]], die Mutter, [[Hèvèl]] und [[Shet|Shéth]], die Brüder, [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], der Sohn.
@@ -64,7 +72,9 @@ Das Volk, das denselben Namen trägt: die [[Qeni|Keniter]].
 - [*Encyclopaedia Judaica*, „Cain“](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cain), die den Namen mit „Schmied“ übersetzt und daran erinnert, dass das Zeichen schützt.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, S. 102 bis 113, über den schwierigen Satz in *Genesis* 4:1, über das Zeichen und über die Keniter.
 - [Die Septuaginta, griechischer Text der Ausgabe von Brenton](https://ebible.org/grcbrent/GEN04.htm), *Genesis* 4:1.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 3-mal.
 
 ## Source
 
 7014 b · קַיִן
+G2535 · Κάϊν

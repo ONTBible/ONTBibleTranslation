@@ -25,6 +25,6 @@ The Greek word, *skholē*, means a hall where people teach. Turannos perhaps gav
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5181 · Τύραννος
 
 This name comes to us only from the Greek of the New Testament: Τύραννος.

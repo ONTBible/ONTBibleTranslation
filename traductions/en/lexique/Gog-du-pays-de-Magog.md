@@ -24,6 +24,14 @@ It takes seven months to bury the dead. The valley will be called *Gé Hămōn G
 
 The vision gives no date. It speaks of “the end of the years” (*Ezekiel* 38:8). In *Revelation*, *Gōg* and [[Magog|Māgōg]] become the names of all the peoples gathered for the last war (*Revelation* 20:8).
 
+## In Greek
+
+*GOHG* — a single syllable.
+
+The New Testament calls him (*Gōg* / Γώγ), in *Revelation* 20:8. Greek has a letter for each sound of (*Gōg* / גּוֹג), and the name passes from one language to the other without changing.
+
+What changes is the sentence. In *Yəḥèzqéʾl*, Gōg is a leader and [[Magog|Māgōg]] a land. *Revelation* puts the two names side by side: “*Gōg and Māgōg*”.
+
 ## See also
 
 His country: [[Magog|Māgōg]]. The one who sees him: [[Yeḥezqeʾl|Yəḥèzqéʾl]].
@@ -40,3 +48,4 @@ Another man has this name: [[Gog|Gōg]], of the family of [[Reʾuven|Řəʾūvé
 ## Source
 
 1463 · גּוֹג
+G1136 · Γώγ

@@ -68,3 +68,6 @@ ONTは、この語がまだ出てこない*創世記*の最初のページに、
 ## Source
 
 998 · בִּינָה
+
+Nature : mot
+Thème : pensée et désir

@@ -38,6 +38,6 @@ El hombre al que mataron allí: [[Antipas|Antipas]]. Los dos nombres de antaño:
 
 ## Source
 
-— · Πέργαμος
+G4010 · Πέργαμος
 
 Este nombre solo nos llega por el griego.

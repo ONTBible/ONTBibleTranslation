@@ -18,7 +18,7 @@ Pilatos governs [[Yehudah|Yəhūdāh]] for [[Rome|Rōmē]], in the time of the e
 
 One morning, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is brought to him, bound. Those who accuse him do not have the right to put anyone to death. So they need the governor's decision (*John* 18:31).
 
-Pilatos asks him the question that matters to [[Rome|Rōmē]]: “*Are you the king of the [[Yehudah|Yəhūdīm]]?*” [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers: “*You are the one who says it*” (*Mark* 15:2). Then he is silent, and Pilatos is surprised at this.
+Pilatos asks him the question that matters to [[Rome|Rōmē]]: “*Are you the king of the [[Ioudaioi|Yəhūdīm]]?*” [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers: “*You are the one who says it*” (*Mark* 15:2). Then he is silent, and Pilatos is surprised at this.
 
 In *John*, they speak together at greater length. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says that he has come to bear witness to the truth. “*What is truth?*” asks Pilatos (*John* 18:38). He goes out without waiting for the answer.
 
@@ -36,7 +36,7 @@ The uproar grows. Pilatos takes water and washes his hands in front of the crowd
 
 ## The sign
 
-On the cross, he has these words put: “[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *of [[Natsrat|Nātsəřath]], the king of the [[Yehudah|Yəhūdīm]]*”, in Hebrew, in Latin and in Greek. The leaders of the **kohănīm** would like to correct it: he is the one who claimed to be king. Pilatos refuses: “*What I have written, I have written*” (*John* 19:22).
+On the cross, he has these words put: “[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *of [[Natsrat|Nātsəřath]], the king of the [[Ioudaioi|Yəhūdīm]]*”, in Hebrew, in Latin and in Greek. The leaders of the **kohănīm** would like to correct it: he is the one who claimed to be king. Pilatos refuses: “*What I have written, I have written*” (*John* 19:22).
 
 In the evening, [[Yosef-de-Harimataia|Yōséf]] of [[Harimathaia]] comes to ask for the body. Pilatos is surprised that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is already dead. He questions the centurion, then grants the body (*Mark* 15:44-45). The next day, he allows a guard to be placed at the tomb.
 
@@ -49,6 +49,7 @@ The disciples will keep his name. [[Kefaʾ|Kéfāʾ]] reminds the people that Pi
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G4091 · Πιλᾶτος
+G4194 · Πόντιος
 
 This name comes to us only from the Greek of the New Testament: Πιλᾶτος.

@@ -30,6 +30,12 @@ Ihr größtes Erbe ist ihre Sprache. Eine Szene zeigt es, in 2. Könige 18:26. D
 
 Es geht sogar in die Bibel ein: ein Teil von Daniel (2:4 bis 7:28), Abschnitte von Esra, ein Vers von Jeremia (10:11) und zwei Wörter von [[Lavan|Lāvān]] in der Genesis (31:47). Das *Sefar Gibbaraya* ist in dieser Sprache geschrieben.
 
+## Auf Griechisch
+
+*ssü-RI-a* — betont wird *RI*.
+
+Hier schreibt das Griechische das Hebräische (*ʾĂřām* / אֲרָם) nicht ab. Es verwendet einen anderen Namen: (*Suria* / Συρία), Syrien. Der Mann aus diesem Land heißt (*Suros* / Σύρος), und *Lukas* 4:27 sagt das von [[Naʿaman|Naʿămān]]. Keines der beiden Wörter lässt *ʾĂřām* erkennen.
+
 ## Siehe auch
 
 Das Haus: [[Shem-fils-de-Noaḥ|Shém]], der Vater; die Brüder [[ʿÉlām]], [[ʾAssur|ʾAshshūř]], [[ʾAřpakhshad]], [[Loud|Lūd]].
@@ -49,7 +55,9 @@ Zwei weitere Personen tragen ihn.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אֲרָם, für das Volk und seinen assyrischen Namen, *Aramu*. ==Klein==, *Etymological Dictionary*, gibt die Lesart „hohes Land“, die Brown, Driver und Briggs mit Vorbehalt anführen.
 - [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient-records-of-assyria-and-babylonia-vol-1), 1926, Band I, Nr. 287, für die achtundzwanzig Überquerungen des Euphrat.
 - [*Encyclopaedia Judaica*, „Aramaic“](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/aramaic), für die Amtssprache der Perser und die Liste der aramäischen Abschnitte der Bibel.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 9-mal.
 
 ## Source
 
 758 · אֲרָם
+G4947 · Συρία

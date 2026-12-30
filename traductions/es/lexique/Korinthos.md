@@ -46,4 +46,4 @@ Su gente: [[Stefanas]], [[Krispos]], [[Sostenes|Sōsthenēs]], [[Gaios-hôte-de-
 
 ## Source
 
-— · Κόρινθος
+G2882 · Κόρινθος

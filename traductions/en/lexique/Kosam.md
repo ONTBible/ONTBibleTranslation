@@ -4,7 +4,7 @@
 
 *koh-SAHM* — the stress is on *SAHM*.
 
-- *s*: always as in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 
 ## The **Shém**
 
@@ -29,6 +29,6 @@ Son: [[Addi]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2973 · Κωσάμ
 
 This name comes to us only from the Greek of the New Testament: Κωσάμ.

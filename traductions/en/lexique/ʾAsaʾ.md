@@ -35,6 +35,12 @@ If his name really means *healer*, the king with a healer's name turns to the he
 
 *Matthew* 1:7-8 keeps him in the line of [[Dāwid]], and the editions do not write him the same way. The Byzantine edition prints Ἀσά, ʾĀsāʾ; Westcott-Hort, Tregelles and Nestle-Aland print ==Ἀσάφ — the name of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]==, the singer. This is a comparison of printed editions, not of manuscripts.
 
+## In Greek
+
+*ah-SAHF* — the stress is on *SAHF*.
+
+In *Matthew* 1:7-8, the Society of Biblical Literature edition writes (*Asaf* / Ἀσάφ). Yet the Hebrew (*ʾĀsāʾ* / אָסָא) has no *f*. The Byzantine edition does not have one either: (*Asa* / Ἀσά). The list itself leaves no doubt: he is the son of [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] and the father of [[Yehoshafat|Yəhōshāfāt]].
+
 ## See also
 
 Those who speak to him: [[Ḥănānī]] the **řoʾèh**. What he cuts down: [[ʾĂshéřāh]].
@@ -57,6 +63,7 @@ One other person bears it.
 ## Source
 
 — · אָסָא
+G760 · Ἀσάφ
 
 Several people bear this name; the number 609 belongs to all of them.
 

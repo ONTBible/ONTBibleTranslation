@@ -18,6 +18,14 @@
 
 Yaʿăqov y su hijo llevan juntos los nombres de un padre y un hijo mucho más antiguos: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], que recibió el nombre de [[Yisraʾel|Yisřāʾél]], y [[Yosef-fils-de-Yaʿaqov|Yōséf]], vendido por sus hermanos a [[Mitsrayim|Mitsřayim]]. El texto no hace ningún comentario al respecto.
 
+## En griego
+
+*i-a-KOB* — el acento va en *KOB*.
+
+*Mateo* escribe (*Iakōb* / Ἰακώβ). El griego no tiene letra para la *ʿ*: las dos *a* que la rodean en *Yaʿăqov* se quedan en una sola. La *q* se ha vuelto una *k*.
+
+No se ha añadido ninguna terminación. Es exactamente la forma que *Mateo* da al patriarca, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (1:2).
+
 ## Ver también
 
 Su hijo: [[Yosef-epoux-de-Miryam|Yōséf]].
@@ -40,5 +48,6 @@ Otras cuatro personas lo llevan.
 ## Source
 
 — · יַעֲקֹב
+G2384 · Ἰακώβ
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰακώβ. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

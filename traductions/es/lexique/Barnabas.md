@@ -50,6 +50,9 @@ Recuerda por último que Barnabas y él trabajan con sus manos para vivir (*1 Co
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G921 · Βαρναβᾶς
+G2501 · Ἰωσήφ
+
+Langue : araméen
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Βαρνάβας.

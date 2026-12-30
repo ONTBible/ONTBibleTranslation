@@ -38,6 +38,14 @@ Man erinnert sich an ihn neben [[Moshèh]]. **YHWH** sagt zu [[Yirmeyahu|Yiřmə
 
 Er stirbt, bevor [[Dāwid]] König ist. Ganz [[Yisraʾel|Yisřāʾél]] versammelt sich, um ihn zu beweinen, und man begräbt ihn in seinem Haus in [[Ramah|Řāmāh]] (*1. Samuel* 25:1).
 
+## Auf Griechisch
+
+*ssa-mu-ÄL* — betont wird *ÄL*.
+
+Das Griechische schreibt (*Samouēl* / Σαμουήλ). Das *sh*, das es nicht hat, ist zu einem *s* geworden, und der erste Vokal, im Hebräischen sehr kurz, zu einem *a*. Das kurze Anhalten der Stimme vor dem Ende wird nicht mehr geschrieben.
+
+Der Name bekommt keine Endung: Er endet immer auf *-ēl*, und das ist **ʾÉl** in griechischen Buchstaben. Unser „Samuel“ kommt von dort.
+
 ## Siehe auch
 
 Die Mutter: [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]. Der Ort, an dem er aufwächst: [[Shiloh]]. Die er salbt: [[Shaʾul-fils-de-Qish|Shāʾūl]], Sohn von [[Qīsh]], und [[Dāwid]], Sohn von [[Yishai|Yishay]].
@@ -59,5 +67,6 @@ Zwei weitere Personen tragen ihn.
 ## Source
 
 — · שְׁמוּאֵל
+G4545 · Σαμουήλ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8050 gehört ihnen allen.

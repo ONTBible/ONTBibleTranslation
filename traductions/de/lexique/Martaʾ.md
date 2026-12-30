@@ -40,6 +40,14 @@ Das Grab ist eine Höhle, die mit einem Stein verschlossen ist. [[Yeshuaʿ-de-Na
 
 Sechs Tage vor Pèsaḥ gibt man in [[Beit-Anyah|Béth-ʿAnyāh]] ein Essen für [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] sitzt am Tisch. [[Miryam-de-Beit-Anyah|Miřyām]] gießt ein sehr teures Duftöl auf die Füße von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Über Māřthāʾ sagt *Johannes* zwei Worte: „*Māřthāʾ bediente*“ (*Johannes* 12:2).
 
+## Auf Griechisch
+
+*MAR-tha* — betont wird *MAR*.
+
+Das Neue Testament nennt sie (*Martha* / Μάρθα). Der Name geht fast unverändert hinüber: Das *th* in der Mitte bleibt, und das Alef am Ende, das man nicht hört, wird nicht geschrieben.
+
+Das Griechische braucht nichts anzuhängen. Der Name endet schon auf *-a*, und diese Endung kann im Satz wechseln: *Marthan*, *Marthas*.
+
 ## Siehe auch
 
 Die Geschwister: [[Miryam-de-Beit-Anyah|Miřyām]] und [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]].
@@ -52,5 +60,8 @@ Die Geschwister: [[Miryam-de-Beit-Anyah|Miřyām]] und [[ʾElʿazar-de-Beit-Anya
 ## Source
 
 — · מָרְתָא
+G3136 · Μάρθα
 
-Das Neue Testament ist griechisch und schreibt diesen Namen nur so: Μάρθα. Das Hebräische, das hier steht, ist der Name, der dahinter steht.
+Langue : araméen
+
+Das Hebräische hier ist der Name, der dahintersteht.

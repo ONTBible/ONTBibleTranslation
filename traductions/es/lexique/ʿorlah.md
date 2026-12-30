@@ -49,3 +49,6 @@ Pero [[Yirmeyahu|Yiřməyāhū]] vuelve el insulto contra los suyos. Nombra a [[
 ## Source
 
 6190 · עָרְלָה
+
+Nature : mot
+Thème : corps

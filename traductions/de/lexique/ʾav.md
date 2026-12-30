@@ -65,3 +65,6 @@ Den Ursprung: „*Ist nicht er dein Vater? Er hat dich gemacht*“ (Deuteronomiu
 ## Source
 
 1 · אָב
+
+Nature : mot
+Thème : famille

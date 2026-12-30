@@ -6,7 +6,7 @@ This man is from the highest family of **kohănīm**, those who serve at the san
 
 ## Driven out
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is governing the land at that time. He has just reproached some [[Yehudah|Yəhūdīm]] for having taken wives among the neighbouring peoples. Then he comes to this son-in-law, and tells the rest in few words: “*I drove him far away from me*” (*Nehemiah* 13:28). He asks **ʾĔlohīm** to remember those who have dirtied the office of **kohén** (*Nehemiah* 13:29). Where the man went afterwards, the text does not say.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is governing the land at that time. He has just reproached some [[Ioudaioi|Yəhūdīm]] for having taken wives among the neighbouring peoples. Then he comes to this son-in-law, and tells the rest in few words: “*I drove him far away from me*” (*Nehemiah* 13:28). He asks **ʾĔlohīm** to remember those who have dirtied the office of **kohén** (*Nehemiah* 13:29). Where the man went afterwards, the text does not say.
 
 ## How we know this
 

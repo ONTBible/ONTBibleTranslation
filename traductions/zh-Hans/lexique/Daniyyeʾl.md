@@ -45,6 +45,12 @@
 
 [[Dāwid]]（达¯威德）的一个儿子，[[ʾAvigayil-de-Karmel|ʾĂvīgayil]]（阿˘维¯加易勒）生的（*历代志上* 3:1）。[[ʾItamar|ʾĪthāmāř]]（以¯撒¯玛¯尔）家的一位 **kohén**（科亥恩），和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起从流放之地回来（*以斯拉记* 8:2）；在誓约上盖印的 **kohănīm**（科哈˘尼¯姆）中，也有一个 Dāniyyéʾl（达¯尼伊叶′勒；*尼希米记* 10:7 (10:6)）。
 
+## 在希腊文里
+
+*da-ni-ÊL*——重音在 *ÊL*。
+
+*马太福音* 24:15 叫他（*Daniēl* / Δανιήλ）。（*Dāniyyéʾl* / דָּנִיֵּאל）（达¯尼伊叶′勒）的 *iyy* 缩成了一个 *i*。那个 *ʾ* 本来就已经听不见，现在也不写了。希腊文没有加词尾：这个名字还是以 *-l* 结尾。可是 **ʾÉl**（埃勒）和“审断”的意思，在里面再也听不出来了。
+
 ## 另见
 
 被差来和他说话的：[[Gavřīʾél]]（加弗哩¯埃勒），[[Mīkhāʾél]]（米¯桦¯埃勒）。
@@ -67,10 +73,12 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 דָּנִיֵּאל 条：“**ʾÉl**（埃勒）是我的审判者”。他们认为，*以西结书* 里的 Danʾel（达恩埃˘勒）也许是同一个人。
 - [“Daniel”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/daniel)。这篇文章译出了 Aqhat 诗里的那一段，Dnil“*审断孤儿的案子和寡妇的公道*”，并且倾向于认为那是一个更古老的义人。它也讲到约瑟夫斯（《犹太古史》X, 266）和《塔木德》的看法。
 - [*古书 禧年书* 4:20](https://www.pseudepigrapha.com/jubilees/4.htm)，R. H. Charles 的译本：Ḥănōkh（海˘诺¯赫）的妻子是 ʿÈdnāʾ，Danʾel（达恩埃˘勒）的女儿。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · דָּנִיֵּאל
+G1158 · Δανιήλ
 
 叫这个名字的不止一个人；编号 1840 是他们共用的。
 

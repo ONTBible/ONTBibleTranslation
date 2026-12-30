@@ -34,6 +34,14 @@
 
 この空白は、人に夢を見させてきました。いくつかのタルグムは、これは[[Noaḥ]]（ノァʿㇵ）の息子[[Shem-fils-de-Noaḥ|Shém]]（シェーㇺ）だったと言います。ヘブライ人への手紙（7:3）は、この沈黙の前で足を止めます。==ONTは、空白を開いたままにしておきます。==
 
+## ギリシア語で
+
+*mel-khi-SE-dek* — *SE*を強く発音します。
+
+ヘブライ書は、彼を(*Melkhisedek* / Μελχισέδεκ)と呼びます。(*Malkī-Tsèdèq* / מַלְכִּי־צֶדֶק)（マㇽ゚キー＝ツェデʿㇰ）の二つの語は、一つになりました。*ts*は*s*に、*q*は*k*に、*malkī*（マㇽ゚キー）の*k*は*kh*になっています。
+
+ギリシア語では、王も**tsèdèq**（ツェデʿㇰ）も、もう聞こえてきません。そこでこの手紙は、読む人のために名を訳しています（*ヘブライ書* 7:2）。
+
 ## あわせて読む
 
 彼が担うもの：**ʾÉl ʿÈlyōn**（エーㇽ゚・ʿエㇽ゚ヨーン）、**kohén**（コヘーン）、**tsèdèq**（ツェデʿㇰ）。
@@ -49,9 +57,11 @@
 - [七十人訳『*創世記*』](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82)、古いギリシア語訳、14:20の節：「*Abramは彼に十分の一を与えた*」。[『*創世記外典*』](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/)、Qumrânのアラム語の巻物、John C. Reevesの英訳、第22欄も、同じことを言っています。
 - [ヨセフス『*ユダヤ古代誌*』第1巻第10章](https://www.gutenberg.org/ebooks/2848)、William Whistonの英訳：「*正しい王*」。
 - [*Encyclopaedia Judaica*、「Melchizedek」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/melchizedek)：十分の一をめぐる議論と、彼の出についての言い伝え。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は8回出てきます。
 
 ## Source
 
 4442 · מַלְכִּי־צֶדֶק
+G3198 · Μελχισέδεκ
 
 この名は二つの語で書かれますが、辞典は一つの名と数え、番号も一つだけです（*創世記* 14:18）。

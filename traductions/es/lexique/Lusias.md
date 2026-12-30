@@ -30,6 +30,7 @@ Escribe al gobernador, [[Felix|Fēlix]]. ==En su carta dice haber salvado a [[Sh
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G3079 · Λυσίας
+G2804 · Κλαύδιος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Λυσίας.

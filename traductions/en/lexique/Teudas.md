@@ -24,6 +24,6 @@ Theudas rose up saying “*that he was somebody*” (*Acts of the Apostles* 5:36
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2333 · Θευδᾶς
 
 This name comes to us only from the Greek of the New Testament: Θευδᾶς.

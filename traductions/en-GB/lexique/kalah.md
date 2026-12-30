@@ -59,3 +59,6 @@ A word of the same family, *killāyōn*, speaks of wearing out and ruin: eyes th
 ## Source
 
 3615 + 3617 · כָּלָה
+
+Nature : verbe
+Thème : vie et mort

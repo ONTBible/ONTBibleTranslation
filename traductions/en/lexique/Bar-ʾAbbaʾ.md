@@ -30,6 +30,16 @@ The chief **kohănīm** push the crowd to ask for him. [[Pilatos]] asks the ques
 
 Bař-ʾAbbāʾ never speaks in these stories. We do not even see him leave prison. No book says what became of him.
 
+## In Greek
+
+*bah-rahb-BAHS* — the stress is on *BAHS*.
+
+*ee-eh-SOOS* — the stress is on *SOOS*.
+
+Greek joins the two words into one: (*Barabbas* / Βαραββᾶς). The *ʾ* of *ʾabbāʾ* is no longer written, and you can no longer see where “son” ends and where “father” begins. The final *-s* is an ending: it becomes *-n* in *Barabban*.
+
+In *Matthew* 27:16-17, some manuscripts give him another name before that one: (*Iēsous* / Ἰησοῦς), the same as the name of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+
 ## How we know this
 
 - ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/).
@@ -38,5 +48,9 @@ Bař-ʾAbbāʾ never speaks in these stories. We do not even see him leave priso
 ## Source
 
 — · בַּר־אַבָּא
+G912 · Βαραββᾶς
+G2424 · Ἰησοῦς
 
-The New Testament is in Greek and writes this name only this way: Βαραββᾶς. The Hebrew letters given here write the Aramaic name that stands behind it.
+Langue : araméen
+
+The Hebrew letters given here write the Aramaic name that stands behind it.

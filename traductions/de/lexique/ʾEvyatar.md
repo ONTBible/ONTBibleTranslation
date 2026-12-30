@@ -43,6 +43,12 @@ Sie hören, was im Palast gesprochen wird. Ihre Söhne, [[ʾAḥimaʿats-fils-de
 
 Schließlich setzt *Markus* 2:26 die Geschichte mit dem Brot in die Zeit von ʾÈvyāthāř, **kohén gādōl**, dem ersten der **kohănīm**. In *1. Samuel* 21 ist es sein Vater, der das Brot gibt.
 
+## Auf Griechisch
+
+*a-bi-a-THAR* — betont wird *THAR*.
+
+*Markus* 2:26 nennt ihn (*Abiathar* / Ἀβιαθάρ). Es ist die einzige Stelle im Neuen Testament, an der er vorkommt. Der Name beginnt mit *a* und nicht mehr mit *è*. Das *v* ist zu *b* geworden. Das *y* ist zu einem Vokal geworden, *i*, auf den ein *a* folgt. Das *r* am Ende ist geblieben, ohne griechische Endung.
+
 ## Siehe auch
 
 Das Haus: [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], der Vater.
@@ -53,7 +59,9 @@ Die Kinder: [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]] und [[Yonatan-f
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort 30-mal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אֶבְיָתָר.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 54 · אֶבְיָתָר
+G8 · Ἀβιαθάρ

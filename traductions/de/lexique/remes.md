@@ -53,3 +53,6 @@ Eines Tages, sagt **YHWH** bei Hosea, werde ich für sie eine **bəřīth** schn
 ## Source
 
 7431 · רֶמֶשׂ
+
+Nature : mot
+Thème : bêtes et plantes

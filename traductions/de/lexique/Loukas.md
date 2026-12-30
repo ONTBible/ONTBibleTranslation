@@ -34,6 +34,6 @@ Seit sehr langer Zeit schreibt man Loukas zwei Bücher zu: das, das *Lukas* hei�
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3065 · Λουκᾶς
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Λουκᾶς.

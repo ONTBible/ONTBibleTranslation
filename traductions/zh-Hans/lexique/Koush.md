@@ -33,6 +33,12 @@
 
 经书说到 Kūsh（库¯什），并没有把它当作无可挽回的敌人。“*Kūsh（库¯什）要赶快向* **ʾĔlohīm**（艾˘罗熙¯姆）*伸出双手*”（*诗篇* 68:32 (68:31)）。*阿摩司书* 也用它来压下自己人的骄傲：“[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）*的子孙啊，在我看来，你们不就像 Kūshiyyīm 的子孙吗？*”（*阿摩司书* 9:7）
 
+## 在希腊文里
+
+*ai-THI-ops*——重音在 *THI*。
+
+在这里，希腊文没有照搬（*Kūsh* / כּוּשׁ）（库¯什）的声音。它用自己的词来叫那地方的人：（*Aithiops* / Αἰθίοψ）（娅怡锡欧普斯）。中文的“埃塞俄比亚”，追到源头就是这个词。它用了两次，都在 *使徒行传* 8:27：先是说那地方的一个人，再是说他的女王所治理的百姓。单看这个希腊词，怎么也猜不出 Kūsh（库¯什）。
+
 ## 另见
 
 他的家：父亲 [[Ḥām]]（海¯姆），兄弟 [[Mitsřayim]]（米茨喇易姆）和 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）。
@@ -51,6 +57,7 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 כּוּשׁ 条：Syene 以南的尼罗河谷，希腊人叫它埃塞俄比亚。关于 *创世记* 10:8，书里也提到加喜特人（*Kaššu*）的假设。
 - [Timothy Kendall，*Jebel Barkal and Ancient Napata: An Historical Overview*](https://sites.lsa.umich.edu/jbap/wp-content/uploads/sites/934/2021/08/1-Jebel-Barkal-and-Ancient-Napata.pdf)：关于苏丹的 Kush 王国、塔哈尔卡王，以及他在 Nuri 的金字塔。
 - [Daniel David Luckenbill，*Ancient Records of Assyria and Babylonia*，II](https://archive.org/details/LuckenbillAncientRecordsAssyria02)，1927 年，其中亚述诸王称塔哈尔卡为“埃及和 Kush 的王”。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Formes
 
@@ -59,3 +66,4 @@ Kūsh
 ## Source
 
 3568 a · כּוּשׁ
+G128 · Αἰθίοψ

@@ -35,6 +35,14 @@ ONT 让这句话敞开着，和希伯来文一样。它只指出一点：讲到�
 
 很少。九十岁时，他生了 [[Qénān]]（楷纳¯恩），后来又生儿养女。他活了九百零五岁（*创世记* 5:9-11）。
 
+## 在希腊文里
+
+*ê-NOS*——重音在 *NOS*。
+
+*路加福音* 3:38 写作（*Enōs* / Ἐνώς）。希腊文没有 *sh* 这个音，就写 *s*。元音还很接近，末尾什么也没加。
+
+在希伯来文里，这个名字也是一个词，“人”。在希腊文里，它只是名单里的一个名字。
+
 ## 另见
 
 他的家：父亲 [[Shet|Shéth]]（谢思），儿子 [[Qénān]]（楷纳¯恩）。
@@ -48,7 +56,9 @@ ONT 让这句话敞开着，和希伯来文一样。它只指出一点：讲到�
 - [七十士译本，Brenton 版的希腊文本](https://ebible.org/grcbrent/GEN04.htm)，*创世记* 4:26。
 - [*禧年书*，R. H. Charles 译](https://www.pseudepigrapha.com/jubilees/4.htm)，第 4 章第 12 节。
 - [*Bereshit Rabbah*，23, 6](https://www.sefaria.org/Bereshit_Rabbah.23.6)，这一节的另一种读法；另见 [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 126 至 127 页，他认为这种读法不合语法。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 583 · אֱנוֹשׁ
+G1800 · Ἐνώς

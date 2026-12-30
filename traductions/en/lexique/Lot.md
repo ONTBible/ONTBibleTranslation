@@ -37,6 +37,12 @@ At dawn, they have to flee. ==And he lingers.== Then the **malʾākhīm** take h
 
 He ends up in a cave, with his daughters. They believe that no man is left on the earth, make him drunk, and have two sons by him: [[Moʾav|Mōʾāv]] and [[Ben-ʿAmmi|Bèn-ʿAmmī]] (*Genesis* 19:30-38). Two peoples will come from them. And **YHWH** will forbid [[Yisraʾel|Yisřāʾél]] to touch their land, for he has given it “*to the sons of Lōt*” (*Deuteronomy* 2:9 and 2:19).
 
+## In Greek
+
+*LOHT* — a single syllable.
+
+The New Testament calls him (*Lōt* / Λώτ). Greek has a letter for each sound of (*Lōt* / לוֹט), and it adds nothing at the end. So the name never changes, even in “*the wife of Lōt*” (*Luke* 17:32). But the verb *lūt*, “to wrap”, can no longer be heard in it.
+
 ## See also
 
 His house: [[Hāřān]] his father, [[ʾAvřāhām]] his uncle, [[Milkāh]] and [[Yiskāh]] his sisters, [[Moʾav|Mōʾāv]] his son.
@@ -49,7 +55,9 @@ The places: [[Sedom|Sədom]] where he settles, [[Tsoʿař]] where he takes refug
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under לוט and לוֹט: to wrap, the veil, the man.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 236: an obscure name; p. 307: the gate, a place for meeting and for business.
 - [“Lot”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lot): the story followed step by step, and the “sons of Lōt”, [[Moʾav|Mōʾāv]] and ʿAmmōn.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 4 times.
 
 ## Source
 
 3876 · לוֹט
+G3091 · Λώτ

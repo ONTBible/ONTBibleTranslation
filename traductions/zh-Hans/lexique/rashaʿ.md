@@ -64,3 +64,6 @@ ONT 留住了这幅走路的画面。==**Řāshāʿ**（喇¯沙¯鄂）是一�
 ## Source
 
 7563 · רָשָׁע
+
+Nature : mot
+Thème : justice et faute

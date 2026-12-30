@@ -47,12 +47,19 @@ No se sabe con certeza. La relación más seguida es con el asirio *kurību*: un
 
 [[ʿEden|ʿÉdèn]] y [[gan|el Jardín]], cuyo camino guardan. **Malʾākh**, otra categoría de seres, que se define por el envío y no por la guardia.
 
+## En griego
+
+*khe-RUB* — el acento va en *RUB*.
+
+La palabra solo aparece una vez, en plural: (*Kheroubin* / Χερουβίν), en *Hebreos* 9:5. El griego no traduce, copia (*kəřuvīm* / כְּרֻבִים). La *k* se vuelve *kh*, y la *v*, *b*. Conserva incluso el final hebreo del plural, con una *n* en lugar de la *m*. En singular, eso da *Kheroub*.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia 1008. La palabra aparece allí 91 veces, 31 de ellas en Yəḥèzqéʾl.
 - [Alice Wood, «כְּרוּב»](https://sahd-online.com/words/krub/), *Semantics of Ancient Hebrew Database*, 2014, revisado en 2026. Considera incierto el origen, posible el vínculo con *kurību*, y la guardia del espacio consagrado como su función primera.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen K, página 559, en la entrada *kurību*: «figura de un genio protector, de rasgos no humanos». Se citan allí las inscripciones de Asarhaddón.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada כְּרוּב, para la clasificación de los usos.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Formes
 
@@ -61,3 +68,7 @@ keruvim · kəřuvīm · kəřūv
 ## Source
 
 3742 · כְּרוּב
+G5502 · Χερούβ
+
+Nature : mot
+Thème : Temple et offrande

@@ -70,3 +70,6 @@ məvasséř
 ## Source
 
 1319 · מְבַשֵּׂר
+
+Nature : mot
+Thème : parole

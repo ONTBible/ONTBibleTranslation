@@ -49,6 +49,14 @@ Qayin（喀易恩）在 [[Nōd]]（诺¯德）地住下来。然后他建了一�
 
 到了第七代，把他自己那一代也算在内，他的家族有了三个开端：帐篷和牲口，由 [[Yāvāl]]（雅¯瓦¯勒）开始；琴和笛，由 [[Youval|Yūvāl]]（尤¯瓦¯勒）开始；铜和铁，由 [[Tūval-Qayin]]（图¯瓦勒-喀易恩）开始。他们的父亲 [[Lamekh-fils-de-Metoushael|Lèmèkh]]（列麦赫）唱道，他因为一处伤就杀了人：“*Qayin（喀易恩）要得七倍的报复，[[Lamekh-fils-de-Metoushael|Lèmèkh]]（列麦赫）要得七十七倍*”（*创世记* 4:24）。
 
+## 在希腊文里
+
+*KA-in*——重音在 *KA*。
+
+新约叫他（*Kain* / Κάϊν）。希腊文没有 *q* 这个在喉咙深处发的音，就写 *k*。它也没有字母可以写 *y*，两个元音就挨在一起，先 *a* 后 *i*。
+
+这个名字没有加上词尾。中文圣经里叫“该隐”。
+
 ## 另见
 
 家人：母亲 [[Ḥawwāh]]（海邬娃¯°），弟弟 [[Hèvèl]]（禾苇勒）和 [[Shet|Shéth]]（谢思），儿子 [[Ḥanokh-fils-de-Qayin|Ḥănōkh]]（海˘诺¯赫）。
@@ -64,7 +72,9 @@ Qayin（喀易恩）在 [[Nōd]]（诺¯德）地住下来。然后他建了一�
 - [*Encyclopaedia Judaica*，“Cain”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cain)，把这个名字译作“铁匠”，并提醒人们，那个记号是保护。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 102 至 113 页，关于 *创世记* 4:1 那句难懂的话，关于那个记号，以及关于基尼人。
 - [七十士译本，Brenton 版的希腊文本](https://ebible.org/grcbrent/GEN04.htm)，*创世记* 4:1。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Source
 
 7014 b · קַיִן
+G2535 · Κάϊν

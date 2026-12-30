@@ -23,6 +23,12 @@ Los textos no concuerdan sobre este nombre. *Mateo* llama a [[Kefaʾ|Shimʿōn]]
 
 Dos lecturas: dos nombres para un mismo hombre, o *Yōnāh* entendido como una forma breve de *Yōḥānān*. Los dos nombres se mezclaban, en efecto, en griego: una parte de los manuscritos de la Septuaginta escribe *Iōnas* por un [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]], en *1 Crónicas* 26:3. ==La ONT no decide.== *Yōnāh*, la paloma, es el nombre del **nāvīʾ** al que el mar devuelve.
 
+## En griego
+
+*i-o-AN-nes* — el acento va en *AN*.
+
+En *Juan*, su nombre griego es (*Iōannēs* / Ἰωάννης), pero solo se lee en la forma *Iōannou*, «de Yōḥānān». El griego no tiene *ḥ*: ese sonido ha caído. El nombre ha recibido una terminación griega, y es ella la que cambia aquí para decir «de».
+
 ## Ver también
 
 Su hijo: [[Kéfāʾ]].
@@ -56,5 +62,6 @@ Otras doce personas lo llevan.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
 El nombre existe en hebreo (3110), pero para otros hombres, ante todo Yōḥānān, hijo de Qāřéaḥ. Este solo nos llega por el griego, Ἰωάννου.

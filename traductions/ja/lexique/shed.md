@@ -84,4 +84,7 @@ shed · shedim · la-shedim · Shed
 
 7700 · שֵׁד
 
+Nature : mot
+Thème : Temple et offrande
+
 ヘブライ語本文が使うのは複数だけで、二度とも*la-shédīm*という形です。単数のשֵׁדは辞典の形です。それを書く節はありません。

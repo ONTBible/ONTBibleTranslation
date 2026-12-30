@@ -30,6 +30,12 @@
 
 十个人里，ʿAmmīnādāv（亚姆米¯纳¯达¯弗）排在第四。同样的次序又见于 *历代志上* 2:10。很久以后，[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）祖先的两份名单也都写进了它（*马太福音* 1:4，*路加福音* 3:33）。
 
+## 在希腊文里
+
+*a-mi-na-DAB*——重音在 *DAB*。
+
+*马太福音* 1:4 和 *路加福音* 3:33 都写作（*Aminadab* / Ἀμιναδάβ）。开头的 *ʿ* 在希腊文里没有字母可写：它掉了。双写的 *m* 变成单个，末尾的 *v* 变成了 *b*。希腊文没有加任何词尾。
+
 ## 另见
 
 家人：父亲 [[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆）。
@@ -48,9 +54,11 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现十次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עַמִּינָדָב 条。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Source
 
 — · עַמִּינָדָב
+G284 · Ἀμιναδάβ
 
 叫这个名字的不止一个人；编号 5992 是他们共用的。

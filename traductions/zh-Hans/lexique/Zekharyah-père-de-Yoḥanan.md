@@ -25,6 +25,12 @@ Zəkhařyāh（泽桦尔雅¯°）是 [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviy
 
 *Zəkhařyāh*（泽桦尔雅¯°），**YHWH** 记起。他的妻子 [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂），==我的 **ʾÉl**（埃勒）是誓言==。==两个名字都在这句话里。==[[Loukas|Lūqās]]（鲁¯喀¯斯）用希腊文写作，没有点出来；ONT 能听出来，是因为名字背后的希伯来文。
 
+## 在希腊文里
+
+*za-kha-RI-as*——重音在 *RI*。
+
+（*Zakharias* / Ζαχαρίας）保住了希伯来文的 *z*、*kh* 和 *r*。变的只是末尾：*-yāh* 变成 *-ias*，可以跟着句子变。受差遣的那位对他说话的时候，*s* 不见了，成了 *Zakharia*（*路加福音* 1:13）：这是叫人时用的形式。
+
 ## 另见
 
 儿子：[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）。妻子：[[ʾElishevaʿ-mère-de-Yoḥanan|Yōḥānān（约¯海¯纳¯恩）的母亲 ʾĔlīshèvaʿ（艾˘利¯榭瓦鄂）]]，和 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的妻子同名，[[ʾElishevaʿ-fille-d-ʿAmminadav|ʿAmmīnādāv（亚姆米¯纳¯达¯弗）的女儿 ʾĔlīshèvaʿ（艾˘利¯榭瓦鄂）]]。在 *hékhāl* 里对他说话的：[[Gavřīʾél]]（加弗哩¯埃勒）。来他们家的亲戚：[[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）。
@@ -62,5 +68,6 @@ Zəkhařyāh（泽桦尔雅¯°）是 [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviy
 ## Source
 
 — · זְכַרְיָה
+G2197 · Ζαχαρίας
 
 词典把这个名字编为 `2148 a`，就是 nāvīʾ Zəkhařyāh 的编号。Yōḥānān 的父亲，希伯来经文里一处也没有：他的名字只从希腊文传给我们，Ζαχαρίας。

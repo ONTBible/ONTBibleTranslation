@@ -10,7 +10,7 @@ He only tells them to go and show themselves to the **kohănīm**. It is a **koh
 
 One of the ten sees that he is healed. He retraces his steps, shouting, this time to give **kāvōd** to **ʾĔlohīm**, to say out loud what he weighs. He falls with his face to the ground at the feet of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and thanks him.
 
-The story then adds a detail it had held back until now: “*and he was a Samaritan*” (*Luke* 17:16), a man of [[Shomron|Shoməřōn]]. These people and the [[Yehudah|Yəhūdīm]] do not mix with each other (*John* 4:9).
+The story then adds a detail it had held back until now: “*and he was a Samaritan*” (*Luke* 17:16), a man of [[Shomron|Shoməřōn]]. These people and the [[Ioudaioi|Yəhūdīm]] do not mix with each other (*John* 4:9).
 
 ## Where are the nine?
 

@@ -58,3 +58,6 @@ wa-yaʿas · naʿaseh · ʿasah · wa-yaʿasu · la-ʿasot
 ## Source
 
 6213 a · עָשָׂה
+
+Nature : verbe
+Thème : mouvement et geste

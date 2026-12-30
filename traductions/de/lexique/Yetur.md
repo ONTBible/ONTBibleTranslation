@@ -18,6 +18,14 @@ Yətūř ist der zehnte Sohn von [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:1
 
 Dieses Volk verliert einen Krieg. Die Stämme von [[Yisraʾel|Yisřāʾél]], die östlich des [[Yarden|Yařdén]] wohnen, [[Reʾuven|Řəʾūvén]], [[Gad-fils-de-Yaʿaqov|Gād]] und die Hälfte von [[Menashsheh|Mənashshèh]], greifen die [[Hagri|Hagřīʾīm]] an, dazu Yətūř, [[Nafish|Nāfīsh]] und [[Nodav|Nōdāv]] (*1. Chronik* 5:19). Sie führen fünfzigtausend Kamele und viele Gefangene weg und lassen sich dann auf dem Land der Besiegten nieder.
 
+## Auf Griechisch
+
+*i-tu-RAI-oss* — betont wird *RAI*.
+
+Den Namen allein hat das Neue Testament nicht. Es hat ein Wort, das daraus gebildet ist, (*Itouraios* / Ἰτουραῖος), und das bedeutet „von Yətūř“. *Lukas* 3:1 gebraucht es für ein Land, „*das Gebiet* itouraia“.
+
+Aus dem *yə* am Anfang ist ein einfaches *i* geworden. Das *t*, das *ū* und das *ř* sind geblieben, dann kommt die Endung *-aios*.
+
 ## Siehe auch
 
 Das Haus: [[Yishmaʿeʾl|Yishmāʿéʾl]], der Vater.
@@ -29,9 +37,11 @@ Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdb
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort zweimal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort יְטוּר.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, hebräisches Wörterbuch, Nummer 3195.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 — · יְטוּר
+G2484 · Ἰτουραῖος
 
 Die Nummer 3195 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.

@@ -48,6 +48,14 @@
 
 将近一百年以后，有人要杀 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯），几位长老提起旧事：Ḥizqiyyāhū（希兹季伊雅¯胡¯）作王的时候，[[Mīkhāh]]（米¯桦¯°）宣告过 [[Tsiyyōn]]（齐伊约¯恩）要毁灭。==Ḥizqiyyāhū（希兹季伊雅¯胡¯）把他处死了吗？==他敬畏 **YHWH**，**YHWH** 就收回了所宣告的灾祸——动词是 **nāḥam**（纳¯海姆；*耶利米书* 26:18-19）。
 
+## 在希腊文里
+
+*hê-zê-KI-as*——重音在 *KI*。
+
+*马太福音* 1:9-10 叫他（*Hezekias* / Ἑζεκίας）。*ḥ* 变成了一口气，*h*，*q* 变成了 *k*：这两个音，希腊文都没有。*z* 和 *k* 之间，现在隔着一个元音。末尾的 *-iyyāhū* 缩成 *-ias*，可以跟着句子变。
+
+**YHWH** 的简短形式，在里面听不见了。
+
 ## 另见
 
 他的世系：父亲 [[ʾĀḥāz]]（阿¯海¯兹），儿子 [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（默纳什榭°），先祖 [[Dāwid]]（达¯威德）。
@@ -63,6 +71,7 @@
 - [西罗亚水道的铭文](https://www.kchanson.com/ANCDOCS/westsem/siloam.html)，古希伯来文，K. C. Hanson 翻译。
 - [耶路撒冷希伯来大学发布的消息](https://www.sciencedaily.com/releases/2015/12/151202132519.htm)，2015 年：在俄斐勒的发掘中找到他的一枚印痕。上面写着“属于 Ḥizqiyyāhū（希兹季伊雅¯胡¯），ʾĀḥāz（阿¯海¯兹）的儿子，Yəhūdāh（耶胡¯达¯°）的王”。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 חִזְקִיָּהוּ 条。他们译作“*Yah hath strengthened*”（Yah 使他强壮），并把同名的人分开列出。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Formes
 
@@ -71,5 +80,6 @@
 ## Source
 
 2396 · חִזְקִיָּהוּ
+G1478 · Ἑζεκίας
 
 文本的四种写法共用一个编号：*Ḥizqiyyāhū*（74 次）、*Yəḥizqiyyāhū*（40 次）、*Ḥizqiyyāh*（13 次）和 *Yəḥizqiyyāh*（3 次）。

@@ -39,6 +39,12 @@ That day, [[Devorah|Dəvōřāh]] and Bāřāq sing together (*Judges* 5:1). The
 
 The letter to the *Hebrews* names him, much later, in a list of people who trusted God (*Hebrews* 11:32). In *1 Samuel* 12:11, the Hebrew cites a saviour named [[Bedan-sauveur-nomme-par-Shemuʾel|Bədān]]. The book of *Judges* speaks of no [[Bedan-sauveur-nomme-par-Shemuʾel|Bədān]], and some think that it refers to Bāřāq. The text does not allow us to be sure.
 
+## In Greek
+
+*bah-RAHK* — the stress is on *RAHK*.
+
+The letter to the Hebrews calls him (*Barak* / Βαράκ), in a list of names (*Hebrews* 11:32). The *q* of (*Bāřāq* / בָּרָק) becomes a plain *k*, because Greek does not have this sound. Nothing is added at the end. But someone who knows only Greek no longer hears “lightning” in this name.
+
 ## See also
 
 House: [[ʾAvinoʿam|ʾĂvīnoʿam]], the father.
@@ -47,7 +53,9 @@ House: [[ʾAvinoʿam|ʾĂvīnoʿam]], the father.
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it thirteen times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בָּרָק.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 1301 · בָּרָק
+G913 · Βαράκ

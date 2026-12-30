@@ -4,7 +4,7 @@
 
 *i-A-sson* — betont wird *A*.
 
-- *ss* (geschrieben *s*): immer scharf, wie in „Wasser“, und auch am Wortende zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 - *n*: deutlich zu hören, wie im Deutschen: erst *o*, dann *n*.
 
 ## Der **Shém**
@@ -13,7 +13,7 @@
 
 ## Die Menge vor seiner Tür
 
-Iasōn wohnt in [[Thessalonike|Thessalonikē]]. Er beherbergt [[Shaʾul-de-Tarsos|Shāʾūl]] und [[Silas]], die gekommen sind, um zu verkünden, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] der Gesalbte ist. Mehrere folgen ihnen. [[Yehudah|Yəhūdīm]] aus der Stadt sind darüber eifersüchtig. Sie sammeln Männer, die auf dem Platz herumlungern, bilden eine Bande und stürzen sich auf das Haus von Iasōn (*Apostelgeschichte* 17:5).
+Iasōn wohnt in [[Thessalonike|Thessalonikē]]. Er beherbergt [[Shaʾul-de-Tarsos|Shāʾūl]] und [[Silas]], die gekommen sind, um zu verkünden, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] der Gesalbte ist. Mehrere folgen ihnen. [[Ioudaioi|Yəhūdīm]] aus der Stadt sind darüber eifersüchtig. Sie sammeln Männer, die auf dem Platz herumlungern, bilden eine Bande und stürzen sich auf das Haus von Iasōn (*Apostelgeschichte* 17:5).
 
 Die beiden Männer sind nicht da. ==Also schleppt man an ihrer Stelle Iasōn mit einigen Brüdern vor die Oberen der Stadt.== „*Diese Leute, die die Welt auf den Kopf gestellt haben, sind auch hier*“, schreien sie, und Iasōn hat sie aufgenommen (*Apostelgeschichte* 17:6-7). Man wirft ihnen vor, gegen die Erlasse des Kaisers zu handeln, weil sie sagen, dass es einen anderen König gibt, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
@@ -30,6 +30,6 @@ Ein Iasōn grüßt die Jünger von [[Rome|Rōmē]] am Ende eines Briefes von [[S
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2394 · Ἰάσων
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἰάσων.

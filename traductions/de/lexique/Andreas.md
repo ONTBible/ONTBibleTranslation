@@ -52,6 +52,6 @@ Der Bruder: [[Kefaʾ|Kéfāʾ]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G406 · Ἀνδρέας
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀνδρέας.

@@ -23,6 +23,6 @@ Su padre está en cama, con fiebre y enfermo del vientre. [[Shaʾul-de-Tarsos|Sh
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4196 · Πόπλιος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Πόπλιος.

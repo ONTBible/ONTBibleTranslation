@@ -25,6 +25,16 @@
 
 *マタイ福音書* 1:3-4は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の家系を紹介するのに、この系図をもう一度使います。*ルカ福音書* 3:33も、子から父へとさかのぼりながら、同じことをします。ギリシア語では、この名は*マタイ福音書*でAramになります。*ルカ福音書*では、ギリシア語本文の版によって書き方が違います。
 
+## ギリシア語で
+
+*a-RAM* — *RAM*を強く発音します。
+
+*ar-NI* — *NI*を強く発音します。
+
+この名には、形が二つあります。*マタイ福音書* 1:3-4は(*Aram* / Ἀράμ)と書きます。ヘブライ語の音はそろっていて、頭に*a*が一つ多くついています。
+
+*ルカ福音書* 3:33は、わたしたちの読むギリシア語本文では、(*Arni* / Ἀρνί)と書いています。こちらはヘブライ語からもっと離れています。*m*はもうなく、*n*とそれに続く*i*が名を閉じます。それでも、二つの一覧の中での場所は同じです。[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）の息子です。
+
 ## あわせて読む
 
 家：父[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）。
@@ -46,9 +56,11 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、רָםの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、7410番。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 — · רָם
+G689 · Ἀράμ
 
 この名を持つ人は何人もいます。7410番は、その全員に共通の番号です。

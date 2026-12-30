@@ -50,3 +50,6 @@ Much later, [[Yirmeyahu|Yiřməyāhū]] looks at his ruined land and sees a worl
 ## Source
 
 5775 · עוֹף
+
+Nature : mot
+Thème : bêtes et plantes

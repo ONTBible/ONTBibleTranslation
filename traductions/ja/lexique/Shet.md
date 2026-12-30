@@ -37,6 +37,14 @@ Shéth（シェーㇲ゚）は九百十二年生きます（*創世記* 5:8）�
 
 ヨセフスは別のことを語っています。Shéth（シェーㇲ゚）の子孫は、水にも火にも消されないように、自分たちの知識を二本の柱に刻んだ、というのです。一本は煉瓦、一本は石の柱です。
 
+## ギリシア語で
+
+*SETH* — 一音節です。
+
+*ルカ福音書*は(*Sēth* / Σήθ)と書きます。ギリシア語には*sh*の音がないので、*s*を置きました。終わりの*th*は残り、名に語尾はつきません。
+
+ヘブライ語では「置く」という動詞が響き、母もこの名をそう説明します。ギリシア語では、この音の響き合いはもう聞こえません。
+
 ## あわせて読む
 
 家：母[[Ḥawwāh]]（ʿハッワー）、兄弟[[Qayin]]（ʿカイィン）と[[Hèvèl]]（ヘヴェㇽ゚）、息子[[ʾĔnōsh]]（エ˘ノーㇱ）。
@@ -48,7 +56,9 @@ Shéth（シェーㇲ゚）は九百十二年生きます（*創世記* 5:8）�
 - [*Encyclopaedia Judaica*、「Seth」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/seth)。4章の伝承と5章の伝承、二つを分けています。
 - [『アダムとエバの生涯』、ギリシア語版](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html)、9章から14章。
 - [ヨセフス『ユダヤ古代誌』1, 70](https://lexundria.com/j_aj/1.70/wst)、二本の柱について。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 8352 · שֵׁת
+G4589 · Σήθ

@@ -40,6 +40,18 @@ In der Versammlung in [[Yerushalayim|Yəřūshālayim]] nennt [[Yaʿaqov-frère-
 
 Zwei *ʾIggəřōth* tragen seinen Namen. Die ONT ordnet die erste vor der Zerstörung des Tempels ein und die zweite danach. Sein Name würde dann anzeigen, ==woher die Lehre kommt==, eher als die Hand, die sie geschrieben hat. Die zweite beginnt mit Συμεὼν Πέτρος (*2. Petrus* 1:1; eine der griechischen Ausgaben liest Σίμων): die beiden Namen nebeneinander.
 
+## Auf Griechisch
+
+*PÉ-tross* — betont wird *PÉ*.
+
+*SSI-mon* — betont wird *SSI*.
+
+*kä-FASS* — betont wird *FASS*.
+
+In (*Kēfas* / Κηφᾶς) ist das *-s* griechisch: *Kéfāʾ* endet auf einen Vokal. Der andere Name, (*Petros* / Πέτρος), behält keinen Laut des Aramäischen: Er ist eine Übersetzung.
+
+Sein erster Name, *Shimʿōn* (שִׁמְעוֹן), hat zwei Formen: (*Simōn* / Σίμων) und (*Sumeōn* / Συμεών), in der ein *e* an der Stelle des *ʿ* steht. *Matthäus* 16:17 fügt (*Bariōna* / Βαριωνᾶ) hinzu, *Bař-Yōnāh* in einem einzigen Wort.
+
 ## Siehe auch
 
 Shimʿōn, der Name, den er trug und den er behält. [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]], der Name, den *Johannes* seinem Vater gibt, und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], sein beständigster Gefährte; [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]], der dritte der engsten Vertrauten.
@@ -55,11 +67,19 @@ Shimʿōn, der Name, den er trug und den er behält. [[Yoḥanan-père-de-Kefaʾ
 - ==Der griechische Text== der SBL-Ausgabe (2010). *Kēfas* steht dort neunmal: achtmal bei Shāʾūl, einmal bei *Johannes*. Die Ausgabe zeigt auch die Stellen an, an denen die Handschriften auseinandergehen, wie „*Sohn von Yōḥānān*“ oder „*Sohn von Yōnāh*“ in *Johannes* 1:42.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, unter dem Stichwort כֵּף: Das hebräische Wort, das aramäische *kéfāʾ* und das akkadische *kāpu* bedeuten alle „der Fels“.
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008: *Jeremia* 4:29 und *Ijob* 30:6, die beiden einzigen Stellen des verwandten Wortes.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 218-mal.
 
 ## Source
 
 — · כֵּיפָא
+G4074 · Πέτρος
+G4613 · Σίμων
+G2786 · Κηφᾶς
+G4826 · Συμεών
+G920 · Βαριωνᾶ
 
-Der Name ist uns nur aus dem Griechisch der *Bəsōřōth* und der *ʾIggəřōth* bekannt, Κηφᾶς, das das Aramäische in griechische Buchstaben überträgt. ==Keine Strong-Nummer kann ihm zugewiesen werden==: Der hebräische Text enthält dieses aramäische Wort nicht.
+Langue : araméen
+
+Der Name ist uns nur aus dem Griechisch der *Bəsōřōth* und der *ʾIggəřōth* bekannt, Κηφᾶς, das das Aramäische in griechische Buchstaben überträgt. ==Keine hebräische Nummer kann ihm zugewiesen werden==: Der hebräische Text enthält dieses aramäische Wort nicht.
 
 Dafür enthält er dessen hebräischen Verwandten, *kéf* (3710), in der Mehrzahl und nur zweimal: *Jeremia* 4:29 und *Ijob* 30:6.

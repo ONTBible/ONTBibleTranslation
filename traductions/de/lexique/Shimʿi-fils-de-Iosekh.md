@@ -10,13 +10,21 @@
 
 ## Der **Shém**
 
-(*Shimʿī* / שִׁמְעִי | *Semei* / Σεμεΐ). Unter der griechischen Form findet man einen hebräischen Namen, der mit dem Verb *shāmaʿ* gebildet ist, hören. Die genaue Bedeutung ist nicht sicher.
+(*Shimʿī* / שִׁמְעִי | *Semein* / Σεμεΐν). Unter der griechischen Form findet man einen hebräischen Namen, der mit dem Verb *shāmaʿ* gebildet ist, hören. Die genaue Bedeutung ist nicht sicher.
 
 ## Ein Name, der überall getragen wird, nur hier nicht
 
 Sechzehn andere Männer der Bibel heißen Shimʿī. Unter ihnen sind Männer des Heiligtums, ein Hüter von Weinbergen und der, der Steine nach [[Dawid|Dāwid]] warf und ihn dabei beschimpfte (*2. Samuel* 16:5-6).
 
 Dieser hier stammt nach *Lukas* von [[Dawid|Dāwid]] ab. Sein Vater ist [[Iosekh|Iōsēkh]] und sein Sohn [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Lukas* 3:26).
+
+## Auf Griechisch
+
+*ssé-mé-IN* — betont wird *IN*.
+
+In dem Text, den wir lesen, schreibt *Lukas* (*Semein* / Σεμεΐν). Das *sh* ist zu einem *s* geworden. Für das *ʿ*, diesen Laut, bei dem die Kehle eng wird, hat das Griechische keinen Buchstaben: Es ist verschwunden, und an seiner Stelle folgen zwei Vokale aufeinander.
+
+Das *n* am Ende steht nicht im Hebräischen.
 
 ## Siehe auch
 
@@ -55,5 +63,6 @@ Der Sohn: [[Mattityah-fils-de-Shimʿi|Mattithyāh]].
 ## Source
 
 — · שִׁמְעִי
+G4584 · Σεμεΐν
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Σεμεΐ. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

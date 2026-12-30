@@ -34,4 +34,4 @@ Der, den man dort krank zurücklässt: [[Trofimos|Trofimos]]. Der, der Abschied 
 
 ## Source
 
-— · Μίλητος
+G3399 · Μίλητος

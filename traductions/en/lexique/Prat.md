@@ -32,6 +32,14 @@ Much later, [[Yirmeyahu|Yiřməyāhū]] writes on a scroll all the disaster that
 
 It is the same name, Pəřāth, as in the garden (*Genesis* 2:14). ==The river of the beginning is also the one where a word about the end is drowned.== [[Yirmeyahu|Yiřməyāhū]] does not point this out. But he knows the first page: elsewhere, to speak of a ruined country, he takes up its words, *thohū wā-vohū* (*Jeremiah* 4:23).
 
+## In Greek
+
+*ayoo-FRAH-tehs* — the stress is on *FRAH*.
+
+*Revelation* calls the river (*Eufratēs* / Εὐφράτης). The consonants of the Hebrew are there in the same order: *p*, *ř*, *th* on one side, *f*, *r*, *t* on the other.
+
+The Greek has two things that the Hebrew does not have: *eu-* in front, and the ending *-ēs*, which changes with its place in the sentence. Our “Euphrates” comes from there.
+
 ## See also
 
 Its neighbor: the [[Ḥiddèqèl]]. The other boundary: the river of [[Mitsřayim]]. The city on its banks: [[Bāvèl]].
@@ -42,6 +50,7 @@ What is cut that day: the **Bəřīth**.
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008, read for all the verses quoted. The name appears in it eighteen times, eight of them in *Jeremiah*.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under פְּרָת, for the Assyrian name *Purattu* and the other ways of naming the river.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Formes
 
@@ -50,3 +59,4 @@ Pəřāth
 ## Source
 
 6578 · פְּרָת
+G2166 · Εὐφράτης

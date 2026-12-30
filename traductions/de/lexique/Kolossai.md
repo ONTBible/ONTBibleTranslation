@@ -4,7 +4,7 @@
 
 *ko-loss-SSAI* — betont wird *SSAI*.
 
-- *ss* (geschrieben *s*): immer scharf wie in „Wasser“, und am Wortende deutlich zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 
 ## Der **Shém**
 
@@ -33,4 +33,4 @@ Ihre Leute: [[Epafras]], [[Onesimos|Onēsimos]], [[Arkhippos]] und wohl auch [[F
 
 ## Source
 
-— · Κολοσσαί
+G2857 · Κολοσσαί

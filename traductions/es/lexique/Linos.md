@@ -23,6 +23,6 @@ La Biblia no da de él más que este saludo. No dice ni su oficio, ni su lugar e
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G3044 · Λίνος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Λίνος.

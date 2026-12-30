@@ -27,6 +27,6 @@ Der Sohn: [[Bar-Timai|Bař-Tīmay]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5090 · Τιμαῖος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Τιμαῖος.

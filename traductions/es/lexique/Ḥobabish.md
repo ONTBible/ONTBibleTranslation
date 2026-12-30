@@ -43,4 +43,6 @@ Lo que es: uno de los **gibbarayaʾ**.
 
 — · חובבש
 
+Langue : araméen
+
 El nombre es arameo. Se lee en los fragmentos de Qumrán, sin vocales (4Q203). No aparece en ningún libro del texto hebreo: no tiene, pues, número.

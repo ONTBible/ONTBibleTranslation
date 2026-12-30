@@ -55,3 +55,6 @@ Al cordero de la Pascua lo degüellan *bén hā-ʿařbāyim* (*Éxodo* 12:6). La
 ## Source
 
 6153 · עֶרֶב
+
+Nature : mot
+Thème : temps et nombres

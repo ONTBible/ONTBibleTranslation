@@ -44,6 +44,14 @@ Ein weiterer Träger, vielleicht: [[Kéfāʾ]] wird [[Kefaʾ|Shimʿōn]] *bař Y
 
 *Yōnāh*, das die ONT unter die **Nəvīʾīm** einreiht, bei den Zwölf. ==Das einzige Buch eines **nāvīʾ**, das fast ganz eine Erzählung ist== und dessen Spruch in eine Zeile passt.
 
+## Auf Griechisch
+
+*i-o-NASS* — betont wird *NASS*.
+
+Auf Griechisch heißt er (*Iōnas* / Ἰωνᾶς). Das Hebräische (*Yōnāh* / יוֹנָה) endet auf ein *h*, das man nicht hört. Das Griechische lässt es weg und setzt ein *s*, mit dem sich der Name deklinieren lässt: „Das Zeichen von Yōnāh“ sagt man mit *Iōna*, ohne *s* (*Matthäus* 12:39). Der deutsche Vorname „Jonas“ kommt von dieser Form.
+
+Auf Hebräisch bedeutet der Name „Taube“. Das Griechische behält den Klang und verliert den Vogel.
+
 ## Siehe auch
 
 Wohin er geht, wohin er flieht: [[Ninweh|Nīnəwéh]], [[Tařshīsh]], [[Yāfō]].
@@ -61,3 +69,4 @@ Der Vogel seines Namens: [[Noaḥ]] und die **tévāh**.
 ## Source
 
 3124 · יוֹנָה
+G2495 · Ἰωνᾶς

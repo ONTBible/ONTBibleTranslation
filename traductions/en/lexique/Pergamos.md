@@ -38,6 +38,6 @@ The one who is killed there: [[Antipas|Antipas]]. The two names from long ago: [
 
 ## Source
 
-— · Πέργαμος
+G4010 · Πέργαμος
 
 This name comes to us only from the Greek.

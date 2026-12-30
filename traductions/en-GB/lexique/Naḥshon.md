@@ -34,6 +34,14 @@ His sister [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] is the **ʾishsh
 
 His son is called [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]]. [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]] is the father of [[Boʿaz]], the man who will marry [[Rut|Řūth]]. And [[Boʿaz]] is the great-grandfather of [[Dawid|Dāwid]] (*Ruth* 4:20-22). Naḥshōn is also among the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:4).
 
+## In Greek
+
+*nah-ahs-SOHN* — the stress is on *SOHN*.
+
+*Matthew* and *Luke* call him (*Naassōn* / Ναασσών). Greek lacks two sounds of the Hebrew, and in this name they come one after the other. The *ḥ* has dropped out, and there is a second *a* in its place. The *sh* has become a double *s*.
+
+The ending *-ōn* is that of the Hebrew: the Greek has added nothing.
+
 ## See also
 
 House: [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]], the father.
@@ -47,7 +55,9 @@ Son: [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]].
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it ten times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under נַחְשׁוֹן.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 5177.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 3 times.
 
 ## Source
 
 5177 · נַחְשׁוֹן
+G3476 · Ναασσών

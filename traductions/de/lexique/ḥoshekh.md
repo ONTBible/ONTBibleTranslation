@@ -42,3 +42,6 @@ Das letzte Wort hat ein Psalm: „*Selbst der ḥoshèkh ist für dich nicht dun
 ## Source
 
 2822 · חֹשֶׁךְ
+
+Nature : mot
+Thème : terre et ciel

@@ -18,6 +18,14 @@ Cinco hombres de esta lista tienen un nombre que habla de un don recibido: dos [
 
 Este es el hijo de [[Shimʿi-fils-de-Iosekh|Shimʿī]] y el padre de [[Maat|Maath]]. No se sabe nada de su vida.
 
+## En griego
+
+*mat-ta-THI-as* — el acento va en *THI*.
+
+En la lista de *Lucas*, se llama (*Mattathias* / Ματταθίας). El griego conserva la *t* doble y la *th*. Pone una *a* donde el hebreo dice *i*, y el final *-yāh* se vuelve *-ias*, que se declina: *Lucas* escribe *Mattathiou*, «de Mattathias».
+
+El Nombre divino, al final del nombre hebreo, ya no se reconoce en él.
+
 ## Ver también
 
 Su casa: [[Shimʿi-fils-de-Iosekh|Shimʿī]], su padre.
@@ -43,5 +51,6 @@ Otras cinco personas lo llevan.
 ## Source
 
 — · מַתִּתְיָה
+G3161 · Ματταθίας
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ματταθίας. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

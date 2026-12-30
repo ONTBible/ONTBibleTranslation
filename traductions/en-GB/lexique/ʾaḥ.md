@@ -58,3 +58,6 @@ After the waters, the answer becomes a rule for all: the life of the **ʾĀdām*
 ## Source
 
 251 · אָח
+
+Nature : mot
+Thème : famille

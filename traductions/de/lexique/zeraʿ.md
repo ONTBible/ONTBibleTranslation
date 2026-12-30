@@ -54,3 +54,6 @@ zeraʿ · zarʿo · zarʿakha · zarʿam · le-zarʿakha · u-le-zarʿakha · za
 ## Source
 
 2233 · זֶרַע
+
+Nature : mot
+Thème : famille

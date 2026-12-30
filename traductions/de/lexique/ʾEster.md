@@ -23,7 +23,7 @@ Und sie sagt nicht, woher sie kommt. ==[[Mordekhai|Mořdŏkhay]] hat es ihr befo
 
 Als [[Hāmān]] den Erlass bekommt, der ihr Volk verschwinden lassen soll, bittet [[Mordekhai|Mořdŏkhay]] sie, zum König zu gehen. Sie antwortet mit dem Gesetz: Wer den inneren Hof betritt, ohne gerufen zu sein, stirbt, außer der König streckt ihm sein goldenes Zepter entgegen. ==Und sie ist seit dreißig Tagen nicht gerufen worden== (*Ester* 4:11).
 
-Dann entscheidet sie. „*Geh, versammle alle [[Yehudah|Yəhūdīm]] von [[Shushan|Shūshan]], und fastet für mich drei Tage, Nacht und Tag … und so werde ich zum König hineingehen, was nicht dem Gesetz entspricht; und wenn ich umkomme, komme ich um*“ (*Ester* 4:16).
+Dann entscheidet sie. „*Geh, versammle alle [[Ioudaioi|Yəhūdīm]] von [[Shushan|Shūshan]], und fastet für mich drei Tage, Nacht und Tag … und so werde ich zum König hineingehen, was nicht dem Gesetz entspricht; und wenn ich umkomme, komme ich um*“ (*Ester* 4:16).
 
 Am dritten Tag sagt der Text: *wa-tilbash ʾÈstéř malkhūth* — „*ʾÈstéř bekleidete sich mit der* **malkhūth**“ (*Ester* 5:1). Er sagt nicht „Kleid“: ==Sie bekleidet sich mit dem Amt selbst== und geht hinein.
 

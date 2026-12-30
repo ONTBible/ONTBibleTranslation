@@ -54,3 +54,6 @@ Da ist man sich nicht einig. Viele meinen, es sei zuerst ein Hauptwort gewesen, 
 ## Source
 
 834 a · אֲשֶׁר
+
+Nature : mot
+Thème : petits mots

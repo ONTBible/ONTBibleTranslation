@@ -32,6 +32,6 @@ One other person bears it.
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G4504 · Ῥοῦφος
 
 This name comes to us only from the Greek of the New Testament: Ῥοῦφος.

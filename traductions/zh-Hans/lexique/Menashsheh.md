@@ -39,6 +39,14 @@
 
 *Təhillīm* 让 **ʾĔlohīm**（艾˘罗熙¯姆）亲口说出这个支派：“[[Gilʿad|Gilʿād]]（吉勒亚¯德）*是我的，Mənashshèh（默纳什榭°）是我的*”（*诗篇* 60:9 (60:7)）。*Yəshaʿyāhū*（耶沙鄂雅¯胡¯）描写两兄弟互相攻击：“*Mənashshèh（默纳什榭°）攻击 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆），[[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）攻击 Mənashshèh（默纳什榭°）；两个又一起攻击 [[Yehudah|Yəhūdāh]]*（耶胡¯达¯°）”（*以赛亚书* 9:20 (9:21)）。在 *Yəḥèzqéʾl*（耶鹤兹楷′勒）的分地里，每个支派得到从东到西的一条，Mənashshèh（默纳什榭°）==只有一条==（*以西结书* 48:4）。
 
+## 在希腊文里
+
+*ma-nas-SÊS*——重音在 *SÊS*。
+
+*启示录* 把这个支派叫作（*Manassēs* / Μανασσῆς）。希腊文没有 *sh* 这个音：希伯来文重复的 *sh*，成了重复的 *s*。名字的末尾换成了 *-ēs*，这个词尾会随着句子变：“*Manassē* 支派的”。
+
+希伯来文里听得出“使人忘记的”，这里听不出来了。
+
 ## 另见
 
 它出自的那个人：[[Menashsheh-fils-de-Yosef|Mənashshèh（默纳什榭°），Yōséf（约¯塞夫）的儿子]]。同一个 **shém**（谢姆），[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的一个王也用过：[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh（默纳什榭°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）的儿子]]。
@@ -55,9 +63,11 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מנשׁה 条。书里根据 *创世记* 41:51 把这个名字归到动词 *nāshāh*，忘记；并把各处用法分成那个人、西边的支派、东边的支派和那个王。
 - [《巴比伦塔木德》，*Bava Batra* 109b](https://www.sefaria.org/Bava_Batra.109b)：Moshèh（摩榭°）的孙子被归到 Mənashshèh（默纳什榭°）名下，因为他的行为像他。
 - [Rashi，*Commentaire des Juges*，18:30](https://www.sefaria.org/Rashi_on_Judges.18.30)，十一世纪：出于对 Moshèh（摩榭°）的尊重而加上这个字母，又把它悬起来，好让人知道。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 4519 · מְנַשֶּׁה
+G3128 · Μανασσῆς
 
 这个编号跟着名字走，不跟着人走。一百四十六次里，将近三分之二指支派和它的土地；Yōséf 的儿子和那个王，各占大约六分之一。所以编号归支派。

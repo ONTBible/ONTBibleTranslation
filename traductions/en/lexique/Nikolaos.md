@@ -23,6 +23,6 @@ A proselyte is a man born among the **gōyim**, the other peoples, who has enter
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3532 · Νικόλαος
 
 This name comes to us only from the Greek of the New Testament: Νικόλαος.

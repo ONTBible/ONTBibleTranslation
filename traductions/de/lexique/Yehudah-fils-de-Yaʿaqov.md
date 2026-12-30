@@ -47,6 +47,14 @@ Der Verfasser der Chronik erklärt, warum [[Reʾuven-fils-de-Yaʿaqov|Řəʾūv�
 
 Die *Bəřīth Ḥădāshāh* bewahrt den Mann und das Bild. Die Ahnenreihe von *Matthäus* geht über ihn und nennt mit ihm Tamar (*Matthäus* 1:2-3). Und das *Maḥăzéh Yōḥānān* nimmt den Löwen wieder auf: Man kündigt dem Schauenden ==den Löwen aus dem Stamm Yəhūdāh== an — er blickt hin und sieht ein Lamm stehen, wie geschlachtet (*Offenbarung* 5:5-6).
 
+## Auf Griechisch
+
+*i-U-dass* — betont wird *U*.
+
+*Matthäus* nennt ihn (*Ioudas* / Ἰούδας). Mitten im Wort schreibt das Griechische kein *h*: *Yəhū-* hat sich zu *Iou-* zusammengezogen. Ein *s* schließt den Namen ab, und so lässt er sich deklinieren: *Ioudan* in *Matthäus* 1:2, *Iouda* in *Lukas* 3:33.
+
+Seine Mutter hatte mit diesem Namen **YHWH** gehuldigt. Das hört man darin nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Léʾāh]], seine Mutter, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], sein Vater; seine Brüder [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] und [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], für den er sich verbürgt. Der Ort des Verkaufs: [[Dotan|Dothān]].
@@ -79,9 +87,11 @@ Elf weitere Personen tragen ihn.
 - [Die Septuaginta, griechischer Text der Ausgabe von Brenton](https://ebible.org/grcbrent/GEN49.htm), *Genesis* 49:10 — *ta apokeimena autō*, „was ihm vorbehalten ist“.
 - [Targum von Onkelos, *Genesis* 49:10](https://www.sefaria.org/Onkelos_Genesis.49.10) — der erwartete König, „dem das Königtum gehört“, und [Raschi zum selben Vers](https://www.sefaria.org/Rashi_on_Genesis.49.10): dieselbe Lesart, dann *shay lō*, „ein Geschenk für ihn“.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort יָדָה: werfen, dann, in der Form, die ein Bewirken ausdrückt, huldigen, anerkennen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 3-mal.
 
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
 Im hebräischen Text trägt dieser Name die Nummer 3063: Er benennt dort den Stamm, das Land und das Königreich viel öfter als den Mann, von dem sie ihren Namen haben.

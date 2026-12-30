@@ -34,6 +34,14 @@
 
 这片空白引起了许多想象。有几部塔古姆（古代的阿拉米文译本）说，他就是 [[Noaḥ]]（诺娅合）的儿子 [[Shem-fils-de-Noaḥ|Shém]]（谢姆）。希伯来书（7:3）在这片沉默前停下来细看。==ONT 让这片空白留着。==
 
+## 在希腊文里
+
+*mêl-khi-SÊ-dêk*——重音在 *SÊ*。
+
+希伯来书叫他（*Melkhisedek* / Μελχισέδεκ）。（*Malkī-Tsèdèq* / מַלְכִּי־צֶדֶק）（玛勒基¯-蔡戴刻）的两个词，在这里并成了一个。*ts* 成了 *s*，*q* 成了 *k*，*malkī*（玛勒基¯）的 *k* 成了 *kh*。
+
+在希腊文里，“王”听不出来了，**tsèdèq**（蔡戴刻）也听不出来了。所以这封信替读者把名字翻译了出来（*希伯来书* 7:2）。
+
 ## 另见
 
 他身上带着的：**ʾÉl ʿÈlyōn**（埃勒·爱勒约¯恩）、**kohén**（科亥恩）、**tsèdèq**（蔡戴刻）。
@@ -49,9 +57,11 @@
 - [七十士译本，*创世记*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82)，古老的希腊文译本，在 14:20 这一节：“*Abram 把十分之一给了他*”。[《创世记藏经》](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/)，库姆兰的一卷阿拉米文书卷，John C. Reeves 的英译本，第 22 栏，说法相同。
 - [约瑟夫斯《犹太古史》，I, 10](https://www.gutenberg.org/ebooks/2848)，William Whiston 的英译本：“*公正的王*”。
 - [*Encyclopaedia Judaica*，“Melchizedek”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/melchizedek)：关于十分之一的争论，以及关于他来历的种种传统说法。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 8 次。
 
 ## Source
 
 4442 · מַלְכִּי־צֶדֶק
+G3198 · Μελχισέδεκ
 
 这个名字写成两个词，但是词典把它算作一个名字，只有一个编号（*创世记* 14:18）。

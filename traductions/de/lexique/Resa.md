@@ -5,7 +5,7 @@
 *rä-SSA* — betont wird *SSA*.
 
 - *r*: mit der Zungenspitze gerollt, „rrr“, wie im Spanischen, Italienischen oder Arabischen.
-- *ss* (geschrieben *s*): immer scharf, wie in „Wasser“, und auch am Wortende zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 
 ## Der **Shém**
 
@@ -30,6 +30,6 @@ Der Sohn: [[Yoḥanan-fils-de-Resa|Yōḥānān]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4488 · Ῥησά
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Ῥησά.

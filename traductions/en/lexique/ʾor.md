@@ -59,3 +59,6 @@ The same book says of a servant: “*I make you the light of the* **gōyim**” 
 ## Source
 
 216 · אוֹר
+
+Nature : mot
+Thème : terre et ciel

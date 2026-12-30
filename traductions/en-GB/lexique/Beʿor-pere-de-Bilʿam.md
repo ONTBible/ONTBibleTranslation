@@ -28,6 +28,12 @@ The father never acts in the story. We do not know whether he had the same trade
 
 Much later, the book of *Micah* asks the people to remember what he had answered [[Balaq|Bālāq]] (*Micah* 6:5). In *2 Peter*, he is cited as a man who loved ill-gotten money (*2 Peter* 2:15).
 
+## In Greek
+
+*boh-SOHR* — the stress is on *SOHR*.
+
+The New Testament calls him (*Bosor* / Βοσόρ), only once, in *2 Peter* 2:15. The beginning and the end of (*Bəʿōř* / בְּעוֹר) can be recognized: *b*, *o*, *r*. In the middle, where the Hebrew writes a *ʿ*, the Greek has an *s*. The verse does not explain this letter.
+
 ## See also
 
 Son: [[Bilʿam|Bilʿām]].
@@ -43,9 +49,11 @@ One other person bears it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it eight times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בְּעוֹר.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · בְּעוֹר
+G1007 · Βοσόρ
 
 Several people bear this name; the number 1160 belongs to all of them.

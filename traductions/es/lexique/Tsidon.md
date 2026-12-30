@@ -33,6 +33,14 @@ Y sin embargo, cuando el hambre cubre el país, es allí adonde **YHWH** envía 
 
 ==El texto guarda todo eso junto==: la madera del Templo, los dioses que se hacen entrar en él, y el pan de la viuda.
 
+## En griego
+
+*si-DON* — el acento va en *DON*.
+
+La ciudad se llama (*Sidōn* / Σιδών). El griego no tiene el sonido *ts*: solo conserva la *s*. Declina el nombre: *Sidōni*, *Sidōnos*, *Sidōna*.
+
+De la ciudad viene una segunda palabra, (*Sidōnios* / Σιδώνιος), para lo que es de Tsīdon. *Lucas* 4:26 se sirve de ella para nombrar el país que la rodea.
+
 ## Ver también
 
 Su casa: [[Kenaʿan|Kənaʿan]], su padre; [[Ḥām]], su abuelo; [[Ḥet|Ḥéth]], su hermano. Los otros pueblos salidos de [[Kenaʿan|Kənaʿan]]: [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
@@ -43,7 +51,9 @@ Su casa: [[Kenaʿan|Kənaʿan]], su padre; [[Ḥām]], su abuelo; [[Ḥet|Ḥét
 - [Homero, *Ilíada*, canto 6](https://www.theoi.com/Text/HomerIliad6.html), versos 289-291, y [canto 23](https://www.theoi.com/Text/HomerIliad23.html), versos 740-745, traducción inglesa de A. T. Murray: los vestidos y la copa.
 - [Justino, *Epítome de las Historias filípicas*, XVIII, 3](https://www.tertullian.org/fathers/justinus_04_books11to20.htm): la ciudad llamada así por los peces.
 - [«Sidon», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sidon): el verbo «cazar, pescar», la otra explicación por el nombre de un dios, y «sidonio» dicho de todo fenicio.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 11 veces.
 
 ## Source
 
 6721 · צִידֹן
+G4605 · Σιδών

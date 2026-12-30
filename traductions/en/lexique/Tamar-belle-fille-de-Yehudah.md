@@ -34,6 +34,14 @@ She gives birth to twins, [[Perets-fils-de-Yehudah|Pèřèts]] and [[Zeraḥ-fil
 
 Generations later, at [[Beit-Leḥem|Béth Lèḥèm]], the marriage of [[Boʿaz]] is blessed by naming “*the house of [[Perets-fils-de-Yehudah|Pèřèts]], whom Tāmāř bore to [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]*” (*Ruth* 4:12). The **mèlèkh** [[Dawid|Dāwid]] descends from her. *Matthew* 1:3 names her among the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
+## In Greek
+
+*thah-MAHR* — the stress is on *MAHR*.
+
+*Matthew* calls her (*Thamar* / Θαμάρ). The three consonants of *Tāmāř* are there, but the *t* at the start has become a *th*. Greek has not added an ending.
+
+The tree itself can no longer be heard: in Greek, *thamar* does not mean “palm tree”.
+
 ## See also
 
 Husbands: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] and [[ʿEr-fils-de-Yehudah|ʿÉř]].
@@ -53,9 +61,11 @@ Two other people bear it.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under תָּמָר.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 8559.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · תָּמָר
+G2283 · Θαμάρ
 
 Several people bear this name; the number 8559 belongs to all of them.

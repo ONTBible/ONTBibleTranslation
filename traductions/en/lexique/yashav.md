@@ -56,3 +56,6 @@ yashav · yoshev · wa-yeshev
 ## Source
 
 3427 · יָשַׁב
+
+Nature : verbe
+Thème : mouvement et geste

@@ -4,7 +4,7 @@
 
 *ays-LEE* — the stress is on *LEE*.
 
-- *s*: always as in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 
 ## The **Shém**
 
@@ -29,6 +29,6 @@ Son: [[Naḥum-fils-d-Esli|Naḥūm]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2069 · Ἑσλί
 
 This name comes to us only from the Greek of the New Testament: Ἐσλί.

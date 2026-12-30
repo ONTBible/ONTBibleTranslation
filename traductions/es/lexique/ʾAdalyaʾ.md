@@ -14,7 +14,7 @@
 
 ʾĂdalyāʾ es el quinto de los diez hijos de [[Haman|Hāmān]] (*Ester* 9:8). Muere en [[Shushan|Shūshan]] con sus hermanos.
 
-Justo después de sus nombres, el texto añade: «*pero sobre el botín no pusieron la mano*» (*Ester* 9:10). Y eso que la ley del rey permitía a los [[Yehudah|Yəhūdīm]] tomarlo todo (*Ester* 8:11). La observación vuelve tres veces en el capítulo. Los bienes de la familia de ʾĂdalyāʾ se quedaron, pues, allí.
+Justo después de sus nombres, el texto añade: «*pero sobre el botín no pusieron la mano*» (*Ester* 9:10). Y eso que la ley del rey permitía a los [[Ioudaioi|Yəhūdīm]] tomarlo todo (*Ester* 8:11). La observación vuelve tres veces en el capítulo. Los bienes de la familia de ʾĂdalyāʾ se quedaron, pues, allí.
 
 ## Ver también
 

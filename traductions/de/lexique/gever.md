@@ -67,3 +67,6 @@ gever · ha-gever · gaver · gevarim · ha-gevarim · la-gevarim · li-gvarim �
 ## Source
 
 1397 · גֶּבֶר
+
+Nature : mot
+Thème : famille

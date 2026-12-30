@@ -35,6 +35,14 @@
 
 גם *מתי* 1:3 ו*לוקס* 3:33 שמים את פרץ בין אבותיו של [[Yeshuaʿ-de-Natsrat|ישוע]].
 
+## ביוונית
+
+הוגים *fa-RES*, וההטעמה על *RES*.
+
+אצל *מתי* ואצל *לוקס* הוא נקרא (*Fares* / Φαρές). ה־פּ נעשתה *f*. ליוונית אין אות לצליל של צ: היא שמה *s* פשוטה. התנועה *è* הראשונה נעשתה *a*.
+
+ה־*s* שבסוף היא אפוא אות מן השם, ולא סיומת שנוספה. ה"פרצה" שבלידתו, לעומת זאת, כבר אינה נשמעת.
+
 ## ראו גם
 
 ההורים: האב [[Yehudah-fils-de-Yaʿaqov|יהודה]] והאם [[Tamar-belle-fille-de-Yehudah|תמר]].
@@ -48,7 +56,9 @@
 - ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו שש־עשרה פעמים.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך פֶּרֶץ.
 - [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 6557.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 3.
 
 ## Source
 
 6557 · פֶּרֶץ
+G5329 · Φαρές

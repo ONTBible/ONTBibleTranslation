@@ -57,3 +57,6 @@ It belongs to the same family of ideas as **təshūvāh**, which is a turning ba
 ## Source
 
 530 · אֱמוּנָה
+
+Nature : mot
+Thème : pensée et désir

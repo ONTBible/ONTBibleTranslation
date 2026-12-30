@@ -47,6 +47,14 @@ Ocho versículos antes, la misma carta habla de los **malʾākhīm** «*que no g
 
 Una carta de la *Bəřīth Ḥădāshāh* recibe, pues, una palabra de ese libro como una verdadera profecía. ==Es una sola carta, y basta para mostrar que el nombre de Ḥănōkh tenía autoridad.==
 
+## En griego
+
+*he-NOKH* — el acento va en *NOKH*.
+
+*Lucas* 3:37, *Hebreos* 11:5 y *Judas* 1:14 escriben todos (*Henōkh* / Ἑνώχ). El nombre hebreo empieza y termina con dos letras diferentes, *ḥ* y *kh*. El griego las mantiene distintas: un soplo, *h*, al comienzo, y una *kh* al final.
+
+No ha añadido ninguna terminación. Nuestro «Enoc» viene de ahí.
+
 ## Ver también
 
 El mismo **shém**, llevado por otro: [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], el hijo de [[Qayin]], cuyo padre da su nombre a una ciudad.
@@ -70,9 +78,11 @@ Otras tres personas lo llevan.
 - [R. H. Charles, *The Book of Enoch*](https://www.gutenberg.org/ebooks/77935), 1917. El juicio citado por Judas está en 1:9, los guardianes que dejaron el cielo en 12:4 y 15:3, donde a Ḥănōkh se lo llama «*escriba de justicia*».
 - [*Book of Giants*, traducción de los fragmentos de Qumrán](https://www.datapacrat.com/Art/LBHOST/lbks/dsea/012.htm), para el escriba, el vuelo de Mahaway y la segunda tablilla (4Q530 y 4Q203).
 - [*Encyclopaedia Judaica*, «Ethiopic Book of Enoch»](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-ethiopic-book): los fragmentos del libro encontrados en Qumrán están todos en arameo.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 3 veces.
 
 ## Source
 
 — · חֲנוֹךְ
+G1802 · Ἑνώχ
 
 Los diccionarios dan un solo número a este nombre, 2585, y cuatro hombres llevan este nombre en el *Génesis*. El número es el de todos ellos.

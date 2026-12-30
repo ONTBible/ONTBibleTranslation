@@ -16,6 +16,12 @@ The list of *Luke* 3 contains three of them. The first is [[Yosef-epoux-de-Mirya
 
 In families, people liked to take up the names of those who came before. This one is the son of [[Mattityah-fils-de-ʿAmos|Mattithyāh]] and the father of [[Ianna]]. We know nothing more about him.
 
+## In Greek
+
+*ee-oh-SEHF* — the stress is on *SEHF*.
+
+*Luke* 3:24 writes (*Iōsēf* / Ἰωσήφ). The Hebrew *y* becomes an *i*, and nothing is added at the end. In this long list, a little word, *tou*, “of the”, goes in front of each name and links the son to the father.
+
 ## See also
 
 House: [[Mattityah-fils-de-ʿAmos|Mattithyāh]], the father.
@@ -45,5 +51,6 @@ Nine other people bear it.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
-The New Testament is in Greek and writes this name only this way: Ἰωσήφ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

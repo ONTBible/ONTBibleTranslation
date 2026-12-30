@@ -32,6 +32,14 @@
 
 在 *阿摩司书* 5:26，希伯来文本读作 *malkəkhèm*，“你们的王”。七十士译本读作==“摩洛的帐幕”==；*使徒行传* 7:43 记下的那篇讲话，引用的就是这种读法。希伯来文的辅音 *m-l-k* 是一样的：全看给它配上什么元音。
 
+## 在希腊文里
+
+*mo-LOKH*——重音在 *LOKH*。
+
+*使徒行传* 叫它（*Molokh* / Μολόχ）。希伯来文的三个辅音，*m*、*l* 和 *kh*，全都在，因为希腊文有一个写 *kh* 的字母。变的只有第二个元音：*è* 成了 *o*。
+
+名字还是没有词尾；“……的”这层意思，由冠词 *tou* 说出来。中文的“摩洛”，听起来跟的就是这个写法。
+
 ## 另见
 
 *列王纪上* 11 在旁边写到的 [[ʿAmmōn]]（亚姆摩¯恩）的神：[[Milkom]]（米勒科姆）。
@@ -46,7 +54,9 @@
 - [“Moloch, Cult of”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/moloch-cult)：Geiger 的提议，布匿铭文，以及根据 *利未记* 20:5 提出的反对意见。
 - [“Moloch”，英文*维基百科*](https://en.wikipedia.org/wiki/Moloch)：争论的情况，从 Eissfeldt（1935 年）到 John Day 和 Heath Dewrell（2017 年），以及 *Mlk* 和 *Malik* 这两个神。
 - ==七十士译本==，古代的希腊文译本：[*利未记* 18](https://ebible.org/grcbrent/LEV18.htm)、[*列王纪下* 23](https://ebible.org/grcbrent/2KI23.htm)、[*阿摩司书* 5](https://ebible.org/grcbrent/AMO05.htm)。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 4432 · מֹלֶךְ
+G3434 · Μολόχ

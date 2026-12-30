@@ -10,13 +10,21 @@
 
 ## The **Shém**
 
-(*Shimʿī* / שִׁמְעִי | *Semei* / Σεμεΐ). Behind the Greek form, we find a Hebrew name made with the verb *shāmaʿ*, to hear. The exact meaning is not certain.
+(*Shimʿī* / שִׁמְעִי | *Semein* / Σεμεΐν). Behind the Greek form, we find a Hebrew name made with the verb *shāmaʿ*, to hear. The exact meaning is not certain.
 
 ## A name borne everywhere, except here
 
 Sixteen other men in the Bible are called Shimʿī. Among them are men of the sanctuary, a keeper of vineyards, and the one who threw stones at [[Dawid|Dāwid]] while insulting him (*2 Samuel* 16:5-6).
 
 This one descends from [[Dawid|Dāwid]], according to *Luke*. His father is [[Iosekh|Iōsēkh]] and his son [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Luke* 3:26).
+
+## In Greek
+
+*say-may-EEN* — the stress is on *EEN*.
+
+In the text we read, *Luke* writes (*Semein* / Σεμεΐν). The *sh* has become an *s*. The *ʿ*, that tight sound deep in the throat, has no letter in Greek: it has disappeared, and two vowels follow each other in its place.
+
+The *n* at the end is not in the Hebrew.
 
 ## See also
 
@@ -55,5 +63,6 @@ Son: [[Mattityah-fils-de-Shimʿi|Mattithyāh]].
 ## Source
 
 — · שִׁמְעִי
+G4584 · Σεμεΐν
 
-The New Testament is in Greek and writes this name only like this: Σεμεΐ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

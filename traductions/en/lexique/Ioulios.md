@@ -24,6 +24,6 @@ Later, he believes the pilot rather than [[Shaʾul-de-Tarsos|Shāʾūl]], and th
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2457 · Ἰούλιος
 
 This name comes to us only from the Greek of the New Testament: Ἰούλιος.

@@ -24,6 +24,6 @@ Más tarde, los discípulos de [[Korinthos]] se pelean: cada uno invoca a un mae
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2921 · Κρίσπος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κρίσπος.

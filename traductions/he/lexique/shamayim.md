@@ -43,8 +43,11 @@
 
 ## Formes
 
-שָׁמַיִם · הַשָּׁמַיִם · בַּשָּׁמַיִם · וְרֹאשׁוֹ בַשָּׁמַיִם · מֵעוֹף הַשָּׁמַיִם · הַשָּׁמַיִם וְהָאָרֶץ · מֵאֵת יהוה מִן הַשָּׁמָיִם
+shamayim · ha-shamayim · va-shamayim · we-roʾsho va-shamayim · me-ʿof ha-shamayim · ha-shamayim we-ha-ʾaretz · meʾet YHWH min-ha-shamayim · ha-shāmayim wə-hā-ʾāřèts · mé-ʾéth YHWH min-ha-shāmāyim
 
 ## Source
 
 8064 · שָׁמַיִם
+
+Nature : mot
+Thème : terre et ciel

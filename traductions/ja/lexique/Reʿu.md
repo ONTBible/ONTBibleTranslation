@@ -31,6 +31,14 @@
 
 いちばん高い段は、彼のすぐ前、[[ʿÉvèř]]（ʿエーヴェㇽ）と[[Pèlèg]]（ペレ゚ㇰ゙）のあいだにあります。命は、一度に半分の長さになります。本文は数を示すだけで、なぜなのかは語っていません。
 
+## ギリシア語で
+
+*ra-GAU* — *GAU*を強く発音します。
+
+*ルカ福音書*は(*Ragau* / Ῥαγαύ)と書きます。ヘブライ語の名の真ん中には、喉の奥を締めて出す音*ʿ*（ʿァ）があります。ギリシア語には、それを書く文字がありません。ここではその音を落とさず、代わりに*g*を置きました。
+
+母音も変わりました。この名に語尾はつきません。
+
 ## あわせて読む
 
 血筋：父[[Pèlèg]]（ペレ゚ㇰ゙）、息子[[Serug|Səřūg]]（セ˘ルーㇰ゙）、それから[[Naḥor-fils-de-Serug|Nāḥōř]]（ナーʿホーㇽ）、[[Tèřaḥ]]（テラʿㇵ）、[[ʾAvřām]]（アヴラーㇺ）。
@@ -40,7 +48,9 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は5回現れます。合計の年数は、*創世記* 11:10-25の数を足したものです。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、232ページ：縮めた名、神の名、*Ruʾua*（ルʾウア′）の民という三つの仮説。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、רְעוּの項：固有の名で、神の名かもしれない、としています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 7466 · רְעוּ
+G4466 · Ῥαγαύ

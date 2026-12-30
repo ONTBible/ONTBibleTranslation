@@ -38,6 +38,6 @@ Der, der schreibt: [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. Vier der sieben St
 
 ## Source
 
-— · Πάτμος
+G3963 · Πάτμος
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

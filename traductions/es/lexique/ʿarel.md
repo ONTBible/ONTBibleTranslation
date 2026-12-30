@@ -57,3 +57,6 @@ Rashi, en el siglo XI, reunió versículos como estos y les da a todos un solo s
 ## Source
 
 6189 · עָרֵל
+
+Nature : mot
+Thème : corps

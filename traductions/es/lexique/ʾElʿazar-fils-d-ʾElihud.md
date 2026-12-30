@@ -18,6 +18,14 @@ Contando desde [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de [[Miryam-mère-de
 
 Su nombre era muy común. El primero en tenerlo es un hijo de [[ʾAharon|ʾAhăřon]], **kohén** después de su padre. Dos hombres a los que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nombra o encuentra tienen ese mismo nombre en una forma griega más corta, *Lazaros*: el [[ʾElʿazar-le-pauvre|pobre]] de uno de sus relatos, y el [[ʾElʿazar-de-Beit-Anyah|hermano]] de [[Miryam-de-Beit-Anyah|Miřyām]] y de Marta.
 
+## En griego
+
+*e-le-A-zar* — el acento va en *A*.
+
+*Mateo* 1:15 escribe (*Eleazar* / Ἐλεάζαρ). La *ʿ* no tiene letra en griego: se cae, y una *e* queda delante de la *a*. El nombre conserva su *r* final, sin terminación añadida.
+
+Es la forma larga. La forma corta, *Lazaros*, es la del [[ʾElʿazar-de-Beit-Anyah|hombre de Béth-ʿAnyāh]].
+
 ## Ver también
 
 Su casa: [[ʾElihud|ʾĔlīhūd]], su padre.
@@ -47,5 +55,6 @@ Otras nueve personas lo llevan.
 ## Source
 
 — · אֶלְעָזָר
+G1648 · Ἐλεάζαρ
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἐλεάζαρ. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

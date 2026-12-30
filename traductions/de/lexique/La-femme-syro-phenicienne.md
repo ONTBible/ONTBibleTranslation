@@ -30,4 +30,4 @@ Sie geht nach Hause, auf dieses Wort hin. Sie findet das Kind auf dem Bett liege
 
 ## Source
 
-— · *(der Text nennt den Namen nicht)*
+G4949 · Συροφοινίκισσα

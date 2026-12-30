@@ -54,3 +54,6 @@
 ## Source
 
 6918 · קָדוֹשׁ
+
+Nature : mot
+Thème : Temple et offrande

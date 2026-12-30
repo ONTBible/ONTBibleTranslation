@@ -46,3 +46,6 @@ La última palabra la tiene un salmo: «*ni siquiera el ḥoshèkh es oscuro par
 ## Source
 
 2822 · חֹשֶׁךְ
+
+Nature : mot
+Thème : terre et ciel

@@ -36,6 +36,12 @@ Die Erinnerung der ersten Generationen nannte ihn ==den Gerechten==; auf Griechi
 
 Einer der *ʾIggəřōth* trägt den Namen von Yaʿăqov, und die Überlieferung schreibt ihn ihm zu. Er wendet sich „*an die zwölf Stämme, die in der Zerstreuung sind*“ (Jakobus 1:1). Über sein Datum und seinen Verfasser wird gestritten. Die ONT ordnet ihn vor dem *Ḥurban* ein, der Zerstörung des Tempels.
 
+## Auf Griechisch
+
+*i-A-ko-boss* — betont wird *A*.
+
+Sein griechischer Name ist (*Iakōbos* / Ἰάκωβος). Das *ʿ* von *Yaʿăqov* wird nicht geschrieben, weil es dafür keinen griechischen Buchstaben gibt, und aus dem *q* ist ein *k* geworden. Mit *-os* lässt sich der Name deklinieren: *Iakōbou* in *Markus* 6:3, *Iakōbō* in *Apostelgeschichte* 12:17.
+
 ## Siehe auch
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], der Stammvater, dessen Namen er trägt. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov, Sohn von Zavday]], einer der Zwölf, nicht mit ihm zu verwechseln.
@@ -65,5 +71,6 @@ Vier weitere Personen tragen ihn.
 ## Source
 
 — · יַעֲקֹב
+G2385 · Ἰάκωβος
 
 In einem hebräischen Vers bezeichnet יַעֲקֹב den Stammvater. Diesen Mann hier kennen wir nur aus dem Griechischen, Ἰάκωβος.

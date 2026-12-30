@@ -41,6 +41,8 @@ Por último, [[Kefaʾ|Kéfāʾ]] escribe una carta «*por Silouanos, el hermano 
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4609 · Σίλας
+G4609 · Σιλᾶς
+G4610 · Σιλουανός
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Σίλας.

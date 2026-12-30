@@ -33,6 +33,12 @@
 
 הכתבים לא מדברים על כוש כעל אויב אבוד. "*כּוּשׁ תָּרִיץ יָדָיו* ל־**ʾĔlohīm**" (*תהלים* 68:32 (68:31)). ו*עמוס* משפיל בעזרתה את גאוות בני עמו: "*הֲלוֹא כִבְנֵי כֻשִׁיִּים אַתֶּם לִי בְּנֵי [[Yisraʾel|יִשְׂרָאֵל]]*" (*עמוס* 9:7).
 
+## ביוונית
+
+הוגים *ay-THI-ops*, וההטעמה על *THI*.
+
+כאן היוונית אינה חוזרת על הצלילים של (*Kūsh* / כּוּשׁ). יש לה מילה משלה לאנשי הארץ הזאת: (*Aithiops* / Αἰθίοψ), ומכאן המילה "אתיופי". שני השימושים נמצאים ב*גבורות הנביאים* 8:27, איש מן הארץ הזאת ואחריו העם של המלכה שלו. שום דבר במילה היוונית אינו מרמז על כוש.
+
 ## ראו גם
 
 הבית: האב [[Ḥām|חם]], האחים [[Mitsřayim|מצרים]] ו[[Kenaʿan|כנען]].
@@ -51,6 +57,7 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך כּוּשׁ: עמק הנילוס מדרום לסוונה, שהיוונים קוראים לו אתיופיה. המילון מביא גם, על *בראשית* 10:8, את השערת הכשים (*Kaššu*).
 - [טימותי קנדל, *Jebel Barkal and Ancient Napata: An Historical Overview*](https://sites.lsa.umich.edu/jbap/wp-content/uploads/sites/934/2021/08/1-Jebel-Barkal-and-Ancient-Napata.pdf), על ממלכת כוש בסודאן, על המלך טהרקה ועל הפירמידה שלו בנורי.
 - [דניאל דייוויד לקנביל, *Ancient Records of Assyria and Babylonia*, II](https://archive.org/details/LuckenbillAncientRecordsAssyria02), 1927, ובו מלכי אשור קוראים לטהרקה "מלך מצרים וכוש".
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 2.
 
 ## Formes
 
@@ -59,3 +66,4 @@
 ## Source
 
 3568 a · כּוּשׁ
+G128 · Αἰθίοψ

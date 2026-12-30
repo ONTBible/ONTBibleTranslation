@@ -16,6 +16,12 @@
 
 *Mateo* da otro padre a [[Yosef-epoux-de-Miryam|Yōséf]]: [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] (*Mateo* 1:16). Se han propuesto muchas explicaciones. Ninguno de los dos libros da una.
 
+## En griego
+
+*e-LI* — el acento va en *LI*.
+
+*Lucas* 3:23 lo escribe (*Ēli* / Ἠλί). La *ʿ* del comienzo no tiene letra en griego, y aquí no queda nada de ella. Se encuentra también *Hēli*, con un soplo en ese lugar. Las dos vocales y la *l* son las del hebreo, sin terminación añadida.
+
 ## Ver también
 
 Su casa: [[Mattat-pere-de-ʿEli|Mattāth]], su padre.
@@ -35,5 +41,6 @@ Otra persona lo lleva.
 ## Source
 
 — · עֵלִי
+G2242 · Ἠλί
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἡλί. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

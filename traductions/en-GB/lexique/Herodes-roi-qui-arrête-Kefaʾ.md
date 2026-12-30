@@ -39,6 +39,6 @@ Two other people bear it.
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2264 · Ἡρῴδης
 
 This name comes to us only from the Greek of the New Testament: Ἡρώδης.

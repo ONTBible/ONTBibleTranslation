@@ -39,6 +39,14 @@ Hèvèl（禾苇勒）放羊，他的哥哥种 **ʾădāmāh**（阿˘达¯玛¯
 
 ==水汽散了，声音还在。== 后来 [[Shet|Shéth]]（谢思）出生，母亲还会提起他的名字：另一个后代，“*代替 Hèvèl*（禾苇勒）”（*创世记* 4:25）。
 
+## 在希腊文里
+
+*HA-bêl*——重音在 *HA*。
+
+新约叫他（*Habel* / Ἅβελ）。（*Hèvèl* / הֶבֶל）（禾苇勒）的 *h* 不再是一个字母，只是 Ἅ 前上方的一个小记号。*v* 写成了 *b*，第一个元音变成了 *a*。中文圣经里的“亚伯”接近这个形式，不过开头那口气没有了。
+
+到了希腊文里，这个名字不再说“水汽”。
+
 ## 另见
 
 家人：母亲 [[Ḥawwāh]]（海邬娃¯°），哥哥 [[Qayin]]（喀易恩），在他以后出生的 [[Shet|Shéth]]（谢思）。
@@ -50,7 +58,9 @@ Hèvèl（禾苇勒）放羊，他的哥哥种 **ʾădāmāh**（阿˘达¯玛¯
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。他的名字在其中出现八次，都在 *创世记* 4。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 הֶבֶל 条：“水汽，呵气”的意思（*以赛亚书* 57:13、*箴言* 21:6），以及和 *ablu*“儿子”的联系，书里只说有可能。
 - [*Encyclopaedia Judaica*，“Abel”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/abel)：名字的来源不清楚，文本也没有解释。文章还比较了两份祭献。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 4 次。
 
 ## Source
 
 1893 · הֶבֶל
+G6 · Ἅβελ

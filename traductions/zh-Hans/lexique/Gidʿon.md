@@ -38,6 +38,12 @@
 
 他和 [[Shekhem|Shəkhèm]]（舍淮姆）的一个妾生了一个儿子，==他给他起的 **shém**（谢姆）是 [[ʾĂvīmèlèkh]]（阿˘维¯麦列赫）==——我的父亲是 **mèlèkh**（麦列赫）。这个拒绝作王的人，这样给儿子起名，而这个儿子将来会想作王。文本把两件事放在相隔八节的地方，什么也没有说。
 
+## 在希腊文里
+
+*gê-dê-ON*——重音在 *ON*。
+
+希伯来书叫他（*Gedeōn* / Γεδεών），在一份名单里（*希伯来书* 11:32）。（*Gidʿōn* / גִּדְעוֹן）（吉德俄¯恩）里的 *i* 变成了 *e*。*ʿ* 在希腊文里没有对应的字母：在它的位置上，读到的是第二个 *e*。法文的 Gédéon 就从这个写法来。里面再也听不出 *gādaʿ*，“砍倒”。
+
 ## 另见
 
 记号：**gizzāh**（吉兹扎¯°）。**shém**（谢姆）里有王的那个儿子：[[ʾĂvīmèlèkh]]（阿˘维¯麦列赫）。他砍倒的：[[Baʿal]]（巴亚勒）和 [[ʾĂshéřāh]]（阿˘谢喇¯°）。
@@ -49,7 +55,9 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现三十九次，都在 *士师记* 6 至 8。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 גדע 条：“*砍倒，砍断*”。这个名字的那一条没有提出意思。
 - [Christopher Rollston、Yosef Garfinkel 等，*The Jerubbaʿal Inscription from Khirbet al-Raʿi*](https://jjar.huji.ac.il/sites/default/files/jjar/files/rollston_et_al._2021_jjar_2_1-15.pdf)，*Jerusalem Journal of Archaeology* 2，2021 年，第 1 至 15 页：这只水罐，它的年代，以及这个名字的两种解释。作者写道，因为没有写他父亲的名字，所以不能认定那就是故事里的人。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 1439 · גִּדְעוֹן
+G1066 · Γεδεών

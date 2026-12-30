@@ -27,6 +27,14 @@ In *Matthew*, a **malʾākh** tells them: “*He is not here, he has risen*” (
 
 *John* names near the cross a “*Miřyām, the one of [[Klopas|Klōpas]]*” (*John* 19:25). It is usually understood as the **ʾishshāh** of [[Klopas|Klōpas]]. She is perhaps the same woman. The text does not say.
 
+## In Greek
+
+*mah-REE-ah* — the stress is on *REE*.
+
+For her, the New Testament always writes (*Maria* / Μαρία), without the final *m* of the Hebrew.
+
+In *Matthew* 27:61, two women with the same name are sitting in front of the tomb, and the Greek writes them differently: *Mariam* for [[Miryam-de-Migdal|the one from Migdāl]], “the other *Maria*” for her. In Hebrew, it is a single name.
+
 ## See also
 
 Perhaps her **ʾīsh**: [[Ḥalfay]].
@@ -54,5 +62,6 @@ Seven other people bear it.
 ## Source
 
 — · מִרְיָם
+G3137 · Μαρία
 
-The New Testament is in Greek and writes this name only this way: Μαρία. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

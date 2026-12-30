@@ -24,6 +24,6 @@ Otras personas están con ellos. El versículo no dice si se reunían en su casa
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5378 · Φιλόλογος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Φιλόλογος.

@@ -49,3 +49,6 @@ Das kennst du aus dem Deutschen. In der Einzahl heißt es „dieser“ und „di
 ## Source
 
 428 · אֵלֶּה
+
+Nature : mot
+Thème : petits mots

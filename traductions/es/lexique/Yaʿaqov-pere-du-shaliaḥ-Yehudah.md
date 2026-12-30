@@ -18,6 +18,14 @@ Entre los Doce que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] elige, dos se llaman Yəh�
 
 Este Yaʿăqov solo sirve para eso. El griego dice únicamente «de Yaʿăqov», lo que suele significar «hijo de». A veces se ha entendido «hermano de», pero es menos corriente. El texto no dice nada más de este hombre.
 
+## En griego
+
+*i-A-ko-bos* — el acento va en *A*.
+
+Su nombre solo se lee en la forma (*Iakōbou* / Ἰακώβου), «de Yaʿăqov» (*Lucas* 6:16; *Hechos de los Apóstoles* 1:13). Es la terminación la que dice ese «de»: el nombre por sí solo sería *Iakōbos*.
+
+La *ʿ* del hebreo no se escribe, por falta de letra griega, y la *q* se ha vuelto una *k*.
+
 ## Ver también
 
 Su hijo: [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]].
@@ -40,5 +48,6 @@ Otras cuatro personas lo llevan.
 ## Source
 
 — · יַעֲקֹב
+G2385 · Ἰάκωβος
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰάκωβος. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

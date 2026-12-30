@@ -21,6 +21,6 @@ En su último saludo a [[Timoteos|Timotheos]], [[Shaʾul-de-Tarsos|Shāʾūl]], 
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2803 · Κλαυδία
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κλαυδία.

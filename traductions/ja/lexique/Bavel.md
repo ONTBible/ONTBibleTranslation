@@ -26,6 +26,14 @@
 
 そこで**nəvīʾīm**（ネ˘ヴィーイーㇺ）は、この都に向かって上って来るものを告げます。[[Madai|Māday]]（マーダィ；イザヤ書 13:17）、それから[[ʾĂřāřāt]]（ア˘ラーラーㇳ）と[[ʾAshkenaz|ʾAshkənaz]]（アㇱケ˘ナㇲ゙）です（エレミヤ書 51:27）。そしてエレミヤ書は、あの古い塔の姿をまた見いだします。「*たとえBāvèl（バーヴェㇽ゚）が**shāmayim**（シャーマイィㇺ）に上っても［…］、わたしのもとから、荒らす者たちがそこへ来る*」（51:53）。
 
+## ギリシア語で
+
+*ba-bü-LON* — *LON*を強く発音します。
+
+ギリシア語では(*Babulōn* / Βαβυλών)と言います。二つの*b*は、どちらも同じヘブライ文字を写しています。(*Bāvèl* / בָּבֶל)（バーヴェㇽ゚）では、その文字が初めは*b*、次は*v*と聞こえます。終わりの*-ōn*は、ヘブライ語にはありません。これがあるので、名は文の中で形を変えることができます。*Babulōnos*は「バビロンの」です（*マタイ福音書* 1:11）。
+
+日本語の「バビロン」も、もとをたどればこの形です。そこからは*bālal*、「かき乱す」は、もう聞こえません。
+
 ## あわせて読む
 
 建てた者：[[Shinʿāř]]（シンʿアーㇽ）の[[Nimřod]]（ニㇺロㇳ゙）。[[ʾÈřèkh]]（エレッㇸ）と[[ʾAkkad]]（アッカㇳ゙）とともに。
@@ -40,7 +48,9 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、*Bāvèl*（バーヴェㇽ゚）の項と*bālal*の項、「混ぜる、混乱させる」。
 - [*Babel*、*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Babel)、第11版、1911年、第3巻、91ページ：単数の「神の門」と、*bālal*との言葉遊びについて。
 - [*Babylon, City of*、*New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/babylon-city)。*Bāb-ili*は、おそらくすでに、もっと古い名の読み直しなのだと説明しています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は12回出てきます。
 
 ## Source
 
 894 · בָּבֶל
+G897 · Βαβυλών

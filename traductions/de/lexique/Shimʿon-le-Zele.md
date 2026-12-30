@@ -25,6 +25,16 @@ Später hat man Männer „Zeloten“ genannt, die gegen die Macht von [[Rome|R�
 
 Er wird gegen Ende der Listen genannt. Bei *Matthäus* kommt er gleich vor [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], dem, der [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ausliefern wird (*Matthäus* 10:4). Im Obergemach von [[Yerushalayim|Yəřūshālayim]] ist er noch da, unter den elf, die übrig sind (*Apostelgeschichte* 1:13).
 
+## Auf Griechisch
+
+*SSI-mon* — betont wird *SSI*.
+
+*ka-na-NAI-oss* — betont wird *NAI*.
+
+Sein Name lautet in allen vier Listen (*Simōn* / Σίμων): Das *sh* ist zu einem *s* geworden, und das *ʿ*, das das Griechische nicht hat, ist weggefallen.
+
+Der Beiname hat zwei Formen. *Matthäus* und *Markus* schreiben (*Kananaios* / Καναναῖος), ein aramäisches Wort mit griechischer Endung. *Lukas* und die *Apostelgeschichte* schreiben (*zēlōtēs* / ζηλωτής), ein griechisches Wort, das dessen Bedeutung wiedergibt.
+
 ## Derselbe Name
 
 Elf weitere Personen tragen ihn.
@@ -50,5 +60,8 @@ Elf weitere Personen tragen ihn.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
+G2581 · Καναναῖος
+G2208 · Ζηλωτής
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Σίμων. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

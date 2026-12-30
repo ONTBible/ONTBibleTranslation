@@ -20,7 +20,7 @@ Der **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]] benutzt sie, um „das ganze L
 
 ## Yəhūdīm am Rand des Katarakts
 
-Der Stadt gegenüber liegt eine Insel, Elephantine. Man hat dort Papyri gefunden. Sie zeigen, dass im 5. Jahrhundert vor unserer Zeitrechnung [[Yehudah|Yəhūdīm]] dort lebten und dass sie dort einen Tempel von **YHWH** hatten. Die Bibel spricht nicht davon.
+Der Stadt gegenüber liegt eine Insel, Elephantine. Man hat dort Papyri gefunden. Sie zeigen, dass im 5. Jahrhundert vor unserer Zeitrechnung [[Ioudaioi|Yəhūdīm]] dort lebten und dass sie dort einen Tempel von **YHWH** hatten. Die Bibel spricht nicht davon.
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ Das Land, das dort endet: [[Mitsrayim|Mitsřayim]]. Das Land, das dort beginnt: 
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort zweimal (*Ezechiel* 29:10; 30:6).
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort סְוֵנֵה: Syene, an der Südgrenze.
-- [„Seveneh“, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html), 1939: Assuan, der erste Katarakt, die [[Yehudah|Yəhūdīm]] von Elephantine und ihr Tempel.
+- [„Seveneh“, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html), 1939: Assuan, der erste Katarakt, die [[Ioudaioi|Yəhūdīm]] von Elephantine und ihr Tempel.
 - [„Aswan“, englische *Wikipedia*](https://en.wikipedia.org/wiki/Aswan): die Stadt, Südgrenze des alten [[Mitsrayim|Mitsřayim]].
 
 ## Source

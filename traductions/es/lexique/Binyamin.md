@@ -36,6 +36,12 @@ Cuando el país se parte en dos, Binyāmin se queda con [[Yehudah|Yəhūdāh]]: 
 
 Otro [[Shaʾul-de-Tarsos|Shāʾūl]] llevará el nombre del rey y se dirá de la misma tribu: [[Shaʾul-de-Tarsos|Shāʾūl]], «*de la tribu de Binyāmin*» (*Romanos* 11:1; *Filipenses* 3:5).
 
+## En griego
+
+*be-ni-a-MIN* — el acento va en *MIN*.
+
+El Nuevo Testamento escribe (*Beniamin* / Βενιαμίν). La primera *i* de (*Binyāmīn* / בִּנְיָמִין) se ha vuelto *e*, y la *y* se ha vuelto *i*. No se añade nada al final. El nombre designa siempre a la tribu, en *Hechos de los Apóstoles*, en las cartas de [[Shaʾul-de-Tarsos|Shāʾūl]] y en el *Apocalipsis*. El griego ya no deja oír *yāmīn*, «la derecha».
+
 ## Ver también
 
 El hombre cuyo nombre lleva la tribu: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], y su madre [[Řāḥél]].
@@ -50,9 +56,11 @@ Los que salen de ella: [[Shaʾul-fils-de-Qish|Shāʾūl, hijo de Qīsh]], el pri
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בִּנְיָמִין: «hijo de la mano derecha»; en la entrada אִטֵּר: «cerrado, atado».
 - [La Septuaginta, texto griego de la edición Brenton](https://ebible.org/grcbrent/JDG03.htm), Jueces 3:15 y 20:16: *amfoterodexios*, «diestro con las dos manos».
 - [*Encyclopaedia Judaica*, «Benjamin»](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin): el lote de la tribu, una estrecha franja de colinas entre ʾÈfřayim, Dān y Yəhūdāh.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 4 veces.
 
 ## Source
 
 1144 · בִּנְיָמִין
+G958 · Βενιαμίν
 
 Los diccionarios colocan bajo este número tres usos del nombre. Lo más a menudo, más de ciento treinta veces, designa a la tribu y su territorio; una veintena de veces, al hombre; a veces, la puerta de Binyāmin en Yəřūshālayim.

@@ -20,12 +20,12 @@ Now go to *Genesis* 37:2, where we read: “*These are the* tōlədoth *of [[Ya�
 The words “these are the *tōlədoth* of” come back all through *Genesis*, like a series of doors.
 
 - The **shāmayim** and the **ʾèřèts** (2:4).
+
 - **ʾĀdām**, with a small change: “*This is the book of the* tōlədoth *of **ʾĀdām***” (5:1).
 - [[Noaḥ]] (6:9), then his sons (10:1).
 - [[Shem-fils-de-Noaḥ|Shém]] (11:10), then [[Teraḥ|Tèřaḥ]] (11:27).
 - [[Yishmaʿeʾl|Yishmāʿéʾl]] (25:12), then [[Yitsḥaq|Yitsḥāq]] (25:19).
 - [[ʿEsaw|ʿÉsāw]] (36:1 and 36:9), then [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (37:2).
-
 Look at who is standing behind each door. [[Teraḥ|Tèřaḥ]]'s opens onto the story of [[ʾAvraham|ʾAvřāhām]]. [[Yitsḥaq|Yitsḥāq]]'s opens onto the story of his twins. ==The father's name is on the door, and the children are in the room.==
 
 ## And when it really is a list
@@ -37,6 +37,7 @@ The last list of this kind is short. “*These are the* tōlədoth *of [[Perets-
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 39 times: 13 in *Genesis*, 13 in *Numbers*, 9 in *1 Chronicles*, 3 in *Exodus*, one in *Ruth*.
+
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under תּוֹלְדוֹת, at the root ילד. In *Genesis* 2:4, it understands: “the account of heaven and earth, and of what came out of them”.
 - [The King James Version](https://www.gutenberg.org/cache/epub/10/pg10.txt), *Genesis* 2:4, and [*The American Heritage Dictionary*, “generation”](https://www.ahdictionary.com/word/search.html?q=generation), for the English word.
 
@@ -47,3 +48,6 @@ toledot · toledotam · toledotaw · ʾelleh toledot
 ## Source
 
 8435 · תּוֹלְדֹת
+
+Nature : mot
+Thème : famille

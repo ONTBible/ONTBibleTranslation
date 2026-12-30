@@ -64,3 +64,6 @@ An ancient Jewish commentary on *Exodus*, the *Mekhilta*, made a story of it. A 
 ## Source
 
 6754 · צֶלֶם
+
+Nature : mot
+Thème : taille et qualité

@@ -14,7 +14,7 @@
 
 ## La ciudad de un solo hombre
 
-En los evangelios no ocurre nada en Harimathaia. Solo se conoce la ciudad por un hombre, [[Yosef-de-Harimataia|Yōséf]]. *Lucas* dice que es «*una ciudad de los [[Yehudah|Yəhūdīm]]*» (*Lucas* 23:51).
+En los evangelios no ocurre nada en Harimathaia. Solo se conoce la ciudad por un hombre, [[Yosef-de-Harimataia|Yōséf]]. *Lucas* dice que es «*una ciudad de los [[Ioudaioi|Yəhūdīm]]*» (*Lucas* 23:51).
 
 [[Yosef-de-Harimataia|Yōséf]] es rico y tiene un asiento en el consejo, en [[Yerushalayim|Yəřūshālayim]]. Va a pedirle a [[Pilatos|Pilatos]] el cuerpo de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y lo deposita en una tumba tallada en la roca. Los cuatro evangelios cuentan esta escena. ==Los cuatro dicen de dónde venía.==
 
@@ -34,6 +34,6 @@ El que viene de allí: [[Yosef-de-Harimataia|Yōséf]]. La ciudad de [[Shemuʾel
 
 ## Source
 
-— · Ἁριμαθαία
+G707 · Ἁριμαθαία
 
 Este nombre solo nos llega por el griego.

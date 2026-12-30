@@ -29,6 +29,14 @@
 
 ほかの人々も渡ります。[[ʾÉliyyāhū]]（エーリ゚ッヤーフー）が外套で水を打つと、水は分かれます（*列王記下* 2:8）。病んだ軍の指揮官[[Naʿaman|Naʿămān]]（ナʿア˘マーン）は、七度そこに下ります。すると彼の肌は、==小さな男の子の肌のように==なります（*列王記下* 5:14）。
 
+## ギリシア語で
+
+*i-or-DA-nes* — *DA*を強く発音します。
+
+川は(*Iordanēs* / Ἰορδάνης)と呼ばれます。*Yařdén*（ヤㇽデーン）の四つの子音はそろっていて、*y*は*i*と書かれます。母音は変わりました。語尾の*-ēs*があるので、文の中の働きによって終わりの形を変えられます。
+
+ヘブライ語の*ha-Yařdén*（ヤㇽデーン）と同じように、ギリシア語も*Iordanēs*の前に、「その」に当たる小さな語を置きます（*マタイ福音書* 3:13）。けれども、「下る」という動詞はもう聞こえません。
+
 ## あわせて読む
 
 [[Lōt]]（ロ゚ーㇳ）が選んだ平野：[[Sedom|Sədom]]（セ˘ドㇺ）、[[ʿĂmořāh]]（ʿア˘モラー）、[[ʾAdmāh]]（アㇳ゙マー）、[[Tsevoyim|Tsəvoyīm]]（ツェ˘ヴォイィーㇺ）。
@@ -41,7 +49,9 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יַרְדֵּןの項：「下るもの」と、Bernhard Stadeの反対の意見について。
 - [*International Standard Bible Encyclopedia*、「Jordan」の項](https://www.internationalstandardbible.com/J/jordan.html)、1939年。Ḥèřmōn（ʿヘㇽモーン）のふもとの水源と、川の流れについて。
 - [Geology.com、「Land Below Sea Level」](https://geology.com/below-sea-level/)、世界でいちばん低い岸辺、塩の海について。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は15回出てきます。
 
 ## Source
 
 3383 · יַרְדֵּן
+G2446 · Ἰορδάνης

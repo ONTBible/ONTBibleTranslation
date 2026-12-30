@@ -44,3 +44,6 @@ El segundo relato dice el encargo con otros dos verbos. El hombre es puesto en e
 ## Source
 
 3533 · כָּבַשׁ
+
+Nature : verbe
+Thème : royauté et guerre

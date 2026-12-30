@@ -4,7 +4,7 @@
 
 *ssa-LO-mä* — betont wird *LO*.
 
-- *ss* (geschrieben *s*): immer scharf, wie in „Wasser“, und auch am Wortende zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 
 ## Der **Shém**
 
@@ -42,6 +42,6 @@ Eine weitere Person trägt ihn.
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4539 · Σαλώμη
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Σαλώμη.

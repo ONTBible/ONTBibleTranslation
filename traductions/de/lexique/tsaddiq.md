@@ -46,3 +46,6 @@ Später tritt er selbst für andere ein, und zwar mit diesem Wort. Es geht um [[
 ## Source
 
 6662 · צַדִּיק
+
+Nature : mot
+Thème : justice et faute

@@ -55,3 +55,6 @@ Por eso pesa tanto la escena más desamparada del corpus. Una criada de [[Mitsra
 ## Source
 
 4397 · מַלְאַךְ
+
+Nature : mot
+Thème : Temple et offrande

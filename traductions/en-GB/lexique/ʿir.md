@@ -5,13 +5,13 @@
 *ʿEEŘ* — a single syllable.
 
 - *ʿ*: the throat tightens in the same place as when you mist up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
-- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the *r* most often heard in England, where the tongue touches nothing.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
 ## What you see as you approach
 
 You have been walking for days. The first thing to appear is not a skyline, and not even roofs. It is ==a wall==. From here on, what is inside is no longer what is outside.
 
-Then ==a gate==, with men sitting in it. They are not there by chance. Think of a court and a town hall in one doorway: the gate is ==the place where things are decided==. A case is brought there to the elders, *Deuteronomy* 21:19. [[Boʿaz]] settles the redemption of a field there before ten elders, *Ruth* 4:1-2. And [[Lōt]] is sitting there, in [[Sedom|Sədom]], when the **malʾākhīm** arrive, *Genesis* 19:1.
+Then ==a gate==, with men sitting in it. They are not there by chance. Think of a courthouse and a town hall in one doorway: the gate is ==the place where things are decided==. A case is brought there to the elders, *Deuteronomy* 21:19. [[Boʿaz]] settles the redemption of a field there before ten elders, *Ruth* 4:1-2. And [[Lōt]] is sitting there, in [[Sedom|Sədom]], when the **malʾākhīm** arrive, *Genesis* 19:1.
 
 Some of these gates have been found. At [[Lakhish|Lākhīsh]], in the land of [[Yehudah|Yəhūdāh]], the one from the 8th century BCE has six rooms, three on each side of the street. In one of them, there are still ==benches==.
 
@@ -19,7 +19,7 @@ This place is an *ʿīř* (עִיר). English Bibles say “city”. Where does 
 
 ## The wall, the size
 
-St Davids, in Wales, is a city, and fewer than two thousand people live there. In the United Kingdom “city” is a title, granted by the monarch. So a city is not a matter of size. In Hebrew, take away the title as well: no one has to grant it. An *ʿīř* can be small, and many were hardly more than a big village.
+“City” makes you think of a million people. Forget the number. An *ʿīř* can be small, and many were hardly more than a big village.
 
 The wall matters, and the law takes it into account. A house sold in “*an* ʿīř *with a wall*” can be bought back only within one year, *Leviticus* 25:29. A house in a village “*with no wall around it*” is treated like the field, *Leviticus* 25:31.
 
@@ -54,8 +54,7 @@ There are two ways of being somewhere. One folds up in the morning. The other st
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 1,093 times. The law of the houses is in *Leviticus* 25:29-31, the open cities in *Deuteronomy* 3:5.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עִיר. It says that the root is unknown, cites the word from the south of Arabia, and specifies that the word is used for a place of any size.
 - Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, under עִיר, for the word from Ugarit and the possible link with Sumerian.
-- [*Israel's Tel Lachish Gate Uncovered*, *Archaeology Magazine*](https://archaeology.org/news/2016/09/29/160929-tel-lachish-gate/), 29 September 2016. It is the report of the dig led by Sa'ar Ganor: the six rooms, the benches, the date.
-- Wikipedia, [“City status in the United Kingdom”](https://en.wikipedia.org/wiki/City_status_in_the_United_Kingdom) and [“St Davids”](https://en.wikipedia.org/wiki/St_Davids), which counts 1,751 people there in 2021.
+- [*Israel's Tel Lachish Gate Uncovered*, *Archaeology Magazine*](https://archaeology.org/news/2016/09/29/160929-tel-lachish-gate/), September 29, 2016. It is the report of the dig led by Sa'ar Ganor: the six rooms, the benches, the date.
 
 ## Formes
 
@@ -64,3 +63,6 @@ There are two ways of being somewhere. One folds up in the morning. The other st
 ## Source
 
 5892 b · עִיר
+
+Nature : mot
+Thème : maison et objets

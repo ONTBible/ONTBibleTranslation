@@ -49,6 +49,14 @@ Qayin se establece en el país de [[Nōd]]. Luego construye una ciudad, ==la pri
 
 A la séptima generación, contando la suya, su familia da tres comienzos: la tienda y los rebaños con [[Yāvāl]], la lira y la flauta con [[Youval|Yūvāl]], el bronce y el hierro con [[Tūval-Qayin]]. Su padre [[Lamekh-fils-de-Metoushael|Lèmèkh]] canta que ha matado por una herida: «*Qayin será vengado siete veces, y [[Lamekh-fils-de-Metoushael|Lèmèkh]] setenta y siete*» (*Génesis* 4:24).
 
+## En griego
+
+*KA-in* — el acento va en *KA*.
+
+El Nuevo Testamento lo llama (*Kain* / Κάϊν). El griego no tiene el sonido *q*, hecho en el fondo de la garganta: pone una *k*. Tampoco tiene letra para la *y*, y las dos vocales van seguidas, *a* y luego *i*.
+
+El nombre no recibe terminación. Nuestro «Caín» viene de ahí.
+
 ## Ver también
 
 Su casa: [[Ḥawwāh]], su madre; [[Hèvèl]] y [[Shet|Shéth]], sus hermanos; [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], su hijo.
@@ -64,7 +72,9 @@ El pueblo que lleva el mismo nombre: los [[Qeni|quenitas]].
 - [*Encyclopaedia Judaica*, «Cain»](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cain), que traduce el nombre por «herrero» y recuerda que la señal protege.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, páginas 102 a 113, sobre la frase difícil de *Génesis* 4:1, sobre la señal y sobre los quenitas.
 - [La Septuaginta, texto griego de la edición de Brenton](https://ebible.org/grcbrent/GEN04.htm), *Génesis* 4:1.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 3 veces.
 
 ## Source
 
 7014 b · קַיִן
+G2535 · Κάϊν

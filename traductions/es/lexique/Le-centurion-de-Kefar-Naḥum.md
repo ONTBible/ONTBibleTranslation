@@ -8,7 +8,7 @@ En su casa, alguien está acostado y va a morir. *Lucas* 7:2 dice que es un serv
 
 ## Dos maneras de contar
 
-En *Mateo*, el centurión va él mismo a ver a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y le habla. En *Lucas*, no se encuentra nunca con él. Envía primero a unos ancianos de los [[Yehudah|Yəhūdīm]]. Ellos interceden por él: «*Merece que hagas esto por él, porque ama a nuestra nación*» (*Lucas* 7:4-5). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se pone en camino. Cuando está muy cerca de la casa, el centurión envía a unos amigos para detenerlo.
+En *Mateo*, el centurión va él mismo a ver a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y le habla. En *Lucas*, no se encuentra nunca con él. Envía primero a unos ancianos de los [[Ioudaioi|Yəhūdīm]]. Ellos interceden por él: «*Merece que hagas esto por él, porque ama a nuestra nación*» (*Lucas* 7:4-5). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se pone en camino. Cuando está muy cerca de la casa, el centurión envía a unos amigos para detenerlo.
 
 Ellos dijeron: lo merece. Él manda decir lo contrario.
 

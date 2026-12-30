@@ -52,3 +52,6 @@ En plural, la palabra cambia de cara: *ʾănāshīm*. La toma prestada de otra r
 ## Source
 
 376 · אִישׁ
+
+Nature : mot
+Thème : famille

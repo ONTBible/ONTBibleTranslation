@@ -38,3 +38,5 @@ Der den Befehl gegeben hat: [[Koresh|Kōřèsh]]. Der danach suchen lässt: [[Da
 ## Source
 
 307 · אַחְמְתָא
+
+Langue : araméen

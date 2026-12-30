@@ -62,3 +62,6 @@ Y es él quien dice en una línea lo que **YHWH** busca: «*hacer el **mishpāt*
 ## Source
 
 4941 · מִשְׁפָּט
+
+Nature : mot
+Thème : justice et faute

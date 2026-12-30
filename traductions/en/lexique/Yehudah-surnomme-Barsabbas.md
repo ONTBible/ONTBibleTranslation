@@ -22,6 +22,16 @@ The letter says so: these two men will repeat aloud what is written (*Acts of th
 
 In [[Antiokheia-de-Syrie|Antiokheia]], the letter is read and people rejoice. Yəhūdāh and [[Silas]] are also **nəvīʾīm**, bearers of the word of **ʾĔlohīm**. They speak to the brothers at length and strengthen them (*Acts of the Apostles* 15:32). They stay for some time, then they are allowed to leave in **shālōm**. After that, we hear no more of Yəhūdāh.
 
+## In Greek
+
+*ee-OO-dahs* — the stress is on *OO*.
+
+*bahr-sahb-BAHS* — the stress is on *BAHS*.
+
+*Acts of the Apostles* calls him (*Ioudas* / Ἰούδας). The two *h*'s of *Yəhūdāh* are no longer written, and an *s* finishes the name.
+
+His byname is (*Barsabbas* / Βαρσαββᾶς). It keeps the Aramaic *bar*, “son”, joined to what follows, and it too ends with an *s*. For this man, it is written only once (15:22); after that, *Ioudas* is enough.
+
 ## The same name
 
 Eleven other people bear it.
@@ -47,5 +57,7 @@ Eleven other people bear it.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
+G923 · Βαρσαββᾶς
 
-The New Testament is in Greek and writes this name only this way: Ἰούδας. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

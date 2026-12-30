@@ -28,6 +28,14 @@ The narrator does not comment. He notes: *wə-ʾén qōl wə-ʾén ʿonèh* — 
 
 ==And he puts it in the plural.== *Ha-Bəʿālīm*, the Baʿals (*Judges* 2:11): the title that each place gave to its master — [[Peʿor|Baʿal-Pəʿōř]], Baʿal-Bəřīth, [[Baʿal-Zevuv|Baʿal Zəvūv]] at [[ʿÈqřōn]]. A personal name, in Hebrew, takes neither article nor plural; this one has both. It behaves like *ha-mèlèkh*, “the king”: ==it is a rank==, not someone.
 
+## In Greek
+
+*BAH-ahl* — the stress is on *BAH*.
+
+The New Testament writes (*Baal* / Βάαλ), only once, in *Romans* 11:4. The *ʿ* of (*Baʿal* / בַּעַל) has no letter in Greek: it drops out, and the two *a*'s now touch.
+
+Before the name, the Greek puts the feminine article, *tē* (τῇ), although the Hebrew word is masculine. The verse does not explain why.
+
 ## See also
 
 A local master: [[Baʿal-Zevuv|Baʿal Zəvūv]], the god of [[ʿÈqřōn]].
@@ -41,9 +49,11 @@ Those who served him in [[Yisřāʾél]]: [[ʾAḥʾāv]] and [[ʾĪzèvèl]], d
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The god appears in it seventy-six times, always with the article, twenty-four of them in *2 Kings* and thirteen in *1 Kings*.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בַּעַל. The word means the owner, the husband, the inhabitant of a town, then the god.
 - [“Baal”, *Encyclopedia of Religion*](https://www.encyclopedia.com/philosophy-and-religion/ancient-religions/ancient-religion/baal), online at Encyclopedia.com: the god of the tablets of Ugarit, found from 1929 on. The article quotes “*the rider of the clouds*” and “*the heavens rain oil and the wadis run with honey*”. It notes that the text is damaged, and that we do not know whether Baʿal really dies.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 1168 a · בַּעַל
+G896 · Βάαλ
 
 The Hebrew text also has a homograph, *1168 b*: two men and a locality of the same name in *Chronicles* (*1 Chronicles* 4:33; 5:5; 8:30). The common word, “master”, has another number, 1167.

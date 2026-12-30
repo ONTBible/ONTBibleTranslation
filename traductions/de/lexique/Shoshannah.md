@@ -18,6 +18,14 @@ Frauen ziehen mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und den Zwölf. *Lukas* nen
 
 Alle helfen der Gruppe mit dem, was sie besitzen. *Lukas* sagt, dass diese Frauen von bösen Geistern oder von Krankheiten geheilt worden waren. Wovon ist Shōshannāh geheilt worden? Er sagt es nicht. Danach spricht er nicht mehr von ihr.
 
+## Auf Griechisch
+
+*ssu-SSAN-na* — betont wird *SSAN*.
+
+Bei *Lukas* heißt sie (*Sousanna* / Σουσάννα). Das Griechische hat den Laut *sh* nicht: Die beiden *sh* von *Shōshannāh* sind zu zwei *s* geworden. Das *ō* ist zu *ou* geworden, und das *h* am Ende wird nicht mehr geschrieben.
+
+Das hebräische Wort ist der Name einer Blume, der Lilie. Das Griechische behält die Laute und übersetzt es nicht.
+
 ## Woher wir das wissen
 
 - ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/).
@@ -26,5 +34,6 @@ Alle helfen der Gruppe mit dem, was sie besitzen. *Lukas* sagt, dass diese Fraue
 ## Source
 
 — · שׁוֹשַׁנָּה
+G4677 · Σουσάννα
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Σουσάννα. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

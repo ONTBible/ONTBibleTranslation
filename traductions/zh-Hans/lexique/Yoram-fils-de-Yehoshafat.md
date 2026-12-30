@@ -27,6 +27,12 @@
 
 没有人为他点火，像从前为他祖先点的那样。==他去了，没有人惋惜==——*bə-loʾ ḥèmdāh*（伯-罗′·鹤姆达¯°；בְּלֹא חֶמְדָּה）。*历代志下* 21:20 说他葬在 [[Dawid|Dāwid]]（达¯威德）城，但不在诸王的坟墓里；*列王纪下* 8:24 说他“*和祖先一起葬在 [[Dawid|Dāwid]]（达¯威德）城*”。两种说法都保留了下来。
 
+## 在希腊文里
+
+*i-o-RAM*——重音在 *RAM*。
+
+*马太福音* 1:8 叫他（*Iōram* / Ἰωράμ）。这个名字在希伯来文里有两种写法，简短形式是（*Yōřām* / יוֹרָם）（约¯喇¯姆），长形式是（*Yəhōřām* / יְהוֹרָם）（耶荷¯喇¯姆）。希腊文不在词的中间写 *h*，所以 *Iōram* 对应哪一个都可以。开头的 *y* 变成了 *i*。其余的几乎原样过来，希腊文也没有加词尾。
+
 ## 另见
 
 他的家：父亲 [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特），妻子 [[ʿAtalyah|ʿĂthalyāh]]（亚˘撒勒雅¯°），儿子 [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]（阿˘海兹雅¯°）。给他写信的人：[[ʾÉliyyāhū]]（埃利伊雅¯胡¯）。
@@ -45,6 +51,7 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字的两种形式，所有叫这名的人加起来，出现四十九次，这位王占二十次：*Yəhōřām*（耶荷¯喇¯姆）十五次，*Yōřām*（约¯喇¯姆）五次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יְהוֹרָם 条：“**YHWH** 是高的”。
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jehoram)，第 2 版，2007 年，见“Jehoram”条，讲的是另一个 Yōřām（约¯喇¯姆）：两位王的年代，各节之间对不上，有人推测这一位起先是和父亲一起作王的。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Formes
 
@@ -53,6 +60,7 @@ Yehoram
 ## Source
 
 — · יְהוֹרָם
+G2496 · Ἰωράμ
 
 叫这个名字的不止一个人；编号 3088 是他们共用的。
 

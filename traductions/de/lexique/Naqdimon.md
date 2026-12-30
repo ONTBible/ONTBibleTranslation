@@ -44,6 +44,6 @@ Nakdimon
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3530 · Νικόδημος
 
 Der Name ist uns nur aus dem Griechisch von *Johannes* bekannt, Νικόδημος. Der Talmud schreibt ihn in hebräischen Buchstaben, נקדימון, aber ohne Vokale, und die hebräische Bibel enthält ihn nicht: ==Er hat also keine Nummer==.

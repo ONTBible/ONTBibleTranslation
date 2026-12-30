@@ -5,7 +5,7 @@
 *thes-sa-lo-NI-ke* — el acento va en *NI*.
 
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 
 ## El **Shém**
 
@@ -42,4 +42,4 @@ Los que son de allí: [[Aristarkhos]], [[Sekoundos]]. El que abre su casa: [[Ias
 
 ## Source
 
-— · Θεσσαλονίκη
+G2332 · Θεσσαλονίκη

@@ -30,6 +30,12 @@
 
 数字也在互相呼应。头一个许给自己的报仇是==七次==和==七十七次==（*创世记* 4:24）。第二个活了==七百七十七岁==（*创世记* 5:31）。文本给出数字，没有从中引出什么结论。
 
+## 在希腊文里
+
+*LA-mêkh*——重音在 *LA*。
+
+*路加福音* 3:36 叫他（*Lamekh* / Λάμεχ）。（*Lèmèkh* / לֶמֶךְ）（列麦赫）里的 *kh*，希腊文有自己的字母，就是 χ，所以保留了下来。变的只有第一个元音：它成了 *a*。这个名字没有加希腊文的词尾，“……的”这层意思，由放在前面的冠词 *tou* 说出来。
+
 ## 另见
 
 另一个人也用这个 **shém**（谢姆）：[[Lamekh-fils-de-Metoushael|Lèmèkh]]（列麦赫），还有他那首复仇的歌。
@@ -49,9 +55,11 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。*创世记* 4:15-24 和 5:6-31 是对照着读的。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 לֶמֶךְ 条。他们说，这个名字的意思只是猜测。
 - ==七十士译本==的 *创世记* 5:29，读的是 [Brenton 的英译本](https://biblehub.com/sep/genesis/5.htm)：“This one will cause us to cease from our works”。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · לֶמֶךְ
+G2984 · Λάμεχ
 
 词典只给这个名字一个编号，3929，而 *创世记* 里有两个人叫这个名字。两个词条都没有标这个编号，因为它指的既是这一个，也是那一个。

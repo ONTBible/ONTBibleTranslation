@@ -28,6 +28,14 @@ Pèlèg（ペレ゚ㇰ゙）は239年生きます。父[[ʿÉvèř]]（ʿエー�
 
 ==約束を受けることになる家は、「分割」という名の人から出ています。==
 
+## ギリシア語で
+
+*FA-lek* — *FA*を強く発音します。
+
+*ルカ福音書*では、(*Falek* / Φάλεκ)と呼ばれています。名の両端で、子音が変わりました。*p*は*f*に、*g*は*k*になりました。初めの*è*は*a*になっています。
+
+ヘブライ語では、地が分けられたことが、名の中に聞こえていました。ギリシア語の*Falek*は、もう一覧の中の一つの名でしかありません。
+
 ## あわせて読む
 
 家：父[[ʿÉvèř]]（ʿエーヴェㇽ）、兄弟[[Yoqtān]]（ヨʿㇰターン）、息子[[Reʿu|Řəʿū]]（レ˘ʿウー）。
@@ -41,7 +49,9 @@ Pèlèg（ペレ゚ㇰ゙）は239年生きます。父[[ʿÉvèř]]（ʿエー�
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、220ページ：アッカド語の*palgu*、分割についてのさまざまな読み方、水路の国という考え。
 - [*ヨベル書*、第8章](https://www.pseudepigrapha.com/jubilees/8.htm)、R. H. Charlesの英訳：[[Noaḥ]]（ノァʿㇵ）の息子たちが地を分け合うときに、Pèlèg（ペレ゚ㇰ゙）が生まれます。
 - [ヨセフス『ユダヤ古代誌』I, 6](https://www.gutenberg.org/ebooks/2848)、1世紀、William Whistonの英訳：「*彼は諸国の民が散らされたときに生まれた*」。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 6389 · פֶּלֶג
+G5317 · Φάλεκ

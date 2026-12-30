@@ -69,3 +69,6 @@ Beim Bild vom Weg bleibt auch die ONT. ==Der **řāshāʿ** ist ein Mensch auf k
 ## Source
 
 7563 · רָשָׁע
+
+Nature : mot
+Thème : justice et faute

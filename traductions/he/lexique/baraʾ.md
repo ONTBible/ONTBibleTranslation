@@ -54,3 +54,6 @@
 ## Source
 
 1254 a · בָּרָא
+
+Nature : verbe
+Thème : vie et mort

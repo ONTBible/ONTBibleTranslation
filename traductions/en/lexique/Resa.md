@@ -5,7 +5,7 @@
 *reh-SAH* — the stress is on *SAH*.
 
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
-- *s*: always as in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 
 ## The **Shém**
 
@@ -30,6 +30,6 @@ Son: [[Yoḥanan-fils-de-Resa|Yōḥānān]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G4488 · Ῥησά
 
 This name comes to us only from the Greek of the New Testament: Ῥησά.

@@ -59,3 +59,6 @@
 ## Source
 
 6153 · עֶרֶב
+
+Nature : mot
+Thème : temps et nombres

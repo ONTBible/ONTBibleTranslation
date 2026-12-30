@@ -15,7 +15,7 @@
 
 Timotheos lives in [[Lustra]]. His mother, [[Eunike|Eunikē]], is from the people of [[Yisraʾel|Yisřāʾél]] and has joined the disciples. His father is Greek. In the neighbouring towns, people speak well of him.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] wants to take him along. But all the [[Yehudah|Yəhūdīm]] of the region know that his father is Greek. So [[Shaʾul-de-Tarsos|Shāʾūl]] has him receive the **mīlāh**, the sign cut into the flesh (*Acts of the Apostles* 16:3). Then they leave.
+[[Shaʾul-de-Tarsos|Shāʾūl]] wants to take him along. But all the [[Ioudaioi|Yəhūdīm]] of the region know that his father is Greek. So [[Shaʾul-de-Tarsos|Shāʾūl]] has him receive the **mīlāh**, the sign cut into the flesh (*Acts of the Apostles* 16:3). Then they leave.
 
 A letter goes further back. Before him, his grandmother [[Lois|Lōis]] and his mother were already leaning on **ʾĔlohīm** (*2 Timothy* 1:5). Ever since he was very small, he has known the texts of [[Yisraʾel|Yisřāʾél]] (*2 Timothy* 3:15).
 
@@ -50,6 +50,6 @@ House: [[Eunike|Eunikē]], the mother.
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5095 · Τιμόθεος
 
 This name comes to us only from the Greek of the New Testament: Τιμόθεος.

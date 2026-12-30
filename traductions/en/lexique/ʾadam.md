@@ -49,6 +49,14 @@ Many English Bibles write “son of man”, and it sounds like a great title. In
 
 A psalm is amazed by it: “*What is the son* of **ʾādām**, *that you should take care of him?*” (Psalms 8:5 (8:4)). The word recalls where we come from. The psalm marvels that we are not forgotten for all that.
 
+## In Greek
+
+*ah-DAHM* — the stress is on *DAHM*.
+
+Greek keeps the word as it is: (*Adam* / Ἀδάμ), with no ending. But it uses it only as a proper name. To say “the human being”, it has another word, (*anthrōpos* / ἄνθρωπος).
+
+*1 Corinthians* 15:45 puts the two side by side: “*the first* anthrōpos, *Adam*”. Hebrew says both with a single word, **ʾādām**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 552 times, counted one by one.
@@ -58,6 +66,7 @@ A psalm is amazed by it: “*What is the son* of **ʾādām**, *that you should 
 - [*Bəřéʾshīth Rabbāh*, 16:5](https://www.sefaria.org/Bereishit_Rabbah.16.5), an ancient rabbinic collection, on Genesis 2:15 — the seventh day, then the offerings.
 - [*The American Heritage Dictionary*](https://www.ahdictionary.com/word/search.html?q=human), fifth edition, under *human*, and [its list of Indo-European roots](https://www.ahdictionary.com/word/indoeurop.html), for the family of *human*, *humble* and *humus*. That is a fact about English and Latin; Hebrew has its own road.
 - [BibleHub, the English versions side by side](https://biblehub.com/ezekiel/2-1.htm): “son of man” in most of them, “O mortal” in the New Revised Standard Version.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 9 times.
 
 ## Formes
 
@@ -66,3 +75,7 @@ A psalm is amazed by it: “*What is the son* of **ʾādām**, *that you should 
 ## Source
 
 120 · אָדָם
+G76 · Ἀδάμ
+
+Nature : mot
+Thème : famille

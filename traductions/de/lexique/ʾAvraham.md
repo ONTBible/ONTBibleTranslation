@@ -40,6 +40,12 @@ Zweimal gibt er seine **ʾishshāh** als seine Schwester aus, weil er Angst hat,
 
 Und doch steht gerade von ihm geschrieben, dass er sich auf **YHWH** stützte und dass ihm das als **tsədāqāh** angerechnet wurde (*Genesis* 15:6). Damals trug er noch seinen ersten Namen. Die **ʾĕmūnāh** ist keine gute Note für einen Menschen ohne Fehler. ==Sie ist das Gewicht eines Menschen, das auf dem ruht, der ihn trägt.==
 
+## Auf Griechisch
+
+*a-bra-AM* — betont wird *AM*.
+
+Das Griechische nennt ihn (*Abraam* / Ἀβραάμ). Gegenüber dem Hebräischen (*ʾAvřāhām* / אַבְרָהָם) wird das *v* zu einem *b*. Das *h* in der Mitte fällt weg, denn das Griechische schreibt diesen Hauch im Inneren eines Wortes nicht: Die beiden *a* stoßen aneinander. Am Ende kommt nichts hinzu, und der Name behält überall dieselbe Form.
+
 ## Siehe auch
 
 Was er war: [[ʾAvřām]].
@@ -54,7 +60,9 @@ Was sein **shém** berührt: die **Bəřīth**, die **mīlāh**, **ʾÉl Shadday
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name ʾAvřāhām steht dort 175-mal, davon 133-mal in der *Genesis*.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אַבְרָם. ʾAvřām ist dort mit „erhabener Vater“ wiedergegeben. Bei ʾAvřāhām sieht das Lexikon in *Genesis* 17:5 ein Wortspiel mit *hămōn* und nennt mehrere Erklärungen, ohne eine davon als sicher festzuhalten.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 73-mal.
 
 ## Source
 
 85 · אַבְרָהָם
+G11 · Ἀβραάμ

@@ -23,6 +23,6 @@ The first fruits are the first produce of a harvest. [[Asia]] is the province of
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G1866 · Ἐπαίνετος
 
 This name comes to us only from the Greek of the New Testament: Ἐπαίνετος.

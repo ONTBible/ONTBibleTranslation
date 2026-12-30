@@ -25,6 +25,6 @@ Er steht mitten in einer Gruppe von fünf Männern, zwischen [[Flegon|Flegōn]] 
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2060 · Ἑρμῆς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἑρμῆς.

@@ -67,4 +67,7 @@ Die alten Meister haben daraus ein einziges Volk mit sieben Namen gemacht, und d
 
 7496 + 7497 b · רְפָאִים
 
+Nature : mot
+Thème : Temple et offrande
+
 Die Wörterbücher geben diesem Wort zwei Nummern, je nachdem, was es bezeichnet. 7496: die Schatten der Toten, achtmal (*Psalmen* 88:11 (88:10); *Jesaja* 14:9, 26:14 und 26:19; *Sprichwörter* 2:18, 9:18 und 21:16; *Ijob* 26:5). 7497 b: das alte Volk, neunzehnmal (*Genesis* 14:5 und 15:20, dann vor allem *Deuteronomium*, *Josua*, *Samuel* und *Chronik*).

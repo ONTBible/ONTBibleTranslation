@@ -27,6 +27,12 @@ Then a writing reaches him — ==a writing from [[ʾÉliyyāhū]] the **nāvīʾ
 
 No fire is made for him, as one had been made for his fathers. ==He departs without being missed== — *bə-loʾ ḥèmdāh* (בְּלֹא חֶמְדָּה). *2 Chronicles* 21:20 buries him in the city of [[Dawid|Dāwid]], but not in the tombs of the kings; *2 Kings* 8:24 says that he was buried “*with his fathers, in the city of [[Dawid|Dāwid]]*”. Both accounts are kept.
 
+## In Greek
+
+*ee-oh-RAHM* — the stress is on *RAHM*.
+
+*Matthew* 1:8 calls him (*Iōram* / Ἰωράμ). Hebrew has two forms of this name, a short one, (*Yōřām* / יוֹרָם), and a long one, (*Yəhōřām* / יְהוֹרָם). Since Greek does not write an *h* in the middle of a word, *Iōram* can stand for either one. The *y* at the start becomes an *i*. The rest passes almost as it is, and Greek does not add an ending.
+
 ## See also
 
 His house: [[Yehoshafat|Yəhōshāfāt]] his father, [[ʿAtalyah|ʿĂthalyāh]] his wife, [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] his son. The one who writes to him: [[ʾÉliyyāhū]].
@@ -45,6 +51,7 @@ Two other people bear it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The two forms of the name appear in it forty-nine times for all who bear them, and twenty times for this king: *Yəhōřām* fifteen times, *Yōřām* five times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יְהוֹרָם: “**YHWH** is exalted”.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jehoram), 2nd ed., 2007, in the article “Jehoram”, on the other Yōřām: the dates of the two reigns do not agree from one verse to another, and it is supposed that this king first reigned together with his father.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Formes
 
@@ -53,6 +60,7 @@ Yehoram
 ## Source
 
 — · יְהוֹרָם
+G2496 · Ἰωράμ
 
 Several people bear this name; the number 3088 belongs to all of them.
 

@@ -65,8 +65,11 @@
 
 ## Formes
 
-תֵּבֵל · וְתֵבֵל · בְּתֵבֵל · וּמִתֵּבֵל
+tevel · we-tevel · be-tevel · u-mi-tevel
 
 ## Source
 
 8398 · תֵּבֵל
+
+Nature : mot
+Thème : terre et ciel

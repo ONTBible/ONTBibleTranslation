@@ -24,6 +24,6 @@ Being the friend of a prisoner could be dangerous. Yet Onēsiforos comes to [[Ro
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3683 · Ὀνησίφορος
 
 This name comes to us only from the Greek of the New Testament: Ὀνησίφορος.

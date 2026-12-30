@@ -28,6 +28,14 @@ Pèlèg lives two hundred and thirty-nine years, about half as long as his fathe
 
 ==The house that will receive the promise descends from the man called “division”.==
 
+## In Greek
+
+*FAH-layk* — the stress is on *FAH*.
+
+*Luke* calls him (*Falek* / Φάλεκ). At both ends of the name, the consonant has changed: the *p* has become *f*, and the *g* has become *k*. The first *è* has become *a*.
+
+In Hebrew, you could hear the dividing of the earth in the name. In Greek, *Falek* is only a name in a list.
+
 ## See also
 
 His house: [[ʿÉvèř]] his father, [[Yoqtān]] his brother, [[Reʿu|Řəʿū]] his son.
@@ -41,7 +49,9 @@ The scattering: [[Bāvèl]].
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 220: the Akkadian *palgu*, the different readings of the division, and the idea of a land of canals.
 - [*Book of Jubilees*, chapter 8](https://www.pseudepigrapha.com/jubilees/8.htm), English translation by R. H. Charles: Pèlèg is born when the sons of [[Noaḥ]] divide the earth among themselves.
 - [Flavius Josephus, *Antiquities of the Jews*, I, 6](https://www.gutenberg.org/ebooks/2848), first century, in the English translation by William Whiston: “*he was born at the dispersion of the nations*”.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 6389 · פֶּלֶג
+G5317 · Φάλεκ

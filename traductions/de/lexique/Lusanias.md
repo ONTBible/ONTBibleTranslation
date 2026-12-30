@@ -24,6 +24,6 @@ Lusanias ist der dritte. Er regiert die [[Abilene|Abilēnē]] (*Lukas* 3:1), ein
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3078 · Λυσανίας
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Λυσανίας.

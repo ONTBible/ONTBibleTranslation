@@ -4,7 +4,7 @@
 
 *ssün-TÜ-chä* — betont wird *TÜ*.
 
-- *ss* (geschrieben *s*): immer scharf, wie in „Wasser“, und auch am Wortende zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 - *ü*: wie in „grün“.
 - *ch* (geschrieben *kh*): immer wie in „Bach“, auch nach *e* und *i*: Die Luft reibt hinten am Gaumen.
 
@@ -25,6 +25,6 @@ Er sagt auch, warum sie wichtig sind: „*Sie haben mit mir für die Botschaft g
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4941 · Συντύχη
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Συντύχη.

@@ -46,6 +46,14 @@
 
 *マタイ福音書* 1:12-13と*ルカ福音書* 3:27は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の血筋の中に彼を残しています。
 
+## ギリシア語で
+
+*zo-ro-ba-BEL* — *BEL*を強く発音します。
+
+ギリシア語は、(*Zəřubbāvèl* / זְרֻבָּבֶל)（ゼ˘ルッバーヴェㇽ゚）を(*Zorobabel* / Ζοροβαβέλ)と書きます。初めの二つの母音は*o*になり、*v*は*b*になります。終わりには何も足されていません。
+
+ヘブライ語では、この名の中に[[Bavel|Bāvèl]]（バーヴェㇽ゚）が聞こえます。ところが*マタイ福音書* 1:12は、その場所を*Babulōn*と呼びます。同じ節の中で、人の名と町の名は、もうぴったりとはひびき合いません。
+
 ## あわせて読む
 
 彼に語りかける人：[[Ḥaggai|Ḥaggay]]（ʿハッガィ）、[[Zekharyah-le-naviʾ|Zəkhařyāh]]（ゼ˘ッハㇽヤー）。彼を行かせる人：[[Kōřèsh]]（コーレㇱ）、[[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]（ダーレ˘ヤーウェㇱ）。
@@ -59,7 +67,9 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は21回現れます。*ハガイ書*に7回、*エズラ記*に5回、*ゼカリヤ書*に4回、*ネヘミヤ記*に3回、*歴代誌上*に2回です。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、זְרֻבָּבֶלの項。おそらくバビロニア語の*Zēr-Bābili*、「*バビロンの種*」で、碑文によく出てくる名です。
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、פֶּחָהの項。総督という肩書きは、アッカド語の*paḫātu*から来ています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 2216 · זְרֻבָּבֶל
+G2216 · Ζοροβαβέλ

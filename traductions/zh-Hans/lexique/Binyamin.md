@@ -36,6 +36,12 @@
 
 后来另一个 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）和那位王同名，也说自己出自同一个支派：[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒），“*属 Binyāmin（比恩雅¯米恩）支派*”（*罗马书* 11:1；*腓立比书* 3:5）。
 
+## 在希腊文里
+
+*bê-ni-a-MIN*——重音在 *MIN*。
+
+新约写作（*Beniamin* / Βενιαμίν）。（*Binyāmīn* / בִּנְיָמִין）（比恩雅¯米¯恩）的第一个 *i* 变成 *e*，*y* 变成 *i*。词尾什么也没有加。这个名字每次指的都是那个支派，在 *使徒行传*、在 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）的信和 *启示录* 里都是这样。从希腊文里，再也听不出 *yāmīn*（雅¯米¯恩），“右边”。
+
 ## 另见
 
 支派的名字来自这个人：[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩），还有他的母亲 [[Řāḥél]]（喇¯黑勒）。
@@ -50,9 +56,11 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 בִּנְיָמִין 条：“右手的儿子”；见 אִטֵּר 条：“关住的，绑住的”。
 - [七十士译本，Brenton 版希腊文本](https://ebible.org/grcbrent/JDG03.htm)，士师记 3:15 和 20:16：*amfoterodexios*，“两只手都灵巧”。
 - [*Encyclopaedia Judaica*，“Benjamin”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin)：这个支派分到的地，是 ʾÈfřayim（艾夫喇易姆）、Dān（达¯恩）和 Yəhūdāh（耶胡¯达¯°）之间窄窄的一带丘陵。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 4 次。
 
 ## Source
 
 1144 · בִּנְיָמִין
+G958 · Βενιαμίν
 
 词典在这个编号之下列出这个名字的三种用法。最常见的，超过一百三十次，是指支派和它的领地；二十次左右，指那个人；有时候，指 Yəřūshālayim 的 Binyāmin 门。

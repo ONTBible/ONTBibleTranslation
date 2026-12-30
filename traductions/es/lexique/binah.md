@@ -63,3 +63,6 @@ La ONT reconoce este gesto desde la primera página del *Génesis*, antes de que
 ## Source
 
 998 · בִּינָה
+
+Nature : mot
+Thème : pensée et désir

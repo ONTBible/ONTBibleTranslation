@@ -17,6 +17,14 @@ Mattān is the son of [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]] and the fath
 
 Luke's list gives [[Yosef-epoux-de-Miryam|Yōséf]] another grandfather, [[Mattat-pere-de-ʿEli|Matthat]] (*Luke* 3:24). The two names are alike, and people have wondered whether this was the same man. But their fathers are different: [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]] for one, [[Lewi-fils-de-Malki|Léwī]] for the other. The text does not allow us to decide.
 
+## In Greek
+
+*maht-THAHN* — the stress is on *THAHN*.
+
+In the list in *Matthew*, he is called (*Matthan* / Ματθάν). Where the Hebrew doubles the *t*, the Greek writes *t* and then *th*. It keeps the *n* at the end and adds no ending.
+
+So the Greek reader hears the name, but no longer the “gift” that it says in Hebrew.
+
 ## See also
 
 House: [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]], the father.
@@ -37,5 +45,6 @@ Two other people bear it.
 ## Source
 
 — · מַתָּן
+G3157 · Ματθάν
 
-The New Testament is in Greek and writes this name only this way: Ματθάν. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

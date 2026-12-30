@@ -67,6 +67,14 @@ En 1993 se encontraron en Tél [[Dan|Dān]], al septentrión del país, los troz
 
 La piedra es del siglo IX o del siglo VIII antes de nuestra era. Algunos estudiosos han propuesto leer esas letras de otra manera; la mayoría reconoce en ellas su nombre. La palabra que se lee allí es la de *2 Samuel* 7 — ==la casa==.
 
+## En griego
+
+*dau-ID* — el acento va en *ID*.
+
+El Nuevo Testamento lo llama (*Dauid* / Δαυίδ). Allí donde (*Dāwid* / דָּוִד) lleva una *w*, el griego escribe una *u*. No añade ninguna terminación.
+
+«Hijo de Dāwid» se dice, pues, *huiou Dauid* en *Mateo* 1:1. El nombre no se mueve; es la palabra «hijo» la que cambia de forma.
+
 ## Ver también
 
 Su casa: [[Yishai|Yishay]], su padre; [[ʿŌvéd]] y [[Rut|Řūth]] antes que él; [[Mīkhal]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], [[ʾAvshālōm]], [[ʾĂdoniyyāh]], [[Shelomoh|Shəlomoh]].
@@ -87,3 +95,4 @@ Lo que él es: **řoʿèh**, **mèlèkh**. Los que cantan con él: [[ʾAsaf-fils
 ## Source
 
 1732 · דָּוִד
+G1138 · Δαυίδ

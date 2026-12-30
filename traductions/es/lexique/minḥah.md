@@ -45,3 +45,6 @@ El gesto antiguo sigue ahí. Uno se presenta ante alguien más grande, y trae al
 ## Source
 
 4503 · מִנְחָה
+
+Nature : mot
+Thème : Temple et offrande

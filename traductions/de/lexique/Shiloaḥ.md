@@ -42,6 +42,14 @@ Mit [[Shiloh]], dem Heiligtum von [[ʾÈfřayim]], in dem der Mishkān stand: ==
 
 *Nehemia* 3:15 nennt ein „Becken des *Shèlaḥ*“, nahe beim Garten des Königs. Es ist sehr wahrscheinlich derselbe Ort, aber die Vokale sind andere, und die Wörterbücher zählen ihn für sich. Und dieser *Shèlaḥ* ist nicht [[Shèlaḥ]], der Sohn von [[ʾAřpakhshad]], der doch mit denselben Buchstaben und denselben Vokalen geschrieben wird.
 
+## Auf Griechisch
+
+*ssi-lo-AM* — betont wird *AM*.
+
+Das Griechische schreibt (*Silōam* / Σιλωάμ). Es hat weder das *sh* noch das *ḥ*: Das erste ist zu einem *s* geworden, das zweite ist nicht mehr da. Am Ende steht ein *m*, das das Hebräische nicht hat.
+
+Das Wort „senden“, das man im Hebräischen hört, ist verloren. Darum muss *Johannes* 9:7 den Namen übersetzen: (*Apestalmenos* / Ἀπεσταλμένος), „Gesandter“.
+
 ## Siehe auch
 
 Die Stadt: [[Yerushalayim|Yəřūshālayim]]. Der König, der grub: [[Ḥizqiyyāhū]]. Der Fluss des Gartens, dessen **shém** die Quelle trägt: [[Gīḥōn]].
@@ -58,3 +66,4 @@ Das andere Wasser der Stadt, an dem man auf Heilung wartet: [[Beit-Ḥesda|Béth
 ## Source
 
 7975 b · שִׁלֹחַ
+G4611 · Σιλωάμ

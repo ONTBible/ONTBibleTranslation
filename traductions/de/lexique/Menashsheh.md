@@ -39,6 +39,14 @@ Aus diesem Stamm kommen ==die Töchter von [[Tselofḥad|Tsəlofḥād]]==, aus 
 
 Die *Təhillīm* legen den Stamm **ʾĔlohīm** in den Mund: „*mir gehört der [[Gilʿad|Gilʿād]], mir gehört Mənashshèh*“ (*Psalmen* 60:9 (60:7)). Und *Yəshaʿyāhū* zeigt die beiden Brüder gegeneinander: „*Mənashshèh gegen [[ʾEfrayim|ʾÈfřayim]], und [[ʾEfrayim|ʾÈfřayim]] gegen Mənashshèh; zusammen sind sie gegen [[Yehudah|Yəhūdāh]]*“ (*Jesaja* 9:20 (9:21)). Bei der Aufteilung in *Yəḥèzqéʾl* bekommt jeder Stamm einen Streifen von Osten nach Westen, und Mənashshèh ==einen einzigen== (*Ezechiel* 48:4).
 
+## Auf Griechisch
+
+*ma-nass-SSÄSS* — betont wird *SSÄSS*.
+
+Die *Offenbarung* nennt den Stamm (*Manassēs* / Μανασσῆς). Das Griechische hat den Laut *sh* nicht: Das doppelte *sh* des Hebräischen wird zu einem doppelten *s*. Eine Endung *-ēs* ersetzt das Ende des Namens, und sie wird gebeugt: „aus dem Stamm von *Manassē*“.
+
+„Der vergessen lässt“, das im Hebräischen anklingt, hört man darin nicht mehr.
+
 ## Siehe auch
 
 Der, aus dem er hervorgeht: [[Menashsheh-fils-de-Yosef|Mənashshèh, Sohn von Yōséf]]. Derselbe **shém**, getragen von einem König von [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, Sohn von Ḥizqiyyāhū]].
@@ -55,9 +63,11 @@ Die Lehrer des Talmud haben diesen Buchstaben erklärt. Der Mann war sehr wohl d
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort מנשׁה. Der Name wird dort nach *Genesis* 41:51 mit dem Verb *nāshāh*, vergessen, verbunden; die Stellen sind aufgeteilt auf den Mann, den Stamm im Westen, den im Osten und den König.
 - [Babylonischer Talmud, *Bava Batra* 109b](https://www.sefaria.org/Bava_Batra.109b): der Enkel von Moshèh, der Mənashshèh zugeordnet wird, weil er wie dieser gehandelt hat.
 - [Raschi, *Kommentar zum Buch der Richter*, 18:30](https://www.sefaria.org/Rashi_on_Judges.18.30), elftes Jahrhundert: der Buchstabe, der aus Achtung vor Moshèh hinzugefügt wurde, und schwebend, um es zu sagen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 4519 · מְנַשֶּׁה
+G3128 · Μανασσῆς
 
 Diese Nummer folgt dem Namen, nicht der Person. Von den hundertsechsundvierzig Stellen meinen fast zwei Drittel den Stamm und sein Land; der Sohn von Yōséf und der König haben jeweils etwa ein Sechstel. Die Nummer geht also an den Stamm.

@@ -24,6 +24,6 @@ La nombran junto con [[Trufosa|Trufōsa]], cuyo nombre viene de la misma palabra
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5170 · Τρύφαινα
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Τρύφαινα.

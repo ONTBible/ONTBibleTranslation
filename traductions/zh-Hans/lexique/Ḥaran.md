@@ -38,6 +38,12 @@
 
 后来，这座城又出现在**nəvīʾīm**（讷维¯以¯姆）的书和 *列王纪* 里。[[ʾAssur|ʾAshshūř]]（阿什舒¯尔）的一个王夸口说，他的先人把它毁了（*列王纪下* 19:12）。它的商人又在 [[Tsor|Tsoř]]（措尔）做买卖（*以西结书* 27:23）：这个路口一直没有闲着。
 
+## 在希腊文里
+
+*khar-RAN*——重音在 *RAN*。
+
+*使徒行传* 7:2 和 7:4 写作（*Kharran* / Χαρράν）。希腊文没有 *ḥ*：在这里，它用 *kh* 来写。它还写了两个 *r*，希伯来文却只看得见一个；阿卡德语的 *ḫarrānu*，“路”，就有两个。名字没有接上希腊文的词尾。
+
 ## 另见
 
 在那里停下的人：[[Tèřaḥ]]（帖喇合），死在那里；[[ʾAvřām]]（阿弗喇¯姆）、[[Sarai|Sāřay]]（萨¯喇伊）和 [[Lōt]]（罗¯特），又从那里动身。
@@ -51,7 +57,9 @@
 - [“Haran”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haran)：路口，早在马里时代就有的 Sin 神庙，还有希伯来文写法不同的那两个名字。
 - [“Harran”，*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Harran)，第 11 版，1911 年：几条路的交汇处，和几位王重修过的神庙。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 238 页：Ḥāřān（海¯喇¯恩）和吾珥，Sin 的两座大城。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 2771 a · חָרָן
+G5488 · Χαρράν

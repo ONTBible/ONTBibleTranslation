@@ -25,6 +25,6 @@ Diese letzten Worte lassen an eine kleine Gruppe denken, die sich irgendwo in [[
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G799 · Ἀσύγκριτος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀσύγκριτος.

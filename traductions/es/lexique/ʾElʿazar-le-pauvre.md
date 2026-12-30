@@ -26,6 +26,12 @@ Desde el **Shəʾōl** — el griego dice *hadēs*, la palabra con la que la Sep
 
 ==De todos los personajes que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] inventa en sus parábolas, solo él lleva un nombre.== También se nombra a [[ʾAvraham|ʾAvřāhām]], pero los oyentes ya lo conocían. El rico no lo tiene: el texto lo llama solo *plousios*, el rico. El pobre tiene el suyo, y es ese — ==**ʾÉl** ha socorrido==. No dice una palabra en todo el relato. El relato no comenta su nombre: lo da, y solo se lo da a él.
 
+## En griego
+
+*LA-za-ros* — el acento va en *LA*.
+
+*Lucas* lo llama (*Lazaros* / Λάζαρος). El comienzo del nombre, *ʾÈ-*, ya no está. La *ʿ* tampoco: el griego no tiene letra para ella. El final *-os* es griego, y cambia según la frase: *Lazaros* está echado junto al portón, pero el rico ve a *Lazaron* desde lejos (*Lucas* 16:20 y 16:23).
+
 ## Ver también
 
 El mismo **shém**: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, hijo de ʾAhăřon]], el **kohén**; [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], a quien [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] llama fuera de la tumba — otro distinto de él, y que no es un personaje de relato; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, el exorcista]].
@@ -55,5 +61,6 @@ Otras nueve personas lo llevan.
 ## Source
 
 — · אֶלְעָזָר
+G2976 · Λάζαρος
 
 El nombre solo nos llega del griego de *Lucas*, Λάζαρος. El hebreo del nombre es el del hijo de ʾAhăřon, 499.

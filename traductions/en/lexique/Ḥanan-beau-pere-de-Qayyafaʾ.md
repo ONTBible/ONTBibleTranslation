@@ -23,6 +23,12 @@ There is only one **kohén gādōl** at a time, the first of those who serve in 
 
 Later, two disciples of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] are arrested in their turn. Ḥānān presides, with his family. They are asked in whose name they healed a man (*Acts of the Apostles* 4:6-7).
 
+## In Greek
+
+*HAHN-nahs* — the stress is on *HAHN*.
+
+The New Testament calls him (*Hannas* / Ἅννας). Greek does not have the *ḥ* of the Hebrew: it keeps only a breath, *h*, at the beginning. *Annas* is also found, without this breath. The *n* in the middle is doubled. The one at the end is no longer there: the name ends in *-as*, and this ending changes with the sentence. *John* 18:13 writes *Hannan*, *John* 18:24 *Hannas*.
+
 ## The same name
 
 Nine other people bear it.
@@ -46,5 +52,6 @@ Nine other people bear it.
 ## Source
 
 — · חָנָן
+G452 · Ἅννας
 
-The New Testament is in Greek and writes this name only this way: Ἄννας. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

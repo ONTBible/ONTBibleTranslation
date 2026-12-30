@@ -53,3 +53,6 @@ En español, *dominar* se dice de un país, de un caballo y de uno mismo: *se do
 ## Source
 
 4910 · מָשַׁל
+
+Nature : verbe
+Thème : royauté et guerre

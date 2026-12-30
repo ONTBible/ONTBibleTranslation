@@ -30,6 +30,16 @@ Die Oberhäupter der **kohănīm** drängen die Menge, ihn zu verlangen. [[Pilat
 
 Bař-ʾAbbāʾ spricht in diesen Erzählungen nie. Man sieht ihn nicht einmal aus dem Gefängnis kommen. Kein Buch sagt, was aus ihm geworden ist.
 
+## Auf Griechisch
+
+*ba-rab-BASS* — betont wird *BASS*.
+
+*i-ä-SSUSS* — betont wird *SSUSS*.
+
+Das Griechische verschmilzt die beiden Wörter: (*Barabbas* / Βαραββᾶς). Das *ʾ* von *ʾabbāʾ* wird nicht mehr geschrieben, und man sieht nicht mehr, wo „Sohn“ aufhört und wo „Vater“ anfängt. Das *-s* am Schluss ist eine Endung: In *Barabban* wird es zu *-n*.
+
+In *Matthäus* 27:16-17 geben ihm einige Handschriften davor noch einen anderen Namen: (*Iēsous* / Ἰησοῦς), denselben wie den von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+
 ## Woher wir das wissen
 
 - ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/).
@@ -38,5 +48,9 @@ Bař-ʾAbbāʾ spricht in diesen Erzählungen nie. Man sieht ihn nicht einmal au
 ## Source
 
 — · בַּר־אַבָּא
+G912 · Βαραββᾶς
+G2424 · Ἰησοῦς
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Βαραββᾶς. Die hebräischen Buchstaben hier schreiben den aramäischen Namen, der dahintersteht.
+Langue : araméen
+
+Die hebräischen Buchstaben hier schreiben den aramäischen Namen, der dahintersteht.

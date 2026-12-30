@@ -52,6 +52,6 @@ Brother: [[Kefaʾ|Kéfāʾ]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G406 · Ἀνδρέας
 
 This name comes to us only from the Greek of the New Testament: Ἀνδρέας.

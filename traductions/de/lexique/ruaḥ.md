@@ -70,3 +70,6 @@ ruaḥ · ruḥot · ruḥi
 ## Source
 
 7307 · רוּחַ
+
+Nature : mot
+Thème : Temple et offrande

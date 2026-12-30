@@ -28,6 +28,12 @@ Zwei seiner Gedichte beginnt [[Bilʿam|Bilʿām]] damit, dass er sich selbst vor
 
 Viel später fordert das Buch *Micha* das Volk auf, sich daran zu erinnern, was er [[Balaq|Bālāq]] geantwortet hatte (*Micha* 6:5). In *2. Petrus* wird er als ein Mann angeführt, der unrecht verdientes Geld geliebt hat (*2. Petrus* 2:15).
 
+## Auf Griechisch
+
+*bo-SSOR* — betont wird *SSOR*.
+
+Das Neue Testament nennt ihn (*Bosor* / Βοσόρ), nur ein einziges Mal, in *2. Petrus* 2:15. Anfang und Ende von (*Bəʿōř* / בְּעוֹר) erkennt man wieder: *b*, *o*, *r*. In der Mitte, wo das Hebräische ein *ʿ* schreibt, hat das Griechische ein *s*. Der Vers erklärt diesen Buchstaben nicht.
+
 ## Siehe auch
 
 Der Sohn: [[Bilʿam|Bilʿām]].
@@ -43,9 +49,11 @@ Eine weitere Person trägt ihn.
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort achtmal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort בְּעוֹר.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 — · בְּעוֹר
+G1007 · Βοσόρ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1160 gehört ihnen allen.

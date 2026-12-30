@@ -57,3 +57,6 @@ Und es kann „jede“ heißen, sogar bei Dingen. In der Wüste verbindet man di
 ## Source
 
 802 · אִשָּׁה
+
+Nature : mot
+Thème : famille

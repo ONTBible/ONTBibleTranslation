@@ -70,3 +70,6 @@ bein · beini · beinkha · u-veinekha · u-veineikhem · u-veineikha · bein ha
 ## Source
 
 996 · בֵּין
+
+Nature : mot
+Thème : petits mots

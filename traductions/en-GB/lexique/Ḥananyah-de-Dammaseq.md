@@ -22,7 +22,15 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] has been blind for three days. Ḥănanyāh enters the house, lays his hands on him and calls him “[[Shaʾul-de-Tarsos|Shāʾūl]]*, brother*” (*Acts of the Apostles* 9:17). Something like scales falls from the eyes of [[Shaʾul-de-Tarsos|Shāʾūl]]. He sees, gets up and receives the **təvīlāh**, the immersion.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] will later tell of this visit before the crowd of [[Yerushalayim|Yəřūshālayim]]. He presents Ḥănanyāh as a man faithful to the *tōřāh*, of whom all the [[Yehudah|Yəhūdīm]] of [[Dammeseq|Dammèsèq]] spoke well (*Acts of the Apostles* 22:12).
+[[Shaʾul-de-Tarsos|Shāʾūl]] will later tell of this visit before the crowd of [[Yerushalayim|Yəřūshālayim]]. He presents Ḥănanyāh as a man faithful to the *tōřāh*, of whom all the [[Ioudaioi|Yəhūdīm]] of [[Dammeseq|Dammèsèq]] spoke well (*Acts of the Apostles* 22:12).
+
+## In Greek
+
+*hah-nah-NEE-ahs* — the stress is on *NEE*.
+
+*Acts of the Apostles* calls him (*Hananias* / Ἁνανίας). Greek does not have the *ḥ* of the Hebrew: it keeps only a breath, *h*, at the beginning. *Ananias* is also found, without this breath. The ending *-yāh* has become *-ias*, and it changes with the sentence. In the vision, he is called by his name: *Hanania* (*Acts of the Apostles* 9:10). This is the form for speaking to someone.
+
+*Yāh*, the short form of **YHWH**, can no longer be heard.
 
 ## The same name
 
@@ -53,5 +61,6 @@ Fifteen other people bear it.
 ## Source
 
 — · חֲנַנְיָה
+G367 · Ἁνανίας
 
-The New Testament is in Greek and writes this name only this way: Ἀνανίας. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

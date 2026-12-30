@@ -56,3 +56,6 @@ Am Ufer des Meeres hat das Volk Angst und sagt es unverblümt: „*lass uns, wir
 ## Source
 
 5647 · עָבַד
+
+Nature : verbe
+Thème : métiers et commerce

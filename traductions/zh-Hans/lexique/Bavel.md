@@ -26,6 +26,14 @@
 
 **nəvīʾīm**（讷维¯以¯姆）于是宣告什么要起来攻击它：[[Madai|Māday]]（玛¯达伊；以赛亚书 13:17），然后是 [[ʾĂřāřāt]]（阿˘喇¯喇¯特）和 [[ʾAshkenaz|ʾAshkənaz]]（阿什柯纳兹；耶利米书 51:27）。耶利米书又用上了那座塔的古老形象：“*即使 Bāvèl（巴¯苇勒）升到* **shāmayim**（沙¯玛易姆） […]，*从我这里也必有毁灭者来到它那里*”（51:53）。
 
+## 在希腊文里
+
+*ba-bü-LON*——重音在 *LON*。
+
+希腊文写作（*Babulōn* / Βαβυλών）。两个 *b* 写的是同一个希伯来字母；在（*Bāvèl* / בָּבֶל）（巴¯苇勒）里，这个字母先读 *b*，后读 *v*。词尾 *-ōn* 是希伯来文没有的。有了它，这个名字就能随着句子变化：*Babulōnos*，“巴比伦的”（*马太福音* 1:11）。
+
+中文的“巴比伦”也接近这个形式：最后那个“伦”字，在希伯来文里找不到对应的音。从这样的名字里，再也听不出 *bālal*，“搅乱”。
+
 ## 另见
 
 建立它的人：[[Nimřod]]（尼姆啰德），在 [[Shinʿāř]]（席恩亚¯尔）——同时还有 [[ʾÈřèkh]]（艾咧赫）和 [[ʾAkkad]]（阿克卡德）。
@@ -40,7 +48,9 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 *Bāvèl*（巴¯苇勒）和 *bālal* 两条，“混合，混淆”。
 - [*Babel*，收入 *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Babel)，第 11 版，1911 年，第 3 卷，第 91 页：“神的门”，神是单数，并谈到和 *bālal* 的文字游戏。
 - [*Babylon, City of*，收入 *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/babylon-city)。这一条说明，*Bāb-ili* 大概已经是对一个更古老的名字的重新解读。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 12 次。
 
 ## Source
 
 894 · בָּבֶל
+G897 · Βαβυλών

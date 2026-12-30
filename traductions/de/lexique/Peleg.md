@@ -28,6 +28,14 @@ Pèlèg lebt zweihundertneununddreißig Jahre, ungefähr halb so lange wie sein 
 
 ==Das Haus, das die Verheißung empfangen wird, stammt von dem Mann ab, der „Teilung“ heißt.==
 
+## Auf Griechisch
+
+*FA-lék* — betont wird *FA*.
+
+*Lukas* nennt ihn (*Falek* / Φάλεκ). An beiden Enden des Namens hat sich der Konsonant geändert: Das *p* ist zu *f* geworden, und das *g* zu *k*. Das erste *è* ist zu *a* geworden.
+
+Das Hebräische ließ in dem Namen die Teilung der Erde hören. Im Griechischen ist *Falek* nur noch ein Name in einer Liste.
+
 ## Siehe auch
 
 Das Haus: [[ʿÉvèř]], der Vater, [[Yoqtān]], der Bruder, [[Reʿu|Řəʿū]], der Sohn.
@@ -41,7 +49,9 @@ Die Zerstreuung: [[Bāvèl]].
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, S. 220: das akkadische *palgu*, die verschiedenen Deutungen der Teilung und der Gedanke an ein Land der Kanäle.
 - [*Buch der Jubiläen*, Kapitel 8](https://www.pseudepigrapha.com/jubilees/8.htm), englische Übersetzung von R. H. Charles: Pèlèg wird geboren, als die Söhne von [[Noaḥ]] die Erde unter sich aufteilen.
 - [Flavius Josephus, *Jüdische Altertümer*, I, 6](https://www.gutenberg.org/ebooks/2848), erstes Jahrhundert, in der englischen Übersetzung von William Whiston: „*er wurde bei der Zerstreuung der Völker geboren*“.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 6389 · פֶּלֶג
+G5317 · Φάλεκ

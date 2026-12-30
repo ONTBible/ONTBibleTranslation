@@ -6,7 +6,7 @@
 
 - *r*: mit der Zungenspitze gerollt, „rrr“, wie im Spanischen, Italienischen oder Arabischen.
 - *u*: wie in „gut“.
-- *ss* (geschrieben *s*): immer scharf, wie in „Wasser“, und auch am Wortende zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 
 ## Der **Shém**
 
@@ -30,6 +30,6 @@ Der **ʾīsh**: [[Felix|Fēlix]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G1409 · Δρούσιλλα
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Δρούσιλλα.

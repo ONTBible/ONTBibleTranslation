@@ -37,6 +37,12 @@ Lōt（罗¯特）举目观看。整个 [[Yařdén]]（雅尔代恩）平原都�
 
 他最后住在一个山洞里，和两个女儿在一起。她们以为地上再没有男人了，就把他灌醉，从他得了两个儿子：[[Moʾav|Mōʾāv]]（摩¯阿¯弗）和 [[Ben-ʿAmmi|Bèn-ʿAmmī]]（别恩-亚姆米¯；*创世记* 19:30-38）。有两个民族要从他们而出。**YHWH** 后来不许 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）碰他们的土地，因为他已经把那地给了“*Lōt（罗¯特）的子孙*”（*申命记* 2:9 和 2:19）。
 
+## 在希腊文里
+
+*LOT*——只有一个音节。
+
+新约叫他（*Lōt* / Λώτ）（罗¯特）。（*Lōt* / לוֹט）（罗¯特）的每一个音，希腊文都有字母来写，末尾也什么都没有加。所以这个名字从来不变，就是在“*Lōt（罗¯特）的妻子*”（*路加福音* 17:32）这句话里，也还是这个样子。但是动词 *lūt*，“裹住”，已经听不出来了。
+
 ## 另见
 
 家人：父亲 [[Hāřān]]（哈¯喇¯恩），父亲的兄弟 [[ʾAvřāhām]]（阿弗喇¯哈¯姆），姐妹 [[Milkāh]]（米勒卡¯°）和 [[Yiskāh]]（易斯卡¯°），儿子 [[Moʾav|Mōʾāv]]（摩¯阿¯弗）。
@@ -49,7 +55,9 @@ Lōt（罗¯特）举目观看。整个 [[Yařdén]]（雅尔代恩）平原都�
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 לוט 和 לוֹט 两条：裹住，盖布，这个人。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 236 页：一个来源不明的名字；第 307 页：城门，碰面和办事的地方。
 - [“Lot”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lot)：一步一步跟着故事走，以及“Lōt（罗¯特）的子孙”，[[Moʾav|Mōʾāv]]（摩¯阿¯弗）和 ʿAmmōn（亚姆摩¯恩）。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 4 次。
 
 ## Source
 
 3876 · לוֹט
+G3091 · Λώτ

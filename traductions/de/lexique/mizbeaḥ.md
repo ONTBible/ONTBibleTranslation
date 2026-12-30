@@ -53,3 +53,6 @@ Der Tisch ist gedeckt, und niemand hat Hunger. Wozu dann das Ganze? Die Gabe hei
 ## Source
 
 4196 · מִזְבֵּחַ
+
+Nature : mot
+Thème : Temple et offrande

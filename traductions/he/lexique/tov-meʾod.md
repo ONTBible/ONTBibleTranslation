@@ -56,8 +56,11 @@
 
 ## Formes
 
-טוֹב מְאֹד
+tōv məʾod
 
 ## Source
 
 2896 a + 3966 · טוֹב מְאֹד
+
+Nature : mot
+Thème : taille et qualité

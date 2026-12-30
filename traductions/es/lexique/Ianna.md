@@ -27,6 +27,6 @@ Su hijo: [[Malki-fils-d-Ianna|Malkī]].
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2388 · Ἰανναί
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἰαννά.

@@ -10,13 +10,19 @@
 
 ## El **Shém**
 
-(*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakeim* / Ἐλιακείμ). Es un nombre hebreo, escrito a la griega. Significa «**ʾÉl** levantará»: Dios volverá a poner en pie.
+(*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakim* / Ἐλιακίμ). Es un nombre hebreo, escrito a la griega. Significa «**ʾÉl** levantará»: Dios volverá a poner en pie.
 
 ## El nieto de Zəřubbāvèl
 
 Un solo versículo contiene tres generaciones: [[Zerubbavel|Zəřubbāvèl]], luego [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], luego ʾÈlyāqīm, que engendra a su vez a [[Azor|Azōr]] (*Mateo* 1:13).
 
 Su abuelo era gobernador de [[Yehudah|Yəhūdāh]] bajo los reyes de [[Paras|Pāřas]]. De él no se conoce ni el cargo, ni la ciudad, ni la época exacta. Un [[ʾElyaqim|ʾÈlyāqīm]] mucho más conocido tenía a su cargo el palacio en tiempos del **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+
+## En griego
+
+*e-li-a-KIM* — el acento va en *KIM*.
+
+*Mateo* 1:13 lo escribe dos veces seguidas: (*Eliakim* / Ἐλιακίμ). Se encuentra también la grafía *Eliakeim*. El griego no tiene la *q* del hebreo: pone una *k*. La *y* se vuelve la vocal *i*. El nombre no recibe terminación griega: sigue igual cuando es engendrado y cuando engendra a su vez.
 
 ## Ver también
 
@@ -41,5 +47,6 @@ Otras tres personas lo llevan.
 ## Source
 
 — · אֶלְיָקִים
+G1662 · Ἐλιακίμ
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἐλιακείμ. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

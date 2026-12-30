@@ -57,3 +57,6 @@ kohănīm（科哈˘尼¯姆）要==看守==自己的职分，要==侍奉==（�
 ## Source
 
 3548 · כֹּהֵן
+
+Nature : mot
+Thème : Temple et offrande

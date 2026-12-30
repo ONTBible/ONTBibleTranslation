@@ -8,7 +8,7 @@ Bei ihm zu Hause liegt jemand und wird sterben. *Lukas* 7:2 sagt, dass es ein Kn
 
 ## Zwei Arten zu erzählen
 
-Bei *Matthäus* kommt der Zenturio selbst zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und spricht mit ihm. Bei *Lukas* begegnet er ihm nie. Er schickt zuerst Älteste der [[Yehudah|Yəhūdīm]]. Sie setzen sich für ihn ein: „*Er verdient, dass du das für ihn tust, denn er liebt unser Volk*“ (*Lukas* 7:4-5). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] macht sich auf den Weg. Als er ganz nahe beim Haus ist, schickt der Zenturio Freunde, um ihn aufzuhalten.
+Bei *Matthäus* kommt der Zenturio selbst zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und spricht mit ihm. Bei *Lukas* begegnet er ihm nie. Er schickt zuerst Älteste der [[Ioudaioi|Yəhūdīm]]. Sie setzen sich für ihn ein: „*Er verdient, dass du das für ihn tust, denn er liebt unser Volk*“ (*Lukas* 7:4-5). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] macht sich auf den Weg. Als er ganz nahe beim Haus ist, schickt der Zenturio Freunde, um ihn aufzuhalten.
 
 Die anderen haben gesagt: Er verdient es. Er selbst lässt das Gegenteil sagen.
 

@@ -44,6 +44,14 @@ A messenger brings the news. [[Dawid|Dāwid]] sends word to [[Yoʾav|Yōʾāv]] 
 
 Much later, the book of *Matthew* lists the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. It does not name the mother of [[Shelomoh|Shəlomoh]]. It calls her “*the one of ʾŪřiyyāh*” (*Matthew* 1:6).
 
+## In Greek
+
+*oo-REE-ahs* — the stress is on *REE*.
+
+*Matthew* 1:6 names him in the list of ancestors: “*the one of Ouriou*”, that is, his wife. This is the form that (*Ourias* / Οὐρίας) takes after “of”. Greek writes the sound *oo* with two letters, and *-iyyāh* has become *-ias*, an ending that changes with the sentence.
+
+You no longer hear *Yāh* in it, the short form of **YHWH**.
+
 ## See also
 
 **ʾishshāh**: [[Bat-Shevaʿ|Bath-Shèvaʿ]].
@@ -61,9 +69,11 @@ Three other people bear it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 26 times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אוּרִיָּה.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · אוּרִיָּה
+G3774 · Οὐρίας
 
 Several people bear this name; the number 223 belongs to all of them.

@@ -24,6 +24,6 @@ Both are part of a group in [[Rome|Rōmē]], with [[Filologos]], [[Ioulia]] and 
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3517 · Νηρεύς
 
 This name comes to us only from the Greek of the New Testament: Νηρεύς.

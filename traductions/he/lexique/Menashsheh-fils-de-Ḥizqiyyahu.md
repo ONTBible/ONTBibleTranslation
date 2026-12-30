@@ -37,6 +37,14 @@
 
 הוא מופיע גם בשושלת של [[Yeshuaʿ-de-Natsrat|ישוע]], בין אביו לבנו [[ʾAmon-fils-de-Menashsheh|אמון]] (*מתי* 1:10).
 
+## ביוונית
+
+הוגים *ma-nas-SES*, וההטעמה על *SES*.
+
+ברשימה של *מתי* שמו של המלך (*Manassēs* / Μανασσῆς). ליוונית אין הצליל של שי"ן: היא כותבת במקומו שתי *s*. היא גם נותנת לשם סיומת ב־*-ēs*.
+
+שתי הצורות באות זו אחר זו באותו פסוק: *Manassē* כשאביו מוליד אותו, ואז *Manassēs* כשהוא עצמו מוליד (*מתי* 1:10).
+
 ## ראו גם
 
 אותו **shém**: [[Menashsheh-fils-de-Yosef|מנשה בן יוסף]], הבן של [[Yosef-fils-de-Yaʿaqov|יוסף]], והשבט שיוצא ממנו, [[Menashsheh|מנשה]].
@@ -58,9 +66,11 @@
 - ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. המלך נזכר בו בשמו עשרים וארבע פעמים: אחת־עשרה ב*מלכים ב׳*, אחת־עשרה ב*דברי הימים ב׳*, אחת ב*דברי הימים א׳* 3:13, ואחת ב*ירמיהו* 15:4.
 - כתובת: [Inscription d'Esarhaddon, Ninive A, colonne V, lignes 54-55](https://web.archive.org/web/2023/http://oracc.museum.upenn.edu/rinap/rinap4/Q003230/html), של אסרחדון, מנינווה, במהדורת RINAP 4 של אוניברסיטת פנסילבניה: רשימת המלכים. הצגה ותרגום גם [באתר Livius](https://www.livius.org/sources/content/anet/291-esarhaddons-prism-b/).
 - [גזה ורמש, *The Complete Dead Sea Scrolls in English*](https://archive.org/details/pdfy-Uy_BZ_QGsaLiJ4Zs), הוצאת Penguin: "תפילת מנשה", בין המזמורים של כתב היד 4Q381.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 2.
 
 ## Source
 
 — · מְנַשֶּׁה
+G3128 · Μανασσῆς
 
 הנוסח העברי נושא את השם הזה מאה ארבעים ושש פעמים (4519), על בנו של יוסף, על השבט ועל עוד אחדים: למלך יש עשרים וארבע מהן.

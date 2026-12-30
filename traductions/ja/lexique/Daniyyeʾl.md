@@ -45,6 +45,12 @@ ONTは*Dāniyyéʾl*（ダーニッイェーʾㇽ゚）を**Nistāřōth**（ニ
 
 [[Dāwid]]（ダーウィㇳ゙）の息子で、[[ʾAvigayil-de-Karmel|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）から生まれた人（*歴代誌上* 3:1）。[[ʾItamar|ʾĪthāmāř]]（イーサ゚ーマーㇽ）の家の**kohén**（コヘーン）で、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに捕囚から帰った人（*エズラ記* 8:2）。また、誓約に印を押す**kohănīm**（コハ˘ニーㇺ）の中にも、Dāniyyéʾl（ダーニッイェーʾㇽ゚）がいます（*ネヘミヤ記* 10:7 (10:6)）。
 
+## ギリシア語で
+
+*da-ni-EL* — *EL*を強く発音します。
+
+*マタイ福音書* 24:15は彼を(*Daniēl* / Δανιήλ)と呼びます。(*Dāniyyéʾl* / דָּנִיֵּאל)（ダーニッイェーʾㇽ゚）の*iyy*は、*i*一つに縮まります。もともと聞こえていなかった*ʾ*（ʾ）は、もう書かれません。ギリシア語は語尾を足さないので、名は今までどおり*-l*で終わります。けれども、**ʾÉl**（エーㇽ゚）も、裁くという考えも、もう聞こえません。
+
 ## あわせて読む
 
 彼に語りかける、遣わされた者たち：[[Gavřīʾél]]（ガヴリーエーㇽ゚）、[[Mīkhāʾél]]（ミーッハーエーㇽ゚）。
@@ -67,10 +73,12 @@ ONTは*Dāniyyéʾl*（ダーニッイェーʾㇽ゚）を**Nistāřōth**（ニ
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、דָּנִיֵּאלの項：「**ʾÉl**（エーㇽ゚）はわたしの裁く人」。*エゼキエル書*のDanʾel（ダンʾエㇽ゚′）は同じ人かもしれない、としています。
 - [「Daniel」、*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/daniel)。Aqhatの詩の、Dnilが「*孤児の訴えと、やもめの正しさを裁く*」という箇所を訳し、もっと古い正しい人だという見方に傾いています。ヨセフス（『ユダヤ古代誌』X, 266）とタルムードの見方も挙げています。
 - [*ヨベル書* 4:20](https://www.pseudepigrapha.com/jubilees/4.htm)、R. H. Charlesの訳：Ḥănōkh（ʿハ˘ノーッㇹ）の妻は、Danʾel（ダンʾエㇽ゚′）の娘ʿÈdnāʾです。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · דָּנִיֵּאל
+G1158 · Δανιήλ
 
 この名を持つ人は何人もいます。1840番は、その全員に共通の番号です。
 

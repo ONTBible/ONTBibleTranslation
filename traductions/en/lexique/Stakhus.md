@@ -25,6 +25,6 @@ So he is a friend. Where did they meet, since [[Shaʾul-de-Tarsos|Shāʾūl]] ha
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G4720 · Στάχυς
 
 This name comes to us only from the Greek of the New Testament: Στάχυς.

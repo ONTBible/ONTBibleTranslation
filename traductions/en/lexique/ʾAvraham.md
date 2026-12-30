@@ -40,6 +40,12 @@ Twice, he passes off his **ʾishshāh** as his sister, because he is afraid of b
 
 And yet it is of him that it is written that he leaned on **YHWH**, and that this was counted to him as **tsədāqāh** (*Genesis* 15:6). He still bore his first name. **ʾĕmūnāh** is not a good grade given to a man without faults. ==It is the weight of a man resting on the one who carries him.==
 
+## In Greek
+
+*ah-brah-AHM* — the stress is on *AHM*.
+
+Greek calls him (*Abraam* / Ἀβραάμ). Compared with the Hebrew (*ʾAvřāhām* / אַבְרָהָם), the *v* becomes a *b*. The *h* in the middle drops out, because Greek does not write this breath inside a word: the two *a* sounds touch. Nothing is added at the end, and the name keeps the same form everywhere.
+
 ## See also
 
 What he was: [[ʾAvřām]].
@@ -54,7 +60,9 @@ What his **shém** touches: the **Bəřīth**, the **mīlāh**, **ʾÉl Shadday*
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name ʾAvřāhām appears in it 175 times, 133 of them in *Genesis*.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אַבְרָם. There ʾAvřām is rendered “exalted father”. For ʾAvřāhām, it sees in *Genesis* 17:5 a play on words with *hămōn*, and reports several explanations without holding any of them as certain.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 73 times.
 
 ## Source
 
 85 · אַבְרָהָם
+G11 · Ἀβραάμ

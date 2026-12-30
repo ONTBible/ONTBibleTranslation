@@ -31,6 +31,6 @@ Stefanas came to find [[Shaʾul-de-Tarsos|Shāʾūl]] in [[Efesos]], on the othe
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G4734 · Στεφανᾶς
 
 This name comes to us only from the Greek of the New Testament: Στεφανᾶς.

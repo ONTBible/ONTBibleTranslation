@@ -24,6 +24,6 @@ Sekoundos es de [[Thessalonike|Thessalonikē]], un gran puerto de [[Makedonia]].
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4580 · Σεκοῦνδος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Σεκοῦνδος.

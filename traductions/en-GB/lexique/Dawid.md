@@ -67,6 +67,14 @@ In 1993, at Tél [[Dan|Dān]], in the north of the country, people found the pie
 
 The stone is from the ninth or eighth century BCE. A few scholars have proposed reading these letters differently; most recognize his name there. The word we read on it, ==the house==, is that of *2 Samuel* 7.
 
+## In Greek
+
+*dahoo-EED* — the stress is on *EED*.
+
+The New Testament calls him (*Dauid* / Δαυίδ). Where (*Dāwid* / דָּוִד) has a *w*, the Greek writes a *u*. It adds no ending.
+
+So “son of Dāwid” is *huiou Dauid* in *Matthew* 1:1. The name does not move; it is the word “son” that changes its form.
+
 ## See also
 
 His house: [[Yishai|Yishay]] his father, [[ʿŌvéd]] and [[Rut|Řūth]] before him, [[Mīkhal]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], [[ʾAvshālōm]], [[ʾĂdoniyyāh]], [[Shelomoh|Shəlomoh]].
@@ -87,3 +95,4 @@ What he is: **řoʿèh**, **mèlèkh**. Those who sing with him: [[ʾAsaf-fils-d
 ## Source
 
 1732 · דָּוִד
+G1138 · Δαυίδ

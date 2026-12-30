@@ -67,3 +67,6 @@ Dos maneras de estar en un sitio. Una se recoge y sigue; la otra se queda.
 ## Source
 
 5892 b · עִיר
+
+Nature : mot
+Thème : maison et objets

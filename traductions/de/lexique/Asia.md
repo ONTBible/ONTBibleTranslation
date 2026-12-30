@@ -4,7 +4,7 @@
 
 *a-SSI-a* — betont wird *SSI*.
 
-- *ss* (geschrieben *s*): immer scharf wie in „Wasser“, und am Wortende deutlich zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 
 ## Der **Shém**
 
@@ -24,7 +24,7 @@ Später lehrt [[Shaʾul-de-Tarsos|Shāʾūl]] zwei Jahre lang in [[Efesos]]. Da 
 
 Als sich die Menge von [[Efesos]] gegen ihn erhebt, lassen ihm angesehene Männer der Provinz, seine Freunde, ausrichten, er soll sich nicht im Theater zeigen (*Apostelgeschichte* 19:31).
 
-In [[Yerushalayim|Yəřūshālayim]] dagegen erkennen ihn [[Yehudah|Yəhūdīm]] aus Asia im Tempel. Sie schreien und ergreifen ihn (*Apostelgeschichte* 21:27).
+In [[Yerushalayim|Yəřūshālayim]] dagegen erkennen ihn [[Ioudaioi|Yəhūdīm]] aus Asia im Tempel. Sie schreien und ergreifen ihn (*Apostelgeschichte* 21:27).
 
 Er schreibt, dass die Last in Asia für ihn und seine Gefährten so schwer war, „*dass wir sogar am Leben verzweifelten*“ (*2. Korinther* 1:8). Und in einem anderen Brief: „*Alle in Asia haben sich von mir abgewandt*“ (*2. Timotheus* 1:15).
 
@@ -44,6 +44,6 @@ Die Städte: [[Efesos]], [[Pergamos]], [[Miletos|Milētos]], [[Troas|Trōas]], [
 
 ## Source
 
-— · Ἀσία
+G773 · Ἀσία
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

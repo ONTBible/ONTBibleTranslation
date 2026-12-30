@@ -14,7 +14,7 @@
 
 ## One man's town
 
-In the gospels, nothing happens at Harimathaia. We know the town only through one man, [[Yosef-de-Harimataia|Yōséf]]. *Luke* says that it is “*a town of the [[Yehudah|Yəhūdīm]]*” (*Luke* 23:51).
+In the gospels, nothing happens at Harimathaia. We know the town only through one man, [[Yosef-de-Harimataia|Yōséf]]. *Luke* says that it is “*a town of the [[Ioudaioi|Yəhūdīm]]*” (*Luke* 23:51).
 
 [[Yosef-de-Harimataia|Yōséf]] is rich and sits on the council, in [[Yerushalayim|Yəřūshālayim]]. He goes to ask [[Pilatos|Pilatos]] for the body of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and lays it in a tomb cut in the rock. The four Gospels tell this scene. ==All four say where he came from.==
 
@@ -34,6 +34,6 @@ The one who comes from there: [[Yosef-de-Harimataia|Yōséf]]. The town of [[She
 
 ## Source
 
-— · Ἁριμαθαία
+G707 · Ἁριμαθαία
 
 This name comes to us only from the Greek.

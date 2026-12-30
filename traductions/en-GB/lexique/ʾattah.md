@@ -89,3 +89,6 @@ You will also meet *ʾāttāh*, with a long *a*. It is the same word, when the v
 ## Source
 
 859 a · אַתָּה
+
+Nature : mot
+Thème : petits mots

@@ -38,6 +38,6 @@ The one who writes: [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. Four of the seven
 
 ## Source
 
-— · Πάτμος
+G3963 · Πάτμος
 
 This name comes to us only from the Greek.

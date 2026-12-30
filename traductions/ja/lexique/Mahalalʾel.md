@@ -27,6 +27,12 @@
 
 彼の名は生きつづけました。ずっと後、[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代に、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）のある人の祖先が、やはり[[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]]（マハ˘ラ゚ㇽ゚エーㇽ゚）という名です（*ネヘミヤ記* 11:4）。
 
+## ギリシア語で
+
+*ma-le-le-EL* — *EL*を強く発音します。
+
+*ルカ福音書* 3:37は、彼を(*Maleleēl* / Μαλελεήλ)と呼びます。ギリシア語は、語の中ほどでは*h*を書きません。(*Mahălalʾél* / מַהֲלַלְאֵל)（マハ˘ラ゚ㇽ゚エーㇽ゚）の*h*は落ちました。*ʾ*（ʾ）も落ち、そこでは二つの母音が続いています。三つの*l*は残りました。けれども、賛美も**ʾÉl**（エーㇽ゚）も、もう聞こえません。
+
 ## あわせて読む
 
 家系：父[[Qénān]]（ʿケーナーン）、息子[[Yèřèd]]（イェレㇳ゙）。
@@ -44,9 +50,11 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は7回現れます。5回は*創世記* 5章、それから*歴代誌上* 1:2と*ネヘミヤ記* 11:4です。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מַהֲלַלְאֵלの項：「神への賛美」。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、131ページ：もう一つの読み方「賛美する者」について。七十人訳の読み方です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · מַהֲלַלְאֵל
+G3121 · Μαλελεήλ
 
 この名を持つ人は何人もいます。4111番は、その全員に共通の番号です。

@@ -27,7 +27,7 @@ Als [[Hāmān]] erhoben wird und alle sich vor ihm verneigen, bleibt Mořdŏkhay
 
 ### Von einem anderen Ort
 
-Als der Erlass kommt, zerreißt er seine Kleider, zieht Sacktuch und Asche an und schreit in der Stadt ==einen großen und bitteren Schrei== (*Ester* 4:1). Dann lässt er [[ʾEster|ʾÈstéř]] sagen: „*wenn du schweigst und schweigst in dieser Zeit, werden Erleichterung und Befreiung für die [[Yehudah|Yəhūdīm]] von einem anderen* **māqōm** *her aufstehen*“ (*Ester* 4:14).
+Als der Erlass kommt, zerreißt er seine Kleider, zieht Sacktuch und Asche an und schreit in der Stadt ==einen großen und bitteren Schrei== (*Ester* 4:1). Dann lässt er [[ʾEster|ʾÈstéř]] sagen: „*wenn du schweigst und schweigst in dieser Zeit, werden Erleichterung und Befreiung für die [[Ioudaioi|Yəhūdīm]] von einem anderen* **māqōm** *her aufstehen*“ (*Ester* 4:14).
 
 Das Buch nennt **YHWH** nie, auch **ʾĔlohīm** nicht — kein einziges Mal. Dieser „*andere* **māqōm**“ kommt dem am nächsten. Bezeichnet er **YHWH**, wie es später der Sprachgebrauch der Weisen tun wird, die ihn *ha-Māqōm* nennen, „der Ort“? Bezeichnet er nur eine andere Hilfe? ==Der Text lässt den Satz offen.==
 

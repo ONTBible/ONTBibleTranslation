@@ -29,6 +29,14 @@ Die ONT schaut auf diese Geschichte. Das Griechische wurde die Sprache der Gebil
 
 Diese Schicht versucht die ONT abzutragen. Deshalb wählt sie ihre Bücher mit der Frage aus, ob sie hebräisch denken. Diese Wahl ist ihre eigene, nicht die der Völkertafel. Und es ist keine Anklage gegen Griechenland: In der Tafel ist Yāwān ein Sohn unter anderen, und das Wort, das über seinen Vater gesprochen wurde, ist ein gutes Wort.
 
+## Auf Griechisch
+
+*hél-LASS* — betont wird *LASS*.
+
+Das Griechische des Neuen Testaments übernimmt *Yāwān* nicht. Es gebraucht den Namen, den die Griechen sich selbst geben. Ein Grieche ist ein (*Hellēn* / Ἕλλην), eine Griechin eine (*Hellēnis* / Ἑλληνίς). *Markus* 7:26 nennt so eine Frau, die in Syrophönizien geboren ist. Das Land, nur ein einziges Mal genannt, ist (*Hellas* / Ἑλλάς).
+
+Keines dieser Wörter gibt den hebräischen Namen wieder.
+
 ## Siehe auch
 
 Das Haus: [[Yafet|Yèfèth]], der Vater, [[Noaḥ]], der Großvater. Die Söhne: [[ʾElishah|ʾĔlīshāh]], [[Tarshish|Tařshīsh]], [[Kittīm]], [[Dodanim|Dodānīm]].
@@ -40,7 +48,9 @@ Das Haus: [[Yafet|Yèfèth]], der Vater, [[Noaḥ]], der Großvater. Die Söhne:
 - [Karen Radner und Alexander Vacek, „The Settlement of Yauna“, *Journal of Hellenic Studies*, 142](https://doi.org/10.1017/S007542692200012X), 2022, S. 65-99: die beiden assyrischen Briefe aus der Regierungszeit von Tiglat-Pileser III. (744-727) und die Debatte über die Herkunft des Namens.
 - [Jona Lendering, „Yaunâ“, *Livius*](https://www.livius.org/articles/people/yauna/): der persische Name der Griechen, schon in der Inschrift von Behistun, um 520 vor unserer Zeitrechnung.
 - [Flavius Josephus, *Jüdische Altertümer*, I, 6](https://www.gutenberg.org/ebooks/2848), in der englischen Übersetzung von William Whiston: „*von Javan kommen Ionien und alle Griechen*“. Man las es also schon im ersten Jahrhundert so.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 3120 · יָוָן
+G1671 · Ἑλλάς

@@ -43,6 +43,14 @@ The book of *Kings* says nothing of this victory. It notes only that there was w
 
 He is buried in the city of [[Dawid|Dāwid]]. His son [[ʾAsaʾ|ʾĀsāʾ]] succeeds him, and the land stays quiet for ten years. *Matthew* names him among the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:7).
 
+## In Greek
+
+*ah-bee-AH* — the stress is on *AH*.
+
+*Matthew* 1:7 calls him (*Abia* / Ἀβιά). The Hebrew is (*ʾĂviyyāh* / אֲבִיָּה). The *v* becomes a *b*, and the *h* at the end, which is not heard, disappears. Greek adds nothing.
+
+In Hebrew, the name says “Yāh is my father”. In Greek, you can no longer hear it.
+
 ## See also
 
 Parents: [[Reḥavʿam|Řəḥavʿām]], the father, and [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], the mother.
@@ -68,9 +76,11 @@ Six other people bear it.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אֲבִיָּה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 29.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 — · אֲבִיָּה
+G7 · Ἀβιά
 
 Several people bear this name; the number 29 belongs to all of them.

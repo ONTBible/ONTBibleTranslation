@@ -23,6 +23,6 @@ Aineas vive en [[Lod]], una ciudad entre [[Yerushalayim|Yəřūshālayim]] y el 
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G132 · Αἰνέας
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Αἰνέας.

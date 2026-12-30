@@ -23,6 +23,6 @@ Klēmēs es el único de esos compañeros al que se nombra. De los demás, [[Sha
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2815 · Κλήμης
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κλήμης.

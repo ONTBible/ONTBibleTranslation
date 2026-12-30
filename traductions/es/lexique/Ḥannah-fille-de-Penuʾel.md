@@ -20,6 +20,14 @@ Ya no deja la casa de **YHWH**, ayunando y rezando noche y día. Llega a la hora
 
 Los primeros capítulos de [[Loukas|Lūqās]] están escritos en la lengua de *1 Samuel*: el canto de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (*Lucas* 1:46-55) retoma el de la primera Ḥannāh. Es en ese marco donde aparece la segunda. El texto no une a las dos mujeres; las sitúa en la misma casa.
 
+## En griego
+
+*HAN-na* — el acento va en *HAN*.
+
+En (*Hanna* / Ἅννα), la *n* doble ha quedado. La *ḥ* del comienzo, que el griego no tiene, se ha vuelto un soplo, *h*. La *h* final del hebreo no se escribe: el nombre termina en *a*.
+
+Nuestra «Ana» viene de ahí. El favor, *ḥén*, que se oye en el nombre hebreo, ya no se oye en ella.
+
 ## Ver también
 
 Su padre: [[Penuʾel|Pənūʾél]]. El niño del que habla: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Aquella cuyo canto retoma a la primera Ḥannāh: [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
@@ -40,5 +48,6 @@ Otra persona lo lleva.
 ## Source
 
 — · חַנָּה
+G451 · Ἅννα
 
 Solo nos llega del griego de Lūqās, Ἅννα. El nombre hebreo lleva el número 2584, el de Ḥannāh madre de Shəmūʾél, la única a la que nombra el texto hebreo.

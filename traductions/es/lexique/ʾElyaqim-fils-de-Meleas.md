@@ -10,13 +10,19 @@
 
 ## El **Shém**
 
-(*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakeim* / Ἐλιακείμ). El texto griego transcribe un nombre hebreo: «**ʾÉl** levantará», Dios volverá a poner en pie.
+(*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakim* / Ἐλιακίμ). El texto griego transcribe un nombre hebreo: «**ʾÉl** levantará», Dios volverá a poner en pie.
 
 ## Un nombre que también llevaba un rey
 
 ʾÈlyāqīm es el hijo de [[Meleas]] y el padre de [[Ionan|Iōnan]] (*Lucas* 3:30-31). Está a cinco generaciones de [[Dawid|Dāwid]].
 
 Mucho más tarde, un hijo del **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] lleva el mismo nombre. Cuando Pařʿoh [[Nekho|Nəkhoh]] lo hace **mèlèkh**, se lo cambia por [[Yehoyaqim|Yəhōyāqīm]] (*2 Reyes* 23:34). *Mateo* tiene también un [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]] en su lista, pero es un hombre de la época de Persia.
+
+## En griego
+
+*e-li-a-KIM* — el acento va en *KIM*.
+
+*Lucas* 3:30 escribe (*Eliakim* / Ἐλιακίμ); se encuentra también la grafía *Eliakeim*. El griego no tiene la *q* del hebreo: pone una *k*. La *y* se vuelve la vocal *i*. El nombre no recibe terminación griega, y conserva la *m* del hebreo al final. El hombre del mismo nombre, en la lista de *Mateo* 1:13, se escribe de la misma manera.
 
 ## Ver también
 
@@ -41,5 +47,6 @@ Otras tres personas lo llevan.
 ## Source
 
 — · אֶלְיָקִים
+G1662 · Ἐλιακίμ
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἐλιακείμ. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

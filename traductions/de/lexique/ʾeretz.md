@@ -51,3 +51,6 @@ Im Akkadischen lautet dasselbe Wort *erṣetu*. Es bedeutet Erde, Land, Boden. E
 ## Source
 
 776 · אֶרֶץ
+
+Nature : mot
+Thème : terre et ciel

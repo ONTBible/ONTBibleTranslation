@@ -26,6 +26,6 @@ Aus dieser Menge nennt er nur zwei Namen, [[Fugellos]] und Hermogenēs. Warum ge
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2061 · Ἑρμογένης
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἑρμογένης.

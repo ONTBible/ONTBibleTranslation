@@ -43,6 +43,14 @@
 
 「[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）*には、Moshèh（モシェ）のような**nāvīʾ**（ナーヴィーʾ）は二度と起こらなかった。**YHWH**は彼を、顔と顔を合わせて知っていた*」（34:10）。
 
+## ギリシア語で
+
+*mo-ü-SES* — *SES*を強く発音します。
+
+新約聖書は、彼を(*Mōusēs* / Μωϋσῆς)と呼びます。ギリシア語には*sh*の音がないので、*s*を置きます。*ō*（オー′）のあとには、ヘブライ語が書いていない*u*が入りこんでいます。
+
+名には*-ēs*という終わりがつき、形を変えます。*Mōuseōs*は「Moshèh（モシェ）の」、*Mōusei*は「Moshèh（モシェ）に」です。この形では、*māshāh*、「水から引き上げる」という動詞は、もう聞こえません。
+
 ## あわせて読む
 
 **nāvīʾ**（ナーヴィーʾ）、彼がそうであるもの。**kāvōd**（カーヴォーㇳ゙）、彼が見たいと求めるもの。**ʿānāw**（ʿアーナーゥ）、彼について言われること。[[Sinai|Sīnay]]（スィーナィ）、彼が登るところ。[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）、彼に代わって民を導き入れる人。
@@ -52,7 +60,9 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。引用したすべての節を読みました。彼の名は766回現れますが、動詞*māshāh*は3回だけです。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מֹשֶׁהの項。エジプト語の起源について。この辞典は、おそらくそうだろうと言っています。
 - ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*、1987年、משׁהの項。「水から引き上げる」について。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は80回出てきます。
 
 ## Source
 
 4872 · מֹשֶׁה
+G3475 · Μωϋσῆς

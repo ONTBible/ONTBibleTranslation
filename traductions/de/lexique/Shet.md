@@ -37,6 +37,14 @@ Spätere Erzählungen haben ihm eine Rolle gegeben. Im Leben Adams und Evas, das
 
 Josephus erzählt etwas anderes. Die Kinder von Shéth sollen ihr Wissen in zwei Säulen eingraviert haben, eine aus Ziegel und eine aus Stein, damit weder das Wasser noch das Feuer es auslöscht.
 
+## Auf Griechisch
+
+*SSÄTH* — eine einzige Silbe.
+
+*Lukas* schreibt (*Sēth* / Σήθ). Das Griechische hat den Laut *sh* nicht: Es hat ein *s* gesetzt. Das *th* am Ende ist geblieben, und der Name bekommt keine Endung.
+
+Im Hebräischen klingt in ihm das Verb „setzen“ an, und so erklärt ihn seine Mutter. Im Griechischen hört man dieses Spiel mit den Lauten nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Ḥawwāh]], seine Mutter, [[Qayin]] und [[Hèvèl]], seine Brüder, [[ʾĔnōsh]], sein Sohn.
@@ -48,7 +56,9 @@ Das Haus: [[Ḥawwāh]], seine Mutter, [[Qayin]] und [[Hèvèl]], seine Brüder,
 - [*Encyclopaedia Judaica*, „Seth“](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/seth), die die beiden Überlieferungen unterscheidet, die von Kapitel 4 und die von Kapitel 5.
 - [*Das Leben Adams und Evas*, griechische Fassung](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html), Kapitel 9 bis 14.
 - [Josephus, *Jüdische Altertümer* 1, 70](https://lexundria.com/j_aj/1.70/wst), für die beiden Säulen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 8352 · שֵׁת
+G4589 · Σήθ

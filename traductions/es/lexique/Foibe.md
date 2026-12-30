@@ -21,6 +21,6 @@ Pide que la reciban y que la ayuden en todo lo que necesite. Ella misma ha prote
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5402 · Φοίβη
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Φοίβη.

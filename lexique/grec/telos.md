@@ -20,7 +20,7 @@ Quand [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que l'Oint est « telos *de la* T�
 
 L'expression *eis telos*, « vers le bout », rend souvent dans la Septante l'hébreu (*nètsaḥ* / נֵצַח | *telos* / τέλος), « perpétuité » : vingt emplois sur cinquante-quatre comparés. Là où l'hébreu voit une durée sans arrêt, le grec dit « jusqu'à la fin ».
 
-Dans la phrase « *ayant aimé les siens* […]*, il les aima* eis telos » (*Jean* 13:1), on peut entendre « jusqu'à la fin » ou « jusqu'à l'extrême ».
+Dans la phrase « *ayant aimé les siens […] il les aima* eis telos » (*Jean* 13:1), on peut entendre « jusqu'à la fin » ou « jusqu'à l'extrême ».
 
 ### La taxe
 

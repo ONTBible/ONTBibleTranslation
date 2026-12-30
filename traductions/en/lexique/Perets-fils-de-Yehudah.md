@@ -35,6 +35,14 @@ The book of *Ruth* ends with this list. It begins with Pèřèts and counts ten 
 
 *Matthew* 1:3 and *Luke* 3:33 also place Pèřèts among the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
+## In Greek
+
+*fah-RAYS* — the stress is on *RAYS*.
+
+*Matthew* and *Luke* call him (*Fares* / Φαρές). The *p* has become *f*. Greek has no letter for the sound *ts*: it puts a simple *s*. The first *è* has become *a*.
+
+So this final *s* is a letter of the name, and not an ending that was added. But the “breach” of his birth can no longer be heard.
+
 ## See also
 
 Parents: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], the father, and [[Tamar-belle-fille-de-Yehudah|Tāmāř]], the mother.
@@ -48,7 +56,9 @@ Children: [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] and [[Ḥamul|Ḥāmūl]].
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it sixteen times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under פֶּרֶץ.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 6557.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 3 times.
 
 ## Source
 
 6557 · פֶּרֶץ
+G5329 · Φαρές

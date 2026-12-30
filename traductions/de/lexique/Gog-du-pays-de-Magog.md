@@ -24,6 +24,14 @@ Sieben Monate braucht man, um die Toten zu begraben. Das Tal wird *Gé Hămōn G
 
 Die Vision nennt kein Datum. Sie spricht vom „Ende der Jahre“ (*Ezechiel* 38:8). In der *Offenbarung* werden *Gōg* und [[Magog|Māgōg]] zu Namen für alle Völker, die sich zum letzten Krieg versammeln (*Offenbarung* 20:8).
 
+## Auf Griechisch
+
+*GOG* — eine einzige Silbe.
+
+Das Neue Testament nennt ihn (*Gōg* / Γώγ), in *Offenbarung* 20:8. Das Griechische hat einen Buchstaben für jeden Laut von (*Gōg* / גּוֹג), und der Name geht unverändert hinüber.
+
+Was sich ändert, ist der Satz. Bei *Yəḥèzqéʾl* ist Gōg ein Oberhaupt und [[Magog|Māgōg]] ein Land. Die *Offenbarung* stellt die beiden Namen nebeneinander: „*Gōg und Māgōg*“.
+
 ## Siehe auch
 
 Sein Land: [[Magog|Māgōg]]. Der ihn sieht: [[Yeḥezqeʾl|Yəḥèzqéʾl]].
@@ -40,3 +48,4 @@ Noch ein anderer Mann trägt diesen Namen: [[Gog|Gōg]], aus der Familie von [[R
 ## Source
 
 1463 · גּוֹג
+G1136 · Γώγ

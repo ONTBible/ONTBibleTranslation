@@ -34,6 +34,6 @@ In the letter to [[Filemon|Filēmōn]], Epafras is the first to send greetings. 
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G1889 · Ἐπαφρᾶς
 
 This name comes to us only from the Greek of the New Testament: Ἐπαφρᾶς.

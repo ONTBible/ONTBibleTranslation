@@ -69,3 +69,6 @@ Y del desierto mismo se habla con esta palabra. **YHWH** llevó a su pueblo cuar
 ## Source
 
 6031 b · עָנָה
+
+Nature : verbe
+Thème : mouvement et geste

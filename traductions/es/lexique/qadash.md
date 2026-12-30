@@ -54,3 +54,6 @@ Hay una diferencia. La fiesta de guardar es, en la Iglesia católica, un día en
 ## Source
 
 6942 · קָדַשׁ
+
+Nature : verbe
+Thème : Temple et offrande

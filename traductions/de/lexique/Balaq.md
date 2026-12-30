@@ -36,6 +36,12 @@ Dreimal stattet [[Bilʿam|Bilʿām]] aus, statt zu schlagen. Bālāq braust auf:
 
 *Micha* 6:5 — „*Mein Volk, erinnere dich, was Bālāq, **mèlèkh** von [[Moʾav|Mōʾāv]], beschlossen hatte und was [[Bilʿam|Bilʿām]] ihm antwortete*“. Das Verb, *yāʿats*, ist das der **ʿétsāh**, des gefassten Beschlusses. Und *Offenbarung* 2:14 erinnert an die Lehre von [[Bilʿam|Bilʿām]], „*der Bālāq lehrte, den Söhnen von [[Yisraʾel|Yisřāʾél]] einen Stolperstein in den Weg zu legen*“.
 
+## Auf Griechisch
+
+*ba-LAK* — betont wird *LAK*.
+
+Das Neue Testament nennt ihn (*Balak* / Βαλάκ), nur ein einziges Mal, in *Offenbarung* 2:14. Das Griechische hat keinen Buchstaben für das *q* von (*Bālāq* / בָּלָק), das hinten im Mund gebildet wird: Es schreibt ein *k*. Eine Endung fügt es nicht an. So behält der Name seine zwei Silben, und [[Bilʿam|Bilʿām]] wird im selben Vers genannt.
+
 ## Siehe auch
 
 Der, den er bezahlt: [[Bilʿām]]. Die, die er vernichten lassen will: [[Yisřāʾél]]. Sein Land: [[Mōʾāv]].
@@ -49,7 +55,9 @@ Der gemeinsame Gipfel: [[Nevo|Nəvō]].
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort 43-mal: vierzigmal in *Numeri* 22 bis 24, dann je einmal in *Josua* 24:9, in *Richter* 11:25 und in *Micha* 6:5. Das Verb *bālaq* steht dort nur zweimal, in *Jesaja* 24:1 und in *Nahum* 2:11.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort בָּלָק: „der Verwüster“, nach diesem Verb.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/balak), 2. Aufl., 2007, im Artikel „Balak“. Er ist der erste **mèlèkh** von Mōʾāv, dessen Name bekannt ist, und keine Erklärung dieses Namens gilt dort als befriedigend.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 1111 · בָּלָק
+G904 · Βαλάκ

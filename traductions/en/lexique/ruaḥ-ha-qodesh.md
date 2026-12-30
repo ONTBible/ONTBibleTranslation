@@ -55,3 +55,10 @@ The next verse adds *wa-hăřīḥō*, a word in which you can still hear *řūa
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, under *řūaḥ*. He gives the form *řūaḥ ha-qodèsh* among the masters, with the meaning of the breath of the **nəvīʾīm**.
 - [*The American Heritage Dictionary of the English Language*](https://www.ahdictionary.com/word/search.html?q=ghost), fifth edition, under “ghost”: from Old English *gāst*, “breath, spirit”.
 - [The King James Version](https://www.gutenberg.org/cache/epub/10/pg10.txt), full text, where “Holy Ghost” and “holy spirit” were counted.
+
+## Source
+
+7307 + 6944 · רוּחַ הַקֹּדֶשׁ
+
+Nature : mot
+Thème : Temple et offrande

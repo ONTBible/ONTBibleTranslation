@@ -49,6 +49,14 @@ But he is not forgotten. [[Dāniyyéʾl]] reads in the books ==the seventy years
 
 *Yiřməyāhū*, which the ONT places among the **Nəvīʾīm**, ==and *ʾÉkhāh* right after it==: *2 Chronicles* 35:25 shows him composing laments for [[Yoʾshiyyāhū]], and the ONT ties Lamentations to his name.
 
+## In Greek
+
+*ee-ay-ray-MEE-ahs* — the stress is on *MEE*.
+
+*Matthew* calls him (*Ieremias* / Ἰερεμίας). The consonants *ř* and *m* have stayed, with other vowels. The end, *-yāhū*, has become *-ias*, which changes with the role of the name in the sentence: *Ieremiou*, *Ieremian*.
+
+This *-yāhū* carried the name of **YHWH**. In Greek, it is no longer heard. The “Jeremias” that the King James Version writes in the New Testament comes from this form.
+
 ## See also
 
 The one who writes for him: [[Bāřūkh]], son of [[Néřiyyāhū]] (*Jeremiah* 36:4, 36:32, 45:1).
@@ -82,5 +90,6 @@ Yirmeyah
 ## Source
 
 — · יִרְמְיָהוּ
+G2408 · Ἰερεμίας
 
 Several people bear this name; the number 3414 belongs to all of them.

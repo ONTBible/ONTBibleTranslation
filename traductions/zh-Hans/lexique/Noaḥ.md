@@ -51,6 +51,14 @@
 
 *以西结书* 14:14 提到他，和另外两个以 **tsədāqāh**（策达¯喀¯°）著称的人放在一起。在 *以赛亚书* 54:9 里，**YHWH** 重提自己的誓言：他起过誓，“*Noaḥ（诺娅合）的水*”不会再漫过 **ʾèřèts**（艾咧茨）。
 
+## 在希腊文里
+
+*NO-ê*——重音在 *NO*。
+
+新约叫他（*Nōe* / Νῶε）。希腊文没有 *ḥ* 这个音：它丢掉了，名字就停在元音 *e* 上；希伯来文在 *ḥ* 前面，还听得见一个小小的 *a*。
+
+这个名字的词尾不变：*Nōe* 进了方舟，说“*Nōe* 的日子”时也还是这个写法。中文圣经里的“挪亚”，末尾同样听不到那个 *ḥ*。
+
 ## 另见
 
 他的家：父亲 [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]]（列麦赫），儿子 [[Shem-fils-de-Noaḥ|Shém]]（谢姆）、[[Ḥām]]（海¯姆）和 [[Yafet|Yèfèth]]（业斐思）。
@@ -65,7 +73,9 @@
 - [*Bereshit Rabbah*，25, 2](https://www.sefaria.org/Bereshit_Rabbah.25.2)：“解释和名字对不上”。
 - [七十士译本，Brenton 版的希腊文本](https://ebible.org/grcbrent/GEN05.htm)，*创世记* 5:29。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 133 至 134 页：这个名字来源不明，以及有人提出的它和葡萄园的联系。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 8 次。
 
 ## Source
 
 5146 · נֹחַ
+G3575 · Νῶε

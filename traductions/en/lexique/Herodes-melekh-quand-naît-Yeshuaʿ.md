@@ -16,7 +16,7 @@
 
 Hērōdēs is **mèlèkh**, king, of [[Yehudah|Yəhūdāh]]. [[Rome|Rōmē]] dominates the country, and he reigns with its agreement. It is during his reign that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is born in [[Beit-Leḥem|Béth Lèḥèm]].
 
-Some *magoi*, learned men who watch the stars, arrive in [[Yerushalayim|Yəřūshālayim]] from the east. They ask: “*Where is the king of the [[Yehudah|Yəhūdīm]] who has just been born?*” (*Matthew* 2:2). They have seen his star. Hērōdēs is troubled, and the whole city with him.
+Some *magoi*, learned men who watch the stars, arrive in [[Yerushalayim|Yəřūshālayim]] from the east. They ask: “*Where is the king of the [[Ioudaioi|Yəhūdīm]] who has just been born?*” (*Matthew* 2:2). They have seen his star. Hērōdēs is troubled, and the whole city with him.
 
 He gathers the chiefs of the **kohănīm** and the scribes. Where is the Anointed One to be born? In [[Beit-Leḥem|Béth Lèḥèm]], they answer, because a **nāvīʾ** has written it.
 
@@ -57,6 +57,6 @@ Two other people bear it.
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2264 · Ἡρῴδης
 
 This name comes to us only from the Greek of the New Testament: Ἡρώδης.

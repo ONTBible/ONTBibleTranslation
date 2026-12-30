@@ -52,6 +52,6 @@ Los que encuentra allí: [[Kéfāʾ]], en su casa, y el recaudador del peaje [[M
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2584 · Καφαρναούμ
 
 La ciudad solo nos llega por el griego de las Bəsōřōth, Καφαρναούμ. Ningún libro de la Biblia hebrea la nombra. Sus dos palabras son hebreas, y la segunda está en ella como nombre de persona; una recopilación de los sabios escribe más tarde el nombre de la ciudad, כפר נחום, sin vocales. ==No se puede, pues, dar ninguna forma con vocales sin reconstruirla.==

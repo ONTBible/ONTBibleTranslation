@@ -26,6 +26,14 @@ But the hardest thing is not said to foreigners. *Isaiah* speaks to [[Yerushalay
 
 Yet the verse before had left an opening. If **YHWH** had not kept a small remnant for us, “*we would have been like* [[Sedom|Sədom]]” (1:9). ==What separates the two cities is not that one is better. It is that a remnant was kept.==
 
+## In Greek
+
+*GOH-mohr-rah* — the stress is on *GOH*.
+
+The New Testament writes (*Gomorra* / Γόμορρα). The *ʿ* at the start has become a *g*. The *r* of the Hebrew is doubled, and the *h* at the end has disappeared.
+
+Greek changes the ending of this name in two ways. *Matthew* 10:15 says *Gomorrōn*, like a plural. *2 Peter* 2:6 says *Gomorras*, like a singular. All four times, [[Sedom|Sədom]] is named just before.
+
 ## See also
 
 The cities of the plain: [[Sedom|Sədom]], [[ʾAdmah|ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]] and [[Belaʿ|Bèlaʿ]].
@@ -37,7 +45,9 @@ King: [[Birshaʿ|Biřshaʿ]].
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it nineteen times, always with Sədom.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֲמֹרָה: the Greek form, and the sound it lets us hear at the beginning of the word.
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Gomorrah), Zondervan, in the article “Gomorrah”: the meaning and the location unknown.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 4 times.
 
 ## Source
 
 6017 · עֲמֹרָה
+G1116 · Γόμορρα

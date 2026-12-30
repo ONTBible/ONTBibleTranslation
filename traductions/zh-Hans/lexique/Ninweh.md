@@ -32,6 +32,14 @@
 
 “*Nīnəwéh（尼¯讷卫°）荒凉了，谁会为它哀伤呢？*”[[Naḥum-le-naviʾ|Naḥūm]]（纳户¯姆）问道（3:7）。==同一座城，两种话都领受过。==一种放过了它，一种说出了它的结局。
 
+## 在希腊文里
+
+*ni-nêu-I-tês*——重音在 *I*。
+
+新约在这里叫的是城里的居民：（*Nineuitēs* / Νινευίτης），“Nīnəwéh（尼¯讷卫°）人”。希伯来文的 *w* 在这里变成了 *u*。末尾的 *-itēs* 说的是：从这座城来的人。
+
+这个词在新约里只用复数，*Nineuitai*：就是听了 [[Yonah|Yōnāh]]（约¯纳¯°）的话而回转的那些人（*马太福音* 12:41）。中文圣经里叫“尼尼微人”。
+
 ## 另见
 
 和它一起被提到的城：[[Reḥovot-ʿIr|Řəḥovoth ʿĪř]]（叻豁沃思·依¯尔）、[[Kelaḥ|Kèlaḥ]]（开拉合）和 [[Resen|Řèsèn]]（咧赛恩）。
@@ -43,6 +51,7 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现十七次。
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nineveh)，第 2 版，2007 年，见“Nineveh”条：位置在摩苏尔对面，Nebi Yunus 土丘，从辛那赫里布起成为都城，公元前 612 年陷落。
 - [W. H. Bennett，“Nimrod”，*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nimrod)，1911 年，第 19 卷，第 703 页：*创世记* 10:11 的两种读法。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Formes
 
@@ -51,3 +60,4 @@ Nīnəwéh
 ## Source
 
 5210 · נִינְוֵה
+G3535 · Νινευίτης

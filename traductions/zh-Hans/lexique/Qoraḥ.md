@@ -44,6 +44,14 @@
 
 Bəřīth Ḥădāshāh（伯哩¯思·海˘达¯沙¯°）提到他一次，在一串警戒里：“*Qořaḥ（廓喇合）的争辩*”（*犹大书* 11）。
 
+## 在希腊文里
+
+*KO-rê*——重音在 *KO*。
+
+*犹大书* 写作（*Kore* / Κόρε）。*q* 变成了 *k*。末尾的 *ḥ*，从喉咙深处呼出来的那口气，不见了：希腊文没有字母可以写它，名字就停在一个元音上。
+
+在希伯来文里，可以从中听出“秃头的人”，也可以听出“冰”。到了希腊文，*Kore* 里两个意思都没有了。
+
 ## 另见
 
 他的支派：[[Léwī]]（莱威¯）。他所反对的人：[[Mosheh|Moshèh]]（摩榭°）和 [[ʾAhăřon]]（阿哈˘啰恩）。和他一起起来的人：[[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）支派。
@@ -65,9 +73,11 @@ Bəřīth Ḥădāshāh（伯哩¯思·海˘达¯沙¯°）提到他一次，在
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现 37 次，指好几个人；其中十一次是在诗篇的题头里。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 קֹרַח 条：“秃”，后面带着问号。
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/korah)，第 2 版，2007 年，“Korah”条：故事把两场争端编在一起，一场是 Qořaḥ（廓喇合）反对 ʾAhăřon（阿哈˘啰恩），一场是 Dāthān（达¯撒¯恩）和 ʾĂvīřām（阿˘维¯喇¯姆）反对 Moshèh（摩榭°）。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · קֹרַח
+G2879 · Κόρε
 
 叫这个名字的不止一个人；编号 7141 是他们共用的。

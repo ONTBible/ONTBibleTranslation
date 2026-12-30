@@ -25,6 +25,6 @@ In [[Troas|Trōas]], a room upstairs, many lamps. [[Shaʾul-de-Tarsos|Shāʾūl]
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2161 · Εὔτυχος
 
 This name comes to us only from the Greek of the New Testament: Εὔτυχος.

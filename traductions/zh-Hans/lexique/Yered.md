@@ -31,6 +31,14 @@
 
 他活了九百六十二岁（*创世记* 5:20）。名单上只有一个人比他活得长：他的孙子 [[Metoushelaḥ|Məthūshèlaḥ]]（默素¯榭拉合）。
 
+## 在希腊文里
+
+*i-A-rêt*——重音在 *A*。
+
+*路加福音*在祖先的名单里写作（*Iaret* / Ἰάρετ）（3:37）。*Yèřèd*（业咧德）的 *y* 变成了 *i*，末尾的 *d* 变成了 *t*。没有加希腊文的词尾。
+
+希伯来文里听得见的动词“下去”，在这里听不到了。
+
 ## 另见
 
 世系：父亲 [[Mahălalʾél]]（玛哈˘拉勒埃勒），儿子 [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]（海˘诺¯赫）。
@@ -49,9 +57,11 @@
 - [*禧年书*，R. H. Charles 的译本](https://www.pseudepigrapha.com/jubilees/4.htm)，第 4 章第 15 节。
 - [R. H. Charles，*The Book of Enoch*，第 6 章](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06)，第 6 节。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 131 页，书中把这个名字和“下去”联系起来，也引了这两卷书。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · יֶרֶד
+G2391 · Ἰάρετ
 
 叫这个名字的不止一个人；编号 3382 是他们共用的。

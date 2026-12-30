@@ -51,6 +51,14 @@ Two ancient seals bear the name of a “*servant of ʿUzziyyō*”, that is, of 
 
 A plaque from the 1st century, carved in Aramaic, also says: “*Here were brought the bones of ʿUzziyyāh, king of [[Yehudah|Yəhūdāh]]. Do not open.*” ==Seven centuries after his death, people were still taking care of his bones.==
 
+## In Greek
+
+*oh-ZEE-ahs* — the stress is on *ZEE*.
+
+*Matthew* 1:8-9 calls him (*Ozias* / Ὀζίας). The *ʿ* at the beginning has no letter in Greek, the *u* has become *o*, and the double *z* has become single. The ending *-iyyāhū* has been reduced to *-ias*, which changes with the sentence: *Ozian*, then *Ozias*.
+
+The short form of **YHWH**, at the end of the name, can no longer be heard.
+
 ## See also
 
 His line: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] his father, [[ʾĀḥāz]] his grandson, [[Dāwid]] his ancestor.
@@ -71,10 +79,12 @@ One other person bears it.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֻזִּיָּה: “my strength is Yāh”.
 - [Flavius Josephus, *Jewish Antiquities*](https://www.gutenberg.org/ebooks/2848), book IX, chapter 10, 4.
 - [*Uzziah*](https://en.wikipedia.org/wiki/Uzziah), Wikipedia, for the two seals, known since the 19th century, the Aramaic plaque and the traces of the earthquake.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 — · עֻזִּיָּהוּ
+G3604 · Ὀζίας
 
 Several people bear this name; the number 5818 belongs to all of them.
 

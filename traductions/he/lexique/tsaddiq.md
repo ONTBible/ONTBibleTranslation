@@ -53,3 +53,6 @@
 ## Source
 
 6662 · צַדִּיק
+
+Nature : mot
+Thème : justice et faute

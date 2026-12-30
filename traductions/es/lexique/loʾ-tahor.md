@@ -52,3 +52,10 @@ Más tarde será el cargo del **kohén**: separar, «*entre el* tāméʾ *y el *
 - [Talmud de Babilonia, *Pesaḥim* 3a](https://www.sefaria.org/Pesachim.3a): las ocho letras de *Génesis* 7:8, y la observación sobre *Deuteronomio* 23:11 (23:10) y *1 Samuel* 20:26.
 - [Reina-Valera, revisión de 1909](https://api.getbible.net/v2/valera.json): «que no son limpios» en *Génesis* 7:2, «no está limpio» en *1 Samuel* 20:26. La [de 1960](https://www.biblegateway.com/passage/?search=1+Samuel+20%3A26&version=RVR1960) hace lo mismo.
 - [*Diccionario de la lengua española*, en la entrada «impuro»](https://dle.rae.es/impuro), que da «deshonesto» e «indecente» como palabras vecinas.
+
+## Source
+
+3808 + 2889 · לֹא טָהוֹר
+
+Nature : mot
+Thème : Temple et offrande

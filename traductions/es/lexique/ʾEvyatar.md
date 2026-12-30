@@ -43,6 +43,12 @@ Escuchan lo que se dice en el palacio. Sus hijos, [[ʾAḥimaʿats-fils-de-Tsado
 
 Por último, *Marcos* 2:26 sitúa el episodio del pan en tiempos de ʾÈvyāthāř, **kohén gādōl**, el primero de los **kohănīm**. En *1 Samuel* 21, es su padre quien da el pan.
 
+## En griego
+
+*a-bi-a-THAR* — el acento va en *THAR*.
+
+*Marcos* 2:26 lo llama (*Abiathar* / Ἀβιαθάρ). Es el único lugar del Nuevo Testamento donde aparece. El nombre empieza por *a*, y ya no por *è*. La *v* se ha vuelto *b*. La *y* se ha vuelto una vocal, *i*, seguida de una *a*. La *r* del final ha quedado, sin terminación griega.
+
 ## Ver también
 
 Su casa: [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], su padre.
@@ -53,7 +59,9 @@ Sus hijos: [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]] y [[Yonatan-fils
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí 30 veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֶבְיָתָר.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 54 · אֶבְיָתָר
+G8 · Ἀβιαθάρ

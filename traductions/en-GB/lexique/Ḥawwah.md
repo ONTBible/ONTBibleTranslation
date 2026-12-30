@@ -43,6 +43,14 @@ She has a large place in it. The **ʾĀdām** is dying. She sets out with [[Shet
 
 And she is the one who ==tells== the children what happened in the garden. She says that at the very moment she ate, she saw herself stripped of the glory she had been clothed in.
 
+## In Greek
+
+*HAYOO-ah* — the stress is on *HAYOO*.
+
+The New Testament calls her (*Heua* / Εὕα). The *ḥ*, which Greek does not have, has become a breath, *h*. The double *w* has become the vowel *u*, and the *h* at the end is not written. The name changes its ending: *Heuan* in *2 Corinthians* 11:3.
+
+Our “Eve” comes from there. Greek keeps the sound of the name, and “living” can no longer be heard in it.
+
 ## See also
 
 Her sons: [[Qayin]], [[Hèvèl]], [[Shet|Shéth]].
@@ -56,7 +64,9 @@ What her story touches: **kāvōd** and *tsèlèm*.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 85 to 87, for the ancient form of the name and the lead of the snake, which he presents as debated.
 - [*Bereshit Rabbah*, 20, 11](https://www.sefaria.org/Bereshit_Rabbah.20.11), for the play between *Ḥawwāh* and *ḥiwyā*, “snake” in Aramaic.
 - [*The Life of Adam and Eve*, Greek version](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html), chapters 9 to 13 for the journey and the beast, 15 to 30 for her own account.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 2332 · חַוָּה
+G2096 · Εὕα

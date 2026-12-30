@@ -39,6 +39,14 @@ Ist es dieselbe wie die von [[Binyamin|Binyāmin]]? Der Text entscheidet es nich
 
 *Josua* nennt eine Řāmāh bei [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (19:29) und eine bei [[Naftali|Naftālī]] (19:36). Noch eine andere liegt im Süden (19:8). Und in *2. Könige* 8:29 ist „Řāmāh“ ein kurzer Name für [[Ramot-Gilʿad|Řāmoth Gilʿād]].
 
+## Auf Griechisch
+
+*ra-MA* — betont wird *MA*.
+
+*Matthäus* schreibt (*Rama* / Ῥαμά). Der Name ist fast unverändert hinübergekommen. Nur der Buchstabe *h* am Ende wird nicht mehr geschrieben; auch im Hebräischen hörte man ihn nicht.
+
+Das Hebräische sagt fast immer „die Řāmāh“, das heißt „die Höhe“. *Matthäus* setzt keinen Artikel, aber der Vers aus *Jeremia*, den er anführt (31:15), hat auch keinen. Im Griechischen bedeutet der Name nichts mehr: Er bezeichnet nur noch einen Ort.
+
 ## Siehe auch
 
 Die Mauer: [[Baʿshaʾ|Baʿshāʾ]], [[ʾAsaʾ|ʾĀsāʾ]]. Die Stimme: [[Raḥel|Řāḥél]], [[Yirmeyahu|Yiřməyāhū]]. Das Haus: [[Shemuʾel|Shəmūʾél]], [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]. Die Straße: [[Bet-ʾEl|Béth-ʾÉl]].
@@ -53,3 +61,4 @@ Die Mauer: [[Baʿshaʾ|Baʿshāʾ]], [[ʾAsaʾ|ʾĀsāʾ]]. Die Stimme: [[Raḥe
 ## Source
 
 7414 · רָמָה
+G4471 · Ῥαμά

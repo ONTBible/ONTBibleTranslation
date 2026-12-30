@@ -20,6 +20,14 @@ El texto añade una sola cosa sobre él, y basta: es ==el *suntrofos* de [[Herod
 
 Un hombre que creció en esa mesa está ahora entre los que ayunan y sirven. Y es mientras sirven cuando la **Řūaḥ ha-Qodèsh** habla: ==apártenme a [[Barnabas]] y a [[Shaʾul-de-Tarsos|Shāʾūl]]== (13:2). Mənaḥém es de los que imponen las manos y los dejan partir (13:3). ==Él se queda.== El texto no vuelve a nombrarlo.
 
+## En griego
+
+*ma-na-EN* — el acento va en *EN*.
+
+En (*Manaēn* / Μαναήν), la *ḥ* de en medio ha caído, porque el griego no tiene ese sonido: la *a* y la *ē* quedan una junto a otra. La *m* del final se ha vuelto *n*.
+
+El griego no añade terminación. «El que consuela» ya no se oye.
+
 ## Ver también
 
 En [[Antiokheia-de-Syrie|Antiokheia]]: [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shimʿon-appelé-Niger|Shimʿōn, llamado Niger]]. Aquel a quien [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] hizo morir: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
@@ -43,5 +51,6 @@ Otra persona lo lleva.
 ## Source
 
 — · מְנַחֵם
+G3127 · Μαναήν
 
 Solo nos llega por el griego de los *Gevurot*, Μαναήν; el nombre hebreo que se reconoce en él es este. Los diccionarios clasifican este nombre bajo el número 4505, el de Mənaḥém, hijo de Gadi, el único que nombra el texto hebreo.

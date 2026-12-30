@@ -46,4 +46,4 @@ Ihre Leute: [[Stefanas]], [[Krispos]], [[Sostenes|Sōsthenēs]], [[Gaios-hôte-d
 
 ## Source
 
-— · Κόρινθος
+G2882 · Κόρινθος

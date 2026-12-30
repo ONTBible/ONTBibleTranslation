@@ -55,3 +55,6 @@ In Akkadian, the same word is *erṣetu*. It means the earth, the country, the g
 ## Source
 
 776 · אֶרֶץ
+
+Nature : mot
+Thème : terre et ciel

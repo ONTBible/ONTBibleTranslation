@@ -52,3 +52,6 @@ En acadio, la misma palabra es *erṣetu*. Dice la tierra, el país, el suelo. D
 ## Source
 
 776 · אֶרֶץ
+
+Nature : mot
+Thème : terre et ciel

@@ -66,3 +66,6 @@ Con una terminación, se las suele reconocer de oído: *ʾothō*, «a él», y *
 ## Source
 
 853 · אֵת
+
+Nature : mot
+Thème : petits mots

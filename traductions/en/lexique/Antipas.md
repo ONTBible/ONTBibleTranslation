@@ -23,6 +23,6 @@ Someone died there: “*Antipas, my witness, my faithful one, who was killed amo
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G493 · Ἀντιπᾶς
 
 This name comes to us only from the Greek of the New Testament: Ἀντίπας.

@@ -38,6 +38,12 @@ Warum warten? **YHWH** sagt es ihm: „*der ʿāwon des [[ʾEmori|ʾĔmořī]] i
 
 Die Leute an der Küste waren große Kaufleute. Der Name bedeutete am Ende ==„Händler“==. Wenn *Zefanja* 1:11 schreibt „*das ganze Volk von Kənaʿan ist vernichtet*“, spricht er von den Händlern in [[Yerushalayim|Yəřūshālayim]].
 
+## Auf Griechisch
+
+*cha-NA-an* — betont wird *NA*.
+
+Das Neue Testament nennt das Land (*Khanaan* / Χανάαν), in der *Apostelgeschichte* (7:11 und 13:19). Das *k* von (*Kənaʿan* / כְּנַעַן) ist zu *kh* geworden, und der ganz kurze Vokal danach zu einem *a*. Für das *ʿ* gibt es im Griechischen keinen Buchstaben: Es fällt weg, und zwei *a* berühren sich. Der Name hat keine griechische Endung.
+
 ## Siehe auch
 
 Das Haus: [[Ḥām]], der Vater, [[Noaḥ]], der Großvater, [[Shem-fils-de-Noaḥ|Shém]] und [[Yafet|Yèfèth]], die Onkel.
@@ -50,7 +56,9 @@ Eines der Völker des Landes: der [[ʾEmori|ʾĔmořī]].
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort כְּנַעַן, für die zweifelhafte Herkunft des Namens und für die Formen *Kinaḫna* und *Kinaḫḫi*.
 - [*Encyclopaedia Judaica*, „Canaan, Land of“](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/canaan-land), für die Briefe aus el-Amarna, den Purpur und die Bedeutung „Händler“.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, S. 184 bis 201, für das Wort in *Genesis* 9:25 und für „das niedrige Land“.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 3667 a · כְּנָעַן
+G5477 · Χανάαν

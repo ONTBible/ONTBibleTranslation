@@ -73,3 +73,5 @@ Lo que no es: *ʾĕlīlīm*, las naderías.
 ## Source
 
 410 · אֵל
+
+Nature : mot

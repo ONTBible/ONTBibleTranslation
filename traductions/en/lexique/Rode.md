@@ -23,6 +23,6 @@ She recognizes the voice of [[Kefaʾ|Kéfāʾ]]. ==In her joy, she does not open
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G4498 · Ῥόδη
 
 This name comes to us only from the Greek of the New Testament: Ῥόδη.

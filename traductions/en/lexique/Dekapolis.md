@@ -14,7 +14,7 @@
 
 Some cities with Greek language and customs had formed ties with one another. Almost all of them are east of the [[Yarden|Yařdén]]. Pliny, a Roman author, names ten. In his list are [[Bet-Sheʾan|Béth Shəʾān]], which the Greeks called Skuthopolis, then [[Dammeseq|Dammèsèq]], Gerasa, and the city of [[Rabbah|Řabbāh]], which was called Filadelfeia at that time.
 
-The people there do not live like the [[Yehudah|Yəhūdīm]], who do not eat pork. Pigs are raised there in large herds (*Mark* 5:11).
+The people there do not live like the [[Ioudaioi|Yəhūdīm]], who do not eat pork. Pigs are raised there in large herds (*Mark* 5:11).
 
 ## The first to speak of it
 
@@ -34,6 +34,6 @@ Those he meets there: [[L-homme-des-tombes-de-Gerasa|the man from the tombs of G
 
 ## Source
 
-— · Δεκάπολις
+G1179 · Δεκάπολις
 
 This name comes to us only from the Greek.

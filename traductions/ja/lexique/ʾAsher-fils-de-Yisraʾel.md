@@ -38,6 +38,14 @@
 
 *ルカ福音書*も、この部族の女を一人知っています。[[Ḥannah-fille-de-Penuʾel|Ḥannāh]]（ʿハンナー）、とても年老いたやもめで、神殿を離れません（*ルカ福音書* 2:36-37）。
 
+## ギリシア語で
+
+*a-SER* — *SER*を強く発音します。
+
+ギリシア語は、(*ʾĀshéř* / אָשֵׁר)（アーシェーㇽ）を(*Asēr* / Ἀσήρ)と書きます。*sh*がないので、*s*を置きます。終わりには何も足されていません。*ルカ福音書* 2:36と*ヨハネの黙示録* 7:6は、部族の名として、同じ形を使っています。
+
+ヘブライ語では、この名の中に幸せが聞こえます。ギリシア語に残るのは音だけです。
+
 ## あわせて読む
 
 両親：父[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（イィㇲラーエーㇽ゚）、母[[Zilpah|Zilpāh]]（ズィㇽ゚パー）。
@@ -50,7 +58,9 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は45回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אָשֵׁרの項。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 836 · אָשֵׁר
+G768 · Ἀσήρ

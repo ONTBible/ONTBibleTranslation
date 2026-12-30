@@ -18,6 +18,14 @@ Five men in this list have a name that speaks of a gift received: two named [[Ma
 
 This one is the son of [[Shimʿi-fils-de-Iosekh|Shimʿī]] and the father of [[Maat|Maath]]. We know nothing of his life.
 
+## In Greek
+
+*maht-tah-THEE-ahs* — the stress is on *THEE*.
+
+In the list in *Luke*, he is called (*Mattathias* / Ματταθίας). The Greek keeps the double *t* and the *th*. It puts an *a* where the Hebrew says *i*, and the ending *-yāh* becomes *-ias*, which changes with the sentence: *Luke* writes *Mattathiou*, “of Mattathias”.
+
+The divine Name, at the end of the Hebrew name, can no longer be recognized in it.
+
 ## See also
 
 House: [[Shimʿi-fils-de-Iosekh|Shimʿī]], the father.
@@ -43,5 +51,6 @@ Five other people bear it.
 ## Source
 
 — · מַתִּתְיָה
+G3161 · Ματταθίας
 
-The New Testament is in Greek and writes this name only this way: Ματταθίας. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

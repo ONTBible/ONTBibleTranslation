@@ -35,6 +35,12 @@
 
 ずっと後に、*マタイ福音書*は、彼を[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の先祖の一人に数えています（*マタイ福音書* 1:10）。
 
+## ギリシア語で
+
+*a-MOS* — *MOS*を強く発音します。
+
+*マタイ福音書* 1:10で、Society of Biblical Literatureの版は(*Amōs* / Ἀμώς)と書いています。けれどもヘブライ語の(*ʾĀmōn* / אָמוֹן)（アーモーン）は*n*で終わります。ビザンティン版には、その*n*があります。(*Amōn* / Ἀμών)です。誰のことかを教えてくれるのは、一覧の中の場所です。父[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（メ˘ナッシェ）と、息子[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）の間にいるのです。
+
 ## あわせて読む
 
 両親：父[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（メ˘ナッシェ）、母[[Meshullemet|Məshullèmèth]]（メ˘シュッレ゚メㇲ゚）。
@@ -52,9 +58,11 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は14回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אָמוֹןの項。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 — · אָמוֹן
+G301 · Ἀμώς
 
 この名を持つ人は何人もいます。526番は、その全員に共通の番号です。

@@ -50,3 +50,6 @@
 ## Source
 
 6944 · קֹדֶשׁ
+
+Nature : mot
+Thème : Temple et offrande

@@ -29,6 +29,14 @@ El texto no nombra ni a su padre ni a su madre, y no cuenta su nacimiento. Se ha
 
 El hebreo dice *ʿalmāh*, una joven. La traducción griega puso *parthenos*, una virgen. Es esa la que cita *Mateo* cuando cuenta el nacimiento de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y explica el nombre a sus lectores: «*con nosotros Dios*» (*Mateo* 1:23).
 
+## En griego
+
+*em-ma-nu-EL* — el acento va en *EL*.
+
+*Mateo* 1:23 lo escribe en una sola palabra: (*Emmanouēl* / Ἐμμανουήλ). El hebreo tiene dos. La *ʿ* y la *ʾ* no se escriben, y la primera *i* se ha vuelto *e*.
+
+El griego conserva el sonido, no el sentido. Por eso *Mateo* traduce enseguida: (*meth' hēmōn ho theos* / μεθ’ ἡμῶν ὁ θεός), «con nosotros, Dios».
+
 ## Ver también
 
 El que lo anuncia: [[Yeshaʿyahu|Yəshaʿyāhū]].
@@ -46,3 +54,4 @@ El que recibe la señal: [[ʾAḥaz|ʾĀḥāz]].
 ## Source
 
 6005 · עִמָּנוּ אֵל
+G1694 · Ἐμμανουήλ

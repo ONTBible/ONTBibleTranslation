@@ -82,3 +82,6 @@ ki · ki ʾim · ki ʿal ken
 ## Source
 
 3588 a · כִּי
+
+Nature : mot
+Thème : petits mots

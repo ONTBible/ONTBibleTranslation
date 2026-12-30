@@ -48,6 +48,12 @@ We do not know for certain. The comparison most often accepted is with the Assyr
 
 [[ʿEden|ʿÉdèn]] and [[gan|the Garden]], whose way they guard. **Malʾākh**, another kind of being: a **malʾākh** is sent, a **kəřūv** stands guard.
 
+## In Greek
+
+*khay-ROOB* — the stress is on *ROOB*.
+
+The word appears only once, in the plural: (*Kheroubin* / Χερουβίν), in *Hebrews* 9:5. Greek does not translate, it copies (*kəřuvīm* / כְּרֻבִים). The *k* becomes a *kh*, the *v* a *b*. It even keeps the Hebrew plural ending, with an *n* instead of the *m*. In the singular, this gives *Kheroub*.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about 1008. The word appears in it 91 times, 31 of them in Yəḥèzqéʾl.
@@ -55,6 +61,7 @@ We do not know for certain. The comparison most often accepted is with the Assyr
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume K, page 559, under *kurību*: “figure of a protective spirit, with non-human features”. The inscriptions of Esarhaddon are cited there.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כְּרוּב, for the classification of the uses.
 - [*The American Heritage Dictionary of the English Language*](https://www.ahdictionary.com/word/search.html?q=cherub), 5th edition, under *cherub*: *cherubim* for the winged celestial beings, *cherubs* for the chubby children; from Hebrew.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Formes
 
@@ -63,3 +70,7 @@ keruvim · kəřuvīm · kəřūv
 ## Source
 
 3742 · כְּרוּב
+G5502 · Χερούβ
+
+Nature : mot
+Thème : Temple et offrande

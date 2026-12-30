@@ -40,6 +40,14 @@ ONTはどちらとも決めません。
 
 七十人訳は、この書の終わりに短い記事を加えています。もとの名は[[Yovav|Iōbab]]（イオーバㇷ゙′）で、[[ʿÉsāw]]（ʿエーサーゥ）の子孫であり、[[ʾĔdōm]]（エ˘ドーㇺ）の王であった、と言います。ヘブライ語にはありません。
 
+## ギリシア語で
+
+*i-OB* — *OB*を強く発音します。
+
+*ヤコブ書* 5:11は彼を(*Iōb* / Ἰώβ)（イオーㇷ゙′）と呼びます。名は短くなりました。*iyy*は、もう*i*一つだけです。終わりの*v*は*b*になり、ギリシア語はその後に何も足していません。
+
+日本語の聖書の「ヨブ」は、この形に近い名です。そこには、ヘブライ語の名が*ʾōyév*、「敵」と分け合う四つの文字は、もう見えません。
+
 ## あわせて読む
 
 彼の国：[[ʿOuts|ʿŪts]]（ʿウーツ）。
@@ -54,7 +62,9 @@ ONTはどちらとも決めません。
 - [*Encyclopaedia Judaica*、「Job」の項](https://encyclopedia.com/philosophy-and-religion/bible/old-testament/job)：二つの語源と、この名が書かれている粘土板。
 - 古いギリシア語訳である==七十人訳==。[ヨブ記 42:17](https://ebible.org/grcbrent/JOB42.htm)の後に続く記事。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אִיּוֹבの項：名の意味は不明としています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 347 · אִיּוֹב
+G2492 · Ἰώβ

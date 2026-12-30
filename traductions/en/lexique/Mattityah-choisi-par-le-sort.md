@@ -10,7 +10,7 @@
 
 ## The **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה | *Matthias* / Ματθίας). The Greek shortens a Hebrew name, “gift of Yāh”. Yāh is a short form of **YHWH**.
+(*Mattithyāh* / מַתִּתְיָה | *Maththias* / Μαθθίας). The Greek shortens a Hebrew name, “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## The twelfth
 
@@ -19,6 +19,14 @@
 Two are put forward, [[Yosef-appele-Barsabbas|Yōséf]] and Mattithyāh. They do not vote. They pray: “*You, Lord, who know the hearts of all, show which of these two you have chosen*” (*Acts of the Apostles* 1:24).
 
 Then they draw lots. ==“*The lot fell on Mattithyāh, and he was counted with the eleven **shəlīḥīm***”== (*Acts of the Apostles* 1:26). After that, his name does not come back. This is the only time here that the disciples choose someone in this way.
+
+## In Greek
+
+*mahth-THEE-ahs* — the stress is on *THEE*.
+
+*Acts of the Apostles* calls him (*Maththias* / Μαθθίας); the form *Matthias* (Ματθίας) is also found. The name is shorter: after the double *t*, the Hebrew has one more *th*, and the Greek has only two *th*'s in a row. The ending *-yāh* became *-ias*, which changes with the sentence: the text writes *Maththian*.
+
+The same Hebrew name has a longer form in *Luke*, *Mattathias*, for [[Mattityah-fils-de-ʿAmos|Mattithyāh, son of ʿĀmōs]].
 
 ## The same name
 
@@ -39,5 +47,6 @@ Five other people bear it.
 ## Source
 
 — · מַתִּתְיָה
+G3159 · Μαθθίας
 
-The New Testament is in Greek and writes this name only this way: Ματθίας. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

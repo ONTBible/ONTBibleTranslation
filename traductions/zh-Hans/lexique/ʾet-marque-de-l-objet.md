@@ -62,3 +62,6 @@
 ## Source
 
 853 · אֵת
+
+Nature : mot
+Thème : petits mots

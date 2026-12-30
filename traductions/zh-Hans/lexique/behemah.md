@@ -83,3 +83,6 @@ bəhémāh
 ## Source
 
 929 · בְּהֵמָה
+
+Nature : mot
+Thème : bêtes et plantes

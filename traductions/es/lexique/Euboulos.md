@@ -24,6 +24,6 @@ Un poco más arriba, escribía que [[Loukas]] era el único que estaba con él. 
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2103 · Εὔβουλος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Εὔβουλος.

@@ -24,6 +24,6 @@ Other people are with them. The verse does not say whether they met at his house
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5378 · Φιλόλογος
 
 This name comes to us only from the Greek of the New Testament: Φιλόλογος.

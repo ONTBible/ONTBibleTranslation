@@ -47,3 +47,6 @@ Add *loʾ*, “not”, and the oath turns around. *ʾIm loʾ* means “yes, for 
 ## Source
 
 518 a · אִם
+
+Nature : mot
+Thème : petits mots

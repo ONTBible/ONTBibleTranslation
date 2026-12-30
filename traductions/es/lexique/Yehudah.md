@@ -42,6 +42,14 @@ Luego el nombre se extiende a todos. *Ester* 2:5 presenta a [[Mordekhai|Mořdŏk
 
 Las *Bəsōřōth* guardan el nombre. Dicen Ἰουδαία, *Ioudaia*, para el país, y guardan también Ἰούδα, *Iouda*, la forma del nombre mismo; *Mateo* escribe las dos a cinco versículos de distancia: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nace en «[[Beit-Leḥem|Béth Lèḥèm]] *de* Ioudaia», y el **nāvīʾ** citado dice «[[Beit-Leḥem|Béth Lèḥèm]]*, tierra de* Iouda» (*Mateo* 2:1, 6). El español los separa en «Judea» y «Judá». La ONT escribe Yəhūdāh en los dos casos: ==es el mismo nombre==.
 
+## En griego
+
+*i-u-DAI-a* — el acento va en *DAI*.
+
+Tres palabras griegas salen de este nombre: (*Iouda* / Ἰούδα), (*Ioudaia* / Ἰουδαία) e (*Ioudaios* / Ἰουδαῖος), el que es de Yəhūdāh. Esta última es, con mucho, la más usada.
+
+En las tres, las dos *h* de *Yəhūdāh* han desaparecido: el griego no las escribe ni en medio ni al final de una palabra. Queda *Ioud-*, y el final cambia según se hable del nombre, del país o de la gente.
+
 ## Ver también
 
 El hombre cuyo nombre lleva la tribu: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, hijo de Yaʿăqov]]. El mismo **shém**, llevado por otros: [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh, hermano de Yéshūaʿ]], [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]].
@@ -56,9 +64,12 @@ Sus vecinos: [[Binyāmin]], que se queda con ella; [[Yisřāʾél]] y [[ʾÈfřa
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יְהוּדָה: la explicación de *Génesis* 29:35, llamada «dudosa», y el nombre en asirio, *Ia-u-du*.
 - [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/LuckenbillAncientRecordsAssyria02), 1927, volumen II, n.º 240: la campaña de Senaquerib contra «*Hezekiah, the Jew (Iaudai)*».
 - [*Trésor de la langue française*](https://www.cnrtl.fr/etymologie/juif), en la etimología de «juif», la palabra francesa para «judío»: del latín *Judaeus*, del griego *Ioudaios*, del hebreo *yəhūdī*.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 51 veces.
 
 ## Source
 
 3063 · יְהוּדָה
+G2449 · Ἰουδαία
+G2455 · Ἰούδας
 
 Este número vale también para el hombre, el hijo de Yaʿăqov. El arameo de *Daniel* y de *Esdras* escribe el país יְהוּד, *Yəhūd*, con su propio número, 3061.

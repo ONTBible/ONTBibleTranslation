@@ -32,4 +32,4 @@ In the 4th century, Eusebius writes that the place is pointed out, and that brot
 
 ## Source
 
-— · Βηθαβαρά
+G963 · Βηθανία

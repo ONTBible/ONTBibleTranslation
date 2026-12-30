@@ -24,6 +24,6 @@ Er fügt hinzu: „*Sie waren im Gesalbten vor mir*“ (*Römer* 16:7). Andronik
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G408 · Ἀνδρόνικος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀνδρόνικος.

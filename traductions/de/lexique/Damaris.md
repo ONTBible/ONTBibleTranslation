@@ -24,6 +24,6 @@ Einige Menschen schließen sich ihm trotzdem an. Der Text nennt zwei von ihnen: 
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G1152 · Δάμαρις
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Δάμαρις.

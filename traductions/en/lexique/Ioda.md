@@ -26,6 +26,6 @@ Son: [[Iosekh|Iōsēkh]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2455 · Ἰωδά
 
 This name comes to us only from the Greek of the New Testament: Ἰωδά.

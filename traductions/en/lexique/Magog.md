@@ -18,6 +18,14 @@ The name comes back in *Yəḥèzqéʾl*, and everything changes: “*turn your 
 
 ==Do not read the list through the vision.== When the table of peoples names Māgōg, it is not yet speaking of war. It is introducing a family.
 
+## In Greek
+
+*mah-GOHG* — the stress is on *GOHG*.
+
+*Revelation* 20:8 writes (*Magōg* / Μαγώγ). Greek has a letter for each sound of (*Māgōg* / מָגוֹג): the name passes over without losing anything, and with no ending added.
+
+The verse joins it to [[Gog-du-pays-de-Magog|Gōg]] with a simple “and”. In *Yəḥèzqéʾl*, it was the land Gōg came from.
+
 ## See also
 
 House: [[Yafet|Yèfèth]], the father; the brothers [[Gomer|Gomèř]], [[Madai|Māday]], [[Yawan|Yāwān]], [[Tuval|Tūvāl]], [[Meshekh|Mèshèkh]] and [[Tiras|Tīřās]].
@@ -30,9 +38,11 @@ With him in *Yəḥèzqéʾl*: [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Gomer
 - [Flavius Josephus, *Jewish Antiquities*, I, 6](https://www.gutenberg.org/ebooks/2848), English translation by William Whiston: those whom Magog founded, the Greeks call Scythians.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/gog-and-magog), 2nd ed., 2007, in the article “Gog and Magog”: the comparison with Gyges, king of Lydia.
 - [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gog), 1911, volume 12, page 190, in the article “Gog”: the other names proposed, and the caution they call for.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 4031 · מָגוֹג
+G3098 · Μαγώγ
 
 This name is found in *Genesis* 10:2.

@@ -24,6 +24,16 @@ Dann gibt Léwī in seinem Haus ein großes Essen. Viele Steuereintreiber sind m
 
 Auch einer der Zwölf ist „*Sohn von [[Ḥalfay|Ḥalfay]]*“: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] (*Markus* 3:18). Waren sie Brüder? Man weiß es nicht.
 
+## Auf Griechisch
+
+*léu-I* — betont wird *I*.
+
+*léu-ISS* — betont wird *ISS*.
+
+Bei ihm beugt das Griechische den Namen. *Lukas* 5:29 schreibt (*Leuis* / Λευίς), wenn er handelt: Er gibt ein Essen. *Markus* 2:14 und *Lukas* 5:27 schreiben *Leuin* (Λευίν), wenn man ihn an der Zollstelle sieht. Das *-s* und das *-n* sind griechische Endungen.
+
+Der [[Lewi-fils-de-Yaʿaqov|Sohn von Yaʿăqov]] dagegen behält einen Namen ohne angehängte Endung: (*Leui* / Λευί).
+
 ## Siehe auch
 
 Das Haus: [[Ḥalfay|Ḥalfay]], der Vater.
@@ -45,5 +55,7 @@ Drei weitere Personen tragen ihn.
 ## Source
 
 — · לֵוִי
+G3017 · Λευί
+G3018 · Λευίς
 
-Das Neue Testament ist griechisch und schreibt diesen Namen nur so: Λευί. Das Hebräische, das hier steht, ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

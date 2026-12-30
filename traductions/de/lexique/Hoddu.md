@@ -16,7 +16,7 @@
 
 Das Buch *Ester* beginnt mit einem König, den man an seinen Ländern misst. [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] herrscht „*von Hoddū bis [[Koush|Kūsh]], über hundertsiebenundzwanzig Provinzen*“ (*Ester* 1:1). Hoddū ist das Ende im Osten, [[Koush|Kūsh]] das Ende im Süden.
 
-Weiter hinten kehrt dieselbe Wendung wieder. [[Mordekhai|Mořdŏkhay]] lässt Briefe schreiben, die den [[Yehudah|Yəhūdīm]], den Leuten aus [[Yehudah|Yəhūdāh]], die im Reich zerstreut leben, erlauben, sich zu verteidigen. Sie gehen in alle Provinzen, „*von Hoddū bis [[Koush|Kūsh]]*“, an jedes Volk in seiner Sprache (8:9). ==Beim ersten Mal sagen diese Worte, wie groß ein König ist. Beim zweiten Mal sagen sie, wie weit die Hilfe reicht.==
+Weiter hinten kehrt dieselbe Wendung wieder. [[Mordekhai|Mořdŏkhay]] lässt Briefe schreiben, die den [[Ioudaioi|Yəhūdīm]], den Leuten aus [[Yehudah|Yəhūdāh]], die im Reich zerstreut leben, erlauben, sich zu verteidigen. Sie gehen in alle Provinzen, „*von Hoddū bis [[Koush|Kūsh]]*“, an jedes Volk in seiner Sprache (8:9). ==Beim ersten Mal sagen diese Worte, wie groß ein König ist. Beim zweiten Mal sagen sie, wie weit die Hilfe reicht.==
 
 ## Woher wir das wissen
 

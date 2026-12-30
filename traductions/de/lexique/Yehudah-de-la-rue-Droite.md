@@ -18,6 +18,14 @@ Auf dem Weg nach [[Dammeseq|Dammèsèq]] hat ein Licht [[Shaʾul-de-Tarsos|Shā�
 
 Er wohnt bei Yəhūdāh. Man erfährt es durch den Befehl, den der Herr einem Jünger gibt: Geh „*in die Straße, die Gerade heißt*“, und suche [[Shaʾul-de-Tarsos|Shāʾūl]] „*im Haus von Yəhūdāh*“ (*Apostelgeschichte* 9:11). War Yəhūdāh selbst ein Jünger? Der Text sagt nichts darüber.
 
+## Auf Griechisch
+
+*i-U-dass* — betont wird *U*.
+
+Man liest seinen Namen nur einmal, in der Form (*Iouda* / Ἰούδα): „*im Haus von Yəhūdāh*“ (*Apostelgeschichte* 9:11). Ohne dieses „von“ hieße es *Ioudas*, mit einem *s* am Ende.
+
+Die beiden *h* des hebräischen Namens werden nicht mehr geschrieben.
+
 ## Derselbe Name
 
 Elf weitere Personen tragen ihn.
@@ -43,5 +51,6 @@ Elf weitere Personen tragen ihn.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἰούδας. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

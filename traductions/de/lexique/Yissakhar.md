@@ -30,6 +30,14 @@ Zuerst ist es der Name eines Sohnes von [[Léʾāh]], geboren aus einem Handel z
 
 Und er gibt dem Norden einen König: [[Baʿshaʾ|Baʿshāʾ]], ==aus dem Haus Yissākhāř==, der sich verschwört und den Thron an sich nimmt (*1. Könige* 15:27).
 
+## Auf Griechisch
+
+*iss-ssa-CHAR* — betont wird *CHAR*.
+
+Die *Offenbarung* schreibt (*Issakhar* / Ἰσσαχάρ), wo sie die Stämme nennt (7:7). Aus dem *yi* am Anfang ist ein einfaches *i* geworden. Das Griechische hat zwei *s*, und sein *kh* entspricht dem des Hebräischen.
+
+Der Name hat keine griechische Endung. Den Lohn, *sākhāř*, hört man darin nicht mehr.
+
 ## Siehe auch
 
 Der Mann, dessen Namen er trägt: [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]].
@@ -43,9 +51,11 @@ Das Wort seines am häufigsten zitierten Verses: **bīnāh**.
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort 43-mal: 35-mal für den Stamm, siebenmal für den Mann und einmal für einen Torhüter des Heiligtums (*1. Chronik* 26:5).
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort יִשָּׂשכָר. Sie geben beide Lesarten an, „es gibt einen Lohn“ und „Mann des Lohns“, und halten die Wortherkunft für unsicher.
 - [Geoffrey Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163), 2020, Band I, S. 103, zu den beiden Arten, den Namen zu lesen. Die zweite erscheint ihm zunächst älter; aber sie kann auch nur eine Sorgfalt beim Lesen sein, um zwei benachbarte Buchstaben nicht zu vermengen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 3485 · יִשָּׂשכָר
+G2466 · Ἰσσαχάρ
 
 Diese Nummer gilt auch für den Mann, siebenmal, und für einen Torhüter aus dem Haus von ʿOved-ʾEdom (*1. Chronik* 26:5); der hebräische Text nennt damit viel häufiger den Stamm, fünfunddreißigmal.

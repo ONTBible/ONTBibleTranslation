@@ -57,3 +57,6 @@ tevah · ha-tevah · ba-tevah · tevat
 ## Source
 
 8392 · תֵּבָה
+
+Nature : mot
+Thème : maison et objets

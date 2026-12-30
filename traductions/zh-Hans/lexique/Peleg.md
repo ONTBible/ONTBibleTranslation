@@ -28,6 +28,14 @@ Pèlèg（派列格）活了二百三十九岁，大约是他父亲 [[ʿÉvèř]
 
 ==将来领受许诺的那一家，出自这个名叫“分开”的人。==
 
+## 在希腊文里
+
+*FA-lêk*——重音在 *FA*。
+
+*路加福音* 叫他（*Falek* / Φάλεκ）。名字一头一尾的辅音都变了：*p* 变成了 *f*，*g* 变成了 *k*。第一个 *è* 变成了 *a*。
+
+希伯来文里，从这个名字听得出地被分开。到了希腊文，*Falek* 只是名单上的一个名字。
+
 ## 另见
 
 他的家：父亲 [[ʿÉvèř]]（蔼苇尔），兄弟 [[Yoqtān]]（约刻塔¯恩），儿子 [[Reʿu|Řəʿū]]（叻伍¯）。
@@ -41,7 +49,9 @@ Pèlèg（派列格）活了二百三十九岁，大约是他父亲 [[ʿÉvèř]
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 220 页：阿卡德语的 *palgu*，对“分开”的几种读法，以及水渠之地的设想。
 - [《禧年书》第 8 章](https://www.pseudepigrapha.com/jubilees/8.htm)，R. H. Charles 的英译本：[[Noaḥ]]（诺娅合）的子孙分地的时候，Pèlèg（派列格）出生了。
 - [约瑟夫斯，《犹太古史》，I, 6](https://www.gutenberg.org/ebooks/2848)，公元一世纪，William Whiston 的英译本：“*他生在各族分散的时候*”。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 6389 · פֶּלֶג
+G5317 · Φάλεκ

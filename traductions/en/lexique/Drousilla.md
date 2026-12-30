@@ -6,7 +6,7 @@
 
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *oo*: as in “moon”.
-- *s*: always as in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 
 ## The **Shém**
 
@@ -30,6 +30,6 @@ Drousilla is the **ʾishshāh** of the governor [[Felix|Fēlix]]. He is Roman. S
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G1409 · Δρούσιλλα
 
 This name comes to us only from the Greek of the New Testament: Δρούσιλλα.

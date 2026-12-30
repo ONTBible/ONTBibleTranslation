@@ -29,6 +29,6 @@ Der Sohn: [[Meleas]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3104 · Μεννά
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Μαϊνάν.

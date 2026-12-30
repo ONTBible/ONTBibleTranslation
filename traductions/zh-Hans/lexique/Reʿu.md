@@ -31,6 +31,14 @@
 
 落差最大的一级就在他前面，在 [[ʿÉvèř]]（蔼苇尔）和 [[Pèlèg]]（派列格）之间。一下子，寿命少了一半。文本给出数字，没有说为什么。
 
+## 在希腊文里
+
+*ra-GAU*——重音在 *GAU*。
+
+*路加福音* 写作（*Ragau* / Ῥαγαύ）。希伯来文名字的中间有一个 *ʿ*，一个在喉咙深处收紧的音。希腊文没有字母可以写它。在这里，它没有让这个音丢掉，而是写了一个 *g* 来代替。
+
+元音也变了，这个名字没有加上词尾。
+
 ## 另见
 
 他的家系：父亲 [[Pèlèg]]（派列格），儿子 [[Serug|Səřūg]]（瑟噜¯格），然后是 [[Naḥor-fils-de-Serug|Nāḥōř]]（纳¯豁¯尔）、[[Tèřaḥ]]（帖喇合）和 [[ʾAvřām]]（阿弗喇¯姆）。
@@ -40,7 +48,9 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现五次。各人的总岁数，是根据 *创世记* 11:10-25 加出来的。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 232 页：缩短的名字、神的名字、*Ruʾua*（嚧乌娅）民族，三种假设。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 רְעוּ 条：一个专名，也许是一位神的名字。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 7466 · רְעוּ
+G4466 · Ῥαγαύ

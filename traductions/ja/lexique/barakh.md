@@ -85,3 +85,6 @@ wa-yevarekh · u-verakhti · mevarakhekha · wa-yevarakhehu · wa-yəvāřèkh
 ## Source
 
 1288 · בֵּרַךְ
+
+Nature : verbe
+Thème : vie et mort

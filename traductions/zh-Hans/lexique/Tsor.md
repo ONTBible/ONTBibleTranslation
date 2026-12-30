@@ -37,6 +37,14 @@
 
 到 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的时代，这座城还在。有人从 Tsoř（措尔）和 [[Tsidon|Tsīdon]]（齐¯多恩）一带来听他讲话（*马可福音* 3:8）。他自己也走进那片地方，有一个不是 [[Yisřāʾél]]（易斯喇¯埃勒）的女人，向他讨桌子上掉下来的碎渣（*马可福音* 7:24-30）。后来，一条船在 Tsoř（措尔）卸货；他们在那里找到一些门徒，住了七天。走的时候，所有的人，==连同妻子和孩子==，把他们一直送到城外，在海滩上跪下祷告（*使徒行传* 21:3-6）。
 
+## 在希腊文里
+
+*TÜ-ros*——重音在 *TÜ*。
+
+在希腊文里，这座城叫（*Turos* / Τύρος）。*Tsoř*（措尔）的 *ts* 变成了 *t*，*o* 变成了 *u*。有了词尾 *-os*，名字就能随句子变化。城里的人叫（*Turioi* / Τύριοι）。
+
+*马太福音* 11:21 把它和 [[Tsidon|Tsīdon]]（齐¯多恩）放在一起说。这两个希伯来名字开头是同一个字母，*ts*。到了希腊文里，一个以 *t* 开头，另一个以 *s* 开头。
+
 ## 另见
 
 它的邻居：[[Tsīdon]]（齐¯多恩）。它供给的东西：[[Levanon|Ləvānōn]]（乐瓦¯诺¯恩）的香柏木。围攻它的人：[[Nevukhadnettsar|Nəvūkhadnètstsař]]（讷武¯桦德聂茨察尔）。它从远方招来的士兵：[[Pāřas]]（帕¯喇斯）。它自己夸自己的话：**kālīl**（卡¯利¯勒）。
@@ -47,7 +55,9 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 צֹר 条。腓尼基语里这个名字写法相同，亚述语写作 *Ṣurru*，从阿马尔那书信起就是这样。Klein 认为普通词 *tsoř*（措尔）的意思是“*岩石、火石*”。
 - [老普林尼《自然史》第 5 卷，76](https://en.wikisource.org/wiki/Natural_History_%28Rackham,_Jones,_%26_Eichholz%29/Book_5)：岛和陆地之间隔着一道很深的海峡，宽七百步。[斯特拉博《地理学》第 16 卷，2, 23](https://www.gutenberg.org/ebooks/44886)，讲到亚历山大的堤道和两个港口。
 - [七十士译本，Brenton 版希腊文本](https://ebible.org/grcbrent/EZK28.htm)，*以西结书* 28:14：“*我把你和基路伯一起，放在上帝的圣山上*”。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 12 次。
 
 ## Source
 
 6865 · צֹר
+G5184 · Τύρος

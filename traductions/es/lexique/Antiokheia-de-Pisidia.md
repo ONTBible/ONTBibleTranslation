@@ -18,7 +18,7 @@ Está lejos del mar, en una meseta alta, en el corazón de la Turquía de hoy. [
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] y [[Barnabas]] suben desde [[Perge|Pergē]]. El sábado, se sientan en la sinagoga. Los invitan a hablar. [[Shaʾul-de-Tarsos|Shāʾūl]] se levanta y cuenta la historia de [[Yisraʾel|Yisřāʾél]], hasta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Hechos de los Apóstoles* 13:14-41). Les piden que vuelvan a hablar de ello el sábado siguiente (*Hechos de los Apóstoles* 13:42).
 
-==Ese día, casi toda la ciudad viene a escuchar== (*Hechos de los Apóstoles* 13:44). Tanta gente pone celosos a una parte de los [[Yehudah|Yəhūdīm]]. Contradicen a [[Shaʾul-de-Tarsos|Shāʾūl]]. Él responde que se vuelve hacia los **gōyim**, los otros pueblos. Sus adversarios ponen contra él a mujeres y hombres importantes de la ciudad, y lo echan junto con [[Barnabas]]. Los dos hombres se sacuden el polvo de los pies y se van (*Hechos de los Apóstoles* 13:50-51).
+==Ese día, casi toda la ciudad viene a escuchar== (*Hechos de los Apóstoles* 13:44). Tanta gente pone celosos a una parte de los [[Ioudaioi|Yəhūdīm]]. Contradicen a [[Shaʾul-de-Tarsos|Shāʾūl]]. Él responde que se vuelve hacia los **gōyim**, los otros pueblos. Sus adversarios ponen contra él a mujeres y hombres importantes de la ciudad, y lo echan junto con [[Barnabas]]. Los dos hombres se sacuden el polvo de los pies y se van (*Hechos de los Apóstoles* 13:50-51).
 
 Los persiguen. En [[Lustra]], gente venida de Antiokheia y de [[Ikonion]] pone a la multitud en contra de [[Shaʾul-de-Tarsos|Shāʾūl]] y le tira piedras. Lo dan por muerto (*Hechos de los Apóstoles* 14:19). Se levanta, y aun así vuelve a ver a los discípulos de Antiokheia (*Hechos de los Apóstoles* 14:21). Todavía lo recordará en una carta a [[Timoteos|Timotheos]] (*2 Timoteo* 3:11).
 
@@ -33,4 +33,4 @@ El país vecino: [[Pisidia]]. La otra ciudad del mismo nombre: [[Antiokheia-de-S
 
 ## Source
 
-— · Ἀντιόχεια ἡ Πισιδία
+G490 · Ἀντιόχεια

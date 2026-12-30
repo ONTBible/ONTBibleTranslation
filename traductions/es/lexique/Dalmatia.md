@@ -30,6 +30,6 @@ El que se va allá: [[Titos|Titos]]. Los otros ausentes: [[Demas|Dēmas]] y [[Kr
 
 ## Source
 
-— · Δαλματία
+G1149 · Δαλματία
 
 Este nombre solo nos llega por el griego.

@@ -53,3 +53,6 @@ Un capítulo más adelante, el texto se explica solo: «*Los he separado de los 
 ## Source
 
 6918 · קָדוֹשׁ
+
+Nature : mot
+Thème : Temple et offrande

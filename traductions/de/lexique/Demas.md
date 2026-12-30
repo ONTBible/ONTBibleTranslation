@@ -31,6 +31,6 @@ Auch [[Kreskes|Krēskēs]] und [[Titos]] sind fortgegangen, aber [[Shaʾul-de-Ta
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G1214 · Δημᾶς
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Δημᾶς.

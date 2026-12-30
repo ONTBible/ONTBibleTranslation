@@ -32,6 +32,12 @@
 
 *西番雅书* 2:4 拿它的名字做文章：*ʿAzzāh（亚兹扎¯°）ʿăzūvāh thihyèh*，“*ʿAzzāh（亚兹扎¯°）必被遗弃*”。这两个词听起来几乎一样。==如果说这个名字让人想到强壮，那么 **nāvīʾ**（纳¯维¯′）让人从里面听出了遗弃。==
 
+## 在希腊文里
+
+*GA-za*——重音在 *GA*。
+
+新约提到它一次，在从 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）往下走的那条路上（*使徒行传* 8:26）。它叫（*Gaza* / Γάζα）（加扎）。开头的 *ʿ* 变成了 *g*。希伯来文双写的 *z* 变成单个，末尾的 *h* 不见了。这个名字像希腊文的词一样变词尾：这一节写的是 *eis Gazan*，“往加沙去”。
+
 ## 另见
 
 邻近的地方：[[Gerar|Gəřāř]]（葛喇¯尔）。
@@ -44,7 +50,9 @@
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/gaza)，第 2 版，2007 年，“Gaza”条：图特摩斯三世以来的埃及基地，后来是非利士人的城。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עַזָּה 条：希腊文、阿拉伯文和亚述文的写法，以及五座城里最南的一座。
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Gaza)，Zondervan 出版，“Gaza”条：“强壮”这个意思，以及商队和军队走的那条路。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 5804 · עַזָּה
+G1048 · Γάζα

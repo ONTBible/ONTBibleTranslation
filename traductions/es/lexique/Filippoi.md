@@ -18,7 +18,7 @@ En el año 42 antes de nuestra era, dos ejércitos romanos combaten delante de l
 
 ## Cantos a medianoche
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] libera a [[La-servante-qui-devine-à-Filippoi|una sirvienta]] a quien sus amos hacían adivinar por dinero. Ellos pierden su ganancia. Lo arrastran, con [[Silas]], a la plaza, ante los jefes. Los acusan: estos hombres son [[Yehudah|Yəhūdīm]], alborotan la ciudad, y nosotros somos romanos (*Hechos de los Apóstoles* 16:16-21).
+[[Shaʾul-de-Tarsos|Shāʾūl]] libera a [[La-servante-qui-devine-à-Filippoi|una sirvienta]] a quien sus amos hacían adivinar por dinero. Ellos pierden su ganancia. Lo arrastran, con [[Silas]], a la plaza, ante los jefes. Los acusan: estos hombres son [[Ioudaioi|Yəhūdīm]], alborotan la ciudad, y nosotros somos romanos (*Hechos de los Apóstoles* 16:16-21).
 
 Los golpean con varas. Les aprietan los pies en un cepo de madera, en el fondo de la cárcel. ==Hacia medianoche cantan, y los otros presos los escuchan== (*Hechos de los Apóstoles* 16:25). La tierra tiembla, las puertas se abren. Nadie huye. [[Le-gardien-de-la-prison-de-Filippoi|El carcelero]] les lava las heridas y les pone la mesa (*Hechos de los Apóstoles* 16:26-34).
 
@@ -39,4 +39,4 @@ Su gente: [[Ludia]], [[Le-gardien-de-la-prison-de-Filippoi|el carcelero]], [[Epa
 
 ## Source
 
-— · Φίλιπποι
+G5375 · Φίλιπποι

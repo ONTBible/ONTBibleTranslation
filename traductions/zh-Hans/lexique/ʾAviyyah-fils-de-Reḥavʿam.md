@@ -43,6 +43,14 @@
 
 人们把他葬在 [[Dawid|Dāwid]]（达¯威德）城里。他的儿子 [[ʾAsaʾ|ʾĀsāʾ]]（阿¯萨¯′）接替他，国中太平了十年。*马太福音* 把他列在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的祖先里（*马太福音* 1:7）。
 
+## 在希腊文里
+
+*a-bi-A*——重音在 *A*。
+
+*马太福音* 1:7 叫他（*Abia* / Ἀβιά）。希伯来文是（*ʾĂviyyāh* / אֲבִיָּה）（阿˘维伊雅¯°）。*v* 变成 *b*，末尾那个不发音的 *h* 不见了。希腊文什么也没加。
+
+在希伯来文里，这个名字说的是“Yāh 是我的父亲”。到了希腊文里，就听不出来了。
+
 ## 另见
 
 父母：父亲 [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆），母亲 [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（玛亚˘桦¯°）。
@@ -68,9 +76,11 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אֲבִיָּה 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 29。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 — · אֲבִיָּה
+G7 · Ἀβιά
 
 叫这个名字的不止一个人；编号 29 是他们共用的。

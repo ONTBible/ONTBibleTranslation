@@ -34,6 +34,14 @@
 
 他的儿子叫 [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]]（萨勒玛¯′）。[[Salmaʾ-pere-de-Boʿaz|Salmāʾ]]（萨勒玛¯′）是 [[Boʿaz]]（博亚兹）的父亲，就是后来娶 [[Rut|Řūth]]（噜¯思）的那个人。[[Boʿaz]]（博亚兹）又是 [[Dawid|Dāwid]]（达¯威德）的曾祖父（*路得记* 4:20-22）。Naḥshōn（纳合硕¯恩）也列在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的祖先里（*马太福音* 1:4）。
 
+## 在希腊文里
+
+*na-as-SON*——重音在 *SON*。
+
+*马太福音* 和 *路加福音* 叫他（*Naassōn* / Ναασσών）。希伯来文有两个音是希腊文没有的，在这个名字里正好挨在一起。*ḥ* 丢掉了，它的位置上是第二个 *a*。*sh* 变成了两个 *s*。
+
+末尾的 *-ōn* 是希伯来文原有的：希腊文什么也没有加。
+
 ## 另见
 
 家人：父亲 [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]]（亚姆米¯纳¯达¯弗）。
@@ -47,7 +55,9 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现十次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 נַחְשׁוֹן 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 5177。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Source
 
 5177 · נַחְשׁוֹן
+G3476 · Ναασσών

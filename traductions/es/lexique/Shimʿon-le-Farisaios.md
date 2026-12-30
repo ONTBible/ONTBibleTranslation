@@ -29,6 +29,14 @@ Luego [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compara. Shimʿōn no le dio agua para 
 
 *Marcos* cuenta una comida en casa de [[Shimʿon-le-lepreux|Shimʿōn el leproso]], donde una mujer derrama también perfume (*Marcos* 14:3). Pero allí lo derrama sobre la cabeza, y la discusión es sobre el precio del perfume (*Marcos* 14:4-5). Algunos ven en ellos dos relatos de una misma escena. El texto no lo dice.
 
+## En griego
+
+*SI-mon* — el acento va en *SI*.
+
+En *Lucas*, se llama (*Simōn* / Σίμων). El griego no tiene ni la *sh* ni la *ʿ* del hebreo: la primera se convirtió en una *s*, la segunda cayó.
+
+El nombre se declina como un nombre griego. Cuando lo llaman, se lee *Simōn* (*Lucas* 7:40); cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le muestra a la mujer, se lee *Simōni*, «a Shimʿōn» (7:44).
+
 ## Ver también
 
 Su invitado: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
@@ -61,5 +69,6 @@ Otras doce personas lo llevan.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Σίμων. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

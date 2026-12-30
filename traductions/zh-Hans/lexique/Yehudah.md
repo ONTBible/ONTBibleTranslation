@@ -42,6 +42,14 @@
 
 *Bəsōřōth* 保留了这个名字。它们写那片土地用 Ἰουδαία，*Ioudaia*，也保留了名字本身的形式 Ἰούδα，*Iouda*；*马太福音*两种都写，只隔五节：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）生在“Ioudaia *的 [[Beit-Leḥem|Béth Lèḥèm]]*（贝思·列鹤姆）”，而它引用的 **nāvīʾ**（纳¯维¯′）说的是“Iouda *地的 [[Beit-Leḥem|Béth Lèḥèm]]*（贝思·列鹤姆）”（*马太福音* 2:1, 6）。中文圣经把它们分成“犹太”和“犹大”。ONT 两处都写 Yəhūdāh（耶胡¯达¯°）：==这是同一个名字==。
 
+## 在希腊文里
+
+*i-u-DAI-a*——重音在 *DAI*。
+
+从这个名字生出三个希腊词：（*Iouda* / Ἰούδα）、（*Ioudaia* / Ἰουδαία）和（*Ioudaios* / Ἰουδαῖος），最后一个指属于 Yəhūdāh（耶胡¯达¯°）的人，用得最多，远远超过另外两个。
+
+在这三个词里，*Yəhūdāh*（耶胡¯达¯°）的两个 *h* 都不见了：希腊文不在词的中间写 *h*，也不在末尾写。剩下的是 *Ioud-*，后面怎么变，要看说的是名字、土地，还是人。
+
 ## 另见
 
 这个支派的名字是从谁来的：[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh（耶胡¯达¯°），Yaʿăqov（雅亚˘廓弗）的儿子]]。叫同一个 **shém**（谢姆）的还有：[[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh（耶胡¯达¯°），Yéshūaʿ（叶舒¯娅鄂）的兄弟]]、[[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]（耶胡¯达¯°·以¯什-客哩伊约¯思）。
@@ -56,9 +64,12 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יְהוּדָה 条：*创世记* 29:35 的解释，书中说是“可疑的”；还有亚述文写的这个名字，*Ia-u-du*。
 - [D. D. Luckenbill，*Ancient Records of Assyria and Babylonia*](https://archive.org/details/LuckenbillAncientRecordsAssyria02)，1927 年，第二卷，第 240 号：辛那赫里布攻打“*Hezekiah, the Jew (Iaudai)*”的那次出征。
 - [*Trésor de la langue française*](https://www.cnrtl.fr/etymologie/juif)，见法语“juif”（犹太人）的词源：来自拉丁文 *Judaeus*，希腊文 *Ioudaios*，希伯来文 *yəhūdī*（耶胡¯迪¯）。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 51 次。
 
 ## Source
 
 3063 · יְהוּדָה
+G2449 · Ἰουδαία
+G2455 · Ἰούδας
 
 这个编号也用于那个人，Yaʿăqov 的儿子。*但以理书*和*以斯拉记*的阿拉米语把这片土地写作 יְהוּד，*Yəhūd*，它有自己的编号，3061。

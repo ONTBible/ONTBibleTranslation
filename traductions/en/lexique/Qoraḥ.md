@@ -44,6 +44,14 @@ One verse says it separately, and it changes everything: “*and the sons of Qo�
 
 The Bəřīth Ḥădāshāh mentions him once, in a list of warnings: “*the challenge of Qořaḥ*” (*Jude* 11).
 
+## In Greek
+
+*KOH-ray* — the stress is on *KOH*.
+
+*Jude* writes (*Kore* / Κόρε). The *q* has become a *k*. At the end, the *ḥ*, that breath from the back of the throat, has disappeared: Greek has no letter for it, and the name stops on a vowel.
+
+In Hebrew, you can hear “the bald one” in it, or else “ice”. In Greek, *Kore* no longer says either one.
+
 ## See also
 
 His tribe: [[Léwī]]. Those he challenges: [[Mosheh|Moshèh]] and [[ʾAhăřon]]. Those who rise up with him: the tribe of [[Reʾuven|Řəʾūvén]].
@@ -65,9 +73,11 @@ Three other people bear it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 37 times, for several men; eleven times, it is in the title of a psalm.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under קֹרַח: “baldness”, with a question mark.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/korah), 2nd ed., 2007, in the article “Korah”: the story weaves together two challenges, that of Qořaḥ against ʾAhăřon and that of Dāthān and ʾĂvīřām against Moshèh.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · קֹרַח
+G2879 · Κόρε
 
 Several people bear this name; the number 7141 belongs to all of them.

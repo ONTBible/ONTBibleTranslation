@@ -23,6 +23,6 @@ Dice también que son «*notables*» entre los **shəlīḥīm**, los enviados. 
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2458 · Ἰουνία
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἰουνία.

@@ -45,6 +45,14 @@ Sie sammelt Ähren auf einem Feld, und ==ihr Zufall fiel== — der Text betont e
 
 *Matthäus* 1:5 behält sie in der Linie von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „[[Boʿaz]] *zeugte [[ʿOved|ʿŌvéd]], von Řūth*“.
 
+## Auf Griechisch
+
+*RUTH* — eine einzige Silbe.
+
+*Matthäus* schreibt (*Routh* / Ῥούθ). Der Name hat sich kaum verändert. Das griechische *ou* gibt das *ū* des Hebräischen wieder, und das *th* am Ende ist geblieben.
+
+Der Name bekommt keine Endung. In der Liste von *Matthäus* zeigt das kleine Wort davor, „von der“, dass von einer Frau die Rede ist.
+
 ## Siehe auch
 
 Das Haus: [[Naʿomi|Noʿŏmī]], ihre Schwiegermutter, [[ʾĔlīmèlèkh]], dessen Haus sie wieder aufrichtet, [[Boʿaz]], ihr *goʾél*, [[ʿŌvéd]], ihr Sohn.
@@ -62,3 +70,4 @@ Das Volk, aus dem sie kommt: [[Mōʾāv]]. Was sie tut: **ḥèsèd**, **dāvaq*
 ## Source
 
 7327 · רוּת
+G4503 · Ῥούθ

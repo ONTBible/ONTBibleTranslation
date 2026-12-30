@@ -69,3 +69,6 @@ neshamah · nishmato · nəshāmāh
 ## Source
 
 5397 · נְשָׁמָה
+
+Nature : mot
+Thème : corps

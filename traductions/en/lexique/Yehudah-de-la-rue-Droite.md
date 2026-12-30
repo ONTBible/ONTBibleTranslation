@@ -18,6 +18,14 @@ On the road to [[Dammeseq|Dammèsèq]], a light has made [[Shaʾul-de-Tarsos|Sh�
 
 He is staying with Yəhūdāh. We learn this from the order that the Lord gives to a disciple: go “*into the street called Straight*”, and look for [[Shaʾul-de-Tarsos|Shāʾūl]] “*in the house of Yəhūdāh*” (*Acts of the Apostles* 9:11). Was Yəhūdāh himself a disciple? The text says nothing about it.
 
+## In Greek
+
+*ee-OO-dahs* — the stress is on *OO*.
+
+His name is found only once, in the form (*Iouda* / Ἰούδα): “*in the house of Yəhūdāh*” (*Acts of the Apostles* 9:11). Without this “of”, it would be *Ioudas*, with an *s* at the end.
+
+The two *h*'s of the Hebrew name are no longer written.
+
 ## The same name
 
 Eleven other people bear it.
@@ -43,5 +51,6 @@ Eleven other people bear it.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
-The New Testament is in Greek and writes this name only this way: Ἰούδας. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

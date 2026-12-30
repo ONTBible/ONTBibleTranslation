@@ -25,6 +25,14 @@ Su movimiento queda inacabado. Toma a [[ʾAvřāhām]], [[Sarai|Sāřay]] y [[L�
 
 ==El padre comienza el viaje que el hijo acabará.== El *lèkh-ləkhā* que abre *Bə-řéʾshīth* 12 no lanza, pues, un movimiento: ==retoma un movimiento detenido==.
 
+## En griego
+
+*THA-ra* — el acento va en *THA*.
+
+*Lucas* escribe (*Thara* / Θάρα), en su lista de los antepasados (3:34). La *t* de *Tèřaḥ* se ha vuelto *th*, y las dos vocales son *a*.
+
+La *ḥ* del final, ese soplo del fondo de la garganta, ha desaparecido: el nombre griego se detiene en la vocal.
+
 ## Ver también
 
 Su casa: [[Naḥor-fils-de-Serug|Nāḥōř]], su padre; sus hijos [[ʾAvřāhām]], [[Naḥor-fils-de-Teraḥ|Nāḥōř]] y [[Hāřān]]; su nieto [[Lōt]].
@@ -38,7 +46,9 @@ Lo que toca su historia: Ur de los [[Kasdīm]] y el culto de la luna, y el viaje
 - [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen 18, T, páginas 483-484, en la entrada *turāḫu*, «íbice».
 - [*Encyclopaedia Judaica*, artículo «Terah»](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/terah), para la pista de la luna y para la ciudad vecina de Ḥāřān.
 - [*Ancient Mesopotamian Gods and Goddesses*, artículo «Nanna/Suen»](https://web.archive.org/web/20250115131043/https://oracc.museum.upenn.edu/amgg/listofdeities/nannasuen/index.html), proyecto Oracc, para el dios luna en Ur y en Ḥāřān.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 8646 · תֶּרַח
+G2291 · Θάρα

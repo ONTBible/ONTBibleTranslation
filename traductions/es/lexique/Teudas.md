@@ -24,6 +24,6 @@ Theudas se levantó diciendo «*que él era alguien*» (*Hechos de los Apóstole
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2333 · Θευδᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Θευδᾶς.

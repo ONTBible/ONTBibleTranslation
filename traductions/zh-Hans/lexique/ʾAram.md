@@ -30,6 +30,12 @@
 
 它也进了圣经：但以理书的一部分（2:4 至 7:28），以斯拉记的几段，耶利米书的一节（10:11），还有创世记里 [[Lavan|Lāvān]]（拉¯瓦¯恩）说的两个词（31:47）。*Sefar Gibbaraya* 就是用这种语言写的。
 
+## 在希腊文里
+
+*sü-RI-a*——重音在 *RI*。
+
+在这里，希腊文没有照抄希伯来文（*ʾĂřām* / אֲרָם）（阿˘喇¯姆）的读音，用的是另一个名字：（*Suria* / Συρία），叙利亚。这个国家的人是（*Suros* / Σύρος），*路加福音* 4:27 就这样说 [[Naʿaman|Naʿămān]]（纳亚˘玛¯恩）。这两个词里都看不出 *ʾĂřām*（阿˘喇¯姆）。
+
 ## 另见
 
 家人：父亲 [[Shem-fils-de-Noaḥ|Shém]]（谢姆）；兄弟 [[ʿÉlām]]（蔼拉¯姆）、[[ʾAssur|ʾAshshūř]]（阿什舒¯尔）、[[ʾAřpakhshad]]（阿尔帕赫沙德）、[[Loud|Lūd]]（鲁¯德）。
@@ -49,7 +55,9 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אֲרָם 条，关于这个民族和它的亚述语名称 *Aramu*。==Klein==，*Etymological Dictionary*，给出“高地”的读法；Brown、Driver、Briggs 引用它时有所保留。
 - [D. D. Luckenbill，*Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient-records-of-assyria-and-babylonia-vol-1)，1926 年，第 1 卷，第 287 号，关于二十八次渡过幼发拉底河。
 - [*Encyclopaedia Judaica*，“Aramaic”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/aramaic)，关于波斯人的官方语言，和圣经里阿拉米语段落的清单。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 9 次。
 
 ## Source
 
 758 · אֲרָם
+G4947 · Συρία

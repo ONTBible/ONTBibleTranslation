@@ -66,4 +66,6 @@ Sicher weiß man es nicht. Ein Vorschlag lautet: Es gab zwei Erzählungen, die e
 
 3068 + 430 · יְהוָה אֱלֹהִים
 
+Nature : mot
+
 Es sind zwei Wörter, und jedes hat seine eigene Nummer. *Genesis* 2 und 3 sagen sie zusammen.

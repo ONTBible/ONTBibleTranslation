@@ -14,7 +14,7 @@
 
 Yōséf ist reich. Er kommt aus [[Harimathaia]], einer Stadt in [[Yehudah|Yəhūdāh]], und er sitzt im Rat, in [[Yerushalayim|Yəřūshālayim]]. Dieser Rat hat [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dem Statthalter ausgeliefert. Er war nicht einverstanden. *Lukas* nennt ihn gut und **tsaddīq**, einen aufrechten Mann (*Lukas* 23:50-51).
 
-*Johannes* fügt hinzu, dass er ein Jünger von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] war, „*aber heimlich, aus Furcht vor den [[Yehudah|Yəhūdīm]]*“ (*Johannes* 19:38).
+*Johannes* fügt hinzu, dass er ein Jünger von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] war, „*aber heimlich, aus Furcht vor den [[Ioudaioi|Yəhūdīm]]*“ (*Johannes* 19:38).
 
 ## Er wagt es
 
@@ -25,6 +25,12 @@ Yōséf ist reich. Er kommt aus [[Harimathaia]], einer Stadt in [[Yehudah|Yəhū
 Yōséf kauft ein Leinentuch und wickelt den Leichnam darin ein. [[Naqdimon|Nikodēmos]] bringt Myrrhe und Aloe (*Johannes* 19:39). Sie legen ihn in ein Grab, das in den Felsen gehauen ist und in das noch niemand gelegt worden war.
 
 *Matthäus* sagt genauer, dass es das neue Grab von Yōséf selbst war. Er wälzt einen großen Stein vor den Eingang, „*und er ging fort*“ (*Matthäus* 27:60). Frauen haben gesehen, wohin der Leichnam gelegt wurde.
+
+## Auf Griechisch
+
+*i-o-SSÄF* — betont wird *SSÄF*.
+
+Das Griechische schreibt (*Iōsēf* / Ἰωσήφ) und fügt am Ende nichts an. Der Name behält also überall dieselbe Form. Als man den Leichnam „dem Yōséf“ gibt (*Markus* 15:45), zeigt nur das kleine Wort davor, *tō*, „dem“, dass er ihn bekommt.
 
 ## Derselbe Name
 
@@ -49,5 +55,6 @@ Neun weitere Personen tragen ihn.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἰωσήφ. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

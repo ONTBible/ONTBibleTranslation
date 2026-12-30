@@ -4,7 +4,7 @@
 
 *kai-SSA-réï-a* — betont wird *SSA*.
 
-- *ss* (geschrieben *s*): immer scharf wie in „Wasser“, und am Wortende deutlich zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 - *r*: mit der Zungenspitze gerollt, „rrr“, wie im Spanischen, Italienischen oder Arabischen.
 
 ## Der **Shém**
@@ -34,4 +34,5 @@ Der ihr seinen Namen gibt: [[Filippos-tetrarque-de-l-Itouraia|Filippos]]. Der an
 
 ## Source
 
-— · Καισάρεια ἡ Φιλίππου
+G2542 · Καισάρεια
+G5376 · Φίλιππος

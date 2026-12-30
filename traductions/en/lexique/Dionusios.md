@@ -24,6 +24,6 @@ Some men curious about new ideas bring [[Shaʾul-de-Tarsos|Shāʾūl]] there so 
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G1354 · Διονύσιος
 
 This name comes to us only from the Greek of the New Testament: Διονύσιος.

@@ -12,7 +12,7 @@
 
 ## Die Stadt
 
-Sie ist der große Hafen von [[Mitsrayim|Mitsřayim]]. Ein Damm verbindet die Küste mit einer Insel, und so entstehen zwei Häfen. Auf der Insel steht ein Turm aus weißem Stein, mehr als 100 Meter hoch, der Pharos. Zur Zeit von [[Shaʾul-de-Tarsos|Shāʾūl]] ist nur [[Rome|Rōmē]] größer. Viele [[Yehudah|Yəhūdīm]] leben dort, in ihrem eigenen Viertel, mit ihren Synagogen.
+Sie ist der große Hafen von [[Mitsrayim|Mitsřayim]]. Ein Damm verbindet die Küste mit einer Insel, und so entstehen zwei Häfen. Auf der Insel steht ein Turm aus weißem Stein, mehr als 100 Meter hoch, der Pharos. Zur Zeit von [[Shaʾul-de-Tarsos|Shāʾūl]] ist nur [[Rome|Rōmē]] größer. Viele [[Ioudaioi|Yəhūdīm]] leben dort, in ihrem eigenen Viertel, mit ihren Synagogen.
 
 ==Hier wurde die hebräische Bibel ins Griechische übersetzt==, vom dritten Jahrhundert vor unserer Zeitrechnung an. Diese Übersetzung nennt man die Septuaginta. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert sie oft in seinen Briefen.
 
@@ -33,9 +33,9 @@ Der Mann: [[Apollos|Apollōs]]. Das Land: [[Mitsrayim|Mitsřayim]]. Eine andere 
 ## Woher wir das wissen
 
 - ==Der griechische Text==, in der Ausgabe [SBLGNT](https://sblgnt.com/), 2010. Der Name der Stadt steht dort nicht; „Alexandriner“ oder „aus Alexandreia“ steht dort viermal, immer in der *Apostelgeschichte*.
-- [„Alexandria“, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/alexandria.html), 1939: die Gründung, der Damm, der Turm, das Viertel der [[Yehudah|Yəhūdīm]] und die griechische Übersetzung.
+- [„Alexandria“, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/alexandria.html), 1939: die Gründung, der Damm, der Turm, das Viertel der [[Ioudaioi|Yəhūdīm]] und die griechische Übersetzung.
 - [„Antioch, in Syria“, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/antioch-in-syria.html), 1939: die drei größten Städte des Reiches, Rōmē, Alexandreia, Antiokheia.
 
 ## Source
 
-— · Ἀλεξάνδρεια
+G221 · Ἀλεξανδρεύς

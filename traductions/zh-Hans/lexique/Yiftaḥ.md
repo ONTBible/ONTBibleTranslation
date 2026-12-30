@@ -44,6 +44,14 @@ Yiftāḥ（易夫塔¯合）把这片土地的来历一条一条讲给他听。
 
 Yiftāḥ（易夫塔¯合）审判 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）六年，然后死了。*撒母耳记上* 12:11 说到 **YHWH** 派来解救百姓的人，里面有他的名字。*希伯来书*也提到他（*希伯来书* 11:32）。
 
+## 在希腊文里
+
+*i-êf-THA-ê*——重音在 *THA*。
+
+*希伯来书*这封信叫他（*Iefthae* / Ἰεφθάε）。*f* 留着，*Yiftāḥ*（易夫塔¯合）的 *t* 变成了 *th*。
+
+希腊文没有 *ḥ* 这个音。名字的末尾，希伯来文从喉咙深处呼气的地方，写的是一个元音，*e*。动词“打开”，在里面听不到了。
+
 ## 另见
 
 家人：父亲 [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]]（吉勒亚¯德）。
@@ -53,9 +61,11 @@ Yiftāḥ（易夫塔¯合）审判 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃�
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 29 次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יִפְתָּח 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 3316。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · יִפְתָּח
+G2422 · Ἰεφθάε
 
 编号 3316 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。

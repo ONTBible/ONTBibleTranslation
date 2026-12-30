@@ -16,6 +16,12 @@ Zwei kleine Bücher der Bibel tragen die Namen von zwei **nəvīʾīm**, Männer
 
 Hier stehen die beiden Namen wieder hintereinander: ʿĀmōs, Sohn von [[Naḥum-fils-d-Esli|Naḥūm]] (*Lukas* 3:25). Aber es sind andere Männer, ein Vater und ein Sohn, die lange nach der Rückkehr aus [[Bavel|Bāvèl]] gelebt haben. Ihre Familie hat diese Namen vielleicht im Gedanken an die Bücher gewählt. Der Text sagt nichts davon.
 
+## Auf Griechisch
+
+*a-MOSS* — betont wird *MOSS*.
+
+Nur *Lukas* 3:25 nennt ihn: (*Amōs* / Ἀμώς). Nur eines fehlt, das *ʿ* am Anfang: Das Griechische kann es nicht schreiben. Ohne es sieht man die Ähnlichkeit mit *ʿāmas*, „eine Last tragen“, nicht mehr. Das *s* am Ende ist das des Hebräischen: Es ist keine angehängte Endung.
+
 ## Siehe auch
 
 Das Haus: [[Naḥum-fils-d-Esli|Naḥūm]], der Vater.
@@ -37,5 +43,6 @@ Eine weitere Person trägt ihn.
 ## Source
 
 — · עָמוֹס
+G301 · Ἀμώς
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἀμώς. Das Hebräische, das hier steht, ist der Name, der dahinter steht.
+Das Hebräische hier ist der Name, der dahintersteht.

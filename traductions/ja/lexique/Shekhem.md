@@ -36,6 +36,14 @@
 
 町は、今はナブルスと呼ばれています。ギリシア語の[[Neapolis|Neapolis]]（ネアポリ゚ㇲ′）、「新しい町」から来た名です。
 
+## ギリシア語で
+
+*sü-KHEM* — *KHEM*を強く発音します。
+
+*使徒言行録*は(*Sukhem* / Συχέμ)と書きます。ギリシア語には*sh*の音がないので、*s*を置きました。真ん中の*kh*は残っています。ヘブライ語ではごく短い最初の母音が、*u*になりました。
+
+ヘブライ語では、この名は「肩」という語でもあります。ギリシア語では、もう町の名でしかありません。
+
 ## あわせて読む
 
 そこで足を止める人：[[ʾAvřāhām]]（アヴラーハーㇺ）、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）。次に足を止めるところ：[[Bet-ʾEl|Béth-ʾÉl]]（ベーㇲ゚＝エーㇽ゚）。その地：[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）。
@@ -45,7 +53,9 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。引いた節はすべてこれで読みました。町の名は63回現れ、ほかに何人かの人の名としても現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שְׁכֶםの二つの項：肩、山の肩、そしてナブルスについて。
 - [*International Standard Bible Encyclopedia*、「Shechem」の項](https://www.internationalstandardbible.com/S/shechem.html)、1939年。二つの山のあいだの通り道について。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 7927 · שְׁכֶם
+G4966 · Συχέμ

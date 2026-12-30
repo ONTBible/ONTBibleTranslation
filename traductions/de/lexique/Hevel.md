@@ -39,6 +39,14 @@ Hèvèl spricht in der ganzen Erzählung kein einziges Wort. Sein Bruder steht a
 
 ==Der Dunst hat sich aufgelöst, aber die Stimme bleibt.== Wenn [[Shet|Shéth]] geboren wird, spricht seine Mutter seinen Namen noch einmal aus: ein anderer Same „*anstelle von Hèvèl*“ (*Genesis* 4:25).
 
+## Auf Griechisch
+
+*HA-bél* — betont wird *HA*.
+
+Das Neue Testament nennt ihn (*Habel* / Ἅβελ). Das *h* von (*Hèvèl* / הֶבֶל) ist kein Buchstabe mehr, sondern ein kleines Zeichen vor dem Ἅ. Das *v* wird *b* geschrieben, und der erste Vokal ist zu *a* geworden. Daher kommt unser „Abel“, ohne den Hauch am Anfang.
+
+Im Griechischen hört man in dem Namen den „Dunst“ nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Ḥawwāh]], die Mutter, [[Qayin]], der Bruder, [[Shet|Shéth]], nach ihm geboren.
@@ -50,7 +58,9 @@ Was an der Tür seines Bruders lauert: die **ḥattāʾth**.
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Sein Name steht dort achtmal, immer in *Genesis* 4.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort הֶבֶל, für die Bedeutung „Dunst, Atem“ (*Jesaja* 57:13, *Sprichwörter* 21:6) und für den Vergleich mit *ablu*, „Sohn“, der als möglich gilt.
 - [*Encyclopaedia Judaica*, „Abel“](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/abel): Die Herkunft des Namens ist nicht klar, und der Text erklärt ihn nicht. Der Artikel vergleicht auch die beiden Gaben.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 4-mal.
 
 ## Source
 
 1893 · הֶבֶל
+G6 · Ἅβελ

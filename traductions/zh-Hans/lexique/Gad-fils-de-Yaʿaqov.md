@@ -34,6 +34,12 @@ Gād（加¯德）和他的邻居们回答说，他们也害怕过。将来有�
 
 后来，[[ʾAssur|ʾAshshūř]]（阿什舒¯尔）的 **mèlèkh**（麦列赫）把 Gād（加¯德）带到远方去了（*历代志上* 5:26）。*耶利米书* 写到 [[ʿAmmon|ʿAmmōn]]（亚姆摩¯恩）的人住进了 Gād（加¯德）的城，并且问：“[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）*没有儿子吗？没有继承人吗？*”（*耶利米书* 49:1）。
 
+## 在希腊文里
+
+*GAD*——只有一个音节。
+
+新约叫他（*Gad* / Γάδ），只有一次，在各支派的名单里（*启示录* 7:5）。（*Gād* / גָּד）（加¯德）的每一个音，希腊文都有对应的字母：什么也没有丢，末尾也什么都没有加。这个名字从一种语言到另一种语言，一点没变。
+
 ## 另见
 
 父母：父亲 [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（易斯喇¯埃勒），母亲 [[Zilpah|Zilpāh]]（济勒帕¯°）。
@@ -53,9 +59,11 @@ Gād（加¯德）和他的邻居们回答说，他们也害怕过。将来有�
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 57 次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 גָּד 条。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · גָּד
+G1045 · Γάδ
 
 叫这个名字的不止一个人；编号 1410 是他们共用的。

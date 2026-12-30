@@ -4,7 +4,7 @@
 
 *kai-SSA-réï-a* — betont wird *SSA*.
 
-- *ss* (geschrieben *s*): immer scharf wie in „Wasser“, und am Wortende deutlich zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 - *r*: mit der Zungenspitze gerollt, „rrr“, wie im Spanischen, Italienischen oder Arabischen.
 
 ## Der **Shém**
@@ -43,4 +43,4 @@ Der sie baut: [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]. Die dort leben
 
 ## Source
 
-— · Καισάρεια
+G2542 · Καισάρεια

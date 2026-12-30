@@ -34,6 +34,14 @@
 
 [[Yonah|Yōnāh]]（约¯纳¯°）在水底说：“*sūf（苏¯夫）缠住了我的头*”（*约拿书* 2:6 (2:5)）。这里是水草。还有 *申命记* 1:1，单单提到一个 Sūf（苏¯夫），就在 [[Mosheh|Moshèh]]（摩榭°）向百姓讲话的地方附近。那是一个村子，还是那片海，我们不知道。
 
+## 在希腊文里
+
+*THA-las-sa*——重音在 *THA*。
+
+这里，希腊文没有沿用希伯来文的名字，而是换了一个：（*Eruthra Thalassa* / Ἐρυθρὰ Θάλασσα），红海（*使徒行传* 7:36；*希伯来书* 11:29）。
+
+*Thalassa*（撒拉斯萨）是海，*eruthros*（皑˘嚧思喽斯）是红色。*sūf*（苏¯夫）这个词没有照着音写过来，它所指的芦苇也就看不见了。
+
 ## 另见
 
 伸出手的人：[[Mosheh|Moshèh]]（摩榭°）。离开的国家：[[Mitsrayim|Mitsřayim]]（米茨喇易姆）。另一处停住的水：[[Yarden|Yařdén]]（雅尔代恩）。
@@ -44,7 +52,10 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 סוּף 条：先是芦苇，然后是海。
 - [“Red Sea”，*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/R/red-sea.html)，1939 年：这个名字和两个海湾。关于 *申命记* 1:1，见 [“Suph”，*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/suph.html)，1939 年。
 - [“Yam Suph”，英文*维基百科*](https://en.wikipedia.org/wiki/Yam_Suph)：各种推测的位置，以及 James Hoffmeier 指出的埃及词 *pꜣ-ṯwfj*，“纸莎草沼泽”。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 5488 · סוּף
+G2063 · Ἐρυθρός
+G2281 · Θάλασσα

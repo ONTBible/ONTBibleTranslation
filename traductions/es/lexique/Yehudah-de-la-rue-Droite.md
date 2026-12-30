@@ -18,6 +18,14 @@ En el camino de [[Dammeseq|Dammèsèq]], una luz dejó ciego a [[Shaʾul-de-Tars
 
 Se aloja en casa de Yəhūdāh. Lo sabemos por la orden que el Señor da a un discípulo: ve «*a la calle llamada Recta*», y busca a [[Shaʾul-de-Tarsos|Shāʾūl]] «*en la casa de Yəhūdāh*» (*Hechos de los Apóstoles* 9:11). ¿Era discípulo el propio Yəhūdāh? El texto no dice nada de ello.
 
+## En griego
+
+*i-U-das* — el acento va en *U*.
+
+Su nombre solo se lee una vez, en la forma (*Iouda* / Ἰούδα): «*en la casa de Yəhūdāh*» (*Hechos de los Apóstoles* 9:11). Sin ese «de», se diría *Ioudas*, con una *s* al final.
+
+Las dos *h* del nombre hebreo ya no se escriben.
+
 ## El mismo nombre
 
 Otras once personas lo llevan.
@@ -43,5 +51,6 @@ Otras once personas lo llevan.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰούδας. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

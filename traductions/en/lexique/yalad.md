@@ -50,3 +50,6 @@ wa-yoled · yaldah
 ## Source
 
 3205 · יָלַד
+
+Nature : verbe
+Thème : famille

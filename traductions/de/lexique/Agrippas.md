@@ -22,7 +22,7 @@ Der Aufenthalt zieht sich hin. [[Festos|Fēstos]] erzählt ihm von einem Gefange
 
 Agrippas und [[Bernike|Bernikē]] betreten den Saal mit großem Prunk, umgeben von Offizieren und angesehenen Leuten. Man führt [[Shaʾul-de-Tarsos|Shāʾūl]] herein, der Ketten trägt. Der Statthalter stellt den Fall vor, aber der König erteilt das Wort: „*Es ist dir erlaubt, für dich selbst zu sprechen*“ (*Apostelgeschichte* 26:1).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] streckt die Hand aus und beginnt. Er sagt, er sei froh, sich vor Agrippas erklären zu können, denn dieser kenne die Bräuche der [[Yehudah|Yəhūdīm]] und ihre Streitfragen gut (*Apostelgeschichte* 26:3). Er erzählt ihm sein Leben. Er hat die Jünger von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verfolgt. Dann, auf dem Weg nach [[Dammeseq|Dammèsèq]], mitten am Tag, hat ihn ein Licht zu Boden geworfen, das stärker war als die Sonne. Mehrmals hält er inne und wendet sich an ihn: „*König Agrippas*“.
+[[Shaʾul-de-Tarsos|Shāʾūl]] streckt die Hand aus und beginnt. Er sagt, er sei froh, sich vor Agrippas erklären zu können, denn dieser kenne die Bräuche der [[Ioudaioi|Yəhūdīm]] und ihre Streitfragen gut (*Apostelgeschichte* 26:3). Er erzählt ihm sein Leben. Er hat die Jünger von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verfolgt. Dann, auf dem Weg nach [[Dammeseq|Dammèsèq]], mitten am Tag, hat ihn ein Licht zu Boden geworfen, das stärker war als die Sonne. Mehrmals hält er inne und wendet sich an ihn: „*König Agrippas*“.
 
 ## Eine Frage, auf die der König nicht antwortet
 
@@ -42,6 +42,6 @@ Der König steht auf und alle mit ihm. Abseits sagen sie zueinander, dass dieser
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G67 · Ἀγρίππας
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀγρίππας.

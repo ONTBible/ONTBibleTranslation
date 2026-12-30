@@ -30,6 +30,14 @@
 
 这个支派还给北边出了一个王：[[Baʿshaʾ|Baʿshāʾ]]（巴鄂沙¯′），==Yissākhāř（易斯萨¯桦¯尔）家的人==，他谋反，夺了王位（*列王纪上* 15:27）。
 
+## 在希腊文里
+
+*is-sa-KHAR*——重音在 *KHAR*。
+
+*启示录*数各支派的时候，写作（*Issakhar* / Ἰσσαχάρ）（7:7）。开头的 *yi* 变成了单单一个 *i*。希腊文有两个 *s*，它的 *kh* 对着希伯来文的 *kh*。
+
+这个名字没有希腊文的词尾。“工钱”，*sākhāř*（萨¯桦¯尔），在里面听不到了。
+
 ## 另见
 
 它的名字来自这个人：[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易斯萨¯桦¯尔）。
@@ -43,9 +51,11 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现 43 次：35 次指支派，七次指那个人，一次指圣所的一个守门人（*历代志上* 26:5）。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יִשָּׂשכָר 条。他们列出两种读法，“有工钱”和“工钱之人”，并认为词源不能确定。
 - [Geoffrey Khan，*The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163)，2020 年，第 I 卷，第 103 页：读这个名字的两种方式。他起初觉得第二种更古老；但它也可能只是读经时的一种小心，免得把两个挨着的字母混在一起。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 3485 · יִשָּׂשכָר
+G2466 · Ἰσσαχάρ
 
 这个编号也用于那个人，七次，还有 ʿOved-ʾEdom 家的一个守门人（*历代志上* 26:5）；希伯来文本提到支派要多得多，三十五次。

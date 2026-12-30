@@ -35,4 +35,4 @@ El que se va allá más tarde: [[Kreskes|Krēskēs]]. Las ciudades del mediodía
 
 ## Source
 
-— · Γαλατία
+G1053 · Γαλατία

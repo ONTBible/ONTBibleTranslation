@@ -57,3 +57,6 @@
 ## Source
 
 802 · אִשָּׁה
+
+Nature : mot
+Thème : famille

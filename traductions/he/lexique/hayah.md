@@ -51,3 +51,6 @@ wa-yehi · wa-yehi-khen · wa-yehi ʾor · yehi · we-ha-ʾaretz haytah · bi-he
 ## Source
 
 1961 · הָיָה
+
+Nature : verbe
+Thème : vie et mort

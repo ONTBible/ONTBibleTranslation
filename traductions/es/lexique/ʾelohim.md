@@ -64,3 +64,5 @@ Allí donde el rey no estaba, la estatua decía: ==aquí manda él==. Así que t
 ## Source
 
 430 · אֱלֹהִים
+
+Nature : mot

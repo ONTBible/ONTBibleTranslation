@@ -23,6 +23,6 @@ Er sagt auch, dass sie „*herausragend*“ sind unter den **shəlīḥīm**, de
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2458 · Ἰουνία
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἰουνία.

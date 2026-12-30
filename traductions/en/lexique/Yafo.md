@@ -24,6 +24,14 @@ In the *Bəřīth Ḥădāshāh*, a disciple dies there, *Tabita* — *Dorkas* i
 
 So the corpus places ==two envoys at the same port==. One goes down there to flee a city of the **gōyim**; the other receives there the order to enter the house of one of them. And the *bəsōřāh* of [[Mattityahu|Mattithyāhū]] calls [[Kefaʾ|Kéfāʾ]] “*son of [[Yonah|Yōnāh]]*” (*Matthew* 16:17); in *John* 1:42, the editions are divided between “son of [[Yonah|Yōnāh]]” and “son of [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]”. The text does not point out the coincidence; it leaves it there.
 
+## In Greek
+
+*ee-OHP-peh* — the stress is on *OHP*.
+
+*Acts of the Apostles* writes (*Ioppē* / Ἰόππη). The *y* of *Yāfō* has become an *i*, and the *f* a double *p*. The vowels have changed too. The ending *-ē* can change with the role of the name in the sentence: *Ioppēn*, *Ioppēs*.
+
+Our “Joppa” comes from this form.
+
 ## See also
 
 The one who goes down there to flee: [[Yōnāh]], toward [[Tařshīsh]]. The one who is sent there: [[Kéfāʾ]]. Where the wood comes from: [[Levanon|Ləvānōn]].
@@ -42,3 +50,4 @@ Yafoʾ
 ## Source
 
 3305 · יָפוֹ
+G2445 · Ἰόππη

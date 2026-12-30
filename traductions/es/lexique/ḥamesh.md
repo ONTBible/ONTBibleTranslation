@@ -54,3 +54,6 @@ Cuando el número se engancha a lo que cuenta, *ḥămishshāh* se vuelve *ḥă
 ## Source
 
 2568 · חָמֵשׁ
+
+Nature : mot
+Thème : temps et nombres

@@ -53,3 +53,6 @@ La palabra elegida no prueba nada por sí sola, porque **ʾèḥād** es el «un
 ## Source
 
 259 · אֶחָד
+
+Nature : mot
+Thème : temps et nombres

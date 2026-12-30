@@ -4,7 +4,7 @@
 
 *ssa-LO-mä* — betont wird *LO*.
 
-- *ss* (geschrieben *s*): immer scharf, wie in „Wasser“, und auch am Wortende zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 
 ## Der **Shém**
 

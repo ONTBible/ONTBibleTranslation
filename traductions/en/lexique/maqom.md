@@ -55,3 +55,6 @@ The difference is in the picture each one starts from. Aristotle compares a plac
 ## Source
 
 4725 · מָקוֹם
+
+Nature : mot
+Thème : maison et objets

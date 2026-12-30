@@ -38,3 +38,5 @@
 ## Source
 
 307 · אַחְמְתָא
+
+Langue : araméen

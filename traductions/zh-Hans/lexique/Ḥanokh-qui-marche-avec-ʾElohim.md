@@ -47,6 +47,14 @@ Jude 的信写出了他的名字：“*从* ʾĀdām（阿¯达¯姆）*数起�
 
 可见 *Bəřīth Ḥădāshāh*（伯哩¯思·海˘达¯沙¯°）里有一封信，把这卷书里的话当作真正的预言来接受。==只有一封，但已经够了：可见 Ḥănōkh（海˘诺¯赫）的名字是有分量的。==
 
+## 在希腊文里
+
+*hê-NOKH*——重音在 *NOKH*。
+
+*路加福音* 3:37、*希伯来书* 11:5 和 *犹大书* 1:14 都写作（*Henōkh* / Ἑνώχ）。这个希伯来名字开头和结尾是两个不同的字母，*ḥ* 和 *kh*。希腊文把它们分得清楚：开头是一口气，*h*；末尾是 *kh*。
+
+它没有加任何词尾。中文圣经写作“以诺”，头尾这两个音都没有了。
+
 ## 另见
 
 同一个 **shém**（谢姆），另一个人也有：[[Ḥanokh-fils-de-Qayin|Ḥănōkh]]（海˘诺¯赫），[[Qayin]]（喀易恩）的儿子，父亲用他的名字给一座城起了名。
@@ -70,9 +78,11 @@ Jude 的信写出了他的名字：“*从* ʾĀdām（阿¯达¯姆）*数起�
 - [R. H. Charles，*The Book of Enoch*](https://www.gutenberg.org/ebooks/77935)，1917 年。Jude 引用的审判在 1:9，离开天上的守望者在 12:4 和 15:3，那里称 Ḥănōkh（海˘诺¯赫）为“*公义的文士*”。
 - [*Book of Giants*，库姆兰残片的译文](https://www.datapacrat.com/Art/LBHOST/lbks/dsea/012.htm)：文士、Mahaway（玛哈娃伊）的飞行和第二块板（4Q530 和 4Q203）。
 - [*Encyclopaedia Judaica*，“Ethiopic Book of Enoch”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-ethiopic-book)：在库姆兰找到的这卷书的残片，全是阿拉米文。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Source
 
 — · חֲנוֹךְ
+G1802 · Ἑνώχ
 
 词典给这个名字只编了一个号，2585，而*创世记*里有四个人叫这个名字。这个编号是他们共用的。

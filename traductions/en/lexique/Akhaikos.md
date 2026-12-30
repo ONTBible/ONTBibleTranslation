@@ -24,6 +24,6 @@ Akhaikos is named last. He may have belonged to the household of [[Stefanas]], b
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G883 · Ἀχαϊκός
 
 This name comes to us only from the Greek of the New Testament: Ἀχαϊκός.

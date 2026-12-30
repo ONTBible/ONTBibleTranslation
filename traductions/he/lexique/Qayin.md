@@ -49,6 +49,14 @@
 
 בדור השביעי, כולל הדור שלו, המשפחה שלו נותנת שלוש התחלות: האוהל והעדרים עם [[Yāvāl|יבל]], הנבל והחליל עם [[Youval|יובל]], הנחושת והברזל עם [[Tūval-Qayin|תובל קין]]. אביהם [[Lamekh-fils-de-Metoushael|למך]] שר שהרג בשביל פצע: "*קין יינקם שבע פעמים, ו[[Lamekh-fils-de-Metoushael|למך]] שבעים ושבע*" (*בראשית* 4:24).
 
+## ביוונית
+
+הוגים *KA-in*, וההטעמה על *KA*.
+
+בברית החדשה הוא נקרא (*Kain* / Κάϊν). ליוונית אין הצליל הקדום של ק, שנעשה בעומק הגרון: היא שמה *k*. גם ל־י אין לה אות, ושתי התנועות באות זו אחר זו, *a* ואחר כך *i*.
+
+השם אינו מקבל סיומת. מכאן באה הצורה *Cain* שבאנגלית.
+
 ## ראו גם
 
 הבית: האם [[Ḥawwāh|חווה]], האחים [[Hèvèl|הבל]] ו[[Shet|שת]], הבן [[Ḥanokh-fils-de-Qayin|חנוך]].
@@ -64,7 +72,9 @@
 - האנציקלופדיה [*Encyclopaedia Judaica*, "Cain"](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cain), שמתרגמת את השם "נפח" ומזכירה שהאות מגן.
 - [ג'ון סקינר, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, עמ' 102 עד 113, על המשפט הקשה של *בראשית* 4:1, על האות ועל הקיני.
 - [תרגום השבעים, הנוסח היווני במהדורת ברנטון](https://ebible.org/grcbrent/GEN04.htm), *בראשית* 4:1.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 3.
 
 ## Source
 
 7014 b · קַיִן
+G2535 · Κάϊν

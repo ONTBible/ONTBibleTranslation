@@ -34,6 +34,12 @@ Gād（ガーㇳ゙）と隣の人々は、自分たちも恐れたのだと答�
 
 後に、[[ʾAssur|ʾAshshūř]]（アッシューㇽ）の**mèlèkh**（メレ゚ッㇸ）が、Gād（ガーㇳ゙）を遠くへ連れ去ります（*歴代誌上* 5:26）。*エレミヤ書*は、[[ʿAmmon|ʿAmmōn]]（ʿアㇺモーン）の人々がその町々に住みついている姿を見せ、こう問います。「[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）*には息子がいないのか？ 跡を継ぐ者がいないのか？*」（*エレミヤ書* 49:1）。
 
+## ギリシア語で
+
+*GAD* — 一つの音節だけです。
+
+新約聖書は、彼を(*Gad* / Γάδ)と呼びます。部族の一覧に、一度だけ出てきます（*ヨハネの黙示録* 7:5）。ギリシア語には、(*Gād* / גָּד)（ガーㇳ゙）のどの音にも当たる文字があります。何も落ちず、終わりに何も足されません。名は変わらずに、一つの言葉から別の言葉へ移ります。
+
 ## あわせて読む
 
 両親：父[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（イィㇲラーエーㇽ゚）、母[[Zilpah|Zilpāh]]（ズィㇽ゚パー）。
@@ -53,9 +59,11 @@ Gād（ガーㇳ゙）と隣の人々は、自分たちも恐れたのだと答�
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は57回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、גָּדの項。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · גָּד
+G1045 · Γάδ
 
 この名を持つ人は何人もいます。1410番は、その全員に共通の番号です。

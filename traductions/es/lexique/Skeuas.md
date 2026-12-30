@@ -23,6 +23,6 @@ Sus siete hijos expulsan **řūaḥ** malas, soplos que atormentan a la gente. E
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4630 · Σκευᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Σκευᾶς.

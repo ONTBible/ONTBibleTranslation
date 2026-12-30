@@ -18,7 +18,7 @@ Pilatos regiert [[Yehudah|Yəhūdāh]] für [[Rome|Rōmē]], zur Zeit des Kaiser
 
 Eines Morgens bringt man ihm [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], gefesselt. Die, die ihn anklagen, haben nicht das Recht, jemanden hinzurichten. Sie brauchen also die Entscheidung des Statthalters (*Johannes* 18:31).
 
-Pilatos stellt ihm die Frage, die [[Rome|Rōmē]] interessiert: „*Bist du der König der [[Yehudah|Yəhūdīm]]?*“ [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet: „*Du sagst es*“ (*Markus* 15:2). Dann schweigt er, und Pilatos wundert sich darüber.
+Pilatos stellt ihm die Frage, die [[Rome|Rōmē]] interessiert: „*Bist du der König der [[Ioudaioi|Yəhūdīm]]?*“ [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet: „*Du sagst es*“ (*Markus* 15:2). Dann schweigt er, und Pilatos wundert sich darüber.
 
 Bei *Johannes* sprechen sie länger miteinander. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt, dass er gekommen ist, um für die Wahrheit Zeugnis abzulegen. „*Was ist Wahrheit?*“, fragt Pilatos (*Johannes* 18:38). Er geht hinaus, ohne die Antwort abzuwarten.
 
@@ -36,7 +36,7 @@ Der Tumult wächst. Pilatos nimmt Wasser und wäscht sich vor der Menge die Hän
 
 ## Die Tafel
 
-Am Kreuz lässt er anbringen: „[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *aus [[Natsrat|Nātsəřath]], der König der [[Yehudah|Yəhūdīm]]*“, auf Hebräisch, auf Latein und auf Griechisch. Die Obersten der **kohănīm** möchten es ändern: Er sei es, der behauptet habe, König zu sein. Pilatos lehnt ab: „*Was ich geschrieben habe, habe ich geschrieben*“ (*Johannes* 19:22).
+Am Kreuz lässt er anbringen: „[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *aus [[Natsrat|Nātsəřath]], der König der [[Ioudaioi|Yəhūdīm]]*“, auf Hebräisch, auf Latein und auf Griechisch. Die Obersten der **kohănīm** möchten es ändern: Er sei es, der behauptet habe, König zu sein. Pilatos lehnt ab: „*Was ich geschrieben habe, habe ich geschrieben*“ (*Johannes* 19:22).
 
 Am Abend kommt [[Yosef-de-Harimataia|Yōséf]] aus [[Harimathaia]] und bittet um den Leichnam. Pilatos wundert sich, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] schon tot ist. Er befragt den Hauptmann und gibt dann den Leichnam frei (*Markus* 15:44-45). Am nächsten Tag lässt er zu, dass man eine Wache an das Grab stellt.
 
@@ -49,6 +49,7 @@ Die Jünger werden seinen Namen behalten. [[Kefaʾ|Kéfāʾ]] erinnert das Volk 
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4091 · Πιλᾶτος
+G4194 · Πόντιος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Πιλᾶτος.

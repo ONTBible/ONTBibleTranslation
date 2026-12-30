@@ -4,7 +4,7 @@
 
 *a-SI-a* — el acento va en *SI*.
 
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 
 ## El **Shém**
 
@@ -24,7 +24,7 @@ Más tarde, [[Shaʾul-de-Tarsos|Shāʾūl]] enseña dos años en [[Efesos]]. Ent
 
 Cuando la multitud de [[Efesos]] se levanta contra él, unos notables de la provincia, amigos suyos, le mandan decir que no se deje ver en el teatro (*Hechos de los Apóstoles* 19:31).
 
-En [[Yerushalayim|Yəřūshālayim]], al contrario, unos [[Yehudah|Yəhūdīm]] venidos de Asia lo reconocen en el templo. Gritan y le echan mano (*Hechos de los Apóstoles* 21:27).
+En [[Yerushalayim|Yəřūshālayim]], al contrario, unos [[Ioudaioi|Yəhūdīm]] venidos de Asia lo reconocen en el templo. Gritan y le echan mano (*Hechos de los Apóstoles* 21:27).
 
 Escribe que en Asia él y sus compañeros se vieron abrumados «*hasta desesperar incluso de vivir*» (*2 Corintios* 1:8). En otra carta: «*todos los de Asia se han apartado de mí*» (*2 Timoteo* 1:15).
 
@@ -44,6 +44,6 @@ Sus ciudades: [[Efesos]], [[Pergamos]], [[Miletos|Milētos]], [[Troas|Trōas]], 
 
 ## Source
 
-— · Ἀσία
+G773 · Ἀσία
 
 Este nombre solo nos llega por el griego.

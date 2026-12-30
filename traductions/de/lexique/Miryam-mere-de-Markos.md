@@ -17,6 +17,14 @@ Miřyām wohnt in [[Yerushalayim|Yəřūshālayim]]. Ihr Haus ist groß genug, u
 
 In jener Nacht ist [[Kefaʾ|Kéfāʾ]] im Gefängnis. Der **mèlèkh** will ihn am nächsten Tag dem Volk vorführen. Viele Jünger beten bei ihr. [[Kefaʾ|Kéfāʾ]], befreit von einem **malʾākh**, einem Gesandten des Herrn, steht plötzlich allein auf der Straße. ==Zu diesem Haus geht er== (*Apostelgeschichte* 12:12). Der Text stellt Miřyām durch ihren Sohn [[Markos]] vor. Von ihr selbst überliefert er kein Wort.
 
+## Auf Griechisch
+
+*ma-RI-a* — betont wird *RI*.
+
+Die *Apostelgeschichte* nennt sie (*Maria* / Μαρία). Das *i* der ersten Silbe ist zu *a* geworden. Das *m* am Ende des hebräischen Namens ist weggefallen, und der Name wird gebeugt: Der Text schreibt „das Haus von *Marias*“ (*Apostelgeschichte* 12:12).
+
+Derselbe Name behält sein *m* an anderen Stellen, in der Form *Mariam* (Μαριάμ). Unser „Maria“ kommt von *Maria*.
+
 ## Siehe auch
 
 Der Sohn: [[Markos]].
@@ -42,5 +50,6 @@ Sieben weitere Personen tragen ihn.
 ## Source
 
 — · מִרְיָם
+G3137 · Μαρία
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Μαρία. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

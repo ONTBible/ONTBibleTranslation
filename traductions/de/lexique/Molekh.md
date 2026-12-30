@@ -32,6 +32,14 @@ In *1. Könige* 11:7 ist der Molèkh ==der Abscheu der Söhne von [[ʿAmmōn]]==
 
 In *Amos* 5:26 liest der hebräische Text *malkəkhèm*, „euer König“. Die Septuaginta liest ==„das Zelt des Moloch“==; diese Lesart zitiert die Rede, die in *Apostelgeschichte* 7:43 wiedergegeben ist. Die hebräischen Konsonanten, *m-l-k*, sind dieselben: Alles hängt davon ab, welche Vokale man einsetzt.
 
+## Auf Griechisch
+
+*mo-LOCH* — betont wird *LOCH*.
+
+Die *Apostelgeschichte* nennt ihn (*Molokh* / Μολόχ). Die drei Konsonanten des Hebräischen, *m*, *l* und *kh*, sind alle da, denn das Griechische hat einen Buchstaben für *kh*. Nur der zweite Vokal ändert sich: *è* wird zu *o*.
+
+Der Name bleibt ohne Endung; der Artikel *tou* sagt „von“. Unser „Moloch“ kommt von dort.
+
 ## Siehe auch
 
 Der Gott von [[ʿAmmōn]], den *1. Könige* 11 daneben nennt: [[Milkom]].
@@ -46,7 +54,9 @@ Die benachbarten Götter: [[Kemosh|Kəmōsh]], [[Baʿal]].
 - [„Moloch, Cult of“, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/moloch-cult): der Vorschlag von Geiger, die punischen Inschriften und der Einwand aus *Levitikus* 20:5.
 - [„Moloch“, englische *Wikipedia*](https://en.wikipedia.org/wiki/Moloch): der Stand der Debatte, von Eißfeldt (1935) bis John Day und Heath Dewrell (2017), und die Götter *Mlk* und *Malik*.
 - ==Die Septuaginta==, die alte griechische Übersetzung: [*Levitikus* 18](https://ebible.org/grcbrent/LEV18.htm), [*2. Könige* 23](https://ebible.org/grcbrent/2KI23.htm), [*Amos* 5](https://ebible.org/grcbrent/AMO05.htm).
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 4432 · מֹלֶךְ
+G3434 · Μολόχ

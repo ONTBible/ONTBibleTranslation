@@ -51,6 +51,14 @@ Dos sellos antiguos llevan el nombre de un «*servidor de ʿUzziyyō*», es deci
 
 Una placa del siglo I, grabada en arameo, dice también: «*Aquí fueron traídos los huesos de ʿUzziyyāh, rey de [[Yehudah|Yəhūdāh]]. No abrir.*» ==Siete siglos después de su muerte, todavía se cuidaban sus huesos.==
 
+## En griego
+
+*o-ZI-as* — el acento va en *ZI*.
+
+*Mateo* 1:8-9 lo llama (*Ozias* / Ὀζίας). La *ʿ* del comienzo no tiene letra en griego, la *u* se ha vuelto *o*, y la *z* doble se ha vuelto simple. El final *-iyyāhū* se ha reducido a *-ias*, que se declina: *Ozian*, luego *Ozias*.
+
+La forma corta de **YHWH**, al final del nombre, ya no se oye.
+
 ## Ver también
 
 Su línea: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]], su padre; [[ʾĀḥāz]], su nieto; [[Dāwid]], su antepasado.
@@ -71,10 +79,12 @@ Otra persona lo lleva.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עֻזִּיָּה: «mi fuerza es Yāh».
 - [Flavio Josefo, *Antigüedades judías*](https://www.gutenberg.org/ebooks/2848), libro IX, capítulo 10, 4.
 - [*Uzziah*](https://en.wikipedia.org/wiki/Uzziah), Wikipedia en inglés, para los dos sellos, conocidos desde el siglo XIX, la placa aramea y las huellas del sismo.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 — · עֻזִּיָּהוּ
+G3604 · Ὀζίας
 
 Varias personas llevan este nombre; el número 5818 es el de todas ellas.
 

@@ -20,6 +20,14 @@ Bař-Talmay es uno de los Doce que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] elige para
 
 La cuarta lista viene después de que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] haya subido al cielo. Los once discípulos que quedan se reúnen en [[Yerushalayim|Yəřūshālayim]], en la habitación alta. Allí, Bař-Talmay es nombrado con [[Mattityahu|Mattithyāhū]] (*Hechos de los Apóstoles* 1:13). Ningún libro recoge una palabra o un gesto suyo.
 
+## En griego
+
+*bar-tho-lo-MAI-os* — el acento va en *MAI*.
+
+Al pasar al griego, (*Bař-Talmay* / בַּר־תַּלְמַי) se convierte en (*Bartholomaios* / Βαρθολομαῖος). La *t* se vuelve *th*, la *a* que la sigue se vuelve *o*, y una segunda *o* se desliza entre la *l* y la *m*.
+
+El final *-os* es una terminación griega. Cambia con la frase: *Marcos* 3:18 y *Lucas* 6:14 escriben *Bartholomaion*. De ahí viene el español «Bartolomé».
+
 ## Cómo lo sabemos
 
 - ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
@@ -28,5 +36,8 @@ La cuarta lista viene después de que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] haya su
 ## Source
 
 — · בַּר־תַּלְמַי
+G918 · Βαρθολομαῖος
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Βαρθολομαῖος. Las letras hebreas que se dan aquí escriben el nombre arameo que está detrás.
+Langue : araméen
+
+Las letras hebreas que se dan aquí escriben el nombre arameo que está detrás.

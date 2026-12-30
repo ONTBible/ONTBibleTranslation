@@ -10,7 +10,7 @@ Er sagt ihnen nur, sie sollen gehen und sich den **kohănīm** zeigen. Ein **koh
 
 Einer der zehn sieht, dass er geheilt ist. Er geht den Weg zurück und ruft wieder laut, diesmal, um **ʾĔlohīm** **kāvōd** zu geben, um laut zu sagen, welches Gewicht er hat. Er fällt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu Füßen, das Gesicht auf der Erde, und dankt ihm.
 
-Dann fügt die Erzählung etwas hinzu, das sie bis dahin zurückgehalten hat: „*und dieser war ein Samariter*“ (*Lukas* 17:16), ein Mann aus [[Shomron|Shoməřōn]]. Diese Leute und die [[Yehudah|Yəhūdīm]] verkehren nicht miteinander (*Johannes* 4:9).
+Dann fügt die Erzählung etwas hinzu, das sie bis dahin zurückgehalten hat: „*und dieser war ein Samariter*“ (*Lukas* 17:16), ein Mann aus [[Shomron|Shoməřōn]]. Diese Leute und die [[Ioudaioi|Yəhūdīm]] verkehren nicht miteinander (*Johannes* 4:9).
 
 ## Wo sind die neun?
 

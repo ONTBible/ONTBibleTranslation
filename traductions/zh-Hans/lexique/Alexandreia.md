@@ -12,7 +12,7 @@
 
 ## 那座城
 
-它是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的大港。一道长堤把海岸和一座岛连起来，隔出两个港口。岛上有一座白石的高塔，一百多米高，就是 Pharos 灯塔。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）的时候，只有 [[Rome|Rōmē]]（喽¯梅¯）比它大。许多 [[Yehudah|Yəhūdīm]]（耶胡¯迪¯姆）住在这里，有自己的街区，有自己的会堂。
+它是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的大港。一道长堤把海岸和一座岛连起来，隔出两个港口。岛上有一座白石的高塔，一百多米高，就是 Pharos 灯塔。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）的时候，只有 [[Rome|Rōmē]]（喽¯梅¯）比它大。许多 [[Ioudaioi|Yəhūdīm]]（耶胡¯迪¯姆）住在这里，有自己的街区，有自己的会堂。
 
 ==希伯来圣经就是在这里译成希腊文的==，从公元前三世纪开始。这个译本叫七十士译本。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）在书信里常常引用它。
 
@@ -33,9 +33,9 @@
 ## 我们从哪里知道
 
 - ==希腊文本==：[SBLGNT](https://sblgnt.com/) 版，2010 年。里面没有这座城的名字；“Alexandreia（娅莱˘克斯娅恩德唻˘怡娅）人”或“Alexandreia（娅莱˘克斯娅恩德唻˘怡娅）的”出现四次，都在*使徒行传*。
-- [“Alexandria”，*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/alexandria.html)，1939 年：建城、长堤、高塔、[[Yehudah|Yəhūdīm]]（耶胡¯迪¯姆）的街区，还有希腊文译本。
+- [“Alexandria”，*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/alexandria.html)，1939 年：建城、长堤、高塔、[[Ioudaioi|Yəhūdīm]]（耶胡¯迪¯姆）的街区，还有希腊文译本。
 - [“Antioch, in Syria”，*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/antioch-in-syria.html)，1939 年：帝国最大的三座城，Rōmē（喽¯梅¯）、Alexandreia（娅莱˘克斯娅恩德唻˘怡娅）、Antiokheia（娅恩提欧怀˘怡娅）。
 
 ## Source
 
-— · Ἀλεξάνδρεια
+G221 · Ἀλεξανδρεύς

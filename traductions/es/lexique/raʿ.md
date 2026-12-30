@@ -47,3 +47,6 @@ Más tarde, el rey [[Shelomoh|Shəlomoh]] le pedirá a **YHWH** saber «*disting
 ## Source
 
 7451 a · רַע
+
+Nature : mot
+Thème : taille et qualité

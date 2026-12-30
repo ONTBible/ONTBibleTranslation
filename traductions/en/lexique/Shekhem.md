@@ -36,6 +36,14 @@ Old [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] had played with the name. To [[Yose
 
 The city is called Nablus today, from the Greek [[Neapolis|Neapolis]], “new city”.
 
+## In Greek
+
+*sü-KHAYM* — the stress is on *KHAYM*.
+
+*Acts of the Apostles* writes (*Sukhem* / Συχέμ). Greek does not have the sound *sh*: it uses an *s* instead. The *kh* in the middle has stayed. The first vowel, very short in Hebrew, has become a *u*.
+
+In Hebrew, the name is also the word “shoulder”. In Greek, it is now only the name of a city.
+
 ## See also
 
 Who stops there: [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. The next halt: [[Bet-ʾEl|Béth-ʾÉl]]. The land: [[Kenaʿan|Kənaʿan]].
@@ -45,7 +53,9 @@ Who stops there: [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. The
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008, read for all the verses quoted. The name of the city appears in it sixty-three times, together with that of a few men.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under the two entries שְׁכֶם, for the shoulder, for the shoulder of the mountain, and for Nablus.
 - [*International Standard Bible Encyclopedia*, article “Shechem”](https://www.internationalstandardbible.com/S/shechem.html), 1939, for the pass between the two mountains.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 7927 · שְׁכֶם
+G4966 · Συχέμ

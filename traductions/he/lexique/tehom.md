@@ -41,8 +41,11 @@
 
 ## Formes
 
-תְהוֹם
+thəhōm
 
 ## Source
 
 8415 · תְּהוֹם
+
+Nature : mot
+Thème : terre et ciel

@@ -18,6 +18,14 @@ The Romans are counting the people of the country. It is at this moment that Yə
 
 It is [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], a teacher of the *tōřāh*, who tells this before the great council of [[Yerushalayim|Yəřūshālayim]]. He adds it to a first example, that of [[Teudas|Theudas]]. Yəhūdāh too perished, and all those who followed him were scattered. The text does not say how he died.
 
+## In Greek
+
+*ee-OO-dahs* — the stress is on *OO*.
+
+*Acts of the Apostles* calls him (*Ioudas* / Ἰούδας). The two *h*'s of *Yəhūdāh* are no longer written, and an *s* finishes the name.
+
+The text adds *ho Galilaios*, “*the one from [[Galil|Gālīl]]*” (5:37). This sets him apart from the other men called *Ioudas*.
+
 ## The same name
 
 Eleven other people bear it.
@@ -43,5 +51,6 @@ Eleven other people bear it.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
-The New Testament is in Greek and writes this name only this way: Ἰούδας. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

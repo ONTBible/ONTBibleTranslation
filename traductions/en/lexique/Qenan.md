@@ -34,6 +34,14 @@ Yet they come from the same man (*Genesis* 4:1 and 4:25), and an ancient teacher
 
 He dies at nine hundred and ten years old. No word, no action. He is a link, and without him the chain breaks.
 
+## In Greek
+
+*kah-ee-NAHM* — the stress is on *NAHM*.
+
+*Luke* calls him (*Kainam* / Καϊνάμ). The *q* becomes *k*, because Greek does not have this sound. Where the Hebrew writes a yod after the first consonant, the Greek sounds an *i*. The final *n* has become *m*.
+
+*Luke* gives the same name to another man, one verse earlier: [[Qenan-fils-d-ʾArpakhshad|Qénān, son of ʾAřpakhshad]] (*Luke* 3:36).
+
 ## See also
 
 Line: [[ʾĔnōsh]], the father; [[Mahălalʾél]], the son.
@@ -52,9 +60,11 @@ One other person bears it.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 131 to 138, for the link with Qayin and for the comparison of the two lists.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under קֵינָן, for the deity of South Arabia.
 - [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), the great collection of the ancient teachers on Genesis: Naʿămāh, wife of Noaḥ according to one, another Naʿămāh according to his colleagues.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · קֵינָן
+G2536 · Καϊνάμ
 
 Several people bear this name; the number 7018 belongs to all of them.

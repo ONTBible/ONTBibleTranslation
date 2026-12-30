@@ -38,6 +38,12 @@ Near a well, he asks some shepherds where they are from. “*From Ḥāřān, we
 
 The city appears again later in the **nəvīʾīm** and in *Kings*. A king of [[ʾAssur|ʾAshshūř]] boasts that his fathers destroyed it (*2 Kings* 19:12). And its merchants sell in [[Tsor|Tsoř]] (*Ezekiel* 27:23): the crossroads is still at work.
 
+## In Greek
+
+*khahr-RAHN* — the stress is on *RAHN*.
+
+*Acts of the Apostles* 7:2 and 7:4 write (*Kharran* / Χαρράν). Greek does not have the *ḥ*: here, it renders it with *kh*. It also writes the *r* twice, where the Hebrew shows only one; the Akkadian word *ḫarrānu*, “the road”, has two. The name was given no Greek ending.
+
 ## See also
 
 Those who stop there: [[Tèřaḥ]], who dies there, [[ʾAvřām]], [[Sarai|Sāřay]] and [[Lōt]], who leave it again.
@@ -51,7 +57,9 @@ Where they came from: [[ʾŪř Kasdīm]]. Where they were going: [[Kenaʿan|Kən
 - [“Haran”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haran): the crossroads, the temple of Sin as early as the time of Mari, and the two names that are written differently in Hebrew.
 - [“Harran”, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Harran), 11th edition, 1911: the meeting of the roads, and the temple rebuilt by several kings.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 238: Ḥāřān and Ur, the two great cities of Sin.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 2771 a · חָרָן
+G5488 · Χαρράν

@@ -23,6 +23,6 @@ The sentence goes on with [[Nereus|Nēreus]] and his sister, then [[Olumpas]], a
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2456 · Ἰουλία
 
 This name comes to us only from the Greek of the New Testament: Ἰουλία.

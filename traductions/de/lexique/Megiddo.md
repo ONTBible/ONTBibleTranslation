@@ -40,6 +40,14 @@ Dann greift ein letzter Text den **shém** wieder auf. *Offenbarung* 16:16 versa
 
 Für die erste Lesart sprechen die Buchstaben: Das Griechische schreibt den Namen fast wie *Sacharja*, mit seinem *n*. Für die zweite spricht der Berg, und das *g* im Griechischen kann dort das Ajin von *mōʿéd* wiedergeben, wie es das im Namen von [[ʿAzzah|ʿAzzāh]], Gaza, tut. ==Der Text sagt, dass der Name hebräisch ist, und er erklärt ihn nicht.==
 
+## Auf Griechisch
+
+*har-ma-gé-DON* — betont wird *DON*.
+
+Der Name steht nur ein einziges Mal da, in einem zusammengesetzten Wort: (*Harmagedōn* / Ἁρμαγεδών). Wenn man darin *Hař Məgiddōn* liest, hat das Griechische die zwei Wörter zu einem einzigen zusammengefügt, und das doppelte *d* ist einfach geworden.
+
+Das *n* am Ende steht nicht in der Form *Məgiddō*, aber auch *Sacharja* schreibt es. Unser „Harmagedon“ oder „Armageddon“ kommt von dort.
+
 ## Siehe auch
 
 Die dort kämpfen: [[Devorah|Dəvōřāh]], [[Yoʾshiyyāhū]]. Der sie baut: [[Shelomoh|Shəlomoh]], zusammen mit [[Ḥātsōř]].
@@ -59,3 +67,4 @@ Megiddon
 ## Source
 
 4023 · מְגִדּוֹ
+G717 · Ἁρμαγεδών

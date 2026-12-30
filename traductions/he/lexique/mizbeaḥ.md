@@ -61,3 +61,6 @@
 ## Source
 
 4196 · מִזְבֵּחַ
+
+Nature : mot
+Thème : Temple et offrande

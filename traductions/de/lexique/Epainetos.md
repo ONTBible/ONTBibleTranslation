@@ -23,6 +23,6 @@ Die Erstlinge sind die ersten Früchte einer Ernte. [[Asia]] ist die Provinz von
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G1866 · Ἐπαίνετος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Ἐπαίνετος.

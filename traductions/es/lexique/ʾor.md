@@ -57,3 +57,6 @@ El mismo libro dice de un servidor: «*Hago de ti la luz de los* **gōyim**» (4
 ## Source
 
 216 · אוֹר
+
+Nature : mot
+Thème : terre et ciel

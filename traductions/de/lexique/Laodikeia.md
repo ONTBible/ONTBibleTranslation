@@ -39,6 +39,6 @@ Die, die ihr Haus öffnet: [[Numfa|Numfa]]. Der, der sich für die Stadt abmüht
 
 ## Source
 
-— · Λαοδίκεια
+G2993 · Λαοδίκεια
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

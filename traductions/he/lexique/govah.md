@@ -65,3 +65,6 @@ govah · govho · govham · govhei · be-govho · be-govham · ke-govah · wa-go
 ## Source
 
 1363 · גֹּבַהּ
+
+Nature : mot
+Thème : taille et qualité

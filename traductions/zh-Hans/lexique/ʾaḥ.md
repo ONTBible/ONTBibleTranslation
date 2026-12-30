@@ -58,3 +58,6 @@
 ## Source
 
 251 · אָח
+
+Nature : mot
+Thème : famille

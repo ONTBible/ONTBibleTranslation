@@ -84,3 +84,6 @@ yeled · ha-yeled · yeladim · ha-yeladim · yaldeihen · yeladaw
 ## Source
 
 3206 · יֶלֶד
+
+Nature : mot
+Thème : famille

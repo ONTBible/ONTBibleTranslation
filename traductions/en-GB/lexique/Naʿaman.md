@@ -31,6 +31,14 @@ He comes back to stand before the **nāvīʾ**: “I know now that there is no *
 
 In the *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] names him in [[Natsrat|Nātsəřath]]: in the time of [[ʾElishaʿ|ʾĔlīshāʿ]], many men of [[Yisraʾel|Yisřāʾél]] had *tsāřaʿath*, ==and none was made **tāhōř**, except Naʿămān the Aramean== (*Luke* 4:27).
 
+## In Greek
+
+*nahy-MAHN* — the stress is on *MAHN*.
+
+*Luke* calls him (*Naiman* / Ναιμάν), “*Naiman* the Syrian”. Greek has no letter for the *ʿ*, the tight sound in the middle of the name. It has dropped out, and where the Hebrew sounds an *a* on each side of it, the Greek writes *ai*.
+
+The rest is there, with no ending added.
+
 ## See also
 
 The one who sends him to the river: [[ʾĔlīshāʿ]]. The one who runs after his chariot, and to whom his *tsāřaʿath* clings: [[Géḥăzī]]. His land: [[ʾĂřām]], and its capital [[Dammeseq|Dammèsèq]].
@@ -52,5 +60,6 @@ Three other people bear it.
 ## Source
 
 — · נַעֲמָן
+G3497 · Ναιμάν
 
 Several people bear this name; the number 5283 belongs to all of them.

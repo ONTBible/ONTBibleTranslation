@@ -57,3 +57,6 @@ Look at what that single word keeps: ==a spokesman==, someone who passes on a me
 ## Source
 
 2374 · חֹזֶה
+
+Nature : mot
+Thème : parole

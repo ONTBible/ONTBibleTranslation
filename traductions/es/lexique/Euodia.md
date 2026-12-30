@@ -21,6 +21,6 @@ No se sabe qué la enfrentaba a [[Suntukhe|Suntukhē]]. La carta debía leerse d
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2136 · Εὐοδία
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Εὐοδία.

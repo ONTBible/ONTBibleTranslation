@@ -23,6 +23,6 @@ Vier griechische Wörter genügen [[Shaʾul-de-Tarsos|Shāʾūl]], um ihn vorzus
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G559 · Ἀπελλῆς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀπελλῆς.

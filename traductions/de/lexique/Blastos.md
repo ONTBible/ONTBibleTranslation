@@ -23,6 +23,6 @@ Blastos ist für die Kammer des **mèlèkh** [[Herodes-roi-qui-arrête-Kefaʾ|H�
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G986 · Βλάστος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Βλάστος.

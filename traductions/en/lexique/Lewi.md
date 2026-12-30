@@ -30,6 +30,14 @@ And *Numbers* 3:12 says what they replace: **YHWH** takes the Ləwiyyim ==in pla
 
 [[Malʾākhī]] still speaks of a **bəřīth** with Léwī: “*my* **bəřīth** *was with him, life and* **shālōm**” (*Malachi* 2:5). Then of the sons of Léwī, who will have to be refined ==as gold and silver are refined==, so that they may bring **YHWH** a tribute in **tsədāqāh** (*Malachi* 3:3).
 
+## In Greek
+
+*layoo-EE* — the stress is on *EE*.
+
+The tribe keeps the name of its ancestor, (*Leui* / Λευί): the *w* of (*Léwī* / לֵוִי) became *u* (*Revelation* 7:7).
+
+Greek made two words from it, with endings of its own. (*Leuitēs* / Λευίτης) is the man of the tribe, and our “Levite” comes from there. (*Leuitikos* / Λευιτικός) means “that belongs to Léwī”: in *Hebrews* 7:11, it describes the service of the **kohănīm**.
+
 ## See also
 
 The man whose name it bears: [[Lewi-fils-de-Yaʿaqov|Léwī]].
@@ -43,9 +51,11 @@ The other house of the sons of [[Leʾah|Léʾāh]], that of the kings: [[Yehudah
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008: *Genesis* 29:34 and *Numbers* 18:2 have the same verb, *lāwāh*. *Joshua* 21:41 counts the forty-eight towns.
 - Francis Brown and others, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under the word לֵוִי: the origin and the meaning of the name are given as doubtful; *Numbers* 18:2 seems to play on it.
 - Ernest Klein, [*A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under the word לֵוִי: he, for his part, keeps the meaning “who joins himself”.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 5 times.
 
 ## Source
 
 3878 · לֵוִי
+G3017 · Λευί
 
 This number also covers the man, about twenty times. The Hebrew text names the tribe more often, about forty times. The *léwī*, “the one of Léwī”, is another word for the Hebrew text, 3881.

@@ -13,7 +13,7 @@
 
 ## Driven out of Rōmē
 
-Akulas is a Yəhūdī born in [[Pontos]], on the shore of the Black Sea. He lives in [[Rome|Rōmē]] with [[Priskilla]], his **ʾishshāh**. The emperor [[Klaudios]] orders all the [[Yehudah|Yəhūdīm]] to leave the city. They leave and arrive at [[Korinthos]] (*Acts of the Apostles* 18:2).
+Akulas is a Yəhūdī born in [[Pontos]], on the shore of the Black Sea. He lives in [[Rome|Rōmē]] with [[Priskilla]], his **ʾishshāh**. The emperor [[Klaudios]] orders all the [[Ioudaioi|Yəhūdīm]] to leave the city. They leave and arrive at [[Korinthos]] (*Acts of the Apostles* 18:2).
 
 ## The same trade as Shāʾūl
 
@@ -38,6 +38,6 @@ At [[Efesos]], then at [[Rome|Rōmē]], an assembly of disciples meets in their 
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G207 · Ἀκύλας
 
 This name comes to us only from the Greek of the New Testament: Ἀκύλας.

@@ -43,3 +43,6 @@ Das Gegenteil heißt **řaʿ**, und dieses Wort geht denselben Weg, von der unge
 ## Source
 
 2896 a · טוֹב
+
+Nature : mot
+Thème : taille et qualité

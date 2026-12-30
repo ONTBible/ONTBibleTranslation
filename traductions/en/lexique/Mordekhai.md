@@ -27,7 +27,7 @@ When [[Hāmān]] is raised up and everyone bows before him, Mořdŏkhay stays st
 
 ### From another place
 
-When the decree falls, he tears his clothes, puts on sackcloth and ashes, and cries out in the city ==a great and bitter cry== (*Esther* 4:1). Then he has [[ʾEster|ʾÈstéř]] told: “*if, being silent, you are silent at this time, relief and deliverance will arise for the [[Yehudah|Yəhūdīm]] from another* **māqōm**” (*Esther* 4:14).
+When the decree falls, he tears his clothes, puts on sackcloth and ashes, and cries out in the city ==a great and bitter cry== (*Esther* 4:1). Then he has [[ʾEster|ʾÈstéř]] told: “*if, being silent, you are silent at this time, relief and deliverance will arise for the [[Ioudaioi|Yəhūdīm]] from another* **māqōm**” (*Esther* 4:14).
 
 The book never names **YHWH**, nor **ʾĔlohīm** — not once. This “*other* **māqōm**” is what comes closest to it. Does it refer to **YHWH**, as the usage of the sages will later do, who call him *ha-Māqōm*, “the Place”? Does it refer only to another source of help? ==The text leaves the sentence open.==
 

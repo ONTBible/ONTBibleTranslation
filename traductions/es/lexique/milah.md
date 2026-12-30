@@ -48,6 +48,9 @@ Queda un detalle que casi nadie nota. [[ʾAvraham|ʾAvřāhām]] lo hace en sí 
 
 — · מִילָה
 
+Nature : mot
+Thème : Temple et offrande
+
 La Biblia hebrea no emplea este nombre con esta forma: por eso no tiene número. Emplea el verbo del que viene, *mūl* (4135 a), treinta y cuatro veces, una de ellas en *Génesis* 17:10. Tiene también un nombre vecino, מוּלָה (4139), una sola vez, en *Éxodo* 4:26. La forma **mīlāh** viene de los rabinos, que nombran así el acto.
 
 Raíz: 4135 a · *mūl*.

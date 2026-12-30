@@ -67,4 +67,7 @@ parashiyyot · pāřāshiyyōth
 
 6575 · פָּרָשָׁה
 
+Nature : mot
+Thème : parole
+
 The word appears only twice in the Hebrew Bible, in *Esther*, where it means ==the exact account== of a sum or of a greatness. The ONT uses it in the other sense it took on later: a division of the text.

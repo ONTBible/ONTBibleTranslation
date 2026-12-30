@@ -27,6 +27,12 @@ He fathers [[Yèřèd]] at sixty-five, and dies at eight hundred and ninety-five
 
 His name went on living. Much later, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], a man of [[Yehudah|Yəhūdāh]] has an ancestor who is also called [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]] (*Nehemiah* 11:4).
 
+## In Greek
+
+*mah-lay-lay-EHL* — the stress is on *EHL*.
+
+*Luke* 3:37 calls him (*Maleleēl* / Μαλελεήλ). Greek does not write an *h* in the middle of a word: the one in (*Mahălalʾél* / מַהֲלַלְאֵל) has dropped out. So has the *ʾ*, and two vowels follow each other in its place. The three *l*'s stayed. But neither the praise nor **ʾÉl** can be heard any longer.
+
 ## See also
 
 Line: [[Qénān]], the father; [[Yèřèd]], the son.
@@ -44,9 +50,11 @@ One other person bears it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it seven times: five in *Genesis* 5, then *1 Chronicles* 1:2 and *Nehemiah* 11:4.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מַהֲלַלְאֵל: “praise of God”.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, page 131, for the other reading, “the one who praises”, that of the Septuagint.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · מַהֲלַלְאֵל
+G3121 · Μαλελεήλ
 
 Several people bear this name; the number 4111 belongs to all of them.

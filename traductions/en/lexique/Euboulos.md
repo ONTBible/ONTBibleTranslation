@@ -24,6 +24,6 @@ A little earlier, he wrote that [[Loukas]] alone was with him. Yet here are four
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2103 · Εὔβουλος
 
 This name comes to us only from the Greek of the New Testament: Εὔβουλος.

@@ -32,6 +32,6 @@ El que se esfuerza por ella: [[Epafras|Epafras]].
 
 ## Source
 
-— · Ἱεράπολις
+G2404 · Ἱεράπολις
 
 Este nombre solo nos llega por el griego.

@@ -24,6 +24,6 @@ Man wählt sieben Männer aus, die darauf achten sollen. Parmenas ist der sechst
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3937 · Παρμενᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Παρμενᾶς.

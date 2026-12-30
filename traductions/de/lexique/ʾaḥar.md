@@ -66,3 +66,6 @@ Viermal datiert die *Genesis* ein Ereignis mit diesen Worten: *ʾaḥař ha-**ma
 ## Source
 
 310 a · אַחַר
+
+Nature : mot
+Thème : petits mots

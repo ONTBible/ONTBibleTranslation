@@ -34,6 +34,14 @@
 
 息子の名は[[Salmaʾ-pere-de-Boʿaz|Salmāʾ]]（サㇽ゚マーʾ）です。この[[Salmaʾ-pere-de-Boʿaz|Salmāʾ]]（サㇽ゚マーʾ）は、のちに[[Rut|Řūth]]（ルーㇲ゚）をめとる[[Boʿaz]]（ボʿアㇲ゙）の父です。そして[[Boʿaz]]（ボʿアㇲ゙）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の曾祖父です（*ルツ記* 4:20-22）。Naḥshōn（ナʿㇵショーン）の名は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の先祖の中にもあります（*マタイ福音書* 1:4）。
 
+## ギリシア語で
+
+*na-as-SON* — *SON*を強く発音します。
+
+*マタイ福音書*と*ルカ福音書*では、(*Naassōn* / Ναασσών)と呼ばれています。ギリシア語にないヘブライ語の音が二つ、この名の中で続いています。*ḥ*は落ちて、その場所に二つ目の*a*があります。*sh*は、二重の*s*になりました。
+
+終わりの*-ōn*は、ヘブライ語のままです。ギリシア語は何も加えていません。
+
 ## あわせて読む
 
 家：父[[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]]（ʿアㇺミーナーダーヴ）。
@@ -47,7 +55,9 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は10回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、נַחְשׁוֹןの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、5177番。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 5177 · נַחְשׁוֹן
+G3476 · Ναασσών

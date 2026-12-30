@@ -42,6 +42,14 @@
 
 ONT 把它列在 *ʿÉdūyōth* 里，就是三个见证——按 *申命记* 19:15 的意思，一件事要凭两三个人的话才能成立。他的名字在那里标明一份见证从哪里来、有什么权威，并不断定执笔的是谁的手。
 
+## 在希腊文里
+
+*math-THAI-os*——重音在 *THAI*。
+
+新约叫他（*Maththaios* / Μαθθαῖος）；也能见到 *Matthaios*（Ματθαῖος）这个写法。希腊文留下名字的开头，把后面的换成 *-aios*，一个会随着句子变的词尾：说到他的时候，可以写成 *Maththaion*。
+
+希伯来文的词尾 *-yāhū* 里有圣名，到这里就听不出来了。中文的“马太”就是从这个写法来的。
+
 ## 另见
 
 召他的：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。名单里和他配成一对的：[[Toma|Toma]]（托玛）。[[Kéfāʾ]]（凯法¯′）、[[Yoḥanan-fils-de-Zavdai|Yōḥānān]]（约¯海¯纳¯恩），以及十二人中的其他人。
@@ -61,6 +69,7 @@ ONT 把它列在 *ʿÉdūyōth* 里，就是三个见证——按 *申命记* 19
 - [凯撒利亚的优西比乌，《教会史》III, 39](https://www.newadvent.org/fathers/250103.htm)，约公元 325 年：帕皮亚的那句话。
 - [*马加比一书* 2](https://www.newadvent.org/bible/1ma002.htm)，希腊文：*Mattathias*，**kohén**（科亥恩），住在 Mōdeïn。
 - [约瑟夫斯《自传》](https://en.wikisource.org/wiki/The_Life_of_Flavius_Josephus)，约公元 95 年，第 1 章，他在那里写出自己的家谱。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 5 次。
 
 ## Formes
 
@@ -69,5 +78,6 @@ Mattityah
 ## Source
 
 — · מַתִּתְיָהוּ
+G3156 · Μαθθαῖος
 
 叫这个名字的不止一个人；编号 4993 是他们共用的。

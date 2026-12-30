@@ -51,3 +51,6 @@ mut · mot · wa-yamot · tamut · temutun · mot tamut · loʾ mot temutun · m
 ## Source
 
 4191 · מוּת
+
+Nature : verbe
+Thème : vie et mort

@@ -4,7 +4,7 @@
 
 *sü-KHAR* — el acento va en *KHAR*.
 
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 - *ü*: los labios dicen *u* y la lengua dice *i*, como en el francés *lune*.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
@@ -34,6 +34,6 @@ La que saca agua: [[La-Samaritaine|la mujer del pozo]]. La gran ciudad vecina: [
 
 ## Source
 
-— · Συχάρ
+G4965 · Συχάρ
 
 Este nombre solo nos llega por el griego.

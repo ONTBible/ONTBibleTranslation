@@ -25,6 +25,14 @@
 
 ==האב מתחיל את המסע שהבן ישלים.== ה*לֶךְ לְךָ* שפותח את *בראשית* 12 לא מתניע אפוא תנועה: ==הוא ממשיך תנועה שנעצרה==.
 
+## ביוונית
+
+הוגים *THA-ra*, וההטעמה על *THA*.
+
+אצל *לוקס*, ברשימת האבות, כתוב (*Thara* / Θάρα), בפסוק 3:34. ה־*t* של *תֶּרַח* נעשתה *th*, ושתי התנועות הן *a*.
+
+ה־ח שבסוף, הנשיפה הזאת מעומק הגרון, נעלמה: השם היווני נעצר על התנועה.
+
 ## ראו גם
 
 הבית: [[Naḥor-fils-de-Serug|נחור]] אביו, בניו [[ʾAvřāhām|אברהם]], [[Naḥor-fils-de-Teraḥ|נחור]] ו[[Hāřān|הרן]], ונכדו [[Lōt|לוט]].
@@ -38,7 +46,9 @@
 - המילון [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), כרך 18, T, עמ' 483-484, בערך *turāḫu*, "יעל".
 - האנציקלופדיה [*Encyclopaedia Judaica*, הערך "Terah"](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/terah), על כיוון הירח ועל העיר השכנה לחרן.
 - האתר [*Ancient Mesopotamian Gods and Goddesses*, הערך "Nanna/Suen"](https://web.archive.org/web/20250115131043/https://oracc.museum.upenn.edu/amgg/listofdeities/nannasuen/index.html), פרויקט Oracc, על אל הירח באור ובחרן.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): השם מופיע שם פעם אחת.
 
 ## Source
 
 8646 · תֶּרַח
+G2291 · Θάρα

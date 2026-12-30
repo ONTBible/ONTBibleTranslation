@@ -46,3 +46,6 @@ Auf dem versprochenen König ruht die **Řūaḥ** von **YHWH**, und sie bringt 
 ## Source
 
 2451 · חָכְמָה
+
+Nature : mot
+Thème : pensée et désir

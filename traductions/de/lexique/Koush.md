@@ -33,6 +33,12 @@ Einige Gelehrte denken, dass es hier ==zwei Kūsh== gibt: das am Nil und die Kas
 
 Das Korpus spricht von Kūsh nicht wie von einem verlorenen Feind. „*Kūsh wird schnell seine Hände ausstrecken zu* **ʾĔlohīm**“ (*Psalmen* 68:32 (68:31)). Und *Amos* dämpft mit ihm den Stolz der eigenen Leute: „*Seid ihr für mich nicht wie die Söhne der Kūshiyyīm, Söhne von [[Yisraʾel|Yisřāʾél]]?*“ (*Amos* 9:7).
 
+## Auf Griechisch
+
+*ai-THI-opss* — betont wird *THI*.
+
+Hier übernimmt das Griechische die Laute von (*Kūsh* / כּוּשׁ) nicht. Es verwendet sein eigenes Wort für die Leute aus diesem Land: (*Aithiops* / Αἰθίοψ), von dem unser „Äthiopier“ kommt. Beide Stellen sind in *Apostelgeschichte* 8:27, zuerst ein Mann aus diesem Land, dann das Volk seiner Königin. Nichts in dem griechischen Wort lässt Kūsh erahnen.
+
 ## Siehe auch
 
 Das Haus: [[Ḥām]], der Vater, [[Mitsřayim]] und [[Kenaʿan|Kənaʿan]], die Brüder.
@@ -51,6 +57,7 @@ Auch ein Mann trägt ihn.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort כּוּשׁ: das Niltal südlich von Syene, das die Griechen Äthiopien nennen. Es gibt für *Genesis* 10:8 auch die Vermutung an, dass die Kassiten gemeint sind (*Kaššu*).
 - [Timothy Kendall, *Jebel Barkal and Ancient Napata: An Historical Overview*](https://sites.lsa.umich.edu/jbap/wp-content/uploads/sites/934/2021/08/1-Jebel-Barkal-and-Ancient-Napata.pdf), über das Königreich Kush im Sudan, den König Taharqa und seine Pyramide in Nuri.
 - [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, II](https://archive.org/details/LuckenbillAncientRecordsAssyria02), 1927, wo die Könige von Assyrien Taharqa „König von Ägypten und Kush“ nennen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Formes
 
@@ -59,3 +66,4 @@ Kūsh
 ## Source
 
 3568 a · כּוּשׁ
+G128 · Αἰθίοψ

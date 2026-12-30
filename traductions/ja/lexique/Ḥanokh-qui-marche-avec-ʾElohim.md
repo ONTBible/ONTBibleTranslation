@@ -47,6 +47,14 @@
 
 つまり*Bəřīth Ḥădāshāh*（ベ˘リーㇲ゚・ʿハ˘ダーシャー）の手紙の一つが、この本の言葉を、本物の預言として受け入れているのです。==手紙はたった一つですが、Ḥănōkh（ʿハ˘ノーッㇹ）の名に重みがあったことを示すには、それで足ります。==
 
+## ギリシア語で
+
+*he-NOKH* — *NOKH*を強く発音します。
+
+*ルカ福音書* 3:37も、*ヘブライ書* 11:5も、*ユダ書* 1:14も、(*Henōkh* / Ἑνώχ)と書いています。ヘブライ語の名の初めと終わりは、*ḥ*と*kh*という二つの違う文字です。ギリシア語でも、その区別は残っています。初めは息の音*h*、終わりは*kh*です。
+
+語尾は何も足されていません。日本語の聖書の「エノク」は、この形から来ています。
+
 ## あわせて読む
 
 同じ**shém**（シェーㇺ）を持つもう一人の人：[[Ḥanokh-fils-de-Qayin|Ḥănōkh]]（ʿハ˘ノーッㇹ）、[[Qayin]]（ʿカイィン）の息子。父がその名を町に付けます。
@@ -70,9 +78,11 @@
 - [R. H. Charles, *The Book of Enoch*](https://www.gutenberg.org/ebooks/77935)、1917年。ユダの手紙が引く裁きは1:9、天を離れた見張りの者たちは12:4と15:3にあり、そこでḤănōkh（ʿハ˘ノーッㇹ）は「*正しさの書記*」と呼ばれています。
 - [*Book of Giants*、クムランの断片の翻訳](https://www.datapacrat.com/Art/LBHOST/lbks/dsea/012.htm)。書記、Mahaway（マハワィ）の飛行、二枚目の板について（4Q530と4Q203）。
 - [*Encyclopaedia Judaica*、「Ethiopic Book of Enoch」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-ethiopic-book)：クムランで見つかったこの本の断片は、すべてアラム語です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 — · חֲנוֹךְ
+G1802 · Ἑνώχ
 
 辞典はこの名に2585番という番号を一つだけ与えていますが、*創世記*では四人の男がこの名を持っています。番号は、四人みなに共通です。

@@ -22,7 +22,7 @@ The stay goes on. [[Festos|Fēstos]] tells him about an awkward prisoner, [[Sha�
 
 Agrippas and [[Bernike|Bernikē]] enter the hall in full splendor, among the officers and the leading men. [[Shaʾul-de-Tarsos|Shāʾūl]] is brought in, wearing chains. The governor presents the case, but it is the king who gives him leave to speak: “*You are permitted to speak for yourself*” (*Acts of the Apostles* 26:1).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] stretches out his hand and begins. He says he is glad to explain himself before Agrippas, because Agrippas knows the customs of the [[Yehudah|Yəhūdīm]] and their debates well (*Acts of the Apostles* 26:3). He tells him his life. He persecuted the disciples of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Then, on the road to [[Dammeseq|Dammèsèq]], at high noon, a light brighter than the sun threw him to the ground. Several times, he stops to speak directly to him: “*King Agrippas*”.
+[[Shaʾul-de-Tarsos|Shāʾūl]] stretches out his hand and begins. He says he is glad to explain himself before Agrippas, because Agrippas knows the customs of the [[Ioudaioi|Yəhūdīm]] and their debates well (*Acts of the Apostles* 26:3). He tells him his life. He persecuted the disciples of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Then, on the road to [[Dammeseq|Dammèsèq]], at high noon, a light brighter than the sun threw him to the ground. Several times, he stops to speak directly to him: “*King Agrippas*”.
 
 ## A question the king does not answer
 
@@ -42,6 +42,6 @@ The king rises, and everyone with him. Off to the side, they tell one another th
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G67 · Ἀγρίππας
 
 This name comes to us only from the Greek of the New Testament: Ἀγρίππας.

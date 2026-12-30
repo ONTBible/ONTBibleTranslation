@@ -62,3 +62,6 @@ He is also the one who says in a single line what **YHWH** is looking for: “*t
 ## Source
 
 4941 · מִשְׁפָּט
+
+Nature : mot
+Thème : justice et faute

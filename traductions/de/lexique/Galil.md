@@ -24,6 +24,14 @@ Ein einziger Vers macht aus diesem Bezirk etwas anderes als eine Grenze, und er 
 
 Gālīl wird dann ==das Land der Bəsōřōth==. Dort wächst [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf, ruft Fischer am Ufer und tut das meiste von dem, was sie erzählen. In [[Yerushalayim|Yəřūshālayim]] weiß man das, und man sagt es ohne Wohlwollen. Als [[Naqdimon]] verlangt, dass man ihn anhört, bevor man über ihn urteilt, antwortet man ihm: „prüfe und sieh: ==Aus Gālīl steht kein **nāvīʾ** auf==“ (*Johannes* 7:52).
 
+## Auf Griechisch
+
+*ga-li-LAI-a* — betont wird *LAI*.
+
+Das Griechische sagt (*Galilaia* / Γαλιλαία). Es behält *Gālīl* (גָּלִיל) ganz und hängt eine Endung an, *-aia*. Sie ändert sich mit dem Satz: *Galilaias*, *Galilaian*. Daher kommt unser „Galiläa“.
+
+Wer aus diesem Land kommt, ist ein (*Galilaios* / Γαλιλαῖος). Das Griechische hat einen Eigennamen daraus gemacht: „Den Kreis“ hört man darin nicht mehr.
+
 ## Siehe auch
 
 Seine Städte in den Bəsōřōth: [[Natsrat|Nātsəřath]], [[Qanah-de-Galil|Qānāh]], [[Kefar-Naḥum|Kəfař-Naḥūm]], [[Beit-Tsaida|Béth-Tsaydāʾ]], [[Migdāl]].
@@ -41,3 +49,4 @@ Was es umgibt: der [[Levanon|Ləvānōn]] im Norden, der [[Yařdén]], der aus s
 ## Source
 
 1551 · גָּלִיל
+G1056 · Γαλιλαία

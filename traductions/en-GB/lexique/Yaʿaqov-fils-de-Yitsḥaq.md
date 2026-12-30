@@ -50,6 +50,14 @@ When [[ʾAvram|ʾAvřām]] becomes [[ʾAvřāhām]], *Genesis* never calls him a
 
 ==[[Yisraʾel|Yisřāʾél]] became a people. And the man of the heel stayed underneath.==
 
+## In Greek
+
+*ee-ah-KOHB* — the stress is on *KOHB*.
+
+The New Testament calls him (*Iakōb* / Ἰακώβ). Greek has no letter for the *ʿ*, and its *k* replaces the *q*. So the heel, *ʿāqév*, is no longer heard in it.
+
+His name stays without an ending. Other men with the same name were given one: the son of [[Zavday]] is called *Iakōbos*. Hebrew has only one form.
+
 ## See also
 
 His house: [[Yitsḥāq]] his father, [[ʾAvřāhām]] his grandfather. His brother's mountain: [[Séʿīř]].
@@ -62,7 +70,9 @@ His stopping places: [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Shekhem|Shəkh�
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עָקֵב and under עָקַב, for the heel and for the verb. For the meaning “to supplant”: ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987.
 - [“Jacob”, *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jacob), for the other meaning of the name, “God protects”, and for the similar Babylonian names.
 - [*International Standard Bible Encyclopedia*, article “Dew”](https://www.internationalstandardbible.com/D/dew.html), 1939, for the summer dew.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 25 times.
 
 ## Source
 
 3290 · יַעֲקֹב
+G2384 · Ἰακώβ

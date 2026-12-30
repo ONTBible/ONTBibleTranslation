@@ -52,3 +52,6 @@ ken · khen · ʾaḥarei-khen
 ## Source
 
 3651 c · כֵּן
+
+Nature : mot
+Thème : petits mots

@@ -23,6 +23,6 @@ The name resembles that of [[Kleopas]], the walker of [[Emmaous]]. One is writte
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2832 · Κλωπᾶς
 
 This name comes to us only from the Greek of the New Testament: Κλωπᾶς.

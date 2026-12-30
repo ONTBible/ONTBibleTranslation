@@ -52,6 +52,14 @@ El texto dice entonces de él una frase que no dice de ningún otro: ==volvió a
 
 Es bajo su reinado cuando empieza [[Yirmeyahu|Yiřməyāhū]], en su año trece (*Jeremías* 1:2), y también [[Tsefanyah|Tsəfanyāh]] (*Sofonías* 1:1). Y es [[Yirmeyahu|Yiřməyāhū]] quien dice, a su hijo [[Yehoyaqim|Yəhōyāqīm]], lo que había sido el padre: hizo **mishpāt** y **tsədāqāh**, ==juzgó la causa del **ʿānī** y del pobre — ¿no es eso la **daʿath** de mí?==, dice **YHWH** (*Jeremías* 22:15-16).
 
+## En griego
+
+*i-o-SI-as* — el acento va en *SI*.
+
+*Mateo* lo llama (*Iōsias* / Ἰωσίας). El hebreo es (*Yoʾshiyyāhū* / יֹאשִׁיָּהוּ). El griego no tiene el sonido *sh*: pone una *s*. Y todo el final, *-yyāhū*, se reduce a *-ias*, que se declina (*Mateo* 1:10-11).
+
+Ahora bien, ese final es una forma del nombre de **YHWH**. En griego ya no se oye. Nuestro «Josías» viene de la forma griega.
+
 ## Ver también
 
 Su linaje: [[Dāwid]], [[Ḥizqiyyāhū]], su bisabuelo, [[Yehoyaqim|Yəhōyāqīm]] y [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], sus hijos.
@@ -65,7 +73,9 @@ Sus lugares: [[Bet-ʾEl|Béth-ʾÉl]], [[Tofet|Tofèth]], [[Megiddo|Məgiddō]].
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El hombre aparece allí cincuenta y dos veces: dieciocho en *Jeremías*, diecisiete en *2 Crónicas*, trece en *2 Reyes*. Otro Yoʾshiyyāh, vuelto del exilio, es nombrado en *Zacarías* 6:10. *Mateo* 1:10-11 conserva al rey en el linaje de [[Dāwid]].
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יֹאשִׁיָּהוּ. «**YHWH** *sostiene*».
 - [La crónica babilónica de la caída de Nínive](https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/), traducida en el sitio *Livius*. En 609 antes de nuestra era, un gran ejército venido de Mitsřayim cruza el Éufrates para socorrer al rey de Asiria. Es la marcha de Nəkhō hacia el Pəřāth; la tablilla no habla de Yəhūdāh.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 2977 · יֹאשִׁיָּהוּ
+G2502 · Ἰωσίας

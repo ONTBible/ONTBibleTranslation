@@ -30,6 +30,14 @@ Y *Números* 3:12 dice a quién sustituyen: **YHWH** toma a los Ləwiyyim ==en l
 
 [[Malʾākhī]] habla todavía de una **bəřīth** con Léwī: «*mi* **bəřīth** *estaba con él, la vida y el* **shālōm**» (*Malaquías* 2:5). Luego, de unos hijos de Léwī a los que habrá que depurar ==como se depuran el oro y la plata==, para que lleven a **YHWH** un tributo en la **tsədāqāh** (*Malaquías* 3:3).
 
+## En griego
+
+*leu-I* — el acento va en *I*.
+
+La tribu conserva el nombre de su antepasado, (*Leui* / Λευί): la *w* de (*Léwī* / לֵוִי) se ha vuelto *u* (*Apocalipsis* 7:7).
+
+De él el griego ha sacado dos palabras, con finales propios. (*Leuitēs* / Λευίτης) es el hombre de la tribu, y de ahí viene nuestro «levita». (*Leuitikos* / Λευιτικός) significa «que es de Léwī»: es el servicio de los **kohănīm** en *Hebreos* 7:11.
+
 ## Ver también
 
 El hombre cuyo nombre lleva: [[Lewi-fils-de-Yaʿaqov|Léwī]].
@@ -43,9 +51,11 @@ La otra casa de los hijos de [[Leʾah|Léʾāh]], la de los reyes: [[Yehudah|Yə
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008: *Génesis* 29:34 y *Números* 18:2 llevan el mismo verbo, *lāwāh*. *Josué* 21:41 cuenta las cuarenta y ocho ciudades.
 - Francis Brown y otros, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la palabra לֵוִי: el origen y el sentido del nombre se dan como dudosos; *Números* 18:2 parece jugar con él.
 - Ernest Klein, [*A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la palabra לֵוִי: él, en cambio, conserva el sentido «el que se une».
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 5 veces.
 
 ## Source
 
 3878 · לֵוִי
+G3017 · Λευί
 
 Este número vale también para el hombre, unas veinte veces. El texto hebreo nombra más a menudo a la tribu, unas cuarenta veces. El *léwī*, «el de Léwī», es otra palabra para él, 3881.

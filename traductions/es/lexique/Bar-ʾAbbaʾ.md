@@ -30,6 +30,16 @@ Los jefes de los **kohănīm** empujan a la multitud a pedirlo. [[Pilatos]] hace
 
 Bař-ʾAbbāʾ no habla nunca en estos relatos. Ni siquiera se lo ve salir de la cárcel. Ningún libro dice qué fue de él.
 
+## En griego
+
+*ba-rab-BAS* — el acento va en *BAS*.
+
+*i-e-SUS* — el acento va en *SUS*.
+
+El griego suelda las dos palabras: (*Barabbas* / Βαραββᾶς). La *ʾ* de *ʾabbāʾ* ya no se escribe, y ya no se ve dónde termina «hijo» y dónde empieza «padre». La *-s* final es una terminación: se vuelve *-n* en *Barabban*.
+
+En *Mateo* 27:16-17, algunos manuscritos le dan otro nombre delante de ese: (*Iēsous* / Ἰησοῦς), el mismo que el de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+
 ## Cómo lo sabemos
 
 - ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
@@ -38,5 +48,9 @@ Bař-ʾAbbāʾ no habla nunca en estos relatos. Ni siquiera se lo ve salir de la
 ## Source
 
 — · בַּר־אַבָּא
+G912 · Βαραββᾶς
+G2424 · Ἰησοῦς
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Βαραββᾶς. Las letras hebreas que se dan aquí escriben el nombre arameo que está detrás.
+Langue : araméen
+
+Las letras hebreas que se dan aquí escriben el nombre arameo que está detrás.

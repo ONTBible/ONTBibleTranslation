@@ -32,4 +32,4 @@ La gente sale y viene. Muchos se apoyan en [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] po
 
 ## Source
 
-— · *(el texto no da su nombre)*
+G4542 · Σαμαρῖτις

@@ -35,6 +35,12 @@ Si su nombre significa en efecto *sanador*, el rey con nombre de sanador se vuel
 
 *Mateo* 1:7-8 lo conserva en el linaje de [[Dāwid]], y las ediciones no lo escriben igual. La edición bizantina imprime Ἀσά, ʾĀsāʾ; Westcott-Hort, Tregelles y Nestle-Aland imprimen ==Ἀσάφ — el nombre de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]==, el cantor. Es una comparación de ediciones impresas, no de manuscritos.
 
+## En griego
+
+*a-SAF* — el acento va en *SAF*.
+
+En *Mateo* 1:7-8, la edición de la Society of Biblical Literature escribe (*Asaf* / Ἀσάφ). Sin embargo, el hebreo (*ʾĀsāʾ* / אָסָא) no tiene *f*. La edición bizantina tampoco la tiene: (*Asa* / Ἀσά). La lista, en cambio, no deja duda: es el hijo de [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] y el padre de [[Yehoshafat|Yəhōshāfāt]].
+
 ## Ver también
 
 Los que le hablan: [[Ḥănānī]] el **řoʾèh**. Lo que él derriba: [[ʾĂshéřāh]].
@@ -57,6 +63,7 @@ Otra persona lo lleva.
 ## Source
 
 — · אָסָא
+G760 · Ἀσάφ
 
 Varias personas llevan este nombre; el número 609 es el de todas ellas.
 

@@ -6,7 +6,6 @@
 
 - It sounds like the English word “who”.
 - *ʾ*: written, but not heard here.
-
 ## He, she
 
 *Hūʾ* (הוּא) means “he”, and *hīʾ* (הִיא) means “she”. For an English ear, this is a small trap: ==“who” means *he*, and “he” means *she*.==
@@ -71,3 +70,6 @@ huʾ · we-huʾ · hiʾ · ha-huʾ · ha-hiʾ
 ## Source
 
 1931 · הוּא
+
+Nature : mot
+Thème : petits mots

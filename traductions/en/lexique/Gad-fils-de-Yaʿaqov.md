@@ -34,6 +34,12 @@ When [[Dawid|Dāwid]] is hiding in the desert, eleven leaders from Gād come to 
 
 Later, the **mèlèkh** of [[ʾAssur|ʾAshshūř]] takes Gād far away (*1 Chronicles* 5:26). The book of *Jeremiah* shows the people of [[ʿAmmon|ʿAmmōn]] settled in his towns, and asks: “*Does [[Yisraʾel|Yisřāʾél]] have no sons? Does he have no heir?*” (*Jeremiah* 49:1).
 
+## In Greek
+
+*GAHD* — a single syllable.
+
+The New Testament calls him (*Gad* / Γάδ), only once, in the list of the tribes (*Revelation* 7:5). Greek has a letter for each of the sounds of (*Gād* / גָּד): nothing drops out, and nothing is added at the end. The name passes from one language to the other without changing.
+
 ## See also
 
 Parents: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], the father, and [[Zilpah|Zilpāh]], the mother.
@@ -53,9 +59,11 @@ One other person bears it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 57 times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under גָּד.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · גָּד
+G1045 · Γάδ
 
 Several people bear this name; the number 1410 belongs to all of them.

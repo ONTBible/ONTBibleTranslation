@@ -63,3 +63,6 @@ Zwei Wörter also, fast Zwillinge, und ==derselbe gebeugte Rücken hinter beiden
 ## Source
 
 6035 · עָנָו
+
+Nature : mot
+Thème : taille et qualité

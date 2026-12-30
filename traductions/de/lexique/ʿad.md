@@ -58,3 +58,6 @@ Hinter den Buchstaben ע־ד stecken im Hebräischen noch andere Wörter:
 ## Source
 
 5704 · עַד
+
+Nature : mot
+Thème : petits mots

@@ -38,6 +38,12 @@ Why wait? **YHWH** tells him: “*the ʿāwon of the [[ʾEmori|ʾĔmořī]] is n
 
 The people of the coast were great traders. The name ended up meaning ==“merchant”==. When *Zephaniah* 1:11 writes “*all the people of Kənaʿan are destroyed*”, it is speaking of the merchants of [[Yerushalayim|Yəřūshālayim]].
 
+## In Greek
+
+*khah-NAH-ahn* — the stress is on *NAH*.
+
+The New Testament calls the land (*Khanaan* / Χανάαν), in *Acts of the Apostles* (7:11 and 13:19). The *k* of (*Kənaʿan* / כְּנַעַן) has become *kh*, and the very short vowel that follows it has become an *a*. The *ʿ* has no letter in Greek: it drops out, and two *a*'s touch. The name has no Greek ending.
+
 ## See also
 
 His house: [[Ḥām]] his father, [[Noaḥ]] his grandfather, [[Shem-fils-de-Noaḥ|Shém]] and [[Yafet|Yèfèth]] his uncles.
@@ -50,7 +56,9 @@ One of the peoples of the land: the [[ʾEmori|ʾĔmořī]].
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כְּנַעַן, for the doubtful origin of the name and for the forms *Kinaḫna* and *Kinaḫḫi*.
 - [*Encyclopaedia Judaica*, “Canaan, Land of”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/canaan-land), for the el-Amarna letters, purple and the meaning “merchant”.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 184 to 201, for the word of *Genesis* 9:25 and for “the low country”.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 3667 a · כְּנָעַן
+G5477 · Χανάαν

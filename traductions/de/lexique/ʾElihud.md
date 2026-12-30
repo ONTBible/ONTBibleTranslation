@@ -19,6 +19,12 @@ Dieser Name steht nirgends in den hebräischen Büchern der Bibel. Man liest ihn
 
 Nach ihm kommen noch [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]], [[Mattan-fils-d-ʾElʿazar|Mattān]] und [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]]. Dann erreicht die Liste [[Yosef-epoux-de-Miryam|Yōséf]], und man trifft endlich wieder jemanden, dessen Geschichte erzählt wird.
 
+## Auf Griechisch
+
+*é-li-UD* — betont wird *UD*.
+
+*Matthäus* 1:14-15 schreibt (*Elioud* / Ἐλιούδ). Das *h* des hebräischen Namens sieht man darin nicht, denn das Griechische schreibt diesen Hauch mitten im Wort nicht: Das *i* und das *ou* stoßen aneinander. Der Name hat keine Endung bekommen. Er wird also gleich geschrieben, ob er der Sohn ist oder der Vater.
+
 ## Siehe auch
 
 Das Haus: [[Akheim]], der Vater.
@@ -33,5 +39,6 @@ Der Sohn: [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]].
 ## Source
 
 — · אֱלִיהוּד
+G1664 · Ἐλιούδ
 
-Das Neue Testament ist griechisch und schreibt diesen Namen nur so: Ἐλιούδ. Das Hebräische, das hier steht, ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

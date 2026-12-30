@@ -55,8 +55,11 @@
 
 ## Formes
 
-עָנָו · עָנָיו · עֲנָוִים · וַעֲנָוִים · עַנְוֵי · לְעַנְוֵי
+ʿanaw · ʿanayw · ʿanawim · wa-ʿanawim · ʿanwei · le-ʿanwei
 
 ## Source
 
 6035 · עָנָו
+
+Nature : mot
+Thème : taille et qualité

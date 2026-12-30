@@ -63,3 +63,5 @@
 ## Source
 
 136 · אֲדֹנָי
+
+Nature : mot

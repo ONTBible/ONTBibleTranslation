@@ -59,6 +59,12 @@
 
 *路加福音* 1:5 把 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的母亲 [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂）算在==ʾAhăřon（阿哈˘啰恩）的女儿们当中==——她和 ʾAhăřon（阿哈˘啰恩）的妻子正好同名（*出埃及记* 6:23）。*希伯来书* 5:4 和 7:11 把他的班次和 [[Malkī-Tsèdèq]]（玛勒基¯-蔡戴刻）的班次放在一起对照，那是 *创世记* 14 里没有家谱的 **kohén**（科亥恩）。*希伯来书* 9:4 还记得那根开过花的杖，收在 **bəřīth**（伯哩¯思）的约柜里。
 
+## 在希腊文里
+
+*a-a-RON*——重音在 *RON*。
+
+希伯来文的（*ʾAhăřon* / אַהֲרֹן）（阿哈˘啰恩），希腊文写作（*Aarōn* / Ἀαρών）。希腊文不在词中间写 *h*：这口气掉了，两个 *a* 就挨在一起。末尾什么也没加。所以这个名字在各处都是同一个形式，在 *路加福音*、*Actes des apôtres* 和 *希伯来书* 里都一样。
+
 ## 另见
 
 他的家：弟弟 [[Moshèh]]（摩榭°）和姐妹 [[Miryam-sœur-de-Mosheh|Miřyām]]（米尔雅¯姆）；妻子 [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂）；儿子 [[Nādāv]]（纳¯达¯弗）、[[ʾĂvīhūʾ]]（阿˘维¯胡¯′）和 [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔）；孙子 [[Pinḥas|Pīnəḥās]]（皮¯讷海¯斯）。
@@ -75,7 +81,9 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אַהֲרֹן 条：书中没有给这个名字提出任何意思。
 - [Behind the Name](https://www.behindthename.com/name/aaron)，见 *Aaron* 条：很可能来自埃及语，但来源不明；另有从希伯来文出发的读法，“高山”或“高处的”。
 - [Konrad D. Jenner 和 Geert Jan Veldman，*חֶרֶט*](https://sahd-online.com/words/cheret/)，*Semantics of Ancient Hebrew Database*，2025 年：讲 *出埃及记* 32:4 的凿子、袋子或模子。两位作者更倾向于“打造成形”。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 5 次。
 
 ## Source
 
 175 · אַהֲרֹן
+G2 · Ἀαρών

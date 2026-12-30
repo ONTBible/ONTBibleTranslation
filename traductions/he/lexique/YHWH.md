@@ -152,8 +152,10 @@
 
 ## Formes
 
-ל־YHWH · ב־YHWH · ו־YHWH · מ־YHWH · כ־YHWH · ומ־YHWH · וב־YHWH · ול־YHWH · ה־YHWH · ש־YHWH
+la-YHWH · ba-YHWH · wa-YHWH · me-YHWH · ka-YHWH · u-me-YHWH · u-va-YHWH · we-la-YHWH · ha-YHWH · she-YHWH
 
 ## Source
 
 3068 · יְהוָה
+
+Nature : mot

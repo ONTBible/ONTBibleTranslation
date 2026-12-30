@@ -35,6 +35,12 @@
 
 很久以后，*马太福音*把他算在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的祖先当中（*马太福音* 1:10）。
 
+## 在希腊文里
+
+*a-MOS*——重音在 *MOS*。
+
+在 *马太福音* 1:10，圣经文学学会的版本写作（*Amōs* / Ἀμώς）。可是希伯来文（*ʾĀmōn* / אָמוֹן）（阿¯摩¯恩）的末尾是 *n*。拜占庭版有这个 *n*：（*Amōn* / Ἀμών）。说的是谁，要看他在名单里的位置：前面是他父亲 [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（默纳什榭°），后面是他儿子 [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）。
+
 ## 另见
 
 父母：父亲 [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（默纳什榭°），母亲 [[Meshullemet|Məshullèmèth]]（默舒勒列麦思）。
@@ -52,9 +58,11 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现十四次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אָמוֹן 条。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 — · אָמוֹן
+G301 · Ἀμώς
 
 叫这个名字的不止一个人；编号 526 是他们共用的。

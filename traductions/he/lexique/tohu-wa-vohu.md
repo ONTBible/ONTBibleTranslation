@@ -53,8 +53,11 @@
 
 ## Formes
 
-תֹהוּ וָבֹהוּ
+thohū wā-vohū
 
 ## Source
 
 8414 + 922 · תֹהוּ וָבֹהוּ
+
+Nature : mot
+Thème : terre et ciel

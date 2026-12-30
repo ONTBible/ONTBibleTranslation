@@ -6,7 +6,6 @@
 
 - *ʾ*: der kleine Knacklaut, mit dem im Deutschen auch „Apfel“ beginnt. Du machst ihn, ohne es zu merken.
 - *ʿ*: Die Kehle wird an derselben Stelle eng wie beim Anhauchen einer Fensterscheibe, und die Stimme klingt trotzdem durch. Der Laut ist voll, ein wenig gepresst.
-
 ## Brot, Wein und ein Name
 
 [[ʾAvraham|ʾAvřām]] kommt aus einer Schlacht zurück, mit Beute und befreiten Gefangenen. Ein König geht ihm entgegen, der von [[Shalem|Shālém]], und bringt Brot und Wein. Er heißt [[Malki-tsedeq|Malkī-Tsèdèq]]. Über seine Familie sagt der Text nichts. Er sagt, dass er **kohén** von ==**ʾÉl ʿÈlyōn**== (*ʾÉl ʿÈlyōn* / אֵל עֶלְיוֹן) ist, und mit diesem Namen segnet er ʾAvřām: „*Gesegnet sei ʾAvřām von* **ʾÉl ʿÈlyōn**, *Gründer und Herr von Himmel und Erde*“ (Genesis 14:19).
@@ -30,6 +29,7 @@ In deutschen Bibeln heißt er „der Höchste“ oder „der höchste Gott“. D
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. *ʿÈlyōn* ist dort 53-mal gezählt, davon 23-mal als einfaches Adjektiv.
+
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter den Stichwörtern עֶלְיוֹן und קָנָה.
 - [Neal H. Walls, *El*, *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/el), 2005. Für **ʾÉl** in Ugarit und für den Vergleich zwischen Karatepe und dem Segen von Malkī-Tsèdèq.
 - [Die Inschrift von Karatepe, Text und Übersetzung](https://deaps.osu.edu/text_objects/11466), in der Datenbank phönizischer Texte der Ohio State University.
@@ -38,3 +38,5 @@ In deutschen Bibeln heißt er „der Höchste“ oder „der höchste Gott“. D
 ## Source
 
 410 + 5945 b · אֵל עֶלְיוֹן
+
+Nature : mot

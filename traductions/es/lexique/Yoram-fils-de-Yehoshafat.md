@@ -27,6 +27,12 @@ Luego le llega un escrito — ==un escrito de [[ʾÉliyyāhū]] el **nāvīʾ**=
 
 No se hace fuego por él, como se había hecho por sus padres. ==Se va sin que nadie lo eche de menos== — *bə-loʾ ḥèmdāh* (בְּלֹא חֶמְדָּה). *2 Crónicas* 21:20 lo entierra en la ciudad de [[Dawid|Dāwid]], pero no en las tumbas de los reyes; *2 Reyes* 8:24 dice que fue sepultado «*con sus padres, en la ciudad de [[Dawid|Dāwid]]*». Se conservan los dos relatos.
 
+## En griego
+
+*i-o-RAM* — el acento va en *RAM*.
+
+*Mateo* 1:8 lo llama (*Iōram* / Ἰωράμ). El hebreo tiene dos formas de este nombre, una corta, (*Yōřām* / יוֹרָם), y una larga, (*Yəhōřām* / יְהוֹרָם). Como el griego no escribe *h* en medio de una palabra, *Iōram* puede corresponder a cualquiera de las dos. La *y* del principio se vuelve una *i*. El resto pasa casi tal cual, y el griego no añade terminación.
+
 ## Ver también
 
 Su casa: [[Yehoshafat|Yəhōshāfāt]], su padre; [[ʿAtalyah|ʿĂthalyāh]], su mujer; [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], su hijo. El que le escribe: [[ʾÉliyyāhū]].
@@ -45,6 +51,7 @@ Otras dos personas lo llevan.
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Las dos formas del nombre aparecen allí cuarenta y nueve veces para todos sus portadores, y veinte veces para este rey: *Yəhōřām* quince veces, *Yōřām* cinco veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יְהוֹרָם: «**YHWH** es elevado».
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jehoram), 2.ª ed., 2007, en el artículo «Jehoram», sobre el otro Yōřām: las fechas de los dos reinados no concuerdan de un versículo a otro, y se supone que este rey de aquí reinó primero con su padre.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Formes
 
@@ -53,6 +60,7 @@ Yehoram
 ## Source
 
 — · יְהוֹרָם
+G2496 · Ἰωράμ
 
 Varias personas llevan este nombre; el número 3088 es el de todas ellas.
 

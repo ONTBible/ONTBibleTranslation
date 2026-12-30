@@ -39,6 +39,14 @@ It is from this tribe that ==the daughters of [[Tselofḥad|Tsəlofḥād]]== co
 
 The *Təhillīm* put the tribe in the mouth of **ʾĔlohīm**: “*mine is [[Gilʿad|Gilʿād]], mine is Mənashshèh*” (*Psalms* 60:9 (60:7)). And *Yəshaʿyāhū* shows the two brothers one against the other: “*Mənashshèh against [[ʾEfrayim|ʾÈfřayim]], and [[ʾEfrayim|ʾÈfřayim]] against Mənashshèh; together, they are against [[Yehudah|Yəhūdāh]]*” (*Isaiah* 9:20 (9:21)). In the division in *Yəḥèzqéʾl*, each tribe receives a strip from east to west, and Mənashshèh ==only one== (*Ezekiel* 48:4).
 
+## In Greek
+
+*mah-nahs-SEHS* — the stress is on *SEHS*.
+
+*Revelation* calls the tribe (*Manassēs* / Μανασσῆς). Greek does not have the sound *sh*: the double *sh* of the Hebrew becomes a double *s*. An ending *-ēs* replaces the end of the name, and it changes with the sentence: “from the tribe of *Manassē*”.
+
+“The one who makes one forget”, which the Hebrew lets you hear, can no longer be heard in it.
+
 ## See also
 
 The one it comes from: [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]]. The same **shém**, borne by a king of [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, son of Ḥizqiyyāhū]].
@@ -55,9 +63,11 @@ The masters of the Talmud explained this letter. The man really was the grandson
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מנשׁה. The name is linked there to the verb *nāshāh*, to forget, following *Genesis* 41:51; the uses are sorted there between the man, the tribe of the west, that of the east and the king.
 - [Babylonian Talmud, *Bava Batra* 109b](https://www.sefaria.org/Bava_Batra.109b): the grandson of Moshèh attached to Mənashshèh because he acted like him.
 - [Rashi, *Commentary on Judges*, 18:30](https://www.sefaria.org/Rashi_on_Judges.18.30), eleventh century: the letter added out of respect for Moshèh, and hung in order to say so.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 4519 · מְנַשֶּׁה
+G3128 · Μανασσῆς
 
 This number follows the name, not the person. Of its hundred and forty-six uses, the tribe and its land have close to two thirds; the son of Yōséf and the king, about a sixth each. So the number goes to the tribe.

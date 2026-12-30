@@ -38,3 +38,5 @@ El que dio la orden: [[Koresh|Kōřèsh]]. El que la manda buscar: [[Dareyawesh-
 ## Source
 
 307 · אַחְמְתָא
+
+Langue : araméen

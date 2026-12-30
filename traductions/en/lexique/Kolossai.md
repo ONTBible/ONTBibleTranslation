@@ -4,7 +4,7 @@
 
 *koh-lohs-SAHY* — the stress is on *SAHY*.
 
-- *s*: always the one in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 
 ## The **Shém**
 
@@ -33,4 +33,4 @@ Its people: [[Epafras]], [[Onesimos|Onēsimos]], [[Arkhippos]], and probably [[F
 
 ## Source
 
-— · Κολοσσαί
+G2857 · Κολοσσαί

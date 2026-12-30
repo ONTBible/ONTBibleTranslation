@@ -18,6 +18,14 @@ El nombre vuelve en *Yəḥèzqéʾl*, y todo cambia: «*vuelve tu rostro hacia 
 
 ==No leas la lista a través de la visión.== Cuando la tabla de los pueblos nombra a Māgōg, todavía no habla de guerra. Presenta a una familia.
 
+## En griego
+
+*ma-GOG* — el acento va en *GOG*.
+
+*Apocalipsis* 20:8 escribe (*Magōg* / Μαγώγ). El griego tiene una letra para cada sonido de (*Māgōg* / מָגוֹג): el nombre pasa sin perder nada, y sin terminación añadida.
+
+El versículo lo une a [[Gog-du-pays-de-Magog|Gōg]] con un simple «y». En *Yəḥèzqéʾl*, era la tierra de donde venía Gōg.
+
 ## Ver también
 
 Su casa: [[Yafet|Yèfèth]], su padre; sus hermanos [[Gomer|Gomèř]], [[Madai|Māday]], [[Yawan|Yāwān]], [[Tuval|Tūvāl]], [[Meshekh|Mèshèkh]] y [[Tiras|Tīřās]].
@@ -30,9 +38,11 @@ Con él en *Yəḥèzqéʾl*: [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Gomer|
 - [Flavio Josefo, *Antigüedades judías*, I, 6](https://www.gutenberg.org/ebooks/2848), traducción inglesa de William Whiston: a los que fundó Magog, los griegos los llaman escitas.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/gog-and-magog), 2.ª ed., 2007, en el artículo «Gog and Magog»: la relación con Giges, rey de Lidia.
 - [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gog), 1911, volumen 12, página 190, en el artículo «Gog»: los otros nombres propuestos, y la prudencia que piden.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 4031 · מָגוֹג
+G3098 · Μαγώγ
 
 Este nombre se lee en *Génesis* 10:2.

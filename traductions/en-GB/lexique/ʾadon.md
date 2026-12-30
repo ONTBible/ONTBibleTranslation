@@ -19,7 +19,7 @@ In English, “master” is a hard word to read. Many people hear slavery in it,
 
 [[Sāřāh]] laughs to herself: “*And my* ʾādōn *is old*” (Genesis 18:12). She is speaking of her husband. The older English “lord” could do this as well: dictionaries still list “husband” and “head of a household” among its meanings, marked as archaic.
 
-The sons of [[Ḥet|Ḥéth]] say *ʾădonī* to [[ʾAvřāhām]], who asks them for a tomb (Genesis 23:6). They do not work for him, and they do not obey him. You might say “sir” in the same way, to a man you respect. And “my lord” itself is still alive in this use: in the High Court of England and Wales, for example, it is said to a judge, by people who are not his servants.
+The sons of [[Ḥet|Ḥéth]] say *ʾădonī* to [[ʾAvřāhām]], who asks them for a tomb (Genesis 23:6). They do not work for him, and they do not obey him. You might say “sir” in the same way, to a man you respect.
 
 Much later, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] pleads before the man who controls the grain of [[Mitsřayim]]. He says *ʾădonī* nine times (Genesis 44:16-34). ==He does not know that he is speaking to his brother.==
 
@@ -63,7 +63,6 @@ Three men are standing before [[ʾAvřāhām]]. He runs towards them and says א
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אָדוֹן. For them, the three ways of pointing the word serve to distinguish God from men. They state their doubt about Genesis 18:3, 19:2 and 19:18.
 - [*Gesenius' Hebrew Grammar*, chapter 124](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124), 1910, for the plural of honour, with Isaiah 19:4 and Genesis 42:30.
 - [*The American Heritage Dictionary*](https://www.ahdictionary.com/word/search.html?q=lord), fifth edition, under *lord*, for the archaic meanings “the male head of a household” and “a husband”.
-- [*Cambridge Dictionary*, “lord”](https://dictionary.cambridge.org/dictionary/english/lord), and [“What do I call a judge?”](https://www.judiciary.uk/guidance-and-resources/what-do-i-call-a-judge/), on the site of the judiciary of England and Wales, for “my lord” said to a judge.
 
 ## Formes
 
@@ -72,3 +71,6 @@ Three men are standing before [[ʾAvřāhām]]. He runs towards them and says א
 ## Source
 
 113 · אָדוֹן
+
+Nature : mot
+Thème : royauté et guerre

@@ -19,6 +19,14 @@ The list in *Luke* gives the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], an
 
 Other editions of the Greek text have a slightly different name here, *Iōsē*. His father is [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]], his son [[ʿEr-fils-de-Yeshuaʿ|ʿÉř]]. Nothing is told about him.
 
+## In Greek
+
+*ee-eh-SOOS* — the stress is on *SOOS*.
+
+In the list in *Luke*, you read (*Iēsou* / Ἰησοῦ), “of Yéshūaʿ” (3:29): the final *s* does not appear in it. The *ʿ* that closes the Hebrew name is gone too, since there is no Greek letter for it.
+
+It is the very form that the New Testament uses for [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] of [[Natsrat|Nātsəřath]].
+
 ## See also
 
 House: [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]], the father.
@@ -47,5 +55,6 @@ Eight other people bear it.
 ## Source
 
 — · יֵשׁוּעַ
+G2424 · Ἰησοῦς
 
-The New Testament is in Greek and writes this name only this way: Ἰησοῦς. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

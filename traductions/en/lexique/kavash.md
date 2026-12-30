@@ -42,3 +42,6 @@ The second story describes the task with two other verbs. The man is placed in t
 ## Source
 
 3533 · כָּבַשׁ
+
+Nature : verbe
+Thème : royauté et guerre

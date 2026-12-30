@@ -16,6 +16,12 @@ Three men in this list are called Yōséf. This one is the oldest: he comes seve
 
 He is the son of [[Ionan|Iōnan]], and he calls his son [[Yehudah-fils-de-Yosef|Yəhūdāh]]. In *Genesis*, Yōséf and [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] are two brothers. One had proposed to sell the other (*Genesis* 37:26-27).
 
+## In Greek
+
+*ee-oh-SEHF* — the stress is on *SEHF*.
+
+In the list in *Luke* 3:30, the name is written (*Iōsēf* / Ἰωσήφ), without a Greek ending. Since it does not change its form, it is the little word *tou*, “of the”, placed in front of it, that says whose son someone is.
+
 ## See also
 
 House: [[Ionan|Iōnan]], the father.
@@ -45,5 +51,6 @@ Nine other people bear it.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
-The New Testament is in Greek and writes this name only this way: Ἰωσήφ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

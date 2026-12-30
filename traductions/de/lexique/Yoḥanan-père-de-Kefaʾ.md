@@ -23,6 +23,12 @@ Die Texte sind sich über diesen Namen nicht einig. *Matthäus* nennt [[Kefaʾ|S
 
 Zwei Deutungen: zwei Namen für ein und denselben Mann, oder *Yōnāh*, verstanden als Kurzform von *Yōḥānān*. Die beiden Namen vermischten sich im Griechischen tatsächlich: Ein Teil der Handschriften der Septuaginta schreibt *Iōnas* für einen [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]], in *1. Chronik* 26:3. ==Die ONT legt sich nicht fest.== *Yōnāh*, die Taube, ist der Name des **nāvīʾ**, den das Meer wieder hergibt.
 
+## Auf Griechisch
+
+*i-o-AN-näss* — betont wird *AN*.
+
+Bei *Johannes* heißt er auf Griechisch (*Iōannēs* / Ἰωάννης), aber man liest den Namen nur in der Form *Iōannou*, „von Yōḥānān“. Das Griechische hat kein *ḥ*: Der Laut ist weggefallen. Der Name hat eine griechische Endung bekommen, und diese Endung ändert sich hier, um „von“ auszudrücken.
+
 ## Siehe auch
 
 Der Sohn: [[Kéfāʾ]].
@@ -56,5 +62,6 @@ Zwölf weitere Personen tragen ihn.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
 Den Namen gibt es auf Hebräisch (3110), aber für andere Männer, zuerst für Yōḥānān, Sohn von Qāřéaḥ. Dieser hier ist uns nur aus dem Griechischen bekannt, Ἰωάννου.

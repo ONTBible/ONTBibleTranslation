@@ -45,6 +45,14 @@ Dann [[Yeriḥo|Yəřīḥō]]. Dann [[ʿAi|ʿAy]], vor der er zuerst scheitert,
 
 Er lässt sich auch täuschen. [[Ḥiwwī]] kommen mit geplatzten Schläuchen und trockenem Brot und schwören, dass sie von weit her sind, *Josua* 9. Man leistet ihnen einen Schwur. Als die Lüge auffliegt, gilt der Schwur weiter: „*Wir haben ihnen bei **YHWH** geschworen; jetzt können wir sie nicht antasten*“, *Josua* 9:19. ==Der Text zeichnet keinen unfehlbaren Mann.== Er zeichnet ein Wort, das man nicht zurücknimmt.
 
+## Auf Griechisch
+
+*i-ä-SSUSS* — betont wird *SSUSS*.
+
+Das Neue Testament nennt ihn (*Iēsous* / Ἰησοῦς). Aus dem *sh* ist ein *s* geworden, das *ʿ* am Ende wird nicht geschrieben, und ein *s* ist dazugekommen, um den Namen abzuschließen.
+
+Das *hō* von *Yəhōshuaʿ* findet man darin nicht wieder. Die griechische Form steht der Kurzform *Yéshūaʿ* näher. Es ist, Buchstabe für Buchstabe, der Name von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] von [[Natsrat|Nātsəřath]].
+
 ## Siehe auch
 
 [[Moshèh]], dessen andere Hälfte er ist: Der eine führt heraus, der andere führt hinein.
@@ -68,9 +76,11 @@ Zwei weitere Personen tragen ihn.
 - [James K. Aitken und Graham I. Davies, „ישׁע, to save, help“, *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/y-sh-3/), 2016, aktualisiert 2023. Sie erzählen die Geschichte der Erklärung durch „weit sein“, sagen, warum sie umstritten ist, und stellen die andere Wurzel vor, die der alten Eigennamen.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, S. 221. Es gibt zwei mögliche Bedeutungen an, „**YHWH** ist Befreiung“ oder „**YHWH** ist Reichtum“, und fügt hinzu, dass man den Namen auf jeden Fall vom Verb „befreien“ her gehört hat.
 - [*Bereshit Rabbah*, 47, 1](https://www.sefaria.org/Bereshit_Rabbah.47.1), die große Sammlung von Auslegungen der alten Lehrer zur Genesis. Dort steht die Erzählung vom Buchstaben, der [[Sarai|Sāřay]] genommen wurde.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 — · יְהוֹשֻׁעַ
+G2424 · Ἰησοῦς
 
 Mehrere Personen tragen diesen Namen; die Nummer 3091 gehört ihnen allen.

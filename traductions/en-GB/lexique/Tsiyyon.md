@@ -38,6 +38,14 @@ And it survives the exile as a song that people refuse to sing: “*by the river
 
 The Bəsōřōth take up *Zechariah* 9:9 when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enters the city riding on a young donkey: “*do not fear, daughter of Tsiyyōn, here is your* **mèlèkh**” (*John* 12:15). And the *Maḥăzéh Yōḥānān* shows the lamb ==standing on mount Tsiyyōn== (*Revelation* 14:1).
 
+## In Greek
+
+*see-OHN* — the stress is on *OHN*.
+
+The New Testament writes (*Siōn* / Σιών). Greek does not have the sound *ts*: it keeps only the *s*. The *yy* of *Tsiyyōn* is no longer written, and the vowel *i* remains.
+
+The name has no Greek ending and never changes its form. The “Sion” that the King James Version writes in the New Testament comes from there.
+
 ## See also
 
 The city whose heart it is: [[Yerushalayim|Yəřūshālayim]]. The other height of the city: [[Mořiyyāh]].
@@ -55,3 +63,4 @@ The one who takes it: [[Dāwid]]. Those who held it: the [[Yevousi|Yəvūsī]].
 ## Source
 
 6726 · צִיּוֹן
+G4622 · Σιών

@@ -9,13 +9,21 @@
 
 ## El **Shém**
 
-(*Mattāth* / מַתָּת | *Matthat* / Ματθάτ). Detrás del griego hay una palabra hebrea corriente: *mattāth*, «el don», lo que se ofrece.
+(*Mattāth* / מַתָּת | *Maththat* / Μαθθάτ). Detrás del griego hay una palabra hebrea corriente: *mattāth*, «el don», lo que se ofrece.
 
 ## Dos veces Mattāth hijo de Léwī
 
 Este es el padre de [[ʿEli-fils-de-Mattat|ʿÉlī]]. Es, pues, el abuelo de [[Yosef-epoux-de-Miryam|Yōséf]], si se sigue la lista de *Lucas* (*Lucas* 3:24).
 
 Cinco versículos más adelante, se lee exactamente el mismo par: un [[Mattat-pere-de-Ioreim|Mattāth]], hijo de un [[Lewi-fils-de-Shimʿon|Léwī]] (*Lucas* 3:29). Los separan veintiocho generaciones. Son en verdad dos hombres, pero las dos parejas de nombres se parecen tanto que uno puede confundirlas al leer.
+
+## En griego
+
+*math-THAT* — el acento va en *THAT*.
+
+El griego de *Lucas* da (*Maththat* / Μαθθάτ); se encuentra también la forma *Matthat* (Ματθάτ).
+
+En *Maththat*, la *t* doble del hebreo se ha vuelto una *th* doble, y la *th* del final se ha vuelto *t*. El nombre se queda sin terminación griega. El «don» que dice en hebreo ya no se oye en él.
 
 ## Ver también
 
@@ -38,5 +46,6 @@ Otra persona lo lleva.
 ## Source
 
 — · מַתָּת
+G3158 · Μαθθάτ
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ματθάτ. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

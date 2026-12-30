@@ -29,6 +29,14 @@ Then comes the oracle of *Jeremiah* 49:34-39. In it **YHWH** breaks “*the bow 
 
 The last picture is calm. [[Daniyyeʾl|Dāniyyéʾl]] sees himself in [[Shushan|Shūshan]], “*the citadel that is in the land of Elam*”, on the bank of a river (*Daniel* 8:2). [[Shushan|Shūshan]] is Susa.
 
+## In Greek
+
+*ay-lah-MEE-tehs* — the stress is on *MEE*.
+
+The New Testament does not name the land, but its people: (*Elamitai* / Ἐλαμῖται), “those of Elam”. They are in the crowd of *Acts of the Apostles* 2:9, beside the Parthians and the Medes.
+
+The *ʿ* at the beginning has no letter in Greek. The rest of the name is whole, and Greek adds *-itai*, “the inhabitants of”.
+
 ## See also
 
 House: [[Shem-fils-de-Noaḥ|Shém]], the father; the brothers [[ʾAssur|ʾAshshūř]], [[ʾAřpakhshad]], [[Loud|Lūd]], [[ʾĂřām]].
@@ -51,7 +59,9 @@ Five other people bear it.
 - [“Elam”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/elam): the Elamite name and the Mesopotamian name, Susa, the history of the land, and its language, which belongs to no known family.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֵילָם: the Assyrian *Elamtu*, and the uses of the name.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pp. 204-205: a people with another language, placed under [[Shem-fils-de-Noaḥ|Shém]] for a reason of geography or politics.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 5867 a · עֵילָם
+G1639 · Ἐλαμίτης

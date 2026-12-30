@@ -14,7 +14,7 @@
 
 ʾĂdalyāʾ is the fifth of the ten sons of [[Haman|Hāmān]] (*Esther* 9:8). He dies at [[Shushan|Shūshan]] with his brothers.
 
-Just after their names, the text adds: “*but on the plunder they did not lay a hand*” (*Esther* 9:10). Yet the king's law allowed the [[Yehudah|Yəhūdīm]] to take everything (*Esther* 8:11). The remark comes back three times in the chapter. So the goods of ʾĂdalyāʾ's family stayed there.
+Just after their names, the text adds: “*but on the plunder they did not lay a hand*” (*Esther* 9:10). Yet the king's law allowed the [[Ioudaioi|Yəhūdīm]] to take everything (*Esther* 8:11). The remark comes back three times in the chapter. So the goods of ʾĂdalyāʾ's family stayed there.
 
 ## See also
 

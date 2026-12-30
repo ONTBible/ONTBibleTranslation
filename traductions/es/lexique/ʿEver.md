@@ -34,6 +34,14 @@ La segunda parte de la palabra: ==el hebreo es el que viene del otro lado==. La 
 
 También se ha relacionado *ʿivřī* con los *Ḫabiru*, de quienes hablan más de doscientos cincuenta textos del Cercano Oriente. Son personas desplazadas, que dependen de un amo, y que se encuentran en varios países: una condición, no un pueblo. El vínculo con los hebreos se discute desde hace más de un siglo, y no se puede decir simplemente que sean los mismos.
 
+## En griego
+
+*E-ber* — el acento va en *E*.
+
+*Lucas* 3:35 escribe (*Eber* / Ἔβερ). La *ʿ* del comienzo no tiene letra en griego: se cae. La *v* se vuelve *b*, y no se añade nada al final.
+
+En hebreo, el nombre es también una palabra de todos los días, «el otro lado». El griego conserva el sonido, y ese sentido ya no se oye.
+
 ## Ver también
 
 Su casa: [[Shelaḥ|Shèlaḥ]], su padre; [[ʾAřpakhshad]], su abuelo; sus hijos, [[Peleg|Pèlèg]] y [[Yoqtān]].
@@ -54,9 +62,11 @@ Otras cuatro personas lo llevan.
 - [==La Biblia griega de los Setenta==, *Génesis* 14](https://www.ellopos.net/elpenor/physis/septuagint-genesis/14.asp?pg=2), versículo 13: Ἄβραμ τῷ περάτῃ.
 - [Flavio Josefo, *Antigüedades judías*, I, 6](https://www.gutenberg.org/ebooks/2848), traducción inglesa de William Whiston: por Héber se llamó al principio «hebreos» a los judíos.
 - [«Ḫabiru», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/habiru): Moshe Greenberg describe allí a esas personas, y luego el artículo resume el debate sobre los hebreos.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 — · עֵבֶר
+G1443 · Ἔβερ
 
 Varias personas llevan este nombre; el número 5677 es el de todas ellas.

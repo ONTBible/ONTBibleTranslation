@@ -72,8 +72,11 @@
 
 ## Formes
 
-וַתִּשָּׁחֵת הָאָרֶץ · וְהִנֵּה נִשְׁחָתָה · הִשְׁחִית · מַשְׁחִיתָם · מַשְׁחִתִים אֲנַחְנוּ · לְשַׁחֵת · לִפְנֵי שַׁחֵת יהוה · לֹא אַשְׁחִית · הֲתַשְׁחִית
+wa-tishshaḥet ha-ʾaretz · we-hinneh nishḥatah · hishḥit · mashḥitam · mashḥitim ʾanaḥnu · le-shaḥet · lifnei shaḥet YHWH · loʾ ʾashḥit · ha-tashḥit · lifné shaḥéth YHWH
 
 ## Source
 
 7843 · שָׁחַת
+
+Nature : verbe
+Thème : vie et mort

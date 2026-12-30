@@ -59,6 +59,12 @@ Deja también una palabra, la que él y sus hijos pronuncian sobre el pueblo (*N
 
 *Lucas* 1:5 cuenta a [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], la madre de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], ==entre las hijas de ʾAhăřon== — y ella lleva el nombre mismo de la mujer de ʾAhăřon (*Éxodo* 6:23). *Hebreos* 5:4 y 7:11 ponen su orden frente al de [[Malkī-Tsèdèq]], el **kohén** sin linaje de *Génesis* 14. *Hebreos* 9:4 recuerda la vara que floreció, guardada en el arca de la **bəřīth**.
 
+## En griego
+
+*a-a-RON* — el acento va en *RON*.
+
+El griego escribe (*Aarōn* / Ἀαρών) por (*ʾAhăřon* / אַהֲרֹן). No tiene *h* en medio de una palabra: el soplo se cae, y las dos *a* se tocan. No se añade nada al final. El nombre conserva, pues, la misma forma en todas partes: en *Lucas*, en los *Actes des apôtres* y en la carta a los *Hebreos*.
+
 ## Ver también
 
 Su casa: [[Moshèh]] y [[Miryam-sœur-de-Mosheh|Miřyām]], su hermano y su hermana; [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]], su mujer; [[Nādāv]], [[ʾĂvīhūʾ]] y [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], sus hijos; [[Pinḥas|Pīnəḥās]], su nieto.
@@ -75,7 +81,9 @@ Su tribu: [[Léwī]]. El otro **kohén**: [[Malkī-Tsèdèq]].
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אַהֲרֹן: no propone ningún sentido para el nombre.
 - [Behind the Name](https://www.behindthename.com/name/aaron), en la entrada *Aaron*: un origen egipcio probable, pero desconocido; y las lecturas a partir del hebreo, «montaña alta» o «elevado».
 - [Konrad D. Jenner y Geert Jan Veldman, *חֶרֶט*](https://sahd-online.com/words/cheret/), *Semantics of Ancient Hebrew Database*, 2025: el buril, la bolsa o el molde de *Éxodo* 32:4. Los autores prefieren «modelar».
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 5 veces.
 
 ## Source
 
 175 · אַהֲרֹן
+G2 · Ἀαρών

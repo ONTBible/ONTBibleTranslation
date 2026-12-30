@@ -32,6 +32,14 @@ People do not go to Mitsřayim, they ==go down== to it. The verb is *yāřad*, t
 
 One chapter earlier, it is announced that the descendants of [[ʾAvřām]] will be strangers in a land that is not theirs, and that they will be ==bent down== there for four hundred years (Genesis 15:13). When Exodus tells of the forced labor in Mitsřayim, it is this verb again (Exodus 1:11). ==What was done to the Mitsřīth will be done by Mitsřayim.==
 
+## In Greek
+
+*AHY-güp-tohs* — the stress is on *AHY*.
+
+The New Testament does not transcribe this name. It uses the one the Greeks gave to the country: (*Aiguptos* / Αἴγυπτος). You only have to put *Mitsřayim* and *Aiguptos* side by side: they are two different names for one country.
+
+Our “Egypt” comes from the Greek name, not from the Hebrew name.
+
 ## See also
 
 His house: [[Ḥām]] his father, [[Koush|Kūsh]] and [[Kenaʿan|Kənaʿan]] his brothers. The land to the south, upstream: [[Patrusim|Pathřusīm]].
@@ -41,7 +49,9 @@ His house: [[Ḥām]] his father, [[Koush|Kūsh]] and [[Kenaʿan|Kənaʿan]] his
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008, for all the verses quoted.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִצְרַיִם. They give the Assyrian and Arabic names, and the two explanations of the ending: the dual, or a place-name ending.
 - [Salima Ikram, *Ancient Egypt*](https://assets.cambridge.org/97805218/59073/excerpt/9780521859073_excerpt.pdf), Cambridge University Press, chapter 1, the box “Egypt's Name”, for *Kemet* and “the Two Lands”.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 25 times.
 
 ## Source
 
 4714 · מִצְרַיִם
+G125 · Αἴγυπτος

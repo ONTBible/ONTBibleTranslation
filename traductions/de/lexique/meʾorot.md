@@ -63,3 +63,6 @@ meʾorot · maʾor · ha-meʾorot · li-mʾorot · məʾořoth · məʾōřoth
 ## Source
 
 3974 · מְאֹרֹת
+
+Nature : mot
+Thème : terre et ciel

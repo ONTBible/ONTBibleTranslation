@@ -34,6 +34,12 @@ At the same place in his story, *Mark* names a [[Salome-qui-suit-Yeshuaʿ-depuis
 
 After the death of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and his rising again, seven disciples go back to fishing one night. The sons of Zavday are among them (*John* 21:2). Their father is not mentioned. Nothing shows whether he was still alive.
 
+## In Greek
+
+*zay-bay-DAHY-ohs* — the stress is on *DAHY*.
+
+Greek writes (*Zebedaios* / Ζεβεδαῖος). The *v* of the Hebrew becomes a *b*. A vowel slips in before the *d*, and the ending *-ay* becomes *-aios*, so that the name can change its ending with the sentence. Almost everywhere, you read *Zebedaiou*, “of Zavday”: he is there as the father of his sons.
+
 ## See also
 
 **ʾishshāh**: [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]].
@@ -48,5 +54,6 @@ Children: [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] and [[Yoḥanan-fils-de-Zavdai|Y
 ## Source
 
 — · זַבְדַּי
+G2199 · Ζεβεδαῖος
 
-The New Testament is in Greek and writes this name only this way: Ζεβεδαῖος. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

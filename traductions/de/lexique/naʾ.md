@@ -68,3 +68,6 @@ naʾ · nnaʾ · hinneh naʾ · ʾal naʾ · ʾim naʾ · ʾeradah naʾ · saʾ 
 ## Source
 
 4994 · נָא
+
+Nature : mot
+Thème : petits mots

@@ -24,6 +24,6 @@ Of Narkissos, the master of this house in [[Rome|Rōmē]], we learn nothing. The
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3488 · Νάρκισσος
 
 This name comes to us only from the Greek of the New Testament: Νάρκισσος.

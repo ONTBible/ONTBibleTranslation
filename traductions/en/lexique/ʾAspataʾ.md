@@ -13,7 +13,7 @@
 
 ## The day that turned around
 
-[[Haman|Hāmān]] had had a day drawn by lot for killing all the [[Yehudah|Yəhūdīm]] of the empire: the thirteenth of the month of ʾĂdāř. When that day comes, [[Haman|Hāmān]] is dead, and a second law allows the [[Yehudah|Yəhūdīm]] to defend themselves.
+[[Haman|Hāmān]] had had a day drawn by lot for killing all the [[Ioudaioi|Yəhūdīm]] of the empire: the thirteenth of the month of ʾĂdāř. When that day comes, [[Haman|Hāmān]] is dead, and a second law allows the [[Ioudaioi|Yəhūdīm]] to defend themselves.
 
 In [[Shushan|Shūshan]], five hundred men are killed, and ten sons of [[Haman|Hāmān]] with them. ʾAspāthāʾ is the third to be named (*Esther* 9:7).
 

@@ -26,6 +26,14 @@
 
 可是前一节还留了一条缝。若不是 **YHWH** 给我们留下一小群剩下的人，“*我们早就像* [[Sedom|Sədom]]（瑟多姆）*一样了*”（1:9）。==两座城的分别，不在于谁更好，而在于有一些人被留了下来。==
 
+## 在希腊文里
+
+*GO-mor-ra*——重音在 *GO*。
+
+新约写作（*Gomorra* / Γόμορρα）。开头的 *ʿ* 变成了 *g*。希伯来文的 *r* 在这里双写，末尾的 *h* 不见了。
+
+这个名字的词尾，希腊文有两种变法。*马太福音* 10:15 写 *Gomorrōn*，当作复数。*彼得后书* 2:6 写 *Gomorras*，当作单数。四次提到它，前面紧挨着的都是 [[Sedom|Sədom]]（瑟多姆）。
+
 ## 另见
 
 平原上的城：[[Sedom|Sədom]]（瑟多姆）、[[ʾAdmah|ʾAdmāh]]（阿德玛¯°）、[[Tsevoyim|Tsəvoyīm]]（策沃易¯姆）和 [[Belaʿ|Bèlaʿ]]（别拉鄂）。
@@ -37,7 +45,9 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现十九次，每次都和 Sədom（瑟多姆）在一起。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עֲמֹרָה 条：希腊文的形式，以及从中听出的词首的那个音。
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Gomorrah)，Zondervan 出版社，见“Gomorrah”条：意思和位置都不清楚。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 4 次。
 
 ## Source
 
 6017 · עֲמֹרָה
+G1116 · Γόμορρα

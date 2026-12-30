@@ -18,6 +18,12 @@
 
 Sein eigener Vater ist [[Ioreim|Iōreim]] (*Lukas* 3:29). Der Name ʾĔlīʿèzèř ist alt: Schon [[ʾAvraham|ʾAvřāhām]] hatte in seinem Haus einen [[ʾEliʿezer|ʾĔlīʿèzèř]], den er für seinen künftigen Erben hielt (*Genesis* 15:2).
 
+## Auf Griechisch
+
+*é-li-É-sér* — betont wird *É*.
+
+In der Liste von *Lukas* 3:29 steht sein Name als (*Eliezer* / Ἐλιέζερ). Das Griechische hat keinen Buchstaben für das *ʿ*: Es fällt weg, und die Vokale *i* und *e* stoßen aneinander. Alles andere ist da, bis zum *r* am Ende. Das Griechische hat keine Endung angehängt.
+
 ## Siehe auch
 
 Das Haus: [[Ioreim|Iōreim]], der Vater.
@@ -48,5 +54,6 @@ Zehn weitere Personen tragen ihn.
 ## Source
 
 — · אֱלִיעֶזֶר
+G1663 · Ἐλιέζερ
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἐλιέζερ. Das Hebräische, das hier steht, ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

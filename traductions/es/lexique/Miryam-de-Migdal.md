@@ -35,6 +35,18 @@ En *Juan*, es ==la primera en verlo==, y la primera enviada a decir a los demás
 
 ==El texto no dice lo que una tradición más tardía le atribuyó.== En Roma, hacia el año 591, una homilía del papa Gregorio la fundió con la pecadora anónima de *Lucas* 7:36-50 y con [[Miryam-de-Beit-Anyah|Miřyām]], y Occidente la leyó así durante casi catorce siglos. De ahí viene la prostituta arrepentida de los cuadros. Los textos, en cambio, dan a cada una su nombre, su lugar y su escena.
 
+## En griego
+
+*mag-da-le-NE* — el acento va en *NE*.
+
+*ma-RI-a* — el acento va en *RI*.
+
+*ma-ri-AM* — el acento va en *AM*.
+
+Su nombre se escribe (*Maria* / Μαρία) o (*Mariam* / Μαριάμ); solo la segunda forma conserva la *m* final del hebreo. *Mateo* usa las dos: *Maria* en 27:56, *Mariam* en 27:61.
+
+La llaman también (*Magdalēnē* / Μαγδαληνή), «la de Migdāl». La *i* de *Migdāl* se ha vuelto ahí *a*, y el final *-ēnē* la vincula a ese lugar. De ahí viene nuestro «Magdalena».
+
 ## Ver también
 
 El mismo **shém**, llevado por otras personas: [[Miryam-sœur-de-Mosheh|Miřyām, hermana de Moshèh]], la primera; [[Miryam-mère-de-Yeshuaʿ|Miřyām, madre de Yéshūaʿ]]; [[Miryam-de-Beit-Anyah|Miřyām de Béth-ʿAnyāh]].
@@ -62,5 +74,8 @@ Otras siete personas lo llevan.
 ## Source
 
 — · מִרְיָם
+G3094 · Μαγδαληνή
+G3137 · Μαρία
+G3137 · Μαριάμ
 
 El hebreo conoce este nombre por la hermana de Moshèh (4813). La de Migdal no aparece en ningún versículo hebreo: solo nos llega por el griego, Μαρία o Μαριάμ. Es el mismo nombre.

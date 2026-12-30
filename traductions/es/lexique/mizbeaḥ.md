@@ -58,3 +58,6 @@ Lo que se pone encima se llama **ʿolāh**, «la que sube». Y la ley del altar 
 ## Source
 
 4196 · מִזְבֵּחַ
+
+Nature : mot
+Thème : Temple et offrande

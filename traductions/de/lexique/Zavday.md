@@ -34,6 +34,12 @@ An derselben Stelle seiner Erzählung nennt *Markus* eine [[Salome-qui-suit-Yesh
 
 Nach dem Tod von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und seinem Aufstehen gehen sieben Jünger eines Nachts wieder fischen. Die Söhne von Zavday sind dabei (*Johannes* 21:2). Ihr Vater wird nicht erwähnt. Nichts sagt, ob er noch lebte.
 
+## Auf Griechisch
+
+*sé-bé-DAI-oss* — betont wird *DAI*.
+
+Das Griechische schreibt (*Zebedaios* / Ζεβεδαῖος). Das *v* des Hebräischen wird zu einem *b*. Vor das *d* schiebt sich ein Vokal, und das Ende *-ay* wird zu *-aios*, damit man den Namen beugen kann. Fast überall liest man *Zebedaiou*, „von Zavday“: Er kommt als der Vater seiner Söhne vor.
+
 ## Siehe auch
 
 Die **ʾishshāh**: [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]].
@@ -48,5 +54,6 @@ Die Kinder: [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] und [[Yoḥanan-fils-de-Zavdai
 ## Source
 
 — · זַבְדַּי
+G2199 · Ζεβεδαῖος
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ζεβεδαῖος. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

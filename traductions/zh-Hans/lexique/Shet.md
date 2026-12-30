@@ -37,6 +37,14 @@ Shéth（谢思）活了九百一十二年（*创世记* 5:8）。他儿子出�
 
 约瑟夫斯讲的是另一件事。据说 Shéth（谢思）的子孙把自己的学问刻在两根柱子上，一根砖的，一根石头的，好让水和火都抹不掉。
 
+## 在希腊文里
+
+*SÊTH*——只有一个音节。
+
+*路加福音* 写作（*Sēth* / Σήθ）。希腊文没有 *sh* 这个音，就用了 *s*。末尾的 *th* 留下了，名字也没有加词尾。
+
+在希伯来文里，从这个名字听得出动词“安放”，他母亲就是这样解释的。到了希腊文，这种读音上的呼应听不见了。
+
 ## 另见
 
 他的家：母亲 [[Ḥawwāh]]（海邬娃¯°），哥哥 [[Qayin]]（喀易恩）和 [[Hèvèl]]（禾苇勒），儿子 [[ʾĔnōsh]]（艾˘诺¯什）。
@@ -48,7 +56,9 @@ Shéth（谢思）活了九百一十二年（*创世记* 5:8）。他儿子出�
 - [*Encyclopaedia Judaica*，“Seth”条](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/seth)，把第 4 章和第 5 章的两种传统分开来讲。
 - [*《亚当与夏娃生平》*，希腊文本](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html)，第 9 至 14 章。
 - [约瑟夫斯，*《犹太古史》* 1, 70](https://lexundria.com/j_aj/1.70/wst)，关于那两根柱子。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 8352 · שֵׁת
+G4589 · Σήθ

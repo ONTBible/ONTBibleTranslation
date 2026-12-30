@@ -57,3 +57,6 @@ Die **ʾĕmūnāh** hat zwei Verwandte im Denken: die **təshūvāh**, bei der e
 ## Source
 
 530 · אֱמוּנָה
+
+Nature : mot
+Thème : pensée et désir

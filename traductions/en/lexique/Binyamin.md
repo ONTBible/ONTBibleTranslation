@@ -36,6 +36,12 @@ When the country splits in two, Binyāmin stays with [[Yehudah|Yəhūdāh]]: [[R
 
 Another [[Shaʾul-de-Tarsos|Shāʾūl]] will bear the king's name and say that he is from the same tribe: [[Shaʾul-de-Tarsos|Shāʾūl]], “*of the tribe of Binyāmin*” (*Romans* 11:1; *Philippians* 3:5).
 
+## In Greek
+
+*bay-nee-ah-MEEN* — the stress is on *MEEN*.
+
+The New Testament writes (*Beniamin* / Βενιαμίν). The first *i* of (*Binyāmīn* / בִּנְיָמִין) has become *e*, and the *y* has become *i*. Nothing is added at the end. The name stands for the tribe every time, in *Acts of the Apostles*, in the letters of [[Shaʾul-de-Tarsos|Shāʾūl]] and in *Revelation*. The Greek no longer lets you hear *yāmīn*, “the right hand”.
+
 ## See also
 
 The man whose name the tribe bears: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], and his mother [[Řāḥél]].
@@ -50,9 +56,11 @@ Those who come from it: [[Shaʾul-fils-de-Qish|Shāʾūl, son of Qīsh]], the fi
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בִּנְיָמִין: “son of the right hand”; under אִטֵּר: “shut up, bound”.
 - [The Septuagint, Greek text of the Brenton edition](https://ebible.org/grcbrent/JDG03.htm), Judges 3:15 and 20:16: *amfoterodexios*, “skilled with both hands”.
 - [*Encyclopaedia Judaica*, “Benjamin”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin): the tribe's share, a narrow strip of hills between ʾÈfřayim, Dān and Yəhūdāh.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 4 times.
 
 ## Source
 
 1144 · בִּנְיָמִין
+G958 · Βενιαμίν
 
 The dictionaries put three uses of the name under this number. Most often, more than one hundred and thirty times, it names the tribe and its territory; about twenty times, the man; sometimes, the gate of Binyāmin in Yəřūshālayim.

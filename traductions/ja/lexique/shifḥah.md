@@ -56,3 +56,6 @@ shəfāḥōth
 ## Source
 
 8198 · שִׁפְחָה
+
+Nature : mot
+Thème : métiers et commerce

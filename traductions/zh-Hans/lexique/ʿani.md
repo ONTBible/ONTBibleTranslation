@@ -68,3 +68,6 @@
 ## Source
 
 6041 · עָנִי
+
+Nature : mot
+Thème : taille et qualité

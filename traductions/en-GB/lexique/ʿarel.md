@@ -5,7 +5,7 @@
 *ʿah-ŘAYL* — the stress is on *ŘAYL*.
 
 - *ʿ*: the throat tightens in the same place as when you mist up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
-- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the *r* most often heard in England, where the tongue touches nothing.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
 ## A three-year-old tree
 
@@ -13,7 +13,7 @@ You come into the land. You plant a fig tree, a vine. The next year there is fru
 
 “*Three years, they will be for you* ʿăřélīm, *they shall not be eaten*” (*Leviticus* 19:23). In the fourth year, the fruit is **qodèsh**, it goes to **YHWH**. In the fifth, you eat.
 
-A tree that is **ʿāřél**? That is a surprise, because the word usually describes a man: ==one who is not circumcised==, one who still has his **ʿořlāh**, his foreskin. In English, that may bring to mind something families do for reasons of faith, or an operation. Stay with the tree a little longer. There is nothing wrong with it. It is there, it bears fruit, and ==it is not yet open to you==.
+A tree that is **ʿāřél**? That is a surprise, because the word usually describes a man: ==one who is not circumcised==, one who still has his **ʿořlāh**, his foreskin. In English, that may bring a hospital to mind. Stay with the tree a little longer. There is nothing wrong with it. It is there, it bears fruit, and ==it is not yet open to you==.
 
 ## The one outside
 
@@ -54,3 +54,6 @@ Rashi, in the eleventh century, gathered verses like these and gave them a singl
 ## Source
 
 6189 · עָרֵל
+
+Nature : mot
+Thème : corps

@@ -19,6 +19,14 @@
 
 *Mark* gives the same four brothers, and puts Shimʿōn last (*Mark* 6:3). Sisters are mentioned too, without their names. This is all we know of this Shimʿōn. No other passage speaks of him by name.
 
+## In Greek
+
+*SEE-mohn* — the stress is on *SEE*.
+
+*Matthew* and *Mark* both call him (*Simōn* / Σίμων). The Hebrew *sh* has become an *s*, because Greek does not have this sound. The *ʿ*, tight and deep in the throat, has dropped out.
+
+The name changes its ending like a Greek name: *Matthew* 13:55 has *Simōn*, *Mark* 6:3 has *Simōnos*, “of Shimʿōn”.
+
 ## See also
 
 House: [[Miryam-mère-de-Yeshuaʿ|Miřyām]], the mother.
@@ -50,5 +58,6 @@ Eleven other people bear it.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-The New Testament is in Greek and writes this name only this way: Σίμων. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

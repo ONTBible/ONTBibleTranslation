@@ -49,4 +49,4 @@ Its people: [[Trofimos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], [[Alexan
 
 ## Source
 
-— · Ἔφεσος
+G2181 · Ἔφεσος

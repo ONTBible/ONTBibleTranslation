@@ -58,3 +58,6 @@ La diferencia está en la imagen de partida. Aristóteles compara el lugar con u
 ## Source
 
 4725 · מָקוֹם
+
+Nature : mot
+Thème : maison et objets

@@ -25,6 +25,6 @@ La palabra griega, *skholē*, designa una sala donde se enseña. Turannos quizá
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5181 · Τύραννος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Τύραννος.

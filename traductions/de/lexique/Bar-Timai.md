@@ -39,8 +39,10 @@ Er hört, dass es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] von [[Natsrat|Nātsəřath]
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G924 · Βαρτιμαῖος
 
-Der Name ist uns nur aus dem Griechisch von *Markus* bekannt, Βαρτιμαῖος, den *Markus* selbst als „Sohn von Timaios“ auflöst. ==Keine Strong-Nummer kann ihm zugewiesen werden==, und keine aramäische Form mit Vokalen lässt sich angeben, ohne sie zu erfinden.
+Langue : araméen
+
+Der Name ist uns nur aus dem Griechisch von *Markus* bekannt, Βαρτιμαῖος, den *Markus* selbst als „Sohn von Timaios“ auflöst. ==Keine hebräische Nummer kann ihm zugewiesen werden==, und keine aramäische Form mit Vokalen lässt sich angeben, ohne sie zu erfinden.
 
 Der erste Teil, *bař*, steht in der hebräischen Bibel: 1247, in den aramäischen Kapiteln von *Esra* und *Daniel*.

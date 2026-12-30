@@ -45,3 +45,7 @@ Some copies from Qumrân date from the first century BCE. In the third century C
 ## Source
 
 1400 · גֻּבְרַיָּא
+
+Langue : araméen
+Nature : mot
+Thème : Temple et offrande

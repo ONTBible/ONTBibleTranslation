@@ -19,6 +19,14 @@
 
 およそ千年後のヘロデの時代にも、組はまだ続いています。*ルカ福音書* 1:5は、[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）という名の**kohén**（コヘーン）を「*ʾĂviyyāh（ア˘ヴィッヤー）の組の者*」と紹介しています。[[Yarden|Yařdén]]（ヤㇽデーン）で人々を水に沈める[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（ヨーʿハーナーン）の、父になる人です。彼が**YHWH**の家に入って香をたくのは、自分の組が務めに当たっているときのことです（*ルカ福音書* 1:8-9）。
 
+## ギリシア語で
+
+*a-bi-A* — *A*を強く発音します。
+
+*ルカ福音書* 1:5は、(*ʾĂviyyāh* / אֲבִיָּה)（ア˘ヴィッヤー）を(*Abia* / Ἀβιά)と書いています。*v*は*b*になり、終わりの、読まない*h*は消えます。
+
+同じ節に[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）の名も出てきます。二つの名は、ヘブライ語ではどちらも*-yāh*で終わります。ギリシア語では、終わり方が違います。*Zakharias*は*s*をもらい、*Abia*は何ももらっていません。
+
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
@@ -36,9 +44,11 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֲבִיָּהの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、29番。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · אֲבִיָּה
+G7 · Ἀβιά
 
 この名を持つ人は何人もいます。29番は、その全員に共通の番号です。

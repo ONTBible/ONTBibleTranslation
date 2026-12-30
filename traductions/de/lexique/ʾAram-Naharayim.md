@@ -30,6 +30,12 @@ Einer seiner Könige, [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], hält [[Y
 
 Und als [[Ḥanun-fils-de-Naḥash|Ḥānūn]], König von [[ʿAmmon|ʿAmmōn]], sich mit [[Dawid|Dāwid]] überwirft, schickt er tausend Talente Silber dorthin, dazu nach [[Maʿakhah-royaume-arameen|Maʿăkhāh]] und nach [[Tsovah|Tsōvāh]], um Wagen und Reiter anzuwerben (*1. Chronik* 19:6).
 
+## Auf Griechisch
+
+*mé-sso-po-ta-MI-a* — betont wird *MI*.
+
+Das Griechische gibt diesem Land einen eigenen Namen: (*Mesopotamia* / Μεσοποταμία). Darin liest man *mesos*, „in der Mitte“, und *potamos*, „Fluss“: das Land zwischen den Flüssen. Auch das Hebräische (*ʾĂřam Nahăřayim* / אֲרַם נַהֲרַיִם) spricht von Flüssen, und es nennt zwei. Aber an erster Stelle nennt es [[ʾAram|ʾĂřām]], und dieser Name fehlt im Griechischen.
+
 ## Siehe auch
 
 Das Volk: [[ʾAram|ʾĂřām]]. Die für immer von dort fortgeht: [[Rivqah|Řivqāh]]. Der, den man von dort kommen lässt: [[Bilʿam|Bilʿām]].
@@ -39,7 +45,9 @@ Das Volk: [[ʾAram|ʾĂřām]]. Die für immer von dort fortgeht: [[Rivqah|Řivq
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort fünfmal: *Genesis* 24:10, *Deuteronomium* 23:5, *Richter* 3:8, *Psalmen* 60:2 (in der Überschrift), *1. Chronik* 19:6.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אֲרַם נַהֲרַיִם, wo der Euphrat und der Chabur vorgeschlagen werden.
 - [OpenBible.info](https://www.openbible.info/geo/ancient/a43f60f/mesopotamia), eine Seite, die Atlanten und Wörterbücher zusammenführt: Die Gegend liegt demnach im Norden, weit weg vom Golf, wo die Flüsse enden.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 763 · אֲרַם נַהֲרַיִם
+G3318 · Μεσοποταμία

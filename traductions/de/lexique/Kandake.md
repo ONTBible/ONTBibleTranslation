@@ -27,6 +27,6 @@ Der ihren Schatz hütet: [[Le-ministre-venu-de-Kush|der Minister aus Kūsh]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2582 · Κανδάκη
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κανδάκη.

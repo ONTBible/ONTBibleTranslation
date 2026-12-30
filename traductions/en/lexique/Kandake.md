@@ -27,6 +27,6 @@ The one who keeps her treasure: [[Le-ministre-venu-de-Kush|the minister from Kū
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2582 · Κανδάκη
 
 This name comes to us only from the Greek of the New Testament: Κανδάκη.

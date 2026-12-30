@@ -56,3 +56,6 @@
 ## Source
 
 7431 · רֶמֶשׂ
+
+Nature : mot
+Thème : bêtes et plantes

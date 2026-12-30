@@ -23,6 +23,6 @@ Kleopas answers: “*Are you the only one staying in [[Yerushalayim|Yəřūshāl
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2810 · Κλεοπᾶς
 
 This name comes to us only from the Greek of the New Testament: Κλεόπας.

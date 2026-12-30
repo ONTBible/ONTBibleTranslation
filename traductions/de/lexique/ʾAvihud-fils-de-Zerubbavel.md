@@ -20,6 +20,12 @@
 
 Trotzdem nennt ihn *Matthäus* gleich nach ihm, in der Liste, die von [[ʾAvraham|ʾAvřāhām]] zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] geht: „[[Zerubbavel|Zəřubbāvèl]] *zeugte ʾĂvīhūd*“ (*Matthäus* 1:13). Nichts erklärt den Unterschied. In diesen Listen kann „zeugen“ auch eine oder mehrere Generationen überspringen. Von ihm an bis zum Vater von [[Yosef-epoux-de-Miryam|Yōséf]] sind alle Namen der Liste die von Unbekannten.
 
+## Auf Griechisch
+
+*a-bi-UD* — betont wird *UD*.
+
+*Matthäus* 1:13 nennt ihn (*Abioud* / Ἀβιούδ). Das *v* des Hebräischen wird zu einem *b*. Das *h* in der Mitte fällt weg, denn das Griechische schreibt diesen Hauch im Inneren eines Wortes nicht: Das *i* und das *ou* stoßen aneinander. Der Name bekommt keine Endung.
+
 ## Siehe auch
 
 Das Haus: [[Zerubbavel|Zəřubbāvèl]], der Vater.
@@ -43,5 +49,6 @@ Eine weitere Person trägt ihn.
 ## Source
 
 — · אֲבִיהוּד
+G10 · Ἀβιούδ
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἀβιούδ. Das Hebräische, das hier steht, ist der Name, der dahinter steht.
+Das Hebräische hier ist der Name, der dahintersteht.

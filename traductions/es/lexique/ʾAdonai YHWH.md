@@ -60,4 +60,6 @@ Más de dos tercios de los empleos están en un solo libro: 217 veces en *Ezequi
 
 136 + 3069 · אֲדֹנָי יְהוִה
 
+Nature : mot
+
 Son dos palabras, y cada una tiene su número.

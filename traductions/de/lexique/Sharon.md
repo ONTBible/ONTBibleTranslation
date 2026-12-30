@@ -32,6 +32,14 @@ Viel später lässt [[Kefaʾ|Kéfāʾ]] in [[Lod]] [[Aineas]] aufstehen, einen M
 
 Das Buch der *Chronik* nennt einen Shāřōn, in dem der Stamm von [[Gad-fils-de-Yaʿaqov|Gād]] lebt (*1. Chronik* 5:16). [[Gad-fils-de-Yaʿaqov|Gād]] wohnt östlich vom [[Yarden|Yařdén]]: Das wäre also ein anderer Ort. Und einer der Könige, die [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] besiegt, ist „*der König des Shāřōn*“ oder der König einer Stadt namens Lashāřōn (*Josua* 12:18). Der Text lässt sich auf beide Arten lesen.
 
+## Auf Griechisch
+
+*ssa-RON* — betont wird *RON*.
+
+Die *Apostelgeschichte* schreibt (*Sarōna* / Σαρῶνα). Das Griechische hat den Laut *sh* nicht: Es hat ein *s* gesetzt. Das *a* am Ende ist eine griechische Endung, die der Name in diesem Satz annimmt. Ohne sie bleibt *Sarōn*.
+
+Das Griechische hat den Artikel vor dem Namen behalten, wie das Hebräische, das fast immer „der Shāřōn“ sagt.
+
 ## Siehe auch
 
 Die Ränder: [[Yafo|Yāfō]], der [[Karmel|Kařmèl]]. Die Leute: [[Shitray|Shitřay]], [[Aineas]].
@@ -46,3 +54,4 @@ Die Ränder: [[Yafo|Yāfō]], der [[Karmel|Kařmèl]]. Die Leute: [[Shitray|Shit
 ## Source
 
 8289 · שָׁרוֹן
+G4565 · Σαρών

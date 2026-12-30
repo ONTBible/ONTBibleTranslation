@@ -66,3 +66,6 @@ raqiaʿ · raqiaʿ ha-shamayim · řəqīaʿ ha-shāmayim · řəqīaʿ ha-shām
 ## Source
 
 7549 · רָקִיעַ
+
+Nature : mot
+Thème : terre et ciel

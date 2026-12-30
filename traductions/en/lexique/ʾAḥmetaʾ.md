@@ -38,3 +38,5 @@ The one who gave the order: [[Koresh|Kōřèsh]]. The one who has it searched fo
 ## Source
 
 307 · אַחְמְתָא
+
+Langue : araméen

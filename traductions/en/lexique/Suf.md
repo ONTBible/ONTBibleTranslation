@@ -34,6 +34,14 @@ We do not know for certain. The name seems to cover more than one body of water.
 
 [[Yonah|Yōnāh]], at the bottom of the water, says: “*the sūf has wrapped itself around my head*” (*Jonah* 2:6 (2:5)). This is seaweed. And *Deuteronomy* 1:1 names a Sūf with nothing else, near the place where [[Mosheh|Moshèh]] speaks to the people. We do not know whether it is a village, or the sea.
 
+## In Greek
+
+*THAH-lahs-sah* — the stress is on *THAH*.
+
+Here, Greek does not take over the Hebrew name. It puts another one in its place: (*Eruthra Thalassa* / Ἐρυθρὰ Θάλασσα), the Red Sea (*Acts of the Apostles* 7:36; *Hebrews* 11:29).
+
+*Thalassa* is the sea, and *eruthros* means red. The word *sūf* is not transcribed, and the rushes it names are no longer seen.
+
 ## See also
 
 The one who stretches out his hand: [[Mosheh|Moshèh]]. The land they leave: [[Mitsrayim|Mitsřayim]]. The other water that stops: the [[Yarden|Yařdén]].
@@ -44,7 +52,10 @@ The one who stretches out his hand: [[Mosheh|Moshèh]]. The land they leave: [[M
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under סוּף: the rushes, then the sea.
 - [“Red Sea”, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/R/red-sea.html), 1939: the name and the two gulfs. For *Deuteronomy* 1:1, [“Suph”, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/suph.html), 1939.
 - [“Yam Suph”, English *Wikipedia*](https://en.wikipedia.org/wiki/Yam_Suph): the locations proposed, and the Egyptian word *pꜣ-ṯwfj*, “the papyrus marsh”, noted by James Hoffmeier.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 5488 · סוּף
+G2063 · Ἐρυθρός
+G2281 · Θάλασσα

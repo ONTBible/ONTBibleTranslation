@@ -70,3 +70,6 @@ Con [[Lōt]] vuelve la pregunta en el capítulo siguiente: «mis señores» en 1
 ## Source
 
 113 · אָדוֹן
+
+Nature : mot
+Thème : royauté et guerre

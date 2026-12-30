@@ -51,3 +51,6 @@ One day, two hundred and fifty men present incense without having the right to, 
 ## Source
 
 6944 · קֹדֶשׁ
+
+Nature : mot
+Thème : Temple et offrande

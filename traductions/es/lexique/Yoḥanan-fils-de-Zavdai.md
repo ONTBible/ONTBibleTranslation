@@ -37,6 +37,14 @@ La tradición, desde el final del siglo II, reunió todo esto bajo el hijo de [[
 
 ==La pregunta sigue abierta.== La ONT conserva el nombre bajo el que nos llegan estos libros — *Bə-řéʾshīth ha-Yōḥānān*, *ʾIggèřèth Yōḥānān*, *Maḥăzéh Yōḥānān*. Un nombre, en aquellos tiempos, podía decir ==de dónde viene la palabra== sin decir qué mano la había escrito.
 
+## En griego
+
+*i-o-AN-nes* — el acento va en *AN*.
+
+El griego lo llama (*Iōannēs* / Ἰωάννης). No tiene la *ḥ* de (*Yōḥānān* / יוֹחָנָן): ese sonido cae. El final *-ān* deja su lugar a *-ēs*, que se declina: se lee *Iōannēn* cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo ve en la barca de su padre (*Mateo* 4:21). Nuestro «Juan» viene de ahí.
+
+En hebreo, el nombre es una frase, «**YHWH** se ha inclinado». El griego solo conserva su sonido.
+
 ## Ver también
 
 El mismo **shém**, llevado por otros: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de Zəkhařyāh]], el que sumerge; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, padre de Kéfāʾ]], a quien *Juan* da por padre a su compañero.
@@ -72,6 +80,7 @@ Otras doce personas lo llevan.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
 El texto hebreo clasifica este nombre bajo 3110: quince de sus veintidós usos son Yōḥānān, hijo de Qāřéaḥ, un jefe de tropa. El hijo de Zavday, en cambio, no aparece en ningún versículo hebreo. Solo nos llega por el griego, Ἰωάννης.
 

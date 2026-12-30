@@ -62,3 +62,6 @@ melekh · melakhim · məlākhīm · malkhei · melakhim ʿammim · malakh · wa
 ## Source
 
 4428 · מֶלֶךְ
+
+Nature : mot
+Thème : royauté et guerre

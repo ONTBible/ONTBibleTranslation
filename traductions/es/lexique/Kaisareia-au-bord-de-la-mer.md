@@ -4,7 +4,7 @@
 
 *kai-SA-rei-a* — el acento va en *SA*.
 
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 
 ## El **Shém**
@@ -43,4 +43,4 @@ El que la construye: [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]. Los que
 
 ## Source
 
-— · Καισάρεια
+G2542 · Καισάρεια

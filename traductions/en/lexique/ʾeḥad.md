@@ -54,3 +54,6 @@ The choice of the word proves nothing on its own, since **ʾèḥād** is the or
 ## Source
 
 259 · אֶחָד
+
+Nature : mot
+Thème : temps et nombres

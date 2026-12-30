@@ -50,3 +50,6 @@ En otra forma, las mismas letras dicen ==cortar, talar==, y ahí sí actúa un h
 ## Source
 
 1254 a · בָּרָא
+
+Nature : verbe
+Thème : vie et mort

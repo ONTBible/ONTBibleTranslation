@@ -57,3 +57,6 @@ Rashi, im 11. Jahrhundert, hat Verse wie diese gesammelt und gibt ihnen einen ei
 ## Source
 
 6189 · עָרֵל
+
+Nature : mot
+Thème : corps

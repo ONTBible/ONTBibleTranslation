@@ -36,6 +36,14 @@ Für ihn erfüllt sich der Satz schnell. Herodes Agrippa „*tötete Yaʿăqov, 
 
 Seine Mutter war unter den Frauen, die von weitem den Tod von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sahen (Matthäus 27:55-56).
 
+## Auf Griechisch
+
+*i-A-ko-boss* — betont wird *A*.
+
+Er heißt (*Iakōbos* / Ἰάκωβος). Das Griechische hat keinen Buchstaben für das *ʿ*, und aus dem *q* von *Yaʿăqov* ist ein *k* geworden. Mit der Endung *-os* lässt sich der Name deklinieren: *Iakōbon*, *Iakōbou*.
+
+Der [[Yaʿaqov-fils-de-Yitsḥaq|Stammvater]] dagegen bleibt *Iakōb*, ohne Endung. Für das Auge trennt das Griechische also zwei Männer, die denselben hebräischen Namen tragen.
+
 ## Siehe auch
 
 [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], sein Bruder. [[Kéfāʾ]], der dritte der Vertrauten.
@@ -61,6 +69,7 @@ Vier weitere Personen tragen ihn.
 ## Source
 
 — · יַעֲקֹב
+G2385 · Ἰάκωβος
 
 In einem hebräischen Vers bezeichnet יַעֲקֹב den Stammvater. Diesen Mann hier kennen wir nur aus dem Griechischen, Ἰάκωβος.
 

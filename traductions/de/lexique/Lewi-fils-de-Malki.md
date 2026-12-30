@@ -16,6 +16,12 @@ Gewöhnlich lässt dieser Name an den Stamm denken, der im Tempel dient. Aber di
 
 Er ist der Urgroßvater von [[Yosef-epoux-de-Miryam|Yōséf]], dem Mann von [[Miryam-mère-de-Yeshuaʿ|Miřyām]], über [[Mattat-pere-de-ʿEli|Mattāth]] und [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Lukas* 3:23-24).
 
+## Auf Griechisch
+
+*léu-I* — betont wird *I*.
+
+*Lukas* 3:24 schreibt (*Leui* / Λευί). Das *w* des Hebräischen ist zu einem *u* geworden; der Rest ist gleich geblieben. Der Name hat keine griechische Endung: Der Artikel davor, *tou* (τοῦ), sagt „von Léwī“. Das Verb „sich anschließen“, das man im Hebräischen hört, hört man im Griechischen nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Malki-fils-d-Ianna|Malkī]], der Vater.
@@ -38,5 +44,6 @@ Zwei weitere Personen tragen ihn.
 ## Source
 
 — · לֵוִי
+G3017 · Λευί
 
-Das Neue Testament ist griechisch und schreibt diesen Namen nur so: Λευΐ. Das Hebräische, das hier steht, ist der Name, der dahinter steht.
+Das Hebräische hier ist der Name, der dahintersteht.

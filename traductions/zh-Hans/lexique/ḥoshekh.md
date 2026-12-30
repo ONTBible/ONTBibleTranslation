@@ -42,3 +42,6 @@
 ## Source
 
 2822 · חֹשֶׁךְ
+
+Nature : mot
+Thème : terre et ciel

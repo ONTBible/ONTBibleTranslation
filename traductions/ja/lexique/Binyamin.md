@@ -36,6 +36,12 @@
 
 もう一人の[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）が、王の名を持ち、自分は同じ部族の者だと言うことになります。[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）、「*Binyāmin（ビンヤーミン）の部族の者*」です（*ローマ書* 11:1、*フィリピ書* 3:5）。
 
+## ギリシア語で
+
+*be-ni-a-MIN* — *MIN*を強く発音します。
+
+新約聖書は(*Beniamin* / Βενιαμίν)と書きます。(*Binyāmīn* / בִּנְיָמִין)の初めの*i*は*e*になり、*y*は*i*になりました。終わりには何も足されません。*使徒言行録*でも、[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）の手紙でも、*ヨハネの黙示録*でも、この名はいつも部族を指しています。ギリシア語の形からは、*yāmīn*（ヤーミーン）、「右」はもう聞こえません。
+
 ## あわせて読む
 
 部族がその名を持つ人：[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）と、その母[[Řāḥél]]（ラーʿヘーㇽ゚）。
@@ -50,9 +56,11 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בִּנְיָמִיןの項：「右手の子」。אִטֵּרの項：「閉じた、縛られた」。
 - [七十人訳、Brenton版のギリシア語本文](https://ebible.org/grcbrent/JDG03.htm)、士師記 3:15と20:16：*amfoterodexios*、「両手の利く人」。
 - [*Encyclopaedia Judaica*、「Benjamin」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin)：部族の分、ʾÈfřayim（エㇷライィㇺ）とDān（ダーン）とYəhūdāh（イェ˘フーダー）の間にある丘の細い帯。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は4回出てきます。
 
 ## Source
 
 1144 · בִּנְיָמִין
+G958 · Βενιαμίν
 
 辞典は、この番号に、この名の三つの使い方を入れています。いちばん多いのは部族とその領地で、130回を超えます。その人を指すのは20回ほど、ときにはYəřūshālayimのBinyāminの門を指します。

@@ -24,6 +24,6 @@ Er erzählt weiter. Diotrefēs redet schlecht über ihn. Er weigert sich, durchr
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G1361 · Διοτρέφης
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Διοτρεφής.

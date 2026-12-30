@@ -45,6 +45,14 @@ Then [[Yeriḥo|Yəřīḥō]]. Then [[ʿAi|ʿAy]], before which he fails at fir
 
 He also lets himself be fooled. Some [[Ḥiwwī]] arrive with split wineskins and dry bread, and swear that they come from far away, *Joshua* 9. An oath is sworn to them. When the lie comes out, the oath stands: “*we have sworn to them by **YHWH**; now we cannot touch them*”, *Joshua* 9:19. ==The text does not paint a man who never fails.== It paints a word that is not taken back.
 
+## In Greek
+
+*ee-eh-SOOS* — the stress is on *SOOS*.
+
+The New Testament calls him (*Iēsous* / Ἰησοῦς). The *sh* has become an *s*, the *ʿ* at the end is not written, and an *s* has been added to finish the name.
+
+The *hō* of *Yəhōshuaʿ* is not found in it. The Greek form is closer to the short name, *Yéshūaʿ*. It is, letter for letter, the name of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] of [[Natsrat|Nātsəřath]].
+
 ## See also
 
 [[Moshèh]], whose other half he is: one brings out, the other brings in.
@@ -68,9 +76,11 @@ Two other people bear it.
 - [James K. Aitken and Graham I. Davies, “ישׁע, to save, help”, *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/y-sh-3/), 2016, updated in 2023. They tell the history of the explanation by “to be vast”, say why it is contested, and present the other root, the one in the old personal names.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, page 221. It gives two possible meanings, “**YHWH** is deliverance” or “**YHWH** is wealth”, and adds that in any case the name was understood from the verb “to deliver”.
 - [*Bereshit Rabbah*, 47, 1](https://www.sefaria.org/Bereshit_Rabbah.47.1), the great collection of the ancient teachers' commentaries on Genesis. That is where the story of the letter taken away from [[Sarai|Sāřay]] is found.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 — · יְהוֹשֻׁעַ
+G2424 · Ἰησοῦς
 
 Several people bear this name; the number 3091 belongs to all of them.

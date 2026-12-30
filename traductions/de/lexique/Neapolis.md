@@ -34,6 +34,7 @@ Der Hafen, von dem er abfährt: [[Troas|Trōas]]. Die Händlerin, der er in [[Fi
 
 ## Source
 
-— · Νεάπολις
+G3496 · Νέα
+G4172 · Πόλις
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

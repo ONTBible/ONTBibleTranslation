@@ -34,6 +34,14 @@ Naftālī（纳夫塔¯利¯）住在地图的最上方。敌人从北方下来�
 
 *以赛亚书* 这卷书说到这片受羞辱的土地，并且宣告它会重新有分量（*以赛亚书* 8:23 (9:1)）。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）来到湖边居住的时候，*马太福音* 这部福音书又引用了这几行（*马太福音* 4:13-15）。
 
+## 在希腊文里
+
+*nêf-tha-LIM*——重音在 *LIM*。
+
+新约写作（*Nefthalim* / Νεφθαλίμ）。第一个 *a* 变成了 *e*，*t* 变成了 *th*。末尾多出一个 *m*，希伯来文里没有。
+
+不管说的是那片地方（*马太福音* 4:15），还是那个支派（*启示录* 7:6），写法都不变。希伯来文名字里说的“搏斗”，在这里听不出来了。
+
 ## 另见
 
 父母：父亲 [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（易斯喇¯埃勒），母亲 [[Bilhah|Bilhāh]]（比勒哈¯°）。
@@ -47,7 +55,9 @@ Naftālī（纳夫塔¯利¯）住在地图的最上方。敌人从北方下来�
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 51 次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 נַפְתָּלִי 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 5321。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Source
 
 5321 · נַפְתָּלִי
+G3508 · Νεφθαλίμ

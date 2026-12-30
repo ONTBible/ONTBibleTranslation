@@ -39,6 +39,6 @@ The two walkers: [[Kleopas|Kleopas]] and [[Le-compagnon-de-Kleopas|his companion
 
 ## Source
 
-— · Ἐμμαοῦς
+G1695 · Ἐμμαοῦς
 
 This name comes to us only from the Greek.

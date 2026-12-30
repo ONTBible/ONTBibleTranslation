@@ -26,6 +26,12 @@
 
 同じ家系をギリシア語でさかのぼるルカは、彼と[[Shelaḥ|Shèlaḥ]]（シェラ゚ʿㇵ）のあいだに名を一つ多く置いています。==カイナム==です（ルカ福音書 3:36）。創世記のヘブライ語本文は、この名を知りません。
 
+## ギリシア語で
+
+*ar-fa-XAD* — *XAD*を強く発音します。
+
+*ルカ福音書* 3:36は彼を(*Arfaxad* / Ἀρφαξάδ)と呼びます。ヘブライ語(*ʾAřpakhshad* / אַרְפַּכְשַׁד)（アㇽパッㇵシャㇳ゙）の*p*は*f*になります。真ん中には、*kh*と*sh*という二つの音が続いています。ギリシア語には*sh*がありません。そこで、ξというたった一つの文字を書きます。*ks*と読む文字です。語尾は足されていません。
+
 ## あわせて読む
 
 家：父[[Shem-fils-de-Noaḥ|Shém]]（シェーㇺ）、兄弟は[[ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʾAssur|ʾAshshūř]]（アッシューㇽ）、[[Loud|Lūd]]（ル゚ーㇳ゙）、[[ʾĂřām]]（ア˘ラーㇺ）。
@@ -37,7 +43,9 @@
 - レニングラード写本の==ヘブライ語本文==。この名は九回現れます。創世記に六回、歴代誌の第一の書に三回です。ルカ福音書 3:36については、SBL版のギリシア語本文。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、*ʾAřpakhshad*（アㇽパッㇵシャㇳ゙）の項。この辞典は国の名と見て、意味は疑わしいとし、二つの説を検討しています。
 - [Flavius Josèphe, *Antiquités juives*, livre I, chapitre 6](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_I)。William Whistonの訳で読みました。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 775 · אַרְפַּכְשַׁד
+G742 · Ἀρφαξάδ

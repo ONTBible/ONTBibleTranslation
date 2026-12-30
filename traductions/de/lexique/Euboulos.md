@@ -24,6 +24,6 @@ Etwas weiter oben schrieb er, dass nur [[Loukas]] bei ihm war. Und doch stehen h
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2103 · Εὔβουλος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Εὔβουλος.

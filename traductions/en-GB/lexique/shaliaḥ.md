@@ -55,6 +55,9 @@ shəlīḥīm
 
 — · שָׁלִיחַ
 
+Nature : mot
+Thème : royauté et guerre
+
 The Hebrew Bible does not use this noun: so it has no number. It uses the verb the noun comes from, *shālaḥ* (7971), to send, eight hundred and forty-seven times. The number 7972, sometimes cited, is an Aramaic verb. The noun שָׁלִיחַ appeared later.
 
 Root: 7971 · *shālaḥ*.

@@ -20,6 +20,12 @@ Yōsé solo sirve para eso: decir de [[Miryam-mere-de-Yaʿaqov-et-de-Yose|qué M
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tenía también un hermano llamado [[Yose-frere-de-Yeshuaʿ|Yōsé]], y otro llamado [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Marcos* 6:3). La madre de estos se llamaba igualmente [[Miryam-mère-de-Yeshuaʿ|Miřyām]]. Estos tres nombres eran muy corrientes. El texto no dice en ningún lugar que se trate de la misma familia.
 
+## En griego
+
+*i-o-SEF* — el acento va en *SEF*.
+
+*Marcos* lo nombra dos veces, y siempre para decir de quién es madre Miřyām: (*Iōsētos* / Ἰωσῆτος), «de Yōsé» (*Marcos* 15:40, 47). El griego ha añadido, pues, con qué declinar el nombre. *Mateo* 27:56 escribe (*Iōsēf* / Ἰωσήφ), que nunca cambia de forma.
+
 ## Ver también
 
 Su casa: [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], su madre.
@@ -41,5 +47,7 @@ Otra persona lo lleva.
 ## Source
 
 — · יוֹסֵי
+G2500 · Ἰωσῆς
+G2501 · Ἰωσήφ
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰωσῆς. El hebreo dado aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

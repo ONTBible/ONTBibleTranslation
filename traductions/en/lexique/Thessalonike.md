@@ -5,7 +5,7 @@
 *thays-sah-loh-NEE-keh* — the stress is on *NEE*.
 
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
-- *s*: always the one in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 
 ## The **Shém**
 
@@ -42,4 +42,4 @@ Those who come from there: [[Aristarkhos]], [[Sekoundos]]. The one who opens his
 
 ## Source
 
-— · Θεσσαλονίκη
+G2332 · Θεσσαλονίκη

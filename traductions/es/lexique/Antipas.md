@@ -23,6 +23,6 @@ Alguien murió allí: «*Antipas, mi testigo, mi fiel, a quien mataron entre ust
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G493 · Ἀντιπᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀντίπας.

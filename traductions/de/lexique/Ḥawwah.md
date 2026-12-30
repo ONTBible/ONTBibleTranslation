@@ -43,6 +43,14 @@ Sie nimmt darin viel Raum ein. Der **ʾĀdām** liegt im Sterben. Sie geht mit [
 
 Und sie ist es, die den Kindern ==erzählt==, was im Garten geschehen ist. Sie sagt, dass sie in dem Augenblick, in dem sie aß, sah, dass sie der Herrlichkeit beraubt war, mit der sie bekleidet gewesen war.
 
+## Auf Griechisch
+
+*HÉU-a* — betont wird *HÉU*.
+
+Das Neue Testament nennt sie (*Heua* / Εὕα). Das *ḥ*, das das Griechische nicht hat, ist zu einem Hauch geworden, *h*. Das doppelte *w* ist zum Vokal *u* geworden, und das *h* am Ende wird nicht geschrieben. Der Name wird gebeugt: *Heuan* in *2. Korinther* 11:3.
+
+Daher kommt unser Name „Eva“. Das Griechische behält den Klang des Namens, und „lebendig“ hört man darin nicht mehr.
+
 ## Siehe auch
 
 Ihre Söhne: [[Qayin]], [[Hèvèl]], [[Shet|Shéth]].
@@ -56,7 +64,9 @@ Was ihre Geschichte berührt: die **kāvōd** und der *tsèlèm*.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, Seiten 85 bis 87, für die alte Form des Namens und die Spur der Schlange, die er als umstritten darstellt.
 - [*Bereshit Rabbah*, 20, 11](https://www.sefaria.org/Bereshit_Rabbah.20.11), für das Spiel zwischen *Ḥawwāh* und *ḥiwyā*, „Schlange“ auf Aramäisch.
 - [*Das Leben Adams und Evas*, griechische Fassung](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html), Kapitel 9 bis 13 für den Weg und das Tier, 15 bis 30 für ihre Erzählung.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 2332 · חַוָּה
+G2096 · Εὕα

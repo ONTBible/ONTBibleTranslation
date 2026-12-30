@@ -52,3 +52,6 @@
 ## Source
 
 834 a · אֲשֶׁר
+
+Nature : mot
+Thème : petits mots

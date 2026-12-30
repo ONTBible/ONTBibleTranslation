@@ -46,6 +46,14 @@ And then the text falls silent. When the house is finished, in the sixth year of
 
 *Matthew* 1:12-13 and *Luke* 3:27 keep him in the line of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
+## In Greek
+
+*zoh-roh-bah-BAYL* — the stress is on *BAYL*.
+
+Greek writes (*Zorobabel* / Ζοροβαβέλ) for (*Zəřubbāvèl* / זְרֻבָּבֶל). The first two vowels both become *o*, and the *v* becomes a *b*. Nothing is added at the end.
+
+In the Hebrew, you hear [[Bavel|Bāvèl]]. But *Matthew* 1:12 calls that place *Babulōn*: in the same verse, the name of the man and the name of the city no longer quite answer each other.
+
 ## See also
 
 Those who speak to him: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Those who let him leave: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
@@ -59,7 +67,9 @@ What is promised to him: **lāqaḥ**, **řūaḥ**.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it twenty-one times: seven in *Haggai*, five in *Ezra*, four in *Zechariah*, three in *Nehemiah*, two in *1 Chronicles*.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under זְרֻבָּבֶל. Probably the Babylonian *Zēr-Bābili*, “*seed of Babylon*”, a frequent name in the inscriptions.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under פֶּחָה. The title of governor comes from the Akkadian *paḫātu*.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 3 times.
 
 ## Source
 
 2216 · זְרֻבָּבֶל
+G2216 · Ζοροβαβέλ

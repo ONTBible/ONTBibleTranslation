@@ -48,6 +48,14 @@ Das Meer öffnet sich, [[Yisraʾel|Yisřāʾél]] zieht trockenen Fußes hindurc
 
 Und er? Die Erzählung spricht von seinen Pferden, seinen Wagen, seinen Reitern. Sie sagt nicht klar, dass der **mèlèkh** mit ihnen gestorben ist. Ein Psalm singt, dass **YHWH** „*Pařʿoh und sein Heer ins Meer schüttelte*“ (*Psalmen* 136:15).
 
+## Auf Griechisch
+
+*fa-ra-O* — betont wird *O*.
+
+Im Brief an die *Römer* heißt er (*Faraō* / Φαραώ). Das Griechische sagt *f*, wo das Hebräische *p* sagt. Für das *ʿ* hat es keinen Buchstaben, und an dieser Stelle steht ein *a*.
+
+Das Wort bekommt keine Endung: Allein der Artikel, *tō*, „dem“, zeigt, dass zum Pharao gesprochen wird (*Römer* 9:17). Das deutsche „Pharao“ kommt daher.
+
 ## Derselbe Name
 
 Acht weitere Personen tragen ihn.
@@ -67,9 +75,11 @@ Acht weitere Personen tragen ihn.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort פַּרְעֹה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, hebräisches Wörterbuch, Nummer 6547.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 Mehrere Personen tragen diesen Namen; die Nummer 6547 gehört ihnen allen.

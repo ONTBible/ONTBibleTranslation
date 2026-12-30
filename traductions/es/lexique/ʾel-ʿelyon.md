@@ -38,3 +38,5 @@ La ONT conserva el nombre en hebreo. «El Altísimo» suena a alabanza, a algo q
 ## Source
 
 410 + 5945 b · אֵל עֶלְיוֹן
+
+Nature : mot

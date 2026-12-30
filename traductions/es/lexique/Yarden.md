@@ -29,6 +29,14 @@ El propio texto dice a qué se parece eso: **YHWH** ha hecho aquí ==lo que hab�
 
 Otros lo cruzarán. [[ʾÉliyyāhū]] golpea el agua con su manto, y esta se abre (*2 Reyes* 2:8). [[Naʿaman|Naʿămān]], un comandante enfermo, baja a él siete veces, y su piel vuelve a ser ==la de un niño pequeño== (*2 Reyes* 5:14).
 
+## En griego
+
+*i-or-DA-nes* — el acento va en *DA*.
+
+El río se llama (*Iordanēs* / Ἰορδάνης). Las cuatro consonantes de *Yařdén* están ahí, la *y* escrita *i*. Las vocales han cambiado, y la terminación *-ēs* permite declinar el nombre.
+
+Como el hebreo *ha-Yařdén*, el griego dice «el» *Iordanēs* (*Mateo* 3:13). Pero en él ya no se oye el verbo «bajar».
+
 ## Ver también
 
 La llanura que elige [[Lōt]]: [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]].
@@ -41,7 +49,9 @@ La ciudad que se encuentra después de cruzarlo: [[Yeriḥo|Yəřīḥō]].
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יַרְדֵּן, para «el que baja» y para la opinión contraria de Bernhard Stade.
 - [*International Standard Bible Encyclopedia*, artículo «Jordan»](https://www.internationalstandardbible.com/J/jordan.html), 1939, para las fuentes al pie del Ḥèřmōn y el curso del río.
 - [Geology.com, «Land Below Sea Level»](https://geology.com/below-sea-level/), para el mar de la Sal, la orilla más baja del mundo.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 15 veces.
 
 ## Source
 
 3383 · יַרְדֵּן
+G2446 · Ἰορδάνης

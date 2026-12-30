@@ -25,6 +25,14 @@ Around noon, [[Kefaʾ|Kéfāʾ]] goes up on the roof of the house to pray. He is
 
 While he is wondering what this means, men call at the door. They have been looking in the town for the house of Shimʿōn (*Acts of the Apostles* 10:17). It is [[Kornelios|Kornēlios]], a Roman centurion, who is sending them. They spend the night there, and [[Kefaʾ|Kéfāʾ]] leaves with them the next day. From the host himself, we do not hear a word.
 
+## In Greek
+
+*SEE-mohn* — the stress is on *SEE*.
+
+*Acts of the Apostles* says (*Simōni* / Σίμωνι), “at the house of Shimʿōn”, and *Simōnos*, “of Shimʿōn”, when it speaks of his house. So the name changes its ending like a Greek name.
+
+The Hebrew *sh* has become an *s* there, and the *ʿ* has dropped out, because Greek does not have these sounds. The man who is staying with him, [[Kefaʾ|Kéfāʾ]], has the same name: the story adds to each a trade or a nickname (*Acts of the Apostles* 10:32).
+
 ## The same name
 
 Eleven other people bear it.
@@ -50,5 +58,6 @@ Eleven other people bear it.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-The New Testament is in Greek and writes this name only this way: Σίμων. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

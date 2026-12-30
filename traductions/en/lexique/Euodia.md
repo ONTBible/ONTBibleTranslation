@@ -21,6 +21,6 @@ We do not know what set her against [[Suntukhe|Suntukhē]]. The letter was to be
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2136 · Εὐοδία
 
 This name comes to us only from the Greek of the New Testament: Εὐοδία.

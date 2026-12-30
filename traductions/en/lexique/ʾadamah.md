@@ -54,3 +54,6 @@ The Greek translators almost always wrote one word for both: *gē*, the earth. T
 ## Source
 
 127 · אֲדָמָה
+
+Nature : mot
+Thème : terre et ciel

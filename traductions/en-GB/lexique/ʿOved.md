@@ -30,6 +30,16 @@ The story has worked to raise up the **shém** of a dead man in the house of [[�
 
 Four other men bear this **shém**, all of them in *Divřé ha-Yāmīm*: a descendant of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] (*1 Chronicles* 2:37), a warrior of [[Dāwid]] (11:47), a gatekeeper of the house of **YHWH** (26:7), and the father of a commander of a hundred (*2 Chronicles* 23:1).
 
+## In Greek
+
+*ee-oh-BEHD* — the stress is on *BEHD*.
+
+*ee-oh-BEHL* — the stress is on *BEHL*.
+
+The two lists do not write it the same way. *Matthew* 1:5 says (*Iōbēd* / Ἰωβήδ), *Luke* 3:32 says (*Iōbēl* / Ἰωβήλ), with an *l* at the end.
+
+The *ʿ* is not written, and the *v* has become *b*. The *i* at the beginning is not in the Hebrew. In these forms, you no longer hear “the one who serves”.
+
 ## See also
 
 His house: [[Boʿaz]] and [[Rut|Řūth]], [[Naʿomi|Noʿŏmī]] who carries him, [[Yishai|Yishay]] his son, [[Dāwid]] his grandson.
@@ -52,5 +62,7 @@ Four other people bear it.
 ## Source
 
 — · עוֹבֵד
+G5601 · Ἰωβήδ
+G5601 · Ἰωβήλ
 
 Several people bear this name; the number 5744 belongs to all of them.

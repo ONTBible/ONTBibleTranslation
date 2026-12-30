@@ -54,3 +54,6 @@ For [[Sedom|Sədom]] and [[ʿAmorah|ʿĂmořāh]], the word is the usual one: �
 ## Source
 
 2403 b · חַטָּאת
+
+Nature : mot
+Thème : justice et faute

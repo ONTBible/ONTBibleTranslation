@@ -24,6 +24,6 @@ Theudas trat auf und sagte, „*dass er jemand sei*“ (*Apostelgeschichte* 5:36
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2333 · Θευδᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Θευδᾶς.

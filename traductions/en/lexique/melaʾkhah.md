@@ -62,3 +62,6 @@ məlāʾkhāh
 ## Source
 
 4399 · מְלָאכָה
+
+Nature : mot
+Thème : métiers et commerce

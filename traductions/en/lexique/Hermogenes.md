@@ -26,6 +26,6 @@ In this crowd, he gives only two names, [[Fugellos]] and Hermogenēs. Why these 
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2061 · Ἑρμογένης
 
 This name comes to us only from the Greek of the New Testament: Ἑρμογένης.

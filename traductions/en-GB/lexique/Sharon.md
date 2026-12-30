@@ -32,6 +32,14 @@ Much later, [[Kefaʾ|Kéfāʾ]] raises up [[Aineas]], a man who has been bedridd
 
 The book of *Chronicles* names a Shāřōn where the tribe of [[Gad-fils-de-Yaʿaqov|Gād]] lives (*1 Chronicles* 5:16). [[Gad-fils-de-Yaʿaqov|Gād]] lives east of the [[Yarden|Yařdén]]: so this would be another place. And one of the kings defeated by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] is “*the king of the Shāřōn*”, or the king of a town called Lashāřōn (*Joshua* 12:18). The text can be read both ways.
 
+## In Greek
+
+*sah-ROHN* — the stress is on *ROHN*.
+
+*Acts of the Apostles* writes (*Sarōna* / Σαρῶνα). Greek does not have the sound *sh*: it uses an *s* instead. The *a* at the end is a Greek ending, which the name takes in this sentence. Without it, *Sarōn* is left.
+
+Greek has kept the article in front of the name, like Hebrew, which almost always says “the Shāřōn”.
+
 ## See also
 
 Its edges: [[Yafo|Yāfō]], the [[Karmel|Kařmèl]]. Its people: [[Shitray|Shitřay]], [[Aineas]].
@@ -46,3 +54,4 @@ Its edges: [[Yafo|Yāfō]], the [[Karmel|Kařmèl]]. Its people: [[Shitray|Shit�
 ## Source
 
 8289 · שָׁרוֹן
+G4565 · Σαρών

@@ -45,6 +45,14 @@ Yəhōshuaʿ（耶荷¯舒娅鄂）做的，是这件事的另一半。我们第
 
 他也上过当。来了一些 [[Ḥiwwī]]（希邬威¯）人，带着破皮袋和干硬的饼，发誓说自己从远方来，*约书亚记* 9。大家就向他们起了誓。谎话被拆穿，誓言却仍然算数：“*我们已经指着 **YHWH** 向他们起了誓，现在不能碰他们*”，*约书亚记* 9:19。==文本画的不是一个不会犯错的人。==它画的是一句说出口就不收回的话。
 
+## 在希腊文里
+
+*i-ê-SUS*——重音在 *SUS*。
+
+新约叫他（*Iēsous* / Ἰησοῦς）（怡皑¯肃斯）。*sh* 变成了 *s*，末尾的 *ʿ* 没有写，又加了一个 *s* 来收尾。
+
+*Yəhōshuaʿ*（耶荷¯舒娅鄂）里的 *hō* 找不到了。希腊文的形式更接近那个简短形式，*Yéshūaʿ*（叶舒¯娅鄂）。它和 [[Natsrat|Nātsəřath]]（纳¯策喇思）的 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的名字，一个字母也不差。
+
 ## 另见
 
 [[Moshèh]]（摩榭°），他是 [[Mosheh|Moshèh]]（摩榭°）的另一半：一个带人出来，一个带人进去。
@@ -68,9 +76,11 @@ Yəhōshuaʿ（耶荷¯舒娅鄂）做的，是这件事的另一半。我们第
 - [James K. Aitken、Graham I. Davies，“ישׁע, to save, help”，*Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/y-sh-3/)，2016 年，2023 年更新。他们讲了“宽广”这个解释的来龙去脉，说明它为什么有争议，又介绍了另一个词根，就是古代人名里的那一个。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，第 221 页。书中给出两种可能的意思，“**YHWH** 是解救”或者“**YHWH** 是富足”，又补充说，不管怎样，人们听这个名字时，想到的是动词“解救”。
 - [*Bereshit Rabbah*, 47, 1](https://www.sefaria.org/Bereshit_Rabbah.47.1)，古代老师们解说创世记的一部大集子。从 [[Sarai|Sāřay]]（萨¯喇伊）名字里去掉的那个字母，故事就在这里。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 — · יְהוֹשֻׁעַ
+G2424 · Ἰησοῦς
 
 叫这个名字的不止一个人；编号 3091 是他们共用的。

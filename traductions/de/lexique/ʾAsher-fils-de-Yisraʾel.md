@@ -38,6 +38,14 @@ Viel später lädt der **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]] ganz [[Yi
 
 Das Evangelium nach *Lukas* kennt noch eine Frau aus diesem Stamm: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], eine sehr alte Witwe, die den Tempel nicht verlässt (*Lukas* 2:36-37).
 
+## Auf Griechisch
+
+*a-SSÄR* — betont wird *SSÄR*.
+
+Das Griechische schreibt (*Asēr* / Ἀσήρ) für (*ʾĀshéř* / אָשֵׁר). Es hat kein *sh*: Es setzt ein *s*. Am Ende kommt nichts hinzu. *Lukas* 2:36 und *Offenbarung* 7:6 verwenden dieselbe Form, um den Stamm zu nennen.
+
+Im Hebräischen klingt im Namen das Glück an. Das Griechische behält nur den Klang.
+
 ## Siehe auch
 
 Die Eltern: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], der Vater, und [[Zilpah|Zilpāh]], die Mutter.
@@ -50,7 +58,9 @@ Die Kinder: [[Yimnah-fils-d-ʾAsher|Yimnāh]], [[Yishwah|Yishwāh]], [[Yishwi-fi
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort 45-mal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אָשֵׁר.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 836 · אָשֵׁר
+G768 · Ἀσήρ

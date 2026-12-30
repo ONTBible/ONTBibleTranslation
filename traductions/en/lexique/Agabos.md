@@ -24,6 +24,6 @@ Years later, at [[Kaisareia-au-bord-de-la-mer|Kaisareia]], he takes [[Shaʾul-de
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G13 · Ἅγαβος
 
 This name comes to us only from the Greek of the New Testament: Ἄγαβος.

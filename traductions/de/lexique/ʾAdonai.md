@@ -59,3 +59,5 @@ Christliche Leser haben später die Konsonanten des einen mit den Vokalen des an
 ## Source
 
 136 · אֲדֹנָי
+
+Nature : mot

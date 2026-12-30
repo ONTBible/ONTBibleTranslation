@@ -4,7 +4,7 @@
 
 *es-LI* — el acento va en *LI*.
 
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 
 ## El **Shém**
 
@@ -29,6 +29,6 @@ Su hijo: [[Naḥum-fils-d-Esli|Naḥūm]].
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2069 · Ἑσλί
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἐσλί.

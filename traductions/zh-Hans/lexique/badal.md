@@ -72,3 +72,6 @@ wa-yavdel · le-havdil · u-le-havdil · lə-havdīl · ū-lă-havdīl
 ## Source
 
 914 · הִבְדִּיל
+
+Nature : verbe
+Thème : mouvement et geste

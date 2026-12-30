@@ -17,6 +17,12 @@ The first [[ʿEr-fils-de-Yehudah|ʿÉř]] was the eldest son of [[Yehudah-fils-d
 
 Centuries later, a descendant of [[Dawid|Dāwid]] has this name in his turn. His father is a [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ]], his son is called [[Elmodam|Elmōdam]] (*Luke* 3:28-29).
 
+## In Greek
+
+*EHR* — a single syllable.
+
+*Luke* 3:28 writes (*Ēr* / Ἤρ). Of the two letters of the Hebrew, *ʿ* and *r*, Greek keeps only the second: it has no sign for the first. Its other letter, *ē*, is a vowel. Hebrew marks it with two dots under the letter.
+
 ## See also
 
 House: [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ]], the father.
@@ -39,5 +45,6 @@ Two other people bear it.
 ## Source
 
 — · עֵר
+G2262 · Ἤρ
 
-The New Testament is in Greek and writes this name only in this way: Ἤρ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

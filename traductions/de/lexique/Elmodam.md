@@ -27,6 +27,6 @@ Der Sohn: [[Kosam|Kōsam]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G1678 · Ἐλμαδάμ
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Ἐλμωδάμ.

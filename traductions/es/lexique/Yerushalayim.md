@@ -44,6 +44,16 @@ El exilio no la hace olvidar: la hace mirar. [[Dāniyyéʾl]], en [[Bāvèl]], o
 
 Las ʾIggəřōth hacen de ella una ciudad desdoblada: «la Yəřūshālayim de arriba», que no es la ciudad presente (Gálatas 4:25-26). Y el *Maḥăzéh Yōḥānān* la muestra ==descendiendo== de los **shāmayim**, de junto a **ʾĔlohīm** (Apocalipsis 21:2). Nadie sube a ella: ella viene.
 
+## En griego
+
+*i-e-ru-sa-LEM* — el acento va en *LEM*.
+
+*hi-e-ro-SO-lü-ma* — el acento va en *SO*.
+
+El Nuevo Testamento tiene dos formas. (*Ierousalēm* / Ἰερουσαλήμ) se queda sin terminación, como en *Lucas* 10:30. (*Hierosoluma* / Ἱεροσόλυμα) empieza por una *h* que el hebreo no tiene, y se declina: *Hierosolumōn* en *Mateo* 4:25. Sus habitantes son los (*Hierosolumitai* / Ἱεροσολυμῖται).
+
+En todas, la *sh* se ha vuelto una *s*. Ninguna de las dos conserva el *-ayim* del final.
+
 ## Ver también
 
 Sus nombres y sus alturas: [[Tsiyyōn]], [[Mořiyyāh]], [[Shālém]].
@@ -59,6 +69,7 @@ Lo que la rodea en las Bəsōřōth: [[Beit-Anyah|Béth-ʿAnyāh]], [[Gat-Sheman
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 643 veces en hebreo, nunca en la *Tōřāh*, y 26 veces en arameo, en Esdras y Daniel. La primera es Josué 10:1.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/places/asia/israeli-political-geography/jerusalem), en el artículo «Jerusalem»: los textos de execración egipcios, cuya escritura se lee probablemente *rushalimum*; las cartas de Amarna; y el sentido más probable, «fundación de Shalem».
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יְרוּשָׁלַםִ. Dice que la raíz y el sentido son dudosos, da las lecturas en presencia, y anota los cinco versículos donde la *yod* está escrita.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 141 veces.
 
 ## Formes
 
@@ -67,3 +78,5 @@ Yeroushalayim · Yerushalaim
 ## Source
 
 3389 · יְרוּשָׁלַיִם
+G2419 · Ἰερουσαλήμ
+G2414 · Ἱεροσόλυμα

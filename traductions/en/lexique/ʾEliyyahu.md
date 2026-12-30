@@ -45,6 +45,14 @@ Here we learn something about the **řūaḥ**. ==It is someone's, it comes from
 
 He did not die, he was seen going up. So people wait for him. The last words of the **nəvīʾīm** announce his coming “*before the day of **YHWH** comes*” (*Malachi* 3:23 (4:5)). He will bring the **lév** of fathers back to their sons, and the **lév** of sons back to their fathers.
 
+## In Greek
+
+*eh-LEE-ahs* — the stress is on *LEE*.
+
+The New Testament calls him (*Ēlias* / Ἠλίας). The beginning of the name can be recognized. The end has changed: *-iyyāhū* has become *-ias*, an ending that Greek can change with the sentence. You read *Ēlias*, *Ēlian*, *Ēliou*, depending on the place of the name in the sentence.
+
+The Hebrew ended with the short form of **YHWH**. In Greek, you no longer hear it.
+
 ## See also
 
 **řūaḥ**, what passes from him to [[ʾElishaʿ|ʾĔlīshāʿ]]. **ʾÉl** and **YHWH**, which are in his name. **nāvīʾ**, what he is. The [[Yařdén]], which he opens with his cloak. [[Yeriḥo|Yəřīḥō]], from where they watch him leave.
@@ -53,7 +61,9 @@ He did not die, he was seen going up. So people wait for him. The last words of 
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008, read for all the verses quoted: *1 Kings* 17 to 19, *2 Kings* 2, *Malachi* 3 and *Deuteronomy* 21:17.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אֵלִיָּה, for the meaning of the name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 29 times.
 
 ## Source
 
 452 · אֵלִיָּהוּ
+G2243 · Ἠλίας

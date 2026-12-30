@@ -39,6 +39,14 @@
 
 几章以后，故事又把她送进荒漠，带着儿子和一只空皮袋（创世记 21）。水没有了。**ʾĔlohīm**（艾˘罗熙¯姆）的 **malʾākh**（玛勒阿¯赫）又从 **shāmayim**（沙¯玛易姆）叫她，这一次只叫她的名字：“*Hāgāř（哈¯加¯尔），你怎么了？不要怕*”（21:17）。称呼里不再有她的身份。
 
+## 在希腊文里
+
+*ha-GAR*——重音在 *GAR*。
+
+[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）叫她（*Hagar* / Ἁγάρ），在 *加拉太书* 4:24-25。（*Hāgāř* / הָגָר）（哈¯加¯尔）里的 *h*，希腊文没有对应的字母，但在词的开头可以标出来：就是 Ἁ 前面那个小小的记号。这个名字没有希腊文的词尾。
+
+法文的 Agar 却把这口气丢了。
+
 ## 另见
 
 家人：[[Sarai|Sāřay]]（萨¯喇伊），她是她的 **shifḥāh**（席夫海¯°）；[[ʾAvřāhām]]（阿弗喇¯哈¯姆）；还有她的儿子 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒），他的 **shém**（谢姆）说的是 *ʾÉl（埃勒）听见*。
@@ -51,7 +59,9 @@
 - [Robert Francis Harper，*The Code of Hammurabi, King of Babylon*](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29)，1904 年，第 144 至 146 条。讲到女仆升到女主人地位的，是第 146 条。
 - Eliezer Ben-Yehuda，*Dictionnaire de la langue hébraïque ancienne et moderne*，见 *hgr* 条。他把它和那个阿拉伯语动词放在一起，认为它与这个名字很可能有关系。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 *Hāgāř*（哈¯加¯尔）条。这部词典没有给出这个名字的意思。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 1904 · הָגָר
+G28 · Ἁγάρ

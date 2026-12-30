@@ -60,3 +60,6 @@
 ## Source
 
 4910 · מָשַׁל
+
+Nature : verbe
+Thème : royauté et guerre

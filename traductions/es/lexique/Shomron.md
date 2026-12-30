@@ -37,6 +37,14 @@ Las *Bəsōřōth* hacen de ese extranjero cercano el que actúa. El hombre de S
 
 Luego las *Gəvūřōth* la ponen en el camino: en [[Yerushalayim|Yəřūshālayim]], en toda la [[Yehudah|Yəhūdāh]] ==y en Shoməřōn==, hasta el extremo de la tierra (*Hechos de los Apóstoles* 1:8). La palabra es recibida allí, y [[Kéfāʾ]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] bajan a ella (*Hechos de los Apóstoles* 8:14).
 
+## En griego
+
+*sa-MA-rei-a* — el acento va en *MA*.
+
+El país se llama en griego (*Samareia* / Σαμάρεια). La *sh* se convirtió en una *s*, porque el griego no tiene ese sonido. El *ōn* del final dejó su lugar a una terminación griega, *-eia*. El habitante es (*Samaritēs* / Σαμαρίτης).
+
+En hebreo, se oye en él «guardar». En griego, ya no se oye. Nuestra «Samaria» viene de ahí.
+
 ## Ver también
 
 Sus reyes: [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]], [[Yéhūʾ]], [[Menaḥem-fils-de-Gadi|Mənaḥém]]. El **nāvīʾ** que vive en ella: [[ʾĔlīshāʿ]], a quien viene a buscar allí [[Naʿămān]]. El imperio que la toma: [[ʾAssur|ʾAshshūř]].
@@ -48,6 +56,7 @@ Sus reyes: [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[
 - [La Universidad de Berna, *The Ivory Carvings from Samaria*](https://www.iaw.unibe.ch/forschung/vorderasiatische_archaeologie/the_ivory_carvings_from_samaria/index_ger.html). El catálogo en preparación cuenta más de 12 000 piezas de marfil, de los siglos IX y VIII antes de nuestra era. La mayoría estaban entre escombros más tardíos.
 - [Daniel D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/LuckenbillAncientRecordsAssyria02), tomo 2, 1927, párrafos 4 y 55: las inscripciones de Sargón sobre la toma de la ciudad.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada שֹׁמְרוֹן. Para ellos, las «ciudades de Shoməřōn» de 1 Reyes 13:32 hablan desde el punto de vista de quien pone el libro por escrito, ya que la ciudad no se construye hasta el capítulo 16.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 20 veces.
 
 ## Formes
 
@@ -56,3 +65,4 @@ Shoməřōn
 ## Source
 
 8111 · שֹׁמְרוֹן
+G4540 · Σαμάρεια

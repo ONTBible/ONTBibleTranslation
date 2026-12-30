@@ -40,6 +40,14 @@ Zu den Zwölf gehört ein anderer [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhū
 
 Unter dem Kaiser *Domitianus* (Domitian) zeigt man die Enkel von Yəhūdāh an, der als leiblicher Bruder des Meisters galt: Sie sind aus dem Haus von [[Dāwid]]. Man führt sie vor ihn. Er fragt sie, was sie besitzen. Ein Stück Land von neununddreißig Morgen, antworten sie, das sie selbst bearbeiten und für das sie Steuern zahlen. ==Sie zeigen ihre Hände==, hart geworden von der Arbeit. Der Kaiser hält sie für einfache Leute und schickt sie fort.
 
+## Auf Griechisch
+
+*i-U-dass* — betont wird *U*.
+
+Sein griechischer Name ist (*Ioudas* / Ἰούδας). Die beiden *h* von *Yəhūdāh* werden nicht mehr geschrieben, und ein *s* schließt den Namen ab. *Markus* 6:3 schreibt *Iouda*, „von Yəhūdāh“.
+
+Der Brief, der diesen Namen trägt, beginnt mit genau diesem Wort, *Ioudas* (*Judas* 1:1). Die deutschen Bibeln haben es behalten: Bei ihnen heißt er der Brief des Judas.
+
 ## Siehe auch
 
 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, Sohn von Yaʿăqov]], der Sohn von [[Leʾah|Léʾāh]], dessen **shém** er trägt; [[Yehudah|Yəhūdāh]], der Stamm und das Land, die ihn auch tragen. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]], der andere Yəhūdāh der *Bəsōřōth*, den man nicht mit ihm verwechseln darf.
@@ -74,5 +82,6 @@ Elf weitere Personen tragen ihn.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
 Dieser Mann hier kommt in keinem hebräischen Vers vor; wir kennen ihn nur aus dem Griechischen, Ἰούδας.

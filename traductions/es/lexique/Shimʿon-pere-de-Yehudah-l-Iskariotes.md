@@ -25,6 +25,14 @@ Se suele llamar al hijo «el [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]», y *Juan*
 
 A menudo se ve en él el hebreo *ʾīsh [[Qeriyyot|Qəřiyyōth]]*, «hombre de [[Qeriyyot|Qəřiyyōth]]», una ciudad del mediodía de [[Yehudah|Yəhūdāh]]. El padre y el hijo vendrían de allí. Este sentido se discute, y el texto no lo explica.
 
+## En griego
+
+*SI-mon* — el acento va en *SI*.
+
+*Juan* escribe siempre (*Simōnos* / Σίμωνος), «de Shimʿōn», porque solo lo nombra para decir de quién es hijo [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]. La *sh* se convirtió en una *s*, la *ʿ* cayó, y *-os* es una terminación griega.
+
+El apodo sigue la misma regla: (*Iskariōtou* / Ἰσκαριώτου) concuerda con *Simōnos*. Así que, en esos versículos, *Juan* llama así al padre; en otro lugar, al hijo (*Juan* 12:4).
+
 ## Ver también
 
 Su hijo: [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]].
@@ -54,5 +62,7 @@ Otras once personas lo llevan.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
+G2469 · Ἰσκαριώτης
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Σίμων. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

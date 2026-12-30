@@ -24,6 +24,16 @@ Tavīthāʾ is a disciple in [[Yafo|Yāfō]], by the sea. She does much good aro
 
 He gives her his hand and helps her to her feet. Then he calls the disciples and the widows, and gives her back to them alive. The whole town learns of it.
 
+## In Greek
+
+*tah-bee-THAH* — the stress is on *THAH*.
+
+*dohr-KAHS* — the stress is on *KAHS*.
+
+*Acts of the Apostles* gives her two names. (*Tabitha* / Ταβιθά) keeps the Aramaic sounds: the *v* is written *b*, and the alef at the end is not written. (*Dorkas* / Δορκάς) keeps none of them, but it keeps the meaning.
+
+[[Kefaʾ|Kéfāʾ]] calls her by the Aramaic name when he tells her to get up (*Acts of the Apostles* 9:40).
+
 ## How we know this
 
 - ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/).
@@ -32,5 +42,9 @@ He gives her his hand and helps her to her feet. Then he calls the disciples and
 ## Source
 
 — · טַבִיתָא
+G5000 · Ταβιθά
+G1393 · Δορκάς
 
-The New Testament is in Greek and writes this name only like this: Ταβιθά. The Hebrew given here is the name that stands behind it.
+Langue : araméen
+
+The Hebrew given here is the name that stands behind it.

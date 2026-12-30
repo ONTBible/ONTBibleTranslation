@@ -57,3 +57,6 @@ Ein Sprichwort ist also ein Vergleich. Das deutsche Wort „Gleichnis“ ist äh
 ## Source
 
 4910 · מָשַׁל
+
+Nature : verbe
+Thème : royauté et guerre

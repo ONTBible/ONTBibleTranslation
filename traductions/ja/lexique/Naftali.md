@@ -34,6 +34,14 @@ Naftālī（ナㇷターリ゚ー）は地図のいちばん上に住んでい�
 
 *イザヤ書*は、このはずかしめられた地のことを語り、この地がもう一度重みを取り戻すと告げます（*イザヤ書* 8:23 (9:1)）。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）が湖のほとりに来て住むとき、*マタイ福音書*はこの言葉をもう一度取り上げます（*マタイ福音書* 4:13-15）。
 
+## ギリシア語で
+
+*nef-tha-LIM* — *LIM*を強く発音します。
+
+新約聖書は(*Nefthalim* / Νεφθαλίμ)と書きます。初めの*a*は*e*に、*t*は*th*になりました。終わりには、ヘブライ語にはない*m*が加わっています。
+
+地のことを言うときも（*マタイ福音書* 4:15）、部族のことを言うときも（*ヨハネの黙示録* 7:6）、形はまったく変わりません。ヘブライ語の名が言う「争い」は、もう聞こえません。
+
 ## あわせて読む
 
 両親：父[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（イィㇲラーエーㇽ゚）、母[[Bilhah|Bilhāh]]（ビㇽ゚ハー）。
@@ -47,7 +55,9 @@ Naftālī（ナㇷターリ゚ー）は地図のいちばん上に住んでい�
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は51回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、נַפְתָּלִיの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、5321番。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 5321 · נַפְתָּלִי
+G3508 · Νεφθαλίμ

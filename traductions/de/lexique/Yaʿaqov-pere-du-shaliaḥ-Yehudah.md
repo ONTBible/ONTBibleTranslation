@@ -18,6 +18,14 @@ Unter den Zwölf, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auswählt, heißen zwei
 
 Dieser Yaʿăqov ist nur dafür da. Das Griechische sagt bloß „von Yaʿăqov“, und das bedeutet gewöhnlich „Sohn von“. Manchmal hat man es als „Bruder von“ verstanden, aber das ist seltener. Mehr sagt der Text über diesen Mann nicht.
 
+## Auf Griechisch
+
+*i-A-ko-boss* — betont wird *A*.
+
+Man liest seinen Namen nur in der Form (*Iakōbou* / Ἰακώβου), „von Yaʿăqov“ (*Lukas* 6:16; *Apostelgeschichte* 1:13). Dieses „von“ steckt in der Endung: Für sich allein hieße der Name *Iakōbos*.
+
+Das *ʿ* des Hebräischen wird nicht geschrieben, weil es dafür keinen griechischen Buchstaben gibt, und aus dem *q* ist ein *k* geworden.
+
 ## Siehe auch
 
 Der Sohn: [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]].
@@ -40,5 +48,6 @@ Vier weitere Personen tragen ihn.
 ## Source
 
 — · יַעֲקֹב
+G2385 · Ἰάκωβος
 
-Das Neue Testament ist griechisch und schreibt diesen Namen nur so: Ἰάκωβος. Das Hebräische, das hier steht, ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

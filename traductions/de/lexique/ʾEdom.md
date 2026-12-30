@@ -33,6 +33,14 @@ Der Name ist alt. Ein Papyrus aus [[Mitsrayim|Mitsřayim]], vom Ende des 13. Jah
 
 ==Zur Zeit des Zweiten Tempels== hat sich der Name verschoben. Nach Westen gedrängt, haben sich Leute von ʾĔdōm im Süden von [[Yehudah|Yəhūdāh]] niedergelassen, bis in die Gegend von [[Ḥevron|Ḥèvřōn]], und dieses Gebiet nennt das Griechische Idumäa. Unter den Menschenmengen, die in [[Gālīl]] zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] kommen, zählt *Markus* 3:8 Leute aus Idumäa auf.
 
+## Auf Griechisch
+
+*i-du-MAI-a* — betont wird *MAI*.
+
+Das Griechische nennt dieses Land (*Idoumaia* / Ἰδουμαία), in *Markus* 3:8. Man findet darin das *d* und das *m* von (*ʾĔdōm* / אֱדוֹם) wieder. Aber die Vokale haben sich geändert, und ein langes Ende, *-aia*, ist hinzugekommen.
+
+Im Hebräischen klingt im Namen das Rot an. In *Idoumaia* sieht man diese Farbe nicht mehr.
+
 ## Siehe auch
 
 Der Mann, dessen Namen es trägt: [[ʿÉsāw]].
@@ -47,7 +55,9 @@ Der Bruder gegenüber: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yisřāʾél]
 - [„Edom“, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/edom): die Grenzen, die Straße des Königs, der Papyrus *Anastasi VI* und Idumäa.
 - [*Petra*, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Petra), 1911: die rosa Felswände und die Straßen nach Damaskus und zum Roten Meer.
 - ==Der griechische Text== der SBL-Ausgabe (2010). *Markus* 3:8 ist der einzige Vers, in dem Idumäa genannt wird.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 123 · אֱדוֹם
+G2401 · Ἰδουμαία

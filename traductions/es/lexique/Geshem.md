@@ -20,7 +20,7 @@ Gèshèm es un [[ʿArvi|ʿAřvī]], un hombre de Arabia. Aparece junto a [[Sanva
 
 La muralla está terminada, menos las puertas. Gèshèm y [[Sanvallat]] proponen a [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] un encuentro en la llanura de [[ʾOno|ʾŌnō]]. Él no va, porque sabe que quieren hacerle daño (*Nehemías* 6:2).
 
-[[Sanvallat]] le envía entonces una carta abierta. Repite un rumor que corre: los [[Yehudah|Yəhūdīm]] estarían preparando una rebelión, y [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] querría ser su **mèlèkh**. Para que se lo crean, la carta cita a alguien: «*se oye entre las naciones, y Gashmū lo dice*» (*Nehemías* 6:6). ==La palabra de Gèshèm debía de pesar mucho, pues, en la región.== [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] responde que nada de eso es verdad.
+[[Sanvallat]] le envía entonces una carta abierta. Repite un rumor que corre: los [[Ioudaioi|Yəhūdīm]] estarían preparando una rebelión, y [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] querría ser su **mèlèkh**. Para que se lo crean, la carta cita a alguien: «*se oye entre las naciones, y Gashmū lo dice*» (*Nehemías* 6:6). ==La palabra de Gèshèm debía de pesar mucho, pues, en la región.== [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] responde que nada de eso es verdad.
 
 ## Cómo lo sabemos
 

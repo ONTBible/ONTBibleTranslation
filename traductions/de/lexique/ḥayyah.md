@@ -53,3 +53,6 @@ Nach dem großen Wasser kehren die beiden Wörter wieder. Die **Bəřīth** gilt
 ## Source
 
 2416 a · חַיָּה
+
+Nature : mot
+Thème : bêtes et plantes

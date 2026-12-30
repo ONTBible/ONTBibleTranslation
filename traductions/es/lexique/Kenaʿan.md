@@ -38,6 +38,12 @@ Es después el nombre del país, y es así como más se lo encuentra. [[ʾAvraha
 
 La gente de la costa comerciaba mucho. El nombre acabó por significar ==«comerciante»==. Cuando *Sofonías* 1:11 escribe «*todo el pueblo de Kənaʿan ha sido aniquilado*», habla de los comerciantes de [[Yerushalayim|Yəřūshālayim]].
 
+## En griego
+
+*kha-NA-an* — el acento va en *NA*.
+
+El Nuevo Testamento llama al país (*Khanaan* / Χανάαν), en *Hechos de los Apóstoles* (7:11 y 13:19). La *k* de (*Kənaʿan* / כְּנַעַן) se volvió *kh*, y la vocal brevísima que la sigue se volvió una *a*. La *ʿ* no tiene letra en griego: cae, y dos *a* se tocan. El nombre no tiene terminación griega.
+
 ## Ver también
 
 Su casa: [[Ḥām]], su padre; [[Noaḥ]], su abuelo; [[Shem-fils-de-Noaḥ|Shém]] y [[Yafet|Yèfèth]], sus tíos.
@@ -50,7 +56,9 @@ Uno de los pueblos del país: el [[ʾEmori|ʾĔmořī]].
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada כְּנַעַן, para el origen dudoso del nombre y para las formas *Kinaḫna* y *Kinaḫḫi*.
 - [*Encyclopaedia Judaica*, «Canaan, Land of»](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/canaan-land), para las cartas de el-Amarna, la púrpura y el sentido «comerciante».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, páginas 184 a 201, para la palabra de *Génesis* 9:25 y para «el país bajo».
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 3667 a · כְּנָעַן
+G5477 · Χανάαν

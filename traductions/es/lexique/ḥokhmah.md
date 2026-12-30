@@ -50,3 +50,6 @@ Sobre el rey prometido se posa la **Řūaḥ** de **YHWH**, y trae seis capacida
 ## Source
 
 2451 · חָכְמָה
+
+Nature : mot
+Thème : pensée et désir

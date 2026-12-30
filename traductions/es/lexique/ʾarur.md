@@ -49,3 +49,6 @@ La promesa hecha a [[ʾAvřām]] ya lo decía: «*Bendeciré a los que te bendig
 ## Source
 
 779 · אָרוּר
+
+Nature : mot
+Thème : justice et faute

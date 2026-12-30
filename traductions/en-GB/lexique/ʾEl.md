@@ -70,3 +70,5 @@ What it is not: *ʾĕlīlīm*, the nothings.
 ## Source
 
 410 · אֵל
+
+Nature : mot

@@ -14,12 +14,12 @@ Tuvo dos varones. Uno murió a manos del otro, y el otro se fue. Después vuelve
 Escucha las dos palabras, una contra otra (*Génesis* 4:25):
 
 - «*ella llamó su **shém***» [[Shet|Shéth]] (שֵׁת);
+
 - «*pues **ʾĔlohīm** me ha puesto*»: ==shāth== (שָׁת) *lī ʾĔlohīm*.
 
 Son ==las dos mismas consonantes==, shin y tav. Solo cambia la vocal. El nombre y la razón del nombre suenan casi igual. En español eso se pierde: [[Shet|Shéth]] se queda en hebreo, «puesto» pasa al español, y ya nadie oye que van juntos.
 
 Lo que [[Ḥawwah|Ḥawwāh]] dice haber recibido no es «un hijo». Es «*otra semilla*» (*zèřaʿ ʾaḥéř*), «*en lugar de*» el que murió. ==Una línea cortada vuelve a brotar.==
-
 ## Lo que dice la palabra
 
 *Shāth* (שָׁת) significa ==poner, colocar, establecer==.
@@ -63,3 +63,6 @@ shat · ʾashit · yashit · wa-yashet · shatam · wi-shitehu
 ## Source
 
 7896 · שָׁת
+
+Nature : verbe
+Thème : mouvement et geste

@@ -52,6 +52,14 @@ The [[Pelishtim|Pəlishtīm]] place his **kélīm** in the house of the [[ʿAsht
 
 The word **kəlī** is common; what is striking is where it falls. Even before the king is chosen, [[Shemuʾel|Shəmūʾél]] warns that he will have the **kélīm** of his war made (*1 Samuel* 8:12). Shāʾūl enters hidden among the **kélīm** (10:22). [[Dawid|Dāwid]] enters his house as the bearer of his **kélīm** (16:21). He dies speaking to the one who carries them, they are placed in the house of [[ʿAshtoret|ʿAshtořèth]], and the lament ends on them. ==The word is at the first and at the last step of his reign.== The text does not comment; it uses the word.
 
+## In Greek
+
+*sah-OOL* — the stress is on *OOL*.
+
+*Acts of the Apostles* writes (*Saoul* / Σαούλ). Greek does not have the sound *sh*: it uses an *s* instead. The small stop of the voice between the two vowels is no longer written, but we still read two syllables, *sa-oul*.
+
+The name takes no ending. In Hebrew, it means “the one asked for”. In Greek, that can no longer be heard.
+
 ## See also
 
 The same **shém**, in the same tribe: [[Shaʾul-de-Tarsos|Shāʾūl]] — a man of [[Binyāmin]] who came a thousand years later, and who names him in full in a synagogue of [[Antiokheia-de-Pisidia|Antiokheia]].
@@ -80,6 +88,7 @@ Four other people bear it.
 ## Source
 
 — · שָׁאוּל
+G4549 · Σαούλ
 
 Several people bear this name; the number 7586 belongs to all of them.
 

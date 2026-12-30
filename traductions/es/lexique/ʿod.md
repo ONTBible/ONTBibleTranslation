@@ -52,3 +52,6 @@ Un viejo comentario judío cuenta algo sorprendente. Según Rabí Simón, los es
 ## Source
 
 5750 · עוֹד
+
+Nature : mot
+Thème : petits mots

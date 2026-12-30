@@ -59,6 +59,18 @@ The *Gəvūřōth ha-Nəvīʾīm* tell another. It is he who acquires a field wi
 
 The two stories do not say the same thing, and the ONT does not make them agree. They meet on the field and on its name. And Acts of the Apostles 1:25 says only that he left this service ==to go to his own place== — without saying which.
 
+## In Greek
+
+*ee-OO-dahs* — the stress is on *OO*.
+
+*ee-skah-ree-OH-tehs* — the stress is on *OH*.
+
+*ee-skah-ree-OHTH* — the stress is on *OHTH*.
+
+In (*Ioudas* / Ἰούδας), the two *h*'s of *Yəhūdāh* are no longer written, and an *s* finishes the name.
+
+His byname has two forms. (*Iskariōth* / Ἰσκαριώθ), in *Mark*, keeps the final *th* of *Qəřiyyōth*. (*Iskariōtēs* / Ἰσκαριώτης), in *Matthew* and *John*, has a Greek ending. *Luke* uses both. If you read *ʾīsh Qəřiyyōth* in it, the *sh* has become *s*, and the *q* has become *k*.
+
 ## See also
 
 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, son of Yaʿăqov]], the son of [[Leʾah|Léʾāh]] whose **shém** he bears; [[Yehudah|Yəhūdāh]], the tribe and the country; [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh, brother of Yéshūaʿ]], not to be confused with him.
@@ -92,5 +104,8 @@ Eleven other people bear it.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
+G2469 · Ἰσκαριώτης
+G2469 · Ἰσκαριώθ
 
 In a Hebrew verse, יְהוּדָה means the son of Yaʿăqov, his tribe or his country, or another man. This one comes to us only from the Greek, Ἰούδας.

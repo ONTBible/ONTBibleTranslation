@@ -24,6 +24,12 @@ Die Nachricht verbreitet sich schnell. In [[Yafo|Yāfō]] ist gerade eine Frau g
 
 Die Stadt gibt es noch immer, und sie trägt noch immer diesen Namen.
 
+## Auf Griechisch
+
+*LÜD-da* — betont wird *LÜD*.
+
+Der kleine hebräische Name ist gewachsen: (*Lod* / לֹד) wird zu (*Ludda* / Λύδδα). Das *o* ist zu *u* geworden, das *d* ist verdoppelt, und am Ende kommt ein *-a* hinzu. Diese Endung kann sich mit dem Satz ändern: *Apostelgeschichte* 9:38 schreibt *Luddas* (Λύδδας), „von Ludda“, wo es heißt, dass die Stadt nahe bei [[Yafo|Yāfō]] liegt.
+
 ## Siehe auch
 
 Der, der dort aufsteht: [[Aineas]]. Der, der dort vorbeikommt: [[Kefaʾ|Kéfāʾ]]. Die Nachbarorte: [[ʾOno|ʾŌnō]], [[Ḥadid|Ḥādīd]] und [[Ge-Ḥarashim|Gé Ḥăřāshīm]], das Tal der Handwerker.
@@ -39,3 +45,4 @@ Der, der dort aufsteht: [[Aineas]]. Der, der dort vorbeikommt: [[Kefaʾ|Kéfāʾ
 ## Source
 
 3850 · לֹד
+G3069 · Λύδδα

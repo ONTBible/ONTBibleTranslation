@@ -24,6 +24,16 @@ Tavīthāʾ ist eine Jüngerin in [[Yafo|Yāfō]], am Ufer des Meeres. Sie tut v
 
 Er gibt ihr die Hand und hilft ihr auf. Dann ruft er die Jünger und die Witwen und gibt sie ihnen lebendig zurück. Die ganze Stadt erfährt davon.
 
+## Auf Griechisch
+
+*ta-bi-THA* — betont wird *THA*.
+
+*dor-KASS* — betont wird *KASS*.
+
+Die *Apostelgeschichte* gibt ihr zwei Namen. (*Tabitha* / Ταβιθά) bewahrt die aramäischen Laute: Das *v* wird *b* geschrieben, und das Alef am Ende fällt weg. (*Dorkas* / Δορκάς) bewahrt keinen dieser Laute, dafür aber die Bedeutung.
+
+[[Kefaʾ|Kéfāʾ]] ruft sie mit dem aramäischen Namen, als er ihr sagt, sie soll aufstehen (*Apostelgeschichte* 9:40).
+
 ## Woher wir das wissen
 
 - ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/).
@@ -32,5 +42,9 @@ Er gibt ihr die Hand und hilft ihr auf. Dann ruft er die Jünger und die Witwen 
 ## Source
 
 — · טַבִיתָא
+G5000 · Ταβιθά
+G1393 · Δορκάς
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ταβιθά. Das Hebräische hier ist der Name, der dahintersteht.
+Langue : araméen
+
+Das Hebräische hier ist der Name, der dahintersteht.

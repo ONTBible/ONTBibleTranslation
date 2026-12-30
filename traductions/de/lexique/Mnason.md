@@ -4,7 +4,7 @@
 
 *MNA-sson* — betont wird *MNA*.
 
-- *ss* (geschrieben *s*): immer scharf, wie in „Wasser“, und auch am Wortende zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 - *n*: deutlich zu hören, wie im Deutschen: erst *o*, dann *n*.
 
 ## Der **Shém**
@@ -24,6 +24,6 @@
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3416 · Μνάσων
 
 Dieser Name erreicht uns nur aus dem Griechischen des Neuen Testaments: Μνάσων.

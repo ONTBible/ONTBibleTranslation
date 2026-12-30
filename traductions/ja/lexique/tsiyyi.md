@@ -76,4 +76,7 @@ tsiyyi · tsiyyim · le-tsiyyim
 
 6728 · צִיִּי
 
+Nature : mot
+Thème : bêtes et plantes
+
 ヘブライ語本文が使うのは複数だけです。*tsiyyīm*が四回、*lə-tsiyyīm*が二回です。単数のצִיִּיは辞典の形で、それを書く節はありません。*Tsī*、船、は別の語です（6716）。

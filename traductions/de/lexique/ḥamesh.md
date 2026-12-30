@@ -53,3 +53,6 @@ Lehnt sich die Zahl eng an das Gezählte an, wird aus *ḥămishshāh* die Form 
 ## Source
 
 2568 · חָמֵשׁ
+
+Nature : mot
+Thème : temps et nombres

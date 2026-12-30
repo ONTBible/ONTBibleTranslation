@@ -58,3 +58,6 @@ shofətīm
 ## Source
 
 8199 · שֹׁפֵט
+
+Nature : mot
+Thème : justice et faute

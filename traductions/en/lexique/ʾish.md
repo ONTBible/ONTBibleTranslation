@@ -54,3 +54,6 @@ In the plural, the word changes its face: *ʾănāshīm*. It is taken from anoth
 ## Source
 
 376 · אִישׁ
+
+Nature : mot
+Thème : famille

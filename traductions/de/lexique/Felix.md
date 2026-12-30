@@ -22,7 +22,7 @@ Trotzdem ruft er ihn oft wieder zu sich. Der Text nennt den Grund: Er hofft, das
 
 ## Zwei Jahre ohne Entscheidung
 
-Zwei Jahre vergehen. Ein anderer Statthalter, [[Festos|Fēstos]], nimmt seinen Platz ein. Fēlix geht, ohne ein Urteil gefällt zu haben. Er will den [[Yehudah|Yəhūdīm]] gefallen und lässt [[Shaʾul-de-Tarsos|Shāʾūl]] in Ketten zurück (*Apostelgeschichte* 24:27).
+Zwei Jahre vergehen. Ein anderer Statthalter, [[Festos|Fēstos]], nimmt seinen Platz ein. Fēlix geht, ohne ein Urteil gefällt zu haben. Er will den [[Ioudaioi|Yəhūdīm]] gefallen und lässt [[Shaʾul-de-Tarsos|Shāʾūl]] in Ketten zurück (*Apostelgeschichte* 24:27).
 
 ## Siehe auch
 
@@ -35,6 +35,6 @@ Die **ʾishshāh**: [[Drousilla]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5344 · Φῆλιξ
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Φῆλιξ.

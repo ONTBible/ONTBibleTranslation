@@ -41,6 +41,6 @@ Su nombre vuelve una última vez en la carta a Tito. Está de viaje con [[Zenas|
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G625 · Ἀπολλῶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀπολλῶς.

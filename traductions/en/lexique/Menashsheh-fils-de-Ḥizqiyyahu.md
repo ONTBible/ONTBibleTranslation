@@ -37,6 +37,14 @@ The Assyrians named him. Their king [[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]] lists
 
 He appears again in the line of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], between his father and his son [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] (*Matthew* 1:10).
 
+## In Greek
+
+*mah-nahs-SEHS* — the stress is on *SEHS*.
+
+In the list in *Matthew*, the king is called (*Manassēs* / Μανασσῆς). Greek does not have the sound *sh*: it writes two *s*'s instead. It also gives the name an ending in *-ēs*.
+
+The two forms follow each other in the same verse: *Manassē* when his father fathers him, *Manassēs* when he fathers a son in his turn (*Matthew* 1:10).
+
 ## See also
 
 The same **shém**: [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]], the son of [[Yosef-fils-de-Yaʿaqov|Yōséf]], and the tribe that comes from him, [[Menashsheh|Mənashshèh]].
@@ -58,9 +66,11 @@ Three other people bear it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The king is named in it twenty-four times: eleven in *2 Kings*, eleven in *2 Chronicles*, one in *1 Chronicles* 3:13, one in *Jeremiah* 15:4.
 - [Inscription of Esarhaddon, Nineveh A, column V, lines 54-55](https://web.archive.org/web/2023/http://oracc.museum.upenn.edu/rinap/rinap4/Q003230/html), in the RINAP 4 edition of the University of Pennsylvania: the list of kings. Introduction and translation also [on Livius](https://www.livius.org/sources/content/anet/291-esarhaddons-prism-b/).
 - [Geza Vermes, *The Complete Dead Sea Scrolls in English*](https://archive.org/details/pdfy-Uy_BZ_QGsaLiJ4Zs), Penguin: the “Prayer of Manasseh”, among the psalms of manuscript 4Q381.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 — · מְנַשֶּׁה
+G3128 · Μανασσῆς
 
 The Hebrew text has this name a hundred and forty-six times (4519), for the son of Yōséf, the tribe and a few others: the king has twenty-four of them.

@@ -47,3 +47,6 @@ Ese es el sentido que la ONT conserva en *Tōlədōth ʾĀdām wə-Ḥawwāh*, d
 ## Source
 
 4818 · מֶרְכָּבָה
+
+Nature : mot
+Thème : Temple et offrande

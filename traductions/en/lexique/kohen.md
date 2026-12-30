@@ -55,3 +55,6 @@ The plural is **kohănīm**. The *kohén gādōl*, word for word “great kohén
 ## Source
 
 3548 · כֹּהֵן
+
+Nature : mot
+Thème : Temple et offrande

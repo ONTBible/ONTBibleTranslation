@@ -16,7 +16,7 @@ In [[Antiokheia-de-Syrie|Antiokheia]] kündigt ein **nāvīʾ** namens [[Agabos]
 
 ## Hinaus mit allen Yəhūdīm
 
-Klaudios befiehlt allen [[Yehudah|Yəhūdīm]], [[Rome|Rōmē]] zu verlassen (*Apostelgeschichte* 18:2). Der Text sagt nicht, warum.
+Klaudios befiehlt allen [[Ioudaioi|Yəhūdīm]], [[Rome|Rōmē]] zu verlassen (*Apostelgeschichte* 18:2). Der Text sagt nicht, warum.
 
 ==Dieser Befehl treibt einen Mann und seine **ʾishshāh** auf die Straße: [[Akulas]] und [[Priskilla]].== Sie verlassen Italien und lassen sich in [[Korinthos]] nieder. Dort begegnet [[Shaʾul-de-Tarsos|Shāʾūl]] ihnen und arbeitet mit ihnen.
 
@@ -37,6 +37,7 @@ Diese Kapitel sagen nur „der Kaiser“. Sie geben seinen Namen nicht an. Viell
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2804 · Κλαύδιος
+G2541 · Καῖσαρ
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κλαύδιος.

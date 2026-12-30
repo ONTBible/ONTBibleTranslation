@@ -48,6 +48,14 @@ The sea opens, [[Yisraʾel|Yisřāʾél]] crosses on dry ground. The chariots go
 
 And Pařʿoh himself? The story speaks of his horses, his chariots, his horsemen. It does not say clearly that the **mèlèkh** died with them. A psalm sings that **YHWH** “*shook off Pařʿoh and his army into the sea*” (*Psalms* 136:15).
 
+## In Greek
+
+*fah-rah-OH* — the stress is on *OH*.
+
+In the letter to the *Romans*, he is called (*Faraō* / Φαραώ). Greek says *f* where Hebrew says *p*. It has no letter for the *ʿ*, and there is an *a* in that place.
+
+The word takes no ending: the article, *tō*, is what says “to” Pharaoh (*Romans* 9:17). The *Ph* of our “Pharaoh” comes from there.
+
 ## The same name
 
 Eight other people bear it.
@@ -67,9 +75,11 @@ Eight other people bear it.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under פַּרְעֹה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 6547.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 Several people bear this name; the number 6547 belongs to all of them.

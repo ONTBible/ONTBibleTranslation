@@ -51,3 +51,6 @@ Einmal bringen zweihundertfünfzig Männer Räucherwerk dar, obwohl es ihnen nic
 ## Source
 
 6944 · קֹדֶשׁ
+
+Nature : mot
+Thème : Temple et offrande

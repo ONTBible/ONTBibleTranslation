@@ -45,6 +45,12 @@ Zwei Lesarten. ==Es ist unser Dāniyyéʾl==, ein Zeitgenosse von [[Yeḥezqeʾl
 
 Ein Sohn von [[Dāwid]], geboren von [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1. Chronik* 3:1). Ein **kohén** aus dem Haus von [[ʾItamar|ʾĪthāmāř]], mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus dem Exil zurückgekehrt (*Esra* 8:2); auch zu den **kohănīm**, die die Verpflichtung besiegeln, zählt ein Dāniyyéʾl (*Nehemia* 10:7 (10:6)).
 
+## Auf Griechisch
+
+*da-ni-ÄL* — betont wird *ÄL*.
+
+*Matthäus* 24:15 nennt ihn (*Daniēl* / Δανιήλ). Das *iyy* von (*Dāniyyéʾl* / דָּנִיֵּאל) schrumpft zu einem *i*. Das *ʾ*, das man schon vorher nicht hörte, wird nicht mehr geschrieben. Das Griechische fügt keine Endung an: Der Name endet noch immer auf *-l*. Aber **ʾÉl** und den Gedanken an das Richten hört man darin nicht mehr.
+
 ## Siehe auch
 
 Die Gesandten, die zu ihm sprechen: [[Gavřīʾél]], [[Mīkhāʾél]].
@@ -67,10 +73,12 @@ Eine weitere Person trägt ihn.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort דָּנִיֵּאל: „**ʾÉl** ist mein Richter“. Sie meinen, dass der Danʾel aus *Ezechiel* vielleicht derselbe Mann ist.
 - [„Daniel“, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/daniel). Der Artikel übersetzt die Stelle aus dem Gedicht von Aqhat, an der Dnil „*die Sache des Waisenkindes und das Recht der Witwe richtet*“, und neigt zu einem älteren Gerechten. Er nennt auch die Meinung von Josephus (*Jüdische Altertümer* X, 266) und die des Talmuds.
 - [*Das Jubiläen* 4:20](https://www.pseudepigrapha.com/jubilees/4.htm), in der Übersetzung von R. H. Charles: Die Frau von Ḥănōkh ist ʿÈdnāʾ, die Tochter von Danʾel.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 — · דָּנִיֵּאל
+G1158 · Δανιήλ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1840 gehört ihnen allen.
 

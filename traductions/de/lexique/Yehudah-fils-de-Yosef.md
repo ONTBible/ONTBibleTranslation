@@ -18,6 +18,14 @@
 
 Dieser hier ist viel jünger. Er kommt nach [[Dawid|Dāwid]], zur Zeit der Könige. Sein Vater ist [[Yosef-fils-de-Ionan|Yōséf]] und sein Sohn [[Shimʿon-fils-de-Yehudah|Shimʿōn]] (*Lukas* 3:30).
 
+## Auf Griechisch
+
+*i-U-dass* — betont wird *U*.
+
+*Lukas* schreibt (*Iouda* / Ἰούδα), „von Yəhūdāh“, denn seine Liste geht vom Sohn zum Vater (3:30). Für sich allein hieße der Name *Ioudas*, mit einem *s* am Ende.
+
+Die beiden *h* des Hebräischen werden nicht mehr geschrieben. Drei Verse weiter trägt der Vorfahr des Stammes dieselbe Form, *Iouda* (3:33).
+
 ## Siehe auch
 
 Das Haus: [[Yosef-fils-de-Ionan|Yōséf]], der Vater.
@@ -49,5 +57,6 @@ Elf weitere Personen tragen ihn.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἰούδας. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

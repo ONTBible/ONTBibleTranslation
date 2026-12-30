@@ -24,6 +24,7 @@ Nerōn ist Kaiser in [[Rome|Rōmē]] vom Jahr 54 bis zum Jahr 68. ==Der griechis
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2541 · Καῖσαρ
+G4575 · Σεβαστός
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Νέρων.

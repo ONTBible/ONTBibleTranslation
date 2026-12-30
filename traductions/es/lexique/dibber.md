@@ -45,3 +45,6 @@ wa-yedabber · dibber
 ## Source
 
 1696 · דִּבֶּר
+
+Nature : verbe
+Thème : parole

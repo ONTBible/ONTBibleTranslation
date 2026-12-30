@@ -41,6 +41,14 @@
 
 *歴代誌上* 2章はそれから、長子[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）の子どもたちをたどります。この章にある部族の一覧は、ほとんど全部がḤètsřōn（ʿヘツローン）の子孫です。
 
+## ギリシア語で
+
+*hes-ROM* — *ROM*を強く発音します。
+
+*マタイ福音書* 1:3と*ルカ福音書* 3:33は(*Hesrōm* / Ἑσρώμ)と書いています。ギリシア語には*ḥ*も*ts*もありません。一つ目は息の音*h*に、二つ目は*s*になります。終わりでは、ヘブライ語の*n*が*m*になりました。語尾は何も足されていません。
+
+垣で囲まれた庭、*ḥātséř*は、もう見分けられません。
+
 ## あわせて読む
 
 家：父[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）。
@@ -63,9 +71,11 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、חֶצְרוֹןの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、2696番。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 — · חֶצְרוֹן
+G2074 · Ἑσρώμ
 
 この名を持つ人は何人もいます。2696番は、その全員に共通の番号です。

@@ -13,7 +13,7 @@
 
 ## Der Tag, der sich umgedreht hat
 
-[[Haman|Hāmān]] hatte einen Tag auslosen lassen, um alle [[Yehudah|Yəhūdīm]] des Reiches zu töten: den dreizehnten des Monats ʾĂdāř. Als dieser Tag kommt, ist [[Haman|Hāmān]] tot, und ein zweites Gesetz erlaubt den [[Yehudah|Yəhūdīm]], sich zu verteidigen.
+[[Haman|Hāmān]] hatte einen Tag auslosen lassen, um alle [[Ioudaioi|Yəhūdīm]] des Reiches zu töten: den dreizehnten des Monats ʾĂdāř. Als dieser Tag kommt, ist [[Haman|Hāmān]] tot, und ein zweites Gesetz erlaubt den [[Ioudaioi|Yəhūdīm]], sich zu verteidigen.
 
 In [[Shushan|Shūshan]] werden fünfhundert Männer getötet, und mit ihnen zehn Söhne von [[Haman|Hāmān]]. ʾAspāthāʾ ist der dritte, der genannt wird (*Ester* 9:7).
 

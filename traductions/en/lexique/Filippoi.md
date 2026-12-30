@@ -18,7 +18,7 @@ In 42 BCE, two Roman armies fight outside the city. Soon afterward, the winners 
 
 ## Songs at midnight
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] frees [[La-servante-qui-devine-à-Filippoi|a servant]] whose masters made her tell fortunes for money. They lose their profit. They drag him, along with [[Silas]], to the square, before the authorities. They accuse them: these men are [[Yehudah|Yəhūdīm]], they are disturbing the city, and we are Romans (*Acts of the Apostles* 16:16-21).
+[[Shaʾul-de-Tarsos|Shāʾūl]] frees [[La-servante-qui-devine-à-Filippoi|a servant]] whose masters made her tell fortunes for money. They lose their profit. They drag him, along with [[Silas]], to the square, before the authorities. They accuse them: these men are [[Ioudaioi|Yəhūdīm]], they are disturbing the city, and we are Romans (*Acts of the Apostles* 16:16-21).
 
 They are beaten with rods. Their feet are locked in wooden stocks, deep inside the prison. ==Around midnight, they sing, and the other prisoners listen to them== (*Acts of the Apostles* 16:25). The earth shakes, the doors open. No one runs away. [[Le-gardien-de-la-prison-de-Filippoi|The keeper]] washes their wounds and sets a meal before them (*Acts of the Apostles* 16:26-34).
 
@@ -39,4 +39,4 @@ Its people: [[Ludia]], [[Le-gardien-de-la-prison-de-Filippoi|the keeper of the p
 
 ## Source
 
-— · Φίλιπποι
+G5375 · Φίλιπποι

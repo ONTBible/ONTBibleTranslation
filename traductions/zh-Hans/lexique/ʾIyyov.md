@@ -40,6 +40,14 @@ ONT 不作选择。
 
 七十士译本在书的末尾加了一段说明。它说，他原先名叫 [[Yovav|Iōbab]]（怡欧¯巴卜），是 [[ʿÉsāw]]（蔼萨¯邬）的后代，在 [[ʾĔdōm]]（艾˘多¯姆）作过王。希伯来文没有这一段。
 
+## 在希腊文里
+
+*i-OB*——重音在 *OB*。
+
+*雅各书* 5:11 叫他（*Iōb* / Ἰώβ）（怡欧¯卜）。名字变短了：*iyy* 只剩一个 *i*。末尾的 *v* 变成了 *b*，希腊文后面什么也没加。
+
+中文的“约伯”，“伯”字对应的就是这个 *b*。希伯来文里它和 *ʾōyév*，“仇敌”，共有四个字母；在这个形式里，这一点看不出来了。
+
 ## 另见
 
 他的地方：[[ʿOuts|ʿŪts]]（伍¯茨）。
@@ -54,7 +62,9 @@ ONT 不作选择。
 - [*Encyclopaedia Judaica*，见“Job”条](https://encyclopedia.com/philosophy-and-religion/bible/old-testament/job)：两种词源，还有写着这个名字的泥板。
 - ==七十士译本==，古代的希腊文译本：[约伯记 42:17](https://ebible.org/grcbrent/JOB42.htm) 后面的那段说明。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אִיּוֹב 条：说这个名字的意思不明。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 347 · אִיּוֹב
+G2492 · Ἰώβ

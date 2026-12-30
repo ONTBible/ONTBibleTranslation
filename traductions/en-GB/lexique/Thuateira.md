@@ -22,13 +22,13 @@ This is an inland city, in [[Asia]], the province of [[Rome|Rōmē]] in the west
 
 In *Revelation*, [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] writes to the assembly of Thuateira what [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dictates to him. It begins with praise: “*Your latest works are more numerous than the first*” (2:19).
 
-Then comes the reproach. A woman is teaching there. The text calls her [[ʾIzevel|ʾĪzèvèl]], after a queen of long ago. She leads the servants of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] astray: they give themselves over to debauchery and eat meat offered to idols (2:20). In a city of associations, the question came up often: their meals were held in honour of the gods.
+Then comes the reproach. A woman is teaching there. The text calls her [[ʾIzevel-de-Thuateira|ʾĪzèvèl]], after a queen of long ago. She leads the servants of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] astray: they give themselves over to debauchery and eat meat offered to idols (2:20). In a city of associations, the question came up often: their meals were held in honour of the gods.
 
 Of those who have not followed this woman, he asks only one thing: “*What you have, hold on to it until I come*” (2:25).
 
 ## See also
 
-The seller of purple: [[Ludia|Ludia]]. The name given to the woman who teaches: [[ʾIzevel|ʾĪzèvèl]].
+The seller of purple: [[Ludia|Ludia]]. The name given to the woman who teaches: [[ʾIzevel-de-Thuateira|ʾĪzèvèl]].
 
 ## How we know this
 
@@ -38,6 +38,6 @@ The seller of purple: [[Ludia|Ludia]]. The name given to the woman who teaches: 
 
 ## Source
 
-— · Θυάτειρα
+G2363 · Θυάτειρα
 
 This name comes to us only from the Greek.

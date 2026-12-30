@@ -60,3 +60,6 @@
 ## Source
 
 3548 · כֹּהֵן
+
+Nature : mot
+Thème : Temple et offrande

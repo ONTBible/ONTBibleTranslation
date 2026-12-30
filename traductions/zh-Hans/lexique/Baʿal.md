@@ -28,6 +28,14 @@
 
 ==还把他变成复数。==*Ha-Bəʿālīm*（伯亚¯利¯姆），众 Baʿal（巴亚勒；*士师记* 2:11）：每个地方都用这个称号称呼自己的主人——[[Peʿor|Baʿal-Pəʿōř]]（巴亚勒-珀俄¯尔）、Baʿal（巴亚勒）-Bəřīth（伯哩¯思）、[[ʿÈqřōn]]（爱刻啰¯恩）的 [[Baʿal-Zevuv|Baʿal Zəvūv]]（巴亚勒·泽武¯弗）。在希伯来文里，人名既不带冠词，也没有复数；这个词两样都有。它的用法像 *ha-mèlèkh*，“王”：==这是一个地位==，不是某一个人。
 
+## 在希腊文里
+
+*BA-al*——重音在 *BA*。
+
+新约写作（*Baal* / Βάαλ），只有一次，在 *罗马书* 11:4。（*Baʿal* / בַּעַל）（巴亚勒）里的 *ʿ*，希腊文没有字母来写：它掉了，两个 *a* 就挨在一起。
+
+在这个名字前面，希腊文用的是阴性冠词 *tē*（τῇ），而这个希伯来词是阳性的。这一节没有解释为什么。
+
 ## 另见
 
 一个地方上的主人：[[Baʿal-Zevuv|Baʿal Zəvūv]]（巴亚勒·泽武¯弗），[[ʿÈqřōn]]（爱刻啰¯恩）的神。
@@ -41,9 +49,11 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个神在其中出现七十六次，都带冠词，其中二十四次在*列王纪下*，十三次在*列王纪上*。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 בַּעַל 条。这个词指物主、丈夫、一座城的居民，然后才指那个神。
 - [“Baal”，*Encyclopedia of Religion*](https://www.encyclopedia.com/philosophy-and-religion/ancient-religions/ancient-religion/baal)，见 Encyclopedia.com 网站：乌加里特泥板上的神，这些泥板从 1929 年起陆续出土。这一条引用了“*the rider of the clouds*”和“*the heavens rain oil and the wadis run with honey*”。它还说明，泥板的文字已经残损，Baʿal（巴亚勒）是不是真的死了，不得而知。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 1168 a · בַּעַל
+G896 · Βάαλ
 
 希伯来文本里还有一个同形的词，*1168 b*：在*历代志*里，有两个人和一个地方叫这个名字（*历代志上* 4:33；5:5；8:30）。普通名词“主人”用的是另一个编号，1167。

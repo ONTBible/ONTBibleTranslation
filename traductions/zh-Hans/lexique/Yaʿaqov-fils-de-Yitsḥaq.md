@@ -50,6 +50,14 @@
 
 ==[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）成了一个民族。抓脚跟的那个人，还留在底下。==
 
+## 在希腊文里
+
+*i-a-KOB*——重音在 *KOB*。
+
+新约叫他（*Iakōb* / Ἰακώβ）。希腊文没有写 *ʿ* 的字母，又用 *k* 代替了 *q*。所以“脚跟”，*ʿāqév*，在里面听不到了。
+
+他的名字一直没有词尾。别的同名的人却加上了词尾：[[Zavday]]（扎弗达伊）的儿子叫 *Iakōbos*。希伯来文只有一种形式。
+
 ## 另见
 
 他的家：父亲 [[Yitsḥāq]]（易茨海¯刻），祖父 [[ʾAvřāhām]]（阿弗喇¯哈¯姆）。他哥哥的山：[[Séʿīř]]（塞依¯尔）。
@@ -62,7 +70,9 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עָקֵב 和 עָקַב 条，关于脚跟和动词。关于“把人挤掉”的意思：==Ernest Klein==，*A Comprehensive Etymological Dictionary of the Hebrew Language*，1987 年。
 - [“Jacob”，*Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jacob)，关于这个名字的另一个意思，“上帝保护”，以及相似的巴比伦名字。
 - [*International Standard Bible Encyclopedia*，“Dew”条](https://www.internationalstandardbible.com/D/dew.html)，1939 年：夏天的露水。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 25 次。
 
 ## Source
 
 3290 · יַעֲקֹב
+G2384 · Ἰακώβ

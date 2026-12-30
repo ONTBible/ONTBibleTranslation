@@ -22,6 +22,14 @@
 
 后来，它成了一个王国的头。“[[ʾĂřām]]（阿˘喇¯姆）*的头是 Dammèsèq*（达姆麦赛刻）”（*以赛亚书* 7:8）。它的王和 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）打仗，后来又和它订条约；它的街上甚至有过 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）人的市场（*列王纪上* 20:34）。
 
+## 在希腊文里
+
+*da-ma-SKOS*——重音在 *SKOS*。
+
+新约叫这座城（*Damaskos* / Δαμασκός）。（*Dammèsèq* / דַּמֶּשֶׂק）（达姆麦赛刻）的 *mm* 变成一个 *m*。*q* 变成 *k*，紧贴着 *s*。词尾 *-os* 是希腊文的。
+
+城里的居民叫（*Damaskēnos* / Δαμασκηνός），见 *哥林多后书* 11:32。英文的 Damascus 和法文的 Damas 都来自这个希腊文名字。
+
 ## 另见
 
 和它连在一起的名字：[[ʾĔlīʿèzèř]]（艾˘利¯爱择尔）。
@@ -33,6 +41,7 @@
 - ==希伯来文本==：列宁格勒抄本，数过：这个名字出现四十五次，其中两次在 *创世记*。
 - [*Encyclopaedia Judaica*，“Damascus”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/damascus)：名字来历不明、绿洲，以及图特摩斯三世的名单。
 - [联合国教科文组织，“大马士革古城”](https://web.archive.org/web/2022/https://whc.unesco.org/en/list/20/)：公元前第三个千年建立的城，中东最古老的城之一。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 16 次。
 
 ## Formes
 
@@ -41,3 +50,4 @@ Dammāsèq
 ## Source
 
 1834 · דַּמָּשֶׂק
+G1154 · Δαμασκός

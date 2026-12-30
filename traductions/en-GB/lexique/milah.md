@@ -14,7 +14,7 @@ The text does not say why it has to be there. But look at what [[ʾAvraham|ʾAv�
 
 ## What “circumcision” leaves out
 
-The English word comes from Latin, *circum-cidere*, to cut around. It tells you what the hand does, and nothing more. In the United Kingdom about one man in five is circumcised. For some, in Muslim and Jewish families among others, it belongs to family and faith, and they know that it says something. For others it is an operation, done for a medical reason, or something they have never had to think about. For others again, it is a painful subject. *Genesis* 17 asks all of them to look at one thing: ==this cut is a sign==, and in this chapter it makes no sense without the covenant it stands for.
+The English word comes from Latin, *circum-cidere*, to cut around. It tells you what the hand does, and nothing more. For some readers it is something done in a hospital, with no meaning attached. For others it belongs to their family and their faith, and they know that it says something. For others again, it is a painful subject. *Genesis* 17 asks all of them to look at one thing: ==this cut is a sign==, and it makes no sense without the covenant it stands for.
 
 ## Lips, ears, hearts, trees
 
@@ -39,11 +39,13 @@ One detail is easy to miss. [[ʾAvraham|ʾAvřāhām]] does it to himself, to [[
 - [Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*](https://www.sefaria.org/Jastrow), 1903, under מִילָה. That is where the noun is found, in the Hebrew of the rabbis.
 - [Herodotus, *Histories*, II, 104](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D2%3Achapter%3D104), in Godley's English translation.
 - [Rashi, *Commentary on Exodus*, 6:12](https://www.sefaria.org/Rashi_on_Exodus.6.12), eleventh century: the lips, the ear, the **lév**, the flesh and the fruit, each time “stopped up”.
-- [The NHS, “Circumcision”](https://www.nhs.uk/tests-and-treatments/circumcision-in-boys/), for the operation done for a medical reason; and Wikipedia, [“Prevalence of circumcision”](https://en.wikipedia.org/wiki/Prevalence_of_circumcision), for the figure of one man in five, from a survey of 2015.
 
 ## Source
 
 — · מִילָה
+
+Nature : mot
+Thème : Temple et offrande
 
 The Hebrew Bible does not use this noun in this form: so it has no number. It uses the verb the noun comes from, *mūl* (4135 a), thirty-four times, including *Genesis* 17:10. It also has a related noun, מוּלָה (4139), only once, in *Exodus* 4:26. The form **mīlāh** comes from the rabbis, who give this name to the act.
 

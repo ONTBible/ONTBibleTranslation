@@ -55,3 +55,6 @@ Nach der Flut wird diese Antwort zu einer Regel für alle: Das Leben des **ʾĀd
 ## Source
 
 251 · אָח
+
+Nature : mot
+Thème : famille

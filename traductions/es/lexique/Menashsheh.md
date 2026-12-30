@@ -39,6 +39,14 @@ De esta tribu vienen ==las hijas de [[Tselofḥad|Tsəlofḥād]]==, de la casa 
 
 Los *Təhillīm* ponen la tribu en boca de **ʾĔlohīm**: «*mío es [[Gilʿad|Gilʿād]], mío es Mənashshèh*» (*Salmos* 60:9 (60:7)). Y *Yəshaʿyāhū* muestra a los dos hermanos uno contra el otro: «*Mənashshèh contra [[ʾEfrayim|ʾÈfřayim]], y [[ʾEfrayim|ʾÈfřayim]] contra Mənashshèh; juntos, están contra [[Yehudah|Yəhūdāh]]*» (*Isaías* 9:20 (9:21)). En el reparto de *Yəḥèzqéʾl*, cada tribu recibe una franja de oriente a occidente, y Mənashshèh ==una sola== (*Ezequiel* 48:4).
 
+## En griego
+
+*ma-nas-SES* — el acento va en *SES*.
+
+El *Apocalipsis* llama a la tribu (*Manassēs* / Μανασσῆς). El griego no tiene el sonido *sh*: la *sh* doble del hebreo se vuelve una *s* doble. Una terminación *-ēs* sustituye el final del nombre, y se declina: «de la tribu de *Manassē*».
+
+«El que hace olvidar», que el hebreo deja oír, ya no se oye en él.
+
 ## Ver también
 
 Aquel de quien sale: [[Menashsheh-fils-de-Yosef|Mənashshèh, hijo de Yōséf]]. El mismo **shém**, llevado por un rey de [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, hijo de Ḥizqiyyāhū]].
@@ -55,9 +63,11 @@ Los maestros del Talmud explicaron esa letra. El hombre era en verdad el nieto d
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מנשׁה. El nombre se vincula allí con el verbo *nāshāh*, olvidar, según *Génesis* 41:51; los empleos se reparten entre el hombre, la tribu del occidente, la del oriente y el rey.
 - [Talmud de Babilonia, *Bava Batra* 109b](https://www.sefaria.org/Bava_Batra.109b): el nieto de Moshèh vinculado a Mənashshèh porque actuó como él.
 - [Rashi, *Comentario de los Jueces*, 18:30](https://www.sefaria.org/Rashi_on_Judges.18.30), siglo XI: la letra añadida por respeto a Moshèh, y suspendida para decirlo.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 4519 · מְנַשֶּׁה
+G3128 · Μανασσῆς
 
 Este número sigue al nombre, no a la persona. De sus ciento cuarenta y seis empleos, la tribu y su país tienen casi dos tercios; el hijo de Yōséf y el rey, alrededor de un sexto cada uno. Por eso el número va a la tribu.

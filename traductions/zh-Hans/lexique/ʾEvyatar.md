@@ -43,6 +43,12 @@
 
 最后，*马可福音* 2:26 把拿饼的那件事放在 ʾÈvyāthāř（艾弗雅¯撒¯尔）作 **kohén gādōl**（科亥恩·加¯多¯勒）的时候，就是 **kohănīm**（科哈˘尼¯姆）里居首位的。在 *撒母耳记上* 21 里，给饼的是他父亲。
 
+## 在希腊文里
+
+*a-bi-a-THAR*——重音在 *THAR*。
+
+*马可福音* 2:26 叫他（*Abiathar* / Ἀβιαθάρ）。新约里只有这一处提到他。名字的开头是 *a*，不再是 *è*。*v* 变成了 *b*。*y* 变成了元音 *i*，后面跟着一个 *a*。末尾的 *r* 还在，没有接希腊文的词尾。
+
 ## 另见
 
 家人：父亲 [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]]（阿˘希¯麦列赫）。
@@ -53,7 +59,9 @@
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 30 次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אֶבְיָתָר 条。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 54 · אֶבְיָתָר
+G8 · Ἀβιαθάρ

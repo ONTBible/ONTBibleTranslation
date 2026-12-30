@@ -28,6 +28,6 @@ Als er geendet hat, steht der König auf, dann der Statthalter, dann Bernikē (*
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G959 · Βερνίκη
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Βερνίκη.

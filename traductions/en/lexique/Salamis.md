@@ -16,7 +16,7 @@
 
 [[Barnabas]] is from a family of the island (*Acts of the Apostles* 4:36). ==So the great journey begins on his own island.==
 
-“*They announced the word of **ʾĔlohīm** in the synagogues of the* [[Yehudah|Yəhūdīm]]” (*Acts of the Apostles* 13:5). The text says *the* synagogues: there were several, and so there were many [[Yehudah|Yəhūdīm]]. It tells nothing more. They then cross the whole island, as far as [[Pafos]].
+“*They announced the word of **ʾĔlohīm** in the synagogues of the* [[Ioudaioi|Yəhūdīm]]” (*Acts of the Apostles* 13:5). The text says *the* synagogues: there were several, and so there were many [[Ioudaioi|Yəhūdīm]]. It tells nothing more. They then cross the whole island, as far as [[Pafos]].
 
 ## The town
 
@@ -34,6 +34,6 @@ The island: [[Kupros]]. The other end of the island: [[Pafos]]. The travelers: [
 
 ## Source
 
-— · Σαλαμίς
+G4529 · Σαλαμίς
 
 This name comes to us only from the Greek.

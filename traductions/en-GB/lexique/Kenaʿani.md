@@ -29,6 +29,14 @@ You find it again a page later, at [[Bavel|Bāvèl]]: **YHWH** *scatters* the bu
 
 The word ended up meaning something else: ==a merchant==. The woman of *Proverbs* 31:24 weaves belts and sells them “*to the kənaʿănī*”. The people of the coast did so much trading that their name had become an occupation.
 
+## In Greek
+
+*khah-nah-NAHY-ohs* — the stress is on *NAHY*.
+
+In Greek, someone who lives in [[Kenaʿan|Kənaʿan]] is a (*Khananaios* / Χαναναῖος). The *k* has become *kh*, and the *ʿ* has disappeared. The ending *-aios* is Greek: *Galilaios*, the man of the [[Galil|Gālīl]], has the same one.
+
+*Matthew* 15:22 uses the feminine form, *Khananaia* (Χαναναία), for a woman who comes to ask for help for her daughter.
+
 ## See also
 
 The land: [[Kenaʿan|Kənaʿan]], and his eleven sons, from [[Tsidon|Tsīdon]] to [[Ḥamati|Ḥămāthī]].
@@ -39,7 +47,9 @@ The verb of the scattering: [[Bavel|Bāvèl]].
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it seventy-three times, the merchant included.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כְּנַעֲנִי: the two meanings, the inhabitant and the merchant, with their passages.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 3669 a · הַכְּנַעֲנִי
+G5478 · Χαναναῖος

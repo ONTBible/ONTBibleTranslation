@@ -35,6 +35,14 @@ Das Stück Land behält seinen Namen. Als man die Gebeine von [[Yosef-fils-de-Ya
 
 Viel später sind sich die Leute von [[Shekhem|Shəkhèm]] nicht mehr einig, welchem Herrn sie folgen sollen. Ein gewisser [[Gaʿal]], der getrunken hat, spottet über [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] und ruft: „*Dient den Männern von Ḥămōř, dem Vater von [[Shekhem-fils-de-Ḥamor|Shəkhèm]]!*“ (*Richter* 9:28). In dieser Stadt hat man seinen Namen nicht vergessen.
 
+## Auf Griechisch
+
+*hém-MOR* — betont wird *MOR*.
+
+*Apostelgeschichte* 7:16 spricht von den Söhnen von (*Hemmōr* / Ἑμμώρ). Das *ḥ*, das das Griechische nicht hat, ist zu einem bloßen Hauch geworden, *h*. Der erste Vokal ist ein *e*, und das *m* ist verdoppelt. Der Name behält sein *r* am Ende.
+
+Im Hebräischen hörte jeder „Esel“. Das Griechische behält den Klang, und das Alltagswort ist verschwunden.
+
 ## Siehe auch
 
 Der Sohn: [[Shekhem-fils-de-Ḥamor|Shəkhèm]].
@@ -44,7 +52,9 @@ Der Sohn: [[Shekhem-fils-de-Ḥamor|Shəkhèm]].
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort dreizehnmal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort חֲמוֹר.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, hebräisches Wörterbuch, Nummer 2544.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 2544 · חֲמוֹר
+G1697 · Ἑμμώρ

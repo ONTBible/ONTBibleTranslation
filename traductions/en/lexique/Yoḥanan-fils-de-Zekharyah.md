@@ -37,6 +37,14 @@ He immerses for **təshūvāh** (*Mark* 1:4): the **təvīlāh**. Washing the bo
 
 *Yōséf bén Mattithyāhū* (Josephus) also tells of his death, and gives another reason for it. Yōḥānān, he writes, was a good man, who called his people to justice toward one another and to piety, and to come to the immersion. The crowd listened to him. Herod feared an uprising, and had him put to death in the fortress of *Makhairous*.
 
+## In Greek
+
+*ee-oh-AHN-nehs* — the stress is on *AHN*.
+
+Greek writes (*Iōannēs* / Ἰωάννης) for (*Yōḥānān* / יוֹחָנָן). The *ḥ* falls away, because Greek does not have this sound, and the end becomes *-ēs*, which changes with the role of the name in the sentence. Our “John” comes from there.
+
+When the envoy announces the child, he gives the name, “*you will call his name* Iōannēn” (*Luke* 1:13). A Hebrew ear hears “**YHWH** has leaned down” in it. A Greek ear hears only a name.
+
 ## See also
 
 The same **shém**, borne by others: [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]], one of the Twelve, under whose name the fourth *bəsōřāh*, some letters and the *maḥăzèh* come to us; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, father of Kéfāʾ]], whom *John* gives as father to [[Kefaʾ|Shimʿōn]]. The Hebrew text also gives it to [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] son of [[Qareaḥ|Qāřéaḥ]], who takes [[Yirmeyahu|Yiřməyāhū]] away to [[Mitsřayim]], and to several **kohănīm**; the *Gəvūřōth ha-Nəvīʾīm*, to Yōḥānān who is called [[Markos|Mařqūs]] (*Acts of the Apostles* 12:12) and to a man of the family of the high **kohănīm** (*Acts of the Apostles* 4:6).
@@ -75,6 +83,7 @@ Twelve other people bear it.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
 He appears in no Hebrew verse: his name comes to us only from the Greek, Ἰωάννης. Dictionaries number the Hebrew name 3110; fifteen of its twenty-two uses are Yōḥānān son of Qāřéaḥ.
 

@@ -4,7 +4,7 @@
 
 *sa-LO-me* — el acento va en *LO*.
 
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 
 ## El **Shém**
 
@@ -42,6 +42,6 @@ Otra persona lo lleva.
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4539 · Σαλώμη
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Σαλώμη.

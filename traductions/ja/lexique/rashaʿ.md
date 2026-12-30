@@ -64,3 +64,6 @@ ONTは、この「道」のたとえを大切にしています。==**řāshāʿ
 ## Source
 
 7563 · רָשָׁע
+
+Nature : mot
+Thème : justice et faute

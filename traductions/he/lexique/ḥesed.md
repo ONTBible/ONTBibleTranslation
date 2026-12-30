@@ -66,3 +66,6 @@
 ## Source
 
 2617 a · חֶסֶד
+
+Nature : mot
+Thème : pensée et désir

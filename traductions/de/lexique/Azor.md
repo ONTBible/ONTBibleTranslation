@@ -29,6 +29,6 @@ Der Sohn: [[Tsadoq-fils-d-Azor|Tsādōq]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G107 · Ἀζώρ
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀζώρ.

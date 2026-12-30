@@ -47,3 +47,7 @@
 ## Source
 
 5894 · עִירִין
+
+Langue : araméen
+Nature : mot
+Thème : Temple et offrande

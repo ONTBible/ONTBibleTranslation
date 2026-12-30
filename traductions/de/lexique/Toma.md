@@ -44,8 +44,11 @@ Tōmāʾ
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2381 · Θωμᾶς
+G1324 · Δίδυμος
 
-Der Name ist uns nur aus dem Griechischen der *Bəsōřōth* bekannt, Θωμᾶς, das ein aramäisches Wort umschreibt — und *Johannes* übersetzt es sofort ins Griechische, Δίδυμος. ==Keine Strong-Nummer kann ihm zugeordnet werden==, und der genaue Vokal des Aramäischen lässt sich nicht angeben, ohne ihn zu erfinden.
+Langue : araméen
+
+Der Name ist uns nur aus dem Griechischen der *Bəsōřōth* bekannt, Θωμᾶς, das ein aramäisches Wort umschreibt — und *Johannes* übersetzt es sofort ins Griechische, Δίδυμος. ==Keine hebräische Nummer kann ihm zugeordnet werden==, und der genaue Vokal des Aramäischen lässt sich nicht angeben, ohne ihn zu erfinden.
 
 Wurzel: 8380 · *təʾōm*, der Zwilling, der im hebräischen Text viermal steht: zweimal in der *Genesis* (25:24; 38:27), zweimal im *Hohelied*, für die Zwillingskitze einer Gazelle.

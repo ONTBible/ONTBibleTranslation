@@ -29,6 +29,14 @@ Du findest es eine Seite weiter wieder, in [[Bavel|Bāvèl]] — **YHWH** *zerst
 
 Das Wort bedeutete am Ende etwas anderes: ==ein Händler==. Die Frau in *Sprichwörter* 31:24 webt Gürtel und verkauft sie „*dem kənaʿănī*“. Die Leute an der Küste trieben so viel Handel, dass ihr Name zu einem Beruf geworden war.
 
+## Auf Griechisch
+
+*cha-na-NAI-oss* — betont wird *NAI*.
+
+Auf Griechisch ist der Bewohner von [[Kenaʿan|Kənaʿan]] ein (*Khananaios* / Χαναναῖος). Das *k* ist zu *kh* geworden, und das *ʿ* ist verschwunden. Die Endung *-aios* ist griechisch: *Galilaios*, der Mann aus [[Galil|Gālīl]], hat dieselbe.
+
+*Matthäus* 15:22 verwendet die weibliche Form, *Khananaia* (Χαναναία), für eine Frau, die für ihre Tochter um Hilfe bittet.
+
 ## Siehe auch
 
 Das Land: [[Kenaʿan|Kənaʿan]] und seine elf Söhne, von [[Tsidon|Tsīdon]] bis [[Ḥamati|Ḥămāthī]].
@@ -39,7 +47,9 @@ Das Verb der Zerstreuung: [[Bavel|Bāvèl]].
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort dreiundsiebzigmal, den Händler eingeschlossen.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort כְּנַעֲנִי: die beiden Bedeutungen, der Bewohner und der Händler, mit ihren Stellen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 3669 a · הַכְּנַעֲנִי
+G5478 · Χαναναῖος

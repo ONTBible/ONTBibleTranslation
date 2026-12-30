@@ -36,7 +36,7 @@ Die Verachtung kommt auch aus der Nachbarschaft. [[Netanʾel-de-Kana-en-Galil|N�
 
 ## Ein Name, der zum Titel wird
 
-Die Tafel am Kreuz trägt auf Hebräisch, Latein und Griechisch die Worte: ==„[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] der *Nazōraios*, der **mèlèkh** der [[Yehudah|Yəhūdīm]]“== (*Johannes* 19:19-20). Es ist das Wort aus *Matthäus* 2:23, das die Bibeln gewöhnlich mit „von Nazaret“ wiedergeben.
+Die Tafel am Kreuz trägt auf Hebräisch, Latein und Griechisch die Worte: ==„[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] der *Nazōraios*, der **mèlèkh** der [[Ioudaioi|Yəhūdīm]]“== (*Johannes* 19:19-20). Es ist das Wort aus *Matthäus* 2:23, das die Bibeln gewöhnlich mit „von Nazaret“ wiedergeben.
 
 Und die, die ihm folgen, bekommen denselben Namen: „die Sekte der *Nazōraioi*“ (*Apostelgeschichte* 24:5).
 
@@ -57,6 +57,8 @@ Nātsəřath
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3478 · Ναζαρέθ
+G3478 · Ναζαρέτ
+G3478 · Ναζαρά
 
 Der Name ist uns nur aus dem Griechisch der Bəsōřōth bekannt, das ihn je nach Stelle Ναζαρέτ, Ναζαρέθ oder Ναζαρά schreibt. Kein Buch der hebräischen Bibel enthält ihn. Seine hebräischen Konsonanten, נצרת, sind erst später belegt, auf einer Inschrift aus Cäsarea (3. bis 4. Jahrhundert), die die Dienstabteilungen der **kohănīm** aufzählt — ==ohne Vokale==. Eine Form mit Vokalzeichen lässt sich also nicht angeben, ohne sie zu erfinden.

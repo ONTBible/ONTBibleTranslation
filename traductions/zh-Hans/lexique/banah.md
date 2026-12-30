@@ -69,3 +69,6 @@ wa-yiven · banah
 ## Source
 
 1129 · בָּנָה
+
+Nature : verbe
+Thème : maison et objets

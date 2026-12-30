@@ -37,6 +37,14 @@
 
 后来 *Gəvūřōth*（葛武¯啰¯思）把它放在要走的路上：在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）全地==和 Shoməřōn（硕默啰¯恩）==，直到地的尽头（*使徒行传* 1:8）。那里的人接受了这话，[[Kéfāʾ]]（凯法¯′）和 [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]（约¯海¯纳¯恩）就下到那里去（*使徒行传* 8:14）。
 
+## 在希腊文里
+
+*sa-MA-rei-a*——重音在 *MA*。
+
+这片地方，希腊文叫（*Samareia* / Σαμάρεια）。*sh* 变成了 *s*，因为希腊文没有这个音。末尾的 *ōn* 让位给了一个希腊文的词尾，*-eia*。住在那里的人叫（*Samaritēs* / Σαμαρίτης）。
+
+在希伯来文里，从这个名字听得出“看守”。到了希腊文，就听不出来了。中文的“撒马利亚”，读音更接近这个希腊文形式。
+
 ## 另见
 
 它的王：[[ʾAḥʾāv]]（阿合阿¯弗）、[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]]（阿˘海兹雅¯°）、[[Yoram-fils-de-ʾAḥʾav|Yōřām]]（约¯喇¯姆）、[[Yéhūʾ]]（叶胡¯′）、[[Menaḥem-fils-de-Gadi|Mənaḥém]]（默纳黑姆）。住在那里的 **nāvīʾ**（纳¯维¯′）：[[ʾĔlīshāʿ]]（艾˘利¯沙¯鄂），[[Naʿămān]]（纳亚˘玛¯恩）到那里去找他。攻下它的帝国：[[ʾAssur|ʾAshshūř]]（阿什舒¯尔）。
@@ -48,6 +56,7 @@
 - [伯尔尼大学，*The Ivory Carvings from Samaria*](https://www.iaw.unibe.ch/forschung/vorderasiatische_archaeologie/the_ivory_carvings_from_samaria/index_ger.html)。正在编写的目录收有 12000 多件象牙，属于公元前九世纪和八世纪。大部分是在更晚的废墟堆积里找到的。
 - [Daniel D. Luckenbill，*Ancient Records of Assyria and Babylonia*](https://archive.org/details/LuckenbillAncientRecordsAssyria02)，第 2 卷，1927 年，第 4 和 55 段：萨尔贡关于攻取这座城的铭文。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 שֹׁמְרוֹן 条。他们认为，列王纪上 13:32 说的“Shoməřōn（硕默啰¯恩）的各城”，是写书的人站在自己的时代说的，因为这座城到第 16 章才建造。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 20 次。
 
 ## Formes
 
@@ -56,3 +65,4 @@ Shoməřōn
 ## Source
 
 8111 · שֹׁמְרוֹן
+G4540 · Σαμάρεια

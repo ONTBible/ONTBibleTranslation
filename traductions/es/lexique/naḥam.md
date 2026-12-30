@@ -61,3 +61,6 @@ El pueblo está en el exilio. Nadie le pide que esté menos triste. ==Se le anun
 ## Source
 
 5162 · נָחַם
+
+Nature : verbe
+Thème : pensée et désir

@@ -52,6 +52,9 @@ shəlīḥīm
 
 — · שָׁלִיחַ
 
+Nature : mot
+Thème : royauté et guerre
+
 La Biblia hebrea no emplea este nombre: no tiene, pues, número. Emplea el verbo del que viene, *shālaḥ* (7971), enviar, ochocientas cuarenta y siete veces. El número 7972, citado a veces, es un verbo arameo. El nombre שָׁלִיחַ apareció más tarde.
 
 Raíz: 7971 · *shālaḥ*.

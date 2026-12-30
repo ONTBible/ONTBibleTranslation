@@ -17,6 +17,12 @@ An diesem Morgen sind zwei Yōḥānān im Saal. [[Yoḥanan-fils-de-Zavdai|Der 
 
 Die Richter stellen fest, dass der geheilte Mann dasteht, und wissen nichts zu antworten. Sie drohen den beiden Jüngern, dann lassen sie sie frei (*Apostelgeschichte* 4:14-21). Von diesem Yōḥānān weiß man nur, dass er zur Familie des **kohén gādōl** gehörte oder ihr nahestand.
 
+## Auf Griechisch
+
+*i-o-AN-näss* — betont wird *AN*.
+
+In *Apostelgeschichte* 4:6 wird er (*Iōannēs* / Ἰωάννης) geschrieben. Das Griechische hat kein *ḥ*: Dieser Laut fällt weg. Und wo das Hebräische auf *-ān* endet, endet das Griechische auf *-ēs*, eine Endung, mit der sich der Name deklinieren lässt.
+
 ## Derselbe Name
 
 Zwölf weitere Personen tragen ihn.
@@ -43,5 +49,6 @@ Zwölf weitere Personen tragen ihn.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἰωάννης. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

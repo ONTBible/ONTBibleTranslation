@@ -35,4 +35,6 @@ Brother: [[ʾOhyah]].
 
 — · ההיה
 
+Langue : araméen
+
 This is the spelling of Qumrân, which the entry for Hahyah also carries: *Ahyah* is the Manichaean form, in another script. The name appears in no book of the Hebrew text: it has no number.

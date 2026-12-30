@@ -61,3 +61,6 @@ dəvāřīm
 ## Source
 
 1697 · דָּבָר
+
+Nature : mot
+Thème : parole

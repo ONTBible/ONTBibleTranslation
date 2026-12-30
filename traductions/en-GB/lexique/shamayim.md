@@ -11,7 +11,7 @@
 
 Look up. In English you have to choose a word before you say what you see.
 
-If you say “sky”, you have clouds and aeroplanes. If you say “heaven”, you have God, and, for those who believe in it, the place where they hope to go when they die. ==The two words have divorced, and they no longer share a house.== In Hebrew no one ever moved out. There is one word for all of it: ==shāmayim== (*shāmayim* / שָׁמַיִם).
+If you say “sky”, you have clouds and aeroplanes. If you say “heaven”, you have God, and for many people the place where they hope to go when they die. ==The two words have divorced, and they no longer share a house.== In Hebrew no one ever moved out. There is one word for all of it: ==shāmayim== (*shāmayim* / שָׁמַיִם).
 
 So when an English Bible says “heaven” in one verse and “sky” in another, the translators had to choose. The Hebrew did not. Leave aside, too, the question of where the dead go: this word does not raise it.
 
@@ -48,7 +48,7 @@ On the day he inaugurates the Bayith, [[Shelomoh|Shəlomoh]] says that “*the *
 - ==Ben-Yehuda==, *Thesaurus* of the Hebrew language, under שָׁמַיִם. He says that the word is common to the Semitic languages, and sees height as its probable starting meaning.
 - [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume 17, Š, part 1, p. 339 and following, for *šamû*.
 - [Babylonian Talmud, *Ḥagigah* 12a](https://www.sefaria.org/Chagigah.12a), for the play on *shām mayim*.
-- *Cambridge Dictionary*, under [“heaven”](https://dictionary.cambridge.org/dictionary/english/heaven) and [“sky”](https://dictionary.cambridge.org/dictionary/english/sky), for the two English words, and under [“the heavens open”](https://dictionary.cambridge.org/dictionary/english/heavens-open), for the downpour.
+- *The American Heritage Dictionary of the English Language*, fifth edition, under [“heaven”](https://www.ahdictionary.com/word/search.html?q=heaven) and [“sky”](https://www.ahdictionary.com/word/search.html?q=sky), for the two English words.
 
 ## Formes
 
@@ -57,3 +57,6 @@ shamayim · ha-shamayim · va-shamayim · we-roʾsho va-shamayim · me-ʿof ha-s
 ## Source
 
 8064 · שָׁמַיִם
+
+Nature : mot
+Thème : terre et ciel

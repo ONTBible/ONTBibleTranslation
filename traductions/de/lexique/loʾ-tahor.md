@@ -45,3 +45,10 @@ Später gehört das zu den Aufgaben des **kohén**: unterscheiden „*zwischen d
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. *Tāhōř* steht dort 93-mal, *tāméʾ* 88-mal. Der Umweg wurde dort Vers für Vers gesucht: fünf Verse.
 - [Babylonischer Talmud, *Pesaḥim* 3a](https://www.sefaria.org/Pesachim.3a): die acht Buchstaben von *Genesis* 7:8 und die Bemerkung zu *Deuteronomium* 23:11 (23:10) und *1. Samuel* 20:26.
 - [Digitales Wörterbuch der deutschen Sprache (DWDS), Stichwort „unrein“](https://www.dwds.de/wb/unrein), für den heutigen Gebrauch des deutschen Wortes, auch bei der Haut.
+
+## Source
+
+3808 + 2889 · לֹא טָהוֹר
+
+Nature : mot
+Thème : Temple et offrande

@@ -56,3 +56,10 @@ Der nächste Vers fügt *wa-hăřīḥō* hinzu, ein Wort, in dem man noch einma
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter den Stichwörtern *qodèsh* („Beiseitestellen“) und *řūaḥ*. Bei Jesaja 11:3 neigt das Lexikon zum Fehler eines Abschreibers.
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, unter dem Stichwort *řūaḥ*. Er gibt die Form *řūaḥ ha-qodèsh* bei den Meistern an, mit der Bedeutung Hauch der **nəvīʾīm**.
 - DWDS, *Digitales Wörterbuch der deutschen Sprache*, unter den Stichwörtern [„Geist“](https://www.dwds.de/wb/Geist): auch der Verstand und das Gespenst; und [„heilig“](https://www.dwds.de/wb/heilig): über das Irdische erhaben, von höchster Reinheit.
+
+## Source
+
+7307 + 6944 · רוּחַ הַקֹּדֶשׁ
+
+Nature : mot
+Thème : Temple et offrande

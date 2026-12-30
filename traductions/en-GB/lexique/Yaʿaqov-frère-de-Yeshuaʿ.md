@@ -36,6 +36,12 @@ The memory of the first generations called him ==the Just==; in Greek, *ho dikai
 
 One of the *ʾIggəřōth* bears the name of Yaʿăqov, and tradition attributes it to him. It is addressed “*to the twelve tribes that are in the dispersion*” (James 1:1). Its date and its author are debated. The ONT places it before the *Ḥurban*, the ruin of the temple.
 
+## In Greek
+
+*ee-AH-koh-bohs* — the stress is on *AH*.
+
+His Greek name is (*Iakōbos* / Ἰάκωβος). The *ʿ* of *Yaʿăqov* is not written, since there is no Greek letter for it, and the *q* has become a *k*. With *-os*, the name changes its ending with its role: *Iakōbou* in *Mark* 6:3, *Iakōbō* in *Acts of the Apostles* 12:17.
+
 ## See also
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], the patriarch whose name he bears. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov, son of Zavday]], one of the Twelve, not to be confused with him.
@@ -65,5 +71,6 @@ Four other people bear it.
 ## Source
 
 — · יַעֲקֹב
+G2385 · Ἰάκωβος
 
 In a Hebrew verse, יַעֲקֹב means the patriarch. This man comes to us only from the Greek, Ἰάκωβος.

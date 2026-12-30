@@ -51,3 +51,6 @@ Hebrew writes the word with or without the letter *waw*, גבור or גבר. It 
 ## Source
 
 1368 · גִּבּוֹר
+
+Nature : mot
+Thème : royauté et guerre

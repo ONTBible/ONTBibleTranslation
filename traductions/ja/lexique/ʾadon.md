@@ -70,3 +70,6 @@
 ## Source
 
 113 · אָדוֹן
+
+Nature : mot
+Thème : royauté et guerre

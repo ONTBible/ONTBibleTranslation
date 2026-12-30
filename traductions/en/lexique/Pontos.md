@@ -34,6 +34,6 @@ The one who comes from there: [[Akulas|Akulas]]. The one who writes to its peopl
 
 ## Source
 
-— · Πόντος
+G4195 · Πόντος
 
 This name comes to us only from the Greek.

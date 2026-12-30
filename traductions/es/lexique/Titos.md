@@ -43,6 +43,6 @@ En otra carta, [[Shaʾul-de-Tarsos|Shāʾūl]] está en prisión y casi solo. Ti
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5103 · Τίτος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Τίτος.

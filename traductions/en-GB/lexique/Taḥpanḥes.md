@@ -27,7 +27,7 @@ Then he must speak: [[Nevukhadnettsar|Nəvūkhadnètstsař]] will come all the w
 
 ## The brick terrace
 
-In 1886, the archaeologist Flinders Petrie excavated the mound. He found a fort there, and in front of the fort a large brick terrace. He thought it was the pavement of [[Yirmeyahu|Yiřməyāhū]]. It is possible; it is not proven. The local people called the ruin “the castle of the daughter of the [[Yehudah|Yəhūdī]]”.
+In 1886, the archaeologist Flinders Petrie excavated the mound. He found a fort there, and in front of the fort a large brick terrace. He thought it was the pavement of [[Yirmeyahu|Yiřməyāhū]]. It is possible; it is not proven. The local people called the ruin “the castle of the daughter of the [[Ioudaioi|Yəhūdī]]”.
 
 ## See also
 

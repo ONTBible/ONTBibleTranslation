@@ -63,3 +63,6 @@
 ## Source
 
 4150 · מוֹעֵד
+
+Nature : mot
+Thème : temps et nombres

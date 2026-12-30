@@ -30,6 +30,14 @@ Und die Erzählung fügt noch etwas hinzu, ohne es zu kommentieren: Ein Toter, i
 
 In den *Bəsōřōth* führt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihn in [[Natsrat|Nātsəřath]] an: Es gab in [[Yisraʾel|Yisřāʾél]] viele Männer mit *tsāřaʿath* zur Zeit des **nāvīʾ** ʾĔlīshāʿ, ==und keiner wurde **tāhōř** gemacht außer [[Naʿaman|Naʿămān]], dem Aramäer== (*Lukas* 4:27).
 
+## Auf Griechisch
+
+*é-li-SSAI-oss* — betont wird *SSAI*.
+
+Sein griechischer Name ist (*Elisaios* / Ἐλισαῖος). Das Hebräische ist (*ʾĔlīshāʿ* / אֱלִישָׁע). Das Griechische hat kein *sh*: Es setzt ein *s*. Auch das *ʿ* am Ende hat es nicht: Dieser Laut fällt weg, und nach dem *a* kommt die Endung *-ios*. *Lukas* 4:27 schreibt *Elisaiou*, „zur Zeit von ʾĔlīshāʿ“.
+
+Im Hebräischen spricht der Name von Befreiung. Im Griechischen hört man das nicht mehr.
+
 ## Siehe auch
 
 Der Meister: [[ʾÉliyyāhū]]. Der Diener: [[Géḥăzī]]. Den er sich waschen lässt: [[Naʿămān]]. Den er salben lässt: [[Yéhūʾ]]. Die Orte: [[Kařmèl]], [[Shomron|Shoməřōn]], [[Dotan|Dothān]], der [[Yařdén]].
@@ -41,7 +49,9 @@ Nicht zu verwechseln: [[ʾĔlīshāh]], Sohn von [[Yāwān]] — ein He am Ende,
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort 58-mal: dreimal in *1. Könige*, 55-mal in *2. Könige*.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אֱלִישָׁע: „Gott ist Befreiung“; das Lexikon nennt auch einen gleich gebildeten Namen in den Inschriften aus dem Süden Arabiens.
 - *Deuteronomium* 21:17, für den Anteil des ältesten Sohnes. In *Sacharja* 13:8 bedeutet dieselbe Formel „zwei Drittel“; es ist die Szene, ein Schüler, der mit seinem „Vater“ spricht, die hier das Erbe hören lässt.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 477 · אֱלִישָׁע
+G1666 · Ἐλισαῖος

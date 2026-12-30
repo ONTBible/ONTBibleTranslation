@@ -56,3 +56,6 @@
 ## Source
 
 4397 · מַלְאַךְ
+
+Nature : mot
+Thème : Temple et offrande

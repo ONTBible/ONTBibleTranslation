@@ -34,6 +34,6 @@ Se cura. [[Shaʾul-de-Tarsos|Shāʾūl]] lo manda de vuelta a casa antes de lo p
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G1891 · Ἐπαφρόδιτος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἐπαφρόδιτος.

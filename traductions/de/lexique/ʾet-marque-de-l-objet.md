@@ -57,3 +57,6 @@ Mit einer Endung sind sie gewöhnlich am Klang zu erkennen: *ʾothō*, „ihn“
 ## Source
 
 853 · אֵת
+
+Nature : mot
+Thème : petits mots

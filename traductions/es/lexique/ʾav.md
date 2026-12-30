@@ -61,3 +61,6 @@ El origen: «*¿No es él tu padre? Él es quien te hizo*» (Deuteronomio 32:6).
 ## Source
 
 1 · אָב
+
+Nature : mot
+Thème : famille

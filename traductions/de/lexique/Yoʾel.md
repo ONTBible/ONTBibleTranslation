@@ -44,6 +44,14 @@ Am Tag von Shāvuʿoth, in [[Yerushalayim|Yəřūshālayim]], steht [[Kéfāʾ]]
 
 *Yōʾél*, der zweite der Zwölf, die die ONT zu den **Nəvīʾīm** stellt.
 
+## Auf Griechisch
+
+*i-o-ÄL* — betont wird *ÄL*.
+
+Das Griechische schreibt (*Iōēl* / Ἰωήλ) für (*Yōʾél* / יוֹאֵל). Es hat keinen Buchstaben für den Stopp der Stimme, *ʾ*, in der Mitte des Namens: Die beiden Vokale folgen direkt aufeinander. Am Ende kommt nichts dazu.
+
+Auf Hebräisch sind diese beiden Hälften zwei Gottesnamen. Das Griechische behält ihre Laute, aber man erkennt sie nicht mehr.
+
 ## Siehe auch
 
 Sein Name umgekehrt: [[ʾÉliyyāhū]].
@@ -81,5 +89,6 @@ Dreizehn weitere Personen tragen ihn.
 ## Source
 
 — · יוֹאֵל
+G2493 · Ἰωήλ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3100 gehört ihnen allen.

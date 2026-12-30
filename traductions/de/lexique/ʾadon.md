@@ -73,3 +73,6 @@ Bei [[Lōt]] stellt sich im nächsten Kapitel dieselbe Frage: „meine Herren“
 ## Source
 
 113 · אָדוֹן
+
+Nature : mot
+Thème : royauté et guerre

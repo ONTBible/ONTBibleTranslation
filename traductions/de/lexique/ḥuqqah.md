@@ -55,3 +55,6 @@ Eines kann der Mann mit dem Meißel nicht: etwas wieder ==hinzufügen==. Hat er 
 ## Source
 
 2708 · חֻקָּה
+
+Nature : mot
+Thème : justice et faute

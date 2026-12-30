@@ -25,6 +25,6 @@ Das griechische Wort *skholē* bezeichnet einen Raum, in dem man unterrichtet. T
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5181 · Τύραννος
 
 Diesen Namen kennen wir nur aus dem Griechischen des Neuen Testaments: Τύραννος.

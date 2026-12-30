@@ -29,6 +29,6 @@ Now his **ʾishshāh**, [[Yoḥanah|Yōḥānāh]], follows [[Yeshuaʿ-de-Natsra
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5529 · Χουζᾶς
 
 This name comes to us only from the Greek of the New Testament: Χουζᾶς.

@@ -33,6 +33,14 @@ Am Morgen schaut [[ʾAvraham|ʾAvřāhām]] von weitem. Der Rauch steigt von der
 
 ==Sie hatte alles, und sie hat nichts gereicht.==
 
+## Auf Griechisch
+
+*SSO-do-ma* — betont wird *SSO*.
+
+Das Neue Testament nennt sie (*Sodoma* / Σόδομα). Die Konsonanten des Hebräischen sind alle da: *s*, *d*, *m*. Der erste Vokal, im Hebräischen sehr kurz, ist zu einem vollen *o* geworden.
+
+Das Griechische hat am Ende ein *a* angefügt, und es behandelt den Namen dieser einen Stadt wie eine Mehrzahl: *Sodomōn*, „von Sədom“, *Sodomois*, „in Sədom“.
+
 ## Siehe auch
 
 Die Städte der Ebene: [[ʿAmorah|ʿĂmořāh]], [[ʾAdmah|ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]] und [[Belaʿ|Bèlaʿ]].
@@ -45,7 +53,9 @@ Der sich dort niederlässt: [[Lot|Lōt]]. Der für sie eintritt: [[ʾAvraham|ʾA
 - [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sodom_and_Gomorrah), 1911, Band 25, S. 342 und 343, im Artikel „Sodom and Gomorrah“: die unbekannte Lage, und was der Name Jebel Usdum wert ist.
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sodom), Verlag Zondervan, im Artikel „Sodom“: die unsichere Bedeutung des Namens.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort סְדֹם: die wahrscheinliche Lage im Süden des Toten Meeres und die Liste der Stellen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 9-mal.
 
 ## Source
 
 5467 · סְדֹם
+G4670 · Σόδομα

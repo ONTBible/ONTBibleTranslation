@@ -33,6 +33,14 @@ Er ist ein Fremder, er hat kein Stück Land. Man bietet ihm eine Höhle umsonst 
 
 Lange danach wird ein **nāvīʾ** den Mutlosen sagen: „*Schaut auf [[ʾAvřāhām]], euren Vater, und auf Sāřāh, die euch geboren hat*“ (*Jesaja* 51:2).
 
+## Auf Griechisch
+
+*SSAR-ra* — betont wird *SSAR*.
+
+Das Griechische schreibt (*Sarra* / Σάρρα), mit zwei *r*, wo das Hebräische nur eines schreibt. Das *h* am Ende, das man nicht hörte, wird nicht mehr geschrieben.
+
+Weil der Name auf *a* endet, wird er wie ein griechischer Name gebeugt: *Sarras* bedeutet „von Sāřāh“ (*Römer* 4:19). Im Hebräischen bedeutet er „Fürstin“. Im Griechischen hört man das nicht mehr.
+
 ## Siehe auch
 
 Was sie war: [[Sarai|Sāřay]].
@@ -45,7 +53,9 @@ Das Haus: [[ʾAvřāhām]], ihr **ʾīsh**, [[Yitsḥāq]], ihr Sohn, [[Hāgāř
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort שָׂרָה: „*Fürstin*“.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, S. 295: *Sāřay* und *Sāřāh* und die alte weibliche Wortendung.
 - [*Encyclopaedia Judaica*, „Sarah“](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sarah): die vorgeschlagenen Bedeutungen des Namens und der förmliche Kauf des Grabes.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 4-mal.
 
 ## Source
 
 8283 · שָׂרָה
+G4564 · Σάρρα

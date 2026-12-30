@@ -45,6 +45,14 @@ Ahí aprendemos algo sobre la **řūaḥ**. ==Es de alguien, viene de él, y sin
 
 No ha muerto, lo vieron subir. Entonces se le espera. Las últimas palabras de los **nəvīʾīm** anuncian su venida «*antes de que venga el día de **YHWH***» (*Malaquías* 3:23 (4:5)). Él volverá el **lév** de los padres hacia sus hijos, y el **lév** de los hijos hacia sus padres.
 
+## En griego
+
+*e-LI-as* — el acento va en *LI*.
+
+El Nuevo Testamento lo llama (*Ēlias* / Ἠλίας). El comienzo del nombre se reconoce. El final ha cambiado: *-iyyāhū* se ha vuelto *-ias*, una terminación que el griego puede declinar. Se lee *Ēlias*, *Ēlian*, *Ēliou*, según el lugar del nombre en la frase.
+
+El hebreo terminaba con la forma corta de **YHWH**. En griego ya no se la oye.
+
 ## Ver también
 
 **řūaḥ**, lo que pasa de él a [[ʾElishaʿ|ʾĔlīshāʿ]]. **ʾÉl** y **YHWH**, que están en su nombre. **nāvīʾ**, lo que él es. El [[Yařdén]], que abre con su manto. [[Yeriḥo|Yəřīḥō]], desde donde lo miran irse.
@@ -53,7 +61,9 @@ No ha muerto, lo vieron subir. Entonces se le espera. Las últimas palabras de l
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008, leído para todos los versículos citados: *1 Reyes* 17 a 19, *2 Reyes* 2, *Malaquías* 3 y *Deuteronomio* 21:17.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֵלִיָּה, para el sentido del nombre.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 29 veces.
 
 ## Source
 
 452 · אֵלִיָּהוּ
+G2243 · Ἠλίας

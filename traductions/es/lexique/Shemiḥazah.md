@@ -48,4 +48,6 @@ Quién pronuncia sobre él: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], po
 
 — · שמיחזה
 
+Langue : araméen
+
 El nombre es arameo. Se lee en los fragmentos de Qumrán, sin vocales (4Q203). No aparece en ningún libro del texto hebreo: no tiene, pues, número.

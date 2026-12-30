@@ -40,6 +40,14 @@ Todo lo que tiene le es quitado: los rebaños, los servidores, los hijos, y lueg
 
 La Septuaginta añade al final del libro una nota. Dice que primero se llamaba [[Yovav|Iōbab]], que descendía de [[ʿÉsāw]], y que fue rey en [[ʾĔdōm]]. El hebreo no la lleva.
 
+## En griego
+
+*i-OB* — el acento va en *OB*.
+
+*Santiago* 5:11 lo llama (*Iōb* / Ἰώβ). El nombre se ha acortado: *iyy* ya no es más que una *i*. La *v* del final se ha vuelto *b*, y el griego no ha añadido nada después.
+
+Nuestro «Job» viene de esta forma. En ella ya no se ven las cuatro letras que el hebreo comparte con *ʾōyév*, «el enemigo».
+
 ## Ver también
 
 Su país: [[ʿOuts|ʿŪts]].
@@ -54,7 +62,9 @@ Lo que toca su libro: **ha-sātān**, la **yiřʾāh**, la **tsədāqāh**.
 - [*Encyclopaedia Judaica*, en la entrada «Job»](https://encyclopedia.com/philosophy-and-religion/bible/old-testament/job): las dos etimologías, y las tablillas donde está escrito el nombre.
 - ==La Septuaginta==, la traducción griega antigua: la nota que sigue a [Job 42:17](https://ebible.org/grcbrent/JOB42.htm).
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אִיּוֹב: el sentido del nombre se da allí por desconocido.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 347 · אִיּוֹב
+G2492 · Ἰώβ

@@ -54,3 +54,6 @@ El buey no ha leído a los estudiosos. ==Sabe de quién es, y quién le da de co
 ## Source
 
 7069 · קָנָה
+
+Nature : verbe
+Thème : métiers et commerce

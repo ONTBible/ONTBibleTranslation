@@ -28,6 +28,14 @@ Die Szene spielt im Tempel von [[Yerushalayim|Yəřūshālayim]]. Ein Paar kommt
 
 [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] ist ein Stamm des Nordens. Nach dem Fall von [[Shomron|Shoməřōn]] zeigt die *Chronik* noch einige Männer von [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], die „*sich beugten und kamen nach* [[Yerushalayim|Yəřūshālayim]]“ (*2. Chronik* 30:11). Jahrhunderte später weiß eine Familie aus diesem Haus noch immer, zu welchem Stamm sie gehört, und ihre Tochter ist in [[Yerushalayim|Yəřūshālayim]].
 
+## Auf Griechisch
+
+*fa-nu-ÄL* — betont wird *ÄL*.
+
+*Lukas* nennt ihn (*Fanouēl* / Φανουήλ). Das *p* ist zu *f* geworden, und der erste Vokal, im Hebräischen ganz kurz, zu einem vollen *a*. Das Alef wird nicht geschrieben: *ou*, gesprochen wie ein langes *u*, und *ē* folgen direkt aufeinander.
+
+Das Griechische hängt am Ende nichts an. Das „Gesicht von **ʾÉl**“ hört man nicht mehr. „Phanuël“ in manchen deutschen Bibeln kommt daher.
+
 ## Siehe auch
 
 Die Tochter: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]].
@@ -53,5 +61,6 @@ Zwei weitere Personen tragen ihn.
 ## Source
 
 — · פְּנוּאֵל
+G5323 · Φανουήλ
 
 Dieser Mann ist uns nur aus dem Griechischen von *Lukas* 2:36 bekannt, Φανουήλ. Der hebräische Name ist der des Ortes in *Genesis* 32, wo [[Peniʾel|Pənīʾél]] erklärt wird.

@@ -47,3 +47,6 @@
 ## Source
 
 5930 a · עֹלָה
+
+Nature : mot
+Thème : Temple et offrande

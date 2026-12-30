@@ -33,6 +33,14 @@ Dann wendet er sich [[Miryam-mère-de-Yeshuaʿ|Miřyām]] zu. Wegen dieses Kinde
 
 Die Erzählung spricht nicht mehr von ihm. Oft stellt man ihn sich sehr alt vor, weil er davon spricht, zu gehen. Der Text sagt es nicht. Christen singen sein Gebet noch heute.
 
+## Auf Griechisch
+
+*ssü-mé-ON* — betont wird *ON*.
+
+In (*Sumeōn* / Συμεών) ist das *sh* des Hebräischen zu einem *s* geworden, denn das Griechische hat diesen Laut nicht. Das *ʿ*, bei dem die Kehle eng wird, ist verschwunden, aber an dieser Stelle liest man ein *e*: Der Name hat drei Silben, wo das Hebräische zwei hat.
+
+Er nimmt keine Endung an. Unser „Simeon“ kommt von dieser Form, und unser „Simon“ von der anderen.
+
 ## Siehe auch
 
 Das Kind: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Die Eltern: [[Miryam-mère-de-Yeshuaʿ|Miřyām]] und [[Yosef-epoux-de-Miryam|Yōséf]]. Die zur selben Stunde dazukommt und vierundachtzig Jahre alt ist oder älter: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]].
@@ -63,5 +71,6 @@ Dreizehn weitere Personen tragen ihn, [[Kefaʾ|Kéfāʾ]] nicht mitgezählt, der
 ## Source
 
 — · שִׁמְעוֹן
+G4826 · Συμεών
 
 Diesen Mann kennen wir nur aus dem Griechischen von *Lukas*, Συμεών. Das Hebräische, das hier steht, ist der Name, der dahintersteht.

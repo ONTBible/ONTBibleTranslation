@@ -59,3 +59,6 @@ La primera vez, la palabra la dice un hombre que huye. [[Lot|Lōt]] acaba de sal
 ## Source
 
 2617 a · חֶסֶד
+
+Nature : mot
+Thème : pensée et désir

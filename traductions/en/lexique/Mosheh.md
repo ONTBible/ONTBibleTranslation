@@ -43,6 +43,14 @@ He dies in the land of [[Mōʾāv]], at a hundred and twenty, his eyes still cle
 
 “*No **nāvīʾ** like Moshèh has risen again in [[Yisraʾel|Yisřāʾél]], one whom **YHWH** knew face to face*” (34:10).
 
+## In Greek
+
+*moh-ü-SEHS* — the stress is on *SEHS*.
+
+The New Testament calls him (*Mōusēs* / Μωϋσῆς). Greek does not have the sound *sh*: it puts an *s*. A *u*, which the Hebrew does not write, has slipped in after the *ō*.
+
+The name takes an ending in *-ēs*, which changes with the sentence: *Mōuseōs*, “of Moshèh”, *Mōusei*, “to Moshèh”. With it, you no longer hear the verb *māshāh*, “to pull out of the water”.
+
 ## See also
 
 **nāvīʾ**, what he is. **kāvōd**, what he asks to see. **ʿānāw**, what is said of him. [[Sinai|Sīnay]], which he climbs. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], who will bring the people in, in his place.
@@ -52,7 +60,9 @@ He dies in the land of [[Mōʾāv]], at a hundred and twenty, his eyes still cle
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008, read for all the verses quoted. His name appears in it seven hundred and sixty-six times, and the verb *māshāh* only three times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מֹשֶׁה, for the Egyptian origin, which they call probable.
 - ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, under משׁה, for “to draw out of the water”.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 80 times.
 
 ## Source
 
 4872 · מֹשֶׁה
+G3475 · Μωϋσῆς

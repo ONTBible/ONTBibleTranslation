@@ -38,6 +38,12 @@
 
 אנשי החוף היו סוחרים גדולים. בסוף קיבל השם את המשמעות =="סוחר"==. כשכתוב ב*צפניה* 1:11 "*נִדְמָה כָּל־עַם כְּנַעַן*", מדובר בסוחרי [[Yerushalayim|ירושלים]].
 
+## ביוונית
+
+הוגים *kha-NA-an*, וההטעמה על *NA*.
+
+הברית החדשה קוראת לארץ (*Khanaan* / Χανάαν), ב*גבורות הנביאים* (7:11 ו־13:19). ה־*k* של (*Kənaʿan* / כְּנַעַן) נעשתה *kh*, והתנועה הקצרה מאוד שאחריה נעשתה *a*. לאות ע, *ʿ*, אין אות ביוונית: היא נופלת, ושתי תנועות *a* נוגעות זו בזו. לשם אין סיומת יוונית.
+
 ## ראו גם
 
 הבית: אביו [[Ḥām|חם]], סבו [[Noaḥ|נח]], דודיו [[Shem-fils-de-Noaḥ|שם]] ו[[Yafet|יפת]].
@@ -50,7 +56,9 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך כְּנַעַן, למקור השם המוטל בספק ולצורות *Kinaḫna* ו־*Kinaḫḫi*.
 - הערך [*Encyclopaedia Judaica*, "Canaan, Land of"](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/canaan-land), למכתבי אל־עמארנה, לארגמן ולמשמעות "סוחר".
 - [ג'ון סקינר, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, עמודים 184 עד 201, לדברים שב*בראשית* 9:25 ול"ארץ הנמוכה".
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 2.
 
 ## Source
 
 3667 a · כְּנָעַן
+G5477 · Χανάαν

@@ -82,3 +82,6 @@ davaq · daveq · davequ · davqah · davaqti · we-davaq · wa-yidbaq · yidbaq
 ## Source
 
 1692 · דָּבַק
+
+Nature : verbe
+Thème : mouvement et geste

@@ -28,6 +28,6 @@ Der Sohn: [[Sopatros|Sōpatros]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4450 · Πύρρος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Πύρρος.

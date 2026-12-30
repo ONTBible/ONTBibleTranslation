@@ -83,4 +83,7 @@ shed · shedim · la-shedim · Shed
 
 7700 · שֵׁד
 
+Nature : mot
+Thème : Temple et offrande
+
 希伯来文本只用复数，用了两次，形式是 *la-shédīm*。单数 שֵׁד 是词典里的形式，没有哪一节这样写过。

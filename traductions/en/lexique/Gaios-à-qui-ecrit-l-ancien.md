@@ -33,6 +33,6 @@ Three other people bear it.
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G1050 · Γάϊος
 
 This name comes to us only from the Greek of the New Testament: Γάϊος.

@@ -56,3 +56,6 @@ Flügel, Zipfel, Ecke: jedes Mal ==das, was sich bis zum Rand hin ausbreitet==.
 ## Source
 
 3671 · כָּנָף
+
+Nature : mot
+Thème : corps

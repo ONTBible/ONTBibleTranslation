@@ -23,6 +23,12 @@ Man verhaftet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in einem Garten. Man fesselt ih
 
 Später werden zwei Jünger von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ebenfalls verhaftet. Ḥānān sitzt an der Spitze, mit seiner Familie. Man fragt sie, in wessen Namen sie einen Mann geheilt haben (*Apostelgeschichte* 4:6-7).
 
+## Auf Griechisch
+
+*HAN-nass* — betont wird *HAN*.
+
+Das Neue Testament nennt ihn (*Hannas* / Ἅννας). Das Griechische hat das *ḥ* des Hebräischen nicht: Es behält nur einen Hauch, *h*, am Anfang. Man findet auch *Annas*, ohne diesen Hauch. Das *n* in der Mitte ist verdoppelt. Das am Ende ist nicht mehr da: Der Name endet auf *-as*, und dieses Ende wird gebeugt. *Johannes* 18:13 schreibt *Hannan*, *Johannes* 18:24 *Hannas*.
+
 ## Derselbe Name
 
 Neun weitere Personen tragen ihn.
@@ -46,5 +52,6 @@ Neun weitere Personen tragen ihn.
 ## Source
 
 — · חָנָן
+G452 · Ἅννας
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἄννας. Das Hebräische, das hier steht, ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

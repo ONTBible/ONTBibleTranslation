@@ -22,6 +22,14 @@ Das erste Mal ist es eine Entfernung: [[ʾAvřām]] verfolgt die Könige bis nac
 
 Später wird sie das Haupt eines Königreichs. „*Das Haupt von [[ʾĂřām]] ist Dammèsèq*“ (*Jesaja* 7:8). Ihre Könige führen Krieg gegen [[Yisraʾel|Yisřāʾél]], dann schließen sie Verträge mit ihm, und man sieht sogar einen Markt von [[Yisraʾel|Yisřāʾél]] in ihren Straßen (*1. Könige* 20:34).
 
+## Auf Griechisch
+
+*da-ma-SSKOSS* — betont wird *SSKOSS*.
+
+Das Neue Testament nennt die Stadt (*Damaskos* / Δαμασκός). Aus dem *mm* von (*Dammèsèq* / דַּמֶּשֶׂק) wird ein einziges *m*. Das *q* wird zu *k* und rückt direkt an das *s*. Das *-os* am Schluss ist griechisch.
+
+Ein Bewohner der Stadt ist ein (*Damaskēnos* / Δαμασκηνός), in *2. Korinther* 11:32. Unser „Damaskus“ kommt vom griechischen Namen.
+
 ## Siehe auch
 
 Der Name, den man mit ihr verbindet: [[ʾĔlīʿèzèř]].
@@ -33,6 +41,7 @@ Bis wohin man geht: [[Ḥōvāh]], nördlich von ihr.
 - ==Der hebräische Text== des Codex Leningradensis, ausgezählt: Der Name steht dort fünfundvierzigmal, davon zweimal in der *Genesis*.
 - [*Encyclopaedia Judaica*, „Damascus“](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/damascus): die dunkle Herkunft des Namens, die Oase und die Liste von Thutmosis III.
 - [UNESCO, „Ancienne ville de Damas“](https://web.archive.org/web/2022/https://whc.unesco.org/en/list/20/): eine Stadt, gegründet im dritten Jahrtausend vor unserer Zeitrechnung, eine der ältesten des Nahen Ostens.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 16-mal.
 
 ## Formes
 
@@ -41,3 +50,4 @@ Dammāsèq
 ## Source
 
 1834 · דַּמָּשֶׂק
+G1154 · Δαμασκός

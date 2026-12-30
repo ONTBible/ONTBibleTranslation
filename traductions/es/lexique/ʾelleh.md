@@ -51,3 +51,6 @@ En singular, el hebreo distingue como nosotros: *zèh*, este, y *zoʾth*, esta. 
 ## Source
 
 428 · אֵלֶּה
+
+Nature : mot
+Thème : petits mots

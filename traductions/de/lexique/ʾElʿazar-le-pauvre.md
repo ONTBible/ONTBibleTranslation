@@ -26,6 +26,12 @@ Aus dem **Shəʾōl** — das Griechische sagt *hadēs*, das Wort, mit dem die S
 
 ==Von allen Figuren, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in seinen Gleichnissen erfindet, trägt nur er einen Namen.== Auch [[ʾAvraham|ʾAvřāhām]] wird genannt, aber ihn kannten die Zuhörer schon. Der Reiche hat keinen: Der Text nennt ihn nur *plousios*, den Reichen. Der Arme hat seinen, und es ist dieser — ==**ʾÉl** hat geholfen==. Er sagt in der ganzen Erzählung kein Wort. Die Erzählung kommentiert seinen Namen nicht: Sie gibt ihn, und sie gibt ihn nur ihm.
 
+## Auf Griechisch
+
+*LA-sa-ross* — betont wird *LA*.
+
+*Lukas* nennt ihn (*Lazaros* / Λάζαρος). Der Anfang des Namens, *ʾÈ-*, ist nicht mehr da. Das *ʿ* auch nicht: Das Griechische hat keinen Buchstaben dafür. Das Ende *-os* ist griechisch, und es ändert sich je nach Satz: *Lazaros* liegt am Tor, aber der Reiche sieht *Lazaron* von fern (*Lukas* 16:20 und 16:23).
+
 ## Siehe auch
 
 Derselbe **shém**: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, Sohn von ʾAhăřon]], der **kohén**; [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř von Béth-ʿAnyāh]], den [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus dem Grab ruft — ein anderer als er, und keine Figur aus einer Erzählung; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, der Exorzist]].
@@ -55,5 +61,6 @@ Neun weitere Personen tragen ihn.
 ## Source
 
 — · אֶלְעָזָר
+G2976 · Λάζαρος
 
 Der Name kommt zu uns nur aus dem Griechischen von *Lukas*, Λάζαρος. Das Hebräische des Namens ist das des Sohnes von ʾAhăřon, 499.

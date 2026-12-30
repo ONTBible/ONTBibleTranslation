@@ -56,3 +56,6 @@ Das Rind hat die Gelehrten nicht gelesen. ==Es weiß, wem es gehört und wer es 
 ## Source
 
 7069 · קָנָה
+
+Nature : verbe
+Thème : métiers et commerce

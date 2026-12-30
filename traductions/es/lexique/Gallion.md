@@ -13,7 +13,7 @@
 
 ## Un juicio que no tiene lugar
 
-Galliōn gobierna [[Akhaia]], el mediodía de Grecia, en nombre de [[Rome|Rōmē]]. En [[Korinthos]], unos [[Yehudah|Yəhūdīm]] llevan a [[Shaʾul-de-Tarsos|Shāʾūl]] ante su tribunal. Dicen que empuja a la gente a servir a **ʾĔlohīm** de una manera contraria a la *tōřāh* (*Hechos de los Apóstoles* 18:12-13).
+Galliōn gobierna [[Akhaia]], el mediodía de Grecia, en nombre de [[Rome|Rōmē]]. En [[Korinthos]], unos [[Ioudaioi|Yəhūdīm]] llevan a [[Shaʾul-de-Tarsos|Shāʾūl]] ante su tribunal. Dicen que empuja a la gente a servir a **ʾĔlohīm** de una manera contraria a la *tōřāh* (*Hechos de los Apóstoles* 18:12-13).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] va a abrir la boca, pero Galliōn habla antes que él. Si se tratara de un crimen, escucharía. Pero son disputas de palabras, de nombres, y de la *tōřāh* de ustedes: «*Yo no quiero ser juez de eso*» (*Hechos de los Apóstoles* 18:15). Y los echa.
 
@@ -28,6 +28,6 @@ Entonces todos agarran a [[Sostenes|Sōsthenēs]], el jefe de la sinagoga, y lo 
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G1058 · Γαλλίων
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Γαλλίων.

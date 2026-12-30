@@ -34,6 +34,14 @@ Al *Génesis* le gusta decir de quién es hijo cada uno. De él, nada: ni padre,
 
 Este vacío ha hecho soñar. Unos Targumes dicen que era [[Shem-fils-de-Noaḥ|Shém]], el hijo de [[Noaḥ]]. La carta a los Hebreos (7:3) se detiene en este silencio. ==La ONT deja el vacío abierto.==
 
+## En griego
+
+*mel-khi-SE-dek* — el acento va en *SE*.
+
+La carta a los Hebreos lo llama (*Melkhisedek* / Μελχισέδεκ). Las dos palabras de (*Malkī-Tsèdèq* / מַלְכִּי־צֶדֶק) se han hecho una sola. La *ts* se ha vuelto *s*, la *q* se ha vuelto *k*, y la *k* de *malkī* se ha vuelto *kh*.
+
+El griego ya no deja oír ni «rey» ni **tsèdèq**. Por eso la carta traduce el nombre para sus lectores (*Hebreos* 7:2).
+
 ## Ver también
 
 Lo que lleva: **ʾÉl ʿÈlyōn**, **kohén**, **tsèdèq**.
@@ -49,9 +57,11 @@ Su ciudad: [[Shālém]].
 - [La Septuaginta, *Génesis*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), la antigua traducción griega, en el versículo 14:20: «*Abram le dio el diezmo*». [*El Apócrifo del Génesis*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rollo arameo de Qumrán, traducción inglesa de John C. Reeves, columna 22, dice lo mismo.
 - [Flavio Josefo, *Antigüedades judías*, I, 10](https://www.gutenberg.org/ebooks/2848), traducción inglesa de William Whiston: «*el rey justo*».
 - [*Encyclopaedia Judaica*, «Melchizedek»](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/melchizedek): la disputa sobre el diezmo, y las tradiciones sobre su origen.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 8 veces.
 
 ## Source
 
 4442 · מַלְכִּי־צֶדֶק
+G3198 · Μελχισέδεκ
 
 El nombre se escribe en dos palabras, pero los diccionarios lo cuentan como un solo nombre, con un solo número (*Génesis* 14:18).

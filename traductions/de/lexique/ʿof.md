@@ -50,3 +50,6 @@ Viel später sieht [[Yirmeyahu|Yiřməyāhū]] sein verwüstetes Land. Es kommt 
 ## Source
 
 5775 · עוֹף
+
+Nature : mot
+Thème : bêtes et plantes

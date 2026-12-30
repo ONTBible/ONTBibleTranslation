@@ -65,3 +65,5 @@ The statue said, where the king was not: ==here, it is he who reigns==. So you c
 ## Source
 
 430 · אֱלֹהִים
+
+Nature : mot

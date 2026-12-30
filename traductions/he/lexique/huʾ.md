@@ -70,3 +70,6 @@ huʾ · we-huʾ · hiʾ · ha-huʾ · ha-hiʾ
 ## Source
 
 1931 · הוּא
+
+Nature : mot
+Thème : petits mots

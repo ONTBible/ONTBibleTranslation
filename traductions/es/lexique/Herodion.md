@@ -25,6 +25,6 @@ La palabra griega puede designar a alguien de la familia. Puede designar tambié
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2267 · Ἡρῳδίων
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἡρωδίων.

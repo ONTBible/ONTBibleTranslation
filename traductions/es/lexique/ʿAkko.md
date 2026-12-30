@@ -19,6 +19,14 @@ El texto hebreo solo la nombra una vez, para decir un fracaso. El país se ha re
 
 Más tarde, unos reyes griegos le dan otro nombre, *Ptolemais*. Con ese nombre figura cuando [[Shaʾul-de-Tarsos|Shāʾūl]] pasa allí un día en casa de unos hermanos, camino de [[Yerushalayim|Yəřūshālayim]] (*Hechos de los Apóstoles* 21:7).
 
+## En griego
+
+*pto-le-ma-IS* — el acento va en *IS*.
+
+El Nuevo Testamento no transcribe este nombre. Usa el que unos reyes griegos dieron a la ciudad: (*Ptolemais* / Πτολεμαΐς). Se lee en él el nombre de Ptolomeo.
+
+En *Hechos de los Apóstoles* 21:7, los viajeros llegan de Tiro por mar y pasan allí un día. No ha quedado ningún sonido del nombre hebreo.
+
 ## Ver también
 
 La tribu de esta costa: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Los otros puertos, al septentrión: [[Tsor|Tsoř]] y [[Tsidon|Tsīdon]].
@@ -34,3 +42,4 @@ La tribu de esta costa: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Los otros puer
 ## Source
 
 5910 · עַכּוֹ
+G4424 · Πτολεμαΐς

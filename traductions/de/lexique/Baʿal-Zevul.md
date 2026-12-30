@@ -42,6 +42,6 @@ Der Titel allein: [[Baʿal]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G954 · Βεελζεβούλ
 
 Der Name ist uns nur aus dem Griechisch der *Bəsōřōth* bekannt, Βεελζεβούλ. Das Hebräische hat zwar *zəvul*, „Wohnung“, aber nie den zusammengesetzten Namen: Die hebräische Form ist die Lesart, der die meisten folgen, nicht die einzige.

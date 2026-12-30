@@ -60,3 +60,6 @@ At the edge of the sea, the people are afraid and say it bluntly: “*leave us a
 ## Source
 
 5647 · עָבַד
+
+Nature : verbe
+Thème : métiers et commerce

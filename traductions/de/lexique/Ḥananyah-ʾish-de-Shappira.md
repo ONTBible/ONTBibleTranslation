@@ -30,6 +30,14 @@ Drei Stunden später kommt seine Frau, ohne zu wissen, was geschehen ist, und sa
 
 [[Kefaʾ|Kéfāʾ]] spricht kein Urteil über ihn: Er stellt ihm zwei Fragen, und Ḥănanyāh fällt um. ==Der Text sagt nicht, wer ihn geschlagen hat==, und er gibt keinen Kommentar dazu.
 
+## Auf Griechisch
+
+*ha-na-NI-ass* — betont wird *NI*.
+
+In (*Hananias* / Ἁνανίας) steht der Hauch am Anfang für das *ḥ*, das das Griechische nicht hat. Das Ende *-yāh* ist zu *-ias* geworden, und es wird gebeugt. Man liest *Hananias* in der Erzählung und *Hanania*, wenn man zu ihm spricht (*Apostelgeschichte* 5:1 und 5:3).
+
+Das Hebräische endet auf *Yāh*. Im Griechischen hört man das nicht mehr.
+
 ## Siehe auch
 
 Derselbe **shém**, von anderen getragen: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, Sohn von ʿAzzūř]], der **nāvīʾ** aus [[Givʿōn]], der das Joch zerbricht; [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, Gefährte von Dāniyyéʾl]], in [[Bāvèl]] in [[Ḥananyah-compagnon-de-Daniyyeʾl|Shadřakh]] umbenannt. ==Das Griechische hat den Namen bewahrt: Es ist derselbe.==
@@ -67,5 +75,6 @@ Fünfzehn weitere Personen tragen ihn.
 ## Source
 
 — · חֲנַנְיָה
+G367 · Ἁνανίας
 
 Er kommt in keinem hebräischen Vers vor; wir kennen ihn nur aus dem Griechischen, Ἁνανίας. Der hebräische Name hat die Nummer 2608 a, die Ḥănanyāh, Sohn von ʿAzzūř, gegeben ist.

@@ -18,7 +18,7 @@ Tres días después de llegar al país, sube a [[Yerushalayim|Yəřūshālayim]]
 
 ## «Irás ante el emperador»
 
-El juicio se abre al día siguiente de su regreso. Las acusaciones son graves, y ninguna está probada. Fēstos quiere entonces agradar a los [[Yehudah|Yəhūdīm]]. Pregunta a [[Shaʾul-de-Tarsos|Shāʾūl]]: «*¿Quieres subir a [[Yerushalayim|Yəřūshālayim]] y ser juzgado allí de esto delante de mí?*» (*Hechos de los Apóstoles* 25:9).
+El juicio se abre al día siguiente de su regreso. Las acusaciones son graves, y ninguna está probada. Fēstos quiere entonces agradar a los [[Ioudaioi|Yəhūdīm]]. Pregunta a [[Shaʾul-de-Tarsos|Shāʾūl]]: «*¿Quieres subir a [[Yerushalayim|Yəřūshālayim]] y ser juzgado allí de esto delante de mí?*» (*Hechos de los Apóstoles* 25:9).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] comprende el peligro. Es ciudadano romano, y se sirve de su derecho: apela al emperador. Fēstos habla con sus consejeros, y luego responde: «*Al emperador has apelado, ante el emperador irás*» (*Hechos de los Apóstoles* 25:12).
 
@@ -41,6 +41,7 @@ La sesión termina. Todos están de acuerdo: ese hombre no merece ni la muerte n
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5347 · Φῆστος
+G4201 · Πόρκιος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Φῆστος.

@@ -132,4 +132,7 @@ Die ONT zählt das Lehren deshalb zu den fünf Aufgaben, die sie beim **nāvīʾ
 
 4175 + 4176 · מוֹרֶה
 
+Nature : mot
+Thème : parole
+
 Die Wörterbücher geben diesem Wort zwei Nummern. 4176: der Ort (*Genesis* 12:6; *Deuteronomium* 11:30; *Richter* 7:1). 4175: das gewöhnliche Wort (*Joel* 2:23, zweimal; *Psalmen* 84:7 (84:6)). Diese Seite führt beide zusammen, weil ==der Ort den Namen der Sache trägt==.

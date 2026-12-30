@@ -25,6 +25,6 @@ Primero había salido una carta de [[Korinthos]]: [[Shaʾul-de-Tarsos|Shāʾūl]
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5415 · Φορτουνᾶτος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Φορτουνᾶτος.

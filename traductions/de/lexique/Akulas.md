@@ -13,7 +13,7 @@
 
 ## Aus Rōmē vertrieben
 
-Akulas ist ein Yəhūdī, geboren im [[Pontos]], am Schwarzen Meer. Er lebt in [[Rome|Rōmē]] mit [[Priskilla]], seiner **ʾishshāh**. Der Kaiser [[Klaudios]] befiehlt allen [[Yehudah|Yəhūdīm]], die Stadt zu verlassen. Sie brechen auf und kommen nach [[Korinthos]] (*Apostelgeschichte* 18:2).
+Akulas ist ein Yəhūdī, geboren im [[Pontos]], am Schwarzen Meer. Er lebt in [[Rome|Rōmē]] mit [[Priskilla]], seiner **ʾishshāh**. Der Kaiser [[Klaudios]] befiehlt allen [[Ioudaioi|Yəhūdīm]], die Stadt zu verlassen. Sie brechen auf und kommen nach [[Korinthos]] (*Apostelgeschichte* 18:2).
 
 ## Dasselbe Handwerk wie Shāʾūl
 
@@ -38,6 +38,6 @@ Die **ʾishshāh**: [[Priskilla]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G207 · Ἀκύλας
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀκύλας.

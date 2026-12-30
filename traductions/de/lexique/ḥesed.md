@@ -59,3 +59,6 @@ Zum ersten Mal spricht das Wort ein Mann auf der Flucht. [[Lot|Lōt]] verlässt 
 ## Source
 
 2617 a · חֶסֶד
+
+Nature : mot
+Thème : pensée et désir

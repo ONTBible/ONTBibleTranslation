@@ -35,4 +35,6 @@ Der Bruder: [[ʾOhyah]].
 
 — · ההיה
 
+Langue : araméen
+
 Das ist die Schreibweise von Qumran, die auch im Eintrag zu Hahyah steht: *Ahyah* ist die Form der Manichäer, in einer anderen Schrift. Der Name kommt in keinem Buch des hebräischen Textes vor: Er hat keine Nummer.

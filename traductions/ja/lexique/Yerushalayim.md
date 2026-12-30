@@ -44,6 +44,16 @@
 
 ʾIggəřōthは、この町を二重のものとして語ります。今ある町ではない「上のYəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）」です（ガラテヤ書 4:25-26）。そして*Maḥăzéh Yōḥānān*（マʿハ˘ゼー・ヨーʿハーナーン）は、町が**shāmayim**（シャーマイィㇺ）から、**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）のもとから==下って来る==のを見せます（ヨハネの黙示録 21:2）。そこへ上って行く人はいません。町のほうが来るのです。
 
+## ギリシア語で
+
+*i-e-ru-sa-LEM* — *LEM*を強く発音します。
+
+*hi-e-ro-SO-lü-ma* — *SO*を強く発音します。
+
+新約聖書には二つの形があります。(*Ierousalēm* / Ἰερουσαλήμ)には語尾がありません。*ルカ福音書* 10:30がそうです。(*Hierosoluma* / Ἱεροσόλυμα)は、ヘブライ語にはない*h*で始まり、文の中の働きによって終わりの形が変わります。*マタイ福音書* 4:25では*Hierosolumōn*です。町の人々は(*Hierosolumitai* / Ἱεροσολυμῖται)です。
+
+どの形でも、*sh*は*s*になりました。終わりの*-ayim*は、二つの形のどちらにも残っていません。
+
 ## あわせて読む
 
 その名と高み：[[Tsiyyōn]]（ツィッヨーン）、[[Mořiyyāh]]（モリッヤー）、[[Shālém]]（シャーレ゚ーㇺ）。
@@ -59,6 +69,7 @@ Bəsōřōthで、そのまわりにある所：[[Beit-Anyah|Béth-ʿAnyāh]]（
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名はヘブライ語で643回現れ、*Tōřāh*（トーラー）には一度もなく、アラム語ではエズラ記とダニエル書に26回現れます。最初はヨシュア記 10:1です。
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/places/asia/israeli-political-geography/jerusalem)、「Jerusalem」の項：エジプトの呪いの文書。その表記はおそらく*rushalimum*と読みます。アマルナの手紙。そして最もありそうな意味、「Shalemの礎」。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יְרוּשָׁלַםִの項。語根も意味も疑わしいとし、並び立つ読み方を挙げ、*yod*が書かれている五つの節を書きとめています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は141回出てきます。
 
 ## Formes
 
@@ -67,3 +78,5 @@ Yeroushalayim · Yerushalaim
 ## Source
 
 3389 · יְרוּשָׁלַיִם
+G2419 · Ἰερουσαλήμ
+G2414 · Ἱεροσόλυμα

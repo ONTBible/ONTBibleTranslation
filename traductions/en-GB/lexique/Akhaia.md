@@ -37,4 +37,4 @@ Its city: [[Korinthos]]. Its people: [[Stefanas]], and [[Akhaikos]], who bears t
 
 ## Source
 
-— · Ἀχαΐα
+G882 · Ἀχαΐα

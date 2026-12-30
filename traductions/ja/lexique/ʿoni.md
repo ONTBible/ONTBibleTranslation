@@ -61,3 +61,6 @@
 ## Source
 
 6040 · עֳנִי
+
+Nature : mot
+Thème : taille et qualité

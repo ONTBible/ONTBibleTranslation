@@ -24,13 +24,13 @@ Almost the whole story takes place here.
 
 King [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] gives a feast of one hundred and eighty days for his nobles. Then he gives another, of seven days, for all the people of the citadel, in the garden. There are white and blue hangings, columns of marble, couches of gold and silver (*Esther* 1:4-6).
 
-[[Mordekhai|Mořdŏkhay]], a [[Yehudah|Yəhūdī]], lives there. [[ʾEster|ʾÈstéř]], his cousin, is taken to the palace (*Esther* 2:5-8).
+[[Mordekhai|Mořdŏkhay]], a [[Ioudaioi|Yəhūdī]], lives there. [[ʾEster|ʾÈstéř]], his cousin, is taken to the palace (*Esther* 2:5-8).
 
-One day, an order goes out from Shūshan: kill all the [[Yehudah|Yəhūdīm]] of the empire. “*The king and [[Haman|Hāmān]] sat down to drink, and the city of Shūshan was in turmoil*” (*Esther* 3:15).
+One day, an order goes out from Shūshan: kill all the [[Ioudaioi|Yəhūdīm]] of the empire. “*The king and [[Haman|Hāmān]] sat down to drink, and the city of Shūshan was in turmoil*” (*Esther* 3:15).
 
 In the end, [[Mordekhai|Mořdŏkhay]] comes out from the king's presence dressed in blue and white, with a great gold crown. “*And the city of Shūshan shouted for joy*” (*Esther* 8:15).
 
-On the day set for killing them, the [[Yehudah|Yəhūdīm]] fight, and they are the ones who win. In Shūshan, this lasts two days: they kill five hundred men, then three hundred (*Esther* 9:6, 15). That is why the feast falls one day later there than elsewhere (*Esther* 9:18-19).
+On the day set for killing them, the [[Ioudaioi|Yəhūdīm]] fight, and they are the ones who win. In Shūshan, this lasts two days: they kill five hundred men, then three hundred (*Esther* 9:6, 15). That is why the feast falls one day later there than elsewhere (*Esther* 9:18-19).
 
 ## Two other men
 

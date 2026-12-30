@@ -16,6 +16,12 @@
 
 *Matthew* gives [[Yosef-epoux-de-Miryam|Yōséf]] another father: [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] (*Matthew* 1:16). Many explanations have been proposed. Neither of the two books gives one.
 
+## In Greek
+
+*eh-LEE* — the stress is on *LEE*.
+
+*Luke* 3:23 writes it (*Ēli* / Ἠλί). The *ʿ* at the beginning has no letter in Greek, and nothing is left of it here. *Hēli* is also found, with a breath in its place. The two vowels and the *l* are those of the Hebrew, with no ending added.
+
 ## See also
 
 House: [[Mattat-pere-de-ʿEli|Mattāth]], the father.
@@ -35,5 +41,6 @@ One other person bears it.
 ## Source
 
 — · עֵלִי
+G2242 · Ἠλί
 
-The New Testament is in Greek and writes this name only in this way: Ἡλί. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

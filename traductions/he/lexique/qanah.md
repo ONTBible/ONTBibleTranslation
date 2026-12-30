@@ -54,3 +54,6 @@
 ## Source
 
 7069 · קָנָה
+
+Nature : verbe
+Thème : métiers et commerce

@@ -34,6 +34,14 @@ Die zweite geht vom Wort aus: ==Der Hebräer ist der, der von der anderen Seite 
 
 Man hat *ʿivřī* auch mit den *Ḫabiru* verbunden, von denen mehr als zweihundertfünfzig Texte aus dem Vorderen Orient sprechen. Das sind entwurzelte Menschen, die von einem Herrn abhängen und die man in mehreren Ländern antrifft: eine Lebenslage, kein Volk. Über die Verbindung mit den Hebräern streitet man seit mehr als einem Jahrhundert, und man kann nicht einfach sagen, dass es dieselben sind.
 
+## Auf Griechisch
+
+*É-bér* — betont wird *É*.
+
+*Lukas* 3:35 schreibt (*Eber* / Ἔβερ). Für das *ʿ* am Anfang gibt es im Griechischen keinen Buchstaben: Es fällt weg. Das *v* wird zu *b*, und am Ende kommt nichts hinzu.
+
+Im Hebräischen ist der Name auch ein Alltagswort, „die andere Seite“. Das Griechische behält den Klang, und diesen Sinn hört man nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Shelaḥ|Shèlaḥ]], sein Vater, [[ʾAřpakhshad]], sein Großvater; seine Söhne [[Peleg|Pèlèg]] und [[Yoqtān]].
@@ -54,9 +62,11 @@ Vier weitere Personen tragen ihn.
 - [==Die griechische Bibel der Septuaginta==, *Genesis* 14](https://www.ellopos.net/elpenor/physis/septuagint-genesis/14.asp?pg=2), Vers 13: Ἄβραμ τῷ περάτῃ.
 - [Flavius Josephus, *Jüdische Altertümer*, I, 6](https://www.gutenberg.org/ebooks/2848), englische Übersetzung von William Whiston: Nach Heber habe man die Juden zuerst „Hebräer“ genannt.
 - [„Ḫabiru“, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/habiru): Moshe Greenberg beschreibt dort diese Menschen, dann fasst der Artikel die Debatte über die Hebräer zusammen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 — · עֵבֶר
+G1443 · Ἔβερ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5677 gehört ihnen allen.

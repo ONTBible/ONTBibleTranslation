@@ -9,13 +9,21 @@
 
 ## El **Shém**
 
-(*Miřyām* / מִרְיָם | *Maria* / Μαρία). El texto griego escribe este nombre hebreo a la griega. No se sabe qué significa.
+(*Miřyām* / מִרְיָם | *Mariam* / Μαριάμ). El texto griego escribe este nombre hebreo a la griega. No se sabe qué significa.
 
 ## «Ella ha trabajado mucho por ustedes»
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] todavía no ha ido nunca a [[Rome|Rōmē]], pero conoce a gente allí. Saluda una por una a más de veinte personas. Miřyām es la cuarta, con una frase para ella: «*ella ha trabajado mucho por ustedes*» (*Romanos* 16:6).
 
 La palabra griega es la del trabajo que cansa. [[Shaʾul-de-Tarsos|Shāʾūl]] no dice qué hizo ella: la gente de [[Rome|Rōmē]] probablemente lo sabía. Varias mujeres llevan este nombre alrededor de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], entre ellas [[Miryam-mère-de-Yeshuaʿ|su madre]]. Nada permite decir que esta sea una de ellas.
+
+## En griego
+
+*ma-ri-AM* — el acento va en *AM*.
+
+En la edición que seguimos, [[Shaʾul-de-Tarsos|Shāʾūl]] la saluda con el nombre de (*Mariam* / Μαριάμ). La *i* de la primera sílaba se ha vuelto *a*, y la *m* final del hebreo se ha quedado.
+
+La otra forma del nombre, *Maria* (Μαρία), ha perdido esa *m*. De ella viene nuestro «María».
 
 ## El mismo nombre
 
@@ -38,5 +46,6 @@ Otras siete personas lo llevan.
 ## Source
 
 — · מִרְיָם
+G3137 · Μαριάμ
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Μαρία. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

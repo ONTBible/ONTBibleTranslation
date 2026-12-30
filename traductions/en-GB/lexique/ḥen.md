@@ -54,3 +54,6 @@ English “grace” can do this too: a dancer has it, and so does a kind host. I
 ## Source
 
 2580 · חֵן
+
+Nature : mot
+Thème : pensée et désir

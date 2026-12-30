@@ -50,6 +50,12 @@
 
 *Diabolos*，“控告的人”，是七十士译本拿来译 *ha-sātān*（哈-萨¯塔¯恩）的词。英语的 devil 从它来，中文圣经译作“魔鬼”。一路译下来，会上发问的那一位，就换了一张脸。读*约伯记*，要先认得他原来的那一张。
 
+## 在希腊文里
+
+*sa-ta-NAS*——重音在 *NAS*。
+
+希腊文没有翻译这个希伯来词，而是直接拿来用：（*Satanas* / Σατανᾶς）（萨塔纳斯）。希腊文给它加上 *-as*，于是这个词就像人名一样跟着句子变词尾。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）对他说话的时候，末尾的 *s* 不见了：*Satana*（*马太福音* 4:10）。
+
 ## 我们从哪里知道
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名词在其中出现 27 次，17 次带冠词；动词 *sātan* 出现六次。
@@ -58,7 +64,12 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 שָׂטָן 条：“对头”，以及各处用法的分类。
 - ==七十士译本==，据 MACULA 项目的希伯来文和希腊文对照：凡是对照给得出词的地方，都是 *diabolos*，一共十三次。这种对照是自动做的；看总数可以相信。
 - 和合本（新标点本）：[撒母耳记上 29:4](https://ebible.org/cmn-cu89s/1SA29.htm)和[列王纪上 11:14](https://ebible.org/cmn-cu89s/1KI11.htm)“敌人”，[民数记 22:22](https://ebible.org/cmn-cu89s/NUM22.htm)“敌挡”，[诗篇 109:6](https://ebible.org/cmn-cu89s/PSA109.htm)“对头”，[启示录 12:9](https://ebible.org/cmn-cu89s/REV12.htm)“名叫魔鬼，又叫撒但”。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 36 次。
 
 ## Source
 
 7854 · הַשָּׂטָן
+G4567 · Σατανᾶς
+
+Nature : mot
+Thème : justice et faute

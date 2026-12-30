@@ -23,6 +23,6 @@ His seven sons drive out evil **řūaḥ**, breaths that torment people. In [[Ef
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G4630 · Σκευᾶς
 
 This name comes to us only from the Greek of the New Testament: Σκευᾶς.

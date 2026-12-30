@@ -23,6 +23,14 @@
 
 ONTは、彼の名に「*送り出す*」を聞きとるのが好きです。この動詞は、この後いたるところに出てきます。**YHWH**は[[Mosheh|Moshèh]]（モシェ）を送り、それから**nəvīʾīm**（ネ˘ヴィーイーㇺ）を送ります。これは一つの読み方で、名の由来を証明するものではありません。
 
+## ギリシア語で
+
+*sa-LA* — *LA*を強く発音します。
+
+*ルカ福音書*は(*Sala* / Σαλά)と書きます。ギリシア語には*sh*も*ḥ*もありません。前者は*s*になり、後者は落ちて、名は母音で終わります。
+
+こうして短くなると、同じ一覧にある別の名と、つづりが同じになります。三節前で、*ルカ福音書*は[[Boʿaz]]（ボʿアㇲ゙）の父のことも*Sala*と呼んでいます（*ルカ福音書* 3:32）。
+
 ## あわせて読む
 
 家：父[[ʾAřpakhshad]]（アㇽパッㇵシャㇳ゙）、息子[[ʿÉvèř]]（ʿエーヴェㇽ）、さかのぼって[[Shem-fils-de-Noaḥ|Shém]]（シェーㇺ）。
@@ -34,7 +42,9 @@ ONTは、彼の名に「*送り出す*」を聞きとるのが好きです。こ
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は9回現れ、彼の年数もここで数えられています。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שָׁלַחの項とשֶׁלַחの項：送り出すこと、そして投げつける武器。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、232ページ：[[Metoushelaḥ|Məthūshèlaḥ]]（メ˘ス゚ーシェラ゚ʿㇵ）の終わりとのつながり、神の名だという仮説、ギリシア語訳が加えた人について。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 7974 · שֶׁלַח
+G4527 · Σαλά

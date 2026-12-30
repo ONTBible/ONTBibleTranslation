@@ -61,3 +61,6 @@ English has to choose. “Poor” is a misfortune, and “humble” is a virtue.
 ## Source
 
 6035 · עָנָו
+
+Nature : mot
+Thème : taille et qualité

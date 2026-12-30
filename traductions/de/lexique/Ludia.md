@@ -23,6 +23,6 @@ Sie und ihr Haus empfangen die **təvīlāh**, das Untertauchen. ==Dann zwingt s
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3070 · Λυδία
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Λυδία.

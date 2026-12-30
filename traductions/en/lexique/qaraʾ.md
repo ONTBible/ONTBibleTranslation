@@ -48,3 +48,6 @@ wa-yiqraʾ · wa-tiqraʾ · qaraʾ · wa-yiqraʾu · wa-yiqraʾ be-shem YHWH · 
 ## Source
 
 7121 · קָרָא
+
+Nature : verbe
+Thème : parole

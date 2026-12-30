@@ -53,3 +53,6 @@
 ## Source
 
 6098 · עֵצָה
+
+Nature : mot
+Thème : pensée et désir

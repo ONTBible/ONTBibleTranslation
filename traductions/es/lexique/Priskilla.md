@@ -5,7 +5,7 @@
 *PRI-skil-la* — el acento va en *PRI*.
 
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 
 ## El **Shém**
 
@@ -13,7 +13,7 @@
 
 ## Ella viene de Rōmē
 
-Priskilla es la **ʾishshāh** de [[Akulas]]. Una orden del emperador ha echado de [[Rome|Rōmē]] a todos los [[Yehudah|Yəhūdīm]], y la pareja se ha instalado en [[Korinthos]]. [[Shaʾul-de-Tarsos|Shāʾūl]] se aloja y trabaja con ellos: hacen tiendas (*Hechos de los Apóstoles* 18:2-3). Luego se marchan todos juntos. La pareja se detiene en [[Efesos]].
+Priskilla es la **ʾishshāh** de [[Akulas]]. Una orden del emperador ha echado de [[Rome|Rōmē]] a todos los [[Ioudaioi|Yəhūdīm]], y la pareja se ha instalado en [[Korinthos]]. [[Shaʾul-de-Tarsos|Shāʾūl]] se aloja y trabaja con ellos: hacen tiendas (*Hechos de los Apóstoles* 18:2-3). Luego se marchan todos juntos. La pareja se detiene en [[Efesos]].
 
 ## Enseña a un hombre sabio
 
@@ -38,6 +38,7 @@ Su **ʾīsh**: [[Akulas]].
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4252 · Πρίσκιλλα
+G4251 · Πρίσκα
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Πρίσκιλλα.

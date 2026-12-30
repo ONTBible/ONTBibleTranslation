@@ -29,6 +29,6 @@ Mainan（玛怡纳恩）是 [[Mattattah-fils-de-Natan|Mattattāh]]（玛特塔�
 
 ## Source
 
-— · *（没有希伯来古本为证）*
+G3104 · Μεννά
 
 这个名字只从新约的希腊文传到我们手里：Μαϊνάν。

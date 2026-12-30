@@ -23,7 +23,7 @@ A village in the hills of lower [[Gālīl]], north of [[Natsrat|Nātsəřath]]. 
 
 A wedding is being celebrated there. The mother of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is there, and so is he, with those close to him. ==The wine runs out== — an embarrassment for the house that is receiving the guests.
 
-There are six stone jars there, ==“for the purification of the [[Yehudah|Yəhūdīm]]”==. Stone, because stone ==does not take on impurity==, unlike clay: the water it holds can be used for purifying oneself. Excavations in the country have brought up many of these stone vessels, carved at the very time of the story. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “fill the jars with water”. They are filled to the brim. “Now draw some, and take it to the master of the meal.”
+There are six stone jars there, ==“for the purification of the [[Ioudaioi|Yəhūdīm]]”==. Stone, because stone ==does not take on impurity==, unlike clay: the water it holds can be used for purifying oneself. Excavations in the country have brought up many of these stone vessels, carved at the very time of the story. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “fill the jars with water”. They are filled to the brim. “Now draw some, and take it to the master of the meal.”
 
 This man tastes it, does not know where it comes from, and calls the bridegroom: ==“everyone serves the good wine first; you have kept the good one until now.”== *John* concludes: ==“this was the beginning of the signs”==, and [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] showed his **kāvōd** there (*John* 2:1-11).
 
@@ -45,6 +45,6 @@ Its region: [[Gālīl]]. Its neighbor: [[Natsrat|Nātsəřath]]. The town below:
 
 ## Source
 
-— · *(no ancient Hebrew text has this name)*
+G2580 · Κανά
 
 The village comes to us only from the Greek of *John*, Κανὰ τῆς Γαλιλαίας. The Hebrew text does name places called Qānāh, but they are other places.

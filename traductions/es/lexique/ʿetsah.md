@@ -55,3 +55,6 @@ Para hacer la guerra hacen falta las dos: ==saber qué hacer, y poder con ello==
 ## Source
 
 6098 · עֵצָה
+
+Nature : mot
+Thème : pensée et désir

@@ -24,6 +24,6 @@ Vier Bücher erzählen von diesem Schwerthieb, und nur *Johannes* nennt die beid
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3124 · Μάλχος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Μάλχος.

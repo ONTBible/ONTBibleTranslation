@@ -52,3 +52,6 @@ gizzah · gizzat · ha-gizzah · ba-gizzah
 ## Source
 
 1492 · גִּזָּה
+
+Nature : mot
+Thème : bêtes et plantes

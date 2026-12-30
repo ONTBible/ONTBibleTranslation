@@ -27,6 +27,7 @@ Genau an dieser Stelle der Erzählung wird [[Shaʾul-de-Tarsos|Shāʾūl]] zum e
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4588 · Σέργιος
+G3972 · Παῦλος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Σέργιος Παῦλος.

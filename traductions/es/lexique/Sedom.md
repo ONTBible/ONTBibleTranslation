@@ -33,6 +33,14 @@ Por la mañana, [[ʾAvraham|ʾAvřāhām]] mira de lejos. El humo sube de la tie
 
 ==Lo tenía todo, y no tendió nada.==
 
+## En griego
+
+*SO-do-ma* — el acento va en *SO*.
+
+El Nuevo Testamento la llama (*Sodoma* / Σόδομα). Las consonantes del hebreo están todas ahí: *s*, *d*, *m*. La primera vocal, muy breve en hebreo, se convirtió en una verdadera *o*.
+
+El griego añadió una *a* al final, y trata el nombre de esta única ciudad como un plural: *Sodomōn*, «de Sədom», *Sodomois*, «a Sədom».
+
 ## Ver también
 
 Las ciudades de la llanura: [[ʿAmorah|ʿĂmořāh]], [[ʾAdmah|ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]] y [[Belaʿ|Bèlaʿ]].
@@ -45,7 +53,9 @@ El que se instala en ella: [[Lot|Lōt]]. El que intercede: [[ʾAvraham|ʾAvřāh
 - [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sodom_and_Gomorrah), 1911, volumen 25, páginas 342 y 343, en el artículo «Sodom and Gomorrah»: el emplazamiento desconocido, y lo que vale el nombre de Jebel Usdum.
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sodom), editorial Zondervan, en el artículo «Sodom»: el sentido incierto del nombre.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada סְדֹם: el emplazamiento probable al mediodía del mar Muerto, y la lista de los pasajes.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 9 veces.
 
 ## Source
 
 5467 · סְדֹם
+G4670 · Σόδομα

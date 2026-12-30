@@ -29,6 +29,6 @@ Der Sohn: [[Esli]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3477 · Ναγγαί
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ναγγαί.

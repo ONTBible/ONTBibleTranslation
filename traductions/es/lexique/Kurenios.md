@@ -25,6 +25,6 @@ En aquella época no se contaban los años como nosotros. Para fechar un suceso,
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2958 · Κυρήνιος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κυρήνιος.

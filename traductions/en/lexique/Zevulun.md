@@ -39,6 +39,12 @@ In the time of [[ʾAssur|ʾAshshūř]], this country is one of the first to be c
 
 A little later, the runners of [[Ḥizqiyyahu|Yəḥizqiyyāhū]] go as far as Zəvūlun to invite the people to the feast of Pèsaḥ. They are laughed at. A few come to [[Yerushalayim|Yəřūshālayim]] all the same (*2 Chronicles* 30:10-11).
 
+## In Greek
+
+*zah-boo-LOHN* — the stress is on *LOHN*.
+
+Greek calls him (*Zaboulōn* / Ζαβουλών). Compared with the Hebrew (*Zəvūlun* / זְבוּלֻן), the *v* becomes a *b*, and the last *u* becomes an *ō*. The name is given no ending. It means a land in *Matthew* 4:13 and 4:15, and a tribe in *Revelation* 7:8, without changing form.
+
 ## See also
 
 Parents: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], the father, and [[Leʾah|Léʾāh]], the mother.
@@ -52,7 +58,9 @@ Children: [[Sered|Sèřèd]], [[ʾElon-fils-de-Zevulun|ʾÉlōn]] and [[Yaḥle�
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 48 times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under זְבוּלֻן.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 2074.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 3 times.
 
 ## Source
 
 2074 · זְבוּלֻן
+G2194 · Ζαβουλών

@@ -41,6 +41,14 @@ Das Kind wäre also geboren, als sein Vater schon nicht mehr da war. [[Teqoaʿ|T
 
 *1. Chronik* 2 folgt dann den Kindern von [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], seinem Erstgeborenen. Fast die ganze Liste des Stammes stammt in diesem Kapitel von Ḥètsřōn ab.
 
+## Auf Griechisch
+
+*héss-ROM* — betont wird *ROM*.
+
+*Matthäus* 1:3 und *Lukas* 3:33 schreiben (*Hesrōm* / Ἑσρώμ). Das Griechische hat weder das *ḥ* noch das *ts*: Das erste wird zu einem Hauch, *h*, das zweite zu einem *s*. Am Ende ist das *n* des Hebräischen zu einem *m* geworden. Eine Endung kommt nicht hinzu.
+
+*Ḥātséř*, den umzäunten Hof, erkennt man darin nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Perets-fils-de-Yehudah|Pèřèts]], der Vater.
@@ -63,9 +71,11 @@ Eine weitere Person trägt ihn.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort חֶצְרוֹן.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, hebräisches Wörterbuch, Nummer 2696.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 3-mal.
 
 ## Source
 
 — · חֶצְרוֹן
+G2074 · Ἑσρώμ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2696 gehört ihnen allen.

@@ -31,6 +31,12 @@ Es steht auf und geht umher. Es war ==zwölf Jahre== alt. Und er sagt, man solle
 
 Ἰάϊρος kann nicht zeigen, welchen Kehllaut das Hebräische hören ließ. Das Griechische hat weder Alef noch Ajin: Dahinter kann man *Yāʾīř* lesen, ==er lässt leuchten==, oder *Yāʿīř* (*Yāʿīř* / יָעִיר), ==er wird wecken== — ein anderer **shém**, den die Überlieferung für den Vater von [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]] in *1. Chronik* 20:5 liest. Die Erzählung handelt von einem Aufwachen, und das zieht zur zweiten Lesung hin. ==Nichts beweist sie==: Fast alle lesen Yāʾīř, und die ONT behält diese Form, ohne die andere für unmöglich zu halten.
 
+## Auf Griechisch
+
+*i-A-i-ross* — betont wird *A*.
+
+Der griechische Name ist (*Iairos* / Ἰάϊρος). Das *y* von *Yāʾīř* wird *i* geschrieben, und die Endung *-os* ist dazugekommen. Das Alef in der Mitte wird nicht geschrieben. Zwei Punkte auf dem zweiten *i* zeigen nur, dass man es für sich spricht.
+
 ## Siehe auch
 
 Derselbe **shém**, von anderen getragen: [[Yaʾir-de-Gilʿad|Yāʾīř]], der **shofét**. Die hebräische Bibel gibt ihn auch einem [[Yaʾir-fils-de-Seguv|Yāʾīř]], Sohn von [[Menashsheh-fils-de-Yosef|Mənashshèh]], der den Lagern von [[Gilʿad|Gilʿād]] ihren Namen gibt, und dem Vater von [[Mordekhai|Mořdŏkhay]] (*Ester* 2:5).
@@ -57,5 +63,6 @@ Drei weitere Personen tragen ihn.
 ## Source
 
 — · יָאִיר
+G2383 · Ἰάϊρος
 
 Die Wörterbücher führen diesen Namen unter der Nummer 2971: Sechs seiner neun Stellen meinen Yāʾīř, Sohn von Mənashshèh. Der Synagogenvorsteher kommt in keinem hebräischen Vers vor; wir kennen ihn nur aus dem Griechischen, Ἰάϊρος. Die Gleichsetzung mit *Yāʾīř* ist die übliche Lesung, aber das Griechische unterscheidet Alef und Ajin nicht, und *Yāʿīř*, er wird wecken, bleibt möglich.

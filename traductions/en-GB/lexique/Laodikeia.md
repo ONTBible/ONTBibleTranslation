@@ -39,6 +39,6 @@ The woman who opens her house: [[Numfa|Numfa]]. The man who works hard for the c
 
 ## Source
 
-— · Λαοδίκεια
+G2993 · Λαοδίκεια
 
 This name comes to us only from the Greek.

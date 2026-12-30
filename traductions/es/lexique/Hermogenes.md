@@ -26,6 +26,6 @@ De toda esa gente, solo da dos nombres, [[Fugellos]] y Hermogenēs. ¿Por qué e
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2061 · Ἑρμογένης
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἑρμογένης.

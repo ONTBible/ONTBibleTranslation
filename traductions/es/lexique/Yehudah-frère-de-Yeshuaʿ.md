@@ -40,6 +40,14 @@ Los Doce cuentan con otro [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]], 
 
 Bajo el emperador *Domitianus* (Domiciano), denuncian a los nietos de Yəhūdāh, de quien se decía que era hermano del señor por la sangre: son de la casa de [[Dāwid]]. Los llevan ante él. Les pregunta qué poseen. Una tierra de treinta y nueve yugadas, responden, que trabajan ellos mismos y por la que pagan el impuesto. ==Muestran sus manos==, endurecidas por el trabajo. El emperador los tiene por gente sencilla, y los despide.
 
+## En griego
+
+*i-U-das* — el acento va en *U*.
+
+Su nombre griego es (*Ioudas* / Ἰούδας). Las dos *h* de *Yəhūdāh* ya no se escriben, y una *s* termina el nombre. *Marcos* 6:3 escribe *Iouda*, «de Yəhūdāh».
+
+La carta que lleva este nombre se abre con esta palabra, *Ioudas* (*Judas* 1:1). Nuestro «Judas» viene de ahí.
+
 ## Ver también
 
 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, hijo de Yaʿăqov]], el hijo de [[Leʾah|Léʾāh]] cuyo **shém** lleva; [[Yehudah|Yəhūdāh]], la tribu y el país que también lo llevan. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]], el otro Yəhūdāh de las *Bəsōřōth*, que no hay que confundir con él.
@@ -74,5 +82,6 @@ Otras once personas lo llevan.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
 Este hombre no aparece en ningún versículo hebreo; solo nos llega por el griego, Ἰούδας.

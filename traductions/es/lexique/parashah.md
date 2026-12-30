@@ -70,4 +70,7 @@ parashiyyot · pāřāshiyyōth
 
 6575 · פָּרָשָׁה
 
+Nature : mot
+Thème : parole
+
 La palabra solo aparece dos veces en la Biblia hebrea, en *Ester*, donde significa ==la exposición exacta== de una suma o de una grandeza. La ONT la emplea en el otro sentido que tomó después: una división del texto.

@@ -30,6 +30,12 @@
 
 ʿAmmīnādāv（ʿアㇺミーナーダーヴ）は、十人の四番目です。同じ並びが*歴代誌上* 2:10にもまた出てきます。ずっと後に、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の先祖の二つの一覧にも取り入れられます（*マタイ福音書* 1:4、*ルカ福音書* 3:33）。
 
+## ギリシア語で
+
+*a-mi-na-DAB* — *DAB*を強く発音します。
+
+*マタイ福音書* 1:4も*ルカ福音書* 3:33も、(*Aminadab* / Ἀμιναδάβ)と書いています。初めの*ʿ*（ʿァ）は、ギリシア語に文字がないので落ちます。二重の*m*は一つになり、終わりの*v*は*b*になりました。ギリシア語は語尾を何も足していません。
+
 ## あわせて読む
 
 家：父[[Ram-fils-de-Ḥetsron|Řām]]（ラーㇺ）。
@@ -48,9 +54,11 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は10回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עַמִּינָדָבの項。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 — · עַמִּינָדָב
+G284 · Ἀμιναδάβ
 
 この名を持つ人は何人もいます。5992番は、その全員に共通の番号です。

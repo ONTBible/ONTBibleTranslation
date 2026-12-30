@@ -68,3 +68,6 @@ En los **nəvīʾīm**, el **ʿānī** se convierte en una medida. Se mira lo qu
 ## Source
 
 6041 · עָנִי
+
+Nature : mot
+Thème : taille et qualité

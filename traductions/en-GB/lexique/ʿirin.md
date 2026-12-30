@@ -45,3 +45,7 @@ Not all of them failed. The same book of Enoch names seven holy **malʾākhīm**
 ## Source
 
 5894 · עִירִין
+
+Langue : araméen
+Nature : mot
+Thème : Temple et offrande

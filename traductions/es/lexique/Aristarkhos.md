@@ -31,6 +31,6 @@ Desde su prisión, [[Shaʾul-de-Tarsos|Shāʾūl]] escribe a la ciudad de [[Kolo
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G708 · Ἀρίσταρχος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀρίσταρχος.

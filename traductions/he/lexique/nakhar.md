@@ -60,4 +60,7 @@ nakhar · hikkir · hakker · hakker naʾ · wa-yakkirem · wa-yitnakker · nokh
 
 5234 a + 5234 b · נָכַר
 
+Nature : verbe
+Thème : pensée et désir
+
 המילונים מחלקים את הפועל הזה לשניים: 5234 a, ארבעים ושתיים הופעות, ו־5234 b, שבע הופעות.

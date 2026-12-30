@@ -33,6 +33,14 @@
 
 ==她什么都有，却什么也没有伸手递出去。==
 
+## 在希腊文里
+
+*SO-do-ma*——重音在 *SO*。
+
+新约叫它（*Sodoma* / Σόδομα）。希伯来文的辅音都在：*s*、*d*、*m*。第一个元音在希伯来文里极短，到这里成了实实在在的 *o*。
+
+希腊文在末尾加了一个 *a*，而且明明只是一座城，却把它的名字当复数来用：*Sodomōn*，“Sədom（瑟多姆）的”；*Sodomois*，“在 Sədom（瑟多姆）”。
+
 ## 另见
 
 平原上的城：[[ʿAmorah|ʿĂmořāh]]（亚˘摩喇¯°）、[[ʾAdmah|ʾAdmāh]]（阿德玛¯°）、[[Tsevoyim|Tsəvoyīm]]（策沃易¯姆）和 [[Belaʿ|Bèlaʿ]]（别拉鄂）。
@@ -45,7 +53,9 @@
 - [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sodom_and_Gomorrah)，1911 年，第 25 卷，第 342、343 页，见 “Sodom and Gomorrah” 条：位置不明，以及 Jebel Usdum 这个名字有多大价值。
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sodom)，Zondervan 出版，见 “Sodom” 条：名字的意思不能确定。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 סְדֹם 条：位置很可能在死海以南，并列出提到它的经文。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 9 次。
 
 ## Source
 
 5467 · סְדֹם
+G4670 · Σόδομα

@@ -32,6 +32,14 @@ Das andere Buch ist das von [[Naḥum-le-naviʾ|Naḥūm]], und es ist nicht san
 
 „*Nīnəwéh ist verwüstet, wer wird sie beklagen?*“, fragt [[Naḥum-le-naviʾ|Naḥūm]] (3:7). ==Dieselbe Stadt hat beide Worte bekommen.== Das, das sie verschont, und das, das ihr Ende sagt.
 
+## Auf Griechisch
+
+*ni-néu-I-täss* — betont wird *I*.
+
+Das Neue Testament nennt hier die Bewohner der Stadt: (*Nineuitēs* / Νινευίτης), „Mann aus Nīnəwéh“. Das *w* des Hebräischen ist darin zu *u* geworden. Das *-itēs* am Ende sagt, dass man aus dieser Stadt kommt.
+
+Das Wort steht dort nur in der Mehrzahl, *Nineuitai*: die, die umkehrten, als sie [[Yonah|Yōnāh]] hörten (*Matthäus* 12:41). Das deutsche „Niniviten“ kommt daher.
+
 ## Siehe auch
 
 Die Städte, die mit ihr genannt werden: [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[Kelaḥ|Kèlaḥ]] und [[Resen|Řèsèn]].
@@ -43,6 +51,7 @@ Der, der sie vielleicht gebaut hat: [[Nimrod|Nimřod]]. Wohin [[Yonah|Yōnāh]] 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort siebzehnmal.
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nineveh), 2. Auflage, 2007, im Artikel „Nineveh“: die Lage gegenüber von Mossul, der Hügel Nebi Yunus, die Hauptstadt seit Sanherib, der Fall im Jahr 612.
 - [W. H. Bennett, „Nimrod“, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nimrod), 1911, Band 19, S. 703: die beiden Lesarten von *Genesis* 10:11.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 3-mal.
 
 ## Formes
 
@@ -51,3 +60,4 @@ Nīnəwéh
 ## Source
 
 5210 · נִינְוֵה
+G3535 · Νινευίτης

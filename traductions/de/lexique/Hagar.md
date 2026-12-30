@@ -39,6 +39,14 @@ Andere werden einen Ort oder einen Altar nach dem benennen, was **YHWH** für si
 
 Einige Kapitel später bringt die Erzählung sie wieder in die Wüste, mit ihrem Sohn und einem leeren Wasserschlauch (Genesis 21). Das Wasser ist zu Ende. Aus dem **shāmayim** ruft sie der **malʾākh** von **ʾĔlohīm** noch einmal, und diesmal sagt er nur ihren Namen: „*Was hast du, Hāgāř? Fürchte dich nicht*“ (21:17). Ihre Stellung kommt in dem Ruf nicht mehr vor.
 
+## Auf Griechisch
+
+*ha-GAR* — betont wird *GAR*.
+
+[[Shaʾul-de-Tarsos|Shāʾūl]] nennt sie (*Hagar* / Ἁγάρ), in *Galater* 4:24-25. Das Griechische hat keinen Buchstaben für das *h* von (*Hāgāř* / הָגָר), aber am Anfang eines Wortes kann es den Hauch anzeigen: mit dem kleinen Zeichen vor dem Ἁ. Der Name hat keine griechische Endung.
+
+Das deutsche „Hagar“ hat diesen Hauch behalten.
+
 ## Siehe auch
 
 Das Haus: [[Sarai|Sāřay]], deren **shifḥāh** sie ist, [[ʾAvřāhām]] und [[Yishmaʿeʾl|Yishmāʿéʾl]], ihr Sohn, dessen **shém** sagt: *ʾÉl hört*.
@@ -51,7 +59,9 @@ Was ihr **shém** berührt: **ʾÉl Řŏʾī**, dem sie den Namen gibt, der **ma
 - [Robert Francis Harper, *The Code of Hammurabi, King of Babylon*](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, Gesetze 144 bis 146. Das Gesetz 146 spricht von der Dienerin, die sich ihrer Herrin gleichgestellt hat.
 - Eliezer Ben-Yehuda, *Dictionnaire de la langue hébraïque ancienne et moderne*, unter dem Stichwort *hgr*. Er verweist auf das arabische Verb und hält die Verbindung mit dem Namen für wahrscheinlich.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort *Hāgāř*. Das Lexikon gibt für diesen Namen keine Bedeutung an.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 1904 · הָגָר
+G28 · Ἁγάρ

@@ -34,6 +34,6 @@ Im Brief an [[Filemon|Filēmōn]] grüßt Epafras als Erster. [[Shaʾul-de-Tarso
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G1889 · Ἐπαφρᾶς
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Ἐπαφρᾶς.

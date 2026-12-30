@@ -20,7 +20,7 @@
 
 ## 急流のほとりのYəhūdīm（イェ˘フーディーㇺ）
 
-町の向かいに、エレファンティネという島があります。そこでパピルスが見つかりました。それによると、紀元前5世紀、この島に[[Yehudah|Yəhūdīm]]（イェ˘フーディーㇺ）が暮らしていて、**YHWH**の神殿も持っていました。聖書はそのことを語っていません。
+町の向かいに、エレファンティネという島があります。そこでパピルスが見つかりました。それによると、紀元前5世紀、この島に[[Ioudaioi|Yəhūdīm]]（イェ˘フーディーㇺ）が暮らしていて、**YHWH**の神殿も持っていました。聖書はそのことを語っていません。
 
 ## あわせて読む
 
@@ -30,7 +30,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は2回現れます（*エゼキエル書* 29:10、30:6）。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、סְוֵנֵהの項：南の境の町、シュエネ。
-- [「Seveneh」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html)、1939年：アスワン、第一急流、エレファンティネの[[Yehudah|Yəhūdīm]]（イェ˘フーディーㇺ）とその神殿。
+- [「Seveneh」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html)、1939年：アスワン、第一急流、エレファンティネの[[Ioudaioi|Yəhūdīm]]（イェ˘フーディーㇺ）とその神殿。
 - [「Aswan」、英語版*Wikipedia*](https://en.wikipedia.org/wiki/Aswan)：この町、昔の[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の南の境。
 
 ## Source

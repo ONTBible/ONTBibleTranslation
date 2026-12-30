@@ -4,7 +4,7 @@
 
 *pee-see-DEE-ah* — the stress is on *DEE*.
 
-- *s*: always the one in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 
 ## The **Shém**
 
@@ -32,6 +32,6 @@ The city where the road begins: [[Perge|Pergē]]. The one where it arrives: [[An
 
 ## Source
 
-— · Πισιδία
+G4099 · Πισιδία
 
 This name comes to us only from the Greek.

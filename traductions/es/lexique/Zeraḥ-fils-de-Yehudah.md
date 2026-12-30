@@ -41,6 +41,14 @@ En el desierto, los descendientes de Zèřaḥ forman uno de los clanes de [[Yeh
 
 Otro, [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], está «*a la mano del **mèlèkh**, para todo asunto del pueblo*» (*Nehemías* 11:24). Se ocupa, junto al rey de [[Paras|Pāřas]], de lo que concierne a los suyos.
 
+## En griego
+
+*ZA-ra* — el acento va en *ZA*.
+
+*Mateo* 1:3 lo llama (*Zara* / Ζάρα). El hebreo es (*Zèřaḥ* / זֶרַח). La *ḥ* del final se cae, porque el griego no tiene ese sonido, y la *è* se vuelve *a*. No se añade ninguna terminación.
+
+El nombre hebreo habla de la luz que sale. En *Zara*, ya no se la ve.
+
 ## Ver también
 
 Sus padres: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], su padre, y [[Tamar-belle-fille-de-Yehudah|Tāmāř]], su madre.
@@ -65,9 +73,11 @@ Otras cinco personas lo llevan.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada זֶרַח.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 2226.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 — · זֶרַח
+G2196 · Ζάρα
 
 Varias personas llevan este nombre; el número 2226 es el de todas ellas.

@@ -46,3 +46,6 @@ Später möchte König [[Shelomoh|Shəlomoh]] sein Volk richten können, und daf
 ## Source
 
 7451 a · רַע
+
+Nature : mot
+Thème : taille et qualité

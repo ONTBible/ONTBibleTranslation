@@ -58,3 +58,6 @@ El hebreo tiene otras palabras que se escriben ע־ד:
 ## Source
 
 5704 · עַד
+
+Nature : mot
+Thème : petits mots

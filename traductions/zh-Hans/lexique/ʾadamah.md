@@ -56,3 +56,6 @@
 ## Source
 
 127 · אֲדָמָה
+
+Nature : mot
+Thème : terre et ciel

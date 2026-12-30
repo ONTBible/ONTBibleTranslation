@@ -76,3 +76,6 @@ bat · banot · benot · bat-tishʿim shanah · benot ha-ʾadam
 ## Source
 
 1323 · בַּת
+
+Nature : mot
+Thème : famille

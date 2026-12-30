@@ -69,3 +69,6 @@ natan · natatti · natattah · wa-yitten · we-ʾettnah · nāthattī · wə-ʾ
 ## Source
 
 5414 · נָתַן
+
+Nature : verbe
+Thème : mouvement et geste

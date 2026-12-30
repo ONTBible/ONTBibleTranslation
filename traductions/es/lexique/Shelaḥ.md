@@ -23,6 +23,14 @@ Es por él por donde pasa la línea para llegar a [[ʾAvřām]]. La antigua trad
 
 A la ONT le gusta oír *enviar* en su nombre. El verbo volverá por todas partes después: **YHWH** enviará a [[Mosheh|Moshèh]], y luego a los **nəvīʾīm**. Es una lectura, y no prueba nada sobre el origen del nombre.
 
+## En griego
+
+*sa-LA* — el acento va en *LA*.
+
+*Lucas* escribe (*Sala* / Σαλά). El griego no tiene ni la *sh* ni la *ḥ*: la primera se convirtió en una *s*, la segunda cayó, y el nombre termina en vocal.
+
+Así reducido, se escribe como otro nombre de la misma lista: tres versículos más arriba, *Lucas* llama también *Sala* al padre de [[Boʿaz]] (*Lucas* 3:32).
+
 ## Ver también
 
 Su casa: [[ʾAřpakhshad]], su padre; [[ʿÉvèř]], su hijo; [[Shem-fils-de-Noaḥ|Shém]], más arriba.
@@ -34,7 +42,9 @@ El verbo que se oye en él: **shālīaḥ**.
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí nueve veces, y se cuentan sus años.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas שָׁלַח y שֶׁלַח: enviar, y el arma que se lanza.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 232: la relación con el final de [[Metoushelaḥ|Məthūshèlaḥ]], la hipótesis de un nombre de dios, y el hombre añadido por la traducción griega.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 7974 · שֶׁלַח
+G4527 · Σαλά

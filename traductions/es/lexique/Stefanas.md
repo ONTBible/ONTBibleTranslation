@@ -31,6 +31,6 @@ Stefanas vino a ver a [[Shaʾul-de-Tarsos|Shāʾūl]] a [[Efesos]], al otro lado
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4734 · Στεφανᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Στεφανᾶς.

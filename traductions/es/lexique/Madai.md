@@ -20,6 +20,12 @@ El segundo es una caída, la de [[Bavel|Bāvèl]]. *Isaías* 13:17 la anuncia: �
 
 El **mishpāt** sobre [[Bavel|Bāvèl]] pasa así por un pueblo que quizá no sabe nada de ello. Llegado el día, *Daniel* 5:28 lo dice en una frase: el reino es «*dado a Māday y a [[Paras|Pāřas]]*».
 
+## En griego
+
+*ME-dos* — el acento va en *ME*.
+
+El Nuevo Testamento nombra a la gente, no al país: *Mēdoi* (Μῆδοι), «los medos», en *Hechos de los Apóstoles* 2:9. Uno solo es un (*Mēdos* / Μῆδος). De (*Māday* / מָדַי), el griego conserva la *m* y la *d*. La *ā* se ha vuelto *ē*, y el final es griego. De ahí viene nuestra palabra «medos».
+
 ## Ver también
 
 Su casa: [[Yafet|Yèfèth]], su padre; sus hermanos [[Gomer|Gomèř]], [[Magog|Māgōg]], [[Yawan|Yāwān]], [[Tuval|Tūvāl]], [[Meshekh|Mèshèkh]] y [[Tiras|Tīřās]].
@@ -32,6 +38,7 @@ Las ciudades que toca: [[Bavel|Bāvèl]] y [[Ninweh|Nīnəwéh]].
 - [Jona Lendering, «Medes», *Livius*](https://www.livius.org/articles/people/medes/): el país, los clanes, la primera mención bajo Salmanasar III (858-824), la derrota ante Ciro en 550 o 549. Advierte que las fuentes sobre su reino son poco seguras.
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nineveh), 2.ª ed., 2007, en el artículo «Nineveh»: la toma de la ciudad en 612.
 - [Flavio Josefo, *Antigüedades judías*, I, 6](https://www.gutenberg.org/ebooks/2848), traducción inglesa de William Whiston: de Madai vienen los que los griegos llaman medos.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Formes
 
@@ -40,3 +47,4 @@ Māday
 ## Source
 
 4074 · מָדַי
+G3370 · Μῆδος

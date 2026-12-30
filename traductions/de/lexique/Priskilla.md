@@ -5,7 +5,7 @@
 *PRI-sskil-la* — betont wird *PRI*.
 
 - *r*: mit der Zungenspitze gerollt, „rrr“, wie im Spanischen, Italienischen oder Arabischen.
-- *ss* (geschrieben *s*): immer scharf, wie in „Wasser“, und auch am Wortende zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 
 ## Der **Shém**
 
@@ -13,7 +13,7 @@
 
 ## Sie kommt aus Rōmē
 
-Priskilla ist die **ʾishshāh** von [[Akulas]]. Ein Befehl des Kaisers hat alle [[Yehudah|Yəhūdīm]] aus [[Rome|Rōmē]] vertrieben, und das Paar hat sich in [[Korinthos]] niedergelassen. [[Shaʾul-de-Tarsos|Shāʾūl]] wohnt und arbeitet bei ihnen: Sie machen Zelte (*Apostelgeschichte* 18:2-3). Danach brechen alle zusammen auf. Das Paar bleibt in [[Efesos]].
+Priskilla ist die **ʾishshāh** von [[Akulas]]. Ein Befehl des Kaisers hat alle [[Ioudaioi|Yəhūdīm]] aus [[Rome|Rōmē]] vertrieben, und das Paar hat sich in [[Korinthos]] niedergelassen. [[Shaʾul-de-Tarsos|Shāʾūl]] wohnt und arbeitet bei ihnen: Sie machen Zelte (*Apostelgeschichte* 18:2-3). Danach brechen alle zusammen auf. Das Paar bleibt in [[Efesos]].
 
 ## Sie lehrt einen gelehrten Mann
 
@@ -38,6 +38,7 @@ Der **ʾīsh**: [[Akulas]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4252 · Πρίσκιλλα
+G4251 · Πρίσκα
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Πρίσκιλλα.

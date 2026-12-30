@@ -6,16 +6,15 @@
 
 - *sh*: as in “ship”.
 - *shuh*: a very short *uh*, almost swallowed, like the first vowel of “ago”.
-
 ## A form for pairs
 
 *Shənayim* (שְׁנַיִם) means ==two==. Listen to its end: *-ayim*. English has words for things that come in twos, “both”, “a pair of”, “twins”. Hebrew has an ending for them. Grammarians call it the ==dual==: besides the singular and the plural, a third form for ==what goes in twos==.
 
 - *yādayim*, the two hands;
+
 - *ʾoznayim*, the two ears;
 - *naʿălayim*, a pair of sandals;
 - *yōmayim*, two days, and *shənāthayim*, two years.
-
 Only nouns take it: verbs do not, and neither do adjectives. And it stays attached to the pair even when you count further. The beings that [[Yeshaʿyahu|Yəshaʿyāhū]] sees around the throne have “*six wings*”, and “wings” keeps the form for two there (*Isaiah* 6:2).
 
 Be careful with two very common words: **shāmayim**, the heavens, and *mayim*, the waters. They too end in *-ayim*, and people often take them for duals. The grammarians explain that ==they are not==: they are plurals that only look like duals. So there are no “two heavens” hidden in the word.
@@ -54,3 +53,6 @@ shenayim · shnei · shney · shtayim · shtey · shneim · shəné
 ## Source
 
 8147 · שְׁנַיִם
+
+Nature : mot
+Thème : temps et nombres

@@ -43,6 +43,14 @@ He makes his son pass through the fire, according to the abominations of the **g
 
 A stairway bears his name: ==the steps of ʾĀḥāz==. Perhaps the hour was read there, by the shadow that went up and down. It is there that the shadow will go back ten steps for his son [[Ḥizqiyyāhū]] when he is ill (*2 Kings* 20:11). And like his grandfather [[ʿUzziyyāhū]], he serves as a date: ==in the year King ʾĀḥāz died== an oracle came to [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaiah* 14:28).
 
+## In Greek
+
+*ah-KHAHZ* — the stress is on *KHAHZ*.
+
+*Matthew* 1:9 calls him (*Akhaz* / Ἀχάζ). The Hebrew is (*ʾĀḥāz* / אָחָז). Greek has no *ḥ*: here, it does not let the sound drop out; it puts a *kh* in its place. Nothing is added at the end.
+
+In Hebrew, the name says “he has seized”. Greek keeps only the sound.
+
 ## See also
 
 His line: [[ʿUzziyyāhū]] his grandfather, [[Ḥizqiyyāhū]] his son, [[Dāwid]] his ancestor.
@@ -63,9 +71,11 @@ One other person bears it.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אָחָז: “*he has seized*”.
 - [Tiglath-Pileser III, *inscription from the palace of Kalḫu*](https://cojs.org/tiglath-pileser_iii_and_the_syro-ephraimite_war-_kalah_palace_summary_inscription-_729_bce/), British Museum, translated into English: the list of the kings who pay tribute, including “*Yauḫazi of Judah*”.
 - [“Ahaz”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ahaz), which sees a sundial in the steps of ʾĀḥāz.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 — · אָחָז
+G881 · Ἀχάζ
 
 Several people bear this name; the number 271 belongs to all of them.

@@ -34,6 +34,14 @@
 
 他死的时候九百一十岁。没有一句话，没有一个动作。他是一个环，少了他，链子就断了。
 
+## 在希腊文里
+
+*ka-i-NAM*——重音在 *NAM*。
+
+*路加福音* 叫他（*Kainam* / Καϊνάμ）。*q* 变成了 *k*，因为希腊文没有这个音。希伯来文在第一个辅音后面写了一个 yod，希腊文在那里发出一个 *i*。末尾的 *n* 变成了 *m*。
+
+*路加福音* 在前一节，把同样的名字给了另一个人：[[Qenan-fils-d-ʾArpakhshad|Qénān（楷纳¯恩），ʾAřpakhshad（阿尔帕赫沙德）的儿子]]（*路加福音* 3:36）。
+
 ## 另见
 
 世系：父亲 [[ʾĔnōsh]]（艾˘诺¯什），儿子 [[Mahălalʾél]]（玛哈˘拉勒埃勒）。
@@ -52,9 +60,11 @@
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 131 至 138 页，关于它和 Qayin（喀易恩）的联系，以及两份名单的比较。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 קֵינָן 条，关于阿拉伯南部的那位神。
 - [*Bereshit Rabbah*，23，3](https://www.sefaria.org/Bereshit_Rabbah.23.3)，古代老师们讲解创世记的大文集：一位老师说，Naʿămāh（纳亚˘玛¯°）是 Noaḥ（诺娅合）的妻子；他的同伴们说，那是另一个 Naʿămāh（纳亚˘玛¯°）。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · קֵינָן
+G2536 · Καϊνάμ
 
 叫这个名字的不止一个人；编号 7018 是他们共用的。

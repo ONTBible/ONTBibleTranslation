@@ -58,3 +58,6 @@ The law of the altar tells us what comes the other way: “*I will come to you, 
 ## Source
 
 4196 · מִזְבֵּחַ
+
+Nature : mot
+Thème : Temple et offrande

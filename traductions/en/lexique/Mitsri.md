@@ -41,6 +41,14 @@ After slavery, you would expect a law of revenge. *Deuteronomy* 23:8 (23:7) says
 
 “Egyptian” makes you think of a passport. The Hebrew word says only ==where one comes from==. So the ONT writes Mitsřī, [[Mitsrayim|Mitsřīth]], [[Mitsrayim|Mitsřīm]]. For a thing, a language or a title, it says “of [[Mitsřayim]]”.
 
+## In Greek
+
+*ahy-GÜP-tee-ohs* — the stress is on *GÜP*.
+
+The inhabitant is called (*Aiguptios* / Αἰγύπτιος). This is not the Hebrew word transcribed: Greek starts from its own name for the country, *Aiguptos* (Αἴγυπτος).
+
+But it does the same thing as Hebrew. One adds *-ī* to the name of the country, the other puts *-ios* at the end of its own. Our “Egyptian” follows the Greek.
+
 ## See also
 
 The land: [[Mitsřayim]]. The first woman to bear this word: [[Hāgāř]].
@@ -52,6 +60,7 @@ The same process: [[Kenaʿani|Kənaʿănī]].
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The inhabitant is named in it thirty times: nineteen times a man, four times a woman, seven times several people.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִצְרִי and מִצְרַיִם: all the forms, and the discussion of the ending in *-ayim*.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under the word מִצְרִי: the name of the land, and the *-ī* of origin.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 5 times.
 
 ## Formes
 
@@ -60,3 +69,4 @@ Mitsri · Mitsrit · Mitsrim
 ## Source
 
 4713 · מִצְרִי
+G124 · Αἰγύπτιος

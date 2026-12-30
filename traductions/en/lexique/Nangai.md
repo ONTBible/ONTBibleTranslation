@@ -29,6 +29,6 @@ Son: [[Esli]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3477 · Ναγγαί
 
 This name comes to us only from the Greek of the New Testament: Ναγγαί.

@@ -37,6 +37,14 @@ Er taucht unter zur **təshūvāh** (*Markus* 1:4): Das ist die **təvīlāh**. 
 
 Auch *Yōséf bén Mattithyāhū* (Josephus) erzählt von seinem Tod und nennt einen anderen Grund dafür. Yōḥānān, schreibt er, war ein guter Mann, der die Seinen zur Gerechtigkeit untereinander und zur Frömmigkeit aufrief und dazu, zum Untertauchen zu kommen. Die Menge hörte auf ihn. Herodes fürchtete einen Aufstand und ließ ihn in der Festung *Makhairous* töten.
 
+## Auf Griechisch
+
+*i-o-AN-näss* — betont wird *AN*.
+
+Das Griechische schreibt (*Iōannēs* / Ἰωάννης) für (*Yōḥānān* / יוֹחָנָן). Das *ḥ* fällt weg, denn das Griechische hat diesen Laut nicht, und der Schluss wird zu *-ēs*, das dekliniert wird. Von dort kommt unser „Johannes“.
+
+Als der Gesandte das Kind ankündigt, nennt er den Namen, „*du sollst seinen Namen* Iōannēn *nennen*“ (*Lukas* 1:13). Ein hebräisches Ohr hört darin „**YHWH** hat sich zugeneigt“. Ein griechisches Ohr hört nur einen Namen.
+
 ## Siehe auch
 
 Derselbe **shém**, von anderen getragen: [[Yoḥanan-fils-de-Zavdai|Yōḥānān, Sohn von Zavday]], einer der Zwölf, unter dessen Namen die vierte *bəsōřāh*, Briefe und der *maḥăzèh* zu uns gekommen sind; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, Vater von Kéfāʾ]], den *Johannes* als Vater von [[Kefaʾ|Shimʿōn]] nennt. Der hebräische Text gibt ihn außerdem [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]], Sohn von [[Qareaḥ|Qāřéaḥ]], der [[Yirmeyahu|Yiřməyāhū]] nach [[Mitsřayim]] mitnimmt, und mehreren **kohănīm**; die *Gəvūřōth ha-Nəvīʾīm* geben ihn Yōḥānān, den man [[Markos|Mařqūs]] nennt (*Apostelgeschichte* 12:12), und einem Mann aus der Familie der Hohen **kohănīm** (*Apostelgeschichte* 4:6).
@@ -75,6 +83,7 @@ Zwölf weitere Personen tragen ihn.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
 Er kommt in keinem hebräischen Vers vor: Sein Name ist uns nur aus dem Griechischen bekannt, Ἰωάννης. Die Wörterbücher geben dem hebräischen Namen die Nummer 3110; fünfzehn seiner zweiundzwanzig Stellen meinen Yōḥānān, Sohn von Qāřéaḥ.
 

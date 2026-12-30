@@ -25,6 +25,14 @@ People usually call the son “the [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]”, a
 
 It is often read as the Hebrew *ʾīsh [[Qeriyyot|Qəřiyyōth]]*, “man of [[Qeriyyot|Qəřiyyōth]]”, a town in the south of [[Yehudah|Yəhūdāh]]. The father and the son would come from there. This meaning is debated, and the text does not explain it.
 
+## In Greek
+
+*SEE-mohn* — the stress is on *SEE*.
+
+*John* always writes (*Simōnos* / Σίμωνος), “of Shimʿōn”, because he names him only to say whose son [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] is. The *sh* has become an *s*, the *ʿ* has dropped out, and *-os* is a Greek ending.
+
+The nickname follows the same rule: (*Iskariōtou* / Ἰσκαριώτου) agrees with *Simōnos*. So in these verses it is the father whom *John* calls this; elsewhere, it is the son (*John* 12:4).
+
 ## See also
 
 Son: [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]].
@@ -54,5 +62,7 @@ Eleven other people bear it.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
+G2469 · Ἰσκαριώτης
 
-The New Testament is in Greek and writes this name only this way: Σίμων. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

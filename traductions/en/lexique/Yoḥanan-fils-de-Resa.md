@@ -9,13 +9,19 @@
 
 ## The **Shém**
 
-(*Yōḥānān* / יוֹחָנָן | *Iōannas* / Ἰωαννᾶς). The Greek shortens a Hebrew name: “**YHWH** has shown his favor”. *Yō* is a short form of **YHWH**. It is also the name of the man who immersed people in the [[Yarden|Yařdén]].
+(*Yōḥānān* / יוֹחָנָן | *Iōanan* / Ἰωανάν). The Greek shortens a Hebrew name: “**YHWH** has shown his favor”. *Yō* is a short form of **YHWH**. It is also the name of the man who immersed people in the [[Yarden|Yařdén]].
 
 ## The governor's grandson
 
 His grandfather [[Zerubbavel|Zəřubbāvèl]] had brought part of the people back from [[Bavel|Bāvèl]] and rebuilt the Temple. Yōḥānān is the son of [[Resa|Rēsa]] (*Luke* 3:27).
 
 *Chronicles* gives [[Zerubbavel|Zəřubbāvèl]] other descendants, and Yōḥānān is not one of them. From [[Resa|Rēsa]] down to [[ʿEli-fils-de-Mattat|ʿÉlī]], the father of [[Yosef-epoux-de-Miryam|Yōséf]], *Luke* is the only one to give the names.
+
+## In Greek
+
+*ee-oh-ah-NAHN* — the stress is on *NAHN*.
+
+In *Luke* 3:27, the Society of Biblical Literature edition writes (*Iōanan* / Ἰωανάν). This is almost the whole Hebrew name: only the *ḥ*, which Greek does not have, has fallen away. Nothing is added at the end. The other form, *Iōannas*, replaces the end of the Hebrew with *-as*.
 
 ## See also
 
@@ -49,5 +55,6 @@ Twelve other people bear it.
 ## Source
 
 — · יוֹחָנָן
+G2490 · Ἰωανάν
 
-The New Testament is in Greek and writes this name only this way: Ἰωαννᾶς. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

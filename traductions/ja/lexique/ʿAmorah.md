@@ -26,6 +26,14 @@
 
 それでも、すぐ前の節は、すきまを一つ残していました。もし**YHWH**がわたしたちに少しの生き残りをとどめておかなかったなら、「*わたしたちは[[Sedom|Sədom]]（セ˘ドㇺ）のようになっていただろう*」（1:9）。==二つの町を分けるのは、こちらのほうが良いからではありません。生き残りがとどめられたからです。==
 
+## ギリシア語で
+
+*GO-mor-ra* — *GO*を強く発音します。
+
+新約聖書は(*Gomorra* / Γόμορρα)と書いています。初めの*ʿ*（ʿァ）は*g*になりました。ヘブライ語の*r*は二重になり、終わりの*h*は消えました。
+
+ギリシア語は、この名の形を二通りに変えます。*マタイ福音書* 10:15は*Gomorrōn*と、複数のように言います。*第二ペトロ書* 2:6は*Gomorras*と、単数のように言います。この名は四回出てきますが、四回とも、すぐ前に[[Sedom|Sədom]]（セ˘ドㇺ）の名があります。
+
 ## あわせて読む
 
 平野の町々：[[Sedom|Sədom]]（セ˘ドㇺ）、[[ʾAdmah|ʾAdmāh]]（アㇳ゙マー）、[[Tsevoyim|Tsəvoyīm]]（ツェ˘ヴォイィーㇺ）、[[Belaʿ|Bèlaʿ]]（ベラ゚ʿァ）。
@@ -37,7 +45,9 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は19回現れ、いつもSədom（セ˘ドㇺ）といっしょです。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עֲמֹרָהの項：ギリシア語の形と、そこから聞きとれる語の初めの音について。
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Gomorrah)、Zondervan社、「Gomorrah」の項：意味も場所も知られていないこと。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は4回出てきます。
 
 ## Source
 
 6017 · עֲמֹרָה
+G1116 · Γόμορρα

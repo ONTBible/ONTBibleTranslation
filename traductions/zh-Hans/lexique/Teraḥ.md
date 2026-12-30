@@ -25,6 +25,14 @@ Ur 在美索不达米亚南部，是==月神的城==，那位神叫 Nanna，也�
 
 ==父亲开始的路，要由儿子走完。== 所以，*Bə-řéʾshīth* 12 开头的 *lèkh-ləkhā* 并不是一次新的出发：==它接上了一段停下来的路==。
 
+## 在希腊文里
+
+*THA-ra*——重音在 *THA*。
+
+*路加福音*在祖先的名单里写作（*Thara* / Θάρα）（3:34）。*Tèřaḥ*（帖喇合）的 *t* 变成了 *th*，两个元音都成了 *a*。
+
+末尾的 *ḥ*，从喉咙深处呼出的那口气，不见了：希腊文的名字停在元音上。
+
 ## 另见
 
 他的家：父亲 [[Naḥor-fils-de-Serug|Nāḥōř]]（纳¯豁¯尔），儿子 [[ʾAvřāhām]]（阿弗喇¯哈¯姆）、[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔）和 [[Hāřān]]（哈¯喇¯恩），孙子 [[Lōt]]（罗¯特）。
@@ -38,7 +46,9 @@ Ur 在美索不达米亚南部，是==月神的城==，那位神叫 Nanna，也�
 - [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary)，第 18 卷，T，第 483 至 484 页，见 *turāḫu* 条，“羱羊”。
 - [*Encyclopaedia Judaica*，“Terah”条](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/terah)，关于月亮的看法，以及 Ḥāřān（海¯喇¯恩）附近的那座城。
 - [*Ancient Mesopotamian Gods and Goddesses*，“Nanna/Suen”条](https://web.archive.org/web/20250115131043/https://oracc.museum.upenn.edu/amgg/listofdeities/nannasuen/index.html)，Oracc 项目，关于 Ur 和 Ḥāřān（海¯喇¯恩）的月神。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 8646 · תֶּרַח
+G2291 · Θάρα

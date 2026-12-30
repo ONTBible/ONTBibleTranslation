@@ -39,6 +39,14 @@
 
 *申命记* 33:6 只对他说：“*愿 Řəʾūvén（叻乌¯韦恩）活着，不要死*”。
 
+## 在希腊文里
+
+*ru-BÊN*——重音在 *BÊN*。
+
+*启示录* 写作（*Roubēn* / Ῥουβήν）。开头缩短了：希伯来文听得出两拍，先 *řə* 后 *ʾū*，希腊文只剩一拍，*rou*。*v* 是用字母 *b* 写的。
+
+在希伯来文里，从这个名字听得出一句话：“你们看，一个儿子！”到了希腊文，这句话听不出来了。
+
 ## 另见
 
 支派的名字是从这个人来的：[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（叻乌¯韦恩）。
@@ -52,9 +60,11 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现七十二次：说这个人的有二十来次，说支派的有五十来次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 רְאוּבֵן 条：“你们看，一个儿子”。[*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/reuben) 提醒说，*创世记* 29:32 给出的解释是谐音，不是已经证明的名字来源。
 - [米沙碑](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/)，米沙是 Mōʾāv（摩¯阿¯弗）的王，公元前九世纪：他说自己建造的城，以及 Gad 的人。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 7205 · רְאוּבֵן
+G4502 · Ῥουβήν
 
 这个编号也用在这个人身上，有二十来次；希伯来文本说支派的更多，有五十来次。

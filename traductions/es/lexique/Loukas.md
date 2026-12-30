@@ -34,6 +34,6 @@ Desde hace muchísimo tiempo se atribuyen a Loukas dos libros: el que se llama *
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G3065 · Λουκᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Λουκᾶς.

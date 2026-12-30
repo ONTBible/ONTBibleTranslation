@@ -59,6 +59,12 @@
 
 *ルカ福音書* 1:5は、[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（ヨーʿハーナーン）の母[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（エ˘リ゚ーシェヴァʿァ）を、==ʾAhăřon（アハ˘ロン）の娘たちの一人==に数えます。しかも彼女の名は、ʾAhăřon（アハ˘ロン）の妻の名そのものです（*出エジプト記* 6:23）。*ヘブライ書* 5:4と7:11は、彼の位を、*創世記* 14章に出てくる家系のない**kohén**（コヘーン）、[[Malkī-Tsèdèq]]（マㇽ゚キー＝ツェデʿㇰ）の位と向かい合わせます。*ヘブライ書* 9:4は、**bəřīth**（ベ˘リーㇲ゚）の箱の中にしまわれた、花を咲かせた杖を思い起こしています。
 
+## ギリシア語で
+
+*a-a-RON* — *RON*を強く発音します。
+
+ギリシア語は、(*ʾAhăřon* / אַהֲרֹן)（アハ˘ロン）を(*Aarōn* / Ἀαρών)と書きます。ギリシア語では語の途中に*h*が来ません。息の音は落ちて、二つの*a*がくっつきます。終わりには何も足されていません。だからこの名は、*ルカ福音書*でも、*Actes des apôtres*でも、*ヘブライ書*でも、いつも同じ形です。
+
 ## あわせて読む
 
 家：弟[[Moshèh]]（モシェ）と、姉妹[[Miryam-sœur-de-Mosheh|Miřyām]]（ミㇽヤーㇺ）。妻[[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]（エ˘リ゚ーシェヴァʿァ）。息子[[Nādāv]]（ナーダーヴ）、[[ʾĂvīhūʾ]]（ア˘ヴィーフーʾ）、[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）。孫[[Pinḥas|Pīnəḥās]]（ピーネ˘ʿハーㇲ）。
@@ -75,7 +81,9 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אַהֲרֹןの項：この名にどんな意味も挙げていません。
 - [Behind the Name](https://www.behindthename.com/name/aaron)、*Aaron*の項：おそらくエジプト起源だが、よく分からない。そして、ヘブライ語による読み方「高い山」「高くされた」。
 - [Konrad D. Jenner、Geert Jan Veldman、*חֶרֶט*](https://sahd-online.com/words/cheret/)、*Semantics of Ancient Hebrew Database*、2025年：*出エジプト記* 32:4のたがね、袋、または型。著者たちは「形づくる」のほうをよいとしています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は5回出てきます。
 
 ## Source
 
 175 · אַהֲרֹן
+G2 · Ἀαρών

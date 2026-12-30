@@ -24,6 +24,6 @@ Später streiten sich die Jünger in [[Korinthos]]: Jeder beruft sich auf einen 
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2921 · Κρίσπος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κρίσπος.

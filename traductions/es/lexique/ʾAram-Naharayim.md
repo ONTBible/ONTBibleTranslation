@@ -30,6 +30,12 @@ Uno de sus reyes, [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], tiene sometid
 
 Y cuando [[Ḥanun-fils-de-Naḥash|Ḥānūn]], rey de [[ʿAmmon|ʿAmmōn]], se enemista con [[Dawid|Dāwid]], envía mil talentos de plata, allá, a [[Maʿakhah-royaume-arameen|Maʿăkhāh]] y a [[Tsovah|Tsōvāh]], para contratar carros y jinetes (*1 Crónicas* 19:6).
 
+## En griego
+
+*me-so-po-ta-MI-a* — el acento va en *MI*.
+
+El griego da a este país un nombre suyo: (*Mesopotamia* / Μεσοποταμία). Se lee en él *mesos*, «en medio», y *potamos*, «río»: el país entre los ríos. El hebreo (*ʾĂřam Nahăřayim* / אֲרַם נַהֲרַיִם) habla también de ríos, y dice que son dos. Pero nombra primero a [[ʾAram|ʾĂřām]], y el griego no lo nombra.
+
 ## Ver también
 
 El pueblo: [[ʾAram|ʾĂřām]]. La que parte de allí para siempre: [[Rivqah|Řivqāh]]. Aquel a quien hacen venir de allí: [[Bilʿam|Bilʿām]].
@@ -39,7 +45,9 @@ El pueblo: [[ʾAram|ʾĂřām]]. La que parte de allí para siempre: [[Rivqah|Ř
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí cinco veces: *Génesis* 24:10, *Deuteronomio* 23:5, *Jueces* 3:8, *Salmos* 60:2 (en el título), *1 Crónicas* 19:6.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֲרַם נַהֲרַיִם, que propone el Éufrates y el Jabur.
 - [OpenBible.info](https://www.openbible.info/geo/ancient/a43f60f/mesopotamia), que reúne los atlas y los diccionarios: la región se sitúa al septentrión, lejos del golfo donde terminan los ríos.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 763 · אֲרַם נַהֲרַיִם
+G3318 · Μεσοποταμία

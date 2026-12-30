@@ -52,6 +52,14 @@ Ben Sira, der im 2. Jahrhundert vor unserer Zeitrechnung auf Hebräisch schreibt
 
 Eine alte Überlieferung will, dass er zersägt wurde und so starb, unter dem König [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]. Der *ʾIggèřèth hā-ʿIvřīm* zählt zu den Treuen Männer, die „*zersägt*“ wurden, ohne sie zu nennen (*Hebräer* 11:37). ==Die hebräische Bibel erzählt nicht von seinem Tod.==
 
+## Auf Griechisch
+
+*ä-ssa-I-ass* — betont wird *I*.
+
+Das Neue Testament nennt ihn (*Ēsaias* / Ἠσαΐας). Das *y* am Anfang ist nicht mehr da, aus dem *sh* ist ein *s* geworden, und das *ʿ* wird nicht geschrieben. Der Schluss, *-yāhū*, ist zu *-ias* geworden, und das wird dekliniert.
+
+Dieses *-yāhū* trug den Namen von **YHWH**. Auf Griechisch hört man ihn nicht mehr. Das deutsche „Jesaja“ steht dem Hebräischen näher: Es hat vorn noch das *y*, als *j* geschrieben.
+
 ## Siehe auch
 
 Dieselbe Wurzel: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Hōshéaʿ]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
@@ -73,9 +81,11 @@ Eine weitere Person trägt ihn.
 - [„The Great Isaiah Scroll“](http://dss.collections.imj.org.il/isaiah), Israel-Museum. Die Seite zeigt die ganze Rolle und gibt das Datum an, um 125 vor unserer Zeitrechnung, und die vierundfünfzig Spalten.
 - [*Jesus Sirach* 48:24](https://www.sefaria.org/Ben_Sira.48.24), im hebräischen Text: „mit einer **řūaḥ** der **gəvūřāh** sah er das Ende“.
 - [*Das Martyrium des Jesaja*, Kapitel 5](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/the-martyrdom-of-isaiah/), übersetzt von R. H. Charles, 1913: Dort wird er mit einer Holzsäge zersägt. Auch der [Babylonische Talmud, *Yevamot* 49b](https://www.sefaria.org/Yevamot.49b), erzählt von diesem Tod: Yəshaʿyāhū hat sich in einer Zeder versteckt, und der König lässt den Baum zersägen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 22-mal.
 
 ## Source
 
 — · יְשַׁעְיָהוּ
+G2268 · Ἠσαΐας
 
 Mehrere Personen tragen diesen Namen; die Nummer 3470 gehört ihnen allen.

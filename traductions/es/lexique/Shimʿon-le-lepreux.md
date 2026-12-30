@@ -27,6 +27,14 @@ Una mujer entra, rompe un frasco de perfume muy caro y lo vierte sobre la cabeza
 
 ¿Es el mismo Shimʿōn? *Lucas* no habla ni de lepra ni de [[Beit-Anyah|Béth-ʿAnyāh]], y sitúa la escena mucho antes. El texto no permite afirmarlo.
 
+## En griego
+
+*SI-mon* — el acento va en *SI*.
+
+*Mateo* y *Marcos* escriben los dos (*Simōnos* / Σίμωνος), «de Shimʿōn», porque hablan de su casa. El final *-os* es una terminación griega; sin ella, el nombre es *Simōn*.
+
+La *sh* del hebreo se convirtió en una *s*, y la *ʿ*, un sonido apretado en el fondo de la garganta, cayó: el griego no tiene ni una ni otra.
+
 ## El mismo nombre
 
 Otras once personas lo llevan.
@@ -52,5 +60,6 @@ Otras once personas lo llevan.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Σίμων. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

@@ -50,3 +50,6 @@ When anger rises, people tell you to count to ten. It sounds like advice for chi
 ## Source
 
 4910 · מָשַׁל
+
+Nature : verbe
+Thème : royauté et guerre

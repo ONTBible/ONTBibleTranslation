@@ -34,6 +34,12 @@ Sechs Tage vor dem Pèsaḥ gibt man in [[Beit-Anyah|Béth-ʿAnyāh]] ein Mahl. 
 
 Der Text sagt nicht, was aus ihm geworden ist.
 
+## Auf Griechisch
+
+*LA-sa-ross* — betont wird *LA*.
+
+*Johannes* nennt ihn (*Lazaros* / Λάζαρος). Für das *ʿ* gibt es im Griechischen keinen Buchstaben, und es ist verschwunden. Das Griechische hat *-os* angehängt, und dieses Ende bewegt sich mit dem Satz: *Lazaros*, wenn er krank ist, *Lazaron*, wenn man ihn liebt, *Lazare*, wenn man ihn aus dem Grab ruft (*Johannes* 11:1, 11:5, 11:43).
+
 ## Siehe auch
 
 Derselbe **shém**: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, Sohn von ʾAhăřon]], der **kohén**, dessen Namen er trägt; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, der Arme]], die Figur eines Gleichnisses — ein anderer als er; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, der Exorzist]].
@@ -63,5 +69,6 @@ Neun weitere Personen tragen ihn.
 ## Source
 
 — · אֶלְעָזָר
+G2976 · Λάζαρος
 
 Sein Name kommt zu uns nur aus dem Griechischen von *Johannes*, Λάζαρος, nach der Kurzform *Laʿzāř* (לעזר), die im hebräischen Text der Bibel nicht steht. Die Wörterbücher geben diesem Namen die Nummer 499.

@@ -44,6 +44,16 @@
 
 ʾIggəřōth 把它说成两重的城：“在上的 Yəřūshālayim（耶噜¯沙¯拉易姆）”，不是眼前的这座城（加拉太书 4:25-26）。*Maḥăzéh Yōḥānān*（玛海˘载°·约¯海¯纳¯恩）让人看见它从 **shāmayim**（沙¯玛易姆），从 **ʾĔlohīm**（艾˘罗熙¯姆）那里==降下来==（启示录 21:2）。没有人上到那里去：是它自己来。
 
+## 在希腊文里
+
+*i-ê-ru-sa-LÊM*——重音在 *LÊM*。
+
+*hi-ê-ro-SO-lü-ma*——重音在 *SO*。
+
+新约里有两种形式。（*Ierousalēm* / Ἰερουσαλήμ）没有词尾，比如 *路加福音* 10:30。（*Hierosoluma* / Ἱεροσόλυμα）开头有一个希伯来文没有的 *h*，还能随句子变化：*马太福音* 4:25 里是 *Hierosolumōn*。城里的人叫（*Hierosolumitai* / Ἱεροσολυμῖται）。
+
+无论哪一种，*sh* 都变成了 *s*。末尾的 *-ayim*，两种形式都没有留下。
+
 ## 另见
 
 它的别名和它的高处：[[Tsiyyōn]]（齐伊约¯恩）、[[Mořiyyāh]]（摩哩伊雅¯°）、[[Shālém]]（沙¯莱姆）。
@@ -59,6 +69,7 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中以希伯来文出现 643 次，*Tōřāh*（托¯喇¯°）里一次也没有；以阿拉米语出现 26 次，在以斯拉记和但以理书里。第一次是 约书亚记 10:1。
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/places/asia/israeli-political-geography/jerusalem)，见“Jerusalem”条：埃及的诅咒文书，那里的写法大概读作 *rushalimum*；阿马尔奈的书信；以及最有可能的意思，“Shalem 的根基”。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יְרוּשָׁלַםִ 条。书中说词根和意思都可疑，列出了各种读法，并指出写了 *yod* 的那五节。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 141 次。
 
 ## Formes
 
@@ -67,3 +78,5 @@ Yeroushalayim · Yerushalaim
 ## Source
 
 3389 · יְרוּשָׁלַיִם
+G2419 · Ἰερουσαλήμ
+G2414 · Ἱεροσόλυμα

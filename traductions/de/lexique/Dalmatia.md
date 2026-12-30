@@ -30,6 +30,6 @@ Der, der dorthin geht: [[Titos|Titos]]. Die anderen, die fehlen: [[Demas|Dēmas]
 
 ## Source
 
-— · Δαλματία
+G1149 · Δαλματία
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

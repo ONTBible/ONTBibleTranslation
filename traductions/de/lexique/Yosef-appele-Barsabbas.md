@@ -16,6 +16,16 @@ Den Zwölf fehlt ein Mann, denn [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], der [[Yeh
 
 Zwei Männer kommen infrage: Yōséf und [[Mattityah-choisi-par-le-sort|Mattithyāh]] (*Apostelgeschichte* 1:23). Man betet, dann wirft man das Los. Das Los fällt auf den anderen. Yōséf hatte also alles von Anfang an gesehen. Kein Buch spricht vor diesem Tag von ihm, und danach auch nicht.
 
+## Auf Griechisch
+
+*i-o-SSÄF* — betont wird *SSÄF*.
+
+*bar-ssab-BASS* — betont wird *BASS*.
+
+*i-U-sstoss* — betont wird *U*.
+
+Ein einziger Vers nennt seine drei Namen (*Apostelgeschichte* 1:23), und das Griechische behandelt sie nicht gleich. (*Iōsēf* / Ἰωσήφ) bleibt ohne Endung. (*Barsabbas* / Βαρσαββᾶς) und (*Ioustos* / Ἰοῦστος) haben eine und werden dekliniert: Der Vers schreibt übrigens *Barsabban*, mit einem *n*.
+
 ## Derselbe Name
 
 Neun weitere Personen tragen ihn.
@@ -39,5 +49,8 @@ Neun weitere Personen tragen ihn.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
+G923 · Βαρσαββᾶς
+G2459 · Ἰοῦστος
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἰωσήφ. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

@@ -54,3 +54,6 @@ Los dos sentidos se tocan. En uno y en otro, todo se decide en el ojo del que mi
 ## Source
 
 2580 · חֵן
+
+Nature : mot
+Thème : pensée et désir

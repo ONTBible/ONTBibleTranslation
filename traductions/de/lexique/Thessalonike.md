@@ -5,7 +5,7 @@
 *théss-ssa-lo-NI-kä* — betont wird *NI*.
 
 - *th*: das *th* im englischen *think*: Die Zungenspitze berührt die Zähne, und die Luft strömt durch.
-- *ss* (geschrieben *s*): immer scharf wie in „Wasser“, und am Wortende deutlich zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 
 ## Der **Shém**
 
@@ -42,4 +42,4 @@ Die von dort kommen: [[Aristarkhos]], [[Sekoundos]]. Der sein Haus öffnet: [[Ia
 
 ## Source
 
-— · Θεσσαλονίκη
+G2332 · Θεσσαλονίκη

@@ -42,6 +42,14 @@ The book closes with a list of fathers and sons. From Boʿaz and [[Rut|Řūth]] 
 
 The same **shém** is read on one of the two pillars that [[Shelomoh|Shəlomoh]] sets up in front of the entrance hall of the house of **YHWH**: *Yākhīn* on the right, ==*Boʿaz* on the left== (*1 Kings* 7:21). It is the same word, letter for letter. In *Chronicles*, the Septuagint translates it as “*Strength*” (*2 Chronicles* 3:17). Why the pillar has this name, the text does not say. ==It does not connect it with the man==, and the ONT does not do so in its place.
 
+## In Greek
+
+*BOH-ays* — the stress is on *BOH*.
+
+*BOH-ohs* — the stress is on *BOH*.
+
+The name is written in two ways: (*Boes* / Βόες) in *Matthew* 1:5, (*Boos* / Βόος) in *Luke* 3:32. The *ʿ* of (*Boʿaz* / בֹּעַז) has dropped out, because Greek does not have this sound. The *z* has become *s*. As for the *a*, it is *e* in one and *o* in the other: only this vowel separates them.
+
 ## See also
 
 His house: [[Rut|Řūth]], his **ʾishshāh**, [[ʿŌvéd]] his son, [[Yishai|Yishay]] and [[Dāwid]] after him. His mother according to *Mattithyāhū*: [[Řāḥāv]].
@@ -53,7 +61,10 @@ The one who set him in motion: [[Naʿomi|Noʿŏmī]].
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it twenty-four times: twenty in *Ruth*, two for the man in *1 Chronicles* 2, and two for the pillar.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בֹּעַז. They suggest “*quickness*” for the man, with a question mark, and call the meaning of the pillar obscure.
 - [The Septuagint, Greek text of the Brenton edition](https://ebible.org/grcbrent/2CH03.htm), *2 Chronicles* 3:17 — the pillar on the left is called *Iskhus*, “*Strength*”.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 3 times.
 
 ## Source
 
 1162 · בֹּעַז
+G1003 · Βόες
+G1003 · Βόος

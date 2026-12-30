@@ -22,7 +22,7 @@ Yet he often calls him back. The text gives the reason: he hopes that [[Shaʾul-
 
 ## Two years without a decision
 
-Two years go by. Another governor, [[Festos|Fēstos]], takes his place. Fēlix leaves without having judged. He wants to please the [[Yehudah|Yəhūdīm]], and he leaves [[Shaʾul-de-Tarsos|Shāʾūl]] in chains (*Acts of the Apostles* 24:27).
+Two years go by. Another governor, [[Festos|Fēstos]], takes his place. Fēlix leaves without having judged. He wants to please the [[Ioudaioi|Yəhūdīm]], and he leaves [[Shaʾul-de-Tarsos|Shāʾūl]] in chains (*Acts of the Apostles* 24:27).
 
 ## See also
 
@@ -35,6 +35,6 @@ Two years go by. Another governor, [[Festos|Fēstos]], takes his place. Fēlix l
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5344 · Φῆλιξ
 
 This name comes to us only from the Greek of the New Testament: Φῆλιξ.

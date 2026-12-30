@@ -13,7 +13,7 @@
 
 ## Expulsado de Rōmē
 
-Akulas es un Yəhūdī nacido en el [[Pontos]], a orillas del mar Negro. Vive en [[Rome|Rōmē]] con [[Priskilla]], su **ʾishshāh**. El emperador [[Klaudios]] ordena a todos los [[Yehudah|Yəhūdīm]] que abandonen la ciudad. Ellos parten y llegan a [[Korinthos]] (*Hechos de los Apóstoles* 18:2).
+Akulas es un Yəhūdī nacido en el [[Pontos]], a orillas del mar Negro. Vive en [[Rome|Rōmē]] con [[Priskilla]], su **ʾishshāh**. El emperador [[Klaudios]] ordena a todos los [[Ioudaioi|Yəhūdīm]] que abandonen la ciudad. Ellos parten y llegan a [[Korinthos]] (*Hechos de los Apóstoles* 18:2).
 
 ## El mismo oficio que Shāʾūl
 
@@ -38,6 +38,6 @@ Su **ʾishshāh**: [[Priskilla]].
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G207 · Ἀκύλας
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀκύλας.

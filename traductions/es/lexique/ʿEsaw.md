@@ -40,6 +40,14 @@ Los dos hermanos enterrarán juntos a su padre (*Génesis* 35:29).
 
 Mucho más tarde, [[Malʾākhī]] retoma la pareja de los dos hermanos: «*amé a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], y a ʿÉsāw lo odié*» (*Malaquías* 1:2-3). Los dos verbos son los que *Génesis* 29:30-31 emplea para ==la esposa preferida y la otra==: dicen una elección dentro de una casa, y el texto no los comenta más. *Romanos* 9:13 cita el versículo, y *Hebreos* 12:16-17 recuerda la primogenitura vendida por un plato.
 
+## En griego
+
+*e-SAU* — el acento va en *SAU*.
+
+El Nuevo Testamento lo llama (*Ēsau* / Ἠσαῦ). La *ʿ* del comienzo se ha caído, por falta de una letra para escribirla. La *w* del final se ha vuelto la vocal *u*.
+
+El nombre no tiene terminación griega, y no cambia nunca: es la misma forma cuando su padre lo bendice (*Hebreos* 11:20) y cuando vende su primogenitura (*Hebreos* 12:16).
+
 ## Ver también
 
 Su casa: [[Yitsḥāq]], su padre; [[Řivqāh]], su madre; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], su hermano; [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], su hijo; [[ʿĂmāléq]], su nieto.
@@ -56,3 +64,4 @@ Lo que su retrato nombró: [[ʾĔdōm]], el rojizo; [[Séʿīř]], el velludo.
 ## Source
 
 6215 · עֵשָׂו
+G2269 · Ἠσαῦ

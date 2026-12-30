@@ -46,6 +46,14 @@ Und dann schweigt der Text. Als das Haus vollendet ist, im sechsten Jahr von [[D
 
 *Matthäus* 1:12-13 und *Lukas* 3:27 behalten ihn in der Linie von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
+## Auf Griechisch
+
+*so-ro-ba-BÉL* — betont wird *BÉL*.
+
+Das Griechische schreibt (*Zorobabel* / Ζοροβαβέλ) für (*Zəřubbāvèl* / זְרֻבָּבֶל). Die beiden ersten Vokale werden zu *o*, und das *v* wird zu einem *b*. Am Ende kommt nichts hinzu.
+
+Im Hebräischen hört man darin [[Bavel|Bāvèl]]. Aber *Matthäus* 1:12 nennt diesen Ort *Babulōn*: Im selben Vers passen der Name des Mannes und der Name der Stadt nicht mehr ganz zusammen.
+
 ## Siehe auch
 
 Die zu ihm sprechen: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Die ihn ziehen lassen: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
@@ -59,7 +67,9 @@ Was ihm versprochen wird: **lāqaḥ**, **řūaḥ**.
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort einundzwanzigmal: siebenmal in *Haggai*, fünfmal in *Esra*, viermal in *Sacharja*, dreimal in *Nehemia*, zweimal in *1. Chronik*.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort זְרֻבָּבֶל. Wohl das babylonische *Zēr-Bābili*, „*Same von Babylon*“, ein in den Inschriften häufiger Name.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, unter dem Stichwort פֶּחָה. Der Titel des Statthalters kommt vom akkadischen *paḫātu*.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 3-mal.
 
 ## Source
 
 2216 · זְרֻבָּבֶל
+G2216 · Ζοροβαβέλ

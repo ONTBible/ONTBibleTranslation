@@ -4,7 +4,7 @@
 
 *sün-TÜ-kheh* — the stress is on *TÜ*.
 
-- *s*: always as in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 - *ü*: a sound English does not have: say *ee*, and round your lips as if for *oo*.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
@@ -25,6 +25,6 @@ He also says why they matter: “*They fought alongside me for the announcement*
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G4941 · Συντύχη
 
 This name comes to us only from the Greek of the New Testament: Συντύχη.

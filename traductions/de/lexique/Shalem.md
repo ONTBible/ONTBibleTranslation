@@ -25,6 +25,14 @@ Andere haben weiter im Norden gesucht. In *Genesis* 33:18 kommt [[Yaʿaqov-fils-
 
 Dann bekommt die Szene eine besondere Farbe. Lange vor [[Dawid|Dāwid]], lange vor dem Tempel gab es dort einen König, und dieser König war **kohén** von **ʾÉl ʿÈlyōn**. ==Die Stadt hatte schon ihren Dienst, bevor es das Volk gab.==
 
+## Auf Griechisch
+
+*ssa-LÄM* — betont wird *LÄM*.
+
+Der Brief an die *Hebräer* schreibt (*Salēm* / Σαλήμ). Das Griechische hat den Laut *sh* nicht: Es hat ein *s* gesetzt. Der Rest des Namens ist unverändert.
+
+Im Hebräischen sind seine Buchstaben die von **shālōm**. Wer nur Griechisch las, konnte das nicht erraten. Darum sagt es ihm der Brief: König von *Salēm*, „*das heißt König des Friedens*“ (*Hebräer* 7:2).
+
 ## Siehe auch
 
 Der König: [[Malkī-Tsèdèq]].
@@ -38,7 +46,9 @@ Wo die Begegnung stattfindet: das Tal von [[Shāwéh]].
 - [Flavius Josephus, *Jüdische Altertümer*, I, 10](https://www.gutenberg.org/ebooks/2848), englische Übersetzung von William Whiston: „*Später nannte man Salem Jerusalem*“.
 - [Die Septuaginta, *Genesis*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), die alte griechische Übersetzung, im Vers 33:18: „*nach Salem, der Stadt Sichem*“.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, S. 268: *Uru-salim*, der Name von Jerusalem auf den Tafeln von Amarna, und die Kurzform, die man dort nicht findet.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 8004 · שָׁלֵם
+G4532 · Σαλήμ

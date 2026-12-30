@@ -47,6 +47,14 @@ The Chronicler, explaining why [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] lost h
 
 The *Bəřīth Ḥădāshāh* keeps the man and the image. The line in *Matthew* passes through him, and names Tamar with him (*Matthew* 1:2-3). And the *Maḥăzéh Yōḥānān* takes up the lion: ==the lion of the tribe of Yəhūdāh== is announced to the one who sees the vision — he looks, and sees a lamb standing, as if slaughtered (*Revelation* 5:5-6).
 
+## In Greek
+
+*ee-OO-dahs* — the stress is on *OO*.
+
+*Matthew* calls him (*Ioudas* / Ἰούδας). Greek does not write an *h* in the middle of a word: *Yəhū-* has tightened into *Iou-*. An *s* finishes the name, and it can change with the role of the name in the sentence: *Ioudan* in *Matthew* 1:2, *Iouda* in *Luke* 3:33.
+
+The homage that his mother gave to **YHWH** when she named him is no longer heard.
+
 ## See also
 
 His house: [[Léʾāh]] his mother, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] his father; his brothers [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], and [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], for whom he makes himself answerable. The place of the sale: [[Dotan|Dothān]].
@@ -79,9 +87,11 @@ Eleven other people bear it.
 - [The Septuagint, Greek text of the Brenton edition](https://ebible.org/grcbrent/GEN49.htm), *Genesis* 49:10 — *ta apokeimena autō*, “what is reserved for him”.
 - [Targum of Onqelos, *Genesis* 49:10](https://www.sefaria.org/Onkelos_Genesis.49.10): the awaited king, “to whom the kingship belongs”, and [Rashi, on the same verse](https://www.sefaria.org/Rashi_on_Genesis.49.10): the same reading, then *shay lō*, “a gift for him”.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יָדָה: to throw, then, in the causative form, to give homage, to acknowledge.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 3 times.
 
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
 In the Hebrew text, this name has the number 3063: there it names the tribe, the country and the kingdom much more often than the man from whom they have their name.

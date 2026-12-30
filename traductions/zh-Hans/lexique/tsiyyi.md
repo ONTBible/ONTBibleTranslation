@@ -77,4 +77,7 @@ tsiyyi · tsiyyim · le-tsiyyim
 
 6728 · צִיִּי
 
+Nature : mot
+Thème : bêtes et plantes
+
 希伯来文本只用复数：*tsiyyīm* 四次，*lə-tsiyyīm* 两次。单数 צִיִּי 是词典里的形式，没有哪一节这样写过。*Tsī*，船，是另一个词（6716）。

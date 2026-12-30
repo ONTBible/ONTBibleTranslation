@@ -55,3 +55,6 @@ His name comes back only once in the Hebrew Bible, in a psalm addressed to a kin
 ## Source
 
 6664 · צֶדֶק
+
+Nature : mot
+Thème : justice et faute

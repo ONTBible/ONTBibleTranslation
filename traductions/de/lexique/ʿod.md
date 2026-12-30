@@ -55,3 +55,6 @@ Ein alter jüdischer Kommentar berichtet etwas Überraschendes. Nach Rabbi Simon
 ## Source
 
 5750 · עוֹד
+
+Nature : mot
+Thème : petits mots

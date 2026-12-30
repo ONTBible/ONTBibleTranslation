@@ -61,8 +61,11 @@
 
 ## Formes
 
-שָׁלוֹם · בְּשָׁלוֹם · לְשָׁלוֹם · הֲשָׁלוֹם · וְשָׁלוֹם · שְׁלוֹמִי
+shalom · be-shalom · le-shalom · ha-shalom · we-shalom · shelomi
 
 ## Source
 
 7965 · שָׁלוֹם
+
+Nature : mot
+Thème : taille et qualité

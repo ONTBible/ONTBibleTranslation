@@ -58,3 +58,6 @@ El «si» hace falta. El mismo canto está copiado en el libro de *Samuel*, y al
 ## Source
 
 6038 · עֲנָוָה
+
+Nature : mot
+Thème : taille et qualité

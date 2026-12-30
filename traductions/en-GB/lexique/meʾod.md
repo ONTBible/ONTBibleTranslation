@@ -28,7 +28,7 @@ The *Shəmaʿ* asks you to love **YHWH** with all your **lévāv**, with all you
 
 You cannot say “with all your very”. Here, *məʾod* is a noun: ==abundance, strength==, everything a person has to draw on. The King James Version says “with all thy might”, and other English Bibles say “strength”.
 
-“Might” is a happy choice, because English has walked the same road. *Might* is strength. A *mighty* blow is a strong one. And in American English you can still hear that a meal was *mighty* good, or that someone is *mighty* tired. ==The strength has gone, and what is left is “very”.== Hebrew did it with one word, *məʾod*, and kept both ends.
+“Might” is a happy choice, because English has walked the same road. *Might* is strength. A *mighty* blow is a strong one. And in some places you can still hear that a meal was *mighty* good, or that someone is *mighty* tired. ==The strength has gone, and what is left is “very”.== Hebrew did it with one word, *məʾod*, and kept both ends.
 
 The neighbouring languages kept the older meaning too: in Akkadian, *maʾādu* means “to be numerous”.
 
@@ -65,7 +65,7 @@ A few chapters later, the same pair speaks of [[Sedom|Sədom]]: their **ḥattā
 - [Gesenius, Kautzsch and Cowley, *Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/133), 1910, section 133: neither comparative nor superlative in Hebrew, and the turns of phrase that replace them, with 1 Samuel 16:11, Genesis 9:25 and Isaiah 6:3.
 - [Ramban](https://www.sefaria.org/Ramban_on_Genesis.1.31), thirteenth century, and [Sforno](https://www.sefaria.org/Sforno_on_Genesis.1.31), sixteenth century, on *Genesis* 1:31.
 - [*Deuteronomy* 6:5 in several English Bibles](https://biblehub.com/deuteronomy/6-5.htm): “might” in the King James Version and the English Standard Version, “strength” in the New International Version and the New Living Translation.
-- *Cambridge Dictionary*, under [*might*](https://dictionary.cambridge.org/dictionary/english/might), “power, strength, or force”, and [*mighty*](https://dictionary.cambridge.org/dictionary/english/mighty): as an informal adverb, mainly American, “very”.
+- [*The American Heritage Dictionary*](https://www.ahdictionary.com/word/search.html?q=mighty), fifth edition, under *might*, “great power or force”, and *mighty*: as an informal adverb, “to a great degree; extremely”.
 
 ## Formes
 
@@ -74,3 +74,6 @@ meʾod · meʾod meʾod
 ## Source
 
 3966 · מְאֹד
+
+Nature : mot
+Thème : petits mots

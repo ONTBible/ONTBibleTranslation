@@ -87,4 +87,7 @@ saʿir · seʿirim · la-seʿirim · u-seʿirim · we-saʿir · we-la-seʿirim �
 
 8163 c · שָׂעִיר
 
+Nature : mot
+Thème : bêtes et plantes
+
 Drei Wörter schreiben sich gleich, und die Wörterbücher trennen sie durch einen Buchstaben. 8163 a: „behaart“, vom Mann aus *Genesis* 27:11 und 27:23 gesagt. 8163 b: der Bock, 53 Stellen. 8163 c, das Wort dieser Seite: die vier Stellen, an denen das Wort Wesen bezeichnet, die, denen man opferte, und die, die in den Ruinen umgehen.

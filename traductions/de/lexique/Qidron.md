@@ -40,6 +40,14 @@ Doch [[Yirmeyahu|Yiřməyāhū]] sieht einen Tag, an dem dieses ganze Tal, mit s
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] geht mit seinen Jüngern hinaus, „*auf die andere Seite des Baches Kedrōn*“, wo ein Garten war (*Johannes* 18:1). *Matthäus* und *Markus* nennen den Ort [[Gat-Shemanim|Gath-Shəmānīm]]. Dort kommt man, um ihn festzunehmen.
 
+## Auf Griechisch
+
+*ké-DRON* — betont wird *DRON*.
+
+*Johannes* nennt den Bach (*Kedrōn* / Κεδρών). Das *q* des Hebräischen, ein *k* ganz hinten im Mund, wird zu einem einfachen *k*, und das *i* wird zu einem *e*. Alles andere ist da, in derselben Reihenfolge: *d*, *r*, *ō*, *n*.
+
+Das *e* ist im französischen „Cédron“ geblieben. Die deutschen Bibeln schreiben „Kidron“, mit dem *i* des Hebräischen.
+
 ## Siehe auch
 
 Die Stadt: [[Yerushalayim|Yəřūshālayim]]. Der Garten: [[Gat-Shemanim|Gath-Shəmānīm]]. Die ihn überqueren: [[Dawid|Dāwid]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Der, dem es verboten ist: [[Shimʿi-fils-de-Geraʾ|Shimʿī]].
@@ -53,3 +61,4 @@ Die Stadt: [[Yerushalayim|Yəřūshālayim]]. Der Garten: [[Gat-Shemanim|Gath-Sh
 ## Source
 
 6939 · קִדְרוֹן
+G2748 · Κεδρών

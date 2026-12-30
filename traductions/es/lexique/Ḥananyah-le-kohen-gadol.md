@@ -18,6 +18,12 @@
 
 Cinco días más tarde, Ḥănanyāh baja a [[Kaisareia-au-bord-de-la-mer|Kaisareia]] con unos ancianos y un abogado, [[Tertullos]]. Viene a acusar a [[Shaʾul-de-Tarsos|Shāʾūl]] ante el gobernador (*Hechos de los Apóstoles* 24:1).
 
+## En griego
+
+*ha-na-NI-as* — el acento va en *NI*.
+
+En *Hechos de los Apóstoles* se lo llama (*Hananias* / Ἁνανίας), en 23:2 y en 24:1. El griego no tiene la *ḥ* del hebreo: conserva solamente un soplo, *h*, al comienzo. Se encuentra también *Ananias*, sin ese soplo. El final *-yāh* se ha vuelto *-ias*, una terminación griega. *Yāh*, la forma corta de **YHWH**, ya no se oye en él.
+
 ## El mismo nombre
 
 Otras quince personas lo llevan.
@@ -47,5 +53,6 @@ Otras quince personas lo llevan.
 ## Source
 
 — · חֲנַנְיָה
+G367 · Ἁνανίας
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἀνανίας. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

@@ -33,6 +33,6 @@ Im Brief an die Leute in [[Kolossai]] reist Onēsimos mit [[Tukhikos]]. Sie brin
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3682 · Ὀνήσιμος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ὀνήσιμος.

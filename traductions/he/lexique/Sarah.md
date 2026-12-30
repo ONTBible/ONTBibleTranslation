@@ -33,6 +33,14 @@
 
 זמן רב אחר כך יאמר **nāvīʾ** למיואשים: "*הביטו אל [[ʾAvřāhām|אברהם]] אביכם, ואל שרה שילדה אתכם*" (*ישעיהו* 51:2).
 
+## ביוונית
+
+הוגים *SAR-ra*, וההטעמה על *SAR*.
+
+היוונית כותבת (*Sarra* / Σάρρα), עם *r* כפולה, ואילו בעברית יש רק ר אחת. האות ה שבסוף, שלא נשמעה, כבר אינה נכתבת.
+
+מאחר שהשם מסתיים ב־*a*, הוא נוטה כמו שם יווני: *Sarras* פירושו "של שרה" (*אל הרומיים* 4:19). בעברית שומעים בו "נסיכה". ביוונית כבר אין שומעים זאת.
+
 ## ראו גם
 
 מה שהייתה קודם: [[Sarai|שרי]].
@@ -45,7 +53,9 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך שָׂרָה: "*נסיכה*".
 - [ג'ון סקינר, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, עמ' 295: שָׂרַי ושָׂרָה, וסיומת הנקבה העתיקה.
 - הערך ["Sarah", *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sarah): הפירושים שהוצעו לשם, וקניית הקבר כדין.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 4.
 
 ## Source
 
 8283 · שָׂרָה
+G4564 · Σάρρα

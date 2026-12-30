@@ -37,6 +37,6 @@ La que sirve a la asamblea: [[Foibe|Foibē]]. Los que se embarcan: [[Priskilla|P
 
 ## Source
 
-— · Κεγχρεαί
+G2747 · Κεγχρεαί
 
 Este nombre solo nos llega por el griego.

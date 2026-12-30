@@ -47,6 +47,12 @@ Mit Sicherheit weiß man es nicht. Am häufigsten verbindet man es mit dem assyr
 
 [[ʿEden|ʿÉdèn]] und [[gan|der Garten]], dessen Weg sie bewachen. **Malʾākh**, eine andere Art von Wesen: Der eine wird geschickt, der andere bleibt stehen und wacht.
 
+## Auf Griechisch
+
+*ché-RUB* — betont wird *RUB*.
+
+Das Wort kommt nur ein einziges Mal vor, in der Mehrzahl: (*Kheroubin* / Χερουβίν), in *Hebräer* 9:5. Das Griechische übersetzt nicht, es schreibt ab (*kəřuvīm* / כְּרֻבִים). Das *k* wird zu einem *kh*, das *v* zu einem *b*. Es behält sogar die hebräische Endung der Mehrzahl, mit einem *n* statt des *m*. In der Einzahl ergibt das *Kheroub*.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um 1008. Das Wort steht dort 91-mal, davon 31-mal bei Yəḥèzqéʾl.
@@ -54,6 +60,7 @@ Mit Sicherheit weiß man es nicht. Am häufigsten verbindet man es mit dem assyr
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), Band K, S. 559, unter dem Stichwort *kurību*: „Gestalt eines Schutzgeistes mit nicht menschlichen Zügen“. Die Inschriften von Asarhaddon werden dort zitiert.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort כְּרוּב, für die Einteilung der Stellen.
 - [Genesis 3:24 in fünf deutschen Bibeln](https://www.bibleserver.com/LUT.EU.ELB.GNB.ZB/1.Mose3%2C24): „Cherubim“ in der Lutherbibel und der Elberfelder, „Kerubim“ in den drei anderen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Formes
 
@@ -62,3 +69,7 @@ keruvim · kəřuvīm · kəřūv
 ## Source
 
 3742 · כְּרוּב
+G5502 · Χερούβ
+
+Nature : mot
+Thème : Temple et offrande

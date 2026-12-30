@@ -53,3 +53,6 @@ The two words are found together in four other verses. An Assyrian general mocks
 ## Source
 
 6098 · עֵצָה
+
+Nature : mot
+Thème : pensée et désir

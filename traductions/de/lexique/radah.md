@@ -54,3 +54,6 @@ Ein Kapitel weiter hat dieselbe Aufgabe andere Wörter. Der Mensch kommt in den 
 ## Source
 
 7287 a · רָדָה
+
+Nature : verbe
+Thème : royauté et guerre

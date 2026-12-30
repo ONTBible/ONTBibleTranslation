@@ -12,7 +12,7 @@
 
 ## העיר
 
-זה הנמל הגדול של [[Mitsrayim|מצרים]]. סוללה מחברת את החוף אל אי, ויוצרת שני נמלים. על האי עומד מגדל של אבן לבנה שגובהו יותר מ־100 מטר, הפארוס. בימיו של [[Shaʾul-de-Tarsos|שאול]] רק [[Rome|רומא]] גדולה ממנה. [[Yehudah|יהודים]] רבים חיים בה, ברובע משלהם, עם בתי הכנסת שלהם.
+זה הנמל הגדול של [[Mitsrayim|מצרים]]. סוללה מחברת את החוף אל אי, ויוצרת שני נמלים. על האי עומד מגדל של אבן לבנה שגובהו יותר מ־100 מטר, הפארוס. בימיו של [[Shaʾul-de-Tarsos|שאול]] רק [[Rome|רומא]] גדולה ממנה. [[Ioudaioi|יהודים]] רבים חיים בה, ברובע משלהם, עם בתי הכנסת שלהם.
 
 ==שם תורגם המקרא מעברית ליוונית==, החל במאה השלישית לפני הספירה. התרגום הזה נקרא תרגום השבעים. [[Shaʾul-de-Tarsos|שאול]] מצטט אותו לעיתים קרובות באיגרותיו.
 
@@ -33,9 +33,9 @@
 ## מניין אנחנו יודעים
 
 - ==הנוסח היווני==, במהדורת [SBLGNT](https://sblgnt.com/), 2010. שם העיר לא מופיע בו; "אלכסנדרוני" או "מאלכסנדריה" מופיע בו ארבע פעמים, תמיד ב*גבורות הנביאים*.
-- [הערך "Alexandria", *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/alexandria.html), 1939: הייסוד, הסוללה, המגדל, הרובע של ה[[Yehudah|יהודים]], והתרגום היווני.
+- [הערך "Alexandria", *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/alexandria.html), 1939: הייסוד, הסוללה, המגדל, הרובע של ה[[Ioudaioi|יהודים]], והתרגום היווני.
 - [הערך "Antioch, in Syria", *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/antioch-in-syria.html), 1939: שלוש הערים הגדולות ביותר באימפריה, רומא, אלכסנדריה ואנטיוכיה.
 
 ## Source
 
-— · Ἀλεξάνδρεια
+G221 · Ἀλεξανδρεύς

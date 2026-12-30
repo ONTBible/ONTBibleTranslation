@@ -47,3 +47,6 @@
 ## Source
 
 3533 · כָּבַשׁ
+
+Nature : verbe
+Thème : royauté et guerre

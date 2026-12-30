@@ -23,6 +23,6 @@ Las primicias son los primeros frutos de una cosecha. [[Asia]] es la provincia d
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G1866 · Ἐπαίνετος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἐπαίνετος.

@@ -17,6 +17,12 @@ Der erste [[ʿEr-fils-de-Yehudah|ʿÉř]] war der Erstgeborene von [[Yehudah-fil
 
 Jahrhunderte später trägt nun ein Nachkomme von [[Dawid|Dāwid]] diesen Namen. Sein Vater ist ein [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ]], sein Sohn heißt [[Elmodam|Elmōdam]] (*Lukas* 3:28-29).
 
+## Auf Griechisch
+
+*ÄR* — eine einzige Silbe.
+
+*Lukas* 3:28 schreibt (*Ēr* / Ἤρ). Von den beiden Buchstaben des Hebräischen, *ʿ* und *r*, behält das Griechische nur den zweiten: Für den ersten hat es kein Zeichen. Sein anderer Buchstabe, *ē*, ist ein Vokal. Das Hebräische zeigt ihn durch zwei Punkte unter dem Buchstaben an.
+
 ## Siehe auch
 
 Das Haus: [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ]], der Vater.
@@ -39,5 +45,6 @@ Zwei weitere Personen tragen ihn.
 ## Source
 
 — · עֵר
+G2262 · Ἤρ
 
-Das Neue Testament ist griechisch und schreibt diesen Namen nur so: Ἤρ. Das Hebräische, das hier steht, ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

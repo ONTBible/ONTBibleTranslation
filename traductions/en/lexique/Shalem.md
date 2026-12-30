@@ -25,6 +25,14 @@ Others have looked further north. In *Genesis* 33:18, [[Yaʿaqov-fils-de-Yitsḥ
 
 Then the scene takes on a particular color. Long before [[Dawid|Dāwid]], long before the Temple, there was a king there, and this king was a **kohén** of **ʾÉl ʿÈlyōn**. ==The city already had its service before the people existed.==
 
+## In Greek
+
+*sah-LEHM* — the stress is on *LEHM*.
+
+The letter to the *Hebrews* writes (*Salēm* / Σαλήμ). Greek does not have the sound *sh*: it uses an *s* instead. The rest of the name has not changed.
+
+In Hebrew, its letters are those of **shālōm**. A Greek reader could not guess it. So the letter tells him: king of *Salēm*, “*that is, king of peace*” (*Hebrews* 7:2).
+
 ## See also
 
 King: [[Malkī-Tsèdèq]].
@@ -38,7 +46,9 @@ Where the meeting takes place: the valley of [[Shāwéh]].
 - [Flavius Josephus, *Jewish Antiquities*, I, 10](https://www.gutenberg.org/ebooks/2848), English translation by William Whiston: “*later, Salem was called Jerusalem*”.
 - [The Septuagint, *Genesis*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), the old Greek translation, at verse 33:18: “*to Salem, a city of Shechem*”.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 268: *Uru-salim*, the name of Jerusalem in the Amarna tablets, and the short form, which is not found there.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 8004 · שָׁלֵם
+G4532 · Σαλήμ

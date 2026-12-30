@@ -39,6 +39,12 @@ Yōthām is buried in the city of [[Dawid|Dāwid]]. *2 Kings* 15:30 speaks of a 
 
 Three **nəvīʾīm** speak during his lifetime: [[Yeshaʿyahu|Yəshaʿyāhū]], [[Hosheaʿ|Hōshéaʿ]] and [[Mikhah|Mīkhāh]]. And his name appears in the list of the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:9).
 
+## In Greek
+
+*ee-oh-ah-THAHM* — the stress is on *THAHM*.
+
+*Matthew* 1:9 writes (*Iōatham* / Ἰωαθάμ) for (*Yōthām* / יוֹתָם). The *y* becomes an *i*, the *th* stays, and Greek does not add an ending. But there is one more *a* in the middle: where the Hebrew has two syllables, the Greek has four.
+
 ## See also
 
 Parents: [[ʿUzziyyahu|ʿUzziyyāhū]], the father, and [[Yerushaʾ|Yəřūshāʾ]], the mother.
@@ -57,9 +63,11 @@ Two other people bear it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 19 times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יוֹתָם.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 — · יוֹתָם
+G2488 · Ἰωαθάμ
 
 Several people bear this name; the number 3147 belongs to all of them.

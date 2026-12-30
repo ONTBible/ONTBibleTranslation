@@ -44,6 +44,14 @@ Another bearer, perhaps: [[Kéfāʾ]] is called [[Kefaʾ|Shimʿōn]] *bař Yōn�
 
 *Yōnāh*, which the ONT places in the **Nəvīʾīm**, among the Twelve. ==The only book of a **nāvīʾ** that is almost entirely a story==, and whose oracle fits in one line.
 
+## In Greek
+
+*ee-oh-NAHS* — the stress is on *NAHS*.
+
+In Greek, he is called (*Iōnas* / Ἰωνᾶς). The Hebrew (*Yōnāh* / יוֹנָה) ends with an *h* that is not heard. Greek drops it and puts an *s*, which can change with the role of the name in the sentence: “the sign of Yōnāh” is said with *Iōna*, without the *s* (*Matthew* 12:39). The “Jonas” that the King James Version writes in the New Testament comes from this form.
+
+In Hebrew, the name means “dove”. Greek keeps the sound and loses the bird.
+
 ## See also
 
 Where he goes, where he flees: [[Ninweh|Nīnəwéh]], [[Tařshīsh]], [[Yāfō]].
@@ -61,3 +69,4 @@ The bird of his name: [[Noaḥ]] and the **tévāh**.
 ## Source
 
 3124 · יוֹנָה
+G2495 · Ἰωνᾶς

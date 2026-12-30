@@ -48,8 +48,11 @@
 
 ## Formes
 
-יצא · ויצא · יצוא ושוב · תוצא הארץ · ותוצא הארץ · הוצא מן המקום · ויוצא אותו החוצה · אשר יצא ממעיך · השמש יצא על הארץ
+yatsaʾ · wa-yetseʾ · yatsoʾ wa-shuv · totseʾ ha-ʾaretz · wa-totseʾ ha-ʾaretz · hotseʾ min ha-maqom · wa-yotseʾ ʾoto ha-ḥutsah · ʾasher yetseʾ mi-meʿekha · ha-shemesh yatsaʾ ʿal-ha-ʾarets
 
 ## Source
 
 3318 · יָצָא
+
+Nature : verbe
+Thème : mouvement et geste

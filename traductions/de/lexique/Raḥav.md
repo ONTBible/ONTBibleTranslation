@@ -40,6 +40,16 @@ Als die Stadt fällt, lässt [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sie heraush
 
 *Hebräer* 11:31 zählt sie zu denen, die durch die **ʾĕmūnāh** standgehalten haben: Sie ist nicht mit den anderen umgekommen, weil sie die Kundschafter mit **shālōm** aufgenommen hatte. *Jakobus* 2:25 führt sie wegen ihrer Taten an: Sie hat die Gesandten aufgenommen und ==sie auf einem anderen Weg hinausgelassen==. Diese beiden schreiben Ῥαάβ, ohne Spur des Het.
 
+## Auf Griechisch
+
+*ra-AB* — betont wird *AB*.
+
+*ra-CHAB* — betont wird *CHAB*.
+
+Das Griechische schreibt diesen Namen auf zwei Arten: (*Rakhab* / Ῥαχάβ) bei *Matthäus*, (*Raab* / Ῥαάβ) in *Hebräer* und in *Jakobus*. In der zweiten Form berühren sich die beiden *a*, wo das Hebräische seinen Hauch hatte.
+
+Beide Formen enden mit einem *b*. Das Hebräische schreibt *b* und *v* mit demselben Buchstaben, und hier wird er als *v* gesprochen, wie das *w* in „Wasser“.
+
 ## Siehe auch
 
 Die Stadt: [[Yeriḥo|Yəřīḥō]]. Der, der sie verschont: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Ihr Sohn nach *Mattithyāhū*: [[Boʿaz]].
@@ -52,9 +62,12 @@ Nicht zu verwechseln: *řahav*, das Ungeheuer der Wasser, mit einem He.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter den Stichwörtern רָחָב, „*weit*“, und רַהַב, „*Sturm, Überheblichkeit*“: zwei verschiedene Wurzeln.
 - [Das Targum Jonathan zu *Josua* 2:1](https://www.sefaria.org/Targum_Jonathan_on_Joshua.2.1), für die Gastwirtin.
 - ==Der griechische Text== der Ausgabe der SBL (2010). Ῥαχάβ in *Matthäus* 1:5, Ῥαάβ in *Hebräer* 11:31 und *Jakobus* 2:25.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 3-mal.
 
 ## Source
 
 7343 · רָחָב
+G4460 · Ῥαάβ
+G4477 · Ῥαχάβ
 
 Das Ungeheuer der Wasser ist ein anderes Wort, und die Wörterbücher geben ihm eine eigene Nummer (7294, und 7293 in *ʾIyyōv* und in *Jesaja* 30:7): ein He, kein Het.

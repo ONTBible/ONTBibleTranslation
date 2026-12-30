@@ -31,6 +31,14 @@ In the Hebrew Bible, one other man leaves this way: [[ʾEliyyahu|ʾÉliyyāhū]]
 
 He lives nine hundred and sixty-two years (*Genesis* 5:20). In the list, only one man lives longer: his grandson [[Metoushelaḥ|Məthūshèlaḥ]].
 
+## In Greek
+
+*ee-AH-rayt* — the stress is on *AH*.
+
+*Luke* writes (*Iaret* / Ἰάρετ), in his list of ancestors (3:37). The *y* of *Yèřèd* has become an *i*, and the *d* at the end a *t*. No Greek ending has been added.
+
+The verb “to go down”, which the Hebrew lets us hear, is no longer heard in it.
+
 ## See also
 
 Line: [[Mahălalʾél]], the father; [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], the son.
@@ -49,9 +57,11 @@ One other person bears it.
 - [*Book of Jubilees*, translated by R. H. Charles](https://www.pseudepigrapha.com/jubilees/4.htm), chapter 4, verse 15.
 - [R. H. Charles, *The Book of Enoch*, chapter 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06), verse 6.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, page 131, who connects the name with “to go down” and cites these two books.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · יֶרֶד
+G2391 · Ἰάρετ
 
 Several people bear this name; the number 3382 belongs to all of them.

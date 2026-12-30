@@ -17,6 +17,14 @@ Among the sons of [[Dawid|Dāwid]] born in [[Yerushalayim|Yəřūshālayim]], th
 
 ==It is here that the two lists part.== The Hebrew books do not follow the descendants of [[Natan-fils-de-Dawid|Nāthān]]. *Luke* is the only one to speak of this Mattattāh.
 
+## In Greek
+
+*maht-tah-THAH* — the stress is on *THAH*.
+
+*Luke* calls him (*Mattatha* / Ματταθά). The Hebrew has a double *t* twice. The Greek keeps the first and renders the second by *th*.
+
+The *h* at the end, which is not heard in Hebrew, is not written. The name ends on its vowel, with no ending added.
+
 ## See also
 
 House: [[Natan-fils-de-Dawid|Nāthān]], the father.
@@ -38,5 +46,6 @@ One other person bears it.
 ## Source
 
 — · מַתַּתָּה
+G3160 · Ματταθά
 
-The New Testament is in Greek and writes this name only this way: Ματταθά. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

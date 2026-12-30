@@ -18,6 +18,14 @@ Fünf Männer dieser Liste haben einen Namen, der von einer empfangenen Gabe spr
 
 Dieser hier ist der Sohn von [[Shimʿi-fils-de-Iosekh|Shimʿī]] und der Vater von [[Maat|Maath]]. Über sein Leben weiß man nichts.
 
+## Auf Griechisch
+
+*mat-ta-THI-ass* — betont wird *THI*.
+
+In der Liste von *Lukas* heißt er (*Mattathias* / Ματταθίας). Das Griechische behält das doppelte *t* und das *th*. Es setzt ein *a*, wo das Hebräische *i* sagt, und das Ende *-yāh* wird zu *-ias*, das gebeugt wird: *Lukas* schreibt *Mattathiou*, „von Mattathias“.
+
+Den göttlichen Namen am Ende des hebräischen Namens erkennt man darin nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Shimʿi-fils-de-Iosekh|Shimʿī]], der Vater.
@@ -43,5 +51,6 @@ Fünf weitere Personen tragen ihn.
 ## Source
 
 — · מַתִּתְיָה
+G3161 · Ματταθίας
 
-Das Neue Testament ist griechisch und schreibt diesen Namen nur so: Ματταθίας. Das Hebräische, das hier steht, ist der Name, der dahinter steht.
+Das Hebräische hier ist der Name, der dahintersteht.

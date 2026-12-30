@@ -23,6 +23,14 @@ The book of *Zechariah* describes a great mourning in the land. Each family weep
 
 The gospel of *Luke* gives the list of the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. It goes back to [[Dawid|Dāwid]] by way of Nāthān (*Luke* 3:31). The one in *Matthew* goes by way of [[Shelomoh|Shəlomoh]] (*Matthew* 1:6).
 
+## In Greek
+
+*nah-THAHM* — the stress is on *THAHM*.
+
+*Luke* calls him (*Natham* / Ναθάμ). Everything is there except the last letter: the *n* of the Hebrew has become *m*.
+
+The name takes no Greek ending, and the article *tou*, “of”, is all that links it to his father. “He has given”, the meaning of the Hebrew name, can no longer be heard.
+
 ## See also
 
 Parents: [[Dawid|Dāwid]], the father, and [[Bat-Shevaʿ|Bath-Shèvaʿ]], the mother.
@@ -47,9 +55,11 @@ Five other people bear it.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under נָתָן.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 5416.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · נָתָן
+G3481 · Ναθάμ
 
 Several people bear this name; the number 5416 belongs to all of them.

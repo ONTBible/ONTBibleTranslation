@@ -61,3 +61,6 @@
 ## Source
 
 1 · אָב
+
+Nature : mot
+Thème : famille

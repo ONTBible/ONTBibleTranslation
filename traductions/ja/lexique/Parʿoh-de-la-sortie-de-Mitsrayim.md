@@ -48,6 +48,14 @@ Pařʿoh（パㇽʿオ）は起き上がり、暗い中で[[Mosheh|Moshèh]]（�
 
 では、彼自身はどうなったのでしょう。物語は、彼の馬、彼の戦車、彼の騎兵のことを語ります。**mèlèkh**（メレ゚ッㇸ）もいっしょに死んだとは、はっきり言っていません。ある詩は、**YHWH**が「*Pařʿoh（パㇽʿオ）とその軍を、海の中に振り落とした*」と歌います（*詩編* 136:15）。
 
+## ギリシア語で
+
+*fa-ra-O* — *O*を強く発音します。
+
+*ローマ書*では、(*Faraō* / Φαραώ)という名です。ヘブライ語が*p*と言うところを、ギリシア語は*f*と言います。*ʿ*（ʿァ）を書く文字はなく、その場所には*a*があります。
+
+この語に語尾はつきません。ファラオ「に」と言うのは、冠詞の*tō*です（*ローマ書* 9:17）。日本語の「ファラオ」は、このギリシア語の形から来ています。
+
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
@@ -67,9 +75,11 @@ Pařʿoh（パㇽʿオ）は起き上がり、暗い中で[[Mosheh|Moshèh]]（�
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、פַּרְעֹהの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、6547番。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 この名を持つ人は何人もいます。6547番は、その全員に共通の番号です。

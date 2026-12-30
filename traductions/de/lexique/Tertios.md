@@ -24,6 +24,6 @@ Fast der ganze *Römerbrief* sagt „ich“, und dieses „ich“ ist [[Shaʾul-
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5060 · Τέρτιος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Τέρτιος.

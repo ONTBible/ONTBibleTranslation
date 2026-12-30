@@ -72,3 +72,6 @@ melukhah · ha-melukhah · məlūkhāh
 ## Source
 
 4410 · מְלוּכָה
+
+Nature : mot
+Thème : royauté et guerre

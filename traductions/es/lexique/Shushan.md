@@ -24,13 +24,13 @@ Casi toda la historia ocurre aquí.
 
 El rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] da una fiesta de ciento ochenta días para sus grandes. Luego da otra, de siete días, para toda la gente de la ciudadela, en el jardín. Hay cortinas blancas y azules, columnas de mármol, lechos de oro y plata (*Ester* 1:4-6).
 
-[[Mordekhai|Mořdŏkhay]], un [[Yehudah|Yəhūdī]], vive allí. A [[ʾEster|ʾÈstéř]], su prima, se la llevan al palacio (*Ester* 2:5-8).
+[[Mordekhai|Mořdŏkhay]], un [[Ioudaioi|Yəhūdī]], vive allí. A [[ʾEster|ʾÈstéř]], su prima, se la llevan al palacio (*Ester* 2:5-8).
 
-Un día, sale de Shūshan una orden: matar a todos los [[Yehudah|Yəhūdīm]] del imperio. «*El rey y [[Haman|Hāmān]] se sentaron a beber, y la ciudad de Shūshan estaba trastornada*» (*Ester* 3:15).
+Un día, sale de Shūshan una orden: matar a todos los [[Ioudaioi|Yəhūdīm]] del imperio. «*El rey y [[Haman|Hāmān]] se sentaron a beber, y la ciudad de Shūshan estaba trastornada*» (*Ester* 3:15).
 
 Al final, [[Mordekhai|Mořdŏkhay]] sale de donde el rey con vestido azul y blanco, con una gran corona de oro. «*Y la ciudad de Shūshan gritó de alegría*» (*Ester* 8:15).
 
-El día previsto para matarlos, los [[Yehudah|Yəhūdīm]] pelean, y son ellos los que vencen. En Shūshan, eso dura dos días: matan a quinientos hombres, y luego a trescientos (*Ester* 9:6, 15). Por eso la fiesta cae allí un día más tarde que en otras partes (*Ester* 9:18-19).
+El día previsto para matarlos, los [[Ioudaioi|Yəhūdīm]] pelean, y son ellos los que vencen. En Shūshan, eso dura dos días: matan a quinientos hombres, y luego a trescientos (*Ester* 9:6, 15). Por eso la fiesta cae allí un día más tarde que en otras partes (*Ester* 9:18-19).
 
 ## Otros dos hombres
 

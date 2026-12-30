@@ -47,6 +47,14 @@ El Cronista, al explicar por qué [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] per
 
 La *Bəřīth Ḥădāshāh* guarda al hombre y la imagen. La línea de *Mateo* pasa por él, y nombra a Tamar con él (*Mateo* 1:2-3). Y el *Maḥăzéh Yōḥānān* retoma el león: al vidente le anuncian ==el león de la tribu de Yəhūdāh== — él mira, y ve un cordero de pie, como degollado (*Apocalipsis* 5:5-6).
 
+## En griego
+
+*i-U-das* — el acento va en *U*.
+
+*Mateo* lo llama (*Ioudas* / Ἰούδας). El griego no escribe *h* en medio de una palabra: *Yəhū-* se ha encogido en *Iou-*. Una *s* termina el nombre y permite declinarlo: *Ioudan* en *Mateo* 1:2, *Iouda* en *Lucas* 3:33.
+
+El homenaje que su madre rendía a **YHWH** al ponerle nombre ya no se oye.
+
 ## Ver también
 
 Su casa: [[Léʾāh]], su madre, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], su padre; sus hermanos [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], y [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], por quien responde. El lugar de la venta: [[Dotan|Dothān]].
@@ -79,9 +87,11 @@ Otras once personas lo llevan.
 - [La Septuaginta, texto griego de la edición Brenton](https://ebible.org/grcbrent/GEN49.htm), *Génesis* 49:10 — *ta apokeimena autō*, «lo que le está reservado».
 - [Targum de Onqelos, *Génesis* 49:10](https://www.sefaria.org/Onkelos_Genesis.49.10): el rey esperado, «de quien es la realeza», y [Rashi, sobre el mismo versículo](https://www.sefaria.org/Rashi_on_Genesis.49.10): la misma lectura, y luego *shay lō*, «un presente para él».
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יָדָה: lanzar, y luego, en la forma causativa, rendir homenaje, reconocer.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 3 veces.
 
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
 En el texto hebreo, este nombre lleva el número 3063: allí nombra a la tribu, al país y al reino con mucha más frecuencia que al hombre de quien ellos tienen su nombre.

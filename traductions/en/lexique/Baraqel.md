@@ -47,4 +47,6 @@ What he is: one of the **ʿīřīn**. And those born of them: the **gibbarayaʾ*
 
 — · ברקאל
 
+Langue : araméen
+
 The name is Aramaic. It is read on the fragments of Qumrân, without vowels (4Q203, and the list of leaders in the Aramaic book of Enoch). It appears in no book of the Hebrew text: so it has no number.

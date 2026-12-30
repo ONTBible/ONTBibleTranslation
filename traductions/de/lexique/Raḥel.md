@@ -33,6 +33,14 @@ Jahrhunderte später, als die Söhne ins Exil geführt werden, hört [[Yirmeyahu
 
 Und als am Tor von [[Beit-Leḥem|Béth Lèḥèm]] die Ältesten ihren Wunsch für das Haus von [[Boʿaz]] und [[Rut|Řūth]] aussprechen, nennen sie die beiden Schwestern zusammen: „*wie Řāḥél und wie [[Leʾah|Léʾāh]], die beide das Haus von [[Yisřāʾél]] gebaut haben*“ (*Rut* 4:11).
 
+## Auf Griechisch
+
+*ra-CHÄL* — betont wird *CHÄL*.
+
+*Matthäus* schreibt (*Rakhēl* / Ῥαχήλ). Das Griechische hat das *ḥ* nicht, diesen Hauch tief aus der Kehle. Es hat seinen Buchstaben *kh* an dessen Stelle gesetzt. Der Rest hat sich nicht verändert, und der Name bekommt keine Endung.
+
+Im Hebräischen ist *Řāḥél* auch das alltägliche Wort für das Mutterschaf. Im Griechischen ist es nur noch ein Name. Der Vorname „Rachel“ bewahrt die Spur dieses *kh*; in vielen deutschen Bibeln steht „Rahel“.
+
 ## Siehe auch
 
 Das Haus: [[Lāvān]], der Vater, [[Léʾāh]], die Schwester, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], ihr **ʾīsh**; [[Yosef-fils-de-Yaʿaqov|Yōséf]] und [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], ihre Söhne.
@@ -50,3 +58,4 @@ Das Verb für die, die Schafe scheren: **gāzaz**.
 ## Source
 
 7354 · רָחֵל
+G4478 · Ῥαχήλ

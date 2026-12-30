@@ -18,6 +18,14 @@ Unas mujeres caminan con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y los Doce. *Lucas* 
 
 Todas ayudan al grupo con lo que poseen. *Lucas* dice que esas mujeres habían sido curadas de espíritus malos o de enfermedades. ¿De qué fue curada Shōshannāh? No lo dice. Después ya no habla de ella.
 
+## En griego
+
+*su-SAN-na* — el acento va en *SAN*.
+
+En *Lucas*, se llama (*Sousanna* / Σουσάννα). El griego no tiene el sonido *sh*: las dos *sh* de *Shōshannāh* se convirtieron en dos *s*. La *ō* se convirtió en *ou*, que suena como una *u*, y la *h* del final ya no se escribe.
+
+La palabra hebrea es un nombre de flor, el lirio. El griego guarda sus sonidos y no la traduce.
+
 ## Cómo lo sabemos
 
 - ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
@@ -26,5 +34,6 @@ Todas ayudan al grupo con lo que poseen. *Lucas* dice que esas mujeres habían s
 ## Source
 
 — · שׁוֹשַׁנָּה
+G4677 · Σουσάννα
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Σουσάννα. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

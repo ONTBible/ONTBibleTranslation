@@ -42,6 +42,14 @@ Una de las cuatro *Bəsōřōth* lleva su nombre. A comienzos del siglo II, Pap�
 
 La ONT la coloca entre las *ʿÉdūyōth*, los tres testigos — en el sentido de *Deuteronomio* 19:15, donde un asunto se sostiene sobre la palabra de dos o tres. Su nombre marca allí la procedencia y la autoridad de un testimonio, sin decidir qué mano sostuvo el cálamo.
 
+## En griego
+
+*math-THAI-os* — el acento va en *THAI*.
+
+El Nuevo Testamento lo llama (*Maththaios* / Μαθθαῖος); se encuentra también la forma *Matthaios* (Ματθαῖος). El griego conserva el comienzo del nombre y sustituye el resto por *-aios*, un final que se declina: *Maththaion* cuando se habla de él.
+
+Por eso el final hebreo *-yāhū*, que lleva el Nombre divino, ya no se oye. De ahí viene nuestro «Mateo».
+
 ## Ver también
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], que lo llama. [[Toma|Toma]], con quien las listas lo emparejan. [[Kéfāʾ]], [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] y los demás de los Doce.
@@ -61,6 +69,7 @@ Otra persona lo lleva.
 - [Eusebio de Cesarea, *Historia eclesiástica* III, 39](https://www.newadvent.org/fathers/250103.htm), hacia el año 325, para la frase de Papías.
 - [*1 Macabeos* 2](https://www.newadvent.org/bible/1ma002.htm), en el griego: *Mattathias*, **kohén**, establecido en Mōdeïn.
 - [Josefo, *Autobiografía*](https://en.wikisource.org/wiki/The_Life_of_Flavius_Josephus), hacia el año 95, en el capítulo 1, donde da su linaje.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 5 veces.
 
 ## Formes
 
@@ -69,5 +78,6 @@ Mattityah
 ## Source
 
 — · מַתִּתְיָהוּ
+G3156 · Μαθθαῖος
 
 Varias personas llevan este nombre; el número 4993 es el de todas ellas.

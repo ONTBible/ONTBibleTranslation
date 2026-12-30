@@ -41,6 +41,14 @@
 
 אחר כך עובר הפרק *דברי הימים א׳* 2 אל ילדיו של [[Yeraḥmeʾel-fils-de-Ḥetsron|ירחמאל]], בכורו. כמעט כל רשימת השבט, בפרק הזה, באה מחצרון.
 
+## ביוונית
+
+הוגים *hes-ROM*, וההטעמה על *ROM*.
+
+בפסוקים *מתי* 1:3 ו*לוקס* 3:33 כתוב (*Hesrōm* / Ἑσρώμ). ליוונית אין לא ח ולא צ: הראשונה נעשית נשיפה, *h*, והשנייה *s*. בסוף, ה־*n* של העברית נעשתה *m*. שום סיומת לא נוספה.
+
+כבר לא מזהים בו את *חָצֵר*, השטח שגדר סוגרת אותו.
+
 ## ראו גם
 
 הבית: האב [[Perets-fils-de-Yehudah|פרץ]].
@@ -63,9 +71,11 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך חֶצְרוֹן.
 - [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 2696.
 - [אתר STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), בית טינדייל, קיימברידג'. הרשימה הזאת מפרידה בין אנשים שנושאים אותו שם.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 3.
 
 ## Source
 
 — · חֶצְרוֹן
+G2074 · Ἑσρώμ
 
 כמה אנשים נושאים את השם הזה; המספר 2696 משותף לכולם.

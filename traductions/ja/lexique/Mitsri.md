@@ -41,6 +41,14 @@
 
 「エジプト人」と言うと、旅券のことが思い浮かびます。ヘブライ語の語が言うのは、==どこから来たか==、それだけです。そこでONTは、Mitsřī（ミツリー）、[[Mitsrayim|Mitsřīth]]（ミツリーㇲ゚）、[[Mitsrayim|Mitsřīm]]（ミツリーㇺ）と書きます。物や、言葉や、称号については「[[Mitsřayim]]（ミツライィㇺ）の」と言います。
 
+## ギリシア語で
+
+*ai-GÜP-ti-os* — *GÜP*を強く発音します。
+
+この国の人は(*Aiguptios* / Αἰγύπτιος)といいます。ヘブライ語の言葉を写したものではありません。ギリシア語は、自分たちがこの国を呼ぶ名、*Aiguptos*（Αἴγυπτος）から作っています。
+
+けれども、していることはヘブライ語と同じです。一方は国の名に*-ī*をつけ、もう一方は自分の国名の終わりを*-ios*（イオㇲ′）にします。日本語の「エジプト人」の「エジプト」は、ギリシア語のほうの名です。
+
 ## あわせて読む
 
 国：[[Mitsřayim]]（ミツライィㇺ）。この語で最初に呼ばれる女：[[Hāgāř]]（ハーガーㇽ）。
@@ -52,6 +60,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。住む人を言う語は30回出てきます。男が19回、女が4回、何人かをまとめて言うのが7回です。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מִצְרִיとמִצְרַיִםの項：すべての形と、*-ayim*という終わりについての議論。
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、מִצְרִיの語：国の名と、出身を表す*-ī*。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は5回出てきます。
 
 ## Formes
 
@@ -60,3 +69,4 @@ Mitsri · Mitsrit · Mitsrim
 ## Source
 
 4713 · מִצְרִי
+G124 · Αἰγύπτιος

@@ -23,6 +23,14 @@
 
 ONT 喜欢从他的名字里听出“派遣”。这个动词后来到处都会出现：**YHWH** 要派遣 [[Mosheh|Moshèh]]（摩榭°），然后派遣 **nəvīʾīm**（讷维¯以¯姆）。这是一种读法，它丝毫不能证明名字的来源。
 
+## 在希腊文里
+
+*sa-LA*——重音在 *LA*。
+
+*路加福音* 写作（*Sala* / Σαλά）。希腊文既没有 *sh*，也没有 *ḥ*：前一个变成了 *s*，后一个脱落了，名字就以元音收尾。
+
+这样一缩短，它就和同一份名单里的另一个名字写得一样了：往前三节，*路加福音* 把 [[Boʿaz]]（博亚兹）的父亲也叫作 *Sala*（*路加福音* 3:32）。
+
 ## 另见
 
 他的家：父亲 [[ʾAřpakhshad]]（阿尔帕赫沙德），儿子 [[ʿÉvèř]]（蔼苇尔），再往上是 [[Shem-fils-de-Noaḥ|Shém]]（谢姆）。
@@ -34,7 +42,9 @@ ONT 喜欢从他的名字里听出“派遣”。这个动词后来到处都会�
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现九次，他的年岁也是从那里数出来的。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 שָׁלַח 条和 שֶׁלַח 条：派遣，以及投出去的兵器。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 232 页：和 [[Metoushelaḥ|Məthūshèlaḥ]]（默素¯榭拉合）后半截的关系，神名的设想，以及希腊文译本多加的那个人。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 7974 · שֶׁלַח
+G4527 · Σαλά

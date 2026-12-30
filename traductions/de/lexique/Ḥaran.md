@@ -38,6 +38,12 @@ An einem Brunnen fragt er Hirten, woher sie sind. „*Aus Ḥāřān sind wir*�
 
 Die Stadt taucht danach bei den **nəvīʾīm** und in den *Königen* wieder auf. Ein König von [[ʾAssur|ʾAshshūř]] rühmt sich, dass seine Väter sie zerstört haben (*2. Könige* 19:12). Und ihre Kaufleute verkaufen nach [[Tsor|Tsoř]] (*Ezechiel* 27:23): Die Kreuzung ist immer noch in Betrieb.
 
+## Auf Griechisch
+
+*char-RAN* — betont wird *RAN*.
+
+*Apostelgeschichte* 7:2 und 7:4 schreiben (*Kharran* / Χαρράν). Das Griechische hat das *ḥ* nicht: Hier gibt es den Laut mit *kh* wieder. Es schreibt auch zwei *r*, wo das Hebräische nur eines zeigt; das akkadische Wort *ḫarrānu*, „der Weg“, hat zwei. Der Name hat keine griechische Endung bekommen.
+
 ## Siehe auch
 
 Die, die dort haltmachen: [[Tèřaḥ]], der dort stirbt, [[ʾAvřām]], [[Sarai|Sāřay]] und [[Lōt]], die von dort weiterziehen.
@@ -51,7 +57,9 @@ Woher sie kamen: [[ʾŪř Kasdīm]]. Wohin sie gingen: [[Kenaʿan|Kənaʿan]]. N
 - [„Haran“, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haran): die Kreuzung, der Tempel von Sin schon zur Zeit von Mari und die beiden Namen, die im Hebräischen verschieden geschrieben werden.
 - [„Harran“, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Harran), 11. Auflage, 1911: das Zusammentreffen der Straßen und der von mehreren Königen neu gebaute Tempel.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, S. 238: Ḥāřān und Ur, die beiden großen Städte von Sin.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 2771 a · חָרָן
+G5488 · Χαρράν

@@ -68,3 +68,6 @@ Un antiguo comentario judío del *Éxodo*, la *Mekhilta*, lo contó así. Un rey
 ## Source
 
 6754 · צֶלֶם
+
+Nature : mot
+Thème : taille et qualité

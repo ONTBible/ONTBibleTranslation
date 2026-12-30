@@ -21,6 +21,6 @@ In der langen Reihe von Grüßen, die den Brief nach [[Rome|Rōmē]] schließt, 
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G291 · Ἀμπλιᾶτος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀμπλίας.

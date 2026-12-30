@@ -28,6 +28,14 @@ The [[Yarden|Yařdén]] flows in at the north and out at the south. The lake is 
 
 The town was at Tell el-ʿOreimeh, on the shore, to the northwest. A king of [[Mitsrayim|Mitsřayim]], Thutmose III, already names it in his annals, in the fifteenth century BCE.
 
+## In Greek
+
+*gayn-neh-sah-RAYT* — the stress is on *RAYT*.
+
+The New Testament says (*Gennēsaret* / Γεννησαρέτ). *Matthew* and *Mark* use this name for the place where the boat comes ashore; *Luke* 5:1, for the lake.
+
+In it you can still recognize the *nn*, the *r* and the *t* of (*Kinnèřèth* / כִּנֶּרֶת). But the Greek begins with a *g*, not a *k*, and in the middle it has an *s* that the Hebrew does not have. The texts do not explain this difference.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it seven times, for the town, the lake and the region. Verses reread: *Numbers* 34:11; *Deuteronomy* 3:17; *Joshua* 11:2, 12:3, 13:27 and 19:35; *1 Kings* 15:20.
@@ -40,3 +48,4 @@ The town was at Tell el-ʿOreimeh, on the shore, to the northwest. A king of [[M
 ## Source
 
 3672 · כִּנֶּרֶת
+G1082 · Γεννησαρέτ

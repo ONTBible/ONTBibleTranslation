@@ -45,6 +45,14 @@ Ella espiga en un campo, y ==su azar cayó== — el texto insiste — en la parc
 
 *Mateo* 1:5 la conserva en el linaje de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «[[Boʿaz]] *engendró a [[ʿOved|ʿŌvéd]], de Řūth*».
 
+## En griego
+
+*RUTH* — una sola sílaba.
+
+*Mateo* escribe (*Routh* / Ῥούθ). El nombre casi no cambió. El *ou* griego, que suena como una *u*, corresponde a la *ū* del hebreo, y la *th* del final se quedó.
+
+El nombre no recibe terminación. En la lista de *Mateo*, es la palabrita puesta delante, «de la», la que muestra que se habla de una mujer.
+
 ## Ver también
 
 Su casa: [[Naʿomi|Noʿŏmī]], su suegra; [[ʾĔlīmèlèkh]], cuya casa ella levanta; [[Boʿaz]], su *goʾél*; [[ʿŌvéd]], su hijo.
@@ -62,3 +70,4 @@ Su pueblo de origen: [[Mōʾāv]]. Lo que hace: **ḥèsèd**, **dāvaq**.
 ## Source
 
 7327 · רוּת
+G4503 · Ῥούθ

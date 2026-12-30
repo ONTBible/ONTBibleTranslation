@@ -28,6 +28,16 @@ They constantly had to be told apart. When *John* mentions him, he adds at once:
 
 After [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]'s departure, he is with the others in the upper room, in [[Yerushalayim|Yəřūshālayim]] (*Acts of the Apostles* 1:13).
 
+## In Greek
+
+*ee-OO-dahs* — the stress is on *OO*.
+
+*thahd-DAHY-ohs* — the stress is on *DAHY*.
+
+*Luke* and *John* call him (*Ioudas* / Ἰούδας). The two *h*'s of *Yəhūdāh* are no longer written, and an *s* finishes the name.
+
+In the lists of *Matthew* and *Mark*, you find (*Thaddaios* / Θαδδαῖος) in his place. It is not another way of writing Yəhūdāh: it is a different name.
+
 ## See also
 
 House: [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov]], the father.
@@ -57,5 +67,7 @@ Eleven other people bear it.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
+G2280 · Θαδδαῖος
 
-The New Testament is in Greek and writes this name only this way: Ἰούδας. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

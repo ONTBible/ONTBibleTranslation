@@ -54,3 +54,6 @@ ONTには、この名で呼ぶ文章があります。定まっていると見�
 ## Source
 
 2708 · חֻקָּה
+
+Nature : mot
+Thème : justice et faute

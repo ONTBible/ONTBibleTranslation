@@ -42,6 +42,12 @@ Los antiguos lectores judíos lo dijeron de los **malʾākhīm**: «*no tenemos 
 
 Otro relato va en ese sentido. [[Manoaḥ|Mānōaḥ]] pregunta su nombre al **malʾākh** de **YHWH**, y oye que le responde: «*¿Por qué preguntas mi* **shém**? *Es* pèlīʾ», fuera de lo que se puede captar (Jueces 13:17-18). Aquel se guarda su nombre. Gavřīʾél, en cambio, lleva el mismo en Daniel y en Lucas; dice el suyo, y ==ese nombre habla de **ʾÉl**==.
 
+## En griego
+
+*ga-bri-EL* — el acento va en *EL*.
+
+*Lucas* lo llama (*Gabriēl* / Γαβριήλ). El *ʾ* de (*Gavřīʾél* / גַּבְרִיאֵל) no tiene letra en griego: cae, y la *i* y la *ē* van seguidas, sin que la voz se detenga. El nombre no tiene terminación griega. Se escribe igual en *Lucas* 1:19 y 1:26.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado. El nombre aparece allí dos veces, en Daniel 8:16 y 9:21. En el griego de la *Bəřīth Ḥădāshāh* (edición SBL), aparece también dos veces, en Lucas 1:19 y 1:26.
@@ -49,7 +55,9 @@ Otro relato va en ese sentido. [[Manoaḥ|Mānōaḥ]] pregunta su nombre al **m
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, en la misma entrada. De ahí viene «fuerza divina».
 - [R. H. Charles, *The Book of Enoch*, capítulo 20](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_20) y [capítulo 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). Es la traducción leída aquí para el cargo de Gavřīʾél en 1 Henoc.
 - [Rashi, *Comentario del Génesis*, 32:30](https://www.sefaria.org/Rashi_on_Genesis.32.30), siglo XI, para los nombres que cambian con el servicio. [*Bəřéʾshīth Řabbāh*, 78:4](https://www.sefaria.org/Bereishit_Rabbah.78.4), una colección rabínica más antigua, ya lo decía, citando Jueces 13:18.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 1403 · גַּבְרִיאֵל
+G1043 · Γαβριήλ

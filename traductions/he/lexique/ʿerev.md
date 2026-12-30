@@ -55,8 +55,11 @@
 
 ## Formes
 
-עֶרֶב · הָעֶרֶב · וָעֶרֶב · עַרְבַּיִם
+ʿerev · ha-ʿerev · vaʿerev · ʿarbayim
 
 ## Source
 
 6153 · עֶרֶב
+
+Nature : mot
+Thème : temps et nombres

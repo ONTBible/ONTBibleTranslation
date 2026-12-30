@@ -54,6 +54,6 @@ Otras tres personas lo llevan.
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5376 · Φίλιππος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Φίλιππος.

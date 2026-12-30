@@ -26,6 +26,14 @@ Aber das Härteste wird nicht den Fremden gesagt. *Jesaja* spricht zu [[Yerushal
 
 Der Vers davor hatte trotzdem eine Öffnung gelassen. Hätte **YHWH** uns nicht einen kleinen Rest bewahrt, „*wir wären gewesen wie* [[Sedom|Sədom]]“ (1:9). ==Was die beiden Städte voneinander trennt, ist nicht, dass man besser ist. Es ist, dass ein Rest bewahrt wurde.==
 
+## Auf Griechisch
+
+*GO-mor-ra* — betont wird *GO*.
+
+Das Neue Testament schreibt (*Gomorra* / Γόμορρα). Das *ʿ* am Anfang ist zu einem *g* geworden. Das *r* des Hebräischen ist verdoppelt, und das *h* am Ende ist verschwunden.
+
+Das Griechische beugt diesen Namen auf zwei Arten. *Matthäus* 10:15 sagt *Gomorrōn*, wie bei einer Mehrzahl. *2. Petrus* 2:6 sagt *Gomorras*, wie bei einer Einzahl. Alle vier Male wird [[Sedom|Sədom]] unmittelbar davor genannt.
+
 ## Siehe auch
 
 Die Städte der Ebene: [[Sedom|Sədom]], [[ʾAdmah|ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]] und [[Belaʿ|Bèlaʿ]].
@@ -37,7 +45,9 @@ Der König: [[Birshaʿ|Biřshaʿ]].
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort neunzehnmal, immer mit Sədom.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort עֲמֹרָה: die griechische Form und der Laut, den sie am Anfang des Wortes erkennen lässt.
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Gomorrah), Verlag Zondervan, Artikel „Gomorrah“: Bedeutung und Lage unbekannt.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 4-mal.
 
 ## Source
 
 6017 · עֲמֹרָה
+G1116 · Γόμορρα

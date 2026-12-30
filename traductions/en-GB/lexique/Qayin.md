@@ -49,6 +49,14 @@ Qayin settles in the land of [[Nōd]]. Then he builds a city, ==the first one th
 
 In the seventh generation, counting his own, his family gives three beginnings: the tent and the herds with [[Yāvāl]], the lyre and the flute with [[Youval|Yūvāl]], bronze and iron with [[Tūval-Qayin]]. Their father [[Lamekh-fils-de-Metoushael|Lèmèkh]] sings that he has killed for a wound: “*Qayin will be avenged seven times, and [[Lamekh-fils-de-Metoushael|Lèmèkh]] seventy-seven*” (*Genesis* 4:24).
 
+## In Greek
+
+*KAH-een* — the stress is on *KAH*.
+
+The New Testament calls him (*Kain* / Κάϊν). Greek does not have the sound *q*, made at the back of the throat: it puts a *k*. It has no letter for the *y* either, and the two vowels follow each other, *a* then *i*.
+
+The name takes no ending. Our “Cain” comes from there.
+
 ## See also
 
 His house: [[Ḥawwāh]] his mother, [[Hèvèl]] and [[Shet|Shéth]] his brothers, [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] his son.
@@ -64,7 +72,9 @@ The people who bear the same name: the [[Qeni|Kenites]].
 - [*Encyclopaedia Judaica*, “Cain”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cain), which translates the name as “smith” and recalls that the sign protects.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 102 to 113, on the difficult sentence of *Genesis* 4:1, on the sign and on the Kenites.
 - [The Septuagint, Greek text of the Brenton edition](https://ebible.org/grcbrent/GEN04.htm), *Genesis* 4:1.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 3 times.
 
 ## Source
 
 7014 b · קַיִן
+G2535 · Κάϊν

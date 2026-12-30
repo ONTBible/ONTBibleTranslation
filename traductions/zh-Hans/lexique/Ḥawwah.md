@@ -43,6 +43,14 @@ ONT 还译了一卷带着她 **shém**（谢姆）的书：*Tōlədōth ʾĀdām
 
 也是她向孩子们==讲述==园子里发生的事。她说，她吃下去的那一刻，就看见自己被剥去了原先穿在身上的荣光。
 
+## 在希腊文里
+
+*HÊU-a*——重音在 *HÊU*。
+
+新约叫她（*Heua* / Εὕα）。希腊文没有 *ḥ*，它变成了一口气，*h*。双写的 *w* 变成了元音 *u*，末尾的 *h* 没有写出来。名字跟着句子变：在 *哥林多后书* 11:3 是 *Heuan*。
+
+中文的“夏娃”就从这里来。希腊文留住了名字的声音，“活的”却听不出来了。
+
 ## 另见
 
 她的儿子：[[Qayin]]（喀易恩）、[[Hèvèl]]（禾苇勒）、[[Shet|Shéth]]（谢思）。
@@ -56,7 +64,9 @@ ONT 还译了一卷带着她 **shém**（谢姆）的书：*Tōlədōth ʾĀdām
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 85 至 87 页：名字的古老形式，和“蛇”这条线索，他说明这一点有争论。
 - [*Bereshit Rabbah*，20，11](https://www.sefaria.org/Bereshit_Rabbah.20.11)：*Ḥawwāh*（海邬娃¯°）和阿拉米语“蛇”*ḥiwyā* 的文字游戏。
 - [*亚当和夏娃生平*，希腊文本](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html)，第 9 至 13 章讲路上和野兽，第 15 至 30 章是她的讲述。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 2332 · חַוָּה
+G2096 · Εὕα

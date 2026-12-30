@@ -4,7 +4,7 @@
 
 *ee-oh-SEHKH* — the stress is on *SEHKH*.
 
-- *s*: always as in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
 ## The **Shém**
@@ -29,6 +29,6 @@ Son: [[Shimʿi-fils-de-Iosekh|Shimʿī]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2501 · Ἰωσήχ
 
 This name comes to us only from the Greek of the New Testament: Ἰωσήχ.

@@ -39,6 +39,14 @@ Luego el canto repite el reproche, ==cambiando una sola letra==: los *ḥiqəqé
 
 Y *Deuteronomio* 33:6 le dice solamente: «*que Řəʾūvén viva, y que no muera*».
 
+## En griego
+
+*ru-BEN* — el acento va en *BEN*.
+
+El *Apocalipsis* escribe (*Roubēn* / Ῥουβήν). El comienzo se ha apretado: el hebreo hace oír dos tiempos, *řə* y luego *ʾū*, y el griego ya solo tiene uno, *rou*, que suena «ru». La *v* está escrita con la letra *b*.
+
+En hebreo se oye en este nombre una frase, «¡vean, un hijo!». En griego, ya no se oye.
+
 ## Ver también
 
 El hombre cuyo nombre lleva la tribu: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]].
@@ -52,9 +60,11 @@ La palabra de su nacimiento: **ʿŏnī**, el doblegamiento que **YHWH** ha visto
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí setenta y dos veces: el hombre, unas veinte veces; la tribu, unas cincuenta.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada רְאוּבֵן: «vean, un hijo». [La *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/reuben) advierte que la explicación dada por *Génesis* 29:32 es un juego con los sonidos, y no el origen demostrado del nombre.
 - [La estela de Mesha](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/), rey de Mōʾāv, siglo IX antes de nuestra era: las ciudades que dice haber construido, y la gente de Gad.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 7205 · רְאוּבֵן
+G4502 · Ῥουβήν
 
 Este número vale también para el hombre, unas veinte veces; el texto hebreo nombra más a la tribu, unas cincuenta veces.

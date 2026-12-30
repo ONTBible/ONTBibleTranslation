@@ -48,3 +48,6 @@ Auch das geht im Hebräischen. Mit *loʾ*, „nicht“, dreht sich der Schwur um
 ## Source
 
 518 a · אִם
+
+Nature : mot
+Thème : petits mots

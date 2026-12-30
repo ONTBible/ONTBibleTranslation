@@ -30,6 +30,14 @@ Su vida es más tranquila que la de su padre. No sale del país. Siembra en [[Ge
 
 Y cuando [[ʾAvřāhām]] muere, lo entierra en [[Makhpelah|Makhpélāh]], con [[Yishmāʿéʾl]] (25:9). Ese día, los dos hermanos están juntos.
 
+## En griego
+
+*i-sa-AK* — el acento va en *AK*.
+
+El griego escribe (*Isaak* / Ἰσαάκ) por (*Yitsḥāq* / יִצְחָק). No tiene ni *ts* ni *ḥ*: la primera se vuelve una simple *s*, la segunda cae. La *q* del fondo de la garganta se vuelve una *k*, y no se añade nada al final.
+
+El hebreo dice «él ríe». En *Isaak*, la risa ya no se oye.
+
 ## Ver también
 
 Su casa: [[ʾAvřāhām]], su padre; [[Sāřāh]], su madre; [[Yishmāʿéʾl]], su hermano. Su hijo: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
@@ -39,7 +47,9 @@ Su casa: [[ʾAvřāhām]], su padre; [[Sāřāh]], su madre; [[Yishmāʿéʾl]],
 - ==El texto hebreo== del códice de Leningrado, contado: el nombre aparece allí ciento ocho veces en esta forma. Otras cuatro veces se escribe *Yisḥāq*, con otra *s*, como en *Amós* 7:9.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יִצְחָק: «*él ríe*».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, página 295: el nombre explicado tres veces por la risa, en *Génesis* 17, 18 y 21.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 20 veces.
 
 ## Source
 
 3327 · יִצְחָק
+G2464 · Ἰσαάκ

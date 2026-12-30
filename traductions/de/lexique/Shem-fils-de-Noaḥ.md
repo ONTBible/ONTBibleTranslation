@@ -37,6 +37,14 @@ Als er aufwacht, spricht [[Noaḥ]]. Man erwartet ein Wort für Shém, und er sa
 
 Von ihm wird [[ʿÉvèř]] abstammen, und weiter unten [[Tèřaḥ]], dann [[ʾAvřāhām]] (*Genesis* 11:10-26).
 
+## Auf Griechisch
+
+*SSÄM* — eine einzige Silbe.
+
+*Lukas* schreibt (*Sēm* / Σήμ). Nur eines hat sich geändert: Das Griechische hat den Laut *sh* nicht, und es hat ein *s* gesetzt. Der Name bekommt keine Endung.
+
+Aber was er sagte, ist verloren. Im Hebräischen heißt dieser Mann „Name“. Im Griechischen ist *sēm* nicht das Wort für „Name“, das (*onoma* / ὄνομα) lautet.
+
 ## Siehe auch
 
 Das Wort, das er trägt: **shém**.
@@ -47,7 +55,9 @@ Das Haus: [[Noaḥ]], sein Vater, [[Ḥām]] und [[Yafet|Yèfèth]], seine Brüd
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008, gelesen für alle angeführten Verse. Der Mann wird dort siebzehnmal genannt: vierzehnmal in der *Genesis*, dreimal in *1. Chronik*.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter den beiden Stichwörtern שֵׁם, das Wort und der Mann.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 8035 · שֵׁם
+G4590 · Σήμ

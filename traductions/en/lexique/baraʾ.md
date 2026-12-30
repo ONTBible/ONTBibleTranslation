@@ -53,3 +53,6 @@ In another form, the same letters mean ==to cut, to clear trees==, and there the
 ## Source
 
 1254 a · בָּרָא
+
+Nature : verbe
+Thème : vie et mort

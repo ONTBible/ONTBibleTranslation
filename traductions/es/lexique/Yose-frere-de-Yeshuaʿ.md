@@ -16,6 +16,14 @@ Cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla en la sinagoga de su ciudad, los
 
 Otro [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] es citado cerca de la cruz, como hijo de otra [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]. Se ha preguntado si era el mismo. El texto no lo dice.
 
+## En griego
+
+*i-o-SEF* — el acento va en *SEF*.
+
+*i-o-SES* — el acento va en *SES*.
+
+Las dos listas de sus hermanos no lo escriben igual. *Marcos* 6:3 tiene la forma corta, (*Iōsēs* / Ἰωσῆς), con una terminación griega; allí está declinada, *Iōsētos*, «de Yōsé». *Mateo* 13:55 tiene la forma larga, (*Iōsēf* / Ἰωσήφ), sin nada añadido.
+
 ## Ver también
 
 Su casa: [[Miryam-mère-de-Yeshuaʿ|Miřyām]], su madre.
@@ -37,5 +45,7 @@ Otra persona lo lleva.
 ## Source
 
 — · יוֹסֵי
+G2501 · Ἰωσήφ
+G2500 · Ἰωσῆς
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰωσῆς. El hebreo dado aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

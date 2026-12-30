@@ -25,6 +25,6 @@ After Hermas come “*the brothers who are with them*”. Their names are not wr
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2057 · Ἑρμᾶς
 
 This name comes to us only from the Greek of the New Testament: Ἑρμᾶς.

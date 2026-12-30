@@ -43,6 +43,14 @@ Er stirbt im Land [[Mōʾāv]], mit hundertzwanzig Jahren, das Auge noch klar. E
 
 „*In [[Yisraʾel|Yisřāʾél]] ist kein **nāvīʾ** mehr aufgestanden wie Moshèh, den **YHWH** von Angesicht zu Angesicht gekannt hat*“ (34:10).
 
+## Auf Griechisch
+
+*mo-ü-SSÄSS* — betont wird *SSÄSS*.
+
+Das Neue Testament nennt ihn (*Mōusēs* / Μωϋσῆς). Das Griechische hat den Laut *sh* nicht: Es setzt ein *s*. Ein *u*, das im Hebräischen nicht steht, hat sich hinter das *ō* geschoben.
+
+Der Name bekommt ein Ende auf *-ēs*, das gebeugt wird: *Mōuseōs*, „von Moshèh“, *Mōusei*, „dem Moshèh“. Damit hört man das Verb *māshāh*, „aus dem Wasser ziehen“, nicht mehr.
+
 ## Siehe auch
 
 **nāvīʾ**, was er ist. **kāvōd**, was er zu sehen bittet. **ʿānāw**, was man von ihm sagt. Der [[Sinai|Sīnay]], auf den er steigt. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], der das Volk an seiner Stelle ins Land führen wird.
@@ -52,7 +60,9 @@ Er stirbt im Land [[Mōʾāv]], mit hundertzwanzig Jahren, das Auge noch klar. E
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008, gelesen für alle angeführten Verse. Sein Name steht dort siebenhundertsechsundsechzigmal, das Verb *māshāh* nur dreimal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort מֹשֶׁה, für die ägyptische Herkunft, die sie wahrscheinlich nennen.
 - ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, unter dem Stichwort משׁה, für „aus dem Wasser ziehen“.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 80-mal.
 
 ## Source
 
 4872 · מֹשֶׁה
+G3475 · Μωϋσῆς

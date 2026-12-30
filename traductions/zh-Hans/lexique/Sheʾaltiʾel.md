@@ -42,6 +42,14 @@ Shəʾaltīʾél（舍阿勒提¯埃勒）做过什么，一件也没有讲。�
 
 *马太福音* 1:12 接连写出这三个人，那位王、Shəʾaltīʾél（舍阿勒提¯埃勒）和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒），他们都在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的祖先里。
 
+## 在希腊文里
+
+*sa-la-thi-ÊL*——重音在 *ÊL*。
+
+希腊文写作（*Salathiēl* / Σαλαθιήλ）。*sh* 变成了 *s*。两个 *ʾ*，就是声音稍稍一停的地方，不再写出来。*l* 和 *t* 在希伯来文里紧挨着，希腊文在中间放了一个 *a*，*t* 又变成了 *th*。
+
+末尾的 *-ēl* 就是 **ʾÉl**（埃勒）。可是希伯来文在它前面说的“我求来了他”，已经听不出来了。
+
 ## 另见
 
 家人：父亲 [[Yehoyakhin|Yəhōyākhīn]]（耶荷¯雅¯辉¯恩）。
@@ -54,7 +62,9 @@ Shəʾaltīʾél（舍阿勒提¯埃勒）做过什么，一件也没有讲。�
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现十次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 שְׁאַלְתִּיאֵל 条。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Source
 
 7597 · שְׁאַלְתִּיאֵל
+G4528 · Σαλαθιήλ

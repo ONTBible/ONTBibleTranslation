@@ -37,6 +37,14 @@ Und in *Tōlədōth ʾĀdām wə-Ḥawwāh* ist er ==der erste **malʾākh**, de
 
 Ein **malʾākh** ist ein Gesandter: Das Wort sagt seinen Auftrag, nicht, woraus er gemacht ist. Mīkhāʾél ist sein Name. ==Das eine sagt das Amt, das andere sagt, wen man ruft.==
 
+## Auf Griechisch
+
+*mi-cha-ÄL* — betont wird *ÄL*.
+
+Das Neue Testament nennt ihn (*Mikhaēl* / Μιχαήλ). Das Griechische hat einen Buchstaben für *kh* und behält diesen Laut also. Das Alef wird nicht geschrieben: Das *a* und das *ē* folgen direkt aufeinander. Eine angehängte Endung gibt es nicht.
+
+Der Name klingt fast wie im Hebräischen, aber seine Frage, „wer ist wie **ʾÉl**?“, hört man im Griechischen nicht mehr.
+
 ## Siehe auch
 
 Die anderen Gesandten mit Namen: [[Řāfāʾél]], [[Gavřīʾél]] und [[Yahōʾél]] im *Ḥăzōn ʾAvřāhām*.
@@ -63,9 +71,11 @@ Zehn weitere Personen tragen ihn.
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name wurde dort gezählt: dreizehn Stellen, davon drei in *Daniel*.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort מִיכָאֵל, für die Bedeutung und für die ähnlichen assyrischen Namen.
 - [*The Book of Enoch*, Übersetzung von R. H. Charles, Kapitel 9](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_09), für die vier, die auf die Erde schauen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 — · מִיכָאֵל
+G3413 · Μιχαήλ
 
 Mehrere Personen tragen diesen Namen; die Nummer 4317 gehört ihnen allen.

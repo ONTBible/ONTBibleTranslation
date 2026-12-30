@@ -54,8 +54,11 @@
 
 ## Formes
 
-שׁוּב · שׁוּבִי · וַיָּשָׁב · וַיָּשֻׁבוּ · תָּשׁוּב · שׁוֹב אָשׁוּב · יָצוֹא וָשׁוֹב · הָלוֹךְ וָשׁוֹב · עַד שׁוּבְךָ אֶל הָאֲדָמָה · אֶל עָפָר תָּשׁוּב · וְאַבְרָהָם שָׁב לִמְקֹמוֹ
+shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · yatsoʾ wa-shuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
 
 ## Source
 
 7725 · שׁוּב
+
+Nature : verbe
+Thème : mouvement et geste

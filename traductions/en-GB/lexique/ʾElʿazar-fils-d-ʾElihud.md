@@ -18,6 +18,14 @@ Counting from [[Yosef-epoux-de-Miryam|Yōséf]], [[Miryam-mère-de-Yeshuaʿ|Miř
 
 Many people bore his name. The first to have it is a son of [[ʾAharon|ʾAhăřon]], **kohén** after his father. Two men whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] names or meets have this same name in a shorter Greek form, *Lazaros*: the [[ʾElʿazar-le-pauvre|poor man]] in one of his stories, and the [[ʾElʿazar-de-Beit-Anyah|brother]] of [[Miryam-de-Beit-Anyah|Miřyām]] and Marta.
 
+## In Greek
+
+*ay-lay-AH-zahr* — the stress is on *AH*.
+
+*Matthew* 1:15 writes (*Eleazar* / Ἐλεάζαρ). The *ʿ* has no letter in Greek: it drops out, and an *e* stands before the *a*. The name keeps its final *r*, with no ending added.
+
+This is the long form. The short form, *Lazaros*, is that of [[ʾElʿazar-de-Beit-Anyah|the man of Béth-ʿAnyāh]].
+
 ## See also
 
 House: [[ʾElihud|ʾĔlīhūd]], the father.
@@ -47,5 +55,6 @@ Nine other people bear it.
 ## Source
 
 — · אֶלְעָזָר
+G1648 · Ἐλεάζαρ
 
-The New Testament is in Greek and writes this name only this way: Ἐλεάζαρ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

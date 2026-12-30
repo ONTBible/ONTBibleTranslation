@@ -34,6 +34,12 @@ Pon los dos extremos uno al lado del otro: ==la familia de la promesa sale del p
 
 A la vuelta del exilio, una oración recuerda todavía que **YHWH** hizo salir a [[ʾAvram|ʾAvřām]] de [[ʾŪř Kasdīm]] (*Nehemías* 9:7). No dice que el pueblo también vuelve de allí. El corpus no comenta esta simetría. Se contenta con emplear la misma palabra en los dos extremos, y con dejar que quien lo lee todo la oiga. ==Es su manera==: cuando el texto calla, el silencio es el mensaje.
 
+## En griego
+
+*khal-DAI-os* — el acento va en *DAI*.
+
+El Nuevo Testamento solo los nombra una vez, cuando [[ʾAvraham|ʾAvřāhām]] deja «*la tierra de los Kasdīm*» (*Hechos de los Apóstoles* 7:4). El griego escribe *Khaldaiōn* (Χαλδαίων), de (*Khaldaios* / Χαλδαῖος). Hay una *l* donde (*Kasdīm* / כַּשְׂדִּים) lleva una *s*. El final *-īm*, que en hebreo dice «varios», dejó su lugar a un final griego.
+
 ## Ver también
 
 La ciudad y la partida: [[ʾŪř Kasdīm]], de donde sale la casa de [[Tèřaḥ]] — [[ʾAvřām]], [[Sarai|Sāřay]], [[Lōt]], y [[Hāřān]], que muere allí antes del viaje.
@@ -47,7 +53,9 @@ El otro nombre dado demasiado pronto: [[ʿĂmāléqīm]], por el mismo procedimi
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí en 80 versículos, 46 de ellos de *Jeremías*.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada כַּשְׂדִּים. Explican el asirio *Kaldu* por un *Kašdu* más antiguo, y citan a Kèsèd como un antepasado quizá supuesto.
 - [Muhammad Dandamayev, «Chaldeans», *Encyclopædia Iranica*](https://web.archive.org/web/20241209014158/https://www.iranicaonline.org/articles/chaldeans-kaldu-west-semitic-tribes), volumen V, 1991, páginas 353-354. Da la primera mención a principios del siglo IX antes de nuestra era, la revuelta de Nabopolasar en 626 antes de nuestra era, y el sentido de «astrólogos» en los autores griegos y latinos.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 3778 · כַּשְׂדִּים
+G5466 · Χαλδαῖος

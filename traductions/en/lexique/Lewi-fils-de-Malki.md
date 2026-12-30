@@ -16,6 +16,12 @@ Usually, this name brings to mind the tribe that serves at the Temple. But the l
 
 He is the great-grandfather of [[Yosef-epoux-de-Miryam|Yōséf]], the husband of [[Miryam-mère-de-Yeshuaʿ|Miřyām]], through [[Mattat-pere-de-ʿEli|Mattāth]] and [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Luke* 3:23-24).
 
+## In Greek
+
+*layoo-EE* — the stress is on *EE*.
+
+*Luke* 3:24 writes (*Leui* / Λευί). The *w* of the Hebrew became a *u*; the rest did not move. The name has no Greek ending: it is the article placed before it, *tou* (τοῦ), that says “of Léwī”. The verb “to attach oneself”, which you can hear in Hebrew, can no longer be heard in Greek.
+
 ## See also
 
 House: [[Malki-fils-d-Ianna|Malkī]], the father.
@@ -38,5 +44,6 @@ Two other people bear it.
 ## Source
 
 — · לֵוִי
+G3017 · Λευί
 
-The New Testament is in Greek and writes this name only this way: Λευΐ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

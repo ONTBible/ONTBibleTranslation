@@ -61,3 +61,6 @@ The word cuts each life in two: before the son, after the son. The two numbers a
 ## Source
 
 310 a · אַחַר
+
+Nature : mot
+Thème : petits mots

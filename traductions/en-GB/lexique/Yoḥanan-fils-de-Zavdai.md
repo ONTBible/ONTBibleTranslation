@@ -37,6 +37,14 @@ Tradition, from the end of the 2nd century, gathered all this under the son of [
 
 ==The question remains open.== The ONT keeps the name under which these books come to us — *Bə-řéʾshīth ha-Yōḥānān*, *ʾIggèřèth Yōḥānān*, *Maḥăzéh Yōḥānān*. A name, in those days, could say ==where the word comes from== without saying which hand had written it.
 
+## In Greek
+
+*ee-oh-AHN-nehs* — the stress is on *AHN*.
+
+Greek calls him (*Iōannēs* / Ἰωάννης). It does not have the *ḥ* of (*Yōḥānān* / יוֹחָנָן): this sound falls away. The end *-ān* gives way to *-ēs*, which changes with the role of the name in the sentence: you read *Iōannēn* when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sees him in his father's boat (*Matthew* 4:21). Our “John” comes from there.
+
+In Hebrew, the name is a sentence, “**YHWH** has leaned down”. Greek keeps only the sound of it.
+
 ## See also
 
 The same **shém**, borne by others: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]], the one who immerses; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, father of Kéfāʾ]], whom *John* gives as father to his companion.
@@ -72,6 +80,7 @@ Twelve other people bear it.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
 The Hebrew text lists this name under 3110: fifteen of its twenty-two uses are Yōḥānān son of Qāřéaḥ, a troop commander. The son of Zavday appears in no Hebrew verse. He comes to us only from the Greek, Ἰωάννης.
 

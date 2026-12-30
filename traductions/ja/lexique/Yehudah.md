@@ -42,6 +42,14 @@
 
 *Bəsōřōth*はこの名を守っています。地のことはἸουδαία、*Ioudaia*と言い、名そのものの形Ἰούδα、*Iouda*も残しています。*マタイ福音書*は、五節を隔てて両方を書きます。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）は「*Ioudaiaの[[Beit-Leḥem|Béth Lèḥèm]]*（ベーㇲ゚・レ゚ʿヘㇺ）」で生まれ、引かれた**nāvīʾ**（ナーヴィーʾ）は「*Ioudaの地、[[Beit-Leḥem|Béth Lèḥèm]]*（ベーㇲ゚・レ゚ʿヘㇺ）」と言います（*マタイ福音書* 2:1、6）。日本語の聖書は、これを「ユダヤ」と「ユダ」に分けています。ONTはどちらもYəhūdāh（イェ˘フーダー）と書きます。==同じ名だからです==。
 
+## ギリシア語で
+
+*i-u-DAI-a* — *DAI*を強く発音します。
+
+この名からは、三つのギリシア語が生まれています。(*Iouda* / Ἰούδα)、(*Ioudaia* / Ἰουδαία)、そして(*Ioudaios* / Ἰουδαῖος)、Yəhūdāh（イェ˘フーダー）の人です。この最後の語が、ほかの二つよりずっと多く使われています。
+
+三つとも、*Yəhūdāh*（イェ˘フーダー）の二つの*h*が消えています。ギリシア語は、語の途中にも終わりにも*h*を書かないからです。残るのは*Ioud-*です。その後ろは、名か、地か、人々か、何を言うかによって変わります。
+
 ## あわせて読む
 
 部族の名のもとになった人：[[Yehudah-fils-de-Yaʿaqov|Yaʿăqov（ヤʿア˘ʿコヴ）の息子Yəhūdāh（イェ˘フーダー）]]。同じ**shém**（シェーㇺ）を持つほかの人々：[[Yehudah-frère-de-Yeshuaʿ|Yéshūaʿ（イェーシューァʿ）の兄弟Yəhūdāh（イェ˘フーダー）]]、[[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]（イェ˘フーダー・イーㇱ＝ʿケ˘リッヨーㇲ゚）。
@@ -56,9 +64,12 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יְהוּדָהの項：*創世記* 29:35の説明を「疑わしい」としています。アッシリア語での名、*Ia-u-du*。
 - [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/LuckenbillAncientRecordsAssyria02)、1927年、第2巻、240番：「*Hezekiah, the Jew (Iaudai)*」に対するセンナケリブの遠征。
 - [*Trésor de la langue française*](https://www.cnrtl.fr/etymologie/juif)、フランス語の「juif」（ユダヤ人）の語源の項：ラテン語*Judaeus*、ギリシア語*Ioudaios*、ヘブライ語*yəhūdī*（イェ˘フーディー）から。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は51回出てきます。
 
 ## Source
 
 3063 · יְהוּדָה
+G2449 · Ἰουδαία
+G2455 · Ἰούδας
 
 この番号は、Yaʿăqovの息子である人についても使われます。*ダニエル書*と*エズラ記*のアラム語は、この地をיְהוּד、*Yəhūd*と書き、3061番という別の番号を持っています。

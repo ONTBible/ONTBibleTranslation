@@ -24,6 +24,6 @@ Männer, die neugierig auf neue Ideen sind, bringen [[Shaʾul-de-Tarsos|Shāʾū
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G1354 · Διονύσιος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Διονύσιος.

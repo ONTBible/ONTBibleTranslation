@@ -28,6 +28,14 @@ Man sticht ihm die Augen aus. Der Mann, der die Sonne in seinem **shém** trägt
 
 Seine Haare wachsen nach. Im Haus von [[Dagon]], zwischen zwei Säulen, ruft er **ʾĂdonāy YHWH** an: *Erinnere dich an mich*. Und in seinem letzten Wort steht **nèfèsh** — *tāmōth nafshī ʿim-[[Pelishtim|Pəlishtīm]]* (*tāmōth nafshī ʿim-Pəlishtīm* / תָּמוֹת נַפְשִׁי עִם־פְּלִשְׁתִּים), ==meine **nèfèsh** soll mit den [[Pelishtim|Pəlishtīm]] sterben==. Der Text zählt: Durch seinen Tod ließ er mehr von ihnen sterben als durch sein Leben (*Richter* 16:30).
 
+## Auf Griechisch
+
+*ssam-PSSON* — betont wird *PSSON*.
+
+Der Brief an die *Hebräer* schreibt (*Sampsōn* / Σαμψών). Das Hebräische hat zweimal den Laut *sh*. Das Griechische hat ihn nicht und hat zweimal ein *s* gesetzt. Zwischen dem *m* und dem zweiten *s* ist ein *p* aufgetaucht, und das *i* ist zu einem *a* geworden.
+
+Im Hebräischen hört man in diesem Namen die Sonne, *shèmèsh*. Im Griechischen hört man sie nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Mānōaḥ]], sein Vater. Die ihn ausliefert: [[Delilah|Dəlīlāh]]. Die er bekämpft: die [[Pelishtim|Pəlishtīm]], und [[ʿAzzāh]], wo er stirbt.
@@ -42,3 +50,4 @@ Das Haus: [[Mānōaḥ]], sein Vater. Die ihn ausliefert: [[Delilah|Dəlīlāh]]
 ## Source
 
 8123 · שִׁמְשׁוֹן
+G4546 · Σαμψών

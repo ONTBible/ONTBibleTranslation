@@ -51,6 +51,14 @@ Zwei alte Siegel tragen den Namen eines „*Knechts von ʿUzziyyō*“, das hei�
 
 Auch eine Platte aus dem 1. Jahrhundert, auf Aramäisch graviert, sagt: „*Hierher wurden die Gebeine von ʿUzziyyāh gebracht, König von [[Yehudah|Yəhūdāh]]. Nicht öffnen.*“ ==Sieben Jahrhunderte nach seinem Tod kümmerte man sich noch um seine Gebeine.==
 
+## Auf Griechisch
+
+*o-SI-ass* — betont wird *SI*.
+
+*Matthäus* 1:8-9 nennt ihn (*Ozias* / Ὀζίας). Für das *ʿ* am Anfang gibt es im Griechischen keinen Buchstaben, das *u* ist zu *o* geworden, und das doppelte *z* ist einfach geworden. Das Ende *-iyyāhū* ist auf *-ias* geschrumpft, und das lässt sich beugen: *Ozian*, dann *Ozias*.
+
+Die Kurzform von **YHWH** am Ende des Namens hört man nicht mehr.
+
 ## Siehe auch
 
 Seine Linie: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]], sein Vater, [[ʾĀḥāz]], sein Enkel, [[Dāwid]], sein Vorfahr.
@@ -71,10 +79,12 @@ Eine weitere Person trägt ihn.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort עֻזִּיָּה: „meine Kraft ist Yāh“.
 - [Flavius Josephus, *Jüdische Altertümer*](https://www.gutenberg.org/ebooks/2848), Buch IX, Kapitel 10, 4.
 - [*Uzziah*](https://en.wikipedia.org/wiki/Uzziah), Wikipedia, für die beiden Siegel, die seit dem 19. Jahrhundert bekannt sind, die aramäische Platte und die Spuren des Erdbebens.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 — · עֻזִּיָּהוּ
+G3604 · Ὀζίας
 
 Mehrere Personen tragen diesen Namen; die Nummer 5818 gehört ihnen allen.
 

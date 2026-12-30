@@ -34,6 +34,12 @@ Leg die beiden Enden nebeneinander: ==Die Familie der Verheißung zieht aus dem 
 
 Nach der Rückkehr aus dem Exil erinnert ein Gebet noch einmal daran, dass **YHWH** [[ʾAvram|ʾAvřām]] aus [[ʾŪř Kasdīm]] herausgeführt hat (*Nehemia* 9:7). Es sagt nicht, dass auch das Volk von dort zurückkommt. Das Korpus kommentiert diese Symmetrie nicht. Es verwendet nur an beiden Enden dasselbe Wort und überlässt es dem, der alles liest, das zu hören. ==Das ist seine Art==: Wenn der Text schweigt, ist das Schweigen die Botschaft.
 
+## Auf Griechisch
+
+*chal-DAI-oss* — betont wird *DAI*.
+
+Das Neue Testament nennt sie nur einmal, als [[ʾAvraham|ʾAvřāhām]] „*das Land der Kasdīm*“ verlässt (*Apostelgeschichte* 7:4). Das Griechische schreibt *Khaldaiōn* (Χαλδαίων), von (*Khaldaios* / Χαλδαῖος). Dort steht ein *l*, wo (*Kasdīm* / כַּשְׂדִּים) ein *s* hat. Die Endung *-īm*, die im Hebräischen die Mehrzahl anzeigt, hat einer griechischen Endung Platz gemacht.
+
 ## Siehe auch
 
 Die Stadt und der Aufbruch: [[ʾŪř Kasdīm]], aus dem das Haus von [[Tèřaḥ]] auszieht — [[ʾAvřām]], [[Sarai|Sāřay]], [[Lōt]], und [[Hāřān]], der dort vor der Reise stirbt.
@@ -47,7 +53,9 @@ Der andere Name, der zu früh gegeben wird: [[ʿĂmāléqīm]], mit demselben Vo
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort in 80 Versen, davon 46 aus *Jeremia*.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort כַּשְׂדִּים. Sie erklären das assyrische *Kaldu* durch ein älteres *Kašdu* und nennen Kèsèd als einen vielleicht nur angenommenen Vorfahren.
 - [Muhammad Dandamayev, „Chaldeans“, *Encyclopædia Iranica*](https://web.archive.org/web/20241209014158/https://www.iranicaonline.org/articles/chaldeans-kaldu-west-semitic-tribes), Band V, 1991, S. 353-354. Er nennt die erste Erwähnung am Anfang des 9. Jahrhunderts vor unserer Zeitrechnung, den Aufstand von Nabopolassar im Jahr 626 vor unserer Zeitrechnung und die Bedeutung „Astrologen“ bei den griechischen und lateinischen Autoren.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 3778 · כַּשְׂדִּים
+G5466 · Χαλδαῖος

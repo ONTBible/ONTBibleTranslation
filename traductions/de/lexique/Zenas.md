@@ -23,6 +23,6 @@ Zēnas wird „*der Mann des Gesetzes*“ genannt. Kannte er das Gesetz von [[Mo
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2211 · Ζηνᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ζηνᾶς.

@@ -49,8 +49,11 @@
 
 ## Formes
 
-טָהוֹר · טְהוֹרָה · טְהוֹרִים
+tahor · tehorah · təhōřāh · təhořāh · tehorim · təhōřīm
 
 ## Source
 
 2889 · טָהוֹר
+
+Nature : mot
+Thème : Temple et offrande

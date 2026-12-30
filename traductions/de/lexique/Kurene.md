@@ -13,17 +13,17 @@
 
 ## Leute aus Afrika
 
-Kurēnē ist eine griechische Stadt an der Küste Afrikas. Viele [[Yehudah|Yəhūdīm]], Leute, die aus [[Yehudah|Yəhūdāh]] kamen, leben dort. Manche ziehen nach [[Yerushalayim|Yəřūshālayim]] hinauf. Keine Erzählung spielt in Kurēnē. ==Man kommt nie dorthin, aber überall begegnet man Leuten, die von dort sind.==
+Kurēnē ist eine griechische Stadt an der Küste Afrikas. Viele [[Ioudaioi|Yəhūdīm]], Leute, die aus [[Yehudah|Yəhūdāh]] kamen, leben dort. Manche ziehen nach [[Yerushalayim|Yəřūshālayim]] hinauf. Keine Erzählung spielt in Kurēnē. ==Man kommt nie dorthin, aber überall begegnet man Leuten, die von dort sind.==
 
 [[Shimʿon-de-Kurene|Shimʿōn]] kommt gerade vom Feld, als die Soldaten ihn anhalten. Sie lassen ihn das Holz tragen, an das man [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nageln wird (*Markus* 15:21).
 
 Andere sind an dem Tag da, an dem jeder seine Sprache hört (*Apostelgeschichte* 2:10). In [[Yerushalayim|Yəřūshālayim]] haben sie ein Versammlungshaus, allein oder mit anderen: Der griechische Satz ist nicht klar. Männer aus dieser Gruppe streiten mit [[Stefanos]] (6:9).
 
-Später kommen Männer von der Insel [[Kupros]] und aus Kurēnē nach [[Antiokheia-de-Syrie|Antiokheia]] in Syrien. Die anderen sprachen nur mit den [[Yehudah|Yəhūdīm]]. Sie aber sprechen auch mit denen, die Griechisch reden (11:19-20). [[Loukios]] der *Kurēnaios* gehört zu denen, die dort lehren (13:1).
+Später kommen Männer von der Insel [[Kupros]] und aus Kurēnē nach [[Antiokheia-de-Syrie|Antiokheia]] in Syrien. Die anderen sprachen nur mit den [[Ioudaioi|Yəhūdīm]]. Sie aber sprechen auch mit denen, die Griechisch reden (11:19-20). [[Loukios]] der *Kurēnaios* gehört zu denen, die dort lehren (13:1).
 
 ## Wo sie zu finden ist
 
-Die Ruinen liegen bei Shahhat, im heutigen Libyen, etwa fünfzehn Kilometer vom Meer entfernt. Griechen von der Insel Thēra haben die Stadt im siebten Jahrhundert vor unserer Zeitrechnung gegründet. Laut Josephus hat ein griechischer König von [[Mitsrayim|Mitsřayim]] dann [[Yehudah|Yəhūdīm]] dort angesiedelt.
+Die Ruinen liegen bei Shahhat, im heutigen Libyen, etwa fünfzehn Kilometer vom Meer entfernt. Griechen von der Insel Thēra haben die Stadt im siebten Jahrhundert vor unserer Zeitrechnung gegründet. Laut Josephus hat ein griechischer König von [[Mitsrayim|Mitsřayim]] dann [[Ioudaioi|Yəhūdīm]] dort angesiedelt.
 
 ## Woher wir das wissen
 
@@ -33,4 +33,4 @@ Die Ruinen liegen bei Shahhat, im heutigen Libyen, etwa fünfzehn Kilometer vom 
 
 ## Source
 
-— · Κυρήνη
+G2957 · Κυρήνη

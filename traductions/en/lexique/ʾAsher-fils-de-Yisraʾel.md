@@ -38,6 +38,14 @@ Much later, the **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]] invites all [[Yi
 
 The Gospel of *Luke* still knows a woman of this tribe: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], a very old widow, who does not leave the Temple (*Luke* 2:36-37).
 
+## In Greek
+
+*ah-SEHR* — the stress is on *SEHR*.
+
+Greek writes (*Asēr* / Ἀσήρ) for (*ʾĀshéř* / אָשֵׁר). It has no *sh*: it uses an *s* instead. Nothing is added at the end. *Luke* 2:36 and *Revelation* 7:6 use the same form, to name the tribe.
+
+In Hebrew, you hear happiness in the name. Greek keeps only the sound.
+
 ## See also
 
 Parents: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], the father, and [[Zilpah|Zilpāh]], the mother.
@@ -50,7 +58,9 @@ Children: [[Yimnah-fils-d-ʾAsher|Yimnāh]], [[Yishwah|Yishwāh]], [[Yishwi-fils
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 45 times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אָשֵׁר.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 836 · אָשֵׁר
+G768 · Ἀσήρ

@@ -42,6 +42,7 @@ Er fragt noch einmal, ob er ihren **mèlèkh** kreuzigen soll. Die ersten der **
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2541 · Καῖσαρ
+G5086 · Τιβέριος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Τιβέριος.

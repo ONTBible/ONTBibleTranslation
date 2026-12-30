@@ -74,3 +74,6 @@ loʾ · lloʾ
 ## Source
 
 3808 · לֹא
+
+Nature : mot
+Thème : petits mots

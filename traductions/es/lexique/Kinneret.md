@@ -28,6 +28,14 @@ El [[Yarden|Yařdén]] entra en él por el septentrión y sale por el mediodía.
 
 La ciudad estaba en Tell el-ʿOreimeh, en la orilla, al septentrión-occidente. Un rey de [[Mitsrayim|Mitsřayim]], Tutmosis III, ya la nombra en sus anales, en el siglo XV antes de nuestra era.
 
+## En griego
+
+*guen-ne-sa-RET* — el acento va en *RET*.
+
+El Nuevo Testamento dice (*Gennēsaret* / Γεννησαρέτ). *Mateo* y *Marcos* llaman así al lugar donde la barca llega a la orilla; *Lucas* 5:1, al lago.
+
+Se reconocen ahí la *nn*, la *r* y la *t* de (*Kinnèřèth* / כִּנֶּרֶת). Pero el griego empieza por *g*, no por *k*, y lleva en medio una *s* que el hebreo no tiene. Los textos no explican esa diferencia.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí siete veces, para la ciudad, el lago y la región. Versículos releídos: *Números* 34:11; *Deuteronomio* 3:17; *Josué* 11:2, 12:3, 13:27 y 19:35; *1 Reyes* 15:20.
@@ -40,3 +48,4 @@ La ciudad estaba en Tell el-ʿOreimeh, en la orilla, al septentrión-occidente. 
 ## Source
 
 3672 · כִּנֶּרֶת
+G1082 · Γεννησαρέτ

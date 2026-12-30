@@ -39,6 +39,12 @@ Bāřāq（巴¯喇¯刻）还在找那个统领。在一座帐篷前，一个�
 
 很久以后，写给*希伯来*人的信在一份信靠上帝的人的名单里提到他（*希伯来书* 11:32）。在 *撒母耳记上* 12:11，希伯来文提到一个拯救者，名叫 [[Bedan-sauveur-nomme-par-Shemuʾel|Bədān]]（伯达¯恩）。*士师记*没有说过任何 [[Bedan-sauveur-nomme-par-Shemuʾel|Bədān]]（伯达¯恩），有人认为那就是 Bāřāq（巴¯喇¯刻）。凭这段文本，不能确定。
 
+## 在希腊文里
+
+*ba-RAK*——重音在 *RAK*。
+
+写给希伯来人的信叫他（*Barak* / Βαράκ），是在一串名字里提到的（*希伯来书* 11:32）。（*Bāřāq* / בָּרָק）（巴¯喇¯刻）的 *q* 变成了普通的 *k*，因为希腊文没有这个音。词尾什么也没有加。可是只懂希腊文的人，在这个名字里再也听不出“闪电”了。
+
 ## 另见
 
 家人：父亲 [[ʾAvinoʿam|ʾĂvīnoʿam]]（阿˘维¯诺亚姆）。
@@ -47,7 +53,9 @@ Bāřāq（巴¯喇¯刻）还在找那个统领。在一座帐篷前，一个�
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现十三次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 בָּרָק 条。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 1301 · בָּרָק
+G913 · Βαράκ

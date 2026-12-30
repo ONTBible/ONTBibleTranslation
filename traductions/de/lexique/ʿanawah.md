@@ -58,3 +58,6 @@ Das „Wenn“ ist nötig. Dasselbe Lied steht noch einmal im Buch *Samuel*, und
 ## Source
 
 6038 · עֲנָוָה
+
+Nature : mot
+Thème : taille et qualité

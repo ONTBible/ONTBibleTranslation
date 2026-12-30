@@ -38,6 +38,12 @@
 
 海边的人很会做生意。这个名字后来就有了==“商人”==的意思。*西番雅书* 1:11 写道：“*Kənaʿan（柯纳亚恩）的民都灭亡了*”，说的是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的商人。
 
+## 在希腊文里
+
+*kha-NA-an*——重音在 *NA*。
+
+新约把这片土地叫作（*Khanaan* / Χανάαν），在 *使徒行传*（7:11 和 13:19）。（*Kənaʿan* / כְּנַעַן）（柯纳亚恩）的 *k* 变成了 *kh*，后面那个极短的元音变成了 *a*。*ʿ* 在希腊文里没有对应的字母：它掉了，两个 *a* 就碰到了一起。这个名字没有加希腊文的词尾。
+
 ## 另见
 
 家人：父亲 [[Ḥām]]（海¯姆），祖父 [[Noaḥ]]（诺娅合），伯叔 [[Shem-fils-de-Noaḥ|Shém]]（谢姆）和 [[Yafet|Yèfèth]]（业斐思）。
@@ -50,7 +56,9 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 כְּנַעַן 条：名字的来源有疑问，以及 *Kinaḫna* 和 *Kinaḫḫi* 这两种形式。
 - [*Encyclopaedia Judaica*，“Canaan, Land of”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/canaan-land)：阿马尔纳的书信、紫红染料，以及“商人”的意思。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 184 至 201 页：*创世记* 9:25 的那句话，以及“低地”的说法。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 3667 a · כְּנָעַן
+G5477 · Χανάαν

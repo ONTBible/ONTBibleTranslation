@@ -44,3 +44,6 @@ Die zweite Erzählung beschreibt den Auftrag mit zwei anderen Verben. Der Mensch
 ## Source
 
 3533 · כָּבַשׁ
+
+Nature : verbe
+Thème : royauté et guerre

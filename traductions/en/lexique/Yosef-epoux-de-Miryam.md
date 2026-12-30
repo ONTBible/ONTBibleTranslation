@@ -42,6 +42,12 @@ Later, his name serves above all to say where [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]
 
 *Luke* writes that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] was the son of Yōséf “*as people thought*” (*Luke* 3:23).
 
+## In Greek
+
+*ee-oh-SEHF* — the stress is on *SEHF*.
+
+(*Iōsēf* / Ἰωσήφ) follows the Hebrew closely: the *y* at the start becomes an *i*, and Greek does not add an ending. The name never changes its form. Whether he is the one who acts (*Matthew* 1:19) or the one to whom [[Miryam-mère-de-Yeshuaʿ|Miřyām]] is promised (1:18), it is written the same way.
+
 ## See also
 
 House: [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]], the father.
@@ -73,5 +79,6 @@ Nine other people bear it.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
-The New Testament is in Greek and writes this name only this way: Ἰωσήφ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

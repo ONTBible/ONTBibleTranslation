@@ -46,3 +46,6 @@
 ## Source
 
 779 · אָרוּר
+
+Nature : mot
+Thème : justice et faute

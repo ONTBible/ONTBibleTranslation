@@ -67,6 +67,14 @@ Und [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] selbst stellt im Tempel die Frage: Wenn D
 
 Der Stein stammt aus dem neunten oder achten Jahrhundert vor unserer Zeitrechnung. Einige Gelehrte haben vorgeschlagen, diese Buchstaben anders zu lesen; die meisten erkennen darin seinen Namen. Das Wort, das man dort liest, ist das aus *2. Samuel* 7 — ==das Haus==.
 
+## Auf Griechisch
+
+*dau-ID* — betont wird *ID*.
+
+Das Neue Testament nennt ihn (*Dauid* / Δαυίδ). Wo (*Dāwid* / דָּוִד) ein *w* hat, schreibt das Griechische ein *u*. Eine Endung fügt es nicht an.
+
+„Sohn von Dāwid“ heißt deshalb in *Matthäus* 1:1 *huiou Dauid*: Der Name bleibt, wie er ist, und das Wort „Sohn“ ändert seine Form.
+
 ## Siehe auch
 
 Das Haus: [[Yishai|Yishay]], der Vater, [[ʿŌvéd]] und [[Rut|Řūth]] vor ihm, [[Mīkhal]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], [[ʾAvshālōm]], [[ʾĂdoniyyāh]], [[Shelomoh|Shəlomoh]].
@@ -87,3 +95,4 @@ Was er ist: **řoʿèh**, **mèlèkh**. Die mit ihm singen: [[ʾAsaf-fils-de-Ber
 ## Source
 
 1732 · דָּוִד
+G1138 · Δαυίδ

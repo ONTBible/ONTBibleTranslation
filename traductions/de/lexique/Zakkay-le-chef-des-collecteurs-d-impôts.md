@@ -22,6 +22,12 @@ Alle murren. Wer die Steuern eintrieb, war schlecht angesehen, und man verdächt
 
 Zakkay steht da und sagt: „*Siehe, Herr, die Hälfte meines Besitzes gebe ich den Armen. Und wenn ich jemandem zu Unrecht etwas genommen habe, gebe ich ihm viermal so viel zurück*“ (*Lukas* 19:8). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erklärt, dass heute die Rettung zu diesem Haus gekommen ist, denn auch er ist „*ein Sohn von [[ʾAvraham|ʾAvřāhām]]*“ (*Lukas* 19:9).
 
+## Auf Griechisch
+
+*sak-CHAI-oss* — betont wird *CHAI*.
+
+Das Griechische bewahrt fast alles vom Hebräischen: (*Zakkhaios* / Ζακχαῖος). Das doppelte *k* wird zu *kkh*, und das Ende *-ay* wird länger, *-aios*, damit man den Namen beugen kann. Als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aufblickt und ihn ruft, ändert sich die Endung: *Zakkhaie* (*Lukas* 19:5). Das ist die Form, mit der man jemanden ruft.
+
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
@@ -37,5 +43,6 @@ Eine weitere Person trägt ihn.
 ## Source
 
 — · זַכַּי
+G2195 · Ζακχαῖος
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ζακχαῖος. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

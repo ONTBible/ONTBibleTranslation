@@ -24,6 +24,6 @@ A few people, however, join him. The text names two of them: [[Dionusios]] and �
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G1152 · Δάμαρις
 
 This name comes to us only from the Greek of the New Testament: Δάμαρις.

@@ -4,7 +4,7 @@
 
 *yeeř-ʾAH* — the stress is on *ʾAH*.
 
-- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the *r* most often heard in England, where the tongue touches nothing.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *h*: at the end of the word, it is silent.
 
@@ -24,7 +24,7 @@ The word does start from fear. “*Yiřʾāh and trembling come into me*”, say
 
 The book of [[Yonah|Yōnāh]] shows the change, with the same words. In the storm, the sailors “*had a great yiřʾāh*”: they are terrified (Jonah 1:10). The sea grows calm. Then “*they had a great yiřʾāh of **YHWH***”, and they offer him a sacrifice (Jonah 1:16). ==Fear made them scream, and yiřʾāh sets them on their feet in front of someone.==
 
-English has a word for part of this: *awe*. At the edge of a high cliff you feel awe, and you take a step back. That step back is the beginning of yiřʾāh. But awe can stay a feeling. You take it in, and you walk on. Yiřʾāh changes what you do.
+English has a word for part of this: *awe*. At the edge of a great canyon you feel awe, and you take a step back. That step back is the beginning of yiřʾāh. But awe can stay a feeling. You take it in, and you drive home. Yiřʾāh changes what you do.
 
 ## A way of standing
 
@@ -53,7 +53,7 @@ The next verse begins with *wa-hăřīḥō*, “he will breathe in the yiřʾat
 - ==The Septuagint==, the ancient Greek translation, through the Hebrew-Greek alignment of the MACULA project. Out of 35 uses compared, it writes *fobos*, “fear”, 31 times. The alignment is automatic: we rely on it for an overall count, not for a single verse.
 - [Babylonian Talmud, *Qiddushin* 31b](https://www.sefaria.org/Kiddushin.31b.14), for what it means to fear one's father.
 - [Leviticus 19:3 in several English Bibles](https://biblehub.com/leviticus/19-3.htm): *fear* in the King James Version, *respect* in the NIV, *revere* in the ESV.
-- [*Cambridge Dictionary*, “awe”](https://dictionary.cambridge.org/dictionary/english/awe): “a feeling of great respect sometimes mixed with fear or surprise”.
+- [*American Heritage Dictionary of the English Language*, “awe”](https://www.ahdictionary.com/word/search.html?q=awe), 5th edition: reverence mixed with dread and wonder.
 
 ## Formes
 
@@ -62,3 +62,6 @@ yiřʾath YHWH
 ## Source
 
 3374 · יִרְאָה
+
+Nature : mot
+Thème : pensée et désir

@@ -53,3 +53,6 @@ Junto a un río extranjero, [[Yeḥezqeʾl|Yəḥèzqéʾl]] ve cuatro figuras d
 ## Source
 
 2416 a · חַיָּה
+
+Nature : mot
+Thème : bêtes et plantes

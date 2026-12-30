@@ -43,6 +43,14 @@ Yəhōyākhīn（耶荷¯雅¯辉¯恩）十八岁时，父亲 [[Yehoyaqim|Yəh�
 
 *马太福音*写 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的祖先时，提到了 Yəkhonyāh（耶霍恩雅¯°；*马太福音* 1:11-12）。
 
+## 在希腊文里
+
+*i-ê-kho-NI-as*——重音在 *NI*。
+
+*马太福音*叫他（*Iekhonias* / Ἰεχονίας）。从里面认出来的不是 *Yəhōyākhīn*（耶荷¯雅¯辉¯恩），而是他的另一个名字，*Yəkhonyāh*（耶霍恩雅¯°）。声音的先后是一样的：*Ie-khon-ia*。
+
+末尾的 *h* 没有写。名字用一个 *s* 收尾，能随句子变化：*马太福音* 1:11 里是 *Iekhonian*，下一节是 *Iekhonias*。
+
 ## 另见
 
 父母：父亲 [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆），母亲 [[Neḥushtaʾ|Nəḥushtāʾ]]（讷户什塔¯′）。
@@ -53,7 +61,9 @@ Yəhōyākhīn（耶荷¯雅¯辉¯恩）十八岁时，父亲 [[Yehoyaqim|Yəh�
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 22 次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יְהוֹיָכִין 条。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 3078 · יְהוֹיָכִין
+G2423 · Ἰεχονίας

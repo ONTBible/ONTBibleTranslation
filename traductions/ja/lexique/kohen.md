@@ -60,3 +60,6 @@ kohănīm（コハ˘ニーㇺ）は、務めを==守り==、==仕え==ます（�
 ## Source
 
 3548 · כֹּהֵן
+
+Nature : mot
+Thème : Temple et offrande

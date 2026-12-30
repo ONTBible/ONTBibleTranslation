@@ -51,3 +51,6 @@ Das Hebräische schreibt das Wort mit oder ohne den Buchstaben *waw*, גבור o
 ## Source
 
 1368 · גִּבּוֹר
+
+Nature : mot
+Thème : royauté et guerre

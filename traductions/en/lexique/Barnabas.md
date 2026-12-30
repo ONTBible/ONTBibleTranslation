@@ -50,6 +50,9 @@ Finally he recalls that he and Barnabas work with their hands to live (*1 Corint
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G921 · Βαρναβᾶς
+G2501 · Ἰωσήφ
+
+Langue : araméen
 
 This name comes to us only from the Greek of the New Testament: Βαρνάβας.

@@ -50,3 +50,6 @@ El hebreo escribe la palabra con la letra *waw* o sin ella, גבור o גבר. E
 ## Source
 
 1368 · גִּבּוֹר
+
+Nature : mot
+Thème : royauté et guerre

@@ -30,6 +30,12 @@
 
 アラム語は聖書そのものの中にも入っています。*ダニエル書*の一部（2:4から7:28）、*エズラ記*のいくつかの箇所、*エレミヤ書*の一節（10:11）、そして*創世記*にある[[Lavan|Lāvān]]（ラ゚ーヴァーン）の二つの単語（31:47）です。*Sefar Gibbaraya*はこの言葉で書かれています。
 
+## ギリシア語で
+
+*sü-RI-a* — *RI*を強く発音します。
+
+ここでは、ギリシア語はヘブライ語の(*ʾĂřām* / אֲרָם)（ア˘ラーㇺ）を書き写していません。別の名を使います。(*Suria* / Συρία)、シリアです。この国の人は(*Suros* / Σύρος)といい、*ルカ福音書* 4:27は[[Naʿaman|Naʿămān]]（ナʿア˘マーン）をそう呼んでいます。どちらの語にも、*ʾĂřām*（ア˘ラーㇺ）は見えません。
+
 ## あわせて読む
 
 家：父[[Shem-fils-de-Noaḥ|Shém]]（シェーㇺ）、兄弟は[[ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʾAssur|ʾAshshūř]]（アッシューㇽ）、[[ʾAřpakhshad]]（アㇽパッㇵシャㇳ゙）、[[Loud|Lūd]]（ル゚ーㇳ゙）。
@@ -49,7 +55,9 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֲרָםの項：民と、そのアッシリア語の名*Aramu*について。==Klein==、*Etymological Dictionary*は「高い国」という読み方を挙げ、Brown、Driver、Briggsはそれを慎重に引いています。
 - [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient-records-of-assyria-and-babylonia-vol-1)、1926年、第1巻、287番。二十八回のユーフラテス渡河について。
 - [*Encyclopaedia Judaica*, 「Aramaic」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/aramaic)。ペルシア人の公用語と、聖書の中のアラム語の箇所の一覧について。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は9回出てきます。
 
 ## Source
 
 758 · אֲרָם
+G4947 · Συρία

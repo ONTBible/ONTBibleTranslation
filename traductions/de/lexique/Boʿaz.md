@@ -42,6 +42,14 @@ Das Buch schließt mit einer Liste von Vätern und Söhnen. Von Boʿaz und [[Rut
 
 Derselbe **shém** steht auf einer der beiden Säulen, die [[Shelomoh|Shəlomoh]] vor der Vorhalle des Hauses von **YHWH** aufstellt: *Yākhīn* rechts, ==*Boʿaz* links== (*1. Könige* 7:21). Es ist dasselbe Wort, Buchstabe für Buchstabe. Die Septuaginta der *Chronik* übersetzt es mit „*Kraft*“ (*2. Chronik* 3:17). Warum die Säule so heißt, sagt der Text nicht. ==Er verbindet sie nicht mit dem Mann==, und die ONT tut es nicht an seiner Stelle.
 
+## Auf Griechisch
+
+*BO-éss* — betont wird *BO*.
+
+*BO-oss* — betont wird *BO*.
+
+Der Name wird auf zwei Arten geschrieben: (*Boes* / Βόες) in *Matthäus* 1:5, (*Boos* / Βόος) in *Lukas* 3:32. Das *ʿ* von (*Boʿaz* / בֹּעַז) ist weggefallen, denn das Griechische hat diesen Laut nicht. Das *z* ist zu *s* geworden. Und das *a* ist beim einen ein *e*, beim anderen ein *o*: Nur dieser Vokal unterscheidet die beiden.
+
 ## Siehe auch
 
 Das Haus: [[Rut|Řūth]], seine **ʾishshāh**, [[ʿŌvéd]], sein Sohn, [[Yishai|Yishay]] und [[Dāwid]] nach ihm. Seine Mutter nach *Mattithyāhū*: [[Řāḥāv]].
@@ -53,7 +61,10 @@ Die, die ihn in Bewegung gebracht hat: [[Naʿomi|Noʿŏmī]].
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort vierundzwanzigmal: zwanzigmal in *Rut*, zweimal für den Mann in *1. Chronik* 2, und zweimal für die Säule.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort בֹּעַז. Sie schlagen für den Mann „*Schnelligkeit*“ vor, mit einem Fragezeichen, und nennen die Bedeutung der Säule dunkel.
 - [Die Septuaginta, griechischer Text der Ausgabe Brenton](https://ebible.org/grcbrent/2CH03.htm), *2. Chronik* 3:17 — die linke Säule heißt *Iskhus*, „*Kraft*“.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 3-mal.
 
 ## Source
 
 1162 · בֹּעַז
+G1003 · Βόες
+G1003 · Βόος

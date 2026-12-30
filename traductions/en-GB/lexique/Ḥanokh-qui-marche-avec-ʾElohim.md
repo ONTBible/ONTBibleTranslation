@@ -47,6 +47,14 @@ Eight verses earlier, the same letter speaks of the **malʾākhīm** “*who did
 
 So a letter of the *Bəřīth Ḥădāshāh* receives words from this book as a true prophecy. ==It is only one letter, and it is enough to show that the name of Ḥănōkh carried authority.==
 
+## In Greek
+
+*hay-NOHKH* — the stress is on *NOHKH*.
+
+*Luke* 3:37, *Hebrews* 11:5 and *Jude* 1:14 all write (*Henōkh* / Ἑνώχ). The Hebrew name begins and ends with two different letters, *ḥ* and *kh*. Greek keeps them distinct: a breath, *h*, at the beginning, and a *kh* at the end.
+
+It has added no ending. Our “Enoch” comes from there.
+
 ## See also
 
 The same **shém**, borne by another: [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], the son of [[Qayin]], whose father gives his name to a city.
@@ -70,9 +78,11 @@ Three other people bear it.
 - [R. H. Charles, *The Book of Enoch*](https://www.gutenberg.org/ebooks/77935), 1917. The judgment quoted by Jude is in 1:9, the watchers who left heaven in 12:4 and 15:3, where Ḥănōkh is called “*scribe of righteousness*”.
 - [*Book of Giants*, translation of the Qumran fragments](https://www.datapacrat.com/Art/LBHOST/lbks/dsea/012.htm), for the scribe, the flight of Mahaway and the second tablet (4Q530 and 4Q203).
 - [*Encyclopaedia Judaica*, “Ethiopic Book of Enoch”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/enoch-ethiopic-book): the fragments of the book found at Qumran are all in Aramaic.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 3 times.
 
 ## Source
 
 — · חֲנוֹךְ
+G1802 · Ἑνώχ
 
 The dictionaries give a single number to this name, 2585, and four men bear this name in *Genesis*. The number belongs to all of them.

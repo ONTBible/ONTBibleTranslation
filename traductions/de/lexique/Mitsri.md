@@ -41,6 +41,14 @@ Nach der Sklaverei würde man ein Gesetz der Rache erwarten. *Deuteronomium* 23:
 
 „Ägypter“ lässt an einen Reisepass denken. Das hebräische Wort sagt nur, ==woher man kommt==. Die ONT schreibt deshalb Mitsřī, [[Mitsrayim|Mitsřīth]], [[Mitsrayim|Mitsřīm]]. Bei einer Sache, einer Sprache oder einem Titel sagt sie „von [[Mitsřayim]]“.
 
+## Auf Griechisch
+
+*ai-GÜP-ti-oss* — betont wird *GÜP*.
+
+Der Bewohner heißt (*Aiguptios* / Αἰγύπτιος). Das ist nicht das umgeschriebene hebräische Wort: Das Griechische geht von seinem eigenen Namen für das Land aus, *Aiguptos* (Αἴγυπτος).
+
+Aber es macht es genauso wie das Hebräische. Das eine hängt *-ī* an den Namen des Landes, das andere setzt *-ios* ans Ende des seinen. Unser „Ägypter“ folgt dem Griechischen.
+
 ## Siehe auch
 
 Das Land: [[Mitsřayim]]. Die dieses Wort als erste trägt: [[Hāgāř]].
@@ -52,6 +60,7 @@ Dieselbe Bildung: [[Kenaʿani|Kənaʿănī]].
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Bewohner wird dort dreißigmal genannt: neunzehnmal ein Mann, viermal eine Frau, siebenmal mehrere.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter den Stichwörtern מִצְרִי und מִצְרַיִם: alle Formen und die Diskussion über das Ende *-ayim*.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, unter dem Stichwort מִצְרִי: der Name des Landes und das *-ī* der Herkunft.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 5-mal.
 
 ## Formes
 
@@ -60,3 +69,4 @@ Mitsri · Mitsrit · Mitsrim
 ## Source
 
 4713 · מִצְרִי
+G124 · Αἰγύπτιος

@@ -38,4 +38,4 @@ Der Mann, der in [[Lustra]] geheilt wurde: [[L-infirme-de-Lustra|der Gelähmte v
 
 ## Source
 
-— · Δέρβη
+G1191 · Δέρβη

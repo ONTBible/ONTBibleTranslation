@@ -37,6 +37,14 @@ Los asirios lo nombraron. Su rey [[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]] hace la 
 
 Aparece todavía en el linaje de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], entre su padre y su hijo [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] (*Mateo* 1:10).
 
+## En griego
+
+*ma-nas-SES* — el acento va en *SES*.
+
+En la lista de *Mateo*, el rey se llama (*Manassēs* / Μανασσῆς). El griego no tiene el sonido *sh*: escribe dos *s* en su lugar. También da al nombre un final en *-ēs*.
+
+Las dos formas aparecen seguidas en el mismo versículo: *Manassē* cuando su padre lo engendra, *Manassēs* cuando él engendra a su vez (*Mateo* 1:10).
+
 ## Ver también
 
 El mismo **shém**: [[Menashsheh-fils-de-Yosef|Mənashshèh, hijo de Yōséf]], el hijo de [[Yosef-fils-de-Yaʿaqov|Yōséf]], y la tribu que sale de él, [[Menashsheh|Mənashshèh]].
@@ -58,9 +66,11 @@ Otras tres personas lo llevan.
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El rey se nombra allí veinticuatro veces: once en *2 Reyes*, once en *2 Crónicas*, una en *1 Crónicas* 3:13, una en *Jeremías* 15:4.
 - [Inscripción de Esarhaddón, Nínive A, columna V, líneas 54-55](https://web.archive.org/web/2023/http://oracc.museum.upenn.edu/rinap/rinap4/Q003230/html), en la edición RINAP 4 de la Universidad de Pensilvania: la lista de los reyes. Presentación y traducción también [en Livius](https://www.livius.org/sources/content/anet/291-esarhaddons-prism-b/).
 - [Geza Vermes, *The Complete Dead Sea Scrolls in English*](https://archive.org/details/pdfy-Uy_BZ_QGsaLiJ4Zs), Penguin: la «Oración de Manasés», entre los salmos del manuscrito 4Q381.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 — · מְנַשֶּׁה
+G3128 · Μανασσῆς
 
 El texto hebreo lleva este nombre ciento cuarenta y seis veces (4519), para el hijo de Yōséf, la tribu y algunos otros: el rey tiene veinticuatro.

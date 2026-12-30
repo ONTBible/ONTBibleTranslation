@@ -38,6 +38,12 @@ When he is offered the kingship, he and his sons after him, he refuses in three 
 
 And to the son he has by a concubine from [[Shekhem|Shəkhèm]], ==he gives as **shém** [[ʾĂvīmèlèkh]]== — my father is **mèlèkh**. The man who refused to reign names his son this way, and that son will want to reign. The text sets the two things down eight verses apart, and says nothing about it.
 
+## In Greek
+
+*gay-day-OHN* — the stress is on *OHN*.
+
+The letter to the Hebrews calls him (*Gedeōn* / Γεδεών), in a list of names (*Hebrews* 11:32). The *i* of (*Gidʿōn* / גִּדְעוֹן) has become *e*. The *ʿ* has no letter in Greek: in its place, you read a second *e*. The King James Version follows this form here and writes “Gedeon”; the usual “Gideon” has kept the *i* of the Hebrew. In both, you no longer hear *gādaʿ*, “to cut down”.
+
 ## See also
 
 The sign: **gizzāh**. The son with a king's **shém**: [[ʾĂvīmèlèkh]]. What he cuts down: [[Baʿal]] and the [[ʾĂshéřāh]].
@@ -49,7 +55,9 @@ The sign: **gizzāh**. The son with a king's **shém**: [[ʾĂvīmèlèkh]]. Wha
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it thirty-nine times, all of them in *Judges* 6 to 8.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under גדע: “*to cut down, to cut through*”. The entry for the name offers no meaning.
 - [Christopher Rollston, Yosef Garfinkel and others, *The Jerubbaʿal Inscription from Khirbet al-Raʿi*](https://jjar.huji.ac.il/sites/default/files/jjar/files/rollston_et_al._2021_jjar_2_1-15.pdf), *Jerusalem Journal of Archaeology* 2, 2021, pages 1 to 15: the jug, its date, and the two explanations of the name. The authors write that the man of the story cannot be recognized in it, since his father's name is missing.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 1439 · גִּדְעוֹן
+G1066 · Γεδεών

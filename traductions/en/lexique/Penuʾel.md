@@ -28,6 +28,14 @@ The scene is in the Temple of [[Yerushalayim|Yəřūshālayim]]. A couple has co
 
 [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] is a tribe of the north. After the fall of [[Shomron|Shoməřōn]], *Chronicles* still shows a few men of [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] who “*humbled themselves and came to* [[Yerushalayim|Yəřūshālayim]]” (*2 Chronicles* 30:11). Centuries later, a family of this house still knows which tribe it is from, and its daughter is in [[Yerushalayim|Yəřūshālayim]].
 
+## In Greek
+
+*fah-noo-EHL* — the stress is on *EHL*.
+
+*Luke* calls him (*Fanouēl* / Φανουήλ). The *p* has become *f*, and the first vowel, very short in Hebrew, has become a full *a*. The alef is not written: *ou* and *ē* follow each other.
+
+The Greek adds nothing at the end. The “face of **ʾÉl**” can no longer be heard. The “Phanuel” of many English Bibles comes from there.
+
 ## See also
 
 Daughter: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]].
@@ -53,5 +61,6 @@ Two other people bear it.
 ## Source
 
 — · פְּנוּאֵל
+G5323 · Φανουήλ
 
 This man comes to us only from the Greek of *Luke* 2:36, Φανουήλ. The Hebrew name is that of the place in *Genesis* 32, where [[Peniʾel|Pənīʾél]] is explained.

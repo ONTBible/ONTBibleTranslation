@@ -34,6 +34,14 @@
 
 许多代以后，在 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆），[[Boʿaz]]（博亚兹）成亲，众人祝愿他，提到“[[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨）*的家，就是 Tāmāř（塔¯玛¯尔）给 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）生的*”（*路得记* 4:12）。**mèlèkh**（麦列赫） [[Dawid|Dāwid]]（达¯威德）是她的后代。*马太福音* 1:3 也把她写进 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的祖先里。
 
+## 在希腊文里
+
+*tha-MAR*——重音在 *MAR*。
+
+*马太福音*叫她（*Thamar* / Θαμάρ）。*Tāmāř*（塔¯玛¯尔）的三个辅音都在，只是开头的 *t* 变成了 *th*。希腊文没有给它加词尾。
+
+那棵树却听不出来了：在希腊文里，*thamar* 没有“棕榈树”的意思。
+
 ## 另见
 
 丈夫：[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）和 [[ʿEr-fils-de-Yehudah|ʿÉř]]（蔼尔）。
@@ -53,9 +61,11 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 תָּמָר 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 8559。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · תָּמָר
+G2283 · Θαμάρ
 
 叫这个名字的不止一个人；编号 8559 是他们共用的。

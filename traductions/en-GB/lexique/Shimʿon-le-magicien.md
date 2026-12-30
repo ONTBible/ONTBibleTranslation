@@ -31,6 +31,14 @@ He does not defend himself. He only asks: “*pray for me yourselves*”, so tha
 
 A century later, Justin, born in the region of [[Shomron|Shoməřōn]] too, writes to the emperor. He says that Shimʿōn came from a village called *Gitto*, that he had gone to Rome under the emperor Claudius, and that he had been honoured there as a god. This is ==a tradition==, and *Acts* says nothing about it.
 
+## In Greek
+
+*SEE-mohn* — the stress is on *SEE*.
+
+In (*Simōn* / Σίμων), if this really is a Hebrew name, the *sh* has become an *s* and the *ʿ*, which Greek does not have, has dropped out. But *Simōn* is also a Greek name, and the text does not say which of the two he bore.
+
+In Greek, we no longer hear in it the Hebrew verb “to hear”. *Acts of the Apostles* writes the name four times, always in this form.
+
 ## See also
 
 The same **shém**, borne by others: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, son of Yaʿăqov]], the first; [[Kéfāʾ]], who answers him; [[Shimʿon-appelé-Niger|Shimʿōn, called Niger]]; [[Shimʿon-le-tsaddiq|Shimʿōn, the tsaddīq]].
@@ -63,5 +71,6 @@ Eleven other people bear it.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
 This man appears in no Hebrew verse; he comes to us only from the Greek, Σίμων. The dictionaries place the name under the number 8095, that of the son of Yaʿăqov: it is he, and the tribe that comes from him, that the Hebrew text names under this number.

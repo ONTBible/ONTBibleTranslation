@@ -67,4 +67,7 @@ parashiyyot · pāřāshiyyōth
 
 6575 · פָּרָשָׁה
 
+Nature : mot
+Thème : parole
+
 Das Wort steht in der hebräischen Bibel nur zweimal, im Buch *Ester*, wo es ==die genaue Darlegung== einer Summe oder einer Größe bedeutet. Die ONT verwendet es in der anderen Bedeutung, die es später bekommen hat: eine Einteilung des Textes.

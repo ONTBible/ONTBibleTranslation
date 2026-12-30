@@ -17,6 +17,12 @@ Aquella mañana hay dos Yōḥānān en la sala. [[Yoḥanan-fils-de-Zavdai|Uno]
 
 Los jueces constatan que el hombre curado está allí, y no encuentran nada que responder. Amenazan a los dos discípulos y luego los sueltan (*Hechos de los Apóstoles* 4:14-21). De este Yōḥānān solo se sabe que era de la familia del **kohén gādōl**, o cercano a ella.
 
+## En griego
+
+*i-o-AN-nes* — el acento va en *AN*.
+
+En *Hechos de los Apóstoles* 4:6, se escribe (*Iōannēs* / Ἰωάννης). El griego no tiene *ḥ*: ese sonido cae. Y donde el hebreo termina en *-ān*, el griego termina en *-ēs*, una terminación que permite declinar el nombre.
+
 ## El mismo nombre
 
 Otras doce personas lo llevan.
@@ -43,5 +49,6 @@ Otras doce personas lo llevan.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰωάννης. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

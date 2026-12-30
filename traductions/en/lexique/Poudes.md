@@ -24,6 +24,6 @@ The letter ends one line further on. So all we know of Poudēs is this: he knew 
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G4227 · Πούδης
 
 This name comes to us only from the Greek of the New Testament: Πούδης.

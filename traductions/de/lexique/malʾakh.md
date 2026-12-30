@@ -55,3 +55,6 @@ Und sie, [[Hagar|Hāgāř]], gibt **YHWH** einen Namen, den ihm in der ganzen Bi
 ## Source
 
 4397 · מַלְאַךְ
+
+Nature : mot
+Thème : Temple et offrande

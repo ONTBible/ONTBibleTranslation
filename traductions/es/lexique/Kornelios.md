@@ -21,7 +21,7 @@ Un día, hacia las tres de la tarde, ve con claridad a un **malʾākh**, un envi
 
 Kornēlios llama a dos servidores y a un soldado piadoso. Se lo cuenta todo y los envía a [[Yafo|Yāfō]] (*Hechos de los Apóstoles* 10:7-8).
 
-[[Kefaʾ|Kéfāʾ]] se aloja allí, en casa de [[Shimʿon-le-tanneur|Shimʿōn]] el curtidor. Los hombres le presentan a su señor como un **tsaddīq**, un hombre recto, de quien todo el pueblo de los [[Yehudah|Yəhūdīm]] habla bien (*Hechos de los Apóstoles* 10:22).
+[[Kefaʾ|Kéfāʾ]] se aloja allí, en casa de [[Shimʿon-le-tanneur|Shimʿōn]] el curtidor. Los hombres le presentan a su señor como un **tsaddīq**, un hombre recto, de quien todo el pueblo de los [[Ioudaioi|Yəhūdīm]] habla bien (*Hechos de los Apóstoles* 10:22).
 
 El paso es delicado. Un Yəhūdī no entra en casa de un hombre de otro pueblo. Pero [[Kefaʾ|Kéfāʾ]] acaba de tener una visión, y la **Řūaḥ** le dice que los siga sin dudar (*Hechos de los Apóstoles* 10:20).
 
@@ -35,7 +35,7 @@ La casa está llena. [[Kefaʾ|Kéfāʾ]] explica lo que **ʾĔlohīm** le ha mos
 
 [[Kefaʾ|Kéfāʾ]] habla de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], de su muerte y de cómo fue levantado. ==No ha terminado cuando la **Řūaḥ ha-Qodèsh** cae sobre todos los que lo escuchan== (*Hechos de los Apóstoles* 10:44).
 
-Los [[Yehudah|Yəhūdīm]] que vinieron con él no salen de su asombro: también se da a los **gōyim**, los otros pueblos. [[Kefaʾ|Kéfāʾ]] pregunta quién podría negarles el agua. Kornēlios y los suyos reciben la **təvīlāh**, la inmersión. Luego le ruegan que se quede unos días.
+Los [[Ioudaioi|Yəhūdīm]] que vinieron con él no salen de su asombro: también se da a los **gōyim**, los otros pueblos. [[Kefaʾ|Kéfāʾ]] pregunta quién podría negarles el agua. Kornēlios y los suyos reciben la **təvīlāh**, la inmersión. Luego le ruegan que se quede unos días.
 
 En [[Yerushalayim|Yəřūshālayim]] le reprochan a [[Kefaʾ|Kéfāʾ]] haber entrado en casa de gente sin la **mīlāh**, la señal grabada en la carne, y haber comido con ellos (*Hechos de los Apóstoles* 11:3). Él lo cuenta todo desde el principio, y se calman.
 
@@ -46,6 +46,6 @@ En [[Yerushalayim|Yəřūshālayim]] le reprochan a [[Kefaʾ|Kéfāʾ]] haber en
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2883 · Κορνήλιος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κορνήλιος.

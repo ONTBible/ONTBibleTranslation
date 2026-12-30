@@ -40,6 +40,14 @@ Die beiden Brüder werden ihren Vater gemeinsam begraben (*Genesis* 35:29).
 
 Viel später nimmt [[Malʾākhī]] das Brüderpaar wieder auf: „*ich habe [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] geliebt, und ʿÉsāw habe ich gehasst*“ (*Maleachi* 1:2-3). Es sind die beiden Verben, die *Genesis* 29:30-31 für ==die bevorzugte Ehefrau und die andere== verwendet: Sie benennen eine Wahl in einem Haus, und mehr sagt der Text nicht dazu. *Römer* 9:13 zitiert den Vers, und *Hebräer* 12:16-17 erinnert an das Erstgeburtsrecht, das für ein Gericht verkauft wurde.
 
+## Auf Griechisch
+
+*ä-SSAU* — betont wird *SSAU*.
+
+Das Neue Testament nennt ihn (*Ēsau* / Ἠσαῦ). Das *ʿ* am Anfang ist weggefallen, weil es keinen Buchstaben dafür gibt. Das *w* am Ende ist zum Vokal *u* geworden.
+
+Der Name hat keine griechische Endung, und er ändert sich nie: Es ist dieselbe Form, wenn sein Vater ihn segnet (*Hebräer* 11:20) und wenn er sein Erstgeburtsrecht verkauft (*Hebräer* 12:16).
+
 ## Siehe auch
 
 Das Haus: [[Yitsḥāq]], sein Vater, [[Řivqāh]], seine Mutter, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], sein Bruder; [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], sein Sohn, [[ʿĂmāléq]], sein Enkel.
@@ -56,3 +64,4 @@ Was seine Beschreibung benannt hat: [[ʾĔdōm]], der Rötliche; [[Séʿīř]], 
 ## Source
 
 6215 · עֵשָׂו
+G2269 · Ἠσαῦ

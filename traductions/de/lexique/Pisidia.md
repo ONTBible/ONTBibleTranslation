@@ -4,7 +4,7 @@
 
 *pi-ssi-DI-a* — betont wird *DI*.
 
-- *ss* (geschrieben *s*): immer scharf wie in „Wasser“, und am Wortende deutlich zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 
 ## Der **Shém**
 
@@ -32,6 +32,6 @@ Die Stadt, in der der Weg beginnt: [[Perge|Pergē]]. Die, in der er endet: [[Ant
 
 ## Source
 
-— · Πισιδία
+G4099 · Πισιδία
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

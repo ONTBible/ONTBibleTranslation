@@ -22,6 +22,16 @@ La carta lo dice: estos dos hombres repetirán de viva voz lo que está escrito 
 
 En [[Antiokheia-de-Syrie|Antiokheia]], leen la carta y se alegran. Yəhūdāh y [[Silas]] son también **nəvīʾīm**, portadores de la palabra de **ʾĔlohīm**. Les hablan largamente a los hermanos y los fortalecen (*Hechos de los Apóstoles* 15:32). Se quedan algún tiempo, y luego los dejan partir en **shālōm**. Después de eso, ya no se oye hablar de Yəhūdāh.
 
+## En griego
+
+*i-U-das* — el acento va en *U*.
+
+*bar-sab-BAS* — el acento va en *BAS*.
+
+Los *Hechos de los Apóstoles* lo llaman (*Ioudas* / Ἰούδας). Las dos *h* de *Yəhūdāh* ya no se escriben, y una *s* termina el nombre.
+
+Su apodo es (*Barsabbas* / Βαρσαββᾶς). Conserva el arameo *bar*, «hijo», pegado a lo que sigue, y termina también en *s*. Para este hombre, solo se escribe una vez (15:22); después basta con *Ioudas*.
+
 ## El mismo nombre
 
 Otras once personas lo llevan.
@@ -47,5 +57,7 @@ Otras once personas lo llevan.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
+G923 · Βαρσαββᾶς
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰούδας. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

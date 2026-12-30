@@ -49,6 +49,12 @@
 
 [[ʿEden|ʿÉdèn]]（ʿエーデン）と[[gan|園]]。そこへの道を、kəřuvīm（ケ˘ルヴィーㇺ）が守っています。**Malʾākh**（マㇽ゚アーッㇵ）、こちらは守る者ではなく、遣わされる者です。
 
+## ギリシア語で
+
+*khe-RUB* — *RUB*を強く発音します。
+
+この語が出てくるのは一度だけ、*ヘブライ書* 9:5の、複数形の(*Kheroubin* / Χερουβίν)です。ギリシア語は訳さずに、(*kəřuvīm* / כְּרֻבִים)（ケ˘ルヴィーㇺ）を書き写しています。*k*は*kh*に、*v*は*b*になります。ヘブライ語の複数形の終わりまで残していますが、*m*の代わりに*n*です。単数なら*Kheroub*になります。
+
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この語は91回現れ、そのうち31回が[[Yeḥezqeʾl|Yəḥèzqéʾl]]（イェ˘ʿヘㇲ゙ʿケーʾㇽ゚）です。
@@ -56,6 +62,7 @@
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary)、K巻、559ページ、*kurību*の項：「人間とは異なる姿をした、守護の霊の像」。エサルハドンの碑文が引かれています。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、כְּרוּבの項。用例の分類について。
 - [「狛犬」の項](https://kotobank.jp/word/%E7%8B%9B%E7%8A%AC-66056)、コトバンク：神社の社頭などに、魔よけとして向かい合わせに置かれる一対の獣の像。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Formes
 
@@ -64,3 +71,7 @@ keruvim · kəřuvīm · kəřūv
 ## Source
 
 3742 · כְּרוּב
+G5502 · Χερούβ
+
+Nature : mot
+Thème : Temple et offrande

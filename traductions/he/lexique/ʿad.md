@@ -57,8 +57,11 @@
 
 ## Formes
 
-עַד · עֲדֵי · עַד הַיּוֹם · עַד שׁוּבְךָ · מִנַּעַר וְעַד זָקֵן
+ʿad · ʿadei · ʿad ha-yom · ʿad-shuvekha · mi-naʿar we-ʿad-zaqen
 
 ## Source
 
 5704 · עַד
+
+Nature : mot
+Thème : petits mots

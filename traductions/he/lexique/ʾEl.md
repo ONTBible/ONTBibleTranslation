@@ -69,3 +69,5 @@
 ## Source
 
 410 · אֵל
+
+Nature : mot

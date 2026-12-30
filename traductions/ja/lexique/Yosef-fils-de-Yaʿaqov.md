@@ -44,6 +44,14 @@ Yōséf（ヨーセーㇷ）は、もうこらえきれません。「*わたし
 
 彼は百十歳で死にます。旅立つ日には自分の骨を運んで行くようにと、一族に誓わせていました（*創世記* 50:25-26）。何世代も過ぎます。旅立ちの夜、[[Mosheh|Moshèh]]（モシェ）はその骨を携えて行きます（*出エジプト記* 13:19）。骨は、父が買っておいた[[Shekhem|Shəkhèm]]（シェ˘ッヘㇺ）の畑に葬られます（*ヨシュア記* 24:32）。
 
+## ギリシア語で
+
+*i-o-SEF* — *SEF*を強く発音します。
+
+ギリシア語は彼を(*Iōsēf* / Ἰωσήφ)（イオーセーㇷ′）と呼びます。ヘブライ語の(*Yōséf* / יוֹסֵף)（ヨーセーㇷ）を、ほとんど一文字ずつ写しています。*y*は*i*になり、語尾は一つも加わりません。
+
+ヘブライ語の名は「彼は加える」と言い、母[[Raḥel|Řāḥél]]（ラーʿヘーㇽ゚）はそれを願いの言葉にしました。ギリシア語は音を残しますが、願いはもう聞こえません。
+
 ## あわせて読む
 
 両親：父[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（イィㇲラーエーㇽ゚）、母[[Raḥel|Řāḥél]]（ラーʿヘーㇽ゚）。
@@ -73,9 +81,11 @@ Yōséf（ヨーセーㇷ）は、もうこらえきれません。「*わたし
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は211回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יוֹסֵףの項。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は9回出てきます。
 
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
 この名を持つ人は何人もいます。3130番は、その全員に共通の番号です。

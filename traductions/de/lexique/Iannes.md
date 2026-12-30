@@ -23,6 +23,6 @@ Der Stab von [[ʾAharon|ʾAhăřon]], dem Bruder von [[Mosheh|Moshèh]], wird zu
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2389 · Ἰάννης
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἰαννῆς.

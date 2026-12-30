@@ -4,7 +4,7 @@
 
 *MNA-son* — el acento va en *MNA*.
 
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
 ## El **Shém**
@@ -24,6 +24,6 @@
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G3416 · Μνάσων
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Μνάσων.

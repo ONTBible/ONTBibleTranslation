@@ -63,6 +63,6 @@ Zwei weitere Personen tragen ihn.
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2264 · Ἡρῴδης
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἡρώδης.

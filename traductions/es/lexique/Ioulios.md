@@ -24,6 +24,6 @@ Más tarde, cree al piloto antes que a [[Shaʾul-de-Tarsos|Shāʾūl]], y la tem
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2457 · Ἰούλιος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἰούλιος.

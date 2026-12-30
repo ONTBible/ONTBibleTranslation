@@ -62,3 +62,6 @@ La ONT escribe «la **ʾishshāh**», «esta **ʾishshāh**», siempre con el fe
 ## Source
 
 802 · אִשָּׁה
+
+Nature : mot
+Thème : famille

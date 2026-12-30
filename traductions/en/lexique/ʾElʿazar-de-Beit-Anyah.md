@@ -34,6 +34,12 @@ Six days before the Pèsaḥ, a meal is given at [[Beit-Anyah|Béth-ʿAnyāh]]. 
 
 The text does not say what became of him.
 
+## In Greek
+
+*LAH-zah-rohs* — the stress is on *LAH*.
+
+*John* calls him (*Lazaros* / Λάζαρος). The *ʿ* has no letter in Greek, and it has disappeared. Greek has added *-os*, and this ending moves with the sentence: *Lazaros* when he is sick, *Lazaron* when he is loved, *Lazare* when he is called out of the tomb (*John* 11:1, 11:5, 11:43).
+
 ## See also
 
 The same **shém**: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, son of ʾAhăřon]], the **kohén** whose name he bears; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, the poor man]], the character in a parable — a different man; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, the exorcist]].
@@ -63,5 +69,6 @@ Nine other people bear it.
 ## Source
 
 — · אֶלְעָזָר
+G2976 · Λάζαρος
 
 His name comes to us only from the Greek of *John*, Λάζαρος, from the short form *Laʿzāř* (לעזר), which the Hebrew text of the Bible does not have. Dictionaries number this name 499.

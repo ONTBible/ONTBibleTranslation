@@ -38,6 +38,12 @@
 
 אחר כך חוזרת העיר אצל ה־**nəvīʾīm** וב*מלכים*. מלך [[ʾAssur|אשור]] מתפאר שאבותיו השחיתו אותה (*מלכים ב׳* 19:12). וסוחריה מוכרים ל[[Tsor|צור]] (*יחזקאל* 27:23): הצומת ממשיך לעבוד.
 
+## ביוונית
+
+הוגים *khar-RAN*, וההטעמה על *RAN*.
+
+בפסוקים *גבורות הנביאים* 7:2 ו־7:4 כתוב (*Kharran* / Χαρράν). ליוונית אין האות ח: כאן היא כותבת במקומה *kh*. היא גם כותבת שתי *r*, במקום שבו העברית מראה רק אחת; במילה האכדית *ḫarrānu*, "הדרך", יש שתיים. השם לא קיבל סיומת יוונית.
+
 ## ראו גם
 
 מי שעוצרים בה: [[Tèřaḥ|תרח]], שמת בה; [[ʾAvřām|אברם]], [[Sarai|שרי]] ו[[Lōt|לוט]], שיוצאים ממנה.
@@ -51,7 +57,9 @@
 - [הערך Haran, באנציקלופדיה *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haran): הצומת, מקדש סין כבר בתקופת מארי, ושני השמות שנכתבים אחרת בעברית.
 - [הערך Harran, באנציקלופדיה *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Harran), מהדורה 11, משנת 1911: מפגש הדרכים, והמקדש שכמה מלכים בנו מחדש.
 - [ג'ון סקינר, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, עמ' 238: חרן ואור, שתי הערים הגדולות של סין.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 2.
 
 ## Source
 
 2771 a · חָרָן
+G5488 · Χαρράν

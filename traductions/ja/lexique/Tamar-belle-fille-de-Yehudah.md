@@ -34,6 +34,14 @@
 
 何代も後、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）で、人々は[[Boʿaz]]（ボʿアㇲ゙）の結婚を祝って、「*Tāmāř（ターマーㇽ）が[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）に産んだ、[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）の家*」の名を挙げます（*ルツ記* 4:12）。**mèlèkh**（メレ゚ッㇸ）の[[Dawid|Dāwid]]（ダーウィㇳ゙）は彼女の子孫です。*マタイ福音書* 1:3は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の先祖の中に彼女の名を挙げています。
 
+## ギリシア語で
+
+*tha-MAR* — *MAR*を強く発音します。
+
+*マタイ福音書*は彼女を(*Thamar* / Θαμάρ)と呼びます。*Tāmāř*（ターマーㇽ）の三つの子音はそろっていますが、初めの*t*は*th*になりました。ギリシア語は語尾を加えていません。
+
+けれども、木のほうはもう聞こえません。ギリシア語の*thamar*は、「なつめやし」を意味しないのです。
+
 ## あわせて読む
 
 夫：[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）、[[ʿEr-fils-de-Yehudah|ʿÉř]]（ʿエーㇽ）。
@@ -53,9 +61,11 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、תָּמָרの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、8559番。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · תָּמָר
+G2283 · Θαμάρ
 
 この名を持つ人は何人もいます。8559番は、その全員に共通の番号です。

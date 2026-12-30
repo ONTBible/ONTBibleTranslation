@@ -39,7 +39,7 @@ In the plural, **ʿānāw** and **ʿānī** differ by only one letter: *ʿănāw
 
 ==In eight places, the text writes one and asks for the other to be read.== Three times, *ʿănāwīm* is written and *ʿăniyyīm* is read. Five times, it is the reverse. The scribes kept both, one in the line, the other in the margin.
 
-English usually has to choose. “Poor” is a misfortune, and “humble” is most often a virtue. But English also speaks of “a humble background”, and that says where someone stood, not how modest they were. Keep that use in mind. Hebrew has two words that are almost twins, with ==the same bent back behind both==. That is why the ONT does not turn them into two different characters.
+English has to choose. “Poor” is a misfortune, and “humble” is a virtue. Hebrew has two words that are almost twins, with ==the same bent back behind both==. That is why the ONT does not turn them into two different characters.
 
 ## See also
 
@@ -53,7 +53,6 @@ English usually has to choose. “Poor” is a misfortune, and “humble” is m
 - ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project, on 19 uses. It hesitates as we do: *praus*, “meek”, 6 times; *ptōkhos* and *penēs*, “poor”, 8 times; *tapeinos*, “brought low”, 3 times. The alignment is automatic: it holds for the whole, not for a single verse.
 - [English Bibles compared at *Numbers* 12:3](https://biblehub.com/numbers/12-3.htm): “very meek”, “humble”. For the psalm, [the King James Version](https://www.gutenberg.org/cache/epub/10/pg10.txt), complete text.
 - [*American Heritage Dictionary*, under *meek*](https://www.ahdictionary.com/word/search.html?q=meek), fifth edition, 2022: patient, humble, gentle; and “easily imposed on”.
-- [Cambridge Dictionary, under *humble*](https://dictionary.cambridge.org/dictionary/english/humble): “not proud”, and also “poor or of a low social rank”.
 
 ## Formes
 
@@ -62,3 +61,6 @@ English usually has to choose. “Poor” is a misfortune, and “humble” is m
 ## Source
 
 6035 · עָנָו
+
+Nature : mot
+Thème : taille et qualité

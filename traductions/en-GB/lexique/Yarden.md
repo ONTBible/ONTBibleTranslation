@@ -29,6 +29,14 @@ The text itself says what this is like: **YHWH** has done here ==what he had don
 
 Others will cross it. [[ʾÉliyyāhū]] strikes the water with his cloak, and it opens (*2 Kings* 2:8). [[Naʿaman|Naʿămān]], an army commander who is ill, goes down into it seven times, and his skin becomes again ==that of a little boy== (*2 Kings* 5:14).
 
+## In Greek
+
+*ee-ohr-DAH-nehs* — the stress is on *DAH*.
+
+The river is called (*Iordanēs* / Ἰορδάνης). The four consonants of *Yařdén* are there, with the *y* written *i*. The vowels have changed, and the ending *-ēs* can change with the role of the name in the sentence.
+
+Like the Hebrew *ha-Yařdén*, Greek says “the” *Iordanēs* (*Matthew* 3:13). But the verb “to go down” is no longer heard in it.
+
 ## See also
 
 The plain that [[Lōt]] chooses: [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]].
@@ -41,7 +49,9 @@ The city you find after crossing it: [[Yeriḥo|Yəřīḥō]].
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יַרְדֵּן, for “the one that goes down” and for the opposite opinion of Bernhard Stade.
 - [*International Standard Bible Encyclopedia*, article “Jordan”](https://www.internationalstandardbible.com/J/jordan.html), 1939, for the springs at the foot of the Ḥèřmōn and the course of the river.
 - [Geology.com, “Land Below Sea Level”](https://geology.com/below-sea-level/), for the Salt Sea, the lowest shore in the world.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 15 times.
 
 ## Source
 
 3383 · יַרְדֵּן
+G2446 · Ἰορδάνης

@@ -17,6 +17,14 @@ The best-known [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] was the **kohén** of [[Daw
 
 He is the son of [[Azor|Azōr]] and the father of [[Akheim]] (*Matthew* 1:14). The text says nothing else about him.
 
+## In Greek
+
+*sah-DOHK* — the stress is on *DOHK*.
+
+*Matthew* writes (*Sadōk* / Σαδώκ). Greek does not have the sounds *ts* and *q*: the first has become *s*, the second *k*. No Greek ending has been added.
+
+Someone who reads *Sadōk* no longer hears the word “just”, which the Hebrew carries in *Tsādōq*.
+
 ## See also
 
 House: [[Azor|Azōr]], the father.
@@ -44,5 +52,6 @@ Seven other people bear it.
 ## Source
 
 — · צָדוֹק
+G4524 · Σαδώκ
 
-The New Testament is in Greek and writes this name only this way: Σαδώκ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

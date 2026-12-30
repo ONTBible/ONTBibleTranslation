@@ -38,6 +38,12 @@ Als man ihm die Herrschaft anbietet, ihm und seinen Söhnen nach ihm, lehnt er i
 
 Und dem Sohn, den er von einer Nebenfrau aus [[Shekhem|Shəkhèm]] hat, ==gibt er als **shém** [[ʾĂvīmèlèkh]]== — mein Vater ist **mèlèkh**. Der Mann, der nicht herrschen wollte, nennt seinen Sohn so, und dieser Sohn wird herrschen wollen. Der Text stellt beides hin, mit acht Versen Abstand, und sagt nichts dazu.
 
+## Auf Griechisch
+
+*gé-dé-ON* — betont wird *ON*.
+
+Der Brief an die Hebräer nennt ihn (*Gedeōn* / Γεδεών), in einer Liste von Namen (*Hebräer* 11:32). Das *i* von (*Gidʿōn* / גִּדְעוֹן) ist zu *e* geworden. Das *ʿ* hat im Griechischen keinen Buchstaben: An seiner Stelle liest man ein zweites *e*. Aus dieser Form kommt das französische „Gédéon“; unser „Gideon“ hat das *i* des Hebräischen behalten. In der griechischen Form hört man *gādaʿ*, „umhauen“, nicht mehr.
+
 ## Siehe auch
 
 Das Zeichen: **gizzāh**. Der Sohn mit dem **shém** eines Königs: [[ʾĂvīmèlèkh]]. Was er umhaut: [[Baʿal]] und die [[ʾĂshéřāh]].
@@ -49,7 +55,9 @@ Das Zeichen: **gizzāh**. Der Sohn mit dem **shém** eines Königs: [[ʾĂvīmè
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort neununddreißigmal, immer in *Richter* 6 bis 8.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort גדע: „*umhauen, abschneiden*“. Der Artikel zum Namen schlägt keine Bedeutung vor.
 - [Christopher Rollston, Yosef Garfinkel und andere, *The Jerubbaʿal Inscription from Khirbet al-Raʿi*](https://jjar.huji.ac.il/sites/default/files/jjar/files/rollston_et_al._2021_jjar_2_1-15.pdf), *Jerusalem Journal of Archaeology* 2, 2021, S. 1 bis 15: der Krug, sein Alter und die beiden Erklärungen des Namens. Die Autoren schreiben, dass man darin den Mann der Erzählung nicht erkennen kann, weil der Name seines Vaters fehlt.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 1439 · גִּדְעוֹן
+G1066 · Γεδεών

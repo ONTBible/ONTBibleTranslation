@@ -68,3 +68,6 @@ malkah · ha-malkah · malkat · melakhot · məlākhōth
 ## Source
 
 4436 · מַלְכָּה
+
+Nature : mot
+Thème : royauté et guerre

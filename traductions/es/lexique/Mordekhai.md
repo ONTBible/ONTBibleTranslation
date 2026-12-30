@@ -27,7 +27,7 @@ Cuando [[Hāmān]] es elevado y todos se inclinan ante él, Mořdŏkhay se queda
 
 ### De otro lugar
 
-Cuando cae el decreto, rasga sus vestiduras, se viste de saco y ceniza, y lanza en la ciudad ==un grito grande y amargo== (*Ester* 4:1). Luego manda decir a [[ʾEster|ʾÈstéř]]: «*si, callar, te callas en este tiempo, el alivio y la liberación surgirán para los [[Yehudah|Yəhūdīm]] de otro* **māqōm**» (*Ester* 4:14).
+Cuando cae el decreto, rasga sus vestiduras, se viste de saco y ceniza, y lanza en la ciudad ==un grito grande y amargo== (*Ester* 4:1). Luego manda decir a [[ʾEster|ʾÈstéř]]: «*si, callar, te callas en este tiempo, el alivio y la liberación surgirán para los [[Ioudaioi|Yəhūdīm]] de otro* **māqōm**» (*Ester* 4:14).
 
 El libro nunca nombra a **YHWH**, ni a **ʾĔlohīm** — ni una sola vez. Ese «*otro* **māqōm**» es lo que más se le acerca. ¿Designa a **YHWH**, como hará más tarde el uso de los sabios, que lo llaman *ha-Māqōm*, «el Lugar»? ¿Designa solamente otro auxilio? ==El texto deja la frase abierta.==
 

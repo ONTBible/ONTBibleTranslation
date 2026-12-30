@@ -22,7 +22,15 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] está ciego desde hace tres días. Ḥănanyāh entra en la casa, pone las manos sobre él y lo llama «[[Shaʾul-de-Tarsos|Shāʾūl]]*, hermano*» (*Hechos de los Apóstoles* 9:17). Algo como escamas cae de los ojos de [[Shaʾul-de-Tarsos|Shāʾūl]]. Ve, se levanta y recibe la **təvīlāh**, la inmersión.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] contará más tarde esa visita ante la multitud de [[Yerushalayim|Yəřūshālayim]]. Presenta a Ḥănanyāh como un hombre fiel a la *tōřāh*, de quien todos los [[Yehudah|Yəhūdīm]] de [[Dammeseq|Dammèsèq]] hablaban bien (*Hechos de los Apóstoles* 22:12).
+[[Shaʾul-de-Tarsos|Shāʾūl]] contará más tarde esa visita ante la multitud de [[Yerushalayim|Yəřūshālayim]]. Presenta a Ḥănanyāh como un hombre fiel a la *tōřāh*, de quien todos los [[Ioudaioi|Yəhūdīm]] de [[Dammeseq|Dammèsèq]] hablaban bien (*Hechos de los Apóstoles* 22:12).
+
+## En griego
+
+*ha-na-NI-as* — el acento va en *NI*.
+
+En *Hechos de los Apóstoles* se lo llama (*Hananias* / Ἁνανίας). El griego no tiene la *ḥ* del hebreo: conserva solamente un soplo, *h*, al comienzo. Se encuentra también *Ananias*, sin ese soplo. El final *-yāh* se ha vuelto *-ias*, y se declina. En la visión, lo llaman por su nombre: *Hanania* (*Hechos de los Apóstoles* 9:10). Es la forma para dirigirse a alguien.
+
+*Yāh*, la forma corta de **YHWH**, ya no se oye.
 
 ## El mismo nombre
 
@@ -53,5 +61,6 @@ Otras quince personas lo llevan.
 ## Source
 
 — · חֲנַנְיָה
+G367 · Ἁνανίας
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἀνανίας. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

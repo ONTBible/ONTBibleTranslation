@@ -47,6 +47,14 @@ Für „ein Mensch“ sagt das Hebräische auch *bèn ʾādām*, „Sohn von **�
 
 Ein Psalm wundert sich: „*Was ist der Sohn* von **ʾādām**, *dass du dich um ihn kümmerst?*“ (Psalmen 8:5 (8:4)). Das Wort erinnert daran, woher einer kommt. Der Psalm staunt, dass er trotzdem nicht vergessen wird.
 
+## Auf Griechisch
+
+*a-DAM* — betont wird *DAM*.
+
+Das Griechische behält das Wort, wie es ist: (*Adam* / Ἀδάμ), ohne Endung. Aber es macht daraus nur einen Eigennamen. Für „der Mensch“ hat es ein anderes Wort, (*anthrōpos* / ἄνθρωπος).
+
+*1. Korinther* 15:45 stellt die beiden nebeneinander: „*der erste* anthrōpos, *Adam*“. Das Hebräische sagt beides mit einem einzigen Wort, **ʾādām**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 552-mal, einzeln ausgezählt.
@@ -55,6 +63,7 @@ Ein Psalm wundert sich: „*Was ist der Sohn* von **ʾādām**, *dass du dich um
 - ==Ben-Yehuda==, *Thesaurus* der hebräischen Sprache, unter dem Stichwort אָדָם. Er berichtet, dass Gelehrte in der Verbindung mit dem Boden eine volkstümliche Erklärung sehen.
 - [*Bəřéʾshīth Rabbāh*, 16:5](https://www.sefaria.org/Bereishit_Rabbah.16.5), eine alte rabbinische Sammlung, zu Genesis 2:15 — der siebte Tag, dann die Opfergaben.
 - [Wolfgang Pfeifer, *Etymologisches Wörterbuch des Deutschen*](https://www.dwds.de/wb/etymwb/Mensch), unter dem Stichwort *Mensch*: Das deutsche Wort ist von *Mann* abgeleitet.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 9-mal.
 
 ## Formes
 
@@ -63,3 +72,7 @@ Ein Psalm wundert sich: „*Was ist der Sohn* von **ʾādām**, *dass du dich um
 ## Source
 
 120 · אָדָם
+G76 · Ἀδάμ
+
+Nature : mot
+Thème : famille

@@ -31,6 +31,6 @@ One other person bears it.
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G1216 · Δημήτριος
 
 This name comes to us only from the Greek of the New Testament: Δημήτριος.

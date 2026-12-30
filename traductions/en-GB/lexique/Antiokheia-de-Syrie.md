@@ -12,11 +12,11 @@
 
 ## The third city of the empire
 
-It is on a river, the Orontes, 24 kilometres from the sea. In the time of [[Shaʾul-de-Tarsos|Shāʾūl]], only [[Rome|Rōmē]] and [[Alexandreia]] are larger. Syrians, Greeks and Romans live there, and many [[Yehudah|Yəhūdīm]]. Today it is called Antakya, in Turkey.
+It is on a river, the Orontes, 24 kilometres from the sea. In the time of [[Shaʾul-de-Tarsos|Shāʾūl]], only [[Rome|Rōmē]] and [[Alexandreia]] are larger. Syrians, Greeks and Romans live there, and many [[Ioudaioi|Yəhūdīm]]. Today it is called Antakya, in Turkey.
 
 ## A new word
 
-After the death of [[Stefanos]], some disciples flee [[Yerushalayim|Yəřūshālayim]] and arrive there. At first they speak only to the [[Yehudah|Yəhūdīm]]. Then men from [[Kupros]] and from [[Kurene|Kurēnē]] speak to Greek-speaking people as well. Many follow them (*Acts of the Apostles* 11:19-21).
+After the death of [[Stefanos]], some disciples flee [[Yerushalayim|Yəřūshālayim]] and arrive there. At first they speak only to the [[Ioudaioi|Yəhūdīm]]. Then men from [[Kupros]] and from [[Kurene|Kurēnē]] speak to Greek-speaking people as well. Many follow them (*Acts of the Apostles* 11:19-21).
 
 [[Yerushalayim|Yəřūshālayim]] sends [[Barnabas]] to see what is happening. [[Barnabas]] rejoices, and goes to fetch [[Shaʾul-de-Tarsos|Shāʾūl]] from [[Tarsos]]. They teach for a year. ==It is at Antiokheia that the disciples are called *khristianoi* for the first time== (*Acts of the Apostles* 11:26). The word comes from *khristos*, the Anointed One: “those of the Anointed One”. Our word “Christians” comes from it.
 
@@ -26,7 +26,7 @@ In the **qāhāl**, the assembly, five men carry the word and teach. One day whe
 
 ## A table cut in two
 
-In this city, [[Yehudah|Yəhūdīm]] and **gōyim**, the other peoples, eat together. So does [[Kefaʾ|Kéfāʾ]]. Then some people arrive from [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], and [[Kefaʾ|Kéfāʾ]] withdraws from the table. [[Barnabas]] does the same. [[Shaʾul-de-Tarsos|Shāʾūl]] opposes [[Kefaʾ|Kéfāʾ]] to his face, in front of everyone (*Galatians* 2:11-14).
+In this city, [[Ioudaioi|Yəhūdīm]] and **gōyim**, the other peoples, eat together. So does [[Kefaʾ|Kéfāʾ]]. Then some people arrive from [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], and [[Kefaʾ|Kéfāʾ]] withdraws from the table. [[Barnabas]] does the same. [[Shaʾul-de-Tarsos|Shāʾūl]] opposes [[Kefaʾ|Kéfāʾ]] to his face, in front of everyone (*Galatians* 2:11-14).
 
 ## See also
 
@@ -39,4 +39,4 @@ Those of the **qāhāl**: [[Barnabas]], [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shim�
 
 ## Source
 
-— · Ἀντιόχεια
+G490 · Ἀντιόχεια

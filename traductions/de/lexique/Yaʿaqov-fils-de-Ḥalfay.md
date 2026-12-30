@@ -24,6 +24,14 @@ Als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] stirbt, sehen Frauen von weitem zu. Eine 
 
 Man nimmt oft an, dass dieser Yaʿăqov der Kleine der Sohn von [[Ḥalfay]] ist. Der Text sagt es nirgends. Yaʿăqov war ein sehr häufiger Name, und es kann ein anderer Mann sein.
 
+## Auf Griechisch
+
+*i-A-ko-boss* — betont wird *A*.
+
+Das Neue Testament schreibt (*Iakōbos* / Ἰάκωβος). Das *ʿ* von *Yaʿăqov* wird nicht geschrieben, weil es dafür keinen griechischen Buchstaben gibt, und aus dem *q* ist ein *k* geworden.
+
+*Matthäus* 10:2-3 gibt den beiden Yaʿăqov der Zwölf dieselbe Form. Man braucht den Namen des Vaters, um sie zu unterscheiden: Der eine ist „*der von* [[Zavday]]“, der andere „*der von* [[Ḥalfay]]“.
+
 ## Siehe auch
 
 Das Haus: [[Ḥalfay]], der Vater; [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], vielleicht die Mutter.
@@ -48,5 +56,6 @@ Vier weitere Personen tragen ihn.
 ## Source
 
 — · יַעֲקֹב
+G2385 · Ἰάκωβος
 
-Das Neue Testament ist griechisch und schreibt diesen Namen nur so: Ἰάκωβος. Das Hebräische, das hier steht, ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

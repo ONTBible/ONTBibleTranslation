@@ -25,6 +25,14 @@ Otros han mirado más al septentrión. En *Génesis* 33:18, [[Yaʿaqov-fils-de-Y
 
 Entonces la escena toma un color particular. Mucho antes de [[Dawid|Dāwid]], mucho antes del Templo, había allí un rey, y ese rey era **kohén** de **ʾÉl ʿÈlyōn**. ==La ciudad ya tenía su servicio antes de que el pueblo existiera.==
 
+## En griego
+
+*sa-LEM* — el acento va en *LEM*.
+
+La epístola a los *Hebreos* escribe (*Salēm* / Σαλήμ). El griego no tiene el sonido *sh*: puso una *s*. El resto del nombre no se movió.
+
+En hebreo, sus letras son las de **shālōm**. Un lector griego no podía adivinarlo. Por eso la epístola se lo dice: rey de *Salēm*, «*es decir, rey de paz*» (*Hebreos* 7:2).
+
 ## Ver también
 
 Su rey: [[Malkī-Tsèdèq]].
@@ -38,7 +46,9 @@ Donde tiene lugar el encuentro: el valle de [[Shāwéh]].
 - [Flavio Josefo, *Antigüedades judías*, I, 10](https://www.gutenberg.org/ebooks/2848), traducción inglesa de William Whiston: «*más tarde, a Salem la llamaron Jerusalén*».
 - [La Septuaginta, *Génesis*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), la vieja traducción griega, en el versículo 33:18: «*a Salem, ciudad de Siquem*».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, página 268: *Uru-salim*, el nombre de Jerusalén en las tablillas de Amarna, y la forma corta, que no se encuentra en ellas.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 8004 · שָׁלֵם
+G4532 · Σαλήμ

@@ -23,6 +23,6 @@ A Zēnas lo llaman «*el hombre de leyes*». ¿Conocía la ley de [[Mosheh|Mosh�
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2211 · Ζηνᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ζηνᾶς.

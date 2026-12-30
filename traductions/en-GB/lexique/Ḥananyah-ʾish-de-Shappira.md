@@ -30,6 +30,14 @@ Three hours later, his wife comes, not knowing what has happened, and tells the 
 
 [[Kefaʾ|Kéfāʾ]] passes no sentence on him: he asks him two questions, and Ḥănanyāh falls. ==The text does not say who struck him==, and it makes no comment on it.
 
+## In Greek
+
+*hah-nah-NEE-ahs* — the stress is on *NEE*.
+
+In (*Hananias* / Ἁνανίας), the breath at the beginning takes the place of the *ḥ*, which Greek does not have. The ending *-yāh* has become *-ias*, and it changes with the sentence. You read *Hananias* in the story, and *Hanania* when someone speaks to him (*Acts of the Apostles* 5:1 and 5:3).
+
+The Hebrew ends with *Yāh*. In Greek, you can no longer hear it.
+
 ## See also
 
 The same **shém**, borne by others: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, son of ʿAzzūř]], the **nāvīʾ** from [[Givʿōn]] who breaks the yoke; [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, companion of Dāniyyéʾl]], renamed [[Ḥananyah-compagnon-de-Daniyyeʾl|Shadřakh]] in [[Bāvèl]]. ==Greek kept the name: it is the same one.==
@@ -67,5 +75,6 @@ Fifteen other people bear it.
 ## Source
 
 — · חֲנַנְיָה
+G367 · Ἁνανίας
 
 He does not appear in any Hebrew verse; he comes to us only from the Greek, Ἁνανίας. The Hebrew name has the number 2608 a, given to Ḥănanyāh son of ʿAzzūř.

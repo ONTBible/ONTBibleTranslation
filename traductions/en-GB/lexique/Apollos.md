@@ -28,7 +28,7 @@ Apollōs then wants to cross over into [[Akhaia]], the province of [[Korinthos]]
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] answers with the image of a field: “*I planted, Apollōs watered, but **ʾĔlohīm** made it grow*” (*1 Corinthians* 3:6). The two men are servants. The field is not theirs. He takes the case of both as an example, so that no one puffs himself up in favour of one against the other (*1 Corinthians* 4:6).
 
-## He does not come right away
+## He does not come straight away
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] does not distrust him. He even asked him several times to go back to [[Korinthos]]. But it was not the will that he should come now: “*he will come when he finds the right moment*” (*1 Corinthians* 16:12). The Greek does not say whose will this is, that of Apollōs or that of **ʾĔlohīm**.
 
@@ -41,6 +41,6 @@ His name comes back one last time in the letter to Titos. He is on a journey wit
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G625 · Ἀπολλῶς
 
 This name comes to us only from the Greek of the New Testament: Ἀπολλῶς.

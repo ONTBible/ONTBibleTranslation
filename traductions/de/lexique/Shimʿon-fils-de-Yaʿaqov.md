@@ -43,6 +43,14 @@ Die Zahlen gehen in dieselbe Richtung. Bei der ersten Zählung in der Wüste hat
 
 Als [[Moshèh]] vor seinem Tod die Stämme ausstattet, ==nennt er Shimʿōn nicht== (*Deuteronomium* 33) — er, der ihn einige Kapitel vorher unter die gestellt hatte, die auf dem Berg [[Gerizim|Gəřizīm]] stehen sollten, um das Volk auszustatten (27:12). Und der **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]] gibt ihm in dem Land, das er neu unter die Stämme verteilt sieht, ==einen ganzen Streifen== zurück, von Osten nach Westen, und ein Tor, das seinen Namen trägt, im Süden der Stadt (*Ezechiel* 48:24-25, 33).
 
+## Auf Griechisch
+
+*ssü-mé-ON* — betont wird *ON*.
+
+Die *Offenbarung* schreibt (*Sumeōn* / Συμεών), wie die alte griechische Übersetzung der hebräischen Bibel. Das *sh* ist dort zu einem *s* geworden, und das *ʿ*, das das Griechische nicht hat, ist verschwunden. An dieser Stelle liest man ein *e*, und der Name hat drei Silben, wo das Hebräische zwei hat.
+
+Er bekommt keine Endung. Andere Männer mit demselben Namen heißen (*Simōn* / Σίμων), was kürzer ist.
+
 ## Siehe auch
 
 Derselbe **shém**, von anderen getragen: [[Kéfāʾ]], der [[Kefaʾ|Shimʿōn]] hieß; [[Shimʿon-le-magicien|Shimʿōn, der Magier]]; [[Shimʿon-appelé-Niger|Shimʿōn, genannt Niger]]; [[Shimʿon-le-tsaddiq|Shimʿōn, der tsaddīq]].
@@ -73,9 +81,11 @@ Elf weitere Personen tragen ihn.
 - [Die Septuaginta, griechischer Text der Ausgabe von Brenton](https://ebible.org/grcbrent/GEN29.htm), *Genesis* 29:33, für die Form Συμεών.
 - [Luuk van de Weghe, „Name Recall in the Synoptic Gospels“, *New Testament Studies* 69](https://www.cambridge.org/core/product/9507AEED21DACD1E1AC096B5321699C5/core-reader), 2023. Er greift die Zählung der jüdischen Namen des Landes zwischen 330 vor unserer Zeitrechnung und 200 danach auf, die nach dem Verzeichnis von Tal Ilan gemacht ist: Shimʿōn steht an der Spitze, mit 243 Männern, vor Yōséf.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort שמעון. Es verbindet den Namen mit „hören“, wie der Text, und hält seine ursprüngliche Bedeutung für unsicher.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 — · שִׁמְעוֹן
+G4826 · Συμεών
 
 Mehrere Personen tragen diesen Namen; die Nummer 8095 gehört ihnen allen.

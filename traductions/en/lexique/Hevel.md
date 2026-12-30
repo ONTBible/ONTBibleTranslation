@@ -39,6 +39,14 @@ Hèvèl does not say a single word in the whole story. His brother rises up agai
 
 ==The mist has faded away, but the voice remains.== When [[Shet|Shéth]] is born, his mother will say his brother's name again: another seed “*in the place of Hèvèl*” (*Genesis* 4:25).
 
+## In Greek
+
+*HAH-bayl* — the stress is on *HAH*.
+
+The New Testament calls him (*Habel* / Ἅβελ). The *h* of (*Hèvèl* / הֶבֶל) is no longer a letter, only a small mark in front of the Ἅ. The *v* is written *b*, and the first vowel has become *a*. Our “Abel” comes from there, without the breath at the beginning.
+
+In Greek, the name no longer says “mist”.
+
 ## See also
 
 His house: [[Ḥawwāh]] his mother, [[Qayin]] his brother, [[Shet|Shéth]] born after him.
@@ -50,7 +58,9 @@ What lies in wait at his brother's door: the **ḥattāʾth**.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. His name appears in it eight times, all of them in *Genesis* 4.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under הֶבֶל, for the meaning “mist, breath” (*Isaiah* 57:13, *Proverbs* 21:6) and for the comparison with *ablu*, “son”, given as possible.
 - [*Encyclopaedia Judaica*, “Abel”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/abel): the origin of the name is not clear, and the text does not explain it. The article also compares the two offerings.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 4 times.
 
 ## Source
 
 1893 · הֶבֶל
+G6 · Ἅβελ

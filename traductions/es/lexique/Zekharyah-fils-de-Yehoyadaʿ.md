@@ -37,6 +37,14 @@ La *bəsōřāh* de [[Mattityahu|Mattithyāhū]] lo llama *hijo de [[Berekhyah-f
 
 El Talmud guardó la memoria de esta sangre (*Gittin* 57b). Cuando el jefe de los guardias de [[Bavel|Bāvèl]] entra en la casa, ve ==sangre que hierve en el suelo==. Acaban por confesárselo: «*había entre nosotros un* **nāvīʾ** *que nos reprendía; nos levantamos contra él, y lo matamos*». El relato lo tiene, pues, también por un **nāvīʾ**, y hace ver lo que «pedir cuentas» quiere decir: la sangre no descansa.
 
+## En griego
+
+*za-kha-RI-as* — el acento va en *RI*.
+
+Su nombre griego es (*Zakharias* / Ζαχαρίας). El final del hebreo, *-yāh*, se vuelve *-ias*, que se declina. Los dos versículos que lo nombran tienen la misma forma, *Zakhariou*, porque los dos hablan de la sangre «de Zəkhařyāh» (*Mateo* 23:35; *Lucas* 11:51).
+
+En hebreo, el nombre dice que **YHWH** se ha acordado. El griego ya no deja oírlo.
+
 ## Ver también
 
 El mismo **shém**, llevado por otros: [[Zekharyah-le-naviʾ|Zəkhařyāh, el nāvīʾ]], cuyo padre le da *Mateo*; [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, padre de Yōḥānān]].
@@ -76,5 +84,6 @@ Otras 17 personas lo llevan.
 ## Source
 
 — · זְכַרְיָה
+G2197 · Ζαχαρίας
 
 El texto hebreo lo nombra una vez (*2 Crónicas* 24:20). Su nombre es el del **nāvīʾ**, al que los diccionarios dan el número 2148.

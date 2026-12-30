@@ -47,6 +47,12 @@ Und als das Urteil fallen müsste, wendet sich **YHWH** gegen sich selbst: „*W
 
 Man wird lange daraus schöpfen. „*Aus* [[Mitsřayim]] *habe ich meinen Sohn gerufen*“ (*Hosea* 11:1) wird in *Matthäus* 2:15 wieder aufgenommen. Und „*Wo sind deine Seuchen, Tod? Wo ist deine Plage,* **Shəʾōl**?“ (*Hosea* 13:14) kehrt bei [[Shaʾul-de-Tarsos|Shāʾūl]] wieder: „*Wo ist, Tod, dein Stachel?*“ (*1. Korinther* 15:55).
 
+## Auf Griechisch
+
+*ho-ssä-É* — betont wird *É*.
+
+[[Shaʾul-de-Tarsos|Shāʾūl]] nennt ihn (*Hōsēe* / Ὡσηέ), in *Römer* 9:25. Das Griechische hat das *sh* von (*Hōshéaʿ* / הוֹשֵׁעַ) nicht: Es schreibt *s*. Auch das *ʿ* am Ende hat es nicht, und der Name endet auf einen Vokal. Das *h* am Anfang ist nur ein kleines Zeichen vor dem Ὡ. Auch unser „Hosea“ hat das *s* des Griechischen, nicht das *sh* des Hebräischen.
+
 ## Siehe auch
 
 Dieselbe Wurzel: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], der ihn zuerst trug; [[Yeshaʿyahu|Yəshaʿyāhū]]; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
@@ -72,5 +78,6 @@ Drei weitere Personen tragen ihn.
 ## Source
 
 — · הוֹשֵׁעַ
+G5617 · Ὡσηέ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1954 gehört ihnen allen.

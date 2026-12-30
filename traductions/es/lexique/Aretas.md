@@ -24,6 +24,6 @@ Aretas es **mèlèkh**: reina sobre los nabateos, un pueblo de Arabia. En [[Damm
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G702 · Ἁρέτας
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀρέτας.

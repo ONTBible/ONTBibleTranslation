@@ -34,6 +34,14 @@ Naftālī vive en lo más alto del mapa. Cuando un enemigo baja del septentrión
 
 El libro de *Isaías* habla de esta tierra humillada, y anuncia que volverá a tener peso (*Isaías* 8:23 (9:1)). El Evangelio de *Mateo* retoma esas líneas cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] viene a vivir a la orilla del lago (*Mateo* 4:13-15).
 
+## En griego
+
+*nef-tha-LIM* — el acento va en *LIM*.
+
+El Nuevo Testamento escribe (*Nefthalim* / Νεφθαλίμ). La primera *a* se ha vuelto *e*, y la *t* se ha vuelto *th*. Al final se ha añadido una *m* que el hebreo no tiene.
+
+La forma no cambia nunca, se trate del país (*Mateo* 4:15) o de la tribu (*Apocalipsis* 7:6). La «lucha» que dice el nombre hebreo ya no se oye en ella.
+
 ## Ver también
 
 Sus padres: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], su padre, y [[Bilhah|Bilhāh]], su madre.
@@ -47,7 +55,9 @@ Sus hijos: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]], [[Y
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí 51 veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נַפְתָּלִי.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 5321.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 3 veces.
 
 ## Source
 
 5321 · נַפְתָּלִי
+G3508 · Νεφθαλίμ

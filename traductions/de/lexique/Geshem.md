@@ -20,7 +20,7 @@ Gèshèm ist ein [[ʿArvi|ʿAřvī]], ein Mann aus Arabien. Er erscheint neben [
 
 Die Mauer ist fertig, nur die Tore fehlen noch. Gèshèm und [[Sanvallat]] schlagen [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] ein Treffen in der Ebene von [[ʾOno|ʾŌnō]] vor. Er geht nicht hin, denn er weiß, dass sie ihm Böses antun wollen (*Nehemia* 6:2).
 
-Da schickt ihm [[Sanvallat]] einen offenen Brief. Er wiederholt ein Gerücht: Die [[Yehudah|Yəhūdīm]] sollen einen Aufstand vorbereiten, und [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] wolle ihr **mèlèkh** werden. Damit man es glaubt, beruft sich der Brief auf jemanden: „*man hört es unter den Völkern, und Gashmū sagt es*“ (*Nehemia* 6:6). ==Das Wort von Gèshèm muss in der Gegend also viel Gewicht gehabt haben.== [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] antwortet, dass nichts davon wahr ist.
+Da schickt ihm [[Sanvallat]] einen offenen Brief. Er wiederholt ein Gerücht: Die [[Ioudaioi|Yəhūdīm]] sollen einen Aufstand vorbereiten, und [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] wolle ihr **mèlèkh** werden. Damit man es glaubt, beruft sich der Brief auf jemanden: „*man hört es unter den Völkern, und Gashmū sagt es*“ (*Nehemia* 6:6). ==Das Wort von Gèshèm muss in der Gegend also viel Gewicht gehabt haben.== [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] antwortet, dass nichts davon wahr ist.
 
 ## Woher wir das wissen
 

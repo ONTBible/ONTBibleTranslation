@@ -31,6 +31,14 @@ Man begegnet ihm am Ende des Buches wieder. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] i
 
 Sein Name steht in keiner Liste der Zwölf. Nur *Johannes* spricht von ihm.
 
+## Auf Griechisch
+
+*na-tha-na-ÄL* — betont wird *ÄL*.
+
+*Johannes* nennt ihn (*Nathanaēl* / Ναθαναήλ). Der erste Vokal, im Hebräischen ganz kurz, wird zu einem vollen *a*. Das Alef wird nicht geschrieben. Vor dem *ē* lässt das Griechische ein weiteres *a* hören, wo das Hebräische keinen Vokal hat.
+
+Keine Endung kommt dazu, und der Name behält überall dieselbe Form. Das deutsche „Nathanael“ kommt daher.
+
 ## Derselbe Name
 
 Zehn weitere Personen tragen ihn.
@@ -55,5 +63,6 @@ Zehn weitere Personen tragen ihn.
 ## Source
 
 — · נְתַנְאֵל
+G3482 · Ναθαναήλ
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ναθαναήλ. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

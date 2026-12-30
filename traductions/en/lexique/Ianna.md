@@ -27,6 +27,6 @@ Son: [[Malki-fils-d-Ianna|Malkī]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2388 · Ἰανναί
 
 This name comes to us only from the Greek of the New Testament: Ἰαννά.

@@ -47,3 +47,6 @@ gez · gizzei · mi-gez
 ## Source
 
 1488 · גֵּז
+
+Nature : mot
+Thème : bêtes et plantes

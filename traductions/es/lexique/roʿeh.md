@@ -71,4 +71,7 @@ roʿim · roʿeh tsoʾn · Roʿeh
 
 7462 b · רָעָה
 
+Nature : mot
+Thème : métiers et commerce
+
 El pastor no tiene un número propio. Los diccionarios lo ponen bajo el verbo *řāʿāh*, «apacentar», del que es una forma. Bajo este número, ==91 empleos== designan al pastor, y 65 el verbo.

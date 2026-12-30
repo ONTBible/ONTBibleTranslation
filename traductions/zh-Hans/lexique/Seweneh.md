@@ -20,7 +20,7 @@
 
 ## 瀑布边上的 Yəhūdīm（耶胡¯迪¯姆）
 
-城的对面有一座岛，象岛（Éléphantine）。人们在那里找到了纸草文书，从中看出，公元前五世纪有 [[Yehudah|Yəhūdīm]]（耶胡¯迪¯姆）住在那里，他们还有一座 **YHWH** 的殿。圣经没有提到这件事。
+城的对面有一座岛，象岛（Éléphantine）。人们在那里找到了纸草文书，从中看出，公元前五世纪有 [[Ioudaioi|Yəhūdīm]]（耶胡¯迪¯姆）住在那里，他们还有一座 **YHWH** 的殿。圣经没有提到这件事。
 
 ## 另见
 
@@ -30,7 +30,7 @@
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现两次（*以西结书* 29:10；30:6）。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 סְוֵנֵה 条：赛伊尼，在南方的边界上。
-- [“Seveneh”，*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html)，1939 年：阿斯旺，第一瀑布，象岛的 [[Yehudah|Yəhūdīm]]（耶胡¯迪¯姆）和他们的殿。
+- [“Seveneh”，*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html)，1939 年：阿斯旺，第一瀑布，象岛的 [[Ioudaioi|Yəhūdīm]]（耶胡¯迪¯姆）和他们的殿。
 - [“Aswan”，英文*维基百科*](https://en.wikipedia.org/wiki/Aswan)：这座城，古代 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的南方边界。
 
 ## Source

@@ -31,6 +31,14 @@ In der hebräischen Bibel geht noch ein anderer Mann so fort: [[ʾEliyyahu|ʾÉl
 
 Er lebt neunhundertzweiundsechzig Jahre (*Genesis* 5:20). In der Liste lebt nur ein einziger Mann länger: sein Enkel [[Metoushelaḥ|Məthūshèlaḥ]].
 
+## Auf Griechisch
+
+*i-A-rét* — betont wird *A*.
+
+*Lukas* schreibt (*Iaret* / Ἰάρετ), in seiner Liste der Vorfahren (3:37). Aus dem *y* von *Yèřèd* ist ein *i* geworden, aus dem *d* am Ende ein *t*. Eine griechische Endung wurde nicht angefügt.
+
+Das Verb „hinabsteigen“, das im Hebräischen anklingt, hört man darin nicht mehr.
+
 ## Siehe auch
 
 Die Linie: [[Mahălalʾél]], der Vater, [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], der Sohn.
@@ -49,9 +57,11 @@ Eine weitere Person trägt ihn.
 - [*Buch der Jubiläen*, Übersetzung von R. H. Charles](https://www.pseudepigrapha.com/jubilees/4.htm), Kapitel 4, Vers 15.
 - [R. H. Charles, *The Book of Enoch*, Kapitel 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06), Vers 6.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, Seite 131, der den Namen mit „hinabsteigen“ in Verbindung bringt und diese beiden Bücher anführt.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 — · יֶרֶד
+G2391 · Ἰάρετ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3382 gehört ihnen allen.

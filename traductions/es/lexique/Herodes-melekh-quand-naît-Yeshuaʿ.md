@@ -16,7 +16,7 @@
 
 Hērōdēs es **mèlèkh**, rey, de [[Yehudah|Yəhūdāh]]. [[Rome|Rōmē]] domina el país, y él reina con su acuerdo. Es bajo su reinado cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nace en [[Beit-Leḥem|Béth Lèḥèm]].
 
-Unos *magoi*, sabios que observan las estrellas, llegan de oriente a [[Yerushalayim|Yəřūshālayim]]. Preguntan: «*¿Dónde está el rey de los [[Yehudah|Yəhūdīm]] que acaba de nacer?*» (*Mateo* 2:2). Han visto su estrella. Hērōdēs se inquieta, y toda la ciudad con él.
+Unos *magoi*, sabios que observan las estrellas, llegan de oriente a [[Yerushalayim|Yəřūshālayim]]. Preguntan: «*¿Dónde está el rey de los [[Ioudaioi|Yəhūdīm]] que acaba de nacer?*» (*Mateo* 2:2). Han visto su estrella. Hērōdēs se inquieta, y toda la ciudad con él.
 
 Reúne a los jefes de los **kohănīm** y a los escribas. ¿Dónde debe nacer el Ungido? En [[Beit-Leḥem|Béth Lèḥèm]], responden, porque un **nāvīʾ** lo escribió.
 
@@ -57,6 +57,6 @@ Otras dos personas lo llevan.
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2264 · Ἡρῴδης
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἡρώδης.

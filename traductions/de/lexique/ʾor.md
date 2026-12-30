@@ -65,3 +65,6 @@ Dasselbe Buch sagt von einem Knecht: „*Ich mache dich zum Licht der* **gōyim*
 ## Source
 
 216 · אוֹר
+
+Nature : mot
+Thème : terre et ciel

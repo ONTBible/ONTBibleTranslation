@@ -43,6 +43,14 @@
 
 [[Moshèh]]（摩榭°）临死前逐一赋予各支派能力的时候，==没有提到 Shimʿōn（席姆俄¯恩）==（*申命记* 33）——而就在前面几章，他还安排这个支派和别的支派一起站在 [[Gerizim|Gəřizīm]]（葛哩济¯姆）山上，赋予百姓能力（27:12）。**nāvīʾ**（纳¯维¯′） [[Yeḥezqeʾl|Yəḥèzqéʾl]]（耶鹤兹楷′勒）看见那地重新分给各支派，在他所见的地里，又还给它==整整一条==，从东到西，城的南边还有一座门带着它的名字（*以西结书* 48:24-25, 33）。
 
+## 在希腊文里
+
+*sü-mê-ON*——重音在 *ON*。
+
+*启示录* 写作（*Sumeōn* / Συμεών）（叙梅˘欧¯恩），和希伯来圣经古老的希腊文译本一样。*sh* 在这里变成了 *s*；*ʿ* 是希腊文没有的音，它消失了。在那个位置上，读到的是一个 *e*，名字就有了三个音节，希伯来文只有两个。
+
+它没有加词尾。另一些同名的人，叫作（*Simōn* / Σίμων），那个写法更短。
+
 ## 另见
 
 同一个 **shém**（谢姆），别的人也用过：[[Kéfāʾ]]（凯法¯′），他原来叫 [[Kefaʾ|Shimʿōn]]（席姆俄¯恩）；[[Shimʿon-le-magicien|行法术的 Shimʿōn（席姆俄¯恩）]]；[[Shimʿon-appelé-Niger|Shimʿōn（席姆俄¯恩），又叫 Niger（尼盖˘洱）]]；[[Shimʿon-le-tsaddiq|Shimʿōn（席姆俄¯恩），那位 tsaddīq（察德迪¯刻）]]。
@@ -73,9 +81,11 @@
 - [七十士译本，Brenton 版的希腊文本](https://ebible.org/grcbrent/GEN29.htm)，*创世记* 29:33，Συμεών 这个形式。
 - [Luuk van de Weghe，“Name Recall in the Synoptic Gospels”，*New Testament Studies* 69](https://www.cambridge.org/core/product/9507AEED21DACD1E1AC096B5321699C5/core-reader)，2023 年。他根据 Tal Ilan 的名录，重新统计了公元前 330 年到公元 200 年间当地的犹太人名：Shimʿōn（席姆俄¯恩）排第一，有 243 个男人，在 Yōséf（约¯塞夫）前面。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 שמעון 条。他和文本一样，把这个名字和“听见”连在一起，但认为它最初的意思不能确定。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · שִׁמְעוֹן
+G4826 · Συμεών
 
 叫这个名字的不止一个人；编号 8095 是他们共用的。

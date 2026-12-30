@@ -24,6 +24,6 @@ Luego unos insectos pequeños cubren a la gente y a los animales, y los magos no
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2387 · Ἰαμβρῆς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἰαμβρῆς.

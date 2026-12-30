@@ -4,7 +4,7 @@
 
 *ee-AH-sohn* — the stress is on *AH*.
 
-- *s*: always as in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 - *n*: clearly sounded: say *oh*, then *n*.
 
 ## The **Shém**
@@ -13,7 +13,7 @@
 
 ## The crowd at his door
 
-Iasōn lives in [[Thessalonike|Thessalonikē]]. He gives lodging to [[Shaʾul-de-Tarsos|Shāʾūl]] and [[Silas]], who have come to announce that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is the Anointed One. Several people follow them. Some [[Yehudah|Yəhūdīm]] of the city are jealous of this. They pick up men who are hanging around the square, form a gang and rush at Iasōn's house (*Acts of the Apostles* 17:5).
+Iasōn lives in [[Thessalonike|Thessalonikē]]. He gives lodging to [[Shaʾul-de-Tarsos|Shāʾūl]] and [[Silas]], who have come to announce that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is the Anointed One. Several people follow them. Some [[Ioudaioi|Yəhūdīm]] of the city are jealous of this. They pick up men who are hanging around the square, form a gang and rush at Iasōn's house (*Acts of the Apostles* 17:5).
 
 The two men are not there. ==So Iasōn is dragged in their place, with a few brothers, before the rulers of the city.== “*These people who have turned the world upside down are here too*”, they shout, and Iasōn has taken them in (*Acts of the Apostles* 17:6-7). They are accused of acting against the decrees of Caesar, by saying that there is another king, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
@@ -30,6 +30,6 @@ A man named Iasōn greets the disciples of [[Rome|Rōmē]] at the end of a lette
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2394 · Ἰάσων
 
 This name comes to us only from the Greek of the New Testament: Ἰάσων.

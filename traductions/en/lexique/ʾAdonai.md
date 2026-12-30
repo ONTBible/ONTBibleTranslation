@@ -61,3 +61,5 @@ Christian readers then read the consonants of the one with the vowels of the oth
 ## Source
 
 136 · אֲדֹנָי
+
+Nature : mot

@@ -96,3 +96,6 @@ min · mimmennu · mimmennah · mimmekha
 ## Source
 
 4480 a · מִן
+
+Nature : mot
+Thème : petits mots

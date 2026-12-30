@@ -25,6 +25,6 @@ Alle Jünger zusammen treffen diese Wahl. Sie stellen die sieben den Gesandten v
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4402 · Πρόχορος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Πρόχορος.

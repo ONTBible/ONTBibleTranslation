@@ -34,6 +34,14 @@ Man weiß es nicht sicher. Der Name scheint mehrere Gewässer zu umfassen.
 
 [[Yonah|Yōnāh]] sagt tief unten im Wasser: „*Der sūf hat sich um meinen Kopf geschlungen*“ (*Jona* 2:6 (2:5)). Das sind Algen. Und *Deuteronomium* 1:1 nennt ein Sūf ohne Zusatz, nahe bei der Stelle, wo [[Mosheh|Moshèh]] zum Volk spricht. Man weiß nicht, ob es ein Dorf ist oder das Meer.
 
+## Auf Griechisch
+
+*THA-lass-ssa* — betont wird *THA*.
+
+Hier übernimmt das Griechische den hebräischen Namen nicht. Es setzt einen anderen ein: (*Eruthra Thalassa* / Ἐρυθρὰ Θάλασσα), das Rote Meer (*Apostelgeschichte* 7:36; *Hebräer* 11:29).
+
+*Thalassa* ist das Meer, *eruthros* bedeutet rot. Das Wort *sūf* wird nicht in griechische Buchstaben übertragen, und die Binsen, die es nennt, sind verschwunden.
+
 ## Siehe auch
 
 Der die Hand ausstreckt: [[Mosheh|Moshèh]]. Das Land, das man verlässt: [[Mitsrayim|Mitsřayim]]. Das andere Wasser, das stehen bleibt: der [[Yarden|Yařdén]].
@@ -44,7 +52,10 @@ Der die Hand ausstreckt: [[Mosheh|Moshèh]]. Das Land, das man verlässt: [[Mits
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort סוּף: die Binsen, dann das Meer.
 - [„Red Sea“, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/R/red-sea.html), 1939: der Name und die beiden Golfe. Für *Deuteronomium* 1:1 siehe [„Suph“, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/suph.html), 1939.
 - [„Yam Suph“, englische *Wikipedia*](https://en.wikipedia.org/wiki/Yam_Suph): die vorgeschlagenen Orte und das ägyptische Wort *pꜣ-ṯwfj*, „der Papyrussumpf“, auf das James Hoffmeier hinweist.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 5488 · סוּף
+G2063 · Ἐρυθρός
+G2281 · Θάλασσα

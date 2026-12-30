@@ -52,6 +52,14 @@ Das Klagelied von [[Dawid|Dāwid]] beginnt und endet mit demselben Ruf: „*Wie 
 
 Das Wort **kəlī** ist häufig; auffällig ist, wo es fällt. Noch bevor der König gewählt ist, warnt [[Shemuʾel|Shəmūʾél]], dass er die **kélīm** seines Krieges herstellen lassen wird (*1. Samuel* 8:12). Shāʾūl tritt auf, versteckt unter den **kélīm** (10:22). [[Dawid|Dāwid]] kommt zu ihm als Träger seiner **kélīm** (16:21). Er stirbt, während er mit dem spricht, der sie trägt, sie werden bei [[ʿAshtoret|ʿAshtořèth]] niedergelegt, und das Klagelied endet mit ihnen. ==Das Wort steht am ersten und am letzten Schritt seiner Herrschaft.== Der Text kommentiert es nicht; er verwendet das Wort.
 
+## Auf Griechisch
+
+*ssa-UL* — betont wird *UL*.
+
+Die *Apostelgeschichte* schreibt (*Saoul* / Σαούλ). Das Griechische hat den Laut *sh* nicht: Es hat ein *s* gesetzt. Das kurze Anhalten der Stimme zwischen den beiden Vokalen wird nicht mehr geschrieben, aber man liest immer noch zwei Silben, *sa-oul*.
+
+Der Name bekommt keine Endung. Im Hebräischen bedeutet er „der Erbetene“. Im Griechischen hört man das nicht mehr.
+
 ## Siehe auch
 
 Derselbe **shém**, im selben Stamm: [[Shaʾul-de-Tarsos|Shāʾūl]] — ein Mann aus [[Binyāmin]], der ein Jahrtausend später kommt und ihn in einer Synagoge in [[Antiokheia-de-Pisidia|Antiokheia]] mit vollem Namen nennt.
@@ -80,6 +88,7 @@ Vier weitere Personen tragen ihn.
 ## Source
 
 — · שָׁאוּל
+G4549 · Σαούλ
 
 Mehrere Personen tragen diesen Namen; die Nummer 7586 gehört ihnen allen.
 

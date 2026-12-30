@@ -34,6 +34,14 @@
 
 דורות אחר כך, ב[[Beit-Leḥem|בית לחם]], מברכים את נישואיו של [[Boʿaz|בועז]] ומזכירים את "*בֵית [[Perets-fils-de-Yehudah|פֶּרֶץ]] אֲשֶׁר יָלְדָה תָמָר לִ[[Yehudah-fils-de-Yaʿaqov|יהוּדָה]]*" (*רות* 4:12). ה־**mèlèkh** [[Dawid|דוד]] הוא מצאצאיה. *מתי* 1:3 מזכיר אותה בין אבותיו של [[Yeshuaʿ-de-Natsrat|ישוע]].
 
+## ביוונית
+
+הוגים *tha-MAR*, וההטעמה על *MAR*.
+
+אצל *מתי* כתוב (*Thamar* / Θαμάρ). שלושת העיצורים של *תָּמָר* נמצאים שם, אבל ה־*t* שבראש השם נעשתה *th*. היוונית לא הוסיפה סיומת.
+
+העץ עצמו כבר לא נשמע: ביוונית המילה *thamar* אינה אומרת "דקל".
+
 ## ראו גם
 
 בעליה: [[Yehudah-fils-de-Yaʿaqov|יהודה]] ו־[[ʿEr-fils-de-Yehudah|ער]].
@@ -53,9 +61,11 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך תָּמָר.
 - [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 8559.
 - [אתר STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), בית טינדייל, קיימברידג'. הרשימה הזאת מפרידה בין אנשים שנושאים אותו שם.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): השם מופיע שם פעם אחת.
 
 ## Source
 
 — · תָּמָר
+G2283 · Θαμάρ
 
 כמה אנשים נושאים את השם הזה; המספר 8559 משותף לכולם.

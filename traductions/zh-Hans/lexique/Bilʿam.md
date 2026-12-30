@@ -51,6 +51,12 @@ Bilʿām（比勒亚¯姆）最后还是去了。路上站着 **YHWH** 的 **mal
 
 那里讲的和 *民数记* 不是一个故事。众神夜里来到 Bilʿām（比勒亚¯姆）那里；他起来，禁食，哭泣，然后讲出他们正在准备的事。==可见在 [[Yisřāʾél]]（易斯喇¯埃勒）以外，也有人讲 [[Beʿor-pere-de-Bilʿam|Bəʿōř]]（伯俄¯尔）的儿子 Bilʿām（比勒亚¯姆）的故事==，而且已经把他说成一个夜里看见的人。
 
+## 在希腊文里
+
+*ba-la-AM*——重音在 *AM*。
+
+新约叫他（*Balaam* / Βαλαάμ）。（*Bilʿām* / בִּלְעָם）（比勒亚¯姆）里的 *ʿ*，希腊文没有字母来写：在它的位置上，多出了一个 *a*。开头的 *i* 也变成了 *a*。这个名字没有希腊文的词尾，在 *彼得后书*、*犹大书* 和 *启示录* 里写法都一样。
+
 ## 另见
 
 付钱给他的：[[Bālāq]]（巴¯拉¯刻）。他拆不散的：[[Yisřāʾél]]（易斯喇¯埃勒），[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）。
@@ -66,9 +72,11 @@ Bilʿām（比勒亚¯姆）最后还是去了。路上站着 **YHWH** 的 **mal
 - [“Balaam”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/balaam)：切分这个名字的两种方法，以及铭文里“看见的人”这个称号。
 - *Shəthum*：[七十士译本](https://ebible.org/grcbrent/NUM24.htm)、[武加大译本](https://ebible.org/latVUC/NUM24.htm)（*obturatus*）和[拉希](https://www.sefaria.org/Rashi_on_Numbers.24.3)，都见 *民数记* 24:3。
 - [《巴比伦塔木德》，*Sanhédrin* 105a](https://www.sefaria.org/Sanhedrin.105a)：拿这个名字玩的两个文字游戏。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Source
 
 1109 a · בִּלְעָם
+G903 · Βαλαάμ
 
 词典在字母 *b* 之下，另外单列一座同名的 Léwī 族的城（*历代志上* 6:55 (6:70)）。

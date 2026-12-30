@@ -28,6 +28,12 @@ Bəʿōř（伯俄¯尔）是 [[Bilʿam|Bilʿām]]（比勒亚¯姆）的父亲�
 
 过了很久，*弥迦书* 要百姓记住他当时怎样回答 [[Balaq|Bālāq]]（巴¯拉¯刻；*弥迦书* 6:5）。在 *彼得后书* 里，提到他时，说他是个贪爱不义之财的人（*彼得后书* 2:15）。
 
+## 在希腊文里
+
+*bo-SOR*——重音在 *SOR*。
+
+新约叫他（*Bosor* / Βοσόρ），只有一次，在 *彼得后书* 2:15。（*Bəʿōř* / בְּעוֹר）（伯俄¯尔）的开头和结尾还认得出来：*b*、*o*、*r*。在中间，希伯来文写 *ʿ* 的地方，希腊文是一个 *s*。这一节没有解释这个字母。
+
 ## 另见
 
 儿子：[[Bilʿam|Bilʿām]]（比勒亚¯姆）。
@@ -43,9 +49,11 @@ Bəʿōř（伯俄¯尔）是 [[Bilʿam|Bilʿām]]（比勒亚¯姆）的父亲�
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现八次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 בְּעוֹר 条。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · בְּעוֹר
+G1007 · Βοσόρ
 
 叫这个名字的不止一个人；编号 1160 是他们共用的。

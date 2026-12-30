@@ -24,6 +24,16 @@ Léwī then gives a great meal in his house. Many tax collectors are at the tabl
 
 One of the Twelve is also “*son of [[Ḥalfay|Ḥalfay]]*”: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] (*Mark* 3:18). Were they brothers? We do not know.
 
+## In Greek
+
+*layoo-EE* — the stress is on *EE*.
+
+*layoo-EES* — the stress is on *EES*.
+
+For him, Greek changes the ending of the name with the sentence. *Luke* 5:29 writes (*Leuis* / Λευίς) when he acts: he gives a meal. *Mark* 2:14 and *Luke* 5:27 write *Leuin* (Λευίν) when he is seen at the toll booth. The *-s* and the *-n* are Greek endings.
+
+The [[Lewi-fils-de-Yaʿaqov|son of Yaʿăqov]], for his part, keeps a name with no ending added: (*Leui* / Λευί).
+
 ## See also
 
 House: [[Ḥalfay|Ḥalfay]], the father.
@@ -45,5 +55,7 @@ Three other people bear it.
 ## Source
 
 — · לֵוִי
+G3017 · Λευί
+G3018 · Λευίς
 
-The New Testament is in Greek and writes this name only this way: Λευί. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

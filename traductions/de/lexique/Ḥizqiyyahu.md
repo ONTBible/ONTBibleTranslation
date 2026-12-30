@@ -48,6 +48,14 @@ Er lässt einen Kanal graben, der das Wasser in die Stadt führt (20:20): Er ver
 
 Fast ein Jahrhundert später, als man [[Yirmeyahu|Yiřməyāhū]] töten will, erinnern Älteste daran, dass [[Mīkhāh]] unter seiner Herrschaft den Untergang von [[Tsiyyōn]] angekündigt hatte. ==Hat Ḥizqiyyāhū ihn töten lassen?== Er fürchtete **YHWH**, und **YHWH** kam auf das angekündigte Unheil zurück und ließ davon ab — das Verb ist **nāḥam** (*Jeremia* 26:18-19).
 
+## Auf Griechisch
+
+*hé-sé-KI-ass* — betont wird *KI*.
+
+*Matthäus* 1:9-10 nennt ihn (*Hezekias* / Ἑζεκίας). Das *ḥ* ist zu einem Hauch geworden, *h*, und das *q* zu einem *k*: Das Griechische hat keinen der beiden Laute. Zwischen dem *z* und dem *k* steht jetzt ein Vokal. Das Ende *-iyyāhū* ist auf *-ias* geschrumpft, und das lässt sich beugen.
+
+Die Kurzform von **YHWH** hört man darin nicht mehr.
+
 ## Siehe auch
 
 Die Linie: [[ʾĀḥāz]], der Vater, [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], der Sohn, [[Dāwid]], der Vorfahr.
@@ -63,6 +71,7 @@ Andere tragen denselben **shém**: ein Vorfahr des **nāvīʾ** [[Tsefanyah|Tsə
 - [Die Inschrift des Siloah-Kanals](https://www.kchanson.com/ANCDOCS/westsem/siloam.html), in altem Hebräisch, übersetzt von K. C. Hanson.
 - [Die Mitteilung der Hebräischen Universität Jerusalem](https://www.sciencedaily.com/releases/2015/12/151202132519.htm), 2015: ein Abdruck seines Siegels, gefunden bei den Ausgrabungen auf dem Ophel. Darauf liest man „Gehört Ḥizqiyyāhū, Sohn von ʾĀḥāz, König von Yəhūdāh“.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort חִזְקִיָּהוּ. Sie übersetzen „*Yah hath strengthened*“ (Yah hat gestärkt) und trennen die Träger des Namens.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Formes
 
@@ -71,5 +80,6 @@ Andere tragen denselben **shém**: ein Vorfahr des **nāvīʾ** [[Tsefanyah|Tsə
 ## Source
 
 2396 · חִזְקִיָּהוּ
+G1478 · Ἑζεκίας
 
 Dieselbe Nummer trägt die vier Schreibweisen des Textes: *Ḥizqiyyāhū* (74 Stellen), *Yəḥizqiyyāhū* (40), *Ḥizqiyyāh* (13) und *Yəḥizqiyyāh* (3).

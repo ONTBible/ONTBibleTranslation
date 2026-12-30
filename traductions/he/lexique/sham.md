@@ -58,3 +58,6 @@
 ## Source
 
 8033 · שָׁם
+
+Nature : mot
+Thème : petits mots

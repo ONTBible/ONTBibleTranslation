@@ -43,6 +43,14 @@ Let us count in the Greek. In the four *Bəsōřōth*, the name comes back about
 
 This Greek word translates *māshīaḥ* (מָשִׁיחַ): ==the anointed one==, on whose head oil has been poured. *John* 1:41 makes the journey itself: “*we have found the* Messias” — the Aramaic *məshīḥāʾ*, barely dressed in Greek —, which is translated, the text adds, *Khristos*. The title took the same road as the name, and it arrived in English just as hard to recognize.
 
+## In Greek
+
+*ee-eh-SOOS* — the stress is on *SOOS*.
+
+His Greek name is (*Iēsous* / Ἰησοῦς). Greek does not have the sound *sh*: it writes *s*. Nor does it have a letter for the *ʿ* at the end.
+
+The last *s* is not in the Hebrew. It is an ending, and it moves: *Iēsous* when he acts, *Iēsoun* when the text speaks of giving him this name (*Matthew* 1:21), *Iēsou* to say “of Yéshūaʿ”.
+
 ## See also
 
 The same **shém**, borne by others: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ, son of Nūn]], the long form, and the first to have borne it; [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, son of Yəhōtsādāq]], the **kohén gādōl** of the return, whom the Hebrew text calls by both forms.
@@ -65,5 +73,6 @@ Yéshūaʿ of Nātsəřath
 ## Source
 
 — · יֵשׁוּעַ
+G2424 · Ἰησοῦς
 
 This man does not appear in any Hebrew verse; he comes to us only from the Greek, Ἰησοῦς. The name itself is indeed in the Hebrew text, under the number 3442: twenty-nine times, ten of them for the **kohén gādōl** of the return, to whom this number goes. The long form, יְהוֹשֻׁעַ, has the number 3091; it goes to the son of Nūn.

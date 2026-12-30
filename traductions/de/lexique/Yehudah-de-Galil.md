@@ -18,6 +18,14 @@ Die Römer zählen die Bewohner des Landes. In diesem Augenblick steht Yəhūdā
 
 [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], ein Lehrer der *tōřāh*, erzählt es vor dem großen Rat von [[Yerushalayim|Yəřūshālayim]]. Er fügt es einem ersten Beispiel hinzu, dem von [[Teudas|Theudas]]. Auch Yəhūdāh kam um, und alle, die ihm folgten, wurden zerstreut. Der Text sagt nicht, wie er starb.
 
+## Auf Griechisch
+
+*i-U-dass* — betont wird *U*.
+
+Die *Apostelgeschichte* nennt ihn (*Ioudas* / Ἰούδας). Die beiden *h* von *Yəhūdāh* werden nicht mehr geschrieben, und ein *s* schließt den Namen ab.
+
+Der Text fügt *ho Galilaios* hinzu, „*der von [[Galil|Gālīl]]*“ (5:37). Das unterscheidet ihn von den anderen Männern, die *Ioudas* heißen.
+
 ## Derselbe Name
 
 Elf weitere Personen tragen ihn.
@@ -43,5 +51,6 @@ Elf weitere Personen tragen ihn.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἰούδας. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

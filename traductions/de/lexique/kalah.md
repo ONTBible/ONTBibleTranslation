@@ -56,3 +56,6 @@ Es gibt auch ein Hauptwort, *kālāh*, das genauso geschrieben wird. Es meint da
 ## Source
 
 3615 + 3617 · כָּלָה
+
+Nature : verbe
+Thème : vie et mort

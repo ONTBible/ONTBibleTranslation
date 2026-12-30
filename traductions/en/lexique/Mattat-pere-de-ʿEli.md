@@ -9,13 +9,21 @@
 
 ## The **Shém**
 
-(*Mattāth* / מַתָּת | *Matthat* / Ματθάτ). Behind the Greek, there is a common Hebrew word: *mattāth*, “the gift”, what one offers.
+(*Mattāth* / מַתָּת | *Maththat* / Μαθθάτ). Behind the Greek, there is a common Hebrew word: *mattāth*, “the gift”, what one offers.
 
 ## Twice Mattāth son of Léwī
 
 This one is the father of [[ʿEli-fils-de-Mattat|ʿÉlī]]. So he is the grandfather of [[Yosef-epoux-de-Miryam|Yōséf]], if we follow the list in *Luke* (*Luke* 3:24).
 
 Five verses further on, we read exactly the same pair: a [[Mattat-pere-de-Ioreim|Mattāth]], son of a [[Lewi-fils-de-Shimʿon|Léwī]] (*Luke* 3:29). Twenty-eight generations separate them. They are indeed two men, but the two pairs of names are so alike that one can confuse them while reading.
+
+## In Greek
+
+*mahth-THAHT* — the stress is on *THAHT*.
+
+The Greek of *Luke* gives (*Maththat* / Μαθθάτ); the form *Matthat* (Ματθάτ) is also found.
+
+In *Maththat*, the double *t* of the Hebrew became a double *th*, and the *th* at the end became *t*. The name stays without a Greek ending. The “gift” that it says in Hebrew can no longer be heard.
 
 ## See also
 
@@ -38,5 +46,6 @@ One other person bears it.
 ## Source
 
 — · מַתָּת
+G3158 · Μαθθάτ
 
-The New Testament is in Greek and writes this name only this way: Ματθάτ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

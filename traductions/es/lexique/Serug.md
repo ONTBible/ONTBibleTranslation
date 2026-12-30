@@ -26,6 +26,14 @@ Səřūg vive treinta años, tiene por hijo a [[Naḥor-fils-de-Serug|Nāḥōř
 
 Vuelve a leer ahora la lista de *Génesis* 5. Después de casi cada hombre cae la misma frase: «*y murió*». En esta, de [[Shem-fils-de-Noaḥ|Shém]] a [[Naḥor-fils-de-Serug|Nāḥōř]], ==la frase ha desaparecido==. Solo vuelve para [[Tèřaḥ]], al final del capítulo (*Génesis* 11:32). El texto no dice por qué. Se avanza, sencillamente, hacia alguien.
 
+## En griego
+
+*se-RUKH* — el acento va en *RUKH*.
+
+*Lucas* escribe (*Seroukh* / Σερούχ). El final cambió: el hebreo tiene una *g*, el griego puso una *kh*. El resto sigue de cerca al hebreo, y el *ou* griego, que suena como una *u*, corresponde a la *ū*.
+
+El nombre no recibe terminación. En la lista de *Lucas*, está rodeado de otros nombres antiguos que tampoco la tienen.
+
 ## Ver también
 
 Su línea: [[Reʿu|Řəʿū]], su padre; [[Naḥor-fils-de-Serug|Nāḥōř]], su hijo; luego [[Tèřaḥ]] y [[ʾAvřām]].
@@ -38,7 +46,9 @@ La ciudad vecina: [[Ḥāřān]].
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada שׂרג: entrelazar, el sarmiento, el nombre entendido como una rama joven.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 232: la ciudad de Sarug, entre Karkemish y [[Ḥāřān]], y *Sarugi* en un censo asirio.
 - [«Haran», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haran): *Sarugi*, a unos cincuenta kilómetros al occidente de [[Ḥāřān]], y los nombres de la familia comparados con los lugares.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 8286 · שְׂרוּג
+G4562 · Σερούχ

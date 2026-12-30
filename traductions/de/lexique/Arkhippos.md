@@ -25,6 +25,6 @@ Der Brief an die Leute in [[Kolossai]] endet fast mit einem Befehl, den die Vers
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G751 · Ἄρχιππος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἄρχιππος.

@@ -54,8 +54,11 @@
 
 ## Formes
 
-תְּשׁוּבָה
+təshūvāh
 
 ## Source
 
 8666 · תְּשׁוּבָה
+
+Nature : mot
+Thème : pensée et désir

@@ -51,6 +51,14 @@ Er stirbt mit neunhundertfünfzig Jahren. Aus seinen drei Söhnen, [[Shem-fils-d
 
 *Ezechiel* 14:14 nennt ihn mit zwei anderen Männern, die für ihre **tsədāqāh** bekannt sind. Und in *Jesaja* 54:9 erinnert **YHWH** an seinen Schwur: Er hat geschworen, dass „*die Wasser von Noaḥ*“ nicht mehr über die **ʾèřèts** kommen.
 
+## Auf Griechisch
+
+*NO-é* — betont wird *NO*.
+
+Das Neue Testament nennt ihn (*Nōe* / Νῶε). Das Griechische hat den Laut *ḥ* nicht: Er ist weggefallen, und der Name endet auf einen Vokal, *e*, wo das Hebräische vor dem *ḥ* ein kleines *a* hören lässt.
+
+Der Name wird nicht gebeugt: *Nōe* geht in die Arche, und ebenso sagt man „die Tage von *Nōe*“. Das französische „Noé“ kommt daher. Das deutsche „Noah“ steht dem Hebräischen näher.
+
 ## Siehe auch
 
 Das Haus: [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], sein Vater, [[Shem-fils-de-Noaḥ|Shém]], [[Ḥām]] und [[Yafet|Yèfèth]], seine Söhne.
@@ -65,7 +73,9 @@ Wo die *tévāh* sich niederlässt: [[ʾĂřāřāt]].
 - [*Bereshit Rabbah*, 25, 2](https://www.sefaria.org/Bereshit_Rabbah.25.2): „die Erklärung passt nicht zum Namen“.
 - [Die Septuaginta, griechischer Text der Ausgabe von Brenton](https://ebible.org/grcbrent/GEN05.htm), *Genesis* 5:29.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, S. 133 bis 134, für die unsichere Herkunft des Namens und für die vorgeschlagene Verbindung mit dem Weinberg.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 8-mal.
 
 ## Source
 
 5146 · נֹחַ
+G3575 · Νῶε

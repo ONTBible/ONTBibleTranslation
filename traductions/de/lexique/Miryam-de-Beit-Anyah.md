@@ -37,6 +37,16 @@ Sechs Tage vor dem Pèsaḥ gibt man in [[Beit-Anyah|Béth-ʿAnyāh]] ein Essen 
 
 Die meisten lateinischen Autoren haben nur eine einzige Frau gesehen, wo es drei gibt: sie, die Frau ohne Namen, die in [[Galil|Gālīl]] die Füße von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] salbt (*Lukas* 7:36-50), und [[Miryam-de-Migdal|Miřyām von Migdāl]]. Die griechischen Autoren dagegen unterscheiden sie. ==Der Text führt sie nirgends zusammen==: Er gibt jeder ihren Ort und ihre Szene.
 
+## Auf Griechisch
+
+*ma-ri-AM* — betont wird *AM*.
+
+*ma-RI-a* — betont wird *RI*.
+
+Ihr Name hat zwei Formen: (*Mariam* / Μαριάμ) und (*Maria* / Μαρία). Die erste behält das *m* am Ende des hebräischen Namens. Die zweite verliert es und endet auf *-a*, und so kann man sie beugen.
+
+*Lukas* schreibt *Mariam*. *Johannes* wechselt innerhalb von zwei Versen von der einen zur anderen: *Marias*, „von Maria“ (*Johannes* 11:1), dann *Mariam* (*Johannes* 11:2).
+
 ## Siehe auch
 
 Derselbe **shém**, von anderen getragen: [[Miryam-sœur-de-Mosheh|Miřyām, Schwester von Moshèh]], die Erste; [[Miryam-mère-de-Yeshuaʿ|Miřyām, Mutter von Yéshūaʿ]]; [[Miryam-de-Migdal|Miřyām von Migdāl]].
@@ -64,5 +74,7 @@ Sieben weitere Personen tragen ihn.
 ## Source
 
 — · מִרְיָם
+G3137 · Μαριάμ
+G3137 · Μαρία
 
 Im hebräischen Text hat dieser Name die Nummer 4813, und er bezeichnet dort die Schwester von Moshèh. Diese hier kommt in keinem hebräischen Vers vor: Sie erreicht uns nur aus dem Griechischen, Μαριάμ. Es ist derselbe Name.

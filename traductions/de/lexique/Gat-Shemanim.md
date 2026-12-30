@@ -47,6 +47,6 @@ Der König, der vor ihm hier vorbeikam: [[Dāwid]], auf der Flucht vor [[ʾAvsh�
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G1068 · Γεθσημανί
 
 Der Name ist uns nur aus dem Griechischen der *Bəsōřōth* überliefert, Γεθσημανί. Seine beiden Wörter sind hebräisch und jedes für sich belegt, aber ==der zusammengesetzte Name steht in keinem Buch der hebräischen Bibel==: Ihn mit Vokalpunkten anzugeben hieße, ihn zu rekonstruieren.

@@ -50,3 +50,6 @@
 ## Source
 
 518 a · אִם
+
+Nature : mot
+Thème : petits mots

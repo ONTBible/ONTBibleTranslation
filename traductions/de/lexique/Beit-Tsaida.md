@@ -50,6 +50,7 @@ Béth-Tsaydāʾ
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G966 · Βηθσαϊδά
+G966 · Βηθσαϊδάν
 
 Das Dorf ist uns nur aus dem Griechisch der Bəsōřōth bekannt, Βηθσαϊδά. Kein Buch des hebräischen Textes nennt es. Die aramäische Form, die man dahinter vermutet, ist nirgends belegt: ==Sie hier anzugeben hieße, sie zu rekonstruieren==.

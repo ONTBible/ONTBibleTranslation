@@ -56,3 +56,6 @@ One chapter later, the text explains itself: “*I have separated you from the p
 ## Source
 
 6918 · קָדוֹשׁ
+
+Nature : mot
+Thème : Temple et offrande

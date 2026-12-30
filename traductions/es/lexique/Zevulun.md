@@ -39,6 +39,12 @@ En tiempos de [[ʾAssur|ʾAshshūř]], este país es uno de los primeros aplasta
 
 Un poco más tarde, los corredores de [[Ḥizqiyyahu|Yəḥizqiyyāhū]] llegan hasta Zəvūlun para invitar a la gente a la fiesta de Pèsaḥ. Se ríen de ellos. Aun así, algunos vienen a [[Yerushalayim|Yəřūshālayim]] (*2 Crónicas* 30:10-11).
 
+## En griego
+
+*za-bu-LON* — el acento va en *LON*.
+
+El griego lo llama (*Zaboulōn* / Ζαβουλών). Frente al hebreo (*Zəvūlun* / זְבוּלֻן), la *v* se vuelve *b*, y la última *u* se vuelve *ō*. El nombre no recibe terminación. Designa una tierra en *Mateo* 4:13 y 4:15, y una tribu en *Apocalipsis* 7:8, sin cambiar de forma.
+
 ## Ver también
 
 Sus padres: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], su padre, y [[Leʾah|Léʾāh]], su madre.
@@ -52,7 +58,9 @@ Sus hijos: [[Sered|Sèřèd]], [[ʾElon-fils-de-Zevulun|ʾÉlōn]] y [[Yaḥleʾ
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí 48 veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada זְבוּלֻן.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 2074.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 3 veces.
 
 ## Source
 
 2074 · זְבוּלֻן
+G2194 · Ζαβουλών

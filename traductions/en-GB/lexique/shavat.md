@@ -8,9 +8,9 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## “I rest my case”
+## “The defence rests”
 
-“I rest my case”, people say at the end of an argument, and nobody offers them a chair. The words come from the courtroom, where a lawyer says them once she has finished explaining her case. No one asks whether she is tired. She means that ==her case is complete, and she has nothing to add==.
+In a courtroom, a lawyer stands up and says: “The defence rests.” No one asks whether she is tired. She means that ==her case is complete, and she has nothing to add==.
 
 Keep that in mind for the seventh day. There, **ʾĔlohīm** ==shāvath== (*wa-yishboth* / וַיִּשְׁבֹּת), *Genesis* 2:2. English Bibles often say “he rested”, and what comes to mind is someone sitting down after hard work. Hence a question that many people ask one day: was the one who orders the world tired?
 
@@ -34,7 +34,7 @@ This last verb belongs to the family of **nèfèsh**. *Exodus* 23:12 uses it for
 
 Look at where the story has arrived. The domains are separated, the lights are set, each place has its inhabitants. Everything works. What do you do when a house is ready? You move in.
 
-This is how John Walton, a specialist in the ancient Near East, reads the seventh day. For him, a god rests in a temple, and only there: on that day, **ʾĔlohīm** takes his place in his own. A psalm points the same way. In it **YHWH** says of [[Tsiyyon|Tsiyyōn]]: “*this is my place of rest, for ever; here I will sit enthroned*” (*zoʾth mənūḥāthī* / זֹאת מְנוּחָתִי), *Psalms* 132:14. His rest is his seat.
+This is how John Walton, a specialist in the ancient Near East, reads the seventh day. For him, a god rests in a temple, and only there: on that day, **ʾĔlohīm** takes his place in his own. A psalm points the same way. In it **YHWH** says of [[Tsiyyon|Tsiyyōn]]: “*this is my place of rest, forever; here I will sit enthroned*” (*zoʾth mənūḥāthī* / זֹאת מְנוּחָתִי), *Psalms* 132:14. His rest is his seat.
 
 Others do not follow Walton. Ronald Huggins points out that *Genesis* 2:1-3 names no temple, and that the rest there is explained by the work that comes before it. The ONT leans towards the first reading, and ==the text does not decide==.
 
@@ -49,9 +49,8 @@ The word *shabbāth* is tied to *shāvath*, and through it the English “Sabbat
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The verb appears in it seventy-one times. It is said of people who stop a piece of work, and also of things that come to an end: the joy of the tambourines (*Isaiah* 24:8), a kingdom (*Hosea* 1:4), the leaven that is removed from the houses (*Exodus* 12:15).
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under שָׁבַת: “to cease, to desist, to rest”. It compares the Arabic *sabata*, to cut off, to interrupt, and notes that the Assyrian relative is debated.
 - [Ronald V. Huggins, “Genesis 1:1–2:3 as an Example of an Ancient Near Eastern Dramatic Sevenfold Literary Pattern”, *Perspectives on Science and Christian Faith*, 76/3](https://www.asa3.org/ASA/PSCF/2024/PSCF12-24Huggins.pdf), 2024. He quotes Walton's sentence, “*deity rests in a temple, and only in a temple*”, and disputes it.
-- [Peter J. Leithart, “Genesis 1 in Ancient Perspective?”, *First Things*](https://firstthings.com/genesis-1-in-ancient-perspective/), 20 June 2014: a summary of Walton's book, *The Lost World of Genesis One*, and of its weak points.
-- [*Cambridge Dictionary*, “rest”](https://dictionary.cambridge.org/dictionary/english/rest), for “I rest my case”, said by lawyers “when they have finished the explanation of their case”.
-- [*The American Heritage Dictionary of the English Language*, “Sabbath”](https://www.ahdictionary.com/word/search.html?q=sabbath), fifth edition, which traces the word to this verb.
+- [Peter J. Leithart, “Genesis 1 in Ancient Perspective?”, *First Things*](https://firstthings.com/genesis-1-in-ancient-perspective/), June 20, 2014: a summary of Walton's book, *The Lost World of Genesis One*, and of its weak points.
+- *The American Heritage Dictionary of the English Language*, fifth edition, under [“rest”](https://www.ahdictionary.com/word/search.html?q=rest), for “The defence rests”, and under [“Sabbath”](https://www.ahdictionary.com/word/search.html?q=Sabbath), which it traces to this verb.
 - [The King James Version of the Bible](https://www.gutenberg.org/cache/epub/10/pg10.txt), for “cease” and “rested”.
 
 ## Formes
@@ -61,3 +60,6 @@ shāvath
 ## Source
 
 7673 a · שָׁבַת
+
+Nature : verbe
+Thème : vie et mort

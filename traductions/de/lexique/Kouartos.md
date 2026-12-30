@@ -25,6 +25,6 @@ Bruder von wem? Die, die zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hielten, nannten 
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2890 · Κούαρτος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κούαρτος.

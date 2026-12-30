@@ -28,6 +28,7 @@ Su casa: [[Purros]], su padre.
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4986 · Σώπατρος
+G4989 · Σωσίπατρος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Σώπατρος.

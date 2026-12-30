@@ -51,3 +51,6 @@
 ## Source
 
 2145 · זָכָר
+
+Nature : mot
+Thème : famille

@@ -43,6 +43,14 @@ His son [[Sheʾaltiʾel|Shəʾaltīʾél]] was born in this family in exile (*1 
 
 The Gospel of *Matthew* names Yəkhonyāh among the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:11-12).
 
+## In Greek
+
+*ee-ay-khoh-NEE-ahs* — the stress is on *NEE*.
+
+*Matthew* calls him (*Iekhonias* / Ἰεχονίας). What you recognize in it is not *Yəhōyākhīn* but his other name, *Yəkhonyāh*. The sounds are in the same order: *Ie-khon-ia*.
+
+The *h* at the end is not written. An *s* finishes the name, and it can change with the role of the name in the sentence: *Iekhonian* in *Matthew* 1:11, *Iekhonias* in the next verse.
+
 ## See also
 
 Parents: [[Yehoyaqim|Yəhōyāqīm]], the father, and [[Neḥushtaʾ|Nəḥushtāʾ]], the mother.
@@ -53,7 +61,9 @@ Children: [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh]] and [[Sheʾaltiʾ
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 22 times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יְהוֹיָכִין.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 3078 · יְהוֹיָכִין
+G2423 · Ἰεχονίας

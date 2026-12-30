@@ -38,6 +38,14 @@ Und er überlebt das Exil wie ein Lied, das man zu singen verweigert: „*An den
 
 Die Bəsōřōth greifen *Sacharja* 9:9 auf, als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf einem jungen Esel in die Stadt einzieht: „*Fürchte dich nicht, Tochter von Tsiyyōn, siehe, dein* **mèlèkh**“ (*Johannes* 12:15). Und das *Maḥăzéh Yōḥānān* zeigt das Lamm ==stehend auf dem Berg Tsiyyōn== (*Offenbarung* 14:1).
 
+## Auf Griechisch
+
+*ssi-ON* — betont wird *ON*.
+
+Das Neue Testament schreibt (*Siōn* / Σιών). Das Griechische hat den Laut *ts* nicht: Es behält nur das *s*. Das *yy* von *Tsiyyōn* wird nicht mehr geschrieben, übrig bleibt der Vokal *i*.
+
+Der Name hat keine griechische Endung und ändert nie seine Form. Im deutschen „Zion“ klingt das *z* am Anfang dagegen wie das hebräische *ts*.
+
 ## Siehe auch
 
 Die Stadt, deren Herz es ist: [[Yerushalayim|Yəřūshālayim]]. Die andere Anhöhe der Stadt: [[Mořiyyāh]].
@@ -55,3 +63,4 @@ Der es einnimmt: [[Dāwid]]. Die es hielten: die [[Yevousi|Yəvūsī]].
 ## Source
 
 6726 · צִיּוֹן
+G4622 · Σιών

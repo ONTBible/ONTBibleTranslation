@@ -12,11 +12,11 @@
 
 ## La tercera ciudad del imperio
 
-Está a orillas de un río, el Orontes, a 24 kilómetros del mar. En tiempos de [[Shaʾul-de-Tarsos|Shāʾūl]], solo [[Rome|Rōmē]] y [[Alexandreia]] son más grandes. Hay sirios, griegos, romanos y muchos [[Yehudah|Yəhūdīm]]. Hoy se llama Antakya, en Turquía.
+Está a orillas de un río, el Orontes, a 24 kilómetros del mar. En tiempos de [[Shaʾul-de-Tarsos|Shāʾūl]], solo [[Rome|Rōmē]] y [[Alexandreia]] son más grandes. Hay sirios, griegos, romanos y muchos [[Ioudaioi|Yəhūdīm]]. Hoy se llama Antakya, en Turquía.
 
 ## Una palabra nueva
 
-Después de la muerte de [[Stefanos]], unos discípulos huyen de [[Yerushalayim|Yəřūshālayim]] y llegan allí. Al principio solo hablan a los [[Yehudah|Yəhūdīm]]. Luego unos hombres de [[Kupros]] y de [[Kurene|Kurēnē]] hablan también a gente de lengua griega. Muchos los siguen (*Hechos de los Apóstoles* 11:19-21).
+Después de la muerte de [[Stefanos]], unos discípulos huyen de [[Yerushalayim|Yəřūshālayim]] y llegan allí. Al principio solo hablan a los [[Ioudaioi|Yəhūdīm]]. Luego unos hombres de [[Kupros]] y de [[Kurene|Kurēnē]] hablan también a gente de lengua griega. Muchos los siguen (*Hechos de los Apóstoles* 11:19-21).
 
 [[Yerushalayim|Yəřūshālayim]] envía a [[Barnabas]] a ver qué pasa. [[Barnabas]] se alegra, y va a buscar a [[Shaʾul-de-Tarsos|Shāʾūl]] a [[Tarsos]]. Enseñan durante un año. ==Es en Antiokheia donde por primera vez se llama a los discípulos *khristianoi*== (*Hechos de los Apóstoles* 11:26). La palabra viene de *khristos*, el Ungido: «los del Ungido». De ella viene en español «cristianos».
 
@@ -26,7 +26,7 @@ En el **qāhāl**, la asamblea, cinco hombres llevan la palabra y enseñan. Un d
 
 ## Una mesa partida en dos
 
-En esta ciudad, [[Yehudah|Yəhūdīm]] y **gōyim**, los otros pueblos, comen juntos. [[Kefaʾ|Kéfāʾ]] también. Luego llega gente de parte de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], y [[Kefaʾ|Kéfāʾ]] se retira de la mesa. [[Barnabas]] hace lo mismo. [[Shaʾul-de-Tarsos|Shāʾūl]] se enfrenta cara a cara con [[Kefaʾ|Kéfāʾ]], delante de todos (*Gálatas* 2:11-14).
+En esta ciudad, [[Ioudaioi|Yəhūdīm]] y **gōyim**, los otros pueblos, comen juntos. [[Kefaʾ|Kéfāʾ]] también. Luego llega gente de parte de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], y [[Kefaʾ|Kéfāʾ]] se retira de la mesa. [[Barnabas]] hace lo mismo. [[Shaʾul-de-Tarsos|Shāʾūl]] se enfrenta cara a cara con [[Kefaʾ|Kéfāʾ]], delante de todos (*Gálatas* 2:11-14).
 
 ## Ver también
 
@@ -39,4 +39,4 @@ Los del **qāhāl**: [[Barnabas]], [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shimʿon-a
 
 ## Source
 
-— · Ἀντιόχεια
+G490 · Ἀντιόχεια

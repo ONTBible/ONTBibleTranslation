@@ -43,6 +43,14 @@ Hace pasar a su hijo por el fuego, según las abominaciones de los **gōyim** (1
 
 Una escalera lleva su nombre: ==los escalones de ʾĀḥāz==. Quizá se leía allí la hora, por la sombra que subía y bajaba. Es allí donde la sombra retrocederá diez escalones para su hijo [[Ḥizqiyyāhū]] enfermo (*2 Reyes* 20:11). Y como su abuelo [[ʿUzziyyāhū]], sirve de fecha: ==el año de la muerte del rey ʾĀḥāz== vino un oráculo a [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaías* 14:28).
 
+## En griego
+
+*a-KHAZ* — el acento va en *KHAZ*.
+
+*Mateo* 1:9 lo llama (*Akhaz* / Ἀχάζ). El hebreo es (*ʾĀḥāz* / אָחָז). El griego no tiene *ḥ*: aquí no la deja caer, sino que pone una *kh* en su lugar. No se añade nada al final.
+
+En hebreo, el nombre dice «él ha agarrado». El griego solo conserva el sonido.
+
 ## Ver también
 
 Su linaje: [[ʿUzziyyāhū]], su abuelo; [[Ḥizqiyyāhū]], su hijo; [[Dāwid]], su antepasado.
@@ -63,9 +71,11 @@ Otra persona lo lleva.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אָחָז: «*él ha agarrado*».
 - [Tiglatpileser III, *inscripción del palacio de Kalḫu*](https://cojs.org/tiglath-pileser_iii_and_the_syro-ephraimite_war-_kalah_palace_summary_inscription-_729_bce/), British Museum, traducida al inglés: la lista de los reyes que pagan tributo, entre ellos «*Yauḫazi de Judá*».
 - [«Ahaz», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ahaz), que ve un reloj de sol en los escalones de ʾĀḥāz.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 — · אָחָז
+G881 · Ἀχάζ
 
 Varias personas llevan este nombre; el número 271 es el de todas ellas.

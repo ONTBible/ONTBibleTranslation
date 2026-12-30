@@ -52,6 +52,14 @@ Dann sagt der Text über ihn einen Satz, den er über keinen anderen sagt: ==Er 
 
 Unter seiner Herrschaft beginnt [[Yirmeyahu|Yiřməyāhū]], in seinem dreizehnten Jahr (*Jeremia* 1:2), und auch [[Tsefanyah|Tsəfanyāh]] (*Zefanja* 1:1). Und [[Yirmeyahu|Yiřməyāhū]] ist es, der seinem Sohn [[Yehoyaqim|Yəhōyāqīm]] sagt, was der Vater gewesen war: Er hat **mishpāt** und **tsədāqāh** getan, ==er hat die Sache des **ʿānī** und des Armen gerichtet — ist nicht das die **daʿath** von mir?== sagt **YHWH** (*Jeremia* 22:15-16).
 
+## Auf Griechisch
+
+*i-o-SSI-ass* — betont wird *SSI*.
+
+*Matthäus* nennt ihn (*Iōsias* / Ἰωσίας). Auf Hebräisch heißt er (*Yoʾshiyyāhū* / יֹאשִׁיָּהוּ). Das Griechische hat den Laut *sh* nicht: Es setzt ein *s*. Und der ganze Schluss, *-yyāhū*, schrumpft zu *-ias*, das dekliniert wird (*Matthäus* 1:10-11).
+
+Dieser Schluss ist aber eine Form des Namens von **YHWH**. Auf Griechisch hört man ihn nicht mehr. Unser „Josia“ steht der griechischen Form nahe, nur das *s* am Ende fehlt.
+
 ## Siehe auch
 
 Seine Linie: [[Dāwid]], [[Ḥizqiyyāhū]], sein Urgroßvater, [[Yehoyaqim|Yəhōyāqīm]] und [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], seine Söhne.
@@ -65,7 +73,9 @@ Seine Orte: [[Bet-ʾEl|Béth-ʾÉl]], [[Tofet|Tofèth]], [[Megiddo|Məgiddō]].
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Mann kommt dort zweiundfünfzigmal vor: achtzehnmal in *Jeremia*, siebzehnmal in *2. Chronik*, dreizehnmal in *2. Könige*. Ein anderer Yoʾshiyyāh, aus dem Exil zurückgekehrt, wird in *Sacharja* 6:10 genannt. *Matthäus* 1:10-11 behält den König in der Linie von [[Dāwid]].
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort יֹאשִׁיָּהוּ. „**YHWH** *stützt*“.
 - [Die babylonische Chronik vom Fall Ninives](https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/), übersetzt auf der Website *Livius*. Im Jahr 609 vor unserer Zeitrechnung überschreitet ein großes Heer aus Mitsřayim den Euphrat, um dem König von Assyrien zu helfen. Das ist der Zug von Nəkhō zum Pəřāth; Yəhūdāh kommt auf der Tafel nicht vor.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 2977 · יֹאשִׁיָּהוּ
+G2502 · Ἰωσίας

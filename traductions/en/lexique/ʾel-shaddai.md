@@ -60,3 +60,5 @@ At Deir ʿAlla, to the east of the [[Yarden|Yařdén]], a text painted on plaste
 ## Source
 
 410 + 7706 · אֵל שַׁדַּי
+
+Nature : mot

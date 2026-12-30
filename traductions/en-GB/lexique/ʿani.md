@@ -16,7 +16,7 @@ The first sentence in the Bible where this word appears was written for him. “
 
 The word comes from the verb **ʿānāh**: ==to bend down, to force to stoop==. That verb stands three verses earlier, as a prohibition: “*Any widow and any orphan, you shall not bend them down*” (*Exodus* 22:21 (22:22)). Then **YHWH** promises to listen to their cry. First comes the forbidden act, then the man to whom it happens.
 
-English Bibles say “poor”, “needy”, “afflicted”. All of that is true. But “poor” looks into a man's pocket, and Hebrew looks at ==his back==. English does have a word that sees it the same way: “downtrodden”. There is a foot in that word, and somebody under it. The Hebrew word leaves the foot aside and shows the person, who can no longer stand up straight.
+English Bibles say “poor”, “needy”, “afflicted”. All of that is true. But “poor” looks into a man's purse, and Hebrew looks at ==his back==. English does have a word that sees it the same way: “downtrodden”. There is a foot in that word, and somebody under it. The Hebrew word leaves the foot aside and shows the person, who can no longer stand up straight.
 
 ## What is owed to him
 
@@ -26,7 +26,7 @@ The laws do not ask anyone to pity the **ʿānī**. They ask for precise acts.
 - Pay him his wages the same day, before sunset (*Deuteronomy* 24:14-15).
 - Leave him the fallen grapes and the edge of the field (*Leviticus* 19:9-10).
 
-It takes acts to let a person stand up straight again. ==That is what these laws organise.==
+It takes acts to let a person stand up straight again. ==That is what these laws organize.==
 
 ## Two words, a single letter
 
@@ -40,7 +40,7 @@ Why this wavering? The two letters are easily confused, and the two words are al
 
 Above all, they share their verb, and that verb goes both ways. You can bend down someone else, the widow or the orphan (*Exodus* 22:21 (22:22)). And you can bend yourself down: “*bend yourself down under her hand*”, says the **malʾākh** to [[Hagar|Hāgāř]] (*Genesis* 16:9), and [[Daniyyeʾl|Dāniyyéʾl]] wanted “*to bend himself down before*” his **ʾĔlohīm** (*Daniel* 10:12).
 
-English mostly keeps the poverty that happens to you apart from the humility that you choose. One word still leans both ways: a humble person is modest, and a humble background is a poor one. ==Hebrew says both with a bent back.==
+English keeps the poverty that happens to you well apart from the humility that you choose. ==Hebrew says both with a bent back.==
 
 ## What a kingdom is judged by
 
@@ -60,7 +60,7 @@ And the king they are waiting for? *Zechariah* 9:9 shows him entering the city: 
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עָנִי: poor, afflicted, humble; the word is drawn from the verb עָנָה, to be bent down.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under the root ענה: the verb is compared with the Arabic *ʿanā*, to be lowered, to submit.
 - [The King James Version](https://www.gutenberg.org/cache/epub/10/pg10.txt), complete text: “poor” in *Exodus* 22:24 (22:25), “lowly” in *Zechariah* 9:9.
-- Cambridge Dictionary, [under *downtrodden*](https://dictionary.cambridge.org/dictionary/english/downtrodden): “treated badly and unfairly”; and [under *humble*](https://dictionary.cambridge.org/dictionary/english/humble): “not proud”, and also “poor or of a low social rank”.
+- [*American Heritage Dictionary*, under *downtrodden*](https://www.ahdictionary.com/word/search.html?q=downtrodden), fifth edition, 2022: oppressed.
 
 ## Formes
 
@@ -69,3 +69,6 @@ And the king they are waiting for? *Zechariah* 9:9 shows him entering the city: 
 ## Source
 
 6041 · עָנִי
+
+Nature : mot
+Thème : taille et qualité

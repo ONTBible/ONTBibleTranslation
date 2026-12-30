@@ -4,7 +4,7 @@
 
 *kahy-SAH-rayee-ah* — the stress is on *SAH*.
 
-- *s*: always the one in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 
 ## The **Shém**
@@ -43,4 +43,4 @@ The one who builds it: [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]. Those
 
 ## Source
 
-— · Καισάρεια
+G2542 · Καισάρεια

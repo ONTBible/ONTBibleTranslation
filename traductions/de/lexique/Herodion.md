@@ -25,6 +25,6 @@ Das griechische Wort kann jemanden aus der Familie meinen. Es kann auch jemanden
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2267 · Ἡρῳδίων
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἡρωδίων.

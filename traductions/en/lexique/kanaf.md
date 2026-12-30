@@ -58,3 +58,6 @@ Wing, hem, corner: each time, ==what stretches to the edge==.
 ## Source
 
 3671 · כָּנָף
+
+Nature : mot
+Thème : corps

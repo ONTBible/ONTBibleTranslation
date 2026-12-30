@@ -46,6 +46,14 @@
 
 *马太福音* 1:12-13 和 *路加福音* 3:27 把他留在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的世系里。
 
+## 在希腊文里
+
+*zo-ro-ba-BÊL*——重音在 *BÊL*。
+
+希伯来文的（*Zəřubbāvèl* / זְרֻבָּבֶל）（泽噜卜巴¯苇勒），希腊文写作（*Zorobabel* / Ζοροβαβέλ）。头两个元音变成 *o*，*v* 变成 *b*。末尾什么也没加。
+
+希伯来文让人在这个名字里听见 [[Bavel|Bāvèl]]（巴¯苇勒）。可是 *马太福音* 1:12 把那个地方叫作 *Babulōn*：在同一节里，人的名字和城的名字不再完全呼应。
+
 ## 另见
 
 对他说话的人：[[Ḥaggai|Ḥaggay]]（海格加伊），[[Zekharyah-le-naviʾ|Zəkhařyāh]]（泽桦尔雅¯°）。放他走的人：[[Kōřèsh]]（科¯咧什），[[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]（达¯叻雅¯伟什）。
@@ -59,7 +67,9 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字出现二十一次：*哈该书* 七次，*以斯拉记* 五次，*撒迦利亚书* 四次，*尼希米记* 三次，*历代志上* 两次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 זְרֻבָּבֶל 条。大概就是巴比伦语的 *Zēr-Bābili*，“*巴比伦的种子*”，铭文里常见的名字。
 - [Ernest Klein，*A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)，1987 年，见 פֶּחָה 条。总督这个头衔来自阿卡德语 *paḫātu*。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Source
 
 2216 · זְרֻבָּבֶל
+G2216 · Ζοροβαβέλ

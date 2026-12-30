@@ -75,8 +75,11 @@
 
 ## Formes
 
-סֵתֶר · בַּסֵּתֶר · בְּסֵתֶר · בַסֵּתֶר · בַּסָּתֶר · סִתְרוֹ · סִתְרִי · סְתָרִים
+seter · ba-seter · be-seter · va-seter · ba-sater · sitro · sitri · setarim · séthèř
 
 ## Source
 
 5643 a · סֵתֶר
+
+Nature : mot
+Thème : pensée et désir

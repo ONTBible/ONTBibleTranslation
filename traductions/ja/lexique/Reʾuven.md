@@ -39,6 +39,14 @@
 
 そして*申命記* 33:6は、この部族にただこう言います。「*Řəʾūvén（レ˘ウーヴェーン）が生きるように、死ぬことのないように*」。
 
+## ギリシア語で
+
+*ru-BEN* — *BEN*を強く発音します。
+
+*ヨハネの黙示録*は(*Roubēn* / Ῥουβήν)と書きます。名の初めが縮まりました。ヘブライ語では*řə*、それから*ʾū*と、二拍に聞こえますが、ギリシア語では*rou*の一拍だけです。*v*は、文字*b*で書かれています。
+
+ヘブライ語では、この名の中に「見よ、息子だ！」という文が聞こえます。ギリシア語では、もう聞こえません。
+
 ## あわせて読む
 
 この部族の名のもとになった人：[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（レ˘ウーヴェーン）。
@@ -52,9 +60,11 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は72回現れます。人が20回ほど、部族が50回ほどです。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、רְאוּבֵןの項：「見よ、息子だ」。[*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/reuben)は、*創世記* 29:32の説明は音の言葉遊びであって、名の起こりとして証明されたものではない、と注意しています。
 - [メシャの石碑](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/)。Mōʾāv（モーアーヴ）の王、紀元前9世紀：彼が建てたと言う町々と、Gadの人々。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 7205 · רְאוּבֵן
+G4502 · Ῥουβήν
 
 この番号は、人のほうにも20回ほど使われます。ヘブライ語本文は、部族のほうを多く、50回ほど挙げています。

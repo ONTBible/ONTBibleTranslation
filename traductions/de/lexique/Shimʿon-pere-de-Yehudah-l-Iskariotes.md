@@ -25,6 +25,14 @@ Man nennt gewöhnlich den Sohn „den [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]“
 
 Oft sieht man darin das hebräische *ʾīsh [[Qeriyyot|Qəřiyyōth]]*, „Mann aus [[Qeriyyot|Qəřiyyōth]]“, einer Stadt im Süden von [[Yehudah|Yəhūdāh]]. Der Vater und der Sohn kämen dann von dort. Diese Bedeutung ist umstritten, und der Text erklärt sie nicht.
 
+## Auf Griechisch
+
+*SSI-mon* — betont wird *SSI*.
+
+*Johannes* schreibt immer (*Simōnos* / Σίμωνος), „von Shimʿōn“, denn er nennt ihn nur, um zu sagen, wessen Sohn [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] ist. Das *sh* ist zu einem *s* geworden, das *ʿ* ist weggefallen, und *-os* ist eine griechische Endung.
+
+Der Beiname folgt derselben Regel: (*Iskariōtou* / Ἰσκαριώτου) richtet sich nach *Simōnos*. In diesen Versen nennt *Johannes* also den Vater so; an anderer Stelle ist es der Sohn (*Johannes* 12:4).
+
 ## Siehe auch
 
 Der Sohn: [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]].
@@ -54,5 +62,7 @@ Elf weitere Personen tragen ihn.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
+G2469 · Ἰσκαριώτης
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Σίμων. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

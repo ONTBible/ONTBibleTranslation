@@ -41,6 +41,14 @@
 
 ==最先倒下的那座城，结局是一股治好的泉水。==
 
+## 在希腊文里
+
+*i-ê-ri-KHO*——重音在 *KHO*。
+
+新约写作（*Ierikhō* / Ἰεριχώ）。*Yəřīḥō*（耶哩¯豁¯）的 *y* 变成了 *i*。希腊文没有 *ḥ* 这个音，就用自己的 *kh* 来代替。
+
+这个名字没有加词尾，从来不变形。法文和英文写它时，中间的 *ch* 还留着这个 *kh* 的痕迹。
+
 ## 另见
 
 [[Yařdén]]（雅尔代恩），要到那里，得先过这条河。[[ʿAi|ʿĀy]]（亚¯伊），接下来的那座城。[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂），攻取它的人。[[ʾÉliyyāhū]]（埃利伊雅¯胡¯），离世那天经过那里。
@@ -51,7 +59,9 @@
 - [“Jericho”，*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jericho)，1911 年，第 15 卷，说到人们提出的两种意思，“芬芳的”和“月亮之城”。
 - [约瑟夫斯，*犹太战记*](https://www.gutenberg.org/ebooks/2850)，William Whiston 英译本，第四卷第 8 章第 3 段，说到泉水、棕榈树和香脂。
 - [PBS NewsHour，“UNESCO adds ruins near ancient Jericho to list of World Heritage Sites”](https://www.pbs.org/newshour/world/unesco-adds-ruins-near-ancient-jericho-to-list-of-world-heritage-sites-in-palestine)，2023 年，说到 tell es-Sultan 的年代：公元前九千年代的遗迹。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 7 次。
 
 ## Source
 
 3405 · יְרִיחוֹ
+G2410 · Ἰεριχώ

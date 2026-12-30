@@ -23,6 +23,6 @@ Timōn ist der fünfte der sieben Männer, die die Witwen von [[Yerushalayim|Yə
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5096 · Τίμων
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Τίμων.

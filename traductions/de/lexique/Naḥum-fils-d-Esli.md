@@ -18,6 +18,14 @@ Naḥūm ist der Sohn von [[Esli]]. Seinen Sohn nennt er [[ʿAmos-fils-de-Naḥu
 
 Der [[Naḥum-le-naviʾ|Naḥūm]], dessen Buch die Bibel bewahrt, ist ein anderer Mann. Er kam aus einer Stadt namens [[ʾElqosh|ʾÈlqosh]], und er sprach gegen [[Ninweh|Nīnəwéh]].
 
+## Auf Griechisch
+
+*na-UM* — betont wird *UM*.
+
+*Lukas* schreibt (*Naoum* / Ναούμ). Das *a* und das *ou*, gesprochen wie ein langes *u*, berühren sich, wo das Hebräische sie trennt. Das *m* am Ende ist geblieben, und keine griechische Endung folgt ihm.
+
+Den „Trost“, von dem der hebräische Name spricht, hört man nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Esli]], der Vater.
@@ -39,5 +47,6 @@ Eine weitere Person trägt ihn.
 ## Source
 
 — · נַחוּם
+G3486 · Ναούμ
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ναούμ. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

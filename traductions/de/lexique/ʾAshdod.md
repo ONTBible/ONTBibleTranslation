@@ -30,6 +30,12 @@ Nach der Rückkehr aus dem Exil findet [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥè
 
 In der *Bəřīth Ḥădāshāh* hat [[Filippos-un-des-Sept|Filippos]] den Eunuchen auf der Straße nach [[ʿAzzāh]] verlassen, und er „*fand sich in Azōtos wieder*“, und er verkündete die gute Nachricht von Stadt zu Stadt, die Küste entlang (*Apostelgeschichte* 8:40).
 
+## Auf Griechisch
+
+*A-so-toss* — betont wird *A*.
+
+Neben (*ʾAshdōd* / אַשְׁדּוֹד) ist das Griechische (*Azōtos* / Ἄζωτος) kaum wiederzuerkennen. Es hat kein *sh*: Ein einziges *z* steht für *sh* und *d*. Das letzte *d* wird zu einem *t*, und mit der Endung *-os* lässt sich der Name beugen: *Azōton*, in *Apostelgeschichte* 8:40.
+
 ## Siehe auch
 
 Die fünf Städte: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshqəlōn]] und ʾAshdōd. Der Kämpfer, der genauso fällt, auf sein Gesicht: [[Golyat|Golyāth]]. Der **nāvīʾ**, der ihretwegen nackt geht: [[Yeshaʿyahu|Yəshaʿyāhū]].
@@ -40,7 +46,9 @@ Die fünf Städte: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAs
 - [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, Band II](https://archive.org/details/ancient_records_assyria2), 1927, Paragraphen 30 und 62: der Bericht von Sařgōn, aus dem Assyrischen übersetzt.
 - [*Encyclopaedia Judaica*, unter dem Stichwort „Ashdod“](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ashdod): die Lage, die Tafeln aus Ugarit, das Datum des Feldzugs.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אַשְׁדּוֹד: der assyrische Name *Asdudu* und die alte Verbindung mit *shādad*.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 795 · אַשְׁדּוֹד
+G108 · Ἄζωτος

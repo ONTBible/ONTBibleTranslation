@@ -33,6 +33,14 @@ Luego se vuelve hacia [[Miryam-mère-de-Yeshuaʿ|Miřyām]]. Por causa de este n
 
 El relato no vuelve a hablar de él. A menudo se lo imagina muy viejo, porque habla de irse. El texto no lo dice. Hay cristianos que todavía cantan su oración.
 
+## En griego
+
+*sü-me-ON* — el acento va en *ON*.
+
+En (*Sumeōn* / Συμεών), la *sh* del hebreo se convirtió en una *s*, porque el griego no tiene ese sonido. La *ʿ*, apretada en el fondo de la garganta, desapareció, pero en ese lugar se lee una *e*: el nombre tiene tres tiempos, donde el hebreo tiene dos.
+
+No toma terminación. Nuestro «Simeón» viene de esta forma, y nuestro «Simón», de la otra.
+
 ## Ver también
 
 El niño: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Sus padres: [[Miryam-mère-de-Yeshuaʿ|Miřyām]] y [[Yosef-epoux-de-Miryam|Yōséf]]. La que llega a la misma hora, y que tiene ochenta y cuatro años o más: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]].
@@ -63,5 +71,6 @@ Otras trece personas lo llevan, sin contar a [[Kefaʾ|Kéfāʾ]], que primero se
 ## Source
 
 — · שִׁמְעוֹן
+G4826 · Συμεών
 
 Este hombre solo nos llega por el griego de *Lucas*, Συμεών. El hebreo dado aquí es el nombre que está detrás.

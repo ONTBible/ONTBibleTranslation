@@ -58,3 +58,6 @@ deveq · devaqim · ha-devaqim
 ## Source
 
 1694 · דֶּבֶק
+
+Nature : mot
+Thème : maison et objets

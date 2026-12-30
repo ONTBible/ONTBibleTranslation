@@ -18,6 +18,14 @@ Yətūř（イェ˘トゥーㇽ）は[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱ
 
 この民は戦いに敗れます。[[Yarden|Yařdén]]（ヤㇽデーン）の東に住み着いた[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の部族、[[Reʾuven|Řəʾūvén]]（レ˘ウーヴェーン）と[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）と[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）の半分が、[[Hagri|Hagřīʾīm]]（ハㇰ゙リーイーㇺ）、Yətūř（イェ˘トゥーㇽ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Nodav|Nōdāv]]（ノーダーヴ）を攻めます（*歴代誌上* 5:19）。そして五万頭のらくだと多くの捕虜を連れ去り、敗れた人々の土地に住み着きます。
 
+## ギリシア語で
+
+*i-tu-RAI-os* — *RAI*を強く発音します。
+
+新約聖書には、この名だけの形はありません。この名から作られた語、(*Itouraios* / Ἰτουραῖος)、「Yətūř（イェ˘トゥーㇽ）の」があります。*ルカ福音書* 3:1は、これを一つの地方について使っています。「itouraia（イトゥーライア′）*の地方*」です。
+
+初めの*yə*は、ただの*i*になりました。*t*と*ū*と*ř*は残り、その後ろに語尾の*-aios*が来ます。
+
 ## あわせて読む
 
 家：父[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）。
@@ -29,9 +37,11 @@ Yətūř（イェ˘トゥーㇽ）は[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱ
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は2回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יְטוּרの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、3195番。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · יְטוּר
+G2484 · Ἰτουραῖος
 
 3195番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。

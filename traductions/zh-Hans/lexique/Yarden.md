@@ -29,6 +29,14 @@
 
 后来还有人过这条河。[[ʾÉliyyāhū]]（埃利伊雅¯胡¯）用外衣打水，水就分开了（*列王纪下* 2:8）。[[Naʿaman|Naʿămān]]（纳亚˘玛¯恩）是一个得了病的统领，他下到水里七次，皮肤又变得==像小男孩的一样==（*列王纪下* 5:14）。
 
+## 在希腊文里
+
+*i-or-DA-nês*——重音在 *DA*。
+
+这条河叫（*Iordanēs* / Ἰορδάνης）。*Yařdén*（雅尔代恩）的四个辅音都在，*y* 写成了 *i*。元音变了；有了词尾 *-ēs*，名字就能随句子变化。
+
+希伯来文说 *ha-Yařdén*（雅尔代恩），前面带着冠词，希腊文也一样，说“那条” *Iordanēs*（*马太福音* 3:13）。但是“往下走”这个动词，在里面听不到了。
+
 ## 另见
 
 [[Lōt]]（罗¯特）挑中的平原：[[Sedom|Sədom]]（瑟多姆）、[[ʿĂmořāh]]（亚˘摩喇¯°）、[[ʾAdmāh]]（阿德玛¯°）、[[Tsevoyim|Tsəvoyīm]]（策沃易¯姆）。
@@ -41,7 +49,9 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יַרְדֵּן 条，关于“往下走的那一条”，以及 Bernhard Stade 的反对意见。
 - [*International Standard Bible Encyclopedia*，“Jordan”条](https://www.internationalstandardbible.com/J/jordan.html)，1939 年：Ḥèřmōn（鹤尔摩¯恩）山脚下的水源，以及河的流向。
 - [Geology.com，“Land Below Sea Level”](https://geology.com/below-sea-level/)，关于盐海，世界上最低的岸。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 15 次。
 
 ## Source
 
 3383 · יַרְדֵּן
+G2446 · Ἰορδάνης

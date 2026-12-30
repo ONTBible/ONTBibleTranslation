@@ -28,6 +28,14 @@ They put out his eyes. The man who carries the sun in his **shém** turns the mi
 
 His hair grows back. In the house of [[Dagon]], between two columns, he calls on **ʾĂdonāy YHWH**: *remember me*. And his last word carries **nèfèsh** — *tāmōth nafshī ʿim-[[Pelishtim|Pəlishtīm]]* (*tāmōth nafshī ʿim-Pəlishtīm* / תָּמוֹת נַפְשִׁי עִם־פְּלִשְׁתִּים), ==let my **nèfèsh** die with the [[Pelishtim|Pəlishtīm]]==. The text counts: he put to death more by his death than by his life (*Judges* 16:30).
 
+## In Greek
+
+*sahm-PSOHN* — the stress is on *PSOHN*.
+
+The letter to the *Hebrews* writes (*Sampsōn* / Σαμψών). Hebrew has the sound *sh* twice. Greek, which does not have it, uses an *s* both times. Between the *m* and the second *s*, a *p* has appeared, and the *i* has become an *a*.
+
+In Hebrew, we hear the sun in this name, *shèmèsh*. In Greek, we no longer hear it.
+
 ## See also
 
 His house: [[Mānōaḥ]] his father. The woman who hands him over: [[Delilah|Dəlīlāh]]. Those he fights: the [[Pelishtim|Pəlishtīm]], and [[ʿAzzāh]] where he dies.
@@ -42,3 +50,4 @@ His house: [[Mānōaḥ]] his father. The woman who hands him over: [[Delilah|D�
 ## Source
 
 8123 · שִׁמְשׁוֹן
+G4546 · Σαμψών

@@ -24,6 +24,16 @@ Tavīthāʾ es una discípula de [[Yafo|Yāfō]], a orillas del mar. Hace mucho 
 
 Él le da la mano y la pone de pie. Llama entonces a los discípulos y a las viudas, y se la devuelve viva. Toda la ciudad se entera.
 
+## En griego
+
+*ta-bi-THA* — el acento va en *THA*.
+
+*dor-KAS* — el acento va en *KAS*.
+
+Los *Hechos de los Apóstoles* le dan dos nombres. (*Tabitha* / Ταβιθά) conserva los sonidos arameos: la *v* se escribe *b*, y la alef del final no se escribe. (*Dorkas* / Δορκάς) no conserva ninguno, pero conserva el sentido.
+
+[[Kefaʾ|Kéfāʾ]] la llama por el nombre arameo cuando le dice que se levante (*Hechos de los Apóstoles* 9:40).
+
 ## Cómo lo sabemos
 
 - ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
@@ -32,5 +42,9 @@ Tavīthāʾ es una discípula de [[Yafo|Yāfō]], a orillas del mar. Hace mucho 
 ## Source
 
 — · טַבִיתָא
+G5000 · Ταβιθά
+G1393 · Δορκάς
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ταβιθά. El hebreo que se da aquí es el nombre que está detrás.
+Langue : araméen
+
+El hebreo que se da aquí es el nombre que está detrás.

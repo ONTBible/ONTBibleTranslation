@@ -76,3 +76,6 @@
 ## Source
 
 6031 b · עָנָה
+
+Nature : verbe
+Thème : mouvement et geste

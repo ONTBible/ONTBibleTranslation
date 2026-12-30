@@ -42,6 +42,12 @@ Die alten jüdischen Ausleger haben es von den **malʾākhīm** gesagt: „*Wir 
 
 Eine andere Erzählung geht in diese Richtung. [[Manoaḥ|Mānōaḥ]] fragt den **malʾākh** von **YHWH** nach seinem Namen und bekommt zur Antwort: „*Warum fragst du nach meinem* **shém**? *Er ist* pèlīʾ“, jenseits dessen, was man fassen kann (Richter 13:17-18). Dieser behält seinen Namen für sich. Gavřīʾél dagegen trägt bei Daniel und bei Lukas denselben; er sagt seinen, und ==dieser Name spricht von **ʾÉl**==.
 
+## Auf Griechisch
+
+*ga-bri-ÄL* — betont wird *ÄL*.
+
+*Lukas* nennt ihn (*Gabriēl* / Γαβριήλ). Das *ʾ* von (*Gavřīʾél* / גַּבְרִיאֵל) hat im Griechischen keinen Buchstaben: Es fällt weg, und *i* und *ē* folgen aufeinander, ohne dass die Stimme stoppt. Der Name hat keine griechische Endung. Er wird in *Lukas* 1:19 und 1:26 gleich geschrieben.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis. Der Name steht dort zweimal, in Daniel 8:16 und 9:21. Im Griechischen der *Bəřīth Ḥădāshāh* (Ausgabe SBL) steht er auch zweimal, in Lukas 1:19 und 1:26.
@@ -49,7 +55,9 @@ Eine andere Erzählung geht in diese Richtung. [[Manoaḥ|Mānōaḥ]] fragt den
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, unter demselben Stichwort. Von dort kommt „göttliche Kraft“.
 - [R. H. Charles, *The Book of Enoch*, Kapitel 20](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_20) und [Kapitel 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). Das ist die Übersetzung, die hier für das Amt von Gavřīʾél in 1. Henoch gelesen wurde.
 - [Rashi, *Kommentar zur Genesis*, 32:30](https://www.sefaria.org/Rashi_on_Genesis.32.30), 11. Jahrhundert, für die Namen, die mit dem Dienst wechseln. [*Bəřéʾshīth Řabbāh*, 78:4](https://www.sefaria.org/Bereishit_Rabbah.78.4), eine ältere rabbinische Sammlung, sagte es schon und zitiert dabei Richter 13:18.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 1403 · גַּבְרִיאֵל
+G1043 · Γαβριήλ

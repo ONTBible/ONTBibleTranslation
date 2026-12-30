@@ -31,6 +31,14 @@ Then her son falls ill and stops breathing. [[ʾEliyyahu|ʾÉliyyāhū]] carries
 
 Between [[Tsidon|Tsīdon]] and [[Tsor|Tsoř]], by the sea, near the Lebanese village of Sarafand. Archaeologists have excavated the ancient town.
 
+## In Greek
+
+*SAH-rayp-tah* — the stress is on *SAH*.
+
+*Luke* writes (*Sarepta* / Σάρεπτα). Greek does not have the sound *ts*: it keeps only the *s*. The *f* of *Tsāřəfath* has become a *p*, and an *a* has been added at the end.
+
+*Luke* says that the town is in the country of [[Tsidon|Tsīdon]] (4:26).
+
 ## See also
 
 The woman: [[La-veuve-de-Tsarefat|the widow of Tsāřəfath]].
@@ -50,3 +58,4 @@ The neighboring cities: [[Tsidon|Tsīdon]] and [[Tsor|Tsoř]].
 ## Source
 
 6886 · צָרְפַת
+G4558 · Σάρεπτα

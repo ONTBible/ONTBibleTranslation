@@ -27,6 +27,12 @@ Engendró a [[Yèřèd]] a los sesenta y cinco años, y murió a los ochocientos
 
 Su nombre siguió vivo. Mucho más tarde, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], un hombre de [[Yehudah|Yəhūdāh]] tiene un antepasado que se llama también [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]] (*Nehemías* 11:4).
 
+## En griego
+
+*ma-le-le-EL* — el acento va en *EL*.
+
+*Lucas* 3:37 lo llama (*Maleleēl* / Μαλελεήλ). El griego no escribe *h* en medio de una palabra: la de (*Mahălalʾél* / מַהֲלַלְאֵל) ha caído. El *ʾ* también, y en su lugar quedan dos vocales seguidas. Las tres *l* se han quedado. Pero ya no se oyen ni la alabanza ni **ʾÉl**.
+
 ## Ver también
 
 Su línea: [[Qénān]], su padre; [[Yèřèd]], su hijo.
@@ -44,9 +50,11 @@ Otra persona lo lleva.
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí siete veces: cinco en *Génesis* 5, luego *1 Crónicas* 1:2 y *Nehemías* 11:4.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מַהֲלַלְאֵל: «alabanza de Dios».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 131, para la otra lectura, «el que alaba», la de la Septuaginta.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 — · מַהֲלַלְאֵל
+G3121 · Μαλελεήλ
 
 Varias personas llevan este nombre; el número 4111 es el de todas ellas.

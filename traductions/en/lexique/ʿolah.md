@@ -47,3 +47,6 @@ Then **YHWH** “*breathed in the soothing smell*” (*Genesis* 8:21). Listen to
 ## Source
 
 5930 a · עֹלָה
+
+Nature : mot
+Thème : Temple et offrande

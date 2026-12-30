@@ -48,8 +48,11 @@
 
 ## Formes
 
-זרע · זרעו · זרעך · זרעם · לזרעך · ולזרעך · זרעה
+zeraʿ · zarʿo · zarʿakha · zarʿam · le-zarʿakha · u-le-zarʿakha · zarʿah
 
 ## Source
 
 2233 · זֶרַע
+
+Nature : mot
+Thème : famille

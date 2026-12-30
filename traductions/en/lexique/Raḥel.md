@@ -33,6 +33,14 @@ Centuries later, when the sons are led away into exile, [[Yirmeyahu|Yiřməyāh�
 
 And when, at the gate of [[Beit-Leḥem|Béth Lèḥèm]], the elders make their wish for the house of [[Boʿaz]] and [[Rut|Řūth]], they name the two sisters together: “*like Řāḥél and like [[Leʾah|Léʾāh]], who both built the house of [[Yisřāʾél]]*” (*Ruth* 4:11).
 
+## In Greek
+
+*rah-KHEHL* — the stress is on *KHEHL*.
+
+*Matthew* writes (*Rakhēl* / Ῥαχήλ). Greek does not have the *ḥ*, that breath from the back of the throat. It has put its own letter *kh* in its place. The rest has not moved, and the name takes no ending.
+
+In Hebrew, *Řāḥél* is also the everyday word for a ewe. In Greek, it is only a name now. The “ch” of our “Rachel” keeps the trace of this *kh*.
+
 ## See also
 
 Her house: [[Lāvān]] her father, [[Léʾāh]] her sister, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] her **ʾīsh**; [[Yosef-fils-de-Yaʿaqov|Yōséf]] and [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] her sons.
@@ -50,3 +58,4 @@ The verb of those who shear the ewes: **gāzaz**.
 ## Source
 
 7354 · רָחֵל
+G4478 · Ῥαχήλ

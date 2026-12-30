@@ -63,3 +63,5 @@
 ## Source
 
 430 · אֱלֹהִים
+
+Nature : mot

@@ -40,6 +40,14 @@ Yet [[Yirmeyahu|Yiřməyāhū]] sees a day when this whole valley, with its corp
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] goes out with his disciples “*to the other side of the torrent of the Kedrōn*”, where there was a garden (*John* 18:1). *Matthew* and *Mark* call the place [[Gat-Shemanim|Gath-Shəmānīm]]. That is where they come to arrest him.
 
+## In Greek
+
+*kay-DROHN* — the stress is on *DROHN*.
+
+*John* calls the torrent (*Kedrōn* / Κεδρών). The *q* of the Hebrew, a *k* from the back of the mouth, becomes a simple *k*, and the *i* becomes an *e*. All the rest is there, in the same order: *d*, *r*, *ō*, *n*.
+
+The King James Version keeps this form when it writes “Cedron”.
+
 ## See also
 
 The city: [[Yerushalayim|Yəřūshālayim]]. The garden: [[Gat-Shemanim|Gath-Shəmānīm]]. Those who cross it: [[Dawid|Dāwid]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The one who is forbidden to: [[Shimʿi-fils-de-Geraʾ|Shimʿī]].
@@ -53,3 +61,4 @@ The city: [[Yerushalayim|Yəřūshālayim]]. The garden: [[Gat-Shemanim|Gath-Sh�
 ## Source
 
 6939 · קִדְרוֹן
+G2748 · Κεδρών

@@ -52,6 +52,14 @@
 
 古い言い伝えでは、彼は王[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（メ˘ナッシェ）のとき、のこぎりで切られて死んだとされます。*ʾIggèřèth hā-ʿIvřīm*は、忠実な人々の中に「*のこぎりで切られた*」人々を数えますが、名は挙げません（*ヘブライ書* 11:37）。==ヘブライ語の聖書は、彼の死を語っていません。==
 
+## ギリシア語で
+
+*e-sa-I-as* — *I*を強く発音します。
+
+新約聖書は彼を(*Ēsaias* / Ἠσαΐας)と呼びます。初めの*y*はもうなく、*sh*は*s*になり、*ʿ*（ʿァ）は書かれていません。終わりの*-yāhū*は*-ias*になり、文の中の働きによって形が変わります。
+
+この*-yāhū*は**YHWH**の名を担っていました。ギリシア語では、もう聞こえません。フランス語の「Ésaïe」は、この形から来ています。
+
 ## あわせて読む
 
 同じ語根：[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）、[[Hōshéaʿ]]（ホーシェーァʿ）、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）。
@@ -73,9 +81,11 @@
 - [「The Great Isaiah Scroll」](http://dss.collections.imj.org.il/isaiah)、イスラエル博物館。巻物の全体を見ることができ、紀元前125年頃という年代と、五十四の段のことが書かれています。
 - [*シラ書* 48:24](https://www.sefaria.org/Ben_Sira.48.24)、そのヘブライ語本文：「**gəvūřāh**（ゲ˘ヴゥーラー）の**řūaḥ**（ルーァʿㇵ）によって、彼は終わりを見た」。
 - [*イザヤの殉教*、第5章](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/the-martyrdom-of-isaiah/)、R. H. Charles訳、1913年：彼は木を切るのこぎりで切られます。[バビロニア・タルムード、*Yevamot* 49b](https://www.sefaria.org/Yevamot.49b)もこの死を語っています。Yəshaʿyāhū（イェ˘シャʿァヤーフー）は杉の木の中に隠れ、王はその木を切らせます。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は22回出てきます。
 
 ## Source
 
 — · יְשַׁעְיָהוּ
+G2268 · Ἠσαΐας
 
 この名を持つ人は何人もいます。3470番は、その全員に共通の番号です。

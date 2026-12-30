@@ -24,6 +24,6 @@
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3488 · Νάρκισσος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Νάρκισσος.

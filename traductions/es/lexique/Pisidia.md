@@ -4,7 +4,7 @@
 
 *pi-si-DI-a* — el acento va en *DI*.
 
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 
 ## El **Shém**
 
@@ -32,6 +32,6 @@ La ciudad de donde parte el camino: [[Perge|Pergē]]. Aquella adonde llega: [[An
 
 ## Source
 
-— · Πισιδία
+G4099 · Πισιδία
 
 Este nombre solo nos llega por el griego.

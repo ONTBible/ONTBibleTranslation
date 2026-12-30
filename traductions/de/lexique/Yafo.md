@@ -24,6 +24,14 @@ In der *Bəřīth Ḥădāshāh* stirbt dort eine Jüngerin, *Tabita* — auf Gr
 
 Das Korpus stellt also ==zwei Gesandte an denselben Hafen==. Der eine steigt dorthin hinab, um einer Stadt der **gōyim** zu entfliehen; der andere bekommt dort den Befehl, bei einem von ihnen einzutreten. Und die *bəsōřāh* von [[Mattityahu|Mattithyāhū]] nennt [[Kefaʾ|Kéfāʾ]] „*Sohn von [[Yonah|Yōnāh]]*“ (*Matthäus* 16:17); in *Johannes* 1:42 gehen die Ausgaben auseinander, zwischen „Sohn von [[Yonah|Yōnāh]]“ und „Sohn von [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]“. Der Text weist auf die Übereinstimmung nicht hin; er lässt sie einfach stehen.
 
+## Auf Griechisch
+
+*i-OP-pä* — betont wird *OP*.
+
+Die *Apostelgeschichte* schreibt (*Ioppē* / Ἰόππη). Aus dem *y* von *Yāfō* ist ein *i* geworden, aus dem *f* ein doppeltes *p*. Auch die Vokale sind andere. Mit der Endung *-ē* lässt sich der Name deklinieren: *Ioppēn*, *Ioppēs*.
+
+Das deutsche „Joppe“ kommt von dieser Form.
+
 ## Siehe auch
 
 Der dorthin hinabsteigt, um zu fliehen: [[Yōnāh]], nach [[Tařshīsh]]. Der dorthin geschickt wird: [[Kéfāʾ]]. Woher das Holz kommt: [[Levanon|Ləvānōn]].
@@ -42,3 +50,4 @@ Yafoʾ
 ## Source
 
 3305 · יָפוֹ
+G2445 · Ἰόππη

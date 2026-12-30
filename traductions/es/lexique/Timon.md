@@ -23,6 +23,6 @@ Timōn es el quinto de los siete hombres encargados de alimentar a las viudas de
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5096 · Τίμων
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Τίμων.

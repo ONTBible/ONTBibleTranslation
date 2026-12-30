@@ -19,6 +19,14 @@ La lista de *Lucas* da los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y 
 
 Otras ediciones del texto griego llevan aquí un nombre un poco diferente, *Iōsē*. Su padre es [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]], su hijo [[ʿEr-fils-de-Yeshuaʿ|ʿÉř]]. No se cuenta nada de él.
 
+## En griego
+
+*i-e-SUS* — el acento va en *SUS*.
+
+En la lista de *Lucas* se lee (*Iēsou* / Ἰησοῦ), «de Yéshūaʿ» (3:29): la *s* final no aparece. La *ʿ* que cierra el nombre hebreo también ha desaparecido, por falta de letra griega.
+
+Es la misma forma que el Nuevo Testamento usa para [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de [[Natsrat|Nātsəřath]].
+
 ## Ver también
 
 Su casa: [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]], su padre.
@@ -47,5 +55,6 @@ Otras ocho personas lo llevan.
 ## Source
 
 — · יֵשׁוּעַ
+G2424 · Ἰησοῦς
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰησοῦς. El hebreo dado aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

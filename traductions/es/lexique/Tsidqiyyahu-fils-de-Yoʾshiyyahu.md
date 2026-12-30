@@ -36,7 +36,7 @@ Luego manda a buscarlo a la casa de la cisterna donde lo han echado, y lo interr
 
 Cuando los *sāřīm* reclaman la muerte del **nāvīʾ**, responde: «*Ahí lo tienen, en sus manos, porque el rey no puede nada contra ustedes*» (38:5). Bajan a [[Yirmeyahu|Yiřməyāhū]] a una cisterna sin agua, y se hunde en el barro.
 
-La última vez lo hace venir a la tercera entrada de la casa de **YHWH**, y le jura ==en el **séthèř**== que no lo entregará. [[Yirmeyahu|Yiřməyāhū]] le dice: sal hacia los jefes del rey de [[Bavel|Bāvèl]], y vivirás, y la ciudad no será quemada. El rey responde con una frase que el texto le deja entera: «*Tengo miedo de los [[Yehudah|Yəhūdīm]] que se han pasado a los [[Kasdim|Kasdīm]]: no sea que me entreguen en sus manos*» (38:17-19). Y concluye: «*Que nadie sepa nada de estas palabras*» (38:24).
+La última vez lo hace venir a la tercera entrada de la casa de **YHWH**, y le jura ==en el **séthèř**== que no lo entregará. [[Yirmeyahu|Yiřməyāhū]] le dice: sal hacia los jefes del rey de [[Bavel|Bāvèl]], y vivirás, y la ciudad no será quemada. El rey responde con una frase que el texto le deja entera: «*Tengo miedo de los [[Ioudaioi|Yəhūdīm]] que se han pasado a los [[Kasdim|Kasdīm]]: no sea que me entreguen en sus manos*» (38:17-19). Y concluye: «*Que nadie sepa nada de estas palabras*» (38:24).
 
 *2 Crónicas* dice lo mismo de un trazo: ==no se doblegó ante [[Yirmeyahu|Yiřməyāhū]] el **nāvīʾ**== (*2 Crónicas* 36:12).
 

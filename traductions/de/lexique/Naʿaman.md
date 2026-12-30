@@ -31,6 +31,14 @@ Er kehrt um und stellt sich vor den **nāvīʾ**: „Jetzt weiß ich, dass es au
 
 In den *Bəsōřōth* nennt ihn [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in [[Natsrat|Nātsəřath]]: Zur Zeit von [[ʾElishaʿ|ʾĔlīshāʿ]] hatten viele Menschen in [[Yisraʾel|Yisřāʾél]] die *tsāřaʿath*, ==und keiner wurde **tāhōř** gemacht außer Naʿămān, dem Aramäer== (*Lukas* 4:27).
 
+## Auf Griechisch
+
+*nai-MAN* — betont wird *MAN*.
+
+*Lukas* nennt ihn (*Naiman* / Ναιμάν), „*Naiman* der Syrer“. Das Griechische hat keinen Buchstaben für das *ʿ*, den gepressten Laut in der Mitte des Namens. Er ist weggefallen, und wo das Hebräische zwei *a* um ihn herum hören lässt, schreibt das Griechische *ai*.
+
+Der Rest ist da, ohne angehängte Endung.
+
 ## Siehe auch
 
 Der, der ihn zum Fluss schickt: [[ʾĔlīshāʿ]]. Der, der hinter seinem Wagen herläuft und an dem seine *tsāřaʿath* haften bleibt: [[Géḥăzī]]. Das Land: [[ʾĂřām]], und dessen Hauptstadt [[Dammeseq|Dammèsèq]].
@@ -52,5 +60,6 @@ Drei weitere Personen tragen ihn.
 ## Source
 
 — · נַעֲמָן
+G3497 · Ναιμάν
 
 Mehrere Personen tragen diesen Namen; die Nummer 5283 gehört ihnen allen.

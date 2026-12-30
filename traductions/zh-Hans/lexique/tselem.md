@@ -71,3 +71,6 @@
 ## Source
 
 6754 · צֶלֶם
+
+Nature : mot
+Thème : taille et qualité

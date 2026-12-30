@@ -43,6 +43,14 @@ Zählen wir im Griechischen. In den vier *Bəsōřōth* kommt der Name etwa fün
 
 Dieses griechische Wort übersetzt *māshīaḥ* (מָשִׁיחַ): ==der Gesalbte==, der, über dessen Kopf man das Öl gegossen hat. *Johannes* 1:41 geht den Weg selbst: „*Gefunden haben wir den* Messias“ — das aramäische *məshīḥāʾ*, kaum griechisch verkleidet —, was übersetzt, so erklärt der Text, *Khristos* heißt. Der Titel hat denselben Weg genommen wie der Name, und er ist im Deutschen genauso unkenntlich angekommen.
 
+## Auf Griechisch
+
+*i-ä-SSUSS* — betont wird *SSUSS*.
+
+Sein griechischer Name ist (*Iēsous* / Ἰησοῦς). Das Griechische hat den Laut *sh* nicht: Es schreibt *s*. Auch für das *ʿ* am Ende hat es keinen Buchstaben.
+
+Das letzte *s* steht nicht im Hebräischen. Es ist eine Endung, und sie verändert sich: *Iēsous*, wenn er handelt, *Iēsoun*, wenn davon die Rede ist, ihm diesen Namen zu geben (*Matthäus* 1:21), *Iēsou* für „von Yéshūaʿ“.
+
 ## Siehe auch
 
 Derselbe **shém**, von anderen getragen: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ, Sohn von Nūn]], die lange Form und der Erste, der ihn trug; [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, Sohn von Yəhōtsādāq]], der **kohén gādōl** der Rückkehr, den der hebräische Text mit beiden Formen nennt.
@@ -65,5 +73,6 @@ Yéshūaʿ de Nātsəřath
 ## Source
 
 — · יֵשׁוּעַ
+G2424 · Ἰησοῦς
 
 Dieser Mann steht in keinem hebräischen Vers; er ist uns nur aus dem Griechischen bekannt, Ἰησοῦς. Der Name selbst steht sehr wohl im hebräischen Text, unter der Nummer 3442: neunundzwanzigmal, davon zehnmal für den **kohén gādōl** der Rückkehr, dem diese Nummer gehört. Die lange Form, יְהוֹשֻׁעַ, hat die Nummer 3091; sie gehört dem Sohn von Nūn.

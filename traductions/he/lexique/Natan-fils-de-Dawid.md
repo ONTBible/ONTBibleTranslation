@@ -23,6 +23,14 @@
 
 הבשורה של *לוקס* מביאה את רשימת אבותיו של [[Yeshuaʿ-de-Natsrat|ישוע]]. היא עולה עד [[Dawid|דוד]] דרך נתן (*לוקס* 3:31). הרשימה של *מתי* עוברת דרך [[Shelomoh|שלמה]] (*מתי* 1:6).
 
+## ביוונית
+
+הוגים *na-THAM*, וההטעמה על *THAM*.
+
+אצל *לוקס* הוא נקרא (*Natham* / Ναθάμ). הכול נמצא שם, חוץ מן האות האחרונה: ה־ן של העברית נעשתה *m*.
+
+השם אינו מקבל סיומת יוונית, ורק תווית היידוע *tou*, "של", קושרת אותו לאביו. "הוא נתן", פירושו של השם העברי, כבר אינו נשמע.
+
 ## ראו גם
 
 ההורים: האב [[Dawid|דוד]] והאם [[Bat-Shevaʿ|בת־שבע]].
@@ -47,9 +55,11 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך נָתָן.
 - [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 5416.
 - [אתר STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), בית טינדייל, קיימברידג'. הרשימה הזאת מפרידה בין אנשים שנושאים אותו שם.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): השם מופיע שם פעם אחת.
 
 ## Source
 
 — · נָתָן
+G3481 · Ναθάμ
 
 כמה אנשים נושאים את השם הזה; המספר 5416 משותף לכולם.

@@ -35,6 +35,14 @@ El libro de *Rut* termina con esta lista. Comienza por Pèřèts y cuenta diez n
 
 *Mateo* 1:3 y *Lucas* 3:33 ponen también a Pèřèts entre los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
+## En griego
+
+*fa-RES* — el acento va en *RES*.
+
+*Mateo* y *Lucas* lo llaman (*Fares* / Φαρές). La *p* se ha vuelto *f*. El griego no tiene letra para el sonido *ts*: pone una simple *s*. La primera *è* se ha vuelto *a*.
+
+Esa *s* final es, pues, una letra del nombre, y no una terminación añadida. La «brecha» de su nacimiento, en cambio, ya no se oye.
+
 ## Ver también
 
 Sus padres: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], su padre, y [[Tamar-belle-fille-de-Yehudah|Tāmāř]], su madre.
@@ -48,7 +56,9 @@ Sus hijos: [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] y [[Ḥamul|Ḥāmūl]].
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí dieciséis veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada פֶּרֶץ.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 6557.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 3 veces.
 
 ## Source
 
 6557 · פֶּרֶץ
+G5329 · Φαρές

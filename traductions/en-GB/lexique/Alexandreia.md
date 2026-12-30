@@ -12,7 +12,7 @@
 
 ## The town
 
-It is the great port of [[Mitsrayim|Mitsřayim]]. A causeway joins the coast to an island and makes two harbours. On the island stands a tower of white stone more than 100 metres high, the Pharos. In the time of [[Shaʾul-de-Tarsos|Shāʾūl]], only [[Rome|Rōmē]] is larger. Many [[Yehudah|Yəhūdīm]] live there, in their own quarter, with their synagogues.
+It is the great port of [[Mitsrayim|Mitsřayim]]. A causeway joins the coast to an island and makes two harbours. On the island stands a tower of white stone more than 100 metres high, the Pharos. In the time of [[Shaʾul-de-Tarsos|Shāʾūl]], only [[Rome|Rōmē]] is larger. Many [[Ioudaioi|Yəhūdīm]] live there, in their own quarter, with their synagogues.
 
 ==This is where the Hebrew Bible was translated into Greek==, starting in the third century BCE. That translation is called the Septuagint. [[Shaʾul-de-Tarsos|Shāʾūl]] often quotes it in his letters.
 
@@ -33,9 +33,9 @@ Its man: [[Apollos|Apollōs]]. Its country: [[Mitsrayim|Mitsřayim]]. Another ci
 ## How we know this
 
 - ==The Greek text==, in the [SBLGNT](https://sblgnt.com/) edition, 2010. The name of the city is not in it; “Alexandrian” or “from Alexandreia” is there four times, always in *Acts*.
-- [“Alexandria”, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/alexandria.html), 1939: the founding, the causeway, the tower, the quarter of the [[Yehudah|Yəhūdīm]], and the Greek translation.
+- [“Alexandria”, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/alexandria.html), 1939: the founding, the causeway, the tower, the quarter of the [[Ioudaioi|Yəhūdīm]], and the Greek translation.
 - [“Antioch, in Syria”, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/antioch-in-syria.html), 1939: the three largest cities of the empire, Rōmē, Alexandreia, Antiokheia.
 
 ## Source
 
-— · Ἀλεξάνδρεια
+G221 · Ἀλεξανδρεύς

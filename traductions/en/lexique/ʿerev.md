@@ -55,3 +55,6 @@ The Passover lamb is slaughtered *bén hā-ʿařbāyim*, “*between the two eve
 ## Source
 
 6153 · עֶרֶב
+
+Nature : mot
+Thème : temps et nombres

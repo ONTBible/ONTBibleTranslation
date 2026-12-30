@@ -51,3 +51,7 @@ Qumrânの写しには、紀元前1世紀のものがあります。紀元3世�
 ## Source
 
 1400 · גֻּבְרַיָּא
+
+Langue : araméen
+Nature : mot
+Thème : Temple et offrande

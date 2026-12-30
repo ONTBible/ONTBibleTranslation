@@ -34,6 +34,14 @@
 
 过了很久，**mèlèkh**（麦列赫）死了。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的子孙却仍然是奴隶，他们哀叫（*出埃及记* 2:23）。
 
+## 在希腊文里
+
+*fa-ra-O*——重音在 *O*。
+
+新约写作（*Faraō* / Φαραώ）。*p* 变成了 *f*；*ʿ* 在希腊文里没有字母，让位给了一个 *a*。
+
+这个词的词尾不变：“*Faraō* 的女儿”，末尾什么也不用改（*使徒行传* 7:21）。这位王真正的名字，在这里也没有给出来。
+
 ## 同名的人
 
 另有八个人也叫这个名字。
@@ -53,9 +61,11 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 פַּרְעֹה 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 6547。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 叫这个名字的不止一个人；编号 6547 是他们共用的。

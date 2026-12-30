@@ -39,6 +39,14 @@ Dann wiederholt das Lied den Vorwurf ==und ändert dabei einen einzigen Buchstab
 
 Und *Deuteronomium* 33:6 sagt zu ihm nur: „*Řəʾūvén soll leben und nicht sterben*“.
 
+## Auf Griechisch
+
+*ru-BÄN* — betont wird *BÄN*.
+
+Die *Offenbarung* schreibt (*Roubēn* / Ῥουβήν). Der Anfang ist zusammengerückt: Das Hebräische lässt zwei Silben hören, *řə*, dann *ʾū*, und das Griechische hat nur noch eine, *rou*, gesprochen „ru“. Das *v* wird mit dem Buchstaben *b* geschrieben.
+
+Im Hebräischen hört man in diesem Namen einen Satz: „seht, ein Sohn!“ Im Griechischen hört man ihn nicht mehr.
+
 ## Siehe auch
 
 Der Mann, dessen Namen der Stamm trägt: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]].
@@ -52,9 +60,11 @@ Das Wort seiner Geburt: **ʿŏnī**, die Last, unter der man sich krümmt und di
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort zweiundsiebzigmal: der Mann etwa zwanzigmal, der Stamm etwa fünfzigmal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort רְאוּבֵן: „seht, ein Sohn“. [Die *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/reuben) weist darauf hin, dass die Erklärung in *Genesis* 29:32 ein Spiel mit den Lauten ist und nicht die bewiesene Herkunft des Namens.
 - [Die Stele von Mésha](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/), König von Mōʾāv, IX. Jahrhundert vor unserer Zeitrechnung: die Städte, die er gebaut haben will, und die Leute von Gad.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 7205 · רְאוּבֵן
+G4502 · Ῥουβήν
 
 Diese Nummer gilt auch für den Mann, etwa zwanzigmal; der hebräische Text nennt dort öfter den Stamm, etwa fünfzigmal.

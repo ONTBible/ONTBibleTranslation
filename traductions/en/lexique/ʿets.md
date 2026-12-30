@@ -57,3 +57,6 @@ This last verse adds a curious sentence, which can be read as a question: is the
 ## Source
 
 6086 · עֵץ
+
+Nature : mot
+Thème : bêtes et plantes

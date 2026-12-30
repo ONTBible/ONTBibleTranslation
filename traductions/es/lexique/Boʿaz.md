@@ -42,6 +42,14 @@ El libro se cierra con una lista de padres e hijos. De Boʿaz y de [[Rut|Řūth]
 
 El mismo **shém** se lee en una de las dos columnas que [[Shelomoh|Shəlomoh]] levanta ante el vestíbulo de la casa de **YHWH**: *Yākhīn* a la derecha, ==*Boʿaz* a la izquierda== (*1 Reyes* 7:21). Es la misma palabra, letra por letra. La Septuaginta de *Crónicas* la traduce por «*Fuerza*» (*2 Crónicas* 3:17). Por qué la columna se llama así, el texto no lo dice. ==No la relaciona con el hombre==, y la ONT no lo hace en su lugar.
 
+## En griego
+
+*BO-es* — el acento va en *BO*.
+
+*BO-os* — el acento va en *BO*.
+
+El nombre se escribe de dos maneras: (*Boes* / Βόες) en *Mateo* 1:5, (*Boos* / Βόος) en *Lucas* 3:32. La *ʿ* de (*Boʿaz* / בֹּעַז) ha caído, porque el griego no tiene ese sonido. La *z* se ha vuelto *s*. En cuanto a la *a*, es *e* en uno y *o* en el otro: solo esa vocal los separa.
+
 ## Ver también
 
 Su casa: [[Rut|Řūth]], su **ʾishshāh**, [[ʿŌvéd]], su hijo, [[Yishai|Yishay]] y [[Dāwid]] después de él. Su madre según *Mattithyāhū*: [[Řāḥāv]].
@@ -53,7 +61,10 @@ La que lo puso en movimiento: [[Naʿomi|Noʿŏmī]].
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí veinticuatro veces: veinte en *Rut*, dos para el hombre en *1 Crónicas* 2, y dos para la columna.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בֹּעַז. Proponen «*rapidez*» para el hombre, con un signo de interrogación, y dicen que el sentido de la columna es oscuro.
 - [La Septuaginta, texto griego de la edición Brenton](https://ebible.org/grcbrent/2CH03.htm), *2 Crónicas* 3:17 — la columna de la izquierda se llama *Iskhus*, «*Fuerza*».
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 3 veces.
 
 ## Source
 
 1162 · בֹּעַז
+G1003 · Βόες
+G1003 · Βόος

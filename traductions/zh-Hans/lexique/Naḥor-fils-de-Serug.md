@@ -21,6 +21,14 @@
 
 在故事里，他没有做别的事：他出生，生儿育女，活着。但他的名字没有随他一起结束。[[Tèřaḥ]]（帖喇合）把这个名字给了自己三个儿子中的一个，[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔），就是 [[ʾAvřām]]（阿弗喇¯姆）的兄弟（*创世记* 11:26）。==孩子用了祖父的名字。==
 
+## 在希腊文里
+
+*na-KHOR*——重音在 *KHOR*。
+
+在 *路加福音* 的名单里，他叫（*Nakhōr* / Ναχώρ）。希腊文没有 *ḥ* 这个音。在这里，它没有让这个音丢掉，而是写了 *kh* 来代替。
+
+到了 [[Naḥshon|Naḥshōn]]（纳合硕¯恩），希腊文的做法就不一样了，写成 *Naassōn*：在那里，*ḥ* 不见了。
+
 ## 另见
 
 他这一支：父亲 [[Serug|Səřūg]]（瑟噜¯格），儿子 [[Tèřaḥ]]（帖喇合），然后是 [[ʾAvřām]]（阿弗喇¯姆）。和他同名的孙子：[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔）。
@@ -36,9 +44,11 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现十八次，两个人都算在内。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 נחר 和 נָחוֹר 条：马的鼻息，以及它和这个名字之间不清楚的联系。
 - [“Nahor”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahor)：两个同名的人，*创世记* 31 的起誓，以及 *Naḫur* 城。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · נָחוֹר
+G3493 · Ναχώρ
 
 词典给这个名字只编了一个号，5152，而 *创世记* 里有两个人叫这个名字。两个词条都没有标上它，因为它指这一个，也同样指那一个。

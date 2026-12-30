@@ -41,6 +41,14 @@
 
 ==最初に倒れた町の物語は、癒やされた泉で終わります。==
 
+## ギリシア語で
+
+*i-e-ri-KHO* — *KHO*を強く発音します。
+
+新約聖書は(*Ierikhō* / Ἰεριχώ)と書きます。*Yəřīḥō*（イェ˘リーʿホー）の*y*は*i*になりました。ギリシア語には*ḥ*の音がなく、その場所に自分の*kh*の音を置きました。
+
+この名には語尾がつかず、形はけっして変わりません。英語の「Jericho」やフランス語の「Jéricho」の「ch」には、この*kh*の跡が残っています。
+
 ## あわせて読む
 
 そこへ行くために渡る[[Yařdén]]（ヤㇽデーン）。次の町[[ʿAi|ʿĀy]]（ʿアーィ）。この町を取る[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）。去って行く日にここを通る[[ʾÉliyyāhū]]（エーリ゚ッヤーフー）。
@@ -51,7 +59,9 @@
 - [「Jericho」、*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jericho)、1911年、第15巻。挙げられている二つの意味、「香り高い」と「月の町」について。
 - [ヨセフス『*ユダヤ戦記*』](https://www.gutenberg.org/ebooks/2850)、William Whiston訳、第4巻第8章3節。泉、なつめやし、香油について。
 - [PBS NewsHour, 「UNESCO adds ruins near ancient Jericho to list of World Heritage Sites」](https://www.pbs.org/newshour/world/unesco-adds-ruins-near-ancient-jericho-to-list-of-world-heritage-sites-in-palestine)、2023年。テル・エッ・スルタンの古さについて。紀元前九千年紀の跡です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は7回出てきます。
 
 ## Source
 
 3405 · יְרִיחוֹ
+G2410 · Ἰεριχώ

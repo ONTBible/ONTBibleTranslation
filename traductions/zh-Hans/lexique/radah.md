@@ -60,3 +60,6 @@
 ## Source
 
 7287 a · רָדָה
+
+Nature : verbe
+Thème : royauté et guerre

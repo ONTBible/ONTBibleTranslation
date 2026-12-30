@@ -33,6 +33,14 @@
 
 ==היה לה הכול, והיא לא הושיטה דבר.==
 
+## ביוונית
+
+הוגים *SO-do-ma*, וההטעמה על *SO*.
+
+הברית החדשה קוראת לה (*Sodoma* / Σόδομα). העיצורים של העברית נמצאים כולם: *s*, *d* וגם *m*. התנועה הראשונה, שבעברית היא קצרה מאוד, נעשתה *o* של ממש.
+
+היוונית הוסיפה *a* בסוף, והיא נוהגת בשם של העיר האחת הזאת כמו בשם ברבים: *Sodomōn* פירושו "של סדום", ו־*Sodomois* פירושו "לסדום".
+
 ## ראו גם
 
 ערי הכיכר: [[ʿAmorah|עמרה]], [[ʾAdmah|אדמה]], [[Tsevoyim|צביים]] ו־[[Belaʿ|בלע]].
@@ -45,7 +53,9 @@
 - האנציקלופדיה [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sodom_and_Gomorrah), 1911, כרך 25, עמודים 342 ו־343, בערך "Sodom and Gomorrah": המקום הלא ידוע, ומה שווה השם Jebel Usdum.
 - האנציקלופדיה [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sodom), הוצאת Zondervan, בערך "Sodom": פירוש השם אינו ודאי.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך סְדֹם: המקום הסביר בדרום ים המלח, ורשימת הפסוקים.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 9.
 
 ## Source
 
 5467 · סְדֹם
+G4670 · Σόδομα

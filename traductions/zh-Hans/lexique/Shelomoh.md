@@ -52,6 +52,16 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）指着田野里的百合花说：==Shəlomoh（舍罗摩°）在他全部的荣华里，穿的也比不上其中的一朵==（*马太福音* 6:29）。他又提起南方的 **malkāh**（玛勒卡¯°），她从地的尽头来，要听 Shəlomoh（舍罗摩°）的 **ḥokhmāh**（豁赫玛¯°）：==看哪，这里有比 Shəlomoh（舍罗摩°）更大的==（*马太福音* 12:42）。
 
+## 在希腊文里
+
+*so-lo-MON*——重音在 *MON*。
+
+*so-lo-MON*——重音在 *MON*。
+
+希腊文写作（*Solomōn* / Σολομών）。希腊文没有 *sh*，就换成了 *s*；末尾又多了一个 *n*。
+
+这个名字会变格，而且有两种变法：“Shəlomoh（舍罗摩°）的”，在福音书里是 *Solomōnos*，在 *使徒行传* 里是 *Solomōntos*（3:11；5:12）。在希伯来文里，从这个名字听得出 **shālōm**（沙¯罗¯姆）。希腊文一点也没有留下。
+
 ## 另见
 
 家人：父亲 [[Dāwid]]（达¯威德），母亲 [[Bat-Shevaʿ|Bath-Shèvaʿ]]（巴思-榭瓦鄂），想要作王的兄弟 [[ʾĂdoniyyāh]]（阿˘多尼伊雅¯°）。
@@ -65,7 +75,10 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现 293 次，其中 158 次在 *列王纪上*，85 次在 *历代志下*。*Yədīdəyāh*（耶迪¯得雅¯°）只出现一次。
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/solomon)，第 2 版，2007 年，“Solomon”条：这个孩子的两个名字，写作“她叫”的那些译本，以及用同样方式构成的腓尼基名字。
 - [“Solomon”，*Abarim Publications*](https://abarim-publications.com/Meaning/Solomon.html)，关于从 *shillém*（席勒莱姆）出发的读法；这是一种提法，不是定论。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 12 次。
 
 ## Source
 
 8010 · שְׁלֹמֹה
+G4672 · Σολομών
+G4672 · Σολομῶν

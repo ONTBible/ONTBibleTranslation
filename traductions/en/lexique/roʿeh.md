@@ -78,4 +78,7 @@ roʿim · roʿeh tsoʾn · Roʿeh
 
 7462 b · רָעָה
 
+Nature : mot
+Thème : métiers et commerce
+
 The shepherd has no number of his own. The dictionaries place him under the verb *řāʿāh*, “to pasture”, of which he is a form. Under this number, ==91 uses== mean the shepherd, and 65 the verb.

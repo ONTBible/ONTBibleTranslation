@@ -29,6 +29,6 @@ Der Sohn: [[ʾElihud|ʾĔlīhūd]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G885 · Ἀχίμ
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀχείμ.

@@ -35,6 +35,14 @@ El propio [[ʾĔlīshāʿ]] solo le habla al rey de [[Yisraʾel|Yisřāʾél]] =
 
 *Joel* 4:2 y 4:12 (3:2 y 3:12) nombran ==el valle de Yəhōshāfāt==, donde **YHWH** reunirá a todos los **gōyim**: «==ahí me sentaré para juzgar==». El texto juega con el verbo del nombre. Dos explicaciones se sostienen. El valle puede llevar el nombre del rey, a causa de la victoria de *2 Crónicas* 20. O bien el nombre es un signo, ==el valle donde **YHWH** juzga==, elegido por lo que debe ocurrir allí. *Joel* no habla del rey, y no dice dónde está ese valle.
 
+## En griego
+
+*i-o-sa-FAT* — el acento va en *FAT*.
+
+*Mateo* escribe (*Iōsafat* / Ἰωσαφάτ). El principio, *Yəhō-*, se ha encogido en *Iō-*: el griego no escribe *h* en medio de una palabra. La *sh* se ha vuelto una *s*. No hay terminación griega.
+
+*Yəhō-* llevaba el nombre de **YHWH**. En griego ya no se oye.
+
 ## Ver también
 
 Su casa: [[ʾĀsāʾ]], su padre; [[Yoram-fils-de-Yehoshafat|Yōřām]], su hijo; [[ʿAtalyah|ʿĂthalyāh]], su nuera; [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], su nieto. Su aliado: [[ʾAḥʾāv]]. Los que le hablan de parte de **YHWH**: [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], [[Yaḥăzīʾél]], [[ʾĔlīshāʿ]].
@@ -51,9 +59,11 @@ Otras tres personas lo llevan.
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí ochenta y cuatro veces, cuarenta y una de ellas en *2 Crónicas* y veinticinco en *1 Reyes*.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יְהוֹשָׁפָט: «**YHWH** ha juzgado», la lista de los que llevan el nombre, y el valle, que consideran «un nombre simbólico».
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 — · יְהוֹשָׁפָט
+G2498 · Ἰωσαφάτ
 
 Varias personas llevan este nombre; el número 3092 es el de todas ellas.

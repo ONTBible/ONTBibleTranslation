@@ -60,3 +60,6 @@ The word first appears in the mouth of a man who is running for his life. [[Lot|
 ## Source
 
 2617 a · חֶסֶד
+
+Nature : mot
+Thème : pensée et désir

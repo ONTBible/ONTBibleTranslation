@@ -42,6 +42,14 @@ Zu [[Zerubbavel|Zəřubbāvèl]] sagt er das Gegenteil: „*Ich werde dich nehme
 
 *Matthäus* 1:12 nennt die drei Männer nacheinander, den König, Shəʾaltīʾél und [[Zerubbavel|Zəřubbāvèl]], unter den Vorfahren von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
+## Auf Griechisch
+
+*ssa-la-thi-ÄL* — betont wird *ÄL*.
+
+Das Griechische schreibt (*Salathiēl* / Σαλαθιήλ). Das *sh* ist zu einem *s* geworden. Die beiden *ʾ*, bei denen die Stimme kurz anhält, werden nicht mehr geschrieben. Zwischen das *l* und das *t*, die im Hebräischen direkt aufeinander folgen, hat das Griechische ein *a* gesetzt, und das *t* ist zu *th* geworden.
+
+Das Ende *-ēl* ist **ʾÉl**. Aber das „ich habe ihn erbeten“, das im Hebräischen davor steht, hört man nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Yehoyakhin|Yəhōyākhīn]], der Vater.
@@ -54,7 +62,9 @@ Die Kinder: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]],
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort zehnmal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort שְׁאַלְתִּיאֵל.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 3-mal.
 
 ## Source
 
 7597 · שְׁאַלְתִּיאֵל
+G4528 · Σαλαθιήλ

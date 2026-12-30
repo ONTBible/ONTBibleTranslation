@@ -36,6 +36,6 @@ Die Nachbarn: [[Dammeseq|Dammèsèq]] und der [[Bashan|Bāshān]].
 
 ## Source
 
-— · Τραχωνῖτις
+G5139 · Τραχωνῖτις
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt.

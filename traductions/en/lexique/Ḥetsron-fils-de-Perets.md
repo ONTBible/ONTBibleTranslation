@@ -41,6 +41,14 @@ So the child would have been born when his father was no longer there. [[Teqoaʿ
 
 *1 Chronicles* 2 then follows the children of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], his firstborn. Almost the whole list of the tribe, in this chapter, descends from Ḥètsřōn.
 
+## In Greek
+
+*hays-ROHM* — the stress is on *ROHM*.
+
+*Matthew* 1:3 and *Luke* 3:33 write (*Hesrōm* / Ἑσρώμ). Greek has neither the *ḥ* nor the *ts*: the first becomes a breath, *h*, the second an *s*. At the end, the *n* of the Hebrew has become an *m*. No ending is added.
+
+In it you no longer recognize *ḥātséř*, the enclosed courtyard.
+
 ## See also
 
 House: [[Perets-fils-de-Yehudah|Pèřèts]], the father.
@@ -63,9 +71,11 @@ One other person bears it.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under חֶצְרוֹן.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 2696.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 3 times.
 
 ## Source
 
 — · חֶצְרוֹן
+G2074 · Ἑσρώμ
 
 Several people bear this name; the number 2696 belongs to all of them.

@@ -24,6 +24,16 @@ Léwī da entonces una gran comida en su casa. Muchos recaudadores de impuestos 
 
 Uno de los Doce es también «*hijo de [[Ḥalfay|Ḥalfay]]*»: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] (*Marcos* 3:18). ¿Eran hermanos? No se sabe.
 
+## En griego
+
+*leu-I* — el acento va en *I*.
+
+*leu-IS* — el acento va en *IS*.
+
+Para él, el griego declina el nombre, es decir, le cambia el final. *Lucas* 5:29 escribe (*Leuis* / Λευίς) cuando es él quien actúa: da una comida. *Marcos* 2:14 y *Lucas* 5:27 escriben *Leuin* (Λευίν) cuando lo ven en el puesto de peaje. La *-s* y la *-n* son finales griegos.
+
+El [[Lewi-fils-de-Yaʿaqov|hijo de Yaʿăqov]], en cambio, conserva un nombre sin final añadido: (*Leui* / Λευί).
+
 ## Ver también
 
 Su casa: [[Ḥalfay|Ḥalfay]], su padre.
@@ -45,5 +55,7 @@ Otras tres personas lo llevan.
 ## Source
 
 — · לֵוִי
+G3017 · Λευί
+G3018 · Λευίς
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Λευί. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

@@ -33,6 +33,12 @@
 
 書物は、Kūsh（クーㇱ）を、もう望みのない敵のようには語りません。「*Kūsh（クーㇱ）は急いで**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）のほうへ手を伸ばす*」（*詩編* 68:32 (68:31)）。そして*アモス書*は、Kūsh（クーㇱ）を引き合いに出して、自分の民の思い上がりをくじきます。「*あなたたちはわたしにとって、Kūshiyyīmの子らと同じではないか、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の子らよ*」（*アモス書* 9:7）。
 
+## ギリシア語で
+
+*ai-THI-ops* — *THI*を強く発音します。
+
+ここでは、ギリシア語は(*Kūsh* / כּוּשׁ)（クーㇱ）の音を写していません。この国の人々を指す、ギリシア語独自の言葉を使います。(*Aithiops* / Αἰθίοψ)（アイス゚ィオㇷ゚ㇲ′）です。日本語の「エチオピア」も、もとをたどればこの言葉です。二つの用例は、どちらも*使徒言行録* 8:27にあります。この国の一人の男、それから、その女王の民です。ギリシア語の言葉からは、Kūsh（クーㇱ）という名は少しも見えてきません。
+
 ## あわせて読む
 
 家：父[[Ḥām]]（ʿハーㇺ）、兄弟[[Mitsřayim]]（ミツライィㇺ）と[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）。
@@ -51,6 +57,7 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、כּוּשׁの項：Syèneより南のナイル川の谷で、ギリシア人がエチオピアと呼ぶところ。*創世記* 10:8については、カッシート人（*Kaššu*）という仮説も挙げています。
 - [Timothy Kendall, *Jebel Barkal and Ancient Napata: An Historical Overview*](https://sites.lsa.umich.edu/jbap/wp-content/uploads/sites/934/2021/08/1-Jebel-Barkal-and-Ancient-Napata.pdf)：スーダンのKush王国、Taharqa王、Nuriにあるそのピラミッドについて。
 - [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, II](https://archive.org/details/LuckenbillAncientRecordsAssyria02)、1927年：アッシリアの王たちが、Taharqaを「エジプトとKushの王」と呼んでいます。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Formes
 
@@ -59,3 +66,4 @@ Kūsh
 ## Source
 
 3568 a · כּוּשׁ
+G128 · Αἰθίοψ

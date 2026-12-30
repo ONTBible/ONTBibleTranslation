@@ -46,3 +46,6 @@ meʾah · meʾot · meʾat · maʾtayim
 ## Source
 
 3967 · מֵאָה
+
+Nature : mot
+Thème : temps et nombres

@@ -51,6 +51,14 @@
 
 *エゼキエル書* 14:14は、**tsədāqāh**（ツェ˘ダーʿカー）で知られたほかの二人とともに、彼の名を挙げます。そして*イザヤ書* 54:9では、**YHWH**が自分の誓いを思い出させます。「*Noaḥ（ノァʿㇵ）の水*」が、もう**ʾèřèts**（エレツ）を越えることはないと誓った、と。
 
+## ギリシア語で
+
+*NO-e* — *NO*を強く発音します。
+
+新約聖書では、(*Nōe* / Νῶε)と呼ばれています。ギリシア語には*ḥ*の音がありません。この音は落ちて、名は母音*e*で終わります。ヘブライ語では、*ḥ*の前に小さな*a*が聞こえるところです。
+
+この名の形は、文の中でも変わりません。箱舟に入るのも*Nōe*、「*Nōe*の日々」と言うときも、同じ*Nōe*です。フランス語の「Noé」は、ここから来ています。
+
 ## あわせて読む
 
 家：父[[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]]（レ゚メッㇸ）、息子[[Shem-fils-de-Noaḥ|Shém]]（シェーㇺ）、[[Ḥām]]（ʿハーㇺ）、[[Yafet|Yèfèth]]（イェフェㇲ゚）。
@@ -65,7 +73,9 @@
 - [*Bereshit Rabbah*、25、2](https://www.sefaria.org/Bereshit_Rabbah.25.2)：「説明が名に合っていない」。
 - [七十人訳、Brenton版のギリシア語本文](https://ebible.org/grcbrent/GEN05.htm)、*創世記* 5:29。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、133ページから134ページ。名の由来が確かでないこと、ぶどう畑と結びつける説について。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は8回出てきます。
 
 ## Source
 
 5146 · נֹחַ
+G3575 · Νῶε

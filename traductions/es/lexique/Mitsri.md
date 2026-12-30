@@ -41,6 +41,14 @@ Después de la esclavitud, se esperaría una ley de venganza. *Deuteronomio* 23:
 
 «Egipcio» hace pensar en un pasaporte. La palabra hebrea solo dice ==de dónde se viene==. La ONT escribe, pues, Mitsřī, [[Mitsrayim|Mitsřīth]], [[Mitsrayim|Mitsřīm]]. Para una cosa, una lengua o un título, dice «de [[Mitsřayim]]».
 
+## En griego
+
+*ai-GÜP-ti-os* — el acento va en *GÜP*.
+
+El habitante se llama (*Aiguptios* / Αἰγύπτιος). No es la palabra hebrea transcrita: el griego parte de su propio nombre para el país, *Aiguptos* (Αἴγυπτος).
+
+Pero hace el mismo gesto que el hebreo. Uno añade *-ī* al nombre del país, el otro pone *-ios* al final del suyo. Nuestro «egipcio» sigue al griego.
+
 ## Ver también
 
 El país: [[Mitsřayim]]. La primera que lleva esta palabra: [[Hāgāř]].
@@ -52,6 +60,7 @@ El mismo procedimiento: [[Kenaʿani|Kənaʿănī]].
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El habitante se nombra allí treinta veces: diecinueve veces un hombre, cuatro veces una mujer, siete veces varios.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas מִצְרִי y מִצְרַיִם: todas las formas, y la discusión sobre el final en *-ayim*.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la palabra מִצְרִי: el nombre del país, y la *-ī* del origen.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 5 veces.
 
 ## Formes
 
@@ -60,3 +69,4 @@ Mitsri · Mitsrit · Mitsrim
 ## Source
 
 4713 · מִצְרִי
+G124 · Αἰγύπτιος

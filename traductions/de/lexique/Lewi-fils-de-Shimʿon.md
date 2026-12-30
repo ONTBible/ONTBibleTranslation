@@ -16,6 +16,12 @@ In der *Genesis* sind [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], Léwī, [[Yehudah
 
 Dieser Zweig der Familie von [[Dawid|Dāwid]] nahm also einen nach dem anderen die Namen der Stammväter wieder auf. Léwī, der letzte der vier, nennt seinen Sohn [[Mattat-pere-de-Ioreim|Mattāth]].
 
+## Auf Griechisch
+
+*léu-I* — betont wird *I*.
+
+*Lukas* 3:29 nennt ihn (*Leui* / Λευί), am Ende des Verses. Wo das Hebräische ein *w* hat, setzt das Griechische ein *u*. Es hängt nichts an den Namen an, und der Artikel *tou* (τοῦ), „von“, genügt, um ihn mit seinem Sohn zu verbinden. Wer Griechisch liest, hört darin das Verb „sich anschließen“ nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Shimʿon-fils-de-Yehudah|Shimʿōn]], der Vater.
@@ -38,5 +44,6 @@ Zwei weitere Personen tragen ihn.
 ## Source
 
 — · לֵוִי
+G3017 · Λευί
 
-Das Neue Testament ist griechisch und schreibt diesen Namen nur so: Λευΐ. Das Hebräische, das hier steht, ist der Name, der dahinter steht.
+Das Hebräische hier ist der Name, der dahintersteht.

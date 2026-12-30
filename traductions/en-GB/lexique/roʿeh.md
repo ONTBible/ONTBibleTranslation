@@ -4,7 +4,7 @@
 
 *řoh-ʿEH* — the stress is on *ʿEH*.
 
-- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the *r* most often heard in England, where the tongue touches nothing.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʿ*: the throat tightens in the same place as when you mist up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
@@ -49,9 +49,9 @@ One letter separates them, and two roots: the resemblance proves nothing. Isaiah
 
 ## The shepherd and the pastor
 
-“Shepherd” still smells of the flock: it is *sheep* and *herd*, put together. “Pastor” is the Latin word for the same man. You may say it every Sunday, or never: it is heard most in some of the Nonconformist Churches, and elsewhere people say vicar, priest or minister. In English the two words went separate ways. ==The shepherd stayed in the field, and the pastor went indoors.== In Hebrew they never parted. The man who loses sleep over the animals and the one who leads a people have one name.
+“Shepherd” still smells of the flock: it is *sheep* and *herd*, put together. “Pastor” is the Latin word for the same man. In English the two went separate ways. ==The shepherd stayed in the field, and the pastor went indoors.== In Hebrew they never parted. The man who loses sleep over the animals and the one who leads a people have one name.
 
-“Pastor” has kept the care, the closeness, the leading. What can get lost indoors is the watching. Someone who runs things, organises and comforts, without ever seeing where the path goes, is not a lesser **řoʿèh**. ==He is a manager.==
+“Pastor” has kept the care, the closeness, the leading. What can get lost indoors is the watching. Someone who runs things, organizes and comforts, without ever seeing where the path goes, is not a lesser **řoʿèh**. ==He is a manager.==
 
 ## His place among the five
 
@@ -69,7 +69,6 @@ The ONT counts five dimensions in the **nāvīʾ**: the **řoʿèh**, the **shā
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under רָעָה. It places the shepherd under the verb, along with the title given to leaders and to **ʾĔlohīm**.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume R, pages 303 to 310, under *rēʾû*, “shepherd”. It has the royal title, with Hammurabi's sentence, and the text about the shepherd who does not sleep.
 - *The American Heritage Dictionary of the English Language*, fifth edition, under [“shepherd”](https://www.ahdictionary.com/word/search.html?q=shepherd), from Old English words for *sheep* and *herdsman*, and under [“pastor”](https://www.ahdictionary.com/word/search.html?q=pastor), from the Latin for “shepherd”.
-- *Oxford Advanced Learner's Dictionary*, under [“pastor”](https://www.oxfordlearnersdictionaries.com/definition/english/pastor), used especially in some Nonconformist Churches, and under [“vicar”](https://www.oxfordlearnersdictionaries.com/definition/english/vicar), an Anglican priest in charge of a parish.
 
 ## Formes
 
@@ -78,5 +77,8 @@ roʿim · roʿeh tsoʾn · Roʿeh
 ## Source
 
 7462 b · רָעָה
+
+Nature : mot
+Thème : métiers et commerce
 
 The shepherd has no number of his own. The dictionaries place him under the verb *řāʿāh*, “to pasture”, of which he is a form. Under this number, ==91 uses== mean the shepherd, and 65 the verb.

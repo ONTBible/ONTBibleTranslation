@@ -26,6 +26,14 @@ Sie wird ==der Name des Reiches, das verschleppt==. Ihr König führt [[Yehudah|
 
 Die **nəvīʾīm** kündigen dann an, was gegen sie heraufzieht: [[Madai|Māday]] (Jesaja 13:17), dann [[ʾĂřāřāt]] und [[ʾAshkenaz|ʾAshkənaz]] (Jeremia 51:27). Und Jeremia greift das alte Bild vom Turm wieder auf: „*Selbst wenn Bāvèl zum* **shāmayim** *hinaufstiege* […], *von mir würden Verwüster über sie kommen*“ (51:53).
 
+## Auf Griechisch
+
+*ba-bü-LON* — betont wird *LON*.
+
+Das Griechische sagt (*Babulōn* / Βαβυλών). Die beiden *b* geben denselben hebräischen Buchstaben wieder, den (*Bāvèl* / בָּבֶל) erst als *b*, dann als *v* hören lässt. Das *-ōn* am Schluss steht nicht im Hebräischen. Es erlaubt dem Namen, sich mit dem Satz zu ändern: *Babulōnos*, „von Babylon“ (*Matthäus* 1:11).
+
+Von dieser Form kommt unser „Babylon“. Das *bālal*, „verwirren“, hört man darin nicht mehr.
+
 ## Siehe auch
 
 Wer sie gründet: [[Nimřod]], in [[Shinʿāř]] — mit [[ʾÈřèkh]] und [[ʾAkkad]].
@@ -40,7 +48,9 @@ Was ihr **shém** berührt: das *bālal* und der **shém**, den die Menschen sic
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter den Stichwörtern *Bāvèl* und *bālal*, „vermischen, durcheinanderbringen“.
 - [*Babel*, in der *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Babel), 11. Auflage, 1911, Band 3, S. 91: „Tor des Gottes“ in der Einzahl und das Spiel mit *bālal*.
 - [*Babylon, City of*, in der *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/babylon-city). Der Artikel erklärt, dass *Bāb-ili* wohl selbst schon die Umdeutung eines älteren Namens ist.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 12-mal.
 
 ## Source
 
 894 · בָּבֶל
+G897 · Βαβυλών

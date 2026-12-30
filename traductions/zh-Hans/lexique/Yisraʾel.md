@@ -81,6 +81,14 @@
 
 这个名字出现在 [[Mitsřayim]]（米茨喇易姆）的一块石碑上，是 [[Pařʿoh]]（帕尔俄°）麦伦普塔（Merneptah）的碑，约公元前 1208 年。碑上写这个名字时，加了一个符号，表示==一群人，不是一个地方==。公元前九世纪，[[Mōʾāv]]（摩¯阿¯弗）的 **mèlèkh**（麦列赫） [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]（梅沙鄂）立碑，提到了 Yisřāʾél（易斯喇¯埃勒）的 **mèlèkh**（麦列赫） [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）。
 
+## 在希腊文里
+
+*is-ra-ÊL*——重音在 *ÊL*。
+
+新约写作（*Israēl* / Ἰσραήλ）。开头的 *yi* 变成了单单一个 *i*。alef 没有写：*a* 和 *ē*（皑¯）紧挨着。这个名字没有词尾，从来不变形。
+
+这个民族的人叫（*Israēlitēs* / Ἰσραηλίτης）。这个词就会随句子变化了。
+
 ## 另见
 
 这个人：[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗），这是他的第二个名字。那一夜的地方：[[Peniʾel|Pənīʾél]]（珀尼¯埃勒）和 [[Peniʾel|Pənūʾél]]（珀努¯埃勒）。和名字有关的地方：[[Bet-ʾEl|Béth-ʾÉl]]（贝思-埃勒）和 [[Shekhem|Shəkhèm]]（舍淮姆）。
@@ -96,9 +104,11 @@
 - [Ernest Klein，*A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)，1987 年，同一条：“他和 **ʾÉl**（埃勒）较量”，根据 *创世记* 32:29 (32:28)。所以两部词典给这个动词的主语不一样。
 - [亚历山大的斐洛，*De Abrahamo*，57](https://www.earlychristianwritings.com/yonge/book22.html)，Yonge 的英译本：他说，“以色列”的意思是“*看见上帝的*”。
 - [“Merneptah Stele”](https://en.wikipedia.org/wiki/Merneptah_Stele) 和 [“Mesha Stele”](https://en.wikipedia.org/wiki/Mesha_Stele)，*Wikipedia*：麦伦普塔石碑，约公元前 1208 年，以及表示一群人的符号；Méshaʿ（梅沙鄂）石碑，在卢浮宫，上面写着“*Yisřāʾél（易斯喇¯埃勒）的王 ʿOmřī*（俄姆哩¯）”。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 77 次。
 
 ## Source
 
 3478 · יִשְׂרָאֵל
+G2474 · Ἰσραήλ
 
 *以斯拉记* 的阿拉米语写法相同，但有自己的编号，3479。

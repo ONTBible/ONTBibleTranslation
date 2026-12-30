@@ -53,3 +53,6 @@ El *kohén gādōl*, «gran kohén», es el que tiene el cargo principal.
 ## Source
 
 3548 · כֹּהֵן
+
+Nature : mot
+Thème : Temple et offrande

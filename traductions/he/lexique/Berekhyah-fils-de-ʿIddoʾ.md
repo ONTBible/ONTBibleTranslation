@@ -18,6 +18,14 @@
 
 הפסוק *עזרא* 5:1 מציג את אותו [[Zekharyah-le-naviʾ|זכריה]] אחרת: "*בַר [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|עִדּוֹא]]*", בנו של עדו. ברכיה לא נמצא שם. במקרא המילה "בן" יכולה לומר גם נכד, ועדו הוא הסב. הכתוב אינו מסביר למה האב חסר.
 
+## ביוונית
+
+הוגים *ba-ra-KHI-as*, וההטעמה על *KHI*.
+
+הפסוק *מתי* 23:35 כותב *Barakhiou* (Βαραχίου), "של Barakhias". השם הוא (*Barakhias* / Βαραχίας). האות כ (*kh*) של (*Bèřèkhyāh* / בֶּרֶכְיָה) נשארה, אבל שתי התנועות הראשונות נעשו *a*.
+
+הסוף *-yāh* נעשה *-ias*, סיומת יוונית. את *יָהּ*, הצורה הקצרה של **YHWH**, כבר לא מזהים בו.
+
 ## ראו גם
 
 הבית: האב [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|עדוא]].
@@ -37,9 +45,11 @@
 - ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו פעמיים.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך בֶּרֶכְיָה.
 - [אתר STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), בית טינדייל, קיימברידג'. הרשימה הזאת מפרידה בין אנשים שנושאים אותו שם.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): השם מופיע שם פעם אחת.
 
 ## Source
 
 — · בֶּרֶכְיָה
+G914 · Βαραχίας
 
 כמה אנשים נושאים את השם הזה; המספר 1296 משותף לכולם.

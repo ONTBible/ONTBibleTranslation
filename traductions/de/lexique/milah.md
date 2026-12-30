@@ -44,6 +44,9 @@ Eine Einzelheit überliest man leicht: [[ʾAvraham|ʾAvřāhām]] vollzieht es n
 
 — · מִילָה
 
+Nature : mot
+Thème : Temple et offrande
+
 Die hebräische Bibel verwendet dieses Nomen nicht in dieser Form: Es hat also keine Nummer. Sie verwendet das Verb, von dem es kommt, *mūl* (4135 a), vierunddreißigmal, darunter *Genesis* 17:10. Sie hat auch ein benachbartes Nomen, מוּלָה (4139), ein einziges Mal, in *Exodus* 4:26. Die Form **mīlāh** kommt von den Rabbinen, die die Handlung so nennen.
 
 Wurzel: 4135 a · *mūl*.

@@ -26,6 +26,12 @@ From the **Shəʾōl** — the Greek says *hadēs*, the word by which the Septua
 
 ==Of all the characters that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] invents in his parables, he alone has a name.== [[ʾAvraham|ʾAvřāhām]] is named too, but the listeners already knew him. The rich man has none: the text calls him only *plousios*, the rich man. The poor man has his own, and it is this one — ==**ʾÉl** has helped==. He does not say a word in the whole story. The story does not comment on his name: it gives it, and gives it only to him.
 
+## In Greek
+
+*LAH-zah-rohs* — the stress is on *LAH*.
+
+*Luke* calls him (*Lazaros* / Λάζαρος). The beginning of the name, *ʾÈ-*, is no longer there. Nor is the *ʿ*: Greek has no letter for it. The ending *-os* is Greek, and it changes with the sentence: *Lazaros* is lying at the gate, but the rich man sees *Lazaron* from far off (*Luke* 16:20 and 16:23).
+
 ## See also
 
 The same **shém**: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, son of ʾAhăřon]], the **kohén**; [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř of Béth-ʿAnyāh]], whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls out of the tomb — a different man, and one who is not a character in a story; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, the exorcist]].
@@ -55,5 +61,6 @@ Nine other people bear it.
 ## Source
 
 — · אֶלְעָזָר
+G2976 · Λάζαρος
 
 The name comes to us only from the Greek of *Luke*, Λάζαρος. The Hebrew of the name is that of ʾAhăřon's son, 499.

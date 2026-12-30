@@ -65,3 +65,6 @@ Die ONT erkennt diese Bewegung schon auf der ersten Seite der *Genesis*, noch be
 ## Source
 
 998 · בִּינָה
+
+Nature : mot
+Thème : pensée et désir

@@ -24,6 +24,6 @@ Flegōn kommt an zweiter Stelle in einer Gruppe von fünf, nach [[Asunkritos]] u
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5393 · Φλέγων
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Φλέγων.

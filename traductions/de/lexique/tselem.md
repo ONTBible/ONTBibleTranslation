@@ -67,3 +67,6 @@ Ein alter jüdischer Kommentar zum *Exodus*, die *Mekhilta*, macht daraus eine G
 ## Source
 
 6754 · צֶלֶם
+
+Nature : mot
+Thème : taille et qualité

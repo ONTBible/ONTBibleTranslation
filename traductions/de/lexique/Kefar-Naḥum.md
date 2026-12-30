@@ -52,6 +52,6 @@ Wen er dort findet: [[Kéfāʾ]], in seinem Haus, und den Steuereintreiber [[Mat
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2584 · Καφαρναούμ
 
 Die Stadt ist uns nur aus dem Griechisch der Bəsōřōth bekannt, Καφαρναούμ. Kein Buch der hebräischen Bibel nennt sie. Ihre beiden Wörter sind hebräisch, und das zweite steht dort als Personenname; eine Sammlung der Weisen schreibt den Namen der Stadt später כפר נחום, ohne Vokale. ==Man kann also keine Form mit Vokalpunkten angeben, ohne sie zu rekonstruieren.==

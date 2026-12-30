@@ -57,6 +57,6 @@ Béth-ʿAnyāh
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G963 · Βηθανία
 
 La aldea solo nos llega por el griego de las Bəsōřōth, Βηθανία. Ningún libro hebreo la nombra, y ==no se puede dar ninguna forma hebrea sin elegir== entre las lecturas de arriba.

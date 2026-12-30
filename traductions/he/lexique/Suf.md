@@ -34,6 +34,14 @@
 
 [[Yonah|יונה]], במעמקי המים, אומר: "*סוּף חָבוּשׁ לְרֹאשִׁי*" (*יונה* 2:6 (2:5)). אלה אצות. והפסוק *דברים* 1:1 מזכיר "סוף" סתם, ליד המקום שבו [[Mosheh|משה]] מדבר אל העם. לא ידוע אם זה כפר, או הים.
 
+## ביוונית
+
+הוגים *THA-las-sa*, וההטעמה על *THA*.
+
+כאן היוונית אינה לוקחת את השם העברי. היא שמה במקומו שם אחר: (*Eruthra Thalassa* / Ἐρυθρὰ Θάλασσα), הים האדום (*גבורות הנביאים* 7:36; *אל העברים* 11:29).
+
+המילה *thalassa* היא ים, ו־*eruthros* פירושו אדום. המילה *סוּף* לא נכתבה באותיות יווניות, והקנים שהיא מציינת כבר אינם נראים.
+
 ## ראו גם
 
 מי שנוטה את ידו: [[Mosheh|משה]]. הארץ שעוזבים: [[Mitsrayim|מצרים]]. המים האחרים שנעצרים: [[Yarden|הירדן]].
@@ -44,7 +52,10 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך סוּף: הקנים, ואחריהם הים.
 - [הערך "Red Sea", *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/R/red-sea.html), 1939: השם ושני המפרצים. על *דברים* 1:1, ראו [הערך "Suph", *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/suph.html), 1939.
 - [הערך "Yam Suph", ויקיפדיה באנגלית](https://en.wikipedia.org/wiki/Yam_Suph): המקומות שהוצעו, והמילה המצרית *pꜣ-ṯwfj*, "ביצת הגומא", שג'יימס הופמאייר הצביע עליה.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 2.
 
 ## Source
 
 5488 · סוּף
+G2063 · Ἐρυθρός
+G2281 · Θάλασσα

@@ -39,8 +39,10 @@ He hears that it is [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] of [[Natsrat|Nātsəřath
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G924 · Βαρτιμαῖος
 
-The name comes to us only from the Greek of *Mark*, Βαρτιμαῖος, which *Mark* himself unfolds as “son of Timaios”. ==No Strong number can be assigned to it==, and no pointed Aramaic form can be given without inventing it.
+Langue : araméen
+
+The name comes to us only from the Greek of *Mark*, Βαρτιμαῖος, which *Mark* himself unfolds as “son of Timaios”. ==No Hebrew number can be assigned to it==, and no pointed Aramaic form can be given without inventing it.
 
 The first element, *bař*, is in the Hebrew Bible: 1247, in the Aramaic chapters of *Ezra* and *Daniel*.

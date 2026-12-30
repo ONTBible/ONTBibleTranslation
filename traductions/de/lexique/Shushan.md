@@ -24,13 +24,13 @@ Fast die ganze Geschichte spielt hier.
 
 König [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] gibt für seine Großen ein Fest von hundertachtzig Tagen. Danach gibt er noch eines, sieben Tage lang, für alle Leute der Burg, im Garten. Es gibt weiße und blaue Vorhänge, Säulen aus Marmor, Liegen aus Gold und Silber (*Ester* 1:4-6).
 
-[[Mordekhai|Mořdŏkhay]], ein [[Yehudah|Yəhūdī]], lebt dort. Seine Cousine [[ʾEster|ʾÈstéř]] wird in den Palast gebracht (*Ester* 2:5-8).
+[[Mordekhai|Mořdŏkhay]], ein [[Ioudaioi|Yəhūdī]], lebt dort. Seine Cousine [[ʾEster|ʾÈstéř]] wird in den Palast gebracht (*Ester* 2:5-8).
 
-Eines Tages geht von Shūshan ein Befehl aus: alle [[Yehudah|Yəhūdīm]] des Reiches zu töten. „*Der König und [[Haman|Hāmān]] setzten sich, um zu trinken, und die Stadt Shūshan war erschüttert*“ (*Ester* 3:15).
+Eines Tages geht von Shūshan ein Befehl aus: alle [[Ioudaioi|Yəhūdīm]] des Reiches zu töten. „*Der König und [[Haman|Hāmān]] setzten sich, um zu trinken, und die Stadt Shūshan war erschüttert*“ (*Ester* 3:15).
 
 Am Ende tritt [[Mordekhai|Mořdŏkhay]] in blauem und weißem Gewand vom König heraus, mit einer großen goldenen Krone. „*Und die Stadt Shūshan jubelte vor Freude*“ (*Ester* 8:15).
 
-An dem Tag, an dem man sie töten wollte, kämpfen die [[Yehudah|Yəhūdīm]], und sie sind es, die siegen. In Shūshan dauert es zwei Tage: Sie töten fünfhundert Männer, dann dreihundert (*Ester* 9:6, 15). Deshalb fällt das Fest dort einen Tag später als anderswo (*Ester* 9:18-19).
+An dem Tag, an dem man sie töten wollte, kämpfen die [[Ioudaioi|Yəhūdīm]], und sie sind es, die siegen. In Shūshan dauert es zwei Tage: Sie töten fünfhundert Männer, dann dreihundert (*Ester* 9:6, 15). Deshalb fällt das Fest dort einen Tag später als anderswo (*Ester* 9:18-19).
 
 ## Zwei andere Männer
 

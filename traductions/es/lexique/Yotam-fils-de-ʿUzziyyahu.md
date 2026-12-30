@@ -39,6 +39,12 @@ A Yōthām lo entierran en la ciudad de [[Dawid|Dāwid]]. *2 Reyes* 15:30 habla 
 
 Tres **nəvīʾīm** hablan en vida suya: [[Yeshaʿyahu|Yəshaʿyāhū]], [[Hosheaʿ|Hōshéaʿ]] y [[Mikhah|Mīkhāh]]. Y su nombre figura en la lista de los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 1:9).
 
+## En griego
+
+*i-o-a-THAM* — el acento va en *THAM*.
+
+*Mateo* 1:9 escribe (*Iōatham* / Ἰωαθάμ) por (*Yōthām* / יוֹתָם). La *y* se vuelve una *i*, la *th* no cambia, y el griego no añade terminación. Pero hay una *a* de más en medio: donde el hebreo dice dos sílabas, el griego dice cuatro.
+
 ## Ver también
 
 Sus padres: [[ʿUzziyyahu|ʿUzziyyāhū]], su padre, y [[Yerushaʾ|Yəřūshāʾ]], su madre.
@@ -57,9 +63,11 @@ Otras dos personas lo llevan.
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí 19 veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יוֹתָם.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 — · יוֹתָם
+G2488 · Ἰωαθάμ
 
 Varias personas llevan este nombre; el número 3147 es el de todas ellas.

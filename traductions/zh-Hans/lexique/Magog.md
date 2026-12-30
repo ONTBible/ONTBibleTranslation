@@ -18,6 +18,14 @@
 
 ==不要透过那个异象去读这份名单。== 列国名单提到 Māgōg（玛¯戈¯格）的时候，还没有说到战争。它介绍的是一个家族。
 
+## 在希腊文里
+
+*ma-GOG*——重音在 *GOG*。
+
+*启示录* 20:8 写作（*Magōg* / Μαγώγ）。（*Māgōg* / מָגוֹג）（玛¯戈¯格）的每一个音，希腊文都有字母来写：名字搬过去，什么也没有丢，也没有加词尾。
+
+这一节只用一个“和”字，就把它同 [[Gog-du-pays-de-Magog|Gōg]]（戈¯格）连在一起。在 *Yəḥèzqéʾl*（耶鹤兹楷′勒）那里，它是 Gōg（戈¯格）所来自的那片土地。
+
 ## 另见
 
 家人：父亲 [[Yafet|Yèfèth]]（业斐思）；兄弟 [[Gomer|Gomèř]]（戈麦尔）、[[Madai|Māday]]（玛¯达伊）、[[Yawan|Yāwān]]（雅¯娃¯恩）、[[Tuval|Tūvāl]]（图¯瓦¯勒）、[[Meshekh|Mèshèkh]]（麦榭赫）和 [[Tiras|Tīřās]]（提¯喇¯斯）。
@@ -30,9 +38,11 @@
 - [约瑟夫斯《犹太古史》，I, 6](https://www.gutenberg.org/ebooks/2848)，William Whiston 的英译本：Magog 所建立的那些人，希腊人称他们为斯基泰人。
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/gog-and-magog)，第 2 版，2007 年，“Gog and Magog”条：和吕底亚王巨吉斯的联系。
 - [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gog)，1911 年，第 12 卷，第 190 页，“Gog”条：人们提出的其他名字，以及为什么要谨慎对待。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 4031 · מָגוֹג
+G3098 · Μαγώγ
 
 这个名字可以在 *创世记* 10:2 读到。

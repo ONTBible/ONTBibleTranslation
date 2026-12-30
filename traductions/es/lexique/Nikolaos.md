@@ -23,6 +23,6 @@ Un prosélito es un hombre nacido entre los **gōyim**, los otros pueblos, y que
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G3532 · Νικόλαος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Νικόλαος.

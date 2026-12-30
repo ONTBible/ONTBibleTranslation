@@ -31,6 +31,14 @@ Luego [[Kéfāʾ]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] bajan de [[Yerush
 
 Un siglo más tarde, Justino, nacido también en la región de [[Shomron|Shoməřōn]], escribe al emperador. Dice que Shimʿōn venía de un pueblo llamado *Gitto*, que había ido a Roma bajo el emperador Claudio, y que allí lo habían honrado como a un dios. Es ==una tradición==, y los *Hechos* no dicen nada de ello.
 
+## En griego
+
+*SI-mon* — el acento va en *SI*.
+
+En (*Simōn* / Σίμων), si de verdad es un nombre hebreo, la *sh* se convirtió en una *s* y la *ʿ*, que el griego no tiene, cayó. Pero *Simōn* es también un nombre griego, y el texto no dice cuál de los dos llevaba.
+
+En griego, ya no se oye en él el verbo «oír» del hebreo. Los *Hechos de los Apóstoles* escriben el nombre cuatro veces, siempre bajo esta forma.
+
 ## Ver también
 
 El mismo **shém**, llevado por otros: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, hijo de Yaʿăqov]], el primero; [[Kéfāʾ]], que le responde; [[Shimʿon-appelé-Niger|Shimʿōn, llamado Niger]]; [[Shimʿon-le-tsaddiq|Shimʿōn, el tsaddīq]].
@@ -63,5 +71,6 @@ Otras once personas lo llevan.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
 Este hombre no aparece en ningún versículo hebreo; solo nos llega por el griego, Σίμων. Los diccionarios ponen el nombre bajo el número 8095, el del hijo de Yaʿăqov: es a él, y a la tribu que sale de él, a quien el texto hebreo nombra con ese número.

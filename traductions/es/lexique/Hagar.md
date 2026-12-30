@@ -39,6 +39,14 @@ Otros darán nombre a un lugar o a un altar según lo que **YHWH** ha hecho por 
 
 El relato la devuelve al desierto unos capítulos más adelante, con su hijo y un odre vacío (Génesis 21). El agua se ha acabado. Desde el **shāmayim**, el **malʾākh** de **ʾĔlohīm** la llama otra vez, y ahora solo dice su nombre: «*¿Qué tienes, Hāgāř? No temas*» (21:17). La condición ya no está en la llamada.
 
+## En griego
+
+*ha-GAR* — el acento va en *GAR*.
+
+[[Shaʾul-de-Tarsos|Shāʾūl]] la llama (*Hagar* / Ἁγάρ), en *Gálatas* 4:24-25. El griego no tiene letra para la *h* de (*Hāgāř* / הָגָר), pero puede marcarla al principio de una palabra: es el pequeño signo puesto delante de la Ἁ. El nombre no tiene terminación griega.
+
+En español, «Agar» ha perdido ese soplo.
+
 ## Ver también
 
 Su casa: [[Sarai|Sāřay]], de quien es la **shifḥāh**; [[ʾAvřāhām]]; y [[Yishmaʿeʾl|Yishmāʿéʾl]], su hijo, cuyo **shém** dice *ʾÉl oye*.
@@ -51,7 +59,9 @@ Lo que toca su **shém**: **ʾÉl Řŏʾī**, a quien ella nombra; el **malʾāk
 - [Robert Francis Harper, *The Code of Hammurabi, King of Babylon*](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, leyes 144 a 146. La ley 146 es la que habla de la sirvienta que se pone al nivel de su señora.
 - Eliezer Ben-Yehuda, *Dictionnaire de la langue hébraïque ancienne et moderne*, en la entrada *hgr*. Lo relaciona con el verbo árabe y considera probable el vínculo con el nombre.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada *Hāgāř*. El léxico no da ningún sentido para este nombre.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 1904 · הָגָר
+G28 · Ἁγάρ

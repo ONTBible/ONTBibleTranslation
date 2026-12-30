@@ -65,4 +65,7 @@ nakhar · hikkir · hakker · hakker naʾ · wa-yakkirem · wa-yitnakker · nokh
 
 5234 a + 5234 b · נָכַר
 
+Nature : verbe
+Thème : pensée et désir
+
 辞典はこの動詞を二つに分けています。5234 aが42例、5234 bが7例です。

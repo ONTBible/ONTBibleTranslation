@@ -32,6 +32,14 @@ A Mitsřayim no se va, se ==baja==. Es el verbo *yāřad*, el mismo que para dej
 
 Un capítulo antes se anuncia que los descendientes de [[ʾAvřām]] serán extranjeros en un país que no es suyo, y que allí los ==doblegarán== cuatrocientos años (Génesis 15:13). Cuando el Éxodo cuenta el trabajo forzado en Mitsřayim, es otra vez ese verbo (Éxodo 1:11). ==Lo que se hizo a la Mitsřīth lo hará Mitsřayim.==
 
+## En griego
+
+*AI-güp-tos* — el acento va en *AI*.
+
+El Nuevo Testamento no transcribe este nombre. Usa el que los griegos daban al país: (*Aiguptos* / Αἴγυπτος). Basta con poner *Mitsřayim* y *Aiguptos* uno al lado del otro: son dos nombres diferentes para un mismo país.
+
+Nuestro «Egipto» viene del nombre griego, y no del nombre hebreo.
+
 ## Ver también
 
 Su casa: [[Ḥām]], su padre, [[Koush|Kūsh]] y [[Kenaʿan|Kənaʿan]], sus hermanos. El país del mediodía, río arriba: [[Patrusim|Pathřusīm]].
@@ -41,7 +49,9 @@ Su casa: [[Ḥām]], su padre, [[Koush|Kūsh]] y [[Kenaʿan|Kənaʿan]], sus her
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008, para todos los versículos citados.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מִצְרַיִם. Dan los nombres asirios y árabe, y las dos explicaciones del final: el dual, o una terminación de lugar.
 - [Salima Ikram, *Ancient Egypt*](https://assets.cambridge.org/97805218/59073/excerpt/9780521859073_excerpt.pdf), Cambridge University Press, capítulo 1, recuadro «Egypt's Name», para *Kemet* y «las Dos Tierras».
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 25 veces.
 
 ## Source
 
 4714 · מִצְרַיִם
+G125 · Αἴγυπτος

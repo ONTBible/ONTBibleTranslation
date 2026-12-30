@@ -24,7 +24,7 @@ Hērōdēs governs the [[Galil|Gālīl]] with the title of tetrarch: a minor rul
 
 For his birthday, Hērōdēs gives a meal for the great men of [[Galil|Gālīl]]. [[Herodias|Hērōdias]]'s daughter dances. He is charmed and swears to give her whatever she wants, “*up to half of my kingdom*” (*Mark* 6:23).
 
-The girl goes to ask her mother, then hurries back. She wants [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]'s head, right away, on a dish. Hērōdēs becomes very sad. ==But he has sworn, and his guests have heard.== He sends a guard, and [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] is beheaded in the prison.
+The girl goes to ask her mother, then hurries back. She wants [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]'s head, straight away, on a dish. Hērōdēs becomes very sad. ==But he has sworn, and his guests have heard.== He sends a guard, and [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] is beheaded in the prison.
 
 ## The dead man is said to have come back
 
@@ -63,6 +63,6 @@ Two other people bear it.
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2264 · Ἡρῴδης
 
 This name comes to us only from the Greek of the New Testament: Ἡρώδης.

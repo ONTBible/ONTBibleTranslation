@@ -21,6 +21,12 @@ En [[Yerushalayim|Yəřūshālayim]], al salir el sol, unas mujeres llevan perfu
 
 *Lucas* nombra entonces a tres de ellas: [[Miryam-de-Migdal|Miřyām de Migdāl]], Yōḥānāh y [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām, madre de Yaʿăqov]]. Ellas cuentan todo a los **shəlīḥīm**, los enviados. ==A ellos les parecen palabras al aire, y no las creen== (*Lucas* 24:10-11).
 
+## En griego
+
+*i-o-AN-na* — el acento va en *AN*.
+
+*Lucas* la llama (*Iōanna* / Ἰωάννα). La *ḥ* del hebreo cae, porque el griego no tiene ese sonido. La *n* se escribe dos veces, y la *h* muda del final desaparece. El nombre termina en *-a* en las dos lenguas.
+
 ## Ver también
 
 Su **ʾīsh**: [[Khouzas]].
@@ -33,5 +39,6 @@ Su **ʾīsh**: [[Khouzas]].
 ## Source
 
 — · יוֹחָנָה
+G2489 · Ἰωάννα
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰωάννα. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

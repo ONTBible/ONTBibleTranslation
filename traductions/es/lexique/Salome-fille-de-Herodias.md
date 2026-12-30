@@ -4,7 +4,7 @@
 
 *sa-LO-me* — el acento va en *LO*.
 
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 
 ## El **Shém**
 

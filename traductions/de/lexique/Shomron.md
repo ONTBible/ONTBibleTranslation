@@ -37,6 +37,14 @@ Die *Bəsōřōth* machen aus diesem nahen Fremden den, der handelt. Der Mann au
 
 Dann stellen die *Gəvūřōth* sie auf den Weg: in [[Yerushalayim|Yəřūshālayim]], in ganz [[Yehudah|Yəhūdāh]] ==und in Shoməřōn==, bis ans Ende der Erde (*Apostelgeschichte* 1:8). Das Wort wird dort angenommen, und [[Kéfāʾ]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] ziehen dorthin hinab (*Apostelgeschichte* 8:14).
 
+## Auf Griechisch
+
+*ssa-MA-réï-a* — betont wird *MA*.
+
+Das Land heißt auf Griechisch (*Samareia* / Σαμάρεια). Das *sh* ist zu einem *s* geworden, denn das Griechische hat diesen Laut nicht. Das *ōn* am Ende hat einer griechischen Endung Platz gemacht, *-eia*. Der Bewohner heißt (*Samaritēs* / Σαμαρίτης).
+
+Im Hebräischen hört man darin „hüten“. Im Griechischen hört man es nicht mehr. Unser „Samaria“ kommt von dort.
+
 ## Siehe auch
 
 Die Könige: [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]], [[Yéhūʾ]], [[Menaḥem-fils-de-Gadi|Mənaḥém]]. Der **nāvīʾ**, der dort wohnt: [[ʾĔlīshāʿ]], bei dem [[Naʿămān]] ihn aufsucht. Das Reich, das sie einnimmt: [[ʾAssur|ʾAshshūř]].
@@ -48,6 +56,7 @@ Die Könige: [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], 
 - [Universität Bern, *The Ivory Carvings from Samaria*](https://www.iaw.unibe.ch/forschung/vorderasiatische_archaeologie/the_ivory_carvings_from_samaria/index_ger.html). Der Katalog, der in Vorbereitung ist, zählt mehr als 12.000 Elfenbeinstücke aus dem neunten und achten Jahrhundert vor unserer Zeitrechnung. Die meisten lagen in jüngerem Schutt.
 - [Daniel D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/LuckenbillAncientRecordsAssyria02), Band 2, 1927, Abschnitte 4 und 55: die Inschriften von Sargon über die Einnahme der Stadt.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort שֹׁמְרוֹן. Für sie sprechen die „Städte von Shoməřōn“ in 1. Könige 13:32 aus der Sicht dessen, der das Buch niederschreibt, denn die Stadt wird erst in Kapitel 16 gebaut.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 20-mal.
 
 ## Formes
 
@@ -56,3 +65,4 @@ Shoməřōn
 ## Source
 
 8111 · שֹׁמְרוֹן
+G4540 · Σαμάρεια

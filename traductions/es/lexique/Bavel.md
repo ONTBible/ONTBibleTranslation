@@ -26,6 +26,14 @@ Se convierte en ==el nombre del imperio que deporta==. Su rey se lleva a [[Yehud
 
 Los **nəvīʾīm** anuncian entonces lo que sube contra ella: [[Madai|Māday]] (Isaías 13:17), luego [[ʾĂřāřāt]] y [[ʾAshkenaz|ʾAshkənaz]] (Jeremías 51:27). Y Jeremías retoma la vieja imagen de la torre: «*aunque Bāvèl subiera al* **shāmayim** […], *de mi parte le vendrían devastadores*» (51:53).
 
+## En griego
+
+*ba-bü-LON* — el acento va en *LON*.
+
+El griego dice (*Babulōn* / Βαβυλών). Las dos *b* corresponden a la misma letra hebrea, que en (*Bāvèl* / בָּבֶל) suena primero *b* y luego *v*. El final *-ōn* no está en el hebreo. Permite que el nombre cambie con la frase: *Babulōnos*, «de Babilonia» (*Mateo* 1:11).
+
+De esta forma viene el español «Babilonia». En ella ya no se oye *bālal*, «confundir».
+
 ## Ver también
 
 Quien la funda: [[Nimřod]], en [[Shinʿāř]] — con [[ʾÈřèkh]] y [[ʾAkkad]].
@@ -40,7 +48,9 @@ Lo que toca su **shém**: el *bālal* y el **shém** que los hombres se hacen en
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas *Bāvèl* y *bālal*, «mezclar, confundir».
 - [*Babel*, en la *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Babel), 11.ª edición, 1911, volumen 3, página 91: «puerta del dios» en singular, y el juego con *bālal*.
 - [*Babylon, City of*, en la *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/babylon-city). El artículo explica que *Bāb-ili* es probablemente ya una relectura de un nombre más antiguo.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 12 veces.
 
 ## Source
 
 894 · בָּבֶל
+G897 · Βαβυλών

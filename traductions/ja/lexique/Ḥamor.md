@@ -35,6 +35,14 @@
 
 ずっと後に、[[Shekhem|Shəkhèm]]（シェ˘ッヘㇺ）の人々は、どの主人に従うかで意見が割れます。酒に酔った[[Gaʿal]]（ガʿアㇽ゚）という男が、[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]]（ア˘ヴィーメレ゚ッㇸ）をばかにして、こう言い放ちます。「[[Shekhem-fils-de-Ḥamor|Shəkhèm]]（シェ˘ッヘㇺ）*の父Ḥămōř（ʿハ˘モーㇽ）の人々に仕えよ！*」（*士師記* 9:28）。この町では、彼の名は忘れられていませんでした。
 
+## ギリシア語で
+
+*hem-MOR* — *MOR*を強く発音します。
+
+*使徒言行録* 7:16は(*Hemmōr* / Ἑμμώρ)の息子たちのことを語ります。ギリシア語にない*ḥ*は、ただの息の音*h*になりました。最初の母音は*e*で、*m*は二重です。名は終わりの*r*を保っています。
+
+ヘブライ語では、誰の耳にも「ろば」と聞こえました。ギリシア語は音を残しましたが、毎日の暮らしの語は消えてしまいました。
+
 ## あわせて読む
 
 息子：[[Shekhem-fils-de-Ḥamor|Shəkhèm]]（シェ˘ッヘㇺ）。
@@ -44,7 +52,9 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は13回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、חֲמוֹרの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、2544番。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 2544 · חֲמוֹר
+G1697 · Ἑμμώρ

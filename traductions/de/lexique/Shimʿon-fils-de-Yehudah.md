@@ -19,6 +19,14 @@ Das Griechische kennt zwei Formen dieses Namens. *Sumeōn* bleibt nahe am Hebrä
 
 Dieser Shimʿōn ist der Sohn von [[Yehudah-fils-de-Yosef|Yəhūdāh]] und der Vater von [[Lewi-fils-de-Shimʿon|Léwī]] (*Lukas* 3:29-30). Er hätte demnach zur Zeit der Könige von [[Yehudah|Yəhūdāh]] gelebt.
 
+## Auf Griechisch
+
+*ssü-mé-ON* — betont wird *ON*.
+
+*Lukas* verwendet die Langform, (*Sumeōn* / Συμεών). Das *sh* des Hebräischen ist dort zu einem *s* geworden, denn das Griechische hat diesen Laut nicht. Das *ʿ*, bei dem die Kehle eng wird, ist verschwunden, aber an dieser Stelle liest man ein *e*.
+
+Der Name verändert sich im Satz nicht. Das kleine Wort davor genügt, um „Sohn von“ zu sagen.
+
 ## Siehe auch
 
 Das Haus: [[Yehudah-fils-de-Yosef|Yəhūdāh]], der Vater.
@@ -50,5 +58,6 @@ Elf weitere Personen tragen ihn.
 ## Source
 
 — · שִׁמְעוֹן
+G4826 · Συμεών
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Συμεών. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

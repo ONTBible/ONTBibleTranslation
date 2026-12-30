@@ -33,6 +33,14 @@ In the morning, [[ʾAvraham|ʾAvřāhām]] looks from afar. The smoke rises from
 
 ==It had everything, and it held out nothing.==
 
+## In Greek
+
+*SOH-doh-mah* — the stress is on *SOH*.
+
+The New Testament calls it (*Sodoma* / Σόδομα). The Hebrew consonants are all there: *s*, *d*, *m*. The first vowel, very short in Hebrew, has become a full *o*.
+
+Greek has added an *a* at the end, and it treats the name of this single city as a plural: *Sodomōn*, “of Sədom”, *Sodomois*, “in Sədom”.
+
 ## See also
 
 The cities of the plain: [[ʿAmorah|ʿĂmořāh]], [[ʾAdmah|ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]] and [[Belaʿ|Bèlaʿ]].
@@ -45,7 +53,9 @@ The one who settles there: [[Lot|Lōt]]. The one who pleads: [[ʾAvraham|ʾAvř�
 - [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sodom_and_Gomorrah), 1911, volume 25, pages 342 and 343, in the article “Sodom and Gomorrah”: the unknown location, and what the name Jebel Usdum is worth.
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sodom), published by Zondervan, in the article “Sodom”: the uncertain meaning of the name.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under סְדֹם: the probable location south of the Dead Sea, and the list of the passages.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 9 times.
 
 ## Source
 
 5467 · סְדֹם
+G4670 · Σόδομα

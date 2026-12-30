@@ -67,3 +67,6 @@ hinneh · we-hinneh · hinneh naʾ · hineni · hinnakh
 ## Source
 
 2009 · הִנֵּה
+
+Nature : mot
+Thème : petits mots

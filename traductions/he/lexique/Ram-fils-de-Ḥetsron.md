@@ -25,6 +25,16 @@
 
 הפסוקים *מתי* 1:3-4 חוזרים על הרשימה הזאת כדי להציג את משפחתו של [[Yeshuaʿ-de-Natsrat|ישוע]]. כך גם *לוקס* 3:33, שעולה מבן לאב. ביוונית השם נעשה אצל *מתי* Aram. אצל *לוקס* לא כל המהדורות של הנוסח היווני כותבות אותו באותה דרך.
 
+## ביוונית
+
+הוגים *a-RAM*, וההטעמה על *RAM*.
+
+הוגים *ar-NI*, וההטעמה על *NI*.
+
+לשם יש שתי צורות. הפסוקים *מתי* 1:3-4 כותבים (*Aram* / Ἀράμ): צלילי העברית נמצאים שם, ועוד *a* אחת לפניהם.
+
+הפסוק *לוקס* 3:33, בנוסח היווני שאנחנו קוראים, כותב (*Arni* / Ἀρνί), רחוק יותר מן העברית: ה־*m* כבר איננה, ו־*n* שאחריה *i* סוגרת את השם. ובכל זאת בשתי הרשימות הוא נמצא באותו מקום: הוא בנו של [[Ḥetsron-fils-de-Perets|חצרון]].
+
 ## ראו גם
 
 הבית: האב [[Ḥetsron-fils-de-Perets|חצרון]].
@@ -46,9 +56,11 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך רָם.
 - [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 7410.
 - [אתר STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), בית טינדייל, קיימברידג'. הרשימה הזאת מפרידה בין אנשים שנושאים אותו שם.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 3.
 
 ## Source
 
 — · רָם
+G689 · Ἀράμ
 
 כמה אנשים נושאים את השם הזה; המספר 7410 משותף לכולם.

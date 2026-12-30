@@ -14,13 +14,13 @@ The man does not say yes. He explains why it never works: “*Lord, I have no on
 
 ## Questioned
 
-It is a day of Shabbāth, when people stop working. Some [[Yehudah|Yəhūdīm]] stop him: he is not allowed to carry his bed that day. He defends himself: “*The one who healed me said to me: ‘Take your bed and walk’*” (*John* 5:11). They ask who it is. ==He does not know.== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] had disappeared into the crowd.
+It is a day of Shabbāth, when people stop working. Some [[Ioudaioi|Yəhūdīm]] stop him: he is not allowed to carry his bed that day. He defends himself: “*The one who healed me said to me: ‘Take your bed and walk’*” (*John* 5:11). They ask who it is. ==He does not know.== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] had disappeared into the crowd.
 
 ## In the Temple
 
 Later, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] finds him in the Temple. He says to him: “*Now you are healed. Do not miss the mark any more, so that nothing worse happens to you*” (*John* 5:14). To miss the mark is to act wrongly. The text does not say what he is thinking of.
 
-The man goes off to tell the [[Yehudah|Yəhūdīm]] that it is [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] who healed him (*John* 5:15). From then on, they turn against [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Did the man want to denounce him, or only to answer the question he had been asked? The text does not decide. We do not see him again.
+The man goes off to tell the [[Ioudaioi|Yəhūdīm]] that it is [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] who healed him (*John* 5:15). From then on, they turn against [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Did the man want to denounce him, or only to answer the question he had been asked? The text does not decide. We do not see him again.
 
 ## How we know this
 

@@ -66,3 +66,6 @@ mamlakhah · ha-mamlakhah · mamlekhet · mamlakhto · mamlakhti · mamlakhtekha
 ## Source
 
 4467 · מַמְלָכָה
+
+Nature : mot
+Thème : royauté et guerre

@@ -21,6 +21,12 @@ He recalls two men who had drawn crowds after them, then who died, and their peo
 
 Later, [[Shaʾul-de-Tarsos|Shāʾūl]] says that he was raised in [[Yerushalayim|Yəřūshālayim]] and taught “*at the feet of Gamlīʾél*” (*Acts of the Apostles* 22:3). The student sat on the ground, in front of the teacher.
 
+## In Greek
+
+*gah-mah-lee-EHL* — the stress is on *EHL*.
+
+The Greek name is (*Gamaliēl* / Γαμαλιήλ). It has one vowel more than the Hebrew: an *a* slips in between the *m* and the *l*. The *ʾ* of (*Gamlīʾél* / גַּמְלִיאֵל) is no longer written, and *i* and *ē* follow each other. There is no Greek ending: the form is the same in *Acts of the Apostles* 5:34 and 22:3.
+
 ## The same name
 
 One other person bears it.
@@ -36,5 +42,6 @@ One other person bears it.
 ## Source
 
 — · גַּמְלִיאֵל
+G1059 · Γαμαλιήλ
 
-The New Testament is in Greek and writes this name only in this way: Γαμαλιήλ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

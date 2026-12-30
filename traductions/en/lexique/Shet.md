@@ -37,6 +37,14 @@ Later stories gave him a role. In the Life of Adam and Eve, which the ONT transl
 
 Josephus tells something else. The children of Shéth are said to have carved their knowledge on two columns, one of brick and one of stone, so that neither water nor fire would wipe it out.
 
+## In Greek
+
+*SEHTH* — a single syllable.
+
+*Luke* writes (*Sēth* / Σήθ). Greek does not have the sound *sh*: it uses an *s* instead. The *th* at the end has stayed, and the name takes no ending.
+
+In Hebrew, it echoes the verb “to set”, and that is how his mother explains it. In Greek, this play of sounds is no longer heard.
+
 ## See also
 
 His house: [[Ḥawwāh]] his mother, [[Qayin]] and [[Hèvèl]] his brothers, [[ʾĔnōsh]] his son.
@@ -48,7 +56,9 @@ His house: [[Ḥawwāh]] his mother, [[Qayin]] and [[Hèvèl]] his brothers, [[�
 - [*Encyclopaedia Judaica*, “Seth”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/seth), which distinguishes the two traditions, that of chapter 4 and that of chapter 5.
 - [*The Life of Adam and Eve*, Greek version](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html), chapters 9 to 14.
 - [Josephus, *Jewish Antiquities* 1, 70](https://lexundria.com/j_aj/1.70/wst), for the two columns.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 8352 · שֵׁת
+G4589 · Σήθ

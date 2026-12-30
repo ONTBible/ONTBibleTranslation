@@ -16,6 +16,14 @@
 
 *Lucas* escribe: «*de [[Sheʾaltiʾel|Shəʾaltīʾél]], de Néřī*» (*Lucas* 3:27). Según él, la familia no pasa, pues, por los reyes de [[Yehudah|Yəhūdāh]]. El texto no explica esta diferencia.
 
+## En griego
+
+*ne-RI* — el acento va en *RI*.
+
+En la lista de *Lucas*, se llama (*Nēri* / Νηρί). El nombre es corto, y todos sus sonidos existen en griego: pasa entero, con su vocal larga.
+
+El griego no añade terminación. Es la palabrita *tou*, «de», puesta delante, la que une al hijo con el padre.
+
 ## Ver también
 
 Su casa: [[Malki-fils-d-Addi|Malkī]], su padre.
@@ -30,5 +38,6 @@ Su hijo: [[Sheʾaltiʾel|Shəʾaltīʾél]].
 ## Source
 
 — · נֵרִי
+G3518 · Νηρί
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Νηρί. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

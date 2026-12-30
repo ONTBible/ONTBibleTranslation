@@ -48,6 +48,12 @@ Auch dass er die Schlange im Garten war, steht dort nicht. *Genesis* 3 kennt nur
 
 *Diabolos*, „der, der anklagt“, so hatte die Septuaginta *ha-sātān* übersetzt. Aus diesem griechischen Wort ist unser „Teufel“ geworden, auch wenn man es nicht mehr hört. Das Bild, das dabei sofort auftaucht, leg beiseite, wenn du *Ijob* liest. Dort hat *ha-sātān* keine Hörner. Er hat eine Frage.
 
+## Auf Griechisch
+
+*ssa-ta-NASS* — betont wird *NASS*.
+
+Das Griechische übernimmt das hebräische Wort, statt es zu übersetzen: (*Satanas* / Σατανᾶς). Es hängt *-as* an, und das Wort wird gebeugt wie der Name eines Mannes. Als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihn anspricht, fällt das *s* am Ende weg: *Satana* (*Matthäus* 4:10).
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Hauptwort steht dort 27-mal, davon 17-mal mit Artikel, und das Verb *sātan* sechsmal.
@@ -58,7 +64,12 @@ Auch dass er die Schlange im Garten war, steht dort nicht. *Genesis* 3 kennt nur
 - [*Ijob* 1:6 in fünf deutschen Bibeln](https://www.bibleserver.com/LUT.EU.ELB.GNB.ZB/Hiob1%2C6): Alle fünf schreiben „der Satan“.
 - [*Digitales Wörterbuch der deutschen Sprache*](https://www.dwds.de/wb/Satan), unter dem Stichwort *Satan*: „nach dem christlichen Glauben der Widersacher Gottes“.
 - [Wolfgang Pfeifer, *Etymologisches Wörterbuch des Deutschen*](https://www.dwds.de/wb/etymwb/Teufel), unter dem Stichwort *Teufel*: Das Wort geht auf *diábolos* zurück.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 36-mal.
 
 ## Source
 
 7854 · הַשָּׂטָן
+G4567 · Σατανᾶς
+
+Nature : mot
+Thème : justice et faute

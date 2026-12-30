@@ -29,6 +29,6 @@ Khouzas（沪扎斯）是 [[Herodes-le-tetrarque-de-Galil|Hērōdēs]]（亥¯�
 
 ## Source
 
-— · *（没有希伯来古本为证）*
+G5529 · Χουζᾶς
 
 这个名字只经由新约的希腊文传到我们手里：Χουζᾶς。

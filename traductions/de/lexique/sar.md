@@ -97,3 +97,6 @@ sar · sarim · sarei · ha-sar · ha-sarim · sareihem · sarkhem · sarei Far�
 ## Source
 
 8269 · שַׂר
+
+Nature : mot
+Thème : royauté et guerre

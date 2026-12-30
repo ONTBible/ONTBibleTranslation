@@ -5,7 +5,6 @@
 *heen-NAY* — the stress is on *NAY*.
 
 - *nn*: stay on the letter for a moment.
-
 ## What the word says
 
 Three men are sitting under a tree, in front of a tent. They have eaten. They ask: “*Where is* [[Sarah|Sāřāh]], *your* **ʾishshāh**?”
@@ -19,10 +18,10 @@ Old English Bibles say “behold”, and the word puts on its best clothes. *Hin
 The storytellers do something very simple with it, and very beautiful. Someone looks up. The story could tell us what he sees. It shows us: *wə-hinnéh* (וְהִנֵּה), “and look”.
 
 - The dove comes back to [[Noaḥ]] in the evening, “*and look, an olive leaf torn off in her beak*” (Genesis 8:11).
+
 - [[Noaḥ]] takes the covering off the *tévāh* and looks out, “*and look, the face of the ground had dried*” (Genesis 8:13).
 - [[ʾAvraham|ʾAvřāhām]] looks up, “*and look, three men standing near him*” (Genesis 18:2).
 - One morning, he looks toward [[Sedom|Sədom]], “*and look, the smoke of the land was going up like the smoke of a furnace*” (Genesis 19:28).
-
 ==We find out at the same instant as he does.==
 
 The first page of the Hebrew Bible closes this way. “**ʾĔlohīm** *saw all that he had made, and look: it was* **tōv məʾod**” (*wə-hinnéh tōv məʾod* / וְהִנֵּה טוֹב מְאֹד), Genesis 1:31. You are invited to come and look with him.
@@ -40,10 +39,10 @@ Beside a spring in the desert, the **malʾākh** shows [[Hagar|Hāgāř]] what s
 *Hinnénī* (הִנֵּנִי), “here I am”, is what you answer when someone calls you by your name. It does not tell them where you are. It says: I am listening.
 
 - [[ʾAvraham|ʾAvřāhām]] says it three times on the day of the binding: to **ʾĔlohīm**, to his son, then to the **malʾākh** (Genesis 22:1, 22:7 and 22:11).
+
 - [[Mosheh|Moshèh]] says it in front of the burning bush (Exodus 3:4).
 - Little [[Shemuʾel|Shəmūʾél]] says it in the night, and runs to the wrong person (1 Samuel 3:4-5).
 - [[Yeshaʿyahu|Yəshaʿyāhū]] says it when someone is needed for a mission: “*Here I am, send me*” (Isaiah 6:8).
-
 And one day, the answer comes from the other side. “*You will call, and* **YHWH** *will answer. You will cry out, and he will say: here I am*” (Isaiah 58:9). ==What people say when they listen, **YHWH** now says.==
 
 ## With *nāʾ*
@@ -55,6 +54,7 @@ Hebrew has a second word for “look”, shorter and rarer: *hén* (הֵן). [[�
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The 842 uses and the 26 *hinnéh nāʾ* are counted in it one by one.
+
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under הִנֵּה: the word points to a person or a thing, a truth that is new or newly recognized; *hinnénī* answers a call and says that one is ready to listen or to obey. The entry compares it with the Arabic *ʾinna*.
 - [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/116), edited by Kautzsch and translated by Cowley, paragraph 116, letter *p*: *hinnéh* followed by a participle announces something very near and certain, with Genesis 6:17 among the examples.
 - [*The King James Version*](https://www.gutenberg.org/cache/epub/10/pg10.txt), 1611, complete text: “Behold, in the tent”, Genesis 18:9.
@@ -66,3 +66,6 @@ hinneh · we-hinneh · hinneh naʾ · hineni · hinnakh
 ## Source
 
 2009 · הִנֵּה
+
+Nature : mot
+Thème : petits mots

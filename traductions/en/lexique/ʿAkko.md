@@ -19,6 +19,14 @@ The Hebrew text names it only once, to tell of a failure. The land has been divi
 
 Later, Greek kings give it another name, *Ptolemais*. It is under this name that [[Shaʾul-de-Tarsos|Shāʾūl]] spends a day there with some brothers, on the road to [[Yerushalayim|Yəřūshālayim]] (*Acts of the Apostles* 21:7).
 
+## In Greek
+
+*ptoh-lay-mah-EES* — the stress is on *EES*.
+
+The New Testament does not transcribe this name. It uses the one that Greek kings gave the city: (*Ptolemais* / Πτολεμαΐς). In it you can read the name of Ptolemy.
+
+In *Acts of the Apostles* 21:7, the travelers arrive from Tyre by sea, and spend a day there. Not one sound of the Hebrew name is left.
+
 ## See also
 
 The tribe of this coast: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. The other ports, to the north: [[Tsor|Tsoř]] and [[Tsidon|Tsīdon]].
@@ -34,3 +42,4 @@ The tribe of this coast: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. The other por
 ## Source
 
 5910 · עַכּוֹ
+G4424 · Πτολεμαΐς

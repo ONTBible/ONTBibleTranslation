@@ -47,6 +47,6 @@ The king who passed there before him: [[Dāwid]], fleeing [[ʾAvshālōm]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G1068 · Γεθσημανί
 
 The name comes to us only from the Greek of the *Bəsōřōth*, Γεθσημανί. Its two words are Hebrew and each is attested separately, but ==the compound name is not written in any book of the Hebrew Bible==: to give its pointed form would be to reconstruct it.

@@ -43,6 +43,14 @@ Er lässt seinen Sohn durch das Feuer gehen, nach den Gräueln der **gōyim** (1
 
 Eine Treppe trägt seinen Namen: ==die Stufen von ʾĀḥāz==. Vielleicht las man dort die Stunde ab, am Schatten, der hinauf- und hinunterging. Dort wird der Schatten für seinen kranken Sohn [[Ḥizqiyyāhū]] um zehn Stufen zurückgehen (*2. Könige* 20:11). Und wie sein Großvater [[ʿUzziyyāhū]] dient er als Datum: ==Im Todesjahr des Königs ʾĀḥāz== kam ein Spruch zu [[Yeshaʿyahu|Yəshaʿyāhū]] (*Jesaja* 14:28).
 
+## Auf Griechisch
+
+*a-CHAS* — betont wird *CHAS*.
+
+*Matthäus* 1:9 nennt ihn (*Akhaz* / Ἀχάζ). Das Hebräische ist (*ʾĀḥāz* / אָחָז). Das Griechische hat kein *ḥ*: Hier lässt es den Laut nicht wegfallen, es setzt ein *kh* an seine Stelle. Am Ende kommt nichts hinzu.
+
+Im Hebräischen sagt der Name „er hat ergriffen“. Das Griechische behält nur den Klang.
+
 ## Siehe auch
 
 Seine Linie: [[ʿUzziyyāhū]], sein Großvater, [[Ḥizqiyyāhū]], sein Sohn, [[Dāwid]], sein Vorfahr.
@@ -63,9 +71,11 @@ Eine weitere Person trägt ihn.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אָחָז: „*er hat ergriffen*“.
 - [Tiglat-Pileser III., *Inschrift des Palastes von Kalḫu*](https://cojs.org/tiglath-pileser_iii_and_the_syro-ephraimite_war-_kalah_palace_summary_inscription-_729_bce/), British Museum, ins Englische übersetzt: die Liste der Könige, die Tribut zahlen, darunter „*Yauḫazi von Juda*“.
 - [„Ahaz“, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ahaz), die in den Stufen von ʾĀḥāz eine Sonnenuhr sieht.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 — · אָחָז
+G881 · Ἀχάζ
 
 Mehrere Personen tragen diesen Namen; die Nummer 271 gehört ihnen allen.

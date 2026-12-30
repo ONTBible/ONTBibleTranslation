@@ -42,6 +42,7 @@ He asks once more if he should put their **mèlèkh** on the cross. The chief **
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2541 · Καῖσαρ
+G5086 · Τιβέριος
 
 This name comes to us only from the Greek of the New Testament: Τιβέριος.

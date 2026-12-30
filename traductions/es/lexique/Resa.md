@@ -5,7 +5,7 @@
 *re-SA* — el acento va en *SA*.
 
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 
 ## El **Shém**
 
@@ -30,6 +30,6 @@ Su hijo: [[Yoḥanan-fils-de-Resa|Yōḥānān]].
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4488 · Ῥησά
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ῥησά.

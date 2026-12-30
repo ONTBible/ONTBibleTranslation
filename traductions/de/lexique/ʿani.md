@@ -69,3 +69,6 @@ Und der König, den man erwartet? *Sacharja* 9:9 zeigt ihn, wie er in die Stadt 
 ## Source
 
 6041 · עָנִי
+
+Nature : mot
+Thème : taille et qualité

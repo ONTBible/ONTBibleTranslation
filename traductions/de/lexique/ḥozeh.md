@@ -56,3 +56,6 @@ Dieses eine Wort behält ==die Aufgabe, für jemanden zu sprechen==. Verloren ge
 ## Source
 
 2374 · חֹזֶה
+
+Nature : mot
+Thème : parole

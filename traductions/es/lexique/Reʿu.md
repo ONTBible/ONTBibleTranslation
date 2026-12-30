@@ -31,6 +31,14 @@ Pon las edades una tras otra, y verás acortarse la vida. ==Baja por escalones==
 
 El escalón más alto está justo antes de él, entre [[ʿÉvèř]] y [[Pèlèg]]. De golpe, la vida pierde la mitad de su duración. El texto da los números y no dice por qué.
 
+## En griego
+
+*ra-GAU* — el acento va en *GAU*.
+
+*Lucas* escribe (*Ragau* / Ῥαγαύ). En medio del nombre hebreo hay una *ʿ*, un sonido apretado en el fondo de la garganta. El griego no tiene letra para ella. Aquí no la ha dejado caer: ha puesto una *g* en su lugar.
+
+Las vocales han cambiado también, y el nombre no recibe terminación.
+
 ## Ver también
 
 Su línea: [[Pèlèg]], su padre; [[Serug|Səřūg]], su hijo; luego [[Naḥor-fils-de-Serug|Nāḥōř]], [[Tèřaḥ]] y [[ʾAvřām]].
@@ -40,7 +48,9 @@ Su línea: [[Pèlèg]], su padre; [[Serug|Səřūg]], su hijo; luego [[Naḥor-f
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí cinco veces. Los totales son sumas hechas sobre *Génesis* 11:10-25.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 232: el nombre abreviado, el nombre de dios y el pueblo de los *Ruʾua*, tres hipótesis.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada רְעוּ: un nombre propio, quizá el de un dios.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 7466 · רְעוּ
+G4466 · Ῥαγαύ

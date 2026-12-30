@@ -12,7 +12,7 @@
 
 ## La ciudad
 
-Es el gran puerto de [[Mitsrayim|Mitsřayim]]. Un dique une la costa con una isla y forma dos puertos. En la isla, una torre de piedra blanca de más de 100 metros de alto, el Faro. En tiempos de [[Shaʾul-de-Tarsos|Shāʾūl]], solo [[Rome|Rōmē]] es más grande. Muchos [[Yehudah|Yəhūdīm]] viven allí, en su propio barrio, con sus sinagogas.
+Es el gran puerto de [[Mitsrayim|Mitsřayim]]. Un dique une la costa con una isla y forma dos puertos. En la isla, una torre de piedra blanca de más de 100 metros de alto, el Faro. En tiempos de [[Shaʾul-de-Tarsos|Shāʾūl]], solo [[Rome|Rōmē]] es más grande. Muchos [[Ioudaioi|Yəhūdīm]] viven allí, en su propio barrio, con sus sinagogas.
 
 ==Allí se tradujo la Biblia hebrea al griego==, a partir del siglo III antes de nuestra era. Esa traducción se llama la Septuaginta. [[Shaʾul-de-Tarsos|Shāʾūl]] la cita a menudo en sus cartas.
 
@@ -33,9 +33,9 @@ Su hombre: [[Apollos|Apollōs]]. Su país: [[Mitsrayim|Mitsřayim]]. Otra ciudad
 ## Cómo lo sabemos
 
 - ==El texto griego==, en la edición [SBLGNT](https://sblgnt.com/), 2010. El nombre de la ciudad no está; «alejandrino» o «de Alexandreia» aparece cuatro veces, siempre en los *Hechos*.
-- [«Alexandria», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/alexandria.html), 1939: la fundación, el dique, la torre, el barrio de los [[Yehudah|Yəhūdīm]] y la traducción griega.
+- [«Alexandria», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/alexandria.html), 1939: la fundación, el dique, la torre, el barrio de los [[Ioudaioi|Yəhūdīm]] y la traducción griega.
 - [«Antioch, in Syria», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/antioch-in-syria.html), 1939: las tres ciudades más grandes del imperio, Rōmē, Alexandreia, Antiokheia.
 
 ## Source
 
-— · Ἀλεξάνδρεια
+G221 · Ἀλεξανδρεύς

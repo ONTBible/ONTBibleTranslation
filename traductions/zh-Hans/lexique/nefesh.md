@@ -69,3 +69,6 @@ nefesh · ha-nefesh · nafshi · nafshekha · nafsho · ve-nafsho · nefesh ḥa
 ## Source
 
 5315 · נֶפֶשׁ
+
+Nature : mot
+Thème : corps

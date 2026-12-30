@@ -50,3 +50,6 @@
 ## Source
 
 6190 · עָרְלָה
+
+Nature : mot
+Thème : corps

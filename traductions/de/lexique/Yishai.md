@@ -24,6 +24,14 @@ Dann wird sein Name im Mund der Gegner ==zu einem Mittel, seinen Sohn herabzuset
 
 [[Yeshaʿyahu|Yəshaʿyāhū]] nimmt genau diesen Namen wieder auf. „*Ein Zweig wird aus dem Stumpf von Yishay hervorgehen*“ (*Jesaja* 11:1): die *gèzaʿ*, das, was von einem gefällten Baum bleibt. Der **nāvīʾ** sagt nicht „der Stumpf von [[Dawid|Dāwid]]“. Er geht zurück ==bis zu dem Mann aus [[Beit-Leḥem|Béth Lèḥèm]]==, dem aus der Zeit vor dem Königtum, und von dort lässt er den Trieb neu ausschlagen. Weiter hinten steht „*die Wurzel von Yishay*“ wie ein Feldzeichen für die Völker da (*Jesaja* 11:10) — ein Vers, den *Römer* 15:12 zitiert.
 
+## Auf Griechisch
+
+*i-éss-SSAI* — betont wird *SSAI*.
+
+Das Neue Testament nennt ihn (*Iessai* / Ἰεσσαί). Das Griechische hat den Laut *sh* nicht: Es hat ein doppeltes *s* gesetzt. Das *yi* am Anfang wird *ie* geschrieben.
+
+Den Schluss, *-ay*, hört man noch. Der Name hat keine griechische Endung: Er behält überall dieselbe Form, von *Matthäus* bis zum Brief an die *Römer*.
+
 ## Siehe auch
 
 Der Sohn: [[Dāwid]]. Die Linie: [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. Die Stadt: [[Beit-Leḥem|Béth Lèḥèm]]. Der, der zu ihm kommt: [[Shemuʾel|Shəmūʾél]]. Der **nāvīʾ** des Stumpfes: [[Yeshaʿyahu|Yəshaʿyāhū]].
@@ -41,3 +49,4 @@ Der Sohn: [[Dāwid]]. Die Linie: [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. Die S
 ## Source
 
 3448 · יִשַׁי
+G2421 · Ἰεσσαί

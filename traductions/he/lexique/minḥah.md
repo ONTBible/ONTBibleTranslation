@@ -50,3 +50,6 @@
 ## Source
 
 4503 · מִנְחָה
+
+Nature : mot
+Thème : Temple et offrande

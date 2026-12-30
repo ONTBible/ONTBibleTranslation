@@ -35,6 +35,14 @@
 
 过了很久，[[Shekhem|Shəkhèm]]（舍淮姆）的人对该跟从谁有了分歧。一个叫 [[Gaʿal]]（加亚勒）的人喝了酒，嘲笑 [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]]（阿˘维¯麦列赫），喊道：“*去服事 [[Shekhem-fils-de-Ḥamor|Shəkhèm]]（舍淮姆）的父亲 Ḥămōř（海˘摩¯尔）的人吧！*”（*士师记* 9:28）。在这座城里，人们没有忘记他的名字。
 
+## 在希腊文里
+
+*hêm-MOR*——重音在 *MOR*。
+
+*使徒行传* 7:16 说到（*Hemmōr* / Ἑμμώρ）的儿子们。希腊文没有 *ḥ*，它变成了轻轻一口气，*h*。第一个元音是 *e*，*m* 双写。名字留着末尾的 *r*。
+
+在希伯来文里，谁听了都知道是“驴”。希腊文留住了声音，那个日常用的词却不见了。
+
 ## 另见
 
 儿子：[[Shekhem-fils-de-Ḥamor|Shəkhèm]]（舍淮姆）。
@@ -44,7 +52,9 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现十三次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 חֲמוֹר 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 2544。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 2544 · חֲמוֹר
+G1697 · Ἑμμώρ

@@ -16,6 +16,12 @@ Die Liste von *Lukas* 3 enthält drei davon. Der erste ist [[Yosef-epoux-de-Miry
 
 In den Familien nahm man die Namen der Alten gern wieder auf. Dieser hier ist der Sohn von [[Mattityah-fils-de-ʿAmos|Mattithyāh]] und der Vater von [[Ianna]]. Mehr weiß man nicht über ihn.
 
+## Auf Griechisch
+
+*i-o-SSÄF* — betont wird *SSÄF*.
+
+*Lukas* 3:24 schreibt (*Iōsēf* / Ἰωσήφ). Aus dem hebräischen *y* wird ein *i*, und am Ende kommt nichts dazu. In dieser langen Liste steht vor jedem Namen ein kleines Wort, *tou*, „des“, und verbindet den Sohn mit dem Vater.
+
 ## Siehe auch
 
 Das Haus: [[Mattityah-fils-de-ʿAmos|Mattithyāh]], der Vater.
@@ -45,5 +51,6 @@ Neun weitere Personen tragen ihn.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἰωσήφ. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

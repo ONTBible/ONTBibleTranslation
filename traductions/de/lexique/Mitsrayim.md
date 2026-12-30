@@ -32,6 +32,14 @@ Man geht nicht nach Mitsřayim, man ==steigt dorthin hinab==. Es ist das Verb *y
 
 Ein Kapitel früher wird angekündigt, dass die Nachkommen von [[ʾAvřām]] Fremde sein werden in einem Land, das nicht ihnen gehört, und dass man sie dort vierhundert Jahre lang ==beugen wird== (Genesis 15:13). Als das Buch Exodus von der Zwangsarbeit in Mitsřayim erzählt, ist es wieder dieses Verb (Exodus 1:11). ==Was der Mitsřīth angetan wurde, wird Mitsřayim antun.==
 
+## Auf Griechisch
+
+*AI-güp-toss* — betont wird *AI*.
+
+Das Neue Testament schreibt diesen Namen nicht um. Es verwendet den, den die Griechen dem Land gaben: (*Aiguptos* / Αἴγυπτος). Man muss *Mitsřayim* und *Aiguptos* nur nebeneinanderstellen: Es sind zwei verschiedene Namen für ein und dasselbe Land.
+
+Unser „Ägypten“ kommt vom griechischen Namen und nicht vom hebräischen.
+
 ## Siehe auch
 
 Das Haus: [[Ḥām]], der Vater, [[Koush|Kūsh]] und [[Kenaʿan|Kənaʿan]], die Brüder. Das Land im Süden, flussaufwärts: [[Patrusim|Pathřusīm]].
@@ -41,7 +49,9 @@ Das Haus: [[Ḥām]], der Vater, [[Koush|Kūsh]] und [[Kenaʿan|Kənaʿan]], die
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008, für alle angeführten Verse.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort מִצְרַיִם. Sie geben die assyrischen Namen und den arabischen und die beiden Erklärungen der Endung: die Zweizahl oder eine Endung für Orte.
 - [Salima Ikram, *Ancient Egypt*](https://assets.cambridge.org/97805218/59073/excerpt/9780521859073_excerpt.pdf), Cambridge University Press, Kapitel 1, Kasten „Egypt's Name“, für *Kemet* und „die Zwei Länder“.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 25-mal.
 
 ## Source
 
 4714 · מִצְרַיִם
+G125 · Αἴγυπτος

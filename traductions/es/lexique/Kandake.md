@@ -27,6 +27,6 @@ El que guarda su tesoro: [[Le-ministre-venu-de-Kush|el ministro venido de Kūsh]
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2582 · Κανδάκη
 
 Este nombre solo nos llega del griego del Nuevo Testamento: Κανδάκη.

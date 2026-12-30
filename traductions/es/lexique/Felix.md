@@ -22,7 +22,7 @@ Sin embargo, lo vuelve a llamar a menudo. El texto da la razón: espera que [[Sh
 
 ## Dos años sin decisión
 
-Pasan dos años. Otro gobernador, [[Festos|Fēstos]], ocupa su lugar. Fēlix se va sin haber juzgado. Quiere agradar a los [[Yehudah|Yəhūdīm]], y deja a [[Shaʾul-de-Tarsos|Shāʾūl]] encadenado (*Hechos de los Apóstoles* 24:27).
+Pasan dos años. Otro gobernador, [[Festos|Fēstos]], ocupa su lugar. Fēlix se va sin haber juzgado. Quiere agradar a los [[Ioudaioi|Yəhūdīm]], y deja a [[Shaʾul-de-Tarsos|Shāʾūl]] encadenado (*Hechos de los Apóstoles* 24:27).
 
 ## Ver también
 
@@ -35,6 +35,6 @@ Su **ʾishshāh**: [[Drousilla]].
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5344 · Φῆλιξ
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Φῆλιξ.

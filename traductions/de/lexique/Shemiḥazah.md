@@ -48,4 +48,6 @@ Wer das Urteil über ihn spricht: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh
 
 — · שמיחזה
 
+Langue : araméen
+
 Der Name ist aramäisch. Man liest ihn auf den Fragmenten aus Qumran, ohne Vokale (4Q203). Er kommt in keinem Buch des hebräischen Textes vor: Er hat also keine Nummer.

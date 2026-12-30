@@ -35,4 +35,4 @@ The one who goes there later: [[Kreskes|Krēskēs]]. The cities of the south: [[
 
 ## Source
 
-— · Γαλατία
+G1053 · Γαλατία

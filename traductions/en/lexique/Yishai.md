@@ -24,6 +24,14 @@ Then his name becomes, in the mouths of opponents, ==a way of lowering his son==
 
 [[Yeshaʿyahu|Yəshaʿyāhū]] takes up that name. “*A branch will come out of the stump of Yishay*” (*Isaiah* 11:1): the *gèzaʿ*, what remains of a tree that has been cut down. The **nāvīʾ** does not say “the stump of [[Dawid|Dāwid]]”. He goes back ==as far as the man of [[Beit-Leḥem|Béth Lèḥèm]]==, the one from before the kingship, and it is from there that he makes the shoot grow again. Further on, “*the root of Yishay*” stands up like a banner for the peoples (*Isaiah* 11:10) — a verse that *Romans* 15:12 quotes.
 
+## In Greek
+
+*ee-ays-SAHY* — the stress is on *SAHY*.
+
+The New Testament calls him (*Iessai* / Ἰεσσαί). Greek does not have the sound *sh*: it has put a double *s*. The *yi* at the start is written *ie*.
+
+The end, *-ay*, can still be heard. The name has no Greek ending: it keeps the same form everywhere, from *Matthew* to the letter to the *Romans*.
+
 ## See also
 
 His son: [[Dāwid]]. His line: [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. His town: [[Beit-Leḥem|Béth Lèḥèm]]. The one who comes to his house: [[Shemuʾel|Shəmūʾél]]. The **nāvīʾ** of the stump: [[Yeshaʿyahu|Yəshaʿyāhū]].
@@ -41,3 +49,4 @@ His son: [[Dāwid]]. His line: [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. His tow
 ## Source
 
 3448 · יִשַׁי
+G2421 · Ἰεσσαί

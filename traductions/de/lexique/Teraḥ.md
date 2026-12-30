@@ -25,6 +25,14 @@ Seine Bewegung bleibt unvollendet. Er nimmt [[ʾAvřāhām]], [[Sarai|Sāřay]] 
 
 ==Der Vater beginnt die Reise, die der Sohn vollenden wird.== Das *lèkh-ləkhā*, das *Bə-řéʾshīth* 12 eröffnet, setzt also keine Bewegung in Gang: ==Es nimmt eine unterbrochene Bewegung wieder auf==.
 
+## Auf Griechisch
+
+*THA-ra* — betont wird *THA*.
+
+*Lukas* schreibt (*Thara* / Θάρα), in seiner Liste der Vorfahren (3:34). Aus dem *t* von *Tèřaḥ* ist *th* geworden, und beide Vokale sind ein *a*.
+
+Das *ḥ* am Ende, dieser Hauch tief aus der Kehle, ist verschwunden: Der griechische Name endet auf dem Vokal.
+
 ## Siehe auch
 
 Das Haus: [[Naḥor-fils-de-Serug|Nāḥōř]], sein Vater, seine Söhne [[ʾAvřāhām]], [[Naḥor-fils-de-Teraḥ|Nāḥōř]] und [[Hāřān]], sein Enkel [[Lōt]].
@@ -38,7 +46,9 @@ Was seine Geschichte berührt: Ur der [[Kasdīm]] und die Verehrung des Mondes u
 - [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), Band 18, T, S. 483-484, unter dem Stichwort *turāḫu*, „Steinbock“.
 - [*Encyclopaedia Judaica*, Artikel „Terah“](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/terah), für die Spur des Mondes und für die Stadt in der Nähe von Ḥāřān.
 - [*Ancient Mesopotamian Gods and Goddesses*, Artikel „Nanna/Suen“](https://web.archive.org/web/20250115131043/https://oracc.museum.upenn.edu/amgg/listofdeities/nannasuen/index.html), Projekt Oracc, für den Mondgott in Ur und in Ḥāřān.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 8646 · תֶּרַח
+G2291 · Θάρα

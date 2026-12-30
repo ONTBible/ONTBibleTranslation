@@ -4,7 +4,7 @@
 
 *ko-SAM* — el acento va en *SAM*.
 
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 
 ## El **Shém**
 
@@ -29,6 +29,6 @@ Su hijo: [[Addi]].
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2973 · Κωσάμ
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κωσάμ.

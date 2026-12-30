@@ -32,6 +32,14 @@ The other book is that of [[Naḥum-le-naviʾ|Naḥūm]], and it is not gentle: 
 
 “*Nīnəwéh is laid waste, who will grieve for her?*” asks [[Naḥum-le-naviʾ|Naḥūm]] (3:7). ==The same city received both words.== The one that spares it, and the one that tells its end.
 
+## In Greek
+
+*nee-nayoo-EE-tehs* — the stress is on *EE*.
+
+Here the New Testament names the people who live in the city: (*Nineuitēs* / Νινευίτης), “man of Nīnəwéh”. The *w* of the Hebrew has become *u* in it. The ending *-itēs* says that someone comes from this city.
+
+The word appears there only in the plural, *Nineuitai*: those who turned back when they heard [[Yonah|Yōnāh]] (*Matthew* 12:41). Our “Ninevites” comes from there.
+
 ## See also
 
 The cities named with it: [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[Kelaḥ|Kèlaḥ]] and [[Resen|Řèsèn]].
@@ -43,6 +51,7 @@ The one who may have built it: [[Nimrod|Nimřod]]. The place [[Yonah|Yōnāh]] w
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it seventeen times.
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nineveh), 2nd ed., 2007, in the article “Nineveh”: the site across from Mosul, the hill of Nebi Yunus, the capital from Sennacherib on, the fall in 612.
 - [W. H. Bennett, “Nimrod”, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nimrod), 1911, volume 19, page 703: the two readings of *Genesis* 10:11.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 3 times.
 
 ## Formes
 
@@ -51,3 +60,4 @@ Nīnəwéh
 ## Source
 
 5210 · נִינְוֵה
+G3535 · Νινευίτης

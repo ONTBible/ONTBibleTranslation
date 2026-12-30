@@ -31,6 +31,14 @@ Después se le enferma el hijo y deja de respirar. [[ʾEliyyahu|ʾÉliyyāhū]] 
 
 Entre [[Tsidon|Tsīdon]] y [[Tsor|Tsoř]], a orillas del mar, cerca del pueblo libanés de Sarafand. Los arqueólogos han excavado la ciudad antigua.
 
+## En griego
+
+*SA-rep-ta* — el acento va en *SA*.
+
+*Lucas* escribe (*Sarepta* / Σάρεπτα). El griego no tiene el sonido *ts*: solo conserva la *s*. La *f* de *Tsāřəfath* se ha vuelto una *p*, y se ha añadido una *a* al final.
+
+*Lucas* precisa que la ciudad está en el país de [[Tsidon|Tsīdon]] (4:26).
+
 ## Ver también
 
 La mujer: [[La-veuve-de-Tsarefat|la viuda de Tsāřəfath]].
@@ -50,3 +58,4 @@ Las ciudades vecinas: [[Tsidon|Tsīdon]] y [[Tsor|Tsoř]].
 ## Source
 
 6886 · צָרְפַת
+G4558 · Σάρεπτα

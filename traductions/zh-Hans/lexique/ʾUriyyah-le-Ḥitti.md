@@ -44,6 +44,14 @@
 
 很久以后，*马太福音*一一写下 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的祖先。它没有写 [[Shelomoh|Shəlomoh]]（舍罗摩°）母亲的名字，只说她是“*ʾŪřiyyāh（乌¯哩伊雅¯°）的那一位*”（*马太福音* 1:6）。
 
+## 在希腊文里
+
+*u-RI-as*——重音在 *RI*。
+
+*马太福音* 1:6 在祖先名单里提到他：“*Ouriou 的那个女人*”。（*Ourias* / Οὐρίας）要表示“的”，就变成这个形式。希腊文用两个字母写 *u* 这个音，*-iyyāh* 变成了 *-ias*，是可以跟着句子变的词尾。
+
+*Yāh*，**YHWH** 的简短形式，在里面听不见了。
+
 ## 另见
 
 **ʾishshāh**（以什沙¯°）：[[Bat-Shevaʿ|Bath-Shèvaʿ]]（巴思-榭瓦鄂）。
@@ -61,9 +69,11 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 26 次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אוּרִיָּה 条。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · אוּרִיָּה
+G3774 · Οὐρίας
 
 叫这个名字的不止一个人；编号 223 是他们共用的。

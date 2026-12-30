@@ -27,6 +27,6 @@ Son: [[Malki-fils-d-Addi|Malkī]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G78 · Ἀδδί
 
 This name comes to us only from the Greek of the New Testament: Ἀδδί.

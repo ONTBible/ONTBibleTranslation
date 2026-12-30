@@ -15,7 +15,7 @@
 
 ## Volvía del campo
 
-Shimʿōn viene de [[Kurene|Kurēnē]], una ciudad de África, al occidente de [[Mitsrayim|Mitsřayim]]. Allí vivían [[Yehudah|Yəhūdīm]]. Ese día llega del campo y pasa por el camino, en [[Yerushalayim|Yəřūshālayim]]. Unos soldados se llevan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] para crucificarlo.
+Shimʿōn viene de [[Kurene|Kurēnē]], una ciudad de África, al occidente de [[Mitsrayim|Mitsřayim]]. Allí vivían [[Ioudaioi|Yəhūdīm]]. Ese día llega del campo y pasa por el camino, en [[Yerushalayim|Yəřūshālayim]]. Unos soldados se llevan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] para crucificarlo.
 
 Detienen a Shimʿōn y lo obligan a llevar la cruz (*Marcos* 15:21). Él no ha pedido nada. El ejército de [[Rome|Rōmē]] podía tomar a un transeúnte para un trabajo forzado. *Lucas* precisa que camina «*detrás de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*» (*Lucas* 23:26).
 
@@ -24,6 +24,14 @@ Detienen a Shimʿōn y lo obligan a llevar la cruz (*Marcos* 15:21). Él no ha p
 *Marcos* añade un detalle que los otros no tienen: Shimʿōn es «*el padre de [[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]] y de [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]]*». No dice quiénes son. Sus primeros lectores debían de conocerlos, pues.
 
 En una carta enviada a [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] saluda a un [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] (*Romanos* 16:13). ¿Es el hijo de Shimʿōn? No se puede saber, porque el nombre era corriente.
+
+## En griego
+
+*SI-mon* — el acento va en *SI*.
+
+Tres evangelios lo nombran, y todos escriben (*Simōn* / Σίμων). El griego no tiene la *sh*: puso una *s*. La *ʿ*, un sonido apretado en el fondo de la garganta, desapareció sin dejar rastro.
+
+En esos tres versículos se lee incluso *Simōna*: la *a* es una terminación griega, la del hombre al que toman y al que le ponen la carga.
 
 ## Ver también
 
@@ -54,5 +62,6 @@ Otras once personas lo llevan.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Σίμων. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

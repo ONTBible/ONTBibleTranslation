@@ -28,6 +28,6 @@ When he has finished, the king rises, then the governor, then Bernikē (*Acts of
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G959 · Βερνίκη
 
 This name comes to us only from the Greek of the New Testament: Βερνίκη.

@@ -44,6 +44,14 @@ Yiftāḥ（イィㇷターʿㇵ）は、この地の歴史を一つ一つ語っ
 
 Yiftāḥ（イィㇷターʿㇵ）は六年の間[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）を裁き、それから死にます。*サムエル記上* 12:11は、民を救い出すために**YHWH**が送った人々の中に、彼の名を挙げています。*ヘブライ書*も彼を挙げています（*ヘブライ書* 11:32）。
 
+## ギリシア語で
+
+*i-ef-THA-e* — *THA*を強く発音します。
+
+*ヘブライ書*は彼を(*Iefthae* / Ἰεφθάε)と呼びます。*f*は残り、*Yiftāḥ*（イィㇷターʿㇵ）の*t*は*th*になりました。
+
+ギリシア語には*ḥ*の音がありません。ヘブライ語が喉の奥から息を吐く名の終わりに、母音の*e*が書かれています。「開く」という動詞は、もう聞こえません。
+
 ## あわせて読む
 
 家：父[[Gilʿad-pere-de-Yiftaḥ|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）。
@@ -53,9 +61,11 @@ Yiftāḥ（イィㇷターʿㇵ）は六年の間[[Yisraʾel|Yisřāʾél]]（�
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は29回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יִפְתָּחの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、3316番。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · יִפְתָּח
+G2422 · Ἰεφθάε
 
 3316番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。

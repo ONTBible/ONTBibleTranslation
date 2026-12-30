@@ -18,7 +18,7 @@ Drei Tage nach seiner Ankunft im Land geht er hinauf nach [[Yerushalayim|Yəřū
 
 ## „Zum Kaiser wirst du gehen“
 
-Der Prozess beginnt gleich am Tag nach seiner Rückkehr. Die Anklagen sind schwer, und keine ist bewiesen. Fēstos will nun den [[Yehudah|Yəhūdīm]] gefallen. Er fragt [[Shaʾul-de-Tarsos|Shāʾūl]]: „*Willst du nach [[Yerushalayim|Yəřūshālayim]] hinaufgehen und dort vor mir darüber gerichtet werden?*“ (*Apostelgeschichte* 25:9).
+Der Prozess beginnt gleich am Tag nach seiner Rückkehr. Die Anklagen sind schwer, und keine ist bewiesen. Fēstos will nun den [[Ioudaioi|Yəhūdīm]] gefallen. Er fragt [[Shaʾul-de-Tarsos|Shāʾūl]]: „*Willst du nach [[Yerushalayim|Yəřūshālayim]] hinaufgehen und dort vor mir darüber gerichtet werden?*“ (*Apostelgeschichte* 25:9).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] begreift die Gefahr. Er ist römischer Bürger, und er nutzt sein Recht: Er beruft sich auf den Kaiser. Fēstos spricht mit seinen Beratern, dann antwortet er: „*Auf den Kaiser hast du dich berufen, zum Kaiser wirst du gehen*“ (*Apostelgeschichte* 25:12).
 
@@ -41,6 +41,7 @@ Die Sitzung geht zu Ende. Alle sind sich einig: Dieser Mann verdient weder den T
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5347 · Φῆστος
+G4201 · Πόρκιος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Φῆστος.

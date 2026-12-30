@@ -42,6 +42,14 @@ With [[Shiloh]], the sanctuary of [[ʾÈfřayim]] where the Mishkān stood: ==on
 
 *Nehemiah* 3:15 names a “pool of the *Shèlaḥ*”, near the king's garden. It is very probably the same place, but the vowels are different, and the dictionaries count it separately. And this *Shèlaḥ* is not [[Shèlaḥ]], the son of [[ʾAřpakhshad]], although he is written with the same letters and the same vowels.
 
+## In Greek
+
+*see-loh-AHM* — the stress is on *AHM*.
+
+Greek writes (*Silōam* / Σιλωάμ). It has neither the *sh* nor the *ḥ*: the first has become an *s*, the second is gone. At the end, we find an *m*, which the Hebrew does not have.
+
+The word “send”, which the Hebrew lets us hear, is lost. So *John* 9:7 has to translate the name: (*Apestalmenos* / Ἀπεσταλμένος), “sent”.
+
 ## See also
 
 The city: [[Yerushalayim|Yəřūshālayim]]. The king who dug: [[Ḥizqiyyāhū]]. The river of the Garden whose **shém** the spring bears: [[Gīḥōn]].
@@ -58,3 +66,4 @@ The other water in the city where people wait for a healing: [[Beit-Ḥesda|Bét
 ## Source
 
 7975 b · שִׁלֹחַ
+G4611 · Σιλωάμ

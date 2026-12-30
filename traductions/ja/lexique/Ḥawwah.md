@@ -43,6 +43,14 @@ ONTは、彼女の**shém**（シェーㇺ）を持つ書も訳しています�
 
 そして、園で何が起きたかを子どもたちに==語って聞かせる==のも、彼女です。食べたその瞬間に、身にまとっていた輝きがはがれ落ちたのを見た、と彼女は言います。
 
+## ギリシア語で
+
+*HEU-a* — *HEU*を強く発音します。
+
+新約聖書は彼女を(*Heua* / Εὕα)と呼びます。ギリシア語にない*ḥ*は、息の音*h*になりました。二重の*w*は母音の*u*になり、終わりの*h*は書かれません。この名は文の中で形が変わります。*第二コリント書* 11:3では*Heuan*です。
+
+日本語で知られる「エバ」も、もとをたどればこの形です。ギリシア語は名の音を残していますが、「生きている」は、もう聞こえません。
+
 ## あわせて読む
 
 彼女の息子たち：[[Qayin]]（ʿカイィン）、[[Hèvèl]]（ヘヴェㇽ゚）、[[Shet|Shéth]]（シェーㇲ゚）。
@@ -56,7 +64,9 @@ ONTは、彼女の**shém**（シェーㇺ）を持つ書も訳しています�
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、85から87ページ。名の古い形と、蛇という手がかりについて。彼はそれを、議論のあるものとして紹介しています。
 - [*Bereshit Rabbah*, 20, 11](https://www.sefaria.org/Bereshit_Rabbah.20.11)。*Ḥawwāh*（ʿハッワー）と、アラム語で「蛇」を言う*ḥiwyā*との言葉遊びについて。
 - [『アダムとエバの生涯』、ギリシア語版](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html)。道と獣については9章から13章、彼女の語りについては15章から30章。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 2332 · חַוָּה
+G2096 · Εὕα

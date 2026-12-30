@@ -59,6 +59,12 @@ He also leaves a word, the one that he and his sons pronounce over the people (*
 
 *Luke* 1:5 counts [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], the mother of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], ==among the daughters of ʾAhăřon== — and she bears the very name of ʾAhăřon's wife (*Exodus* 6:23). *Hebrews* 5:4 and 7:11 set his order over against that of [[Malkī-Tsèdèq]], the **kohén** without a line of descent in *Genesis* 14. *Hebrews* 9:4 remembers the staff that blossomed, kept in the ark of the **bəřīth**.
 
+## In Greek
+
+*ah-ah-ROHN* — the stress is on *ROHN*.
+
+Greek writes (*Aarōn* / Ἀαρών) for (*ʾAhăřon* / אַהֲרֹן). It has no *h* in the middle of a word: the breath drops out, and the two *a* sounds touch. Nothing is added at the end. So the name has the same form everywhere: in *Luke*, in *Actes des apôtres* and in the letter to the *Hebrews*.
+
 ## See also
 
 His house: [[Moshèh]] and [[Miryam-sœur-de-Mosheh|Miřyām]], his brother and his sister; [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]], his wife; [[Nādāv]], [[ʾĂvīhūʾ]] and [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], his sons; [[Pinḥas|Pīnəḥās]], his grandson.
@@ -75,7 +81,9 @@ His tribe: [[Léwī]]. The other **kohén**: [[Malkī-Tsèdèq]].
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אַהֲרֹן: it proposes no meaning for the name.
 - [Behind the Name](https://www.behindthename.com/name/aaron), under *Aaron*: an Egyptian origin that is probable, but unknown; and the readings through Hebrew, “high mountain” or “exalted”.
 - [Konrad D. Jenner and Geert Jan Veldman, *חֶרֶט*](https://sahd-online.com/words/cheret/), *Semantics of Ancient Hebrew Database*, 2025: the graving tool, the bag or the mold of *Exodus* 32:4. The authors prefer “to shape”.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 5 times.
 
 ## Source
 
 175 · אַהֲרֹן
+G2 · Ἀαρών

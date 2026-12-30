@@ -25,6 +25,6 @@ These last words suggest a small group that met, somewhere in [[Rome|Rōmē]], a
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G799 · Ἀσύγκριτος
 
 This name comes to us only from the Greek of the New Testament: Ἀσύγκριτος.

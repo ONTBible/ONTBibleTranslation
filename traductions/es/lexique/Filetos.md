@@ -23,6 +23,6 @@ Su palabra se extiende como una llaga que corroe, dice, y hace caer a algunos. �
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5372 · Φίλητος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Φίλητος.

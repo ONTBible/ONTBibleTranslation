@@ -42,6 +42,12 @@ Gavřīʾél（*Gavřīʾél* / גַּבְרִיאֵל）（加弗哩¯埃勒）
 
 另一个故事也是这个意思。[[Manoaḥ|Mānōaḥ]]（玛¯诺¯娅合）问 **YHWH** 的 **malʾākh**（玛勒阿¯赫）叫什么名字，听到的回答是：“*你为什么问我的* **shém**（谢姆）？*它是* pèlīʾ”，超出人能把握的（士师记 13:17-18）。那一位没有说出自己的名字。Gavřīʾél（加弗哩¯埃勒）却不同，他在但以理书和路加福音里是同一个名字；他说出了自己的名字，而==这个名字讲的是 **ʾÉl**（埃勒）==。
 
+## 在希腊文里
+
+*ga-bri-ÊL*——重音在 *ÊL*。
+
+*路加福音*叫他（*Gabriēl* / Γαβριήλ）。（*Gavřīʾél* / גַּבְרִיאֵל）（加弗哩¯埃勒）里的 *ʾ* 在希腊文里没有对应的字母：它丢掉了，*i* 和 *ē*（皑¯）连着读，声音中间不停。这个名字没有希腊文的词尾。在 *路加福音* 1:19 和 1:26，写法是一样的。
+
 ## 我们从哪里知道
 
 - ==希伯来文本==：列宁格勒抄本。这个名字在其中出现两次，在 但以理书 8:16 和 9:21。在 *Bəřīth Ḥădāshāh*（伯哩¯思·海˘达¯沙¯°）的希腊文里（SBL 版），也出现两次，在 路加福音 1:19 和 1:26。
@@ -49,7 +55,9 @@ Gavřīʾél（*Gavřīʾél* / גַּבְרִיאֵל）（加弗哩¯埃勒）
 - Marcus Jastrow，*A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*，1903 年，见同一条。“神的力量”就是从那里来的。
 - [R. H. Charles，*The Book of Enoch*，第 20 章](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_20)和[第 10 章](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10)。以诺一书里 Gavřīʾél（加弗哩¯埃勒）的职分，这里读的就是这个译本。
 - [拉希，*创世记注释*，32:30](https://www.sefaria.org/Rashi_on_Genesis.32.30)，十一世纪，讲名字随差事而变。[*Bəřéʾshīth Řabbāh*，78:4](https://www.sefaria.org/Bereishit_Rabbah.78.4) 是一部更早的拉比文集，里面已经这样说了，并且引用了 士师记 13:18。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 1403 · גַּבְרִיאֵל
+G1043 · Γαβριήλ

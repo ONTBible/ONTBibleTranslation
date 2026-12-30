@@ -39,6 +39,12 @@ Yōthām（约¯撒¯姆）葬在 [[Dawid|Dāwid]]（达¯威德）城。*列王
 
 他在世的时候，有三位 **nəvīʾīm**（讷维¯以¯姆）说话：[[Yeshaʿyahu|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）、[[Hosheaʿ|Hōshéaʿ]]（荷¯谢娅鄂）和 [[Mikhah|Mīkhāh]]（米¯桦¯°）。他的名字也在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）祖先的名单里（*马太福音* 1:9）。
 
+## 在希腊文里
+
+*i-o-a-THAM*——重音在 *THAM*。
+
+希伯来文的（*Yōthām* / יוֹתָם）（约¯撒¯姆），*马太福音* 1:9 写作（*Iōatham* / Ἰωαθάμ）。*y* 变成了 *i*，*th* 留着，希腊文没有加词尾。但是中间多了一个 *a*：希伯来文念两个音节，希腊文念四个。
+
 ## 另见
 
 父母：父亲 [[ʿUzziyyahu|ʿUzziyyāhū]]（伍兹济伊雅¯胡¯），母亲 [[Yerushaʾ|Yəřūshāʾ]]（耶噜¯沙¯′）。
@@ -57,9 +63,11 @@ Yōthām（约¯撒¯姆）葬在 [[Dawid|Dāwid]]（达¯威德）城。*列王
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 19 次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יוֹתָם 条。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 — · יוֹתָם
+G2488 · Ἰωαθάμ
 
 叫这个名字的不止一个人；编号 3147 是他们共用的。

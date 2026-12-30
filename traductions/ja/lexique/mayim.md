@@ -60,3 +60,6 @@ mayim · ha-mayim
 ## Source
 
 4325 · מַיִם
+
+Nature : mot
+Thème : terre et ciel

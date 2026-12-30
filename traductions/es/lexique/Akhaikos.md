@@ -24,6 +24,6 @@ Akhaikos es nombrado en último lugar. Quizá pertenecía a la casa de [[Stefana
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G883 · Ἀχαϊκός
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀχαϊκός.

@@ -31,6 +31,7 @@ One other person bears it.
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2424 · Ἰησοῦς
+G2459 · Ἰοῦστος
 
 This name comes to us only from the Greek of the New Testament: Ἰοῦστος.

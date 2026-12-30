@@ -44,3 +44,5 @@ The two words together appear only five times: four times in this scene, once in
 ## Source
 
 410 + 5945 b · אֵל עֶלְיוֹן
+
+Nature : mot

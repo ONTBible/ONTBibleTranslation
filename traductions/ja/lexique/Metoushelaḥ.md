@@ -28,6 +28,14 @@
 
 ほかの古い本文は、違う数え方をします。サマリア五書は彼に720年を与え、それでも彼は水の年に死にます。七十人訳の古い写本のいくつかでは、彼は167歳で息子をもうけます。そうすると彼は、箱舟に乗らなかったのに、==**mabbūl**（マッブーㇽ゚）の後も十四年==生きたことになります。別の写本では、ヘブライ語本文と同じ187です。おそらく、数えてみた写し手が直したのでしょう。
 
+## ギリシア語で
+
+*ma-thu-sa-LA* — *LA*を強く発音します。
+
+*ルカ福音書*は、彼を(*Mathousala* / Μαθουσαλά)と呼びます。ヘブライ語の音のうち、二つがギリシア語にはありません。*sh*は*s*になります。終わりの*ḥ*は落ち、名は母音*a*で止まります。
+
+語尾は足されていません。フランス語の「Mathusalem」は、この形の初めの部分を残しています。
+
 ## あわせて読む
 
 家：父[[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]（ʿハ˘ノーッㇹ）、息子[[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]]（レ゚メッㇸ）、孫[[Noaḥ]]（ノァʿㇵ）。
@@ -41,6 +49,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。数字は*創世記* 5:25-28と7:6のもので、ここで足し合わせました。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、132ページから134ページ。「投げ槍の人」をふつうの説明として挙げ、神の名と見ることを提案し、ヘブライ語本文、サマリア五書、七十人訳の数字を比べています。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מְתוּשֶׁלַחの項。「投げ槍の人」に疑問符をつけ、バビロニア起源のほうがありそうだと見ています。שֶׁלַחの項は「投げ槍、武器」です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Formes
 
@@ -49,3 +58,4 @@ Məthūshèlaḥ
 ## Source
 
 4968 · מְתוּשֶׁלַח
+G3103 · Μαθουσαλά

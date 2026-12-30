@@ -87,4 +87,7 @@ saʿir · seʿirim · la-seʿirim · u-seʿirim · we-saʿir · we-la-seʿirim �
 
 8163 c · שָׂעִיר
 
+Nature : mot
+Thème : bêtes et plantes
+
 Tres palabras se escriben de la misma manera, y los diccionarios las separan con una letra. 8163 a: «velludo», dicho del hombre de *Génesis* 27:11 y 27:23. 8163 b: el macho cabrío, 53 empleos. 8163 c, el de esta página: los cuatro empleos en que la palabra designa a unos seres, aquellos a quienes se sacrificaba y los que rondan las ruinas.

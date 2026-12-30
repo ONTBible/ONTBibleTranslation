@@ -51,6 +51,14 @@
 
 还有一块一世纪的石牌，刻着阿拉米文：“[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）*王 ʿUzziyyāh（伍兹济伊雅¯°）的骸骨移到了这里。不要打开。*”==他死后七百年，还有人照料他的骸骨。==
 
+## 在希腊文里
+
+*o-ZI-as*——重音在 *ZI*。
+
+*马太福音* 1:8-9 叫他（*Ozias* / Ὀζίας）。开头的 *ʿ* 在希腊文里没有字母可写，*u* 变成了 *o*，双写的 *z* 变成单个。末尾的 *-iyyāhū* 缩成 *-ias*，可以跟着句子变：先是 *Ozian*，后是 *Ozias*。
+
+名字末尾那个 **YHWH** 的简短形式，听不见了。
+
 ## 另见
 
 他的家系：父亲 [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]]（阿˘玛茨雅¯°），孙子 [[ʾĀḥāz]]（阿¯海¯兹），祖先 [[Dāwid]]（达¯威德）。
@@ -71,10 +79,12 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עֻזִּיָּה 条：“我的力量是 Yāh”。
 - [弗拉维乌斯·约瑟夫斯，*犹太古史*](https://www.gutenberg.org/ebooks/2848)，第九卷第 10 章第 4 节。
 - [*Uzziah*](https://en.wikipedia.org/wiki/Uzziah)，维基百科：十九世纪就已为人所知的两枚印章，阿拉米文石牌，以及地震的痕迹。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 — · עֻזִּיָּהוּ
+G3604 · Ὀζίας
 
 叫这个名字的不止一个人；编号 5818 是他们共用的。
 

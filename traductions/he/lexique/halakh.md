@@ -45,3 +45,6 @@ halakh · wa-yelekh · hithallekh · lekh · lekh-lekha · holekh · wa-yithalle
 ## Source
 
 1980 + 3212 · הָלַךְ
+
+Nature : verbe
+Thème : mouvement et geste

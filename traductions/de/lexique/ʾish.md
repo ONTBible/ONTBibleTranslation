@@ -55,3 +55,6 @@ In der Mehrzahl sieht das Wort ganz anders aus: *ʾănāshīm*. Sie ist von eine
 ## Source
 
 376 · אִישׁ
+
+Nature : mot
+Thème : famille

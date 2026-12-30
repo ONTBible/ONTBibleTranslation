@@ -68,4 +68,6 @@ We do not know for certain. Some have proposed that two stories, one saying **ʾ
 
 3068 + 430 · יְהוָה אֱלֹהִים
 
+Nature : mot
+
 These are two words, and each has its number. *Genesis* 2 and 3 say them together.

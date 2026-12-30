@@ -52,6 +52,14 @@
 
 有一个古老的传统说，他在王 [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（默纳什榭°）手下被锯死。*ʾIggèřèth hā-ʿIvřīm* 数算那些忠信的人，里面有些人“*被锯开*”，没有写名字（*希伯来书* 11:37）。==希伯来圣经没有讲他是怎么死的。==
 
+## 在希腊文里
+
+*ê-sa-I-as*——重音在 *I*。
+
+新约叫他（*Ēsaias* / Ἠσαΐας）。开头的 *y* 没有了，*sh* 变成了 *s*，*ʿ* 没有写。末尾的 *-yāhū* 变成了 *-ias*，能随句子变化。
+
+这个 *-yāhū* 里原本带着 **YHWH** 的名字。在希腊文里，听不到了。中文的“以赛亚”，末尾也没有 *hū*。
+
 ## 另见
 
 同一个词根的：[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）、[[Hōshéaʿ]]（荷¯谢娅鄂）、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。
@@ -73,9 +81,11 @@
 - [“The Great Isaiah Scroll”](http://dss.collections.imj.org.il/isaiah)，以色列博物馆。网页展示整卷书，注明年代约在公元前 125 年，共五十四栏。
 - [*便西拉智训* 48:24](https://www.sefaria.org/Ben_Sira.48.24)，希伯来文本：“他凭着 **gəvūřāh**（葛武¯喇¯°）的 **řūaḥ**（噜¯娅合）看见末后的事”。
 - [*以赛亚殉道记*，第 5 章](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/the-martyrdom-of-isaiah/)，R. H. Charles 英译，1913 年：那里说他被木锯锯开。[《巴比伦塔木德》，*Yevamot* 49b](https://www.sefaria.org/Yevamot.49b) 也讲了他的死：Yəshaʿyāhū（耶沙鄂雅¯胡¯）藏在一棵香柏树里，王叫人把树锯断。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 22 次。
 
 ## Source
 
 — · יְשַׁעְיָהוּ
+G2268 · Ἠσαΐας
 
 叫这个名字的不止一个人；编号 3470 是他们共用的。

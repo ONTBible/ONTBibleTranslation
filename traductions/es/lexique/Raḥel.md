@@ -33,6 +33,14 @@ Siglos más tarde, cuando los hijos son llevados al exilio, [[Yirmeyahu|Yiřməy
 
 Y cuando, a la puerta de [[Beit-Leḥem|Béth Lèḥèm]], los ancianos expresan su deseo para la casa de [[Boʿaz]] y de [[Rut|Řūth]], nombran a las dos hermanas juntas: «*como Řāḥél y como [[Leʾah|Léʾāh]], que entre las dos construyeron la casa de [[Yisřāʾél]]*» (*Rut* 4:11).
 
+## En griego
+
+*ra-KHEL* — el acento va en *KHEL*.
+
+*Mateo* escribe (*Rakhēl* / Ῥαχήλ). El griego no tiene la *ḥ*, ese soplo del fondo de la garganta. Ha puesto en su lugar su letra *kh*. El resto no se ha movido, y el nombre no recibe terminación.
+
+En hebreo, *Řāḥél* es también la palabra de todos los días para la oveja. En griego, ya no es más que un nombre. Nuestro «Raquel» guarda la huella de esa *kh*, en el sonido *k*.
+
 ## Ver también
 
 Su casa: [[Lāvān]], su padre; [[Léʾāh]], su hermana; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], su **ʾīsh**; [[Yosef-fils-de-Yaʿaqov|Yōséf]] y [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], sus hijos.
@@ -50,3 +58,4 @@ El verbo de los que esquilan las ovejas: **gāzaz**.
 ## Source
 
 7354 · רָחֵל
+G4478 · Ῥαχήλ

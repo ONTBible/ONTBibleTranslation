@@ -37,6 +37,14 @@ The text speaks to the king of a real city, and gives him a story that goes back
 
 The city is still there in the time of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. People come from the region of Tsoř and [[Tsidon|Tsīdon]] to hear him (*Mark* 3:8). He himself goes into this territory, where a woman who is not from [[Yisřāʾél]] asks him for the crumbs that fall from the table (*Mark* 7:24-30). Later, a boat unloads its cargo at Tsoř; the travellers find disciples there and stay seven days, then everyone, ==women and children included==, walks with them out of the city and kneels on the shore to pray (*Acts of the Apostles* 21:3-6).
 
+## In Greek
+
+*TÜ-rohs* — the stress is on *TÜ*.
+
+In Greek, the city is called (*Turos* / Τύρος). The *ts* of *Tsoř* has become a *t*, and the *o* a *u*. The ending *-os* can change with the role of the name in the sentence. Its inhabitants are the (*Turioi* / Τύριοι).
+
+*Matthew* 11:21 names it beside [[Tsidon|Tsīdon]]. The two Hebrew names begin with the same letter, *ts*. In Greek, one begins with *t*, the other with *s*.
+
 ## See also
 
 Its neighbour: [[Tsīdon]]. What it supplied: the cedars of the [[Levanon|Ləvānōn]]. The one who besieged it: [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Its soldiers from far away: [[Pāřas]]. What it said of itself: **kālīl**.
@@ -47,7 +55,9 @@ Its neighbour: [[Tsīdon]]. What it supplied: the cedars of the [[Levanon|Ləvā
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under צֹר. The name is written the same way in Phoenician, and *Ṣurru* in Assyrian, as early as the Amarna letters. Klein gives the common word *tsoř* the meaning “*rock, flint*”.
 - [Pliny the Elder, *Natural History*, V, 76](https://en.wikisource.org/wiki/Natural_History_%28Rackham,_Jones,_%26_Eichholz%29/Book_5): the island was separated from the land by a very deep arm of the sea, seven hundred paces wide. [Strabo, *Geography*, XVI, 2, 23](https://www.gutenberg.org/ebooks/44886), tells of Alexander's causeway and of the two harbours.
 - [The Septuagint, Greek text of the Brenton edition](https://ebible.org/grcbrent/EZK28.htm), *Ezekiel* 28:14 — “*with the cherub, I placed you on the holy mountain of God*”.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 12 times.
 
 ## Source
 
 6865 · צֹר
+G5184 · Τύρος

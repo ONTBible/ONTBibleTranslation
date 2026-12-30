@@ -45,6 +45,14 @@
 
 彼は十七年治めます。*歴代誌下*は、一文で彼を裁きます。彼は**řaʿ**（ラʿァ）を行った、「***YHWH**を探し求めるために、自分の**lév**（レ゚ーヴ）を堅くしなかったからである*」（*歴代誌下* 12:14）。彼の名は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の先祖の一覧にもあります（*マタイ福音書* 1:7）。
 
+## ギリシア語で
+
+*ro-bo-AM* — *AM*を強く発音します。
+
+*マタイ福音書*は(*Roboam* / Ῥοβοάμ)と書きます。ヘブライ語には、ギリシア語にない喉の音が二つあります。*ḥ*と*ʿ*（ʿァ）です。どちらも消えました。*v*は文字*b*で書かれ、初めのほうの母音は*o*になりました。
+
+終わりの*-am*は残っています。けれどもギリシア語では、もう「民」、*ʿam*を言っていません。フランス語の「Roboam」は、ここから来ています。
+
 ## あわせて読む
 
 両親：父[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、母[[Naʿamah-mere-de-Reḥavʿam|Naʿămāh]]（ナʿア˘マー）。
@@ -60,7 +68,9 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は50回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、רְחַבְעָםの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、7346番。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 7346 · רְחַבְעָם
+G4497 · Ῥοβοάμ

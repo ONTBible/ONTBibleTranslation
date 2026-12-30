@@ -34,6 +34,14 @@ Years later, [[Dāwid]] is hiding in a cave, and a garrison of the [[Pelishtim|P
 
 *Micah* 5:1 (5:2) addresses her: “*and you, Béth Lèḥèm [[ʾEfratah|ʾÈfřāthāh]], too small to be counted among the thousands of* [[Yehudah|Yəhūdāh]], *from you will come out for me the one who will govern* [[Yisřāʾél]] *— and his origins are from of old, from the days of* **ʿōlām**.” *Matthew* 2 cites this verse for the birth of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]; *Luke* 2:4 calls Béth Lèḥèm “*the city of* [[Dāwid]]”. And when the king has the children of the town killed, *Matthew* 2:18 goes back to *Jeremiah* 31:15, where ==[[Řāḥél]] weeps for her children== — she who is buried on this road.
 
+## In Greek
+
+*behth-LAY-aym* — the stress is on *LAY*.
+
+The two words of (*Béth Lèḥèm* / בֵּית לֶחֶם) become a single word in Greek: (*Bēthleem* / Βηθλέεμ). The *ḥ*, which Greek does not have, has dropped out, and two *e*'s now stand side by side in its place. The name has no Greek ending.
+
+Our “Bethlehem” has an “h” in the middle that this Greek form does not write. The house and the bread are no longer heard in it.
+
 ## See also
 
 Those who come from it: [[Dāwid]], [[Yishai|Yishay]], [[Boʿaz]], [[Naʿomi|Noʿŏmī]], [[Rut|Řūth]].
@@ -57,3 +65,4 @@ Béth Lèḥèm
 ## Source
 
 1035 · בֵּית לֶחֶם
+G965 · Βηθλέεμ

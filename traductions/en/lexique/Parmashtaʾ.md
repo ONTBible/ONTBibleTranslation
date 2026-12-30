@@ -16,7 +16,7 @@
 
 The list of the sons of [[Haman|Hāmān]] takes up three verses. Pařmashtāʾ opens the last one (*Esther* 9:9).
 
-These ten men are not counted with the other dead of [[Shushan|Shūshan]]. There are the five hundred, not one of whom has a name, and there are “*the ten sons of [[Haman|Hāmān]]*”, named one by one. Their father had declared himself the enemy of all the [[Yehudah|Yəhūdīm]]. The book is careful to say that his house is finished.
+These ten men are not counted with the other dead of [[Shushan|Shūshan]]. There are the five hundred, not one of whom has a name, and there are “*the ten sons of [[Haman|Hāmān]]*”, named one by one. Their father had declared himself the enemy of all the [[Ioudaioi|Yəhūdīm]]. The book is careful to say that his house is finished.
 
 ## See also
 

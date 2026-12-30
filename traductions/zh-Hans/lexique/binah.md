@@ -67,3 +67,6 @@
 ## Source
 
 998 · בִּינָה
+
+Nature : mot
+Thème : pensée et désir

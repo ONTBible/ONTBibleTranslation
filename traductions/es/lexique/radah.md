@@ -57,3 +57,6 @@ Y en el capítulo siguiente, el encargo cambia de palabras. Lo ponen en el Jard�
 ## Source
 
 7287 a · רָדָה
+
+Nature : verbe
+Thème : royauté et guerre

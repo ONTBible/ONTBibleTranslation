@@ -72,8 +72,11 @@
 
 ## Formes
 
-עִנָּה · עִנּוּ · וְעִנּוּ · וְעִנִּיתֶם · וַתְּעַנֶּהָ · וְהִתְעַנִּי · עַנֹּתוֹ · יְעַנּוּ · עַנֹּתְךָ · תְּעַנּוּן · עַנֵּה · מְעַנַּיִךְ
+ʿinnah · ʿinnu · we-ʿinnu · we-ʿinnitem · wa-teʿanneha · we-hitʿanni · ʿannoto · yeʿannu · ʿannotekha · teʿannun · ʿanneh · meʿannayikh
 
 ## Source
 
 6031 b · עָנָה
+
+Nature : verbe
+Thème : mouvement et geste

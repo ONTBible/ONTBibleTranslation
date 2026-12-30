@@ -21,6 +21,12 @@ Er erinnert an zwei Männer, die viele Leute mitgerissen hatten; dann starben si
 
 Später sagt [[Shaʾul-de-Tarsos|Shāʾūl]], dass er in [[Yerushalayim|Yəřūshālayim]] aufgewachsen ist und „*zu den Füßen von Gamlīʾél*“ gelernt hat (*Apostelgeschichte* 22:3). Der Schüler saß auf dem Boden, vor dem Lehrer.
 
+## Auf Griechisch
+
+*ga-ma-li-ÄL* — betont wird *ÄL*.
+
+Der griechische Name ist (*Gamaliēl* / Γαμαλιήλ). Er hat einen Vokal mehr als der hebräische: Ein *a* schiebt sich zwischen das *m* und das *l*. Das *ʾ* von (*Gamlīʾél* / גַּמְלִיאֵל) wird nicht mehr geschrieben, und *i* und *ē* folgen direkt aufeinander. Eine griechische Endung gibt es nicht: Die Form ist in *Apostelgeschichte* 5:34 und 22:3 dieselbe.
+
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
@@ -36,5 +42,6 @@ Eine weitere Person trägt ihn.
 ## Source
 
 — · גַּמְלִיאֵל
+G1059 · Γαμαλιήλ
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Γαμαλιήλ. Das Hebräische, das hier steht, ist der Name, der dahinter steht.
+Das Hebräische hier ist der Name, der dahintersteht.

@@ -37,6 +37,6 @@ Anderswo ist die Entscheidung gefallen: „*Tukhikos habe ich nach [[Efesos]] ge
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5190 · Τυχικός
 
 Diesen Namen kennen wir nur aus dem Griechischen des Neuen Testaments: Τυχικός.

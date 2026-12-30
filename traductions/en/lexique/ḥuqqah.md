@@ -57,3 +57,6 @@ But an engraver can never ==add== stone. If he makes a mistake, he has to cut de
 ## Source
 
 2708 · חֻקָּה
+
+Nature : mot
+Thème : justice et faute

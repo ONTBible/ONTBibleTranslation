@@ -37,6 +37,14 @@ El texto habla al rey de una ciudad real, y le atribuye una historia que se remo
 
 La ciudad sigue ahí en tiempos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Viene gente de la región de Tsoř y de [[Tsidon|Tsīdon]] para oírlo (*Marcos* 3:8). Él mismo pasa por ese territorio, donde una mujer que no es de [[Yisřāʾél]] le pide las migajas que caen de la mesa (*Marcos* 7:24-30). Más tarde, un barco descarga su mercancía en Tsoř; allí encuentran discípulos, se quedan siete días, y luego todos, ==mujeres y niños incluidos==, acompañan a los viajeros fuera de la ciudad y se arrodillan en la orilla para orar (*Hechos de los Apóstoles* 21:3-6).
 
+## En griego
+
+*TÜ-ros* — el acento va en *TÜ*.
+
+En griego, la ciudad se llama (*Turos* / Τύρος). La *ts* de *Tsoř* se ha vuelto una *t*, y la *o* una *u*. La terminación *-os* permite declinar el nombre. Sus habitantes son los (*Turioi* / Τύριοι).
+
+*Mateo* 11:21 la nombra al lado de [[Tsidon|Tsīdon]]. Los dos nombres hebreos empiezan por la misma letra, *ts*. En griego, uno empieza por *t*, el otro por *s*.
+
 ## Ver también
 
 Su vecina: [[Tsīdon]]. Lo que proporcionó: los cedros del [[Levanon|Ləvānōn]]. El que la sitió: [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Sus soldados venidos de lejos: [[Pāřas]]. Lo que ella decía de sí misma: **kālīl**.
@@ -47,7 +55,9 @@ Su vecina: [[Tsīdon]]. Lo que proporcionó: los cedros del [[Levanon|Ləvānōn
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada צֹר. El nombre se escribe igual en fenicio, y *Ṣurru* en asirio, desde las cartas de Amarna. Klein da a la palabra común *tsoř* el sentido de «*roca, pedernal*».
 - [Plinio el Viejo, *Historia natural*, V, 76](https://en.wikisource.org/wiki/Natural_History_%28Rackham,_Jones,_%26_Eichholz%29/Book_5): la isla estaba separada de la tierra por un brazo de mar muy profundo, de setecientos pasos de ancho. [Estrabón, *Geografía*, XVI, 2, 23](https://www.gutenberg.org/ebooks/44886), cuenta la calzada de Alejandro y los dos puertos.
 - [La Septuaginta, texto griego de la edición Brenton](https://ebible.org/grcbrent/EZK28.htm), *Ezequiel* 28:14 — «*con el querub, te puse en la montaña santa de Dios*».
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 12 veces.
 
 ## Source
 
 6865 · צֹר
+G5184 · Τύρος

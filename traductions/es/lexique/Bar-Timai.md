@@ -39,8 +39,10 @@ Oye que es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de [[Natsrat|Nātsəřath]], y se 
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G924 · Βαρτιμαῖος
 
-El nombre solo nos llega por el griego de *Marcos*, Βαρτιμαῖος, que *Marcos* mismo despliega como «hijo de Timaios». ==No se le puede atribuir ningún número de Strong==, y no se puede dar ninguna forma aramea con vocales sin inventarla.
+Langue : araméen
+
+El nombre solo nos llega por el griego de *Marcos*, Βαρτιμαῖος, que *Marcos* mismo despliega como «hijo de Timaios». ==No se le puede atribuir ningún número hebreo==, y no se puede dar ninguna forma aramea con vocales sin inventarla.
 
 El primer elemento, *bař*, está en la Biblia hebrea: 1247, en los capítulos arameos de *Esdras* y de *Daniel*.

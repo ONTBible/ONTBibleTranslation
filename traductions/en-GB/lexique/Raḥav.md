@@ -40,6 +40,16 @@ When the city falls, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] has her brought out
 
 *Hebrews* 11:31 counts her among those who stood firm through **ʾĕmūnāh**: she did not perish with the others, having received the spies with **shālōm**. *James* 2:25 mentions her for her acts: she received the envoys and ==sent them out by another way==. These two write Ῥαάβ, with no trace of the het.
 
+## In Greek
+
+*rah-AHB* — the stress is on *AHB*.
+
+*rah-KHAHB* — the stress is on *KHAHB*.
+
+The Greek has two ways of writing this name: (*Rakhab* / Ῥαχάβ) in *Matthew*, (*Raab* / Ῥαάβ) in *Hebrews* and in *James*. In the second, the two *a* sounds touch, where the Hebrew had its breath.
+
+Both forms end with a *b*. Hebrew writes *b* and *v* with the same letter, and here it is pronounced *v*.
+
 ## See also
 
 The city: [[Yeriḥo|Yəřīḥō]]. The one who spares her: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Her son according to *Mattithyāhū*: [[Boʿaz]].
@@ -52,9 +62,12 @@ Not to be confused with her: *řahav*, the monster of the waters, with a he.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under רָחָב, “*broad*”, and רַהַב, “*storm, arrogance*”: two different roots.
 - [The Targum Jonathan of *Joshua* 2:1](https://www.sefaria.org/Targum_Jonathan_on_Joshua.2.1), for the innkeeper.
 - ==The Greek text== of the SBL edition (2010). Ῥαχάβ in *Matthew* 1:5, Ῥαάβ in *Hebrews* 11:31 and *James* 2:25.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 3 times.
 
 ## Source
 
 7343 · רָחָב
+G4460 · Ῥαάβ
+G4477 · Ῥαχάβ
 
 The monster of the waters is another word, and the dictionaries number it separately (7294, and 7293 in *ʾIyyōv* and in *Isaiah* 30:7): a he, not a het.

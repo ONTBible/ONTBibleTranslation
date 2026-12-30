@@ -32,6 +32,12 @@
 
 *ゼファニヤ書* 2:4は、この町の名で言葉遊びをします。*ʿAzzāh（ʿアッザー）ʿăzūvāh thihyèh*、「*ʿAzzāh（ʿアッザー）は見捨てられる*」。耳で聞くと、二つの語はくっつくほど似ています。==名が強さを思わせるとすれば、**nāvīʾ**（ナーヴィーʾ）はそこに、見捨てられることを響かせます。==
 
+## ギリシア語で
+
+*GA-za* — *GA*を強く発音します。
+
+新約聖書がこの町の名を挙げるのは一度だけ、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）から下る道の話の中です（*使徒言行録* 8:26）。(*Gaza* / Γάζα)（ガザ）です。初めの*ʿ*（ʿァ）は*g*になりました。ヘブライ語の二重の*z*は一つになり、終わりの*h*は消えました。この名は、ギリシア語の語と同じように、文の中で形が変わります。この節は*eis Gazan*、「ガザへ」と書いています。
+
 ## あわせて読む
 
 となりの町：[[Gerar|Gəřāř]]（ゲ˘ラーㇽ）。
@@ -44,7 +50,9 @@
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/gaza)、第2版、2007年、「Gaza」の項：トトメス3世からのエジプトの拠点、それからペリシテ人の町。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עַזָּהの項：ギリシア語、アラビア語、アッシリア語の形、そして五つの町のうちいちばん南だということ。
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Gaza)、Zondervan社、「Gaza」の項：「強い」という意味、そして隊商と軍隊の道。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 5804 · עַזָּה
+G1048 · Γάζα

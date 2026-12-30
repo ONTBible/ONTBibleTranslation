@@ -51,3 +51,6 @@ La palabra vuelve siete veces mientras regatea. Todo depende de ellos: ==diez pe
 ## Source
 
 6662 · צַדִּיק
+
+Nature : mot
+Thème : justice et faute

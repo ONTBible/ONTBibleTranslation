@@ -69,3 +69,6 @@ And the king they are waiting for? *Zechariah* 9:9 shows him entering the city: 
 ## Source
 
 6041 · עָנִי
+
+Nature : mot
+Thème : taille et qualité

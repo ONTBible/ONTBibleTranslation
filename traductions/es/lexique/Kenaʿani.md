@@ -29,6 +29,14 @@ Lo vuelves a encontrar una página más adelante, en [[Bavel|Bāvèl]]: **YHWH**
 
 La palabra acabó por significar otra cosa: ==un comerciante==. La mujer de *Proverbios* 31:24 teje cinturones y los vende «*al kənaʿănī*». La gente de la costa comerciaba tanto que su nombre se había convertido en un oficio.
 
+## En griego
+
+*kha-na-NAI-os* — el acento va en *NAI*.
+
+En griego, el habitante de [[Kenaʿan|Kənaʿan]] es un (*Khananaios* / Χαναναῖος). La *k* se volvió *kh*, y la *ʿ* desapareció. El final *-aios* es griego: *Galilaios*, el hombre de [[Galil|Gālīl]], tiene el mismo.
+
+*Mateo* 15:22 emplea la forma femenina, *Khananaia* (Χαναναία), para una mujer que viene a pedir ayuda para su hija.
+
 ## Ver también
 
 El país: [[Kenaʿan|Kənaʿan]], y sus once hijos, de [[Tsidon|Tsīdon]] a [[Ḥamati|Ḥămāthī]].
@@ -39,7 +47,9 @@ El verbo de la dispersión: [[Bavel|Bāvèl]].
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí setenta y tres veces, incluido el comerciante.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada כְּנַעֲנִי: los dos sentidos, el habitante y el comerciante, con sus pasajes.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 3669 a · הַכְּנַעֲנִי
+G5478 · Χαναναῖος

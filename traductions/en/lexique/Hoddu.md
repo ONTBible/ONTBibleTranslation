@@ -16,7 +16,7 @@
 
 The book of *Esther* opens with a king who is measured by his lands. [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] reigns “*from Hoddū to [[Koush|Kūsh]], one hundred twenty-seven provinces*” (*Esther* 1:1). Hoddū is the far end of the east, [[Koush|Kūsh]] the far end of the south.
 
-The same phrase comes back later. [[Mordekhai|Mořdŏkhay]] has letters written that allow the [[Yehudah|Yəhūdīm]], the people of [[Yehudah|Yəhūdāh]] scattered through the empire, to defend themselves. They go out to all the provinces, “*from Hoddū to [[Koush|Kūsh]]*”, to each people in its own language (8:9). ==The first time, these words tell how great a king is. The second time, they tell how far help will reach.==
+The same phrase comes back later. [[Mordekhai|Mořdŏkhay]] has letters written that allow the [[Ioudaioi|Yəhūdīm]], the people of [[Yehudah|Yəhūdāh]] scattered through the empire, to defend themselves. They go out to all the provinces, “*from Hoddū to [[Koush|Kūsh]]*”, to each people in its own language (8:9). ==The first time, these words tell how great a king is. The second time, they tell how far help will reach.==
 
 ## How we know this
 

@@ -46,6 +46,14 @@ Y luego el texto calla. Cuando la casa queda acabada, el sexto año de [[Dareyaw
 
 *Mateo* 1:12-13 y *Lucas* 3:27 lo conservan en el linaje de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
+## En griego
+
+*zo-ro-ba-BEL* — el acento va en *BEL*.
+
+El griego escribe (*Zorobabel* / Ζοροβαβέλ) por (*Zəřubbāvèl* / זְרֻבָּבֶל). Las dos primeras vocales se vuelven *o*, y la *v* se vuelve *b*. No se añade nada al final.
+
+El hebreo deja oír en él [[Bavel|Bāvèl]]. Pero *Mateo* 1:12 llama a ese lugar *Babulōn*: en el mismo versículo, el nombre del hombre y el de la ciudad ya no se responden del todo.
+
 ## Ver también
 
 Los que le hablan: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Los que lo dejan partir: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
@@ -59,7 +67,9 @@ Lo que se le promete: **lāqaḥ**, **řūaḥ**.
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí veintiuna veces: siete en *Hageo*, cinco en *Esdras*, cuatro en *Zacarías*, tres en *Nehemías*, dos en *1 Crónicas*.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada זְרֻבָּבֶל. Probablemente el babilonio *Zēr-Bābili*, «*semilla de Babilonia*», un nombre frecuente en las inscripciones.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada פֶּחָה. El título de gobernador viene del acadio *paḫātu*.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 3 veces.
 
 ## Source
 
 2216 · זְרֻבָּבֶל
+G2216 · Ζοροβαβέλ

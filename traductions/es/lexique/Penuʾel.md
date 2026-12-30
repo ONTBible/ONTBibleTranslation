@@ -28,6 +28,14 @@ La escena está en el Templo de [[Yerushalayim|Yəřūshālayim]]. Una pareja vi
 
 [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] es una tribu del septentrión. Después de la caída de [[Shomron|Shoməřōn]], las *Crónicas* muestran todavía a algunos hombres de [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] que «*se humillaron y vinieron a* [[Yerushalayim|Yəřūshālayim]]» (*2 Crónicas* 30:11). Siglos más tarde, una familia de esa casa sabe todavía de qué tribu es, y su hija está en [[Yerushalayim|Yəřūshālayim]].
 
+## En griego
+
+*fa-nu-EL* — el acento va en *EL*.
+
+*Lucas* lo llama (*Fanouēl* / Φανουήλ). La *p* se ha vuelto *f*, y la primera vocal, brevísima en hebreo, se ha vuelto una *a* plena. La alef no se escribe: *ou*, que suena como nuestra *u*, y *ē* van seguidas.
+
+El griego no añade nada al final. La «faz de **ʾÉl**» ya no se oye. Nuestro «Fanuel» viene de ahí.
+
 ## Ver también
 
 Su hija: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]].
@@ -53,5 +61,6 @@ Otras dos personas lo llevan.
 ## Source
 
 — · פְּנוּאֵל
+G5323 · Φανουήλ
 
 Este hombre solo nos llega por el griego de *Lucas* 2:36, Φανουήλ. El nombre hebreo es el del lugar de *Génesis* 32, donde se explica [[Peniʾel|Pənīʾél]].

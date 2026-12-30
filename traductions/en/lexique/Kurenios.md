@@ -25,6 +25,6 @@ In those days, people did not count the years as we do. To date an event, they s
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2958 · Κυρήνιος
 
 This name comes to us only from the Greek of the New Testament: Κυρήνιος.

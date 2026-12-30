@@ -60,3 +60,6 @@ Comer también sella una paz. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] y [[Lavan
 ## Source
 
 398 · אָכַל
+
+Nature : verbe
+Thème : nourriture

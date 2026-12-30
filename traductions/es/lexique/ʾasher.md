@@ -58,3 +58,6 @@ No hay acuerdo. Para muchos, primero fue un nombre, «la huella, el lugar», com
 ## Source
 
 834 a · אֲשֶׁר
+
+Nature : mot
+Thème : petits mots

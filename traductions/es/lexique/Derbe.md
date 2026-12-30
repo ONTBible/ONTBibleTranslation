@@ -38,4 +38,4 @@ El hombre curado en [[Lustra]]: [[L-infirme-de-Lustra|el lisiado de Lustra]].
 
 ## Source
 
-— · Δέρβη
+G1191 · Δέρβη

@@ -59,3 +59,6 @@
 ## Source
 
 6035 · עָנָו
+
+Nature : mot
+Thème : taille et qualité

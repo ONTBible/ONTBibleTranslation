@@ -53,3 +53,6 @@ And in the next chapter, the task is told in other words. The man is placed in t
 ## Source
 
 7287 a · רָדָה
+
+Nature : verbe
+Thème : royauté et guerre

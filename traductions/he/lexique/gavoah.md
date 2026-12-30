@@ -63,3 +63,6 @@ gavoah · gevoah · gevohah · gevohim · gevohot · ha-gevohim · ha-gevohot ·
 ## Source
 
 1364 · גָּבֹהַּ
+
+Nature : mot
+Thème : taille et qualité

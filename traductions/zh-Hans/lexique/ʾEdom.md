@@ -33,6 +33,14 @@
 
 ==到了第二圣殿时期==，这个名字挪了地方。ʾĔdōm（艾˘多¯姆）的一些人被迫往西走，在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的南边住下来，一直到 [[Ḥevron|Ḥèvřōn]]（鹤弗啰¯恩）附近，希腊文称作以土买的，就是这个地区。在 [[Gālīl]]（加¯利¯勒），成群的人来找 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂），*马可福音* 3:8 数到其中有从以土买来的人。
 
+## 在希腊文里
+
+*i-du-MAI-a*——重音在 *MAI*。
+
+在 *马可福音* 3:8，希腊文把这片土地叫作（*Idoumaia* / Ἰδουμαία）。（*ʾĔdōm* / אֱדוֹם）（艾˘多¯姆）的 *d* 和 *m* 还在。可是元音变了，后面又加上一个长长的词尾，*-aia*。
+
+在希伯来文里，这个名字让人听见红色。在 *Idoumaia* 里，这颜色看不见了。
+
 ## 另见
 
 这个名字原来属于谁：[[ʿÉsāw]]（蔼萨¯邬）。
@@ -47,7 +55,9 @@
 - [“Edom”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/edom)：边界、王的大道、*Anastasi VI* 纸草，还有以土买。
 - [*Petra*，*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Petra)，1911 年：玫瑰色的岩壁，还有通往大马士革和红海的路。
 - ==希腊文本==：SBL 版（2010 年）。提到以土买的，只有 *马可福音* 3:8 这一节。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 123 · אֱדוֹם
+G2401 · Ἰδουμαία

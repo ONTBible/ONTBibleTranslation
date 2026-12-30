@@ -28,6 +28,12 @@ Bəʿōř（ベ˘ʿオーㇽ）は、[[Balaq|Bālāq]]（バーラ゚ーʿㇰ）
 
 ずっと後に、*ミカ書*は、彼が[[Balaq|Bālāq]]（バーラ゚ーʿㇰ）に何と答えたかを思い出すように民に求めます（*ミカ書* 6:5）。*第二ペトロ書*では、不正なもうけを愛した人として引かれています（*第二ペトロ書* 2:15）。
 
+## ギリシア語で
+
+*bo-SOR* — *SOR*を強く発音します。
+
+新約聖書は彼を(*Bosor* / Βοσόρ)と呼びます。*第二ペトロ書* 2:15の1回だけです。(*Bəʿōř* / בְּעוֹר)（ベ˘ʿオーㇽ）の初めと終わりは見分けられます。*b*、*o*、*r*です。真ん中の、ヘブライ語が*ʿ*（ʿァ）を書くところに、ギリシア語は*s*を持っています。この文字について、節は何も説明していません。
+
 ## あわせて読む
 
 息子：[[Bilʿam|Bilʿām]]（ビㇽ゚ʿアーㇺ）。
@@ -43,9 +49,11 @@ Bəʿōř（ベ˘ʿオーㇽ）は、[[Balaq|Bālāq]]（バーラ゚ーʿㇰ）
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は8回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בְּעוֹרの項。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · בְּעוֹר
+G1007 · Βοσόρ
 
 この名を持つ人は何人もいます。1160番は、その全員に共通の番号です。

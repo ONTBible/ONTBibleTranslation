@@ -4,7 +4,7 @@
 
 *MNAH-sohn* — the stress is on *MNAH*.
 
-- *s*: always as in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 - *n*: clearly sounded: say *oh*, then *n*.
 
 ## The **Shém**
@@ -24,6 +24,6 @@
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3416 · Μνάσων
 
 This name comes to us only from the Greek of the New Testament: Μνάσων.

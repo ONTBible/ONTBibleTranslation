@@ -21,6 +21,6 @@ En la larga serie de saludos que cierra la carta a [[Rome|Rōmē]], Amplias tien
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G291 · Ἀμπλιᾶτος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀμπλίας.

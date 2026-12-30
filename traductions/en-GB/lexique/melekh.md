@@ -13,15 +13,13 @@ Genesis 14. Four kings march against five, and the text names them all: the king
 
 Nine kings in one valley. ==Think what that means.== Many of them hold one city and the fields around it. Later, the book of Joshua will count thirty-one *məlākhīm* beaten in the land of [[Kenaʿan|Kənaʿan]] alone (Joshua 12:24).
 
-The winners carry off the goods and the people. [[ʾAvřām]] goes after them with ==three hundred and eighteen men of his house== and a few allies, and he takes everything back. A *mèlèkh* of that time can lose a war to a man who keeps herds.
+The winners carry off the goods and the people. [[ʾAvřām]] goes after them with ==three hundred and eighteen men of his house== and a few allies, and he takes everything back. A *mèlèkh* of that time can lose a war to a man who raises herds.
 
 ## What the word says
 
 *Mèlèkh* (*mèlèkh* / מֶלֶךְ) is the one who holds a place. His decision is law there, and his protection shelters it. It is one of the most frequent words in the Hebrew Bible, with more than two thousand five hundred uses.
 
-English says “king”, and in the United Kingdom there is one. His head is on the new coins. He reigns, and he does not govern. Put him aside for a moment. A *mèlèkh* did both, and often within sight of his own walls.
-
-Put aside the crown and the coronation too, and the large country on a map. ==The Hebrew word needs none of that.== Think of a town with a wall, and of the man who answers for it.
+English says “king”, and the word brings its furniture with it: a crown, a throne room, a coronation, a large country on a map. ==The Hebrew word needs none of that.== Think of a town with a wall, and of the man who answers for it.
 
 ## What people expect of him
 
@@ -57,7 +55,6 @@ Deuteronomy had already drawn the line. The *mèlèkh* will be ==a brother among
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מֶלֶךְ and מַלְכִּי־צֶדֶק. They translate the name “my king is Tsèdèq”.
 - [*The Assyrian Dictionary* of Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume M, part 1, page 166, under *malku*: “king, (foreign) ruler”. The sentence of Cyrus is cited there.
 - [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient-records-of-assyria-and-babylonia-vol-1), 1926, volume I, no. 611. In the ninth century BCE, the king of Assyria counts “twelve kings” against him, and one of them brings only two hundred soldiers.
-- Wikipedia, [“Monarchy of the United Kingdom”](https://en.wikipedia.org/wiki/Monarchy_of_the_United_Kingdom), for the king who reigns and whose powers are limited; and [“Coins of the pound sterling”](https://en.wikipedia.org/wiki/Coins_of_the_pound_sterling), for his head on the coins.
 
 ## Formes
 
@@ -66,3 +63,6 @@ melekh · melakhim · məlākhīm · malkhei · melakhim ʿammim · malakh · wa
 ## Source
 
 4428 · מֶלֶךְ
+
+Nature : mot
+Thème : royauté et guerre

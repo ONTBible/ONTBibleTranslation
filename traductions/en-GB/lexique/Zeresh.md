@@ -21,7 +21,7 @@ Zèřèsh is the first named of those who answer: let a pole of fifty cubits be 
 
 The next day, everything has turned around. The king has forced [[Haman|Hāmān]] to lead [[Mordekhai|Mořdŏkhay]] through the city on horseback, shouting out his honours. [[Haman|Hāmān]] comes back with his head covered.
 
-Zèřèsh and the advisers then change their tone. If [[Mordekhai|Mořdŏkhay]] is of the descent of the [[Yehudah|Yəhūdīm]], “*you will be able to do nothing against him, you will fall before him*” (*Esther* 6:13). They are still speaking when the king's servants come to fetch [[Haman|Hāmān]]. He ends on the pole that Zèřèsh had advised. The book does not say what became of her.
+Zèřèsh and the advisers then change their tone. If [[Mordekhai|Mořdŏkhay]] is of the descent of the [[Ioudaioi|Yəhūdīm]], “*you will be able to do nothing against him, you will fall before him*” (*Esther* 6:13). They are still speaking when the king's servants come to fetch [[Haman|Hāmān]]. He ends on the pole that Zèřèsh had advised. The book does not say what became of her.
 
 ## See also
 

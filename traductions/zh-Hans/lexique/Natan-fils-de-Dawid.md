@@ -23,6 +23,14 @@ Nāthān（纳¯撒¯恩）是 [[Dawid|Dāwid]]（达¯威德）在 [[Yerushalay
 
 *路加福音* 这部福音书列出 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的祖先。这份名单经过 Nāthān（纳¯撒¯恩）上溯到 [[Dawid|Dāwid]]（达¯威德；*路加福音* 3:31）。*马太福音* 的名单则经过 [[Shelomoh|Shəlomoh]]（舍罗摩°；*马太福音* 1:6）。
 
+## 在希腊文里
+
+*na-THAM*——重音在 *THAM*。
+
+*路加福音* 叫他（*Natham* / Ναθάμ）。每个音都在，只有最后一个字母不同：希伯来文的 *n* 变成了 *m*。
+
+这个名字没有加上希腊文的词尾，单靠冠词 *tou*，“……的”，把他和父亲连起来。希伯来文名字的意思，“他给了”，在这里听不出来了。
+
 ## 另见
 
 父母：父亲 [[Dawid|Dāwid]]（达¯威德），母亲 [[Bat-Shevaʿ|Bath-Shèvaʿ]]（巴思-榭瓦鄂）。
@@ -47,9 +55,11 @@ Nāthān（纳¯撒¯恩）是 [[Dawid|Dāwid]]（达¯威德）在 [[Yerushalay
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 נָתָן 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 5416。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · נָתָן
+G3481 · Ναθάμ
 
 叫这个名字的不止一个人；编号 5416 是他们共用的。

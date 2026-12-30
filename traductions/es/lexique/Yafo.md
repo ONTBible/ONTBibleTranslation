@@ -24,6 +24,14 @@ En la *Bəřīth Ḥădāshāh* muere allí una discípula, *Tabita* — *Dorkas
 
 Así, el corpus pone ==a dos enviados en el mismo puerto==. Uno baja allí para huir de una ciudad de los **gōyim**; el otro recibe allí la orden de entrar en casa de uno de ellos. Y la *bəsōřāh* de [[Mattityahu|Mattithyāhū]] llama a [[Kefaʾ|Kéfāʾ]] «*hijo de [[Yonah|Yōnāh]]*» (*Mateo* 16:17); en *Juan* 1:42, las ediciones se dividen entre «hijo de [[Yonah|Yōnāh]]» e «hijo de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]». El texto no señala la coincidencia; la deja ahí.
 
+## En griego
+
+*i-OP-pe* — el acento va en *OP*.
+
+Los *Hechos de los Apóstoles* escriben (*Ioppē* / Ἰόππη). La *y* de *Yāfō* se ha vuelto una *i*, y la *f* una *p* doble. Las vocales también han cambiado. La terminación *-ē* permite declinar el nombre: *Ioppēn*, *Ioppēs*.
+
+Nuestro «Jope» viene de esta forma.
+
 ## Ver también
 
 El que baja allí para huir: [[Yōnāh]], hacia [[Tařshīsh]]. El que allí es enviado: [[Kéfāʾ]]. De dónde viene la madera: [[Levanon|Ləvānōn]].
@@ -42,3 +50,4 @@ Yafoʾ
 ## Source
 
 3305 · יָפוֹ
+G2445 · Ἰόππη

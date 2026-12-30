@@ -44,6 +44,14 @@ Ein Vers sagt es gesondert, und er ändert alles: „*Und die Söhne von Qořa�
 
 Die Bəřīth Ḥădāshāh erwähnt ihn einmal, in einer Reihe von Warnungen: „*der Widerspruch von Qořaḥ*“ (*Judas* 11).
 
+## Auf Griechisch
+
+*KO-ré* — betont wird *KO*.
+
+*Judas* schreibt (*Kore* / Κόρε). Das *q* ist zu einem *k* geworden. Am Ende ist das *ḥ*, dieser Hauch tief aus der Kehle, verschwunden: Das Griechische hat keinen Buchstaben dafür, und der Name endet auf einen Vokal.
+
+Im Hebräischen kann man darin „der Kahle“ hören oder auch „das Eis“. Im Griechischen sagt *Kore* weder das eine noch das andere.
+
 ## Siehe auch
 
 Sein Stamm: [[Léwī]]. Die, denen er widerspricht: [[Mosheh|Moshèh]] und [[ʾAhăřon]]. Die, die sich mit ihm erheben: der Stamm [[Reʾuven|Řəʾūvén]].
@@ -65,9 +73,11 @@ Drei weitere Personen tragen ihn.
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort 37-mal, für mehrere Männer; elfmal steht er in der Überschrift eines Psalms.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort קֹרַח: „Kahlheit“, mit einem Fragezeichen.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/korah), 2. Auflage, 2007, Artikel „Korah“: Die Erzählung verflicht zwei Auflehnungen, die von Qořaḥ gegen ʾAhăřon und die von Dāthān und ʾĂvīřām gegen Moshèh.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 — · קֹרַח
+G2879 · Κόρε
 
 Mehrere Personen tragen diesen Namen; die Nummer 7141 gehört ihnen allen.

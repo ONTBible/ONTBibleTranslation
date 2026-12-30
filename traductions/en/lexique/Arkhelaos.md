@@ -29,6 +29,6 @@ House: [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], the father.
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G745 · Ἀρχέλαος
 
 This name comes to us only from the Greek of the New Testament: Ἀρχέλαος.

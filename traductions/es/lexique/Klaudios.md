@@ -16,7 +16,7 @@ En [[Antiokheia-de-Syrie|Antiokheia]], un **nāvīʾ** llamado [[Agabos]] anunci
 
 ## Fuera, todos los Yəhūdīm
 
-Klaudios ordena a todos los [[Yehudah|Yəhūdīm]] que se vayan de [[Rome|Rōmē]] (*Hechos de los Apóstoles* 18:2). El texto no dice por qué.
+Klaudios ordena a todos los [[Ioudaioi|Yəhūdīm]] que se vayan de [[Rome|Rōmē]] (*Hechos de los Apóstoles* 18:2). El texto no dice por qué.
 
 ==Esa orden echa a los caminos a un hombre y a su **ʾishshāh**: [[Akulas]] y [[Priskilla]].== Dejan Italia y se instalan en [[Korinthos]]. Es allí donde [[Shaʾul-de-Tarsos|Shāʾūl]] los encuentra y trabaja con ellos.
 
@@ -37,6 +37,7 @@ Esos capítulos dicen solamente «César». No dan su nombre. Se trata quizá ya
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2804 · Κλαύδιος
+G2541 · Καῖσαρ
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κλαύδιος.

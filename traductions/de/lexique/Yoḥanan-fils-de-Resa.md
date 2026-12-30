@@ -9,13 +9,19 @@
 
 ## Der **Shém**
 
-(*Yōḥānān* / יוֹחָנָן | *Iōannas* / Ἰωαννᾶς). Das Griechische kürzt einen hebräischen Namen: „**YHWH** hat seine Gunst gezeigt“. *Yō* ist eine Kurzform von **YHWH**. Es ist auch der Name dessen, der die Leute im [[Yarden|Yařdén]] untertauchte.
+(*Yōḥānān* / יוֹחָנָן | *Iōanan* / Ἰωανάν). Das Griechische kürzt einen hebräischen Namen: „**YHWH** hat seine Gunst gezeigt“. *Yō* ist eine Kurzform von **YHWH**. Es ist auch der Name dessen, der die Leute im [[Yarden|Yařdén]] untertauchte.
 
 ## Der Enkel des Statthalters
 
 Sein Großvater [[Zerubbavel|Zəřubbāvèl]] hatte einen Teil des Volkes aus [[Bavel|Bāvèl]] zurückgeführt und den Tempel wieder aufgebaut. Yōḥānān ist der Sohn von [[Resa|Rēsa]] (*Lukas* 3:27).
 
 Die *Chronik* gibt [[Zerubbavel|Zəřubbāvèl]] andere Nachkommen, und Yōḥānān gehört nicht dazu. Von [[Resa|Rēsa]] bis zu [[ʿEli-fils-de-Mattat|ʿÉlī]], dem Vater von [[Yosef-epoux-de-Miryam|Yōséf]], ist *Lukas* der einzige, der die Namen nennt.
+
+## Auf Griechisch
+
+*i-o-a-NAN* — betont wird *NAN*.
+
+In *Lukas* 3:27 schreibt die Ausgabe der Society of Biblical Literature (*Iōanan* / Ἰωανάν). Das ist fast genau die hebräische Form: Nur das *ḥ*, das es im Griechischen nicht gibt, ist weggefallen. Am Ende kommt nichts dazu. Die andere Form, *Iōannas*, ersetzt den hebräischen Schluss durch *-as*.
 
 ## Siehe auch
 
@@ -49,5 +55,6 @@ Zwölf weitere Personen tragen ihn.
 ## Source
 
 — · יוֹחָנָן
+G2490 · Ἰωανάν
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἰωαννᾶς. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

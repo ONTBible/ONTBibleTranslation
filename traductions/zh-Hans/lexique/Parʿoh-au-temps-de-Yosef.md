@@ -44,6 +44,14 @@ Pařʿoh（帕尔俄°）听说 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫
 
 后来，[[Mitsrayim|Mitsřayim]]（米茨喇易姆）兴起了另一位 **mèlèkh**（麦列赫），“*他不认识 [[Yosef-fils-de-Yaʿaqov|Yōséf]]*（约¯塞夫）”（*出埃及记* 1:8）。
 
+## 在希腊文里
+
+*fa-ra-O*——重音在 *O*。
+
+*使徒行传* 叫他（*Faraō* / Φαραώ）。希伯来文的 *p* 变成了 *f*。*ʿ* 这个音，希腊文写不出来，就丢掉了，它的位置上是一个 *a*。
+
+这个词的词尾不变。希腊文把它当作名字，再把称号加在旁边：“*Faraō*，埃及的王”（*使徒行传* 7:10）。
+
 ## 同名的人
 
 另有八个人也叫这个名字。
@@ -63,9 +71,11 @@ Pařʿoh（帕尔俄°）听说 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 פַּרְעֹה 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 6547。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 叫这个名字的不止一个人；编号 6547 是他们共用的。

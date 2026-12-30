@@ -17,6 +17,14 @@ Mattān es el hijo de [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]] y el padre d
 
 La lista de Lucas da a [[Yosef-epoux-de-Miryam|Yōséf]] otro abuelo, [[Mattat-pere-de-ʿEli|Matthat]] (*Lucas* 3:24). Los dos nombres se parecen, y algunos se han preguntado si era el mismo hombre. Pero sus padres son diferentes: [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]] para uno, [[Lewi-fils-de-Malki|Léwī]] para el otro. El texto no permite decidir.
 
+## En griego
+
+*mat-THAN* — el acento va en *THAN*.
+
+En la lista de *Mateo*, se llama (*Matthan* / Ματθάν). Donde el hebreo duplica la *t*, el griego escribe *t* y luego *th*. Conserva la *n* del final y no añade terminación.
+
+Así que el lector griego oye el nombre, pero ya no el «regalo» que dice en hebreo.
+
 ## Ver también
 
 Su casa: [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]], su padre.
@@ -37,5 +45,6 @@ Otras dos personas lo llevan.
 ## Source
 
 — · מַתָּן
+G3157 · Ματθάν
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ματθάν. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

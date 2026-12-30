@@ -25,6 +25,6 @@ Er ist also ein Freund. Wo haben sie sich kennengelernt, wenn [[Shaʾul-de-Tarso
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4720 · Στάχυς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Στάχυς.

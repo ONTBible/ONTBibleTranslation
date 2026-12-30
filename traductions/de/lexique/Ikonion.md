@@ -14,13 +14,13 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] und [[Barnabas]] werden aus [[Antiokheia-de-Pisidia|Antiokheia]] vertrieben. Sie schütteln den Staub von ihren Füßen und gehen nach Ikonion (*Apostelgeschichte* 13:51).
 
-Sie gehen in die Synagoge und sprechen. Viele glauben ihnen, [[Yehudah|Yəhūdīm]] und Griechen. Andere hetzen die Leute gegen sie auf. Trotzdem bleiben sie lange.
+Sie gehen in die Synagoge und sprechen. Viele glauben ihnen, [[Ioudaioi|Yəhūdīm]] und Griechen. Andere hetzen die Leute gegen sie auf. Trotzdem bleiben sie lange.
 
 „*Die Menge der Stadt spaltete sich*“: die einen für sie, die anderen gegen sie (*Apostelgeschichte* 14:4). Dann braut sich etwas zusammen. Man will sie misshandeln und mit Steinen bewerfen. Sie erfahren davon und fliehen in die Städte [[Lukaonia]], [[Lustra]] und [[Derbe|Derbē]] (14:5-6).
 
 ## Der Zorn geht ihnen nach
 
-[[Yehudah|Yəhūdīm]] aus [[Antiokheia-de-Pisidia|Antiokheia]] und Ikonion machen den ganzen Weg bis [[Lustra]] und bringen die Menge gegen sie auf. ==Die Steine, denen sie in Ikonion entgangen sind, fallen in [[Lustra]].== [[Shaʾul-de-Tarsos|Shāʾūl]] lässt man liegen, weil man ihn für tot hält (*Apostelgeschichte* 14:19).
+[[Ioudaioi|Yəhūdīm]] aus [[Antiokheia-de-Pisidia|Antiokheia]] und Ikonion machen den ganzen Weg bis [[Lustra]] und bringen die Menge gegen sie auf. ==Die Steine, denen sie in Ikonion entgangen sind, fallen in [[Lustra]].== [[Shaʾul-de-Tarsos|Shāʾūl]] lässt man liegen, weil man ihn für tot hält (*Apostelgeschichte* 14:19).
 
 Er steht wieder auf. Später auf derselben Reise kehrt er nach Ikonion zurück, um den Jüngern Mut zu machen (14:21-22).
 
@@ -44,6 +44,6 @@ Woher sie kommen: [[Antiokheia-de-Pisidia|Antiokheia]]. Wohin sie fliehen: [[Lus
 
 ## Source
 
-— · Ἰκόνιον
+G2430 · Ἰκόνιον
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

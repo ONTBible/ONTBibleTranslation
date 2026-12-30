@@ -34,6 +34,12 @@ Yəḥèzqéʾl（耶鹤兹楷′勒）是“*在 Kasdīm（卡斯迪¯姆）之
 
 流放归来以后，有一篇祷告还记得，**YHWH** 领 [[ʾAvram|ʾAvřām]]（阿弗喇¯姆）出了 [[ʾŪř Kasdīm]]（乌¯尔·卡斯迪¯姆；*尼希米记* 9:7）。它没有说，百姓自己也是从那里回来的。经书对这种对称不加解释。它只是在两头用了同一个词，让从头读到尾的人自己去听。==这是它的方式==：文本不出声的地方，沉默就是它要说的话。
 
+## 在希腊文里
+
+*khal-DAI-os*——重音在 *DAI*。
+
+新约只提到他们一次，说的是 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）离开“*Kasdīm（卡斯迪¯姆）之地*”（*使徒行传* 7:4）。希腊文写的是 *Khaldaiōn*（Χαλδαίων），来自（*Khaldaios* / Χαλδαῖος）。（*Kasdīm* / כַּשְׂדִּים）（卡斯迪¯姆）里是 *s* 的地方，它是 *l*。词尾 *-īm* 在希伯来文里表示“不止一个”，这里换成了希腊文的词尾。
+
 ## 另见
 
 那座城和那次离开：[[ʾŪř Kasdīm]]（乌¯尔·卡斯迪¯姆），[[Tèřaḥ]]（帖喇合）一家从那里出来——[[ʾAvřām]]（阿弗喇¯姆）、[[Sarai|Sāřay]]（萨¯喇伊）、[[Lōt]]（罗¯特），还有 [[Hāřān]]（哈¯喇¯恩），他在上路以前就死在那里。
@@ -47,7 +53,9 @@ Yəḥèzqéʾl（耶鹤兹楷′勒）是“*在 Kasdīm（卡斯迪¯姆）之
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字见于其中 80 节，46 节在 *耶利米书*。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 כַּשְׂדִּים 条。他们用更古老的 *Kašdu* 来解释亚述语的 *Kaldu*，并提到 Kèsèd（开赛德），说他也许是后人推想出来的祖先。
 - [Muhammad Dandamayev，“Chaldeans”，*Encyclopædia Iranica*](https://web.archive.org/web/20241209014158/https://www.iranicaonline.org/articles/chaldeans-kaldu-west-semitic-tribes)，第五卷，1991 年，第 353-354 页。他把最早的记载定在公元前九世纪初，那波帕拉萨尔的反抗定在公元前 626 年，并说明这个词在希腊和拉丁作家笔下有“占星家”的意思。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 3778 · כַּשְׂדִּים
+G5466 · Χαλδαῖος

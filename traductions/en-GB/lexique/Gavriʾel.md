@@ -42,6 +42,12 @@ The ancient Jewish readers said it of the **malʾākhīm**: “*we have no fixed
 
 Another story points the same way. [[Manoaḥ|Mānōaḥ]] asks the **malʾākh** of **YHWH** for his name, and hears this answer: “*Why do you ask for my* **shém**? *It is* pèlīʾ”, beyond what can be grasped (Judges 13:17-18). That one keeps his name to himself. Gavřīʾél, for his part, bears the same name in Daniel and in Luke; he tells his own, and ==this name speaks of **ʾÉl**==.
 
+## In Greek
+
+*gah-bree-EHL* — the stress is on *EHL*.
+
+*Luke* calls him (*Gabriēl* / Γαβριήλ). The *ʾ* of (*Gavřīʾél* / גַּבְרִיאֵל) has no letter in Greek: it drops out, and *i* and *ē* follow each other without a stop of the voice. The name has no Greek ending. It is written the same way in *Luke* 1:19 and 1:26.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex. The name appears in it twice, in Daniel 8:16 and 9:21. In the Greek of the *Bəřīth Ḥădāshāh* (SBL edition), it also appears twice, in Luke 1:19 and 1:26.
@@ -49,7 +55,9 @@ Another story points the same way. [[Manoaḥ|Mānōaḥ]] asks the **malʾākh*
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, under the same entry. This is where “divine strength” comes from.
 - [R. H. Charles, *The Book of Enoch*, chapter 20](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_20) and [chapter 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). This is the translation read here for the charge of Gavřīʾél in 1 Enoch.
 - [Rashi, *Commentary on Genesis*, 32:30](https://www.sefaria.org/Rashi_on_Genesis.32.30), eleventh century, for the names that change with the service. [*Bəřéʾshīth Řabbāh*, 78:4](https://www.sefaria.org/Bereishit_Rabbah.78.4), an older rabbinic collection, already said it, quoting Judges 13:18.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 1403 · גַּבְרִיאֵל
+G1043 · Γαβριήλ

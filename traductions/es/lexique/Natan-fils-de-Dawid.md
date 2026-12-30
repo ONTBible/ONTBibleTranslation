@@ -23,6 +23,14 @@ El libro de *Zacarías* describe un gran duelo en el país. Cada familia llora p
 
 El evangelio de *Lucas* da la lista de los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Se remonta hasta [[Dawid|Dāwid]] pasando por Nāthān (*Lucas* 3:31). La de *Mateo* pasa por [[Shelomoh|Shəlomoh]] (*Mateo* 1:6).
 
+## En griego
+
+*na-THAM* — el acento va en *THAM*.
+
+*Lucas* lo llama (*Natham* / Ναθάμ). Todo está ahí, salvo la última letra: la *n* del hebreo se ha vuelto *m*.
+
+El nombre no toma terminación griega, y solo el artículo *tou*, «de», lo une a su padre. «Él ha dado», el sentido del nombre hebreo, ya no se oye.
+
 ## Ver también
 
 Sus padres: [[Dawid|Dāwid]], su padre, y [[Bat-Shevaʿ|Bath-Shèvaʿ]], su madre.
@@ -47,9 +55,11 @@ Otras cinco personas lo llevan.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נָתָן.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 5416.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 — · נָתָן
+G3481 · Ναθάμ
 
 Varias personas llevan este nombre; el número 5416 es el de todas ellas.

@@ -66,3 +66,6 @@
 ## Source
 
 7563 · רָשָׁע
+
+Nature : mot
+Thème : justice et faute

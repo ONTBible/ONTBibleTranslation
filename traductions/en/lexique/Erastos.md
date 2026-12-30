@@ -30,6 +30,6 @@ Is this one man in these three passages? The one in *Acts* travels with [[Shaʾu
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2037 · Ἔραστος
 
 This name comes to us only from the Greek of the New Testament: Ἔραστος.

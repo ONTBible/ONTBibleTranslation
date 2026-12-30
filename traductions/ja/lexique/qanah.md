@@ -55,3 +55,6 @@ ONTは、二つの意味を両方とも残します。==造った方であり、
 ## Source
 
 7069 · קָנָה
+
+Nature : verbe
+Thème : métiers et commerce

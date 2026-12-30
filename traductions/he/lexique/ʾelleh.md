@@ -48,3 +48,6 @@
 ## Source
 
 428 · אֵלֶּה
+
+Nature : mot
+Thème : petits mots

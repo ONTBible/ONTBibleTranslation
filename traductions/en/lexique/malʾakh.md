@@ -53,3 +53,6 @@ All this gives its weight to the barest scene in the corpus. A slave from [[Mits
 ## Source
 
 4397 · מַלְאַךְ
+
+Nature : mot
+Thème : Temple et offrande

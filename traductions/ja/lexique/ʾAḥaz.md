@@ -43,6 +43,14 @@
 
 彼の名のついた階段があります。==ʾĀḥāz（アーʿハーㇲ゙）の段==です。上っては下りる影で、時を読んでいたのかもしれません。病気になった息子[[Ḥizqiyyāhū]]（ʿヒㇲ゙ʿキッヤーフー）のために影が十段あと戻りするのは、ここです（*列王記下* 20:11）。そして祖父の[[ʿUzziyyāhū]]（ʿウッズィッヤーフー）と同じように、彼も年を言うのに使われます。==王ʾĀḥāz（アーʿハーㇲ゙）の死んだ年==に、[[Yeshaʿyahu|Yəshaʿyāhū]]（イェ˘シャʿァヤーフー）に一つの託宣が来ました（*イザヤ書* 14:28）。
 
+## ギリシア語で
+
+*a-KHAZ* — *KHAZ*を強く発音します。
+
+*マタイ福音書* 1:9は彼を(*Akhaz* / Ἀχάζ)と呼びます。ヘブライ語は(*ʾĀḥāz* / אָחָז)（アーʿハーㇲ゙）です。ギリシア語には*ḥ*がありません。ここではそれを落とさずに、代わりに*kh*を置いています。終わりには何も足されていません。
+
+ヘブライ語では、この名は「彼はつかんだ」と言っています。ギリシア語に残るのは音だけです。
+
 ## あわせて読む
 
 彼の血筋：祖父[[ʿUzziyyāhū]]（ʿウッズィッヤーフー）、息子[[Ḥizqiyyāhū]]（ʿヒㇲ゙ʿキッヤーフー）、先祖[[Dāwid]]（ダーウィㇳ゙）。
@@ -63,9 +71,11 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אָחָזの項：「*彼はつかんだ*」。
 - [ティグラト・ピレセル三世、*カルフの宮殿の碑文*](https://cojs.org/tiglath-pileser_iii_and_the_syro-ephraimite_war-_kalah_palace_summary_inscription-_729_bce/)、大英博物館、英訳：貢ぎ物を納める王たちの一覧で、その中に「*ユダのYauḫazi*」がいます。
 - [「Ahaz」, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ahaz)。ʾĀḥāz（アーʿハーㇲ゙）の段を日時計と見ています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 — · אָחָז
+G881 · Ἀχάζ
 
 この名を持つ人は何人もいます。271番は、その全員に共通の番号です。

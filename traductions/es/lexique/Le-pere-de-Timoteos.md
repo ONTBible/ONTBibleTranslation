@@ -8,7 +8,7 @@
 
 Su hijo no había recibido la **mīlāh**, el corte en la carne que llevan los varones de [[Yisraʾel|Yisřāʾél]]. ¿Se había negado el padre? Se puede pensar, pero el texto no lo explica.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quiere llevarse a [[Timoteos|Timotheos]] con él. Le hace la **mīlāh**, a causa de los [[Yehudah|Yəhūdīm]] de la región, «*porque todos sabían que su padre era griego*» (*Hechos de los Apóstoles* 16:3). El padre no interviene en la escena. El verbo está en pasado, «era»: quizá ya ha muerto. El griego no permite afirmarlo.
+[[Shaʾul-de-Tarsos|Shāʾūl]] quiere llevarse a [[Timoteos|Timotheos]] con él. Le hace la **mīlāh**, a causa de los [[Ioudaioi|Yəhūdīm]] de la región, «*porque todos sabían que su padre era griego*» (*Hechos de los Apóstoles* 16:3). El padre no interviene en la escena. El verbo está en pasado, «era»: quizá ya ha muerto. El griego no permite afirmarlo.
 
 Cuando [[Shaʾul-de-Tarsos|Shāʾūl]] recuerda más tarde de dónde viene la **ʾĕmūnāh** de [[Timoteos|Timotheos]], nombra a su abuela y a su madre. No habla del padre.
 

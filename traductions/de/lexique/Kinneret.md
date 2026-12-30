@@ -28,6 +28,14 @@ Der [[Yarden|Yařdén]] fließt im Norden hinein und im Süden wieder hinaus. De
 
 Die Stadt lag auf Tell el-ʿOreimeh, am Ufer, im Nordwesten. Ein König von [[Mitsrayim|Mitsřayim]], Thutmosis III., nennt sie schon in seinen Annalen, im fünfzehnten Jahrhundert vor unserer Zeitrechnung.
 
+## Auf Griechisch
+
+*gén-nä-ssa-RÉT* — betont wird *RÉT*.
+
+Das Neue Testament sagt (*Gennēsaret* / Γεννησαρέτ). *Matthäus* und *Markus* nennen so den Ort, an dem das Boot anlegt; *Lukas* 5:1 nennt so den See.
+
+Man findet darin das *nn*, das *r* und das *t* von (*Kinnèřèth* / כִּנֶּרֶת) wieder. Aber das Griechische beginnt mit einem *g*, nicht mit einem *k*, und es hat in der Mitte ein *s*, das im Hebräischen nicht steht. Die Texte erklären diesen Unterschied nicht.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort siebenmal, für die Stadt, den See und die Gegend. Nachgelesene Verse: *Numeri* 34:11; *Deuteronomium* 3:17; *Josua* 11:2, 12:3, 13:27 und 19:35; *1. Könige* 15:20.
@@ -40,3 +48,4 @@ Die Stadt lag auf Tell el-ʿOreimeh, am Ufer, im Nordwesten. Ein König von [[Mi
 ## Source
 
 3672 · כִּנֶּרֶת
+G1082 · Γεννησαρέτ

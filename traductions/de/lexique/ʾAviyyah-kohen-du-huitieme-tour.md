@@ -19,6 +19,14 @@ Zur Zeit von [[Dawid|Dāwid]] gibt das Los ʾĂviyyāh die achte Dienstabteilung
 
 Ungefähr tausend Jahre danach, zur Zeit von Herodes, gibt es die Dienstabteilungen immer noch. *Lukas* 1:5 stellt einen **kohén** namens [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] so vor: Er ist „*aus der Dienstabteilung von ʾĂviyyāh*“. Er wird der Vater von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], der die Leute in den [[Yarden|Yařdén]] taucht. Während seine Gruppe Dienst hat, geht er in das Haus von **YHWH**, um den Weihrauch zu verbrennen (*Lukas* 1:8-9).
 
+## Auf Griechisch
+
+*a-bi-A* — betont wird *A*.
+
+*Lukas* 1:5 schreibt (*Abia* / Ἀβιά) für (*ʾĂviyyāh* / אֲבִיָּה). Das *v* wird zu einem *b*, und das stumme *h* am Ende verschwindet.
+
+Derselbe Vers nennt [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]. Beide Namen enden im Hebräischen auf *-yāh*, im Griechischen aber nicht auf dieselbe Weise: *Zakharias* hat ein *s* bekommen, *Abia* hat nichts bekommen.
+
 ## Derselbe Name
 
 Sechs weitere Personen tragen ihn.
@@ -36,9 +44,11 @@ Sechs weitere Personen tragen ihn.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אֲבִיָּה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, hebräisches Wörterbuch, Nummer 29.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 — · אֲבִיָּה
+G7 · Ἀβιά
 
 Mehrere Personen tragen diesen Namen; die Nummer 29 gehört ihnen allen.

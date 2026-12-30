@@ -26,7 +26,7 @@ También había gente de Krētē en [[Yerushalayim|Yəřūshālayim]] el día en
 
 ## Dónde se encuentra
 
-Es Creta, la mayor de las islas griegas, de 260 kilómetros de largo. Allí vivían desde hacía mucho tiempo [[Yehudah|Yəhūdīm]], gente venida de [[Yehudah|Yəhūdāh]].
+Es Creta, la mayor de las islas griegas, de 260 kilómetros de largo. Allí vivían desde hacía mucho tiempo [[Ioudaioi|Yəhūdīm]], gente venida de [[Yehudah|Yəhūdāh]].
 
 ## Cómo lo sabemos
 
@@ -36,4 +36,4 @@ Es Creta, la mayor de las islas griegas, de 260 kilómetros de largo. Allí viv�
 
 ## Source
 
-— · Κρήτη
+G2914 · Κρήτη

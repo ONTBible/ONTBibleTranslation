@@ -21,6 +21,14 @@ Nāḥōř（ナーʿホーㇽ）が生まれたとき、[[Serug|Səřūg]]（�
 
 物語の中で、彼はほかに何もしません。生まれ、子をもうけ、生きるだけです。けれども、彼の名は彼で終わりません。[[Tèřaḥ]]（テラʿㇵ）がその名を、三人の息子の一人、[[ʾAvřām]]（アヴラーㇺ）の兄弟[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）につけます（*創世記* 11:26）。==子が祖父の名を持つのです。==
 
+## ギリシア語で
+
+*na-KHOR* — *KHOR*を強く発音します。
+
+*ルカ福音書*の一覧では、(*Nakhōr* / Ναχώρ)という名です。ギリシア語には*ḥ*の音がありません。ここではそれを落とさず、代わりに*kh*と書いています。
+
+[[Naḥshon|Naḥshōn]]（ナʿㇵショーン）の場合は違います。こちらは*Naassōn*となり、*ḥ*は消えました。
+
 ## あわせて読む
 
 血筋：父[[Serug|Səřūg]]（セ˘ルーㇰ゙）、息子[[Tèřaḥ]]（テラʿㇵ）、それから[[ʾAvřām]]（アヴラーㇺ）。同じ名の孫：[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）。
@@ -36,9 +44,11 @@ Nāḥōř（ナーʿホーㇽ）が生まれたとき、[[Serug|Səřūg]]（�
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は、二人の分を合わせて18回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、נחרとנָחוֹרの項：馬の鼻息と、名とのはっきりしないつながり。
 - [「Nahor」, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahor)：二人の人、*創世記* 31章の誓い、*Naḫur*の町。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · נָחוֹר
+G3493 · Ναχώρ
 
 辞典はこの名に一つの番号、5152番だけをつけていますが、*創世記*では二人の人がこの名を持っています。番号は二人を等しく指すので、どちらのページにも載せていません。

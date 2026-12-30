@@ -21,7 +21,7 @@ Zèřèsh wird als erste genannt, die antwortet: Man soll einen Pfahl von fünfz
 
 Am nächsten Tag hat sich alles umgekehrt. Der König hat [[Haman|Hāmān]] gezwungen, [[Mordekhai|Mořdŏkhay]] zu Pferd durch die Stadt zu führen und dabei seine Ehren auszurufen. [[Haman|Hāmān]] kommt mit verhülltem Kopf zurück.
 
-Da reden Zèřèsh und die Ratgeber auf einmal anders. Wenn [[Mordekhai|Mořdŏkhay]] zu den Nachkommen der [[Yehudah|Yəhūdīm]] gehört, „*wirst du nichts gegen ihn ausrichten, du wirst vor ihm fallen*“ (*Ester* 6:13). Sie reden noch, als die Diener des Königs kommen, um [[Haman|Hāmān]] zu holen. Er endet auf dem Pfahl, zu dem Zèřèsh geraten hatte. Das Buch sagt nicht, was aus ihr geworden ist.
+Da reden Zèřèsh und die Ratgeber auf einmal anders. Wenn [[Mordekhai|Mořdŏkhay]] zu den Nachkommen der [[Ioudaioi|Yəhūdīm]] gehört, „*wirst du nichts gegen ihn ausrichten, du wirst vor ihm fallen*“ (*Ester* 6:13). Sie reden noch, als die Diener des Königs kommen, um [[Haman|Hāmān]] zu holen. Er endet auf dem Pfahl, zu dem Zèřèsh geraten hatte. Das Buch sagt nicht, was aus ihr geworden ist.
 
 ## Siehe auch
 

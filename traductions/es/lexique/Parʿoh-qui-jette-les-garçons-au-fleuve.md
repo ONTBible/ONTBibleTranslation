@@ -34,6 +34,14 @@ Ya hombre, [[Mosheh|Moshèh]] mata a un [[Mitsri|Mitsřī]] que golpeaba a uno d
 
 El **mèlèkh** muere mucho tiempo después. Los hijos de [[Yisraʾel|Yisřāʾél]], por su parte, siguen siendo esclavos, y claman (*Éxodo* 2:23).
 
+## En griego
+
+*fa-ra-O* — el acento va en *O*.
+
+El Nuevo Testamento escribe (*Faraō* / Φαραώ). La *p* se ha vuelto *f*, y la *ʿ*, que no tiene letra en griego, ha dejado su sitio a una *a*.
+
+La palabra no se declina: «la hija de *Faraō*» se escribe sin cambiar nada al final (*Hechos de los Apóstoles* 7:21). Tampoco aquí se da el verdadero nombre del rey.
+
 ## El mismo nombre
 
 Otras ocho personas lo llevan.
@@ -53,9 +61,11 @@ Otras ocho personas lo llevan.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada פַּרְעֹה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 6547.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 Varias personas llevan este nombre; el número 6547 es el de todas ellas.

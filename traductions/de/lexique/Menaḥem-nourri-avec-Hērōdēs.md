@@ -20,6 +20,14 @@ Der Text fügt nur eines über ihn hinzu, und das genügt: Er ist ==der *suntrof
 
 Ein Mann, der an diesem Tisch aufgewachsen ist, steht jetzt unter denen, die fasten und dienen. Und während sie dienen, spricht die **Řūaḥ ha-Qodèsh**: ==sondert mir [[Barnabas]] und [[Shaʾul-de-Tarsos|Shāʾūl]] aus== (13:2). Mənaḥém gehört zu denen, die ihnen die Hände auflegen und sie gehen lassen (13:3). ==Er selbst bleibt.== Der Text nennt ihn nicht mehr.
 
+## Auf Griechisch
+
+*ma-na-ÄN* — betont wird *ÄN*.
+
+In (*Manaēn* / Μαναήν) ist das *ḥ* in der Mitte weggefallen, denn das Griechische hat diesen Laut nicht: Das *a* und das *ē* stehen nun nebeneinander. Das *m* am Ende ist zu *n* geworden.
+
+Das Griechische hängt keine Endung an. „Der tröstet“, das hört man nicht mehr heraus.
+
 ## Siehe auch
 
 In [[Antiokheia-de-Syrie|Antiokheia]]: [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shimʿon-appelé-Niger|Shimʿōn, genannt Niger]]. Der, den [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] töten ließ: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
@@ -43,5 +51,6 @@ Eine weitere Person trägt ihn.
 ## Source
 
 — · מְנַחֵם
+G3127 · Μαναήν
 
 Er erreicht uns nur aus dem Griechischen der *Gevurot*, Μαναήν; der hebräische Name, den man darin erkennt, ist dieser. Die Wörterbücher führen diesen Namen unter der Nummer 4505, der von Mənaḥém, Sohn von Gadi, dem einzigen, den der hebräische Text nennt.

@@ -24,6 +24,6 @@ De Narkissos, el dueño de esa casa de [[Rome|Rōmē]], no se nos cuenta nada. L
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G3488 · Νάρκισσος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Νάρκισσος.

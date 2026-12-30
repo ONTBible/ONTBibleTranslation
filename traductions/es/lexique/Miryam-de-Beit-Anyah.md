@@ -37,6 +37,16 @@ Seis días antes del Pèsaḥ, en [[Beit-Anyah|Béth-ʿAnyāh]], se da una comid
 
 La mayoría de los autores latinos vieron una sola mujer donde hay tres: ella, la mujer sin nombre que unge los pies de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en [[Galil|Gālīl]] (*Lucas* 7:36-50), y [[Miryam-de-Migdal|Miřyām de Migdāl]]. Los autores griegos, en cambio, las distinguen. ==El texto no las reúne en ninguna parte==: da a cada una su lugar y su escena.
 
+## En griego
+
+*ma-ri-AM* — el acento va en *AM*.
+
+*ma-RI-a* — el acento va en *RI*.
+
+Su nombre tiene dos formas: (*Mariam* / Μαριάμ) y (*Maria* / Μαρία). La primera conserva la *m* final del hebreo. La segunda la pierde y termina en *-a*, lo que permite declinarla.
+
+*Lucas* escribe *Mariam*. *Juan* pasa de una a otra en dos versículos: *Marias*, «de Maria» (*Juan* 11:1), y luego *Mariam* (*Juan* 11:2).
+
 ## Ver también
 
 El mismo **shém**, llevado por otras personas: [[Miryam-sœur-de-Mosheh|Miřyām, hermana de Moshèh]], la primera; [[Miryam-mère-de-Yeshuaʿ|Miřyām, madre de Yéshūaʿ]]; [[Miryam-de-Migdal|Miřyām de Migdāl]].
@@ -64,5 +74,7 @@ Otras siete personas lo llevan.
 ## Source
 
 — · מִרְיָם
+G3137 · Μαριάμ
+G3137 · Μαρία
 
 En el texto hebreo, este nombre lleva el número 4813, y designa allí a la hermana de Moshèh. Esta otra no aparece en ningún versículo hebreo: solo nos llega por el griego, Μαριάμ. Es el mismo nombre.

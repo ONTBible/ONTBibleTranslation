@@ -23,6 +23,6 @@ Nikanōr es el cuarto, entre [[Prokhoros]] y [[Timon|Timōn]] (*Hechos de los Ap
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G3527 · Νικάνωρ
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Νικάνωρ.

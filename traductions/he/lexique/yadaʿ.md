@@ -53,8 +53,11 @@
 
 ## Formes
 
-ידע · וידע · נדע · יודעה · לדעת
+yadaʿ · wa-yedaʿ · nedaʿ · yodeʿah · la-daʿat
 
 ## Source
 
 3045 · יָדַע
+
+Nature : verbe
+Thème : pensée et désir

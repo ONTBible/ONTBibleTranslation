@@ -48,4 +48,6 @@ Who pronounces over him: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], throu
 
 — · שמיחזה
 
+Langue : araméen
+
 The name is Aramaic. It is read on the fragments of Qumrân, without vowels (4Q203). It appears in no book of the Hebrew text: so it has no number.

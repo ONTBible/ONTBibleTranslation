@@ -46,3 +46,6 @@ Its opposite is **řaʿ**, and it takes the same road. Milk goes bad, and so do 
 ## Source
 
 2896 a · טוֹב
+
+Nature : mot
+Thème : taille et qualité

@@ -35,6 +35,18 @@ Bei *Johannes* ist sie ==die erste, die ihn sieht==, und die erste, die geschick
 
 ==Der Text sagt nicht, was eine spätere Tradition ihr zugeschrieben hat.== In Rom hat um das Jahr 591 eine Predigt von Papst Gregor sie mit der namenlosen Sünderin von *Lukas* 7:36-50 und mit [[Miryam-de-Beit-Anyah|Miřyām]] verschmolzen, und der Westen hat sie fast vierzehn Jahrhunderte lang so gelesen. Daher kommt die reuige Prostituierte auf den Gemälden. Die Texte aber geben jeder ihren Namen, ihren Ort und ihre Szene.
 
+## Auf Griechisch
+
+*mag-da-lä-NÄ* — betont wird *NÄ*.
+
+*ma-RI-a* — betont wird *RI*.
+
+*ma-ri-AM* — betont wird *AM*.
+
+Ihr Name wird (*Maria* / Μαρία) oder (*Mariam* / Μαριάμ) geschrieben; nur die zweite Form behält das *m* am Ende des hebräischen Namens. *Matthäus* verwendet beide: *Maria* in 27:56, *Mariam* in 27:61.
+
+Man nennt sie auch (*Magdalēnē* / Μαγδαληνή), „die aus Migdāl“. Das *i* von *Migdāl* ist darin zu *a* geworden, und das Ende *-ēnē* verbindet sie mit diesem Ort. Unser „Magdalena“ kommt von dort.
+
 ## Siehe auch
 
 Derselbe **shém**, von anderen getragen: [[Miryam-sœur-de-Mosheh|Miřyām, Schwester von Moshèh]], die Erste; [[Miryam-mère-de-Yeshuaʿ|Miřyām, Mutter von Yéshūaʿ]]; [[Miryam-de-Beit-Anyah|Miřyām von Béth-ʿAnyāh]].
@@ -62,5 +74,8 @@ Sieben weitere Personen tragen ihn.
 ## Source
 
 — · מִרְיָם
+G3094 · Μαγδαληνή
+G3137 · Μαρία
+G3137 · Μαριάμ
 
 Das Hebräische kennt diesen Namen durch die Schwester von Moshèh (4813). Die von Migdal kommt in keinem hebräischen Vers vor: Sie erreicht uns nur aus dem Griechischen, Μαρία oder Μαριάμ. Es ist derselbe Name.

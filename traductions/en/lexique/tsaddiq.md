@@ -51,3 +51,6 @@ Later, he pleads with this very word, in front of [[Sedom|Sədom]]: “*will you
 ## Source
 
 6662 · צַדִּיק
+
+Nature : mot
+Thème : justice et faute

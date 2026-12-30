@@ -25,6 +25,6 @@ Der Fürst: [[Lusanias|Lusanias]]. Der in jenem Jahr in der Wüste spricht: [[Yo
 
 ## Source
 
-— · Ἀβιληνή
+G9 · Ἀβιληνή
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

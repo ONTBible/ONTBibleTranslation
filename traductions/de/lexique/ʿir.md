@@ -40,9 +40,9 @@ Lass die Szene so stehen, ohne zu urteilen. ==Einer, der sich nirgends mehr nied
 Der Text sagt nie, dass die Stadt an sich schlecht ist. ==Er sagt, wer welche gebaut hat und was dort geschehen ist.==
 
 - [[Nimrod|Nimřod]] hat ein Königreich, und dieses Königreich wird ==wie eine Liste von Städten== beschrieben: „*Der Anfang seiner **mamlākhāh** war [[Bavel|Bāvèl]], [[ʾErekh|ʾÈřèkh]], [[ʾAkkad]] und [[Kalneh|Kalnéh]]*“, *Genesis* 10:10. Danach kommt [[Ninweh|Nīnəwéh]], mit anderen.
+
 - In [[Bavel|Bāvèl]] spricht man das Vorhaben offen aus: „*Bauen wir uns eine Stadt und einen Turm, seine Spitze in den **shāmayim**, und machen wir uns einen **shém***“, *Genesis* 11:4. Die Stadt ist ein Mittel. Haben will man einen Namen.
 - In [[Sedom|Sədom]] wird sie ==als ein Ganzes gerichtet==. [[ʾAvraham|ʾAvřāhām]] fragt, wie viele **tsaddīqīm** es dort bräuchte, damit „*der ganze Ort*“ verschont wird, *Genesis* 18:26. Einige wenige könnten für alle einstehen.
-
 ## Die andere Art zu wohnen
 
 Der Stadt gegenüber gibt es ==das Zelt==.
@@ -54,6 +54,7 @@ Zwei Arten, irgendwo zu sein. Die eine lässt sich zusammenfalten; die andere bl
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 1.093-mal. Das Gesetz über die Häuser steht in *Levitikus* 25:29-31, die offenen Städte in *Deuteronomium* 3:5.
+
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort עִיר. Das Lexikon nennt die Wurzel unbekannt, führt das Wort aus dem Süden Arabiens an und hält fest, dass das Wort für einen Ort jeder Größe gilt.
 - Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, unter dem Stichwort עִיר, für das Wort aus Ugarit und die mögliche Verbindung zum Sumerischen.
 - [*Israel's Tel Lachish Gate Uncovered*, *Archaeology Magazine*](https://archaeology.org/news/2016/09/29/160929-tel-lachish-gate/), 29. September 2016. Das ist der Bericht über die Grabung unter der Leitung von Sa'ar Ganor: die sechs Räume, die Bänke, die Datierung.
@@ -66,3 +67,6 @@ Zwei Arten, irgendwo zu sein. Die eine lässt sich zusammenfalten; die andere bl
 ## Source
 
 5892 b · עִיר
+
+Nature : mot
+Thème : maison et objets

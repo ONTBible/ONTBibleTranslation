@@ -53,3 +53,6 @@
 ## Source
 
 3117 · יוֹם
+
+Nature : mot
+Thème : temps et nombres

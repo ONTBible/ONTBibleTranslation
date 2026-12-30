@@ -23,6 +23,6 @@ Seine sieben Söhne treiben böse **řūaḥ** aus, Geister, die die Menschen qu
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4630 · Σκευᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Σκευᾶς.

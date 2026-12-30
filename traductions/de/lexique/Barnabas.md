@@ -50,6 +50,9 @@ Schließlich erinnert er daran, dass Barnabas und er mit ihren Händen arbeiten,
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G921 · Βαρναβᾶς
+G2501 · Ἰωσήφ
+
+Langue : araméen
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Βαρνάβας.

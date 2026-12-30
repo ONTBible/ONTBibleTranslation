@@ -60,3 +60,6 @@ El ala, el borde, la esquina: cada vez, ==lo que se extiende hasta la orilla==.
 ## Source
 
 3671 · כָּנָף
+
+Nature : mot
+Thème : corps

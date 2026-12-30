@@ -34,6 +34,14 @@
 
 彼は910歳で死にます。言葉も、しぐさも、一つもありません。彼は鎖の輪の一つです。彼がいなければ、鎖は切れてしまいます。
 
+## ギリシア語で
+
+*ka-i-NAM* — *NAM*を強く発音します。
+
+*ルカ福音書*では、(*Kainam* / Καϊνάμ)と呼ばれています。ギリシア語に*q*の音はないので、*k*になります。ヘブライ語が最初の子音の後にyodを書くところで、ギリシア語は*i*を響かせます。終わりの*n*は、*m*になりました。
+
+*ルカ福音書*は、一つ前の節で、別の人にも同じ名を与えています。[[Qenan-fils-d-ʾArpakhshad|ʾAřpakhshad（アㇽパッㇵシャㇳ゙）の息子Qénān（ʿケーナーン）]]です（*ルカ福音書* 3:36）。
+
 ## あわせて読む
 
 家系：父[[ʾĔnōsh]]（エ˘ノーㇱ）、息子[[Mahălalʾél]]（マハ˘ラ゚ㇽ゚エーㇽ゚）。
@@ -52,9 +60,11 @@
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、131-138ページ。Qayin（ʿカイィン）とのつながりと、二つの系図の比較について。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、קֵינָןの項。アラビアの南の神について。
 - [*Bereshit Rabbah* 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3)、『創世記』についての昔の師たちの大きな集成：Naʿămāh（ナʿア˘マー）はNoaḥ（ノァʿㇵ）の妻だと一人は言い、仲間たちは別のNaʿămāh（ナʿア˘マー）だと言います。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · קֵינָן
+G2536 · Καϊνάμ
 
 この名を持つ人は何人もいます。7018番は、その全員に共通の番号です。

@@ -51,3 +51,6 @@
 ## Source
 
 776 · אֶרֶץ
+
+Nature : mot
+Thème : terre et ciel

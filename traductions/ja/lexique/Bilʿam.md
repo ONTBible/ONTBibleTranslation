@@ -51,6 +51,12 @@ Bilʿām（ビㇽ゚ʿアーㇺ）は、結局出かけます。すると道に�
 
 そこにある話は、*民数記*の話ではありません。夜、神々がBilʿām（ビㇽ゚ʿアーㇺ）のところに来ます。彼は起き、断食して泣き、それから神々が準備していることを語ります。==つまり、[[Beʿor-pere-de-Bilʿam|Bəʿōř]]（ベ˘ʿオーㇽ）の息子Bilʿām（ビㇽ゚ʿアーㇺ）のことは、[[Yisřāʾél]]（イィㇲラーエーㇽ゚）の外でも語られていたのです==。しかもすでに、夜に見る人として。
 
+## ギリシア語で
+
+*ba-la-AM* — *AM*を強く発音します。
+
+新約聖書は彼を(*Balaam* / Βαλαάμ)と呼びます。ギリシア語には、(*Bilʿām* / בִּלְעָם)（ビㇽ゚ʿアーㇺ）の*ʿ*（ʿァ）を書く文字がありません。その場所には、*a*が一つ多く入っています。初めの*i*も*a*になりました。ギリシア語の語尾はつかず、*第二ペトロ書*でも、*ユダ書*でも、*ヨハネの黙示録*でも、同じように書かれます。
+
 ## あわせて読む
 
 彼に報酬を払う人：[[Bālāq]]（バーラ゚ーʿㇰ）。彼が打ち破れない相手：[[Yisřāʾél]]（イィㇲラーエーㇽ゚）、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）。
@@ -66,9 +72,11 @@ Bilʿām（ビㇽ゚ʿアーㇺ）は、結局出かけます。すると道に�
 - [「Balaam」、*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/balaam)：名の二つの切り方と、碑文にある「見る者」という呼び名。
 - *Shəthum*：[七十人訳](https://ebible.org/grcbrent/NUM24.htm)、[ウルガタ](https://ebible.org/latVUC/NUM24.htm)（*obturatus*）、[Rashi](https://www.sefaria.org/Rashi_on_Numbers.24.3)、いずれも*民数記* 24:3について。
 - [バビロニア・タルムード、*Sanhédrin* 105a](https://www.sefaria.org/Sanhedrin.105a)、名についての二つの言葉遊び。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 1109 a · בִּלְעָם
+G903 · Βαλαάμ
 
 辞典は、*b*の文字の項で、同じ名を持つLéwīの人々の町を別に数えています（*歴代誌上* 6:55 (6:70)）。

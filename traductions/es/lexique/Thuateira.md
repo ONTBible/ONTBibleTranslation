@@ -22,13 +22,13 @@ Es una ciudad del interior, en [[Asia]], la provincia de [[Rome|Rōmē]] al occi
 
 En el *Apocalipsis*, [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] escribe a la asamblea de Thuateira lo que le dicta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. El comienzo es un elogio: «*Tus últimas obras son más numerosas que las primeras*» (2:19).
 
-Luego viene el reproche. Una mujer enseña allí. El texto la llama [[ʾIzevel|ʾĪzèvèl]], por el nombre de una reina de otros tiempos. Extravía a los servidores de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: se entregan al desenfreno y comen carne ofrecida a los ídolos (2:20). En una ciudad de asociaciones, la cuestión se planteaba a menudo: sus comidas se celebraban en honor de los dioses.
+Luego viene el reproche. Una mujer enseña allí. El texto la llama [[ʾIzevel-de-Thuateira|ʾĪzèvèl]], por el nombre de una reina de otros tiempos. Extravía a los servidores de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: se entregan al desenfreno y comen carne ofrecida a los ídolos (2:20). En una ciudad de asociaciones, la cuestión se planteaba a menudo: sus comidas se celebraban en honor de los dioses.
 
 A los que no siguieron a esa mujer, solo les pide una cosa: «*Lo que tienen, sosténganlo hasta que yo venga*» (2:25).
 
 ## Ver también
 
-La vendedora de púrpura: [[Ludia|Ludia]]. El nombre dado a la mujer que enseña: [[ʾIzevel|ʾĪzèvèl]].
+La vendedora de púrpura: [[Ludia|Ludia]]. El nombre dado a la mujer que enseña: [[ʾIzevel-de-Thuateira|ʾĪzèvèl]].
 
 ## Cómo lo sabemos
 
@@ -38,6 +38,6 @@ La vendedora de púrpura: [[Ludia|Ludia]]. El nombre dado a la mujer que enseña
 
 ## Source
 
-— · Θυάτειρα
+G2363 · Θυάτειρα
 
 Este nombre solo nos llega por el griego.

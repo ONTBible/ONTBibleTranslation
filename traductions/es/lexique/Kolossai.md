@@ -4,7 +4,7 @@
 
 *ko-los-SAI* — el acento va en *SAI*.
 
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 
 ## El **Shém**
 
@@ -33,4 +33,4 @@ Su gente: [[Epafras]], [[Onesimos|Onēsimos]], [[Arkhippos]], y probablemente [[
 
 ## Source
 
-— · Κολοσσαί
+G2857 · Κολοσσαί

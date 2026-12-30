@@ -39,6 +39,6 @@ La que abre su casa: [[Numfa|Numfa]]. El que se esfuerza por la ciudad: [[Epafra
 
 ## Source
 
-— · Λαοδίκεια
+G2993 · Λαοδίκεια
 
 Este nombre solo nos llega por el griego.

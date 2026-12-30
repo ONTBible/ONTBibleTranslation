@@ -49,6 +49,14 @@ Aber man vergisst ihn nicht. [[Dāniyyéʾl]] liest in den Büchern von ==den si
 
 *Yiřməyāhū*, den die ONT zu den **Nəvīʾīm** stellt, ==und *ʾÉkhāh* gleich nach ihm==: *2. Chronik* 35:25 zeigt, wie er Klagelieder über [[Yoʾshiyyāhū]] dichtet, und die ONT verbindet die Klagelieder mit seinem Namen.
 
+## Auf Griechisch
+
+*i-é-ré-MI-ass* — betont wird *MI*.
+
+*Matthäus* nennt ihn (*Ieremias* / Ἰερεμίας). Die Konsonanten *ř* und *m* sind geblieben, mit anderen Vokalen. Der Schluss, *-yāhū*, ist zu *-ias* geworden, und das wird dekliniert: *Ieremiou*, *Ieremian*.
+
+Dieses *-yāhū* trug den Namen von **YHWH**. Auf Griechisch hört man ihn nicht mehr. Das deutsche „Jeremia“ steht dieser Form nahe, nur das *s* am Ende fehlt.
+
 ## Siehe auch
 
 Der für ihn schreibt: [[Bāřūkh]], Sohn von [[Néřiyyāhū]] (*Jeremia* 36:4, 36:32, 45:1).
@@ -82,5 +90,6 @@ Yirmeyah
 ## Source
 
 — · יִרְמְיָהוּ
+G2408 · Ἰερεμίας
 
 Mehrere Personen tragen diesen Namen; die Nummer 3414 gehört ihnen allen.

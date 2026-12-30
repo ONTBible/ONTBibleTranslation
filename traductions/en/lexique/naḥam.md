@@ -62,3 +62,6 @@ The people are in exile. No one is telling them to cheer up. ==They are being to
 ## Source
 
 5162 · נָחַם
+
+Nature : verbe
+Thème : pensée et désir

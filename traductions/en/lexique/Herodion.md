@@ -25,6 +25,6 @@ The Greek word can mean someone from the family. It can also mean someone from t
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2267 · Ἡρῳδίων
 
 This name comes to us only from the Greek of the New Testament: Ἡρωδίων.

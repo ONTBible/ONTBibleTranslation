@@ -31,6 +31,6 @@ From his prison, [[Shaʾul-de-Tarsos|Shāʾūl]] writes to the city of [[Kolossa
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G708 · Ἀρίσταρχος
 
 This name comes to us only from the Greek of the New Testament: Ἀρίσταρχος.

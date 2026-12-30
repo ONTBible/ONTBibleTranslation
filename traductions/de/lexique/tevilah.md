@@ -53,6 +53,9 @@ təvīlāh
 
 — · טְבִילָה
 
+Nature : mot
+Thème : Temple et offrande
+
 Die hebräische Bibel verwendet dieses Nomen nicht: Es hat also keine Nummer. Sie verwendet das Verb, von dem es kommt, *tāval* (2881), eintunken, untertauchen, sechzehnmal. Das Nomen **təvīlāh** ist später entstanden, um vom *miqwèh* zu sprechen, dem Bad, in dem man untertaucht.
 
 Wurzel: 2881 · *tāval*.

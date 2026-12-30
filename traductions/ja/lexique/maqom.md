@@ -60,3 +60,6 @@
 ## Source
 
 4725 · מָקוֹם
+
+Nature : mot
+Thème : maison et objets

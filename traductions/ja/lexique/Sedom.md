@@ -33,6 +33,14 @@
 
 ==この町はすべてを持っていて、何も差し出しませんでした。==
 
+## ギリシア語で
+
+*SO-do-ma* — *SO*を強く発音します。
+
+新約聖書は(*Sodoma* / Σόδομα)と呼びます。ヘブライ語の子音は、*s*、*d*、*m*と、全部そろっています。ヘブライ語ではごく短い最初の母音が、はっきりした*o*になりました。
+
+ギリシア語は終わりに*a*を加え、一つの町の名なのに、複数の語のように扱います。*Sodomōn*は「Sədom（セ˘ドㇺ）の」、*Sodomois*は「Sədom（セ˘ドㇺ）に」です。
+
 ## あわせて読む
 
 平野の町々：[[ʿAmorah|ʿĂmořāh]]（ʿア˘モラー）、[[ʾAdmah|ʾAdmāh]]（アㇳ゙マー）、[[Tsevoyim|Tsəvoyīm]]（ツェ˘ヴォイィーㇺ）、[[Belaʿ|Bèlaʿ]]（ベラ゚ʿァ）。
@@ -45,7 +53,9 @@
 - [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sodom_and_Gomorrah)、1911年、第25巻、342-343ページ、「Sodom and Gomorrah」の項：分かっていない場所と、Jebel Usdumという名にどれだけの重みがあるか。
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sodom)、Zondervan社、「Sodom」の項：名の意味が確かでないこと。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、סְדֹםの項：死海の南というありそうな場所と、出てくる箇所の一覧。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は9回出てきます。
 
 ## Source
 
 5467 · סְדֹם
+G4670 · Σόδομα

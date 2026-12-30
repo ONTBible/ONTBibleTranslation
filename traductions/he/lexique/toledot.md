@@ -48,3 +48,6 @@
 ## Source
 
 8435 · תּוֹלְדֹת
+
+Nature : mot
+Thème : famille

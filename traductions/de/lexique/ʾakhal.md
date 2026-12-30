@@ -55,3 +55,6 @@ Mit einem Essen besiegelt man auch einen Frieden. [[Yaʿaqov-fils-de-Yitsḥaq|Y
 ## Source
 
 398 · אָכַל
+
+Nature : verbe
+Thème : nourriture

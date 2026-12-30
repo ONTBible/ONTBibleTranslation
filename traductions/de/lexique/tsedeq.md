@@ -57,3 +57,6 @@ Sein Name kommt in der hebräischen Bibel nur noch einmal vor, in einem Psalm an
 ## Source
 
 6664 · צֶדֶק
+
+Nature : mot
+Thème : justice et faute

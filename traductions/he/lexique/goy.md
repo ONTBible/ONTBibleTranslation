@@ -56,3 +56,6 @@ goy · goyim · goyei · be-goyeihem · goy gadol · ʾiyyei ha-goyim · kol goy
 ## Source
 
 1471 a · גּוֹי
+
+Nature : mot
+Thème : royauté et guerre

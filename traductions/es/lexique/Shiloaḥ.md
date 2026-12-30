@@ -42,6 +42,14 @@ Con [[Shiloh]], el santuario de [[ʾÈfřayim]] donde estaba el Mishkān: ==una 
 
 *Nehemías* 3:15 nombra un «estanque del *Shèlaḥ*», cerca del jardín del rey. Es muy probablemente el mismo lugar, pero las vocales son otras, y los diccionarios lo cuentan aparte. Y ese *Shèlaḥ* no es [[Shèlaḥ]], el hijo de [[ʾAřpakhshad]], que sin embargo se escribe con las mismas letras y las mismas vocales.
 
+## En griego
+
+*si-lo-AM* — el acento va en *AM*.
+
+El griego escribe (*Silōam* / Σιλωάμ). No tiene ni la *sh* ni la *ḥ*: la primera se convirtió en una *s*, la segunda ya no está. Al final se encuentra una *m*, que el hebreo no tiene.
+
+La palabra «enviar», que el hebreo deja oír, se perdió. Por eso *Juan* 9:7 tiene que traducir el nombre: (*Apestalmenos* / Ἀπεσταλμένος), «enviado».
+
 ## Ver también
 
 La ciudad: [[Yerushalayim|Yəřūshālayim]]. El rey que cavó: [[Ḥizqiyyāhū]]. El río del Jardín cuyo **shém** lleva la fuente: [[Gīḥōn]].
@@ -58,3 +66,4 @@ La otra agua de la ciudad donde se espera una curación: [[Beit-Ḥesda|Béth-�
 ## Source
 
 7975 b · שִׁלֹחַ
+G4611 · Σιλωάμ

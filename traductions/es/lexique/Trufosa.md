@@ -6,7 +6,7 @@
 
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *ü*: los labios dicen *u* y la lengua dice *i*, como en el francés *lune*.
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 
 ## El **Shém**
 
@@ -25,6 +25,6 @@ La misma frase sigue con [[Persis]], una tercera mujer, saludada por la misma ra
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G5173 · Τρυφῶσα
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Τρυφῶσα.

@@ -58,3 +58,6 @@ In the “ten words”, which English calls the Ten Commandments, the verb comes
 ## Source
 
 6942 · קָדַשׁ
+
+Nature : verbe
+Thème : Temple et offrande

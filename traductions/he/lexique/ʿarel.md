@@ -64,3 +64,6 @@
 ## Source
 
 6189 · עָרֵל
+
+Nature : mot
+Thème : corps

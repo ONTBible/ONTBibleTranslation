@@ -6,7 +6,6 @@
 
 - *ʾ*: der kleine Knacklaut, mit dem im Deutschen auch „Apfel“ beginnt. Du machst ihn, ohne es zu merken.
 - *h*: Es wird wirklich gehaucht, wie in „Haus“, und verschwindet nicht wie in „sehen“.
-
 ## Ein leeres Gebäude
 
 Jemand führt dich durch ein neues Gebäude. Die Mauern stehen, die Räume sind eingeteilt, alles ist sauber. Aber keine Tür hat einen Schlüssel, niemand hat ein Büro, und keiner weiß, was wo entschieden wird. Es ist da, aber man kann noch nichts damit anfangen. Richtig in Betrieb geht es erst, wenn jedes Zimmer eine Aufgabe hat und jede Aufgabe jemanden, der sie übernimmt.
@@ -48,6 +47,7 @@ Wo der König nicht war, sagte die Statue: ==Hier regiert er.== Es geht also wen
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort etwa 2.600-mal. Alle Stellen mit *bāřāʾ* sind dort einzeln angesehen worden.
+
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אֱלֹהִים. Sie ordnen dort die Götter der Völker ein, die himmlischen Wesen, den Schatten von Shəmūʾél, dann den Gott von Yisřāʾél.
 - [Gesenius, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124._The_Various_Uses_of_the_Plural-form), Paragraph 124, über diese Mehrzahl. Er hält es für sehr unwahrscheinlich, dass sie ein Rest von Polytheismus ist. Paragraph 145 behandelt die wenigen Verben in der Mehrzahl.
 - John H. Walton, „Creation in Genesis 1:1–2:3 and the Ancient Near East“, *Calvin Theological Journal* 43, 2008, S. 48 bis 63. Existieren heißt, eine Funktion zu haben: S. 56-57. Die Ruhe der Götter in ihrem Tempel: S. 60-61.
@@ -58,3 +58,5 @@ Wo der König nicht war, sagte die Statue: ==Hier regiert er.== Es geht also wen
 ## Source
 
 430 · אֱלֹהִים
+
+Nature : mot

@@ -25,6 +25,14 @@ She conceives, and she hides for five months (1:24). Then [[Miryam-mère-de-Yesh
 
 At the birth, on the eighth day, the relatives want to call the child after his father. ==She refuses==: “*no, he will be called* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]” (1:60). They object that no one among her relatives has this name. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], who is mute, writes it on a tablet, and his mouth opens (1:61-64).
 
+## In Greek
+
+*ay-lee-SAH-bayt* — the stress is on *SAH*.
+
+Only *Luke* names her: (*Elisabet* / Ἐλισάβετ). The *sh* has become *s*, the *v* has become *b*, and the *ʿ* at the end has disappeared. In its place, the Greek has a *t* that the Hebrew does not have.
+
+Our “Elizabeth” comes from there. In this form, you no longer hear *shèvaʿ*, “seven”, or the idea of swearing an oath.
+
 ## See also
 
 Her house: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] her **ʾīsh**, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] her son; her relative [[Miryam-mère-de-Yeshuaʿ|Miřyām]]; [[Sāřāh]], whose old age she takes up again.
@@ -48,5 +56,6 @@ One other person bears it.
 ## Source
 
 — · אֱלִישֶׁבַע
+G1665 · Ἐλισάβετ
 
 She comes to us only through the Greek of the Bəsōřōth, Ἐλισάβετ. In the Hebrew text, this name has the number 472, and it appears there only once, for ʾAhăřon's wife.

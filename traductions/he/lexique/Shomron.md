@@ -37,6 +37,14 @@
 
 אחר כך *גבורות הנביאים* שם אותה על הדרך: ב[[Yerushalayim|ירושלים]], בכל [[Yehudah|יהודה]] ==ובשומרון==, עד קצה הארץ (*מעשי השליחים* 1:8). הדבר מתקבל שם, ו[[Kéfāʾ|כיפא]] ו[[Yoḥanan-fils-de-Zavdai|יוחנן]] יורדים אליה (*מעשי השליחים* 8:14).
 
+## ביוונית
+
+הוגים *sa-MA-rey-a*, וההטעמה על *MA*.
+
+הארץ נקראת ביוונית (*Samareia* / Σαμάρεια). הצליל ש (*sh*) נעשה *s*, כי ביוונית הוא אינו קיים. הסוף *ōn* פינה את מקומו לסיומת יוונית, *-eia*. התושב הוא (*Samaritēs* / Σαμαρίτης).
+
+בעברית שומעים בשם "לשמור". ביוונית כבר אין שומעים זאת. מכאן בא השם Samarie בצרפתית.
+
 ## ראו גם
 
 מלכיה: [[ʾAḥʾāv|אחאב]], [[ʾAḥazyah-fils-de-ʾAḥʾav|אחזיה]], [[Yoram-fils-de-ʾAḥʾav|יורם]], [[Yéhūʾ|יהוא]], [[Menaḥem-fils-de-Gadi|מנחם]]. ה־**nāvīʾ** שגר בה: [[ʾĔlīshāʿ|אלישע]], ולשם בא [[Naʿămān|נעמן]] לחפש אותו. האימפריה שכובשת אותה: [[ʾAssur|אשור]].
@@ -48,6 +56,7 @@
 - [אוניברסיטת ברן, *The Ivory Carvings from Samaria*](https://www.iaw.unibe.ch/forschung/vorderasiatische_archaeologie/the_ivory_carvings_from_samaria/index_ger.html). הקטלוג שבהכנה מונה יותר מ־12,000 פריטי שנהב, מן המאות התשיעית והשמינית לפני הספירה. רובם היו בתוך שפך מאוחר יותר.
 - [דניאל לקנביל, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/LuckenbillAncientRecordsAssyria02), כרך 2, 1927, סעיפים 4 ו־55: הכתובות של סרגון על כיבוש העיר.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך שֹׁמְרוֹן. לדעתם, "ערי שומרון" שבמלכים א׳ 13:32 נאמרות מנקודת מבטו של מי שמעלה את הספר על הכתב, שהרי העיר נבנית רק בפרק 16.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 20.
 
 ## Formes
 
@@ -56,3 +65,4 @@
 ## Source
 
 8111 · שֹׁמְרוֹן
+G4540 · Σαμάρεια

@@ -23,6 +23,6 @@ Ist es eine Frau oder ein Mann? Die alten Abschriften sind sich nicht einig: Die
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3564 · Νύμφας
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Νύμφα.

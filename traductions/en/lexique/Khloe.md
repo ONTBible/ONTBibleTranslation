@@ -23,6 +23,6 @@ These people are perhaps her servants, or her family. Khloē was known well enou
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5514 · Χλόη
 
 This name comes to us only from the Greek of the New Testament: Χλόη.

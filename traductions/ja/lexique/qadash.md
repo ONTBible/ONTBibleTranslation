@@ -57,3 +57,6 @@
 ## Source
 
 6942 · קָדַשׁ
+
+Nature : verbe
+Thème : Temple et offrande

@@ -27,6 +27,14 @@ Eine Frau kommt herein, zerbricht ein Fläschchen mit sehr teurem Duftöl und gi
 
 Ist es derselbe Shimʿōn? *Lukas* spricht weder von Aussatz noch von [[Beit-Anyah|Béth-ʿAnyāh]] und setzt die Szene viel früher an. Der Text erlaubt es nicht, das zu behaupten.
 
+## Auf Griechisch
+
+*SSI-mon* — betont wird *SSI*.
+
+*Matthäus* und *Markus* schreiben beide (*Simōnos* / Σίμωνος), „von Shimʿōn“, denn sie sprechen von seinem Haus. Das Ende *-os* ist eine griechische Endung; ohne sie lautet der Name *Simōn*.
+
+Das *sh* des Hebräischen ist zu einem *s* geworden, und das *ʿ*, ein Laut, bei dem die Kehle eng wird, ist weggefallen: Das Griechische hat weder das eine noch das andere.
+
 ## Derselbe Name
 
 Elf weitere Personen tragen ihn.
@@ -52,5 +60,6 @@ Elf weitere Personen tragen ihn.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Σίμων. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

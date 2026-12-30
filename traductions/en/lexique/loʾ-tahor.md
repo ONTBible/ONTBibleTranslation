@@ -47,3 +47,10 @@ Later, this will be the charge of the **kohén**: to separate, “*between the* 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Tāhōř* appears in it 93 times, *tāméʾ* 88. The roundabout phrase was looked for in it verse by verse: five verses.
 - [Babylonian Talmud, *Pesaḥim* 3a](https://www.sefaria.org/Pesachim.3a): the eight letters of *Genesis* 7:8, and the remark on *Deuteronomy* 23:11 (23:10) and *1 Samuel* 20:26.
 - For the English words: [the King James Version](https://www.gutenberg.org/cache/epub/10/pg10.txt), 1611, in *Genesis* 7:2 and *Leviticus* 11:4; and [*The American Heritage Dictionary*](https://www.ahdictionary.com/word/search.html?q=unclean), 5th edition, under “unclean”: “foul or dirty”, then “morally defiled”, and only then “ceremonially impure”.
+
+## Source
+
+3808 + 2889 · לֹא טָהוֹר
+
+Nature : mot
+Thème : Temple et offrande

@@ -27,6 +27,12 @@ Er zeugt [[Yèřèd]] mit fünfundsechzig Jahren und stirbt mit achthundertfünf
 
 Sein Name hat weitergelebt. Viel später, zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], hat ein Mann aus [[Yehudah|Yəhūdāh]] einen Vorfahren, der ebenfalls [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]] heißt (*Nehemia* 11:4).
 
+## Auf Griechisch
+
+*ma-lé-lé-ÄL* — betont wird *ÄL*.
+
+*Lukas* 3:37 nennt ihn (*Maleleēl* / Μαλελεήλ). Das Griechische schreibt mitten im Wort kein *h*: Das von (*Mahălalʾél* / מַהֲלַלְאֵל) ist weggefallen. Auch das *ʾ* ist weg, und an seiner Stelle folgen zwei Vokale aufeinander. Die drei *l* sind geblieben. Aber weder das Lob noch **ʾÉl** hört man noch heraus.
+
 ## Siehe auch
 
 Die Linie: [[Qénān]], der Vater, [[Yèřèd]], der Sohn.
@@ -44,9 +50,11 @@ Eine weitere Person trägt ihn.
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort siebenmal: fünfmal in *Genesis* 5, dann *1. Chronik* 1:2 und *Nehemia* 11:4.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort מַהֲלַלְאֵל: „Lob Gottes“.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, S. 131, für die andere Lesart, „der, der lobt“, die der Septuaginta.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 — · מַהֲלַלְאֵל
+G3121 · Μαλελεήλ
 
 Mehrere Personen tragen diesen Namen; die Nummer 4111 gehört ihnen allen.

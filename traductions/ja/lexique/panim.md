@@ -59,3 +59,6 @@ panim · panaw · pnei · penei · ʿal-pnei · mippnei · lifnei · pəné · �
 ## Source
 
 6440 · פָּנִים
+
+Nature : mot
+Thème : corps

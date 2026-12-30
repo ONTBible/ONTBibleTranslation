@@ -44,6 +44,14 @@ Yōséf can hold back no longer. “*I am Yōséf. Is my father still alive?*”
 
 He dies at a hundred and ten. He made his family swear to take his bones with them on the day they left (*Genesis* 50:25-26). Generations pass. On the night of the departure, [[Mosheh|Moshèh]] takes them with him (*Exodus* 13:19). They are buried in [[Shekhem|Shəkhèm]], in the field his father had bought (*Joshua* 24:32).
 
+## In Greek
+
+*ee-oh-SEHF* — the stress is on *SEHF*.
+
+Greek calls him (*Iōsēf* / Ἰωσήφ). It follows the Hebrew (*Yōséf* / יוֹסֵף) almost letter for letter: the *y* becomes an *i*, and no ending is added.
+
+“He adds”, says the name in Hebrew, and his mother [[Raḥel|Řāḥél]] made a request out of it. Greek keeps the sound; the request is no longer heard in it.
+
 ## See also
 
 Parents: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], the father, and [[Raḥel|Řāḥél]], the mother.
@@ -73,9 +81,11 @@ Nine other people bear it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 211 times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יוֹסֵף.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 9 times.
 
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
 Several people bear this name; the number 3130 belongs to all of them.

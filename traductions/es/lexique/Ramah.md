@@ -39,6 +39,14 @@ Su hijo [[Shemuʾel|Shəmūʾél]] tiene allí su casa. Cada año sale a juzgar 
 
 *Josué* nombra una Řāmāh en [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (19:29) y otra en [[Naftali|Naftālī]] (19:36). Otra más está en el mediodía (19:8). Y en *2 Reyes* 8:29, «Řāmāh» es un nombre corto de [[Ramot-Gilʿad|Řāmoth Gilʿād]].
 
+## En griego
+
+*ra-MA* — el acento va en *MA*.
+
+*Mateo* escribe (*Rama* / Ῥαμά). El nombre ha pasado casi sin cambiar. Solo la letra *h* del final ya no se escribe; tampoco en hebreo se oía.
+
+El hebreo dice casi siempre «la Řāmāh», es decir, «la altura». *Mateo* no pone artículo, pero el versículo de *Jeremías* que cita (31:15) tampoco lo tiene. En griego, el nombre ya no significa nada: es solo el de un lugar.
+
 ## Ver también
 
 El muro: [[Baʿshaʾ|Baʿshāʾ]], [[ʾAsaʾ|ʾĀsāʾ]]. La voz: [[Raḥel|Řāḥél]], [[Yirmeyahu|Yiřməyāhū]]. La casa: [[Shemuʾel|Shəmūʾél]], [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]. El camino: [[Bet-ʾEl|Béth-ʾÉl]].
@@ -53,3 +61,4 @@ El muro: [[Baʿshaʾ|Baʿshāʾ]], [[ʾAsaʾ|ʾĀsāʾ]]. La voz: [[Raḥel|Řā
 ## Source
 
 7414 · רָמָה
+G4471 · Ῥαμά

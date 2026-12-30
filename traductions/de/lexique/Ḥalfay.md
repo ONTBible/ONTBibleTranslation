@@ -20,6 +20,14 @@
 
 In derselben Szene nennt *Matthäus* diesen Mann [[Mattityahu|Mattithyāhū]]. Ist er der Bruder von [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]], oder trugen ihre Väter nur denselben Namen? Der Text sagt es nicht. Keine Liste der Zwölf sagt, dass diese beiden Brüder sind, während sie es bei anderen sagt.
 
+## Auf Griechisch
+
+*hal-FAI-oss* — betont wird *FAI*.
+
+Das Neue Testament schreibt (*Halfaios* / Ἁλφαῖος). Das *ḥ* gibt es im Griechischen nicht: Übrig bleibt ein Hauch, *h*. Man findet auch *Alfaios*, ohne diesen Hauch. Das Ende *-ay* ist zu *-aios* geworden, und das lässt sich beugen.
+
+Alle fünf Male steht der Name in der Form *Halfaiou*, „von Ḥalfay“: Er sagt, wessen Sohn jemand ist.
+
 ## Siehe auch
 
 Vielleicht seine **ʾishshāh**: [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]].
@@ -34,5 +42,6 @@ Die Kinder: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] und vielleicht [[Mattityahu|
 ## Source
 
 — · חַלְפַי
+G256 · Ἁλφαῖος
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἀλφαῖος. Das Hebräische, das hier steht, ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

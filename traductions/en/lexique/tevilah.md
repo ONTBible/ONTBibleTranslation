@@ -55,6 +55,9 @@ təvīlāh
 
 — · טְבִילָה
 
+Nature : mot
+Thème : Temple et offrande
+
 The Hebrew Bible does not use this noun: so it has no number. It uses the verb the noun comes from, *tāval* (2881), to dip, to plunge, sixteen times. The noun **təvīlāh** appeared later, to speak of the *miqwèh*, the bath in which people immerse themselves.
 
 Root: 2881 · *tāval*.

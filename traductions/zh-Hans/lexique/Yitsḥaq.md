@@ -30,6 +30,14 @@
 
 [[ʾAvřāhām]]（阿弗喇¯哈¯姆）死的时候，他和 [[Yishmāʿéʾl]]（易什玛¯蔼′勒）一起把他葬在 [[Makhpelah|Makhpélāh]]（玛赫佩拉¯°；25:9）。那一天，两兄弟在一起。
 
+## 在希腊文里
+
+*i-sa-AK*——重音在 *AK*。
+
+希伯来文的（*Yitsḥāq* / יִצְחָק）（易茨海¯刻），希腊文写作（*Isaak* / Ἰσαάκ）。它没有 *ts*，也没有 *ḥ*：前一个变成了单单一个 *s*，后一个掉了。喉咙深处的 *q* 变成了 *k*，末尾什么也没有加。
+
+希伯来文说的是“他笑”。在 *Isaak* 里，笑声听不到了。
+
 ## 另见
 
 家人：父亲 [[ʾAvřāhām]]（阿弗喇¯哈¯姆），母亲 [[Sāřāh]]（萨¯喇¯°），哥哥 [[Yishmāʿéʾl]]（易什玛¯蔼′勒）。儿子：[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）。
@@ -39,7 +47,9 @@
 - ==希伯来文本==：列宁格勒抄本，已经数过：这个名字以这种写法出现一百零八次。另有四次写成 *Yisḥāq*，用的是另一个 *s*，比如在 *阿摩司书* 7:9。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יִצְחָק 条：“*他笑*”。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft)，1910 年，第 295 页：这个名字三次用笑来解释，在 *创世记* 17、18 和 21。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 20 次。
 
 ## Source
 
 3327 · יִצְחָק
+G2464 · Ἰσαάκ

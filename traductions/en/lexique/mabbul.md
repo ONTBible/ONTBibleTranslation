@@ -58,3 +58,6 @@ Then comes the **bəřīth**: “*there will be no more* **mabbūl**” to destr
 ## Source
 
 3999 · מַבּוּל
+
+Nature : mot
+Thème : terre et ciel

@@ -44,6 +44,14 @@ On the day of Shāvuʿoth, in [[Yerushalayim|Yəřūshālayim]], [[Kéfāʾ]] st
 
 *Yōʾél*, the second of the Twelve, which the ONT places in the **Nəvīʾīm**.
 
+## In Greek
+
+*ee-oh-EHL* — the stress is on *EHL*.
+
+Greek writes (*Iōēl* / Ἰωήλ) for (*Yōʾél* / יוֹאֵל). It has no letter for the catch in the voice, *ʾ*, in the middle of the name: the two vowels follow one another. Nothing is added at the end.
+
+In Hebrew, these two halves are two divine names. Greek keeps their sounds, but no longer lets you recognize them.
+
 ## See also
 
 His name the other way round: [[ʾÉliyyāhū]].
@@ -81,5 +89,6 @@ Thirteen other people bear it.
 ## Source
 
 — · יוֹאֵל
+G2493 · Ἰωήλ
 
 Several people bear this name; the number 3100 belongs to all of them.

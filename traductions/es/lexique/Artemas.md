@@ -24,6 +24,6 @@ Duda, pues, entre dos hombres, Artemas y [[Tukhikos]]. Confiaba lo bastante en A
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G734 · Ἀρτεμᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀρτεμάς.

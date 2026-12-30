@@ -33,6 +33,6 @@ In the letter to those of [[Kolossai]], Onēsimos is travelling with [[Tukhikos]
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3682 · Ὀνήσιμος
 
 This name comes to us only from the Greek of the New Testament: Ὀνήσιμος.

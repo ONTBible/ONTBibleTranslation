@@ -28,6 +28,14 @@
 
 ==そして本文は、彼を複数形にします。==*Ha-Bəʿālīm*（ベ˘ʿアーリ゚ーㇺ）、もろもろのBaʿal（バʿアㇽ゚；*士師記* 2:11）。それぞれの土地が自分の主人に与えた称号です。[[Peʿor|Baʿal-Pəʿōř]]（バʿアㇽ゚＝ペ˘ʿオーㇽ）、Baʿal（バʿアㇽ゚）-Bəřīth（ベ˘リーㇲ゚）、[[ʿÈqřōn]]（ʿエʿㇰローン）の[[Baʿal-Zevuv|Baʿal Zəvūv]]（バʿアㇽ゚・ゼ˘ヴゥーヴ）。ヘブライ語で人の名は、冠詞も複数形もとりません。この語は両方をとります。*ha-mèlèkh*、「王」と同じ振る舞いです。==それは位であって==、誰かの名ではありません。
 
+## ギリシア語で
+
+*BA-al* — *BA*を強く発音します。
+
+新約聖書は(*Baal* / Βάαλ)と書きます。*ローマ書* 11:4の1回だけです。(*Baʿal* / בַּעַל)（バʿアㇽ゚）の*ʿ*（ʿァ）にあたる文字は、ギリシア語にはありません。それは落ちて、二つの*a*がじかに並びます。
+
+名の前に、ギリシア語は女性の冠詞*tē* (τῇ)を置いています。ヘブライ語では男性の語なのに、です。なぜなのか、節は説明していません。
+
 ## あわせて読む
 
 土地の主人の一人：[[ʿÈqřōn]]（ʿエʿㇰローン）の神[[Baʿal-Zevuv|Baʿal Zəvūv]]（バʿアㇽ゚・ゼ˘ヴゥーヴ）。
@@ -41,9 +49,11 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この神は76回現れ、いつも冠詞つきです。そのうち24回が*列王記下*に、13回が*列王記上*にあります。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בַּעַלの項。この語は、持ち主、夫、町の住民、それから神を言います。
 - [「Baal」、*Encyclopedia of Religion*](https://www.encyclopedia.com/philosophy-and-religion/ancient-religions/ancient-religion/baal)、Encyclopedia.comで公開：1929年から見つかったウガリトの粘土板の神。この記事は「*the rider of the clouds*」と「*the heavens rain oil and the wadis run with honey*」を引いています。本文は傷んでいて、Baʿal（バʿアㇽ゚）が本当に死ぬのかどうかは分からない、と断っています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 1168 a · בַּעַל
+G896 · Βάαλ
 
 ヘブライ語本文には、同じつづりの別の名*1168 b*もあります。歴代誌に出てくる、同じ名の二人の男と一つの村です（*歴代誌上* 4:33、5:5、8:30）。ふつうの語「主人」には、別の番号1167がついています。

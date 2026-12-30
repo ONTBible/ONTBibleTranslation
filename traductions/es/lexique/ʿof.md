@@ -52,3 +52,6 @@ Mucho más tarde, [[Yirmeyahu|Yiřməyāhū]] ve su país devastado como un mund
 ## Source
 
 5775 · עוֹף
+
+Nature : mot
+Thème : bêtes et plantes

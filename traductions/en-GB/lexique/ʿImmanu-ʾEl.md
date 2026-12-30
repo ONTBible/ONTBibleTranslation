@@ -29,6 +29,14 @@ The text names neither his father nor his mother, and it does not tell of his bi
 
 The Hebrew says *ʿalmāh*, a young woman. The Greek translation put *parthenos*, a virgin. That is the one *Matthew* quotes when he tells of the birth of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and he explains the name to his readers: “*with us God*” (*Matthew* 1:23).
 
+## In Greek
+
+*aym-mah-noo-EHL* — the stress is on *EHL*.
+
+*Matthew* 1:23 writes it as a single word: (*Emmanouēl* / Ἐμμανουήλ). Hebrew has two. The *ʿ* and the *ʾ* are not written, and the first *i* has become *e*.
+
+Greek keeps the sound, not the meaning. So *Matthew* translates at once: (*meth' hēmōn ho theos* / μεθ’ ἡμῶν ὁ θεός), “with us, God”.
+
 ## See also
 
 The one who announces him: [[Yeshaʿyahu|Yəshaʿyāhū]].
@@ -46,3 +54,4 @@ The one who receives the sign: [[ʾAḥaz|ʾĀḥāz]].
 ## Source
 
 6005 · עִמָּנוּ אֵל
+G1694 · Ἐμμανουήλ

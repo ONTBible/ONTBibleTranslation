@@ -48,3 +48,6 @@ On the promised king rests the **Řūaḥ** of **YHWH**, and it carries six capa
 ## Source
 
 2451 · חָכְמָה
+
+Nature : mot
+Thème : pensée et désir

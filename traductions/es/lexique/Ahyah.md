@@ -35,4 +35,6 @@ Su hermano: [[ʾOhyah]].
 
 — · ההיה
 
+Langue : araméen
+
 Es la grafía de Qumrán, que lleva también la ficha de Hahyah: *Ahyah* es la forma de los maniqueos, en otra escritura. El nombre no aparece en ningún libro del texto hebreo: no tiene número.

@@ -47,6 +47,14 @@ Tamar 生下一对双胞胎。头一个硬挤了出来，母亲给他起名叫 [
 
 *Bəřīth Ḥădāshāh*（伯哩¯思·海˘达¯沙¯°）留住了这个人，也留住了那幅图画。*马太福音*的家谱经过他，也写了 Tamar 的名字（*马太福音* 1:2-3）。*Maḥăzéh Yōḥānān*（玛海˘载°·约¯海¯纳¯恩）又说到狮子：有人对看见异象的人宣告==Yəhūdāh（耶胡¯达¯°）支派的狮子==，他一看，看见的是一只羊羔站着，像是被宰杀过的（*启示录* 5:5-6）。
 
+## 在希腊文里
+
+*i-U-das*——重音在 *U*。
+
+*马太福音*叫他（*Ioudas* / Ἰούδας）。希腊文不在词的中间写 *h*：*Yəhū-* 缩成了 *Iou-*。名字用一个 *s* 收尾，能随句子变化：*马太福音* 1:2 里是 *Ioudan*，*路加福音* 3:33 里是 *Iouda*。
+
+母亲给他起名，是在称颂 **YHWH**。这层意思，希腊文里听不到了。
+
 ## 另见
 
 他的家：母亲 [[Léʾāh]]（莱阿¯°），父亲 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）；兄弟 [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（叻乌¯韦恩）、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）、[[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）、[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易斯萨¯桦¯尔），还有他替他作保的 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）。卖人的地方：[[Dotan|Dothān]]（多撒¯恩）。
@@ -79,9 +87,11 @@ Tamar 生下一对双胞胎。头一个硬挤了出来，母亲给他起名叫 [
 - [七十士译本，Brenton 版希腊文本](https://ebible.org/grcbrent/GEN49.htm)，*创世记* 49:10：*ta apokeimena autō*，“给他留着的”。
 - [Onqelos 塔古姆，*创世记* 49:10](https://www.sefaria.org/Onkelos_Genesis.49.10)：人们等候的那位王，“王权属于他”；以及 [Rashi 对同一节的注释](https://www.sefaria.org/Rashi_on_Genesis.49.10)：读法相同，后面又写了 *shay lō*，“给他的礼物”。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יָדָה 条：投掷；使动形式的意思是称颂，承认。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 3 次。
 
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
 在希伯来文本里，这个名字的编号是 3063：指支派、土地和王国的时候，远远多过指这个人，虽然它们的名字都是从他来的。

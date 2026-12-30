@@ -36,6 +36,14 @@ For him, the sentence soon comes true. Herod Agrippa “*put to death with the s
 
 As for his mother, she was among the women who watched the death of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] from a distance (Matthew 27:55-56).
 
+## In Greek
+
+*ee-AH-koh-bohs* — the stress is on *AH*.
+
+He is called (*Iakōbos* / Ἰάκωβος). Greek has no letter for the *ʿ*, and the *q* of *Yaʿăqov* has become a *k*. The ending *-os* can change with the role of the name in the sentence: *Iakōbon*, *Iakōbou*.
+
+The [[Yaʿaqov-fils-de-Yitsḥaq|patriarch]], for his part, stays *Iakōb*, without an ending. So, to the eye, Greek separates two men who bear the same Hebrew name.
+
 ## See also
 
 [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], his brother. [[Kéfāʾ]], the third of the close companions.
@@ -61,6 +69,7 @@ Four other people bear it.
 ## Source
 
 — · יַעֲקֹב
+G2385 · Ἰάκωβος
 
 In a Hebrew verse, יַעֲקֹב means the patriarch. This man comes to us only from the Greek, Ἰάκωβος.
 

@@ -27,6 +27,6 @@ Der Sohn: [[Timoteos|Timotheos]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2131 · Εὐνίκη
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Εὐνίκη.

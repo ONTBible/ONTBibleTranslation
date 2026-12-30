@@ -52,3 +52,6 @@
 ## Source
 
 398 · אָכַל
+
+Nature : verbe
+Thème : nourriture

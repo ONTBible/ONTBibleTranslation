@@ -34,6 +34,14 @@ No se sabe con certeza. El nombre parece abarcar varias aguas.
 
 [[Yonah|Yōnāh]], en el fondo del agua, dice: «*el sūf se me enredó en la cabeza*» (*Jonás* 2:6 (2:5)). Son algas. Y *Deuteronomio* 1:1 nombra un Sūf a secas, cerca del lugar donde [[Mosheh|Moshèh]] habla al pueblo. No se sabe si es una aldea o el mar.
 
+## En griego
+
+*THA-las-sa* — el acento va en *THA*.
+
+Aquí el griego no retoma el nombre hebreo. Pone otro: (*Eruthra Thalassa* / Ἐρυθρὰ Θάλασσα), el mar Rojo (*Hechos de los Apóstoles* 7:36; *Hebreos* 11:29).
+
+*Thalassa* es el mar, *eruthros* significa rojo. La palabra *sūf* no se transcribe, y los juncos que nombra ya no aparecen.
+
 ## Ver también
 
 El que extiende la mano: [[Mosheh|Moshèh]]. El país que se deja: [[Mitsrayim|Mitsřayim]]. La otra agua que se detiene: el [[Yarden|Yařdén]].
@@ -44,7 +52,10 @@ El que extiende la mano: [[Mosheh|Moshèh]]. El país que se deja: [[Mitsrayim|M
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada סוּף: los juncos, y luego el mar.
 - [«Red Sea», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/R/red-sea.html), 1939: el nombre y los dos golfos. Para *Deuteronomio* 1:1, [«Suph», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/suph.html), 1939.
 - [«Yam Suph», *Wikipedia* en inglés](https://en.wikipedia.org/wiki/Yam_Suph): los lugares propuestos, y la palabra egipcia *pꜣ-ṯwfj*, «el pantano de los papiros», señalada por James Hoffmeier.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 5488 · סוּף
+G2063 · Ἐρυθρός
+G2281 · Θάλασσα

@@ -52,3 +52,6 @@ Ein und dasselbe Verb nennt also den Fehlwurf und das, was ihn wieder in Ordnung
 ## Source
 
 2398 · חָטָא
+
+Nature : verbe
+Thème : justice et faute

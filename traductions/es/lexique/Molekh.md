@@ -32,6 +32,14 @@ En *1 Reyes* 11:7, el Molèkh es ==el horror de los hijos de [[ʿAmmōn]]== — 
 
 En *Amós* 5:26, el texto hebreo lee *malkəkhèm*, «el rey de ustedes». La Septuaginta lee ==«la tienda de Moloc»==; es esa lectura la que cita el discurso recogido en *Hechos de los Apóstoles* 7:43. Las consonantes hebreas, *m-l-k*, son las mismas: todo depende de las vocales que se les pongan.
 
+## En griego
+
+*mo-LOKH* — el acento va en *LOKH*.
+
+Los *Hechos de los Apóstoles* lo llaman (*Molokh* / Μολόχ). Las tres consonantes del hebreo, *m*, *l* y *kh*, están todas ahí, porque el griego tiene una letra para *kh*. Solo cambia la segunda vocal: *è* se vuelve *o*.
+
+El nombre se queda sin terminación; es el artículo *tou* el que dice «de». De ahí viene nuestro «Moloc».
+
 ## Ver también
 
 El dios de [[ʿAmmōn]] que *1 Reyes* 11 nombra al lado: [[Milkom]].
@@ -46,7 +54,9 @@ Los dioses vecinos: [[Kemosh|Kəmōsh]], [[Baʿal]].
 - [«Moloch, Cult of», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/moloch-cult): la propuesta de Geiger, las inscripciones púnicas, y la objeción sacada de *Levítico* 20:5.
 - [«Moloch», *Wikipedia* en inglés](https://en.wikipedia.org/wiki/Moloch): el estado del debate, desde Eissfeldt (1935) hasta John Day y Heath Dewrell (2017), y los dioses *Mlk* y *Malik*.
 - ==La Septuaginta==, la traducción griega antigua: [*Levítico* 18](https://ebible.org/grcbrent/LEV18.htm), [*2 Reyes* 23](https://ebible.org/grcbrent/2KI23.htm), [*Amós* 5](https://ebible.org/grcbrent/AMO05.htm).
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 4432 · מֹלֶךְ
+G3434 · Μολόχ

@@ -20,6 +20,12 @@
 
 こうして[[Bavel|Bāvèl]]（バーヴェㇽ゚）への**mishpāt**（ミㇱパーㇳ）は、そのことをおそらく何も知らない民の手を通ります。その日が来ると、*ダニエル書* 5:28は一文で言います。王国は「*Māday（マーダィ）と[[Paras|Pāřas]]（パーラㇲ）に与えられた*」。
 
+## ギリシア語で
+
+*ME-dos* — *ME*を強く発音します。
+
+新約聖書が挙げるのは、国ではなく人々の名です。*使徒言行録* 2:9の*Mēdoi*（Μῆδοι）、「メディア人たち」です。一人なら(*Mēdos* / Μῆδος)といいます。ギリシア語は、(*Māday* / מָדַי)（マーダィ）の*m*と*d*を残しています。*ā*は*ē*（エー′）になり、終わりはギリシア語のものです。日本語の「メディア人」も、もとをたどればこのギリシア語の名です。
+
 ## あわせて読む
 
 家：父[[Yafet|Yèfèth]]（イェフェㇲ゚）、兄弟は[[Gomer|Gomèř]]（ゴメㇽ）、[[Magog|Māgōg]]（マーゴーㇰ゙）、[[Yawan|Yāwān]]（ヤーワーン）、[[Tuval|Tūvāl]]（トゥーヴァーㇽ゚）、[[Meshekh|Mèshèkh]]（メシェッㇸ）、[[Tiras|Tīřās]]（ティーラーㇲ）。
@@ -32,6 +38,7 @@
 - [Jona Lendering、「Medes」、*Livius*](https://www.livius.org/articles/people/medes/)：国、氏族、シャルマネセル3世（858-824）の時代の最初の記録、550年か549年のキュロスへの敗北。彼らの王国についての資料はあまり確かではない、と注意しています。
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nineveh)、第2版、2007年、「Nineveh」の項：612年に町が取られたこと。
 - [ヨセフス『*ユダヤ古代誌*』第1巻第6章](https://www.gutenberg.org/ebooks/2848)、William Whistonの英訳：ギリシア人がメディア人と呼ぶ人々は、Madaiから出ています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Formes
 
@@ -40,3 +47,4 @@ Māday
 ## Source
 
 4074 · מָדַי
+G3370 · Μῆδος

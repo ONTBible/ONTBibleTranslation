@@ -48,6 +48,14 @@ Pařʿoh（帕尔俄°）起来，在黑夜里叫人把 [[Mosheh|Moshèh]]（摩
 
 他自己呢？故事说到他的马、他的战车、他的骑兵。它没有明说 **mèlèkh**（麦列赫）和他们一起死了。有一首诗篇唱道，**YHWH** “*把 Pařʿoh（帕尔俄°）和他的军队抖落在海里*”（*诗篇* 136:15）。
 
+## 在希腊文里
+
+*fa-ra-O*——重音在 *O*。
+
+在 *罗马书* 里，他叫（*Faraō* / Φαραώ）。希伯来文说 *p* 的地方，希腊文说 *f*。它没有字母可以写 *ʿ*，那个位置上是一个 *a*。
+
+这个词没有加上词尾：表示“对”法老说的，是冠词 *tō*（*罗马书* 9:17）。中文说的“法老”，开头也是 *f*。
+
 ## 同名的人
 
 另有八个人也叫这个名字。
@@ -67,9 +75,11 @@ Pařʿoh（帕尔俄°）起来，在黑夜里叫人把 [[Mosheh|Moshèh]]（摩
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 פַּרְעֹה 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 6547。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 叫这个名字的不止一个人；编号 6547 是他们共用的。

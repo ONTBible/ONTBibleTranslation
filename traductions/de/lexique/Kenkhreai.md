@@ -37,6 +37,6 @@ Die der Versammlung dient: [[Foibe|Foibē]]. Die an Bord gehen: [[Priskilla|Pris
 
 ## Source
 
-— · Κεγχρεαί
+G2747 · Κεγχρεαί
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

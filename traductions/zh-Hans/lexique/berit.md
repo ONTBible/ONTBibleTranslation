@@ -90,3 +90,6 @@ bəřīth
 ## Source
 
 1285 · בְּרִית
+
+Nature : mot
+Thème : justice et faute

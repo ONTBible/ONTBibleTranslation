@@ -37,6 +37,12 @@ Al alba, hay que huir. ==Y él se demora.== Entonces los **malʾākhīm** lo tom
 
 Termina en una cueva, con sus hijas. Ellas creen que ya no queda ningún hombre en la tierra, lo emborrachan, y tienen de él dos hijos: [[Moʾav|Mōʾāv]] y [[Ben-ʿAmmi|Bèn-ʿAmmī]] (*Génesis* 19:30-38). Dos pueblos saldrán de ellos. Y **YHWH** prohibirá a [[Yisraʾel|Yisřāʾél]] tocar su país, porque lo ha dado «*a los hijos de Lōt*» (*Deuteronomio* 2:9 y 2:19).
 
+## En griego
+
+*LOT* — una sola sílaba.
+
+El Nuevo Testamento lo llama (*Lōt* / Λώτ). El griego tiene una letra para cada sonido de (*Lōt* / לוֹט), y no añade nada al final. Por eso el nombre no cambia nunca, ni siquiera en «*la mujer de Lōt*» (*Lucas* 17:32). Pero el verbo *lūt*, «envolver», ya no se oye en él.
+
 ## Ver también
 
 Su casa: [[Hāřān]], su padre; [[ʾAvřāhām]], su tío; [[Milkāh]] y [[Yiskāh]], sus hermanas; [[Moʾav|Mōʾāv]], su hijo.
@@ -49,7 +55,9 @@ Los lugares: [[Sedom|Sədom]], donde se instala; [[Tsoʿař]], donde se refugia.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas לוט y לוֹט: envolver, el velo, el hombre.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 236: un nombre oscuro; página 307: la puerta, lugar de encuentro y de negocios.
 - [«Lot», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lot): el relato seguido paso a paso, y los «hijos de Lōt», [[Moʾav|Mōʾāv]] y ʿAmmōn.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 4 veces.
 
 ## Source
 
 3876 · לוֹט
+G3091 · Λώτ

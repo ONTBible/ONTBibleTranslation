@@ -23,6 +23,6 @@ Blastos is in charge of the bedroom of the **mèlèkh** [[Herodes-roi-qui-arrêt
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G986 · Βλάστος
 
 This name comes to us only from the Greek of the New Testament: Βλάστος.

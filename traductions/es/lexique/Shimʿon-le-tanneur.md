@@ -25,6 +25,14 @@ Hacia el mediodía, [[Kefaʾ|Kéfāʾ]] sube a la azotea de la casa para rezar. 
 
 Mientras se pregunta qué quiere decir eso, unos hombres llaman a la puerta. Han buscado en la ciudad la casa de Shimʿōn (*Hechos de los Apóstoles* 10:17). Los envía [[Kornelios|Kornēlios]], un centurión romano. Pasan la noche allí, y [[Kefaʾ|Kéfāʾ]] se va con ellos al día siguiente. Del propio anfitrión no se oye ni una palabra.
 
+## En griego
+
+*SI-mon* — el acento va en *SI*.
+
+Los *Hechos de los Apóstoles* dicen (*Simōni* / Σίμωνι), «en casa de Shimʿōn», y *Simōnos*, «de Shimʿōn», cuando hablan de su casa. El nombre se declina, pues, como un nombre griego.
+
+La *sh* del hebreo se convirtió allí en una *s*, y la *ʿ* cayó, porque el griego no tiene esos sonidos. El hombre al que aloja, [[Kefaʾ|Kéfāʾ]], lleva el mismo nombre: el relato añade a cada uno un oficio o un apodo (*Hechos de los Apóstoles* 10:32).
+
 ## El mismo nombre
 
 Otras once personas lo llevan.
@@ -50,5 +58,6 @@ Otras once personas lo llevan.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Σίμων. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

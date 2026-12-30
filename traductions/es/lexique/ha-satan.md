@@ -50,6 +50,12 @@ Tampoco dice que fuera él la serpiente del Jardín. *Génesis* 3 solo conoce al
 
 *Diabolos*, «el que acusa», es la palabra que la Septuaginta había elegido para traducir *ha-sātān*. De ella viene nuestro «diablo», con sus cuernos y su cola. Esa imagen llega sola. Para escuchar *Job*, déjala en la puerta.
 
+## En griego
+
+*sa-ta-NAS* — el acento va en *NAS*.
+
+El griego toma la palabra hebrea en vez de traducirla: (*Satanas* / Σατανᾶς). Le añade *-as*, y la palabra se declina como un nombre de hombre. Cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se dirige a él, la *s* del final desaparece: *Satana* (*Mateo* 4:10).
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 27 veces, 17 de ellas con el artículo, y el verbo *sātan* seis veces.
@@ -58,7 +64,12 @@ Tampoco dice que fuera él la serpiente del Jardín. *Génesis* 3 solo conoce al
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada שָׂטָן: «adversario», y la clasificación de los usos.
 - ==La Septuaginta==, según el alineamiento hebreo-griego del proyecto MACULA: *diabolos* cada vez que el alineamiento da una palabra, trece veces. Es automático; sirve para una cuenta de conjunto.
 - [*Job* 1:6 en tres Biblias en español](https://www.biblegateway.com/passage/?search=Job+1%3A6&version=DHH;RVR1960;NVI): Dios Habla Hoy, Reina-Valera 1960 y Nueva Versión Internacional.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 36 veces.
 
 ## Source
 
 7854 · הַשָּׂטָן
+G4567 · Σατανᾶς
+
+Nature : mot
+Thème : justice et faute

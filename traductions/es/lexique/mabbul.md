@@ -58,3 +58,6 @@ Entonces viene la **bəřīth**: «*ya no habrá* **mabbūl**» para destruir la
 ## Source
 
 3999 · מַבּוּל
+
+Nature : mot
+Thème : terre et ciel

@@ -52,3 +52,6 @@ Aus der Wahl des Wortes lässt sich allein nichts beweisen, denn **ʾèḥād** 
 ## Source
 
 259 · אֶחָד
+
+Nature : mot
+Thème : temps et nombres

@@ -28,6 +28,14 @@
 
 别的古代文本，算法不一样。撒马利亚五经说他活了 720 岁，他还是死在大水那一年。七十士译本的一些古抄本说他 167 岁生子，这样一来，他就会活到==**mabbūl**（玛卜布¯勒）以后十四年==，却没有上过方舟。另一些抄本写的是 187，和希伯来文一样：大概是有个抄写的人算过了，就改了过来。
 
+## 在希腊文里
+
+*ma-thu-sa-LA*——重音在 *LA*。
+
+*路加福音* 叫他（*Mathousala* / Μαθουσαλά）。希伯来文有两个音，希腊文没有。*sh* 成了 *s*。末尾的 *ḥ* 掉了，名字就停在元音 *a* 上。
+
+没有加词尾。中文圣经的“玛土撒拉”，读起来就很像这个写法。
+
 ## 另见
 
 他的家：父亲 [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]（海˘诺¯赫），儿子 [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]]（列麦赫），孙子 [[Noaḥ]]（诺娅合）。
@@ -41,6 +49,7 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这些数字来自 *创世记* 5:25-28 和 7:6，在这里加了起来。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 132 至 134 页。他说“拿投枪的人”是通行的解释，提出里面可能有一个神的名字，并比较了希伯来文本、撒马利亚五经和七十士译本的数字。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מְתוּשֶׁלַח 条。它给“拿投枪的人”打了一个问号，认为来自巴比伦的可能性更大；又见 שֶׁלַח 条，“投枪，兵器”。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Formes
 
@@ -49,3 +58,4 @@ Məthūshèlaḥ
 ## Source
 
 4968 · מְתוּשֶׁלַח
+G3103 · Μαθουσαλά

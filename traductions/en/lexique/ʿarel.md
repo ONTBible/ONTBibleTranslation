@@ -54,3 +54,6 @@ Rashi, in the eleventh century, gathered verses like these and gave them a singl
 ## Source
 
 6189 · עָרֵל
+
+Nature : mot
+Thème : corps

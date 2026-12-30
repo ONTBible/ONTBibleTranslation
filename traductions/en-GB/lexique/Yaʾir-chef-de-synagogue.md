@@ -31,6 +31,12 @@ She gets up and walks. She was ==twelve years old==. And he says to give her som
 
 Ἰάϊρος cannot show which throat sound the Hebrew had. Greek has neither alef nor ayin: behind it, we can read *Yāʾīř*, ==he makes shine==, or *Yāʿīř* (*Yāʿīř* / יָעִיר), ==he will wake== — another **shém**, which tradition reads for the father of [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]] in *1 Chronicles* 20:5. The story is that of an awakening, and it draws us towards the second reading. ==Nothing proves it==: almost everyone reads Yāʾīř, and the ONT keeps this form without holding the other to be impossible.
 
+## In Greek
+
+*ee-AH-ee-rohs* — the stress is on *AH*.
+
+The Greek name is (*Iairos* / Ἰάϊρος). The *y* of *Yāʾīř* is written *i*, and the ending *-os* has been added. The alef in the middle is not written. The two dots on the second *i* only show that it is pronounced separately.
+
 ## See also
 
 The same **shém**, borne by others: [[Yaʾir-de-Gilʿad|Yāʾīř]], the **shofét**. The Hebrew Bible also gives it to a [[Yaʾir-fils-de-Seguv|Yāʾīř]] son of [[Menashsheh-fils-de-Yosef|Mənashshèh]], who names the camps of [[Gilʿad|Gilʿād]], and to the father of [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5).
@@ -57,5 +63,6 @@ Three other people bear it.
 ## Source
 
 — · יָאִיר
+G2383 · Ἰάϊρος
 
 Dictionaries list this name under number 2971: six of its nine uses are Yāʾīř son of Mənashshèh. The leader of the synagogue does not appear in any Hebrew verse; he comes to us only from the Greek, Ἰάϊρος. Identifying it with *Yāʾīř* is the usual reading, but Greek does not distinguish alef from ayin, and *Yāʿīř*, he will wake, remains possible.

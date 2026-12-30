@@ -39,6 +39,12 @@
 
 その少し後、[[Ḥizqiyyahu|Yəḥizqiyyāhū]]（イェ˘ʿヒㇲ゙ʿキッヤーフー）の急使たちがZəvūlun（ゼ˘ヴゥール゚ン）までやって来て、人々をPèsaḥの祭りに招きます。人々は彼らを笑います。それでも何人かは、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へやって来ます（*歴代誌下* 30:10-11）。
 
+## ギリシア語で
+
+*za-bu-LON* — *LON*を強く発音します。
+
+ギリシア語は彼を(*Zaboulōn* / Ζαβουλών)と呼びます。ヘブライ語の(*Zəvūlun* / זְבוּלֻן)（ゼ˘ヴゥール゚ン）と比べると、*v*は*b*になり、最後の*u*は*ō*（オー′）になっています。語尾はつきません。*マタイ福音書* 4:13と4:15では土地を、*ヨハネの黙示録* 7:8では部族を指しますが、形は変わりません。
+
 ## あわせて読む
 
 両親：父[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（イィㇲラーエーㇽ゚）、母[[Leʾah|Léʾāh]]（レ゚ーアー）。
@@ -52,7 +58,9 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は48回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、זְבוּלֻןの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、2074番。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 2074 · זְבוּלֻן
+G2194 · Ζαβουλών

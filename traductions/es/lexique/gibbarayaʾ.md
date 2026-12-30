@@ -47,3 +47,7 @@ Unas copias de Qumrán son del siglo I antes de nuestra era. En el siglo III de 
 ## Source
 
 1400 · גֻּבְרַיָּא
+
+Langue : araméen
+Nature : mot
+Thème : Temple et offrande

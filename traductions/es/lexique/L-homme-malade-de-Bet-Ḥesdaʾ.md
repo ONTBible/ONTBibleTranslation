@@ -14,13 +14,13 @@ El hombre no dice que sí. Explica por qué nunca lo consigue: «*Señor, no ten
 
 ## Interrogado
 
-Es un día de Shabbāth, en que se deja el trabajo. Unos [[Yehudah|Yəhūdīm]] lo detienen: no tiene derecho a llevar su lecho ese día. Él se defiende: «*El que me curó me dijo: “Toma tu lecho y camina”*» (*Juan* 5:11). Preguntan quién es. ==Él no lo sabe.== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] había desaparecido entre la multitud.
+Es un día de Shabbāth, en que se deja el trabajo. Unos [[Ioudaioi|Yəhūdīm]] lo detienen: no tiene derecho a llevar su lecho ese día. Él se defiende: «*El que me curó me dijo: “Toma tu lecho y camina”*» (*Juan* 5:11). Preguntan quién es. ==Él no lo sabe.== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] había desaparecido entre la multitud.
 
 ## En el Templo
 
 Más tarde, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo encuentra en el Templo. Le dice: «*Ya estás curado. No yerres más el blanco, para que no te pase algo peor*» (*Juan* 5:14). Errar el blanco es obrar torcidamente. El texto no dice en qué piensa.
 
-El hombre va a decir a los [[Yehudah|Yəhūdīm]] que es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quien lo curó (*Juan* 5:15). A partir de ahí, la toman con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. ¿Quería el hombre denunciarlo, o solo responder a la pregunta que le habían hecho? El texto no decide. No se lo vuelve a ver.
+El hombre va a decir a los [[Ioudaioi|Yəhūdīm]] que es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quien lo curó (*Juan* 5:15). A partir de ahí, la toman con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. ¿Quería el hombre denunciarlo, o solo responder a la pregunta que le habían hecho? El texto no decide. No se lo vuelve a ver.
 
 ## Cómo lo sabemos
 

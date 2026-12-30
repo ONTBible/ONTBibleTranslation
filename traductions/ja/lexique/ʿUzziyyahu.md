@@ -51,6 +51,14 @@
 
 アラム語が刻まれた1世紀の板も、こう言います。「*ここに、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王ʿUzziyyāh（ʿウッズィッヤー）の骨が運ばれた。開けてはならない*」。==死後七百年たっても、人々はまだその骨を大切にしていたのです。==
 
+## ギリシア語で
+
+*o-ZI-as* — *ZI*を強く発音します。
+
+*マタイ福音書* 1:8-9は彼を(*Ozias* / Ὀζίας)と呼びます。初めの*ʿ*（ʿァ）はギリシア語に文字がなく、*u*は*o*になり、二重の*z*は一つになりました。終わりの*-iyyāhū*は*-ias*に縮まり、文の中で形が変わります。*Ozian*、それから*Ozias*です。
+
+名の終わりにあった**YHWH**の短い形は、もう聞こえません。
+
 ## あわせて読む
 
 血筋：父[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]]（ア˘マツヤー）、孫[[ʾĀḥāz]]（アーʿハーㇲ゙）、先祖[[Dāwid]]（ダーウィㇳ゙）。
@@ -71,10 +79,12 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עֻזִּיָּהの項：「わたしの力はYāh」。
 - [ヨセフス『ユダヤ古代誌』](https://www.gutenberg.org/ebooks/2848)、第9巻10章4節。
 - [*Uzziah*](https://en.wikipedia.org/wiki/Uzziah)、Wikipedia。19世紀から知られている二つの印章、アラム語の板、地震の跡について。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 — · עֻזִּיָּהוּ
+G3604 · Ὀζίας
 
 この名を持つ人は何人もいます。5818番は、その全員に共通の番号です。
 

@@ -31,6 +31,6 @@ En otra carta, [[Shaʾul-de-Tarsos|Shāʾūl]] espera la muerte en la cárcel. L
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G1214 · Δημᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Δημᾶς.

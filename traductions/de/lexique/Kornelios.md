@@ -21,7 +21,7 @@ Eines Tages, gegen drei Uhr nachmittags, sieht er deutlich, wie ein **malʾākh*
 
 Kornēlios ruft zwei Knechte und einen frommen Soldaten. Er erzählt ihnen alles und schickt sie nach [[Yafo|Yāfō]] (*Apostelgeschichte* 10:7-8).
 
-[[Kefaʾ|Kéfāʾ]] wohnt dort bei [[Shimʿon-le-tanneur|Shimʿōn]], dem Gerber. Die Männer stellen ihm ihren Herrn als einen **tsaddīq** vor, einen geraden Mann, von dem das ganze Volk der [[Yehudah|Yəhūdīm]] Gutes sagt (*Apostelgeschichte* 10:22).
+[[Kefaʾ|Kéfāʾ]] wohnt dort bei [[Shimʿon-le-tanneur|Shimʿōn]], dem Gerber. Die Männer stellen ihm ihren Herrn als einen **tsaddīq** vor, einen geraden Mann, von dem das ganze Volk der [[Ioudaioi|Yəhūdīm]] Gutes sagt (*Apostelgeschichte* 10:22).
 
 Der Schritt ist heikel. Ein Yəhūdī betritt nicht das Haus eines Mannes aus einem anderen Volk. Aber [[Kefaʾ|Kéfāʾ]] hat gerade eine Vision gehabt, und die **Řūaḥ** sagt ihm, er soll ohne Zögern mit ihnen gehen (*Apostelgeschichte* 10:20).
 
@@ -35,7 +35,7 @@ Das Haus ist voll. [[Kefaʾ|Kéfāʾ]] erklärt, was **ʾĔlohīm** ihm gezeigt 
 
 [[Kefaʾ|Kéfāʾ]] spricht von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], von seinem Tod und davon, dass er wieder aufgestanden ist. ==Er ist noch nicht fertig, da fällt die **Řūaḥ ha-Qodèsh** auf alle, die ihm zuhören== (*Apostelgeschichte* 10:44).
 
-Die [[Yehudah|Yəhūdīm]], die mit ihm gekommen sind, können es nicht fassen: Sie wird auch den **gōyim** gegeben, den anderen Völkern. [[Kefaʾ|Kéfāʾ]] fragt, wer ihnen das Wasser verweigern könnte. Kornēlios und die Seinen empfangen die **təvīlāh**, das Untertauchen. Dann bitten sie ihn, einige Tage zu bleiben.
+Die [[Ioudaioi|Yəhūdīm]], die mit ihm gekommen sind, können es nicht fassen: Sie wird auch den **gōyim** gegeben, den anderen Völkern. [[Kefaʾ|Kéfāʾ]] fragt, wer ihnen das Wasser verweigern könnte. Kornēlios und die Seinen empfangen die **təvīlāh**, das Untertauchen. Dann bitten sie ihn, einige Tage zu bleiben.
 
 In [[Yerushalayim|Yəřūshālayim]] wirft man [[Kefaʾ|Kéfāʾ]] vor, dass er zu Leuten ohne die **mīlāh**, das in das Fleisch geschnittene Zeichen, hineingegangen ist und mit ihnen gegessen hat (*Apostelgeschichte* 11:3). Er erzählt alles von Anfang an, und sie beruhigen sich.
 
@@ -46,6 +46,6 @@ In [[Yerushalayim|Yəřūshālayim]] wirft man [[Kefaʾ|Kéfāʾ]] vor, dass er 
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2883 · Κορνήλιος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κορνήλιος.

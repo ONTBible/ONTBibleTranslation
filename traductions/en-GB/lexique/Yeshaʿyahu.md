@@ -52,6 +52,14 @@ Ben Sira, who writes in Hebrew in the 2nd century BCE, says that he ==saw the en
 
 An ancient tradition has it that he died sawn in two, under King [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]. The *ʾIggèřèth hā-ʿIvřīm* counts among the faithful men who were “*sawn*”, without naming them (*Hebrews* 11:37). ==The Hebrew Bible does not tell of his death.==
 
+## In Greek
+
+*eh-sah-EE-ahs* — the stress is on *EE*.
+
+The New Testament calls him (*Ēsaias* / Ἠσαΐας). The *y* at the start is no longer there, the *sh* has become an *s*, and the *ʿ* is not written. The end, *-yāhū*, has become *-ias*, which changes with the role of the name in the sentence.
+
+This *-yāhū* carried the name of **YHWH**. In Greek, it is no longer heard. The “Esaias” that the King James Version writes in the New Testament comes from this form.
+
 ## See also
 
 The same root: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Hōshéaʿ]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
@@ -73,9 +81,11 @@ One other person bears it.
 - [“The Great Isaiah Scroll”](http://dss.collections.imj.org.il/isaiah), Israel Museum. The page shows the whole scroll and gives the date, about 125 BCE, and the fifty-four columns.
 - [*Sirach* 48:24](https://www.sefaria.org/Ben_Sira.48.24), in its Hebrew text: “by a **řūaḥ** of **gəvūřāh** he saw the end”.
 - [*The Martyrdom of Isaiah*, chapter 5](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/the-martyrdom-of-isaiah/), translated by R. H. Charles, 1913: there he is sawn with a wood saw. The [Babylonian Talmud, *Yevamot* 49b](https://www.sefaria.org/Yevamot.49b) also tells of this death: Yəshaʿyāhū hid in a cedar, and the king has the tree sawn.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 22 times.
 
 ## Source
 
 — · יְשַׁעְיָהוּ
+G2268 · Ἠσαΐας
 
 Several people bear this name; the number 3470 belongs to all of them.

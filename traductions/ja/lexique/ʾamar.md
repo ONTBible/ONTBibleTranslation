@@ -60,3 +60,6 @@ wa-yoʾmer · wa-yoʾmeru · wa-yoʾmru · wa-ʾomar · ʾamarti · wa-yoʾmer �
 ## Source
 
 559 · אָמַר
+
+Nature : verbe
+Thème : parole

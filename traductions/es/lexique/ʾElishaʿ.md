@@ -30,6 +30,14 @@ Y el relato añade una cosa, sin comentarla: un muerto arrojado a toda prisa en 
 
 En las *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo cita en [[Natsrat|Nātsəřath]]: había muchos hombres con *tsāřaʿath* en [[Yisraʾel|Yisřāʾél]] en tiempos del **nāvīʾ** ʾĔlīshāʿ, ==y ninguno fue vuelto **tāhōř**, sino [[Naʿaman|Naʿămān]] el arameo== (*Lucas* 4:27).
 
+## En griego
+
+*e-li-SAI-os* — el acento va en *SAI*.
+
+Su nombre griego es (*Elisaios* / Ἐλισαῖος). El hebreo es (*ʾĔlīshāʿ* / אֱלִישָׁע). El griego no tiene *sh*: pone una *s*. Tampoco tiene la *ʿ* del final: ese sonido se cae, y la terminación *-ios* viene después de la *a*. *Lucas* 4:27 escribe *Elisaiou*, «en tiempos de ʾĔlīshāʿ».
+
+En hebreo, el nombre habla de liberación. El griego ya no deja oírlo.
+
 ## Ver también
 
 Su maestro: [[ʾÉliyyāhū]]. Su sirviente: [[Géḥăzī]]. Aquel a quien hace lavarse: [[Naʿămān]]. Aquel a quien hace ungir: [[Yéhūʾ]]. Sus lugares: [[Kařmèl]], [[Shomron|Shoməřōn]], [[Dotan|Dothān]], el [[Yařdén]].
@@ -41,7 +49,9 @@ No confundir con [[ʾĔlīshāh]], hijo de [[Yāwān]] — una he al final, all�
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 58 veces: tres en *1 Reyes*, 55 en *2 Reyes*.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֱלִישָׁע: «Dios es liberación»; cita también un nombre de la misma forma en las inscripciones del mediodía de Arabia.
 - *Deuteronomio* 21:17, para la parte del hijo mayor. La misma fórmula significa «dos tercios» en *Zacarías* 13:8; es la escena, un discípulo que habla a su «padre», la que hace oír aquí la herencia.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 477 · אֱלִישָׁע
+G1666 · Ἐλισαῖος

@@ -31,6 +31,6 @@ Stefanas ist zu [[Shaʾul-de-Tarsos|Shāʾūl]] nach [[Efesos]] gekommen, auf di
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4734 · Στεφανᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Στεφανᾶς.

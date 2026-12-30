@@ -30,6 +30,7 @@ Er schreibt an den Statthalter, [[Felix|Fēlix]]. ==In seinem Brief sagt er, er 
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3079 · Λυσίας
+G2804 · Κλαύδιος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Λυσίας.

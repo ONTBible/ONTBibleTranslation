@@ -24,6 +24,12 @@ The news travels fast. In [[Yafo|Yāfō]], a woman who used to help the poor has
 
 The town still exists, and it still bears this name.
 
+## In Greek
+
+*LÜD-dah* — the stress is on *LÜD*.
+
+The little Hebrew name has grown: (*Lod* / לֹד) becomes (*Ludda* / Λύδδα). The *o* became *u*, the *d* is doubled, and an *-a* is added at the end. This ending can change with the sentence: *Acts of the Apostles* 9:38 writes *Luddas* (Λύδδας), “of Ludda”, when it says that the town is near [[Yafo|Yāfō]].
+
 ## See also
 
 The man who gets up there: [[Aineas]]. The man who passes through: [[Kefaʾ|Kéfāʾ]]. The neighbouring towns: [[ʾOno|ʾŌnō]], [[Ḥadid|Ḥādīd]] and [[Ge-Ḥarashim|Gé Ḥăřāshīm]], the valley of the craftsmen.
@@ -39,3 +45,4 @@ The man who gets up there: [[Aineas]]. The man who passes through: [[Kefaʾ|Kéf
 ## Source
 
 3850 · לֹד
+G3069 · Λύδδα

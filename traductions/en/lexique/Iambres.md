@@ -24,6 +24,6 @@ Then small insects cover people and animals, and the magicians cannot do the sam
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2387 · Ἰαμβρῆς
 
 This name comes to us only from the Greek of the New Testament: Ἰαμβρῆς.

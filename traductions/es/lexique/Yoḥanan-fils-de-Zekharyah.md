@@ -37,6 +37,14 @@ Sumerge para la **təshūvāh** (*Marcos* 1:4): la **təvīlāh**. Lavarse el cu
 
 *Yōséf bén Mattithyāhū* (Josefo) cuenta también su muerte, y da otra razón. Yōḥānān, escribe, era un hombre de bien, que llamaba a los suyos a la justicia entre ellos y a la piedad, y a venir a la inmersión. La multitud lo escuchaba. Herodes temió un levantamiento, y lo hizo matar en la fortaleza de *Makhairous*.
 
+## En griego
+
+*i-o-AN-nes* — el acento va en *AN*.
+
+El griego escribe (*Iōannēs* / Ἰωάννης) por (*Yōḥānān* / יוֹחָנָן). La *ḥ* cae, porque el griego no tiene ese sonido, y el final se vuelve *-ēs*, que se declina. Nuestro «Juan» viene de ahí.
+
+Cuando el enviado anuncia al niño, da el nombre, «*le pondrás por nombre* Iōannēn» (*Lucas* 1:13). Un oído hebreo oye ahí «**YHWH** se ha inclinado». Un oído griego solo oye un nombre.
+
 ## Ver también
 
 El mismo **shém**, llevado por otros: [[Yoḥanan-fils-de-Zavdai|Yōḥānān, hijo de Zavday]], uno de los Doce, bajo cuyo nombre nos llegan la cuarta *bəsōřāh*, unas cartas y el *maḥăzèh*; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, padre de Kéfāʾ]], a quien *Juan* da por padre a [[Kefaʾ|Shimʿōn]]. El texto hebreo lo da además a [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]], hijo de [[Qareaḥ|Qāřéaḥ]], que se lleva a [[Yirmeyahu|Yiřməyāhū]] a [[Mitsřayim]], y a varios **kohănīm**; las *Gəvūřōth ha-Nəvīʾīm*, a Yōḥānān, a quien llaman [[Markos|Mařqūs]] (*Hechos de los Apóstoles* 12:12), y a un hombre de la familia de los grandes **kohănīm** (*Hechos de los Apóstoles* 4:6).
@@ -75,6 +83,7 @@ Otras doce personas lo llevan.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
 No aparece en ningún versículo hebreo: su nombre solo nos llega por el griego, Ἰωάννης. Los diccionarios dan al nombre hebreo el número 3110; quince de sus veintidós usos son Yōḥānān, hijo de Qāřéaḥ.
 

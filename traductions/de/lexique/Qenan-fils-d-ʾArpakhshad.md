@@ -9,13 +9,21 @@
 
 ## Der **Shém**
 
-(*Qénān* / קֵינָן | *Kainan* / Καϊνάν). Das Griechische gibt einen hebräischen Namen wieder, dessen Bedeutung man nicht kennt. Ein älterer Vorfahr, [[Qenan|Qénān]], Sohn von [[ʾEnosh|ʾĔnōsh]], trug ihn vor den Wassern der Zeit von [[Noaḥ]].
+(*Qénān* / קֵינָן | *Kainam* / Καϊνάμ). Das Griechische gibt einen hebräischen Namen wieder, dessen Bedeutung man nicht kennt. Ein älterer Vorfahr, [[Qenan|Qénān]], Sohn von [[ʾEnosh|ʾĔnōsh]], trug ihn vor den Wassern der Zeit von [[Noaḥ]].
 
 ## Ein Mann, den der hebräische Text nicht kennt
 
 Im Hebräischen geht die *Genesis* direkt von einem Vater zu seinem Sohn über: [[ʾArpakhshad|ʾAřpakhshad]] zeugt [[Shelaḥ|Shèlaḥ]] (*Genesis* 11:12). *Lukas* setzt jemanden zwischen die beiden, Qénān (*Lukas* 3:36).
 
 ==Dieser Name steht in der alten griechischen Übersetzung der *Genesis*==, die hier eine Generation mehr zählt. Wohl ihr folgt *Lukas*. Man weiß nicht, ob dieser Name im hebräischen Text verloren gegangen oder im griechischen hinzugefügt worden ist.
+
+## Auf Griechisch
+
+*ka-i-NAM* — betont wird *NAM*.
+
+*Lukas* schreibt ihn (*Kainam* / Καϊνάμ), in dem griechischen Text, den wir lesen. Das *q* des Hebräischen, ein *k* ganz hinten im Mund, wird zu einem einfachen *k*.
+
+Auch das Ende hat sich verändert: Das Hebräische hat ein *n*, das Griechische dieses Verses ein *m*. Der Name bekommt keine griechische Endung.
 
 ## Siehe auch
 
@@ -38,5 +46,6 @@ Eine weitere Person trägt ihn.
 ## Source
 
 — · קֵינָן
+G2536 · Καϊνάμ
 
-Das Neue Testament ist griechisch und schreibt diesen Namen nur so: Καϊνάν. Das Hebräische, das hier steht, ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

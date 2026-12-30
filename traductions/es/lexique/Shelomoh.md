@@ -52,6 +52,16 @@ Después de él, la **mamlākhāh** se desgarra. [[ʾĂḥiyyāh]], el **nāvī�
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] señala los lirios del campo: ==Shəlomoh, en toda su gloria, no se vistió como uno de ellos== (*Mateo* 6:29). Y recuerda a la **malkāh** del mediodía, venida desde los confines de la tierra para oír la **ḥokhmāh** de Shəlomoh: ==y miren, aquí hay más que Shəlomoh== (*Mateo* 12:42).
 
+## En griego
+
+*so-lo-MON* — el acento va en *MON*.
+
+*so-lo-MON* — el acento va en *MON*.
+
+El griego escribe (*Solomōn* / Σολομών). No tiene la *sh*, que se convirtió en una *s*, y se añadió una *n* al final.
+
+El nombre se declina, de dos maneras: «de Shəlomoh» se dice *Solomōnos* en los evangelios y *Solomōntos* en los *Hechos de los Apóstoles* (3:11; 5:12). En hebreo, se oye en él **shālōm**. El griego no guarda nada de eso.
+
 ## Ver también
 
 Su casa: [[Dāwid]], su padre; [[Bat-Shevaʿ|Bath-Shèvaʿ]], su madre; [[ʾĂdoniyyāh]], el hermano que quería reinar.
@@ -65,7 +75,10 @@ Sus lugares: [[Givʿōn]], [[Mořiyyāh]], [[Yerushalayim|Yəřūshālayim]]. Lo
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 293 veces, 158 de ellas en *1 Reyes* y 85 en *2 Crónicas*. *Yədīdəyāh* aparece una sola vez.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/solomon), 2.ª ed., 2007, en el artículo «Solomon»: los dos nombres del niño, las versiones que dicen «ella llamó», y los nombres fenicios construidos del mismo modo.
 - [«Solomon», *Abarim Publications*](https://abarim-publications.com/Meaning/Solomon.html), para la lectura por *shillém*; es una propuesta, no una certeza.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 12 veces.
 
 ## Source
 
 8010 · שְׁלֹמֹה
+G4672 · Σολομών
+G4672 · Σολομῶν

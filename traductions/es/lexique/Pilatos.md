@@ -18,7 +18,7 @@ Pilatos gobierna [[Yehudah|Yəhūdāh]] para [[Rome|Rōmē]], en tiempos del emp
 
 Una mañana le traen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], atado. Los que lo acusan no tienen derecho a dar muerte a nadie. Necesitan, pues, la decisión del gobernador (*Juan* 18:31).
 
-Pilatos le hace la pregunta que interesa a [[Rome|Rōmē]]: «*¿Eres tú el rey de los [[Yehudah|Yəhūdīm]]?*» [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde: «*Eres tú quien lo dice*» (*Marcos* 15:2). Luego calla, y Pilatos se asombra.
+Pilatos le hace la pregunta que interesa a [[Rome|Rōmē]]: «*¿Eres tú el rey de los [[Ioudaioi|Yəhūdīm]]?*» [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde: «*Eres tú quien lo dice*» (*Marcos* 15:2). Luego calla, y Pilatos se asombra.
 
 En *Juan* hablan más largamente. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice que ha venido para dar testimonio de la verdad. «*¿Qué es la verdad?*», pregunta Pilatos (*Juan* 18:38). Sale sin esperar la respuesta.
 
@@ -36,7 +36,7 @@ El tumulto crece. Pilatos toma agua y se lava las manos delante de la multitud: 
 
 ## El letrero
 
-En la cruz manda poner: «[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de [[Natsrat|Nātsəřath]], el rey de los [[Yehudah|Yəhūdīm]]*», en hebreo, en latín y en griego. Los jefes de los **kohănīm** querrían corregirlo: era él quien pretendía ser rey. Pilatos se niega: «*Lo que he escrito, lo he escrito*» (*Juan* 19:22).
+En la cruz manda poner: «[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de [[Natsrat|Nātsəřath]], el rey de los [[Ioudaioi|Yəhūdīm]]*», en hebreo, en latín y en griego. Los jefes de los **kohănīm** querrían corregirlo: era él quien pretendía ser rey. Pilatos se niega: «*Lo que he escrito, lo he escrito*» (*Juan* 19:22).
 
 Al anochecer, [[Yosef-de-Harimataia|Yōséf]] de [[Harimathaia]] viene a pedir el cuerpo. Pilatos se asombra de que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ya haya muerto. Interroga al centurión, y luego concede el cuerpo (*Marcos* 15:44-45). Al día siguiente, deja poner una guardia en la tumba.
 
@@ -49,6 +49,7 @@ Los discípulos conservarán su nombre. [[Kefaʾ|Kéfāʾ]] recuerda al pueblo q
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4091 · Πιλᾶτος
+G4194 · Πόντιος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Πιλᾶτος.

@@ -32,6 +32,6 @@ Der sich für sie müht: [[Epafras|Epafras]].
 
 ## Source
 
-— · Ἱεράπολις
+G2404 · Ἱεράπολις
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

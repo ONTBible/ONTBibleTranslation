@@ -60,3 +60,6 @@
 ## Source
 
 216 · אוֹר
+
+Nature : mot
+Thème : terre et ciel

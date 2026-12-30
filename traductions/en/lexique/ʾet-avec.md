@@ -55,3 +55,6 @@ Hebrew has a second word for “with”: *ʿim*. The two often replace each othe
 ## Source
 
 854 · אֵת
+
+Nature : mot
+Thème : petits mots

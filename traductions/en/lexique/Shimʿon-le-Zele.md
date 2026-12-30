@@ -25,6 +25,16 @@ Later, men who fought against the power of [[Rome|Rōmē]] were called “zealot
 
 He is named toward the end of the lists. In *Matthew*, he comes just before [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], the one who will hand over [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 10:4). In the upper room in [[Yerushalayim|Yəřūshālayim]], he is still there, among the eleven who remain (*Acts of the Apostles* 1:13).
 
+## In Greek
+
+*SEE-mohn* — the stress is on *SEE*.
+
+*kah-nah-NAHY-ohs* — the stress is on *NAHY*.
+
+His name is (*Simōn* / Σίμων) in all four lists: the *sh* has become an *s*, and the *ʿ*, which Greek does not have, has dropped out.
+
+The nickname has two forms. *Matthew* and *Mark* write (*Kananaios* / Καναναῖος), an Aramaic word with a Greek ending. *Luke* and *Acts of the Apostles* write (*zēlōtēs* / ζηλωτής), a Greek word that gives its meaning.
+
 ## The same name
 
 Eleven other people bear it.
@@ -50,5 +60,8 @@ Eleven other people bear it.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
+G2581 · Καναναῖος
+G2208 · Ζηλωτής
 
-The New Testament is in Greek and writes this name only this way: Σίμων. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

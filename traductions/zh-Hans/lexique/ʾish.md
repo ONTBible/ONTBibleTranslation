@@ -57,3 +57,6 @@
 ## Source
 
 376 · אִישׁ
+
+Nature : mot
+Thème : famille

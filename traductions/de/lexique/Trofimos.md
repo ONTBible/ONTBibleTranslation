@@ -30,6 +30,6 @@ In einem Brief begegnet man ihm wieder. [[Shaʾul-de-Tarsos|Shāʾūl]] berichte
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5161 · Τρόφιμος
 
 Diesen Namen kennen wir nur aus dem Griechischen des Neuen Testaments: Τρόφιμος.

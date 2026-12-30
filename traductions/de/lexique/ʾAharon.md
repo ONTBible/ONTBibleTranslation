@@ -59,6 +59,12 @@ Er hinterlässt auch ein Wort, das er und seine Söhne über dem Volk sprechen (
 
 *Lukas* 1:5 zählt [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], die Mutter von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], ==zu den Töchtern von ʾAhăřon== — und sie trägt genau den Namen der Frau von ʾAhăřon (*Exodus* 6:23). *Hebräer* 5:4 und 7:11 stellen seine Ordnung der von [[Malkī-Tsèdèq]] gegenüber, dem **kohén** ohne Abstammung aus *Genesis* 14. *Hebräer* 9:4 erinnert sich an den Stab, der geblüht hat und in der Lade der **bəřīth** aufbewahrt wird.
 
+## Auf Griechisch
+
+*a-a-RON* — betont wird *RON*.
+
+Das Griechische schreibt (*Aarōn* / Ἀαρών) für (*ʾAhăřon* / אַהֲרֹן). Es hat kein *h* mitten im Wort: Der Hauch fällt weg, und die beiden *a* stoßen aneinander. Am Ende kommt nichts hinzu. Der Name behält also überall dieselbe Form, bei *Lukas*, in der *Actes des apôtres* und im Brief an die *Hebräer*.
+
 ## Siehe auch
 
 Das Haus: [[Moshèh]] und [[Miryam-sœur-de-Mosheh|Miřyām]], sein Bruder und seine Schwester; [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]], seine Frau; [[Nādāv]], [[ʾĂvīhūʾ]] und [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], seine Söhne; [[Pinḥas|Pīnəḥās]], sein Enkel.
@@ -75,7 +81,9 @@ Sein Stamm: [[Léwī]]. Der andere **kohén**: [[Malkī-Tsèdèq]].
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אַהֲרֹן: Es schlägt für den Namen keine Bedeutung vor.
 - [Behind the Name](https://www.behindthename.com/name/aaron), unter dem Stichwort *Aaron*: eine wahrscheinlich ägyptische, aber unbekannte Herkunft; und die Lesarten aus dem Hebräischen, „hoher Berg“ oder „erhaben“.
 - [Konrad D. Jenner und Geert Jan Veldman, *חֶרֶט*](https://sahd-online.com/words/cheret/), *Semantics of Ancient Hebrew Database*, 2025: der Stichel, der Sack oder die Gussform von *Exodus* 32:4. Die Autoren ziehen „formen“ vor.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 5-mal.
 
 ## Source
 
 175 · אַהֲרֹן
+G2 · Ἀαρών

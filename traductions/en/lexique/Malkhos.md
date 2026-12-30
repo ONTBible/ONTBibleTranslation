@@ -24,6 +24,6 @@ Four books tell of this blow with the sword, and only *John* gives the two names
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3124 · Μάλχος
 
 This name comes to us only from the Greek of the New Testament: Μάλχος.

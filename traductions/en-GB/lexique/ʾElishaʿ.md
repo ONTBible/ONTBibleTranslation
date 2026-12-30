@@ -30,6 +30,14 @@ And the story adds one thing, without comment: a dead man thrown hastily into hi
 
 In the *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mentions him at [[Natsrat|Nātsəřath]]: there were many men with *tsāřaʿath* in [[Yisraʾel|Yisřāʾél]] in the time of the **nāvīʾ** ʾĔlīshāʿ, ==and none was made **tāhōř**, except [[Naʿaman|Naʿămān]] the Aramean== (*Luke* 4:27).
 
+## In Greek
+
+*ay-lee-SAHY-ohs* — the stress is on *SAHY*.
+
+His Greek name is (*Elisaios* / Ἐλισαῖος). The Hebrew is (*ʾĔlīshāʿ* / אֱלִישָׁע). Greek has no *sh*: it uses an *s* instead. It does not have the *ʿ* at the end either: this sound drops out, and the ending *-ios* comes after the *a*. *Luke* 4:27 writes *Elisaiou*, “in the time of ʾĔlīshāʿ”.
+
+In Hebrew, the name speaks of deliverance. In Greek, you can no longer hear it.
+
 ## See also
 
 His master: [[ʾÉliyyāhū]]. His servant: [[Géḥăzī]]. The one he sends to wash: [[Naʿămān]]. The one he has anointed: [[Yéhūʾ]]. His places: [[Kařmèl]], [[Shomron|Shoməřōn]], [[Dotan|Dothān]], the [[Yařdén]].
@@ -41,7 +49,9 @@ Not to be confused with [[ʾĔlīshāh]], son of [[Yāwān]] — the letter he a
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 58 times: three in *1 Kings*, 55 in *2 Kings*.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אֱלִישָׁע: “God is deliverance”; it also cites a name of the same form in the inscriptions of southern Arabia.
 - *Deuteronomy* 21:17, for the eldest son's share. The same phrase means “two thirds” in *Zechariah* 13:8; it is the scene, a disciple speaking to his “father”, that makes the inheritance heard here.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 477 · אֱלִישָׁע
+G1666 · Ἐλισαῖος

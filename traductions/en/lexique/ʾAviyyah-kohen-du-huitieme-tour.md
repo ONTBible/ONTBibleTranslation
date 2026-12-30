@@ -19,6 +19,14 @@ In the time of [[Dawid|Dāwid]], the lot gives ʾĂviyyāh the eighth division o
 
 About a thousand years later, in the time of Herod, the divisions still exist. *Luke* 1:5 introduces a **kohén** named [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] in this way: he is “*of the division of ʾĂviyyāh*”. He will be the father of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who plunges people into the [[Yarden|Yařdén]]. It is during the service of his group that he enters the house of **YHWH** to burn the incense (*Luke* 1:8-9).
 
+## In Greek
+
+*ah-bee-AH* — the stress is on *AH*.
+
+*Luke* 1:5 writes (*Abia* / Ἀβιά) for (*ʾĂviyyāh* / אֲבִיָּה). The *v* becomes a *b*, and the silent *h* at the end disappears.
+
+The same verse names [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]. The two names end in *-yāh* in Hebrew, but not in the same way in Greek: *Zakharias* was given an *s*, *Abia* was given nothing.
+
 ## The same name
 
 Six other people bear it.
@@ -36,9 +44,11 @@ Six other people bear it.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אֲבִיָּה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 29.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · אֲבִיָּה
+G7 · Ἀβιά
 
 Several people bear this name; the number 29 belongs to all of them.

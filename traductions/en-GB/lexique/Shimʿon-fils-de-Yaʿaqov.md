@@ -43,6 +43,14 @@ The numbers point the same way. At the first count in the desert, the tribe has 
 
 When [[Moshèh]] endows the tribes before he dies, ==he does not name Shimʿōn== (*Deuteronomy* 33) — he who, a few chapters earlier, had placed him among those who would stand on Mount [[Gerizim|Gəřizīm]] to endow the people (27:12). And the **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]], in the land that he sees divided again among the tribes, gives him back ==a whole strip==, from east to west, and a gate that bears his name, on the south side of the city (*Ezekiel* 48:24-25, 33).
 
+## In Greek
+
+*sü-may-OHN* — the stress is on *OHN*.
+
+*Revelation* writes (*Sumeōn* / Συμεών), like the old Greek translation of the Hebrew Bible. The *sh* has become an *s* there, and the *ʿ*, which Greek does not have, has disappeared. An *e* is read at that spot, and the name has three syllables, where the Hebrew has two.
+
+It takes no ending. Other men with the same name are called (*Simōn* / Σίμων), which is shorter.
+
 ## See also
 
 The same **shém**, borne by others: [[Kéfāʾ]], who was called [[Kefaʾ|Shimʿōn]]; [[Shimʿon-le-magicien|Shimʿōn, the magician]]; [[Shimʿon-appelé-Niger|Shimʿōn, called Niger]]; [[Shimʿon-le-tsaddiq|Shimʿōn, the tsaddīq]].
@@ -73,9 +81,11 @@ Eleven other people bear it.
 - [The Septuagint, Greek text of the Brenton edition](https://ebible.org/grcbrent/GEN29.htm), *Genesis* 29:33, for the form Συμεών.
 - [Luuk van de Weghe, “Name Recall in the Synoptic Gospels”, *New Testament Studies* 69](https://www.cambridge.org/core/product/9507AEED21DACD1E1AC096B5321699C5/core-reader), 2023. He takes up the count of Jewish names in the country between 330 BCE and 200 CE, made from the catalogue of Tal Ilan: Shimʿōn comes first, with 243 men, ahead of Yōséf.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under שמעון. It relates the name to “to hear”, as the text does, and holds its first meaning to be uncertain.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · שִׁמְעוֹן
+G4826 · Συμεών
 
 Several people bear this name; the number 8095 belongs to all of them.

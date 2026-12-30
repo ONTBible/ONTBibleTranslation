@@ -27,7 +27,7 @@ Luego tiene que hablar: [[Nevukhadnettsar|Nəvūkhadnètstsař]] vendrá hasta a
 
 ## La terraza de ladrillos
 
-En 1886, el arqueólogo Flinders Petrie excavó el montículo. Encontró allí un fuerte, y delante del fuerte una gran terraza de ladrillos. Pensó que era el pavimento de [[Yirmeyahu|Yiřməyāhū]]. Es posible, no está probado. La gente del lugar llamaba a la ruina «el castillo de la hija del [[Yehudah|Yəhūdī]]».
+En 1886, el arqueólogo Flinders Petrie excavó el montículo. Encontró allí un fuerte, y delante del fuerte una gran terraza de ladrillos. Pensó que era el pavimento de [[Yirmeyahu|Yiřməyāhū]]. Es posible, no está probado. La gente del lugar llamaba a la ruina «el castillo de la hija del [[Ioudaioi|Yəhūdī]]».
 
 ## Ver también
 

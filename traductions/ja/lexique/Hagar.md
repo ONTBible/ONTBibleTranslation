@@ -39,6 +39,14 @@
 
 数章あとで、物語は彼女をもう一度荒れ野に置きます。息子と、空になった革袋といっしょに（創世記 21章）。水は尽きました。**shāmayim**（シャーマイィㇺ）から、**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）の**malʾākh**（マㇽ゚アーッㇵ）がまた彼女を呼びます。こんどは名だけを言います。「*どうしたのか、Hāgāř（ハーガーㇽ）。恐れるな*」（21:17）。立場は、もう呼びかけの中にありません。
 
+## ギリシア語で
+
+*ha-GAR* — *GAR*を強く発音します。
+
+[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）は、*ガラテヤ書* 4:24-25で、彼女を(*Hagar* / Ἁγάρ)と呼びます。ギリシア語には、(*Hāgāř* / הָגָר)（ハーガーㇽ）の*h*に当たる文字がありません。けれども語の初めでは、それを書き表せます。Ἁの前にある小さなしるしがそれです。この名にはギリシア語らしい語尾がありません。
+
+日本語の聖書の「ハガル」には、この息の音が残っています。フランス語の「Agar」は、それを失いました。
+
 ## あわせて読む
 
 家：彼女を**shifḥāh**（シㇷʿハー）とする[[Sarai|Sāřay]]（サーラィ）、[[ʾAvřāhām]]（アヴラーハーㇺ）、そして息子[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）。息子の**shém**（シェーㇺ）は「*ʾÉl（エーㇽ゚）は聞く*」と言っています。
@@ -51,7 +59,9 @@
 - [Robert Francis Harper, *The Code of Hammurabi, King of Babylon*](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29)、1904年、第144条から第146条。女主人と同じ位にのぼった仕え女のことを言うのは第146条です。
 - Eliezer Ben-Yehuda, *Dictionnaire de la langue hébraïque ancienne et moderne*、*hgr*の項。アラビア語の動詞と結びつけ、この名とのつながりをおそらく確かだと見ています。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、*Hāgāř*（ハーガーㇽ）の項。この辞典は、この名にどんな意味も挙げていません。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 1904 · הָגָר
+G28 · Ἁγάρ

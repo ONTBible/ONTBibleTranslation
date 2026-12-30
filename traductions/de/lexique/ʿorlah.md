@@ -47,3 +47,6 @@ Aber [[Yirmeyahu|Yiřməyāhū]] richtet die Beleidigung gegen die eigenen Leute
 ## Source
 
 6190 · עָרְלָה
+
+Nature : mot
+Thème : corps

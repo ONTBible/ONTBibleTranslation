@@ -38,6 +38,14 @@ Y mucho más tarde, en la *Bəřīth Ḥădāshāh*, la asamblea del desierto y 
 
 Una montaña, luego una tienda. El fin, en cambio, ya se había dicho: «*moraré en medio de los hijos de [[Yisraʾel|Yisřāʾél]]*» (*Éxodo* 29:45). ==La cima no era la meta.==
 
+## En griego
+
+*si-NA* — el acento va en *NA*.
+
+El Nuevo Testamento escribe (*Sina* / Σινᾶ). La *s* y la *n* de *Sīnay* se quedaron. La *y* del final cayó.
+
+El nombre no recibió terminación griega. Conserva la misma forma en los *Hechos de los Apóstoles* (7:30 y 38) y en *Gálatas* (4:24-25).
+
 ## Ver también
 
 [[Moshèh]], que sube a ella. **qāhāl**, por lo que ese día hizo del pueblo. **kāvōd**, por lo que pesa sobre la montaña. [[Séʿīř]], la otra montaña desde la que se ve venir a **YHWH**.
@@ -57,3 +65,4 @@ Sīnay
 ## Source
 
 5514 · סִינַי
+G4614 · Σινᾶ

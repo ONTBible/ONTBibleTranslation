@@ -24,6 +24,14 @@ Luego su nombre se convierte, en boca de los adversarios, en ==una manera de reb
 
 [[Yeshaʿyahu|Yəshaʿyāhū]] retoma precisamente ese nombre. «*Una rama saldrá del tocón de Yishay*» (*Isaías* 11:1): la *gèzaʿ*, lo que queda de un árbol talado. El **nāvīʾ** no dice «el tocón de [[Dawid|Dāwid]]». Se remonta ==hasta el hombre de [[Beit-Leḥem|Béth Lèḥèm]]==, el de antes de la realeza, y es de ahí de donde hace brotar otra vez el retoño. Más adelante, «*la raíz de Yishay*» se alza como un estandarte para los pueblos (*Isaías* 11:10) — un versículo que *Romanos* 15:12 cita.
 
+## En griego
+
+*i-es-SAI* — el acento va en *SAI*.
+
+El Nuevo Testamento lo llama (*Iessai* / Ἰεσσαί). El griego no tiene el sonido *sh*: ha puesto una *s* doble. El *yi* del principio se escribe *ie*.
+
+El final, *-ay*, todavía se oye. El nombre no tiene terminación griega: conserva la misma forma en todas partes, desde *Mateo* hasta la carta a los *Romanos*.
+
 ## Ver también
 
 Su hijo: [[Dāwid]]. Su línea: [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. Su ciudad: [[Beit-Leḥem|Béth Lèḥèm]]. El que va a su casa: [[Shemuʾel|Shəmūʾél]]. El **nāvīʾ** del tocón: [[Yeshaʿyahu|Yəshaʿyāhū]].
@@ -41,3 +49,4 @@ Su hijo: [[Dāwid]]. Su línea: [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. Su ciu
 ## Source
 
 3448 · יִשַׁי
+G2421 · Ἰεσσαί

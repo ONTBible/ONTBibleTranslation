@@ -47,6 +47,6 @@ Qayyāfāʾ
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2533 · Καϊάφας
 
 Der Name ist uns nur aus dem Griechischen bekannt, Καϊάφας, von Josephus und von dem Ossuar. Er steht in keinem hebräischen Vers: Man kann keine Form mit Vokalzeichen angeben, ohne sie zu erfinden.

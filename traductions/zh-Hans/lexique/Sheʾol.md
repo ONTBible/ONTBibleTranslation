@@ -57,3 +57,6 @@ shəʾōl
 ## Source
 
 7585 · שְׁאוֹל
+
+Nature : mot
+Thème : terre et ciel

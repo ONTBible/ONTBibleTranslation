@@ -72,3 +72,6 @@ Und selbst die Wüste wird mit diesem Wort beschrieben. **YHWH** hat sein Volk v
 ## Source
 
 6031 b · עָנָה
+
+Nature : verbe
+Thème : mouvement et geste

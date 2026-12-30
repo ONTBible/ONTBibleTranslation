@@ -37,6 +37,6 @@ Fromme Männer begraben Stefanos und beweinen ihn. Die Jünger aber zerstreuen s
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4736 · Στέφανος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Στέφανος.

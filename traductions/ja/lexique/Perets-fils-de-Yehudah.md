@@ -35,6 +35,14 @@ Pèřèts（ペレツ）には二人の息子がいます。[[Ḥetsron-fils-de-
 
 *マタイ福音書* 1:3と*ルカ福音書* 3:33も、Pèřèts（ペレツ）を[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の先祖の中に置いています。
 
+## ギリシア語で
+
+*fa-RES* — *RES*を強く発音します。
+
+*マタイ福音書*と*ルカ福音書*では、(*Fares* / Φαρές)と呼ばれています。*p*は*f*になりました。*ts*の音を書く文字がギリシア語にはないので、ただの*s*を置いています。初めの*è*は*a*になりました。
+
+ですから終わりの*s*は、名そのものの一字で、つけ足された語尾ではありません。けれども、彼の誕生を語る「裂け目」は、もう聞こえません。
+
 ## あわせて読む
 
 両親：父[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）、母[[Tamar-belle-fille-de-Yehudah|Tāmāř]]（ターマーㇽ）。
@@ -48,7 +56,9 @@ Pèřèts（ペレツ）には二人の息子がいます。[[Ḥetsron-fils-de-
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は16回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、פֶּרֶץの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、6557番。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 6557 · פֶּרֶץ
+G5329 · Φαρές

@@ -73,3 +73,6 @@ basar ʾeḥad · le-vasar ʾeḥad
 ## Source
 
 1320 + 259 · בָּשָׂר אֶחָד
+
+Nature : mot
+Thème : corps

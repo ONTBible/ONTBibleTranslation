@@ -62,3 +62,6 @@ Hay una diferencia. Nuestro *humilde* a veces suaviza: evita decir *pobre*. El h
 ## Source
 
 6035 · עָנָו
+
+Nature : mot
+Thème : taille et qualité

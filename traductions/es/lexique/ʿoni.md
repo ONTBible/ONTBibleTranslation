@@ -60,3 +60,6 @@ La palabra acaba siendo una súplica. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]],
 ## Source
 
 6040 · עֳנִי
+
+Nature : mot
+Thème : taille et qualité

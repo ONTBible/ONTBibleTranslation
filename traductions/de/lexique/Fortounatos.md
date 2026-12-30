@@ -25,6 +25,6 @@ Haben sie diesen Brief gebracht? Sind sie mit der Antwort zurückgereist? Das is
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5415 · Φορτουνᾶτος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Φορτουνᾶτος.

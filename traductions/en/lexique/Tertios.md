@@ -24,6 +24,6 @@ Almost the whole letter to the *Romans* says “I”, and this “I” is [[Sha�
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5060 · Τέρτιος
 
 This name comes to us only from the Greek of the New Testament: Τέρτιος.

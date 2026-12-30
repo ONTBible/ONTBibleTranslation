@@ -39,6 +39,14 @@ Hèvèl no pronuncia una sola palabra en todo el relato. Su hermano se levanta c
 
 ==El vaho se ha disipado, pero la voz permanece.== Cuando nazca [[Shet|Shéth]], su madre dirá todavía su nombre: otra semilla «*en lugar de Hèvèl*» (*Génesis* 4:25).
 
+## En griego
+
+*HA-bel* — el acento va en *HA*.
+
+El Nuevo Testamento lo llama (*Habel* / Ἅβελ). La *h* de (*Hèvèl* / הֶבֶל) ya no es una letra, sino un pequeño signo delante de la Ἅ. La *v* se escribe *b*, y la primera vocal se volvió *a*. Nuestro «Abel» viene de ahí, sin el soplo del principio.
+
+En griego, el nombre ya no dice «vaho».
+
 ## Ver también
 
 Su casa: [[Ḥawwāh]], su madre; [[Qayin]], su hermano; [[Shet|Shéth]], nacido después de él.
@@ -50,7 +58,9 @@ Lo que acecha a la puerta de su hermano: la **ḥattāʾth**.
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Su nombre aparece allí ocho veces, todas en *Génesis* 4.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada הֶבֶל, para el sentido «vaho, aliento» (*Isaías* 57:13, *Proverbios* 21:6) y para la relación con *ablu*, «hijo», dada como posible.
 - [*Encyclopaedia Judaica*, «Abel»](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/abel): el origen del nombre no está claro, y el texto no lo explica. El artículo compara también las dos ofrendas.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 4 veces.
 
 ## Source
 
 1893 · הֶבֶל
+G6 · Ἅβελ

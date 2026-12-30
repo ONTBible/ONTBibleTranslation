@@ -44,6 +44,14 @@ The hunger goes on. To have bread, the people of [[Mitsrayim|Mitsřayim]] give t
 
 Later another **mèlèkh** will arise in [[Mitsrayim|Mitsřayim]], “*who had not known [[Yosef-fils-de-Yaʿaqov|Yōséf]]*” (*Exodus* 1:8).
 
+## In Greek
+
+*fah-rah-OH* — the stress is on *OH*.
+
+*Acts of the Apostles* calls him (*Faraō* / Φαραώ). The *p* of the Hebrew has become *f*. The *ʿ*, which Greek has no way to write, has dropped out, and there is an *a* in its place.
+
+The word never changes its form. The Greek treats it as a name and adds the title beside it: “*Faraō*, king of Egypt” (*Acts of the Apostles* 7:10).
+
 ## The same name
 
 Eight other people bear it.
@@ -63,9 +71,11 @@ Eight other people bear it.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under פַּרְעֹה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 6547.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 Several people bear this name; the number 6547 belongs to all of them.

@@ -25,6 +25,12 @@ Er wird erfüllt von **Řūaḥ ha-Qodèsh**, und er spricht, wie die **nəvīʾ
 
 *Zəkhařyāh*, **YHWH** erinnert sich. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], seine Frau, ==mein **ʾÉl** ist ein Schwur==. ==Beide Namen stecken in dem Satz.== [[Loukas|Lūqās]] schreibt auf Griechisch und weist nicht darauf hin; es ist das Hebräische hinter den Namen, das die ONT dies hören lässt.
 
+## Auf Griechisch
+
+*sa-cha-RI-ass* — betont wird *RI*.
+
+Mit (*Zakharias* / Ζαχαρίας) bewahrt das Griechische das *z*, das *kh* und das *r* des Hebräischen. Nur das Ende ändert sich: *-yāh* wird zu *-ias*, und das lässt sich beugen. Als der Gesandte ihn anspricht, fällt das *s* weg, *Zakharia* (*Lukas* 1:13): Das ist die Form, mit der man jemanden ruft.
+
 ## Siehe auch
 
 Der Sohn: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. Die Frau: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ, Mutter von Yōḥānān]], die den Namen der Ehefrau von [[ʾAharon|ʾAhăřon]] trägt, [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ, Tochter von ʿAmmīnādāv]]. Der im *hékhāl* zu ihm spricht: [[Gavřīʾél]]. Die Verwandte, die zu ihnen kommt: [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
@@ -62,5 +68,6 @@ Derselbe **shém**, von anderen getragen: [[Zekharyah-le-naviʾ|Zəkhařyāh, de
 ## Source
 
 — · זְכַרְיָה
+G2197 · Ζαχαρίας
 
 Die Wörterbücher führen diesen Namen unter der Nummer `2148 a`, der von Zəkhařyāh, dem nāvīʾ. Der Vater von Yōḥānān kommt in keinem hebräischen Vers vor: Er ist uns nur aus dem Griechischen bekannt, Ζαχαρίας.

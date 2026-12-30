@@ -20,6 +20,14 @@ She no longer leaves the house of **YHWH**, fasting and praying night and day. S
 
 The first chapters of [[Loukas|Lūqās]] are written in the language of *1 Samuel*: the song of [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (*Luke* 1:46-55) takes up that of the first Ḥannāh. It is in this setting that the second one appears. The text does not connect the two women; it places them in the same house.
 
+## In Greek
+
+*HAHN-nah* — the stress is on *HAHN*.
+
+In (*Hanna* / Ἅννα), the double *n* has stayed. The *ḥ* at the beginning, which Greek does not have, has become a breath, *h*. The final *h* of the Hebrew is not written: the name ends in *a*.
+
+Our “Anna” comes from there. Favour, *ḥén*, which you hear in the Hebrew name, can no longer be heard in it.
+
 ## See also
 
 Her father: [[Penuʾel|Pənūʾél]]. The child she speaks of: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The one whose song takes up that of the first Ḥannāh: [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
@@ -40,5 +48,6 @@ One other person bears it.
 ## Source
 
 — · חַנָּה
+G451 · Ἅννα
 
 She comes to us only from the Greek of Lūqās, Ἅννα. The Hebrew name has the number 2584, that of Ḥannāh mother of Shəmūʾél, the only one the Hebrew text names.

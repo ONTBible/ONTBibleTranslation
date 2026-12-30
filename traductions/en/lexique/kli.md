@@ -75,3 +75,6 @@ Kəlī
 ## Source
 
 3627 · כְּלִי
+
+Nature : mot
+Thème : maison et objets

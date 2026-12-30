@@ -37,6 +37,6 @@ Devout men bury Stefanos and weep for him. As for the disciples, they scatter. S
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G4736 · Στέφανος
 
 This name comes to us only from the Greek of the New Testament: Στέφανος.

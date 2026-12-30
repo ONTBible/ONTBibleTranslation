@@ -35,6 +35,14 @@ El terreno, en cambio, no cambia de nombre. Cuando se traen de [[Mitsrayim|Mits�
 
 Mucho más tarde, las gentes de [[Shekhem|Shəkhèm]] ya no están de acuerdo sobre a qué señor seguir. Un tal [[Gaʿal]], que ha bebido, se burla de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] y lanza: «*¡Sirvan a los hombres de Ḥămōř, padre de [[Shekhem-fils-de-Ḥamor|Shəkhèm]]!*» (*Jueces* 9:28). En esa ciudad no han olvidado su nombre.
 
+## En griego
+
+*hem-MOR* — el acento va en *MOR*.
+
+*Hechos de los Apóstoles* 7:16 habla de los hijos de (*Hemmōr* / Ἑμμώρ). La *ḥ*, que el griego no tiene, se ha vuelto un simple soplo, *h*. La primera vocal es una *e*, y la *m* se duplica. El nombre conserva su *r* final.
+
+En hebreo, todos oían «asno». El griego conserva el sonido, y la palabra de todos los días ha desaparecido.
+
 ## Ver también
 
 Su hijo: [[Shekhem-fils-de-Ḥamor|Shəkhèm]].
@@ -44,7 +52,9 @@ Su hijo: [[Shekhem-fils-de-Ḥamor|Shəkhèm]].
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí trece veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada חֲמוֹר.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 2544.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 2544 · חֲמוֹר
+G1697 · Ἑμμώρ

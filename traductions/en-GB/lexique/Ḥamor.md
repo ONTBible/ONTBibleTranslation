@@ -35,6 +35,14 @@ The land itself does not change its name. When the bones of [[Yosef-fils-de-Yaʿ
 
 Much later, the people of [[Shekhem|Shəkhèm]] no longer agree on which master to follow. A certain [[Gaʿal]], who has been drinking, mocks [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] and calls out: “*Serve the men of Ḥămōř, father of [[Shekhem-fils-de-Ḥamor|Shəkhèm]]!*” (*Judges* 9:28). In this city, his name has not been forgotten.
 
+## In Greek
+
+*haym-MOHR* — the stress is on *MOHR*.
+
+*Acts of the Apostles* 7:16 speaks of the sons of (*Hemmōr* / Ἑμμώρ). The *ḥ*, which Greek does not have, has become a simple breath, *h*. The first vowel is an *e*, and the *m* is doubled. The name keeps its final *r*.
+
+In Hebrew, everyone heard “donkey”. Greek keeps the sound, and the everyday word has disappeared.
+
 ## See also
 
 Son: [[Shekhem-fils-de-Ḥamor|Shəkhèm]].
@@ -44,7 +52,9 @@ Son: [[Shekhem-fils-de-Ḥamor|Shəkhèm]].
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it thirteen times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under חֲמוֹר.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 2544.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 2544 · חֲמוֹר
+G1697 · Ἑμμώρ

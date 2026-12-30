@@ -71,3 +71,6 @@ meʾod · meʾod meʾod
 ## Source
 
 3966 · מְאֹד
+
+Nature : mot
+Thème : petits mots

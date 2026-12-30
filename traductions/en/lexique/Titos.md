@@ -43,6 +43,6 @@ In another letter, [[Shaʾul-de-Tarsos|Shāʾūl]] is in prison and almost alone
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5103 · Τίτος
 
 This name comes to us only from the Greek of the New Testament: Τίτος.

@@ -14,13 +14,13 @@
 
 English Bibles usually say “to till” or “to work” the ground. But *ʿāvad* (עָבַד) is to work, and it is also to serve. [[Qayin]] is “*a servant of the **ʾădāmāh***” (*ʿovéd ʾădāmāh*), a man who works the ground (4:2). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] serves seven years for [[Raḥel|Řāḥél]] (29:20). A people serves a king, and people serve a god. It is always *ʿāvad*. ==Your strength goes to someone greater than you, or into something you have been entrusted with.==
 
-English has not quite forgotten this. People go to a “service” to pray, and they still speak of years of service. And not so long ago, a woman who cooked and cleaned in someone else's house was said to be “in service”. The same word covers the prayer and the labour.
+English has not quite forgotten this. We still go to a “worship service”, and we still speak of years of service. The same word covers the prayer and the labour.
 
 ## The one who serves
 
 From this verb comes *ʿèvèd*. The word names the minister of a king. It names [[Mosheh|Moshèh]], “*ʿèvèd of **YHWH***” (*Joshua* 22:5), and there it is a title of honour.
 
-It also names the slave of a house. That is not the same as being “in service”: this person did not choose, and could not simply leave. The King James Version almost never writes “slave”. It writes “servant”, so someone reading in English can pass by without seeing. ==When you meet “servant” in an English Bible, stop and ask which of these people it is.==
+It also names the slave of a house. That person did not choose, and could not simply leave. The King James Version almost never writes “slave”. It writes “servant”, so an English reader can pass by without seeing. ==When you meet “servant” in an English Bible, stop and ask which of these people it is.==
 
 ## In the Garden
 
@@ -56,8 +56,10 @@ At the edge of the sea, the people are afraid and say it bluntly: “*leave us a
 - [*Book of Jubilees* 8:19](https://www.sefaria.org/Book_of_Jubilees.8.19), written in about the 2nd century BCE, for the garden of ʿÉdèn as the holy of holies.
 - [The King James Version](https://www.gutenberg.org/cache/epub/10/pg10.txt), complete text: “slave” or “slaves” twice in the whole Bible, “servant” or “servants” nearly a thousand times.
 - [Wikipedia, *Go Down Moses*](https://en.wikipedia.org/wiki/Go_Down_Moses), the song of enslaved African Americans built on “let my people go”.
-- [Cambridge Dictionary, under *service*](https://dictionary.cambridge.org/dictionary/english/service): “a formal religious ceremony”; and “be in service”, an old-fashioned British expression, “to be employed as a servant”.
 
 ## Source
 
 5647 · עָבַד
+
+Nature : verbe
+Thème : métiers et commerce

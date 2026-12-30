@@ -47,3 +47,6 @@ zeh · ha-zeh
 ## Source
 
 2088 · זֶה
+
+Nature : mot
+Thème : petits mots

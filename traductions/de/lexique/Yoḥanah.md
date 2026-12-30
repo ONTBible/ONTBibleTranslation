@@ -21,6 +21,12 @@ In [[Yerushalayim|Yəřūshālayim]], bei Tagesanbruch, bringen Frauen wohlriech
 
 *Lukas* nennt dann drei von ihnen: [[Miryam-de-Migdal|Miřyām aus Migdāl]], Yōḥānāh und [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām, Mutter von Yaʿăqov]]. Sie erzählen alles den **shəlīḥīm**, den Gesandten. ==Die halten es für leeres Gerede und glauben ihnen nicht== (*Lukas* 24:10-11).
 
+## Auf Griechisch
+
+*i-o-AN-na* — betont wird *AN*.
+
+*Lukas* nennt sie (*Iōanna* / Ἰωάννα). Das *ḥ* des Hebräischen fällt weg, denn das Griechische hat diesen Laut nicht. Das *n* wird doppelt geschrieben, und das stumme *h* am Ende verschwindet. In beiden Sprachen endet der Name auf *-a*.
+
 ## Siehe auch
 
 Der **ʾīsh**: [[Khouzas]].
@@ -33,5 +39,6 @@ Der **ʾīsh**: [[Khouzas]].
 ## Source
 
 — · יוֹחָנָה
+G2489 · Ἰωάννα
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἰωάννα. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

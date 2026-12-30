@@ -47,3 +47,7 @@ Nicht alle haben versagt. Dasselbe Buch Henoch nennt sieben heilige **malʾākh�
 ## Source
 
 5894 · עִירִין
+
+Langue : araméen
+Nature : mot
+Thème : Temple et offrande

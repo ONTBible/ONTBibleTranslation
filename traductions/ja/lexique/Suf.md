@@ -34,6 +34,14 @@
 
 水の底で、[[Yonah|Yōnāh]]（ヨーナー）は言います。「*sūf（スーㇷ）がわたしの頭に巻きついた*」（*ヨナ書* 2:6 (2:5)）。これは海藻です。また*申命記* 1:1は、[[Mosheh|Moshèh]]（モシェ）が民に語る場所の近くに、ただSūf（スーㇷ）とだけ呼ばれるところを挙げています。村なのか、海なのか、分かっていません。
 
+## ギリシア語で
+
+*THA-las-sa* — *THA*を強く発音します。
+
+ここでは、ギリシア語はヘブライ語の名を写していません。別の名を置いています。(*Eruthra Thalassa* / Ἐρυθρὰ Θάλασσα)、「紅海」です（*使徒言行録* 7:36、*ヘブライ書* 11:29）。
+
+*Thalassa*（サ゚ラ゚ッサ）は海、*eruthros*（エルㇲ゚ロㇲ′）は「赤い」という意味です。*sūf*（スーㇷ）という語は書き写されていないので、それが指していた葦は、もう見えません。
+
 ## あわせて読む
 
 手を伸ばす人：[[Mosheh|Moshèh]]（モシェ）。民が後にする国：[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）。同じように止まるもう一つの水：[[Yarden|Yařdén]]（ヤㇽデーン）。
@@ -44,7 +52,10 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、סוּףの項：葦、それから海。
 - [「Red Sea」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/R/red-sea.html)、1939年：名と、二つの湾。*申命記* 1:1については、[「Suph」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/suph.html)、1939年。
 - [「Yam Suph」、英語版*ウィキペディア*](https://en.wikipedia.org/wiki/Yam_Suph)：提案されている場所と、James Hoffmeierが指摘したエジプト語の*pꜣ-ṯwfj*、「パピルスの沼地」。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 5488 · סוּף
+G2063 · Ἐρυθρός
+G2281 · Θάλασσα

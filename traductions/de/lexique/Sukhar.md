@@ -4,7 +4,7 @@
 
 *ssü-CHAR* — betont wird *CHAR*.
 
-- *ss* (geschrieben *s*): immer scharf wie in „Wasser“, und am Wortende deutlich zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 - *ü* (geschrieben *u*): wie das *ü* in „Tür“.
 - *ch* (geschrieben *kh*): immer wie in „Bach“, auch nach *e* und *i*: Die Luft reibt hinten am Gaumen.
 - *r*: mit der Zungenspitze gerollt, „rrr“, wie im Spanischen, Italienischen oder Arabischen.
@@ -34,6 +34,6 @@ Die Wasser schöpft: [[La-Samaritaine|die Frau am Brunnen]]. Die große Stadt in
 
 ## Source
 
-— · Συχάρ
+G4965 · Συχάρ
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

@@ -48,6 +48,14 @@ El mar se abre, [[Yisraʾel|Yisřāʾél]] pasa a pie seco. Los carros entran de
 
 ¿Y él? El relato habla de sus caballos, de sus carros, de sus jinetes. No dice claramente que el **mèlèkh** muriera con ellos. Un salmo canta que **YHWH** «*sacudió a Pařʿoh y a su ejército en el mar*» (*Salmos* 136:15).
 
+## En griego
+
+*fa-ra-O* — el acento va en *O*.
+
+En la carta a los *Romanos*, se llama (*Faraō* / Φαραώ). El griego dice *f* donde el hebreo dice *p*. No tiene letra para la *ʿ*, y en ese sitio se encuentra una *a*.
+
+La palabra no recibe terminación: es el artículo, *tō*, el que dice «a» Faraón (*Romanos* 9:17). Nuestro «faraón» viene de ahí.
+
 ## El mismo nombre
 
 Otras ocho personas lo llevan.
@@ -67,9 +75,11 @@ Otras ocho personas lo llevan.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada פַּרְעֹה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 6547.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 Varias personas llevan este nombre; el número 6547 es el de todas ellas.

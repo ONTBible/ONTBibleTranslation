@@ -24,6 +24,6 @@ Se acerca el invierno, y [[Shaʾul-de-Tarsos|Shāʾūl]] está en la cárcel. Pi
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2591 · Κάρπος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κάρπος.

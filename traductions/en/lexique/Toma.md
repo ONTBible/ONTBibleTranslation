@@ -44,8 +44,11 @@ Tōmāʾ
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2381 · Θωμᾶς
+G1324 · Δίδυμος
 
-The name comes to us only from the Greek of the *Bəsōřōth*, Θωμᾶς, which transcribes an Aramaic word — and *John* translates it into Greek at once, Δίδυμος. ==No Strong number can be given to it==, and the exact vowel of the Aramaic cannot be given without inventing it.
+Langue : araméen
+
+The name comes to us only from the Greek of the *Bəsōřōth*, Θωμᾶς, which transcribes an Aramaic word — and *John* translates it into Greek at once, Δίδυμος. ==No Hebrew number can be given to it==, and the exact vowel of the Aramaic cannot be given without inventing it.
 
 Root: 8380 · *təʾōm*, the twin, which the Hebrew text has four times: twice in *Genesis* (25:24; 38:27), twice in the *Song of Songs*, for the twin young of a gazelle.

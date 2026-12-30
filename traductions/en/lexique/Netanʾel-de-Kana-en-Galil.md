@@ -31,6 +31,14 @@ We find him again at the end of the book. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die
 
 His name is not in any list of the Twelve. Only *John* speaks of him.
 
+## In Greek
+
+*nah-thah-nah-EHL* — the stress is on *EHL*.
+
+*John* calls him (*Nathanaēl* / Ναθαναήλ). The first vowel, very short in Hebrew, becomes a full *a*. The alef is not written. Before the *ē*, the Greek sounds one more *a*, where the Hebrew has no vowel.
+
+No ending is added, and the name keeps the same form everywhere. Our “Nathanael” comes from there.
+
 ## The same name
 
 Ten other people bear it.
@@ -55,5 +63,6 @@ Ten other people bear it.
 ## Source
 
 — · נְתַנְאֵל
+G3482 · Ναθαναήλ
 
-The New Testament is in Greek and writes this name only in this way: Ναθαναήλ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

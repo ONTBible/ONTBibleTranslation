@@ -29,6 +29,6 @@ Son: [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2497 · Ἰωρίμ
 
 This name comes to us only from the Greek of the New Testament: Ἰωρείμ.

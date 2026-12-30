@@ -4,7 +4,7 @@
 
 *ah-SEE-ah* — the stress is on *SEE*.
 
-- *s*: always the one in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 
 ## The **Shém**
 
@@ -24,7 +24,7 @@ Later, [[Shaʾul-de-Tarsos|Shāʾūl]] teaches for two years at [[Efesos]]. Then
 
 When the crowd of [[Efesos]] rises up against him, some leading men of the province, friends of his, send him word not to show himself at the theater (*Acts of the Apostles* 19:31).
 
-At [[Yerushalayim|Yəřūshālayim]], on the other hand, some [[Yehudah|Yəhūdīm]] from Asia recognize him in the temple. They shout and lay hands on him (*Acts of the Apostles* 21:27).
+At [[Yerushalayim|Yəřūshālayim]], on the other hand, some [[Ioudaioi|Yəhūdīm]] from Asia recognize him in the temple. They shout and lay hands on him (*Acts of the Apostles* 21:27).
 
 He writes that in Asia, he and his companions were crushed “*to the point of despairing even of living*” (*2 Corinthians* 1:8). In another letter: “*all those of Asia have turned away from me*” (*2 Timothy* 1:15).
 
@@ -44,6 +44,6 @@ Its cities: [[Efesos]], [[Pergamos]], [[Miletos|Milētos]], [[Troas|Trōas]], [[
 
 ## Source
 
-— · Ἀσία
+G773 · Ἀσία
 
 This name comes to us only from the Greek.

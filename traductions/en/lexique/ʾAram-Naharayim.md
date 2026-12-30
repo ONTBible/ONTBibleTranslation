@@ -30,6 +30,12 @@ One of its kings, [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], holds [[Yisra
 
 And when [[Ḥanun-fils-de-Naḥash|Ḥānūn]], king of [[ʿAmmon|ʿAmmōn]], falls out with [[Dawid|Dāwid]], he sends a thousand talents of silver there, and to [[Maʿakhah-royaume-arameen|Maʿăkhāh]] and [[Tsovah|Tsōvāh]], to hire chariots and horsemen (*1 Chronicles* 19:6).
 
+## In Greek
+
+*may-soh-poh-tah-MEE-ah* — the stress is on *MEE*.
+
+Greek gives this country a name of its own: (*Mesopotamia* / Μεσοποταμία). In it you can read *mesos*, “in the middle”, and *potamos*, “river”: the country between the rivers. The Hebrew (*ʾĂřam Nahăřayim* / אֲרַם נַהֲרַיִם) speaks of rivers too, and it says there are two of them. But it names [[ʾAram|ʾĂřām]] first, and Greek does not name it at all.
+
 ## See also
 
 The people: [[ʾAram|ʾĂřām]]. The woman who leaves it forever: [[Rivqah|Řivqāh]]. The man who is sent for from there: [[Bilʿam|Bilʿām]].
@@ -39,7 +45,9 @@ The people: [[ʾAram|ʾĂřām]]. The woman who leaves it forever: [[Rivqah|Řiv
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it five times: *Genesis* 24:10, *Deuteronomy* 23:5, *Judges* 3:8, *Psalms* 60:2 (in the title), *1 Chronicles* 19:6.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אֲרַם נַהֲרַיִם, which proposes the Euphrates and the Khabur.
 - [OpenBible.info](https://www.openbible.info/geo/ancient/a43f60f/mesopotamia), which brings together the atlases and the dictionaries: the region is placed in the north, far from the gulf where the rivers end.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 763 · אֲרַם נַהֲרַיִם
+G3318 · Μεσοποταμία

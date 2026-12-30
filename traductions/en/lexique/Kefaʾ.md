@@ -40,6 +40,18 @@ In the assembly at [[Yerushalayim|Yəřūshālayim]], [[Yaʿaqov-frère-de-Yeshu
 
 Two *ʾIggəřōth* bear his name. The ONT places the first before the destruction of the Temple, and the second after it. His name would then mark in it ==where the teaching comes from==, rather than the hand that wrote it. The second opens with Συμεὼν Πέτρος (*2 Peter* 1:1; one of the Greek editions reads Σίμων): the two names, side by side.
 
+## In Greek
+
+*PAY-trohs* — the stress is on *PAY*.
+
+*SEE-mohn* — the stress is on *SEE*.
+
+*keh-FAHS* — the stress is on *FAHS*.
+
+In (*Kēfas* / Κηφᾶς), the *-s* is Greek: *Kéfāʾ* ends on a vowel. The other name, (*Petros* / Πέτρος), keeps no sound of the Aramaic: it is a translation.
+
+His first name, *Shimʿōn* (שִׁמְעוֹן), has two forms: (*Simōn* / Σίμων), and (*Sumeōn* / Συμεών), where an *e* is read in place of the *ʿ*. *Matthew* 16:17 adds (*Bariōna* / Βαριωνᾶ), *Bař-Yōnāh* in a single word.
+
 ## See also
 
 Shimʿōn, the name he bore, and which he keeps. [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]], the name *John* gives to his father, and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], his most constant companion; [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]], the third of those closest.
@@ -55,11 +67,19 @@ Shimʿōn, the name he bore, and which he keeps. [[Yoḥanan-père-de-Kefaʾ|Yō
 - ==The Greek text== of the SBL edition (2010). *Kēfas* appears in it nine times: eight in Shāʾūl, one in *John*. The edition also notes the places where the manuscripts are divided, such as “*son of Yōḥānān*” or “*son of Yōnāh*” in *John* 1:42.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under כֵּף: the Hebrew word, the Aramaic *kéfāʾ* and the Akkadian *kāpu* all say “rock”.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008: *Jeremiah* 4:29 and *Job* 30:6, the only two uses of the related word.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 218 times.
 
 ## Source
 
 — · כֵּיפָא
+G4074 · Πέτρος
+G4613 · Σίμων
+G2786 · Κηφᾶς
+G4826 · Συμεών
+G920 · Βαριωνᾶ
 
-The name comes to us only from the Greek of the *Bəsōřōth* and the *ʾIggəřōth*, Κηφᾶς, which transcribes the Aramaic. ==No Strong's number can be assigned to it==: the Hebrew text does not have this Aramaic word.
+Langue : araméen
+
+The name comes to us only from the Greek of the *Bəsōřōth* and the *ʾIggəřōth*, Κηφᾶς, which transcribes the Aramaic. ==No Hebrew number can be assigned to it==: the Hebrew text does not have this Aramaic word.
 
 It does have its Hebrew relative, *kéf* (3710), in the plural and only twice: *Jeremiah* 4:29 and *Job* 30:6.

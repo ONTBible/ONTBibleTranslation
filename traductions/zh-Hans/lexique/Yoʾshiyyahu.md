@@ -52,6 +52,14 @@
 
 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）就是在他作王的时候开始的，在他的第十三年（*耶利米书* 1:2）；[[Tsefanyah|Tsəfanyāh]]（策法恩雅¯°）也是（*西番雅书* 1:1）。也是 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）对他的儿子 [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）说，你父亲是怎样的人：他行了 **mishpāt**（米什帕¯特）和 **tsədāqāh**（策达¯喀¯°），==他为 **ʿānī**（亚¯尼¯）和穷人伸了冤——认识我，这 **daʿath**（达亚思），不就是这样吗？==**YHWH** 说（*耶利米书* 22:15-16）。
 
+## 在希腊文里
+
+*i-o-SI-as*——重音在 *SI*。
+
+*马太福音*叫他（*Iōsias* / Ἰωσίας）。希伯来文是（*Yoʾshiyyāhū* / יֹאשִׁיָּהוּ）（约′席伊雅¯胡¯）。希腊文没有 *sh* 这个音，写成 *s*。整个末尾，*-yyāhū*，缩成了 *-ias*，能随句子变化（*马太福音* 1:10-11）。
+
+而这个末尾，正是 **YHWH** 名字的一种形式。在希腊文里，听不到了。中文的“约西亚”，末尾也没有 *hū*。
+
 ## 另见
 
 世系：[[Dāwid]]（达¯威德），曾祖父 [[Ḥizqiyyāhū]]（希兹季伊雅¯胡¯），儿子 [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）和 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）。
@@ -65,7 +73,9 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人在其中出现五十二次：*耶利米书* 十八次，*历代志下* 十七次，*列王纪下* 十三次。另一个 Yoʾshiyyāh（约′席伊雅¯°）是流放归来的人，见 *撒迦利亚书* 6:10。*马太福音* 1:10-11 把这位王写在 [[Dāwid]]（达¯威德）的世系里。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יֹאשִׁיָּהוּ 条。“**YHWH** *扶持*”。
 - [记载尼尼微陷落的巴比伦编年史](https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/)，*Livius* 网站的译文。公元前 609 年，一支从 Mitsřayim（米茨喇易姆）来的大军渡过幼发拉底河，去援救亚述王。这就是 Nəkhō（讷霍¯）往 Pəřāth（珀喇¯思）的那次进军；泥板没有提到 Yəhūdāh（耶胡¯达¯°）。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 2977 · יֹאשִׁיָּהוּ
+G2502 · Ἰωσίας

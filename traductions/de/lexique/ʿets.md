@@ -57,3 +57,6 @@ Dieser letzte Vers fügt einen merkwürdigen Satz hinzu, den man als Frage lesen
 ## Source
 
 6086 · עֵץ
+
+Nature : mot
+Thème : bêtes et plantes

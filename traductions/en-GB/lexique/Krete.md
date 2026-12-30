@@ -26,7 +26,7 @@ People from Krētē were also in [[Yerushalayim|Yəřūshālayim]] on the day wh
 
 ## Where it is found
 
-It is Crete, the largest of the Greek islands, 260 kilometres long. [[Yehudah|Yəhūdīm]], people who came from [[Yehudah|Yəhūdāh]], had been living there for a long time.
+It is Crete, the largest of the Greek islands, 260 kilometres long. [[Ioudaioi|Yəhūdīm]], people who came from [[Yehudah|Yəhūdāh]], had been living there for a long time.
 
 ## How we know this
 
@@ -36,4 +36,4 @@ It is Crete, the largest of the Greek islands, 260 kilometres long. [[Yehudah|Y�
 
 ## Source
 
-— · Κρήτη
+G2914 · Κρήτη

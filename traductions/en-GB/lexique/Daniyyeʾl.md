@@ -45,6 +45,12 @@ Two readings. ==It is our Dāniyyéʾl==, a contemporary of [[Yeḥezqeʾl|Yə�
 
 A son of [[Dāwid]], born of [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1 Chronicles* 3:1). A **kohén** of the house of [[ʾItamar|ʾĪthāmāř]], back from exile with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:2); a Dāniyyéʾl is also counted among the **kohănīm** who seal the pledge (*Nehemiah* 10:7 (10:6)).
 
+## In Greek
+
+*dah-nee-EHL* — the stress is on *EHL*.
+
+*Matthew* 24:15 calls him (*Daniēl* / Δανιήλ). The *iyy* of (*Dāniyyéʾl* / דָּנִיֵּאל) is reduced to a single *i*. The *ʾ*, which was already silent, is no longer written. Greek adds no ending: the name still ends in *-l*. But **ʾÉl** and the idea of judging are no longer heard in it.
+
 ## See also
 
 The envoys who speak to him: [[Gavřīʾél]], [[Mīkhāʾél]].
@@ -67,10 +73,12 @@ One other person bears it.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under דָּנִיֵּאל: “**ʾÉl** is my judge”. They hold that the Danʾel of *Ezekiel* is perhaps the same man.
 - [“Daniel”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/daniel). The article translates the passage of the poem of Aqhat where Dnil “*judges the cause of the orphan and the right of the widow*”, and leans towards an older righteous man. It also gives the opinion of Josephus (*Jewish Antiquities* X, 266) and that of the Talmud.
 - [The *Book of Jubilees* 4:20](https://www.pseudepigrapha.com/jubilees/4.htm), in the translation by R. H. Charles: the wife of Ḥănōkh is ʿÈdnāʾ, daughter of Danʾel.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 — · דָּנִיֵּאל
+G1158 · Δανιήλ
 
 Several people bear this name; the number 1840 belongs to all of them.
 

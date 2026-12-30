@@ -23,6 +23,6 @@ Jemand ist dort gestorben: „*Antipas, mein Zeuge, mein Treuer, der bei euch ge
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G493 · Ἀντιπᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀντίπας.

@@ -54,3 +54,6 @@ shāřətsū
 ## Source
 
 8318 · שֶׁרֶץ
+
+Nature : mot
+Thème : bêtes et plantes

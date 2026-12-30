@@ -70,3 +70,6 @@ La ONT se queda con ese camino. ==El **řāshāʿ** es un hombre que camina torc
 ## Source
 
 7563 · רָשָׁע
+
+Nature : mot
+Thème : justice et faute

@@ -27,7 +27,7 @@ Dann soll er sprechen: [[Nevukhadnettsar|Nəvūkhadnètstsař]] wird bis hierher
 
 ## Die Terrasse aus Ziegeln
 
-1886 hat der Archäologe Flinders Petrie den Hügel ausgegraben. Er fand dort eine Festung und vor der Festung eine große Terrasse aus Ziegeln. Er meinte, das sei das Pflaster von [[Yirmeyahu|Yiřməyāhū]]. Es ist möglich, bewiesen ist es nicht. Die Leute der Gegend nannten die Ruine „das Schloss der Tochter des [[Yehudah|Yəhūdī]]“.
+1886 hat der Archäologe Flinders Petrie den Hügel ausgegraben. Er fand dort eine Festung und vor der Festung eine große Terrasse aus Ziegeln. Er meinte, das sei das Pflaster von [[Yirmeyahu|Yiřməyāhū]]. Es ist möglich, bewiesen ist es nicht. Die Leute der Gegend nannten die Ruine „das Schloss der Tochter des [[Ioudaioi|Yəhūdī]]“.
 
 ## Siehe auch
 

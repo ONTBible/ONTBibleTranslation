@@ -51,3 +51,6 @@ English says “this man” and “this woman” with the same word. Hebrew has 
 ## Source
 
 428 · אֵלֶּה
+
+Nature : mot
+Thème : petits mots

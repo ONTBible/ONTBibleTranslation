@@ -21,6 +21,6 @@ Er bittet, dass man sie aufnimmt und ihr in allem hilft, was sie brauchen wird. 
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5402 · Φοίβη
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Φοίβη.

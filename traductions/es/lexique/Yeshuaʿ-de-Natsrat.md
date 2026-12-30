@@ -43,6 +43,14 @@ Contemos en el griego. En las cuatro *Bəsōřōth*, el nombre vuelve unas quini
 
 Esta palabra griega traduce *māshīaḥ* (מָשִׁיחַ): ==el ungido==, aquel sobre cuya cabeza se ha derramado el aceite. *Juan* 1:41 hace él mismo el camino: «*hemos encontrado al* Messias» — el arameo *məshīḥāʾ* apenas vestido de griego —, lo que se traduce, precisa el texto, *Khristos*. El título siguió la misma ruta que el nombre, y llegó al español igual de irreconocible.
 
+## En griego
+
+*i-e-SUS* — el acento va en *SUS*.
+
+Su nombre griego es (*Iēsous* / Ἰησοῦς). El griego no tiene el sonido *sh*: escribe *s*. Tampoco tiene letra para la *ʿ* del final.
+
+La última *s* no está en el hebreo. Es una terminación, y se mueve: *Iēsous* cuando él actúa, *Iēsoun* cuando se habla de ponerle ese nombre (*Mateo* 1:21), *Iēsou* para decir «de Yéshūaʿ».
+
 ## Ver también
 
 El mismo **shém**, llevado por otros: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ, hijo de Nūn]], la forma larga, y el primero que lo llevó; [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, hijo de Yəhōtsādāq]], el **kohén gādōl** del regreso, a quien el texto hebreo llama con las dos formas.
@@ -65,5 +73,6 @@ Yéshūaʿ de Nātsəřath
 ## Source
 
 — · יֵשׁוּעַ
+G2424 · Ἰησοῦς
 
 Este hombre no aparece en ningún versículo hebreo; solo nos llega por el griego, Ἰησοῦς. El nombre, en cambio, sí está en el texto hebreo, con el número 3442: veintinueve veces, diez de ellas para el **kohén gādōl** del regreso, a quien va este número. La forma larga, יְהוֹשֻׁעַ, tiene el número 3091; va al hijo de Nūn.

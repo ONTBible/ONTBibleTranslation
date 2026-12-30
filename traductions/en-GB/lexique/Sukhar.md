@@ -4,7 +4,7 @@
 
 *sü-KHAHR* — the stress is on *KHAHR*.
 
-- *s*: always the one in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 - *ü*: a sound English does not have: say *ee*, and round your lips as if for *oo*.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
@@ -34,6 +34,6 @@ The one who draws water: [[La-Samaritaine|the woman at the well]]. The large cit
 
 ## Source
 
-— · Συχάρ
+G4965 · Συχάρ
 
 This name comes to us only from the Greek.

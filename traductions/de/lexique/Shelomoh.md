@@ -52,6 +52,16 @@ Nach ihm zerreißt die **mamlākhāh**. [[ʾĂḥiyyāh]], der **nāvīʾ**, zer
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zeigt auf die Lilien der Felder: ==Shəlomoh in all seiner Herrlichkeit war nicht gekleidet wie eine von ihnen== (*Matthäus* 6:29). Und er erinnert an die **malkāh** des Südens, die von den Enden der Erde kam, um die **ḥokhmāh** von Shəlomoh zu hören: ==und siehe, hier ist mehr als Shəlomoh== (*Matthäus* 12:42).
 
+## Auf Griechisch
+
+*sso-lo-MON* — betont wird *MON*.
+
+*sso-lo-MON* — betont wird *MON*.
+
+Das Griechische schreibt (*Solomōn* / Σολομών). Das *sh*, das es nicht hat, ist zu einem *s* geworden, und am Ende ist ein *n* hinzugekommen.
+
+Der Name wird gebeugt, und zwar auf zwei Arten: „von Shəlomoh“ heißt in den *Bəsōřōth* *Solomōnos* und in der *Apostelgeschichte* *Solomōntos* (3:11; 5:12). Im Hebräischen hört man darin **shālōm**. Im Griechischen bleibt davon nichts.
+
 ## Siehe auch
 
 Das Haus: [[Dāwid]], der Vater, [[Bat-Shevaʿ|Bath-Shèvaʿ]], die Mutter, [[ʾĂdoniyyāh]], der Bruder, der König werden wollte.
@@ -65,7 +75,10 @@ Die Orte: [[Givʿōn]], [[Mořiyyāh]], [[Yerushalayim|Yəřūshālayim]]. Was e
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort 293-mal, davon 158-mal in *1. Könige* und 85-mal in *2. Chronik*. *Yədīdəyāh* steht dort nur einmal.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/solomon), 2. Aufl., 2007, im Artikel „Solomon“: die beiden Namen des Kindes, die Übersetzungen mit „sie nannte“ und die phönizischen Namen, die genauso gebaut sind.
 - [„Solomon“, *Abarim Publications*](https://abarim-publications.com/Meaning/Solomon.html), für die Lesart mit *shillém*; sie ist ein Vorschlag, keine Gewissheit.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 12-mal.
 
 ## Source
 
 8010 · שְׁלֹמֹה
+G4672 · Σολομών
+G4672 · Σολομῶν

@@ -20,6 +20,12 @@
 
 Yet *Matthew* names him right after [[Zerubbavel|Zəřubbāvèl]], in the list that goes from [[ʾAvraham|ʾAvřāhām]] to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “[[Zerubbavel|Zəřubbāvèl]] *fathered ʾĂvīhūd*” (*Matthew* 1:13). Nothing explains the difference. In these lists, “fathered” can also skip one or several generations. From him on, as far as the father of [[Yosef-epoux-de-Miryam|Yōséf]], all the names on the list are those of unknown men.
 
+## In Greek
+
+*ah-bee-OOD* — the stress is on *OOD*.
+
+*Matthew* 1:13 names him (*Abioud* / Ἀβιούδ). The *v* of the Hebrew becomes a *b*. The *h* in the middle drops out, because Greek does not write this breath inside a word: the *i* and the *ou* touch. The name is given no ending.
+
 ## See also
 
 House: [[Zerubbavel|Zəřubbāvèl]], the father.
@@ -43,5 +49,6 @@ One other person bears it.
 ## Source
 
 — · אֲבִיהוּד
+G10 · Ἀβιούδ
 
-The New Testament is in Greek and writes this name only in this way: Ἀβιούδ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

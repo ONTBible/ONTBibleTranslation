@@ -30,6 +30,14 @@ It is first of all the name of a son of [[Léʾāh]], born of a bargain between 
 
 And it gives a king to the north: [[Baʿshaʾ|Baʿshāʾ]], ==of the house of Yissākhāř==, who conspires and takes the throne (*1 Kings* 15:27).
 
+## In Greek
+
+*ees-sah-KHAHR* — the stress is on *KHAHR*.
+
+*Revelation* writes (*Issakhar* / Ἰσσαχάρ), when it names the tribes (7:7). The *yi* at the start has become a simple *i*. The Greek has two *s*'s, and its *kh* answers to the one in the Hebrew.
+
+The name has no Greek ending. The wages, *sākhāř*, are no longer heard in it.
+
 ## See also
 
 The man whose name it bears: [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]].
@@ -43,9 +51,11 @@ The word of its most quoted verse: **bīnāh**.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 43 times: 35 for the tribe, seven for the man, and one for a gatekeeper of the sanctuary (*1 Chronicles* 26:5).
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יִשָּׂשכָר. They give the two readings, “there are wages” and “man of wages”, and hold the etymology to be uncertain.
 - [Geoffrey Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163), 2020, volume I, page 103, for the two ways of reading the name. The second seems to him at first to be older; but it may also be only a careful reading, to avoid confusing two neighboring letters.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 3485 · יִשָּׂשכָר
+G2466 · Ἰσσαχάρ
 
 This number also stands for the man, seven times, and for a gatekeeper of the house of ʿOved-ʾEdom (*1 Chronicles* 26:5); the Hebrew text names the tribe under it far more often, thirty-five times.

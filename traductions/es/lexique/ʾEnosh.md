@@ -35,6 +35,14 @@ La ONT deja la frase abierta, como en hebreo. Solo señala que esa llamada se cu
 
 Muy poco. A los noventa años, engendra a [[Qénān]], y luego a hijos e hijas. Vive novecientos cinco años (*Génesis* 5:9-11).
 
+## En griego
+
+*e-NOS* — el acento va en *NOS*.
+
+*Lucas* 3:38 lo escribe (*Enōs* / Ἐνώς). El griego no tiene el sonido *sh*: pone una *s*. Las vocales siguen siendo parecidas, y no se añade nada al final.
+
+En hebreo, este nombre es también una palabra, «el humano». En griego es solo un nombre en una lista.
+
 ## Ver también
 
 Su casa: [[Shet|Shéth]], su padre; [[Qénān]], su hijo.
@@ -48,7 +56,9 @@ La palabra vecina: **ʾĀdām**.
 - [La Septuaginta, texto griego de la edición de Brenton](https://ebible.org/grcbrent/GEN04.htm), *Génesis* 4:26.
 - [*Libro de los Jubileos*, traducción de R. H. Charles](https://www.pseudepigrapha.com/jubilees/4.htm), capítulo 4, versículo 12.
 - [*Bereshit Rabbah*, 23, 6](https://www.sefaria.org/Bereshit_Rabbah.23.6), para la otra lectura del versículo, con [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, páginas 126 a 127, que la considera contraria a la gramática.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 583 · אֱנוֹשׁ
+G1800 · Ἐνώς

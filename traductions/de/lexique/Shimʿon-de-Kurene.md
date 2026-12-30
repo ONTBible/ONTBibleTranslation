@@ -15,7 +15,7 @@
 
 ## Er kam vom Feld nach Hause
 
-Shimʿōn kommt aus [[Kurene|Kurēnē]], einer Stadt in Afrika, westlich von [[Mitsrayim|Mitsřayim]]. [[Yehudah|Yəhūdīm]] lebten dort. An diesem Tag kommt er vom Land und geht auf der Straße vorbei, in [[Yerushalayim|Yəřūshālayim]]. Soldaten führen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ab, um ihn zu kreuzigen.
+Shimʿōn kommt aus [[Kurene|Kurēnē]], einer Stadt in Afrika, westlich von [[Mitsrayim|Mitsřayim]]. [[Ioudaioi|Yəhūdīm]] lebten dort. An diesem Tag kommt er vom Land und geht auf der Straße vorbei, in [[Yerushalayim|Yəřūshālayim]]. Soldaten führen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ab, um ihn zu kreuzigen.
 
 Sie halten Shimʿōn an und zwingen ihn, das Kreuz zu tragen (*Markus* 15:21). Er hat um nichts gebeten. Das Heer von [[Rome|Rōmē]] konnte einen Vorübergehenden zu einem Frondienst heranziehen. *Lukas* sagt genauer, dass er „*hinter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*“ geht (*Lukas* 23:26).
 
@@ -24,6 +24,14 @@ Sie halten Shimʿōn an und zwingen ihn, das Kreuz zu tragen (*Markus* 15:21). E
 *Markus* fügt eine Einzelheit hinzu, die die anderen nicht haben: Shimʿōn ist „*der Vater von [[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]] und [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]]*“. Er sagt nicht, wer sie sind. Seine ersten Leser mussten sie also kennen.
 
 In einem Brief nach [[Rome|Rōmē]] grüßt [[Shaʾul-de-Tarsos|Shāʾūl]] einen [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] (*Römer* 16:13). Ist das der Sohn von Shimʿōn? Man kann es nicht wissen, denn der Name war verbreitet.
+
+## Auf Griechisch
+
+*SSI-mon* — betont wird *SSI*.
+
+Drei der *Bəsōřōth* nennen ihn, und alle drei schreiben (*Simōn* / Σίμων). Das Griechische hat das *sh* nicht: Es hat ein *s* gesetzt. Das *ʿ*, ein Laut, bei dem die Kehle eng wird, ist spurlos verschwunden.
+
+In diesen drei Versen liest man sogar *Simōna*: Das *a* ist eine griechische Endung, die des Mannes, den man ergreift und dem man die Last auflegt.
 
 ## Siehe auch
 
@@ -54,5 +62,6 @@ Elf weitere Personen tragen ihn.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Σίμων. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

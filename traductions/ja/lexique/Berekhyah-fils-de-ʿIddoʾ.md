@@ -18,6 +18,14 @@ Bèřèkhyāh（ベレッㇸヤー）は[[Zekharyah-le-naviʾ|Zəkhařyāh]]（�
 
 *エズラ記* 5:1は、同じ[[Zekharyah-le-naviʾ|Zəkhařyāh]]（ゼ˘ッハㇽヤー）を別のように紹介します。「[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（ʿイッドーʾ）*の子*」と。Bèřèkhyāh（ベレッㇸヤー）はそこにいません。ヘブライ語で「子」は孫を意味することもあり、[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（ʿイッドーʾ）は祖父です。なぜ父が抜けているのか、本文は説明していません。
 
+## ギリシア語で
+
+*ba-ra-KHI-as* — *KHI*を強く発音します。
+
+*マタイ福音書* 23:35は*Barakhiou* (Βαραχίου)、「Barakhiasの」と書いています。名は(*Barakhias* / Βαραχίας)です。(*Bèřèkhyāh* / בֶּרֶכְיָה)（ベレッㇸヤー）の*kh*は残りましたが、初めの二つの母音は*a*になりました。
+
+終わりの*-yāh*は、ギリシア語の語尾*-ias*になりました。**YHWH**の短い形である*Yāh*は、もう見分けられません。
+
 ## あわせて読む
 
 家：父[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（ʿイッドーʾ）。
@@ -37,9 +45,11 @@ Bèřèkhyāh（ベレッㇸヤー）は[[Zekharyah-le-naviʾ|Zəkhařyāh]]（�
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は2回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בֶּרֶכְיָהの項。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · בֶּרֶכְיָה
+G914 · Βαραχίας
 
 この名を持つ人は何人もいます。1296番は、その全員に共通の番号です。

@@ -36,7 +36,7 @@ Dann lässt er ihn aus dem Zisternenhaus holen, in das man ihn geworfen hat, und
 
 Als die *sāřīm* den Tod des **nāvīʾ** fordern, antwortet er: „*Da ist er, in euren Händen, denn der König vermag nichts gegen euch*“ (38:5). Man lässt [[Yirmeyahu|Yiřməyāhū]] in eine Zisterne ohne Wasser hinab, und er sinkt in den Schlamm.
 
-Beim letzten Mal lässt er ihn zum dritten Eingang des Hauses von **YHWH** kommen und schwört ihm ==im **séthèř**==, ihn nicht auszuliefern. [[Yirmeyahu|Yiřməyāhū]] sagt zu ihm: Geh hinaus zu den Befehlshabern des Königs von [[Bavel|Bāvèl]], dann wirst du leben, und die Stadt wird nicht verbrannt. Der König antwortet mit einem Satz, den der Text ihm ungekürzt lässt: „*Ich habe Angst vor den [[Yehudah|Yəhūdīm]], die zu den [[Kasdim|Kasdīm]] übergegangen sind: Man könnte mich in ihre Hände geben*“ (38:17-19). Und er schließt: „*Niemand soll etwas von diesen Worten wissen*“ (38:24).
+Beim letzten Mal lässt er ihn zum dritten Eingang des Hauses von **YHWH** kommen und schwört ihm ==im **séthèř**==, ihn nicht auszuliefern. [[Yirmeyahu|Yiřməyāhū]] sagt zu ihm: Geh hinaus zu den Befehlshabern des Königs von [[Bavel|Bāvèl]], dann wirst du leben, und die Stadt wird nicht verbrannt. Der König antwortet mit einem Satz, den der Text ihm ungekürzt lässt: „*Ich habe Angst vor den [[Ioudaioi|Yəhūdīm]], die zu den [[Kasdim|Kasdīm]] übergegangen sind: Man könnte mich in ihre Hände geben*“ (38:17-19). Und er schließt: „*Niemand soll etwas von diesen Worten wissen*“ (38:24).
 
 Die *2. Chronik* sagt dasselbe in einem Zug: ==Er hat sich nicht gebeugt vor [[Yirmeyahu|Yiřməyāhū]], dem **nāvīʾ**== (*2. Chronik* 36:12).
 

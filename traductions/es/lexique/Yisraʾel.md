@@ -81,6 +81,14 @@ El nombre permanece, y conserva su extensión. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]
 
 El nombre aparece en una estela de [[Mitsřayim]], la del [[Pařʿoh]] Merneptah, hacia 1208 antes de nuestra era. Está escrito allí con el signo que marca ==un pueblo, y no un país==. En el siglo IX antes de nuestra era, la estela de [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** de [[Mōʾāv]], nombra a [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** de Yisřāʾél.
 
+## En griego
+
+*is-ra-EL* — el acento va en *EL*.
+
+El Nuevo Testamento escribe (*Israēl* / Ἰσραήλ). El *yi* del principio se ha vuelto una simple *i*. La alef no se escribe: *a* y *ē* van seguidas. El nombre no tiene terminación y nunca cambia de forma.
+
+Un hombre de este pueblo es un (*Israēlitēs* / Ἰσραηλίτης). Esa palabra sí se declina.
+
 ## Ver también
 
 El hombre: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], de quien es el segundo nombre. Los lugares de la noche: [[Peniʾel|Pənīʾél]] y [[Peniʾel|Pənūʾél]]. Los lugares del nombre: [[Bet-ʾEl|Béth-ʾÉl]] y [[Shekhem|Shəkhèm]].
@@ -96,9 +104,11 @@ Los nombres de la misma forma: [[Yishmāʿéʾl]] y [[Yeḥezqeʾl|Yəḥèzqé�
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la misma entrada: «él lucha con **ʾÉl**», según *Génesis* 32:29 (32:28). Los dos diccionarios no dan, pues, el mismo sujeto al verbo.
 - [Filón de Alejandría, *De Abrahamo*, 57](https://www.earlychristianwritings.com/yonge/book22.html), traducción inglesa de Yonge: «Israel», dice, significa «*el que ve a Dios*».
 - [«Merneptah Stele»](https://en.wikipedia.org/wiki/Merneptah_Stele) y [«Mesha Stele»](https://en.wikipedia.org/wiki/Mesha_Stele), *Wikipedia* en inglés: la estela de Merneptah, hacia 1208, y el signo del pueblo; la estela de Méshaʿ, en el Louvre, y «*ʿOmřī, rey de Yisřāʾél*».
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 77 veces.
 
 ## Source
 
 3478 · יִשְׂרָאֵל
+G2474 · Ἰσραήλ
 
 El arameo de *Esdras* lo escribe igual, con su propio número, 3479.

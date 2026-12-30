@@ -66,3 +66,6 @@ Origin: “*Is he not your father? It is he who made you*” (Deuteronomy 32:6).
 ## Source
 
 1 · אָב
+
+Nature : mot
+Thème : famille

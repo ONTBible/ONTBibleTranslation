@@ -18,6 +18,14 @@ Bèřèkhyāh（别咧赫雅¯°）是 [[Zekharyah-le-naviʾ|Zəkhařyāh]]（�
 
 *以斯拉记* 5:1 介绍同一个 [[Zekharyah-le-naviʾ|Zəkhařyāh]]（泽桦尔雅¯°），说法却不同：“[[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（依德多¯′）*的儿子*”。里面没有 Bèřèkhyāh（别咧赫雅¯°）。在希伯来文里，“儿子”也可以指孙子，而 [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（依德多¯′）就是祖父。为什么缺了父亲，文本没有解释。
 
+## 在希腊文里
+
+*ba-ra-KHI-as*——重音在 *KHI*。
+
+*马太福音* 23:35 写的是 *Barakhiou*（Βαραχίου），“Barakhias 的”。名字本身是（*Barakhias* / Βαραχίας）。（*Bèřèkhyāh* / בֶּרֶכְיָה）（别咧赫雅¯°）的 *kh* 留了下来，前两个元音却都变成了 *a*。
+
+词尾 *-yāh* 变成了 *-ias*，这是希腊文的词尾。*Yāh* 是 **YHWH** 的简短形式，在这里再也认不出来了。
+
 ## 另见
 
 家人：父亲 [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]（依德多¯′）。
@@ -37,9 +45,11 @@ Bèřèkhyāh（别咧赫雅¯°）是 [[Zekharyah-le-naviʾ|Zəkhařyāh]]（�
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现两次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 בֶּרֶכְיָה 条。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · בֶּרֶכְיָה
+G914 · Βαραχίας
 
 叫这个名字的不止一个人；编号 1296 是他们共用的。

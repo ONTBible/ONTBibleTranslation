@@ -24,6 +24,6 @@ Para Krēskēs no hay reproche. Probablemente se fue a trabajar, quizá a petici
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2913 · Κρήσκης
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κρήσκης.

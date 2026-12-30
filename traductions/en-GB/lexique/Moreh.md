@@ -132,4 +132,7 @@ So the ONT places teaching among the five tasks it counts for the **nāvīʾ**, 
 
 4175 + 4176 · מוֹרֶה
 
+Nature : mot
+Thème : parole
+
 The dictionaries give this word two numbers. 4176: the place (*Genesis* 12:6; *Deuteronomy* 11:30; *Judges* 7:1). 4175: the common noun (*Joel* 2:23, twice; *Psalms* 84:7 (84:6)). This page brings the two together, because ==the place bears the name of the thing==.

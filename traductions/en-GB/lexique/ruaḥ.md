@@ -4,7 +4,7 @@
 
 *ŘOO-ahḥ* — the stress is on *ŘOO*.
 
-- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the *r* most often heard in England, where the tongue touches nothing.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *oo*: as in “moon”.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you mist up a window. The throat tightens a little, but nothing scrapes.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
@@ -25,9 +25,9 @@ The Hebrew text uses it 378 times. Sometimes it is the wind, sometimes the breat
 
 ==You are not being asked to choose among three meanings.== Hebrew says one thing, in three places: outside, in the throat, deep inside a person.
 
-You may have felt this once. You fell, and you were winded. For a second, wind and breath and life were one word, even in English. In Hebrew they are one word all the time.
+You may have felt this once. You fell, and you got the wind knocked out of you. For a second, wind and breath and life were one word, even in English. In Hebrew they are one word all the time.
 
-“Spirit” used to be near that place too. It comes from the Latin for “breath”. But English has forgotten the air in it. Today a “spirit” may be a ghost, or a strong drink, and “spiritual” often means: nothing you could touch. A řūaḥ pushes back a sea.
+“Spirit” used to be near that place too. It comes from the Latin for “breath”. But English has forgotten the air in it, and today “spiritual” often means: nothing you could touch. A řūaḥ pushes back a sea.
 
 The Greek translators had to cut as well, long before English did. Their language had *pneuma* for the breath and *anemos* for the wind. In 321 occurrences that we compared, they wrote *pneuma* 259 times and *anemos* 44 times. Arabic cuts in the same place: *rīḥ*, the wind, *rūḥ*, the breath of life.
 
@@ -54,12 +54,11 @@ This same ==Řūaḥ== comes to rest on the promised king and carries six capaci
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The 378 uses are counted in it one by one.
-- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under רוּחַ. They too count 378 occurrences, and recognise the wind in them 117 times and the breath of the mouth or nostrils 33 times. For *wa-hăřīḥō* (Isaiah 11:3), they lean rather towards a copyist's mistake.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under רוּחַ. They too count 378 occurrences, and recognize the wind in them 117 times and the breath of the mouth or nostrils 33 times. For *wa-hăřīḥō* (Isaiah 11:3), they lean rather towards a copyist's mistake.
 - ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project, on 321 of the 378 uses. It is automatic: you can trust it for an overall count, not for a single verse.
 - ==Ben-Yehuda==, *Thesaurus* of the Hebrew language, under רוּחַ, for the Arabic *rīḥ* and *rūḥ*. He thinks that Arabic may have borrowed the second from Aramaic.
 - [Geoffrey Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163), 2020, volume I. The pharyngeal *ḥ* is on page 193, and the little *ah* at the end on page 289, with *řūaḥ* as an example.
-- *The American Heritage Dictionary of the English Language*, fifth edition, under [“spirit”](https://www.ahdictionary.com/word/search.html?q=spirit), from the Latin *spīritus*, “breath”.
-- *Cambridge Dictionary*, under [“spirit”](https://dictionary.cambridge.org/dictionary/english/spirit), for the ghost and the drink; under [“winded”](https://dictionary.cambridge.org/dictionary/english/winded), “temporarily unable to breathe”; and under [“wind”](https://dictionary.cambridge.org/dictionary/english/wind), where one meaning, mainly British, is “breath or the ability to breathe”.
+- *The American Heritage Dictionary of the English Language*, fifth edition, under [“spirit”](https://www.ahdictionary.com/word/search.html?q=spirit), from the Latin *spīritus*, “breath”, and under [“wind”](https://www.ahdictionary.com/word/search.html?q=wind), where one meaning is “breath”.
 
 ## Formes
 
@@ -68,3 +67,6 @@ ruaḥ · ruḥot · ruḥi
 ## Source
 
 7307 · רוּחַ
+
+Nature : mot
+Thème : Temple et offrande

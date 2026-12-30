@@ -64,3 +64,6 @@ The ONT recognizes this action on the first page of *Genesis*, before the word a
 ## Source
 
 998 · בִּינָה
+
+Nature : mot
+Thème : pensée et désir

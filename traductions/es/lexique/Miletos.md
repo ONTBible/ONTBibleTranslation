@@ -34,4 +34,4 @@ El que se queda allí enfermo: [[Trofimos|Trofimos]]. El que se despide: [[Shaʾ
 
 ## Source
 
-— · Μίλητος
+G3399 · Μίλητος

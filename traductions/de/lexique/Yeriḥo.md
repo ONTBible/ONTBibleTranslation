@@ -41,6 +41,14 @@ Dann kommt [[ʾElishaʿ|ʾĔlīshāʿ]] vorbei. Der Ort ist gut, sagen ihm die B
 
 ==Die erste gefallene Stadt endet mit einer geheilten Quelle.==
 
+## Auf Griechisch
+
+*i-é-ri-CHO* — betont wird *CHO*.
+
+Das Neue Testament schreibt (*Ierikhō* / Ἰεριχώ). Aus dem *y* von *Yəřīḥō* ist ein *i* geworden. Das Griechische hat den Laut *ḥ* nicht: Es hat an seine Stelle sein *kh* gesetzt.
+
+Der Name hat keine Endung bekommen und ändert nie seine Form. Im deutschen „Jericho“ ist das *ch* die Spur dieses *kh*.
+
 ## Siehe auch
 
 Der [[Yařdén]], den man überquert, um sie zu erreichen. [[ʿAi|ʿĀy]], die nächste Stadt. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], der sie einnimmt. [[ʾÉliyyāhū]], der am Tag seines Fortgehens durch sie kommt.
@@ -51,7 +59,9 @@ Der [[Yařdén]], den man überquert, um sie zu erreichen. [[ʿAi|ʿĀy]], die n
 - [„Jericho“, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jericho), 1911, Band 15, für die beiden vorgeschlagenen Bedeutungen, „duftend“ und „Mondstadt“.
 - [Flavius Josephus, *Der Jüdische Krieg*](https://www.gutenberg.org/ebooks/2850), Übersetzung von William Whiston, Buch IV, Kapitel 8, Absatz 3, für die Quelle, die Palmen und den Balsam.
 - [PBS NewsHour, „UNESCO adds ruins near ancient Jericho to list of World Heritage Sites“](https://www.pbs.org/newshour/world/unesco-adds-ruins-near-ancient-jericho-to-list-of-world-heritage-sites-in-palestine), 2023, für das Alter des Tell es-Sultan: Überreste aus dem neunten Jahrtausend vor unserer Zeitrechnung.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 7-mal.
 
 ## Source
 
 3405 · יְרִיחוֹ
+G2410 · Ἰεριχώ

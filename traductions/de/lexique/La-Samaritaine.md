@@ -32,4 +32,4 @@ Die Leute gehen hinaus und kommen. Viele stützen sich auf [[Yeshuaʿ-de-Natsrat
 
 ## Source
 
-— · *(der Text nennt den Namen nicht)*
+G4542 · Σαμαρῖτις

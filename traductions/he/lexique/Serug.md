@@ -26,6 +26,14 @@
 
 קראו עכשיו שוב את הרשימה של *בראשית* 5. אחרי כמעט כל אדם נופלת אותה מילה: "*וַיָּמֹת*". ברשימה הזאת, מ[[Shem-fils-de-Noaḥ|שם]] עד [[Naḥor-fils-de-Serug|נחור]], ==המילה נעלמה==. היא חוזרת רק עם [[Tèřaḥ|תרח]], בסוף הפרק (*בראשית* 11:32). הכתוב אינו אומר למה. פשוט מתקדמים, לקראת מישהו.
 
+## ביוונית
+
+הוגים *se-RUKH*, וההטעמה על *RUKH*.
+
+*לוקס* כותב (*Seroukh* / Σερούχ). הסוף השתנה: בעברית יש בו ג, והיוונית שמה *kh*. השאר קרוב מאוד לעברית, והצירוף היווני *ou* נותן את התנועה "אוּ".
+
+השם אינו מקבל סיומת. ברשימה של *לוקס* יש סביבו שמות עתיקים אחרים, וגם להם אין סיומת.
+
 ## ראו גם
 
 השושלת: האב [[Reʿu|רעו]], הבן [[Naḥor-fils-de-Serug|נחור]], ואחריו [[Tèřaḥ|תרח]] ו[[ʾAvřām|אברם]].
@@ -38,7 +46,9 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך שׂרג: להשתרג, השריג, והשם שמובן כענף צעיר.
 - [ג'ון סקינר, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, עמ' 232: העיר סרוג, בין כרכמיש ל[[Ḥāřān|חרן]], ו־*Sarugi* במפקד אשורי.
 - הערך ["Haran", *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haran): העיר *Sarugi*, כחמישים קילומטרים ממערב ל[[Ḥāřān|חרן]], והשוואת שמות המשפחה למקומות.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): השם מופיע שם פעם אחת.
 
 ## Source
 
 8286 · שְׂרוּג
+G4562 · Σερούχ

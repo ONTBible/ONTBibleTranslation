@@ -55,3 +55,6 @@ daʿath
 ## Source
 
 1847 · דַּעַת
+
+Nature : mot
+Thème : pensée et désir

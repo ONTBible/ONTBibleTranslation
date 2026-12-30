@@ -29,6 +29,14 @@ Dann vergleicht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Shimʿōn hat kein Wasser f�
 
 *Markus* erzählt von einem Essen bei [[Shimʿon-le-lepreux|Shimʿōn dem Aussätzigen]], bei dem eine Frau ebenfalls Duftöl ausgießt (*Markus* 14:3). Aber dort gießt sie es über den Kopf, und gestritten wird über den Preis des Öls (*Markus* 14:4-5). Manche sehen darin zwei Berichte von derselben Szene. Der Text sagt es nicht.
 
+## Auf Griechisch
+
+*SSI-mon* — betont wird *SSI*.
+
+Bei *Lukas* heißt er (*Simōn* / Σίμων). Das Griechische hat weder das *sh* noch das *ʿ* des Hebräischen: Das erste ist zu einem *s* geworden, das zweite ist weggefallen.
+
+Der Name wird wie ein griechischer Name gebeugt. Wo man ihn anredet, steht *Simōn* (*Lukas* 7:40); wo [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihm die Frau zeigt, steht *Simōni*, „zu Shimʿōn“ (7:44).
+
 ## Siehe auch
 
 Der Gast: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
@@ -61,5 +69,6 @@ Zwölf weitere Personen tragen ihn.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Σίμων. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

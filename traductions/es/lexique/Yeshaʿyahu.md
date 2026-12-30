@@ -52,6 +52,14 @@ Ben Sira, que escribe en hebreo en el siglo II antes de nuestra era, dice que ==
 
 Una tradición antigua quiere que muriera aserrado, bajo el rey [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]. La *ʾIggèřèth hā-ʿIvřīm* cuenta entre los fieles a hombres «*aserrados*», sin nombrarlos (*Hebreos* 11:37). ==La Biblia hebrea no cuenta su muerte.==
 
+## En griego
+
+*e-sa-I-as* — el acento va en *I*.
+
+El Nuevo Testamento lo llama (*Ēsaias* / Ἠσαΐας). La *y* del principio ya no está, la *sh* se ha vuelto una *s*, y la *ʿ* no se escribe. El final, *-yāhū*, se ha vuelto *-ias*, que se declina.
+
+Ese *-yāhū* llevaba el nombre de **YHWH**. En griego ya no se oye. Nuestro «Isaías» viene de esta forma.
+
 ## Ver también
 
 La misma raíz: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Hōshéaʿ]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
@@ -73,9 +81,11 @@ Otra persona lo lleva.
 - [«The Great Isaiah Scroll»](http://dss.collections.imj.org.il/isaiah), Museo de Israel. La página muestra el rollo entero y da la fecha, hacia 125 antes de nuestra era, y las cincuenta y cuatro columnas.
 - [*Eclesiástico* 48:24](https://www.sefaria.org/Ben_Sira.48.24), en su texto hebreo: «con una **řūaḥ** de **gəvūřāh** vio el fin».
 - [*El martirio de Isaías*, capítulo 5](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/the-martyrdom-of-isaiah/), traducido por R. H. Charles, 1913: allí lo asierran con una sierra de madera. El [Talmud de Babilonia, *Yevamot* 49b](https://www.sefaria.org/Yevamot.49b) cuenta también esa muerte: Yəshaʿyāhū se ha escondido en un cedro, y el rey hace aserrar el árbol.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 22 veces.
 
 ## Source
 
 — · יְשַׁעְיָהוּ
+G2268 · Ἠσαΐας
 
 Varias personas llevan este nombre; el número 3470 es el de todas ellas.

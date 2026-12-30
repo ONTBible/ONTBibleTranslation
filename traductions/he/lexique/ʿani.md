@@ -69,8 +69,11 @@
 
 ## Formes
 
-עָנִי · עֲנִיִּים · עֲנִיֵּי · עֲנִיָּה · הֶעָנִי · לְעָנִי · לַעֲנִיֶּיךָ · מֵעָנִי · הָעֲנִיִּים · וְעָנִי
+ʿani · ʿaniyyim · ʿaniyyei · ʿaniyyah · he-ʿani · le-ʿani · la-ʿaniyyekha · me-ʿani · ha-ʿaniyyim · we-ʿani
 
 ## Source
 
 6041 · עָנִי
+
+Nature : mot
+Thème : taille et qualité

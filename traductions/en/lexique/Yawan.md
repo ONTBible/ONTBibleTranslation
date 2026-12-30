@@ -29,6 +29,14 @@ The ONT does look at this history. Greek became the language of educated people,
 
 It is this coat that the ONT is trying to take off. That is why it chooses its books by asking whether they think in Hebrew. This choice is its own, not that of the table of the nations. And it is not a trial of Greece: in the table, Yāwān is a son among the others, and the word spoken over his father is a good word.
 
+## In Greek
+
+*hayl-LAHS* — the stress is on *LAHS*.
+
+The Greek of the New Testament does not take over *Yāwān*. It uses the name that the Greeks give themselves. A Greek man is a (*Hellēn* / Ἕλλην), a Greek woman a (*Hellēnis* / Ἑλληνίς). *Mark* 7:26 uses this word for a woman born in Syrian Phoenicia. The country, named only once, is (*Hellas* / Ἑλλάς).
+
+None of these words transcribes the Hebrew name.
+
 ## See also
 
 His house: [[Yafet|Yèfèth]] his father, [[Noaḥ]] his grandfather. His sons: [[ʾElishah|ʾĔlīshāh]], [[Tarshish|Tařshīsh]], [[Kittīm]], [[Dodanim|Dodānīm]].
@@ -40,7 +48,9 @@ His house: [[Yafet|Yèfèth]] his father, [[Noaḥ]] his grandfather. His sons: 
 - [Karen Radner and Alexander Vacek, “The Settlement of Yauna”, *Journal of Hellenic Studies*, 142](https://doi.org/10.1017/S007542692200012X), 2022, p. 65-99: the two Assyrian letters from the reign of Tiglath-Pileser III (744-727), and the debate about the origin of the name.
 - [Jona Lendering, “Yaunâ”, *Livius*](https://www.livius.org/articles/people/yauna/): the Persian name of the Greeks, as early as the Behistun inscription, around 520 BCE.
 - [Flavius Josephus, *Jewish Antiquities*, I, 6](https://www.gutenberg.org/ebooks/2848), English translation by William Whiston: “*from Javan come Ionia and all the Greeks*”. So it was already read this way in the first century.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 3120 · יָוָן
+G1671 · Ἑλλάς

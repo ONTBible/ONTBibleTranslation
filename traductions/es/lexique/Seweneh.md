@@ -20,7 +20,7 @@ El **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]] la usa para decir «todo el pa�
 
 ## Unos Yəhūdīm al borde de la catarata
 
-Una isla, Elefantina, está frente a la ciudad. Allí se encontraron papiros. Muestran que unos [[Yehudah|Yəhūdīm]] vivían allí en el siglo V antes de nuestra era, y que tenían en ella un templo de **YHWH**. La Biblia no habla de eso.
+Una isla, Elefantina, está frente a la ciudad. Allí se encontraron papiros. Muestran que unos [[Ioudaioi|Yəhūdīm]] vivían allí en el siglo V antes de nuestra era, y que tenían en ella un templo de **YHWH**. La Biblia no habla de eso.
 
 ## Ver también
 
@@ -30,7 +30,7 @@ El país que acaba allí: [[Mitsrayim|Mitsřayim]]. El que empieza: [[Koush|Kūs
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí dos veces (*Ezequiel* 29:10; 30:6).
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada סְוֵנֵה: Siene, en la frontera del mediodía.
-- [«Seveneh», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html), 1939: Asuán, la primera catarata, los [[Yehudah|Yəhūdīm]] de Elefantina y su templo.
+- [«Seveneh», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html), 1939: Asuán, la primera catarata, los [[Ioudaioi|Yəhūdīm]] de Elefantina y su templo.
 - [«Aswan», *Wikipedia* en inglés](https://en.wikipedia.org/wiki/Aswan): la ciudad, frontera del mediodía del antiguo [[Mitsrayim|Mitsřayim]].
 
 ## Source

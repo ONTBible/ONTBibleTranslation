@@ -41,6 +41,14 @@
 
 还有一个 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（珀撒合雅¯°），“*在 **mèlèkh**（麦列赫）手边，办理百姓的一切事务*”（*尼希米记* 11:24）。他在 [[Paras|Pāřas]]（帕¯喇斯）王那里，照管和自己同胞有关的事。
 
+## 在希腊文里
+
+*ZA-ra*——重音在 *ZA*。
+
+*马太福音* 1:3 叫他（*Zara* / Ζάρα）。希伯来文是（*Zèřaḥ* / זֶרַח）（择喇合）。末尾的 *ḥ* 掉了，因为希腊文没有这个音；*è* 变成了 *a*。没有加任何词尾。
+
+这个希伯来名字说的是升起来的光。在 *Zara* 里，这光看不见了。
+
 ## 另见
 
 父母：父亲 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°），母亲 [[Tamar-belle-fille-de-Yehudah|Tāmāř]]（塔¯玛¯尔）。
@@ -65,9 +73,11 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 זֶרַח 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 2226。
 - [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · זֶרַח
+G2196 · Ζάρα
 
 叫这个名字的不止一个人；编号 2226 是他们共用的。

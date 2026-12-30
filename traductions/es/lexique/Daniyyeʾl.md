@@ -45,6 +45,12 @@ Dos lecturas. ==Es nuestro Dāniyyéʾl==, contemporáneo de [[Yeḥezqeʾl|Yə�
 
 Un hijo de [[Dāwid]], nacido de [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1 Crónicas* 3:1). Un **kohén** de la casa de [[ʾItamar|ʾĪthāmāř]], vuelto del exilio con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:2); un Dāniyyéʾl cuenta también entre los **kohănīm** que sellan el compromiso (*Nehemías* 10:7 (10:6)).
 
+## En griego
+
+*da-ni-EL* — el acento va en *EL*.
+
+*Mateo* 24:15 lo llama (*Daniēl* / Δανιήλ). El *iyy* de (*Dāniyyéʾl* / דָּנִיֵּאל) se reduce a una *i*. La *ʾ*, que ya en hebreo no se oía, deja de escribirse. El griego no añade ninguna terminación: el nombre sigue acabando en *-l*. Pero **ʾÉl** y la idea de juzgar ya no se oyen en él.
+
 ## Ver también
 
 Los enviados que le hablan: [[Gavřīʾél]], [[Mīkhāʾél]].
@@ -67,10 +73,12 @@ Otra persona lo lleva.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada דָּנִיֵּאל: «**ʾÉl** es mi juez». Consideran que el Danʾel de *Ezequiel* es quizá el mismo hombre.
 - [«Daniel», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/daniel). El artículo traduce el pasaje del poema de Aqhat donde Dnil «*juzga la causa del huérfano y el derecho de la viuda*», y se inclina por un justo más antiguo. Da también la opinión de Josefo (*Antigüedades judías* X, 266) y la del Talmud.
 - [El *Libro de los Jubileos* 4:20](https://www.pseudepigrapha.com/jubilees/4.htm), en la traducción de R. H. Charles: la mujer de Ḥănōkh es ʿÈdnāʾ, hija de Danʾel.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 — · דָּנִיֵּאל
+G1158 · Δανιήλ
 
 Varias personas llevan este nombre; el número 1840 es el de todas ellas.
 

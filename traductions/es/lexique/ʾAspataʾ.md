@@ -13,7 +13,7 @@
 
 ## El día que se dio vuelta
 
-[[Haman|Hāmān]] había hecho echar a suertes un día para matar a todos los [[Yehudah|Yəhūdīm]] del imperio: el trece del mes de ʾĂdāř. Cuando llega ese día, [[Haman|Hāmān]] está muerto, y una segunda ley permite a los [[Yehudah|Yəhūdīm]] defenderse.
+[[Haman|Hāmān]] había hecho echar a suertes un día para matar a todos los [[Ioudaioi|Yəhūdīm]] del imperio: el trece del mes de ʾĂdāř. Cuando llega ese día, [[Haman|Hāmān]] está muerto, y una segunda ley permite a los [[Ioudaioi|Yəhūdīm]] defenderse.
 
 En [[Shushan|Shūshan]] matan a quinientos hombres, y con ellos a diez hijos de [[Haman|Hāmān]]. ʾAspāthāʾ es el tercero que se nombra (*Ester* 9:7).
 

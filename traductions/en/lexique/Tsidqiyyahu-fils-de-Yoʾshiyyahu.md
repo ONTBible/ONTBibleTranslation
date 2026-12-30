@@ -36,7 +36,7 @@ Then he sends for him from the cistern house where he has been thrown, and quest
 
 When the *sāřīm* demand the death of the **nāvīʾ**, he answers: “*Here he is in your hands, for the king can do nothing against you*” (38:5). [[Yirmeyahu|Yiřməyāhū]] is lowered into a cistern without water, and he sinks into the mud.
 
-The last time, he has him brought to the third entrance of the house of **YHWH**, and swears to him ==in the **séthèř**== not to hand him over. [[Yirmeyahu|Yiřməyāhū]] tells him: go out to the commanders of the king of [[Bavel|Bāvèl]], and you will live, and the city will not be burned. The king answers with a sentence that the text leaves him in full: “*I am afraid of the [[Yehudah|Yəhūdīm]] who have gone over to the [[Kasdim|Kasdīm]]: let me not be handed over to them*” (38:17-19). And he concludes: “*Let no one know anything of these words*” (38:24).
+The last time, he has him brought to the third entrance of the house of **YHWH**, and swears to him ==in the **séthèř**== not to hand him over. [[Yirmeyahu|Yiřməyāhū]] tells him: go out to the commanders of the king of [[Bavel|Bāvèl]], and you will live, and the city will not be burned. The king answers with a sentence that the text leaves him in full: “*I am afraid of the [[Ioudaioi|Yəhūdīm]] who have gone over to the [[Kasdim|Kasdīm]]: let me not be handed over to them*” (38:17-19). And he concludes: “*Let no one know anything of these words*” (38:24).
 
 *2 Chronicles* says the same thing in one stroke: ==he did not bend down before [[Yirmeyahu|Yiřməyāhū]] the **nāvīʾ**== (*2 Chronicles* 36:12).
 

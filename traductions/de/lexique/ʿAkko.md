@@ -19,6 +19,14 @@ Der hebräische Text nennt sie nur einmal, und zwar für einen Fehlschlag. Das L
 
 Später geben ihr griechische Könige einen anderen Namen, *Ptolemais*. Unter diesem Namen kommt sie vor, als [[Shaʾul-de-Tarsos|Shāʾūl]] dort einen Tag bei Brüdern verbringt, auf dem Weg nach [[Yerushalayim|Yəřūshālayim]] (*Apostelgeschichte* 21:7).
 
+## Auf Griechisch
+
+*pto-lé-ma-ISS* — betont wird *ISS*.
+
+Das Neue Testament schreibt diesen Namen nicht mit griechischen Buchstaben nach. Es verwendet den, den griechische Könige der Stadt gegeben haben: (*Ptolemais* / Πτολεμαΐς). Darin steckt der Name von Ptolemäus.
+
+In *Apostelgeschichte* 21:7 kommt man über das Meer aus Tyrus an und bleibt einen Tag dort. Vom hebräischen Namen ist kein Laut geblieben.
+
 ## Siehe auch
 
 Der Stamm an dieser Küste: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Die anderen Häfen, weiter im Norden: [[Tsor|Tsoř]] und [[Tsidon|Tsīdon]].
@@ -34,3 +42,4 @@ Der Stamm an dieser Küste: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Die andere
 ## Source
 
 5910 · עַכּוֹ
+G4424 · Πτολεμαΐς

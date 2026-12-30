@@ -48,6 +48,14 @@
 
 一世紀近く後、人々が[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）を殺そうとしたとき、長老たちが思い出させます。[[Mīkhāh]]（ミーッハー）も彼の時代に[[Tsiyyōn]]（ツィッヨーン）の滅びを告げたではないか。==Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）は彼を死なせたか。==彼は**YHWH**をおそれ、**YHWH**は、告げた災いを思い返しました。動詞は**nāḥam**（ナーʿハㇺ）です（*エレミヤ書* 26:18-19）。
 
+## ギリシア語で
+
+*he-ze-KI-as* — *KI*を強く発音します。
+
+*マタイ福音書* 1:9-10は彼を(*Hezekias* / Ἑζεκίας)と呼びます。*ḥ*は息の音*h*に、*q*は*k*になりました。ギリシア語には、そのどちらもありません。*z*と*k*の間には、今は母音が一つ入っています。終わりの*-iyyāhū*は*-ias*に縮まり、文の中で形が変わります。
+
+**YHWH**の短い形は、もうそこには聞こえません。
+
 ## あわせて読む
 
 家系：父[[ʾĀḥāz]]（アーʿハーㇲ゙）、息子[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（メ˘ナッシェ）、先祖[[Dāwid]]（ダーウィㇳ゙）。
@@ -63,6 +71,7 @@
 - [シロアムの水路の碑文](https://www.kchanson.com/ANCDOCS/westsem/siloam.html)、古代ヘブライ語、K. C. Hanson訳。
 - [エルサレム・ヘブライ大学の発表](https://www.sciencedaily.com/releases/2015/12/151202132519.htm)、2015年：オフェルの発掘で見つかった、彼の印の跡。「Yəhūdāh（イェ˘フーダー）の王、ʾĀḥāz（アーʿハーㇲ゙）の子、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）のもの」と読めます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、חִזְקִיָּהוּの項。「*Yah hath strengthened*」（Yahは強くした）と訳し、この名を持つ人たちを分けています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Formes
 
@@ -71,5 +80,6 @@
 ## Source
 
 2396 · חִזְקִיָּהוּ
+G1478 · Ἑζεκίας
 
 同じ番号に、本文の四つのつづりが入っています。*Ḥizqiyyāhū*（74例）、*Yəḥizqiyyāhū*（40例）、*Ḥizqiyyāh*（13例）、*Yəḥizqiyyāh*（3例）。

@@ -35,6 +35,14 @@ Die **řūaḥ** von **YHWH** kommt auf einen Mann aus [[Lewi|Léwī]], [[Yaḥ�
 
 *Joel* 4:2 und 4:12 (3:2 und 3:12) nennen ==das Tal von Yəhōshāfāt==, wo **YHWH** alle **gōyim** versammeln wird: „==Dort werde ich sitzen, um zu richten==“. Der Text spielt mit dem Verb des Namens. Zwei Erklärungen sind haltbar. Das Tal kann den Namen des Königs tragen, wegen des Sieges in *2. Chronik* 20. Oder der Name ist ein Zeichen, ==das Tal, in dem **YHWH** richtet==, gewählt für das, was dort geschehen soll. *Joel* spricht nicht vom König und sagt nicht, wo dieses Tal liegt.
 
+## Auf Griechisch
+
+*i-o-ssa-FAT* — betont wird *FAT*.
+
+*Matthäus* schreibt (*Iōsafat* / Ἰωσαφάτ). Der Anfang, *Yəhō-*, hat sich zu *Iō-* zusammengezogen: Mitten im Wort schreibt das Griechische kein *h*. Aus dem *sh* ist ein *s* geworden. Eine griechische Endung gibt es nicht.
+
+*Yəhō-* trug den Namen von **YHWH**. Auf Griechisch hört man ihn nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[ʾĀsāʾ]], sein Vater, [[Yoram-fils-de-Yehoshafat|Yōřām]], sein Sohn, [[ʿAtalyah|ʿĂthalyāh]], seine Schwiegertochter, [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], sein Enkel. Sein Verbündeter: [[ʾAḥʾāv]]. Die, die im Auftrag von **YHWH** zu ihm sprechen: [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], [[Yaḥăzīʾél]], [[ʾĔlīshāʿ]].
@@ -51,9 +59,11 @@ Drei weitere Personen tragen ihn.
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort vierundachtzigmal, davon einundvierzigmal in *2. Chronik* und fünfundzwanzigmal in *1. Könige*.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort יְהוֹשָׁפָט: „**YHWH** hat gerichtet“, die Liste derer, die den Namen tragen, und das Tal, das sie für „einen symbolischen Namen“ halten.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Source
 
 — · יְהוֹשָׁפָט
+G2498 · Ἰωσαφάτ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3092 gehört ihnen allen.

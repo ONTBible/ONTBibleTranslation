@@ -32,6 +32,14 @@ Molèkh（モレ゚ッㇸ）がどんなものかを述べる節は、一つも�
 
 *アモス書* 5:26を、ヘブライ語本文は*malkəkhèm*、「あなたたちの王」と読みます。七十人訳は==「モロクの天幕」==と読みます。*使徒言行録* 7:43が伝える演説が引いているのは、この読み方です。ヘブライ語の子音*m-l-k*は同じです。すべては、どの母音を入れるかにかかっています。
 
+## ギリシア語で
+
+*mo-LOKH* — *LOKH*を強く発音します。
+
+*使徒言行録*は、これを(*Molokh* / Μολόχ)と呼びます。ギリシア語には*kh*の文字があるので、ヘブライ語の三つの子音、*m*、*l*、*kh*はすべてそろっています。変わるのは二つ目の母音だけで、*è*が*o*になります。
+
+名に語尾はつきません。「〜の」に当たるのは、冠詞*tou*です。日本語でも見かける「モロク」という形は、ここから来ています。
+
 ## あわせて読む
 
 *列王記上* 11章がすぐそばで名を挙げている、[[ʿAmmōn]]（ʿアㇺモーン）の神：[[Milkom]]（ミㇽ゚コㇺ）。
@@ -46,7 +54,9 @@ Molèkh（モレ゚ッㇸ）がどんなものかを述べる節は、一つも�
 - [「Moloch, Cult of」、*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/moloch-cult)：Geigerの説、ポエニ語の碑文、*レビ記* 20:5からの反論。
 - [「Moloch」、英語版*Wikipedia*](https://en.wikipedia.org/wiki/Moloch)：Eissfeldt（1935年）からJohn DayとHeath Dewrell（2017年）までの議論の現状と、*Mlk*と*Malik*という神々。
 - 古いギリシア語訳である==七十人訳==：[*レビ記* 18](https://ebible.org/grcbrent/LEV18.htm)、[*列王記下* 23](https://ebible.org/grcbrent/2KI23.htm)、[*アモス書* 5](https://ebible.org/grcbrent/AMO05.htm)。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 4432 · מֹלֶךְ
+G3434 · Μολόχ

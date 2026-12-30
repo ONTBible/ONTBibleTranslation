@@ -18,7 +18,7 @@
 
 Pařshandāthāʾ eröffnet die Liste der zehn Söhne von [[Haman|Hāmān]] (*Ester* 9:7). Er ist vielleicht der Erstgeborene. Das Buch sagt es nicht.
 
-Ihr Vater wurde Monate vorher gehängt und sein Haus der Königin [[ʾEster|ʾÈstéř]] gegeben (*Ester* 8:1). Die Söhne fallen am dreizehnten ʾĂdāř, dem Tag, den [[Haman|Hāmān]] selbst gewählt hatte, um die [[Yehudah|Yəhūdīm]] zu vernichten. Der Text erzählt nicht, ob sie gekämpft haben.
+Ihr Vater wurde Monate vorher gehängt und sein Haus der Königin [[ʾEster|ʾÈstéř]] gegeben (*Ester* 8:1). Die Söhne fallen am dreizehnten ʾĂdāř, dem Tag, den [[Haman|Hāmān]] selbst gewählt hatte, um die [[Ioudaioi|Yəhūdīm]] zu vernichten. Der Text erzählt nicht, ob sie gekämpft haben.
 
 ## Siehe auch
 

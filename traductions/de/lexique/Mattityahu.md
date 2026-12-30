@@ -42,6 +42,14 @@ Eine der vier *Bəsōřōth* trägt seinen Namen. Zu Beginn des 2. Jahrhunderts 
 
 Die ONT stellt sie zu den *ʿÉdūyōth*, den drei Zeugen — im Sinn von *Deuteronomium* 19:15, wo eine Sache auf dem Wort von zweien oder dreien steht. Sein Name kennzeichnet dort die Herkunft und die Autorität eines Zeugnisses, ohne zu entscheiden, welche Hand das Schreibrohr gehalten hat.
 
+## Auf Griechisch
+
+*math-THAI-oss* — betont wird *THAI*.
+
+Das Neue Testament nennt ihn (*Maththaios* / Μαθθαῖος); man findet auch die Form *Matthaios* (Ματθαῖος). Das Griechische behält den Anfang des Namens und ersetzt den Rest durch *-aios*, eine Endung, die gebeugt wird: *Maththaion*, wenn von ihm die Rede ist.
+
+Das hebräische Ende *-yāhū*, das den göttlichen Namen trägt, hört man also nicht mehr. Unser „Matthäus“ kommt von dort.
+
 ## Siehe auch
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], der ihn ruft. [[Toma|Toma]], mit dem die Listen ihn zusammenstellen. [[Kéfāʾ]], [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] und die anderen der Zwölf.
@@ -61,6 +69,7 @@ Eine weitere Person trägt ihn.
 - [Eusebius von Caesarea, *Kirchengeschichte* III, 39](https://www.newadvent.org/fathers/250103.htm), um das Jahr 325, für den Satz von Papias.
 - [*1. Makkabäer* 2](https://www.newadvent.org/bible/1ma002.htm), im Griechischen: *Mattathias*, **kohén**, ansässig in Mōdeïn.
 - [Josephus, *Autobiographie*](https://en.wikisource.org/wiki/The_Life_of_Flavius_Josephus), um das Jahr 95, im Kapitel 1, wo er seine Abstammung angibt.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 5-mal.
 
 ## Formes
 
@@ -69,5 +78,6 @@ Mattityah
 ## Source
 
 — · מַתִּתְיָהוּ
+G3156 · Μαθθαῖος
 
 Mehrere Personen tragen diesen Namen; die Nummer 4993 gehört ihnen allen.

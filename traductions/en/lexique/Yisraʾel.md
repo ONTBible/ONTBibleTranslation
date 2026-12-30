@@ -81,6 +81,14 @@ The name remains, and it keeps its full extent. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ
 
 The name appears on a stele from [[Mitsřayim]], that of the [[Pařʿoh]] Merneptah, about 1208 BCE. It is written there with the sign that marks ==a people, and not a country==. In the 9th century BCE, the stele of [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** of [[Mōʾāv]], names [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** of Yisřāʾél.
 
+## In Greek
+
+*ees-rah-EHL* — the stress is on *EHL*.
+
+The New Testament writes (*Israēl* / Ἰσραήλ). The *yi* at the start has become a simple *i*. The alef is not written: *a* and *ē* follow one another. The name has no ending and never changes its form.
+
+A man of this people is an (*Israēlitēs* / Ἰσραηλίτης). That word does change its ending with its role in the sentence.
+
 ## See also
 
 The man: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], whose second name this is. The places of the night: [[Peniʾel|Pənīʾél]] and [[Peniʾel|Pənūʾél]]. The places of the name: [[Bet-ʾEl|Béth-ʾÉl]] and [[Shekhem|Shəkhèm]].
@@ -96,9 +104,11 @@ The names of the same form: [[Yishmāʿéʾl]] and [[Yeḥezqeʾl|Yəḥèzqéʾ
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under the same word: “he wrestles with **ʾÉl**”, after *Genesis* 32:29 (32:28). So the two dictionaries do not give the verb the same subject.
 - [Philo of Alexandria, *De Abrahamo*, 57](https://www.earlychristianwritings.com/yonge/book22.html), English translation by Yonge: “Israel”, he says, means “*seeing God*”.
 - [“Merneptah Stele”](https://en.wikipedia.org/wiki/Merneptah_Stele) and [“Mesha Stele”](https://en.wikipedia.org/wiki/Mesha_Stele), *Wikipedia*: the stele of Merneptah, about 1208, and the sign of the people; the stele of Méshaʿ, in the Louvre, and “*ʿOmřī, king of Yisřāʾél*”.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 77 times.
 
 ## Source
 
 3478 · יִשְׂרָאֵל
+G2474 · Ἰσραήλ
 
 The Aramaic of *Ezra* writes it the same way, under its own number, 3479.

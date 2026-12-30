@@ -43,6 +43,14 @@
 
 *マタイ福音書*は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の先祖の中にYəkhonyāh（イェ˘ッホンヤー）の名を挙げています（*マタイ福音書* 1:11-12）。
 
+## ギリシア語で
+
+*i-e-kho-NI-as* — *NI*を強く発音します。
+
+*マタイ福音書*は彼を(*Iekhonias* / Ἰεχονίας)と呼びます。そこに見えるのは*Yəhōyākhīn*（イェ˘ホーヤーッヒーン）ではなく、彼のもう一つの名、*Yəkhonyāh*（イェ˘ッホンヤー）です。音が同じ順に並んでいます。*Ie-khon-ia*です。
+
+終わりの*h*は書かれていません。*s*が名をしめくくり、文の中の働きによって形が変わります。*マタイ福音書* 1:11では*Iekhonian*、次の節では*Iekhonias*です。
+
 ## あわせて読む
 
 両親：父[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）、母[[Neḥushtaʾ|Nəḥushtāʾ]]（ネ˘ʿフㇱターʾ）。
@@ -53,7 +61,9 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は22回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יְהוֹיָכִיןの項。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 3078 · יְהוֹיָכִין
+G2423 · Ἰεχονίας

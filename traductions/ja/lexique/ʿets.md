@@ -56,3 +56,6 @@
 ## Source
 
 6086 · עֵץ
+
+Nature : mot
+Thème : bêtes et plantes

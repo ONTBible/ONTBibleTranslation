@@ -13,7 +13,7 @@
 
 ## A trial that does not take place
 
-Galliōn governs [[Akhaia]], the south of Greece, in the name of [[Rome|Rōmē]]. In [[Korinthos]], some [[Yehudah|Yəhūdīm]] bring [[Shaʾul-de-Tarsos|Shāʾūl]] before his court. They say that he urges people to serve **ʾĔlohīm** in a way contrary to the *tōřāh* (*Acts of the Apostles* 18:12-13).
+Galliōn governs [[Akhaia]], the south of Greece, in the name of [[Rome|Rōmē]]. In [[Korinthos]], some [[Ioudaioi|Yəhūdīm]] bring [[Shaʾul-de-Tarsos|Shāʾūl]] before his court. They say that he urges people to serve **ʾĔlohīm** in a way contrary to the *tōřāh* (*Acts of the Apostles* 18:12-13).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] is about to open his mouth, but Galliōn speaks before him. If it were a matter of a crime, he would listen. But these are quarrels about words, about names, and about your *tōřāh*: “*I myself do not want to be a judge of that*” (*Acts of the Apostles* 18:15). And he drives them out.
 
@@ -28,6 +28,6 @@ Then they all seize [[Sostenes|Sōsthenēs]], the leader of the synagogue, and b
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G1058 · Γαλλίων
 
 This name comes to us only from the Greek of the New Testament: Γαλλίων.

@@ -53,3 +53,6 @@ zakhar · zekharim · ha-zakhar · u-zkhar
 ## Source
 
 2145 · זָכָר
+
+Nature : mot
+Thème : famille

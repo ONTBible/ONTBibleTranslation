@@ -21,7 +21,7 @@ One day, at about three o'clock in the afternoon, he clearly sees a **malʾākh*
 
 Kornēlios calls two servants and a devout soldier. He tells them everything and sends them to [[Yafo|Yāfō]] (*Acts of the Apostles* 10:7-8).
 
-[[Kefaʾ|Kéfāʾ]] is lodging there, with [[Shimʿon-le-tanneur|Shimʿōn]] the tanner. The men describe their master to him as a **tsaddīq**, an upright man, of whom the whole people of the [[Yehudah|Yəhūdīm]] speaks well (*Acts of the Apostles* 10:22).
+[[Kefaʾ|Kéfāʾ]] is lodging there, with [[Shimʿon-le-tanneur|Shimʿōn]] the tanner. The men describe their master to him as a **tsaddīq**, an upright man, of whom the whole people of the [[Ioudaioi|Yəhūdīm]] speaks well (*Acts of the Apostles* 10:22).
 
 It is a delicate matter. A Yəhūdī does not enter the house of a man of another people. But [[Kefaʾ|Kéfāʾ]] has just had a vision, and the **Řūaḥ** tells him to follow them without hesitating (*Acts of the Apostles* 10:20).
 
@@ -35,7 +35,7 @@ The house is full. [[Kefaʾ|Kéfāʾ]] explains what **ʾĔlohīm** has shown hi
 
 [[Kefaʾ|Kéfāʾ]] speaks of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], of his death and of his rising. ==He has not finished when the **Řūaḥ ha-Qodèsh** falls on all those who are listening to him== (*Acts of the Apostles* 10:44).
 
-The [[Yehudah|Yəhūdīm]] who came with him cannot get over it: it is given to the **gōyim** too, the other peoples. [[Kefaʾ|Kéfāʾ]] asks who could refuse them the water. Kornēlios and his household receive the **təvīlāh**, the immersion. Then they ask him to stay for a few days.
+The [[Ioudaioi|Yəhūdīm]] who came with him cannot get over it: it is given to the **gōyim** too, the other peoples. [[Kefaʾ|Kéfāʾ]] asks who could refuse them the water. Kornēlios and his household receive the **təvīlāh**, the immersion. Then they ask him to stay for a few days.
 
 In [[Yerushalayim|Yəřūshālayim]], [[Kefaʾ|Kéfāʾ]] is reproached for having entered the house of people without the **mīlāh**, the sign cut into the flesh, and for having eaten with them (*Acts of the Apostles* 11:3). He tells everything from the beginning, and they calm down.
 
@@ -46,6 +46,6 @@ In [[Yerushalayim|Yəřūshālayim]], [[Kefaʾ|Kéfāʾ]] is reproached for havi
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2883 · Κορνήλιος
 
 This name comes to us only from the Greek of the New Testament: Κορνήλιος.

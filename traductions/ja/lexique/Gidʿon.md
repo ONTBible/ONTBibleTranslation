@@ -38,6 +38,12 @@
 
 そして、[[Shekhem|Shəkhèm]]（シェ˘ッヘㇺ）の側女から生まれた息子に、彼は==[[ʾĂvīmèlèkh]]（ア˘ヴィーメレ゚ッㇸ）という**shém**（シェーㇺ）を与えます==。「わたしの父は**mèlèkh**（メレ゚ッㇸ）」という意味です。王になることを断った人が、息子をそう名づける。そしてその息子は、王になろうとします。本文は八節を隔ててこの二つを置き、何も言いません。
 
+## ギリシア語で
+
+*ge-de-ON* — *ON*を強く発音します。
+
+ヘブライ書は、名を並べる中で、彼を(*Gedeōn* / Γεδεών)と呼びます（*ヘブライ書* 11:32）。(*Gidʿōn* / גִּדְעוֹן)（ギㇳ゙ʿオーン）の*i*は*e*になりました。*ʿ*（ʿァ）に当たる文字は、ギリシア語にはありません。その場所には、二つ目の*e*があります。日本語の聖書の「ギデオン」も、「デ」のところはこのギリシア語の形に近いものです。この形からは、*gādaʿ*、「切り倒す」はもう聞こえません。
+
 ## あわせて読む
 
 しるし：**gizzāh**（ギッザー）。王の**shém**（シェーㇺ）を持つ息子：[[ʾĂvīmèlèkh]]（ア˘ヴィーメレ゚ッㇸ）。彼が切り倒すもの：[[Baʿal]]（バʿアㇽ゚）と[[ʾĂshéřāh]]（ア˘シェーラー）。
@@ -49,7 +55,9 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は39回現れ、すべて*士師記* 6章から8章です。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、גדעの項：「*切り倒す、断つ*」。この名の項は、意味を挙げていません。
 - [Christopher Rollston, Yosef Garfinkelほか、*The Jerubbaʿal Inscription from Khirbet al-Raʿi*](https://jjar.huji.ac.il/sites/default/files/jjar/files/rollston_et_al._2021_jjar_2_1-15.pdf)、*Jerusalem Journal of Archaeology* 2、2021年、1-15ページ：壺とその年代、名の二つの説明。父の名が書かれていないので、物語の人物だとは認められない、と著者たちは書いています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 1439 · גִּדְעוֹן
+G1066 · Γεδεών

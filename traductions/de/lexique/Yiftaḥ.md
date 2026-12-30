@@ -44,6 +44,14 @@ Die Leute von [[Gilʿad|Gilʿād]] bewachen die Übergänge des [[Yarden|Yařdé
 
 Yiftāḥ richtet [[Yisraʾel|Yisřāʾél]] sechs Jahre lang, dann stirbt er. *1. Samuel* 12:11 nennt ihn unter denen, die **YHWH** gesandt hat, um das Volk zu befreien. Auch der Brief an die *Hebräer* nennt ihn (*Hebräer* 11:32).
 
+## Auf Griechisch
+
+*i-éf-THA-é* — betont wird *THA*.
+
+Der Brief an die *Hebräer* nennt ihn (*Iefthae* / Ἰεφθάε). Das *f* ist geblieben, und aus dem *t* von *Yiftāḥ* ist *th* geworden.
+
+Das Griechische hat den Laut *ḥ* nicht. Am Ende des Namens, wo das Hebräische tief aus der Kehle haucht, steht ein Vokal, *e*. Das Verb „öffnen“ hört man darin nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]], der Vater.
@@ -53,9 +61,11 @@ Das Haus: [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]], der Vater.
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort 29-mal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort יִפְתָּח.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, hebräisches Wörterbuch, Nummer 3316.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 — · יִפְתָּח
+G2422 · Ἰεφθάε
 
 Die Nummer 3316 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.

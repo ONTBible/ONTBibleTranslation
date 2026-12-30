@@ -59,3 +59,6 @@ Der Plural heißt **kohănīm**. Der *kohén gādōl*, der „große kohén“, 
 ## Source
 
 3548 · כֹּהֵן
+
+Nature : mot
+Thème : Temple et offrande

@@ -42,6 +42,14 @@ Dann weitet sich der Name auf alle aus. *Ester* 2:5 stellt [[Mordekhai|Mořdŏkh
 
 Die *Bəsōřōth* behalten den Namen. Sie sagen Ἰουδαία, *Ioudaia*, für das Land und behalten auch Ἰούδα, *Iouda*, die Form des Namens selbst; *Matthäus* schreibt beide im Abstand von fünf Versen: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wird in „[[Beit-Leḥem|Béth Lèḥèm]] *von* Ioudaia“ geboren, und der zitierte **nāvīʾ** sagt „[[Beit-Leḥem|Béth Lèḥèm]]*, Land* Iouda“ (*Matthäus* 2:1, 6). Das Deutsche trennt sie in „Judäa“ und „Juda“. Die ONT schreibt in beiden Fällen Yəhūdāh: ==Es ist derselbe Name==.
 
+## Auf Griechisch
+
+*i-u-DAI-a* — betont wird *DAI*.
+
+Drei griechische Wörter kommen von diesem Namen: (*Iouda* / Ἰούδα), (*Ioudaia* / Ἰουδαία) und (*Ioudaios* / Ἰουδαῖος), der aus Yəhūdāh. Das letzte wird bei weitem am häufigsten gebraucht.
+
+In allen dreien sind die beiden *h* von *Yəhūdāh* verschwunden: Das Griechische schreibt weder in der Mitte noch am Ende eines Wortes eines. Es bleibt *Ioud-*, und der Schluss ändert sich, je nachdem, ob man vom Namen, vom Land oder von den Leuten spricht.
+
 ## Siehe auch
 
 Der Mann, dessen Namen der Stamm trägt: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, Sohn von Yaʿăqov]]. Derselbe **shém**, von anderen getragen: [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh, Bruder von Yéshūaʿ]], [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]].
@@ -56,9 +64,12 @@ Seine Nachbarn: [[Binyāmin]], der bei ihm bleibt; [[Yisřāʾél]] und [[ʾÈf�
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort יְהוּדָה: die Erklärung von *Genesis* 29:35, die „zweifelhaft“ genannt wird, und der Name auf Assyrisch, *Ia-u-du*.
 - [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/LuckenbillAncientRecordsAssyria02), 1927, Band II, Nr. 240: der Feldzug von Sanherib gegen „*Hezekiah, the Jew (Iaudai)*“.
 - [*Trésor de la langue française*](https://www.cnrtl.fr/etymologie/juif), zur Herkunft von „juif“, dem französischen Wort für „Jude“: vom lateinischen *Judaeus*, vom griechischen *Ioudaios*, vom hebräischen *yəhūdī*.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 51-mal.
 
 ## Source
 
 3063 · יְהוּדָה
+G2449 · Ἰουδαία
+G2455 · Ἰούδας
 
 Diese Nummer gilt auch für den Mann, den Sohn von Yaʿăqov. Das Aramäische von *Daniel* und *Esra* schreibt das Land יְהוּד, *Yəhūd*, unter seiner eigenen Nummer, 3061.

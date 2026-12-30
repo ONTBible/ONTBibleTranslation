@@ -17,8 +17,8 @@ Für das Deutsche ist das unbequem. Es hat für jeden Knoten ein eigenes Wort: *
 So steht es in der ersten Erzählung, in dem Satz, der dort immer wiederkehrt:
 
 > „***ʾĔlohīm** prüfte das Licht — und stellte fest, dass es **tōv** war.*“
-> „*wa-yařʾ **ʾĔlohīm** ʾèth hā-ʾōř kī tōv*“
 
+> „*wa-yařʾ **ʾĔlohīm** ʾèth hā-ʾōř kī tōv*“
 Der Blick fällt zuerst auf ==eine Sache==, das Licht. Das Wörtchen *ʾèth* zeigt darauf. Dann kommt, in einem zweiten Satz, ==das Ergebnis==. ==*Kī* ist das Scharnier dazwischen.== Darum übersetzt die ONT den Vers mit zwei Verben und nicht mit einem.
 
 Nimm *kī* weg, und es bleibt ein Blick ohne Urteil.
@@ -26,8 +26,8 @@ Nimm *kī* weg, und es bleibt ein Blick ohne Urteil.
 ### Der Grund: weil, denn
 
 > „*kī ʿāsīthā zoʾth*“ — „*weil du das getan hast*“, sagt **YHWH** **ʾĔlohīm** zum
-> *nāḥāsh*.
 
+> *nāḥāsh*.
 Auf dieselbe Weise ==bindet der Text einen **shém** an seine Bedeutung==. Der **malʾākh** **YHWH** sagt zu [[Hāgāř]]: Du wirst ihn [[Yishmāʿéʾl]] nennen, „*kī shāmaʿ **YHWH** ʾèl ʿonyékh*“ — „*==denn **YHWH** hat== deine Bedrängnis ==gehört==*“ (*Genesis* 16:11). Und der **ʾĀdām** nennt seine **ʾishshāh** [[Ḥawwāh]], „*kī hīʾ hāyəthāh ʾém kol ḥāy*“ — „*denn sie ist die Mutter alles Lebendigen gewesen*“ (*Genesis* 3:20).
 
 In diesen Versen ist *kī* mehr als ein Bindewort. Es ist ==die Naht zwischen einem Namen und dem, was er trägt==.
@@ -35,10 +35,10 @@ In diesen Versen ist *kī* mehr als ein Bindewort. Es ist ==die Naht zwischen ei
 ### Die Zeit: als, wenn
 
 > „*wa-yəhī kī héḥél hā-ʾādām lā-řov*“ — „*und es geschah, als die Menschheit begann, sich zu vermehren*“.
+
 >
 > „*kī thaʿăvod ʾèth hā-ʾădāmāh*“ — „*wenn du den Boden bearbeiten wirst*“, sagt **YHWH**
 > zu [[Qayin]].
-
 Einmal „als“, einmal „wenn“: Im Deutschen wechselt das Wort, je nachdem, ob etwas vorbei ist oder noch kommt. Im Hebräischen bleibt es dasselbe Wort, gleich geschrieben, und ==nichts zeigt den Wechsel an==.
 
 ### Wenn zwei Lesarten möglich sind
@@ -60,7 +60,7 @@ Eine Verbindung solltest du kennen, denn sie dreht den Sinn um.
 In *Bə-řéʾshīth* 15 klagt [[ʾAvřām]], dass ein Mann aus seinem Haus ihn beerben wird. Der **Dāvāř** von **YHWH** antwortet:
 
 > „*loʾ yīřāshəkhā zèh, kī ʾim ʾăshèř yétséʾ mi-méʿèkhā hūʾ yīřāshèkhā*“
->
+> „*kī thaʿăvod ʾèth hā-ʾădāmāh*“ — „*wenn du den Boden bearbeiten wirst*“, sagt **YHWH**
 > „*Dieser wird dich nicht beerben — ==sondern== der, der hervorgehen wird aus deinen Eingeweiden, er wird dich beerben.*“
 
 Hier hat das Deutsche das passende Wort schon bereit. Auch „sondern“ steht nur nach einer Verneinung: nicht dieser, ==sondern== jener. Genau so arbeitet *kī ʾim*. Die beiden Wörter wirken zusammen wie eines, und an ihnen kippt das Versprechen: vom Diener zum Sohn.
@@ -83,3 +83,6 @@ ki · ki ʾim · ki ʿal ken
 ## Source
 
 3588 a · כִּי
+
+Nature : mot
+Thème : petits mots

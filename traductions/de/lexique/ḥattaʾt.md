@@ -56,3 +56,6 @@ Bei [[Sedom|Sədom]] und [[ʿAmorah|ʿĂmořāh]] steht wieder die gewöhnliche 
 ## Source
 
 2403 b · חַטָּאת
+
+Nature : mot
+Thème : justice et faute

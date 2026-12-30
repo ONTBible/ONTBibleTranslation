@@ -56,3 +56,6 @@
 ## Source
 
 3615 + 3617 · כָּלָה
+
+Nature : verbe
+Thème : vie et mort

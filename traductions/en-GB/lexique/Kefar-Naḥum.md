@@ -52,6 +52,6 @@ Those he finds there: [[Kéfāʾ]], in his house, and the tax collector [[Mattit
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2584 · Καφαρναούμ
 
 The city comes to us only from the Greek of the Bəsōřōth, Καφαρναούμ. No book of the Hebrew Bible names it. Its two words are Hebrew, and the second is there as a person's name; a collection of the sages later writes the name of the city, כפר נחום, without vowels. ==So no form with vowel points can be given without reconstructing it.==

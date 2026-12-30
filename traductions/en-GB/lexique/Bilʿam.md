@@ -51,6 +51,12 @@ In 1967, at Deir ʿAlla, east of the [[Yařdén]], excavations brought to light 
 
 The story is not the one in *Numbers*. Gods come to Bilʿām at night, he gets up, he fasts and he weeps, then he tells what they are preparing. ==So people told stories about Bilʿām, son of [[Beʿor-pere-de-Bilʿam|Bəʿōř]], outside [[Yisřāʾél]]==, and already as a man who sees at night.
 
+## In Greek
+
+*bah-lah-AHM* — the stress is on *AHM*.
+
+The New Testament calls him (*Balaam* / Βαλαάμ). Greek has no letter for the *ʿ* of (*Bilʿām* / בִּלְעָם): in its place, there is one more *a*. The *i* at the beginning has become *a* too. The name has no Greek ending and is written the same way in *2 Peter*, *Jude* and *Revelation*.
+
 ## See also
 
 The one who pays him: [[Bālāq]]. Those he cannot undo: [[Yisřāʾél]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
@@ -66,9 +72,11 @@ Those he dies with: the kings of [[Midyan|Midyān]], among them [[Ḥur-melekh-d
 - [“Balaam”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/balaam): the two ways of cutting the name, and the title of seer in the inscription.
 - *Shəthum*: [the Septuagint](https://ebible.org/grcbrent/NUM24.htm), [the Vulgate](https://ebible.org/latVUC/NUM24.htm) (*obturatus*) and [Rashi](https://www.sefaria.org/Rashi_on_Numbers.24.3), on *Numbers* 24:3.
 - The [Babylonian Talmud, *Sanhedrin* 105a](https://www.sefaria.org/Sanhedrin.105a), for the two plays on words with the name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 3 times.
 
 ## Source
 
 1109 a · בִּלְעָם
+G903 · Βαλαάμ
 
 The dictionaries count separately, under the letter *b*, a town of the Ləwiyyim with the same name (*1 Chronicles* 6:55 (6:70)).

@@ -77,6 +77,9 @@ ha-roʾeh · Roʾeh
 
 7203 a · רֹאֶה
 
+Nature : mot
+Thème : parole
+
 Este número es el del vidente, un título. Los cinco empleos están en *1 Samuel* 9 (9:9 dos veces, 9:11, 9:18 y 9:19), siempre con el artículo: הָרֹאֶה, «el vidente». La misma palabra sin artículo significa «que ve», en el sentido de «que está viendo». Es entonces una forma del verbo *řāʾāh* (7200), como en *Génesis* 13:15.
 
 Los diccionarios ponen también bajo el verbo otros cinco versículos donde la palabra es, sin embargo, un título: Shəmūʾél el **řoʾèh** (*1 Crónicas* 9:22, 26:28 y 29:29) y Ḥănānī el **řoʾèh** (*2 Crónicas* 16:7 y 16:10).

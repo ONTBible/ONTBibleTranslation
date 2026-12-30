@@ -47,3 +47,6 @@ ONT 在 *Tōlədōth ʾĀdām wə-Ḥawwāh*（托¯乐多¯思·阿¯达¯姆·
 ## Source
 
 4818 · מֶרְכָּבָה
+
+Nature : mot
+Thème : Temple et offrande

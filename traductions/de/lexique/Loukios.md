@@ -26,6 +26,6 @@ In einem Brief richtet [[Shaʾul-de-Tarsos|Shāʾūl]] den Gruß eines Loukios a
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3066 · Λούκιος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Λούκιος.

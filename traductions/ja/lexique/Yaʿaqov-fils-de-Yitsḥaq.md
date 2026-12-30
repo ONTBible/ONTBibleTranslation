@@ -50,6 +50,14 @@
 
 ==[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）は一つの民になりました。そして、かかとの人は、その下に残りました。==
 
+## ギリシア語で
+
+*i-a-KOB* — *KOB*を強く発音します。
+
+新約聖書は彼を(*Iakōb* / Ἰακώβ)と呼びます。ギリシア語には*ʿ*（ʿァ）を書く文字がなく、*q*の代わりに*k*が置かれます。ですから、かかと、*ʿāqév*は、もう聞こえません。
+
+彼の名には語尾がないままです。同じ名のほかの人々には、語尾のついた人もいます。[[Zavday]]（ザヴダィ）の息子は*Iakōbos*といいます。ヘブライ語のほうには、一つの形しかありません。
+
 ## あわせて読む
 
 家：父[[Yitsḥāq]]（イィツʿハーʿㇰ）、祖父[[ʾAvřāhām]]（アヴラーハーㇺ）。兄の山：[[Séʿīř]]（セーʿイーㇽ）。
@@ -62,7 +70,9 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עָקֵבとעָקַבの項、かかとと動詞について。「押しのけて取って代わる」という意味については：==Ernest Klein==、*A Comprehensive Etymological Dictionary of the Hebrew Language*、1987年。
 - [「Jacob」、*Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jacob)、名のもう一つの意味「神は守る」と、よく似たバビロニアの名について。
 - [*International Standard Bible Encyclopedia*、「Dew」の項](https://www.internationalstandardbible.com/D/dew.html)、1939年。夏の露について。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は25回出てきます。
 
 ## Source
 
 3290 · יַעֲקֹב
+G2384 · Ἰακώβ

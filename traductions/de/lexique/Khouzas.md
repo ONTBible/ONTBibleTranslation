@@ -29,6 +29,6 @@ Die **ʾishshāh**: [[Yoḥanah|Yōḥānāh]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5529 · Χουζᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Χουζᾶς.

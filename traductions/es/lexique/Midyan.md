@@ -24,6 +24,14 @@ Unos mercaderes de Midyān pasan cuando [[Yosef-fils-de-Yaʿaqov|Yōséf]] está
 
 En tiempos de [[Gidʿon|Gidʿōn]], ese mismo pueblo sube contra [[Yisraʾel|Yisřāʾél]] en cuanto los campos están sembrados (*Jueces* 6:3). ==Toda esa gente viene, según la lista, de un hijo de [[ʾAvraham|ʾAvřāhām]].==
 
+## En griego
+
+*ma-di-AM* — el acento va en *AM*.
+
+En los *Hechos de los Apóstoles*, el país se llama (*Madiam* / Μαδιάμ). Las consonantes *m* y *d* se quedan. La primera *i* se ha vuelto *a*, y la *n* del final se ha vuelto *m*.
+
+El nombre no recibe terminación griega: es la palabra *gē*, «tierra», puesta delante, la que dice que se trata de un país (*Hechos de los Apóstoles* 7:29).
+
 ## Ver también
 
 Sus padres: [[ʾAvraham|ʾAvřāhām]], su padre, y [[Qeturah|Qətūřāh]], su madre.
@@ -37,9 +45,11 @@ Sus hijos: [[ʿEfah-fils-de-Midyan|ʿÉfāh]], [[ʿEfer-fils-de-Midyan|ʿÉfèř
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí cuatro veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מִדְיָן.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 4080.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 — · מִדְיָן
+G3099 · Μαδιάμ
 
 El número 4080 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.

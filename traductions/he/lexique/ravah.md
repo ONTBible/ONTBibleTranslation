@@ -65,3 +65,6 @@ revu · u-faru we-ravu · wa-yirbu · harbeh ʾarbeh · ʾarbeh · we-hirbeiti �
 ## Source
 
 7235 a · רָבָה
+
+Nature : verbe
+Thème : nourriture

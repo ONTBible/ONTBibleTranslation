@@ -14,7 +14,7 @@ It is a stretch of coast in the south of present-day Turkey, very close to Syria
 
 ## The country of Shāʾūl
 
-Its great city is [[Tarsos]], where [[Shaʾul-de-Tarsos|Shāʾūl]] was born (*Acts of the Apostles* 22:3). When soldiers arrest him in [[Yerushalayim|Yəřūshālayim]], this is how he introduces himself: “*I am a* [[Yehudah|Yəhūdī]]*, from* [[Tarsos]] *in Kilikia*” (*Acts of the Apostles* 21:39).
+Its great city is [[Tarsos]], where [[Shaʾul-de-Tarsos|Shāʾūl]] was born (*Acts of the Apostles* 22:3). When soldiers arrest him in [[Yerushalayim|Yəřūshālayim]], this is how he introduces himself: “*I am a* [[Ioudaioi|Yəhūdī]]*, from* [[Tarsos]] *in Kilikia*” (*Acts of the Apostles* 21:39).
 
 People from Kilikia are also among those who argue with [[Stefanos]], just before his death (*Acts of the Apostles* 6:9). The text does not say whether [[Shaʾul-de-Tarsos|Shāʾūl]] was with them that day.
 
@@ -31,4 +31,4 @@ Its city: [[Tarsos]]. Its man: [[Shaʾul-de-Tarsos|Shāʾūl]]. The great city n
 
 ## Source
 
-— · Κιλικία
+G2791 · Κιλικία

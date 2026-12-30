@@ -44,6 +44,6 @@ Nakdimon
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3530 · Νικόδημος
 
 The name comes to us only from the Greek of *John*, Νικόδημος. The Talmud writes it in Hebrew letters, נקדימון, but without vowels, and the Hebrew Bible does not have it: ==so it has no number==.

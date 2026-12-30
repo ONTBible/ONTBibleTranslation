@@ -45,6 +45,14 @@ Luego [[Yeriḥo|Yəřīḥō]]. Luego [[ʿAi|ʿAy]], ante la cual fracasa prime
 
 También se deja engañar. Unos [[Ḥiwwī]] llegan con odres rotos y pan seco, y juran que vienen de lejos, *Josué* 9. Se les presta juramento. Cuando la mentira sale a la luz, el juramento se mantiene: «*les hemos jurado por **YHWH**; ahora no podemos tocarlos*», *Josué* 9:19. ==El texto no pinta a un hombre infalible.== Pinta una palabra que no se retira.
 
+## En griego
+
+*i-e-SUS* — el acento va en *SUS*.
+
+El Nuevo Testamento lo llama (*Iēsous* / Ἰησοῦς). La *sh* se ha vuelto una *s*, la *ʿ* del final no se escribe, y se ha añadido una *s* para terminar el nombre.
+
+No se encuentra en él el *hō* de *Yəhōshuaʿ*. La forma griega está más cerca del nombre corto, *Yéshūaʿ*. Es, letra por letra, el nombre de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de [[Natsrat|Nātsəřath]].
+
 ## Ver también
 
 [[Moshèh]], de quien es la otra mitad: uno hace salir, el otro hace entrar.
@@ -68,9 +76,11 @@ Otras dos personas lo llevan.
 - [James K. Aitken y Graham I. Davies, «ישׁע, to save, help», *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/y-sh-3/), 2016, actualizado en 2023. Cuentan la historia de la explicación por «ser vasto», dicen por qué se discute, y presentan la otra raíz, la de los nombres propios antiguos.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, página 221. Da dos sentidos posibles, «**YHWH** es liberación» o «**YHWH** es riqueza», y añade que, en todo caso, el nombre se entendió a partir del verbo «liberar».
 - [*Bereshit Rabbah*, 47, 1](https://www.sefaria.org/Bereshit_Rabbah.47.1), la gran recopilación de comentarios de los antiguos maestros sobre el Génesis. Ahí está el relato de la letra quitada a [[Sarai|Sāřay]].
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 — · יְהוֹשֻׁעַ
+G2424 · Ἰησοῦς
 
 Varias personas llevan este nombre; el número 3091 es el de todas ellas.

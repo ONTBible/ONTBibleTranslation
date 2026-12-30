@@ -31,6 +31,14 @@
 
 还有几个叫 Qīsh（季¯什）的，是 *ləwiyyīm*，出现在*历代志*的名单里（*历代志上* 23:21；*历代志下* 29:12）。
 
+## 在希腊文里
+
+*KIS*——只有一个音节。
+
+希腊文写作（*Kis* / Κίς）。这个名字的两个辅音都变了，因为哪一个希腊文都没有：*q* 变成了 *k*，*sh* 变成了 *s*。
+
+这个名字没有加上词尾。在“扫罗，Kis 的儿子”这句话里，“的”字的意思，从这个词的末尾是看不出来的。
+
 ## 另见
 
 他的儿子：[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）。他的孙子：[[Yehonatan|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）。他的支派：[[Binyāmin]]（比恩雅¯米恩）。找到他母驴的那位 **řoʾèh**（啰艾°）：[[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）。先人里也有一个 Qīsh（季¯什）的那个 [[Shushan|Shūshan]]（舒¯沙恩）人：[[Mordekhai|Mořdŏkhay]]（摩尔多˘桦伊）。
@@ -48,9 +56,11 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现二十一次。*撒母耳记上* 9、10 和 14:51，*撒母耳记下* 21:14，*历代志上* 8:33 和 9:39，*以斯帖记* 2:5。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 קִישׁ 条：和阿拉伯语 *Qays* 以及阿拉米语的关联，说是很可能；还有 Wellhausen 关于神名的看法。
 - [约瑟夫斯，《犹太古史》](https://www.gutenberg.org/ebooks/2848)，Whiston 的英译本，XI, 6：Haman“生来是亚玛力人”。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · קִישׁ
+G2797 · Κίς
 
 叫这个名字的不止一个人；编号 7027 是他们共用的。

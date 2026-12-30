@@ -47,8 +47,11 @@
 
 ## Formes
 
-תַּנִּין · תַּנִּינִים · תַּנִּינִם
+tannin · tannīn · tannīnīm · tannīnim
 
 ## Source
 
 8577 b · תַּנִּין
+
+Nature : mot
+Thème : bêtes et plantes

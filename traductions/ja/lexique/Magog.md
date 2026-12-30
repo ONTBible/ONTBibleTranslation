@@ -18,6 +18,14 @@
 
 ==一覧を、幻を通して読まないでください。==民の表がMāgōg（マーゴーㇰ゙）の名を挙げるとき、まだ戦いの話はしていません。一つの家族を紹介しているのです。
 
+## ギリシア語で
+
+*ma-GOG* — *GOG*を強く発音します。
+
+*ヨハネの黙示録* 20:8は(*Magōg* / Μαγώγ)と書きます。(*Māgōg* / מָגוֹג)（マーゴーㇰ゙）のどの音にもギリシア語の文字があるので、この名は何も失わず、語尾もつかずに、そのままギリシア語に入っています。
+
+この節は、この名を[[Gog-du-pays-de-Magog|Gōg]]（ゴーㇰ゙）と「と」の一語でつないでいるだけです。*Yəḥèzqéʾl*（イェ˘ʿヘㇲ゙ʿケーʾㇽ゚）では、Gōg（ゴーㇰ゙）の出て来る地の名でした。
+
 ## あわせて読む
 
 家：父[[Yafet|Yèfèth]]（イェフェㇲ゚）、兄弟は[[Gomer|Gomèř]]（ゴメㇽ）、[[Madai|Māday]]（マーダィ）、[[Yawan|Yāwān]]（ヤーワーン）、[[Tuval|Tūvāl]]（トゥーヴァーㇽ゚）、[[Meshekh|Mèshèkh]]（メシェッㇸ）、[[Tiras|Tīřās]]（ティーラーㇲ）。
@@ -30,9 +38,11 @@
 - [ヨセフス『*ユダヤ古代誌*』第1巻第6章](https://www.gutenberg.org/ebooks/2848)、William Whistonの英訳：Magogが興した人々を、ギリシア人はスキタイ人と呼びます。
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/gog-and-magog)、第2版、2007年、「Gog and Magog」の項：リュディアの王ギュゲスと結びつける考え。
 - [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gog)、1911年、第12巻190ページ、「Gog」の項：ほかに挙げられている名と、それらを扱うときに要る慎重さ。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 4031 · מָגוֹג
+G3098 · Μαγώγ
 
 この名は*創世記* 10:2に出てきます。

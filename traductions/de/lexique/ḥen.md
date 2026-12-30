@@ -55,3 +55,6 @@ Beide Seiten gehören zusammen. Ob freundlicher Blick oder Anmut, ==alles entsch
 ## Source
 
 2580 · חֵן
+
+Nature : mot
+Thème : pensée et désir

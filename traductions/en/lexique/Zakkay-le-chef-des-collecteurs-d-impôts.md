@@ -22,6 +22,12 @@ Everyone grumbles. Those who collected the tax were looked down on, and were sus
 
 Zakkay stands and says: “*See, Lord, half of my possessions, I give to the poor. And if I have taken anything unjustly from anyone, I give him back four times as much*” (*Luke* 19:8). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] declares that salvation has come to this house today, for he too is “*a son of [[ʾAvraham|ʾAvřāhām]]*” (*Luke* 19:9).
 
+## In Greek
+
+*zahk-KHAHY-ohs* — the stress is on *KHAHY*.
+
+Greek keeps almost all of the Hebrew: (*Zakkhaios* / Ζακχαῖος). The double *k* becomes *kkh*, and the ending *-ay* is lengthened to *-aios*, so that the name can change its ending with the sentence. When [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] looks up and calls him, the ending changes: *Zakkhaie* (*Luke* 19:5). This is the form for calling someone.
+
 ## The same name
 
 One other person bears it.
@@ -37,5 +43,6 @@ One other person bears it.
 ## Source
 
 — · זַכַּי
+G2195 · Ζακχαῖος
 
-The New Testament is in Greek and writes this name only this way: Ζακχαῖος. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

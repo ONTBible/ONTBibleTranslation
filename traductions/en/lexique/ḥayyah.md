@@ -57,3 +57,6 @@ Beside a river in a foreign land, [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees four sha
 ## Source
 
 2416 a · חַיָּה
+
+Nature : mot
+Thème : bêtes et plantes

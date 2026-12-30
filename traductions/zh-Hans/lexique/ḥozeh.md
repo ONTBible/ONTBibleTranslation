@@ -62,3 +62,6 @@
 ## Source
 
 2374 · חֹזֶה
+
+Nature : mot
+Thème : parole

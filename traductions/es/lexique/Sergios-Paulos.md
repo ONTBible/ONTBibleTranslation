@@ -27,6 +27,7 @@ Es en este momento del relato cuando a [[Shaʾul-de-Tarsos|Shāʾūl]] se lo lla
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4588 · Σέργιος
+G3972 · Παῦλος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Σέργιος Παῦλος.

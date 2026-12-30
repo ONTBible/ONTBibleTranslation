@@ -52,3 +52,6 @@ Un día, doscientos cincuenta hombres presentan incienso sin tener derecho, y mu
 ## Source
 
 6944 · קֹדֶשׁ
+
+Nature : mot
+Thème : Temple et offrande

@@ -37,6 +37,14 @@
 
 他也出现在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的世系里，在他父亲和他儿子 [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]（阿¯摩¯恩）之间（*马太福音* 1:10）。
 
+## 在希腊文里
+
+*ma-nas-SÊS*——重音在 *SÊS*。
+
+在 *马太福音* 的名单里，这个王叫（*Manassēs* / Μανασσῆς）。希腊文没有 *sh* 这个音，就写了两个 *s* 来代替。它还给名字配上词尾 *-ēs*。
+
+两种写法在同一节里一前一后：父亲生他的时候，写 *Manassē*；轮到他自己生儿子，写 *Manassēs*（*马太福音* 1:10）。
+
 ## 另见
 
 同一个 **shém**（谢姆）：[[Menashsheh-fils-de-Yosef|Mənashshèh（默纳什榭°），Yōséf（约¯塞夫）的儿子]]，[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）的儿子，以及从他出来的支派 [[Menashsheh|Mənashshèh]]（默纳什榭°）。
@@ -58,9 +66,11 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个王的名字在其中出现二十四次：*列王纪下* 十一次，*历代志下* 十一次，*历代志上* 3:13 一次，*耶利米书* 15:4 一次。
 - [以撒哈顿的铭文，尼尼微 A，第五栏，第 54 至 55 行](https://web.archive.org/web/2023/http://oracc.museum.upenn.edu/rinap/rinap4/Q003230/html)，宾夕法尼亚大学 RINAP 4 版：诸王的名单。介绍和译文也见 [Livius 网站](https://www.livius.org/sources/content/anet/291-esarhaddons-prism-b/)。
 - [Geza Vermes，*The Complete Dead Sea Scrolls in English*](https://archive.org/details/pdfy-Uy_BZ_QGsaLiJ4Zs)，Penguin：“玛拿西的祷告”，在 4Q381 抄本的诗篇里。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 — · מְנַשֶּׁה
+G3128 · Μανασσῆς
 
 这个名字在希伯来文本里出现一百四十六次（4519），指 Yōséf 的儿子、那个支派和另外几个人：这个王占二十四次。

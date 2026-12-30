@@ -44,3 +44,6 @@ A psalm has the last word: “*even the ḥoshèkh is not dark for you, and the 
 ## Source
 
 2822 · חֹשֶׁךְ
+
+Nature : mot
+Thème : terre et ciel

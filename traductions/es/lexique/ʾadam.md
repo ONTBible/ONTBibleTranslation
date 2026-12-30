@@ -47,6 +47,14 @@ Para decir «un humano», el hebreo dice también *bèn ʾādām*, «hijo de **�
 
 Un salmo se asombra: «*¿Qué es el hijo* de **ʾādām**, *para que cuides de él?*» (Salmos 8:5 (8:4)). La palabra recuerda de dónde venimos. El salmo se maravilla de que, aun así, alguien se acuerde de nosotros.
 
+## En griego
+
+*a-DAM* — el acento va en *DAM*.
+
+El griego conserva la palabra tal cual: (*Adam* / Ἀδάμ), sin terminación. Pero la usa solo como nombre propio. Para decir «el ser humano» tiene otra palabra, (*anthrōpos* / ἄνθρωπος).
+
+*1 Corintios* 15:45 pone las dos una al lado de la otra: «*el primer* anthrōpos, *Adam*». El hebreo dice las dos cosas con una sola palabra, **ʾādām**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 552 veces, contadas una por una.
@@ -54,6 +62,7 @@ Un salmo se asombra: «*¿Qué es el hijo* de **ʾādām**, *para que cuides de 
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אָדָם, para los dos sentidos: un ser humano, la humanidad.
 - ==Ben-Yehuda==, *Thesaurus* de la lengua hebrea, en la entrada אָדָם. Refiere que unos estudiosos ven en el vínculo con el suelo una explicación popular.
 - [*Bəřéʾshīth Rabbāh*, 16:5](https://www.sefaria.org/Bereishit_Rabbah.16.5), una recopilación rabínica antigua, sobre Génesis 2:15 — el séptimo día, y luego las ofrendas.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 9 veces.
 
 ## Formes
 
@@ -62,3 +71,7 @@ Un salmo se asombra: «*¿Qué es el hijo* de **ʾādām**, *para que cuides de 
 ## Source
 
 120 · אָדָם
+G76 · Ἀδάμ
+
+Nature : mot
+Thème : famille

@@ -32,4 +32,4 @@ Im 4. Jahrhundert schreibt Eusebius, dass man die Stelle zeigt und dass Brüder 
 
 ## Source
 
-— · Βηθαβαρά
+G963 · Βηθανία

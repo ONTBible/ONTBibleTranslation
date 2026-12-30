@@ -16,7 +16,7 @@
 
 Hērōdēs ist **mèlèkh**, König, von [[Yehudah|Yəhūdāh]]. [[Rome|Rōmē]] beherrscht das Land, und er regiert mit dessen Zustimmung. Unter seiner Herrschaft wird [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in [[Beit-Leḥem|Béth Lèḥèm]] geboren.
 
-*Magoi*, Gelehrte, die die Sterne beobachten, kommen aus dem Osten nach [[Yerushalayim|Yəřūshālayim]]. Sie fragen: „*Wo ist der König der [[Yehudah|Yəhūdīm]], der eben geboren ist?*“ (*Matthäus* 2:2). Sie haben seinen Stern gesehen. Hērōdēs ist beunruhigt, und die ganze Stadt mit ihm.
+*Magoi*, Gelehrte, die die Sterne beobachten, kommen aus dem Osten nach [[Yerushalayim|Yəřūshālayim]]. Sie fragen: „*Wo ist der König der [[Ioudaioi|Yəhūdīm]], der eben geboren ist?*“ (*Matthäus* 2:2). Sie haben seinen Stern gesehen. Hērōdēs ist beunruhigt, und die ganze Stadt mit ihm.
 
 Er versammelt die Oberhäupter der **kohănīm** und die Schreiber. Wo soll der Gesalbte geboren werden? In [[Beit-Leḥem|Béth Lèḥèm]], antworten sie, denn ein **nāvīʾ** hat es geschrieben.
 
@@ -57,6 +57,6 @@ Zwei weitere Personen tragen ihn.
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2264 · Ἡρῴδης
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἡρώδης.

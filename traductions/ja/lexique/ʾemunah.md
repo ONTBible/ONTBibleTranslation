@@ -65,3 +65,6 @@
 ## Source
 
 530 · אֱמוּנָה
+
+Nature : mot
+Thème : pensée et désir

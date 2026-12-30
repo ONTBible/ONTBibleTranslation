@@ -6,7 +6,7 @@
 
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *u*: como en «luna».
-- *s*: siempre la de «sol», y se oye al final de la palabra.
+- *s*: siempre la de «sol».
 
 ## El **Shém**
 
@@ -30,6 +30,6 @@ Su **ʾīsh**: [[Felix|Fēlix]].
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G1409 · Δρούσιλλα
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Δρούσιλλα.

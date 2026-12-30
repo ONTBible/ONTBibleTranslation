@@ -37,6 +37,12 @@ Im Morgengrauen muss man fliehen. ==Und er zögert.== Da nehmen die **malʾākh�
 
 Er endet in einer Höhle, mit seinen Töchtern. Sie glauben, dass kein Mann mehr auf der Erde ist, machen ihn betrunken und bekommen von ihm zwei Söhne: [[Moʾav|Mōʾāv]] und [[Ben-ʿAmmi|Bèn-ʿAmmī]] (*Genesis* 19:30-38). Zwei Völker werden daraus hervorgehen. Und **YHWH** wird [[Yisraʾel|Yisřāʾél]] verbieten, ihr Land anzurühren, denn er hat es „*den Söhnen von Lōt*“ gegeben (*Deuteronomium* 2:9 und 2:19).
 
+## Auf Griechisch
+
+*LOT* — eine einzige Silbe.
+
+Das Neue Testament nennt ihn (*Lōt* / Λώτ). Das Griechische hat für jeden Laut von (*Lōt* / לוֹט) einen Buchstaben, und es hängt am Ende nichts an. Der Name ändert sich also nie, auch nicht in „*die Frau von Lōt*“ (*Lukas* 17:32). Aber das Verb *lūt*, „einhüllen“, hört man darin nicht mehr.
+
 ## Siehe auch
 
 Das Haus: [[Hāřān]], der Vater, [[ʾAvřāhām]], der Onkel, [[Milkāh]] und [[Yiskāh]], die Schwestern, [[Moʾav|Mōʾāv]], der Sohn.
@@ -49,7 +55,9 @@ Die Orte: [[Sedom|Sədom]], wo er sich niederlässt, [[Tsoʿař]], wohin er flie
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter den Stichwörtern לוט und לוֹט: einhüllen, der Schleier, der Mann.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, S. 236: ein dunkler Name; S. 307: das Tor, Ort der Begegnung und der Geschäfte.
 - [„Lot“, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lot): die Erzählung Schritt für Schritt und die „Söhne von Lōt“, [[Moʾav|Mōʾāv]] und ʿAmmōn.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 4-mal.
 
 ## Source
 
 3876 · לוֹט
+G3091 · Λώτ

@@ -37,6 +37,14 @@ Relatos más tardíos le dieron un papel. En la Vida de Adán y Eva, que la ONT 
 
 Josefo cuenta otra cosa. Los hijos de Shéth habrían grabado su saber en dos columnas, una de ladrillo y otra de piedra, para que ni el agua ni el fuego lo borraran.
 
+## En griego
+
+*SETH* — una sola sílaba.
+
+*Lucas* escribe (*Sēth* / Σήθ). El griego no tiene el sonido *sh*: puso una *s*. La *th* del final se quedó, y el nombre no recibe terminación.
+
+En hebreo, deja oír el verbo «poner», y así lo explica su madre. En griego, ese juego de sonidos ya no se oye.
+
 ## Ver también
 
 Su casa: [[Ḥawwāh]], su madre; [[Qayin]] y [[Hèvèl]], sus hermanos; [[ʾĔnōsh]], su hijo.
@@ -48,7 +56,9 @@ Su casa: [[Ḥawwāh]], su madre; [[Qayin]] y [[Hèvèl]], sus hermanos; [[ʾĔn
 - [*Encyclopaedia Judaica*, «Seth»](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/seth), que distingue las dos tradiciones, la del capítulo 4 y la del capítulo 5.
 - [*La Vida de Adán y Eva*, versión griega](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html), capítulos 9 a 14.
 - [Josefo, *Antigüedades judías* 1, 70](https://lexundria.com/j_aj/1.70/wst), para las dos columnas.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí una vez.
 
 ## Source
 
 8352 · שֵׁת
+G4589 · Σήθ

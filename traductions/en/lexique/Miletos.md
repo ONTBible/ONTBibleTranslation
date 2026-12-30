@@ -34,4 +34,4 @@ The one who is left there sick: [[Trofimos|Trofimos]]. The one who says his fare
 
 ## Source
 
-— · Μίλητος
+G3399 · Μίλητος

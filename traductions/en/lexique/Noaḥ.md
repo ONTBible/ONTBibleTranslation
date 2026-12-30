@@ -51,6 +51,14 @@ He dies at nine hundred and fifty years old. From his three sons, [[Shem-fils-de
 
 *Ezekiel* 14:14 names him with two other men known for their **tsədāqāh**. And in *Isaiah* 54:9, **YHWH** recalls his oath: he swore that “*the waters of Noaḥ*” would never again pass over the **ʾèřèts**.
 
+## In Greek
+
+*NOH-ay* — the stress is on *NOH*.
+
+The New Testament calls him (*Nōe* / Νῶε). Greek does not have the sound *ḥ*: it has dropped out, and the name stops on a vowel, *e*, where the Hebrew sounds a small *a* before the *ḥ*.
+
+The name never changes its form: *Nōe* goes into the ark, and people say “the days of *Nōe*” in the same way. The “Noe” that the King James Version writes in the New Testament comes from there.
+
 ## See also
 
 His house: [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] his father, [[Shem-fils-de-Noaḥ|Shém]], [[Ḥām]] and [[Yafet|Yèfèth]] his sons.
@@ -65,7 +73,9 @@ Where the *tévāh* settles: [[ʾĂřāřāt]].
 - [*Bereshit Rabbah*, 25, 2](https://www.sefaria.org/Bereshit_Rabbah.25.2): “the explanation does not match the name”.
 - [The Septuagint, Greek text of the Brenton edition](https://ebible.org/grcbrent/GEN05.htm), *Genesis* 5:29.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 133 to 134, for the uncertain origin of the name and for the proposed link with the vineyard.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 8 times.
 
 ## Source
 
 5146 · נֹחַ
+G3575 · Νῶε

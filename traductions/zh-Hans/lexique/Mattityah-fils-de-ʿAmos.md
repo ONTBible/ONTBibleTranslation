@@ -18,6 +18,14 @@ Mattithyāh（玛特提思雅¯°）是 [[ʿAmos-fils-de-Naḥum|ʿĀmōs]]（�
 
 下一节里还有[[Mattityah-fils-de-Shimʿi|第二个 Mattithyāh（玛特提思雅¯°）]]。那是这一个的祖先。只有凭父亲的名字才能分清他们。
 
+## 在希腊文里
+
+*mat-ta-THI-as*——重音在 *THI*。
+
+*路加福音* 叫他（*Mattathias* / Ματταθίας）。希伯来文的 *-yāh* 成了 *-ias*，一个会随着句子变的词尾：名单里写的是 *Mattathiou*，“Mattathias 的”。第一个 *i* 成了 *a*。
+
+同一份名单里，[[Mattityah-fils-de-Shimʿi|Mattithyāh（玛特提思雅¯°），Shimʿī（席姆依¯）的儿子]]用的也是这个名字。
+
 ## 另见
 
 家人：父亲 [[ʿAmos-fils-de-Naḥum|ʿĀmōs]]（亚¯摩¯斯）。
@@ -43,5 +51,6 @@ Mattithyāh（玛特提思雅¯°）是 [[ʿAmos-fils-de-Naḥum|ʿĀmōs]]（�
 ## Source
 
 — · מַתִּתְיָה
+G3161 · Ματταθίας
 
-新约是希腊文的，只这样写这个名字：Ματταθίας。这里给出的希伯来文，是站在它背后的那个名字。
+这里给出的希伯来文，是它背后的那个名字。

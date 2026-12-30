@@ -39,6 +39,14 @@ Others will name a place or an altar after what **YHWH** has done for them: [[ʾ
 
 The story puts her back in the desert a few chapters later, with her son and an empty waterskin (Genesis 21). The water is gone. From the **shāmayim**, the **malʾākh** of **ʾĔlohīm** calls her again, and this time he says only her name: “*What is it, Hāgāř? Do not be afraid*” (21:17). The status is no longer in the call.
 
+## In Greek
+
+*hah-GAHR* — the stress is on *GAHR*.
+
+[[Shaʾul-de-Tarsos|Shāʾūl]] calls her (*Hagar* / Ἁγάρ), in *Galatians* 4:24-25. Greek has no letter for the *h* of (*Hāgāř* / הָגָר), but it can mark it at the start of a word: that is the small sign placed in front of the Ἁ. The name has no Greek ending.
+
+English “Hagar” has kept this breath. The French “Agar” has lost it.
+
 ## See also
 
 Her house: [[Sarai|Sāřay]], whose **shifḥāh** she is, [[ʾAvřāhām]], and [[Yishmaʿeʾl|Yishmāʿéʾl]] her son, whose **shém** says *ʾÉl hears*.
@@ -51,7 +59,9 @@ What her **shém** touches: **ʾÉl Řŏʾī**, whom she names, the **malʾākh*
 - [Robert Francis Harper, *The Code of Hammurabi, King of Babylon*](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, laws 144 to 146. It is law 146 that speaks of the servant who rose to the rank of her mistress.
 - Eliezer Ben-Yehuda, *Dictionnaire de la langue hébraïque ancienne et moderne*, under *hgr*. He compares the Arabic verb and holds the link with the name to be probable.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under *Hāgāř*. The lexicon gives no meaning for this name.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 1904 · הָגָר
+G28 · Ἁγάρ

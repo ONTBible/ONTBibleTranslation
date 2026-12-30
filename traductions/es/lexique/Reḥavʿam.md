@@ -45,6 +45,14 @@ El quinto año, [[Shishaq|Shīshaq]], rey de [[Mitsrayim|Mitsřayim]], sube cont
 
 Reina diecisiete años. *2 Crónicas* lo juzga en una frase: hizo el **řaʿ**, «*porque no había afirmado su **lév** para buscar a **YHWH***» (*2 Crónicas* 12:14). Su nombre está también en la lista de los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 1:7).
 
+## En griego
+
+*ro-bo-AM* — el acento va en *AM*.
+
+*Mateo* escribe (*Roboam* / Ῥοβοάμ). El hebreo tiene dos sonidos de garganta que el griego no tiene, la *ḥ* y la *ʿ*: los dos han desaparecido. La *v* está escrita con la letra *b*, y las vocales del comienzo se han vuelto *o*.
+
+El final *-am* sigue ahí, pero en griego ya no dice «el pueblo», *ʿam*. Nuestro «Roboam» viene de ahí.
+
 ## Ver también
 
 Sus padres: [[Shelomoh|Shəlomoh]], su padre, y [[Naʿamah-mere-de-Reḥavʿam|Naʿămāh]], su madre.
@@ -60,7 +68,9 @@ Sus hijos: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Re�
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí 50 veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada רְחַבְעָם.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 7346.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 7346 · רְחַבְעָם
+G4497 · Ῥοβοάμ

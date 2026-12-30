@@ -23,6 +23,12 @@ Arrestan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en un huerto. Lo atan y lo llevan 
 
 Más tarde, dos discípulos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] son arrestados a su vez. Ḥānān preside, con su familia. Les preguntan en nombre de quién han curado a un hombre (*Hechos de los Apóstoles* 4:6-7).
 
+## En griego
+
+*HAN-nas* — el acento va en *HAN*.
+
+El Nuevo Testamento lo llama (*Hannas* / Ἅννας). El griego no tiene la *ḥ* del hebreo: conserva solamente un soplo, *h*, al comienzo. Se encuentra también *Annas*, sin ese soplo. La *n* de en medio se duplica. La del final ya no está: el nombre termina en *-as*, y ese final se declina. *Juan* 18:13 escribe *Hannan*, *Juan* 18:24 *Hannas*.
+
 ## El mismo nombre
 
 Otras nueve personas lo llevan.
@@ -46,5 +52,6 @@ Otras nueve personas lo llevan.
 ## Source
 
 — · חָנָן
+G452 · Ἅννας
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἄννας. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

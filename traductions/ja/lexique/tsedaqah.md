@@ -53,3 +53,6 @@ tsədāqāh · tsədāqāh ū-mishpāt
 ## Source
 
 6666 · צְדָקָה
+
+Nature : mot
+Thème : justice et faute

@@ -58,3 +58,6 @@ Verschieden ist das Bild am Anfang. Aristoteles vergleicht den Ort mit einem Gef
 ## Source
 
 4725 · מָקוֹם
+
+Nature : mot
+Thème : maison et objets

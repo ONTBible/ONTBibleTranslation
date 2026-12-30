@@ -4,7 +4,7 @@
 
 *éss-LI* — betont wird *LI*.
 
-- *ss* (geschrieben *s*): immer scharf, wie in „Wasser“, und auch am Wortende zu hören.
+- *s*: immer stimmlos, wie in „Haus“.
 
 ## Der **Shém**
 
@@ -29,6 +29,6 @@ Der Sohn: [[Naḥum-fils-d-Esli|Naḥūm]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2069 · Ἑσλί
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Ἐσλί.

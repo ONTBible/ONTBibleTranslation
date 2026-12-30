@@ -56,3 +56,6 @@ Un día, dice **YHWH** en Oseas, cortaré para ellos una **bəřīth** «*con el
 ## Source
 
 7431 · רֶמֶשׂ
+
+Nature : mot
+Thème : bêtes et plantes

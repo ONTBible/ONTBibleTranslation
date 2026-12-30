@@ -10,13 +10,13 @@ In the plural: *goh-YEEM*.
 
 [[ʾAvřām]] is told to leave his land, and he is given a promise: “*I will make of you a great* **gōy**” (Genesis 12:2).
 
-If you already know the word *goy*, that sentence may stop you. In English, it means someone who is not Jewish, and dictionaries warn that it can be offensive. ==In the Bible the word is older and wider. The first **gōy** promised to [[ʾAvram|ʾAvřām]] is his own.==
+If you already know the word *goy*, that sentence may stop you. In English, it means someone who is not Jewish, and dictionaries warn that it is often offensive. ==In the Bible the word is older and wider. The first **gōy** promised to [[ʾAvram|ʾAvřām]] is his own.==
 
 English Bibles usually write “a great nation” here, so the reader never sees that this is the same word.
 
 ## A people, with its language and its soil
 
-A **gōy** (*gōy* / גּוֹי) is ==a people==: this one or that one, with its families, its language, its land. It needs no flag and no government. Scotland and Wales are called nations, and neither is a separate state. In that use, the word *nation* comes close.
+A **gōy** (*gōy* / גּוֹי) is ==a people==: this one or that one, with its families, its language, its land. It needs no flag and no government. When someone says “the Navajo Nation”, the word *nation* comes close.
 
 Chapter ten of Genesis goes through these peoples one by one: the sons of [[Yafet|Yèfèth]], those of [[Ḥām]], those of [[Shem-fils-de-Noaḥ|Shém]]. The same refrain keeps returning, “*by their families, by their languages, in their lands, in their* **gōyim**” (Genesis 10:20).
 
@@ -55,8 +55,7 @@ In the *Sefar Gibbaraya*, [[Gilgamesh]] stands among the **gibbarayaʾ** who are
 - ==Klein==, etymological dictionary of Hebrew, and ==Ben-Yehuda==, *Thesaurus*, under the same entry. The first accepts the link with *géw*, the body; the second doubts it.
 - [Mishnah, *Sota* 7:5](https://www.sefaria.org/Mishnah_Sotah.7.5), for the seventy languages. ==Jastrow==, in his dictionary of the Hebrew of the rabbis, gives **gōy** in the sense of “non-Jew”.
 - [CNRTL, etymology of *gentil*](https://www.cnrtl.fr/etymologie/gentils), for the history of the French word, drawn from the same Latin.
-- *Cambridge Dictionary*, under [*goy*](https://dictionary.cambridge.org/dictionary/english/goy): a person who is not Jewish, a term “which can be offensive”; and under [*nation*](https://dictionary.cambridge.org/dictionary/english/nation), for Scotland and Wales.
-- [*The American Heritage Dictionary of the English Language*](https://www.ahdictionary.com/word/search.html?q=goy), 5th edition, under *goy*: the English word comes from Hebrew through Yiddish.
+- [*The American Heritage Dictionary of the English Language*](https://www.ahdictionary.com/word/search.html?q=goy), 5th edition, under *goy*: a person who is not Jewish, “often offensive”; the English word comes from Hebrew through Yiddish.
 - [*The King James Version*](https://www.gutenberg.org/cache/epub/10/pg10.txt), 1611, complete text: “a great nation” in Genesis 12:2.
 
 ## Formes
@@ -66,3 +65,6 @@ goy · goyim · goyei · be-goyeihem · goy gadol · ʾiyyei ha-goyim · kol goy
 ## Source
 
 1471 a · גּוֹי
+
+Nature : mot
+Thème : royauté et guerre

@@ -27,6 +27,6 @@ Son: [[Bar-Timai|Bař-Tīmay]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5090 · Τιμαῖος
 
 This name comes to us only from the Greek of the New Testament: Τιμαῖος.

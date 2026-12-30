@@ -56,3 +56,6 @@ El mismo verbo sirve, pues, para el desvío y para su remedio. Y el que se desvi
 ## Source
 
 2398 · חָטָא
+
+Nature : verbe
+Thème : justice et faute

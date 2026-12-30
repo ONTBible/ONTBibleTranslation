@@ -37,6 +37,6 @@ Hērōdias（亥¯喽¯迪娅斯）原来是 [[Filippos-premier-mari-de-Herodias
 
 ## Source
 
-— · *（没有希伯来古本为证）*
+G2266 · Ἡρῳδιάς
 
 这个名字只见于新约的希腊文：Ἡρωδιάς。

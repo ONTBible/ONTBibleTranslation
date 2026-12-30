@@ -54,3 +54,6 @@ Tiene dos parientes por el sentido: la **təshūvāh**, que es una media vuelta,
 ## Source
 
 530 · אֱמוּנָה
+
+Nature : mot
+Thème : pensée et désir

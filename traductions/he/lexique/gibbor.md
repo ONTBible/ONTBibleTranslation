@@ -51,3 +51,6 @@
 ## Source
 
 1368 · גִּבּוֹר
+
+Nature : mot
+Thème : royauté et guerre

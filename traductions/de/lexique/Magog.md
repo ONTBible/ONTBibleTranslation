@@ -18,6 +18,14 @@ Der Name kehrt bei *Yəḥèzqéʾl* wieder, und alles ändert sich: „*wende d
 
 ==Lies die Liste nicht durch die Vision hindurch.== Wenn die Völkertafel Māgōg nennt, spricht sie noch nicht von Krieg. Sie stellt eine Familie vor.
 
+## Auf Griechisch
+
+*ma-GOG* — betont wird *GOG*.
+
+*Offenbarung* 20:8 schreibt (*Magōg* / Μαγώγ). Das Griechische hat für jeden Laut von (*Māgōg* / מָגוֹג) einen Buchstaben: Der Name geht hinüber, ohne etwas zu verlieren und ohne angehängte Endung.
+
+Der Vers stellt ihn neben [[Gog-du-pays-de-Magog|Gōg]], mit einem einfachen „und“. Bei *Yəḥèzqéʾl* war es das Land, aus dem Gōg kam.
+
 ## Siehe auch
 
 Das Haus: [[Yafet|Yèfèth]], der Vater; die Brüder [[Gomer|Gomèř]], [[Madai|Māday]], [[Yawan|Yāwān]], [[Tuval|Tūvāl]], [[Meshekh|Mèshèkh]] und [[Tiras|Tīřās]].
@@ -30,9 +38,11 @@ Mit ihm bei *Yəḥèzqéʾl*: [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Gomer
 - [Josephus, *Jüdische Altertümer*, I, 6](https://www.gutenberg.org/ebooks/2848), englische Übersetzung von William Whiston: Die, die Magog gegründet hat, nennen die Griechen Skythen.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/gog-and-magog), 2. Aufl., 2007, im Artikel „Gog and Magog“: die Verbindung mit Gyges, dem König von Lydien.
 - [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gog), 1911, Band 12, S. 190, im Artikel „Gog“: die anderen vorgeschlagenen Namen und die Vorsicht, die sie verlangen.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 4031 · מָגוֹג
+G3098 · Μαγώγ
 
 Man liest diesen Namen in *Genesis* 10:2.

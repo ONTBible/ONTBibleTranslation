@@ -44,6 +44,6 @@ Her city: [[Efesos]]. The man who makes his living from her: [[Demetrios-l-orfev
 
 ## Source
 
-— · Ἄρτεμις
+G735 · Ἄρτεμις
 
 This name comes to us only from the Greek.

@@ -33,6 +33,14 @@
 
 ずっと後になって、一人の**nāvīʾ**（ナーヴィーʾ）が、気落ちした人々に言います。「*あなたたちの父[[ʾAvřāhām]]（アヴラーハーㇺ）と、あなたたちを産んだSāřāh（サーラー）に目を向けよ*」（*イザヤ書* 51:2）。
 
+## ギリシア語で
+
+*SAR-ra* — *SAR*を強く発音します。
+
+ギリシア語は(*Sarra* / Σάρρα)と書きます。ヘブライ語では一つしか書かない*r*が、二つあります。終わりの*h*は、もともと聞こえない音で、もう書かれていません。
+
+*a*で終わるので、ギリシア語の名と同じように語尾が変わります。*Sarras*は「Sāřāh（サーラー）の」という意味です（*ローマ書* 4:19）。ヘブライ語では、この名は「姫」という意味です。ギリシア語からは、それはもう聞こえてきません。
+
 ## あわせて読む
 
 もとの姿：[[Sarai|Sāřay]]（サーラィ）。
@@ -45,7 +53,9 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שָׂרָהの項：「*姫*」。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft)、1910年、295ページ：*Sāřay*（サーラィ）と*Sāřāh*（サーラー）、そして女性の名につく古い語尾について。
 - [*Encyclopaedia Judaica*、「Sarah」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sarah)：この名について出されている意味と、正式な手続きをふんだ墓の購入について。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は4回出てきます。
 
 ## Source
 
 8283 · שָׂרָה
+G4564 · Σάρρα

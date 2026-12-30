@@ -45,3 +45,7 @@ No todos fallaron. El mismo libro de Henoc nombra a siete santos **malʾākhīm*
 ## Source
 
 5894 · עִירִין
+
+Langue : araméen
+Nature : mot
+Thème : Temple et offrande

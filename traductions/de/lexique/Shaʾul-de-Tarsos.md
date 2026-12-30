@@ -68,6 +68,18 @@ Er diktiert seine Briefe. Am Ende von *Römer* nennt sich der, der die Feder hä
 
 Die ONT ordnet unter seinem Namen zehn *ʾIggəřōth* ein, die vor dem *Ḥurban* geschrieben wurden, der Zerstörung des Tempels, von *Römer* bis *Philemon* — mit dem Hinweis, dass zwei von ihnen, *Epheser* und *Kolosser*, von denen kommen könnten, die ihm folgten. Die drei Briefe an [[Timoteos|Timotheos]] und an [[Titos|Titos]] ordnet sie nach dem *Ḥurban* ein, als Briefe, die eher in seiner Linie geschrieben wurden als von seiner Hand.
 
+## Auf Griechisch
+
+*PAU-loss* — betont wird *PAU*.
+
+*SSAU-loss* — betont wird *SSAU*.
+
+*ssa-UL* — betont wird *UL*.
+
+In (*Saoul* / Σαούλ) wie in (*Saulos* / Σαῦλος) ist das *sh* des Hebräischen zu einem *s* geworden. Die erste Form behält die beiden Silben des Namens, *sa-oul*. Die zweite verschmilzt sie zu einer einzigen und fügt *-os* an.
+
+(*Paulos* / Παῦλος) ist etwas anderes: Das ist nicht Shāʾūl, griechisch geschrieben, sondern sein zweiter Name. Von *Saulos* unterscheidet er sich nur durch den ersten Buchstaben.
+
 ## Siehe auch
 
 Derselbe **shém**, im selben Stamm: [[Shaʾul-fils-de-Qish|Shāʾūl]], der erste **mèlèkh** von [[Yisřāʾél]], aus [[Binyāmin]] wie er — der, den er in [[Antiokheia-de-Pisidia|Antiokheia]] nennt.
@@ -96,5 +108,8 @@ Vier weitere Personen tragen ihn.
 ## Source
 
 — · שָׁאוּל
+G3972 · Παῦλος
+G4569 · Σαῦλος
+G4549 · Σαούλ
 
 Der hebräische Name trägt die Nummer 7586, die von Shāʾūl, Sohn von Qīsh. Der Mann aus Tarsos steht in keinem hebräischen Vers; er ist uns nur aus dem Griechischen bekannt, Σαῦλος und Σαούλ.

@@ -43,6 +43,6 @@ In einem anderen Brief ist [[Shaʾul-de-Tarsos|Shāʾūl]] im Gefängnis und fas
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G5103 · Τίτος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Τίτος.

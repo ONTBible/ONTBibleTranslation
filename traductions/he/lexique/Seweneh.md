@@ -20,7 +20,7 @@
 
 ## יהודים על שפת האשד
 
-מול העיר יש אי, יֵב, שהיוונים קראו לו אלפנטינה. נמצאו בו פפירוסים. הם מראים ש[[Yehudah|יהודים]] חיו שם במאה החמישית לפני הספירה, ושהיה להם שם מקדש של **YHWH**. המקרא אינו מדבר על כך.
+מול העיר יש אי, יֵב, שהיוונים קראו לו אלפנטינה. נמצאו בו פפירוסים. הם מראים ש[[Ioudaioi|יהודים]] חיו שם במאה החמישית לפני הספירה, ושהיה להם שם מקדש של **YHWH**. המקרא אינו מדבר על כך.
 
 ## ראו גם
 
@@ -30,7 +30,7 @@
 
 - ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם מופיע בו פעמיים (*יחזקאל* 29:10; 30:6).
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך סְוֵנֵה: אסואן, בגבול הדרומי.
-- [הערך "Seveneh", *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html), 1939: אסואן, האשד הראשון, [[Yehudah|היהודים]] של יב והמקדש שלהם.
+- [הערך "Seveneh", *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html), 1939: אסואן, האשד הראשון, [[Ioudaioi|היהודים]] של יב והמקדש שלהם.
 - [ויקיפדיה באנגלית, "Aswan"](https://en.wikipedia.org/wiki/Aswan): העיר, הגבול הדרומי של [[Mitsrayim|מצרים]] העתיקה.
 
 ## Source

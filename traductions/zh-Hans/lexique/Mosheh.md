@@ -43,6 +43,14 @@
 
 “[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）*再没有兴起过像 Moshèh（摩榭°）那样的 **nāvīʾ**（纳¯维¯′），**YHWH** 面对面认识他*”（34:10）。
 
+## 在希腊文里
+
+*mo-ü-SÊS*——重音在 *SÊS*。
+
+新约叫他（*Mōusēs* / Μωϋσῆς）。希腊文没有 *sh* 这个音，就写了 *s*。*ō*（欧¯）后面还多出一个 *u*，希伯来文里并没有写。
+
+名字得了一个词尾 *-ēs*，会随着句子变：*Mōuseōs*，“Moshèh（摩榭°）的”；*Mōusei*，“给 Moshèh（摩榭°）”。这样一来，动词 *māshāh*，“从水里拉出来”，就听不出来了。
+
 ## 另见
 
 **nāvīʾ**（纳¯维¯′），他是这样的人。**kāvōd**（卡¯沃¯德），他求着要看的。**ʿānāw**（亚¯纳¯邬），人们这样说他。[[Sinai|Sīnay]]（西¯纳伊），他上去的那座山。[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂），他将代替他带领众人进去。
@@ -52,7 +60,9 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年，所有引用的经节都读过。他的名字在其中出现七百六十六次，动词 *māshāh* 只出现三次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מֹשֶׁה 条，关于埃及来源，他们说这很可能。
 - ==Ernest Klein==，*A Comprehensive Etymological Dictionary of the Hebrew Language*，1987 年，见 משׁה 条，关于“从水里拉出来”。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 80 次。
 
 ## Source
 
 4872 · מֹשֶׁה
+G3475 · Μωϋσῆς

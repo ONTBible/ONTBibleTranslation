@@ -18,6 +18,12 @@
 
 Five days later, Ḥănanyāh goes down to [[Kaisareia-au-bord-de-la-mer|Kaisareia]] with some elders and a lawyer, [[Tertullos]]. He comes to accuse [[Shaʾul-de-Tarsos|Shāʾūl]] before the governor (*Acts of the Apostles* 24:1).
 
+## In Greek
+
+*hah-nah-NEE-ahs* — the stress is on *NEE*.
+
+*Acts of the Apostles* calls him (*Hananias* / Ἁνανίας), in 23:2 and in 24:1. Greek does not have the *ḥ* of the Hebrew: it keeps only a breath, *h*, at the beginning. *Ananias* is also found, without this breath. The ending *-yāh* has become *-ias*, a Greek ending. *Yāh*, the short form of **YHWH**, can no longer be heard in it.
+
 ## The same name
 
 Fifteen other people bear it.
@@ -47,5 +53,6 @@ Fifteen other people bear it.
 ## Source
 
 — · חֲנַנְיָה
+G367 · Ἁνανίας
 
-The New Testament is in Greek and writes this name only this way: Ἀνανίας. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

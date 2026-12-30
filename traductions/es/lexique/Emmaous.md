@@ -39,6 +39,6 @@ Los dos caminantes: [[Kleopas|Kleopas]] y [[Le-compagnon-de-Kleopas|su compañer
 
 ## Source
 
-— · Ἐμμαοῦς
+G1695 · Ἐμμαοῦς
 
 Este nombre solo nos llega por el griego.

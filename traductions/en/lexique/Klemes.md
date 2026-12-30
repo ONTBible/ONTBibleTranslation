@@ -23,6 +23,6 @@ Klēmēs is the only one of these companions to be named. Of the others, [[Shaʾ
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G2815 · Κλήμης
 
 This name comes to us only from the Greek of the New Testament: Κλήμης.

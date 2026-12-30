@@ -55,3 +55,6 @@ El hebreo tiene otra palabra para «con»: *ʿim*. Muchas veces se pone una por 
 ## Source
 
 854 · אֵת
+
+Nature : mot
+Thème : petits mots

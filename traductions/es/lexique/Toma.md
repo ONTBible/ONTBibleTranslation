@@ -44,8 +44,11 @@ Tōmāʾ
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2381 · Θωμᾶς
+G1324 · Δίδυμος
 
-El nombre solo nos llega por el griego de las *Bəsōřōth*, Θωμᾶς, que transcribe una palabra aramea — y *Juan* la traduce enseguida al griego, Δίδυμος. ==No se le puede atribuir ningún número de Strong==, y la vocal exacta del arameo no se puede dar sin inventarla.
+Langue : araméen
+
+El nombre solo nos llega por el griego de las *Bəsōřōth*, Θωμᾶς, que transcribe una palabra aramea — y *Juan* la traduce enseguida al griego, Δίδυμος. ==No se le puede atribuir ningún número hebreo==, y la vocal exacta del arameo no se puede dar sin inventarla.
 
 Raíz: 8380 · *təʾōm*, el gemelo, que el texto hebreo trae cuatro veces: dos en el *Génesis* (25:24; 38:27), dos en el *Cantar de los Cantares*, para las crías gemelas de una gacela.

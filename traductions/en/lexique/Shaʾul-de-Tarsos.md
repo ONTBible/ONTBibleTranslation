@@ -68,6 +68,18 @@ He dictates his letters. At the end of *Romans*, the one holding the pen names h
 
 The ONT places under his name ten *ʾIggəřōth* written before the *Ḥurban*, the destruction of the Temple, from *Romans* to *Philemon* — while noting that two of them, *Ephesians* and *Colossians*, could come from those who followed him. It places after the *Ḥurban* the three letters to [[Timoteos|Timotheos]] and to [[Titos|Titos]], as written in his line rather than by his hand.
 
+## In Greek
+
+*PAHOO-lohs* — the stress is on *PAHOO*.
+
+*SAHOO-lohs* — the stress is on *SAHOO*.
+
+*sah-OOL* — the stress is on *OOL*.
+
+In (*Saoul* / Σαούλ) as in (*Saulos* / Σαῦλος), the Hebrew *sh* has become an *s*. The first form keeps the two syllables of the name, *sa-oul*. The second runs them together into one and adds *-os*.
+
+(*Paulos* / Παῦλος) is something else: it is not Shāʾūl written in Greek, it is his second name. It differs from *Saulos* only in the first letter.
+
 ## See also
 
 The same **shém**, in the same tribe: [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[Yisřāʾél]], from [[Binyāmin]] like him — the one he names at [[Antiokheia-de-Pisidia|Antiokheia]].
@@ -96,5 +108,8 @@ Four other people bear it.
 ## Source
 
 — · שָׁאוּל
+G3972 · Παῦλος
+G4569 · Σαῦλος
+G4549 · Σαούλ
 
 The Hebrew name has the number 7586, that of Shāʾūl, son of Qīsh. The man from Tarsos does not appear in any Hebrew verse; he comes to us only from the Greek, Σαῦλος and Σαούλ.

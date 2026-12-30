@@ -16,6 +16,12 @@ Dos libritos de la Biblia llevan los nombres de dos **nəvīʾīm**, hombres que
 
 Aquí los dos nombres van otra vez seguidos: ʿĀmōs, hijo de [[Naḥum-fils-d-Esli|Naḥūm]] (*Lucas* 3:25). Pero son otros hombres, un padre y un hijo, que vivieron mucho después de la vuelta de [[Bavel|Bāvèl]]. Su familia eligió quizá estos nombres pensando en los libros. El texto no dice nada de ello.
 
+## En griego
+
+*a-MOS* — el acento va en *MOS*.
+
+*Lucas* 3:25 es el único que lo nombra: (*Amōs* / Ἀμώς). Falta una sola cosa, la *ʿ* del comienzo, que el griego no sabe escribir. Sin ella ya no se ve el parecido con *ʿāmas*, «llevar una carga». La *s* del final es la del hebreo: no es una terminación añadida.
+
 ## Ver también
 
 Su casa: [[Naḥum-fils-d-Esli|Naḥūm]], su padre.
@@ -37,5 +43,6 @@ Otra persona lo lleva.
 ## Source
 
 — · עָמוֹס
+G301 · Ἀμώς
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἀμώς. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

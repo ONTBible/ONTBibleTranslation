@@ -12,11 +12,11 @@
 
 ## Die drittgrößte Stadt des Reiches
 
-Sie liegt an einem Fluss, dem Orontes, 24 Kilometer vom Meer entfernt. Zur Zeit von [[Shaʾul-de-Tarsos|Shāʾūl]] sind nur [[Rome|Rōmē]] und [[Alexandreia]] größer. Dort leben Syrer, Griechen, Römer und viele [[Yehudah|Yəhūdīm]]. Heute heißt sie Antakya und liegt in der Türkei.
+Sie liegt an einem Fluss, dem Orontes, 24 Kilometer vom Meer entfernt. Zur Zeit von [[Shaʾul-de-Tarsos|Shāʾūl]] sind nur [[Rome|Rōmē]] und [[Alexandreia]] größer. Dort leben Syrer, Griechen, Römer und viele [[Ioudaioi|Yəhūdīm]]. Heute heißt sie Antakya und liegt in der Türkei.
 
 ## Ein neues Wort
 
-Nach dem Tod von [[Stefanos]] fliehen Jünger aus [[Yerushalayim|Yəřūshālayim]] und kommen hierher. Zuerst reden sie nur mit den [[Yehudah|Yəhūdīm]]. Dann reden Männer aus [[Kupros]] und [[Kurene|Kurēnē]] auch mit Leuten, die Griechisch sprechen. Viele folgen ihnen (*Apostelgeschichte* 11:19-21).
+Nach dem Tod von [[Stefanos]] fliehen Jünger aus [[Yerushalayim|Yəřūshālayim]] und kommen hierher. Zuerst reden sie nur mit den [[Ioudaioi|Yəhūdīm]]. Dann reden Männer aus [[Kupros]] und [[Kurene|Kurēnē]] auch mit Leuten, die Griechisch sprechen. Viele folgen ihnen (*Apostelgeschichte* 11:19-21).
 
 [[Yerushalayim|Yəřūshālayim]] schickt [[Barnabas]], um nachzusehen, was da geschieht. [[Barnabas]] freut sich und holt [[Shaʾul-de-Tarsos|Shāʾūl]] aus [[Tarsos]]. Sie lehren ein Jahr lang. ==In Antiokheia nennt man die Jünger zum ersten Mal *khristianoi*== (*Apostelgeschichte* 11:26). Das Wort kommt von *khristos*, der Gesalbte: „die Leute des Gesalbten“. Daher kommt unser Wort „Christen“.
 
@@ -26,7 +26,7 @@ Im **qāhāl**, der Versammlung, tragen fünf Männer das Wort und lehren. Eines
 
 ## Ein Tisch, der in zwei Teile zerfällt
 
-In dieser Stadt essen [[Yehudah|Yəhūdīm]] und **gōyim**, die anderen Völker, zusammen. [[Kefaʾ|Kéfāʾ]] auch. Dann kommen Leute von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], und [[Kefaʾ|Kéfāʾ]] zieht sich vom Tisch zurück. [[Barnabas]] macht es ebenso. [[Shaʾul-de-Tarsos|Shāʾūl]] stellt sich [[Kefaʾ|Kéfāʾ]] offen entgegen, vor allen (*Galater* 2:11-14).
+In dieser Stadt essen [[Ioudaioi|Yəhūdīm]] und **gōyim**, die anderen Völker, zusammen. [[Kefaʾ|Kéfāʾ]] auch. Dann kommen Leute von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], und [[Kefaʾ|Kéfāʾ]] zieht sich vom Tisch zurück. [[Barnabas]] macht es ebenso. [[Shaʾul-de-Tarsos|Shāʾūl]] stellt sich [[Kefaʾ|Kéfāʾ]] offen entgegen, vor allen (*Galater* 2:11-14).
 
 ## Siehe auch
 
@@ -39,4 +39,4 @@ Die Leute des **qāhāl**: [[Barnabas]], [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shim
 
 ## Source
 
-— · Ἀντιόχεια
+G490 · Ἀντιόχεια

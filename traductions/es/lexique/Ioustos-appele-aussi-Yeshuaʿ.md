@@ -31,6 +31,7 @@ Otra persona lo lleva.
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2424 · Ἰησοῦς
+G2459 · Ἰοῦστος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἰοῦστος.

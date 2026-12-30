@@ -41,6 +41,14 @@ Then [[ʾElishaʿ|ʾĔlīshāʿ]] passes through. The place is good, the inhabit
 
 ==The first city that fell ends with a healed spring.==
 
+## In Greek
+
+*ee-ay-ree-KHOH* — the stress is on *KHOH*.
+
+The New Testament writes (*Ierikhō* / Ἰεριχώ). The *y* of *Yəřīḥō* has become an *i*. Greek does not have the sound *ḥ*: it has put its own *kh* in its place.
+
+The name has not been given an ending and never changes its form. Our “Jericho”, with its *ch*, keeps the trace of this *kh*.
+
 ## See also
 
 The [[Yařdén]], which you cross to reach it. [[ʿAi|ʿĀy]], the next city. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], who takes it. [[ʾÉliyyāhū]], who passes through it on the day of his departure.
@@ -51,7 +59,9 @@ The [[Yařdén]], which you cross to reach it. [[ʿAi|ʿĀy]], the next city. [[
 - [“Jericho”, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jericho), 1911, volume 15, for the two meanings proposed, “fragrant” and “city of the moon”.
 - [Flavius Josephus, *The Jewish War*](https://www.gutenberg.org/ebooks/2850), translated by William Whiston, book IV, chapter 8, paragraph 3, for the spring, the palm trees and the balsam.
 - [PBS NewsHour, “UNESCO adds ruins near ancient Jericho to list of World Heritage Sites”](https://www.pbs.org/newshour/world/unesco-adds-ruins-near-ancient-jericho-to-list-of-world-heritage-sites-in-palestine), 2023, for the age of Tell es-Sultan: remains from the ninth millennium BCE.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 7 times.
 
 ## Source
 
 3405 · יְרִיחוֹ
+G2410 · Ἰεριχώ

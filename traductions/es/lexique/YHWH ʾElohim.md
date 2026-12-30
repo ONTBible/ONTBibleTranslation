@@ -68,4 +68,6 @@ No se sabe con certeza. Unos proponen que se unieron dos relatos, uno que decía
 
 3068 + 430 · יְהוָה אֱלֹהִים
 
+Nature : mot
+
 Son dos palabras, y cada una tiene su número. *Génesis* 2 y 3 las dicen juntas.

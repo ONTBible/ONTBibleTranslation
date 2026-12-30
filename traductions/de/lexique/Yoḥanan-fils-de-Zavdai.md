@@ -37,6 +37,14 @@ Die Überlieferung hat schon am Ende des 2. Jahrhunderts all das unter dem Sohn 
 
 ==Die Frage bleibt offen.== Die ONT behält den Namen, unter dem diese Bücher zu uns gekommen sind — *Bə-řéʾshīth ha-Yōḥānān*, *ʾIggèřèth Yōḥānān*, *Maḥăzéh Yōḥānān*. Ein Name konnte in jenen Zeiten sagen, ==woher das Wort kommt==, ohne zu sagen, welche Hand es geschrieben hatte.
 
+## Auf Griechisch
+
+*i-o-AN-näss* — betont wird *AN*.
+
+Das Griechische nennt ihn (*Iōannēs* / Ἰωάννης). Das *ḥ* von (*Yōḥānān* / יוֹחָנָן) hat es nicht: Dieser Laut fällt weg. An die Stelle von *-ān* tritt am Ende *-ēs*, das dekliniert wird: Man liest *Iōannēn* dort, wo [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihn im Boot seines Vaters sieht (*Matthäus* 4:21). Von dort kommt unser „Johannes“.
+
+Auf Hebräisch ist der Name ein Satz, „**YHWH** hat sich zugeneigt“. Das Griechische behält davon nur den Klang.
+
 ## Siehe auch
 
 Derselbe **shém**, von anderen getragen: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, Sohn von Zəkhařyāh]], der untertaucht; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, Vater von Kéfāʾ]], den *Johannes* als Vater seines Gefährten nennt.
@@ -72,6 +80,7 @@ Zwölf weitere Personen tragen ihn.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
 Der hebräische Text führt diesen Namen unter 3110: Fünfzehn seiner zweiundzwanzig Stellen meinen Yōḥānān, Sohn von Qāřéaḥ, einen Truppenführer. Der Sohn von Zavday dagegen kommt in keinem hebräischen Vers vor. Er ist uns nur aus dem Griechischen bekannt, Ἰωάννης.
 

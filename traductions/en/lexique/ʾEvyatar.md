@@ -43,6 +43,12 @@ They listen to what is said in the palace. Their sons, [[ʾAḥimaʿats-fils-de-
 
 Finally, *Mark* 2:26 places the episode of the bread in the time of ʾÈvyāthāř, **kohén gādōl**, the first of the **kohănīm**. In *1 Samuel* 21, it is his father who gives the bread.
 
+## In Greek
+
+*ah-bee-ah-THAHR* — the stress is on *THAHR*.
+
+*Mark* 2:26 calls him (*Abiathar* / Ἀβιαθάρ). It is the only place in the New Testament where he appears. The name begins with *a*, and no longer with *è*. The *v* has become *b*. The *y* has become a vowel, *i*, followed by an *a*. The *r* at the end has stayed, with no Greek ending.
+
 ## See also
 
 House: [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], the father.
@@ -53,7 +59,9 @@ Children: [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]] and [[Yonatan-fil
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 30 times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אֶבְיָתָר.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 54 · אֶבְיָתָר
+G8 · Ἀβιαθάρ

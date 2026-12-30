@@ -24,6 +24,12 @@
 
 *Yōvəlīm* 对 [[Shekhem|Shəkhèm]]（舍淮姆）那一幕有不同的读法：正因为他们热心，Léwī（莱威¯）的后代才被选作 **kohén**（科亥恩；*禧年书* 30:18）。在这卷书里，Léwī（莱威¯）梦见自己被立为 **kohén**（科亥恩；*禧年书* 32:1），[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）临终时把自己和祖先的书卷交给他保管（*禧年书* 45:16）。库姆兰保存了一篇归在他名下的阿拉米文文本，ONT 把它列在 *Nistāřōth*（尼斯塔¯啰¯思）里：就是 *Tsawwāʾath Léwī*（察邬娃¯阿思·莱威¯）。
 
+## 在希腊文里
+
+*lêu-I*——重音在 *I*。
+
+希伯来书在 7:5 和 7:9 叫他（*Leui* / Λευί）。希伯来文的 *w* 在这里成了 *u*。名字没有加希腊文的词尾：说“*Léwī（莱威¯）的子孙*”也好，Léwī（莱威¯）自己做句子的主语也好，写法都一样。它和 *lāwāh*，“连在一起”的关系，已经听不出来了。
+
 ## 另见
 
 家人：母亲 [[Léʾāh]]（莱阿¯°），父亲 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）；[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩），和他一起去 [[Shekhem|Shəkhèm]]（舍淮姆）的人；兄弟 [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（叻乌¯韦恩）和 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）。
@@ -44,9 +50,11 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现 64 次，说支派的比说这个人的多。在 创世记 29:32-35，三个动词“她起名”都是阴性；说到 Léwī（莱威¯）的那一个是阳性。
 - [《禧年书》，R. H. Charles 译本](https://www.pseudepigrapha.com/jubilees/30.htm)，第 30 章；还有第 [32](https://www.pseudepigrapha.com/jubilees/32.htm) 章和第 [45](https://www.pseudepigrapha.com/jubilees/45.htm) 章。那里可以读到他的后代怎样被选中，他在 [[Bet-ʾEl|Béth-ʾÉl]]（贝思-埃勒）做的梦，以及书卷怎样交给他。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 לֵוִי 条。他们认为，这个名字的词根和意思仍有疑问：它和“连在一起”的联系，是经文自己给出的。另有人把它和 Léʾāh（莱阿¯°）的名字放在一起，或者和古代南阿拉伯语里一个指祭司的词放在一起。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 2 次。
 
 ## Source
 
 — · לֵוִי
+G3017 · Λευί
 
 词典把这个名字列在编号 3878 之下，那是 Léwī 支派的编号：希伯来文本用它说那个支派的时候，比说支派得名的那个人的时候多。

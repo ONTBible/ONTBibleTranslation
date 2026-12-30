@@ -26,6 +26,14 @@ Səřūg（瑟噜¯格）活到三十岁，生了儿子 [[Naḥor-fils-de-Serug|
 
 现在再读一读 *创世记* 5 的名单。几乎每写完一个人，都落下同一句话：“*他就死了*”。而在这一份里，从 [[Shem-fils-de-Noaḥ|Shém]]（谢姆）到 [[Naḥor-fils-de-Serug|Nāḥōř]]（纳¯豁¯尔），==这句话不见了==。要到这一章末尾，写到 [[Tèřaḥ]]（帖喇合）的时候，它才又回来（*创世记* 11:32）。文本没有说为什么。我们只是一步一步，朝着某个人走去。
 
+## 在希腊文里
+
+*sê-RUKH*——重音在 *RUKH*。
+
+*路加福音* 写作（*Seroukh* / Σερούχ）。末尾变了：希伯来文是 *g*，希腊文换成了 *kh*。其余的部分和希伯来文很接近，希腊文用 *ou*（梧）写出 *ū*。
+
+这个名字没有加词尾。在 *路加福音* 的名单里，它前后的那些古老名字，也都没有词尾。
+
 ## 另见
 
 他的家系：父亲 [[Reʿu|Řəʿū]]（叻伍¯），儿子 [[Naḥor-fils-de-Serug|Nāḥōř]]（纳¯豁¯尔），然后是 [[Tèřaḥ]]（帖喇合）和 [[ʾAvřām]]（阿弗喇¯姆）。
@@ -38,7 +46,9 @@ Səřūg（瑟噜¯格）活到三十岁，生了儿子 [[Naḥor-fils-de-Serug|
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 שׂרג 条：缠绕，葡萄枝，这个名字被理解为嫩枝。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)，1910 年，第 232 页：Sarug 城，在迦基米施和 [[Ḥāřān]]（海¯喇¯恩）之间；亚述的一份户口册里写作 *Sarugi*。
 - [“Haran”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haran)：*Sarugi* 在 [[Ḥāřān]]（海¯喇¯恩）以西大约五十公里；还把这一家人的名字和各地地名作了比较。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 8286 · שְׂרוּג
+G4562 · Σερούχ

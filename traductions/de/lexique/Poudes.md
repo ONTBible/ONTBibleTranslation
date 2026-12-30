@@ -24,6 +24,6 @@ Eine Zeile weiter endet der Brief. Man weiß also von Poudēs nur dies: Er kannt
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G4227 · Πούδης
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Πούδης.

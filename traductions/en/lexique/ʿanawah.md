@@ -60,3 +60,6 @@ The “if” is necessary. The same song is copied in the book of *Samuel*, and 
 ## Source
 
 6038 · עֲנָוָה
+
+Nature : mot
+Thème : taille et qualité

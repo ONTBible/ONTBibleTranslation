@@ -41,6 +41,6 @@ His name comes back one last time in the letter to Titos. He is on a journey wit
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G625 · Ἀπολλῶς
 
 This name comes to us only from the Greek of the New Testament: Ἀπολλῶς.

@@ -32,6 +32,14 @@ Mucho más tarde, [[Yirmeyahu|Yiřməyāhū]] escribe en un rollo toda la desgra
 
 Es el mismo nombre, Pəřāth, que en el jardín (*Génesis* 2:14). ==El río del comienzo es también aquel donde se ahoga una palabra de final.== [[Yirmeyahu|Yiřməyāhū]] no lo subraya. Pero conoce la primera página: en otro lugar, para decir un país en ruinas, retoma sus palabras, *thohū wā-vohū* (*Jeremías* 4:23).
 
+## En griego
+
+*eu-FRA-tes* — el acento va en *FRA*.
+
+El *Apocalipsis* llama al río (*Eufratēs* / Εὐφράτης). Se encuentran en él las consonantes del hebreo en el mismo orden: *p*, *ř*, *th* de un lado, *f*, *r*, *t* del otro.
+
+El griego tiene dos cosas que el hebreo no tiene: *eu-* delante, y el final *-ēs*, que se declina. Nuestro «Éufrates» viene de ahí.
+
 ## Ver también
 
 Su vecino: el [[Ḥiddèqèl]]. El otro límite: el río de [[Mitsřayim]]. La ciudad en sus orillas: [[Bāvèl]].
@@ -42,6 +50,7 @@ Lo que se corta ese día: la **Bəřīth**.
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008, leído para todos los versículos citados. El nombre aparece allí dieciocho veces, ocho de ellas en *Jeremías*.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada פְּרָת, para el nombre asirio *Purattu* y las otras maneras de nombrar el río.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Formes
 
@@ -50,3 +59,4 @@ Pəřāth
 ## Source
 
 6578 · פְּרָת
+G2166 · Εὐφράτης

@@ -30,6 +30,12 @@
 
 そして[[ʿAmmon|ʿAmmōn]]（ʿアㇺモーン）の王[[Ḥanun-fils-de-Naḥash|Ḥānūn]]（ʿハーヌーン）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）と仲たがいすると、銀千タラントをこの国と、[[Maʿakhah-royaume-arameen|Maʿăkhāh]]（マʿア˘ッハー）と、[[Tsovah|Tsōvāh]]（ツォーヴァー）に送り、戦車と騎兵を雇います（*歴代誌上* 19:6）。
 
+## ギリシア語で
+
+*me-so-po-ta-MI-a* — *MI*を強く発音します。
+
+ギリシア語は、この国に独自の名をつけています。(*Mesopotamia* / Μεσοποταμία)です。そこには*mesos*（メソㇲ′）、「真ん中」と、*potamos*（ポタモㇲ）、「川」が読みとれます。川と川の間の国です。ヘブライ語の(*ʾĂřam Nahăřayim* / אֲרַם נַהֲרַיִם)（ア˘ラㇺ・ナハ˘ライィㇺ）も川のことを言い、それを二つと言っています。けれどもヘブライ語はまず[[ʾAram|ʾĂřām]]（ア˘ラーㇺ）の名を挙げ、ギリシア語はその名を挙げません。
+
 ## あわせて読む
 
 民：[[ʾAram|ʾĂřām]]（ア˘ラーㇺ）。ここを永久に離れる女性：[[Rivqah|Řivqāh]]（リヴʿカー）。ここから呼び寄せられる人：[[Bilʿam|Bilʿām]]（ビㇽ゚ʿアーㇺ）。
@@ -39,7 +45,9 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は5回現れます。*創世記* 24:10、*申命記* 23:5、*士師記* 3:8、*詩編* 60:2（表題の中）、*歴代誌上* 19:6です。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֲרַם נַהֲרַיִםの項。ユーフラテス川とハブール川を候補に挙げています。
 - 地図帳と辞典を集めた[OpenBible.info](https://www.openbible.info/geo/ancient/a43f60f/mesopotamia)：この地方は北に置かれていて、二つの川が流れ着く湾からは遠く離れています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 763 · אֲרַם נַהֲרַיִם
+G3318 · Μεσοποταμία

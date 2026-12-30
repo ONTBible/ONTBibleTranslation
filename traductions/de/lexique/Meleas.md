@@ -29,6 +29,6 @@ Der Sohn: [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]].
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G3190 · Μελεά
 
 Dieser Name erreicht uns nur aus dem Griechischen des Neuen Testaments: Μελεᾶς.

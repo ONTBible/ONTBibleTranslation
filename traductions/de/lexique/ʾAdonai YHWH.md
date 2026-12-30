@@ -60,4 +60,6 @@ Mehr als zwei Drittel der Stellen stehen in einem einzigen Buch: 217-mal in *Eze
 
 136 + 3069 · אֲדֹנָי יְהוִה
 
+Nature : mot
+
 Es sind zwei Wörter, und jedes hat seine Nummer.

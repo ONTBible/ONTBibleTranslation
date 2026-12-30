@@ -40,6 +40,14 @@ Then one last text takes up the **shém** again. *Revelation* 16:16 gathers the 
 
 The first reading has the letters on its side: the Greek writes the name almost as *Zechariah* does, with its *n*. The second has the mountain on its side, and the *g* of the Greek can stand there for the ayin of *mōʿéd*, as it does in the name of [[ʿAzzah|ʿAzzāh]], Gaza. ==The text says that the name is Hebrew, and it does not explain it.==
 
+## In Greek
+
+*hahr-mah-gay-DOHN* — the stress is on *DOHN*.
+
+The name appears only once, in a compound word: (*Harmagedōn* / Ἁρμαγεδών). If we read *Hař Məgiddōn* in it, the Greek has joined the two words into one, and the double *d* has become single.
+
+The *n* at the end is not in the form *Məgiddō*, but *Zechariah* writes it too. Our “Armageddon” comes from there.
+
 ## See also
 
 Those who fight there: [[Devorah|Dəvōřāh]], [[Yoʾshiyyāhū]]. The one who builds it: [[Shelomoh|Shəlomoh]], with [[Ḥātsōř]].
@@ -59,3 +67,4 @@ Megiddon
 ## Source
 
 4023 · מְגִדּוֹ
+G717 · Ἁρμαγεδών

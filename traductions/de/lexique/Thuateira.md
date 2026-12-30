@@ -22,13 +22,13 @@ Eine Stadt im Landesinneren, in [[Asia]], der Provinz von [[Rome|Rōmē]] im Wes
 
 In der *Offenbarung* schreibt [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] an die Versammlung von Thuateira, was [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihm diktiert. Der Anfang ist ein Lob: „*Deine letzten Werke sind zahlreicher als die ersten*“ (2:19).
 
-Dann kommt der Vorwurf. Eine Frau lehrt dort. Der Text nennt sie [[ʾIzevel|ʾĪzèvèl]], nach einer Königin von einst. Sie führt die Knechte von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in die Irre: Sie treiben Unzucht und essen Fleisch, das den Götzen dargebracht wurde (2:20). In einer Stadt der Vereinigungen stellte sich diese Frage oft, denn deren Mahlzeiten hielt man zu Ehren der Götter.
+Dann kommt der Vorwurf. Eine Frau lehrt dort. Der Text nennt sie [[ʾIzevel-de-Thuateira|ʾĪzèvèl]], nach einer Königin von einst. Sie führt die Knechte von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in die Irre: Sie treiben Unzucht und essen Fleisch, das den Götzen dargebracht wurde (2:20). In einer Stadt der Vereinigungen stellte sich diese Frage oft, denn deren Mahlzeiten hielt man zu Ehren der Götter.
 
 Von denen, die dieser Frau nicht gefolgt sind, verlangt er nur eines: „*Was ihr habt, das haltet fest, bis ich komme*“ (2:25).
 
 ## Siehe auch
 
-Die Purpurhändlerin: [[Ludia|Ludia]]. Der Name, den die lehrende Frau bekommt: [[ʾIzevel|ʾĪzèvèl]].
+Die Purpurhändlerin: [[Ludia|Ludia]]. Der Name, den die lehrende Frau bekommt: [[ʾIzevel-de-Thuateira|ʾĪzèvèl]].
 
 ## Woher wir das wissen
 
@@ -38,6 +38,6 @@ Die Purpurhändlerin: [[Ludia|Ludia]]. Der Name, den die lehrende Frau bekommt: 
 
 ## Source
 
-— · Θυάτειρα
+G2363 · Θυάτειρα
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

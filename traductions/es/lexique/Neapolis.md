@@ -34,6 +34,7 @@ El puerto de donde sale: [[Troas|Trōas]]. La comerciante que encuentra en [[Fil
 
 ## Source
 
-— · Νεάπολις
+G3496 · Νέα
+G4172 · Πόλις
 
 Este nombre solo nos llega por el griego.

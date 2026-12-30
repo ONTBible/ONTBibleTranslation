@@ -30,6 +30,6 @@ We find him again in a letter. [[Shaʾul-de-Tarsos|Shāʾūl]] gives news of his
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G5161 · Τρόφιμος
 
 This name comes to us only from the Greek of the New Testament: Τρόφιμος.

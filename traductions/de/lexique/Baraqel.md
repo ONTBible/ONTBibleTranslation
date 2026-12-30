@@ -47,4 +47,6 @@ Was er ist: einer der **ʿīřīn**. Und die, die von ihnen geboren wurden: die 
 
 — · ברקאל
 
+Langue : araméen
+
 Der Name ist aramäisch. Man liest ihn auf den Fragmenten von Qumran, ohne Vokale (4Q203 und die Liste der Anführer im aramäischen Henochbuch). Er kommt in keinem Buch des hebräischen Textes vor: Er hat also keine Nummer.

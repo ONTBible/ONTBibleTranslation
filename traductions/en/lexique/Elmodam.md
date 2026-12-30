@@ -27,6 +27,6 @@ Son: [[Kosam|Kōsam]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G1678 · Ἐλμαδάμ
 
 This name comes to us only from the Greek of the New Testament: Ἐλμωδάμ.

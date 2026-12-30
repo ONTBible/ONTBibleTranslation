@@ -37,6 +37,14 @@ The *bəsōřāh* of [[Mattityahu|Mattithyāhū]] calls him *son of [[Berekhyah-
 
 The Talmud kept the memory of this blood (*Gittin* 57b). When the commander of the guards of [[Bavel|Bāvèl]] enters the house, he sees ==blood boiling on the ground==. In the end they admit it to him: “*there was among us a* **nāvīʾ** *who rebuked us; we rose up against him, and we killed him*”. So this story too holds him to be a **nāvīʾ**, and it shows what “to call to account” means: the blood does not rest.
 
+## In Greek
+
+*zah-khah-REE-ahs* — the stress is on *REE*.
+
+His Greek name is (*Zakharias* / Ζαχαρίας). The end of the Hebrew, *-yāh*, becomes *-ias*, which changes with the sentence. The two verses that name him have the same form, *Zakhariou*, because both speak of the blood “of Zəkhařyāh” (*Matthew* 23:35; *Luke* 11:51).
+
+In Hebrew, the name says that **YHWH** has remembered. In Greek, you can no longer hear it.
+
 ## See also
 
 The same **shém**, borne by others: [[Zekharyah-le-naviʾ|Zəkhařyāh, the nāvīʾ]], whose father *Matthew* gives him; [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, father of Yōḥānān]].
@@ -76,5 +84,6 @@ The king who has him stoned: [[Yōʾāsh]]. The first blood: [[Hèvèl]]. The on
 ## Source
 
 — · זְכַרְיָה
+G2197 · Ζαχαρίας
 
 The Hebrew text names him once (*2 Chronicles* 24:20). His name is that of the **nāvīʾ**, which dictionaries number 2148.

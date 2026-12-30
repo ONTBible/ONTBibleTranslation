@@ -15,7 +15,7 @@
 
 ## He was coming in from the fields
 
-Shimʿōn comes from [[Kurene|Kurēnē]], a city of Africa, west of [[Mitsrayim|Mitsřayim]]. [[Yehudah|Yəhūdīm]] lived there. That day, he arrives from the country and is passing along the road, in [[Yerushalayim|Yəřūshālayim]]. Soldiers are taking [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] away to crucify him.
+Shimʿōn comes from [[Kurene|Kurēnē]], a city of Africa, west of [[Mitsrayim|Mitsřayim]]. [[Ioudaioi|Yəhūdīm]] lived there. That day, he arrives from the country and is passing along the road, in [[Yerushalayim|Yəřūshālayim]]. Soldiers are taking [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] away to crucify him.
 
 They stop Shimʿōn and force him to carry the cross (*Mark* 15:21). He asked for nothing. The army of [[Rome|Rōmē]] could requisition a passerby for forced work. *Luke* adds that he walks “*behind [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*” (*Luke* 23:26).
 
@@ -24,6 +24,14 @@ They stop Shimʿōn and force him to carry the cross (*Mark* 15:21). He asked fo
 *Mark* adds a detail that the others do not have: Shimʿōn is “*the father of [[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]] and [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]]*”. He does not say who they are. So his first readers must have known them.
 
 In a letter sent to [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] greets a [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] (*Romans* 16:13). Is he the son of Shimʿōn? We cannot know, for the name was common.
+
+## In Greek
+
+*SEE-mohn* — the stress is on *SEE*.
+
+Three Gospels name him, and all of them write (*Simōn* / Σίμων). Greek does not have the *sh*: it uses an *s* instead. The *ʿ*, a tight sound deep in the throat, has disappeared without a trace.
+
+In these three verses, we even read *Simōna*: the *a* is a Greek ending, the one for the man who is seized and made to carry the load.
 
 ## See also
 
@@ -54,5 +62,6 @@ Eleven other people bear it.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-The New Testament is in Greek and writes this name only this way: Σίμων. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

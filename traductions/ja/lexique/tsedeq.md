@@ -54,3 +54,6 @@
 ## Source
 
 6664 · צֶדֶק
+
+Nature : mot
+Thème : justice et faute

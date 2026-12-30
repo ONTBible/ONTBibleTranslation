@@ -38,6 +38,14 @@ And much later, in the *Bəřīth Ḥădāshāh*, the assembly of the desert and
 
 A mountain, then a tent. As for the goal, it had been stated: “*I will dwell in the midst of the sons of [[Yisraʾel|Yisřāʾél]]*” (*Exodus* 29:45). ==The summit was not the end.==
 
+## In Greek
+
+*see-NAH* — the stress is on *NAH*.
+
+The New Testament writes (*Sina* / Σινᾶ). The *s* and the *n* of *Sīnay* have stayed. The *y* at the end has dropped out.
+
+The name has not been given a Greek ending. It keeps the same form in *Acts of the Apostles* (7:30 and 38) and in *Galatians* (4:24-25).
+
 ## See also
 
 [[Moshèh]], who goes up it. **qāhāl**, for what this day made of the people. **kāvōd**, for what weighs on the mountain. [[Séʿīř]], the other mountain from which **YHWH** is seen coming.
@@ -57,3 +65,4 @@ Sīnay
 ## Source
 
 5514 · סִינַי
+G4614 · Σινᾶ

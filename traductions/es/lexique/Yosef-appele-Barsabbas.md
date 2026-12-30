@@ -16,6 +16,16 @@ Falta un hombre entre los Doce, porque [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] el 
 
 Dos hombres sirven: Yōséf y [[Mattityah-choisi-par-le-sort|Mattithyāh]] (*Hechos de los Apóstoles* 1:23). Oran, y luego echan suertes. La suerte cae sobre el otro. Así que Yōséf lo había visto todo desde el principio. Ningún libro habla de él antes de ese día, ni después.
 
+## En griego
+
+*i-o-SEF* — el acento va en *SEF*.
+
+*bar-sab-BAS* — el acento va en *BAS*.
+
+*i-U-stos* — el acento va en *U*.
+
+Un solo versículo da sus tres nombres (*Hechos de los Apóstoles* 1:23), y el griego no los trata de la misma manera. (*Iōsēf* / Ἰωσήφ) se queda sin terminación. (*Barsabbas* / Βαρσαββᾶς) y (*Ioustos* / Ἰοῦστος) tienen una, y se declinan: de hecho, el versículo escribe *Barsabban*, con una *n*.
+
 ## El mismo nombre
 
 Otras nueve personas lo llevan.
@@ -39,5 +49,8 @@ Otras nueve personas lo llevan.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
+G923 · Βαρσαββᾶς
+G2459 · Ἰοῦστος
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰωσήφ. El hebreo que se da aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

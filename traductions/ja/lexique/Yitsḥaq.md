@@ -30,6 +30,14 @@
 
 そして[[ʾAvřāhām]]（アヴラーハーㇺ）が死ぬと、[[Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）といっしょに彼を[[Makhpelah|Makhpélāh]]（マッㇵペーラ゚ー）に葬ります（25:9）。その日、二人の兄弟はそろっています。
 
+## ギリシア語で
+
+*i-sa-AK* — *AK*を強く発音します。
+
+(*Yitsḥāq* / יִצְחָק)（イィツʿハーʿㇰ）を、ギリシア語は(*Isaak* / Ἰσαάκ)と書きます。ギリシア語には*ts*も*ḥ*もありません。*ts*はただの*s*になり、*ḥ*は落ちます。口のいちばん奥で出す*q*は*k*になり、終わりには何も加えられていません。
+
+ヘブライ語は「彼は笑う」と言います。*Isaak*からは、もう笑いが聞こえません。
+
 ## あわせて読む
 
 家：父[[ʾAvřāhām]]（アヴラーハーㇺ）、母[[Sāřāh]]（サーラー）、兄[[Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）。息子：[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）。
@@ -39,7 +47,9 @@
 - レニングラード写本の==ヘブライ語本文==で数えました。この名は、この形では108回現れます。ほかに4回、別の*s*を使って*Yisḥāq*と書かれています。*アモス書* 7:9がその例です。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יִצְחָקの項：「*彼は笑う*」。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft)、1910年、295ページ：この名が笑いによって三度説明されること。*創世記* 17、18章、21章。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は20回出てきます。
 
 ## Source
 
 3327 · יִצְחָק
+G2464 · Ἰσαάκ

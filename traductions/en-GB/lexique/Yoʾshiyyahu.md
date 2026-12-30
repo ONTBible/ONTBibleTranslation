@@ -52,6 +52,14 @@ The text then says a sentence about him that it says of no one else: ==he came b
 
 It is in his reign that [[Yirmeyahu|Yiřməyāhū]] begins, in his thirteenth year (*Jeremiah* 1:2), and [[Tsefanyah|Tsəfanyāh]] too (*Zephaniah* 1:1). And it is [[Yirmeyahu|Yiřməyāhū]] who tells his son [[Yehoyaqim|Yəhōyāqīm]] what the father had been: he did **mishpāt** and **tsədāqāh**, ==he judged the cause of the **ʿānī** and the poor — is that not the **daʿath** of me?== says **YHWH** (*Jeremiah* 22:15-16).
 
+## In Greek
+
+*ee-oh-SEE-ahs* — the stress is on *SEE*.
+
+*Matthew* calls him (*Iōsias* / Ἰωσίας). The Hebrew is (*Yoʾshiyyāhū* / יֹאשִׁיָּהוּ). Greek does not have the sound *sh*: it puts an *s*. And the whole end, *-yyāhū*, shrinks to *-ias*, which changes with the role of the name in the sentence (*Matthew* 1:10-11).
+
+But this end is a form of the name of **YHWH**. In Greek, it is no longer heard. The “Josias” that the King James Version writes in the New Testament comes from the Greek form.
+
 ## See also
 
 His line: [[Dāwid]], [[Ḥizqiyyāhū]] his great-grandfather, [[Yehoyaqim|Yəhōyāqīm]] and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] his sons.
@@ -65,7 +73,9 @@ His places: [[Bet-ʾEl|Béth-ʾÉl]], [[Tofet|Tofèth]], [[Megiddo|Məgiddō]].
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The man appears in it fifty-two times: eighteen in *Jeremiah*, seventeen in *2 Chronicles*, thirteen in *2 Kings*. Another Yoʾshiyyāh, back from exile, is named in *Zechariah* 6:10. *Matthew* 1:10-11 keeps the king in the line of [[Dāwid]].
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יֹאשִׁיָּהוּ. “**YHWH** *supports*”.
 - [The Babylonian chronicle of the fall of Nineveh](https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/), translated on the *Livius* website. In 609 BCE, a large army from Mitsřayim crosses the Euphrates to help the king of Assyria. This is Nəkhō's march towards the Pəřāth; the tablet does not speak of Yəhūdāh.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 2 times.
 
 ## Source
 
 2977 · יֹאשִׁיָּהוּ
+G2502 · Ἰωσίας

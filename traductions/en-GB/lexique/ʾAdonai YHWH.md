@@ -63,4 +63,6 @@ More than two thirds of the uses are in a single book: 217 times in *Ezekiel*. M
 
 136 + 3069 · אֲדֹנָי יְהוִה
 
+Nature : mot
+
 These are two words, and each has its number.

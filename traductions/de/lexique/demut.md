@@ -62,3 +62,6 @@ dəmūth
 ## Source
 
 1823 · דְּמוּת
+
+Nature : mot
+Thème : taille et qualité

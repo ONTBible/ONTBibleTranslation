@@ -28,6 +28,6 @@ Son: [[Sopatros|Sōpatros]].
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G4450 · Πύρρος
 
 This name comes to us only from the Greek of the New Testament: Πύρρος.

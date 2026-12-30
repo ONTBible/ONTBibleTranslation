@@ -10,7 +10,7 @@
 
 Uno de los diez ve que está curado. Vuelve sobre sus pasos gritando, esta vez para dar **kāvōd** a **ʾĔlohīm**, decir en voz alta lo que él pesa. Cae con el rostro en tierra a los pies de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y le da las gracias.
 
-El relato añade entonces un detalle guardado hasta ahí: «*y él era un samaritano*» (*Lucas* 17:16), un hombre de [[Shomron|Shoməřōn]]. Entre esa gente y los [[Yehudah|Yəhūdīm]] no hay trato (*Juan* 4:9).
+El relato añade entonces un detalle guardado hasta ahí: «*y él era un samaritano*» (*Lucas* 17:16), un hombre de [[Shomron|Shoməřōn]]. Entre esa gente y los [[Ioudaioi|Yəhūdīm]] no hay trato (*Juan* 4:9).
 
 ## ¿Dónde están los nueve?
 

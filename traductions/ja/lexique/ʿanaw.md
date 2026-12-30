@@ -63,3 +63,6 @@ ONTは、この絵を残します。身をかがめている人は、==自分の
 ## Source
 
 6035 · עָנָו
+
+Nature : mot
+Thème : taille et qualité

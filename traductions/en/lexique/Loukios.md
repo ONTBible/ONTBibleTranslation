@@ -26,6 +26,6 @@ In a letter, [[Shaʾul-de-Tarsos|Shāʾūl]] passes on the greeting of a Loukios
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3066 · Λούκιος
 
 This name comes to us only from the Greek of the New Testament: Λούκιος.

@@ -16,7 +16,7 @@
 
 [[Barnabas]] es de una familia de la isla (*Hechos de los Apóstoles* 4:36). ==El gran viaje empieza, pues, en su isla.==
 
-«*Anunciaban la palabra de **ʾĔlohīm** en las sinagogas de los* [[Yehudah|Yəhūdīm]]» (*Hechos de los Apóstoles* 13:5). El texto dice *las* sinagogas: había varias, y por lo tanto muchos [[Yehudah|Yəhūdīm]]. No cuenta nada más. Luego atraviesan toda la isla, hasta [[Pafos]].
+«*Anunciaban la palabra de **ʾĔlohīm** en las sinagogas de los* [[Ioudaioi|Yəhūdīm]]» (*Hechos de los Apóstoles* 13:5). El texto dice *las* sinagogas: había varias, y por lo tanto muchos [[Ioudaioi|Yəhūdīm]]. No cuenta nada más. Luego atraviesan toda la isla, hasta [[Pafos]].
 
 ## La ciudad
 
@@ -34,6 +34,6 @@ La isla: [[Kupros]]. El otro extremo de la isla: [[Pafos]]. Los viajeros: [[Barn
 
 ## Source
 
-— · Σαλαμίς
+G4529 · Σαλαμίς
 
 Este nombre solo nos llega por el griego.

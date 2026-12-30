@@ -49,6 +49,12 @@
 
 [[ʿEden|ʿÉdèn]]（蔼戴恩）和 [[gan|那座园子]]，通往那里的路由他们看守。**Malʾākh**（玛勒阿¯赫），另一类存在：他们之所以是他们，在于奉差遣，不在于看守。
 
+## 在希腊文里
+
+*khê-RUB*——重音在 *RUB*。
+
+这个词只出现一次，是复数：（*Kheroubin* / Χερουβίν），在 *希伯来书* 9:5。希腊文没有翻译，只是照抄（*kəřuvīm* / כְּרֻבִים）（柯噜维¯姆）的读音。*k* 变成 *kh*，*v* 变成 *b*。连希伯来文的复数词尾也留着，只是 *m* 换成了 *n*。单数就是 *Kheroub*。
+
 ## 我们从哪里知道
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个词在其中出现 91 次，31 次在 [[Yeḥezqeʾl|Yəḥèzqéʾl]]（耶鹤兹楷′勒）那里。
@@ -57,6 +63,7 @@
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 כְּרוּב 条，关于各处用法的分类。
 - 《重编国语辞典修订本》，萌典网络版：[“石狮子”](https://www.moedict.tw/%E7%9F%B3%E7%8D%85%E5%AD%90)，常放在宫殿、衙署、陵墓等建筑物前，引《红楼梦》第六回；[“镇墓兽”](https://www.moedict.tw/%E9%8E%AE%E5%A2%93%E7%8D%B8)，守卫墓门的怪兽，兽身人面、人身兽面，或由各种兽体组合而成。
 - [和合本（新标点本）](https://ebible.org/cmn-cu89s/GEN03.htm)，创世记 3:24：“基路伯”。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Formes
 
@@ -65,3 +72,7 @@ keruvim · kəřuvīm · kəřūv
 ## Source
 
 3742 · כְּרוּב
+G5502 · Χερούβ
+
+Nature : mot
+Thème : Temple et offrande

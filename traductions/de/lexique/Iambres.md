@@ -24,6 +24,6 @@ Dann bedecken kleine Insekten die Menschen und die Tiere, und die Zauberer könn
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2387 · Ἰαμβρῆς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἰαμβρῆς.

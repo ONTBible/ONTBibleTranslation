@@ -5,7 +5,7 @@
 *PREE-skeel-lah* — the stress is on *PREE*.
 
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
-- *s*: always as in “sun”, and it is heard at the end of the word.
+- *s*: always as in “sun”.
 
 ## The **Shém**
 
@@ -13,7 +13,7 @@
 
 ## She comes from Rōmē
 
-Priskilla is the **ʾishshāh** of [[Akulas]]. An order from the emperor drove all the [[Yehudah|Yəhūdīm]] out of [[Rome|Rōmē]], and the couple settled in [[Korinthos]]. [[Shaʾul-de-Tarsos|Shāʾūl]] stays and works with them: they make tents (*Acts of the Apostles* 18:2-3). Then they all leave together. The couple stops at [[Efesos]].
+Priskilla is the **ʾishshāh** of [[Akulas]]. An order from the emperor drove all the [[Ioudaioi|Yəhūdīm]] out of [[Rome|Rōmē]], and the couple settled in [[Korinthos]]. [[Shaʾul-de-Tarsos|Shāʾūl]] stays and works with them: they make tents (*Acts of the Apostles* 18:2-3). Then they all leave together. The couple stops at [[Efesos]].
 
 ## She teaches a learned man
 
@@ -38,6 +38,7 @@ The couple is named six times, always together. Four times out of six, Priskilla
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G4252 · Πρίσκιλλα
+G4251 · Πρίσκα
 
 This name comes to us only from the Greek of the New Testament: Πρίσκιλλα.

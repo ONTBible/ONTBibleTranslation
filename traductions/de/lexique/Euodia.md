@@ -21,6 +21,6 @@ Man weiß nicht, was sie von [[Suntukhe|Suntukhē]] trennte. Der Brief sollte in
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G2136 · Εὐοδία
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Εὐοδία.

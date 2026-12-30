@@ -40,6 +40,14 @@ The tomb is a cave closed by a stone. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks fo
 
 Six days before Pèsaḥ, a meal is given for [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in [[Beit-Anyah|Béth-ʿAnyāh]]. [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] is at the table. [[Miryam-de-Beit-Anyah|Miřyām]] pours a very costly perfume on the feet of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Of Māřthāʾ, *John* says two words: “*Māřthāʾ served*” (*John* 12:2).
 
+## In Greek
+
+*MAHR-thah* — the stress is on *MAHR*.
+
+The New Testament calls her (*Martha* / Μάρθα). The name passes over almost unchanged: the *th* in the middle stays, and the alef at the end, which is not heard, is not written.
+
+Greek has nothing to add. The name already ends in *-a*, and this ending can vary in the sentence: *Marthan*, *Marthas*.
+
 ## See also
 
 Brothers and sisters: [[Miryam-de-Beit-Anyah|Miřyām]] and [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]].
@@ -52,5 +60,8 @@ Brothers and sisters: [[Miryam-de-Beit-Anyah|Miřyām]] and [[ʾElʿazar-de-Beit
 ## Source
 
 — · מָרְתָא
+G3136 · Μάρθα
 
-The New Testament is in Greek and writes this name only this way: Μάρθα. The Hebrew given here is the name that stands behind it.
+Langue : araméen
+
+The Hebrew given here is the name that stands behind it.

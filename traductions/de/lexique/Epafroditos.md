@@ -34,6 +34,6 @@ Er wird gesund. [[Shaʾul-de-Tarsos|Shāʾūl]] schickt ihn früher als geplant 
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G1891 · Ἐπαφρόδιτος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Ἐπαφρόδιτος.

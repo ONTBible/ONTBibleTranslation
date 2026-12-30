@@ -32,6 +32,14 @@ Mitsřayim（ミツライィㇺ）へは、行くのではなく、==下る==の
 
 一つ前の章で、[[ʾAvřām]]（アヴラーㇺ）の子孫は自分たちのものでない国でよそ者になり、そこで四百年の間==かがまされる==と告げられています（創世記 15:13）。出エジプトの物語がMitsřayim（ミツライィㇺ）での苦役を語るときも、やはりこの動詞です（出エジプト記 1:11）。==Mitsřīth（ミツリーㇲ゚）にされたことが、Mitsřayim（ミツライィㇺ）によってされることになります。==
 
+## ギリシア語で
+
+*AI-güp-tos* — *AI*を強く発音します。
+
+新約聖書は、この名の音を写していません。ギリシア人がこの国を呼んでいた名を使います。(*Aiguptos* / Αἴγυπτος)です。*Mitsřayim*（ミツライィㇺ）と*Aiguptos*を並べてみれば分かります。一つの国の、二つの違う名なのです。
+
+日本語の「エジプト」も、もとをたどればギリシア語の名で、ヘブライ語の名ではありません。
+
 ## あわせて読む
 
 家：父[[Ḥām]]（ʿハーㇺ）、兄弟[[Koush|Kūsh]]（クーㇱ）と[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）。上流にある南の国：[[Patrusim|Pathřusīm]]（パㇲ゚ルスィーㇺ）。
@@ -41,7 +49,9 @@ Mitsřayim（ミツライィㇺ）へは、行くのではなく、==下る==の
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。引用したすべての節について。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מִצְרַיִםの項。アッシリアとアラビアの名と、終わりの部分の二つの説明を挙げています。二つで一組を表す形か、地名の終わりか、です。
 - [Salima Ikram, *Ancient Egypt*](https://assets.cambridge.org/97805218/59073/excerpt/9780521859073_excerpt.pdf)、Cambridge University Press、第1章、囲み記事「Egypt's Name」。*Kemet*と「二つの地」について。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は25回出てきます。
 
 ## Source
 
 4714 · מִצְרַיִם
+G125 · Αἴγυπτος

@@ -62,3 +62,6 @@ After that, the word becomes something you can say to **YHWH**. [[Ḥannah-mère
 ## Source
 
 6040 · עֳנִי
+
+Nature : mot
+Thème : taille et qualité

@@ -38,6 +38,12 @@
 
 町はその後、**nəvīʾīm**（ネ˘ヴィーイーㇺ）の書と*列王記*にまた現れます。[[ʾAssur|ʾAshshūř]]（アッシューㇽ）の王が、自分の父祖たちがこの町を滅ぼしたと誇ります（*列王記下* 19:12）。そしてこの町の商人たちは、[[Tsor|Tsoř]]（ツォㇽ）に品を売ります（*エゼキエル書* 27:23）。交差点は、ずっと働きつづけているのです。
 
+## ギリシア語で
+
+*khar-RAN* — *RAN*を強く発音します。
+
+*使徒言行録* 7:2と7:4は(*Kharran* / Χαρράν)と書いています。ギリシア語には*ḥ*がなく、ここではそれを*kh*で表しています。また、ヘブライ語には*r*が一つしか見えないところに、二つ書いています。アッカド語の*ḫarrānu*、「道」にも、*r*は二つあります。この名には、ギリシア語の語尾はつきませんでした。
+
 ## あわせて読む
 
 そこで足を止めた人たち：そこで死ぬ[[Tèřaḥ]]（テラʿㇵ）、そこからまた出発する[[ʾAvřām]]（アヴラーㇺ）、[[Sarai|Sāřay]]（サーラィ）、[[Lōt]]（ロ゚ーㇳ）。
@@ -51,7 +57,9 @@
 - [「Haran」、*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haran)：交差点、マリの時代からあるシンの神殿、ヘブライ語では違う書き方をする二つの名について。
 - [「Harran」、*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Harran)、第11版、1911年：道の合流点と、何人もの王が建て直した神殿について。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、238ページ：Ḥāřān（ʿハーラーン）とウル、シンの二つの大きな町。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 2771 a · חָרָן
+G5488 · Χαρράν

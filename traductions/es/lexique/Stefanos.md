@@ -37,6 +37,6 @@ Unos hombres piadosos entierran a Stefanos y lo lloran. Los discípulos, en camb
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4736 · Στέφανος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Στέφανος.

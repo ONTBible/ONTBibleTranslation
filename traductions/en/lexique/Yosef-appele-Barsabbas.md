@@ -16,6 +16,16 @@ One man is missing from the Twelve, for [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] th
 
 Two men are suitable: Yōséf and [[Mattityah-choisi-par-le-sort|Mattithyāh]] (*Acts of the Apostles* 1:23). They pray, then they cast lots. The lot falls on the other. So Yōséf had seen everything from the beginning. No book speaks of him before that day, or after.
 
+## In Greek
+
+*ee-oh-SEHF* — the stress is on *SEHF*.
+
+*bahr-sahb-BAHS* — the stress is on *BAHS*.
+
+*ee-OO-stohs* — the stress is on *OO*.
+
+A single verse gives his three names (*Acts of the Apostles* 1:23), and Greek does not treat them the same way. (*Iōsēf* / Ἰωσήφ) stays without an ending. (*Barsabbas* / Βαρσαββᾶς) and (*Ioustos* / Ἰοῦστος) have one, which changes with the role of the name: in fact the verse writes *Barsabban*, with an *n*.
+
 ## The same name
 
 Nine other people bear it.
@@ -39,5 +49,8 @@ Nine other people bear it.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
+G923 · Βαρσαββᾶς
+G2459 · Ἰοῦστος
 
-The New Testament is in Greek and writes this name only this way: Ἰωσήφ. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

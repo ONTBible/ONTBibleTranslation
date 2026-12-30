@@ -47,6 +47,14 @@ Tamarから双子が生まれます。先の子が道を押し破って出て来
 
 *Bəřīth Ḥădāshāh*（ベ˘リーㇲ゚・ʿハ˘ダーシャー）は、この人とこの姿を守っています。*マタイ福音書*の系図は彼を通り、Tamarの名も彼とともに挙げます（*マタイ福音書* 1:2-3）。そして*Maḥăzéh Yōḥānān*（マʿハ˘ゼー・ヨーʿハーナーン）は、獅子をもう一度取り上げます。幻を見る人に==Yəhūdāh（イェ˘フーダー）部族の獅子==が告げられます。彼が目を向けると、見えたのは、ほふられたような姿で立つ小羊です（*ヨハネの黙示録* 5:5-6）。
 
+## ギリシア語で
+
+*i-U-das* — *U*を強く発音します。
+
+*マタイ福音書*は彼を(*Ioudas* / Ἰούδας)と呼びます。ギリシア語は語の途中に*h*を書かないので、*Yəhū-*は縮まって*Iou-*になりました。*s*が名をしめくくり、文の中の働きによって形が変わります。*マタイ福音書* 1:2では*Ioudan*、*ルカ福音書* 3:33では*Iouda*です。
+
+母は、この名をつけることで**YHWH**に敬意をささげました。その敬意は、もう聞こえません。
+
 ## あわせて読む
 
 家：母[[Léʾāh]]（レ゚ーアー）、父[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）。兄弟は[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（レ˘ウーヴェーン）、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）、[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（イィッサーッハーㇽ）、そして彼が身を引き受けた[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）。売った場所：[[Dotan|Dothān]]（ドサ゚ーン）。
@@ -79,9 +87,11 @@ Tamarから双子が生まれます。先の子が道を押し破って出て来
 - [七十人訳、Brenton版のギリシア語本文](https://ebible.org/grcbrent/GEN49.htm)、*創世記* 49:10：*ta apokeimena autō*、「彼のために取っておかれたもの」。
 - [Onqelosのタルグム、*創世記* 49:10](https://www.sefaria.org/Onkelos_Genesis.49.10)：待ち望まれる王、「王権の持ち主」。そして[ラシ、同じ節について](https://www.sefaria.org/Rashi_on_Genesis.49.10)：同じ読み方と、それから*shay lō*、「彼への贈り物」。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יָדָהの項：投げる。それから「〜させる」の形で、敬意をささげる、認める。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
 ヘブライ語本文で、この名の番号は3063番です。そこでこの名が指すのは、名のもとになったこの人よりも、部族と地と王国のほうがはるかに多いのです。

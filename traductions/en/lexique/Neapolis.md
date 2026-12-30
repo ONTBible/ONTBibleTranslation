@@ -34,6 +34,7 @@ The port he leaves from: [[Troas|Trōas]]. The merchant woman he meets at [[Fili
 
 ## Source
 
-— · Νεάπολις
+G3496 · Νέα
+G4172 · Πόλις
 
 This name comes to us only from the Greek.

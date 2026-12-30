@@ -22,6 +22,14 @@
 
 後に、ここは一つの王国の頭になります。「[[ʾĂřām]]（ア˘ラーㇺ）*の頭はDammèsèq*（ダㇺメセʿㇰ）」（*イザヤ書* 7:8）。その王たちは[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）と戦い、それから取り決めを結びます。町の通りには、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の市場まで見られます（*列王記上* 20:34）。
 
+## ギリシア語で
+
+*da-ma-SKOS* — *SKOS*を強く発音します。
+
+新約聖書は、この町を(*Damaskos* / Δαμασκός)と呼びます。(*Dammèsèq* / דַּמֶּשֶׂק)（ダㇺメセʿㇰ）の*mm*は、*m*一つになります。*q*は*k*になって、*s*にくっつきます。終わりの*-os*はギリシア語の語尾です。
+
+町の人は(*Damaskēnos* / Δαμασκηνός)といいます。*第二コリント書* 11:32に出てきます。日本語の聖書の「ダマスコ」も、もとをたどればこのギリシア語の名です。
+
 ## あわせて読む
 
 この町と結びつけられる名：[[ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）。
@@ -33,6 +41,7 @@
 - レニングラード写本の==ヘブライ語本文==で数えました。この名は45回現れ、そのうち2回が*創世記*です。
 - [*Encyclopaedia Judaica*、「Damascus」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/damascus)：名の起こりがはっきりしないこと、オアシス、トトメス三世の一覧。
 - [UNESCO、「Ancienne ville de Damas」](https://web.archive.org/web/2022/https://whc.unesco.org/en/list/20/)：紀元前三千年紀に築かれた、中東でもっとも古い町の一つ。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は16回出てきます。
 
 ## Formes
 
@@ -41,3 +50,4 @@ Dammāsèq
 ## Source
 
 1834 · דַּמָּשֶׂק
+G1154 · Δαμασκός

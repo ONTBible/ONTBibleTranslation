@@ -30,6 +30,12 @@ Der aus der Linie von [[Qayin]] singt: „*Ich habe einen **ʾīsh** getötet f�
 
 Auch die Zahlen antworten einander. Der Erste verspricht sich eine Rache, die ==siebenmal== und ==siebenundsiebzigmal== zählt (*Genesis* 4:24). Der Zweite lebt ==siebenhundertsiebenundsiebzig Jahre== (*Genesis* 5:31). Der Text gibt die Zahlen und leitet nichts daraus ab.
 
+## Auf Griechisch
+
+*LA-méch* — betont wird *LA*.
+
+*Lukas* 3:36 nennt ihn (*Lamekh* / Λάμεχ). Das *kh* von (*Lèmèkh* / לֶמֶךְ) hat im Griechischen seinen eigenen Buchstaben, das χ, und es ist geblieben. Nur der erste Vokal hat sich geändert: Er ist zu *a* geworden. Der Name hat keine griechische Endung, und der Artikel davor, *tou*, sagt „von“.
+
 ## Siehe auch
 
 Derselbe **shém**, getragen von einem anderen: [[Lamekh-fils-de-Metoushael|Lèmèkh]] und sein Lied der Rache.
@@ -49,9 +55,11 @@ Eine weitere Person trägt ihn.
 - ==Der hebräische Text== des Codex von Leningrad, ungefähr aus dem Jahr 1008. *Genesis* 4:15-24 und 5:6-31 wurden darin nebeneinander gelesen.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort לֶמֶךְ. Sie sagen, dass die Bedeutung des Namens nur Vermutung ist.
 - ==Die Septuaginta== von *Genesis* 5:29, gelesen in der [englischen Übersetzung von Brenton](https://biblehub.com/sep/genesis/5.htm): „This one will cause us to cease from our works“.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 — · לֶמֶךְ
+G2984 · Λάμεχ
 
 Die Wörterbücher geben diesem Namen nur eine einzige Nummer, 3929, und zwei Männer tragen ihn in der *Genesis*. Keine der beiden Seiten gibt sie an, weil sie den einen ebenso bezeichnet wie den anderen.

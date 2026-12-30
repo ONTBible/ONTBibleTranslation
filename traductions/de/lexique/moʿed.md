@@ -59,3 +59,6 @@ Der Zugvogel ist pünktlich. Das Volk hat seine Stunde vergessen.
 ## Source
 
 4150 · מוֹעֵד
+
+Nature : mot
+Thème : temps et nombres

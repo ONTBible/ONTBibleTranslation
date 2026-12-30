@@ -16,6 +16,14 @@ When [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks in the synagogue of his town, the
 
 Another [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] is mentioned near the cross, as the son of another [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]. People have wondered whether he was the same man. The text does not say.
 
+## In Greek
+
+*ee-oh-SEHF* — the stress is on *SEHF*.
+
+*ee-oh-SEHS* — the stress is on *SEHS*.
+
+The two lists of his brothers do not write it the same way. *Mark* 6:3 has the short form, (*Iōsēs* / Ἰωσῆς), with a Greek ending; in that verse the ending changes to say “of Yōsé”, *Iōsētos*. *Matthew* 13:55 has the long form, (*Iōsēf* / Ἰωσήφ), with nothing added.
+
 ## See also
 
 House: [[Miryam-mère-de-Yeshuaʿ|Miřyām]], the mother.
@@ -37,5 +45,7 @@ One other person bears it.
 ## Source
 
 — · יוֹסֵי
+G2501 · Ἰωσήφ
+G2500 · Ἰωσῆς
 
-The New Testament is in Greek and writes this name only in this way: Ἰωσῆς. The Hebrew given here is the name that stands behind it.
+The Hebrew given here is the name that stands behind it.

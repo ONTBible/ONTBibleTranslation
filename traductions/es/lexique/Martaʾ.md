@@ -40,6 +40,14 @@ La tumba es una cueva cerrada por una piedra. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]
 
 Seis días antes de Pèsaḥ, se ofrece una comida para [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en [[Beit-Anyah|Béth-ʿAnyāh]]. [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] está a la mesa. [[Miryam-de-Beit-Anyah|Miřyām]] derrama un perfume muy caro sobre los pies de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. De Māřthāʾ, *Juan* dice dos palabras: «*Māřthāʾ servía*» (*Juan* 12:2).
 
+## En griego
+
+*MAR-tha* — el acento va en *MAR*.
+
+El Nuevo Testamento la llama (*Martha* / Μάρθα). El nombre pasa casi sin cambios: la *th* de en medio se queda, y la alef del final, que no se oye, no se escribe.
+
+El griego no tiene nada que añadir. El nombre ya termina en *-a*, y ese final puede variar en la frase: *Marthan*, *Marthas*.
+
 ## Ver también
 
 Sus hermanos y hermanas: [[Miryam-de-Beit-Anyah|Miřyām]] y [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]].
@@ -52,5 +60,8 @@ Sus hermanos y hermanas: [[Miryam-de-Beit-Anyah|Miřyām]] y [[ʾElʿazar-de-Bei
 ## Source
 
 — · מָרְתָא
+G3136 · Μάρθα
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Μάρθα. El hebreo que se da aquí es el nombre que está detrás.
+Langue : araméen
+
+El hebreo que se da aquí es el nombre que está detrás.

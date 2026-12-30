@@ -43,6 +43,14 @@ Ella ocupa en él un lugar grande. El **ʾĀdām** está muriendo. Ella parte co
 
 Y es ella quien ==cuenta== a los hijos lo que pasó en el jardín. Dice que en el instante en que comió, se vio despojada de la gloria con la que estaba vestida.
 
+## En griego
+
+*HEU-a* — el acento va en *HEU*.
+
+El Nuevo Testamento la llama (*Heua* / Εὕα). La *ḥ*, que el griego no tiene, se ha vuelto un soplo, *h*. La doble *w* se ha vuelto la vocal *u*, y la *h* del final no se escribe. El nombre se declina: *Heuan* en *2 Corintios* 11:3.
+
+Nuestra «Eva» viene de ahí. El griego conserva el sonido del nombre, y «vivo» ya no se oye en él.
+
 ## Ver también
 
 Sus hijos: [[Qayin]], [[Hèvèl]], [[Shet|Shéth]].
@@ -56,7 +64,9 @@ Lo que toca su historia: la **kāvōd** y el *tsèlèm*.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, páginas 85 a 87, para la forma antigua del nombre y la pista de la serpiente, que presenta como discutida.
 - [*Bereshit Rabbah*, 20, 11](https://www.sefaria.org/Bereshit_Rabbah.20.11), para el juego entre *Ḥawwāh* y *ḥiwyā*, «serpiente» en arameo.
 - [*La Vida de Adán y Eva*, versión griega](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html), capítulos 9 a 13 para el camino y la bestia, 15 a 30 para el relato de ella.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 2 veces.
 
 ## Source
 
 2332 · חַוָּה
+G2096 · Εὕα

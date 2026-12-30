@@ -53,3 +53,6 @@ One day, says **YHWH** in Hosea, I will cut a **bəřīth** for them “*with th
 ## Source
 
 7431 · רֶמֶשׂ
+
+Nature : mot
+Thème : bêtes et plantes

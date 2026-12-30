@@ -25,6 +25,6 @@ Its prince: [[Lusanias|Lusanias]]. The one who speaks in the desert that year: [
 
 ## Source
 
-— · Ἀβιληνή
+G9 · Ἀβιληνή
 
 This name comes to us only from the Greek.

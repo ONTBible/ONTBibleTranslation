@@ -44,6 +44,6 @@ Its neighbours on the lake: [[Kefar-Naḥum|Kəfař-Naḥūm]], [[Beit-Tsaida|B�
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G3093 · Μαγαδάν
 
 The town comes to us only from the Greek of the Bəsōřōth, through the nickname *Magdalēnē*. In *Matthew* 15:39, the SBL edition reads *Magadan*, and the Byzantine text *Magdala*. No Hebrew book names it. The word *migdāl* is indeed there, but ==it is a word, not this town==.

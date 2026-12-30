@@ -58,3 +58,6 @@ It can even mean “each one”. In the desert, the hangings of the great tent a
 ## Source
 
 802 · אִשָּׁה
+
+Nature : mot
+Thème : famille

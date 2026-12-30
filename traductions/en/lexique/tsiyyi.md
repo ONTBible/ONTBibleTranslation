@@ -72,4 +72,7 @@ tsiyyi · tsiyyim · le-tsiyyim
 
 6728 · צִיִּי
 
+Nature : mot
+Thème : bêtes et plantes
+
 The Hebrew text uses only the plural: *tsiyyīm* four times, *lə-tsiyyīm* twice. The singular צִיִּי is the form in the dictionary. No verse writes it. *Tsī*, the ship, is another word (6716).

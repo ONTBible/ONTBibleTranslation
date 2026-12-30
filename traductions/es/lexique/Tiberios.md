@@ -42,6 +42,7 @@ Pregunta otra vez si debe poner en la cruz al **mèlèkh** de ellos. Los primero
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2541 · Καῖσαρ
+G5086 · Τιβέριος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Τιβέριος.

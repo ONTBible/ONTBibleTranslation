@@ -24,6 +24,14 @@ Midyān（ミㇳ゙ヤーン）は、[[ʾAvraham|ʾAvřāhām]]（アヴラー�
 
 [[Gidʿon|Gidʿōn]]（ギㇳ゙ʿオーン）の時代、この同じ民は、畑に種がまかれるとすぐ、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）に攻めて来ます（*士師記* 6:3）。==一覧によれば、この人々はみな、[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）の息子の一人から出ているのです。==
 
+## ギリシア語で
+
+*ma-di-AM* — *AM*を強く発音します。
+
+*使徒言行録*では、この地は(*Madiam* / Μαδιάμ)といいます。子音の*m*と*d*は残っています。一つ目の*i*は*a*になり、終わりの*n*は*m*になりました。
+
+名にギリシア語の語尾はつきません。土地のことだと分かるのは、前に置かれた*gē*（ゲー′）、「地」という言葉によってです（*使徒言行録* 7:29）。
+
 ## あわせて読む
 
 両親：父[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）、母[[Qeturah|Qətūřāh]]（ʿケ˘トゥーラー）。
@@ -37,9 +45,11 @@ Midyān（ミㇳ゙ヤーン）は、[[ʾAvraham|ʾAvřāhām]]（アヴラー�
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は4回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מִדְיָןの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、4080番。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · מִדְיָן
+G3099 · Μαδιάμ
 
 4080番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。

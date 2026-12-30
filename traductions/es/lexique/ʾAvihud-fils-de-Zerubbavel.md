@@ -20,6 +20,12 @@
 
 Sin embargo, *Mateo* lo nombra justo después de él, en la lista que va de [[ʾAvraham|ʾAvřāhām]] a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «[[Zerubbavel|Zəřubbāvèl]] *engendró a ʾĂvīhūd*» (*Mateo* 1:13). Nada explica la diferencia. En estas listas, «engendrar» puede también saltarse una o varias generaciones. A partir de él, hasta el padre de [[Yosef-epoux-de-Miryam|Yōséf]], todos los nombres de la lista son de desconocidos.
 
+## En griego
+
+*a-bi-UD* — el acento va en *UD*.
+
+*Mateo* 1:13 lo nombra (*Abioud* / Ἀβιούδ). La *v* del hebreo se vuelve *b*. La *h* de en medio se cae, porque el griego no escribe ese soplo dentro de una palabra: la *i* y la *ou*, que suena «u», se tocan. El nombre no recibe terminación.
+
 ## Ver también
 
 Su casa: [[Zerubbavel|Zəřubbāvèl]], su padre.
@@ -43,5 +49,6 @@ Otra persona lo lleva.
 ## Source
 
 — · אֲבִיהוּד
+G10 · Ἀβιούδ
 
-El Nuevo Testamento está en griego y solo escribe este nombre así: Ἀβιούδ. El hebreo dado aquí es el nombre que está detrás.
+El hebreo que se da aquí es el nombre que está detrás.

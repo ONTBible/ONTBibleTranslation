@@ -43,3 +43,6 @@ Die alte Geste ist noch zu erkennen. Du kommst zu jemandem, der größer ist als
 ## Source
 
 4503 · מִנְחָה
+
+Nature : mot
+Thème : Temple et offrande

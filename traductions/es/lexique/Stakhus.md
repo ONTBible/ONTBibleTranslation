@@ -25,6 +25,6 @@ Es, pues, un amigo. ¿Dónde se conocieron, si [[Shaʾul-de-Tarsos|Shāʾūl]] t
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G4720 · Στάχυς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Στάχυς.

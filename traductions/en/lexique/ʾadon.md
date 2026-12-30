@@ -71,3 +71,6 @@ Three men are standing before [[ʾAvřāhām]]. He runs toward them and says א�
 ## Source
 
 113 · אָדוֹן
+
+Nature : mot
+Thème : royauté et guerre

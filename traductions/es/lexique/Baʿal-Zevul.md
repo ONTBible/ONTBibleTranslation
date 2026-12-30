@@ -42,6 +42,6 @@ El título solo: [[Baʿal]].
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G954 · Βεελζεβούλ
 
 El nombre solo nos llega por el griego de las *Bəsōřōth*, Βεελζεβούλ. El hebreo sí tiene *zəvul*, «morada», pero nunca el nombre compuesto: la forma hebrea es la lectura más seguida, no la única.

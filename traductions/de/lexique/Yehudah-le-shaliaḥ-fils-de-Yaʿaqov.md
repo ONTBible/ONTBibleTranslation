@@ -28,6 +28,16 @@ Auch *Matthäus* 10:3 und *Markus* 3:18 geben die Liste der Zwölf. Yəhūdāh v
 
 Nachdem [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fortgegangen ist, ist er mit den anderen im Obergemach, in [[Yerushalayim|Yəřūshālayim]] (*Apostelgeschichte* 1:13).
 
+## Auf Griechisch
+
+*i-U-dass* — betont wird *U*.
+
+*thad-DAI-oss* — betont wird *DAI*.
+
+*Lukas* und *Johannes* nennen ihn (*Ioudas* / Ἰούδας). Die beiden *h* von *Yəhūdāh* werden nicht mehr geschrieben, und ein *s* schließt den Namen ab.
+
+In den Listen von *Matthäus* und *Markus* steht an dieser Stelle (*Thaddaios* / Θαδδαῖος). Das ist keine andere Schreibweise von Yəhūdāh, sondern ein anderer Name.
+
 ## Siehe auch
 
 Das Haus: [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov]], der Vater.
@@ -57,5 +67,7 @@ Elf weitere Personen tragen ihn.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
+G2280 · Θαδδαῖος
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἰούδας. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

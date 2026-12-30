@@ -41,6 +41,14 @@
 
 “埃及人”让人想到护照。希伯来文这个词，说的只是==一个人从哪里来==。所以 ONT 写 Mitsřī（米茨哩¯）、[[Mitsrayim|Mitsřīth]]（米茨哩¯思）、[[Mitsrayim|Mitsřīm]]（米茨哩¯姆）。说到一件东西、一种语言或者一个头衔，就说“[[Mitsřayim]]（米茨喇易姆）的”。
 
+## 在希腊文里
+
+*ai-GÜP-ti-os*——重音在 *GÜP*。
+
+那里的居民叫（*Aiguptios* / Αἰγύπτιος）。这不是照希伯来词的声音写的：希腊文用的是自己给这片土地的名字，*Aiguptos*（Αἴγυπτος）。
+
+但是它做的事和希伯来文一样。一个在地名后面加 *-ī*，另一个在自己的地名后面换上 *-ios*（怡欧斯）。中文的“埃及人”，跟的是希腊文这一边。
+
 ## 另见
 
 这块地：[[Mitsřayim]]（米茨喇易姆）。第一个被这样称呼的女人：[[Hāgāř]]（哈¯加¯尔）。
@@ -52,6 +60,7 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。那里的居民在其中提到三十次：十九次是一个男人，四次是一个女人，七次是许多人。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מִצְרִי 和 מִצְרַיִם 两条：全部形式，以及关于词尾 *-ayim* 的讨论。
 - [Ernest Klein，*A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)，1987 年，见 מִצְרִי 一词：地名，以及表示来历的 *-ī*。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 5 次。
 
 ## Formes
 
@@ -60,3 +69,4 @@ Mitsri · Mitsrit · Mitsrim
 ## Source
 
 4713 · מִצְרִי
+G124 · Αἰγύπτιος

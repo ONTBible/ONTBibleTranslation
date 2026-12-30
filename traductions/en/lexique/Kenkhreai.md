@@ -37,6 +37,6 @@ The one who serves the assembly: [[Foibe|Foibē]]. Those who board the ship: [[P
 
 ## Source
 
-— · Κεγχρεαί
+G2747 · Κεγχρεαί
 
 This name comes to us only from the Greek.

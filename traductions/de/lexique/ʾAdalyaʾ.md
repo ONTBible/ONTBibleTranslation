@@ -14,7 +14,7 @@
 
 ʾĂdalyāʾ ist der fünfte der zehn Söhne von [[Haman|Hāmān]] (*Ester* 9:8). Er stirbt in [[Shushan|Shūshan]] mit seinen Brüdern.
 
-Gleich nach ihren Namen fügt der Text hinzu: „*Aber an die Beute legten sie nicht die Hand*“ (*Ester* 9:10). Dabei erlaubte das Gesetz des Königs den [[Yehudah|Yəhūdīm]], alles zu nehmen (*Ester* 8:11). Die Bemerkung kehrt in dem Kapitel dreimal wieder. Der Besitz der Familie von ʾĂdalyāʾ ist also dort geblieben.
+Gleich nach ihren Namen fügt der Text hinzu: „*Aber an die Beute legten sie nicht die Hand*“ (*Ester* 9:10). Dabei erlaubte das Gesetz des Königs den [[Ioudaioi|Yəhūdīm]], alles zu nehmen (*Ester* 8:11). Die Bemerkung kehrt in dem Kapitel dreimal wieder. Der Besitz der Familie von ʾĂdalyāʾ ist also dort geblieben.
 
 ## Siehe auch
 

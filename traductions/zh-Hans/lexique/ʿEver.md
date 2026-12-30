@@ -34,6 +34,14 @@
 
 也有人把 *ʿivřī* 和 *Ḫabiru* 放在一起，古代近东有二百五十多份文献提到后者。那是些离开了家乡的人，依附于一个主人，在好几个国家都能见到：说的是一种处境，不是一个民族。他们和希伯来人有没有关系，学者争论了一百多年，不能简单地说就是同一群人。
 
+## 在希腊文里
+
+*Ê-bêr*——重音在 *Ê*。
+
+*路加福音* 3:35 写作（*Eber* / Ἔβερ）。开头的 *ʿ* 在希腊文里没有字母可写：它掉了。*v* 变成 *b*，末尾什么也没加。
+
+在希伯来文里，这个名字也是一个日常用的词，“另一边”。希腊文留住了声音，这个意思却听不出来了。
+
 ## 另见
 
 他的家：父亲 [[Shelaḥ|Shèlaḥ]]（榭拉合），祖父 [[ʾAřpakhshad]]（阿尔帕赫沙德）；儿子 [[Peleg|Pèlèg]]（派列格）和 [[Yoqtān]]（约刻塔¯恩）。
@@ -54,9 +62,11 @@
 - [==希腊文七十士译本==，*创世记* 14](https://www.ellopos.net/elpenor/physis/septuagint-genesis/14.asp?pg=2)，第 13 节：Ἄβραμ τῷ περάτῃ。
 - [约瑟夫斯《犹太古史》，I, 6](https://www.gutenberg.org/ebooks/2848)，William Whiston 的英译本：犹太人最初被称为“希伯来人”，是从希伯（Héber）这个名字来的。
 - [“Ḫabiru”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/habiru)：Moshe Greenberg 介绍了这些人，词条接着概述了关于希伯来人的争论。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 — · עֵבֶר
+G1443 · Ἔβερ
 
 叫这个名字的不止一个人；编号 5677 是他们共用的。

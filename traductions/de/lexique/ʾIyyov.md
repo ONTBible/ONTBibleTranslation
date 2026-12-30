@@ -40,6 +40,14 @@ Alles, was er hat, wird ihm genommen: die Herden, die Knechte, die Söhne, dann 
 
 Die Septuaginta fügt am Ende des Buches eine Notiz an. Sie sagt, dass er zuerst [[Yovav|Iōbab]] hieß, dass er von [[ʿÉsāw]] abstammte und dass er König in [[ʾĔdōm]] war. Der hebräische Text hat sie nicht.
 
+## Auf Griechisch
+
+*i-OB* — betont wird *OB*.
+
+*Jakobus* 5:11 nennt ihn (*Iōb* / Ἰώβ). Der Name ist kürzer geworden: *iyy* ist nur noch ein *i*. Das *v* am Ende ist zu *b* geworden, und das Griechische hat danach nichts angehängt.
+
+Aus dieser Form kommt das französische „Job“; deutsche Bibeln schreiben „Hiob“ oder „Ijob“. In *Iōb* sieht man die vier Buchstaben nicht mehr, die das Hebräische mit *ʾōyév*, „der Feind“, teilt.
+
 ## Siehe auch
 
 Sein Land: [[ʿOuts|ʿŪts]].
@@ -54,7 +62,9 @@ Was sein Buch berührt: **ha-sātān**, die **yiřʾāh**, die **tsədāqāh**.
 - [*Encyclopaedia Judaica*, unter dem Stichwort „Job“](https://encyclopedia.com/philosophy-and-religion/bible/old-testament/job): die beiden Etymologien und die Tafeln, auf denen der Name steht.
 - ==Die Septuaginta==, die alte griechische Übersetzung: die Notiz, die auf [Ijob 42:17](https://ebible.org/grcbrent/JOB42.htm) folgt.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אִיּוֹב: Die Bedeutung des Namens wird dort unbekannt genannt.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort einmal.
 
 ## Source
 
 347 · אִיּוֹב
+G2492 · Ἰώβ

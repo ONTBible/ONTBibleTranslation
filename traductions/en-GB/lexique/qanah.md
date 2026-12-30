@@ -53,3 +53,6 @@ The ox has not read the scholars. ==It knows whose it is, and who feeds it.==
 ## Source
 
 7069 · קָנָה
+
+Nature : verbe
+Thème : métiers et commerce

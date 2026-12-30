@@ -34,6 +34,14 @@
 
 **mèlèkh**（メレ゚ッㇸ）は、ずっと後に死にます。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の子らのほうは、まだ奴隷のままで、叫んでいます（*出エジプト記* 2:23）。
 
+## ギリシア語で
+
+*fa-ra-O* — *O*を強く発音します。
+
+新約聖書は(*Faraō* / Φαραώ)と書きます。*p*は*f*になりました。ギリシア語に文字のない*ʿ*（ʿァ）は、*a*に場所をゆずりました。
+
+この語の形は、文の中でも変わりません。「*Faraō*の娘」と書くときも、終わりはそのままです（*使徒言行録* 7:21）。ここでも、王の本当の名は記されていません。
+
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
@@ -53,9 +61,11 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、פַּרְעֹהの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、6547番。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は2回出てきます。
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 この名を持つ人は何人もいます。6547番は、その全員に共通の番号です。

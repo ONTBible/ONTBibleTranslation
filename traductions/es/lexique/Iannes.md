@@ -23,6 +23,6 @@ El bastón de [[ʾAharon|ʾAhăřon]], hermano de [[Mosheh|Moshèh]], se convier
 
 ## Source
 
-— · *(ningún testigo hebreo)*
+G2389 · Ἰάννης
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἰαννῆς.

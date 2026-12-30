@@ -21,6 +21,16 @@ In the **qāhāl** of [[Antiokheia-de-Syrie|Antiokheia]] (Antioch), there are **
 
 While they are carrying out the service and fasting, the **Řūaḥ ha-Qodèsh** says: “*set apart for me [[Barnabas]] and [[Shaʾul-de-Tarsos|Shāʾūl]] for the work to which I have called them*” (13:2). Then, after they have fasted and prayed, hands are laid on them, and they are let go (13:3). The text does not say who lays hands on them: those it has just named, or the whole **qāhāl**. This verse is the only one that names Shimʿōn Niger. But it is from his assembly that [[Barnabas]] and [[Shaʾul-de-Tarsos|Shāʾūl]] set out on the roads.
 
+## In Greek
+
+*sü-may-OHN* — the stress is on *OHN*.
+
+*NEE-gayr* — the stress is on *NEE*.
+
+In (*Sumeōn* / Συμεών), the Hebrew *sh* has become an *s*. The *ʿ*, which Greek does not have, has disappeared. At that spot, we read an *e*: the name has three syllables, *su-me-ōn*, where the Hebrew has two, *shim-ʿōn*. It takes no ending.
+
+The nickname, (*Niger* / Νίγερ), has nothing Hebrew about it: it is a Latin word written in Greek letters, with nothing changed.
+
 ## See also
 
 The same **shém**, borne by others: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, son of Yaʿăqov]], the first; [[Kéfāʾ]]; [[Shimʿon-le-magicien|Shimʿōn, the magician]]; [[Shimʿon-le-tsaddiq|Shimʿōn, the tsaddīq]].
@@ -54,5 +64,7 @@ Eleven other people bear it.
 ## Source
 
 — · שִׁמְעוֹן
+G4826 · Συμεών
+G3526 · Νίγερ
 
 This man appears in no Hebrew verse; he comes to us only from the Greek, Συμεών. The name has the number 8095, which goes to the son of Yaʿăqov and to his tribe.

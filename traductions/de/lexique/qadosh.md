@@ -55,3 +55,6 @@ Ein Kapitel weiter erklärt der Text sich selbst: „*Ich habe euch von den Völ
 ## Source
 
 6918 · קָדוֹשׁ
+
+Nature : mot
+Thème : Temple et offrande

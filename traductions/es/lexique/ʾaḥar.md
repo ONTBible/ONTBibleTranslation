@@ -64,3 +64,6 @@ Cuatro veces, el *Génesis* pone fecha a algo con estas palabras: *ʾaḥař ha-
 ## Source
 
 310 a · אַחַר
+
+Nature : mot
+Thème : petits mots

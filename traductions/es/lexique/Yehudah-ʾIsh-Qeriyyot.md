@@ -59,6 +59,18 @@ Los *Gəvūřōth ha-Nəvīʾīm* cuentan otro. Es él quien adquiere un campo c
 
 Los dos relatos no dicen lo mismo, y la ONT no los pone de acuerdo. Coinciden en el campo y en su nombre. Y Hechos de los Apóstoles 1:25 dice solamente que dejó ese servicio ==para ir a su propio lugar== — sin decir cuál.
 
+## En griego
+
+*i-U-das* — el acento va en *U*.
+
+*i-ska-ri-O-tes* — el acento va en *O*.
+
+*i-ska-ri-OTH* — el acento va en *OTH*.
+
+En (*Ioudas* / Ἰούδας), las dos *h* de *Yəhūdāh* ya no se escriben, y una *s* termina el nombre.
+
+Su apodo tiene dos formas. (*Iskariōth* / Ἰσκαριώθ), en *Marcos*, conserva la *th* final de *Qəřiyyōth*. (*Iskariōtēs* / Ἰσκαριώτης), en *Mateo* y *Juan*, tiene una terminación griega. *Lucas* usa las dos. Si se lee en él *ʾīsh Qəřiyyōth*, la *sh* se ha vuelto *s*, y la *q* se ha vuelto *k*.
+
 ## Ver también
 
 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, hijo de Yaʿăqov]], el hijo de [[Leʾah|Léʾāh]] cuyo **shém** lleva; [[Yehudah|Yəhūdāh]], la tribu y el país; [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh, hermano de Yéshūaʿ]], que no hay que confundir con él.
@@ -92,5 +104,8 @@ Otras once personas lo llevan.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
+G2469 · Ἰσκαριώτης
+G2469 · Ἰσκαριώθ
 
 En un versículo hebreo, יְהוּדָה designa al hijo de Yaʿăqov, a su tribu o a su país, o a otro hombre. Este solo nos llega por el griego, Ἰούδας.

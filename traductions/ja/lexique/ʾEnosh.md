@@ -35,6 +35,14 @@ ONTは、ヘブライ語と同じように、この文を開いたままにし�
 
 ごくわずかです。九十歳で彼は[[Qénān]]（ʿケーナーン）をもうけ、それから息子たちと娘たちをもうけます。九百五年生きます（*創世記* 5:9-11）。
 
+## ギリシア語で
+
+*e-NOS* — *NOS*を強く発音します。
+
+*ルカ福音書* 3:38は(*Enōs* / Ἐνώς)と書いています。ギリシア語には*sh*の音がないので、*s*を置きます。母音はもとに近いままで、終わりには何も足されていません。
+
+ヘブライ語では、この名はふつうの語でもあります。「人間」です。ギリシア語では、一覧の中の一つの名でしかありません。
+
 ## あわせて読む
 
 家：父[[Shet|Shéth]]（シェーㇲ゚）、息子[[Qénān]]（ʿケーナーン）。
@@ -48,7 +56,9 @@ ONTは、ヘブライ語と同じように、この文を開いたままにし�
 - [七十人訳、Brenton版のギリシア語本文](https://ebible.org/grcbrent/GEN04.htm)、*創世記* 4:26。
 - [『*ヨベル書*』、R. H. Charles訳](https://www.pseudepigrapha.com/jubilees/4.htm)、4章12節。
 - この節のもう一つの読み方については、[*Bereshit Rabbah*, 23, 6](https://www.sefaria.org/Bereshit_Rabbah.23.6)。また[John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、126-127ページは、それを文法に反すると見ています。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 583 · אֱנוֹשׁ
+G1800 · Ἐνώς

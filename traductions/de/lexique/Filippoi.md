@@ -18,7 +18,7 @@ Im Jahr 42 vor unserer Zeitrechnung kämpfen zwei römische Heere vor der Stadt 
 
 ## Gesang um Mitternacht
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] befreit [[La-servante-qui-devine-à-Filippoi|eine Dienerin]], die ihre Herren für Geld wahrsagen ließen. Sie verlieren ihren Gewinn. Sie schleppen ihn mit [[Silas]] auf den Platz, vor die Stadtoberen. Sie klagen sie an: Diese Männer sind [[Yehudah|Yəhūdīm]], sie bringen die Stadt durcheinander, und wir, wir sind Römer (*Apostelgeschichte* 16:16-21).
+[[Shaʾul-de-Tarsos|Shāʾūl]] befreit [[La-servante-qui-devine-à-Filippoi|eine Dienerin]], die ihre Herren für Geld wahrsagen ließen. Sie verlieren ihren Gewinn. Sie schleppen ihn mit [[Silas]] auf den Platz, vor die Stadtoberen. Sie klagen sie an: Diese Männer sind [[Ioudaioi|Yəhūdīm]], sie bringen die Stadt durcheinander, und wir, wir sind Römer (*Apostelgeschichte* 16:16-21).
 
 Man schlägt sie mit Stöcken. Man schließt ihre Füße in einen Holzblock, ganz hinten im Gefängnis. ==Gegen Mitternacht singen sie, und die anderen Gefangenen hören ihnen zu== (*Apostelgeschichte* 16:25). Die Erde bebt, die Türen gehen auf. Niemand flieht. [[Le-gardien-de-la-prison-de-Filippoi|Der Wärter]] wäscht ihre Wunden und deckt ihnen den Tisch (*Apostelgeschichte* 16:26-34).
 
@@ -39,4 +39,4 @@ Ihre Leute: [[Ludia]], [[Le-gardien-de-la-prison-de-Filippoi|der Gefängniswärt
 
 ## Source
 
-— · Φίλιπποι
+G5375 · Φίλιπποι

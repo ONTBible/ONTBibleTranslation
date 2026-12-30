@@ -35,6 +35,12 @@ Wenn sein Name wirklich *Heiler* bedeutet, dann wendet sich der König mit dem N
 
 *Matthäus* 1:7-8 behält ihn in der Linie von [[Dāwid]], und die Ausgaben schreiben ihn nicht gleich. Die byzantinische Ausgabe druckt Ἀσά, ʾĀsāʾ; Westcott-Hort, Tregelles und Nestle-Aland drucken ==Ἀσάφ — den Namen von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]==, dem Sänger. Das ist ein Vergleich gedruckter Ausgaben, nicht von Handschriften.
 
+## Auf Griechisch
+
+*a-SSAF* — betont wird *SSAF*.
+
+In *Matthäus* 1:7-8 schreibt die Ausgabe der Society of Biblical Literature (*Asaf* / Ἀσάφ). Das Hebräische (*ʾĀsāʾ* / אָסָא) hat aber kein *f*. Auch die byzantinische Ausgabe hat keines: (*Asa* / Ἀσά). Die Liste selbst lässt keinen Zweifel: Er ist der Sohn von [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] und der Vater von [[Yehoshafat|Yəhōshāfāt]].
+
 ## Siehe auch
 
 Der, der zu ihm redet: [[Ḥănānī]], der **řoʾèh**. Was er umhaut: [[ʾĂshéřāh]].
@@ -57,6 +63,7 @@ Eine weitere Person trägt ihn.
 ## Source
 
 — · אָסָא
+G760 · Ἀσάφ
 
 Mehrere Personen tragen diesen Namen; die Nummer 609 gehört ihnen allen.
 

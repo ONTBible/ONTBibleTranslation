@@ -54,3 +54,6 @@ ONT 把 *bāřāʾ*（巴¯喇¯′）译作==统筹安排==。这是一个选�
 ## Source
 
 1254 a · בָּרָא
+
+Nature : verbe
+Thème : vie et mort

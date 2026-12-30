@@ -51,6 +51,12 @@ En 1967, en Deir ʿAlla, al oriente del [[Yařdén]], unas excavaciones devolvie
 
 El relato no es el de *Números*. Unos dioses vienen a Bilʿām de noche, él se levanta, ayuna y llora, y luego cuenta lo que están preparando. ==Se contaban, pues, historias de Bilʿām, hijo de [[Beʿor-pere-de-Bilʿam|Bəʿōř]], fuera de [[Yisřāʾél]]==, y ya como de un hombre que ve de noche.
 
+## En griego
+
+*ba-la-AM* — el acento va en *AM*.
+
+El Nuevo Testamento lo llama (*Balaam* / Βαλαάμ). El griego no tiene letra para la *ʿ* de (*Bilʿām* / בִּלְעָם): en su lugar se lee una *a* más. La *i* del principio también se ha vuelto *a*. El nombre no tiene terminación griega y se escribe de la misma manera en *2 Pedro*, en *Judas* y en el *Apocalipsis*.
+
 ## Ver también
 
 El que le paga: [[Bālāq]]. Aquellos a los que no puede deshacer: [[Yisřāʾél]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
@@ -66,9 +72,11 @@ Aquellos con quienes muere: los reyes de [[Midyan|Midyān]], uno de ellos [[Ḥu
 - [«Balaam», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/balaam): las dos maneras de dividir el nombre, y el título de vidente en la inscripción.
 - *Shəthum*: [la Septuaginta](https://ebible.org/grcbrent/NUM24.htm), [la Vulgata](https://ebible.org/latVUC/NUM24.htm) (*obturatus*) y [Rashi](https://www.sefaria.org/Rashi_on_Numbers.24.3), sobre *Números* 24:3.
 - El [Talmud de Babilonia, *Sanedrín* 105a](https://www.sefaria.org/Sanhedrin.105a), para los dos juegos de palabras con el nombre.
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): este nombre aparece allí 3 veces.
 
 ## Source
 
 1109 a · בִּלְעָם
+G903 · Βαλαάμ
 
 Los diccionarios cuentan aparte, bajo la letra *b*, una ciudad levítica del mismo nombre (*1 Crónicas* 6:55 (6:70)).

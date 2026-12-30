@@ -49,6 +49,14 @@ Qayin（ʿカイィン）は[[Nōd]]（ノーㇳ゙）の地に住みつきま�
 
 彼自身から数えて七代目に、その家族は三つの始まりをもたらします。[[Yāvāl]]（ヤーヴァーㇽ゚）とともに天幕と家畜の群れ、[[Youval|Yūvāl]]（ユーヴァーㇽ゚）とともに竪琴と笛、[[Tūval-Qayin]]（トゥーヴァㇽ゚＝ʿカイィン）とともに青銅と鉄です。彼らの父[[Lamekh-fils-de-Metoushael|Lèmèkh]]（レ゚メッㇸ）は、一つの傷のために人を殺したと歌います。「*Qayin（ʿカイィン）のためには七度の復讐がある。[[Lamekh-fils-de-Metoushael|Lèmèkh]]（レ゚メッㇸ）のためには七十七度*」（*創世記* 4:24）。
 
+## ギリシア語で
+
+*KA-in* — *KA*を強く発音します。
+
+新約聖書では、(*Kain* / Κάϊν)と呼ばれています。ギリシア語には、喉の奥で出す*q*の音がないので、*k*を置きます。*y*を書く文字もないので、*a*と*i*の二つの母音がじかに続きます。
+
+この名に語尾はつきません。フランス語の「Caïn」は、ここから来ています。
+
 ## あわせて読む
 
 家：母[[Ḥawwāh]]（ʿハッワー）、弟[[Hèvèl]]（ヘヴェㇽ゚）と[[Shet|Shéth]]（シェーㇲ゚）、息子[[Ḥanokh-fils-de-Qayin|Ḥănōkh]]（ʿハ˘ノーッㇹ）。
@@ -64,7 +72,9 @@ Qayin（ʿカイィン）は[[Nōd]]（ノーㇳ゙）の地に住みつきま�
 - [*Encyclopaedia Judaica*、「Cain」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cain)：名を「鍛冶屋」と訳し、しるしが守るものであることを思い出させています。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、102-113ページ：*創世記* 4:1の難しい文、しるし、Qéni（ʿケーニ）人について。
 - [七十人訳、Brenton版のギリシア語本文](https://ebible.org/grcbrent/GEN04.htm)、*創世記* 4:1。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は3回出てきます。
 
 ## Source
 
 7014 b · קַיִן
+G2535 · Κάϊν

@@ -25,6 +25,6 @@ Elsewhere [[Shaʾul-de-Tarsos|Shāʾūl]] calls him “*our fellow soldier*”. 
 
 ## Source
 
-— · *(no Hebrew text has it)*
+G751 · Ἄρχιππος
 
 This name comes to us only from the Greek of the New Testament: Ἄρχιππος.

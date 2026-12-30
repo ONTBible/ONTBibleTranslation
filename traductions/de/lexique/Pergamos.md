@@ -38,6 +38,6 @@ Der dort getötet wird: [[Antipas|Antipas]]. Die beiden Namen von früher: [[Bil
 
 ## Source
 
-— · Πέργαμος
+G4010 · Πέργαμος
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.

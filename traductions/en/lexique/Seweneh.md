@@ -20,7 +20,7 @@ The **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]] uses it to say “the whole co
 
 ## Yəhūdīm beside the cataract
 
-An island, Elephantine, lies across from the city. Papyri have been found there. They show that [[Yehudah|Yəhūdīm]] were living there in the 5th century BCE, and that they had a temple of **YHWH** there. The Bible does not speak of it.
+An island, Elephantine, lies across from the city. Papyri have been found there. They show that [[Ioudaioi|Yəhūdīm]] were living there in the 5th century BCE, and that they had a temple of **YHWH** there. The Bible does not speak of it.
 
 ## See also
 
@@ -30,7 +30,7 @@ The country that ends there: [[Mitsrayim|Mitsřayim]]. The one that begins: [[Ko
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it twice (*Ezekiel* 29:10; 30:6).
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under סְוֵנֵה: Syene, on the southern border.
-- [“Seveneh”, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html), 1939: Aswan, the first cataract, the [[Yehudah|Yəhūdīm]] of Elephantine and their temple.
+- [“Seveneh”, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html), 1939: Aswan, the first cataract, the [[Ioudaioi|Yəhūdīm]] of Elephantine and their temple.
 - [“Aswan”, English *Wikipedia*](https://en.wikipedia.org/wiki/Aswan): the city, on the southern border of ancient [[Mitsrayim|Mitsřayim]].
 
 ## Source

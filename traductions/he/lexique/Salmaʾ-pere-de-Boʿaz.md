@@ -22,6 +22,16 @@
 
 מיד חושבים על האישה מ[[Yeriḥo|יריחו]] שהסתירה את שני האנשים ששלח [[Yehoshuaʿ-fils-de-Nun|יהושע]]. ספר *מתי* אינו מוסיף שום פרט. ==אם זו היא, ל[[Boʿaz|בועז]] הייתה אם נוכרייה, עוד לפני שנשא נוכרייה בעצמו.==
 
+## ביוונית
+
+הוגים *sal-MON*, וההטעמה על *MON*.
+
+הוגים *sa-LA*, וההטעמה על *LA*.
+
+שתי הרשימות של הברית החדשה אינן כותבות את השם באותה דרך. ב*מתי* 1:4-5 כתוב (*Salmōn* / Σαλμών), וב*לוקס* 3:32 כתוב (*Sala* / Σαλά), בלי *m*.
+
+הצורה של *מתי* אינה המצאה של היוונית: כבר בספר *רות* כתוב בעברית *שַׂלְמוֹן* (4:21), לצד *שַׂלְמָה* (4:20).
+
 ## ראו גם
 
 הבית: האב [[Naḥshon|נחשון]].
@@ -42,9 +52,12 @@
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך שַׂלְמָא.
 - [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 8007.
 - [אתר STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), בית טינדייל, קיימברידג'. הרשימה הזאת מפרידה בין אנשים שנושאים אותו שם.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/): מספר ההופעות של השם שם: 3.
 
 ## Source
 
 — · שַׂלְמָא
+G4533 · Σαλμών
+G4527 · Σαλά
 
 כמה אנשים נושאים את השם הזה; המספר 8007 משותף לכולם.

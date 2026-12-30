@@ -68,3 +68,6 @@ The ONT keeps this image of the path. ==The **řāshāʿ** is a man walking the 
 ## Source
 
 7563 · רָשָׁע
+
+Nature : mot
+Thème : justice et faute

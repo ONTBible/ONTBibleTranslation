@@ -62,3 +62,6 @@
 ## Source
 
 259 · אֶחָד
+
+Nature : mot
+Thème : temps et nombres

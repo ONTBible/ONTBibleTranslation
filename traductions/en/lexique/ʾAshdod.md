@@ -30,6 +30,12 @@ On the return from exile, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] finds
 
 In the *Bəřīth Ḥădāshāh*, [[Filippos-un-des-Sept|Filippos]], after leaving the eunuch on the road to [[ʿAzzāh]], “*was found at Azōtos*”, and he announced the good news from town to town along the coast (*Acts of the Apostles* 8:40).
 
+## In Greek
+
+*AH-zoh-tohs* — the stress is on *AH*.
+
+Next to (*ʾAshdōd* / אַשְׁדּוֹד), the Greek (*Azōtos* / Ἄζωτος) can hardly be recognized. Greek has no *sh*: a single *z* takes the place of *sh* and *d*. The last *d* becomes a *t*, and the ending *-os* lets the name change with the sentence: *Azōton*, in *Acts of the Apostles* 8:40.
+
 ## See also
 
 The five cities: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshqəlōn]] and ʾAshdōd. The champion who falls in the same way, on his face: [[Golyat|Golyāth]]. The **nāvīʾ** who walks naked because of it: [[Yeshaʿyahu|Yəshaʿyāhū]].
@@ -40,7 +46,9 @@ The five cities: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshq
 - [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, volume II](https://archive.org/details/ancient_records_assyria2), 1927, paragraphs 30 and 62: Sařgōn's account, translated from Assyrian.
 - [*Encyclopaedia Judaica*, under “Ashdod”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ashdod): the location, the tablets from Ugarit, the date of the campaign.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אַשְׁדּוֹד: the Assyrian name *Asdudu*, and the old comparison with *shādad*.
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there once.
 
 ## Source
 
 795 · אַשְׁדּוֹד
+G108 · Ἄζωτος

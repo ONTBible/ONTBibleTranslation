@@ -27,6 +27,12 @@ Dann erreicht ihn ein Schreiben — ==ein Schreiben von [[ʾÉliyyāhū]], dem *
 
 Man zündet für ihn kein Feuer an, wie man es für seine Väter getan hatte. ==Er geht dahin, ohne dass man ihn vermisst== — *bə-loʾ ḥèmdāh* (בְּלֹא חֶמְדָּה). *2. Chronik* 21:20 begräbt ihn in der Stadt von [[Dawid|Dāwid]], aber nicht in den Gräbern der Könige; *2. Könige* 8:24 sagt, dass er „*bei seinen Vätern, in der Stadt von [[Dawid|Dāwid]]*“ begraben wurde. Beide Erzählungen bleiben bewahrt.
 
+## Auf Griechisch
+
+*i-o-RAM* — betont wird *RAM*.
+
+*Matthäus* 1:8 nennt ihn (*Iōram* / Ἰωράμ). Das Hebräische hat zwei Formen dieses Namens, eine kurze, (*Yōřām* / יוֹרָם), und eine lange, (*Yəhōřām* / יְהוֹרָם). Weil das Griechische mitten im Wort kein *h* schreibt, kann *Iōram* die eine oder die andere wiedergeben. Aus dem *y* am Anfang wird ein *i*. Der Rest geht fast unverändert hinüber, und das Griechische fügt keine Endung an.
+
 ## Siehe auch
 
 Das Haus: [[Yehoshafat|Yəhōshāfāt]], der Vater, [[ʿAtalyah|ʿĂthalyāh]], die Frau, [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], der Sohn. Der, der ihm schreibt: [[ʾÉliyyāhū]].
@@ -45,6 +51,7 @@ Zwei weitere Personen tragen ihn.
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Die beiden Formen des Namens stehen dort neunundvierzigmal für alle ihre Träger und zwanzigmal für diesen König: *Yəhōřām* fünfzehnmal, *Yōřām* fünfmal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort יְהוֹרָם: „**YHWH** ist erhaben“.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jehoram), 2. Aufl., 2007, im Artikel „Jehoram“, über den anderen Yōřām: Die Jahreszahlen der beiden Herrschaften stimmen von einem Vers zum anderen nicht überein, und man nimmt an, dass dieser König hier zuerst zusammen mit seinem Vater geherrscht hat.
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 2-mal.
 
 ## Formes
 
@@ -53,6 +60,7 @@ Yehoram
 ## Source
 
 — · יְהוֹרָם
+G2496 · Ἰωράμ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3088 gehört ihnen allen.
 

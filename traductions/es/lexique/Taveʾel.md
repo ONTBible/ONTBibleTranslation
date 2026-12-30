@@ -28,4 +28,6 @@ Es la época en que se reconstruye [[Yerushalayim|Yəřūshālayim]], y en que l
 
 — · טָבְאֵל
 
+Langue : araméen
+
 Varias personas llevan este nombre; el número 2870 es el de todas ellas.

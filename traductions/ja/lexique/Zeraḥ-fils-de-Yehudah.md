@@ -41,6 +41,14 @@
 
 もう一人の子孫[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（ペ˘サ゚ʿㇵヤー）は、「*民のあらゆる事のために、**mèlèkh**（メレ゚ッㇸ）の手もとに*」います（*ネヘミヤ記* 11:24）。[[Paras|Pāřas]]（パーラㇲ）の王のそばで、自分の民にかかわることを受け持っているのです。
 
+## ギリシア語で
+
+*ZA-ra* — *ZA*を強く発音します。
+
+*マタイ福音書* 1:3は彼を(*Zara* / Ζάρα)と呼びます。ヘブライ語は(*Zèřaḥ* / זֶרַח)（ゼラʿㇵ）です。ギリシア語にはこの音がないので、終わりの*ḥ*は落ち、*è*は*a*になります。語尾は何も足されていません。
+
+ヘブライ語の名は、昇ってくる光を語っています。*Zara*の中には、その光はもう見えません。
+
 ## あわせて読む
 
 両親：父[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）、母[[Tamar-belle-fille-de-Yehudah|Tāmāř]]（ターマーㇽ）。
@@ -65,9 +73,11 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、זֶרַחの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、2226番。
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は一度出てきます。
 
 ## Source
 
 — · זֶרַח
+G2196 · Ζάρα
 
 この名を持つ人は何人もいます。2226番は、その全員に共通の番号です。

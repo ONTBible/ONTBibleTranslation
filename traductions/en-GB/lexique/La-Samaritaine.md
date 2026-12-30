@@ -32,4 +32,4 @@ The people go out and come. Many lean on [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] beca
 
 ## Source
 
-— · *(the text does not give the name)*
+G4542 · Σαμαρῖτις

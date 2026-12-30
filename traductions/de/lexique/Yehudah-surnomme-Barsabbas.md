@@ -22,6 +22,16 @@ Der Brief sagt es: Diese beiden Männer werden mündlich wiederholen, was geschr
 
 In [[Antiokheia-de-Syrie|Antiokheia]] liest man den Brief und freut sich. Yəhūdāh und [[Silas]] sind auch **nəvīʾīm**, Träger des Wortes von **ʾĔlohīm**. Sie sprechen lange zu den Brüdern und stärken sie (*Apostelgeschichte* 15:32). Sie bleiben einige Zeit, dann lässt man sie in **shālōm** wieder gehen. Danach hört man nichts mehr von Yəhūdāh.
 
+## Auf Griechisch
+
+*i-U-dass* — betont wird *U*.
+
+*bar-ssab-BASS* — betont wird *BASS*.
+
+Die *Apostelgeschichte* nennt ihn (*Ioudas* / Ἰούδας). Die beiden *h* von *Yəhūdāh* werden nicht mehr geschrieben, und ein *s* schließt den Namen ab.
+
+Sein Beiname ist (*Barsabbas* / Βαρσαββᾶς). Er bewahrt das aramäische *bar*, „Sohn“, fest mit dem Rest verbunden, und endet ebenfalls auf *s*. Bei diesem Mann steht er nur einmal (15:22); danach genügt *Ioudas*.
+
 ## Derselbe Name
 
 Elf weitere Personen tragen ihn.
@@ -47,5 +57,7 @@ Elf weitere Personen tragen ihn.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
+G923 · Βαρσαββᾶς
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἰούδας. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.

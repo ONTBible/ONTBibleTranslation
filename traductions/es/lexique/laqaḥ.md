@@ -58,3 +58,6 @@ wa-yiqqaḥ · laqaḥ · wa-tiqqaḥ · yoqqaḥ-naʾ meʿat-mayim · yuqqaḥ-
 ## Source
 
 3947 · לָקַח
+
+Nature : verbe
+Thème : mouvement et geste

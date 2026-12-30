@@ -77,6 +77,9 @@ ha-roʾeh · Roʾeh
 
 7203 a · רֹאֶה
 
+Nature : mot
+Thème : parole
+
 Diese Nummer ist die des Sehers, eines Titels. Die fünf Stellen stehen in *1. Samuel* 9 (9:9 zweimal, 9:11, 9:18 und 9:19), immer mit dem Artikel: הָרֹאֶה, „der Seher“. Dasselbe Wort ohne Artikel bedeutet „sehend“, also „gerade dabei zu sehen“. Dann ist es eine Form des Verbs *řāʾāh* (7200), wie in *Genesis* 13:15.
 
 Die Wörterbücher ordnen auch fünf andere Verse unter das Verb ein, in denen das Wort doch ein Titel ist: Shəmūʾél der **řoʾèh** (*1. Chronik* 9:22, 26:28 und 29:29) und Ḥănānī der **řoʾèh** (*2. Chronik* 16:7 und 16:10).

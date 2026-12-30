@@ -55,3 +55,6 @@ El que graba, eso sí, no puede ==añadir== nada. Si se equivoca, tiene que ir m
 ## Source
 
 2708 · חֻקָּה
+
+Nature : mot
+Thème : justice et faute

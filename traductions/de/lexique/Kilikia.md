@@ -14,7 +14,7 @@ Das ist eine Küste im Süden der heutigen Türkei, ganz nahe bei Syrien. Hohe B
 
 ## Das Land von Shāʾūl
 
-Seine große Stadt ist [[Tarsos]], wo [[Shaʾul-de-Tarsos|Shāʾūl]] geboren ist (*Apostelgeschichte* 22:3). Als ihn Soldaten in [[Yerushalayim|Yəřūshālayim]] verhaften, stellt er sich damit vor: „*Ich bin ein* [[Yehudah|Yəhūdī]]*, aus* [[Tarsos]] *in Kilikia*“ (*Apostelgeschichte* 21:39).
+Seine große Stadt ist [[Tarsos]], wo [[Shaʾul-de-Tarsos|Shāʾūl]] geboren ist (*Apostelgeschichte* 22:3). Als ihn Soldaten in [[Yerushalayim|Yəřūshālayim]] verhaften, stellt er sich damit vor: „*Ich bin ein* [[Ioudaioi|Yəhūdī]]*, aus* [[Tarsos]] *in Kilikia*“ (*Apostelgeschichte* 21:39).
 
 Leute aus Kilikia sind auch unter denen, die mit [[Stefanos]] streiten, kurz vor seinem Tod (*Apostelgeschichte* 6:9). Der Text sagt nicht, ob [[Shaʾul-de-Tarsos|Shāʾūl]] an jenem Tag bei ihnen war.
 
@@ -31,4 +31,4 @@ Seine Stadt: [[Tarsos]]. Der Mann von dort: [[Shaʾul-de-Tarsos|Shāʾūl]]. Die
 
 ## Source
 
-— · Κιλικία
+G2791 · Κιλικία

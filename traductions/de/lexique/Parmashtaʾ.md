@@ -16,7 +16,7 @@
 
 Die Liste der Söhne von [[Haman|Hāmān]] umfasst drei Verse. Pařmashtāʾ eröffnet den letzten (*Ester* 9:9).
 
-Man zählt diese zehn Männer nicht mit den anderen Toten von [[Shushan|Shūshan]]. Da sind die fünfhundert, von denen keiner einen Namen hat, und da sind „*die zehn Söhne von [[Haman|Hāmān]]*“, einer nach dem anderen genannt. Ihr Vater hatte sich zum Feind aller [[Yehudah|Yəhūdīm]] erklärt. Dem Buch liegt daran zu sagen, dass es mit seinem Haus zu Ende ist.
+Man zählt diese zehn Männer nicht mit den anderen Toten von [[Shushan|Shūshan]]. Da sind die fünfhundert, von denen keiner einen Namen hat, und da sind „*die zehn Söhne von [[Haman|Hāmān]]*“, einer nach dem anderen genannt. Ihr Vater hatte sich zum Feind aller [[Ioudaioi|Yəhūdīm]] erklärt. Dem Buch liegt daran zu sagen, dass es mit seinem Haus zu Ende ist.
 
 ## Siehe auch
 

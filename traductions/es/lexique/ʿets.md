@@ -59,3 +59,6 @@ Este último versículo añade una frase curiosa, que se puede leer como una pre
 ## Source
 
 6086 · עֵץ
+
+Nature : mot
+Thème : bêtes et plantes

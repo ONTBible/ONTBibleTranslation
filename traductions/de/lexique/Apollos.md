@@ -41,6 +41,6 @@ Sein Name kehrt ein letztes Mal im Brief an Titus wieder. Er ist unterwegs mit [
 
 ## Source
 
-— · *(in keinem hebräischen Text belegt)*
+G625 · Ἀπολλῶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀπολλῶς.

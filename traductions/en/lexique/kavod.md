@@ -5,7 +5,6 @@
 *kah-VOHD* — the stress is on *VOHD*.
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
-
 ## What the word says
 
 Some people carry weight. They walk in, and the room changes; they speak, and what they say has to be reckoned with. Hebrew starts there. “Heavy” is *kāvéd*, and **kāvōd** (*kāvōd* / כָּבוֹד) is built on it.
@@ -13,9 +12,9 @@ Some people carry weight. They walk in, and the room changes; they speak, and wh
 In English the weight is a figure of speech. In Hebrew you can still feel the stone in your hand. The same root says very plain things and very high ones:
 
 - [[ʿEli-kohen-à-Shiloh|ʿÉlī]], an old **kohén**, falls from his seat and breaks his neck, “*for the man was old and heavy*” (1 Samuel 4:18).
+
 - [[ʾAvram|ʾAvřām]] was “*very heavy in livestock, in silver and in gold*” (Genesis 13:2): he was rich.
 - “*You will tell my father of all my* **kāvōd** *in* [[Mitsrayim|Mitsřayim]]”, says [[Yosef-fils-de-Yaʿaqov|Yōséf]] to his brothers (Genesis 45:13): all the weight I have here.
-
 ==What makes a person or a thing matter: that is **kāvōd**.==
 
 ## Why “glory” is not enough
@@ -43,6 +42,7 @@ The Temple is finished. The **kohănīm** set down the ark in it and come out ag
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 200 times: 51 in Psalms, 38 in Isaiah, 19 in Ezekiel.
+
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כָּבוֹד. They place it under the root “to be heavy”, and distinguish wealth, honor, splendor and the glory of God.
 - ==The Septuagint==, the ancient Greek translation, through the Hebrew-Greek alignment of the MACULA project. Out of 175 uses compared, it writes *doxa* 168 times. That is the word Latin translated by *gloria*. The alignment is automatic: we rely on it for an overall count, not for a single verse.
 - [*The American Heritage Dictionary of the English Language*](https://www.ahdictionary.com/word/search.html?q=weight), 5th edition, under *weight*: influence, importance, as in “her approval carried great weight”.
@@ -54,3 +54,6 @@ kavod · kevodi
 ## Source
 
 3519 · כָּבוֹד
+
+Nature : mot
+Thème : taille et qualité

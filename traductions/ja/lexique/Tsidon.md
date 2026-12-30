@@ -33,6 +33,14 @@
 
 ==本文は、そのすべてを手放さずに持っています==。神殿の木材、そこに持ちこまれた神々、そしてやもめのパンを。
 
+## ギリシア語で
+
+*si-DON* — *DON*を強く発音します。
+
+町は(*Sidōn* / Σιδών)と呼ばれます。ギリシア語には*ts*の音がなく、残ったのは*s*だけです。この名は、文の中の働きによって終わりの形が変わります。*Sidōni*、*Sidōnos*、*Sidōna*です。
+
+町の名からは、もう一つの語が生まれます。(*Sidōnios* / Σιδώνιος)、「Tsīdon（ツィードン）の」という語です。*ルカ福音書* 4:26は、町のまわりの地方をこの語で呼んでいます。
+
 ## あわせて読む
 
 家：父[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）、祖父[[Ḥām]]（ʿハーㇺ）、兄弟[[Ḥet|Ḥéth]]（ʿヘーㇲ゚）。[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）から出たほかの民：[[Yevousi|Yəvūsī]]（イェ˘ヴゥースィー）、[[ʾĔmořī]]（エ˘モリー）、[[Giřgāshī]]（ギㇽガーシー）、[[Ḥiwwī]]（ʿヒッウィー）、[[ʿAřqī]]（ʿアㇽʿキー）、[[Sīnī]]（スィーニー）、[[ʾAřwādī]]（アㇽワーディー）、[[Tsemari|Tsəmāřī]]（ツェ˘マーリー）、[[Ḥamati|Ḥămāthī]]（ʿハ˘マース゚ィー）。
@@ -43,7 +51,9 @@
 - [ホメロス『*イリアス*』第6歌](https://www.theoi.com/Text/HomerIliad6.html)289-291行と、[第23歌](https://www.theoi.com/Text/HomerIliad23.html)740-745行、A. T. Murrayの英訳：衣と杯。
 - [ユスティヌス『*ピリッポス史抄録*』第18巻3章](https://www.tertullian.org/fathers/justinus_04_books11to20.htm)：魚にちなんで名づけられた町。
 - [「Sidon」、*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sidon)：「狩る、魚を捕る」という動詞、神の名によるもう一つの説明、そしてフェニキア人なら誰でも「シドン人」と呼んだこと。
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。この名は11回出てきます。
 
 ## Source
 
 6721 · צִידֹן
+G4605 · Σιδών

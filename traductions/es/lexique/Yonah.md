@@ -44,6 +44,14 @@ Otro portador, quizá: a [[Kéfāʾ]] lo llaman [[Kefaʾ|Shimʿōn]] *bař Yōn�
 
 *Yōnāh*, que la ONT coloca entre los **Nəvīʾīm**, con los Doce. ==El único libro de **nāvīʾ** que es casi por entero un relato==, y cuyo oráculo cabe en una línea.
 
+## En griego
+
+*i-o-NAS* — el acento va en *NAS*.
+
+En griego se llama (*Iōnas* / Ἰωνᾶς). El hebreo (*Yōnāh* / יוֹנָה) termina en una *h* que no se oye. El griego la deja y pone una *s*, que permite declinar el nombre: «la señal de Yōnāh» se dice con *Iōna*, sin *s* (*Mateo* 12:39). Nuestro «Jonás» viene de esta forma.
+
+En hebreo, el nombre significa «paloma». El griego conserva el sonido y pierde el ave.
+
 ## Ver también
 
 Adónde va, adónde huye: [[Ninweh|Nīnəwéh]], [[Tařshīsh]], [[Yāfō]].
@@ -61,3 +69,4 @@ El ave de su nombre: [[Noaḥ]] y la **tévāh**.
 ## Source
 
 3124 · יוֹנָה
+G2495 · Ἰωνᾶς

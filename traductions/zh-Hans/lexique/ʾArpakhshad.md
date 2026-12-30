@@ -26,6 +26,12 @@
 
 Luc 用希腊文把同一条线往上数，在他和 [[Shelaḥ|Shèlaḥ]]（榭拉合）中间多放了一个名字：==Kaïnam==（路加福音 3:36）。创世记的希伯来文本里没有这个人。
 
+## 在希腊文里
+
+*ar-fa-KSAD*——重音在 *KSAD*。
+
+*路加福音* 3:36 叫他（*Arfaxad* / Ἀρφαξάδ）。希伯来文（*ʾAřpakhshad* / אַרְפַּכְשַׁד）（阿尔帕赫沙德）的 *p* 变成了 *f*。中间有两个音连着，*kh* 和 *sh*。希腊文没有 *sh*：它只写一个字母 ξ，读作 *ks*。没有加词尾。
+
 ## 另见
 
 家人：父亲 [[Shem-fils-de-Noaḥ|Shém]]（谢姆）；兄弟 [[ʿÉlām]]（蔼拉¯姆）、[[ʾAssur|ʾAshshūř]]（阿什舒¯尔）、[[Loud|Lūd]]（鲁¯德）、[[ʾĂřām]]（阿˘喇¯姆）。
@@ -37,7 +43,9 @@ Luc 用希腊文把同一条线往上数，在他和 [[Shelaḥ|Shèlaḥ]]（�
 - ==希伯来文本==：列宁格勒抄本：这个名字在其中出现九次，六次在创世记，三次在历代志上。路加福音 3:36 用的是圣经文学学会（SBL）版的希腊文本。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 *ʾAřpakhshad*（阿尔帕赫沙德）条。词典认为这是一个地方的名字，说它的意思可疑，并讨论了两种假设。
 - [约瑟夫斯，*《犹太古史》*，第 1 卷，第 6 章](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_I)，读的是 William Whiston 的译本。
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)：这个名字出现 1 次。
 
 ## Source
 
 775 · אַרְפַּכְשַׁד
+G742 · Ἀρφαξάδ

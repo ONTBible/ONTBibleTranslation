@@ -25,6 +25,14 @@ Gegen Mittag steigt [[Kefaʾ|Kéfāʾ]] auf das Dach des Hauses, um zu beten. Er
 
 Während er sich fragt, was das bedeutet, rufen Männer an der Tür. Sie haben in der Stadt nach dem Haus von Shimʿōn gesucht (*Apostelgeschichte* 10:17). [[Kornelios|Kornēlios]], ein römischer Zenturio, schickt sie. Sie verbringen die Nacht dort, und [[Kefaʾ|Kéfāʾ]] bricht am nächsten Tag mit ihnen auf. Vom Gastgeber selbst hört man kein Wort.
 
+## Auf Griechisch
+
+*SSI-mon* — betont wird *SSI*.
+
+In der *Apostelgeschichte* steht (*Simōni* / Σίμωνι), „bei Shimʿōn“, und *Simōnos*, „von Shimʿōn“, wenn von seinem Haus die Rede ist. Der Name wird also wie ein griechischer Name gebeugt.
+
+Das *sh* des Hebräischen ist dort zu einem *s* geworden, und das *ʿ* ist weggefallen, denn das Griechische hat diese Laute nicht. Der Mann, der bei ihm wohnt, [[Kefaʾ|Kéfāʾ]], trägt denselben Namen: Die Erzählung gibt jedem einen Beruf oder einen Beinamen dazu (*Apostelgeschichte* 10:32).
+
 ## Derselbe Name
 
 Elf weitere Personen tragen ihn.
@@ -50,5 +58,6 @@ Elf weitere Personen tragen ihn.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Σίμων. Das Hebräische hier ist der Name, der dahintersteht.
+Das Hebräische hier ist der Name, der dahintersteht.
