@@ -62,18 +62,3 @@
 ---
 
 *Bə-řéʾshīth 10 — Version 1.2 — verrouillée*
-*Décisions terminologiques propres à ce Bə-řéʾshīth 10 :*
-- *==gōyim== — intraduisible. De *gōy* (גּוֹי) : peuple-nation constitué.*
-- *Mishpāḥōth — "clans"*
-- *Ləshōn — "langue"*
-- *Nifřədū — "se dispersèrent" (de prd : même racine que yippāřéd de Genèse 2:10 — ramification depuis un point d'origine)*
-- *Gibbōř — "puissant" (capacité de force dépassant l'ordinaire)*
-- *Tsayid — "chasse" → "puissant à la chasse"*
-- *Lifné YHWH — "face à **YHWH**" (ambiguïté maintenue : approbation, comme en Genèse 7:1, ou tension, comme en 6:11)*
-- *Mamlākhāh — "domaine royal" (premier emploi : [[Nimřod]] inaugure l'organisation politique)*
-- *Řéʾshīth — "commencement" (même mot que bə-řéʾshīth — la royauté commence avec [[Nimřod]])*
-- *[[ʿÉvèř]] — de ʿāvař : traverser. Selon une ancienne explication, son **shém** donne *ʿivřī*, l'Hébreu ([[ʾAvřāhām]] en Bə-řéʾshīth 14)*
-- *[[Pèlèg]] — de pālag (diviser) : la division des langues (Bə-řéʾshīth 11 ; Psaumes 55:10 (55:9)) ou celle des terres — les deux lectures données*
-- *Gəvūl — "frontière" (premier emploi pour délimiter [[Kenaʿan|Kənaʿan]] — la carte avant la promesse)*
-- *Mōshāv — "établissement" (lieu de séjour fonctionnel dans un territoire)*
-- *Bə-řéʾshīth 11 : Genèse 11:1-32 — la tour de [[Bāvèl]] et les tōlədoth de Shém jusqu'à [[ʾAvřāhām]]*

@@ -57,7 +57,7 @@ Sa réponse est structurelle, non morale d'abord : quand les **ʿīřīn** franc
 - *tenu aux notes* (trace possible, distribution incertaine) : la répartition exacte des songes entre les rêveurs, la forme continue de la lettre de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] ;
 - *reclassé, non célébré* : [[Gilgamesh]] et [[Ḥobabish]] — noms venus de l'épopée des nations — sont rangés parmi les **gibbarayaʾ** que le jugement attend. Un autre livre du Second Temple traite ainsi les géants « *renommés* » : ils n'ont pas été choisis, et ils ont péri (Baruch 3:26-28). Que ce livre-ci vise l'épopée elle-même, des savants en discutent.
 
-*Les trois niveaux et la division du travail.* Niveau 1 (corps, leur voix) : un savoir direct, vécu, simplement dit. Niveau 2 (gloses, notre voix) : là se déploient les termes recouvrés. Niveau 3 : (translittération / araméen ou hébreu) — pour les fragments lacunaires, les graphies sont des *repères critiques*, non une restitution diplomatique complète. *Cette introduction portant le cadre, les gloses du corps restent légères ; l'apparat philologique détaillé, fragment par fragment, vit en notes de bas de section à la fin de chaque chapitre (il voyage donc avec le livre — rien dans `context/`).*
+*Les trois niveaux et la division du travail.* Niveau 1 (corps, leur voix) : un savoir direct, vécu, simplement dit. Niveau 2 (gloses, notre voix) : là se déploient les termes recouvrés. Niveau 3 : (translittération / araméen ou hébreu) — pour les fragments lacunaires, les graphies sont des *repères critiques*, non une restitution diplomatique complète. *Cette introduction portant le cadre, les gloses du corps restent légères.*
 
 ## Vue d'ensemble
 
@@ -114,7 +114,7 @@ Le livre contextualise son propre récit par les songes, l'écriture de [[Ḥano
 
 ## Attestation par ensembles narratifs
 
-Le corps distingue en permanence l'attesté du reconstruit. Récapitulatif au niveau du livre (le détail fragment par fragment est en pied de chaque chapitre) :
+Le corps distingue en permanence l'attesté du reconstruit. Récapitulatif au niveau du livre :
 
 - Descente des **ʿīřīn**, secrets, corruption (ch. 1) : les fragments les supposent et en gardent des traces ; le récit suivi vient de *==Ḥănōkh==* 6-8.
 - Noms des **gibbarayaʾ** (ch. 3) : attestés de manière fragmentaire et par traditions parallèles.

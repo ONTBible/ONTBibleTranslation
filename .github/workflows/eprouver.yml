@@ -168,6 +168,13 @@ jobs:
           cd ONTBibleTranslation
           python3 scripts/verifier-les-textes-lus.py
 
+      # Les notes de fin servent à écrire : elles partent quand le texte passe en
+      # draft ou en locked. Gloire, 30 décembre 2026.
+      - name: Aucune note de fin dans un texte publié
+        run: |
+          cd ONTBibleTranslation
+          python3 scripts/end_notes.py
+
       # Une valeur recopiée qu'aucun contrôle ne rapproche de sa source finit
       # toujours par diverger. Ce pas la rapproche.
       - name: La propagation suit ce que le pipeline lit

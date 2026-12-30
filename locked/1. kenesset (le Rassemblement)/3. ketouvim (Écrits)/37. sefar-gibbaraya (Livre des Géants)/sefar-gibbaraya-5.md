@@ -17,19 +17,6 @@
 "Ces visions concernent la mort de nos **nèfèsh** (*nèfèsh* / נֶפֶשׁ) *[principe vital concret et incarné ; ici la vie des **gibbarayaʾ** promise à la coupure]*, la fin de nos corps, et la coupure de notre **shém** depuis la Terre *[==trois pertes, et la troisième n'est pas un supplément d'honneur==. Un lecteur d'aujourd'hui compte le nom après la vie et après le corps, comme ce qui survivrait accessoirement à quelqu'un ; ici il ne survit à rien. Être coupé de son **shém** depuis la Terre, ce n'est pas être oublié — ==c'est perdre le titre par lequel on occupait un lieu==, et sans ce titre il n'y a plus de lieu à occuper]*."
 ¹⁶ Ils ne comprenaient pas tout, mais ils comprenaient que l'eau n'était pas seulement eau *[==le corpus leur accorde cela==, et il faut le remarquer : ce ne sont pas des brutes aveugles. Ils voient juste, ==et ils ne changent rien==. Le livre ne les condamne pas d'avoir mal lu — ==il les montre lisant bien==]* *[==et « pas tout » est l'état ordinaire de qui reçoit==, dans ce corpus. *Daniel* le dit de lui-même à la fin de son livre : *j'entendis, et je ne compris pas* (*Daniel* 12:8) — et il demande, et on ne lui répond pas davantage. Recevoir une vision n'est donc pas recevoir un savoir dont on disposerait : ==on reçoit ce qu'on a reçu==, et le reste demeure chez celui qui l'a donné. Ce que les puissants tiennent est exact ==et incomplet==, les deux ensemble, et aucun effort de leur part ne comblera l'écart]*. ¹⁷ Elle venait comme effacement d'une génération *[==l'inverse exact de la tévāh==. La même eau qui efface les **shém** de la tablette ==porte== celle de [[Noaḥ]], et ce qui distingue les deux n'est pas la matière : c'est ==ce qu'on a été fait pour recevoir==]* *[==une génération est ici une unité qui reçoit un verdict d'un seul tenant==, non une tranche d'âge. Le corpus juge par *dōř* : *Genèse* 7:1 met [[Noaḥ]] à part ==« dans cette génération-ci »==, ce qui suppose qu'on ait d'abord regardé la génération entière et prononcé sur elle. Être effacé avec la sienne n'est donc pas mourir en même temps que les autres — ==c'est avoir été compté dedans==, et n'avoir été distingué par rien]*.
 
-### Notes philologiques
-
-- La tablette lavée vient d'un seul petit morceau, 2Q26 : on la lave pour effacer, l'eau monte au-dessus d'elle, on la retire de l'eau. Il ne dit ni qui rêve, ni de quoi elle est faite. Donner ce songe à [[ʾOhyah]] suit un récit juif du Moyen Âge, qui le donne à l'un des deux frères.
-- Le songe que 4Q530 donne à [[ʾOhyah]] est un autre : le Souverain des Cieux descend sur la Terre, des trônes sont dressés, des livres sont ouverts.
-- Le nom qui demeure avec trois autres n'est pas dans le fragment de Qumrân : il vient de ce récit du Moyen Âge, et l'on y entend [[Noaḥ]] et ses trois fils.
-- Le langage de la mort des **nèfèsh** suit 4Q530, qui parle de la mort de « nos **nèfèsh** ».
-
-### Notes ontologiques
-
-- La tablette rend visible le rapport entre écriture et **shém**.
-- L'effacement des noms signifie perte de place fonctionnelle.
-- Le reste préservé empêche le **mabbūl** d'être une annulation totale.
-
 ### Parallèles bibliques éventuels
 
 - *Bə-řéʾshīth* 7 : eaux du **mabbūl**.

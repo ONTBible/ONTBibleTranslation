@@ -17,19 +17,6 @@
 
 ¹⁷ Alors l'assemblée des **gibbarayaʾ** connut sa fin avant que les eaux ne viennent *[==avant==, et ce seul mot ordonne le livre. Ce qui vient par l'eau au chapitre suivant ==n'ajoute rien à la sentence==, il l'exécute. Entre le décret et les eaux s'ouvre donc un intervalle, et le corpus ne dit pas ce qui s'y passe : combien de temps ils vivent encore en le sachant, ni ce qu'ils en font. ==Le silence est laissé==]*. ¹⁸ La mort de leur **nèfèsh** fut annoncée dans la vision ; la chute de leur chair fut préparée dans le décret *[la **nèfèsh** ==annoncée== dans la vision, la chair ==préparée== dans le décret, les esprits ==gardés== pour les jours d'après : les trois ne finissent pas ensemble, ==et le troisième ne finit pas du tout==. Ce dernier point est ==une expansion de l'ONT==, appuyée sur *==Ḥănōkh==* 15-16 et signalée comme telle dans les notes du chapitre]* ; l'errance de leurs esprits *[souffles issus d'une naissance hors ordre, sans lieu stable parmi les morts ni parmi les vivants]* fut gardée pour les jours d'après.
 
-### Notes philologiques
-
-- Le retour de [[Mahaway]] est reconstruit à partir du motif attesté du **malʾākh** envoyé.
-- Le contenu sur les accusateurs célestes reprend 4Q531 fragment 22 (17 dans d'autres éditions).
-- Les esprits errants relèvent surtout de *==Ḥănōkh==* 15-16 et sont donc signalés comme expansion.
-- Le vocabulaire du décret (*dīn*) reprend la logique judiciaire des fragments ; le corps du texte n'en donne pas une restitution diplomatique.
-
-### Notes ontologiques
-
-- Les **gibbarayaʾ** sont vaincus par l'écriture avant d'être vaincus par les eaux.
-- Leur demande ne restaure pas la fonction perdue.
-- Les esprits errants sont trace d'une naissance hors distinction.
-
 ### Parallèles bibliques éventuels
 
 - *Daniel* 5 : le puissant troublé par l'écriture.
