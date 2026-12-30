@@ -31,3 +31,5 @@ Son père à elle croit le mariage fini. Il la donne à l'un des compagnons de n
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

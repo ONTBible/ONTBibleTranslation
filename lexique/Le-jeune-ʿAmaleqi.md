@@ -33,3 +33,5 @@ A-t-il menti pour être récompensé, après avoir trouvé le corps ? Ou bien a
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

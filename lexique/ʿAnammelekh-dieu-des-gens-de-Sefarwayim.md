@@ -27,3 +27,5 @@ Ils apprennent à craindre **YHWH**, le dieu du pays, mais continuent à servir 
 ## Source
 
 6048 · עֲנַמֶּלֶךְ
+
+Nature : dieu

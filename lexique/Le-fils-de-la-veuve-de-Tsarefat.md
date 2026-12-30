@@ -25,3 +25,5 @@ L'homme redescend et le donne à sa mère : « *Vois, ton fils est vivant* »
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

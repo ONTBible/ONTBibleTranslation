@@ -45,3 +45,5 @@ Le titre seul : [[Baʿal]].
 G954 · Βεελζεβούλ
 
 Le nom ne nous vient que du grec des *Bəsōřōth*, Βεελζεβούλ. L'hébreu porte bien *zəvul*, « demeure », mais jamais le nom composé : la forme hébraïque est la lecture la plus suivie, non la seule.
+
+Nature : dieu

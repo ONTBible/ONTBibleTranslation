@@ -19,3 +19,5 @@ Le centurion le confirme. Alors seulement [[Pilatos]] donne le corps à [[Yosef-
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

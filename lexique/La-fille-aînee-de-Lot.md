@@ -33,3 +33,5 @@ Elle met au monde un garçon et lui donne son nom, [[Moʾav|Mōʾāv]]. À l'ore
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

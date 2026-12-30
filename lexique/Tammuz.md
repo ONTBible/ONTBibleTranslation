@@ -43,3 +43,5 @@ Celui qui voit la scène : [[Yeḥezqeʾl|Yəḥèzqéʾl]]. D'autres cultes ins
 ## Source
 
 8542 · תַּמּוּז
+
+Nature : dieu

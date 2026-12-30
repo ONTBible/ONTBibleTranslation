@@ -39,3 +39,5 @@ Celui qui le priait : [[Sanḥeriv|Sanḥéřīv]]. Sa ville : [[Ninweh|Nīnəw�
 ## Source
 
 5268 · נִסְרֹךְ
+
+Nature : dieu

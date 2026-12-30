@@ -23,3 +23,5 @@ Le chef de la synagogue est fâché. Le Shabbāth est le jour où l'on cesse le 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

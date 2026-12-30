@@ -57,3 +57,5 @@ Ceux qui l'ont servi en [[Yisřāʾél]] : [[ʾAḥʾāv]] et [[ʾĪzèvèl]], f
 G896 · Βάαλ
 
 Le texte hébreu a aussi un homographe, *1168 b* : deux hommes et une localité du même nom dans les *Chroniques* (*1 Chroniques* 4:33 ; 5:5 ; 8:30). Le mot commun, « maître », porte un autre numéro, 1167.
+
+Nature : dieu

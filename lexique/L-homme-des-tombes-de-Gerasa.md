@@ -31,3 +31,5 @@ Les gardiens courent le raconter. Les gens viennent voir. Ils trouvent l'homme �
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

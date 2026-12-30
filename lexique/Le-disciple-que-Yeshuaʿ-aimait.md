@@ -33,3 +33,5 @@ Le livre finit sur lui : « *C'est ce disciple qui rend témoignage de ces chos
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

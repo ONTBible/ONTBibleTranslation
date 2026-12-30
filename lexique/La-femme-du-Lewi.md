@@ -33,3 +33,5 @@ Ceux qui voient disent : « *Pensez à elle, tenez conseil et parlez* » (*Ju
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

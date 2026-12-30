@@ -35,3 +35,5 @@ Au retour, un oncle les interroge tous les deux. C'est [[Shaʾul-fils-de-Qish|Sh
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

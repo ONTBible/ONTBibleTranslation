@@ -19,3 +19,5 @@ C'est ce qui arrive : « *Ils lui jetèrent des pierres, et il mourut* » (*N
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

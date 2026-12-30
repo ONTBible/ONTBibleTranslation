@@ -19,3 +19,5 @@ Plus tard, [[Hadad-adversaire-de-Shelomoh|Hădad]] demande à rentrer dans son p
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

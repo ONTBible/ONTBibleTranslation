@@ -18,3 +18,5 @@ L'historien Josèphe, au premier siècle, raconte une histoire proche. La fille 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

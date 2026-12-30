@@ -22,3 +22,5 @@ Quand la terre est sèche, **ʾĔlohīm** dit de sortir. Cette fois, il parle d'
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

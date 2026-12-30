@@ -21,3 +21,5 @@ Le roi est capturé vivant et amené à [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

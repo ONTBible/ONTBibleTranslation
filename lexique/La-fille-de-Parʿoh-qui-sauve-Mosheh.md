@@ -26,3 +26,5 @@ Plus tard, on rappellera qu'elle l'a élevé « *comme son fils* » (*Actes* 7
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

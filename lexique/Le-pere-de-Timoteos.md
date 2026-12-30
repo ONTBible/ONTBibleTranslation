@@ -19,3 +19,5 @@ Quand [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle plus tard d'où vient l'**ʾĕmū
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

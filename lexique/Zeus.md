@@ -50,3 +50,5 @@ Celui qu'on nomme avec lui : [[Hermes-dieu-des-Grecs|Hermēs]]. Ses fils, sur un
 G2203 · Ζεύς
 
 Ce nom ne nous vient que du grec.
+
+Nature : dieu

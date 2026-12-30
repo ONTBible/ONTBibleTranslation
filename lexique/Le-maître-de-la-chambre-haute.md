@@ -23,3 +23,5 @@ Il leur montre une grande pièce à l'étage, garnie et prête (*Marc* 14:15). I
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

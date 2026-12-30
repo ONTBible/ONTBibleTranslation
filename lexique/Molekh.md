@@ -60,3 +60,5 @@ Les dieux voisins : [[Kemosh|Kəmōsh]], [[Baʿal]].
 
 4432 · מֹלֶךְ
 G3434 · Μολόχ
+
+Nature : dieu

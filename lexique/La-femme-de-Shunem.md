@@ -41,3 +41,5 @@ Or ce jour-là, [[Geḥazi|Géḥăzī]] est justement en train de raconter son 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

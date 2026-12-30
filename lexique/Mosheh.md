@@ -66,3 +66,5 @@ Le nom reçoit une fin en *-ēs*, qui se décline : *Mōuseōs*, « de Moïse�
 
 4872 · מֹשֶׁה
 G3475 · Μωϋσῆς
+
+Nature : personne

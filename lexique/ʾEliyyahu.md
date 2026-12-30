@@ -67,3 +67,5 @@ L'hébreu finissait par la forme courte de **YHWH**. En grec, on ne l'entend plu
 
 452 · אֵלִיָּהוּ
 G2243 · Ἠλίας
+
+Nature : personne

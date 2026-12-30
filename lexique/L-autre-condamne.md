@@ -21,3 +21,5 @@ Il est le seul à ajouter « et nous aussi ». Les autres rient d'un condamné
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

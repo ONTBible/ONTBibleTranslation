@@ -25,3 +25,5 @@ Les gens ont peur. Ils disent qu'un grand **nāvīʾ**, un homme qui porte la pa
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

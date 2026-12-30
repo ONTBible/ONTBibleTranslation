@@ -25,3 +25,5 @@ Juste avant, il avait mis en garde contre des scribes, des hommes instruits et r
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

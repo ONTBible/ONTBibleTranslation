@@ -29,3 +29,5 @@ L'homme s'en va dire aux [[Ioudaioi|Yəhūdīm]] que c'est [[Yeshuaʿ-de-Natsrat
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

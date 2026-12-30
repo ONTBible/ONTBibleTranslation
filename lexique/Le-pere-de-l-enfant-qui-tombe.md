@@ -31,3 +31,5 @@ Puis il ajoute : « *Mais si tu peux quelque chose, viens à notre secours, pre
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

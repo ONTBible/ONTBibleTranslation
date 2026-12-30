@@ -33,3 +33,5 @@ Le texte ne dit pas si l'homme est revenu, ni ce qu'il a fait de ses biens.
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

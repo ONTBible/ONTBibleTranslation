@@ -31,3 +31,5 @@ On l'enterre, et tout le pays le pleure (*1 Rois* 14:18). Elle n'a pas prononcé
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

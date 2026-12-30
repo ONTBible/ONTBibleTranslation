@@ -48,3 +48,5 @@ Les autres dieux de [[Shelomoh|Shəlomoh]] vieillissant : [[ʿAshtoret|ʿAshtoř
 4445 b · מִלְכֹּם
 
 Les dictionnaires séparent un homographe, *4445 a* : *Malkām*, un homme de [[Binyāmin]] (*1 Chroniques* 8:9). Ils rangent *Sophonie* 1:5 sous le dieu ; ailleurs, *malkām* est rangé sous *mèlèkh* (4428).
+
+Nature : dieu

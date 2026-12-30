@@ -58,3 +58,5 @@ C'est pourquoi le nom garde ici la forme que donnent les traductions du slavon. 
 — · *(aucun témoin hébreu)*
 
 Le nom ne nous vient que du slavon d'église, une vieille langue de Russie et des Balkans, qui le tient d'un texte grec perdu. Aucun texte hébreu ne le porte : il n'a donc pas de numéro, et l'écrire en hébreu serait l'inventer.
+
+Nature : dieu

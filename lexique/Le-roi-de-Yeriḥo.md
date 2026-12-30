@@ -21,3 +21,5 @@ Il envoie dire à [[Raḥav|Řāḥāv]] : « *Fais sortir les hommes qui sont 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

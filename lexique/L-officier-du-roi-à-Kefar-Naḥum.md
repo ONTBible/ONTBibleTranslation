@@ -25,3 +25,5 @@ Alors il s'appuie sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui et toute sa maison
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

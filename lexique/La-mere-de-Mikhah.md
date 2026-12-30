@@ -19,3 +19,5 @@ Elle prend deux cents pièces et les porte au fondeur. Des neuf cents autres, on
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

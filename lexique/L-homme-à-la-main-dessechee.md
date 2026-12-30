@@ -31,3 +31,5 @@ Les *Farisaioi*, attachés à garder la *tōřāh* dans tous ses détails, sorte
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

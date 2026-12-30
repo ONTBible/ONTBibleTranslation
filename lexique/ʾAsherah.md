@@ -53,3 +53,5 @@ Celui près de qui on la dressait : [[Baʿal]].
 842 · אֲשֵׁרָה
 
 Le texte emploie aussi deux pluriels : *ʾăshéřīm*, les poteaux, et *ʾăshéřōth* (Juges 3:7).
+
+Nature : dieu

@@ -23,3 +23,5 @@ Le vieil homme écoute jusqu'au bout. ==C'est au mot « coffre » qu'il tombe 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

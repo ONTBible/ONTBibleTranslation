@@ -31,3 +31,5 @@ Il répond : « *Fille, ton **ʾĕmūnāh** t'a sauvée. Va en paix, et sois gu
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

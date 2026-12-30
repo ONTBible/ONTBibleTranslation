@@ -23,3 +23,5 @@ Le roi tranche avec ses mots à elle : « *Donnez-lui l'enfant vivant, ne le f
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

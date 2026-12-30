@@ -21,3 +21,5 @@ Le texte ne dit pas pourquoi elle a voulu l'aider, ni si on l'a renvoyée chez e
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

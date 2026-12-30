@@ -61,3 +61,5 @@ Un autre récit va dans ce sens. [[Manoaḥ|Mānōaḥ]] demande son nom au **ma
 
 1403 · גַּבְרִיאֵל
 G1043 · Γαβριήλ
+
+Nature : messager

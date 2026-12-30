@@ -21,3 +21,5 @@ Il a un fils, [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]], marié lui aussi
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

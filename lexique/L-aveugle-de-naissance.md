@@ -35,3 +35,5 @@ Le mendiant leur fait alors la leçon. Voilà qui est étonnant, dit-il : vous n
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

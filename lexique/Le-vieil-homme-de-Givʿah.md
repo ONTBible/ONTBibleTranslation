@@ -23,3 +23,5 @@ Sa fille n'est finalement pas livrée. La femme du voyageur, si. Le texte ne dit
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

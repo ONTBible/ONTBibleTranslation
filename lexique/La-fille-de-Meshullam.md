@@ -19,3 +19,5 @@ Son nom n'est pas donné. On ne sait pas non plus si le mariage a eu lieu avant 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

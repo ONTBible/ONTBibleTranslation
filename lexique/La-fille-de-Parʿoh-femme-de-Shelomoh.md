@@ -23,3 +23,5 @@ Plus tard, le récit la range en tête des nombreuses étrangères que le roi a 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

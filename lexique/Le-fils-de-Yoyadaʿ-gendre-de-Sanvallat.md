@@ -15,3 +15,5 @@ Cet homme est de la plus haute famille de **kohănīm**, ceux qui servent au san
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

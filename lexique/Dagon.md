@@ -48,3 +48,5 @@ Son peuple : [[Pelishtim|Pəlishtīm]]. Sa ville : [[ʾAshdod|ʾAshdōd]]. Celui
 ## Source
 
 1712 · דָּגוֹן
+
+Nature : dieu

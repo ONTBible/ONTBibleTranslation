@@ -23,3 +23,5 @@ Le texte ne dit pas pourquoi elle a pris ce risque, ni si [[Dawid|Dāwid]] a su 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

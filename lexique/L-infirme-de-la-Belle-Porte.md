@@ -29,3 +29,5 @@ L'homme est là aussi. ==« *Voyant debout avec eux l'homme guéri, ils n'avaie
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

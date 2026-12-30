@@ -33,3 +33,5 @@ Tout le peuple se rassemble et l'interroge. Il répond : « *C'est moi qu'ils 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

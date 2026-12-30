@@ -25,3 +25,5 @@ Elle va trouver tout le peuple avec sa *ḥokhmāh*, son savoir-faire, celui qui
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

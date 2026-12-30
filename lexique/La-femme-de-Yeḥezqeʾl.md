@@ -25,3 +25,5 @@ Eux non plus ne pourront pas faire de deuil. « [[Yeḥezqeʾl|Yəḥèzqéʾl]
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

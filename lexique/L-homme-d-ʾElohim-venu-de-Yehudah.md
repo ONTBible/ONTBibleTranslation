@@ -33,3 +33,5 @@ Le roi [[Yoʾshiyyahu|Yoʾshiyyāhū]] naît, comme il l'avait dit. Il détruit 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

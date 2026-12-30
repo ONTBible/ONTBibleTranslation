@@ -47,3 +47,5 @@ Puis on l'a coupé à la hache. « *Il est tombé de la hauteur jusqu'au sol, i
 Le nom ne nous vient que du slavon d'église, par un grec perdu. ==Aucun numéro de Strong ne peut lui être attribué==, et aucune forme hébraïque absolue ne peut être donnée sans l'inventer.
 
 Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'a aucune pharyngale==, donc le het et le khaf y tombent sur un seul signe quand ils ne disparaissent pas. [[Zucheus]] porte le dépliage complet de cette chaîne.
+
+Nature : dieu

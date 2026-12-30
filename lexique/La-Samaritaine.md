@@ -33,3 +33,5 @@ Les gens sortent et viennent. Beaucoup s'appuient sur [[Yeshuaʿ-de-Natsrat|Yés
 ## Source
 
 G4542 · Σαμαρῖτις
+
+Nature : personne

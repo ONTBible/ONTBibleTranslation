@@ -33,3 +33,5 @@ Le malade guérit à l'heure même. Les amis rentrent et le trouvent en bonne sa
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

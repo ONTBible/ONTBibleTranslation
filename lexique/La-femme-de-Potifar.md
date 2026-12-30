@@ -33,3 +33,5 @@ Elle ne reparaît plus. On ne sait pas si son mari l'a crue jusqu'au bout.
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

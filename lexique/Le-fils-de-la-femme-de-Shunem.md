@@ -29,3 +29,5 @@ Il part ensuite avec elle, pour fuir une famine de sept ans. À leur retour, ils
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

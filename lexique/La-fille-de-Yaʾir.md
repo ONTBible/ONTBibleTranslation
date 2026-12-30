@@ -31,3 +31,5 @@ On ne l'entend pas parler. On ne sait pas ce qu'elle a compris de ce jour-là, n
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

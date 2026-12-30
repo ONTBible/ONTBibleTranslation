@@ -23,3 +23,5 @@ Le texte ne l'explique pas. Il ne dit pas si c'est la jalousie ou la douleur qui
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

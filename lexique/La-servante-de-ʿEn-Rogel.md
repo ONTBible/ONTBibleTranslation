@@ -17,3 +17,5 @@ Le texte ne donne pas son nom et ne dit pas dans quelle maison elle servait. Il 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

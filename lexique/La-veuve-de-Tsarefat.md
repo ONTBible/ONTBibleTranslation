@@ -34,3 +34,5 @@ Des siècles plus tard, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la cite devant les ge
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

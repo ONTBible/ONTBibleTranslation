@@ -61,3 +61,5 @@ Sa maison : [[Noaḥ]] son père, [[Ḥām]] et [[Yafet|Yèfèth]] ses frères. 
 
 8035 · שֵׁם
 G4590 · Σήμ
+
+Nature : personne

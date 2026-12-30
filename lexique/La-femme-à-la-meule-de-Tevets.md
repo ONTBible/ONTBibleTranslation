@@ -23,3 +23,5 @@ Des générations plus tard, un chef de guerre cite cette mort pour rappeler qu'
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

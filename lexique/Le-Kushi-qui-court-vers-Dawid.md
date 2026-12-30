@@ -21,3 +21,5 @@ Il répond avec des égards : « *Que tes ennemis soient comme ce jeune homme*
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

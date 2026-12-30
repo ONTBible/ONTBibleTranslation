@@ -23,3 +23,5 @@ Le commandant le renvoie avec un seul ordre : ne raconter à personne qu'il est 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

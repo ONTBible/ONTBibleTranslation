@@ -58,3 +58,5 @@ Au *Sefar Gibbaraya*, un des **gibbarayaʾ** rêve d'arbres qui montent, et se r
 ## Source
 
 3844 · לְבָנוֹן
+
+Nature : lieu

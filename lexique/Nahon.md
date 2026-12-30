@@ -43,3 +43,5 @@ Le manuscrit qui écrit *Naviison* s'est sans doute trompé, et sa forme voudrai
 — · *(aucun témoin hébreu)*
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. Aucune forme hébraïque n'est attestée, et aucun numéro ne peut lui être attribué.
+
+Nature : dieu

@@ -21,3 +21,5 @@ Le chapitre finit par un compte : ces quatre-là « *tombèrent par la main de
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

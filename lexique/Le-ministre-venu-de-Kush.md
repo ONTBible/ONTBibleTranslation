@@ -31,3 +31,5 @@ Quand ils remontent, la **Řūaḥ** du Seigneur emporte [[Filippos-un-des-Sept|
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

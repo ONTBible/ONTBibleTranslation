@@ -23,3 +23,5 @@ Elle explique : « *La **kāvōd** est partie en exil loin de [[Yisraʾel|Yis�
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

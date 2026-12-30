@@ -33,3 +33,5 @@ Quand il est grand, il veut épouser [[La-femme-de-Timnah-epouse-de-Shimshon|une
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

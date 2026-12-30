@@ -23,3 +23,5 @@ D'elle, on ne dit plus rien. Elle ne peut plus deviner, et elle appartient toujo
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

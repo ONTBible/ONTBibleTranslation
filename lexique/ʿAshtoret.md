@@ -52,3 +52,5 @@ Celui qu'on servait avec elle : [[Baʿal]].
 6253 · עַשְׁתֹּרֶת
 
 Le pluriel porte un autre numéro, 6252, qui est aussi celui de la ville — voir [[ʿAshtarot|ʿAshtāřōth]]. Et *ʿashtəřoth*, les agnelles, en porte un troisième, 6251.
+
+Nature : dieu

@@ -23,3 +23,5 @@ Il sait donc à quoi ressemble un arbre. *Marc* dit aussi qu'il fut « *rétabl
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

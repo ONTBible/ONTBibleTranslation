@@ -46,3 +46,5 @@ Les dieux voisins que [[Shelomoh|Shəlomoh]] a servis avec lui : [[ʿAshtoret|ʿ
 3645 · כְּמוֹשׁ
 
 En *Jérémie* 48:7, le texte écrit כמיש (*Kəmīsh*) et se lit *Kəmōsh* : une variante de copie que les vocalisateurs ont signalée sans la corriger.
+
+Nature : dieu

@@ -45,3 +45,5 @@ Le titre seul : [[Baʿal]].
 ## Source
 
 1176 · בַּעַל זְבוּב
+
+Nature : dieu

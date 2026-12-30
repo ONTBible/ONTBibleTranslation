@@ -25,3 +25,5 @@ Le roi rentre chez lui, sombre et irrité. Le texte ne donne pas le nom de celui
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

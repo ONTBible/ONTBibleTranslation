@@ -43,3 +43,5 @@ Le livre place donc son histoire ==sur une route ordinaire, au milieu des affair
 — · *(aucun témoin hébreu)*
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. Aucune forme hébraïque n'est attestée, et aucun numéro ne peut lui être attribué.
+
+Nature : lieu

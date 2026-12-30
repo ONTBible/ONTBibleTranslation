@@ -35,3 +35,5 @@ Le dieu nommé avec lui : [[Tartaq|Tařtāq]]. Leurs gens : ceux de [[ʿAwwaʾ|�
 ## Source
 
 5026 · נִבְחַז
+
+Nature : dieu

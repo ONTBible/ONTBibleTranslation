@@ -15,3 +15,5 @@ La même liste nomme deux autres épouses de la famille : [[Yokheved|Yōkhèvèd
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

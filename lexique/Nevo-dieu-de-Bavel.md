@@ -40,3 +40,5 @@ Celui qui est nommé avec lui : [[Merodakh|Məřodākh, ou Bél]]. La montagne e
 5015 b · נְבוֹ
 
 La lettre *a* du même numéro est à la montagne et aux villes.
+
+Nature : dieu

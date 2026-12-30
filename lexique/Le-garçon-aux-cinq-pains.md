@@ -23,3 +23,5 @@ Bien avant, un homme avait apporté vingt pains d'orge au **nāvīʾ** [[ʾElish
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

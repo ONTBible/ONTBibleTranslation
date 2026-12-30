@@ -23,3 +23,5 @@ De ce fils viennent les gens de [[ʿAmmon|ʿAmmōn]], à l'orient du [[Yarden|Ya
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

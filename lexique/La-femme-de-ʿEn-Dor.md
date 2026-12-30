@@ -31,3 +31,5 @@ Il refuse. Elle insiste, avec les deux hommes, et il cède. Elle avait dit un mo
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

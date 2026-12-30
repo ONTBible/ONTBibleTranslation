@@ -21,3 +21,5 @@ Personne n'a rien vu du dehors. Elle va le raconter à [[ʾElishaʿ|ʾĔlīshā�
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

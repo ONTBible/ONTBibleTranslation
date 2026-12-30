@@ -47,3 +47,5 @@ Sa ville : [[Efesos]]. Celui qui vit d'elle : [[Demetrios-l-orfevre-d-Efesos|Dē
 G735 · Ἄρτεμις
 
 Ce nom ne nous vient que du grec.
+
+Nature : dieu

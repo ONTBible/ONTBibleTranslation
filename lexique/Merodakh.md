@@ -40,3 +40,5 @@ Sa ville : [[Bavel|Bāvèl]]. Le dieu nommé avec lui : [[Nevo-dieu-de-Bavel|Nə
 ## Source
 
 4781 + 1078 · מְרֹדָךְ
+
+Nature : dieu

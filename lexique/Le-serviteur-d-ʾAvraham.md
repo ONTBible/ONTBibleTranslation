@@ -35,3 +35,5 @@ Il la ramène à [[Yitsḥaq|Yitsḥāq]] et lui raconte tout ce qu'il a fait (*
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

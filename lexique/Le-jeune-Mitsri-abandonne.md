@@ -21,3 +21,5 @@ Il les guide. Les pillards sont là, éparpillés, en train de manger, de boire 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

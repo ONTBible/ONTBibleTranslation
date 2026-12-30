@@ -23,3 +23,5 @@ Le narrateur raconte sa mort deux fois et répète mot à mot la conversation de
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

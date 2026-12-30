@@ -25,3 +25,5 @@ Une coutume naît d'elle. Chaque année, pendant quatre jours, les filles d'[[Yi
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne
