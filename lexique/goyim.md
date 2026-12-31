@@ -30,4 +30,7 @@ goyim · ha-goyim · we-ha-goyim · ba-goyim · va-goyim · u-va-goyim · la-goy
 
 — · גּוֹיִם
 
+Nature : mot
+Thème : royauté et guerre
+
 Pluriel de 1471 a · *gōy*.

@@ -29,4 +29,7 @@ tovim · tovot · ha-tovim · ha-tovot · we-tovim · we-tovot · la-tovim · to
 
 — · טוֹבִים
 
+Nature : mot
+Thème : taille et qualité
+
 Pluriel de 2896 a · *tōv*.

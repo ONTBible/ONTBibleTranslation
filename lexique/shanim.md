@@ -31,4 +31,7 @@ shanim · ha-shanim · ba-shanim · le-shanim · we-shanim · shenot · shenatay
 
 — · שָׁנִים
 
+Nature : mot
+Thème : temps et nombres
+
 Pluriel de 8141 · *shānāh*.

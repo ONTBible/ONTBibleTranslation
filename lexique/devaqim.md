@@ -33,4 +33,7 @@ devaqim · ha-devaqim
 
 — · דְּבָקִים
 
+Nature : mot
+Thème : maison et objets
+
 Pluriel de 1694 · *dèvèq*.

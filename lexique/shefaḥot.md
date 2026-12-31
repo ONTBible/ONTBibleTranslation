@@ -33,4 +33,7 @@ shefaḥot · ha-shefaḥot · u-shefaḥot · we-li-shfaḥot · shifḥotekha 
 
 — · שְׁפָחוֹת
 
+Nature : mot
+Thème : métiers et commerce
+
 Pluriel de 8198 · *shifḥāh*.

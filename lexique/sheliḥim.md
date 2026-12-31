@@ -32,6 +32,9 @@ sheliḥim · ha-sheliḥim · shliḥim · shəlīḥīm
 
 — · שְׁלִיחִים
 
+Nature : mot
+Thème : royauté et guerre
+
 Le texte hébreu n'écrit pas cette forme.
 
 Pluriel de *shālīaḥ*.

@@ -31,4 +31,7 @@ meʾot · ha-meʾot · we-ha-meʾot · le-meʾot · ʾarbaʿ-meʾot · maʾtayim
 
 — · מֵאוֹת
 
+Nature : mot
+Thème : temps et nombres
+
 Pluriel de 3967 · *méʾāh*.

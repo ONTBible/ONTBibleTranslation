@@ -31,4 +31,7 @@ yeladim · ha-yeladim · we-ha-yeladim · wi-ladim · yalde · yaldei · mi-yald
 
 — · יְלָדִים
 
+Nature : mot
+Thème : famille
+
 Pluriel de 3206 · *yèlèd*.

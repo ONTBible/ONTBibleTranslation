@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 *Kənaʿan* (*Kənaʿan* / כְּנַעַן) est le nom d'un homme, puis celui de tout un pays. ==Son origine n'est pas connue avec certitude.== On a proposé « le bas pays », ou la couleur pourpre, que l'on fabriquait sur cette côte.
 
-Une oreille hébraïque entend autre chose : le verbe *kānaʿ* (*kānaʿ* / כָּנַע), ==plier, être soumis==. *Juges* 4:23 fait se suivre les deux mots : **ʾĔlohīm** « *fit plier Yāvīn, le roi de Kənaʿan* ». C'est un écho, pas l'origine du nom.
+Une oreille hébraïque entend autre chose : le verbe *kānaʿ* (*kānaʿ* / כָּנַע), ==plier, être soumis==. *Juges* 4:23 fait se suivre les deux mots : **ʾĔlohīm** « *fit plier [[Yavin-maître-de-Siseraʾ|Yāvīn]], le roi de Kənaʿan* ». C'est un écho, pas l'origine du nom.
 
-Le nom est ancien. On le lit dans des lettres envoyées au roi d'Égypte plus de mille trois cents ans avant notre ère, sous la forme *Kinaḫḫi*.
+Le nom est ancien. On le lit dans des lettres envoyées au roi de [[Mitsrayim|Mitsřayim]] plus de mille trois cents ans avant notre ère, sous la forme *Kinaḫḫi*.
 
 ## Celui qui porte la parole
 
@@ -36,7 +36,13 @@ Pourquoi attendre ? **YHWH** le lui dit : « *l'ʿāwon de l'[[ʾEmori|ʾĔmoř
 
 ## Un peuple de marchands
 
-Les gens de la côte étaient de grands commerçants. Le nom a fini par vouloir dire ==« marchand »==. Quand *Sophonie* 1:11 écrit « *tout le peuple de Kənaʿan est anéanti* », il parle des marchands de Yəřūshālayim.
+Les gens de la côte étaient de grands commerçants. Le nom a fini par vouloir dire ==« marchand »==. Quand *Sophonie* 1:11 écrit « *tout le peuple de Kənaʿan est anéanti* », il parle des marchands de [[Yerushalayim|Yəřūshālayim]].
+
+## En grec
+
+*kha-NA-an* — on appuie sur *NA*.
+
+Le Nouveau Testament appelle le pays (*Khanaan* / Χανάαν), dans les *Actes* (7:11 et 13:19). Le *k* de (*Kənaʿan* / כְּנַעַן) est devenu *kh*, et la voyelle très brève qui le suit est devenue un *a*. Le *ʿ* n'a pas de lettre en grec : il tombe, et deux *a* se touchent. Le nom n'a pas de terminaison grecque.
 
 ## Voir aussi
 
@@ -50,7 +56,11 @@ Un des peuples du pays : l'[[ʾEmori|ʾĔmořī]].
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כְּנַעַן, pour l'origine douteuse du nom et pour les formes *Kinaḫna* et *Kinaḫḫi*.
 - [*Encyclopaedia Judaica*, « Canaan, Land of »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/canaan-land), pour les lettres d'el-Amarna, la pourpre et le sens « marchand ».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 184 à 201, pour la parole de *Genèse* 9:25 et pour « le bas pays ».
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 3667 a · כְּנָעַן
+G5477 · Χανάαν
+
+Nature : personne · peuple · lieu

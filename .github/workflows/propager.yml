@@ -75,16 +75,10 @@ on:
     # premiers échappent au contrôle d'`eprouver`, qui ne voit que les
     # constantes de chemin de `config.rs`.
     #
-    # `corpus/**` et `drafts/**` précèdent le déménagement : décision de
-    # l'auteur du 24 décembre 2026, les arbres passent sous `corpus/` et
-    # `brouillons` devient `drafts`. Le pipeline lit déjà les deux noms
-    # (ONTBibleApp #926). Les anciens chemins restent jusqu'au déplacement.
+    # Les trois arbres du texte vivent sous `corpus/` depuis le 31 décembre
+    # 2026 : un seul motif les couvre.
     paths:
       - "corpus/**"
-      - "locked/**"
-      - "drafts/**"
-      - "brouillons/**"
-      - "in-writing/**"
       - "CLAUDE.md"
       - "lexique/**"
       - "corpus-order.md"

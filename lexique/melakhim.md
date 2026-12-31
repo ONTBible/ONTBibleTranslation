@@ -32,4 +32,7 @@ melakhim · ha-melakhim · u-melakhim · we-ha-melakhim · la-melakhim · ba-mel
 
 — · מְלָכִים
 
+Nature : mot
+Thème : royauté et guerre
+
 Pluriel de 4428 · *mèlèkh*.

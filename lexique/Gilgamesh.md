@@ -7,9 +7,9 @@
 - *g* : toujours dur, comme dans « gare ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
-(*Gilgamesh* / גלגמיש) — le nom d'un roi que toute la Mésopotamie a chanté. Il règne à [[ʾErekh|ʾÈřèkh]], la ville que la *Genèse* nomme avec Bāvèl (Genèse 10:10).
+(*Gilgamesh* / גלגמיש) — le nom d'un roi que toute la Mésopotamie a chanté. Il règne à [[ʾErekh|ʾÈřèkh]], la ville que la *Genèse* nomme avec [[Bavel|Bāvèl]] (Genèse 10:10).
 
 Voici ce que raconte son épopée. Il fait bâtir la grande muraille, et la ville gémit sous la charge. Il part avec son ami tuer *Khumbaba*, le gardien de la forêt de cèdres. Puis l'ami meurt. Alors il court jusqu'au bout du monde demander comment on échappe à la mort. On lui indique une plante qui rend la jeunesse. ==Il la trouve, et elle lui est aussitôt arrachée.==
 
@@ -40,4 +40,8 @@ Ce que son **shém** touche : les **gibbořīm** et les **nəfīlīm** de *Bə-�
 
 — · גלגמיש
 
+Langue : araméen
+
 Le nom est mésopotamien, écrit en lettres araméennes à Qumrân, sans voyelles. Un fragment finit par un *shin*, l'autre par un *samekh* (גלגמיס, 4Q530). Il ne paraît dans aucun livre du texte hébreu : il n'a pas de numéro.
+
+Nature : personne

@@ -29,4 +29,7 @@ mishpatim · ha-mishpatim · u-mishpatim · we-ha-mishpatim · ka-mishpatim · m
 
 — · מִשְׁפָּטִים
 
+Nature : mot
+Thème : justice et faute
+
 Pluriel de 4941 · *mishpāt*.

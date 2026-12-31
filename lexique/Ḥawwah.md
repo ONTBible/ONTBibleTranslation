@@ -9,7 +9,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *ww* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 *Ḥawwāh* (*Ḥawwāh* / חַוָּה) est le nom que l'**ʾĀdām** donne à sa **ʾishshāh**. Le texte l'explique lui-même :
 
@@ -23,7 +23,7 @@ Regarde quand ce nom arrive. **YHWH** **ʾĔlohīm** vient de dire à l'homme qu
 
 La forme *Ḥawwāh* n'est pas la forme ordinaire de « vivante » en hébreu. C'est peut-être un mot très ancien. Une autre piste existe : en araméen, un mot proche veut dire « serpent », et des chercheurs y ont vu l'origine du nom.
 
-Les sages juifs connaissaient déjà cette ressemblance, et ils en ont joué. Dans *Bereshit Rabbah*, l'un d'eux fait dire à l'homme : le serpent a été ton serpent, et toi, tu as été le mien. ==Le texte biblique, lui, ne donne qu'une explication : la vie.==
+Les sages juifs connaissaient déjà cette ressemblance, et ils en ont joué. Dans *Bereshit Rabbah*, l'un d'eux met ces mots dans la bouche de l'homme : le serpent a été ton serpent, et toi, tu as été le mien. ==Le texte biblique, lui, ne donne qu'une explication : la vie.==
 
 ## Elle parle, elle nomme
 
@@ -43,6 +43,14 @@ Elle y tient une grande place. L'**ʾĀdām** est mourant. Elle part avec [[Shet
 
 Et c'est elle qui ==raconte== aux enfants ce qui s'est passé au jardin. Elle dit qu'à l'instant où elle a mangé, elle s'est vue dépouillée de la gloire dont elle était vêtue.
 
+## En grec
+
+*HÉOU-a* — on appuie sur *HÉOU*.
+
+Le Nouveau Testament l'appelle (*Heua* / Εὕα). Le *ḥ*, que le grec n'a pas, est devenu un souffle, *h*. Le double *w* est devenu la voyelle *u*, et le *h* de la fin n'est pas écrit. Le nom se décline : *Heuan* en *2 Corinthiens* 11:3.
+
+Notre « Ève » vient de là. Le grec garde le son du nom, et « vivant » ne s'y entend plus.
+
 ## Voir aussi
 
 Ses fils : [[Qayin]], [[Hèvèl]], [[Shet|Shéth]].
@@ -56,7 +64,11 @@ Ce que son histoire touche : la **kāvōd** et le *tsèlèm*.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 85 à 87, pour la forme ancienne du nom et la piste du serpent, qu'il présente comme discutée.
 - [*Bereshit Rabbah*, 20, 11](https://www.sefaria.org/Bereshit_Rabbah.20.11), pour le jeu entre *Ḥawwāh* et *ḥiwyā*, « serpent » en araméen.
 - [*La Vie d'Adam et Ève*, version grecque](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html), chapitres 9 à 13 pour le chemin et la bête, 15 à 30 pour son récit.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 2332 · חַוָּה
+G2096 · Εὕα
+
+Nature : personne

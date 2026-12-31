@@ -6,11 +6,11 @@
 
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 Le nom s'écrit (*Lèmèkh* / לֶמֶךְ), et son étymologie se dérobe — les racines proposées restent des conjectures. C'est le même **shém** que porte [[Lamekh-fils-de-Metoushael|Lèmèkh]], dans l'autre lignée. Le texte ne commente pas la rencontre.
 
-Mais elle n'est pas la seule. Les deux listes ont aussi chacune un Ḥănōkh (*Genèse* 4:17 et 5:18). Et d'autres noms s'y ressemblent : [[Qayin]] et Qénān, ʿĪřād et Yèřèd, Məthūshāʾél et [[Metoushelaḥ|Məthūshèlaḥ]]. ==La lignée de [[Shet|Shéth]] n'a pas des noms à part : plusieurs sonnent comme ceux de l'autre.==
+Mais elle n'est pas la seule. Les deux listes ont aussi chacune un Ḥănōkh (*Genèse* 4:17 et 5:18). Et d'autres noms s'y ressemblent : [[Qayin]] et [[Qenan|Qénān]], [[ʿIrad|ʿĪřād]] et [[Yered|Yèřèd]], [[Metoushaʾel|Məthūshāʾél]] et [[Metoushelaḥ|Məthūshèlaḥ]]. ==La lignée de [[Shet|Shéth]] n'a pas des noms à part : plusieurs sonnent comme ceux de l'autre.==
 
 ## Celui qui nomme le repos
 
@@ -30,6 +30,12 @@ Celui de la ligne de [[Qayin]] chante : « *j'ai tué un **ʾīsh** pour ma ble
 
 Les nombres se répondent aussi. Le premier se promet une vengeance ==sept fois== et ==soixante-dix-sept fois== (*Genèse* 4:24). Le second vit ==sept cent soixante-dix-sept ans== (*Genèse* 5:31). Le texte donne les chiffres et n'en tire rien.
 
+## En grec
+
+*LA-mékh* — on appuie sur *LA*.
+
+*Luc* 3:36 l'appelle (*Lamekh* / Λάμεχ). Le *kh* de (*Lèmèkh* / לֶמֶךְ) a sa lettre en grec, le χ, et il est resté. Seule la première voyelle a changé : elle est devenue *a*. Le nom n'a pas de terminaison grecque, et c'est l'article placé devant, *tou*, qui dit « de ».
+
 ## Voir aussi
 
 Le même **shém**, porté par un autre : [[Lamekh-fils-de-Metoushael|Lèmèkh]], et son chant de vengeance.
@@ -38,14 +44,24 @@ Sa maison : [[Metoushelaḥ|Məthūshèlaḥ]] son père, [[Ḥanokh-qui-marche-
 
 Ce que sa parole touche : le **nāḥam**, dont c'est le premier emploi du corpus, et l'*ʾădāmāh* frappée depuis *Bə-řéʾshīth* 3.
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Lamekh-fils-de-Metoushael|Lèmèkh, fils de Məthūshāʾél]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Genèse* 4:15-24 et 5:6-31 y ont été lus côte à côte.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לֶמֶךְ. Ils disent que le sens du nom n'est que conjecture.
 - ==La Septante== de *Genèse* 5:29, lue dans la [traduction anglaise de Brenton](https://biblehub.com/sep/genesis/5.htm) : « This one will cause us to cease from our works ».
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · לֶמֶךְ
+G2984 · Λάμεχ
 
-Le texte hébreu donne un seul numéro au nom, 3929, et deux personnes le portent dans la même *Bə-řéʾshīth*. Aucune des deux fiches ne le prend : toucher le nom de l'une ouvrirait la fiche de l'autre.
+Les dictionnaires donnent un seul numéro à ce nom, 3929, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.
+
+Nature : personne

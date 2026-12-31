@@ -30,4 +30,7 @@ qodashim · ha-qodashim · we-ha-qodashim · ba-qodashim · la-qodashim · qodsh
 
 — · קָדָשִׁים
 
+Nature : mot
+Thème : Temple et offrande
+
 Pluriel de 6944 · *qodèsh*.

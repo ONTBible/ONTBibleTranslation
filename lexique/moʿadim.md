@@ -30,4 +30,7 @@ moʿadim · u-le-moʿadim · la-moʿadim · we-la-moʿadim · la-moʿadot · mo�
 
 — · מוֹעֲדִים
 
+Nature : mot
+Thème : temps et nombres
+
 Pluriel de 4150 · *mōʿéd*.

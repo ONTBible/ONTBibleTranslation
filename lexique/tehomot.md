@@ -30,4 +30,7 @@ tehomot · u-tehomot · ba-tehomot · ki-thomot · u-mi-tehomot
 
 — · תְּהוֹמוֹת
 
+Nature : mot
+Thème : terre et ciel
+
 Pluriel de 8415 · *təhōm*.

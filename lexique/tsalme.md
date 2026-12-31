@@ -28,4 +28,7 @@ tsalme · we-tsalme · tselamaw · tsalmekhem
 
 — · צַלְמֵי
 
+Nature : mot
+Thème : taille et qualité
+
 Pluriel de 6754 · *tsèlèm*.

@@ -31,4 +31,7 @@ kenafayim · khenafayim · kanfe · we-khanfe · kanfehem · we-khanfehem · be-
 
 — · כְּנָפַיִם
 
+Nature : mot
+Thème : corps
+
 Pluriel de 3671 · *kānāf*, à la forme du duel.

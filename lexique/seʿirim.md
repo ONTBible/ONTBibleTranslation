@@ -33,4 +33,7 @@ seʿirim · la-seʿirim · u-seʿirim · we-la-seʿirim · ha-seʿirim · seʿir
 
 — · שְׂעִירִים
 
+Nature : mot
+Thème : bêtes et plantes
+
 Pluriel de 8163 c · *sāʿīř*. Pour les boucs, le même pluriel est celui de 8163 b.

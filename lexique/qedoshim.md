@@ -31,4 +31,7 @@ qedoshim · ha-qedoshim · li-qdoshim · mi-qedoshim · qedoshaw · qədōshīm
 
 — · קְדֹשִׁים
 
+Nature : mot
+Thème : Temple et offrande
+
 Pluriel de 6918 · *qādōsh*.

@@ -33,7 +33,7 @@ La première fois qu'il paraît dans la Bible, les eaux viennent de se retirer :
 
 ## Ce qui est dit ne se reprend pas
 
-[[Yitsḥāq]] a béni le mauvais fils. Il l'apprend, et il tremble. Pourtant il ne retire rien : « *Je l'ai béni ; et béni il sera* » (Genèse 27:33). ʿÉsāw crie, supplie, pleure. ==La parole est partie.==
+[[Yitsḥāq]] a béni le mauvais fils. Il l'apprend, et il tremble. Pourtant il ne retire rien : « *Je l'ai béni ; et béni il sera* » (Genèse 27:33). [[ʿEsaw|ʿÉsāw]] crie, supplie, pleure. ==La parole est partie.==
 
 Un oracle dit la même chose de Dieu : « *Lui,* ʾāmař, *et il ne le ferait pas ?* » (Nombres 23:19).
 
@@ -50,3 +50,6 @@ wa-yoʾmer · wa-yoʾmeru · wa-yoʾmru · wa-ʾomar · ʾamarti · wa-yoʾmer �
 ## Source
 
 559 · אָמַר
+
+Nature : verbe
+Thème : parole

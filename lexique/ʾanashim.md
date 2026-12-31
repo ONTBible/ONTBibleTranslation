@@ -33,4 +33,7 @@ Attaché au mot qui suit, il devient *ʾanshé*, « les hommes de » : *ʾansh
 
 — · אֲנָשִׁים
 
+Nature : mot
+Thème : famille
+
 Pluriel de 376 · *ʾīsh*.

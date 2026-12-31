@@ -32,4 +32,7 @@ reshaʿim · ha-reshaʿim · u-reshaʿim · me-reshaʿim · la-reshaʿim · ba-r
 
 — · רְשָׁעִים
 
+Nature : mot
+Thème : justice et faute
+
 Pluriel de 7563 · *řāshāʿ*.

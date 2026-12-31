@@ -39,7 +39,7 @@ def chemin_sur(vault, relatif):
 
 def section_source(vault, fichier, ancre):
     p = chemin_sur(vault, fichier)
-    nature = documents.FICHIERS.get(fichier, documents.DOSSIERS.get(Path(fichier).parts[0], "document"))
+    nature = documents.FICHIERS.get(fichier, documents.nature_du_dossier(fichier))
     doc = documents.lire(vault, p, nature)
     titres = []
     for i, _, _ in documents.sections(doc):
@@ -217,7 +217,8 @@ def dossier(vault, tache, limite=8, budget=24000):
         sortie["notices"].append(n)
         utilises += taille
     if mots:
-        bruts = documents.chercher(vault, " ".join(mots), limite * 3, un_des_mots=True)["resultats"]
+        bruts = documents.chercher(vault, " ".join(mots), limite * 3, un_des_mots=True,
+                                     noms_cites_seulement=True)["resultats"]
         comptes = Counter()
         for brut in bruts:
             if comptes[brut["fichier"]] >= 2:

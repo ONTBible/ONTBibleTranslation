@@ -29,4 +29,7 @@ shedim · la-shedim
 
 — · שֵׁדִים
 
+Nature : mot
+Thème : Temple et offrande
+
 Pluriel de 7700 · *shéd*.

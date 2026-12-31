@@ -30,4 +30,7 @@ yadayim · ha-yadayim · yede · yadei · yadaw · ʾet-yadaw · yadeha · yadek
 
 — · יָדַיִם
 
+Nature : mot
+Thème : corps
+
 Duel de 3027 · *yād*.

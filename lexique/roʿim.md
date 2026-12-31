@@ -30,4 +30,7 @@ roʿim · ha-roʿim · we-roʿim · we-ha-roʿim · la-roʿim · roʿe · roʿeh
 
 — · רֹעִים
 
+Nature : mot
+Thème : métiers et commerce
+
 Pluriel de 7462 b · *řoʿèh*.

@@ -23,7 +23,7 @@ Voici un emploi qui étonne. [[ʾAvřām]] lève la main vers **YHWH** et jure d
 
 La phrase s'arrête là. Pourtant tout le monde comprend : ==« je ne prendrai rien »==. Dans un serment, *ʾim* veut dire « certainement pas ».
 
-Pourquoi ? On l'explique souvent ainsi : la suite est passée sous silence. *Si je fais cela… que le malheur vienne sur moi.* On la voit parfois à moitié. ʿÉlī dit au jeune Shəmūʾél : « *Qu'ainsi te fasse* **ʾĔlohīm**, *et plus encore, ==si== tu me caches un mot* » (1 Samuel 3:17). Les grammairiens préviennent toutefois que l'explication n'est pas sûre.
+Pourquoi ? On l'explique souvent ainsi : la suite est passée sous silence. *Si je fais cela… que le malheur vienne sur moi.* On la voit parfois à moitié. [[ʿEli-kohen-à-Shiloh|ʿÉlī]] dit au jeune [[Shemuʾel|Shəmūʾél]] : « *Qu'ainsi te fasse* **ʾĔlohīm**, *et plus encore, ==si== tu me caches un mot* » (1 Samuel 3:17). Les grammairiens préviennent toutefois que l'explication n'est pas sûre.
 
 **YHWH** jure de la même manière : « *==Si== ils entrent dans mon repos…* » (Psaume 95:11). Autrement dit : ils n'y entreront pas.
 
@@ -44,3 +44,6 @@ Ajoute *loʾ*, « ne pas », et le serment se retourne. *ʾIm loʾ* veut dire 
 ## Source
 
 518 a · אִם
+
+Nature : mot
+Thème : petits mots

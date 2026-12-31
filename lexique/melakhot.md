@@ -32,4 +32,7 @@ melakhot · məlākhōth
 
 — · מְלָכוֹת
 
+Nature : mot
+Thème : royauté et guerre
+
 Pluriel de 4436 · *malkāh*.

@@ -32,4 +32,7 @@ tsiyyim · le-tsiyyim
 
 — · צִיִּים
 
+Nature : mot
+Thème : bêtes et plantes
+
 Pluriel de 6728 · *tsiyyī*.

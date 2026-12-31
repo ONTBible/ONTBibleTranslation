@@ -35,4 +35,7 @@ gevurot · bi-gvurot · gevurotekha · u-gevurotekha · we-khi-gvurotekha · gev
 
 — · גְּבוּרוֹת
 
+Nature : mot
+Thème : royauté et guerre
+
 Pluriel de 1369 · *gəvūřāh*.

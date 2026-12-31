@@ -33,4 +33,7 @@ nistarot · Nistarot · ha-nistarot · mi-nistarot · ha-nistarim · we-ha-nista
 
 — · נִסְתָּרוֹת
 
+Nature : mot
+Thème : pensée et désir
+
 Pluriel de 5641 · *nistāř*.

@@ -30,4 +30,7 @@ yamim · ha-yamim · ba-yamim · mi-yamim · le-yamim · u-le-yamim · yeme · b
 
 — · יָמִים
 
+Nature : mot
+Thème : temps et nombres
+
 Pluriel de 3117 · *yōm*.

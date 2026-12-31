@@ -9,7 +9,7 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 Le nom finit par **ʾÉl**. C'est ==le premier de cette lignée== à porter ce mot. Le début est plus difficile, et on en discute.
 
@@ -52,3 +52,5 @@ Məḥūyāʾél
 ## Source
 
 4232 · מְחוּיָאֵל
+
+Nature : personne

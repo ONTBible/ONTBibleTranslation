@@ -32,4 +32,7 @@ Il finit en *-ōth*, comme beaucoup de féminins, et reste pourtant masculin. Pl
 
 — · אָבוֹת
 
+Nature : mot
+Thème : famille
+
 Pluriel de 1 · *ʾāv*.

@@ -32,4 +32,7 @@ shofetim · ha-shofetim · we-shofetim · la-shofetim · shofete · shofetehem �
 
 — · שֹׁפְטִים
 
+Nature : mot
+Thème : justice et faute
+
 Pluriel de 8199 · *shofét*.

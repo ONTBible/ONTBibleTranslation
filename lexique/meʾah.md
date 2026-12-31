@@ -50,3 +50,6 @@ meʾah · meʾat
 ## Source
 
 3967 · מֵאָה
+
+Nature : mot
+Thème : temps et nombres

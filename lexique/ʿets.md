@@ -51,9 +51,11 @@ Ce dernier verset ajoute une phrase curieuse, que l'on peut lire comme une quest
 
 ## Formes
 
-ʿets · ʿetz · ʿetsim · ʿatsei · ʿets gofer · ʿets ha-ḥayyim ·
-ʿets ha-daʿat
+ʿets · ʿetz · ʿetsim · ʿatsei · ʿets gofer · ʿets ha-ḥayyim · ʿets ha-daʿat
 
 ## Source
 
 6086 · עֵץ
+
+Nature : mot
+Thème : bêtes et plantes
