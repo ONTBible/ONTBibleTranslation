@@ -14,7 +14,7 @@ Le nom est bâti sur *pas*, « tout », et sur *krateō*, « dominer, tenir e
 
 ### Les armées
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie beaucoup : 136 emplois comparés. Dans 117 d'entre eux, l'hébreu a *tsāvāʾ*, « l'armée », surtout dans la formule « **YHWH** *des armées* », (*tsəvāʾōth* / צְבָאוֹת | *pantokratōr* / παντοκράτωρ). Quinze autres fois, c'est le nom *Shadday*. L'hébreu fait voir des troupes rangées. Le grec ne garde que celui qui les commande.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie beaucoup : 136 emplois comparés. Dans 117 d'entre eux, l'hébreu a *tsāvāʾ*, « l'armée », surtout dans la formule « **YHWH** *des armées* », (*tsəvāʾōth* / צְבָאוֹת | *pantokratōr* / παντοκράτωρ). Quinze autres fois, c'est le nom **Shadday**. L'hébreu fait voir des troupes rangées. Le grec ne garde que celui qui les commande.
 
 ### Dans l'Apocalypse
 

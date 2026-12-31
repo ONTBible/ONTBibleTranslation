@@ -35,7 +35,7 @@ Trois fois, sur trois hauteurs, [[Balaq|Bālāq]] bâtit sept autels. Trois fois
 
 « *Comment vouerais-je au malheur celui qu'**ʾÉl** n'y a pas voué ?* » (*Nombres* 23:8). « *Voici un peuple qui demeure à part, et ne se compte pas parmi les* **gōyim** » (23:9). « *Qu'elles sont* **tōv**, *tes tentes, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], tes demeures, [[Yisraʾel|Yisřāʾél]]* » (24:5). Et le dernier : « *je le vois, mais pas maintenant ; je le regarde, mais pas de près : une étoile est en marche hors de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], un sceptre se lève hors de [[Yisraʾel|Yisřāʾél]]* » (24:17).
 
-Il se présente lui-même ainsi : « *parole de l'homme à l'œil* shəthum ; *parole de celui qui entend les paroles d'**ʾÉl**, qui voit la vision de Shadday* » (24:3-4). *Shəthum* ne paraît que dans ces deux poèmes, et les anciens traducteurs se contredisent. La Septante comprend ==« celui qui voit vraiment »==, et Rashi un œil ==percé, ouvert==. La Vulgate comprend l'inverse : un œil ==bouché==. L'homme qui voit la vision n'a pas vu l'épée au milieu de sa route : le récit porte les deux. Et le verbe de la vision est *ḥāzāh* — celui du **ḥozèh**.
+Il se présente lui-même ainsi : « *parole de l'homme à l'œil* shəthum ; *parole de celui qui entend les paroles d'**ʾÉl**, qui voit la vision de* **Shadday** » (24:3-4). *Shəthum* ne paraît que dans ces deux poèmes, et les anciens traducteurs se contredisent. La Septante comprend ==« celui qui voit vraiment »==, et Rashi un œil ==percé, ouvert==. La Vulgate comprend l'inverse : un œil ==bouché==. L'homme qui voit la vision n'a pas vu l'épée au milieu de sa route : le récit porte les deux. Et le verbe de la vision est *ḥāzāh* — celui du **ḥozèh**.
 
 ## Ce qu'il est, et ce qu'il n'est pas
 

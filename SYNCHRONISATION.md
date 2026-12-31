@@ -14884,4 +14884,20 @@ qu'il publie. Elle se refait sur les fichiers en ligne.
 |---|---|
 | `ONTBibleTranslation` | une fiche de nom neuve déclare sa nature ; `scripts/verifier-les-personnes.py` est dans la CI |
 | `ONTBibleApp` | rien |
-| `ONTBibleWebapp` | dans le fichier de noms de la 1.0.10, rendre en texte simple un nom dont la fiche n'est pas envoyée ; traduire la phrase neuve des mises à jour du corpus |
+| `ONTBibleWebapp` | fait le jour même (#560) : dans `shemot.json`, un nom sans fiche est publié en texte simple. Relu en ligne : aucun lien mort. Reste à traduire la phrase neuve des mises à jour du corpus |
+
+## 31 décembre 2026 — les noms de YHWH ont leur fiche
+
+**Ce qui traverse** : vingt et une fiches neuves, en or, avec `Nature : nom divin` :
+*Shadday*, *ʿÈlyōn*, *YHWH Tsəvāʾōth*, *ʾÉl Ḥay*… Gloire a donné son accord.
+
+- Leur clé est en minuscules (`yhwh-tsevaʾot`) : avec une majuscule, le pipeline
+  les rangerait parmi les noms propres.
+- *Shadday* et *ʿÈlyōn* employés seuls ouvrent leur propre fiche, non plus celle
+  de `ʾel-shaddai` ou de `ʾel-ʿelyon`.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | rien de plus |
+| `ONTBibleApp` | rien : la 1.0.10 et la 1.1.0 lisent ces fiches |
+| `ONTBibleWebapp` | traduire la phrase neuve des mises à jour du corpus |
