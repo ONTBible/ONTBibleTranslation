@@ -45,6 +45,10 @@ L'ONT donne ce nom aux textes où elle pose, une fois, ce qu'elle tient pour ét
 
 Le graveur, lui, ne peut rien ==ajouter==. S'il se trompe, il creuse davantage, ou il recommence ailleurs. C'est pourquoi chaque **ḥuqqāh** de l'ONT finit en disant ==où elle cesse de tenir toute seule==.
 
+## Le pluriel
+
+Au pluriel : **ḥuqqōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, vers 1008. **Ḥuqqāh** y paraît une centaine de fois, *ḥoq* environ 130. Les emplois ont été comptés, et le verbe *ḥāqaq* regardé verset par verset.

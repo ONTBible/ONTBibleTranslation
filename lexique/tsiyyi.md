@@ -57,6 +57,10 @@ Un autre mot s'écrit presque pareil : *tsī* (צִי), ==le navire==. Il paraî
 
 En *Daniel* 11:30, son pluriel s'écrit ==exactement comme le nôtre==, mêmes lettres et mêmes voyelles : « *des navires de [[Kittīm]] viendront contre lui* » (*ū-vāʾū vō tsiyyīm Kittīm* / וּבָאוּ בוֹ צִיִּים כִּתִּים). Rien dans la lettre ne sépare les deux mots. Seul le sens les sépare.
 
+## Le pluriel
+
+Au pluriel : **tsiyyīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît six fois : *Ésaïe* 13:21, 23:13 et 34:14, *Jérémie* 50:39, *Psaumes* 72:9 et 74:14. La terre sèche, *tsiyyāh*, y paraît seize fois.
@@ -66,7 +70,7 @@ En *Daniel* 11:30, son pluriel s'écrit ==exactement comme le nôtre==, mêmes l
 
 ## Formes
 
-tsiyyi · tsiyyim · le-tsiyyim
+tsiyyi
 
 ## Source
 

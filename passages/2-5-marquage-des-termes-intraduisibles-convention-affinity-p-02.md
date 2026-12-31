@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 2. Empreinte de la section : `e6a450a4a6c36ca1`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 2. Empreinte de la section : `150dfd829ce28063`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Liste complète des termes à baliser :**
 - `**ʾElohim**` / `**ʾelohim**`
@@ -20,12 +20,12 @@
   **nèfèsh** », « une **nèfèsh** vivante ». Décision de l'auteur du 23 décembre
   2026.
 - `**Neshamah**` / `**neshamah**`
-- `**ʾishshah**` / `**ʾIshshah**` et formes dérivées : `**ʾishto**`, `**ʾeshet**`, `**neshei**` (pluriel construit), `**nashim**` (pluriel absolu)
-- `**ʾish**` / `**ʾIsh**` et formes dérivées : `**ʾanashim**` (pluriel absolu), `**ʾanshei**` (pluriel construit) — **RÈGLE DE DÉDUCTION : toute forme dérivée d'un terme intraduisible est elle-même intraduisible. Ne jamais rendre *anashim* par "hommes".**
-- `**Shem**` / `**Shemot**` (pluriel) quand c'est le concept — ==en minuscule, `**shem**`, sauf le **Shem** de **YHWH**==, décision de l'auteur du 16 décembre 2026 (voir « La majuscule d'un intraduisible », après cette liste). La règle précédente faisait dépendre la majuscule du déterminant qui précédait — *le, son, leur…* — et rien de ce qu'elle distinguait n'était dans le mot
+- `**ʾishshah**` / `**ʾIshshah**` et formes dérivées : `**ʾishto**`, `**ʾeshet**` — au pluriel, qui a sa fiche : *nashim*, construit *neshei*
+- `**ʾish**` / `**ʾIsh**` — au pluriel, qui a sa fiche : *ʾanashim*, construit *ʾanshei* — **RÈGLE DE DÉDUCTION : toute forme dérivée d'un terme intraduisible est elle-même intraduisible. Ne jamais rendre *anashim* par "hommes".**
+- `**Shem**` (pluriel *Shemot*, qui a sa fiche) quand c'est le concept — ==en minuscule, `**shem**`, sauf le **Shem** de **YHWH**==, décision de l'auteur du 16 décembre 2026 (voir « La majuscule d'un intraduisible », après cette liste). La règle précédente faisait dépendre la majuscule du déterminant qui précédait — *le, son, leur…* — et rien de ce qu'elle distinguait n'était dans le mot
 - `**kavod**` / `**Kavod**`
 - `**Tahor**` / `**tahor**` / `**loʾ tahor**`
-- `**ʿOlah**` / `**ʿolah**` / `**ʿOlot**` / `**ʿolot**`
+- `**ʿOlah**` / `**ʿolah**` (pluriel *ʿOlot*, *ʿolot*, qui a sa fiche)
 - ==La périphrase « l'Être façonné du sol » est retirée le 28 septembre 2026==, sur décision de l'auteur. Elle rendait le générique *ha-adam* dans *Bereshit* 1-7 et dans tout récit antédiluvien, ==pour faire voir l'étymologie== *ʾadamah* → *ʾadam* que le français ne peut pas faire entendre.
   ==Elle a été retirée parce qu'elle faisait l'inverse de ce qu'elle promettait.== Deux motifs, et le second est le plus fort :
   ==elle ferme ce que l'hébreu laisse ouvert==. « L'Être façonné du sol » affirme *ceci est l'espèce, pas quelqu'un* — c'est la troisième fermeture du §4.11, après la majuscule et la minuscule, et ==la plus visible des trois==. Or la tension entre le personnage et l'espèce est ==ce que le texte porte==, et le §4.11 commande de la restituer ;

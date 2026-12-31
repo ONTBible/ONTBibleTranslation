@@ -78,6 +78,10 @@ Le même verset donne ensuite des noms, et le dernier est *sař shālōm* (*sař
 
 Le français dit « Prince de la paix », et chaque mot y déplace quelque chose. « Prince » fait une naissance, « paix » fait une absence. L'hébreu dit ==celui qui répond d'un domaine==, et ce domaine est le **shālōm** : l'état où plus rien ne manque. Le verset commence par une naissance et finit par une charge. L'enfant naît, mais la *misřāh*, on la lui pose sur l'épaule.
 
+## Le pluriel
+
+Au pluriel : **sāřīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 421 emplois y sont comptés un par un : 266 sont construits, 57 portent un suffixe.
@@ -87,7 +91,7 @@ Le français dit « Prince de la paix », et chaque mot y déplace quelque cho
 
 ## Formes
 
-sar · sarim · sarei · ha-sar · ha-sarim · sareihem · sarkhem · sarei Farʿoh · Sar · sāřé Fařʿoh
+sar · ha-sar · sarkhem · sarei Farʿoh · Sar · sāřé Fařʿoh
 
 ## Source
 

@@ -42,6 +42,10 @@ Le choix du mot ne prouve rien à lui seul, puisque **ʾèḥād** est le « un
 
 **bāsāř ʾèḥād**, la chair une.
 
+## Le pluriel
+
+Au pluriel : **ʾăḥādīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. **ʾÈḥād** y paraît 970 fois et *yāḥīd* 12 fois, comptées une par une.

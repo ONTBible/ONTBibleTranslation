@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 12. Empreinte de la section : `e6a450a4a6c36ca1`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 12. Empreinte de la section : `150dfd829ce28063`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Restent en italique : une phrase hébraïque citée (trois mots ou plus), le titre
 d'un livre, les consonnes d'une racine (*q-d-sh*), le nom d'une lettre ou d'une

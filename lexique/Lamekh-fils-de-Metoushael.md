@@ -12,11 +12,11 @@ Le nom s'écrit (*Lèmèkh* / לֶמֶךְ), et son étymologie se dérobe — c
 
 ## Le premier à rompre la mesure
 
-Il est le premier dont le texte dise qu'il prend ==deux **ʾishshāh**== (*Genèse* 4:19) — [[ʿĀdāh]] et [[Tsillāh]] — là où tout le récit tenait le lien à deux, *ʾīsh* et *ʾishshāh*, os de mes os. Le texte le rapporte sans un mot de jugement. C'est sa manière quand il tient quelque chose de lourd : il pose, et il attend que la suite parle.
+Il est le premier dont le texte dise qu'il prend ==deux **nāshīm**== (*Genèse* 4:19) — [[ʿĀdāh]] et [[Tsillāh]] — là où tout le récit tenait le lien à deux, *ʾīsh* et *ʾishshāh*, os de mes os. Le texte le rapporte sans un mot de jugement. C'est sa manière quand il tient quelque chose de lourd : il pose, et il attend que la suite parle.
 
 ## Un chant de sang
 
-Et la suite parle. Le premier chant du corpus, l'**ʾĀdām** l'avait dit devant son **ʾishshāh** : os de mes os (*Genèse* 2:23). Celui-ci aussi s'adresse à des **ʾishshāh**, et voici ce qu'il chante (*Genèse* 4:23-24) :
+Et la suite parle. Le premier chant du corpus, l'**ʾĀdām** l'avait dit devant son **ʾishshāh** : os de mes os (*Genèse* 2:23). Celui-ci aussi s'adresse à des **nāshīm**, et voici ce qu'il chante (*Genèse* 4:23-24) :
 
 > « *J'ai tué un **ʾīsh** pour ma blessure, un enfant pour ma meurtrissure.* »
 > « *Si [[Qayin]] est vengé sept fois, ==Lèmèkh== le sera soixante-dix-sept fois.* »
@@ -39,7 +39,7 @@ Le corpus ne dit pas que l'un cause l'autre. Il les pose côte à côte, et se t
 
 Le même **shém**, porté par un autre : le [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] de la ligne de [[Shet|Shéth]], père de [[Noaḥ]] — celui qui nomme son fils en disant qu'il les **nāḥam**era. Le texte hébreu ne dit rien de la rencontre des deux noms. Mais les nombres se répondent : l'un se veut vengé « *soixante-dix-sept fois* », l'autre vit sept cent soixante-dix-sept ans (*Genèse* 5:31). Et un maître ancien a fait se rejoindre les deux maisons. Rabbi Abba bar Kahana dit que [[Naʿamah|Naʿămāh]], la fille de celui-ci, devint l'**ʾishshāh** de [[Noaḥ]], le fils de l'autre. D'autres maîtres n'étaient pas d'accord. ==Pour Rabbi Abba, les deux lignées finissent dans la même arche.==
 
-Sa maison : [[Metoushaʾel|Məthūshāʾél]] son père, [[ʿĀdāh]] et [[Tsillāh]] ses **ʾishshāh**, et leurs quatre enfants.
+Sa maison : [[Metoushaʾel|Məthūshāʾél]] son père, [[ʿĀdāh]] et [[Tsillāh]] ses **nāshīm**, et leurs quatre enfants.
 
 Ce que son chant touche : le signe posé sur [[Qayin]], et le *ḥāmās* qui remplira la Terre avant le **mabbūl**.
 

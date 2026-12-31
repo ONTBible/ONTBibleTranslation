@@ -36,6 +36,10 @@ Le texte n'appelle jamais [[ʾAvřāhām]] **tsaddīq**. Il dit autre chose. [[�
 
 Plus tard, c'est lui qui plaide avec ce mot, devant [[Sedom|Sədom]] : « *vas-tu emporter le **tsaddīq** avec le **řāshāʿ** ?* », *Genèse* 18:23. Le mot revient sept fois dans la négociation. Tout tient à ceux-là : ==dix personnes d'aplomb, et la ville restait debout==.
 
+## Le pluriel
+
+Au pluriel : **tsaddīqīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 206 fois. Les versets cités ici y ont été relus un par un.

@@ -39,6 +39,10 @@ Un jour, deux cent cinquante hommes présentent de l'encens sans en avoir le dro
 
 *qādōsh*, le mot qui qualifie. *qādash*, le verbe. **tāhōř**, l'état qui permet d'approcher. **Řūaḥ ha-Qodèsh**, qui porte ce mot dans son nom.
 
+## Le pluriel
+
+Au pluriel : **qodāshīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 466 fois. La première est en *Exode* 3:5 ; aucune n'est dans la *Genèse*.

@@ -56,6 +56,10 @@ Aucun verset n'emploie le mot **kəlī** pour dire où la **Řūaḥ** de **YHWH
 
 **kālāh**, dont on l'a souvent rapproché. **qodèsh**, l'état de ce qui est mis à part. **ʿōlām**, ce qui échappe au regard. **ḥokhmāh**, le savoir-faire de l'artisan.
 
+## Le pluriel
+
+Au pluriel : **kélīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 325 fois. Le seul verset où il voisine avec le mot **řūaḥ** est Osée 13:15, et il y est question du vent d'orient.

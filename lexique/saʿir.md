@@ -67,6 +67,10 @@ Les premiers traducteurs grecs ont eux aussi choisi, et pas deux fois pareil. Da
 
 L'hébreu tient ce que le français sépare. C'est pourquoi l'ONT traduit le bouc, qui est une bête, et garde **sāʿīř** en hébreu ==là où le mot désigne ces êtres, et non la bête==.
 
+## Le pluriel
+
+Au pluriel : **səʿīřīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 59 fois : 2 pour l'homme velu, 53 pour le bouc, 4 pour ces êtres (*Lévitique* 17:7, *2 Chroniques* 11:15, *Ésaïe* 13:21 et 34:14).
@@ -77,7 +81,7 @@ L'hébreu tient ce que le français sépare. C'est pourquoi l'ONT traduit le bou
 
 ## Formes
 
-saʿir · seʿirim · la-seʿirim · u-seʿirim · we-saʿir · we-la-seʿirim · Saʿir · Seʿirim · səʿīřīm
+saʿir · we-saʿir · Saʿir
 
 ## Source
 

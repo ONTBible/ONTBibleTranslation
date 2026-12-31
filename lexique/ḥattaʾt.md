@@ -39,6 +39,10 @@ Deux fois, le texte écrit le mot avec une autre finale : *ḥattāʾāh* (חַ�
 
 La faute de [[Sedom|Sədom]] et de [[ʿAmorah|ʿĂmořāh]], elle, est bien une **ḥattāʾth** : « *leur* **ḥattāʾth** *est très lourde* » (*ḥattāʾthām kī khāvədāh məʾod* / חַטָּאתָם כִּי כָבְדָה מְאֹד), Genèse 18:20. L'hébreu la pèse, comme on pèse un fardeau.
 
+## Le pluriel
+
+Au pluriel : **ḥattāʾōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 294 emplois y sont comptés un par un, dont 292 en *ḥattāʾth* et 2 en *ḥattāʾāh*.
@@ -48,7 +52,7 @@ La faute de [[Sedom|Sədom]] et de [[ʿAmorah|ʿĂmořāh]], elle, est bien une 
 
 ## Formes
 
-ḥattāʾāh · ḥattāʾth
+ḥattāʾāh · ḥattāʾth · ḥattaʾim
 
 ## Source
 

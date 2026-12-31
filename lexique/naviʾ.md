@@ -49,6 +49,10 @@ La lettre aux Éphésiens, écrite en grec, distribue les offices : les uns envo
 
 C'est aussi pourquoi l'ONT appelle *Gəvūřōth ha-Nəvīʾīm* le livre qu'on nomme d'ordinaire « Actes des apôtres ». Les **gəvūřōth** sont celles de **YHWH**, accomplies ==à travers== ses envoyés.
 
+## Le pluriel
+
+Au pluriel : **nəvīʾīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 316 fois, dont 95 chez Yiřməyāhū ; *nəvīʾāh*, 6 fois.
@@ -59,7 +63,7 @@ C'est aussi pourquoi l'ONT appelle *Gəvūřōth ha-Nəvīʾīm* le livre qu'on 
 
 ## Formes
 
-naviʾ · neviʾim · Neviʾim · nəvīʾīm
+naviʾ
 
 ## Source
 

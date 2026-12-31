@@ -42,6 +42,10 @@ L'aile, le pan, le coin : à chaque fois, ==ce qui s'étend jusqu'au bord==.
 
 *ʿōf*, ce qui vole. **kəřūv**, le gardien aux ailes étendues. **bəřīth**, l'engagement que le geste du manteau accompagne chez [[Yeḥezqeʾl|Yəḥèzqéʾl]].
 
+## Le pluriel
+
+Au duel : **kənāfayim**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 109 fois.

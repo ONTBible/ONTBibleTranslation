@@ -55,6 +55,10 @@ De là vient le nom que l'ONT donne au livre des Actes : *Gəvūřōth ha-Nəvī
 
 **gibbōř**, l'homme qui l'emporte. **gāvař**, le verbe. **ʿétsāh**, le dessein qui va avec elle. **ḥokhmāh**, que le sage lui préfère.
 
+## Le pluriel
+
+Au pluriel : **gəvūřōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 61 fois, dont 17 dans les *Psaumes*.
@@ -63,7 +67,7 @@ De là vient le nom que l'ONT donne au livre des Actes : *Gəvūřōth ha-Nəvī
 
 ## Formes
 
-gəvūřāh · gəvūřōth
+gəvūřāh
 
 ## Source
 

@@ -41,6 +41,10 @@ Le jeu est donc voulu. Le texte rapproche deux mots étrangers l'un à l'autre, 
 
 En français, l'ONT écrit « *sa* **ʾishshāh** », « *ma* **ʾishshāh** », jamais « son » ni « mon », même devant la voyelle. L'oreille accroche un peu. Mais on n'oublie pas qui est là.
 
+## Le pluriel
+
+Au pluriel : **nāshīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 781 fois, dont 152 dans la *Genèse*. Les 21 emplois d'*ʿézèř* et les 16 emplois de *bānāh* dans la *Genèse* ont été lus un par un.
@@ -49,7 +53,7 @@ En français, l'ONT écrit « *sa* **ʾishshāh** », « *ma* **ʾishshāh**�
 
 ## Formes
 
-ʾishto · ʾeshet · neshei · nashim · nəshé · ʾéshèth
+ʾishto · ʾeshet · ʾéshèth
 
 ## Source
 

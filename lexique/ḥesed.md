@@ -40,6 +40,10 @@ Et [[Naʿomi|Noʿŏmī]], veuve, sans fils, dit à ses deux belles-filles : « 
 
 Le mot paraît d'abord dans la bouche d'un homme qui fuit. [[Lot|Lōt]] sort de [[Sedom|Sədom]] et dit : « *tu as fait grand le ḥèsèd que tu as fait avec moi, en gardant en vie ma **nèfèsh*** » (Genèse 19:19). Quelqu'un l'a pris par la main, et il est vivant.
 
+## Le pluriel
+
+Au pluriel : **ḥăsādīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 245 fois, dont 127 dans les Psaumes.

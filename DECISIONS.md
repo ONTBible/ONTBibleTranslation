@@ -10,9 +10,9 @@ désigné, et cet index n'en est qu'une table.*
 | Où | Ligne | Ce qui est en attente |
 |---|---:|---|
 | `CLAUDE.md` | 960 | pas : c'est un arbitrage verset par verset, réservé à l'auteur. |
-| `CLAUDE.md` | 2343 | À trancher par l'auteur ; |
-| `CLAUDE.md` | 2546 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
-| `CLAUDE.md` | 2640 | À trancher par l'auteur : ce document ne dit rien du het final, et c'est |
+| `CLAUDE.md` | 2360 | À trancher par l'auteur ; |
+| `CLAUDE.md` | 2563 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
+| `CLAUDE.md` | 2657 | À trancher par l'auteur : ce document ne dit rien du het final, et c'est |
 | `SYNCHRONISATION.md` | 3294 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
 | `SYNCHRONISATION.md` | 4963 | À trancher par l'auteur, et par lui seul : le §2.10 le dit, un homographe est |
 | `SYNCHRONISATION.md` | 8486 | À trancher par l'auteur : la règle du 21 septembre est sa décision, et la |
@@ -37,7 +37,7 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 330 | `YHWH ʾElohim`. Décision de l'auteur du 16 septembre 2026. Le témoin y écrit |
 | `CLAUDE.md` | 372 | Le construit ne s'absorbe pas — décision de l'auteur du 26 septembre 2026. |
 | `CLAUDE.md` | 394 | …ne. Premier emploi Genèse 3:24. Décision de l'auteur du 16 décembre 2026 : un intraduisible, non… |
-| `CLAUDE.md` | 396 | …`parashiyyot` (פָּרָשִׁיּוֹת) — décision de l'auteur du 16 décembre 2026 : le yod porte un dages… |
+| `CLAUDE.md` | 396 | …l parashiyyot (פָּרָשִׁיּוֹת) — décision de l'auteur du 16 décembre 2026 : le yod porte un dages… |
 | `CLAUDE.md` | 449 | lire : décision de l'auteur du 30 décembre 2026 (« Tout mot translittéré |
 | `CLAUDE.md` | 474 | Le mot d'or s'écrira *ʾèřèts*, décision de l'auteur du 23 décembre 2026 : |
 | `CLAUDE.md` | 511 | …r. Le profil de Haran et Ḥaran. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, … |
@@ -46,25 +46,26 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 545 | intraduisibles, décision de l'auteur du 20 août 2026, et se balisent partout où |
 | `CLAUDE.md` | 780 | La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026. |
 | `CLAUDE.md` | 839 | Tout mot translittéré s'ouvre — décision de l'auteur du 30 décembre 2026. |
-| `CLAUDE.md` | 1253 | Aucun lecteur ne voit nos règles — décision de l'auteur du 23 décembre 2026 : |
-| `CLAUDE.md` | 1272 | La fiche dit d'où elle le sait — décision de l'auteur du 23 décembre 2026 : |
-| `CLAUDE.md` | 1555 | décision de l'auteur du 16 décembre 2026.** Dans une trentaine de chapitres, |
-| `CLAUDE.md` | 1588 | liste** — décision de l'auteur du 17 décembre 2026, qui voit très mal : un vrai |
-| `CLAUDE.md` | 1739 | C'est la décision de l'auteur du 16 décembre 2026, l'après-midi : elle revient |
-| `CLAUDE.md` | 1759 | Yeshuaʿ* suit la règle, décision de l'auteur du 16 décembre 2026, le |
-| `CLAUDE.md` | 1947 | Décision de l'auteur du 8 septembre 2026. Le ה final se translittère `h` : |
-| `CLAUDE.md` | 2161 | C'est le `v` français. Décision de l'auteur du 16 décembre 2026 : *« Vav |
-| `CLAUDE.md` | 2274 | Décision de l'auteur du 4 décembre 2026, et elle tranche un cas que la |
-| `CLAUDE.md` | 2429 | Décision de l'auteur du 12 septembre 2026, prise sur la mesure. Le corpus |
-| `CLAUDE.md` | 2462 | Décision de l'auteur du 12 septembre 2026. Le corpus écrivait ==la même |
-| `CLAUDE.md` | 2645 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
-| `CLAUDE.md` | 2981 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
-| `CLAUDE.md` | 3177 | Décision de l'auteur du 16 décembre 2026 : *« toutes les quotes je les veux |
-| `CLAUDE.md` | 3234 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
-| `CLAUDE.md` | 3411 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
-| `CLAUDE.md` | 3703 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
-| `CLAUDE.md` | 3769 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
-| `CLAUDE.md` | 3852 | Décision de l'auteur du 31 décembre 2026, prise en relisant Tōlədōth face à |
+| `CLAUDE.md` | 1043 | Chaque pluriel a sa fiche — décision de l'auteur du 31 décembre 2026. Ses |
+| `CLAUDE.md` | 1270 | Aucun lecteur ne voit nos règles — décision de l'auteur du 23 décembre 2026 : |
+| `CLAUDE.md` | 1289 | La fiche dit d'où elle le sait — décision de l'auteur du 23 décembre 2026 : |
+| `CLAUDE.md` | 1572 | décision de l'auteur du 16 décembre 2026.** Dans une trentaine de chapitres, |
+| `CLAUDE.md` | 1605 | liste** — décision de l'auteur du 17 décembre 2026, qui voit très mal : un vrai |
+| `CLAUDE.md` | 1756 | C'est la décision de l'auteur du 16 décembre 2026, l'après-midi : elle revient |
+| `CLAUDE.md` | 1776 | Yeshuaʿ* suit la règle, décision de l'auteur du 16 décembre 2026, le |
+| `CLAUDE.md` | 1964 | Décision de l'auteur du 8 septembre 2026. Le ה final se translittère `h` : |
+| `CLAUDE.md` | 2178 | C'est le `v` français. Décision de l'auteur du 16 décembre 2026 : *« Vav |
+| `CLAUDE.md` | 2291 | Décision de l'auteur du 4 décembre 2026, et elle tranche un cas que la |
+| `CLAUDE.md` | 2446 | Décision de l'auteur du 12 septembre 2026, prise sur la mesure. Le corpus |
+| `CLAUDE.md` | 2479 | Décision de l'auteur du 12 septembre 2026. Le corpus écrivait ==la même |
+| `CLAUDE.md` | 2662 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
+| `CLAUDE.md` | 2998 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
+| `CLAUDE.md` | 3194 | Décision de l'auteur du 16 décembre 2026 : *« toutes les quotes je les veux |
+| `CLAUDE.md` | 3251 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
+| `CLAUDE.md` | 3428 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
+| `CLAUDE.md` | 3720 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
+| `CLAUDE.md` | 3786 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
+| `CLAUDE.md` | 3869 | Décision de l'auteur du 31 décembre 2026, prise en relisant Tōlədōth face à |
 | `PROPOSITIONS.md` | 3 | Décision de l'auteur du 21 septembre 2026. Toute PR s'inscrit ici, **par |
 | `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
 | `PROPOSITIONS.md` | 896 | Pourquoi. Décision de l'auteur du 16 décembre 2026, l'après-midi, prise |
@@ -80,7 +81,7 @@ désigné, et cet index n'en est qu'une table.*
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 17 | `YHWH ʾElohim`. Décision de l'auteur du 16 septembre 2026. Le témoin y écrit |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 59 | Le construit ne s'absorbe pas — décision de l'auteur du 26 septembre 2026. |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 81 | …ne. Premier emploi Genèse 3:24. Décision de l'auteur du 16 décembre 2026 : un intraduisible, non… |
-| `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 83 | …`parashiyyot` (פָּרָשִׁיּוֹת) — décision de l'auteur du 16 décembre 2026 : le yod porte un dages… |
+| `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 83 | …l parashiyyot (פָּרָשִׁיּוֹת) — décision de l'auteur du 16 décembre 2026 : le yod porte un dages… |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 136 | lire : décision de l'auteur du 30 décembre 2026 (« Tout mot translittéré |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 161 | Le mot d'or s'écrira *ʾèřèts*, décision de l'auteur du 23 décembre 2026 : |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-04.md` | 198 | …r. Le profil de Haran et Ḥaran. Décision de l'auteur du 16 décembre 2026 : deux intraduisibles, … |
@@ -89,8 +90,9 @@ désigné, et cet index n'en est qu'une table.*
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-06.md` | 17 | intraduisibles, décision de l'auteur du 20 août 2026, et se balisent partout où |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-10.md` | 5 | La majuscule d'un intraduisible — décision de l'auteur du 16 décembre 2026. |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-11.md` | 26 | Tout mot translittéré s'ouvre — décision de l'auteur du 30 décembre 2026. |
-| `passages/2-5-ter-les-fiches-de-lexique-lexique-lemme-md-06.md` | 40 | Aucun lecteur ne voit nos règles — décision de l'auteur du 23 décembre 2026 : |
-| `passages/2-5-ter-les-fiches-de-lexique-lexique-lemme-md-07.md` | 16 | La fiche dit d'où elle le sait — décision de l'auteur du 23 décembre 2026 : |
+| `passages/2-5-ter-les-fiches-de-lexique-lexique-lemme-md-02.md` | 25 | Chaque pluriel a sa fiche — décision de l'auteur du 31 décembre 2026. Ses |
+| `passages/2-5-ter-les-fiches-de-lexique-lexique-lemme-md-07.md` | 21 | Aucun lecteur ne voit nos règles — décision de l'auteur du 23 décembre 2026 : |
+| `passages/2-5-ter-les-fiches-de-lexique-lexique-lemme-md-07.md` | 40 | La fiche dit d'où elle le sait — décision de l'auteur du 23 décembre 2026 : |
 | `passages/3-1-verbes-fondamentaux-02.md` | 9 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
 | `passages/4-1-les-gloses-02.md` | 10 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
 | `passages/deux-artefacts-et-il-faut-les-deux-30-septembre-2026-01.md` | 24 | Décision de l'auteur du 30 septembre 2026 : ==le durable et l'immédiat |
@@ -111,12 +113,12 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **Ruaḥ** | ruaḥ | — | ✓ |
 | **Nefesh** | nefesh | — | ✓ |
 | **Neshamah** | neshamah | — | ✓ |
-| **ʾishshah** | ʾIshshah, ʾishto, ʾeshet, neshei, nashim | — | ✓ |
-| **ʾish** | ʾIsh, ʾanashim, ʾanshei | — | ✓ |
-| **Shem** | Shemot, shem | — | ✓ |
+| **ʾishshah** | ʾIshshah, ʾishto, ʾeshet | — | ✓ |
+| **ʾish** | ʾIsh | — | ✓ |
+| **Shem** | shem | — | ✓ |
 | **kavod** | Kavod | — | ✓ |
 | **Tahor** | tahor, loʾ tahor | — | ✓ |
-| **ʿOlah** | ʿolah, ʿOlot, ʿolot | — | ✓ |
+| **ʿOlah** | ʿolah | — | ✓ |
 | **ʾAdam** | ha-ʾAdam | — | ✓ |
 | **mabbul** | — | — | ✓ |
 | **naḥam** | — | *Genèse* 5:29 | ✓ |
@@ -126,57 +128,57 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **ʾAdonai YHWH** | — | — | ✓ |
 | **ʾEl ʿElyon** | — | *Bereshit* 14 | ✓ |
 | **ʾEl Roʾi** | — | *Genèse* 16:13 | ✓ |
-| **Kohen** | kohen, kohanim, kohen gadol | *Genèse* 14:18 | ✓ |
-| **malʾakh** | malʾakhim | *Genèse* 16:7 | ✓ |
-| **shaliaḥ** | shliḥim | — | ✓ |
-| **shifḥah** | shefaḥot | — | ✓ |
+| **Kohen** | kohen, kohen gadol | *Genèse* 14:18 | ✓ |
+| **malʾakh** | — | *Genèse* 16:7 | ✓ |
+| **shaliaḥ** | — | — | ✓ |
+| **shifḥah** | — | — | ✓ |
 | **ʾemunah** | ʾEmunah, ʾemuna | *Genèse* 15:6 | ✓ |
 | **tsedaqah** | tsedaqah u-mishpat | *Genèse* 15:6 | ✓ |
 | **berit** | Berit | — | ✓ |
 | **tsedeq** | — | — | ✓ |
-| **tsaddiq** | tsaddiqim | *Genèse* 6:9 | ✓ |
-| **rashaʿ** | reshaʿim | *Genèse* 18:23 | ✓ |
+| **tsaddiq** | — | *Genèse* 6:9 | ✓ |
+| **rashaʿ** | — | *Genèse* 18:23 | ✓ |
 | **ḥesed** | — | *Genèse* 19:19 ; traitement définitif (plus ample) réservé à son locus central — *Exode* 34:6-7 et *Ruth* | ✓ |
 | **shalom** | — | — | ✓ |
 | **tov** | — | *Genèse* 1:4 | ✓ |
 | **tov meʾod** | tōv məʾod | — | ✓ |
 | **tov wa-raʿ** | Tov wa-raʿ | — | ✓ |
-| **raʿ** | raʿat, raʿim | — | ✓ |
+| **raʿ** | raʿat | — | ✓ |
 | **ḥataʾ** | — | — | ✓ |
-| **ḥattaʾt** | ḥataʾah, ḥattaʾim | *Genèse* 4:7 | ✓ |
-| **davar** | devarim | *Genèse* 11:1 | ✓ |
+| **ḥattaʾt** | ḥataʾah | *Genèse* 4:7 | ✓ |
+| **davar** | — | *Genèse* 11:1 | ✓ |
 | **ʿirin** | — | — | ✓ |
-| **keruv** | keruvim | *Genèse* 3:24 | ✓ |
+| **keruv** | — | *Genèse* 3:24 | ✓ |
 | **gibbarayaʾ** | — | — | ✓ |
-| **parashah** | parashiyyot, parashiyyot | — | ✓ |
+| **parashah** | — | — | ✓ |
 | **basar** | — | — | ✓ |
 | **basar ʾeḥad** | — | — | ✓ |
 | **lev** | Lev, levav | — | ✓ |
 | **davaq** | — | — | ✓ |
-| **deveq** | devaqim | — | ✓ |
+| **deveq** | — | — | ✓ |
 | **qahal** | Qahal | — | ✓ |
 | **ʾeḥad** | — | *Genèse* 1:5 (*yom eḥad*) | ✓ |
-| **kli** | Kli, kelim, kelim | — | ✓ |
-| **ḥuqqah** | Ḥuqqah, ḥuqqot | — | ✓ |
+| **kli** | Kli | — | ✓ |
+| **ḥuqqah** | Ḥuqqah | — | ✓ |
 | **tevel** | — | — | ✓ |
 | **shamayim** | — | — | ✓ |
 | **ʾeretz** | ʾèřèts | — | ✓ |
 | **ʾadamah** | — | — | ✓ |
 | **seter** | — | — | ✓ |
-| **nistar** | nistarot, Nistarot | — | ✓ |
+| **nistar** | — | — | ✓ |
 | **maqom** | Maqom, ha-Maqom, ha-Maqom | — | ✓ |
 | **ḥozeh** | Ḥozeh | — | ✓ |
 | **roʾeh** | Roʾeh | — | ✓ |
-| **roʿeh** | Roʿeh, roʿim | — | ✓ |
+| **roʿeh** | Roʿeh | — | ✓ |
 | **mevasser** | Mevasser | — | ✓ |
 | **moreh** | Moreh | — | ✓ |
 | **laqaḥ** | Laqaḥ | — | ✓ |
 | **ʾEl Shaddai** | — | *Genèse* 17:1 | ✓ |
 | **milah** | — | *Bereshit* 17 | ✓ |
-| **goy** | goyim | — | ✓ |
+| **goy** | — | — | ✓ |
 | **ʿorlah** | ʿarel, ʿarelim | — | ✓ |
-| **mishpat** | mishpatim | *Bereshit* 18 | ✓ |
-| **shofet** | shoftim | — | ✓ |
+| **mishpat** | — | *Bereshit* 18 | ✓ |
+| **shofet** | — | — | ✓ |
 | **ʿolam** | berit-ʿolam, ʾaḥuzzat-ʿolam, le-dorot-ʿolam, ʿad-ʿolam, le-ʿolam, me-ʿolam | *Genèse* 3:22 (*weḥai leʿolam*) | ✓ |
 | **Sheʾol** | — | *Toledot Adam ve-Ḥawwah* | ✓ |
 | **teshuvah** | — | *Toledot Adam ve-Ḥawwah* | ✓ |
@@ -185,19 +187,19 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **merkavah** | — | en corps de texte : *Toledot Adam ve-Ḥawwah* | ✓ |
 | **Nefilim** | nefilim | *Genèse* 6:4 | ✓ |
 | **refaʾim** | Refaʾim | *Genèse* 14:5 | ✓ |
-| **gibbor** | gibborim, gibbor | *Genèse* 6:4 | ✓ |
-| **naviʾ** | neviʾim, Neviʾim | — | ✓ |
+| **gibbor** | gibbor | *Genèse* 6:4 | ✓ |
+| **naviʾ** | — | — | ✓ |
 | **qodesh** | — | — | ✓ |
 | **Ruaḥ ha-Qodesh** | — | — | ✓ |
 | **ḥokhmah** | — | — | ✓ |
 | **binah** | — | — | ✓ |
 | **ʿetsah** | — | — | ✓ |
-| **gevurah** | gevurot, gevurot | — | ✓ |
+| **gevurah** | — | — | ✓ |
 | **daʿat** | — | — | ✓ |
 | **yirʾah** | yirʾat YHWH | — | ✓ |
-| **ʿanaw** | ʿanawim | — | ✓ |
+| **ʿanaw** | — | — | ✓ |
 | **ʿanawah** | — | — | ✓ |
-| **ʿani** | ʿaniyyim | — | ✓ |
+| **ʿani** | — | — | ✓ |
 | **ʿoni** | — | — | ✓ |
 | **ʿanah** | — | — | ✓ |
 | **gavah** | — | — | ✓ |
@@ -206,7 +208,7 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **gavar** | — | — | ✓ |
 | **gever** | — | — | ✓ |
 | **geveret** | — | — | ✓ |
-| **melekh** | melakhim | — | ✓ |
+| **melekh** | — | — | ✓ |
 | **malkhut** | — | — | ✓ |
 | **mamlakhah** | — | — | ✓ |
 | **melukhah** | — | — | ✓ |
@@ -220,10 +222,10 @@ pipeline lit, et les dérivées retombent sur la fiche du lemme.
 | **qomah** | — | — | ✓ |
 | **kalah** | kalleh | — | ✓ |
 | **kalil** | — | — | ✓ |
-| **sar** | sarim | — | ✓ |
-| **shed** | shedim | — | ✓ |
-| **tsiyyi** | tsiyyim | — | ✓ |
-| **saʿir** | seʿirim | — | ✓ |
+| **sar** | — | — | ✓ |
+| **shed** | — | — | ✓ |
+| **tsiyyi** | — | — | ✓ |
+| **saʿir** | — | — | ✓ |
 
 ◆ — cette forme est ==aussi déclarée comme lemme par sa propre puce==.
 Le §2.5 la cite dans la prose de la puce voisine pour l'en *écarter*
@@ -686,4 +688,4 @@ se découvre pas le jour où l'ordre de lecture changera.
 
 ---
 
-*9102 fichiers parcourus · 3978 fiches dans `lexique/`.*
+*9163 fichiers parcourus · 4039 fiches dans `lexique/`.*

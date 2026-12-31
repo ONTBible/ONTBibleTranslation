@@ -47,6 +47,10 @@ La première fois que le mot paraît, il n'y a encore ni souffle ni vivant : « 
 
 C'est cette même ==Řūaḥ== qui se pose sur le roi promis et qui porte en lui six capacités : **ḥokhmāh** et **bīnāh**, **ʿétsāh** et **gəvūřāh**, **daʿath** et **yiřʾāh** (Ésaïe 11:2). Le verset suivant ouvre par *wa-hăřīḥō*, « il respirera », bâti sur les mêmes lettres : on peut y entendre un jeu de mots.
 
+## Le pluriel
+
+Au pluriel : **řūḥōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 378 emplois y sont comptés un par un.
@@ -57,7 +61,7 @@ C'est cette même ==Řūaḥ== qui se pose sur le roi promis et qui porte en lui
 
 ## Formes
 
-ruaḥ · ruḥot · ruḥi
+ruaḥ · ruḥi
 
 ## Source
 

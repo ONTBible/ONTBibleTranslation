@@ -53,6 +53,10 @@ Face à la ville, il y a ==la tente==.
 
 Deux façons d'être quelque part. L'une se replie ; l'autre reste.
 
+## Le pluriel
+
+Au pluriel : **ʿāřīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 1 093 fois. La loi des maisons est en *Lévitique* 25:29-31, les villes ouvertes en *Deutéronome* 3:5.

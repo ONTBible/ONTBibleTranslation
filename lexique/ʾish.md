@@ -37,6 +37,10 @@ L'**ʾādām**, c'est l'être humain tiré du sol. L'**ʾīsh**, c'est ==quelqu'
 
 Au pluriel, le mot change de visage : *ʾănāshīm*. Il est pris à une autre racine. C'est ainsi que [[ʾAvřāhām]] voit venir « *trois* ʾănāshīm » (Genèse 18:2), et le texte ne se presse pas de dire qui ils sont.
 
+## Le pluriel
+
+Au pluriel : **ʾănāshīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 2 184 fois, comptées une par une ; aucune avant Genèse 2:23.
@@ -44,9 +48,6 @@ Au pluriel, le mot change de visage : *ʾănāshīm*. Il est pris à une autre r
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אִישׁ : l'homme, le mari, le mâle d'un animal, chacun. Ils tirent le pluriel d'une autre racine.
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA. Sur 1 899 emplois alignés, elle dit *anēr*, l'homme, 1 086 fois, *anthrōpos*, l'être humain, 452 fois, et *hekastos*, chacun, 215 fois. L'alignement est automatique : on s'y fie pour un compte d'ensemble.
 
-## Formes
-
-ʾanshé
 
 ## Source
 

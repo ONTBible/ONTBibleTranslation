@@ -50,6 +50,10 @@ Un **kohén** tient ouvert le passage entre les hommes et **YHWH**. D'ordinaire,
 
 **mèlèkh**, celui qui règne. **malkhūth**, la charge tenue, qui prend la place de ce mot dans les livres tardifs. **məlūkhāh**, la royauté qui passe d'une main à l'autre. **gōy**, le peuple constitué. **kohén**, l'office dont le [[Sinai|Sīnay]] fait un peuple.
 
+## Le pluriel
+
+Au pluriel : **mamlākhōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 117 emplois, 49 au pluriel, 13 avec un possessif. Le même épisode dit *mamlākhāh* en *2 Samuel* 7:12 et *malkhūth* en *1 Chroniques* 17:11.
@@ -58,7 +62,7 @@ Un **kohén** tient ouvert le passage entre les hommes et **YHWH**. D'ordinaire,
 
 ## Formes
 
-mamlakhah · ha-mamlakhah · mamlekhet · mamlakhto · mamlakhti · mamlakhtekha · mamlakhot · mamlekhot · ha-mamlakhot
+mamlakhah · ha-mamlakhah · mamlekhet · mamlakhto · mamlakhti · mamlakhtekha
 
 ## Source
 

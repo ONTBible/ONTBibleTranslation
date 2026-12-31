@@ -49,6 +49,10 @@ Et c'est lui qui dit ce que **YHWH** cherche, en une ligne : « *faire le **mis
 
 **shofét**, celui qui rend le **mishpāt**. **tsədāqāh** et **tsèdèq**, l'ordre juste. **řāshāʿ**, celui qui est de travers. **nāvīʾ**, celui qui rappelle le **mishpāt**.
 
+## Le pluriel
+
+Au pluriel : **mishpātīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 421 emplois. Le mot est avec **tsədāqāh** dans 46 versets, avec **tsèdèq** dans 30.

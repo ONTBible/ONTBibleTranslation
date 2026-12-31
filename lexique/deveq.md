@@ -39,6 +39,10 @@ Dans l'hébreu des rabbins, le mot a glissé de l'endroit vers le produit : **d�
 
 **Dāvaq**, le verbe dont il sort : une langue collée au palais, un couple, un peuple et **YHWH**.
 
+## Le pluriel
+
+Au pluriel : **dəvāqīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour les trois emplois.
@@ -48,7 +52,7 @@ Dans l'hébreu des rabbins, le mot a glissé de l'endroit vers le produit : **d�
 
 ## Formes
 
-deveq · devaqim · ha-devaqim
+deveq
 
 ## Source
 

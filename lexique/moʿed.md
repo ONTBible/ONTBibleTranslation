@@ -45,6 +45,10 @@ L'oiseau migrateur est à l'heure. Le peuple a oublié la sienne.
 
 *məʾořoth*, les luminaires qui marquent les temps. **qodèsh**, l'état de ce qui est mis à part. *shāvath*, cesser, le geste du septième jour. **kohén**, celui qui sert dans la tente.
 
+## Le pluriel
+
+Au pluriel : **mōʿădīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 223 fois, dont 146 dans le nom de la tente.

@@ -51,6 +51,10 @@ Le mot ne paraît qu'une fois, au pluriel : (*Kheroubin* / Χερουβίν), e
 
 [[ʿEden|ʿÉdèn]] et [[gan|le Jardin]], dont ils gardent le chemin. **Malʾākh**, une autre catégorie d'êtres, qui se définit par l'envoi et non par la garde.
 
+## Le pluriel
+
+Au pluriel : **kəřūvīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 91 fois, dont 31 chez Yəḥèzqéʾl.
@@ -61,7 +65,7 @@ Le mot ne paraît qu'une fois, au pluriel : (*Kheroubin* / Χερουβίν), e
 
 ## Formes
 
-keruvim · kəřuvīm · kəřūv
+kəřūv
 
 ## Source
 

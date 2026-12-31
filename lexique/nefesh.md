@@ -44,6 +44,10 @@ Ce n'est pas un élan de la part la plus haute de soi. ==C'est tout ce qui, en t
 
 **nəshāmāh**, le souffle reçu dans les narines. **řūaḥ**, le vent et le souffle. *tsèlèm*, ce qui distingue l'**ʾādām**. **bāsāř**, la chair.
 
+## Le pluriel
+
+Au pluriel : **nəfāshōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 754 emplois, dont 144 dans les *Psaumes*.

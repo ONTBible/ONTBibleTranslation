@@ -55,6 +55,10 @@ Là-bas, le *šēdu* est une puissance attachée à quelqu'un ou à un lieu. On 
 
 ==Un gardien, donc, avec son image à la porte.== Le cantique retourne le mot : ceux-là n'ont pas gardé ce peuple, et ils ne l'ont pas fait.
 
+## Le pluriel
+
+Au pluriel : **shédīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît deux fois, *Deutéronome* 32:17 et *Psaumes* 106:37, toujours au pluriel.
@@ -65,7 +69,7 @@ Là-bas, le *šēdu* est une puissance attachée à quelqu'un ou à un lieu. On 
 
 ## Formes
 
-shed · shedim · la-shedim · Shed
+shed · Shed
 
 ## Source
 

@@ -58,6 +58,10 @@ Et six versets plus haut, dans le même chant, le mot paraît une seconde fois :
 
 Un chant, deux emplois : ce qui échappe au regard d'un homme sur lui-même, et ce qui n'échappe pas au parcours de la lumière. ==Le **nistāř** est toujours relatif à un regard.== La chose, elle, n'a pas bougé.
 
+## Le pluriel
+
+Au pluriel : **Nistāřōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad : les 81 emplois de la racine, comptés forme par forme. Trois seulement donnent le mot comme un nom : Deutéronome 7:20 et 29:28 (29:29), Psaumes 19:13 (19:12). Le manuscrit porte les dix points, sur les mots « à nous et à nos fils ».
@@ -68,7 +72,7 @@ Un chant, deux emplois : ce qui échappe au regard d'un homme sur lui-même, et 
 
 ## Formes
 
-nistar · nistarot · Nistarot · ha-nistarot · ha-nistarim · mi-nistarot · nistāřōth
+nistar
 
 ## Source
 

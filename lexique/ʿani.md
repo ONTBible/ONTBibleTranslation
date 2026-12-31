@@ -54,6 +54,10 @@ Et le roi que l'on attend ? *Zacharie* 9:9 le montre qui entre dans la ville : �
 
 **ʿānāw**, celui qui se tient courbé. **ʿānāh**, le verbe. **ʿŏnī**, la misère elle-même. **mishpāt**, le droit qu'on lui doit.
 
+## Le pluriel
+
+Au pluriel : **ʿăniyyīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 76 fois. Le mot écrit et le mot lu y diffèrent en *Psaumes* 9:13 (9:12), 10:12, *Proverbes* 3:34, 14:21 et 16:19, puis, en sens inverse, en *Ésaïe* 32:7, *Amos* 8:4 et *Psaumes* 9:19 (9:18).
@@ -62,7 +66,7 @@ Et le roi que l'on attend ? *Zacharie* 9:9 le montre qui entre dans la ville : �
 
 ## Formes
 
-ʿani · ʿaniyyim · ʿaniyyei · ʿaniyyah · he-ʿani · le-ʿani · la-ʿaniyyekha · me-ʿani · ha-ʿaniyyim · we-ʿani
+ʿani · ʿaniyyah · he-ʿani · le-ʿani · me-ʿani · we-ʿani
 
 ## Source
 
