@@ -1,4 +1,4 @@
-# Mahălalʾél
+# Mahălalʾél, fils de Qénān
 
 ## Prononciation
 
@@ -7,7 +7,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 *Mahălalʾél* (*Mahălalʾél* / מַהֲלַלְאֵל) réunit deux mots : *mahălāl*, la louange, et **ʾÉl**. ==« La louange d'**ʾÉl** »==. On peut aussi comprendre, avec la Septante : « celui qui loue **ʾÉl** ».
 
@@ -25,7 +25,13 @@ L'autre lignée connaît aussi des noms en **ʾÉl** : [[Meḥouyaʾel|Məḥūy
 
 Il engendre [[Yèřèd]] à soixante-cinq ans, et meurt à huit cent quatre-vingt-quinze ans (*Genèse* 5:15-17). Le texte n'ajoute rien.
 
-Son nom a continué de vivre. Bien plus tard, au temps de Nəḥèmyāh, un homme de Yəhūdāh a un ancêtre qui s'appelle lui aussi Mahălalʾél (*Néhémie* 11:4).
+Son nom a continué de vivre. Bien plus tard, au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], un homme de [[Yehudah|Yəhūdāh]] a un ancêtre qui s'appelle lui aussi [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]] (*Néhémie* 11:4).
+
+## En grec
+
+*ma-lé-lé-ÈL* — on appuie sur *ÈL*.
+
+*Luc* 3:37 l'appelle (*Maleleēl* / Μαλελεήλ). Le grec n'écrit pas de *h* au milieu d'un mot : celui de (*Mahălalʾél* / מַהֲלַלְאֵל) est tombé. Le *ʾ* aussi, et deux voyelles se suivent à sa place. Les trois *l* sont restés. Mais ni la louange, ni **ʾÉl** ne s'entendent plus.
 
 ## Voir aussi
 
@@ -33,12 +39,24 @@ Sa ligne : [[Qénān]] son père, [[Yèřèd]] son fils.
 
 Celui au temps de qui l'on commença d'appeler : [[ʾĔnōsh]].
 
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél, père de Shəfatyāh]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît sept fois : cinq dans *Genèse* 5, puis *1 Chroniques* 1:2 et *Néhémie* 11:4.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מַהֲלַלְאֵל : « louange de Dieu ».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, page 131, pour l'autre lecture, « celui qui loue », celle de la Septante.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
-4111 · מַהֲלַלְאֵל
+— · מַהֲלַלְאֵל
+G3121 · Μαλελεήλ
+
+Plusieurs personnes portent ce nom ; le numéro 4111 est le leur à toutes.
+
+Nature : personne

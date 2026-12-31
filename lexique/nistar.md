@@ -8,7 +8,7 @@
 
 ## La phrase qui referme
 
-Fin de la Torah. [[Mosheh|Moshèh]] a cent vingt ans et parle devant tout le peuple rassemblé. Il vient d'étendre devant eux, sans rien épargner, ce qui attend celui qui lâche : le ciel de bronze, la terre de fer, le nom effacé de dessous les **shāmayim**.
+Fin de la *Tōřāh*. [[Mosheh|Moshèh]] a cent vingt ans et parle devant tout le peuple rassemblé. Il vient d'étendre devant eux, sans rien épargner, ce qui attend celui qui lâche : le ciel de bronze, la terre de fer, le nom effacé de dessous les **shāmayim**.
 
 Puis il s'arrête, et dit une phrase qui ==referme ce qu'il vient d'ouvrir== : *ha-nistāřoth la-YHWH ʾĔlohénū* (הַנִּסְתָּרֹת לַיהוָה אֱלֹהֵינוּ), « *ce qui est voilé est à **YHWH** notre **ʾĔlohīm*** » ; *wə-ha-nigloth lānū ū-lə-vānénū* (וְהַנִּגְלֹת לָׄנׄוּׄ וּׄלְׄבָׄנֵׄיׄנׄוּׄ), « *et ce qui est découvert est à nous et à nos fils* » (Deutéronome 29:28 (29:29)).
 
@@ -44,7 +44,7 @@ Les traducteurs grecs l'ont entendu ainsi. Sur quarante-quatre emplois que nous 
 
 Les **Nistāřōth** sont l'un des quatre modes de la Kənèsèth — celui de la traversée architecturale : le conseil divin, les hiérarchies célestes, les puissances derrière les empires. On croirait donc que ce mode ==lève== le voile, et que son nom désigne ce qui a cessé d'être voilé. ==C'est l'inverse.==
 
-Le verset ne dit pas que le voilé le restera. Il dit ==à qui il appartient==, et cela ==reste vrai après qu'on l'a vu==. Celui qui voit traverse et revient : ce qu'il a vu ne lui est pas ==remis==. Il en garde la charge, non la propriété. Dāniyyéʾl le dit après une vision : « *je fus malade des jours entiers* […] *et personne ne comprenait* » (Daniel 8:27).
+Le verset ne dit pas que le voilé le restera. Il dit ==à qui il appartient==, et cela ==reste vrai après qu'on l'a vu==. Celui qui voit traverse et revient : ce qu'il a vu ne lui est pas ==remis==. Il en garde la charge, non la propriété. [[Daniyyeʾl|Dāniyyéʾl]] le dit après une vision : « *je fus malade des jours entiers* […] *et personne ne comprenait* » (Daniel 8:27).
 
 C'est aussi pourquoi le mode porte ce nom, et non « apocalypse », qui vient du grec et veut dire ==dévoilement== : un état qui a changé. **Nistāřōth** nomme ce qui ==ne change pas d'état quand on le regarde==.
 
@@ -58,6 +58,10 @@ Et six versets plus haut, dans le même chant, le mot paraît une seconde fois :
 
 Un chant, deux emplois : ce qui échappe au regard d'un homme sur lui-même, et ce qui n'échappe pas au parcours de la lumière. ==Le **nistāř** est toujours relatif à un regard.== La chose, elle, n'a pas bougé.
 
+## Le pluriel
+
+Au pluriel : **Nistāřōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad : les 81 emplois de la racine, comptés forme par forme. Trois seulement donnent le mot comme un nom : Deutéronome 7:20 et 29:28 (29:29), Psaumes 19:13 (19:12). Le manuscrit porte les dix points, sur les mots « à nous et à nos fils ».
@@ -68,8 +72,11 @@ Un chant, deux emplois : ce qui échappe au regard d'un homme sur lui-même, et 
 
 ## Formes
 
-nistar · nistarot · Nistarot · ha-nistarot · ha-nistarim · mi-nistarot · nistāřōth
+nistar
 
 ## Source
 
 5641 · נִסְתָּר
+
+Nature : mot
+Thème : pensée et désir

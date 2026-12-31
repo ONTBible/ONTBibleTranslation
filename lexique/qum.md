@@ -60,3 +60,6 @@ qum · qumu · qumi · wa-yaqom · wa-tiqom · wa-yaqumu · meqim · haqimoti ·
 ## Source
 
 6965 b · קוּם
+
+Nature : verbe
+Thème : mouvement et geste

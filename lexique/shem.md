@@ -27,7 +27,7 @@ De là, d'autres pages s'éclairent. [[ʾAvraham|ʾAvřām]] devient [[ʾAvraham
 
 À l'inverse, Job parle de gens qu'on chasse du pays et les appelle *bəné vəlī shém*, « *des fils sans* **shém** » (Job 30:8). Ce ne sont pas des inconnus. Ce sont des gens à qui personne ne reconnaît une place.
 
-Les bâtisseurs de [[Bāvèl]] disent : « *faisons-nous un* **shém** » (Genèse 11:4). Quelques versets plus loin, **YHWH** dit à ʾAvřām : « *je rendrai grand ton* **shém** » (12:2). ==Les uns se le fabriquent, l'autre le reçoit==, et le récit met les deux phrases presque côte à côte.
+Les bâtisseurs de [[Bāvèl]] disent : « *faisons-nous un* **shém** » (Genèse 11:4). Quelques versets plus loin, **YHWH** dit à [[ʾAvram|ʾAvřām]] : « *je rendrai grand ton* **shém** » (12:2). ==Les uns se le fabriquent, l'autre le reçoit==, et le récit met les deux phrases presque côte à côte.
 
 ## Le renom
 
@@ -37,6 +37,10 @@ Le mot dit aussi ce qui court au loin, la réputation. Les **gibbořīm** d'avan
 
 ==Shém== est aussi le nom propre d'un des fils de [[Noaḥ]]. L'hébreu écrit les deux exactement pareil. L'ONT les distingue pour toi : le nom propre ouvre la fiche de cet homme, [[Shem-fils-de-Noaḥ|Shém]], et le mot d'or ouvre celle-ci.
 
+## Le pluriel
+
+Au pluriel : **shémōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad : 864 emplois du mot, sans compter le fils de Noaḥ.
@@ -44,10 +48,10 @@ Le mot dit aussi ce qui court au loin, la réputation. Les **gibbořīm** d'avan
 - [*The Assyrian Dictionary of the Oriental Institute of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume N, première partie, page 34. Les deux premiers vers d'*Enūma eliš* y sont cités et traduits, au verbe *nabû*, « nommer ».
 - [*Bereshit Rabbah*, 26, 7](https://www.sefaria.org/Bereshit_Rabbah.26.7), le grand recueil des anciens maîtres sur la Genèse, pour la parole de Rabbi Aḥa. [Rashi](https://www.sefaria.org/Rashi_on_Genesis.6.4) la reprend au onzième siècle.
 
-## Formes
-
-shémōth
 
 ## Source
 
 8034 · שֵׁם
+
+Nature : mot
+Thème : parole

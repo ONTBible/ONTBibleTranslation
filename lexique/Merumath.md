@@ -6,7 +6,7 @@ Le plus ancien manuscrit écrit ==марумафъ== (*marumafŭ*).
 
 *me-rou-math* — le texte ne dit pas sur quelle syllabe on appuie.
 
-- *ou* : comme dans « loup ».
+- *ou* : comme dans « loup ».
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
 ## Un dieu tombé
@@ -21,9 +21,9 @@ Le jeune homme voudrait le remettre à sa place, mais il est trop lourd. Il va c
 
 Regarde ce qui est debout maintenant. La tête vient d'une pierre, le corps d'une autre. ==Et on l'appelle toujours Merumath.==
 
-Un **shém**, dans le monde hébreu, dit ce qu'une chose est et la place qu'elle tient. Celui-ci se déplace avec un ciseau, en une matinée.
+Un **shém**, dans le monde hébreu, dit ce qu'une chose est et la place qu'elle tient. Celui-ci se déplace avec un ciseau.
 
-Le livre s'en moque lui-même. En chemin, [[ʾAvřāhām]] pense à son père : n'est-il pas plutôt « *un dieu pour ses dieux* », puisque ce sont ses outils qui les font exister (3:3) ? Rentré à la maison, il le lui dit en face : les dieux sont bénis par toi, « *puisque tu es un dieu pour eux, puisque tu les as faits* » (4:3). ==C'est l'ouvrier qui décide où est le dieu.==
+Le livre s'en moque lui-même. En chemin, [[ʾAvřāhām]] pense à son père : n'est-il pas « *plutôt l'**ʾĔlohīm** de ses **ʾĕlohīm*** », puisque ce sont ses outils qui les font exister (3:3) ? Rentré à la maison, il le lui dit en face : que tes dieux soient dotés par toi, « *car toi, tu es leur **ʾĔlohīm**, car c'est toi qui les as faits* » (4:3). ==C'est l'ouvrier qui décide où est le dieu.==
 
 ## Ce que le nom cache peut-être
 
@@ -44,8 +44,11 @@ Deux savants, en 1918, ont proposé d'y retrouver l'hébreu *ʾèvèn məřūmā
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+— · марумафъ
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. ==Aucun numéro de Strong ne peut lui être attribué==, et aucune forme hébraïque absolue ne peut être donnée sans l'inventer.
 
-Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'a aucune pharyngale==, donc le het et le khaf y tombent sur un seul signe quand ils ne disparaissent pas. [[Zucheus]] porte le dépliage complet de cette chaîne.
+Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'a aucune pharyngale==, donc le het et le khaf y tombent sur un seul signe quand ils ne disparaissent pas.
+
+Nature : dieu
+Langue : slavon

@@ -20,9 +20,9 @@ Le **tsaddīq** (*tsaddīq* / צַדִּיק) est de cette famille. C'est ==quel
 
 Le mot sert d'abord au tribunal. Deux hommes ont une querelle, ils vont devant les juges, « *et l'on déclarera **tsaddīq** le **tsaddīq**, et **řāshāʿ** le **řāshāʿ*** », *Deutéronome* 25:1. Le **tsaddīq** est donc ==celui qui a raison dans l'affaire==. En face, le **řāshāʿ** est celui qui a tort.
 
-C'est ainsi que parle Pařʿoh, vaincu par la grêle : « **YHWH** *est le **tsaddīq**, et moi et mon peuple, les **řəshāʿīm*** », *Exode* 9:27. Il ne récite pas une prière. Il reconnaît qu'il a perdu son procès.
+C'est ainsi que parle [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], vaincu par la grêle : « **YHWH** *est le **tsaddīq**, et moi et mon peuple, les **řəshāʿīm*** », *Exode* 9:27. Il ne récite pas une prière. Il reconnaît qu'il a perdu son procès.
 
-Et c'est ainsi que parle Yəhūdāh, quand Tāmāř lui montre son sceau et son bâton : « *elle a raison contre moi* » (*tsādəqāh mimmènnī* / צָדְקָה מִמֶּנִּי), *Genèse* 38:26. Elle avait trompé son monde. Mais elle réclamait ce qu'on lui devait, et lui ne l'avait pas donné.
+Et c'est ainsi que parle [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], quand [[Tamar-belle-fille-de-Yehudah|Tāmāř]] lui montre son sceau et son bâton : « *elle a raison contre moi* » (*tsādəqāh mimmènnī* / צָדְקָה מִמֶּנִּי), *Genèse* 38:26. Elle avait trompé son monde. Mais elle réclamait ce qu'on lui devait, et lui ne l'avait pas donné.
 
 ### Pas un homme sans tache
 
@@ -36,6 +36,10 @@ Le texte n'appelle jamais [[ʾAvřāhām]] **tsaddīq**. Il dit autre chose. [[�
 
 Plus tard, c'est lui qui plaide avec ce mot, devant [[Sedom|Sədom]] : « *vas-tu emporter le **tsaddīq** avec le **řāshāʿ** ?* », *Genèse* 18:23. Le mot revient sept fois dans la négociation. Tout tient à ceux-là : ==dix personnes d'aplomb, et la ville restait debout==.
 
+## Le pluriel
+
+Au pluriel : **tsaddīqīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 206 fois. Les versets cités ici y ont été relus un par un.
@@ -45,3 +49,6 @@ Plus tard, c'est lui qui plaide avec ce mot, devant [[Sedom|Sədom]] : « *vas-
 ## Source
 
 6662 · צַדִּיק
+
+Nature : mot
+Thème : justice et faute

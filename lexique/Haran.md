@@ -1,14 +1,14 @@
-# Hāřān
+# Hāřān, fils de Tèřaḥ
 
 ## Prononciation
 
 *ha-ŘAN* — on appuie sur *ŘAN*.
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Hāřān* / הָרָן). Le texte ne l'explique pas. On y entend *hař* (הַר), ==la montagne==, et l'on a proposé « le montagnard ». Ce n'est pas sûr.
 
@@ -16,11 +16,11 @@
 
 ## Devant son père
 
-Il tient en cinq versets, et l'un d'eux est sa mort : « *Hāřān mourut devant Tèřaḥ son père, au pays de sa naissance, à [[ʾŪř Kasdīm]]* » (*Genèse* 11:28).
+Il tient en cinq versets, et l'un d'eux est sa mort : « *Hāřān mourut devant [[Teraḥ|Tèřaḥ]] son père, au pays de sa naissance, à [[ʾŪř Kasdīm]]* » (*Genèse* 11:28).
 
 *ʿAl-pəné*, dit l'hébreu : « sur la face de ». Son père est là. ==Il le voit.==
 
-D'habitude, un fils enterre son père. Il prend sa place, garde ses bêtes et son sol, et la maison avance. Ici, la vie va dans le mauvais sens. Hèvèl aussi était mort avant ses parents, mais tué par son frère (*Genèse* 4:8). Pour Hāřān, le texte ne donne aucune cause. Il ne dit que le lieu, et le regard du père.
+D'habitude, un fils enterre son père. Il prend sa place, garde ses bêtes et son sol, et la maison avance. Ici, la vie va dans le mauvais sens. [[Hevel|Hèvèl]] aussi était mort avant ses parents, mais tué par son frère (*Genèse* 4:8). Pour Hāřān, le texte ne donne aucune cause. Il ne dit que le lieu, et le regard du père.
 
 Un mot de ce verset va revenir. *Bə-ʾèřèts mōladtō*, « au pays de sa naissance ». Cinq versets plus loin, **YHWH** dit à [[ʾAvřām]] : va-t'en « *mi-mōladtəkhā* », de ta naissance (*Genèse* 12:1). ==Le frère meurt là d'où l'autre devra partir.==
 
@@ -40,7 +40,7 @@ De quoi est-il mort ? La question a travaillé les lecteurs.
 
 Le livre des *Jubilés* (12:12-14) raconte un incendie : [[ʾAvřām]] brûle la maison des idoles, Hāřān se jette dedans pour les sauver, et le feu le prend. Au premier siècle, Flavius Josèphe écrit qu'on montrait encore son tombeau, à Ur.
 
-Dans le *Ḥăzōn ʾAvřāhām*, un livre gardé seulement en vieux-slave, on le croise vivant. Il s'y appelle *Oron*. Son **ʾĕlohīm** à lui est [[Zucheus]], une statue d'or. Plusieurs manuscrits de ce livre ajoutent aussi l'incendie ; ==le plus ancien ne l'a pas==.
+Dans le *Ḥăzōn* [[ʾAvraham|ʾAvřāhām]], un livre gardé seulement en vieux-slave, son nom passe avec ses dieux. Il s'y écrit *Ora*, puis *Aron*. Son **ʾĕlohīm** à lui est [[Zucheus]], une statue d'or. Plusieurs manuscrits de ce livre ajoutent aussi l'incendie ; ==le plus ancien ne l'a pas==.
 
 La *Genèse*, elle, se tait.
 
@@ -49,6 +49,12 @@ La *Genèse*, elle, se tait.
 Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Naḥor-fils-de-Teraḥ|Nāḥōř]] ses frères, [[Lōt]], [[Milkāh]] et [[Yiskāh]] ses enfants.
 
 Le lieu de sa mort : [[ʾŪř Kasdīm]]. À ne pas confondre avec lui : la ville de [[Ḥāřān]].
+
+## Le même nom
+
+Une autre personne le porte.
+
+- [[Haran-fils-de-Shimʿi|Hāřān, fils de Shimʿī]]
 
 ## D'où nous le savons
 
@@ -60,4 +66,8 @@ Le lieu de sa mort : [[ʾŪř Kasdīm]]. À ne pas confondre avec lui : la ville
 
 ## Source
 
-2039 · הָרָן
+— · הָרָן
+
+Plusieurs personnes portent ce nom ; le numéro 2039 est le leur à toutes.
+
+Nature : personne

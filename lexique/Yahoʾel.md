@@ -9,7 +9,7 @@ Dans le chant, le plus ancien manuscrit écrit ==і҃аоилъ== (*iaoilŭ*).
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yahōʾél* / יַהוֹאֵל). Deux noms divins posés l'un contre l'autre : ==Yaho==, une forme courte de **YHWH**, et ==**ʾÉl**==.
 
@@ -52,6 +52,9 @@ Ce qu'il est : un **malʾākh**, un envoyé. Et le **shém**, pour ce que porter
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+— · і҃аоилъ
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. Aucune forme hébraïque n'est attestée, et aucun numéro ne peut lui être attribué. יַהוֹאֵל est une restitution des savants, d'après le slavon *Iaoil*.
+
+Nature : messager
+Langue : slavon

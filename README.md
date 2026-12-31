@@ -53,7 +53,7 @@ construction. Rien de ce que le lecteur lit n'est recopié à la main.
 |---|---|
 | la branche par défaut | `lambda-corpus`. Elle porte le nom de ce qu'elle livre : le corpus que sert `ontbible.com/corpus/`, où les apps installées prennent leurs mises à jour. |
 | le pipeline | Rust, dans `ONTBibleApp/pipeline`. Il lit le vault et écrit `dist/`. Il s'arrête sur la première incohérence, et son message nomme le fichier. |
-| la propagation | `.github/workflows/propager.yml`. Une fusion qui touche ce que lit le pipeline — `locked/`, `brouillons/`, `in-writing/`, `lexique/`, `CLAUDE.md`, `corpus-order.md`, `sources/` ou `huqqot/` — relance le déploiement du site, puis attend jusqu'à trente minutes que `/corpus/manifeste.json` porte la date du commit. |
+| la propagation | `.github/workflows/propager.yml`. Une fusion qui touche ce que lit le pipeline — `corpus/`, `lexique/`, `CLAUDE.md`, `corpus-order.md`, `sources/` ou `huqqot/` — relance le déploiement du site, puis attend jusqu'à trente minutes que `/corpus/manifeste.json` porte la date du commit. |
 | les lecteurs | Les liseuses embarquent le corpus et le mettent à jour depuis `/corpus/`. Le site le compile dans son binaire. |
 | le format public | `/corpus/` est un format public depuis le 16 décembre 2026 : l'ONT s'engage à ne pas le casser. Le détail est dans `SYNCHRONISATION.md`, section « Ce qui consomme ces dépôts du dehors ». |
 | le backend | Le site et les apps l'appellent pour le compte et la synchronisation. Il sert aussi l'atelier — les textes en cours, tirés d'un dépôt privé — aux testeurs. |
@@ -71,16 +71,16 @@ Deux conséquences, et la seconde est la plus exigeante :
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/tree-dark.svg">
-  <img src="docs/diagrams/tree-light.svg" alt="Le cycle d'une unité. in-writing/ est l'atelier : ses textes vivent au dépôt privé, et ici il ne garde que les 70 dossiers vides. Sortie de l'atelier, une unité entre dans brouillons/, où elle attend la relecture de l'auteur mais voyage déjà. Validée, elle passe au même chemin dans locked/, la référence. Le pipeline d'ONTBibleApp lit ce cycle, et lit aussi ce qui donne sa forme au texte : CLAUDE.md, les conventions et le glossaire ; corpus-order.md, l'ordre des 70 livres ; lexique/, 440 fiches ; sources/, les témoins. La base de connaissances consulte ces mêmes fichiers. Restent ici sans voyager : knowledge/, la base ; passages/, engendré ; scripts/, les outils et les crochets ; context/, les dossiers de travail.">
+  <img src="docs/diagrams/tree-light.svg" alt="Le cycle d'une unité. in-writing/ est l'atelier : ses textes vivent au dépôt privé, et ici il ne garde que les 70 dossiers vides. Sortie de l'atelier, une unité entre dans drafts/, où elle attend la relecture de l'auteur mais voyage déjà. Validée, elle passe au même chemin dans locked/, la référence. Le pipeline d'ONTBibleApp lit ce cycle, et lit aussi ce qui donne sa forme au texte : CLAUDE.md, les conventions et le glossaire ; corpus-order.md, l'ordre des 70 livres ; lexique/, 440 fiches ; sources/, les témoins. La base de connaissances consulte ces mêmes fichiers. Restent ici sans voyager : knowledge/, la base ; passages/, engendré ; scripts/, les outils et les crochets ; context/, les dossiers de travail.">
 </picture>
 
 ### Les dossiers
 
 | dossier | ce qu'il porte | lu par le pipeline |
 |---|---|---|
-| `locked/` | les unités verrouillées par l'auteur : la référence sur laquelle on aligne toute traduction nouvelle | oui |
-| `brouillons/` | les unités rédigées qui attendent la relecture de l'auteur, dans la même arborescence que `locked/` | oui — publiées, marquées « brouillon » |
-| `in-writing/` | les 70 dossiers de livres, vides ici : le squelette dont le pipeline tire la liste des livres | le squelette seul |
+| `corpus/locked/` | les unités verrouillées par l'auteur : la référence sur laquelle on aligne toute traduction nouvelle | oui |
+| `corpus/drafts/` | les unités rédigées qui attendent la relecture de l'auteur, dans la même arborescence que `corpus/locked/` | oui — publiées, marquées « brouillon » |
+| `corpus/in-writing/` | les 70 dossiers de livres, vides ici : le squelette dont le pipeline tire la liste des livres | le squelette seul |
 | `huqqot/` | les *ḥuqqot*, les énoncés permanents, avec les trois mêmes états. Vide ici : toutes sont encore en atelier | pas encore |
 | `lexique/` | les fiches qu'ouvre un mot touché : un mot d'or, un nom propre, un mot hébreu du niveau 3. 440 fichiers | oui |
 | `sources/` | les témoins en langue source, et le pont Septante | oui, sauf le pont |
@@ -90,8 +90,8 @@ Deux conséquences, et la seconde est la plus exigeante :
 | `context/` | les dossiers de travail d'un livre ou d'un chantier | non |
 | `utilities/` | les fontes hébraïques de la composition | non |
 
-Valider une unité, c'est la déplacer de `brouillons/` au chemin identique dans
-`locked/`, et passer son pied de « à valider » à « Version X — verrouillée ».
+Valider une unité, c'est la déplacer de `corpus/drafts/` au chemin identique dans
+`corpus/locked/`, et passer son pied de « à valider » à « Version X — verrouillée ».
 Rien à renommer, rien à déduire.
 
 La validation n'est pas une barrière de publication : un brouillon voyage dès
@@ -121,7 +121,7 @@ gras et en italique. Le pipeline, lui, fait de chaque couche un nœud typé, et 
 liseuse décide de chacune : l'afficher, la replier, la rendre touchable.
 
 Voici un vrai verset : *Bereshit* 11:14, soit *Genèse* 11:14. Il est verrouillé,
-dans `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-11.md`.
+dans `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-11.md`.
 Les retours à la ligne sont ajoutés pour la lecture.
 
 ```
@@ -246,7 +246,7 @@ fichier que le pipeline lit.
 | §9 | la marche à suivre pour chaque verset | — |
 | §10 | ce que l'ONT n'est pas | — |
 | §11 | renvoie à `corpus-order.md` | — |
-| §12 | le flux de validation, les unités de référence | les deux arbres qu'il publie : `locked/`, `brouillons/` |
+| §12 | le flux de validation, les unités de référence | les deux arbres qu'il publie : `corpus/locked/`, `corpus/drafts/` |
 | §13 | ce qui a été tranché dans le balisage | — |
 
 L'explication qu'un lecteur reçoit en touchant un mot ne s'écrit pas ici, mais
@@ -282,7 +282,7 @@ Chaque livre y a aussi son nom court — *Bereshit*, *Adam ve-Ḥawwah*,
 ### Les dossiers portent l'ordre
 
 ```
-locked/
+corpus/locked/
 └── 1. kenesset (le Rassemblement)
     └── 1. torah (la Fondation)
         └── 01. bereshit (Genèse)
@@ -417,7 +417,7 @@ python3 scripts/crochets/poser.py           pose ce qui manque
 
 | quoi | où, et pourquoi |
 |---|---|
-| les textes en cours | dans un dépôt privé. L'atelier les sert aux testeurs ; ici, `in-writing/` n'en garde que les dossiers vides |
+| les textes en cours | dans un dépôt privé. L'atelier les sert aux testeurs ; ici, `corpus/in-writing/` n'en garde que les dossiers vides |
 | la maquette de l'édition papier | sur le disque de l'auteur, sous `af/`, ignorée par git. Ce sont des binaires Affinity que git ne sait ni comparer ni fusionner : la mise en page est un aval du texte, pas une source |
 | SBL Hebrew | une fonte sous licence propriétaire : la committer serait la redistribuer. `.gitignore` la retient |
 | les transcriptions de sessions | `sessions/` et `restranscriptions/`, ignorés par git : présents pour le travail, jamais publiés |

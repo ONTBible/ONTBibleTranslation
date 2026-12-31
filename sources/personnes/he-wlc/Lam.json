@@ -1,0 +1,10 @@
+{
+"Lam.1.3": [null, "Yehudah-fils-de-Yaʿaqov", null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+"Lam.1.15": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, "Yehudah-fils-de-Yaʿaqov"],
+"Lam.1.17": [null, null, null, null, null, null, null, null, "Yaʿaqov-fils-de-Yitsḥaq", null, null, null, null, null, null],
+"Lam.2.1": [null, null, null, null, null, null, null, null, null, null, null, "Yisraʾel", null, null, null, null, null, null],
+"Lam.2.2": [null, null, null, null, null, null, null, "Yaʿaqov-fils-de-Yitsḥaq", null, null, null, null, "Yehudah-fils-de-Yaʿaqov", null, null, null, null, null],
+"Lam.2.3": [null, null, null, null, null, "Yisraʾel", null, null, null, null, null, null, "Yaʿaqov-fils-de-Yitsḥaq", null, null, null, null],
+"Lam.2.5": [null, null, null, null, "Yisraʾel", null, null, null, null, null, null, null, "Yehudah-fils-de-Yaʿaqov", null, null],
+"Lam.5.11": [null, null, null, null, null, "Yehudah-fils-de-Yaʿaqov"]
+}

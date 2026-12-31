@@ -11,7 +11,7 @@
 
 ### Deux versets, deux autels
 
-[[Moshèh]] est au bord du pays où il n'entrera pas (*Deutéronome* 32:52). Il prononce un cantique « *aux oreilles de tout le **qāhāl** de Yisřāʾél* », *Deutéronome* 31:30. Le cantique raconte un peuple nourri jusqu'à s'alourdir, qui rue : « *il délaissa* ʾĔlōah *qui l'avait fait* », *Deutéronome* 32:15.
+[[Moshèh]] est au bord du pays où il n'entrera pas (*Deutéronome* 32:52). Il prononce un cantique « *aux oreilles de tout le **qāhāl** de [[Yisraʾel|Yisřāʾél]]* », *Deutéronome* 31:30. Le cantique raconte un peuple nourri jusqu'à s'alourdir, qui rue : « *il délaissa* ʾĔlōah *qui l'avait fait* », *Deutéronome* 32:15.
 
 Puis vient le verset du mot : « *ils sacrifient aux **shédīm**, à ce qui n'est pas* ʾĕlōah *; à des **ʾĕlohīm** qu'ils ne connaissaient pas, des nouveaux, venus de près* » (*yizbəḥū la-shédīm loʾ ʾĕlōah, ʾĕlohīm loʾ yədāʿūm* / יִזְבְּחוּ לַשֵּׁדִים לֹא אֱלֹהַ אֱלֹהִים לֹא יְדָעוּם), *Deutéronome* 32:17.
 
@@ -55,6 +55,10 @@ Là-bas, le *šēdu* est une puissance attachée à quelqu'un ou à un lieu. On 
 
 ==Un gardien, donc, avec son image à la porte.== Le cantique retourne le mot : ceux-là n'ont pas gardé ce peuple, et ils ne l'ont pas fait.
 
+## Le pluriel
+
+Au pluriel : **shédīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît deux fois, *Deutéronome* 32:17 et *Psaumes* 106:37, toujours au pluriel.
@@ -65,10 +69,13 @@ Là-bas, le *šēdu* est une puissance attachée à quelqu'un ou à un lieu. On 
 
 ## Formes
 
-shed · shedim · la-shedim · Shed
+shed · Shed
 
 ## Source
 
 7700 · שֵׁד
 
-Le témoin ne porte que le pluriel, deux fois, sous la forme *la-shédīm*. Le singulier שֵׁד est la forme du dictionnaire, ==dérivée et non attestée== — le précédent est celui de **ḥuqqāh**.
+Nature : mot
+Thème : Temple et offrande
+
+Le texte hébreu n'emploie que le pluriel, deux fois, sous la forme *la-shédīm*. Le singulier שֵׁד est la forme du dictionnaire. Aucun verset ne l'écrit.

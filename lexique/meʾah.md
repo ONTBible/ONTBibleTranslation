@@ -33,6 +33,10 @@ Un nombre peut aussi dire l'étonnement. [[ʾAvraham|ʾAvřāhām]] rit, et pens
 
 Il peut dire enfin la récolte inespérée. [[Yitsḥaq|Yitsḥāq]] sème une année de famine, et il trouve « méʾāh shəʿāřīm », cent mesures pour une (Genèse 26:12).
 
+## Le pluriel
+
+Au pluriel : **méʾōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nombre y paraît 578 fois.
@@ -41,8 +45,11 @@ Il peut dire enfin la récolte inespérée. [[Yitsḥaq|Yitsḥāq]] sème une a
 
 ## Formes
 
-meʾah · meʾot · meʾat · maʾtayim
+meʾah · meʾat
 
 ## Source
 
 3967 · מֵאָה
+
+Nature : mot
+Thème : temps et nombres

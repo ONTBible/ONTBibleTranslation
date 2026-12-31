@@ -19,7 +19,7 @@ L'**ʾādām** dort. À son réveil, quelqu'un est devant lui. Il dit : « *Cet
 
 L'**ʾādām** a été *façonné*, comme un pot. Pour elle, le verbe change : **YHWH** **ʾĔlohīm** « *bâtit le côté qu'il avait pris* » (2:22). *Bānāh*, c'est le verbe des villes, des tours, des autels. Dans la *Genèse*, Dieu ne « bâtit » aucun autre être vivant.
 
-Deux femmes le reprendront. [[Sarai|Sāřay]] n'a pas d'enfant et dit : « *Peut-être serai-je bâtie par elle* » (16:2). Řāḥél dira de même (30:3). Avoir un fils, c'est être bâtie, comme une maison.
+Deux femmes le reprendront. [[Sarai|Sāřay]] n'a pas d'enfant et dit : « *Peut-être serai-je bâtie par elle* » (16:2). [[Raḥel|Řāḥél]] dira de même (30:3). Avoir un fils, c'est être bâtie, comme une maison.
 
 ## Un secours, en face
 
@@ -29,9 +29,9 @@ Avant elle, **YHWH** **ʾĔlohīm** avait dit : « *Je lui ferai un* ʿézèř 
 
 *Kə-nègdō* veut dire « comme en face de lui ». Ni derrière, ni au-dessous. L'expression ne se trouve que dans ce récit, deux fois (2:18 et 2:20).
 
-## ʾÎsh, ʾishshāh
+## ʾĪsh, ʾishshāh
 
-Le verset joue avec deux sons qui se ressemblent. On croirait que l'un est le féminin de l'autre. ==Les savants disent que non== : les deux mots n'ont pas la même origine. *ʾIshshāh* a pour cousins *aššatu* en akkadien, *ʾittətā* en araméen, *ʾunthā* en arabe.
+Le verset joue avec deux sons qui se ressemblent. On croirait que l'un est le féminin de l'autre. ==Les savants disent que non== : les deux mots n'ont pas la même origine. *ʾIshshāh* a pour cousins *aššatu* en akkadien, *ʾittəthāʾ* en araméen, *ʾunthā* en arabe.
 
 Le jeu est donc voulu. Le texte rapproche deux mots étrangers l'un à l'autre, comme il rapproche deux êtres. Le français ne peut pas le rendre ; l'ONT garde les mots hébreux.
 
@@ -41,6 +41,10 @@ Le jeu est donc voulu. Le texte rapproche deux mots étrangers l'un à l'autre, 
 
 En français, l'ONT écrit « *sa* **ʾishshāh** », « *ma* **ʾishshāh** », jamais « son » ni « mon », même devant la voyelle. L'oreille accroche un peu. Mais on n'oublie pas qui est là.
 
+## Le pluriel
+
+Au pluriel : **nāshīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 781 fois, dont 152 dans la *Genèse*. Les 21 emplois d'*ʿézèř* et les 16 emplois de *bānāh* dans la *Genèse* ont été lus un par un.
@@ -49,8 +53,11 @@ En français, l'ONT écrit « *sa* **ʾishshāh** », « *ma* **ʾishshāh**�
 
 ## Formes
 
-ʾishto · ʾeshet · neshei · nashim · nəshé · ʾéshèth
+ʾishto · ʾeshet · ʾéshèth
 
 ## Source
 
 802 · אִשָּׁה
+
+Nature : mot
+Thème : famille

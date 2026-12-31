@@ -9,11 +9,11 @@
 
 ## Un seul homme
 
-Au désert, Miřyām et ʾAhăřon parlent contre leur frère [[Mosheh|Moshèh]] : « *est-ce seulement par [[Mosheh|Moshèh]] que **YHWH** a parlé ? N'a-t-il pas parlé par nous aussi ?* » (*Nombres* 12:2). Le verset ajoute que **YHWH** a entendu. De la réponse de [[Mosheh|Moshèh]], le texte ne dit rien.
+Au désert, [[Miryam-sœur-de-Mosheh|Miřyām]] et [[ʾAharon|ʾAhăřon]] parlent contre leur frère [[Mosheh|Moshèh]] : « *est-ce seulement par [[Mosheh|Moshèh]] que **YHWH** a parlé ? N'a-t-il pas parlé par nous aussi ?* » (*Nombres* 12:2). Le verset ajoute que **YHWH** a entendu. De la réponse de [[Mosheh|Moshèh]], le texte ne dit rien.
 
 Il glisse à la place une phrase sur lui : « *or l'**ʾīsh** [[Mosheh|Moshèh]] était très **ʿānāw**, plus que tout l'**ʾādām** qui est sur la face de l'**ʾădāmāh*** » (*wə-hā-ʾīsh Moshèh ʿānāw məʾod* / וְהָאִישׁ מֹשֶׁה עָנָו מְאֹד, 12:3).
 
-==C'est la seule fois que la Torah emploie ce mot.== Et regarde pour qui : celui qui est entré chez Pařʿoh et lui a tenu tête. Ce n'est pas un timide. Attaqué par les siens, il se tait, et c'est **YHWH** qui répond pour lui.
+==C'est la seule fois que la *Tōřāh* emploie ce mot.== Et regarde pour qui : celui qui est entré chez [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] et lui a tenu tête. Ce n'est pas un timide. Attaqué par les siens, il se tait, et c'est **YHWH** qui répond pour lui.
 
 ## Un dos courbé
 
@@ -29,7 +29,7 @@ L'ONT garde cette image. Celui qui se tient courbé ==ne se dresse pas pour déf
 - « *Les **ʿănāwīm** ajouteront en **YHWH** de la joie* » (*Ésaïe* 29:19).
 - « **YHWH** *m'a oint pour porter l'annonce aux **ʿănāwīm*** » (*Ésaïe* 61:1).
 
-Ce sont ceux que les puissants écartent du chemin (*Amos* 2:7). Et le roi qui vient, dit Yəshaʿyāhū, « *décidera avec droiture pour les **ʿănāwīm** de la terre* » (*Ésaïe* 11:4).
+Ce sont ceux que les puissants écartent du chemin (*Amos* 2:7). Et le roi qui vient, dit [[Yeshaʿyahu|Yəshaʿyāhū]], « *décidera avec droiture pour les **ʿănāwīm** de la terre* » (*Ésaïe* 11:4).
 
 ## Pauvre ou humble ?
 
@@ -43,6 +43,10 @@ Le français choisit : d'un côté une misère, de l'autre une vertu. L'hébreu 
 
 **ʿānāh**, le verbe : courber. **ʿānī**, celui que l'on a courbé. **ʿŏnī**, la charge qui courbe. **ʿănāwāh**, cette manière de se tenir. **gāvah**, s'élever, le mouvement contraire.
 
+## Le pluriel
+
+Au pluriel : **ʿănāwīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 20 emplois, dont 11 dans les *Psaumes*. En *Nombres* 12:3, les consonnes sont ענו, et la marge demande de lire עָנָיו : la même prononciation, avec une lettre de plus.
@@ -52,8 +56,11 @@ Le français choisit : d'un côté une misère, de l'autre une vertu. L'hébreu 
 
 ## Formes
 
-ʿanaw · ʿanayw · ʿanawim · wa-ʿanawim · ʿanwei · le-ʿanwei
+ʿanaw · ʿanayw
 
 ## Source
 
 6035 · עָנָו
+
+Nature : mot
+Thème : taille et qualité
