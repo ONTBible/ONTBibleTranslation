@@ -73,7 +73,7 @@ Le livre suit l'arc de la fin d'**ʾĀdām**. **ʾĀdām**, au terme de sa mesur
 | *Rupture → mort* | la mort entrée par la **ḥattāʾth** ; retour à la poussière, non envol de l'âme | *Bə-řéʾshīth* 2-3 ; *Jubilés* 4:29-30 |
 | *Eden-sanctuaire / sépulture* | **ʾĀdām** enseveli dans l'enceinte d'où il fut tiré | *Jubilés* 8:19 ([[ʿÉdèn]] = Saint des Saints) ; 4:29 |
 | *Les vivants désalignés* | les bêtes ne reconnaissent plus l'**ʾĀdām** dé-glorifié — le négatif de *řādāh* | *Genèse* 1:26-28 |
-| *La transmission* | Shéth garde la mémoire de la gloire perdue | *Vita* latine 50-52 ; [Josèphe, *Ant.* 1.70-71](https://lexundria.com/j_aj/1.68-1.71/wst), qui l'attribue aux descendants de Shéth |
+| *La transmission* | Shéth garde la mémoire de la gloire perdue | *Vita* latine 50-51 ; [Josèphe, *Ant.* 1.70-71](https://lexundria.com/j_aj/1.68-1.71/wst), qui l'attribue aux descendants de Shéth |
 
 Le motif de la **kāvōd** perdue est le centre de gravité. Le grec raconte la perte (20:1 ; 21:6). L'hébreu de Qumrân porte la formule *kol kəvōd ʾĀdām*, « toute la gloire d'**ʾĀdām** », [promise aux fidèles](https://www.marquette.edu/maqom/Recovering.html). Les deux parlent de la même chose : ce que le récit dit perdu, les fidèles de Qumrân l'attendent. ==Le motif n'est donc pas une invention de la reconstruction== : un témoin grec et un témoin hébreu le portent.
 

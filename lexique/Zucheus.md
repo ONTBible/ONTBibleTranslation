@@ -2,6 +2,8 @@
 
 ## Prononciation
 
+Le plus ancien manuscrit écrit ==ꙁухе== (*zukhe*).
+
 *zou-che-ous* — le texte ne dit pas sur quelle syllabe on appuie.
 
 - *ch* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais. Jamais le « ch » de « chat ».
@@ -25,7 +27,9 @@ Alors il en change et passe aux éléments : le feu, l'eau, la terre, le soleil,
 
 ## À qui il était
 
-Les manuscrits ne sont pas d'accord. Le plus ancien nomme le maître de ce dieu *Oron*, et l'on y reconnaît [[Hāřān]]. D'autres disent *Naḥor*, l'autre frère. L'ONT suit le plus ancien.
+Les manuscrits ne sont pas d'accord. Le plus ancien nomme le maître de ce dieu *Ora*, puis арона (*arona*), que les traducteurs de 1918 lisent *Oron*. On y reconnaît [[Hāřān]]. D'autres disent [[Naḥor-fils-de-Teraḥ|Nāḥōř]], l'autre frère. L'ONT suit le plus ancien.
+
+La copie de Volokolamsk écrit même « *Nāḥōř ton père* » : ce serait alors [[Naḥor-fils-de-Serug|le grand-père]] d'[[ʾAvřāhām]], qui porte le même **shém**.
 
 ## Un nom venu de loin
 
@@ -35,7 +39,7 @@ Aucun manuscrit hébreu ne porte ce nom. Le *Ḥăzōn ʾAvřāhām* ne nous est
 - Il a peut-être passé par le grec. On n'a retrouvé ni l'hébreu ni le grec.
 - Il a été traduit en slavon au onzième ou au douzième siècle. Le manuscrit le plus ancien est du quatorzième.
 
-Le nom lui-même bouge d'une copie à l'autre : *zukhe*, *zukhej*, *zukhij*. La finale en *-eus* que nous écrivons vient des traducteurs modernes, qui supposent un modèle grec.
+Le nom lui-même bouge d'une copie à l'autre : ꙁухе (*zukhe*) dans la plus ancienne, ꙁоухъ (*zukhŭ*) dans celle de Volokolamsk, et ailleurs *zukhej* ou *zukhij*. La finale en *-eus* que nous écrivons vient des traducteurs modernes, qui supposent un modèle grec.
 
 ## Ce qu'il voulait peut-être dire
 
@@ -49,6 +53,7 @@ C'est pourquoi le nom garde ici la forme que donnent les traductions du slavon. 
 
 ## D'où nous le savons
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), tome 1, 1863, page 36 et page 58. C'est l'édition du texte slavon, d'après deux manuscrits : le recueil de Sylvestre, du quatorzième siècle, et une copie de Volokolamsk, du quinzième. L'ONT l'a transcrite.
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918. Le passage est aux pages 40 et 41, avec les variantes *Oron* et *Naḥor*. L'histoire du texte est dans l'introduction, à partir de la page X.
 - ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, dans J. H. Charlesworth, *The Old Testament Pseudepigrapha*, volume 1, 1983, pages 681 à 692. Pour les dates, les formes slavonnes du nom et la lecture « Cyrus ».
 - [Alexander Kulik, traduction anglaise du même livre](https://www.marquette.edu/maqom/kuliktranslation.html). Il écrit le nom *Zoukh*, et donne ce dieu à Naḥor.

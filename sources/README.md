@@ -321,21 +321,56 @@ lecteur ne croie pas lire le grec exact de son verset.
 chapitre du témoin. Le compte des versets d'une unité, lui, ne se vérifie qu'au
 pipeline, qui sait les compter.
 
+## Le latin de la Vie d'Adam — le second témoin de Tōlədōth
+
+`lat-meyer/VitaAdae.jsonl` porte les 51 chapitres de la *Vita Adae et Evae*,
+éd. W. Meyer (1878, domaine public), pris dans le même fichier de l'OCP que le
+grec, sous la même permission. Quatre unités du livre (1, 2, 7 et 10) suivent
+le latin et non le grec. Même forme : une ligne par chapitre, `v: 0`, et une
+table dans `vis-a-vis/lat-meyer/`.
+
+## L'araméen de Qumrân — le Sefar Gibbaraya
+
+`arc-abegg/SefarGibbaraya.jsonl` porte les fragments du Livre des Géants : 1Q23,
+1Q24, 2Q26, 4Q203, 4Q530 à 4Q533 et 6Q8, d'après la transcription de M. Abegg,
+J. Bowley et E. Cook (`ETCBC/dss`, ==CC BY-NC 4.0==).
+
+- ==La clause non commerciale est tenue== : ce texte ne paraît que dans l'app et
+  sur le site, qui sont gratuits, et l'imprimé n'a pas de texte source (décision
+  de Gloire du 31 août 2026). Le jour où l'un des deux deviendrait payant, cette
+  source serait à retirer ou à renégocier.
+- ==Les restitutions des éditeurs modernes ne sont pas reprises.== « […] » marque
+  ce que le cuir a perdu. Le lecteur ne voit que des lettres écrites par un scribe.
+- Un bloc est un fragment, ou une scène d'un fragment. `label` dit où le lire :
+  « 4Q530, fragments 2 ii + 6-12, lignes 6 à 12 ». Un fragment qui garde moins de
+  douze lettres sûres n'est pas repris.
+
+## Le slavon — le Ḥazon Avraham
+
+Ce livre ne survit qu'en slavon d'église, et personne n'en avait mis le texte en
+ligne sous une licence claire. L'ONT l'a transcrit de l'édition de Tikhonravov
+(1863, domaine public), qui publie deux manuscrits :
+
+- `cu-silvestre/` : le recueil de Sylvestre, XIVᵉ siècle, le plus ancien. Il
+  s'arrête au chapitre 31, et le chapitre 0 est son titre ;
+- `cu-volokolamsk/` : une *Palaea* du XVᵉ siècle, retouchée, mais complète.
+
+La transcription, page par page avec les notes de l'éditeur, est dans
+`context/chazon-avraham/slavon-de-tikhonravov/`. Sa notice dit comment elle a été
+contrôlée, et sa limite : ==aucun slaviste ne l'a relue==. Le JSONL garde le texte
+du manuscrit, non les corrections proposées en note.
+
 ## Ce que cette couche ne couvre pas
 
-**66 livres ONT sur 70.** Les quatre qui restent sont le corpus étendu — ceux dont
-aucun témoin exploitable et librement réutilisable n'a encore été obtenu :
+**68 livres ONT sur 70.** Les deux qui restent sont du corpus étendu :
 
-    06  Yovelim                    39  Ḥazon Avraham
-    37  Sefar Gibbaraya            40  Tsavaʾat Levi
+    06  Yovelim                    40  Tsavaʾat Levi
 
 Ils survivent en guèze, en slavon, en grec et en latin médiévaux ou par
 fragments araméens. *Ḥazon Barukh* a quitté cette liste le 24 décembre 2026,
 avec son syriaque, et *Tōlədōth* le même jour, avec le grec de
-l'*Apocalypse de Moïse* — sa phrase de transmission restant affichée. Pour
-le *Ḥazon Avraham*, ==il n'existe aucune édition slavonne ouverte et lisible
-par machine== : un appui long sur un de ses versets n'aura rien à montrer, et
-c'est précisément le livre en cours d'écriture.
+l'*Apocalypse de Moïse* — sa phrase de transmission restant affichée. *Sefar
+Gibbaraya* et le *Ḥazon Avraham* l'ont quittée le 31 décembre 2026.
 
 Ce n'est pas un manque de l'import : c'est l'état du corpus. Le dire ici vaut
 mieux que de le laisser découvrir à l'usage.

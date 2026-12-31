@@ -35,7 +35,7 @@ SOURCES = RACINE / "sources"
 # ce n'est pas un témoin.
 # `vis-a-vis` : pour un témoin sans versets, quel verset ONT fait face à quel
 # bloc. C'est une table du vault, éprouvée plus bas contre le témoin qu'elle vise.
-OUTILS = {"pont-septante", "translitterations", "vis-a-vis"}
+OUTILS = {"pont-septante", "translitterations", "vis-a-vis", "personnes", "fiches-grecques"}
 
 # Ce qu'un mot a le droit de porter, par source. Un champ inattendu est une
 # fuite : soit une donnée amont non déclarée, soit de la couche ONT qui
@@ -53,6 +53,10 @@ CHAMPS = {
     "lat-vulgata": ({"t"}, None, set()),
     "syr-ocp": ({"t"}, None, set()),
     "grc-tischendorf": ({"t"}, None, set()),
+    "arc-abegg": ({"t"}, None, set()),
+    "lat-meyer": ({"t"}, None, set()),
+    "cu-silvestre": ({"t"}, None, set()),
+    "cu-volokolamsk": ({"t"}, None, set()),
 }
 
 FORMES_DE_LETTRE = {"grande", "petite", "suspendue"}

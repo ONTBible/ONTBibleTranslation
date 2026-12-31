@@ -187,9 +187,9 @@ Conteneur : `62. igerot-aharei-hahurban`
 
 Le lecteur qui appuie longuement sur un verset reçoit le texte **dans sa
 langue** — l'hébreu du Westminster, le grec du SBLGNT, le guèze de Dillmann.
-Quatre livres ne peuvent rien lui donner. Un cinquième, *Tōlədōth*, ne lui donne
-qu'un témoin tardif, et pour une partie de ses versets. Dans les deux cas, il
-faut qu'il sache ==pourquoi==.
+Deux livres ne peuvent rien lui donner. Trois autres ne lui donnent qu'un texte
+partiel ou de seconde main : *Tōlədōth*, *Sefar Gibbarayaʾ* et *Ḥăzōn ʾAvřāhām*.
+Dans les deux cas, il faut qu'il sache ==pourquoi==.
 
 **Ce n'est pas une erreur, c'est un fait d'histoire de la transmission.** Un
 écran vide laisserait croire à une lacune du corpus ; ces phrases disent ce qui
@@ -201,9 +201,9 @@ et que l'une se résoudra :
 
 - **le témoin n'existe pas** — le livre ne survit dans aucun manuscrit de sa
   langue, et rien ne le fera revenir ;
-- **le fichier n'existe pas** — le témoin est là, à Qumrân, mais aucune édition
-  n'en est encore librement réutilisable. Qumran-Digital établit l'araméen et
-  ne l'aura pas avant ==2030 environ==. Ces livres-là recevront leur source.
+- **le fichier n'est pas là** — le témoin est à Qumrân, et l'ONT ne l'a pas encore
+  importé. L'araméen de Lévi existe en CC BY-NC (`ETCBC/dss`) : il viendra quand
+  le livre s'écrira.
 
 Dire « perdu » d'un livre dont les fragments sont sous vitrine serait faux, et
 c'est l'erreur exacte qu'une session a commise trois jours de suite : ==dire
@@ -213,9 +213,9 @@ c'est l'erreur exacte qu'une session a commise trois jours de suite : ==dire
 |---|---|---|---|
 | 06 | *Yōvəlīm* | Son hébreu n'a laissé que des fragments à Qumrân ; le livre entier ne survit qu'en guèze. | fichier ==À confirmer par l'auteur== |
 | 36 | *Tōlədōth ʾĀdām wə-Ḥawwāh* | Aucun manuscrit antique ne le porte : il ne nous vient que par des témoins médiévaux. | témoin |
-| 37 | *Sefar Gibbarayaʾ* | Ses fragments araméens de Qumrân existent bien ; aucune édition n'en est encore librement réutilisable. | fichier |
-| 39 | *Ḥăzōn ʾAvřāhām* | Il ne nous est parvenu qu'en slavon, et aucune édition n'en est lisible par machine. | fichier |
-| 40 | *Tsawwāʾath Léwī* | Son araméen est attesté à Qumrân ; aucune édition n'en est encore librement réutilisable. | fichier |
+| 37 | *Sefar Gibbarayaʾ* | Il ne nous reste que des fragments araméens, trouvés à Qumrân : ils ne couvrent qu'une partie des versets. | témoin |
+| 39 | *Ḥăzōn ʾAvřāhām* | Il ne nous est parvenu qu'en slavon, traduit d'un grec perdu. | témoin |
+| 40 | *Tsawwāʾath Léwī* | Son araméen est attesté à Qumrân ; l'ONT ne l'a pas encore importé. | fichier |
 
 **Quatre de ces cinq phrases reposent sur la feuille d'introduction du livre**,
 qui est l'organe où le §2.7 établit sa chaîne de transmission — *Tōlədōth*
@@ -241,3 +241,15 @@ le grec de l'*Apocalypse de Moïse*, édité par Tischendorf
 au-dessus du grec — ce grec est l'un des témoins médiévaux qu'elle nomme. Le
 grec n'a pas de versets : une table dit quel chapitre fait face à quel verset
 (`sources/vis-a-vis/`), et un verset sans vis-à-vis ne montre rien.
+
+*Sefar Gibbarayaʾ* ==reste dans ce tableau et reçoit un texte== depuis le
+31 décembre 2026 : l'araméen de Qumrân, dans la transcription de M. Abegg
+(`sources/arc-abegg/`, CC BY-NC 4.0). Gloire l'a demandé ce jour-là : tout texte
+dont un livre se sert se récupère dans sa langue. Quarante-quatre versets sur
+cent quatre-vingts ont un fragment en face ; la phrase dit au lecteur pourquoi
+les autres n'ont rien. *Tōlədōth* reçoit le même jour un second texte, le latin
+de la *Vita Adae et Evae* (`sources/lat-meyer/`).
+
+*Ḥăzōn ʾAvřāhām* ==reste dans ce tableau et reçoit un texte== le même jour : le
+slavon des deux manuscrits publiés par Tikhonravov en 1863, transcrit par l'ONT
+(`sources/cu-silvestre/`, `sources/cu-volokolamsk/`).

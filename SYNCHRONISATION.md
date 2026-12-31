@@ -14653,3 +14653,33 @@ aussi celles du corpus public, depuis le début. Le vault tient
 | `ONTBibleTranslation` | ajouter une entrée dans la pull request qui change ce qu'un lecteur voit |
 | `ONTBibleApp` | rien |
 | `ONTBibleWebapp` | lire le fichier, et traduire les phrases neuves |
+
+## 31 décembre 2026 — chaque livre montre le texte dont il se sert : araméen, latin, slavon
+
+**Ce qui traverse** : quatre témoins neufs dans `sources/`. Gloire l'a demandé :
+tout texte dont l'ONT se sert est récupéré dans sa langue.
+
+| clé | livre | langue | licence |
+|---|---|---|---|
+| `arc-abegg` | *Sefar Gibbarayaʾ* | `arc` | CC BY-NC 4.0 |
+| `lat-meyer` | *Tōlədōth ʾĀdām wə-Ḥawwāh*, second témoin | `lat` | domaine public, saisie CC BY 4.0 |
+| `cu-silvestre` | *Ḥăzōn ʾAvřāhām* | `cu` | domaine public |
+| `cu-volokolamsk` | *Ḥăzōn ʾAvřāhām*, seconde recension | `cu` | domaine public |
+
+- **La forme** est celle du grec de *Tōlədōth* : une ligne par bloc (`v: 0`) et une
+  table dans `sources/vis-a-vis/`.
+- **La clause non commerciale de l'araméen** est acceptée par Gloire pour l'app, le
+  site et ce dépôt. ==Le jour où l'app ou le site deviendrait payant, ce témoin est
+  à retirer ou à renégocier.==
+- **Le slavon** a été transcrit par l'ONT, faute d'édition libre lisible par
+  machine : `context/chazon-avraham/slavon-de-tikhonravov/`.
+- **`cu` est une langue neuve** : il lui faut une police, et une entrée dans la
+  liste des langues d'une fiche. Aucune fiche n'écrit « Langue : slavon » avant.
+- **La table passe avant le sous-titre** : les unités du *Ḥăzōn* annoncent des
+  chapitres (« 1-4 »), et un pipeline qui ne lit que cette plage les écarte.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | allonger la table quand une unité s'écrit |
+| `ONTBibleApp` | ONTBibleApp#1215 : la table avant le sous-titre, le slavon dans l'en-tête des fiches, la police. ==À livrer sur `webapp` et `app-store` avant que cette branche entre dans `lambda-corpus`== |
+| `ONTBibleWebapp` | rien tant qu'il n'affiche pas les témoins |

@@ -21,6 +21,7 @@ désigné, et cet index n'en est qu'une table.*
 | `passages/2-septembre-2026-le-pipeline-d-un-arbre-perime-rend-un-rappo-03.md` | 20 | Décision réservée à l'auteur, parce que le pipeline sert les trois |
 | `passages/la-gemination-s-ecrit-quand-elle-separe-yamim-les-jours-yamm-02.md` | 41 | À trancher par l'auteur : une passe générale sur les 99, ou la règle |
 | `passages/le-het-se-rend-h-partout-finale-comprise-02.md` | 11 | À trancher par l'auteur ; |
+| `passages/les-livres-sans-texte-en-langue-source-01.md` | 31 | …e survit qu'en guèze. | fichier À confirmer par l'auteur |
 
 ## Décisions datées
 
@@ -99,6 +100,7 @@ désigné, et cet index n'en est qu'une table.*
 | `passages/la-reforme-du-16-decembre-2026-une-seule-graphie-pour-tout-l-02.md` | 12 | C'est la décision de l'auteur du 16 décembre 2026, l'après-midi : elle revient |
 | `passages/la-reforme-du-16-decembre-2026-une-seule-graphie-pour-tout-l-02.md` | 32 | Yeshuaʿ* suit la règle, décision de l'auteur du 16 décembre 2026, le |
 | `passages/le-nom-porte-la-numerotation-10-septembre-2026-02.md` | 14 | décision de l'auteur du 16 décembre 2026.** Dans une trentaine de chapitres, |
+| `passages/les-livres-sans-texte-en-langue-source-02.md` | 17 | sur décision de l'auteur du 24 décembre 2026 (« Oui, avec l'avertissement ») : |
 
 ## Les 118 intraduisibles déclarés au §2.5
 
@@ -687,4 +689,4 @@ se découvre pas le jour où l'ordre de lecture changera.
 
 ---
 
-*5566 fichiers parcourus · 445 fiches dans `lexique/`.*
+*5571 fichiers parcourus · 445 fiches dans `lexique/`.*

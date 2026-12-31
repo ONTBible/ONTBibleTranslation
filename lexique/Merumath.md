@@ -2,6 +2,8 @@
 
 ## Prononciation
 
+Le plus ancien manuscrit écrit ==марумафъ== (*marumafŭ*).
+
 *me-rou-math* — le texte ne dit pas sur quelle syllabe on appuie.
 
 - *ou* : comme dans « loup ».
@@ -25,7 +27,7 @@ Le livre s'en moque lui-même. En chemin, [[ʾAvřāhām]] pense à son père : 
 
 ## Ce que le nom cache peut-être
 
-Le livre n'existe plus qu'en slavon, la vieille langue d'église des Slaves. Il a sans doute été écrit en hébreu ou en araméen, et le nom a souffert du voyage.
+Le livre n'existe plus qu'en slavon, la vieille langue d'église des Slaves. Il a sans doute été écrit en hébreu ou en araméen, et le nom a souffert du voyage. Le même manuscrit écrit presque toujours марумафъ (*marumafŭ*), et une fois маруматъ (*marumatŭ*).
 
 Deux savants, en 1918, ont proposé d'y retrouver l'hébreu *ʾèvèn məřūmāh* (אֶבֶן מְרוּמָה), ==« pierre de tromperie »==. Pour une idole, on ne peut pas rêver mieux. Mais un traducteur plus récent, Alexander Kulik, rétablit une autre forme, *Mar-Umath*. ==La première lecture est belle, elle n'est pas certaine.==
 
@@ -35,6 +37,7 @@ Deux savants, en 1918, ont proposé d'y retrouver l'hébreu *ʾèvèn məřūmā
 
 ## D'où nous le savons
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), tome 1, 1863, pages 32 à 36. C'est l'édition du texte slavon, d'après deux manuscrits : le recueil de Sylvestre, du quatorzième siècle, et une copie de Volokolamsk, du quinzième. L'ONT l'a transcrite.
 - [*Apocalypse d'Abraham*, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapitre 1, pour tout le récit, et chapitres 3 et 4 pour ce qu'en dit ʾAvřāhām. Le slavon écrit *Marumafa* ; Kulik rétablit *Mar-Umath(a)*.
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page 36, note, pour la lecture « pierre de tromperie ».
 - [Andrei Orlov, « The Gods of My Father Terah », *Journal for the Study of the Pseudepigrapha*, 18](https://www.marquette.edu/maqom/terah123.pdf), 2008, p. 48-50. Il montre que le livre appelle ces statues des « corps », et que Tèřaḥ y joue le rôle d'un créateur.
