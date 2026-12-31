@@ -24,6 +24,12 @@ FICHIERS = {"CLAUDE.md": "conventions_et_historique_ONT",
             "sources/README.md": "documentation_des_sources"}
 
 
+def nature_du_dossier(fichier):
+    """La nature d'un document d'après le dossier déclaré le plus précis qui le contient."""
+    declares = [d for d in DOSSIERS if fichier.startswith(f"{d}/")]
+    return DOSSIERS[max(declares, key=len)] if declares else "document"
+
+
 def normaliser(texte):
     return "".join(c for c in unicodedata.normalize("NFD", texte.casefold())
                    if not unicodedata.combining(c))
