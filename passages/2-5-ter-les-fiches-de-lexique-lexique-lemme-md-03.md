@@ -1,6 +1,6 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 3. Empreinte de la section : `f97379d59ef22960`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 3. Empreinte de la section : `1a249a635cb480e7`. Régénérer : `python3 knowledge/decouper.py`.*
 
 La fiche, elle, ==existe pour chaque mot qui en mérite une==, et elle sait ce
 qui l'identifie. C'est le même raisonnement qui avait placé les Formes ici

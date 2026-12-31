@@ -4,14 +4,14 @@
 
 *GOUŘ* — une seule syllabe.
 
-- *ou* : comme dans « loup ».
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ou* : comme dans « loup ».
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
 ## Le fleuve où l'on jette ce qui ne remonte pas
 
-Trois dieux se sont brisés en tombant d'un âne. Les marchands ont payé les morceaux au même prix que les entiers. Reste à l'enfant à s'en débarrasser.
+Trois dieux se sont brisés en tombant d'un âne. Les marchands n'ont pris que les deux entiers, et ils les ont payés assez cher pour couvrir les trois autres. Reste à l'enfant à se débarrasser des morceaux.
 
-Il les jette dans les eaux du ==Gūř==, qui coule à cet endroit. Le récit insiste : « *ils s'enfoncèrent dans la profondeur, et il n'y eut plus rien d'eux* ».
+Il les jette dans les eaux du ==Gūř==, qui coule à cet endroit. Le récit insiste : « *ils s'enfoncèrent dans la profondeur, et ils ne furent plus* ».
 
 ## Pourquoi cette insistance
 

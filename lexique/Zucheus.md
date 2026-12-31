@@ -11,9 +11,9 @@
 
 ## Le dieu d'or, et pourquoi il gagne
 
-Il appartient au frère d'[[ʾAvřāhām]], et il se tient dans le temple consacré. Quand l'enfant veut montrer à son père que son propre dieu ne vaut rien, c'est celui-ci qu'il met dans l'autre plateau.
+Il appartient au frère d'[[ʾAvřāhām]], et il se tient dans la maison consacrée. Quand l'enfant veut montrer à son père que son propre dieu ne vaut rien, c'est celui-ci qu'il met dans l'autre plateau.
 
-L'argument est celui d'un artisan. ==Zucheus== est fait d'or, « *que les gens estiment beaucoup* », et quand il vieillira ==on le refondra==. [[Merumath]], lui, est de pierre : abîmé ou brisé, il ne sera pas renouvelé.
+L'argument est celui d'un artisan. ==Zucheus== est fait d'or, « *et l'or a du prix pour les gens* », et quand il vieillira ==on le refondra==. [[Merumath]], lui, est de pierre : abîmé ou brisé, il ne sera pas renouvelé.
 
 Ce qui décide de la dignité d'un dieu, dans cette maison, c'est donc ==qu'on puisse le réparer==. L'enfant vient de faire dire à l'échelle de son père qu'un dieu vaut exactement ce que vaut sa matière.
 
@@ -25,7 +25,9 @@ Alors il en change et passe aux éléments : le feu, l'eau, la terre, le soleil,
 
 ## À qui il était
 
-Les manuscrits ne sont pas d'accord. Le plus ancien nomme le maître de ce dieu *Oron*, et l'on y reconnaît [[Hāřān]]. D'autres disent *Nāḥōř*, l'autre frère. L'ONT suit le plus ancien.
+Les manuscrits ne sont pas d'accord. Le plus ancien nomme le maître de ce dieu *Ora*, puis арона (*arona*), « d'*Aron* » ; les traducteurs de 1918 lisent *Oron*. On y reconnaît [[Hāřān]]. D'autres disent [[Naḥor-fils-de-Teraḥ|Nāḥōř]], l'autre frère. L'ONT suit le plus ancien.
+
+La copie de Volokolamsk écrit même « *Nāḥōř ton père* » : ce serait alors [[Naḥor-fils-de-Serug|le grand-père]] d'[[ʾAvřāhām]], qui porte le même **shém**.
 
 ## Un nom venu de loin
 
@@ -45,7 +47,7 @@ C'est pourquoi le nom garde ici la forme que donnent les traductions du slavon. 
 
 ## Voir aussi
 
-[[Joavon]], l'argent, qui se tient avec lui au-dessus des autres. [[Merumath]] la pierre et [[Barisat]] le bois, qu'il surpasse. [[Hāřān]], son propriétaire — que le livre nomme aussi *Ora* et *Oron*. Et **kāvōd**, le mot que l'enfant emploie pour peser.
+[[Joavon]], l'argent, qui se tient avec lui au-dessus des autres. [[Merumath]] la pierre et [[Barisat]] le bois, qu'il surpasse. [[Hāřān]], son propriétaire — que le livre nomme aussi *Ora* et *Aron*. Et **kāvōd**, le mot que l'enfant emploie pour peser.
 
 ## D'où nous le savons
 

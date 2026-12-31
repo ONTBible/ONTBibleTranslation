@@ -4,7 +4,7 @@
 
 *jo-a-von* — le texte ne dit pas sur quelle syllabe on appuie.
 
-- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
+- *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
 ## Le dieu d'argent
@@ -27,7 +27,7 @@ Le nom aussi change d'une copie à l'autre : *Joavon*, *Joauv*, *Joav*, *Jav*. =
 
 Dans ces lignes, le jeune homme regarde [[Barisat]], et il se souvient de l'arbre. Avant d'être un dieu, il avait des racines dans la terre. Il était grand, il était admirable, avec ses branches et ses fleurs.
 
-Puis on l'a coupé à la hache. « *Il est tombé de la hauteur jusqu'au sol, il est passé de la grandeur à la petitesse.* » Sa sève est partie, et il a séché.
+Puis on l'a coupé à la hache. « *Il est tombé d'en haut à terre, et il est venu de la grandeur à la petitesse.* » Sa sève est partie, et il a séché.
 
 ==Le père croyait élever un morceau de bois au rang de dieu. Le fils voit un arbre qu'on a fait descendre.==
 
@@ -46,6 +46,5 @@ Puis on l'a coupé à la hache. « *Il est tombé de la hauteur jusqu'au sol, i
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. ==Aucun numéro de Strong ne peut lui être attribué==, et aucune forme hébraïque absolue ne peut être donnée sans l'inventer.
 
-Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'a aucune pharyngale==, donc le het et le khaf y tombent sur un seul signe quand ils ne disparaissent pas. [[Zucheus]] porte le dépliage complet de cette chaîne.
+Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'a aucune pharyngale==, donc le het et le khaf y tombent sur un seul signe quand ils ne disparaissent pas.
 
-Nature : dieu

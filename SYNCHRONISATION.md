@@ -14720,3 +14720,91 @@ redevient le corps de la feuille.
 | `ONTBibleTranslation` | fait. Une unité qui passe en draft ou en locked passe d'abord par le script |
 | `ONTBibleApp` | rien d'obligatoire : un pied sans notes n'affiche déjà que l'état. Le mot « version » ne devrait compter pour un pied que suivi d'un numéro |
 | `ONTBibleWebapp` | rien |
+
+## 31 décembre 2026 — le site montre l'historique des versions de l'app
+
+**Ce qui traverse** : un nouveau fichier de l'app, `app/AppStore/updates.json`
+(ONTBibleApp#1201), que la page `ontbible.com/<langue>/updates` lit
+(ONTBibleWebapp#525). Le site le prend sur la branche `webapp` de l'app, à la
+compilation. Tant qu'il n'y est pas, la page dit que l'historique arrive.
+
+- **La forme** : une liste JSON. `channel` vaut `app-store` ou `beta` ;
+  `version` ; `date` en AAAA-MM-JJ ; `platforms` vaut `ios` ou `macos` ;
+  `highlights` porte `title` et `text`, en français, sans Markdown.
+- **La date** peut manquer, pour `app-store` seulement : le site montre alors
+  la version quand Apple la donne.
+- **Un fichier présent et mal formé arrête la construction du site.**
+- **Une phrase neuve** reste cachée, en français aussi, tant que le site ne l'a
+  pas traduite dans `i18n/releases.json` (corrigé le jour même : ce journal
+  disait qu'elle s'affichait en français).
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | rien |
+| `ONTBibleApp` | tenir le fichier à chaque version, dans cette forme, et le porter jusqu'à la branche `webapp` |
+| `ONTBibleWebapp` | traduire les phrases neuves |
+
+## 31 décembre 2026 — les mises à jour du corpus ont leur fichier
+
+**Ce qui traverse** : Gloire veut que la page des mises à jour du site montre
+aussi celles du corpus public, depuis le début. Le vault tient
+`context/mises-a-jour-du-corpus.json`, et le site le lit sur `lambda-corpus`
+(ONTBibleWebapp#527).
+
+- **La forme** : une liste JSON, le jour le plus récent d'abord. `date` en
+  AAAA-MM-JJ, puis `highlights`, chacun avec `title` et `text`, en français et
+  sans Markdown.
+- **Ce qui y entre** : ce qu'un lecteur du corpus public voit. Ni outillage, ni
+  convention interne, ni rien qui ne soit pas dans ce dépôt.
+- **La date** est celle où le changement est arrivé sur la branche par défaut du
+  dépôt. Avant le 13 août 2026, le site n'existait pas : ces dates disent quand
+  le texte est entré dans le corpus, non quand on a pu le lire en ligne.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | ajouter une entrée dans la pull request qui change ce qu'un lecteur voit |
+| `ONTBibleApp` | rien |
+| `ONTBibleWebapp` | lire le fichier, et traduire les phrases neuves |
+
+## 31 décembre 2026 — trois livres récrits dans la méthode ONT, et repassés en draft
+
+**Ce qui traverse** : *Tōlədōth ʾĀdām wə-Ḥawwāh* (n° 36), *Sefar Gibbaraya*
+(n° 37) et *Ḥăzōn ʾAvřāhām* (n° 39, unités 1 à 3) sont récrits d'après leurs
+témoins : le grec, l'araméen de Qumrân, le slavon. Décision de l'auteur : ils
+sont publics, **en draft**, jusqu'à sa relecture.
+
+- **Les livres 36 et 37 quittent `locked/` pour `brouillons/`.** Leurs
+  identifiants ne changent pas ; leur drapeau `locked` devient faux.
+- **La règle suivie** est le §4.18 : la phrase s'écrit sur une tournure attestée
+  de la Bible hébraïque ou de l'araméen biblique, et la glose dit d'où elle
+  vient et ce qui est de nous.
+- **Un verset a changé de place** : dans *Sefar Gibbaraya* 5, le songe d'ʾOhyah
+  devient le verset 16, et les anciens versets 16 et 17 n'en font plus qu'un,
+  le 17.
+- **Des mots et des noms restent sans lien** : leur fiche n'est pas encore
+  publique. Ils s'ouvriront quand elle le sera.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | verrouiller chaque livre après la relecture de l'auteur |
+| `ONTBibleApp` | rien : les deux arbres sont déjà lus |
+| `ONTBibleWebapp` | traduire la phrase neuve des mises à jour du corpus |
+
+## 31 décembre 2026 — les textes du vault passent sous `corpus/`, et les ḥuqqot suivent
+
+Décisions de l'auteur des 10, 24 et 30 décembre. Seuls les dossiers changent,
+aucun texte :
+
+    locked/              →  corpus/locked/
+    brouillons/          →  corpus/drafts/
+    in-writing/          →  corpus/in-writing/
+    huqqot/brouillons/   →  huqqot/drafts/
+
+Le corpus construit avant et après, par les pipelines d'`app-store` et de
+`device`, ne diffère que par le champ `source` des unités à valider :
+`brouillons/…` y devient `drafts/…`.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | `app-store` lit ces noms depuis le 31 décembre, et la CI du vault juge avec son pipeline. Une branche ouverte avant le déplacement y porte ses nouveaux textes, sinon le pipeline refuse de construire et nomme les fichiers |
+| `ONTBibleApp` | rien de plus : #926 et #928 lisent les deux rangements |

@@ -1324,6 +1324,21 @@ se tiennent entre elles —, `==...==` pour l'accentuation, `*italique*` pour un
 translittération. Le gras d'insistance reste interdit ici comme dans le corps :
 il promettrait une fiche qui n'existe pas.
 
+**Une fiche cite la Bible avec les mots de l'ONT** — décision de l'auteur du
+30 décembre 2026, au sélecteur : « Oui, reprendre l'ONT ». Un verset que l'ONT
+a traduit se cite dans sa traduction, au mot près ; un verset qu'elle n'a pas
+encore traduit suit le glossaire du §3 (« la Voûte » pour **řāqīaʿ**, et non
+« l'étendue »). La règle vaut aussi pour les ḥuqqot. Trois précisions :
+
+- le mot dont la fiche parle reste en hébreu, à la place du mot français ;
+- un intraduisible déclaré au §2.5 reste en hébreu, même si le verset, écrit
+  avant, dit encore le français ;
+- une fiche qui a besoin du mot à mot le donne ==et dit que c'en est un== ; une
+  citation de la Septante traduit le grec, non l'hébreu.
+
+Mesuré ce jour-là sur *Genèse* 1-19 : 395 citations reprenaient déjà l'ONT, et
+environ 1 560 passages étaient à relire.
+
 **Ce qui n'est pas trouvé est dit.** Une fiche dont le nom ne retombe sur aucun
 lemme n'atteint aucun lecteur. Le pipeline la signale dans son rapport, section
 « Fiches sans entrée de glossaire », plutôt que de la laisser tomber.
@@ -3832,6 +3847,58 @@ occurrences, en regardant ce que chacune raconte. Sur cinq occurrences, quatre
 étaient déjà tranchées et deux d'entre elles disaient l'inverse de la règle
 qu'on croyait appliquer.
 
+### 4.18 La méthode ONT — écrire comme un Hébreu l'aurait écrit
+
+**Décision de l'auteur du 31 décembre 2026**, prise en relisant *Tōlədōth* face à
+son texte grec : *« ce que je veux, c'est que tout soit écrit comme un Hébreu
+l'aurait écrit »*, puis : *« garder cette méthode de restitution pour tous les
+livres, qu'ils soient écrits en hébreu ou pas »*.
+
+Être exact ne suffit pas. Une phrase peut rapporter fidèlement le grec et rester
+==pensée en français== : un nom abstrait, un sentiment sans corps, une cause qui
+flotte. L'ontologie hébraïque antique n'est pas un contrôle qu'on passe à la fin :
+==c'est depuis elle qu'on écrit==.
+
+**Les quatre pas, pour chaque verset :**
+
+1. ==Le témoin d'abord==, mot à mot, dans sa langue : hébreu, araméen, grec, latin,
+   slavon, guèze, syriaque. Quand un livre en a plusieurs, son introduction dit
+   lequel commande.
+2. ==La tournure hébraïque== : comment la Bible hébraïque dit-elle cette chose ? On
+   la cherche dans `sources/he-wlc/` et par le pont Septante, et l'on note le
+   verset. Une tournure qu'on n'a pas trouvée ne s'invente pas.
+3. ==Le français==, écrit sur cette tournure.
+4. ==Ce qui est de nous se dit== : la glose nomme ce que le témoin porte, ce que la
+   tournure doit à un autre verset, et ce que nous restituons.
+
+**Ce que ça change dans la phrase :**
+
+| au lieu de | l'hébreu fait |
+|---|---|
+| une subordonnée | des verbes qui s'enchaînent : « et il se leva, et il alla » |
+| « elle vit que… » | « elle leva ses yeux, et elle vit, et voici » |
+| un sentiment nommé | un corps qui agit : le **lév** a mal, la **nèfèsh** désire |
+| une cause abstraite | une main : « c'est de notre main que cela est venu » |
+| un état | une fonction, un lieu, une **bəřīth** tenue ou délaissée |
+| une idée dite une fois | la même chose dite deux fois, en parallèle |
+
+**Ce que la méthode ne permet pas, et qui dépend du témoin :**
+
+- ==Un livre en hébreu ou en araméen== : la tournure est dans le verset. On la garde,
+  on n'en met pas une autre à la place, même plus belle.
+- ==Un livre écrit en grec== — les Lettres, les *Bəsōřōth* : le grec est le texte même,
+  non une copie. On cherche la pensée hébraïque sous ses mots, et le corps ne dit
+  rien que le grec ne dise.
+- ==Un livre dont l'original est perdu, ou n'est pas sûr== — *Tōlədōth*, le *Ḥăzōn
+  ʾAvřāhām* : on restitue, et la feuille d'introduction le dit au lecteur.
+
+==Une tournure retrouvée n'est jamais présentée comme un texte attesté.== Que la
+Bible dise ailleurs « le malheur ne sort pas de la poussière » (*Job* 5:6) prouve
+qu'un Hébreu pouvait le dire, non que ce livre l'ait dit.
+
+**Avant de demander à l'auteur de trancher**, on lui donne le contexte entier : la
+scène, le témoin traduit mot à mot, notre verset, la proposition et sa raison.
+
 ---
 
 ## 5. CE QUI DISTINGUE L'ÊTRE HUMAIN DE L'ANIMAL
@@ -4052,6 +4119,7 @@ Repérer dans le texte hébreu :
 - Y a-t-il un changement de verbe significatif (*bara* vs *asah* vs *yatsar*) ?
 
 ### Étape 3 — Forger la traduction
+- La méthode ONT (§4.18) : partir du témoin, chercher la tournure hébraïque, écrire le français sur elle
 - Corps du texte : fidèle à l'hébreu, sobre, sans interpolation
 - Gloses : explicitation de l'implicite hébreu — jamais d'invention
 - Termes hébreux : (translittération / הָעִבְרִית)
@@ -4087,13 +4155,13 @@ L'ONT est une restitution de ce que le texte hébreu disait à ses lecteurs orig
 Les Fondations verrouillées sont la référence stylistique et terminologique absolue de l'ONT. Consulter ces fichiers pour vérifier la cohérence de toute nouvelle traduction.
 
 **Deux états, deux dossiers — le flux de validation.** Un texte vit d'abord dans
-`brouillons/` tant qu'il porte la mention « à valider » (rédigé, en attente de la
-relecture de l'auteur — voir §7). `brouillons/` **miroite exactement**
-l'arborescence de `locked/` (même chemin *Kenesset → mode → livre*), afin qu'une
+`corpus/drafts/` tant qu'il porte la mention « à valider » (rédigé, en attente de la
+relecture de l'auteur — voir §7). `corpus/drafts/` **miroite exactement**
+l'arborescence de `corpus/locked/` (même chemin *Kenesset → mode → livre*), afin qu'une
 validation soit un simple déplacement vers le chemin identique. Quand l'auteur
-valide, le fichier **passe de `brouillons/` au chemin identique dans `locked/`**,
+valide, le fichier **passe de `corpus/drafts/` au chemin identique dans `corpus/locked/`**,
 et son pied passe de « à valider » à « Version X — verrouillée ». Seuls les
-fichiers de `locked/` font **référence** au sens du §12 : c'est sur eux qu'on
+fichiers de `corpus/locked/` font **référence** au sens du §12 : c'est sur eux qu'on
 aligne une traduction nouvelle.
 
 **Les notes de fin quittent le texte à la sortie de l'atelier — décision de
@@ -4109,13 +4177,24 @@ l'atelier (`in-writing/`), et les perd quand il passe en draft ou en locked.
 - `scripts/end_notes.py --strip … --archive …` fait le geste, et la CI lance le
   contrôle.
 
-**Mais `brouillons/` voyage, et ce document a longtemps dit le contraire.**
+**Les textes vivent sous `corpus/` depuis le 31 décembre 2026**, décisions de
+l'auteur du 10 et du 24 décembre : une recherche dans le texte ne ramasse plus les
+outils ni les sources, et un dossier qui n'est pas en hébreu porte un nom anglais.
+`brouillons` s'appelle donc `drafts`. Les ḥuqqot suivent le même rangement, dans
+leur propre dossier, à côté :
+
+    corpus/in-writing/    l'atelier — ici, le squelette des livres
+    corpus/drafts/        rédigé, à valider — publié, marqué « brouillon »
+    corpus/locked/        verrouillé — la référence
+    huqqot/{in-writing,drafts,locked}/
+
+**Mais `drafts/` voyage, et ce document a longtemps dit le contraire.**
 Corrigé le 9 septembre 2026, après que l'auteur eut remarqué que ==ses parashiot
 en brouillon paraissaient dans l'app==. Vérification faite dans le code plutôt
 que dans cette page :
 
     pipeline/src/config.rs
-    pub const TREES: [(&str, &str); 2] = [("locked", "locked"), ("brouillon", "brouillons")];
+    pub const TREES: [(&str, &str); 2] = [("locked", "locked"), ("brouillon", "brouillons")];   (le 9 septembre)
 
 Le pipeline lit ==les deux arbres== et les émet tous deux, en marquant chaque
 unité d'un drapeau `locked`. `dist/books/bereshit.json` contient bien *Bereshit*
@@ -4127,7 +4206,7 @@ une référence pour les suivantes. Ce qui voyage voyage dès qu'il est écrit.
 
 **Ce qui ne voyage pas** : `context/`, `sessions/`, `scripts/` — et tout ce qui
 n'entre dans aucun livre. C'est le cas des **ḥuqqot** au 9 septembre 2026 :
-elles vivent dans `brouillons/chuqqot/`, mais ==le pipeline organise par livre==
+elles vivaient dans `brouillons/chuqqot/`, mais ==le pipeline organise par livre==
 et elles n'en sont pas un. `dist/books/` n'en porte aucune, et le seul écho du
 mot au manifeste est `stats/unusedEntries: ḥuqqah`. ==Leur chemin d'émission
 reste à écrire==, et c'est ce que la décision du 9 septembre demande à
@@ -4140,7 +4219,7 @@ pour le corpus, ce qui est en in-writing est accessible à ceux qui ont
 l'entitlement atelier. Et pour l'instant toutes les huqqot sont en atelier. »*
 
     huqqot/in-writing/    l'atelier — dans le dépôt privé seulement
-    huqqot/brouillons/    public
+    huqqot/drafts/        public
     huqqot/locked/        public — seul le verrouillé est publié (9 septembre)
 
 Le dossier `brouillons/chuqqot/` a donc quitté le vault public : ses textes sont
@@ -4150,26 +4229,26 @@ lit l'ancien chemin et n'y trouve rien, ce qui ne retire rien à aucun lecteur,
 puisqu'aucune ḥuqqah n'est verrouillée. ==L'historique git garde ce qui a été
 public== : seule une réécriture l'effacerait, et elle n'est pas demandée.
 
-**Chapitres actuellement en `brouillons/`** (non encore verrouillés — pour ceux-ci, lire `brouillons/…` et non `locked/…`, malgré les chemins de la liste ci-dessous) : *Bereshit* 1, 2, 7, 13, 14 (en révision ; *Bereshit* 2 et 7 attendent le traitement §7 de la *Neshamah*) et *Bereshit* 19 (à valider).
+**Chapitres actuellement en `corpus/drafts/`** (non encore verrouillés — pour ceux-ci, lire `corpus/drafts/…` et non `corpus/locked/…`, malgré les chemins de la liste ci-dessous) : *Bereshit* 1, 2, 7, 13, 14 (en révision ; *Bereshit* 2 et 7 attendent le traitement §7 de la *Neshamah*), *Bereshit* 19 (à valider), et depuis le 31 décembre 2026 les trois livres récrits dans la méthode ONT (§4.18) : *Toledot Adam ve-Ḥawwah*, *Sefar Gibbaraya* et *Ḥazon Avraham* 1 à 3. Les deux premiers étaient verrouillés ; ils le redeviendront quand l'auteur les aura relus.
 
-- **Bereshit 1** (Genèse 1:1 — 2:3) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-1.md` — référence fondatrice : toutes les conventions typographiques, le glossaire en action, les formules fixes. Toute traduction doit être cohérente avec elle.
-- **Bereshit 2** (Genèse 2:4-25) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-2.md` — introduction de YHWH Elohim, *yatsar*, l'Eden comme Temple, *isha* / *ish*, *ezer kenegdo*, la *neshamah*.
-- **Bereshit 3** (Genèse 3) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-3.md` — la rupture fonctionnelle, le *naḥash*, les réorganisations cosmiques, *itsavon*, *arur*.
-- **Bereshit 4** (Genèse 4) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-4.md` — Qayin et Hevel, *minḥah*, *ḥattat*, *arur*, la ligne de Qayin.
-- **Bereshit 5** (Genèse 5) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-5.md` — généalogie d'Adam à Noaḥ, *toledot*, *hithalekh*, Ḥanokh.
-- **Bereshit 6** (Genèse 6) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-6.md` — les Nefilim, la *berit* inaugurale, l'arche (*tevah*).
-- **Bereshit 7** (Genèse 7-8) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-7.md` — le déluge, décréation et re-création, *tahor/lo tahor*, *olah*, *qallel*, *kavod*.
-- **Bereshit 8** (Genèse 9:1-17) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-8.md` — la re-création après le *mabbul*, la *berit* noachide, *adam* intraduisible à partir d'ici, *olam*. (L'*olah* de Noaḥ, Gn 8:20, est traitée en Bereshit 7, qui couvre Gn 7-8.)
-- **Bereshit 9** (Genèse 9:18-29) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-9.md` — l'incident de la vigne, *ish haʾadamah*, *galah*, *arur* sur Kenaʿan, dotations de Shem et Yafet, *shakan* (ambiguïté du sujet maintenue).
-- **Bereshit 10** (Genèse 10:1-32) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-10.md` — table des nations, *toledot* des fils de Noaḥ, Nimrod (*gibor*, écho des Nefilim), *mamlakhah*, *lifnei YHWH* (ambiguïté maintenue), Ever / *ivri*, Peleg / *palag*.
-- **Bereshit 11** (Genèse 11:1-32) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-11.md` — tour de Bavel, *safah* / *balal* / Bavel (polémique étymologique contre Bab-ilim), *hadal* vs *shavat*, toledot de Shem jusqu'à Teraḥ, *aqarah* (stérilité de Sarai), Haran le fils (הָרָן, he) / Ḥaran la ville (חָרָן, het) — deux **Shem** que l'hébreu n'a jamais confondus, séparés le 10 septembre 2026. Cette ligne disait « homonymie délibérée » : l'homonymie n'était pas dans le texte, elle était dans notre translittération (§2.9).
-- **Bereshit 12** (Genèse 12:1-20) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-12.md` — *lekh-lekha* (ambiguïté maintenue), promesse à Avraham, *vayera* (mode de la révélation aux patriarches), *zera* (premier emploi dans la promesse), *niverekhu* (passif ou réflexif — ambiguïté maintenue), descente en Égypte, *negaʿim* (écho de Shemot).
-- **Bereshit 13** (Genèse 13:1-18) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-13.md` — retour au Négev et à Bet-El, séparation d'Avram et Lot, *riv* (conflit pastoral), *kikar* (bassin du Yarden), *miqqedem* (mouvement vers l'orient comme éloignement fonctionnel), renouvellement de la promesse aux quatre horizons, *hithalekh baʾarets*, Ḥevron comme premier ancrage durable.
-- **Bereshit 14** (Genèse 14:1-24) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-14.md` — guerre des rois, capture et délivrance de Lot, Malki-tsedeq roi-**kohen** de Shalem, **ʾEl ʿElyon** (premier emploi — intraduisible), **kohen** (intraduisible dès ici), *tsedeq* (l'ordre juste), *qoneh shamayim waʾarets*, *ha-ivri* (double étymologie maintenue), *baʿalei berit*, *maʿaser* (ambiguïté du sujet maintenue), identification **YHWH**-**ʾEl ʿElyon** par Avram (v.22).
-- **Bereshit 15** (Genèse 15:1-21) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-15.md` — *berit bein habetarim*, **ʾemunah** (intraduisible — verbe *heʾemin* rendu "**ʾemuna**"), **tsedaqah** (premier emploi — forme nominale de *tsedeq*), **tsadiq** (déjà posé en Genèse 6:9), *maḥazeh* (vision intérieure, distinct de *vayera*), *tardemah* (écho délibéré de Genèse 2:21), *ger* (premier emploi — étranger résident sans droits), *ʿawon* (premier emploi — torsion structurelle, distinct de *ḥata* et *ra*), *berit* unilatérale confirmée (seul **YHWH** passe entre les morceaux), prophétie de l'exil et ambiguïté 400 ans / quatrième génération maintenue.
-- **Bereshit 16** (Genèse 16:1-16) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-16.md` — **malʾakh** **YHWH** (premier emploi — intraduisible, ambiguïté délibérée entre le **malʾakh** et **YHWH** maintenue), **ʾEl Roʾi** (premier emploi — unique dans toute la Bible, donné par Hagar), Hagar (*ger* sans droits — première occurrence d'un personnage non-hébreu central), Ishmaʿel ("El entend"), Beer-laḥai-roi, *shifḥah* vs *amah*, ambiguïté de *aḥarei roʾi* (v.13b — trois lectures maintenues sans résolution).
-- **Bereshit 17** (Genèse 17:1-27) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-17.md` — **ʾEl Shaddai** (premier emploi — accompagne les moments où **YHWH** accomplit l'impossible humain), **milah** (premier emploi — l'inscription covenantale dans la chair), **ʿorlah** / **ʿarel** (premier emploi — portée métaphorique large : cœur, lèvres, fruit), **goyim** / **goy** (actif dans la promesse : *av hamon goyim*), Avram → Avraham / Sarai → Sarah (reformulation des **Shem** covenantaux : possessif particulier → souverain universel), *tamim* = "intègre" (cohérence avec Noaḥ en *Genèse* 6:9), *karet* (retranchement du peuple — sanction la plus grave du droit divin), formule covenantale *lihyot lekha l'Elohim* (v.7 — le nom cosmique comme engagement de relation personnelle).
-- **Bereshit 18** (Genèse 18:1-33) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-18.md` — **mishpat** / **mishpatim** (premier emploi — l'acte de jugement concret dans l'ordre cosmique ; *tsedaqah umishpat* posé en v.19), **rashaʿ** / **reshaʿim** (premier emploi — opposé fonctionnel de **tsadiq**, paire constitutive du droit divin hébraïque), **shofet** / **shoftim** (premier emploi — même racine que **mishpat** ; *shofet kol haʾarets* titre de souveraineté cosmique universelle ; écho vers le livre *Shoftim*), ambiguïté des trois **ʾish** maintenue (jamais nommés **malʾakhim** dans ce texte — titre donné seulement en *Genèse* 19:1), *zeʿaqah* (cri judiciaire de l'opprimé — déclenche la descente du **mishpat**), intercession 50→10 (Avraham demande un **mishpat** complet, non sa suspension).
+- **Bereshit 1** (Genèse 1:1 — 2:3) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-1.md` — référence fondatrice : toutes les conventions typographiques, le glossaire en action, les formules fixes. Toute traduction doit être cohérente avec elle.
+- **Bereshit 2** (Genèse 2:4-25) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-2.md` — introduction de YHWH Elohim, *yatsar*, l'Eden comme Temple, *isha* / *ish*, *ezer kenegdo*, la *neshamah*.
+- **Bereshit 3** (Genèse 3) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-3.md` — la rupture fonctionnelle, le *naḥash*, les réorganisations cosmiques, *itsavon*, *arur*.
+- **Bereshit 4** (Genèse 4) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-4.md` — Qayin et Hevel, *minḥah*, *ḥattat*, *arur*, la ligne de Qayin.
+- **Bereshit 5** (Genèse 5) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-5.md` — généalogie d'Adam à Noaḥ, *toledot*, *hithalekh*, Ḥanokh.
+- **Bereshit 6** (Genèse 6) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-6.md` — les Nefilim, la *berit* inaugurale, l'arche (*tevah*).
+- **Bereshit 7** (Genèse 7-8) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-7.md` — le déluge, décréation et re-création, *tahor/lo tahor*, *olah*, *qallel*, *kavod*.
+- **Bereshit 8** (Genèse 9:1-17) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-8.md` — la re-création après le *mabbul*, la *berit* noachide, *adam* intraduisible à partir d'ici, *olam*. (L'*olah* de Noaḥ, Gn 8:20, est traitée en Bereshit 7, qui couvre Gn 7-8.)
+- **Bereshit 9** (Genèse 9:18-29) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-9.md` — l'incident de la vigne, *ish haʾadamah*, *galah*, *arur* sur Kenaʿan, dotations de Shem et Yafet, *shakan* (ambiguïté du sujet maintenue).
+- **Bereshit 10** (Genèse 10:1-32) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-10.md` — table des nations, *toledot* des fils de Noaḥ, Nimrod (*gibor*, écho des Nefilim), *mamlakhah*, *lifnei YHWH* (ambiguïté maintenue), Ever / *ivri*, Peleg / *palag*.
+- **Bereshit 11** (Genèse 11:1-32) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-11.md` — tour de Bavel, *safah* / *balal* / Bavel (polémique étymologique contre Bab-ilim), *hadal* vs *shavat*, toledot de Shem jusqu'à Teraḥ, *aqarah* (stérilité de Sarai), Haran le fils (הָרָן, he) / Ḥaran la ville (חָרָן, het) — deux **Shem** que l'hébreu n'a jamais confondus, séparés le 10 septembre 2026. Cette ligne disait « homonymie délibérée » : l'homonymie n'était pas dans le texte, elle était dans notre translittération (§2.9).
+- **Bereshit 12** (Genèse 12:1-20) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-12.md` — *lekh-lekha* (ambiguïté maintenue), promesse à Avraham, *vayera* (mode de la révélation aux patriarches), *zera* (premier emploi dans la promesse), *niverekhu* (passif ou réflexif — ambiguïté maintenue), descente en Égypte, *negaʿim* (écho de Shemot).
+- **Bereshit 13** (Genèse 13:1-18) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-13.md` — retour au Négev et à Bet-El, séparation d'Avram et Lot, *riv* (conflit pastoral), *kikar* (bassin du Yarden), *miqqedem* (mouvement vers l'orient comme éloignement fonctionnel), renouvellement de la promesse aux quatre horizons, *hithalekh baʾarets*, Ḥevron comme premier ancrage durable.
+- **Bereshit 14** (Genèse 14:1-24) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-14.md` — guerre des rois, capture et délivrance de Lot, Malki-tsedeq roi-**kohen** de Shalem, **ʾEl ʿElyon** (premier emploi — intraduisible), **kohen** (intraduisible dès ici), *tsedeq* (l'ordre juste), *qoneh shamayim waʾarets*, *ha-ivri* (double étymologie maintenue), *baʿalei berit*, *maʿaser* (ambiguïté du sujet maintenue), identification **YHWH**-**ʾEl ʿElyon** par Avram (v.22).
+- **Bereshit 15** (Genèse 15:1-21) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-15.md` — *berit bein habetarim*, **ʾemunah** (intraduisible — verbe *heʾemin* rendu "**ʾemuna**"), **tsedaqah** (premier emploi — forme nominale de *tsedeq*), **tsadiq** (déjà posé en Genèse 6:9), *maḥazeh* (vision intérieure, distinct de *vayera*), *tardemah* (écho délibéré de Genèse 2:21), *ger* (premier emploi — étranger résident sans droits), *ʿawon* (premier emploi — torsion structurelle, distinct de *ḥata* et *ra*), *berit* unilatérale confirmée (seul **YHWH** passe entre les morceaux), prophétie de l'exil et ambiguïté 400 ans / quatrième génération maintenue.
+- **Bereshit 16** (Genèse 16:1-16) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-16.md` — **malʾakh** **YHWH** (premier emploi — intraduisible, ambiguïté délibérée entre le **malʾakh** et **YHWH** maintenue), **ʾEl Roʾi** (premier emploi — unique dans toute la Bible, donné par Hagar), Hagar (*ger* sans droits — première occurrence d'un personnage non-hébreu central), Ishmaʿel ("El entend"), Beer-laḥai-roi, *shifḥah* vs *amah*, ambiguïté de *aḥarei roʾi* (v.13b — trois lectures maintenues sans résolution).
+- **Bereshit 17** (Genèse 17:1-27) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-17.md` — **ʾEl Shaddai** (premier emploi — accompagne les moments où **YHWH** accomplit l'impossible humain), **milah** (premier emploi — l'inscription covenantale dans la chair), **ʿorlah** / **ʿarel** (premier emploi — portée métaphorique large : cœur, lèvres, fruit), **goyim** / **goy** (actif dans la promesse : *av hamon goyim*), Avram → Avraham / Sarai → Sarah (reformulation des **Shem** covenantaux : possessif particulier → souverain universel), *tamim* = "intègre" (cohérence avec Noaḥ en *Genèse* 6:9), *karet* (retranchement du peuple — sanction la plus grave du droit divin), formule covenantale *lihyot lekha l'Elohim* (v.7 — le nom cosmique comme engagement de relation personnelle).
+- **Bereshit 18** (Genèse 18:1-33) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-18.md` — **mishpat** / **mishpatim** (premier emploi — l'acte de jugement concret dans l'ordre cosmique ; *tsedaqah umishpat* posé en v.19), **rashaʿ** / **reshaʿim** (premier emploi — opposé fonctionnel de **tsadiq**, paire constitutive du droit divin hébraïque), **shofet** / **shoftim** (premier emploi — même racine que **mishpat** ; *shofet kol haʾarets* titre de souveraineté cosmique universelle ; écho vers le livre *Shoftim*), ambiguïté des trois **ʾish** maintenue (jamais nommés **malʾakhim** dans ce texte — titre donné seulement en *Genèse* 19:1), *zeʿaqah* (cri judiciaire de l'opprimé — déclenche la descente du **mishpat**), intercession 50→10 (Avraham demande un **mishpat** complet, non sa suspension).
 
 ---
 

@@ -1,6 +1,6 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 8. Empreinte de la section : `f97379d59ef22960`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 8. Empreinte de la section : `1a249a635cb480e7`. Régénérer : `python3 knowledge/decouper.py`.*
 
 | | ce que la fiche doit faire |
 |---|---|
@@ -31,6 +31,8 @@ se tiennent entre elles —, `==...==` pour l'accentuation, `*italique*` pour un
 translittération. Le gras d'insistance reste interdit ici comme dans le corps :
 il promettrait une fiche qui n'existe pas.
 
-**Ce qui n'est pas trouvé est dit.** Une fiche dont le nom ne retombe sur aucun
-lemme n'atteint aucun lecteur. Le pipeline la signale dans son rapport, section
-« Fiches sans entrée de glossaire », plutôt que de la laisser tomber.
+**Une fiche cite la Bible avec les mots de l'ONT** — décision de l'auteur du
+30 décembre 2026, au sélecteur : « Oui, reprendre l'ONT ». Un verset que l'ONT
+a traduit se cite dans sa traduction, au mot près ; un verset qu'elle n'a pas
+encore traduit suit le glossaire du §3 (« la Voûte » pour **řāqīaʿ**, et non
+« l'étendue »). La règle vaut aussi pour les ḥuqqot. Trois précisions :

@@ -69,7 +69,7 @@ Le récit est le même, un détail diffère. Ils restent dans la table.
 | 6:¹¹ ¹² | 20 | ἀπηλλοτριώθην ἐκ τῆς δόξης μου — la **kāvōd** perdue, et sa honte, dans sa voix à elle ; la voix d'ʾĀdām est en 21 |
 | 6:¹³ | 20 | « nous cousîmes » ; en grec, elle seule |
 | 6:¹⁴ | 22 | la venue d'ʾĔlohīm ; le grec la fait annoncer par la trompette de Mīkhāʾél |
-| 6:²⁰ | 23 | « le serpent m'a induite » est mot pour mot, mais en grec c'est ʾĀdām qui demande « qu'as-tu fait ? » |
+| 6:²⁰ | 23 | « le serpent m'a trompée » est mot pour mot, mais en grec c'est ʾĀdām qui demande « qu'as-tu fait ? » |
 | 6:²⁵ | 29 | le verset raconte d'abord le renvoi ; les **kəřuvīm** sont en 28 |
 | 6:²⁶ | 30 | le grec conclut « comment nous avons été trompés », et non pourquoi ʾĀdām meurt |
 | 8:⁷ | 38 | Mīkhāʾél et les envoyés auprès du corps |
