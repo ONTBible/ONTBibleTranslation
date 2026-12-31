@@ -35,7 +35,7 @@ La distinction est plus vieille que le Sinaï dans le récit. Avant les eaux, [[
 
 ## Celui qui apprend à distinguer
 
-Les **kohănīm** ont pour charge de « *séparer entre… le tāméʾ et le tāhōř* », et d'enseigner cela au peuple (Lévitique 10:10-11). Yəḥèzqéʾl le redit bien plus tard (Ézéchiel 44:23). Séparer entre deux choses qui se touchent, c'est le geste même de la **bīnāh**.
+Les **kohănīm** ont pour charge de « *séparer entre… le tāméʾ et le tāhōř* », et d'enseigner cela au peuple (Lévitique 10:10-11). [[Yeḥezqeʾl|Yəḥèzqéʾl]] le redit bien plus tard (Ézéchiel 44:23). Séparer entre deux choses qui se touchent, c'est le geste même de la **bīnāh**.
 
 ## D'où nous le savons
 
@@ -50,3 +50,6 @@ tahor · tehorah · təhōřāh · təhořāh · tehorim · təhōřīm
 ## Source
 
 2889 · טָהוֹר
+
+Nature : mot
+Thème : Temple et offrande

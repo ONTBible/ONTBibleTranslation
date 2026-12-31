@@ -17,7 +17,7 @@ Puis il s'éveille devant quelqu'un, et il parle : « *Celle-ci sera appelée* 
 
 *ʾĪsh*, *ʾishshāh* : à l'oreille, l'un semble le féminin de l'autre. Le verset joue de cette ressemblance, et l'ONT garde les deux mots pour qu'on l'entende.
 
-Les spécialistes disent pourtant que ==ce ne sont pas des mots de la même famille==. *ʾIshshāh* a des cousins partout : *aššatu* en akkadien, *ʾittətā* en araméen, *ʾunthā* en arabe. *ʾĪsh*, lui, est d'origine incertaine ; le phénicien et le moabite l'avaient aussi.
+Les spécialistes disent pourtant que ==ce ne sont pas des mots de la même famille==. *ʾIshshāh* a des cousins partout : *aššatu* en akkadien, *ʾittəthāʾ* en araméen, *ʾunthā* en arabe. *ʾĪsh*, lui, est d'origine incertaine ; le phénicien et le moabite l'avaient aussi.
 
 Le lien ne vient donc pas du dictionnaire. ==C'est le verset qui le crée.==
 
@@ -25,7 +25,7 @@ Le lien ne vient donc pas du dictionnaire. ==C'est le verset qui le crée.==
 
 Le mot est partout : 2 184 fois. Il dit un homme, et souvent le mari : « *Elle en donna aussi à son* **ʾīsh** » (Genèse 3:6). Le français dit de même « mon homme ».
 
-Il dit aussi « quelqu'un », et « chacun ». Les frères de Yōséf vident leurs sacs : « **ʾīsh**, *sa bourse d'argent dans son sac* », chacun la sienne (42:35). Et il sert même aux bêtes de l'arche, « *un* **ʾīsh** *et son* **ʾishshāh** » (7:2) : le mâle avec sa femelle.
+Il dit aussi « quelqu'un », et « chacun ». Les frères de [[Yosef-fils-de-Yaʿaqov|Yōséf]] vident leurs sacs : « **ʾīsh**, *sa bourse d'argent dans son sac* », chacun la sienne (42:35). Et il sert même aux bêtes de l'arche, « *un* **ʾīsh** *et son* **ʾishshāh** » (7:2) : le mâle avec sa femelle.
 
 L'**ʾādām**, c'est l'être humain tiré du sol. L'**ʾīsh**, c'est ==quelqu'un, avec d'autres==.
 
@@ -51,3 +51,6 @@ Au pluriel, le mot change de visage : *ʾănāshīm*. Il est pris à une autre r
 ## Source
 
 376 · אִישׁ
+
+Nature : mot
+Thème : famille

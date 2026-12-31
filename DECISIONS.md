@@ -58,13 +58,13 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 2429 | Décision de l'auteur du 12 septembre 2026, prise sur la mesure. Le corpus |
 | `CLAUDE.md` | 2462 | Décision de l'auteur du 12 septembre 2026. Le corpus écrivait ==la même |
 | `CLAUDE.md` | 2645 | Décision de l'auteur du 29 août 2026. Les noms propres reçoivent leur propre |
-| `CLAUDE.md` | 2943 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
-| `CLAUDE.md` | 3139 | Décision de l'auteur du 16 décembre 2026 : *« toutes les quotes je les veux |
-| `CLAUDE.md` | 3196 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
-| `CLAUDE.md` | 3373 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
-| `CLAUDE.md` | 3665 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
-| `CLAUDE.md` | 3731 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
-| `CLAUDE.md` | 3814 | Décision de l'auteur du 31 décembre 2026, prise en relisant Tōlədōth face à |
+| `CLAUDE.md` | 2981 | Décision de l'auteur du 8 septembre 2026. Une ḥuqqah qui en cite une autre |
+| `CLAUDE.md` | 3177 | Décision de l'auteur du 16 décembre 2026 : *« toutes les quotes je les veux |
+| `CLAUDE.md` | 3234 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
+| `CLAUDE.md` | 3411 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
+| `CLAUDE.md` | 3703 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
+| `CLAUDE.md` | 3769 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
+| `CLAUDE.md` | 3852 | Décision de l'auteur du 31 décembre 2026, prise en relisant Tōlədōth face à |
 | `PROPOSITIONS.md` | 3 | Décision de l'auteur du 21 septembre 2026. Toute PR s'inscrit ici, **par |
 | `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
 | `PROPOSITIONS.md` | 896 | Pourquoi. Décision de l'auteur du 16 décembre 2026, l'après-midi, prise |
@@ -74,8 +74,6 @@ désigné, et cet index n'en est qu'une table.*
 | `context/chantier-de-la-graphie.md` | 247 | Décision de l'auteur du 16 décembre 2026 : *« je veux que le dossier chuqqot |
 | `context/malakh-en-attente.md` | 103 | qu'il est. Décision de l'auteur du 12 septembre 2026. |
 | `corpus-order.md` | 238 | sur décision de l'auteur du 24 décembre 2026 (« Oui, avec l'avertissement ») : |
-| `lexique/Moreh.md` | 231 | deux fiches le déferaient. Décision de l'auteur du 17 septembre 2026. |
-| `lexique/roʾeh.md` | 77 | …oyant, non celui du verbe voir. Décision de l'auteur du 18 septembre 2026. La fiche déclarait d'… |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-02.md` | 10 | Décision de l'auteur du 21 décembre 2026. Ni les versets ni les shemot |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-02.md` | 13 | décision de l'auteur du 23 décembre 2026. L'hébreu accorde ce mot le plus |
 | `passages/2-5-marquage-des-termes-intraduisibles-convention-affinity-p-02.md` | 25 | …, sauf le **Shem** de **YHWH**, décision de l'auteur du 16 décembre 2026 (voir « La majuscule d'… |
@@ -688,4 +686,4 @@ se découvre pas le jour où l'ordre de lecture changera.
 
 ---
 
-*5567 fichiers parcourus · 445 fiches dans `lexique/`.*
+*9102 fichiers parcourus · 3978 fiches dans `lexique/`.*

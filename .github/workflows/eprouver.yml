@@ -168,6 +168,13 @@ jobs:
           cd ONTBibleTranslation
           python3 scripts/verifier-les-textes-lus.py
 
+      # Une clé sans fiche, ou une liste décalée d'un mot, ouvrirait la fiche
+      # d'un autre sans que rien ne le dise.
+      - name: La carte des personnes tient
+        run: |
+          cd ONTBibleTranslation
+          python3 scripts/verifier-les-personnes.py
+
       # Les notes de fin servent à écrire : elles partent quand le texte passe en
       # draft ou en locked. Gloire, 30 décembre 2026.
       - name: Aucune note de fin dans un texte publié

@@ -113,11 +113,11 @@ Et une convergence qui mérite d'être relevée. Au chapitre 28, les traductions
 
 *(Voix méta — ces échos éclairent le livre du dehors ; ils n'entrent pas dans son corps.)*
 
-L'écho le plus net est aussi le plus surprenant. Dans *Bə-řéʾshīth ha-Yōḥānān* 8:56, Yéshūaʿ dit : « [[ʾAvřāhām]] *votre père a tressailli de voir mon jour ; il l'a vu, et il s'est réjoui.* » La phrase suppose acquise, chez ses auditeurs, ==une tradition où il fut montré à [[ʾAvřāhām]] ce qui viendrait== — ce qui est précisément la revendication de ce livre. Elle ne la tire pas d'ici, et ce livre ne la tire pas de là : les deux témoignent d'un réel qui circulait.
+L'écho le plus net est aussi le plus surprenant. Dans *Bə-řéʾshīth ha-Yōḥānān* 8:56, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « [[ʾAvřāhām]] *votre père a tressailli de voir mon jour ; il l'a vu, et il s'est réjoui.* » La phrase suppose acquise, chez ses auditeurs, ==une tradition où il fut montré à [[ʾAvřāhām]] ce qui viendrait== — ce qui est précisément la revendication de ce livre. Elle ne la tire pas d'ici, et ce livre ne la tire pas de là : les deux témoignent d'un réel qui circulait.
 
-Shāʾūl, une ou deux générations plus tôt, argumente tout entier sur le chapitre que ce livre traverse : « [[ʾAvřāhām]] *fit **ʾĕmūnā** à **ʾĔlohīm**, et cela lui fut compté comme **tsədāqāh*** » (*Romains* 4:3 et *Galates* 3:6, d'après *Genèse* 15:6, où l'hébreu nomme **YHWH**). Deux lectures d'un même chapitre, proches dans le temps : l'une déploie ce qu'[[ʾAvřāhām]] *crut*, l'autre ce qu'il *vit*.
+[[Shaʾul-de-Tarsos|Shāʾūl]], une ou deux générations plus tôt, argumente tout entier sur le chapitre que ce livre traverse : « [[ʾAvřāhām]] *fit **ʾĕmūnā** à **ʾĔlohīm**, et cela lui fut compté comme **tsədāqāh*** » (*Romains* 4:3 et *Galates* 3:6, d'après *Genèse* 15:6, où l'hébreu nomme **YHWH**). Deux lectures d'un même chapitre, proches dans le temps : l'une déploie ce qu'[[ʾAvřāhām]] *crut*, l'autre ce qu'il *vit*.
 
-Shāʾūl encore, ravi jusqu'au troisième ciel et ne sachant dire si ce fut dans le corps ou hors du corps (*2 Corinthiens* 12:2-4) : la montée d'[[ʾAvřāhām]] est du même ordre — portée, corporelle, sans que rien se détache. C'est la cosmologie native d'un Hébreu du Second Temple, non le vol d'une âme.
+[[Shaʾul-de-Tarsos|Shāʾūl]] encore, ravi jusqu'au troisième ciel et ne sachant dire si ce fut dans le corps ou hors du corps (*2 Corinthiens* 12:2-4) : la montée d'[[ʾAvřāhām]] est du même ordre — portée, corporelle, sans que rien se détache. C'est la cosmologie native d'un Hébreu du Second Temple, non le vol d'une âme.
 
 Enfin le *Maḥăzéh Yōḥānān* (n° 70), qui occupe dans la *Bəřīth Ḥădāshāh* le mode que ce livre ouvre dans la *Kənèsèth* : le trône, les vivants, les yeux, la trompette du rassemblement. Le vocabulaire est le même parce que la traversée est la même.
 
@@ -137,7 +137,7 @@ Enfin le *Maḥăzéh Yōḥānān* (n° 70), qui occupe dans la *Bəřīth Ḥ�
 
 ## Ce qui n'entre pas au corps
 
-*Le chapitre slavon 29* — un homme sortant du côté gauche, celui des **gōyim**, que les uns adorent et que les autres frappent — est ==écarté== ; il est signalé ici, comme fait de transmission. Box en 1918 et Rubinkiewicz y voient une addition chrétienne, le second pour les versets 3 à 13 seulement ; [Kulik](https://www.marquette.edu/maqom/kuliktranslation.html) garde le passage. L'ONT suit les premiers. Le motif du retrait n'est pas confessionnel : l'ONT inclut la *Bəřīth Ḥădāshāh* tout entière et tient les **shəlīḥīm** de Yéshūaʿ pour des témoins corroborants. Trois raisons, toutes internes au livre :
+*Le chapitre slavon 29* — un homme sortant du côté gauche, celui des **gōyim**, que les uns adorent et que les autres frappent — est ==écarté== ; il est signalé ici, comme fait de transmission. Box en 1918 et Rubinkiewicz y voient une addition chrétienne, le second pour les versets 3 à 13 seulement ; [Kulik](https://www.marquette.edu/maqom/kuliktranslation.html) garde le passage. L'ONT suit les premiers. Le motif du retrait n'est pas confessionnel : l'ONT inclut la *Bəřīth Ḥădāshāh* tout entière et tient les **shəlīḥīm** de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour des témoins corroborants. Trois raisons, toutes internes au livre :
 
 - *c'est une greffe sur un témoin, non une couche du texte* — c'est le jugement de ces deux éditeurs, dans un livre que des chrétiens ont copié pendant des siècles. Même statut que les chapitres 1-2 et 15-16 de *Ḥăzōn ʿÈzřāʾ*, que l'ONT écarte déjà nommément pour ce motif ;
 - *elle contredit la structure de son hôte* — le livre vient d'assigner les deux lots ; faire sortir la figure décisive du côté gauche défait l'assignation qu'il construit ;

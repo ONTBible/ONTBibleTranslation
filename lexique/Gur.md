@@ -43,3 +43,5 @@ Le livre ne nous est parvenu qu'en slavon. On ne connaît pas le nom que le fleu
 — · *(aucun témoin hébreu)*
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. Aucune forme hébraïque n'est attestée, et aucun numéro ne peut lui être attribué.
+
+Nature : lieu

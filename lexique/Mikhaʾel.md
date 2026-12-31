@@ -1,4 +1,4 @@
-# Mīkhāʾél
+# Mīkhāʾél, le malʾākh
 
 ## Prononciation
 
@@ -7,7 +7,7 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). Trois petits morceaux : *mī*, « qui » ; *khā*, « comme » ; *ʾÉl*. ==Qui est comme **ʾÉl** ?==
 
@@ -23,7 +23,7 @@ Les trois autres sont dans *Daniel*, et là, tout change.
 
 ## Celui qui se tient pour un peuple
 
-*Daniel* a une vision. Un messager lui explique son retard : il a été arrêté par le **sař** du royaume de Pāřās, la Perse. Et quelqu'un est venu l'aider, « [[Mīkhāʾél]]*, l'un des premiers* **sāřīm** » (*Daniel* 10:13).
+[[Dāniyyéʾl]] a une vision. Un messager lui explique son retard : il a été arrêté par le **sař** du royaume de [[Paras|Pāřas]], la Perse. Et quelqu'un est venu l'aider, « [[Mīkhāʾél]]*, l'un des premiers* **sāřīm** » (*Daniel* 10:13).
 
 Un peu plus loin, il est « *votre* **sař** » (10:21). Puis vient la dernière scène, au temps de la grande détresse : « *en ce temps-là se tiendra* [[Mīkhāʾél]]*, le grand* **sař***, celui qui se tient sur les fils de ton peuple* » (12:1).
 
@@ -37,18 +37,47 @@ Et dans *Tōlədōth ʾĀdām wə-Ḥawwāh*, il est ==le premier **malʾākh** 
 
 Un **malʾākh** est un envoyé : le mot dit sa mission, non ce dont il est fait. Mīkhāʾél est son nom. ==L'un dit la charge, l'autre dit qui on appelle.==
 
+## En grec
+
+*mi-kha-ÈL* — on appuie sur *ÈL*.
+
+Le Nouveau Testament l'appelle (*Mikhaēl* / Μιχαήλ). Le grec a une lettre pour *kh* et garde donc ce son. L'alef n'est pas écrit : le *a* et le *ē* se suivent. Il n'y a pas de terminaison ajoutée.
+
+Le nom sonne presque comme en hébreu, mais sa question, « qui est comme **ʾÉl** ? », ne s'entend plus en grec.
+
 ## Voir aussi
 
 Les autres envoyés nommés : [[Řāfāʾél]], [[Gavřīʾél]], et [[Yahōʾél]] dans le *Ḥăzōn ʾAvřāhām*.
 
 Ce qu'il est : un **malʾākh**, et, dans *Daniel*, un **sař**.
 
+## Le même nom
+
+Dix autres personnes le portent.
+
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, chef de mille de Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, fils d'ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, fils de Baʿăséyāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, fils de Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, fils de Yizřaḥyāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, fils de Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, fils de Yəshīshay]]
+- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, père de Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, père de Zəvadyāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, père de ʿOmřī]]
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y a été compté : treize emplois, dont trois dans *Daniel*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִיכָאֵל, pour le sens et pour les noms assyriens semblables.
 - [*The Book of Enoch*, traduction de R. H. Charles, chapitre 9](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_09), pour les quatre qui regardent la terre.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
-4317 · מִיכָאֵל
+— · מִיכָאֵל
+G3413 · Μιχαήλ
+
+Plusieurs personnes portent ce nom ; le numéro 4317 est le leur à toutes.
+
+Nature : messager

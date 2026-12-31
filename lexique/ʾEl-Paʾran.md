@@ -9,7 +9,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÉl Pāʾřān* / אֵיל פָּארָן). Le second mot est le désert de [[Pāʾřān]]. Le premier est ==un grand arbre== : la vieille traduction grecque dit « *le térébinthe de Faran* ».
 
@@ -39,3 +39,5 @@ Les étapes voisines : [[Séʿīř]] avant, [[ʿÉn Mishpāt]] après.
 ## Source
 
 364 · אֵיל פָּארָן
+
+Nature : lieu
