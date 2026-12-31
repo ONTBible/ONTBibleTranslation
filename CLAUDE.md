@@ -3809,6 +3809,58 @@ occurrences, en regardant ce que chacune raconte. Sur cinq occurrences, quatre
 étaient déjà tranchées et deux d'entre elles disaient l'inverse de la règle
 qu'on croyait appliquer.
 
+### 4.18 La méthode ONT — écrire comme un Hébreu l'aurait écrit
+
+**Décision de l'auteur du 31 décembre 2026**, prise en relisant *Tōlədōth* face à
+son texte grec : *« ce que je veux, c'est que tout soit écrit comme un Hébreu
+l'aurait écrit »*, puis : *« garder cette méthode de restitution pour tous les
+livres, qu'ils soient écrits en hébreu ou pas »*.
+
+Être exact ne suffit pas. Une phrase peut rapporter fidèlement le grec et rester
+==pensée en français== : un nom abstrait, un sentiment sans corps, une cause qui
+flotte. L'ontologie hébraïque antique n'est pas un contrôle qu'on passe à la fin :
+==c'est depuis elle qu'on écrit==.
+
+**Les quatre pas, pour chaque verset :**
+
+1. ==Le témoin d'abord==, mot à mot, dans sa langue : hébreu, araméen, grec, latin,
+   slavon, guèze, syriaque. Quand un livre en a plusieurs, son introduction dit
+   lequel commande.
+2. ==La tournure hébraïque== : comment la Bible hébraïque dit-elle cette chose ? On
+   la cherche dans `sources/he-wlc/` et par le pont Septante, et l'on note le
+   verset. Une tournure qu'on n'a pas trouvée ne s'invente pas.
+3. ==Le français==, écrit sur cette tournure.
+4. ==Ce qui est de nous se dit== : la glose nomme ce que le témoin porte, ce que la
+   tournure doit à un autre verset, et ce que nous restituons.
+
+**Ce que ça change dans la phrase :**
+
+| au lieu de | l'hébreu fait |
+|---|---|
+| une subordonnée | des verbes qui s'enchaînent : « et il se leva, et il alla » |
+| « elle vit que… » | « elle leva ses yeux, et elle vit, et voici » |
+| un sentiment nommé | un corps qui agit : le **lév** a mal, la **nèfèsh** désire |
+| une cause abstraite | une main : « c'est de notre main que cela est venu » |
+| un état | une fonction, un lieu, une **bəřīth** tenue ou délaissée |
+| une idée dite une fois | la même chose dite deux fois, en parallèle |
+
+**Ce que la méthode ne permet pas, et qui dépend du témoin :**
+
+- ==Un livre en hébreu ou en araméen== : la tournure est dans le verset. On la garde,
+  on n'en met pas une autre à la place, même plus belle.
+- ==Un livre écrit en grec== — les Lettres, les *Bəsōřōth* : le grec est le texte même,
+  non une copie. On cherche la pensée hébraïque sous ses mots, et le corps ne dit
+  rien que le grec ne dise.
+- ==Un livre dont l'original est perdu, ou n'est pas sûr== — *Tōlədōth*, le *Ḥăzōn
+  ʾAvřāhām* : on restitue, et la feuille d'introduction le dit au lecteur.
+
+==Une tournure retrouvée n'est jamais présentée comme un texte attesté.== Que la
+Bible dise ailleurs « le malheur ne sort pas de la poussière » (*Job* 5:6) prouve
+qu'un Hébreu pouvait le dire, non que ce livre l'ait dit.
+
+**Avant de demander à l'auteur de trancher**, on lui donne le contexte entier : la
+scène, le témoin traduit mot à mot, notre verset, la proposition et sa raison.
+
 ---
 
 ## 5. CE QUI DISTINGUE L'ÊTRE HUMAIN DE L'ANIMAL
@@ -4029,6 +4081,7 @@ Repérer dans le texte hébreu :
 - Y a-t-il un changement de verbe significatif (*bara* vs *asah* vs *yatsar*) ?
 
 ### Étape 3 — Forger la traduction
+- La méthode ONT (§4.18) : partir du témoin, chercher la tournure hébraïque, écrire le français sur elle
 - Corps du texte : fidèle à l'hébreu, sobre, sans interpolation
 - Gloses : explicitation de l'implicite hébreu — jamais d'invention
 - Termes hébreux : (translittération / הָעִבְרִית)

@@ -64,6 +64,7 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 3373 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
 | `CLAUDE.md` | 3665 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
 | `CLAUDE.md` | 3731 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
+| `CLAUDE.md` | 3814 | Décision de l'auteur du 31 décembre 2026, prise en relisant Tōlədōth face à |
 | `PROPOSITIONS.md` | 3 | Décision de l'auteur du 21 septembre 2026. Toute PR s'inscrit ici, **par |
 | `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
 | `PROPOSITIONS.md` | 896 | Pourquoi. Décision de l'auteur du 16 décembre 2026, l'après-midi, prise |
