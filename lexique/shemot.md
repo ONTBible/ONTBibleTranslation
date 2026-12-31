@@ -31,7 +31,7 @@ shemot · be-shemot · ve-shemot · li-shmot · shemotam · shemotan · u-shemot
 
 — · שֵׁמוֹת
 
+Pluriel de 8034 · *shém*.
+
 Nature : mot
 Thème : parole
-
-Pluriel de 8034 · *shém*.

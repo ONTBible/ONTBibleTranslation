@@ -31,7 +31,7 @@ banot · u-vanot · benot · u-venot · mi-benot · benot ha-ʾadam · benotai �
 
 — · בָּנוֹת
 
+Pluriel de 1323 · *bath*.
+
 Nature : mot
 Thème : famille
-
-Pluriel de 1323 · *bath*.

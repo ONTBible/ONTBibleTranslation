@@ -33,7 +33,7 @@ devarim · ha-devarim · u-devarim · we-ha-devarim · ka-devarim · ba-devarim 
 
 — · דְּבָרִים
 
+Pluriel de 1697 · *dāvāř*.
+
 Nature : mot
 Thème : parole
-
-Pluriel de 1697 · *dāvāř*.

@@ -32,7 +32,7 @@ Avec un nom derrière, on dit *ʿāřé*, « les villes de ». [[Lot|Lōt]] «
 
 — · עָרִים
 
+Pluriel de 5892 b · *ʿīř*.
+
 Nature : mot
 Thème : maison et objets
-
-Pluriel de 5892 b · *ʿīř*.

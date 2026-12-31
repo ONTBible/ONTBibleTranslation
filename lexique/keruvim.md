@@ -34,7 +34,7 @@ keruvim · ha-keruvim · la-keruvim · u-kheruvim · kheruvim · we-ha-keruvim �
 
 — · כְּרוּבִים
 
+Pluriel de 3742 · *kəřūv*.
+
 Nature : mot
 Thème : Temple et offrande
-
-Pluriel de 3742 · *kəřūv*.

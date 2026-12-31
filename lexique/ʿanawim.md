@@ -32,7 +32,7 @@ Lié au mot qui suit, le pluriel devient *ʿanwé*. On le lit trois fois, et cha
 
 — · עֲנָוִים
 
+Pluriel de 6035 · *ʿānāw*.
+
 Nature : mot
 Thème : taille et qualité
-
-Pluriel de 6035 · *ʿānāw*.

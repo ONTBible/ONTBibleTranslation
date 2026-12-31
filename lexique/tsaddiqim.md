@@ -33,7 +33,7 @@ tsaddiqim · ha-tsaddiqim · we-tsaddiqim · la-tsaddiqim
 
 — · צַדִּיקִים
 
+Pluriel de 6662 · *tsaddīq*.
+
 Nature : mot
 Thème : justice et faute
-
-Pluriel de 6662 · *tsaddīq*.

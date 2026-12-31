@@ -33,7 +33,7 @@ gibborim · ha-gibborim · we-ha-gibborim · ba-gibborim · gibbore · gibborei 
 
 — · גִּבּוֹרִים
 
+Pluriel de 1368 · *gibbōř*.
+
 Nature : mot
 Thème : royauté et guerre
-
-Pluriel de 1368 · *gibbōř*.

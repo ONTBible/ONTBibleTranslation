@@ -32,7 +32,7 @@ raʿim · ha-raʿim · we-raʿim · raʿe · raʿot · ha-raʿot · we-raʿot ·
 
 — · רָעִים
 
+Pluriel de 7451 a · *řaʿ*.
+
 Nature : mot
 Thème : taille et qualité
-
-Pluriel de 7451 a · *řaʿ*.

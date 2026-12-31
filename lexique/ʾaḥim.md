@@ -30,7 +30,7 @@ Au début, ses frères « *ne pouvaient pas lui parler en* **shālōm** » (*G
 
 — · אַחִים
 
+Pluriel de 251 · *ʾāḥ*.
+
 Nature : mot
 Thème : famille
-
-Pluriel de 251 · *ʾāḥ*.

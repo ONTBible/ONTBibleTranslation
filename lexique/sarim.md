@@ -33,7 +33,7 @@ sarim · ha-sarim · we-sarim · we-ha-sarim · sare · sarei · we-sare · le-s
 
 — · שָׂרִים
 
+Pluriel de 8269 · *sař*.
+
 Nature : mot
 Thème : royauté et guerre
-
-Pluriel de 8269 · *sař*.

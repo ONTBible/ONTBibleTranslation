@@ -33,7 +33,7 @@ Il nomme aussi les offrandes apportées pour un manquement. Le peuple s'engage �
 
 — · חַטָּאוֹת
 
+Pluriel de 2403 b · *ḥattāʾth*.
+
 Nature : mot
 Thème : justice et faute
-
-Pluriel de 2403 b · *ḥattāʾth*.

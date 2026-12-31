@@ -31,7 +31,7 @@ Shəlomoh l'emploie devant la maison qu'il a bâtie pour **YHWH** : « *un lieu
 
 — · עוֹלָמִים
 
+Pluriel de 5769 · *ʿōlām*.
+
 Nature : mot
 Thème : temps et nombres
-
-Pluriel de 5769 · *ʿōlām*.

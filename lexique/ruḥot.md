@@ -35,7 +35,7 @@ ruḥot · ha-ruḥot
 
 — · רוּחוֹת
 
+Pluriel de 7307 · *řūaḥ*.
+
 Nature : mot
 Thème : Temple et offrande
-
-Pluriel de 7307 · *řūaḥ*.

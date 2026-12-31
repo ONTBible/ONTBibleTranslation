@@ -30,7 +30,7 @@ Les *ʿăniyyīm* (*ʿăniyyīm* / עֲנִיִּים) sont ==ceux qu'on a courb
 
 — · עֲנִיִּים
 
+Pluriel de 6041 · *ʿānī*.
+
 Nature : mot
 Thème : taille et qualité
-
-Pluriel de 6041 · *ʿānī*.

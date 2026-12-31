@@ -31,7 +31,7 @@ La première fois que le mot paraît dans la Bible, il est déjà au pluriel : [
 
 — · עֹלוֹת
 
+Pluriel de 5930 a · *ʿolāh*.
+
 Nature : mot
 Thème : Temple et offrande
-
-Pluriel de 5930 a · *ʿolāh*.

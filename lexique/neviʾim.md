@@ -33,7 +33,7 @@ neviʾim · ha-neviʾim · we-ha-neviʾim · ba-neviʾim · neviʾei · neviʾe 
 
 — · נְבִיאִים
 
+Pluriel de 5030 · *nāvīʾ*.
+
 Nature : mot
 Thème : parole
-
-Pluriel de 5030 · *nāvīʾ*.

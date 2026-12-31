@@ -32,7 +32,7 @@ nefashot · ha-nefashot · u-nefashot · nafshot · nefashim · nafshoteikhem ·
 
 — · נְפָשׁוֹת
 
+Pluriel de 5315 · *nèfèsh*.
+
 Nature : mot
 Thème : corps
-
-Pluriel de 5315 · *nèfèsh*.

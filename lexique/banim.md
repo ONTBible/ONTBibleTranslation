@@ -30,7 +30,7 @@ banim · ha-banim · u-vanim · la-banim · bene · benei · vene · u-vene · l
 
 — · בָּנִים
 
+Pluriel de 1121 a · *bén*.
+
 Nature : mot
 Thème : famille
-
-Pluriel de 1121 a · *bén*.

@@ -31,7 +31,7 @@ nashim · ha-nashim · we-nashim · we-ha-nashim · le-nashim · ba-nashim · ka
 
 — · נָשִׁים
 
+Pluriel de 802 · *ʾishshāh*.
+
 Nature : mot
 Thème : famille
-
-Pluriel de 802 · *ʾishshāh*.

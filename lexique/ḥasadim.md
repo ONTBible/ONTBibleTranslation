@@ -30,7 +30,7 @@ Au pluriel, les *ḥăsādīm* (*ḥăsādīm* / חֲסָדִים) sont ==des ac
 
 — · חֲסָדִים
 
+Pluriel de 2617 a · *ḥèsèd*.
+
 Nature : mot
 Thème : pensée et désir
-
-Pluriel de 2617 a · *ḥèsèd*.

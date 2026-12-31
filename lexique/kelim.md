@@ -31,7 +31,7 @@ kelim · ha-kelim · we-khelim · we-ha-kelim · kele · u-khele · bi-khle · k
 
 — · כֵּלִים
 
+Pluriel de 3627 · *kəlī*.
+
 Nature : mot
 Thème : maison et objets
-
-Pluriel de 3627 · *kəlī*.

@@ -30,7 +30,7 @@ Le même pluriel nage dans un psaume. La mer est grande et large, et « *ce qui
 
 — · חַיּוֹת
 
+Pluriel de 2416 c · *ḥayyāh*.
+
 Nature : mot
 Thème : bêtes et plantes
-
-Pluriel de 2416 c · *ḥayyāh*.

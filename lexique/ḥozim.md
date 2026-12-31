@@ -31,7 +31,7 @@ Mais d'autres ont parlé à Mənashshèh « *au* **shém** *de* **YHWH** » (*
 
 — · חֹזִים
 
+Pluriel de 2374 · *ḥozèh*.
+
 Nature : mot
 Thème : parole
-
-Pluriel de 2374 · *ḥozèh*.

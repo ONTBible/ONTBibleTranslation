@@ -32,7 +32,7 @@ mamlakhot · ha-mamlakhot · u-mamlakhot · mamlekhot · ha-mamlekhot · le-maml
 
 — · מַמְלָכוֹת
 
+Pluriel de 4467 · *mamlākhāh*.
+
 Nature : mot
 Thème : royauté et guerre
-
-Pluriel de 4467 · *mamlākhāh*.

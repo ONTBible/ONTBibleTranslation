@@ -31,7 +31,7 @@ kohanim · ha-kohanim · we-ha-kohanim · la-kohanim · we-la-kohanim · ba-koha
 
 — · כֹּהֲנִים
 
+Pluriel de 3548 · *kohén*.
+
 Nature : mot
 Thème : Temple et offrande
-
-Pluriel de 3548 · *kohén*.

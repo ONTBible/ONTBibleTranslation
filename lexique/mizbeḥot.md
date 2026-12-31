@@ -32,7 +32,7 @@ mizbeḥot · ha-mizbeḥot · we-ha-mizbeḥot · la-mizbeḥot · mizbeḥotaw
 
 — · מִזְבְּחוֹת
 
+Pluriel de 4196 · *mizbéaḥ*.
+
 Nature : mot
 Thème : Temple et offrande
-
-Pluriel de 4196 · *mizbéaḥ*.

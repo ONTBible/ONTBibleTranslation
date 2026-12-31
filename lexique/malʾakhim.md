@@ -32,7 +32,7 @@ malʾakhim · ha-malʾakhim · u-malʾakhim · la-malʾakhim · malʾakhe · mal
 
 — · מַלְאָכִים
 
+Pluriel de 4397 · *malʾākh*.
+
 Nature : mot
 Thème : Temple et offrande
-
-Pluriel de 4397 · *malʾākh*.

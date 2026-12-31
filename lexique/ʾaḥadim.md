@@ -32,7 +32,7 @@ Le même pluriel dit aussi ce qui se tient ensemble. À [[Bavel|Bāvèl]], toute
 
 — · אֲחָדִים
 
+Pluriel de 259 · *ʾèḥād*.
+
 Nature : mot
 Thème : temps et nombres
-
-Pluriel de 259 · *ʾèḥād*.

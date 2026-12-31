@@ -31,7 +31,7 @@ tehorim · u-tehorim · tehorot · təhōřīm
 
 — · טְהוֹרִים
 
+Pluriel de 2889 · *tāhōř*.
+
 Nature : mot
 Thème : Temple et offrande
-
-Pluriel de 2889 · *tāhōř*.

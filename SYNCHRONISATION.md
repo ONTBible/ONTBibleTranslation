@@ -14775,6 +14775,8 @@ fiches s'ajoutent.
 
 - Un pluriel n'a pas de numéro de Strong à lui. Sa section `## Source` écrit
   `— · נָשִׁים`, puis « Pluriel de 802 · *ʾishshāh*. » : cette forme est stable.
+- L'ancienne adresse `keruvim` renvoyait à `keruv`. Elle porte maintenant sa propre
+  fiche : la redirection sort de `context/renommages-de-la-graphie.json`.
 - Un pluriel n'est plus listé au §2.5. Le pipeline doit donc savoir ouvrir une
   fiche qu'aucune puce ne déclare.
 

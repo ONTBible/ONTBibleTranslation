@@ -32,7 +32,7 @@ Au pluriel, le mot ne vient jamais seul. Chaque fois, le texte dit de qui ou de 
 
 — · חֻקּוֹת
 
+Pluriel de 2708 · *ḥuqqāh*.
+
 Nature : mot
 Thème : justice et faute
-
-Pluriel de 2708 · *ḥuqqāh*.
