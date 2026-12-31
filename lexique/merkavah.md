@@ -34,7 +34,7 @@ Le nom est venu après, et l'on peut le suivre. Au début du deuxième siècle a
 
 Trois ou quatre siècles plus tard, les maîtres d'Israël la protègent. La Mishnah défend d'expliquer « *la **mèřkāvāh*** » même à un seul élève, « *à moins qu'il ne soit sage et qu'il ne comprenne de lui-même* » (*Ḥagigah* 2:1). On ne s'en approche pas par curiosité.
 
-C'est ce sens-là que l'ONT garde dans *Tōlədōth ʾĀdām wə-Ḥawwāh*, où la **mèřkāvāh** vient chercher **ʾĀdām**. Elle range ces textes parmi les *Nistāřōth*, les choses voilées. « Char » serait trop petit ; ==« trône qui se déplace » serait une explication, non un mot==.
+C'est ce sens-là que l'ONT garde dans *Tōlədōth ʾĀdām wə-Ḥawwāh*, où la **mèřkāvāh** vient jusqu'à **ʾĀdām**. « Char » serait trop petit ; ==« trône qui se déplace » serait une explication, non un mot==.
 
 ## D'où nous le savons
 

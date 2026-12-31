@@ -14623,8 +14623,9 @@ compilation. Tant qu'il n'y est pas, la page dit que l'historique arrive.
 - **La date** peut manquer, pour `app-store` seulement : le site montre alors
   la version quand Apple la donne.
 - **Un fichier présent et mal formé arrête la construction du site.**
-- **Une phrase neuve** s'affiche en français tant que le site ne l'a pas
-  traduite, dans `i18n/releases.json`.
+- **Une phrase neuve** reste cachée, en français aussi, tant que le site ne l'a
+  pas traduite dans `i18n/releases.json` (corrigé le jour même : ce journal
+  disait qu'elle s'affichait en français).
 
 | dépôt | ce que ça engage |
 |---|---|
@@ -14653,3 +14654,27 @@ aussi celles du corpus public, depuis le début. Le vault tient
 | `ONTBibleTranslation` | ajouter une entrée dans la pull request qui change ce qu'un lecteur voit |
 | `ONTBibleApp` | rien |
 | `ONTBibleWebapp` | lire le fichier, et traduire les phrases neuves |
+
+## 31 décembre 2026 — trois livres récrits dans la méthode ONT, et repassés en draft
+
+**Ce qui traverse** : *Tōlədōth ʾĀdām wə-Ḥawwāh* (n° 36), *Sefar Gibbaraya*
+(n° 37) et *Ḥăzōn ʾAvřāhām* (n° 39, unités 1 à 3) sont récrits d'après leurs
+témoins : le grec, l'araméen de Qumrân, le slavon. Décision de l'auteur : ils
+sont publics, **en draft**, jusqu'à sa relecture.
+
+- **Les livres 36 et 37 quittent `locked/` pour `brouillons/`.** Leurs
+  identifiants ne changent pas ; leur drapeau `locked` devient faux.
+- **La règle suivie** est le §4.18 : la phrase s'écrit sur une tournure attestée
+  de la Bible hébraïque ou de l'araméen biblique, et la glose dit d'où elle
+  vient et ce qui est de nous.
+- **Un verset a changé de place** : dans *Sefar Gibbaraya* 5, le songe d'ʾOhyah
+  devient le verset 16, et les anciens versets 16 et 17 n'en font plus qu'un,
+  le 17.
+- **Des mots et des noms restent sans lien** : leur fiche n'est pas encore
+  publique. Ils s'ouvriront quand elle le sera.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | verrouiller chaque livre après la relecture de l'auteur |
+| `ONTBibleApp` | rien : les deux arbres sont déjà lus |
+| `ONTBibleWebapp` | traduire la phrase neuve des mises à jour du corpus |
