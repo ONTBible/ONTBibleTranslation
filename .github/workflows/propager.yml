@@ -75,7 +75,7 @@ on:
     # premiers échappent au contrôle d'`eprouver`, qui ne voit que les
     # constantes de chemin de `config.rs`.
     #
-    # Les trois arbres du texte vivent sous `corpus/` depuis le 30 décembre
+    # Les trois arbres du texte vivent sous `corpus/` depuis le 31 décembre
     # 2026 : un seul motif les couvre.
     paths:
       - "corpus/**"

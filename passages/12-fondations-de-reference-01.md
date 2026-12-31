@@ -1,6 +1,6 @@
 # 12. FONDATIONS DE RÉFÉRENCE
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 12. FONDATIONS DE RÉFÉRENCE », partie 1. Empreinte de la section : `2b892cb6ffdaa6ec`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 12. FONDATIONS DE RÉFÉRENCE », partie 1. Empreinte de la section : `6ca2f87e9be6270d`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Les Fondations verrouillées sont la référence stylistique et terminologique absolue de l'ONT. Consulter ces fichiers pour vérifier la cohérence de toute nouvelle traduction.
 
@@ -14,7 +14,20 @@ et son pied passe de « à valider » à « Version X — verrouillée ». Seuls
 fichiers de `corpus/locked/` font **référence** au sens du §12 : c'est sur eux qu'on
 aligne une traduction nouvelle.
 
-**Les textes vivent sous `corpus/` depuis le 30 décembre 2026**, décisions de
+**Les notes de fin quittent le texte à la sortie de l'atelier — décision de
+l'auteur du 30 décembre 2026.** Les notes de fin (« Décisions terminologiques »,
+« Notes de la ḥuqqāh ») servent à écrire. Un texte les garde tant qu'il est à
+l'atelier (`in-writing/`), et les perd quand il passe en draft ou en locked.
+
+- ==Une copie complète est gardée d'abord==, notes comprises, dans `archive/` du
+  dépôt privé : `<id>/<date>-<état>.md`. Une note d'atelier peut nommer ce qui
+  n'est pas public.
+- ==Ce qui relie le texte au corpus reste== : « Ce que la ḥuqqāh engage dans le
+  corpus », « Ancrages », « Parallèles bibliques », et la ligne d'état.
+- `scripts/end_notes.py --strip … --archive …` fait le geste, et la CI lance le
+  contrôle.
+
+**Les textes vivent sous `corpus/` depuis le 31 décembre 2026**, décisions de
 l'auteur du 10 et du 24 décembre : une recherche dans le texte ne ramasse plus les
 outils ni les sources, et un dossier qui n'est pas en hébreu porte un nom anglais.
 `brouillons` s'appelle donc `drafts`. Les ḥuqqot suivent le même rangement, dans
@@ -29,14 +42,3 @@ leur propre dossier, à côté :
 Corrigé le 9 septembre 2026, après que l'auteur eut remarqué que ==ses parashiot
 en brouillon paraissaient dans l'app==. Vérification faite dans le code plutôt
 que dans cette page :
-
-    pipeline/src/config.rs
-    pub const TREES: [(&str, &str); 2] = [("locked", "locked"), ("brouillon", "brouillons")];   (le 9 septembre)
-
-Le pipeline lit ==les deux arbres== et les émet tous deux, en marquant chaque
-unité d'un drapeau `locked`. `dist/books/bereshit.json` contient bien *Bereshit*
-1, 2, 7, 13, 14 et 19, qui sont tous en brouillon.
-
-==La validation n'est donc pas une barrière de publication.== C'est une
-==déclaration d'état== : elle dit que l'auteur a relu, et elle fait de l'unité
-une référence pour les suivantes. Ce qui voyage voyage dès qu'il est écrit.

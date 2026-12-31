@@ -153,7 +153,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et ʿÉsāw
 - *Bə-řéʾshīth* 15 · *Genèse* 15 — la **Bəřīth** entre les morceaux ; l'**ʾĕmūnāh** comptée en **tsədāqāh**.
 - *Bə-řéʾshīth* 16 · *Genèse* 16 — [[Hāgāř]] ; le **malʾakh** **YHWH** ; **ʾÉl Řŏʾī**.
 - *Bə-řéʾshīth* 17 · *Genèse* 17 — **ʾÉl Shadday** ; la **mīlāh** ; [[ʾAvřāhām]] et [[Sāřāh]].
-- *Bə-řéʾshīth* 18 · *Genèse* 18 — les trois **ʾīsh** ; le **mishpāt** de [[Sedom|Sədom]].
+- *Bə-řéʾshīth* 18 · *Genèse* 18 — les trois **ʾănāshīm** ; le **mishpāt** de [[Sedom|Sədom]].
 - *Bə-řéʾshīth* 19 · *Genèse* 19 — [[Sedom|Sədom]] et [[ʿĂmořāh]] ; Lōt.
 
 *À venir* — *Genèse* 20 à 50 : la fin du cycle d'ʾAvřāhām, les engendrements de Yishmāʿéʾl et de Yitsḥāq, le cycle de Yaʿăqov, ʿÉsāw, et le cycle de Yōséf.

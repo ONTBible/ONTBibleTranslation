@@ -1324,6 +1324,21 @@ se tiennent entre elles —, `==...==` pour l'accentuation, `*italique*` pour un
 translittération. Le gras d'insistance reste interdit ici comme dans le corps :
 il promettrait une fiche qui n'existe pas.
 
+**Une fiche cite la Bible avec les mots de l'ONT** — décision de l'auteur du
+30 décembre 2026, au sélecteur : « Oui, reprendre l'ONT ». Un verset que l'ONT
+a traduit se cite dans sa traduction, au mot près ; un verset qu'elle n'a pas
+encore traduit suit le glossaire du §3 (« la Voûte » pour **řāqīaʿ**, et non
+« l'étendue »). La règle vaut aussi pour les ḥuqqot. Trois précisions :
+
+- le mot dont la fiche parle reste en hébreu, à la place du mot français ;
+- un intraduisible déclaré au §2.5 reste en hébreu, même si le verset, écrit
+  avant, dit encore le français ;
+- une fiche qui a besoin du mot à mot le donne ==et dit que c'en est un== ; une
+  citation de la Septante traduit le grec, non l'hébreu.
+
+Mesuré ce jour-là sur *Genèse* 1-19 : 395 citations reprenaient déjà l'ONT, et
+environ 1 560 passages étaient à relire.
+
 **Ce qui n'est pas trouvé est dit.** Une fiche dont le nom ne retombe sur aucun
 lemme n'atteint aucun lecteur. Le pipeline la signale dans son rapport, section
 « Fiches sans entrée de glossaire », plutôt que de la laisser tomber.
@@ -3794,6 +3809,58 @@ occurrences, en regardant ce que chacune raconte. Sur cinq occurrences, quatre
 étaient déjà tranchées et deux d'entre elles disaient l'inverse de la règle
 qu'on croyait appliquer.
 
+### 4.18 La méthode ONT — écrire comme un Hébreu l'aurait écrit
+
+**Décision de l'auteur du 31 décembre 2026**, prise en relisant *Tōlədōth* face à
+son texte grec : *« ce que je veux, c'est que tout soit écrit comme un Hébreu
+l'aurait écrit »*, puis : *« garder cette méthode de restitution pour tous les
+livres, qu'ils soient écrits en hébreu ou pas »*.
+
+Être exact ne suffit pas. Une phrase peut rapporter fidèlement le grec et rester
+==pensée en français== : un nom abstrait, un sentiment sans corps, une cause qui
+flotte. L'ontologie hébraïque antique n'est pas un contrôle qu'on passe à la fin :
+==c'est depuis elle qu'on écrit==.
+
+**Les quatre pas, pour chaque verset :**
+
+1. ==Le témoin d'abord==, mot à mot, dans sa langue : hébreu, araméen, grec, latin,
+   slavon, guèze, syriaque. Quand un livre en a plusieurs, son introduction dit
+   lequel commande.
+2. ==La tournure hébraïque== : comment la Bible hébraïque dit-elle cette chose ? On
+   la cherche dans `sources/he-wlc/` et par le pont Septante, et l'on note le
+   verset. Une tournure qu'on n'a pas trouvée ne s'invente pas.
+3. ==Le français==, écrit sur cette tournure.
+4. ==Ce qui est de nous se dit== : la glose nomme ce que le témoin porte, ce que la
+   tournure doit à un autre verset, et ce que nous restituons.
+
+**Ce que ça change dans la phrase :**
+
+| au lieu de | l'hébreu fait |
+|---|---|
+| une subordonnée | des verbes qui s'enchaînent : « et il se leva, et il alla » |
+| « elle vit que… » | « elle leva ses yeux, et elle vit, et voici » |
+| un sentiment nommé | un corps qui agit : le **lév** a mal, la **nèfèsh** désire |
+| une cause abstraite | une main : « c'est de notre main que cela est venu » |
+| un état | une fonction, un lieu, une **bəřīth** tenue ou délaissée |
+| une idée dite une fois | la même chose dite deux fois, en parallèle |
+
+**Ce que la méthode ne permet pas, et qui dépend du témoin :**
+
+- ==Un livre en hébreu ou en araméen== : la tournure est dans le verset. On la garde,
+  on n'en met pas une autre à la place, même plus belle.
+- ==Un livre écrit en grec== — les Lettres, les *Bəsōřōth* : le grec est le texte même,
+  non une copie. On cherche la pensée hébraïque sous ses mots, et le corps ne dit
+  rien que le grec ne dise.
+- ==Un livre dont l'original est perdu, ou n'est pas sûr== — *Tōlədōth*, le *Ḥăzōn
+  ʾAvřāhām* : on restitue, et la feuille d'introduction le dit au lecteur.
+
+==Une tournure retrouvée n'est jamais présentée comme un texte attesté.== Que la
+Bible dise ailleurs « le malheur ne sort pas de la poussière » (*Job* 5:6) prouve
+qu'un Hébreu pouvait le dire, non que ce livre l'ait dit.
+
+**Avant de demander à l'auteur de trancher**, on lui donne le contexte entier : la
+scène, le témoin traduit mot à mot, notre verset, la proposition et sa raison.
+
 ---
 
 ## 5. CE QUI DISTINGUE L'ÊTRE HUMAIN DE L'ANIMAL
@@ -4014,6 +4081,7 @@ Repérer dans le texte hébreu :
 - Y a-t-il un changement de verbe significatif (*bara* vs *asah* vs *yatsar*) ?
 
 ### Étape 3 — Forger la traduction
+- La méthode ONT (§4.18) : partir du témoin, chercher la tournure hébraïque, écrire le français sur elle
 - Corps du texte : fidèle à l'hébreu, sobre, sans interpolation
 - Gloses : explicitation de l'implicite hébreu — jamais d'invention
 - Termes hébreux : (translittération / הָעִבְרִית)
@@ -4058,7 +4126,20 @@ et son pied passe de « à valider » à « Version X — verrouillée ». Seuls
 fichiers de `corpus/locked/` font **référence** au sens du §12 : c'est sur eux qu'on
 aligne une traduction nouvelle.
 
-**Les textes vivent sous `corpus/` depuis le 30 décembre 2026**, décisions de
+**Les notes de fin quittent le texte à la sortie de l'atelier — décision de
+l'auteur du 30 décembre 2026.** Les notes de fin (« Décisions terminologiques »,
+« Notes de la ḥuqqāh ») servent à écrire. Un texte les garde tant qu'il est à
+l'atelier (`in-writing/`), et les perd quand il passe en draft ou en locked.
+
+- ==Une copie complète est gardée d'abord==, notes comprises, dans `archive/` du
+  dépôt privé : `<id>/<date>-<état>.md`. Une note d'atelier peut nommer ce qui
+  n'est pas public.
+- ==Ce qui relie le texte au corpus reste== : « Ce que la ḥuqqāh engage dans le
+  corpus », « Ancrages », « Parallèles bibliques », et la ligne d'état.
+- `scripts/end_notes.py --strip … --archive …` fait le geste, et la CI lance le
+  contrôle.
+
+**Les textes vivent sous `corpus/` depuis le 31 décembre 2026**, décisions de
 l'auteur du 10 et du 24 décembre : une recherche dans le texte ne ramasse plus les
 outils ni les sources, et un dossier qui n'est pas en hébreu porte un nom anglais.
 `brouillons` s'appelle donc `drafts`. Les ḥuqqot suivent le même rangement, dans
@@ -4110,7 +4191,7 @@ lit l'ancien chemin et n'y trouve rien, ce qui ne retire rien à aucun lecteur,
 puisqu'aucune ḥuqqah n'est verrouillée. ==L'historique git garde ce qui a été
 public== : seule une réécriture l'effacerait, et elle n'est pas demandée.
 
-**Chapitres actuellement en `corpus/drafts/`** (non encore verrouillés — pour ceux-ci, lire `corpus/drafts/…` et non `corpus/locked/…`, malgré les chemins de la liste ci-dessous) : *Bereshit* 1, 2, 7, 13, 14 (en révision ; *Bereshit* 2 et 7 attendent le traitement §7 de la *Neshamah*) et *Bereshit* 19 (à valider).
+**Chapitres actuellement en `corpus/drafts/`** (non encore verrouillés — pour ceux-ci, lire `corpus/drafts/…` et non `corpus/locked/…`, malgré les chemins de la liste ci-dessous) : *Bereshit* 1, 2, 7, 13, 14 (en révision ; *Bereshit* 2 et 7 attendent le traitement §7 de la *Neshamah*), *Bereshit* 19 (à valider), et depuis le 31 décembre 2026 les trois livres récrits dans la méthode ONT (§4.18) : *Toledot Adam ve-Ḥawwah*, *Sefar Gibbaraya* et *Ḥazon Avraham* 1 à 3. Les deux premiers étaient verrouillés ; ils le redeviendront quand l'auteur les aura relus.
 
 - **Bereshit 1** (Genèse 1:1 — 2:3) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-1.md` — référence fondatrice : toutes les conventions typographiques, le glossaire en action, les formules fixes. Toute traduction doit être cohérente avec elle.
 - **Bereshit 2** (Genèse 2:4-25) → `corpus/locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-2.md` — introduction de YHWH Elohim, *yatsar*, l'Eden comme Temple, *isha* / *ish*, *ezer kenegdo*, la *neshamah*.

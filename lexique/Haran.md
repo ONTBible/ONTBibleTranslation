@@ -5,7 +5,7 @@
 *ha-ŘAN* — on appuie sur *ŘAN*.
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
 ## Le shém
@@ -40,7 +40,7 @@ De quoi est-il mort ? La question a travaillé les lecteurs.
 
 Le livre des *Jubilés* (12:12-14) raconte un incendie : [[ʾAvřām]] brûle la maison des idoles, Hāřān se jette dedans pour les sauver, et le feu le prend. Au premier siècle, Flavius Josèphe écrit qu'on montrait encore son tombeau, à Ur.
 
-Dans le *Ḥăzōn ʾAvřāhām*, un livre gardé seulement en vieux-slave, on le croise vivant. Il s'y appelle *Oron*. Son **ʾĕlohīm** à lui est [[Zucheus]], une statue d'or. Plusieurs manuscrits de ce livre ajoutent aussi l'incendie ; ==le plus ancien ne l'a pas==.
+Dans le *Ḥăzōn* [[ʾAvraham|ʾAvřāhām]], un livre gardé seulement en vieux-slave, son nom passe avec ses dieux. Il s'y écrit *Ora*, puis *Aron*. Son **ʾĕlohīm** à lui est [[Zucheus]], une statue d'or. Plusieurs manuscrits de ce livre ajoutent aussi l'incendie ; ==le plus ancien ne l'a pas==.
 
 La *Genèse*, elle, se tait.
 

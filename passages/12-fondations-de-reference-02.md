@@ -1,6 +1,17 @@
 # 12. FONDATIONS DE RÉFÉRENCE
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 12. FONDATIONS DE RÉFÉRENCE », partie 2. Empreinte de la section : `2b892cb6ffdaa6ec`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 12. FONDATIONS DE RÉFÉRENCE », partie 2. Empreinte de la section : `6ca2f87e9be6270d`. Régénérer : `python3 knowledge/decouper.py`.*
+
+pipeline/src/config.rs
+    pub const TREES: [(&str, &str); 2] = [("locked", "locked"), ("brouillon", "brouillons")];   (le 9 septembre)
+
+Le pipeline lit ==les deux arbres== et les émet tous deux, en marquant chaque
+unité d'un drapeau `locked`. `dist/books/bereshit.json` contient bien *Bereshit*
+1, 2, 7, 13, 14 et 19, qui sont tous en brouillon.
+
+==La validation n'est donc pas une barrière de publication.== C'est une
+==déclaration d'état== : elle dit que l'auteur a relu, et elle fait de l'unité
+une référence pour les suivantes. Ce qui voyage voyage dès qu'il est écrit.
 
 **Ce qui ne voyage pas** : `context/`, `sessions/`, `scripts/` — et tout ce qui
 n'entre dans aucun livre. C'est le cas des **ḥuqqot** au 9 septembre 2026 :
@@ -26,5 +37,3 @@ tout identifiant. Le pipeline apprend `huqqot/` (session iOS) ; d'ici là, il
 lit l'ancien chemin et n'y trouve rien, ce qui ne retire rien à aucun lecteur,
 puisqu'aucune ḥuqqah n'est verrouillée. ==L'historique git garde ce qui a été
 public== : seule une réécriture l'effacerait, et elle n'est pas demandée.
-
-**Chapitres actuellement en `corpus/drafts/`** (non encore verrouillés — pour ceux-ci, lire `corpus/drafts/…` et non `corpus/locked/…`, malgré les chemins de la liste ci-dessous) : *Bereshit* 1, 2, 7, 13, 14 (en révision ; *Bereshit* 2 et 7 attendent le traitement §7 de la *Neshamah*) et *Bereshit* 19 (à valider).
