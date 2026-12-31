@@ -31,7 +31,7 @@ Six fois sur sept, il est question tout près d'une image taillée ou d'autres *
 
 ## Ce qui est discuté
 
-Jaloux, ou ardent ? Un dictionnaire de 1906 écrit « jaloux » : il demande à être servi seul. Rashi entend l'ardeur de celui qui décide de punir, et il donne un mot de son français à lui : *emportement*. Les traducteurs grecs ont mis **grec/zēlōtēs|zēlōtēs**, celui qui a du zèle.
+Jaloux, ou ardent ? Un dictionnaire de 1906 écrit « jaloux » : il demande à être servi seul. Rashi entend l'ardeur de celui qui décide de punir, et il donne un mot de son français à lui : *emportement*. Les traducteurs grecs ont mis *zēlōtēs*, celui qui a du zèle.
 
 ## D'où nous le savons
 

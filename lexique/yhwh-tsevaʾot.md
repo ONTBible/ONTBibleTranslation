@@ -35,7 +35,7 @@ Vingt-deux autres fois, un mot vient au milieu, dont huit dans *Amos* : *YHWH ʾ
 
 On traduit souvent « **YHWH** des armées ». Or un nom propre, en hébreu, ne se complète guère ainsi. Brown, Driver et Briggs pensent que la forme longue est la première, et que *Tsəvāʾōth* est devenu à son tour ==un nom propre==. D'autres gardent « des armées ».
 
-Les traducteurs grecs ont hésité aussi. Ils recopient le mot, **grec/Sabaōth|Sabaōth**, ou ils écrivent « tout-puissant », ou « Seigneur des puissances ».
+Les traducteurs grecs ont hésité aussi. Ils recopient le mot, *Sabaōth*, ou ils écrivent « tout-puissant », ou « Seigneur des puissances ».
 
 ## D'où nous le savons
 
