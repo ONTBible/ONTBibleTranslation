@@ -4180,7 +4180,7 @@ lit l'ancien chemin et n'y trouve rien, ce qui ne retire rien à aucun lecteur,
 puisqu'aucune ḥuqqah n'est verrouillée. ==L'historique git garde ce qui a été
 public== : seule une réécriture l'effacerait, et elle n'est pas demandée.
 
-**Chapitres actuellement en `brouillons/`** (non encore verrouillés — pour ceux-ci, lire `brouillons/…` et non `locked/…`, malgré les chemins de la liste ci-dessous) : *Bereshit* 1, 2, 7, 13, 14 (en révision ; *Bereshit* 2 et 7 attendent le traitement §7 de la *Neshamah*) et *Bereshit* 19 (à valider).
+**Chapitres actuellement en `brouillons/`** (non encore verrouillés — pour ceux-ci, lire `brouillons/…` et non `locked/…`, malgré les chemins de la liste ci-dessous) : *Bereshit* 1, 2, 7, 13, 14 (en révision ; *Bereshit* 2 et 7 attendent le traitement §7 de la *Neshamah*), *Bereshit* 19 (à valider), et depuis le 31 décembre 2026 les trois livres récrits dans la méthode ONT (§4.18) : *Toledot Adam ve-Ḥawwah*, *Sefar Gibbaraya* et *Ḥazon Avraham* 1 à 3. Les deux premiers étaient verrouillés ; ils le redeviendront quand l'auteur les aura relus.
 
 - **Bereshit 1** (Genèse 1:1 — 2:3) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-1.md` — référence fondatrice : toutes les conventions typographiques, le glossaire en action, les formules fixes. Toute traduction doit être cohérente avec elle.
 - **Bereshit 2** (Genèse 2:4-25) → `locked/1. kenesset (le Rassemblement)/1. torah (la Fondation)/01. bereshit (Genèse)/bereshit-2.md` — introduction de YHWH Elohim, *yatsar*, l'Eden comme Temple, *isha* / *ish*, *ezer kenegdo*, la *neshamah*.
