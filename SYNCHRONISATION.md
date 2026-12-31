@@ -14811,7 +14811,7 @@ Le corpus construit avant et après, par les pipelines d'`app-store` et de
 
 ## 31 décembre 2026 — une fiche pour chaque personne, et la nature de chaque fiche
 
-**Ce qui traverse** : 3 022 personnes ont leur fiche, et chaque fiche de nom dit
+**Ce qui traverse** : plus de 3 000 personnes ont leur fiche, et chaque fiche de nom dit
 sa nature (`Nature : personne`, `lieu`, `peuple`, `messager`, `dieu`). La carte
 `sources/personnes/he-wlc/` rattache chaque nom du texte hébreu à la bonne
 personne. Les tables `sources/fiches-grecques/` font de même pour le grec.
