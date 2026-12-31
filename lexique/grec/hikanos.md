@@ -25,7 +25,7 @@ Dit d'une personne, le mot parle de capacité. « *Je ne suis pas* hikanos *pou
 
 ### L'hébreu « assez »
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie peu. Six fois sur quatorze, il rend (*day* / דַּי | *hikanos* / ἱκανός), la suffisance. Trois fois, dans *Job*, il est mis pour *Shadday*, l'un des noms de **ʾĔlohīm** : le grec dit alors « le Suffisant ».
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie peu. Six fois sur quatorze, il rend (*day* / דַּי | *hikanos* / ἱκανός), la suffisance. Trois fois, dans *Job*, il est mis pour **Shadday**, l'un des noms de **ʾĔlohīm** : le grec dit alors « le Suffisant ».
 
 ## D'où nous le savons
 

@@ -15,7 +15,7 @@ Nous connaissons la différence sans la nommer. On peut regarder un visage et n'
 
 L'hébreu a deux mots là où le français n'en a qu'un.
 
-**Ḥozèh** (חֹזֶה) vient de *ḥāzāh* (*ḥāzāh* / חָזָה) — ==contempler, percevoir dans la vision==. En araméen, ce verbe est le mot de tous les jours pour « voir ». En hébreu, il est bien moins courant, et presque toujours dans des poèmes ou des visions. [[Bilʿam|Bilʿām]] dit ainsi de lui-même qu'il « *contemple la vision de Shadday* » (*Nombres* 24:4).
+**Ḥozèh** (חֹזֶה) vient de *ḥāzāh* (*ḥāzāh* / חָזָה) — ==contempler, percevoir dans la vision==. En araméen, ce verbe est le mot de tous les jours pour « voir ». En hébreu, il est bien moins courant, et presque toujours dans des poèmes ou des visions. [[Bilʿam|Bilʿām]] dit ainsi de lui-même qu'il « *contemple la vision de* **Shadday** » (*Nombres* 24:4).
 
 Il peut encore servir pour un choix qui demande du discernement : [[Yitro|Yithřō]] dit à [[Moshèh]] de « *discerner dans tout le peuple* » des hommes de valeur (*Exode* 18:21). ==Ce n'est pas un coup d'œil. C'est un regard qui reste.==
 

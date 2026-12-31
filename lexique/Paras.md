@@ -32,7 +32,7 @@ Vingt et un jours : c'est la durée exacte du deuil que [[Daniyyeʾl|Dāniyyéʾ
 
 Et la suite élargit la scène : « *je retourne combattre le **sař** de Pāřas ; et quand je sortirai, voici que viendra le **sař** de [[Yāwān]]* » (*Daniel* 10:20). La succession des empires, Pāřas puis [[Yawan|Yāwān]], est racontée aussi ==de ce côté-là==.
 
-Ce qu'est ce **sař**, le texte ne le dit pas. Il ne l'appelle pas **malʾākh**, ne dit ni d'où il vient ni comment se mène le combat. Un verset plus ancien touche à la question sans la régler : *Deutéronome* 32:8 dit que ʿÈlyōn fixa les limites des peuples « *selon le nombre des fils de [[Yisraʾel|Yisřāʾél]]* ». Un manuscrit de Qumrân y lit « *des fils de* **ʾĔlohīm** », et la Septante « des **malʾākhīm** de Dieu ». Les manuscrits ne s'accordent pas, et *Daniel* ne tranche pas.
+Ce qu'est ce **sař**, le texte ne le dit pas. Il ne l'appelle pas **malʾākh**, ne dit ni d'où il vient ni comment se mène le combat. Un verset plus ancien touche à la question sans la régler : *Deutéronome* 32:8 dit que **ʿÈlyōn** fixa les limites des peuples « *selon le nombre des fils de [[Yisraʾel|Yisřāʾél]]* ». Un manuscrit de Qumrân y lit « *des fils de* **ʾĔlohīm** », et la Septante « des **malʾākhīm** de Dieu ». Les manuscrits ne s'accordent pas, et *Daniel* ne tranche pas.
 
 ## Voir aussi
 

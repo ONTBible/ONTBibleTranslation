@@ -12,7 +12,7 @@
 
 Trois morceaux, et une phrase : *b-* (בְּ), ==dans== ; *tsél* (צֵל), ==l'ombre== ; et **ʾÉl**. *Bətsalʾél* : ==dans l'ombre de **ʾÉl**==.
 
-Il faut se tenir au désert pour l'entendre. Au milieu du jour, l'ombre n'est pas un manque de lumière : c'est ==l'endroit où l'on peut vivre==. Se tenir dans l'ombre de quelqu'un, c'est être sous sa garde. « *Celui qui demeure dans le* **séthèř** *d'ʿÈlyōn passe la nuit à l'ombre de Shadday* » (*Psaumes* 91:1) ; « **YHWH** *est ton ombre, à ta main droite* » (*Psaumes* 121:5).
+Il faut se tenir au désert pour l'entendre. Au milieu du jour, l'ombre n'est pas un manque de lumière : c'est ==l'endroit où l'on peut vivre==. Se tenir dans l'ombre de quelqu'un, c'est être sous sa garde. « *Celui qui demeure dans le* **séthèř** d'**ʿÈlyōn** *passe la nuit à l'ombre de* **Shadday** » (*Psaumes* 91:1) ; « **YHWH** *est ton ombre, à ta main droite* » (*Psaumes* 121:5).
 
 ## Appelé par son nom
 
