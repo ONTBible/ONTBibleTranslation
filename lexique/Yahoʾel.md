@@ -2,6 +2,8 @@
 
 ## Prononciation
 
+Dans le chant, le plus ancien manuscrit écrit ==і҃аоилъ== (*iaoilŭ*).
+
 *ya-ho-ʾÉL* — on appuie sur *ʾÉL*.
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
@@ -11,7 +13,7 @@
 
 (*Yahōʾél* / יַהוֹאֵל). Deux noms divins posés l'un contre l'autre : ==Yaho==, une forme courte de **YHWH**, et ==**ʾÉl**==.
 
-Le livre qui le raconte n'existe plus qu'en slavon, la vieille langue d'église des Slaves. On y lit *Iaoil*, et ce sont les savants qui remettent le nom en hébreu.
+Le livre qui le raconte n'existe plus qu'en slavon, la vieille langue d'église des Slaves, et les copistes ne comprenaient plus ce nom. Le plus ancien manuscrit l'écrit de trois façons : наоилъ (*naoilŭ*), илоилъ (*iloilŭ*), et dans le chant і҃аоилъ (*iaoilŭ*). C'est d'après la troisième que les savants remettent le nom en hébreu.
 
 ## Une main qui relève
 
@@ -43,14 +45,16 @@ Ce qu'il est : un **malʾākh**, un envoyé. Et le **shém**, pour ce que porter
 
 ## D'où nous le savons
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), tome 1, 1863, pages 38, 39 et 43. C'est l'édition du texte slavon, d'après deux manuscrits : le recueil de Sylvestre, du quatorzième siècle, et une copie de Volokolamsk, du quinzième. L'ONT l'a transcrite.
 - [*Apocalypse d'Abraham*, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapitres 10 à 12 et 17. C'est lui qui rétablit *Yahoel* sous le slavon *Iaoil*.
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page XXV de l'introduction et notes du chapitre 10. Ils rapprochent cet envoyé d'*Exode* 23:21, et relèvent que le chapitre 17 donne le même nom à Dieu.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour *Exode* 23:21.
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+— · і҃аоилъ
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. Aucune forme hébraïque n'est attestée, et aucun numéro ne peut lui être attribué. יַהוֹאֵל est une restitution des savants, d'après le slavon *Iaoil*.
 
 Nature : messager
+Langue : slavon

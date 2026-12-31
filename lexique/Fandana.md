@@ -2,6 +2,8 @@
 
 ## Prononciation
 
+Le plus ancien manuscrit écrit ==фанданꙑ== (*fandany*), « de Fandana ».
+
 *fan-da-na* — le texte ne dit pas sur quelle syllabe on appuie.
 
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
@@ -20,7 +22,7 @@ Aucun autre livre ne connaît un pays nommé Fandana. Les traducteurs du livre p
 
 [[Paddan-ʾAram|Paddan-ʾĂřām]] est dans la *Genèse*, et la famille d'[[ʾAvřāhām]] y tient de près. C'est de là que vient [[Rivqah|Řivqāh]], la femme de [[Yitsḥāq]] (*Genèse* 25:20). C'est là que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ira chercher une épouse, et il y servira vingt ans (*Genèse* 28:2 et 31:41).
 
-L'ONT garde pourtant *Fandana*, parce que c'est ce que les manuscrits écrivent.
+L'ONT garde pourtant *Fandana*, parce que c'est ce que le plus ancien manuscrit écrit : ѿ фанданꙑ сурьскꙑꙗ (*ot fandany surĭskyja*), « de Fandana la syrienne ». La copie de Volokolamsk a фондалы (*fondaly*).
 
 ## Une route que la *Genèse* connaît
 
@@ -34,14 +36,16 @@ Le livre place donc son histoire ==sur une route ordinaire, au milieu des affair
 
 ## D'où nous le savons
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), tome 1, 1863, page 33 et page 55. C'est l'édition du texte slavon, d'après deux manuscrits : le recueil de Sylvestre, du quatorzième siècle, et une copie de Volokolamsk, du quinzième. L'ONT l'a transcrite.
 - [*Apocalypse d'Abraham*, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapitre 2, pour tout le récit. Kulik écrit directement *Paddan Aram*.
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page 37, note : Fandana est « *probablement* » *Paddan-ʾĂřām*.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour *Genèse* 25:20, 28:2, 31:41 et 37:25-28.
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+— · фанданꙑ
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. Aucune forme hébraïque n'est attestée, et aucun numéro ne peut lui être attribué.
 
 Nature : lieu
+Langue : slavon

@@ -837,6 +837,165 @@
           "mots": 4460
         }
       }
+    },
+    "arc-abegg": {
+      "nom": "Livre des Géants — l'araméen de Qumrân",
+      "langue": "arc",
+      "temoin": "antique et en morceaux : des copies araméennes trouvées à Qumrân, du Iᵉʳ siècle avant l'ère au début du Iᵉʳ siècle de l'ère. Aucune n'est entière.",
+      "texte": {
+        "oeuvre": "manuscrits 1Q23, 1Q24, 2Q26, 4Q203, 4Q530 à 4Q533 et 6Q8",
+        "licence": "texte antique"
+      },
+      "saisie": {
+        "oeuvre": "Martin G. Abegg, Jr., James E. Bowley et Edward M. Cook ; converti par Jarod Jacobs, Martijn Naaijer et Dirk Roorda (ETCBC/dss)",
+        "url": "https://github.com/ETCBC/dss/tree/10eef762bdad862305947e17e8c34b29c0a86604/tf/2.0.10",
+        "commit": "10eef762bdad862305947e17e8c34b29c0a86604",
+        "sha256": {
+          "scroll": "e39d8d38b3f616a4054af682c6191ce1b9acd977f3369fb8f567b6182dbeaf2a",
+          "fragment": "5d1a3177113f4623cb7960af4a589c3a7f375d611f24660d20ff6f74af570bae",
+          "line": "41c82b80c5230491dc4081e266c7c2ebe01ce3ecfb12c696f3eda82ac1c39f0b",
+          "glyph": "b6dc988801e7145791db68c3004c0c39f30544c97bf3a473a3e18ab96e8d2b92",
+          "type": "0df955242141dc68f2cf161e7abacf2758adad072196019d38990e23712e7a49",
+          "rec": "6ff8311ff809584081f9dd66c5570e353a552b16583bcb30a6c245b5e6fcf335",
+          "rem": "921e78e2dca9607254675b432faca8e44742e7aec571267c8ce9c4cb2326cdf9",
+          "after": "8032b08c993a20ce3516c7a9058a26db452c008aaa096506a60243cfd94c705e",
+          "oslots": "582165e4f8450677d457816b78225a2d35ad1617e9e97fb98abd9d70ebfd3818"
+        },
+        "licence": "CC BY-NC 4.0"
+      },
+      "analyse": {
+        "champ": null,
+        "oeuvre": null,
+        "licence": "aucune — la morphologie d'Abegg n'est pas importée",
+        "copyleft": false
+      },
+      "attribution": "Fragments araméens du Livre des Géants : transcription de M. G. Abegg, J. E. Bowley et E. M. Cook, éditée par J. Jacobs, M. Naaijer et D. Roorda (ETCBC/dss), CC BY-NC 4.0. Les restitutions des éditeurs modernes ont été retirées.",
+      "lecon": "ce que le manuscrit porte ; « […] » marque ce qui est perdu ou restitué par un moderne.",
+      "decoupage": "une ligne par fragment ou par scène, sans versets (v: 0) ; « label » donne le manuscrit et le fragment. La table sources/vis-a-vis/arc-abegg/ dit quel verset ONT fait face à quel bloc.",
+      "totaux": {
+        "livres": 1,
+        "versets": 74,
+        "mots": 1547
+      },
+      "livres": {
+        "SefarGibbaraya": {
+          "ont": 37,
+          "slug": "sefar-gibbaraya",
+          "versets": 74,
+          "mots": 1547
+        }
+      }
+    },
+    "lat-meyer": {
+      "nom": "Vie d'Adam et Ève — le latin de Meyer",
+      "langue": "lat",
+      "temoin": "médiéval : la Vie latine d'Adam et Ève ne nous vient que par des copies du Moyen Âge. Elle garde des scènes que le grec n'a pas, comme le retour dans les eaux du Jourdain.",
+      "texte": {
+        "oeuvre": "Wilhelm Meyer, Vita Adae et Evae (Munich, 1878)",
+        "licence": "domaine public"
+      },
+      "saisie": {
+        "oeuvre": "Online Critical Pseudepigrapha — AdamEve.xml, version « Latin (Meyer) »",
+        "url": "https://github.com/OnlineCriticalPseudepigrapha/Online-Critical-Pseudepigrapha/blob/95da2588e0bf9caaf3dce924ecd55d187c139f49/static/docs/AdamEve.xml",
+        "commit": "95da2588e0bf9caaf3dce924ecd55d187c139f49",
+        "sha256": "b5e20471d7e1b531df49d81acd19462ee92192c3e20019cb110215611d7b9817",
+        "licence": "CC BY 4.0",
+        "permission": "accordée par Ken Penner le 2 septembre 2026, pour l'app et le site de l'ONT (issue #34 de leur dépôt), en nommant AdamEve.xml"
+      },
+      "analyse": {
+        "champ": null,
+        "oeuvre": null,
+        "licence": "aucune — ce témoin ne porte pas de morphologie",
+        "copyleft": false
+      },
+      "attribution": "Texte latin de la Vita Adae et Evae, éd. W. Meyer (1878), saisi par l'Online Critical Pseudepigrapha (dir. Ken Penner), CC BY 4.0.",
+      "lecon": "le texte établi par l'éditeur (option 0 de chaque unité) ; l'apparat n'est pas importé.",
+      "decoupage": "une ligne par chapitre, sans versets (v: 0). La table sources/vis-a-vis/lat-meyer/ dit quel verset ONT fait face à quel chapitre.",
+      "totaux": {
+        "livres": 1,
+        "versets": 51,
+        "mots": 3864
+      },
+      "livres": {
+        "VitaAdae": {
+          "ont": 36,
+          "slug": "toledot-adam-ve-chavah",
+          "versets": 51,
+          "mots": 3864
+        }
+      }
+    },
+    "cu-silvestre": {
+      "nom": "Apocalypse d'Abraham — le slavon du recueil de Sylvestre",
+      "langue": "cu",
+      "temoin": "médiéval : l'Apocalypse d'Abraham ne survit qu'en slavon d'église, traduite d'un grec perdu. Ce manuscrit sur parchemin, du XIVᵉ siècle, est le plus ancien. Il s'arrête au milieu du chapitre 31.",
+      "texte": {
+        "oeuvre": "Николай Тихонравов, Памятники отреченной русской литературы, t. I (Saint-Pétersbourg, 1863), p. 32-53",
+        "licence": "domaine public"
+      },
+      "saisie": {
+        "oeuvre": "transcription de l'ONT, 31 décembre 2026, d'après l'exemplaire numérisé de la Bayerische Staatsbibliothek ; deux lectures indépendantes, comparées",
+        "url": "https://archive.org/details/10224165bsb",
+        "sha256": "f09f88a7de27d9ffa8708332412692ab703ec68d3219cfc68d11e604aaf13e87"
+      },
+      "analyse": {
+        "champ": null,
+        "oeuvre": null,
+        "licence": "aucune — ce témoin ne porte pas de morphologie",
+        "copyleft": false
+      },
+      "attribution": "Texte slavon de l'Apocalypse d'Abraham, éd. N. Tikhonravov (1863), transcrit par l'ONT.",
+      "lecon": "le texte du manuscrit tel que l'éditeur l'imprime ; ses corrections, données en note, restent dans la transcription.",
+      "decoupage": "une ligne par chapitre, sans versets (v: 0) ; les chapitres sont la division moderne, absente du manuscrit. La table sources/vis-a-vis/cu-silvestre/ dit quel verset ONT fait face à quel chapitre.",
+      "totaux": {
+        "livres": 1,
+        "versets": 32,
+        "mots": 4811
+      },
+      "livres": {
+        "ChazonAvraham": {
+          "ont": 39,
+          "slug": "chazon-avraham",
+          "versets": 32,
+          "mots": 4811
+        }
+      }
+    },
+    "cu-volokolamsk": {
+      "nom": "Apocalypse d'Abraham, Palaea de Volokolamsk — la seconde recension slavonne",
+      "langue": "cu",
+      "temoin": "médiéval : au XVᵉ siècle, un copiste a versé l'Apocalypse d'Abraham dans une Palaea, un recueil d'histoire sainte. Le texte y est retouché, mais il garde la fin et plusieurs phrases que le recueil de Sylvestre a perdues.",
+      "texte": {
+        "oeuvre": "Николай Тихонравов, Памятники отреченной русской литературы, t. I (Saint-Pétersbourg, 1863), p. 54-77",
+        "licence": "domaine public"
+      },
+      "saisie": {
+        "oeuvre": "transcription de l'ONT, 31 décembre 2026, d'après l'exemplaire numérisé de la Bayerische Staatsbibliothek ; deux lectures indépendantes, comparées",
+        "url": "https://archive.org/details/10224165bsb",
+        "sha256": "f09f88a7de27d9ffa8708332412692ab703ec68d3219cfc68d11e604aaf13e87"
+      },
+      "analyse": {
+        "champ": null,
+        "oeuvre": null,
+        "licence": "aucune — ce témoin ne porte pas de morphologie",
+        "copyleft": false
+      },
+      "attribution": "Texte slavon de l'Apocalypse d'Abraham, éd. N. Tikhonravov (1863), transcrit par l'ONT.",
+      "lecon": "le texte du manuscrit tel que l'éditeur l'imprime ; ses corrections, données en note, restent dans la transcription.",
+      "decoupage": "une ligne par chapitre, sans versets (v: 0) ; les chapitres sont la division moderne, absente du manuscrit. La table sources/vis-a-vis/cu-volokolamsk/ dit quel verset ONT fait face à quel chapitre.",
+      "totaux": {
+        "livres": 1,
+        "versets": 32,
+        "mots": 5264
+      },
+      "livres": {
+        "ChazonAvraham": {
+          "ont": 39,
+          "slug": "chazon-avraham",
+          "versets": 32,
+          "mots": 5264
+        }
+      }
     }
   }
 }

@@ -2,6 +2,8 @@
 
 ## Prononciation
 
+Le plus ancien manuscrit écrit ==варисатъ== (*varisatŭ*).
+
 *ba-ri-sat* — le texte ne dit pas sur quelle syllabe on appuie.
 
 - *s* : celui de « sac », même entre deux voyelles.
@@ -37,15 +39,18 @@ Un dieu qu'on remplace dans la journée, et dont la charge est de chauffer un re
 
 ## D'où nous le savons
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), tome 1, 1863, pages 35 et 36. C'est l'édition du texte slavon, d'après deux manuscrits : le recueil de Sylvestre, du quatorzième siècle, et une copie de Volokolamsk, du quinzième. L'ONT l'a transcrite.
 - [*Apocalypse d'Abraham*, chapitre 5, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html). Le livre ne survit qu'en slavon ; le nom y est écrit *Varisat*, et Kulik le rétablit en *Bar-Eshath(a)*.
 - [Louis Ginzberg, « Abraham, Apocalypse of », *Jewish Encyclopedia*](https://www.jewishencyclopedia.com/articles/361-abraham-apocalypse-of), 1901. Il est le premier à avoir lu « fils du feu ».
 - [Andrei Orlov, « The Gods of My Father Terah », *Journal for the Study of the Pseudepigrapha*, 18](https://www.marquette.edu/maqom/terah123.pdf), 2008, p. 41-42, qui retrace cette lecture et l'accepte.
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+— · варисатъ
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. ==Aucun numéro de Strong ne peut lui être attribué==, et aucune forme hébraïque absolue ne peut être donnée sans l'inventer.
 
 Et le passage par le grec a effacé ce qu'on voudrait savoir : cette langue ==n'a aucune pharyngale==, donc le het et le khaf y tombent sur un seul signe quand ils ne disparaissent pas.
 
+Nature : dieu
+Langue : slavon

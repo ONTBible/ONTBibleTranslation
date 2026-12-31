@@ -2,6 +2,8 @@
 
 ## Prononciation
 
+Le plus ancien manuscrit écrit ==ꙁухе== (*zukhe*).
+
 *zou-che-ous* — le texte ne dit pas sur quelle syllabe on appuie.
 
 - *ch* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais. Jamais le « ch » de « chat ».
@@ -37,7 +39,7 @@ Aucun manuscrit hébreu ne porte ce nom. Le *Ḥăzōn ʾAvřāhām* ne nous est
 - Il a peut-être passé par le grec. On n'a retrouvé ni l'hébreu ni le grec.
 - Il a été traduit en slavon au onzième ou au douzième siècle. Le manuscrit le plus ancien est du quatorzième.
 
-Le nom lui-même bouge d'une copie à l'autre : *zukhe*, *zukhej*, *zukhij*. La finale en *-eus* que nous écrivons vient des traducteurs modernes, qui supposent un modèle grec.
+Le nom lui-même bouge d'une copie à l'autre : ꙁухе (*zukhe*) dans la plus ancienne, ꙁоухъ (*zukhŭ*) dans celle de Volokolamsk, et ailleurs *zukhej* ou *zukhij*. La finale en *-eus* que nous écrivons vient des traducteurs modernes, qui supposent un modèle grec.
 
 ## Ce qu'il voulait peut-être dire
 
@@ -51,14 +53,16 @@ C'est pourquoi le nom garde ici la forme que donnent les traductions du slavon. 
 
 ## D'où nous le savons
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), tome 1, 1863, page 36 et page 58. C'est l'édition du texte slavon, d'après deux manuscrits : le recueil de Sylvestre, du quatorzième siècle, et une copie de Volokolamsk, du quinzième. L'ONT l'a transcrite.
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918. Le passage est aux pages 40 et 41, avec les variantes *Oron* et *Nāḥōř*. L'histoire du texte est dans l'introduction, à partir de la page X.
 - ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, dans J. H. Charlesworth, *The Old Testament Pseudepigrapha*, volume 1, 1983, pages 681 à 692. Pour les dates, les formes slavonnes du nom et la lecture « Cyrus ».
 - [Alexander Kulik, traduction anglaise du même livre](https://www.marquette.edu/maqom/kuliktranslation.html). Il écrit le nom *Zoukh*, et donne ce dieu à Nāḥōř.
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+— · ꙁухе
 
 Le nom ne nous vient que du slavon d'église, une vieille langue de Russie et des Balkans, qui le tient d'un texte grec perdu. Aucun texte hébreu ne le porte : il n'a donc pas de numéro, et l'écrire en hébreu serait l'inventer.
 
 Nature : dieu
+Langue : slavon
