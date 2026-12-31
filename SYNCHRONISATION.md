@@ -14837,7 +14837,10 @@ personne. Les tables `sources/fiches-grecques/` font de même pour le grec.
 
 La version 1.1.0 est en vente sur iPhone et iPad ; le Mac lit encore avec la
 1.0.10. Le corpus a donc été lu avec le vrai décodeur de la 1.0.10 : tout se
-lit, et aucun mot touchable n'est sans fiche.
+lit. Sur les fichiers en ligne, tout s'ouvre dans les livres et dans les fiches
+de mots. ==Dans les fiches de noms, 1 734 noms ne s'ouvrent pas== : le site
+n'envoie à cette version que les noms cités dans les livres et le glossaire (419
+sur 3 755), et leurs fiches en citent d'autres. La 1.1.0 n'est pas touchée.
 
 | forme | avec la 1.0.10 |
 |---|---|
@@ -14845,11 +14848,11 @@ lit, et aucun mot touchable n'est sans fiche.
 | un mot doré qui nomme sa fiche (`clé`, barre, `mot`) | se lit |
 | un mot grec doré, vers `lexique/grec/` | ==ne s'ouvre pas== : la 1.0.10 ne connaît pas le lexique grec. À garder hors du corpus publié tant que des lecteurs l'emploient |
 
-`shemot.json` passe de 1,5 à 20 Mo (1,5 Mo compressés). La 1.0.10 le lit d'un
-bloc, au premier nom touché.
+==Une mesure sur `dist/` ne dit pas ce qu'un lecteur reçoit== : le site choisit ce
+qu'il publie. Elle se refait sur les fichiers en ligne.
 
 | dépôt | ce que ça engage |
 |---|---|
 | `ONTBibleTranslation` | une fiche de nom neuve déclare sa nature ; `scripts/verifier-les-personnes.py` est dans la CI |
 | `ONTBibleApp` | rien |
-| `ONTBibleWebapp` | traduire la phrase neuve des mises à jour du corpus |
+| `ONTBibleWebapp` | dans le fichier de noms de la 1.0.10, rendre en texte simple un nom dont la fiche n'est pas envoyée ; traduire la phrase neuve des mises à jour du corpus |
