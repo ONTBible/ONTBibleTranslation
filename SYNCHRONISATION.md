@@ -14808,3 +14808,29 @@ Le corpus construit avant et après, par les pipelines d'`app-store` et de
 |---|---|
 | `ONTBibleTranslation` | `app-store` lit ces noms depuis le 31 décembre, et la CI du vault juge avec son pipeline. Une branche ouverte avant le déplacement y porte ses nouveaux textes, sinon le pipeline refuse de construire et nomme les fichiers |
 | `ONTBibleApp` | rien de plus : #926 et #928 lisent les deux rangements |
+
+## 31 décembre 2026 — une fiche pour chaque personne, et la nature de chaque fiche
+
+**Ce qui traverse** : 3 022 personnes ont leur fiche, et chaque fiche de nom dit
+sa nature (`Nature : personne`, `lieu`, `peuple`, `messager`, `dieu`). La carte
+`sources/personnes/he-wlc/` rattache chaque nom du texte hébreu à la bonne
+personne. Les tables `sources/fiches-grecques/` font de même pour le grec.
+
+La version 1.1.0 est en vente sur iPhone et iPad ; le Mac lit encore avec la
+1.0.10. Le corpus a donc été lu avec le vrai décodeur de la 1.0.10 : tout se
+lit, et aucun mot touchable n'est sans fiche.
+
+| forme | avec la 1.0.10 |
+|---|---|
+| natures, fiches de personnes | se lisent |
+| un mot doré qui nomme sa fiche (`clé`, barre, `mot`) | se lit |
+| un mot grec doré, vers `lexique/grec/` | ==ne s'ouvre pas== : la 1.0.10 ne connaît pas le lexique grec. À garder hors du corpus publié tant que des lecteurs l'emploient |
+
+`shemot.json` passe de 1,5 à 20 Mo (1,5 Mo compressés). La 1.0.10 le lit d'un
+bloc, au premier nom touché.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | une fiche de nom neuve déclare sa nature ; `scripts/verifier-les-personnes.py` est dans la CI |
+| `ONTBibleApp` | rien |
+| `ONTBibleWebapp` | traduire la phrase neuve des mises à jour du corpus |
