@@ -14610,6 +14610,50 @@ redevient le corps de la feuille.
 | `ONTBibleApp` | rien d'obligatoire : un pied sans notes n'affiche déjà que l'état. Le mot « version » ne devrait compter pour un pied que suivi d'un numéro |
 | `ONTBibleWebapp` | rien |
 
+## 31 décembre 2026 — le site montre l'historique des versions de l'app
+
+**Ce qui traverse** : un nouveau fichier de l'app, `app/AppStore/updates.json`
+(ONTBibleApp#1201), que la page `ontbible.com/<langue>/updates` lit
+(ONTBibleWebapp#525). Le site le prend sur la branche `webapp` de l'app, à la
+compilation. Tant qu'il n'y est pas, la page dit que l'historique arrive.
+
+- **La forme** : une liste JSON. `channel` vaut `app-store` ou `beta` ;
+  `version` ; `date` en AAAA-MM-JJ ; `platforms` vaut `ios` ou `macos` ;
+  `highlights` porte `title` et `text`, en français, sans Markdown.
+- **La date** peut manquer, pour `app-store` seulement : le site montre alors
+  la version quand Apple la donne.
+- **Un fichier présent et mal formé arrête la construction du site.**
+- **Une phrase neuve** s'affiche en français tant que le site ne l'a pas
+  traduite, dans `i18n/releases.json`.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | rien |
+| `ONTBibleApp` | tenir le fichier à chaque version, dans cette forme, et le porter jusqu'à la branche `webapp` |
+| `ONTBibleWebapp` | traduire les phrases neuves |
+
+## 31 décembre 2026 — les mises à jour du corpus ont leur fichier
+
+**Ce qui traverse** : Gloire veut que la page des mises à jour du site montre
+aussi celles du corpus public, depuis le début. Le vault tient
+`context/mises-a-jour-du-corpus.json`, et le site le lit sur `lambda-corpus`
+(ONTBibleWebapp#527).
+
+- **La forme** : une liste JSON, le jour le plus récent d'abord. `date` en
+  AAAA-MM-JJ, puis `highlights`, chacun avec `title` et `text`, en français et
+  sans Markdown.
+- **Ce qui y entre** : ce qu'un lecteur du corpus public voit. Ni outillage, ni
+  convention interne, ni rien qui ne soit pas dans ce dépôt.
+- **La date** est celle où le changement est arrivé sur la branche par défaut du
+  dépôt. Avant le 13 août 2026, le site n'existait pas : ces dates disent quand
+  le texte est entré dans le corpus, non quand on a pu le lire en ligne.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | ajouter une entrée dans la pull request qui change ce qu'un lecteur voit |
+| `ONTBibleApp` | rien |
+| `ONTBibleWebapp` | lire le fichier, et traduire les phrases neuves |
+
 ## 31 décembre 2026 — chaque pluriel a sa fiche
 
 **Ce qui traverse** : Gloire veut une fiche pour chaque pluriel hébreu, même
