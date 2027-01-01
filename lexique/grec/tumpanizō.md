@@ -10,7 +10,7 @@
 
 Un tambour, *tumpanon*, et la main qui le bat : (*tumpanizō* / τυμπανίζω) veut d'abord dire « jouer du tambour ». On le faisait dans le culte de Cybèle.
 
-La lettre aux Hébreux donne au verbe un tout autre emploi. Elle rappelle des femmes à qui leurs morts ont été rendus, puis elle passe à d'autres, qui « etumpanisthēsan, *n'ayant pas accepté la libération, afin d'obtenir une résurrection meilleure* » (*Hébreux* 11:35). On pense à ==des gens battus comme un tambour==, peut-être jusqu'à la mort. Le supplice exact n'est pas sûr : le verset ne le décrit pas.
+La lettre aux Hébreux donne au verbe un tout autre emploi. Elle rappelle des femmes à qui leurs morts ont été rendus, puis elle passe à d'autres, qui « etumpanisthēsan, *n'ayant pas accepté la libération, afin d'obtenir un relèvement meilleur* » (*Hébreux* 11:35). On pense à ==des gens battus comme un tambour==, peut-être jusqu'à la mort. Le supplice exact n'est pas sûr : le verset ne le décrit pas.
 
 ## D'où nous le savons
 

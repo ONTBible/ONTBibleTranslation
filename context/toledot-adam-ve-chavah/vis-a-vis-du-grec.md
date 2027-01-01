@@ -20,7 +20,7 @@ pas de versets : chacun de ses 43 chapitres est un seul bloc. L'app écrit
 « chapitre N du grec » au-dessus du texte, pour que le lecteur ne croie pas lire
 le grec exact de son verset.
 
-**106 versets, 48 vis-à-vis, 58 vides.**
+**106 versets, 59 vis-à-vis, 47 vides** (recompté dans la table le 1er janvier 2027).
 
 ## Les trois règles suivies
 

@@ -69,6 +69,7 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 3825 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
 | `CLAUDE.md` | 3908 | Décision de l'auteur du 31 décembre 2026, prise en relisant Tōlədōth face à |
 | `CLAUDE.md` | 4178 | On regarde le manuscrit avant de traduire. Décision de l'auteur du 1er janvier 2027 : |
+| `CLAUDE.md` | 4223 | Décision de l'auteur du 1er janvier 2027 : *« tout ce que tu remarques, tous les |
 | `PROPOSITIONS.md` | 3 | Décision de l'auteur du 21 septembre 2026. Toute PR s'inscrit ici, **par |
 | `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
 | `PROPOSITIONS.md` | 896 | Pourquoi. Décision de l'auteur du 16 décembre 2026, l'après-midi, prise |
@@ -96,7 +97,7 @@ désigné, et cet index n'en est qu'une table.*
 | `passages/2-5-ter-les-fiches-de-lexique-lexique-lemme-md-02.md` | 25 | Chaque pluriel a sa fiche — décision de l'auteur du 31 décembre 2026. Ses |
 | `passages/2-5-ter-les-fiches-de-lexique-lexique-lemme-md-07.md` | 21 | Aucun lecteur ne voit nos règles — décision de l'auteur du 23 décembre 2026 : |
 | `passages/2-5-ter-les-fiches-de-lexique-lexique-lemme-md-07.md` | 40 | La fiche dit d'où elle le sait — décision de l'auteur du 23 décembre 2026 : |
-| `passages/3-1-verbes-fondamentaux-02.md` | 9 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
+| `passages/3-1-verbes-fondamentaux-02.md` | 10 | …r verbe intraduisible de l'ONT, décision de l'auteur du 25 août 2026. L'acte de rater sa cible, … |
 | `passages/4-1-les-gloses-02.md` | 10 | Le sens du transport — décision de l'auteur du 30 août 2026. *La restitution |
 | `passages/deux-artefacts-et-il-faut-les-deux-30-septembre-2026-01.md` | 24 | Décision de l'auteur du 30 septembre 2026 : ==le durable et l'immédiat |
 | `passages/grc-manuscripts-les-manuscrits-grecs-recopies-lettre-a-lettr-01.md` | 5 | Décision de l'auteur du 1er janvier 2027. Ce dossier porte le texte de tous les papyrus |
@@ -694,4 +695,4 @@ se découvre pas le jour où l'ordre de lecture changera.
 
 ---
 
-*9713 fichiers parcourus · 4575 fiches dans `lexique/`.*
+*9714 fichiers parcourus · 4575 fiches dans `lexique/`.*

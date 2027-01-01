@@ -11,7 +11,7 @@
 
 Ce qui est (*sumfutos* / σύμφυτος) a poussé avec. Les Grecs le disent surtout de ce que l'on a de naissance : une qualité, un défaut, une maladie. L'adjectif vient du verbe qui dit « croître ensemble », celui de la plaie qui se referme et de l'os qui se ressoude.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] vient de parler d'une **təvīlāh** et d'un ensevelissement avec l'Oint. Il continue : « *Car si nous sommes devenus* sumfutoi *à la ressemblance de sa mort, eh bien, nous le serons aussi de la résurrection* » (*Romains* 6:5).
+[[Shaʾul-de-Tarsos|Shāʾūl]] vient de parler d'une **təvīlāh** et d'un ensevelissement avec l'Oint. Il continue : « *Car si nous sommes devenus* sumfutoi *à la ressemblance de sa mort, eh bien, nous le serons aussi du relèvement* » (*Romains* 6:5).
 
 La phrase est ramassée. On peut aussi comprendre : unis à lui par une mort semblable à la sienne. « Unis » est juste, mais le grec y ajoute l'idée d'==une même croissance==.
 

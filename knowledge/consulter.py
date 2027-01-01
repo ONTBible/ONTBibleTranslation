@@ -18,7 +18,11 @@ spec = importlib.util.spec_from_file_location("ont_kb_documents", RACINE / "kb-p
 documents = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(documents)
 
-DOMAINES = {"grammaire", "concepts", "histoire", "sources", "interpretations", "decisions", "methodes", "monde_du_lecteur"}
+DOMAINES = {"grammaire", "concepts", "histoire", "sources", "interpretations", "decisions", "methodes", "monde_du_lecteur", "observations"}
+# Ce que l'assistant a remarqué en travaillant. Le second fichier n'existe que dans le dépôt privé.
+OBSERVATIONS = ("knowledge/observations.json", "knowledge/observations-privees.json")
+GENRES = {"manuscrit", "texte", "langue", "traduction", "histoire", "methode", "erreur", "question"}
+OBSERVATIONS_PAR_DOSSIER = 3
 # Ces notices disent ce qu'un lecteur d'aujourd'hui apporte avec lui, pas ce que dit le texte.
 # Elles ne paraissent que si la tâche nomme un lecteur, une langue ou un pays : sinon elles
 # prendraient la place des notices sur l'hébreu dans un dossier de traduction.
@@ -75,8 +79,30 @@ def empreinte_section(ex):
     return hashlib.sha256(ex["texte"].encode("utf-8")).hexdigest()[:16]
 
 
-def charger(vault):
+def charger_contenus(vault):
     return json.loads(chemin_sur(vault, "knowledge/contenus.json").read_text(encoding="utf-8"))
+
+
+def charger(vault):
+    data = charger_contenus(vault)
+    for fichier in OBSERVATIONS:
+        if (vault / fichier).is_file():
+            for o in json.loads(chemin_sur(vault, fichier).read_text(encoding="utf-8"))["observations"]:
+                data["notices"].append({"domaine": "observations", "statut": "observation", "sources": [], "relations": [],
+                                        **o, "fichier_notice": fichier})
+    return data
+
+
+def erreurs_d_observation(o):
+    erreurs = [f"{cle} manquant" for cle in ("texte", "appuis", "verifie") if not o.get(cle)]
+    if o.get("genre") not in GENRES:
+        erreurs.append("genre inconnu")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", o.get("date") or ""):
+        erreurs.append("date absente ou mal écrite")
+    prefixe = "OBP-" if o["fichier_notice"] == OBSERVATIONS[1] else "OBS-"
+    if not re.fullmatch(prefixe + r"\d{4,}", o.get("id", "")):
+        erreurs.append("identifiant attendu en " + prefixe)
+    return erreurs
 
 
 def verifier(vault):
@@ -88,6 +114,11 @@ def verifier(vault):
         erreurs.append("Identifiants de notices en double.")
     for n in data.get("notices", []):
         ident = n.get("id", "sans id")
+        if n.get("statut") == "observation":
+            if not n.get("titre") or not isinstance(n.get("aliases"), list):
+                erreurs.append(f"Métadonnées invalides : {ident}")
+            erreurs += [f"{ident} : {e}" for e in erreurs_d_observation(n)]
+            continue
         if not re.fullmatch(r"KB-\d{4,}", ident):
             erreurs.append(f"Identifiant invalide : {ident}")
         if n.get("domaine") not in DOMAINES or not n.get("titre") or not isinstance(n.get("aliases"), list):
@@ -141,8 +172,9 @@ def notion(vault, ident, data=None):
     preuves = []
     for s in n["sources"]:
         preuves.append(data["sources"][s["source"]] if "source" in s else section_source(vault, s["fichier"], s["ancre"]))
-    return {**n, "sources": preuves, "fichier_notice": "knowledge/contenus.json",
-            "sha256_notices": hashlib.sha256(chemin_sur(vault, "knowledge/contenus.json").read_bytes()).hexdigest()}
+    fichier = n.get("fichier_notice", "knowledge/contenus.json")
+    return {**n, "sources": preuves, "fichier_notice": fichier,
+            "sha256_notices": hashlib.sha256(chemin_sur(vault, fichier).read_bytes()).hexdigest()}
 
 
 def mots_tache(texte):
@@ -166,8 +198,19 @@ def notices_pertinentes(vault, texte, limite=8, data=None):
                        (i, documents.normaliser(n["titre"]), documents.normaliser(" ".join(n["aliases"])),
                         documents.normaliser(n["texte"] or " ".join(s.get("ancre", "") for s in n["sources"]))))
         q = " OR ".join('"' + t + '"' for t in mots)
-        rangs = db.execute("SELECT rowid FROM notices WHERE notices MATCH ? ORDER BY bm25(notices,5,4,1),rowid LIMIT ?", (q, limite))
-        return [data["notices"][i - 1] for (i,) in rangs]
+        rangs = db.execute("SELECT rowid FROM notices WHERE notices MATCH ? ORDER BY bm25(notices,5,4,1),rowid", (q,))
+        # Une remarque de travail ne prend pas la place des notices documentées.
+        retenues, observations = [], 0
+        for (i,) in rangs:
+            n = data["notices"][i - 1]
+            if n["statut"] == "observation":
+                if observations == OBSERVATIONS_PAR_DOSSIER:
+                    continue
+                observations += 1
+            retenues.append(n)
+            if len(retenues) == limite:
+                break
+        return retenues
 
 
 def _borner(preuve, limite):
@@ -308,6 +351,9 @@ def en_markdown(d):
         lignes += ["", f"## {n['id']} — {n['titre']} ({n['statut']})"]
         if n["texte"]:
             lignes += ["", n["texte"]]
+        if n["statut"] == "observation":
+            lignes += [f"Remarqué par l'assistant le {n['date']} ({n['genre']}). Appuis : " + " ; ".join(n["appuis"]),
+                       "Vérifié : " + n["verifie"]]
         for s in n["sources"]:
             if "url" in s:
                 lignes += [f"Source : {s['titre']} — {s['url']}",
@@ -495,7 +541,7 @@ def graphe(vault, ident=None, inclure_lexique=False, inclure_corpus=False):
     for n in notices:
         noeud(n["id"], "Notice", titre=n["titre"], statut=n["statut"])
         domaine = noeud("domaine:" + n["domaine"], "Domaine", titre=n["domaine"])
-        relations.append({"sujet": n["id"], "predicat": "classe_dans", "objet": domaine, "source": "knowledge/contenus.json"})
+        relations.append({"sujet": n["id"], "predicat": "classe_dans", "objet": domaine, "source": n.get("fichier_notice", "knowledge/contenus.json")})
         for i, s in enumerate(n["sources"]):
             objet = data["sources"][s["source"]]["url"] if "source" in s else s["fichier"] + "#" + s["ancre"]
             noeud(objet, "SourceWeb" if "source" in s else "SectionDocumentaire")

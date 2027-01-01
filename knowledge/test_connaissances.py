@@ -77,6 +77,35 @@ class BaseDeConnaissances(unittest.TestCase):
         self.assertNotEqual(apres["sha256"], avant["sha256"])
         self.assertIn("est corrigée", apres["texte"])
 
+    def observation(self, rang, **champs):
+        return {"id": f"OBS-{rang:04}", "genre": "manuscrit", "titre": f"Encre déteinte {rang}", "aliases": ["encre"],
+                "texte": "L'encre a déteint sur la page d'en face.", "appuis": ["Robinson 1895, p. 50"],
+                "verifie": "page ouverte", "date": "2027-01-01", **champs}
+
+    def test_une_observation_se_consulte_avec_sa_date_et_ses_appuis(self):
+        self.ecrire("knowledge/observations.json", json.dumps({"observations": [self.observation(1)]}))
+        self.assertTrue(kb.verifier(self.vault)["valide"])
+        rendu = kb.en_markdown(kb.dossier(self.vault, "encre déteinte"))
+        self.assertIn("2027-01-01", rendu)
+        self.assertIn("Robinson 1895, p. 50", rendu)
+
+    def test_une_observation_sans_appui_ou_mal_numerotee_est_refusee(self):
+        for champs in ({"appuis": []}, {"verifie": ""}, {"date": "hier"}, {"genre": "autre"}, {"id": "OBP-0001"}):
+            self.ecrire("knowledge/observations.json", json.dumps({"observations": [self.observation(1, **champs)]}))
+            self.assertFalse(kb.verifier(self.vault)["valide"], champs)
+
+    def test_les_observations_ne_prennent_pas_la_place_des_notices(self):
+        self.ecrire("knowledge/observations.json", json.dumps({"observations": [
+            self.observation(i, titre="Prudence qahal", aliases=["qahal"]) for i in range(1, 12)]}))
+        statuts = [n["statut"] for n in kb.notices_pertinentes(self.vault, "prudence qahal")]
+        self.assertEqual(statuts.count("observation"), kb.OBSERVATIONS_PAR_DOSSIER)
+        self.assertIn("renvoi_au_document", statuts)
+
+    def test_empreinter_n_ecrit_pas_les_observations_dans_les_contenus(self):
+        self.ecrire("knowledge/observations.json", json.dumps({"observations": [self.observation(1)]}))
+        kb.empreinter(self.vault)
+        self.assertNotIn("OBS-0001", (self.vault / "knowledge/contenus.json").read_text(encoding="utf-8"))
+
     def test_verification_rougit_sur_source_perimee(self):
         self.assertTrue(kb.verifier(self.vault)["valide"])
         self.data["notices"][0]["sources"][0]["ancre"] = "Disparue"

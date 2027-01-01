@@ -12,7 +12,7 @@
 
 Prendre la même forme qu'un autre : voilà (*summorfizomai* / συμμορφίζομαι). On y entend *morfē*, « la forme ». Le verbe est au passif : on reçoit cette forme, on ne se la donne pas.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] dit ce qu'il cherche. Il veut connaître l'Oint, la puissance de sa résurrection et la communion de ses souffrances, « summorfizomenos *à sa mort* » (*Philippiens* 3:10). Le temps du verbe montre une action ==en cours== : il est en train de prendre cette forme.
+[[Shaʾul-de-Tarsos|Shāʾūl]] dit ce qu'il cherche. Il veut connaître l'Oint, la puissance de son relèvement et la communion de ses souffrances, « summorfizomenos *à sa mort* » (*Philippiens* 3:10). Le temps du verbe montre une action ==en cours== : il est en train de prendre cette forme.
 
 Un peu plus loin, l'adjectif de la même famille parlera du corps, rendu semblable à un corps de **kāvōd** (*Philippiens* 3:21).
 

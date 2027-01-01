@@ -58,7 +58,7 @@ la commande d’occurrences grecques mesure Robinson-Pierpont et le dit.
 
 ## Ce qui constitue une connaissance
 
-`contenus.json` est l’emplacement de référence des nouvelles notices. Deux
+`contenus.json` est l’emplacement de référence des nouvelles notices documentées. Deux
 formes sont possibles :
 
 - Une **synthèse documentaire** apporte un repère nouveau, écrit pour le
@@ -85,6 +85,33 @@ Le statut `renvoi_au_document` ne signifie pas « vrai » ou « définitivement
 décidé ». Une section peut porter une lecture ONT, une réserve, une décision
 ancienne ou une contradiction. Le LLM doit lire son attribution et son
 contexte. La KB ne transforme pas une hypothèse en fait attesté.
+
+### Une observation
+
+`observations.json` garde ce que l’assistant a remarqué en travaillant : un fait
+de manuscrit, un mot qui surprend, une erreur et sa leçon, une question ouverte.
+Une observation n’a pas le poids d’une notice documentée. Elle dit sa date, ses
+appuis et ce qui a été vérifié ; un dossier en montre trois au plus, avec le
+statut `observation`.
+
+```json
+{"id": "OBS-0410", "genre": "manuscrit", "titre": "…", "aliases": ["…"],
+ "texte": "…", "appuis": ["Hébreux 1:3", "sources/…"],
+ "verifie": "ce qui a été ouvert, et ce qui ne l’a pas été", "date": "2027-01-01"}
+```
+
+- **Les genres** : manuscrit, texte, langue, traduction, histoire, methode,
+  erreur, question.
+- **Le texte** tient en cinq ou six phrases simples. Il sépare le fait de la
+  lecture qu’on en tire.
+- **Le numéro** suit le dernier du fichier et ne se réemploie pas.
+- **Avant d’écrire**, chercher si la remarque existe : `chercher` ou `dossier`.
+  Une observation démentie se corrige ; elle ne s’efface pas en silence.
+- **Le privé** — l’atelier, la personne de l’auteur — va dans
+  `observations-privees.json`, en `OBP-…`, qui n’existe que dans le dépôt privé.
+
+Une observation vérifiée dans une source ouverte peut devenir une notice
+documentée ; elle garde alors son numéro et nomme la notice.
 
 ## Ce que le graphe représente
 
