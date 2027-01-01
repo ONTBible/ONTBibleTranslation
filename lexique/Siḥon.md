@@ -19,7 +19,7 @@ Il ne l'a pas reçue de ses pères. Il a fait la guerre à un **mèlèkh** de [[
 
 ## « Laisse-moi passer »
 
-Après des années au désert, [[Yisraʾel|Yisřāʾél]] arrive à sa frontière. [[Mosheh|Moshèh]] lui envoie des messagers avec « *des paroles de **shālōm*** », des paroles de paix (*Deutéronome* 2:26).
+Après des années au désert, [[Yisraʾel|YisřāʾÉl]] arrive à sa frontière. [[Mosheh|Moshèh]] lui envoie des messagers avec « *des paroles de **shālōm*** », des paroles de paix (*Deutéronome* 2:26).
 
 La demande est modeste. Le peuple restera sur la grande route. Il n'entrera ni dans les champs ni dans les vignes. Il paiera ce qu'il mange, et même l'eau qu'il boit (*Deutéronome* 2:27-28).
 

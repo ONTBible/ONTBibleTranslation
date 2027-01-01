@@ -10,7 +10,7 @@
 
 On déplie une voile, on étale un filet, on ouvre les doigts : c'est (*haploō* / ἁπλόω). Le verbe vient de *haplous*, « simple ». Une étoffe pliée est double ; dépliée, elle redevient simple. Un empereur philosophe l'emploie même pour l'homme : sois simple.
 
-[[ʾadam|ʾĀdām]], mort, est resté couché trois heures. Alors, « *ayant* étendu *ses mains, le Maître de toutes choses, assis sur son trône* **qādōsh**, *releva* [[ʾadam|ʾĀdām]] » (*Apocalypse de Moïse*, chapitre 37). Il le remet ensuite à [[Mikhaʾel|Mīkhāʾél]].
+[[ʾadam|ʾĀdām]], mort, est resté couché trois heures. Alors, « *ayant* étendu *ses mains, le Maître de toutes choses, assis sur son trône* **qādōsh**, *releva* [[ʾadam|ʾĀdām]] » (*Apocalypse de Moïse*, chapitre 37). Il le remet ensuite à [[Mikhaʾel|MīkhāʾÉl]].
 
 ## D'où nous le savons
 

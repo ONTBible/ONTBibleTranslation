@@ -14,7 +14,7 @@
 
 ## Un trône pris pendant un siège
 
-Baʿshāʾ est fils d'[[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]], de la tribu de [[Yissakhar|Yissākhāř]]. L'armée de [[Yisraʾel|Yisřāʾél]] encercle [[Gibbeton|Gibbəthōn]], une ville des [[Pelishtim|Pəlishtīm]]. Le **mèlèkh** de [[Yisraʾel|Yisřāʾél]], [[Nadav-fils-de-Yarovʿam|Nādāv]], est avec elle. Baʿshāʾ complote, le tue sur place et règne à sa place (*1 Rois* 15:27-28).
+Baʿshāʾ est fils d'[[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh]], de la tribu de [[Yissakhar|Yissākhāř]]. L'armée de [[Yisraʾel|YisřāʾÉl]] encercle [[Gibbeton|Gibbəthōn]], une ville des [[Pelishtim|Pəlishtīm]]. Le **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], [[Nadav-fils-de-Yarovʿam|Nādāv]], est avec elle. Baʿshāʾ complote, le tue sur place et règne à sa place (*1 Rois* 15:27-28).
 
 Puis il fait mourir toute la famille de [[Yarovʿam|Yāřovʿām]], le père de [[Nadav-fils-de-Yarovʿam|Nādāv]]. Un **nāvīʾ** avait annoncé la fin de cette maison. Baʿshāʾ s'installe à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] et règne vingt-quatre ans.
 
@@ -44,7 +44,7 @@ Il reste aussi un trou dans la terre. Par peur de lui, [[ʾAsaʾ|ʾĀsāʾ]] ava
 
 ## Voir aussi
 
-Sa maison : [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]] son père.
+Sa maison : [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh]] son père.
 
 Son fils : [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]].
 

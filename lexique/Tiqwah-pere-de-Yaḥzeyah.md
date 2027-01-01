@@ -1,4 +1,4 @@
-# Tiqwāh, père de Yaḥzəyāh
+# Tiqwāh, père de YaḥzəYāh
 
 ## Prononciation
 
@@ -14,13 +14,13 @@
 
 ## Le mot de l'heure
 
-Quelques versets plus haut, un homme dit à [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] qu'il reste un espoir pour [[Yisraʾel|Yisřāʾél]]. Il emploie un mot très proche, *miqwèh*, tiré du même verbe : attendre (*Esdras* 10:2).
+Quelques versets plus haut, un homme dit à [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] qu'il reste un espoir pour [[Yisraʾel|YisřāʾÉl]]. Il emploie un mot très proche, *miqwèh*, tiré du même verbe : attendre (*Esdras* 10:2).
 
-Tiqwāh, lui, est un simple nom de père. Son fils [[Yaḥzeyah|Yaḥzəyāh]] prend position dans l'affaire des mariages avec des étrangères (*Esdras* 10:15). Avant l'exil, un autre [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]] était le beau-père de [[Ḥuldah|Ḥuldāh]], qui parlait au nom de Dieu à [[Yerushalayim|Yəřūshālayim]].
+Tiqwāh, lui, est un simple nom de père. Son fils [[Yaḥzeyah|YaḥzəYāh]] prend position dans l'affaire des mariages avec des étrangères (*Esdras* 10:15). Avant l'exil, un autre [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]] était le beau-père de [[Ḥuldah|Ḥuldāh]], qui parlait au nom de Dieu à [[Yerushalayim|Yəřūshālayim]].
 
 ## Voir aussi
 
-Son fils : [[Yaḥzeyah|Yaḥzəyāh]].
+Son fils : [[Yaḥzeyah|YaḥzəYāh]].
 
 ## Le même nom
 

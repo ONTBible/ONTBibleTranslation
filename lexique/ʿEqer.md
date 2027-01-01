@@ -14,7 +14,7 @@
 
 ## Le troisième fils de Řām
 
-ʿÉqèř est cité une seule fois, après ses frères [[Maʿats]] et [[Yamin-fils-de-Ram|Yāmīn]]. Leur père [[Ram-fils-de-Yeraḥmeʾel|Řām]] est le premier-né de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Chroniques* 2:27).
+ʿÉqèř est cité une seule fois, après ses frères [[Maʿats]] et [[Yamin-fils-de-Ram|Yāmīn]]. Leur père [[Ram-fils-de-Yeraḥmeʾel|Řām]] est le premier-né de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] (*1 Chroniques* 2:27).
 
 Avec ces trois noms, la branche de [[Ram-fils-de-Yeraḥmeʾel|Řām]] est déjà finie. Le verset suivant passe à une autre famille. Le nom d'ʿÉqèř veut-il dire que des étrangers étaient entrés dans la famille ? On peut se le demander. Le texte n'en dit rien.
 

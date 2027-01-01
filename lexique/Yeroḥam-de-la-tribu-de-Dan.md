@@ -15,11 +15,11 @@
 
 ## Père du chef de Dān
 
-Le fils de Yəřoḥām, [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]], dirige la tribu de [[Dan|Dān]] au temps de [[Dawid|Dāwid]] (*1 Chroniques* 27:22). Sept hommes de la Bible s'appellent Yəřoḥām. Le plus connu est [[Yeroḥam-fils-d-ʾElihuʾ|le grand-père]] de [[Shemuʾel|Shəmūʾél]], celui qui a versé l'huile sur la tête de [[Dawid|Dāwid]] (*1 Samuel* 1:1). Celui-ci vit une ou deux générations plus tard, dans une autre tribu.
+Le fils de Yəřoḥām, [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl]], dirige la tribu de [[Dan|Dān]] au temps de [[Dawid|Dāwid]] (*1 Chroniques* 27:22). Sept hommes de la Bible s'appellent Yəřoḥām. Le plus connu est [[Yeroḥam-fils-d-ʾElihuʾ|le grand-père]] de [[Shemuʾel|ShəmūʾÉl]], celui qui a versé l'huile sur la tête de [[Dawid|Dāwid]] (*1 Samuel* 1:1). Celui-ci vit une ou deux générations plus tard, dans une autre tribu.
 
 ## Voir aussi
 
-Son fils : [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]].
+Son fils : [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl]].
 
 ## Le même nom
 
@@ -27,10 +27,10 @@ Six autres personnes le portent.
 
 - [[Yeroḥam-de-Gedor|Yəřoḥām de Gədōř]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, fils d'ʾĔlīhūʾ]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, fils de Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, fils de PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, père de Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, père de Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, père de ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, père de YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 

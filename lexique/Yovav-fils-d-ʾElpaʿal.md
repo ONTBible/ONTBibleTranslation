@@ -18,7 +18,7 @@
 
 Sa maison : [[ʾElpaʿal|ʾÈlpaʿal]] son père.
 
-Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]] et [[Yizliʾah|Yizlīʾāh]].
+Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]] et [[Yizliʾah|Yizlīʾāh]].
 
 ## Le même nom
 

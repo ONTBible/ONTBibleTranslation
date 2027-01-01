@@ -1,4 +1,4 @@
-# Yəḥīʾél, père de ʿOvadyāh
+# YəḥīʾÉl, père de ʿOvadYāh
 
 ## Prononciation
 
@@ -10,32 +10,32 @@
 
 ## Le **Shém**
 
-(*Yəḥīʾél* / יְחִיאֵל) veut dire « que **ʾÉl** vive ». **ʾÉl** est un nom de Dieu.
+(*YəḥīʾÉl* / יְחִיאֵל) veut dire « que **ʾÉl** vive ». **ʾÉl** est un nom de Dieu.
 
 ## Le père d'un chef
 
-Yəḥīʾél est de la famille de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]. Son fils [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] en conduit deux cent dix-huit hommes quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quitte [[Bavel|Bāvèl]] pour [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:9).
+YəḥīʾÉl est de la famille de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]. Son fils [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh]] en conduit deux cent dix-huit hommes quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quitte [[Bavel|Bāvèl]] pour [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:9).
 
 Le nom revient trois fois au chapitre 10 du même livre : pour le [[Yeḥiʾel-pere-de-Shekhanyah|père]] d'un homme qui parle devant la foule, et pour deux hommes mariés à des étrangères. Aucun n'est de la famille de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]].
 
 ## Voir aussi
 
-Son fils : [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]].
+Son fils : [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh]].
 
 ## Le même nom
 
 Dix autres personnes le portent.
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél, chef du Temple sous Yoʾshiyyāhū]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél, descendant de Hémān]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél, fils de Yəhōshāfāt]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél, fils de Ḥakhmōnī]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél, joueur de harpe sous Dāwid]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél, kohén de la famille de Ḥāřim]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél, le gardien du trésor]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél, mari d'une étrangère chez ʿÉlām]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél, père de Shəkhanyāh]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél, surveillant sous Ḥizqiyyāhū]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl, chef du Temple sous YoʾshiYYāhū]]
+- [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl, descendant de Hémān]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl, fils de Yəhōshāfāt]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl, fils de Ḥakhmōnī]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl, joueur de harpe sous Dāwid]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl, kohén de la famille de Ḥāřim]]
+- [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl, le gardien du trésor]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl, mari d'une étrangère chez ʿÉlām]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl, père de ShəkhanYāh]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 

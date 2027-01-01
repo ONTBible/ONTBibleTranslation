@@ -12,7 +12,7 @@ Dans la maison du chef de synagogue, il y a du tumulte, des gens « klaiontas *
 
 La Septante, la traduction grecque de la Bible hébraïque, en fait le mot d'un seul verbe hébreu, ou presque : (*bākhāh* / בָּכָה | *klaiō* / κλαίω), 70 fois sur 82 emplois comparés.
 
-*Matthieu* cite [[Yirmeyahu|Yiřməyāhū]], qui emploie ce verbe : « [[Raḥel|Řāḥél]] klaiousa *ses enfants, et elle ne voulait pas être consolée, parce qu'ils ne sont plus* » (*Matthieu* 2:18). En grec, on peut « pleurer quelqu'un » sans préposition, comme en français.
+*Matthieu* cite [[Yirmeyahu|YiřməYāhū]], qui emploie ce verbe : « [[Raḥel|Řāḥél]] klaiousa *ses enfants, et elle ne voulait pas être consolée, parce qu'ils ne sont plus* » (*Matthieu* 2:18). En grec, on peut « pleurer quelqu'un » sans préposition, comme en français.
 
 ### Pour qui l'on pleure
 

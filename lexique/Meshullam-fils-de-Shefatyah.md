@@ -1,4 +1,4 @@
-# Məshullām, fils de Shəfatyāh
+# Məshullām, fils de ShəfatYāh
 
 ## Prononciation
 
@@ -16,13 +16,13 @@
 
 ## Une famille qui compte ses ancêtres
 
-Ce Məshullām habite [[Yerushalayim|Yəřūshālayim]]. C'est un des chefs de famille de [[Binyamin|Binyāmin]], et de tout le verset, c'est lui qui a la plus longue suite d'ancêtres : [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], [[Yivniyyah|Yivniyyāh]] (*1 Chroniques* 9:8).
+Ce Məshullām habite [[Yerushalayim|Yəřūshālayim]]. C'est un des chefs de famille de [[Binyamin|Binyāmin]], et de tout le verset, c'est lui qui a la plus longue suite d'ancêtres : [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh]], [[Reʿuʾel-fils-de-Yivniyyah|ŘəʿūʾÉl]], [[Yivniyyah|YivniYYāh]] (*1 Chroniques* 9:8).
 
 Le verset d'avant nommait [[Meshullam-fils-de-Hodawyah|un autre Məshullām]], le père de [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]. Deux familles voisines, dans la même tribu, avaient donc chacune le leur.
 
 ## Voir aussi
 
-Sa maison : [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]] son père.
+Sa maison : [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh]] son père.
 
 ## Le même nom
 
@@ -31,14 +31,14 @@ Sa maison : [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]] son père.
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām de la famille d'ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām de la famille de Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām de la famille de Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, debout à gauche de ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, envoyé vers ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, fils d'ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, fils d'ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, fils de Məshillémīth]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, fils de Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, fils de Zəřubbāvèl]]

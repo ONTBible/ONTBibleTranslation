@@ -13,13 +13,13 @@
 
 ## Ce que le corpus en fait
 
-Il a une vigne à [[Yizreʿeʾl|Yizřəʿèʾl]], ==à côté du palais du roi==. C'est tout ce qu'on sait de lui avant qu'il parle. [[ʾAḥʾāv]] la veut. Il offre une meilleure vigne, ou de l'argent, au prix qu'elle vaut. Il veut en faire ==un jardin de légumes==, *gan yāřāq* (גַּן יָרָק), parce qu'elle touche sa maison.
+Il a une vigne à [[Yizreʿeʾl|YizřəʿÈʾl]], ==à côté du palais du roi==. C'est tout ce qu'on sait de lui avant qu'il parle. [[ʾAḥʾāv]] la veut. Il offre une meilleure vigne, ou de l'argent, au prix qu'elle vaut. Il veut en faire ==un jardin de légumes==, *gan yāřāq* (גַּן יָרָק), parce qu'elle touche sa maison.
 
 L'expression n'a qu'un autre emploi dans tout le texte hébreu : *Deutéronome* 11:10, où elle décrit [[Mitsřayim]], ==le pays qu'on arrose du pied comme un jardin de légumes==, par opposition à la terre qui boit la pluie des **shāmayim**. Le texte ne relie pas les deux passages. Mais dans la bouche du roi, l'héritage deviendrait un jardin de légumes : le mot même que la *Tōřāh* réserve au pays d'où l'on est sorti.
 
 Nāvōth répond par un serment : « Que **YHWH** me garde ==de te donner l'héritage de mes pères== ! »
 
-Ce n'est pas de l'entêtement. La *Tōřāh* dit la même chose que lui. La terre n'est pas à vendre pour toujours, dit **YHWH**, ==car la terre est à moi== (*Lévitique* 25:23). Et chaque fils de [[Yisraʾel|Yisřāʾél]] ==reste attaché== à l'héritage de la tribu de ses pères — le verbe est **dāvaq**, l'adhérence qu'on ne défait pas (*Nombres* 36:7). Une vigne de famille n'est pas un bien qu'on échange : c'est ==la part qu'une maison a reçue==.
+Ce n'est pas de l'entêtement. La *Tōřāh* dit la même chose que lui. La terre n'est pas à vendre pour toujours, dit **YHWH**, ==car la terre est à moi== (*Lévitique* 25:23). Et chaque fils de [[Yisraʾel|YisřāʾÉl]] ==reste attaché== à l'héritage de la tribu de ses pères — le verbe est **dāvaq**, l'adhérence qu'on ne défait pas (*Nombres* 36:7). Une vigne de famille n'est pas un bien qu'on échange : c'est ==la part qu'une maison a reçue==.
 
 Alors [[ʾĪzèvèl]] écrit des lettres au nom du roi. On proclame un jeûne, on fait asseoir Nāvōth ==à la tête du peuple==, et deux hommes de rien témoignent contre lui. On l'emmène hors de la ville, et on le lapide. Trois versets plus tard, le roi descend à la vigne ==pour en prendre possession== (*1 Rois* 21:13-16).
 
@@ -29,12 +29,12 @@ Le champ garde pourtant son nom. Il s'appelle encore ==la part de Nāvōth== qua
 
 ## Voir aussi
 
-Ceux qui prennent sa vigne : [[ʾAḥʾāv]] et [[ʾĪzèvèl]]. Celui qui la réclame : [[ʾÉliyyāhū]], qui attend le roi dans la vigne même. Celui par qui le sang est rendu : [[Yéhūʾ]].
+Ceux qui prennent sa vigne : [[ʾAḥʾāv]] et [[ʾĪzèvèl]]. Celui qui la réclame : [[ʾÉliYYāhū]], qui attend le roi dans la vigne même. Celui par qui le sang est rendu : [[Yéhūʾ]].
 
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : *1 Rois* 21 et *2 Rois* 9:21-26. *Gan yāřāq* n'y paraît que deux fois, en *1 Rois* 21:2 et *Deutéronome* 11:10. *Lévitique* 25:23 et *Nombres* 36:7 pour le droit de la terre.
-- Francis Brown et autres, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, au mot נָבוֹת : le nom y est donné sans explication, « un homme de Yizřəʿèʾl ».
+- Francis Brown et autres, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, au mot נָבוֹת : le nom y est donné sans explication, « un homme de YizřəʿÈʾl ».
 
 ## Source
 

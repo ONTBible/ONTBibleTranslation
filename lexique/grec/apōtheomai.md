@@ -18,7 +18,7 @@ Des hommes se battent, et [[Mosheh|Moshèh]] veut les réconcilier : ils sont fr
 
 Dans la Septante, il rend d'abord (*māʾas* / מָאַס | *apōtheomai* / ἀπωθέομαι), rejeter, 18 fois sur 53, puis un autre verbe de rejet, 11 fois.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] demande : « **ʾĔlohīm** *a-t-il repoussé son peuple ? Certes non !* » (*Romains* 11:1). Sa réponse, au verset suivant, reprend presque une phrase de [[Shemuʾel|Shəmūʾél]] : **YHWH** ne délaissera pas son peuple (*1 Samuel* 12:22).
+[[Shaʾul-de-Tarsos|Shāʾūl]] demande : « **ʾĔlohīm** *a-t-il repoussé son peuple ? Certes non !* » (*Romains* 11:1). Sa réponse, au verset suivant, reprend presque une phrase de [[Shemuʾel|ShəmūʾÉl]] : **YHWH** ne délaissera pas son peuple (*1 Samuel* 12:22).
 
 ## D'où nous le savons
 

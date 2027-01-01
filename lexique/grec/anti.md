@@ -28,7 +28,7 @@ Sur la montagne, [[ʾAvraham|ʾAvřāhām]] lève les yeux, voit un bélier pris
 
 ### La formule des rois
 
-Les listes royales disent la succession en deux mots : *wa-yimlokh taḥtāw*, « il régna sous lui », c'est-à-dire à sa place (*Genèse* 36:33 ; *1 Rois* 11:43). La Septante l'a traduite par *anti* : *ebasileusen ant' autou*. La *bəsōřāh* de *Mattithyāhū* reprend la formule quand un fils règne en [[Yehudah|Yəhūdāh]] *anti tou patros autou*, « à la place de son père », *Matthieu* 2:22. Le grec des *Bəsōřōth* parle ici le grec des listes hébraïques.
+Les listes royales disent la succession en deux mots : *wa-yimlokh taḥtāw*, « il régna sous lui », c'est-à-dire à sa place (*Genèse* 36:33 ; *1 Rois* 11:43). La Septante l'a traduite par *anti* : *ebasileusen ant' autou*. La *bəsōřāh* de *MattithYāhū* reprend la formule quand un fils règne en [[Yehudah|Yəhūdāh]] *anti tou patros autou*, « à la place de son père », *Matthieu* 2:22. Le grec des *Bəsōřōth* parle ici le grec des listes hébraïques.
 
 ### Parce que : en échange de quoi
 

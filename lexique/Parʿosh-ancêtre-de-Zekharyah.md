@@ -1,4 +1,4 @@
-# Pařʿosh, ancêtre de Zəkhařyāh
+# Pařʿosh, ancêtre de ZəkhařYāh
 
 ## Prononciation
 
@@ -14,7 +14,7 @@
 
 ## Une famille qui rentre en deux fois
 
-Un groupe de cent cinquante hommes part de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Leur chef est [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]], « *des fils de Pařʿosh* » (*Esdras* 8:3). Pařʿosh est donc l'ancêtre dont la famille garde le nom.
+Un groupe de cent cinquante hommes part de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Leur chef est [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh]], « *des fils de Pařʿosh* » (*Esdras* 8:3). Pařʿosh est donc l'ancêtre dont la famille garde le nom.
 
 Une famille [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] était déjà rentrée la première fois, avec [[Zerubbavel|Zəřubbāvèl]] : 2 172 hommes, en tête de la liste du peuple (*Esdras* 2:3). Il s'agit très probablement de la même. Une partie était partie, une autre était restée à [[Bavel|Bāvèl]].
 
@@ -23,8 +23,8 @@ Une famille [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] éta
 Trois autres personnes le portent.
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh, ancêtre d'une famille du premier retour]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, chef du peuple sous Nəḥèmyāh]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh, père de Pədāyāh]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, chef du peuple sous NəḥèmYāh]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh, père de PədāYāh]]
 
 ## D'où nous le savons
 

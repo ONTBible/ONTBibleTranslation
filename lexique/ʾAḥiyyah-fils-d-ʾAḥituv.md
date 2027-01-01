@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, fils d'ʾĂḥitūv
+# ʾĂḥiYYāh, fils d'ʾĂḥitūv
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה). Le nom veut dire « Yāh est mon frère ». Yāh est une forme courte de **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה). Le nom veut dire « Yāh est mon frère ». Yāh est une forme courte de **YHWH**.
 
 ## Le kohén au camp
 
-La guerre est là, et [[Shaʾul-fils-de-Qish|Shāʾūl]] attend sous un arbre avec six cents hommes. ʾĂḥiyyāh est près de lui. Il porte l'*ʾéfōd*, l'habit avec lequel on interroge **YHWH** (*1 Samuel* 14:3).
+La guerre est là, et [[Shaʾul-fils-de-Qish|Shāʾūl]] attend sous un arbre avec six cents hommes. ʾĂḥiYYāh est près de lui. Il porte l'*ʾéfōd*, l'habit avec lequel on interroge **YHWH** (*1 Samuel* 14:3).
 
 Il vient d'une famille blessée. Son arrière-grand-père est [[ʿEli-kohen-à-Shiloh|ʿÉlī]], le vieux **kohén** de [[Shiloh]]. Son grand-père [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] est mort le jour où l'on a perdu le coffre de **YHWH**.
 
@@ -35,14 +35,14 @@ Sa maison : [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]] son père.
 
 Huit autres personnes le portent.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh de Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, chef du peuple sous Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, fils d'ʾÉhūd]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, fils de Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, gardien des trésors]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, le Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, père de Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, scribe de Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh de Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, chef du peuple sous NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, fils d'ʾÉhūd]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, fils de YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, gardien des trésors]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, le Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, père de Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, scribe de Shəlomoh]]
 
 ## D'où nous le savons
 

@@ -1,4 +1,4 @@
-# ʾĂřām, fils de Qəmūʾél
+# ʾĂřām, fils de QəmūʾÉl
 
 ## Prononciation
 
@@ -14,13 +14,13 @@
 
 ## Nommé pour présenter son père
 
-On apporte un jour à [[ʾAvraham|ʾAvřāhām]] des nouvelles de son frère [[Naḥor-fils-de-Teraḥ|Nāḥōř]] : il a des fils. L'un d'eux est « [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]*, père d'ʾĂřām* » (*Genèse* 22:21). ʾĂřām est donc un petit-fils de [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
+On apporte un jour à [[ʾAvraham|ʾAvřāhām]] des nouvelles de son frère [[Naḥor-fils-de-Teraḥ|Nāḥōř]] : il a des fils. L'un d'eux est « [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]]*, père d'ʾĂřām* » (*Genèse* 22:21). ʾĂřām est donc un petit-fils de [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
 
 Un autre [[ʾAram|ʾĂřām]] est fils de [[Shem-fils-de-Noaḥ|Shém]], le fils de [[Noaḥ]] (*Genèse* 10:22). Le texte ne relie pas les deux. Dans la famille de [[Naḥor-fils-de-Teraḥ|Nāḥōř]], [[Betuʾel|Bəthūʾél]], l'oncle de celui-ci, est appelé « *l'[[ʾAram|ʾĂřammī]]* », l'homme d'ʾĂřām (*Genèse* 25:20).
 
 ## Voir aussi
 
-Sa maison : [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]] son père.
+Sa maison : [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]] son père.
 
 ## Le même nom
 

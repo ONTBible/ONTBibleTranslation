@@ -32,7 +32,7 @@ L'interdit devient clair. ==On peut manger la chair d'une bête ; on ne mange pa
 
 Le mot français trompe. Il fait penser à une part sans corps, opposée au corps, et la **nèfèsh** a soif, faim, sommeil. Le texte parle même d'une « *nèfèsh morte* » pour un cadavre dont il ne faut pas s'approcher (*Nombres* 6:6).
 
-Mais n'en fais pas non plus un simple mot pour le corps. Quand [[Raḥel|Řāḥél]] meurt en couches, « *sa **nèfèsh** sortait* » (*Genèse* 35:18). Et [[ʾEliyyahu|ʾÉliyyāhū]], couché sur un enfant mort, crie : « *que la **nèfèsh** de cet enfant revienne au-dedans de lui* » (*1 Rois* 17:21). Beaucoup de savants comprennent là « la vie ». D'autres pensent que les anciens Hébreux, comme leurs voisins, imaginaient ==une **nèfèsh** capable de s'en aller==. La question reste ouverte.
+Mais n'en fais pas non plus un simple mot pour le corps. Quand [[Raḥel|Řāḥél]] meurt en couches, « *sa **nèfèsh** sortait* » (*Genèse* 35:18). Et [[ʾEliyyahu|ʾÉliYYāhū]], couché sur un enfant mort, crie : « *que la **nèfèsh** de cet enfant revienne au-dedans de lui* » (*1 Rois* 17:21). Beaucoup de savants comprennent là « la vie ». D'autres pensent que les anciens Hébreux, comme leurs voisins, imaginaient ==une **nèfèsh** capable de s'en aller==. La question reste ouverte.
 
 ## De toute ta **nèfèsh**
 

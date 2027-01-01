@@ -27,7 +27,7 @@ Mais leur tribu a fondu. [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] comptait cinqua
 
 Sa maison : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] son père.
 
-Ses frères : [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]] et [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
+Ses frères : [[Yemuʾel|YəmūʾÉl]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]] et [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
 
 ## Le même nom
 
@@ -35,7 +35,7 @@ Cinq autres personnes le portent.
 
 - [[Zeraḥ-de-Kush|Zèřaḥ de Kūsh]]
 - [[Zeraḥ-fils-de-Yehudah|Zèřaḥ, fils de Yəhūdāh]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, fils de Řəʿūʾél]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, fils de ŘəʿūʾÉl]]
 - [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ, fils de ʿIddō]]
 - [[Zeraḥ-pere-de-Yovav|Zèřaḥ, père de Yōvāv]]
 

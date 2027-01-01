@@ -21,15 +21,15 @@ On a proposé de le reconnaître à Umm Tuba, entre [[Beit-Leḥem|Béth Lèḥ�
 
 Pour un si petit lieu, il donne beaucoup de soldats à [[Dawid|Dāwid]], qui a grandi tout près. [[Mahray|Mahřay]] et [[Ḥelev|Ḥélèv]] sont de sa troupe d'élite (*2 Samuel* 23:28-29). [[Mahray|Mahřay]] et [[Ḥelday|Ḥèlday]] commandent chacun une troupe de vingt-quatre mille hommes, un mois par an (*1 Chroniques* 27:13-15).
 
-Des siècles plus tard, quand [[Yerushalayim|Yəřūshālayim]] est tombée, un homme de Nətofāh est encore parmi les chefs de soldats. [[Serayah-fils-de-Tanḥumet|Səřāyāh]] vient trouver [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], le gouverneur nommé par [[Bavel|Bāvèl]] (*2 Rois* 25:23).
+Des siècles plus tard, quand [[Yerushalayim|Yəřūshālayim]] est tombée, un homme de Nətofāh est encore parmi les chefs de soldats. [[Serayah-fils-de-Tanḥumet|SəřāYāh]] vient trouver [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], le gouverneur nommé par [[Bavel|Bāvèl]] (*2 Rois* 25:23).
 
 ## Et des chanteurs
 
-Après le retour, [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]], de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]], habite « *dans les villages de Nətofāthī* » (*1 Chroniques* 9:16). Quand on fête la muraille rebâtie de [[Yerushalayim|Yəřūshālayim]], c'est de là, entre autres, qu'on fait venir les chanteurs (*Néhémie* 12:28).
+Après le retour, [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]], de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]], habite « *dans les villages de Nətofāthī* » (*1 Chroniques* 9:16). Quand on fête la muraille rebâtie de [[Yerushalayim|Yəřūshālayim]], c'est de là, entre autres, qu'on fait venir les chanteurs (*Néhémie* 12:28).
 
 ## Voir aussi
 
-Le village voisin : [[Beit-Leḥem|Béth Lèḥèm]]. Ses hommes : [[Mahray|Mahřay]], [[Ḥelev|Ḥélèv]], [[Ḥelday|Ḥèlday]], [[Serayah-fils-de-Tanḥumet|Səřāyāh]]. Celui qui habite ses villages : [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]].
+Le village voisin : [[Beit-Leḥem|Béth Lèḥèm]]. Ses hommes : [[Mahray|Mahřay]], [[Ḥelev|Ḥélèv]], [[Ḥelday|Ḥèlday]], [[Serayah-fils-de-Tanḥumet|SəřāYāh]]. Celui qui habite ses villages : [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]].
 
 ## D'où nous le savons
 

@@ -1,4 +1,4 @@
-# Zəvadyāhū, fils de Yishmāʿéʾl
+# ZəvadYāhū, fils de YishmāʿÉʾl
 
 ## Prononciation
 
@@ -11,24 +11,24 @@
 
 ## Le **Shém**
 
-(*Zəvadyāhū* / זְבַדְיָהוּ) veut dire « **YHWH** a donné ».
+(*ZəvadYāhū* / זְבַדְיָהוּ) veut dire « **YHWH** a donné ».
 
 ## Pour les affaires du mèlèkh
 
-Zəvadyāhū est le chef de la maison de [[Yehudah|Yəhūdāh]]. Quand [[Yehoshafat|Yəhōshāfāt]] ouvre un tribunal à [[Yerushalayim|Yəřūshālayim]], il partage le travail entre deux hommes. Ce qui concerne **YHWH** revient à [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]], le **kohén** en chef. À Zəvadyāhū revient « *tout **dāvāř** du **mèlèkh*** » (*2 Chroniques* 19:11), c'est-à-dire les affaires du royaume.
+ZəvadYāhū est le chef de la maison de [[Yehudah|Yəhūdāh]]. Quand [[Yehoshafat|Yəhōshāfāt]] ouvre un tribunal à [[Yerushalayim|Yəřūshālayim]], il partage le travail entre deux hommes. Ce qui concerne **YHWH** revient à [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařYāhū]], le **kohén** en chef. À ZəvadYāhū revient « *tout **dāvāř** du **mèlèkh*** » (*2 Chroniques* 19:11), c'est-à-dire les affaires du royaume.
 
 Des [[Lewi|Ləwiyyim]] les aident comme officiers. Le **mèlèkh** a prévenu tous ses juges : **YHWH** n'accepte ni injustice, ni préférence, ni cadeau pour acheter une décision (*2 Chroniques* 19:7).
 
 ## Voir aussi
 
-Sa maison : [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]] son père.
+Sa maison : [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl]] son père.
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū, Léwī envoyé par Yəhōshāfāt]]
-- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū, fils de Məshèlèmyāhū]]
+- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|ZəvadYāhū, Léwī envoyé par Yəhōshāfāt]]
+- [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū, fils de MəshèlèmYāhū]]
 
 ## D'où nous le savons
 

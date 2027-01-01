@@ -11,7 +11,7 @@
 
 [[Mosheh|Moshèh]] chante devant tout le peuple. Il remonte loin, aux jours que seuls les anciens peuvent raconter : « *Quand* ʿÈlyōn *donna leur part aux* **goyim|gōyim**, *quand il sépara les fils* d'**ʾādām**, *il fixa les limites des peuples* » (*ʿÈlyōn* / עֶלְיוֹן), *Deutéronome* 32:8. Le verset suivant ajoute : « *car la part de* **YHWH**, *c'est son peuple* ».
 
-Comment les limites furent-elles comptées ? « *Selon le nombre des fils de* [[Yisraʾel|Yisřāʾél]] », dit notre texte hébreu. « *Des fils* d'**ʾĔlohīm** », dit un rouleau de Qumrân. Les deux lectures existent.
+Comment les limites furent-elles comptées ? « *Selon le nombre des fils de* [[Yisraʾel|YisřāʾÉl]] », dit notre texte hébreu. « *Des fils* d'**ʾĔlohīm** », dit un rouleau de Qumrân. Les deux lectures existent.
 
 ## Le mot
 

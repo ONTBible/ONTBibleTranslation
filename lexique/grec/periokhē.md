@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un livre n'a pas encore de versets numérotés. Pour dire quel morceau on lit, il faut en donner les mots. C'est ce que fait le récit des *Actes*, quand un homme lit [[Yeshaʿyahu|Yəshaʿyāhū]] assis sur son char : « *la* periokhē *de l'Écriture qu'il lisait était celle-ci : Comme une brebis il a été mené à l'abattoir* » (*Actes* 8:32).
+Un livre n'a pas encore de versets numérotés. Pour dire quel morceau on lit, il faut en donner les mots. C'est ce que fait le récit des *Actes*, quand un homme lit [[Yeshaʿyahu|YəshaʿYāhū]] assis sur son char : « *la* periokhē *de l'Écriture qu'il lisait était celle-ci : Comme une brebis il a été mené à l'abattoir* » (*Actes* 8:32).
 
 La (*periokhē* / περιοχή) vient de *periekhō*, « entourer, contenir ». C'est d'abord une enceinte, un pourtour, puis ==la partie d'un livre que l'on délimite==. Le mot a servi aussi pour le contenu résumé d'un ouvrage.
 

@@ -14,7 +14,7 @@ Les idoles sont ainsi, « *les idoles* afōna » vers lesquelles les gens de [
 
 ### Se taire quand on a une voix
 
-Un voyageur lit sur son char un passage de [[Yeshaʿyahu|Yəshaʿyāhū]] : « *comme un agneau devant celui qui le tond est* afōnos, *ainsi il n'ouvre pas la bouche* » (*Actes* 8:32). L'agneau a une voix. Il ne s'en sert pas.
+Un voyageur lit sur son char un passage de [[Yeshaʿyahu|YəshaʿYāhū]] : « *comme un agneau devant celui qui le tond est* afōnos, *ainsi il n'ouvre pas la bouche* » (*Actes* 8:32). L'agneau a une voix. Il ne s'en sert pas.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] joue avec le mot à propos des langues. Il y en a beaucoup dans le monde, « *et aucune n'est* afōnon » (*1 Corinthiens* 14:10). Aucune n'est un bruit vide : chacune dit quelque chose à qui la comprend.
 

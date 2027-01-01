@@ -20,7 +20,7 @@ On y montrait une chose étonnante, le lit de fer d'[[ʿOg|ʿŌg]], le dernier d
 
 ## Le siège
 
-Au printemps, à la saison où les rois partent en guerre, [[Dawid|Dāwid]] envoie [[Yoʾav|Yōʾāv]] assiéger Řabbāh. Lui reste à [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 11:1). C'est ce printemps-là qu'il voit [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Son mari, [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], est au siège. [[Dawid|Dāwid]] le fait placer au plus dur du combat, et [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] meurt devant la ville.
+Au printemps, à la saison où les rois partent en guerre, [[Dawid|Dāwid]] envoie [[Yoʾav|Yōʾāv]] assiéger Řabbāh. Lui reste à [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 11:1). C'est ce printemps-là qu'il voit [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Son mari, [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], est au siège. [[Dawid|Dāwid]] le fait placer au plus dur du combat, et [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] meurt devant la ville.
 
 [[Yoʾav|Yōʾāv]] finit par prendre « *la ville des eaux* » (12:27). Il envoie dire au roi de rassembler le reste du peuple et de venir, « *de peur que je ne prenne la ville, moi, et qu'on ne l'appelle de mon nom* » (12:28). [[Dawid|Dāwid]] vient, et la prend.
 
@@ -36,7 +36,7 @@ Les **nəvīʾīm** annoncent sa chute. « *Et j'allumerai un feu dans la murai
 
 ## Voir aussi
 
-Le peuple : [[ʿAmmon|ʿAmmōn]]. Le siège : [[Dawid|Dāwid]], [[Yoʾav|Yōʾāv]], [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], [[Bat-Shevaʿ|Bath-Shèvaʿ]]. L'homme qui aide : [[Shovi|Shovī]]. Le lit de fer : [[ʿOg|ʿŌg]].
+Le peuple : [[ʿAmmon|ʿAmmōn]]. Le siège : [[Dawid|Dāwid]], [[Yoʾav|Yōʾāv]], [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], [[Bat-Shevaʿ|Bath-Shèvaʿ]]. L'homme qui aide : [[Shovi|Shovī]]. Le lit de fer : [[ʿOg|ʿŌg]].
 
 ## D'où nous le savons
 

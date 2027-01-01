@@ -22,13 +22,13 @@ Un autre livre compte autrement. [[Yishai|Yishay]] y a huit fils, et [[Dawid|Dā
 
 Sa maison : [[Yishai|Yishay]] son père.
 
-Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[Tseruyah|Tsəřūyāh]] et [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[Tseruyah|Tsəřūyāh]] et [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm, fils de Yəřaḥməʾél]]
+- [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm, fils de YəřaḥməʾÉl]]
 
 ## D'où nous le savons
 

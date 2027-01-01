@@ -25,7 +25,7 @@ Regarde comment cela se passe à la tente du désert. L'homme égorge la bête d
 
 La règle donnée au [[Sinai|Sīnay]] étonne par sa simplicité : de la terre. Ou alors des pierres, mais brutes, « *car si tu as levé ton ciseau dessus, tu l'as profanée* » (Exode 20:24-25).
 
-La tente, qui voyage, a le sien : un coffre de bois d'acacia recouvert de bronze, avec une corne à chaque coin (Exode 27:1-2). Ces cornes ont sauvé des vies, au moins pour un temps. Quand [[ʾAdoniyyah|ʾĂdoniyyāhū]] a peur de son frère [[Shelomoh|Shəlomoh]], il court les saisir (1 Rois 1:50).
+La tente, qui voyage, a le sien : un coffre de bois d'acacia recouvert de bronze, avec une corne à chaque coin (Exode 27:1-2). Ces cornes ont sauvé des vies, au moins pour un temps. Quand [[ʾAdoniyyah|ʾĂdoniYYāhū]] a peur de son frère [[Shelomoh|Shəlomoh]], il court les saisir (1 Rois 1:50).
 
 ## Est-ce qu'on y nourrit un dieu ?
 

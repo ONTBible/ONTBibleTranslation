@@ -27,7 +27,7 @@ Puis il dit ce que sera ce frère : « *il sera pour toi une bouche, et toi tu 
 
 ## Celui qui se tient entre
 
-Il devient le premier **kohén** de la lignée (*Exode* 28-29 ; *Lévitique* 8-9). Sur ses épaules, deux pierres gravées des noms des fils de [[Yisřāʾél]]. Sur le pectoral du **mishpāt**, les mêmes noms, et le texte précise où ils reposent : ==sur son **lév**==, quand il entre dans le **qodèsh** (*Exode* 28:12, 29). Sur son front, une lame d'or gravée : « **qodèsh** *à* **YHWH** ».
+Il devient le premier **kohén** de la lignée (*Exode* 28-29 ; *Lévitique* 8-9). Sur ses épaules, deux pierres gravées des noms des fils de [[YisřāʾÉl]]. Sur le pectoral du **mishpāt**, les mêmes noms, et le texte précise où ils reposent : ==sur son **lév**==, quand il entre dans le **qodèsh** (*Exode* 28:12, 29). Sur son front, une lame d'or gravée : « **qodèsh** *à* **YHWH** ».
 
 Il ne porte donc pas seulement des gestes. Il ==porte des noms== devant celui qui les a donnés.
 
@@ -37,7 +37,7 @@ Le lendemain de la révolte de [[Qořaḥ]], le peuple murmure, et la plaie frap
 
 ## Ce que le corpus ne cache pas
 
-Le même homme fait le veau d'or. Il prend l'or des boucles d'oreilles, il le façonne au burin, et on proclame : « *voici tes **ʾĕlohīm**, [[Yisraʾel|Yisřāʾél]]* ». Il bâtit un autel devant le veau, et il appelle : « *fête pour **YHWH**, demain* » (*Exode* 32:4-5). ==Il met le **Shém** de **YHWH** sur ce qu'il vient de fondre.==
+Le même homme fait le veau d'or. Il prend l'or des boucles d'oreilles, il le façonne au burin, et on proclame : « *voici tes **ʾĕlohīm**, [[Yisraʾel|YisřāʾÉl]]* ». Il bâtit un autel devant le veau, et il appelle : « *fête pour **YHWH**, demain* » (*Exode* 32:4-5). ==Il met le **Shém** de **YHWH** sur ce qu'il vient de fondre.==
 
 Puis il se défend devant son frère : « *je l'ai jeté au feu, et il en est sorti ce veau* » (*Exode* 32:24). Le texte rapporte la phrase et ne la commente pas.
 
@@ -51,9 +51,9 @@ Il parle avec [[Miryam-sœur-de-Mosheh|Miřyām]] contre [[Mosheh|Moshèh]] (*No
 
 Sa mort se fait sur une montagne, [[Hor-ha-Har|Hoř hā-Hāř]]. [[Mosheh|Moshèh]] lui ôte ses vêtements et les met sur [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], son fils. ʾAhăřon meurt là, au sommet, et [[Mosheh|Moshèh]] redescend avec [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] (*Nombres* 20:28).
 
-==Le vêtement descend, l'homme reste en haut.== La charge ne meurt pas avec celui qui la portait. Et le verset suivant dit ce qu'il laissait : « *toute la maison de [[Yisraʾel|Yisřāʾél]] le pleura trente jours* » (*Nombres* 20:29).
+==Le vêtement descend, l'homme reste en haut.== La charge ne meurt pas avec celui qui la portait. Et le verset suivant dit ce qu'il laissait : « *toute la maison de [[Yisraʾel|YisřāʾÉl]] le pleura trente jours* » (*Nombres* 20:29).
 
-Il laisse aussi une parole, celle que lui et ses fils prononcent sur le peuple (*Nombres* 6:22-27). Elle s'achève ainsi : « *ils mettront mon* **Shém** *sur les fils de [[Yisraʾel|Yisřāʾél]], et moi je les doterai* ».
+Il laisse aussi une parole, celle que lui et ses fils prononcent sur le peuple (*Nombres* 6:22-27). Elle s'achève ainsi : « *ils mettront mon* **Shém** *sur les fils de [[Yisraʾel|YisřāʾÉl]], et moi je les doterai* ».
 
 ## Dans la Bəřīth Ḥădāshāh
 

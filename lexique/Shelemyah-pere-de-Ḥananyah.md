@@ -1,4 +1,4 @@
-# Shèlèmyāh, père de Ḥănanyāh
+# ShèlèmYāh, père de ḤănanYāh
 
 ## Prononciation
 
@@ -10,24 +10,24 @@
 
 ## Le **Shém**
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה) contient Yāh, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas offert à Dieu pour le remercier. Le sens de l'ensemble n'est pas sûr.
+(*ShèlèmYāh* / שֶׁלֶמְיָה) contient Yāh, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas offert à Dieu pour le remercier. Le sens de l'ensemble n'est pas sûr.
 
 ## Un nom fréquent
 
-Shèlèmyāh a un fils, [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]], qui répare la muraille vers la fin du tour de la ville (*Néhémie* 3:30). C'est tout ce qu'on apprend de lui. Plus tard, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] confie les réserves du Temple à quelques hommes jugés sûrs. L'un d'eux est un **kohén** nommé [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh]] (*Néhémie* 13:13). Le texte ne fait pas le lien entre les deux.
+ShèlèmYāh a un fils, [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh]], qui répare la muraille vers la fin du tour de la ville (*Néhémie* 3:30). C'est tout ce qu'on apprend de lui. Plus tard, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] confie les réserves du Temple à quelques hommes jugés sûrs. L'un d'eux est un **kohén** nommé [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh]] (*Néhémie* 13:13). Le texte ne fait pas le lien entre les deux.
 
 ## Voir aussi
 
-Son fils : [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]].
+Son fils : [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh]].
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh de la seconde famille de Bānī]]
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh, fils de Ḥănanyāh]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh, le kohén gardien des réserves]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh, père de Yəhūkhal]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh de la seconde famille de Bānī]]
+- [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh, fils de ḤănanYāh]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh, le kohén gardien des réserves]]
+- [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh, père de Yəhūkhal]]
 
 ## D'où nous le savons
 

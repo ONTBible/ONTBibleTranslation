@@ -11,7 +11,7 @@
 
 Un petit caillou, *psēfos*, servait aux Grecs à voter et à compter. Il est dans le mot (*sunkatapsēfizomai* / συγκαταψηφίζομαι). Ailleurs, ce verbe veut dire « condamner avec d'autres ». Dans son seul emploi du Nouveau Testament, il veut dire « être compté avec ».
 
-Il manque un homme aux Douze. Deux noms sont proposés, on prie, puis on tire au sort. « *Le sort tomba sur* [[Mattityah-choisi-par-le-sort|Mattithyāh]], *et il fut* compté avec *les onze* **shəlīḥīm** » (*Actes* 1:26). Le caillou n'est plus que dans le verbe : le récit parle de sorts, et non de vote.
+Il manque un homme aux Douze. Deux noms sont proposés, on prie, puis on tire au sort. « *Le sort tomba sur* [[Mattityah-choisi-par-le-sort|MattithYāh]], *et il fut* compté avec *les onze* **shəlīḥīm** » (*Actes* 1:26). Le caillou n'est plus que dans le verbe : le récit parle de sorts, et non de vote.
 
 ## D'où nous le savons
 

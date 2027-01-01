@@ -18,7 +18,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie presque to
 
 Il ne se confond pas avec *nomos*, le mot grec pour la *Tōřāh*. La *Tōřāh* est l'ensemble, l'*entolē* est une demande précise : honorer son père et sa mère, par exemple (*Éphésiens* 6:2). Les deux mots se joignent dans « *la* Tōřāh *des* entolōn » (*Éphésiens* 2:15).
 
-Un scribe demande laquelle est la première de toutes. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond par l'appel à [[Yisraʾel|Yisřāʾél]], « *Écoute* », et par l'amour de **YHWH**. Puis il en ajoute une seconde : « *Tu aimeras ton prochain comme toi-même* » (*Marc* 12:28-31).
+Un scribe demande laquelle est la première de toutes. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond par l'appel à [[Yisraʾel|YisřāʾÉl]], « *Écoute* », et par l'amour de **YHWH**. Puis il en ajoute une seconde : « *Tu aimeras ton prochain comme toi-même* » (*Marc* 12:28-31).
 
 ### Quand l'ordre réveille ce qu'il défend
 

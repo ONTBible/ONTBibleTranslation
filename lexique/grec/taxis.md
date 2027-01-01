@@ -14,7 +14,7 @@ Des soldats tiennent leur ligne : c'est une (*taxis* / τάξις). Le mot dési
 
 ### Le tour des kohănīm
 
-Le mot a aussi sa place au Temple. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] officie « *dans la* taxei *de sa classe* » (*Luc* 1:8) : c'est le tour de son groupe.
+Le mot a aussi sa place au Temple. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] officie « *dans la* taxei *de sa classe* » (*Luc* 1:8) : c'est le tour de son groupe.
 
 Six emplois sur neuf sont dans la lettre aux Hébreux. Un seul concerne [[ʾAharon|ʾAhăřon]]. Les cinq autres disent « selon la *taxin* de [[Malki-tsedeq|Malkī-Tsèdèq]] », d'après *Psaumes* 110:4 : « *Tu es* **kohén** *pour l'âge, selon la* taxin *de* [[Malki-tsedeq|Malkī-Tsèdèq]] » (*Hébreux* 5:6). Le grec y entend un rang, une charge. L'hébreu du psaume a *divřāh*, un mot qui, ailleurs, parle plutôt de la cause ou du motif (*Ecclésiaste* 8:2).
 

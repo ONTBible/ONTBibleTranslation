@@ -1,4 +1,4 @@
-# ʾĔlīʾél, le Maḥăwīm
+# ʾĔlīʾÉl, le Maḥăwīm
 
 ## Prononciation
 
@@ -8,25 +8,25 @@
 
 ## Le **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל) veut dire « **ʾÉl** est Dieu », ou « mon Dieu est Dieu ». Le même mot y est deux fois.
+(*ʾĔlīʾÉl* / אֱלִיאֵל) veut dire « **ʾÉl** est Dieu », ou « mon Dieu est Dieu ». Le même mot y est deux fois.
 
 ## Un surnom au pluriel
 
-ʾĔlīʾél est appelé « *ha-Maḥăwīm* » (*1 Chroniques* 11:46). *Ha-*, c'est l'article, « le ». Mais *-īm* est la marque du pluriel. « Le » avec un pluriel : pour un seul homme, c'est curieux. Le mot a peut-être été mal recopié. On ne sait pas de quel lieu il s'agit.
+ʾĔlīʾÉl est appelé « *ha-Maḥăwīm* » (*1 Chroniques* 11:46). *Ha-*, c'est l'article, « le ». Mais *-īm* est la marque du pluriel. « Le » avec un pluriel : pour un seul homme, c'est curieux. Le mot a peut-être été mal recopié. On ne sait pas de quel lieu il s'agit.
 
-Il reste un des hommes forts de [[Dawid|Dāwid]]. Un second [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél]] arrive au verset suivant, sans aucun surnom. C'est donc ce mot étrange qui permet de ne pas les confondre.
+Il reste un des hommes forts de [[Dawid|Dāwid]]. Un second [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl]] arrive au verset suivant, sans aucun surnom. C'est donc ce mot étrange qui permet de ne pas les confondre.
 
 ## Le même nom
 
 Sept autres personnes le portent.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél de la tribu de Mənashshèh]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, chef des fils de Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, fils de Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, fils de Shāshāq]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř nommé avec ʿŌvéd]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, septième des chefs de Gād]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél, surveillant sous Ḥizqiyyāhū]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl de la tribu de Mənashshèh]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, chef des fils de Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, fils de Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, fils de Shāshāq]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř nommé avec ʿŌvéd]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, septième des chefs de Gād]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 

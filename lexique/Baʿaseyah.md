@@ -1,4 +1,4 @@
-# Baʿăséyāh
+# BaʿăséYāh
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*Baʿăséyāh* / בַּעֲשֵׂיָה). Le nom finit par Yāh, une forme courte de **YHWH**. Le début pourrait venir du verbe *ʿāsāh*, « faire ». Le sens reste incertain.
+(*BaʿăséYāh* / בַּעֲשֵׂיָה). Le nom finit par Yāh, une forme courte de **YHWH**. Le début pourrait venir du verbe *ʿāsāh*, « faire ». Le sens reste incertain.
 
 ## Un nom écrit une seule fois
 
-Aucun autre homme de la Bible ne s'appelle Baʿăséyāh. On le lit dans la famille du chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], entre [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]], son père, et [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]], son fils (*1 Chroniques* 6:25 (6:40)). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] vient quatre générations après lui. Le livre ne dit pas quel métier faisait Baʿăséyāh, ni où il habitait.
+Aucun autre homme de la Bible ne s'appelle BaʿăséYāh. On le lit dans la famille du chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], entre [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh]], son père, et [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl]], son fils (*1 Chroniques* 6:25 (6:40)). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] vient quatre générations après lui. Le livre ne dit pas quel métier faisait BaʿăséYāh, ni où il habitait.
 
 ## Voir aussi
 
-Sa maison : [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]] son père.
+Sa maison : [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh]] son père.
 
-Son fils : [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]].
+Son fils : [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl]].
 
 ## D'où nous le savons
 

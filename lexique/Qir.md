@@ -13,7 +13,7 @@
 
 ## D'où l'on vient, où l'on retourne
 
-Qīř est un pays lointain. Le **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] dit que **YHWH** en a fait monter [[ʾAram|ʾĂřām]], comme il a fait monter [[Yisraʾel|Yisřāʾél]] de [[Mitsrayim|Mitsřayim]] et les [[Pelishtim|Pəlishtīm]] de [[Kaftorim|Kaftōř]] (*Amos* 9:7).
+Qīř est un pays lointain. Le **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] dit que **YHWH** en a fait monter [[ʾAram|ʾĂřām]], comme il a fait monter [[Yisraʾel|YisřāʾÉl]] de [[Mitsrayim|Mitsřayim]] et les [[Pelishtim|Pəlishtīm]] de [[Kaftorim|Kaftōř]] (*Amos* 9:7).
 
 Il annonce aussi le chemin inverse. [[Dammeseq|Dammèsèq]] tombera, « *et le peuple d'[[ʾAram|ʾĂřām]] sera déporté à Qīř* » (*Amos* 1:5).
 

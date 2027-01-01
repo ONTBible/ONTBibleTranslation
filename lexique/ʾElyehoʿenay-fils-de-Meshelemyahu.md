@@ -1,4 +1,4 @@
-# ʾÈlyəhōʿénay, fils de Məshèlèmyāhū
+# ʾÈlYəhōʿénay, fils de MəshèlèmYāhū
 
 ## Prononciation
 
@@ -11,23 +11,23 @@
 
 ## Le **Shém**
 
-(*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי) veut dire « vers **YHWH** sont mes yeux ».
+(*ʾÈlYəhōʿénay* / אֶלְיְהוֹעֵינַי) veut dire « vers **YHWH** sont mes yeux ».
 
 ## Le dernier des sept
 
-Sept fils entourent [[Meshelemyahu|Məshèlèmyāhū]], et ʾÈlyəhōʿénay est le plus jeune (*1 Chroniques* 26:3). Son nom parle des yeux. Son travail demande de les garder ouverts : la famille veille aux portes de la maison de **YHWH**. Un autre [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] vit des siècles plus tard. Il ramène deux cents hommes de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:4).
+Sept fils entourent [[Meshelemyahu|MəshèlèmYāhū]], et ʾÈlYəhōʿénay est le plus jeune (*1 Chroniques* 26:3). Son nom parle des yeux. Son travail demande de les garder ouverts : la famille veille aux portes de la maison de **YHWH**. Un autre [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]] vit des siècles plus tard. Il ramène deux cents hommes de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:4).
 
 ## Voir aussi
 
-Sa maison : [[Meshelemyahu|Məshèlèmyāhū]] son père.
+Sa maison : [[Meshelemyahu|MəshèlèmYāhū]] son père.
 
-Ses frères : [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]] et [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]].
+Ses frères : [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]] et [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay, fils de Zəřaḥyāh]]
+- [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay, fils de ZəřaḥYāh]]
 
 ## D'où nous le savons
 

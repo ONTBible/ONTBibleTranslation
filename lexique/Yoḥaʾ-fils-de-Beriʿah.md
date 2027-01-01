@@ -15,13 +15,13 @@
 
 Yōḥāʾ est le dernier des neuf fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Après lui, le texte donne enfin le nom du père : « *fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřīʿāh]]* » (*1 Chroniques* 8:16). Il faut donc arriver jusqu'à Yōḥāʾ pour savoir de qui les huit premiers sont les fils.
 
-Un seul autre homme porte ce nom. C'est [[Yoḥaʾ-fils-de-Shimri|un combattant de Dāwid]], nommé avec son frère [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] (*1 Chroniques* 11:45).
+Un seul autre homme porte ce nom. C'est [[Yoḥaʾ-fils-de-Shimri|un combattant de Dāwid]], nommé avec son frère [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]] (*1 Chroniques* 11:45).
 
 ## Voir aussi
 
 Sa maison : [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] son père.
 
-Ses frères : [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]] et [[Yishpah|Yishpāh]].
+Ses frères : [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]] et [[Yishpah|Yishpāh]].
 
 ## Le même nom
 

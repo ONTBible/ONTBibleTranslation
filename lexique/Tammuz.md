@@ -19,7 +19,7 @@ Au printemps, tout est vert : il est vivant. En été, le soleil brûle l'herbe 
 
 ## Des femmes assises à la porte
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] est en exil, loin de [[Yerushalayim|Yəřūshālayim]]. Une vision l'y transporte et lui montre ce qui se passe dans la maison de **YHWH**.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] est en exil, loin de [[Yerushalayim|Yəřūshālayim]]. Une vision l'y transporte et lui montre ce qui se passe dans la maison de **YHWH**.
 
 À la porte du septentrion, « *les femmes étaient assises, pleurant le Tammūz* » (*Ézéchiel* 8:14). Le verset ne rapporte aucune parole d'elles.
 
@@ -31,7 +31,7 @@ Le nom est resté. Dans le calendrier juif, le mois de *Tammūz* tombe encore au
 
 ## Voir aussi
 
-Celui qui voit la scène : [[Yeḥezqeʾl|Yəḥèzqéʾl]]. D'autres cultes installés dans la même maison : [[ʾAsherah|ʾĂshéřāh]].
+Celui qui voit la scène : [[Yeḥezqeʾl|YəḥèzqÉʾl]]. D'autres cultes installés dans la même maison : [[ʾAsherah|ʾĂshéřāh]].
 
 ## D'où nous le savons
 

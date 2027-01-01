@@ -1,4 +1,4 @@
-# ʿĂdāyāhū
+# ʿĂdāYāhū
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*ʿĂdāyāhū* / עֲדָיָהוּ) veut dire « **YHWH** s'est paré », comme on met un bijou ou un beau vêtement.
+(*ʿĂdāYāhū* / עֲדָיָהוּ) veut dire « **YHWH** s'est paré », comme on met un bijou ou un beau vêtement.
 
 ## Le père d'un des cinq chefs
 
-[[ʿAtalyah|ʿĂthalyāhū]] a pris le pouvoir à [[Yerushalayim|Yəřūshālayim]] et fait tuer la famille royale. Un petit garçon, [[Yoʾash|Yōʾāsh]], a été sauvé et caché au Temple pendant six ans. La septième année, le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] décide de le montrer au peuple.
+[[ʿAtalyah|ʿĂthalYāhū]] a pris le pouvoir à [[Yerushalayim|Yəřūshālayim]] et fait tuer la famille royale. Un petit garçon, [[Yoʾash|Yōʾāsh]], a été sauvé et caché au Temple pendant six ans. La septième année, le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] décide de le montrer au peuple.
 
-Il s'entend d'abord avec cinq chefs de cent soldats. L'un d'eux est [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū]], le fils de ʿĂdāyāhū (*2 Chroniques* 23:1). Le livre nomme les cinq hommes avec leurs pères. ʿĂdāyāhū lui-même ne paraît pas dans l'action.
+Il s'entend d'abord avec cinq chefs de cent soldats. L'un d'eux est [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū]], le fils de ʿĂdāYāhū (*2 Chroniques* 23:1). Le livre nomme les cinq hommes avec leurs pères. ʿĂdāYāhū lui-même ne paraît pas dans l'action.
 
 ## Voir aussi
 
-Son fils : [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū]].
+Son fils : [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū]].
 
 ## D'où nous le savons
 

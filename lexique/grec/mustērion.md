@@ -23,9 +23,9 @@ Dans les lettres, le mot voisine avec « cacher », « dévoiler », « fai
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] annonce de même : « *Voici, je vous dis un* mustērion : *nous ne nous endormirons pas tous, mais tous nous serons changés* » (*1 Corinthiens* 15:51). Il l'énonce aussitôt.
 
-### Le *řāz* de [[Daniyyeʾl|Dāniyyéʾl]]
+### Le *řāz* de [[Daniyyeʾl|DāniyyÉʾl]]
 
-En araméen, le livre de [[Daniyyeʾl|Dāniyyéʾl]] appelle *řāz* le secret du rêve du roi. Le grec y met *mustērion*. Les sages de [[Bavel|Bāvèl]] ne peuvent pas le dire, « *mais il y a dans les* **shāmayim** *un* **ʾĔlohīm** *qui révèle les* řāzīn » (*Daniel* 2:28).
+En araméen, le livre de [[Daniyyeʾl|DāniyyÉʾl]] appelle *řāz* le secret du rêve du roi. Le grec y met *mustērion*. Les sages de [[Bavel|Bāvèl]] ne peuvent pas le dire, « *mais il y a dans les* **shāmayim** *un* **ʾĔlohīm** *qui révèle les* řāzīn » (*Daniel* 2:28).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ses disciples : « *À vous le* mustērion *du règne* d'**ʾĔlohīm** *a été donné* » (*Marc* 4:11).
 

@@ -15,13 +15,13 @@
 
 ## Celui qui voit partir ses fils
 
-Yəřoḥām est de [[Gedor-ville-de-Yehudah|Gədōř]]. Il a deux fils, [[Yoʿeʾlah|Yōʿéʾlāh]] et [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]], et les deux sont allés rejoindre [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:8 (12:7)). Ce sont les derniers noms de la troupe.
+Yəřoḥām est de [[Gedor-ville-de-Yehudah|Gədōř]]. Il a deux fils, [[Yoʿeʾlah|Yōʿéʾlāh]] et [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]], et les deux sont allés rejoindre [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:8 (12:7)). Ce sont les derniers noms de la troupe.
 
-Une ville de [[Gedor-ville-de-Yehudah|Gədōř]] se trouve dans les montagnes de [[Yehudah|Yəhūdāh]] (*Josué* 15:58). La troupe, elle, est de [[Binyamin|Binyāmin]]. C'est donc peut-être un autre endroit. Un père du même nom, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], est le grand-père de [[Shemuʾel|Shəmūʾél]].
+Une ville de [[Gedor-ville-de-Yehudah|Gədōř]] se trouve dans les montagnes de [[Yehudah|Yəhūdāh]] (*Josué* 15:58). La troupe, elle, est de [[Binyamin|Binyāmin]]. C'est donc peut-être un autre endroit. Un père du même nom, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], est le grand-père de [[Shemuʾel|ShəmūʾÉl]].
 
 ## Voir aussi
 
-Ses enfants : [[Yoʿeʾlah|Yōʿéʾlāh]] et [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]].
+Ses enfants : [[Yoʿeʾlah|Yōʿéʾlāh]] et [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]].
 
 ## Le même nom
 
@@ -29,10 +29,10 @@ Six autres personnes le portent.
 
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām de la tribu de Dān]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, fils d'ʾĔlīhūʾ]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, fils de Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, fils de PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, père de Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, père de Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, père de ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, père de YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 

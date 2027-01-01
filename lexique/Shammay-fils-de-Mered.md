@@ -13,13 +13,13 @@
 
 ## Petit-fils d'un roi de Mitsřayim ?
 
-Shammay est nommé entre [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] et [[Yishbaḥ]] (*1 Chroniques* 4:17). Le verset suivant parle des « *fils de [[Bityah|Bithyāh]], fille de [[Parʿoh-pere-de-Bityah|Pařʿoh]]* ». Si ce sont bien ces trois-là, Shammay avait pour grand-père le roi de [[Mitsrayim|Mitsřayim]], et pour père un homme rangé dans la tribu de [[Yehudah|Yəhūdāh]]. Le texte ne dit rien de sa vie. Deux autres hommes de la même tribu portent ce nom.
+Shammay est nommé entre [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] et [[Yishbaḥ]] (*1 Chroniques* 4:17). Le verset suivant parle des « *fils de [[Bityah|BithYāh]], fille de [[Parʿoh-pere-de-Bityah|Pařʿoh]]* ». Si ce sont bien ces trois-là, Shammay avait pour grand-père le roi de [[Mitsrayim|Mitsřayim]], et pour père un homme rangé dans la tribu de [[Yehudah|Yəhūdāh]]. Le texte ne dit rien de sa vie. Deux autres hommes de la même tribu portent ce nom.
 
 ## Voir aussi
 
-Ses parents : [[Mered|Mèřèd]] son père et [[Bityah|Bithyāh]] sa mère.
+Ses parents : [[Mered|Mèřèd]] son père et [[Bityah|BithYāh]] sa mère.
 
-Ses frères et sœurs : [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] et [[Yequtiʾel|Yəqūthīʾél]].
+Ses frères et sœurs : [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] et [[Yequtiʾel|YəqūthīʾÉl]].
 
 ## Le même nom
 

@@ -38,7 +38,7 @@ Un seul fils d'ʾĂḥīmèlèkh se sauve : [[ʾEvyatar|ʾÈvyāthāř]]. Il cou
 
 ## Un second nom ?
 
-Un autre **kohén**, [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh]], « *fils d'[[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]]* », accompagne déjà [[Shaʾul-fils-de-Qish|Shāʾūl]] à la guerre plus tôt dans le récit (*1 Samuel* 14:3). Il a le même père. Est-ce ʾĂḥīmèlèkh sous un autre nom, ou son frère ? Le texte ne le précise pas.
+Un autre **kohén**, [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh]], « *fils d'[[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]]* », accompagne déjà [[Shaʾul-fils-de-Qish|Shāʾūl]] à la guerre plus tôt dans le récit (*1 Samuel* 14:3). Il a le même père. Est-ce ʾĂḥīmèlèkh sous un autre nom, ou son frère ? Le texte ne le précise pas.
 
 ## Voir aussi
 

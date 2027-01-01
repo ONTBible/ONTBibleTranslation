@@ -30,7 +30,7 @@ Son frère : [[Shimʿi-fils-de-Gereshon|Shimʿī]].
 
 Son fils : [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]].
 
-Et, si Laʿdān est bien lui : [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]], [[Zetam|Zéthām]] et [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]].
+Et, si Laʿdān est bien lui : [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]], [[Zetam|Zéthām]] et [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl]].
 
 ## Le même nom
 

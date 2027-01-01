@@ -20,7 +20,7 @@ Shəlomōth ouvre la liste des trois fils de [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿ�
 
 Sa maison : [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] son père, peut-être l'ancêtre d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]].
 
-Ses frères : [[Ḥaziʾel|Ḥăzīʾél]] et [[Haran-fils-de-Shimʿi|Hāřān]].
+Ses frères : [[Ḥaziʾel|ḤăzīʾÉl]] et [[Haran-fils-de-Shimʿi|Hāřān]].
 
 ## Le même nom
 

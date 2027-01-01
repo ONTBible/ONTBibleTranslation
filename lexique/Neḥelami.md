@@ -12,15 +12,15 @@
 
 ## Un mot où l'on entend « rêve »
 
-C'est le surnom de [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]], un exilé de [[Bavel|Bāvèl]] qui parle au nom de **YHWH** sans avoir été envoyé (*Jérémie* 29:31). Le chapitre le répète trois fois.
+C'est le surnom de [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh]], un exilé de [[Bavel|Bāvèl]] qui parle au nom de **YHWH** sans avoir été envoyé (*Jérémie* 29:31). Le chapitre le répète trois fois.
 
-Or, dans ce mot, une oreille hébraïque entend *ḥālam*, « rêver ». Et la lettre de [[Yirmeyahu|Yiřməyāhū]], un peu plus haut, mettait justement les exilés en garde : « *N'écoutez pas les rêves que vous rêvez* » (*Jérémie* 29:8).
+Or, dans ce mot, une oreille hébraïque entend *ḥālam*, « rêver ». Et la lettre de [[Yirmeyahu|YiřməYāhū]], un peu plus haut, mettait justement les exilés en garde : « *N'écoutez pas les rêves que vous rêvez* » (*Jérémie* 29:8).
 
-Est-ce un jeu de mots, comme si l'on disait « [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]] le rêveur » ? Ou un vrai nom de lieu, tombé dans l'oubli ? Le texte ne le dit pas.
+Est-ce un jeu de mots, comme si l'on disait « [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh]] le rêveur » ? Ou un vrai nom de lieu, tombé dans l'oubli ? Le texte ne le dit pas.
 
 ## Voir aussi
 
-L'homme qui porte ce surnom : [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]]. Celui qu'il veut faire taire : [[Yirmeyahu|Yiřməyāhū]].
+L'homme qui porte ce surnom : [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh]]. Celui qu'il veut faire taire : [[Yirmeyahu|YiřməYāhū]].
 
 ## D'où nous le savons
 

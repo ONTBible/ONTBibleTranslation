@@ -29,7 +29,7 @@ Le même tableau revient sur [[ʾEdom|ʾĔdōm]]. On tend sur le pays « *le co
 
 Et c'est là, trois versets plus loin, que les **tsiyyīm** paraissent : « *les **tsiyyīm** y rencontreront les* ʾiyyīm, *et le **sāʿīř** appellera son compagnon ; là même, [[Lilit|Līlīth]] s'est posée, et s'y est trouvé un lieu de repos* » (*ū-fāgəshū tsiyyīm ʾèth ʾiyyīm* / וּפָגְשׁוּ צִיִּים אֶת אִיִּים), *Ésaïe* 34:14.
 
-[[Yirmeyahu|Yiřməyāhū]] reprend la paire sur [[Bāvèl]] : « *c'est pourquoi les **tsiyyīm** habiteront avec les* ʾiyyīm » (*lā-khén yéshəvū tsiyyīm ʾèth ʾiyyīm* / לָכֵן יֵשְׁבוּ צִיִּים אֶת אִיִּים), *Jérémie* 50:39.
+[[Yirmeyahu|YiřməYāhū]] reprend la paire sur [[Bāvèl]] : « *c'est pourquoi les **tsiyyīm** habiteront avec les* ʾiyyīm » (*lā-khén yéshəvū tsiyyīm ʾèth ʾiyyīm* / לָכֵן יֵשְׁבוּ צִיִּים אֶת אִיִּים), *Jérémie* 50:39.
 
 ### Devant le roi
 

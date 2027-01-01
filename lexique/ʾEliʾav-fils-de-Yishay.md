@@ -13,7 +13,7 @@
 
 ## Celui qu'on aurait choisi
 
-**YHWH** envoie [[Shemuʾel|Shəmūʾél]] à [[Beit-Leḥem|Béth Lèḥèm]] pour verser l'huile sur un fils de [[Yishai|Yishay]], le futur **mèlèkh**. ʾĔlīʾāv, l'aîné, entre le premier. Il est grand. [[Shemuʾel|Shəmūʾél]] pense que c'est lui.
+**YHWH** envoie [[Shemuʾel|ShəmūʾÉl]] à [[Beit-Leḥem|Béth Lèḥèm]] pour verser l'huile sur un fils de [[Yishai|Yishay]], le futur **mèlèkh**. ʾĔlīʾāv, l'aîné, entre le premier. Il est grand. [[Shemuʾel|ShəmūʾÉl]] pense que c'est lui.
 
 **YHWH** l'arrête : « *Ne regarde pas son apparence ni sa haute taille, car je l'ai écarté* ». L'homme voit ce qui est devant ses yeux, et **YHWH** voit le **lév**, le dedans (*1 Samuel* 16:7). Le choix tombera sur le plus jeune.
 
@@ -31,7 +31,7 @@ Quelque temps après, ʾĔlīʾāv est à la guerre avec [[Shaʾul-fils-de-Qish|
 
 Sa maison : [[Yishai|Yishay]] son père.
 
-Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] et [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] et [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 Sa fille : [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]].
 

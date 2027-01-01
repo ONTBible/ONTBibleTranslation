@@ -47,7 +47,7 @@ Ses enfants : [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] et [[Naḥsho
 Deux autres personnes le portent.
 
 - [[ʿAmminadav-aux-chars-dans-le-Cantique|ʿAmmīnādāv, aux chars dans le Cantique]]
-- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, chef des fils de ʿUzzīʾél]]
+- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, chef des fils de ʿUzzīʾÉl]]
 
 ## D'où nous le savons
 

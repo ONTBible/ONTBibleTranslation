@@ -1,4 +1,4 @@
-# Yōzāvād, chef des Ləwiyyim sous Yoʾshiyyāhū
+# Yōzāvād, chef des Ləwiyyim sous YoʾshiYYāhū
 
 ## Prononciation
 
@@ -13,7 +13,7 @@
 
 ## Le sixième donateur
 
-Yōzāvād ferme la liste des chefs qui donnent des bêtes aux [[Lewi|Ləwiyyim]] pour *pèsaḥ*, la dix-huitième année de [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Chroniques* 35:9). Un [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] et un [[Konanyahu|Kōnanyāhū]] se trouvaient déjà ensemble dans une liste du Temple, environ cent ans plus tôt (*2 Chroniques* 31:13). Ce sont donc d'autres hommes. Les mêmes noms servaient de nouveau chez les [[Lewi|Ləwiyyim]].
+Yōzāvād ferme la liste des chefs qui donnent des bêtes aux [[Lewi|Ləwiyyim]] pour *pèsaḥ*, la dix-huitième année de [[Yoʾshiyyahu|YoʾshiYYāhū]] (*2 Chroniques* 35:9). Un [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] et un [[Konanyahu|KōnanYāhū]] se trouvaient déjà ensemble dans une liste du Temple, environ cent ans plus tôt (*2 Chroniques* 31:13). Ce sont donc d'autres hommes. Les mêmes noms servaient de nouveau chez les [[Lewi|Ləwiyyim]].
 
 ## Le même nom
 
@@ -28,7 +28,7 @@ Dix autres personnes le portent.
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād, premier du nom chez Mənashshèh]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād, qui explique la tōřāh]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād, second du nom chez Mənashshèh]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, surveillant sous Ḥizqiyyāhū]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 

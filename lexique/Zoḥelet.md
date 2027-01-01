@@ -13,7 +13,7 @@
 
 ## Le festin de trop
 
-[[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] n'attend pas : il dit déjà : « *C'est moi qui régnerai* » (*1 Rois* 1:5). Il choisit une pierre, hors de la ville, à côté de la source de [[ʿEn-Rogel|ʿÉn-Řogél]]. Là, il tue des moutons, des bœufs et des bêtes grasses. Il invite ses frères et les hommes de [[Yehudah|Yəhūdāh]] qui servent le **mèlèkh** (*1 Rois* 1:9).
+[[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniYYāhū]] n'attend pas : il dit déjà : « *C'est moi qui régnerai* » (*1 Rois* 1:5). Il choisit une pierre, hors de la ville, à côté de la source de [[ʿEn-Rogel|ʿÉn-Řogél]]. Là, il tue des moutons, des bœufs et des bêtes grasses. Il invite ses frères et les hommes de [[Yehudah|Yəhūdāh]] qui servent le **mèlèkh** (*1 Rois* 1:9).
 
 Il oublie exprès d'en inviter quelques-uns, dont son frère [[Shelomoh|Shəlomoh]] (*1 Rois* 1:10). ==Quand le repas s'achève, c'est déjà [[Shelomoh|Shəlomoh]] qui est roi== (*1 Rois* 1:39-41).
 
@@ -23,7 +23,7 @@ Au pied de [[Yerushalayim|Yəřūshālayim]], près de la source. La pierre n'a 
 
 ## Voir aussi
 
-La source toute proche : [[ʿEn-Rogel|ʿÉn-Řogél]]. Celui qui invite : [[ʾAdoniyyah|ʾĂdoniyyāhū]].
+La source toute proche : [[ʿEn-Rogel|ʿÉn-Řogél]]. Celui qui invite : [[ʾAdoniyyah|ʾĂdoniYYāhū]].
 
 ## D'où nous le savons
 

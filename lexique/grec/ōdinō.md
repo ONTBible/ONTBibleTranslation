@@ -10,7 +10,7 @@ Une femme est en train d'accoucher, et elle crie. C'est la scène de l'Apocalyps
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le prend pour lui-même. Il écrit aux gens de [[Galatia]] : « *mes enfants, pour qui de nouveau* j'ōdinō, *jusqu'à ce que l'Oint soit formé en vous* » (*Galates* 4:19). ==Un homme se dit en couches==, et pour la seconde fois.
 
-Un peu plus loin, il cite [[Yeshaʿyahu|Yəshaʿyāhū]], qui parle à une femme stérile : « *éclate et crie, toi qui* n'ōdinousa *pas* » (*Galates* 4:27). L'hébreu d'*Ésaïe* 54:1 dit là *loʾ ḥālāh*, « elle n'a pas été en travail ».
+Un peu plus loin, il cite [[Yeshaʿyahu|YəshaʿYāhū]], qui parle à une femme stérile : « *éclate et crie, toi qui* n'ōdinousa *pas* » (*Galates* 4:27). L'hébreu d'*Ésaïe* 54:1 dit là *loʾ ḥālāh*, « elle n'a pas été en travail ».
 
 ## D'où nous le savons
 

@@ -13,7 +13,7 @@
 
 ## Le premier père de la liste
 
-Quatorze [[Lewi|Ləwiyyim]] se lèvent pour nettoyer le Temple au début du règne de [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Le premier est [[Maḥat-fils-de-ʿAmasay|Maḥath]], « *fils de ʿĂmāsay* » (*2 Chroniques* 29:12). La généalogie de [[Heman-le-chanteur|Hémān]], le chantre du temps de [[Dawid|Dāwid]], contient déjà un Maḥath fils d'un ʿĂmāsay (*1 Chroniques* 6:20 (6:35)). Ce sont des ancêtres bien plus anciens, de la même branche de [[Qehat|Qəhāth]]. On y reprenait donc les noms d'autrefois.
+Quatorze [[Lewi|Ləwiyyim]] se lèvent pour nettoyer le Temple au début du règne de [[Ḥizqiyyahu|ḤizqiYYāhū]]. Le premier est [[Maḥat-fils-de-ʿAmasay|Maḥath]], « *fils de ʿĂmāsay* » (*2 Chroniques* 29:12). La généalogie de [[Heman-le-chanteur|Hémān]], le chantre du temps de [[Dawid|Dāwid]], contient déjà un Maḥath fils d'un ʿĂmāsay (*1 Chroniques* 6:20 (6:35)). Ce sont des ancêtres bien plus anciens, de la même branche de [[Qehat|Qəhāth]]. On y reprenait donc les noms d'autrefois.
 
 ## Voir aussi
 

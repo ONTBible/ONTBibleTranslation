@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Řəʿū* / רְעוּ). On y entend *řéaʿ* (רֵעַ), ==le compagnon==, celui qui marche à côté. Ce serait peut-être la moitié d'un nom plus long, Řəʿūʾél, « compagnon d'**ʾÉl** ».
+(*Řəʿū* / רְעוּ). On y entend *řéaʿ* (רֵעַ), ==le compagnon==, celui qui marche à côté. Ce serait peut-être la moitié d'un nom plus long, ŘəʿūʾÉl, « compagnon d'**ʾÉl** ».
 
 Ce n'est qu'une possibilité. D'autres ont pensé à un nom de dieu, ou à un peuple araméen, les [[Ruʾua|Ruʾua]], installés le long de l'Euphrate et du Tigre. ==Le texte ne l'explique pas.==
 

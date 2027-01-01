@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-[[Kefaʾ|Kéfāʾ]] explique ce qui se passe à [[Yerushalayim|Yəřūshālayim]] avec des mots du **nāvīʾ** [[Yoʾel|Yōʾél]] : « *vos jeunes gens verront des visions, et vos anciens* enupniasthēsontai *des* enupniois » (*Actes* 2:17). Le verbe (*enupniazomai* / ἐνυπνιάζομαι) veut dire rêver. Le verbe et le nom sont de la même racine : ils « rêveront des rêves ».
+[[Kefaʾ|Kéfāʾ]] explique ce qui se passe à [[Yerushalayim|Yəřūshālayim]] avec des mots du **nāvīʾ** [[Yoʾel|YōʾÉl]] : « *vos jeunes gens verront des visions, et vos anciens* enupniasthēsontai *des* enupniois » (*Actes* 2:17). Le verbe (*enupniazomai* / ἐνυπνιάζομαι) veut dire rêver. Le verbe et le nom sont de la même racine : ils « rêveront des rêves ».
 
 ==Ce redoublement est dans l'hébreu== : *ḥălomōth yaḥălomūn*, « ils rêveront des rêves » (*Joël* 3:1 (2:28)). L'hébreu met le nom à côté de son verbe, et le grec l'a suivi.
 

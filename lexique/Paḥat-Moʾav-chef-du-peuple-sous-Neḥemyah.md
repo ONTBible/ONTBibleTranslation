@@ -1,4 +1,4 @@
-# Paḥath Mōʾāv, chef du peuple sous Nəḥèmyāh
+# Paḥath Mōʾāv, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 

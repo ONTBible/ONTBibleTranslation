@@ -20,7 +20,7 @@ Ce qui est posé peut aussi tenir bon : « *Personne ne peut poser un autre fon
 
 ### Quelqu'un à son poste
 
-Le verbe se dit enfin d'une personne placée là pour une tâche. [[Shaʾul-de-Tarsos|Shāʾūl]] est en prison et il écrit : « *je* keimai *pour la défense de la bonne nouvelle* » (*Philippiens* 1:16). Et [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] dit de l'enfant qu'il « keitai *pour la chute et le relèvement de beaucoup en* [[Yisraʾel|Yisřāʾél]] » (*Luc* 2:34).
+Le verbe se dit enfin d'une personne placée là pour une tâche. [[Shaʾul-de-Tarsos|Shāʾūl]] est en prison et il écrit : « *je* keimai *pour la défense de la bonne nouvelle* » (*Philippiens* 1:16). Et [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] dit de l'enfant qu'il « keitai *pour la chute et le relèvement de beaucoup en* [[Yisraʾel|YisřāʾÉl]] » (*Luc* 2:34).
 
 ## D'où nous le savons
 

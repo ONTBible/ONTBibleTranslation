@@ -14,11 +14,11 @@
 
 ## Un Hébreu nommé Hébreu
 
-Tous les gens de [[Yisraʾel|Yisřāʾél]] peuvent être appelés Hébreux, surtout par les étrangers. Un seul homme porte ce mot comme nom. ʿIvřī est un [[Lewi|Léwī]], de la famille de [[Merari|Məřāřī]]. Il est le dernier nommé dans la maison de [[Yaʿaziyyahu|Yaʿăziyyāhū]], après [[Shoham]] et [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] (*1 Chroniques* 24:27). Il figure dans la liste des familles qui tirent au sort leur service. On ne sait pas pourquoi ses parents ont choisi ce nom.
+Tous les gens de [[Yisraʾel|YisřāʾÉl]] peuvent être appelés Hébreux, surtout par les étrangers. Un seul homme porte ce mot comme nom. ʿIvřī est un [[Lewi|Léwī]], de la famille de [[Merari|Məřāřī]]. Il est le dernier nommé dans la maison de [[Yaʿaziyyahu|YaʿăziYYāhū]], après [[Shoham]] et [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] (*1 Chroniques* 24:27). Il figure dans la liste des familles qui tirent au sort leur service. On ne sait pas pourquoi ses parents ont choisi ce nom.
 
 ## Voir aussi
 
-Sa maison : [[Yaʿaziyyahu|Yaʿăziyyāhū]] son père.
+Sa maison : [[Yaʿaziyyahu|YaʿăziYYāhū]] son père.
 
 Ses frères : [[Beno|Bənō]], [[Shoham]] et [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]].
 

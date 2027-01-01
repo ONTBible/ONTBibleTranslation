@@ -14,7 +14,7 @@
 
 ## Un nom que les copistes ont corrigé
 
-Dans le texte hébreu, les lettres de son nom sont כלהי. Une note des copistes demande de lire autrement : Kəlūhū. La dernière lettre change, et une autre s'ajoute au milieu. ==On n'est donc pas sûr du nom de cet homme.== Il est de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], sixième sur vingt-sept, après [[Bedeyah|Bédəyāh]] (*Esdras* 10:35). Il avait épousé une femme d'un autre peuple.
+Dans le texte hébreu, les lettres de son nom sont כלהי. Une note des copistes demande de lire autrement : Kəlūhū. La dernière lettre change, et une autre s'ajoute au milieu. ==On n'est donc pas sûr du nom de cet homme.== Il est de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], sixième sur vingt-sept, après [[Bedeyah|BédəYāh]] (*Esdras* 10:35). Il avait épousé une femme d'un autre peuple.
 
 ## D'où nous le savons
 

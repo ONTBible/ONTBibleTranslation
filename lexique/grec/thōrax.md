@@ -11,7 +11,7 @@
 
 Une cuirasse de bronze, une casaque de lin, une cotte d'écailles : ce qui protège le buste du combattant est le (*thōrax* / θώραξ). Le nom a passé ensuite à ce qu'elle couvre, la poitrine. Notre « thorax » n'a gardé que ce second sens.
 
-La lettre aux Éphésiens dit comment s'équiper pour tenir debout : « *ayant revêtu le* thōraka *de la* **tsədāqāh** » (*Éphésiens* 6:14). L'image vient de [[Yeshaʿyahu|Yəshaʿyāhū]], où c'est **YHWH** qui s'équipe : « *il revêtit la* **tsədāqāh** *comme une cuirasse* » (*Ésaïe* 59:17). L'hébreu y dit (*shiřyān* / שִׁרְיָן | *thōrax* / θώραξ).
+La lettre aux Éphésiens dit comment s'équiper pour tenir debout : « *ayant revêtu le* thōraka *de la* **tsədāqāh** » (*Éphésiens* 6:14). L'image vient de [[Yeshaʿyahu|YəshaʿYāhū]], où c'est **YHWH** qui s'équipe : « *il revêtit la* **tsədāqāh** *comme une cuirasse* » (*Ésaïe* 59:17). L'hébreu y dit (*shiřyān* / שִׁרְיָן | *thōrax* / θώραξ).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] taille la pièce autrement pour les Thessaloniciens : « *un* thōraka *de confiance et d'amour* » (*1 Thessaloniciens* 5:8).
 

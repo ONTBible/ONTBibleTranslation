@@ -24,7 +24,7 @@ Ils entrent ensemble dans la maison du [[Baʿal]], pleine de monde. [[Yehuʾ|Yé
 
 On apprend bien plus tard ce qu'il avait demandé à ses enfants. Ne pas boire de vin. Ne pas bâtir de maison, ne pas semer, ne pas planter de vigne. Vivre toujours sous la tente (*Jérémie* 35:6-7).
 
-Au temps de [[Yehoyaqim|Yəhōyāqīm]], **mèlèkh** de [[Yehudah|Yəhūdāh]], [[Yirmeyahu|Yiřməyāhū]] invite toute la famille et pose devant elle des coupes de vin. ==Elle refuse, parce que Yōnādāv l'a défendu.== **YHWH** la donne en exemple à [[Yehudah|Yəhūdāh]], qui n'écoute pas. Il promet qu'il y aura toujours un descendant de Yōnādāv pour se tenir devant lui (*Jérémie* 35:19).
+Au temps de [[Yehoyaqim|Yəhōyāqīm]], **mèlèkh** de [[Yehudah|Yəhūdāh]], [[Yirmeyahu|YiřməYāhū]] invite toute la famille et pose devant elle des coupes de vin. ==Elle refuse, parce que Yōnādāv l'a défendu.== **YHWH** la donne en exemple à [[Yehudah|Yəhūdāh]], qui n'écoute pas. Il promet qu'il y aura toujours un descendant de Yōnādāv pour se tenir devant lui (*Jérémie* 35:19).
 
 ## Voir aussi
 

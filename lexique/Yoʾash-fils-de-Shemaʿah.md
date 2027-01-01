@@ -28,7 +28,7 @@ Son frère : [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]].
 Cinq autres personnes le portent.
 
 - [[Yoʾash-fils-d-ʾAḥʾav|Yōʾāsh, fils d'ʾAḥʾāv]]
-- [[Yoʾash|Yōʾāsh, fils d'ʾĂḥazyāhū]]
+- [[Yoʾash|Yōʾāsh, fils d'ʾĂḥazYāhū]]
 - [[Yoʾash-fils-de-Shelah|Yōʾāsh, fils de Shélāh]]
 - [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh, fils de Yəhōʾāḥāz]]
 - [[Yoʾash-pere-de-Gidʿon|Yōʾāsh, père de Gidʿōn]]

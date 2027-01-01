@@ -16,7 +16,7 @@
 
 ## Le quatrième chef de chantier
 
-Məshullām est un [[Lewi|Léwī]] de la branche de [[Qehat|Qəhāth]]. Avec [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh]], il dirige les réparations du Temple sous [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Chroniques* 34:12). Un autre [[Meshullam-grand-pere-de-Shafan|Məshullām]] touche à la même histoire : c'est le grand-père de [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], le scribe qui apporte l'argent des travaux (*2 Rois* 22:3). Rien ne dit que les deux hommes sont parents.
+Məshullām est un [[Lewi|Léwī]] de la branche de [[Qehat|Qəhāth]]. Avec [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh]], il dirige les réparations du Temple sous [[Yoʾshiyyahu|YoʾshiYYāhū]] (*2 Chroniques* 34:12). Un autre [[Meshullam-grand-pere-de-Shafan|Məshullām]] touche à la même histoire : c'est le grand-père de [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], le scribe qui apporte l'argent des travaux (*2 Rois* 22:3). Rien ne dit que les deux hommes sont parents.
 
 ## Le même nom
 
@@ -25,16 +25,16 @@ Məshullām est un [[Lewi|Léwī]] de la branche de [[Qehat|Qəhāth]]. Avec [[Z
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām de la famille d'ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām de la famille de Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām de la famille de Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, debout à gauche de ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, envoyé vers ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, fils d'ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, fils d'ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, fils de Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, fils de Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, fils de Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grand-père de Shāfān]]

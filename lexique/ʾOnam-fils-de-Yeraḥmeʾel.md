@@ -1,4 +1,4 @@
-# ʾŌnām, fils de Yəřaḥməʾél
+# ʾŌnām, fils de YəřaḥməʾÉl
 
 ## Prononciation
 
@@ -13,15 +13,15 @@
 
 ## La plus longue branche
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] a six fils. Pour quatre d'entre eux, on ne lit que le nom. ʾŌnām, le fils de la deuxième femme, a droit à presque toute la suite.
+[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] a six fils. Pour quatre d'entre eux, on ne lit que le nom. ʾŌnām, le fils de la deuxième femme, a droit à presque toute la suite.
 
 Il a deux fils, [[Shammay-fils-d-ʾOnam|Shammay]] et [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] (*1 Chroniques* 2:28). La lignée de [[Shammay-fils-d-ʾOnam|Shammay]] continue pendant des générations, jusqu'au bout de la liste (*1 Chroniques* 2:41). Celle de [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] se ferme plus tôt.
 
 ## Voir aussi
 
-Ses parents : [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] son père et [[ʿAtarah|ʿĂtāřāh]] sa mère.
+Ses parents : [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] son père et [[ʿAtarah|ʿĂtāřāh]] sa mère.
 
-Ses frères : [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]] et [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]].
+Ses frères : [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]] et [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]].
 
 Ses enfants : [[Shammay-fils-d-ʾOnam|Shammay]] et [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]].
 

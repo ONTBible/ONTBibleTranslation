@@ -15,7 +15,7 @@
 
 [[Mosheh|Moshèh]] envoie douze hommes voir le pays de [[Kenaʿan|Kənaʿan]]. Ils montent jusqu'à [[Ḥevron|Ḥèvřōn]], puis arrivent dans ce vallon. C'est le temps des premiers raisins.
 
-Ils coupent une branche avec une seule grappe. ==Il faut deux hommes et une perche pour la porter.== Ils prennent aussi des grenades et des figues (*Nombres* 13:23). « *On appela ce lieu le vallon d'ʾÈshkōl, à cause de la grappe que les fils de [[Yisraʾel|Yisřāʾél]] y avaient coupée* » (*Nombres* 13:24).
+Ils coupent une branche avec une seule grappe. ==Il faut deux hommes et une perche pour la porter.== Ils prennent aussi des grenades et des figues (*Nombres* 13:23). « *On appela ce lieu le vallon d'ʾÈshkōl, à cause de la grappe que les fils de [[Yisraʾel|YisřāʾÉl]] y avaient coupée* » (*Nombres* 13:24).
 
 Quarante jours après leur départ, ils montrent les fruits au peuple (*Nombres* 13:25-26). Le pays est bon. Mais ils parlent aussi de ses villes fortes et de ses hommes immenses, et le peuple ne veut plus y aller. Plus tard, [[Mosheh|Moshèh]] rappellera ce vallon pour dire comment le courage est tombé (*Nombres* 32:9).
 

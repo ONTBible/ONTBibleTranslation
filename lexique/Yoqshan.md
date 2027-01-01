@@ -28,7 +28,7 @@ Ces deux noms sont aussi ceux de peuples marchands d'Arabie. Dans une autre list
 
 Ses parents : [[ʾAvraham|ʾAvřāhām]] son père et [[Qeturah|Qətūřāh]] sa mère.
 
-Ses frères : [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Medan|Mədān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] et [[Shuaḥ|Shūaḥ]].
+Ses frères : [[Yishmaʿeʾl|YishmāʿÉʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Medan|Mədān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] et [[Shuaḥ|Shūaḥ]].
 
 Ses enfants : [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]] et [[Dedan-fils-de-Yoqshan|Dədān]].
 

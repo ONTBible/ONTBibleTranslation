@@ -18,7 +18,7 @@ La famille de Bétsāy rentre de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāv
 
 Une autre personne le porte.
 
-- [[Betsay-chef-du-peuple-sous-Neḥemyah|Bétsāy, chef du peuple sous Nəḥèmyāh]]
+- [[Betsay-chef-du-peuple-sous-Neḥemyah|Bétsāy, chef du peuple sous NəḥèmYāh]]
 
 ## D'où nous le savons
 

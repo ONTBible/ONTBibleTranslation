@@ -32,7 +32,7 @@ Dans les récits sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], le mot change de place.
 
 ### Un nom
 
-Une fois, *amēn* désigne quelqu'un. La lettre à l'assemblée de [[Laodikeia]] commence par : « *Voici ce que dit l'*Amēn*, le témoin fidèle et vrai* » (*Apocalypse* 3:14). [[Yeshaʿyahu|Yəshaʿyāhū]] parlait déjà de l'**ʾĔlohīm** de l'*ʾāmén* (*Ésaïe* 65:16), celui par qui l'on jure parce qu'il tient.
+Une fois, *amēn* désigne quelqu'un. La lettre à l'assemblée de [[Laodikeia]] commence par : « *Voici ce que dit l'*Amēn*, le témoin fidèle et vrai* » (*Apocalypse* 3:14). [[Yeshaʿyahu|YəshaʿYāhū]] parlait déjà de l'**ʾĔlohīm** de l'*ʾāmén* (*Ésaïe* 65:16), celui par qui l'on jure parce qu'il tient.
 
 ## D'où nous le savons
 

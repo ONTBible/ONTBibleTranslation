@@ -13,9 +13,9 @@
 
 ## Une ferme à ʾĀvél Məḥōlāh
 
-Shāfāt est le père d'[[ʾElishaʿ|ʾĔlīshāʿ]]. La famille vit à [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]]. Elle a de la terre et des bêtes : quand [[ʾEliyyahu|ʾÉliyyāhū]] arrive, douze paires de bœufs labourent, et le fils mène la dernière (*1 Rois* 19:19).
+Shāfāt est le père d'[[ʾElishaʿ|ʾĔlīshāʿ]]. La famille vit à [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]]. Elle a de la terre et des bêtes : quand [[ʾEliyyahu|ʾÉliYYāhū]] arrive, douze paires de bœufs labourent, et le fils mène la dernière (*1 Rois* 19:19).
 
-[[ʾEliyyahu|ʾÉliyyāhū]] jette son manteau sur le jeune homme. C'est un appel à le suivre. [[ʾElishaʿ|ʾĔlīshāʿ]] demande une seule chose : « *Que j'embrasse mon père et ma mère, et j'irai derrière toi* » (*1 Rois* 19:20). Puis il tue sa paire de bœufs, fait un repas pour les gens, et part.
+[[ʾEliyyahu|ʾÉliYYāhū]] jette son manteau sur le jeune homme. C'est un appel à le suivre. [[ʾElishaʿ|ʾĔlīshāʿ]] demande une seule chose : « *Que j'embrasse mon père et ma mère, et j'irai derrière toi* » (*1 Rois* 19:20). Puis il tue sa paire de bœufs, fait un repas pour les gens, et part.
 
 ## « Fils de Shāfāt »
 
@@ -32,7 +32,7 @@ Son fils : [[ʾElishaʿ|ʾĔlīshāʿ]].
 Quatre autres personnes le portent.
 
 - [[Shafat-de-la-tribu-de-Gad|Shāfāt de la tribu de Gād]]
-- [[Shafat-fils-de-Shemaʿyah|Shāfāt, fils de Shəmaʿyāh]]
+- [[Shafat-fils-de-Shemaʿyah|Shāfāt, fils de ShəmaʿYāh]]
 - [[Shafat-fils-de-ʿAdlay|Shāfāt, fils de ʿAdlāy]]
 - [[Shafat-fils-de-Ḥori|Shāfāt, fils de Ḥōřī]]
 

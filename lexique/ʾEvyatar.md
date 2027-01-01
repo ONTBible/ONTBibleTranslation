@@ -33,7 +33,7 @@ Ils écoutent ce qui se dit au palais. Leurs fils, [[ʾAḥimaʿats-fils-de-Tsad
 
 ## Le mauvais choix
 
-[[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniyyāh]] veut régner et prépare un grand repas. ʾÈvyāthāř le soutient, avec [[Yoʾav|Yōʾāv]], le chef de l'armée. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] reste de l'autre côté (*1 Rois* 1:7-8). C'est [[Shelomoh|Shəlomoh]] qui devient **mèlèkh**.
+[[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniYYāh]] veut régner et prépare un grand repas. ʾÈvyāthāř le soutient, avec [[Yoʾav|Yōʾāv]], le chef de l'armée. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] reste de l'autre côté (*1 Rois* 1:7-8). C'est [[Shelomoh|Shəlomoh]] qui devient **mèlèkh**.
 
 [[Shelomoh|Shəlomoh]] dit à ʾÈvyāthāř qu'il mérite la mort. Il le laisse pourtant en vie, parce qu'il a porté le coffre devant [[Dawid|Dāwid]] et partagé toutes ses peines. Il l'envoie sur ses champs, à [[ʿAnatot|ʿĂnāthōth]], et donne sa place à [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. Le récit y voit s'accomplir une parole de **YHWH** contre la maison de [[ʿEli-kohen-à-Shiloh|ʿÉlī]] (*1 Rois* 2:26-27).
 

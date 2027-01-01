@@ -14,7 +14,7 @@
 
 ## Quatre noms dans un verset
 
-Le verset tient en quatre noms : [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]] et Ḥèvèř (*1 Chroniques* 8:17). Ce sont des fils d'[[ʾElpaʿal|ʾÈlpaʿal]], de la tribu de [[Binyamin|Binyāmin]], une famille installée à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 8:28).
+Le verset tient en quatre noms : [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]] et Ḥèvèř (*1 Chroniques* 8:17). Ce sont des fils d'[[ʾElpaʿal|ʾÈlpaʿal]], de la tribu de [[Binyamin|Binyāmin]], une famille installée à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 8:28).
 
 On connaît mieux [[Ḥever-le-Qeni|un autre Ḥèvèř]]. C'est dans la tente de sa **ʾishshāh**, [[Yaʿel|Yāʿél]], que le chef ennemi [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] est venu se cacher (*Juges* 4:17).
 
@@ -22,7 +22,7 @@ On connaît mieux [[Ḥever-le-Qeni|un autre Ḥèvèř]]. C'est dans la tente d
 
 Sa maison : [[ʾElpaʿal|ʾÈlpaʿal]] son père.
 
-Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## Le même nom
 

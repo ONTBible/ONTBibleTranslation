@@ -26,7 +26,7 @@ Agrippas et [[Bernike|Bernikē]] entrent dans la salle en grand appareil, au mil
 
 ## Une question à laquelle le roi ne répond pas
 
-[[Festos|Fēstos]] crie que [[Shaʾul-de-Tarsos|Shāʾūl]] est fou. [[Shaʾul-de-Tarsos|Shāʾūl]] se tourne vers Agrippas. Le roi sait tout cela, dit-il, car « *cela ne s'est pas passé dans un coin* » (*Actes* 26:26). Et il lui demande en face : « *T'appuies-tu, roi Agrippas, sur les **nəvīʾīm** ? Je sais que tu t'appuies sur eux* » (*Actes* 26:27). Les **nəvīʾīm** sont ceux qui ont porté la parole de **YHWH** à [[Yisraʾel|Yisřāʾél]].
+[[Festos|Fēstos]] crie que [[Shaʾul-de-Tarsos|Shāʾūl]] est fou. [[Shaʾul-de-Tarsos|Shāʾūl]] se tourne vers Agrippas. Le roi sait tout cela, dit-il, car « *cela ne s'est pas passé dans un coin* » (*Actes* 26:26). Et il lui demande en face : « *T'appuies-tu, roi Agrippas, sur les **nəvīʾīm** ? Je sais que tu t'appuies sur eux* » (*Actes* 26:27). Les **nəvīʾīm** sont ceux qui ont porté la parole de **YHWH** à [[Yisraʾel|YisřāʾÉl]].
 
 ==Agrippas ne dit ni oui ni non.== Il répond : « *Pour un peu, tu me persuades de faire le* khristianos » (*Actes* 26:28). Ce mot grec désigne ceux qui suivent l'Oint. On peut entendre une moquerie, ou un homme touché. Le texte ne tranche pas. [[Shaʾul-de-Tarsos|Shāʾūl]] répond qu'il souhaite que tous ceux qui l'écoutent deviennent comme lui, « *sauf ces chaînes* » (*Actes* 26:29).
 

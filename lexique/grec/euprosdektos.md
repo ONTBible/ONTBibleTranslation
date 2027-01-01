@@ -13,7 +13,7 @@ Un don qu'on reçoit volontiers est (*euprosdektos* / εὐπρόσδεκτος)
 
 Le Nouveau Testament aussi. La première lettre de [[Kefaʾ|Kéfāʾ]] parle de « *sacrifices de la* **řūaḥ**, euprosdektous *à* **ʾĔlohīm** » (*1 Pierre* 2:5). [[Shaʾul-de-Tarsos|Shāʾūl]] espère que « *l'offrande des* **gōyim** *soit* euprosdektos » (*Romains* 15:16). Il demande aussi qu'on prie pour que son service à [[Yerushalayim|Yəřūshālayim]] soit reçu de cette façon (*Romains* 15:31).
 
-Le mot peut enfin se dire d'un moment. [[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Au temps favorable je t'ai écouté* ». Le grec y porte un mot simple, *dektos*. Il enchaîne avec le mot composé : « *Voici maintenant le temps* euprosdektos, *voici maintenant le jour de la délivrance* » (*2 Corinthiens* 6:2).
+Le mot peut enfin se dire d'un moment. [[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|YəshaʿYāhū]] : « *Au temps favorable je t'ai écouté* ». Le grec y porte un mot simple, *dektos*. Il enchaîne avec le mot composé : « *Voici maintenant le temps* euprosdektos, *voici maintenant le jour de la délivrance* » (*2 Corinthiens* 6:2).
 
 ## D'où nous le savons
 

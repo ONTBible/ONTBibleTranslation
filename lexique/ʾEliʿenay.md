@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*ʾĔlīʿénay* / אֱלִיעֵינַי). C'est sans doute une forme courte d'ʾÈlyōʿénay, « vers **YHWH** sont mes yeux ».
+(*ʾĔlīʿénay* / אֱלִיעֵינַי). C'est sans doute une forme courte d'ʾÈlYōʿénay, « vers **YHWH** sont mes yeux ».
 
 ## Le quatrième fils
 
@@ -19,7 +19,7 @@
 
 Sa maison : [[Shimʿi-pere-de-Yaqim|Shimʿī]] son père.
 
-Ses frères : [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]], [[Beraʾyah|Bəřāʾyāh]] et [[Shimrat|Shimřāth]].
+Ses frères : [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]], [[Beraʾyah|BəřāʾYāh]] et [[Shimrat|Shimřāth]].
 
 ## D'où nous le savons
 

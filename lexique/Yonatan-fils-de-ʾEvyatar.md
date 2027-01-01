@@ -25,9 +25,9 @@ Un garçon les a vus. Ils courent jusqu'à [[Baḥurim|Baḥūřīm]] et descend
 
 ## La nouvelle qui vide la table
 
-Des années plus tard, [[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] veut régner. Il donne un grand repas près de [[ʿEn-Rogel|ʿÉn-Řogél]], la source où Yōnāthān avait attendu. [[ʾEvyatar|ʾÈvyāthāř]] est de son côté.
+Des années plus tard, [[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniYYāhū]] veut régner. Il donne un grand repas près de [[ʿEn-Rogel|ʿÉn-Řogél]], la source où Yōnāthān avait attendu. [[ʾEvyatar|ʾÈvyāthāř]] est de son côté.
 
-On finit de manger. La ville fait un bruit étrange. Yōnāthān arrive. « *Entre, tu es un homme de valeur, tu annonces du **tōv*** », lui dit [[ʾAdoniyyah|ʾĂdoniyyāhū]] (*1 Rois* 1:42). Il attend une bonne nouvelle.
+On finit de manger. La ville fait un bruit étrange. Yōnāthān arrive. « *Entre, tu es un homme de valeur, tu annonces du **tōv*** », lui dit [[ʾAdoniyyah|ʾĂdoniYYāhū]] (*1 Rois* 1:42). Il attend une bonne nouvelle.
 
 Il répond que non : « *Notre seigneur le roi* [[Dawid|Dāwid]] *a fait roi* [[Shelomoh|Shəlomoh]] » (1:43). Et il raconte tout : la mule du roi, l'huile versée à la source de [[Giḥon-source-de-Yerushalayim|Giḥōn]], la ville en joie, le nouveau roi déjà assis sur le trône. Les invités tremblent. Ils se lèvent, et chacun s'en va de son côté (1:44-49).
 
@@ -42,20 +42,20 @@ Son père : [[ʾEvyatar|ʾÈvyāthāř]]. Un autre fils d'[[ʾEvyatar|ʾÈvyāth
 Quinze autres personnes le portent, sous sa forme courte ou sa forme longue.
 
 - [[Yehonatan|Yəhōnāthān, fils de Shāʾūl]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la famille de Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la famille de ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, envoyé par Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, fils de Géřəshom]]
 - [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān, fils de Shimʿāh]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, fils de ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, fils de ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, le scribe]]
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān de la famille de Mallūkh]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, fils de Qāřéaḥ]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, fils de Shəmaʿyāh]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, fils de ShəmaʿYāh]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, fils de Yādāʿ]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, fils de ʿĂsāhʾél]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, fils de ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, le Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, père de ʿÈvèd]]
-- [[Yonatan|Yōnāthān ben ʿUzzīʾél]]
+- [[Yonatan|Yōnāthān ben ʿUzzīʾÉl]]
 
 ## D'où nous le savons
 

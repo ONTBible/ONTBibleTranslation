@@ -16,7 +16,7 @@ Le verset suivant reprend le verbe pour **ʾĔlohīm** : il **kālāh** son ouvr
 
 ## Le même mot dans la tente du désert
 
-Longtemps après, un autre ouvrage arrive à son terme : la tente que les fils de [[Yisraʾel|Yisřāʾél]] ont construite dans le désert. Mets les deux phrases l'une sous l'autre.
+Longtemps après, un autre ouvrage arrive à son terme : la tente que les fils de [[Yisraʾel|YisřāʾÉl]] ont construite dans le désert. Mets les deux phrases l'une sous l'autre.
 
 - Genèse 2:2 : *wa-yəkhal ʾĔlohīm … məlaʾkhtō*, « *et* **ʾĔlohīm** **kālāh** *… son ouvrage* ».
 - Exode 40:33 : *wa-yəkhal [[Mosheh|Moshèh]] ʾèth ha-məlāʾkhāh*, « *et* [[Mosheh|Moshèh]] **kālāh** *l'ouvrage* ».
@@ -29,13 +29,13 @@ Un peu plus haut, [[Mosheh|Moshèh]] a vu tout l'ouvrage, « *et voici* », et
 
 Jusqu'ici, tout est lumineux. Mais retourne le mot, et le voici dans le désert, avec une mère et son enfant : « *l'eau de l'outre fut* **kālāh** » (Genèse 21:15). Il n'y a plus d'eau. [[Hagar|Hāgāř]] pose le petit sous un buisson.
 
-Même verbe chez une veuve affamée, au temps de [[ʾEliyyahu|ʾÉliyyāhū]] : la jarre de farine « *ne sera pas* **kālāh** » (1 Rois 17:14). Et même verbe encore quand **YHWH**, en colère, dit de son peuple : je vais les **kālāh** (Exode 32:10). Là, il faut traduire « exterminer ».
+Même verbe chez une veuve affamée, au temps de [[ʾEliyyahu|ʾÉliYYāhū]] : la jarre de farine « *ne sera pas* **kālāh** » (1 Rois 17:14). Et même verbe encore quand **YHWH**, en colère, dit de son peuple : je vais les **kālāh** (Exode 32:10). Là, il faut traduire « exterminer ».
 
 Compléter, épuiser, détruire : le français prend trois mots. L'hébreu n'en a qu'un, parce qu'il ne regarde qu'une chose, ==le bout==. Ce qu'on trouve au bout, une maison finie ou une outre vide, c'est la phrase qui le dit. Voilà pourquoi le mot reste en hébreu.
 
 ## Le nom, et un mot voisin
 
-Il existe aussi un nom, *kālāh*, écrit de la même façon. Il dit le terme atteint, et presque toujours une destruction complète. [[Yirmeyahu|Yiřməyāhū]] le nie pour son peuple : **YHWH** fera *kālāh* de tous les **gōyim**, « *mais de toi, je ne ferai pas* kālāh » (Jérémie 30:11).
+Il existe aussi un nom, *kālāh*, écrit de la même façon. Il dit le terme atteint, et presque toujours une destruction complète. [[Yirmeyahu|YiřməYāhū]] le nie pour son peuple : **YHWH** fera *kālāh* de tous les **gōyim**, « *mais de toi, je ne ferai pas* kālāh » (Jérémie 30:11).
 
 Un mot de la même famille, *killāyōn*, dit l'usure et la ruine : les yeux qui s'éteignent à force d'attendre (Deutéronome 28:65), la fin décidée (Ésaïe 10:22).
 

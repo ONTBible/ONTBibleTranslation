@@ -25,7 +25,7 @@ Il faut voir ce que fait un tel nom. ==On le prononcera chaque jour== — et cha
 
 Le verset dit : *sikkél ʾèth-yādāw kī Mənashshèh ha-bəkhōř*. Le *kī* peut se lire ==car== — il fallait croiser les mains, puisque l'aîné avait été placé à droite — ou ==bien que== — il les croisa, alors que Mənashshèh était l'aîné. Le texte ne tranche pas.
 
-[[Yosef-fils-de-Yaʿaqov|Yōséf]] veut corriger le geste. Le père refuse : « *je sais, mon fils, je sais ; lui aussi deviendra un peuple, et lui aussi sera grand ; mais son frère, le plus petit, sera plus grand que lui* » (48:19). Puis il les dote, et la dotation devient une formule : « *par toi [[Yisraʾel|Yisřāʾél]] dotera, en disant : qu'**ʾĔlohīm** te place comme [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] et comme Mənashshèh* » — ==et il mit [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] devant Mənashshèh== (48:20).
+[[Yosef-fils-de-Yaʿaqov|Yōséf]] veut corriger le geste. Le père refuse : « *je sais, mon fils, je sais ; lui aussi deviendra un peuple, et lui aussi sera grand ; mais son frère, le plus petit, sera plus grand que lui* » (48:19). Puis il les dote, et la dotation devient une formule : « *par toi [[Yisraʾel|YisřāʾÉl]] dotera, en disant : qu'**ʾĔlohīm** te place comme [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] et comme Mənashshèh* » — ==et il mit [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] devant Mənashshèh== (48:20).
 
 ## Sur les genoux de Yōséf
 
@@ -37,7 +37,7 @@ Le verset dit : *sikkél ʾèth-yādāw kī Mənashshèh ha-bəkhōř*. Le *kī*
 
 ## Voir aussi
 
-La tribu qui sort de lui : [[Menashsheh|Mənashshèh]]. Le même **shém**, porté par un roi de [[Yehudah|Yəhūdāh]] : [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, fils de Ḥizqiyyāhū]].
+La tribu qui sort de lui : [[Menashsheh|Mənashshèh]]. Le même **shém**, porté par un roi de [[Yehudah|Yəhūdāh]] : [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, fils de ḤizqiYYāhū]].
 
 Son frère : [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Celui qui croise les mains : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Le pays où il naît : [[Mitsřayim]].
 
@@ -47,7 +47,7 @@ Trois autres personnes le portent.
 
 - [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh de la famille de Paḥath Mōʾāv]]
 - [[Menashsheh-de-la-famille-de-Ḥashum|Mənashshèh de la famille de Ḥāshum]]
-- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, fils de Ḥizqiyyāhū]]
+- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, fils de ḤizqiYYāhū]]
 
 ## D'où nous le savons
 

@@ -20,7 +20,7 @@ Géřāʾ est le quatrième des dix fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmi
 
 ## « Fils de Géřāʾ »
 
-Au temps des **shofətīm**, [[Yisraʾel|Yisřāʾél]] paie un tribut à [[ʿEglon|ʿÈglōn]], **mèlèkh** de [[Moʾav|Mōʾāv]]. Celui qui le porte est « *[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], fils de Géřāʾ* », un gaucher de la tribu de [[Binyamin|Binyāmin]]. Il cache une épée sous son vêtement et tue le roi (*Juges* 3:15-21).
+Au temps des **shofətīm**, [[Yisraʾel|YisřāʾÉl]] paie un tribut à [[ʿEglon|ʿÈglōn]], **mèlèkh** de [[Moʾav|Mōʾāv]]. Celui qui le porte est « *[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], fils de Géřāʾ* », un gaucher de la tribu de [[Binyamin|Binyāmin]]. Il cache une épée sous son vêtement et tue le roi (*Juges* 3:15-21).
 
 Des siècles séparent les deux hommes. « Fils de Géřāʾ » veut peut-être dire ici « de la famille de Géřāʾ », à moins que le père d'[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] ait porté le même nom que l'ancêtre. Au temps de [[Dawid|Dāwid]], il y a encore un Géřāʾ dans la tribu : son fils [[Shimʿi-fils-de-Geraʾ|Shimʿī]] insulte le **mèlèkh** en fuite (*2 Samuel* 16:5).
 
@@ -28,7 +28,7 @@ Des siècles séparent les deux hommes. « Fils de Géřāʾ » veut peut-êtr
 
 Sa maison : [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] son père.
 
-Ses frères : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] et [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Ses frères : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] et [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 Peut-être son descendant : [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]].
 

@@ -32,7 +32,7 @@ Devant dix anciens, Boʿaz expose : le champ d'[[ʾĔlīmèlèkh]] est à rachet
 
 L'homme qui ne veut pas faire vivre le **shém** d'un mort ==n'a pas de **shém** dans le récit==. Le corpus ne le souligne pas ; il le fait.
 
-Boʿaz prend [[Rut|Řūth]] pour **ʾishshāh**, « *pour que le **shém** du mort ne soit pas retranché d'entre ses frères* ». Tout le peuple et les anciens le bénissent : que l'**ʾishshāh** soit comme [[Řāḥél]] et [[Léʾāh]], qui ont bâti la maison d'[[Yisřāʾél]] (*Ruth* 4:11).
+Boʿaz prend [[Rut|Řūth]] pour **ʾishshāh**, « *pour que le **shém** du mort ne soit pas retranché d'entre ses frères* ». Tout le peuple et les anciens le bénissent : que l'**ʾishshāh** soit comme [[Řāḥél]] et [[Léʾāh]], qui ont bâti la maison d'[[YisřāʾÉl]] (*Ruth* 4:11).
 
 ### Après lui
 
@@ -52,7 +52,7 @@ Le nom s'écrit de deux façons : (*Boes* / Βόες) en *Matthieu* 1:5, (*Boos*
 
 ## Voir aussi
 
-Sa maison : [[Rut|Řūth]], sa **ʾishshāh**, [[ʿŌvéd]] son fils, [[Yishai|Yishay]] et [[Dāwid]] après lui. Sa mère selon *Mattithyāhū* : [[Řāḥāv]].
+Sa maison : [[Rut|Řūth]], sa **ʾishshāh**, [[ʿŌvéd]] son fils, [[Yishai|Yishay]] et [[Dāwid]] après lui. Sa mère selon *MattithYāhū* : [[Řāḥāv]].
 
 Celle qui l'a mis en mouvement : [[Naʿomi|Noʿŏmī]].
 

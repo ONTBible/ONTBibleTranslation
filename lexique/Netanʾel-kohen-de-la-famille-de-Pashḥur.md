@@ -1,4 +1,4 @@
-# Nəthanʾél, kohén de la famille de Pashḥūř
+# NəthanʾÉl, kohén de la famille de Pashḥūř
 
 ## Prononciation
 
@@ -11,28 +11,28 @@
 
 ## Le **Shém**
 
-(*Nəthanʾél* / נְתַנְאֵל) veut dire « **ʾÉl** a donné ». **ʾÉl** est un nom de Dieu.
+(*NəthanʾÉl* / נְתַנְאֵל) veut dire « **ʾÉl** a donné ». **ʾÉl** est un nom de Dieu.
 
 ## Devant les chefs de famille
 
 L'enquête sur les mariages avec des étrangères a commencé le premier jour du dixième mois, en hiver. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] siège avec des chefs de famille. Les hommes concernés viennent à date fixée, avec les anciens et les juges de leur ville (*Esdras* 10:14-16).
 
-Nəthanʾél a dû passer devant eux. C'est un **kohén**, de la famille de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. Son nom est noté entre [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl]] et [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Esdras* 10:22).
+NəthanʾÉl a dû passer devant eux. C'est un **kohén**, de la famille de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. Son nom est noté entre [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl]] et [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Esdras* 10:22).
 
 ## Le même nom
 
 Dix autres personnes le portent.
 
-- [[Netanʾel-de-Kana-en-Galil|Nəthanʾél de Kana en Gālīl]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél de la seconde famille de Yədaʿyāh]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél, chef sous Yəhōshāfāt]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél, fils de Tsūʿāř]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél, fils de Yishay]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél, fils de ʿOvéd ʾĔdōm]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél, frère de Kōnanyāhū]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél, kohén à la trompette]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél, musicien à la fête du mur]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél, père du scribe Shəmaʿyāh]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl de Kana en Gālīl]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl de la seconde famille de YədaʿYāh]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, chef sous Yəhōshāfāt]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, fils de Tsūʿāř]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl, fils de Yishay]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl, fils de ʿOvéd ʾĔdōm]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl, frère de KōnanYāhū]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl, kohén à la trompette]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl, musicien à la fête du mur]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl, père du scribe ShəmaʿYāh]]
 
 ## D'où nous le savons
 

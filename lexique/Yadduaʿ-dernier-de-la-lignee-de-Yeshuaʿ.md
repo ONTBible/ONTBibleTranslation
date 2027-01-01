@@ -27,7 +27,7 @@ Sa maison : [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] son père.
 
 Une autre personne le porte.
 
-- [[Yadduaʿ-chef-du-peuple-sous-Neḥemyah|Yaddūaʿ, chef du peuple sous Nəḥèmyāh]]
+- [[Yadduaʿ-chef-du-peuple-sous-Neḥemyah|Yaddūaʿ, chef du peuple sous NəḥèmYāh]]
 
 ## D'où nous le savons
 

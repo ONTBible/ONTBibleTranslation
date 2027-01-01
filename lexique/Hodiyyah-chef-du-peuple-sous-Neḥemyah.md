@@ -1,4 +1,4 @@
-# Hōdiyyāh, chef du peuple sous Nəḥèmyāh
+# HōdiYYāh, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -9,21 +9,21 @@
 
 ## Le **Shém**
 
-(*Hōdiyyāh* / הוֹדִיָּה) veut dire « ma splendeur est Yāh ». Yāh est une forme courte de **YHWH**.
+(*HōdiYYāh* / הוֹדִיָּה) veut dire « ma splendeur est Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Hors des Ləwiyyim
 
-Deux [[Lewi|Ləwiyyim]] appelés Hōdiyyāh ont déjà scellé l'engagement quand on arrive aux chefs du peuple. Celui-ci est le quinzième de ces chefs, devant [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Néhémie* 10:19 (10:18)).
+Deux [[Lewi|Ləwiyyim]] appelés HōdiYYāh ont déjà scellé l'engagement quand on arrive aux chefs du peuple. Celui-ci est le quinzième de ces chefs, devant [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Néhémie* 10:19 (10:18)).
 
-Ses deux voisins portent des noms de familles rentrées de [[Bavel|Bāvèl]]. Lui, non : aucune famille Hōdiyyāh n'est comptée au premier retour parmi le peuple. C'est donc sans doute son propre nom.
+Ses deux voisins portent des noms de familles rentrées de [[Bavel|Bāvèl]]. Lui, non : aucune famille HōdiYYāh n'est comptée au premier retour parmi le peuple. C'est donc sans doute son propre nom.
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh, Léwī nommé avec Bənīnū]]
-- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh, qui explique la tōřāh]]
-- [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh, sœur de Naḥam]]
+- [[Hodiyyah-Lewi-nomme-avec-Beninu|HōdiYYāh, Léwī nommé avec Bənīnū]]
+- [[Hodiyyah-qui-explique-la-torah|HōdiYYāh, qui explique la tōřāh]]
+- [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh, sœur de Naḥam]]
 
 ## D'où nous le savons
 

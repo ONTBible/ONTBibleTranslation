@@ -1,4 +1,4 @@
-# Yoʾshiyyāh
+# YoʾshiYYāh
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*Yoʾshiyyāh* / יֹאשִׁיָּה). Le nom veut dire « Yāh soutient ». *Yāh* est une forme courte de **YHWH**.
+(*YoʾshiYYāh* / יֹאשִׁיָּה). Le nom veut dire « Yāh soutient ». *Yāh* est une forme courte de **YHWH**.
 
 ## La maison où l'on se retrouve
 
-Des exilés rentrent de [[Bavel|Bāvèl]] avec de l'argent et de l'or. [[Zekharyah-le-naviʾ|Zəkhařyāh]] doit aller les trouver, et le verset précise l'adresse : « *la maison de Yoʾshiyyāh, fils de [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]]* » (*Zacharie* 6:10). C'est là que tout se passe.
+Des exilés rentrent de [[Bavel|Bāvèl]] avec de l'argent et de l'or. [[Zekharyah-le-naviʾ|ZəkhařYāh]] doit aller les trouver, et le verset précise l'adresse : « *la maison de YoʾshiYYāh, fils de [[Tsefanyah-pere-de-Yoʾshiyyah|TsəfanYāh]]* » (*Zacharie* 6:10). C'est là que tout se passe.
 
-À la fin, on nomme ceux dont le temple gardera le souvenir. Yoʾshiyyāh n'y est pas. On y trouve un « *Ḥén, fils de [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]]* » (*Zacharie* 6:14). *Ḥén* veut dire faveur. Est-ce un second nom de Yoʾshiyyāh, un frère, ou une façon de dire son bon accueil ? Le texte laisse le choix.
+À la fin, on nomme ceux dont le temple gardera le souvenir. YoʾshiYYāh n'y est pas. On y trouve un « *Ḥén, fils de [[Tsefanyah-pere-de-Yoʾshiyyah|TsəfanYāh]]* » (*Zacharie* 6:14). *Ḥén* veut dire faveur. Est-ce un second nom de YoʾshiYYāh, un frère, ou une façon de dire son bon accueil ? Le texte laisse le choix.
 
 ## Voir aussi
 
-Sa maison : [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]] son père.
+Sa maison : [[Tsefanyah-pere-de-Yoʾshiyyah|TsəfanYāh]] son père.
 
 ## D'où nous le savons
 

@@ -1,4 +1,4 @@
-# Zəkhařyāh, surveillant du chantier du Temple
+# ZəkhařYāh, surveillant du chantier du Temple
 
 ## Prononciation
 
@@ -11,33 +11,33 @@
 
 ## Le **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. Yāh est une forme courte de **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. Yāh est une forme courte de **YHWH**.
 
 ## Les charpentiers et les maçons
 
-Il faut refaire la charpente des bâtiments que les rois de [[Yehudah|Yəhūdāh]] ont laissés tomber en ruine (*2 Chroniques* 34:11). Zəkhařyāh dirige une partie du travail. Il est de la branche de [[Qehat|Qəhāth]], comme [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām]] (*2 Chroniques* 34:12). La même année, un [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]] est l'un des chefs du Temple (*2 Chroniques* 35:8). Le nom est presque le même, mais il s'agit sans doute d'un autre homme.
+Il faut refaire la charpente des bâtiments que les rois de [[Yehudah|Yəhūdāh]] ont laissés tomber en ruine (*2 Chroniques* 34:11). ZəkhařYāh dirige une partie du travail. Il est de la branche de [[Qehat|Qəhāth]], comme [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām]] (*2 Chroniques* 34:12). La même année, un [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū]] est l'un des chefs du Temple (*2 Chroniques* 35:8). Le nom est presque le même, mais il s'agit sans doute d'un autre homme.
 
 ## Le même nom
 
 17 autres personnes le portent.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh de la famille d'ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh de la famille de Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh de la famille de ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, chef sous Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, debout à gauche de ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, envoyé vers ʾIddō]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, fils d'ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, fils de Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, fils de Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, fils de Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, fils de Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, fils de Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, fils du Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, joueur de trompette à la fête]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, le nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, père d'ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, père de Yōḥānān]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh de la famille d'ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh de la famille de Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh de la famille de ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, chef sous Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, debout à gauche de ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, envoyé vers ʾIddō]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, fils d'ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, fils de Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, fils de Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, fils de Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, fils de Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, fils de Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, fils du Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, joueur de trompette à la fête]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, le nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, père d'ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, père de Yōḥānān]]
 
 ## D'où nous le savons
 

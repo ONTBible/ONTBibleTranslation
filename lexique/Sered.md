@@ -21,7 +21,7 @@ Ses descendants reviendront de [[Mitsrayim|Mitsřayim]] à pied, à travers le d
 
 Sa maison : [[Zevulun|Zəvūlun]] son père.
 
-Ses frères : [[ʾElon-fils-de-Zevulun|ʾÉlōn]] et [[Yaḥleʾel|Yaḥləʾél]].
+Ses frères : [[ʾElon-fils-de-Zevulun|ʾÉlōn]] et [[Yaḥleʾel|YaḥləʾÉl]].
 
 ## D'où nous le savons
 

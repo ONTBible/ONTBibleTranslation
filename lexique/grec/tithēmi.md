@@ -30,7 +30,7 @@ L'hébreu qui se tient dessous est d'abord (*sīm* / שִׂים | *tithēmi* / �
 
 ==Poser quelqu'un à une place, c'est lui donner son rang.== [[Shaʾul-de-Tarsos|Shāʾūl]] cite la promesse faite à [[ʾAvraham|ʾAvřāhām]] : « *Père de beaucoup de* **gōyim** *je t'ai* tetheika » (*Romains* 4:17). En hébreu, *Genèse* 17:5 porte là *nāthān* : « je t'ai donné » pour père.
 
-Même les temps ont leur place assignée. Les disciples demandent quand le règne sera rendu à [[Yisraʾel|Yisřāʾél]]. La réponse parle des moments « *que le Père a* etheto *sous sa propre autorité* » (*Actes* 1:7).
+Même les temps ont leur place assignée. Les disciples demandent quand le règne sera rendu à [[Yisraʾel|YisřāʾÉl]]. La réponse parle des moments « *que le Père a* etheto *sous sa propre autorité* » (*Actes* 1:7).
 
 ## D'où nous le savons
 

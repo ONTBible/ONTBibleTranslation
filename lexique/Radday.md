@@ -21,7 +21,7 @@ Quand la guerre éclate contre les [[Pelishtim|Pəlishtīm]], les trois aînés 
 
 Sa maison : [[Yishai|Yishay]] son père.
 
-Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] et [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] et [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 ## D'où nous le savons
 

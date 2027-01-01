@@ -19,7 +19,7 @@ Après les sept fils de [[Yishai|Yishay]], *1 Chroniques* nomme « *leurs sœur
 
 ## Deux cousins face à face
 
-Son fils [[ʿAmasaʾ|ʿĂmāsāʾ]] a pour père [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]]. Un livre le dit descendant de [[Yishmaʿeʾl|Yishmāʿéʾl]], l'autre l'appelle un homme de [[Yisraʾel|Yisřāʾél]].
+Son fils [[ʿAmasaʾ|ʿĂmāsāʾ]] a pour père [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]]. Un livre le dit descendant de [[Yishmaʿeʾl|YishmāʿÉʾl]], l'autre l'appelle un homme de [[Yisraʾel|YisřāʾÉl]].
 
 Quand [[ʾAvshalom|ʾAvshālōm]] se révolte contre son père [[Dawid|Dāwid]], il met [[ʿAmasaʾ|ʿĂmāsāʾ]] à la tête de son armée. En face, l'armée de [[Dawid|Dāwid]] obéit à [[Yoʾav|Yōʾāv]], le fils de [[Tseruyah|Tsəřūyāh]]. ==Les fils des deux sœurs commandent donc les deux camps.== Plus tard, [[Yoʾav|Yōʾāv]] prend [[ʿAmasaʾ|ʿĂmāsāʾ]] par la barbe comme pour l'embrasser, et le tue (*2 Samuel* 20:9-10).
 
@@ -27,7 +27,7 @@ Quand [[ʾAvshalom|ʾAvshālōm]] se révolte contre son père [[Dawid|Dāwid]],
 
 Ses parents : [[Yishai|Yishay]] son père et [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]] sa mère.
 
-Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]] et [[Tseruyah|Tsəřūyāh]].
+Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]] et [[Tseruyah|Tsəřūyāh]].
 
 Son **ʾīsh** : [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]].
 

@@ -1,4 +1,4 @@
-# Shèlèmyāh, le kohén gardien des réserves
+# ShèlèmYāh, le kohén gardien des réserves
 
 ## Prononciation
 
@@ -10,22 +10,22 @@
 
 ## Le **Shém**
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה) unit *Yāh*, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Le sens exact est discuté.
+(*ShèlèmYāh* / שֶׁלֶמְיָה) unit *Yāh*, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Le sens exact est discuté.
 
 ## Des réserves à garder
 
 Le peuple devait apporter une part de son blé, de son vin et de son huile pour ceux qui servent dans la maison de Dieu. On ne leur donnait plus rien. Ils étaient repartis travailler leurs champs (*Néhémie* 13:10).
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] les fait revenir, et les réserves se remplissent. Il faut alors des gens sûrs pour les garder. Shèlèmyāh, un **kohén**, est le premier nommé. Avec les autres, il est chargé « *de partager entre leurs frères* » (*Néhémie* 13:13).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] les fait revenir, et les réserves se remplissent. Il faut alors des gens sûrs pour les garder. ShèlèmYāh, un **kohén**, est le premier nommé. Avec les autres, il est chargé « *de partager entre leurs frères* » (*Néhémie* 13:13).
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh de la seconde famille de Bānī]]
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh, fils de Ḥănanyāh]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh, père de Yəhūkhal]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh, père de Ḥănanyāh]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh de la seconde famille de Bānī]]
+- [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh, fils de ḤănanYāh]]
+- [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh, père de Yəhūkhal]]
+- [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh, père de ḤănanYāh]]
 
 ## D'où nous le savons
 

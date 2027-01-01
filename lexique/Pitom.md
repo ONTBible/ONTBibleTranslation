@@ -13,11 +13,11 @@
 
 ## La ville des briques
 
-Un nouveau [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] règne. Il trouve les fils d'[[Yisraʾel|Yisřāʾél]] trop nombreux. Il met sur le peuple des chefs de corvée, « *pour le courber sous leurs charges* ». Le peuple bâtit pour lui deux villes de réserves, Pithom et [[Raʿamses|Řaʿamsés]] (*Exode* 1:11).
+Un nouveau [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] règne. Il trouve les fils d'[[Yisraʾel|YisřāʾÉl]] trop nombreux. Il met sur le peuple des chefs de corvée, « *pour le courber sous leurs charges* ». Le peuple bâtit pour lui deux villes de réserves, Pithom et [[Raʿamses|Řaʿamsés]] (*Exode* 1:11).
 
 Leur vie devient amère : le mortier, les briques, le travail des champs (*Exode* 1:14).
 
-Mais le calcul échoue. « *Plus on le courbait, plus il se multipliait* » (*Exode* 1:12). ==La ville porte le nom d'un dieu de [[Mitsrayim|Mitsřayim]], et ce sont les fils d'[[Yisraʾel|Yisřāʾél]] qui l'ont bâtie.== La Bible ne la nomme plus ensuite.
+Mais le calcul échoue. « *Plus on le courbait, plus il se multipliait* » (*Exode* 1:12). ==La ville porte le nom d'un dieu de [[Mitsrayim|Mitsřayim]], et ce sont les fils d'[[Yisraʾel|YisřāʾÉl]] qui l'ont bâtie.== La Bible ne la nomme plus ensuite.
 
 ## Où elle se trouve
 

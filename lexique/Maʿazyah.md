@@ -1,4 +1,4 @@
-# Maʿazyāh
+# MaʿazYāh
 
 ## Prononciation
 
@@ -9,17 +9,17 @@
 
 ## Le **Shém**
 
-(*Maʿazyāh* / מַעַזְיָה). On ne sait pas au juste ce que ce nom veut dire. Il finit par Yāh, une forme courte de **YHWH**.
+(*MaʿazYāh* / מַעַזְיָה). On ne sait pas au juste ce que ce nom veut dire. Il finit par Yāh, une forme courte de **YHWH**.
 
 ## Le dernier tour de service
 
-Sous [[Dawid|Dāwid]], les **kohănīm** servent à tour de rôle, en vingt-quatre groupes tirés au sort. Le vingt-quatrième, le dernier, s'appelle [[Maʿazyahu|Maʿazyāhū]], une forme longue du même nom (*1 Chroniques* 24:18).
+Sous [[Dawid|Dāwid]], les **kohănīm** servent à tour de rôle, en vingt-quatre groupes tirés au sort. Le vingt-quatrième, le dernier, s'appelle [[Maʿazyahu|MaʿazYāhū]], une forme longue du même nom (*1 Chroniques* 24:18).
 
-Au premier retour de [[Bavel|Bāvèl]], le quatorzième chef de **kohănīm** se nomme Maʿadyāh (*Néhémie* 12:5). À la génération suivante, la famille s'appelle Mōʿadyāh, et [[Piltay|Piltāy]] la dirige (*Néhémie* 12:17). On pense qu'il s'agit toujours de Maʿazyāh : les trois noms s'écrivent presque pareil, et la place sur la liste est la même. Le texte ne le précise pas.
+Au premier retour de [[Bavel|Bāvèl]], le quatorzième chef de **kohănīm** se nomme MaʿadYāh (*Néhémie* 12:5). À la génération suivante, la famille s'appelle MōʿadYāh, et [[Piltay|Piltāy]] la dirige (*Néhémie* 12:17). On pense qu'il s'agit toujours de MaʿazYāh : les trois noms s'écrivent presque pareil, et la place sur la liste est la même. Le texte ne le précise pas.
 
 ## Son sceau
 
-Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], Maʿazyāh est parmi les trois derniers **kohănīm** à sceller l'engagement du peuple, avec [[Bilgah-revenu-avec-Zerubbavel|Bilgay]] et [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]] (*Néhémie* 10:9 (10:8)). Ils sont vingt et un en tout.
+Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], MaʿazYāh est parmi les trois derniers **kohănīm** à sceller l'engagement du peuple, avec [[Bilgah-revenu-avec-Zerubbavel|Bilgay]] et [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]] (*Néhémie* 10:9 (10:8)). Ils sont vingt et un en tout.
 
 ## D'où nous le savons
 

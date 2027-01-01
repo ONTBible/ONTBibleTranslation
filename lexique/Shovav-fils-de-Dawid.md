@@ -21,7 +21,7 @@ Les livres n'ont gardé aucun souvenir de sa vie.
 
 Ses parents : [[Dawid|Dāwid]] son père et [[Bat-Shevaʿ|Bath-Shèvaʿ]] sa mère.
 
-Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] et [[Nefeg-fils-de-Dawid|Nèfèg]], et d'autres.
+Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] et [[Nefeg-fils-de-Dawid|Nèfèg]], et d'autres.
 
 ## Le même nom
 

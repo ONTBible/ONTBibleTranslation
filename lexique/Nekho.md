@@ -15,13 +15,13 @@
 
 Nəkhō quitte son pays avec une armée. Il monte vers le [[Prat|Pəřāth]], le grand fleuve du septentrion, jusqu'à la ville de [[Karkemish|Kařkəmīsh]] (*2 Chroniques* 35:20). *2 Rois* 23:29 dit qu'il va « *contre* » le roi d'[[ʾAssur|ʾAshshūř]], ou bien « *vers* » lui : le petit mot hébreu *ʿal* permet les deux. Les documents de [[Bavel|Bāvèl]] montrent que [[Mitsrayim|Mitsřayim]] soutenait alors [[ʾAssur|ʾAshshūř]].
 
-Pour y arriver, il doit traverser le pays. [[Yoʾshiyyahu|Yoʾshiyyāhū]], le **mèlèkh** de [[Yehudah|Yəhūdāh]], sort pour lui barrer la route.
+Pour y arriver, il doit traverser le pays. [[Yoʾshiyyahu|YoʾshiYYāhū]], le **mèlèkh** de [[Yehudah|Yəhūdāh]], sort pour lui barrer la route.
 
 ## Un message avant la bataille
 
-Nəkhō ne veut pas de ce combat. Il envoie des messagers : « *Qu'y a-t-il entre toi et moi, **mèlèkh** de [[Yehudah|Yəhūdāh]] ? Ce n'est pas contre toi que je viens aujourd'hui* » (*2 Chroniques* 35:21). Il ajoute que **ʾĔlohīm** lui a dit de se hâter, et que [[Yoʾshiyyahu|Yoʾshiyyāhū]] ne doit pas s'y opposer.
+Nəkhō ne veut pas de ce combat. Il envoie des messagers : « *Qu'y a-t-il entre toi et moi, **mèlèkh** de [[Yehudah|Yəhūdāh]] ? Ce n'est pas contre toi que je viens aujourd'hui* » (*2 Chroniques* 35:21). Il ajoute que **ʾĔlohīm** lui a dit de se hâter, et que [[Yoʾshiyyahu|YoʾshiYYāhū]] ne doit pas s'y opposer.
 
-==Le livre lui donne raison== : ces paroles venaient « *de la bouche de **ʾĔlohīm*** » (*2 Chroniques* 35:22). Un roi étranger dit donc vrai, et le roi de [[Yehudah|Yəhūdāh]] ne l'écoute pas. [[Yoʾshiyyahu|Yoʾshiyyāhū]] se déguise et vient se battre dans la plaine de [[Megiddo|Məgiddō]]. Des archers le touchent. *2 Rois* 23:29 est plus bref : Nəkhō « *le fit mourir à [[Megiddo|Məgiddō]] dès qu'il le vit* ».
+==Le livre lui donne raison== : ces paroles venaient « *de la bouche de **ʾĔlohīm*** » (*2 Chroniques* 35:22). Un roi étranger dit donc vrai, et le roi de [[Yehudah|Yəhūdāh]] ne l'écoute pas. [[Yoʾshiyyahu|YoʾshiYYāhū]] se déguise et vient se battre dans la plaine de [[Megiddo|Məgiddō]]. Des archers le touchent. *2 Rois* 23:29 est plus bref : Nəkhō « *le fit mourir à [[Megiddo|Məgiddō]] dès qu'il le vit* ».
 
 ## Il choisit le roi de Yəhūdāh
 
@@ -33,7 +33,7 @@ Le peuple met sur le trône [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz
 
 La domination de Nəkhō dure peu. La quatrième année de [[Yehoyaqim|Yəhōyāqīm]], [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** de [[Bavel|Bāvèl]], bat son armée au bord du [[Prat|Pəřāth]], à [[Karkemish|Kařkəmīsh]] (*Jérémie* 46:2).
 
-Le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] en fait un chant moqueur. On y crie : « *Pařʿoh, **mèlèkh** de [[Mitsrayim|Mitsřayim]] : du bruit ! Il a laissé passer le moment* » (*Jérémie* 46:17). Cette partie du chant ne dit pas le nom du roi. Elle vise peut-être Nəkhō, peut-être un de ceux qui l'ont suivi.
+Le **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] en fait un chant moqueur. On y crie : « *Pařʿoh, **mèlèkh** de [[Mitsrayim|Mitsřayim]] : du bruit ! Il a laissé passer le moment* » (*Jérémie* 46:17). Cette partie du chant ne dit pas le nom du roi. Elle vise peut-être Nəkhō, peut-être un de ceux qui l'ont suivi.
 
 *2 Rois* 24:7 donne la fin de l'histoire. Le roi de [[Mitsrayim|Mitsřayim]] ne sort plus de son pays, car [[Bavel|Bāvèl]] lui a pris tout ce qu'il tenait jusqu'au [[Prat|Pəřāth]].
 

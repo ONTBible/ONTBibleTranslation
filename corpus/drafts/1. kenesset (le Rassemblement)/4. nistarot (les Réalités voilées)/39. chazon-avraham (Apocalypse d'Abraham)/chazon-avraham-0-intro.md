@@ -7,7 +7,7 @@
 
 ## Titre & **shém**
 
-*Ḥăzōn ==ʾAvřāhām==* (חֲזוֹן אַבְרָהָם) : « la vision d'[[ʾAvřāhām]] ». *Ḥāzōn* est le mot de la Bible hébraïque pour la vision reçue (Daniel 8:1 ; titres de Yəshaʿyāhū, ʿOvadyāh et Naḥūm) — jamais *gillūy*, un nom de l'hébreu d'après la Bible. Le titre hébreu est de l'ONT : aucun manuscrit hébreu du livre n'existe. Le français « Apocalypse d'Abraham » n'est qu'un pont.
+*Ḥăzōn ==ʾAvřāhām==* (חֲזוֹן אַבְרָהָם) : « la vision d'[[ʾAvřāhām]] ». *Ḥāzōn* est le mot de la Bible hébraïque pour la vision reçue (Daniel 8:1 ; titres de YəshaʿYāhū, ʿOvadYāh et Naḥūm) — jamais *gillūy*, un nom de l'hébreu d'après la Bible. Le titre hébreu est de l'ONT : aucun manuscrit hébreu du livre n'existe. Le français « Apocalypse d'Abraham » n'est qu'un pont.
 
 ## Régime d'auteur
 
@@ -35,7 +35,7 @@ Après le *Ḥurban* de 70 de l'ère : le livre voit le Temple brûlé (ch. 27) 
 
 *Il ne nous est parvenu que dans une seule langue.* Aucun fragment hébreu, aucun témoin grec : six manuscrits ==slavons== qui le donnent presque entier, copiés en Russie, et quelques autres qui n'en ont que des parties. Le plus ancien est le *Codex Sylvester*, du XIVᵉ siècle, où le livre se tient à part. La plupart des autres l'insèrent dans la *Paleja* commentée — une compilation chrétienne de matière ancienne. La chaîne que les savants supposent a donc trois maillons : un original sémitique perdu, sans doute hébreu, une version grecque perdue, un témoin slavon conservé.
 
-*Et pourtant l'hébreu affleure.* Le slavon est plein de tournures sémitiques — la parataxe en *et… et…*, les pronoms redondants —, et le **shém** de [[Yahōʾél]], que les manuscrits écrivent *Iaoil*, se comprend en hébreu : YHW et **ʾÉl**. Ce sont des indices, non une preuve ; la plupart des savants en concluent à un original hébreu. Et sa question est celle de *Bə-řéʾshīth* : qui a fait, et qu'est-ce qui est fait ? L'enfant de l'atelier ne demande pas autre chose devant les dieux de son père. C'est à ce double titre, la langue et la question, que l'ONT le fait entrer au corpus (critère d'inclusion, non de canonicité).
+*Et pourtant l'hébreu affleure.* Le slavon est plein de tournures sémitiques — la parataxe en *et… et…*, les pronoms redondants —, et le **shém** de [[YahōʾÉl]], que les manuscrits écrivent *Iaoil*, se comprend en hébreu : YHW et **ʾÉl**. Ce sont des indices, non une preuve ; la plupart des savants en concluent à un original hébreu. Et sa question est celle de *Bə-řéʾshīth* : qui a fait, et qu'est-ce qui est fait ? L'enfant de l'atelier ne demande pas autre chose devant les dieux de son père. C'est à ce double titre, la langue et la question, que l'ONT le fait entrer au corpus (critère d'inclusion, non de canonicité).
 
 *Distinguer le témoin du texte.* Ce sont des scribes chrétiens qui ont copié ce livre pendant des siècles, et c'est à eux que nous devons de l'avoir. Mais un copiste qui transmet est aussi un copiste qui commente : le livre a pris en route une greffe caractérisée (voir *Ce qui n'entre pas au corps*). Le témoin est chrétien, tardif et précieux ; le texte est juif, hébreu et ancien.
 
@@ -84,9 +84,9 @@ Le livre a deux versants, et une charnière nette.
 
 *Le premier versant* est terrestre et presque domestique. [[ʾAvřāhām]] sert dans l'atelier de [[Tèřaḥ]] son père, qui taille et vend des dieux. Une idole de pierre tombe, et sa tête se détache ; son père lui taille un autre corps. Une idole de bois, laissée à garder le feu, y devient cendre — et [[ʾAvřāhām]] dit à son père de louer plutôt celle-là, qui s'est jetée dans le feu pour cuire son repas. De là il remonte l'échelle des éléments et n'y trouve personne qui tienne. Alors une voix tombe des **shāmayim** : « *Sors de chez* [[Tèřaḥ]] *ton père, et de la maison, sors* ». Il sort ; une voix de tonnerre vient et brûle la maison.
 
-*La charnière est le sacrifice de la **Bəřīth***. La voix commande les cinq animaux de *Genèse* 15:9 — une génisse de trois ans, une chèvre, un bélier, une tourterelle, un pigeon — et quarante jours sans nourriture cuite au feu, sans vin et sans huile. [[ʾAvřāhām]] tombe face contre terre, sans souffle. Un **malʾākh** est envoyé pour le relever : [[Yahōʾél]], en qui le **Shém** habite. Ils marchent quarante jours, sans pain ni eau, jusqu'à la montagne d'**ʾÉl**.
+*La charnière est le sacrifice de la **Bəřīth***. La voix commande les cinq animaux de *Genèse* 15:9 — une génisse de trois ans, une chèvre, un bélier, une tourterelle, un pigeon — et quarante jours sans nourriture cuite au feu, sans vin et sans huile. [[ʾAvřāhām]] tombe face contre terre, sans souffle. Un **malʾākh** est envoyé pour le relever : [[YahōʾÉl]], en qui le **Shém** habite. Ils marchent quarante jours, sans pain ni eau, jusqu'à la montagne d'**ʾÉl**.
 
-*Le second versant est vertical.* [[ʾAvřāhām]] dispose les corps ; les oiseaux, il ne les divise pas. Un oiseau impur descend sur les pièces et lui parle pieusement pour le faire redescendre — c'est [[ʿĂzāʾzél]], et [[Yahōʾél]] le chasse en lui disant que le vêtement qu'il portait en haut est désormais réservé à cet homme. Au soir, une fumée comme d'une fournaise ; les **malʾākhīm** montent avec les morceaux ; et [[ʾAvřāhām]] monte, porté sur l'aile des deux oiseaux restés entiers. Il n'y a plus de terre où se prosterner : [[Yahōʾél]] lui enseigne un chant, et c'est le chant qui tient lieu de prosternation. Il voit alors le feu, le trône, les quatre vivants aux quatre faces, les roues pleines d'yeux. Puis il lui est dit de regarder en bas — et l'histoire entière lui est montrée comme une image déployée : l'abîme, les eaux, le Jardin, la multitude des peuples séparés en deux lots, le meurtre, le sanctuaire, l'idole de la jalousie, les **gōyim** qui entrent et brûlent le Temple. [[ʾAvřāhām]] crie. Il lui est répondu, il demande combien de temps, et la réponse est une durée qui ne se laisse pas fixer : la quatrième génération de cent ans, une heure de l'**ʿōlām**. Le livre finit sur dix plaies, une trompette et un rassemblement.
+*Le second versant est vertical.* [[ʾAvřāhām]] dispose les corps ; les oiseaux, il ne les divise pas. Un oiseau impur descend sur les pièces et lui parle pieusement pour le faire redescendre — c'est [[ʿĂzāʾzél]], et [[YahōʾÉl]] le chasse en lui disant que le vêtement qu'il portait en haut est désormais réservé à cet homme. Au soir, une fumée comme d'une fournaise ; les **malʾākhīm** montent avec les morceaux ; et [[ʾAvřāhām]] monte, porté sur l'aile des deux oiseaux restés entiers. Il n'y a plus de terre où se prosterner : [[YahōʾÉl]] lui enseigne un chant, et c'est le chant qui tient lieu de prosternation. Il voit alors le feu, le trône, les quatre vivants aux quatre faces, les roues pleines d'yeux. Puis il lui est dit de regarder en bas — et l'histoire entière lui est montrée comme une image déployée : l'abîme, les eaux, le Jardin, la multitude des peuples séparés en deux lots, le meurtre, le sanctuaire, l'idole de la jalousie, les **gōyim** qui entrent et brûlent le Temple. [[ʾAvřāhām]] crie. Il lui est répondu, il demande combien de temps, et la réponse est une durée qui ne se laisse pas fixer : la quatrième génération de cent ans, une heure de l'**ʿōlām**. Le livre finit sur dix plaies, une trompette et un rassemblement.
 
 ## Caractéristiques particulières
 
@@ -95,12 +95,12 @@ Le livre a deux versants, et une charnière nette.
 | L'atelier de [[Tèřaḥ]] | l'idole est une œuvre de main qui ne se sauve pas elle-même | *Yōvəlīm* 11-12 ; Josèphe, *Ant.* 1.155 ; *Bə-řéʾshīth* 11 |
 | *L'échelle du discernement* | on ne prouve pas **ʾÉl**, on discerne qui assigne les fonctions | *Genèse* 1:14-18 (démythologisation des luminaires) |
 | Le sacrifice comme véhicule | la **Bəřīth** des morceaux n'est pas le cadre du livre : elle en est l'armature | *Bə-řéʾshīth* 15 (verrouillé) |
-| [[Yahōʾél]], le **malʾākh** qui porte le **Shém** | l'envoyé en qui le Nom habite — sa fonction *est* son **shém** | *Exode* 23:20-21 ; *Bə-řéʾshīth* 16 (ambiguïté déjà maintenue) |
+| [[YahōʾÉl]], le **malʾākh** qui porte le **Shém** | l'envoyé en qui le Nom habite — sa fonction *est* son **shém** | *Exode* 23:20-21 ; *Bə-řéʾshīth* 16 (ambiguïté déjà maintenue) |
 | [[ʿĂzāʾzél]], *l'oiseau impur* | le rapace anonyme de *Genèse* 15:11, identifié ; défini par son lot, non par une nature | *Genèse* 15:11 ; *==Ḥănōkh==* 8-10 ; *Wa-yiqřāʾ* 16 |
 | Le vêtement échangé | la **kāvōd** est un vêtement fonctionnel : ce qu'on quitte, un autre le reçoit | *Tōlədōth* (**kāvōd** d'**ʾĀdām**) ; 1QS 4:22-23 ; CD 3:20 |
 | *Les oiseaux non divisés* | la Torah dit qu'il ne les divisa pas, sans dire pourquoi — ici ils portent | *Genèse* 15:10 |
 | Le chant à la place de la prosternation | le support du geste ayant disparu, la fonction migre vers la voix | *Ésaïe* 6:3 ; 4Q400-407 (Cantiques du sabbat) |
-| La **mèřkāvāh** | le trône-char contemplé ; les vivants, les roues pleines d'yeux | Yəḥèzqéʾl 1 et 10, qui n'emploient pas le mot ; Daniel 7:9-10 |
+| La **mèřkāvāh** | le trône-char contemplé ; les vivants, les roues pleines d'yeux | YəḥèzqÉʾl 1 et 10, qui n'emploient pas le mot ; Daniel 7:9-10 |
 | *Les deux lots* | droite et gauche ne sont pas deux principes rivaux : deux domaines assignés | 1QS 3-4 (les deux esprits) ; *Deutéronome* 30:15-19 |
 | L'idole de la jalousie | l'abomination dans le sanctuaire, puis la destruction — l'ordre est celui du **mishpāt** | Ézéchiel 8:3-5 ; 8-11 |
 | *La quatrième génération* | la durée donnée et non résolue — le livre ne tranche pas davantage que sa source | *Genèse* 15:13-16 (ambiguïté maintenue, verrouillée) |
@@ -127,7 +127,7 @@ Enfin le *Maḥăzéh Yōḥānān* (n° 70), qui occupe dans la *Bəřīth Ḥ�
 
 *La maison de [[Tèřaḥ]] :* ① l'atelier, la pierre tombée et la route du marché (sl. 1-4) → ② le bois consumé et l'échelle du discernement (sl. 5-7) → ③ la voix, la sortie, le feu sur la maison (sl. 8).
 
-*La charnière — la **Bəřīth** :* ④ les cinq animaux commandés et les quarante jours (sl. 9) → ⑤ [[Yahōʾél]] envoyé pour le relever (sl. 10-11) → ⑥ l'Horeb, les corps disposés, l'oiseau impur chassé (sl. 12-14).
+*La charnière — la **Bəřīth** :* ④ les cinq animaux commandés et les quarante jours (sl. 9) → ⑤ [[YahōʾÉl]] envoyé pour le relever (sl. 10-11) → ⑥ l'Horeb, les corps disposés, l'oiseau impur chassé (sl. 12-14).
 
 *La montée :* ⑦ le feu, l'aile des oiseaux, le chant qui remplace la prosternation (sl. 15-17) → ⑧ la **mèřkāvāh** — le trône, les vivants, les roues (sl. 18).
 
@@ -149,14 +149,14 @@ Que la même réalité soit portée ailleurs, et légitimement, ne change rien :
 
 ## Repères
 
-- [[Yahōʾél]] (*Yahōʾél* / יַהוֹאֵל) — ==nom propre== (non balisé), **malʾākh** envoyé relever [[ʾAvřāhām]]. Les manuscrits écrivent *Iaoil* ; la forme hébraïque est une restitution. Son **shém** compose YHW et **ʾÉl** : il *dit* sa fonction — l'envoyé en qui le Nom habite (*Exode* 23:21). Niveau 3 et glose à la première occurrence. Précédents : [[Mīkhāʾél]] (*Tōlədōth*), [[Řāfāʾél]] (*Sefar Gibbaraya*).
+- [[YahōʾÉl]] (*YahōʾÉl* / יַהוֹאֵל) — ==nom propre== (non balisé), **malʾākh** envoyé relever [[ʾAvřāhām]]. Les manuscrits écrivent *Iaoil* ; la forme hébraïque est une restitution. Son **shém** compose YHW et **ʾÉl** : il *dit* sa fonction — l'envoyé en qui le Nom habite (*Exode* 23:21). Niveau 3 et glose à la première occurrence. Précédents : [[MīkhāʾÉl]] (*Tōlədōth*), [[ŘāfāʾÉl]] (*Sefar Gibbaraya*).
 - [[ʿĂzāʾzél]] (*ʿĂzāʾzél* / עֲזָאזֵל) — ==nom propre== (non balisé), déjà nommé dans le corpus (*Sefar Gibbaraya*, parmi les **ʿīřīn**). Ici il parle : il vient en oiseau impur sur les corps de la **Bəřīth**, et son lot est ==la terre==. Défini par son domaine assigné, non par une nature — même logique fonctionnelle que le **malʾākh**. Traitement définitif réservé à son locus légal, *Wa-yiqřāʾ* 16.
 - **ʿōlām** (*ʿōlām* / עוֹלָם) — *intraduisible déjà posé* (premier emploi *Genèse* 3:22). Restitué sous le slavon *vekъ* là où les traductions donnent « âges » ou « siècle ». Le livre s'ouvre sur la promesse de les montrer et se referme sur « *une heure de l'**ʿōlām*** ».
 - **kāvōd** (*kāvōd* / כָּבוֹד) — *intraduisible déjà posé*. Pièce maîtresse du livre sous la forme du ==vêtement== : ce qu'un être du domaine haut a quitté est mis en réserve pour [[ʾAvřāhām]]. Même ontologie que la **kāvōd** d'**ʾĀdām** (*Tōlədōth*), et même logique **kāvōd** / *qālal* que *Bə-řéʾshīth* 7-8.
 - **mèřkāvāh**, **malʾākh**, **mishpāt**, **bəřīth**, **gōyim**, **tsədāqāh**, **shém** — *tous déjà posés*. Ce livre n'introduit ==aucun intraduisible neuf== : il réactive un vocabulaire acquis dans un registre nouveau.
 - *Vocabulaire hébreu restitué et traduit* — *ḥayyōth* (les vivants), *ʾōfannīm* (les roues), **tařdémāh** (déjà posé, *Genèse* 15:12), **gan** (le Jardin) : traduits dans le corps, niveau 3 restitué comme repère critique.
 - Noms propres déjà dans le corpus : [[ʾAvřāhām]], [[Tèřaḥ]], [[Naḥor-fils-de-Teraḥ|Nāḥōř]], [[Hāřān]] le frère et [[Ḥāřān]] la ville (*Bə-řéʾshīth* 11-12, verrouillés). **ʾĀdām** et [[Ḥawwāh]] au Jardin (sl. 23) sont des ==personnes nommées==.
-- *Fondations parallèles* : ==*Bə-řéʾshīth* 15== avant tout (l'armature entière) ; *Bə-řéʾshīth* 1 (les luminaires démythologisés), *Bə-řéʾshīth* 11-12 ([[Tèřaḥ]], *lèkh-ləkhā*), *Bə-řéʾshīth* 16 (le **malʾākh** ambigu) ; Yəḥèzqéʾl 1 et 8-11 ; Daniel 7 ; *==Ḥănōkh==* 8-10 ; *Yōvəlīm* 11-12.
+- *Fondations parallèles* : ==*Bə-řéʾshīth* 15== avant tout (l'armature entière) ; *Bə-řéʾshīth* 1 (les luminaires démythologisés), *Bə-řéʾshīth* 11-12 ([[Tèřaḥ]], *lèkh-ləkhā*), *Bə-řéʾshīth* 16 (le **malʾākh** ambigu) ; YəḥèzqÉʾl 1 et 8-11 ; Daniel 7 ; *==Ḥănōkh==* 8-10 ; *Yōvəlīm* 11-12.
 
 ## Sources à consulter
 
@@ -164,7 +164,7 @@ Que la même réalité soit portée ailleurs, et légitimement, ne change rien :
 - Ryszard Rubinkiewicz, *L'Apocalypse d'Abraham en vieux slave* (Lublin, 1987) — édition critique ; analyse de l'interpolation.
 - G. H. Box & J. I. Landsman, *The Apocalypse of Abraham* (1918) — première traduction anglaise de référence ; datée, mais elle a posé le dossier.
 - R. Rubinkiewicz, dans Charlesworth, *The Old Testament Pseudepigrapha*, vol. 1.
-- Andrei Orlov, travaux sur [[Yahōʾél]], [[ʿĂzāʾzél]] et les traditions de la **mèřkāvāh**.
+- Andrei Orlov, travaux sur [[YahōʾÉl]], [[ʿĂzāʾzél]] et les traditions de la **mèřkāvāh**.
 - ==*Yōvəlīm* 11-12== — témoin du corpus ONT lui-même (n° 06), meilleur appui du premier versant.
 
 ---

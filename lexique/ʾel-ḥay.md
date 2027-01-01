@@ -28,7 +28,7 @@ La même chose se dit neuf fois avec **ʾElohim|ʾĔlohīm** : cinq fois **ʾElo
 ## Qui le dit
 
 - [[Dawid|Dāwid]], devant le géant qui insulte « *les rangs* d'**ʾElohim|ʾĔlohīm** **ḥayyim|ḥayyīm** » (*1 Samuel* 17:26).
-- [[Yirmeyahu|Yiřməyāhū]], face aux statues : elles ne marchent pas, et il n'y a pas de **ruaḥ|řūaḥ** en elles. **YHWH**, lui, est « **ʾElohim|ʾĔlohīm** **ḥayyim|ḥayyīm** » (*Jérémie* 10:5-14).
+- [[Yirmeyahu|YiřməYāhū]], face aux statues : elles ne marchent pas, et il n'y a pas de **ruaḥ|řūaḥ** en elles. **YHWH**, lui, est « **ʾElohim|ʾĔlohīm** **ḥayyim|ḥayyīm** » (*Jérémie* 10:5-14).
 - Quelqu'un qui est loin de la maison d'**ʾElohim|ʾĔlohīm** : « *ma* **nefesh|nèfèsh** *a soif* d'**ʾElohim|ʾĔlohīm**, *d'un* ʾÉl Ḥay » (*Psaumes* 42:3 (42:2)).
 - [[Hosheaʿ|Hōshéaʿ]], pour un jour qui vient. Là où l'on disait « *vous n'êtes pas mon peuple* », on dira « *fils d'un* ʾÉl Ḥay ».
 

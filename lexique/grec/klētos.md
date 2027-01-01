@@ -12,7 +12,7 @@
 
 Un roi marie son fils, et ses serviteurs vont appeler les invités. (*klētos* / κλητός) se dit de celui qu'on a appelé : l'invité d'un festin, l'homme cité au tribunal. La parabole finit ainsi : « *Beaucoup sont* klētoi, *mais peu sont choisis* » (*Matthieu* 22:14). ==Ici, être appelé ne suffit pas encore.== Les premiers invités n'ont pas voulu venir (*Matthieu* 22:3).
 
-La Septante, la traduction grecque de la Bible hébraïque, n'offre que trois emplois comparés. Deux désignent les convives d'[[ʾAdoniyyah|ʾĂdoniyyāhū]], qui achèvent leur repas quand la corne sonne (*1 Rois* 1:41).
+La Septante, la traduction grecque de la Bible hébraïque, n'offre que trois emplois comparés. Deux désignent les convives d'[[ʾAdoniyyah|ʾĂdoniYYāhū]], qui achèvent leur repas quand la corne sonne (*1 Rois* 1:41).
 
 ### Dans les lettres
 

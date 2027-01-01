@@ -24,7 +24,7 @@ L'hébreu distinguait. Le grec réunit, et c'est ce mot large que les écrits gr
 
 ### La formule et sa voisine
 
-« *La* basileia *des* **shāmayim** *s'est approchée* », annonce [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] chez [[Mattityahu|Mattithyāhū]] (*Matthieu* 4:17). Chez [[Markos|Mařqūs]], la même annonce dit : « *la* basileia d'**ʾĔlohīm** » (*Marc* 1:15). Abbott-Smith tient les deux tours pour équivalents, et rapproche le premier de l'hébreu **malkhūth** **shāmayim**. Les **shāmayim** ne disent donc pas forcément où elle se trouve.
+« *La* basileia *des* **shāmayim** *s'est approchée* », annonce [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] chez [[Mattityahu|MattithYāhū]] (*Matthieu* 4:17). Chez [[Markos|Mařqūs]], la même annonce dit : « *la* basileia d'**ʾĔlohīm** » (*Marc* 1:15). Abbott-Smith tient les deux tours pour équivalents, et rapproche le premier de l'hébreu **malkhūth** **shāmayim**. Les **shāmayim** ne disent donc pas forcément où elle se trouve.
 
 ### Déjà, et pas encore
 

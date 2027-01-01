@@ -10,7 +10,7 @@
 
 ## Ce que le pluriel dit
 
-Yəshaʿyāhū annonce la ruine de [[Bavel|Bāvèl]]. Aucun troupeau n'y dormira plus, « *et là se coucheront des* tsiyyīm » (*tsiyyīm* / צִיִּים), *Ésaïe* 13:21.
+YəshaʿYāhū annonce la ruine de [[Bavel|Bāvèl]]. Aucun troupeau n'y dormira plus, « *et là se coucheront des* tsiyyīm » (*tsiyyīm* / צִיִּים), *Ésaïe* 13:21.
 
 Ils viennent toujours à plusieurs. ==Le texte hébreu emploie le mot six fois, et jamais au singulier.== La différence se voit en *Ésaïe* 34:14 : les *tsiyyīm* y sont plusieurs, et dans la même phrase un seul **sāʿīř** appelle son compagnon.
 

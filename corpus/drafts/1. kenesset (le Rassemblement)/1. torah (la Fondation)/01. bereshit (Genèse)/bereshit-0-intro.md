@@ -13,7 +13,7 @@
 
 Restitution : la Torah est mosaïque par autorité et par provenance, non par chaque trait de plume.
 
-*Restitution.* *Bə-řéʾshīth* ne nomme pas son auteur, et rien de ce qu'il raconte ne se passe sous les yeux de [[Moshèh]] : tout y précède sa naissance. Le livre appartient pourtant à la Torah que le corpus entier rattache à lui — « *le livre de la Torah de* [[Moshèh]] », disent *Yəhōshuaʿ* et *Nəḥèmyāh*.
+*Restitution.* *Bə-řéʾshīth* ne nomme pas son auteur, et rien de ce qu'il raconte ne se passe sous les yeux de [[Moshèh]] : tout y précède sa naissance. Le livre appartient pourtant à la Torah que le corpus entier rattache à lui — « *le livre de la Torah de* [[Moshèh]] », disent *Yəhōshuaʿ* et *NəḥèmYāh*.
 
 Ce rattachement est une ==autorité==, non une signature, et la Torah le laisse voir elle-même. *Dəvāřīm* raconte la mort et l'ensevelissement de [[Moshèh]] : on n'écrit pas sa propre mort. *Genèse* 12:6 note que « *le [[Kenaʿani|Kənaʿănī]] était alors dans le pays* » — un regard qui sait que ce n'est plus le cas. Et les Sages le savaient bien avant nous : le Talmud attribue à [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] les derniers versets de la Torah (*Bava Batra* 14b-15a).
 
@@ -88,14 +88,14 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et [[ʿÉs�
 - *Genèse* 10:1 — les fils de [[Noaḥ]] : la table des **gōyim**, et [[Bāvèl]].
 - *Genèse* 11:10 — [[Shem-fils-de-Noaḥ|Shém]] : dix générations jusqu'à [[ʾAvřām]].
 - *Genèse* 11:27 — [[Tèřaḥ]] : le cycle d'[[ʾAvřāhām]].
-- *Genèse* 25:12 — [[Yishmāʿéʾl]].
+- *Genèse* 25:12 — [[YishmāʿÉʾl]].
 - *Genèse* 25:19 — [[Yitsḥāq]] : le cycle de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 - *Genèse* 36:1 et 36:9 — [[ʿÉsāw]].
 - *Genèse* 37:2 — [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] : le cycle de [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 
 *Deux fois dix générations.* De l'**ʾĀdām** à [[Noaḥ]], dix ; de [[Shem-fils-de-Noaḥ|Shém]] à [[ʾAvřām]], dix encore. Le compte est dans le texte, et il suffit de le faire.
 
-*Les lignées qu'il quitte, il les nomme d'abord.* Avant [[Shet|Shéth]], la descendance de [[Qayin]] ; avant [[Shem-fils-de-Noaḥ|Shém]], celles de [[Yafet|Yèfèth]] et de [[Ḥām]] ; avant [[Yitsḥāq]], les douze princes de [[Yishmāʿéʾl]] ; avant le cycle de [[Yosef-fils-de-Yaʿaqov|Yōséf]], les chefs et les rois d'[[ʿÉsāw]]. Le livre ne les maudit pas : [[Yishmāʿéʾl]] est doté, et des rois règnent dans la lignée d'[[ʿÉsāw]] bien avant qu'il y en ait dans celle de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Il leur donne leur place, les compte, puis ==suit la lignée qui porte ce qui a été confié==.
+*Les lignées qu'il quitte, il les nomme d'abord.* Avant [[Shet|Shéth]], la descendance de [[Qayin]] ; avant [[Shem-fils-de-Noaḥ|Shém]], celles de [[Yafet|Yèfèth]] et de [[Ḥām]] ; avant [[Yitsḥāq]], les douze princes de [[YishmāʿÉʾl]] ; avant le cycle de [[Yosef-fils-de-Yaʿaqov|Yōséf]], les chefs et les rois d'[[ʿÉsāw]]. Le livre ne les maudit pas : [[YishmāʿÉʾl]] est doté, et des rois règnent dans la lignée d'[[ʿÉsāw]] bien avant qu'il y en ait dans celle de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Il leur donne leur place, les compte, puis ==suit la lignée qui porte ce qui a été confié==.
 
 ## Caractéristiques particulières
 
@@ -107,7 +107,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et [[ʿÉs�
 
 *Le **mabbūl** défait ce que le commencement avait séparé.* Les eaux d'en haut et d'en bas se rejoignent ; le monde ne disparaît pas, il ==retourne à l'indistinct==. Puis une **řūaḥ** repasse sur l'**ʾèřèts**, comme elle planait sur les eaux au commencement, et tout est séparé de nouveau. La **Bəřīth** qui suit est unilatérale : **ʾĔlohīm** seul s'engage, et [[Noaḥ]] n'a rien à promettre.
 
-*Les noms portent.* Le livre explique sans cesse les noms qu'il donne. [[Ḥawwāh]], la vivante. [[Pèlèg]], « *car en ses jours l'**ʾèřèts** fut partagée* ». [[Bāvèl]], la confusion. [[Yishmāʿéʾl]], « **ʾÉl** entend ». [[ʾAvřām]] devenu [[ʾAvřāhām]], père d'une multitude de **gōyim**. « *Comme son nom, ainsi est-il* », dit [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] de [[Nāvāl]] (*1 Samuel* 25:25) : ==le nom désigne la nature==, il n'est pas une étiquette posée dessus. C'est pourquoi l'ONT ne les traduit pas, et pourquoi chaque **shém** a sa fiche.
+*Les noms portent.* Le livre explique sans cesse les noms qu'il donne. [[Ḥawwāh]], la vivante. [[Pèlèg]], « *car en ses jours l'**ʾèřèts** fut partagée* ». [[Bāvèl]], la confusion. [[YishmāʿÉʾl]], « **ʾÉl** entend ». [[ʾAvřām]] devenu [[ʾAvřāhām]], père d'une multitude de **gōyim**. « *Comme son nom, ainsi est-il* », dit [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] de [[Nāvāl]] (*1 Samuel* 25:25) : ==le nom désigne la nature==, il n'est pas une étiquette posée dessus. C'est pourquoi l'ONT ne les traduit pas, et pourquoi chaque **shém** a sa fiche.
 
 *Les nombres se comptent.* Une généalogie ne donne que des nombres, et ils sont faits pour être additionnés. Qui fait la somme voit [[Metoushelaḥ|Məthūshèlaḥ]] mourir l'année même des eaux. Le texte ne fait jamais l'addition lui-même ; les gloses la posent, sans en tirer de sens.
 
@@ -126,7 +126,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et [[ʿÉs�
 *Ces lectures viennent après, et c'est ici qu'elles ont leur place* — non dans le corps, où *Bə-řéʾshīth* parle à ses premiers lecteurs.
 
 - *Bə-řéʾshīth ha-Yōḥānān* (n° 47) porte son nom ONT pour une raison : la *bəsōřāh* de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] s'ouvre sur le premier mot de ce livre. Comment y lire ce qui suit — le *Logos* comme le **Dāvāř** de *Bə-řéʾshīth* 1 — est une décision réservée, qui se prendra à son lieu.
-- *Mattithyāhū* (n° 45) s'ouvre sur « *le livre des engendrements de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » : la formule de *Genèse* 5:1, telle que la Septante l'avait mise en grec. *Lūqās* (n° 46) fait remonter la sienne jusqu'à l'**ʾĀdām**, « fils d'**ʾĔlohīm** ».
+- *MattithYāhū* (n° 45) s'ouvre sur « *le livre des engendrements de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » : la formule de *Genèse* 5:1, telle que la Septante l'avait mise en grec. *Lūqās* (n° 46) fait remonter la sienne jusqu'à l'**ʾĀdām**, « fils d'**ʾĔlohīm** ».
 - *ʾÈl hā-Řōmiyyīm* (n° 49), *ʾÈl ha-Gālātiyyīm* (n° 52) et *ʾIggèřèth Yaʿăqov* (n° 59) citent *Genèse* 15:6 : l'**ʾĕmūnāh** d'[[ʾAvřām]] comptée en **tsədāqāh**. Et [[Shaʾul-de-Tarsos|Shāʾūl]] lit l'**ʾĀdām** comme la figure de celui qui devait venir (*ʾÈl hā-Řōmiyyīm* 5) : c'est la lecture rétrospective par excellence, et c'est pourquoi elle reste ici.
 - *ʾIggèřèth hā-ʿIvřīm* (n° 61) bâtit un chapitre sur [[Malkī-Tsèdèq]], et en fait défiler un autre de témoins de l'**ʾĕmūnāh** : [[Hèvèl]], [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Noaḥ]], [[ʾAvřāhām]], [[Sāřāh]], [[Yitsḥāq]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 - *ʾIggèřèth Kéfāʾ* (n° 60 et 68) et *ʾIggèřèth Yəhūdāh* (n° 69) rappellent [[Noaḥ]], [[Sedom|Sədom]] et [[ʿĂmořāh]] ; [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] cite [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] nommément.
@@ -156,7 +156,7 @@ Après le prologue, la formule ouvre chacun des mouvements du livre, et [[ʿÉs�
 - *Bə-řéʾshīth* 18 · *Genèse* 18 — les trois **ʾănāshīm** ; le **mishpāt** de [[Sedom|Sədom]].
 - *Bə-řéʾshīth* 19 · *Genèse* 19 — [[Sedom|Sədom]] et [[ʿĂmořāh]] ; [[Lōt]].
 
-*À venir* — *Genèse* 20 à 50 : la fin du cycle d'[[ʾAvřāhām]], les engendrements de [[Yishmāʿéʾl]] et de [[Yitsḥāq]], le cycle de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[ʿÉsāw]], et le cycle de [[Yosef-fils-de-Yaʿaqov|Yōséf]].
+*À venir* — *Genèse* 20 à 50 : la fin du cycle d'[[ʾAvřāhām]], les engendrements de [[YishmāʿÉʾl]] et de [[Yitsḥāq]], le cycle de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[ʿÉsāw]], et le cycle de [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 
 ## Repères
 

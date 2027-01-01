@@ -1,4 +1,4 @@
-# Gamlīʾél, fils de Pədāh-Tsūř
+# GamlīʾÉl, fils de Pədāh-Tsūř
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Gamlīʾél* / גַּמְלִיאֵל). Le nom veut dire « récompense d'**ʾÉl** ».
+(*GamlīʾÉl* / גַּמְלִיאֵל). Le nom veut dire « récompense d'**ʾÉl** ».
 
 ## La plus petite tribu
 
-Gamlīʾél est le chef de [[Menashsheh|Mənashshèh]], l'une des deux tribus sorties de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Nombres* 1:10). Quand on compte les hommes du camp, la sienne arrive la dernière par le nombre : 32 200. Au compte suivant, à la fin des années de désert, elle en aura 52 700 (*Nombres* 26:34).
+GamlīʾÉl est le chef de [[Menashsheh|Mənashshèh]], l'une des deux tribus sorties de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Nombres* 1:10). Quand on compte les hommes du camp, la sienne arrive la dernière par le nombre : 32 200. Au compte suivant, à la fin des années de désert, elle en aura 52 700 (*Nombres* 26:34).
 
 ## Une petite coupe d'or
 
@@ -21,7 +21,7 @@ Le huitième jour des offrandes, c'est son tour (*Nombres* 7:54). Il pose devant
 
 ## Sa place dans la marche
 
-[[Menashsheh|Mənashshèh]] campe à l'occident, à côté d'[[ʾEfrayim|ʾÈfřayim]], la tribu sœur (*Nombres* 2:20). En route, Gamlīʾél suit donc [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]], le chef d'[[ʾEfrayim|ʾÈfřayim]] (*Nombres* 10:23). Après ce départ, la Bible ne parle plus de lui.
+[[Menashsheh|Mənashshèh]] campe à l'occident, à côté d'[[ʾEfrayim|ʾÈfřayim]], la tribu sœur (*Nombres* 2:20). En route, GamlīʾÉl suit donc [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]], le chef d'[[ʾEfrayim|ʾÈfřayim]] (*Nombres* 10:23). Après ce départ, la Bible ne parle plus de lui.
 
 ## Voir aussi
 
@@ -31,7 +31,7 @@ Sa maison : [[Pedah-Tsur|Pədāh-Tsūř]] son père.
 
 Une autre personne le porte.
 
-- [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél, maître de Shāʾūl]]
+- [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl, maître de Shāʾūl]]
 
 ## D'où nous le savons
 

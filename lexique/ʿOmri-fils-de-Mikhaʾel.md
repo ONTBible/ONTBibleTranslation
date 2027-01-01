@@ -1,4 +1,4 @@
-# ʿOmřī, fils de Mīkhāʾél
+# ʿOmřī, fils de MīkhāʾÉl
 
 ## Prononciation
 
@@ -14,11 +14,11 @@
 
 ## Avant le mèlèkh du même nom
 
-Quelques générations après [[Dawid|Dāwid]], un général nommé [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] prendra le pouvoir et deviendra **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*1 Rois* 16:16). Le ʿOmřī de cette fiche est plus ancien et bien moins connu. Il est le chef de la tribu de [[Yissakhar|Yissākhāř]], au temps de [[Dawid|Dāwid]], et le fils de [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél]] (*1 Chroniques* 27:18). Le livre donne son nom et sa tribu, sans rien raconter de lui.
+Quelques générations après [[Dawid|Dāwid]], un général nommé [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] prendra le pouvoir et deviendra **mèlèkh** de [[Yisraʾel|YisřāʾÉl]] (*1 Rois* 16:16). Le ʿOmřī de cette fiche est plus ancien et bien moins connu. Il est le chef de la tribu de [[Yissakhar|Yissākhāř]], au temps de [[Dawid|Dāwid]], et le fils de [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl]] (*1 Chroniques* 27:18). Le livre donne son nom et sa tribu, sans rien raconter de lui.
 
 ## Voir aussi
 
-Sa maison : [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél]] son père.
+Sa maison : [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl]] son père.
 
 ## Le même nom
 
@@ -26,7 +26,7 @@ Trois autres personnes le portent.
 
 - [[ʿOmri-fils-d-ʾImri|ʿOmřī, fils d'ʾImřī]]
 - [[ʿOmri-fils-de-Bekher|ʿOmřī, fils de Bèkhèř]]
-- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī, mèlèkh de Yisřāʾél]]
+- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī, mèlèkh de YisřāʾÉl]]
 
 ## D'où nous le savons
 

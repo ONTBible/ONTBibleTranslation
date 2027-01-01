@@ -13,7 +13,7 @@
 
 C'est le nom d'un lac, (*Akherousa* / Ἀχέρουσα). [[ʾadam|ʾĀdām]] vient de mourir. Les **malʾākhīm** crient qu'**ʾĔlohīm** a eu pitié de lui. Alors l'un des *Serafim* aux six ailes « *emporta* [[ʾadam|ʾĀdām]] *vers le lac* Akherousa, *et le lava devant* **ʾĔlohīm** » (*Apocalypse de Moïse*, chapitre 37).
 
-[[ʾadam|ʾĀdām]] reste couché trois heures. Puis le Maître de toutes choses étend les mains, le relève et le confie à [[Mikhaʾel|Mīkhāʾél]], pour qu'il le porte dans le Jardin.
+[[ʾadam|ʾĀdām]] reste couché trois heures. Puis le Maître de toutes choses étend les mains, le relève et le confie à [[Mikhaʾel|MīkhāʾÉl]], pour qu'il le porte dans le Jardin.
 
 Le récit ne dit ni où se trouve ce lac, ni d'où vient son nom.
 

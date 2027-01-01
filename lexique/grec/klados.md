@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, n'offre que neuf emp
 
 ### L'olivier
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parle d'un olivier, où l'on reconnaît [[Yisraʾel|Yisřāʾél]]. Des branches ont été cassées, et l'olivier sauvage, les **gōyim**, a été greffé parmi elles. Le verbe « casser » qu'il emploie est de la même famille que *klados*.
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle d'un olivier, où l'on reconnaît [[Yisraʾel|YisřāʾÉl]]. Des branches ont été cassées, et l'olivier sauvage, les **gōyim**, a été greffé parmi elles. Le verbe « casser » qu'il emploie est de la même famille que *klados*.
 
 « *Si la racine est* **qādōsh**, *les* kladoi *aussi* » (*Romains* 11:16). Et il prévient la branche greffée : « *Ne te vante pas aux dépens des* kladōn ; […] *ce n'est pas toi qui portes la racine, mais la racine qui te porte* » (*Romains* 11:18).
 

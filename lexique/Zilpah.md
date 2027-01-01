@@ -28,7 +28,7 @@ Quand la famille part pour [[Mitsrayim|Mitsřayim]], on compte seize personnes n
 
 ## Voir aussi
 
-Son **ʾīsh** : [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]].
+Son **ʾīsh** : [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]].
 
 Ses enfants : [[Gad-fils-de-Yaʿaqov|Gād]] et [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 

@@ -13,19 +13,19 @@
 
 ## Trois générations dans une phrase
 
-Les hauts responsables du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] envoient un homme chercher [[Barukh|Bāřūkh]]. Cet homme est [[Yehudi|Yəhūdī]], « *fils de [[Netanyahu-pere-de-Yehudi|Nəthanyāhū]], fils de [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], fils de Kūshī* » (*Jérémie* 36:14). Il est rare de remonter si loin pour un simple messager.
+Les hauts responsables du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] envoient un homme chercher [[Barukh|Bāřūkh]]. Cet homme est [[Yehudi|Yəhūdī]], « *fils de [[Netanyahu-pere-de-Yehudi|NəthanYāhū]], fils de [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū]], fils de Kūshī* » (*Jérémie* 36:14). Il est rare de remonter si loin pour un simple messager.
 
-Kūshī venait-il vraiment de [[Koush|Kūsh]], ou portait-il seulement ce nom ? On ne peut pas le savoir. Le père du **nāvīʾ** [[Tsefanyah|Tsəfanyāh]] s'appelait Kūshī lui aussi, et rien ne relie les deux hommes.
+Kūshī venait-il vraiment de [[Koush|Kūsh]], ou portait-il seulement ce nom ? On ne peut pas le savoir. Le père du **nāvīʾ** [[Tsefanyah|TsəfanYāh]] s'appelait Kūshī lui aussi, et rien ne relie les deux hommes.
 
 ## Voir aussi
 
-Son fils : [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]].
+Son fils : [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Kushi-fils-de-Gedalyah|Kūshī, fils de Gədalyāh]]
+- [[Kushi-fils-de-Gedalyah|Kūshī, fils de GədalYāh]]
 
 ## D'où nous le savons
 

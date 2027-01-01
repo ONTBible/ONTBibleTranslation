@@ -23,7 +23,7 @@ Bélshaʾtstsař est **mèlèkh**, roi, à [[Bavel|Bāvèl]]. Il donne un grand 
 
 Les doigts d'une main d'homme apparaissent alors, et ils écrivent sur le plâtre du mur, en face de la lampe. Le roi pâlit. Ses genoux se cognent l'un contre l'autre. Aucun de ses sages ne sait lire les mots.
 
-On fait venir [[Daniyyeʾl|Dāniyyéʾl]]. Il lit : compté, pesé, divisé. Les jours du règne sont comptés. Le roi a été pesé sur la balance, et il est trop léger. Son royaume est divisé (*Daniel* 5:25-28). Bélshaʾtstsař tient sa promesse : il habille [[Daniyyeʾl|Dāniyyéʾl]] de pourpre et lui met un collier d'or. ==Il est tué la nuit même== (*Daniel* 5:29-30).
+On fait venir [[Daniyyeʾl|DāniyyÉʾl]]. Il lit : compté, pesé, divisé. Les jours du règne sont comptés. Le roi a été pesé sur la balance, et il est trop léger. Son royaume est divisé (*Daniel* 5:25-28). Bélshaʾtstsař tient sa promesse : il habille [[Daniyyeʾl|DāniyyÉʾl]] de pourpre et lui met un collier d'or. ==Il est tué la nuit même== (*Daniel* 5:29-30).
 
 ## De qui est-il le fils ?
 

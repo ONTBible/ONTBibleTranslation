@@ -34,7 +34,7 @@ Sa maison : [[Bedad|Bədad]] son père.
 Deux autres personnes le portent.
 
 - [[Hadad-adversaire-de-Shelomoh|Hădad, adversaire de Shəlomoh]]
-- [[Hadad-mari-de-Mehetavʾel|Hădad, mari de Məhétavʾél]]
+- [[Hadad-mari-de-Mehetavʾel|Hădad, mari de MəhétavʾÉl]]
 
 ## D'où nous le savons
 

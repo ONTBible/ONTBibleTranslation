@@ -35,7 +35,7 @@ Le récit ne raconte pas sa mort. Il la dit une seule fois, dans la bouche de [[
 
 ==Celle qu'il n'avait pas choisie repose à côté de lui.== [[Řāḥél]] est restée au bord de la route.
 
-D'elle sortent [[Lewi-fils-de-Yaʿaqov|Léwī]], d'où viendront les **kohănīm**, et [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], d'où viendront les rois. Les anciens de [[Beit-Leḥem|Béth Lèḥèm]] la nomment avec sa sœur : « [[Raḥel|Řāḥél]] *et Léʾāh, qui toutes deux ont bâti la maison de [[Yisřāʾél]]* » (*Ruth* 4:11).
+D'elle sortent [[Lewi-fils-de-Yaʿaqov|Léwī]], d'où viendront les **kohănīm**, et [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], d'où viendront les rois. Les anciens de [[Beit-Leḥem|Béth Lèḥèm]] la nomment avec sa sœur : « [[Raḥel|Řāḥél]] *et Léʾāh, qui toutes deux ont bâti la maison de [[YisřāʾÉl]]* » (*Ruth* 4:11).
 
 ## Voir aussi
 

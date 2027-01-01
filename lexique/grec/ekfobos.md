@@ -10,7 +10,7 @@
 
 Celui que la peur a pris tout entier est (*ekfobos* / ἔκφοβος). *Fobos* est la peur ; *ek* la renforce. Le mot ne paraît que deux fois, et les deux fois sur une montagne.
 
-[[Kefaʾ|Kéfāʾ]] propose de dresser trois tentes, une pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], une pour [[Mosheh|Moshèh]], une pour [[ʾEliyyahu|ʾÉliyyāhū]]. Le récit explique aussitôt : « *il ne savait que répondre, car ils étaient devenus* ekfoboi » (*Marc* 9:6).
+[[Kefaʾ|Kéfāʾ]] propose de dresser trois tentes, une pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], une pour [[Mosheh|Moshèh]], une pour [[ʾEliyyahu|ʾÉliYYāhū]]. Le récit explique aussitôt : « *il ne savait que répondre, car ils étaient devenus* ekfoboi » (*Marc* 9:6).
 
 L'autre montagne est celle que même une bête ne devait pas toucher. La lettre aux Hébreux fait dire à [[Mosheh|Moshèh]] : « *Je suis* ekfobos *et tout tremblant* » (*Hébreux* 12:21). Dans *Deutéronome* 9:19, il dit déjà « *j'ai eu peur* », mais devant la colère de **YHWH**, et sans parler de trembler. La Septante, la traduction grecque de la Bible hébraïque, y emploie justement *ekfobos*.
 

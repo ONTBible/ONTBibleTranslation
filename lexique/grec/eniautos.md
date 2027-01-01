@@ -22,7 +22,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, les 96 emplois 
 
 La lettre aux Hébreux l'emploie quatre fois pour ce qui revient. Le **kohén gādōl** entre seul derrière le voile « *une seule fois* l'eniautou » (*Hébreux* 9:7). Le *Lévitique* disait déjà : une fois dans l'année (*Lévitique* 16:34).
 
-Une autre année se proclame. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit au rouleau de [[Yeshaʿyahu|Yəshaʿyāhū]] qu'il est envoyé « *proclamer un* eniauton *favorable de* **YHWH** » (*Luc* 4:19). L'hébreu a *shānāh* (*Ésaïe* 61:2).
+Une autre année se proclame. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit au rouleau de [[Yeshaʿyahu|YəshaʿYāhū]] qu'il est envoyé « *proclamer un* eniauton *favorable de* **YHWH** » (*Luc* 4:19). L'hébreu a *shānāh* (*Ésaïe* 61:2).
 
 ## D'où nous le savons
 

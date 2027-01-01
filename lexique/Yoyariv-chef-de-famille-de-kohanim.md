@@ -13,26 +13,26 @@
 
 ## Revenu avec Zəřubbāvèl
 
-Quand les premiers exilés rentrent de [[Bavel|Bāvèl]], des **kohănīm** font la route avec eux. Ce sont les hommes qui servent au sanctuaire. Le livre nomme leurs chefs, et Yōyāřīv en est un (*Néhémie* 12:6). Il est entre [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]] et [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]].
+Quand les premiers exilés rentrent de [[Bavel|Bāvèl]], des **kohănīm** font la route avec eux. Ce sont les hommes qui servent au sanctuaire. Le livre nomme leurs chefs, et Yōyāřīv en est un (*Néhémie* 12:6). Il est entre [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]] et [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]].
 
 Une génération passe. Chaque famille a un nouveau chef, et l'on dit alors : « *pour Yōyāřīv, [[Mattenay-de-la-famille-de-Yoyariv|Mattənay]]* » (*Néhémie* 12:19). ==Le nom de l'homme est devenu celui de sa famille.==
 
-## Père ou voisin de Yədaʿyāh ?
+## Père ou voisin de YədaʿYāh ?
 
-Deux listes donnent les **kohănīm** installés à [[Yerushalayim|Yəřūshālayim]]. Dans la première, on lit « [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]*, fils de Yōyāřīv, [[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]* » (*Néhémie* 11:10). Dans la seconde, ce sont trois noms côte à côte : « [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]*, et [[Yehoyariv|Yəhōyāřīv]], et [[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]* » (*1 Chroniques* 9:10). Yōyāřīv est-il le père de [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]], ou le chef d'une autre famille ? Les deux textes ne s'accordent pas.
+Deux listes donnent les **kohănīm** installés à [[Yerushalayim|Yəřūshālayim]]. Dans la première, on lit « [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]]*, fils de Yōyāřīv, [[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]* » (*Néhémie* 11:10). Dans la seconde, ce sont trois noms côte à côte : « [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]]*, et [[Yehoyariv|Yəhōyāřīv]], et [[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]* » (*1 Chroniques* 9:10). Yōyāřīv est-il le père de [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]], ou le chef d'une autre famille ? Les deux textes ne s'accordent pas.
 
-Ces noms allaient déjà ensemble au temps de [[Dawid|Dāwid]]. On avait tiré au sort l'ordre de service de vingt-quatre familles : [[Yehoyariv|Yəhōyāřīv]] était sorti le premier, [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]] le deuxième (*1 Chroniques* 24:7).
+Ces noms allaient déjà ensemble au temps de [[Dawid|Dāwid]]. On avait tiré au sort l'ordre de service de vingt-quatre familles : [[Yehoyariv|Yəhōyāřīv]] était sorti le premier, [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh]] le deuxième (*1 Chroniques* 24:7).
 
 ## Voir aussi
 
-Son fils : [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]].
+Son fils : [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
 - [[Yoyariv-envoye-vers-ʾIddo|Yōyāřīv, envoyé vers ʾIddō]]
-- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv, fils de Zəkhařyāh]]
+- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv, fils de ZəkhařYāh]]
 
 ## D'où nous le savons
 

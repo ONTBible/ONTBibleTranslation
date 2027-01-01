@@ -14,11 +14,11 @@
 
 ## Soixante-dix ânes
 
-ʿAvdōn juge [[Yisraʾel|Yisřāʾél]] huit ans, après [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]]. Il est de [[Pirʿaton|Piřʿāthōn]], au pays d'[[ʾEfrayim|ʾÈfřayim]] (*Juges* 12:13).
+ʿAvdōn juge [[Yisraʾel|YisřāʾÉl]] huit ans, après [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]]. Il est de [[Pirʿaton|Piřʿāthōn]], au pays d'[[ʾEfrayim|ʾÈfřayim]] (*Juges* 12:13).
 
 ==Ses quarante fils et ses trente petits-fils ont chacun leur monture : soixante-dix ânons== (*Juges* 12:14). Dans un pays où l'on va à pied, c'est un signe de richesse et de rang.
 
-Il est enterré chez lui, dans « *la montagne du [[ʿAmaleq|ʿĂmāléqī]]* » (*Juges* 12:15). [[ʿAmaleq|ʿĂmāléq]] est un peuple ennemi de [[Yisraʾel|Yisřāʾél]], et le texte n'explique pas ce nom de lieu.
+Il est enterré chez lui, dans « *la montagne du [[ʿAmaleq|ʿĂmāléqī]]* » (*Juges* 12:15). [[ʿAmaleq|ʿĂmāléq]] est un peuple ennemi de [[Yisraʾel|YisřāʾÉl]], et le texte n'explique pas ce nom de lieu.
 
 ## Voir aussi
 

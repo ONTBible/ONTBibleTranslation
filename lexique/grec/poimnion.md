@@ -14,7 +14,7 @@ Moutons ou chèvres, un troupeau gardé est un (*poimnion* / ποίμνιον). 
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], lui, parle aux anciens d'[[Efesos]] qu'il quitte. Il les prévient que des loups cruels viendront, « *qui n'épargneront pas le* poimnion » (*Actes* 20:29).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, treize emplois comparés sur vingt-cinq rendent (*ʿédèř* / עֵדֶר | *poimnion* / ποίμνιον), le troupeau, et onze (*tsoʾn* / צֹאן | *poimnion* / ποίμνιον), le petit bétail. [[Yeshaʿyahu|Yəshaʿyāhū]] disait déjà de **YHWH** : « *comme un* **řoʿèh**, *il fera paître son* ʿédèř » (*Ésaïe* 40:11).
+Dans la Septante, la traduction grecque de la Bible hébraïque, treize emplois comparés sur vingt-cinq rendent (*ʿédèř* / עֵדֶר | *poimnion* / ποίμνιον), le troupeau, et onze (*tsoʾn* / צֹאן | *poimnion* / ποίμνιον), le petit bétail. [[Yeshaʿyahu|YəshaʿYāhū]] disait déjà de **YHWH** : « *comme un* **řoʿèh**, *il fera paître son* ʿédèř » (*Ésaïe* 40:11).
 
 ## D'où nous le savons
 

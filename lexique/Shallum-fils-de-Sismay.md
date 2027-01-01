@@ -17,13 +17,13 @@
 
 Treize hommes au moins s'appellent Shallūm dans la Bible : des rois, des portiers, des **kohănīm**. Pour savoir duquel on parle, il faut le nom du père.
 
-Celui-ci est fils de [[Sismay]] et père de [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] (*1 Chroniques* 2:40-41). Il est l'avant-avant-dernier de la longue lignée qui part de [[Sheshan|Shéshān]] et de son serviteur. Le livre ne dit pas à quelle époque il a vécu.
+Celui-ci est fils de [[Sismay]] et père de [[Yeqamyah-fils-de-Shallum|YəqamYāh]] (*1 Chroniques* 2:40-41). Il est l'avant-avant-dernier de la longue lignée qui part de [[Sheshan|Shéshān]] et de son serviteur. Le livre ne dit pas à quelle époque il a vécu.
 
 ## Voir aussi
 
 Sa maison : [[Sismay]] son père.
 
-Son fils : [[Yeqamyah-fils-de-Shallum|Yəqamyāh]].
+Son fils : [[Yeqamyah-fils-de-Shallum|YəqamYāh]].
 
 ## Le même nom
 
@@ -31,15 +31,15 @@ Douze autres personnes le portent.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, fils de Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, fils de Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, oncle de Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, oncle de YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, portier marié à une étrangère]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, père de Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, père de Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, père de MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, père de YəḥizqiYYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm de la seconde famille de Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, fils de Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, fils de Qōřéʾ]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, fils de Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, fils de Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, fils de YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, fils de Yāvésh]]
 
 ## D'où nous le savons

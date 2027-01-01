@@ -21,7 +21,7 @@ L'une et l'autre conviennent au récit. ==C'est justement pourquoi aucune ne se 
 
 Une **ʾishshāh** de [[Mōʾāv]], veuve d'un fils de [[ʾĔlīmèlèkh]]. Sa belle-mère [[Naʿomi|Noʿŏmī]] rentre à [[Beit-Leḥem|Béth Lèḥèm]] sans **ʾīsh** et sans fils, et renvoie ses deux belles-filles chez leur mère. [[ʿOrpah|ʿOřpāh]] l'embrasse et s'en va.
 
-==Et Řūth **dāvaq** à elle== — *wə-Řūth dāvəqāh bāh* (*dāvəqāh* / דָּבְקָה), *Ruth* 1:14. C'est le verbe de l'**ʾīsh** qui **dāvaq** à sa **ʾishshāh**, et d'[[Yisřāʾél]] qui **dāvaq** à **YHWH** : l'adhérence qu'on ne défait pas sans déchirure.
+==Et Řūth **dāvaq** à elle== — *wə-Řūth dāvəqāh bāh* (*dāvəqāh* / דָּבְקָה), *Ruth* 1:14. C'est le verbe de l'**ʾīsh** qui **dāvaq** à sa **ʾishshāh**, et d'[[YisřāʾÉl]] qui **dāvaq** à **YHWH** : l'adhérence qu'on ne défait pas sans déchirure.
 
 Puis elle le dit, et c'est un serment : « *là où tu iras, j'irai ; là où tu passeras la nuit, je la passerai ; ton peuple sera mon peuple, et ton **ʾĔlohīm** mon **ʾĔlohīm** ; là où tu mourras, je mourrai* » (1:16-17). Elle change de maison, de peuple et d'**ʾĔlohīm** ==d'un seul geste==, et le texte continue de l'appeler ==la [[Moʾav|Mōʾăviyyāh]]==.
 

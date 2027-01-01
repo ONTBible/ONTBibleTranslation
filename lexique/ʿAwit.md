@@ -14,7 +14,7 @@
 
 ## La ville d'un roi
 
-Avant que [[Yisraʾel|Yisřāʾél]] ait des rois, [[ʾEdom|ʾĔdōm]] en avait déjà. Le quatrième de la liste est [[Hadad-fils-de-Bedad|Hădad]], fils de [[Bedad|Bədad]]. Il avait battu [[Midyan|Midyān]] « *dans la campagne de [[Moʾav|Mōʾāv]]. Et le nom de sa ville était ʿĂwīth* » (*Genèse* 36:35).
+Avant que [[Yisraʾel|YisřāʾÉl]] ait des rois, [[ʾEdom|ʾĔdōm]] en avait déjà. Le quatrième de la liste est [[Hadad-fils-de-Bedad|Hădad]], fils de [[Bedad|Bədad]]. Il avait battu [[Midyan|Midyān]] « *dans la campagne de [[Moʾav|Mōʾāv]]. Et le nom de sa ville était ʿĂwīth* » (*Genèse* 36:35).
 
 Chacun de ces rois vient d'un autre endroit. Celui qui suit, [[Samlah|Samlāh]], est de [[Masreqah|Masřéqāh]].
 

@@ -22,7 +22,7 @@ Ce petit mot grec a porté un corps hébreu. Dans la Septante, la traduction gre
 
 ### Devant celui qui règne
 
-Le mot sert ainsi pour qui se présente devant un plus grand. « *Je suis* [[Gavriʾel|Gavřīʾél]], *celui qui se tient* enōpion **ʾĔlohīm** » (*Luc* 1:19). Dans l'Apocalypse, sept lampes brûlent « enōpion *le trône* » (*Apocalypse* 4:5), et les vingt-quatre anciens y jettent leurs couronnes.
+Le mot sert ainsi pour qui se présente devant un plus grand. « *Je suis* [[Gavriʾel|GavřīʾÉl]], *celui qui se tient* enōpion **ʾĔlohīm** » (*Luc* 1:19). Dans l'Apocalypse, sept lampes brûlent « enōpion *le trône* » (*Apocalypse* 4:5), et les vingt-quatre anciens y jettent leurs couronnes.
 
 Quand [[Dawid|Dāwid]] dit « *je voyais* **YHWH** enōpion *moi sans cesse* » (*Actes* 2:25), il cite *Psaumes* 16:8. L'hébreu y emploie un troisième mot, *nègèd*, « en face ».
 

@@ -18,7 +18,7 @@ Parfois, on hésite. Des chefs demandent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] :
 
 ### L'hébreu demande « où ? »
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, quinze emplois comparés sur dix-neuf rendent (*ʾay* / אַי | *poios* / ποῖος), « où ? ». Suivi de *zèh*, « ce », il devient *ʾé zèh*, « où donc », et de là « quel ». ==Pour désigner une chose parmi d'autres, l'hébreu peut demander où elle se trouve.== À la porte d'une ville, [[Shaʾul-fils-de-Qish|Shāʾūl]] demande à [[Shemuʾel|Shəmūʾél]] : « *où donc est la maison du voyant ?* » (*1 Samuel* 9:18).
+Dans la Septante, la traduction grecque de la Bible hébraïque, quinze emplois comparés sur dix-neuf rendent (*ʾay* / אַי | *poios* / ποῖος), « où ? ». Suivi de *zèh*, « ce », il devient *ʾé zèh*, « où donc », et de là « quel ». ==Pour désigner une chose parmi d'autres, l'hébreu peut demander où elle se trouve.== À la porte d'une ville, [[Shaʾul-fils-de-Qish|Shāʾūl]] demande à [[Shemuʾel|ShəmūʾÉl]] : « *où donc est la maison du voyant ?* » (*1 Samuel* 9:18).
 
 ### Par où passer
 

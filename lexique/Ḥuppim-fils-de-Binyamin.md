@@ -27,7 +27,7 @@ Au bord du [[Yarden|Yařdén]], on trouve à cet endroit [[Muppim|Shəfūfām]] 
 
 Sa maison : [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] son père.
 
-Ses frères : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] et [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Ses frères : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] et [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 ## Le même nom
 

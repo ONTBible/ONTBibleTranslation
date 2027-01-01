@@ -15,9 +15,9 @@
 
 ## Le lieu
 
-Il est ==à l'orient du [[Yařdén]]==, dans le [[Gilʿād]], sur la frontière entre Gad et [[Menashsheh|Mənashshèh]] (*Josué* 13:26, 30). Sur la route du retour, il se tient entre le monceau dressé avec [[Lāvān]] et le gué de [[Peniʾel|Pənīʾél]] : ==les **malʾākhīm** d'abord, l'**ʾīsh** de la nuit ensuite==.
+Il est ==à l'orient du [[Yařdén]]==, dans le [[Gilʿād]], sur la frontière entre Gad et [[Menashsheh|Mənashshèh]] (*Josué* 13:26, 30). Sur la route du retour, il se tient entre le monceau dressé avec [[Lāvān]] et le gué de [[Peniʾel|PənīʾÉl]] : ==les **malʾākhīm** d'abord, l'**ʾīsh** de la nuit ensuite==.
 
-==On ne sait pas avec certitude où c'était.== Deux archéologues, Israel Finkelstein et Tallay Ornan, ont proposé en 2024 une colline de Jordanie, Tall adh-Dhahab al-Gharbi. Une autre colline, plus petite, se dresse tout près ; ce serait [[Peniʾel|Pənīʾél]]. Sur la première, on a trouvé des blocs de pierre gravés : un lion, un palmier, des joueurs de lyre. Ils y voient la résidence d'un roi de [[Yisraʾel|Yisřāʾél]], au VIIIᵉ siècle avant notre ère.
+==On ne sait pas avec certitude où c'était.== Deux archéologues, Israel Finkelstein et Tallay Ornan, ont proposé en 2024 une colline de Jordanie, Tall adh-Dhahab al-Gharbi. Une autre colline, plus petite, se dresse tout près ; ce serait [[Peniʾel|PənīʾÉl]]. Sur la première, on a trouvé des blocs de pierre gravés : un lion, un palmier, des joueurs de lyre. Ils y voient la résidence d'un roi de [[Yisraʾel|YisřāʾÉl]], au VIIIᵉ siècle avant notre ère.
 
 ## Ce que le corpus en fait
 
@@ -33,7 +33,7 @@ Plus tard, sous [[Shelomoh|Shəlomoh]], la ville est le siège d'un de ses douze
 
 Celui qui nomme le lieu : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
-Les étapes du même retour : le monceau de [[Lāvān]], puis le gué de [[Peniʾel|Pənīʾél]].
+Les étapes du même retour : le monceau de [[Lāvān]], puis le gué de [[Peniʾel|PənīʾÉl]].
 
 Ceux qui s'y réfugient : [[Dāwid]], fuyant [[ʾAvshālōm]].
 

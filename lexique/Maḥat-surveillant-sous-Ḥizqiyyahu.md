@@ -1,4 +1,4 @@
-# Maḥath, surveillant sous Ḥizqiyyāhū
+# Maḥath, surveillant sous ḤizqiYYāhū
 
 ## Prononciation
 

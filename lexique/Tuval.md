@@ -15,7 +15,7 @@ Plus tard, l'historien grec Hérodote connaît des *Tibarènes*, qui paient l'im
 
 ## Deux noms qui marchent ensemble
 
-Tūvāl et [[Meshekh|Mèshèkh]] vont presque toujours par deux : dans la table des peuples (*Genèse* 10:2), puis chez *Yəḥèzqéʾl*. Et Hérodote, qui était grec, nomme lui aussi les Mosques et les Tibarènes côte à côte. ==Le texte hébreu et l'historien grec ont vu les mêmes voisins.==
+Tūvāl et [[Meshekh|Mèshèkh]] vont presque toujours par deux : dans la table des peuples (*Genèse* 10:2), puis chez *YəḥèzqÉʾl*. Et Hérodote, qui était grec, nomme lui aussi les Mosques et les Tibarènes côte à côte. ==Le texte hébreu et l'historien grec ont vu les mêmes voisins.==
 
 *Ézéchiel* 27:13 les montre au marché de [[Tsor|Tsoř]], avec [[Yawan|Yāwān]]. Ils y échangent des objets de bronze, et des êtres humains : le texte dit *nèfèsh ʾādām*, « une **nèfèsh** d'**ʾādām** ». En 32:26, ils sont couchés parmi les morts, eux qui faisaient trembler les vivants. En 38:2, ils marchent derrière [[Gog-du-pays-de-Magog|Gōg]].
 

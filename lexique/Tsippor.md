@@ -14,7 +14,7 @@
 
 ## Le père d'un homme qui a peur
 
-Son fils [[Balaq|Bālāq]] est **mèlèkh** de [[Moʾav|Mōʾāv]] : il règne sur ce pays. Il voit le peuple de [[Yisraʾel|Yisřāʾél]] camper près de chez lui, et il a peur. Cette foule, dit-on à [[Moʾav|Mōʾāv]], va tout brouter autour de nous, « *comme le bœuf broute l'herbe des champs* » (*Nombres* 22:4).
+Son fils [[Balaq|Bālāq]] est **mèlèkh** de [[Moʾav|Mōʾāv]] : il règne sur ce pays. Il voit le peuple de [[Yisraʾel|YisřāʾÉl]] camper près de chez lui, et il a peur. Cette foule, dit-on à [[Moʾav|Mōʾāv]], va tout brouter autour de nous, « *comme le bœuf broute l'herbe des champs* » (*Nombres* 22:4).
 
 [[Balaq|Bālāq]] fait alors chercher au loin [[Bilʿam|Bilʿām]], pour qu'il maudisse ce peuple. Ses messagers parlent au nom de « [[Balaq|Bālāq]]*, fils de Tsippōř* » (*Nombres* 22:16).
 

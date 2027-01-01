@@ -22,7 +22,7 @@ La Septante, la traduction grecque de la Bible hébraïque, n'offre que 16 emplo
 
 ### Le compliment qui pique
 
-Le même mot peut mordre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ceux qui l'interrogent : « Kalōs [[Yeshaʿyahu|Yəshaʿyāhū]] *a parlé en* **nāvīʾ** *de vous* » (*Marc* 7:6). Trois versets plus loin, il reprend : « Kalōs *vous rejetez le commandement* d'**ʾĔlohīm**, *pour garder votre tradition* » (*Marc* 7:9). Le premier éloge est sérieux et va à [[Yeshaʿyahu|Yəshaʿyāhū]]. Le second est ironique.
+Le même mot peut mordre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ceux qui l'interrogent : « Kalōs [[Yeshaʿyahu|YəshaʿYāhū]] *a parlé en* **nāvīʾ** *de vous* » (*Marc* 7:6). Trois versets plus loin, il reprend : « Kalōs *vous rejetez le commandement* d'**ʾĔlohīm**, *pour garder votre tradition* » (*Marc* 7:9). Le premier éloge est sérieux et va à [[Yeshaʿyahu|YəshaʿYāhū]]. Le second est ironique.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie seul pour accorder un point à son interlocuteur avant de le mettre en garde : « Kalōs *; c'est par manque de confiance qu'elles ont été cassées* […] *N'aie pas de pensées hautaines, mais crains* » (*Romains* 11:20).
 

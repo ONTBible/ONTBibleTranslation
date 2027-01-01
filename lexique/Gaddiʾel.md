@@ -1,4 +1,4 @@
-# Gaddīʾél
+# GaddīʾÉl
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Gaddīʾél* / גַּדִּיאֵל). Le nom veut dire « **ʾÉl** est ma chance ».
+(*GaddīʾÉl* / גַּדִּיאֵל). Le nom veut dire « **ʾÉl** est ma chance ».
 
 ## Une grappe portée à deux
 
-Gaddīʾél part voir [[Kenaʿan|Kənaʿan]] pour la tribu de [[Zevulun|Zəvūlun]] (*Nombres* 13:10). C'est la saison des premiers raisins.
+GaddīʾÉl part voir [[Kenaʿan|Kənaʿan]] pour la tribu de [[Zevulun|Zəvūlun]] (*Nombres* 13:10). C'est la saison des premiers raisins.
 
 Dans une vallée proche de [[Ḥevron|Ḥèvřōn]], les envoyés coupent une branche avec une seule grappe. ==Ils la portent à deux, suspendue à une perche.== Ils prennent aussi des grenades et des figues (*Nombres* 13:23). L'endroit gardera le nom de [[ʾEshkol-la-vallee|vallée d'ʾÈshkōl]], « la grappe ». Le texte ne dit pas lesquels des douze tenaient la perche.
 

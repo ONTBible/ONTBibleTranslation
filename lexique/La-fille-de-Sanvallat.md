@@ -6,7 +6,7 @@ Son père, [[Sanvallat]], se moque de ceux qui rebâtissent [[Yerushalayim|Yəř
 
 ## Son mari est chassé
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], qui gouverne, chasse cet homme à cause de ce mariage : il estime que la charge des **kohănīm** en est salie (*Néhémie* 13:28-29). Est-elle partie avec lui ? Le texte se tait.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], qui gouverne, chasse cet homme à cause de ce mariage : il estime que la charge des **kohănīm** en est salie (*Néhémie* 13:28-29). Est-elle partie avec lui ? Le texte se tait.
 
 L'historien Josèphe, au premier siècle, raconte une histoire proche. La fille de [[Sanvallat]] s'y appelle Nikasō. Mais il la place environ cent ans plus tard, et on ne sait pas s'il s'agit de la même femme.
 

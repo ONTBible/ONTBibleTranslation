@@ -14,7 +14,7 @@
 
 ## Des noms de famille qui reviennent
 
-Pūʾāh est le père de [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], l'homme qui juge [[Yisraʾel|Yisřāʾél]] pendant vingt-trois ans. On ne sait de lui que cela, et le nom de sa tribu, [[Yissakhar|Yissākhāř]] (*Juges* 10:1).
+Pūʾāh est le père de [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], l'homme qui juge [[Yisraʾel|YisřāʾÉl]] pendant vingt-trois ans. On ne sait de lui que cela, et le nom de sa tribu, [[Yissakhar|Yissākhāř]] (*Juges* 10:1).
 
 Son nom et celui de son fils sont anciens dans la tribu. Bien avant eux, [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], l'ancêtre de la tribu, avait appelé ses deux premiers fils [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]] et [[Puwwah|Puwwāh]], presque le même nom que Pūʾāh (*Genèse* 46:13). Le père et le fils portent donc ici les noms de deux frères d'autrefois.
 

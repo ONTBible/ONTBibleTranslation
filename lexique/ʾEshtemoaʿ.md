@@ -26,7 +26,7 @@ La petite ville d'as-Samuʿ, à une douzaine de kilomètres au midi de [[Ḥevro
 
 ## Voir aussi
 
-Celui qu'on dit son père : [[Yishbaḥ|Yishbāḥ]]. Celle dont la famille s'y rattache : [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+Celui qu'on dit son père : [[Yishbaḥ|Yishbāḥ]]. Celle dont la famille s'y rattache : [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 ## D'où nous le savons
 

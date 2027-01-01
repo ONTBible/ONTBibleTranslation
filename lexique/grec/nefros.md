@@ -11,7 +11,7 @@
 
 Le rein, au pluriel les reins : (*nefros* / νεφρός) est d'abord un organe. La Septante, la traduction grecque de la Bible hébraïque, rend par lui (*kilyāh* / כִּלְיָה | *nefros* / νεφρός) dans les quinze emplois comparés.
 
-En hébreu, les reins disent aussi le dedans : ce qu'on veut, ce qu'on éprouve. Chez [[Yirmeyahu|Yiřməyāhū]], **YHWH** sonde le **lév** et met les reins à l'épreuve, pour rendre à chacun selon ses actes (*Jérémie* 17:10).
+En hébreu, les reins disent aussi le dedans : ce qu'on veut, ce qu'on éprouve. Chez [[Yirmeyahu|YiřməYāhū]], **YHWH** sonde le **lév** et met les reins à l'épreuve, pour rendre à chacun selon ses actes (*Jérémie* 17:10).
 
 La lettre à la **qāhāl** de [[Thuateira]] reprend presque la phrase : « *Je suis celui qui scrute les* nefrous *et les* **lév** » (*Apocalypse* 2:23). Celui qui parle est « *le fils* d'**ʾĔlohīm** » (2:18).
 

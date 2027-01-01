@@ -15,7 +15,7 @@
 
 Balʾădān n'est nommé que pour présenter son fils, [[Merodakh-Balʾadan|Məřodakh Balʾădān]], **mèlèkh** de [[Bavel|Bāvèl]]. Le nom du père se retrouve tout entier dans celui du fils.
 
-Ce fils apprend que [[Ḥizqiyyahu|Ḥizqiyyāhū]] a été malade. Il lui envoie « *des lettres et un présent* » (*2 Rois* 20:12). [[Ḥizqiyyahu|Ḥizqiyyāhū]], content, montre tous ses trésors aux visiteurs. Balʾădān a-t-il été **mèlèkh** lui aussi ? Le texte ne le dit pas.
+Ce fils apprend que [[Ḥizqiyyahu|ḤizqiYYāhū]] a été malade. Il lui envoie « *des lettres et un présent* » (*2 Rois* 20:12). [[Ḥizqiyyahu|ḤizqiYYāhū]], content, montre tous ses trésors aux visiteurs. Balʾădān a-t-il été **mèlèkh** lui aussi ? Le texte ne le dit pas.
 
 ## Voir aussi
 

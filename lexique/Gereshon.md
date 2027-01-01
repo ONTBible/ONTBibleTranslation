@@ -36,9 +36,9 @@ L'une d'elles est [[Qedesh-de-Naftali|Qèdèsh]], en [[Galil|Gālīl]]. C'est un
 
 ## Des chanteurs et des gardiens de trésor
 
-Au temps de [[Dawid|Dāwid]], ils sont cent trente à venir avec leur **sař**, [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél]], pour faire monter le coffre de **YHWH** à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 15:7). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], un grand chanteur, est de cette famille (*1 Chroniques* 6:24-28 (6:39-43)).
+Au temps de [[Dawid|Dāwid]], ils sont cent trente à venir avec leur **sař**, [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl]], pour faire monter le coffre de **YHWH** à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 15:7). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], un grand chanteur, est de cette famille (*1 Chroniques* 6:24-28 (6:39-43)).
 
-D'autres gardent les trésors de la maison de **YHWH**. Quand le peuple donne des pierres précieuses pour la bâtir, on les remet à l'un d'eux, [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] (*1 Chroniques* 29:8). Longtemps après, sous le **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]], deux hommes de Géřəshōn aident encore à nettoyer cette maison (*2 Chroniques* 29:12).
+D'autres gardent les trésors de la maison de **YHWH**. Quand le peuple donne des pierres précieuses pour la bâtir, on les remet à l'un d'eux, [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]] (*1 Chroniques* 29:8). Longtemps après, sous le **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]], deux hommes de Géřəshōn aident encore à nettoyer cette maison (*2 Chroniques* 29:12).
 
 ## Voir aussi
 

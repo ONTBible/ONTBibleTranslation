@@ -1,4 +1,4 @@
-# Naḥath, surveillant sous Ḥizqiyyāhū
+# Naḥath, surveillant sous ḤizqiYYāhū
 
 ## Prononciation
 
@@ -13,13 +13,13 @@
 
 ## Le troisième surveillant
 
-Naḥath est placé entre [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū]] et [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] dans la liste des dix hommes qui veillent sur les réserves du Temple (*2 Chroniques* 31:13). Un autre [[Naḥat-fils-de-Reʿuʾel|Naḥath]] de la Bible n'est pas de [[Yisraʾel|Yisřāʾél]] : c'est un petit-fils de [[ʿEsaw|ʿÉsāw]] (*Genèse* 36:13). Celui-ci sert sous [[Ḥizqiyyahu|Ḥizqiyyāhū]], dans un Temple qui vient de rouvrir. On ne connaît pas sa famille.
+Naḥath est placé entre [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazYāhū]] et [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾÉl]] dans la liste des dix hommes qui veillent sur les réserves du Temple (*2 Chroniques* 31:13). Un autre [[Naḥat-fils-de-Reʿuʾel|Naḥath]] de la Bible n'est pas de [[Yisraʾel|YisřāʾÉl]] : c'est un petit-fils de [[ʿEsaw|ʿÉsāw]] (*Genèse* 36:13). Celui-ci sert sous [[Ḥizqiyyahu|ḤizqiYYāhū]], dans un Temple qui vient de rouvrir. On ne connaît pas sa famille.
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Naḥat-fils-de-Reʿuʾel|Naḥath, fils de Řəʿūʾél]]
+- [[Naḥat-fils-de-Reʿuʾel|Naḥath, fils de ŘəʿūʾÉl]]
 
 ## D'où nous le savons
 

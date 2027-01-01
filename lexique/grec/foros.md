@@ -13,7 +13,7 @@ Un peuple soumis apporte ce qu'il doit à son vainqueur : c'est le (*foros* / φ
 
 ### En argent ou en hommes
 
-Dans la Septante, sept emplois sur huit rendent (*mas* / מַס | *foros* / φόρος). Or le *mas* est la corvée, un impôt qui se paie ==en hommes==. Le roi [[Shelomoh|Shəlomoh]] en lève une sur tout [[Yisraʾel|Yisřāʾél]], trente mille **ʾīsh** (*1 Rois* 5:27 (5:13)).
+Dans la Septante, sept emplois sur huit rendent (*mas* / מַס | *foros* / φόρος). Or le *mas* est la corvée, un impôt qui se paie ==en hommes==. Le roi [[Shelomoh|Shəlomoh]] en lève une sur tout [[Yisraʾel|YisřāʾÉl]], trente mille **ʾīsh** (*1 Rois* 5:27 (5:13)).
 
 ### La question piégée
 

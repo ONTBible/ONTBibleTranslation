@@ -21,7 +21,7 @@ Le compte sert à répartir le pays : « *la terre sera partagée* » entre ce
 
 Sa maison : [[Gilʿad-fils-de-Makhir|Gilʿād]] son père.
 
-Ses frères : [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]], [[Shemidaʿ|Shəmīdāʿ]] et [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
+Ses frères : [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]], [[Shemidaʿ|Shəmīdāʿ]] et [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
 
 ## D'où nous le savons
 

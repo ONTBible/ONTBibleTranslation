@@ -13,7 +13,7 @@
 
 Un homme lésé appelle les dieux et les hommes à témoin : voilà l'usage grec de (*diamarturomai* / διαμαρτύρομαι). Le verbe contient l'idée du témoin, *martus*. Il dit une parole grave, prononcée devant quelqu'un qui pourra la confirmer.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 22 emplois sur 30 répondent à un seul verbe, (*ʿūd* / עוּד | *diamarturomai* / διαμαρτύρομαι), témoigner. [[Mosheh|Moshèh]] en use devant [[Yisraʾel|Yisřāʾél]] : « *Je prends aujourd'hui à témoin contre vous les* **shāmayim** *et* l'**ʾèřèts** » (*Deutéronome* 4:26). ==C'est un avertissement, et il engage.==
+Dans la Septante, la traduction grecque de la Bible hébraïque, 22 emplois sur 30 répondent à un seul verbe, (*ʿūd* / עוּד | *diamarturomai* / διαμαρτύρομαι), témoigner. [[Mosheh|Moshèh]] en use devant [[Yisraʾel|YisřāʾÉl]] : « *Je prends aujourd'hui à témoin contre vous les* **shāmayim** *et* l'**ʾèřèts** » (*Deutéronome* 4:26). ==C'est un avertissement, et il engage.==
 
 ### Avertir
 

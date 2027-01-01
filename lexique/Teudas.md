@@ -13,7 +13,7 @@
 
 ## Quatre cents hommes
 
-On ne connaît Theudas que par un discours de [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], un maître de la *tōřāh*. Le grand conseil de [[Yerushalayim|Yəřūshālayim]] veut tuer les envoyés de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] conseille d'attendre, et il donne cet exemple.
+On ne connaît Theudas que par un discours de [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], un maître de la *tōřāh*. Le grand conseil de [[Yerushalayim|Yəřūshālayim]] veut tuer les envoyés de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] conseille d'attendre, et il donne cet exemple.
 
 Theudas s'est levé en disant « *qu'il était quelqu'un* » (*Actes* 5:36). Environ quatre cents hommes l'ont suivi. Il a été tué, ses partisans se sont dispersés, et il n'en est rien resté. Le texte ne dit ni d'où il venait, ni ce qu'il voulait, ni qui l'a tué.
 

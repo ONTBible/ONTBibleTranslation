@@ -1,4 +1,4 @@
-# Yōnāthān ben ʿUzzīʾél
+# Yōnāthān ben ʿUzzīʾÉl
 
 ## Prononciation
 
@@ -9,40 +9,40 @@
 
 ## Le **Shém**
 
-(*Yōnāthān* / יוֹנָתָן) — Jonathan dans nos Bibles. *Yo-*, forme courte du **shém** de **YHWH**, et *nāthān*, donner : ==**YHWH** a donné==. C'est la forme brève de [[Yehonatan|Yəhōnāthān]] — le même nom, une lettre de moins. *Ben ʿUzzīʾél* veut dire « fils de ʿUzzīʾél ».
+(*Yōnāthān* / יוֹנָתָן) — Jonathan dans nos Bibles. *Yo-*, forme courte du **shém** de **YHWH**, et *nāthān*, donner : ==**YHWH** a donné==. C'est la forme brève de [[Yehonatan|Yəhōnāthān]] — le même nom, une lettre de moins. *Ben ʿUzzīʾÉl* veut dire « fils de ʿUzzīʾÉl ».
 
 ## Celui qui a traduit les **Nəvīʾīm**
 
-Une quinzaine d'hommes portent ce nom dans le texte hébreu. Mais celui qu'on nomme le plus souvent ainsi, quand on parle des sages, ==n'est pas dans le texte hébreu==. C'est Yōnāthān ben ʿUzzīʾél, auquel la tradition attribue un *targum* — une traduction araméenne de l'Écriture.
+Une quinzaine d'hommes portent ce nom dans le texte hébreu. Mais celui qu'on nomme le plus souvent ainsi, quand on parle des sages, ==n'est pas dans le texte hébreu==. C'est Yōnāthān ben ʿUzzīʾÉl, auquel la tradition attribue un *targum* — une traduction araméenne de l'Écriture.
 
 Il faut voir ce qu'était un *targum*. À la synagogue, on lisait l'hébreu, verset par verset, et un autre homme le redisait aussitôt en araméen, la langue que le peuple parlait. ==Le texte saint restait en hébreu ; le *targum* le faisait entendre.== Avec le temps, ces paroles se sont fixées par écrit.
 
-Ce qu'on sait de Yōnāthān ben ʿUzzīʾél tient tout entier dans le Talmud, écrit des siècles après lui. Le Talmud en fait le plus grand des quatre-vingts disciples de Hillel. Quand il s'asseyait pour étudier la *tōřāh*, dit-il, l'oiseau qui passait au-dessus de lui était brûlé (*Sukkāh* 28a).
+Ce qu'on sait de Yōnāthān ben ʿUzzīʾÉl tient tout entier dans le Talmud, écrit des siècles après lui. Le Talmud en fait le plus grand des quatre-vingts disciples de Hillel. Quand il s'asseyait pour étudier la *tōřāh*, dit-il, l'oiseau qui passait au-dessus de lui était brûlé (*Sukkāh* 28a).
 
-Le même Talmud raconte qu'il traduisit les **Nəvīʾīm** « *de la bouche de [[Ḥaggai|Ḥaggay]], de [[Zekharyah-le-naviʾ|Zəkhařyāh]] et de [[Malʾakhi|Malʾākhī]]* ». La terre de [[Yisraʾel|Yisřāʾél]] trembla, et une voix demanda : « *Qui a dévoilé mes secrets aux fils d'**ʾĀdām** ?* » Il se leva et répondit que c'était lui — non pour sa propre **kāvōd**, mais pour que les disputes ne se multiplient pas. Quand il voulut traduire aussi les Kəthūvīm, la voix l'arrêta (*Məgillāh* 3a).
+Le même Talmud raconte qu'il traduisit les **Nəvīʾīm** « *de la bouche de [[Ḥaggai|Ḥaggay]], de [[Zekharyah-le-naviʾ|ZəkhařYāh]] et de [[Malʾakhi|Malʾākhī]]* ». La terre de [[Yisraʾel|YisřāʾÉl]] trembla, et une voix demanda : « *Qui a dévoilé mes secrets aux fils d'**ʾĀdām** ?* » Il se leva et répondit que c'était lui — non pour sa propre **kāvōd**, mais pour que les disputes ne se multiplient pas. Quand il voulut traduire aussi les Kəthūvīm, la voix l'arrêta (*Məgillāh* 3a).
 
-==Le *targum* de la *Tōřāh* qui porte son nom n'est pas de lui.== On le lui a attribué à partir du quatorzième siècle, et les savants l'appellent pour cela « Pseudo-Yonatan ». On explique d'ordinaire l'erreur par une abréviation, ת״י, lue *Targum Yōnāthān* là où elle voulait dire *Targum Yerushalmi*. Sa forme finale n'est pas antérieure au septième siècle : il donne à [[Yishmaʿeʾl|Yishmāʿéʾl]] deux épouses nommées ʿAdishah et Fatimah, qui sont les noms d'une épouse et d'une fille du prophète de l'islam (en *Genèse* 21:21). Il porte pourtant des traditions bien plus anciennes que sa rédaction.
+==Le *targum* de la *Tōřāh* qui porte son nom n'est pas de lui.== On le lui a attribué à partir du quatorzième siècle, et les savants l'appellent pour cela « Pseudo-Yonatan ». On explique d'ordinaire l'erreur par une abréviation, ת״י, lue *Targum Yōnāthān* là où elle voulait dire *Targum Yerushalmi*. Sa forme finale n'est pas antérieure au septième siècle : il donne à [[Yishmaʿeʾl|YishmāʿÉʾl]] deux épouses nommées ʿAdishah et Fatimah, qui sont les noms d'une épouse et d'une fille du prophète de l'islam (en *Genèse* 21:21). Il porte pourtant des traditions bien plus anciennes que sa rédaction.
 
 ## Voir aussi
 
-Les trois **nəvīʾīm** dont la tradition fait ses garants : [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]], [[Malʾakhi|Malʾākhī]].
+Les trois **nəvīʾīm** dont la tradition fait ses garants : [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|ZəkhařYāh]], [[Malʾakhi|Malʾākhī]].
 
 ## Le même nom
 
 Quinze autres personnes le portent, sous sa forme courte ou sa forme longue.
 
 - [[Yehonatan|Yəhōnāthān, fils de Shāʾūl]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la famille de Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la famille de ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, envoyé par Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, fils de Géřəshom]]
 - [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān, fils de Shimʿāh]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, fils de ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, fils de ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, le scribe]]
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān de la famille de Mallūkh]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, fils de Qāřéaḥ]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, fils de Shəmaʿyāh]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, fils de ShəmaʿYāh]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, fils de Yādāʿ]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, fils de ʿĂsāhʾél]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, fils de ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, le Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, père de ʿÈvèd]]
 - [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, fils d'ʾÈvyāthāř]]
@@ -57,6 +57,6 @@ Quinze autres personnes le portent, sous sa forme courte ou sa forme longue.
 
 — · יוֹנָתָן
 
-Yōnāthān ben ʿUzzīʾél n'est pas dans le texte hébreu ; il ne nous vient que du Talmud. Le numéro 3129 identifie le nom, non cet homme. Celui que le texte hébreu nomme le plus ainsi est [[Yehonatan|Yəhōnāthān, fils de Shāʾūl]].
+Yōnāthān ben ʿUzzīʾÉl n'est pas dans le texte hébreu ; il ne nous vient que du Talmud. Le numéro 3129 identifie le nom, non cet homme. Celui que le texte hébreu nomme le plus ainsi est [[Yehonatan|Yəhōnāthān, fils de Shāʾūl]].
 
 Nature : personne

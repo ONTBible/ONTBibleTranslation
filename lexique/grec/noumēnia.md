@@ -10,7 +10,7 @@
 
 La lune avait disparu, elle revient : c'est la (*noumēnia* / νουμηνία), de *neos*, « nouveau », et *mēn*, « mois ». ==Le mot nomme la nouvelle lune et le premier jour du mois.== Quand le calendrier et le ciel ne s'accordaient plus, les Grecs précisaient : « la *noumēnia* selon la lune ».
 
-En [[Yisraʾel|Yisřāʾél]], ce jour avait ses offrandes et ses trompettes (*Nombres* 10:10). L'hébreu y parle du début des mois ; la Septante, la traduction grecque, y met *noumēnia*. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Que personne ne vous juge pour le manger ou le boire, ou à propos d'une fête, d'une* noumēnia *ou de shabbats* » (*Colossiens* 2:16).
+En [[Yisraʾel|YisřāʾÉl]], ce jour avait ses offrandes et ses trompettes (*Nombres* 10:10). L'hébreu y parle du début des mois ; la Septante, la traduction grecque, y met *noumēnia*. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Que personne ne vous juge pour le manger ou le boire, ou à propos d'une fête, d'une* noumēnia *ou de shabbats* » (*Colossiens* 2:16).
 
 ## D'où nous le savons
 

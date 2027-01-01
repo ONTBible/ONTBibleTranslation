@@ -1,4 +1,4 @@
-# Gədalyāhū, fils de Pashḥūř
+# GədalYāhū, fils de Pashḥūř
 
 ## Prononciation
 
@@ -11,13 +11,13 @@
 
 ## Le **Shém**
 
-(*Gədalyāhū* / גְּדַלְיָהוּ) veut dire « Yāhū est grand ». *Yāhū* est une forme courte de **YHWH**.
+(*GədalYāhū* / גְּדַלְיָהוּ) veut dire « Yāhū est grand ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Il veut la mort du nāvīʾ
 
-[[Yirmeyahu|Yiřməyāhū]] répète à la foule que la ville sera prise, et que seuls ceux qui se rendent vivront. Quatre hommes l'entendent. Gədalyāhū, fils de [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]], est le deuxième (*Jérémie* 38:1).
+[[Yirmeyahu|YiřməYāhū]] répète à la foule que la ville sera prise, et que seuls ceux qui se rendent vivront. Quatre hommes l'entendent. GədalYāhū, fils de [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]], est le deuxième (*Jérémie* 38:1).
 
-Ils vont chez le **mèlèkh** demander sa mort, puis ils jettent [[Yirmeyahu|Yiřməyāhū]] dans une citerne. Il ne faut pas confondre cet homme avec un autre [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], celui que [[Bavel|Bāvèl]] nommera gouverneur et chez qui [[Yirmeyahu|Yiřməyāhū]] ira vivre.
+Ils vont chez le **mèlèkh** demander sa mort, puis ils jettent [[Yirmeyahu|YiřməYāhū]] dans une citerne. Il ne faut pas confondre cet homme avec un autre [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], celui que [[Bavel|Bāvèl]] nommera gouverneur et chez qui [[Yirmeyahu|YiřməYāhū]] ira vivre.
 
 ## Voir aussi
 
@@ -27,8 +27,8 @@ Sa maison : [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]] son père.
 
 Deux autres personnes le portent.
 
-- [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū, fils d'ʾĂḥīqām]]
-- [[Gedalyahu-fils-de-Yedutun|Gədalyāhū, fils de Yədūthūn]]
+- [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū, fils d'ʾĂḥīqām]]
+- [[Gedalyahu-fils-de-Yedutun|GədalYāhū, fils de Yədūthūn]]
 
 ## D'où nous le savons
 

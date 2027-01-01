@@ -1,4 +1,4 @@
-# Yəhōnāthān de la famille de Shəmaʿyāh
+# Yəhōnāthān de la famille de ShəmaʿYāh
 
 ## Prononciation
 
@@ -15,7 +15,7 @@
 
 ## Le nom long et le nom court
 
-Quatre versets plus haut, la même liste cite un [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] (*Néhémie* 12:14). C'est le même nom, un peu raccourci. La forme longue permet de voir qu'il s'agit d'un autre homme. Yəhōnāthān est chef de la famille de [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], qui sert au sanctuaire depuis le retour de [[Bavel|Bāvèl]] (*Néhémie* 12:18). Il est nommé entre [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]] et [[Mattenay-de-la-famille-de-Yoyariv|Mattənay]].
+Quatre versets plus haut, la même liste cite un [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] (*Néhémie* 12:14). C'est le même nom, un peu raccourci. La forme longue permet de voir qu'il s'agit d'un autre homme. Yəhōnāthān est chef de la famille de [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]], qui sert au sanctuaire depuis le retour de [[Bavel|Bāvèl]] (*Néhémie* 12:18). Il est nommé entre [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]] et [[Mattenay-de-la-famille-de-Yoyariv|Mattənay]].
 
 ## Le même nom
 
@@ -25,7 +25,7 @@ Six autres personnes le portent.
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, envoyé par Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, fils de Géřəshom]]
 - [[Yehonatan|Yəhōnāthān, fils de Shāʾūl]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, fils de ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, fils de ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, le scribe]]
 
 ## D'où nous le savons

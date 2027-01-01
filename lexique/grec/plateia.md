@@ -10,7 +10,7 @@
 
 On y dépose les malades, sur des lits et des grabats, pour qu'au passage de [[Kefaʾ|Kéfāʾ]] « *au moins l'ombre couvre l'un d'eux* » (*Actes* 5:15). C'est là que des envoyés mal reçus doivent sortir pour dire qu'ils secouent jusqu'à la poussière de la ville (*Luc* 10:10 et *Luc* 10:11).
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie 20 fois sur 25 pour (*řəḥov* / רְחֹב | *plateia* / πλατεῖα), la rue ou la place. ==L'hébreu aussi l'a nommée d'après sa largeur.== Chez [[Zekharyah-le-naviʾ|Zəkhařyāh]], **YHWH** promet que celles de [[Yerushalayim|Yəřūshālayim]] « *se rempliront de garçons et de filles qui jouent* » (*Zacharie* 8:5).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie 20 fois sur 25 pour (*řəḥov* / רְחֹב | *plateia* / πλατεῖα), la rue ou la place. ==L'hébreu aussi l'a nommée d'après sa largeur.== Chez [[Zekharyah-le-naviʾ|ZəkhařYāh]], **YHWH** promet que celles de [[Yerushalayim|Yəřūshālayim]] « *se rempliront de garçons et de filles qui jouent* » (*Zacharie* 8:5).
 
 La dernière ville de l'*Apocalypse* a une *plateia*, au singulier. Elle est d'or pur, « *comme du verre transparent* » (*Apocalypse* 21:21).
 

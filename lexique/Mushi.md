@@ -37,7 +37,7 @@ Un des descendants de Mūshī chante devant la tente de **YHWH** : c'est [[ʾEta
 
 Sa maison : [[Merari|Məřāřī]] son père.
 
-Ses frères : [[Maḥli-fils-de-Merari|Maḥlī]] et [[Yaʿaziyyahu|Yaʿăziyyāhū]].
+Ses frères : [[Maḥli-fils-de-Merari|Maḥlī]] et [[Yaʿaziyyahu|YaʿăziYYāhū]].
 
 Ses enfants : [[Maḥli-fils-de-Mushi|Maḥlī]], [[ʿEder-fils-de-Mushi|ʿÉdèř]] et [[Yerimot-fils-de-Mushi|Yəřīmōth]].
 

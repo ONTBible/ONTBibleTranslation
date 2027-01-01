@@ -1,4 +1,4 @@
-# Dəlāyāhū, fils de Shəmaʿyāhū
+# DəlāYāhū, fils de ShəmaʿYāhū
 
 ## Prononciation
 
@@ -10,23 +10,23 @@
 
 ## Le **Shém**
 
-(*Dəlāyāhū* / דְּלָיָהוּ) veut dire « Yāhū a puisé », comme on remonte un seau du puits. *Yāhū* est une forme courte de **YHWH**.
+(*DəlāYāhū* / דְּלָיָהוּ) veut dire « Yāhū a puisé », comme on remonte un seau du puits. *Yāhū* est une forme courte de **YHWH**.
 
 ## Une voix contre le feu
 
-Dəlāyāhū est l'un des **sāřīm**, les hauts responsables du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Il est assis dans la salle du scribe quand on vient raconter ce que [[Barukh|Bāřūkh]] lit au peuple (*Jérémie* 36:12).
+DəlāYāhū est l'un des **sāřīm**, les hauts responsables du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Il est assis dans la salle du scribe quand on vient raconter ce que [[Barukh|Bāřūkh]] lit au peuple (*Jérémie* 36:12).
 
-Plus tard, le **mèlèkh** jette le rouleau au feu, morceau par morceau. La plupart de ceux qui l'entourent ne montrent aucune peur. Dəlāyāhū, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] et [[Gemaryahu|Gəmařyāhū]] le supplient de ne pas le brûler. Il refuse (*Jérémie* 36:24-25).
+Plus tard, le **mèlèkh** jette le rouleau au feu, morceau par morceau. La plupart de ceux qui l'entourent ne montrent aucune peur. DəlāYāhū, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] et [[Gemaryahu|GəmařYāhū]] le supplient de ne pas le brûler. Il refuse (*Jérémie* 36:24-25).
 
 ## Voir aussi
 
-Sa maison : [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū]] son père.
+Sa maison : [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū]] son père.
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Delayahu-kohen-du-vingt-troisieme-tour|Dəlāyāhū, kohén du vingt-troisième tour]]
+- [[Delayahu-kohen-du-vingt-troisieme-tour|DəlāYāhū, kohén du vingt-troisième tour]]
 
 ## D'où nous le savons
 

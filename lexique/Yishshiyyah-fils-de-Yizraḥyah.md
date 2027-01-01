@@ -1,4 +1,4 @@
-# Yishshiyyāh, fils de Yizřaḥyāh
+# YishshiYYāh, fils de YizřaḥYāh
 
 ## Prononciation
 
@@ -10,27 +10,27 @@
 
 ## Le **Shém**
 
-(*Yishshiyyāh* / יִשִּׁיָּה) veut dire « Yāh prêtera ». Yāh est une forme courte de **YHWH**.
+(*YishshiYYāh* / יִשִּׁיָּה) veut dire « Yāh prêtera ». Yāh est une forme courte de **YHWH**.
 
 ## Un compte qui étonne
 
-Yishshiyyāh est le dernier des fils de [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]. Quand on compte les fils, on en trouve quatre. Pourtant le verset conclut : « *cinq, tous des chefs* » (*1 Chroniques* 7:3).
+YishshiYYāh est le dernier des fils de [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]]. Quand on compte les fils, on en trouve quatre. Pourtant le verset conclut : « *cinq, tous des chefs* » (*1 Chroniques* 7:3).
 
-Il compte peut-être le père avec eux : [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] et ses quatre fils font cinq. Le texte ne l'explique pas. La famille est de la tribu de [[Yissakhar|Yissākhāř]].
+Il compte peut-être le père avec eux : [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]] et ses quatre fils font cinq. Le texte ne l'explique pas. La famille est de la tribu de [[Yissakhar|Yissākhāř]].
 
 ## Voir aussi
 
-Sa maison : [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] son père.
+Sa maison : [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]] son père.
 
-Ses frères : [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]], [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh]] et [[Yoʾel-fils-de-Yizraḥyah|Yōʾél]].
+Ses frères : [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl]], [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh]] et [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Yishshiyyāh de la famille de Ḥāřim]]
-- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh, fils de Řəḥavyāh]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh, fils de ʿUzzīʾél]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|YishshiYYāh de la famille de Ḥāřim]]
+- [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh, fils de ŘəḥavYāh]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh, fils de ʿUzzīʾÉl]]
 
 ## D'où nous le savons
 

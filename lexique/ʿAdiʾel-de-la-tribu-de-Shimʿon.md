@@ -1,4 +1,4 @@
-# ʿĂdīʾél de la tribu de Shimʿōn
+# ʿĂdīʾÉl de la tribu de Shimʿōn
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*ʿĂdīʾél* / עֲדִיאֵל). Le nom veut dire « **ʾÉl** est une parure », comme un bijou qu'on porte sur soi. **ʾÉl** est le nom de Dieu au singulier.
+(*ʿĂdīʾÉl* / עֲדִיאֵל). Le nom veut dire « **ʾÉl** est une parure », comme un bijou qu'on porte sur soi. **ʾÉl** est le nom de Dieu au singulier.
 
 ## Cinquième d'un verset de sept noms
 
-Un verset des *Chroniques* ne contient que des noms : sept chefs de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], l'un derrière l'autre (*1 Chroniques* 4:36). ʿĂdīʾél est le cinquième, après [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh]].
+Un verset des *Chroniques* ne contient que des noms : sept chefs de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], l'un derrière l'autre (*1 Chroniques* 4:36). ʿĂdīʾÉl est le cinquième, après [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh]].
 
 La suite les montre tous ensemble. Leurs familles se sont beaucoup agrandies. Les bêtes manquent d'herbe. Ils partent donc vers l'entrée de [[Gedor-ville-de-Yehudah|Gədoř]], à l'orient de la vallée, « *pour chercher un pâturage pour leur petit bétail* » (*1 Chroniques* 4:39).
 
@@ -21,8 +21,8 @@ La suite les montre tous ensemble. Leurs familles se sont beaucoup agrandies. Le
 
 Deux autres personnes le portent.
 
-- [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél, fils de Yaḥzéřāh]]
-- [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél, père de ʿAzmāwèth]]
+- [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl, fils de Yaḥzéřāh]]
+- [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl, père de ʿAzmāwèth]]
 
 ## D'où nous le savons
 

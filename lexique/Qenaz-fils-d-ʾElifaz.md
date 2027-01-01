@@ -21,7 +21,7 @@ Qənaz est un petit-fils de [[ʿEsaw|ʿÉsāw]]. Il ferme la liste des cinq fils
 
 Est-ce le même homme ? Ou bien des gens et un endroit qui portaient son nom, longtemps après lui ? La liste ne le précise pas.
 
-Le nom a aussi voyagé hors d'[[ʾEdom|ʾĔdōm]]. Dans la tribu de [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾél]], qui délivrera [[Yisraʾel|Yisřāʾél]], est appelé « *fils de Qənaz* » (*Juges* 1:13). C'est un autre [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
+Le nom a aussi voyagé hors d'[[ʾEdom|ʾĔdōm]]. Dans la tribu de [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾÉl]], qui délivrera [[Yisraʾel|YisřāʾÉl]], est appelé « *fils de Qənaz* » (*Juges* 1:13). C'est un autre [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
 
 ## Voir aussi
 
@@ -34,7 +34,7 @@ Ses frères : [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿ
 Deux autres personnes le portent.
 
 - [[Qenaz-fils-de-ʾElah|Qənaz, fils de ʾÉlāh]]
-- [[Qenaz-pere-de-ʿOtniʾel|Qənaz, père de ʿOthnīʾél]]
+- [[Qenaz-pere-de-ʿOtniʾel|Qənaz, père de ʿOthnīʾÉl]]
 
 ## D'où nous le savons
 

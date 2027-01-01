@@ -12,7 +12,7 @@ De l'eau chauffe, une buée monte et se défait dans l'air : l'(*atmis* / ἀτ�
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] parle à ceux qui font des plans pour un an, le voyage, le commerce, le gain. « *Vous êtes une* atmis *qui paraît pour un peu de temps, puis disparaît* » (*Jacques* 4:14).
 
-Dans les *Actes*, [[Kefaʾ|Kéfāʾ]] cite [[Yoʾel|Yōʾél]] : « *du sang, du feu et une* atmida *de fumée* » (*Actes* 2:19). Le grec met ici ensemble les deux mots qu'il sépare d'habitude. L'hébreu du verset voit une forme plus dressée : *tīmăřōth ʿāshān*, des colonnes de fumée (*Joël* 3:3 (2:30)).
+Dans les *Actes*, [[Kefaʾ|Kéfāʾ]] cite [[Yoʾel|YōʾÉl]] : « *du sang, du feu et une* atmida *de fumée* » (*Actes* 2:19). Le grec met ici ensemble les deux mots qu'il sépare d'habitude. L'hébreu du verset voit une forme plus dressée : *tīmăřōth ʿāshān*, des colonnes de fumée (*Joël* 3:3 (2:30)).
 
 ## D'où nous le savons
 

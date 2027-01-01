@@ -22,7 +22,7 @@ Pour quelqu'un de [[Yerushalayim|Yəřūshālayim]], ce ʿÉvèř porte bien son
 
 Sa maison : [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] son père.
 
-Ses frères : [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]] et [[Ziaʿ|Zīaʿ]].
+Ses frères : [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]] et [[Ziaʿ|Zīaʿ]].
 
 ## Le même nom
 

@@ -22,7 +22,7 @@ Son nom est aussi celui du pays où vit [[ʾIyyov|ʾIyyōv]] : « *Il y avait u
 
 Ses parents : [[Naḥor-fils-de-Teraḥ|Nāḥōř]] son père et [[Milkah|Milkāh]] sa mère.
 
-Ses frères : [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] et [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
+Ses frères : [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] et [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
 
 ## Le même nom
 

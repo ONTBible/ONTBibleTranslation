@@ -1,4 +1,4 @@
-# ʾĂvīḥayil, père de Tsūřīʾél
+# ʾĂvīḥayil, père de TsūřīʾÉl
 
 ## Prononciation
 
@@ -14,13 +14,13 @@
 
 ## Un nom d'homme et de femme
 
-ʾĂvīḥayil est de la tribu de [[Lewi|Léwī]], dans la branche de [[Merari|Məřāřī]]. Un seul verset le nomme, parce que son fils [[Tsuriʾel|Tsūřīʾél]] dirige toute cette branche au temps de [[Mosheh|Moshèh]] (*Nombres* 3:35).
+ʾĂvīḥayil est de la tribu de [[Lewi|Léwī]], dans la branche de [[Merari|Məřāřī]]. Un seul verset le nomme, parce que son fils [[Tsuriʾel|TsūřīʾÉl]] dirige toute cette branche au temps de [[Mosheh|Moshèh]] (*Nombres* 3:35).
 
 Le nom a servi pour des hommes et pour des femmes. Quatre autres personnes le portent dans la Bible. Parmi elles, il y a le père d'[[ʾEster|ʾÈstéř]] (*Esther* 2:15) et une femme de la maison de [[Dawid|Dāwid]], dans le récit des mariages du **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2 Chroniques* 11:18).
 
 ## Voir aussi
 
-Son fils : [[Tsuriʾel|Tsūřīʾél]].
+Son fils : [[Tsuriʾel|TsūřīʾÉl]].
 
 ## Le même nom
 

@@ -12,7 +12,7 @@
 
 Le nom est celui du patriarche, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Yaʿăqov* / יַעֲקֹב) : le talon, et celui qui marche sur les talons d'un autre. La fiche du patriarche raconte le nom en entier.
 
-Le père, [[Zavday]], Ζεβεδαῖος en grec, porte un nom de la famille de *zāvad* (זָבַד) : ==doter==. C'est le verbe de [[Léʾāh]] à la naissance de son sixième fils : « **ʾĔlohīm** *m'a dotée d'une dot* **tōv** » (Genèse 30:20) — le seul emploi du verbe dans tout le texte hébreu. On y lit aussi le nom *Zavdī*, et la forme longue *Zəvadyāh* — ==**YHWH** a doté==. [[Zavday|Zavday]] en serait une forme courte.
+Le père, [[Zavday]], Ζεβεδαῖος en grec, porte un nom de la famille de *zāvad* (זָבַד) : ==doter==. C'est le verbe de [[Léʾāh]] à la naissance de son sixième fils : « **ʾĔlohīm** *m'a dotée d'une dot* **tōv** » (Genèse 30:20) — le seul emploi du verbe dans tout le texte hébreu. On y lit aussi le nom *Zavdī*, et la forme longue *ZəvadYāh* — ==**YHWH** a doté==. [[Zavday|Zavday]] en serait une forme courte.
 
 Ce *Yaʿăqov* n'est pas le frère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Les textes en connaissent plusieurs ; celui-ci se reconnaît à son père, et à son frère [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
 
@@ -22,7 +22,7 @@ On le rencontre dans une barque, sur la mer de [[Gālīl]]. Avec son frère, il 
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur donne un surnom, que Marc traduit : ==« fils du tonnerre »== (Marc 3:17). Le mot que Marc transcrit, Βοανηργές, ne se laisse pas ramener sans peine à l'hébreu ou à l'araméen ; le sens qu'il en donne, lui, est clair.
 
-Et le surnom n'est pas volé. Quand un village de [[Shomron|Shoməřōn]] refuse de les recevoir, les deux frères proposent de faire descendre le feu du ciel sur lui (Luc 9:54). Le texte grec byzantin ajoute : « *comme l'a fait [[ʾEliyyahu|ʾÉliyyāhū]]* » — qui avait fait descendre le feu sur les hommes d'un roi (2 Rois 1:10).
+Et le surnom n'est pas volé. Quand un village de [[Shomron|Shoməřōn]] refuse de les recevoir, les deux frères proposent de faire descendre le feu du ciel sur lui (Luc 9:54). Le texte grec byzantin ajoute : « *comme l'a fait [[ʾEliyyahu|ʾÉliYYāhū]]* » — qui avait fait descendre le feu sur les hommes d'un roi (2 Rois 1:10).
 
 Avec [[Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], il est de ceux qu'on emmène seuls : dans la maison de [[Yaʾir-chef-de-synagogue|Yāʾīř]], sur la haute montagne, à [[Gat-Shemanim|Gath-Shəmānīm]] (Marc 5:37 ; 9:2 ; 14:33).
 
@@ -50,7 +50,7 @@ Le [[Yaʿaqov-fils-de-Yitsḥaq|patriarche]], lui, reste *Iakōb*, sans terminai
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le patriarche dont il porte le nom. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov, frère de Yéshūaʿ]], un autre porteur, à ne pas confondre avec lui.
 
-[[ʾÉliyyāhū]], dont le feu est invoqué. [[Gālīl]], le lac. [[Léʾāh]], pour le verbe *zāvad*.
+[[ʾÉliYYāhū]], dont le feu est invoqué. [[Gālīl]], le lac. [[Léʾāh]], pour le verbe *zāvad*.
 
 ## Le même nom
 
@@ -63,8 +63,8 @@ Quatre autres personnes le portent.
 
 ## D'où nous le savons
 
-- ==Le texte grec== du Nouveau Testament, édition de la Society of Biblical Literature (SBLGNT, 2010). Marc 1:19-20, 3:17, 5:37, 9:2, 10:35-39 et 14:33 ; Matthieu 20:20 et 27:56 ; Luc 9:54 ; Actes 12:2. La phrase sur ʾÉliyyāhū est dans le texte byzantin de Luc 9:54, et non dans cette édition.
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Zāvad* n'y paraît qu'en Genèse 30:20. *Zavdī* y est un nom d'homme six fois, *Zəvadyāh* neuf fois.
+- ==Le texte grec== du Nouveau Testament, édition de la Society of Biblical Literature (SBLGNT, 2010). Marc 1:19-20, 3:17, 5:37, 9:2, 10:35-39 et 14:33 ; Matthieu 20:20 et 27:56 ; Luc 9:54 ; Actes 12:2. La phrase sur ʾÉliYYāhū est dans le texte byzantin de Luc 9:54, et non dans cette édition.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Zāvad* n'y paraît qu'en Genèse 30:20. *Zavdī* y est un nom d'homme six fois, *ZəvadYāh* neuf fois.
 
 ## Source
 

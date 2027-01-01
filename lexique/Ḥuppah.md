@@ -15,7 +15,7 @@
 
 ## Le treizième tour
 
-Ce beau nom est celui d'un **kohén**, un homme qui sert à l'autel. Le sort ouvre avec lui la seconde moitié des vingt-quatre tours : il a le treizième (*1 Chroniques* 24:13). Le scribe [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] l'inscrit, puis passe à [[Yeshevʾav|Yèshèvʾāv]]. Aucun autre homme de la Bible ne s'appelle Ḥuppāh. Sa famille n'est pas nommée parmi celles qui reviennent de [[Bavel|Bāvèl]].
+Ce beau nom est celui d'un **kohén**, un homme qui sert à l'autel. Le sort ouvre avec lui la seconde moitié des vingt-quatre tours : il a le treizième (*1 Chroniques* 24:13). Le scribe [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh]] l'inscrit, puis passe à [[Yeshevʾav|Yèshèvʾāv]]. Aucun autre homme de la Bible ne s'appelle Ḥuppāh. Sa famille n'est pas nommée parmi celles qui reviennent de [[Bavel|Bāvèl]].
 
 ## D'où nous le savons
 

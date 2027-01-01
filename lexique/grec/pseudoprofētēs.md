@@ -15,7 +15,7 @@
 
 ### L'hébreu n'a qu'un mot
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout dans le livre de [[Yirmeyahu|Yiřməyāhū]]. Sur sept emplois comparés, cinq répondent à (**nāvīʾ** / נָבִיא | *pseudoprofētēs* / ψευδοπροφήτης). ==L'hébreu écrit simplement « les **nəvīʾīm** »==, comme en *Jérémie* 26:7, où ils écoutent [[Yirmeyahu|Yiřməyāhū]] avec les **kohănīm** et le peuple. Le titre est le même pour tous, et c'est le récit qui les départage. Le traducteur grec, lui, a déjà tranché : il écrit *pseudoprofētai*.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout dans le livre de [[Yirmeyahu|YiřməYāhū]]. Sur sept emplois comparés, cinq répondent à (**nāvīʾ** / נָבִיא | *pseudoprofētēs* / ψευδοπροφήτης). ==L'hébreu écrit simplement « les **nəvīʾīm** »==, comme en *Jérémie* 26:7, où ils écoutent [[Yirmeyahu|YiřməYāhū]] avec les **kohănīm** et le peuple. Le titre est le même pour tous, et c'est le récit qui les départage. Le traducteur grec, lui, a déjà tranché : il écrit *pseudoprofētai*.
 
 ### Applaudi, écouté, suivi
 

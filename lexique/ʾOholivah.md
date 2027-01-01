@@ -14,7 +14,7 @@
 
 ## La sœur qui a tout vu
 
-Dans l'histoire que **YHWH** raconte à [[Yeḥezqeʾl|Yəḥèzqéʾl]], ʾOhŏlīvāh est la plus jeune de deux sœurs. L'aînée, [[ʾOholah|ʾOhŏlāh]], représente [[Shomron|Shoməřōn]]. Elle a couru après les hommes d'[[ʾAssur|ʾAshshūř]], et ils l'ont tuée.
+Dans l'histoire que **YHWH** raconte à [[Yeḥezqeʾl|YəḥèzqÉʾl]], ʾOhŏlīvāh est la plus jeune de deux sœurs. L'aînée, [[ʾOholah|ʾOhŏlāh]], représente [[Shomron|Shoməřōn]]. Elle a couru après les hommes d'[[ʾAssur|ʾAshshūř]], et ils l'ont tuée.
 
 ʾOhŏlīvāh a tout vu. Elle fait pire (*Ézéchiel* 23:11).
 

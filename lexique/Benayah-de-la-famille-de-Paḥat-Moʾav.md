@@ -1,4 +1,4 @@
-# Bənāyāh de la famille de Paḥath Mōʾāv
+# BənāYāh de la famille de Paḥath Mōʾāv
 
 ## Prononciation
 
@@ -9,22 +9,22 @@
 
 ## Le **Shém**
 
-(*Bənāyāh* / בְּנָיָה) veut dire « Yāh a bâti ». Yāh est une forme courte de **YHWH**.
+(*BənāYāh* / בְּנָיָה) veut dire « Yāh a bâti ». Yāh est une forme courte de **YHWH**.
 
-## L'un des quatre Bənāyāh de la liste
+## L'un des quatre BənāYāh de la liste
 
-Quatre hommes appelés Bənāyāh ont épousé des étrangères, dans quatre familles différentes (*Esdras* 10:25, 30, 35 et 43). Celui-ci est de la famille de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], une des plus nombreuses au premier retour de [[Bavel|Bāvèl]] : 2 812 hommes (*Esdras* 2:6). Il est le troisième des huit noms de sa ligne, après [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] et [[Kelal|Kəlāl]]. La Bible ne raconte rien d'autre de lui.
+Quatre hommes appelés BənāYāh ont épousé des étrangères, dans quatre familles différentes (*Esdras* 10:25, 30, 35 et 43). Celui-ci est de la famille de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], une des plus nombreuses au premier retour de [[Bavel|Bāvèl]] : 2 812 hommes (*Esdras* 2:6). Il est le troisième des huit noms de sa ligne, après [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] et [[Kelal|Kəlāl]]. La Bible ne raconte rien d'autre de lui.
 
 ## Le même nom
 
 Six autres personnes le portent.
 
-- [[Benayah-de-Pirʿaton|Bənāyāh de Piřʿāthōn]]
-- [[Benayah-de-la-famille-de-Nevo|Bənāyāh de la famille de Nəvō]]
-- [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh de la famille de Pařʿosh]]
-- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh de la seconde famille de Bānī]]
-- [[Benayah-de-la-tribu-de-Shimʿon|Bənāyāh de la tribu de Shimʿōn]]
-- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh, fils de Yəʿīʾél]]
+- [[Benayah-de-Pirʿaton|BənāYāh de Piřʿāthōn]]
+- [[Benayah-de-la-famille-de-Nevo|BənāYāh de la famille de Nəvō]]
+- [[Benayah-de-la-famille-de-Parʿosh|BənāYāh de la famille de Pařʿosh]]
+- [[Benayah-de-la-seconde-famille-de-Bani|BənāYāh de la seconde famille de Bānī]]
+- [[Benayah-de-la-tribu-de-Shimʿon|BənāYāh de la tribu de Shimʿōn]]
+- [[Benayah-fils-de-Yeʿiʾel|BənāYāh, fils de YəʿīʾÉl]]
 
 ## D'où nous le savons
 

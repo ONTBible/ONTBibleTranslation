@@ -8,7 +8,7 @@
 
 Oser, en grec, c'est *tolmaō*. Avec *apo* devant, (*apotolmaō* / ἀποτολμάω) dit qu'on ose tout à fait, qu'on se lance.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] fait parler deux témoins l'un après l'autre. [[Mosheh|Moshèh]] d'abord. Puis : « [[Yeshaʿyahu|Yəshaʿyāhū]] *ose, et il dit : J'ai été trouvé par ceux qui ne me cherchaient pas* » (*Romains* 10:20). La phrase vient d'*Ésaïe* 65:1, où l'hébreu parle ensuite d'un **gōy** qui n'était pas appelé du **shém** de celui qui parle.
+[[Shaʾul-de-Tarsos|Shāʾūl]] fait parler deux témoins l'un après l'autre. [[Mosheh|Moshèh]] d'abord. Puis : « [[Yeshaʿyahu|YəshaʿYāhū]] *ose, et il dit : J'ai été trouvé par ceux qui ne me cherchaient pas* » (*Romains* 10:20). La phrase vient d'*Ésaïe* 65:1, où l'hébreu parle ensuite d'un **gōy** qui n'était pas appelé du **shém** de celui qui parle.
 
 ## D'où nous le savons
 

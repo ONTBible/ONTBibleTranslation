@@ -1,4 +1,4 @@
-# Zikhřī, père de ʿĂmasyāh
+# Zikhřī, père de ʿĂmasYāh
 
 ## Prononciation
 
@@ -13,19 +13,19 @@
 
 ## Le seul père nommé
 
-Le livre des *Chroniques* énumère les cinq chefs de l'armée de [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Pour quatre d'entre eux, il ne dit pas de qui ils sont les fils. Le troisième fait exception : c'est [[ʿAmasyah|ʿĂmasyāh]], « *fils de Zikhřī* » (*2 Chroniques* 17:16).
+Le livre des *Chroniques* énumère les cinq chefs de l'armée de [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Pour quatre d'entre eux, il ne dit pas de qui ils sont les fils. Le troisième fait exception : c'est [[ʿAmasyah|ʿĂmasYāh]], « *fils de Zikhřī* » (*2 Chroniques* 17:16).
 
 Zikhřī n'est connu que par cette ligne. Une génération plus tard environ, un autre chef de troupe a lui aussi un père appelé [[Zikhri-pere-d-ʾElishafat|Zikhřī]] (*2 Chroniques* 23:1). Le texte ne fait aucun lien entre les deux.
 
 ## Voir aussi
 
-Son fils : [[ʿAmasyah|ʿĂmasyāh]].
+Son fils : [[ʿAmasyah|ʿĂmasYāh]].
 
 ## Le même nom
 
 Onze autres personnes le portent.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la famille d'ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la famille d'ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī de la tribu de Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, fils d'ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, fils de Shimʿī]]
@@ -35,7 +35,7 @@ Onze autres personnes le portent.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, fils de Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř d'ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, père d'ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, père de Yōʾél]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, père de YōʾÉl]]
 
 ## D'où nous le savons
 

@@ -27,7 +27,7 @@ La tribu reçoit dix lots de ce côté du [[Yarden|Yařdén]] (*Josué* 17:5). O
 
 Sa maison : [[Gilʿad-fils-de-Makhir|Gilʿād]] son père.
 
-Ses frères : [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]] et [[Shemidaʿ|Shəmīdāʿ]].
+Ses frères : [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]] et [[Shemidaʿ|Shəmīdāʿ]].
 
 Son fils : [[Tselofḥad|Tsəlofḥād]].
 

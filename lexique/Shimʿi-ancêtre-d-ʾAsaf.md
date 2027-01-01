@@ -24,7 +24,7 @@ Sa maison : [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]] son père.
 
 Son fils : [[Zimmah-fils-de-Shimʿi|Zimmāh]].
 
-Peut-être ses enfants : [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|Ḥăzīʾél]] et [[Haran-fils-de-Shimʿi|Hāřān]].
+Peut-être ses enfants : [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|ḤăzīʾÉl]] et [[Haran-fils-de-Shimʿi|Hāřān]].
 
 ## Le même nom
 
@@ -41,9 +41,9 @@ Peut-être ses enfants : [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|
 - [[Shimʿi-fils-de-Gog|Shimʿī, fils de Gōg]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, fils de Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, fils de Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, fils de Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, fils de PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, fils de Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, frère de Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, frère de KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, gardien des vignes de Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, grand-père de Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, père de Yāqīm]]

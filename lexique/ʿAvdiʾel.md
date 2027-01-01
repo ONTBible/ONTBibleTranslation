@@ -1,4 +1,4 @@
-# ʿAvdīʾél
+# ʿAvdīʾÉl
 
 ## Prononciation
 
@@ -10,13 +10,13 @@
 
 ## Le **Shém**
 
-(*ʿAvdīʾél* / עַבְדִּיאֵל). Le nom veut dire « serviteur d'**ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
+(*ʿAvdīʾÉl* / עַבְדִּיאֵל). Le nom veut dire « serviteur d'**ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Le père d'un chef de Gād
 
-Le fils de ʿAvdīʾél, [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī]], est « *chef de la maison de leurs pères* » dans la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chroniques* 5:15). Une « maison de pères » est une grande famille, avec tous ceux qui descendent du même ancêtre.
+Le fils de ʿAvdīʾÉl, [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī]], est « *chef de la maison de leurs pères* » dans la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chroniques* 5:15). Une « maison de pères » est une grande famille, avec tous ceux qui descendent du même ancêtre.
 
-De ʿAvdīʾél, on connaît donc un père, [[Guni-pere-de-ʿAvdiʾel|Gūnī]], et un fils qui a réussi. Le texte s'en tient là.
+De ʿAvdīʾÉl, on connaît donc un père, [[Guni-pere-de-ʿAvdiʾel|Gūnī]], et un fils qui a réussi. Le texte s'en tient là.
 
 ## Voir aussi
 

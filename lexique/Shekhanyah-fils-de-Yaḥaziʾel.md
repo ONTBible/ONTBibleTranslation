@@ -1,4 +1,4 @@
-# Shəkhanyāh, fils de Yaḥăzīʾél
+# ShəkhanYāh, fils de YaḥăzīʾÉl
 
 ## Prononciation
 
@@ -12,22 +12,22 @@
 
 ## Le **Shém**
 
-(*Shəkhanyāh* / שְׁכַנְיָה) veut dire « Yāh a établi sa demeure ». Yāh est une forme courte de **YHWH**.
+(*ShəkhanYāh* / שְׁכַנְיָה) veut dire « Yāh a établi sa demeure ». Yāh est une forme courte de **YHWH**.
 
 ## Le groupe le plus nombreux
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] compte les hommes de chaque famille qui rentre avec lui de [[Bavel|Bāvèl]]. ==La famille de Shəkhanyāh en donne trois cents : aucune autre n'en a autant== (*Esdras* 8:5).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] compte les hommes de chaque famille qui rentre avec lui de [[Bavel|Bāvèl]]. ==La famille de ShəkhanYāh en donne trois cents : aucune autre n'en a autant== (*Esdras* 8:5).
 
-Le verset le dit fils de [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél]]. Mais il se peut que Shəkhanyāh soit seulement le nom de la famille, et que celui du chef ait disparu de la phrase. Deux versets plus haut, un autre [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] est cité, lui aussi sans nom de chef.
+Le verset le dit fils de [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl]]. Mais il se peut que ShəkhanYāh soit seulement le nom de la famille, et que celui du chef ait disparu de la phrase. Deux versets plus haut, un autre [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh]] est cité, lui aussi sans nom de chef.
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh, descendant de Zəřubbāvèl]]
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh, fils d'ʾĀřaḥ]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh, fils de Yəḥīʾél]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh, nommé avec Pařʿosh]]
+- [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh, descendant de Zəřubbāvèl]]
+- [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh, fils d'ʾĀřaḥ]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh, fils de YəḥīʾÉl]]
+- [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh, nommé avec Pařʿosh]]
 
 ## D'où nous le savons
 

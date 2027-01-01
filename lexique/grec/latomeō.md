@@ -10,7 +10,7 @@ Le rocher est là, et l'on y creuse une chambre en enlevant la pierre. C'est (*l
 
 Ses deux emplois parlent du même tombeau. [[Yosef-de-Harimataia|Yōséf de Harimathaia]] dépose le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *dans son tombeau neuf, qu'il* elatomēsen *dans le rocher* » (*Matthieu* 27:60). *Marc* parle d'« *un tombeau qui était* lelatomēmenon *dans le rocher* » (*Marc* 15:46), sans nommer celui qui l'a creusé.
 
-Rien n'est bâti : ==on ôte, et le vide devient une place.== La Septante, la traduction grecque de la Bible hébraïque, emploie ce verbe pour les citernes que le roi [[ʿUzziyyahu|ʿUzziyyāhū]] fait creuser (*2 Chroniques* 26:10).
+Rien n'est bâti : ==on ôte, et le vide devient une place.== La Septante, la traduction grecque de la Bible hébraïque, emploie ce verbe pour les citernes que le roi [[ʿUzziyyahu|ʿUzziYYāhū]] fait creuser (*2 Chroniques* 26:10).
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-[[Yisraʾel|Yisřāʾél]] est soumis au roi de [[Moʾav|Mōʾāv]]. Des hommes arrivent devant lui, chargés, avec [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] à leur tête. Ils déposent ce qu'ils portent, puis on les renvoie (Juges 3:15-18). Le mot pour ce qu'ils portent est ==minḥāh== (*minḥāh* / מִנְחָה).
+[[Yisraʾel|YisřāʾÉl]] est soumis au roi de [[Moʾav|Mōʾāv]]. Des hommes arrivent devant lui, chargés, avec [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] à leur tête. Ils déposent ce qu'ils portent, puis on les renvoie (Juges 3:15-18). Le mot pour ce qu'ils portent est ==minḥāh== (*minḥāh* / מִנְחָה).
 
 ==Une minḥāh, c'est ce que le petit apporte au grand.== Elle dit : je reconnais ton rang. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] en envoie une à son frère, qu'il a trompé et dont il a peur (Genèse 32:14 (32:13)). Des vaincus en portent une à [[Dawid|Dāwid]] (2 Samuel 8:2).
 

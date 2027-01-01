@@ -15,7 +15,7 @@
 
 ## Une matinée debout
 
-Ḥashbaddānāh est l'un des treize hommes placés autour de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quand il lit la *tōřāh* au peuple. Il est du côté gauche, entre [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] et [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh]] (*Néhémie* 8:4).
+Ḥashbaddānāh est l'un des treize hommes placés autour de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quand il lit la *tōřāh* au peuple. Il est du côté gauche, entre [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] et [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh]] (*Néhémie* 8:4).
 
 La lecture dure longtemps : « *depuis la lumière jusqu'au milieu du jour* » (*Néhémie* 8:3). Hommes et femmes écoutent. Les treize se tiennent près du lecteur, sur l'estrade ou à côté. Le texte ne dit pas ce qu'ils avaient à faire.
 

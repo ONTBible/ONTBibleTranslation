@@ -13,7 +13,7 @@ Tout ce qui est de la montagne peut se dire (*oreinos* / ὀρεινός) : un p
 
 [[Miryam-mère-de-Yeshuaʿ|Miřyām]] y va après la visite du **malʾākh** : elle « *alla dans la* oreinēn, *en hâte, vers une ville de* [[Yehudah|Yəhūdāh]] » (*Luc* 1:39). La ville n'est pas nommée. C'est là qu'habite [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]].
 
-Plus tard, quand la langue de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] se délie, la nouvelle court « *dans toute la* oreinē *de* [[Yehudah|Yəhūdāh]] » (*Luc* 1:65).
+Plus tard, quand la langue de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] se délie, la nouvelle court « *dans toute la* oreinē *de* [[Yehudah|Yəhūdāh]] » (*Luc* 1:65).
 
 La Septante, la traduction grecque de la Bible hébraïque, n'a que cinq emplois comparés. Trois rendent *hař*, qui dit la montagne et aussi le pays de collines (*Josué* 11:16).
 

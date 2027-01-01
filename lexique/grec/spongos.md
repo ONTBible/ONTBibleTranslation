@@ -11,7 +11,7 @@
 
 Chez les Grecs, on lave les tables avec une (*spongos* / σπόγγος), on s'en sert au bain, on en frotte ses chaussures. C'est l'éponge, un objet de tous les jours. Notre mot « spongieux » est de la même famille.
 
-Dans les récits, elle ne sert qu'une fois, au supplice de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Des gens croient qu'il appelle [[ʾEliyyahu|ʾÉliyyāhū]]. L'un d'eux court prendre « *une* spongon, *la remplit de vinaigre, la mit autour d'un roseau, et il lui donnait à boire* » (*Matthieu* 27:48). *Marc* raconte la même course (*Marc* 15:36).
+Dans les récits, elle ne sert qu'une fois, au supplice de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Des gens croient qu'il appelle [[ʾEliyyahu|ʾÉliYYāhū]]. L'un d'eux court prendre « *une* spongon, *la remplit de vinaigre, la mit autour d'un roseau, et il lui donnait à boire* » (*Matthieu* 27:48). *Marc* raconte la même course (*Marc* 15:36).
 
 *Jean* dit la chose autrement. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de dire : « *J'ai soif* » (*Jean* 19:28). Un vase plein de vinaigre est posé là. L'éponge est mise cette fois sur de l'hysope, et ils « *l'approchèrent de sa bouche* » (*Jean* 19:29).
 

@@ -1,4 +1,4 @@
-# Hōdiyyāh, Léwī nommé avec Bənīnū
+# HōdiYYāh, Léwī nommé avec Bənīnū
 
 ## Prononciation
 
@@ -9,9 +9,9 @@
 
 ## Le **Shém**
 
-(*Hōdiyyāh* / הוֹדִיָּה) veut dire « ma splendeur est Yāh ». Yāh est une forme courte de **YHWH**.
+(*HōdiYYāh* / הוֹדִיָּה) veut dire « ma splendeur est Yāh ». Yāh est une forme courte de **YHWH**.
 
-## Trois Hōdiyyāh sous le même sceau
+## Trois HōdiYYāh sous le même sceau
 
 L'engagement écrit du peuple porte trois fois ce nom. [[Hodiyyah-qui-explique-la-torah|Le premier]] est un [[Lewi|Léwī]] qui avait expliqué la *tōřāh* à la foule (*Néhémie* 10:11 (10:10)). Celui-ci est aussi un [[Lewi|Léwī]], le quinzième sur dix-sept (*Néhémie* 10:14 (10:13)). [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|Le troisième]] est un chef du peuple (*Néhémie* 10:19 (10:18)).
 
@@ -21,9 +21,9 @@ Aucun n'est présenté par son père. Il faut regarder dans quelle partie de la 
 
 Trois autres personnes le portent.
 
-- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|Hōdiyyāh, chef du peuple sous Nəḥèmyāh]]
-- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh, qui explique la tōřāh]]
-- [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh, sœur de Naḥam]]
+- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|HōdiYYāh, chef du peuple sous NəḥèmYāh]]
+- [[Hodiyyah-qui-explique-la-torah|HōdiYYāh, qui explique la tōřāh]]
+- [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh, sœur de Naḥam]]
 
 ## D'où nous le savons
 

@@ -22,7 +22,7 @@ La part peut être une faute. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reproche à des
 
 Elle peut être une épreuve : « *comme vous êtes* koinōnoi *des souffrances, ainsi de la consolation* » (*2 Corinthiens* 1:7).
 
-Elle peut enfin se prendre à table. En [[Yisraʾel|Yisřāʾél]], demande [[Shaʾul-de-Tarsos|Shāʾūl]], « *ceux qui mangent les sacrifices ne sont-ils pas* koinōnoi *de l'autel ?* » (*1 Corinthiens* 10:18).
+Elle peut enfin se prendre à table. En [[Yisraʾel|YisřāʾÉl]], demande [[Shaʾul-de-Tarsos|Shāʾūl]], « *ceux qui mangent les sacrifices ne sont-ils pas* koinōnoi *de l'autel ?* » (*1 Corinthiens* 10:18).
 
 ## D'où nous le savons
 

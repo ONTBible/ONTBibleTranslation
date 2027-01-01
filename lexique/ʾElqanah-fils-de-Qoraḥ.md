@@ -16,7 +16,7 @@
 
 L'*Exode* donne trois fils à [[Qoraḥ|Qořaḥ]] : [[ʾAssir-fils-de-Qoraḥ|ʾAssīř]], ʾÈlqānāh et [[ʾEvyasaf|ʾĂvīʾāsāf]] (*Exode* 6:24). Les *Chroniques* alignent les mêmes noms autrement, comme s'ils se suivaient de père en fils : « *ʾÈlqānāh son fils, et [[ʾEvyasaf|ʾÈvyāsāf]] son fils* » (*1 Chroniques* 6:8 (6:23)). Le texte n'explique pas la différence.
 
-Le nom reste dans la famille. Bien plus tard, un autre [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], descendant de [[Qoraḥ|Qořaḥ]], sera le père de [[Shemuʾel|Shəmūʾél]].
+Le nom reste dans la famille. Bien plus tard, un autre [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], descendant de [[Qoraḥ|Qořaḥ]], sera le père de [[Shemuʾel|ShəmūʾÉl]].
 
 ## Voir aussi
 

@@ -22,7 +22,7 @@ La Septante, la traduction grecque de la Bible hébraïque, n'aide guère ici : 
 
 ### Dans un livre
 
-La parole peut être écrite. Dans *Matthieu*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite la *profēteia* de [[Yeshaʿyahu|Yəshaʿyāhū]] (*Matthieu* 13:14). L'*Apocalypse*, où le mot revient sept fois, se présente elle-même ainsi : « *Heureux celui qui lit, et ceux qui écoutent les paroles de la* profēteia » (*Apocalypse* 1:3).
+La parole peut être écrite. Dans *Matthieu*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite la *profēteia* de [[Yeshaʿyahu|YəshaʿYāhū]] (*Matthieu* 13:14). L'*Apocalypse*, où le mot revient sept fois, se présente elle-même ainsi : « *Heureux celui qui lit, et ceux qui écoutent les paroles de la* profēteia » (*Apocalypse* 1:3).
 
 Une phrase reste ouverte : aucune *profēteia* de l'Écriture « *n'est affaire d'explication privée* » (*2 Pierre* 1:20). Il peut s'agir de celui qui la lit, ou de celui qui l'a dite.
 

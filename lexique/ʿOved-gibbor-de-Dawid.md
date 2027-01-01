@@ -24,8 +24,8 @@ Quatre autres personnes le portent.
 
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd, fils d'ʾÈflāl]]
 - [[ʿOved|ʿŌvéd, fils de Boʿaz]]
-- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, fils de Shəmaʿyāh]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, père de ʿĂzařyāhū]]
+- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, fils de ShəmaʿYāh]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 

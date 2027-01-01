@@ -1,4 +1,4 @@
-# Bunnī, chef du peuple sous Nəḥèmyāh
+# Bunnī, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -22,7 +22,7 @@ Un [[Lewi|Léwī]] appelé [[Bunni-Lewi-sur-les-marches|Bunnī]] vit au même mo
 Deux autres personnes le portent.
 
 - [[Bunni-Lewi-sur-les-marches|Bunnī, Léwī sur les marches]]
-- [[Bunni-pere-de-Ḥashavyah|Būnnī, père de Ḥăshavyāh]]
+- [[Bunni-pere-de-Ḥashavyah|Būnnī, père de ḤăshavYāh]]
 
 ## D'où nous le savons
 

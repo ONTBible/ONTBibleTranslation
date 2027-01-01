@@ -14,7 +14,7 @@ Une laine encore grasse, un blé qu'on n'a pas vanné, une pièce de mauvais mé
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagine deux hommes qui entrent dans l'assemblée. L'un a des bagues d'or et un vêtement éclatant. L'autre est « *un pauvre au vêtement* ruparos » (*Jacques* 2:2). Au premier on offre une bonne place. À l'autre on dit : « *Toi, tiens-toi debout* […] » (2:3). ==La saleté est sur l'habit, et c'est l'homme qu'on juge.==
 
-La Septante a employé ce mot pour les vêtements sales de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], le **kohén gādōl**, que l'on fait ôter dans une vision de [[Zekharyah-le-naviʾ|Zəkhařyāh]] (*Zacharie* 3:4).
+La Septante a employé ce mot pour les vêtements sales de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], le **kohén gādōl**, que l'on fait ôter dans une vision de [[Zekharyah-le-naviʾ|ZəkhařYāh]] (*Zacharie* 3:4).
 
 Dans l'Apocalypse, l'habit a disparu : « *que celui qui est* ruparos *se salisse encore* » (*Apocalypse* 22:11). Le mot décrit une vie.
 

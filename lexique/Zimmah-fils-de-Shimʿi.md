@@ -21,7 +21,7 @@ Une autre liste, quelques versets plus haut, descend dans l'autre sens. Zimmāh 
 
 Sa maison : [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] son père.
 
-Peut-être ses frères : [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|Ḥăzīʾél]] et [[Haran-fils-de-Shimʿi|Hāřān]].
+Peut-être ses frères : [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|ḤăzīʾÉl]] et [[Haran-fils-de-Shimʿi|Hāřān]].
 
 Son fils : [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]].
 

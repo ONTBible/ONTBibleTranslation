@@ -28,10 +28,10 @@ Sa maison : [[Gereshom-fils-de-Mosheh|Géřəshom]] son père.
 Six autres personnes le portent.
 
 - [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, fils d'ʾÈvyāthāř]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la famille de Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la famille de ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, envoyé par Yəhōshāfāt]]
 - [[Yehonatan|Yəhōnāthān, fils de Shāʾūl]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, fils de ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, fils de ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, le scribe]]
 
 ## D'où nous le savons

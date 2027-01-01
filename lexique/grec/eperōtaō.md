@@ -30,7 +30,7 @@ On peut interroger ainsi plus haut que soi. [[Dawid|Dāwid]] demande à **YHWH**
 
 ### Ceux qui n'avaient rien demandé
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]], où c'est **ʾĔlohīm** qui parle : « *J'ai été trouvé par ceux qui ne me cherchaient pas, je me suis montré à ceux qui ne me* eperōtōsin *pas* » (*Romains* 10:20). Le verset hébreu, *Ésaïe* 65:1, contient les deux verbes, *shāʾal* et *dāřash*.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|YəshaʿYāhū]], où c'est **ʾĔlohīm** qui parle : « *J'ai été trouvé par ceux qui ne me cherchaient pas, je me suis montré à ceux qui ne me* eperōtōsin *pas* » (*Romains* 10:20). Le verset hébreu, *Ésaïe* 65:1, contient les deux verbes, *shāʾal* et *dāřash*.
 
 ## D'où nous le savons
 

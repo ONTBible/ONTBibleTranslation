@@ -27,7 +27,7 @@ Il y a sur cette page d'autres verbes : orchestrer, mettre en place, nommer. Mai
 
 Ailleurs, le verbe s'applique à des gens.
 
-> « *Est-ce trop peu pour vous que l'**ʾĔlohīm** de [[Yisraʾel|Yisřāʾél]] vous ait séparés de l'assemblée de [[Yisraʾel|Yisřāʾél]], pour vous faire approcher de lui ?* »
+> « *Est-ce trop peu pour vous que l'**ʾĔlohīm** de [[Yisraʾel|YisřāʾÉl]] vous ait séparés de l'assemblée de [[Yisraʾel|YisřāʾÉl]], pour vous faire approcher de lui ?* »
 
 [[Moshèh]] parle à des [[Lewi|Ləwiyyim]] (*Nombres* 16:9). On les a mis à part ==pour quelque chose== : le service de la demeure. Trois villes sont séparées de même, pour que celui qui a tué sans le vouloir puisse y courir (*Deutéronome* 19:2-7). Et le peuple entier l'est : « *je vous ai séparés des peuples, pour être à moi* » (*Lévitique* 20:26).
 

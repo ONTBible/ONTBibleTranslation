@@ -1,4 +1,4 @@
-# Hădad, mari de Məhétavʾél
+# Hădad, mari de MəhétavʾÉl
 
 ## Prononciation
 
@@ -13,17 +13,17 @@
 
 ## Le dernier de huit rois
 
-*Genèse* 36 donne la liste des rois d'[[ʾEdom|ʾĔdōm]], « *avant qu'un **mèlèkh** règne sur les fils de [[Yisraʾel|Yisřāʾél]]* » (*Genèse* 36:31). Ils sont huit. Aucun n'est le fils du précédent. Hădad vient en dernier, après [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
+*Genèse* 36 donne la liste des rois d'[[ʾEdom|ʾĔdōm]], « *avant qu'un **mèlèkh** règne sur les fils de [[Yisraʾel|YisřāʾÉl]]* » (*Genèse* 36:31). Ils sont huit. Aucun n'est le fils du précédent. Hădad vient en dernier, après [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
 
 ## Une reine qui a un nom
 
-Sa ville s'appelle [[Paʿu|Pāʿū]], ou [[Paʿu|Pāʿī]] selon le livre. ==Il est le seul des huit dont on nomme la **ʾishshāh**== : [[Mehetavʾel-fille-de-Matred|Məhétavʾél]], fille de [[Matred|Matřéd]] (*Genèse* 36:39). Le texte n'explique pas pourquoi.
+Sa ville s'appelle [[Paʿu|Pāʿū]], ou [[Paʿu|Pāʿī]] selon le livre. ==Il est le seul des huit dont on nomme la **ʾishshāh**== : [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]], fille de [[Matred|Matřéd]] (*Genèse* 36:39). Le texte n'explique pas pourquoi.
 
 La *Genèse* raconte la mort des sept autres, et se tait sur la sienne. *1 Chroniques* 1:51 l'ajoute : « *Et Hădad mourut* ». Après lui, la liste ne donne plus de rois, seulement des chefs de familles.
 
 ## Voir aussi
 
-Sa **ʾishshāh** : [[Mehetavʾel-fille-de-Matred|Məhétavʾél]].
+Sa **ʾishshāh** : [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]].
 
 ## Le même nom
 

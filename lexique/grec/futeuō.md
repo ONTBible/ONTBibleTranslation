@@ -16,7 +16,7 @@ La Septante, la traduction grecque de la Bible hébraïque, le prend pour (*nāt
 
 ### La vigne
 
-Un homme « efuteusen *une vigne* », l'entoura d'une clôture, y creusa un pressoir et bâtit une tour (*Marc* 12:1). [[Yeshaʿyahu|Yəshaʿyāhū]] avait chanté une vigne plantée de même, avec sa tour et son pressoir (*Ésaïe* 5:2). Celui qui plante attend du fruit : un autre homme vient en chercher sur son figuier, planté dans sa vigne, et n'en trouve pas (*Luc* 13:6).
+Un homme « efuteusen *une vigne* », l'entoura d'une clôture, y creusa un pressoir et bâtit une tour (*Marc* 12:1). [[Yeshaʿyahu|YəshaʿYāhū]] avait chanté une vigne plantée de même, avec sa tour et son pressoir (*Ésaïe* 5:2). Celui qui plante attend du fruit : un autre homme vient en chercher sur son figuier, planté dans sa vigne, et n'en trouve pas (*Luc* 13:6).
 
 ### Celui qui plante et celui qui arrose
 

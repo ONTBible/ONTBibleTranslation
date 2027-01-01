@@ -15,7 +15,7 @@
 
 L'armée d'[[ʾAssur|ʾAshshūř]] menace [[Yerushalayim|Yəřūshālayim]]. Son [[Ravshaqeh|envoyé]] se tient devant la muraille et crie, pour que tout le monde l'entende. D'autres villes avaient leurs dieux, dit-il. Ces dieux les ont-ils sauvées ? « *Où sont les **ʾĕlohīm** de* [[Sefarwayim|Səfařwayim]]*, de Hénaʿ et de* [[ʿAwwaʾ|ʿIwwāh]] *?* » (*2 Rois* 18:34).
 
-Une lettre répète la menace au roi [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Elle demande cette fois où sont les rois de ces villes (*2 Rois* 19:13). [[Ḥizqiyyahu|Ḥizqiyyāhū]] monte à la maison de **YHWH** et étale la lettre devant lui (19:14).
+Une lettre répète la menace au roi [[Ḥizqiyyahu|ḤizqiYYāhū]]. Elle demande cette fois où sont les rois de ces villes (*2 Rois* 19:13). [[Ḥizqiyyahu|ḤizqiYYāhū]] monte à la maison de **YHWH** et étale la lettre devant lui (19:14).
 
 Le livre d'*Ésaïe* raconte la même scène. Hénaʿ y est dans la lettre (*Ésaïe* 37:13), mais elle manque dans le discours devant la muraille (36:19).
 
@@ -27,7 +27,7 @@ Le nom est toujours suivi de [[ʿAwwaʾ|ʿIwwāh]]. Des traducteurs anciens n'y 
 
 ## Voir aussi
 
-Les villes citées avec elle : [[Sefarwayim|Səfařwayim]], [[ʿAwwaʾ|ʿIwwāh]], [[Ḥamat|Ḥămāth]], [[ʾArpad|ʾAřpad]]. Celui qui crie : [[Ravshaqeh|Řavshāqéh]]. Celui qui reçoit la lettre : [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Les villes citées avec elle : [[Sefarwayim|Səfařwayim]], [[ʿAwwaʾ|ʿIwwāh]], [[Ḥamat|Ḥămāth]], [[ʾArpad|ʾAřpad]]. Celui qui crie : [[Ravshaqeh|Řavshāqéh]]. Celui qui reçoit la lettre : [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 ## D'où nous le savons
 

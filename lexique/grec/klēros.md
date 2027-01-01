@@ -17,7 +17,7 @@ Des vers grecs montrent des hommes qui marquent chacun leur objet et le jettent 
 
 Les soldats partagent les vêtements de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *en jetant le* klēros » (*Matthieu* 27:35). *Jean* 19:24 y lit un psaume, et l'hébreu y a *gōřāl* (*Psaumes* 22:19).
 
-Plus tard, il faut remplacer [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] parmi les douze. « *Et le* klēros *tomba sur* [[Mattityah-choisi-par-le-sort|Mattithyāh]] » (*Actes* 1:26). Peu avant, [[Kefaʾ|Kéfāʾ]] disait de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] qu'il avait reçu « *le* klēros *de ce service* » (*Actes* 1:17) : là, c'est déjà la part.
+Plus tard, il faut remplacer [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] parmi les douze. « *Et le* klēros *tomba sur* [[Mattityah-choisi-par-le-sort|MattithYāh]] » (*Actes* 1:26). Peu avant, [[Kefaʾ|Kéfāʾ]] disait de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] qu'il avait reçu « *le* klēros *de ce service* » (*Actes* 1:17) : là, c'est déjà la part.
 
 ### Deux mots hébreux
 

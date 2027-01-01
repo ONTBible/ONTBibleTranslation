@@ -10,7 +10,7 @@
 
 « *Vite,* exenenkate *la plus belle robe, et habillez-le* » (*Luc* 15:22). Le fils est revenu, et le père parle à ses serviteurs. (*ekferō* / ἐκφέρω), c'est porter dehors, de *ek*, « hors de », et *ferō*, « porter ».
 
-On sort aussi quelqu'un. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend un aveugle par la main et l'emmène hors du village (*Marc* 8:23). Et l'on sort les morts : c'est le mot grec du départ vers la tombe. Les jeunes gens enveloppent [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], « *et,* exenenkantes, *ils l'ensevelirent* », « l'ayant porté dehors » (*Actes* 5:6).
+On sort aussi quelqu'un. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend un aveugle par la main et l'emmène hors du village (*Marc* 8:23). Et l'on sort les morts : c'est le mot grec du départ vers la tombe. Les jeunes gens enveloppent [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], « *et,* exenenkantes, *ils l'ensevelirent* », « l'ayant porté dehors » (*Actes* 5:6).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le verbe rend 39 fois sur 44 (*yātsāʾ* / יָצָא | *ekferō* / ἐκφέρω), « sortir », dans la forme qui veut dire « faire sortir ».
 

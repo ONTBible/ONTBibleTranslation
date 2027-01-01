@@ -13,7 +13,7 @@
 
 ## L'avant-dernier de sa ligne
 
-Huit hommes de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] ont épousé des étrangères. Binnūy est le septième, entre [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél]] et [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]] (*Esdras* 10:30). Un autre [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]] est cité huit versets plus loin, pour la même raison (*Esdras* 10:38). Pour examiner tous ces mariages, on convoquait les hommes à des dates fixées. Ils venaient avec les anciens et les juges de leur ville (*Esdras* 10:14).
+Huit hommes de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] ont épousé des étrangères. Binnūy est le septième, entre [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|BətsalʾÉl]] et [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]] (*Esdras* 10:30). Un autre [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]] est cité huit versets plus loin, pour la même raison (*Esdras* 10:38). Pour examiner tous ces mariages, on convoquait les hommes à des dates fixées. Ils venaient avec les anciens et les juges de leur ville (*Esdras* 10:14).
 
 ## Le même nom
 
@@ -21,7 +21,7 @@ Trois autres personnes le portent.
 
 - [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy de la seconde famille de Bānī]]
 - [[Binnuy-fils-de-Ḥenadad|Binnūy, fils de Ḥénādād]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy, père de Nōʿadyāh]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy, père de NōʿadYāh]]
 
 ## D'où nous le savons
 

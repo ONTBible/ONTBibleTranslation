@@ -31,13 +31,13 @@ Une de ces villes s'appelle Béth Lāḥèm. C'est une autre que celle de [[Dawi
 
 Quand [[Baraq|Bāřāq]] part se battre contre les chars de [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], il appelle deux tribus : Zəvūlun et [[Naftali|Naftālī]] (*Juges* 4:10). Dix mille hommes le suivent à pied. Le chant de victoire parle d'eux avec respect : « *Zəvūlun est un peuple qui a méprisé sa **nèfèsh** jusqu'à mourir* » (*Juges* 5:18). Ici, la **nèfèsh**, c'est la vie même.
 
-Un homme de cette tribu, [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]], a jugé [[Yisraʾel|Yisřāʾél]] pendant dix ans (*Juges* 12:11). Et cinquante mille viennent à [[Ḥevron|Ḥèvřōn]] pour faire de [[Dawid|Dāwid]] leur **mèlèkh**. L'hébreu dit joliment qu'ils viennent « *sans un **lév** et un **lév*** » (*1 Chroniques* 12:34 (12:33)) : le **lév** est l'endroit où l'on décide, et ces hommes n'en ont qu'un.
+Un homme de cette tribu, [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]], a jugé [[Yisraʾel|YisřāʾÉl]] pendant dix ans (*Juges* 12:11). Et cinquante mille viennent à [[Ḥevron|Ḥèvřōn]] pour faire de [[Dawid|Dāwid]] leur **mèlèkh**. L'hébreu dit joliment qu'ils viennent « *sans un **lév** et un **lév*** » (*1 Chroniques* 12:34 (12:33)) : le **lév** est l'endroit où l'on décide, et ces hommes n'en ont qu'un.
 
 ## Humiliée, puis relevée
 
 Au temps d'[[ʾAssur|ʾAshshūř]], ce pays est l'un des premiers écrasés. Le livre d'*Ésaïe* le nomme avec [[Naftali|Naftālī]], et annonce que son abaissement ne durera pas (*Ésaïe* 8:23 (9:1)).
 
-Un peu plus tard, les coureurs de [[Ḥizqiyyahu|Yəḥizqiyyāhū]] arrivent jusqu'à Zəvūlun pour inviter les gens à la fête de Pèsaḥ. On rit d'eux. Quelques-uns viennent tout de même à [[Yerushalayim|Yəřūshālayim]] (*2 Chroniques* 30:10-11).
+Un peu plus tard, les coureurs de [[Ḥizqiyyahu|YəḥizqiYYāhū]] arrivent jusqu'à Zəvūlun pour inviter les gens à la fête de Pèsaḥ. On rit d'eux. Quelques-uns viennent tout de même à [[Yerushalayim|Yəřūshālayim]] (*2 Chroniques* 30:10-11).
 
 ## En grec
 
@@ -47,11 +47,11 @@ Le grec l'appelle (*Zaboulōn* / Ζαβουλών). En face de l'hébreu (*Zəv�
 
 ## Voir aussi
 
-Ses parents : [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] son père et [[Leʾah|Léʾāh]] sa mère.
+Ses parents : [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]] son père et [[Leʾah|Léʾāh]] sa mère.
 
 Ses frères et sœurs : [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Dinah|Dīnāh]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] et [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
-Ses enfants : [[Sered|Sèřèd]], [[ʾElon-fils-de-Zevulun|ʾÉlōn]] et [[Yaḥleʾel|Yaḥləʾél]].
+Ses enfants : [[Sered|Sèřèd]], [[ʾElon-fils-de-Zevulun|ʾÉlōn]] et [[Yaḥleʾel|YaḥləʾÉl]].
 
 ## D'où nous le savons
 

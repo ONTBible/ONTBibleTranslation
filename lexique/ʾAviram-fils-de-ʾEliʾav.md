@@ -39,7 +39,7 @@ Ses frères : [[Datan|Dāthān]] et [[Nemuʾel|Nəmūʾél]].
 
 Une autre personne le porte.
 
-- [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām, fils de Ḥīʾél]]
+- [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām, fils de ḤīʾÉl]]
 
 ## D'où nous le savons
 

@@ -22,7 +22,7 @@ Au retour de [[Bavel|Bāvèl]], ses descendants cherchent leurs noms dans les re
 Deux autres personnes le portent.
 
 - [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay de Řogəlīm en Gilʿād]]
-- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, père de ʿAdřīʾél]]
+- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, père de ʿAdřīʾÉl]]
 
 ## D'où nous le savons
 

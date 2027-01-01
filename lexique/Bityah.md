@@ -1,4 +1,4 @@
-# Bithyāh
+# BithYāh
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Bithyāh* / בִּתְיָה). Le nom veut peut-être dire « celle qui sert Yāh ». On y entend *bath*, la fille. *Yāh* est une forme courte de **YHWH**.
+(*BithYāh* / בִּתְיָה). Le nom veut peut-être dire « celle qui sert Yāh ». On y entend *bath*, la fille. *Yāh* est une forme courte de **YHWH**.
 
 ## Une fille de roi chez Yəhūdāh
 
-« *Voici les fils de Bithyāh, fille de [[Parʿoh-pere-de-Bityah|Pařʿoh]], que [[Mered|Mèřèd]] avait prise* » (*1 Chroniques* 4:18). [[Parʿoh|Pařʿoh]] est le titre des rois de [[Mitsrayim|Mitsřayim]]. Leur fille porte pourtant ici un nom hébreu, et le nom de **YHWH** s'y trouve. L'a-t-elle reçu en entrant dans la famille de [[Mered|Mèřèd]] ? Le texte ne l'explique pas.
+« *Voici les fils de BithYāh, fille de [[Parʿoh-pere-de-Bityah|Pařʿoh]], que [[Mered|Mèřèd]] avait prise* » (*1 Chroniques* 4:18). [[Parʿoh|Pařʿoh]] est le titre des rois de [[Mitsrayim|Mitsřayim]]. Leur fille porte pourtant ici un nom hébreu, et le nom de **YHWH** s'y trouve. L'a-t-elle reçu en entrant dans la famille de [[Mered|Mèřèd]] ? Le texte ne l'explique pas.
 
 Ses enfants sont sans doute [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]] et [[Yishbaḥ]], cités juste avant.
 

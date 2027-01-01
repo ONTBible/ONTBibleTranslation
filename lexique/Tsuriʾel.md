@@ -1,4 +1,4 @@
-# Tsūřīʾél
+# TsūřīʾÉl
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Tsūřīʾél* / צוּרִיאֵל). Le nom veut dire « mon rocher est **ʾÉl** ».
+(*TsūřīʾÉl* / צוּרִיאֵל). Le nom veut dire « mon rocher est **ʾÉl** ».
 
 ## La charpente de la tente
 
-Tsūřīʾél est le chef des familles de [[Merari|Məřāřī]], dans la tribu de [[Lewi|Léwī]]. Elles campent au septentrion de la tente de **YHWH** (*Nombres* 3:35).
+TsūřīʾÉl est le chef des familles de [[Merari|Məřāřī]], dans la tribu de [[Lewi|Léwī]]. Elles campent au septentrion de la tente de **YHWH** (*Nombres* 3:35).
 
 Leur charge est lourde : ce sont les planches, les barres, les colonnes et leurs socles, avec les piquets et les cordes de la cour (*Nombres* 3:36-37). Quand on range les chariots offerts par les chefs, [[Mosheh|Moshèh]] leur en donne quatre, avec huit bœufs : deux fois plus qu'aux gens de [[Gereshon|Géřəshōn]], qui portent les toiles (*Nombres* 7:7-8).
 

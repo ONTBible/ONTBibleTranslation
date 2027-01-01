@@ -23,7 +23,7 @@ Presque tous les noms de la liste tiennent en un mot. Celui-ci est une petite ph
 
 Sa maison : [[Zerubbavel|Zəřubbāvèl]] son père.
 
-Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## D'où nous le savons
 

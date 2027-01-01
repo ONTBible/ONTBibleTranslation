@@ -15,13 +15,13 @@
 
 ## Une maison changée en prison
 
-Yəhōnāthān est scribe : il écrit pour le royaume. Pendant le siège, on a fait de sa maison une prison. C'est là que les **sāřīm**, les hauts responsables, enferment [[Yirmeyahu|Yiřməyāhū]] après l'avoir battu (*Jérémie* 37:15).
+Yəhōnāthān est scribe : il écrit pour le royaume. Pendant le siège, on a fait de sa maison une prison. C'est là que les **sāřīm**, les hauts responsables, enferment [[Yirmeyahu|YiřməYāhū]] après l'avoir battu (*Jérémie* 37:15).
 
 On le met dans un trou creusé sous la maison, dans des caves voûtées. Il y reste longtemps.
 
 ## Ne me renvoie pas là-bas
 
-Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] le fait venir en secret pour l'interroger. [[Yirmeyahu|Yiřməyāhū]] en profite : « *Ne me renvoie pas dans la maison de Yəhōnāthān le scribe, que je n'y meure pas* » (*Jérémie* 37:20). Il obtient d'être gardé dans une cour, avec un pain par jour.
+Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] le fait venir en secret pour l'interroger. [[Yirmeyahu|YiřməYāhū]] en profite : « *Ne me renvoie pas dans la maison de Yəhōnāthān le scribe, que je n'y meure pas* » (*Jérémie* 37:20). Il obtient d'être gardé dans une cour, avec un pain par jour.
 
 Plus tard, le **mèlèkh** lui parle encore en cachette. Si l'on te questionne, lui dit-il, réponds que tu me suppliais de ne pas te renvoyer chez Yəhōnāthān (*Jérémie* 38:26). Tout le monde le croit. Ce qu'a fait le scribe lui-même, le texte ne le raconte pas.
 
@@ -30,11 +30,11 @@ Plus tard, le **mèlèkh** lui parle encore en cachette. Si l'on te questionne, 
 Six autres personnes le portent.
 
 - [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, fils d'ʾÈvyāthāř]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la famille de Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la famille de ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, envoyé par Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, fils de Géřəshom]]
 - [[Yehonatan|Yəhōnāthān, fils de Shāʾūl]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, fils de ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, fils de ʿUzziYYāhū]]
 
 ## D'où nous le savons
 

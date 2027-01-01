@@ -35,7 +35,7 @@ Le nom ne prend pas de terminaison grecque, et l'article *tou*, « de », le r
 
 Ses parents : [[Dawid|Dāwid]] son père et [[Bat-Shevaʿ|Bath-Shèvaʿ]] sa mère.
 
-Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] et [[Nefeg-fils-de-Dawid|Nèfèg]], et d'autres.
+Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] et [[Nefeg-fils-de-Dawid|Nèfèg]], et d'autres.
 
 Son fils : [[Mattattah-fils-de-Natan|Mattattāh]].
 

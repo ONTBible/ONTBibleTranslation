@@ -34,7 +34,7 @@ La fois suivante, il répond. Quand [[Gidʿon|Gidʿōn]] envoie ses messagers, l
 
 ## Quelques-uns viennent quand même
 
-Bien plus tard, le **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]] invite tout [[Yisraʾel|Yisřāʾél]] à fêter Pèsaḥ à [[Yerushalayim|Yəřūshālayim]]. Ses coureurs vont de ville en ville, et presque partout on se moque d'eux. Pourtant, des hommes d'ʾĀshéř acceptent de s'abaisser et font la route (*2 Chroniques* 30:10-11).
+Bien plus tard, le **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]] invite tout [[Yisraʾel|YisřāʾÉl]] à fêter Pèsaḥ à [[Yerushalayim|Yəřūshālayim]]. Ses coureurs vont de ville en ville, et presque partout on se moque d'eux. Pourtant, des hommes d'ʾĀshéř acceptent de s'abaisser et font la route (*2 Chroniques* 30:10-11).
 
 L'Évangile de *Luc* connaît encore une femme de cette tribu : [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], une veuve très âgée, qui ne quitte pas le Temple (*Luc* 2:36-37).
 
@@ -48,7 +48,7 @@ En hébreu, le nom fait entendre le bonheur. Le grec ne garde que le son.
 
 ## Voir aussi
 
-Ses parents : [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] son père et [[Zilpah|Zilpāh]] sa mère.
+Ses parents : [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]] son père et [[Zilpah|Zilpāh]] sa mère.
 
 Ses frères et sœurs : [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Dinah|Dīnāh]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] et [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 

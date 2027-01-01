@@ -20,7 +20,7 @@
 
 ## Voir aussi
 
-Sa maison : [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh]] son père.
+Sa maison : [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziYYāh]] son père.
 
 ## D'où nous le savons
 

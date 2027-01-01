@@ -18,7 +18,7 @@
 
 Il est dans le désert, au bas de la montagne, pas loin de [[Yeriḥo|Yəřīḥō]]. La limite entre [[Yehudah|Yəhūdāh]] et [[Binyamin|Binyāmin]] passe à côté (*Josué* 15:6). Une liste le donne à [[Yehudah|Yəhūdāh]] (*Josué* 15:61), une autre à [[Binyamin|Binyāmin]] (*Josué* 18:22).
 
-Un des guerriers de [[Dawid|Dāwid]], [[ʾAvi-ʿAlvon|ʾĂvī-ʿAlvōn]], est appelé « *l'ʿAřvāthī* » (*2 Samuel* 23:31). L'autre liste l'appelle [[ʾAviʾel|ʾĂvīʾél]] (*1 Chroniques* 11:32). Le mot veut peut-être dire « l'homme de Béth hā-ʿĂřāvāh », ou bien « l'homme de la plaine sèche », sans dire de quel village.
+Un des guerriers de [[Dawid|Dāwid]], [[ʾAvi-ʿAlvon|ʾĂvī-ʿAlvōn]], est appelé « *l'ʿAřvāthī* » (*2 Samuel* 23:31). L'autre liste l'appelle [[ʾAviʾel|ʾĂvīʾÉl]] (*1 Chroniques* 11:32). Le mot veut peut-être dire « l'homme de Béth hā-ʿĂřāvāh », ou bien « l'homme de la plaine sèche », sans dire de quel village.
 
 On propose de le placer à ʿAin el-Gharabeh, au midi-orient de [[Yeriḥo|Yəřīḥō]]. Ce n'est pas prouvé.
 

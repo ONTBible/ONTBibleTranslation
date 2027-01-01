@@ -18,7 +18,7 @@ Sur la montagne, trois disciples y entrent à leur tour : « *une* nefelē *sur
 
 ### Celui qui porte
 
-[[Daniyyeʾl|Dāniyyéʾl]] voyait venir, avec les nuages des **shāmayim**, quelqu'un « *comme un fils d'homme* » (*Daniel* 7:13). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend ces mots : « *Ils verront le fils de l'homme venant dans des* nefelais » (*Marc* 13:26). Et quand il est élevé, « *une* nefelē *le déroba à leurs yeux* » (*Actes* 1:9).
+[[Daniyyeʾl|DāniyyÉʾl]] voyait venir, avec les nuages des **shāmayim**, quelqu'un « *comme un fils d'homme* » (*Daniel* 7:13). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend ces mots : « *Ils verront le fils de l'homme venant dans des* nefelais » (*Marc* 13:26). Et quand il est élevé, « *une* nefelē *le déroba à leurs yeux* » (*Actes* 1:9).
 
 ## D'où nous le savons
 

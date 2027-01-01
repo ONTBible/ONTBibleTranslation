@@ -1,4 +1,4 @@
-# ʿĂzařyāh, qui revient avec Zəřubbāvèl
+# ʿĂzařYāh, qui revient avec Zəřubbāvèl
 
 ## Prononciation
 
@@ -10,36 +10,36 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה) veut dire « **YHWH** a aidé ». Yāh, à la fin, est une forme courte de **YHWH**.
+(*ʿĂzařYāh* / עֲזַרְיָה) veut dire « **YHWH** a aidé ». Yāh, à la fin, est une forme courte de **YHWH**.
 
 ## Un des douze noms en tête de la liste
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le gouverneur, retrouve une vieille liste. C'est celle des familles remontées les premières de [[Bavel|Bāvèl]]. Elle commence par douze hommes, avec [[Zerubbavel|Zəřubbāvèl]] au premier rang. ʿĂzařyāh est le quatrième (*Néhémie* 7:7).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], le gouverneur, retrouve une vieille liste. C'est celle des familles remontées les premières de [[Bavel|Bāvèl]]. Elle commence par douze hommes, avec [[Zerubbavel|Zəřubbāvèl]] au premier rang. ʿĂzařYāh est le quatrième (*Néhémie* 7:7).
 
-Le livre d'*Esdras* donne la même liste. Mais à la place de ce nom, il écrit [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] (*Esdras* 2:2). Le texte n'explique pas la différence.
+Le livre d'*Esdras* donne la même liste. Mais à la place de ce nom, il écrit [[Serayah-revenu-avec-Zerubbavel|SəřāYāh]] (*Esdras* 2:2). Le texte n'explique pas la différence.
 
 ## Un sceau, puis une marche sur la muraille
 
-Le nom revient deux fois au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Un ʿĂzařyāh, **kohén**, met son sceau sur l'engagement écrit du peuple. Il est nommé entre [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] et [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] (*Néhémie* 10:3 (10:2)).
+Le nom revient deux fois au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Un ʿĂzařYāh, **kohén**, met son sceau sur l'engagement écrit du peuple. Il est nommé entre [[Serayah-revenu-avec-Zerubbavel|SəřāYāh]] et [[Yirmeyah-kohen-chef-de-famille|YiřməYāh]] (*Néhémie* 10:3 (10:2)).
 
-Un ʿĂzařyāh marche aussi dans la fête de la muraille achevée. Deux grands chœurs se partagent le tour de la ville, sur le mur même. Il est dans le premier, avec [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]] et [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] (*Néhémie* 12:33).
+Un ʿĂzařYāh marche aussi dans la fête de la muraille achevée. Deux grands chœurs se partagent le tour de la ville, sur le mur même. Il est dans le premier, avec [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]] et [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] (*Néhémie* 12:33).
 
-Est-ce toujours le même homme ? C'est incertain. Entre le premier retour et [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], il s'est passé de longues années. Le nom est peut-être celui d'une famille, porté du grand-père au petit-fils.
+Est-ce toujours le même homme ? C'est incertain. Entre le premier retour et [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], il s'est passé de longues années. Le nom est peut-être celui d'une famille, porté du grand-père au petit-fils.
 
 ## Le même nom
 
 Dix autres personnes le portent.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, compagnon de Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, fils d'ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, fils d'ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, fils de Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, fils de Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, fils de Yəhōshāfāt cité en premier]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, fils de Yəhōshāfāt cité en quatrième]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, fils de Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, qui bâtit près de sa maison]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, qui explique la tōřāh]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, compagnon de DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, fils d'ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, fils d'ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, fils de Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, fils de Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, fils de Yəhōshāfāt cité en premier]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, fils de Yəhōshāfāt cité en quatrième]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, fils de ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, qui bâtit près de sa maison]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, qui explique la tōřāh]]
 
 ## D'où nous le savons
 

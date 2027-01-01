@@ -1,4 +1,4 @@
-# ʿĀdīn, chef du peuple sous Nəḥèmyāh
+# ʿĀdīn, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 

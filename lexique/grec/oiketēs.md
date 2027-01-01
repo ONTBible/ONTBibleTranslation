@@ -12,7 +12,7 @@ L'(*oiketēs* / οἰκέτης) est le serviteur de la maison, *oikos*. Le mot 
 
 [[Kornelios|Kornēlios]] appelle deux de ses *oiketai* et un soldat pour les envoyer chercher [[Kefaʾ|Kéfāʾ]] (*Actes* 10:7).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 28 des 32 emplois comparés rendent (*ʿèvèd* / עֶבֶד | *oiketēs* / οἰκέτης), le serviteur ou l'esclave. L'hébreu a ce mot quand il rappelle à [[Yisraʾel|Yisřāʾél]] ce qu'il était en [[Mitsrayim|Mitsřayim]] (*Deutéronome* 5:15).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 28 des 32 emplois comparés rendent (*ʿèvèd* / עֶבֶד | *oiketēs* / οἰκέτης), le serviteur ou l'esclave. L'hébreu a ce mot quand il rappelle à [[Yisraʾel|YisřāʾÉl]] ce qu'il était en [[Mitsrayim|Mitsřayim]] (*Deutéronome* 5:15).
 
 Qui dit *oiketēs* dit un maître à qui répondre : « *aucun* oiketēs *ne peut servir deux maîtres* » (*Luc* 16:13). [[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert pour arrêter ceux qui jugent un autre sur ce qu'il mange : « *Toi, qui es-tu pour juger* l'oiketēn *d'un autre ?* » (*Romains* 14:4).
 

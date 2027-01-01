@@ -10,7 +10,7 @@
 
 ## Ce que le pluriel dit
 
-Elles sont quatre dans le feu, devant Yəḥèzqéʾl, et elles ne tiennent pas en place : « *les* ḥayyōth *couraient et revenaient, comme l'éclair* » (*ḥayyōth* / חַיּוֹת), *Ézéchiel* 1:14. Quand leurs ailes se touchent, il entend un grand bruit (3:13).
+Elles sont quatre dans le feu, devant YəḥèzqÉʾl, et elles ne tiennent pas en place : « *les* ḥayyōth *couraient et revenaient, comme l'éclair* » (*ḥayyōth* / חַיּוֹת), *Ézéchiel* 1:14. Quand leurs ailes se touchent, il entend un grand bruit (3:13).
 
 Le même pluriel nage dans un psaume. La mer est grande et large, et « *ce qui s'y meut est sans nombre, des* ḥayyōth *petites avec des grandes* » (*Psaumes* 104:25).
 

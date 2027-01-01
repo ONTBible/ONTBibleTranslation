@@ -21,7 +21,7 @@ Les deux premières villes sont célèbres. La troisième n'est nommée qu'ici. 
 
 Sa maison : [[Ḥur-de-Yehudah|Ḥūř]] son père.
 
-Ses frères et sœurs : [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] et [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Ses frères et sœurs : [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] et [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## D'où nous le savons
 

@@ -15,11 +15,11 @@
 
 ## Mère du quatrième fils
 
-Ḥaggīth est l'une des femmes que [[Dawid|Dāwid]] a eues à [[Ḥevron|Ḥèvřōn]]. Elle met au monde son quatrième fils, [[ʾAdoniyyah|ʾĂdoniyyāhū]] (*2 Samuel* 3:4). D'où elle vient et qui est son père, on l'ignore.
+Ḥaggīth est l'une des femmes que [[Dawid|Dāwid]] a eues à [[Ḥevron|Ḥèvřōn]]. Elle met au monde son quatrième fils, [[ʾAdoniyyah|ʾĂdoniYYāhū]] (*2 Samuel* 3:4). D'où elle vient et qui est son père, on l'ignore.
 
 ## Deux mères, un seul trône
 
-[[Dawid|Dāwid]] est devenu très vieux. « [[ʾAdoniyyah|ʾĂdoniyyāh]]*, fils de Ḥaggīth, s'élevait en disant : C'est moi qui régnerai* » (*1 Rois* 1:5). Il se procure un char et des coureurs.
+[[Dawid|Dāwid]] est devenu très vieux. « [[ʾAdoniyyah|ʾĂdoniYYāh]]*, fils de Ḥaggīth, s'élevait en disant : C'est moi qui régnerai* » (*1 Rois* 1:5). Il se procure un char et des coureurs.
 
 Le **nāvīʾ** [[Natan-le-naviʾ|Nāthān]] va aussitôt avertir une autre femme de [[Dawid|Dāwid]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], la mère de [[Shelomoh|Shəlomoh]]. Il lui annonce que « *le fils de Ḥaggīth* » règne déjà, à l'insu de [[Dawid|Dāwid]] (*1 Rois* 1:11). [[Bat-Shevaʿ|Bath-Shèvaʿ]] agit pour son fils, et [[Shelomoh|Shəlomoh]] devient **mèlèkh**.
 
@@ -29,7 +29,7 @@ Le **nāvīʾ** [[Natan-le-naviʾ|Nāthān]] va aussitôt avertir une autre femm
 
 Son **ʾīsh** : [[Dawid|Dāwid]].
 
-Son fils : [[ʾAdoniyyah|ʾĂdoniyyāhū]].
+Son fils : [[ʾAdoniyyah|ʾĂdoniYYāhū]].
 
 ## D'où nous le savons
 

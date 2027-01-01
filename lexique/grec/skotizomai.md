@@ -12,7 +12,7 @@ Le soleil est là, et il cesse d'éclairer. (*skotizomai* / σκοτίζομαι
 
 ### Le ciel
 
-« *Le soleil* skotisthēsetai, *et la lune ne donnera pas sa clarté* » (*Marc* 13:24). [[Yeshaʿyahu|Yəshaʿyāhū]] avait dit presque la même chose du soleil et de la lune, pour le jour de **YHWH** (*Ésaïe* 13:10). L'hébreu y emploie un verbe parent de *ḥoshèkh*, l'obscurité. C'est lui que l'on trouve sous les trois emplois comparés de la Septante, la traduction grecque de la Bible hébraïque. Dans l'*Apocalypse*, un tiers seulement du soleil, de la lune et des étoiles est touché (*Apocalypse* 8:12).
+« *Le soleil* skotisthēsetai, *et la lune ne donnera pas sa clarté* » (*Marc* 13:24). [[Yeshaʿyahu|YəshaʿYāhū]] avait dit presque la même chose du soleil et de la lune, pour le jour de **YHWH** (*Ésaïe* 13:10). L'hébreu y emploie un verbe parent de *ḥoshèkh*, l'obscurité. C'est lui que l'on trouve sous les trois emplois comparés de la Septante, la traduction grecque de la Bible hébraïque. Dans l'*Apocalypse*, un tiers seulement du soleil, de la lune et des étoiles est touché (*Apocalypse* 8:12).
 
 ### Le dedans
 

@@ -17,11 +17,11 @@ La même racine dit aussi ==ce qui reste== : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿă
 
 Le texte appelle le beau-père de [[Mosheh|Moshèh]] de plusieurs façons :
 
-- *Řəʿūʾél* — « ami d'**ʾÉl** » — quand [[Mosheh|Moshèh]] arrive chez lui (*Exode* 2:18) ;
+- *ŘəʿūʾÉl* — « ami d'**ʾÉl** » — quand [[Mosheh|Moshèh]] arrive chez lui (*Exode* 2:18) ;
 - *Yèthèř* puis *Yithřō*, dans le même verset (*Exode* 4:18), et *Yithřō* ensuite (*Exode* 3:1 ; 18) ;
-- et *Nombres* 10:29 nomme un [[Ḥovav|Ḥovāv]], « *fils de Řəʿūʾél, le [[Midyan|Midyānī]], beau-père de [[Mosheh|Moshèh]]* ».
+- et *Nombres* 10:29 nomme un [[Ḥovav|Ḥovāv]], « *fils de ŘəʿūʾÉl, le [[Midyan|Midyānī]], beau-père de [[Mosheh|Moshèh]]* ».
 
-Est-ce un seul homme sous plusieurs noms, un titre et un nom, ou deux hommes d'une même famille ? Le mot *ḥothén* dit d'ordinaire le père de l'**ʾishshāh** ; un mot arabe parent dit plus largement un parent par alliance. *Juges* 4:11 donne ce titre à [[Ḥovav|Ḥovāv]]. Les anciens se partageaient déjà. Rashi compte sept noms pour un seul homme, puis rapporte un autre avis : *Řəʿūʾél* serait le père de *Yithřō*, car des enfants appellent aussi « père » le père de leur père. Ibn Ezra suit cet avis, à cause de *Nombres* 10:29. ==Le texte ne résout pas.==
+Est-ce un seul homme sous plusieurs noms, un titre et un nom, ou deux hommes d'une même famille ? Le mot *ḥothén* dit d'ordinaire le père de l'**ʾishshāh** ; un mot arabe parent dit plus largement un parent par alliance. *Juges* 4:11 donne ce titre à [[Ḥovav|Ḥovāv]]. Les anciens se partageaient déjà. Rashi compte sept noms pour un seul homme, puis rapporte un autre avis : *ŘəʿūʾÉl* serait le père de *Yithřō*, car des enfants appellent aussi « père » le père de leur père. Ibn Ezra suit cet avis, à cause de *Nombres* 10:29. ==Le texte ne résout pas.==
 
 ## Le puits, puis le troupeau
 
@@ -37,7 +37,7 @@ Puis vient le verset qui ouvre tout : « [[Mosheh|Moshèh]] *était* **řoʿèh
 
 Yithřō est ==**kohén** de [[Midyan|Midyān]]==. [[Midyan|Midyān]] est un fils d'[[ʾAvřāhām]] par [[Qeturah|Qətūřāh]] (*Genèse* 25:2) : un parent, mais hors de la promesse.
 
-Il apprend tout ce que **YHWH** a fait pour [[Yisraʾel|Yisřāʾél]]. Il vient au désert, ramène à [[Mosheh|Moshèh]] sa femme et ses deux fils. Les deux hommes se demandent l'un à l'autre ==s'il y a le **shālōm**== (*Exode* 18:7). [[Mosheh|Moshèh]] raconte. Et Yithřō dit :
+Il apprend tout ce que **YHWH** a fait pour [[Yisraʾel|YisřāʾÉl]]. Il vient au désert, ramène à [[Mosheh|Moshèh]] sa femme et ses deux fils. Les deux hommes se demandent l'un à l'autre ==s'il y a le **shālōm**== (*Exode* 18:7). [[Mosheh|Moshèh]] raconte. Et Yithřō dit :
 
 « *Doté soit* **YHWH**, *qui vous a délivrés de la main de [[Mitsrayim|Mitsřayim]]. Maintenant je sais que* **YHWH** *est plus grand que tous les* **ʾĕlohīm** » (*Exode* 18:10-11).
 
@@ -74,7 +74,7 @@ L'autre **kohén** venu d'ailleurs : [[Malkī-Tsèdèq]]. Sa descendance : les [
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Yithřō* y paraît neuf fois, toutes dans l'*Exode*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées יֶתֶר et חֹתֵן : le reste, l'excédent, l'excellence ; le père de l'épouse, et le mot arabe parent.
 - [Le Talmud de Babylone, *Zevaḥim* 116a](https://www.halakhah.com/pdf/kodoshim/Zevachim.pdf) : la discussion sur le moment où Yithřō arrive.
-- [Rashi, sur *Exode* 18:1](https://www.sefaria.org/Rashi_on_Exodus.18.1) : les sept noms, et l'avis de ceux qui font de Řəʿūʾél le père de Yithřō. [Ibn Ezra, sur *Exode* 2:18](https://www.sefaria.org/Ibn_Ezra_on_Exodus.2.18) : Řəʿūʾél est le grand-père des filles, et Yithřō est Ḥovāv.
+- [Rashi, sur *Exode* 18:1](https://www.sefaria.org/Rashi_on_Exodus.18.1) : les sept noms, et l'avis de ceux qui font de ŘəʿūʾÉl le père de Yithřō. [Ibn Ezra, sur *Exode* 2:18](https://www.sefaria.org/Ibn_Ezra_on_Exodus.2.18) : ŘəʿūʾÉl est le grand-père des filles, et Yithřō est Ḥovāv.
 
 ## Source
 

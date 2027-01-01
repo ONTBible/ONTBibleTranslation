@@ -10,7 +10,7 @@
 
 Un oiseau laisse retomber ses ailes le long du corps, un fil pend jusqu'à terre. Le verbe (*pariēmi* / παρίημι) dit ce geste : ==laisser aller sur le côté==. De là, laisser de côté, négliger.
 
-La lettre aux Hébreux parle de mains qu'on a laissées tomber, à bout de force : « *redressez les mains* pareimenas *et les genoux défaits* » (*Hébreux* 12:12). L'image est déjà chez [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Fortifiez les mains faibles* » (*Ésaïe* 35:3).
+La lettre aux Hébreux parle de mains qu'on a laissées tomber, à bout de force : « *redressez les mains* pareimenas *et les genoux défaits* » (*Hébreux* 12:12). L'image est déjà chez [[Yeshaʿyahu|YəshaʿYāhū]] : « *Fortifiez les mains faibles* » (*Ésaïe* 35:3).
 
 L'autre sens se lit chez *Luc*. Il fallait faire ceci « *et ne pas* pareinai *cela* » (*Luc* 11:42), ne pas l'omettre. Cette forme s'écrit comme celle du verbe *pareimi*, « être là » ; seule la phrase les distingue.
 

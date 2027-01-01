@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Baʿal Ḥānān* / בַּעַל חָנָן). Le nom veut dire « [[Baʿal]] est favorable ». [[Baʿal]], « le maître », est le nom d'un dieu honoré par les peuples voisins de [[Yisraʾel|Yisřāʾél]].
+(*Baʿal Ḥānān* / בַּעַל חָנָן). Le nom veut dire « [[Baʿal]] est favorable ». [[Baʿal]], « le maître », est le nom d'un dieu honoré par les peuples voisins de [[Yisraʾel|YisřāʾÉl]].
 
 ## Le septième mèlèkh
 

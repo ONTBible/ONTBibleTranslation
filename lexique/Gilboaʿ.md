@@ -14,9 +14,9 @@
 
 ## La dernière montagne de Shāʾūl
 
-Gilboaʿ est une chaîne de collines au bord de la grande plaine de [[Yizreʿeʾl|Yizřəʿèʾl]]. Son plus haut point dépasse à peine cinq cents mètres.
+Gilboaʿ est une chaîne de collines au bord de la grande plaine de [[Yizreʿeʾl|YizřəʿÈʾl]]. Son plus haut point dépasse à peine cinq cents mètres.
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] y rassemble [[Yisraʾel|Yisřāʾél]]. En face, à [[Shunem|Shūném]], il voit le camp des [[Pelishtim|Pəlishtīm]]. Il a peur, « *et son* **lév** *trembla très fort* » (*1 Samuel* 28:5).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] y rassemble [[Yisraʾel|YisřāʾÉl]]. En face, à [[Shunem|Shūném]], il voit le camp des [[Pelishtim|Pəlishtīm]]. Il a peur, « *et son* **lév** *trembla très fort* » (*1 Samuel* 28:5).
 
 La bataille tourne mal. Les hommes fuient, et beaucoup tombent sur la pente. Trois fils de [[Shaʾul-fils-de-Qish|Shāʾūl]] sont tués : [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]] et [[Malki-Shuaʿ|Malkī-Shūaʿ]]. Les archers le touchent. Il se laisse tomber sur son épée (*1 Samuel* 31:1-6).
 

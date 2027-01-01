@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-De *ʾūř* (אוּר) — ==la flamme, le feu qui éclaire== : *ʾŪřī*, ==ma flamme==, ==ma lumière==. On y a vu aussi une forme courte d'*ʾŪřiyyāh*, ==Yāh est ma lumière==. Un autre [[ʾUri-fils-de-Ḥur|ʾŪřī]], plus connu, porte le même nom.
+De *ʾūř* (אוּר) — ==la flamme, le feu qui éclaire== : *ʾŪřī*, ==ma flamme==, ==ma lumière==. On y a vu aussi une forme courte d'*ʾŪřiYYāh*, ==Yāh est ma lumière==. Un autre [[ʾUri-fils-de-Ḥur|ʾŪřī]], plus connu, porte le même nom.
 
 ## Un nom qui désigne un fils
 
-Il ne paraît qu'une fois, et il n'y fait rien : il sert à désigner son fils. [[Shelomoh|Shəlomoh]] a douze intendants, les *nitstsāvīm*, sur tout [[Yisraʾel|Yisřāʾél]] ; chacun nourrit le roi et sa maison un mois par an (*1 Rois* 4:7). Le dernier de la liste est « [[Gever-fils-de-ʾUri|Gèvèř]]*, fils d'ʾŪřī, au pays de [[Gilʿad|Gilʿād]] — le pays de [[Siḥon|Sīḥōn]],* **mèlèkh** *des [[ʾEmori|ʾĔmořī]], et d'[[ʿOg|ʿŌg]],* **mèlèkh** *du [[Bashan|Bāshān]]* » (4:19). Le fils tient donc ==l'ancien royaume d'[[ʿŌg]]==, le [[Bāshān]], avec le [[Gilʿād]].
+Il ne paraît qu'une fois, et il n'y fait rien : il sert à désigner son fils. [[Shelomoh|Shəlomoh]] a douze intendants, les *nitstsāvīm*, sur tout [[Yisraʾel|YisřāʾÉl]] ; chacun nourrit le roi et sa maison un mois par an (*1 Rois* 4:7). Le dernier de la liste est « [[Gever-fils-de-ʾUri|Gèvèř]]*, fils d'ʾŪřī, au pays de [[Gilʿad|Gilʿād]] — le pays de [[Siḥon|Sīḥōn]],* **mèlèkh** *des [[ʾEmori|ʾĔmořī]], et d'[[ʿOg|ʿŌg]],* **mèlèkh** *du [[Bashan|Bāshān]]* » (4:19). Le fils tient donc ==l'ancien royaume d'[[ʿŌg]]==, le [[Bāshān]], avec le [[Gilʿād]].
 
 Le nom du père a son utilité. Quelques versets plus haut, un autre intendant s'appelle [[Ben-Gever|Bèn-Gèvèř]], le fils de [[Gever-fils-de-ʾUri|Gèvèř]], et il siège lui aussi en [[Gilʿad|Gilʿād]], à [[Ramot-Gilʿad|Řāmoth]] (4:13). ==Pour le lecteur, ʾŪřī est ce qui sépare les deux.==
 
@@ -26,7 +26,7 @@ Et le nom du fils, [[Gever-fils-de-ʾUri|Gèvèř]], s'écrit comme **gèvèř**
 
 ## Voir aussi
 
-Le même **shém** : [[ʾUri-fils-de-Ḥur|ʾŪřī]], le père de [[Betsalʾel|Bətsalʾél]].
+Le même **shém** : [[ʾUri-fils-de-Ḥur|ʾŪřī]], le père de [[Betsalʾel|BətsalʾÉl]].
 
 Le pays : [[Gilʿād]], [[Bāshān]], et celui qui le tenait, [[ʿŌg]]. Le roi que sert son fils : [[Shelomoh|Shəlomoh]].
 
@@ -40,7 +40,7 @@ Deux autres personnes le portent.
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom *ʾŪřī* y paraît huit fois, pour trois hommes ; celui-ci n'est nommé qu'en *1 Rois* 4:19.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אוּרִי : « de feu », ou forme courte d'*ʾŪřiyyāh*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אוּרִי : « de feu », ou forme courte d'*ʾŪřiYYāh*.
 
 ## Source
 

@@ -20,13 +20,13 @@ Sur la liste des douze chefs qui aident [[Mosheh|Moshèh]], trois noms contienne
 
 Un rocher, dans le désert, donne de l'ombre et un abri. Des familles de plusieurs tribus ont choisi ce mot pour parler de leur Dieu.
 
-## Le père de Gamlīʾél
+## Le père de GamlīʾÉl
 
-Pədāh-Tsūř lui-même ne fait rien dans le récit. On le cite cinq fois, parce que son fils [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél]] est le chef de la tribu. L'hébreu écrit son nom tantôt en un mot (*Nombres* 1:10 ; 2:20), tantôt en deux (*Nombres* 7:54 ; 10:23).
+Pədāh-Tsūř lui-même ne fait rien dans le récit. On le cite cinq fois, parce que son fils [[Gamliʾel-fils-de-Pedah-Tsur|GamlīʾÉl]] est le chef de la tribu. L'hébreu écrit son nom tantôt en un mot (*Nombres* 1:10 ; 2:20), tantôt en deux (*Nombres* 7:54 ; 10:23).
 
 ## Voir aussi
 
-Son fils : [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél]].
+Son fils : [[Gamliʾel-fils-de-Pedah-Tsur|GamlīʾÉl]].
 
 ## D'où nous le savons
 

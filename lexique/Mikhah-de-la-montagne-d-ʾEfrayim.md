@@ -19,7 +19,7 @@ Il rend tout. Sa mère avait promis cet argent à **YHWH**, pour en faire une im
 
 ## Un sanctuaire à la maison
 
-Mīkhāh a une maison de **ʾĕlohīm**, un lieu de culte à lui. Il fabrique un *ʾéfōd*, un objet qui sert à consulter Dieu, et des *təřāfīm*, des figures qu'on garde chez soi. Il prend un de ses fils comme **kohén** (*Juges* 17:5). Le récit commente : « *En ces jours-là, il n'y avait pas de **mèlèkh** en [[Yisraʾel|Yisřāʾél]] ; chacun faisait ce qui était droit à ses yeux* » (*Juges* 17:6).
+Mīkhāh a une maison de **ʾĕlohīm**, un lieu de culte à lui. Il fabrique un *ʾéfōd*, un objet qui sert à consulter Dieu, et des *təřāfīm*, des figures qu'on garde chez soi. Il prend un de ses fils comme **kohén** (*Juges* 17:5). Le récit commente : « *En ces jours-là, il n'y avait pas de **mèlèkh** en [[Yisraʾel|YisřāʾÉl]] ; chacun faisait ce qui était droit à ses yeux* » (*Juges* 17:6).
 
 Un jeune [[Lewi|Léwī]] de [[Beit-Leḥem|Béth Lèḥèm]] passe par là. Il cherche où s'installer. Mīkhāh lui propose dix pièces d'argent par an, des vêtements et la nourriture. Il est ravi : « *Maintenant je sais que **YHWH** me fera du bien, puisque j'ai le [[Lewi|Léwī]] pour **kohén*** » (*Juges* 17:13).
 
@@ -44,7 +44,7 @@ Quatre autres personnes le portent.
 - [[Mikhah|Mīkhāh de Mōřèshèth]]
 - [[Mikhah-fils-de-Mefivoshet|Mīkhāh, fils de Məfīvoshèth]]
 - [[Mikhah-fils-de-Shimʿi|Mīkhāh, fils de Shimʿī]]
-- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, fils de ʿUzzīʾél]]
+- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, fils de ʿUzzīʾÉl]]
 
 ## D'où nous le savons
 

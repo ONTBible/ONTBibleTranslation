@@ -14,7 +14,7 @@ La tempête couvre la barque de vagues, « *et lui* ekatheuden » (*Matthieu* 
 
 ### Se coucher, en hébreu
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie 17 fois sur 19 pour (*shākhav* / שָׁכַב | *katheudō* / καθεύδω), « se coucher ». C'est le verbe de la nuit où l'enfant [[Shemuʾel|Shəmūʾél]] court vers [[ʿEli-kohen-à-Shiloh|ʿÉlī]] et s'entend dire : « *je n'ai pas appelé, retourne te coucher* » (*1 Samuel* 3:5). Cet hébreu-là se dit aussi des morts.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie 17 fois sur 19 pour (*shākhav* / שָׁכַב | *katheudō* / καθεύδω), « se coucher ». C'est le verbe de la nuit où l'enfant [[Shemuʾel|ShəmūʾÉl]] court vers [[ʿEli-kohen-à-Shiloh|ʿÉlī]] et s'entend dire : « *je n'ai pas appelé, retourne te coucher* » (*1 Samuel* 3:5). Cet hébreu-là se dit aussi des morts.
 
 ### « Elle dort »
 

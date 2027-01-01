@@ -16,7 +16,7 @@
 
 ʾĔlīshāmāʿ est le scribe du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] : il tient les écrits du royaume. Les **sāřīm**, les hauts responsables, se réunissent dans sa salle, au palais.
 
-C'est là qu'on vient leur dire que [[Barukh|Bāřūkh]] lit en public un rouleau de [[Yirmeyahu|Yiřməyāhū]]. On le fait venir, il lit, et tous ont peur. Ils lui conseillent de se cacher avec [[Yirmeyahu|Yiřməyāhū]], et que personne ne sache où (*Jérémie* 36:19).
+C'est là qu'on vient leur dire que [[Barukh|Bāřūkh]] lit en public un rouleau de [[Yirmeyahu|YiřməYāhū]]. On le fait venir, il lit, et tous ont peur. Ils lui conseillent de se cacher avec [[Yirmeyahu|YiřməYāhū]], et que personne ne sache où (*Jérémie* 36:19).
 
 ## Le rouleau mis de côté
 
@@ -29,10 +29,10 @@ Avant d'aller parler au **mèlèkh**, ils laissent le rouleau chez ʾĔlīshām�
 Cinq autres personnes le portent.
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ, fils de Dāwid]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, fils de Yəqamyāh]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, fils de YəqamYāh]]
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ, fils de ʿAmmīhūd]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ, kohén sous Yəhōshāfāt]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, père de Nəthanyāh]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, père de NəthanYāh]]
 
 ## D'où nous le savons
 

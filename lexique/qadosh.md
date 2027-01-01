@@ -23,11 +23,11 @@ L'eau n'a pas de vertu. ==Elle est réservée.== Notre mot « saint » fait pe
 
 ## Qādōsh, trois fois
 
-Mais le mot va plus haut, et c'est là qu'il est le plus fréquent. Dans le temple, [[Yeshaʿyahu|Yəshaʿyāhū]] entend des *səřāfīm* crier l'un à l'autre : « Qādōsh, qādōsh, qādōsh, **YHWH** *des armées* » (*Ésaïe* 6:3).
+Mais le mot va plus haut, et c'est là qu'il est le plus fréquent. Dans le temple, [[Yeshaʿyahu|YəshaʿYāhū]] entend des *səřāfīm* crier l'un à l'autre : « Qādōsh, qādōsh, qādōsh, **YHWH** *des armées* » (*Ésaïe* 6:3).
 
-Lui, personne ne l'a mis à part. ==Il est autre, de lui-même.== Un verset d'*Osée* le dit en peu de mots : « *Je suis Dieu et non un homme, au milieu de toi je suis* qādōsh » (*Osée* 11:9). Le livre d'Ésaïe en a fait un nom, « *le* qādōsh *de [[Yisraʾel|Yisřāʾél]]* », qu'il répète vingt-cinq fois.
+Lui, personne ne l'a mis à part. ==Il est autre, de lui-même.== Un verset d'*Osée* le dit en peu de mots : « *Je suis Dieu et non un homme, au milieu de toi je suis* qādōsh » (*Osée* 11:9). Le livre d'Ésaïe en a fait un nom, « *le* qādōsh *de [[Yisraʾel|YisřāʾÉl]]* », qu'il répète vingt-cinq fois.
 
-Que ressent [[Yeshaʿyahu|Yəshaʿyāhū]] devant lui ? « *Malheur à moi ! Je suis un homme aux lèvres impures* » (*Ésaïe* 6:5).
+Que ressent [[Yeshaʿyahu|YəshaʿYāhū]] devant lui ? « *Malheur à moi ! Je suis un homme aux lèvres impures* » (*Ésaïe* 6:5).
 
 ## « Soyez qədoshīm »
 
@@ -47,7 +47,7 @@ Au pluriel : **qədoshīm**.
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 118 fois, dont 38 dans *Ésaïe*, où « *le* qādōsh *de Yisřāʾél* » revient 25 fois.
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 118 fois, dont 38 dans *Ésaïe*, où « *le* qādōsh *de YisřāʾÉl* » revient 25 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קָדוֹשׁ : sacré, saint ; Dieu, comme séparé et élevé ; puis les lieux, les personnes, les jours. À la racine : peut-être, à l'origine, l'idée de séparer.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la racine קדשׁ : le premier sens est « probablement » séparer.
 

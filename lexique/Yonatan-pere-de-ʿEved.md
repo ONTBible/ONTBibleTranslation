@@ -27,9 +27,9 @@ Six autres personnes le portent.
 
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān de la famille de Mallūkh]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, fils de Qāřéaḥ]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, fils de Shəmaʿyāh]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, fils de ShəmaʿYāh]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, fils de Yādāʿ]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, fils de ʿĂsāhʾél]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, fils de ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, le Hăřāřī]]
 
 ## D'où nous le savons

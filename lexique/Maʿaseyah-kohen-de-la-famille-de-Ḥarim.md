@@ -1,4 +1,4 @@
-# Maʿăséyāh, kohén de la famille de Ḥāřim
+# MaʿăséYāh, kohén de la famille de Ḥāřim
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Maʿăséyāh* / מַעֲשֵׂיָה) veut dire « œuvre de Yāh ». Yāh est une forme courte de **YHWH**.
+(*MaʿăséYāh* / מַעֲשֵׂיָה) veut dire « œuvre de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## En tête de cinq noms
 
-La famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] est l'une des quatre grandes familles de **kohănīm** revenues de [[Bavel|Bāvèl]]. Elle comptait alors 1 017 hommes (*Esdras* 2:39). Au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], cinq d'entre eux sont mariés à des étrangères. Maʿăséyāh est nommé le premier, devant [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]] (*Esdras* 10:21).
+La famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] est l'une des quatre grandes familles de **kohănīm** revenues de [[Bavel|Bāvèl]]. Elle comptait alors 1 017 hommes (*Esdras* 2:39). Au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], cinq d'entre eux sont mariés à des étrangères. MaʿăséYāh est nommé le premier, devant [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh]] (*Esdras* 10:21).
 
 Le texte ne parle que des hommes. Il ne donne ni le nom des femmes, ni leur pays.
 
@@ -22,19 +22,19 @@ Le texte ne parle que des hommes. Il ne donne ni le nom des femmes, ni leur pays
 
 Treize autres personnes le portent.
 
-- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|Maʿăséyāh de la famille de Paḥath Mōʾāv]]
-- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh, chef du peuple sous Nəḥèmyāh]]
-- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh, debout à droite de ʿÈzřāʾ]]
-- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh, fils d'ʾĪthīʾél]]
-- [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh, fils de Bāřūkh]]
-- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh, fils de ʿĂnanyāh]]
-- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh, joueur de trompette à la fête]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh, kohén de la famille de Pashḥūř]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh, kohén de la famille de Yéshūaʿ]]
-- [[Maʿaseyah-present-à-la-fête-du-mur|Maʿăséyāh, présent à la fête du mur]]
-- [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh, père de Tsəfanyāh]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh, père du Tsidqiyyāhū exilé à Bāvèl]]
-- [[Maʿaseyah-qui-explique-la-torah|Maʿăséyāh, qui explique la tōřāh]]
+- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|MaʿăséYāh de la famille de Paḥath Mōʾāv]]
+- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|MaʿăséYāh, chef du peuple sous NəḥèmYāh]]
+- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|MaʿăséYāh, debout à droite de ʿÈzřāʾ]]
+- [[Maʿaseyah-fils-d-ʾItiʾel|MaʿăséYāh, fils d'ʾĪthīʾÉl]]
+- [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh, fils de Bāřūkh]]
+- [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh, fils de ʿĂnanYāh]]
+- [[Maʿaseyah-joueur-de-trompette-à-la-fête|MaʿăséYāh, joueur de trompette à la fête]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|MaʿăséYāh, kohén de la famille de Pashḥūř]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|MaʿăséYāh, kohén de la famille de Yéshūaʿ]]
+- [[Maʿaseyah-present-à-la-fête-du-mur|MaʿăséYāh, présent à la fête du mur]]
+- [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh, père de TsəfanYāh]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh, père du TsidqiYYāhū exilé à Bāvèl]]
+- [[Maʿaseyah-qui-explique-la-torah|MaʿăséYāh, qui explique la tōřāh]]
 
 ## D'où nous le savons
 

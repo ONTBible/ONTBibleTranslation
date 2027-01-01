@@ -21,7 +21,7 @@ Shimřāth termine la liste des neuf fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]].
 
 Sa maison : [[Shimʿi-pere-de-Yaqim|Shimʿī]] son père.
 
-Ses frères : [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]] et [[Beraʾyah|Bəřāʾyāh]].
+Ses frères : [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]] et [[Beraʾyah|BəřāʾYāh]].
 
 ## D'où nous le savons
 

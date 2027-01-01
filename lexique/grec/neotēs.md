@@ -10,7 +10,7 @@
 
 Un homme demande ce qu'il doit faire, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui rappelle les commandements. Il répond : « *Maître, tout cela, je l'ai gardé depuis ma* neotētos » (*Marc* 10:20). La (*neotēs* / νεότης) est la jeunesse, le temps où l'on est *neos*.
 
-« Depuis ma jeunesse » est une tournure que l'hébreu connaît bien. La Septante, la traduction grecque de la Bible hébraïque, traduit ainsi (*nəʿūřīm* / נְעוּרִים | *neotēs* / νεότης) dans 29 emplois comparés sur 38. [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]] dit de même qu'il craint **YHWH** « *mi-nəʿuřāy* », depuis sa jeunesse (*1 Rois* 18:12).
+« Depuis ma jeunesse » est une tournure que l'hébreu connaît bien. La Septante, la traduction grecque de la Bible hébraïque, traduit ainsi (*nəʿūřīm* / נְעוּרִים | *neotēs* / νεότης) dans 29 emplois comparés sur 38. [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū]] dit de même qu'il craint **YHWH** « *mi-nəʿuřāy* », depuis sa jeunesse (*1 Rois* 18:12).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert devant le roi [[Agrippas]] pour dire que sa vie est connue de tous les [[Ioudaioi|Yəhūdīm]] (*Actes* 26:4). Et [[Timoteos|Timotheos]] reçoit ce conseil : « *Que personne ne méprise ta* neotētos » (*1 Timothée* 4:12).
 

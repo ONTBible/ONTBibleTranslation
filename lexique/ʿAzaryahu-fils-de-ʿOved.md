@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, fils de ʿŌvéd
+# ʿĂzařYāhū, fils de ʿŌvéd
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
 
 ## Les lances de Dāwid
 
-Sur les cinq chefs qui aident [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], deux s'appellent ʿĂzařyāhū. On les distingue par leur père : [[ʿAzaryahu-fils-de-Yeroḥam|le premier]] est fils de [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], celui-ci est fils de [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]] (*2 Chroniques* 23:1).
+Sur les cinq chefs qui aident [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], deux s'appellent ʿĂzařYāhū. On les distingue par leur père : [[ʿAzaryahu-fils-de-Yeroḥam|le premier]] est fils de [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], celui-ci est fils de [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]] (*2 Chroniques* 23:1).
 
 Le jour venu, le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] remet à ces chefs des armes gardées au Temple : des lances et des boucliers « *du **mèlèkh** [[Dawid|Dāwid]]* » (*2 Chroniques* 23:9). C'est avec elles que l'on protège un garçon de sept ans, [[Yoʾash|Yōʾāsh]], pendant qu'on le fait **mèlèkh**.
 
@@ -27,14 +27,14 @@ Sa maison : [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]] son père.
 
 Huit autres personnes le portent.
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, fils de Nāthān]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, fils de Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū, fils de Yəhōḥānān]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, fils de Yəřoḥām]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, fils de ʿŌdéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, kohén en chef sous ʿUzziyyāhū]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū, kohén en chef sous Ḥizqiyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, père de Yōʾél]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū, fils de Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, fils de YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū, fils de Yəhōḥānān]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū, fils de Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, fils de ʿŌdéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū, kohén en chef sous ʿUzziYYāhū]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū, kohén en chef sous ḤizqiYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, père de YōʾÉl]]
 
 ## D'où nous le savons
 

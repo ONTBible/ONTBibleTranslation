@@ -36,7 +36,7 @@ Son fils : [[Genuvat|Gənuvath]].
 Deux autres personnes le portent.
 
 - [[Hadad-fils-de-Bedad|Hădad, fils de Bədad]]
-- [[Hadad-mari-de-Mehetavʾel|Hădad, mari de Məhétavʾél]]
+- [[Hadad-mari-de-Mehetavʾel|Hădad, mari de MəhétavʾÉl]]
 
 ## D'où nous le savons
 

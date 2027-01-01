@@ -23,7 +23,7 @@ Dans *1 Chroniques* 4:24, on attend Yākhīn après [[Yamin-fils-de-Shimʿon|Yā
 
 Sa maison : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] son père.
 
-Ses frères : [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] et [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
+Ses frères : [[Yemuʾel|YəmūʾÉl]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] et [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
 
 ## Le même nom
 

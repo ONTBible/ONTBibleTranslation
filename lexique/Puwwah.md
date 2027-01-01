@@ -19,7 +19,7 @@ Puwwāh est le deuxième des quatre fils de [[Yissakhar-fils-de-Yaʿaqov|Yissāk
 
 ## Deux noms qui reviennent ensemble
 
-Dans toutes les listes, Puwwāh vient juste après son frère [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Or, bien plus tard, un homme de la même tribu délivre [[Yisraʾel|Yisřāʾél]] et le dirige pendant vingt-trois ans. Il s'appelle « [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*, fils de [[Puʾah-fils-de-Dodo|Pūʾāh]]* » (*Juges* 10:1-2).
+Dans toutes les listes, Puwwāh vient juste après son frère [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Or, bien plus tard, un homme de la même tribu délivre [[Yisraʾel|YisřāʾÉl]] et le dirige pendant vingt-trois ans. Il s'appelle « [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*, fils de [[Puʾah-fils-de-Dodo|Pūʾāh]]* » (*Juges* 10:1-2).
 
 Des deux noms de frères, on a fait un père et un fils. La tribu de [[Yissakhar|Yissākhāř]] a donc continué à donner ces noms à ses enfants. Le livre des *Juges* ne dit pas si cette famille descendait de notre Puwwāh.
 

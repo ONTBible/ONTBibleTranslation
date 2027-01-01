@@ -1,4 +1,4 @@
-# ʿĂzařyāh, fils de Ḥilqiyyāhū
+# ʿĂzařYāh, fils de ḤilqiYYāhū
 
 ## Prononciation
 
@@ -10,40 +10,40 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « Yāh a aidé ». *Yāh* est une forme courte de **YHWH**.
+(*ʿĂzařYāh* / עֲזַרְיָה). Le nom veut dire « Yāh a aidé ». *Yāh* est une forme courte de **YHWH**.
 
 ## Entre une trouvaille et un désastre
 
-Son père est [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], le grand **kohén** qui trouve le livre oublié dans le temple (*2 Rois* 22:8). Son fils est [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], **kohén** au moment où les armées de [[Bavel|Bāvèl]] brûlent ce temple (*2 Rois* 25:18). Lui se tient entre les deux (*1 Chroniques* 5:39-40 (6:13-14)).
+Son père est [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]], le grand **kohén** qui trouve le livre oublié dans le temple (*2 Rois* 22:8). Son fils est [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], **kohén** au moment où les armées de [[Bavel|Bāvèl]] brûlent ce temple (*2 Rois* 25:18). Lui se tient entre les deux (*1 Chroniques* 5:39-40 (6:13-14)).
 
-==Le texte raconte le père, il raconte le fils, et il ne dit de ʿĂzařyāh que son nom.== Une trentaine d'années, à peu près, séparent les deux événements.
+==Le texte raconte le père, il raconte le fils, et il ne dit de ʿĂzařYāh que son nom.== Une trentaine d'années, à peu près, séparent les deux événements.
 
 ## Un nom à la place d'un autre
 
-Deux registres donnent les **kohănīm** de [[Yerushalayim|Yəřūshālayim]]. Ils se ressemblent presque mot pour mot. L'un commence par « *ʿĂzařyāh, fils de [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]* » (*1 Chroniques* 9:11). L'autre écrit « *Səřāyāh, fils de [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]* » (*Néhémie* 11:11). Est-ce le père dans l'un et le fils dans l'autre ? Ou un nom mal recopié ? On ne sait pas.
+Deux registres donnent les **kohănīm** de [[Yerushalayim|Yəřūshālayim]]. Ils se ressemblent presque mot pour mot. L'un commence par « *ʿĂzařYāh, fils de [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāh]]* » (*1 Chroniques* 9:11). L'autre écrit « *SəřāYāh, fils de [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāh]]* » (*Néhémie* 11:11). Est-ce le père dans l'un et le fils dans l'autre ? Ou un nom mal recopié ? On ne sait pas.
 
-Enfin, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] descend de cette famille : « *fils de [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], fils de ʿĂzařyāh, fils de [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]* » (*Esdras* 7:1).
+Enfin, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] descend de cette famille : « *fils de [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], fils de ʿĂzařYāh, fils de [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāh]]* » (*Esdras* 7:1).
 
 ## Voir aussi
 
-Sa maison : [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] son père.
+Sa maison : [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]] son père.
 
-Son fils : [[Serayah-fils-d-ʿAzaryah|Səřāyāh]].
+Son fils : [[Serayah-fils-d-ʿAzaryah|SəřāYāh]].
 
 ## Le même nom
 
 Dix autres personnes le portent.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, compagnon de Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, fils d'ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, fils d'ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, fils de Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, fils de Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, fils de Yəhōshāfāt cité en premier]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, fils de Yəhōshāfāt cité en quatrième]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, qui bâtit près de sa maison]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, qui explique la tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, qui revient avec Zəřubbāvèl]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, compagnon de DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, fils d'ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, fils d'ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, fils de Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, fils de Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, fils de Yəhōshāfāt cité en premier]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, fils de Yəhōshāfāt cité en quatrième]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, qui bâtit près de sa maison]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, qui explique la tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, qui revient avec Zəřubbāvèl]]
 
 ## D'où nous le savons
 

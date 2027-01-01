@@ -20,7 +20,7 @@ Quand quelqu'un offre une bête, leur serviteur arrive avec une fourchette à tr
 
 Un homme de **ʾĔlohīm** avertit [[ʿEli-kohen-à-Shiloh|ʿÉlī]] : ses deux fils mourront « *en un seul jour* », et ce sera le signe que le reste arrivera aussi (*1 Samuel* 2:34).
 
-[[Yisraʾel|Yisřāʾél]] est en guerre contre les [[Pelishtim|Pəlishtīm]], le peuple de la côte. Le peuple fait venir le coffre de **YHWH** au milieu du camp. Ḥofnī et [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] l'accompagnent. ==L'armée est écrasée, le coffre est pris, et les deux frères meurent== (*1 Samuel* 4:11).
+[[Yisraʾel|YisřāʾÉl]] est en guerre contre les [[Pelishtim|Pəlishtīm]], le peuple de la côte. Le peuple fait venir le coffre de **YHWH** au milieu du camp. Ḥofnī et [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] l'accompagnent. ==L'armée est écrasée, le coffre est pris, et les deux frères meurent== (*1 Samuel* 4:11).
 
 ## Voir aussi
 

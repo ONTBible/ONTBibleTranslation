@@ -12,7 +12,7 @@ La *mna*, la mine, est un poids, et aussi ==une somme d'argent : cent drachmes==
 
 ### Un mot venu des Sémites
 
-Les Grecs n'ont pas inventé ce nom, ils l'ont reçu du monde sémitique. L'hébreu a le même : (*mānèh* / מָנֶה | *mna* / μνᾶ). Le livre de [[Yeḥezqeʾl|Yəḥèzqéʾl]] en fixe le poids (*Ézéchiel* 45:12).
+Les Grecs n'ont pas inventé ce nom, ils l'ont reçu du monde sémitique. L'hébreu a le même : (*mānèh* / מָנֶה | *mna* / μνᾶ). Le livre de [[Yeḥezqeʾl|YəḥèzqÉʾl]] en fixe le poids (*Ézéchiel* 45:12).
 
 ### Dans un linge
 

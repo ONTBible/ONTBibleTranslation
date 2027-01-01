@@ -28,7 +28,7 @@ Un proverbe énumère ce qui fait trembler l'**ʾèřèts**. À la fin de la lis
 
 Et un psaume en fait une prière : « *Comme les yeux d'une* **shifḥāh** *vers la main de sa* **gəvèřèth**, *ainsi nos yeux vers* **YHWH** » (*kə-ʿéné shifḥāh ʾèl yad gəviřtāh* / כְּעֵינֵי שִׁפְחָה אֶל יַד גְּבִרְתָּהּ), Psaumes 123:2. Celle qui sert guette un geste de la main. C'est cette attention que le psaume demande.
 
-Le septième emploi est plus tendre. Une fillette enlevée en [[Yisraʾel|Yisřāʾél]] sert la femme de [[Naʿaman|Naʿămān]], un général malade. Elle dit à sa **gəvèřèth** : ah, si mon maître allait voir le **nāvīʾ** de [[Shomron|Shoməřōn]] ! (2 Rois 5:3). Le plus petit personnage de la maison ouvre le chemin de la guérison.
+Le septième emploi est plus tendre. Une fillette enlevée en [[Yisraʾel|YisřāʾÉl]] sert la femme de [[Naʿaman|Naʿămān]], un général malade. Elle dit à sa **gəvèřèth** : ah, si mon maître allait voir le **nāvīʾ** de [[Shomron|Shoməřōn]] ! (2 Rois 5:3). Le plus petit personnage de la maison ouvre le chemin de la guérison.
 
 ## Quand une ville porte ce nom
 

@@ -36,7 +36,7 @@ Le Nouveau Testament écrit (*Iakōbos* / Ἰάκωβος). Le *ʿ* de *Yaʿăqo
 
 Sa maison : [[Ḥalfay]] son père ; [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], peut-être sa mère.
 
-Peut-être ses frères : [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] et [[Mattityahu|Mattithyāhū]].
+Peut-être ses frères : [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] et [[Mattityahu|MattithYāhū]].
 
 ## Le même nom
 

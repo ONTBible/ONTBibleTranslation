@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, père d'ʾŪřiyyāhū
+# ShəmaʿYāhū, père d'ʾŪřiYYāhū
 
 ## Prononciation
 
@@ -12,26 +12,26 @@
 
 ## Le **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) veut dire « Yāhū a entendu ». *Yāhū* est une forme courte de **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) veut dire « Yāhū a entendu ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Le père d'un homme tué
 
-Shəmaʿyāhū est le père d'[[ʾUriyyahu|ʾŪřiyyāhū]], qui parlait au nom de **YHWH** contre [[Yerushalayim|Yəřūshālayim]]. Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] l'a fait mourir par l'épée.
+ShəmaʿYāhū est le père d'[[ʾUriyyahu|ʾŪřiYYāhū]], qui parlait au nom de **YHWH** contre [[Yerushalayim|Yəřūshālayim]]. Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] l'a fait mourir par l'épée.
 
 La famille venait de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], « la ville des forêts » (*Jérémie* 26:20). C'est là que le coffre de **YHWH** était resté longtemps, avant que [[Dawid|Dāwid]] le fasse monter à [[Yerushalayim|Yəřūshālayim]]. Le texte ne dit rien de plus sur le père.
 
 ## Voir aussi
 
-Son fils : [[ʾUriyyahu|ʾŪřiyyāhū]].
+Son fils : [[ʾUriyyahu|ʾŪřiYYāhū]].
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū, Léwī envoyé par Yəhōshāfāt]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū, distributeur dans les villes des kohănīm]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū, frère de Kōnanyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, père de Dəlāyāhū]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū, Léwī envoyé par Yəhōshāfāt]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū, distributeur dans les villes des kohănīm]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū, frère de KōnanYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, père de DəlāYāhū]]
 
 ## D'où nous le savons
 

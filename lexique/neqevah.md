@@ -31,9 +31,9 @@ C'est pourtant ce mot de naissance et d'étable que le premier chapitre choisit 
 
 Regarde les deux petits mots qui désignent l'humain. La phrase dit d'abord « *l'* », puis « *les* ». L'**ʾĀdām** est un, et il est deux. ==Le *tsèlèm* n'est pas donné à l'un des deux seulement== : la phrase le dit des deux ensemble, et le verset suivant leur confie la Terre à tous les deux.
 
-## Une phrase étrange de Yiřməyāhū
+## Une phrase étrange de YiřməYāhū
 
-Hors de la *Tōřāh*, le mot ne paraît qu'une fois, et personne n'est sûr de bien le comprendre. [[Yirmeyahu|Yiřməyāhū]] annonce au peuple son retour, et il ajoute : « **YHWH** *a orchestré du nouveau sur l'**ʾèřèts** : une nəqévāh entourera un **gèvèř*** » (*Jérémie* 31:22).
+Hors de la *Tōřāh*, le mot ne paraît qu'une fois, et personne n'est sûr de bien le comprendre. [[Yirmeyahu|YiřməYāhū]] annonce au peuple son retour, et il ajoute : « **YHWH** *a orchestré du nouveau sur l'**ʾèřèts** : une nəqévāh entourera un **gèvèř*** » (*Jérémie* 31:22).
 
 Le verbe est *bāřāʾ*, celui du premier chapitre. En face d'elle, le texte ne met pas *zākhāř*, le mâle, mais **gèvèř**, l'homme fort. ==C'est elle qui entoure, et lui qui est entouré.== Le texte n'en dit pas plus.
 

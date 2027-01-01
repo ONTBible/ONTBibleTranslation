@@ -37,7 +37,7 @@ Bien après la Bible hébraïque, les rabbins ont fait du mot un titre de **YHWH
 
 La Bible, elle, ne l'appelle jamais ainsi. Elle dit même le contraire en apparence : « *voici, **YHWH** sort de son* **māqōm** » (*Ésaïe* 26:21). Le titre est donc ==une lecture==, faite par des hommes qui avaient longuement écouté le mot.
 
-Mais elle s'appuie sur quelque chose de vrai. Par la bouche de [[Yirmeyahu|Yiřməyāhū]], **YHWH** demande : « *suis-je un **ʾĔlohīm** de près, et non un **ʾĔlohīm** de loin ?* » (*Jérémie* 23:23). Et il répond au verset suivant : les **shāmayim** et l'**ʾèřèts**, ==il les remplit==.
+Mais elle s'appuie sur quelque chose de vrai. Par la bouche de [[Yirmeyahu|YiřməYāhū]], **YHWH** demande : « *suis-je un **ʾĔlohīm** de près, et non un **ʾĔlohīm** de loin ?* » (*Jérémie* 23:23). Et il répond au verset suivant : les **shāmayim** et l'**ʾèřèts**, ==il les remplit==.
 
 ## Le mot grec
 

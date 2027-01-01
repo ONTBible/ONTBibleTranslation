@@ -1,4 +1,4 @@
-# ʿAzmāwèth, père de Yəzīʾél
+# ʿAzmāwèth, père de YəzīʾÉl
 
 ## Prononciation
 
@@ -14,13 +14,13 @@
 
 ## Père, ou village ?
 
-Deux archers arrivent auprès de [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]] : [[Yeziʾel|Yəzīʾél]] et [[Pelet-fils-de-ʿAzmawet|Pèlèt]], « *fils de ʿAzmāwèth* » (*1 Chroniques* 12:3).
+Deux archers arrivent auprès de [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]] : [[Yeziʾel|YəzīʾÉl]] et [[Pelet-fils-de-ʿAzmawet|Pèlèt]], « *fils de ʿAzmāwèth* » (*1 Chroniques* 12:3).
 
 ʿAzmāwèth est peut-être leur père. C'est aussi le nom d'un village proche de [[Yerushalayim|Yəřūshālayim]] : 42 hommes de là rentreront de [[Bavel|Bāvèl]] (*Esdras* 2:24). « Fils de » un village, en hébreu, veut dire « gens de ce village ». Enfin, un des hommes forts de [[Dawid|Dāwid]] s'appelle lui aussi [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth]] (*2 Samuel* 23:31).
 
 ## Voir aussi
 
-Ses enfants : [[Yeziʾel|Yəzīʾél]] et [[Pelet-fils-de-ʿAzmawet|Pèlèt]].
+Ses enfants : [[Yeziʾel|YəzīʾÉl]] et [[Pelet-fils-de-ʿAzmawet|Pèlèt]].
 
 ## Le même nom
 
@@ -28,7 +28,7 @@ Trois autres personnes le portent.
 
 - [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth de Baḥūřīm]]
 - [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth, fils de Yəhōʿaddāh]]
-- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, fils de ʿĂdīʾél]]
+- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, fils de ʿĂdīʾÉl]]
 
 ## D'où nous le savons
 

@@ -1,4 +1,4 @@
-# Pədāyāh, Léwī gardien des réserves
+# PədāYāh, Léwī gardien des réserves
 
 ## Prononciation
 
@@ -9,23 +9,23 @@
 
 ## Le **Shém**
 
-(*Pədāyāh* / פְּדָיָה) veut dire « **YHWH** a racheté », comme on paie pour rendre quelqu'un libre.
+(*PədāYāh* / פְּדָיָה) veut dire « **YHWH** a racheté », comme on paie pour rendre quelqu'un libre.
 
 ## Un Léwī pour les Ləwiyyim
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] découvre que les [[Lewi|Ləwiyyim]] n'ont pas reçu leur part, et qu'ils sont partis vivre de leurs champs. « *Pourquoi la maison de Dieu est-elle abandonnée ?* » demande-t-il aux responsables (*Néhémie* 13:11).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] découvre que les [[Lewi|Ləwiyyim]] n'ont pas reçu leur part, et qu'ils sont partis vivre de leurs champs. « *Pourquoi la maison de Dieu est-elle abandonnée ?* » demande-t-il aux responsables (*Néhémie* 13:11).
 
-Il confie donc les réserves à trois hommes. [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh]] est un **kohén**, [[Tsadoq-le-scribe|Tsādōq]] est un scribe, et Pədāyāh est un [[Lewi|Léwī]] (*Néhémie* 13:13). Cette fois, ceux qui avaient été oubliés ont l'un des leurs devant les sacs de grain.
+Il confie donc les réserves à trois hommes. [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh]] est un **kohén**, [[Tsadoq-le-scribe|Tsādōq]] est un scribe, et PədāYāh est un [[Lewi|Léwī]] (*Néhémie* 13:13). Cette fois, ceux qui avaient été oubliés ont l'un des leurs devant les sacs de grain.
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh, debout à gauche de ʿÈzřāʾ]]
-- [[Pedayah-fils-de-Parʿosh|Pədāyāh, fils de Pařʿosh]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh, fils de Qōlāyāh]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh, père de Zəvūdāh]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh, père de Zəřubbāvèl]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh, debout à gauche de ʿÈzřāʾ]]
+- [[Pedayah-fils-de-Parʿosh|PədāYāh, fils de Pařʿosh]]
+- [[Pedayah-fils-de-Qolayah|PədāYāh, fils de QōlāYāh]]
+- [[Pedayah-pere-de-Zevudah|PədāYāh, père de Zəvūdāh]]
+- [[Pedayah-pere-de-Zerubbavel|PədāYāh, père de Zəřubbāvèl]]
 
 ## D'où nous le savons
 

@@ -14,7 +14,7 @@
 
 ## Le premier de la nouvelle génération
 
-Vingt-deux chefs de **kohănīm** étaient rentrés de [[Bavel|Bāvèl]]. Le temps passe, et [[Yoyaqim|Yōyāqīm]] devient grand **kohén**. Le livre reprend alors la liste des familles, dans le même ordre ou presque, avec le nom de celui qui les dirige maintenant. [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] était en tête la première fois. C'est donc Məřāyāh, le chef de sa famille, qui ouvre la seconde liste (*Néhémie* 12:12).
+Vingt-deux chefs de **kohănīm** étaient rentrés de [[Bavel|Bāvèl]]. Le temps passe, et [[Yoyaqim|Yōyāqīm]] devient grand **kohén**. Le livre reprend alors la liste des familles, dans le même ordre ou presque, avec le nom de celui qui les dirige maintenant. [[Serayah-revenu-avec-Zerubbavel|SəřāYāh]] était en tête la première fois. C'est donc Məřāyāh, le chef de sa famille, qui ouvre la seconde liste (*Néhémie* 12:12).
 
 ## D'où nous le savons
 

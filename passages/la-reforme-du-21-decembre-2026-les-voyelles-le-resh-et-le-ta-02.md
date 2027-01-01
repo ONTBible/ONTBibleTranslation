@@ -1,6 +1,6 @@
 # La réforme du 21 décembre 2026 — les voyelles, le resh et le tav
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 21 décembre 2026 — les voyelles, le resh et le tav », partie 2. Empreinte de la section : `20de872fb2227e78`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 21 décembre 2026 — les voyelles, le resh et le tav », partie 2. Empreinte de la section : `6d26c826fd6e5b72`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Elle se produit depuis les points, elle ne se recopie pas.**
 `scripts/translitterer.py` lit chaque mot hébreu avec ses points, et le témoin

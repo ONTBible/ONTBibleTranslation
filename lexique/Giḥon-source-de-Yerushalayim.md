@@ -14,9 +14,9 @@
 
 ## Le jour où Shəlomoh devient **mèlèkh**
 
-[[Dawid|Dāwid]] est très vieux. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] donne un banquet près de [[ʿEn-Rogel|ʿÉn-Řogél]], une autre source, et se voit déjà sur le trône. [[Dawid|Dāwid]] appelle ses proches : « *Faites monter* [[Shelomoh|Shəlomoh]] *mon fils sur ma mule, et faites-le descendre à Giḥōn* » (*1 Rois* 1:33).
+[[Dawid|Dāwid]] est très vieux. Son fils [[ʾAdoniyyah|ʾĂdoniYYāhū]] donne un banquet près de [[ʿEn-Rogel|ʿÉn-Řogél]], une autre source, et se voit déjà sur le trône. [[Dawid|Dāwid]] appelle ses proches : « *Faites monter* [[Shelomoh|Shəlomoh]] *mon fils sur ma mule, et faites-le descendre à Giḥōn* » (*1 Rois* 1:33).
 
-[[Tsadoq-le-kohen-de-Dawid|Tsādōq]] le **kohén**, [[Natan-le-naviʾ|Nāthān]] le **nāvīʾ** et [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] descendent avec lui. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] prend la corne d'huile et la verse sur [[Shelomoh|Shəlomoh]]. On sonne du shofar. Le peuple crie, joue de la flûte, remonte vers la ville, « *et la terre se fendait à leur bruit* » (*1 Rois* 1:40).
+[[Tsadoq-le-kohen-de-Dawid|Tsādōq]] le **kohén**, [[Natan-le-naviʾ|Nāthān]] le **nāvīʾ** et [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] descendent avec lui. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] prend la corne d'huile et la verse sur [[Shelomoh|Shəlomoh]]. On sonne du shofar. Le peuple crie, joue de la flûte, remonte vers la ville, « *et la terre se fendait à leur bruit* » (*1 Rois* 1:40).
 
 Au banquet, on finit de manger. [[Yoʾav|Yōʾāv]] entend le shofar : « *Pourquoi ce bruit de la ville en tumulte ?* » (*1 Rois* 1:41). Il est trop tard.
 
@@ -24,7 +24,7 @@ Au banquet, on finit de manger. [[Yoʾav|Yōʾāv]] entend le shofar : « *Pour
 
 La source est dans le ravin du [[Qidron|Qidřōn]], à l'orient de la vieille ville, en bas de la pente. ==C'est la seule vraie source de [[Yerushalayim|Yəřūshālayim]].== En cas de siège, l'ennemi pouvait y boire.
 
-[[Ḥizqiyyahu|Yəḥizqiyyāhū]] bouche la sortie du haut et conduit l'eau sous la ville de [[Dawid|Dāwid]], vers l'occident (*2 Chroniques* 32:30). On suit encore aujourd'hui un tunnel de cinq cent trente-trois mètres, taillé dans le roc, de la source au bassin du [[Shiloaḥ|Shiloaḥ]]. On l'attribue d'ordinaire à ce **mèlèkh**. Certains le croient plus ancien.
+[[Ḥizqiyyahu|YəḥizqiYYāhū]] bouche la sortie du haut et conduit l'eau sous la ville de [[Dawid|Dāwid]], vers l'occident (*2 Chroniques* 32:30). On suit encore aujourd'hui un tunnel de cinq cent trente-trois mètres, taillé dans le roc, de la source au bassin du [[Shiloaḥ|Shiloaḥ]]. On l'attribue d'ordinaire à ce **mèlèkh**. Certains le croient plus ancien.
 
 Son fils [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] bâtit ensuite un mur extérieur, à l'occident de Giḥōn, dans le ravin (*2 Chroniques* 33:14).
 

@@ -21,7 +21,7 @@ Avoir du (*nous* / νοῦς), pour un Grec, c'est avoir du bon sens. L'avoir «
 
 ### Sous le grec, une **řūaḥ**
 
-« *Qui a connu le* nous *de* **YHWH** *?* » demande-t-il en citant [[Yeshaʿyahu|Yəshaʿyāhū]] (*1 Corinthiens* 2:16). L'hébreu d'*Ésaïe* 40:13 demande : qui a mesuré la **Řūaḥ** de **YHWH** ? C'est la Septante, la traduction grecque de la Bible hébraïque, qui a mis là *nous*.
+« *Qui a connu le* nous *de* **YHWH** *?* » demande-t-il en citant [[Yeshaʿyahu|YəshaʿYāhū]] (*1 Corinthiens* 2:16). L'hébreu d'*Ésaïe* 40:13 demande : qui a mesuré la **Řūaḥ** de **YHWH** ? C'est la Septante, la traduction grecque de la Bible hébraïque, qui a mis là *nous*.
 
 Elle emploie d'ailleurs peu ce mot. Sur huit emplois comparés, quatre rendent le **lév**, l'endroit où l'hébreu place la décision. C'est trop peu pour en faire une règle.
 

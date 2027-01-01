@@ -14,11 +14,11 @@ Un corps malade, une blessure, mais aussi un dégât : les Grecs emploient (*iao
 
 ### L'autel réparé
 
-La Septante, la traduction grecque de la Bible hébraïque, est nette : sur 20 emplois comparés, 18 ont (*řāfāʾ* / רָפָא | *iaomai* / ἰάομαι), guérir. L'hébreu l'étend lui aussi aux choses. [[ʾEliyyahu|ʾÉliyyāhū]] « guérit » l'autel de **YHWH** qui était démoli (*1 Rois* 18:30) : ==le même verbe vaut pour un malade et pour des pierres==.
+La Septante, la traduction grecque de la Bible hébraïque, est nette : sur 20 emplois comparés, 18 ont (*řāfāʾ* / רָפָא | *iaomai* / ἰάομαι), guérir. L'hébreu l'étend lui aussi aux choses. [[ʾEliyyahu|ʾÉliYYāhū]] « guérit » l'autel de **YHWH** qui était démoli (*1 Rois* 18:30) : ==le même verbe vaut pour un malade et pour des pierres==.
 
 ### Un peuple, une blessure
 
-On peut aussi guérir un peuple entier. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] : le **lév** du peuple s'est épaissi. Il a fermé les yeux, de peur de voir, de comprendre, de se retourner, « *et je les* iasomai » (*Matthieu* 13:15).
+On peut aussi guérir un peuple entier. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite [[Yeshaʿyahu|YəshaʿYāhū]] : le **lév** du peuple s'est épaissi. Il a fermé les yeux, de peur de voir, de comprendre, de se retourner, « *et je les* iasomai » (*Matthieu* 13:15).
 
 Une lettre reprend un autre verset du même livre, où l'hébreu a aussi *řāfāʾ* (*Ésaïe* 53:5) : « *par sa meurtrissure vous* iathēte », vous avez été guéris (*1 Pierre* 2:24).
 

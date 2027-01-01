@@ -1,4 +1,4 @@
-# Hōdawyāh, fils de ʾÈlyōʿénay
+# HōdawYāh, fils de ʾÈlYōʿénay
 
 ## Prononciation
 
@@ -9,25 +9,25 @@
 
 ## Le **Shém**
 
-(*Hōdawyāh* / הוֹדַוְיָה). Le nom veut peut-être dire « splendeur de Yāh », de *hōd*, l'éclat d'un roi. *Yāh* est une forme courte de **YHWH**.
+(*HōdawYāh* / הוֹדַוְיָה). Le nom veut peut-être dire « splendeur de Yāh », de *hōd*, l'éclat d'un roi. *Yāh* est une forme courte de **YHWH**.
 
 ## Des lettres en désordre
 
-Hōdawyāh est le premier des sept fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], à la fin de la liste de la maison de [[Dawid|Dāwid]] (*1 Chroniques* 3:24). Dans ce verset, les lettres de son nom ne sont pas dans l'ordre attendu : on lit הדיוהו. La tradition de lecture remet les lettres en place et dit *Hōdawyāhū*. Le copiste a gardé ce qu'il voyait. De l'homme lui-même, on n'a que le nom et la place d'aîné, ou de premier nommé.
+HōdawYāh est le premier des sept fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], à la fin de la liste de la maison de [[Dawid|Dāwid]] (*1 Chroniques* 3:24). Dans ce verset, les lettres de son nom ne sont pas dans l'ordre attendu : on lit הדיוהו. La tradition de lecture remet les lettres en place et dit *HōdawYāhū*. Le copiste a gardé ce qu'il voyait. De l'homme lui-même, on n'a que le nom et la place d'aîné, ou de premier nommé.
 
 ## Voir aussi
 
-Sa maison : [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] son père.
+Sa maison : [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] son père.
 
-Ses frères : [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] et [[ʿAnani|ʿĂnānī]].
+Ses frères : [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] et [[ʿAnani|ʿĂnānī]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh de la tribu de Mənashshèh]]
-- [[Hodawyah-le-Lewi|Hōdawyāh, le Léwī]]
-- [[Hodawyah-pere-de-Meshullam|Hōdawyāh, père de Məshullām]]
+- [[Hodawyah-de-la-tribu-de-Menashsheh|HōdawYāh de la tribu de Mənashshèh]]
+- [[Hodawyah-le-Lewi|HōdawYāh, le Léwī]]
+- [[Hodawyah-pere-de-Meshullam|HōdawYāh, père de Məshullām]]
 
 ## D'où nous le savons
 

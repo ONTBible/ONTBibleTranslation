@@ -16,7 +16,7 @@ Dans une cité grecque, l'*agora* est la place où tout se passe à découvert. 
 
 ### Les places des villages
 
-Chez *Mařqūs* et *Mattithyāhū*, l'*agora* devient une scène de village. Des enfants y sont assis et crient aux autres qu'ils ont joué de la flûte et que personne n'a dansé, *Matthieu* 11:16-17. Des ouvriers y attendent, désœuvrés, qu'on les embauche, *Matthieu* 20:3. Les scribes aiment qu'on les y salue, *Marc* 12:38. Et ceux qui en reviennent ne mangent pas sans s'être lavés, *Marc* 7:4 : l'*agora* est le lieu où tout le monde se mêle.
+Chez *Mařqūs* et *MattithYāhū*, l'*agora* devient une scène de village. Des enfants y sont assis et crient aux autres qu'ils ont joué de la flûte et que personne n'a dansé, *Matthieu* 11:16-17. Des ouvriers y attendent, désœuvrés, qu'on les embauche, *Matthieu* 20:3. Les scribes aiment qu'on les y salue, *Marc* 12:38. Et ceux qui en reviennent ne mangent pas sans s'être lavés, *Marc* 7:4 : l'*agora* est le lieu où tout le monde se mêle.
 
 ### Ce que l'hébreu avait à la place
 

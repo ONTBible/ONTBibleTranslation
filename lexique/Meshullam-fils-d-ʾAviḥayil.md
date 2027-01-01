@@ -18,13 +18,13 @@
 
 La plupart des Məshullām vivent bien plus tard, après le retour de [[Bavel|Bāvèl]] : ils réparent les murs, signent des engagements, servent au temple. Celui-ci est plus ancien. Il est de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], à l'orient du [[Yarden|Yařdén]].
 
-Il est le deuxième des sept fils d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], après [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]] (*1 Chroniques* 5:13). Le texte ne dit rien de plus sur lui.
+Il est le deuxième des sept fils d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], après [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]] (*1 Chroniques* 5:13). Le texte ne dit rien de plus sur lui.
 
 ## Voir aussi
 
 Sa maison : [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] son père.
 
-Ses frères : [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] et [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
+Ses frères : [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] et [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
 
 ## Le même nom
 
@@ -33,15 +33,15 @@ Ses frères : [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Shevaʿ-fils-d-�
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām de la famille d'ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām de la famille de Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām de la famille de Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, debout à gauche de ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, envoyé vers ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, fils d'ʾÈlpaʿal]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, fils de Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, fils de Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, fils de Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grand-père de Shāfān]]

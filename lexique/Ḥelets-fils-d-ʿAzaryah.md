@@ -1,4 +1,4 @@
-# Ḥèlèts, fils d'ʿĂzařyāh
+# Ḥèlèts, fils d'ʿĂzařYāh
 
 ## Prononciation
 
@@ -13,13 +13,13 @@
 
 ## Père et fils dans le même verset
 
-« [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] *fit naître Ḥèlèts, et Ḥèlèts fit naître [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]* » (*1 Chroniques* 2:39). C'est le seul verset où il paraît. Il y est à la fois le fils d'[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] et le père d'[[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
+« [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]] *fit naître Ḥèlèts, et Ḥèlèts fit naître [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]* » (*1 Chroniques* 2:39). C'est le seul verset où il paraît. Il y est à la fois le fils d'[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]] et le père d'[[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
 
 [[Ḥelets-le-Peloni|L'autre Ḥèlèts]] de la Bible est un combattant de [[Dawid|Dāwid]]. « Vigueur » convenait bien à un soldat. De celui-ci, on ignore le métier.
 
 ## Voir aussi
 
-Sa maison : [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] son père.
+Sa maison : [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]] son père.
 
 Son fils : [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
 

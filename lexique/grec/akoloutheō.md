@@ -25,7 +25,7 @@ Sur 89 emplois, 78 sont dans les quatre récits de la vie de [[Yeshuaʿ-de-Natsr
 
 La Septante emploie peu ce verbe : six emplois comparés seulement, dont cinq rendent (*hālakh* / הָלַךְ | *akoloutheō* / ἀκολουθέω), « marcher ». L'hébreu n'a pas besoin d'un verbe à part. Il dit « marcher derrière ».
 
-L'un de ces cinq emplois ressemble fort à la scène des filets. [[ʾElishaʿ|ʾĔlīshāʿ]] laboure. [[ʾEliyyahu|ʾÉliyyāhū]] jette sur lui son manteau. Il abandonne ses bœufs, demande à embrasser son père et sa mère, « *et je marcherai derrière toi* » (*1 Rois* 19:20).
+L'un de ces cinq emplois ressemble fort à la scène des filets. [[ʾElishaʿ|ʾĔlīshāʿ]] laboure. [[ʾEliyyahu|ʾÉliYYāhū]] jette sur lui son manteau. Il abandonne ses bœufs, demande à embrasser son père et sa mère, « *et je marcherai derrière toi* » (*1 Rois* 19:20).
 
 ### Ce qui suit sans jambes
 

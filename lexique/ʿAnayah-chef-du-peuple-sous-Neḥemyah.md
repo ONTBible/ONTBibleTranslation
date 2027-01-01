@@ -1,4 +1,4 @@
-# ʿĂnāyāh, chef du peuple sous Nəḥèmyāh
+# ʿĂnāYāh, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -9,19 +9,19 @@
 
 ## Le **Shém**
 
-(*ʿĂnāyāh* / עֲנָיָה) veut dire « Yāh a répondu », de *ʿānāh*, répondre. Yāh est une forme courte de **YHWH**.
+(*ʿĂnāYāh* / עֲנָיָה) veut dire « Yāh a répondu », de *ʿānāh*, répondre. Yāh est une forme courte de **YHWH**.
 
 ## Peut-être l'homme de l'estrade
 
-ʿĂnāyāh est le vingt-neuvième des chefs du peuple, après [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Néhémie* 10:23 (10:22)).
+ʿĂnāYāh est le vingt-neuvième des chefs du peuple, après [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Néhémie* 10:23 (10:22)).
 
-Ce nom ne paraît que deux fois dans la Bible, et à quelques semaines d'écart. Le premier jour du septième mois, [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|un ʿĂnāyāh]] se tient à la droite d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], qui lit la *tōřāh* devant tout le peuple (*Néhémie* 8:4). Puis vient l'engagement écrit à suivre cette *tōřāh*. Il est tentant d'y voir le même homme. Le texte ne le dit pas.
+Ce nom ne paraît que deux fois dans la Bible, et à quelques semaines d'écart. Le premier jour du septième mois, [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|un ʿĂnāYāh]] se tient à la droite d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], qui lit la *tōřāh* devant tout le peuple (*Néhémie* 8:4). Puis vient l'engagement écrit à suivre cette *tōřāh*. Il est tentant d'y voir le même homme. Le texte ne le dit pas.
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāyāh, debout à droite de ʿÈzřāʾ]]
+- [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāYāh, debout à droite de ʿÈzřāʾ]]
 
 ## D'où nous le savons
 

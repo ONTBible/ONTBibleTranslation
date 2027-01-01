@@ -26,7 +26,7 @@ Le mot *ʿèřès* dit la couche où l'on dort. Certains y voient ==un tombeau==
 
 ## La bataille, et le souvenir
 
-ʿŌg sort avec tout son peuple au-devant de [[Yisraʾel|Yisřāʾél]], à [[ʾÈdřèʿī]]. Et **YHWH** dit à [[Mosheh|Moshèh]] : « *ne le crains pas, car je l'ai livré dans ta main* » (*Nombres* 21:34). On le frappe, lui, ses fils et tout son peuple, ==sans lui laisser un survivant==. Les soixante villes de sa **mamlākhāh**, aux hauts remparts, sont prises (*Deutéronome* 3:3-5).
+ʿŌg sort avec tout son peuple au-devant de [[Yisraʾel|YisřāʾÉl]], à [[ʾÈdřèʿī]]. Et **YHWH** dit à [[Mosheh|Moshèh]] : « *ne le crains pas, car je l'ai livré dans ta main* » (*Nombres* 21:34). On le frappe, lui, ses fils et tout son peuple, ==sans lui laisser un survivant==. Les soixante villes de sa **mamlākhāh**, aux hauts remparts, sont prises (*Deutéronome* 3:3-5).
 
 Puis le nom devient ==un refrain==. [[Siḥon|Sīḥōn]] et ʿŌg, presque toujours ensemble, sont comptés tous deux parmi les [[ʾĔmořī]] : [[Řāḥāv]] les cite à [[Yeriḥo|Yəřīḥō]] pour dire ce que le pays a entendu (*Josué* 2:10), les [[Givʿon|Givʿonites]] pour expliquer leur peur (*Josué* 9:10). Et la louange les garde : « *et ʿŌg,* **mèlèkh** *du [[Bashan|Bāshān]] — car* **lə-ʿolām** *est son* **ḥèsèd** » (*Psaumes* 136:20).
 

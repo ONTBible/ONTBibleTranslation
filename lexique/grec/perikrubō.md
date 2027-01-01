@@ -11,7 +11,7 @@
 
 Cacher, *kruptō* ; cacher tout autour, entièrement : (*perikrubō* / περικρύβω). C'est une forme tardive du verbe *perikruptō*.
 
-[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], la femme de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], vient de concevoir, « *et elle se* periekruben *elle-même cinq mois* » (*Luc* 1:24). Le récit ne dit pas pourquoi elle se retire. Il donne seulement ses mots : le Seigneur a posé les yeux sur elle « *pour enlever ma honte parmi les hommes* » (*Luc* 1:25).
+[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], la femme de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], vient de concevoir, « *et elle se* periekruben *elle-même cinq mois* » (*Luc* 1:24). Le récit ne dit pas pourquoi elle se retire. Il donne seulement ses mots : le Seigneur a posé les yeux sur elle « *pour enlever ma honte parmi les hommes* » (*Luc* 1:25).
 
 ## D'où nous le savons
 

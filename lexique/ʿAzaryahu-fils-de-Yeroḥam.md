@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, fils de Yəřoḥām
+# ʿĂzařYāhū, fils de Yəřoḥām
 
 ## Prononciation
 
@@ -11,13 +11,13 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
 
 ## Un secret à cinq
 
-Une femme, [[ʿAtalyah|ʿĂthalyāhū]], règne en [[Yehudah|Yəhūdāh]] après avoir fait tuer les héritiers. Un seul enfant a échappé, et le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] le cache. Pour le mettre à sa place, il lui faut des soldats sûrs.
+Une femme, [[ʿAtalyah|ʿĂthalYāhū]], règne en [[Yehudah|Yəhūdāh]] après avoir fait tuer les héritiers. Un seul enfant a échappé, et le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] le cache. Pour le mettre à sa place, il lui faut des soldats sûrs.
 
-Il choisit cinq chefs de cent hommes et conclut avec eux une **bəřīth**, un engagement. ʿĂzařyāhū, fils de [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], est le premier nommé (*2 Chroniques* 23:1). Ensuite, ils parcourent [[Yehudah|Yəhūdāh]] pour rassembler les [[Lewi|Ləwiyyim]] et les chefs de famille à [[Yerushalayim|Yəřūshālayim]] (*2 Chroniques* 23:2).
+Il choisit cinq chefs de cent hommes et conclut avec eux une **bəřīth**, un engagement. ʿĂzařYāhū, fils de [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], est le premier nommé (*2 Chroniques* 23:1). Ensuite, ils parcourent [[Yehudah|Yəhūdāh]] pour rassembler les [[Lewi|Ləwiyyim]] et les chefs de famille à [[Yerushalayim|Yəřūshālayim]] (*2 Chroniques* 23:2).
 
 ## Voir aussi
 
@@ -27,14 +27,14 @@ Sa maison : [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]] son père.
 
 Huit autres personnes le portent.
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, fils de Nāthān]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, fils de Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū, fils de Yəhōḥānān]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, fils de ʿŌdéd]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, fils de ʿŌvéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, kohén en chef sous ʿUzziyyāhū]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū, kohén en chef sous Ḥizqiyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, père de Yōʾél]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū, fils de Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, fils de YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū, fils de Yəhōḥānān]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, fils de ʿŌdéd]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū, fils de ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū, kohén en chef sous ʿUzziYYāhū]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū, kohén en chef sous ḤizqiYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, père de YōʾÉl]]
 
 ## D'où nous le savons
 

@@ -20,7 +20,7 @@ Des passants hochent la tête devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crucifi�
 
 ### Le **Shém** méprisé
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite l'Écriture : « *le* **Shém** d'**ʾĔlohīm** blasfēmeitai *à cause de vous parmi les* **gōyim** » (*Romains* 2:24). Chez [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** dit que son **Shém** est *minnoʾāts* (מִנֹּאָץ), traité avec mépris, tout le jour (*Ésaïe* 52:5). Là, le peuple a été emmené pour rien. Les mots « parmi les **gōyim** » viennent de la Septante, la traduction grecque de la Bible hébraïque ; l'hébreu ne les a pas. Dans la lettre, le reproche va à celui qui se vante de la *Tōřāh* et la transgresse.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite l'Écriture : « *le* **Shém** d'**ʾĔlohīm** blasfēmeitai *à cause de vous parmi les* **gōyim** » (*Romains* 2:24). Chez [[Yeshaʿyahu|YəshaʿYāhū]], **YHWH** dit que son **Shém** est *minnoʾāts* (מִנֹּאָץ), traité avec mépris, tout le jour (*Ésaïe* 52:5). Là, le peuple a été emmené pour rien. Les mots « parmi les **gōyim** » viennent de la Septante, la traduction grecque de la Bible hébraïque ; l'hébreu ne les a pas. Dans la lettre, le reproche va à celui qui se vante de la *Tōřāh* et la transgresse.
 
 ## D'où nous le savons
 

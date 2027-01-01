@@ -17,7 +17,7 @@
 
 La liste des hommes mariés à des étrangères nomme dix-sept **kohănīm**. ʾÈlʿāsāh est le dix-septième. Il appartient à la famille de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]], et il vient après [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Esdras* 10:22). Après lui, le texte passe aux [[Lewi|Ləwiyyim]].
 
-Au temps de [[Yirmeyahu|Yiřməyāhū]], un autre [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] avait porté une lettre de [[Yerushalayim|Yəřūshālayim]] aux exilés de [[Bavel|Bāvèl]] (*Jérémie* 29:3).
+Au temps de [[Yirmeyahu|YiřməYāhū]], un autre [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] avait porté une lettre de [[Yerushalayim|Yəřūshālayim]] aux exilés de [[Bavel|Bāvèl]] (*Jérémie* 29:3).
 
 ## Le même nom
 

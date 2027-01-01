@@ -1,4 +1,4 @@
-# Zəvadyāh, fils d'ʾÈlpaʿal
+# ZəvadYāh, fils d'ʾÈlpaʿal
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה). Le nom veut dire « Yāh a fait un cadeau ». *Yāh* est une forme courte de **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה). Le nom veut dire « Yāh a fait un cadeau ». *Yāh* est une forme courte de **YHWH**.
 
 ## En tête de sept frères
 
-Après les fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], la liste passe à ceux d'[[ʾElpaʿal|ʾÈlpaʿal]]. Zəvadyāh est nommé le premier, et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] le dernier (*1 Chroniques* 8:17-18). Deux versets plus haut, [[Zevadyah-fils-de-Beriʿah|un fils de Bəřiʿāh]] s'appelait déjà ainsi (*1 Chroniques* 8:15).
+Après les fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], la liste passe à ceux d'[[ʾElpaʿal|ʾÈlpaʿal]]. ZəvadYāh est nommé le premier, et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] le dernier (*1 Chroniques* 8:17-18). Deux versets plus haut, [[Zevadyah-fils-de-Beriʿah|un fils de Bəřiʿāh]] s'appelait déjà ainsi (*1 Chroniques* 8:15).
 
 Un troisième homme de ce nom rejoint [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]], quand celui-ci fuit le roi [[Shaʾul-fils-de-Qish|Shāʾūl]]. C'est [[Zevadyah-fils-de-Yeroḥam|le fils de Yəřoḥām]] (*1 Chroniques* 12:8 (12:7)).
 
@@ -28,11 +28,11 @@ Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[
 
 Cinq autres personnes le portent.
 
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, fils de Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, fils de Mīkhāʾél]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, fils de Yəřoḥām]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, fils de ʿĂsāhʾél]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén de la famille d'ʾImméř]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, fils de Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, fils de MīkhāʾÉl]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, fils de Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, fils de ʿĂsāhʾÉl]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén de la famille d'ʾImméř]]
 
 ## D'où nous le savons
 

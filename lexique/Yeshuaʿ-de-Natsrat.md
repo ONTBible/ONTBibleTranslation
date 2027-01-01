@@ -15,7 +15,7 @@ Il s'agit ici de Yéshūaʿ de [[Natsrat|Nātsəřath]], ==*ha-Māshīaḥ*, l'O
 
 (*Yéshūaʿ* / יֵשׁוּעַ) est ==le même **shém**== que celui de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], le successeur de [[Moshèh]], dans la forme que lui donne l'hébreu du Second Temple. Le texte hébreu le montre lui-même, et de deux façons.
 
-Le **kohén gādōl** qui rentre d'exil avec [[Zerubbavel|Zəřubbāvèl]] s'appelle *Yəhōshuaʿ* chez les **nəvīʾīm** [[Ḥaggai|Ḥaggay]] et [[Zekharyah-le-naviʾ|Zəkhařyāh]], et *Yéshūaʿ* dans le récit d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] et de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] : c'est [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ fils de Yəhōtsādāq]]. ==Un seul homme, deux âges de la langue.==
+Le **kohén gādōl** qui rentre d'exil avec [[Zerubbavel|Zəřubbāvèl]] s'appelle *Yəhōshuaʿ* chez les **nəvīʾīm** [[Ḥaggai|Ḥaggay]] et [[Zekharyah-le-naviʾ|ZəkhařYāh]], et *Yéshūaʿ* dans le récit d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] et de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] : c'est [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ fils de Yəhōtsādāq]]. ==Un seul homme, deux âges de la langue.==
 
 Et *Néhémie* 8:17, pour dire depuis quand la fête des huttes n'avait pas été célébrée ainsi, remonte « *aux jours de Yéshūaʿ bin [[Nun|Nūn]]* » : le fils de [[Nūn]] lui-même, appelé de la forme brève.
 
@@ -33,7 +33,7 @@ D'où la manière de le désigner. On ne dit pas seulement « Yéshūaʿ » : 
 
 ## Un nom donné, et sa raison
 
-Les *Bəsōřōth* ne laissent pas ce nom au choix de la famille. Chez *Luc*, il est annoncé avant que l'enfant soit conçu (*Luc* 1:31), et posé le huitième jour, à la **mīlāh**, tel que [[Gavřīʾél]] l'avait donné (*Luc* 2:21). Chez *Matthieu*, la raison est dite (*Matthieu* 1:21). « *Tu appelleras son* **shém** *Yéshūaʿ, car c'est lui qui délivrera son peuple de ses manquements* ». En hébreu, le verbe serait *yāshaʿ*, celui dont le nom est fait. Et le mot grec pour ces manquements, *hamartia*, est celui qui rend d'ordinaire **ḥattāʾth** dans la Septante.
+Les *Bəsōřōth* ne laissent pas ce nom au choix de la famille. Chez *Luc*, il est annoncé avant que l'enfant soit conçu (*Luc* 1:31), et posé le huitième jour, à la **mīlāh**, tel que [[GavřīʾÉl]] l'avait donné (*Luc* 2:21). Chez *Matthieu*, la raison est dite (*Matthieu* 1:21). « *Tu appelleras son* **shém** *Yéshūaʿ, car c'est lui qui délivrera son peuple de ses manquements* ». En hébreu, le verbe serait *yāshaʿ*, celui dont le nom est fait. Et le mot grec pour ces manquements, *hamartia*, est celui qui rend d'ordinaire **ḥattāʾth** dans la Septante.
 
 Le grec garde le sens et perd le son : *Iēsous* et *sōsei*, « il délivrera », ne se ressemblent pas. En hébreu, *Yéshūaʿ* et *yōshīaʿ* ==se répondent==. La phrase n'explique le nom que pour qui sait l'hébreu.
 

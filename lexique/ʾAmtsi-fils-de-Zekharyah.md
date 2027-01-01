@@ -1,4 +1,4 @@
-# ʾAmtsī, fils de Zəkhařyāh
+# ʾAmtsī, fils de ZəkhařYāh
 
 ## Prononciation
 
@@ -14,13 +14,13 @@
 
 ## Dans la famille d'un kohén
 
-[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] est un des **kohănīm**, ceux qui servent au sanctuaire. Il habite [[Yerushalayim|Yəřūshālayim]], avec 242 hommes de sa famille (*Néhémie* 11:13). Le livre de *Néhémie* donne six de ses ancêtres, et ʾAmtsī est le troisième (*Néhémie* 11:12). Le livre des *Chroniques* présente le même [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] en sautant plusieurs noms : il passe de [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] à [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chroniques* 9:12). ʾAmtsī est l'un des oubliés.
+[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] est un des **kohănīm**, ceux qui servent au sanctuaire. Il habite [[Yerushalayim|Yəřūshālayim]], avec 242 hommes de sa famille (*Néhémie* 11:13). Le livre de *Néhémie* donne six de ses ancêtres, et ʾAmtsī est le troisième (*Néhémie* 11:12). Le livre des *Chroniques* présente le même [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] en sautant plusieurs noms : il passe de [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] à [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chroniques* 9:12). ʾAmtsī est l'un des oubliés.
 
 ## Voir aussi
 
-Sa maison : [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh]] son père.
+Sa maison : [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh]] son père.
 
-Son fils : [[Pelalyah|Pəlalyāh]].
+Son fils : [[Pelalyah|PəlalYāh]].
 
 ## Le même nom
 

@@ -18,7 +18,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie beaucoup :
 
 ### Dans l'Apocalypse
 
-Neuf des dix emplois sont dans l'*Apocalypse*. Quatre vivants disent sans repos : « **Qādōsh**, **qādōsh**, **qādōsh**, **YHWH** **ʾĔlohīm**, *le* pantokratōr » (*Apocalypse* 4:8). C'est le cri entendu par [[Yeshaʿyahu|Yəshaʿyāhū]], où l'hébreu dit « **YHWH** *tsəvāʾōth* » (*Ésaïe* 6:3).
+Neuf des dix emplois sont dans l'*Apocalypse*. Quatre vivants disent sans repos : « **Qādōsh**, **qādōsh**, **qādōsh**, **YHWH** **ʾĔlohīm**, *le* pantokratōr » (*Apocalypse* 4:8). C'est le cri entendu par [[Yeshaʿyahu|YəshaʿYāhū]], où l'hébreu dit « **YHWH** *tsəvāʾōth* » (*Ésaïe* 6:3).
 
 À la fin du livre, la ville n'a pas de Temple, « *car le Seigneur* **ʾĔlohīm**, *le* pantokratōr, *est son Temple, et l'agneau* » (*Apocalypse* 21:22).
 

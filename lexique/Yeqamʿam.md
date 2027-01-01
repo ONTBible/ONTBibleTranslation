@@ -15,13 +15,13 @@
 
 ## Quatrième sur quatre
 
-Yəqamʿām ferme deux fois la même liste, celle des fils de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chroniques* 23:19 et 24:23). [[Yeriyyahu|Yəřiyyāhū]] l'ouvre. Ce sont des [[Lewi|Ləwiyyim]] que [[Dawid|Dāwid]] inscrit, à la fin de sa vie, pour le service de la maison de **YHWH**. Être le quatrième compte peu : au tirage au sort, « *le chef est à égalité avec son plus jeune frère* » (*1 Chroniques* 24:31). Personne d'autre ne porte son nom dans la Bible.
+Yəqamʿām ferme deux fois la même liste, celle des fils de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chroniques* 23:19 et 24:23). [[Yeriyyahu|YəřiYYāhū]] l'ouvre. Ce sont des [[Lewi|Ləwiyyim]] que [[Dawid|Dāwid]] inscrit, à la fin de sa vie, pour le service de la maison de **YHWH**. Être le quatrième compte peu : au tirage au sort, « *le chef est à égalité avec son plus jeune frère* » (*1 Chroniques* 24:31). Personne d'autre ne porte son nom dans la Bible.
 
 ## Voir aussi
 
 Sa maison : [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] son père.
 
-Ses frères : [[Yeriyyahu|Yəřiyyāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]] et [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]].
+Ses frères : [[Yeriyyahu|YəřiYYāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh]] et [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl]].
 
 ## D'où nous le savons
 

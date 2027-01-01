@@ -12,7 +12,7 @@
 
 ## Le nombre avant les nombres
 
-Mispāř rentre de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]] et les autres hommes de tête (*Esdras* 2:2). Son nom tombe drôlement. Dans le même verset, quelques mots plus loin, le livre écrit *mispař* pour annoncer « *le nombre des hommes du peuple de [[Yisraʾel|Yisřāʾél]]* ». Puis les chiffres commencent : tant d'hommes pour telle famille, tant pour telle ville. De Mispāř lui-même, on n'apprend rien d'autre.
+Mispāř rentre de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]] et les autres hommes de tête (*Esdras* 2:2). Son nom tombe drôlement. Dans le même verset, quelques mots plus loin, le livre écrit *mispař* pour annoncer « *le nombre des hommes du peuple de [[Yisraʾel|YisřāʾÉl]]* ». Puis les chiffres commencent : tant d'hommes pour telle famille, tant pour telle ville. De Mispāř lui-même, on n'apprend rien d'autre.
 
 ## D'où nous le savons
 

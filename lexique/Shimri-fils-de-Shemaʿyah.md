@@ -1,4 +1,4 @@
-# Shimřī, fils de Shəmaʿyāh
+# Shimřī, fils de ShəmaʿYāh
 
 ## Prononciation
 
@@ -20,9 +20,9 @@ De tous ces chefs, [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] est celui dont la famille
 
 ## Voir aussi
 
-Sa maison : [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh]] son père.
+Sa maison : [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh]] son père.
 
-Son fils : [[Yedayah-fils-de-Shimri|Yədāyāh]].
+Son fils : [[Yedayah-fils-de-Shimri|YədāYāh]].
 
 ## Le même nom
 
@@ -30,7 +30,7 @@ Trois autres personnes le portent.
 
 - [[Shimri-descendant-d-ʾElitsafan|Shimřī, descendant d'ʾĔlītsāfān]]
 - [[Shimri-fils-de-Ḥosah|Shimřī, fils de Ḥosāh]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī, père de Yədīʿăʾél]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī, père de YədīʿăʾÉl]]
 
 ## D'où nous le savons
 

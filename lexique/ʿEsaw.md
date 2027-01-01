@@ -30,13 +30,13 @@ Vingt ans plus tard, il vient au-devant de son frère avec quatre cents hommes, 
 
 ==Dans les manuscrits hébreux, le verbe « il l'embrassa » porte un point au-dessus de chacune de ses lettres.== Les scribes ont marqué ainsi dix endroits de la *Tōřāh*, sans dire pourquoi. Les rabbins en débattaient déjà : pour l'un, ʿÉsāw l'embrassa ==de tout son **lév**== ; pour l'autre, il voulait ==le mordre==. Les points sont dans le manuscrit ; ==leur sens n'y est pas==, et l'ONT ne le fixe pas.
 
-ʿÉsāw refuse d'abord les présents : « *j'ai beaucoup, mon frère ; que ce qui est à toi reste à toi* » (33:9). Et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], qui sort de la nuit de [[Peniʾel|Pənīʾél]], lui répond : « *j'ai vu ta face comme on voit la face d'**ʾĔlohīm**, et tu m'as accueilli* » (33:10).
+ʿÉsāw refuse d'abord les présents : « *j'ai beaucoup, mon frère ; que ce qui est à toi reste à toi* » (33:9). Et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], qui sort de la nuit de [[Peniʾel|PənīʾÉl]], lui répond : « *j'ai vu ta face comme on voit la face d'**ʾĔlohīm**, et tu m'as accueilli* » (33:10).
 
 Les deux frères enseveliront ensemble leur père (*Genèse* 35:29).
 
 ### La maison qui sort de lui
 
-*Genèse* 36 lui donne ses propres engendrements : « *ʿÉsāw, c'est [[ʾĔdōm]]* » (36:1). Il s'établit dans la montagne de [[Séʿīř]]. De lui viennent [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] et, par lui, [[ʿĂmāléq]] ; et des rois règnent en [[ʾĔdōm]] avant qu'aucun roi ne règne sur [[Yisřāʾél]] (36:31).
+*Genèse* 36 lui donne ses propres engendrements : « *ʿÉsāw, c'est [[ʾĔdōm]]* » (36:1). Il s'établit dans la montagne de [[Séʿīř]]. De lui viennent [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] et, par lui, [[ʿĂmāléq]] ; et des rois règnent en [[ʾĔdōm]] avant qu'aucun roi ne règne sur [[YisřāʾÉl]] (36:31).
 
 Bien plus tard, [[Malʾākhī]] reprend la paire des deux frères : « *j'ai aimé [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], et ʿÉsāw, je l'ai haï* » (*Malachie* 1:2-3). Les deux verbes sont ceux que *Genèse* 29:30-31 emploie pour ==l'épouse préférée et l'autre== : ils disent un choix dans une maison, et le texte ne les commente pas davantage. *Romains* 9:13 cite le verset, et *Hébreux* 12:16-17 rappelle le droit d'aînesse vendu pour un plat.
 

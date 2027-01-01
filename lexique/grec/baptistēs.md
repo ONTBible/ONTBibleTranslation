@@ -10,7 +10,7 @@
 
 ### Un surnom tiré d'un geste
 
-Il plonge les gens dans l'eau du [[Yarden|Yařdén]]. On l'appelle donc (*baptistēs* / βαπτιστής), « celui qui immerge ». La fin du mot, *-tēs*, sert en grec à nommer un homme par ce qu'il fait. Les douze emplois désignent tous le même : [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], fils de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]].
+Il plonge les gens dans l'eau du [[Yarden|Yařdén]]. On l'appelle donc (*baptistēs* / βαπτιστής), « celui qui immerge ». La fin du mot, *-tēs*, sert en grec à nommer un homme par ce qu'il fait. Les douze emplois désignent tous le même : [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], fils de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]].
 
 « Baptiste » est devenu en français un nom propre. ==En grec, on entend le métier.== *Matthieu* l'introduit ainsi : « *En ces jours-là arrive* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *le* baptistēs, *proclamant dans le désert de* [[Yehudah|Yəhūdāh]] » (*Matthieu* 3:1).
 

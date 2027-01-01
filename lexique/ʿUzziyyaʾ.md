@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*ʿUzziyyāʾ* / עֻזִּיָּא) est une autre façon d'écrire ʿUzziyyāh, « Yāh est ma force ». *Yāh* est une forme courte de **YHWH**.
+(*ʿUzziyyāʾ* / עֻזִּיָּא) est une autre façon d'écrire ʿUzziYYāh, « Yāh est ma force ». *Yāh* est une forme courte de **YHWH**.
 
 ## L'homme de ʿAshtāřōth
 

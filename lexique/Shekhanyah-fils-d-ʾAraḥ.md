@@ -1,4 +1,4 @@
-# Shəkhanyāh, fils d'ʾĀřaḥ
+# ShəkhanYāh, fils d'ʾĀřaḥ
 
 ## Prononciation
 
@@ -12,13 +12,13 @@
 
 ## Le **Shém**
 
-(*Shəkhanyāh* / שְׁכַנְיָה) veut dire « **YHWH** a fixé sa demeure ». Yāh, à la fin, est une forme courte de **YHWH**.
+(*ShəkhanYāh* / שְׁכַנְיָה) veut dire « **YHWH** a fixé sa demeure ». Yāh, à la fin, est une forme courte de **YHWH**.
 
-## Le beau-père de Tōviyyāh
+## Le beau-père de TōviYYāh
 
-Des lettres circulent entre les notables de [[Yehudah|Yəhūdāh]] et [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], qui ne veut pas de la muraille. Pourquoi lui écrivent-ils ? [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] l'explique : [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] est « *le gendre de Shəkhanyāh, fils d'[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]* » (*Néhémie* 6:18).
+Des lettres circulent entre les notables de [[Yehudah|Yəhūdāh]] et [[Toviyyah-l-ʿAmmoni|TōviYYāh]], qui ne veut pas de la muraille. Pourquoi lui écrivent-ils ? [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] l'explique : [[Toviyyah-l-ʿAmmoni|TōviYYāh]] est « *le gendre de ShəkhanYāh, fils d'[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]* » (*Néhémie* 6:18).
 
-Shəkhanyāh a donc donné sa fille à cet homme. Beaucoup, en [[Yehudah|Yəhūdāh]], sont liés à [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] par serment. Ils vantent ses qualités devant [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], puis rapportent à [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] ce que [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] a répondu (*Néhémie* 6:19).
+ShəkhanYāh a donc donné sa fille à cet homme. Beaucoup, en [[Yehudah|Yəhūdāh]], sont liés à [[Toviyyah-l-ʿAmmoni|TōviYYāh]] par serment. Ils vantent ses qualités devant [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], puis rapportent à [[Toviyyah-l-ʿAmmoni|TōviYYāh]] ce que [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] a répondu (*Néhémie* 6:19).
 
 ## Voir aussi
 
@@ -28,10 +28,10 @@ Sa maison : [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]] son père.
 
 Quatre autres personnes le portent.
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh, descendant de Zəřubbāvèl]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh, fils de Yaḥăzīʾél]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh, fils de Yəḥīʾél]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh, nommé avec Pařʿosh]]
+- [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh, descendant de Zəřubbāvèl]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh, fils de YaḥăzīʾÉl]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh, fils de YəḥīʾÉl]]
+- [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh, nommé avec Pařʿosh]]
 
 ## D'où nous le savons
 

@@ -23,7 +23,7 @@ La liste des ancêtres du chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] passe 
 
 Sa maison : [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]] son père.
 
-Son fils : [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]].
+Son fils : [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh]].
 
 ## D'où nous le savons
 

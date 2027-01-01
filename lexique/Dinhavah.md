@@ -14,7 +14,7 @@
 
 ## La ville du premier roi
 
-Avant qu'un roi règne en [[Yisraʾel|Yisřāʾél]], [[ʾEdom|ʾĔdōm]] en a déjà eu huit. *Genèse* 36 en donne la liste. Le premier est [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], fils de [[Beʿor-pere-de-Belaʿ|Bəʿōř]], « *et le nom de sa ville était Dinhāvāh* » (*Genèse* 36:32).
+Avant qu'un roi règne en [[Yisraʾel|YisřāʾÉl]], [[ʾEdom|ʾĔdōm]] en a déjà eu huit. *Genèse* 36 en donne la liste. Le premier est [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], fils de [[Beʿor-pere-de-Belaʿ|Bəʿōř]], « *et le nom de sa ville était Dinhāvāh* » (*Genèse* 36:32).
 
 Le pays d'[[ʾEdom|ʾĔdōm]] s'étend au midi de la mer de Sel. Personne n'a retrouvé la ville. On a proposé un lieu à l'orient de la mer de Sel, dans l'ancien pays de [[Moʾav|Mōʾāv]], mais il semble trop loin vers le septentrion.
 

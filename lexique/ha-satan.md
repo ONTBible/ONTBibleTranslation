@@ -36,7 +36,7 @@ En hébreu comme en français, un nom propre ne prend pas d'article. *Ha-sātān
 
 ## Quand le mot devient un nom
 
-Une fois, l'article disparaît. « *Sātān se dressa contre [[Yisraʾel|Yisřāʾél]], et il poussa [[Dawid|Dāwid]] à dénombrer [[Yisraʾel|Yisřāʾél]]* » (*1 Chroniques* 21:1). Les grammairiens y voient le moment où le titre est devenu un nom.
+Une fois, l'article disparaît. « *Sātān se dressa contre [[Yisraʾel|YisřāʾÉl]], et il poussa [[Dawid|Dāwid]] à dénombrer [[Yisraʾel|YisřāʾÉl]]* » (*1 Chroniques* 21:1). Les grammairiens y voient le moment où le titre est devenu un nom.
 
 Compare avec le récit plus ancien de la même affaire. Là, c'est « *la colère de **YHWH*** » qui pousse [[Dawid|Dāwid]] à compter le peuple (*2 Samuel* 24:1). ==Les deux textes racontent le même acte, et ne mettent pas la même figure derrière.==
 

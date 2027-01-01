@@ -1,4 +1,4 @@
-# Yigdalyāhū
+# YigdalYāhū
 
 ## Prononciation
 
@@ -9,13 +9,13 @@
 
 ## Le **Shém**
 
-(*Yigdalyāhū* / יִגְדַּלְיָהוּ) veut dire « Yāhū est grand ». *Yāhū* est une forme courte de **YHWH**.
+(*YigdalYāhū* / יִגְדַּלְיָהוּ) veut dire « Yāhū est grand ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Lui, ou son fils ?
 
-Une salle de la maison de **YHWH** porte le nom des « *fils de [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]], fils de Yigdalyāhū, homme d'**ʾĔlohīm*** » (*Jérémie* 35:4). On appelait ainsi quelqu'un qui portait la parole d'**ʾĔlohīm**, comme [[Mosheh|Moshèh]] ou [[ʾEliyyahu|ʾÉliyyāhū]].
+Une salle de la maison de **YHWH** porte le nom des « *fils de [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]], fils de YigdalYāhū, homme d'**ʾĔlohīm*** » (*Jérémie* 35:4). On appelait ainsi quelqu'un qui portait la parole d'**ʾĔlohīm**, comme [[Mosheh|Moshèh]] ou [[ʾEliyyahu|ʾÉliYYāhū]].
 
-Mais à qui s'applique ce titre ? En hébreu, il vient après le nom de Yigdalyāhū, et il peut aussi remonter à [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]]. La phrase ne permet pas de choisir.
+Mais à qui s'applique ce titre ? En hébreu, il vient après le nom de YigdalYāhū, et il peut aussi remonter à [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]]. La phrase ne permet pas de choisir.
 
 ## Voir aussi
 

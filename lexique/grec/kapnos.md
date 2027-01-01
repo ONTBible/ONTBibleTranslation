@@ -16,7 +16,7 @@ La fumée, (*kapnos* / καπνός), est un mot de l'*Apocalypse* : 12 emplois 
 
 La Septante, la traduction grecque de la Bible hébraïque, fait répondre au mot (*ʿāshān* / עָשָׁן | *kapnos* / καπνός), « fumée », 18 fois sur 19.
 
-Or cette fumée-là peut signaler une venue. Au [[Sinai|Sīnay]], **YHWH** descend dans le feu, et la fumée monte « *comme la fumée de la fournaise* » (*Exode* 19:18). Quand [[Yeshaʿyahu|Yəshaʿyāhū]] entend les voix qui crient **qādōsh**, « *la Maison se remplit de fumée* » (*Ésaïe* 6:4).
+Or cette fumée-là peut signaler une venue. Au [[Sinai|Sīnay]], **YHWH** descend dans le feu, et la fumée monte « *comme la fumée de la fournaise* » (*Exode* 19:18). Quand [[Yeshaʿyahu|YəshaʿYāhū]] entend les voix qui crient **qādōsh**, « *la Maison se remplit de fumée* » (*Ésaïe* 6:4).
 
 L'*Apocalypse* reprend l'image : « *le Temple fut rempli de* kapnou, *venant de la* **kāvōd** d'**ʾĔlohīm** *et de sa puissance, et nul ne pouvait entrer* » (*Apocalypse* 15:8). ==La fumée y dit une présence.==
 

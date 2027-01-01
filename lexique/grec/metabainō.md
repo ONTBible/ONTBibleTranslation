@@ -8,7 +8,7 @@
 
 ### Partir d'ici
 
-Toute une ville vient à la rencontre de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et « *ils le supplièrent de* metabē *de leur territoire* » (*Matthieu* 8:34). Le verbe (*metabainō* / μεταβαίνω) joint *meta*, qui marque ici le changement, et l'idée de marcher : quitter un endroit pour un autre. [[Mattityahu|Mattithyāhū]] l'emploie six fois, la moitié du total.
+Toute une ville vient à la rencontre de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et « *ils le supplièrent de* metabē *de leur territoire* » (*Matthieu* 8:34). Le verbe (*metabainō* / μεταβαίνω) joint *meta*, qui marque ici le changement, et l'idée de marcher : quitter un endroit pour un autre. [[Mattityahu|MattithYāhū]] l'emploie six fois, la moitié du total.
 
 Les envoyés, eux, ne doivent pas changer de toit : « *Ne* metabainete *pas de maison en maison* » (*Luc* 10:7). Même une montagne peut recevoir l'ordre : « Metaba *d'ici à là, et elle* metabēsetai » (*Matthieu* 17:20).
 

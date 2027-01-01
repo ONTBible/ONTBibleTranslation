@@ -21,7 +21,7 @@ Un autre [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], fils d'une veuve et d'un p�
 
 ## La ville qui se disait achevée
 
-Puis vient le jugement, et il est long : *Ésaïe* 23, et trois chapitres d'*Ézéchiel*. [[Yeḥezqeʾl|Yəḥèzqéʾl]] la peint en navire : un bordage de cyprès, un mât de cèdre du [[Levanon|Ləvānōn]], une voile de lin brodé venu de [[Mitsřayim]], des rameurs des villes voisines. Elle se dit : « *je suis* **kālīl** *de beauté* » — ==achevée==. Le navire sombre au cœur des mers (*Ézéchiel* 27).
+Puis vient le jugement, et il est long : *Ésaïe* 23, et trois chapitres d'*Ézéchiel*. [[Yeḥezqeʾl|YəḥèzqÉʾl]] la peint en navire : un bordage de cyprès, un mât de cèdre du [[Levanon|Ləvānōn]], une voile de lin brodé venu de [[Mitsřayim]], des rameurs des villes voisines. Elle se dit : « *je suis* **kālīl** *de beauté* » — ==achevée==. Le navire sombre au cœur des mers (*Ézéchiel* 27).
 
 La ville qui s'appelle « rocher » sera raclée jusqu'à n'être plus ==qu'un roc nu==, une place où l'on étend les filets (*Ézéchiel* 26:4-5). Et *Zacharie* 9:3 fait sonner son nom : Tsoř s'est bâti un *mātsōř*, ==un rempart==.
 
@@ -35,7 +35,7 @@ Le texte parle au roi d'une ville réelle, et lui prête une histoire qui remont
 
 ## Au temps des Bəsōřōth
 
-La ville est toujours là au temps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Des gens viennent de la région de Tsoř et de [[Tsidon|Tsīdon]] pour l'entendre (*Marc* 3:8). Il passe lui-même sur ce territoire, où une femme qui n'est pas de [[Yisřāʾél]] lui demande les miettes qui tombent de la table (*Marc* 7:24-30). Plus tard, un bateau décharge sa cargaison à Tsoř ; on y trouve des disciples, on reste sept jours, puis tous, ==femmes et enfants compris==, accompagnent les voyageurs hors de la ville et s'agenouillent sur le rivage pour prier (*Actes des apôtres* 21:3-6).
+La ville est toujours là au temps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Des gens viennent de la région de Tsoř et de [[Tsidon|Tsīdon]] pour l'entendre (*Marc* 3:8). Il passe lui-même sur ce territoire, où une femme qui n'est pas de [[YisřāʾÉl]] lui demande les miettes qui tombent de la table (*Marc* 7:24-30). Plus tard, un bateau décharge sa cargaison à Tsoř ; on y trouve des disciples, on reste sept jours, puis tous, ==femmes et enfants compris==, accompagnent les voyageurs hors de la ville et s'agenouillent sur le rivage pour prier (*Actes des apôtres* 21:3-6).
 
 ## En grec
 

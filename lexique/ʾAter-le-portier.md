@@ -20,7 +20,7 @@ Au retour de [[Bavel|Bāvèl]], les portiers du temple sont comptés à part. Il
 Deux autres personnes le portent.
 
 - [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř, ancêtre de 98 hommes revenus]]
-- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, chef du peuple sous Nəḥèmyāh]]
+- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, chef du peuple sous NəḥèmYāh]]
 
 ## D'où nous le savons
 

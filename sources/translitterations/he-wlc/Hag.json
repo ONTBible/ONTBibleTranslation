@@ -1,5 +1,5 @@
 {
-"Hag.1.1": ["bi-shnath", "shətayim", "lə-Dāřəyāwèsh", "ha-mèlèkh", "ba-ḥodèsh", "ha-shishshī", "bə-yōm", "ʾèḥād", "la-ḥodèsh", "hāyāh", "dəvař", "YHWH", "bə-yad", "Ḥaggay", "ha-nāvīʾ", "ʾèl", "Zəřubbāvèl", "bèn", "Shəʾaltīʾél", "paḥath", "Yəhūdāh", "wə-ʾèl", "Yəhōshuaʿ", "bèn", "Yəhōtsādāq", "ha-kohén", "ha-gādōl", "lé-ʾmoř"],
+"Hag.1.1": ["bi-shnath", "shətayim", "lə-Dāřəyāwèsh", "ha-mèlèkh", "ba-ḥodèsh", "ha-shishshī", "bə-yōm", "ʾèḥād", "la-ḥodèsh", "hāyāh", "dəvař", "YHWH", "bə-yad", "Ḥaggay", "ha-nāvīʾ", "ʾèl", "Zəřubbāvèl", "bèn", "ShəʾaltīʾÉl", "paḥath", "Yəhūdāh", "wə-ʾèl", "Yəhōshuaʿ", "bèn", "Yəhōtsādāq", "ha-kohén", "ha-gādōl", "lé-ʾmoř"],
 "Hag.1.2": ["koh", "ʾāmař", "YHWH", "tsəvāʾōth", "lé-ʾmoř", "hā-ʿām", "ha-zèh", "ʾāməřū", "loʾ", "ʿèth", "boʾ", "ʿèth", "béth", "YHWH", "lə-hibbānōth"],
 "Hag.1.3": ["wa-yəhī", "dəvař", "YHWH", "bə-yad", "Ḥaggay", "ha-nāvīʾ", "lé-ʾmoř"],
 "Hag.1.4": ["ha-ʿéth", "lākhèm", "ʾattèm", "lā-shèvèth", "bə-vāttékhèm", "səfūnīm", "wə-ha-bayith", "ha-zèh", "ḥāřév"],
@@ -10,12 +10,12 @@
 "Hag.1.9": ["pānoh", "ʾèl", "hařbéh", "wə-hinnéh", "li-mʿāt", "wa-hăvéʾthèm", "ha-bayith", "wə-nāfaḥtī", "vō", "yaʿan", "mèh", "nəʾum", "YHWH", "tsəvāʾōth", "yaʿan", "béthī", "ʾăshèř", "hūʾ", "ḥāřév", "wə-ʾattèm", "řātsīm", "ʾīsh", "lə-véthō"],
 "Hag.1.10": ["ʿal", "kén", "ʿălékhèm", "kāləʾū", "shāmayim", "mi-tāl", "wə-hā-ʾāřèts", "kāləʾāh", "yəvūlāh"],
 "Hag.1.11": ["wā-ʾèqřāʾ", "ḥořèv", "ʿal", "hā-ʾāřèts", "wə-ʿal", "hè-hāřīm", "wə-ʿal", "ha-dāgān", "wə-ʿal", "ha-tīřōsh", "wə-ʿal", "ha-yitshāř", "wə-ʿal", "ʾăshèř", "tōtsīʾ", "hā-ʾădāmāh", "wə-ʿal", "hā-ʾādām", "wə-ʿal", "ha-bəhémāh", "wə-ʿal", "kol", "yəgīaʿ", "kappāyim"],
-"Hag.1.12": ["wa-yishmaʿ", "Zəřubbāvèl", "bèn", "Shaltīʾél", "wī-Hōshuaʿ", "bèn", "Yəhōtsādāq", "ha-kohén", "ha-gādōl", "wə-khol", "shəʾéřīth", "hā-ʿām", "bə-qōl", "YHWH", "ʾĔlohéhèm", "wə-ʿal", "divřé", "Ḥaggay", "ha-nāvīʾ", "ka-ʾăshèř", "shəlāḥō", "YHWH", "ʾĔlohéhèm", "wa-yīřəʾū", "hā-ʿām", "mippəné", "YHWH"],
+"Hag.1.12": ["wa-yishmaʿ", "Zəřubbāvèl", "bèn", "ShaltīʾÉl", "wī-Hōshuaʿ", "bèn", "Yəhōtsādāq", "ha-kohén", "ha-gādōl", "wə-khol", "shəʾéřīth", "hā-ʿām", "bə-qōl", "YHWH", "ʾĔlohéhèm", "wə-ʿal", "divřé", "Ḥaggay", "ha-nāvīʾ", "ka-ʾăshèř", "shəlāḥō", "YHWH", "ʾĔlohéhèm", "wa-yīřəʾū", "hā-ʿām", "mippəné", "YHWH"],
 "Hag.1.13": ["wa-yoʾmèř", "Ḥaggay", "malʾakh", "YHWH", "bə-malʾăkhūth", "YHWH", "lā-ʿām", "lé-ʾmoř", "ʾănī", "ʾittəkhèm", "nəʾum", "YHWH"],
-"Hag.1.14": ["wa-yāʿař", "YHWH", "ʾèth", "řūaḥ", "Zəřubbāvèl", "bèn", "Shaltīʾél", "paḥath", "Yəhūdāh", "wə-ʾèth", "řūaḥ", "Yəhōshuaʿ", "bèn", "Yəhōtsādāq", "ha-kohén", "ha-gādōl", "wə-ʾèth", "řūaḥ", "kol", "shəʾéřīth", "hā-ʿām", "wa-yāvoʾū", "wa-yaʿăsū", "məlāʾkhāh", "bə-véth", "YHWH", "tsəvāʾōth", "ʾĔlohéhèm"],
+"Hag.1.14": ["wa-yāʿař", "YHWH", "ʾèth", "řūaḥ", "Zəřubbāvèl", "bèn", "ShaltīʾÉl", "paḥath", "Yəhūdāh", "wə-ʾèth", "řūaḥ", "Yəhōshuaʿ", "bèn", "Yəhōtsādāq", "ha-kohén", "ha-gādōl", "wə-ʾèth", "řūaḥ", "kol", "shəʾéřīth", "hā-ʿām", "wa-yāvoʾū", "wa-yaʿăsū", "məlāʾkhāh", "bə-véth", "YHWH", "tsəvāʾōth", "ʾĔlohéhèm"],
 "Hag.1.15": ["bə-yōm", "ʿèsřīm", "wə-ʾařbāʿāh", "la-ḥodèsh", "ba-shishshī", "bi-shnath", "shətayim", "lə-Dāřəyāwèsh", "ha-mèlèkh"],
 "Hag.2.1": ["ba-shəvīʿī", "bə-ʿèsřīm", "wə-ʾèḥād", "la-ḥodèsh", "hāyāh", "dəvař", "YHWH", "bə-yad", "Ḥaggay", "ha-nāvīʾ", "lé-ʾmoř"],
-"Hag.2.2": ["ʾĕmoř", "nāʾ", "ʾèl", "Zəřubbāvèl", "bèn", "Shaltīʾél", "paḥath", "Yəhūdāh", "wə-ʾèl", "Yəhōshuaʿ", "bèn", "Yəhōtsādāq", "ha-kohén", "ha-gādōl", "wə-ʾèl", "shəʾéřīth", "hā-ʿām", "lé-ʾmoř"],
+"Hag.2.2": ["ʾĕmoř", "nāʾ", "ʾèl", "Zəřubbāvèl", "bèn", "ShaltīʾÉl", "paḥath", "Yəhūdāh", "wə-ʾèl", "Yəhōshuaʿ", "bèn", "Yəhōtsādāq", "ha-kohén", "ha-gādōl", "wə-ʾèl", "shəʾéřīth", "hā-ʿām", "lé-ʾmoř"],
 "Hag.2.3": ["mī", "vākhèm", "ha-nishʾāř", "ʾăshèř", "řāʾāh", "ʾèth", "ha-bayith", "ha-zèh", "bi-khvōdō", "hā-řiʾshōn", "ū-māh", "ʾattèm", "řoʾīm", "ʾothō", "ʿattāh", "hă-lōʾ", "khāmohū", "kə-ʾayin", "bə-ʿénékhèm"],
 "Hag.2.4": ["wə-ʿattāh", "ḥăzaq", "Zəřubbāvèl", "nəʾum", "YHWH", "wa-ḥăzaq", "Yəhōshuaʿ", "bèn", "Yəhōtsādāq", "ha-kohén", "ha-gādōl", "wa-ḥăzaq", "kol", "ʿam", "hā-ʾāřèts", "nəʾum", "YHWH", "wa-ʿăsū", "kī", "ʾănī", "ʾittəkhèm", "nəʾum", "YHWH", "tsəvāʾōth"],
 "Hag.2.5": ["ʾèth", "ha-dāvāř", "ʾăshèř", "kāřattī", "ʾittəkhèm", "bə-tséʾthəkhèm", "mi-Mitsřayim", "wə-řūḥī", "ʿomèdèth", "bəthōkhəkhèm", "ʾal", "tīřāʾū"],
@@ -36,5 +36,5 @@
 "Hag.2.20": ["wa-yəhī", "dəvař", "YHWH", "shénīth", "ʾèl", "Ḥaggay", "bə-ʿèsřīm", "wə-ʾařbāʿāh", "la-ḥodèsh", "lé-ʾmoř"],
 "Hag.2.21": ["ʾĕmoř", "ʾèl", "Zəřubbāvèl", "paḥath", "Yəhūdāh", "lé-ʾmoř", "ʾănī", "mařʿīsh", "ʾèth", "ha-shāmayim", "wə-ʾèth", "hā-ʾāřèts"],
 "Hag.2.22": ["wə-hāfakhtī", "kisséʾ", "mamlākhōth", "wə-hishmadtī", "ḥozèq", "mamləkhōth", "ha-gōyim", "wə-hāfakhtī", "mèřkāvāh", "wə-řokhəvèhā", "wə-yāřədū", "sūsīm", "wə-řokhəvéhèm", "ʾīsh", "bə-ḥèřèv", "ʾāḥīw"],
-"Hag.2.23": ["ba-yōm", "ha-hūʾ", "nəʾum", "YHWH", "tsəvāʾōth", "ʾèqqāḥăkhā", "Zəřubbāvèl", "bèn", "Shəʾaltīʾél", "ʿavdī", "nəʾum", "YHWH", "wə-samtīkhā", "ka-ḥōthām", "kī", "vəkhā", "vāḥařtī", "nəʾum", "YHWH", "tsəvāʾōth"]
+"Hag.2.23": ["ba-yōm", "ha-hūʾ", "nəʾum", "YHWH", "tsəvāʾōth", "ʾèqqāḥăkhā", "Zəřubbāvèl", "bèn", "ShəʾaltīʾÉl", "ʿavdī", "nəʾum", "YHWH", "wə-samtīkhā", "ka-ḥōthām", "kī", "vəkhā", "vāḥařtī", "nəʾum", "YHWH", "tsəvāʾōth"]
 }

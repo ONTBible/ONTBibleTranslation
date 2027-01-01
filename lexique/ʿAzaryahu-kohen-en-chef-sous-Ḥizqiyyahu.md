@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, kohén en chef sous Ḥizqiyyāhū
+# ʿĂzařYāhū, kohén en chef sous ḤizqiYYāhū
 
 ## Prononciation
 
@@ -11,24 +11,24 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
 
 ## Des tas et des tas
 
-Le peuple apporte au Temple du blé, du vin, de l'huile, du miel, des bêtes. On en fait des tas, du troisième au septième mois. [[Ḥizqiyyahu|Ḥizqiyyāhū]] demande des explications. ʿĂzařyāhū répond : il est le **kohén** en chef, de la maison de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. ==« *On a mangé, on a été rassasié, et il en est resté beaucoup* »== (*2 Chroniques* 31:10). Le roi fait alors préparer des salles pour ranger ce qui reste. ʿĂzařyāhū nomme avec lui les surveillants. Il porte là un autre titre : « *chef de la maison de **ʾĔlohīm*** », le Temple (*2 Chroniques* 31:13).
+Le peuple apporte au Temple du blé, du vin, de l'huile, du miel, des bêtes. On en fait des tas, du troisième au septième mois. [[Ḥizqiyyahu|ḤizqiYYāhū]] demande des explications. ʿĂzařYāhū répond : il est le **kohén** en chef, de la maison de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. ==« *On a mangé, on a été rassasié, et il en est resté beaucoup* »== (*2 Chroniques* 31:10). Le roi fait alors préparer des salles pour ranger ce qui reste. ʿĂzařYāhū nomme avec lui les surveillants. Il porte là un autre titre : « *chef de la maison de **ʾĔlohīm*** », le Temple (*2 Chroniques* 31:13).
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, fils de Nāthān]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, fils de Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū, fils de Yəhōḥānān]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, fils de Yəřoḥām]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, fils de ʿŌdéd]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, fils de ʿŌvéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, kohén en chef sous ʿUzziyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, père de Yōʾél]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū, fils de Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, fils de YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū, fils de Yəhōḥānān]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū, fils de Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, fils de ʿŌdéd]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū, fils de ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū, kohén en chef sous ʿUzziYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, père de YōʾÉl]]
 
 ## D'où nous le savons
 

@@ -16,7 +16,7 @@ Il a quatre-vingt-dix-neuf ans quand on lui change son nom. « *On ne t'appelle
 
 Le verset explique lui-même le nom (*ʾAvřāhām* / אַבְרָהָם) en jouant sur les sons : *ʾav*, le père, et *hămōn*, ==la multitude==. *ʾAvřām* parlait d'un père élevé. Le nouveau nom parle de ceux qui viendront. Les savants discutent l'origine exacte du mot ; ==le sens que le récit lui donne, lui, est clair==.
 
-Imagine-le le lendemain. On l'appelle depuis l'autre bout du camp : « Père d'une multitude ! » Et il n'a qu'un fils, [[Yishmaʿeʾl|Yishmāʿéʾl]], né de [[Hāgāř]], la **shifḥāh**. ==Chaque fois qu'on le nomme, on dit ce qui n'est pas encore là.== [[Yitsḥaq|Yitsḥāq]] naîtra un an plus tard (*Genèse* 21:5).
+Imagine-le le lendemain. On l'appelle depuis l'autre bout du camp : « Père d'une multitude ! » Et il n'a qu'un fils, [[Yishmaʿeʾl|YishmāʿÉʾl]], né de [[Hāgāř]], la **shifḥāh**. ==Chaque fois qu'on le nomme, on dit ce qui n'est pas encore là.== [[Yitsḥaq|Yitsḥāq]] naîtra un an plus tard (*Genèse* 21:5).
 
 Le même jour, [[Sarai|Sāřay]] sa **ʾishshāh** devient [[Sāřāh]].
 
@@ -50,7 +50,7 @@ Le grec l'appelle (*Abraam* / Ἀβραάμ). En face de l'hébreu (*ʾAvřāhā
 
 Ce qu'il était : [[ʾAvřām]].
 
-Sa maison : [[Sāřāh]] sa **ʾishshāh**, [[Hāgāř]] la **shifḥāh**, [[Yishmaʿeʾl|Yishmāʿéʾl]] et [[Yitsḥaq|Yitsḥāq]].
+Sa maison : [[Sāřāh]] sa **ʾishshāh**, [[Hāgāř]] la **shifḥāh**, [[Yishmaʿeʾl|YishmāʿÉʾl]] et [[Yitsḥaq|Yitsḥāq]].
 
 Sa ligne : il descend de [[Shem-fils-de-Noaḥ|Shém]] par [[ʿEver|ʿÉvèř]].
 

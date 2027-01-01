@@ -1,4 +1,4 @@
-# Lāʾél
+# LāʾÉl
 
 ## Prononciation
 
@@ -8,13 +8,13 @@
 
 ## Le **Shém**
 
-(*Lāʾél* / לָאֵל). Le nom veut dire « à **ʾÉl** », c'est-à-dire « qui appartient à **ʾÉl** ».
+(*LāʾÉl* / לָאֵל). Le nom veut dire « à **ʾÉl** », c'est-à-dire « qui appartient à **ʾÉl** ».
 
 ## Un nom de deux syllabes
 
 Il suffit de deux petits mots pour le faire : *lā*, « à », et **ʾÉl**, Dieu.
 
-Lāʾél est de la famille de [[Gereshon|Géřəshōn]], dans la tribu de [[Lewi|Léwī]]. On le connaît par un seul verset, où il est le père d'[[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]] (*Nombres* 3:24). Son fils dirige ceux qui plient et transportent les toiles de la tente de **YHWH** dans le désert.
+LāʾÉl est de la famille de [[Gereshon|Géřəshōn]], dans la tribu de [[Lewi|Léwī]]. On le connaît par un seul verset, où il est le père d'[[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]] (*Nombres* 3:24). Son fils dirige ceux qui plient et transportent les toiles de la tente de **YHWH** dans le désert.
 
 ## Voir aussi
 

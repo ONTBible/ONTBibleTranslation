@@ -14,7 +14,7 @@ Appliqué à quelqu'un, il veut dire humilier, rabaisser. Il se dit aussi du je�
 
 ### Ce que l'hébreu y mettait
 
-La Septante, la traduction grecque de la Bible hébraïque, s'en sert d'abord pour (*ʿānāh* / עָנָה | *tapeinoō* / ταπεινόω), « affliger » : 21 emplois sur 55 comparés. Le verbe hébreu est rude. C'est lui qui dit ce que les chefs de corvée font à [[Yisraʾel|Yisřāʾél]] en [[Mitsrayim|Mitsřayim]] (*Exode* 1:11). Là, quelqu'un d'autre vous plie.
+La Septante, la traduction grecque de la Bible hébraïque, s'en sert d'abord pour (*ʿānāh* / עָנָה | *tapeinoō* / ταπεινόω), « affliger » : 21 emplois sur 55 comparés. Le verbe hébreu est rude. C'est lui qui dit ce que les chefs de corvée font à [[Yisraʾel|YisřāʾÉl]] en [[Mitsrayim|Mitsřayim]] (*Exode* 1:11). Là, quelqu'un d'autre vous plie.
 
 ### S'abaisser soi-même
 

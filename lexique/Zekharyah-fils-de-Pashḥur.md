@@ -1,4 +1,4 @@
-# Zəkhařyāh, fils de Pashḥūř
+# ZəkhařYāh, fils de Pashḥūř
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. *Yāh* est une forme courte de **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. *Yāh* est une forme courte de **YHWH**.
 
-## Un troisième Zəkhařyāh dans la même liste
+## Un troisième ZəkhařYāh dans la même liste
 
-La liste des habitants de [[Yerushalayim|Yəřūshālayim]] donne à chacun ses ancêtres. [[Zekharyah-fils-d-ʾAmaryah|Un premier]] Zəkhařyāh y paraît au verset 4, [[Zekharyah-fils-du-Shiloni|un deuxième]] au verset 5, tous deux de la tribu de [[Yehudah|Yəhūdāh]]. Celui-ci est d'une famille de **kohănīm**, les hommes qui servent au sanctuaire. Il est l'ancêtre de [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]], quatre générations plus haut (*Néhémie* 11:12).
+La liste des habitants de [[Yerushalayim|Yəřūshālayim]] donne à chacun ses ancêtres. [[Zekharyah-fils-d-ʾAmaryah|Un premier]] ZəkhařYāh y paraît au verset 4, [[Zekharyah-fils-du-Shiloni|un deuxième]] au verset 5, tous deux de la tribu de [[Yehudah|Yəhūdāh]]. Celui-ci est d'une famille de **kohănīm**, les hommes qui servent au sanctuaire. Il est l'ancêtre de [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]], quatre générations plus haut (*Néhémie* 11:12).
 
 ## Voir aussi
 
@@ -27,23 +27,23 @@ Son fils : [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī]].
 
 17 autres personnes le portent.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh de la famille d'ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh de la famille de Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh de la famille de ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, chef sous Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, debout à gauche de ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, envoyé vers ʾIddō]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, fils d'ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, fils de Bévay]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, fils de Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, fils de Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, fils de Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, fils du Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, joueur de trompette à la fête]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, le nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, père d'ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, père de Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, surveillant du chantier du Temple]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh de la famille d'ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh de la famille de Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh de la famille de ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, chef sous Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, debout à gauche de ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, envoyé vers ʾIddō]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, fils d'ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, fils de Bévay]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, fils de Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, fils de Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, fils de Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, fils du Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, joueur de trompette à la fête]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, le nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, père d'ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, père de Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, surveillant du chantier du Temple]]
 
 ## D'où nous le savons
 

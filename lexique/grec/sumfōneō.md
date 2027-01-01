@@ -15,7 +15,7 @@ De l'oreille, le verbe passe à tout ce qui s'accorde. Une pièce neuve « *ne*
 
 On s'accorde aussi sur un prix. Le maître de la vigne embauche « sumfōnēsas *avec les ouvriers pour un denier la journée* » (*Matthieu* 20:2).
 
-L'accord peut être bon ou mauvais. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promet que, si deux d'entre eux « sumfōnēsōsin *sur la terre au sujet de toute chose qu'ils demanderont* », cela leur viendra de son Père (*Matthieu* 18:19). [[Kefaʾ|Kéfāʾ]], lui, demande à [[Shappiraʾ|Shappīřāʾ]], la femme de [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] : « *Pourquoi* sunefōnēthē *entre vous de mettre à l'épreuve la* **Řūaḥ** *du Seigneur ?* » (*Actes* 5:9).
+L'accord peut être bon ou mauvais. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promet que, si deux d'entre eux « sumfōnēsōsin *sur la terre au sujet de toute chose qu'ils demanderont* », cela leur viendra de son Père (*Matthieu* 18:19). [[Kefaʾ|Kéfāʾ]], lui, demande à [[Shappiraʾ|Shappīřāʾ]], la femme de [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] : « *Pourquoi* sunefōnēthē *entre vous de mettre à l'épreuve la* **Řūaḥ** *du Seigneur ?* » (*Actes* 5:9).
 
 ## D'où nous le savons
 

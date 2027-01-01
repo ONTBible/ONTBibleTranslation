@@ -30,7 +30,7 @@ Puis vient une vallée sombre, et celui qui parlait *de* son berger se met à pa
 
 ## Quand on l'appelle vraiment
 
-Un autre psaume emploie le mot pour l'appeler : « **roʿeh|Řoʿéh** *de* [[Yisraʾel|Yisřāʾél]], *prête l'oreille* » (*Psaumes* 80:2 (80:1)). Là, « berger » est un titre. Au psaume 23, c'est ce que quelqu'un dit de lui.
+Un autre psaume emploie le mot pour l'appeler : « **roʿeh|Řoʿéh** *de* [[Yisraʾel|YisřāʾÉl]], *prête l'oreille* » (*Psaumes* 80:2 (80:1)). Là, « berger » est un titre. Au psaume 23, c'est ce que quelqu'un dit de lui.
 
 ## D'où nous le savons
 

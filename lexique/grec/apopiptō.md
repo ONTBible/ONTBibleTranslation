@@ -8,7 +8,7 @@
 
 Une goutte de rosée se détache et tombe. Une chose tombe du rocher. (*Apopiptō* / ἀποπίπτω), c'est tomber ==en se décollant== : *piptō*, tomber, avec *apo*, « loin de ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] ne voit plus depuis la route. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] entre dans la maison et pose les mains sur lui. « *Et aussitôt* apepesan *de ses yeux comme des écailles, et il retrouva la vue* » (*Actes* 9:18). Le texte dit « comme » : il compare, il ne dit pas que c'étaient des écailles.
+[[Shaʾul-de-Tarsos|Shāʾūl]] ne voit plus depuis la route. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] entre dans la maison et pose les mains sur lui. « *Et aussitôt* apepesan *de ses yeux comme des écailles, et il retrouva la vue* » (*Actes* 9:18). Le texte dit « comme » : il compare, il ne dit pas que c'étaient des écailles.
 
 ## D'où nous le savons
 

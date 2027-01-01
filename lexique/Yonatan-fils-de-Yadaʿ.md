@@ -15,7 +15,7 @@
 
 Son frère [[Yeter-fils-de-Yadaʿ|Yèthèř]] meurt sans fils. Yōnāthān, lui, en a deux : [[Pelet-fils-de-Yonatan|Pèlèth]] et [[Zazaʾ|Zāzāʾ]] (*1 Chroniques* 2:32-33).
 
-Après ces deux noms, le livre écrit une phrase de conclusion : « *Ceux-là furent les fils de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]* ». On croit la liste finie. Elle reprend pourtant au verset suivant, avec l'histoire de [[Sheshan|Shéshān]] et de son serviteur.
+Après ces deux noms, le livre écrit une phrase de conclusion : « *Ceux-là furent les fils de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]* ». On croit la liste finie. Elle reprend pourtant au verset suivant, avec l'histoire de [[Sheshan|Shéshān]] et de son serviteur.
 
 ## Voir aussi
 
@@ -31,8 +31,8 @@ Six autres personnes le portent.
 
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān de la famille de Mallūkh]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, fils de Qāřéaḥ]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, fils de Shəmaʿyāh]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, fils de ʿĂsāhʾél]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, fils de ShəmaʿYāh]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, fils de ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, le Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, père de ʿÈvèd]]
 

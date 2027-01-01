@@ -1,4 +1,4 @@
-# Yəhōḥānān, fils de Tōviyyāh
+# Yəhōḥānān, fils de TōviYYāh
 
 ## Prononciation
 
@@ -15,26 +15,26 @@
 
 ## Un mariage bien placé
 
-Son père [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] est appelé « *le [[ʿAmmon|ʿAmmonī]]* », du peuple de [[ʿAmmon|ʿAmmōn]] (*Néhémie* 2:10). Il combat les travaux de la muraille. Son fils, pourtant, porte un nom qui parle de **YHWH**.
+Son père [[Toviyyah-l-ʿAmmoni|TōviYYāh]] est appelé « *le [[ʿAmmon|ʿAmmonī]]* », du peuple de [[ʿAmmon|ʿAmmōn]] (*Néhémie* 2:10). Il combat les travaux de la muraille. Son fils, pourtant, porte un nom qui parle de **YHWH**.
 
-Yəhōḥānān a épousé la fille de [[Meshullam-fils-de-Berekhyah|Məshullām]], un homme qui a réparé deux morceaux de cette même muraille (*Néhémie* 3:4 et 3:30). ==La famille de l'ennemi et celle d'un bâtisseur n'en font plus qu'une.== Par de tels mariages, beaucoup de gens de [[Yehudah|Yəhūdāh]] sont liés à [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] par serment (*Néhémie* 6:18).
+Yəhōḥānān a épousé la fille de [[Meshullam-fils-de-Berekhyah|Məshullām]], un homme qui a réparé deux morceaux de cette même muraille (*Néhémie* 3:4 et 3:30). ==La famille de l'ennemi et celle d'un bâtisseur n'en font plus qu'une.== Par de tels mariages, beaucoup de gens de [[Yehudah|Yəhūdāh]] sont liés à [[Toviyyah-l-ʿAmmoni|TōviYYāh]] par serment (*Néhémie* 6:18).
 
 ## Voir aussi
 
-Sa maison : [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] son père.
+Sa maison : [[Toviyyah-l-ʿAmmoni|TōviYYāh]] son père.
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la famille de Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, chef d'armée de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, fils d'ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, fils de Məshèlèmyāhū]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, fils de MəshèlèmYāhū]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, présent à la fête du mur]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, père de Yishmāʿéʾl]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, père de ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, père de YishmāʿÉʾl]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 

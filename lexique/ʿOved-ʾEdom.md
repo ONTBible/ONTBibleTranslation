@@ -12,7 +12,7 @@
 
 ## Le **Shém**
 
-(*ʿOvéd ʾĔdōm* / עֹבֵד אֱדוֹם). Le nom veut dire « serviteur d'[[ʾEdom|ʾĔdōm]] ». [[ʾEdom|ʾĔdōm]] serait ici le nom d'un dieu. C'est aussi celui d'un peuple voisin de [[Yisraʾel|Yisřāʾél]].
+(*ʿOvéd ʾĔdōm* / עֹבֵד אֱדוֹם). Le nom veut dire « serviteur d'[[ʾEdom|ʾĔdōm]] ». [[ʾEdom|ʾĔdōm]] serait ici le nom d'un dieu. C'est aussi celui d'un peuple voisin de [[Yisraʾel|YisřāʾÉl]].
 
 ## Le coffre dont on a peur
 
@@ -28,7 +28,7 @@ La nouvelle arrive jusqu'au **mèlèkh**. ==Ce que [[Dawid|Dāwid]] voit chez ʿ
 
 ## Des lyres et des portes
 
-Un ʿOvéd ʾĔdōm participe à cette seconde montée. Il est parmi ceux qui jouent de la lyre (*1 Chroniques* 15:21). Il est aussi nommé avec [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəḥiyyāh]] comme portier du coffre (*1 Chroniques* 15:24).
+Un ʿOvéd ʾĔdōm participe à cette seconde montée. Il est parmi ceux qui jouent de la lyre (*1 Chroniques* 15:21). Il est aussi nommé avec [[Yeʿiʾel-portier-et-joueur-de-lyre|YəḥiYYāh]] comme portier du coffre (*1 Chroniques* 15:24).
 
 Une fois le coffre installé, il reste à son service. On le trouve parmi les musiciens d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 16:5). On le trouve encore aux portes, avec soixante-huit parents (*1 Chroniques* 16:38).
 
@@ -50,9 +50,9 @@ Bien plus tard, le **mèlèkh** [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] pille
 
 Sa maison : [[Yedutun|Yədūthūn]] son père.
 
-Ses frères : [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]], [[Gedalyahu-fils-de-Yedutun|Gədalyāhū]], [[Tseri|Tsəřī]], [[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]] et [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]].
+Ses frères : [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]], [[Gedalyahu-fils-de-Yedutun|GədalYāhū]], [[Tseri|Tsəřī]], [[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū]] et [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū]].
 
-Ses enfants : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] et [[Peʿulletay|Pəʿulləthay]].
+Ses enfants : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] et [[Peʿulletay|Pəʿulləthay]].
 
 ## D'où nous le savons
 

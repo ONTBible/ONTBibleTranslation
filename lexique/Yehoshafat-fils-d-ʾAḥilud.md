@@ -15,7 +15,7 @@
 
 ## Celui qui fait se souvenir
 
-Quand [[Dawid|Dāwid]] règne sur tout [[Yisraʾel|Yisřāʾél]], le texte dresse la liste des hommes qui l'entourent. [[Yoʾav|Yōʾāv]] commande l'armée. Yəhōshāfāt, lui, est *mazkīř* (*2 Samuel* 8:16).
+Quand [[Dawid|Dāwid]] règne sur tout [[Yisraʾel|YisřāʾÉl]], le texte dresse la liste des hommes qui l'entourent. [[Yoʾav|Yōʾāv]] commande l'armée. Yəhōshāfāt, lui, est *mazkīř* (*2 Samuel* 8:16).
 
 Ce mot vient du verbe « se souvenir ». Le *mazkīř* est celui qui rappelle. La Bible ne décrit pas son travail. On pense qu'il tenait le **mèlèkh** au courant des affaires, ou qu'il gardait la trace écrite de ce qui se faisait.
 

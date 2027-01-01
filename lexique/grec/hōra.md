@@ -29,7 +29,7 @@ Puis la phrase se retourne : « *L'*hōra *est venue, pour que le fils de l'hom
 
 ### Ce que l'hébreu y met
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 24 emplois ont pu être comparés. Quatorze rendent (*ʿéth* / עֵת | *hōra* / ὥρα), « le temps », le moment où une chose arrive. C'est ce mot qu'on lit chez [[Daniyyeʾl|Dāniyyéʾl]], quand il apprend que la vision est « *pour l'*ʿéth *de la fin* » (*Daniel* 8:17).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 24 emplois ont pu être comparés. Quatorze rendent (*ʿéth* / עֵת | *hōra* / ὥρα), « le temps », le moment où une chose arrive. C'est ce mot qu'on lit chez [[Daniyyeʾl|DāniyyÉʾl]], quand il apprend que la vision est « *pour l'*ʿéth *de la fin* » (*Daniel* 8:17).
 
 Une lettre a une expression proche : « *Petits enfants, c'est la dernière* hōra » (*1 Jean* 2:18).
 

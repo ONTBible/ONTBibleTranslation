@@ -24,9 +24,9 @@ Le texte ajoute une remarque d'apparence anodine : « *C'est pourquoi les **koh�
 
 Puis « *la main de **YHWH** fut lourde* » sur la ville (*1 Samuel* 5:6), et le coffre part pour [[Gat|Gath]].
 
-La ville reste dans la parole des **nəvīʾīm**. Quand le général de [[Sargon-melekh-d-ʾAshshur|Sařgōn]], **mèlèkh** d'[[ʾAssur|ʾAshshūř]], vient la prendre, [[Yeshaʿyahu|Yəshaʿyāhū]] marche trois ans nu et pieds nus, comme un captif, ==signe vivant== de ce qui attend [[Mitsřayim]] et [[Koush|Kūsh]], en qui l'on mettait sa confiance (*Ésaïe* 20:1-6). Les inscriptions de [[Sargon-melekh-d-ʾAshshur|Sařgōn]] racontent la même campagne. Azuru, le roi de la ville, avait cessé de payer le tribut. [[Sargon-melekh-d-ʾAshshur|Sařgōn]] assiégea ʾAshdōd, la prit, et ==y mit un gouverneur==. C'était vers 712 avant notre ère. Plus tôt, [[ʿUzziyyāhū]] avait abattu sa muraille (*2 Chroniques* 26:6). [[Tsefanyah|Tsəfanyāh]] annonce qu'on la chassera en plein midi (*Sophonie* 2:4).
+La ville reste dans la parole des **nəvīʾīm**. Quand le général de [[Sargon-melekh-d-ʾAshshur|Sařgōn]], **mèlèkh** d'[[ʾAssur|ʾAshshūř]], vient la prendre, [[Yeshaʿyahu|YəshaʿYāhū]] marche trois ans nu et pieds nus, comme un captif, ==signe vivant== de ce qui attend [[Mitsřayim]] et [[Koush|Kūsh]], en qui l'on mettait sa confiance (*Ésaïe* 20:1-6). Les inscriptions de [[Sargon-melekh-d-ʾAshshur|Sařgōn]] racontent la même campagne. Azuru, le roi de la ville, avait cessé de payer le tribut. [[Sargon-melekh-d-ʾAshshur|Sařgōn]] assiégea ʾAshdōd, la prit, et ==y mit un gouverneur==. C'était vers 712 avant notre ère. Plus tôt, [[ʿUzziYYāhū]] avait abattu sa muraille (*2 Chroniques* 26:6). [[Tsefanyah|TsəfanYāh]] annonce qu'on la chassera en plein midi (*Sophonie* 2:4).
 
-Au retour de l'exil, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] trouve des hommes de [[Yehudah|Yəhūdāh]] mariés à des femmes d'ʾAshdōd. « *La moitié de leurs fils parlait l'ʾashdōdīth, et ils ne savaient pas parler le yəhūdīth* » (*Néhémie* 13:23-24). Le verbe rendu par « savoir » est **nākhař**, celui par lequel ==on range une chose du dedans ou du dehors==. La ville est entrée dans les maisons par la bouche des enfants.
+Au retour de l'exil, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] trouve des hommes de [[Yehudah|Yəhūdāh]] mariés à des femmes d'ʾAshdōd. « *La moitié de leurs fils parlait l'ʾashdōdīth, et ils ne savaient pas parler le yəhūdīth* » (*Néhémie* 13:23-24). Le verbe rendu par « savoir » est **nākhař**, celui par lequel ==on range une chose du dedans ou du dehors==. La ville est entrée dans les maisons par la bouche des enfants.
 
 Dans la *Bəřīth Ḥădāshāh*, [[Filippos-un-des-Sept|Filippos]], après avoir quitté l'eunuque sur la route de [[ʿAzzāh]], « *se trouva à Azōtos* », et il annonça la bonne nouvelle de ville en ville le long de la côte (*Actes des apôtres* 8:40).
 
@@ -38,7 +38,7 @@ En face de (*ʾAshdōd* / אַשְׁדּוֹד), le grec (*Azōtos* / Ἄζωτ�
 
 ## Voir aussi
 
-Les cinq villes : [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshqəlōn]] et ʾAshdōd. Le champion qui tombe de même, sur sa face : [[Golyat|Golyāth]]. Le **nāvīʾ** qui marche nu pour elle : [[Yeshaʿyahu|Yəshaʿyāhū]].
+Les cinq villes : [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshqəlōn]] et ʾAshdōd. Le champion qui tombe de même, sur sa face : [[Golyat|Golyāth]]. Le **nāvīʾ** qui marche nu pour elle : [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## D'où nous le savons
 

@@ -20,7 +20,7 @@ Une telle ligne a existé. Dans un vieux conte égyptien, Sinouhé s'enfuit et a
 
 Il lui pose deux questions : « *d'où viens-tu, et où vas-tu ?* » Elle ne répond qu'à la première : « *je fuis devant [[Sarai|Sāřay]] ma maîtresse* » (16:8). ==Elle sait ce qu'elle quitte. Elle ne dit pas où elle va.==
 
-Plus tard, [[ʾAvřāhām]] campera « *entre [[Qādésh]] et Shūř* » (20:1), et les fils de [[Yishmāʿéʾl]] s'étendront jusque-là (25:18). Quand le peuple sortira de [[Mitsřayim]], c'est dans ce désert qu'il entrera d'abord : ==trois jours de marche, sans trouver d'eau== (*Exode* 15:22).
+Plus tard, [[ʾAvřāhām]] campera « *entre [[Qādésh]] et Shūř* » (20:1), et les fils de [[YishmāʿÉʾl]] s'étendront jusque-là (25:18). Quand le peuple sortira de [[Mitsřayim]], c'est dans ce désert qu'il entrera d'abord : ==trois jours de marche, sans trouver d'eau== (*Exode* 15:22).
 
 ## Voir aussi
 

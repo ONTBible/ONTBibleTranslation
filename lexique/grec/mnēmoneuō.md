@@ -22,7 +22,7 @@ Une femme qui accouche a de la peine. L'enfant né, « *elle ne se* mnēmoneuei
 
 ### Se rappeler ou mentionner
 
-Le verbe veut dire aussi « faire mention ». [[Yosef-fils-de-Yaʿaqov|Yōséf]], en mourant, « *au sujet de la sortie des fils de* [[Yisraʾel|Yisřāʾél]] emnēmoneusen » (*Hébreux* 11:22). Il en a parlé, car elle n'avait pas encore eu lieu.
+Le verbe veut dire aussi « faire mention ». [[Yosef-fils-de-Yaʿaqov|Yōséf]], en mourant, « *au sujet de la sortie des fils de* [[Yisraʾel|YisřāʾÉl]] emnēmoneusen » (*Hébreux* 11:22). Il en a parlé, car elle n'avait pas encore eu lieu.
 
 ## D'où nous le savons
 

@@ -1,4 +1,4 @@
-# Shəfatyāh, fils de Mattān
+# ShəfatYāh, fils de Mattān
 
 ## Prononciation
 
@@ -10,13 +10,13 @@
 
 ## Le **Shém**
 
-(*Shəfatyāh* / שְׁפַטְיָה) veut dire « **YHWH** a jugé ».
+(*ShəfatYāh* / שְׁפַטְיָה) veut dire « **YHWH** a jugé ».
 
 ## Quatre hommes devant le mèlèkh
 
-Shəfatyāh est le premier des quatre hauts responsables qui entendent [[Yirmeyahu|Yiřməyāhū]] parler au peuple (*Jérémie* 38:1). Selon eux, il décourage les soldats et ne cherche que le malheur de la ville. Ils demandent sa mort.
+ShəfatYāh est le premier des quatre hauts responsables qui entendent [[Yirmeyahu|YiřməYāhū]] parler au peuple (*Jérémie* 38:1). Selon eux, il décourage les soldats et ne cherche que le malheur de la ville. Ils demandent sa mort.
 
-Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] leur répond : « *Le voici, il est dans votre main* » (*Jérémie* 38:5). Ils ne le tuent pas de leurs mains : ils le laissent dans une citerne sans eau, où il s'enfonce dans la boue.
+Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] leur répond : « *Le voici, il est dans votre main* » (*Jérémie* 38:5). Ils ne le tuent pas de leurs mains : ils le laissent dans une citerne sans eau, où il s'enfonce dans la boue.
 
 ## Voir aussi
 
@@ -26,11 +26,11 @@ Sa maison : [[Mattan-pere-de-Shefatyah|Mattān]] son père.
 
 Cinq autres personnes le portent.
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh, ancêtre de 372 hommes revenus]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh, ancêtre de serviteurs de Shəlomoh]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh, fils de Dāwid]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh, fils de Mahălalʾél]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh, fils de Řəʿūʾél]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh, ancêtre de 372 hommes revenus]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh, ancêtre de serviteurs de Shəlomoh]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh, fils de Dāwid]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh, fils de MahălalʾÉl]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh, fils de ŘəʿūʾÉl]]
 
 ## D'où nous le savons
 

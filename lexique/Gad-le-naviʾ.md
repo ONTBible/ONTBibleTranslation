@@ -30,9 +30,9 @@ Gād revient le jour même : [[Dawid|Dāwid]] doit monter là et y bâtir un aut
 
 ## Ce qu'il a laissé
 
-*1 Chroniques* 29:29 dit où lire l'histoire de [[Dawid|Dāwid]]. Le verset cite les paroles de [[Shemuʾel|Shəmūʾél]], celles de [[Natan-le-naviʾ|Nāthān]] et celles de « Gād, le *ḥozèh* ». Nous n'avons plus de livre qui porte son nom.
+*1 Chroniques* 29:29 dit où lire l'histoire de [[Dawid|Dāwid]]. Le verset cite les paroles de [[Shemuʾel|ShəmūʾÉl]], celles de [[Natan-le-naviʾ|Nāthān]] et celles de « Gād, le *ḥozèh* ». Nous n'avons plus de livre qui porte son nom.
 
-Une autre trace reste dans la musique. Quand le **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]] remet en place les [[Lewi|Ləwiyyim]], avec leurs cymbales, leurs harpes et leurs lyres, il suit un ordre ancien. Cet ordre venait de [[Dawid|Dāwid]], de Gād et de [[Natan-le-naviʾ|Nāthān]] (*2 Chroniques* 29:25).
+Une autre trace reste dans la musique. Quand le **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]] remet en place les [[Lewi|Ləwiyyim]], avec leurs cymbales, leurs harpes et leurs lyres, il suit un ordre ancien. Cet ordre venait de [[Dawid|Dāwid]], de Gād et de [[Natan-le-naviʾ|Nāthān]] (*2 Chroniques* 29:25).
 
 ## Le même nom
 

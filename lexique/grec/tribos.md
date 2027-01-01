@@ -11,7 +11,7 @@
 
 À force de passer au même endroit, les pieds usent le sol et un chemin apparaît. C'est la (*tribos* / τρίβος), du verbe *tribō*, « frotter » : le sentier battu, celui que d'autres ont fait avant nous.
 
-Le mot ne paraît que dans une phrase, reprise par *Matthieu*, *Marc* et *Luc* pour parler de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *Préparez le chemin de* **YHWH**, *rendez droites ses* tribous » (*Marc* 1:3). Elle vient de [[Yeshaʿyahu|Yəshaʿyāhū]]. L'hébreu y a une seule voie, et une grande : (*məsillāh* / מְסִלָּה), la route aménagée, à tracer droite dans le désert « *pour notre* **ʾĔlohīm** » (*Ésaïe* 40:3).
+Le mot ne paraît que dans une phrase, reprise par *Matthieu*, *Marc* et *Luc* pour parler de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *Préparez le chemin de* **YHWH**, *rendez droites ses* tribous » (*Marc* 1:3). Elle vient de [[Yeshaʿyahu|YəshaʿYāhū]]. L'hébreu y a une seule voie, et une grande : (*məsillāh* / מְסִלָּה), la route aménagée, à tracer droite dans le désert « *pour notre* **ʾĔlohīm** » (*Ésaïe* 40:3).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, *tribos* rend surtout deux autres mots, 8 fois chacun sur 22 : (*ʾořaḥ* / אֹרַח | *tribos* / τρίβος), « chemin », et (*nəthīvāh* / נְתִיבָה | *tribos* / τρίβος), « sentier ».
 

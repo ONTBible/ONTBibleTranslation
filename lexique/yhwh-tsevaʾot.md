@@ -21,7 +21,7 @@ Le récit l'a déjà écrit une fois, au verset 3. Mais elle est ==la première 
 
 ## Quelles armées ?
 
-*Tsəvāʾōth*, ce sont des armées, des troupes rangées. [[Dawid|Dāwid]] l'explique à [[Golyat|Golyāth]] par les soldats de son propre camp : « **ʾĔlohīm** *des rangs* d'[[Yisraʾel|Yisřāʾél]] » (*1 Samuel* 17:45). Ailleurs, l'armée est celle des **shāmayim** (*1 Rois* 22:19). Au singulier, c'est *tsāvāʾ*. ==Le nom ne dit pas de quelles armées il s'agit.==
+*Tsəvāʾōth*, ce sont des armées, des troupes rangées. [[Dawid|Dāwid]] l'explique à [[Golyat|Golyāth]] par les soldats de son propre camp : « **ʾĔlohīm** *des rangs* d'[[Yisraʾel|YisřāʾÉl]] » (*1 Samuel* 17:45). Ailleurs, l'armée est celle des **shāmayim** (*1 Rois* 22:19). Au singulier, c'est *tsāvāʾ*. ==Le nom ne dit pas de quelles armées il s'agit.==
 
 ## Un nom, et le texte le dit
 
@@ -40,7 +40,7 @@ Les traducteurs grecs ont hésité aussi. Ils recopient le mot, *Sabaōth*, ou i
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Nous y avons compté les 260 emplois où les deux mots se suivent : 77 dans *Jérémie*, 62 dans *Ésaïe*, 53 dans *Zacharie*, 24 dans *Malachie*, 14 dans *Aggée*, 30 ailleurs. La forme longue s'y lit 18 fois avec *ʾĔlohé*, 4 fois avec *ʾĔlohīm*.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צָבָא. Ils tiennent la pensée des étoiles et des messagers comme armée de **YHWH** pour plus tardive que celle des rangs d'[[Yisraʾel|Yisřāʾél]].
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צָבָא. Ils tiennent la pensée des étoiles et des messagers comme armée de **YHWH** pour plus tardive que celle des rangs d'[[Yisraʾel|YisřāʾÉl]].
 - [Talmud de Babylone, *Bərākhōth* 31b](https://www.sefaria.org/Berakhot.31b) : Rabbi ʾÈlʿāzāř, sur [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]].
 - ==La Septante==, la traduction grecque ancienne, dans l'édition Brenton : [*1 Samuel* 1:3](https://ebible.org/grcbrent/1SA01.htm), *sabaōth* ; [*Amos* 5:27](https://ebible.org/grcbrent/AMO05.htm), *pantokratōr* ; [*Psaumes* 24:10](https://ebible.org/grcbrent/PSA023.htm) (23:10 en grec), *Kurios tōn dunameōn*.
 

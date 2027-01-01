@@ -25,7 +25,7 @@ Puis arrive le septième depuis l'**ʾĀdām**, et un verbe casse le rythme. Il 
 
 Il chemine ainsi trois cents ans. À la fin, le texte refuse son propre refrain. Il n'écrit pas *wa-yāmoth*, il mourut. Il écrit ==il n'était plus== — (*wə-ʾénènnū* / וְאֵינֶנּוּ), mot à mot *et il n'est pas là* — car **ʾĔlohīm** l'avait pris (Genèse 5:24). Le verbe est *lāqaḥ* (*lāqaḥ* / לָקַח), prendre, emporter.
 
-Le texte ne dit ni où, ni comment. Dans cette liste, ==il est le seul dont on ne dise pas qu'il mourut==. Un seul autre homme sera pris ainsi : [[ʾEliyyahu|ʾÉliyyāhū]], avec le même verbe (2 Rois 2:3), et il monte dans la tempête (2 Rois 2:11).
+Le texte ne dit ni où, ni comment. Dans cette liste, ==il est le seul dont on ne dise pas qu'il mourut==. Un seul autre homme sera pris ainsi : [[ʾEliyyahu|ʾÉliYYāhū]], avec le même verbe (2 Rois 2:3), et il monte dans la tempête (2 Rois 2:11).
 
 ## Le scribe des songes
 

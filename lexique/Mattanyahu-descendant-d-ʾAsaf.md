@@ -1,4 +1,4 @@
-# Mattanyāhū, descendant d'ʾĀsāf
+# MattanYāhū, descendant d'ʾĀsāf
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*Mattanyāhū* / מַתַּנְיָהוּ) veut dire « don de Yāhū ». Yāhū est une forme courte de **YHWH**.
+(*MattanYāhū* / מַתַּנְיָהוּ) veut dire « don de Yāhū ». Yāhū est une forme courte de **YHWH**.
 
 ## Un chantre au nettoyage
 
-La famille d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] chante au Temple depuis le temps de [[Dawid|Dāwid]]. Mais sous [[ʾAḥaz|ʾĀḥāz]] on a fermé les portes, et il n'y a plus de service. Quand [[Ḥizqiyyahu|Ḥizqiyyāhū]] rouvre la maison, Mattanyāhū et [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū]] viennent au nom de cette famille (*2 Chroniques* 29:13). Il faut d'abord vider et nettoyer. La musique reprend ensuite, avec les cymbales, les harpes et les lyres (*2 Chroniques* 29:25).
+La famille d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] chante au Temple depuis le temps de [[Dawid|Dāwid]]. Mais sous [[ʾAḥaz|ʾĀḥāz]] on a fermé les portes, et il n'y a plus de service. Quand [[Ḥizqiyyahu|ḤizqiYYāhū]] rouvre la maison, MattanYāhū et [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū]] viennent au nom de cette famille (*2 Chroniques* 29:13). Il faut d'abord vider et nettoyer. La musique reprend ensuite, avec les cymbales, les harpes et les lyres (*2 Chroniques* 29:25).
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Mattanyahu-fils-de-Heman|Mattanyāhū, fils de Hémān]]
+- [[Mattanyahu-fils-de-Heman|MattanYāhū, fils de Hémān]]
 
 ## D'où nous le savons
 

@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Nāthān* / נָתָן) — ==il a donné==. Le verbe *nāthan* (נָתַן), au passé, sans sujet. La forme pleine dirait qui donne : *Nəthanyāh*, ==**YHWH** a donné==, ou *Nəthanʾél*. Le nom bref garde le geste et tait le donateur.
+(*Nāthān* / נָתָן) — ==il a donné==. Le verbe *nāthan* (נָתַן), au passé, sans sujet. La forme pleine dirait qui donne : *NəthanYāh*, ==**YHWH** a donné==, ou *NəthanʾÉl*. Le nom bref garde le geste et tait le donateur.
 
 ## Ce que le texte en fait
 
@@ -25,7 +25,7 @@ Nāthān retourne et dit tout au roi. ==Le **nāvīʾ** avait répondu de lui-m�
 
 ### Tu es l'ʾīsh
 
-La seconde scène est la plus connue. [[Dāwid]] a pris [[Bat-Shevaʿ|Bath-Shèvaʿ]], l'**ʾishshāh** d'[[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], et fait tuer [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]]. **YHWH** ==envoie== Nāthān — le verbe *shālaḥ*, celui du **shālīaḥ** (*2 Samuel* 12:1).
+La seconde scène est la plus connue. [[Dāwid]] a pris [[Bat-Shevaʿ|Bath-Shèvaʿ]], l'**ʾishshāh** d'[[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], et fait tuer [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]]. **YHWH** ==envoie== Nāthān — le verbe *shālaḥ*, celui du **shālīaḥ** (*2 Samuel* 12:1).
 
 Nāthān ne commence pas par l'accusation. Il raconte ==une histoire de bêtes== : un riche aux troupeaux immenses, un pauvre qui n'avait qu'une petite brebis, qu'il nourrissait de son pain et qui dormait contre lui. Un voyageur arrive ; le riche prend la brebis du pauvre.
 
@@ -35,11 +35,11 @@ Nāthān ne commence pas par l'accusation. Il raconte ==une histoire de bêtes==
 
 ### Celui qui nomme, et celui qui fait roi
 
-Quand naît [[Shelomoh|Shəlomoh]], Nāthān est envoyé de nouveau, et par sa main l'enfant ==reçoit un second nom== : [[Shelomoh|Yədīdəyāh]], ==l'aimé de *Yāh*== (*2 Samuel* 12:25). À la fin, le roi est vieux, et [[ʾĂdoniyyāh]] se fait déjà acclamer. C'est Nāthān qui monte le plan avec [[Bat-Shevaʿ|Bath-Shèvaʿ]], qui entre chez le roi au bon moment, et qui ==oint [[Shelomoh|Shəlomoh]] avec [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] le **kohén**== à la source du [[Gīḥōn]] (*1 Rois* 1:11-45). Le **nāvīʾ** qui avait dit non à une maison de pierre ==fait le roi qui la bâtira==.
+Quand naît [[Shelomoh|Shəlomoh]], Nāthān est envoyé de nouveau, et par sa main l'enfant ==reçoit un second nom== : [[Shelomoh|YədīdəYāh]], ==l'aimé de *Yāh*== (*2 Samuel* 12:25). À la fin, le roi est vieux, et [[ʾĂdoniYYāh]] se fait déjà acclamer. C'est Nāthān qui monte le plan avec [[Bat-Shevaʿ|Bath-Shèvaʿ]], qui entre chez le roi au bon moment, et qui ==oint [[Shelomoh|Shəlomoh]] avec [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] le **kohén**== à la source du [[Gīḥōn]] (*1 Rois* 1:11-45). Le **nāvīʾ** qui avait dit non à une maison de pierre ==fait le roi qui la bâtira==.
 
 ## Trois titres dans un verset
 
-Les *Chroniques* disent où sont écrits les actes de [[Dāwid]] : dans les paroles de [[Shemuʾel|Shəmūʾél]] le **řoʾèh**, dans les paroles de Nāthān le **nāvīʾ**, dans les paroles de Gad le **ḥozèh** (*1 Chroniques* 29:29). ==Trois hommes, trois titres, un seul règne.== Le livre de Nāthān ne nous est pas parvenu.
+Les *Chroniques* disent où sont écrits les actes de [[Dāwid]] : dans les paroles de [[Shemuʾel|ShəmūʾÉl]] le **řoʾèh**, dans les paroles de Nāthān le **nāvīʾ**, dans les paroles de Gad le **ḥozèh** (*1 Chroniques* 29:29). ==Trois hommes, trois titres, un seul règne.== Le livre de Nāthān ne nous est pas parvenu.
 
 Le titre du *Psaume* 51 le nomme encore : ==quand Nāthān le **nāvīʾ** vint à lui==, après que [[Dāwid]] fut venu à [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*Psaumes* 51:2). Le même verbe, *bōʾ*, « venir », sert pour les deux venues.
 

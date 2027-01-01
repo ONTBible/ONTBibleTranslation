@@ -1,4 +1,4 @@
-# Yəmūʾél
+# YəmūʾÉl
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Yəmūʾél* / יְמוּאֵל). On ne sait pas ce que ce nom veut dire. On y reconnaît seulement la fin, **ʾÉl**, « Dieu ».
+(*YəmūʾÉl* / יְמוּאֵל). On ne sait pas ce que ce nom veut dire. On y reconnaît seulement la fin, **ʾÉl**, « Dieu ».
 
 ## Un homme, deux noms
 
-Yəmūʾél est le premier fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Il s'appelle ainsi dans la liste de ceux qui descendent à [[Mitsrayim|Mitsřayim]] (*Genèse* 46:10), puis dans la liste des familles (*Exode* 6:15).
+YəmūʾÉl est le premier fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Il s'appelle ainsi dans la liste de ceux qui descendent à [[Mitsrayim|Mitsřayim]] (*Genèse* 46:10), puis dans la liste des familles (*Exode* 6:15).
 
 Dans les deux autres listes, le premier fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] s'appelle Nəmūʾél (*Nombres* 26:12 ; *1 Chroniques* 4:24). Une seule lettre change, au début. Tout indique qu'il s'agit du même homme, mais le texte ne dit pas quelle forme est la première.
 

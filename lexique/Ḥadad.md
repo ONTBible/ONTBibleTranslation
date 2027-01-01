@@ -13,15 +13,15 @@
 
 ## Le huitième des douze
 
-[[Yishmaʿeʾl|Yishmāʿéʾl]], le fils qu'[[ʾAvraham|ʾAvřāhām]] a eu de [[Hagar|Hāgāř]], a douze fils. Ḥădad est le huitième (*Genèse* 25:15). Chacun donne son nom à un groupe, avec ses villages et ses campements : « *douze chefs, selon leurs peuples* » (*Genèse* 25:16).
+[[Yishmaʿeʾl|YishmāʿÉʾl]], le fils qu'[[ʾAvraham|ʾAvřāhām]] a eu de [[Hagar|Hāgāř]], a douze fils. Ḥădad est le huitième (*Genèse* 25:15). Chacun donne son nom à un groupe, avec ses villages et ses campements : « *douze chefs, selon leurs peuples* » (*Genèse* 25:16).
 
 La liste s'arrête là pour lui. Elle est recopiée dans *1 Chroniques* 1:30. Attention à ne pas le confondre avec les Hădad d'[[ʾEdom|ʾĔdōm]] : en hébreu, la première lettre n'est pas la même.
 
 ## Voir aussi
 
-Sa maison : [[Yishmaʿeʾl|Yishmāʿéʾl]] son père.
+Sa maison : [[Yishmaʿeʾl|YishmāʿÉʾl]] son père.
 
-Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## D'où nous le savons
 

@@ -13,7 +13,7 @@
 
 ## Au milieu des onze
 
-ʿAttay est « *le sixième* » (*1 Chroniques* 12:12 (12:11)). Il y a cinq chefs devant lui et cinq derrière. [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél]] le suit.
+ʿAttay est « *le sixième* » (*1 Chroniques* 12:12 (12:11)). Il y a cinq chefs devant lui et cinq derrière. [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl]] le suit.
 
 En arrivant du [[Yarden|Yařdén]], la troupe de [[Gad-fils-de-Yaʿaqov|Gād]] a mis en fuite les gens des vallées, « *à l'orient et à l'occident* » (*1 Chroniques* 12:16 (12:15)). [[Dawid|Dāwid]] les voit donc venir avec une réputation déjà faite. Un autre [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], plus ancien, avait pour père un serviteur de [[Mitsrayim|Mitsřayim]] (*1 Chroniques* 2:34-35).
 

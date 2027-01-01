@@ -14,7 +14,7 @@
 
 ## Un arrière-petit-fils du voyage
 
-Quand [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] part pour [[Mitsrayim|Mitsřayim]], il emmène ses fils et ses petits-fils. Ḥèvèř est encore d'une génération après : il est fils de [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], lui-même fils d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. La liste ne nomme que quatre personnes de cette génération : lui, son frère [[Malkiʾel|Malkīʾél]] et les deux fils de [[Perets-fils-de-Yehudah|Pèřèts]] (*Genèse* 46:12 et 46:17).
+Quand [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] part pour [[Mitsrayim|Mitsřayim]], il emmène ses fils et ses petits-fils. Ḥèvèř est encore d'une génération après : il est fils de [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], lui-même fils d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. La liste ne nomme que quatre personnes de cette génération : lui, son frère [[Malkiʾel|MalkīʾÉl]] et les deux fils de [[Perets-fils-de-Yehudah|Pèřèts]] (*Genèse* 46:12 et 46:17).
 
 ## Sa maison
 
@@ -26,7 +26,7 @@ Au bord du [[Yarden|Yařdén]], ses descendants forment un clan de la tribu d'[[
 
 Sa maison : [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]] son père.
 
-Son frère : [[Malkiʾel|Malkīʾél]].
+Son frère : [[Malkiʾel|MalkīʾÉl]].
 
 Ses enfants : [[Yaflet|Yaflét]], [[Shomer-fils-de-Ḥever|Shōméř]], [[Ḥotam-fils-de-Ḥever|Ḥōthām]] et [[Shuʿaʾ-fille-de-Ḥever|Shūʿāʾ]].
 

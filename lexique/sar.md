@@ -54,11 +54,11 @@ Traduire « prince » fait entendre une naissance là où le texte dit ==une c
 
 ### Le même mot pour ce qu'on ne voit pas
 
-Au premier chapitre de *Daniel*, un fonctionnaire de cour donne des noms nouveaux à [[Daniyyeʾl|Dāniyyéʾl]] et à ses compagnons. C'est le **sař** des eunuques (*sař ha-sāřīsīm* / שַׂר הַסָּרִיסִים), *Daniel* 1:7. Le livre l'appelle ainsi six fois.
+Au premier chapitre de *Daniel*, un fonctionnaire de cour donne des noms nouveaux à [[Daniyyeʾl|DāniyyÉʾl]] et à ses compagnons. C'est le **sař** des eunuques (*sař ha-sāřīsīm* / שַׂר הַסָּרִיסִים), *Daniel* 1:7. Le livre l'appelle ainsi six fois.
 
-Au dixième chapitre, un envoyé parle à [[Daniyyeʾl|Dāniyyéʾl]] : « *le **sař** de la **malkhūth** de [[Paras|Pāřas]] s'est tenu contre moi vingt et un jours ; et voici, [[Mīkhāʾél]], l'un des premiers **sāřīm**, est venu m'aider* » (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13.
+Au dixième chapitre, un envoyé parle à [[Daniyyeʾl|DāniyyÉʾl]] : « *le **sař** de la **malkhūth** de [[Paras|Pāřas]] s'est tenu contre moi vingt et un jours ; et voici, [[MīkhāʾÉl]], l'un des premiers **sāřīm**, est venu m'aider* » (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13.
 
-Puis : « *je vais retourner combattre le **sař** de [[Paras|Pāřas]] ; et quand je sortirai, voici, le **sař** de [[Yāwān]] viendra* », *Daniel* 10:20. Et [[Mīkhāʾél]] reçoit deux titres : « *votre **sař*** » (*sařkhèm* / שַׂרְכֶם), *Daniel* 10:21, et « *le grand **sař**, qui se tient sur les fils de ton peuple* » (*ha-sař ha-gādōl* / הַשַּׂר הַגָּדוֹל), *Daniel* 12:1.
+Puis : « *je vais retourner combattre le **sař** de [[Paras|Pāřas]] ; et quand je sortirai, voici, le **sař** de [[Yāwān]] viendra* », *Daniel* 10:20. Et [[MīkhāʾÉl]] reçoit deux titres : « *votre **sař*** » (*sařkhèm* / שַׂרְכֶם), *Daniel* 10:21, et « *le grand **sař**, qui se tient sur les fils de ton peuple* » (*ha-sař ha-gādōl* / הַשַּׂר הַגָּדוֹל), *Daniel* 12:1.
 
 ==Le livre ne change pas de mot en changeant d'étage.== Ce qu'est le **sař** de [[Paras|Pāřas]], le texte ne le dit pas : ni sa nature, ni ce qui le relie aux rois de [[Paras|Pāřas]] que le même verset nomme. Il dit seulement ce que le mot dit toujours : une charge sur un domaine. Ici, le domaine est un peuple.
 

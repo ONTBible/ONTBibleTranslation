@@ -11,7 +11,7 @@
 
 Les traducteurs grecs avaient devant eux un mot hébreu, *tsəvāʾōth*, « armées ». ==Ils l'ont parfois recopié tel quel, son pour son== : (*tsəvāʾōth* / צְבָאוֹת | *Sabaōth* / Σαβαώθ). La Septante le fait 52 fois, surtout dans *Ésaïe*. Ailleurs elle traduit, par « tout-puissant » ou par « Seigneur des puissances ».
 
-[[Dawid|Dāwid]] dit à [[Golyat|Golyāth]] ce qu'il met sous ce titre : « *au* **Shém** *de* **YHWH** *des armées*, **ʾĔlohīm** *des lignes de* [[Yisraʾel|Yisřāʾél]] » (*1 Samuel* 17:45).
+[[Dawid|Dāwid]] dit à [[Golyat|Golyāth]] ce qu'il met sous ce titre : « *au* **Shém** *de* **YHWH** *des armées*, **ʾĔlohīm** *des lignes de* [[Yisraʾel|YisřāʾÉl]] » (*1 Samuel* 17:45).
 
 Les deux emplois du Nouveau Testament gardent le mot hébreu. [[Shaʾul-de-Tarsos|Shāʾūl]] cite *Ésaïe* 1:9 : « *si* **YHWH** Sabaōth *ne nous avait laissé une semence* […] » (*Romains* 9:29). Et la lettre de *Jacques* dénonce un salaire retenu : les cris des moissonneurs « *sont entrés dans les oreilles du Seigneur* Sabaōth » (*Jacques* 5:4).
 

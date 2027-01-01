@@ -1,4 +1,4 @@
-# Yōʾél, fils de Pəthūʾél
+# YōʾÉl, fils de PəthūʾÉl
 
 ## Prononciation
 
@@ -8,15 +8,15 @@
 
 ## Le **Shém**
 
-(*Yōʾél* / יוֹאֵל) — deux noms divins accolés. *Yo-*, la forme brève du Nom qui ouvre tant de **shémōth**, et **ʾÉl**. ==**YHWH** est **ʾÉl**.== C'est la lecture la plus courante ; quelques savants cherchent le nom ailleurs, du côté du phénicien ou de l'arabe.
+(*YōʾÉl* / יוֹאֵל) — deux noms divins accolés. *Yo-*, la forme brève du Nom qui ouvre tant de **shémōth**, et **ʾÉl**. ==**YHWH** est **ʾÉl**.== C'est la lecture la plus courante ; quelques savants cherchent le nom ailleurs, du côté du phénicien ou de l'arabe.
 
-C'est le nom d'[[ʾÉliyyāhū]] ==à l'envers==. Lui dit [[ʾEliyyahu|ʾÉliyyāhū]], mon **ʾÉl**, c'est **YHWH**. Celui-ci dit *Yōʾél* : **YHWH**, c'est **ʾÉl**. Les deux mêmes pièces, dans l'autre ordre, et ==la même phrase==.
+C'est le nom d'[[ʾÉliYYāhū]] ==à l'envers==. Lui dit [[ʾEliyyahu|ʾÉliYYāhū]], mon **ʾÉl**, c'est **YHWH**. Celui-ci dit *YōʾÉl* : **YHWH**, c'est **ʾÉl**. Les deux mêmes pièces, dans l'autre ordre, et ==la même phrase==.
 
 ## Un nom très porté
 
-Le texte hébreu l'écrit pour ==une douzaine d'hommes au moins==, presque tous dans les listes des *Chroniques*, d'*ʿÈzřāʾ* et de *Nəḥèmyāh* : des [[Lewi|Ləwiyyim]], des chefs de famille, un guerrier de [[Dāwid]]. Le premier qu'on rencontre est ==le fils aîné de [[Shemuʾel|Shəmūʾél]]==, établi juge à [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]] avec son frère, et qui ==prend des présents et fait plier le droit== (*1 Samuel* 8:2-3). C'est à cause de lui et de son frère que le peuple demande un roi.
+Le texte hébreu l'écrit pour ==une douzaine d'hommes au moins==, presque tous dans les listes des *Chroniques*, d'*ʿÈzřāʾ* et de *NəḥèmYāh* : des [[Lewi|Ləwiyyim]], des chefs de famille, un guerrier de [[Dāwid]]. Le premier qu'on rencontre est ==le fils aîné de [[Shemuʾel|ShəmūʾÉl]]==, établi juge à [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]] avec son frère, et qui ==prend des présents et fait plier le droit== (*1 Samuel* 8:2-3). C'est à cause de lui et de son frère que le peuple demande un roi.
 
-Celui dont on parle ici est ==le **nāvīʾ**==, fils de [[Petuʾel|Pəthūʾél]] (*Joël* 1:1).
+Celui dont on parle ici est ==le **nāvīʾ**==, fils de [[Petuʾel|PəthūʾÉl]] (*Joël* 1:1).
 
 ## Un livre sans date
 
@@ -38,23 +38,23 @@ Puis la promesse : « *après cela, je répandrai ma* **řūaḥ** *sur tout* *
 
 Et il descend encore d'un cran, vers ceux qu'on ne compte pas : ==même sur les serviteurs et sur les servantes== — les *shəfāḥōth*, le pluriel de **shifḥāh** (*Joël* 3:2 (2:29)). Ceux qui appartiennent à la maison d'un autre.
 
-Le jour de Shāvuʿoth, à [[Yerushalayim|Yəřūshālayim]], [[Kéfāʾ]] se lève et dit : ==« *c'est ce qui a été dit par le* **nāvīʾ** *Yōʾél* »== (*Actes des apôtres* 2:16-21). La *Bəřīth Ḥădāshāh* ne le nomme que là. [[Shaʾul-de-Tarsos|Shāʾūl]] cite pourtant, sans le nommer, la phrase qui ferme cette promesse : quiconque appellera le **shém** de **YHWH** s'échappera — *yimmālét* (*Joël* 3:5 (2:32)). Le grec dit *sōthēsetai*, « *sera délivré* » (*Romains* 10:13).
+Le jour de Shāvuʿoth, à [[Yerushalayim|Yəřūshālayim]], [[Kéfāʾ]] se lève et dit : ==« *c'est ce qui a été dit par le* **nāvīʾ** *YōʾÉl* »== (*Actes des apôtres* 2:16-21). La *Bəřīth Ḥădāshāh* ne le nomme que là. [[Shaʾul-de-Tarsos|Shāʾūl]] cite pourtant, sans le nommer, la phrase qui ferme cette promesse : quiconque appellera le **shém** de **YHWH** s'échappera — *yimmālét* (*Joël* 3:5 (2:32)). Le grec dit *sōthēsetai*, « *sera délivré* » (*Romains* 10:13).
 
 ## Le livre qui porte son nom
 
-*Yōʾél*, le deuxième des Douze, que l'ONT range dans les **Nəvīʾīm**.
+*YōʾÉl*, le deuxième des Douze, que l'ONT range dans les **Nəvīʾīm**.
 
 ## En grec
 
 *i-o-ÈL* — on appuie sur *ÈL*.
 
-Le grec écrit (*Iōēl* / Ἰωήλ) pour (*Yōʾél* / יוֹאֵל). Il n'a pas de lettre pour l'arrêt de la voix, *ʾ*, au milieu du nom : les deux voyelles se suivent. Rien n'est ajouté à la fin.
+Le grec écrit (*Iōēl* / Ἰωήλ) pour (*YōʾÉl* / יוֹאֵל). Il n'a pas de lettre pour l'arrêt de la voix, *ʾ*, au milieu du nom : les deux voyelles se suivent. Rien n'est ajouté à la fin.
 
 En hébreu, ces deux moitiés sont deux noms divins. Le grec garde leurs sons, mais ne les fait plus reconnaître.
 
 ## Voir aussi
 
-Son nom à l'envers : [[ʾÉliyyāhū]].
+Son nom à l'envers : [[ʾÉliYYāhū]].
 
 Le livre qui lui répond presque mot pour mot : [[Yōnāh]].
 
@@ -64,19 +64,19 @@ Celui qui le cite : [[Kéfāʾ]].
 
 Treize autres personnes le portent.
 
-- [[Yoʾel-de-la-famille-de-Nevo|Yōʾél de la famille de Nəvō]]
-- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél, chef dans la tribu de Gād]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél, chef dans la tribu de Shimʿōn]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél, chef des fils de Géřəshōm]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél, fils de Pədāyāhū]]
-- [[Yoʾel-fils-de-Shemuʾel|Yōʾél, fils de Shəmūʾél]]
-- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél, fils de Yizřaḥyāh]]
-- [[Yoʾel-fils-de-Zikhri|Yōʾél, fils de Zikhřī]]
-- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél, fils de ʿĂzařyāhū]]
-- [[Yoʾel-frere-de-Natan|Yōʾél, frère de Nāthān]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél, gardien des trésors avec Zéthām]]
-- [[Yoʾel-pere-de-Shemaʿ|Yōʾél, père de Shèmaʿ]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél, père de Shəmaʿyāh]]
+- [[Yoʾel-de-la-famille-de-Nevo|YōʾÉl de la famille de Nəvō]]
+- [[Yoʾel-chef-dans-la-tribu-de-Gad|YōʾÉl, chef dans la tribu de Gād]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|YōʾÉl, chef dans la tribu de Shimʿōn]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl, chef des fils de Géřəshōm]]
+- [[Yoʾel-fils-de-Pedayahu|YōʾÉl, fils de PədāYāhū]]
+- [[Yoʾel-fils-de-Shemuʾel|YōʾÉl, fils de ShəmūʾÉl]]
+- [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl, fils de YizřaḥYāh]]
+- [[Yoʾel-fils-de-Zikhri|YōʾÉl, fils de Zikhřī]]
+- [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl, fils de ʿĂzařYāhū]]
+- [[Yoʾel-frere-de-Natan|YōʾÉl, frère de Nāthān]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl, gardien des trésors avec Zéthām]]
+- [[Yoʾel-pere-de-Shemaʿ|YōʾÉl, père de Shèmaʿ]]
+- [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl, père de ShəmaʿYāh]]
 
 ## D'où nous le savons
 

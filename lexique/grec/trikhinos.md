@@ -14,7 +14,7 @@ De *thrix*, le poil ou le cheveu, le grec tire (*trikhinos* / τρίχινος) 
 
 Quand le sixième sceau s'ouvre, « *le soleil devint noir comme un sac* trikhinos, *et la lune entière devint comme du sang* » (*Apocalypse* 6:12). Le tissu donne la couleur.
 
-Chez [[Zekharyah-le-naviʾ|Zəkhařyāh]], le manteau de poil est l'habit des **nəvīʾīm**. Un jour vient, dit-il, où ils ne le mettront plus pour tromper (*Zacharie* 13:4).
+Chez [[Zekharyah-le-naviʾ|ZəkhařYāh]], le manteau de poil est l'habit des **nəvīʾīm**. Un jour vient, dit-il, où ils ne le mettront plus pour tromper (*Zacharie* 13:4).
 
 ## D'où nous le savons
 

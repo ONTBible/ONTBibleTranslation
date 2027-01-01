@@ -21,7 +21,7 @@ Le verbe suit le mouvement jusqu'au bout. La belle-mère de [[Kefaʾ|Shimʿōn]]
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, *egeirō* rend 13 fois sur 26 (*qūm* / קוּם | *egeirō* / ἐγείρω), se lever, tenir debout. Avec ce verbe, l'hébreu dit que **YHWH** « fait se lever » des **shofətīm** pour son peuple (*Juges* 2:18).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parle ainsi dans une synagogue : **ʾĔlohīm** « *leur* suscita [[Dawid|Dāwid]] *pour roi* » (*Actes* 13:22). [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] chante qu'il « *a* fait lever *pour nous une corne de délivrance* » (*Luc* 1:69).
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle ainsi dans une synagogue : **ʾĔlohīm** « *leur* suscita [[Dawid|Dāwid]] *pour roi* » (*Actes* 13:22). [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] chante qu'il « *a* fait lever *pour nous une corne de délivrance* » (*Luc* 1:69).
 
 ### Relever les morts
 

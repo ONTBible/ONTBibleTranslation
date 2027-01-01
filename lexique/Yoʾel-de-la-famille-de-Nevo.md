@@ -1,4 +1,4 @@
-# Yōʾél de la famille de Nəvō
+# YōʾÉl de la famille de Nəvō
 
 ## Prononciation
 
@@ -8,29 +8,29 @@
 
 ## Le **Shém**
 
-(*Yōʾél* / יוֹאֵל) veut dire « **YHWH** est Dieu ».
+(*YōʾÉl* / יוֹאֵל) veut dire « **YHWH** est Dieu ».
 
 ## Comme le nāvīʾ
 
-Quatorze hommes s'appellent Yōʾél dans la Bible. Le plus connu est [[Yoʾel|Yōʾél]] le **nāvīʾ**, un homme qui porte la parole de **YHWH** ; un livre a gardé ce qu'il a dit. Celui-ci vient de [[Nevo|Nəvō]], un petit groupe de 52 hommes au premier retour de [[Bavel|Bāvèl]] (*Esdras* 2:29). Il est l'avant-dernier de toute la liste des hommes mariés à des étrangères (*Esdras* 10:43). [[Benayah-de-la-famille-de-Nevo|Bənāyāh]] seul vient après lui.
+Quatorze hommes s'appellent YōʾÉl dans la Bible. Le plus connu est [[Yoʾel|YōʾÉl]] le **nāvīʾ**, un homme qui porte la parole de **YHWH** ; un livre a gardé ce qu'il a dit. Celui-ci vient de [[Nevo|Nəvō]], un petit groupe de 52 hommes au premier retour de [[Bavel|Bāvèl]] (*Esdras* 2:29). Il est l'avant-dernier de toute la liste des hommes mariés à des étrangères (*Esdras* 10:43). [[Benayah-de-la-famille-de-Nevo|BənāYāh]] seul vient après lui.
 
 ## Le même nom
 
 Treize autres personnes le portent.
 
-- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél, chef dans la tribu de Gād]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél, chef dans la tribu de Shimʿōn]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél, chef des fils de Géřəshōm]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél, fils de Pədāyāhū]]
-- [[Yoʾel|Yōʾél, fils de Pəthūʾél]]
-- [[Yoʾel-fils-de-Shemuʾel|Yōʾél, fils de Shəmūʾél]]
-- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél, fils de Yizřaḥyāh]]
-- [[Yoʾel-fils-de-Zikhri|Yōʾél, fils de Zikhřī]]
-- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél, fils de ʿĂzařyāhū]]
-- [[Yoʾel-frere-de-Natan|Yōʾél, frère de Nāthān]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél, gardien des trésors avec Zéthām]]
-- [[Yoʾel-pere-de-Shemaʿ|Yōʾél, père de Shèmaʿ]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél, père de Shəmaʿyāh]]
+- [[Yoʾel-chef-dans-la-tribu-de-Gad|YōʾÉl, chef dans la tribu de Gād]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|YōʾÉl, chef dans la tribu de Shimʿōn]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl, chef des fils de Géřəshōm]]
+- [[Yoʾel-fils-de-Pedayahu|YōʾÉl, fils de PədāYāhū]]
+- [[Yoʾel|YōʾÉl, fils de PəthūʾÉl]]
+- [[Yoʾel-fils-de-Shemuʾel|YōʾÉl, fils de ShəmūʾÉl]]
+- [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl, fils de YizřaḥYāh]]
+- [[Yoʾel-fils-de-Zikhri|YōʾÉl, fils de Zikhřī]]
+- [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl, fils de ʿĂzařYāhū]]
+- [[Yoʾel-frere-de-Natan|YōʾÉl, frère de Nāthān]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl, gardien des trésors avec Zéthām]]
+- [[Yoʾel-pere-de-Shemaʿ|YōʾÉl, père de Shèmaʿ]]
+- [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl, père de ShəmaʿYāh]]
 
 ## D'où nous le savons
 

@@ -21,7 +21,7 @@ Il peut encore servir pour un choix qui demande du discernement : [[Yitro|Yithř
 
 ## Trois mots dans un verset
 
-À la fin de la vie de [[Dawid|Dāwid]], le chroniqueur renvoie à ses sources, et il donne à chacun son titre : « *les paroles de [[Shemuʾel|Shəmūʾél]] le **řoʾèh**, les paroles de [[Natan-le-naviʾ|Nāthān]] le **nāvīʾ**, les paroles de [[Gad-le-naviʾ|Gād]] le **ḥozèh*** » (*1 Chroniques* 29:29).
+À la fin de la vie de [[Dawid|Dāwid]], le chroniqueur renvoie à ses sources, et il donne à chacun son titre : « *les paroles de [[Shemuʾel|ShəmūʾÉl]] le **řoʾèh**, les paroles de [[Natan-le-naviʾ|Nāthān]] le **nāvīʾ**, les paroles de [[Gad-le-naviʾ|Gād]] le **ḥozèh*** » (*1 Chroniques* 29:29).
 
 Les trois mots y sont, côte à côte, et le texte ne dit pas ce qui les sépare. Un même homme peut en porter deux : [[Gad-le-naviʾ|Gād]] est « *le **nāvīʾ**, le **ḥozèh** de [[Dawid|Dāwid]]* » (*2 Samuel* 24:11). Et [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] est appelé **ḥozèh** par le **kohén** qui veut le chasser (*Amos* 7:12).
 
@@ -32,7 +32,7 @@ Le texte ne le dit pas, et l'on en discute.
 - ==Peut-être rien.== *Ésaïe* 30:10 les met en parallèle, comme deux voisins : « *ils disent aux* řoʾīm *: ne voyez pas ; et aux* ḥozīm *: ne contemplez pas pour nous des choses droites* ». Les dictionnaires modernes les tiennent pour synonymes.
 - ==Peut-être le regard.== Malbim, au dix-neuvième siècle, part des deux verbes. *Ḥāzāh* se dit de ce qu'on voit par les yeux du dedans, et le **ḥozèh** contemple ce que **YHWH** montre. Le **řoʾèh**, lui, voit de ses yeux de chair ce qui se passe entre les gens.
 
-Bien des versets vont dans le sens de Malbim. *Ḥāzāh* donne *ḥāzōn*, la vision, le premier mot du livre de [[Yeshaʿyahu|Yəshaʿyāhū]] (*Ésaïe* 1:1). Et [[Bilʿam|Bilʿām]] contemple « *tombé, les yeux découverts* » (*Nombres* 24:4). Au **řoʾèh**, au contraire, on vient demander où sont des ânesses perdues (*1 Samuel* 9:6-11).
+Bien des versets vont dans le sens de Malbim. *Ḥāzāh* donne *ḥāzōn*, la vision, le premier mot du livre de [[Yeshaʿyahu|YəshaʿYāhū]] (*Ésaïe* 1:1). Et [[Bilʿam|Bilʿām]] contemple « *tombé, les yeux découverts* » (*Nombres* 24:4). Au **řoʾèh**, au contraire, on vient demander où sont des ânesses perdues (*1 Samuel* 9:6-11).
 
 Même alors, l'un n'est pas au-dessus de l'autre. Ce serait ==une autre profondeur de regard==, non un autre rang.
 

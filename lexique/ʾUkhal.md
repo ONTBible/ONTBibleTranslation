@@ -14,7 +14,7 @@
 
 ## Un nom ou un verbe ?
 
-[[ʾAgur|ʾĀgūř]], un sage dont on ne connaît que la page qu'il a laissée, s'adresse à deux personnes. D'abord [[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾél]], qu'il appelle deux fois. Puis ʾUkhāl, une seule fois, en dernier (*Proverbes* 30:1). Ce sont peut-être ses élèves.
+[[ʾAgur|ʾĀgūř]], un sage dont on ne connaît que la page qu'il a laissée, s'adresse à deux personnes. D'abord [[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾÉl]], qu'il appelle deux fois. Puis ʾUkhāl, une seule fois, en dernier (*Proverbes* 30:1). Ce sont peut-être ses élèves.
 
 L'hébreu ancien s'écrivait sans voyelles. Avec d'autres voyelles, les lettres de ʾUkhāl donnent un verbe : « et je suis à bout ». La phrase ne nommerait alors personne. Les deux lectures existent, et rien d'autre dans la Bible ne permet de choisir.
 

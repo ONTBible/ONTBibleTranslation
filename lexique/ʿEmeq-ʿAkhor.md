@@ -15,7 +15,7 @@
 
 ## Le tas de pierres
 
-[[Yeriḥo|Yəřīḥō]] est tombée. Rien ne devait y être pris. Un homme, [[ʿAkhan|ʿĀkhān]], a caché sous sa tente un manteau, de l'argent et de l'or. À cause de lui, [[Yisraʾel|Yisřāʾél]] perd la bataille suivante, devant [[ʿAi|ʿAy]].
+[[Yeriḥo|Yəřīḥō]] est tombée. Rien ne devait y être pris. Un homme, [[ʿAkhan|ʿĀkhān]], a caché sous sa tente un manteau, de l'argent et de l'or. À cause de lui, [[Yisraʾel|YisřāʾÉl]] perd la bataille suivante, devant [[ʿAi|ʿAy]].
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] le fait monter dans cette vallée, avec les siens et tout ce qu'il a. Il lui dit : « *Pourquoi nous as-tu troublés ? **YHWH** te troublera en ce jour* » (*Josué* 7:25). On le lapide. Le texte ajoute qu'on « *les* » brûle et qu'on « *les* » lapide : les siens aussi, semble-t-il. On élève sur lui un grand tas de pierres. ==Le verbe devient le nom du lieu.==
 

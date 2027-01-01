@@ -10,7 +10,7 @@
 
 Un homme se tient en hauteur et surveille le pays. C'est le (*skopos* / σκοπός), le guetteur. Le même mot désigne aussi ce que l'œil fixe : la marque, le but.
 
-La Septante, la traduction grecque de la Bible hébraïque, connaît surtout l'homme. Dans 17 emplois comparés sur 19, l'hébreu a (*tsāfāh* / צָפָה | *skopos* / σκοπός), guetter. Ainsi le guetteur « *debout sur la tour* » de [[Yizreʿeʾl|Yizřəʿèʾl]] (*2 Rois* 9:17).
+La Septante, la traduction grecque de la Bible hébraïque, connaît surtout l'homme. Dans 17 emplois comparés sur 19, l'hébreu a (*tsāfāh* / צָפָה | *skopos* / σκοπός), guetter. Ainsi le guetteur « *debout sur la tour* » de [[Yizreʿeʾl|YizřəʿÈʾl]] (*2 Rois* 9:17).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] prend l'autre sens. Il oublie ce qui est derrière, il se tend vers l'avant : « *je poursuis en direction du* skopon, *vers le prix* » (*Philippiens* 3:14).
 

@@ -21,7 +21,7 @@ On le tenait pour le fils de [[Merodakh|Məřodākh]], le grand dieu de [[Bavel|
 
 Chaque année, au nouvel an, on portait sa statue de sa ville, Borsippa, jusqu'à [[Bavel|Bāvèl]], pour qu'il salue son père. C'était une fête.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] montre aussi des statues en route, mais elles partent en exil : « [[Merodakh|Bél]] *s'est courbé, Nəvō s'affaisse* » (*Ésaïe* 46:1). On les a chargées sur des bêtes, et les bêtes sont épuisées. Les dieux n'ont pas pu sauver la charge : ils sont eux-mêmes emmenés (46:2).
+[[Yeshaʿyahu|YəshaʿYāhū]] montre aussi des statues en route, mais elles partent en exil : « [[Merodakh|Bél]] *s'est courbé, Nəvō s'affaisse* » (*Ésaïe* 46:1). On les a chargées sur des bêtes, et les bêtes sont épuisées. Les dieux n'ont pas pu sauver la charge : ils sont eux-mêmes emmenés (46:2).
 
 Alors **YHWH** parle à la maison de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Elle, il la porte depuis le ventre de sa mère, et il la portera jusqu'aux cheveux blancs (46:3-4). ==Eux, on les porte ; lui, il porte.==
 

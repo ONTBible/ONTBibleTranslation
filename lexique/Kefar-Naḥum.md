@@ -30,7 +30,7 @@ Puis la foule est telle qu'on ne peut plus entrer : quatre hommes ouvrent le toi
 
 Et c'est à ce village, le plus favorisé, que la parole la plus dure est adressée : « et toi, Kəfař-Naḥūm, seras-tu élevée jusqu'aux **shāmayim** ? ==Tu descendras jusqu'au *Hadēs*.== » Et le verset continue : si les actes de puissance faits chez elle l'avaient été à [[Sedom|Sədom]], ==[[Sedom|Sədom]] serait encore debout== (*Matthieu* 11:23).
 
-La phrase n'est pas neuve. C'est celle qu'[[Yeshaʿyahu|Yəshaʿyāhū]] adresse au roi de [[Bāvèl]] qui disait « je monterai aux **shāmayim** » : « ==c'est au **Shəʾōl** que tu descends== » (*Ésaïe* 14:13-15). Le grec des Bəsōřōth écrit *Hadēs*, le mot par lequel la Septante rend **Shəʾōl**. Les Bəsōřōth ne nomment pas le roi : ==elles reprennent seulement son verdict==.
+La phrase n'est pas neuve. C'est celle qu'[[Yeshaʿyahu|YəshaʿYāhū]] adresse au roi de [[Bāvèl]] qui disait « je monterai aux **shāmayim** » : « ==c'est au **Shəʾōl** que tu descends== » (*Ésaïe* 14:13-15). Le grec des Bəsōřōth écrit *Hadēs*, le mot par lequel la Septante rend **Shəʾōl**. Les Bəsōřōth ne nomment pas le roi : ==elles reprennent seulement son verdict==.
 
 ### Le long discours sur le pain
 
@@ -40,7 +40,7 @@ C'est encore là, ==dans la maison de réunion==, que [[Yeshuaʿ-de-Natsrat|Yés
 
 Sa région : [[Gālīl]]. Ses voisines sur le lac : [[Beit-Tsaida|Béth-Tsaydāʾ]], [[Migdāl]].
 
-Ceux qu'il y trouve : [[Kéfāʾ]], dans sa maison, et le péager [[Mattityahu|Mattithyāhū]], appelé depuis son poste (*Matthieu* 9:9).
+Ceux qu'il y trouve : [[Kéfāʾ]], dans sa maison, et le péager [[Mattityahu|MattithYāhū]], appelé depuis son poste (*Matthieu* 9:9).
 
 ## D'où nous le savons
 

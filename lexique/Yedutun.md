@@ -31,7 +31,7 @@ Le jour où [[Shelomoh|Shəlomoh]] consacre la maison, les [[Lewi|Ləwiyyim]] ch
 
 ### Le ḥozèh du roi
 
-Au grand Pèsaḥ de [[Yoʾshiyyāhū]], les chantres sont à leur poste ==selon l'ordre de [[Dawid|Dāwid]], d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], de [[Heman-le-chanteur|Hémān]] et de Yədūthūn, le **ḥozèh** du roi== (2 Chroniques 35:15). Le titre suit son nom ; l'hébreu permet de le lui rapporter seul, ou aux trois. [[Heman-le-chanteur|Hémān]] est dit ailleurs ==**ḥozèh** du roi== (1 Chroniques 25:5), et [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] ==le **ḥozèh**== (2 Chroniques 29:30).
+Au grand Pèsaḥ de [[YoʾshiYYāhū]], les chantres sont à leur poste ==selon l'ordre de [[Dawid|Dāwid]], d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], de [[Heman-le-chanteur|Hémān]] et de Yədūthūn, le **ḥozèh** du roi== (2 Chroniques 35:15). Le titre suit son nom ; l'hébreu permet de le lui rapporter seul, ou aux trois. [[Heman-le-chanteur|Hémān]] est dit ailleurs ==**ḥozèh** du roi== (1 Chroniques 25:5), et [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] ==le **ḥozèh**== (2 Chroniques 29:30).
 
 ### Les psaumes
 
@@ -41,7 +41,7 @@ Le psaume 39 porte aussi le nom de [[Dāwid]], et il commence par un silence : =
 
 ## Voir aussi
 
-Avec lui : [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], [[Dāwid]], [[Shelomoh|Shəlomoh]]. Au Pèsaḥ : [[Yoʾshiyyāhū]].
+Avec lui : [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], [[Dāwid]], [[Shelomoh|Shəlomoh]]. Au Pèsaḥ : [[YoʾshiYYāhū]].
 
 Ce qu'il est : **ḥozèh**. Ce qu'il chante : **ḥèsèd**.
 

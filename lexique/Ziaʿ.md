@@ -21,7 +21,7 @@ Des hommes de [[Gad-fils-de-Yaʿaqov|Gād]], avec ceux de [[Reʾuven|Řəʾūvé
 
 Sa maison : [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] son père.
 
-Ses frères : [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]] et [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
+Ses frères : [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]] et [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
 
 ## D'où nous le savons
 

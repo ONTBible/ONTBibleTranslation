@@ -28,7 +28,7 @@ Les [[Pelishtim|Pəlishtīm]] ont pris le coffre de **YHWH** à la guerre. Ils l
 
 Le lendemain matin, Dāgōn est par terre, sur sa face, devant le coffre. On le relève. Le matin suivant, il est encore tombé. Sa tête et ses deux mains sont coupées, sur le seuil (*1 Samuel* 5:2-4). La phrase qui suit est étrange : « *seul Dāgōn restait sur lui* ». On comprend d'ordinaire : il n'en restait que le tronc.
 
-Depuis, dit le texte, ceux qui entrent chez Dāgōn ne marchent pas sur ce seuil (5:5). Et les gens de la ville disent du dieu de [[Yisraʾel|Yisřāʾél]] : « *sa main est dure sur nous et sur Dāgōn, notre dieu* » (5:7).
+Depuis, dit le texte, ceux qui entrent chez Dāgōn ne marchent pas sur ce seuil (5:5). Et les gens de la ville disent du dieu de [[Yisraʾel|YisřāʾÉl]] : « *sa main est dure sur nous et sur Dāgōn, notre dieu* » (5:7).
 
 ## La tête d'un roi
 

@@ -13,7 +13,7 @@ On monte une marche, et l'on se tient un peu plus haut. Le (*bathmos* / βαθμ
 
 Une lettre le dit de ceux qui ont bien servi : « *ils acquièrent pour eux-mêmes un beau* bathmon, *et beaucoup d'assurance* » (*1 Timothée* 3:13). Un rang plus élevé, ou une position solide ? Le verset ne précise pas.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, il répond cinq fois sur six à (*maʿălāh* / מַעֲלָה | *bathmos* / βαθμός), la marche. Ce sont par exemple les marches où l'ombre revient en arrière, de dix marches, au temps de [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Rois* 20:11).
+Dans la Septante, la traduction grecque de la Bible hébraïque, il répond cinq fois sur six à (*maʿălāh* / מַעֲלָה | *bathmos* / βαθμός), la marche. Ce sont par exemple les marches où l'ombre revient en arrière, de dix marches, au temps de [[Ḥizqiyyahu|ḤizqiYYāhū]] (*2 Rois* 20:11).
 
 ## D'où nous le savons
 

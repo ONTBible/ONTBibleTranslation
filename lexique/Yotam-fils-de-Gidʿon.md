@@ -38,7 +38,7 @@ Ses frères : [[Yeter-fils-de-Gidʿon|Yèthèř]] et [[ʾAvimelekh-fils-de-Gidʿ
 Deux autres personnes le portent.
 
 - [[Yotam-fils-de-Yohday|Yōthām, fils de Yohday]]
-- [[Yotam-fils-de-ʿUzziyyahu|Yōthām, fils de ʿUzziyyāhū]]
+- [[Yotam-fils-de-ʿUzziyyahu|Yōthām, fils de ʿUzziYYāhū]]
 
 ## D'où nous le savons
 

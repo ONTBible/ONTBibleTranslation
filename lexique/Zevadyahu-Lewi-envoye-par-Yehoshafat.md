@@ -1,4 +1,4 @@
-# Zəvadyāhū, Léwī envoyé par Yəhōshāfāt
+# ZəvadYāhū, Léwī envoyé par Yəhōshāfāt
 
 ## Prononciation
 
@@ -11,20 +11,20 @@
 
 ## Le **Shém**
 
-(*Zəvadyāhū* / זְבַדְיָהוּ) veut dire « **YHWH** a donné ».
+(*ZəvadYāhū* / זְבַדְיָהוּ) veut dire « **YHWH** a donné ».
 
 ## Le troisième des neuf
 
-Zəvadyāhū est un [[Lewi|Léwī]], un homme de la tribu qui sert au sanctuaire. Le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] l'envoie avec quinze autres enseigner le peuple dans les villes de [[Yehudah|Yəhūdāh]]. Il est nommé en troisième parmi les [[Lewi|Ləwiyyim]], après [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū]] et [[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū]] (*2 Chroniques* 17:8).
+ZəvadYāhū est un [[Lewi|Léwī]], un homme de la tribu qui sert au sanctuaire. Le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] l'envoie avec quinze autres enseigner le peuple dans les villes de [[Yehudah|Yəhūdāh]]. Il est nommé en troisième parmi les [[Lewi|Ləwiyyim]], après [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū]] et [[Netanyahu-de-la-tribu-de-Lewi|NəthanYāhū]] (*2 Chroniques* 17:8).
 
-Le même **mèlèkh** a aussi un haut responsable appelé [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]], fils de [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]], chargé des affaires du royaume (*2 Chroniques* 19:11). Rien n'indique qu'il s'agisse du même homme.
+Le même **mèlèkh** a aussi un haut responsable appelé [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]], fils de [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl]], chargé des affaires du royaume (*2 Chroniques* 19:11). Rien n'indique qu'il s'agisse du même homme.
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū, fils de Məshèlèmyāhū]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū, fils de Yishmāʿéʾl]]
+- [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū, fils de MəshèlèmYāhū]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū, fils de YishmāʿÉʾl]]
 
 ## D'où nous le savons
 

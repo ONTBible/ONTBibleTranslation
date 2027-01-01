@@ -1,4 +1,4 @@
-# Shəvūʾél, fils de Géřəshom
+# ShəvūʾÉl, fils de Géřəshom
 
 ## Prononciation
 
@@ -12,15 +12,15 @@
 
 ## Le **Shém**
 
-(*Shəvūʾél* / שְׁבוּאֵל) : on ne sait pas bien ce que ce nom veut dire. Il se termine par **ʾÉl**, un nom de Dieu. On l'écrit aussi Shūvāʾél (*1 Chroniques* 24:20).
+(*ShəvūʾÉl* / שְׁבוּאֵל) : on ne sait pas bien ce que ce nom veut dire. Il se termine par **ʾÉl**, un nom de Dieu. On l'écrit aussi ShūvāʾÉl (*1 Chroniques* 24:20).
 
 ## La famille de Moshèh
 
-[[Mosheh|Moshèh]] a deux fils, [[Gereshom-fils-de-Mosheh|Géřəshom]] et [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. Les fils de son frère [[ʾAharon|ʾAhăřon]] sont **kohănīm** : ils servent à l'autel. Ceux de [[Mosheh|Moshèh]], non. Ils sont comptés avec les autres [[Lewi|Ləwiyyim]] (*1 Chroniques* 23:14). Shəvūʾél est « *le chef* » des fils de [[Gereshom-fils-de-Mosheh|Géřəshom]] (*1 Chroniques* 23:16).
+[[Mosheh|Moshèh]] a deux fils, [[Gereshom-fils-de-Mosheh|Géřəshom]] et [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. Les fils de son frère [[ʾAharon|ʾAhăřon]] sont **kohănīm** : ils servent à l'autel. Ceux de [[Mosheh|Moshèh]], non. Ils sont comptés avec les autres [[Lewi|Ləwiyyim]] (*1 Chroniques* 23:14). ShəvūʾÉl est « *le chef* » des fils de [[Gereshom-fils-de-Mosheh|Géřəshom]] (*1 Chroniques* 23:16).
 
 ## Responsable des trésors
 
-[[Dawid|Dāwid]] fait garder les trésors de la maison de **YHWH** et tout ce qu'on lui a donné. Shəvūʾél est placé au-dessus des gardiens (*1 Chroniques* 26:24). Le verset rappelle d'où il vient : « *fils de [[Gereshom-fils-de-Mosheh|Géřəshom]], fils de [[Mosheh|Moshèh]]* ».
+[[Dawid|Dāwid]] fait garder les trésors de la maison de **YHWH** et tout ce qu'on lui a donné. ShəvūʾÉl est placé au-dessus des gardiens (*1 Chroniques* 26:24). Le verset rappelle d'où il vient : « *fils de [[Gereshom-fils-de-Mosheh|Géřəshom]], fils de [[Mosheh|Moshèh]]* ».
 
 Des siècles séparent pourtant [[Mosheh|Moshèh]] de [[Dawid|Dāwid]]. « Fils » peut vouloir dire ici « descendant ». Il se peut aussi que le nom soit celui de toute la famille. Le texte ne le précise pas.
 
@@ -28,13 +28,13 @@ Des siècles séparent pourtant [[Mosheh|Moshèh]] de [[Dawid|Dāwid]]. « Fils
 
 Sa maison : [[Gereshom-fils-de-Mosheh|Géřəshom]] son père.
 
-Son fils : [[Yeḥdeyahu-fils-de-Shevuʾel|Yèḥdəyāhū]].
+Son fils : [[Yeḥdeyahu-fils-de-Shevuʾel|YèḥdəYāhū]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Shevuʾel-fils-de-Heman|Shəvūʾél, fils de Hémān]]
+- [[Shevuʾel-fils-de-Heman|ShəvūʾÉl, fils de Hémān]]
 
 ## D'où nous le savons
 

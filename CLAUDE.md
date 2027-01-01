@@ -1419,23 +1419,23 @@ change rien à l'écran.
 |---|---|---|
 | Josué | *Yəhōshuaʿ* | יְהוֹשֻׁעַ |
 | Juges | *Shofətīm* | שֹׁפְטִים |
-| Samuel (1-2) | *Shəmūʾél* | שְׁמוּאֵל |
+| Samuel (1-2) | *ShəmūʾÉl* | שְׁמוּאֵל |
 | Rois (1-2) | *Məlākhīm* | מְלָכִים |
-| Ésaïe | *Yəshaʿyāhū* | יְשַׁעְיָהוּ |
-| Jérémie | *Yiřməyāhū* | יִרְמְיָהוּ |
+| Ésaïe | *YəshaʿYāhū* | יְשַׁעְיָהוּ |
+| Jérémie | *YiřməYāhū* | יִרְמְיָהוּ |
 | Lamentations | *ʾÉkhāh* | אֵיכָה | Décision ONT : placé en Neviʾim après *Yirmeyahu* (lien fonctionnel et historique direct), et non dans les Ketouvim — le regroupement des Megillot est rabbinique post-70 CE, pas Second Temple |
-| Ézéchiel | *Yəḥèzqéʾl* | יְחֶזְקֵאל |
+| Ézéchiel | *YəḥèzqÉʾl* | יְחֶזְקֵאל |
 | Osée | *Hōshéaʿ* | הוֹשֵׁעַ |
-| Joël | *Yōʾél* | יוֹאֵל |
+| Joël | *YōʾÉl* | יוֹאֵל |
 | Amos | *ʿĀmōs* | עָמוֹס |
-| Abdias | *ʿOvadyāh* | עֹבַדְיָה |
+| Abdias | *ʿOvadYāh* | עֹבַדְיָה |
 | Jonas | *Yōnāh* | יוֹנָה |
 | Michée | *Mīkhāh* | מִיכָה |
 | Nahoum | *Naḥūm* | נַחוּם |
 | Habacuc | *Ḥăvaqqūq* | חֲבַקּוּק |
-| Sophonie | *Tsəfanyāh* | צְפַנְיָה |
+| Sophonie | *TsəfanYāh* | צְפַנְיָה |
 | Aggée | *Ḥaggay* | חַגַּי |
-| Zacharie | *Zəkhařyāh* | זְכַרְיָה |
+| Zacharie | *ZəkhařYāh* | זְכַרְיָה |
 | Malachie | *Malʾākhī* | מַלְאָכִי |
 
 **Répertoire des noms hébraïques — Ketouvim (Écrits) :**
@@ -1448,11 +1448,11 @@ change rien à l'écran.
 | Ruth | *Řūth* | רוּת |
 | Ecclésiaste | *Qohèlèth* | קֹהֶלֶת |
 | Esther | *ʾÈstéř* | אֶסְתֵּר |
-| Daniel | *Dāniyyéʾl* | דָּנִיֵּאל |
+| Daniel | *DāniyyÉʾl* | דָּנִיֵּאל |
 | Esdras | *ʿÈzřāʾ* | עֶזְרָא |
-| Néhémie | *Nəḥèmyāh* | נְחֶמְיָה |
+| Néhémie | *NəḥèmYāh* | נְחֶמְיָה |
 | Chroniques (1-2) | *Divřé ha-Yāmīm* | דִּבְרֵי הַיָּמִים |
-| Esdras-Néhémie | *ʿÈzřāʾ-Nəḥèmyāh* | עֶזְרָא נְחֶמְיָה |
+| Esdras-Néhémie | *ʿÈzřāʾ-NəḥèmYāh* | עֶזְרָא נְחֶמְיָה |
 | Jubilés | *Yōvəlīm* | יוֹבְלִים |
 | Hénoch | *Ḥănōkh* | חֲנוֹךְ |
 | Testament de Lévi | *Tsawwāʾath Léwī* | צַוָּאַת לֵוִי |
@@ -1463,7 +1463,7 @@ change rien à l'écran.
 | Nom français | Translittération ONT | Hébreu | Notes |
 |---|---|---|---|
 | Marc | *Mařqūs* | מַרְקוּס | Première *besorah* rédigée — dans les *Eduyot*. Nom complet : *Yohanan Marqus* (יוֹחָנָן מַרְקוּס — *Gevurot* 12:12) |
-| Matthieu | *Mattithyāhū* | מַתִּתְיָהוּ | "don de YHWH" — dans les *Eduyot* |
+| Matthieu | *MattithYāhū* | מַתִּתְיָהוּ | "don de YHWH" — dans les *Eduyot* |
 | Luc | *Lūqās* | לוּקָס | Nom grec translittéré — dans les *Eduyot* |
 | Jean | *Bə-řéʾshīth ha-Yōḥānān* | בְּרֵאשִׁית הַיּוֹחָנָן | *Bereshit* de Yohanan — *besorah* cosmique-inaugurale, écho de *Genèse* 1:1, séparée des *Eduyot* |
 
@@ -1668,9 +1668,9 @@ anciennes clés redirigent, et la recherche replie `ř` sur `r` et ôte les
 marques : taper *ruah* trouve *Řūaḥ*.
 
 **L'alef muet s'écrit, à sa place : après la voyelle qui le précède.** Rappelé par
-l'auteur le 21 décembre 2026 : דָּנִיֵּאל s'écrit *Dāniyyéʾl*, בְּרֵאשִׁית *bə-řéʾshīth*, רֹאשׁ *řoʾsh*, בָּרָא *bāřāʾ*. Quand
+l'auteur le 21 décembre 2026 : דָּנִיֵּאל s'écrit *DāniyyÉʾl*, בְּרֵאשִׁית *bə-řéʾshīth*, רֹאשׁ *řoʾsh*, בָּרָא *bāřāʾ*. Quand
 l'alef porte lui-même une voyelle, il s'écrit avant elle, et il s'entend : מִיכָאֵל
-*Mīkhāʾél*, שְׁאַלְתִּיאֵל *Shəʾaltīʾél*. ==La place du demi-anneau dit donc si l'alef
+*MīkhāʾÉl*, שְׁאַלְתִּיאֵל *ShəʾaltīʾÉl*. ==La place du demi-anneau dit donc si l'alef
 se prononce== : *-yéʾl* est muet, *-āʾél* ne l'est pas.
 
 **Le shva après une voyelle longue se prononce d'ordinaire, pas toujours.** Il est
@@ -2895,6 +2895,34 @@ occurrence seulement. Le lecteur touche le nom là où il le lit.
   livre ne mène pas à la fiche de Yōnāh.
 - ==La rubrique qui explique un nom s'intitule `## Le **Shém**`==, avec la
   majuscule et le jeton : le mot est touchable jusque dans le titre.
+
+#### Le nom de Dieu prend sa majuscule dans les noms qui le portent — 1er janvier 2027
+
+**Décision de l'auteur.** Un nom *théophore* (du grec *theos*, « dieu », et
+*phoros*, « qui porte ») contient celui de Dieu. ==Ce nom garde sa majuscule à
+l'intérieur de l'autre== : *ŘāfāʾÉl*. Le lecteur voit où il se tient sans ouvrir
+la fiche. Ses mots : *« quand c'est un shem théophore, je veux que le Shem de YHWH
+soit mis en majuscules »*.
+
+| ce que le nom porte | on écrit |
+|---|---|
+| **ʾÉl** | *MīkhāʾÉl*, *YisřāʾÉl*, *ShəmūʾÉl* |
+| **ʾÉl**, quand l'alef est muet | la voyelle : *DāniyyÉʾl*, *YishmāʿÉʾl*, *YəḥèzqÉʾl*, *YizřəʿÈʾl* |
+| *Yāh*, *Yāhū* | *NəḥèmYāh*, *YəshaʿYāhū* |
+| *Yāh*, *Yāhū*, quand le yod est redoublé | ==les deux== : *ʾÉliYYāhū*, *ḤizqiYYāhū* |
+| au début du nom | rien ne change : *Yəhōshuaʿ*, *ʾÈlnāthān* |
+
+Les titres de livres suivent, et ce qui dérive du nom aussi : *YisřəʾÉlī*.
+
+==La finale ne prouve rien== : *ʾAyyāh* est le faucon, *Mōʾăviyyāh* la Moabite.
+C'est le sens du nom qui décide, et la fiche le dit.
+`scripts/theophoric-exceptions.json` tient les noms que leur finale désignerait à
+tort, et ceux dont on ne sait pas ce qu'ils portent ; ces derniers gardent leur
+casse tant que l'auteur n'a pas tranché. `scripts/theophoric.py --ecrire` applique
+la règle, et la CI refuse un nom resté dans l'ancienne casse.
+
+==Les clés ne changent pas== : le fichier reste `Rafaʾel.md`, et le lien
+`[[Rafaʾel|ŘāfāʾÉl]]`.
 
 #### Une fiche de Shem n'est jamais finie
 

@@ -51,7 +51,7 @@ Le nom n'a pas reçu de terminaison et ne change jamais de forme. Notre « Jér
 
 ## Voir aussi
 
-Le [[Yařdén]], qu'on traverse pour l'atteindre. [[ʿAi|ʿĀy]], la ville d'après. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui la prend. [[ʾÉliyyāhū]], qui passe par elle le jour de son départ.
+Le [[Yařdén]], qu'on traverse pour l'atteindre. [[ʿAi|ʿĀy]], la ville d'après. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui la prend. [[ʾÉliYYāhū]], qui passe par elle le jour de son départ.
 
 ## D'où nous le savons
 

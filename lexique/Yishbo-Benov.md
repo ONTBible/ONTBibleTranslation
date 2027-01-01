@@ -16,7 +16,7 @@
 
 La guerre a repris contre les [[Pelishtim|Pəlishtīm]]. [[Dawid|Dāwid]] se bat et s'épuise. Yishbō, un descendant de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], veut l'abattre. La pointe de sa lance pèse trois cents poids de bronze, et il porte une arme neuve (*2 Samuel* 21:16).
 
-[[ʾAvishay|ʾĂvīshay]] arrive au secours du roi et tue l'homme. Les soldats font alors jurer à [[Dawid|Dāwid]] de ne plus venir au combat : « *Tu n'éteindras pas la lampe de [[Yisraʾel|Yisřāʾél]]* » (*2 Samuel* 21:17).
+[[ʾAvishay|ʾĂvīshay]] arrive au secours du roi et tue l'homme. Les soldats font alors jurer à [[Dawid|Dāwid]] de ne plus venir au combat : « *Tu n'éteindras pas la lampe de [[Yisraʾel|YisřāʾÉl]]* » (*2 Samuel* 21:17).
 
 ## Voir aussi
 

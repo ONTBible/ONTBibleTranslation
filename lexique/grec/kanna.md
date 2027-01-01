@@ -16,13 +16,13 @@ Le *nn* est doublé, et ==il s'entend== : on tient le *n* un instant, *kan-na*. 
 
 Dans le texte hébreu, le *qānèh* est d'abord la plante des marais, celle qui ploie sans rompre : « *il ne brisera pas le* qānèh *froissé* » (*qānèh řātsūts loʾ yishbōř* / קָנֶה רָצוּץ לֹא יִשְׁבּוֹר), *Ésaïe* 42:3. C'est aussi la tige du blé — sept épis montent « *sur un seul* qānèh » (*bə-qānèh ʾèḥād* / בְּקָנֶה אֶחָד), *Genèse* 41:5 —, et ce sont les branches du chandelier du Mishkān : « *six* qānīm *sortant de ses côtés* », *Exode* 25:32.
 
-Puis il devient un instrument. En vision, [[Yeḥezqeʾl|Yəḥèzqéʾl]] voit un homme « *dont l'aspect était comme l'aspect du bronze, un cordeau de lin dans la main, et le* qānèh *de mesure ; et il se tenait à la porte* » (*ū-qənéh ha-middāh* / וּקְנֵה הַמִּדָּה), *Ézéchiel* 40:3. Le roseau fait six coudées, et l'homme arpente avec lui toute la maison, verset 5. ==La plante qui pousse droit sert à dire ce qui est droit.==
+Puis il devient un instrument. En vision, [[Yeḥezqeʾl|YəḥèzqÉʾl]] voit un homme « *dont l'aspect était comme l'aspect du bronze, un cordeau de lin dans la main, et le* qānèh *de mesure ; et il se tenait à la porte* » (*ū-qənéh ha-middāh* / וּקְנֵה הַמִּדָּה), *Ézéchiel* 40:3. Le roseau fait six coudées, et l'homme arpente avec lui toute la maison, verset 5. ==La plante qui pousse droit sert à dire ce qui est droit.==
 
 ### Deux voyages pour un même mot
 
 La Septante n'a pas pris *kanna* : elle a rendu le *qānèh*, le plus souvent, par le mot grec du roseau, *kalamos*. C'est encore un *kalamos* qu'on donne au voyant pour mesurer le sanctuaire, *Apocalypse* 11:1, et un *kalamos* d'or pour mesurer la ville, *Apocalypse* 21:15.
 
-Mais le mot sémitique avait déjà voyagé par une autre route, comme emprunt : c'est *kanna*, et peut-être *kanōn*. Or c'est ce *kanōn* que [[Shaʾul-de-Tarsos|Shāʾūl]] emploie pour la règle selon laquelle on marche : « *et tous ceux qui marcheront selon ce* kanōn, **shālōm** *sur eux* » (*tō kanoni toutō* / τῷ κανόνι τούτῳ), *Galates* 6:16. Si le rapprochement est juste, ==le roseau de [[Yeḥezqeʾl|Yəḥèzqéʾl]] est arrivé en grec deux fois==, traduit et emprunté.
+Mais le mot sémitique avait déjà voyagé par une autre route, comme emprunt : c'est *kanna*, et peut-être *kanōn*. Or c'est ce *kanōn* que [[Shaʾul-de-Tarsos|Shāʾūl]] emploie pour la règle selon laquelle on marche : « *et tous ceux qui marcheront selon ce* kanōn, **shālōm** *sur eux* » (*tō kanoni toutō* / τῷ κανόνι τούτῳ), *Galates* 6:16. Si le rapprochement est juste, ==le roseau de [[Yeḥezqeʾl|YəḥèzqÉʾl]] est arrivé en grec deux fois==, traduit et emprunté.
 
 ## D'où nous le savons
 

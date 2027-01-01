@@ -15,7 +15,7 @@ Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il 
 
 ==Mais le waw fait ici quelque chose de plus== : dans les **shémōth** qui portent le Nom, il ne sonne pas comme une consonne du tout. Il porte ==une voyelle==.
 
-- 841 fois, il porte le son « ou » : *Yiřməyāhū*, *Yəshaʿyāhū*.
+- 841 fois, il porte le son « ou » : *YiřməYāhū*, *YəshaʿYāhū*.
 - 586 fois, il porte le son « o » : *Yəhōshuaʿ*, *Yəhōnāthān*.
 
 C'est cela, le *o* de *Yəhō-* et le *ou* de *-yahu* : ==ce n'est pas une voyelle ajoutée aux consonnes, c'est la troisième lettre elle-même==. Ce qu'on prend pour un squelette de quatre consonnes en compte en réalité ==deux qui sonnent==, le yod et le premier he ; ==une qui est devenue voyelle==, le waw ; et ==une qui se tait==, le he final.
@@ -50,12 +50,12 @@ Le Nom est écrit יְהוִה, avec ces voyelles-là, 306 fois ; 301 fois, אֲ
 
 ==Un nom ne change pas de voyelles à cause de son voisin.== Une consigne de lecture, si. La démonstration n'est pas dans un traité : elle est dans le texte, et il suffit de compter.
 
-Reste alors ce que le Nom a laissé ==là où personne n'a songé à le couvrir== : dans les **shémōth**. Un père qui appelle son fils *Yiřməyāhū* ne récite pas le Nom — il en emploie un morceau, et ce morceau a traversé les siècles à découvert, dans la bouche de tout le monde.
+Reste alors ce que le Nom a laissé ==là où personne n'a songé à le couvrir== : dans les **shémōth**. Un père qui appelle son fils *YiřməYāhū* ne récite pas le Nom — il en emploie un morceau, et ce morceau a traversé les siècles à découvert, dans la bouche de tout le monde.
 
 - En tête, *yəhō-*, 586 fois : *Yəhōshuaʿ*, *Yəhōnāthān*, *Yəhōshāfāt*.
 - En tête, *yō-*, près de 400 fois : *Yōnāthān*, *Yōʾāv*.
-- En queue, *-yāhū*, 841 fois : *Yiřməyāhū*, *Yəshaʿyāhū*.
-- En queue, *-yāh*, plus de 700 fois : *Shəmaʿyāh*.
+- En queue, *-yāhū*, 841 fois : *YiřməYāhū*, *YəshaʿYāhū*.
+- En queue, *-yāh*, plus de 700 fois : *ShəmaʿYāh*.
 
 Regarde les voyelles, et non les lettres. Le morceau de queue porte un ==a== franc — *yah*. Celui de tête porte un ==e== — *yeho*. On croirait deux Noms.
 
@@ -95,7 +95,7 @@ Le point dans le dernier he est un ==mappiq== : il dit que la lettre s'entend. L
 
 ### Ce qui la soutient
 
-- ==*Yāhū* est dans les **shémōth**.== Si le dernier he tombe, le petit *a* n'a plus de raison d'être : *Yāhūah* donne *Yāhū*, la forme même que portent *Yiřməyāhū* et *Yəshaʿyāhū*.
+- ==*Yāhū* est dans les **shémōth**.== Si le dernier he tombe, le petit *a* n'a plus de raison d'être : *Yāhūah* donne *Yāhū*, la forme même que portent *YiřməYāhū* et *YəshaʿYāhū*.
 - ==Cette finale existe.== Le texte hébreu porte 68 mots qui se ferment sur un he sonore et son petit *a*.
 - ==Un **shém** connu paraît avoir fait ce chemin.== À côté de *Yéshūaʿ* (יֵשׁוּעַ), on trouve *Yéshū* (ישו), sans l'ayin ni son petit *a*. Un ossuaire de la région de Jérusalem, d'avant l'an 70, porte les deux formes côte à côte. Le rapprochement avec le Nom est une idée de l'ONT.
 - ==*Yāhū* pourrait être une forme entière.== A. Cowley, qui a publié les papyrus d'Éléphantine, tient leur יהו pour une forme plus ancienne du Nom, et non pour son abréviation.

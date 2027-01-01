@@ -18,7 +18,7 @@ Zīzāʾ est le troisième enfant de [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] 
 
 Ses parents : [[Reḥavʿam|Řəḥavʿām]] son père et [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] sa mère.
 
-Ses frères et sœurs : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]] et [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Ses frères et sœurs : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]] et [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## Le même nom
 

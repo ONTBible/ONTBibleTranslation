@@ -26,7 +26,7 @@ Mais Géřəshom est fils de [[Mosheh|Moshèh]]. En hébreu, une seule lettre s�
 
 ## Les gardiens des trésors
 
-Au temps de [[Dawid|Dāwid]], un autre descendant, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], est responsable des trésors de la maison de **YHWH** (*1 Chroniques* 26:24). « Fils de Géřəshom » veut dire ici qu'il est de sa famille, plusieurs générations plus tard.
+Au temps de [[Dawid|Dāwid]], un autre descendant, [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], est responsable des trésors de la maison de **YHWH** (*1 Chroniques* 26:24). « Fils de Géřəshom » veut dire ici qu'il est de sa famille, plusieurs générations plus tard.
 
 ## Voir aussi
 
@@ -34,7 +34,7 @@ Ses parents : [[Mosheh|Moshèh]] son père et [[Tsipporah|Tsippořāh]] sa mère
 
 Son frère : [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]].
 
-Ses enfants : [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]] et [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]].
+Ses enfants : [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]] et [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]].
 
 ## Le même nom
 

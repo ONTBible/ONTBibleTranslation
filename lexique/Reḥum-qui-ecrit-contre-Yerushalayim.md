@@ -12,7 +12,7 @@
 
 ## Le **Shém**
 
-(*Řəḥūm* / רְחוּם). Le nom veut peut-être dire « compassion ». D'autres Řəḥūm sont des hommes de [[Yisraʾel|Yisřāʾél]]. Celui-ci sert le roi de [[Paras|Pāřas]].
+(*Řəḥūm* / רְחוּם). Le nom veut peut-être dire « compassion ». D'autres Řəḥūm sont des hommes de [[Yisraʾel|YisřāʾÉl]]. Celui-ci sert le roi de [[Paras|Pāřas]].
 
 ## Celui qui donne les ordres
 
@@ -30,7 +30,7 @@ On la lit devant lui. ==Alors lui et ses compagnons vont « *en hâte* » à [
 
 Trois autres personnes le portent.
 
-- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, chef du peuple sous Nəḥèmyāh]]
+- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, chef du peuple sous NəḥèmYāh]]
 - [[Reḥum-fils-de-Bani|Řəḥūm, fils de Bānī]]
 - [[Reḥum-revenu-avec-Zerubbavel|Řəḥūm, revenu avec Zəřubbāvèl]]
 

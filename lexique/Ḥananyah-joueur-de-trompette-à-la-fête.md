@@ -1,4 +1,4 @@
-# Ḥănanyāh, joueur de trompette à la fête
+# ḤănanYāh, joueur de trompette à la fête
 
 ## Prononciation
 
@@ -10,33 +10,33 @@
 
 ## Le **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה) veut dire « **YHWH** a montré sa faveur ».
+(*ḤănanYāh* / חֲנַנְיָה) veut dire « **YHWH** a montré sa faveur ».
 
 ## La septième trompette
 
-Ḥănanyāh est le dernier des sept **kohănīm** qui tiennent une trompette, dans la maison de Dieu (*Néhémie* 12:41). On chante, on apporte de grandes offrandes, tout le monde se réjouit. Les femmes et les enfants sont de la fête, et « *la joie de [[Yerushalayim|Yəřūshālayim]] s'entendit de loin* » (*Néhémie* 12:43).
+ḤănanYāh est le dernier des sept **kohănīm** qui tiennent une trompette, dans la maison de Dieu (*Néhémie* 12:41). On chante, on apporte de grandes offrandes, tout le monde se réjouit. Les femmes et les enfants sont de la fête, et « *la joie de [[Yerushalayim|Yəřūshālayim]] s'entendit de loin* » (*Néhémie* 12:43).
 
-Un [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]] dirigeait une famille de **kohănīm** au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]] (*Néhémie* 12:12). Ce peut être un parent plus âgé, ou le même homme.
+Un [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh]] dirigeait une famille de **kohănīm** au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]] (*Néhémie* 12:12). Ce peut être un parent plus âgé, ou le même homme.
 
 ## Le même nom
 
 Quinze autres personnes le portent.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammèsèq]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh de la famille de Bévay]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la famille de Yiřməyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, chef du peuple sous Nəḥèmyāh]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compagnon de Dāniyyéʾl]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, fils de Hémān]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, fils de Shèlèmyāh]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, fils de Shāshāq]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, fils de Zəřubbāvèl]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, fils de ʿAzzūř]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, grand-père de Yiřʾiyyāyh]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh, le kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, le parfumeur]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař de la forteresse]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]]
+- [[Ḥananyah-de-Dammaseq|ḤănanYāh de Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh de la famille de Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh de la famille de YiřməYāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh, chef du peuple sous NəḥèmYāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh, compagnon de DāniyyÉʾl]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh, fils de Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh, fils de ShèlèmYāh]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh, fils de Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh, fils de Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, fils de ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh, grand-père de Yiřʾiyyāyh]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh, le kohén gādōl]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, le parfumeur]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař de la forteresse]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh de Shappīřāʾ]]
 
 ## D'où nous le savons
 

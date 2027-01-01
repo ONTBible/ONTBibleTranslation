@@ -11,11 +11,11 @@
 
 (*ʿÉfèř* / עֵפֶר). On ne sait pas ce que ce nom veut dire. On l'a rapproché de *ʿofèř*, le jeune cerf ou la jeune gazelle, sans certitude.
 
-## Un nom repris en Yisřāʾél
+## Un nom repris en YisřāʾÉl
 
 ʿÉfèř est le deuxième fils de [[Midyan|Midyān]], juste après [[ʿEfah-fils-de-Midyan|ʿÉfāh]] (*Genèse* 25:4). Les deux noms commencent par le même son.
 
-Il vit du côté de l'Arabie, où son grand-père [[ʾAvraham|ʾAvřāhām]] a envoyé les fils de [[Qeturah|Qətūřāh]]. Bien plus tard, deux hommes de [[Yisraʾel|Yisřāʾél]] portent le même nom, l'un en [[Yehudah|Yəhūdāh]] (*1 Chroniques* 4:17), l'autre en [[Menashsheh|Mənashshèh]] (*1 Chroniques* 5:24).
+Il vit du côté de l'Arabie, où son grand-père [[ʾAvraham|ʾAvřāhām]] a envoyé les fils de [[Qeturah|Qətūřāh]]. Bien plus tard, deux hommes de [[Yisraʾel|YisřāʾÉl]] portent le même nom, l'un en [[Yehudah|Yəhūdāh]] (*1 Chroniques* 4:17), l'autre en [[Menashsheh|Mənashshèh]] (*1 Chroniques* 5:24).
 
 ## Voir aussi
 

@@ -1,4 +1,4 @@
-# ʿAzzūř, père de Ḥănanyāh
+# ʿAzzūř, père de ḤănanYāh
 
 ## Prononciation
 
@@ -15,20 +15,20 @@
 
 ## Un homme de Givʿōn
 
-ʿAzzūř est le père de [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], de la ville de [[Givʿon|Givʿōn]] (*Jérémie* 28:1). Ce fils annonce, au nom de **YHWH**, que le joug de [[Bavel|Bāvèl]] est brisé et que les exilés reviendront dans deux ans.
+ʿAzzūř est le père de [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]], de la ville de [[Givʿon|Givʿōn]] (*Jérémie* 28:1). Ce fils annonce, au nom de **YHWH**, que le joug de [[Bavel|Bāvèl]] est brisé et que les exilés reviendront dans deux ans.
 
-[[Yirmeyahu|Yiřməyāhū]] portait un joug de bois sur le cou. [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] le lui arrache et le casse devant tout le monde. [[Yirmeyahu|Yiřməyāhū]] lui répond que **YHWH** ne l'a pas envoyé, et [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] meurt la même année. Du père, on ne sait que le nom.
+[[Yirmeyahu|YiřməYāhū]] portait un joug de bois sur le cou. [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] le lui arrache et le casse devant tout le monde. [[Yirmeyahu|YiřməYāhū]] lui répond que **YHWH** ne l'a pas envoyé, et [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] meurt la même année. Du père, on ne sait que le nom.
 
 ## Voir aussi
 
-Son fils : [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]].
+Son fils : [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, père de Yaʾăzanyāh]]
-- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, chef du peuple sous Nəḥèmyāh]]
+- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, père de YaʾăzanYāh]]
+- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, chef du peuple sous NəḥèmYāh]]
 
 ## D'où nous le savons
 

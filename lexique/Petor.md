@@ -14,7 +14,7 @@
 
 ## Loin, près du fleuve
 
-[[Balaq|Bālāq]], roi de [[Moʾav|Mōʾāv]], a peur de [[Yisraʾel|Yisřāʾél]]. Il envoie chercher [[Bilʿam|Bilʿām]] « *à Pəthōř, qui est près du fleuve* » (*Nombres* 22:5). « Le fleuve », sans autre nom, c'est d'ordinaire l'Euphrate. *Deutéronome* 23:5 (23:4) le confirme : Pəthōř est dans l'[[ʾAram-Naharayim|ʾĂřam Nahăřayim]], le pays entre les fleuves.
+[[Balaq|Bālāq]], roi de [[Moʾav|Mōʾāv]], a peur de [[Yisraʾel|YisřāʾÉl]]. Il envoie chercher [[Bilʿam|Bilʿām]] « *à Pəthōř, qui est près du fleuve* » (*Nombres* 22:5). « Le fleuve », sans autre nom, c'est d'ordinaire l'Euphrate. *Deutéronome* 23:5 (23:4) le confirme : Pəthōř est dans l'[[ʾAram-Naharayim|ʾĂřam Nahăřayim]], le pays entre les fleuves.
 
 On y reconnaît souvent Pitru, une ville que les rois d'[[ʾAssur|ʾAshshūř]] citent au bord de l'Euphrate. De là à [[Moʾav|Mōʾāv]], il y a plus de six cents kilomètres : ==trois ou quatre semaines de route==. Les envoyés de [[Balaq|Bālāq]] ont fait ce chemin une première fois pour rien, puis une seconde fois pour ramener [[Bilʿam|Bilʿām]]. Le texte dit la peur qui les a poussés : [[Moʾav|Mōʾāv]] « *eut très peur devant le peuple, car il était nombreux* » (*Nombres* 22:3).
 

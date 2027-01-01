@@ -1,4 +1,4 @@
-# ʿĂzazyāhū, surveillant sous Ḥizqiyyāhū
+# ʿĂzazYāhū, surveillant sous ḤizqiYYāhū
 
 ## Prononciation
 
@@ -10,18 +10,18 @@
 
 ## Le **Shém**
 
-(*ʿĂzazyāhū* / עֲזַזְיָהוּ) veut dire « **YHWH** est puissant ».
+(*ʿĂzazYāhū* / עֲזַזְיָהוּ) veut dire « **YHWH** est puissant ».
 
 ## Deuxième sur dix
 
-Pour garder les dons du peuple, le roi [[Ḥizqiyyahu|Ḥizqiyyāhū]] et le chef du Temple nomment dix surveillants. ʿĂzazyāhū vient en deuxième, après [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]] (*2 Chroniques* 31:13). Il ne faut pas le confondre avec un [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] plus ancien, qui jouait de la lyre devant le coffre de **YHWH** au temps de [[Dawid|Dāwid]] (*1 Chroniques* 15:21).
+Pour garder les dons du peuple, le roi [[Ḥizqiyyahu|ḤizqiYYāhū]] et le chef du Temple nomment dix surveillants. ʿĂzazYāhū vient en deuxième, après [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl]] (*2 Chroniques* 31:13). Il ne faut pas le confondre avec un [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū]] plus ancien, qui jouait de la lyre devant le coffre de **YHWH** au temps de [[Dawid|Dāwid]] (*1 Chroniques* 15:21).
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū, joueur de lyre sous Dāwid]]
-- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū, père de Hōshéaʿ]]
+- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū, joueur de lyre sous Dāwid]]
+- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū, père de Hōshéaʿ]]
 
 ## D'où nous le savons
 

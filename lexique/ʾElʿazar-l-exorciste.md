@@ -14,7 +14,7 @@
 
 ## Hors du corpus
 
-Cet homme ==n'est dans aucun livre du corpus==. On ne le connaît que par un historien juif de la fin du premier siècle, *Yōséf bén Mattithyāhū* (Josèphe), qui écrit en grec et le raconte comme ==une chose qu'il a vue== (*Ioudaikē arkhaiologia*, VIII, 46-48).
+Cet homme ==n'est dans aucun livre du corpus==. On ne le connaît que par un historien juif de la fin du premier siècle, *Yōséf bén MattithYāhū* (Josèphe), qui écrit en grec et le raconte comme ==une chose qu'il a vue== (*Ioudaikē arkhaiologia*, VIII, 46-48).
 
 ## La scène
 
@@ -22,7 +22,7 @@ Elle se passe devant *Vespasianus* (Vespasien), ses fils, ses officiers et la fo
 
 Le geste est précis. Il approche des narines du possédé ==un anneau qui tient sous son chaton une racine== — une de celles que [[Shelomoh|Shəlomoh]] avait indiquées, dit l'historien —, et il tire la chose dehors par les narines. L'homme tombe. ʾÈlʿāzāř adjure la chose de ne plus revenir en lui, en faisant mention de [[Shelomoh|Shəlomoh]] et en disant les incantations que [[Shelomoh|Shəlomoh]], selon l'historien, avait composées.
 
-Puis il veut que les témoins voient. Il pose non loin ==une coupe ou un bassin plein d'eau==, et commande à la chose, en sortant, de le renverser. *Yōséf bén Mattithyāhū* écrit que cela eut lieu.
+Puis il veut que les témoins voient. Il pose non loin ==une coupe ou un bassin plein d'eau==, et commande à la chose, en sortant, de le renverser. *Yōséf bén MattithYāhū* écrit que cela eut lieu.
 
 ## Ce que l'historien veut montrer
 
@@ -44,6 +44,6 @@ Celui dont il invoque le nom : [[Shelomoh|Shəlomoh]].
 
 — · אֶלְעָזָר
 
-Son nom ne nous vient que du grec de *Yōséf bén Mattithyāhū*, Ἐλεάζαρος. Les dictionnaires numérotent le nom hébreu 499.
+Son nom ne nous vient que du grec de *Yōséf bén MattithYāhū*, Ἐλεάζαρος. Les dictionnaires numérotent le nom hébreu 499.
 
 Nature : personne

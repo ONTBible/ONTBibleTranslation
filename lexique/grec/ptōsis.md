@@ -12,7 +12,7 @@ La (*ptōsis* / πτῶσις) est la chute, du verbe *piptō*, « tomber ». 
 
 Une maison bâtie sur le sable reçoit la pluie, les torrents et les vents, « *et elle tomba, et sa* ptōsis *fut grande* » (*Matthieu* 7:27).
 
-L'autre chute touche des gens. Au Temple, [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] dit à [[Miryam-mère-de-Yeshuaʿ|Miřyām]], à propos de l'enfant : « *celui-ci est placé pour la* ptōsin *et le relèvement de beaucoup en* [[Yisraʾel|Yisřāʾél]] » (*Luc* 2:34). Le verset ne dit pas si ce sont les mêmes qui tombent et se relèvent, ou les uns et les autres.
+L'autre chute touche des gens. Au Temple, [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] dit à [[Miryam-mère-de-Yeshuaʿ|Miřyām]], à propos de l'enfant : « *celui-ci est placé pour la* ptōsin *et le relèvement de beaucoup en* [[Yisraʾel|YisřāʾÉl]] » (*Luc* 2:34). Le verset ne dit pas si ce sont les mêmes qui tombent et se relèvent, ou les uns et les autres.
 
 ## D'où nous le savons
 

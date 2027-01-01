@@ -17,7 +17,7 @@ Dans la Septante, sur 38 emplois comparés, 34 rendent la même racine hébraïq
 
 On peut mesurer ainsi autre chose qu'un chemin. À un scribe qui a bien répondu, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Tu n'es pas* makran *du règne* d'**ʾĔlohīm** » (*Marc* 12:34).
 
-Le mot finit par désigner des gens. Aux Éphésiens, on écrit : « *vous qui autrefois étiez* makran, *vous êtes devenus proches* » (*Éphésiens* 2:13). Derrière ces mots, on peut entendre [[Yeshaʿyahu|Yəshaʿyāhū]] : « **Shālōm**, **shālōm** *au lointain et au proche* » (*Ésaïe* 57:19).
+Le mot finit par désigner des gens. Aux Éphésiens, on écrit : « *vous qui autrefois étiez* makran, *vous êtes devenus proches* » (*Éphésiens* 2:13). Derrière ces mots, on peut entendre [[Yeshaʿyahu|YəshaʿYāhū]] : « **Shālōm**, **shālōm** *au lointain et au proche* » (*Ésaïe* 57:19).
 
 ## D'où nous le savons
 

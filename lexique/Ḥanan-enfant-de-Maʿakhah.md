@@ -27,10 +27,10 @@ Neuf autres personnes le portent.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, ancêtre de serviteurs du temple]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, beau-père de Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, chef nommé après Pəlatyāh]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, chef nommé après PəlatYāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, fils d'ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, fils de Shāshāq]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, fils de Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, fils de YigdalYāhū]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān, fils de Zakkūř]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, qui explique la tōřāh]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān, qui signe avant ʿĀnān]]

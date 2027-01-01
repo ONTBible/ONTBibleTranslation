@@ -16,7 +16,7 @@ Le grec traduit aussitôt : « *Mon* **ʾĔlohīm**, *mon* **ʾĔlohīm**, *pou
 
 Ce cri est l'ouverture d'un psaume : « *Mon* **ʾÉl**, *mon* **ʾÉl**, *pourquoi m'as-tu abandonné ?* » (*Psaumes* 22:2 (22:1)). L'hébreu y dit *ʿăzavtānī*. ==[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne crie donc pas le mot du rouleau, mais son équivalent araméen.==
 
-Autour, certains entendent un nom : « *Il appelle* [[ʾEliyyahu|ʾÉliyyāhū]] » (*Matthieu* 27:47).
+Autour, certains entendent un nom : « *Il appelle* [[ʾEliyyahu|ʾÉliYYāhū]] » (*Matthieu* 27:47).
 
 ## D'où nous le savons
 

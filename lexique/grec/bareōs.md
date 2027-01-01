@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-On peut avoir des oreilles et entendre avec peine. L'adverbe (*bareōs* / βαρέως) vient de *barus*, « lourd » : pesamment, difficilement. Il paraît deux fois, dans la même phrase d'[[Yeshaʿyahu|Yəshaʿyāhū]] : « *Car le* **lév** *de ce peuple s'est épaissi, et de leurs oreilles ils ont entendu* bareōs » (*Matthieu* 13:15).
+On peut avoir des oreilles et entendre avec peine. L'adverbe (*bareōs* / βαρέως) vient de *barus*, « lourd » : pesamment, difficilement. Il paraît deux fois, dans la même phrase d'[[Yeshaʿyahu|YəshaʿYāhū]] : « *Car le* **lév** *de ce peuple s'est épaissi, et de leurs oreilles ils ont entendu* bareōs » (*Matthieu* 13:15).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la cite à ses disciples, qui lui demandent pourquoi il parle en paraboles. [[Shaʾul-de-Tarsos|Shāʾūl]] la cite à [[Rome|Rōmē]], devant des [[Ioudaioi|Yəhūdīm]] qui se séparent sans être d'accord entre eux (*Actes* 28:27).
 

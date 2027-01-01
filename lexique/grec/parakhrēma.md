@@ -15,7 +15,7 @@
 
 ### Des corps qui répondent
 
-*Luc* l'emploie dix fois, les *Actes* six ; ailleurs, on ne le trouve que deux fois, dans *Matthieu*, pour un figuier qui se dessèche. Chez *Luc*, huit emplois sur dix accompagnent un corps rétabli. La bouche de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] s'ouvre, une femme courbée se redresse, un aveugle voit. Dans les *Actes*, [[Kefaʾ|Kéfāʾ]] relève un homme par la main droite : « parakhrēma *ses pieds et ses chevilles furent affermis* » (*Actes* 3:7).
+*Luc* l'emploie dix fois, les *Actes* six ; ailleurs, on ne le trouve que deux fois, dans *Matthieu*, pour un figuier qui se dessèche. Chez *Luc*, huit emplois sur dix accompagnent un corps rétabli. La bouche de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] s'ouvre, une femme courbée se redresse, un aveugle voit. Dans les *Actes*, [[Kefaʾ|Kéfāʾ]] relève un homme par la main droite : « parakhrēma *ses pieds et ses chevilles furent affermis* » (*Actes* 3:7).
 
 La mort peut aller aussi vite. [[Shappiraʾ|Shappīřāʾ]] tombe *parakhrēma* aux pieds de [[Kefaʾ|Kéfāʾ]] et expire (*Actes* 5:10).
 

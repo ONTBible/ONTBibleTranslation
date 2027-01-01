@@ -14,7 +14,7 @@
 
 Aux deux bouts du couvercle de l'arche, ils sont deux, en or. Leurs ailes couvrent ce couvercle, « *et leurs faces,* **ʾīsh** *vers son* **ʾāḥ** » (*Exode* 25:20) : l'une vers l'autre, comme deux frères.
 
-Ailleurs, le nombre change ou se tait. À l'orient du Jardin, **YHWH** **ʾĔlohīm** « *fit demeurer* […] *les* kəřuvīm » (*Genèse* 3:24), et le verset ne dit pas combien. Yəḥèzqéʾl en voit quatre : il compte quatre roues, une à côté de chacun (*Ézéchiel* 10:9).
+Ailleurs, le nombre change ou se tait. À l'orient du Jardin, **YHWH** **ʾĔlohīm** « *fit demeurer* […] *les* kəřuvīm » (*Genèse* 3:24), et le verset ne dit pas combien. YəḥèzqÉʾl en voit quatre : il compte quatre roues, une à côté de chacun (*Ézéchiel* 10:9).
 
 Sept fois, **YHWH** est appelé « *celui qui siège sur les* kəřūvīm » (*kəřūvīm* / כְּרוּבִים), *Psaumes* 99:1. ==Pour siéger, c'est toujours le pluriel.== Quand il vole au secours de Dāwid, il n'en monte qu'un (*Psaumes* 18:11 (18:10)).
 

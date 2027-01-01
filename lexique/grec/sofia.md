@@ -12,7 +12,7 @@ Le charpentier qui connaît tout son métier a de la (*sofia* / σοφία). Le 
 
 ### La **ḥokhmāh**
 
-L'hébreu tient les deux ensemble. La Septante, la traduction grecque de la Bible hébraïque, emploie *sofia* avec constance : dans 116 emplois comparés sur 132, l'hébreu a (**ḥokhmāh** / חָכְמָה | *sofia* / σοφία). C'est de **ḥokhmāh** que [[Betsalʾel|Bətsalʾél]] est rempli pour travailler l'or, l'argent et le bronze (*Exode* 31:3).
+L'hébreu tient les deux ensemble. La Septante, la traduction grecque de la Bible hébraïque, emploie *sofia* avec constance : dans 116 emplois comparés sur 132, l'hébreu a (**ḥokhmāh** / חָכְמָה | *sofia* / σοφία). C'est de **ḥokhmāh** que [[Betsalʾel|BətsalʾÉl]] est rempli pour travailler l'or, l'argent et le bronze (*Exode* 31:3).
 
 Une scène de *Marc* rapproche encore la *sofia* et le métier. À la synagogue, on écoute [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et l'on s'étonne : « *quelle est la* sofia *donnée à celui-ci ?* » (*Marc* 6:2). La question suivante est : n'est-ce pas l'artisan, le fils de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] ?
 

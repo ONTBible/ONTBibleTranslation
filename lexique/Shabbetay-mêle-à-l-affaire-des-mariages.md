@@ -15,7 +15,7 @@
 
 ## « Le Léwī »
 
-Des quatre hommes nommés dans ce verset, Shabbəthay est le seul dont on donne la tribu : il est « *le [[Lewi|Léwī]]* ». Avec [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]], il soutient [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] et [[Yaḥzeyah|Yaḥzəyāh]] dans l'affaire des mariages avec des étrangères (*Esdras* 10:15). On ne sait pas si c'était pour s'y opposer ou pour la conduire.
+Des quatre hommes nommés dans ce verset, Shabbəthay est le seul dont on donne la tribu : il est « *le [[Lewi|Léwī]]* ». Avec [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]], il soutient [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] et [[Yaḥzeyah|YaḥzəYāh]] dans l'affaire des mariages avec des étrangères (*Esdras* 10:15). On ne sait pas si c'était pour s'y opposer ou pour la conduire.
 
 Un [[Shabbetay-qui-explique-la-torah|Shabbəthay]] explique plus tard les instructions de [[Mosheh|Moshèh]] au peuple (*Néhémie* 8:7). Le nom est rare. C'est peut-être lui.
 

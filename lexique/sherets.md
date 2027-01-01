@@ -36,7 +36,7 @@ Suis le verbe, il va loin.
 
 - Le fleuve de [[Mitsrayim|Mitsřayim]] « *grouillera de grenouilles* », jusque dans le lit de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Exode* 7:28 (8:3)).
 - Après les eaux, **ʾĔlohīm** le dit à des hommes, à [[Noaḥ]] et à ses fils : « *grouillez sur l'**ʾèřèts*** » (*Genèse* 9:7).
-- Et l'*Exode* s'ouvre avec lui. Les fils de [[Yisraʾel|Yisřāʾél]] « *fructifièrent, grouillèrent, devinrent nombreux* », au point que « *l'**ʾèřèts** en fut remplie* » (*Exode* 1:7).
+- Et l'*Exode* s'ouvre avec lui. Les fils de [[Yisraʾel|YisřāʾÉl]] « *fructifièrent, grouillèrent, devinrent nombreux* », au point que « *l'**ʾèřèts** en fut remplie* » (*Exode* 1:7).
 
 Fructifier, devenir nombreux, remplir : ce sont les mots du cinquième jour. ==Un peuple se met à croître comme les eaux du commencement.==
 

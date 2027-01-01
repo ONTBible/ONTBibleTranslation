@@ -16,7 +16,7 @@ Deux hommes suivent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il se retourne et leur d
 
 ### Qui le dit, et à qui
 
-Huit des quinze emplois sont dans *Jean*. Des disciples le disent, et aussi [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] : « Rabbi, *toi, tu es le fils* d'**ʾĔlohīm** » (*Jean* 1:49). Une fois, il va à un autre que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : ce sont les disciples de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui immerge, qui appellent ainsi leur maître (*Jean* 3:26).
+Huit des quinze emplois sont dans *Jean*. Des disciples le disent, et aussi [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] : « Rabbi, *toi, tu es le fils* d'**ʾĔlohīm** » (*Jean* 1:49). Une fois, il va à un autre que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : ce sont les disciples de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui immerge, qui appellent ainsi leur maître (*Jean* 3:26).
 
 Dans *Matthieu*, un seul homme le dit à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], celui qui le livre. Il le dit à table (*Matthieu* 26:25), puis au moment du baiser : « *Réjouis-toi,* rabbi » (*Matthieu* 26:49).
 

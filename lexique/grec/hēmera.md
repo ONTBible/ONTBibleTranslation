@@ -23,7 +23,7 @@ Le pluriel dit aussi la durée entière : « *je suis avec vous toutes les* hē
 
 ### Le jour qui vient
 
-[[Yoʾel|Yōʾél]] annonçait le *yōm* de **YHWH**, « *grand et redoutable* » (*Joël* 3:4 (2:31)). Les lettres reprennent cette attente. Elles parlent du « *jour de colère* » (*Romains* 2:5), de « l'hēmera *de notre Seigneur* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*2 Corinthiens* 1:14), ou simplement de « l'*hēmera* ». ==Ce jour-là est celui où l'on juge.==
+[[Yoʾel|YōʾÉl]] annonçait le *yōm* de **YHWH**, « *grand et redoutable* » (*Joël* 3:4 (2:31)). Les lettres reprennent cette attente. Elles parlent du « *jour de colère* » (*Romains* 2:5), de « l'hēmera *de notre Seigneur* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*2 Corinthiens* 1:14), ou simplement de « l'*hēmera* ». ==Ce jour-là est celui où l'on juge.==
 
 De là une expression étonnante. [[Shaʾul-de-Tarsos|Shāʾūl]] se soucie peu d'être examiné « *par une* hēmeras *humaine* » (*1 Corinthiens* 4:3) : il veut dire un tribunal d'hommes.
 

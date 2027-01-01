@@ -23,7 +23,7 @@ Et il fait une chose que le texte ne raconte d'aucun autre roi : il démet sa pr
 
 [[Zeraḥ-de-Kush|Zèřaḥ]], un homme de [[Koush|Kūsh]], monte contre lui avec une armée immense. ʾĀsāʾ crie : ==il n'y a que toi pour aider, entre le fort et celui qui n'a pas de force ; aide-nous, **YHWH**, car c'est sur toi que nous nous appuyons== (*2 Chroniques* 14:10 (14:11)). L'armée est mise en déroute.
 
-Des années plus tard, menacé par le roi de [[Yisřāʾél]], il prend ==l'argent et l'or de la maison de **YHWH**==, et ceux de sa propre maison (16:2), et les envoie au roi d'[[ʾĂřām]] pour acheter son alliance. [[Ḥănānī]] le **řoʾèh** vient le trouver : ==parce que tu t'es appuyé sur le roi d'[[ʾAram|ʾĂřām]], et non sur **YHWH**==… (16:7). Et il ajoute : ==les yeux de **YHWH** parcourent toute l'**ʾèřèts**, pour soutenir ceux dont le **lévāv** est entier envers lui== (16:9). ʾĀsāʾ se met en colère et fait mettre le **řoʾèh** aux ceps (16:10).
+Des années plus tard, menacé par le roi de [[YisřāʾÉl]], il prend ==l'argent et l'or de la maison de **YHWH**==, et ceux de sa propre maison (16:2), et les envoie au roi d'[[ʾĂřām]] pour acheter son alliance. [[Ḥănānī]] le **řoʾèh** vient le trouver : ==parce que tu t'es appuyé sur le roi d'[[ʾAram|ʾĂřām]], et non sur **YHWH**==… (16:7). Et il ajoute : ==les yeux de **YHWH** parcourent toute l'**ʾèřèts**, pour soutenir ceux dont le **lévāv** est entier envers lui== (16:9). ʾĀsāʾ se met en colère et fait mettre le **řoʾèh** aux ceps (16:10).
 
 ### Les pieds
 
@@ -39,7 +39,7 @@ Si son nom veut bien dire *guérisseur*, le roi au nom de guérisseur se tourne 
 
 *a-SAF* — on appuie sur *SAF*.
 
-En *Matthieu* 1:7-8, l'édition de la Society of Biblical Literature écrit (*Asaf* / Ἀσάφ). L'hébreu (*ʾĀsāʾ* / אָסָא) n'a pourtant pas de *f*. L'édition byzantine n'en a pas non plus : (*Asa* / Ἀσά). La liste, elle, ne laisse pas de doute : il est le fils de [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] et le père de [[Yehoshafat|Yəhōshāfāt]].
+En *Matthieu* 1:7-8, l'édition de la Society of Biblical Literature écrit (*Asaf* / Ἀσάφ). L'hébreu (*ʾĀsāʾ* / אָסָא) n'a pourtant pas de *f*. L'édition byzantine n'en a pas non plus : (*Asa* / Ἀσά). La liste, elle, ne laisse pas de doute : il est le fils de [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] et le père de [[Yehoshafat|Yəhōshāfāt]].
 
 ## Voir aussi
 

@@ -16,9 +16,9 @@
 
 ## Il délivre un prisonnier
 
-Nəvūshazbān est *řav-sāřīs*, chef des hommes de confiance du palais. [[Yerushalayim|Yəřūshālayim]] brûle, et l'on trie les captifs. Avec [[Nevuzarʾadan|Nəvūzařʾădān]] et d'autres chefs, il envoie chercher [[Yirmeyahu|Yiřməyāhū]] dans la cour de la garde (*Jérémie* 39:13-14).
+Nəvūshazbān est *řav-sāřīs*, chef des hommes de confiance du palais. [[Yerushalayim|Yəřūshālayim]] brûle, et l'on trie les captifs. Avec [[Nevuzarʾadan|Nəvūzařʾădān]] et d'autres chefs, il envoie chercher [[Yirmeyahu|YiřməYāhū]] dans la cour de la garde (*Jérémie* 39:13-14).
 
-Ils le confient à [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], pour qu'il rentre chez lui. [[Yirmeyahu|Yiřməyāhū]], que les siens avaient enfermé, est libéré par les vainqueurs.
+Ils le confient à [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], pour qu'il rentre chez lui. [[Yirmeyahu|YiřməYāhū]], que les siens avaient enfermé, est libéré par les vainqueurs.
 
 ## D'où nous le savons
 

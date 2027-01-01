@@ -12,7 +12,7 @@ De père en père, dans *Genèse* 5, un seul enfant reçoit un **shém** : celui
 
 Ces fils sont des *bānīm* (*bānīm* / בָּנִים). La voyelle a changé : un **bén**, des *bānīm*.
 
-Trois fois sur quatre, le pluriel s'appuie sur le nom qui suit et devient *bəné*, « les fils de ». ==Plus de six cents fois, ce nom est Yisřāʾél.== Un peuple entier s'appelle ainsi « les fils d'Yisřāʾél », du nom d'un seul homme.
+Trois fois sur quatre, le pluriel s'appuie sur le nom qui suit et devient *bəné*, « les fils de ». ==Plus de six cents fois, ce nom est YisřāʾÉl.== Un peuple entier s'appelle ainsi « les fils d'YisřāʾÉl », du nom d'un seul homme.
 
 ## Le singulier
 

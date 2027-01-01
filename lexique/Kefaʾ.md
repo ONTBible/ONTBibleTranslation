@@ -20,7 +20,7 @@ Il s'appelait Shimʿōn. Les textes lui donnent un père, et ne s'accordent pas 
 
 Trois *Bəsōřōth* racontent le nouveau nom, et ne le placent pas au même moment. Chez *Jean*, il est donné ==à la première rencontre== : son frère [[Andreas]] l'amène, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le regarde, et parle (*Jean* 1:42). Chez *Marc*, quand les Douze sont établis (*Marc* 3:16). Chez *Matthieu*, plus tard, dans la région de [[Kaisareia-de-Filippos|Kaisareia]] de [[Filippos-tetrarque-de-l-Itouraia|Filippos]], avec le jeu de la pierre (*Matthieu* 16:18).
 
-Le corpus connaît des **shémōth** qui changent : [[ʾAvřām]] devient [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] devient [[Yisřāʾél]]. Ici, rien ne s'efface. Au dernier chapitre de *Jean*, au bord du lac, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'appelle encore trois fois « *Shimʿōn, fils de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]* » (*Jean* 21:15-17). ==Le nouveau nom s'ajoute à l'ancien, il ne le remplace pas.==
+Le corpus connaît des **shémōth** qui changent : [[ʾAvřām]] devient [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] devient [[YisřāʾÉl]]. Ici, rien ne s'efface. Au dernier chapitre de *Jean*, au bord du lac, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'appelle encore trois fois « *Shimʿōn, fils de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]* » (*Jean* 21:15-17). ==Le nouveau nom s'ajoute à l'ancien, il ne le remplace pas.==
 
 ## Le pêcheur
 

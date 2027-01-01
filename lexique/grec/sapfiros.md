@@ -11,7 +11,7 @@
 
 Une pierre précieuse, bleue. Notre mot « saphir » vient de (*sapfiros* / σάπφιρος), mais les Anciens appelaient sans doute ainsi une autre pierre, le lapis-lazuli, dont ils connaissaient deux sortes, la bleue et la dorée.
 
-L'hébreu a le même mot, *sappīř*, et la Septante passe de l'un à l'autre. Sous les pieds de l'**ʾĔlohīm** d'[[Yisraʾel|Yisřāʾél]], [[Mosheh|Moshèh]] et ceux qui sont montés avec lui voient « *comme un ouvrage de brique de* sappīř » (*Exode* 24:10). [[Yeḥezqeʾl|Yəḥèzqéʾl]] voit un trône qui a l'aspect de cette pierre (*Ézéchiel* 1:26).
+L'hébreu a le même mot, *sappīř*, et la Septante passe de l'un à l'autre. Sous les pieds de l'**ʾĔlohīm** d'[[Yisraʾel|YisřāʾÉl]], [[Mosheh|Moshèh]] et ceux qui sont montés avec lui voient « *comme un ouvrage de brique de* sappīř » (*Exode* 24:10). [[Yeḥezqeʾl|YəḥèzqÉʾl]] voit un trône qui a l'aspect de cette pierre (*Ézéchiel* 1:26).
 
 Dans la ville de l'Apocalypse, c'est la deuxième des douze fondations (*Apocalypse* 21:19).
 

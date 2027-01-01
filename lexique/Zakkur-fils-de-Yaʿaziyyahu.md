@@ -1,4 +1,4 @@
-# Zakkūř, fils de Yaʿăziyyāhū
+# Zakkūř, fils de YaʿăziYYāhū
 
 ## Prononciation
 
@@ -18,7 +18,7 @@ Zakkūř est nommé entre [[Shoham]] et [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]
 
 ## Voir aussi
 
-Sa maison : [[Yaʿaziyyahu|Yaʿăziyyāhū]] son père.
+Sa maison : [[Yaʿaziyyahu|YaʿăziYYāhū]] son père.
 
 Ses frères : [[Beno|Bənō]], [[Shoham]] et [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]].
 
@@ -30,8 +30,8 @@ Sept autres personnes le portent.
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī qui scelle l'engagement]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, fils d'ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, fils d'ʾĀsāf]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, fils de Mattanyāh]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, fils de Ḥammūʾél]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, fils de MattanYāh]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, fils de ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, père de Shammūaʿ]]
 
 ## D'où nous le savons

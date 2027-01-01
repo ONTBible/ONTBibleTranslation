@@ -1,4 +1,4 @@
-# ʿUzzīʾél, fils de Yishʿī
+# ʿUzzīʾÉl, fils de Yishʿī
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל). Le nom veut dire « ma force est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל). Le nom veut dire « ma force est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Le quatrième chef
 
-ʿUzzīʾél est le dernier nommé des quatre fils de [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]. Ils sont « *à la tête* » de cinq cents hommes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] qui partent se battre à [[Seʿir|Séʿīř]] (*1 Chroniques* 4:42).
+ʿUzzīʾÉl est le dernier nommé des quatre fils de [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]. Ils sont « *à la tête* » de cinq cents hommes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] qui partent se battre à [[Seʿir|Séʿīř]] (*1 Chroniques* 4:42).
 
 Le texte ne dit pas comment les quatre frères se partageaient le commandement. Il ne donne que l'ordre de leurs noms et le résultat : la troupe gagne, et elle habite la montagne.
 
@@ -23,17 +23,17 @@ Le texte ne dit pas comment les quatre frères se partageaient le commandement. 
 
 Sa maison : [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] son père.
 
-Ses frères : [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]], [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]] et [[Refayah-fils-de-Yishʿi|Řəfāyāh]].
+Ses frères : [[Pelatyah-fils-de-Yishʿi|PəlatYāh]], [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]] et [[Refayah-fils-de-Yishʿi|ŘəfāYāh]].
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél, descendant de Yədūthūn]]
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél, fils de Bèlaʿ]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél, fils de Hémān]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, fils de Qəhāth]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél, fils de Ḥařhăyāh]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl, descendant de Yədūthūn]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl, fils de Bèlaʿ]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl, fils de Hémān]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, fils de Qəhāth]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl, fils de ḤařhăYāh]]
 
 ## D'où nous le savons
 

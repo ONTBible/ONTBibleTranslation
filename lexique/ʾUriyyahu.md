@@ -1,4 +1,4 @@
-# ʾŪřiyyāhū
+# ʾŪřiYYāhū
 
 ## Prononciation
 
@@ -12,23 +12,23 @@
 
 ## Le **Shém**
 
-(*ʾŪřiyyāhū* / אוּרִיָּהוּ) veut dire « ma lumière est **YHWH** » ou « flamme de **YHWH** ».
+(*ʾŪřiYYāhū* / אוּרִיָּהוּ) veut dire « ma lumière est **YHWH** » ou « flamme de **YHWH** ».
 
-## Les mêmes paroles que Yiřməyāhū
+## Les mêmes paroles que YiřməYāhū
 
-ʾŪřiyyāhū vient de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]. Il parle au nom de **YHWH** contre [[Yerushalayim|Yəřūshālayim]] et contre le pays, « *selon toutes les paroles de [[Yirmeyahu|Yiřməyāhū]]* » (*Jérémie* 26:20).
+ʾŪřiYYāhū vient de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]. Il parle au nom de **YHWH** contre [[Yerushalayim|Yəřūshālayim]] et contre le pays, « *selon toutes les paroles de [[Yirmeyahu|YiřməYāhū]]* » (*Jérémie* 26:20).
 
-Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] l'entend, avec ses **gibbōřīm**, ses guerriers, et ses **sāřīm**, ses hauts responsables. Il cherche à le tuer. ʾŪřiyyāhū l'apprend, prend peur et s'enfuit à [[Mitsrayim|Mitsřayim]].
+Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] l'entend, avec ses **gibbōřīm**, ses guerriers, et ses **sāřīm**, ses hauts responsables. Il cherche à le tuer. ʾŪřiYYāhū l'apprend, prend peur et s'enfuit à [[Mitsrayim|Mitsřayim]].
 
 ## Ramené pour mourir
 
 La frontière ne le protège pas. Le **mèlèkh** envoie des hommes derrière lui, conduits par [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. Ils le font sortir de [[Mitsrayim|Mitsřayim]] et le ramènent. [[Yehoyaqim|Yəhōyāqīm]] le frappe de l'épée et fait jeter son corps dans les tombes des gens du peuple (*Jérémie* 26:23).
 
-Le récit est placé là pour montrer ce que risquait [[Yirmeyahu|Yiřməyāhū]]. Il disait la même chose, au même roi. ==L'un est mort, l'autre a vécu, parce qu'un homme puissant, [[ʾAḥiqam|ʾĂḥīqām]], l'a protégé.==
+Le récit est placé là pour montrer ce que risquait [[Yirmeyahu|YiřməYāhū]]. Il disait la même chose, au même roi. ==L'un est mort, l'autre a vécu, parce qu'un homme puissant, [[ʾAḥiqam|ʾĂḥīqām]], l'a protégé.==
 
 ## Voir aussi
 
-Sa maison : [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]] son père.
+Sa maison : [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū]] son père.
 
 ## D'où nous le savons
 

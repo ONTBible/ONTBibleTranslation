@@ -43,7 +43,7 @@ Les traductions écrivent « avoir des enfants ». Mais le mot est là : ==êt
 
 L'hébreu y entend peut-être autre chose encore. *Bānāh*, bâtir ; *bén*, le fils ; *bath*, la fille ; *bayith*, la maison : les mots sonnent ensemble. Les savants ne sont pas sûrs qu'ils soient parents. Les gens de [[Beit-Leḥem|Béth Lèḥèm]], eux, jouaient avec. À la porte de la ville, ils bénissent la femme qui arrive :
 
-> « *Que **YHWH** donne à la femme qui entre dans ta maison d'être comme [[Raḥel|Řāḥél]] et comme [[Leʾah|Léʾāh]], qui à elles deux ont bâti la maison de [[Yisraʾel|Yisřāʾél]].* »
+> « *Que **YHWH** donne à la femme qui entre dans ta maison d'être comme [[Raḥel|Řāḥél]] et comme [[Leʾah|Léʾāh]], qui à elles deux ont bâti la maison de [[Yisraʾel|YisřāʾÉl]].* »
 
 C'est *Ruth* 4:11. ==Deux femmes, deux sœurs rivales. Et on dit d'elles ce qu'on dit des grands bâtisseurs.==
 

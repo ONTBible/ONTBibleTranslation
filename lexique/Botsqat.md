@@ -14,7 +14,7 @@
 
 ## La ville de la mère du roi
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] devient roi à huit ans. Le texte donne tout de suite le nom de sa mère, et d'où elle vient : « [[Yedidah|Yədīdāh]], *fille de* [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]], *de Botsqath* » (*2 Rois* 22:1). ==Sans elle, la ville ne serait qu'un nom dans une liste.==
+[[Yoʾshiyyahu|YoʾshiYYāhū]] devient roi à huit ans. Le texte donne tout de suite le nom de sa mère, et d'où elle vient : « [[Yedidah|Yədīdāh]], *fille de* [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]], *de Botsqath* » (*2 Rois* 22:1). ==Sans elle, la ville ne serait qu'un nom dans une liste.==
 
 Elle est dans les collines basses de [[Yehudah|Yəhūdāh]], du côté des [[Pelishtim|Pəlishtīm]]. La liste des villes la place entre [[Lakhish|Lākhīsh]] et [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Josué* 15:39).
 
@@ -22,7 +22,7 @@ On ne l'a pas retrouvée.
 
 ## Voir aussi
 
-Ses gens : [[Yedidah|Yədīdāh]] et son père [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]]. L'enfant roi : [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Ses gens : [[Yedidah|Yədīdāh]] et son père [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]]. L'enfant roi : [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 ## D'où nous le savons
 

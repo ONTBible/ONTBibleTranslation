@@ -13,7 +13,7 @@
 
 ## Un ordre venu d'une femme
 
-Depuis vingt ans, [[Yavin-maître-de-Siseraʾ|Yāvīn]], **mèlèkh** de [[Kenaʿan|Kənaʿan]], écrase les fils de [[Yisraʾel|Yisřāʾél]]. Il a neuf cents chars de fer. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] est le **sař** de son armée, son chef.
+Depuis vingt ans, [[Yavin-maître-de-Siseraʾ|Yāvīn]], **mèlèkh** de [[Kenaʿan|Kənaʿan]], écrase les fils de [[Yisraʾel|YisřāʾÉl]]. Il a neuf cents chars de fer. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] est le **sař** de son armée, son chef.
 
 [[Devorah|Dəvōřāh]] porte la parole de **YHWH** et tranche les affaires du peuple, assise sous un palmier. Elle fait venir Bāřāq de [[Qedesh-de-Naftali|Qèdèsh]], une ville de la tribu de [[Naftali|Naftālī]]. **YHWH** lui commande de prendre dix mille hommes et de monter sur la montagne de [[Tavor|Tāvōř]]. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] viendra au torrent de [[Qishon|Qīshōn]] avec ses chars, et il sera livré entre ses mains (*Juges* 4:6-7).
 

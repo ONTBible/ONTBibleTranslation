@@ -14,23 +14,23 @@
 
 ## Le premier-né
 
-Nəvāyōth est le « *premier-né de [[Yishmaʿeʾl|Yishmāʿéʾl]]* » (*Genèse* 25:13). Son père, [[Yishmaʿeʾl|Yishmāʿéʾl]], est lui-même le premier fils d'[[ʾAvraham|ʾAvřāhām]]. Onze frères suivent dans la liste. Chacun est le chef d'un peuple.
+Nəvāyōth est le « *premier-né de [[Yishmaʿeʾl|YishmāʿÉʾl]]* » (*Genèse* 25:13). Son père, [[Yishmaʿeʾl|YishmāʿÉʾl]], est lui-même le premier fils d'[[ʾAvraham|ʾAvřāhām]]. Onze frères suivent dans la liste. Chacun est le chef d'un peuple.
 
 ## Le frère de la mariée
 
-[[ʿEsaw|ʿÉsāw]] a compris que ses femmes de [[Kenaʿan|Kənaʿan]] déplaisent à son père [[Yitsḥaq|Yitsḥāq]]. Il va donc chez son oncle [[Yishmaʿeʾl|Yishmāʿéʾl]] et prend pour **ʾishshāh** une fille de la famille : [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]], « *la sœur de Nəvāyōth* » (*Genèse* 28:9).
+[[ʿEsaw|ʿÉsāw]] a compris que ses femmes de [[Kenaʿan|Kənaʿan]] déplaisent à son père [[Yitsḥaq|Yitsḥāq]]. Il va donc chez son oncle [[Yishmaʿeʾl|YishmāʿÉʾl]] et prend pour **ʾishshāh** une fille de la famille : [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]], « *la sœur de Nəvāyōth* » (*Genèse* 28:9).
 
-Plus loin, cette fille de [[Yishmaʿeʾl|Yishmāʿéʾl]] s'appelle [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], mais elle est toujours « *la sœur de Nəvāyōth* » (*Genèse* 36:3). C'est par son frère aîné qu'on la situe, à côté du nom de son père.
+Plus loin, cette fille de [[Yishmaʿeʾl|YishmāʿÉʾl]] s'appelle [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], mais elle est toujours « *la sœur de Nəvāyōth* » (*Genèse* 36:3). C'est par son frère aîné qu'on la situe, à côté du nom de son père.
 
 ## Des béliers pour l'autel
 
-Nəvāyōth devient le nom d'une tribu d'éleveurs. Quand [[Yeshaʿyahu|Yəshaʿyāhū]] parle du relèvement de [[Yerushalayim|Yəřūshālayim]], il y fait venir les troupeaux de [[Qedar|Qédāř]], puis « *les béliers de Nəvāyōth* » (*Ésaïe* 60:7). Ils montent sur l'autel de **YHWH**, et ils sont acceptés. Les deux premiers fils de [[Yishmaʿeʾl|Yishmāʿéʾl]] sont encore nommés ensemble.
+Nəvāyōth devient le nom d'une tribu d'éleveurs. Quand [[Yeshaʿyahu|YəshaʿYāhū]] parle du relèvement de [[Yerushalayim|Yəřūshālayim]], il y fait venir les troupeaux de [[Qedar|Qédāř]], puis « *les béliers de Nəvāyōth* » (*Ésaïe* 60:7). Ils montent sur l'autel de **YHWH**, et ils sont acceptés. Les deux premiers fils de [[Yishmaʿeʾl|YishmāʿÉʾl]] sont encore nommés ensemble.
 
 ## Voir aussi
 
-Sa maison : [[Yishmaʿeʾl|Yishmāʿéʾl]] son père.
+Sa maison : [[Yishmaʿeʾl|YishmāʿÉʾl]] son père.
 
-Ses frères et sœurs : [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Ses frères et sœurs : [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## D'où nous le savons
 

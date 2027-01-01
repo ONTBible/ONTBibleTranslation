@@ -17,7 +17,7 @@ Le français choisit selon la phrase. Des gens demandent « *avec beaucoup de* 
 
 ### La consolation attendue
 
-À [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] est un homme « *attendant la* paraklēsis d'[[Yisraʾel|Yisřāʾél]] » (*Luc* 2:25). La Septante, la traduction grecque de la Bible hébraïque, permet peu de comparaisons : huit emplois. La moitié répond à des noms hébreux de la famille de *nāḥam*, « consoler », tous chez les **nəvīʾīm**.
+À [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] est un homme « *attendant la* paraklēsis d'[[Yisraʾel|YisřāʾÉl]] » (*Luc* 2:25). La Septante, la traduction grecque de la Bible hébraïque, permet peu de comparaisons : huit emplois. La moitié répond à des noms hébreux de la famille de *nāḥam*, « consoler », tous chez les **nəvīʾīm**.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] en fait un titre : « **ʾĔlohīm** *de toute* paraklēsis » (*2 Corinthiens* 1:3). Cette lettre contient à elle seule onze des vingt-neuf emplois.
 

@@ -18,9 +18,9 @@ La tradition grecque raconte que Pythagore fut le premier à appeler ainsi l'ens
 
 ### Dans la Septante, il pare
 
-La Septante emploie peu ce mot, et le plus souvent pour *ʿădī* (עֲדִי), la parure. Au pied du [[Ḥorev|Ḥořév]], après le veau d'or, « *les fils de Yisřāʾél se dépouillèrent de leur parure* » (*wa-yithnattsəlū vəné Yisřāʾél ʾèth ʿèdyām* / וַיִּתְנַצְּלוּ בְנֵי יִשְׂרָאֵל אֶת עֶדְיָם), *Exode* 33:6. Et chez [[Yeḥezqeʾl|Yəḥèzqéʾl]], **YHWH** dit à la ville qu'il a recueillie : « *je te parai d'une parure* » (*wā-ʾèʿdékh ʿèdī* / וָאֶעְדֵּךְ עֶדִי), *Ézéchiel* 16:11.
+La Septante emploie peu ce mot, et le plus souvent pour *ʿădī* (עֲדִי), la parure. Au pied du [[Ḥorev|Ḥořév]], après le veau d'or, « *les fils de YisřāʾÉl se dépouillèrent de leur parure* » (*wa-yithnattsəlū vəné YisřāʾÉl ʾèth ʿèdyām* / וַיִּתְנַצְּלוּ בְנֵי יִשְׂרָאֵל אֶת עֶדְיָם), *Exode* 33:6. Et chez [[Yeḥezqeʾl|YəḥèzqÉʾl]], **YHWH** dit à la ville qu'il a recueillie : « *je te parai d'une parure* » (*wā-ʾèʿdékh ʿèdī* / וָאֶעְדֵּךְ עֶדִי), *Ézéchiel* 16:11.
 
-Le traducteur grec a donc gardé le sens homérique. Pour lui, le *kosmos* de [[Yisraʾel|Yisřāʾél]], ce sont ses bijoux.
+Le traducteur grec a donc gardé le sens homérique. Pour lui, le *kosmos* de [[Yisraʾel|YisřāʾÉl]], ce sont ses bijoux.
 
 Une exception mérite d'être dite. Au terme de l'ouvrage, l'hébreu écrit que les **shāmayim** et l'**ʾèřèts** furent menés à leur terme « *et toute leur armée* » (*wə-khol tsəvāʾām* / וְכָל צְבָאָם), *Genèse* 2:1. La Septante écrit là *pas ho kosmos autōn*, « *et tout leur* kosmos ». Une armée bien rangée, une parure : le grec permet d'entendre les deux.
 

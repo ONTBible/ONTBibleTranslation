@@ -1,4 +1,4 @@
-# ʾĔlīʾél, surveillant sous Ḥizqiyyāhū
+# ʾĔlīʾÉl, surveillant sous ḤizqiYYāhū
 
 ## Prononciation
 
@@ -8,23 +8,23 @@
 
 ## Le **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל) veut dire « **ʾÉl** est Dieu », ou « mon Dieu est **ʾÉl** ».
+(*ʾĔlīʾÉl* / אֱלִיאֵל) veut dire « **ʾÉl** est Dieu », ou « mon Dieu est **ʾÉl** ».
 
 ## Ce qu'il faut surveiller
 
-Les dons ont été mis à l'abri dans les salles du Temple. Ils doivent nourrir les **kohănīm** et les [[Lewi|Ləwiyyim]], qui n'ont pas reçu de territoire comme les autres tribus. Il faut donc des hommes sûrs pour les garder. ʾĔlīʾél est le septième des dix que l'on choisit (*2 Chroniques* 31:13). Son chef direct est [[Konanyahu|Kōnanyāhū]]. On ne connaît ni son père ni sa famille.
+Les dons ont été mis à l'abri dans les salles du Temple. Ils doivent nourrir les **kohănīm** et les [[Lewi|Ləwiyyim]], qui n'ont pas reçu de territoire comme les autres tribus. Il faut donc des hommes sûrs pour les garder. ʾĔlīʾÉl est le septième des dix que l'on choisit (*2 Chroniques* 31:13). Son chef direct est [[Konanyahu|KōnanYāhū]]. On ne connaît ni son père ni sa famille.
 
 ## Le même nom
 
 Sept autres personnes le portent.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél de la tribu de Mənashshèh]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, chef des fils de Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, fils de Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, fils de Shāshāq]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř nommé avec ʿŌvéd]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, le Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, septième des chefs de Gād]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl de la tribu de Mənashshèh]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, chef des fils de Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, fils de Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, fils de Shāshāq]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř nommé avec ʿŌvéd]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, le Maḥăwīm]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, septième des chefs de Gād]]
 
 ## D'où nous le savons
 

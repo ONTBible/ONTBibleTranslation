@@ -1,4 +1,4 @@
-# Nəthanʾél de Kana en Gālīl
+# NəthanʾÉl de Kana en Gālīl
 
 ## Prononciation
 
@@ -11,23 +11,23 @@
 
 ## Le **Shém**
 
-(*Nəthanʾél* / נְתַנְאֵל | *Nathanaēl* / Ναθαναήλ). C'est un nom hébreu, que le grec suit de près : « **ʾÉl** a donné ». **ʾÉl** est un nom de Dieu.
+(*NəthanʾÉl* / נְתַנְאֵל | *Nathanaēl* / Ναθαναήλ). C'est un nom hébreu, que le grec suit de près : « **ʾÉl** a donné ». **ʾÉl** est un nom de Dieu.
 
 ## « De Nātsəřath ? »
 
-[[Filippos-l-un-des-Douze|Filippos]] vient de rencontrer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il court le dire à Nəthanʾél : celui dont parlent [[Mosheh|Moshèh]] et les **nəvīʾīm**, ceux qui portaient la parole de **YHWH**, nous l'avons trouvé. Il vient de [[Natsrat|Nātsəřath]].
+[[Filippos-l-un-des-Douze|Filippos]] vient de rencontrer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il court le dire à NəthanʾÉl : celui dont parlent [[Mosheh|Moshèh]] et les **nəvīʾīm**, ceux qui portaient la parole de **YHWH**, nous l'avons trouvé. Il vient de [[Natsrat|Nātsəřath]].
 
-Nəthanʾél n'est pas convaincu : « *De [[Natsrat|Nātsəřath]], peut-il venir quelque chose de bon ?* » (*Jean* 1:46). Lui-même est de Kana, un village du même [[Galil|Gālīl]] (*Jean* 21:2). [[Filippos-l-un-des-Douze|Filippos]] ne discute pas : « *Viens et vois* ».
+NəthanʾÉl n'est pas convaincu : « *De [[Natsrat|Nātsəřath]], peut-il venir quelque chose de bon ?* » (*Jean* 1:46). Lui-même est de Kana, un village du même [[Galil|Gālīl]] (*Jean* 21:2). [[Filippos-l-un-des-Douze|Filippos]] ne discute pas : « *Viens et vois* ».
 
 ## Sous le figuier
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le voit approcher et dit : « *Voici vraiment un homme de [[Yisraʾel|Yisřāʾél]], en qui il n'y a pas de ruse* » (*Jean* 1:47). Nəthanʾél s'étonne : d'où me connais-tu ? « *Avant que [[Filippos-l-un-des-Douze|Filippos]] t'appelle, quand tu étais sous le figuier, je t'ai vu* » (*Jean* 1:48).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le voit approcher et dit : « *Voici vraiment un homme de [[Yisraʾel|YisřāʾÉl]], en qui il n'y a pas de ruse* » (*Jean* 1:47). NəthanʾÉl s'étonne : d'où me connais-tu ? « *Avant que [[Filippos-l-un-des-Douze|Filippos]] t'appelle, quand tu étais sous le figuier, je t'ai vu* » (*Jean* 1:48).
 
-On ne sait pas ce qui s'était passé sous ce figuier. Mais ces mots suffisent à Nəthanʾél : « *Rabbi, tu es le fils de Dieu, tu es le **mèlèkh** de [[Yisraʾel|Yisřāʾél]]* », son roi (*Jean* 1:49). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui promet qu'il verra plus grand encore.
+On ne sait pas ce qui s'était passé sous ce figuier. Mais ces mots suffisent à NəthanʾÉl : « *Rabbi, tu es le fils de Dieu, tu es le **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]* », son roi (*Jean* 1:49). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui promet qu'il verra plus grand encore.
 
 ## Au bord du lac
 
-On le retrouve à la fin du livre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est mort, puis il s'est montré vivant. Nəthanʾél passe une nuit à pêcher avec [[Kefaʾ|Kéfāʾ]], [[Toma|Toma]] et quatre autres. Ils ne prennent rien. Au matin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les attend sur la rive (*Jean* 21:2-4).
+On le retrouve à la fin du livre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est mort, puis il s'est montré vivant. NəthanʾÉl passe une nuit à pêcher avec [[Kefaʾ|Kéfāʾ]], [[Toma|Toma]] et quatre autres. Ils ne prennent rien. Au matin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les attend sur la rive (*Jean* 21:2-4).
 
 Son nom n'est dans aucune liste des Douze. Seul *Jean* parle de lui.
 
@@ -43,16 +43,16 @@ Aucune terminaison n'est ajoutée, et le nom garde la même forme partout. Notre
 
 Dix autres personnes le portent.
 
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél de la seconde famille de Yədaʿyāh]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél, chef sous Yəhōshāfāt]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél, fils de Tsūʿāř]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél, fils de Yishay]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél, fils de ʿOvéd ʾĔdōm]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél, frère de Kōnanyāhū]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél, kohén de la famille de Pashḥūř]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél, kohén à la trompette]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél, musicien à la fête du mur]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél, père du scribe Shəmaʿyāh]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl de la seconde famille de YədaʿYāh]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, chef sous Yəhōshāfāt]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, fils de Tsūʿāř]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl, fils de Yishay]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl, fils de ʿOvéd ʾĔdōm]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl, frère de KōnanYāhū]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl, kohén de la famille de Pashḥūř]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl, kohén à la trompette]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl, musicien à la fête du mur]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl, père du scribe ShəmaʿYāh]]
 
 ## D'où nous le savons
 

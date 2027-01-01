@@ -13,7 +13,7 @@
 
 ## Celui qui rappelle
 
-Yōʾāḥ a pour titre *mazkīř*, « celui qui rappelle » : il tient sans doute les archives du roi. Le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] l'envoie, avec [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] et [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū]], faire réparer le Temple (*2 Chroniques* 34:8). Pendant ces travaux, on retrouve le livre de la *tōřāh* (*2 Chroniques* 34:14). Environ quatre-vingt-dix ans plus tôt, sous [[Ḥizqiyyahu|Ḥizqiyyāhū]], un autre [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] avait déjà exactement ce titre (*2 Rois* 18:18).
+Yōʾāḥ a pour titre *mazkīř*, « celui qui rappelle » : il tient sans doute les archives du roi. Le **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] l'envoie, avec [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] et [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū]], faire réparer le Temple (*2 Chroniques* 34:8). Pendant ces travaux, on retrouve le livre de la *tōřāh* (*2 Chroniques* 34:14). Environ quatre-vingt-dix ans plus tôt, sous [[Ḥizqiyyahu|ḤizqiYYāhū]], un autre [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] avait déjà exactement ce titre (*2 Rois* 18:18).
 
 ## Voir aussi
 

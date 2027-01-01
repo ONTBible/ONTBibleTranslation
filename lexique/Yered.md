@@ -1,4 +1,4 @@
-# Yèřèd, fils de Mahălalʾél
+# Yèřèd, fils de MahălalʾÉl
 
 ## Prononciation
 
@@ -25,7 +25,7 @@ Ces récits relisent *Genèse* 6:1-4. La *Genèse*, elle, ne place pas cette his
 
 De ce fils, le texte dit une chose étrange : « *il ne fut plus, car **ʾĔlohīm** l'avait pris* » (*Genèse* 5:24). ==Le père a pour nom la descente. Le fils ne descend pas au **Shəʾōl** : il est pris.== Le texte ne fait pas remarquer ce contraste. Il saute à l'oreille quand on connaît le verbe.
 
-Dans la Bible hébraïque, un autre homme part ainsi : [[ʾEliyyahu|ʾÉliyyāhū]], qui monte dans la tempête (*2 Rois* 2:11).
+Dans la Bible hébraïque, un autre homme part ainsi : [[ʾEliyyahu|ʾÉliYYāhū]], qui monte dans la tempête (*2 Rois* 2:11).
 
 ## Ce que l'on sait de lui
 
@@ -41,7 +41,7 @@ Le verbe « descendre », que l'hébreu fait entendre, ne s'y entend plus.
 
 ## Voir aussi
 
-Sa ligne : [[Mahălalʾél]] son père, [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] son fils.
+Sa ligne : [[MahălalʾÉl]] son père, [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] son fils.
 
 Où l'on descend : le **Shəʾōl**.
 

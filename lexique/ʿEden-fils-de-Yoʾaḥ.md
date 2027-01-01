@@ -13,7 +13,7 @@
 
 ## Le nom d'un pays
 
-ʿÉdèn est un [[Lewi|Léwī]] de la branche de [[Gereshon|Géřəshōn]]. Son père s'appelle [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. Quand [[Ḥizqiyyahu|Ḥizqiyyāhū]] demande qu'on remette le Temple en état, ʿÉdèn fait partie des quatorze qui se lèvent (*2 Chroniques* 29:12). Un [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]] distribue des vivres aux **kohănīm** un peu plus tard, sous le même roi (*2 Chroniques* 31:15). C'est peut-être le même homme. Le texte ne le dit pas.
+ʿÉdèn est un [[Lewi|Léwī]] de la branche de [[Gereshon|Géřəshōn]]. Son père s'appelle [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. Quand [[Ḥizqiyyahu|ḤizqiYYāhū]] demande qu'on remette le Temple en état, ʿÉdèn fait partie des quatorze qui se lèvent (*2 Chroniques* 29:12). Un [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]] distribue des vivres aux **kohănīm** un peu plus tard, sous le même roi (*2 Chroniques* 31:15). C'est peut-être le même homme. Le texte ne le dit pas.
 
 ## Voir aussi
 

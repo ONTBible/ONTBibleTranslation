@@ -16,7 +16,7 @@ Un homme marche sur une route. Il s'arrête, il se retourne, il repart dans l'au
 
 Dans la Bible hébraïque, le nom ne dit presque que cela, et il le dit simplement. Il n'a que huit emplois.
 
-- [[Shemuʾel|Shəmūʾél]] fait sa tournée de juge, puis vient « *son retour à [[Ramah|Řāmāh]], car là était sa maison* » (*1 Samuel* 7:17).
+- [[Shemuʾel|ShəmūʾÉl]] fait sa tournée de juge, puis vient « *son retour à [[Ramah|Řāmāh]], car là était sa maison* » (*1 Samuel* 7:17).
 - Cinq fois, c'est « *le retour de l'année* », la saison où les rois repartent en guerre (*2 Samuel* 11:1 ; *1 Rois* 20:22).
 - Deux fois, dans *Job*, c'est ==une réponse== : la parole qui revient (*Job* 21:34 et 34:36).
 
@@ -24,7 +24,7 @@ Dans la Bible hébraïque, le nom ne dit presque que cela, et il le dit simpleme
 
 Le retour vers **YHWH** est bien dans ces livres. Mais c'est ==le verbe== qui le porte, et souvent à l'impératif.
 
-- « *Reviens, [[Yisraʾel|Yisřāʾél]], jusqu'à **YHWH** ton **ʾĔlohīm*** » (*Osée* 14:2 (14:1)).
+- « *Reviens, [[Yisraʾel|YisřāʾÉl]], jusqu'à **YHWH** ton **ʾĔlohīm*** » (*Osée* 14:2 (14:1)).
 - « *Revenez vers moi, et je reviendrai vers vous* » (*Zacharie* 1:3 ; *Malachie* 3:7).
 
 Écoute la seconde phrase. ==Le même verbe va dans les deux sens.== L'un revient, l'autre revient aussi. Ce n'est pas un coupable qui s'explique, ce sont deux présences qui se retrouvent.

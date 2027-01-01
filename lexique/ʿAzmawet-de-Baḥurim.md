@@ -23,8 +23,8 @@ C'est de là que sortit [[Shimʿi-fils-de-Geraʾ|Shimʿī]], le jour où il jeta
 Trois autres personnes le portent.
 
 - [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth, fils de Yəhōʿaddāh]]
-- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, fils de ʿĂdīʾél]]
-- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, père de Yəzīʾél]]
+- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, fils de ʿĂdīʾÉl]]
+- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, père de YəzīʾÉl]]
 
 ## D'où nous le savons
 

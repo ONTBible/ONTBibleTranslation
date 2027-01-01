@@ -19,13 +19,13 @@
 
 Deux rois marchent contre [[Yerushalayim|Yəřūshālayim]]. Le **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] et son peuple tremblent « *comme les arbres de la forêt devant le vent* » (*Ésaïe* 7:2).
 
-**YHWH** envoie [[Yeshaʿyahu|Yəshaʿyāhū]] à sa rencontre, au bout du canal du réservoir d'en haut, sur la route du champ où l'on lave les étoffes. Il précise : « *toi, et Shəʾāř Yāshūv ton fils* ». L'enfant ne dit rien, et le texte n'explique pas pourquoi il doit venir.
+**YHWH** envoie [[Yeshaʿyahu|YəshaʿYāhū]] à sa rencontre, au bout du canal du réservoir d'en haut, sur la route du champ où l'on lave les étoffes. Il précise : « *toi, et Shəʾāř Yāshūv ton fils* ». L'enfant ne dit rien, et le texte n'explique pas pourquoi il doit venir.
 
 Son nom revient plus loin comme une annonce : « *Un reste reviendra, un reste de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » (*Ésaïe* 10:21).
 
 ## Voir aussi
 
-Sa maison : [[Yeshaʿyahu|Yəshaʿyāhū]] son père.
+Sa maison : [[Yeshaʿyahu|YəshaʿYāhū]] son père.
 
 ## D'où nous le savons
 

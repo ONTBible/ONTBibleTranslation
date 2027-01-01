@@ -13,7 +13,7 @@
 
 ## Six hommes de ʿÉlām
 
-ʿAvdī est le quatrième des six hommes de la famille de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] qui ont épousé des femmes d'autres peuples (*Esdras* 10:26). [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] est ici le nom d'une famille de [[Yisraʾel|Yisřāʾél]] : 1 254 hommes au premier retour de [[Bavel|Bāvèl]] (*Esdras* 2:7). Les deux autres ʿAvdī de la Bible sont plus anciens. Ce sont des [[Lewi|Ləwiyyim]], chargés du service au sanctuaire. [[ʿAvdi-fils-de-Mallukh|L'un]] est l'ancêtre d'un chanteur (*1 Chroniques* 6:29 (6:44)), [[ʿAvdi-pere-de-Qish|l'autre]] est le père de [[Qish-fils-de-ʿAvdi|Qīsh]] (*2 Chroniques* 29:12).
+ʿAvdī est le quatrième des six hommes de la famille de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] qui ont épousé des femmes d'autres peuples (*Esdras* 10:26). [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] est ici le nom d'une famille de [[Yisraʾel|YisřāʾÉl]] : 1 254 hommes au premier retour de [[Bavel|Bāvèl]] (*Esdras* 2:7). Les deux autres ʿAvdī de la Bible sont plus anciens. Ce sont des [[Lewi|Ləwiyyim]], chargés du service au sanctuaire. [[ʿAvdi-fils-de-Mallukh|L'un]] est l'ancêtre d'un chanteur (*1 Chroniques* 6:29 (6:44)), [[ʿAvdi-pere-de-Qish|l'autre]] est le père de [[Qish-fils-de-ʿAvdi|Qīsh]] (*2 Chroniques* 29:12).
 
 ## Le même nom
 

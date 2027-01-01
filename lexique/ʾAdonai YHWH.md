@@ -35,7 +35,7 @@ La première fois, c'est la nuit d'une promesse. [[ʾAvřām]] n'a pas d'enfant.
 
 *ʾĂdonāy* vient du mot du serviteur, *ʾādōn*, le maître. C'est à son maître qu'on peut demander : que me donneras-tu ? Il questionne, et il ne part pas.
 
-## La voix de Yəḥèzqéʾl
+## La voix de YəḥèzqÉʾl
 
 Plus des deux tiers des emplois sont dans un seul livre : 217 fois dans *Ézéchiel*. Le plus souvent, le **nāvīʾ** ouvre ainsi : *koh ʾāmař **ʾĂdonāy** **YHWH***, « ainsi parle **ʾĂdonāy** **YHWH** ». La formule y revient 122 fois.
 

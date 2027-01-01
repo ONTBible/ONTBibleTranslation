@@ -10,7 +10,7 @@
 
 ## Ce que le corpus en fait
 
-C'est le port. Sur cette côte droite et sans abri, ==Yāfō est l'endroit où la mer touche la terre de [[Yisřāʾél]]==, et la Bible ne la nomme presque que pour cela : ce qui arrive par la mer, ou ce qui part. Le port est très ancien : les pharaons l'ont pris et y ont tenu une forteresse, des siècles avant les premiers rois de [[Yisraʾel|Yisřāʾél]].
+C'est le port. Sur cette côte droite et sans abri, ==Yāfō est l'endroit où la mer touche la terre de [[YisřāʾÉl]]==, et la Bible ne la nomme presque que pour cela : ce qui arrive par la mer, ou ce qui part. Le port est très ancien : les pharaons l'ont pris et y ont tenu une forteresse, des siècles avant les premiers rois de [[Yisraʾel|YisřāʾÉl]].
 
 Un seul verset la cite pour autre chose : le partage du pays, où la part de [[Dān]] va jusqu'en face de Yāfō (*Josué* 19:46).
 
@@ -22,7 +22,7 @@ Dans la *Bəřīth Ḥădāshāh*, une disciple y meurt, *Tabita* — *Dorkas* e
 
 [[Kefaʾ|Kéfāʾ]] reste à Yāfō, chez un tanneur nommé [[Shimʿon-le-tanneur|Shimʿōn]], dont la maison est au bord de la mer. Sur le toit, à midi, il a faim. Il voit descendre des **shāmayim** une grande toile, pleine de toutes les bêtes, celles qui sont **tāhōř** et celles qui ne le sont pas. Une voix : « *Ce que **ʾĔlohīm** a rendu **tāhōř**, toi ne le dis pas souillé* ». Au même moment, des hommes envoyés par un centurion romain frappent à la porte, et le lendemain [[Kefaʾ|Kéfāʾ]] part chez un **gōy** (*Actes des apôtres* 10:5-23).
 
-Le corpus place donc ==deux envoyés au même port==. L'un y descend pour fuir une ville des **gōyim** ; l'autre y reçoit l'ordre d'entrer chez l'un d'eux. Et la *bəsōřāh* de [[Mattityahu|Mattithyāhū]] appelle [[Kefaʾ|Kéfāʾ]] « *fils de [[Yonah|Yōnāh]]* » (*Matthieu* 16:17) ; en *Jean* 1:42, les éditions se partagent entre « fils de [[Yonah|Yōnāh]] » et « fils de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]] ». Le texte ne relève pas la rencontre ; il la laisse là.
+Le corpus place donc ==deux envoyés au même port==. L'un y descend pour fuir une ville des **gōyim** ; l'autre y reçoit l'ordre d'entrer chez l'un d'eux. Et la *bəsōřāh* de [[Mattityahu|MattithYāhū]] appelle [[Kefaʾ|Kéfāʾ]] « *fils de [[Yonah|Yōnāh]]* » (*Matthieu* 16:17) ; en *Jean* 1:42, les éditions se partagent entre « fils de [[Yonah|Yōnāh]] » et « fils de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]] ». Le texte ne relève pas la rencontre ; il la laisse là.
 
 ## En grec
 

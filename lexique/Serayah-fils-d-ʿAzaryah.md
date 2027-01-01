@@ -1,4 +1,4 @@
-# Səřāyāh, fils d'ʿĂzařyāh
+# SəřāYāh, fils d'ʿĂzařYāh
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Səřāyāh* / שְׂרָיָה). Le nom veut dire « Yāh tient bon ». *Yāh* est une forme courte de **YHWH**.
+(*SəřāYāh* / שְׂרָיָה). Le nom veut dire « Yāh tient bon ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le dernier avant l'incendie
 
-Səřāyāh est « ***kohén** de tête* » : le premier de ceux qui servent au temple de [[Yerushalayim|Yəřūshālayim]]. Quand [[Bavel|Bāvèl]] prend la ville, le temple brûle. [[Nevuzarʾadan|Nəvūzařʾădān]], le chef de la garde, arrête Səřāyāh, le **kohén** en second et trois gardiens de l'entrée (*2 Rois* 25:18).
+SəřāYāh est « ***kohén** de tête* » : le premier de ceux qui servent au temple de [[Yerushalayim|Yəřūshālayim]]. Quand [[Bavel|Bāvèl]] prend la ville, le temple brûle. [[Nevuzarʾadan|Nəvūzařʾădān]], le chef de la garde, arrête SəřāYāh, le **kohén** en second et trois gardiens de l'entrée (*2 Rois* 25:18).
 
 On les conduit à [[Rivlah|Řivlāh]], devant le **mèlèkh** de [[Bavel|Bāvèl]]. ==Il les fait mettre à mort== (*2 Rois* 25:21).
 
@@ -22,13 +22,13 @@ On les conduit à [[Rivlah|Řivlāh]], devant le **mèlèkh** de [[Bavel|Bāvèl
 
 Son fils [[Yehotsadaq|Yəhōtsādāq]] part en exil (*1 Chroniques* 5:40-41 (6:14-15)). Son petit-fils [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] sera le grand **kohén** du retour, quand on rebâtira le temple (*Aggée* 1:1).
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se présente aussi comme « *fils de Səřāyāh* » (*Esdras* 7:1). Il vit bien plus tard : « fils » veut sans doute dire ici « descendant ».
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se présente aussi comme « *fils de SəřāYāh* » (*Esdras* 7:1). Il vit bien plus tard : « fils » veut sans doute dire ici « descendant ».
 
-Un Səřāyāh habite [[Yerushalayim|Yəřūshālayim]] dans une liste du retour (*Néhémie* 11:11). Ses ancêtres portent presque les mêmes noms que ceux de celui-ci. Le texte ne précise pas si c'est lui qu'on rappelle, ou un autre de la famille.
+Un SəřāYāh habite [[Yerushalayim|Yəřūshālayim]] dans une liste du retour (*Néhémie* 11:11). Ses ancêtres portent presque les mêmes noms que ceux de celui-ci. Le texte ne précise pas si c'est lui qu'on rappelle, ou un autre de la famille.
 
 ## Voir aussi
 
-Sa maison : [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh]] son père.
+Sa maison : [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh]] son père.
 
 Ses enfants : [[Yehotsadaq|Yəhōtsādāq]] et [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]].
 
@@ -36,12 +36,12 @@ Ses enfants : [[Yehotsadaq|Yəhōtsādāq]] et [[ʿEzraʾ-fils-de-Serayah|ʿÈz�
 
 Six autres personnes le portent.
 
-- [[Serayah-fils-de-Neriyyah|Səřāyāh, fils de Néřiyyāh]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh, fils de Qənaz]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh, fils de Tanḥumèth]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh, fils de ʿĂsīʾél]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh, le secrétaire de Dāwid]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh, revenu avec Zəřubbāvèl]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh, fils de NéřiYYāh]]
+- [[Serayah-fils-de-Qenaz|SəřāYāh, fils de Qənaz]]
+- [[Serayah-fils-de-Tanḥumet|SəřāYāh, fils de Tanḥumèth]]
+- [[Serayah-fils-de-ʿAsiʾel|SəřāYāh, fils de ʿĂsīʾÉl]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh, le secrétaire de Dāwid]]
+- [[Serayah-revenu-avec-Zerubbavel|SəřāYāh, revenu avec Zəřubbāvèl]]
 
 ## D'où nous le savons
 

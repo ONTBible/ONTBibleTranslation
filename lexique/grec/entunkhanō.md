@@ -11,7 +11,7 @@
 
 On tombe sur quelqu'un au détour d'un chemin : c'est (*entunkhanō* / ἐντυγχάνω), rencontrer. Puis le verbe a pris un sens plus précis, ==obtenir une entrevue pour présenter une affaire==. C'est ce que raconte [[Festos|Fēstos]], le gouverneur, en montrant [[Shaʾul-de-Tarsos|Shāʾūl]] : toute la foule des [[Ioudaioi|Yəhūdīm]] « m'enetukhon *à* [[Yerushalayim|Yəřūshālayim]] *et ici, criant qu'il ne doit plus vivre* » (*Actes* 25:24).
 
-On traduit ailleurs « intercéder », qui fait penser à une faveur. Mais on peut aussi plaider contre. [[ʾEliyyahu|ʾÉliyyāhū]], écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « entunkhanei *auprès* d'**ʾĔlohīm** *contre* [[Yisraʾel|Yisřāʾél]] » (*Romains* 11:2). C'est le petit mot d'après qui donne la direction.
+On traduit ailleurs « intercéder », qui fait penser à une faveur. Mais on peut aussi plaider contre. [[ʾEliyyahu|ʾÉliYYāhū]], écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « entunkhanei *auprès* d'**ʾĔlohīm** *contre* [[Yisraʾel|YisřāʾÉl]] » (*Romains* 11:2). C'est le petit mot d'après qui donne la direction.
 
 Les trois autres emplois disent « pour ». La **Řūaḥ** plaide « *pour des* **qədōshīm** » (*Romains* 8:27). L'Oint, à la droite d'**ʾĔlohīm**, « entunkhanei *pour nous* » (*Romains* 8:34). Et la lettre aux Hébreux dit qu'il est toujours vivant « *pour* entunkhanein *en leur faveur* » (*Hébreux* 7:25).
 

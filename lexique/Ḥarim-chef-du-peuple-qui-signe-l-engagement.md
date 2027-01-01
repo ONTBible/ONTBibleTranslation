@@ -22,7 +22,7 @@ Trois autres personnes le portent.
 
 - [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim, ancêtre de 320 hommes revenus]]
 - [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim, kohén du troisième tour]]
-- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, père de Malkiyyāh]]
+- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, père de MalkiYYāh]]
 
 ## D'où nous le savons
 

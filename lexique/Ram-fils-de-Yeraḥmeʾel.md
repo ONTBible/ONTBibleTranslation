@@ -1,4 +1,4 @@
-# Řām, fils de Yəřaḥməʾél
+# Řām, fils de YəřaḥməʾÉl
 
 ## Prononciation
 
@@ -13,15 +13,15 @@
 
 ## L'aîné d'un aîné
 
-Son père [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] est le premier-né de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Lui-même est le premier-né de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]. Le verset répète le mot deux fois de suite (*1 Chroniques* 2:25).
+Son père [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] est le premier-né de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Lui-même est le premier-né de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]. Le verset répète le mot deux fois de suite (*1 Chroniques* 2:25).
 
-Il porte le nom de son oncle, un autre [[Ram-fils-de-Ḥetsron|Řām]], l'ancêtre de [[Dawid|Dāwid]]. Il ne faut pas les confondre. Les fils de Řām, fils de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], sont [[Maʿats]], [[Yamin-fils-de-Ram|Yāmīn]] et [[ʿEqer|ʿÉqèř]] (*1 Chroniques* 2:27). Sa branche s'arrête là dans le livre.
+Il porte le nom de son oncle, un autre [[Ram-fils-de-Ḥetsron|Řām]], l'ancêtre de [[Dawid|Dāwid]]. Il ne faut pas les confondre. Les fils de Řām, fils de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], sont [[Maʿats]], [[Yamin-fils-de-Ram|Yāmīn]] et [[ʿEqer|ʿÉqèř]] (*1 Chroniques* 2:27). Sa branche s'arrête là dans le livre.
 
 ## Voir aussi
 
-Sa maison : [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] son père.
+Sa maison : [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] son père.
 
-Ses frères : [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]] et [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
+Ses frères : [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]] et [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
 Ses enfants : [[Maʿats]], [[Yamin-fils-de-Ram|Yāmīn]] et [[ʿEqer|ʿÉqèř]].
 

@@ -1,4 +1,4 @@
-# Pəthaḥyāh, Léwī qui appelle à bénir
+# PəthaḥYāh, Léwī qui appelle à bénir
 
 ## Prononciation
 
@@ -11,21 +11,21 @@
 
 ## Le **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) veut dire « Yāh a ouvert », de *pāthaḥ*, ouvrir. Yāh est une forme courte de **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) veut dire « Yāh a ouvert », de *pāthaḥ*, ouvrir. Yāh est une forme courte de **YHWH**.
 
 ## Le dernier des huit
 
-Le peuple est à jeun et vient d'avouer ses fautes. Huit [[Lewi|Ləwiyyim]] l'invitent à se mettre debout et à bénir le **shém** de Dieu, son nom, plein de **kāvōd**. Pəthaḥyāh est le huitième (*Néhémie* 9:5).
+Le peuple est à jeun et vient d'avouer ses fautes. Huit [[Lewi|Ləwiyyim]] l'invitent à se mettre debout et à bénir le **shém** de Dieu, son nom, plein de **kāvōd**. PəthaḥYāh est le huitième (*Néhémie* 9:5).
 
-Peu avant, au temps d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], un [[Lewi|Léwī]] nommé [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]] avait épousé une étrangère (*Esdras* 10:23). Le jour du jeûne, les gens présents s'étaient justement séparés des étrangers (*Néhémie* 9:2). C'est peut-être le même homme. Le texte ne le dit pas.
+Peu avant, au temps d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], un [[Lewi|Léwī]] nommé [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh]] avait épousé une étrangère (*Esdras* 10:23). Le jour du jeûne, les gens présents s'étaient justement séparés des étrangers (*Néhémie* 9:2). C'est peut-être le même homme. Le texte ne le dit pas.
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh, Léwī marié à une étrangère]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh, fils de Məshézavʾél]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh, kohén du dix-neuvième tour]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh, Léwī marié à une étrangère]]
+- [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh, fils de MəshézavʾÉl]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh, kohén du dix-neuvième tour]]
 
 ## D'où nous le savons
 

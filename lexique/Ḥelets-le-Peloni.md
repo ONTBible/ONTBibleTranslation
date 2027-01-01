@@ -25,7 +25,7 @@ La liste précise qu'il est « *des fils d'[[ʾEfrayim|ʾÈfřayim]]* » (*1 C
 
 Une autre personne le porte.
 
-- [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts, fils d'ʿĂzařyāh]]
+- [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts, fils d'ʿĂzařYāh]]
 
 ## D'où nous le savons
 

@@ -21,7 +21,7 @@ Dans les récits, le verbe peut préparer une parole ou une mission. [[Yeshuaʿ-
 
 Trois passages des *Actes* donnent ce verbe à **ʾĔlohīm** ou à sa **Řūaḥ**. La **Řūaḥ ha-Qodèsh** demande qu'on mette à part [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] « *pour l'œuvre à laquelle je les* proskeklēmai » (*Actes* 13:2). Plus tard, une vision fait conclure au groupe qu'il est appelé en [[Makedonia]] (*Actes* 16:10).
 
-À [[Yerushalayim|Yəřūshālayim]], [[Kefaʾ|Kéfāʾ]] dit à la foule que la promesse est aussi pour ceux qui sont au loin, « *tous ceux que le Seigneur notre* **ʾĔlohīm** proskalesētai » (*Actes* 2:39). Il venait de citer [[Yoʾel|Yōʾél]]. Sa citation s'arrête avant la fin du verset, qui parle de « *ceux que* **YHWH** *appelle* » (*Joël* 3:5 (2:32)). L'hébreu y a *qāřāʾ*, le verbe ordinaire pour appeler ; la Septante, la traduction grecque de la Bible hébraïque, y met déjà *proskaleomai*.
+À [[Yerushalayim|Yəřūshālayim]], [[Kefaʾ|Kéfāʾ]] dit à la foule que la promesse est aussi pour ceux qui sont au loin, « *tous ceux que le Seigneur notre* **ʾĔlohīm** proskalesētai » (*Actes* 2:39). Il venait de citer [[Yoʾel|YōʾÉl]]. Sa citation s'arrête avant la fin du verset, qui parle de « *ceux que* **YHWH** *appelle* » (*Joël* 3:5 (2:32)). L'hébreu y a *qāřāʾ*, le verbe ordinaire pour appeler ; la Septante, la traduction grecque de la Bible hébraïque, y met déjà *proskaleomai*.
 
 ## D'où nous le savons
 

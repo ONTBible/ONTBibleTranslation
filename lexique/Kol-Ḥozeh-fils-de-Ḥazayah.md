@@ -1,4 +1,4 @@
-# Kol-Ḥozèh, fils de Ḥăzāyāh
+# Kol-Ḥozèh, fils de ḤăzāYāh
 
 ## Prononciation
 
@@ -13,13 +13,13 @@
 
 ## Voir, de père en fils
 
-Le nom de son père, [[Ḥazayah|Ḥăzāyāh]], vient du même verbe, *ḥāzāh*, voir. ==Le père s'appelle « Yāh a vu », et le fils « tout voyant ».== Le texte ne dit pas si quelqu'un avait cette charge dans la famille. Il nomme Kol-Ḥozèh parce que son petit-fils, [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], habite [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:5).
+Le nom de son père, [[Ḥazayah|ḤăzāYāh]], vient du même verbe, *ḥāzāh*, voir. ==Le père s'appelle « Yāh a vu », et le fils « tout voyant ».== Le texte ne dit pas si quelqu'un avait cette charge dans la famille. Il nomme Kol-Ḥozèh parce que son petit-fils, [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]], habite [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:5).
 
 Un [[Kol-Ḥozeh-pere-de-Shallun|Kol-Ḥozèh]] est aussi le père de [[Shallun|Shallūn]], qui a réparé une porte de la ville (*Néhémie* 3:15). C'est peut-être le même homme.
 
 ## Voir aussi
 
-Sa maison : [[Ḥazayah|Ḥăzāyāh]] son père.
+Sa maison : [[Ḥazayah|ḤăzāYāh]] son père.
 
 Son fils : [[Barukh-fils-de-Kol-Ḥozeh|Bāřūkh]].
 

@@ -13,7 +13,7 @@
 
 ## Un sage connu de tous
 
-Hémān est le deuxième des quatre sages auxquels on compare [[Shelomoh|Shəlomoh]] (*1 Rois* 5:11 (4:31)). Son voisin dans la liste est [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. Un [[Heman-le-chanteur|Hémān]] est aussi chanteur au temps de [[Dawid|Dāwid]], mais son père s'appelle [[Yoʾel-fils-de-Shemuʾel|Yōʾél]].
+Hémān est le deuxième des quatre sages auxquels on compare [[Shelomoh|Shəlomoh]] (*1 Rois* 5:11 (4:31)). Son voisin dans la liste est [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. Un [[Heman-le-chanteur|Hémān]] est aussi chanteur au temps de [[Dawid|Dāwid]], mais son père s'appelle [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]].
 
 ## Le psaume de la nuit
 

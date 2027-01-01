@@ -13,7 +13,7 @@
 
 ## Dans le bruit de la fête
 
-Yōshāfāt est **kohén** : il sert au sanctuaire. Le jour où [[Dawid|Dāwid]] fait monter le coffre de **ʾĔlohīm**, il est la deuxième des sept trompettes, entre [[Shevanyahu|Shəvanyāhū]] et [[Netanʾel-kohen-à-la-trompette|Nəthanʾél]] (*1 Chroniques* 15:24). Il n'est pas seul à faire du bruit. Il y a aussi les cris du peuple, le cor, les cymbales, les harpes et les lyres (*1 Chroniques* 15:28). C'est la seule journée de sa vie que l'on connaisse.
+Yōshāfāt est **kohén** : il sert au sanctuaire. Le jour où [[Dawid|Dāwid]] fait monter le coffre de **ʾĔlohīm**, il est la deuxième des sept trompettes, entre [[Shevanyahu|ShəvanYāhū]] et [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl]] (*1 Chroniques* 15:24). Il n'est pas seul à faire du bruit. Il y a aussi les cris du peuple, le cor, les cymbales, les harpes et les lyres (*1 Chroniques* 15:28). C'est la seule journée de sa vie que l'on connaisse.
 
 ## Le même nom
 

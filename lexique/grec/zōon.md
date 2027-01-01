@@ -20,9 +20,9 @@ Les vingt autres emplois sont dans l'*Apocalypse*, et ce sont toujours les même
 
 « Animaux » les rabaisse, et « bêtes » trompe, car la bête qui monte de la mer porte un autre nom, *thērion* (*Apocalypse* 13:1). ==Il vaut mieux dire : les quatre vivants.==
 
-### Ceux de [[Yeḥezqeʾl|Yəḥèzqéʾl]]
+### Ceux de [[Yeḥezqeʾl|YəḥèzqÉʾl]]
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] avait vu, au milieu d'un feu, « *la ressemblance de quatre* ḥayyōth » (*Ézéchiel* 1:5). C'est le pluriel de (*ḥayyāh* / חַיָּה | *zōon* / ζῷον), le vivant. Dans la Septante, la traduction grecque de la Bible hébraïque, *zōon* répond à ce mot dans 10 emplois comparés sur 14. Chez lui, chacun a les quatre faces à la fois : homme, lion, taureau, aigle (*Ézéchiel* 1:10).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] avait vu, au milieu d'un feu, « *la ressemblance de quatre* ḥayyōth » (*Ézéchiel* 1:5). C'est le pluriel de (*ḥayyāh* / חַיָּה | *zōon* / ζῷον), le vivant. Dans la Septante, la traduction grecque de la Bible hébraïque, *zōon* répond à ce mot dans 10 emplois comparés sur 14. Chez lui, chacun a les quatre faces à la fois : homme, lion, taureau, aigle (*Ézéchiel* 1:10).
 
 ## D'où nous le savons
 

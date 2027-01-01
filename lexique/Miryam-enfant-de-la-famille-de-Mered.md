@@ -15,13 +15,13 @@
 
 [[Miryam-sœur-de-Mosheh|La sœur]] de [[Mosheh|Moshèh]] s'appelle aussi [[Miryam-sœur-de-Mosheh|Miřyām]]. C'est elle qui prend un tambourin et fait danser les femmes après le passage de la mer (*Exode* 15:20).
 
-L'autre Miřyām tient en quelques mots : « *et elle conçut Miřyām, [[Shammay-fils-de-Mered|Shammay]] et [[Yishbaḥ]]* » (*1 Chroniques* 4:17). La mère est sans doute [[Bityah|Bithyāh]], et le père [[Mered|Mèřèd]]. Le nom fait penser à une fille. Mais la liste ne le précise pas, et certains y voient un garçon.
+L'autre Miřyām tient en quelques mots : « *et elle conçut Miřyām, [[Shammay-fils-de-Mered|Shammay]] et [[Yishbaḥ]]* » (*1 Chroniques* 4:17). La mère est sans doute [[Bityah|BithYāh]], et le père [[Mered|Mèřèd]]. Le nom fait penser à une fille. Mais la liste ne le précise pas, et certains y voient un garçon.
 
 ## Voir aussi
 
-Ses parents : [[Mered|Mèřèd]] son père et [[Bityah|Bithyāh]] sa mère.
+Ses parents : [[Mered|Mèřèd]] son père et [[Bityah|BithYāh]] sa mère.
 
-Ses frères : [[Shammay-fils-de-Mered|Shammay]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] et [[Yequtiʾel|Yəqūthīʾél]].
+Ses frères : [[Shammay-fils-de-Mered|Shammay]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] et [[Yequtiʾel|YəqūthīʾÉl]].
 
 ## Le même nom
 

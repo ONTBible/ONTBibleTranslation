@@ -1,4 +1,4 @@
-# Bānī, fils de Ḥăshavyāh
+# Bānī, fils de ḤăshavYāh
 
 ## Prononciation
 
@@ -14,7 +14,7 @@ Bānī est un descendant d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur d
 
 ## Voir aussi
 
-Sa maison : [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh]] son père.
+Sa maison : [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh]] son père.
 
 Son fils : [[ʿUzzi-fils-de-Bani|ʿUzzī]].
 
@@ -25,7 +25,7 @@ Dix autres personnes le portent.
 - [[Bani-de-la-seconde-famille-de-Bani|Bānī de la seconde famille de Bānī]]
 - [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī, ancêtre d'une famille du premier retour]]
 - [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī, ancêtre de la famille de Maʿăday]]
-- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī, chef du peuple sous Nəḥèmyāh]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī, chef du peuple sous NəḥèmYāh]]
 - [[Bani-fils-de-Shemer|Bānī, fils de Shèmèř]]
 - [[Bani-le-Gadi|Bānī, le Gādī]]
 - [[Bani-pere-d-ʾImri|Bānī, père d'ʾImřī]]

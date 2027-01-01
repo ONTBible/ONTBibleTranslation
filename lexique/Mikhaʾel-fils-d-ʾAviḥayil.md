@@ -1,4 +1,4 @@
-# Mīkhāʾél, fils d'ʾĂvīḥayil
+# MīkhāʾÉl, fils d'ʾĂvīḥayil
 
 ## Prononciation
 
@@ -9,13 +9,13 @@
 
 ## Le **Shém**
 
-(*Mīkhāʾél* / מִיכָאֵל). Le nom est une question : « Qui est comme **ʾÉl** ? » **ʾÉl** est le nom de Dieu au singulier.
+(*MīkhāʾÉl* / מִיכָאֵל). Le nom est une question : « Qui est comme **ʾÉl** ? » **ʾÉl** est le nom de Dieu au singulier.
 
 ## Le nom d'un ancêtre
 
-Mīkhāʾél est nommé le premier des sept fils d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], dans la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chroniques* 5:13).
+MīkhāʾÉl est nommé le premier des sept fils d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], dans la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chroniques* 5:13).
 
-Le verset suivant remonte la famille, de père en père. On y trouve un [[Mikhaʾel-fils-de-Yeshishay|autre Mīkhāʾél]], cinq générations plus haut (*1 Chroniques* 5:14). L'enfant porte donc le nom d'un de ses ancêtres. Le texte ne dit pas si c'était voulu.
+Le verset suivant remonte la famille, de père en père. On y trouve un [[Mikhaʾel-fils-de-Yeshishay|autre MīkhāʾÉl]], cinq générations plus haut (*1 Chroniques* 5:14). L'enfant porte donc le nom d'un de ses ancêtres. Le texte ne dit pas si c'était voulu.
 
 ## Voir aussi
 
@@ -27,16 +27,16 @@ Ses frères : [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾ
 
 Dix autres personnes le portent.
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, chef de mille de Mənashshèh]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, fils de Baʿăséyāh]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, fils de Bəřiʿāh]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, fils de Yizřaḥyāh]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, fils de Yəhōshāfāt]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, fils de Yəshīshay]]
-- [[Mikhaʾel|Mīkhāʾél, le malʾākh]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, père de Səthūř]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, père de Zəvadyāh]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, père de ʿOmřī]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl, chef de mille de Mənashshèh]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl, fils de BaʿăséYāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl, fils de Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl, fils de YizřaḥYāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl, fils de Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl, fils de Yəshīshay]]
+- [[Mikhaʾel|MīkhāʾÉl, le malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl, père de Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl, père de ZəvadYāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl, père de ʿOmřī]]
 
 ## D'où nous le savons
 

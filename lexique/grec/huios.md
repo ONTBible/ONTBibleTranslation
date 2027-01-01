@@ -24,7 +24,7 @@ L'hébreu appelle « fils de » ce qui appartient à un groupe, à un état ou
 
 ### Le fils de l'homme
 
-En hébreu, *ben ʾādām* veut dire un être humain. C'est ainsi qu'[[Yeḥezqeʾl|Yəḥèzqéʾl]] s'entend appeler (*Ézéchiel* 2:1). En araméen, [[Daniyyeʾl|Dāniyyéʾl]] voit venir avec les nuées « *comme un fils d'homme* » (*Daniel* 7:13).
+En hébreu, *ben ʾādām* veut dire un être humain. C'est ainsi qu'[[Yeḥezqeʾl|YəḥèzqÉʾl]] s'entend appeler (*Ézéchiel* 2:1). En araméen, [[Daniyyeʾl|DāniyyÉʾl]] voit venir avec les nuées « *comme un fils d'homme* » (*Daniel* 7:13).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de lui-même en disant « *le* huios *de l'homme* » (*Marc* 2:10). Presque personne d'autre ne le nomme ainsi ; [[Stefanos]] le fait au moment de mourir (*Actes* 7:56). L'expression peut faire entendre les deux : l'être humain, et celui de la vision.
 

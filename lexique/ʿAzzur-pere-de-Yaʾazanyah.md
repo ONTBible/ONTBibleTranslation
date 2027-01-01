@@ -1,4 +1,4 @@
-# ʿAzzuř, père de Yaʾăzanyāh
+# ʿAzzuř, père de YaʾăzanYāh
 
 ## Prononciation
 
@@ -15,20 +15,20 @@
 
 ## À la porte de l'orient
 
-On ne connaît ʿAzzuř que par son fils. [[Yeḥezqeʾl|Yəḥèzqéʾl]], porté en vision à [[Yerushalayim|Yəřūshālayim]], voit vingt-cinq hommes réunis à la porte orientale du temple. Il en reconnaît deux et les nomme avec leur père : [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]] fils de ʿAzzuř, et [[Pelatyahu|Pəlatyāhū]] fils de [[Benayahu-pere-de-Pelatyahu|Bənāyāhū]] (*Ézéchiel* 11:1).
+On ne connaît ʿAzzuř que par son fils. [[Yeḥezqeʾl|YəḥèzqÉʾl]], porté en vision à [[Yerushalayim|Yəřūshālayim]], voit vingt-cinq hommes réunis à la porte orientale du temple. Il en reconnaît deux et les nomme avec leur père : [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]] fils de ʿAzzuř, et [[Pelatyahu|PəlatYāhū]] fils de [[Benayahu-pere-de-Pelatyahu|BənāYāhū]] (*Ézéchiel* 11:1).
 
 Ces hommes dirigent le peuple, et ils le conseillent mal. Le texte ne dit pas ce que ʿAzzuř faisait lui-même.
 
 ## Voir aussi
 
-Son fils : [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]].
+Son fils : [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, chef du peuple sous Nəḥèmyāh]]
-- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, père de Ḥănanyāh]]
+- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, chef du peuple sous NəḥèmYāh]]
+- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, père de ḤănanYāh]]
 
 ## D'où nous le savons
 

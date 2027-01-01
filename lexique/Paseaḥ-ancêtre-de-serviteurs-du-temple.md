@@ -14,7 +14,7 @@
 
 ## Un surnom devenu nom de famille
 
-L'ancêtre boitait-il ? Son nom le fait penser, mais aucun verset ne le raconte. Il l'a laissé à une famille de serviteurs du temple. Au retour de [[Bavel|Bāvèl]], elle est comptée après celle de [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Esdras* 2:49 ; *Néhémie* 7:51). Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le fils d'un autre [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]] répare une porte de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 3:6).
+L'ancêtre boitait-il ? Son nom le fait penser, mais aucun verset ne le raconte. Il l'a laissé à une famille de serviteurs du temple. Au retour de [[Bavel|Bāvèl]], elle est comptée après celle de [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Esdras* 2:49 ; *Néhémie* 7:51). Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], le fils d'un autre [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]] répare une porte de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 3:6).
 
 ## Le même nom
 

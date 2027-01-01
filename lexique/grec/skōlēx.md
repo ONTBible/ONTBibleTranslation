@@ -12,7 +12,7 @@ Le ver de terre, la larve d'un insecte, ce qui grouille dans le bois ou dans le 
 
 La Septante, la traduction grecque de la Bible hébraïque, met ce mot cinq fois, sur six emplois comparés, là où l'hébreu a (*tōlaʿath* / תּוֹלַעַת | *skōlēx* / σκώληξ), le ver, ou sa forme voisine *tōléʿāh*.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de la géenne, « *où leur* skōlēx *ne meurt pas et où le feu ne s'éteint pas* » (*Marc* 9:48). La phrase vient de la fin du livre d'[[Yeshaʿyahu|Yəshaʿyāhū]] (*Ésaïe* 66:24). Là, on sort et l'on voit des cadavres, ceux des hommes qui se sont révoltés contre **YHWH**.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de la géenne, « *où leur* skōlēx *ne meurt pas et où le feu ne s'éteint pas* » (*Marc* 9:48). La phrase vient de la fin du livre d'[[Yeshaʿyahu|YəshaʿYāhū]] (*Ésaïe* 66:24). Là, on sort et l'on voit des cadavres, ceux des hommes qui se sont révoltés contre **YHWH**.
 
 ## D'où nous le savons
 

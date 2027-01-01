@@ -26,7 +26,7 @@ Elle n'a ==qu'un verset== dans tout le texte hébreu (*Exode* 6:23). Mais ce ver
 
 ## Une autre femme de kohén, et le même nom
 
-Le même **shém** reparaît dans les Bəsōřōth, et il reparaît ==chez une de ses filles==. *Luc* 1:5 présente la femme de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], un **kohén**, comme étant elle-même « *des filles d'[[ʾAharon|ʾAhăřon]]* » — et elle s'appelle ʾĔlīshèvaʿ : [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. ==La première femme de **kohén** et la mère de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] portent le même nom==, et la seconde descend de la première. En grec aussi c'est un seul nom : la Septante écrit *Elisabeth* pour la première, et [[Loukas|Lūqās]] *Elisabet* pour la seconde.
+Le même **shém** reparaît dans les Bəsōřōth, et il reparaît ==chez une de ses filles==. *Luc* 1:5 présente la femme de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], un **kohén**, comme étant elle-même « *des filles d'[[ʾAharon|ʾAhăřon]]* » — et elle s'appelle ʾĔlīshèvaʿ : [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. ==La première femme de **kohén** et la mère de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] portent le même nom==, et la seconde descend de la première. En grec aussi c'est un seul nom : la Septante écrit *Elisabeth* pour la première, et [[Loukas|Lūqās]] *Elisabet* pour la seconde.
 
 Entre les deux, *2 Rois* 11:2 nomme [[Yehoshevaʿ|Yəhōshèvaʿ]] — ==**YHWH** est serment== —, et *2 Chroniques* 22:11, qui écrit son nom [[Yehoshevaʿ|Yəhōshavʿath]], la dit femme d'un autre **kohén**, [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]. C'est elle qui cache l'enfant [[Yoʾash|Yōʾāsh]] quand on massacre la descendance royale. ==Encore une femme de **kohén**, et encore un enfant qu'elle garde.== Le texte ne relie pas ces femmes ; il leur donne des noms voisins.
 

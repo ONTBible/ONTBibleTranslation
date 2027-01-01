@@ -14,7 +14,7 @@
 
 ## La dernière trompette
 
-Le coffre de **ʾĔlohīm** quitte la maison d'[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], où il est resté trois mois. Des **kohănīm** marchent devant et sonnent de la trompette. Ils sont sept, et ʾĔlīʿèzèř est nommé le dernier, après [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1 Chroniques* 15:24). On ne sait rien d'autre de lui. Son travail est de sonner, pour que tout le monde sache que le coffre passe.
+Le coffre de **ʾĔlohīm** quitte la maison d'[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], où il est resté trois mois. Des **kohănīm** marchent devant et sonnent de la trompette. Ils sont sept, et ʾĔlīʿèzèř est nommé le dernier, après [[Benayahu-musicien-devant-le-coffre|BənāYāhū]] (*1 Chroniques* 15:24). On ne sait rien d'autre de lui. Son travail est de sonner, pour que tout le monde sache que le coffre passe.
 
 ## Le même nom
 

@@ -1,4 +1,4 @@
-# Səřāyāhū
+# SəřāYāhū
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*Səřāyāhū* / שְׂרָיָהוּ) veut dire « Yāhū tient bon ». *Yāhū* est une forme courte de **YHWH**.
+(*SəřāYāhū* / שְׂרָיָהוּ) veut dire « Yāhū tient bon ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Un ordre qui échoue
 
-Səřāyāhū est « *fils de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]]* ». Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] le charge, avec deux autres hommes, d'aller prendre [[Barukh|Bāřūkh]] et [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 36:26).
+SəřāYāhū est « *fils de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl]]* ». Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] le charge, avec deux autres hommes, d'aller prendre [[Barukh|Bāřūkh]] et [[Yirmeyahu|YiřməYāhū]] (*Jérémie* 36:26).
 
 Les deux hommes s'étaient déjà mis à l'abri : des responsables du palais leur avaient conseillé de se cacher sans dire où. Le texte ajoute que **YHWH** lui-même les cachait.
 
 ## Voir aussi
 
-Sa maison : [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]] son père.
+Sa maison : [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl]] son père.
 
 ## D'où nous le savons
 

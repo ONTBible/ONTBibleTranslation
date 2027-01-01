@@ -1,4 +1,4 @@
-# ʾÈlyāshīv, fils de ʾÈlyōʿénay
+# ʾÈlyāshīv, fils de ʾÈlYōʿénay
 
 ## Prononciation
 
@@ -14,13 +14,13 @@
 
 ## Dans une famille sans trône
 
-ʾÈlyāshīv est le deuxième des sept fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Chroniques* 3:24). Ses ancêtres ont régné à [[Yerushalayim|Yəřūshālayim]] jusqu'à la captivité. Lui naît sous les rois de [[Paras|Pāřas]]. Le nom était aimé en ce temps-là. Un autre [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] est alors le grand **kohén**, le premier de ceux qui servent au sanctuaire. C'est lui qui commence à relever la muraille, à la porte des brebis (*Néhémie* 3:1).
+ʾÈlyāshīv est le deuxième des sept fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] (*1 Chroniques* 3:24). Ses ancêtres ont régné à [[Yerushalayim|Yəřūshālayim]] jusqu'à la captivité. Lui naît sous les rois de [[Paras|Pāřas]]. Le nom était aimé en ce temps-là. Un autre [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] est alors le grand **kohén**, le premier de ceux qui servent au sanctuaire. C'est lui qui commence à relever la muraille, à la porte des brebis (*Néhémie* 3:1).
 
 ## Voir aussi
 
-Sa maison : [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] son père.
+Sa maison : [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] son père.
 
-Ses frères : [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] et [[ʿAnani|ʿĂnānī]].
+Ses frères : [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] et [[ʿAnani|ʿĂnānī]].
 
 ## Le même nom
 

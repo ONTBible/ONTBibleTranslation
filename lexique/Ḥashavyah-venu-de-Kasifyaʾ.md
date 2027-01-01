@@ -1,4 +1,4 @@
-# Ḥăshavyāh, venu de Kāsifyāʾ
+# ḤăshavYāh, venu de Kāsifyāʾ
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte ». Yāh est une forme courte de **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte ». Yāh est une forme courte de **YHWH**.
 
 ## Un renfort sur la route
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] campe avec les siens au bord d'une rivière, en chemin vers [[Yerushalayim|Yəřūshālayim]]. Il n'a pas d'hommes de [[Lewi|Léwī]] pour le service du sanctuaire. Ses envoyés en trouvent à [[Kasifyaʾ|Kāsifyāʾ]]. Ḥăshavyāh arrive avec [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] et vingt hommes de leur parenté, de la famille de [[Merari|Məřāřī]] (*Esdras* 8:19).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] campe avec les siens au bord d'une rivière, en chemin vers [[Yerushalayim|Yəřūshālayim]]. Il n'a pas d'hommes de [[Lewi|Léwī]] pour le service du sanctuaire. Ses envoyés en trouvent à [[Kasifyaʾ|Kāsifyāʾ]]. ḤăshavYāh arrive avec [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh]] et vingt hommes de leur parenté, de la famille de [[Merari|Məřāřī]] (*Esdras* 8:19).
 
-Avec [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], il reçoit la garde de l'argent, de l'or et des objets offerts pour la maison de Dieu, jusqu'à la fin du voyage (*Esdras* 8:24).
+Avec [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]], il reçoit la garde de l'argent, de l'or et des objets offerts pour la maison de Dieu, jusqu'à la fin du voyage (*Esdras* 8:24).
 
 ## Chanter à tour de rôle
 
-Plus tard, un Ḥăshavyāh met son sceau sur l'engagement écrit du peuple, parmi les [[Lewi|Ləwiyyim]] (*Néhémie* 10:12 (10:11)).
+Plus tard, un ḤăshavYāh met son sceau sur l'engagement écrit du peuple, parmi les [[Lewi|Ləwiyyim]] (*Néhémie* 10:12 (10:11)).
 
 On le retrouve aussi en tête des chefs des [[Lewi|Ləwiyyim]]. Deux groupes se tiennent face à face pour louer et remercier Dieu, comme [[Dawid|Dāwid]] l'avait demandé, « *garde après garde* » (*Néhémie* 12:24). Il s'agit probablement du même homme, mais ces listes ne donnent pas son père.
 
@@ -29,12 +29,12 @@ On le retrouve aussi en tête des chefs des [[Lewi|Ləwiyyim]]. Deux groupes se 
 
 Six autres personnes le portent.
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh de la famille de Ḥilqiyyāh]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh, chef à Qəʿīlāh]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh, fils d'ʾĂmatsyāh]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, fils de Būnnī]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, fils de Mattanyāh]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh, fils de Qəmūʾél]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh de la famille de ḤilqiYYāh]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh, chef à Qəʿīlāh]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh, fils d'ʾĂmatsYāh]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh, fils de Būnnī]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh, fils de MattanYāh]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh, fils de QəmūʾÉl]]
 
 ## D'où nous le savons
 

@@ -1,4 +1,4 @@
-# Shallum, père de Yəḥizqiyyāhū
+# Shallum, père de YəḥizqiYYāhū
 
 ## Prononciation
 
@@ -15,11 +15,11 @@
 
 ## Un nom porté en ʾÈfřayim
 
-Shallum est le père de [[Yeḥizqiyyahu|Yəḥizqiyyāhū]], un des chefs d'[[ʾEfrayim|ʾÈfřayim]] qui font libérer les captifs de [[Yehudah|Yəhūdāh]] (*2 Chroniques* 28:12). Avant cette guerre, dans le même royaume, un [[Shallum-fils-de-Yavesh|autre Shallum]] a tué le **mèlèkh** pour prendre sa place. Il n'a tenu qu'un mois (*2 Rois* 15:10-13). Rien ne permet de relier les deux hommes. Du père de [[Yeḥizqiyyahu|Yəḥizqiyyāhū]], on n'a que le nom.
+Shallum est le père de [[Yeḥizqiyyahu|YəḥizqiYYāhū]], un des chefs d'[[ʾEfrayim|ʾÈfřayim]] qui font libérer les captifs de [[Yehudah|Yəhūdāh]] (*2 Chroniques* 28:12). Avant cette guerre, dans le même royaume, un [[Shallum-fils-de-Yavesh|autre Shallum]] a tué le **mèlèkh** pour prendre sa place. Il n'a tenu qu'un mois (*2 Rois* 15:10-13). Rien ne permet de relier les deux hommes. Du père de [[Yeḥizqiyyahu|YəḥizqiYYāhū]], on n'a que le nom.
 
 ## Voir aussi
 
-Son fils : [[Yeḥizqiyyahu|Yəḥizqiyyāhū]].
+Son fils : [[Yeḥizqiyyahu|YəḥizqiYYāhū]].
 
 ## Le même nom
 
@@ -27,15 +27,15 @@ Douze autres personnes le portent.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, fils de Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, fils de Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, oncle de Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, oncle de YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, portier marié à une étrangère]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, père de Maʿăséyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, père de MaʿăséYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm de la seconde famille de Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, fils de Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, fils de Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, fils de Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, fils de Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, fils de Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, fils de YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, fils de Yāvésh]]
 
 ## D'où nous le savons

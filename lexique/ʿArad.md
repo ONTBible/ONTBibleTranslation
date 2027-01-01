@@ -14,13 +14,13 @@
 
 ## Un homme qui porte un nom de ville
 
-Quand [[Yisraʾel|Yisřāʾél]] arrivait du désert, le roi de la ville de ʿĂřād l'attaqua et fit des prisonniers (*Nombres* 21:1). Des siècles plus tard, un fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] porte ce nom. Il est le cinquième de neuf frères, dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:15). Rien ne dit que sa famille ait eu un lien avec cette ville. Il est le seul homme de la Bible à s'appeler ainsi.
+Quand [[Yisraʾel|YisřāʾÉl]] arrivait du désert, le roi de la ville de ʿĂřād l'attaqua et fit des prisonniers (*Nombres* 21:1). Des siècles plus tard, un fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] porte ce nom. Il est le cinquième de neuf frères, dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:15). Rien ne dit que sa famille ait eu un lien avec cette ville. Il est le seul homme de la Bible à s'appeler ainsi.
 
 ## Voir aussi
 
 Sa maison : [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] son père.
 
-Ses frères : [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]], [[Yishpah|Yishpāh]] et [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
+Ses frères : [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]], [[Yishpah|Yishpāh]] et [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
 
 ## D'où nous le savons
 

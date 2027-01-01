@@ -19,7 +19,7 @@ La forme du verbe aide à choisir. À la voix active, *arkhō*, il veut dire ici
 
 Deux versets seulement ont ce sens. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de « *ceux qui passent pour gouverner les* **gōyim** » (*Marc* 10:42), et il ajoute aussitôt qu'il n'en est pas ainsi parmi ses disciples.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] : la racine de [[Yishai|Yishay]] est « *celui qui se lève pour* arkhein *les* **gōyim** ; *en lui les* **gōyim** *espéreront* » (*Romains* 15:12). L'hébreu d'*Ésaïe* 11:10 montre cette racine dressée comme un étendard pour les peuples.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|YəshaʿYāhū]] : la racine de [[Yishai|Yishay]] est « *celui qui se lève pour* arkhein *les* **gōyim** ; *en lui les* **gōyim** *espéreront* » (*Romains* 15:12). L'hébreu d'*Ésaïe* 11:10 montre cette racine dressée comme un étendard pour les peuples.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, l'actif répond d'abord à (*māshal* / מָשַׁל | *arkhō* / ἄρχω), « gouverner », 9 emplois sur 26. C'est le verbe des luminaires, mis en place « *pour gouverner le jour et la nuit* » (*Genèse* 1:18).
 

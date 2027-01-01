@@ -10,7 +10,7 @@ Le charron courbe le bois pour en faire le bord d'un char. Le conducteur fait to
 
 La *Bəřīth Ḥădāshāh* ne plie que des genoux, et toujours pour l'hommage. **ʾĔlohīm** s'est gardé sept mille hommes « *qui n'ont pas* plié *le genou devant* [[Baʿal]] » (*Romains* 11:4). [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *je* plie *mes genoux devant le Père* » (*Éphésiens* 3:14).
 
-Deux fois, il reprend une parole de [[Yeshaʿyahu|Yəshaʿyāhū]], « *devant moi* pliera *tout genou* » (*Romains* 14:11). L'hébreu y a le verbe *kāřaʿ*, « se courber » (*Ésaïe* 45:23), le même que pour les sept mille (*1 Rois* 19:18). Dans la lettre aux Philippiens, c'est au **shém** de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] que tout genou plie (*Philippiens* 2:10).
+Deux fois, il reprend une parole de [[Yeshaʿyahu|YəshaʿYāhū]], « *devant moi* pliera *tout genou* » (*Romains* 14:11). L'hébreu y a le verbe *kāřaʿ*, « se courber » (*Ésaïe* 45:23), le même que pour les sept mille (*1 Rois* 19:18). Dans la lettre aux Philippiens, c'est au **shém** de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] que tout genou plie (*Philippiens* 2:10).
 
 ## D'où nous le savons
 

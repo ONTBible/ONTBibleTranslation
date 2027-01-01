@@ -22,7 +22,7 @@ Il est de [[Gad-fils-de-Yaʿaqov|Gād]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]
 
 Une autre personne le porte.
 
-- [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād, fils de Shəmaʿyāh]]
+- [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād, fils de ShəmaʿYāh]]
 
 ## D'où nous le savons
 

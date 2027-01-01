@@ -1,4 +1,4 @@
-# ʿUzzī de la famille de Yədaʿyāh
+# ʿUzzī de la famille de YədaʿYāh
 
 ## Prononciation
 
@@ -14,9 +14,9 @@
 
 ## Une maison de près de mille hommes
 
-La famille de [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]] compte beaucoup de **kohănīm**, les hommes qui servent au sanctuaire. Ils étaient 973 à rentrer de [[Bavel|Bāvèl]] (*Esdras* 2:36). Une génération plus tard, au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]], ʿUzzī est à leur tête (*Néhémie* 12:19).
+La famille de [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]] compte beaucoup de **kohănīm**, les hommes qui servent au sanctuaire. Ils étaient 973 à rentrer de [[Bavel|Bāvèl]] (*Esdras* 2:36). Une génération plus tard, au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]], ʿUzzī est à leur tête (*Néhémie* 12:19).
 
-Deux familles de cette liste portent le nom de Yədaʿyāh. Celle d'ʿUzzī est la première. La [[Yedaʿyah-dernier-des-vingt-deux-chefs|seconde]] a pour chef [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]], deux versets plus loin (*Néhémie* 12:21).
+Deux familles de cette liste portent le nom de YədaʿYāh. Celle d'ʿUzzī est la première. La [[Yedaʿyah-dernier-des-vingt-deux-chefs|seconde]] a pour chef [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl]], deux versets plus loin (*Néhémie* 12:21).
 
 ## Le même nom
 

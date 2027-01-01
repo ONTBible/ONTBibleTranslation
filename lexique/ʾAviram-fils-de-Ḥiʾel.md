@@ -1,4 +1,4 @@
-# ʾĂvīřām, fils de Ḥīʾél
+# ʾĂvīřām, fils de ḤīʾÉl
 
 ## Prononciation
 
@@ -15,13 +15,13 @@
 
 ## Le premier-né de Yəřīḥoh
 
-[[Ḥiʾel|Ḥīʾél]] rebâtit la ville de [[Yeriḥo|Yəřīḥoh]]. ʾĂvīřām est son fils aîné. « *Au prix d'ʾĂvīřām, son premier-né, il en posa les fondations* » (*1 Rois* 16:34).
+[[Ḥiʾel|ḤīʾÉl]] rebâtit la ville de [[Yeriḥo|Yəřīḥoh]]. ʾĂvīřām est son fils aîné. « *Au prix d'ʾĂvīřām, son premier-né, il en posa les fondations* » (*1 Rois* 16:34).
 
 Le garçon meurt donc au début des travaux. Est-ce un accident, une maladie ? L'a-t-on tué pour le chantier ? Le texte ne le dit pas. Il rappelle seulement une parole ancienne de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui l'avait annoncé.
 
 ## Voir aussi
 
-Sa maison : [[Ḥiʾel|Ḥīʾél]] son père.
+Sa maison : [[Ḥiʾel|ḤīʾÉl]] son père.
 
 Son frère : [[Seguv-fils-de-Ḥiʾel|Səgūv]].
 

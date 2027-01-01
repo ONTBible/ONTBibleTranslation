@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*ʿĀdīn* / עָדִין) ressemble à un mot hébreu qui veut dire « délicat, qui aime le confort ». [[Yeshaʿyahu|Yəshaʿyāhū]] l'emploie, au féminin, pour la ville de [[Bavel|Bāvèl]] (*Ésaïe* 47:8).
+(*ʿĀdīn* / עָדִין) ressemble à un mot hébreu qui veut dire « délicat, qui aime le confort ». [[Yeshaʿyahu|YəshaʿYāhū]] l'emploie, au féminin, pour la ville de [[Bavel|Bāvèl]] (*Ésaïe* 47:8).
 
 ## Deux cents hommes d'écart
 
@@ -17,13 +17,13 @@ Combien d'hommes de ʿĀdīn sont rentrés avec le premier convoi ? 454, dit *Es
 
 ## Le groupe de ʿÈvèd
 
-Tous n'étaient pas partis la première fois. Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quitte [[Bavel|Bāvèl]] à son tour, cinquante hommes de la famille de ʿĀdīn l'accompagnent. Leur chef est [[ʿEved-fils-de-Yonatan|ʿÈvèd]], fils de [[Yonatan-pere-de-ʿEved|Yōnāthān]] (*Esdras* 8:6). Plus tard, un [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] met son sceau sur l'engagement écrit du peuple, au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Néhémie* 10:17 (10:16)). C'est peut-être le chef de la même famille, qui signe du nom de l'ancêtre.
+Tous n'étaient pas partis la première fois. Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quitte [[Bavel|Bāvèl]] à son tour, cinquante hommes de la famille de ʿĀdīn l'accompagnent. Leur chef est [[ʿEved-fils-de-Yonatan|ʿÈvèd]], fils de [[Yonatan-pere-de-ʿEved|Yōnāthān]] (*Esdras* 8:6). Plus tard, un [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] met son sceau sur l'engagement écrit du peuple, au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Néhémie* 10:17 (10:16)). C'est peut-être le chef de la même famille, qui signe du nom de l'ancêtre.
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn, chef du peuple sous Nəḥèmyāh]]
+- [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn, chef du peuple sous NəḥèmYāh]]
 
 ## D'où nous le savons
 

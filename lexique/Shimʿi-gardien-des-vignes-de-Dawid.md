@@ -32,9 +32,9 @@ Les vignes du **mèlèkh** [[Dawid|Dāwid]] sont confiées à Shimʿī, un homme
 - [[Shimʿi-fils-de-Gog|Shimʿī, fils de Gōg]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, fils de Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, fils de Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, fils de Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, fils de PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, fils de Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, frère de Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, frère de KōnanYāhū]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, grand-père de Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, père de Yāqīm]]
 

@@ -19,7 +19,7 @@
 
 La ville est tout au septentrion, près de [[Dan|Dān]]. Un révolté, [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]], s'y est enfermé. [[Yoʾav|Yōʾāv]] l'assiège. Ses hommes montent une rampe de terre contre la ville et frappent le mur pour le faire tomber (*2 Samuel* 20:15).
 
-Alors une [[La-femme-sage-de-ʾAvel|femme sage]] appelle depuis la ville. Elle rappelle ce qu'on disait autrefois : « *Qu'on interroge donc à ʾĀvél* », et l'affaire était réglée (20:18). C'était un lieu où l'on venait demander conseil. Et elle dit à [[Yoʾav|Yōʾāv]] : « *Tu cherches à faire mourir une ville, une mère en [[Yisraʾel|Yisřāʾél]]* » (20:19).
+Alors une [[La-femme-sage-de-ʾAvel|femme sage]] appelle depuis la ville. Elle rappelle ce qu'on disait autrefois : « *Qu'on interroge donc à ʾĀvél* », et l'affaire était réglée (20:18). C'était un lieu où l'on venait demander conseil. Et elle dit à [[Yoʾav|Yōʾāv]] : « *Tu cherches à faire mourir une ville, une mère en [[Yisraʾel|YisřāʾÉl]]* » (20:19).
 
 [[Yoʾav|Yōʾāv]] ne veut qu'un homme. On lui jette la tête de [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]] par-dessus le mur. Il sonne du *shōfāř*, la corne de bélier, et chacun rentre chez soi (20:22). ==La ville est sauvée par une conversation.==
 

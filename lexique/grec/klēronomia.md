@@ -16,7 +16,7 @@
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot répond à (*naḥălāh* / נַחֲלָה | *klēronomia* / κληρονομία), « l'héritage », 119 fois sur 141 emplois comparés. La *naḥălāh* est la part de terre que chaque tribu reçoit, grande ou petite selon le nombre de ses gens (*Nombres* 26:54).
 
-L'hébreu retourne aussi l'image. [[Shelomoh|Shəlomoh]] prie **YHWH** pour [[Yisraʾel|Yisřāʾél]] : « *Ils sont ton peuple et ta* naḥălāh » (*1 Rois* 8:51). ==Le peuple qui reçoit une part est lui-même une part.==
+L'hébreu retourne aussi l'image. [[Shelomoh|Shəlomoh]] prie **YHWH** pour [[Yisraʾel|YisřāʾÉl]] : « *Ils sont ton peuple et ta* naḥălāh » (*1 Rois* 8:51). ==Le peuple qui reçoit une part est lui-même une part.==
 
 ### Promise, pas encore tenue
 

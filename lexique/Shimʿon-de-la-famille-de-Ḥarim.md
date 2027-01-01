@@ -15,7 +15,7 @@
 
 ## Le nom d'un ancêtre
 
-Le premier Shimʿōn est le deuxième fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], et une tribu de [[Yisraʾel|Yisřāʾél]] porte son nom. Celui-ci vit bien plus tard, dans la famille de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]. Il a épousé une étrangère après le retour de [[Bavel|Bāvèl]]. Il vient après [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh]], cinquième des huit hommes de sa famille (*Esdras* 10:31). Dans les livres hébreux de la Bible, seuls lui et l'ancêtre s'appellent ainsi.
+Le premier Shimʿōn est le deuxième fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], et une tribu de [[Yisraʾel|YisřāʾÉl]] porte son nom. Celui-ci vit bien plus tard, dans la famille de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]. Il a épousé une étrangère après le retour de [[Bavel|Bāvèl]]. Il vient après [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|ShəmaʿYāh]], cinquième des huit hommes de sa famille (*Esdras* 10:31). Dans les livres hébreux de la Bible, seuls lui et l'ancêtre s'appellent ainsi.
 
 ## Le même nom
 

@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Shāʾūl* / שָׁאוּל). Le nom veut dire « demandé ». C'est aussi le nom du premier **mèlèkh** de [[Yisraʾel|Yisřāʾél]].
+(*Shāʾūl* / שָׁאוּל). Le nom veut dire « demandé ». C'est aussi le nom du premier **mèlèkh** de [[Yisraʾel|YisřāʾÉl]].
 
 ## Le fils de la femme de Kənaʿan
 
@@ -26,7 +26,7 @@ Trois générations plus bas vient un certain [[Shimʿi-fils-de-Zakkur|Shimʿī]
 
 Ses parents : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] son père et [[ha-Kenaʿanit-mere-de-Shaʾul|ha-Kənaʿănīth]] sa mère.
 
-Ses frères : [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]] et [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]].
+Ses frères : [[Yemuʾel|YəmūʾÉl]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]] et [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]].
 
 Son fils : [[Shallum-fils-de-Shaʾul|Shallum]].
 
@@ -36,7 +36,7 @@ Quatre autres personnes le portent.
 
 - [[Shaʾul-de-Tarsos|Shāʾūl de Tarsos]]
 - [[Shaʾul-fils-de-Qish|Shāʾūl, fils de Qīsh]]
-- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl, fils de ʿUzziyyāh]]
+- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl, fils de ʿUzziYYāh]]
 - [[Shaʾul-melekh-d-ʾEdom|Shāʾūl, mèlèkh d'ʾĔdōm]]
 
 ## D'où nous le savons

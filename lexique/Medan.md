@@ -21,7 +21,7 @@ Le récit de [[Yosef-fils-de-Yaʿaqov|Yōséf]] les rapproche encore. Ceux qui p
 
 Ses parents : [[ʾAvraham|ʾAvřāhām]] son père et [[Qeturah|Qətūřāh]] sa mère.
 
-Ses frères : [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] et [[Shuaḥ|Shūaḥ]].
+Ses frères : [[Yishmaʿeʾl|YishmāʿÉʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] et [[Shuaḥ|Shūaḥ]].
 
 ## D'où nous le savons
 

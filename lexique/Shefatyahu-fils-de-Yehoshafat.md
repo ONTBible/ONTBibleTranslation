@@ -1,4 +1,4 @@
-# Shəfatyāhū, fils de Yəhōshāfāt
+# ShəfatYāhū, fils de Yəhōshāfāt
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Shəfatyāhū* / שְׁפַטְיָהוּ) veut dire « **YHWH** a jugé », au sens où il rend justice à quelqu'un.
+(*ShəfatYāhū* / שְׁפַטְיָהוּ) veut dire « **YHWH** a jugé », au sens où il rend justice à quelqu'un.
 
 ## Le dernier nommé
 
-Shəfatyāhū termine la liste des six frères de [[Yoram-fils-de-Yehoshafat|Yəhōřām]] (*2 Chroniques* 21:2). Leur père, [[Yehoshafat|Yəhōshāfāt]], avait prévu une part pour chacun : le royaume à l'aîné, des richesses et des villes fortifiées aux plus jeunes.
+ShəfatYāhū termine la liste des six frères de [[Yoram-fils-de-Yehoshafat|Yəhōřām]] (*2 Chroniques* 21:2). Leur père, [[Yehoshafat|Yəhōshāfāt]], avait prévu une part pour chacun : le royaume à l'aîné, des richesses et des villes fortifiées aux plus jeunes.
 
 Ce partage ne les protège pas. [[Yoram-fils-de-Yehoshafat|Yəhōřām]] les fait tous tuer, une fois son pouvoir assuré (*2 Chroniques* 21:4). Il ne règne que huit ans, et il meurt d'une maladie du ventre (*2 Chroniques* 21:18-20).
 
@@ -23,14 +23,14 @@ Ce partage ne les protège pas. [[Yoram-fils-de-Yehoshafat|Yəhōřām]] les fai
 
 Sa maison : [[Yehoshafat|Yəhōshāfāt]] son père.
 
-Ses frères : [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh]], [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]], [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]] et [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]].
+Ses frères : [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh]], [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl]], [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh]] et [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū, archer de Binyāmin]]
-- [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū, fils de Maʿăkhāh]]
+- [[Shefatyahu-archer-de-Binyamin|ShəfatYāhū, archer de Binyāmin]]
+- [[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū, fils de Maʿăkhāh]]
 
 ## D'où nous le savons
 

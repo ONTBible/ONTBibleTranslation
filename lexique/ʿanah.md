@@ -17,7 +17,7 @@ Et ce dos a été plié par quelqu'un. ==Cinquante-huit emplois sur quatre-vingt
 
 ## Un mot de roi
 
-Un voisin de [[Yisraʾel|Yisřāʾél]] l'a fait graver dans la pierre. Vers 840 avant notre ère, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], roi de [[Moʾav|Mōʾāv]], dresse une stèle de basalte. Il y raconte que [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], roi de [[Yisraʾel|Yisřāʾél]], avait « *courbé [[Moʾav|Mōʾāv]] pendant de longs jours* ». ==C'est notre verbe==, dans une langue sœur de l'hébreu. Cette fois, c'est [[Yisraʾel|Yisřāʾél]] qui courbe.
+Un voisin de [[Yisraʾel|YisřāʾÉl]] l'a fait graver dans la pierre. Vers 840 avant notre ère, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], roi de [[Moʾav|Mōʾāv]], dresse une stèle de basalte. Il y raconte que [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], roi de [[Yisraʾel|YisřāʾÉl]], avait « *courbé [[Moʾav|Mōʾāv]] pendant de longs jours* ». ==C'est notre verbe==, dans une langue sœur de l'hébreu. Cette fois, c'est [[Yisraʾel|YisřāʾÉl]] qui courbe.
 
 ## La maison du dormeur
 

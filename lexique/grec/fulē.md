@@ -10,7 +10,7 @@
 
 ### Des gens d'une même souche
 
-[[Ḥannah-fille-de-Penuʾel|Ḥannāh]] est très âgée. *Luc* la présente par son père et par sa tribu : fille de [[Penuʾel|Pənūʾél]], « *de la* fulēs d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] » (*Luc* 2:36). La (*fulē* / φυλή) est la tribu, un groupe tenu par le sang ou par le lieu. Le mot se rattache à *fuō*, « pousser ». Chez les Grecs, une cité entière se divisait en *fulai*, qui avaient chacune leurs représentants et leurs soldats.
+[[Ḥannah-fille-de-Penuʾel|Ḥannāh]] est très âgée. *Luc* la présente par son père et par sa tribu : fille de [[Penuʾel|PənūʾÉl]], « *de la* fulēs d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] » (*Luc* 2:36). La (*fulē* / φυλή) est la tribu, un groupe tenu par le sang ou par le lieu. Le mot se rattache à *fuō*, « pousser ». Chez les Grecs, une cité entière se divisait en *fulai*, qui avaient chacune leurs représentants et leurs soldats.
 
 ### Un bâton en hébreu
 
@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, a mis *fulē* surtou
 
 ### Toutes les tribus de la terre
 
-L'*Apocalypse* a 21 des 31 emplois. Au chapitre 7, elle nomme une à une douze tribus d'[[Yisraʾel|Yisřāʾél]]. Puis le mot s'élargit. Un chant dit à l'agneau qu'il a racheté des gens « *de toute* fulēs *et langue et peuple et* **gōy** » (*Apocalypse* 5:9).
+L'*Apocalypse* a 21 des 31 emplois. Au chapitre 7, elle nomme une à une douze tribus d'[[Yisraʾel|YisřāʾÉl]]. Puis le mot s'élargit. Un chant dit à l'agneau qu'il a racheté des gens « *de toute* fulēs *et langue et peuple et* **gōy** » (*Apocalypse* 5:9).
 
 ## D'où nous le savons
 

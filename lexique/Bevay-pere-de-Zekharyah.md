@@ -1,4 +1,4 @@
-# Bévay, père de Zəkhařyāh
+# Bévay, père de ZəkhařYāh
 
 ## Prononciation
 
@@ -12,20 +12,20 @@
 
 ## Le même nom que sa famille
 
-« *Des fils de Bévay : Zəkhařyāh, fils de Bévay* » (*Esdras* 8:11). Le nom revient deux fois dans la phrase. La première fois, c'est [[Bevay-ancêtre-d-une-famille-du-premier-retour|l'ancêtre]] de toute la famille. La seconde, c'est le père du chef, [[Zekharyah-fils-de-Bevay|Zəkhařyāh]].
+« *Des fils de Bévay : ZəkhařYāh, fils de Bévay* » (*Esdras* 8:11). Le nom revient deux fois dans la phrase. La première fois, c'est [[Bevay-ancêtre-d-une-famille-du-premier-retour|l'ancêtre]] de toute la famille. La seconde, c'est le père du chef, [[Zekharyah-fils-de-Bevay|ZəkhařYāh]].
 
 Le père portait peut-être le nom de l'ancêtre. Ou bien « fils de Bévay » veut dire deux fois la même chose : descendant de Bévay. Le texte ne tranche pas.
 
 ## Voir aussi
 
-Son fils : [[Zekharyah-fils-de-Bevay|Zəkhařyāh]].
+Son fils : [[Zekharyah-fils-de-Bevay|ZəkhařYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
 - [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay, ancêtre d'une famille du premier retour]]
-- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay, chef du peuple sous Nəḥèmyāh]]
+- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay, chef du peuple sous NəḥèmYāh]]
 
 ## D'où nous le savons
 

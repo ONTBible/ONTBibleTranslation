@@ -9,7 +9,7 @@
 
 ## Ce que le pluriel dit
 
-Des **kohănīm** et des **nəvīʾīm** veulent la mort de Yiřməyāhū : il a parlé contre la ville. Les *sāřīm* (*sāřīm* / שָׂרִים) de Yəhūdāh l'apprennent. Ils montent de la maison du **mèlèkh** et s'assoient à l'entrée d'une porte de la maison de **YHWH** (*Jérémie* 26:10).
+Des **kohănīm** et des **nəvīʾīm** veulent la mort de YiřməYāhū : il a parlé contre la ville. Les *sāřīm* (*sāřīm* / שָׂרִים) de Yəhūdāh l'apprennent. Ils montent de la maison du **mèlèkh** et s'assoient à l'entrée d'une porte de la maison de **YHWH** (*Jérémie* 26:10).
 
 Ils écoutent l'accusé. Puis ils répondent, avec tout le peuple : « *Il n'y a pas, pour cet* **ʾīsh**, *de* **mishpāt** *de mort* » (*Jérémie* 26:16).
 

@@ -16,7 +16,7 @@ Une vie d'homme, de la naissance à la mort : voilà un (*aiōn* / αἰών) po
 
 La Septante, la traduction grecque de la Bible hébraïque, a fixé l'emploi. Sur 321 emplois comparés, 307 fois l'hébreu a (**ʿōlām** / עוֹלָם | *aiōn* / αἰών). Derrière le grec de ces livres, c'est ce mot qu'on entend.
 
-L'**ʿōlām** se tourne des deux côtés. Vers l'arrière, c'est l'ancien temps : [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] parle des **nəvīʾīm** « *depuis* l'aiōn » (*Luc* 1:70). Vers l'avant, c'est un temps dont on ne voit pas le bout. Sa longueur dépend de ce dont on parle. L'esclave qui refuse de partir servira son maître *lə-ʿōlām* (*Exode* 21:6) : le temps d'une vie.
+L'**ʿōlām** se tourne des deux côtés. Vers l'arrière, c'est l'ancien temps : [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] parle des **nəvīʾīm** « *depuis* l'aiōn » (*Luc* 1:70). Vers l'avant, c'est un temps dont on ne voit pas le bout. Sa longueur dépend de ce dont on parle. L'esclave qui refuse de partir servira son maître *lə-ʿōlām* (*Exode* 21:6) : le temps d'une vie.
 
 « *Vers* l'aiōn », *eis ton aiōna*, est la façon grecque de dire *lə-ʿōlām*. Celui qui boira de cette eau « *n'aura plus soif, vers* l'aiōn » (*Jean* 4:14). C'est notre « jamais ». Pour aller plus loin, on met le mot au pluriel : « *il régnera sur la maison de* [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] *vers les* aiōnes » (*Luc* 1:33).
 

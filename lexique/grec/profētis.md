@@ -11,7 +11,7 @@
 
 À Delphes, la Pythie rend les oracles : c'est une femme, et les Grecs l'appellent (*profētis* / προφῆτις). Le mot est le féminin de *profētēs*. Il peut aussi nommer la femme d'un *profētēs*.
 
-La Septante, la traduction grecque de la Bible hébraïque, le met cinq fois pour (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις), le féminin de **nāvīʾ**. [[Miryam-sœur-de-Mosheh|Miřyām]] porte ce titre quand elle prend le tambourin après la traversée de la mer (*Exode* 15:20). [[Devorah|Dəvōřāh]] aussi, elle qui juge [[Yisraʾel|Yisřāʾél]] (*Juges* 4:4).
+La Septante, la traduction grecque de la Bible hébraïque, le met cinq fois pour (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις), le féminin de **nāvīʾ**. [[Miryam-sœur-de-Mosheh|Miřyām]] porte ce titre quand elle prend le tambourin après la traversée de la mer (*Exode* 15:20). [[Devorah|Dəvōřāh]] aussi, elle qui juge [[Yisraʾel|YisřāʾÉl]] (*Juges* 4:4).
 
 « *Et il y avait* [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], profētis » (*Luc* 2:36). Elle est veuve, très âgée, et ne quitte pas le Temple. Elle parle de l'enfant à tous ceux qui attendent la délivrance de [[Yerushalayim|Yəřūshālayim]] (2:38).
 

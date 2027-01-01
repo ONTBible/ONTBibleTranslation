@@ -1,4 +1,4 @@
-# Bétsāy, chef du peuple sous Nəḥèmyāh
+# Bétsāy, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -14,7 +14,7 @@
 
 Bétsāy est le dix-septième des chefs du peuple, après [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Néhémie* 10:19 (10:18)). Une famille [[Betsay-ancêtre-d-une-famille-du-premier-retour|Bétsāy]], de 323 hommes, était rentrée de [[Bavel|Bāvèl]] au premier retour (*Esdras* 2:17). Il en est peut-être le chef.
 
-Il promet avec les autres de ne rien acheter le jour du *shabbāth*, même si des marchands d'autres peuples viennent vendre du grain (*Néhémie* 10:32 (10:31)). Plus tard, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] trouvera pourtant des vendeurs de poisson dans la ville, ce jour-là (*Néhémie* 13:16).
+Il promet avec les autres de ne rien acheter le jour du *shabbāth*, même si des marchands d'autres peuples viennent vendre du grain (*Néhémie* 10:32 (10:31)). Plus tard, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] trouvera pourtant des vendeurs de poisson dans la ville, ce jour-là (*Néhémie* 13:16).
 
 ## Le même nom
 

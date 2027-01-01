@@ -13,9 +13,9 @@
 
 ## Là où l'on se rassemble
 
-Quand tout [[Yisraʾel|Yisřāʾél]] doit décider ensemble, il monte à Mitspāh. Une femme a été tuée à [[Givʿah-de-Binyamin|Givʿāh]] : toutes les tribus y viennent pour juger ce crime, et y font un serment (*Juges* 20:1-5 ; 21:1).
+Quand tout [[Yisraʾel|YisřāʾÉl]] doit décider ensemble, il monte à Mitspāh. Une femme a été tuée à [[Givʿah-de-Binyamin|Givʿāh]] : toutes les tribus y viennent pour juger ce crime, et y font un serment (*Juges* 20:1-5 ; 21:1).
 
-[[Shemuʾel|Shəmūʾél]] y réunit le peuple. On puise de l'eau, on la verse devant **YHWH**, on ne mange pas de la journée. Les [[Pelishtim|Pəlishtīm]] l'apprennent et montent à l'attaque. **YHWH** tonne d'une grande voix, et ils s'enfuient (*1 Samuel* 7:5-11).
+[[Shemuʾel|ShəmūʾÉl]] y réunit le peuple. On puise de l'eau, on la verse devant **YHWH**, on ne mange pas de la journée. Les [[Pelishtim|Pəlishtīm]] l'apprennent et montent à l'attaque. **YHWH** tonne d'une grande voix, et ils s'enfuient (*1 Samuel* 7:5-11).
 
 C'est là aussi qu'on tire au sort le premier **mèlèkh**. Le sort tombe sur [[Shaʾul-fils-de-Qish|Shāʾūl]], et on ne le trouve pas : il est caché au milieu des bagages. On court le chercher. Il dépasse tout le monde de la tête. « *Vive le **mèlèkh** !* », crie le peuple (*1 Samuel* 10:17-24).
 
@@ -25,11 +25,11 @@ C'est là aussi qu'on tire au sort le premier **mèlèkh**. Le sort tombe sur [[
 
 ## Le repas du septième mois
 
-[[Yerushalayim|Yəřūshālayim]] est détruite. [[Bavel|Bāvèl]] nomme un gouverneur pour ceux qui restent, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Il s'installe à Mitspāh, et [[Yirmeyahu|Yiřməyāhū]] vient vivre près de lui. Il dit aux gens de rentrer leur vin, leurs fruits et leur huile, et de rester (*Jérémie* 40:6-10).
+[[Yerushalayim|Yəřūshālayim]] est détruite. [[Bavel|Bāvèl]] nomme un gouverneur pour ceux qui restent, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]. Il s'installe à Mitspāh, et [[Yirmeyahu|YiřməYāhū]] vient vivre près de lui. Il dit aux gens de rentrer leur vin, leurs fruits et leur huile, et de rester (*Jérémie* 40:6-10).
 
-Au septième mois, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], un homme de la famille royale, arrive avec dix hommes. On mange ensemble. ==Ils se lèvent de table et tuent celui qui les a reçus.== Ils jettent d'autres morts dans la citerne que [[ʾAsaʾ|ʾĀsāʾ]] avait creusée (*Jérémie* 41:1-9).
+Au septième mois, [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]], un homme de la famille royale, arrive avec dix hommes. On mange ensemble. ==Ils se lèvent de table et tuent celui qui les a reçus.== Ils jettent d'autres morts dans la citerne que [[ʾAsaʾ|ʾĀsāʾ]] avait creusée (*Jérémie* 41:1-9).
 
-La ville vit encore au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Ses gens viennent réparer la muraille (*Néhémie* 3:7, 15, 19).
+La ville vit encore au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Ses gens viennent réparer la muraille (*Néhémie* 3:7, 15, 19).
 
 ## Où c'est
 
@@ -44,7 +44,7 @@ On propose surtout Tell en-Nasbeh, à douze kilomètres de [[Yerushalayim|Yəř�
 
 ## Voir aussi
 
-Ses chefs au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] : [[Shallun|Shallūn]] et [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]]. Celui qui poursuit le meurtrier : [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]].
+Ses chefs au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] : [[Shallun|Shallūn]] et [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]]. Celui qui poursuit le meurtrier : [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]].
 
 ## D'où nous le savons
 

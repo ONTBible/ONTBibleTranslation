@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, le Pəlonī
+# ʾĂḥiYYāh, le Pəlonī
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה) veut dire « frère de Yāh ». *Yāh* est une forme courte de **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה) veut dire « frère de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le Pəlonī
 
-ʾĂḥiyyāh se bat pour [[Dawid|Dāwid]]. Il figure dans la liste des hommes forts qui l'ont aidé à devenir roi. Un seul mot l'accompagne : « [[Peloni|le Pəlonī]] » (*1 Chroniques* 11:36). C'est le nom d'un lieu ou d'une famille, et on ne sait plus lequel.
+ʾĂḥiYYāh se bat pour [[Dawid|Dāwid]]. Il figure dans la liste des hommes forts qui l'ont aidé à devenir roi. Un seul mot l'accompagne : « [[Peloni|le Pəlonī]] » (*1 Chroniques* 11:36). C'est le nom d'un lieu ou d'une famille, et on ne sait plus lequel.
 
 Un autre homme de la liste, [[Ḥelets-le-Peloni|Ḥèlèts]], porte le même surnom (*1 Chroniques* 11:27). Les deux venaient peut-être du même endroit. En hébreu, un mot tout proche veut dire « untel », celui dont on ne dit pas le nom.
 
@@ -23,14 +23,14 @@ Un autre homme de la liste, [[Ḥelets-le-Peloni|Ḥèlèts]], porte le même su
 
 Huit autres personnes le portent.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh de Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, chef du peuple sous Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, fils d'ʾÉhūd]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, fils d'ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, fils de Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, gardien des trésors]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, père de Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, scribe de Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh de Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, chef du peuple sous NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, fils d'ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, fils d'ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, fils de YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, gardien des trésors]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, père de Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, scribe de Shəlomoh]]
 
 ## D'où nous le savons
 

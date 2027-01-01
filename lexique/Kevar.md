@@ -16,13 +16,13 @@
 
 C'est ==là que les **shāmayim** s'ouvrent==.
 
-« *J'étais au milieu des exilés, au bord du fleuve Kəvāř ; les* **shāmayim** *s'ouvrirent, et je vis des visions de* **ʾĔlohīm** » (*Ézéchiel* 1:1). Le **dāvāř** de **YHWH** vient à [[Yeḥezqeʾl|Yəḥèzqéʾl]], fils de [[Buzi-pere-de-Yeḥezqeʾl|Būzī]], le **kohén** — la phrase peut donner le titre au père comme au fils —, et ==la main de **YHWH** fut sur lui, là== (*Ézéchiel* 1:3).
+« *J'étais au milieu des exilés, au bord du fleuve Kəvāř ; les* **shāmayim** *s'ouvrirent, et je vis des visions de* **ʾĔlohīm** » (*Ézéchiel* 1:1). Le **dāvāř** de **YHWH** vient à [[Yeḥezqeʾl|YəḥèzqÉʾl]], fils de [[Buzi-pere-de-Yeḥezqeʾl|Būzī]], le **kohén** — la phrase peut donner le titre au père comme au fils —, et ==la main de **YHWH** fut sur lui, là== (*Ézéchiel* 1:3).
 
 Il faut mesurer où l'on est. Un homme d'une famille de **kohănīm**, sans maison où servir, loin de [[Yerushalayim|Yəřūshālayim]], dans un pays plat, au bord d'un canal, parmi des déportés. ==Et c'est là, hors de la terre, que la **kāvōd** se montre== — les vivants aux quatre faces, les roues, le trône au-dessus de la voûte.
 
 ### Le lieu qui devient une mesure
 
-Après cette vision, Kəvāř ne quitte plus le livre. Il devient ==le point de comparaison== de tout ce que [[Yeḥezqeʾl|Yəḥèzqéʾl]] verra ensuite. Dans la plaine, il voit la **kāvōd** « *comme la* **kāvōd** *que j'avais vu au fleuve Kəvāř* » (*Ézéchiel* 3:23). Transporté en vision dans la maison de [[Yerushalayim|Yəřūshālayim]], il y reconnaît les **kəřuvīm** : « *c'est le vivant que j'avais vu au fleuve Kəvāř* » (*Ézéchiel* 10:15, 20, 22). Et quand la **kāvōd** revient à la maison rebâtie, ==la vision est encore « *comme celle que j'avais vue au fleuve Kəvāř* »== (*Ézéchiel* 43:3).
+Après cette vision, Kəvāř ne quitte plus le livre. Il devient ==le point de comparaison== de tout ce que [[Yeḥezqeʾl|YəḥèzqÉʾl]] verra ensuite. Dans la plaine, il voit la **kāvōd** « *comme la* **kāvōd** *que j'avais vu au fleuve Kəvāř* » (*Ézéchiel* 3:23). Transporté en vision dans la maison de [[Yerushalayim|Yəřūshālayim]], il y reconnaît les **kəřuvīm** : « *c'est le vivant que j'avais vu au fleuve Kəvāř* » (*Ézéchiel* 10:15, 20, 22). Et quand la **kāvōd** revient à la maison rebâtie, ==la vision est encore « *comme celle que j'avais vue au fleuve Kəvāř* »== (*Ézéchiel* 43:3).
 
 Le lieu de l'exil est devenu l'étalon : ==on mesure la maison à ce qu'on a vu au bord d'un canal==.
 
@@ -30,11 +30,11 @@ Le lieu de l'exil est devenu l'étalon : ==on mesure la maison à ce qu'on a vu 
 
 Les exilés vivent sur le Kəvāř, à un endroit que le texte appelle [[Tel-ʾAviv|Tél ʾĀvīv]] (*Ézéchiel* 3:15). Un *tél* est une colline faite des ruines d'une ville ancienne ; *ʾāvīv*, en hébreu, est l'épi encore tendre de l'orge. On rapproche souvent le nom d'une expression akkadienne, *til abūbi*, ==« la colline du déluge »== : un tas de ruines, comme le déluge en aurait laissé. Les rois d'[[ʾAssur|ʾAshshūř]] l'emploient pour les villes qu'ils ont rasées. Le rapprochement est possible, non prouvé.
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] y reste ==sept jours, assis parmi eux, frappé de stupeur==.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] y reste ==sept jours, assis parmi eux, frappé de stupeur==.
 
 ## Voir aussi
 
-Celui qui y voit : [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Le pays : [[Bāvèl]], les [[Kasdīm]]. Ce qui s'y montre : **kāvōd**, **kəřūv**, **mèřkāvāh**.
+Celui qui y voit : [[Yeḥezqeʾl|YəḥèzqÉʾl]]. Le pays : [[Bāvèl]], les [[Kasdīm]]. Ce qui s'y montre : **kāvōd**, **kəřūv**, **mèřkāvāh**.
 
 À ne pas confondre : dans *Ecclésiaste*, les mêmes lettres, כְּבָר, font un adverbe — ==« déjà »==. Un autre mot, sans rapport avec le fleuve.
 

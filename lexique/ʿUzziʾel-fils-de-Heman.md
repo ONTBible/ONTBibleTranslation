@@ -1,4 +1,4 @@
-# ʿUzzīʾél, fils de Hémān
+# ʿUzzīʾÉl, fils de Hémān
 
 ## Prononciation
 
@@ -11,27 +11,27 @@
 
 ## Le **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל) veut dire « ma force est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל) veut dire « ma force est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
 
-## ʿUzzīʾél ou ʿĂzařʾél ?
+## ʿUzzīʾÉl ou ʿĂzařʾÉl ?
 
-ʿUzzīʾél est le troisième fils de [[Heman-le-chanteur|Hémān]] (*1 Chroniques* 25:4). Mais au tirage au sort, son nom ne sort pas. À la place, le onzième tour tombe sur un ʿĂzařʾél dont on n'avait pas parlé (*1 Chroniques* 25:18). Tous les autres fils de [[Heman-le-chanteur|Hémān]] sont là. On pense donc que c'est le même homme. Les deux noms se ressemblent. L'un dit « ma force », l'autre dit « a aidé ». Le texte n'explique pas l'écart.
+ʿUzzīʾÉl est le troisième fils de [[Heman-le-chanteur|Hémān]] (*1 Chroniques* 25:4). Mais au tirage au sort, son nom ne sort pas. À la place, le onzième tour tombe sur un ʿĂzařʾÉl dont on n'avait pas parlé (*1 Chroniques* 25:18). Tous les autres fils de [[Heman-le-chanteur|Hémān]] sont là. On pense donc que c'est le même homme. Les deux noms se ressemblent. L'un dit « ma force », l'autre dit « a aidé ». Le texte n'explique pas l'écart.
 
 ## Voir aussi
 
 Sa maison : [[Heman-le-chanteur|Hémān]] son père.
 
-Ses frères : [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] et [[Hotir|Hōthīř]], et d'autres.
+Ses frères : [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] et [[Hotir|Hōthīř]], et d'autres.
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél, descendant de Yədūthūn]]
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél, fils de Bèlaʿ]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, fils de Qəhāth]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél, fils de Yishʿī]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél, fils de Ḥařhăyāh]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl, descendant de Yədūthūn]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl, fils de Bèlaʿ]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, fils de Qəhāth]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl, fils de Yishʿī]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl, fils de ḤařhăYāh]]
 
 ## D'où nous le savons
 

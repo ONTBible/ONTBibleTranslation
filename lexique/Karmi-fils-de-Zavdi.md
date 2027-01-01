@@ -18,7 +18,7 @@ On cherche le coupable par le sort : la tribu, puis le clan, puis la maison. La 
 
 ## Un nom changé d'une lettre
 
-*1 Chroniques* 2:7 appelle le fils [[ʿAkhan|ʿĀkhāř]], « *celui qui troubla [[Yisraʾel|Yisřāʾél]]* » : le nom ressemble au verbe *ʿākhař*, troubler. Le verset nomme Kařmī sans dire de qui il est né.
+*1 Chroniques* 2:7 appelle le fils [[ʿAkhan|ʿĀkhāř]], « *celui qui troubla [[Yisraʾel|YisřāʾÉl]]* » : le nom ressemble au verbe *ʿākhař*, troubler. Le verset nomme Kařmī sans dire de qui il est né.
 
 ## Voir aussi
 

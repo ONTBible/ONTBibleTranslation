@@ -1,4 +1,4 @@
-# ʾĂmařyāh, fils de Shəfatyāh
+# ʾĂmařYāh, fils de ShəfatYāh
 
 ## Prononciation
 
@@ -10,28 +10,28 @@
 
 ## Le **Shém**
 
-(*ʾĂmařyāh* / אֲמַרְיָה) veut dire « Yāh a promis ». *Yāh* est une forme courte de **YHWH**.
+(*ʾĂmařYāh* / אֲמַרְיָה) veut dire « Yāh a promis ». *Yāh* est une forme courte de **YHWH**.
 
 ## Au milieu de la lignée d'ʿĂthāyāh
 
-Les murs de [[Yerushalayim|Yəřūshālayim]] sont relevés, mais la ville est presque vide. On jette le sort pour y faire venir un habitant sur dix. Le livre nomme alors les chefs installés dans la ville, en remontant de père en père. Pour [[ʿAtayah|ʿĂthāyāh]], de la tribu de [[Yehudah|Yəhūdāh]], la liste compte cinq ancêtres. ʾĂmařyāh est celui du milieu, l'arrière-grand-père (*Néhémie* 11:4). Rien d'autre n'est écrit sur lui.
+Les murs de [[Yerushalayim|Yəřūshālayim]] sont relevés, mais la ville est presque vide. On jette le sort pour y faire venir un habitant sur dix. Le livre nomme alors les chefs installés dans la ville, en remontant de père en père. Pour [[ʿAtayah|ʿĂthāyāh]], de la tribu de [[Yehudah|Yəhūdāh]], la liste compte cinq ancêtres. ʾĂmařYāh est celui du milieu, l'arrière-grand-père (*Néhémie* 11:4). Rien d'autre n'est écrit sur lui.
 
 ## Voir aussi
 
-Sa maison : [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh]] son père.
+Sa maison : [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh]] son père.
 
-Son fils : [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh]].
+Son fils : [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh]].
 
 ## Le même nom
 
 Six autres personnes le portent.
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh de la seconde famille de Bānī]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh, fils de Məřāyōth]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh, fils de ʿĂzařyāh]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh, fils de Ḥizqiyyāh]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh, fils de Ḥèvřōn]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh, kohén chef de famille]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh de la seconde famille de Bānī]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh, fils de Məřāyōth]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh, fils de ʿĂzařYāh]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh, fils de ḤizqiYYāh]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh, fils de Ḥèvřōn]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh, kohén chef de famille]]
 
 ## D'où nous le savons
 

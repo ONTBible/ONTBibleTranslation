@@ -1,4 +1,4 @@
-# Gəmařyāhū
+# GəmařYāhū
 
 ## Prononciation
 
@@ -12,21 +12,21 @@
 
 ## Le **Shém**
 
-(*Gəmařyāhū* / גְּמַרְיָהוּ) veut dire « Yāhū a mené à terme ». *Yāhū* est une forme courte de **YHWH**.
+(*GəmařYāhū* / גְּמַרְיָהוּ) veut dire « Yāhū a mené à terme ». *Yāhū* est une forme courte de **YHWH**.
 
 ## On lit dans sa salle
 
-Gəmařyāhū est fils du scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]. Il a une salle dans la cour d'en haut, à l'entrée de la porte neuve de la maison de **YHWH**.
+GəmařYāhū est fils du scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]. Il a une salle dans la cour d'en haut, à l'entrée de la porte neuve de la maison de **YHWH**.
 
-Un jour de jeûne, la foule est venue de toutes les villes de [[Yehudah|Yəhūdāh]]. [[Barukh|Bāřūkh]] s'installe dans cette salle et lit à haute voix le rouleau des paroles de [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 36:10). Gəmařyāhū n'est pas là : il siège au palais avec les autres **sāřīm**, les hauts responsables.
+Un jour de jeûne, la foule est venue de toutes les villes de [[Yehudah|Yəhūdāh]]. [[Barukh|Bāřūkh]] s'installe dans cette salle et lit à haute voix le rouleau des paroles de [[Yirmeyahu|YiřməYāhū]] (*Jérémie* 36:10). GəmařYāhū n'est pas là : il siège au palais avec les autres **sāřīm**, les hauts responsables.
 
 ## Son fils court au palais
 
-[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], le fils de Gəmařyāhū, a tout entendu. Il descend au palais et répète à son père et aux autres ce qu'on vient de lire. Ils font venir [[Barukh|Bāřūkh]], écoutent à leur tour, et se regardent, effrayés.
+[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], le fils de GəmařYāhū, a tout entendu. Il descend au palais et répète à son père et aux autres ce qu'on vient de lire. Ils font venir [[Barukh|Bāřūkh]], écoutent à leur tour, et se regardent, effrayés.
 
 ## Ne le brûle pas
 
-Le rouleau arrive devant le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]], assis près d'un brasier. À mesure qu'on lit, les colonnes sont coupées et jetées au feu. Gəmařyāhū le supplie d'arrêter, avec deux autres (*Jérémie* 36:25). Le **mèlèkh** n'écoute pas, et tout le rouleau y passe.
+Le rouleau arrive devant le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]], assis près d'un brasier. À mesure qu'on lit, les colonnes sont coupées et jetées au feu. GəmařYāhū le supplie d'arrêter, avec deux autres (*Jérémie* 36:25). Le **mèlèkh** n'écoute pas, et tout le rouleau y passe.
 
 ## Voir aussi
 

@@ -26,7 +26,7 @@ L'ONT garde pourtant *Fandana*, parce que c'est ce que le plus ancien manuscrit 
 
 ## Une route que la *Genèse* connaît
 
-Des chameaux chargés qui descendent en [[Mitsřayim]] : la *Genèse* en montre aussi. Ce sont des [[Yishmaʿeʾl|Yishməʿéʾlīm]] qui viennent de [[Gilʿad|Gilʿād]], avec des gommes et des baumes, et c'est à eux que des frères vendront leur frère (*Genèse* 37:25-28).
+Des chameaux chargés qui descendent en [[Mitsřayim]] : la *Genèse* en montre aussi. Ce sont des [[Yishmaʿeʾl|YishməʿÉʾlīm]] qui viennent de [[Gilʿad|Gilʿād]], avec des gommes et des baumes, et c'est à eux que des frères vendront leur frère (*Genèse* 37:25-28).
 
 Le livre place donc son histoire ==sur une route ordinaire, au milieu des affaires==. Et ce qui fait tomber les dieux, ce n'est ni un combat ni un miracle. C'est un chameau qui crie.
 

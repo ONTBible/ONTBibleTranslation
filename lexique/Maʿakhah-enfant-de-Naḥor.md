@@ -22,7 +22,7 @@ Un peuple porte aussi ce nom, les [[Maʿakhah-royaume-arameen|Maʿăkhāthī]], 
 
 Ses parents : [[Naḥor-fils-de-Teraḥ|Nāḥōř]] son père et [[Reʾumah|Řəʾūmāh]] sa mère.
 
-Ses frères : [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]] et [[Taḥash-fils-de-Naḥor|Taḥash]].
+Ses frères : [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]] et [[Taḥash-fils-de-Naḥor|Taḥash]].
 
 ## Le même nom
 
@@ -32,7 +32,7 @@ Sept autres personnes le portent.
 - [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh, concubine de Kālév]]
 - [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh, femme du père de Givʿōn]]
 - [[Maʿakhah-fille-de-Talmay|Maʿăkhāh, fille de Talmay]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, mère d'ʾĂviyyāh]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, mère d'ʾĂviYYāh]]
 - [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh, parent de Ḥānān]]
 - [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh, ʾishshāh de Mākhīř]]
 

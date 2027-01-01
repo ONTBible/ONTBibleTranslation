@@ -15,7 +15,7 @@
 
 ## Six lyres
 
-Les musiciens qui accompagnent le coffre de **YHWH** forment deux groupes. Huit ont une harpe, six ont une lyre. ʾĔlīfəléhū est dans le second groupe, à côté de [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]] et de [[Miqneyahu|Miqnéyāhū]] (*1 Chroniques* 15:21). Les lyres doivent « *conduire* » le chant. Elles jouent « *sur la huitième* », une indication de musique dont le sens est perdu. Après l'arrivée du coffre, son nom ne figure plus dans l'équipe qui reste (*1 Chroniques* 16:5).
+Les musiciens qui accompagnent le coffre de **YHWH** forment deux groupes. Huit ont une harpe, six ont une lyre. ʾĔlīfəléhū est dans le second groupe, à côté de [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]] et de [[Miqneyahu|MiqnéYāhū]] (*1 Chroniques* 15:21). Les lyres doivent « *conduire* » le chant. Elles jouent « *sur la huitième* », une indication de musique dont le sens est perdu. Après l'arrivée du coffre, son nom ne figure plus dans l'équipe qui reste (*1 Chroniques* 16:5).
 
 ## D'où nous le savons
 

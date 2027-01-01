@@ -24,17 +24,17 @@ Les grands rois s'y installent, et ceux de [[Yehudah|Yəhūdāh]] y sont amenés
 
 ## La dernière chose qu'il a vue
 
-Une vingtaine d'années plus tard, [[Yerushalayim|Yəřūshālayim]] tombe. [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] s'enfuit la nuit. On le rattrape près de [[Yeriḥo|Yəřīḥō]] et on le monte à Řivlāh, devant [[Nevukhadnettsar|Nəvūkhadnètstsař]].
+Une vingtaine d'années plus tard, [[Yerushalayim|Yəřūshālayim]] tombe. [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] s'enfuit la nuit. On le rattrape près de [[Yeriḥo|Yəřīḥō]] et on le monte à Řivlāh, devant [[Nevukhadnettsar|Nəvūkhadnètstsař]].
 
 On égorge ses fils sous ses yeux. Puis on lui crève les yeux, et on l'emmène enchaîné à [[Bavel|Bāvèl]] (*2 Rois* 25:7).
 
-[[Nevuzarʾadan|Nəvūzařʾădān]] y conduit ensuite [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], le premier des **kohănīm**, et [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], le second, avec d'autres hommes de la ville. Le roi de [[Bavel|Bāvèl]] les fait mourir là. « *Et [[Yehudah|Yəhūdāh]] fut déporté loin de son sol* » (25:21).
+[[Nevuzarʾadan|Nəvūzařʾădān]] y conduit ensuite [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], le premier des **kohănīm**, et [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]], le second, avec d'autres hommes de la ville. Le roi de [[Bavel|Bāvèl]] les fait mourir là. « *Et [[Yehudah|Yəhūdāh]] fut déporté loin de son sol* » (25:21).
 
 *Nombres* 34:11 nomme une autre Řivlāh, sur la frontière du pays. Ce n'est sans doute pas le même lieu.
 
 ## Voir aussi
 
-Les rois amenés : [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Ceux qui les jugent : [[Nekho|Nəkhō]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Les **kohănīm** : [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]].
+Les rois amenés : [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. Ceux qui les jugent : [[Nekho|Nəkhō]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Les **kohănīm** : [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]].
 
 ## D'où nous le savons
 

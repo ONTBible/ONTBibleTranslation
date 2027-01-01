@@ -21,7 +21,7 @@ La source est juste en dehors de [[Yerushalayim|Yəřūshālayim]], au pied de l
 
 ## La fête interrompue
 
-Des années plus tard, [[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] veut régner. Il invite du monde près de la source, à la pierre de [[Zoḥelet|Zoḥèlèth]], et tue des moutons, des bœufs et des veaux gras (*1 Rois* 1:9).
+Des années plus tard, [[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniYYāhū]] veut régner. Il invite du monde près de la source, à la pierre de [[Zoḥelet|Zoḥèlèth]], et tue des moutons, des bœufs et des veaux gras (*1 Rois* 1:9).
 
 Ils finissent de manger quand ils entendent du bruit dans la ville (*1 Rois* 1:41). ==On vient de faire roi [[Shelomoh|Shəlomoh]], à une autre source, [[Giḥon-source-de-Yerushalayim|Giḥōn]].== Les invités se lèvent, tremblants, et chacun s'en va de son côté (*1 Rois* 1:49).
 
@@ -31,7 +31,7 @@ On la reconnaît souvent dans le puits de Bir Ayyub, au midi de la vieille ville
 
 ## Voir aussi
 
-Celle qui passe la nouvelle : [[La-servante-de-ʿEn-Rogel|la servante]]. Celui qui y fait la fête : [[ʾAdoniyyah|ʾĂdoniyyāhū]].
+Celle qui passe la nouvelle : [[La-servante-de-ʿEn-Rogel|la servante]]. Celui qui y fait la fête : [[ʾAdoniyyah|ʾĂdoniYYāhū]].
 
 ## D'où nous le savons
 

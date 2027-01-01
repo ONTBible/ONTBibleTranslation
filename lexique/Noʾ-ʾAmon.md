@@ -22,7 +22,7 @@ Et pourtant elle est tombée. Vers 663 avant notre ère, l'armée d'[[ʾAssur|ʾ
 
 [[Naḥum-le-naviʾ|Naḥūm]] raconte cela à [[Ninweh|Nīnəwéh]], la capitale d'[[ʾAssur|ʾAshshūř]]. Il lui demande : « *Vaux-tu mieux que Noʾ ʾĀmōn ?* » (*Nahoum* 3:8). Ce que tu lui as fait, on te le fera.
 
-[[Yirmeyahu|Yiřməyāhū]] et [[Yeḥezqeʾl|Yəḥèzqéʾl]] annoncent encore des coups contre elle. [[Yirmeyahu|Yiřməyāhū]] y joint son dieu : « *Je vais sévir contre [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] de Noʾ* » (*Jérémie* 46:25).
+[[Yirmeyahu|YiřməYāhū]] et [[Yeḥezqeʾl|YəḥèzqÉʾl]] annoncent encore des coups contre elle. [[Yirmeyahu|YiřməYāhū]] y joint son dieu : « *Je vais sévir contre [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] de Noʾ* » (*Jérémie* 46:25).
 
 ## Voir aussi
 

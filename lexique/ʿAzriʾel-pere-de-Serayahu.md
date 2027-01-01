@@ -1,4 +1,4 @@
-# ʿAzřīʾél, père de Səřāyāhū
+# ʿAzřīʾÉl, père de SəřāYāhū
 
 ## Prononciation
 
@@ -10,24 +10,24 @@
 
 ## Le **Shém**
 
-(*ʿAzřīʾél* / עַזְרִיאֵל) veut dire « mon aide est **ʾÉl** ».
+(*ʿAzřīʾÉl* / עַזְרִיאֵל) veut dire « mon aide est **ʾÉl** ».
 
 ## Un nom dans un ordre d'arrestation
 
-Le fils de ʿAzřīʾél, [[Serayahu|Səřāyāhū]], sert le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Avec deux autres, il doit saisir [[Barukh|Bāřūkh]] et [[Yirmeyahu|Yiřməyāhū]] après l'affaire du rouleau brûlé (*Jérémie* 36:26). Ils ne les trouveront pas.
+Le fils de ʿAzřīʾÉl, [[Serayahu|SəřāYāhū]], sert le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Avec deux autres, il doit saisir [[Barukh|Bāřūkh]] et [[Yirmeyahu|YiřməYāhū]] après l'affaire du rouleau brûlé (*Jérémie* 36:26). Ils ne les trouveront pas.
 
 Du père, le texte ne garde que le nom.
 
 ## Voir aussi
 
-Son fils : [[Serayahu|Səřāyāhū]].
+Son fils : [[Serayahu|SəřāYāhū]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél de la tribu de Mənashshèh]]
-- [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél de la tribu de Naftālī]]
+- [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾÉl de la tribu de Mənashshèh]]
+- [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾÉl de la tribu de Naftālī]]
 
 ## D'où nous le savons
 

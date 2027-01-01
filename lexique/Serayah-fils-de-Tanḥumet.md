@@ -1,4 +1,4 @@
-# Səřāyāh, fils de Tanḥumèth
+# SəřāYāh, fils de Tanḥumèth
 
 ## Prononciation
 
@@ -10,13 +10,13 @@
 
 ## Le **Shém**
 
-(*Səřāyāh* / שְׂרָיָה) veut dire « Yāh tient bon ». *Yāh* est une forme courte de **YHWH**.
+(*SəřāYāh* / שְׂרָיָה) veut dire « Yāh tient bon ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un chef de troupe à Mitspāh
 
-[[Yerushalayim|Yəřūshālayim]] est prise, mais des hommes armés sont encore dans la campagne. Ils apprennent que [[Bavel|Bāvèl]] a nommé un gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Leurs chefs viennent le voir à [[Mitspah|Mitspāh]], et Səřāyāh est l'un d'eux (*2 Rois* 25:23).
+[[Yerushalayim|Yəřūshālayim]] est prise, mais des hommes armés sont encore dans la campagne. Ils apprennent que [[Bavel|Bāvèl]] a nommé un gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]. Leurs chefs viennent le voir à [[Mitspah|Mitspāh]], et SəřāYāh est l'un d'eux (*2 Rois* 25:23).
 
-[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] leur jure qu'ils peuvent vivre en paix dans le pays. Il leur dit de rentrer le vin, les fruits d'été et l'huile (*Jérémie* 40:10). Le texte ne dit pas ce que Səřāyāh devient après le meurtre du gouverneur.
+[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] leur jure qu'ils peuvent vivre en paix dans le pays. Il leur dit de rentrer le vin, les fruits d'été et l'huile (*Jérémie* 40:10). Le texte ne dit pas ce que SəřāYāh devient après le meurtre du gouverneur.
 
 ## Voir aussi
 
@@ -26,12 +26,12 @@ Sa maison : [[Tanḥumet|Tanḥumèth]] son père.
 
 Six autres personnes le portent.
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh, fils d'ʿĂzařyāh]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh, fils de Néřiyyāh]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh, fils de Qənaz]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh, fils de ʿĂsīʾél]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh, le secrétaire de Dāwid]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh, revenu avec Zəřubbāvèl]]
+- [[Serayah-fils-d-ʿAzaryah|SəřāYāh, fils d'ʿĂzařYāh]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh, fils de NéřiYYāh]]
+- [[Serayah-fils-de-Qenaz|SəřāYāh, fils de Qənaz]]
+- [[Serayah-fils-de-ʿAsiʾel|SəřāYāh, fils de ʿĂsīʾÉl]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh, le secrétaire de Dāwid]]
+- [[Serayah-revenu-avec-Zerubbavel|SəřāYāh, revenu avec Zəřubbāvèl]]
 
 ## D'où nous le savons
 

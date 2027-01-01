@@ -17,7 +17,7 @@ Près de la croix, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] voit sa mère et, « pare
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*ʿāmad* / עָמַד | *paristēmi* / παρίστημι), se tenir debout : 27 emplois sur les 44 comparés. En hébreu, ==se tenir debout devant quelqu'un, ce peut être le servir==. Ainsi les serviteurs de [[Shelomoh|Shəlomoh]], qui se tiennent devant lui sans cesse et entendent sa **ḥokhmāh** (*1 Rois* 10:8).
 
-[[Gavriʾel|Gavřīʾél]] se présente de cette façon : « *Moi, je suis* [[Gavriʾel|Gavřīʾél]], *le* parestēkōs *devant* **ʾĔlohīm** » (*Luc* 1:19). Il dit sa place avant son message.
+[[Gavriʾel|GavřīʾÉl]] se présente de cette façon : « *Moi, je suis* [[Gavriʾel|GavřīʾÉl]], *le* parestēkōs *devant* **ʾĔlohīm** » (*Luc* 1:19). Il dit sa place avant son message.
 
 ### Mettre à la disposition
 

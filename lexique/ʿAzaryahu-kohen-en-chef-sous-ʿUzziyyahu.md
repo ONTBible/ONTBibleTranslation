@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, kohén en chef sous ʿUzziyyāhū
+# ʿĂzařYāhū, kohén en chef sous ʿUzziYYāhū
 
 ## Prononciation
 
@@ -11,26 +11,26 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
 
 ## Il arrête un mèlèkh
 
-[[ʿUzziyyahu|ʿUzziyyāhū]] est devenu puissant. Un jour, il entre au Temple pour brûler l'encens sur l'autel. Or seuls les **kohănīm**, les fils d'[[ʾAharon|ʾAhăřon]], ont cette charge.
+[[ʿUzziyyahu|ʿUzziYYāhū]] est devenu puissant. Un jour, il entre au Temple pour brûler l'encens sur l'autel. Or seuls les **kohănīm**, les fils d'[[ʾAharon|ʾAhăřon]], ont cette charge.
 
-ʿĂzařyāhū entre derrière lui, avec quatre-vingts **kohănīm** courageux (*2 Chroniques* 26:17). Ils se dressent devant lui : « *Sors du sanctuaire* » (*2 Chroniques* 26:18). Le **mèlèkh** se met en colère, l'encensoir à la main. ==À cet instant, une maladie de peau apparaît sur son front.== ʿĂzařyāhū et les autres la voient, et ils le font vite sortir. Lui-même se dépêche de partir (*2 Chroniques* 26:20). Il restera malade jusqu'à sa mort.
+ʿĂzařYāhū entre derrière lui, avec quatre-vingts **kohănīm** courageux (*2 Chroniques* 26:17). Ils se dressent devant lui : « *Sors du sanctuaire* » (*2 Chroniques* 26:18). Le **mèlèkh** se met en colère, l'encensoir à la main. ==À cet instant, une maladie de peau apparaît sur son front.== ʿĂzařYāhū et les autres la voient, et ils le font vite sortir. Lui-même se dépêche de partir (*2 Chroniques* 26:20). Il restera malade jusqu'à sa mort.
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, fils de Nāthān]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, fils de Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū, fils de Yəhōḥānān]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, fils de Yəřoḥām]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, fils de ʿŌdéd]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, fils de ʿŌvéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū, kohén en chef sous Ḥizqiyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, père de Yōʾél]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū, fils de Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, fils de YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū, fils de Yəhōḥānān]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū, fils de Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, fils de ʿŌdéd]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū, fils de ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū, kohén en chef sous ḤizqiYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, père de YōʾÉl]]
 
 ## D'où nous le savons
 

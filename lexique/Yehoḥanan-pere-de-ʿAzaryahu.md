@@ -1,4 +1,4 @@
-# Yəhōḥānān, père de ʿĂzařyāhū
+# Yəhōḥānān, père de ʿĂzařYāhū
 
 ## Prononciation
 
@@ -15,24 +15,24 @@
 
 ## Un père en ʾÈfřayim
 
-Son fils [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]] compte parmi les chefs de la tribu d'[[ʾEfrayim|ʾÈfřayim]]. Ce fils ose dire non à une armée victorieuse qui rentre avec ses prisonniers (*2 Chroniques* 28:12). Yəhōḥānān n'est là que pour dire de qui [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]] est le fils. Le royaume du septentrion a rompu depuis longtemps avec [[Yerushalayim|Yəřūshālayim]], et on y donne encore à ses enfants un nom où l'on entend celui de **YHWH**.
+Son fils [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū]] compte parmi les chefs de la tribu d'[[ʾEfrayim|ʾÈfřayim]]. Ce fils ose dire non à une armée victorieuse qui rentre avec ses prisonniers (*2 Chroniques* 28:12). Yəhōḥānān n'est là que pour dire de qui [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū]] est le fils. Le royaume du septentrion a rompu depuis longtemps avec [[Yerushalayim|Yəřūshālayim]], et on y donne encore à ses enfants un nom où l'on entend celui de **YHWH**.
 
 ## Voir aussi
 
-Son fils : [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]].
+Son fils : [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū]].
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la famille de Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, chef d'armée de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, fils d'ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, fils de Məshèlèmyāhū]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, fils de Tōviyyāh]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, fils de MəshèlèmYāhū]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, fils de TōviYYāh]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, présent à la fête du mur]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, père de Yishmāʿéʾl]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, père de YishmāʿÉʾl]]
 
 ## D'où nous le savons
 

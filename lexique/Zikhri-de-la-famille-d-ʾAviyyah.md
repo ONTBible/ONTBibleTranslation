@@ -1,4 +1,4 @@
-# Zikhřī de la famille d'ʾĂviyyāh
+# Zikhřī de la famille d'ʾĂviYYāh
 
 ## Prononciation
 
@@ -13,9 +13,9 @@
 
 ## Une famille qui dure
 
-Zikhřī est à la tête de la famille d'[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]] (*Néhémie* 12:17). Un groupe de **kohănīm** portait ce nom depuis [[Dawid|Dāwid]] : il avait reçu le huitième tour de service (*1 Chroniques* 24:10).
+Zikhřī est à la tête de la famille d'[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]], au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]] (*Néhémie* 12:17). Un groupe de **kohănīm** portait ce nom depuis [[Dawid|Dāwid]] : il avait reçu le huitième tour de service (*1 Chroniques* 24:10).
 
-Le groupe d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] sert encore des siècles plus tard. Le père de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui plongera les gens dans l'eau du [[Yarden|Yařdén]], en fait partie (*Luc* 1:5).
+Le groupe d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]] sert encore des siècles plus tard. Le père de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui plongera les gens dans l'eau du [[Yarden|Yařdén]], en fait partie (*Luc* 1:5).
 
 ## Le même nom
 
@@ -30,8 +30,8 @@ Onze autres personnes le portent.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, fils de Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř d'ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, père d'ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, père de Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, père de ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, père de YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, père de ʿĂmasYāh]]
 
 ## D'où nous le savons
 

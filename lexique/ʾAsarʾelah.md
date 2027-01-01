@@ -21,7 +21,7 @@ Il est le dernier des quatre fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], un d
 
 Sa maison : [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] son père.
 
-Ses frères : [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Yosef-fils-d-ʾAsaf|Yōséf]] et [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]].
+Ses frères : [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Yosef-fils-d-ʾAsaf|Yōséf]] et [[Netanyah-fils-d-ʾAsaf|NəthanYāh]].
 
 ## D'où nous le savons
 

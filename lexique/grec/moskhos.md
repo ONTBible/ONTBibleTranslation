@@ -17,7 +17,7 @@ La Septante, la traduction grecque de la Bible hébraïque, lui a donné des bê
 
 Le *pař* est la bête qu'[[ʾAharon|ʾAhăřon]] amène pour entrer dans le **qodèsh** (*Lévitique* 16:3). La lettre aux Hébreux y pense : l'Oint est entré « *non par le sang de boucs et de* moskhōn, *mais par son propre sang* » (*Hébreux* 9:12).
 
-Près du trône, le deuxième vivant est « *semblable à un* moskhō » (*Apocalypse* 4:7). Chez [[Yeḥezqeʾl|Yəḥèzqéʾl]], l'une des quatre faces est celle d'un *shōř* (*Ézéchiel* 1:10).
+Près du trône, le deuxième vivant est « *semblable à un* moskhō » (*Apocalypse* 4:7). Chez [[Yeḥezqeʾl|YəḥèzqÉʾl]], l'une des quatre faces est celle d'un *shōř* (*Ézéchiel* 1:10).
 
 ## D'où nous le savons
 

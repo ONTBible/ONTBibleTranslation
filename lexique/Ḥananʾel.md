@@ -1,4 +1,4 @@
-# Ḥănanʾél
+# ḤănanʾÉl
 
 ## Prononciation
 
@@ -10,23 +10,23 @@
 
 ## Le **Shém**
 
-(*Ḥănanʾél* / חֲנַנְאֵל) veut dire « **ʾÉl** a montré sa faveur ». C'est sans doute un nom d'homme, mais on ne sait rien de celui qui l'a donné à la tour.
+(*ḤănanʾÉl* / חֲנַנְאֵל) veut dire « **ʾÉl** a montré sa faveur ». C'est sans doute un nom d'homme, mais on ne sait rien de celui qui l'a donné à la tour.
 
 ## Une tour dans le mur
 
-La tour de Ḥănanʾél est sur le mur de [[Yerushalayim|Yəřūshālayim]], du côté du septentrion.
+La tour de ḤănanʾÉl est sur le mur de [[Yerushalayim|Yəřūshālayim]], du côté du septentrion.
 
-Le mur est en ruine depuis la guerre. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] le fait relever. [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], le **kohén** le plus élevé, se met au travail le premier avec ses frères. Ils bâtissent la porte des Brebis, puis le mur, « *jusqu'à la tour de Ḥănanʾél* » (*Néhémie* 3:1).
+Le mur est en ruine depuis la guerre. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] le fait relever. [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], le **kohén** le plus élevé, se met au travail le premier avec ses frères. Ils bâtissent la porte des Brebis, puis le mur, « *jusqu'à la tour de ḤănanʾÉl* » (*Néhémie* 3:1).
 
 Quand tout est fini, deux chœurs marchent sur le haut du mur. L'un des deux passe devant la tour en chantant (*Néhémie* 12:38-39).
 
 ## Un repère pour la ville à venir
 
-[[Yirmeyahu|Yiřməyāhū]] avait annoncé que la ville serait rebâtie « *depuis la tour de Ḥănanʾél jusqu'à la porte de l'Angle* » (*Jérémie* 31:38). [[Zekharyah-le-naviʾ|Zəkhařyāh]] la nomme aussi (*Zacharie* 14:10).
+[[Yirmeyahu|YiřməYāhū]] avait annoncé que la ville serait rebâtie « *depuis la tour de ḤănanʾÉl jusqu'à la porte de l'Angle* » (*Jérémie* 31:38). [[Zekharyah-le-naviʾ|ZəkhařYāh]] la nomme aussi (*Zacharie* 14:10).
 
 ## Voir aussi
 
-Ceux qui bâtissent : [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Un homme au nom proche : [[Ḥanamʾel|Ḥănamʾél]].
+Ceux qui bâtissent : [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Un homme au nom proche : [[Ḥanamʾel|ḤănamʾÉl]].
 
 ## D'où nous le savons
 

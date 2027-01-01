@@ -17,9 +17,9 @@
 
 Les Məʿūnīm vivent au midi de [[Kenaʿan|Kənaʿan]], sans doute sous des tentes. On les voit surtout quand on les attaque.
 
-Au temps du **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]], des familles de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] cherchent de l'herbe pour leurs moutons. Elles trouvent une vallée large et tranquille. Des Məʿūnīm y sont. Les gens de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] frappent les tentes du lieu et les Məʿūnīm qui s'y trouvent. Ils les font disparaître, « *et ils habitèrent à leur place, car il y avait là du pâturage pour leurs moutons* » (*1 Chroniques* 4:41).
+Au temps du **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]], des familles de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] cherchent de l'herbe pour leurs moutons. Elles trouvent une vallée large et tranquille. Des Məʿūnīm y sont. Les gens de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] frappent les tentes du lieu et les Məʿūnīm qui s'y trouvent. Ils les font disparaître, « *et ils habitèrent à leur place, car il y avait là du pâturage pour leurs moutons* » (*1 Chroniques* 4:41).
 
-Avant cela, le **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]] les avait déjà combattus, ainsi que les [[Pelishtim|Pəlishtīm]] et des Arabes (*2 Chroniques* 26:7).
+Avant cela, le **mèlèkh** [[ʿUzziyyahu|ʿUzziYYāhū]] les avait déjà combattus, ainsi que les [[Pelishtim|Pəlishtīm]] et des Arabes (*2 Chroniques* 26:7).
 
 ## Au service du temple
 
@@ -29,7 +29,7 @@ On a proposé qu'ils descendent de prisonniers de ces guerres, donnés au temple
 
 ## Voir aussi
 
-Ceux qui les combattent : [[ʿUzziyyahu|ʿUzziyyāhū]] et [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. La famille nommée juste avant eux au retour : [[ʾAsnah|ʾAsnāh]].
+Ceux qui les combattent : [[ʿUzziyyahu|ʿUzziYYāhū]] et [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. La famille nommée juste avant eux au retour : [[ʾAsnah|ʾAsnāh]].
 
 ## D'où nous le savons
 

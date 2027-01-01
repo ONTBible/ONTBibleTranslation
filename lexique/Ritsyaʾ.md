@@ -20,7 +20,7 @@
 
 Sa maison : [[ʿUllaʾ|ʿUllāʾ]] son père, peut-être [[Shuʿal|Shūʿāl]].
 
-Ses frères : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] et [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]].
+Ses frères : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] et [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]].
 
 ## D'où nous le savons
 

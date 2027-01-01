@@ -1,4 +1,4 @@
-# Ḥizqiyyāh de la famille d'ʾĀtéř
+# ḤizqiYYāh de la famille d'ʾĀtéř
 
 ## Prononciation
 
@@ -11,13 +11,13 @@
 
 ## Le **Shém**
 
-(*Ḥizqiyyāh* / חִזְקִיָּה) veut dire « **YHWH** a rendu fort ». Yāh, à la fin, est une forme courte de **YHWH**.
+(*ḤizqiYYāh* / חִזְקִיָּה) veut dire « **YHWH** a rendu fort ». Yāh, à la fin, est une forme courte de **YHWH**.
 
 ## Quatre-vingt-dix-huit hommes
 
-La liste des familles rentrées de [[Bavel|Bāvèl]] compte les hommes par ancêtre. Une ligne dit : « *Fils d'[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], de Ḥizqiyyāh : quatre-vingt-dix-huit* » (*Esdras* 2:16). C'est un des petits groupes de la liste. *Néhémie* 7:21 donne le même nombre.
+La liste des familles rentrées de [[Bavel|Bāvèl]] compte les hommes par ancêtre. Une ligne dit : « *Fils d'[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], de ḤizqiYYāh : quatre-vingt-dix-huit* » (*Esdras* 2:16). C'est un des petits groupes de la liste. *Néhémie* 7:21 donne le même nombre.
 
-Ḥizqiyyāh sert donc à dire de quelle branche de la famille d'[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] on parle. Un **mèlèkh** de [[Yehudah|Yəhūdāh]] avait porté ce nom avant lui. Rien ne dit que cette famille vienne de lui.
+ḤizqiYYāh sert donc à dire de quelle branche de la famille d'[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] on parle. Un **mèlèkh** de [[Yehudah|Yəhūdāh]] avait porté ce nom avant lui. Rien ne dit que cette famille vienne de lui.
 
 ## Voir aussi
 
@@ -27,9 +27,9 @@ Sa maison : [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] son père.
 
 Trois autres personnes le portent.
 
-- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh, chef du peuple sous Nəḥèmyāh]]
-- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh, fils de Nəʿařyāh]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh, père d'ʾĂmařyāh]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh, chef du peuple sous NəḥèmYāh]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh, fils de NəʿařYāh]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh, père d'ʾĂmařYāh]]
 
 ## D'où nous le savons
 

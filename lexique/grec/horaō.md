@@ -29,7 +29,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu plac�
 
 ### Se laisser voir
 
-Au passif, *ōfthē* se dit de celui qui apparaît : il « fut vu », ou « se fit voir ». Un **malʾākh** du Seigneur *ōfthē* à [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], debout près de l'autel (*Luc* 1:11). « *Le* **ʾĔlohīm** *de la* **kāvōd** ōfthē *à notre père* [[ʾAvraham|ʾAvřāhām]] », dit [[Stefanos]] (*Actes* 7:2).
+Au passif, *ōfthē* se dit de celui qui apparaît : il « fut vu », ou « se fit voir ». Un **malʾākh** du Seigneur *ōfthē* à [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], debout près de l'autel (*Luc* 1:11). « *Le* **ʾĔlohīm** *de la* **kāvōd** ōfthē *à notre père* [[ʾAvraham|ʾAvřāhām]] », dit [[Stefanos]] (*Actes* 7:2).
 
 L'hébreu fait de même : en *Genèse* 12:7, **YHWH** *wa-yéřāʾ* à [[ʾAvraham|ʾAvřām]], du même verbe *řāʾāh*, tourné vers celui qui se montre.
 

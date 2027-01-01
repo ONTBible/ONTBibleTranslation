@@ -11,7 +11,7 @@
 
 Rendre un lieu désert, le dévaster : le nom de cet acte est (*erēmōsis* / ἐρήμωσις). « *Quand vous verrez* [[Yerushalayim|Yəřūshālayim]] *encerclée par des armées, alors sachez que son* erēmōsis *est proche* » (*Luc* 21:20).
 
-Au même endroit du discours, *Matthieu* 24:15 et *Marc* 13:14 ont une expression plus obscure, « *l'abomination de* l'erēmōseōs ». *Matthieu* nomme [[Daniyyeʾl|Dāniyyéʾl]], et les deux récits glissent : « *que celui qui lit comprenne* ». Ils n'expliquent pas ce que c'est.
+Au même endroit du discours, *Matthieu* 24:15 et *Marc* 13:14 ont une expression plus obscure, « *l'abomination de* l'erēmōseōs ». *Matthieu* nomme [[Daniyyeʾl|DāniyyÉʾl]], et les deux récits glissent : « *que celui qui lit comprenne* ». Ils n'expliquent pas ce que c'est.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, les six emplois comparés rendent (*shāmém* / שָׁמֵם | *erēmōsis* / ἐρήμωσις). Ce verbe dit deux choses : être dévasté, et être frappé de stupeur. ==L'hébreu a le même mot pour la ruine et pour celui qui la regarde.== En *Daniel* 11:31, l'abomination est *məshōmém*, une forme de ce verbe.
 

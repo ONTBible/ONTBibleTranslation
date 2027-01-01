@@ -12,7 +12,7 @@
 
 ## Un arrière-petit-fils de Yəhūdāh
 
-La famille de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] ouvre les grandes listes de *1 Chroniques*. [[Perets-fils-de-Yehudah|Pèřèts]], un de ses fils, a pour fils [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Et [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] a trois fils : [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] l'aîné, [[Ram-fils-de-Ḥetsron|Řām]], d'où viendra [[Dawid|Dāwid]], et Kālév.
+La famille de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] ouvre les grandes listes de *1 Chroniques*. [[Perets-fils-de-Yehudah|Pèřèts]], un de ses fils, a pour fils [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Et [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] a trois fils : [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] l'aîné, [[Ram-fils-de-Ḥetsron|Řām]], d'où viendra [[Dawid|Dāwid]], et Kālév.
 
 On ne raconte de lui ni combat ni voyage. Mais aucun des trois frères n'a autant de femmes, d'enfants et de villages attachés à son nom.
 
@@ -20,7 +20,7 @@ On ne raconte de lui ni combat ni voyage. Mais aucun des trois frères n'a autan
 
 Sa première **ʾishshāh** nommée est [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]. Elle meurt. Kālév épouse alors [[ʾEfratah|ʾÈfřāth]], qui lui donne [[Ḥur-de-Yehudah|Ḥūř]] (*1 Chroniques* 2:19).
 
-==[[Ḥur-de-Yehudah|Ḥūř]] est le grand-père de [[Betsalʾel|Bətsalʾél]]==, l'artisan qui fabriquera la tente de **YHWH** dans le désert, avec l'or, l'argent, la pierre et le bois (*Exode* 35:30-33).
+==[[Ḥur-de-Yehudah|Ḥūř]] est le grand-père de [[Betsalʾel|BətsalʾÉl]]==, l'artisan qui fabriquera la tente de **YHWH** dans le désert, avec l'or, l'argent, la pierre et le bois (*Exode* 35:30-33).
 
 Kālév a encore des enfants de deux concubines, des femmes unies à lui avec un rang plus bas : [[ʿEfah-concubine-de-Kalev|ʿÉfāh]] et [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]] (*1 Chroniques* 2:46-48).
 
@@ -36,13 +36,13 @@ Un autre [[Kalev|Kālév]] est bien plus célèbre. Il est fils de [[Yefunneh-pe
 
 Les deux se ressemblent. Tous deux sont de [[Yehudah|Yəhūdāh]], tous deux touchent à [[Ḥevron|Ḥèvřōn]]. Et la liste finit par ces mots : « *La fille de Kālév, c'est [[ʿAkhsah-fille-de-Kalev-fils-de-Ḥetsron|ʿAkhsāh]]* » (*1 Chroniques* 2:49). Or [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] est aussi la fille du [[Kalev|Kālév]] de *Josué* 15:16.
 
-Pourtant, les pères ne sont pas les mêmes, et l'arrière-grand-père de [[Betsalʾel|Bətsalʾél]] ne peut guère être l'explorateur, qui vit au temps de [[Betsalʾel|Bətsalʾél]]. Le livre a peut-être rapproché deux familles du même nom. Il ne donne pas d'explication.
+Pourtant, les pères ne sont pas les mêmes, et l'arrière-grand-père de [[Betsalʾel|BətsalʾÉl]] ne peut guère être l'explorateur, qui vit au temps de [[Betsalʾel|BətsalʾÉl]]. Le livre a peut-être rapproché deux familles du même nom. Il ne donne pas d'explication.
 
 ## Voir aussi
 
 Sa maison : [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] son père.
 
-Ses frères : [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Seguv-fils-de-Ḥetsron|Səgūv]] et [[ʾAshḥur|ʾAshḥūř]].
+Ses frères : [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], [[Seguv-fils-de-Ḥetsron|Səgūv]] et [[ʾAshḥur|ʾAshḥūř]].
 
 Ses femmes : [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]], [[Yeriʿot|Yəřīʿōth]], [[ʾEfratah|ʾÈfřāthāh]], [[ʿEfah-concubine-de-Kalev|ʿÉfāh]], [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]], et peut-être [[Yohday]].
 

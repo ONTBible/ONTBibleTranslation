@@ -1,4 +1,4 @@
-# Hōdawyāh, père de Məshullām
+# HōdawYāh, père de Məshullām
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Hōdawyāh* / הוֹדַוְיָה). Le nom finit par *Yāh*, une forme courte de **YHWH**. Le début fait penser à *hōd*, « l'éclat », « la majesté ».
+(*HōdawYāh* / הוֹדַוְיָה). Le nom finit par *Yāh*, une forme courte de **YHWH**. Le début fait penser à *hōd*, « l'éclat », « la majesté ».
 
 ## Le grand-père de Sallūʾ
 
-[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], de la tribu de [[Binyamin|Binyāmin]], habite [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Pour le présenter, le texte remonte à son père [[Meshullam-fils-de-Hodawyah|Məshullām]], puis à Hōdawyāh, « *fils de ha-Sənuʾāh* » (*1 Chroniques* 9:7). Ce dernier nom est peut-être celui d'un groupe plutôt que d'un homme. [[Senaʾah|Les fils de ha-Sənāʾāh]] bâtissent une des portes de la ville (*Néhémie* 3:3), et les deux noms sont très proches.
+[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], de la tribu de [[Binyamin|Binyāmin]], habite [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Pour le présenter, le texte remonte à son père [[Meshullam-fils-de-Hodawyah|Məshullām]], puis à HōdawYāh, « *fils de ha-Sənuʾāh* » (*1 Chroniques* 9:7). Ce dernier nom est peut-être celui d'un groupe plutôt que d'un homme. [[Senaʾah|Les fils de ha-Sənāʾāh]] bâtissent une des portes de la ville (*Néhémie* 3:3), et les deux noms sont très proches.
 
 ## Voir aussi
 
@@ -25,9 +25,9 @@ Son fils : [[Meshullam-fils-de-Hodawyah|Məshullām]].
 
 Trois autres personnes le portent.
 
-- [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh de la tribu de Mənashshèh]]
-- [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh, fils de ʾÈlyōʿénay]]
-- [[Hodawyah-le-Lewi|Hōdawyāh, le Léwī]]
+- [[Hodawyah-de-la-tribu-de-Menashsheh|HōdawYāh de la tribu de Mənashshèh]]
+- [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh, fils de ʾÈlYōʿénay]]
+- [[Hodawyah-le-Lewi|HōdawYāh, le Léwī]]
 
 ## D'où nous le savons
 

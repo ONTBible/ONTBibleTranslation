@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, distributeur dans les villes des kohănīm
+# ShəmaʿYāhū, distributeur dans les villes des kohănīm
 
 ## Prononciation
 
@@ -12,20 +12,20 @@
 
 ## Le **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) veut dire « Yāhū a entendu », de *shāmaʿ*, entendre. Yāhū est une forme courte de **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) veut dire « Yāhū a entendu », de *shāmaʿ*, entendre. Yāhū est une forme courte de **YHWH**.
 
 ## Le quatrième nom
 
-Sous [[Ḥizqiyyahu|Ḥizqiyyāhū]], on organise le partage des dons ville par ville. Shəmaʿyāhū est le quatrième des six hommes qui en sont chargés, avec [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]], [[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]] et [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]] avant lui (*2 Chroniques* 31:15). Ils donnent à des gens que le verset appelle « *leurs frères* ». Eux-mêmes sont donc sans doute des **kohănīm** ou des [[Lewi|Ləwiyyim]].
+Sous [[Ḥizqiyyahu|ḤizqiYYāhū]], on organise le partage des dons ville par ville. ShəmaʿYāhū est le quatrième des six hommes qui en sont chargés, avec [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]], [[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]] et [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]] avant lui (*2 Chroniques* 31:15). Ils donnent à des gens que le verset appelle « *leurs frères* ». Eux-mêmes sont donc sans doute des **kohănīm** ou des [[Lewi|Ləwiyyim]].
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū, Léwī envoyé par Yəhōshāfāt]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū, frère de Kōnanyāhū]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, père d'ʾŪřiyyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, père de Dəlāyāhū]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū, Léwī envoyé par Yəhōshāfāt]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū, frère de KōnanYāhū]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, père d'ʾŪřiYYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, père de DəlāYāhū]]
 
 ## D'où nous le savons
 

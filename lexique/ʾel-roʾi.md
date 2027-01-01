@@ -14,7 +14,7 @@ Une servante venue de [[Mitsrayim|Mitsřayim]], enceinte, en fuite. Sa maîtress
 
 Regarde ce qu'elle est dans ce récit. On l'appelle **shifḥāh**, servante de [[Sarai|Sāřay]]. Les servantes, un peu plus haut, sont comptées entre les ânes et les ânesses parmi les biens de [[ʾAvram|ʾAvřām]] (Genèse 12:16).
 
-C'est elle que le **malʾākh** de **YHWH** trouve. Il l'appelle par son nom : « *[[Hagar|Hāgāř]], d'où viens-tu ?* » (Genèse 16:8). Il lui promet une descendance qu'on ne comptera pas, et un fils, [[Yishmaʿeʾl|Yishmāʿéʾl]] : « **ʾÉl** *entend* ».
+C'est elle que le **malʾākh** de **YHWH** trouve. Il l'appelle par son nom : « *[[Hagar|Hāgāř]], d'où viens-tu ?* » (Genèse 16:8). Il lui promet une descendance qu'on ne comptera pas, et un fils, [[Yishmaʿeʾl|YishmāʿÉʾl]] : « **ʾÉl** *entend* ».
 
 ## Elle donne un nom
 

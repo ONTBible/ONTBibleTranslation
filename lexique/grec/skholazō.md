@@ -15,7 +15,7 @@ Les deux emplois montrent les deux côtés. Une **řūaḥ** impure est sortie d
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] parle, lui, à des époux. Qu'ils ne se privent pas l'un de l'autre, sauf d'un commun accord et pour un temps, « *pour que vous* skholasēte *à la prière* » (*1 Corinthiens* 7:5). Il s'agit de se rendre libre pour elle.
 
-La Septante, la traduction grecque, le met dans la bouche de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] contre les fils d'[[Yisraʾel|Yisřāʾél]] qui veulent aller sacrifier (*Exode* 5:17). L'hébreu dit *nirpīm*, relâchés : à ses yeux, des paresseux.
+La Septante, la traduction grecque, le met dans la bouche de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] contre les fils d'[[Yisraʾel|YisřāʾÉl]] qui veulent aller sacrifier (*Exode* 5:17). L'hébreu dit *nirpīm*, relâchés : à ses yeux, des paresseux.
 
 ## D'où nous le savons
 

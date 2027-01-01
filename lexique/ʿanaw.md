@@ -29,7 +29,7 @@ L'ONT garde cette image. Celui qui se tient courbé ==ne se dresse pas pour déf
 - « *Les **ʿănāwīm** ajouteront en **YHWH** de la joie* » (*Ésaïe* 29:19).
 - « **YHWH** *m'a oint pour porter l'annonce aux **ʿănāwīm*** » (*Ésaïe* 61:1).
 
-Ce sont ceux que les puissants écartent du chemin (*Amos* 2:7). Et le roi qui vient, dit [[Yeshaʿyahu|Yəshaʿyāhū]], « *décidera avec droiture pour les **ʿănāwīm** de la terre* » (*Ésaïe* 11:4).
+Ce sont ceux que les puissants écartent du chemin (*Amos* 2:7). Et le roi qui vient, dit [[Yeshaʿyahu|YəshaʿYāhū]], « *décidera avec droiture pour les **ʿănāwīm** de la terre* » (*Ésaïe* 11:4).
 
 ## Pauvre ou humble ?
 

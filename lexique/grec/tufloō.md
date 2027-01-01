@@ -12,7 +12,7 @@ Rendre aveugle : (*tufloō* / τυφλόω), de *tuflos*, « aveugle ». Les G
 
 Dans les trois emplois, personne ne perd la vue du corps. Mais ==ce n'est jamais le même qui aveugle==.
 
-En *Jean* 12:40, c'est une parole d'[[Yeshaʿyahu|Yəshaʿyāhū]] : « *Il* tetuflōken *leurs yeux et il a endurci leur* **lév**. » L'hébreu parle d'yeux qu'on enduit (*Ésaïe* 6:10). Chez [[Shaʾul-de-Tarsos|Shāʾūl]], « l'**ʾĕlohīm** *de cet âge* etuflōsen *les pensées de ceux qui ne font pas confiance* » (*2 Corinthiens* 4:4). Dans la lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], celui qui hait son frère ne sait pas où il va, « *parce que la ténèbre* etuflōsen *ses yeux* » (*1 Jean* 2:11).
+En *Jean* 12:40, c'est une parole d'[[Yeshaʿyahu|YəshaʿYāhū]] : « *Il* tetuflōken *leurs yeux et il a endurci leur* **lév**. » L'hébreu parle d'yeux qu'on enduit (*Ésaïe* 6:10). Chez [[Shaʾul-de-Tarsos|Shāʾūl]], « l'**ʾĕlohīm** *de cet âge* etuflōsen *les pensées de ceux qui ne font pas confiance* » (*2 Corinthiens* 4:4). Dans la lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], celui qui hait son frère ne sait pas où il va, « *parce que la ténèbre* etuflōsen *ses yeux* » (*1 Jean* 2:11).
 
 ## D'où nous le savons
 

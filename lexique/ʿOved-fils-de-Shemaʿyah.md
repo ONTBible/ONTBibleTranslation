@@ -1,4 +1,4 @@
-# ʿŌvéd, fils de Shəmaʿyāh
+# ʿŌvéd, fils de ShəmaʿYāh
 
 ## Prononciation
 
@@ -14,13 +14,13 @@
 
 ## Le nom du grand-père
 
-Le grand-père s'appelle [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Le petit-fils porte la première moitié de ce nom. Il est le troisième fils nommé de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chroniques* 26:7). ʿŌvéd et ses frères ne sont pas de simples gardes : le verset d'avant dit que les fils de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] dirigent la maison de leur père (*1 Chroniques* 26:6). Leur service, c'est de garder les portes de la maison de **YHWH**.
+Le grand-père s'appelle [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Le petit-fils porte la première moitié de ce nom. Il est le troisième fils nommé de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] (*1 Chroniques* 26:7). ʿŌvéd et ses frères ne sont pas de simples gardes : le verset d'avant dit que les fils de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] dirigent la maison de leur père (*1 Chroniques* 26:6). Leur service, c'est de garder les portes de la maison de **YHWH**.
 
 ## Voir aussi
 
-Sa maison : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] son père.
+Sa maison : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] son père.
 
-Ses frères : [[ʿOtni|ʿOthnī]], [[Refaʾel|Řəfāʾél]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] et [[Semakhyahu|Səmakhyāhū]].
+Ses frères : [[ʿOtni|ʿOthnī]], [[Refaʾel|ŘəfāʾÉl]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] et [[Semakhyahu|SəmakhYāhū]].
 
 ## Le même nom
 
@@ -29,7 +29,7 @@ Quatre autres personnes le portent.
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd, fils d'ʾÈflāl]]
 - [[ʿOved|ʿŌvéd, fils de Boʿaz]]
 - [[ʿOved-gibbor-de-Dawid|ʿŌvéd, gibbōř de Dāwid]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, père de ʿĂzařyāhū]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 

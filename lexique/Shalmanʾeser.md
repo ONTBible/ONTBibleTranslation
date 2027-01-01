@@ -16,7 +16,7 @@
 
 ## Un tribut qui s'arrête
 
-Shalmanʾèsèř est **mèlèkh** d'[[ʾAssur|ʾAshshūř]]. Il marche contre [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], qui devient son serviteur et lui apporte un tribut (*2 Rois* 17:3). Une année, le tribut ne vient pas. Il apprend que [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] a demandé l'aide de [[Mitsrayim|Mitsřayim]]. Il le fait enfermer.
+Shalmanʾèsèř est **mèlèkh** d'[[ʾAssur|ʾAshshūř]]. Il marche contre [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], qui devient son serviteur et lui apporte un tribut (*2 Rois* 17:3). Une année, le tribut ne vient pas. Il apprend que [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] a demandé l'aide de [[Mitsrayim|Mitsřayim]]. Il le fait enfermer.
 
 ## Trois ans devant Shoməřōn
 

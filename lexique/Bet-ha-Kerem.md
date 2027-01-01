@@ -15,9 +15,9 @@
 
 ## Un feu sur la hauteur
 
-[[Yirmeyahu|Yiřməyāhū]] voit venir une armée. Il crie aux gens de [[Binyamin|Binyāmin]] de fuir [[Yerushalayim|Yəřūshālayim]] : « *À [[Teqoaʿ|Təqōaʿ]], sonnez de la corne. Sur Béth ha-Kèřèm, levez un signal. Car le malheur se penche depuis le septentrion* » (*Jérémie* 6:1). ==On voyait donc cette hauteur de loin.==
+[[Yirmeyahu|YiřməYāhū]] voit venir une armée. Il crie aux gens de [[Binyamin|Binyāmin]] de fuir [[Yerushalayim|Yəřūshālayim]] : « *À [[Teqoaʿ|Təqōaʿ]], sonnez de la corne. Sur Béth ha-Kèřèm, levez un signal. Car le malheur se penche depuis le septentrion* » (*Jérémie* 6:1). ==On voyait donc cette hauteur de loin.==
 
-[[Yerushalayim|Yəřūshālayim]] est prise et rasée. Plus d'un siècle après, on relève ses murs. [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]], le **sař**, le chef, du district de Béth ha-Kāřèm, répare une des portes de [[Yerushalayim|Yəřūshālayim]], celle des Ordures. Il pose les battants, les verrous et les barres (*Néhémie* 3:14).
+[[Yerushalayim|Yəřūshālayim]] est prise et rasée. Plus d'un siècle après, on relève ses murs. [[Malkiyyah-fils-de-Rekhav|MalkiYYāh]], le **sař**, le chef, du district de Béth ha-Kāřèm, répare une des portes de [[Yerushalayim|Yəřūshālayim]], celle des Ordures. Il pose les battants, les verrous et les barres (*Néhémie* 3:14).
 
 ## Où elle se trouve
 

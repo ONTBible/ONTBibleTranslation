@@ -13,7 +13,7 @@
 
 ## Le dernier du groupe de tête
 
-Des gens de [[Yehudah|Yəhūdāh]] emmenés de force à [[Bavel|Bāvèl]] peuvent enfin rentrer. *Esdras* nomme onze hommes en tête du convoi. [[Zerubbavel|Zəřubbāvèl]] est le premier, Baʿănāh le onzième (*Esdras* 2:2). Juste après son nom commence le compte du peuple, famille par famille. Bien plus tard, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] retrouve cette liste écrite et la recopie. Il y a cette fois douze noms, et Baʿănāh est toujours le dernier (*Néhémie* 7:7).
+Des gens de [[Yehudah|Yəhūdāh]] emmenés de force à [[Bavel|Bāvèl]] peuvent enfin rentrer. *Esdras* nomme onze hommes en tête du convoi. [[Zerubbavel|Zəřubbāvèl]] est le premier, Baʿănāh le onzième (*Esdras* 2:2). Juste après son nom commence le compte du peuple, famille par famille. Bien plus tard, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] retrouve cette liste écrite et la recopie. Il y a cette fois douze noms, et Baʿănāh est toujours le dernier (*Néhémie* 7:7).
 
 ## Le même nom
 

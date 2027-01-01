@@ -15,7 +15,7 @@ Dix jeunes filles attendent un marié qui tarde. Matthieu distingue les deux tem
 
 L'autre emploi est une menace. Des hommes trompent les croyants par des paroles inventées, et « *leur perte ne* nustazei *pas* » (*2 Pierre* 2:3).
 
-Un psaume emploie la même image pour rassurer. Celui qui garde [[Yisraʾel|Yisřāʾél]] « *ne s'assoupit pas et ne dort pas* » (*Psaumes* 121:4). Le premier verbe hébreu y est *nūm*, celui que la Septante, la traduction grecque de la Bible hébraïque, rend par *nustazō* en *Nahoum* 3:18.
+Un psaume emploie la même image pour rassurer. Celui qui garde [[Yisraʾel|YisřāʾÉl]] « *ne s'assoupit pas et ne dort pas* » (*Psaumes* 121:4). Le premier verbe hébreu y est *nūm*, celui que la Septante, la traduction grecque de la Bible hébraïque, rend par *nustazō* en *Nahoum* 3:18.
 
 ## D'où nous le savons
 

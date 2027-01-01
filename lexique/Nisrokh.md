@@ -17,7 +17,7 @@
 
 C'est là que deux de ses fils, [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]] et [[Sarʾetser|Sařʾètsèř]], le frappent de l'épée. Ils s'enfuient au pays d'[[ʾArarat|ʾĂřāřāt]], et un autre fils, [[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]], règne à sa place (*2 Rois* 19:37 ; *Ésaïe* 37:38).
 
-[[Sanḥeriv|Sanḥéřīv]] avait fait dire à [[Ḥizqiyyahu|Ḥizqiyyāhū]], qui régnait à [[Yerushalayim|Yəřūshālayim]], de ne pas se fier à son dieu (*2 Rois* 19:10). ==Lui meurt en priant le sien.== Le texte pose les deux faits et n'ajoute rien.
+[[Sanḥeriv|Sanḥéřīv]] avait fait dire à [[Ḥizqiyyahu|ḤizqiYYāhū]], qui régnait à [[Yerushalayim|Yəřūshālayim]], de ne pas se fier à son dieu (*2 Rois* 19:10). ==Lui meurt en priant le sien.== Le texte pose les deux faits et n'ajoute rien.
 
 ## Quel dieu ?
 

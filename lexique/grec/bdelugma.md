@@ -13,7 +13,7 @@ Une idole posée là où elle ne doit pas être : c'est l'un des emplois les plu
 
 « Abomination » a perdu ce haut-le-cœur. L'hébreu, lui, a plusieurs mots. Dans la Septante, la traduction grecque de la Bible hébraïque, 48 emplois sur 80 répondent à (*tōʿévāh* / תּוֹעֵבָה | *bdelugma* / βδέλυγμα), et 14 à *shiqqūts* (שִׁקּוּץ), le mot des idoles vues en [[Mitsrayim|Mitsřayim]] et chez les **gōyim**, bois et pierre, argent et or (*Deutéronome* 29:16 (29:17)).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend au livre de [[Daniyyeʾl|Dāniyyéʾl]] « *le* bdelugma *de la dévastation* », « *dressé en un lieu* **qādōsh** » (*Matthieu* 24:15). [[Daniyyeʾl|Dāniyyéʾl]] parlait d'un *shiqqūts* installé dans le sanctuaire profané (*Daniel* 11:31).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend au livre de [[Daniyyeʾl|DāniyyÉʾl]] « *le* bdelugma *de la dévastation* », « *dressé en un lieu* **qādōsh** » (*Matthieu* 24:15). [[Daniyyeʾl|DāniyyÉʾl]] parlait d'un *shiqqūts* installé dans le sanctuaire profané (*Daniel* 11:31).
 
 Le mot peut viser autre chose qu'une idole. À des amis de l'argent, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *ce qui est élevé parmi les hommes est* bdelugma *devant* **ʾĔlohīm** » (*Luc* 16:15).
 

@@ -1,4 +1,4 @@
-# ʿAkhbōř, fils de Mīkhāyāh
+# ʿAkhbōř, fils de MīkhāYāh
 
 ## Prononciation
 
@@ -14,7 +14,7 @@
 
 ## Un des cinq envoyés
 
-Le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] vient d'entendre le livre trouvé au temple, et il a peur. Il choisit cinq hommes pour aller consulter **YHWH**. ʿAkhbōř en fait partie, avec un **kohén** et un scribe. Ils se rendent chez [[Ḥuldah|Ḥuldāh]] (*2 Rois* 22:12-14).
+Le **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] vient d'entendre le livre trouvé au temple, et il a peur. Il choisit cinq hommes pour aller consulter **YHWH**. ʿAkhbōř en fait partie, avec un **kohén** et un scribe. Ils se rendent chez [[Ḥuldah|Ḥuldāh]] (*2 Rois* 22:12-14).
 
 *2 Chroniques* 34:20 raconte la même scène, mais écrit « *ʿAvdōn, fils de [[Mikhayah-pere-d-ʿAkhbor|Mīkhāh]]* ». C'est sûrement le même homme. On ne sait pas d'où vient la différence.
 
@@ -22,11 +22,11 @@ Le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] vient d'entendre le livre trouv�
 
 Quelques années plus tard, [[Yehoyaqim|Yəhōyāqīm]] est **mèlèkh** à son tour. On trouve à son service un fils d'ʿAkhbōř, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. [[Yehoyaqim|Yəhōyāqīm]] l'envoie en [[Mitsrayim|Mitsřayim]] chercher un **nāvīʾ** qui s'y est réfugié. L'homme est ramené et tué (*Jérémie* 26:22-23).
 
-Une autre fois, le même [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] supplie le **mèlèkh** de ne pas brûler le rouleau de [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 36:25). Le roi n'écoute pas.
+Une autre fois, le même [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] supplie le **mèlèkh** de ne pas brûler le rouleau de [[Yirmeyahu|YiřməYāhū]] (*Jérémie* 36:25). Le roi n'écoute pas.
 
 ## Voir aussi
 
-Sa maison : [[Mikhayah-pere-d-ʿAkhbor|Mīkhāyāh]] son père.
+Sa maison : [[Mikhayah-pere-d-ʿAkhbor|MīkhāYāh]] son père.
 
 Son fils : [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]].
 

@@ -19,15 +19,15 @@ Il est le petit-fils d'[[ʿÉsāw]]. Son père est [[ʾElifaz-fils-de-ʿEsaw|ʾ�
 
 ## Le peuple, au premier pas hors de Mitsřayim
 
-Les fils de [[Yisřāʾél]] viennent de traverser la mer et campent à [[Refidim|Řəfīdīm]], au désert. « *Et ʿĂmāléq vint, et combattit [[Yisřāʾél]]* » (*Exode* 17:8).
+Les fils de [[YisřāʾÉl]] viennent de traverser la mer et campent à [[Refidim|Řəfīdīm]], au désert. « *Et ʿĂmāléq vint, et combattit [[YisřāʾÉl]]* » (*Exode* 17:8).
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] descend combattre ; [[Moshèh]] monte sur la colline, le bâton d'**ʾĔlohīm** à la main. « *Quand [[Moshèh]] élevait la main, [[Yisřāʾél]] l'emportait ; quand il la laissait reposer, ʿĂmāléq l'emportait* » (17:11). Le verbe est **gāvař**. Ses mains s'alourdissent ; [[ʾAhăřon]] et [[Ḥur-de-Yehudah|Ḥūř]] les soutiennent, chacun d'un côté, jusqu'au coucher du soleil.
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] descend combattre ; [[Moshèh]] monte sur la colline, le bâton d'**ʾĔlohīm** à la main. « *Quand [[Moshèh]] élevait la main, [[YisřāʾÉl]] l'emportait ; quand il la laissait reposer, ʿĂmāléq l'emportait* » (17:11). Le verbe est **gāvař**. Ses mains s'alourdissent ; [[ʾAhăřon]] et [[Ḥur-de-Yehudah|Ḥūř]] les soutiennent, chacun d'un côté, jusqu'au coucher du soleil.
 
 Puis **YHWH** dit d'écrire dans un livre, pour mémoire : « *effacer, j'effacerai de sous les **shāmayim** le souvenir d'ʿĂmāléq* » (17:14). [[Moshèh]] bâtit un autel (*mizbéaḥ*).
 
 Et il dit une phrase difficile : *kī-yād ʿal-kés Yāh* — ==une main sur le *kés* de *Yāh*== (17:16). *Kés* ne paraît qu'ici. On y reconnaît d'ordinaire *kisséʾ*, le trône, sans sa dernière lettre. Rashi en tire que **YHWH** jure, la main sur son trône, et que ni le trône ni le Nom ne seront entiers tant que le nom d'ʿĂmāléq n'est pas effacé.
 
-D'autres lisent *nés*, l'étendard : les deux lettres initiales, *k* et *n*, se ressemblent en hébreu, et [[Moshèh]] vient d'appeler son autel « **YHWH** *est mon étendard* » (17:15). La main serait alors celle d'[[Yisřāʾél]].
+D'autres lisent *nés*, l'étendard : les deux lettres initiales, *k* et *n*, se ressemblent en hébreu, et [[Moshèh]] vient d'appeler son autel « **YHWH** *est mon étendard* » (17:15). La main serait alors celle d'[[YisřāʾÉl]].
 
 ## Se souvenir d'effacer
 
@@ -39,7 +39,7 @@ Et le commandement se ferme sur deux ordres qui paraissent se contredire : « *
 
 [[Bilʿām]], du haut d'une colline, voit ʿĂmāléq et dit : « *le premier des **gōyim**, c'est ʿĂmāléq ; et sa fin, jusqu'à la perte* » (*Nombres* 24:20). *Řéʾshīth* et *ʾaḥăřīth* : le commencement et la fin dans un seul verset.
 
-Le premier roi, [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qīsh]], reçoit l'ordre de vouer ʿĂmāléq à la destruction. Il épargne le roi [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] et le meilleur du troupeau (*1 Samuel* 15:9) — et [[Shemuʾel|Shəmūʾél]] lui annonce que la royauté lui est retirée.
+Le premier roi, [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qīsh]], reçoit l'ordre de vouer ʿĂmāléq à la destruction. Il épargne le roi [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] et le meilleur du troupeau (*1 Samuel* 15:9) — et [[Shemuʾel|ShəmūʾÉl]] lui annonce que la royauté lui est retirée.
 
 Des siècles plus tard, à la cour de [[Paras|Pāřas]], l'ennemi des fils de [[Yehudah|Yəhūdāh]] s'appelle [[Hāmān]], « *l'ʾĂgāgī* » (*Esther* 3:1) ; et celui qui lui tient tête, [[Mordekhai|Mořdŏkhay]], descend de [[Qīsh]] (*Esther* 2:5). ==Le livre ne prononce pas le nom d'ʿĂmāléq.== Il pose seulement, face à face, le nom d'[[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] et la maison de [[Qīsh]]. Les lecteurs anciens ont fait le lien : au premier siècle, Josèphe écrit que [[Hāmān]] était ==amalécite de naissance==.
 
@@ -49,7 +49,7 @@ Le peuple dans *Genèse* 14 : [[ʿĂmāléqīm]], le nom qui arrive avant l'homm
 
 Sa maison : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] son père, [[ʿÉsāw]] son grand-père, [[ʾĔdōm]] où il est chef.
 
-Ceux qui l'affrontent : [[Moshèh]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[ʾAhăřon]] et [[Ḥur-de-Yehudah|Ḥūř]] ; plus tard [[Shemuʾel|Shəmūʾél]], et [[Mordekhai|Mořdŏkhay]] face à [[Hāmān]].
+Ceux qui l'affrontent : [[Moshèh]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[ʾAhăřon]] et [[Ḥur-de-Yehudah|Ḥūř]] ; plus tard [[Shemuʾel|ShəmūʾÉl]], et [[Mordekhai|Mořdŏkhay]] face à [[Hāmān]].
 
 ## D'où nous le savons
 

@@ -14,7 +14,7 @@
 
 ## Une famille sans papiers
 
-Au retour de [[Bavel|Bāvèl]], il faut dire de quelle maison on descend. Les fils de Nəqōdāʾ ne le peuvent pas. Ils sont dans le même cas que ceux de [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]] et de [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] (*Esdras* 2:59-60 ; *Néhémie* 7:62). Un autre [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]] est l'ancêtre de serviteurs du temple (*Esdras* 2:48). Le livre ne dit pas s'il y a un lien entre eux.
+Au retour de [[Bavel|Bāvèl]], il faut dire de quelle maison on descend. Les fils de Nəqōdāʾ ne le peuvent pas. Ils sont dans le même cas que ceux de [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh]] et de [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]] (*Esdras* 2:59-60 ; *Néhémie* 7:62). Un autre [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]] est l'ancêtre de serviteurs du temple (*Esdras* 2:48). Le livre ne dit pas s'il y a un lien entre eux.
 
 ## Le même nom
 

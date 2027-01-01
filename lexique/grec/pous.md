@@ -19,7 +19,7 @@ Le pied, c'est aussi ==quelqu'un qui arrive==. « *Voici, les* podes *de ceux q
 
 On se jette aux pieds de celui qu'on supplie. [[Yaʾir-chef-de-synagogue|Yāʾīř]], un chef de synagogue, voit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et « *tombe à ses* podes » (*Marc* 5:22).
 
-On s'y assied pour apprendre. [[Miryam-de-Beit-Anyah|Miřyām]], « *assise aux* podes *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *écoutait sa parole* » (*Luc* 10:39). [[Shaʾul-de-Tarsos|Shāʾūl]] dit avoir été élevé à [[Yerushalayim|Yəřūshālayim]] « *aux* podes *de* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] » (*Actes* 22:3).
+On s'y assied pour apprendre. [[Miryam-de-Beit-Anyah|Miřyām]], « *assise aux* podes *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *écoutait sa parole* » (*Luc* 10:39). [[Shaʾul-de-Tarsos|Shāʾūl]] dit avoir été élevé à [[Yerushalayim|Yəřūshālayim]] « *aux* podes *de* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] » (*Actes* 22:3).
 
 Au cours d'un repas, le mouvement se renverse. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verse de l'eau dans un bassin et se met « *à laver les* podes *des disciples* » (*Jean* 13:5).
 

@@ -16,7 +16,7 @@
 
 ## Un signe, pour savoir
 
-**YHWH** vient de dire à [[Mosheh|Moshèh]] qui bâtira le *mishkān* (*Exode* 31:1-11). Puis il lui donne une parole pour les fils de [[Yisraʾel|Yisřāʾél]] : « *Surtout, vous garderez mes shabbāthōth, car c'est un ʾōth entre moi et vous, pour vos générations, pour savoir que je suis* **YHWH**, *qui vous mets à part* » (*YHWH Məqaddishkhèm* / יְהוָה מְקַדִּשְׁכֶם), *Exode* 31:13. Un *ʾōth*, c'est un signe.
+**YHWH** vient de dire à [[Mosheh|Moshèh]] qui bâtira le *mishkān* (*Exode* 31:1-11). Puis il lui donne une parole pour les fils de [[Yisraʾel|YisřāʾÉl]] : « *Surtout, vous garderez mes shabbāthōth, car c'est un ʾōth entre moi et vous, pour vos générations, pour savoir que je suis* **YHWH**, *qui vous mets à part* » (*YHWH Məqaddishkhèm* / יְהוָה מְקַדִּשְׁכֶם), *Exode* 31:13. Un *ʾōth*, c'est un signe.
 
 ## Les deux mots
 
@@ -30,13 +30,13 @@ L'hébreu n'écrit pas « je suis ». On peut donc lire aussi : « *moi*, **Y
 
 ## Où on l'entend
 
-Quatre fois en tout, toujours de sa bouche : ici, puis en *Lévitique* 20:8, 21:8 et 22:32. Six fois encore, seule la fin change : il met à part « le », « les », ou « [[Yisraʾel|Yisřāʾél]] ».
+Quatre fois en tout, toujours de sa bouche : ici, puis en *Lévitique* 20:8, 21:8 et 22:32. Six fois encore, seule la fin change : il met à part « le », « les », ou « [[Yisraʾel|YisřāʾÉl]] ».
 
-Le dernier de ces versets du *Lévitique* va dans les deux sens, avec le même verbe : « *je serai mis à part au milieu des fils de* [[Yisraʾel|Yisřāʾél]] : *je suis* **YHWH**, *qui vous mets à part* » (*Lévitique* 22:32).
+Le dernier de ces versets du *Lévitique* va dans les deux sens, avec le même verbe : « *je serai mis à part au milieu des fils de* [[Yisraʾel|YisřāʾÉl]] : *je suis* **YHWH**, *qui vous mets à part* » (*Lévitique* 22:32).
 
 ## Qui doit savoir ?
 
-L'hébreu dit seulement « *pour savoir* ». Les traducteurs grecs ont compris : « *afin que vous sachiez* ». Rashi, au onzième siècle, comprend : afin que les nations le sachent. Chez [[Yeḥezqeʾl|Yəḥèzqéʾl]], ce sont bien les **goyim|gōyim** qui « *sauront* » (*Ézéchiel* 37:28).
+L'hébreu dit seulement « *pour savoir* ». Les traducteurs grecs ont compris : « *afin que vous sachiez* ». Rashi, au onzième siècle, comprend : afin que les nations le sachent. Chez [[Yeḥezqeʾl|YəḥèzqÉʾl]], ce sont bien les **goyim|gōyim** qui « *sauront* » (*Ézéchiel* 37:28).
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit le rouleau de [[Yeshaʿyahu|Yəshaʿyāhū]] : il est envoyé « *proclamer une année* dekton *de* **YHWH** » (*Luc* 4:19). Peu après, il dit à ceux qui l'écoutent : « *aucun* **nāvīʾ** *n'est* dektos *dans sa patrie* » (*Luc* 4:24). ==L'année est bien reçue, celui qui l'annonce ne l'est pas.==
+À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit le rouleau de [[Yeshaʿyahu|YəshaʿYāhū]] : il est envoyé « *proclamer une année* dekton *de* **YHWH** » (*Luc* 4:19). Peu après, il dit à ceux qui l'écoutent : « *aucun* **nāvīʾ** *n'est* dektos *dans sa patrie* » (*Luc* 4:24). ==L'année est bien reçue, celui qui l'annonce ne l'est pas.==
 
 L'adjectif (*dektos* / δεκτός) vient de *dekhomai*, « recevoir ». Il se dit de ce que l'on accepte volontiers.
 

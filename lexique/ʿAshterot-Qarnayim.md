@@ -26,7 +26,7 @@ C'est ici que la guerre des rois commence, à l'orient du lac du [[Galil|Gālīl
 
 Le lieu reviendra. Dans *Deutéronome* 1:4, une ville nommée [[ʿAshtarot|ʿAshtāřōth]] est celle où habite [[ʿOg|ʿŌg]], roi du [[Bashan|Bāshān]]. Et [[ʿOg|ʿŌg]] est, dit *Deutéronome* 3:11, « *le seul resté du reste des **řəfāʾīm*** ». ==Le même peuple, et presque le même nom de lieu, d'un livre à l'autre.==
 
-Ici, le texte écrit le nom de la déesse sans un mot de reproche : c'est une adresse, il la donne. Ailleurs, il parle autrement. « *Ôtez les [[ʿAshtarot|ʿAshtāřōth]] du milieu de vous* », dit [[Shemuʾel|Shəmūʾél]] au peuple (*1 Samuel* 7:3).
+Ici, le texte écrit le nom de la déesse sans un mot de reproche : c'est une adresse, il la donne. Ailleurs, il parle autrement. « *Ôtez les [[ʿAshtarot|ʿAshtāřōth]] du milieu de vous* », dit [[Shemuʾel|ShəmūʾÉl]] au peuple (*1 Samuel* 7:3).
 
 ## Voir aussi
 

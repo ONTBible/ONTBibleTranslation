@@ -1,4 +1,4 @@
-# Ḥănanyāhū, sař de ʿUzziyyāhū
+# ḤănanYāhū, sař de ʿUzziYYāhū
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Ḥănanyāhū* / חֲנַנְיָהוּ) veut dire « **YHWH** a montré sa faveur ».
+(*ḤănanYāhū* / חֲנַנְיָהוּ) veut dire « **YHWH** a montré sa faveur ».
 
 ## Au-dessus du scribe et de l'officier
 
-L'armée de [[ʿUzziyyahu|ʿUzziyyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], est bien organisée. [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél]] compte les hommes, [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū]] est leur officier. Tous deux travaillent sous la direction de Ḥănanyāhū, « *un des **sāřīm** du **mèlèkh*** », un de ses hauts chefs (*2 Chroniques* 26:11).
+L'armée de [[ʿUzziyyahu|ʿUzziYYāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], est bien organisée. [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl]] compte les hommes, [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū]] est leur officier. Tous deux travaillent sous la direction de ḤănanYāhū, « *un des **sāřīm** du **mèlèkh*** », un de ses hauts chefs (*2 Chroniques* 26:11).
 
 L'armée compte 307 500 hommes. Le **mèlèkh** leur fournit des boucliers, des lances, des casques, des cuirasses, des arcs et des pierres de fronde (*2 Chroniques* 26:13-14).
 
@@ -23,7 +23,7 @@ L'armée compte 307 500 hommes. Le **mèlèkh** leur fournit des boucliers, des 
 
 Une autre personne le porte.
 
-- [[Ḥananyahu-pere-de-Tsidqiyyahu|Ḥănanyāhū, père de Tsidqiyyāhū]]
+- [[Ḥananyahu-pere-de-Tsidqiyyahu|ḤănanYāhū, père de TsidqiYYāhū]]
 
 ## D'où nous le savons
 

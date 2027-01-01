@@ -11,7 +11,7 @@
 
 Un livre, à cette époque, est un rouleau. Pour lire, on tient les deux bouts et l'on écarte les mains. Ce geste, c'est (*anaptussō* / ἀναπτύσσω), dérouler, déplier.
 
-À [[Natsrat|Nātsəřath]], un jour de *shabbāth*, on tend un rouleau à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Et on lui remit un livre du* **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]*, et, l'ayant déroulé, il trouva l'endroit où il était écrit…* » (*Luc* 4:17). « Ouvrir » fait penser à des pages. Ici, il faut faire défiler le texte jusqu'au bon passage.
+À [[Natsrat|Nātsəřath]], un jour de *shabbāth*, on tend un rouleau à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Et on lui remit un livre du* **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]*, et, l'ayant déroulé, il trouva l'endroit où il était écrit…* » (*Luc* 4:17). « Ouvrir » fait penser à des pages. Ici, il faut faire défiler le texte jusqu'au bon passage.
 
 Le grec déplie aussi de cette façon des bras tendus, ou l'aile d'une armée qu'on étire. La Septante, la traduction grecque de la Bible hébraïque, a peu ce mot : cinq emplois comparés seulement.
 

@@ -1,4 +1,4 @@
-# ʾÈlyāsāf, fils de Lāʾél
+# ʾÈlyāsāf, fils de LāʾÉl
 
 ## Prononciation
 
@@ -19,13 +19,13 @@ Elles ont la charge de tout ce qui est tissu et cuir : les toiles, les couvertur
 
 ## Voir aussi
 
-Sa maison : [[Laʾel|Lāʾél]] son père.
+Sa maison : [[Laʾel|LāʾÉl]] son père.
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf, fils de Dəʿūʾél]]
+- [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf, fils de DəʿūʾÉl]]
 
 ## D'où nous le savons
 

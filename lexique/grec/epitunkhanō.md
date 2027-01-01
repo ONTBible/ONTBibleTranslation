@@ -13,7 +13,7 @@ Toucher le but qu'on visait : le grec dit (*epitunkhanō* / ἐπιτυγχάν�
 
 Deux fois, la chose obtenue était promise. [[ʾAvraham|ʾAvřāhām]], « *ayant patienté,* epetukhen *la promesse* » (*Hébreux* 6:15). D'autres, plus loin, « epetukhon *des promesses* » par la confiance (*Hébreux* 11:33).
 
-Le verbe sert aussi à dire l'échec. « *Ce que* [[Yisraʾel|Yisřāʾél]] *recherche, cela, il ne* l'epetukhen *pas* », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romains* 11:7). Et la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] dit à ceux qui convoitent et se battent : « *vous ne pouvez pas* epitukhein » (*Jacques* 4:2).
+Le verbe sert aussi à dire l'échec. « *Ce que* [[Yisraʾel|YisřāʾÉl]] *recherche, cela, il ne* l'epetukhen *pas* », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romains* 11:7). Et la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] dit à ceux qui convoitent et se battent : « *vous ne pouvez pas* epitukhein » (*Jacques* 4:2).
 
 ## D'où nous le savons
 

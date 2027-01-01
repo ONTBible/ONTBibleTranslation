@@ -14,13 +14,13 @@
 
 ## La ville d'une mère
 
-Le nom ne paraît qu'une fois. [[Yehoyaqim|Yəhōyāqīm]] devient roi de [[Yehudah|Yəhūdāh]] à vingt-cinq ans. Le texte donne alors le nom de sa mère : [[Zevudah|Zəvūdāh]], « *fille de [[Pedayah-pere-de-Zevudah|Pədāyāh]], de Řūmāh* » (*2 Rois* 23:36).
+Le nom ne paraît qu'une fois. [[Yehoyaqim|Yəhōyāqīm]] devient roi de [[Yehudah|Yəhūdāh]] à vingt-cinq ans. Le texte donne alors le nom de sa mère : [[Zevudah|Zəvūdāh]], « *fille de [[Pedayah-pere-de-Zevudah|PədāYāh]], de Řūmāh* » (*2 Rois* 23:36).
 
 On ne sait pas où c'était. On a proposé un lieu près de [[Shekhem|Shəkhèm]], un autre en [[Galil|Gālīl]], ou une ville de [[Yehudah|Yəhūdāh]] au nom presque pareil, [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]. Le texte ne tranche pas.
 
 ## Voir aussi
 
-Ses gens : [[Pedayah-pere-de-Zevudah|Pədāyāh]], [[Zevudah|Zəvūdāh]]. Le fils : [[Yehoyaqim|Yəhōyāqīm]].
+Ses gens : [[Pedayah-pere-de-Zevudah|PədāYāh]], [[Zevudah|Zəvūdāh]]. Le fils : [[Yehoyaqim|Yəhōyāqīm]].
 
 ## D'où nous le savons
 

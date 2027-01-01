@@ -16,7 +16,7 @@
 
 Řaḥam est le fils de [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], et le petit-fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]. Il est « *père de [[Yorqoʿam|Yořqŏʿām]]* » (*1 Chroniques* 2:44).
 
-Son nom contient les lettres qu'on trouve au milieu de Yəřaḥməʾél, « qu'**ʾÉl** ait compassion ». [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] est justement le frère de son ancêtre [[Kalev-fils-de-Ḥetsron|Kālév]]. Ce n'est peut-être qu'une rencontre. Le texte ne relève rien.
+Son nom contient les lettres qu'on trouve au milieu de YəřaḥməʾÉl, « qu'**ʾÉl** ait compassion ». [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] est justement le frère de son ancêtre [[Kalev-fils-de-Ḥetsron|Kālév]]. Ce n'est peut-être qu'une rencontre. Le texte ne relève rien.
 
 ## Voir aussi
 

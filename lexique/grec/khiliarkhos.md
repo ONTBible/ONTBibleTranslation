@@ -20,7 +20,7 @@ Dix-sept des vingt et un emplois sont dans les Actes, et presque tous suivent ce
 
 ### Les *sārīm* de milliers
 
-La Septante, la traduction grecque de la Bible hébraïque, n'offre que douze emplois comparés. Huit fois, l'hébreu a (*ʾèlèf* / אֶלֶף | *khiliarkhos* / χιλίαρχος), « mille ». Quand [[Shemuʾel|Shəmūʾél]] avertit le peuple de ce qu'un roi fera, il annonce des *sārīm*, des chefs « *de milliers* » et « *de cinquantaines* » (*1 Samuel* 8:12). Le grec serre les deux mots hébreux en un seul.
+La Septante, la traduction grecque de la Bible hébraïque, n'offre que douze emplois comparés. Huit fois, l'hébreu a (*ʾèlèf* / אֶלֶף | *khiliarkhos* / χιλίαρχος), « mille ». Quand [[Shemuʾel|ShəmūʾÉl]] avertit le peuple de ce qu'un roi fera, il annonce des *sārīm*, des chefs « *de milliers* » et « *de cinquantaines* » (*1 Samuel* 8:12). Le grec serre les deux mots hébreux en un seul.
 
 Dans l'Apocalypse, ces chefs se cachent dans les grottes avec les rois, les riches et les esclaves (*Apocalypse* 6:15).
 

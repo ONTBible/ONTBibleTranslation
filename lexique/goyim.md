@@ -10,13 +10,13 @@
 
 Řivqāh est enceinte, et ça se bouscule en elle. Elle va interroger **YHWH**. La réponse compte des peuples là où elle porte des enfants : « *deux* gōyim *sont dans ton ventre* » (*Genèse* 25:23). Au verset suivant, ce sont des jumeaux.
 
-Les *gōyim* (*gōyim* / גּוֹיִם), ce sont ==des peuples entiers==, et le texte les compte volontiers. Il y en a sept dans le pays où Yisřāʾél doit entrer, nommés un par un (*Deutéronome* 7:1). Après le **mabbūl**, ils se partagent l'**ʾèřèts** : « *de ces-là se séparèrent les* gōyim *dans* l'**ʾèřèts** » (*Genèse* 10:32).
+Les *gōyim* (*gōyim* / גּוֹיִם), ce sont ==des peuples entiers==, et le texte les compte volontiers. Il y en a sept dans le pays où YisřāʾÉl doit entrer, nommés un par un (*Deutéronome* 7:1). Après le **mabbūl**, ils se partagent l'**ʾèřèts** : « *de ces-là se séparèrent les* gōyim *dans* l'**ʾèřèts** » (*Genèse* 10:32).
 
 Le mot est bien plus souvent au pluriel qu'au singulier : 429 fois contre 127.
 
 ## Le singulier
 
-**gōy**, sa fiche dit ce qui fait un peuple, et pourquoi Yisřāʾél en est un aussi.
+**gōy**, sa fiche dit ce qui fait un peuple, et pourquoi YisřāʾÉl en est un aussi.
 
 ## D'où nous le savons
 

@@ -13,15 +13,15 @@
 
 ## Deux hommes de là-bas
 
-Le premier s'appelle [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]]. Il a la charge des ânesses de [[Dawid|Dāwid]] (*1 Chroniques* 27:30).
+Le premier s'appelle [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū]]. Il a la charge des ânesses de [[Dawid|Dāwid]] (*1 Chroniques* 27:30).
 
-Le second vit des siècles plus tard. [[Yadon|Yādōn]] répare la muraille de [[Yerushalayim|Yəřūshālayim]], à côté de [[Melatyah|Məlatyāh]] et d'hommes de [[Givʿon|Givʿōn]] et de [[Mitspah|Mitspāh]] (*Néhémie* 3:7).
+Le second vit des siècles plus tard. [[Yadon|Yādōn]] répare la muraille de [[Yerushalayim|Yəřūshālayim]], à côté de [[Melatyah|MəlatYāh]] et d'hommes de [[Givʿon|Givʿōn]] et de [[Mitspah|Mitspāh]] (*Néhémie* 3:7).
 
 Ces deux villes sont proches l'une de l'autre, dans le pays de [[Binyamin|Binyāmin]]. Méřonoth n'était peut-être pas loin. On n'a pas retrouvé son emplacement.
 
 ## Voir aussi
 
-Ses deux hommes : [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]] et [[Yadon|Yādōn]].
+Ses deux hommes : [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū]] et [[Yadon|Yādōn]].
 
 ## D'où nous le savons
 

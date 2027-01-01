@@ -1,4 +1,4 @@
-# Təvalyāhū
+# TəvalYāhū
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*Təvalyāhū* / טְבַלְיָהוּ) veut dire « **YHWH** a plongé dans l'eau », c'est-à-dire lavé, purifié.
+(*TəvalYāhū* / טְבַלְיָהוּ) veut dire « **YHWH** a plongé dans l'eau », c'est-à-dire lavé, purifié.
 
 ## Troisième fils de Ḥosāh
 
-Ce nom ne se lit qu'une fois dans la Bible. Il est au milieu d'une courte liste : les fils de [[Ḥosah|Ḥosāh]], portiers de la famille de [[Merari|Məřāřī]]. Təvalyāhū est le troisième (*1 Chroniques* 26:11). Le sort a donné à cette maison la porte de l'occident, près du chemin qui monte (*1 Chroniques* 26:16). Quatre gardes se tiennent sur cette route, et deux à un endroit appelé [[Parbar|Pařbāř]], qu'on ne sait plus situer (*1 Chroniques* 26:18).
+Ce nom ne se lit qu'une fois dans la Bible. Il est au milieu d'une courte liste : les fils de [[Ḥosah|Ḥosāh]], portiers de la famille de [[Merari|Məřāřī]]. TəvalYāhū est le troisième (*1 Chroniques* 26:11). Le sort a donné à cette maison la porte de l'occident, près du chemin qui monte (*1 Chroniques* 26:16). Quatre gardes se tiennent sur cette route, et deux à un endroit appelé [[Parbar|Pařbāř]], qu'on ne sait plus situer (*1 Chroniques* 26:18).
 
 ## Voir aussi
 
 Sa maison : [[Ḥosah|Ḥosāh]] son père.
 
-Ses frères : [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]] et [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]].
+Ses frères : [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]] et [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]].
 
 ## D'où nous le savons
 

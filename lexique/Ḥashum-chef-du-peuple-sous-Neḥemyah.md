@@ -1,4 +1,4 @@
-# Ḥāshum, chef du peuple sous Nəḥèmyāh
+# Ḥāshum, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 

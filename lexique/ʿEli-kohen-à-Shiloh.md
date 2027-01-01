@@ -14,7 +14,7 @@
 
 ʿÉlī est **kohén** à [[Shiloh]] : il sert dans la maison de **YHWH**, où l'on garde le coffre qui marque la présence de Dieu. On le voit presque toujours assis.
 
-Une femme prie, et seules ses lèvres bougent. Il la croit ivre et la gronde : « *Jusqu'à quand seras-tu ivre ?* » (*1 Samuel* 1:14). [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] lui répond qu'elle n'a rien bu, qu'elle vide sa **nèfèsh**, tout son être, devant **YHWH**. ʿÉlī change aussitôt de ton : « *Va en **shālōm*** », va en paix (*1 Samuel* 1:17). Elle aura un fils, [[Shemuʾel|Shəmūʾél]], et elle le lui confiera tout petit.
+Une femme prie, et seules ses lèvres bougent. Il la croit ivre et la gronde : « *Jusqu'à quand seras-tu ivre ?* » (*1 Samuel* 1:14). [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] lui répond qu'elle n'a rien bu, qu'elle vide sa **nèfèsh**, tout son être, devant **YHWH**. ʿÉlī change aussitôt de ton : « *Va en **shālōm*** », va en paix (*1 Samuel* 1:17). Elle aura un fils, [[Shemuʾel|ShəmūʾÉl]], et elle le lui confiera tout petit.
 
 ## Des fils qu'il n'arrête pas
 
@@ -24,15 +24,15 @@ Un homme de **ʾĔlohīm** vient alors le trouver. ʿÉlī, dit-il, a honoré se
 
 ## La voix dans la nuit
 
-ʿÉlī ne voit presque plus. Une nuit, le petit [[Shemuʾel|Shəmūʾél]] accourt : « *Me voici, tu m'as appelé* ». ʿÉlī n'a pas appelé. L'enfant revient deux fois. ==Le vieil homme comprend, le premier, que c'est **YHWH** qui appelle l'enfant==, et il lui apprend quoi répondre : « *Parle, **YHWH**, car ton serviteur écoute* » (*1 Samuel* 3:9).
+ʿÉlī ne voit presque plus. Une nuit, le petit [[Shemuʾel|ShəmūʾÉl]] accourt : « *Me voici, tu m'as appelé* ». ʿÉlī n'a pas appelé. L'enfant revient deux fois. ==Le vieil homme comprend, le premier, que c'est **YHWH** qui appelle l'enfant==, et il lui apprend quoi répondre : « *Parle, **YHWH**, car ton serviteur écoute* » (*1 Samuel* 3:9).
 
-Le message est contre lui : sa maison est jugée, parce qu'il savait et n'a pas retenu ses fils. Au matin, il oblige [[Shemuʾel|Shəmūʾél]] à tout lui dire. Puis il répond : « *Il est **YHWH** ; qu'il fasse ce qui est **tōv** à ses yeux* » (*1 Samuel* 3:18).
+Le message est contre lui : sa maison est jugée, parce qu'il savait et n'a pas retenu ses fils. Au matin, il oblige [[Shemuʾel|ShəmūʾÉl]] à tout lui dire. Puis il répond : « *Il est **YHWH** ; qu'il fasse ce qui est **tōv** à ses yeux* » (*1 Samuel* 3:18).
 
 ## Le jour où le coffre est pris
 
-Les [[Pelishtim|Pəlishtīm]], le peuple de la côte, font la guerre à [[Yisraʾel|Yisřāʾél]]. On emporte le coffre au combat, et les fils d'ʿÉlī partent avec lui. ʿÉlī a quatre-vingt-dix-huit ans et il est aveugle. Assis au bord de la route, il attend, « *car son **lév** tremblait pour le coffre de **ʾĔlohīm*** » (*1 Samuel* 4:13).
+Les [[Pelishtim|Pəlishtīm]], le peuple de la côte, font la guerre à [[Yisraʾel|YisřāʾÉl]]. On emporte le coffre au combat, et les fils d'ʿÉlī partent avec lui. ʿÉlī a quatre-vingt-dix-huit ans et il est aveugle. Assis au bord de la route, il attend, « *car son **lév** tremblait pour le coffre de **ʾĔlohīm*** » (*1 Samuel* 4:13).
 
-Un homme arrive en courant. L'armée est en fuite, tes deux fils sont morts, le coffre est pris. Au mot « coffre », ʿÉlī tombe de son siège à la renverse et se brise la nuque. Il avait jugé [[Yisraʾel|Yisřāʾél]] quarante ans (*1 Samuel* 4:18).
+Un homme arrive en courant. L'armée est en fuite, tes deux fils sont morts, le coffre est pris. Au mot « coffre », ʿÉlī tombe de son siège à la renverse et se brise la nuque. Il avait jugé [[Yisraʾel|YisřāʾÉl]] quarante ans (*1 Samuel* 4:18).
 
 ## Ce qui reste de sa maison
 

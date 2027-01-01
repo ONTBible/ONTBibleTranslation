@@ -23,7 +23,7 @@ Un seul verset les nomme, et il ==ne parle pas d'eux d'abord, mais de qui les no
 
 ### Trois fois la même phrase
 
-Le verset fait partie d'un passage qui ==répète trois fois le même geste==, pour trois peuples voisins d'[[Yisřāʾél]] :
+Le verset fait partie d'un passage qui ==répète trois fois le même geste==, pour trois peuples voisins d'[[YisřāʾÉl]] :
 
 - [[Mōʾāv]] a pris le pays des [[ʾÉmīm]], que les [[Moʾav|Mōʾāvīm]] nommaient ainsi ;
 - les fils d'[[ʿAmmōn]] ont pris celui des Zamzummīm ;

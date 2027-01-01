@@ -1,4 +1,4 @@
-# Lèmèkh, fils de Məthūshāʾél
+# Lèmèkh, fils de MəthūshāʾÉl
 
 ## Prononciation
 
@@ -39,7 +39,7 @@ Le corpus ne dit pas que l'un cause l'autre. Il les pose côte à côte, et se t
 
 Le même **shém**, porté par un autre : le [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] de la ligne de [[Shet|Shéth]], père de [[Noaḥ]] — celui qui nomme son fils en disant qu'il les **nāḥam**era. Le texte hébreu ne dit rien de la rencontre des deux noms. Mais les nombres se répondent : l'un se veut vengé « *soixante-dix-sept fois* », l'autre vit sept cent soixante-dix-sept ans (*Genèse* 5:31). Et un maître ancien a fait se rejoindre les deux maisons. Rabbi Abba bar Kahana dit que [[Naʿamah|Naʿămāh]], la fille de celui-ci, devint l'**ʾishshāh** de [[Noaḥ]], le fils de l'autre. D'autres maîtres n'étaient pas d'accord. ==Pour Rabbi Abba, les deux lignées finissent dans la même arche.==
 
-Sa maison : [[Metoushaʾel|Məthūshāʾél]] son père, [[ʿĀdāh]] et [[Tsillāh]] ses **nāshīm**, et leurs quatre enfants.
+Sa maison : [[Metoushaʾel|MəthūshāʾÉl]] son père, [[ʿĀdāh]] et [[Tsillāh]] ses **nāshīm**, et leurs quatre enfants.
 
 Ce que son chant touche : le signe posé sur [[Qayin]], et le *ḥāmās* qui remplira la Terre avant le **mabbūl**.
 

@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Qèdèsh* / קֶדֶשׁ). Le nom vient de la même racine que **qodèsh**, « mis à part ». C'était sans doute un lieu mis à part pour un dieu, avant même l'arrivée d'[[Yisraʾel|Yisřāʾél]].
+(*Qèdèsh* / קֶדֶשׁ). Le nom vient de la même racine que **qodèsh**, « mis à part ». C'était sans doute un lieu mis à part pour un dieu, avant même l'arrivée d'[[Yisraʾel|YisřāʾÉl]].
 
 ## Une ville où l'on est à l'abri
 
@@ -27,7 +27,7 @@ Elle se lève et l'accompagne à Qèdèsh. C'est là qu'il rassemble ses hommes 
 
 ## La fin
 
-Au temps de [[Peqaḥ|Pèqaḥ]], roi d'[[Yisraʾel|Yisřāʾél]], [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], roi d'[[ʾAssur|ʾAshshūř]], prend Qèdèsh avec tout le pays de [[Naftali|Naftālī]]. Il emmène les habitants chez lui (*2 Rois* 15:29).
+Au temps de [[Peqaḥ|Pèqaḥ]], roi d'[[Yisraʾel|YisřāʾÉl]], [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], roi d'[[ʾAssur|ʾAshshūř]], prend Qèdèsh avec tout le pays de [[Naftali|Naftālī]]. Il emmène les habitants chez lui (*2 Rois* 15:29).
 
 On la reconnaît à Tel Kedesh, une butte tout près de la frontière du Liban. Des fouilles y ont dégagé un très grand bâtiment, bien plus récent que ces récits.
 

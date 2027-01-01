@@ -10,7 +10,7 @@
 
 Une douleur qui ne laisse pas un moment de répit, voilà l'un des deux emplois. *Dialeipō* veut dire laisser un intervalle, faire une pause. Avec le *a-* qui nie, (*adialeiptos* / ἀδιάλειπτος) se dit de ce qui ==ne laisse pas de trou==.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] pense à son peuple, [[Yisraʾel|Yisřāʾél]], et il écrit : « *j'ai une grande tristesse, et une douleur* adialeiptos *dans mon* **lév** » (*Romains* 9:2).
+[[Shaʾul-de-Tarsos|Shāʾūl]] pense à son peuple, [[Yisraʾel|YisřāʾÉl]], et il écrit : « *j'ai une grande tristesse, et une douleur* adialeiptos *dans mon* **lév** » (*Romains* 9:2).
 
 L'autre emploi est tendre. Il écrit à [[Timoteos|Timotheos]] : « *je garde de toi un souvenir* adialeiptos *dans mes demandes, nuit et jour* » (*2 Timothée* 1:3). Le même adjectif sert donc pour une peine et pour une affection. « Continuel » en rend l'idée ; le grec y ajoute l'image de l'intervalle absent.
 

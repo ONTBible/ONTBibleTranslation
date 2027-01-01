@@ -1,4 +1,4 @@
-# Yaddūaʿ, chef du peuple sous Nəḥèmyāh
+# Yaddūaʿ, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 

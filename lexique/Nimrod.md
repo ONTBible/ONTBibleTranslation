@@ -32,7 +32,7 @@ Entre les deux, le texte cite un dicton : « *comme* Nimřod, **gibbōř** *de 
 
 Il règne d'abord en [[Shinʿāř]], sur [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] et [[Kalneh|Kalnéh]]. Ensuite, la phrase a deux lectures. « *De cette terre sortit* [[ʾAssur|ʾAshshūř]] » : est-ce [[ʾAssur|ʾAshshūř]] qui en sort, ou est-ce Nimřod qui sort vers [[ʾAssur|ʾAshshūř]] ? La plupart des lecteurs entendent la seconde. C'est alors lui qui bâtit [[Ninweh|Nīnəwéh]] et [[Kelaḥ|Kèlaḥ]].
 
-==[[Bavel|Bāvèl]] et [[ʾAssur|ʾAshshūř]] sont les deux puissances qui briseront un jour [[Yisraʾel|Yisřāʾél]] et [[Yehudah|Yəhūdāh]].== La table des peuples les nomme ici, à leur fondation, sans un mot contre elles. Un **nāvīʾ** s'en souviendra : *Mīkhāh* appelle [[ʾAssur|ʾAshshūř]] « *la terre de* Nimřod » (Michée 5:5 (5:6)).
+==[[Bavel|Bāvèl]] et [[ʾAssur|ʾAshshūř]] sont les deux puissances qui briseront un jour [[Yisraʾel|YisřāʾÉl]] et [[Yehudah|Yəhūdāh]].== La table des peuples les nomme ici, à leur fondation, sans un mot contre elles. Un **nāvīʾ** s'en souviendra : *Mīkhāh* appelle [[ʾAssur|ʾAshshūř]] « *la terre de* Nimřod » (Michée 5:5 (5:6)).
 
 ## Voir aussi
 

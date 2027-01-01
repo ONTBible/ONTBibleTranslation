@@ -1,4 +1,4 @@
-# ʾĂdoniyyāhū de la tribu de Léwī
+# ʾĂdoniYYāhū de la tribu de Léwī
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*ʾĂdoniyyāhū* / אֲדֹנִיָּהוּ) veut dire « **YHWH** est mon maître ».
+(*ʾĂdoniYYāhū* / אֲדֹנִיָּהוּ) veut dire « **YHWH** est mon maître ».
 
 ## Trois noms qui se ressemblent
 
-ʾĂdoniyyāhū est un des neuf hommes de [[Lewi|Léwī]] envoyés enseigner dans les villes de [[Yehudah|Yəhūdāh]]. Juste après lui viennent [[Toviyyahu|Tōviyyāhū]], puis [[Tov-ʾAdoniyyah|Tōv ʾĂdoniyyāh]] (*2 Chroniques* 17:8). Le troisième nom semble fait avec les deux premiers. Certains se demandent donc s'il ne vient pas d'une erreur de copie. ʾĂdoniyyāhū, lui, porte le nom d'un fils de [[Dawid|Dāwid]] qui avait voulu prendre la place de [[Shelomoh|Shəlomoh]] (*1 Rois* 1:5).
+ʾĂdoniYYāhū est un des neuf hommes de [[Lewi|Léwī]] envoyés enseigner dans les villes de [[Yehudah|Yəhūdāh]]. Juste après lui viennent [[Toviyyahu|TōviYYāhū]], puis [[Tov-ʾAdoniyyah|Tōv ʾĂdoniYYāh]] (*2 Chroniques* 17:8). Le troisième nom semble fait avec les deux premiers. Certains se demandent donc s'il ne vient pas d'une erreur de copie. ʾĂdoniYYāhū, lui, porte le nom d'un fils de [[Dawid|Dāwid]] qui avait voulu prendre la place de [[Shelomoh|Shəlomoh]] (*1 Rois* 1:5).
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[ʾAdoniyyah|ʾĂdoniyyāh, fils de Dāwid]]
+- [[ʾAdoniyyah|ʾĂdoniYYāh, fils de Dāwid]]
 
 ## D'où nous le savons
 

@@ -12,7 +12,7 @@
 
 Une figue cueillie au bon moment est (*hōraios* / ὡραῖος). Le mot vient d'*hōra*, la saison. Il se dit des fruits mûrs, de l'agneau d'un an, du poisson salé quand il faut. De là, il est passé à la beauté : ==est beau ce qui est à son heure.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie en citant [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Comme ils sont* hōraioi, *les pieds de ceux qui annoncent les bonnes choses !* » (*Romains* 10:15). L'hébreu dit que ces pieds sont beaux sur les montagnes (*Ésaïe* 52:7). Le grec peut y ajouter qu'ils arrivent à temps.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie en citant [[Yeshaʿyahu|YəshaʿYāhū]] : « *Comme ils sont* hōraioi, *les pieds de ceux qui annoncent les bonnes choses !* » (*Romains* 10:15). L'hébreu dit que ces pieds sont beaux sur les montagnes (*Ésaïe* 52:7). Le grec peut y ajouter qu'ils arrivent à temps.
 
 Une porte du Temple porte aussi ce nom, *Hōraia*, « la Belle ». Chaque jour, on dépose devant elle un homme boiteux de naissance, pour qu'il demande l'aumône (*Actes* 3:2).
 

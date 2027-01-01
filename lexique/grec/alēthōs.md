@@ -17,7 +17,7 @@
 
 ### Le mot de celui qui reconnaît
 
-Il sort souvent de la bouche de quelqu'un qui vient de comprendre qui est en face de lui. Dans la barque, après la tempête : « Alēthōs, *tu es fils* d'**ʾĔlohīm** » (*Matthieu* 14:33). Quand [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] s'approche, c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui le dit de lui : « *Voici* alēthōs *un homme* d'[[Yisraʾel|Yisřāʾél]], *en qui il n'y a pas de ruse* » (*Jean* 1:47).
+Il sort souvent de la bouche de quelqu'un qui vient de comprendre qui est en face de lui. Dans la barque, après la tempête : « Alēthōs, *tu es fils* d'**ʾĔlohīm** » (*Matthieu* 14:33). Quand [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] s'approche, c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui le dit de lui : « *Voici* alēthōs *un homme* d'[[Yisraʾel|YisřāʾÉl]], *en qui il n'y a pas de ruse* » (*Jean* 1:47).
 
 Il peut aussi accuser. Dans la cour, la nuit de l'arrestation, on dit à [[Kefaʾ|Kéfāʾ]] : « Alēthōs *tu es des leurs* » (*Marc* 14:70). Son parler l'a trahi. Les accusateurs ont raison, et c'est lui qui ment.
 

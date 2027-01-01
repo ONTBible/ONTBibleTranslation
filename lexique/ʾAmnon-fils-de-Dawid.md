@@ -14,7 +14,7 @@
 
 ## Le premier-né
 
-ʾAmnōn est l'aîné des fils de [[Dawid|Dāwid]]. Il est né à [[Ḥevron|Ḥèvřōn]], avant que son père règne sur tout [[Yisraʾel|Yisřāʾél]]. Sa mère est [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], de Yizřəʿèʾl (*2 Samuel* 3:2).
+ʾAmnōn est l'aîné des fils de [[Dawid|Dāwid]]. Il est né à [[Ḥevron|Ḥèvřōn]], avant que son père règne sur tout [[Yisraʾel|YisřāʾÉl]]. Sa mère est [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], de YizřəʿÈʾl (*2 Samuel* 3:2).
 
 ## Une fausse maladie
 
@@ -24,7 +24,7 @@ Son demi-frère [[ʾAvshalom|ʾAvshālōm]] a une sœur très belle, [[Tamar-fil
 
 ## Le crime
 
-Il la saisit. Elle le supplie : « *Non, mon frère, ne me fais pas violence. Cela ne se fait pas en [[Yisraʾel|Yisřāʾél]]* » (*2 Samuel* 13:12). Elle lui dit de parler plutôt au **mèlèkh**. ==Il ne veut pas l'écouter, et il la viole.==
+Il la saisit. Elle le supplie : « *Non, mon frère, ne me fais pas violence. Cela ne se fait pas en [[Yisraʾel|YisřāʾÉl]]* » (*2 Samuel* 13:12). Elle lui dit de parler plutôt au **mèlèkh**. ==Il ne veut pas l'écouter, et il la viole.==
 
 Aussitôt après, il se met à la haïr, plus fort qu'il ne l'avait aimée. « *Lève-toi, va-t'en* », lui dit-il (*2 Samuel* 13:15). Elle répond que la chasser est encore pire. Il appelle son serviteur, la fait jeter dehors et fait fermer la porte derrière elle.
 
@@ -42,7 +42,7 @@ On annonce d'abord à [[Dawid|Dāwid]] que tous ses fils sont morts. C'est [[Yon
 
 Ses parents : [[Dawid|Dāwid]] son père et [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]] sa mère.
 
-Ses frères et sœurs : [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] et [[Nefeg-fils-de-Dawid|Nèfèg]], et d'autres.
+Ses frères et sœurs : [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] et [[Nefeg-fils-de-Dawid|Nèfèg]], et d'autres.
 
 ## Le même nom
 

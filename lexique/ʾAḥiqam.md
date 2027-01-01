@@ -15,7 +15,7 @@
 
 ## Une visite qui fait peur
 
-Un livre a été trouvé dans le temple. [[Yoʾshiyyahu|Yoʾshiyyāhū]], le **mèlèkh**, comprend que la colère de **YHWH** est grande contre [[Yehudah|Yəhūdāh]]. Il ordonne à cinq hommes : « *Allez, consultez **YHWH** pour moi* » (*2 Rois* 22:13). ʾĂḥīqām est nommé juste après le **kohén**.
+Un livre a été trouvé dans le temple. [[Yoʾshiyyahu|YoʾshiYYāhū]], le **mèlèkh**, comprend que la colère de **YHWH** est grande contre [[Yehudah|Yəhūdāh]]. Il ordonne à cinq hommes : « *Allez, consultez **YHWH** pour moi* » (*2 Rois* 22:13). ʾĂḥīqām est nommé juste après le **kohén**.
 
 Ils vont chez [[Ḥuldah|Ḥuldāh]] et reviennent avec sa réponse. Le malheur viendra sur [[Yerushalayim|Yəřūshālayim]], mais pas du vivant de ce **mèlèkh**.
 
@@ -23,25 +23,25 @@ Dans la même liste, il y a « *ʾĂḥīqām, fils de [[Shafan-fils-d-ʾAtsaly
 
 ## Sa main protège un homme
 
-Des années passent. [[Yirmeyahu|Yiřməyāhū]] annonce, dans la cour du temple, que cette maison sera détruite. On le saisit : « *Tu mourras* » (*Jérémie* 26:8). Le danger est réel. Un autre **nāvīʾ**, [[ʾUriyyahu|ʾŪřiyyāhū]], a dit les mêmes choses, et le **mèlèkh** l'a fait tuer.
+Des années passent. [[Yirmeyahu|YiřməYāhū]] annonce, dans la cour du temple, que cette maison sera détruite. On le saisit : « *Tu mourras* » (*Jérémie* 26:8). Le danger est réel. Un autre **nāvīʾ**, [[ʾUriyyahu|ʾŪřiYYāhū]], a dit les mêmes choses, et le **mèlèkh** l'a fait tuer.
 
-==« *La main d'ʾĂḥīqām, fils de [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], fut avec [[Yirmeyahu|Yiřməyāhū]]* »==, pour qu'on ne le livre pas au peuple (*Jérémie* 26:24). Le verset n'explique pas comment il s'y prend. On devine un homme dont la parole compte à [[Yerushalayim|Yəřūshālayim]].
+==« *La main d'ʾĂḥīqām, fils de [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], fut avec [[Yirmeyahu|YiřməYāhū]]* »==, pour qu'on ne le livre pas au peuple (*Jérémie* 26:24). Le verset n'explique pas comment il s'y prend. On devine un homme dont la parole compte à [[Yerushalayim|Yəřūshālayim]].
 
-## Le père de Gədalyāhū
+## Le père de GədalYāhū
 
-Après cela, ʾĂḥīqām n'agit plus. Mais son nom revient seize fois, toujours derrière celui de son fils : « [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]*, fils d'ʾĂḥīqām* ».
+Après cela, ʾĂḥīqām n'agit plus. Mais son nom revient seize fois, toujours derrière celui de son fils : « [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]*, fils d'ʾĂḥīqām* ».
 
-[[Yerushalayim|Yəřūshālayim]] est tombée. [[Nevukhadnettsar|Nəvūkhadnètstsař]] confie à [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] les gens qui restent dans le pays (*2 Rois* 25:22). [[Yirmeyahu|Yiřməyāhū]], enfin libre, va vivre auprès de lui à [[Mitspah|Mitspāh]] (*Jérémie* 40:6). Le père avait sauvé le **nāvīʾ** ; le fils l'accueille.
+[[Yerushalayim|Yəřūshālayim]] est tombée. [[Nevukhadnettsar|Nəvūkhadnètstsař]] confie à [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] les gens qui restent dans le pays (*2 Rois* 25:22). [[Yirmeyahu|YiřməYāhū]], enfin libre, va vivre auprès de lui à [[Mitspah|Mitspāh]] (*Jérémie* 40:6). Le père avait sauvé le **nāvīʾ** ; le fils l'accueille.
 
-Cela dure peu. [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], un homme de la famille royale, vient manger chez [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], puis il le tue à l'épée (*Jérémie* 41:1-2). Le texte ne dit pas si ʾĂḥīqām était encore en vie.
+Cela dure peu. [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]], un homme de la famille royale, vient manger chez [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], puis il le tue à l'épée (*Jérémie* 41:1-2). Le texte ne dit pas si ʾĂḥīqām était encore en vie.
 
 ## Voir aussi
 
 Sa maison : [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] son père.
 
-Ses frères : [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] et [[Gemaryahu|Gəmařyāhū]].
+Ses frères : [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] et [[Gemaryahu|GəmařYāhū]].
 
-Son fils : [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]].
+Son fils : [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]].
 
 ## D'où nous le savons
 

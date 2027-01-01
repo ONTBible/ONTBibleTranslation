@@ -14,7 +14,7 @@ Au premier siècle, Flavius Josèphe y voyait les Scythes, des cavaliers des ste
 
 Dans la table des peuples, Māgōg est ==un nom dans une liste==. Il est le deuxième fils de [[Yafet|Yèfèth]] (*Genèse* 10:2), et rien d'autre n'est dit de lui, ni en bien ni en mal.
 
-Le nom revient chez *Yəḥèzqéʾl*, et tout change : « *tourne ta face vers [[Gog-du-pays-de-Magog|Gōg]], la terre du Māgōg* » (*Ézéchiel* 38:2). [[Gog-du-pays-de-Magog|Gōg]] est un chef. Il monte du fond du septentrion contre un pays qui vit tranquille, avec [[Gomer|Gomèř]] et [[Togarmah|Togařmāh]] dans ses troupes. Puis le feu tombe sur Māgōg lui-même (*Ézéchiel* 39:6).
+Le nom revient chez *YəḥèzqÉʾl*, et tout change : « *tourne ta face vers [[Gog-du-pays-de-Magog|Gōg]], la terre du Māgōg* » (*Ézéchiel* 38:2). [[Gog-du-pays-de-Magog|Gōg]] est un chef. Il monte du fond du septentrion contre un pays qui vit tranquille, avec [[Gomer|Gomèř]] et [[Togarmah|Togařmāh]] dans ses troupes. Puis le feu tombe sur Māgōg lui-même (*Ézéchiel* 39:6).
 
 ==Ne lis pas la liste à travers la vision.== Quand la table des peuples nomme Māgōg, elle ne parle pas encore de guerre. Elle présente une famille.
 
@@ -24,13 +24,13 @@ Le nom revient chez *Yəḥèzqéʾl*, et tout change : « *tourne ta face vers
 
 *Apocalypse* 20:8 écrit (*Magōg* / Μαγώγ). Le grec a une lettre pour chaque son de (*Māgōg* / מָגוֹג) : le nom passe sans rien perdre, et sans terminaison ajoutée.
 
-Le verset le joint à [[Gog-du-pays-de-Magog|Gōg]] par un simple « et ». Chez *Yəḥèzqéʾl*, c'était la terre d'où venait Gōg.
+Le verset le joint à [[Gog-du-pays-de-Magog|Gōg]] par un simple « et ». Chez *YəḥèzqÉʾl*, c'était la terre d'où venait Gōg.
 
 ## Voir aussi
 
 Sa maison : [[Yafet|Yèfèth]] son père ; ses frères [[Gomer|Gomèř]], [[Madai|Māday]], [[Yawan|Yāwān]], [[Tuval|Tūvāl]], [[Meshekh|Mèshèkh]] et [[Tiras|Tīřās]].
 
-Avec lui chez *Yəḥèzqéʾl* : [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Gomer|Gomèř]] et [[Togarmah|Togařmāh]].
+Avec lui chez *YəḥèzqÉʾl* : [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Gomer|Gomèř]] et [[Togarmah|Togařmāh]].
 
 ## D'où nous le savons
 

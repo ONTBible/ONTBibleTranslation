@@ -19,7 +19,7 @@ L'autre liste l'appelle *Ḥélèd*, avec le même père et le même village (*1
 
 ## Le dernier mois de l'année
 
-Ce Ḥèlday commande la douzième troupe de l'armée, celle du douzième mois : vingt-quatre mille hommes. Il descend d'[[ʿOtniʾel|ʿOthnīʾél]] (*1 Chroniques* 27:15). [[ʿOtniʾel|ʿOthnīʾél]] avait pris une ville au temps de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], puis délivré [[Yisraʾel|Yisřāʾél]]. La famille avait donc déjà donné un homme de guerre.
+Ce Ḥèlday commande la douzième troupe de l'armée, celle du douzième mois : vingt-quatre mille hommes. Il descend d'[[ʿOtniʾel|ʿOthnīʾÉl]] (*1 Chroniques* 27:15). [[ʿOtniʾel|ʿOthnīʾÉl]] avait pris une ville au temps de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], puis délivré [[Yisraʾel|YisřāʾÉl]]. La famille avait donc déjà donné un homme de guerre.
 
 ## Voir aussi
 

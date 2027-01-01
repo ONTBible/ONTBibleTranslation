@@ -1,4 +1,4 @@
-# Mīkhāʾél, chef de mille de Mənashshèh
+# MīkhāʾÉl, chef de mille de Mənashshèh
 
 ## Prononciation
 
@@ -9,26 +9,26 @@
 
 ## Le **Shém**
 
-(*Mīkhāʾél* / מִיכָאֵל) est une question : « Qui est comme **ʾÉl** ? » **ʾÉl** est un nom de Dieu.
+(*MīkhāʾÉl* / מִיכָאֵל) est une question : « Qui est comme **ʾÉl** ? » **ʾÉl** est un nom de Dieu.
 
 ## Contre la bande
 
-Mīkhāʾél commande mille hommes de la tribu de [[Menashsheh|Mənashshèh]]. Il rejoint [[Dawid|Dāwid]] qui rentre à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:21 (12:20)). Il arrive à temps. Lui et ses six compagnons aident [[Dawid|Dāwid]] « *contre la bande* » (*1 Chroniques* 12:22 (12:21)). Il s'agit sans doute des pillards [[ʿAmaleq|ʿĂmāléqī]]. Ils viennent de brûler [[Tsiqlag|Tsīqəlag]] et d'emmener les femmes et les enfants (*1 Samuel* 30:1-2). Après cela, les sept chefs deviennent des **sāřīm**, des chefs, dans l'armée de [[Dawid|Dāwid]].
+MīkhāʾÉl commande mille hommes de la tribu de [[Menashsheh|Mənashshèh]]. Il rejoint [[Dawid|Dāwid]] qui rentre à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:21 (12:20)). Il arrive à temps. Lui et ses six compagnons aident [[Dawid|Dāwid]] « *contre la bande* » (*1 Chroniques* 12:22 (12:21)). Il s'agit sans doute des pillards [[ʿAmaleq|ʿĂmāléqī]]. Ils viennent de brûler [[Tsiqlag|Tsīqəlag]] et d'emmener les femmes et les enfants (*1 Samuel* 30:1-2). Après cela, les sept chefs deviennent des **sāřīm**, des chefs, dans l'armée de [[Dawid|Dāwid]].
 
 ## Le même nom
 
 Dix autres personnes le portent.
 
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, fils d'ʾĂvīḥayil]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, fils de Baʿăséyāh]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, fils de Bəřiʿāh]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, fils de Yizřaḥyāh]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, fils de Yəhōshāfāt]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, fils de Yəshīshay]]
-- [[Mikhaʾel|Mīkhāʾél, le malʾākh]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, père de Səthūř]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, père de Zəvadyāh]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, père de ʿOmřī]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl, fils d'ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl, fils de BaʿăséYāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl, fils de Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl, fils de YizřaḥYāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl, fils de Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl, fils de Yəshīshay]]
+- [[Mikhaʾel|MīkhāʾÉl, le malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl, père de Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl, père de ZəvadYāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl, père de ʿOmřī]]
 
 ## D'où nous le savons
 

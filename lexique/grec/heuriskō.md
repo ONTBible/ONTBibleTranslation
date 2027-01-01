@@ -14,7 +14,7 @@
 
 Un homme a cent brebis. Il en perd une, laisse les autres et va derrière elle « *jusqu'à ce qu'il la* heurē » (*Luc* 15:4). Puis il la met sur ses épaules, tout joyeux. Trouver, c'est (*heuriskō* / εὑρίσκω). Notre « eurêka » en vient : « j'ai trouvé ».
 
-Le verbe répond d'abord à une recherche. « *Cherchez, et vous* heurēsete » (*Matthieu* 7:7). Mais on peut aussi trouver sans avoir cherché, et le même mot suffit. [[Shaʾul-de-Tarsos|Shāʾūl]] fait parler ainsi **YHWH**, d'après [[Yeshaʿyahu|Yəshaʿyāhū]] : « Heurethēn *parmi ceux qui ne me cherchaient pas* », c'est-à-dire « j'ai été trouvé » (*Romains* 10:20).
+Le verbe répond d'abord à une recherche. « *Cherchez, et vous* heurēsete » (*Matthieu* 7:7). Mais on peut aussi trouver sans avoir cherché, et le même mot suffit. [[Shaʾul-de-Tarsos|Shāʾūl]] fait parler ainsi **YHWH**, d'après [[Yeshaʿyahu|YəshaʿYāhū]] : « Heurethēn *parmi ceux qui ne me cherchaient pas* », c'est-à-dire « j'ai été trouvé » (*Romains* 10:20).
 
 ### Le verbe hébreu
 

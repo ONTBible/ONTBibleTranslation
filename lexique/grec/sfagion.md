@@ -12,7 +12,7 @@
 
 Le (*sfagion* / σφάγιον) est la bête qu'on égorge en offrande, la victime. Le grec l'emploie surtout au pluriel, *sfagia*. Il s'est dit aussi d'êtres humains, donnés en victimes pour leur pays.
 
-Devant ses juges, [[Stefanos]] cite les **nəvīʾīm** : « *M'avez-vous présenté des* sfagia *et des sacrifices, quarante ans dans le désert, maison* d'[[Yisraʾel|Yisřāʾél]] *?* » (*Actes* 7:42). La tournure grecque attend la réponse « non ». Dans l'hébreu d'*Amos* 5:25, le mot est *zəvāḥīm*, les sacrifices.
+Devant ses juges, [[Stefanos]] cite les **nəvīʾīm** : « *M'avez-vous présenté des* sfagia *et des sacrifices, quarante ans dans le désert, maison* d'[[Yisraʾel|YisřāʾÉl]] *?* » (*Actes* 7:42). La tournure grecque attend la réponse « non ». Dans l'hébreu d'*Amos* 5:25, le mot est *zəvāḥīm*, les sacrifices.
 
 ## D'où nous le savons
 

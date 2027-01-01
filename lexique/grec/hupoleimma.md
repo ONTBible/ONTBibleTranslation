@@ -11,7 +11,7 @@
 
 On enlève presque tout, et quelque chose demeure : c'est l'(*hupoleimma* / ὑπόλειμμα), le reste, du verbe *hupoleipō*, « laisser ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] : même si les fils d'[[Yisraʾel|Yisřāʾél]] sont comme le sable de la mer, « l'hupoleimma *sera sauvé* » (*Romains* 9:27). Le verset hébreu dit (*shəʾāř* / שְׁאָר | *hupoleimma* / ὑπόλειμμα), « un reste », et ce reste « reviendra » (*Ésaïe* 10:22). Le grec parle d'être sauvé là où l'hébreu parle de retour.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|YəshaʿYāhū]] : même si les fils d'[[Yisraʾel|YisřāʾÉl]] sont comme le sable de la mer, « l'hupoleimma *sera sauvé* » (*Romains* 9:27). Le verset hébreu dit (*shəʾāř* / שְׁאָר | *hupoleimma* / ὑπόλειμμα), « un reste », et ce reste « reviendra » (*Ésaïe* 10:22). Le grec parle d'être sauvé là où l'hébreu parle de retour.
 
 La phrase peut s'entendre de deux façons : seul un reste, ou bien un reste du moins.
 

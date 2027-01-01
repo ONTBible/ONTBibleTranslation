@@ -10,7 +10,7 @@
 
 À Athènes, le chemin qui grimpe vers l'Acropole est une (*anodos* / ἄνοδος) : *hodos*, « le chemin », et *ana*, « vers le haut ». Le mot se dit aussi d'un voyage vers l'intérieur des terres, et d'une étoile qui se lève. Platon l'emploie pour la **nèfèsh** qui s'élève vers ce que la pensée seule peut voir.
 
-[[Mikhaʾel|Mīkhāʾél]] prévient [[Shet|Shéth]] que son père n'a plus que trois jours à vivre. « *Quand sa* **nèfèsh** *sortira, tu vas contempler son* anodos, *redoutable* » (*Apocalypse de Moïse*, chapitre 13).
+[[Mikhaʾel|MīkhāʾÉl]] prévient [[Shet|Shéth]] que son père n'a plus que trois jours à vivre. « *Quand sa* **nèfèsh** *sortira, tu vas contempler son* anodos, *redoutable* » (*Apocalypse de Moïse*, chapitre 13).
 
 ## D'où nous le savons
 

@@ -24,7 +24,7 @@ Le récit y passe par des deuils et des naissances :
 
 - [[Řāḥél]] meurt en couches sur le chemin, et on l'enterre là ; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dresse une stèle sur sa tombe (*Genèse* 35:16-20) ;
 - une famine pousse [[ʾĔlīmèlèkh]] et [[Naʿomi|Noʿŏmī]] hors de ==la maison du pain== ; [[Naʿomi|Noʿŏmī]] y revient vide, avec [[Rut|Řūth]], au commencement de la moisson des orges (*Ruth* 1:1-22) ;
-- [[Shemuʾel|Shəmūʾél]] y vient oindre le plus jeune des fils de [[Yishai|Yishay]], celui qu'on avait laissé aux bêtes : [[Dāwid]] (*1 Samuel* 16:1-13).
+- [[Shemuʾel|ShəmūʾÉl]] y vient oindre le plus jeune des fils de [[Yishai|Yishay]], celui qu'on avait laissé aux bêtes : [[Dāwid]] (*1 Samuel* 16:1-13).
 
 ### L'eau de la porte
 
@@ -32,7 +32,7 @@ Des années plus tard, [[Dāwid]] est caché dans une grotte, et une garnison de
 
 ### La petite entre les milliers
 
-*Michée* 5:1 (5:2) s'adresse à elle : « *et toi, Béth Lèḥèm [[ʾEfratah|ʾÈfřāthāh]], petite pour compter parmi les milliers de* [[Yehudah|Yəhūdāh]], *de toi sortira pour moi celui qui gouvernera* [[Yisřāʾél]] *— et ses origines sont d'autrefois, des jours* d'**ʿōlām**. » *Matthieu* 2 cite ce verset pour la naissance de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ; *Luc* 2:4 appelle Béth Lèḥèm « *la ville de* [[Dāwid]] ». Et quand le roi fait tuer les enfants du bourg, *Matthieu* 2:18 reprend *Jérémie* 31:15 : ==[[Řāḥél]] pleure ses enfants== — celle qui est enterrée sur ce chemin.
+*Michée* 5:1 (5:2) s'adresse à elle : « *et toi, Béth Lèḥèm [[ʾEfratah|ʾÈfřāthāh]], petite pour compter parmi les milliers de* [[Yehudah|Yəhūdāh]], *de toi sortira pour moi celui qui gouvernera* [[YisřāʾÉl]] *— et ses origines sont d'autrefois, des jours* d'**ʿōlām**. » *Matthieu* 2 cite ce verset pour la naissance de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ; *Luc* 2:4 appelle Béth Lèḥèm « *la ville de* [[Dāwid]] ». Et quand le roi fait tuer les enfants du bourg, *Matthieu* 2:18 reprend *Jérémie* 31:15 : ==[[Řāḥél]] pleure ses enfants== — celle qui est enterrée sur ce chemin.
 
 ## En grec
 

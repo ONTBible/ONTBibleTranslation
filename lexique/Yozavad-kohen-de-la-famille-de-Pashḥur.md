@@ -13,7 +13,7 @@
 
 ## Deux versets, deux Yōzāvād
 
-Yōzāvād est un **kohén** de la famille de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. L'enquête sur les mariages avec des étrangères relève son nom, le cinquième sur six, après [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél]] (*Esdras* 10:22).
+Yōzāvād est un **kohén** de la famille de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. L'enquête sur les mariages avec des étrangères relève son nom, le cinquième sur six, après [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl]] (*Esdras* 10:22).
 
 Au verset suivant commence la liste des [[Lewi|Ləwiyyim]], les hommes de [[Lewi|Léwī]] qui aident les **kohănīm**. Elle s'ouvre sur un autre [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] (*Esdras* 10:23). Le texte les range bien dans deux groupes différents.
 
@@ -24,13 +24,13 @@ Dix autres personnes le portent.
 - [[Yozavad-de-Gederah|Yōzāvād de Gədéřāh]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād, Léwī marié à une étrangère]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād, chargé des travaux du dehors]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, chef des Ləwiyyim sous Yoʾshiyyāhū]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, chef des Ləwiyyim sous YoʾshiYYāhū]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād, fils de Shimʿāth]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād, fils de Yéshūaʿ]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād, premier du nom chez Mənashshèh]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād, qui explique la tōřāh]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād, second du nom chez Mənashshèh]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, surveillant sous Ḥizqiyyāhū]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 

@@ -15,7 +15,7 @@
 
 ## Trois heures plus tard
 
-Shappīřāʾ et [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], son mari, vendent un terrain. Il apporte aux envoyés de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] une partie du prix, comme si c'était tout. Elle le sait. [[Kefaʾ|Kéfāʾ]] lui reproche ce mensonge, et il tombe mort.
+Shappīřāʾ et [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], son mari, vendent un terrain. Il apporte aux envoyés de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] une partie du prix, comme si c'était tout. Elle le sait. [[Kefaʾ|Kéfāʾ]] lui reproche ce mensonge, et il tombe mort.
 
 Trois heures après, elle entre sans savoir ce qui s'est passé. [[Kefaʾ|Kéfāʾ]] lui demande si le terrain a bien été vendu à ce prix. « *Oui, à ce prix* », dit-elle (*Actes* 5:8). ==Elle tombe à son tour.== Les jeunes gens qui viennent d'enterrer son mari l'emportent et la mettent près de lui (*Actes* 5:10).
 
@@ -29,7 +29,7 @@ La fin du mot change selon la phrase, comme pour un nom grec.
 
 ## Voir aussi
 
-Son **ʾīsh** : [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]].
+Son **ʾīsh** : [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]].
 
 ## D'où nous le savons
 

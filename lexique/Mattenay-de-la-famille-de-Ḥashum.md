@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Mattənay* / מַתְּנַי) est une forme courte de Mattanyāh, « don de Yāh ». Yāh est une forme courte de **YHWH**.
+(*Mattənay* / מַתְּנַי) est une forme courte de MattanYāh, « don de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Le premier de Ḥāshum
 

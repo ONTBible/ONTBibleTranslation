@@ -14,7 +14,7 @@
 
 ## Un chef de Midyān
 
-Tsūř est à la tête de plusieurs clans de [[Midyan|Midyān]]. Sa fille [[Kozbi|Kozbī]] est tuée au camp de [[Yisraʾel|Yisřāʾél]], en même temps que [[Zimri-fils-de-Saluʾ|Zimřī]] (*Nombres* 25:15).
+Tsūř est à la tête de plusieurs clans de [[Midyan|Midyān]]. Sa fille [[Kozbi|Kozbī]] est tuée au camp de [[Yisraʾel|YisřāʾÉl]], en même temps que [[Zimri-fils-de-Saluʾ|Zimřī]] (*Nombres* 25:15).
 
 Peu après, la guerre éclate. Cinq **məlākhīm** de [[Midyan|Midyān]], des hommes qui y règnent, meurent au combat, et l'un d'eux s'appelle [[Tsur-melekh-de-Midyan|Tsūř]] (*Nombres* 31:8). Est-ce le père de [[Kozbi|Kozbī]] ? C'est bien possible, car le pays, le nom et le moment sont les mêmes. Mais le texte ne fait pas le lien.
 

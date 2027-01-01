@@ -1,4 +1,4 @@
-# Yəhōḥānān, fils de Məshèlèmyāhū
+# Yəhōḥānān, fils de MəshèlèmYāhū
 
 ## Prononciation
 
@@ -15,26 +15,26 @@
 
 ## Petits et grands au même tirage
 
-Pour donner les portes aux familles, on jette les sorts « *pour le petit comme pour le grand* », maison par maison (*1 Chroniques* 26:13). La maison de [[Meshelemyahu|Məshèlèmyāhū]] compte dix-huit hommes, et Yəhōḥānān en est le sixième fils (*1 Chroniques* 26:3). Celle de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] en a soixante-deux. Cela ne change rien au tirage. La petite maison obtient l'orient, le côté le plus gardé.
+Pour donner les portes aux familles, on jette les sorts « *pour le petit comme pour le grand* », maison par maison (*1 Chroniques* 26:13). La maison de [[Meshelemyahu|MəshèlèmYāhū]] compte dix-huit hommes, et Yəhōḥānān en est le sixième fils (*1 Chroniques* 26:3). Celle de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] en a soixante-deux. Cela ne change rien au tirage. La petite maison obtient l'orient, le côté le plus gardé.
 
 ## Voir aussi
 
-Sa maison : [[Meshelemyahu|Məshèlèmyāhū]] son père.
+Sa maison : [[Meshelemyahu|MəshèlèmYāhū]] son père.
 
-Ses frères : [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]] et [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Ses frères : [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]] et [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la famille de Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, chef d'armée de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, fils d'ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, fils de Tōviyyāh]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, fils de TōviYYāh]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, présent à la fête du mur]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, père de Yishmāʿéʾl]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, père de ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, père de YishmāʿÉʾl]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 

@@ -23,7 +23,7 @@ Il y a, dans le même livre, un autre [[ʿEval|ʿÉvāl]] : un petit-fils de [[S
 
 ## Voir aussi
 
-Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père. Ses voisins dans la liste : [[Diqlāh]] et [[ʾĂvīmāʾél]].
+Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père. Ses voisins dans la liste : [[Diqlāh]] et [[ʾĂvīmāʾÉl]].
 
 ## D'où nous le savons
 

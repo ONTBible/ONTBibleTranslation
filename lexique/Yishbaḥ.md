@@ -15,15 +15,15 @@
 
 Yishbaḥ est « *père de [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]* » (*1 Chroniques* 4:17). [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]] est une ville des montagnes de [[Yehudah|Yəhūdāh]]. Il en est donc le fondateur, ou l'ancêtre. Elle fut donnée plus tard aux **kohănīm**, ceux qui servent à l'autel (*Josué* 21:14). [[Dawid|Dāwid]] lui envoya une part de son butin (*1 Samuel* 30:28).
 
-Le verset dit « *elle conçut* » sans nommer la mère. C'est sans doute [[Bityah|Bithyāh]], la fille de [[Parʿoh-pere-de-Bityah|Pařʿoh]], que cite le verset suivant.
+Le verset dit « *elle conçut* » sans nommer la mère. C'est sans doute [[Bityah|BithYāh]], la fille de [[Parʿoh-pere-de-Bityah|Pařʿoh]], que cite le verset suivant.
 
 ## Voir aussi
 
-Ses parents : [[Mered|Mèřèd]] son père et [[Bityah|Bithyāh]] sa mère.
+Ses parents : [[Mered|Mèřèd]] son père et [[Bityah|BithYāh]] sa mère.
 
-Ses frères et sœurs : [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] et [[Yequtiʾel|Yəqūthīʾél]].
+Ses frères et sœurs : [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] et [[Yequtiʾel|YəqūthīʾÉl]].
 
-Sa **ʾishshāh** : [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+Sa **ʾishshāh** : [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 Son fils : [[Garmi|Gařmī]].
 

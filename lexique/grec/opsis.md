@@ -12,7 +12,7 @@ L'aspect de quelqu'un, tel qu'il s'offre au regard : c'est l'(*opsis* / ὄψι�
 
 Quand [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] sort du tombeau, c'est bien le visage : « *son* opsis *était enveloppée d'un linge* » (*Jean* 11:44). Mais quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond à ceux qui lui reprochent une guérison faite le jour du *shabbāth*, c'est l'apparence : « *Ne jugez pas selon* l'opsin » (*Jean* 7:24).
 
-La Septante, la traduction grecque de la Bible hébraïque, met le plus souvent ce mot sur (*mařʾèh* / מַרְאֶה | *opsis* / ὄψις), 18 fois sur 24 emplois comparés. ==Le *mařʾèh* est ce qui se voit de quelqu'un.== **YHWH** avertit [[Shemuʾel|Shəmūʾél]] devant un homme de haute taille : « *Ne regarde pas à son* mařʾèh » (*1 Samuel* 16:7).
+La Septante, la traduction grecque de la Bible hébraïque, met le plus souvent ce mot sur (*mařʾèh* / מַרְאֶה | *opsis* / ὄψις), 18 fois sur 24 emplois comparés. ==Le *mařʾèh* est ce qui se voit de quelqu'un.== **YHWH** avertit [[Shemuʾel|ShəmūʾÉl]] devant un homme de haute taille : « *Ne regarde pas à son* mařʾèh » (*1 Samuel* 16:7).
 
 ## D'où nous le savons
 

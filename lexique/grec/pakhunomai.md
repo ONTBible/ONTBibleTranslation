@@ -11,7 +11,7 @@
 
 Un corps engraisse, un jus de fruit se concentre, l'huile épaissit. Le grec dit de tout cela (*pakhunomai* / παχύνομαι), « devenir épais », de *pakhus*, « épais ». Il le dit aussi d'une intelligence qui s'alourdit, par exemple à force de trop manger.
 
-Les deux emplois d'ici sont la même phrase, prise à [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Car le* **lév** *de ce peuple* epakhunthē, *et de leurs oreilles ils ont entendu lourdement* » (*Matthieu* 13:15, *Actes* 28:27). Le **lév** est le lieu où l'on comprend et où l'on décide. ==Devenu épais, il ne comprend plus.==
+Les deux emplois d'ici sont la même phrase, prise à [[Yeshaʿyahu|YəshaʿYāhū]] : « *Car le* **lév** *de ce peuple* epakhunthē, *et de leurs oreilles ils ont entendu lourdement* » (*Matthieu* 13:15, *Actes* 28:27). Le **lév** est le lieu où l'on comprend et où l'on décide. ==Devenu épais, il ne comprend plus.==
 
 L'hébreu d'*Ésaïe* 6:10 est plus rude. C'est un ordre, donné à celui qu'on envoie parler : « *Rends gras le* **lév** *de ce peuple* ». La Septante, la traduction grecque, en avait déjà fait un constat, et c'est elle que les deux récits suivent : l'hébreu commande, le grec dit ce qui est arrivé.
 

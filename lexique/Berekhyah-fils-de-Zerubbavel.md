@@ -1,4 +1,4 @@
-# Bèřèkhyāh, fils de Zəřubbāvèl
+# BèřèkhYāh, fils de Zəřubbāvèl
 
 ## Prononciation
 
@@ -10,25 +10,25 @@
 
 ## Le **Shém**
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה). Le nom veut dire « Yāh bénit ». *Yāh* est une forme courte de **YHWH**.
+(*BèřèkhYāh* / בֶּרֶכְיָה). Le nom veut dire « Yāh bénit ». *Yāh* est une forme courte de **YHWH**.
 
 ## Au milieu des cinq
 
-Les enfants de [[Zerubbavel|Zəřubbāvèl]] sont donnés en deux groupes. Il y a d'abord deux fils et leur sœur. Puis viennent cinq autres noms, comptés à part : « *cinq* », dit la fin du verset (*1 Chroniques* 3:20). Bèřèkhyāh est le troisième de ces cinq. Le texte ne dit pas pourquoi on les sépare. Ils avaient peut-être une autre mère. À la même époque vit un autre [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], le père du **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] (*Zacharie* 1:1).
+Les enfants de [[Zerubbavel|Zəřubbāvèl]] sont donnés en deux groupes. Il y a d'abord deux fils et leur sœur. Puis viennent cinq autres noms, comptés à part : « *cinq* », dit la fin du verset (*1 Chroniques* 3:20). BèřèkhYāh est le troisième de ces cinq. Le texte ne dit pas pourquoi on les sépare. Ils avaient peut-être une autre mère. À la même époque vit un autre [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh]], le père du **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] (*Zacharie* 1:1).
 
 ## Voir aussi
 
 Sa maison : [[Zerubbavel|Zəřubbāvèl]] son père.
 
-Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Ḥasadyah|Ḥăsadyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Ḥasadyah|ḤăsadYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh, fils d'ʾĀsāʾ]]
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh, fils de Məshézavʾél]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh, fils de ʿIddōʾ]]
+- [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh, fils d'ʾĀsāʾ]]
+- [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh, fils de MəshézavʾÉl]]
+- [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh, fils de ʿIddōʾ]]
 
 ## D'où nous le savons
 

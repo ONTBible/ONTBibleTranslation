@@ -21,7 +21,7 @@ Les [[Pelishtim|Pəlishtīm]] montent le chercher. Alors trois mille hommes de [
 
 Une ville du même nom est nommée entre [[Beit-Leḥem|Béth Lèḥèm]] et [[Teqoaʿ|Təqōaʿ]]. Le roi [[Reḥavʿam|Řəḥavʿām]] la fortifie (*2 Chroniques* 11:6). Il y a là de bonnes sources. Le rocher de [[Shimshon|Shimshōn]] était peut-être tout près, peut-être plus à l'occident : on ne sait pas.
 
-*1 Chroniques* 4:3 parle du « *père d'ʿÉtām* » : [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]] et leur sœur [[ha-Tslelponi|ha-Tslèlpōnī]] sont rattachés à ce lieu.
+*1 Chroniques* 4:3 parle du « *père d'ʿÉtām* » : [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]] et leur sœur [[ha-Tslelponi|ha-Tslèlpōnī]] sont rattachés à ce lieu.
 
 Un village de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], plus au midi, s'appelle aussi ʿÉtām (*1 Chroniques* 4:32).
 

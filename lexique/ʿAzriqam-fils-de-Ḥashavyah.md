@@ -1,4 +1,4 @@
-# ʿAzřīqām, fils de Ḥăshavyāh
+# ʿAzřīqām, fils de ḤăshavYāh
 
 ## Prononciation
 
@@ -15,11 +15,11 @@
 
 ## Grand-père du premier Léwī de la liste
 
-Deux listes disent qui habite [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Après les **kohănīm** viennent les [[Lewi|Ləwiyyim]], qui les aident au sanctuaire. Le premier est [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], et ʿAzřīqām est son grand-père (*1 Chroniques* 9:14 et *Néhémie* 11:15). Cette fois, les deux listes sont d'accord : [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]], ʿAzřīqām, [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]], dans le même ordre. La famille descend de [[Merari|Məřāřī]], un fils de [[Lewi-fils-de-Yaʿaqov|Léwī]].
+Deux listes disent qui habite [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Après les **kohănīm** viennent les [[Lewi|Ləwiyyim]], qui les aident au sanctuaire. Le premier est [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]], et ʿAzřīqām est son grand-père (*1 Chroniques* 9:14 et *Néhémie* 11:15). Cette fois, les deux listes sont d'accord : [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]], [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]], ʿAzřīqām, [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh]], dans le même ordre. La famille descend de [[Merari|Məřāřī]], un fils de [[Lewi-fils-de-Yaʿaqov|Léwī]].
 
 ## Voir aussi
 
-Sa maison : [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]] son père.
+Sa maison : [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh]] son père.
 
 Son fils : [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]].
 
@@ -29,7 +29,7 @@ Trois autres personnes le portent.
 
 - [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām, chef de la maison d'ʾĀḥāz]]
 - [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām, fils d'ʾĀtsél]]
-- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām, fils de Nəʿařyāh]]
+- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām, fils de NəʿařYāh]]
 
 ## D'où nous le savons
 

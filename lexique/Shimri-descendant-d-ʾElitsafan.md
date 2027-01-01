@@ -14,15 +14,15 @@
 
 ## Le septième des quatorze
 
-Les [[Lewi|Ləwiyyim]] qui répondent à [[Ḥizqiyyahu|Ḥizqiyyāhū]] viennent par deux, famille par famille. Shimřī et [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél]] représentent les fils d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*2 Chroniques* 29:13). Shimřī est le septième nom de la liste. Avec les autres, il réunit ses frères, se prépare, puis entre pour purifier la maison de **YHWH** (*2 Chroniques* 29:15).
+Les [[Lewi|Ləwiyyim]] qui répondent à [[Ḥizqiyyahu|ḤizqiYYāhū]] viennent par deux, famille par famille. Shimřī et [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl]] représentent les fils d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*2 Chroniques* 29:13). Shimřī est le septième nom de la liste. Avec les autres, il réunit ses frères, se prépare, puis entre pour purifier la maison de **YHWH** (*2 Chroniques* 29:15).
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Shimri-fils-de-Shemaʿyah|Shimřī, fils de Shəmaʿyāh]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī, fils de ShəmaʿYāh]]
 - [[Shimri-fils-de-Ḥosah|Shimřī, fils de Ḥosāh]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī, père de Yədīʿăʾél]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī, père de YədīʿăʾÉl]]
 
 ## D'où nous le savons
 

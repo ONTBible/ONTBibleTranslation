@@ -1,4 +1,4 @@
-# Bənāyāhū, surveillant sous Ḥizqiyyāhū
+# BənāYāhū, surveillant sous ḤizqiYYāhū
 
 ## Prononciation
 
@@ -10,20 +10,20 @@
 
 ## Le **Shém**
 
-(*Bənāyāhū* / בְּנָיָהוּ) veut dire « Yāhū a bâti ». Yāhū est une forme courte de **YHWH**.
+(*BənāYāhū* / בְּנָיָהוּ) veut dire « Yāhū a bâti ». Yāhū est une forme courte de **YHWH**.
 
 ## Le dernier des dix
 
-Bənāyāhū ferme la liste des surveillants du Temple. Juste après son nom, le verset explique leur charge : ils sont placés sous l'autorité de [[Konanyahu|Kōnanyāhū]] et de [[Shimʿi-frere-de-Konanyahu|Shimʿī]], par ordre du **mèlèkh** (*2 Chroniques* 31:13). Le [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] le plus connu commandait la garde de [[Dawid|Dāwid]]. Celui-ci garde des provisions.
+BənāYāhū ferme la liste des surveillants du Temple. Juste après son nom, le verset explique leur charge : ils sont placés sous l'autorité de [[Konanyahu|KōnanYāhū]] et de [[Shimʿi-frere-de-Konanyahu|Shimʿī]], par ordre du **mèlèkh** (*2 Chroniques* 31:13). Le [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] le plus connu commandait la garde de [[Dawid|Dāwid]]. Celui-ci garde des provisions.
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū, fils de Yəhōyādāʿ]]
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū, musicien devant le coffre]]
-- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū, père de Pəlatyāhū]]
-- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū, père du conseiller Yəhōyādāʿ]]
+- [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū, fils de Yəhōyādāʿ]]
+- [[Benayahu-musicien-devant-le-coffre|BənāYāhū, musicien devant le coffre]]
+- [[Benayahu-pere-de-Pelatyahu|BənāYāhū, père de PəlatYāhū]]
+- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū, père du conseiller Yəhōyādāʿ]]
 
 ## D'où nous le savons
 

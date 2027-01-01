@@ -10,9 +10,9 @@
 
 L'(*eklogē* / ἐκλογή) est le geste de choisir, et parfois ce qu'on a choisi. Les Grecs en parlent pour le choix des magistrats ou des meilleures lois, pour la levée des troupes, pour un recueil de beaux passages tirés des livres.
 
-Ici, celui qui choisit est toujours **ʾĔlohīm**, ou le Seigneur. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] objecte tout le mal que [[Shaʾul-de-Tarsos|Shāʾūl]] a fait. Le Seigneur lui répond : « *Va, car celui-ci est pour moi un instrument d'*eklogē » (*Actes* 9:15). Le mot rendu par « instrument » désigne un ustensile, un vase.
+Ici, celui qui choisit est toujours **ʾĔlohīm**, ou le Seigneur. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] objecte tout le mal que [[Shaʾul-de-Tarsos|Shāʾūl]] a fait. Le Seigneur lui répond : « *Va, car celui-ci est pour moi un instrument d'*eklogē » (*Actes* 9:15). Le mot rendu par « instrument » désigne un ustensile, un vase.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie surtout en parlant de [[Yisraʾel|Yisřāʾél]]. Il rappelle les deux enfants que portait [[Rivqah|Řivqāh]]. Une parole décida entre eux quand « *ils n'étaient pas encore nés et n'avaient rien fait de* **tōv** *ni de mauvais, afin que le dessein* d'**ʾĔlohīm** *selon l'*eklogē *demeure* » (*Romains* 9:11). Plus loin, l'*eklogē* devient un groupe de gens : elle a obtenu ce que [[Yisraʾel|Yisřāʾél]] recherche ; « *les autres* » ont été endurcis (*Romains* 11:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie surtout en parlant de [[Yisraʾel|YisřāʾÉl]]. Il rappelle les deux enfants que portait [[Rivqah|Řivqāh]]. Une parole décida entre eux quand « *ils n'étaient pas encore nés et n'avaient rien fait de* **tōv** *ni de mauvais, afin que le dessein* d'**ʾĔlohīm** *selon l'*eklogē *demeure* » (*Romains* 9:11). Plus loin, l'*eklogē* devient un groupe de gens : elle a obtenu ce que [[Yisraʾel|YisřāʾÉl]] recherche ; « *les autres* » ont été endurcis (*Romains* 11:7).
 
 ## D'où nous le savons
 

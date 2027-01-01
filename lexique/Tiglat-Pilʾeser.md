@@ -15,7 +15,7 @@
 
 ## Payer pour qu'il reparte
 
-[[ʾAssur|ʾAshshūř]] est un grand royaume, loin au septentrion et à l'orient. Un de ses rois, que le texte appelle Pūl, entre en [[Yisraʾel|Yisřāʾél]]. [[Menaḥem-fils-de-Gadi|Mənaḥém]], le **mèlèkh**, lui donne mille talents d'argent, et chaque homme riche paie cinquante pièces. Pūl s'en va (*2 Rois* 15:19-20).
+[[ʾAssur|ʾAshshūř]] est un grand royaume, loin au septentrion et à l'orient. Un de ses rois, que le texte appelle Pūl, entre en [[Yisraʾel|YisřāʾÉl]]. [[Menaḥem-fils-de-Gadi|Mənaḥém]], le **mèlèkh**, lui donne mille talents d'argent, et chaque homme riche paie cinquante pièces. Pūl s'en va (*2 Rois* 15:19-20).
 
 On pense d'ordinaire que Pūl est un autre nom de Tiglath Pilʾèsèř. *1 Chroniques* 5:26 nomme les deux dans la même phrase. On peut y lire deux rois, ou un seul.
 

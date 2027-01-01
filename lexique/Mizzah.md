@@ -13,9 +13,9 @@
 
 ## Le dernier des quatre
 
-[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] est un fils de [[ʿEsaw|ʿÉsāw]]. Sa mère, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], est une fille de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 36:3). Mizzāh a donc pour arrière-grands-pères les deux fils d'[[ʾAvraham|ʾAvřāhām]], [[Yitsḥaq|Yitsḥāq]] du côté de [[ʿEsaw|ʿÉsāw]], [[Yishmaʿeʾl|Yishmāʿéʾl]] du côté de [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]].
+[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] est un fils de [[ʿEsaw|ʿÉsāw]]. Sa mère, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], est une fille de [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genèse* 36:3). Mizzāh a donc pour arrière-grands-pères les deux fils d'[[ʾAvraham|ʾAvřāhām]], [[Yitsḥaq|Yitsḥāq]] du côté de [[ʿEsaw|ʿÉsāw]], [[Yishmaʿeʾl|YishmāʿÉʾl]] du côté de [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]].
 
-[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] a quatre fils, et Mizzāh ferme la liste (*Genèse* 36:13).
+[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] a quatre fils, et Mizzāh ferme la liste (*Genèse* 36:13).
 
 ## Chef au pays d'ʾĔdōm
 
@@ -25,7 +25,7 @@ Les quatre frères deviennent *ʾallūf*, chefs de clan : « *l'ʾallūf [[Na�
 
 ## Voir aussi
 
-Sa maison : [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] son père.
+Sa maison : [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] son père.
 
 Ses frères : [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] et [[Shammah-fils-de-Reʿuʾel|Shammāh]].
 

@@ -13,7 +13,7 @@
 
 ## Douze sources
 
-[[Yisraʾel|Yisřāʾél]] vient de traverser la mer. Il marche trois jours dans le désert de [[Shur|Shūř]] sans trouver d'eau (*Exode* 15:22). À [[Marah|Māřāh]], il y en a, mais elle est amère.
+[[Yisraʾel|YisřāʾÉl]] vient de traverser la mer. Il marche trois jours dans le désert de [[Shur|Shūř]] sans trouver d'eau (*Exode* 15:22). À [[Marah|Māřāh]], il y en a, mais elle est amère.
 
 L'étape d'après est ʾÉlim. « *Il y avait là douze sources d'eau et soixante-dix palmiers, et ils campèrent là, près de l'eau* » (*Exode* 15:27). ==Le texte ne raconte rien d'autre : ni plainte, ni colère.== On boit, et on s'arrête.
 

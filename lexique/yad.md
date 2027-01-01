@@ -41,7 +41,7 @@ Le roi de [[Sedom|Sədom]] propose à [[ʾAvram|ʾAvřām]] de garder le butin. 
 
 ## La main de YHWH
 
-Elle frappe : « *la main de **YHWH** pesa sur les gens d'[[ʾAshdod|ʾAshdōd]]* » (1 Samuel 5:6). Et elle saisit celui qui doit porter une parole : « *la main de **YHWH** fut sur moi* », dit [[Yeḥezqeʾl|Yəḥèzqéʾl]], avant d'être déposé dans la vallée des os (Ézéchiel 37:1). ==Dans les deux cas, on ne lui échappe pas.==
+Elle frappe : « *la main de **YHWH** pesa sur les gens d'[[ʾAshdod|ʾAshdōd]]* » (1 Samuel 5:6). Et elle saisit celui qui doit porter une parole : « *la main de **YHWH** fut sur moi* », dit [[Yeḥezqeʾl|YəḥèzqÉʾl]], avant d'être déposé dans la vallée des os (Ézéchiel 37:1). ==Dans les deux cas, on ne lui échappe pas.==
 
 ## Une main de pierre
 

@@ -1,4 +1,4 @@
-# ʿĂsāyāh, fils de Ḥaggiyyāh
+# ʿĂsāYāh, fils de ḤaggiYYāh
 
 ## Prononciation
 
@@ -10,26 +10,26 @@
 
 ## Le **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). Le nom veut dire « Yāh a fait ». *Yāh* est une forme courte de **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). Le nom veut dire « Yāh a fait ». *Yāh* est une forme courte de **YHWH**.
 
 ## Peut-être un homme du temps de Dāwid
 
-ʿĂsāyāh est le dernier d'une liste de sept hommes de la famille de [[Merari|Məřāřī]], dans la tribu de [[Lewi|Léwī]] (*1 Chroniques* 6:15 (6:30)). Son père est [[Ḥaggiyyah|Ḥaggiyyāh]].
+ʿĂsāYāh est le dernier d'une liste de sept hommes de la famille de [[Merari|Məřāřī]], dans la tribu de [[Lewi|Léwī]] (*1 Chroniques* 6:15 (6:30)). Son père est [[Ḥaggiyyah|ḤaggiYYāh]].
 
-Quand [[Dawid|Dāwid]] fait monter le coffre de **YHWH** à [[Yerushalayim|Yəřūshālayim]], le chef de la famille de [[Merari|Məřāřī]] s'appelle justement [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Deux cent vingt parents l'accompagnent (*1 Chroniques* 15:6). La liste s'arrête peut-être à lui parce que c'est le même homme. Le texte ne le dit pas.
+Quand [[Dawid|Dāwid]] fait monter le coffre de **YHWH** à [[Yerushalayim|Yəřūshālayim]], le chef de la famille de [[Merari|Məřāřī]] s'appelle justement [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh]]. Deux cent vingt parents l'accompagnent (*1 Chroniques* 15:6). La liste s'arrête peut-être à lui parce que c'est le même homme. Le texte ne le dit pas.
 
 ## Voir aussi
 
-Sa maison : [[Ḥaggiyyah|Ḥaggiyyāh]] son père.
+Sa maison : [[Ḥaggiyyah|ḤaggiYYāh]] son père.
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh de la tribu de Shimʿōn]]
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, aîné des Shīlōnī]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, chef des fils de Məřāřī]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh, serviteur de Yoʾshiyyāhū]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh de la tribu de Shimʿōn]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, aîné des Shīlōnī]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, chef des fils de Məřāřī]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh, serviteur de YoʾshiYYāhū]]
 
 ## D'où nous le savons
 

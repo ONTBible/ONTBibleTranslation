@@ -1,4 +1,4 @@
-# ʿĂzařyāh, fils de Yōḥānān
+# ʿĂzařYāh, fils de Yōḥānān
 
 ## Prononciation
 
@@ -10,15 +10,15 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « Yāh a aidé ». *Yāh* est une forme courte de **YHWH**.
+(*ʿĂzařYāh* / עֲזַרְיָה). Le nom veut dire « Yāh a aidé ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le seul avec un commentaire
 
-La liste des **kohănīm** aligne les pères et les fils, presque sans un mot de plus. Arrivée à ʿĂzařyāh, elle s'arrête : « *c'est lui qui fut **kohén** dans la maison que [[Shelomoh|Shəlomoh]] avait bâtie à [[Yerushalayim|Yəřūshālayim]]* » (*1 Chroniques* 5:36 (6:10)). ==Cette maison, c'est le premier temple.==
+La liste des **kohănīm** aligne les pères et les fils, presque sans un mot de plus. Arrivée à ʿĂzařYāh, elle s'arrête : « *c'est lui qui fut **kohén** dans la maison que [[Shelomoh|Shəlomoh]] avait bâtie à [[Yerushalayim|Yəřūshālayim]]* » (*1 Chroniques* 5:36 (6:10)). ==Cette maison, c'est le premier temple.==
 
 ## Lui, ou son grand-père ?
 
-Une difficulté demeure. Au temps de [[Shelomoh|Shəlomoh]], le **kohén** est un autre [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]], descendant de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] (*1 Rois* 4:2). Celui-là est [[ʿAzaryah-fils-d-ʾAḥimaʿats|le grand-père]] de celui-ci (*1 Chroniques* 5:35-36 (6:9-10)).
+Une difficulté demeure. Au temps de [[Shelomoh|Shəlomoh]], le **kohén** est un autre [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]], descendant de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] (*1 Rois* 4:2). Celui-là est [[ʿAzaryah-fils-d-ʾAḥimaʿats|le grand-père]] de celui-ci (*1 Chroniques* 5:35-36 (6:9-10)).
 
 La remarque parlait peut-être du grand-père, et elle aurait glissé d'une ligne. Elle peut aussi vouloir dire simplement que le petit-fils a servi dans ce temple, une fois [[Shelomoh|Shəlomoh]] mort. Le texte ne tranche pas.
 
@@ -30,22 +30,22 @@ Le livre d'*Esdras* le met parmi les ancêtres de [[ʿEzraʾ-fils-de-Serayah|ʿ�
 
 Sa maison : [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān]] son père.
 
-Son fils : [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]].
+Son fils : [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]].
 
 ## Le même nom
 
 Dix autres personnes le portent.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, compagnon de Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, fils d'ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, fils d'ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, fils de Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, fils de Yəhōshāfāt cité en premier]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, fils de Yəhōshāfāt cité en quatrième]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, fils de Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, qui bâtit près de sa maison]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, qui explique la tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, qui revient avec Zəřubbāvèl]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, compagnon de DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, fils d'ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, fils d'ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, fils de Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, fils de Yəhōshāfāt cité en premier]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, fils de Yəhōshāfāt cité en quatrième]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, fils de ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, qui bâtit près de sa maison]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, qui explique la tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, qui revient avec Zəřubbāvèl]]
 
 ## D'où nous le savons
 

@@ -11,7 +11,7 @@
 
 La (*pardalis* / πάρδαλις) est un fauve : la panthère, ou le léopard. Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend *nāméř*, le léopard. [[Hosheaʿ|Hōshéaʿ]] entend ainsi **YHWH** se comparer au lion, puis au léopard qui guette sur le chemin (*Osée* 13:7).
 
-Ici, une bête monte de la mer : elle « *était semblable à une* pardalei, *et ses pieds comme ceux d'un ours, et sa gueule comme une gueule de lion* » (*Apocalypse* 13:2). ==Trois fauves dans un seul corps.== [[Daniyyeʾl|Dāniyyéʾl]] avait vu sortir de la mer quatre bêtes, différentes l'une de l'autre ; l'une était « *comme un léopard* » (*Daniel* 7:6).
+Ici, une bête monte de la mer : elle « *était semblable à une* pardalei, *et ses pieds comme ceux d'un ours, et sa gueule comme une gueule de lion* » (*Apocalypse* 13:2). ==Trois fauves dans un seul corps.== [[Daniyyeʾl|DāniyyÉʾl]] avait vu sortir de la mer quatre bêtes, différentes l'une de l'autre ; l'une était « *comme un léopard* » (*Daniel* 7:6).
 
 ## D'où nous le savons
 

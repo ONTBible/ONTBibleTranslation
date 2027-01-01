@@ -19,7 +19,7 @@ Tsin est au midi de [[Kenaʿan|Kənaʿan]], du côté d'[[ʾEdom|ʾĔdōm]]. C'e
 
 ## Une mort et une soif
 
-[[Yisraʾel|Yisřāʾél]] y revient, et le peuple s'installe à [[Qadesh|Qādésh]]. [[Miryam-sœur-de-Mosheh|Miřyām]] « *mourut là, et elle fut enterrée là* » (*Nombres* 20:1).
+[[Yisraʾel|YisřāʾÉl]] y revient, et le peuple s'installe à [[Qadesh|Qādésh]]. [[Miryam-sœur-de-Mosheh|Miřyām]] « *mourut là, et elle fut enterrée là* » (*Nombres* 20:1).
 
 Aussitôt après, l'eau manque. Le peuple s'en prend à [[Mosheh|Moshèh]] et à [[ʾAharon|ʾAhăřon]]. L'eau sortira du rocher, mais les deux frères auront agi autrement que **YHWH** ne l'avait demandé. Il le rappellera à [[Mosheh|Moshèh]] : « *Vous avez résisté à ma bouche dans le désert de Tsin* » (*Nombres* 27:14). Résister à sa bouche, c'est ne pas faire ce qu'il a dit.
 

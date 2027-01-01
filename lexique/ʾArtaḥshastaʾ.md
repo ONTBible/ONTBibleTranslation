@@ -27,13 +27,13 @@ Lui et ses sept conseillers donnent de l'argent et de l'or pour la maison de Die
 
 ## « Pourquoi ton visage est-il triste ? »
 
-Treize ans plus tard, un homme de [[Yehudah|Yəhūdāh]] lui sert le vin. C'est [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Le **mèlèkh** remarque son visage : « *tu n'es pas malade* », ce ne peut être qu'un chagrin du **lév**, du cœur (*Néhémie* 2:2). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] prend peur, puis il répond. La ville où ses pères sont enterrés est en ruine, et ses portes ont brûlé.
+Treize ans plus tard, un homme de [[Yehudah|Yəhūdāh]] lui sert le vin. C'est [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Le **mèlèkh** remarque son visage : « *tu n'es pas malade* », ce ne peut être qu'un chagrin du **lév**, du cœur (*Néhémie* 2:2). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] prend peur, puis il répond. La ville où ses pères sont enterrés est en ruine, et ses portes ont brûlé.
 
-« *Que demandes-tu ?* » dit le **mèlèkh**. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] veut aller la rebâtir. ʾAřtaḥshastāʾ, sa reine assise près de lui, demande seulement combien de temps durera le voyage. Il accorde des lettres, du bois de sa forêt, des officiers et des cavaliers.
+« *Que demandes-tu ?* » dit le **mèlèkh**. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] veut aller la rebâtir. ʾAřtaḥshastāʾ, sa reine assise près de lui, demande seulement combien de temps durera le voyage. Il accorde des lettres, du bois de sa forêt, des officiers et des cavaliers.
 
 ## Douze ans d'absence
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] gouverne [[Yehudah|Yəhūdāh]] de la vingtième à la trente-deuxième année du règne (*Néhémie* 5:14). Puis il retourne auprès du **mèlèkh**, et lui demande de nouveau la permission de repartir (*Néhémie* 13:6).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] gouverne [[Yehudah|Yəhūdāh]] de la vingtième à la trente-deuxième année du règne (*Néhémie* 5:14). Puis il retourne auprès du **mèlèkh**, et lui demande de nouveau la permission de repartir (*Néhémie* 13:6).
 
 ʾAřtaḥshastāʾ avait arrêté des travaux à [[Yerushalayim|Yəřūshālayim]]. Le livre d'*Esdras* le nomme pourtant à la suite de [[Koresh|Kōřèsh]] et de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], parmi les rois dont les ordres ont permis d'achever la maison de Dieu (*Esdras* 6:14).
 

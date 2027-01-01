@@ -33,7 +33,7 @@ Une lettre s'appelle *Hébreux*. Mais le mot n'est que dans son titre : le texte
 
 ## Voir aussi
 
-L'ancêtre : [[ʿEver|ʿÉvèř]]. Un homme qui a ce mot pour nom : [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]. Les autres noms du peuple : [[Ioudaioi|Yəhūdīm]], [[Yisraʾel|Yisřāʾél]].
+L'ancêtre : [[ʿEver|ʿÉvèř]]. Un homme qui a ce mot pour nom : [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]. Les autres noms du peuple : [[Ioudaioi|Yəhūdīm]], [[Yisraʾel|YisřāʾÉl]].
 
 ## D'où nous le savons
 

@@ -33,17 +33,17 @@ Le mot le permet, parce qu'il dit d'abord ==une mission==. Mais l'ONT distingue 
 
 Ceux qui ont vu la première maison ne voient rien dans la seconde (Aggée 2:3). Il leur répond : « *grande sera la* **kāvōd** *de cette maison-ci, la dernière, plus que de la première… et en ce* **māqōm** *je donnerai le* **shālōm** » (Aggée 2:9).
 
-Et il dit à [[Zerubbavel|Zəřubbāvèl]], petit-fils du roi déporté : « *je te prendrai, et je te poserai comme un sceau* » (Aggée 2:23). Le sceau, c'est l'image par laquelle [[Yirmeyahu|Yiřməyāhū]] avait rejeté le grand-père, le roi [[Yehoyakhin|Konyāhū]] : « *même s'il était un sceau à ma main droite, je l'arracherais* » (Jérémie 22:24). Le texte ne cite pas l'oracle de [[Yirmeyahu|Yiřməyāhū]]. ==Le mot est le même.==
+Et il dit à [[Zerubbavel|Zəřubbāvèl]], petit-fils du roi déporté : « *je te prendrai, et je te poserai comme un sceau* » (Aggée 2:23). Le sceau, c'est l'image par laquelle [[Yirmeyahu|YiřməYāhū]] avait rejeté le grand-père, le roi [[Yehoyakhin|KonYāhū]] : « *même s'il était un sceau à ma main droite, je l'arracherais* » (Jérémie 22:24). Le texte ne cite pas l'oracle de [[Yirmeyahu|YiřməYāhū]]. ==Le mot est le même.==
 
 ## Le livre qui porte son nom
 
-*Ḥaggay*, que l'ONT range dans les **Nəvīʾīm**, parmi les Douze, ==avant [[Zekharyah-le-naviʾ|Zəkhařyāh]]==, qui parle la même année. Les deux sont nommés ensemble quand l'œuvre réussit : ==les anciens bâtissaient et prospéraient par la parole de Ḥaggay et de [[Zekharyah-le-naviʾ|Zəkhařyāh]]== (Esdras 6:14).
+*Ḥaggay*, que l'ONT range dans les **Nəvīʾīm**, parmi les Douze, ==avant [[Zekharyah-le-naviʾ|ZəkhařYāh]]==, qui parle la même année. Les deux sont nommés ensemble quand l'œuvre réussit : ==les anciens bâtissaient et prospéraient par la parole de Ḥaggay et de [[Zekharyah-le-naviʾ|ZəkhařYāh]]== (Esdras 6:14).
 
 L'*ʾIggèřèth hā-ʿIvřīm* reprend son « *encore une fois, j'ébranlerai les* **shāmayim** *et* l'**ʾèřèts** » (Hébreux 12:26 ; Aggée 2:6).
 
 ## Voir aussi
 
-Son compagnon : [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Ceux à qui il parle : [[Zerubbavel|Zəřubbāvèl]], et le **kohén gādōl**.
+Son compagnon : [[Zekharyah-le-naviʾ|ZəkhařYāh]]. Ceux à qui il parle : [[Zerubbavel|Zəřubbāvèl]], et le **kohén gādōl**.
 
 Le roi de sa date : [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
 

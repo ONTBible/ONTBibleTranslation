@@ -1,4 +1,4 @@
-# Yəʿīʾél, scribe de ʿUzziyyāhū
+# YəʿīʾÉl, scribe de ʿUzziYYāhū
 
 ## Prononciation
 
@@ -10,26 +10,26 @@
 
 ## Le **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, Dieu.
+(*YəʿīʾÉl* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, Dieu.
 
 ## Compter les soldats
 
-Yəʿīʾél est scribe : son métier est d'écrire. Sous le **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]], c'est lui qui tient les comptes de l'armée. Les hommes partent en guerre par troupes, d'après le nombre qu'il a relevé avec l'officier [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū]] (*2 Chroniques* 26:11).
+YəʿīʾÉl est scribe : son métier est d'écrire. Sous le **mèlèkh** [[ʿUzziyyahu|ʿUzziYYāhū]], c'est lui qui tient les comptes de l'armée. Les hommes partent en guerre par troupes, d'après le nombre qu'il a relevé avec l'officier [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū]] (*2 Chroniques* 26:11).
 
-Le livre donne deux de ces nombres. Il y a 2 600 chefs de famille, et 307 500 hommes sous leurs ordres (*2 Chroniques* 26:12-13). On peut penser qu'ils viennent des listes de Yəʿīʾél.
+Le livre donne deux de ces nombres. Il y a 2 600 chefs de famille, et 307 500 hommes sous leurs ordres (*2 Chroniques* 26:12-13). On peut penser qu'ils viennent des listes de YəʿīʾÉl.
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél de la famille d'ʾĂdonīqām]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél de la famille de Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, chef dans la tribu de Řəʾūvén]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, chef des Ləwiyyim sous Yoʾshiyyāhū]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, descendant d'ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, fils de Mattanyāh]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, fils de Ḥōthām]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, portier et joueur de lyre]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl de la famille d'ʾĂdonīqām]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl de la famille de Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, chef dans la tribu de Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl, chef des Ləwiyyim sous YoʾshiYYāhū]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, descendant d'ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, fils de MattanYāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, fils de Ḥōthām]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl, portier et joueur de lyre]]
 
 ## D'où nous le savons
 

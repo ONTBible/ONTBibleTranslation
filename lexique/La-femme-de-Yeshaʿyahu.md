@@ -1,8 +1,8 @@
-# La femme de Yəshaʿyāhū
+# La femme de YəshaʿYāhū
 
 ## Une ligne sur elle
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] écrit qu'il s'approcha de « la *nəvīʾāh* », et qu'« *elle devint enceinte et mit au monde un fils* » (*Ésaïe* 8:3). C'est tout ce qu'on lit d'elle. Il ne donne pas son nom.
+[[Yeshaʿyahu|YəshaʿYāhū]] écrit qu'il s'approcha de « la *nəvīʾāh* », et qu'« *elle devint enceinte et mit au monde un fils* » (*Ésaïe* 8:3). C'est tout ce qu'on lit d'elle. Il ne donne pas son nom.
 
 *Nəvīʾāh* est le féminin de **nāvīʾ**, celui qui porte la parole de **YHWH**. Portait-elle elle-même cette parole, ou l'appelle-t-on ainsi parce qu'elle est mariée à un **nāvīʾ** ? Le texte ne tranche pas.
 

@@ -1,4 +1,4 @@
-# Nəthanyāh, fils d'ʾĀsāf
+# NəthanYāh, fils d'ʾĀsāf
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Nəthanyāh* / נְתַנְיָה) veut dire « Yāh a donné », de *nāthan*, donner. *Yāh* est une forme courte de **YHWH**.
+(*NəthanYāh* / נְתַנְיָה) veut dire « Yāh a donné », de *nāthan*, donner. *Yāh* est une forme courte de **YHWH**.
 
 ## Sous la main de son père
 
-Quatre fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] chantent avec lui, et Nəthanyāh est le troisième. Le texte dit qu'ils sont « *sous la main d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]* » : c'est lui qui les dirige. Lui-même parle en **nāvīʾ**, au nom de Dieu, sur l'ordre du **mèlèkh** (*1 Chroniques* 25:2). Au tirage au sort, Nəthanyāh reçoit le cinquième tour de service. Son nom est alors écrit sous une forme plus longue, Nəthanyāhū (*1 Chroniques* 25:12).
+Quatre fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] chantent avec lui, et NəthanYāh est le troisième. Le texte dit qu'ils sont « *sous la main d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]* » : c'est lui qui les dirige. Lui-même parle en **nāvīʾ**, au nom de Dieu, sur l'ordre du **mèlèkh** (*1 Chroniques* 25:2). Au tirage au sort, NəthanYāh reçoit le cinquième tour de service. Son nom est alors écrit sous une forme plus longue, NəthanYāhū (*1 Chroniques* 25:12).
 
 ## Voir aussi
 
@@ -27,7 +27,7 @@ Ses frères : [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Yosef-fils-d-ʾAsaf|Yōséf]]
 
 Une autre personne le porte.
 
-- [[Netanyah-fils-d-ʾElishamaʿ|Nəthanyāh, fils d'ʾĔlīshāmāʿ]]
+- [[Netanyah-fils-d-ʾElishamaʿ|NəthanYāh, fils d'ʾĔlīshāmāʿ]]
 
 ## D'où nous le savons
 

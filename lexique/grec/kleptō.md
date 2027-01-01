@@ -14,7 +14,7 @@ La Septante, la traduction grecque de la Bible hébraïque, le met le plus souve
 
 ### Voler un homme
 
-L'hébreu dit aussi « voler » d'une personne que l'on emmène : les hommes d'[[Yisraʾel|Yisřāʾél]] demandent pourquoi ceux de [[Yehudah|Yəhūdāh]] ont « volé » le roi (*2 Samuel* 19:42).
+L'hébreu dit aussi « voler » d'une personne que l'on emmène : les hommes d'[[Yisraʾel|YisřāʾÉl]] demandent pourquoi ceux de [[Yehudah|Yəhūdāh]] ont « volé » le roi (*2 Samuel* 19:42).
 
 En *Matthieu*, la chose à voler est un mort. Des chefs des **kohănīm** et des [[Farisaioi|Pəřūshīm]] craignent que les disciples ne viennent *kleptein* le corps (*Matthieu* 27:64). Après coup, les chefs des **kohănīm** paient des soldats pour raconter que c'est arrivé, de nuit, pendant qu'ils dormaient (*Matthieu* 28:13).
 

@@ -16,7 +16,7 @@
 
 ## D'où il vient
 
-Il est de la maison de [[Dāwid]] : petit-fils de [[Yehoyakhin|Yəkhonyāh]], le roi emmené en exil (*1 Chroniques* 3:17-19). Deux généalogies ne disent pas tout à fait la même chose. *Esdras* et *Aggée* le disent ==fils de [[Sheʾaltiʾel|Shəʾaltīʾél]]== (*Esdras* 3:2 ; *Aggée* 1:1) ; *1 Chroniques* 3:19 le dit ==fils de [[Pedayah-pere-de-Zerubbavel|Pədāyāh]]==, frère de [[Sheʾaltiʾel|Shəʾaltīʾél]]. Le texte garde les deux, et ne les accorde pas.
+Il est de la maison de [[Dāwid]] : petit-fils de [[Yehoyakhin|YəkhonYāh]], le roi emmené en exil (*1 Chroniques* 3:17-19). Deux généalogies ne disent pas tout à fait la même chose. *Esdras* et *Aggée* le disent ==fils de [[Sheʾaltiʾel|ShəʾaltīʾÉl]]== (*Esdras* 3:2 ; *Aggée* 1:1) ; *1 Chroniques* 3:19 le dit ==fils de [[Pedayah-pere-de-Zerubbavel|PədāYāh]]==, frère de [[Sheʾaltiʾel|ShəʾaltīʾÉl]]. Le texte garde les deux, et ne les accorde pas.
 
 *Aggée* lui donne un titre : ==*paḥath [[Yehudah|Yəhūdāh]]*, gouverneur de [[Yehudah|Yəhūdāh]]== (1:1). Le mot *pèḥāh* vient de l'akkadien ; les livres de l'époque perse l'emploient pour les gouverneurs du roi.
 
@@ -32,7 +32,7 @@ Puis les travaux s'arrêtent, des années (4:24).
 
 [[Ḥaggai|Ḥaggay]] vient poser la question que tout le monde évite : « *qui parmi vous a vu cette maison dans sa première* **kāvōd** *? Et comment la voyez-vous maintenant ? N'est-elle pas comme rien à vos yeux ?* » (*Aggée* 2:3). Et aussitôt : « *sois fort, Zəřubbāvèl… et travaillez, car je suis avec vous* » (2:4).
 
-[[Zekharyah-le-naviʾ|Zəkhařyāh]] reçoit pour lui une parole : « *ni par la puissance, ni par la force, mais par ma* **Řūaḥ** » (*Zacharie* 4:6). Les mains de Zəřubbāvèl ont fondé cette maison, ==et ses mains l'achèveront== (4:9).
+[[Zekharyah-le-naviʾ|ZəkhařYāh]] reçoit pour lui une parole : « *ni par la puissance, ni par la force, mais par ma* **Řūaḥ** » (*Zacharie* 4:6). Les mains de Zəřubbāvèl ont fondé cette maison, ==et ses mains l'achèveront== (4:9).
 
 Puis une question : ==qui donc a méprisé le jour des petites choses ?== On se réjouira en voyant dans la main de Zəřubbāvèl *hā-ʾèvèn ha-bədīl*, mot à mot « la pierre d'étain ». On y voit d'ordinaire un fil à plomb ; et ces sept-là sont ==les yeux de **YHWH** qui parcourent toute l'**ʾèřèts**== (4:10) — presque la phrase que [[Ḥănānī]] avait dite au roi [[ʾĀsāʾ]] (*2 Chroniques* 16:9).
 
@@ -40,7 +40,7 @@ Puis une question : ==qui donc a méprisé le jour des petites choses ?== On se 
 
 [[Ḥaggai|Ḥaggay]] finit sur lui : « *en ce jour-là, je te prendrai, Zəřubbāvèl… mon serviteur, et je ferai de toi comme un sceau, car je t'ai choisi* » (*Aggée* 2:23). *Je te prendrai* : le verbe est **lāqaḥ**.
 
-Le mot *sceau* a une histoire dans sa famille. À son grand-père [[Yehoyakhin|Konyāhū]], **YHWH** avait dit : « *quand tu serais le sceau de ma main droite, je t'en arracherais* » (*Jérémie* 22:24). Le sceau ôté au grand-père est posé sur le petit-fils. *Aggée* ne cite pas *Jérémie* ; c'est le même mot.
+Le mot *sceau* a une histoire dans sa famille. À son grand-père [[Yehoyakhin|KonYāhū]], **YHWH** avait dit : « *quand tu serais le sceau de ma main droite, je t'en arracherais* » (*Jérémie* 22:24). Le sceau ôté au grand-père est posé sur le petit-fils. *Aggée* ne cite pas *Jérémie* ; c'est le même mot.
 
 Et puis le texte se tait. Quand la maison est achevée, la sixième année de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] (*Esdras* 6:15), ==son nom n'est plus là==. Le récit l'a nommé pour la dernière fois en *Esdras* 5:2. On ne sait pas ce qu'il devient.
 
@@ -56,9 +56,9 @@ L'hébreu y fait entendre [[Bavel|Bāvèl]]. Mais *Matthieu* 1:12 appelle ce lie
 
 ## Voir aussi
 
-Ceux qui lui parlent : [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Ceux qui le laissent partir : [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
+Ceux qui lui parlent : [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|ZəkhařYāh]]. Ceux qui le laissent partir : [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
 
-Sa lignée : [[Dāwid]], et [[Yehoyaqim|Yəhōyāqīm]], l'arrière-grand-père. Ceux qui rentrent avec lui : [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh]], un homonyme du gouverneur (*Esdras* 2:2).
+Sa lignée : [[Dāwid]], et [[Yehoyaqim|Yəhōyāqīm]], l'arrière-grand-père. Ceux qui rentrent avec lui : [[Neḥemyah-venu-avec-Zerubbavel|NəḥèmYāh]], un homonyme du gouverneur (*Esdras* 2:2).
 
 Ce qu'on lui promet : **lāqaḥ**, **řūaḥ**.
 

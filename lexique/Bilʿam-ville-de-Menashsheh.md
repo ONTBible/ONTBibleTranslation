@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Bilʿām* / בִּלְעָם). La ville s'écrit comme [[Bilʿam|Bilʿām]], l'homme que l'on fit venir pour maudire [[Yisraʾel|Yisřāʾél]]. Mais c'est sans doute une forme courte d'un autre nom, *Yivləʿām* (יִבְלְעָם), que la ville porte ailleurs.
+(*Bilʿām* / בִּלְעָם). La ville s'écrit comme [[Bilʿam|Bilʿām]], l'homme que l'on fit venir pour maudire [[Yisraʾel|YisřāʾÉl]]. Mais c'est sans doute une forme courte d'un autre nom, *Yivləʿām* (יִבְלְעָם), que la ville porte ailleurs.
 
 ## Une ville donnée
 
@@ -21,7 +21,7 @@ Le livre de *Josué* fait la même liste. À cette place, il nomme deux autres v
 
 Sous son nom long, la ville est donnée à [[Menashsheh|Mənashshèh]], bien qu'elle soit sur les terres de [[Yissakhar|Yissākhāř]] (*Josué* 17:11). La tribu n'arrive pas à en chasser les habitants (*Juges* 1:27).
 
-C'est près d'elle que finit la fuite d'[[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. [[Yehuʾ|Yéhūʾ]] le poursuit et crie : « *Lui aussi, frappez-le !* » On le frappe sur son char, « *à la montée de [[Gur|Gūř]], qui est près de Yivləʿām* ». Il fuit encore jusqu'à [[Megiddo|Məgiddō]], et il y meurt (*2 Rois* 9:27).
+C'est près d'elle que finit la fuite d'[[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. [[Yehuʾ|Yéhūʾ]] le poursuit et crie : « *Lui aussi, frappez-le !* » On le frappe sur son char, « *à la montée de [[Gur|Gūř]], qui est près de Yivləʿām* ». Il fuit encore jusqu'à [[Megiddo|Məgiddō]], et il y meurt (*2 Rois* 9:27).
 
 ## Où c'est
 

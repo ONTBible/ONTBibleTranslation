@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, fils d'ʾÉhūd
+# ʾĂḥiYYāh, fils d'ʾÉhūd
 
 ## Prononciation
 
@@ -11,13 +11,13 @@
 
 ## Le **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה). Le nom veut dire « frère de *Yāh* ». *Yāh* est une forme courte de **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה). Le nom veut dire « frère de *Yāh* ». *Yāh* est une forme courte de **YHWH**.
 
 ## Une famille qui change de ville
 
 *1 Chroniques* 8 dresse la liste des familles de la tribu de [[Binyamin|Binyāmin]]. Celle d'[[ʾEḥud|ʾÉḥūd]] habite [[Gevaʿ|Gèvaʿ]]. Puis elle doit partir : on l'emmène à [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]], sans que le texte dise qui l'y oblige (*1 Chroniques* 8:6).
 
-ʾĂḥiyyāh est nommé juste après, entre [[Naʿaman-fils-d-ʾEhud|Naʿămān]] et [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] (*1 Chroniques* 8:7). Le texte ne dit rien d'autre de lui.
+ʾĂḥiYYāh est nommé juste après, entre [[Naʿaman-fils-d-ʾEhud|Naʿămān]] et [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] (*1 Chroniques* 8:7). Le texte ne dit rien d'autre de lui.
 
 ## Voir aussi
 
@@ -29,14 +29,14 @@ Ses frères : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[Geraʾ-fils-d-ʾEhud|Gé�
 
 Huit autres personnes le portent.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh de Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, chef du peuple sous Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, fils d'ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, fils de Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, gardien des trésors]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, le Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, père de Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, scribe de Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh de Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, chef du peuple sous NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, fils d'ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, fils de YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, gardien des trésors]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, le Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, père de Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, scribe de Shəlomoh]]
 
 ## D'où nous le savons
 

@@ -16,7 +16,7 @@ Un verset met deux verbes côte à côte : « *La femme, quand elle* tiktē, *a
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, *tiktō* rend (*yālad* / יָלַד | *tiktō* / τίκτω) 127 fois sur 129. L'hébreu dit par ce seul verbe la mère qui enfante et le père qui engendre.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Réjouis-toi, stérile, toi qui ne* tiktousa *pas* » (*Galates* 4:27). L'hébreu a bien *yālad* (*Ésaïe* 54:1).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|YəshaʿYāhū]] : « *Réjouis-toi, stérile, toi qui ne* tiktousa *pas* » (*Galates* 4:27). L'hébreu a bien *yālad* (*Ésaïe* 54:1).
 
 ### La ʾèřèts et le désir
 

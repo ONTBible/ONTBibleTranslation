@@ -26,7 +26,7 @@ Sa maison : [[Meshullam-fils-de-Yoʿed|Məshullām]] son père.
 
 Une autre personne le porte.
 
-- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ, petit-fils de Hōdawyāh]]
+- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ, petit-fils de HōdawYāh]]
 
 ## D'où nous le savons
 

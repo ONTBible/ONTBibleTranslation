@@ -16,7 +16,7 @@ Les deux emplois se côtoient dans le même livre. La femme qui perdait son sang
 
 ### Ce que l'hébreu avait dessous
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 27 emplois seulement ont pu être comparés. L'hébreu le plus fréquent est (*gəwiyyāh* / גְּוִיָּה | *sōma* / σῶμα), 7 fois. Lui aussi sert des deux côtés. Des hommes vont reprendre de nuit la *gəwiyyāh* de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier roi, sur le mur où elle était exposée (*1 Samuel* 31:12). Et l'homme que voit [[Daniyyeʾl|Dāniyyéʾl]] a une *gəwiyyāh*, et il est bien vivant (*Daniel* 10:6).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 27 emplois seulement ont pu être comparés. L'hébreu le plus fréquent est (*gəwiyyāh* / גְּוִיָּה | *sōma* / σῶμα), 7 fois. Lui aussi sert des deux côtés. Des hommes vont reprendre de nuit la *gəwiyyāh* de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier roi, sur le mur où elle était exposée (*1 Samuel* 31:12). Et l'homme que voit [[Daniyyeʾl|DāniyyÉʾl]] a une *gəwiyyāh*, et il est bien vivant (*Daniel* 10:6).
 
 ### Des membres, un seul corps
 

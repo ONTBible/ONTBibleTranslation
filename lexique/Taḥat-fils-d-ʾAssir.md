@@ -21,7 +21,7 @@ Taḥath est de la tribu de [[Lewi|Léwī]]. Il descend de [[Qoraḥ|Qořaḥ]] 
 
 Sa maison : [[ʾAssir-fils-d-ʾEvyasaf|ʾAssīř]] son père.
 
-Son fils : [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]].
+Son fils : [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl]].
 
 ## Le même nom
 

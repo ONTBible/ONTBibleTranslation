@@ -1,4 +1,4 @@
-# Yèḥdəyāhū, fils de Shəvūʾél
+# YèḥdəYāhū, fils de ShəvūʾÉl
 
 ## Prononciation
 
@@ -11,21 +11,21 @@
 
 ## Le **Shém**
 
-(*Yèḥdəyāhū* / יֶחְדְּיָהוּ) veut dire « que **YHWH** donne de la joie ». Il finit par Yāhū, une forme courte de **YHWH**.
+(*YèḥdəYāhū* / יֶחְדְּיָהוּ) veut dire « que **YHWH** donne de la joie ». Il finit par Yāhū, une forme courte de **YHWH**.
 
 ## Chez les descendants de Moshèh
 
-Les **kohănīm** ont reçu leurs tours. On passe au « *reste des fils de [[Lewi|Léwī]]* ». Yèḥdəyāhū est le premier nouveau nom. Il est de la famille de [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]], qui descend de [[Mosheh|Moshèh]] (*1 Chroniques* 24:20). « Fils » peut vouloir dire ici descendant. Un [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|autre Yèḥdəyāhū]] vit à la même époque. Il s'occupe des ânesses de [[Dawid|Dāwid]] (*1 Chroniques* 27:30).
+Les **kohănīm** ont reçu leurs tours. On passe au « *reste des fils de [[Lewi|Léwī]]* ». YèḥdəYāhū est le premier nouveau nom. Il est de la famille de [[Shevuʾel-fils-de-Gereshom|ShūvāʾÉl]], qui descend de [[Mosheh|Moshèh]] (*1 Chroniques* 24:20). « Fils » peut vouloir dire ici descendant. Un [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|autre YèḥdəYāhū]] vit à la même époque. Il s'occupe des ânesses de [[Dawid|Dāwid]] (*1 Chroniques* 27:30).
 
 ## Voir aussi
 
-Sa maison : [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]] son père.
+Sa maison : [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]] son père.
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū, gardien des ânesses de Dāwid]]
+- [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū, gardien des ânesses de Dāwid]]
 
 ## D'où nous le savons
 

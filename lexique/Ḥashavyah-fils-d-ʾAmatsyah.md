@@ -1,4 +1,4 @@
-# Ḥăshavyāh, fils d'ʾĂmatsyāh
+# ḤăshavYāh, fils d'ʾĂmatsYāh
 
 ## Prononciation
 
@@ -11,15 +11,15 @@
 
 ## Le **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה). Le nom veut dire « Yāh a tenu compte ». Yāh est une forme courte de **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה). Le nom veut dire « Yāh a tenu compte ». Yāh est une forme courte de **YHWH**.
 
 ## Trois noms avec Yāh
 
-Un verset de la liste des chanteurs ne contient que trois noms : Ḥăshavyāh, [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]] son père, [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]] son grand-père (*1 Chroniques* 6:30 (6:45)). Tous les trois finissent par Yāh. Pendant trois générations, cette famille de [[Lewi|Léwī]] a donc mis le nom de **YHWH** dans celui d'un de ses fils.
+Un verset de la liste des chanteurs ne contient que trois noms : ḤăshavYāh, [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh]] son père, [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]] son grand-père (*1 Chroniques* 6:30 (6:45)). Tous les trois finissent par Yāh. Pendant trois générations, cette famille de [[Lewi|Léwī]] a donc mis le nom de **YHWH** dans celui d'un de ses fils.
 
 ## Voir aussi
 
-Sa maison : [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]] son père.
+Sa maison : [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh]] son père.
 
 Son fils : [[Mallukh-fils-de-Ḥashavyah|Mallūkh]].
 
@@ -27,12 +27,12 @@ Son fils : [[Mallukh-fils-de-Ḥashavyah|Mallūkh]].
 
 Six autres personnes le portent.
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh de la famille de Ḥilqiyyāh]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh, chef à Qəʿīlāh]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, fils de Būnnī]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, fils de Mattanyāh]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh, fils de Qəmūʾél]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh, venu de Kāsifyāʾ]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh de la famille de ḤilqiYYāh]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh, chef à Qəʿīlāh]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh, fils de Būnnī]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh, fils de MattanYāh]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh, fils de QəmūʾÉl]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh, venu de Kāsifyāʾ]]
 
 ## D'où nous le savons
 

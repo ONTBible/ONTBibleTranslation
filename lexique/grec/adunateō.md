@@ -12,7 +12,7 @@ Un homme n'a pas la force, il n'y arrive pas : les Grecs ont pour cela un verbe,
 
 Le premier s'adresse à des disciples qui viennent d'échouer. Avec une **ʾĕmūnāh** grosse comme un grain de moutarde, leur dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *rien ne vous sera impossible* » (*Matthieu* 17:20).
 
-L'autre est dit à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] par [[Gavriʾel|Gavřīʾél]], qui lui apprend que la vieille [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] est enceinte : « *aucune parole, venant* d'**ʾĔlohīm**, *ne sera impossible* » (*Luc* 1:37). Une autre femme âgée avait entendu presque la même phrase. À propos de [[Sarah|Sāřāh]], l'hébreu demande : « *Un* **dāvāř** *est-il trop étonnant pour* **YHWH** *?* » (*Genèse* 18:14). Le **dāvāř** est la parole et la chose ; le grec de *Luc*, *rhēma*, peut lui aussi dire les deux. La Septante, la traduction grecque de la Bible hébraïque, avait déjà mis là le même verbe et ce même *rhēma*.
+L'autre est dit à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] par [[Gavriʾel|GavřīʾÉl]], qui lui apprend que la vieille [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] est enceinte : « *aucune parole, venant* d'**ʾĔlohīm**, *ne sera impossible* » (*Luc* 1:37). Une autre femme âgée avait entendu presque la même phrase. À propos de [[Sarah|Sāřāh]], l'hébreu demande : « *Un* **dāvāř** *est-il trop étonnant pour* **YHWH** *?* » (*Genèse* 18:14). Le **dāvāř** est la parole et la chose ; le grec de *Luc*, *rhēma*, peut lui aussi dire les deux. La Septante, la traduction grecque de la Bible hébraïque, avait déjà mis là le même verbe et ce même *rhēma*.
 
 ## D'où nous le savons
 

@@ -26,7 +26,7 @@ Bilhāh met au monde un garçon. [[Raḥel|Řāḥél]] le nomme [[Dan-fils-de-Y
 
 [[Raḥel|Řāḥél]] meurt sur la route, en donnant naissance à [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. La famille plante ses tentes un peu plus loin. C'est là que [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], le fils aîné de [[Leʾah|Léʾāh]], va coucher avec Bilhāh, la concubine de son père (*Genèse* 35:22).
 
-Le texte s'arrête presque aussitôt : « *et [[Yisraʾel|Yisřāʾél]] l'apprit* » (*Genèse* 35:22). Rien sur sa colère, rien sur ce que Bilhāh a vécu.
+Le texte s'arrête presque aussitôt : « *et [[Yisraʾel|YisřāʾÉl]] l'apprit* » (*Genèse* 35:22). Rien sur sa colère, rien sur ce que Bilhāh a vécu.
 
 Il ne l'a pas oublié. Des années après, sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dit à [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] qu'il n'aura pas la première place, « *car tu es monté sur la couche de ton père* » (*Genèse* 49:4). Son droit d'aîné passe aux fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*1 Chroniques* 5:1).
 
@@ -38,7 +38,7 @@ Ses fils, eux, comptent parmi les douze. [[Yosef-fils-de-Yaʿaqov|Yōséf]], à 
 
 ## Voir aussi
 
-Son **ʾīsh** : [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]].
+Son **ʾīsh** : [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]].
 
 Ses enfants : [[Dan-fils-de-Yaʿaqov|Dān]] et [[Naftali|Naftālī]].
 

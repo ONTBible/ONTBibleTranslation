@@ -12,13 +12,13 @@
 
 ## Un chef dont on n'a que le nom
 
-Les listes de *1 Chroniques* passent les tribus en revue et donnent souvent le nombre d'hommes capables de se battre. Pour [[Yissakhar|Yissākhāř]], elles commencent par les fils de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Yaḥmay est le quatrième, entre [[Yeriʾel|Yəřīʾél]] et [[Yivsam|Yivsām]] (*1 Chroniques* 7:2). Il est à la tête d'une maison de cette famille. Personne d'autre ne s'appelle ainsi dans la Bible.
+Les listes de *1 Chroniques* passent les tribus en revue et donnent souvent le nombre d'hommes capables de se battre. Pour [[Yissakhar|Yissākhāř]], elles commencent par les fils de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Yaḥmay est le quatrième, entre [[Yeriʾel|YəřīʾÉl]] et [[Yivsam|Yivsām]] (*1 Chroniques* 7:2). Il est à la tête d'une maison de cette famille. Personne d'autre ne s'appelle ainsi dans la Bible.
 
 ## Voir aussi
 
 Sa maison : [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]] son père.
 
-Ses frères : [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|Řəfāyāh]], [[Yeriʾel|Yəřīʾél]], [[Yivsam|Yivsām]] et [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]].
+Ses frères : [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|ŘəfāYāh]], [[Yeriʾel|YəřīʾÉl]], [[Yivsam|Yivsām]] et [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]].
 
 ## D'où nous le savons
 

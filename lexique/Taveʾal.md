@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Tāvəʾal* / טָבְאַל), écrit ainsi, semble vouloir dire « bon à rien ». Une seule voyelle le sépare de [[Taveʾel|Tāvəʾél]], un nom où l'on entend « **ʾÉl** est bon » (*Esdras* 4:7).
+(*Tāvəʾal* / טָבְאַל), écrit ainsi, semble vouloir dire « bon à rien ». Une seule voyelle le sépare de [[Taveʾel|TāvəʾÉl]], un nom où l'on entend « **ʾÉl** est bon » (*Esdras* 4:7).
 
 ## Un roi de remplacement
 
-Le **mèlèkh** d'[[ʾAram|ʾĂřām]] et celui de [[Yisraʾel|Yisřāʾél]] ont un plan : monter contre [[Yehudah|Yəhūdāh]], ouvrir une brèche, et y faire régner « *le fils de Tāvəʾal* » (*Ésaïe* 7:6). Il prendrait la place d'[[ʾAḥaz|ʾĀḥāz]], le **mèlèkh** de [[Yerushalayim|Yəřūshālayim]].
+Le **mèlèkh** d'[[ʾAram|ʾĂřām]] et celui de [[Yisraʾel|YisřāʾÉl]] ont un plan : monter contre [[Yehudah|Yəhūdāh]], ouvrir une brèche, et y faire régner « *le fils de Tāvəʾal* » (*Ésaïe* 7:6). Il prendrait la place d'[[ʾAḥaz|ʾĀḥāz]], le **mèlèkh** de [[Yerushalayim|Yəřūshālayim]].
 
 On ne sait pas qui est Tāvəʾal, ni même comment s'appelle son fils. C'était peut-être un homme d'[[ʾAram|ʾĂřām]]. La réponse de **YHWH** suit aussitôt : « *Cela ne tiendra pas, cela ne sera pas* » (*Ésaïe* 7:7).
 

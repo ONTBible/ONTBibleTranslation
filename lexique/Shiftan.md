@@ -13,13 +13,13 @@
 
 ## Un père dans la tribu d'ʾÈfřayim
 
-Avant l'entrée en [[Kenaʿan|Kənaʿan]], **YHWH** nomme à [[Mosheh|Moshèh]] les hommes qui répartiront la terre. La liste avance tribu par tribu. Pour [[ʾEfrayim|ʾÈfřayim]], elle donne « *un chef : [[Qemuʾel-fils-de-Shiftan|Qəmūʾél]], fils de Shiftān* » (*Nombres* 34:24).
+Avant l'entrée en [[Kenaʿan|Kənaʿan]], **YHWH** nomme à [[Mosheh|Moshèh]] les hommes qui répartiront la terre. La liste avance tribu par tribu. Pour [[ʾEfrayim|ʾÈfřayim]], elle donne « *un chef : [[Qemuʾel-fils-de-Shiftan|QəmūʾÉl]], fils de Shiftān* » (*Nombres* 34:24).
 
 C'est la seule fois que Shiftān est nommé. On ne connaît ni son âge, ni sa famille, ni ce qu'il a fait. Le texte ne dit pas non plus s'il était encore en vie.
 
 ## Voir aussi
 
-Son fils : [[Qemuʾel-fils-de-Shiftan|Qəmūʾél]].
+Son fils : [[Qemuʾel-fils-de-Shiftan|QəmūʾÉl]].
 
 ## D'où nous le savons
 

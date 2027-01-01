@@ -16,7 +16,7 @@ Les Grecs l'emploient pour le courage et pour le culot. Ils l'emploient aussi po
 
 Sur seize emplois, neuf sont dans une phrase négative. On n'ose plus interroger [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 12:34). Au bord du lac, « *aucun des disciples* n'etolma *lui demander : Toi, qui es-tu ?* » (*Jean* 21:12). Ils savaient que c'était le Seigneur.
 
-[[Mosheh|Moshèh]], devant le buisson, tremble et « n'etolma *pas regarder* » (*Actes* 7:32). Même [[Mikhaʾel|Mīkhāʾél]], qui dispute avec le *diabolos*, « n'etolmēsen *pas porter contre lui un jugement d'insulte* » (*Jude* 1:9).
+[[Mosheh|Moshèh]], devant le buisson, tremble et « n'etolma *pas regarder* » (*Actes* 7:32). Même [[Mikhaʾel|MīkhāʾÉl]], qui dispute avec le *diabolos*, « n'etolmēsen *pas porter contre lui un jugement d'insulte* » (*Jude* 1:9).
 
 ### Jusqu'où l'on ose
 

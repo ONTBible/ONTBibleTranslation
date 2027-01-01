@@ -12,7 +12,7 @@ L'(*ōtion* / ὠτίον) est l'oreille. La forme du mot dit « petite oreille
 
 *Luc* le montre en deux versets. Un de ceux qui entourent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enlève au serviteur du **kohén gādōl** l'oreille droite, et *Luc* écrit *ous* (*Luc* 22:50). Au verset suivant, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] arrête les siens, « *et, touchant* l'ōtiou, *il le guérit* » (*Luc* 22:51). Les trois emplois du mot parlent de cette oreille-là.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, les 11 emplois comparés rendent tous (*ʾozèn* / אֹזֶן | *ōtion* / ὠτίον). L'hébreu a une belle façon de dire qu'on révèle un secret : « **YHWH** *avait découvert l'oreille de* [[Shemuʾel|Shəmūʾél]] » (*1 Samuel* 9:15). Le grec y garde *ōtion*.
+Dans la Septante, la traduction grecque de la Bible hébraïque, les 11 emplois comparés rendent tous (*ʾozèn* / אֹזֶן | *ōtion* / ὠτίον). L'hébreu a une belle façon de dire qu'on révèle un secret : « **YHWH** *avait découvert l'oreille de* [[Shemuʾel|ShəmūʾÉl]] » (*1 Samuel* 9:15). Le grec y garde *ōtion*.
 
 ## D'où nous le savons
 

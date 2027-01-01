@@ -28,7 +28,7 @@ Sous *pinō*, la Septante, la traduction grecque de la Bible hébraïque, a pres
 
 On boit aussi ce qui vous arrive. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] demandent à siéger aux côtés de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il répond : « *Pouvez-vous* piein *la coupe que moi je* pinō ? » (*Marc* 10:38). La coupe est ce qu'il va devoir subir.
 
-L'hébreu connaît cette image. [[Yirmeyahu|Yiřməyāhū]] doit tendre aux **gōyim** une coupe reçue de la main de **YHWH**, et « *ils boiront, ils chancelleront* » (*Jérémie* 25:16). Le premier verbe est bien *shāthāh*.
+L'hébreu connaît cette image. [[Yirmeyahu|YiřməYāhū]] doit tendre aux **gōyim** une coupe reçue de la main de **YHWH**, et « *ils boiront, ils chancelleront* » (*Jérémie* 25:16). Le premier verbe est bien *shāthāh*.
 
 Plus tard, au soir de son arrestation, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie : « *si cela ne peut passer sans que je le* piō, *que ta volonté advienne* » (*Matthieu* 26:42).
 

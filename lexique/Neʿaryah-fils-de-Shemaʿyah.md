@@ -1,4 +1,4 @@
-# Nəʿařyāh, fils de Shəmaʿyāh
+# NəʿařYāh, fils de ShəmaʿYāh
 
 ## Prononciation
 
@@ -11,25 +11,25 @@
 
 ## Le **Shém**
 
-(*Nəʿařyāh* / נְעַרְיָה). Le nom veut dire « garçon de Yāh », au sens de jeune serviteur : *naʿař* est le garçon. *Yāh* est une forme courte de **YHWH**.
+(*NəʿařYāh* / נְעַרְיָה). Le nom veut dire « garçon de Yāh », au sens de jeune serviteur : *naʿař* est le garçon. *Yāh* est une forme courte de **YHWH**.
 
 ## Le quatrième fils, et la suite de la lignée
 
-[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] a plusieurs fils, et Nəʿařyāh n'est que le quatrième (*1 Chroniques* 3:22). C'est pourtant sa branche que la liste choisit de suivre. Elle lui donne trois fils et les compte : « *trois* » (*1 Chroniques* 3:23). Puis l'aîné des trois, [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], aura sept fils. On est ainsi à deux générations de la fin de la liste, qui a commencé avec [[Dawid|Dāwid]].
+[[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]] a plusieurs fils, et NəʿařYāh n'est que le quatrième (*1 Chroniques* 3:22). C'est pourtant sa branche que la liste choisit de suivre. Elle lui donne trois fils et les compte : « *trois* » (*1 Chroniques* 3:23). Puis l'aîné des trois, [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], aura sept fils. On est ainsi à deux générations de la fin de la liste, qui a commencé avec [[Dawid|Dāwid]].
 
 ## Voir aussi
 
-Sa maison : [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] son père.
+Sa maison : [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]] son père.
 
 Ses frères : [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]] et [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
 
-Ses enfants : [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]] et [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
+Ses enfants : [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh]] et [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh, fils de Yishʿī]]
+- [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh, fils de Yishʿī]]
 
 ## D'où nous le savons
 

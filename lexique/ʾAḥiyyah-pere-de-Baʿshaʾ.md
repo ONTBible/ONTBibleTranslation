@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, père de Baʿshāʾ
+# ʾĂḥiYYāh, père de Baʿshāʾ
 
 ## Prononciation
 
@@ -11,21 +11,21 @@
 
 ## Le **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה). Le nom veut dire « frère de Yāh ». *Yāh* est une forme courte de **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה). Le nom veut dire « frère de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le père d'un homme qui prend le trône
 
-ʾĂḥiyyāh est de la maison de [[Yissakhar|Yissākhāř]], une tribu du septentrion. La Bible ne raconte rien de sa vie. Elle le nomme parce que son fils [[Baʿshaʾ|Baʿshāʾ]] tue le **mèlèkh** de [[Yisraʾel|Yisřāʾél]] et règne à sa place (*1 Rois* 15:27).
+ʾĂḥiYYāh est de la maison de [[Yissakhar|Yissākhāř]], une tribu du septentrion. La Bible ne raconte rien de sa vie. Elle le nomme parce que son fils [[Baʿshaʾ|Baʿshāʾ]] tue le **mèlèkh** de [[Yisraʾel|YisřāʾÉl]] et règne à sa place (*1 Rois* 15:27).
 
 Aucun titre n'accompagne son nom. Une parole dite à [[Baʿshaʾ|Baʿshāʾ]] fait penser à une famille modeste : **YHWH** l'a relevé « *de la poussière* » (*1 Rois* 16:2).
 
 ## Deux hommes du même nom
 
-Le hasard met deux ʾĂḥiyyāh dans la même histoire. L'autre, [[ʾAḥiyyah|ʾĂḥiyyāh]] de [[Shiloh]], est un **nāvīʾ**. Il avait annoncé que la maison de [[Yarovʿam|Yāřovʿām]] serait balayée. C'est le fils du premier ʾĂḥiyyāh qui le fait, « *selon la parole de **YHWH*** » dite par le second (*1 Rois* 15:29).
+Le hasard met deux ʾĂḥiYYāh dans la même histoire. L'autre, [[ʾAḥiyyah|ʾĂḥiYYāh]] de [[Shiloh]], est un **nāvīʾ**. Il avait annoncé que la maison de [[Yarovʿam|Yāřovʿām]] serait balayée. C'est le fils du premier ʾĂḥiYYāh qui le fait, « *selon la parole de **YHWH*** » dite par le second (*1 Rois* 15:29).
 
 ## Une maison citée en exemple
 
-La famille de [[Baʿshaʾ|Baʿshāʾ]] est détruite à son tour. On s'en sert ensuite pour avertir celle d'[[ʾAḥʾav|ʾAḥʾāv]] : elle finira « *comme la maison de [[Baʿshaʾ|Baʿshāʾ]], fils d'ʾĂḥiyyāh* » (*1 Rois* 21:22). *2 Rois* 9:9 reprend la même phrase.
+La famille de [[Baʿshaʾ|Baʿshāʾ]] est détruite à son tour. On s'en sert ensuite pour avertir celle d'[[ʾAḥʾav|ʾAḥʾāv]] : elle finira « *comme la maison de [[Baʿshaʾ|Baʿshāʾ]], fils d'ʾĂḥiYYāh* » (*1 Rois* 21:22). *2 Rois* 9:9 reprend la même phrase.
 
 ## Voir aussi
 
@@ -35,14 +35,14 @@ Son fils : [[Baʿshaʾ|Baʿshāʾ]].
 
 Huit autres personnes le portent.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh de Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, chef du peuple sous Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, fils d'ʾÉhūd]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, fils d'ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, fils de Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, gardien des trésors]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, le Pəlonī]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, scribe de Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh de Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, chef du peuple sous NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, fils d'ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, fils d'ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, fils de YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, gardien des trésors]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, le Pəlonī]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, scribe de Shəlomoh]]
 
 ## D'où nous le savons
 

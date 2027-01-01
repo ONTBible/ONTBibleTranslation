@@ -18,7 +18,7 @@ Les récits connaissent les deux premiers cas. Des soldats « exagousin » [[Y
 
 La Septante, la traduction grecque de la Bible hébraïque, permet de comparer 105 emplois. Dans 98, l'hébreu a (*yātsāʾ* / יָצָא | *exagō* / ἐξάγω), « sortir », ici « faire sortir ».
 
-==C'est un verbe de la délivrance du peuple.== Quatre emplois sur douze y reviennent. [[Stefanos]] dit de [[Mosheh|Moshèh]] : « *C'est lui qui les* exēgagen » (*Actes* 7:36). La lettre aux Hébreux cite [[Yirmeyahu|Yiřməyāhū]] : le jour où, dit **YHWH**, « *je pris leur main pour les* exagagein *du pays de* [[Mitsrayim|Mitsřayim]] » (*Hébreux* 8:9). Sous ce verbe, l'hébreu de *Jérémie* 31:32 a bien *yātsāʾ*.
+==C'est un verbe de la délivrance du peuple.== Quatre emplois sur douze y reviennent. [[Stefanos]] dit de [[Mosheh|Moshèh]] : « *C'est lui qui les* exēgagen » (*Actes* 7:36). La lettre aux Hébreux cite [[Yirmeyahu|YiřməYāhū]] : le jour où, dit **YHWH**, « *je pris leur main pour les* exagagein *du pays de* [[Mitsrayim|Mitsřayim]] » (*Hébreux* 8:9). Sous ce verbe, l'hébreu de *Jérémie* 31:32 a bien *yātsāʾ*.
 
 ## D'où nous le savons
 

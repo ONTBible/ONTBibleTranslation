@@ -20,7 +20,7 @@ La même forme sert à jurer « par » quelqu'un. **ʾĔlohīm** n'avait perso
 
 ### Selon
 
-Avec l'autre forme, *kata* suit une ligne : « le long de », « selon ». C'est de loin son emploi le plus fréquent. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] est tiré au sort « kata *la coutume* » des **kohănīm** (*Luc* 1:9).
+Avec l'autre forme, *kata* suit une ligne : « le long de », « selon ». C'est de loin son emploi le plus fréquent. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] est tiré au sort « kata *la coutume* » des **kohănīm** (*Luc* 1:9).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] en fait une façon de regarder. Parmi les Corinthiens appelés, peu sont sages « kata **bāsāř** », à vue humaine (*1 Corinthiens* 1:26). Le fils est né de la **zèřaʿ** de [[Dawid|Dāwid]] « kata **bāsāř** » (*Romains* 1:3) : la même expression parle là de lignée.
 

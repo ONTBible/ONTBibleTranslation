@@ -1,4 +1,4 @@
-# Yəshaʿyāh, fils de Ḥănanyāh
+# YəshaʿYāh, fils de ḤănanYāh
 
 ## Prononciation
 
@@ -11,25 +11,25 @@
 
 ## Le **Shém**
 
-(*Yəshaʿyāh* / יְשַׁעְיָה). Le nom veut dire « la délivrance de Yāh ». *Yāh* est une forme courte de **YHWH**.
+(*YəshaʿYāh* / יְשַׁעְיָה). Le nom veut dire « la délivrance de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le petit-fils du chef du retour
 
-Yəshaʿyāh porte, en plus court, le nom du grand **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], qui parlait aux rois de [[Yehudah|Yəhūdāh]] bien avant la captivité. Lui vient après. Son grand-père [[Zerubbavel|Zəřubbāvèl]] a ramené des captifs de [[Bavel|Bāvèl]]. Son père est [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], et son frère [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] est cité juste avant lui (*1 Chroniques* 3:21). C'est tout ce qu'on sait de sa vie.
+YəshaʿYāh porte, en plus court, le nom du grand **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]], qui parlait aux rois de [[Yehudah|Yəhūdāh]] bien avant la captivité. Lui vient après. Son grand-père [[Zerubbavel|Zəřubbāvèl]] a ramené des captifs de [[Bavel|Bāvèl]]. Son père est [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], et son frère [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]] est cité juste avant lui (*1 Chroniques* 3:21). C'est tout ce qu'on sait de sa vie.
 
 ## Voir aussi
 
-Sa maison : [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] son père.
+Sa maison : [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]] son père.
 
-Ses frères : [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] et [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]].
+Ses frères : [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]], [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]] et [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh de la famille de Məřāřī]]
-- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh, fils de ʿĂthalyāh]]
-- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh, père d'ʾĪthīʾél]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh de la famille de Məřāřī]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh, fils de ʿĂthalYāh]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|YəshaʿYāh, père d'ʾĪthīʾÉl]]
 
 ## D'où nous le savons
 

@@ -23,7 +23,7 @@ Une partie de la famille était restée à [[Bavel|Bāvèl]]. Cent dix hommes en
 
 Une autre personne le porte.
 
-- [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād, chef du peuple sous Nəḥèmyāh]]
+- [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād, chef du peuple sous NəḥèmYāh]]
 
 ## D'où nous le savons
 

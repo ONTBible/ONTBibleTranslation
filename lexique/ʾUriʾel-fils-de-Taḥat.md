@@ -1,4 +1,4 @@
-# ʾŪřīʾél, fils de Taḥath
+# ʾŪřīʾÉl, fils de Taḥath
 
 ## Prononciation
 
@@ -10,26 +10,26 @@
 
 ## Le **Shém**
 
-(*ʾŪřīʾél* / אוּרִיאֵל). Le nom veut dire « ma lumière est **ʾÉl** », ou « flamme d'**ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
+(*ʾŪřīʾÉl* / אוּרִיאֵל). Le nom veut dire « ma lumière est **ʾÉl** », ou « flamme d'**ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Dans la famille de Qəhāth
 
-ʾŪřīʾél est de la tribu de [[Lewi|Léwī]], fils de [[Taḥat-fils-d-ʾAssir|Taḥath]] (*1 Chroniques* 6:9 (6:24)). Sa famille, celle de [[Qehat|Qəhāth]], portait sur l'épaule les objets du sanctuaire pendant la marche au désert.
+ʾŪřīʾÉl est de la tribu de [[Lewi|Léwī]], fils de [[Taḥat-fils-d-ʾAssir|Taḥath]] (*1 Chroniques* 6:9 (6:24)). Sa famille, celle de [[Qehat|Qəhāth]], portait sur l'épaule les objets du sanctuaire pendant la marche au désert.
 
-Au temps de [[Dawid|Dāwid]], le chef de cette même famille s'appelle aussi [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾél]]. Il fait monter le coffre de **YHWH** à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 15:5). Dans la seconde liste, le fils de [[Taḥat-fils-d-ʾAssir|Taḥath]] s'appelle [[Tsefanyah-fils-de-Taḥat|Tsəfanyāh]] (*1 Chroniques* 6:21 (6:36)).
+Au temps de [[Dawid|Dāwid]], le chef de cette même famille s'appelle aussi [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾÉl]]. Il fait monter le coffre de **YHWH** à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 15:5). Dans la seconde liste, le fils de [[Taḥat-fils-d-ʾAssir|Taḥath]] s'appelle [[Tsefanyah-fils-de-Taḥat|TsəfanYāh]] (*1 Chroniques* 6:21 (6:36)).
 
 ## Voir aussi
 
 Sa maison : [[Taḥat-fils-d-ʾAssir|Taḥath]] son père.
 
-Son fils : [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh]].
+Son fils : [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziYYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʾUriʾel-de-Givʿah|ʾŪřīʾél de Givʿāh]]
-- [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾél, chef des fils de Qəhāth]]
+- [[ʾUriʾel-de-Givʿah|ʾŪřīʾÉl de Givʿāh]]
+- [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾÉl, chef des fils de Qəhāth]]
 
 ## D'où nous le savons
 

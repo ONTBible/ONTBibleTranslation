@@ -15,7 +15,7 @@
 
 ## Le neveu qui tue un géant
 
-Son père [[Shimʿah-fils-de-Yishay|Shimʿāh]] est un frère de [[Dawid|Dāwid]]. À [[Gat|Gath]], [[L-homme-immense-de-Gat|un homme de très grande taille]], avec six doigts à chaque main et à chaque pied, insulte [[Yisraʾel|Yisřāʾél]]. C'est Yəhōnāthān qui l'abat (*2 Samuel* 21:21 ; *1 Chroniques* 20:7).
+Son père [[Shimʿah-fils-de-Yishay|Shimʿāh]] est un frère de [[Dawid|Dāwid]]. À [[Gat|Gath]], [[L-homme-immense-de-Gat|un homme de très grande taille]], avec six doigts à chaque main et à chaque pied, insulte [[Yisraʾel|YisřāʾÉl]]. C'est Yəhōnāthān qui l'abat (*2 Samuel* 21:21 ; *1 Chroniques* 20:7).
 
 La scène en rappelle une autre. Son oncle [[Dawid|Dāwid]], tout jeune, avait répondu aux insultes d'un autre géant de [[Gat|Gath]], [[Golyat|Golyāth]].
 
@@ -36,10 +36,10 @@ Son frère : [[Yonadav|Yōnādāv]].
 Six autres personnes le portent.
 
 - [[Yehonatan|Yəhōnāthān, fils de Shāʾūl]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la famille de Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la famille de ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, envoyé par Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, fils de Géřəshom]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, fils de ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, fils de ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, le scribe]]
 
 ## D'où nous le savons

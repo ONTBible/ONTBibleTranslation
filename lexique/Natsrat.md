@@ -22,17 +22,17 @@
 
 Un ==village sans passé==. Aucun livre de la Bible hébraïque ne le nomme. Josèphe non plus, lui qui a commandé en [[Gālīl]] et y compte deux cent quarante villes et villages.
 
-Le village tient une hauteur du bas [[Gālīl]], au-dessus de la plaine de [[Yizreʿeʾl|Yizřəʿèʾl]] qui s'étend à son midi.
+Le village tient une hauteur du bas [[Gālīl]], au-dessus de la plaine de [[Yizreʿeʾl|YizřəʿÈʾl]] qui s'étend à son midi.
 
-C'est là que [[Gavřīʾél]] est envoyé, « dans une ville du [[Gālīl]] nommée Nātsəřath » (*Luc* 1:26). C'est de là que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] descend vers le [[Yařdén]] (*Marc* 1:9), et c'est son nom qui reste attaché au sien : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de Nātsəřath*.
+C'est là que [[GavřīʾÉl]] est envoyé, « dans une ville du [[Gālīl]] nommée Nātsəřath » (*Luc* 1:26). C'est de là que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] descend vers le [[Yařdén]] (*Marc* 1:9), et c'est son nom qui reste attaché au sien : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de Nātsəřath*.
 
 ### Le village qui le connaît trop
 
-Un jour de Shabbat, dans la maison de réunion de son village, on lui tend le rouleau de [[Yeshaʿyahu|Yəshaʿyāhū]], et il lit *Ésaïe* 61. Puis il dit que l'écrit s'accomplit ==aujourd'hui==, devant eux.
+Un jour de Shabbat, dans la maison de réunion de son village, on lui tend le rouleau de [[Yeshaʿyahu|YəshaʿYāhū]], et il lit *Ésaïe* 61. Puis il dit que l'écrit s'accomplit ==aujourd'hui==, devant eux.
 
 L'assemblée l'admire, puis se souvient d'où il vient : ==« n'est-ce pas le fils de [[Yosef-epoux-de-Miryam|Yōséf]] ? »== Il répond qu'aucun **nāvīʾ** n'est reçu dans sa patrie. Alors on le pousse hors de la ville, ==jusqu'au bord de la hauteur où elle est bâtie==, pour le jeter en bas. Il passe au milieu d'eux et s'en va (*Luc* 4:16-30).
 
-Le mépris vient aussi d'à côté. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]], de [[Qanah-de-Galil|Qānāh]], dans la même région (*Jean* 21:2) : « de Nātsəřath, peut-il sortir quelque chose de bon ? » (*Jean* 1:46).
+Le mépris vient aussi d'à côté. [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]], de [[Qanah-de-Galil|Qānāh]], dans la même région (*Jean* 21:2) : « de Nātsəřath, peut-il sortir quelque chose de bon ? » (*Jean* 1:46).
 
 ## Un nom qui devient un titre
 

@@ -16,7 +16,7 @@
 
 ## La ville absente
 
-Les tribus de [[Yisraʾel|Yisřāʾél]] ont fait la guerre à l'une d'elles, [[Binyamin|Binyāmin]], et l'ont presque détruite. Personne n'est venu de [[Yavesh|Yāvésh]] se joindre à elles. Pour l'en punir, on envoie douze mille hommes tuer ses habitants. Quatre cents jeunes filles sont épargnées. On les donne aux hommes de [[Binyamin|Binyāmin]] qui restent (*Juges* 21:8-14).
+Les tribus de [[Yisraʾel|YisřāʾÉl]] ont fait la guerre à l'une d'elles, [[Binyamin|Binyāmin]], et l'ont presque détruite. Personne n'est venu de [[Yavesh|Yāvésh]] se joindre à elles. Pour l'en punir, on envoie douze mille hommes tuer ses habitants. Quatre cents jeunes filles sont épargnées. On les donne aux hommes de [[Binyamin|Binyāmin]] qui restent (*Juges* 21:8-14).
 
 ## L'œil droit
 

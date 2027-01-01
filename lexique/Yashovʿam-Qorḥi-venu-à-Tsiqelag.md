@@ -17,13 +17,13 @@
 
 Un chapitre plus tôt, la liste des hommes de [[Dawid|Dāwid]] s'ouvrait sur un [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] qui a brandi sa lance contre trois cents ennemis. Celui-ci ferme un groupe de cinq [[Qoraḥ|Qořḥīm]] (*1 Chroniques* 12:7 (12:6)).
 
-Pourrait-il s'agir du même homme ? L'autre est fils de [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél]], de la tribu de [[Yehudah|Yəhūdāh]]. Celui-ci est compté avec [[Yoʿezer|Yōʿèzèř]] et les gens venus de [[Binyamin|Binyāmin]]. On les tient donc pour deux personnes.
+Pourrait-il s'agir du même homme ? L'autre est fils de [[Zavdiʾel-pere-de-Yashovʿam|ZavdīʾÉl]], de la tribu de [[Yehudah|Yəhūdāh]]. Celui-ci est compté avec [[Yoʿezer|Yōʿèzèř]] et les gens venus de [[Binyamin|Binyāmin]]. On les tient donc pour deux personnes.
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām, fils de Zavdīʾél]]
+- [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām, fils de ZavdīʾÉl]]
 
 ## D'où nous le savons
 

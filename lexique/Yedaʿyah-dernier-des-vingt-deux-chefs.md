@@ -1,4 +1,4 @@
-# Yədaʿyāh, dernier des vingt-deux chefs
+# YədaʿYāh, dernier des vingt-deux chefs
 
 ## Prononciation
 
@@ -10,21 +10,21 @@
 
 ## Le **Shém**
 
-(*Yədaʿyāh* / יְדַעְיָה) vient de *yādaʿ*, connaître. Il veut dire « Yāh a connu ». *Yāh* est une forme courte de **YHWH**.
+(*YədaʿYāh* / יְדַעְיָה) vient de *yādaʿ*, connaître. Il veut dire « Yāh a connu ». *Yāh* est une forme courte de **YHWH**.
 
-## Le second Yədaʿyāh
+## Le second YədaʿYāh
 
-Vingt-deux chefs de **kohănīm** sont rentrés de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]]. La liste contient deux Yədaʿyāh. Le [[Yedaʿyah-fils-de-Yoyariv|premier]] suit [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Néhémie* 12:6). Celui-ci ferme la liste, un verset plus bas (*Néhémie* 12:7).
+Vingt-deux chefs de **kohănīm** sont rentrés de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]]. La liste contient deux YədaʿYāh. Le [[Yedaʿyah-fils-de-Yoyariv|premier]] suit [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Néhémie* 12:6). Celui-ci ferme la liste, un verset plus bas (*Néhémie* 12:7).
 
-Ce n'est pas une erreur de copie, car la liste de la génération suivante en compte deux aussi. Le premier est remplacé par [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]], et le second par [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]] (*Néhémie* 12:19 et 21).
+Ce n'est pas une erreur de copie, car la liste de la génération suivante en compte deux aussi. Le premier est remplacé par [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]], et le second par [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl]] (*Néhémie* 12:19 et 21).
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh, fils de Yōyāřīv]]
-- [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh, kohén du deuxième tour]]
-- [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh, qui donne pour les couronnes]]
+- [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh, fils de Yōyāřīv]]
+- [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh, kohén du deuxième tour]]
+- [[Yedaʿyah-qui-donne-pour-les-couronnes|YədaʿYāh, qui donne pour les couronnes]]
 
 ## D'où nous le savons
 

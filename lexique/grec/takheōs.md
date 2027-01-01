@@ -17,7 +17,7 @@ Un maître de maison voit ses invités se dérober. En colère, il dit à son es
 
 ### La hâte en hébreu
 
-La Septante, la traduction grecque de la Bible hébraïque, n'offre que huit emplois comparés. Cinq rendent (*məhéřāh* / מְהֵרָה | *takheōs* / ταχέως), « en hâte ». C'est l'ordre qu'un roi fait porter à [[ʾEliyyahu|ʾÉliyyāhū]] : « *en hâte, descends !* » (*2 Rois* 1:11).
+La Septante, la traduction grecque de la Bible hébraïque, n'offre que huit emplois comparés. Cinq rendent (*məhéřāh* / מְהֵרָה | *takheōs* / ταχέως), « en hâte ». C'est l'ordre qu'un roi fait porter à [[ʾEliyyahu|ʾÉliYYāhū]] : « *en hâte, descends !* » (*2 Rois* 1:11).
 
 ### Trop vite
 

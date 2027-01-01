@@ -15,7 +15,7 @@ Un homme voit des signes sur un rouleau. Il les reconnaît, et les mots revienne
 
 ### À voix haute
 
-« Lire » fait penser à un œil silencieux. Ici, la lecture s'entend. [[Filippos-un-des-Sept|Filippos]] court à côté d'un char, il entend l'homme lire [[Yeshaʿyahu|Yəshaʿyāhū]], et il joue sur les deux verbes : « *Est-ce que tu* ginōskeis *ce que tu* anaginōskeis *?* » (*Actes* 8:30), comprends-tu ce que tu lis ?
+« Lire » fait penser à un œil silencieux. Ici, la lecture s'entend. [[Filippos-un-des-Sept|Filippos]] court à côté d'un char, il entend l'homme lire [[Yeshaʿyahu|YəshaʿYāhū]], et il joue sur les deux verbes : « *Est-ce que tu* ginōskeis *ce que tu* anaginōskeis *?* » (*Actes* 8:30), comprends-tu ce que tu lis ?
 
 À [[Natsrat|Nātsəřath]], un jour de *shabbāth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre dans la synagogue « *et se leva pour lire* » (*Luc* 4:16). Les lettres de [[Shaʾul-de-Tarsos|Shāʾūl]] sont faites pour cela aussi. La lettre aux Colossiens, une fois lue chez eux, doit l'être aussi chez leurs voisins (*Colossiens* 4:16).
 

@@ -10,7 +10,7 @@
 
 L'*agōn* est la lutte des jeux ; *agōnizomai*, c'est lutter. Avec *kata*, le verbe (*katagōnizomai* / καταγωνίζομαι) va jusqu'à l'issue : lutter et l'emporter, ou gagner quelque chose par la lutte.
 
-La lettre aux Hébreux n'a plus le temps, dit-elle, de tout raconter. Elle nomme [[Gidʿon|Gidʿōn]], [[Baraq|Bāřāq]], [[Shimshon|Shimshōn]], [[Yiftaḥ|Yiftāḥ]], [[Dawid|Dāwid]], [[Shemuʾel|Shəmūʾél]] et les **nəvīʾīm**, « *qui, par confiance,* katēgōnisanto *des royaumes* » (*Hébreux* 11:33). La liste continue : ils ont pratiqué la **tsədāqāh**, ils ont fermé la gueule des lions. Le verset suivant ajoute que des faibles ont reçu la force.
+La lettre aux Hébreux n'a plus le temps, dit-elle, de tout raconter. Elle nomme [[Gidʿon|Gidʿōn]], [[Baraq|Bāřāq]], [[Shimshon|Shimshōn]], [[Yiftaḥ|Yiftāḥ]], [[Dawid|Dāwid]], [[Shemuʾel|ShəmūʾÉl]] et les **nəvīʾīm**, « *qui, par confiance,* katēgōnisanto *des royaumes* » (*Hébreux* 11:33). La liste continue : ils ont pratiqué la **tsədāqāh**, ils ont fermé la gueule des lions. Le verset suivant ajoute que des faibles ont reçu la force.
 
 ## D'où nous le savons
 

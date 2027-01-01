@@ -1,4 +1,4 @@
-# Shəmaʿyāh, fils de Dəlāyāh
+# ShəmaʿYāh, fils de DəlāYāh
 
 ## Prononciation
 
@@ -11,42 +11,42 @@
 
 ## Le **Shém**
 
-(*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». Yāh est une forme courte de **YHWH**.
+(*ShəmaʿYāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». Yāh est une forme courte de **YHWH**.
 
 ## Un avertissement payé
 
-La muraille de [[Yerushalayim|Yəřūshālayim]] est presque finie. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le gouverneur, entre chez Shəmaʿyāh, qui reste enfermé chez lui. Le texte ne dit pas pourquoi. Shəmaʿyāh lui propose de se cacher tous les deux au fond du temple : « *la nuit, ils viennent te tuer* » (*Néhémie* 6:10).
+La muraille de [[Yerushalayim|Yəřūshālayim]] est presque finie. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], le gouverneur, entre chez ShəmaʿYāh, qui reste enfermé chez lui. Le texte ne dit pas pourquoi. ShəmaʿYāh lui propose de se cacher tous les deux au fond du temple : « *la nuit, ils viennent te tuer* » (*Néhémie* 6:10).
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] refuse. Un homme comme lui ne s'enfuit pas. Puis il comprend : **ʾĔlohīm** n'a pas envoyé Shəmaʿyāh. ==Deux ennemis de la muraille, [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] et [[Sanvallat]], l'ont payé pour lui faire peur== (*Néhémie* 6:12-13).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] refuse. Un homme comme lui ne s'enfuit pas. Puis il comprend : **ʾĔlohīm** n'a pas envoyé ShəmaʿYāh. ==Deux ennemis de la muraille, [[Toviyyah-l-ʿAmmoni|TōviYYāh]] et [[Sanvallat]], l'ont payé pour lui faire peur== (*Néhémie* 6:12-13).
 
 ## Voir aussi
 
-Sa maison : [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]] son père.
+Sa maison : [[Delayah-pere-de-Shemaʿyah|DəlāYāh]] son père.
 
 ## Le même nom
 
 20 autres personnes le portent.
 
-- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh de la famille d'ʾĂdonīqām]]
-- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh de la seconde famille de Ḥāřim]]
-- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh, chef des fils d'ʾĔlītsāfān]]
-- [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh, descendant de Yədūthūn]]
-- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh, envoyé vers ʾIddō]]
-- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh, fils de Gālāl]]
-- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh, fils de Mattanyāh]]
-- [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh, fils de Yōʾél]]
-- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh, fils de ʿOvéd ʾĔdōm]]
-- [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh, fils de Ḥashshūv]]
-- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh, gardien de la porte de l'Orient]]
-- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh, kohén de la famille de Ḥāřim]]
-- [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh, kohén revenu de Bāvèl]]
-- [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh, le Nèḥĕlāmī]]
-- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh, le scribe des vingt-quatre tours]]
-- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh, musicien à la fête du mur]]
-- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh, nāvīʾ au temps de Řəḥavʿām]]
-- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh, présent à la fête du mur]]
-- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh, père de Shimřī]]
-- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh, père de Ḥattūsh]]
+- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh de la famille d'ʾĂdonīqām]]
+- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|ShəmaʿYāh de la seconde famille de Ḥāřim]]
+- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|ShəmaʿYāh, chef des fils d'ʾĔlītsāfān]]
+- [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh, descendant de Yədūthūn]]
+- [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh, envoyé vers ʾIddō]]
+- [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh, fils de Gālāl]]
+- [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh, fils de MattanYāh]]
+- [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh, fils de YōʾÉl]]
+- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh, fils de ʿOvéd ʾĔdōm]]
+- [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh, fils de Ḥashshūv]]
+- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh, gardien de la porte de l'Orient]]
+- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh, kohén de la famille de Ḥāřim]]
+- [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh, kohén revenu de Bāvèl]]
+- [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh, le Nèḥĕlāmī]]
+- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh, le scribe des vingt-quatre tours]]
+- [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh, musicien à la fête du mur]]
+- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh, nāvīʾ au temps de Řəḥavʿām]]
+- [[Shemaʿyah-present-à-la-fête-du-mur|ShəmaʿYāh, présent à la fête du mur]]
+- [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh, père de Shimřī]]
+- [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh, père de Ḥattūsh]]
 
 ## D'où nous le savons
 

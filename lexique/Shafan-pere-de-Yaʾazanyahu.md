@@ -1,4 +1,4 @@
-# Shāfān, père de Yaʾăzanyāhū
+# Shāfān, père de YaʾăzanYāhū
 
 ## Prononciation
 
@@ -13,19 +13,19 @@
 
 ## Le nom d'un père dans une vision
 
-Shāfān ne paraît ici que pour dire de qui [[Yaʾazanyahu|Yaʾăzanyāhū]] est le fils. Ce fils brûle de l'encens devant des images gravées, dans une pièce obscure du temple (*Ézéchiel* 8:11).
+Shāfān ne paraît ici que pour dire de qui [[Yaʾazanyahu|YaʾăzanYāhū]] est le fils. Ce fils brûle de l'encens devant des images gravées, dans une pièce obscure du temple (*Ézéchiel* 8:11).
 
-Un [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] bien connu avait vécu une génération plus tôt : le secrétaire du **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]], celui qui lui avait lu le livre de la *tōřāh* retrouvé dans le temple (*2 Rois* 22:8-10). [[Yaʾazanyahu|Yaʾăzanyāhū]] est peut-être son fils. Le texte ne le précise pas.
+Un [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] bien connu avait vécu une génération plus tôt : le secrétaire du **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]], celui qui lui avait lu le livre de la *tōřāh* retrouvé dans le temple (*2 Rois* 22:8-10). [[Yaʾazanyahu|YaʾăzanYāhū]] est peut-être son fils. Le texte ne le précise pas.
 
 ## Voir aussi
 
-Son fils : [[Yaʾazanyahu|Yaʾăzanyāhū]].
+Son fils : [[Yaʾazanyahu|YaʾăzanYāhū]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Shafan-fils-d-ʾAtsalyahu|Shāfān, fils d'ʾĂtsalyāhū]]
+- [[Shafan-fils-d-ʾAtsalyahu|Shāfān, fils d'ʾĂtsalYāhū]]
 
 ## D'où nous le savons
 

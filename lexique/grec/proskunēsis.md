@@ -12,7 +12,7 @@
 
 Le corps va jusqu'à terre devant plus grand que soi. Ce geste est la (*proskunēsis* / προσκύνησις). Pour Aristote, c'était une coutume de barbares. « Adoration » dit le sentiment et perd le geste. Le verbe voisin le montre dans ce récit : les **malʾākhīm** « *tombèrent à terre et se prosternèrent* » (*Apocalypse de Moïse*, chapitre 27).
 
-Le nom vient à la dernière phrase. [[Mikhaʾel|Mīkhāʾél]] remonte vers les **shāmayim** en louant : « *À lui reviennent* **Kāvōd**, *honneur et* proskunēsis » (*Apocalypse de Moïse*, chapitre 43).
+Le nom vient à la dernière phrase. [[Mikhaʾel|MīkhāʾÉl]] remonte vers les **shāmayim** en louant : « *À lui reviennent* **Kāvōd**, *honneur et* proskunēsis » (*Apocalypse de Moïse*, chapitre 43).
 
 ## D'où nous le savons
 

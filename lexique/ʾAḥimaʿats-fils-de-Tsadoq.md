@@ -41,13 +41,13 @@ Il crie « ***shālōm*** » en arrivant : tout va bien. Il se prosterne et an
 
 Il répond qu'il a vu un grand tumulte et qu'il n'a pas su ce que c'était (*2 Samuel* 18:29). [[Yoʾav|Yōʾāv]] lui avait pourtant dit que le fils du **mèlèkh** était mort. Le texte ne commente pas sa réponse. [[Dawid|Dāwid]] le fait mettre de côté. C'est le [[Le-Kushi-qui-court-vers-Dawid|Kūshī]], arrivé derrière lui, qui fait comprendre la vérité.
 
-La liste des **kohănīm** donne à ʾĂḥīmaʿats un fils, [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]] (*1 Chroniques* 5:35 (6:9)).
+La liste des **kohănīm** donne à ʾĂḥīmaʿats un fils, [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]] (*1 Chroniques* 5:35 (6:9)).
 
 ## Voir aussi
 
 Sa maison : [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] son père.
 
-Son fils : [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]].
+Son fils : [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]].
 
 ## Le même nom
 

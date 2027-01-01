@@ -12,7 +12,7 @@
 
 « ʾÈfřayim *a multiplié les* mizbəḥōth *pour manquer ; ils sont devenus pour lui des* mizbəḥōth *pour manquer* » (*mizbəḥōth* / מִזְבְּחוֹת), *Osée* 8:11. Manquer, c'est **ḥātāʾ**, rater ce qu'on visait.
 
-Ḥizqiyyāhū fait l'inverse. On rapporte qu'il a ôté les *mizbəḥōth*, et qu'il a dit à Yəhūdāh : « *devant un seul* **mizbéaḥ** *vous vous prosternerez* » (*2 Chroniques* 32:12).
+ḤizqiYYāhū fait l'inverse. On rapporte qu'il a ôté les *mizbəḥōth*, et qu'il a dit à Yəhūdāh : « *devant un seul* **mizbéaḥ** *vous vous prosternerez* » (*2 Chroniques* 32:12).
 
 Le mot est masculin, avec la fin *-ōth* de beaucoup de féminins.
 

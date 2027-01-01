@@ -14,7 +14,7 @@ Quelqu'un était assis, couché ou tombé, et le voilà debout. C'est (*anastasi
 
 La Septante, la traduction grecque de la Bible hébraïque, l'a très peu : trois emplois comparés. L'un d'eux rend *qīmāh*, le fait de se lever (*Lamentations* 3:63).
 
-[[Shimʿon-qui-attend-au-Temple|Shimʿōn]] garde ce sens simple. Il a pris l'enfant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans ses bras, et il dit : « *Celui-ci est là pour la chute et* l'anastasis *de beaucoup en* [[Yisraʾel|Yisřāʾél]] » (*Luc* 2:34). Les mêmes tombent-ils avant de se relever, ou s'agit-il de deux groupes ? La phrase ne le dit pas.
+[[Shimʿon-qui-attend-au-Temple|Shimʿōn]] garde ce sens simple. Il a pris l'enfant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans ses bras, et il dit : « *Celui-ci est là pour la chute et* l'anastasis *de beaucoup en* [[Yisraʾel|YisřāʾÉl]] » (*Luc* 2:34). Les mêmes tombent-ils avant de se relever, ou s'agit-il de deux groupes ? La phrase ne le dit pas.
 
 ### Se lever d'entre les morts
 

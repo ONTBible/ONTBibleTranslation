@@ -13,7 +13,7 @@
 
 Au buisson, [[Mosheh|Moshèh]] cherche à refuser. Il dit à **YHWH** : « *je ne suis pas un* **ʾīsh** *de* dəvāřīm » (*dəvāřīm* / דְּבָרִים), un homme de paroles. Il s'explique aussitôt : sa bouche est lourde, et sa langue aussi (*Exode* 4:10).
 
-Un livre entier s'ouvre pourtant sur les siennes : « *Voici les* dəvāřīm *que* [[Mosheh|Moshèh]] *a dits à tout* Yisřāʾél » (*Deutéronome* 1:1).
+Un livre entier s'ouvre pourtant sur les siennes : « *Voici les* dəvāřīm *que* [[Mosheh|Moshèh]] *a dits à tout* YisřāʾÉl » (*Deutéronome* 1:1).
 
 Devant un autre nom, *dəvāřīm* se raccourcit en *divřé*, « les paroles de ». C'est la forme la plus fréquente du pluriel.
 

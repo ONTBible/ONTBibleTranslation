@@ -26,13 +26,13 @@ La maison d'[[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] s'arrête là. Un chap
 
 Des siècles passent encore. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ramène un groupe de [[Bavel|Bāvèl]] à [[Yerushalayim|Yəřūshālayim]]. Il campe au bord de la rivière [[ʾAhawaʾ|ʾAhăwāʾ]], compte ses gens, et s'aperçoit qu'il n'a personne de la tribu de [[Lewi|Léwī]] pour servir dans la maison d'**ʾĔlohīm**.
 
-Il envoie chercher du monde. On lui amène « *un homme avisé, des fils de Maḥlī* » : [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], avec ses fils et ses frères, dix-huit personnes (*Esdras* 8:18). ==Le nom de Maḥlī sert encore, après l'exil, à dire d'où vient un homme.==
+Il envoie chercher du monde. On lui amène « *un homme avisé, des fils de Maḥlī* » : [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]], avec ses fils et ses frères, dix-huit personnes (*Esdras* 8:18). ==Le nom de Maḥlī sert encore, après l'exil, à dire d'où vient un homme.==
 
 ## Voir aussi
 
 Sa maison : [[Merari|Məřāřī]] son père.
 
-Ses frères : [[Mushi|Mūshī]] et [[Yaʿaziyyahu|Yaʿăziyyāhū]].
+Ses frères : [[Mushi|Mūshī]] et [[Yaʿaziyyahu|YaʿăziYYāhū]].
 
 Ses enfants : [[Livni-fils-de-Maḥli|Livnī]], [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] et [[Qish-fils-de-Maḥli|Qīsh]].
 

@@ -13,13 +13,13 @@
 
 ## Le nom d'un mèlèkh
 
-Un [[ʾAsaʾ|ʾĀsāʾ]] célèbre a été **mèlèkh**, roi, de [[Yehudah|Yəhūdāh]]. Celui-ci est un [[Lewi|Léwī]], et il n'est connu que par son fils, [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]] (*1 Chroniques* 9:16). La famille tient aux villages des gens de [[Netofah|Nətofāh]]. Son nom figure dans la liste de ceux qui habitent le pays après le retour de [[Bavel|Bāvèl]]. *Néhémie* 11, qui donne une liste semblable, ne parle ni de lui ni de son fils.
+Un [[ʾAsaʾ|ʾĀsāʾ]] célèbre a été **mèlèkh**, roi, de [[Yehudah|Yəhūdāh]]. Celui-ci est un [[Lewi|Léwī]], et il n'est connu que par son fils, [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]] (*1 Chroniques* 9:16). La famille tient aux villages des gens de [[Netofah|Nətofāh]]. Son nom figure dans la liste de ceux qui habitent le pays après le retour de [[Bavel|Bāvèl]]. *Néhémie* 11, qui donne une liste semblable, ne parle ni de lui ni de son fils.
 
 ## Voir aussi
 
 Sa maison : [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]] son père.
 
-Son fils : [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]].
+Son fils : [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]].
 
 ## Le même nom
 

@@ -18,7 +18,7 @@ Le soleil se lève sur une pousse, elle brûle, et « *parce qu'elle n'avait pa
 
 L'hébreu placé dessous est presque toujours (*shořèsh* / שֹׁרֶשׁ | *riza* / ῥίζα), « racine » : 12 emplois sur les 15 comparés dans la Septante.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] annonce le *shořèsh* de [[Yishai|Yishay]], dressé comme un signal pour les peuples (*Ésaïe* 11:10). [[Shaʾul-de-Tarsos|Shāʾūl]] le cite : « *Il y aura la* riza *de* [[Yishai|Yishay]] » (*Romains* 15:12). [[Yishai|Yishay]] est le père de [[Dawid|Dāwid]]. ==La racine est ici ce qui sort de la souche==, un rejeton.
+[[Yeshaʿyahu|YəshaʿYāhū]] annonce le *shořèsh* de [[Yishai|Yishay]], dressé comme un signal pour les peuples (*Ésaïe* 11:10). [[Shaʾul-de-Tarsos|Shāʾūl]] le cite : « *Il y aura la* riza *de* [[Yishai|Yishay]] » (*Romains* 15:12). [[Yishai|Yishay]] est le père de [[Dawid|Dāwid]]. ==La racine est ici ce qui sort de la souche==, un rejeton.
 
 L'Apocalypse garde l'image et la double. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y dit : « *Je suis la* riza *et la descendance de* [[Dawid|Dāwid]] » (*Apocalypse* 22:16).
 

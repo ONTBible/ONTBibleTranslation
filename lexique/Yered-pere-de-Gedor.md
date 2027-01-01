@@ -13,7 +13,7 @@
 
 ## Une ville, deux fondateurs
 
-Yèřèd est l'aîné de [[Yehudiyyah|la Yəhudiyyāh]]. On l'appelle « *père de [[Gedor-ville-de-Yehudah|Gədōř]]* » (*1 Chroniques* 4:18). [[Gedor-ville-de-Yehudah|Gədōř]] est une ville des montagnes (*Josué* 15:58). Or, quelques lignes plus haut, le « *père de [[Gedor-ville-de-Yehudah|Gədōř]]* » était un autre homme, [[Penuʾel-pere-de-Gedor|Pənūʾél]] (*1 Chroniques* 4:4). Deux familles se sont peut-être installées au même endroit. Il y avait peut-être aussi deux villes.
+Yèřèd est l'aîné de [[Yehudiyyah|la Yəhudiyyāh]]. On l'appelle « *père de [[Gedor-ville-de-Yehudah|Gədōř]]* » (*1 Chroniques* 4:18). [[Gedor-ville-de-Yehudah|Gədōř]] est une ville des montagnes (*Josué* 15:58). Or, quelques lignes plus haut, le « *père de [[Gedor-ville-de-Yehudah|Gədōř]]* » était un autre homme, [[Penuʾel-pere-de-Gedor|PənūʾÉl]] (*1 Chroniques* 4:4). Deux familles se sont peut-être installées au même endroit. Il y avait peut-être aussi deux villes.
 
 [[Yered|L'autre Yèřèd]] vivait avant les grandes eaux. Il est le père de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (*Genèse* 5:18).
 
@@ -21,13 +21,13 @@ Yèřèd est l'aîné de [[Yehudiyyah|la Yəhudiyyāh]]. On l'appelle « *père
 
 Ses parents : [[Mered|Mèřèd]] son père et [[Yehudiyyah|Yəhudiyyāh]] sa mère.
 
-Ses frères et sœurs : [[Ḥever-pere-de-Sokho|Ḥèvèř]], [[Yequtiʾel|Yəqūthīʾél]], [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]] et [[Yishbaḥ]].
+Ses frères et sœurs : [[Ḥever-pere-de-Sokho|Ḥèvèř]], [[Yequtiʾel|YəqūthīʾÉl]], [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]] et [[Yishbaḥ]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Yered|Yèřèd, fils de Mahălalʾél]]
+- [[Yered|Yèřèd, fils de MahălalʾÉl]]
 
 ## D'où nous le savons
 

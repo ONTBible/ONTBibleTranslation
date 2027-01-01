@@ -1,4 +1,4 @@
-# ʿUzziyyāhū, père de Yəhōnāthān
+# ʿUzziYYāhū, père de Yəhōnāthān
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*ʿUzziyyāhū* / עֻזִּיָּהוּ) veut dire « ma force est Yāhū ». *Yāhū* est une forme courte de **YHWH**.
+(*ʿUzziYYāhū* / עֻזִּיָּהוּ) veut dire « ma force est Yāhū ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Avant le roi du même nom
 
-Ce ʿUzziyyāhū n'est nommé que comme père. Son fils [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]] surveille les réserves de [[Dawid|Dāwid]] dans les campagnes (*1 Chroniques* 27:25). On ne connaît ni sa tribu, ni son métier. Bien plus tard, un **mèlèkh** de [[Yehudah|Yəhūdāh]] portera le même nom : [[ʿUzziyyahu|ʿUzziyyāhū]]. Lui aussi aura beaucoup de terres, de vignes et de bêtes (*2 Chroniques* 26:10).
+Ce ʿUzziYYāhū n'est nommé que comme père. Son fils [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]] surveille les réserves de [[Dawid|Dāwid]] dans les campagnes (*1 Chroniques* 27:25). On ne connaît ni sa tribu, ni son métier. Bien plus tard, un **mèlèkh** de [[Yehudah|Yəhūdāh]] portera le même nom : [[ʿUzziyyahu|ʿUzziYYāhū]]. Lui aussi aura beaucoup de terres, de vignes et de bêtes (*2 Chroniques* 26:10).
 
 ## Voir aussi
 
@@ -25,7 +25,7 @@ Son fils : [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]].
 
 Une autre personne le porte.
 
-- [[ʿUzziyyahu|ʿUzziyyāhū, fils d'ʾĂmatsyāhū]]
+- [[ʿUzziyyahu|ʿUzziYYāhū, fils d'ʾĂmatsYāhū]]
 
 ## D'où nous le savons
 

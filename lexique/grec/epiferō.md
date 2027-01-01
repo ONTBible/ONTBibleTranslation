@@ -12,7 +12,7 @@ Porter la main sur quelqu'un, porter la guerre chez lui, porter une accusation c
 
 Les deux emplois d'ici sont du côté qui pèse. [[Shaʾul-de-Tarsos|Shāʾūl]] pose une question qu'il juge lui-même trop humaine : « **ʾĔlohīm** *serait-il injuste, lui qui* epiferōn *la colère ? Je parle à la manière d'un humain* » (*Romains* 3:5).
 
-L'autre emploi est un refus. [[Mikhaʾel|Mīkhāʾél]] dispute au *diabolos*, l'accusateur, le corps de [[Mosheh|Moshèh]]. Pourtant il « *n'osa pas* epenenkein *un jugement d'insulte, mais il dit : Que le Seigneur te reprenne* » (*Jude* 1:9).
+L'autre emploi est un refus. [[Mikhaʾel|MīkhāʾÉl]] dispute au *diabolos*, l'accusateur, le corps de [[Mosheh|Moshèh]]. Pourtant il « *n'osa pas* epenenkein *un jugement d'insulte, mais il dit : Que le Seigneur te reprenne* » (*Jude* 1:9).
 
 ## D'où nous le savons
 

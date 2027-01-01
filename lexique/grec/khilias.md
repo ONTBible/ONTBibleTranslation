@@ -19,7 +19,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, le mot répond 
 
 ### Douze fois douze
 
-L'Apocalypse porte dix-neuf des vingt-trois emplois. Elle compte les marqués du sceau : « *cent quarante-quatre* khiliades […] *de toute tribu des fils* d'[[Yisraʾel|Yisřāʾél]] » (*Apocalypse* 7:4). Suivent les tribus, douze *khiliades* pour chacune.
+L'Apocalypse porte dix-neuf des vingt-trois emplois. Elle compte les marqués du sceau : « *cent quarante-quatre* khiliades […] *de toute tribu des fils* d'[[Yisraʾel|YisřāʾÉl]] » (*Apocalypse* 7:4). Suivent les tribus, douze *khiliades* pour chacune.
 
 Ailleurs, le compte déborde. Autour du trône, les **malʾākhīm** sont « *des myriades de myriades et des* khiliades *de* khiliadōn » (*Apocalypse* 5:11).
 

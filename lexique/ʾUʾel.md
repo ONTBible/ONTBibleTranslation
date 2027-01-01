@@ -1,4 +1,4 @@
-# ʾŪʾél
+# ʾŪʾÉl
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*ʾŪʾél* / אוּאֵל) veut dire « volonté de Dieu ». La fin du nom est **ʾÉl**, Dieu.
+(*ʾŪʾÉl* / אוּאֵל) veut dire « volonté de Dieu ». La fin du nom est **ʾÉl**, Dieu.
 
 ## Troisième chez Bānī
 
-ʾŪʾél est nommé une seule fois. Il vient après [[Maʿaday|Maʿăday]] et [[ʿAmram-de-la-seconde-famille-de-Bani|ʿAmřām]], dans la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:34). Il a épousé une étrangère après le retour de [[Bavel|Bāvèl]]. L'enquête qui l'a montré a commencé le premier jour du dixième mois et fini le premier jour du premier mois (*Esdras* 10:16-17).
+ʾŪʾÉl est nommé une seule fois. Il vient après [[Maʿaday|Maʿăday]] et [[ʿAmram-de-la-seconde-famille-de-Bani|ʿAmřām]], dans la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:34). Il a épousé une étrangère après le retour de [[Bavel|Bāvèl]]. L'enquête qui l'a montré a commencé le premier jour du dixième mois et fini le premier jour du premier mois (*Esdras* 10:16-17).
 
 ## D'où nous le savons
 

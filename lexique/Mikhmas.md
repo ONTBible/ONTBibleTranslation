@@ -24,7 +24,7 @@ Entre les deux camps, il y a un ravin. Deux dents de rocher le bordent. Elles on
 
 ## Plus tard
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] voit un envahisseur descendre vers [[Yerushalayim|Yəřūshālayim]], village après village. À Mikhmās, il laisse ses bagages (*Ésaïe* 10:28). Après l'exil, 122 hommes de Mikhmās reviennent de [[Bavel|Bāvèl]] (*Esdras* 2:27).
+[[Yeshaʿyahu|YəshaʿYāhū]] voit un envahisseur descendre vers [[Yerushalayim|Yəřūshālayim]], village après village. À Mikhmās, il laisse ses bagages (*Ésaïe* 10:28). Après l'exil, 122 hommes de Mikhmās reviennent de [[Bavel|Bāvèl]] (*Esdras* 2:27).
 
 ## Où c'est
 

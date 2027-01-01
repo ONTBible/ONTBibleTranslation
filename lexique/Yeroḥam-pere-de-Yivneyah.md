@@ -1,4 +1,4 @@
-# Yəřoḥām, père de Yivnəyāh
+# Yəřoḥām, père de YivnəYāh
 
 ## Prononciation
 
@@ -15,13 +15,13 @@
 
 ## Connu par son fils
 
-Yəřoḥām est le père de [[Yivneyah|Yivnəyāh]], un des chefs de famille de [[Binyamin|Binyāmin]] qui vivent à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]] (*1 Chroniques* 9:8). Pour les deux hommes nommés ensuite, le texte remonte plus loin dans les ancêtres. Pour [[Yivneyah|Yivnəyāh]], il s'arrête au père.
+Yəřoḥām est le père de [[Yivneyah|YivnəYāh]], un des chefs de famille de [[Binyamin|Binyāmin]] qui vivent à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]] (*1 Chroniques* 9:8). Pour les deux hommes nommés ensuite, le texte remonte plus loin dans les ancêtres. Pour [[Yivneyah|YivnəYāh]], il s'arrête au père.
 
-Un chapitre plus haut, [[Yeroḥam-pere-de-Shamsheray|un autre Yəřoḥām]] de [[Binyamin|Binyāmin]] a six fils, dans la même ville. Aucun ne s'appelle [[Yivneyah|Yivnəyāh]].
+Un chapitre plus haut, [[Yeroḥam-pere-de-Shamsheray|un autre Yəřoḥām]] de [[Binyamin|Binyāmin]] a six fils, dans la même ville. Aucun ne s'appelle [[Yivneyah|YivnəYāh]].
 
 ## Voir aussi
 
-Son fils : [[Yivneyah|Yivnəyāh]].
+Son fils : [[Yivneyah|YivnəYāh]].
 
 ## Le même nom
 
@@ -30,9 +30,9 @@ Six autres personnes le portent.
 - [[Yeroḥam-de-Gedor|Yəřoḥām de Gədōř]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām de la tribu de Dān]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, fils d'ʾĔlīhūʾ]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, fils de Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, fils de PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, père de Shamshəřay]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, père de ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 

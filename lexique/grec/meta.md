@@ -18,7 +18,7 @@ Devant une voyelle, il se raccourcit en *met'*, ou en *meth'* si la voyelle est 
 
 La Septante, la traduction grecque de la Bible hébraïque, le montre bien. Sur 1157 emplois comparés, 657 rendent (*ʿim* / עִם | *meta* / μετά), « avec », et 253 rendent (*ʾaḥař* / אַחַר | *meta* / μετά), « après ». En hébreu, ==ce sont deux mots distincts==.
 
-[[Mattityahu|Mattithyāhū]] cite un nom qui contient le premier, [[ʿImmanu-ʾEl|ʿImmānū-ʾÉl]], et il le traduit : « meth' *nous* **ʾĔlohīm** » (*Matthieu* 1:23). Son livre se ferme sur la même parole, à la première personne : « *Moi, je suis* meth' *vous tous les jours* » (*Matthieu* 28:20).
+[[Mattityahu|MattithYāhū]] cite un nom qui contient le premier, [[ʿImmanu-ʾEl|ʿImmānū-ʾÉl]], et il le traduit : « meth' *nous* **ʾĔlohīm** » (*Matthieu* 1:23). Son livre se ferme sur la même parole, à la première personne : « *Moi, je suis* meth' *vous tous les jours* » (*Matthieu* 28:20).
 
 ### À table, en guerre
 

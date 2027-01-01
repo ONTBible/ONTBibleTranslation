@@ -14,7 +14,7 @@ La maison de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] venue en [[Mitsrayim|Mits�
 
 On le trouve au désert, quand chacun ramasse la nourriture tombée du ciel. Il faut « *un* ʿomèř *par tête, selon le nombre de vos* nəfāshōth » (*nəfāshōth* / נְפָשׁוֹת), *Exode* 16:16.
 
-Le mot finit en *-ōth*. Une fois, il prend l'autre marque du pluriel, *-īm*. Yəḥèzqéʾl vient d'écrire deux fois *nəfāshōth*, et il écrit *nəfāshīm* dans le même verset (*Ézéchiel* 13:20).
+Le mot finit en *-ōth*. Une fois, il prend l'autre marque du pluriel, *-īm*. YəḥèzqÉʾl vient d'écrire deux fois *nəfāshōth*, et il écrit *nəfāshīm* dans le même verset (*Ézéchiel* 13:20).
 
 ## Le singulier
 

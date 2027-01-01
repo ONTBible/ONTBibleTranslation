@@ -9,21 +9,21 @@
 
 ## Le **Shém**
 
-(*ʾĂvī* / אֲבִי). Le nom veut dire « mon père ». *2 Chroniques* 29:1 le donne en entier : *ʾĂviyyāh*, « Yāh est mon père ». *Yāh* est une forme courte de **YHWH**.
+(*ʾĂvī* / אֲבִי). Le nom veut dire « mon père ». *2 Chroniques* 29:1 le donne en entier : *ʾĂviYYāh*, « Yāh est mon père ». *Yāh* est une forme courte de **YHWH**.
 
-## La mère de Ḥizqiyyāhū
+## La mère de ḤizqiYYāhū
 
-ʾĂvī est la fille de [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh]]. Elle épouse [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Le livre raconte que celui-ci a fait passer un de ses fils par le feu (*2 Rois* 16:3).
+ʾĂvī est la fille de [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh]]. Elle épouse [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Le livre raconte que celui-ci a fait passer un de ses fils par le feu (*2 Rois* 16:3).
 
-Un autre fils, celui d'ʾĂvī, devient **mèlèkh** à vingt-cinq ans. C'est [[Ḥizqiyyahu|Ḥizqiyyāhū]], qui fait disparaître les hauteurs où l'on offrait des sacrifices, et règne vingt-neuf ans (*2 Rois* 18:2-4). Sa mère n'est nommée qu'au début de son règne.
+Un autre fils, celui d'ʾĂvī, devient **mèlèkh** à vingt-cinq ans. C'est [[Ḥizqiyyahu|ḤizqiYYāhū]], qui fait disparaître les hauteurs où l'on offrait des sacrifices, et règne vingt-neuf ans (*2 Rois* 18:2-4). Sa mère n'est nommée qu'au début de son règne.
 
 ## Voir aussi
 
-Sa maison : [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh]] son père.
+Sa maison : [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh]] son père.
 
 Son **ʾīsh** : [[ʾAḥaz|ʾĀḥāz]].
 
-Son fils : [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Son fils : [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 ## D'où nous le savons
 

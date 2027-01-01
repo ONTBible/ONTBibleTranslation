@@ -9,19 +9,19 @@
 
 ## Le **Shém**
 
-(*Yədīdāh* / יְדִידָה). Le nom veut dire « bien-aimée ». Le même mot se trouve dans [[Shelomoh|Yədīdəyāh]], le nom que le **nāvīʾ** [[Natan-le-naviʾ|Nāthān]] apporte à [[Shelomoh|Shəlomoh]] nouveau-né (*2 Samuel* 12:25).
+(*Yədīdāh* / יְדִידָה). Le nom veut dire « bien-aimée ». Le même mot se trouve dans [[Shelomoh|YədīdəYāh]], le nom que le **nāvīʾ** [[Natan-le-naviʾ|Nāthān]] apporte à [[Shelomoh|Shəlomoh]] nouveau-né (*2 Samuel* 12:25).
 
 ## La mère d'un roi de huit ans
 
-Yədīdāh, fille de [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]], vient de [[Botsqat|Botsqath]]. Son mari [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] est tué dans sa maison par ses propres serviteurs. Leur fils [[Yoʾshiyyahu|Yoʾshiyyāhū]] n'a que huit ans, et le peuple le fait **mèlèkh**.
+Yədīdāh, fille de [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]], vient de [[Botsqat|Botsqath]]. Son mari [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] est tué dans sa maison par ses propres serviteurs. Leur fils [[Yoʾshiyyahu|YoʾshiYYāhū]] n'a que huit ans, et le peuple le fait **mèlèkh**.
 
 Il régnera trente et un ans (*2 Rois* 22:1). Le texte ne dit pas qui a gouverné pendant qu'il grandissait. Il ne dit pas non plus si Yədīdāh y a eu une part.
 
 ## Voir aussi
 
-Sa maison : [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]] son père.
+Sa maison : [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]] son père.
 
-Son fils : [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Son fils : [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 ## D'où nous le savons
 

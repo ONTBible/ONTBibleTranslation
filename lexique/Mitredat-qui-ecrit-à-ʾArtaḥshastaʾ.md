@@ -14,7 +14,7 @@
 
 ## Le deuxième signataire
 
-Mithřədāth écrit au **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] avec [[Bishlam|Bishlām]], [[Taveʾel|Tāvəʾél]] et d'autres compagnons (*Esdras* 4:7). On ne sait ni quelle charge il avait, ni où il vivait.
+Mithřədāth écrit au **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] avec [[Bishlam|Bishlām]], [[Taveʾel|TāvəʾÉl]] et d'autres compagnons (*Esdras* 4:7). On ne sait ni quelle charge il avait, ni où il vivait.
 
 Le même livre parle d'un autre [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]], plus ancien. Celui-là était trésorier du **mèlèkh** [[Koresh|Kōřèsh]]. Il a compté les objets de la maison de **YHWH** qu'on renvoyait à [[Yerushalayim|Yəřūshālayim]] (*Esdras* 1:8).
 

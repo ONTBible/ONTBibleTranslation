@@ -1,4 +1,4 @@
-# Pəlatyāh, fils de Yishʿī
+# PəlatYāh, fils de Yishʿī
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Pəlatyāh* / פְּלַטְיָה). Le nom veut dire « Yāh a délivré », il a fait échapper quelqu'un au danger. *Yāh* est une forme courte de **YHWH**.
+(*PəlatYāh* / פְּלַטְיָה). Le nom veut dire « Yāh a délivré », il a fait échapper quelqu'un au danger. *Yāh* est une forme courte de **YHWH**.
 
 ## Le premier des quatre frères
 
-Pəlatyāh est nommé en tête des quatre fils de [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] qui mènent cinq cents hommes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] vers la montagne de [[Seʿir|Séʿīř]] (*1 Chroniques* 4:42).
+PəlatYāh est nommé en tête des quatre fils de [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] qui mènent cinq cents hommes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] vers la montagne de [[Seʿir|Séʿīř]] (*1 Chroniques* 4:42).
 
 Le verset suivant contient un mot de la même famille que son nom. La troupe frappe « *le reste des échappés de [[ʿAmaleq|ʿĂmāléq]]* » (*1 Chroniques* 4:43). *Pəlétāh*, en hébreu, ce sont ceux qui s'en sont tirés. Cette fois, ils n'échappent pas.
 
@@ -21,14 +21,14 @@ Le verset suivant contient un mot de la même famille que son nom. La troupe fra
 
 Sa maison : [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] son père.
 
-Ses frères : [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]], [[Refayah-fils-de-Yishʿi|Řəfāyāh]] et [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]].
+Ses frères : [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]], [[Refayah-fils-de-Yishʿi|ŘəfāYāh]] et [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh, chef du peuple sous Nəḥèmyāh]]
-- [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh, fils de Ḥănanyāh]]
+- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|PəlatYāh, chef du peuple sous NəḥèmYāh]]
+- [[Pelatyah-fils-de-Ḥananyah|PəlatYāh, fils de ḤănanYāh]]
 
 ## D'où nous le savons
 

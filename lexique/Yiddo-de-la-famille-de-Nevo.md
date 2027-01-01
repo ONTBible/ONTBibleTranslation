@@ -12,13 +12,13 @@
 
 ## Yiddō ou Yadday ?
 
-Le texte hébreu écrit trois lettres, ידו, qu'on peut lire Yiddō. Une note des copistes demande de lire Yadday, avec un י à la fin au lieu du ו. Ces deux lettres se confondent facilement. L'homme est le cinquième des sept de [[Nevo|Nəvō]] qui ont épousé des étrangères, entre [[Zevinaʾ|Zəvīnāʾ]] et [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]] (*Esdras* 10:43). Un [[Yiddo-fils-de-Zekharyahu|Yiddō]] plus ancien était chef d'une moitié de tribu sous [[Dawid|Dāwid]] (*1 Chroniques* 27:21).
+Le texte hébreu écrit trois lettres, ידו, qu'on peut lire Yiddō. Une note des copistes demande de lire Yadday, avec un י à la fin au lieu du ו. Ces deux lettres se confondent facilement. L'homme est le cinquième des sept de [[Nevo|Nəvō]] qui ont épousé des étrangères, entre [[Zevinaʾ|Zəvīnāʾ]] et [[Yoʾel-de-la-famille-de-Nevo|YōʾÉl]] (*Esdras* 10:43). Un [[Yiddo-fils-de-Zekharyahu|Yiddō]] plus ancien était chef d'une moitié de tribu sous [[Dawid|Dāwid]] (*1 Chroniques* 27:21).
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Yiddo-fils-de-Zekharyahu|Yiddō, fils de Zəkhařyāhū]]
+- [[Yiddo-fils-de-Zekharyahu|Yiddō, fils de ZəkhařYāhū]]
 
 ## D'où nous le savons
 

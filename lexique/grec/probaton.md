@@ -23,7 +23,7 @@ Quand le berger manque, tout se défait. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] voit
 
 ### Vers l'abattoir
 
-La bête est aussi celle qu'on tue. [[Shaʾul-de-Tarsos|Shāʾūl]] cite un psaume : « *nous avons été comptés comme des* probata *d'abattage* » (*Romains* 8:36). Et un haut fonctionnaire lit dans [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Comme un* probaton, *il a été mené à l'abattage* » (*Actes* 8:32). L'hébreu a là *sèh*, une bête seule (*Ésaïe* 53:7).
+La bête est aussi celle qu'on tue. [[Shaʾul-de-Tarsos|Shāʾūl]] cite un psaume : « *nous avons été comptés comme des* probata *d'abattage* » (*Romains* 8:36). Et un haut fonctionnaire lit dans [[Yeshaʿyahu|YəshaʿYāhū]] : « *Comme un* probaton, *il a été mené à l'abattage* » (*Actes* 8:32). L'hébreu a là *sèh*, une bête seule (*Ésaïe* 53:7).
 
 ## D'où nous le savons
 

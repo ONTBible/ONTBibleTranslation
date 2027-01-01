@@ -13,9 +13,9 @@
 
 ## Deux noms venus du désert ?
 
-[[Mivsam-fils-de-Yishmaʿeʾl|Un fils]] de [[Yishmaʿeʾl|Yishmāʿéʾl]] s'appelle Mivsām, et le suivant s'appelle [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]] (*Genèse* 25:13-14). Or, dans la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], on retrouve ces deux noms ensemble : Mivsām, fils de [[Shallum-fils-de-Shaʾul|Shallum]], puis son fils [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chroniques* 4:25).
+[[Mivsam-fils-de-Yishmaʿeʾl|Un fils]] de [[Yishmaʿeʾl|YishmāʿÉʾl]] s'appelle Mivsām, et le suivant s'appelle [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]] (*Genèse* 25:13-14). Or, dans la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], on retrouve ces deux noms ensemble : Mivsām, fils de [[Shallum-fils-de-Shaʾul|Shallum]], puis son fils [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chroniques* 4:25).
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] vivait au midi, au bord du désert où passaient les gens de [[Yishmaʿeʾl|Yishmāʿéʾl]]. Des familles se sont peut-être mêlées. Le texte ne le dit pas.
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] vivait au midi, au bord du désert où passaient les gens de [[Yishmaʿeʾl|YishmāʿÉʾl]]. Des familles se sont peut-être mêlées. Le texte ne le dit pas.
 
 ## Voir aussi
 
@@ -27,7 +27,7 @@ Son fils : [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]].
 
 Une autre personne le porte.
 
-- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām, fils de Yishmāʿéʾl]]
+- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām, fils de YishmāʿÉʾl]]
 
 ## D'où nous le savons
 

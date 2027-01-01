@@ -1,4 +1,4 @@
-# Yishmaʿyāh
+# YishmaʿYāh
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Yishmaʿyāh* / יִשְׁמַעְיָה) veut dire « Yāh entend ». *Yāh* est une forme courte de **YHWH**.
+(*YishmaʿYāh* / יִשְׁמַעְיָה) veut dire « Yāh entend ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un homme de Givʿōn
 
-Yishmaʿyāh est « *le [[Givʿon|Givʿōnī]], **gibbōř** parmi les Trente et à la tête des Trente* » (*1 Chroniques* 12:4). Un **gibbōř**, c'est un homme dont la force fait le poids. Les Trente sont une troupe choisie de [[Dawid|Dāwid]].
+YishmaʿYāh est « *le [[Givʿon|Givʿōnī]], **gibbōř** parmi les Trente et à la tête des Trente* » (*1 Chroniques* 12:4). Un **gibbōř**, c'est un homme dont la force fait le poids. Les Trente sont une troupe choisie de [[Dawid|Dāwid]].
 
 Sa ville a une longue histoire. Au temps de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], ses habitants avaient obtenu par ruse de rester en vie (*Josué* 9:15). [[Shaʾul-fils-de-Qish|Shāʾūl]], plus tard, a voulu les faire disparaître (*2 Samuel* 21:2). On comprend qu'un homme de [[Givʿon|Givʿōn]] ait pu choisir [[Dawid|Dāwid]]. Le verset, lui, ne donne pas de raison.
 

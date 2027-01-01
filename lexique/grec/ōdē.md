@@ -8,7 +8,7 @@
 
 Une voix chante des paroles : c'est une (*ōdē* / ᾠδή). Les Grecs donnent ce nom au chant de deuil comme au chant de victoire, aux airs de tel ou tel travail, et même au chant des oiseaux. Notre mot « ode » en vient, mais il ne désigne plus guère qu'un poème qu'on lit.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, les 25 emplois comparés rendent tous (*shīř* / שִׁיר | *ōdē* / ᾠδή), « chant », ou sa forme féminine *shīřāh*. C'est *shīřāh* que [[Mosheh|Moshèh]] et les fils de [[Yisraʾel|Yisřāʾél]] chantent en *Exode* 15:1, après la mer.
+Dans la Septante, la traduction grecque de la Bible hébraïque, les 25 emplois comparés rendent tous (*shīř* / שִׁיר | *ōdē* / ᾠδή), « chant », ou sa forme féminine *shīřāh*. C'est *shīřāh* que [[Mosheh|Moshèh]] et les fils de [[Yisraʾel|YisřāʾÉl]] chantent en *Exode* 15:1, après la mer.
 
 L'Apocalypse s'en souvient. Des vainqueurs, debout sur une mer de verre, ou à son bord, « *chantent* l'ōdēn *de* [[Mosheh|Moshèh]] […] *et* l'ōdēn *de l'agneau* » (*Apocalypse* 15:3).
 

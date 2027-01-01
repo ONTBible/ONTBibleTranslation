@@ -1,4 +1,4 @@
-# Qəmūʾél, fils de Nāḥōř
+# QəmūʾÉl, fils de Nāḥōř
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Qəmūʾél* / קְמוּאֵל). On ne sait pas ce que ce nom veut dire.
+(*QəmūʾÉl* / קְמוּאֵל). On ne sait pas ce que ce nom veut dire.
 
 ## Le troisième des huit
 
-[[Milkah|Milkāh]] donne huit fils à [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. Pour six d'entre eux, la liste ne cite aucun enfant. Qəmūʾél est l'une des deux exceptions : il est « *père d'[[ʾAram-fils-de-Qemuʾel|ʾĂřām]]* » (*Genèse* 22:21). L'autre est [[Betuʾel|Bəthūʾél]], père de [[Rivqah|Řivqāh]].
+[[Milkah|Milkāh]] donne huit fils à [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. Pour six d'entre eux, la liste ne cite aucun enfant. QəmūʾÉl est l'une des deux exceptions : il est « *père d'[[ʾAram-fils-de-Qemuʾel|ʾĂřām]]* » (*Genèse* 22:21). L'autre est [[Betuʾel|Bəthūʾél]], père de [[Rivqah|Řivqāh]].
 
 La Bible n'en dit pas plus sur lui. Deux autres hommes portent son nom : l'un de la tribu d'[[ʾEfrayim|ʾÈfřayim]], l'autre de celle de [[Lewi|Léwī]].
 
@@ -31,8 +31,8 @@ Son fils : [[ʾAram-fils-de-Qemuʾel|ʾĂřām]].
 
 Deux autres personnes le portent.
 
-- [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél de la tribu de Léwī]]
-- [[Qemuʾel-fils-de-Shiftan|Qəmūʾél, fils de Shiftān]]
+- [[Qemuʾel-de-la-tribu-de-Lewi|QəmūʾÉl de la tribu de Léwī]]
+- [[Qemuʾel-fils-de-Shiftan|QəmūʾÉl, fils de Shiftān]]
 
 ## D'où nous le savons
 

@@ -1,4 +1,4 @@
-# ʾĔlīʾél, gibbōř nommé avec ʿŌvéd
+# ʾĔlīʾÉl, gibbōř nommé avec ʿŌvéd
 
 ## Prononciation
 
@@ -8,25 +8,25 @@
 
 ## Le **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל) veut dire « **ʾÉl** est Dieu », ou « mon Dieu est Dieu ». Le même mot y est deux fois.
+(*ʾĔlīʾÉl* / אֱלִיאֵל) veut dire « **ʾÉl** est Dieu », ou « mon Dieu est Dieu ». Le même mot y est deux fois.
 
 ## Rien que son nom
 
-Le dernier verset de la liste des hommes forts de [[Dawid|Dāwid]] tient en quatre mots hébreux : « *ʾĔlīʾél, [[ʿOved-gibbor-de-Dawid|ʿŌvéd]] et [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]] [[Metsovayah|ha-Mətsovāyāh]]* » (*1 Chroniques* 11:47). ʾĔlīʾél est le premier. Ni père, ni ville, ni exploit.
+Le dernier verset de la liste des hommes forts de [[Dawid|Dāwid]] tient en quatre mots hébreux : « *ʾĔlīʾÉl, [[ʿOved-gibbor-de-Dawid|ʿŌvéd]] et [[Yaʿasiʾel-le-Metsovayah|YaʿăsīʾÉl]] [[Metsovayah|ha-Mətsovāyāh]]* » (*1 Chroniques* 11:47). ʾĔlīʾÉl est le premier. Ni père, ni ville, ni exploit.
 
-Au verset d'avant, un autre [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél]] avait un surnom. Un troisième, de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], rejoindra [[Dawid|Dāwid]] au désert (*1 Chroniques* 12:12 (12:11)). Est-ce le même que celui-ci ? On ne peut pas le dire.
+Au verset d'avant, un autre [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl]] avait un surnom. Un troisième, de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], rejoindra [[Dawid|Dāwid]] au désert (*1 Chroniques* 12:12 (12:11)). Est-ce le même que celui-ci ? On ne peut pas le dire.
 
 ## Le même nom
 
 Sept autres personnes le portent.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél de la tribu de Mənashshèh]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, chef des fils de Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, fils de Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, fils de Shāshāq]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, le Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, septième des chefs de Gād]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél, surveillant sous Ḥizqiyyāhū]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl de la tribu de Mənashshèh]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, chef des fils de Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, fils de Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, fils de Shāshāq]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, le Maḥăwīm]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, septième des chefs de Gād]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 

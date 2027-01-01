@@ -16,7 +16,7 @@
 
 Kinnèřèth est d'abord une ville forte de la tribu de [[Naftali|Naftālī]] (*Josué* 19:35). Le lac à ses pieds a pris son nom : *yām Kinnèřèth*, « la mer de Kinnèřèth ». ==L'hébreu dit « mer » même pour de l'eau douce.== Sa rive marque la frontière du pays du côté de l'orient (*Nombres* 34:11).
 
-Le nom s'étend aussi à toute la région. Quand [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] attaque le septentrion d'[[Yisraʾel|Yisřāʾél]], il frappe [[Dan|Dān]] et « *tout Kinřōth* » (*1 Rois* 15:20).
+Le nom s'étend aussi à toute la région. Quand [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] attaque le septentrion d'[[Yisraʾel|YisřāʾÉl]], il frappe [[Dan|Dān]] et « *tout Kinřōth* » (*1 Rois* 15:20).
 
 ## Le même lac, plus tard
 
