@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). Les deux mots se lisent « fosse de [[Moʾav|Mōʾāv]] ». [[Moʾav|Mōʾāv]] est un pays voisin, à l'orient de la mer Morte. Le texte n'explique pas ce nom.
+(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). Les deux mots se lisent « fosse de [[Moʾav|Mōʾāv]] ». [[Moʾav|Mōʾāv]] est un pays voisin, à l'orient de la mer de Sel. Le texte n'explique pas ce nom.
 
 ## Le nom d'une grande famille
 

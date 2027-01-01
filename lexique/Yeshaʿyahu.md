@@ -40,7 +40,7 @@ Quand l'armée d'[[ʾAssur|ʾAshshūř]] encercle la ville, le roi [[ḤizqiYYā
 
 ## Le livre qui porte son nom
 
-*YəshaʿYāhū*, que l'ONT range dans les **Nəvīʾīm** — après [[Yirmeyahu|YiřməYāhū]] et [[Yeḥezqeʾl|YəḥèzqÉʾl]], pour finir sur la consolation. C'est là que se lisent les six capacités de la **řūaḥ** de **YHWH**, qui reposent sur le roi promis : **ḥokhmāh** et **bīnāh**, **ʿétsāh** et **gəvūřāh**, **daʿath** et **yiřʾāh** (*Ésaïe* 11:2-3).
+*YəshaʿYāhū*, que l'ONT range dans les **Nəvīʾīm** — après [[Yirmeyahu|YiřməYāhū]] et [[Yeḥezqeʾl|YəḥèzqÉʾl]], pour finir sur la consolation. C'est là que se lisent les six capacités de la **řūaḥ** de **YHWH**, qui reposent sur le rameau sorti de [[Yishai|Yishay]] : **ḥokhmāh** et **bīnāh**, **ʿétsāh** et **gəvūřāh**, **daʿath** et **yiřʾāh** (*Ésaïe* 11:2-3).
 
 Et c'est son rouleau qu'on tend à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans l'assemblée de [[Natsrat|Nātsəřath]]. Il le déroule et lit : *la* **řūaḥ** *est sur moi… pour annoncer* (*lə-vasséř* / לְבַשֵּׂר) *aux* **ʿănāwīm** — le verbe du **məvasséř** (*Luc* 4:17-21 ; *Ésaïe* 61:1). ==Un homme nommé d'après la délivrance lit le rouleau d'un homme nommé d'après la délivrance.== [[Loukas|Lūqās]] ne le relève pas.
 

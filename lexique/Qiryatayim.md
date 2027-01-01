@@ -15,7 +15,7 @@
 
 ## Une ville qui change de mains
 
-Elle se trouve sur le plateau à l'orient de la mer Morte, dans le pays de [[Moʾav|Mōʾāv]].
+Elle se trouve sur le plateau à l'orient de la mer de Sel, dans le pays de [[Moʾav|Mōʾāv]].
 
 Les fils de [[Reʾuven|Řəʾūvén]] la bâtissent en s'installant (*Nombres* 32:37). La tribu la garde dans sa part (*Josué* 13:19).
 

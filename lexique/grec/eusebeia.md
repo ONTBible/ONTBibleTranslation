@@ -14,7 +14,7 @@ Honorer ses parents, honorer les dieux : pour un Grec, c'est le même mot, (*eus
 
 ### Rare dans la Septante
 
-Dans les livres traduits de l'hébreu, la Septante, la version grecque, l'emploie très peu. Elle le met pour la **yiřʾāh** de **YHWH** en *Ésaïe* 11:2, parmi ce que la **Řūaḥ** apporte au roi promis. Quelques versets ne suffisent pas pour en faire son mot habituel.
+Dans les livres traduits de l'hébreu, la Septante, la version grecque, l'emploie très peu. Elle le met pour la **yiřʾāh** de **YHWH** en *Ésaïe* 11:2, parmi ce que la **Řūaḥ** apporte au rameau sorti de [[Yishai|Yishay]]. Quelques versets ne suffisent pas pour en faire son mot habituel.
 
 ### Dans les lettres
 

@@ -11,7 +11,7 @@
 
 (*Sədom* / סְדֹם) est l'une des villes de la plaine du [[Yarden|Yařdén]]. On ne sait pas ce que veut dire son nom. ==On ne sait pas non plus où elle était.==
 
-La plupart des chercheurs regardent vers le midi de la mer Morte. Une colline de sel y porte un nom qui ressemble, *Jebel Usdum*. Mais ce n'est qu'une crête de sel, où aucune ville n'a pu tenir. Peut-être garde-t-elle seulement un souvenir.
+La plupart des chercheurs regardent vers le midi de la mer de Sel. Une colline de sel y porte un nom qui ressemble, *Jebel Usdum*. Mais ce n'est qu'une crête de sel, où aucune ville n'a pu tenir. Peut-être garde-t-elle seulement un souvenir.
 
 ## Avant
 
@@ -52,7 +52,7 @@ Celui qui s'y installe : [[Lot|Lōt]]. Celui qui plaide : [[ʾAvraham|ʾAvřāh�
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît trente-neuf fois.
 - [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sodom_and_Gomorrah), 1911, volume 25, pages 342 et 343, à l'article « Sodom and Gomorrah » : l'emplacement inconnu, et ce que vaut le nom de Jebel Usdum.
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sodom), éditions Zondervan, à l'article « Sodom » : le sens incertain du nom.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סְדֹם : l'emplacement probable au midi de la mer Morte, et la liste des passages.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סְדֹם : l'emplacement probable au midi de la mer de Sel, et la liste des passages.
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 9 fois.
 
 ## Source

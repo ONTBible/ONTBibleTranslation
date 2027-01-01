@@ -25,7 +25,7 @@ Personne n'a pu placer Qīř avec certitude. On le cherche plutôt vers l'orient
 
 ## Une ville du même nom
 
-*Ésaïe* 15:1 parle d'une Qīř de [[Moʾav|Mōʾāv]]. C'est une ville, à l'orient de la mer Morte. Elle n'a rien à voir avec ce pays.
+*Ésaïe* 15:1 parle d'une Qīř de [[Moʾav|Mōʾāv]]. C'est une ville, à l'orient de la mer de Sel. Elle n'a rien à voir avec ce pays.
 
 ## Voir aussi
 

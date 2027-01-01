@@ -13,7 +13,7 @@
 
 ## Le **Shém**
 
-(*ʿIyyé hā-ʿĂvāřīm* / עִיֵּי הָעֲבָרִים). « Les ruines des [[ʿAvarim|ʿĂvāřīm]] ». Un *ʿī* est un tas de pierres, ce qui reste d'une ville tombée. Les [[ʿAvarim|ʿĂvāřīm]] sont les montagnes à l'orient de la mer Morte.
+(*ʿIyyé hā-ʿĂvāřīm* / עִיֵּי הָעֲבָרִים). « Les ruines des [[ʿAvarim|ʿĂvāřīm]] ». Un *ʿī* est un tas de pierres, ce qui reste d'une ville tombée. Les [[ʿAvarim|ʿĂvāřīm]] sont les montagnes à l'orient de la mer de Sel.
 
 ## Le bout du désert
 

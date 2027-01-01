@@ -14,7 +14,7 @@
 
 ## Une entaille dans le plateau
 
-À l'orient de la mer Morte, le pays est haut et plat. L'ʾAřnōn le coupe d'un coup : une gorge très profonde, avec un cours d'eau au fond, qui descend jusqu'à la mer. On l'appelle aujourd'hui le Wadi Mujib.
+À l'orient de la mer de Sel, le pays est haut et plat. L'ʾAřnōn le coupe d'un coup : une gorge très profonde, avec un cours d'eau au fond, qui descend jusqu'à la mer. On l'appelle aujourd'hui le Wadi Mujib.
 
 Une telle entaille fait une bonne frontière : « *l'ʾAřnōn est la limite de [[Moʾav|Mōʾāv]], entre [[Moʾav|Mōʾāv]] et l'[[ʾEmori|ʾĔmořī]]* » (*Nombres* 21:13).
 

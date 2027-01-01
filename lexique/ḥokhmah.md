@@ -33,7 +33,7 @@ On peut alors rapprocher la ḥokhmāh de **tōv**. L'une est le geste, l'autre 
 
 ## La première des six
 
-Sur le roi promis repose la **Řūaḥ** de **YHWH**, et elle porte six capacités (Ésaïe 11:2). La ==ḥokhmāh== ouvre la liste, et **bīnāh** l'accompagne : ==réussir et discerner==, deux choses différentes, et il faut les deux.
+Sur le rameau sorti de [[Yishai|Yishay]] repose la **Řūaḥ** de **YHWH**, et elle porte six capacités (Ésaïe 11:2). La ==ḥokhmāh== ouvre la liste, et **bīnāh** l'accompagne : ==réussir et discerner==, deux choses différentes, et il faut les deux.
 
 ## D'où nous le savons
 

@@ -317,6 +317,8 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
             continue
         if c.base == "ה" and i == n - 1:
             continue  # mappiq
+        if c.base == "א":
+            continue  # mappiq aussi (Gn 43:26, Lv 23:17, Esd 8:18, Jb 33:21) : la lettre se prononce (Gesenius § 14d)
         if i == 0:
             is_forte = False      # dagesh initial : doux, ou conjonctif (dehiq) — jamais doublé
         elif c.base in BGDKPT:

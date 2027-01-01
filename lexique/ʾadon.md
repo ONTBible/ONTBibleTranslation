@@ -33,7 +33,9 @@ Presque toujours, le mot est tenu par un autre. Seul, il est rare : quinze fois 
 
 Dans la *Genèse*, il n'est seul que dans la bouche de [[Yosef-fils-de-Yaʿaqov|Yōséf]], deux versets de suite : « *un* ʾādōn *pour toute sa maison* », « *un* ʾādōn *pour tout* [[Mitsřayim]] » (45:8-9). Ailleurs, des orgueilleux demandent : « *Qui est maître sur nous ?* » (Psaumes 12:5 (12:4)).
 
-Et avec l'article, *hā-ʾādōn*, « le Maître », c'est **YHWH** (Exode 23:17 ; Malachie 3:1). Josué l'appelle « l'ʾādōn *de toute* l'**ʾèřèts** » (3:11).
+Et avec l'article, *hā-ʾādōn*, « le Maître », c'est **YHWH** (Exode 23:17). Josué l'appelle « l'ʾādōn *de toute* l'**ʾèřèts** » (3:11).
+
+Un verset fait hésiter. « *Le Maître que vous cherchez viendra soudain à son Temple* » (Malachie 3:1). Rashi et Ibn Ezra lisent là **YHWH**. David Qimḥi, vers 1200, lit le *māshīaḥ*, l'oint. Le texte dit *hā-ʾādōn*, et ne dit pas qui.
 
 ## Mêmes lettres, trois lectures
 
@@ -60,6 +62,7 @@ Trois hommes se tiennent devant [[ʾAvřāhām]]. Il court vers eux et dit אֲ�
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 328 fois, dont 72 dans la *Genèse*, comptées une par une.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָדוֹן. Pour eux, les trois pointages servent à distinguer Dieu des hommes. Ils disent leur doute sur Genèse 18:3, 19:2 et 19:18.
 - [*Gesenius' Hebrew Grammar*, chapitre 124](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124), 1910, pour le pluriel d'honneur, avec Ésaïe 19:4 et Genèse 42:30.
+- [Rashi](https://www.sefaria.org/Rashi_on_Malachi.3.1), [Ibn Ezra](https://www.sefaria.org/Ibn_Ezra_on_Malachi.3.1) et [David Qimḥi](https://www.sefaria.org/Radak_on_Malachi.3.1), sur Malachie 3:1 : qui est le Maître.
 
 ## Formes
 

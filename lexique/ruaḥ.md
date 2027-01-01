@@ -45,7 +45,7 @@ Trois mots se tiennent ici, et on les confond. La **nèfèsh** est la vie concr�
 
 La première fois que le mot paraît, il n'y a encore ni souffle ni vivant : « *et la Řūaḥ d'*ʾĔlohīm *planait sur la face des eaux* » (Genèse 1:2). Est-ce un vent, est-ce son souffle, est-ce lui ? Le verset ne sépare pas, et l'ONT garde le mot.
 
-C'est cette même ==Řūaḥ== qui se pose sur le roi promis et qui porte en lui six capacités : **ḥokhmāh** et **bīnāh**, **ʿétsāh** et **gəvūřāh**, **daʿath** et **yiřʾāh** (Ésaïe 11:2). Le verset suivant ouvre par *wa-hăřīḥō*, « il respirera », bâti sur les mêmes lettres : on peut y entendre un jeu de mots.
+C'est cette même ==Řūaḥ== qui se pose sur le rameau sorti de [[Yishai|Yishay]], le père de [[Dawid|Dāwid]], et qui porte en lui six capacités : **ḥokhmāh** et **bīnāh**, **ʿétsāh** et **gəvūřāh**, **daʿath** et **yiřʾāh** (Ésaïe 11:2). Le verset suivant ouvre par *wa-hăřīḥō*, « il respirera », bâti sur les mêmes lettres : on peut y entendre un jeu de mots.
 
 ## Le pluriel
 
