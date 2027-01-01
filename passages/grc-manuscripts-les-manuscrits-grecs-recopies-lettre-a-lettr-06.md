@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 6. Empreinte de la section : `c0f243d3a9c30de9`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 6. Empreinte de la section : `b0d57385ab1744d5`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - ==le texte est celui de la première main==. Les notes disent ce que les correcteurs ont changé : `D**`, un Grec
   du VIIe siècle environ ; `D***`, un autre du début du IXe ; `Dnov`, quelqu'un du XVIe. En *1 Timothée* 3:16, le scribe a écrit
@@ -16,17 +16,16 @@
   lignes. Elle compte l'*Épître de Barnabé*, le *Pasteur*, les *Actes de Paul* et la *Révélation de Pierre*, et
   ne nomme ni *Philippiens*, ni *Thessaloniciens*, ni *Hébreux*. Nous ne l'avons pas recopiée.
 
-==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
-lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
-erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
+Le codex Freerianus (016, « I », Ve siècle) a été acheté en 1906 à Gizeh, près du Caire : un bloc de parchemin noir et dur, dont on a décollé
+les feuilles une à une avec un couteau. Il reste 84 feuillets à demi rongés,
+des lettres de *Shaʾul*, *Hébreux* comprise. Birmingham nous en donnait *Galates* et *Éphésiens* ; les onze autres lettres, 417 versets, viennent
+de l'édition de Sanders, 1918, dans le domaine public. 51 pages lues à l'œil par deux lecteurs qui ne se
+voyaient pas. Les contrôles :
 
-Le 1er janvier 2027 : 306 manuscrits, 93 548 versets. Chaque verset de plus de 25 lettres a
-été confronté au même verset du SBLGNT et du texte byzantin ; une vingtaine seulement ne leur
-ressemblent pas, et ce sont des variantes, des fragments trop courts ou un autre découpage.
-
-**Libre, on la prend ; protégée, on fait la nôtre** — décision de l'auteur du même jour.
-Le texte d'un scribe n'appartient à personne, mais la transcription d'un savant peut
-être sous licence, surtout ce qu'il restitue. Quand elle l'est, on lit la photo et on
-transcrit soi-même, sans recopier ses lettres entre crochets. Une clause non commerciale,
-comme celle d'Abegg pour Qumrân, passe tant que l'app et le site sont gratuits : c'est le
-cas de `arc-abegg/`.
+- 1 613 lignes lues deux fois : aucune lettre ne diffère, et un seul point sous une lettre ;
+- *Galates* et *Éphésiens*, comparées à Birmingham : 70 versets, trois lettres de différence parmi celles qui se voient.
+  En *Galates* 4:8 Sanders lit `ουσιν` et Birmingham `ουσι` ; en *Éphésiens* 2:16 et 3:19 il imprime `ιου` et
+  `γληρωθη`, où Birmingham lit `του` et `πληρωθη`. Les deux
+  éditions ne mettent pas toujours les crochets à la même lettre ;
+- 241 des 254 notes de Sanders qui nomment un mot se vérifient dans notre texte. Les 13 autres s'expliquent, par
+  exemple quand le mot est dans une partie perdue.

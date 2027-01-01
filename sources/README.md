@@ -680,11 +680,59 @@ domaine public. 367 pages lues à l'œil par deux lecteurs qui ne se voyaient pa
   lignes. Elle compte l'*Épître de Barnabé*, le *Pasteur*, les *Actes de Paul* et la *Révélation de Pierre*, et
   ne nomme ni *Philippiens*, ni *Thessaloniciens*, ni *Hébreux*. Nous ne l'avons pas recopiée.
 
+Le codex Freerianus (016, « I », Ve siècle) a été acheté en 1906 à Gizeh, près du Caire : un bloc de parchemin noir et dur, dont on a décollé
+les feuilles une à une avec un couteau. Il reste 84 feuillets à demi rongés,
+des lettres de *Shaʾul*, *Hébreux* comprise. Birmingham nous en donnait *Galates* et *Éphésiens* ; les onze autres lettres, 417 versets, viennent
+de l'édition de Sanders, 1918, dans le domaine public. 51 pages lues à l'œil par deux lecteurs qui ne se
+voyaient pas. Les contrôles :
+
+- 1 613 lignes lues deux fois : aucune lettre ne diffère, et un seul point sous une lettre ;
+- *Galates* et *Éphésiens*, comparées à Birmingham : 70 versets, trois lettres de différence parmi celles qui se voient.
+  En *Galates* 4:8 Sanders lit `ουσιν` et Birmingham `ουσι` ; en *Éphésiens* 2:16 et 3:19 il imprime `ιου` et
+  `γληρωθη`, où Birmingham lit `του` et `πληρωθη`. Les deux
+  éditions ne mettent pas toujours les crochets à la même lettre ;
+- 241 des 254 notes de Sanders qui nomment un mot se vérifient dans notre texte. Les 13 autres s'expliquent, par
+  exemple quand le mot est dans une partie perdue.
+
+`016-sanders-1918.txt` garde la lecture ligne par ligne, et `016-sanders-1918-notes.tsv` les notes, à leur verset. À savoir :
+
+- ==ce qui est entre crochets n'est pas un témoignage du manuscrit== : Sanders l'a rempli d'après le texte de
+  Westcott et Hort, pour que la ligne se lise. Ne jamais citer ce codex pour un mot entre crochets ;
+- ses notes disent la leçon de Westcott et Hort : « `διδασκαλια` pro `αληθεια` » veut dire que le
+  manuscrit porte `αληθεια`, « vérité » (*1 Timothée* 5:17) ;
+- en *Colossiens* 2:17-18, le scribe passe de « ce qui vient » à « ce qu'il a vu » : les mots entre les deux manquent ;
+- *Hébreux* vient après *2 Thessaloniciens* ;
+- les numéros de versets sont ceux du SBLGNT. Sanders en place quelques-uns un peu plus loin, et en oublie six.
+
+Le codex Coislinianus (015, « H », VIe siècle) vient du Mont-Athos. En 1889, ses 41 feuillets connus
+étaient dispersés entre Paris, l'Athos, Moscou, Saint-Pétersbourg, Kiev et Turin. Birmingham nous en donnait
+*1 Corinthiens* et *Galates* ; *2 Corinthiens*, *Colossiens*, *1 Thessaloniciens*, *Hébreux*, les deux lettres à
+*Timothée* et *Tite*, 187 versets, viennent de l'édition d'Henri Omont, 1889, dans le domaine public. 41 pages lues à l'œil
+par deux lecteurs qui ne se voyaient pas. Les contrôles :
+
+- 1 292 lignes lues deux fois : une seule lettre du texte diffère (*1 Timothée* 3:9), tranchée sur l'image ;
+- *1 Corinthiens* et *Galates*, comparées à Birmingham : 41 versets communs. Omont lit `υμας` et Birmingham `ημας` en
+  *Galates* 1:6 ; Omont a un sigma de trop en 2:14. Quatre fois, Omont imprime `ημεις` là où
+  Birmingham voit que le scribe avait écrit `ημις`, corrigé ensuite ;
+- la liste où Omont relève les écarts de son texte avec l'édition de Gebhardt a été lue en entier et confrontée à la nôtre.
+
+`015-omont-1889.txt` garde la lecture ligne par ligne, avec les sommaires des chapitres ; `015-omont-1889-notes.tsv`,
+ce qui est écrit au-dessus des lignes et dans les marges. À savoir :
+
+- le texte est coupé ==en stiques== : une ligne par membre de phrase. Sa dernière page dit pourquoi : « une lecture facile à saisir » ;
+- une main plus tardive a repassé toutes les lettres à l'encre et ajouté esprits, accents et points. Les accents ne
+  sont pas recopiés, et un point ne prouve rien du premier scribe ;
+- la marge nomme ==la source des citations== : « Psaume 2 », « Deutéronome », « Ésaïe » en face d'*Hébreux* 1 et 2 ;
+- la dernière page (p. 53 de l'édition) dit que le livre ==a été comparé à l'exemplaire de Césarée, de la bibliothèque de
+  Pamphile, écrit de sa main== ;
+- Birmingham a des passages de *Galates* qu'Omont n'avait pas (4:27-29 et 5:6-10). Pour les sept autres lettres, nous
+  n'avons que les feuillets connus en 1889.
+
 ==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
 lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
 erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
 
-Le 1er janvier 2027 : 306 manuscrits, 93 548 versets. Chaque verset de plus de 25 lettres a
+Le 1er janvier 2027 : 306 manuscrits, 94 152 versets. Chaque verset de plus de 25 lettres a
 été confronté au même verset du SBLGNT et du texte byzantin ; une vingtaine seulement ne leur
 ressemblent pas, et ce sont des variantes, des fragments trop courts ou un autre découpage.
 
