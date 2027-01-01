@@ -68,6 +68,7 @@ désigné, et cet index n'en est qu'une table.*
 | `CLAUDE.md` | 3759 | Décision de l'auteur du 8 septembre 2026. L'hébreu pose parfois le verbe |
 | `CLAUDE.md` | 3825 | Décision de l'auteur du 10 septembre 2026. L'hébreu écrit cinq fois dans |
 | `CLAUDE.md` | 3908 | Décision de l'auteur du 31 décembre 2026, prise en relisant Tōlədōth face à |
+| `CLAUDE.md` | 4178 | On regarde le manuscrit avant de traduire. Décision de l'auteur du 1er janvier 2027 : |
 | `PROPOSITIONS.md` | 3 | Décision de l'auteur du 21 septembre 2026. Toute PR s'inscrit ici, **par |
 | `PROPOSITIONS.md` | 136 | décision de l'auteur du 16 septembre 2026. |
 | `PROPOSITIONS.md` | 896 | Pourquoi. Décision de l'auteur du 16 décembre 2026, l'après-midi, prise |
