@@ -19,7 +19,7 @@ Pour situer une femme, le texte dit d'elle qu'elle est « *sœur de Naḥam* �
 
 ## Voir aussi
 
-Sa sœur : [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+Sa sœur : [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 ## D'où nous le savons
 

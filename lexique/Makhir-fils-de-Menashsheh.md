@@ -19,7 +19,7 @@ Mākhīř est le fils aîné de [[Menashsheh-fils-de-Yosef|Mənashshèh]], et le
 
 ## Le pays de Gilʿād
 
-[[Yisraʾel|Yisřāʾél]] reste très longtemps à [[Mitsrayim|Mitsřayim]]. Quand le peuple en sort, le nom de Mākhīř désigne une grande famille, celle de ses descendants.
+[[Yisraʾel|YisřāʾÉl]] reste très longtemps à [[Mitsrayim|Mitsřayim]]. Quand le peuple en sort, le nom de Mākhīř désigne une grande famille, celle de ses descendants.
 
 Elle marche vers les hauteurs de [[Gilʿad|Gilʿād]], à l'orient du [[Yarden|Yařdén]]. Elle les prend et en chasse les [[ʾEmori|ʾĔmořī]]. ==Alors [[Mosheh|Moshèh]] donne [[Gilʿad|Gilʿād]] « *à Mākhīř, fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]]* »== (*Nombres* 32:40). Le livre de *Josué* dit pourquoi : « *car il était homme de guerre* » (*Josué* 17:1).
 
@@ -43,7 +43,7 @@ L'**ʾishshāh** de Mākhīř s'appelle [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkh
 
 Ses parents : [[Menashsheh-fils-de-Yosef|Mənashshèh]] son père et [[ha-ʾArammiyyah-mere-de-Makhir|ha-ʾĂřammiyyāh]] sa mère.
 
-Son frère : [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]].
+Son frère : [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]].
 
 Sa **ʾishshāh** : [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]].
 
@@ -53,7 +53,7 @@ Ses enfants : [[Gilʿad-fils-de-Makhir|Gilʿād]], [[Peresh|Pèřèsh]], [[Share
 
 Une autre personne le porte.
 
-- [[Makhir-fils-d-ʿAmmiʾel|Mākhīř, fils d'ʿAmmīʾél]]
+- [[Makhir-fils-d-ʿAmmiʾel|Mākhīř, fils d'ʿAmmīʾÉl]]
 
 ## D'où nous le savons
 

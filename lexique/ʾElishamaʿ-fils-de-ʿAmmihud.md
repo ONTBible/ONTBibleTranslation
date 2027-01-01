@@ -37,10 +37,10 @@ Son fils : [[Nun|Nūn]].
 Cinq autres personnes le portent.
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ, fils de Dāwid]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, fils de Yəqamyāh]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, fils de YəqamYāh]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ, kohén sous Yəhōshāfāt]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ, le scribe de Yəhōyāqīm]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, père de Nəthanyāh]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, père de NəthanYāh]]
 
 ## D'où nous le savons
 

@@ -15,13 +15,13 @@
 
 ## Le premier nommé
 
-Yəʿūsh ouvre la liste des fils de [[Reḥavʿam|Řəḥavʿām]]. Sa mère est [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], la première épouse nommée (*2 Chroniques* 11:19). Il est donc peut-être l'aîné. Pourtant, il ne deviendra pas **mèlèkh**. Son père préfère [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], le fils d'une autre épouse, et le met à la tête de ses frères pour qu'il règne (*2 Chroniques* 11:22). La Bible ne dit pas comment Yəʿūsh l'a accepté.
+Yəʿūsh ouvre la liste des fils de [[Reḥavʿam|Řəḥavʿām]]. Sa mère est [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], la première épouse nommée (*2 Chroniques* 11:19). Il est donc peut-être l'aîné. Pourtant, il ne deviendra pas **mèlèkh**. Son père préfère [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], le fils d'une autre épouse, et le met à la tête de ses frères pour qu'il règne (*2 Chroniques* 11:22). La Bible ne dit pas comment Yəʿūsh l'a accepté.
 
 ## Voir aussi
 
 Ses parents : [[Reḥavʿam|Řəḥavʿām]] son père et [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] sa mère.
 
-Ses frères et sœurs : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] et [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Ses frères et sœurs : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] et [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## Le même nom
 

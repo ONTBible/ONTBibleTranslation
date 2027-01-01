@@ -1,4 +1,4 @@
-# Mīkhāʾél, fils de Baʿăséyāh
+# MīkhāʾÉl, fils de BaʿăséYāh
 
 ## Prononciation
 
@@ -9,17 +9,17 @@
 
 ## Le **Shém**
 
-(*Mīkhāʾél* / מִיכָאֵל) est une question : « Qui est comme **ʾÉl** ? », c'est-à-dire comme Dieu.
+(*MīkhāʾÉl* / מִיכָאֵל) est une question : « Qui est comme **ʾÉl** ? », c'est-à-dire comme Dieu.
 
 ## L'arrière-grand-père du chanteur
 
-Onze personnes portent ce nom dans la Bible. Celui-ci est de la tribu de [[Lewi|Léwī]]. Son père est [[Baʿaseyah|Baʿăséyāh]], son fils [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] (*1 Chroniques* 6:25 (6:40)).
+Onze personnes portent ce nom dans la Bible. Celui-ci est de la tribu de [[Lewi|Léwī]]. Son père est [[Baʿaseyah|BaʿăséYāh]], son fils [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] (*1 Chroniques* 6:25 (6:40)).
 
-Trois générations après lui naît [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], que [[Dawid|Dāwid]] charge de chanter devant le coffre de **YHWH**. C'est à cause d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] qu'on a gardé le nom de Mīkhāʾél : le livre voulait dire de qui descendait le chanteur.
+Trois générations après lui naît [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], que [[Dawid|Dāwid]] charge de chanter devant le coffre de **YHWH**. C'est à cause d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] qu'on a gardé le nom de MīkhāʾÉl : le livre voulait dire de qui descendait le chanteur.
 
 ## Voir aussi
 
-Sa maison : [[Baʿaseyah|Baʿăséyāh]] son père.
+Sa maison : [[Baʿaseyah|BaʿăséYāh]] son père.
 
 Son fils : [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]].
 
@@ -27,16 +27,16 @@ Son fils : [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]].
 
 Dix autres personnes le portent.
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, chef de mille de Mənashshèh]]
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, fils d'ʾĂvīḥayil]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, fils de Bəřiʿāh]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, fils de Yizřaḥyāh]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, fils de Yəhōshāfāt]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, fils de Yəshīshay]]
-- [[Mikhaʾel|Mīkhāʾél, le malʾākh]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, père de Səthūř]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, père de Zəvadyāh]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, père de ʿOmřī]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl, chef de mille de Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl, fils d'ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl, fils de Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl, fils de YizřaḥYāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl, fils de Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl, fils de Yəshīshay]]
+- [[Mikhaʾel|MīkhāʾÉl, le malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl, père de Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl, père de ZəvadYāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl, père de ʿOmřī]]
 
 ## D'où nous le savons
 

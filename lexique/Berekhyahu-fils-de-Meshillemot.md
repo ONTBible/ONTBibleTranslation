@@ -1,4 +1,4 @@
-# Bèřèkhyāhū, fils de Məshillémōth
+# BèřèkhYāhū, fils de Məshillémōth
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Bèřèkhyāhū* / בֶּרֶכְיָהוּ) veut dire « Yāhū bénit ». Yāhū est une forme courte de **YHWH**.
+(*BèřèkhYāhū* / בֶּרֶכְיָהוּ) veut dire « Yāhū bénit ». Yāhū est une forme courte de **YHWH**.
 
 ## Des vêtements pour les captifs
 
-Bèřèkhyāhū est l'un des quatre chefs d'[[ʾEfrayim|ʾÈfřayim]] qui refusent de garder les prisonniers de [[Yehudah|Yəhūdāh]] (*2 Chroniques* 28:12). Les soldats laissent là les captifs et le butin. Alors des hommes « *désignés par leur nom* » se lèvent. Ce sont peut-être ces quatre-là. ==Avec le butin, ils habillent ceux qui sont nus== ; ils leur donnent des sandales, à manger, à boire, et mettent les plus faibles sur des ânes (*2 Chroniques* 28:15).
+BèřèkhYāhū est l'un des quatre chefs d'[[ʾEfrayim|ʾÈfřayim]] qui refusent de garder les prisonniers de [[Yehudah|Yəhūdāh]] (*2 Chroniques* 28:12). Les soldats laissent là les captifs et le butin. Alors des hommes « *désignés par leur nom* » se lèvent. Ce sont peut-être ces quatre-là. ==Avec le butin, ils habillent ceux qui sont nus== ; ils leur donnent des sandales, à manger, à boire, et mettent les plus faibles sur des ânes (*2 Chroniques* 28:15).
 
 ## Voir aussi
 
@@ -25,7 +25,7 @@ Sa maison : [[Meshillemot|Məshillémōth]] son père.
 
 Une autre personne le porte.
 
-- [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū, fils de Shimʿāʾ]]
+- [[Berekhyahu-fils-de-Shimʿaʾ|BèřèkhYāhū, fils de Shimʿāʾ]]
 
 ## D'où nous le savons
 

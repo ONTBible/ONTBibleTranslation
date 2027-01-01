@@ -13,7 +13,7 @@
 
 ## Resté fidèle
 
-[[Dawid|Dāwid]] est vieux et couché. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] se fait déjà traiter en roi, sans rien lui demander. Le chef de l'armée le suit. Le récit nomme alors ceux qui refusent : [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], [[Natan-le-naviʾ|Nāthān]], [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], Řéʿī et les **gibbōřīm**, les combattants d'élite de [[Dawid|Dāwid]] (*1 Rois* 1:8).
+[[Dawid|Dāwid]] est vieux et couché. Son fils [[ʾAdoniyyah|ʾĂdoniYYāhū]] se fait déjà traiter en roi, sans rien lui demander. Le chef de l'armée le suit. Le récit nomme alors ceux qui refusent : [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]], [[Natan-le-naviʾ|Nāthān]], [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], Řéʿī et les **gibbōřīm**, les combattants d'élite de [[Dawid|Dāwid]] (*1 Rois* 1:8).
 
 C'est tout ce qu'on sait de Řéʿī. Sa charge n'est pas dite. Mais son nom est rangé du côté qui l'emporta, celui de [[Shelomoh|Shəlomoh]].
 

@@ -18,11 +18,11 @@ Elle a eu deux autres noms. Avant, elle s'appelait Qiřyath Séfèř (*Josué* 1
 
 La ville est dans la montagne de [[Yehudah|Yəhūdāh]], du côté de [[Ḥevron|Ḥèvřōn]]. Des [[ʿAnaqim|ʿĂnāqīm]], des hommes très grands, y habitent (*Josué* 11:21).
 
-[[Kalev|Kālév]] fait une promesse : « *Celui qui frappera Qiřyath Séfèř et la prendra, je lui donnerai [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] ma fille pour **ʾishshāh*** » (*Josué* 15:16). [[ʿOtniʾel|ʿOthnīʾél]] la prend, et il épouse [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] (*Josué* 15:17).
+[[Kalev|Kālév]] fait une promesse : « *Celui qui frappera Qiřyath Séfèř et la prendra, je lui donnerai [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] ma fille pour **ʾishshāh*** » (*Josué* 15:16). [[ʿOtniʾel|ʿOthnīʾÉl]] la prend, et il épouse [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] (*Josué* 15:17).
 
 La terre qu'elle reçoit est sèche. Elle va voir son père et descend de son âne. [[Kalev|Kālév]] lui demande ce qu'elle a. Elle répond : « *Tu m'as donné une terre du midi. Donne-moi aussi des sources d'eau* » (*Juges* 1:15). ==Il lui donne les sources d'en haut et les sources d'en bas.==
 
-Un autre récit dit que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] a pris la ville avec tout [[Yisraʾel|Yisřāʾél]] (*Josué* 10:38-39). Le texte garde les deux.
+Un autre récit dit que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] a pris la ville avec tout [[Yisraʾel|YisřāʾÉl]] (*Josué* 10:38-39). Le texte garde les deux.
 
 Plus tard, Dəvīř est donnée aux fils d'[[ʾAharon|ʾAhăřon]], les **kohănīm** (*Josué* 21:15).
 
@@ -34,7 +34,7 @@ Deux autres lieux portent ce nom : l'un près de la vallée d'[[ʿEmeq-ʿAkhor|�
 
 ## Voir aussi
 
-Celui qui la prend : [[ʿOtniʾel|ʿOthnīʾél]]. Celle qui demande l'eau : [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]. Le roi du même nom : [[Devir-melekh-de-ʿEglon|Dəvīř]].
+Celui qui la prend : [[ʿOtniʾel|ʿOthnīʾÉl]]. Celle qui demande l'eau : [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]. Le roi du même nom : [[Devir-melekh-de-ʿEglon|Dəvīř]].
 
 ## D'où nous le savons
 

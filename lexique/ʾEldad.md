@@ -52,7 +52,7 @@ Un livre perdu portait leurs deux noms. Le *Pasteur* d'Hermas, un écrit grec du
 
 Celui de qui **YHWH** prend la **řūaḥ** : [[Moshèh]]. Celui qui s'inquiète : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], fils de [[Nūn]].
 
-Celui qui annonce le vœu accompli : [[Yōʾél]].
+Celui qui annonce le vœu accompli : [[YōʾÉl]].
 
 **nāvīʾ** et **řūaḥ**, pour ce qui se pose sur eux.
 

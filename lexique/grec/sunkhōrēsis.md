@@ -13,7 +13,7 @@
 
 À Alexandrie, on déposait au tribunal un accord écrit entre deux personnes. On l'appelait (*sunkhōrēsis* / συγχώρησις) : ce que l'on concède, ce que l'on accorde. Le nom vient du verbe *sunkhōreō*, céder. Il a pris aussi le sens de pardon.
 
-[[ʾadam|ʾĀdām]] a demandé ce pardon en quittant le Jardin. Les **malʾākhīm** l'ont demandé pour lui à sa mort. [[Mikhaʾel|Mīkhāʾél]] l'emporte alors dans le Jardin, comme **ʾĔlohīm** l'avait dit, « *pour la* sunkhōrēsis d'[[ʾadam|ʾĀdām]] » (*Apocalypse de Moïse*, chapitre 37).
+[[ʾadam|ʾĀdām]] a demandé ce pardon en quittant le Jardin. Les **malʾākhīm** l'ont demandé pour lui à sa mort. [[Mikhaʾel|MīkhāʾÉl]] l'emporte alors dans le Jardin, comme **ʾĔlohīm** l'avait dit, « *pour la* sunkhōrēsis d'[[ʾadam|ʾĀdām]] » (*Apocalypse de Moïse*, chapitre 37).
 
 ## D'où nous le savons
 

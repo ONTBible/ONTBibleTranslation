@@ -20,9 +20,9 @@ C'est là qu'habite [[ʾIyyov|ʾIyyōv]].
 
 Le livre qui porte son **shém** s'ouvre ainsi : *ʾīsh hāyāh bə-ʾèřèts-ʿŪts* — ==un **ʾīsh** était dans le pays d'ʿŪts== (*Job* 1:1). Quatre mots en hébreu, et le livre est ouvert.
 
-Ce détail géographique n'en est pas un. La question la plus dure du corpus — celle de l'**ʾīsh** **tsaddīq** qui souffre sans raison, et qui demande des comptes — ==n'est pas posée depuis [[Yisraʾel|Yisřāʾél]]==. Elle est posée ==depuis l'intérieur du monde sémitique==, chez un homme que le livre dit « *plus grand que tous les fils de l'orient* » (*Job* 1:3).
+Ce détail géographique n'en est pas un. La question la plus dure du corpus — celle de l'**ʾīsh** **tsaddīq** qui souffre sans raison, et qui demande des comptes — ==n'est pas posée depuis [[Yisraʾel|YisřāʾÉl]]==. Elle est posée ==depuis l'intérieur du monde sémitique==, chez un homme que le livre dit « *plus grand que tous les fils de l'orient* » (*Job* 1:3).
 
-La table des peuples avait rangé un ʿŪts chez [[Shem-fils-de-Noaḥ|Shém]], longtemps avant. L'ONT rapproche les deux : ==la souffrance du **tsaddīq** est une question plus large que [[Yisraʾel|Yisřāʾél]].==
+La table des peuples avait rangé un ʿŪts chez [[Shem-fils-de-Noaḥ|Shém]], longtemps avant. L'ONT rapproche les deux : ==la souffrance du **tsaddīq** est une question plus large que [[Yisraʾel|YisřāʾÉl]].==
 
 ## Voir aussi
 

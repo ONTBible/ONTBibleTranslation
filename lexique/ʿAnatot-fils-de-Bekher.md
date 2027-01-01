@@ -13,7 +13,7 @@
 
 ## Le nom d'un village célèbre
 
-ʿĂnāthōth est le huitième des neuf fils de [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chroniques* 7:8). La ville du même nom se trouve dans le pays de sa tribu, [[Binyamin|Binyāmin]]. C'est là que naîtra, des siècles après, le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], qui portera la parole de **YHWH** (*Jérémie* 1:1).
+ʿĂnāthōth est le huitième des neuf fils de [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chroniques* 7:8). La ville du même nom se trouve dans le pays de sa tribu, [[Binyamin|Binyāmin]]. C'est là que naîtra, des siècles après, le **nāvīʾ** [[Yirmeyahu|YiřməYāhū]], qui portera la parole de **YHWH** (*Jérémie* 1:1).
 
 La ville a-t-elle pris le nom de cet homme, ou sa famille celui de la ville ? Le texte ne l'explique pas.
 
@@ -21,13 +21,13 @@ La ville a-t-elle pris le nom de cet homme, ou sa famille celui de la ville ? Le
 
 Sa maison : [[Bekher-fils-de-Binyamin|Bèkhèř]] son père.
 
-Ses frères : [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]] et [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Ses frères : [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]] et [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth, chef du peuple sous Nəḥèmyāh]]
+- [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth, chef du peuple sous NəḥèmYāh]]
 
 ## D'où nous le savons
 

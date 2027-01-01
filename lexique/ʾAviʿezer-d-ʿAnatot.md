@@ -15,7 +15,7 @@
 
 ## Un homme de Binyāmin
 
-ʾĂvīʿèzèř vient d'[[ʿAnatot|ʿĂnāthōth]], un village proche de [[Yerushalayim|Yəřūshālayim]], sur la terre de [[Binyamin|Binyāmin]]. Bien plus tard, le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], qui parla au nom de **YHWH**, naîtra au même endroit (*Jérémie* 1:1).
+ʾĂvīʿèzèř vient d'[[ʿAnatot|ʿĂnāthōth]], un village proche de [[Yerushalayim|Yəřūshālayim]], sur la terre de [[Binyamin|Binyāmin]]. Bien plus tard, le **nāvīʾ** [[Yirmeyahu|YiřməYāhū]], qui parla au nom de **YHWH**, naîtra au même endroit (*Jérémie* 1:1).
 
 Il fait partie des Trente, l'élite des combattants de [[Dawid|Dāwid]] (*2 Samuel* 23:27). [[Binyamin|Binyāmin]] est pourtant la tribu de [[Shaʾul-fils-de-Qish|Shāʾūl]], le roi que [[Dawid|Dāwid]] a remplacé. Des hommes de ce côté-là l'ont donc suivi.
 

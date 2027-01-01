@@ -1,4 +1,4 @@
-# ʿUzziyyāh, kohén de la famille de Ḥāřim
+# ʿUzziYYāh, kohén de la famille de Ḥāřim
 
 ## Prononciation
 
@@ -11,20 +11,20 @@
 
 ## Le **Shém**
 
-(*ʿUzziyyāh* / עֻזִּיָּה) veut dire « ma force est Yāh ». Yāh est une forme courte de **YHWH**.
+(*ʿUzziYYāh* / עֻזִּיָּה) veut dire « ma force est Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Un nom de roi
 
 Un **mèlèkh** de [[Yehudah|Yəhūdāh]] s'était appelé ainsi, trois cents ans plus tôt. Un jour, il était entré dans le temple pour brûler l'encens, ce qui revenait aux seuls **kohănīm** (*2 Chroniques* 26:16-18).
 
-Ici, le nom est porté par un **kohén**. ʿUzziyyāh est le dernier des cinq hommes de la famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] qui ont épousé des étrangères, après [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] (*Esdras* 10:21).
+Ici, le nom est porté par un **kohén**. ʿUzziYYāh est le dernier des cinq hommes de la famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] qui ont épousé des étrangères, après [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl]] (*Esdras* 10:21).
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh, fils d'ʾŪřīʾél]]
-- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh, fils de Zəkhařyāh]]
+- [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziYYāh, fils d'ʾŪřīʾÉl]]
+- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziYYāh, fils de ZəkhařYāh]]
 
 ## D'où nous le savons
 

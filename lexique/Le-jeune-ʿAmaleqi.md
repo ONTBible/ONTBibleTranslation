@@ -4,7 +4,7 @@
 
 Le troisième jour après son retour à [[Tsiqlag|Tsīqəlag]], [[Dawid|Dāwid]] voit arriver un homme. Ses vêtements sont déchirés, il a de la terre sur la tête : les signes du deuil. Il se jette par terre devant lui. Le texte l'appelle « *le jeune homme qui racontait* » et ne donne pas son nom.
 
-Il s'est échappé du camp de [[Yisraʾel|Yisřāʾél]]. L'armée a fui, beaucoup sont morts, « *et aussi [[Shaʾul-fils-de-Qish|Shāʾūl]] et [[Yehonatan|Yəhōnāthān]] son fils* » (*2 Samuel* 1:4).
+Il s'est échappé du camp de [[Yisraʾel|YisřāʾÉl]]. L'armée a fui, beaucoup sont morts, « *et aussi [[Shaʾul-fils-de-Qish|Shāʾūl]] et [[Yehonatan|Yəhōnāthān]] son fils* » (*2 Samuel* 1:4).
 
 ## Ce qu'il dit avoir fait
 

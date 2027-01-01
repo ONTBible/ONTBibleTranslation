@@ -19,13 +19,13 @@ Zikhřī est le cinquième fils de [[Shashaq|Shāshāq]], entre [[ʿAvdon-fils-d
 
 Sa maison : [[Shashaq|Shāshāq]] son père.
 
-Ses frères : [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] et [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Ses frères : [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] et [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## Le même nom
 
 Onze autres personnes le portent.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la famille d'ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la famille d'ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī de la tribu de Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, fils d'ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, fils de Shimʿī]]
@@ -34,8 +34,8 @@ Onze autres personnes le portent.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, fils de Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř d'ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, père d'ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, père de Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, père de ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, père de YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, père de ʿĂmasYāh]]
 
 ## D'où nous le savons
 

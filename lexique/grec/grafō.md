@@ -23,7 +23,7 @@ La forme la plus fréquente est *gegraptai*. Le français la rend par « il est
 
 ### Une main qui écrit
 
-Le verbe garde aussi son sens de tous les jours. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ne peut plus parler : il demande une tablette et *egrapsen* le nom de son fils (*Luc* 1:63). [[Shaʾul-de-Tarsos|Shāʾūl]] termine une lettre par une salutation de sa main et ajoute : « *c'est ainsi que je* grafō » (*2 Thessaloniciens* 3:17). *Luc*, au début de son livre, veut « grapsai » pour [[Teofilos|Theofilos]], avec ordre (*Luc* 1:3).
+Le verbe garde aussi son sens de tous les jours. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ne peut plus parler : il demande une tablette et *egrapsen* le nom de son fils (*Luc* 1:63). [[Shaʾul-de-Tarsos|Shāʾūl]] termine une lettre par une salutation de sa main et ajoute : « *c'est ainsi que je* grafō » (*2 Thessaloniciens* 3:17). *Luc*, au début de son livre, veut « grapsai » pour [[Teofilos|Theofilos]], avec ordre (*Luc* 1:3).
 
 L'*Apocalypse* a le plus d'emplois, 29. Celui qui voit y reçoit un ordre : « Grapson, *car ces paroles sont sûres et vraies* » (*Apocalypse* 21:5). *Jean*, lui, s'achève sur ce qui n'a pas été mis par écrit. Si l'on voulait tout écrire, dit-il, le monde ne contiendrait pas « *les livres* grafomena » (*Jean* 21:25).
 

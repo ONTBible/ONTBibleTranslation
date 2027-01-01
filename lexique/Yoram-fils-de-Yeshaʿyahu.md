@@ -1,4 +1,4 @@
-# Yořām, fils de Yəshaʿyāhū
+# Yořām, fils de YəshaʿYāhū
 
 ## Prononciation
 
@@ -13,11 +13,11 @@
 
 ## Un descendant de Moshèh
 
-[[Mosheh|Moshèh]] a eu deux fils. Du second, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], part une ligne de cinq noms : [[Reḥavyah|Řəḥavyāhū]], Yəshaʿyāhū, Yořām, [[Zikhri-fils-de-Yoram|Zikhřī]], [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1 Chroniques* 26:25). Yořām est au milieu. Son père Yəshaʿyāhū est peut-être celui qu'un autre chapitre appelle [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]] (*1 Chroniques* 24:21). Le livre remonte cette ligne pour présenter le dernier, [[Shelomot-fils-de-Zikhri|Shəlomōth]], petit-fils de Yořām. C'est lui qui garde les trésors de **YHWH** au temps de [[Dawid|Dāwid]].
+[[Mosheh|Moshèh]] a eu deux fils. Du second, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], part une ligne de cinq noms : [[Reḥavyah|ŘəḥavYāhū]], YəshaʿYāhū, Yořām, [[Zikhri-fils-de-Yoram|Zikhřī]], [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1 Chroniques* 26:25). Yořām est au milieu. Son père YəshaʿYāhū est peut-être celui qu'un autre chapitre appelle [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh]] (*1 Chroniques* 24:21). Le livre remonte cette ligne pour présenter le dernier, [[Shelomot-fils-de-Zikhri|Shəlomōth]], petit-fils de Yořām. C'est lui qui garde les trésors de **YHWH** au temps de [[Dawid|Dāwid]].
 
 ## Voir aussi
 
-Sa maison : [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]], peut-être son père.
+Sa maison : [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh]], peut-être son père.
 
 Son fils : [[Zikhri-fils-de-Yoram|Zikhřī]].
 

@@ -17,7 +17,7 @@
 
 ## Le chantier de la tente
 
-Le mot revient en foule dans l'Exode, quand on fabrique la tente du désert. L'artisan principal, [[Betsalʾel|Bətsalʾél]], est rempli de **ḥokhmāh**, de *təvūnāh*, de **daʿath** « *et de toute* məlāʾkhāh » (Exode 31:3). Il taille, il coule l'or, et l'on tisse des **kəřuvīm** dans les tentures (Exode 36:8).
+Le mot revient en foule dans l'Exode, quand on fabrique la tente du désert. L'artisan principal, [[Betsalʾel|BətsalʾÉl]], est rempli de **ḥokhmāh**, de *təvūnāh*, de **daʿath** « *et de toute* məlāʾkhāh » (Exode 31:3). Il taille, il coule l'or, et l'on tisse des **kəřuvīm** dans les tentures (Exode 36:8).
 
 Et à la fin, la phrase de la Genèse est redite : « *et* [[Mosheh|Moshèh]] **kālāh** *la* məlāʾkhāh » (Exode 40:33). Et ce n'est pas le seul mot qui revient.
 
@@ -38,7 +38,7 @@ Ne crois pas pour autant que le mot soit réservé aux artistes. Il couvre toute
 
 « *Six jours tu serviras, et tu feras toute ta* məlāʾkhāh. *Et le septième jour est* shabbāth *pour* **YHWH** : *tu ne feras aucune* məlāʾkhāh » (Exode 20:9-10). C'est le mot du septième jour du monde, et le texte le rappelle aussitôt.
 
-Que faut-il poser, au juste ? La loi ne donne pas de liste complète. [[Yirmeyahu|Yiřməyāhū]] en donne un exemple : porter un fardeau par les portes de la ville (Jérémie 17:22). Il s'agit moins de ne pas se fatiguer que de laisser l'ouvrage en repos, pour soi, ses enfants, ses serviteurs, ses bêtes et l'étranger de passage.
+Que faut-il poser, au juste ? La loi ne donne pas de liste complète. [[Yirmeyahu|YiřməYāhū]] en donne un exemple : porter un fardeau par les portes de la ville (Jérémie 17:22). Il s'agit moins de ne pas se fatiguer que de laisser l'ouvrage en repos, pour soi, ses enfants, ses serviteurs, ses bêtes et l'étranger de passage.
 
 ## Voir aussi
 

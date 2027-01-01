@@ -1,4 +1,4 @@
-# Řəḥūm, chef du peuple sous Nəḥèmyāh
+# Řəḥūm, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 

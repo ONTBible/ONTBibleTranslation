@@ -18,13 +18,13 @@
 
 ## À Shoməřōn
 
-Filippos descend à [[Shomron|Shoməřōn]]. Les gens de cette région et ceux de [[Yerushalayim|Yəřūshālayim]] ne s'aiment pas. Il leur annonce pourtant l'Oint, celui que tout [[Yisraʾel|Yisřāʾél]] attend. Les foules l'écoutent. Des hommes paralysés et des boiteux sont guéris, et « *il y eut une grande joie dans cette ville* » (*Actes* 8:8).
+Filippos descend à [[Shomron|Shoməřōn]]. Les gens de cette région et ceux de [[Yerushalayim|Yəřūshālayim]] ne s'aiment pas. Il leur annonce pourtant l'Oint, celui que tout [[Yisraʾel|YisřāʾÉl]] attend. Les foules l'écoutent. Des hommes paralysés et des boiteux sont guéris, et « *il y eut une grande joie dans cette ville* » (*Actes* 8:8).
 
 Hommes et femmes se font immerger. Même [[Shimʿon-le-magicien|Shimʿōn]], un magicien connu de tous, reçoit la **təvīlāh**, l'immersion, et ne quitte plus Filippos.
 
 ## Un char sur une route déserte
 
-Un **malʾākh** du Seigneur, un envoyé, dit à Filippos de prendre la route qui descend de [[Yerushalayim|Yəřūshālayim]] à [[ʿAzzah|ʿAzzāh]]. Elle est déserte. Un char y roule. À l'intérieur est assis un homme de [[Koush|Kūsh]], un eunuque, qui garde le trésor de la reine de son pays. Il lit à voix haute le livre de [[Yeshaʿyahu|Yəshaʿyāhū]].
+Un **malʾākh** du Seigneur, un envoyé, dit à Filippos de prendre la route qui descend de [[Yerushalayim|Yəřūshālayim]] à [[ʿAzzah|ʿAzzāh]]. Elle est déserte. Un char y roule. À l'intérieur est assis un homme de [[Koush|Kūsh]], un eunuque, qui garde le trésor de la reine de son pays. Il lit à voix haute le livre de [[Yeshaʿyahu|YəshaʿYāhū]].
 
 Filippos court jusqu'au char et demande : « *Comprends-tu ce que tu lis ?* » L'homme répond : « *Comment le pourrais-je, si personne ne me guide ?* » (*Actes* 8:30-31). Il l'invite à monter s'asseoir à côté de lui.
 

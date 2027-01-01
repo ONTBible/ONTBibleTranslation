@@ -22,7 +22,7 @@ Ce sont des moments graves. [[Haman|Hāmān]] reçoit l'anneau du roi, qui lui p
 
 ## Le mot ʾĂgāgī
 
-[[Haman|Hāmān]] est appelé « *fils de Hammədāthāʾ, l'ʾĂgāgī* ». Ce mot peut faire penser à [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], le **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]] que [[Shaʾul-fils-de-Qish|Shāʾūl]] avait vaincu (*1 Samuel* 15:8). Hammədāthāʾ descendrait alors d'un vieil ennemi de [[Yisraʾel|Yisřāʾél]]. Le livre laisse le mot sans explication.
+[[Haman|Hāmān]] est appelé « *fils de Hammədāthāʾ, l'ʾĂgāgī* ». Ce mot peut faire penser à [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], le **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]] que [[Shaʾul-fils-de-Qish|Shāʾūl]] avait vaincu (*1 Samuel* 15:8). Hammədāthāʾ descendrait alors d'un vieil ennemi de [[Yisraʾel|YisřāʾÉl]]. Le livre laisse le mot sans explication.
 
 ## Voir aussi
 

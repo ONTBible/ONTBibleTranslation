@@ -1,4 +1,4 @@
-# Zakkūř, fils de Mattanyāh
+# Zakkūř, fils de MattanYāh
 
 ## Prononciation
 
@@ -16,11 +16,11 @@
 
 Zakkūř ne fait rien dans ce récit. On le nomme pour dire de qui [[Ḥanan-fils-de-Zakkur|Ḥānān]] est le fils.
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] vient de choisir trois hommes pour garder les réserves de la maison de Dieu. [[Ḥanan-fils-de-Zakkur|Ḥānān]] doit les aider. Lui seul est présenté avec son père et son grand-père : « [[Ḥanan-fils-de-Zakkur|Ḥānān]]*, fils de Zakkūř, fils de [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]]* » (*Néhémie* 13:13). Le verset donne la raison de tous ces choix : on les tenait pour des hommes sûrs.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] vient de choisir trois hommes pour garder les réserves de la maison de Dieu. [[Ḥanan-fils-de-Zakkur|Ḥānān]] doit les aider. Lui seul est présenté avec son père et son grand-père : « [[Ḥanan-fils-de-Zakkur|Ḥānān]]*, fils de Zakkūř, fils de [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh]]* » (*Néhémie* 13:13). Le verset donne la raison de tous ces choix : on les tenait pour des hommes sûrs.
 
 ## Voir aussi
 
-Sa maison : [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]] son père.
+Sa maison : [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh]] son père.
 
 Son fils : [[Ḥanan-fils-de-Zakkur|Ḥānān]].
 
@@ -32,8 +32,8 @@ Sept autres personnes le portent.
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī qui scelle l'engagement]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, fils d'ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, fils d'ʾĀsāf]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, fils de Yaʿăziyyāhū]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, fils de Ḥammūʾél]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, fils de YaʿăziYYāhū]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, fils de ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, père de Shammūaʿ]]
 
 ## D'où nous le savons

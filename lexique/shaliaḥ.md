@@ -18,7 +18,7 @@ Les rabbins en ont fait une maxime : « *l'envoyé d'un homme est comme lui-mê
 
 ## Un mot plus jeune que le geste
 
-La Bible hébraïque n'emploie jamais ce nom. Elle a le verbe, 847 fois. Et une fois, elle passe tout près. Le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] dit à la femme du roi : « *je suis envoyé vers toi, et c'est dur* » (1 Rois 14:6). *Shālūaḥ*, « envoyé » : presque le mot.
+La Bible hébraïque n'emploie jamais ce nom. Elle a le verbe, 847 fois. Et une fois, elle passe tout près. Le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiYYāh]] dit à la femme du roi : « *je suis envoyé vers toi, et c'est dur* » (1 Rois 14:6). *Shālūaḥ*, « envoyé » : presque le mot.
 
 Pour nommer l'envoyé, elle dit d'ordinaire **malʾākh**. Ce mot-là vient d'une autre racine, qui voulait dire ==envoyer== elle aussi. L'hébreu ne l'a pas gardée comme verbe ; on la retrouve à Ougarit et en arabe. Deux mots, un même geste.
 

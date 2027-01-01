@@ -14,7 +14,7 @@ Près des appartements des femmes, dans les palais, un homme veille. Le mot (*eu
 
 La Septante, la traduction grecque de la Bible hébraïque, le met pour (*sāřīs* / סָרִיס | *eunoukhos* / εὐνοῦχος), 9 emplois comparés sur 10. Le *sāřīs* est un homme de cour. [[Potifar|Pōtīfař]], qui a une **ʾishshāh**, est *sāřīs* de [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] (*Genèse* 39:1) : on se demande donc si tous étaient castrés.
 
-Celui des *Actes* vient de [[Koush|Kūsh]]. Il a la charge de tout le trésor de la reine [[Kandake|Kandakē]] et rentre de [[Yerushalayim|Yəřūshālayim]], en lisant [[Yeshaʿyahu|Yəshaʿyāhū]] sur son char. [[Filippos-un-des-Sept|Filippos]] le rejoint. Plus loin, « l'eunoukhos *dit : voici de l'eau ; qu'est-ce qui empêche que je sois immergé ?* » (*Actes* 8:36).
+Celui des *Actes* vient de [[Koush|Kūsh]]. Il a la charge de tout le trésor de la reine [[Kandake|Kandakē]] et rentre de [[Yerushalayim|Yəřūshālayim]], en lisant [[Yeshaʿyahu|YəshaʿYāhū]] sur son char. [[Filippos-un-des-Sept|Filippos]] le rejoint. Plus loin, « l'eunoukhos *dit : voici de l'eau ; qu'est-ce qui empêche que je sois immergé ?* » (*Actes* 8:36).
 
 ## D'où nous le savons
 

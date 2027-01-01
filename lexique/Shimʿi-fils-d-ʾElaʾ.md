@@ -14,7 +14,7 @@
 
 ## Du bon côté
 
-Quand [[ʾAdoniyyah|ʾĂdoniyyāhū]] se proclame roi avant la mort de [[Dawid|Dāwid]], un Shimʿī est parmi ceux qui ne le suivent pas (*1 Rois* 1:8).
+Quand [[ʾAdoniyyah|ʾĂdoniYYāhū]] se proclame roi avant la mort de [[Dawid|Dāwid]], un Shimʿī est parmi ceux qui ne le suivent pas (*1 Rois* 1:8).
 
 Sous [[Shelomoh|Shəlomoh]], douze intendants nourrissent la maison du roi, chacun un mois par an. Celui de [[Binyamin|Binyāmin]] est « *Shimʿī, fils d'[[ʾElaʾ|ʾÉlāʾ]]* » (*1 Rois* 4:18). C'est peut-être le même homme, récompensé de sa fidélité. Le premier verset ne donne pas le nom de son père.
 
@@ -39,9 +39,9 @@ Sa maison : [[ʾElaʾ|ʾÉlāʾ]] son père.
 - [[Shimʿi-fils-de-Gog|Shimʿī, fils de Gōg]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, fils de Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, fils de Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, fils de Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, fils de PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, fils de Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, frère de Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, frère de KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, gardien des vignes de Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, grand-père de Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, père de Yāqīm]]

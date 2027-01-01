@@ -13,7 +13,7 @@
 
 ## Un nom qui reste dans la famille
 
-[[Kalev|Kālév]] est appelé « *le Qənizzī* », l'homme du clan de Qənaz (*Josué* 14:6). Son parent [[Qenaz-pere-de-ʿOtniʾel|Qənaz]] est le père de [[ʿOtniʾel|ʿOthnīʾél]]. Et voici un petit-fils de [[Kalev|Kālév]], par [[ʾElah-fils-de-Kalev|ʾÉlāh]], qui porte encore ce nom.
+[[Kalev|Kālév]] est appelé « *le Qənizzī* », l'homme du clan de Qənaz (*Josué* 14:6). Son parent [[Qenaz-pere-de-ʿOtniʾel|Qənaz]] est le père de [[ʿOtniʾel|ʿOthnīʾÉl]]. Et voici un petit-fils de [[Kalev|Kālév]], par [[ʾElah-fils-de-Kalev|ʾÉlāh]], qui porte encore ce nom.
 
 La phrase est bizarre. Elle dit : « *et les fils de [[ʾElah-fils-de-Kalev|ʾÉlāh]], et Qənaz* » (*1 Chroniques* 4:15). Un nom est peut-être tombé avant « *et* ».
 
@@ -21,14 +21,14 @@ La phrase est bizarre. Elle dit : « *et les fils de [[ʾElah-fils-de-Kalev|ʾ�
 
 Sa maison : [[ʾElah-fils-de-Kalev|ʾÉlāh]] son père.
 
-Peut-être son frère : [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]].
+Peut-être son frère : [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
 - [[Qenaz-fils-d-ʾElifaz|Qənaz, fils d'ʾĔlīfaz]]
-- [[Qenaz-pere-de-ʿOtniʾel|Qənaz, père de ʿOthnīʾél]]
+- [[Qenaz-pere-de-ʿOtniʾel|Qənaz, père de ʿOthnīʾÉl]]
 
 ## D'où nous le savons
 

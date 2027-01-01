@@ -27,7 +27,7 @@ Bien plus tard, il y achète un champ et une grotte, à [[Makhpelah|Makhpélāh]
 
 *Nombres* 13:22 la dit bâtie sept ans avant [[Tsoʿan]], en [[Mitsřayim]]. C'était une façon de dire : elle est très vieille. Les fouilles sont d'accord. Sur la colline de Tell er-Rumeida, on a trouvé une ville fortifiée dès l'âge du Bronze.
 
-C'est à Ḥèvřōn que [[Dawid|Dāwid]] règne d'abord, sept ans et six mois (*2 Samuel* 2:11). Et c'est là que tout [[Yisraʾel|Yisřāʾél]] vient à lui. « *Le roi [[Dawid|Dāwid]] coupa pour eux une **bəřīth** à Ḥèvřōn* » (5:3). ==Encore une fois, on s'y lie.==
+C'est à Ḥèvřōn que [[Dawid|Dāwid]] règne d'abord, sept ans et six mois (*2 Samuel* 2:11). Et c'est là que tout [[Yisraʾel|YisřāʾÉl]] vient à lui. « *Le roi [[Dawid|Dāwid]] coupa pour eux une **bəřīth** à Ḥèvřōn* » (5:3). ==Encore une fois, on s'y lie.==
 
 ## Voir aussi
 

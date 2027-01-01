@@ -13,7 +13,7 @@
 
 ## La voisine de Məgiddō
 
-Taʿnakh est sur une butte, au bord de la grande plaine de [[Yizreʿeʾl|Yizřəʿèʾl]]. [[Megiddo|Məgiddō]] est à huit kilomètres. Le texte nomme presque toujours les deux villes ensemble. La route des marchands et des armées passait entre elles.
+Taʿnakh est sur une butte, au bord de la grande plaine de [[Yizreʿeʾl|YizřəʿÈʾl]]. [[Megiddo|Məgiddō]] est à huit kilomètres. Le texte nomme presque toujours les deux villes ensemble. La route des marchands et des armées passait entre elles.
 
 ## Un roi battu, une ville qui reste
 

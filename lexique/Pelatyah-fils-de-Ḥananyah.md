@@ -1,4 +1,4 @@
-# Pəlatyāh, fils de Ḥănanyāh
+# PəlatYāh, fils de ḤănanYāh
 
 ## Prononciation
 
@@ -9,24 +9,24 @@
 
 ## Le **Shém**
 
-(*Pəlatyāh* / פְּלַטְיָה). Le nom veut dire « Yāh a fait échapper », il a tiré du danger. *Yāh* est une forme courte de **YHWH**.
+(*PəlatYāh* / פְּלַטְיָה). Le nom veut dire « Yāh a fait échapper », il a tiré du danger. *Yāh* est une forme courte de **YHWH**.
 
 ## Un nom de rescapé
 
-Son grand-père [[Zerubbavel|Zəřubbāvèl]] est né d'une famille captive et il est rentré à [[Yerushalayim|Yəřūshālayim]]. Pəlatyāh, premier fils nommé de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], grandit après ce retour (*1 Chroniques* 3:21). Il porte un nom qui parle d'échapper. Plus tard, parmi les chefs qui signent l'engagement du temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], on trouve aussi un [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]]. Rien ne dit que ce soit lui.
+Son grand-père [[Zerubbavel|Zəřubbāvèl]] est né d'une famille captive et il est rentré à [[Yerushalayim|Yəřūshālayim]]. PəlatYāh, premier fils nommé de [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], grandit après ce retour (*1 Chroniques* 3:21). Il porte un nom qui parle d'échapper. Plus tard, parmi les chefs qui signent l'engagement du temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], on trouve aussi un [[Pelatyah-chef-du-peuple-sous-Neḥemyah|PəlatYāh]]. Rien ne dit que ce soit lui.
 
 ## Voir aussi
 
-Sa maison : [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] son père.
+Sa maison : [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]] son père.
 
-Ses frères : [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]], [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] et [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]].
+Ses frères : [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]], [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]] et [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh, chef du peuple sous Nəḥèmyāh]]
-- [[Pelatyah-fils-de-Yishʿi|Pəlatyāh, fils de Yishʿī]]
+- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|PəlatYāh, chef du peuple sous NəḥèmYāh]]
+- [[Pelatyah-fils-de-Yishʿi|PəlatYāh, fils de Yishʿī]]
 
 ## D'où nous le savons
 

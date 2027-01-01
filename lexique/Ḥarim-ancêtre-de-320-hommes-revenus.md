@@ -22,7 +22,7 @@ Trois autres personnes le portent.
 
 - [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim, chef du peuple qui signe l'engagement]]
 - [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim, kohén du troisième tour]]
-- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, père de Malkiyyāh]]
+- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, père de MalkiYYāh]]
 
 ## D'où nous le savons
 

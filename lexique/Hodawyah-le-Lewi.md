@@ -1,4 +1,4 @@
-# Hōdawyāh, le Léwī
+# HōdawYāh, le Léwī
 
 ## Prononciation
 
@@ -9,23 +9,23 @@
 
 ## Le **Shém**
 
-(*Hōdawyāh* / הוֹדַוְיָה) : on y entend *hōd*, la majesté, et Yāh, une forme courte de **YHWH**. Le nom veut peut-être dire « majesté de Yāh ».
+(*HōdawYāh* / הוֹדַוְיָה) : on y entend *hōd*, la majesté, et Yāh, une forme courte de **YHWH**. Le nom veut peut-être dire « majesté de Yāh ».
 
 ## Soixante-quatorze Ləwiyyim
 
-Les [[Lewi|Ləwiyyim]] aident au service du sanctuaire. Au premier retour de [[Bavel|Bāvèl]], plus de quatre mille **kohănīm** se mettent en route. Les [[Lewi|Ləwiyyim]] ne sont que 74. Ils sont de deux familles, celles de [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] et de [[Qadmiʾel|Qadmīʾél]], et tous descendent de Hōdawyāh (*Esdras* 2:40).
+Les [[Lewi|Ləwiyyim]] aident au service du sanctuaire. Au premier retour de [[Bavel|Bāvèl]], plus de quatre mille **kohănīm** se mettent en route. Les [[Lewi|Ləwiyyim]] ne sont que 74. Ils sont de deux familles, celles de [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] et de [[Qadmiʾel|QadmīʾÉl]], et tous descendent de HōdawYāh (*Esdras* 2:40).
 
 ## Trois façons d'écrire son nom
 
-*Néhémie* recopie la même ligne et l'appelle Hōdəwāh (*Néhémie* 7:43). Un chapitre après la liste, *Esdras* nomme encore [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]], [[Qadmiʾel|Qadmīʾél]] et leurs fils. Ils surveillent les ouvriers qui rebâtissent la maison de Dieu, et le texte les appelle « *fils de Yəhūdāh* » (*Esdras* 3:9). On attendrait « fils de Hōdawyāh ». En hébreu, les deux noms ont presque les mêmes lettres. Il s'agit sans doute de la même famille, dont le nom a été mal recopié.
+*Néhémie* recopie la même ligne et l'appelle Hōdəwāh (*Néhémie* 7:43). Un chapitre après la liste, *Esdras* nomme encore [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]], [[Qadmiʾel|QadmīʾÉl]] et leurs fils. Ils surveillent les ouvriers qui rebâtissent la maison de Dieu, et le texte les appelle « *fils de Yəhūdāh* » (*Esdras* 3:9). On attendrait « fils de HōdawYāh ». En hébreu, les deux noms ont presque les mêmes lettres. Il s'agit sans doute de la même famille, dont le nom a été mal recopié.
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh de la tribu de Mənashshèh]]
-- [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh, fils de ʾÈlyōʿénay]]
-- [[Hodawyah-pere-de-Meshullam|Hōdawyāh, père de Məshullām]]
+- [[Hodawyah-de-la-tribu-de-Menashsheh|HōdawYāh de la tribu de Mənashshèh]]
+- [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh, fils de ʾÈlYōʿénay]]
+- [[Hodawyah-pere-de-Meshullam|HōdawYāh, père de Məshullām]]
 
 ## D'où nous le savons
 

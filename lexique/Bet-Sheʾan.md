@@ -24,7 +24,7 @@ Des années plus tard, [[Dawid|Dāwid]] ira chercher ces os, et les fera mettre 
 
 ## Une ville que personne ne prend
 
-Elle tient le passage entre la vallée du [[Yarden|Yařdén]] et celle de [[Yizreʿeʾl|Yizřəʿèʾl]]. Elle est donnée à [[Menashsheh|Mənashshèh]]. Mais ses habitants, des gens de [[Kenaʿan|Kənaʿan]], ont des chars garnis de fer (*Josué* 17:16), et [[Menashsheh|Mənashshèh]] ne les chasse pas (*Juges* 1:27). Sous [[Shelomoh|Shəlomoh]], elle fait partie du royaume, dans le district de [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]] (*1 Rois* 4:12).
+Elle tient le passage entre la vallée du [[Yarden|Yařdén]] et celle de [[Yizreʿeʾl|YizřəʿÈʾl]]. Elle est donnée à [[Menashsheh|Mənashshèh]]. Mais ses habitants, des gens de [[Kenaʿan|Kənaʿan]], ont des chars garnis de fer (*Josué* 17:16), et [[Menashsheh|Mənashshèh]] ne les chasse pas (*Juges* 1:27). Sous [[Shelomoh|Shəlomoh]], elle fait partie du royaume, dans le district de [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]] (*1 Rois* 4:12).
 
 ## Ce que la colline a rendu
 

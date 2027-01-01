@@ -1,4 +1,4 @@
-# Yōséf, fils de Mattithyāh
+# Yōséf, fils de MattithYāh
 
 ## Prononciation
 
@@ -14,7 +14,7 @@
 
 La liste de *Luc* 3 en contient trois. Le premier est [[Yosef-epoux-de-Miryam|l'époux de Miřyām]]. Celui-ci vient six noms plus haut : c'est donc un ancêtre du premier, qui portait déjà son nom (*Luc* 3:24). Le [[Yosef-fils-de-Ionan|troisième]] est bien plus loin, quelques générations après [[Dawid|Dāwid]].
 
-Dans les familles, on reprenait volontiers les noms des anciens. Celui-ci est le fils de [[Mattityah-fils-de-ʿAmos|Mattithyāh]] et le père d'[[Ianna]]. On ne sait rien de plus sur lui.
+Dans les familles, on reprenait volontiers les noms des anciens. Celui-ci est le fils de [[Mattityah-fils-de-ʿAmos|MattithYāh]] et le père d'[[Ianna]]. On ne sait rien de plus sur lui.
 
 ## En grec
 
@@ -24,7 +24,7 @@ Dans les familles, on reprenait volontiers les noms des anciens. Celui-ci est le
 
 ## Voir aussi
 
-Sa maison : [[Mattityah-fils-de-ʿAmos|Mattithyāh]] son père.
+Sa maison : [[Mattityah-fils-de-ʿAmos|MattithYāh]] son père.
 
 Son fils : [[Ianna]].
 
@@ -33,7 +33,7 @@ Son fils : [[Ianna]].
 Neuf autres personnes le portent.
 
 - [[Yosef-de-Harimataia|Yōséf de Harimathaia]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la famille de Shəvanyāh]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la famille de ShəvanYāh]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf de la seconde famille de Bānī]]
 - [[Yosef-appele-Barsabbas|Yōséf, appelé Barsabbas]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf, fils d'ʾĀsāf]]

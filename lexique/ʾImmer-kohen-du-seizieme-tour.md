@@ -18,13 +18,13 @@
 
 ## Un descendant qui frappe
 
-Près de quatre siècles plus tard, [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], « *fils d'ʾImméř* », est premier surveillant dans la maison de **YHWH**. Il entend [[Yirmeyahu|Yiřməyāhū]] annoncer le malheur de la ville. Il le fait frapper et le met aux entraves jusqu'au lendemain (*Jérémie* 20:1-3). « Fils » veut dire ici qu'il est de cette famille.
+Près de quatre siècles plus tard, [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], « *fils d'ʾImméř* », est premier surveillant dans la maison de **YHWH**. Il entend [[Yirmeyahu|YiřməYāhū]] annoncer le malheur de la ville. Il le fait frapper et le met aux entraves jusqu'au lendemain (*Jérémie* 20:1-3). « Fils » veut dire ici qu'il est de cette famille.
 
 ## Après Bāvèl
 
 Le malheur annoncé arrive. La ville tombe et le peuple est emmené. La famille d'ʾImméř ne disparaît pas pour autant. Au retour, elle compte mille cinquante-deux personnes (*Esdras* 2:37 et *Néhémie* 7:40).
 
-Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] fait chercher les hommes mariés à des femmes d'autres peuples, il en trouve deux dans cette famille : [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] et [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh]] (*Esdras* 10:20).
+Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] fait chercher les hommes mariés à des femmes d'autres peuples, il en trouve deux dans cette famille : [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] et [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh]] (*Esdras* 10:20).
 
 ## Le même nom
 

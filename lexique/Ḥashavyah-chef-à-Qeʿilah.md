@@ -1,4 +1,4 @@
-# Ḥăshavyāh, chef à Qəʿīlāh
+# ḤăshavYāh, chef à Qəʿīlāh
 
 ## Prononciation
 
@@ -11,22 +11,22 @@
 
 ## Le **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte », comme on tient compte de quelqu'un. Yāh est une forme courte de **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte », comme on tient compte de quelqu'un. Yāh est une forme courte de **YHWH**.
 
 ## Au nom de son district
 
-Ḥăshavyāh est le **sař**, le chef, de la moitié du district de [[Qeʿilah|Qəʿīlāh]]. Il répare la muraille « *pour son district* » (*Néhémie* 3:17). [[Qeʿilah|Qəʿīlāh]] n'est pas tout près : c'est une ville du bas pays de [[Yehudah|Yəhūdāh]]. Des siècles plus tôt, [[Dawid|Dāwid]] l'avait délivrée de pillards qui volaient le grain sur les aires (*1 Samuel* 23:1-5). L'autre moitié du district a aussi son chef sur le chantier, [[Bawway]]. Il travaille juste après.
+ḤăshavYāh est le **sař**, le chef, de la moitié du district de [[Qeʿilah|Qəʿīlāh]]. Il répare la muraille « *pour son district* » (*Néhémie* 3:17). [[Qeʿilah|Qəʿīlāh]] n'est pas tout près : c'est une ville du bas pays de [[Yehudah|Yəhūdāh]]. Des siècles plus tôt, [[Dawid|Dāwid]] l'avait délivrée de pillards qui volaient le grain sur les aires (*1 Samuel* 23:1-5). L'autre moitié du district a aussi son chef sur le chantier, [[Bawway]]. Il travaille juste après.
 
 ## Le même nom
 
 Six autres personnes le portent.
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh de la famille de Ḥilqiyyāh]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh, fils d'ʾĂmatsyāh]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, fils de Būnnī]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, fils de Mattanyāh]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh, fils de Qəmūʾél]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh, venu de Kāsifyāʾ]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh de la famille de ḤilqiYYāh]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh, fils d'ʾĂmatsYāh]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh, fils de Būnnī]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh, fils de MattanYāh]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh, fils de QəmūʾÉl]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh, venu de Kāsifyāʾ]]
 
 ## D'où nous le savons
 

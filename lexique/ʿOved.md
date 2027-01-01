@@ -12,7 +12,7 @@
 
 (*ʿŌvéd* / עוֹבֵד) — le participe de *ʿāvad* (*ʿāvad* / עָבַד), ==servir==. *ʿŌvéd* : ==celui qui sert==. Le verbe va du travail de la terre au service du sanctuaire : l'**ʾĀdām** est placé dans le Jardin ==pour le servir et le garder== (*Genèse* 2:15), et les fils de [[Lewi|Léwī]] font le service de la tente. De là, le dictionnaire de Brown, Driver et Briggs comprend le nom comme « celui qui adore ».
 
-Le texte ne dit pas qui il sert. Un autre nom de la Bible le dit en entier : [[ʿOvadyāh]], celui qui sert *Yāh*.
+Le texte ne dit pas qui il sert. Un autre nom de la Bible le dit en entier : [[ʿOvadYāh]], celui qui sert *Yāh*.
 
 ## Ce que le récit en fait
 
@@ -49,9 +49,9 @@ Sa maison : [[Boʿaz]] et [[Rut|Řūth]], [[Naʿomi|Noʿŏmī]] qui le porte, [[
 Quatre autres personnes le portent.
 
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd, fils d'ʾÈflāl]]
-- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, fils de Shəmaʿyāh]]
+- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, fils de ShəmaʿYāh]]
 - [[ʿOved-gibbor-de-Dawid|ʿŌvéd, gibbōř de Dāwid]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, père de ʿĂzařyāhū]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 

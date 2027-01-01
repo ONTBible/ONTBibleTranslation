@@ -10,13 +10,13 @@
 
 ## Un ancêtre sûr
 
-Les deux listes d'habitants de [[Yerushalayim|Yəřūshālayim]], après le retour de [[Bavel|Bāvèl]], nomment un même [[Lewi|Léwī]] avec des noms un peu différents. *1 Chroniques* 9:16 dit [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]], fils de [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]]. *Néhémie* 11:17 dit [[ʿOvadyah-fils-de-Shemaʿyah|ʿAvdāʾ]], fils de [[Shemaʿyah-fils-de-Galal|Shammūaʿ]]. Mais ensuite, elles se rejoignent mot pour mot : « *fils de Gālāl, fils de [[Yedutun-pere-de-Galal|Yədūthūn]]* ». Gālāl est donc le premier nom de cette lignée que les deux listes écrivent pareil. Il est fils de [[Yedutun-pere-de-Galal|Yədūthūn]], dont le nom est celui d'une famille de musiciens.
+Les deux listes d'habitants de [[Yerushalayim|Yəřūshālayim]], après le retour de [[Bavel|Bāvèl]], nomment un même [[Lewi|Léwī]] avec des noms un peu différents. *1 Chroniques* 9:16 dit [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh]], fils de [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh]]. *Néhémie* 11:17 dit [[ʿOvadyah-fils-de-Shemaʿyah|ʿAvdāʾ]], fils de [[Shemaʿyah-fils-de-Galal|Shammūaʿ]]. Mais ensuite, elles se rejoignent mot pour mot : « *fils de Gālāl, fils de [[Yedutun-pere-de-Galal|Yədūthūn]]* ». Gālāl est donc le premier nom de cette lignée que les deux listes écrivent pareil. Il est fils de [[Yedutun-pere-de-Galal|Yədūthūn]], dont le nom est celui d'une famille de musiciens.
 
 ## Voir aussi
 
 Sa maison : [[Yedutun-pere-de-Galal|Yədūthūn]] son père.
 
-Son fils : [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]].
+Son fils : [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh]].
 
 ## Le même nom
 

@@ -1,4 +1,4 @@
-# Pəlatyāh, chef du peuple sous Nəḥèmyāh
+# PəlatYāh, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -9,20 +9,20 @@
 
 ## Le **Shém**
 
-(*Pəlatyāh* / פְּלַטְיָה) veut dire « Yāh a fait échapper », de *pālat*, échapper. Yāh est une forme courte de **YHWH**.
+(*PəlatYāh* / פְּלַטְיָה) veut dire « Yāh a fait échapper », de *pālat*, échapper. Yāh est une forme courte de **YHWH**.
 
 ## Peut-être de la maison de Dāwid
 
-Pəlatyāh est le vingt-septième des chefs du peuple qui scellent l'engagement, devant [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Néhémie* 10:23 (10:22)).
+PəlatYāh est le vingt-septième des chefs du peuple qui scellent l'engagement, devant [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Néhémie* 10:23 (10:22)).
 
-Un autre [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] descend de [[Dawid|Dāwid]] : c'est un petit-fils de [[Zerubbavel|Zəřubbāvèl]], l'homme du premier retour (*1 Chroniques* 3:19-21). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] vit deux générations environ après ce retour. L'époque peut donc convenir. Mais le document ne nomme pas le père de ce chef, et rien ne confirme que ce soit lui.
+Un autre [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]] descend de [[Dawid|Dāwid]] : c'est un petit-fils de [[Zerubbavel|Zəřubbāvèl]], l'homme du premier retour (*1 Chroniques* 3:19-21). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] vit deux générations environ après ce retour. L'époque peut donc convenir. Mais le document ne nomme pas le père de ce chef, et rien ne confirme que ce soit lui.
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Pelatyah-fils-de-Yishʿi|Pəlatyāh, fils de Yishʿī]]
-- [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh, fils de Ḥănanyāh]]
+- [[Pelatyah-fils-de-Yishʿi|PəlatYāh, fils de Yishʿī]]
+- [[Pelatyah-fils-de-Ḥananyah|PəlatYāh, fils de ḤănanYāh]]
 
 ## D'où nous le savons
 

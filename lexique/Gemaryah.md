@@ -1,4 +1,4 @@
-# Gəmařyāh
+# GəmařYāh
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*Gəmařyāh* / גְּמַרְיָה) veut dire « Yāh a mené à terme ». *Yāh* est une forme courte de **YHWH**.
+(*GəmařYāh* / גְּמַרְיָה) veut dire « Yāh a mené à terme ». *Yāh* est une forme courte de **YHWH**.
 
 ## Deux envoyés pour Bāvèl
 
-Gəmařyāh fait route avec [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]. Leur **mèlèkh**, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], les envoie auprès de [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Ils portent en même temps une lettre de [[Yirmeyahu|Yiřməyāhū]] aux exilés (*Jérémie* 29:3). Elle dit que l'exil durera soixante-dix ans, et qu'il faut s'installer.
+GəmařYāh fait route avec [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]. Leur **mèlèkh**, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]], les envoie auprès de [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Ils portent en même temps une lettre de [[Yirmeyahu|YiřməYāhū]] aux exilés (*Jérémie* 29:3). Elle dit que l'exil durera soixante-dix ans, et qu'il faut s'installer.
 
-Son père s'appelle [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]]. C'était le nom du **kohén gādōl**, le premier des **kohănīm**, qui avait trouvé le livre dans la maison de **YHWH** une trentaine d'années plus tôt. C'est aussi le nom du père de [[Yirmeyahu|Yiřməyāhū]]. Le texte ne dit pas de quel Ḥilqiyyāh il s'agit.
+Son père s'appelle [[Ḥilqiyyah-pere-de-Gemaryah|ḤilqiYYāh]]. C'était le nom du **kohén gādōl**, le premier des **kohănīm**, qui avait trouvé le livre dans la maison de **YHWH** une trentaine d'années plus tôt. C'est aussi le nom du père de [[Yirmeyahu|YiřməYāhū]]. Le texte ne dit pas de quel ḤilqiYYāh il s'agit.
 
 ## Voir aussi
 
-Sa maison : [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]] son père.
+Sa maison : [[Ḥilqiyyah-pere-de-Gemaryah|ḤilqiYYāh]] son père.
 
 ## D'où nous le savons
 

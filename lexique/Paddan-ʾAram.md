@@ -22,7 +22,7 @@ C'est la région de [[Ḥaran|Ḥāřān]], loin au septentrion de [[Kenaʿan|K�
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a pris par ruse ce que son père [[Yitsḥaq|Yitsḥāq]] réservait à [[ʿEsaw|ʿÉsāw]]. Son frère veut le tuer. [[Yitsḥaq|Yitsḥāq]] l'envoie alors à Paddan ʾĂřām : « *Lève-toi, va à Paddan ʾĂřām, à la maison de [[Betuʾel|Bəthūʾél]], le père de ta mère, et prends-toi là-bas une* **ʾishshāh** » (*Genèse* 28:2).
 
-Il y reste vingt ans, au service de [[Lavan|Lāvān]]. Il en repart avec [[Leʾah|Léʾāh]], [[Raḥel|Řāḥél]], leurs servantes [[Bilhah|Bilhāh]] et [[Zilpah|Zilpāh]], des enfants et de grands troupeaux (*Genèse* 31:18). ==Presque toutes les tribus de [[Yisraʾel|Yisřāʾél]] ont leur ancêtre né là-bas==, en terre étrangère. Un seul des douze naît en route, au pays de [[Kenaʿan|Kənaʿan]] : [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Le texte le compte pourtant avec les autres, « *nés à Paddan ʾĂřām* » (*Genèse* 35:26).
+Il y reste vingt ans, au service de [[Lavan|Lāvān]]. Il en repart avec [[Leʾah|Léʾāh]], [[Raḥel|Řāḥél]], leurs servantes [[Bilhah|Bilhāh]] et [[Zilpah|Zilpāh]], des enfants et de grands troupeaux (*Genèse* 31:18). ==Presque toutes les tribus de [[Yisraʾel|YisřāʾÉl]] ont leur ancêtre né là-bas==, en terre étrangère. Un seul des douze naît en route, au pays de [[Kenaʿan|Kənaʿan]] : [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Le texte le compte pourtant avec les autres, « *nés à Paddan ʾĂřām* » (*Genèse* 35:26).
 
 ## Voir aussi
 

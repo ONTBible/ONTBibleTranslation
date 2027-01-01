@@ -11,7 +11,7 @@
 
 [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] parle trop fort, et le **kohén** de [[Bet-ʾEl|Béth-ʾÉl]] lui ordonne de rentrer chez lui. Il répond :
 
-> « *Je ne suis pas* **nāvīʾ**, *je ne suis pas fils de* **nāvīʾ**. *Je suis bouvier et je soigne des sycomores. Et* **YHWH** *m'a* **lāqaḥ** *de derrière le troupeau, et* **YHWH** *m'a dit : va, parle en* **nāvīʾ** *à mon peuple [[Yisraʾel|Yisřāʾél]].* » (Amos 7:14-15)
+> « *Je ne suis pas* **nāvīʾ**, *je ne suis pas fils de* **nāvīʾ**. *Je suis bouvier et je soigne des sycomores. Et* **YHWH** *m'a* **lāqaḥ** *de derrière le troupeau, et* **YHWH** *m'a dit : va, parle en* **nāvīʾ** *à mon peuple [[Yisraʾel|YisřāʾÉl]].* » (Amos 7:14-15)
 
 **Lāqaḥ** (לָקַח), c'est ==prendre==. Tendre la main, saisir, emmener.
 
@@ -35,7 +35,7 @@ Les trois ne disent pas la même chose. On répond à un appel. On choisit entre
 
 ## Et si l'on ne veut pas ?
 
-Être pris n'empêche pas de parler. [[Mosheh|Moshèh]] discute longtemps, jusqu'à dire : « *envoie donc qui tu voudras* » (Exode 4:13). [[Yirmeyahu|Yiřməyāhū]] proteste qu'il est trop jeune (Jérémie 1:6). [[Yeshaʿyahu|Yəshaʿyāhū]], au contraire, lève la main : « *me voici, envoie-moi* » (Ésaïe 6:8). [[Yonah|Yōnāh]] prend un bateau dans l'autre sens (Jonas 1:3).
+Être pris n'empêche pas de parler. [[Mosheh|Moshèh]] discute longtemps, jusqu'à dire : « *envoie donc qui tu voudras* » (Exode 4:13). [[Yirmeyahu|YiřməYāhū]] proteste qu'il est trop jeune (Jérémie 1:6). [[Yeshaʿyahu|YəshaʿYāhū]], au contraire, lève la main : « *me voici, envoie-moi* » (Ésaïe 6:8). [[Yonah|Yōnāh]] prend un bateau dans l'autre sens (Jonas 1:3).
 
 Mais aucun ne s'est nommé lui-même. Dans chacune de ces scènes, ==le **nāvīʾ** est saisi avant de faire quoi que ce soit==. Ce qu'il est ne vient ni d'une école ni d'une famille ; [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] le dit de lui en toutes lettres.
 
@@ -48,7 +48,7 @@ Sa parole, elle, peut se tromper. Un soir, [[Natan-le-naviʾ|Nāthān]] encourag
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 966 fois. Les scènes citées ici y ont été relues, chacune à son verset.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לָקַח : « prendre », dans la main, avec soi, pour épouse, de force ; et le sens « enlever », pour Ḥănōkh et ʾÉliyyāhū.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לָקַח : « prendre », dans la main, avec soi, pour épouse, de force ; et le sens « enlever », pour Ḥănōkh et ʾÉliYYāhū.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée לקח : le même verbe en phénicien, en ougaritique (*lqḥ*) et en akkadien (*leqû*).
 
 ## Formes

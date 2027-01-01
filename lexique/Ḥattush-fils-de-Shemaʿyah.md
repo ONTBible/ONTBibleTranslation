@@ -1,4 +1,4 @@
-# Ḥattūsh, fils de Shəmaʿyāh
+# Ḥattūsh, fils de ShəmaʿYāh
 
 ## Prononciation
 
@@ -15,21 +15,21 @@
 
 ## Est-il parti avec ʿÈzřāʾ ?
 
-Ḥattūsh est le premier des fils de [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], et le petit-fils de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chroniques* 3:22). Sa famille descend de [[Dawid|Dāwid]].
+Ḥattūsh est le premier des fils de [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], et le petit-fils de [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]] (*1 Chroniques* 3:22). Sa famille descend de [[Dawid|Dāwid]].
 
-Sous le roi de [[Paras|Pāřas]] [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quitte [[Bavel|Bāvèl]] avec des chefs de famille. L'un d'eux est noté ainsi : « *des fils de [[Dawid|Dāwid]] : [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]* ». Les mots suivants sont : « *des fils de [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]* » (*Esdras* 8:2-3). Le nom et la maison sont les mêmes, et l'aïeul aussi, si ces derniers mots parlent encore de lui. C'est peut-être le même homme.
+Sous le roi de [[Paras|Pāřas]] [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quitte [[Bavel|Bāvèl]] avec des chefs de famille. L'un d'eux est noté ainsi : « *des fils de [[Dawid|Dāwid]] : [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]* ». Les mots suivants sont : « *des fils de [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh]]* » (*Esdras* 8:2-3). Le nom et la maison sont les mêmes, et l'aïeul aussi, si ces derniers mots parlent encore de lui. C'est peut-être le même homme.
 
 ## Voir aussi
 
-Sa maison : [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] son père.
+Sa maison : [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]] son père.
 
-Ses frères : [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] et [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
+Ses frères : [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] et [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, fils de Ḥăshavnəyāh]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, fils de ḤăshavnəYāh]]
 - [[Ḥattush-kohen-chef-de-famille|Ḥattūsh, kohén chef de famille]]
 - [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh, qui monte avec ʿÈzřāʾ]]
 

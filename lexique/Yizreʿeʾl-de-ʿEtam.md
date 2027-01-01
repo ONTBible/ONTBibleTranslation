@@ -1,4 +1,4 @@
-# Yizřəʿèʾl de ʿÉtām
+# YizřəʿÈʾl de ʿÉtām
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Yizřəʿèʾl* / יִזְרְעֶאל). Le nom veut dire « **ʾÉl** sème ». **ʾÉl** est le nom de Dieu au singulier.
+(*YizřəʿÈʾl* / יִזְרְעֶאל). Le nom veut dire « **ʾÉl** sème ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Le nom d'une ville et de deux hommes
 
-Deux villes s'appellent aussi [[Yizreʿeʾl|Yizřəʿèʾl]]. L'une est au septentrion. L'autre est dans les montagnes de [[Yehudah|Yəhūdāh]] (*Josué* 15:56), la tribu de cet homme.
+Deux villes s'appellent aussi [[Yizreʿeʾl|YizřəʿÈʾl]]. L'une est au septentrion. L'autre est dans les montagnes de [[Yehudah|Yəhūdāh]] (*Josué* 15:56), la tribu de cet homme.
 
 Il est le premier des trois frères liés à la ville de [[ʿEtam|ʿÉtām]] (*1 Chroniques* 4:3). L'autre homme de ce nom est [[Yizreʿeʾl-fils-de-Hosheaʿ|un fils]] du **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]]. **YHWH** lui-même choisit ce nom pour l'enfant (*Osée* 1:4). Ici, personne n'explique le choix.
 
@@ -23,13 +23,13 @@ Il est le premier des trois frères liés à la ville de [[ʿEtam|ʿÉtām]] (*1
 
 Sa maison : [[Ḥur-de-Yehudah|Ḥūř]] son père.
 
-Ses frères et sœurs : [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] et [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Ses frères et sœurs : [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] et [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl, fils de Hōshéaʿ]]
+- [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl, fils de Hōshéaʿ]]
 
 ## D'où nous le savons
 

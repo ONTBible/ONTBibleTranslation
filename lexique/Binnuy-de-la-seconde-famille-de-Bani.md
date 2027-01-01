@@ -21,7 +21,7 @@ Trois autres personnes le portent.
 
 - [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Binnūy de la famille de Paḥath Mōʾāv]]
 - [[Binnuy-fils-de-Ḥenadad|Binnūy, fils de Ḥénādād]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy, père de Nōʿadyāh]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy, père de NōʿadYāh]]
 
 ## D'où nous le savons
 

@@ -15,7 +15,7 @@
 
 Dix-sept [[Lewi|Ləwiyyim]] s'engagent par écrit avec le peuple de [[Yerushalayim|Yəřūshālayim]]. Bənīnū est le dix-septième (*Néhémie* 10:14 (10:13)). Juste après lui commence la liste des chefs du peuple.
 
-Dans son verset, les trois noms sont courts et se suivent sans explication : [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh]], [[Bani-second-du-nom-sur-les-marches|Bānī]], Bənīnū. Personne d'autre ne porte le sien dans la Bible.
+Dans son verset, les trois noms sont courts et se suivent sans explication : [[Hodiyyah-Lewi-nomme-avec-Beninu|HōdiYYāh]], [[Bani-second-du-nom-sur-les-marches|Bānī]], Bənīnū. Personne d'autre ne porte le sien dans la Bible.
 
 ## D'où nous le savons
 

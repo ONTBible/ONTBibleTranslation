@@ -16,13 +16,13 @@
 
 ʿAvdōn est le quatrième fils de [[Shashaq|Shāshāq]] (*1 Chroniques* 8:23). Sept versets plus loin, [[ʿAvdon-fils-aîne-de-Maʿakhah|un autre ʿAvdōn]] est l'aîné d'une famille de [[Givʿon|Givʿōn]], elle aussi de la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:30).
 
-[[ʿAvdon-fils-de-Hillel|Le plus connu]] a dirigé [[Yisraʾel|Yisřāʾél]] pendant huit ans. On racontait de lui que ses quarante fils et ses trente petits-fils montaient soixante-dix ânes (*Juges* 12:14).
+[[ʿAvdon-fils-de-Hillel|Le plus connu]] a dirigé [[Yisraʾel|YisřāʾÉl]] pendant huit ans. On racontait de lui que ses quarante fils et ses trente petits-fils montaient soixante-dix ânes (*Juges* 12:14).
 
 ## Voir aussi
 
 Sa maison : [[Shashaq|Shāshāq]] son père.
 
-Ses frères : [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] et [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Ses frères : [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] et [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## Le même nom
 

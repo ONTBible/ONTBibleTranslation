@@ -10,7 +10,7 @@
 
 Deux petits mots se sont soudés : *kai*, « et, aussi », et *ekeise*, « là-bas ». Cela donne (*kakeise* / κἀκεῖσε), « et là-bas », ou « là aussi ». Le signe posé sur l'alpha montre la soudure.
 
-**ʾĔlohīm** remet [[ʾadam|ʾĀdām]] mort à [[Mikhaʾel|Mīkhāʾél]]. Il lui dit de l'emporter dans le Jardin, jusqu'au troisième des **shāmayim**. « *Et laisse-le* kakeise *jusqu'à ce jour grand et redoutable* » (*Apocalypse de Moïse*, chapitre 37).
+**ʾĔlohīm** remet [[ʾadam|ʾĀdām]] mort à [[Mikhaʾel|MīkhāʾÉl]]. Il lui dit de l'emporter dans le Jardin, jusqu'au troisième des **shāmayim**. « *Et laisse-le* kakeise *jusqu'à ce jour grand et redoutable* » (*Apocalypse de Moïse*, chapitre 37).
 
 *Ekeise* se dit d'abord du lieu où l'on va. Ici, c'est aussi ==le lieu où l'on reste==.
 

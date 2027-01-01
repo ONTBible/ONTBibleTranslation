@@ -13,7 +13,7 @@
 
 ## Le deuxième à passer
 
-[[Shemuʾel|Shəmūʾél]] est venu à [[Beit-Leḥem|Béth Lèḥèm]] chercher le futur **mèlèkh** parmi les fils de [[Yishai|Yishay]]. L'aîné vient d'être écarté. [[Yishai|Yishay]] appelle alors ʾĂvīnādāv et le fait passer devant lui. « *Celui-ci non plus, **YHWH** ne l'a pas choisi* » (*1 Samuel* 16:8). La phrase sera répétée pour le frère suivant.
+[[Shemuʾel|ShəmūʾÉl]] est venu à [[Beit-Leḥem|Béth Lèḥèm]] chercher le futur **mèlèkh** parmi les fils de [[Yishai|Yishay]]. L'aîné vient d'être écarté. [[Yishai|Yishay]] appelle alors ʾĂvīnādāv et le fait passer devant lui. « *Celui-ci non plus, **YHWH** ne l'a pas choisi* » (*1 Samuel* 16:8). La phrase sera répétée pour le frère suivant.
 
 ## Soldat de Shāʾūl
 
@@ -25,7 +25,7 @@ Les trois aînés de [[Yishai|Yishay]] partent à la guerre avec [[Shaʾul-fils-
 
 Sa maison : [[Yishai|Yishay]] son père.
 
-Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] et [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] et [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 ## Le même nom
 

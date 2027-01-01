@@ -15,7 +15,7 @@ Dans les récits, ce sont toujours des pêcheurs. [[Kefaʾ|Shimʿōn]] et son fr
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] garde le nom de leur métier et change ce que l'on pêche : « *Venez derrière moi, et je ferai de vous des* halieis *d'hommes* » (*Matthieu* 4:19).
 
-L'image avait déjà servi. Dans *Jérémie* 16:16, **YHWH** envoie de nombreux pêcheurs pêcher les fils d'[[Yisraʾel|Yisřāʾél]], puis des chasseurs. La Septante, la traduction grecque de la Bible hébraïque, y emploie ce mot, l'un des trois emplois qu'on a pu comparer.
+L'image avait déjà servi. Dans *Jérémie* 16:16, **YHWH** envoie de nombreux pêcheurs pêcher les fils d'[[Yisraʾel|YisřāʾÉl]], puis des chasseurs. La Septante, la traduction grecque de la Bible hébraïque, y emploie ce mot, l'un des trois emplois qu'on a pu comparer.
 
 ## D'où nous le savons
 

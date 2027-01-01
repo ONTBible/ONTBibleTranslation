@@ -1,4 +1,4 @@
-# Ḥézīř, chef du peuple sous Nəḥèmyāh
+# Ḥézīř, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 

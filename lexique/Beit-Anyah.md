@@ -14,10 +14,10 @@
 Le village ne nous est nommé qu'en grec, *Bēthania* (Βηθανία), que le français appelle Béthanie. *Béth* (בֵּית), c'est ==la maison de== — la forme que prend *bayith* devant un autre mot. Le reste est ==incertain==. Trois lectures sont possibles :
 
 - *ʿanyah* — ==la maison du courbé==, de la famille de **ʿānī**, celui que la vie a fait ployer ;
-- *Ḥănanyāh* — ==la maison de Ḥănanyāh==, un nom de personne ;
-- ou un écho de [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]], un bourg de [[Binyāmin]] que *Néhémie* 11:32 nomme dans ces parages.
+- *ḤănanYāh* — ==la maison de ḤănanYāh==, un nom de personne ;
+- ou un écho de [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəYāh]], un bourg de [[Binyāmin]] que *Néhémie* 11:32 nomme dans ces parages.
 
-Le grec ne peut pas trancher : ==il ne note ni le ʿayin ni l'alef, et souvent pas le ḥéth== — Ḥănanyāh y devient *Ananias*. Les trois lectures y donneraient le même mot. L'ONT écrit *ʿAnyāh*, d'après la première ; c'est un choix, non une lettre qu'un texte hébreu aurait gardée.
+Le grec ne peut pas trancher : ==il ne note ni le ʿayin ni l'alef, et souvent pas le ḥéth== — ḤănanYāh y devient *Ananias*. Les trois lectures y donneraient le même mot. L'ONT écrit *ʿAnyāh*, d'après la première ; c'est un choix, non une lettre qu'un texte hébreu aurait gardée.
 
 ## Ce que le corpus en fait
 

@@ -12,7 +12,7 @@
 
 La bouche d'un homme, la gueule d'un lion, celle d'un cheval où l'on met le mors : le grec n'a qu'un mot, (*stoma* / στόμα). Il s'en sert aussi pour ce qui s'ouvre, l'embouchure d'un fleuve ou l'entrée d'une ruelle.
 
-La bouche est aussi ce qui parle. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], resté muet, écrit le **shém** de son fils sur une tablette. Aussitôt « *sa bouche s'ouvrit, et sa langue, et il parlait en bénissant* **ʾĔlohīm** » (*Luc* 1:64).
+La bouche est aussi ce qui parle. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], resté muet, écrit le **shém** de son fils sur une tablette. Aussitôt « *sa bouche s'ouvrit, et sa langue, et il parlait en bénissant* **ʾĔlohīm** » (*Luc* 1:64).
 
 ### Le mot hébreu dessous
 

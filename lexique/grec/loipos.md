@@ -20,7 +20,7 @@ Le mot peut tracer une ligne. À ses disciples, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ
 
 La Septante, la traduction grecque de la Bible hébraïque, en offre treize emplois comparés. Six rendent (*yèthèř* / יֶתֶר | *loipos* / λοιπός), ce qui reste, et quatre le verbe de la même famille.
 
-On le rencontre dans la formule qui ferme le récit d'un règne : « *le reste des* **dəvāřīm** d'[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] » est écrit ailleurs (*2 Chroniques* 13:22). Le livre dit ainsi qu'il n'a pas tout raconté.
+On le rencontre dans la formule qui ferme le récit d'un règne : « *le reste des* **dəvāřīm** d'[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] » est écrit ailleurs (*2 Chroniques* 13:22). Le livre dit ainsi qu'il n'a pas tout raconté.
 
 ### Le temps qui reste
 

@@ -18,7 +18,7 @@ Dans le Nouveau Testament, on ne les rencontre que dans l'*Apocalypse*, deux foi
 
 ## À côté de [[Bilʿam|Bilʿām]]
 
-À [[Pergamos]], leur nom suit de près celui de [[Bilʿam|Bilʿām]]. Il avait appris à [[Balaq|Bālāq]] à faire tomber les fils de [[Yisraʾel|Yisřāʾél]] : manger de la viande offerte aux idoles, et se livrer à la débauche (2:14). Puis vient la phrase : « *De même, toi aussi, tu en as qui tiennent l'enseignement des Nikolaitai* » (2:15).
+À [[Pergamos]], leur nom suit de près celui de [[Bilʿam|Bilʿām]]. Il avait appris à [[Balaq|Bālāq]] à faire tomber les fils de [[Yisraʾel|YisřāʾÉl]] : manger de la viande offerte aux idoles, et se livrer à la débauche (2:14). Puis vient la phrase : « *De même, toi aussi, tu en as qui tiennent l'enseignement des Nikolaitai* » (2:15).
 
 Est-ce le même enseignement sous deux noms, ou deux groupes qui se ressemblent ? On lit la phrase des deux façons. À [[Thuateira]], une femme enseigne les deux mêmes choses (2:20). Mais les Nikolaitai n'y sont pas nommés.
 

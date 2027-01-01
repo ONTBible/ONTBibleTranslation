@@ -36,7 +36,7 @@ Sept autres personnes le portent.
 - [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh, concubine de Kālév]]
 - [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh, enfant de Nāḥōř]]
 - [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh, femme du père de Givʿōn]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, mère d'ʾĂviyyāh]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, mère d'ʾĂviYYāh]]
 - [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh, parent de Ḥānān]]
 - [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh, ʾishshāh de Mākhīř]]
 

@@ -14,11 +14,11 @@
 
 ## Ce que le texte en fait
 
-Il est annoncé avant d'être conçu. Un **malʾākh** de **YHWH** vient à l'**ʾishshāh** de [[Mānōaḥ]], qui n'enfantait pas, et lui dit que l'enfant sera *nāzīř* d'**ʾĔlohīm** ==dès le ventre== : mis à part, et le rasoir ne montera pas sur sa tête. Puis une phrase étrange : il ==commencera== à délivrer [[Yisřāʾél]] de la main des [[Pelishtim|Pəlishtīm]]. Commencer, pas achever.
+Il est annoncé avant d'être conçu. Un **malʾākh** de **YHWH** vient à l'**ʾishshāh** de [[Mānōaḥ]], qui n'enfantait pas, et lui dit que l'enfant sera *nāzīř* d'**ʾĔlohīm** ==dès le ventre== : mis à part, et le rasoir ne montera pas sur sa tête. Puis une phrase étrange : il ==commencera== à délivrer [[YisřāʾÉl]] de la main des [[Pelishtim|Pəlishtīm]]. Commencer, pas achever.
 
 La **řūaḥ** de **YHWH** commence à le pousser entre [[Tsorʿah|Tsořʿāh]] et [[ʾEshtaʾol|ʾÈshtāʾol]]. Plus tard elle ==fond sur lui== — le verbe est *tsālaḥ*, ce qui s'élance et passe, celui qu'*Amos* 5:6 emploie pour un feu —, et un lion se déchire entre ses mains comme un chevreau. La force n'est jamais dite sienne : ==elle arrive sur lui==.
 
-Le reste est une suite de gestes seuls. Une énigme sur du miel trouvé dans une carcasse, trois cents renards lâchés dans les blés avec des torches, une mâchoire d'âne, les portes de [[ʿAzzāh]] arrachées et portées sur ses épaules, jusqu'au sommet de la montagne qui fait face à [[Ḥevron|Ḥèvřōn]] (*Juges* 16:3). Il juge [[Yisřāʾél]] vingt ans, et il ne mène jamais personne.
+Le reste est une suite de gestes seuls. Une énigme sur du miel trouvé dans une carcasse, trois cents renards lâchés dans les blés avec des torches, une mâchoire d'âne, les portes de [[ʿAzzāh]] arrachées et portées sur ses épaules, jusqu'au sommet de la montagne qui fait face à [[Ḥevron|Ḥèvřōn]] (*Juges* 16:3). Il juge [[YisřāʾÉl]] vingt ans, et il ne mène jamais personne.
 
 ### La dernière scène
 

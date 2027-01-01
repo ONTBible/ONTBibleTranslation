@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-« *Comprends-tu donc ce que tu lis ?* » (*Actes* 8:30). [[Filippos-un-des-Sept|Filippos]] a couru jusqu'au char, il a entendu l'homme lire [[Yeshaʿyahu|Yəshaʿyāhū]], et il pose sa question. Elle s'ouvre en grec par (*ara* / ἆρα), un petit mot qui n'a qu'un travail : ==annoncer qu'on interroge==. C'est à peu près notre « est-ce que ».
+« *Comprends-tu donc ce que tu lis ?* » (*Actes* 8:30). [[Filippos-un-des-Sept|Filippos]] a couru jusqu'au char, il a entendu l'homme lire [[Yeshaʿyahu|YəshaʿYāhū]], et il pose sa question. Elle s'ouvre en grec par (*ara* / ἆρα), un petit mot qui n'a qu'un travail : ==annoncer qu'on interroge==. C'est à peu près notre « est-ce que ».
 
 À l'écrit, seul l'accent le sépare de ἄρα, « donc ». Et il est rare : trois emplois.
 

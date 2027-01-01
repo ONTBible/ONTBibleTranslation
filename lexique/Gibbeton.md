@@ -18,7 +18,7 @@
 
 Gibbəthōn est donnée à la tribu de [[Dan|Dān]] (*Josué* 19:44), puis aux fils de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Josué* 21:23). Mais plus tard, les [[Pelishtim|Pəlishtīm]] la tiennent.
 
-[[Nadav-fils-de-Yarovʿam|Nādāv]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], vient l'encercler avec toute son armée. [[Baʿshaʾ|Baʿshāʾ]] le tue là, devant les murs, et règne à sa place (*1 Rois* 15:27-28).
+[[Nadav-fils-de-Yarovʿam|Nādāv]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], vient l'encercler avec toute son armée. [[Baʿshaʾ|Baʿshāʾ]] le tue là, devant les murs, et règne à sa place (*1 Rois* 15:27-28).
 
 Vingt-quatre ans passent. L'armée campe de nouveau devant Gibbəthōn. Une nouvelle arrive au camp : [[Zimri-melekh-pendant-sept-jours|Zimřī]] a tué le **mèlèkh**, à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. ==Le jour même, au milieu des tentes, les soldats font **mèlèkh** leur chef, [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]].== Il lève le siège et marche sur [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] (*1 Rois* 16:15-17).
 

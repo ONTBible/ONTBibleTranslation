@@ -17,7 +17,7 @@
 
 ## La dernière halte
 
-[[Yerushalayim|Yəřūshālayim]] est détruite. [[Bavel|Bāvèl]] a nommé un gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], et [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] vient de l'assassiner. Ceux qui restent ont peur d'être punis. [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] les emmène : des soldats, des femmes, des enfants.
+[[Yerushalayim|Yəřūshālayim]] est détruite. [[Bavel|Bāvèl]] a nommé un gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], et [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]] vient de l'assassiner. Ceux qui restent ont peur d'être punis. [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] les emmène : des soldats, des femmes, des enfants.
 
 « *Ils allèrent et s'arrêtèrent à Géřūth Kimhām, qui est à côté de [[Beit-Leḥem|Béth Lèḥèm]], pour aller en [[Mitsrayim|Mitsřayim]]* » (*Jérémie* 41:17). C'est peut-être une auberge sur la route.
 

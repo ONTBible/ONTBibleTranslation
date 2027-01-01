@@ -21,7 +21,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie 263 fois d
 
 ### Peur, joie, tristesse
 
-[[Mattityahu|Mattithyāhū]] a sept des onze emplois. Les mages, en voyant l'étoile, « *se réjouirent d'une joie grande* sfodra » (*Matthieu* 2:10). Les disciples tombent sur leur face et « *eurent peur* sfodra » (*Matthieu* 17:6).
+[[Mattityahu|MattithYāhū]] a sept des onze emplois. Les mages, en voyant l'étoile, « *se réjouirent d'une joie grande* sfodra » (*Matthieu* 2:10). Les disciples tombent sur leur face et « *eurent peur* sfodra » (*Matthieu* 17:6).
 
 Chez [[Loukas|Lūqās]], un homme devient tout triste « *car il était riche* sfodra » (*Luc* 18:23).
 

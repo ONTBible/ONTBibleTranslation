@@ -17,7 +17,7 @@ Ce qui est ainsi fixé ne bouge plus. Dans l'histoire du riche et de [[ʾElʿaza
 
 ### Poser sa face
 
-La Septante, la traduction grecque de la Bible hébraïque, met *stērizō* dix fois sur quinze pour (*sīm* / שִׂים | *stērizō* / στηρίζω), un verbe hébreu très courant : poser, mettre. On le lit quand **YHWH** dit à [[Yeḥezqeʾl|Yəḥèzqéʾl]] de poser sa face vers les montagnes d'[[Yisraʾel|Yisřāʾél]] (*Ézéchiel* 6:2).
+La Septante, la traduction grecque de la Bible hébraïque, met *stērizō* dix fois sur quinze pour (*sīm* / שִׂים | *stērizō* / στηρίζω), un verbe hébreu très courant : poser, mettre. On le lit quand **YHWH** dit à [[Yeḥezqeʾl|YəḥèzqÉʾl]] de poser sa face vers les montagnes d'[[Yisraʾel|YisřāʾÉl]] (*Ézéchiel* 6:2).
 
 *Luc* a la même tournure : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « fixa *sa face pour aller à* [[Yerushalayim|Yəřūshālayim]] » (*Luc* 9:51). En français, on traduit d'ordinaire par « prit la résolution ». ==Le grec garde le visage.==
 

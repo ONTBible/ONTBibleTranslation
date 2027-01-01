@@ -16,7 +16,7 @@
 
 Le retour de [[Bāvèl]] a eu lieu, les fondations de la maison de **YHWH** ont été posées, et le chantier s'est arrêté. Il reste arrêté ==jusqu'à la deuxième année du règne de Dāřəyāwèsh, roi de [[Paras|Pāřas]]== (*Esdras* 4:24).
 
-Ses années servent alors de calendrier aux **nəvīʾīm** du retour : « *la deuxième année du roi Dāřəyāwèsh, le sixième mois, le premier jour* », le **Dāvāř** de **YHWH** vient par [[Ḥaggai|Ḥaggay]] (*Aggée* 1:1), puis, au huitième mois, par [[Zekharyah-le-naviʾ|Zəkhařyāh]] (*Zacharie* 1:1). Vingt-trois jours après la première parole, le travail reprend (*Aggée* 1:15). Le roi n'y dit pas un mot. ==Il est une date== — et c'est sous cette date que [[Zerubbavel|Zəřubbāvèl]] et [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] se lèvent pour bâtir (*Esdras* 5:1-2).
+Ses années servent alors de calendrier aux **nəvīʾīm** du retour : « *la deuxième année du roi Dāřəyāwèsh, le sixième mois, le premier jour* », le **Dāvāř** de **YHWH** vient par [[Ḥaggai|Ḥaggay]] (*Aggée* 1:1), puis, au huitième mois, par [[Zekharyah-le-naviʾ|ZəkhařYāh]] (*Zacharie* 1:1). Vingt-trois jours après la première parole, le travail reprend (*Aggée* 1:15). Le roi n'y dit pas un mot. ==Il est une date== — et c'est sous cette date que [[Zerubbavel|Zəřubbāvèl]] et [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] se lèvent pour bâtir (*Esdras* 5:1-2).
 
 ## Le rouleau retrouvé
 
@@ -38,7 +38,7 @@ Les deux rois de ce nom posent pourtant chacun un écrit que nul ne doit changer
 
 Le texte nomme encore un *Dāřəyāwèsh ha-[[Paras|Pāřəsī]]*, qui sert à dater un registre de chefs de familles et de **kohănīm** (*Néhémie* 12:22). Le texte ne dit pas s'il est celui-ci ; le dictionnaire de Brown, Driver et Briggs y voit un roi plus tardif, le dernier de ce nom.
 
-Son royaume : [[Pāřas]], et [[Madai|Māday]] où l'on retrouve le rouleau. Celui dont il retrouve et confirme le décret : [[Kōřèsh]]. Ceux dont il date la parole : [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Ceux qui bâtissent sous lui : [[Zerubbavel|Zəřubbāvèl]], [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
+Son royaume : [[Pāřas]], et [[Madai|Māday]] où l'on retrouve le rouleau. Celui dont il retrouve et confirme le décret : [[Kōřèsh]]. Ceux dont il date la parole : [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|ZəkhařYāh]]. Ceux qui bâtissent sous lui : [[Zerubbavel|Zəřubbāvèl]], [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
 
 ## Le même nom
 

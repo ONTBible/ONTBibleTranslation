@@ -15,7 +15,7 @@
 
 ʿÉfāh est l'aîné des cinq fils de [[Midyan|Midyān]] (*Genèse* 25:4). Il est le seul des cinq dont le nom revienne plus tard, dans la bouche d'un **nāvīʾ**.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] parle à [[Yerushalayim|Yəřūshālayim]], qui va se relever. Il voit arriver chez elle une foule de chameaux, « *les jeunes chameaux de [[Midyan|Midyān]] et de ʿÉfāh* ». D'autres viennent de [[Shevaʾ|Shəvāʾ]], avec de l'or et de l'encens (*Ésaïe* 60:6). ʿÉfāh est alors le nom d'une tribu d'Arabie, à côté de celui de son père.
+[[Yeshaʿyahu|YəshaʿYāhū]] parle à [[Yerushalayim|Yəřūshālayim]], qui va se relever. Il voit arriver chez elle une foule de chameaux, « *les jeunes chameaux de [[Midyan|Midyān]] et de ʿÉfāh* ». D'autres viennent de [[Shevaʾ|Shəvāʾ]], avec de l'or et de l'encens (*Ésaïe* 60:6). ʿÉfāh est alors le nom d'une tribu d'Arabie, à côté de celui de son père.
 
 ## Voir aussi
 

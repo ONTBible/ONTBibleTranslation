@@ -1,4 +1,4 @@
-# Kōnanyāhū
+# KōnanYāhū
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*Kōnanyāhū* / כּוֹנַנְיָהוּ) veut dire « Yāhū a établi », a rendu solide. Yāhū est une forme courte de **YHWH**.
+(*KōnanYāhū* / כּוֹנַנְיָהוּ) veut dire « Yāhū a établi », a rendu solide. Yāhū est une forme courte de **YHWH**.
 
 ## L'homme des réserves
 
-Sous [[Ḥizqiyyahu|Ḥizqiyyāhū]], les dons débordent. Il y a tant de grain, de vin et d'huile qu'on aménage des salles dans le Temple pour tout ranger. Le chef de ces réserves est Kōnanyāhū, un [[Lewi|Léwī]]. Son frère [[Shimʿi-frere-de-Konanyahu|Shimʿī]] est son second (*2 Chroniques* 31:12). Dix surveillants travaillent sous leurs ordres. Le roi et [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū]], le chef du Temple, les ont nommés (*2 Chroniques* 31:13).
+Sous [[Ḥizqiyyahu|ḤizqiYYāhū]], les dons débordent. Il y a tant de grain, de vin et d'huile qu'on aménage des salles dans le Temple pour tout ranger. Le chef de ces réserves est KōnanYāhū, un [[Lewi|Léwī]]. Son frère [[Shimʿi-frere-de-Konanyahu|Shimʿī]] est son second (*2 Chroniques* 31:12). Dix surveillants travaillent sous leurs ordres. Le roi et [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū]], le chef du Temple, les ont nommés (*2 Chroniques* 31:13).
 
 Le livre précise que les dons sont rentrés « *avec fidélité* » : on pouvait s'y fier.
 
-## Un Kōnanyāhū cent ans après
+## Un KōnanYāhū cent ans après
 
-Le nom revient sous le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]], pour une grande fête de *pèsaḥ*. Kōnanyāhū est alors un des **sāřīm**, des chefs, des [[Lewi|Ləwiyyim]]. Avec ses frères et trois autres chefs, il offre aux [[Lewi|Ləwiyyim]] cinq mille bêtes du petit bétail et cinq cents du gros bétail (*2 Chroniques* 35:9).
+Le nom revient sous le **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]], pour une grande fête de *pèsaḥ*. KōnanYāhū est alors un des **sāřīm**, des chefs, des [[Lewi|Ləwiyyim]]. Avec ses frères et trois autres chefs, il offre aux [[Lewi|Ləwiyyim]] cinq mille bêtes du petit bétail et cinq cents du gros bétail (*2 Chroniques* 35:9).
 
 Entre les deux récits, il s'est passé environ cent ans. Il s'agit donc sans doute de deux hommes. Le second était peut-être de la même famille, mais le texte ne le dit pas.
 

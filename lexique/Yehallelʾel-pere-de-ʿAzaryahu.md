@@ -1,4 +1,4 @@
-# Yəhallèlʾél, père de ʿĂzařyāhū
+# YəhallèlʾÉl, père de ʿĂzařYāhū
 
 ## Prononciation
 
@@ -11,21 +11,21 @@
 
 ## Le **Shém**
 
-(*Yəhallèlʾél* / יְהַלֶּלְאֵל) veut dire « il louera Dieu ». On y entend *hallél*, louer, le verbe de *haləlū-Yāh*.
+(*YəhallèlʾÉl* / יְהַלֶּלְאֵל) veut dire « il louera Dieu ». On y entend *hallél*, louer, le verbe de *haləlū-Yāh*.
 
 ## Un nom qui chante
 
-Yəhallèlʾél est de la branche de [[Merari|Məřāřī]]. Son fils [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]] aide à purifier la maison de **YHWH** (*2 Chroniques* 29:12). Quand le travail est fini, le roi demande aux [[Lewi|Ləwiyyim]] de « *louer **YHWH*** » avec les paroles de [[Dawid|Dāwid]]. Le texte emploie alors le verbe *hallél* deux fois (*2 Chroniques* 29:30). On ne sait pas si Yəhallèlʾél vivait encore pour l'entendre.
+YəhallèlʾÉl est de la branche de [[Merari|Məřāřī]]. Son fils [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū]] aide à purifier la maison de **YHWH** (*2 Chroniques* 29:12). Quand le travail est fini, le roi demande aux [[Lewi|Ləwiyyim]] de « *louer **YHWH*** » avec les paroles de [[Dawid|Dāwid]]. Le texte emploie alors le verbe *hallél* deux fois (*2 Chroniques* 29:30). On ne sait pas si YəhallèlʾÉl vivait encore pour l'entendre.
 
 ## Voir aussi
 
-Son fils : [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]].
+Son fils : [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél, père de Zīf]]
+- [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl, père de Zīf]]
 
 ## D'où nous le savons
 

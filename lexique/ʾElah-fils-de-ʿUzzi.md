@@ -15,7 +15,7 @@
 
 Dans la ville où l'on se réinstalle, quatre chefs de famille de [[Binyamin|Binyāmin]] sont nommés. ʾÉlāh est le troisième, avec son père [[ʿUzzi-fils-de-Mikhri|ʿUzzī]] et son grand-père [[Mikhri|Mikhřī]] (*1 Chroniques* 9:8).
 
-[[ʾElah-fils-de-Baʿshaʾ|Un roi de Yisřāʾél]] portait ce nom longtemps avant lui. Il a régné deux ans, et l'un de ses officiers l'a tué pendant qu'il buvait (*1 Rois* 16:8-10).
+[[ʾElah-fils-de-Baʿshaʾ|Un roi de YisřāʾÉl]] portait ce nom longtemps avant lui. Il a régné deux ans, et l'un de ses officiers l'a tué pendant qu'il buvait (*1 Rois* 16:8-10).
 
 ## Voir aussi
 

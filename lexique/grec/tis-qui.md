@@ -18,7 +18,7 @@ Des envoyés de [[Yerushalayim|Yəřūshālayim]] arrivent devant [[Yoḥanan-fi
 
 *Ti* fait souvent plus que demander « quoi ». Il suffit à demander ==pourquoi==. Aux hommes restés le nez en l'air, on dit : « ti *restez-vous là à regarder vers le* **shāmayim** *?* » (*Actes* 1:11).
 
-Avec une préposition, la question se précise. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] demande *kata ti*, « d'après quoi » : « *D'après quoi saurai-je cela ? Car moi je suis vieux* » (*Luc* 1:18).
+Avec une préposition, la question se précise. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] demande *kata ti*, « d'après quoi » : « *D'après quoi saurai-je cela ? Car moi je suis vieux* » (*Luc* 1:18).
 
 ### Deux mots hébreux
 

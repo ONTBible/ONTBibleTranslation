@@ -1,4 +1,4 @@
-# Yōḥānān, fils de ʾÈlyōʿénay
+# Yōḥānān, fils de ʾÈlYōʿénay
 
 ## Prononciation
 
@@ -13,13 +13,13 @@
 
 ## Un nom déjà lu plus haut
 
-La liste des descendants de [[Dawid|Dāwid]] contient deux Yōḥānān. L'un est le premier-né du roi [[Yoʾshiyyahu|Yoʾshiyyāhū]], et on ne le voit jamais régner (*1 Chroniques* 3:15). L'autre, celui-ci, vient neuf versets plus loin, plusieurs générations après la captivité à [[Bavel|Bāvèl]]. Il est le cinquième des sept fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], entre [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]] et [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] (*1 Chroniques* 3:24).
+La liste des descendants de [[Dawid|Dāwid]] contient deux Yōḥānān. L'un est le premier-né du roi [[Yoʾshiyyahu|YoʾshiYYāhū]], et on ne le voit jamais régner (*1 Chroniques* 3:15). L'autre, celui-ci, vient neuf versets plus loin, plusieurs générations après la captivité à [[Bavel|Bāvèl]]. Il est le cinquième des sept fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], entre [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]] et [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] (*1 Chroniques* 3:24).
 
 ## Voir aussi
 
-Sa maison : [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] son père.
+Sa maison : [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] son père.
 
-Ses frères : [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] et [[ʿAnani|ʿĂnānī]].
+Ses frères : [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] et [[ʿAnani|ʿĂnānī]].
 
 ## Le même nom
 
@@ -30,11 +30,11 @@ Douze autres personnes le portent.
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, fils de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, fils de Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, fils de Yōyādāʿ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de YoʾshiYYāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, fils de ha-Qātān]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, fils de ʿĂzařyāh]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, fils de ʿĂzařYāh]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, huitième des chefs de Gād]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, père de Kéfāʾ]]
 

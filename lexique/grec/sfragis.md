@@ -16,7 +16,7 @@ Une pierre gravée, montée sur un anneau, s'enfonce dans une matière molle. Le
 
 ### Un nom gravé dans la pierre
 
-La Septante, la traduction grecque de la Bible hébraïque, a peu d'emplois comparés : six. Cinq fois, l'hébreu porte (*ḥōthām* / חֹותָם | *sfragis* / σφραγίς), le sceau. Sur les pierres du vêtement du **kohén**, les noms des fils d'[[Yisraʾel|Yisřāʾél]] sont gravés comme on grave un sceau (*Exode* 28:21). ==Le sceau porte un **shém**.==
+La Septante, la traduction grecque de la Bible hébraïque, a peu d'emplois comparés : six. Cinq fois, l'hébreu porte (*ḥōthām* / חֹותָם | *sfragis* / σφραγίς), le sceau. Sur les pierres du vêtement du **kohén**, les noms des fils d'[[Yisraʾel|YisřāʾÉl]] sont gravés comme on grave un sceau (*Exode* 28:21). ==Le sceau porte un **shém**.==
 
 L'Apocalypse montre un **malʾākh** tenant « *la* sfragis d'**ʾĔlohīm** *vivant* » (*Apocalypse* 7:2). La marque se pose ensuite sur des fronts.
 

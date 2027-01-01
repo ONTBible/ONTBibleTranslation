@@ -20,7 +20,7 @@ D'autres coupent ou comprennent autrement, et le livre n'explique pas ce nom. On
 
 ## Ce que le corpus en fait
 
-Il est ==le chef des **ʿīřīn**== qui ont quitté leur garde. La liste des chefs le met en tête (1 Hénoch 6:7), et l'ordre donné à [[Mikhaʾel|Mīkhāʾél]] le vise le premier : lie Shemiḥazah et ses compagnons, qui se sont unis aux femmes (10:11).
+Il est ==le chef des **ʿīřīn**== qui ont quitté leur garde. La liste des chefs le met en tête (1 Hénoch 6:7), et l'ordre donné à [[Mikhaʾel|MīkhāʾÉl]] le vise le premier : lie Shemiḥazah et ses compagnons, qui se sont unis aux femmes (10:11).
 
 Son nom fait entendre *ḥāzāh*, et ce verbe a du poids. C'est celui de la vision du **nāvīʾ**, le *ḥāzōn*, et celui du **ḥozèh**.
 

@@ -17,9 +17,9 @@ Miyyāmin est un chef de **kohănīm**, ceux qui servent au sanctuaire. Il remon
 
 ## Le chef qui manque
 
-La liste de *Néhémie* 12:12-21 suit toujours le même modèle : la famille, puis l'homme qui la dirige. « *Pour [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]* ». Pour Minyāmīn, rien. ==Le texte passe tout de suite à la famille suivante== (*Néhémie* 12:17). Un nom est sans doute tombé quand on a recopié la liste.
+La liste de *Néhémie* 12:12-21 suit toujours le même modèle : la famille, puis l'homme qui la dirige. « *Pour [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]* ». Pour Minyāmīn, rien. ==Le texte passe tout de suite à la famille suivante== (*Néhémie* 12:17). Un nom est sans doute tombé quand on a recopié la liste.
 
-La famille existait encore au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], puisqu'un Miyyāmin met son sceau sur le document. Était-ce son chef, ou un homme qui signait du nom de l'ancêtre ? On ne le sait pas.
+La famille existait encore au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], puisqu'un Miyyāmin met son sceau sur le document. Était-ce son chef, ou un homme qui signait du nom de l'ancêtre ? On ne le sait pas.
 
 ## Le même nom
 

@@ -21,7 +21,7 @@ La tribu occupait ce pays jusqu'à [[Salkhah|Salkhāh]], une ville au bord du d�
 
 Quatre autres personnes le portent.
 
-- [[Shafat-fils-de-Shemaʿyah|Shāfāt, fils de Shəmaʿyāh]]
+- [[Shafat-fils-de-Shemaʿyah|Shāfāt, fils de ShəmaʿYāh]]
 - [[Shafat-fils-de-ʿAdlay|Shāfāt, fils de ʿAdlāy]]
 - [[Shafat-fils-de-Ḥori|Shāfāt, fils de Ḥōřī]]
 - [[Shafat-pere-d-ʾElishaʿ|Shāfāt, père d'ʾĔlīshāʿ]]

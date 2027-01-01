@@ -11,7 +11,7 @@
 
 [[Bavel|Bāvèl]] va tomber, et on se moque d'elle. Qu'ils se lèvent donc et qu'ils te sauvent, « *les* ḥozīm *des* kōkhāvīm » (*Ésaïe* 47:13) ! *Ḥozīm* (*ḥozīm* / חֹזִים), ce sont ==ceux qui contemplent== : ici, des hommes qui scrutent les étoiles et disent l'avenir mois après mois.
 
-Au pluriel, le mot est souvent un reproche. Yəḥèzqéʾl l'emploie trois fois, toujours contre des gens qui voient faux. Ils ont pour la ville « *une vision de* **shālōm**, *et il n'y a pas de* **shālōm** » (*Ézéchiel* 13:16).
+Au pluriel, le mot est souvent un reproche. YəḥèzqÉʾl l'emploie trois fois, toujours contre des gens qui voient faux. Ils ont pour la ville « *une vision de* **shālōm**, *et il n'y a pas de* **shālōm** » (*Ézéchiel* 13:16).
 
 Mais d'autres ont parlé à Mənashshèh « *au* **shém** *de* **YHWH** » (*2 Chroniques* 33:18), et ils portent le même titre.
 

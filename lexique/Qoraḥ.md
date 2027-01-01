@@ -38,7 +38,7 @@ Le lendemain, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] ramasse leurs encen
 
 ## Ce qui reste de lui
 
-Un verset le dit à part, et il change tout : « *et les fils de Qořaḥ ne moururent pas* » (*Nombres* 26:11). Leur descendance devient une famille de gardiens des portes et ==de chantres== du sanctuaire (*1 Chroniques* 9:19 ; *2 Chroniques* 20:19). Onze psaumes portent en tête « *des fils de Qořaḥ* » (*Psaumes* 42, 44-49, 84-85, 87-88). Et les *Chroniques* font descendre de lui le chantre [[Heman-le-chanteur|Hémān]] et [[Shemuʾel|Shəmūʾél]] (*1 Chroniques* 6:18-23 (6:33-38)).
+Un verset le dit à part, et il change tout : « *et les fils de Qořaḥ ne moururent pas* » (*Nombres* 26:11). Leur descendance devient une famille de gardiens des portes et ==de chantres== du sanctuaire (*1 Chroniques* 9:19 ; *2 Chroniques* 20:19). Onze psaumes portent en tête « *des fils de Qořaḥ* » (*Psaumes* 42, 44-49, 84-85, 87-88). Et les *Chroniques* font descendre de lui le chantre [[Heman-le-chanteur|Hémān]] et [[Shemuʾel|ShəmūʾÉl]] (*1 Chroniques* 6:18-23 (6:33-38)).
 
 ==Celui que la terre a avalé laisse des fils qui chantent.== Le texte ne commente pas.
 
@@ -56,7 +56,7 @@ En hébreu, on peut y entendre « le chauve », ou bien « la glace ». En g
 
 Sa tribu : [[Léwī]]. Ceux qu'il conteste : [[Mosheh|Moshèh]] et [[ʾAhăřon]]. Ceux qui se lèvent avec lui : la tribu de [[Reʾuven|Řəʾūvén]].
 
-Ce qui en reste : [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] et les encensoirs ; [[Shemuʾel|Shəmūʾél]], qui descend de lui selon les *Chroniques*.
+Ce qui en reste : [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] et les encensoirs ; [[Shemuʾel|ShəmūʾÉl]], qui descend de lui selon les *Chroniques*.
 
 **qāhāl**, pour l'assemblée qu'il prend à témoin. **Shəʾōl**, pour l'endroit où il descend.
 

@@ -16,7 +16,7 @@
 
 ## Un petit royaume qui n'est pas parti
 
-Gəshūř est un royaume d'[[ʾAram|ʾĂřām]], à l'orient du lac que traverse le [[Yarden|Yařdén]], au bord du [[Bashan|Bāshān]]. [[Yisraʾel|Yisřāʾél]] prend le pays autour, mais ne le chasse pas : « *Gəshūř et* [[Maʿakhah-royaume-arameen|Maʿăkhāth]] *habitent au milieu de* [[Yisraʾel|Yisřāʾél]] *jusqu'à ce jour* » (*Josué* 13:13).
+Gəshūř est un royaume d'[[ʾAram|ʾĂřām]], à l'orient du lac que traverse le [[Yarden|Yařdén]], au bord du [[Bashan|Bāshān]]. [[Yisraʾel|YisřāʾÉl]] prend le pays autour, mais ne le chasse pas : « *Gəshūř et* [[Maʿakhah-royaume-arameen|Maʿăkhāth]] *habitent au milieu de* [[Yisraʾel|YisřāʾÉl]] *jusqu'à ce jour* » (*Josué* 13:13).
 
 [[Dawid|Dāwid]] épouse [[Maʿakhah-fille-de-Talmay|Maʿăkhāh]], la fille de [[Talmay-roi-de-Geshur|Talmay]], le **mèlèkh** de Gəshūř (*2 Samuel* 3:3).
 

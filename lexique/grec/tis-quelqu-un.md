@@ -10,7 +10,7 @@
 
 ### Quelqu'un, sans dire qui
 
-« *Il y eut, aux jours de* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], *roi de* [[Yehudah|Yəhūdāh]], *un certain* **kohén** *du nom de* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] » (*Luc* 1:5). Ce « un certain », c'est (*tis* / τις). Le mot annonce une personne qu'on ne connaît pas encore. Ici, le nom vient aussitôt après.
+« *Il y eut, aux jours de* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], *roi de* [[Yehudah|Yəhūdāh]], *un certain* **kohén** *du nom de* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] » (*Luc* 1:5). Ce « un certain », c'est (*tis* / τις). Le mot annonce une personne qu'on ne connaît pas encore. Ici, le nom vient aussitôt après.
 
 Seul, il veut dire « quelqu'un ». Au neutre, la forme des choses, *ti* veut dire « quelque chose ». Au pluriel, *tines*, ce sont « certains », « quelques-uns ».
 
@@ -28,7 +28,7 @@ Le mot est commode quand on ne sait pas, ou quand on préfère ne pas dire. [[Sh
 
 Il sert aussi à ouvrir une règle à tout le monde. Les premiers disciples partageaient leurs biens « *selon que* tis *en avait besoin* » (*Actes* 2:45) : n'importe qui, du moment qu'il manque de quelque chose. Et si ton frère « *a* ti *contre toi* » (*Matthieu* 5:23), la phrase ne dit ni quoi, ni si c'est grave.
 
-Une question peut le rendre piquant. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] demande : « *De* [[Natsrat|Nātsəřath]], *peut-il venir* ti *de* **tōv** *?* » (*Jean* 1:46).
+Une question peut le rendre piquant. [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] demande : « *De* [[Natsrat|Nātsəřath]], *peut-il venir* ti *de* **tōv** *?* » (*Jean* 1:46).
 
 ## D'où nous le savons
 

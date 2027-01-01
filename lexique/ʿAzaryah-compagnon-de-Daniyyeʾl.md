@@ -1,4 +1,4 @@
-# ʿĂzařyāh, compagnon de Dāniyyéʾl
+# ʿĂzařYāh, compagnon de DāniyyÉʾl
 
 ## Prononciation
 
@@ -10,19 +10,19 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « Yāh a aidé ». *Yāh* est une forme courte de **YHWH**. À [[Bavel|Bāvèl]], on l'appellera ʿĂvéd Nəgō. On entend dans le premier mot « serviteur ».
+(*ʿĂzařYāh* / עֲזַרְיָה). Le nom veut dire « Yāh a aidé ». *Yāh* est une forme courte de **YHWH**. À [[Bavel|Bāvèl]], on l'appellera ʿĂvéd Nəgō. On entend dans le premier mot « serviteur ».
 
 ## Un nom changé
 
-ʿĂzařyāh est un garçon de [[Yehudah|Yəhūdāh]]. Le roi [[Nevukhadnettsar|Nəvūkhadnètstsař]] a pris [[Yerushalayim|Yəřūshālayim]] et fait emmener des jeunes gens de bonne famille. On les formera trois ans, puis ils serviront au palais.
+ʿĂzařYāh est un garçon de [[Yehudah|Yəhūdāh]]. Le roi [[Nevukhadnettsar|Nəvūkhadnètstsař]] a pris [[Yerushalayim|Yəřūshālayim]] et fait emmener des jeunes gens de bonne famille. On les formera trois ans, puis ils serviront au palais.
 
-Ils sont quatre amis : [[Daniyyeʾl|Dāniyyéʾl]], [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]], [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] et ʿĂzařyāh (*Daniel* 1:6). Le chef des serviteurs commence par remplacer leurs noms. Celui d'ʿĂzařyāh parlait de **YHWH**. Le nouveau n'en parle plus (*Daniel* 1:7).
+Ils sont quatre amis : [[Daniyyeʾl|DāniyyÉʾl]], [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh]], [[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]] et ʿĂzařYāh (*Daniel* 1:6). Le chef des serviteurs commence par remplacer leurs noms. Celui d'ʿĂzařYāh parlait de **YHWH**. Le nouveau n'en parle plus (*Daniel* 1:7).
 
 ## Une nuit pour sauver leur tête
 
 Le roi fait un rêve qui l'effraie. Il exige que ses savants le devinent. Ils en sont incapables, et il ordonne de tuer tous les savants de [[Bavel|Bāvèl]]. Les quatre amis sont du nombre.
 
-[[Daniyyeʾl|Dāniyyéʾl]] rentre à la maison et prévient ses trois compagnons. Il leur demande de supplier le Dieu du ciel avec lui (*Daniel* 2:17-18). La réponse vient dans la nuit. [[Daniyyeʾl|Dāniyyéʾl]] obtient ensuite que ses amis soient chargés des affaires de la province de [[Bavel|Bāvèl]] (*Daniel* 2:49).
+[[Daniyyeʾl|DāniyyÉʾl]] rentre à la maison et prévient ses trois compagnons. Il leur demande de supplier le Dieu du ciel avec lui (*Daniel* 2:17-18). La réponse vient dans la nuit. [[Daniyyeʾl|DāniyyÉʾl]] obtient ensuite que ses amis soient chargés des affaires de la province de [[Bavel|Bāvèl]] (*Daniel* 2:49).
 
 ## La statue d'or
 
@@ -42,16 +42,16 @@ L'homme dont le nom disait « **YHWH** a aidé » retourne à son travail, ave
 
 Dix autres personnes le portent.
 
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, fils d'ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, fils d'ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, fils de Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, fils de Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, fils de Yəhōshāfāt cité en premier]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, fils de Yəhōshāfāt cité en quatrième]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, fils de Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, qui bâtit près de sa maison]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, qui explique la tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, qui revient avec Zəřubbāvèl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, fils d'ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, fils d'ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, fils de Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, fils de Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, fils de Yəhōshāfāt cité en premier]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, fils de Yəhōshāfāt cité en quatrième]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, fils de ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, qui bâtit près de sa maison]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, qui explique la tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, qui revient avec Zəřubbāvèl]]
 
 ## D'où nous le savons
 

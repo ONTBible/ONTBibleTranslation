@@ -16,7 +16,7 @@
 
 Tiřhāqāh est **mèlèkh** de [[Koush|Kūsh]], le pays au midi de [[Mitsrayim|Mitsřayim]]. Il n'apparaît que dans une rumeur. [[Sanḥeriv|Sanḥéřīv]] fait la guerre en [[Yehudah|Yəhūdāh]] quand on lui dit : « *Voici qu'il est sorti pour te combattre* » (*2 Rois* 19:9).
 
-Aussitôt, [[Sanḥeriv|Sanḥéřīv]] renvoie des messagers à [[Ḥizqiyyahu|Ḥizqiyyāhū]] pour le presser de se rendre. La Bible ne raconte aucune bataille entre Tiřhāqāh et [[ʾAssur|ʾAshshūř]]. *Ésaïe* 37:9 rapporte la même nouvelle.
+Aussitôt, [[Sanḥeriv|Sanḥéřīv]] renvoie des messagers à [[Ḥizqiyyahu|ḤizqiYYāhū]] pour le presser de se rendre. La Bible ne raconte aucune bataille entre Tiřhāqāh et [[ʾAssur|ʾAshshūř]]. *Ésaïe* 37:9 rapporte la même nouvelle.
 
 ## D'où nous le savons
 

@@ -14,7 +14,7 @@ On ferme pour être seul avec le Père (*Matthieu* 6:6). On ferme par peur : les
 
 ### Au-delà de la porte
 
-Le verbe sort vite de la maison. Au temps d'[[ʾEliyyahu|ʾÉliyyāhū]], « *le* **shāmayim** ekleisthē *trois ans et six mois* » (*Luc* 4:25), et la famine vient. Celui qui voit son frère dans le besoin et « kleisē *ses entrailles* » (*1 Jean* 3:17) lui refuse sa compassion.
+Le verbe sort vite de la maison. Au temps d'[[ʾEliyyahu|ʾÉliYYāhū]], « *le* **shāmayim** ekleisthē *trois ans et six mois* » (*Luc* 4:25), et la famine vient. Celui qui voit son frère dans le besoin et « kleisē *ses entrailles* » (*1 Jean* 3:17) lui refuse sa compassion.
 
 ### Celui qui ferme
 

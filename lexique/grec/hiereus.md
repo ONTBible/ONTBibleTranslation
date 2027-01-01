@@ -18,7 +18,7 @@ Quelqu'un présente l'offrande des autres à celui qu'ils honorent : c'est l'(*h
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot a un seul grand usage. Sur 682 emplois comparés, 668 rendent (**kohén** / כֹּהֵן | *hiereus* / ἱερεύς). C'est lui qu'on lit derrière presque tous les *hiereis* du Nouveau Testament.
 
-On le voit au travail. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à un lépreux guéri : « *Va te montrer à l'*hierei, *et offre pour ta purification ce que* [[Mosheh|Moshèh]] *a prescrit* » (*Marc* 1:44). Le **kohén** regarde l'homme, et l'offrande passe par lui. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] en est un, et il appartient à une classe qui a son tour de service (*Luc* 1:5).
+On le voit au travail. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à un lépreux guéri : « *Va te montrer à l'*hierei, *et offre pour ta purification ce que* [[Mosheh|Moshèh]] *a prescrit* » (*Marc* 1:44). Le **kohén** regarde l'homme, et l'offrande passe par lui. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] en est un, et il appartient à une classe qui a son tour de service (*Luc* 1:5).
 
 ### Un autre ordre
 

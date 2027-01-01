@@ -1,4 +1,4 @@
-# Kūshī, fils de Gədalyāh
+# Kūshī, fils de GədalYāh
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 (*Kūshī* / כּוּשִׁי). Le nom veut dire « celui de [[Koush|Kūsh]] ». [[Koush|Kūsh]] est le pays au midi de [[Mitsrayim|Mitsřayim]], le long du Nil.
 
-## Le père de Tsəfanyāh
+## Le père de TsəfanYāh
 
-Kūshī est le père de [[Tsefanyah|Tsəfanyāh]], qui porte la parole de **YHWH** au temps du **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*Sophonie* 1:1).
+Kūshī est le père de [[Tsefanyah|TsəfanYāh]], qui porte la parole de **YHWH** au temps du **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] (*Sophonie* 1:1).
 
 Son nom peut faire croire à une origine étrangère. Pourtant son père et son grand-père portent des noms bien hébreux, qui finissent par *Yāh*. Venait-il de [[Koush|Kūsh]] par sa mère, ou n'est-ce qu'un nom qu'on aimait donner ? Le verset n'en dit rien. Plus loin, le même livre parle des gens de [[Koush|Kūsh]] (*Sophonie* 2:12).
 
 ## Voir aussi
 
-Sa maison : [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]] son père.
+Sa maison : [[Gedalyah-fils-d-ʾAmaryah|GədalYāh]] son père.
 
-Son fils : [[Tsefanyah|Tsəfanyāh]].
+Son fils : [[Tsefanyah|TsəfanYāh]].
 
 ## Le même nom
 

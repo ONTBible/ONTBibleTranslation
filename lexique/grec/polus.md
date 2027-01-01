@@ -27,7 +27,7 @@ Pour comparer, le grec dit *pleiōn*, « plus ». Au Temple, [[Yeshuaʿ-de-Nat
 
 En français, « beaucoup » veut souvent dire « pas tous ». Le grec *polloi*, « des nombreux », ne le dit pas forcément. [[Shaʾul-de-Tarsos|Shāʾūl]] oppose *hoi polloi*, « les nombreux », à un seul : par l'obéissance d'un seul, « *les* polloi *seront établis* **tsaddīqīm** » (*Romains* 5:19). Une phrase plus haut, il avait écrit « *tous les hommes* » (*Romains* 5:18).
 
-On peut entendre derrière cela une phrase de [[Yeshaʿyahu|Yəshaʿyāhū]] sur le serviteur, qui rendra **tsaddīq** « *lā-řabbīm* », les nombreux (*Ésaïe* 53:11). *Řabbīm* est le pluriel de *řav*. La même expression sans article paraît chez [[Markos|Mařqūs]] : le fils de l'homme est venu « *donner sa* **nèfèsh** *en rançon pour* pollōn » (*Marc* 10:45). Jusqu'où va ce nombre, la phrase ne le précise pas.
+On peut entendre derrière cela une phrase de [[Yeshaʿyahu|YəshaʿYāhū]] sur le serviteur, qui rendra **tsaddīq** « *lā-řabbīm* », les nombreux (*Ésaïe* 53:11). *Řabbīm* est le pluriel de *řav*. La même expression sans article paraît chez [[Markos|Mařqūs]] : le fils de l'homme est venu « *donner sa* **nèfèsh** *en rançon pour* pollōn » (*Marc* 10:45). Jusqu'où va ce nombre, la phrase ne le précise pas.
 
 ## D'où nous le savons
 

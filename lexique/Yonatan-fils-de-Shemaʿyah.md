@@ -1,4 +1,4 @@
-# Yōnāthān, fils de Shəmaʿyāh
+# Yōnāthān, fils de ShəmaʿYāh
 
 ## Prononciation
 
@@ -13,15 +13,15 @@
 
 ## Le père du joueur de trompette
 
-Le jour où l'on fête le mur de [[Yerushalayim|Yəřūshālayim]], [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], fils de Yōnāthān, souffle dans une trompette. Pour le présenter, le texte remonte six ancêtres, jusqu'à [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le grand chanteur du temps de [[Dawid|Dāwid]] (*Néhémie* 12:35). Yōnāthān est le premier.
+Le jour où l'on fête le mur de [[Yerushalayim|Yəřūshālayim]], [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], fils de Yōnāthān, souffle dans une trompette. Pour le présenter, le texte remonte six ancêtres, jusqu'à [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le grand chanteur du temps de [[Dawid|Dāwid]] (*Néhémie* 12:35). Yōnāthān est le premier.
 
 Le verset suivant nomme huit musiciens, « *ses frères* » (*Néhémie* 12:36). Si on prend le mot au sens strict, ce sont aussi des fils de Yōnāthān. Mais « frères » peut vouloir dire ici compagnons de service.
 
 ## Voir aussi
 
-Sa maison : [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]] son père.
+Sa maison : [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]] son père.
 
-Ses enfants : [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] et [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Ses enfants : [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] et [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## Le même nom
 
@@ -30,7 +30,7 @@ Six autres personnes le portent.
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān de la famille de Mallūkh]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, fils de Qāřéaḥ]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, fils de Yādāʿ]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, fils de ʿĂsāhʾél]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, fils de ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, le Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, père de ʿÈvèd]]
 

@@ -14,11 +14,11 @@
 
 ## Dans la lignée des kohănīm
 
-Məřāyōth est fils de [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] et père d'[[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]] (*1 Chroniques* 5:32-33 (6:6-7)). Il descend d'[[ʾAharon|ʾAhăřon]], le premier **kohén**. Parmi ses arrière-petits-fils, il y a [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], le **kohén** de [[Dawid|Dāwid]].
+Məřāyōth est fils de [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]] et père d'[[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]] (*1 Chroniques* 5:32-33 (6:6-7)). Il descend d'[[ʾAharon|ʾAhăřon]], le premier **kohén**. Parmi ses arrière-petits-fils, il y a [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], le **kohén** de [[Dawid|Dāwid]].
 
 ## Six noms sautés
 
-Le livre d'*Esdras* donne aussi cette lignée, en remontant depuis [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. On y lit : « *fils de [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]], fils de Məřāyōth* » (*Esdras* 7:3). Dans les *Chroniques*, six hommes se placent entre ces deux-là.
+Le livre d'*Esdras* donne aussi cette lignée, en remontant depuis [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. On y lit : « *fils de [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]], fils de Məřāyōth* » (*Esdras* 7:3). Dans les *Chroniques*, six hommes se placent entre ces deux-là.
 
 En hébreu, « fils » peut vouloir dire « descendant ». La liste d'*Esdras* est plus courte, elle n'est pas forcément fausse. Un copiste a pu aussi sauter une ligne, car plusieurs noms se répètent.
 
@@ -30,9 +30,9 @@ Après le retour de [[Bavel|Bāvèl]], une famille de **kohănīm** porte encore
 
 ## Voir aussi
 
-Sa maison : [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] son père.
+Sa maison : [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]] son père.
 
-Son fils : [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]].
+Son fils : [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]].
 
 ## D'où nous le savons
 

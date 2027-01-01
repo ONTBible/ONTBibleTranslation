@@ -15,7 +15,7 @@
 
 Imagine une plaine, et une montagne ronde posée au bord, ==sans rien autour==. Elle monte à près de six cents mètres. On la voit de très loin. Trois tribus se touchent près d'elle : [[Yissakhar|Yissākhāř]], [[Zevulun|Zəvūlun]] et [[Naftali|Naftālī]].
 
-Elle est si facile à reconnaître qu'elle sert d'image. Pour dire qu'un ennemi viendra sûrement, [[Yirmeyahu|Yiřməyāhū]] dit : « *comme* Tāvōř *parmi les montagnes* » (*Jérémie* 46:18). Un psaume la fait crier de joie avec le [[Ḥermon|Ḥèřmōn]] (*Psaumes* 89:13 (89:12)).
+Elle est si facile à reconnaître qu'elle sert d'image. Pour dire qu'un ennemi viendra sûrement, [[Yirmeyahu|YiřməYāhū]] dit : « *comme* Tāvōř *parmi les montagnes* » (*Jérémie* 46:18). Un psaume la fait crier de joie avec le [[Ḥermon|Ḥèřmōn]] (*Psaumes* 89:13 (89:12)).
 
 ## Dix mille hommes descendent
 
@@ -31,7 +31,7 @@ Deux rois de [[Midyan|Midyān]] ont tué des hommes à Tāvōř. [[Gidʿon|Gidʿ
 
 Une ville du même nom est donnée aux [[Lewi|Léwī]] de la famille de [[Merari|Məřāřī]], chez [[Zevulun|Zəvūlun]] (*1 Chroniques* 6:62 (6:77)). Elle était sans doute près de la montagne.
 
-Et [[Shemuʾel|Shəmūʾél]] annonce à [[Shaʾul-fils-de-Qish|Shāʾūl]] qu'il rencontrera trois hommes au « *chêne de Tāvōř* » (*1 Samuel* 10:3). Ils montent à [[Bet-ʾEl|Béth-ʾÉl]] : ce chêne est donc bien plus au midi.
+Et [[Shemuʾel|ShəmūʾÉl]] annonce à [[Shaʾul-fils-de-Qish|Shāʾūl]] qu'il rencontrera trois hommes au « *chêne de Tāvōř* » (*1 Samuel* 10:3). Ils montent à [[Bet-ʾEl|Béth-ʾÉl]] : ce chêne est donc bien plus au midi.
 
 ## Voir aussi
 
@@ -42,7 +42,7 @@ Ceux qui y montent : [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]]. Celui qui les 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée תָּבוֹר, qui sépare la montagne, la ville et le chêne.
 - [« Tabor, Mount », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/T/tabor-mount.html), 1939 : la forme de la montagne et sa hauteur, 1 843 pieds (562 mètres).
-- [« Mount Tabor », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Mount_Tabor) : sa place, au bout de la plaine de [[Yizreʿeʾl|Yizřəʿèʾl]], et sa hauteur, donnée à 575 mètres.
+- [« Mount Tabor », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Mount_Tabor) : sa place, au bout de la plaine de [[Yizreʿeʾl|YizřəʿÈʾl]], et sa hauteur, donnée à 575 mètres.
 
 ## Source
 

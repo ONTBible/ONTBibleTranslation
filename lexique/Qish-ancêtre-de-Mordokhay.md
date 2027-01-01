@@ -13,9 +13,9 @@
 
 ## Qui a été emmené ?
 
-Qīsh est le plus ancien des trois pères nommés pour [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5). Le verset suivant ajoute : « *qui fut exilé de [[Yerushalayim|Yəřūshālayim]]* », au temps du **mèlèkh** [[Yehoyakhin|Yəkhonyāh]] (*Esther* 2:6). La phrase peut parler de Qīsh. Elle peut aussi parler de [[Mordekhai|Mořdŏkhay]], qui serait alors très vieux.
+Qīsh est le plus ancien des trois pères nommés pour [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5). Le verset suivant ajoute : « *qui fut exilé de [[Yerushalayim|Yəřūshālayim]]* », au temps du **mèlèkh** [[Yehoyakhin|YəkhonYāh]] (*Esther* 2:6). La phrase peut parler de Qīsh. Elle peut aussi parler de [[Mordekhai|Mořdŏkhay]], qui serait alors très vieux.
 
-Le premier **mèlèkh** de [[Yisraʾel|Yisřāʾél]], [[Shaʾul-fils-de-Qish|Shāʾūl]], était lui aussi de [[Binyamin|Binyāmin]], et son père s'appelait [[Qish|Qīsh]]. Notre Qīsh est peut-être cet homme-là, cité comme ancêtre lointain. Le texte ne le dit pas.
+Le premier **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], [[Shaʾul-fils-de-Qish|Shāʾūl]], était lui aussi de [[Binyamin|Binyāmin]], et son père s'appelait [[Qish|Qīsh]]. Notre Qīsh est peut-être cet homme-là, cité comme ancêtre lointain. Le texte ne le dit pas.
 
 ## Voir aussi
 

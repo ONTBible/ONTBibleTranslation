@@ -8,7 +8,7 @@
 
 Un fils demande à manger à son père. « *Quel homme parmi vous, si son fils lui demande du pain, lui* epidōsei *une pierre ?* » (*Matthieu* 7:9). (*epididōmi* / ἐπιδίδωμι) dit le don de près : ==mettre une chose dans la main== de quelqu'un, la lui remettre.
 
-Presque tous les emplois ont ce geste. On remet à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le rouleau de [[Yeshaʿyahu|Yəshaʿyāhū]] (*Luc* 4:17). Il rompt le pain et le tend à deux disciples, qui le reconnaissent alors (*Luc* 24:30). On lui donne un morceau de poisson grillé (*Luc* 24:42). Des envoyés remettent une lettre (*Actes* 15:30).
+Presque tous les emplois ont ce geste. On remet à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le rouleau de [[Yeshaʿyahu|YəshaʿYāhū]] (*Luc* 4:17). Il rompt le pain et le tend à deux disciples, qui le reconnaissent alors (*Luc* 24:30). On lui donne un morceau de poisson grillé (*Luc* 24:42). Des envoyés remettent une lettre (*Actes* 15:30).
 
 Une fois, personne ne reçoit. Le verbe veut dire « céder », « s'abandonner ». Un navire est pris par la tempête et ne peut plus tenir tête au vent : « epidontes, *nous nous laissions emporter* » (*Actes* 27:15).
 

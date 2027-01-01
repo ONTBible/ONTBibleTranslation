@@ -12,7 +12,7 @@
 
 ## La maison désignée
 
-Après la défaite de [[ʿAi|ʿAy]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] se lève tôt et fait avancer [[Yisraʾel|Yisřāʾél]], tribu par tribu. [[Yehudah|Yəhūdāh]] est pris. Puis, dans [[Yehudah|Yəhūdāh]], le clan de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Puis, dans ce clan, la maison de Zavdī (*Josué* 7:17).
+Après la défaite de [[ʿAi|ʿAy]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] se lève tôt et fait avancer [[Yisraʾel|YisřāʾÉl]], tribu par tribu. [[Yehudah|Yəhūdāh]] est pris. Puis, dans [[Yehudah|Yəhūdāh]], le clan de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Puis, dans ce clan, la maison de Zavdī (*Josué* 7:17).
 
 Il reste à faire avancer les hommes de cette maison, un par un. Le sort tombe sur [[ʿAkhan|ʿĀkhān]], « *fils de [[Karmi-fils-de-Zavdi|Kařmī]], fils de Zavdī, fils de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], de la tribu de [[Yehudah|Yəhūdāh]]* » (*Josué* 7:18). C'est lui qui a volé ce qui revenait à **YHWH**. Zavdī est son grand-père ; il n'est pas accusé lui-même.
 

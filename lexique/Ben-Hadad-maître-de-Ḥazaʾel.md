@@ -1,4 +1,4 @@
-# Bèn-Hădad, maître de Ḥăzāʾél
+# Bèn-Hădad, maître de ḤăzāʾÉl
 
 ## Prononciation
 
@@ -20,16 +20,16 @@ Une nuit, ses soldats croient entendre des chars et des chevaux. Ils pensent qu'
 
 ## « Vivrai-je ? »
 
-Plus tard, Bèn-Hădad est malade à [[Dammeseq|Dammèsèq]]. Il apprend qu'[[ʾElishaʿ|ʾĔlīshāʿ]] est dans la ville. Il lui envoie [[Ḥazaʾel|Ḥăzāʾél]], avec quarante chameaux chargés de cadeaux et cette question : « *Vivrai-je, après cette maladie ?* » (*2 Rois* 8:9).
+Plus tard, Bèn-Hădad est malade à [[Dammeseq|Dammèsèq]]. Il apprend qu'[[ʾElishaʿ|ʾĔlīshāʿ]] est dans la ville. Il lui envoie [[Ḥazaʾel|ḤăzāʾÉl]], avec quarante chameaux chargés de cadeaux et cette question : « *Vivrai-je, après cette maladie ?* » (*2 Rois* 8:9).
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] répond deux choses. Le **mèlèkh** peut guérir de sa maladie, et pourtant **YHWH** a montré qu'il va mourir. [[Ḥazaʾel|Ḥăzāʾél]] ne rapporte que la première partie. ==Le lendemain, une couverture trempée dans l'eau est étendue sur le visage du malade==, et il meurt. [[Ḥazaʾel|Ḥăzāʾél]] règne à sa place (*2 Rois* 8:15).
+[[ʾElishaʿ|ʾĔlīshāʿ]] répond deux choses. Le **mèlèkh** peut guérir de sa maladie, et pourtant **YHWH** a montré qu'il va mourir. [[Ḥazaʾel|ḤăzāʾÉl]] ne rapporte que la première partie. ==Le lendemain, une couverture trempée dans l'eau est étendue sur le visage du malade==, et il meurt. [[Ḥazaʾel|ḤăzāʾÉl]] règne à sa place (*2 Rois* 8:15).
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
 - [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad, fils de Tavřimmon]]
-- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, fils de Ḥăzāʾél]]
+- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, fils de ḤăzāʾÉl]]
 
 ## D'où nous le savons
 

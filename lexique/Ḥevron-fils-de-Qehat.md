@@ -17,17 +17,17 @@
 
 Ḥèvřōn est le troisième fils de [[Qehat|Qəhāth]] (*Exode* 6:18). Le livre de l'*Exode* cite ensuite les enfants de ses trois frères. Pour lui, rien.
 
-Il a pourtant des descendants. Au désert, « *la famille du Ḥèvřōnī* » est l'une des quatre qui portent les objets les plus précieux de la tente de **YHWH** (*Nombres* 3:27-31). Et dans une liste du temps de [[Dawid|Dāwid]], quatre noms lui sont enfin donnés comme fils, le premier étant [[Yeriyyahu|Yəřiyyāhū]] (*1 Chroniques* 23:19). Vu le nombre d'années, ce sont plutôt des descendants lointains.
+Il a pourtant des descendants. Au désert, « *la famille du Ḥèvřōnī* » est l'une des quatre qui portent les objets les plus précieux de la tente de **YHWH** (*Nombres* 3:27-31). Et dans une liste du temps de [[Dawid|Dāwid]], quatre noms lui sont enfin donnés comme fils, le premier étant [[Yeriyyahu|YəřiYYāhū]] (*1 Chroniques* 23:19). Vu le nombre d'années, ce sont plutôt des descendants lointains.
 
 ## Porter le coffre à Yəřūshālayim
 
 [[Dawid|Dāwid]] veut faire monter chez lui le coffre de **YHWH**. Une première fois, on l'avait mal transporté, et cela avait fini par un mort. Cette fois, il appelle ceux dont c'est le travail.
 
-La famille de Ḥèvřōn envoie [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél]], son **sař**, son chef, avec quatre-vingts hommes (*1 Chroniques* 15:9). Ils font partie de ceux qui se préparent à porter le coffre sur leurs épaules, avec des barres.
+La famille de Ḥèvřōn envoie [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl]], son **sař**, son chef, avec quatre-vingts hommes (*1 Chroniques* 15:9). Ils font partie de ceux qui se préparent à porter le coffre sur leurs épaules, avec des barres.
 
 ## Des deux côtés du Yařdén
 
-Sous [[Dawid|Dāwid]], cette famille reçoit un grand pouvoir. [[Ḥashavyahu-de-la-famille-de-Ḥevron|Ḥăshavyāhū]] et 1 700 hommes surveillent le pays à l'occident du fleuve, pour le travail de **YHWH** et pour le service du **mèlèkh** (*1 Chroniques* 26:30).
+Sous [[Dawid|Dāwid]], cette famille reçoit un grand pouvoir. [[Ḥashavyahu-de-la-famille-de-Ḥevron|ḤăshavYāhū]] et 1 700 hommes surveillent le pays à l'occident du fleuve, pour le travail de **YHWH** et pour le service du **mèlèkh** (*1 Chroniques* 26:30).
 
 La dernière année de son règne, la quarantième, [[Dawid|Dāwid]] fait chercher d'autres gens de Ḥèvřōn. On en trouve à [[Yaʿzer|Yaʿzéř]], au pays de [[Gilʿad|Gilʿād]]. Il en place 2 700 à l'orient du fleuve, pour les affaires d'**ʾĔlohīm** et celles du **mèlèkh** (*1 Chroniques* 26:31-32).
 
@@ -35,9 +35,9 @@ La dernière année de son règne, la quarantième, [[Dawid|Dāwid]] fait cherch
 
 Sa maison : [[Qehat|Qəhāth]] son père.
 
-Ses frères : [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Yitshar|Yitshāř]] et [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]].
+Ses frères : [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Yitshar|Yitshāř]] et [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]].
 
-Ses enfants : [[Yeriyyahu|Yəřiyyāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]], [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]] et [[Yeqamʿam|Yəqamʿām]].
+Ses enfants : [[Yeriyyahu|YəřiYYāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh]], [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl]] et [[Yeqamʿam|Yəqamʿām]].
 
 ## Le même nom
 

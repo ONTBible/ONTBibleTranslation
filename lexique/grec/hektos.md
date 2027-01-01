@@ -21,7 +21,7 @@ Le jour de la mise à mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *quand vin
 
 ### Un mois, un sceau
 
-« *Au mois* hektō », [[Gavriʾel|Gavřīʾél]] est envoyé à [[Natsrat|Nātsəřath]] (*Luc* 1:26). C'est le sixième mois de la grossesse d'[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] (*Luc* 1:36).
+« *Au mois* hektō », [[Gavriʾel|GavřīʾÉl]] est envoyé à [[Natsrat|Nātsəřath]] (*Luc* 1:26). C'est le sixième mois de la grossesse d'[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] (*Luc* 1:36).
 
 Dans l'*Apocalypse*, l'*hektos* sceau s'ouvre et la terre tremble ; le soleil devient noir « *comme un sac de crin* » (*Apocalypse* 6:12).
 

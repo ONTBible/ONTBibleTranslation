@@ -10,7 +10,7 @@
 
 La palme, la branche du palmier : le (*baion* / βάϊον). Le mot vient de [[Mitsrayim|Mitsřayim]], où il est courant dans les papyrus. Il a servi aussi à nommer une baguette pour mesurer.
 
-Une foule est montée à [[Yerushalayim|Yəřūshālayim]] pour la fête. Elle apprend que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] arrive. « *Ils prirent les* baia *des palmiers et sortirent à sa rencontre* » (*Jean* 12:13). Ils crient « Hōsanna » et l'appellent roi d'[[Yisraʾel|Yisřāʾél]]. Le Nouveau Testament n'emploie le mot que là.
+Une foule est montée à [[Yerushalayim|Yəřūshālayim]] pour la fête. Elle apprend que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] arrive. « *Ils prirent les* baia *des palmiers et sortirent à sa rencontre* » (*Jean* 12:13). Ils crient « Hōsanna » et l'appellent roi d'[[Yisraʾel|YisřāʾÉl]]. Le Nouveau Testament n'emploie le mot que là.
 
 ## D'où nous le savons
 

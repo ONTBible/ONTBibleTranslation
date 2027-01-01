@@ -26,7 +26,7 @@ Trois autres personnes le portent.
 
 - [[ʿAqquv-ancêtre-de-serviteurs-du-temple|ʿAqqūv, ancêtre de serviteurs du temple]]
 - [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv, chef d'une famille de portiers]]
-- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, fils de ʾÈlyōʿénay]]
+- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, fils de ʾÈlYōʿénay]]
 
 ## D'où nous le savons
 

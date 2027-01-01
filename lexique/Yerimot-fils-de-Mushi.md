@@ -30,8 +30,8 @@ Six autres personnes le portent.
 - [[Yerimot-fils-de-Belaʿ|Yəřīmōth, fils de Bèlaʿ]]
 - [[Yerimot-fils-de-Dawid|Yəřīmōth, fils de Dāwid]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth, fils de Hémān]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, fils de ʿAzřīʾél]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, surveillant sous Ḥizqiyyāhū]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, fils de ʿAzřīʾÉl]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 ### Être assis
 
-(*kathēmai* / κάθημαι), c'est se trouver assis. Le verbe décrit une position qui dure, et le lieu où l'on est assis dit souvent ce que l'on fait. [[Mattityahu|Mattithyāhū]] est « kathēmenon *au bureau des taxes* » quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'appelle (*Matthieu* 9:9). [[Bar-Timai|Bař-Tīmay]], aveugle, « ekathēto *au bord de la route* » et mendie (*Marc* 10:46). Des changeurs sont assis dans le Temple (*Jean* 2:14). Devant le tombeau, deux femmes restent assises en face (*Matthieu* 27:61).
+(*kathēmai* / κάθημαι), c'est se trouver assis. Le verbe décrit une position qui dure, et le lieu où l'on est assis dit souvent ce que l'on fait. [[Mattityahu|MattithYāhū]] est « kathēmenon *au bureau des taxes* » quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'appelle (*Matthieu* 9:9). [[Bar-Timai|Bař-Tīmay]], aveugle, « ekathēto *au bord de la route* » et mendie (*Marc* 10:46). Des changeurs sont assis dans le Temple (*Jean* 2:14). Devant le tombeau, deux femmes restent assises en face (*Matthieu* 27:61).
 
 ### Celui qui siège
 
@@ -22,7 +22,7 @@ L'Apocalypse compte à elle seule 33 des 91 emplois. Un trône y revient sans ce
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie 103 fois sur 110 pour (*yāshav* / יָשַׁב | *kathēmai* / κάθημαι). Or *yāshav* veut dire à la fois « être assis » et « habiter ». ==S'asseoir quelque part, pour l'hébreu, c'est aussi y demeurer.==
 
-Le grec connaissait déjà cet emploi du verbe, « résider », et le Nouveau Testament l'a aussi. Un jour viendra « *sur tous ceux qui sont* kathēmenous *sur la face de toute la* **ʾèřèts** » (*Luc* 21:35) : ce sont ses habitants. De même, « *le peuple* kathēmenos *dans l'obscurité a vu une grande lumière* » (*Matthieu* 4:16). Dans l'hébreu de [[Yeshaʿyahu|Yəshaʿyāhū]], ce peuple marche dans l'obscurité ; c'est la ligne suivante qui a *yāshav* (*Ésaïe* 9:1 (9:2)).
+Le grec connaissait déjà cet emploi du verbe, « résider », et le Nouveau Testament l'a aussi. Un jour viendra « *sur tous ceux qui sont* kathēmenous *sur la face de toute la* **ʾèřèts** » (*Luc* 21:35) : ce sont ses habitants. De même, « *le peuple* kathēmenos *dans l'obscurité a vu une grande lumière* » (*Matthieu* 4:16). Dans l'hébreu de [[Yeshaʿyahu|YəshaʿYāhū]], ce peuple marche dans l'obscurité ; c'est la ligne suivante qui a *yāshav* (*Ésaïe* 9:1 (9:2)).
 
 ### « Assieds-toi à ma droite »
 

@@ -1,4 +1,4 @@
-# ʿĂsāhʾél, surveillant sous Ḥizqiyyāhū
+# ʿĂsāhʾÉl, surveillant sous ḤizqiYYāhū
 
 ## Prononciation
 
@@ -11,19 +11,19 @@
 
 ## Le **Shém**
 
-(*ʿĂsāhʾél* / עֲשָׂהאֵל) veut dire « Dieu a fait ».
+(*ʿĂsāhʾÉl* / עֲשָׂהאֵל) veut dire « Dieu a fait ».
 
 ## Après le coureur
 
-Le [[ʿAsahʾel|premier ʿĂsāhʾél]] de la Bible courait « *comme une gazelle* » et mourut à la guerre, au temps de [[Dawid|Dāwid]] (*2 Samuel* 2:18). Celui-ci a une tâche plus calme. Il surveille les réserves du Temple : le grain, l'huile et le vin donnés par le peuple. Il est le quatrième des dix hommes placés sous [[Konanyahu|Kōnanyāhū]] (*2 Chroniques* 31:13).
+Le [[ʿAsahʾel|premier ʿĂsāhʾÉl]] de la Bible courait « *comme une gazelle* » et mourut à la guerre, au temps de [[Dawid|Dāwid]] (*2 Samuel* 2:18). Celui-ci a une tâche plus calme. Il surveille les réserves du Temple : le grain, l'huile et le vin donnés par le peuple. Il est le quatrième des dix hommes placés sous [[Konanyahu|KōnanYāhū]] (*2 Chroniques* 31:13).
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[ʿAsahʾel-envoye-par-Yehoshafat|ʿĂsāhʾél, envoyé par Yəhōshāfāt]]
-- [[ʿAsahʾel|ʿĂsāhʾél, fils de Tsəřūyāh]]
-- [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél, père de Yōnāthān]]
+- [[ʿAsahʾel-envoye-par-Yehoshafat|ʿĂsāhʾÉl, envoyé par Yəhōshāfāt]]
+- [[ʿAsahʾel|ʿĂsāhʾÉl, fils de Tsəřūyāh]]
+- [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾÉl, père de Yōnāthān]]
 
 ## D'où nous le savons
 

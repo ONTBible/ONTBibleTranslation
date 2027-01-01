@@ -23,7 +23,7 @@ Le grec connaissait déjà l'image : une *hodos* peut y être une façon de fair
 
 ### Préparer la route de quelqu'un
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] répond avec les mots de [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Je suis la voix de celui qui crie dans le désert : rendez droite* l'hodon *de* **YHWH** » (*Jean* 1:23). L'hébreu a là *dèřèkh*, puis *məsillāh*, la grande route (*Ésaïe* 40:3).
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] répond avec les mots de [[Yeshaʿyahu|YəshaʿYāhū]] : « *Je suis la voix de celui qui crie dans le désert : rendez droite* l'hodon *de* **YHWH** » (*Jean* 1:23). L'hébreu a là *dèřèkh*, puis *məsillāh*, la grande route (*Ésaïe* 40:3).
 
 ### La Voie
 

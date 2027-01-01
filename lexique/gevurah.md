@@ -21,7 +21,7 @@ Le mot vient de **gāvař**, l'emporter. Le **gibbōř** est l'homme qui l'empor
 
 ## Un mot qu'on inscrit dans les annales
 
-Quand un règne se termine, le livre des Rois renvoie à des archives. Pour dix rois, il nomme leur **gəvūřāh**, leurs exploits, et il précise parfois : « *comment il fit la guerre* » (*2 Rois* 14:28). Pour [[Ḥizqiyyahu|Ḥizqiyyāhū]], il raconte autre chose : « *toute sa **gəvūřāh**, et comment il fit le bassin et le canal, et amena les eaux dans la ville* » (*2 Rois* 20:20).
+Quand un règne se termine, le livre des Rois renvoie à des archives. Pour dix rois, il nomme leur **gəvūřāh**, leurs exploits, et il précise parfois : « *comment il fit la guerre* » (*2 Rois* 14:28). Pour [[Ḥizqiyyahu|ḤizqiYYāhū]], il raconte autre chose : « *toute sa **gəvūřāh**, et comment il fit le bassin et le canal, et amena les eaux dans la ville* » (*2 Rois* 20:20).
 
 Un sage a vu la limite de cette force. Une petite ville, peu d'hommes dedans ; un grand roi l'assiège. Un pauvre la sauve par sa **ḥokhmāh**, et personne ne se souvient de lui. « *Mieux vaut la **ḥokhmāh** que la **gəvūřāh*** », conclut-il, et il ajoute que la **ḥokhmāh** du pauvre est méprisée (*Ecclésiaste* 9:14-16).
 
@@ -43,7 +43,7 @@ Et quand ce peuple cherche des chevaux et des alliances, **YHWH** lui répond :
 
 C'est *Ésaïe* 30:15. ==La force est là où personne n'irait la chercher : dans des gens qui ne courent plus.== La réponse vient au verset suivant : non, nous fuirons à cheval.
 
-« *Que le **gibbōř** ne se loue pas de sa **gəvūřāh*** », dit [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 9:22 (9:23)). Qu'il se loue plutôt de connaître celui qui fait le **ḥèsèd**, le **mishpāt** et la **tsədāqāh**.
+« *Que le **gibbōř** ne se loue pas de sa **gəvūřāh*** », dit [[Yirmeyahu|YiřməYāhū]] (*Jérémie* 9:22 (9:23)). Qu'il se loue plutôt de connaître celui qui fait le **ḥèsèd**, le **mishpāt** et la **tsədāqāh**.
 
 ## Au pluriel : ce qu'elle a fait
 

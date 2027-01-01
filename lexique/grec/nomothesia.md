@@ -11,7 +11,7 @@
 
 Poser une loi : (*nomothesia* / νομοθεσία) réunit *nomos*, la loi, et une racine qui veut dire « poser ». Le mot dit l'acte de donner des lois. Il dit aussi l'ensemble des lois données.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] énumère ce qui appartient aux siens, le peuple de [[Yisraʾel|Yisřāʾél]] : « *à eux l'adoption, et la* **kāvōd**, *et les* **bəřīth**, *et la* nomothesia, *et le service, et les promesses* » (*Romains* 9:4). Il aurait pu écrire *nomos*. Le mot choisi peut faire entendre le don de la *Tōřāh*, et pas seulement son texte.
+[[Shaʾul-de-Tarsos|Shāʾūl]] énumère ce qui appartient aux siens, le peuple de [[Yisraʾel|YisřāʾÉl]] : « *à eux l'adoption, et la* **kāvōd**, *et les* **bəřīth**, *et la* nomothesia, *et le service, et les promesses* » (*Romains* 9:4). Il aurait pu écrire *nomos*. Le mot choisi peut faire entendre le don de la *Tōřāh*, et pas seulement son texte.
 
 ## D'où nous le savons
 

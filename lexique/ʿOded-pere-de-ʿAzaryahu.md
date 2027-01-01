@@ -1,4 +1,4 @@
-# ʿŌdéd, père de ʿĂzařyāhū
+# ʿŌdéd, père de ʿĂzařYāhū
 
 ## Prononciation
 
@@ -13,11 +13,11 @@
 
 ## Le père ou le fils ?
 
-C'est [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū]], « *fils de ʿŌdéd* », qui parle au **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] (*2 Chroniques* 15:1). Mais quelques lignes plus loin, le roi reprend courage en entendant « *la parole de ʿŌdéd, le **nāvīʾ*** », celui que **YHWH** envoie parler (*2 Chroniques* 15:8). Le nom du fils manque peut-être dans cette phrase. Ou bien le père avait lui aussi annoncé quelque chose. L'hébreu, tel qu'il est écrit, ne permet pas de choisir.
+C'est [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū]], « *fils de ʿŌdéd* », qui parle au **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] (*2 Chroniques* 15:1). Mais quelques lignes plus loin, le roi reprend courage en entendant « *la parole de ʿŌdéd, le **nāvīʾ*** », celui que **YHWH** envoie parler (*2 Chroniques* 15:8). Le nom du fils manque peut-être dans cette phrase. Ou bien le père avait lui aussi annoncé quelque chose. L'hébreu, tel qu'il est écrit, ne permet pas de choisir.
 
 ## Voir aussi
 
-Son fils : [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū]].
+Son fils : [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū]].
 
 ## Le même nom
 

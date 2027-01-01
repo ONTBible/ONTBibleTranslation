@@ -14,7 +14,7 @@ Le texte ne le nomme jamais autrement que par son pays : *ʾĔlīfaz ha-[[Teman|
 
 ## L'homme de Témān
 
-[[Teman|Témān]] est, dans *Genèse* 36, le nom du fils aîné de l'autre [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], le fils d'[[ʿEsaw|ʿÉsāw]] (*Genèse* 36:11), et celui d'une contrée d'[[ʾĔdōm]] dont [[Yirmeyahu|Yiřməyāhū]] demande : « *N'y a-t-il plus de **ḥokhmāh** en [[Teman|Témān]] ?* » (*Jérémie* 49:7). Le livre d'*ʾIyyōv* ne fait pas de généalogie. Il donne un nom et un pays, et ==le lecteur de *Genèse* 36 reconnaît les deux==. Il ne dit pas que c'est le même homme.
+[[Teman|Témān]] est, dans *Genèse* 36, le nom du fils aîné de l'autre [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], le fils d'[[ʿEsaw|ʿÉsāw]] (*Genèse* 36:11), et celui d'une contrée d'[[ʾĔdōm]] dont [[Yirmeyahu|YiřməYāhū]] demande : « *N'y a-t-il plus de **ḥokhmāh** en [[Teman|Témān]] ?* » (*Jérémie* 49:7). Le livre d'*ʾIyyōv* ne fait pas de généalogie. Il donne un nom et un pays, et ==le lecteur de *Genèse* 36 reconnaît les deux==. Il ne dit pas que c'est le même homme.
 
 ## Sept jours sans un mot
 

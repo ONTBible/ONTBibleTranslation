@@ -41,7 +41,7 @@ Le même livre dit pourtant que **YHWH** lui parlait « *face à face, comme un
 
 Il meurt au pays de [[Mōʾāv]], à cent vingt ans, l'œil encore clair. Il a vu le pays de loin. Il est enterré dans une vallée, et « *personne n'a connu son tombeau, jusqu'à ce jour* » (*Deutéronome* 34:6-7).
 
-« *Il ne s'est plus levé en [[Yisraʾel|Yisřāʾél]] de **nāvīʾ** comme Moshèh, que **YHWH** a connu face à face* » (34:10).
+« *Il ne s'est plus levé en [[Yisraʾel|YisřāʾÉl]] de **nāvīʾ** comme Moshèh, que **YHWH** a connu face à face* » (34:10).
 
 ## En grec
 

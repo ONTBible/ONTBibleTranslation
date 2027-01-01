@@ -1,6 +1,6 @@
 # 2.6 Les noms des livres bibliques
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 2. Empreinte de la section : `59b82d49be42e901`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 2. Empreinte de la section : `6c27ac1729ef36df`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Où se corrige le nom d'un livre — depuis le 16 décembre 2026.** Le titre que
 les apps et le site affichent, comme le nom court, se lit dans
@@ -26,21 +26,21 @@ change rien à l'écran.
 |---|---|---|
 | Josué | *Yəhōshuaʿ* | יְהוֹשֻׁעַ |
 | Juges | *Shofətīm* | שֹׁפְטִים |
-| Samuel (1-2) | *Shəmūʾél* | שְׁמוּאֵל |
+| Samuel (1-2) | *ShəmūʾÉl* | שְׁמוּאֵל |
 | Rois (1-2) | *Məlākhīm* | מְלָכִים |
-| Ésaïe | *Yəshaʿyāhū* | יְשַׁעְיָהוּ |
-| Jérémie | *Yiřməyāhū* | יִרְמְיָהוּ |
+| Ésaïe | *YəshaʿYāhū* | יְשַׁעְיָהוּ |
+| Jérémie | *YiřməYāhū* | יִרְמְיָהוּ |
 | Lamentations | *ʾÉkhāh* | אֵיכָה | Décision ONT : placé en Neviʾim après *Yirmeyahu* (lien fonctionnel et historique direct), et non dans les Ketouvim — le regroupement des Megillot est rabbinique post-70 CE, pas Second Temple |
-| Ézéchiel | *Yəḥèzqéʾl* | יְחֶזְקֵאל |
+| Ézéchiel | *YəḥèzqÉʾl* | יְחֶזְקֵאל |
 | Osée | *Hōshéaʿ* | הוֹשֵׁעַ |
-| Joël | *Yōʾél* | יוֹאֵל |
+| Joël | *YōʾÉl* | יוֹאֵל |
 | Amos | *ʿĀmōs* | עָמוֹס |
-| Abdias | *ʿOvadyāh* | עֹבַדְיָה |
+| Abdias | *ʿOvadYāh* | עֹבַדְיָה |
 | Jonas | *Yōnāh* | יוֹנָה |
 | Michée | *Mīkhāh* | מִיכָה |
 | Nahoum | *Naḥūm* | נַחוּם |
 | Habacuc | *Ḥăvaqqūq* | חֲבַקּוּק |
-| Sophonie | *Tsəfanyāh* | צְפַנְיָה |
+| Sophonie | *TsəfanYāh* | צְפַנְיָה |
 | Aggée | *Ḥaggay* | חַגַּי |
-| Zacharie | *Zəkhařyāh* | זְכַרְיָה |
+| Zacharie | *ZəkhařYāh* | זְכַרְיָה |
 | Malachie | *Malʾākhī* | מַלְאָכִי |

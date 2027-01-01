@@ -16,7 +16,7 @@
 
 ## L'enfant volé
 
-[[ʿAtalyah|ʿĂthalyāhū]] apprend la mort de son fils, le **mèlèkh** de [[Yehudah|Yəhūdāh]]. Elle fait tuer toute la famille royale et prend le pouvoir.
+[[ʿAtalyah|ʿĂthalYāhū]] apprend la mort de son fils, le **mèlèkh** de [[Yehudah|Yəhūdāh]]. Elle fait tuer toute la famille royale et prend le pouvoir.
 
 Yəhōshèvaʿ est la sœur du **mèlèkh** mort. Au milieu du massacre, elle prend un petit garçon, [[Yoʾash|Yōʾāsh]], et le cache avec sa nourrice dans la chambre des lits (*2 Rois* 11:2). ==L'enfant reste caché six ans dans la maison de **YHWH**.==
 
@@ -24,9 +24,9 @@ Yəhōshèvaʿ est la sœur du **mèlèkh** mort. Au milieu du massacre, elle pr
 
 ## Voir aussi
 
-Ses parents : [[Yoram-fils-de-Yehoshafat|Yəhōřām]] son père et [[ʿAtalyah|ʿĂthalyāhū]] sa mère.
+Ses parents : [[Yoram-fils-de-Yehoshafat|Yəhōřām]] son père et [[ʿAtalyah|ʿĂthalYāhū]] sa mère.
 
-Son frère : [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāhū]].
+Son frère : [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāhū]].
 
 Son **ʾīsh** : [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]].
 

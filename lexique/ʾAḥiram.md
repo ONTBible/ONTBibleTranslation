@@ -27,7 +27,7 @@ On pense d'habitude que les trois noms désignent le même homme. Le texte ne le
 
 Sa maison : [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] son père.
 
-Ses frères : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]] et [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Ses frères : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]] et [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 ## D'où nous le savons
 

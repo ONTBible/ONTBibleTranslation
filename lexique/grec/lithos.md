@@ -29,7 +29,7 @@ Un psaume parle d'une pierre écartée par les bâtisseurs et devenue tête d'an
 
 La première lettre de [[Kefaʾ|Kéfāʾ]] va plus loin. Elle appelle l'Oint « lithon *vivante* » (*1 Pierre* 2:4), puis elle dit à ses destinataires : « *vous-mêmes, comme des* lithoi *vivantes, vous êtes bâtis en maison de* **řūaḥ** » (*1 Pierre* 2:5). ==Une pierre ne vit pas, et la lettre met pourtant les deux mots ensemble.==
 
-Dans la même lettre, cette pierre fait aussi trébucher (*1 Pierre* 2:8). [[Shaʾul-de-Tarsos|Shāʾūl]] le dit d'[[Yisraʾel|Yisřāʾél]] : « *ils ont heurté la* lithō *d'achoppement* » (*Romains* 9:32).
+Dans la même lettre, cette pierre fait aussi trébucher (*1 Pierre* 2:8). [[Shaʾul-de-Tarsos|Shāʾūl]] le dit d'[[Yisraʾel|YisřāʾÉl]] : « *ils ont heurté la* lithō *d'achoppement* » (*Romains* 9:32).
 
 ### Gravée, précieuse
 

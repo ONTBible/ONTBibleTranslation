@@ -1,4 +1,4 @@
-# Bilhān, fils de Yədīʿăʾél
+# Bilhān, fils de YədīʿăʾÉl
 
 ## Prononciation
 
@@ -13,13 +13,13 @@
 
 ## Un fils unique, sept petits-fils
 
-Bilhān est le seul fils nommé de [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]], dans la tribu de [[Binyamin|Binyāmin]]. Lui en a sept (*1 Chroniques* 7:10). C'est donc par lui que passe toute la famille : 17 200 hommes capables de sortir à la guerre (*1 Chroniques* 7:11).
+Bilhān est le seul fils nommé de [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]], dans la tribu de [[Binyamin|Binyāmin]]. Lui en a sept (*1 Chroniques* 7:10). C'est donc par lui que passe toute la famille : 17 200 hommes capables de sortir à la guerre (*1 Chroniques* 7:11).
 
 Un [[Bilhan-fils-de-ʾEtser|autre Bilhān]] est fils d'[[ʾEtser|ʾÉtsèř]], dans les montagnes de [[Seʿir|Séʿīř]] (*Genèse* 36:27).
 
 ## Voir aussi
 
-Sa maison : [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]] son père.
+Sa maison : [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]] son père.
 
 Ses enfants : [[Yeʿush-fils-de-Bilhan|Yəʿūsh]], [[Binyamin-fils-de-Bilhan|Binyāmin]], [[ʾEhud-fils-de-Bilhan|ʾÉhūd]], [[Kenaʿanah-fils-de-Bilhan|Kənaʿănāh]], [[Zetan|Zéthān]], [[Tarshish-fils-de-Bilhan|Tařshīsh]] et [[ʾAḥishaḥar|ʾĂḥīshāḥař]].
 

@@ -22,9 +22,9 @@ Il a deux femmes, [[Ḥelʾah|Ḥèlʾāh]] et [[Naʿarah|Naʿăřāh]] (*1 Chro
 
 ## Voir aussi
 
-Ses parents : [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] son père et [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh]] sa mère.
+Ses parents : [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] son père et [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh]] sa mère.
 
-Ses frères : [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Kalev-fils-de-Ḥetsron|Kālév]] et [[Seguv-fils-de-Ḥetsron|Səgūv]].
+Ses frères : [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], [[Kalev-fils-de-Ḥetsron|Kālév]] et [[Seguv-fils-de-Ḥetsron|Səgūv]].
 
 Ses femmes : [[Ḥelʾah|Ḥèlʾāh]] et [[Naʿarah|Naʿăřāh]].
 

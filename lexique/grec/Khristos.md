@@ -12,7 +12,7 @@
 
 ### L'huile versée
 
-[[Shemuʾel|Shəmūʾél]] prend la corne d'huile et il oint [[Dawid|Dāwid]] au milieu de ses frères. La **Řūaḥ** de **YHWH** fond alors sur [[Dawid|Dāwid]], « *à partir de ce jour-là* » (*1 Samuel* 16:13). L'homme qui a reçu cette huile, l'hébreu l'appelle *māshīaḥ*, l'Oint. Le grec dit (*māshīaḥ* / מָשִׁיחַ | *Khristos* / Χριστός).
+[[Shemuʾel|ShəmūʾÉl]] prend la corne d'huile et il oint [[Dawid|Dāwid]] au milieu de ses frères. La **Řūaḥ** de **YHWH** fond alors sur [[Dawid|Dāwid]], « *à partir de ce jour-là* » (*1 Samuel* 16:13). L'homme qui a reçu cette huile, l'hébreu l'appelle *māshīaḥ*, l'Oint. Le grec dit (*māshīaḥ* / מָשִׁיחַ | *Khristos* / Χριστός).
 
 Le mot grec vient du verbe *khriō*, « enduire, oindre ». Hors de l'Écriture, il se dit d'abord d'un produit : ce qui s'applique en frottant, comme un onguent. C'est la Septante, la traduction grecque de la Bible hébraïque, qui en fait un mot pour des hommes. Sur 27 emplois comparés, 24 rendent *māshīaḥ*.
 

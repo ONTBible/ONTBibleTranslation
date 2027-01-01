@@ -22,7 +22,7 @@ De l'autre côté commence le désert. Des [[Ioudaioi|Yəhūdīm]] enterrent leu
 
 [[Dawid|Dāwid]] fuit devant son fils [[ʾAvshalom|ʾAvshālōm]]. Il passe le [[Qidron|Qidřōn]] et gravit « *la montée des oliviers* ». Il monte en pleurant, la tête couverte, les pieds nus. Tous ceux qui l'accompagnent pleurent aussi (*2 Samuel* 15:30).
 
-Le **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] annonce un jour où les pieds de **YHWH** se poseront sur ce mont. Le mont se fendra par le milieu (*Zacharie* 14:4).
+Le **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] annonce un jour où les pieds de **YHWH** se poseront sur ce mont. Le mont se fendra par le milieu (*Zacharie* 14:4).
 
 ## Les derniers jours avant la croix
 

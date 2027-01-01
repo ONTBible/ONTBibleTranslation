@@ -31,7 +31,7 @@ Quatre autres personnes le portent.
 - [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth, enfant de Řəḥavʿām]]
 - [[Shelomit-fille-de-Divri|Shəlomīth, fille de Divřī]]
 - [[Shelomit-fille-de-Zerubbavel|Shəlomīth, fille de Zəřubbāvèl]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, fils de Yōsifyāh]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, fils de YōsifYāh]]
 
 ## D'où nous le savons
 

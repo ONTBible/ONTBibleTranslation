@@ -14,7 +14,7 @@ Le roi fait apporter une épée : « *Coupez en deux l'enfant vivant* » (*1 
 
 Alors seulement on la reconnaît. « *Ses entrailles brûlaient pour son fils* » (*1 Rois* 3:26). Elle dit : « *Je t'en prie, mon seigneur, donnez-lui l'enfant vivant, ne le faites pas mourir !* » ==Elle préfère le perdre que le voir tué.==
 
-Le roi tranche avec ses mots à elle : « *Donnez-lui l'enfant vivant, ne le faites pas mourir. C'est elle, sa mère* » (*1 Rois* 3:27). Tout [[Yisraʾel|Yisřāʾél]] entend parler de ce **mishpāt**, cette décision qui remet les choses à leur place. D'elle et du petit, on ne sait pas la suite.
+Le roi tranche avec ses mots à elle : « *Donnez-lui l'enfant vivant, ne le faites pas mourir. C'est elle, sa mère* » (*1 Rois* 3:27). Tout [[Yisraʾel|YisřāʾÉl]] entend parler de ce **mishpāt**, cette décision qui remet les choses à leur place. D'elle et du petit, on ne sait pas la suite.
 
 ## D'où nous le savons
 

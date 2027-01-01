@@ -1,4 +1,4 @@
-# Məthūshāʾél
+# MəthūshāʾÉl
 
 ## Prononciation
 
@@ -12,7 +12,7 @@
 
 ## Le **Shém**
 
-*Məthūshāʾél* (*Məthūshāʾél* / מְתוּשָׁאֵל) se découpe en trois morceaux : *məthū*, l'homme ; *shā*, « de » ; et **ʾÉl**. Le tout donnerait ==« l'homme d'**ʾÉl** »==.
+*MəthūshāʾÉl* (*MəthūshāʾÉl* / מְתוּשָׁאֵל) se découpe en trois morceaux : *məthū*, l'homme ; *shā*, « de » ; et **ʾÉl**. Le tout donnerait ==« l'homme d'**ʾÉl** »==.
 
 *Məthū* est un mot ancien. L'hébreu ne le garde seul qu'au pluriel, *məthīm*, « des hommes ». Le petit *shā* n'est pas hébreu : il serait babylonien, comme dans *mutu ša ili*, « l'homme du dieu ». C'est l'explication la plus répandue. Elle a un point faible : les spécialistes qui l'ont proposée ne connaissaient pas d'homme portant ce nom en Babylonie.
 
@@ -20,7 +20,7 @@ Une oreille hébraïque peut entendre autre chose. *Shāʾal* (*shāʾal* / שָ
 
 ## Dans la maison de Qayin
 
-Il est le cinquième de la lignée, en comptant [[Qayin]]. Son père [[Meḥouyaʾel|Məḥūyāʾél]] porte aussi **ʾÉl** dans son nom. Le texte ne raconte rien de l'un ni de l'autre.
+Il est le cinquième de la lignée, en comptant [[Qayin]]. Son père [[Meḥouyaʾel|MəḥūyāʾÉl]] porte aussi **ʾÉl** dans son nom. Le texte ne raconte rien de l'un ni de l'autre.
 
 Ce détail compte pourtant. [[Qayin]] est sorti « *de devant* **YHWH** » (*Genèse* 4:16). ==Et deux de ses descendants portent encore **ʾÉl** dans leur nom.== On aurait pu croire que sa famille ne nommait plus personne ainsi.
 
@@ -32,7 +32,7 @@ Dans l'autre lignée, celle de [[Shet|Shéth]], un homme porte un nom presque pa
 
 ## Voir aussi
 
-Sa ligne : [[Meḥouyaʾel|Məḥūyāʾél]] son père, [[Lamekh-fils-de-Metoushael|Lèmèkh]] son fils.
+Sa ligne : [[Meḥouyaʾel|MəḥūyāʾÉl]] son père, [[Lamekh-fils-de-Metoushael|Lèmèkh]] son fils.
 
 Le nom voisin : [[Metoushelaḥ|Məthūshèlaḥ]].
 
@@ -46,7 +46,7 @@ Le nom voisin : [[Metoushelaḥ|Məthūshèlaḥ]].
 
 ## Formes
 
-Məthūshāʾél
+MəthūshāʾÉl
 
 ## Source
 

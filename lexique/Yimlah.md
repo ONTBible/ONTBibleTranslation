@@ -13,7 +13,7 @@
 
 ## Le père de celui qu'on ne veut pas entendre
 
-Yimlāh n'est connu que par son fils, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. Deux rois veulent partir en guerre ensemble : [[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], et [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Avant de partir, ils cherchent la parole de **YHWH**.
+Yimlāh n'est connu que par son fils, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. Deux rois veulent partir en guerre ensemble : [[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], et [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Avant de partir, ils cherchent la parole de **YHWH**.
 
 [[ʾAḥʾav|ʾAḥʾāv]] connaît un homme capable de la donner. Mais il l'avoue sans détour : « *Moi, je le hais, car il n'annonce pas sur moi du **tōv**, mais du **řaʿ*** » (*1 Rois* 22:8). Il parle du bien et du malheur. Le nom qu'il donne ensuite est « [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], fils de Yimlāh ».
 

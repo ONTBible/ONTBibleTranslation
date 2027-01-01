@@ -26,7 +26,7 @@ Et une troisième fois : « *la suite de la **ʿănāwāh**, de la **yiřʾath 
 
 ## Cherchez-la
 
-Le quatrième et dernier emploi est un appel. Avant le jour de la colère, [[Tsefanyah|Tsəfanyāh]] parle à ceux qui sont déjà courbés : « *cherchez **YHWH**, vous tous, les **ʿănāwīm** de la terre… cherchez le **tsèdèq**, cherchez la **ʿănāwāh** ; peut-être serez-vous cachés* » (*Sophonie* 2:3).
+Le quatrième et dernier emploi est un appel. Avant le jour de la colère, [[Tsefanyah|TsəfanYāh]] parle à ceux qui sont déjà courbés : « *cherchez **YHWH**, vous tous, les **ʿănāwīm** de la terre… cherchez le **tsèdèq**, cherchez la **ʿănāwāh** ; peut-être serez-vous cachés* » (*Sophonie* 2:3).
 
 ==Même les courbés doivent chercher à l'être.== La **ʿănāwāh** n'est donc pas un sort qu'on subit. C'est une place où l'on choisit de se tenir.
 

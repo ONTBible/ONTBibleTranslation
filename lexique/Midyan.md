@@ -22,7 +22,7 @@ De lui, la Bible ne raconte pas d'histoire. Son nom, lui, revient très souvent 
 
 Des marchands de Midyān passent quand [[Yosef-fils-de-Yaʿaqov|Yōséf]] est au fond de la fosse (*Genèse* 37:28). Plus tard, [[Mosheh|Moshèh]] fuit [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] et s'arrête « *au pays de Midyān* », près d'un puits (*Exode* 2:15). Le **kohén** de ce pays a sept filles, et l'une d'elles devient la **ʾishshāh** de [[Mosheh|Moshèh]].
 
-Au temps de [[Gidʿon|Gidʿōn]], ce même peuple monte contre [[Yisraʾel|Yisřāʾél]] dès que les champs sont semés (*Juges* 6:3). ==Tous ces gens viennent, d'après la liste, d'un fils d'[[ʾAvraham|ʾAvřāhām]].==
+Au temps de [[Gidʿon|Gidʿōn]], ce même peuple monte contre [[Yisraʾel|YisřāʾÉl]] dès que les champs sont semés (*Juges* 6:3). ==Tous ces gens viennent, d'après la liste, d'un fils d'[[ʾAvraham|ʾAvřāhām]].==
 
 ## En grec
 
@@ -36,7 +36,7 @@ Le nom ne reçoit pas de terminaison grecque : c'est le mot *gē*, « terre �
 
 Ses parents : [[ʾAvraham|ʾAvřāhām]] son père et [[Qeturah|Qətūřāh]] sa mère.
 
-Ses frères : [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Yishbaq|Yishbāq]] et [[Shuaḥ|Shūaḥ]].
+Ses frères : [[Yishmaʿeʾl|YishmāʿÉʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Yishbaq|Yishbāq]] et [[Shuaḥ|Shūaḥ]].
 
 Ses enfants : [[ʿEfah-fils-de-Midyan|ʿÉfāh]], [[ʿEfer-fils-de-Midyan|ʿÉfèř]], [[Ḥanokh-fils-de-Midyan|Ḥănokh]], [[ʾAvidaʿ|ʾĂvīdāʿ]] et [[ʾEldaʿah|ʾÈldāʿāh]].
 

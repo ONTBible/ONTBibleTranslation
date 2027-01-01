@@ -13,7 +13,7 @@
 
 ## Numéro deux de la tribu
 
-La tribu de [[Gad-fils-de-Yaʿaqov|Gād]] a un chef, [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél]]. Shāfām est juste après lui. L'hébreu l'appelle « *le second* », *ha-mishnèh* (*1 Chroniques* 5:12). Ailleurs, le même mot désigne celui qui remplace un grand personnage ou qui l'aide dans sa charge.
+La tribu de [[Gad-fils-de-Yaʿaqov|Gād]] a un chef, [[Yoʾel-chef-dans-la-tribu-de-Gad|YōʾÉl]]. Shāfām est juste après lui. L'hébreu l'appelle « *le second* », *ha-mishnèh* (*1 Chroniques* 5:12). Ailleurs, le même mot désigne celui qui remplace un grand personnage ou qui l'aide dans sa charge.
 
 Il vit au pays de [[Bashan|Bāshān]], au septentrion des terres de [[Reʾuven|Řəʾūvén]]. Aucun autre homme de la Bible ne s'appelle Shāfām.
 

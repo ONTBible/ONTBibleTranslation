@@ -11,7 +11,7 @@
 
 Une pierre qui vole en éclats, une aile d'oiseau brisée : (*thrauō* / θραύω), c'est casser en morceaux. Les Grecs le disent aussi d'un espoir ou d'un courage.
 
-À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit dans le rouleau de [[Yeshaʿyahu|Yəshaʿyāhū]] qu'il est envoyé pour « *renvoyer libres les* tethrausmenous » (*Luc* 4:18), ceux qu'on a brisés. Ces mots viennent d'*Ésaïe* 58:6. L'hébreu y a *řətsūtsīm*, « les écrasés », et le verset parle de défaire les liens et de rompre le joug.
+À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit dans le rouleau de [[Yeshaʿyahu|YəshaʿYāhū]] qu'il est envoyé pour « *renvoyer libres les* tethrausmenous » (*Luc* 4:18), ceux qu'on a brisés. Ces mots viennent d'*Ésaïe* 58:6. L'hébreu y a *řətsūtsīm*, « les écrasés », et le verset parle de défaire les liens et de rompre le joug.
 
 ## D'où nous le savons
 

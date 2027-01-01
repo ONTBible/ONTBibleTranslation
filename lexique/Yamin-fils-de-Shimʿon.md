@@ -24,7 +24,7 @@ Ses descendants forment « *le clan du Yāmīnī* » (*Nombres* 26:12). Au dé
 
 Sa maison : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] son père.
 
-Ses frères : [[Yemuʾel|Yəmūʾél]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] et [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
+Ses frères : [[Yemuʾel|YəmūʾÉl]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] et [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
 
 ## Le même nom
 

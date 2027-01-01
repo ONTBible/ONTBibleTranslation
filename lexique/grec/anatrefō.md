@@ -12,7 +12,7 @@ Un enfant, il faut le nourrir, et cela dure des années. (*anatrefō* / ἀνα�
 
 [[Stefanos]] raconte ainsi les débuts de [[Mosheh|Moshèh]], en deux maisons. Il « *fut nourri trois mois dans la maison de son père* » (*Actes* 7:20). Puis on l'expose, et la fille de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] le recueille « *et l'éleva pour elle, comme son fils* » (*Actes* 7:21). ==Le même verbe sert pour les deux.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] se présente à la foule de [[Yerushalayim|Yəřūshālayim]] avec trois verbes qui se suivent : né à [[Tarsos]], « *élevé dans cette ville* », instruit selon la loi des pères (*Actes* 22:3). Le nom de [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] vient entre les deux derniers.
+[[Shaʾul-de-Tarsos|Shāʾūl]] se présente à la foule de [[Yerushalayim|Yəřūshālayim]] avec trois verbes qui se suivent : né à [[Tarsos]], « *élevé dans cette ville* », instruit selon la loi des pères (*Actes* 22:3). Le nom de [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] vient entre les deux derniers.
 
 ## D'où nous le savons
 

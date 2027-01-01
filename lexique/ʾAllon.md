@@ -20,7 +20,7 @@ Beaucoup d'hommes de la Bible portent un nom qui parle de Dieu. Celui-ci porte u
 
 ## Voir aussi
 
-Sa maison : [[Yedayah-fils-de-Shimri|Yədāyāh]] son père.
+Sa maison : [[Yedayah-fils-de-Shimri|YədāYāh]] son père.
 
 Son fils : [[Shifʿi|Shifʿī]].
 

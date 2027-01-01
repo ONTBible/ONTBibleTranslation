@@ -12,7 +12,7 @@
 
 (*kathoti* / καθότι) vient de *kath' ho ti*, « selon ce que ». Il a d'abord donné une mesure : « dans la mesure où, autant que ». Les premiers disciples vendent leurs biens et les partagent entre tous, « kathoti *l'un ou l'autre en avait besoin* » (*Actes* 2:45).
 
-La Septante, la traduction grecque de la Bible hébraïque, le met surtout là où l'hébreu a *ʾăshèř*, 41 fois sur 52. On le lit pour les fils d'[[Yisraʾel|Yisřāʾél]] en [[Mitsrayim|Mitsřayim]] : autant on les opprimait, autant ils devenaient nombreux (*Exode* 1:12).
+La Septante, la traduction grecque de la Bible hébraïque, le met surtout là où l'hébreu a *ʾăshèř*, 41 fois sur 52. On le lit pour les fils d'[[Yisraʾel|YisřāʾÉl]] en [[Mitsrayim|Mitsřayim]] : autant on les opprimait, autant ils devenaient nombreux (*Exode* 1:12).
 
 ### Parce que
 

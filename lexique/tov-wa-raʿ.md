@@ -39,7 +39,7 @@ D'autres lectures existent. Ramban, au treizième siècle, y voit la volonté : 
 
 ## Quand le mot est retourné
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] dénonce plus tard « *ceux qui disent au řaʿ : tōv, et au tōv : řaʿ, qui font du* ḥoshèkh *une* ʾōř » (Ésaïe 5:20). Quand chacun tient la place du juge, les deux mots peuvent changer de côté.
+[[Yeshaʿyahu|YəshaʿYāhū]] dénonce plus tard « *ceux qui disent au řaʿ : tōv, et au tōv : řaʿ, qui font du* ḥoshèkh *une* ʾōř » (Ésaïe 5:20). Quand chacun tient la place du juge, les deux mots peuvent changer de côté.
 
 ## D'où nous le savons
 

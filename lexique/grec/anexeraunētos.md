@@ -11,7 +11,7 @@
 
 On vide les coffres, on soulève les nattes, on fouille chaque recoin. Le verbe *exeraunaō* dit cette fouille menée jusqu'au bout. Ce qui est (*anexeraunētos* / ἀνεξεραύνητος) ne se laisse pas fouiller : on n'en fait pas l'inventaire.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] vient de parler longuement d'[[Yisraʾel|Yisřāʾél]] et des **gōyim**. Il s'arrête et s'écrie : « *Ô profondeur de la richesse, de la* **ḥokhmāh** *et de la* **daʿath** d'**ʾĔlohīm** *! Comme ses jugements sont* anexeraunēta » (*Romains* 11:33). Le mot ne dit pas que ces jugements seraient absurdes. Il dit que nos mains n'en touchent pas le fond.
+[[Shaʾul-de-Tarsos|Shāʾūl]] vient de parler longuement d'[[Yisraʾel|YisřāʾÉl]] et des **gōyim**. Il s'arrête et s'écrie : « *Ô profondeur de la richesse, de la* **ḥokhmāh** *et de la* **daʿath** d'**ʾĔlohīm** *! Comme ses jugements sont* anexeraunēta » (*Romains* 11:33). Le mot ne dit pas que ces jugements seraient absurdes. Il dit que nos mains n'en touchent pas le fond.
 
 ## D'où nous le savons
 

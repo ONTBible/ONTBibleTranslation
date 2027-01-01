@@ -37,8 +37,8 @@ Son fils : [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]].
 Quatre autres personnes le portent.
 
 - [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd, fils de ʿOmřī]]
-- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd, père de Pədahʾél]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd, père de Shəmūʾél]]
+- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd, père de PədahʾÉl]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd, père de ShəmūʾÉl]]
 - [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd, père de Talmay]]
 
 ## D'où nous le savons

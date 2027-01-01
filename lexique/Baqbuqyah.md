@@ -1,4 +1,4 @@
-# Baqbuqyāh
+# BaqbuqYāh
 
 ## Prononciation
 
@@ -10,21 +10,21 @@
 
 ## Le **Shém**
 
-(*Baqbuqyāh* / בַּקְבֻּקְיָה). On y entend *baqbuq*, la cruche, et *Yāh*, une forme courte de **YHWH**. Mais on ne sait pas ce que l'ensemble veut dire.
+(*BaqbuqYāh* / בַּקְבֻּקְיָה). On y entend *baqbuq*, la cruche, et *Yāh*, une forme courte de **YHWH**. Mais on ne sait pas ce que l'ensemble veut dire.
 
 ## Second dans le chant
 
-Baqbuqyāh est un [[Lewi|Léwī]]. Il habite [[Yerushalayim|Yəřūshālayim]] au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], un descendant du chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], est celui qui commence : il entonne la louange au moment de la prière. Baqbuqyāh vient juste après lui, « *second parmi ses frères* » (*Néhémie* 11:17).
+BaqbuqYāh est un [[Lewi|Léwī]]. Il habite [[Yerushalayim|Yəřūshālayim]] au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. [[Mattanyah-qui-entonne-la-louange|MattanYāh]], un descendant du chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], est celui qui commence : il entonne la louange au moment de la prière. BaqbuqYāh vient juste après lui, « *second parmi ses frères* » (*Néhémie* 11:17).
 
 ## Face à face
 
-Une autre liste parle des [[Lewi|Ləwiyyim]] rentrés de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]]. [[Mattanyah-qui-entonne-la-louange|Mattanyāh]] y dirige les chants. Baqbuqyāh et [[ʿUnni-en-face-des-chanteurs|ʿUnnī]] se tiennent « *en face d'eux* », chacun à son tour de garde (*Néhémie* 12:9). ==On imagine deux groupes, l'un devant l'autre.== Le texte ne dit pas s'ils se répondaient en chantant.
+Une autre liste parle des [[Lewi|Ləwiyyim]] rentrés de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]]. [[Mattanyah-qui-entonne-la-louange|MattanYāh]] y dirige les chants. BaqbuqYāh et [[ʿUnni-en-face-des-chanteurs|ʿUnnī]] se tiennent « *en face d'eux* », chacun à son tour de garde (*Néhémie* 12:9). ==On imagine deux groupes, l'un devant l'autre.== Le texte ne dit pas s'ils se répondaient en chantant.
 
 ## Gardien des réserves
 
-Le nom revient une troisième fois, toujours à côté de celui de [[Mattanyah-qui-entonne-la-louange|Mattanyāh]]. Cette fois, ils sont six à veiller comme portiers « *sur les réserves des portes* » (*Néhémie* 12:25).
+Le nom revient une troisième fois, toujours à côté de celui de [[Mattanyah-qui-entonne-la-louange|MattanYāh]]. Cette fois, ils sont six à veiller comme portiers « *sur les réserves des portes* » (*Néhémie* 12:25).
 
-Chanteur ou portier ? Il a pu faire les deux. Mais un long temps sépare le premier retour et [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Il se peut donc que deux hommes aient porté ce nom, l'un après l'autre.
+Chanteur ou portier ? Il a pu faire les deux. Mais un long temps sépare le premier retour et [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Il se peut donc que deux hommes aient porté ce nom, l'un après l'autre.
 
 ## D'où nous le savons
 

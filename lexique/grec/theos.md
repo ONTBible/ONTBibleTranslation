@@ -19,7 +19,7 @@
 
 La Septante, la traduction grecque de la Bible hébraïque, a pris ce mot commun pour (**ʾĔlohīm** / אֱלֹהִים | *theos* / θεός) : 2 153 fois sur 2 677 emplois comparés. Elle l'emploie aussi pour **ʾÉl**, 142 fois. Quant au Nom, **YHWH**, il ne devient *theos* que rarement : quatre fois sur cent environ.
 
-Les deux mots se ressemblent sur un point. **ʾĔlohīm**, comme *theos*, peut désigner celui d'[[Yisraʾel|Yisřāʾél]], ou les **ʾĕlohīm** des **gōyim**. L'hébreu a pourtant une forme de pluriel dans les deux cas. Le grec, lui, doit choisir : *theos* ou *theoi*.
+Les deux mots se ressemblent sur un point. **ʾĔlohīm**, comme *theos*, peut désigner celui d'[[Yisraʾel|YisřāʾÉl]], ou les **ʾĕlohīm** des **gōyim**. L'hébreu a pourtant une forme de pluriel dans les deux cas. Le grec, lui, doit choisir : *theos* ou *theoi*.
 
 ### « Vous êtes des theoi »
 

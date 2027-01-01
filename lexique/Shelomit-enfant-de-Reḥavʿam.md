@@ -20,7 +20,7 @@ Shəlomīth est le dernier des quatre enfants de [[Maʿakhah-mere-d-ʾAviyyah|Ma
 
 Ses parents : [[Reḥavʿam|Řəḥavʿām]] son père et [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] sa mère.
 
-Ses frères : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]] et [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]].
+Ses frères : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]] et [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]].
 
 ## Le même nom
 
@@ -29,7 +29,7 @@ Quatre autres personnes le portent.
 - [[Shelomit-fille-de-Divri|Shəlomīth, fille de Divřī]]
 - [[Shelomit-fille-de-Zerubbavel|Shəlomīth, fille de Zəřubbāvèl]]
 - [[Shelomit-fils-de-Yitshar|Shəlomīth, fils de Yitshāř]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, fils de Yōsifyāh]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, fils de YōsifYāh]]
 
 ## D'où nous le savons
 

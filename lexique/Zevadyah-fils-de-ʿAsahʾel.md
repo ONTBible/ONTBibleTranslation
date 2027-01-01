@@ -1,4 +1,4 @@
-# Zəvadyāh, fils de ʿĂsāhʾél
+# ZəvadYāh, fils de ʿĂsāhʾÉl
 
 ## Prononciation
 
@@ -10,25 +10,25 @@
 
 ## Le **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) veut dire « Yāh a fait un don ». *Yāh* est une forme courte de **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) veut dire « Yāh a fait un don ». *Yāh* est une forme courte de **YHWH**.
 
 ## À la place de son père
 
-Son père [[ʿAsahʾel|ʿĂsāhʾél]] courait vite « *comme une gazelle dans les champs* » (*2 Samuel* 2:18). Il est mort jeune. Il poursuivait [[ʾAvner|ʾAvnéř]], le général ennemi, qui l'a frappé d'un coup de lance (*2 Samuel* 2:23). Le nom de [[ʿAsahʾel|ʿĂsāhʾél]] reste pourtant sur la liste des chefs de l'armée, pour le quatrième mois. Le texte ajoute : « *et Zəvadyāh, son fils, après lui* » (*1 Chroniques* 27:7). C'est donc le fils qui commande les 24 000 hommes.
+Son père [[ʿAsahʾel|ʿĂsāhʾÉl]] courait vite « *comme une gazelle dans les champs* » (*2 Samuel* 2:18). Il est mort jeune. Il poursuivait [[ʾAvner|ʾAvnéř]], le général ennemi, qui l'a frappé d'un coup de lance (*2 Samuel* 2:23). Le nom de [[ʿAsahʾel|ʿĂsāhʾÉl]] reste pourtant sur la liste des chefs de l'armée, pour le quatrième mois. Le texte ajoute : « *et ZəvadYāh, son fils, après lui* » (*1 Chroniques* 27:7). C'est donc le fils qui commande les 24 000 hommes.
 
 ## Voir aussi
 
-Sa maison : [[ʿAsahʾel|ʿĂsāhʾél]] son père.
+Sa maison : [[ʿAsahʾel|ʿĂsāhʾÉl]] son père.
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, fils d'ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, fils de Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, fils de Mīkhāʾél]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, fils de Yəřoḥām]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén de la famille d'ʾImméř]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, fils d'ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, fils de Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, fils de MīkhāʾÉl]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, fils de Yəřoḥām]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén de la famille d'ʾImméř]]
 
 ## D'où nous le savons
 

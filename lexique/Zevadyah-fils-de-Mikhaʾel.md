@@ -1,4 +1,4 @@
-# Zəvadyāh, fils de Mīkhāʾél
+# ZəvadYāh, fils de MīkhāʾÉl
 
 ## Prononciation
 
@@ -10,27 +10,27 @@
 
 ## Le **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) veut dire « Yāh a fait un cadeau ». Yāh est une forme courte de **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) veut dire « Yāh a fait un cadeau ». Yāh est une forme courte de **YHWH**.
 
 ## Quatre-vingts hommes sur la route
 
-Zəvadyāh, fils de [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], mène quatre-vingts hommes de la famille de [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], de [[Bavel|Bāvèl]] à [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:8). La liste ne compte que les hommes. Mais des enfants font aussi le voyage, avec tous les biens des familles (*Esdras* 8:21).
+ZəvadYāh, fils de [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl]], mène quatre-vingts hommes de la famille de [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh]], de [[Bavel|Bāvèl]] à [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:8). La liste ne compte que les hommes. Mais des enfants font aussi le voyage, avec tous les biens des familles (*Esdras* 8:21).
 
 Avant de partir, ils ont campé trois jours au bord d'une rivière. Puis ils ont jeûné pour demander une route sûre.
 
 ## Voir aussi
 
-Sa maison : [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]] son père.
+Sa maison : [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl]] son père.
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, fils d'ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, fils de Bəřiʿāh]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, fils de Yəřoḥām]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, fils de ʿĂsāhʾél]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén de la famille d'ʾImméř]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, fils d'ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, fils de Bəřiʿāh]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, fils de Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, fils de ʿĂsāhʾÉl]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén de la famille d'ʾImméř]]
 
 ## D'où nous le savons
 

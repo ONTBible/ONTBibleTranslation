@@ -14,9 +14,9 @@
 
 ## Un nom de famille, ou presque
 
-Quatre hommes s'appellent ʾÈlqānāh dans cette lignée de la tribu de [[Lewi|Léwī]]. Le premier est un [[ʾElqanah-fils-de-Qoraḥ|fils de Qořaḥ]]. Le plus connu, le dernier, est le père de [[Shemuʾel|Shəmūʾél]]. Celui-ci vient entre eux.
+Quatre hommes s'appellent ʾÈlqānāh dans cette lignée de la tribu de [[Lewi|Léwī]]. Le premier est un [[ʾElqanah-fils-de-Qoraḥ|fils de Qořaḥ]]. Le plus connu, le dernier, est le père de [[Shemuʾel|ShəmūʾÉl]]. Celui-ci vient entre eux.
 
-Il a pour fils [[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay]] (*1 Chroniques* 6:10 (6:25)). Son père est [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] dans une liste, [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]] dans l'autre (*1 Chroniques* 6:21 (6:36)). C'est sans doute le même homme sous deux noms, mais rien ne le prouve.
+Il a pour fils [[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay]] (*1 Chroniques* 6:10 (6:25)). Son père est [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] dans une liste, [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl]] dans l'autre (*1 Chroniques* 6:21 (6:36)). C'est sans doute le même homme sous deux noms, mais rien ne le prouve.
 
 ## Voir aussi
 

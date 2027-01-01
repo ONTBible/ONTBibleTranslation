@@ -12,7 +12,7 @@ Une chose était là, on ne la voyait pas, et la voici sous les yeux. Elle est (
 
 [[Kefaʾ|Kéfāʾ]] dit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qu'**ʾĔlohīm** l'a relevé le troisième jour « *et lui a donné de devenir* emfanēs » (*Actes* 10:40). ==Pas à tout le peuple==, précise-t-il aussitôt, mais à des témoins qui ont mangé et bu avec lui.
 
-L'autre emploi cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *je suis devenu* emfanēs *pour ceux qui ne m'interrogeaient pas* » (*Romains* 10:20). L'hébreu a ici *nidřashtī*, du verbe « chercher » : je me suis laissé chercher (*Ésaïe* 65:1). Le grec passe de la recherche à la vue.
+L'autre emploi cite [[Yeshaʿyahu|YəshaʿYāhū]] : « *je suis devenu* emfanēs *pour ceux qui ne m'interrogeaient pas* » (*Romains* 10:20). L'hébreu a ici *nidřashtī*, du verbe « chercher » : je me suis laissé chercher (*Ésaïe* 65:1). Le grec passe de la recherche à la vue.
 
 ## D'où nous le savons
 

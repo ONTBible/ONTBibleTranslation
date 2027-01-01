@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Le conseil veut faire mourir les **shəlīḥīm**. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], qui enseigne la *Tōřāh*, se lève et conseille de les laisser. Si l'affaire vient des hommes, elle se défera. Si elle vient d'**ʾĔlohīm**, on ne pourra pas la défaire. Il ajoute cette crainte : « *que vous ne soyez trouvés* theomakhoi » (*Actes* 5:39).
+Le conseil veut faire mourir les **shəlīḥīm**. [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], qui enseigne la *Tōřāh*, se lève et conseille de les laisser. Si l'affaire vient des hommes, elle se défera. Si elle vient d'**ʾĔlohīm**, on ne pourra pas la défaire. Il ajoute cette crainte : « *que vous ne soyez trouvés* theomakhoi » (*Actes* 5:39).
 
 (*theomakhos* / θεομάχος) unit *theos* et *makhomai*, « se battre » : celui qui se bat contre **ʾĔlohīm**. Les Grecs avaient ce mot pour les Géants.
 

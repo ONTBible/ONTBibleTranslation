@@ -1,4 +1,4 @@
-# ʾĂḥīnoʿam de Yizřəʿèʾl
+# ʾĂḥīnoʿam de YizřəʿÈʾl
 
 ## Prononciation
 
@@ -13,9 +13,9 @@
 
 (*ʾĂḥīnoʿam* / אֲחִינֹעַם) Ce nom veut dire « mon frère est délice ». La femme de [[Shaʾul-fils-de-Qish|Shāʾūl]] le portait aussi.
 
-## Une femme de Yizřəʿèʾl
+## Une femme de YizřəʿÈʾl
 
-[[Dawid|Dāwid]] l'épouse quand il vit encore au désert, poursuivi par [[Shaʾul-fils-de-Qish|Shāʾūl]]. Un seul verset le raconte, juste après son mariage avec [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1 Samuel* 25:43). On ne connaît ni son père ni sa famille, seulement sa ville. Plusieurs lieux s'appellent Yizřəʿèʾl. L'un d'eux est dans les montagnes de [[Yehudah|Yəhūdāh]], dans la même liste que [[Karmel|Kařmèl]], la ville d'[[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*Josué* 15:55-56). C'est peut-être le sien.
+[[Dawid|Dāwid]] l'épouse quand il vit encore au désert, poursuivi par [[Shaʾul-fils-de-Qish|Shāʾūl]]. Un seul verset le raconte, juste après son mariage avec [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1 Samuel* 25:43). On ne connaît ni son père ni sa famille, seulement sa ville. Plusieurs lieux s'appellent YizřəʿÈʾl. L'un d'eux est dans les montagnes de [[Yehudah|Yəhūdāh]], dans la même liste que [[Karmel|Kařmèl]], la ville d'[[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*Josué* 15:55-56). C'est peut-être le sien.
 
 ## Emmenée, puis reprise
 

@@ -10,7 +10,7 @@
 
 *Fobos*, c'est la peur. Avec le *a-* qui veut dire « sans », et la terminaison qui dit la manière, on a (*afobōs* / ἀφόβως) : sans avoir peur.
 
-Pour [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], c'est la vie d'un peuple que l'ennemi ne menace plus : arraché à sa main, il peut servir **ʾĔlohīm** *afobōs* (*Luc* 1:74). [[Shaʾul-de-Tarsos|Shāʾūl]] le demande pour [[Timoteos|Timotheos]], qui doit passer à [[Korinthos]] : « *veillez à ce qu'il soit* afobōs *chez vous* » (*1 Corinthiens* 16:10). Cette fois, ce sont les hôtes qui pourraient faire peur.
+Pour [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], c'est la vie d'un peuple que l'ennemi ne menace plus : arraché à sa main, il peut servir **ʾĔlohīm** *afobōs* (*Luc* 1:74). [[Shaʾul-de-Tarsos|Shāʾūl]] le demande pour [[Timoteos|Timotheos]], qui doit passer à [[Korinthos]] : « *veillez à ce qu'il soit* afobōs *chez vous* » (*1 Corinthiens* 16:10). Cette fois, ce sont les hôtes qui pourraient faire peur.
 
 ### Quand il faudrait craindre
 

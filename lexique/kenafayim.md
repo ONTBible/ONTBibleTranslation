@@ -11,7 +11,7 @@
 
 Des *səřāfīm* se tiennent au-dessus d'**ʾĂdonāy**, assis sur son trône : « *six* kənāfayim, *six* kənāfayim *pour chacun* » (*kənāfayim* / כְּנָפַיִם), *Ésaïe* 6:2.
 
-La fin du mot étonne. *-ayim* est la marque de ce qui va par deux, comme les mains ou les yeux. Un oiseau a deux ailes. Mais l'hébreu garde cette marque quand il y en a six, ou quatre, comme chez les vivants que voit Yəḥèzqéʾl (*Ézéchiel* 1:6).
+La fin du mot étonne. *-ayim* est la marque de ce qui va par deux, comme les mains ou les yeux. Un oiseau a deux ailes. Mais l'hébreu garde cette marque quand il y en a six, ou quatre, comme chez les vivants que voit YəḥèzqÉʾl (*Ézéchiel* 1:6).
 
 Un autre pluriel existe, *kanfōth*. Il ne sert jamais pour une aile. Il dit les quatre coins d'un vêtement (*Deutéronome* 22:12), ou ceux de l'**ʾèřèts** (*Ésaïe* 11:12).
 

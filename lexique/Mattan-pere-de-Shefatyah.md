@@ -1,4 +1,4 @@
-# Mattān, père de Shəfatyāh
+# Mattān, père de ShəfatYāh
 
 ## Prononciation
 
@@ -13,13 +13,13 @@
 
 ## Un père parmi quatre
 
-Quatre hommes demandent la mort de [[Yirmeyahu|Yiřməyāhū]], et chacun est nommé avec son père. Le premier est [[Shefatyah-fils-de-Mattan|Shəfatyāh]], « *fils de Mattān* » (*Jérémie* 38:1). On ne sait rien d'autre du père.
+Quatre hommes demandent la mort de [[Yirmeyahu|YiřməYāhū]], et chacun est nommé avec son père. Le premier est [[Shefatyah-fils-de-Mattan|ShəfatYāh]], « *fils de Mattān* » (*Jérémie* 38:1). On ne sait rien d'autre du père.
 
 Bien plus tôt, un autre [[Mattan-kohen-du-Baʿal|Mattān]] était **kohén** de [[Baʿal]] à [[Yerushalayim|Yəřūshālayim]] ; on l'avait tué devant ses autels (*2 Rois* 11:18).
 
 ## Voir aussi
 
-Son fils : [[Shefatyah-fils-de-Mattan|Shəfatyāh]].
+Son fils : [[Shefatyah-fils-de-Mattan|ShəfatYāh]].
 
 ## Le même nom
 

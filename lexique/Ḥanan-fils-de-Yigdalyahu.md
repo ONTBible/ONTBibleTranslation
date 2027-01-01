@@ -1,4 +1,4 @@
-# Ḥānān, fils de Yigdalyāhū
+# Ḥānān, fils de YigdalYāhū
 
 ## Prononciation
 
@@ -13,13 +13,13 @@
 
 ## La salle de ses fils
 
-La maison de **YHWH** était entourée de salles. L'une d'elles s'appelait « *la salle des fils de Ḥānān* » (*Jérémie* 35:4). C'est là que [[Yirmeyahu|Yiřməyāhū]] fait asseoir les [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] et leur offre du vin, qu'ils refusent.
+La maison de **YHWH** était entourée de salles. L'une d'elles s'appelait « *la salle des fils de Ḥānān* » (*Jérémie* 35:4). C'est là que [[Yirmeyahu|YiřməYāhū]] fait asseoir les [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] et leur offre du vin, qu'ils refusent.
 
 « Fils » peut désigner ses enfants, ou des élèves réunis autour de lui. Il fallait en tout cas être respecté pour avoir une salle à cet endroit, juste à côté de celle des **sāřīm**, les hauts responsables du royaume.
 
 ## Voir aussi
 
-Sa maison : [[Yigdalyahu|Yigdalyāhū]] son père.
+Sa maison : [[Yigdalyahu|YigdalYāhū]] son père.
 
 ## Le même nom
 
@@ -27,7 +27,7 @@ Neuf autres personnes le portent.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, ancêtre de serviteurs du temple]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, beau-père de Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, chef nommé après Pəlatyāh]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, chef nommé après PəlatYāh]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, enfant de Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, fils d'ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, fils de Shāshāq]]

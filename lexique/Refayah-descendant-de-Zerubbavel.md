@@ -1,4 +1,4 @@
-# Řəfāyāh, descendant de Zəřubbāvèl
+# ŘəfāYāh, descendant de Zəřubbāvèl
 
 ## Prononciation
 
@@ -10,25 +10,25 @@
 
 ## Le **Shém**
 
-(*Řəfāyāh* / רְפָיָה). Le nom veut dire « Yāh a guéri ». *Yāh* est une forme courte de **YHWH**.
+(*ŘəfāYāh* / רְפָיָה). Le nom veut dire « Yāh a guéri ». *Yāh* est une forme courte de **YHWH**.
 
-## « *Les fils de Řəfāyāh* »
+## « *Les fils de ŘəfāYāh* »
 
-Dans la liste de la maison de [[Dawid|Dāwid]], après le retour de [[Bavel|Bāvèl]], Řəfāyāh ouvre une suite de quatre familles : la sienne, puis celles de [[ʾArnan|ʾAřnān]], de [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] et de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chroniques* 3:21). Ses fils sont annoncés, mais leurs noms manquent. Est-il un fils de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], cité au début du verset, ou un cousin ? La phrase laisse les deux lectures ouvertes.
+Dans la liste de la maison de [[Dawid|Dāwid]], après le retour de [[Bavel|Bāvèl]], ŘəfāYāh ouvre une suite de quatre familles : la sienne, puis celles de [[ʾArnan|ʾAřnān]], de [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]] et de [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]] (*1 Chroniques* 3:21). Ses fils sont annoncés, mais leurs noms manquent. Est-il un fils de [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], cité au début du verset, ou un cousin ? La phrase laisse les deux lectures ouvertes.
 
 ## Voir aussi
 
-Sa maison : [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] son père.
+Sa maison : [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]] son père.
 
-Ses frères : [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] et [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]].
+Ses frères : [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]], [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]] et [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh, fils de Tōlāʿ]]
-- [[Refayah-fils-de-Yishʿi|Řəfāyāh, fils de Yishʿī]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh, fils de Ḥūř]]
+- [[Refayah-fils-de-Tolaʿ|ŘəfāYāh, fils de Tōlāʿ]]
+- [[Refayah-fils-de-Yishʿi|ŘəfāYāh, fils de Yishʿī]]
+- [[Refayah-fils-de-Ḥur|ŘəfāYāh, fils de Ḥūř]]
 
 ## D'où nous le savons
 

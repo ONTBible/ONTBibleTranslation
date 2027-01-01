@@ -14,7 +14,7 @@
 
 ## Deux hommes pour un chantier
 
-Le peuple est au désert. **YHWH** veut une tente où demeurer au milieu de lui. Il choisit d'abord [[Betsalʾel|Bətsalʾél]], de la tribu de [[Yehudah|Yəhūdāh]], puis il ajoute : « *Voici, j'ai mis avec lui ʾOhŏlīʾāv, fils d'[[ʾAḥisamakh|ʾĂḥīsāmākh]]* » (*Exode* 31:6).
+Le peuple est au désert. **YHWH** veut une tente où demeurer au milieu de lui. Il choisit d'abord [[Betsalʾel|BətsalʾÉl]], de la tribu de [[Yehudah|Yəhūdāh]], puis il ajoute : « *Voici, j'ai mis avec lui ʾOhŏlīʾāv, fils d'[[ʾAḥisamakh|ʾĂḥīsāmākh]]* » (*Exode* 31:6).
 
 ʾOhŏlīʾāv est de la tribu de [[Dan|Dān]]. Il sait graver, tisser des dessins et broder, avec des fils violets, pourpres et rouges et du lin fin (*Exode* 38:23).
 

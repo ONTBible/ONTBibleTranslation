@@ -13,9 +13,9 @@ Payer pour qu'un captif sorte, reprendre un gage : le verbe (*lutroomai* / λυ�
 
 ### Deux verbes hébreux
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, il est fréquent : 51 emplois comparés. Vingt rendent *pādāh*, racheter contre un prix. Vingt-cinq rendent *gāʾal*, le verbe du *goʾél*, le parent qui rachète les siens. ==Ce n'est plus seulement de l'argent, c'est un lien de famille.== **YHWH** le dit à [[Yisraʾel|Yisřāʾél]] esclave : « *je vous rachèterai à bras étendu* » (*Exode* 6:6). Aucun prix n'est nommé.
+Dans la Septante, la traduction grecque de la Bible hébraïque, il est fréquent : 51 emplois comparés. Vingt rendent *pādāh*, racheter contre un prix. Vingt-cinq rendent *gāʾal*, le verbe du *goʾél*, le parent qui rachète les siens. ==Ce n'est plus seulement de l'argent, c'est un lien de famille.== **YHWH** le dit à [[Yisraʾel|YisřāʾÉl]] esclave : « *je vous rachèterai à bras étendu* » (*Exode* 6:6). Aucun prix n'est nommé.
 
-Sur la route, deux disciples déçus parlent de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avec cet espoir-là : « *nous espérions que c'était lui qui allait* lutrousthai [[Yisraʾel|Yisřāʾél]] » (*Luc* 24:21).
+Sur la route, deux disciples déçus parlent de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avec cet espoir-là : « *nous espérions que c'était lui qui allait* lutrousthai [[Yisraʾel|YisřāʾÉl]] » (*Luc* 24:21).
 
 [[Kefaʾ|Kéfāʾ]] garde l'image du paiement, mais il change la monnaie : « *ce n'est pas par des choses périssables, argent ou or, que vous* elutrōthēte » (*1 Pierre* 1:18). La suite nomme le sang de l'Oint.
 

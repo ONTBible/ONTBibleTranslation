@@ -20,7 +20,7 @@ C'est un petit royaume d'[[ʾAram|ʾĂřām]], au pied du [[Ḥermon|Ḥèřmōn
 
 ## Un royaume resté au milieu
 
-Bien avant, [[Yisraʾel|Yisřāʾél]] avait pris les terres autour de Maʿăkhāh. Mais il n'en avait pas chassé les gens. Le royaume de [[Geshur|Gəshūř]] et celui de Maʿăkhāh, dit le texte, habitent « *au milieu de* [[Yisraʾel|Yisřāʾél]] *jusqu'à ce jour* » (*Josué* 13:13).
+Bien avant, [[Yisraʾel|YisřāʾÉl]] avait pris les terres autour de Maʿăkhāh. Mais il n'en avait pas chassé les gens. Le royaume de [[Geshur|Gəshūř]] et celui de Maʿăkhāh, dit le texte, habitent « *au milieu de* [[Yisraʾel|YisřāʾÉl]] *jusqu'à ce jour* » (*Josué* 13:13).
 
 Un homme de Maʿăkhāh est appelé « le Maʿăkhāthī ». Un des guerriers de [[Dawid|Dāwid]] vient d'une famille de là-bas (*2 Samuel* 23:34).
 

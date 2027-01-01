@@ -10,7 +10,7 @@
 
 Chez les Grecs, il y a un jour où l'élection d'un magistrat est proclamée devant tous. Ce moment s'appelle (*anadeixis* / ἀνάδειξις). Le mot sert aussi pour la cérémonie d'un couronnement et pour la dédicace d'un temple.
 
-[[Loukas|Lūqās]] l'emploie une fois, pour [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], qui vient de naître quelques lignes plus haut. L'enfant grandit, « *et il était dans les déserts jusqu'au jour de son* anadeixis *devant* [[Yisraʾel|Yisřāʾél]] » (*Luc* 1:80).
+[[Loukas|Lūqās]] l'emploie une fois, pour [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], qui vient de naître quelques lignes plus haut. L'enfant grandit, « *et il était dans les déserts jusqu'au jour de son* anadeixis *devant* [[Yisraʾel|YisřāʾÉl]] » (*Luc* 1:80).
 
 On peut entendre simplement le jour où il se montre. On peut entendre davantage : le jour où il est présenté au peuple, comme quelqu'un qui entre en charge.
 

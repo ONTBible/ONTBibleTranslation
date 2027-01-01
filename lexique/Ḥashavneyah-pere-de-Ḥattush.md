@@ -1,4 +1,4 @@
-# Ḥăshavnəyāh, père de Ḥattūsh
+# ḤăshavnəYāh, père de Ḥattūsh
 
 ## Prononciation
 
@@ -12,7 +12,7 @@
 
 ## Le **Shém**
 
-(*Ḥăshavnəyāh* / חֲשַׁבְנְיָה) réunit le verbe *ḥāshav*, penser, compter, et Yāh, une forme courte de **YHWH**.
+(*ḤăshavnəYāh* / חֲשַׁבְנְיָה) réunit le verbe *ḥāshav*, penser, compter, et Yāh, une forme courte de **YHWH**.
 
 ## Deux fois dans Néhémie
 
@@ -26,7 +26,7 @@ Son fils : [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]].
 
 Une autre personne le porte.
 
-- [[Ḥashavneyah-Lewi-qui-appelle-à-benir|Ḥăshavnəyāh, Léwī qui appelle à bénir]]
+- [[Ḥashavneyah-Lewi-qui-appelle-à-benir|ḤăshavnəYāh, Léwī qui appelle à bénir]]
 
 ## D'où nous le savons
 

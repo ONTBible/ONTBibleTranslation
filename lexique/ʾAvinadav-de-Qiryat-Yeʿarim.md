@@ -15,7 +15,7 @@
 
 Le coffre de **YHWH** revient de chez les [[Pelishtim|Pəlishtīm]], qui l'avaient pris au combat. À [[Bet-Shemesh|Béth Shèmèsh]], des gens meurent pour l'avoir regardé, et la ville n'en veut plus. Les hommes de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] viennent le chercher. Ils le déposent dans la maison d'ʾĂvīnādāv, sur la colline. Son fils [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]] est mis à part pour le garder (*1 Samuel* 7:1).
 
-Vingt ans passent, et tout [[Yisraʾel|Yisřāʾél]] soupire après **YHWH** (*1 Samuel* 7:2).
+Vingt ans passent, et tout [[Yisraʾel|YisřāʾÉl]] soupire après **YHWH** (*1 Samuel* 7:2).
 
 ## Le départ
 

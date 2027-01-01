@@ -18,9 +18,9 @@ Le camp y reste longtemps. C'est là que les gens de [[Givʿon|Givʿōn]] vienne
 
 ## Un **mèlèkh** fait et défait
 
-[[Shemuʾel|Shəmūʾél]] passe chaque année à Gilgāl pour juger les affaires du peuple (*1 Samuel* 7:16). C'est là qu'on fait [[Shaʾul-fils-de-Qish|Shāʾūl]] **mèlèkh**, dans la joie (*1 Samuel* 11:15).
+[[Shemuʾel|ShəmūʾÉl]] passe chaque année à Gilgāl pour juger les affaires du peuple (*1 Samuel* 7:16). C'est là qu'on fait [[Shaʾul-fils-de-Qish|Shāʾūl]] **mèlèkh**, dans la joie (*1 Samuel* 11:15).
 
-C'est là aussi que tout se brise. [[Shaʾul-fils-de-Qish|Shāʾūl]] attend [[Shemuʾel|Shəmūʾél]] sept jours. L'armée se disperse. Il offre lui-même l'**ʿolāh**, et [[Shemuʾel|Shəmūʾél]] arrive juste après (*1 Samuel* 13:8-10). Plus tard, [[Shemuʾel|Shəmūʾél]] y tue [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], le roi que [[Shaʾul-fils-de-Qish|Shāʾūl]] avait épargné (*1 Samuel* 15:33).
+C'est là aussi que tout se brise. [[Shaʾul-fils-de-Qish|Shāʾūl]] attend [[Shemuʾel|ShəmūʾÉl]] sept jours. L'armée se disperse. Il offre lui-même l'**ʿolāh**, et [[Shemuʾel|ShəmūʾÉl]] arrive juste après (*1 Samuel* 13:8-10). Plus tard, [[Shemuʾel|ShəmūʾÉl]] y tue [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], le roi que [[Shaʾul-fils-de-Qish|Shāʾūl]] avait épargné (*1 Samuel* 15:33).
 
 Quand [[Dawid|Dāwid]] rentre après la révolte de son fils, les gens de [[Yehudah|Yəhūdāh]] viennent l'attendre à Gilgāl (*2 Samuel* 19:16 (19:15)).
 
@@ -30,13 +30,13 @@ On y offrait encore des sacrifices bien plus tard. [[ʿAmos-naviʾ-venu-de-Teqoa
 
 ## Plusieurs Gilgāl
 
-Le nom était porté par plusieurs lieux. [[ʾEliyyahu|ʾÉliyyāhū]] et [[ʾElishaʿ|ʾĔlīshāʿ]] partent d'un Gilgāl et *descendent* à [[Bet-ʾEl|Béth-ʾÉl]] (*2 Rois* 2:1-2) : ce n'est sans doute pas celui du [[Yarden|Yařdén]], qui est beaucoup plus bas. *Josué* 12:23 parle d'un « *roi de gōyim, à Gilgāl* ». C'est peut-être un troisième lieu.
+Le nom était porté par plusieurs lieux. [[ʾEliyyahu|ʾÉliYYāhū]] et [[ʾElishaʿ|ʾĔlīshāʿ]] partent d'un Gilgāl et *descendent* à [[Bet-ʾEl|Béth-ʾÉl]] (*2 Rois* 2:1-2) : ce n'est sans doute pas celui du [[Yarden|Yařdén]], qui est beaucoup plus bas. *Josué* 12:23 parle d'un « *roi de gōyim, à Gilgāl* ». C'est peut-être un troisième lieu.
 
 Pour le Gilgāl du [[Yarden|Yařdén]], on a proposé un endroit à environ cinq kilomètres de l'ancienne [[Yeriḥo|Yəřīḥō]], près d'un bassin au nom ressemblant, Jiljuliyeh. Ce n'est pas prouvé.
 
 ## Voir aussi
 
-Ceux qui y passent : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Shemuʾel|Shəmūʾél]], [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Dawid|Dāwid]], [[Kimham|Kimhām]], [[ʾElishaʿ|ʾĔlīshāʿ]]. La ville d'à côté : [[Yeriḥo|Yəřīḥō]]. Le roi de l'autre Gilgāl : [[Goyyim|Gōyim]].
+Ceux qui y passent : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Shemuʾel|ShəmūʾÉl]], [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Dawid|Dāwid]], [[Kimham|Kimhām]], [[ʾElishaʿ|ʾĔlīshāʿ]]. La ville d'à côté : [[Yeriḥo|Yəřīḥō]]. Le roi de l'autre Gilgāl : [[Goyyim|Gōyim]].
 
 ## D'où nous le savons
 

@@ -12,7 +12,7 @@ On dispose de ce qui est à soi : on le range, on l'attribue, on le lègue. C'es
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le verbe hébreu placé dessous est tout autre : *kāřath*, « couper », 61 fois sur 68 emplois comparés. ==L'hébreu coupe une **bəřīth**, le grec la dispose.==
 
-*Hébreux* 8:10 cite ainsi *Jérémie* 31:33, où l'hébreu a *kāřath* : « *voici la* **Bəřīth** *que je* diathēsomai *pour la maison de* [[Yisraʾel|Yisřāʾél]] ».
+*Hébreux* 8:10 cite ainsi *Jérémie* 31:33, où l'hébreu a *kāřath* : « *voici la* **Bəřīth** *que je* diathēsomai *pour la maison de* [[Yisraʾel|YisřāʾÉl]] ».
 
 Sans *diathēkē* à côté, le verbe garde son sens large. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ceux qui sont restés avec lui : « *et moi, je* diatithemai *pour vous un règne, comme mon Père en a disposé un pour moi* » (*Luc* 22:29).
 

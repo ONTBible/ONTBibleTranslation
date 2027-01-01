@@ -12,7 +12,7 @@
 
 Sur la place du marché, le crieur annonce ce qui est à vendre : (*prokērussō* / προκηρύσσω). Le verbe est celui du héraut, *kērussō*, renforcé de *pro*. Ce *pro* peut vouloir dire « devant tous » ou « à l'avance ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] raconte dans une synagogue la venue de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et place juste avant elle [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], « prokēruxantos, *devant la face de son entrée, une* **təvīlāh** *de* metanoia *à tout le peuple de* [[Yisraʾel|Yisřāʾél]] » (*Actes* 13:24). Ici, les deux sens conviennent : il parle à tous, et ==il passe le premier==.
+[[Shaʾul-de-Tarsos|Shāʾūl]] raconte dans une synagogue la venue de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et place juste avant elle [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], « prokēruxantos, *devant la face de son entrée, une* **təvīlāh** *de* metanoia *à tout le peuple de* [[Yisraʾel|YisřāʾÉl]] » (*Actes* 13:24). Ici, les deux sens conviennent : il parle à tous, et ==il passe le premier==.
 
 ## D'où nous le savons
 

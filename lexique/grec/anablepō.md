@@ -22,7 +22,7 @@ L'homme de *Jean* 9 n'avait jamais rien vu, il était né aveugle. Il emploie po
 
 Certains versets laissent les deux sens ouverts. Un aveugle à demi guéri *anablepsas*, « ayant levé les yeux » ou « commençant à voir », dit apercevoir des hommes comme des arbres (*Marc* 8:24).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] raconte ainsi sa propre guérison. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] lui dit : « anablepson » ; « *et moi, à l'heure même, je levai les yeux sur lui* », ou bien « *je recouvrai la vue et le regardai* » (*Actes* 22:13). ==Son premier regard retrouvé tombe sur l'homme qui est venu le trouver.==
+[[Shaʾul-de-Tarsos|Shāʾūl]] raconte ainsi sa propre guérison. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] lui dit : « anablepson » ; « *et moi, à l'heure même, je levai les yeux sur lui* », ou bien « *je recouvrai la vue et le regardai* » (*Actes* 22:13). ==Son premier regard retrouvé tombe sur l'homme qui est venu le trouver.==
 
 ## D'où nous le savons
 

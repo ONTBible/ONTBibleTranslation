@@ -14,11 +14,11 @@
 
 ## Le cinquième de vingt-deux
 
-Mallūkh est un **kohén**, un homme qui sert au sanctuaire. Quand [[Zerubbavel|Zəřubbāvèl]] ramène un premier groupe de [[Bavel|Bāvèl]], vingt-deux chefs de **kohănīm** font la route. Mallūkh est le cinquième, entre [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]] et [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Néhémie* 12:2).
+Mallūkh est un **kohén**, un homme qui sert au sanctuaire. Quand [[Zerubbavel|Zəřubbāvèl]] ramène un premier groupe de [[Bavel|Bāvèl]], vingt-deux chefs de **kohănīm** font la route. Mallūkh est le cinquième, entre [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh]] et [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Néhémie* 12:2).
 
 Après lui, [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] dirige la famille. Dans ce verset, le nom de Mallūkh est écrit autrement, avec une lettre de plus, et la tradition de lecture en propose encore une autre forme (*Néhémie* 12:14).
 
-## Sur le document de Nəḥèmyāh
+## Sur le document de NəḥèmYāh
 
 Un Mallūkh scelle l'engagement du peuple, le neuvième des **kohănīm** (*Néhémie* 10:5 (10:4)). Beaucoup d'années ont passé depuis le retour. Il s'agit peut-être d'un petit-fils, ou de la famille qui signe du nom de son ancêtre.
 
@@ -31,7 +31,7 @@ Quatre autres personnes le portent.
 - [[Mallukh-de-la-famille-de-Bani|Mallūkh de la famille de Bānī]]
 - [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh de la famille de Ḥāřim]]
 - [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh, chef du peuple qui signe l'engagement]]
-- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, fils de Ḥăshavyāh]]
+- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, fils de ḤăshavYāh]]
 
 ## D'où nous le savons
 

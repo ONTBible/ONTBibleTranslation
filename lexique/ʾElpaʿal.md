@@ -27,7 +27,7 @@ Ses parents : [[Shaḥarayim|Shaḥăřayim]] son père et [[Ḥushim-femme-de-S
 
 Ses frères : [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]], [[Malkam|Malkām]], [[Yeʿuts|Yəʿūts]], [[Sakheyah|Sākhəyāh]], [[Mirmah|Miřmāh]] et [[ʾAvituv|ʾĂvītūv]].
 
-Ses enfants : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Ses enfants : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## D'où nous le savons
 

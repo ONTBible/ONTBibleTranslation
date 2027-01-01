@@ -20,11 +20,11 @@ Les rois portaient son nom : [[Merodakh-Balʾadan|Məřodakh Balʾădān]], [[ʾ
 
 ## Quand la ville tombe
 
-La Bible ne le nomme que pour parler de la chute de [[Bavel|Bāvèl]]. Une ville prise, c'est aussi son dieu qui perd la face. [[Yirmeyahu|Yiřməyāhū]] le fait crier parmi les nations : « [[Bavel|Bāvèl]] *est prise. Bél a honte, Məřodākh est abattu* » (*Jérémie* 50:2).
+La Bible ne le nomme que pour parler de la chute de [[Bavel|Bāvèl]]. Une ville prise, c'est aussi son dieu qui perd la face. [[Yirmeyahu|YiřməYāhū]] le fait crier parmi les nations : « [[Bavel|Bāvèl]] *est prise. Bél a honte, Məřodākh est abattu* » (*Jérémie* 50:2).
 
 Plus loin, **YHWH** dit qu'il viendra trouver Bél dans sa ville : « *je ferai sortir de sa bouche ce qu'il a englouti* » (*Jérémie* 51:44). [[Bavel|Bāvèl]] avait avalé des peuples. En hébreu, « ce qu'il a englouti » se dit *bilʿō*, et on y entend *Bél*.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] montre sa statue chargée sur des bêtes fatiguées : « *Bél s'est courbé* » (*Ésaïe* 46:1).
+[[Yeshaʿyahu|YəshaʿYāhū]] montre sa statue chargée sur des bêtes fatiguées : « *Bél s'est courbé* » (*Ésaïe* 46:1).
 
 ## Voir aussi
 

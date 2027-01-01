@@ -1,4 +1,4 @@
-# Naḥath, fils de Řəʿūʾél
+# Naḥath, fils de ŘəʿūʾÉl
 
 ## Prononciation
 
@@ -11,19 +11,19 @@
 
 (*Naḥath* / נַחַת). Le même mot existe en hébreu et veut dire « calme », « repos ». On le lit dans *Ecclésiaste* 4:6 : mieux vaut une poignée de repos que deux poignées de travail.
 
-## En tête des fils de Řəʿūʾél
+## En tête des fils de ŘəʿūʾÉl
 
-[[ʿEsaw|ʿÉsāw]] a deux fils qui lui donnent beaucoup de petits-enfants, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] et [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Naḥath est le premier nommé chez [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genèse* 36:13). Sa grand-mère est [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], fille de [[Yishmaʿeʾl|Yishmāʿéʾl]].
+[[ʿEsaw|ʿÉsāw]] a deux fils qui lui donnent beaucoup de petits-enfants, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] et [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]. Naḥath est le premier nommé chez [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] (*Genèse* 36:13). Sa grand-mère est [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], fille de [[Yishmaʿeʾl|YishmāʿÉʾl]].
 
 ## Un clan à son nom
 
 *Genèse* 36:17 l'appelle *ʾallūf*, c'est-à-dire chef de clan. Ses trois frères le sont aussi, « *au pays d'[[ʾEdom|ʾĔdōm]]* ». Dans cette famille, chaque fils a formé son propre groupe.
 
-La liste de *1 Chroniques* 1:37 garde le même ordre et commence elle aussi par lui. Des [[Lewi|Léwī]] porteront son nom bien plus tard, en [[Yisraʾel|Yisřāʾél]]. Ils sont d'une autre famille.
+La liste de *1 Chroniques* 1:37 garde le même ordre et commence elle aussi par lui. Des [[Lewi|Léwī]] porteront son nom bien plus tard, en [[Yisraʾel|YisřāʾÉl]]. Ils sont d'une autre famille.
 
 ## Voir aussi
 
-Sa maison : [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] son père.
+Sa maison : [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] son père.
 
 Ses frères : [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] et [[Mizzah|Mizzāh]].
 
@@ -31,7 +31,7 @@ Ses frères : [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾ
 
 Une autre personne le porte.
 
-- [[Naḥat-surveillant-sous-Ḥizqiyyahu|Naḥath, surveillant sous Ḥizqiyyāhū]]
+- [[Naḥat-surveillant-sous-Ḥizqiyyahu|Naḥath, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 

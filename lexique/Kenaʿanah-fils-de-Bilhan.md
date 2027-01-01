@@ -16,7 +16,7 @@
 
 Kənaʿănāh est le quatrième des sept fils de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 7:10).
 
-L'[[Kenaʿanah-pere-de-Tsidqiyyahu|autre Kənaʿănāh]] n'est connu que par son fils, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāh]]. Celui-ci se fabrique un jour des cornes de fer, pour annoncer au **mèlèkh** de [[Yisraʾel|Yisřāʾél]], le roi, qu'il va gagner la guerre (*1 Rois* 22:11).
+L'[[Kenaʿanah-pere-de-Tsidqiyyahu|autre Kənaʿănāh]] n'est connu que par son fils, [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāh]]. Celui-ci se fabrique un jour des cornes de fer, pour annoncer au **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], le roi, qu'il va gagner la guerre (*1 Rois* 22:11).
 
 ## Voir aussi
 
@@ -28,7 +28,7 @@ Ses frères : [[Yeʿush-fils-de-Bilhan|Yəʿūsh]], [[Binyamin-fils-de-Bilhan|Bi
 
 Une autre personne le porte.
 
-- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh, père de Tsidqiyyāhū]]
+- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh, père de TsidqiYYāhū]]
 
 ## D'où nous le savons
 

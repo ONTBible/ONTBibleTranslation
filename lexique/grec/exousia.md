@@ -30,7 +30,7 @@ La Septante met deux mots grecs sur ce seul mot hébreu : *arkhē* en *Genèse* 
 
 ### Un domaine, et non une faculté
 
-L'hébreu ne met pas la chose au même endroit. Quand [[Ḥizqiyyahu|Ḥizqiyyāhū]] ouvre ses trésors aux envoyés de [[Bavel|Bāvèl]], il ne leur cache rien « *dans sa maison et dans toute sa* mèmshālāh » (*ū-və-khol mèmshaltō* / וּבְכָל מֶמְשַׁלְתּוֹ), *2 Rois* 20:13. Et le psaume de la sortie de [[Mitsrayim|Mitsřayim]] le dit d'un peuple : « [[Yisraʾel|Yisřāʾél]], *ses* mèmshālōth » (*Yisřāʾél mamshəlōthāw* / יִשְׂרָאֵל מַמְשְׁלוֹתָיו), *Psaumes* 114:2.
+L'hébreu ne met pas la chose au même endroit. Quand [[Ḥizqiyyahu|ḤizqiYYāhū]] ouvre ses trésors aux envoyés de [[Bavel|Bāvèl]], il ne leur cache rien « *dans sa maison et dans toute sa* mèmshālāh » (*ū-və-khol mèmshaltō* / וּבְכָל מֶמְשַׁלְתּוֹ), *2 Rois* 20:13. Et le psaume de la sortie de [[Mitsrayim|Mitsřayim]] le dit d'un peuple : « [[Yisraʾel|YisřāʾÉl]], *ses* mèmshālōth » (*YisřāʾÉl mamshəlōthāw* / יִשְׂרָאֵל מַמְשְׁלוֹתָיו), *Psaumes* 114:2.
 
 Le mot hébreu désigne ==ce sur quoi l'autorité s'étend== : une maison, un territoire, un peuple. Le grec *exousia* désigne d'abord ==ce que porte celui qui l'exerce==. En passant de l'un à l'autre, le lecteur grec a reçu une faculté là où l'hébreu montrait une étendue. Un dernier verset, où la Septante écrit aussi *exousia*, en dit la borne : « *nul n'a de* shiltōn *sur le jour de la mort* » (*wə-ʾén shiltōn bə-yōm ha-māwèth* / וְאֵין שִׁלְטוֹן בְּיוֹם הַמָּוֶת), *Ecclésiaste* 8:8.
 

@@ -22,7 +22,7 @@
 
 Sa maison : [[Ḥuri|Ḥūřī]] son père.
 
-Ses enfants : [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] et [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
+Ses enfants : [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] et [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
 
 ## Le même nom
 
@@ -31,7 +31,7 @@ Quatre autres personnes le portent.
 - [[ʾAviḥayil-femme-d-ʾAvishur|ʾĂvīḥayil, femme d'ʾĂvīshūř]]
 - [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil, fille d'ʾĔlīʾāv]]
 - [[ʾAviḥayil-pere-d-ʾEster|ʾĂvīḥayil, père d'ʾÈstéř]]
-- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil, père de Tsūřīʾél]]
+- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil, père de TsūřīʾÉl]]
 
 ## D'où nous le savons
 

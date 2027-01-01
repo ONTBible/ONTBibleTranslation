@@ -13,7 +13,7 @@
 
 La Septante, la traduction grecque de la Bible hébraïque, lui a donné un emploi surprenant. Sur 70 emplois comparés, 47 rendent (*shèlèm* / שֶׁלֶם | *sōtērios* / σωτήριος), l'une des offrandes, qu'on appelle en français « offrande de paix ». Les Grecs avaient un usage voisin : *ta sōtēria*, au pluriel, étaient les offrandes qu'on faisait pour remercier d'avoir été délivré.
 
-Ailleurs, le mot rend neuf fois *yəshūʿāh*, « délivrance ». La lettre aux Éphésiens dit : « *recevez le casque du* sōtēriou » (*Éphésiens* 6:17). Chez [[Yeshaʿyahu|Yəshaʿyāhū]], c'est **YHWH** qui porte sur la tête un casque de *yəshūʿāh* (*Ésaïe* 59:17).
+Ailleurs, le mot rend neuf fois *yəshūʿāh*, « délivrance ». La lettre aux Éphésiens dit : « *recevez le casque du* sōtēriou » (*Éphésiens* 6:17). Chez [[Yeshaʿyahu|YəshaʿYāhū]], c'est **YHWH** qui porte sur la tête un casque de *yəshūʿāh* (*Ésaïe* 59:17).
 
 ## D'où nous le savons
 

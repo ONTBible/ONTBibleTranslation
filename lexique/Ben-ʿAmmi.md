@@ -28,7 +28,7 @@ Rashi, au onzième siècle, relevait déjà cette différence. L'aînée parle s
 
 « *C'est lui le père des fils de [[ʿAmmon|ʿAmmōn]], jusqu'à ce jour* » (*Genèse* 19:38). Le nom de l'enfant devient celui d'un peuple, qui vivra de l'autre côté du [[Yařdén]]. Il sera un voisin, et souvent un ennemi.
 
-Pourtant, quand [[Yisraʾel|Yisřāʾél]] passe près de chez eux, **YHWH** l'arrête. Ne les attaque pas, dit-il, je ne te donnerai rien de leur pays : « *c'est aux fils de* [[Lōt]] *que je l'ai donné en possession* » (*Deutéronome* 2:19).
+Pourtant, quand [[Yisraʾel|YisřāʾÉl]] passe près de chez eux, **YHWH** l'arrête. Ne les attaque pas, dit-il, je ne te donnerai rien de leur pays : « *c'est aux fils de* [[Lōt]] *que je l'ai donné en possession* » (*Deutéronome* 2:19).
 
 ==Ce qui a commencé dans une grotte a reçu une terre, et personne n'a le droit de la leur prendre.==
 

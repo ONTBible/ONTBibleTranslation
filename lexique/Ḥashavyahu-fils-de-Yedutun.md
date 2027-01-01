@@ -1,4 +1,4 @@
-# Ḥăshavyāhū, fils de Yədūthūn
+# ḤăshavYāhū, fils de Yədūthūn
 
 ## Prononciation
 
@@ -12,24 +12,24 @@
 
 ## Le **Shém**
 
-(*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) veut dire « Yāhū a tenu compte ». *Yāhū* est une forme courte de **YHWH**.
+(*ḤăshavYāhū* / חֲשַׁבְיָהוּ) veut dire « Yāhū a tenu compte ». *Yāhū* est une forme courte de **YHWH**.
 
 ## On annonce six, on en lit cinq
 
-La liste des fils de [[Yedutun|Yədūthūn]] se termine par « *six* ». Mais l'hébreu ne donne que cinq noms, et Ḥăshavyāhū est le quatrième (*1 Chroniques* 25:3). Il manque quelqu'un. Plus loin, au dixième tour, paraît un certain [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]] que le chapitre n'avait pas encore nommé (*1 Chroniques* 25:17). C'est peut-être lui, le sixième fils. Ḥăshavyāhū, lui, reçoit le douzième tour, à la moitié exacte des vingt-quatre (*1 Chroniques* 25:19).
+La liste des fils de [[Yedutun|Yədūthūn]] se termine par « *six* ». Mais l'hébreu ne donne que cinq noms, et ḤăshavYāhū est le quatrième (*1 Chroniques* 25:3). Il manque quelqu'un. Plus loin, au dixième tour, paraît un certain [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]] que le chapitre n'avait pas encore nommé (*1 Chroniques* 25:17). C'est peut-être lui, le sixième fils. ḤăshavYāhū, lui, reçoit le douzième tour, à la moitié exacte des vingt-quatre (*1 Chroniques* 25:19).
 
 ## Voir aussi
 
 Sa maison : [[Yedutun|Yədūthūn]] son père.
 
-Ses frères : [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]], [[Gedalyahu-fils-de-Yedutun|Gədalyāhū]], [[Tseri|Tsəřī]] et [[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]].
+Ses frères : [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]], [[Gedalyahu-fils-de-Yedutun|GədalYāhū]], [[Tseri|Tsəřī]] et [[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Ḥashavyahu-de-la-famille-de-Ḥevron|Ḥăshavyāhū de la famille de Ḥèvřōn]]
-- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Ḥăshavyāhū, chef des Ləwiyyim sous Yoʾshiyyāhū]]
+- [[Ḥashavyahu-de-la-famille-de-Ḥevron|ḤăshavYāhū de la famille de Ḥèvřōn]]
+- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|ḤăshavYāhū, chef des Ləwiyyim sous YoʾshiYYāhū]]
 
 ## D'où nous le savons
 

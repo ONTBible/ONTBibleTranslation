@@ -41,7 +41,7 @@ Et *ʿéqèv*, « parce que », est de la racine du talon, celle de [[Yaʿaqov
 
 ## Quarante-cinq ans après
 
-[[Yisraʾel|Yisřāʾél]] est entré dans le pays. Kālév vient trouver [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] : « *j'ai aujourd'hui quatre-vingt-cinq ans ; ma force est aujourd'hui ce qu'elle était le jour où [[Mosheh|Moshèh]] m'envoya* » (*Josué* 14:10-11). Et il demande ==la montagne même== qui avait fait peur : « *donne-moi cette montagne ; les [[ʿAnaqim|ʿĂnāqīm]] y sont, et des villes grandes et fortifiées ; peut-être* **YHWH** *sera-t-il avec moi* » (14:12).
+[[Yisraʾel|YisřāʾÉl]] est entré dans le pays. Kālév vient trouver [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] : « *j'ai aujourd'hui quatre-vingt-cinq ans ; ma force est aujourd'hui ce qu'elle était le jour où [[Mosheh|Moshèh]] m'envoya* » (*Josué* 14:10-11). Et il demande ==la montagne même== qui avait fait peur : « *donne-moi cette montagne ; les [[ʿAnaqim|ʿĂnāqīm]] y sont, et des villes grandes et fortifiées ; peut-être* **YHWH** *sera-t-il avec moi* » (14:12).
 
 Il reçoit [[Ḥevron|Ḥèvřōn]]. Et il en chasse ==les trois mêmes noms== : [[Sheshay|Shéshay]], [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]] et [[Talmay-fils-de-ʿAnaq|Talmay]], les enfants d'[[ʿAnaq|ʿĂnāq]] (*Josué* 15:14). Les noms que les explorateurs avaient rapportés de [[Ḥevron|Ḥèvřōn]], quarante-cinq ans plus tôt, sont ceux qu'il en chasse.
 

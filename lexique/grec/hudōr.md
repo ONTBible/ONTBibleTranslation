@@ -28,7 +28,7 @@ La deuxième lettre de [[Kefaʾ|Kéfāʾ]] remonte à ce temps-là. Elle parle d
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à la femme du puits qu'il pourrait lui donner de l'« hudōr *vivant* » (*Jean* 4:10). Elle pense à une eau qu'on puise : « *tu n'as rien pour puiser, et le puits est profond* » (*Jean* 4:11). L'expression a en effet un sens ordinaire. En creusant dans une vallée, les serviteurs de [[Yitsḥaq|Yitsḥāq]] trouvent « *un puits d'eaux vives* », *mayim ḥayyīm* (*Genèse* 26:19).
 
-Elle a aussi un sens plus haut. Chez [[Yirmeyahu|Yiřməyāhū]], **YHWH** se nomme lui-même « *source d'eaux vives* », que son peuple a quittée pour des citernes fendues (*Jérémie* 2:13). Dans *Jean*, l'eau promise devient en celui qui la boit « *une source* d'hudatos *jaillissant pour une vie de l'âge* » (*Jean* 4:14).
+Elle a aussi un sens plus haut. Chez [[Yirmeyahu|YiřməYāhū]], **YHWH** se nomme lui-même « *source d'eaux vives* », que son peuple a quittée pour des citernes fendues (*Jérémie* 2:13). Dans *Jean*, l'eau promise devient en celui qui la boit « *une source* d'hudatos *jaillissant pour une vie de l'âge* » (*Jean* 4:14).
 
 ### L'eau et la Řūaḥ
 

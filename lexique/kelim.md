@@ -8,7 +8,7 @@
 
 ## Ce que le pluriel dit
 
-On vient de tirer au sort le premier **mèlèkh** d'Yisřāʾél, et il a disparu. **YHWH** dit où il est : « *le voici, caché du côté des* kélīm » (*kélīm* / כֵּלִים), *1 Samuel* 10:22. On court, et l'on ramène Shāʾūl, plus grand que tous.
+On vient de tirer au sort le premier **mèlèkh** d'YisřāʾÉl, et il a disparu. **YHWH** dit où il est : « *le voici, caché du côté des* kélīm » (*kélīm* / כֵּלִים), *1 Samuel* 10:22. On court, et l'on ramène Shāʾūl, plus grand que tous.
 
 Ici, les *kélīm* sont les bagages. Le pluriel réunit toutes sortes de choses sans les nommer.
 

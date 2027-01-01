@@ -1,4 +1,4 @@
-# Tsəfanyāh, fils de Taḥath
+# TsəfanYāh, fils de Taḥath
 
 ## Prononciation
 
@@ -11,34 +11,34 @@
 
 ## Le **Shém**
 
-(*Tsəfanyāh* / צְפַנְיָה) veut dire « Yāh a mis à l'abri ». *Yāh* est une forme courte de **YHWH**.
+(*TsəfanYāh* / צְפַנְיָה) veut dire « Yāh a mis à l'abri ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un ancêtre du chanteur Hémān
 
-[[Heman-le-chanteur|Hémān]] chante devant la tente au temps de [[Dawid|Dāwid]]. Pour dire qui il est, le livre remonte de père en père jusqu'à [[Lewi-fils-de-Yaʿaqov|Léwī]]. Tsəfanyāh est un de ces pères. Il vient entre [[ʿUzziyyah-fils-d-ʾUriʾel|ʿĂzařyāh]], son fils, et [[Taḥat-fils-d-ʾAssir|Taḥath]], son père (*1 Chroniques* 6:21-22 (6:36-37)).
+[[Heman-le-chanteur|Hémān]] chante devant la tente au temps de [[Dawid|Dāwid]]. Pour dire qui il est, le livre remonte de père en père jusqu'à [[Lewi-fils-de-Yaʿaqov|Léwī]]. TsəfanYāh est un de ces pères. Il vient entre [[ʿUzziyyah-fils-d-ʾUriʾel|ʿĂzařYāh]], son fils, et [[Taḥat-fils-d-ʾAssir|Taḥath]], son père (*1 Chroniques* 6:21-22 (6:36-37)).
 
-Une autre liste du même chapitre descend dans l'autre sens. À cette place, elle écrit [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]] (*1 Chroniques* 6:9 (6:24)). Est-ce le même homme sous un autre nom, ou un frère ? Les deux noms n'ont rien de commun, et le texte ne l'explique pas.
+Une autre liste du même chapitre descend dans l'autre sens. À cette place, elle écrit [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl]] (*1 Chroniques* 6:9 (6:24)). Est-ce le même homme sous un autre nom, ou un frère ? Les deux noms n'ont rien de commun, et le texte ne l'explique pas.
 
 ## Voir aussi
 
 Sa maison : [[Taḥat-fils-d-ʾAssir|Taḥath]] son père.
 
-Son fils : [[ʿUzziyyah-fils-d-ʾUriʾel|ʿĂzařyāh]].
+Son fils : [[ʿUzziyyah-fils-d-ʾUriʾel|ʿĂzařYāh]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Tsefanyah|Tsəfanyāh, fils de Kūshī]]
-- [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh, fils de Maʿăséyāh]]
-- [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh, père de Yoʾshiyyāh]]
+- [[Tsefanyah|TsəfanYāh, fils de Kūshī]]
+- [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh, fils de MaʿăséYāh]]
+- [[Tsefanyah-pere-de-Yoʾshiyyah|TsəfanYāh, père de YoʾshiYYāh]]
 
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît une fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צְפַנְיָה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 6846.
-- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste ne fait qu'un seul homme de Tsəfanyāh et d'ʾŪřīʾél.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste ne fait qu'un seul homme de TsəfanYāh et d'ʾŪřīʾÉl.
 
 ## Source
 

@@ -10,7 +10,7 @@ Vers la neuvième heure, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crie d'une voix fort
 
 C'est le début d'un psaume, qui répète lui aussi *ʾélī ʾélī* (*Psaumes* 22:2 (22:1)). *Marc* 15:34 écrit le même cri *elōi*, à l'araméenne.
 
-Quelques-uns de ceux qui se tiennent là comprennent autrement : « *Il appelle* [[ʾEliyyahu|ʾÉliyyāhū]], *celui-là* » (*Matthieu* 27:47). ==À l'oreille, *ēli* est tout près de ce **shém**.==
+Quelques-uns de ceux qui se tiennent là comprennent autrement : « *Il appelle* [[ʾEliyyahu|ʾÉliYYāhū]], *celui-là* » (*Matthieu* 27:47). ==À l'oreille, *ēli* est tout près de ce **shém**.==
 
 ## D'où nous le savons
 

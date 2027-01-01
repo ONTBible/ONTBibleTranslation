@@ -12,13 +12,13 @@
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) veut dire « Dieu rétablit », Dieu remet en place.
 
-## Une pièce prêtée à Tōviyyāh
+## Une pièce prêtée à TōviYYāh
 
-Dans la maison de Dieu, des pièces servent à ranger le grain, le vin nouveau, l'huile et l'encens. Le **kohén** ʾÈlyāshīv en est responsable. Mais il est proche de [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], un adversaire de la réparation du mur. Il lui aménage une grande pièce, à l'endroit même des réserves (*Néhémie* 13:4-5).
+Dans la maison de Dieu, des pièces servent à ranger le grain, le vin nouveau, l'huile et l'encens. Le **kohén** ʾÈlyāshīv en est responsable. Mais il est proche de [[Toviyyah-l-ʿAmmoni|TōviYYāh]], un adversaire de la réparation du mur. Il lui aménage une grande pièce, à l'endroit même des réserves (*Néhémie* 13:4-5).
 
 ## Les meubles dehors
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] n'est pas là : il est retourné auprès du roi. Quand il revient, il comprend ce qu'ʾÈlyāshīv a fait (*Néhémie* 13:7). « *Je jetai tous les objets de la maison de [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] dehors, hors de la pièce* » (*Néhémie* 13:8). Puis il y fait remettre les offrandes et l'encens.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] n'est pas là : il est retourné auprès du roi. Quand il revient, il comprend ce qu'ʾÈlyāshīv a fait (*Néhémie* 13:7). « *Je jetai tous les objets de la maison de [[Toviyyah-l-ʿAmmoni|TōviYYāh]] dehors, hors de la pièce* » (*Néhémie* 13:8). Puis il y fait remettre les offrandes et l'encens.
 
 Le [[ʾElyashiv-fils-de-Yoyaqim|grand kohén]] de cette époque s'appelle aussi [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]. Est-ce lui ? Le livre dit ici seulement « *le **kohén*** », et ne tranche pas.
 
@@ -30,7 +30,7 @@ Huit autres personnes le portent.
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv de la seconde famille de Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, chanteur marié à une étrangère]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, fils de Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, fils de ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, fils de ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén du onzième tour]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, père de Yəhōḥānān]]
 - [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv, qui bâtit la porte des Brebis]]

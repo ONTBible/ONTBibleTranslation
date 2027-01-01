@@ -11,7 +11,7 @@
 
 *Sunetos* se dit d'une personne qui comprend. Le verbe (*sunetizō* / συνετίζω), c'est rendre quelqu'un capable de comprendre. Les exemples que donne le dictionnaire viennent tous de la Bible grecque. « *Fais-moi comprendre* », demande le psaume (*Psaumes* 119:34). L'hébreu y a un verbe de la famille de **bīnāh**, le discernement.
 
-Près du Jardin, [[Mikhaʾel|Mīkhāʾél]] annonce à [[Shet|Shéth]] ce qui viendra aux derniers temps. Un peuple **qādōsh** se relèvera, et son **lév** mauvais lui sera ôté. « *Il leur sera donné un* **lév** sunetizomenē *au bien* » (*Apocalypse de Moïse*, chapitre 13). C'est donc ==un **lév** à qui l'on apprend à comprendre== ce qui est bien.
+Près du Jardin, [[Mikhaʾel|MīkhāʾÉl]] annonce à [[Shet|Shéth]] ce qui viendra aux derniers temps. Un peuple **qādōsh** se relèvera, et son **lév** mauvais lui sera ôté. « *Il leur sera donné un* **lév** sunetizomenē *au bien* » (*Apocalypse de Moïse*, chapitre 13). C'est donc ==un **lév** à qui l'on apprend à comprendre== ce qui est bien.
 
 ## D'où nous le savons
 

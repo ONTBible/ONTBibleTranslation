@@ -30,7 +30,7 @@ Le second est *lifné*, ==« à la face de »==. « *Voici, j'envoie mon* **m
 
 ### Les deux dans un seul verset
 
-L'appel de [[Yirmeyahu|Yiřməyāhū]] tient les deux mots ensemble. « *Avant que tu sortes du sein, je t'ai mis à part ;* **nāvīʾ** *pour les* **gōyim** *je t'ai donné* » (*ū-və-tèřèm tétséʾ mé-řèḥèm hiqdashtīkhā nāvīʾ la-gōyim nəthattīkhā* / וּבְטֶרֶם תֵּצֵא מֵרֶחֶם הִקְדַּשְׁתִּיךָ נָבִיא לַגּוֹיִם נְתַתִּיךָ), *Jérémie* 1:5.
+L'appel de [[Yirmeyahu|YiřməYāhū]] tient les deux mots ensemble. « *Avant que tu sortes du sein, je t'ai mis à part ;* **nāvīʾ** *pour les* **gōyim** *je t'ai donné* » (*ū-və-tèřèm tétséʾ mé-řèḥèm hiqdashtīkhā nāvīʾ la-gōyim nəthattīkhā* / וּבְטֶרֶם תֵּצֵא מֵרֶחֶם הִקְדַּשְׁתִּיךָ נָבִיא לַגּוֹיִם נְתַתִּיךָ), *Jérémie* 1:5.
 
 Le début du verset dit de même : « *avant que je te façonne dans le ventre, je t'ai connu* ». Le grec y met donc ==trois *pro*== : deux pour les deux *tèřèm*, et un caché dans *profētēs*, le nom du **nāvīʾ**. L'hébreu n'en a aucun. Il dit deux fois « pas encore », puis un nom qui ne parle pas de temps.
 

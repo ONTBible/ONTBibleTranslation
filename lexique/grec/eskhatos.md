@@ -27,7 +27,7 @@ Les disciples ont discuté en chemin pour savoir lequel était le plus grand. [[
 
 La Septante, la traduction grecque de la Bible hébraïque, met surtout *eskhatos* sur deux mots parents. L'un est (*ʾaḥăřīth* / אַחֲרִית | *eskhatos* / ἔσχατος), la fin, 29 fois sur 86. L'autre est *ʾaḥăřōn*, le dernier, 27 fois.
 
-Le premier entre dans une expression connue de l'hébreu : *bə-ʾaḥăřīth ha-yāmīm*, « à la fin des jours ». Alors, dit [[Yeshaʿyahu|Yəshaʿyāhū]], la montagne de la maison de **YHWH** sera établie en tête des montagnes (*Ésaïe* 2:2).
+Le premier entre dans une expression connue de l'hébreu : *bə-ʾaḥăřīth ha-yāmīm*, « à la fin des jours ». Alors, dit [[Yeshaʿyahu|YəshaʿYāhū]], la montagne de la maison de **YHWH** sera établie en tête des montagnes (*Ésaïe* 2:2).
 
 Les lettres reprennent ce langage, et parfois pour leur propre époque. **ʾĔlohīm** « *nous a parlé, à l'*eskhatou *de ces jours-ci, par un fils* » (*Hébreux* 1:2). L'évangile de *Jean* dit plutôt « *le dernier jour* », au singulier : celui où l'on sera relevé (*Jean* 6:39). Mais la même expression y désigne aussi, tout simplement, le dernier jour d'une fête (*Jean* 7:37).
 

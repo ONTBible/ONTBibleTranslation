@@ -13,15 +13,15 @@
 
 ## Les derniers mots d'un livre
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] est en exil depuis vingt-cinq ans. Sa ville a été prise. Dans une vision, il se retrouve sur une très haute montagne, et il voit comme une ville bâtie (*Ézéchiel* 40:1-2).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] est en exil depuis vingt-cinq ans. Sa ville a été prise. Dans une vision, il se retrouve sur une très haute montagne, et il voit comme une ville bâtie (*Ézéchiel* 40:1-2).
 
-On mesure tout devant lui. À la fin, on compte les portes : douze, une pour chaque tribu d'[[Yisraʾel|Yisřāʾél]] (48:31-34). Puis vient la dernière ligne du livre : « *Et le* **shém** *de la ville, dès ce jour : YHWH Shāmmāh* » (*YHWH Shāmmāh* / יְהוָה שָׁמָּה), *Ézéchiel* 48:35.
+On mesure tout devant lui. À la fin, on compte les portes : douze, une pour chaque tribu d'[[Yisraʾel|YisřāʾÉl]] (48:31-34). Puis vient la dernière ligne du livre : « *Et le* **shém** *de la ville, dès ce jour : YHWH Shāmmāh* » (*YHWH Shāmmāh* / יְהוָה שָׁמָּה), *Ézéchiel* 48:35.
 
 ==**YHWH** est là.== **sham|Shāmmāh**, c'est **shām**, « là », avec une petite terminaison. Le plus souvent, elle marque un mouvement : « vers là ». Ici, elle dit simplement « là ».
 
 ## Le nom d'une ville
 
-==C'est la ville qui s'appelle ainsi.== Et le livre a préparé ce nom. [[Yeḥezqeʾl|Yəḥèzqéʾl]] avait vu la **kāvōd** de **YHWH** quitter la ville (11:23). Il l'a vue revenir dans la maison (43:4). La ville prend le nom de ==celui qui est revenu y habiter==.
+==C'est la ville qui s'appelle ainsi.== Et le livre a préparé ce nom. [[Yeḥezqeʾl|YəḥèzqÉʾl]] avait vu la **kāvōd** de **YHWH** quitter la ville (11:23). Il l'a vue revenir dans la maison (43:4). La ville prend le nom de ==celui qui est revenu y habiter==.
 
 Aucun verset des chapitres 40 à 48 ne l'appelle [[Yerushalayim|Yəřūshālayim]]. Le nom ne paraît qu'une fois.
 

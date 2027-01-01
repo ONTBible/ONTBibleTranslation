@@ -26,9 +26,9 @@ Quatre-vingt-cinq **kohănīm** meurent ce jour-là. Puis la ville entière est 
 
 ## En vue de Yəřūshālayim
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] décrit une armée qui descend du septentrion, village après village. Nov est sa dernière halte. De là, l'ennemi agite la main contre la montagne de [[Tsiyyon|Tsiyyōn]] (*Ésaïe* 10:32). Si c'est bien la ville des **kohănīm**, elle était donc toute proche, sur une hauteur d'où l'on voit [[Yerushalayim|Yəřūshālayim]]. On n'a pas retrouvé l'endroit avec certitude.
+[[Yeshaʿyahu|YəshaʿYāhū]] décrit une armée qui descend du septentrion, village après village. Nov est sa dernière halte. De là, l'ennemi agite la main contre la montagne de [[Tsiyyon|Tsiyyōn]] (*Ésaïe* 10:32). Si c'est bien la ville des **kohănīm**, elle était donc toute proche, sur une hauteur d'où l'on voit [[Yerushalayim|Yəřūshālayim]]. On n'a pas retrouvé l'endroit avec certitude.
 
-Après l'exil, des gens de [[Binyamin|Binyāmin]] y habitent, entre [[ʿAnatot|ʿĂnāthōth]] et [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]] (*Néhémie* 11:32).
+Après l'exil, des gens de [[Binyamin|Binyāmin]] y habitent, entre [[ʿAnatot|ʿĂnāthōth]] et [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəYāh]] (*Néhémie* 11:32).
 
 ## Voir aussi
 

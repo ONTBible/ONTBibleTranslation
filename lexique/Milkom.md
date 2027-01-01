@@ -16,9 +16,9 @@ Ce peuple l'a peut-être nommé lui-même. Une pierre gravée, trouvée dans les
 
 Il entre dans le texte par [[Shelomoh|Shəlomoh]]. Le roi vieillit, ses femmes venues des nations tournent son **lév**, et il va ==après [[ʿAshtoret|ʿAshtořèth]], l'**ʾĕlohīm** des [[Tsidon|Tsīdonīm]], et après Milkom, l'horreur des [[ʿAmmon|ʿAmmōnīm]]== (*1 Rois* 11:5).
 
-Le narrateur choisit son mot : *shiqquts* (שִׁקֻּץ), ==ce dont on se détourne avec dégoût==. Il ne réfute pas le dieu ; il le qualifie. Plus loin, dans la parole de **YHWH** que porte [[ʾĂḥiyyāh]], le même dieu est appelé *ʾĕlohé vəné [[ʿAmmon|ʿAmmōn]]*, l'**ʾĕlohīm** des fils d'[[ʿAmmōn]] (11:33) — le texte sait les deux mots, et il les emploie tous deux.
+Le narrateur choisit son mot : *shiqquts* (שִׁקֻּץ), ==ce dont on se détourne avec dégoût==. Il ne réfute pas le dieu ; il le qualifie. Plus loin, dans la parole de **YHWH** que porte [[ʾĂḥiYYāh]], le même dieu est appelé *ʾĕlohé vəné [[ʿAmmon|ʿAmmōn]]*, l'**ʾĕlohīm** des fils d'[[ʿAmmōn]] (11:33) — le texte sait les deux mots, et il les emploie tous deux.
 
-Le haut lieu que [[Shelomoh|Shəlomoh]] lui a bâti tient environ trois siècles, en face de [[Yerushalayim|Yəřūshālayim]], à droite d'une hauteur que le texte appelle *hař ha-mashḥīth*, ==la montagne de la ruine==. Là, le mot change encore : Milkom est *tōʿăvath bəné [[ʿAmmon|ʿAmmōn]]*, l'abomination des fils d'[[ʿAmmōn]]. [[Yoʾshiyyāhū]] rend l'endroit impur (*2 Rois* 23:13).
+Le haut lieu que [[Shelomoh|Shəlomoh]] lui a bâti tient environ trois siècles, en face de [[Yerushalayim|Yəřūshālayim]], à droite d'une hauteur que le texte appelle *hař ha-mashḥīth*, ==la montagne de la ruine==. Là, le mot change encore : Milkom est *tōʿăvath bəné [[ʿAmmon|ʿAmmōn]]*, l'abomination des fils d'[[ʿAmmōn]]. [[YoʾshiYYāhū]] rend l'endroit impur (*2 Rois* 23:13).
 
 ## Une voyelle entre le dieu et le roi
 

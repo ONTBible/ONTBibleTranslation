@@ -23,7 +23,7 @@ Elle vient d'une maison importante : son père est **kohén** de la ville d'[[ʾ
 
 ʾĀsənath met au monde deux garçons « *avant que vienne l'année de la faim* » (*Genèse* 41:50). C'est [[Yosef-fils-de-Yaʿaqov|Yōséf]] qui choisit leurs noms. L'aîné, [[Menashsheh-fils-de-Yosef|Mənashshèh]], lui a fait oublier sa peine. Le second, [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], dit qu'il a porté du fruit au pays de son malheur.
 
-==Deux tribus de [[Yisraʾel|Yisřāʾél]] descendent ainsi d'une femme de [[Mitsrayim|Mitsřayim]].== Quand la famille de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] arrive à son tour, la liste nomme encore ʾĀsənath et son père (*Genèse* 46:20).
+==Deux tribus de [[Yisraʾel|YisřāʾÉl]] descendent ainsi d'une femme de [[Mitsrayim|Mitsřayim]].== Quand la famille de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] arrive à son tour, la liste nomme encore ʾĀsənath et son père (*Genèse* 46:20).
 
 ## Voir aussi
 

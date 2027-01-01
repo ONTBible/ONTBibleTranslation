@@ -14,7 +14,7 @@ Le grain y tombe, la foule s'y assoit, un peuple y habite. Le grec n'a besoin qu
 
 C'est d'abord ce qu'on a sous les pieds. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait asseoir la foule « *sur la* gēs » avant de partager les pains (*Marc* 8:6). C'est aussi la terre qu'on sème : des grains tombent « *dans la* gēn, *la bonne, et ils donnaient du fruit* » (*Marc* 4:8).
 
-C'est la rive, face à l'eau : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigne depuis une barque, et la foule est « *sur la* gēs » (*Marc* 4:1). C'est encore un pays qui porte un nom, « *la* gēn d'[[Yisraʾel|Yisřāʾél]] » (*Matthieu* 2:20).
+C'est la rive, face à l'eau : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigne depuis une barque, et la foule est « *sur la* gēs » (*Marc* 4:1). C'est encore un pays qui porte un nom, « *la* gēn d'[[Yisraʾel|YisřāʾÉl]] » (*Matthieu* 2:20).
 
 ### Deux mots hébreux sous un seul
 

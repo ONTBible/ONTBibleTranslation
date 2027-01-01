@@ -13,7 +13,7 @@ La boue épaisse, celle d'un bourbier ou d'un égout : le (*borboros* / βόρβ
 
 Le mot arrive dans un proverbe, à propos de gens qui ont connu « *le chemin de la* **tsədāqāh** » et sont revenus en arrière. « *Le chien retourné à son propre vomi* », et « *la truie lavée, pour se rouler dans le* borboros » (*2 Pierre* 2:22).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, un seul emploi a pu être comparé. C'est la boue de la citerne où l'on descend [[Yirmeyahu|Yiřməyāhū]] avec des cordes, et où il s'enfonce (*Jérémie* 38:6). L'hébreu dit *tīt*.
+Dans la Septante, la traduction grecque de la Bible hébraïque, un seul emploi a pu être comparé. C'est la boue de la citerne où l'on descend [[Yirmeyahu|YiřməYāhū]] avec des cordes, et où il s'enfonce (*Jérémie* 38:6). L'hébreu dit *tīt*.
 
 ## D'où nous le savons
 

@@ -1,4 +1,4 @@
-# ʾÈlyāqīm, fils de Ḥilqiyyāhū
+# ʾÈlyāqīm, fils de ḤilqiYYāhū
 
 ## Prononciation
 
@@ -14,8 +14,8 @@
 
 ## Plusieurs hommes sous ce nom
 
-- ==le fils de [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū]]==, qui est *sur la maison* au temps de [[Ḥizqiyyāhū]] (Ésaïe 22:20-25 ; 2 Rois 18-19) — c'est de lui que le texte parle le plus ;
-- ==un fils de [[Yoʾshiyyāhū]]==, que [[Pařʿoh]] [[Nekho|Nəkhoh]] fait roi en changeant son nom en [[Yehoyaqim|Yəhōyāqīm]] (2 Rois 23:34) : le verbe reste, et **ʾÉl** devient *Yāh* ;
+- ==le fils de [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū]]==, qui est *sur la maison* au temps de [[ḤizqiYYāhū]] (Ésaïe 22:20-25 ; 2 Rois 18-19) — c'est de lui que le texte parle le plus ;
+- ==un fils de [[YoʾshiYYāhū]]==, que [[Pařʿoh]] [[Nekho|Nəkhoh]] fait roi en changeant son nom en [[Yehoyaqim|Yəhōyāqīm]] (2 Rois 23:34) : le verbe reste, et **ʾÉl** devient *Yāh* ;
 - un **kohén** qui sonne de la trompette à la dédicace du mur de [[Yerushalayim|Yəřūshālayim]] (Néhémie 12:41).
 
 Les deux généalogies grecques des Bəsōřōth portent aussi ce nom, Ἐλιακίμ, parmi les ancêtres de [[Yosef-epoux-de-Miryam|Yōséf]] (Matthieu 1:13 ; Luc 3:30).
@@ -24,7 +24,7 @@ Les deux généalogies grecques des Bəsōřōth portent aussi ce nom, Ἐλια
 
 La charge est d'abord à un autre, [[Shèvnāʾ]], qui se taille un tombeau dans le roc. On a retrouvé un tombeau de ce genre en face de la ville, à Silwān. L'inscription du linteau, abîmée, nomme un homme dont le nom finit par *-yāhū*, « *qui est sur la maison* ». Beaucoup y reconnaissent [[Shevnaʾ|Shèvnāʾ]], sans pouvoir le prouver.
 
-**YHWH** le chasse, puis appelle : « *en ce jour-là, j'appellerai mon serviteur ʾÈlyāqīm, fils de [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū]]* » (Ésaïe 22:20).
+**YHWH** le chasse, puis appelle : « *en ce jour-là, j'appellerai mon serviteur ʾÈlyāqīm, fils de [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū]]* » (Ésaïe 22:20).
 
 La scène est une investiture, faite de gestes : « *je le revêtirai de ta tunique, je le serrerai de ta ceinture, je remettrai ton pouvoir dans sa main* ». ==Et il sera un père== pour l'habitant de [[Yerushalayim|Yəřūshālayim]] et pour la maison de [[Yehudah|Yəhūdāh]] (22:21). Puis la clé : « *je mettrai sur son épaule la clé de la maison de* [[Dāwid]] ; *il ouvrira, et nul ne fermera ; il fermera, et nul n'ouvrira* » (22:22).
 
@@ -36,7 +36,7 @@ Alors le dernier verset : « *en ce jour-là, le piquet enfoncé en un lieu sû
 
 ## Sur le mur
 
-Quand l'armée d'[[ʾAssur|ʾAshshūř]] est sous [[Yerushalayim|Yəřūshālayim]], c'est ʾÈlyāqīm, ==qui est sur la maison==, qui sort à la tête des trois hommes du roi, avec [[Shevnaʾ|Shèvnāʾ]] le scribe et [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] fils d'[[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]] (2 Rois 18:18). Avec les deux autres, il demande à l'officier : « *parle à tes serviteurs en araméen, nous le comprenons ; ne nous parle pas la langue de [[Yehudah|Yəhūdāh]] aux oreilles du peuple qui est sur le mur* » (18:26). L'officier refuse. Ils reviennent vers le roi, ==les vêtements déchirés== (18:37), et le roi les envoie à [[Yeshaʿyahu|Yəshaʿyāhū]] (19:2).
+Quand l'armée d'[[ʾAssur|ʾAshshūř]] est sous [[Yerushalayim|Yəřūshālayim]], c'est ʾÈlyāqīm, ==qui est sur la maison==, qui sort à la tête des trois hommes du roi, avec [[Shevnaʾ|Shèvnāʾ]] le scribe et [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] fils d'[[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]] (2 Rois 18:18). Avec les deux autres, il demande à l'officier : « *parle à tes serviteurs en araméen, nous le comprenons ; ne nous parle pas la langue de [[Yehudah|Yəhūdāh]] aux oreilles du peuple qui est sur le mur* » (18:26). L'officier refuse. Ils reviennent vers le roi, ==les vêtements déchirés== (18:37), et le roi les envoie à [[Yeshaʿyahu|YəshaʿYāhū]] (19:2).
 
 ## Ce que la clé devient
 
@@ -44,7 +44,7 @@ La clé d'Ésaïe 22:22 revient presque mot pour mot dans la vision de [[Yoḥan
 
 ## Voir aussi
 
-Celui qu'il remplace : [[Shèvnāʾ]]. Son roi : [[Ḥizqiyyāhū]]. Le roi qui portait ce nom avant d'en recevoir un autre : [[Yehoyaqim|Yəhōyāqīm]].
+Celui qu'il remplace : [[Shèvnāʾ]]. Son roi : [[ḤizqiYYāhū]]. Le roi qui portait ce nom avant d'en recevoir un autre : [[Yehoyaqim|Yəhōyāqīm]].
 
 Ce que le nom et le piquet disent : **qūm**, **māqōm**, **kāvōd**.
 

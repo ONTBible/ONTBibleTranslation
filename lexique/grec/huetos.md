@@ -14,7 +14,7 @@ Le grec a plusieurs mots pour la pluie. *Psekas* est la bruine, *ombros* la plui
 
 ### La pluie se donne et se retient
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, *huetos* rend deux mots hébreux pour la pluie : (*mātāř* / מָטָר | *huetos* / ὑετός), 27 emplois sur 49 comparés, et *gèshèm*, 18 emplois. Le premier est celui d'[[ʾEliyyahu|ʾÉliyyāhū]] devant le roi [[ʾAḥʾav|ʾAḥʾāv]] : ni rosée ni *mātāř*, sinon à sa parole (*1 Rois* 17:1).
+Dans la Septante, la traduction grecque de la Bible hébraïque, *huetos* rend deux mots hébreux pour la pluie : (*mātāř* / מָטָר | *huetos* / ὑετός), 27 emplois sur 49 comparés, et *gèshèm*, 18 emplois. Le premier est celui d'[[ʾEliyyahu|ʾÉliYYāhū]] devant le roi [[ʾAḥʾav|ʾAḥʾāv]] : ni rosée ni *mātāř*, sinon à sa parole (*1 Rois* 17:1).
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] rappelle cette histoire : « *il pria de nouveau, et le* **shāmayim** *donna de* l'hueton, *et* l'**ʾèřèts** *fit germer son fruit* » (*Jacques* 5:18).
 

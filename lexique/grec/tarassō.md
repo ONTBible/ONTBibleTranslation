@@ -15,7 +15,7 @@ Un dieu de la mer brouille les flots, une charrue retourne la terre, on mélange
 
 ### Une ville, une assemblée
 
-On remue aussi des gens. À l'annonce d'un roi nouveau-né, « [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] etarakhthē, *et tout* [[Yerushalayim|Yəřūshālayim]] *avec lui* » (*Matthieu* 2:3). La peur n'est pas loin : quand [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] est troublé, elle tombe sur lui dans la même phrase (*Luc* 1:12). [[Shaʾul-de-Tarsos|Shāʾūl]] emploie le verbe pour ceux qui dérangent les Galates avec une autre annonce (*Galates* 1:7).
+On remue aussi des gens. À l'annonce d'un roi nouveau-né, « [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] etarakhthē, *et tout* [[Yerushalayim|Yəřūshālayim]] *avec lui* » (*Matthieu* 2:3). La peur n'est pas loin : quand [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] est troublé, elle tombe sur lui dans la même phrase (*Luc* 1:12). [[Shaʾul-de-Tarsos|Shāʾūl]] emploie le verbe pour ceux qui dérangent les Galates avec une autre annonce (*Galates* 1:7).
 
 ### Au-dedans
 

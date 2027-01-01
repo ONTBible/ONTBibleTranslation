@@ -1,4 +1,4 @@
-# ʾĂmatsyāh, père de Yōshāh
+# ʾĂmatsYāh, père de Yōshāh
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*ʾĂmatsyāh* / אֲמַצְיָה). Le nom veut dire « **YHWH** a été fort ». Il finit par *Yāh*, une forme courte de **YHWH**.
+(*ʾĂmatsYāh* / אֲמַצְיָה). Le nom veut dire « **YHWH** a été fort ». Il finit par *Yāh*, une forme courte de **YHWH**.
 
 ## Le père d'un chef
 
-ʾĂmatsyāh est de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. On ne parle de lui que pour présenter son fils : « *[[Yoshah|Yōshāh]], fils de ʾĂmatsyāh* » (*1 Chroniques* 4:34). Ce fils est l'un des chefs de famille qui sont partis chercher de nouveaux pâturages. Parmi les treize chefs nommés, quelques-uns seulement ont leur père à côté d'eux. ʾĂmatsyāh est le premier père cité.
+ʾĂmatsYāh est de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. On ne parle de lui que pour présenter son fils : « *[[Yoshah|Yōshāh]], fils de ʾĂmatsYāh* » (*1 Chroniques* 4:34). Ce fils est l'un des chefs de famille qui sont partis chercher de nouveaux pâturages. Parmi les treize chefs nommés, quelques-uns seulement ont leur père à côté d'eux. ʾĂmatsYāh est le premier père cité.
 
 ## Voir aussi
 
@@ -24,8 +24,8 @@ Son fils : [[Yoshah|Yōshāh]].
 
 Deux autres personnes le portent.
 
-- [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh, fils de Ḥilqiyyāh]]
-- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh, kohén de Béth-ʾÉl]]
+- [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh, fils de ḤilqiYYāh]]
+- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsYāh, kohén de Béth-ʾÉl]]
 
 ## D'où nous le savons
 

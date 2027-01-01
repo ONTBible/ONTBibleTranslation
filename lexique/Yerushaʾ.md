@@ -16,7 +16,7 @@
 
 ## La mère de Yōthām
 
-Yəřūshāʾ est la fille de [[Tsadoq-pere-de-Yerushaʾ|Tsādōq]]. Son mari, le **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]], attrape une maladie de peau et doit vivre à l'écart jusqu'à sa mort. Leur fils [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] dirige alors le palais.
+Yəřūshāʾ est la fille de [[Tsadoq-pere-de-Yerushaʾ|Tsādōq]]. Son mari, le **mèlèkh** [[ʿUzziyyahu|ʿUzziYYāhū]], attrape une maladie de peau et doit vivre à l'écart jusqu'à sa mort. Leur fils [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] dirige alors le palais.
 
 Il devient **mèlèkh** à vingt-cinq ans, et c'est à ce moment que le livre nomme sa mère (*2 Rois* 15:33). Que fait-elle pendant la maladie de son mari ? Aucun des deux versets n'en parle.
 
@@ -24,7 +24,7 @@ Il devient **mèlèkh** à vingt-cinq ans, et c'est à ce moment que le livre no
 
 Sa maison : [[Tsadoq-pere-de-Yerushaʾ|Tsādōq]] son père.
 
-Son **ʾīsh** : [[ʿUzziyyahu|ʿUzziyyāhū]].
+Son **ʾīsh** : [[ʿUzziyyahu|ʿUzziYYāhū]].
 
 Son fils : [[Yotam-fils-de-ʿUzziyyahu|Yōthām]].
 

@@ -31,7 +31,7 @@ Ces listes couvrent plusieurs générations. ʿAqqūv est donc peut-être un hom
 Trois autres personnes le portent.
 
 - [[ʿAqquv-ancêtre-de-serviteurs-du-temple|ʿAqqūv, ancêtre de serviteurs du temple]]
-- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, fils de ʾÈlyōʿénay]]
+- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, fils de ʾÈlYōʿénay]]
 - [[ʿAqquv-qui-explique-la-torah|ʿAqqūv, qui explique la tōřāh]]
 
 ## D'où nous le savons

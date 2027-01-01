@@ -22,7 +22,7 @@ Dans l'*Apocalypse*, cinq emplois sur six parlent de pierres. Elles parent la fe
 
 ### Un fruit, un homme, un sang
 
-Le cultivateur « *attend le* timion *fruit de la* **ʾèřèts** » (*Jacques* 5:7). [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] est un maître de la *Tōřāh* « timios *pour tout le peuple* » (*Actes* 5:34). Le mariage doit l'être aussi, « *chez tous* » (*Hébreux* 13:4) ; la phrase n'a pas de verbe, et l'on peut lire un constat ou une demande.
+Le cultivateur « *attend le* timion *fruit de la* **ʾèřèts** » (*Jacques* 5:7). [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] est un maître de la *Tōřāh* « timios *pour tout le peuple* » (*Actes* 5:34). Le mariage doit l'être aussi, « *chez tous* » (*Hébreux* 13:4) ; la phrase n'a pas de verbe, et l'on peut lire un constat ou une demande.
 
 La première lettre de [[Kefaʾ|Kéfāʾ]] renverse l'échelle des prix. L'argent et l'or y sont des choses qui se corrompent. Ce qui a racheté, c'est « *un sang* timiō, *comme d'un agneau sans défaut et sans tache* » (*1 Pierre* 1:19).
 

@@ -1,4 +1,4 @@
-# ʿĂdīʾél, fils de Yaḥzéřāh
+# ʿĂdīʾÉl, fils de Yaḥzéřāh
 
 ## Prononciation
 
@@ -9,13 +9,13 @@
 
 ## Le **Shém**
 
-(*ʿĂdīʾél* / עֲדִיאֵל) veut dire « **ʾÉl** est une parure », un bijou qu'on porte. **ʾÉl** est le nom de Dieu au singulier.
+(*ʿĂdīʾÉl* / עֲדִיאֵל) veut dire « **ʾÉl** est une parure », un bijou qu'on porte. **ʾÉl** est le nom de Dieu au singulier.
 
 ## Un nom qui change d'une liste à l'autre
 
-Son fils [[Maʿsay]] est un des **kohănīm** installés à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. C'est pour présenter ce fils que *1 Chroniques* 9:12 nomme ʿĂdīʾél.
+Son fils [[Maʿsay]] est un des **kohănīm** installés à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. C'est pour présenter ce fils que *1 Chroniques* 9:12 nomme ʿĂdīʾÉl.
 
-La liste de *Néhémie* donne une lignée presque semblable. Elle finit par le même ancêtre, [[ʾImmer-pere-de-Meshillemit|ʾImméř]]. Mais à la place de ʿĂdīʾél, elle écrit ʿĂzařʾél (*Néhémie* 11:13). C'est peut-être le même homme sous deux noms. Le texte ne l'explique pas.
+La liste de *Néhémie* donne une lignée presque semblable. Elle finit par le même ancêtre, [[ʾImmer-pere-de-Meshillemit|ʾImméř]]. Mais à la place de ʿĂdīʾÉl, elle écrit ʿĂzařʾÉl (*Néhémie* 11:13). C'est peut-être le même homme sous deux noms. Le texte ne l'explique pas.
 
 ## Voir aussi
 
@@ -27,8 +27,8 @@ Son fils : [[Maʿsay]].
 
 Deux autres personnes le portent.
 
-- [[ʿAdiʾel-de-la-tribu-de-Shimʿon|ʿĂdīʾél de la tribu de Shimʿōn]]
-- [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél, père de ʿAzmāwèth]]
+- [[ʿAdiʾel-de-la-tribu-de-Shimʿon|ʿĂdīʾÉl de la tribu de Shimʿōn]]
+- [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl, père de ʿAzmāwèth]]
 
 ## D'où nous le savons
 

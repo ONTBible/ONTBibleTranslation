@@ -13,7 +13,7 @@
 
 ## « Pas de fils, mais des filles »
 
-Shéshān descend de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], dans la tribu de [[Yehudah|Yəhūdāh]]. Une première phrase lui donne un enfant, [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] (*1 Chroniques* 2:31). Une autre précise : « *Shéshān n'eut pas de fils, mais des filles* » (*1 Chroniques* 2:34). [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] est donc sans doute une fille.
+Shéshān descend de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], dans la tribu de [[Yehudah|Yəhūdāh]]. Une première phrase lui donne un enfant, [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] (*1 Chroniques* 2:31). Une autre précise : « *Shéshān n'eut pas de fils, mais des filles* » (*1 Chroniques* 2:34). [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] est donc sans doute une fille.
 
 Dans ce monde, la terre et le nom passent par les fils. Sans garçon, la famille risque de disparaître.
 

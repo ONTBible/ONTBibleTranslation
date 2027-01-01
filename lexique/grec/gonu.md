@@ -19,7 +19,7 @@ Le même geste peut être une moquerie. Des soldats frappent [[Yeshuaʿ-de-Natsr
 
 ### Plier le genou
 
-La Septante, la traduction grecque de la Bible hébraïque, traduit ainsi (*bèřèkh* / בֶּרֶךְ | *gonu* / γόνυ), le genou, neuf fois sur dix. ==Plier le genou, c'est dire de qui l'on dépend.== Au temps d'[[ʾEliyyahu|ʾÉliyyāhū]], sept mille hommes « *n'ont pas plié le* gonu *devant* [[Baʿal]] » (*Romains* 11:4). Chez [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** jure que tout genou pliera devant lui (*Ésaïe* 45:23). Une lettre reprend ces mots pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *qu'au* **shém** *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *tout* gonu *plie* » (*Philippiens* 2:10).
+La Septante, la traduction grecque de la Bible hébraïque, traduit ainsi (*bèřèkh* / בֶּרֶךְ | *gonu* / γόνυ), le genou, neuf fois sur dix. ==Plier le genou, c'est dire de qui l'on dépend.== Au temps d'[[ʾEliyyahu|ʾÉliYYāhū]], sept mille hommes « *n'ont pas plié le* gonu *devant* [[Baʿal]] » (*Romains* 11:4). Chez [[Yeshaʿyahu|YəshaʿYāhū]], **YHWH** jure que tout genou pliera devant lui (*Ésaïe* 45:23). Une lettre reprend ces mots pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *qu'au* **shém** *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *tout* gonu *plie* » (*Philippiens* 2:10).
 
 ### Redresser
 

@@ -23,7 +23,7 @@ Sa maison : [[Kalev|Kālév]] son père.
 
 Ses frères et sœurs : [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], [[ʿIru|ʿĪřū]] et [[Naʿam|Nāʿam]].
 
-Ses enfants : [[Qenaz-fils-de-ʾElah|Qənaz]] et peut-être [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]].
+Ses enfants : [[Qenaz-fils-de-ʾElah|Qənaz]] et peut-être [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]].
 
 ## Le même nom
 

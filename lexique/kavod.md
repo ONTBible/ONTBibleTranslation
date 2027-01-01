@@ -27,7 +27,7 @@ Son contraire le montre. *Qālal* veut dire être léger, et sa forme forte, *qi
 
 ## La Kāvōd de YHWH
 
-Le même mot sert pour **YHWH**, et là, on la ==voit==. Au Sinaï, elle est « *comme un feu qui dévore, au sommet de la montagne* » (Exode 24:17). Dans la vision de [[Yeḥezqeʾl|Yəḥèzqéʾl]], « *la terre fut illuminée de sa **Kāvōd*** » (Ézéchiel 43:2). Le poids et l'éclat vont ensemble.
+Le même mot sert pour **YHWH**, et là, on la ==voit==. Au Sinaï, elle est « *comme un feu qui dévore, au sommet de la montagne* » (Exode 24:17). Dans la vision de [[Yeḥezqeʾl|YəḥèzqÉʾl]], « *la terre fut illuminée de sa **Kāvōd*** » (Ézéchiel 43:2). Le poids et l'éclat vont ensemble.
 
 [[Mosheh|Moshèh]] demande : « *fais-moi voir ta **Kāvōd*** ». **YHWH** accepte à moitié. Il le met dans un creux du rocher et le couvre de sa main pendant qu'il passe (Exode 33:18-22). ==C'est trop pour un homme.==
 

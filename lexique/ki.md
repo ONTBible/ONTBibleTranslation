@@ -30,7 +30,7 @@ Regardez la mécanique. Le regard porte d'abord sur ==une chose== — la Lumièr
 > « *kī ʿāsīthā zoʾth* » — « *parce que tu as fait cela* », dit **YHWH** **ʾĔlohīm** au
 > *nāḥāsh*.
 
-C'est aussi la forme par laquelle le corpus ==attache un **shém** à son sens==, et cela vaut d'être isolé. Le **malʾākh** **YHWH** dit à [[Hāgāř]] : tu l'appelleras [[Yishmāʿéʾl]], « *kī shāmaʿ **YHWH** ʾèl ʿonyékh* » — « *==car **YHWH** a entendu== ton affliction* » (*Genèse* 16:11). Et l'**ʾĀdām** nomme son **ʾishshāh** [[Ḥawwāh]], « *kī hīʾ hāyəthāh ʾém kol ḥāy* » — « *car elle a été la mère de tout vivant* » (*Genèse* 3:20).
+C'est aussi la forme par laquelle le corpus ==attache un **shém** à son sens==, et cela vaut d'être isolé. Le **malʾākh** **YHWH** dit à [[Hāgāř]] : tu l'appelleras [[YishmāʿÉʾl]], « *kī shāmaʿ **YHWH** ʾèl ʿonyékh* » — « *==car **YHWH** a entendu== ton affliction* » (*Genèse* 16:11). Et l'**ʾĀdām** nomme son **ʾishshāh** [[Ḥawwāh]], « *kī hīʾ hāyəthāh ʾém kol ḥāy* » — « *car elle a été la mère de tout vivant* » (*Genèse* 3:20).
 
 Dans ces versets, *kī* n'est pas un connecteur logique : c'est ==la couture entre un nom et ce qu'il porte==. Un **shém** *porte* ; *kī* est le mot par lequel le texte dit quoi.
 

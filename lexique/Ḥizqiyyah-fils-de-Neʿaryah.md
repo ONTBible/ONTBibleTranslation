@@ -1,4 +1,4 @@
-# Ḥizqiyyāh, fils de Nəʿařyāh
+# ḤizqiYYāh, fils de NəʿařYāh
 
 ## Prononciation
 
@@ -11,25 +11,25 @@
 
 ## Le **Shém**
 
-(*Ḥizqiyyāh* / חִזְקִיָּה). Le nom veut dire « **YHWH** a rendu fort ».
+(*ḤizqiYYāh* / חִזְקִיָּה). Le nom veut dire « **YHWH** a rendu fort ».
 
 ## Le nom d'un aïeul roi
 
-Dix versets plus haut, la même liste cite [[Ḥizqiyyahu|Ḥizqiyyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], l'un des rois les plus estimés (*1 Chroniques* 3:13). Ḥizqiyyāh, fils de [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], descend de lui et porte le même nom, en plus court. Il est le deuxième de trois frères (*1 Chroniques* 3:23). Entre l'aïeul et lui, il y a eu la prise de [[Yerushalayim|Yəřūshālayim]], la captivité à [[Bavel|Bāvèl]] et le retour. Lui n'est pas roi.
+Dix versets plus haut, la même liste cite [[Ḥizqiyyahu|ḤizqiYYāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], l'un des rois les plus estimés (*1 Chroniques* 3:13). ḤizqiYYāh, fils de [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]], descend de lui et porte le même nom, en plus court. Il est le deuxième de trois frères (*1 Chroniques* 3:23). Entre l'aïeul et lui, il y a eu la prise de [[Yerushalayim|Yəřūshālayim]], la captivité à [[Bavel|Bāvèl]] et le retour. Lui n'est pas roi.
 
 ## Voir aussi
 
-Sa maison : [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] son père.
+Sa maison : [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] son père.
 
-Ses frères : [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] et [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
+Ses frères : [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] et [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh de la famille d'ʾĀtéř]]
-- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh, chef du peuple sous Nəḥèmyāh]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh, père d'ʾĂmařyāh]]
+- [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh de la famille d'ʾĀtéř]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh, chef du peuple sous NəḥèmYāh]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh, père d'ʾĂmařYāh]]
 
 ## D'où nous le savons
 

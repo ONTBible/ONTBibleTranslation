@@ -12,13 +12,13 @@
 
 (*ʿAzbūq* / עַזְבּוּק) : on ne sait pas ce que ce nom veut dire.
 
-## Le père de l'autre Nəḥèmyāh
+## Le père de l'autre NəḥèmYāh
 
-Le livre de Néhémie parle beaucoup de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], fils de [[Ḥakhalyah|Ḥăkhalyāh]], qui dirige les travaux. Or un des chefs qui réparent la muraille porte le même nom. Pour qu'on ne les confonde pas, le verset donne son père : « *[[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]], fils de ʿAzbūq* » (*Néhémie* 3:16). ʿAzbūq n'est nommé qu'à cet endroit. On ne sait rien de sa vie.
+Le livre de Néhémie parle beaucoup de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], fils de [[Ḥakhalyah|ḤăkhalYāh]], qui dirige les travaux. Or un des chefs qui réparent la muraille porte le même nom. Pour qu'on ne les confonde pas, le verset donne son père : « *[[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]], fils de ʿAzbūq* » (*Néhémie* 3:16). ʿAzbūq n'est nommé qu'à cet endroit. On ne sait rien de sa vie.
 
 ## Voir aussi
 
-Son fils : [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]].
+Son fils : [[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]].
 
 ## D'où nous le savons
 

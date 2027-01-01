@@ -17,7 +17,7 @@ Deux rivières se rejoignent et mêlent leurs eaux. Chez Homère, (*sunesis* / �
 
 La Septante, la traduction grecque de la Bible hébraïque, permet de comparer 54 emplois. Dans 26 d'entre eux, l'hébreu a un mot d'une même famille : *təvūnāh*, (**bīnāh** / בִּינָה | *sunesis* / σύνεσις) ou le verbe *bīn*, « comprendre ». Dix fois, c'est *maskīl*, un mot placé en tête de certains psaumes.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *la* sunesin *de ceux qui comprennent, je la rejetterai* » (*1 Corinthiens* 1:19). L'hébreu d'*Ésaïe* 29:14 porte bien **bīnāh**, mais il dit qu'elle « *se cachera* ».
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|YəshaʿYāhū]] : « *la* sunesin *de ceux qui comprennent, je la rejetterai* » (*1 Corinthiens* 1:19). L'hébreu d'*Ésaïe* 29:14 porte bien **bīnāh**, mais il dit qu'elle « *se cachera* ».
 
 ## D'où nous le savons
 

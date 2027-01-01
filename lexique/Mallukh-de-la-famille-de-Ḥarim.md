@@ -22,7 +22,7 @@ Quatre autres personnes le portent.
 
 - [[Mallukh-de-la-famille-de-Bani|Mallūkh de la famille de Bānī]]
 - [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh, chef du peuple qui signe l'engagement]]
-- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, fils de Ḥăshavyāh]]
+- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, fils de ḤăshavYāh]]
 - [[Mallukh-kohen-chef-de-famille|Mallūkh, kohén chef de famille]]
 
 ## D'où nous le savons

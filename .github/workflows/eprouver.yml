@@ -161,6 +161,13 @@ jobs:
           python3 scripts/translitterer-les-sources.py --verifier
           python3 scripts/eprouver-la-translitteration.py
 
+      # ŘāfāʾÉl, YəshaʿYāhū : un texte écrit à l'ancienne casse donnerait deux
+      # graphies au même nom. Gloire, 1er janvier 2027.
+      - name: Le nom de Dieu a sa majuscule dans les noms
+        run: |
+          cd ONTBibleTranslation
+          python3 scripts/theophoric.py --verifier
+
       # Un « (§2.12) » lu dans l'app ne dit rien à personne : c'est un numéro de
       # notre document de référence. Gloire, 23 décembre 2026.
       - name: Aucun lecteur ne voit nos règles internes

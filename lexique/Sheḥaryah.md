@@ -1,4 +1,4 @@
-# Shəḥařyāh
+# ShəḥařYāh
 
 ## Prononciation
 
@@ -12,17 +12,17 @@
 
 ## Le **Shém**
 
-(*Shəḥařyāh* / שְׁחַרְיָה). Le nom finit par *Yāh*, la forme courte de **YHWH**. Le début vient d'un verbe, *shāḥař*, chercher dès le matin. Le sens serait : « Yāh a cherché ».
+(*ShəḥařYāh* / שְׁחַרְיָה). Le nom finit par *Yāh*, la forme courte de **YHWH**. Le début vient d'un verbe, *shāḥař*, chercher dès le matin. Le sens serait : « Yāh a cherché ».
 
 ## Chercher à l'aube
 
-Ce verbe vient du mot « aurore ». Il dit l'ardeur de celui qui se lève tôt pour trouver. Shəḥařyāh est le deuxième fils de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:26). Un homme de la même liste, [[Shaḥarayim|Shaḥăřayim]], a lui aussi un nom proche de l'aurore. On ne lit rien d'autre sur ce fils.
+Ce verbe vient du mot « aurore ». Il dit l'ardeur de celui qui se lève tôt pour trouver. ShəḥařYāh est le deuxième fils de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:26). Un homme de la même liste, [[Shaḥarayim|Shaḥăřayim]], a lui aussi un nom proche de l'aurore. On ne lit rien d'autre sur ce fils.
 
 ## Voir aussi
 
 Sa maison : [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] son père.
 
-Ses frères : [[Shamsheray|Shamshəřay]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]], [[Yaʿareshyah|Yaʿăřèshyāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] et [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
+Ses frères : [[Shamsheray|Shamshəřay]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]], [[Yaʿareshyah|YaʿăřèshYāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]] et [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
 
 ## D'où nous le savons
 

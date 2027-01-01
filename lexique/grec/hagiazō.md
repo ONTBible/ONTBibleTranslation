@@ -19,7 +19,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout po
 
 ### « Que ton **Shém** soit mis à part »
 
-« *Notre Père qui es dans les* **shāmayim**, hagiasthētō *ton* **Shém** » (*Matthieu* 6:9). « Que ton nom soit sanctifié » est devenu si familier qu'on ne l'entend plus. Personne n'y rend le **Shém** meilleur : on demande qu'il soit traité comme ce qui est à part. Chez [[Yeḥezqeʾl|Yəḥèzqéʾl]], **YHWH** dit qu'il le fera lui-même, avec le verbe *qādash*, pour son **Shém** profané parmi les **gōyim** (*Ézéchiel* 36:23).
+« *Notre Père qui es dans les* **shāmayim**, hagiasthētō *ton* **Shém** » (*Matthieu* 6:9). « Que ton nom soit sanctifié » est devenu si familier qu'on ne l'entend plus. Personne n'y rend le **Shém** meilleur : on demande qu'il soit traité comme ce qui est à part. Chez [[Yeḥezqeʾl|YəḥèzqÉʾl]], **YHWH** dit qu'il le fera lui-même, avec le verbe *qādash*, pour son **Shém** profané parmi les **gōyim** (*Ézéchiel* 36:23).
 
 ### Mis à part pour être envoyé
 

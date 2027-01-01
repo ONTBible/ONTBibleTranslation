@@ -1,4 +1,4 @@
-# ʿĂzařyāh, fils d'ʾĂḥīmaʿats
+# ʿĂzařYāh, fils d'ʾĂḥīmaʿats
 
 ## Prononciation
 
@@ -10,13 +10,13 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « *Yāh* a aidé ». *Yāh* est une forme courte de **YHWH**.
+(*ʿĂzařYāh* / עֲזַרְיָה). Le nom veut dire « *Yāh* a aidé ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le premier de la liste
 
-[[Shelomoh|Shəlomoh]] est roi, et l'on dresse la liste de ses **sāřīm**, les hommes qui ont une charge auprès de lui. Le premier est « *ʿĂzařyāhū, fils de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], le **kohén*** » (*1 Rois* 4:2).
+[[Shelomoh|Shəlomoh]] est roi, et l'on dresse la liste de ses **sāřīm**, les hommes qui ont une charge auprès de lui. Le premier est « *ʿĂzařYāhū, fils de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], le **kohén*** » (*1 Rois* 4:2).
 
-La généalogie des **kohănīm** place une personne entre eux. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] est le père d'[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], et [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] celui d'ʿĂzařyāh (*1 Chroniques* 5:35 (6:9)). En hébreu, « fils » peut vouloir dire « petit-fils ». Son père était le coureur qui portait les messages à [[Dawid|Dāwid]].
+La généalogie des **kohănīm** place une personne entre eux. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] est le père d'[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], et [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] celui d'ʿĂzařYāh (*1 Chroniques* 5:35 (6:9)). En hébreu, « fils » peut vouloir dire « petit-fils ». Son père était le coureur qui portait les messages à [[Dawid|Dāwid]].
 
 ## Voir aussi
 
@@ -28,16 +28,16 @@ Son fils : [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān]].
 
 Dix autres personnes le portent.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, compagnon de Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, fils d'ʾÉthān]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, fils de Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, fils de Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, fils de Yəhōshāfāt cité en premier]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, fils de Yəhōshāfāt cité en quatrième]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, fils de Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, qui bâtit près de sa maison]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, qui explique la tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, qui revient avec Zəřubbāvèl]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, compagnon de DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, fils d'ʾÉthān]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, fils de Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, fils de Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, fils de Yəhōshāfāt cité en premier]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, fils de Yəhōshāfāt cité en quatrième]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, fils de ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, qui bâtit près de sa maison]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, qui explique la tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, qui revient avec Zəřubbāvèl]]
 
 ## D'où nous le savons
 

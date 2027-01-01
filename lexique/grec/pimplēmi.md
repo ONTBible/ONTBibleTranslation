@@ -16,7 +16,7 @@ Sur 24 emplois, 22 sont dans *Luc* et dans les *Actes*. Et ce sont le plus souve
 
 On est rempli de colère (*Luc* 4:28), de crainte (*Luc* 5:26), de jalousie (*Actes* 5:17). On est aussi rempli de **Řūaḥ**. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] l'est quand elle entend la salutation de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (*Luc* 1:41). À [[Yerushalayim|Yəřūshālayim]], « *ils* eplēsthēsan *tous de* **Řūaḥ ha-Qodèsh**, *et se mirent à parler en d'autres langues* » (*Actes* 2:4).
 
-L'hébreu parle ainsi. **ʾĔlohīm** dit de l'artisan [[Betsalʾel|Bətsalʾél]] : je l'ai rempli de **Řūaḥ** (*Exode* 31:3). Le verbe est (*māléʾ* / מָלֵא | *pimplēmi* / πίμπλημι). Dans la Septante, la traduction grecque de la Bible hébraïque, *pimplēmi* le rend 40 fois sur 64 emplois comparés.
+L'hébreu parle ainsi. **ʾĔlohīm** dit de l'artisan [[Betsalʾel|BətsalʾÉl]] : je l'ai rempli de **Řūaḥ** (*Exode* 31:3). Le verbe est (*māléʾ* / מָלֵא | *pimplēmi* / πίμπλημι). Dans la Septante, la traduction grecque de la Bible hébraïque, *pimplēmi* le rend 40 fois sur 64 emplois comparés.
 
 ### Des jours pleins
 

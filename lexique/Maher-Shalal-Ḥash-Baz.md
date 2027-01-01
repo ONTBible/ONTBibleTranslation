@@ -15,7 +15,7 @@
 
 ## Un nom écrit avant la naissance
 
-**YHWH** demande à [[Yeshaʿyahu|Yəshaʿyāhū]] de prendre un grand panneau et d'y écrire ces quatre mots, en lettres ordinaires, que chacun peut lire. Deux hommes sûrs servent de témoins.
+**YHWH** demande à [[Yeshaʿyahu|YəshaʿYāhū]] de prendre un grand panneau et d'y écrire ces quatre mots, en lettres ordinaires, que chacun peut lire. Deux hommes sûrs servent de témoins.
 
 Ensuite seulement, un fils est conçu et naît. **YHWH** dit : appelle-le ainsi. Avant que l'enfant sache dire « *mon père* » et « *ma mère* », les richesses de [[Dammeseq|Dammèsèq]] et le butin de [[Shomron|Shoməřōn]] seront portés devant le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] (*Ésaïe* 8:4). Ce sont les deux villes qui menaçaient alors [[Yerushalayim|Yəřūshālayim]]. ==Il suffit de regarder l'enfant grandir pour savoir combien de temps il leur reste.==
 

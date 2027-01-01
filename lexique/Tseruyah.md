@@ -16,15 +16,15 @@
 
 ## Une mère à la place du père
 
-D'ordinaire, un homme est présenté par son père. Les trois fils de Tsəřūyāh sont toujours présentés par leur mère : « [[Yoʾav|Yōʾāv]]*, fils de Tsəřūyāh* ». Leur père n'est nommé nulle part. On sait seulement qu'il avait une tombe à [[Beit-Leḥem|Béth Lèḥèm]], où [[ʿAsahʾel|ʿĂsāhʾél]] a été enterré (*2 Samuel* 2:32).
+D'ordinaire, un homme est présenté par son père. Les trois fils de Tsəřūyāh sont toujours présentés par leur mère : « [[Yoʾav|Yōʾāv]]*, fils de Tsəřūyāh* ». Leur père n'est nommé nulle part. On sait seulement qu'il avait une tombe à [[Beit-Leḥem|Béth Lèḥèm]], où [[ʿAsahʾel|ʿĂsāhʾÉl]] a été enterré (*2 Samuel* 2:32).
 
 La raison est peut-être dans la famille : Tsəřūyāh est comptée comme la sœur de [[Dawid|Dāwid]] (*1 Chroniques* 2:16). Ses fils sont donc les neveux du **mèlèkh**. Un autre verset complique les choses. Il dit que sa sœur [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]] est « *fille de [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]* », et non de [[Yishai|Yishay]] (*2 Samuel* 17:25). Les deux femmes étaient peut-être nées d'un premier mariage de leur mère, mais le texte ne l'explique pas.
 
 ## Trois soldats
 
-Ses fils sont [[Yoʾav|Yōʾāv]], [[ʾAvishay|ʾĂvīshay]] et [[ʿAsahʾel|ʿĂsāhʾél]], le plus rapide à la course (*2 Samuel* 2:18). ==Tous les trois se battent pour [[Dawid|Dāwid]], et le premier commande son armée.==
+Ses fils sont [[Yoʾav|Yōʾāv]], [[ʾAvishay|ʾĂvīshay]] et [[ʿAsahʾel|ʿĂsāhʾÉl]], le plus rapide à la course (*2 Samuel* 2:18). ==Tous les trois se battent pour [[Dawid|Dāwid]], et le premier commande son armée.==
 
-[[ʿAsahʾel|ʿĂsāhʾél]] meurt jeune, tué par [[ʾAvner|ʾAvnéř]]. Ses frères vengent sa mort. [[ʾAvishay|ʾĂvīshay]] sauve la vie de [[Dawid|Dāwid]] au combat. [[Yoʾav|Yōʾāv]] sert le **mèlèkh** jusqu'à sa vieillesse.
+[[ʿAsahʾel|ʿĂsāhʾÉl]] meurt jeune, tué par [[ʾAvner|ʾAvnéř]]. Ses frères vengent sa mort. [[ʾAvishay|ʾĂvīshay]] sauve la vie de [[Dawid|Dāwid]] au combat. [[Yoʾav|Yōʾāv]] sert le **mèlèkh** jusqu'à sa vieillesse.
 
 ## « Fils de Tsəřūyāh »
 
@@ -40,9 +40,9 @@ De Tsəřūyāh elle-même, le récit ne montre rien : ni une parole, ni un gest
 
 Ses parents : [[Yishai|Yishay]] son père et [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]] sa mère.
 
-Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]] et [[Shimʿah-fils-de-Yishay|Shimʿāh]].
+Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]] et [[Shimʿah-fils-de-Yishay|Shimʿāh]].
 
-Ses enfants : [[ʾAvishay|ʾĂvīshay]], [[Yoʾav|Yōʾāv]] et [[ʿAsahʾel|ʿĂsāhʾél]].
+Ses enfants : [[ʾAvishay|ʾĂvīshay]], [[Yoʾav|Yōʾāv]] et [[ʿAsahʾel|ʿĂsāhʾÉl]].
 
 ## D'où nous le savons
 

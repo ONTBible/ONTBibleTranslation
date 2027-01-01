@@ -15,7 +15,7 @@
 
 ## Neuf cents chars
 
-Sīsəřāʾ est le **sař**, le chef, de l'armée de [[Yavin-maître-de-Siseraʾ|Yāvīn]], qui règne à [[Ḥatsor|Ḥātsōř]]. Il habite [[Ḥaroshet-ha-Goyim|Ḥăřoshèth ha-Gōyim]]. Il commande neuf cents chars de fer, et [[Yisraʾel|Yisřāʾél]] n'a rien de tel. L'oppression dure depuis vingt ans (*Juges* 4:3).
+Sīsəřāʾ est le **sař**, le chef, de l'armée de [[Yavin-maître-de-Siseraʾ|Yāvīn]], qui règne à [[Ḥatsor|Ḥātsōř]]. Il habite [[Ḥaroshet-ha-Goyim|Ḥăřoshèth ha-Gōyim]]. Il commande neuf cents chars de fer, et [[Yisraʾel|YisřāʾÉl]] n'a rien de tel. L'oppression dure depuis vingt ans (*Juges* 4:3).
 
 Une femme, [[Devorah|Dəvōřāh]], rend la justice sous un palmier. Elle fait venir [[Baraq|Bāřāq]] et lui dit de rassembler dix mille hommes sur le mont [[Tavor|Tāvōř]]. Il ne veut pas y aller sans elle. Elle ira, répond-elle, mais l'honneur ne sera pas pour lui : « *C'est par la main d'une femme que **YHWH** livrera Sīsəřāʾ* » (*Juges* 4:9).
 
@@ -43,7 +43,7 @@ Les dames qui l'entourent la rassurent, et elle se le répète. Ils partagent le
 
 ## Un nom qu'on n'oublie pas
 
-[[Shemuʾel|Shəmūʾél]] le cite encore dans son dernier grand discours au peuple (*1 Samuel* 12:9). Un psaume demande à **ʾĔlohīm** de traiter d'autres ennemis comme lui (*Psaumes* 83:10 (83:9)).
+[[Shemuʾel|ShəmūʾÉl]] le cite encore dans son dernier grand discours au peuple (*1 Samuel* 12:9). Un psaume demande à **ʾĔlohīm** de traiter d'autres ennemis comme lui (*Psaumes* 83:10 (83:9)).
 
 ## Le même nom
 

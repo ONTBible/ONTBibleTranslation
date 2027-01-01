@@ -13,7 +13,7 @@
 
 ## Le nom d'un roi qui vient
 
-Des bergers ont dispersé leur troupeau : c'est ainsi que [[Yirmeyahu|Yiřməyāhū]] parle de ceux qui conduisent le peuple (*Jérémie* 23:1-2). Puis il annonce quelqu'un d'autre. **YHWH** fera lever pour [[Dawid|Dāwid]] une pousse, un **tsaddīq**. Il régnera en **mèlèkh**, et il fera **mishpāt** et **tsədāqāh** dans l'**ʾèřèts** (23:5).
+Des bergers ont dispersé leur troupeau : c'est ainsi que [[Yirmeyahu|YiřməYāhū]] parle de ceux qui conduisent le peuple (*Jérémie* 23:1-2). Puis il annonce quelqu'un d'autre. **YHWH** fera lever pour [[Dawid|Dāwid]] une pousse, un **tsaddīq**. Il régnera en **mèlèkh**, et il fera **mishpāt** et **tsədāqāh** dans l'**ʾèřèts** (23:5).
 
 « *Et voici son* **shém**, *dont on l'appellera : YHWH Tsidqénū* » (*YHWH Tsidqénū* / יְהוָה צִדְקֵנוּ), *Jérémie* 23:6.
 
@@ -27,7 +27,7 @@ Le nom ne paraît que ces deux fois. ==Aucun des deux versets ne le donne à **Y
 
 ## Un nom qui en rappelle un autre
 
-Le dernier **mèlèkh** de [[Yehudah|Yəhūdāh]] s'appelle [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Ce sont les deux mêmes mots, dans l'autre ordre, avec « mon » au lieu de « notre ». On y entend souvent une réponse. Le texte ne le dit pas.
+Le dernier **mèlèkh** de [[Yehudah|Yəhūdāh]] s'appelle [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. Ce sont les deux mêmes mots, dans l'autre ordre, avec « mon » au lieu de « notre ». On y entend souvent une réponse. Le texte ne le dit pas.
 
 ## Ce qui est discuté
 

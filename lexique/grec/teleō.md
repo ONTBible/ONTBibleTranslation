@@ -22,7 +22,7 @@ Le *telos* est le bout d'une chose : sa fin, son but, ce à quoi elle tendait. *
 
 ### Derrière le grec : kālāh
 
-Dans la Septante alignée sur l'hébreu, *teleō* n'a que six répondants, et quatre fois c'est **kālāh**. L'une d'elles dit d'un **dāvāř** ce que la scène de la croix dit de l'Écriture : [[Koresh|Kōřèsh]] fait sa proclamation « *pour que s'accomplisse le **dāvāř** de **YHWH** par la bouche de Yiřməyāh* » (*li-khlōth dəvař YHWH mi-pī Yiřməyāh* / לִכְלוֹת דְּבַר יְהוָה מִפִּי יִרְמְיָה), *Esdras* 1:1. ==Un dāvāř a un terme==, et il l'atteint.
+Dans la Septante alignée sur l'hébreu, *teleō* n'a que six répondants, et quatre fois c'est **kālāh**. L'une d'elles dit d'un **dāvāř** ce que la scène de la croix dit de l'Écriture : [[Koresh|Kōřèsh]] fait sa proclamation « *pour que s'accomplisse le **dāvāř** de **YHWH** par la bouche de YiřməYāh* » (*li-khlōth dəvař YHWH mi-pī YiřməYāh* / לִכְלוֹת דְּבַר יְהוָה מִפִּי יִרְמְיָה), *Esdras* 1:1. ==Un dāvāř a un terme==, et il l'atteint.
 
 Une autre est toute simple. [[Rut|Řūth]] rapporte la consigne de [[Boʿaz]], rester près de ses moissonneurs « *jusqu'à ce qu'ils aient* **kālāh** *toute ma moisson* » (*ʿad ʾim killū ʾéth kol ha-qātsīř* / עַד אִם כִּלּוּ אֵת כָּל הַקָּצִיר), *Ruth* 2:21. Et le plus grand emploi du verbe est au commencement : « *au septième jour,* **ʾĔlohīm** **kālāh** *son ouvrage* » (*wa-yəkhal ʾĔlohīm ba-yōm ha-shəvīʿī məlaʾkhtō* / וַיְכַל אֱלֹהִים בַּיּוֹם הַשְּׁבִיעִי מְלַאכְתּוֹ), *Genèse* 2:2. Là, la Septante met un composé, *sunteleō*.
 

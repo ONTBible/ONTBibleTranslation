@@ -26,13 +26,13 @@ Puis elle monte au toit et parle.
 
 *Je sais que **YHWH** vous a donné le pays.* Elle a entendu ce qui s'est passé à la mer des Joncs, et ce qui est arrivé aux deux rois de l'[[ʾĔmořī]], [[Siḥon|Sīḥōn]] et [[ʿŌg]]. *Notre **lév** a fondu*, dit-elle. Et elle conclut : « car **YHWH** votre **ʾĔlohīm**, il est **ʾĔlohīm** dans les **shāmayim** en haut et sur l'**ʾèřèts** en bas ». ==C'est la formule même que *Deutéronome* 4:39 met dans la bouche de [[Moshèh]]==, prononcée ici par une femme du pays qu'on vient prendre.
 
-Et elle demande ==ce qu'elle a donné== : *j'ai fait avec vous du **ḥèsèd** ; faites, vous aussi, du **ḥèsèd** avec la maison de mon père*. Une *zōnāh* de [[Kenaʿan|Kənaʿan]] parle aux envoyés d'[[Yisřāʾél]] ==dans la langue de la **bəřīth**==.
+Et elle demande ==ce qu'elle a donné== : *j'ai fait avec vous du **ḥèsèd** ; faites, vous aussi, du **ḥèsèd** avec la maison de mon père*. Une *zōnāh* de [[Kenaʿan|Kənaʿan]] parle aux envoyés d'[[YisřāʾÉl]] ==dans la langue de la **bəřīth**==.
 
 ### Le cordon
 
 Elle les fait descendre par la fenêtre, avec une corde, le long du mur. Ils lui laissent un signe : *tiqwath ḥūt ha-shānī* (*tiqwath ḥūt ha-shānī* / תִּקְוַת חוּט הַשָּׁנִי), ==ce cordon de fil écarlate==, à attacher à la fenêtre. Le mot du cordon, *tiqwāh*, est ailleurs celui de ==l'attente qui se tend vers ce qui vient==.
 
-Quand la ville tombe, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] la fait sortir avec toute la maison de son père. « Elle habite au milieu d'[[Yisřāʾél]] jusqu'à ce jour », dit le texte, parce qu'elle a caché ==les **malʾākhīm**== — le mot dit ici des envoyés humains, ceux que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] avait mandatés.
+Quand la ville tombe, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] la fait sortir avec toute la maison de son père. « Elle habite au milieu d'[[YisřāʾÉl]] jusqu'à ce jour », dit le texte, parce qu'elle a caché ==les **malʾākhīm**== — le mot dit ici des envoyés humains, ceux que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] avait mandatés.
 
 ## Ce que les Bəsōřōth et les ʾIggəřōth en font
 
@@ -52,7 +52,7 @@ Les deux formes finissent par un *b*. L'hébreu écrit *b* et *v* avec la même 
 
 ## Voir aussi
 
-La ville : [[Yeriḥo|Yəřīḥō]]. Celui qui l'épargne : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Son fils selon *Mattithyāhū* : [[Boʿaz]].
+La ville : [[Yeriḥo|Yəřīḥō]]. Celui qui l'épargne : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Son fils selon *MattithYāhū* : [[Boʿaz]].
 
 À ne pas confondre : *řahav*, le monstre des eaux, avec un he.
 

@@ -1,4 +1,4 @@
-# Mattanyāh, qui entonne la louange
+# MattanYāh, qui entonne la louange
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*Mattanyāh* / מַתַּנְיָה) veut dire « don de Yāh ». *Yāh* est une forme courte de **YHWH**.
+(*MattanYāh* / מַתַּנְיָה) veut dire « don de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Celui qui commence
 
-Mattanyāh est un [[Lewi|Léwī]], de la famille des chanteurs d'[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]. Il habite [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]] (*1 Chroniques* 9:15). Quand on prie, c'est lui qui donne le départ : il est « *le chef pour commencer* », celui qui lance la louange (*Néhémie* 11:17). ==Les autres attendent sa voix.== [[Baqbuqyah|Baqbuqyāh]] vient après lui, « *le second parmi ses frères* ».
+MattanYāh est un [[Lewi|Léwī]], de la famille des chanteurs d'[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]. Il habite [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]] (*1 Chroniques* 9:15). Quand on prie, c'est lui qui donne le départ : il est « *le chef pour commencer* », celui qui lance la louange (*Néhémie* 11:17). ==Les autres attendent sa voix.== [[Baqbuqyah|BaqbuqYāh]] vient après lui, « *le second parmi ses frères* ».
 
 ## Deux autres listes
 
-Une liste nomme les [[Lewi|Ləwiyyim]] montés de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]]. Un Mattanyāh y est chargé des chants de louange, lui et ses frères (*Néhémie* 12:8).
+Une liste nomme les [[Lewi|Ləwiyyim]] montés de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]]. Un MattanYāh y est chargé des chants de louange, lui et ses frères (*Néhémie* 12:8).
 
-Une autre liste compte Mattanyāh et [[Baqbuqyah|Baqbuqyāh]] parmi les portiers. Ils gardent les réserves, près des portes (*Néhémie* 12:25).
+Une autre liste compte MattanYāh et [[Baqbuqyah|BaqbuqYāh]] parmi les portiers. Ils gardent les réserves, près des portes (*Néhémie* 12:25).
 
 Le nom et le voisin sont les mêmes. Mais ces listes ne parlent pas toutes de la même époque. Est-ce un seul homme, qui aurait vécu longtemps ? Ou une famille qui garde le nom de son ancêtre ? Le texte ne le dit pas.
 
@@ -32,13 +32,13 @@ Sa maison : [[Mikhaʾ-fils-de-Zikhri|Mīkhāʾ]] son père.
 
 Sept autres personnes le portent.
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh de la famille de Paḥath Mōʾāv]]
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh de la famille de Zattūʾ]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh de la famille de ʿÉlām]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh de la seconde famille de Bānī]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh, arrière-grand-père d'ʿUzzī]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh, grand-père de Ḥānān]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh, père de Yəʿīʾél]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|MattanYāh de la famille de Paḥath Mōʾāv]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|MattanYāh de la famille de Zattūʾ]]
+- [[Mattanyah-de-la-famille-de-ʿElam|MattanYāh de la famille de ʿÉlām]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|MattanYāh de la seconde famille de Bānī]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh, arrière-grand-père d'ʿUzzī]]
+- [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh, grand-père de Ḥānān]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh, père de YəʿīʾÉl]]
 
 ## D'où nous le savons
 

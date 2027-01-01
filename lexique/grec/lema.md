@@ -10,7 +10,7 @@
 
 Les deux récits qui le gardent le traduisent aussitôt. *Matthieu* met *hinati*, « pourquoi » ; *Marc* met *eis ti*, « en vue de quoi » (*Marc* 15:34).
 
-==Le cri reprend le début d'un psaume== : « *Mon* **ʾÉl**, *mon* **ʾÉl**, *pourquoi m'as-tu abandonné ?* » L'hébreu y dit (*lāmāh* / לָמָה), fait de *lə-*, « pour », et de *māh*, « quoi » (*Psaumes* 22:2 (22:1)). Le verbe qui suit, *sabakhthani*, est araméen. Des gens présents disent qu'il appelle [[ʾEliyyahu|ʾÉliyyāhū]] (*Matthieu* 27:47) : *ēli* ressemble à ce **shém**.
+==Le cri reprend le début d'un psaume== : « *Mon* **ʾÉl**, *mon* **ʾÉl**, *pourquoi m'as-tu abandonné ?* » L'hébreu y dit (*lāmāh* / לָמָה), fait de *lə-*, « pour », et de *māh*, « quoi » (*Psaumes* 22:2 (22:1)). Le verbe qui suit, *sabakhthani*, est araméen. Des gens présents disent qu'il appelle [[ʾEliyyahu|ʾÉliYYāhū]] (*Matthieu* 27:47) : *ēli* ressemble à ce **shém**.
 
 ## D'où nous le savons
 

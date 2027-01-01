@@ -24,13 +24,13 @@ Sous [[Shelomoh|Shəlomoh]], l'intendant [[Ben-Gever|Bèn-Gèvèř]] y réside. 
 
 ## Une flèche tirée au hasard
 
-[[ʾAram|ʾĂřām]] a pris la ville. [[ʾAḥʾav|ʾAḥʾāv]], roi de [[Yisraʾel|Yisřāʾél]], veut la reprendre. « *Savez-vous que Řāmoth Gilʿād est à nous ?* » (*1 Rois* 22:3). [[Yehoshafat|Yəhōshāfāt]], roi de [[Yehudah|Yəhūdāh]], vient avec lui. Quatre cents **nəvīʾīm** promettent la victoire. Un seul, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], annonce la mort du roi.
+[[ʾAram|ʾĂřām]] a pris la ville. [[ʾAḥʾav|ʾAḥʾāv]], roi de [[Yisraʾel|YisřāʾÉl]], veut la reprendre. « *Savez-vous que Řāmoth Gilʿād est à nous ?* » (*1 Rois* 22:3). [[Yehoshafat|Yəhōshāfāt]], roi de [[Yehudah|Yəhūdāh]], vient avec lui. Quatre cents **nəvīʾīm** promettent la victoire. Un seul, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], annonce la mort du roi.
 
 [[ʾAḥʾav|ʾAḥʾāv]] se déguise pour la bataille. Un homme tire à l'arc, sans viser personne. La flèche passe entre les pièces de la cuirasse. On maintient le roi debout dans son char, face à [[ʾAram|ʾĂřām]], et il meurt le soir (22:34-35).
 
 ## De l'huile dans une chambre
 
-Des années après, on se bat encore ici. Le roi [[Yoram-fils-de-ʾAḥʾav|Yōřām]], un fils d'[[ʾAḥʾav|ʾAḥʾāv]], y est blessé par les hommes de [[Ḥazaʾel|Ḥăzāʾél]] (*2 Rois* 8:28). Il part se soigner. L'armée reste.
+Des années après, on se bat encore ici. Le roi [[Yoram-fils-de-ʾAḥʾav|Yōřām]], un fils d'[[ʾAḥʾav|ʾAḥʾāv]], y est blessé par les hommes de [[Ḥazaʾel|ḤăzāʾÉl]] (*2 Rois* 8:28). Il part se soigner. L'armée reste.
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] envoie alors [[Le-jeune-naviʾ-qui-oint-Yehuʾ|un jeune homme]], un **nāvīʾ**. Il prend à part un chef, [[Yehuʾ|Yéhūʾ]], lui verse l'huile sur la tête, le fait **mèlèkh**, ouvre la porte et s'enfuit. Les autres chefs jettent leurs manteaux sur les marches, sous les pieds de [[Yehuʾ|Yéhūʾ]], et sonnent du cor (9:1-13). La maison d'[[ʾAḥʾav|ʾAḥʾāv]] va finir.
 
@@ -40,7 +40,7 @@ On ne le sait pas. Plusieurs lieux ont été proposés, dont Tell er-Rumeith et 
 
 ## Voir aussi
 
-La bataille : [[ʾAḥʾav|ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]], [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. L'huile : [[ʾElishaʿ|ʾĔlīshāʿ]], [[Yehuʾ|Yéhūʾ]]. Le blessé : [[Yoram-fils-de-ʾAḥʾav|Yōřām]], et [[Ḥazaʾel|Ḥăzāʾél]]. L'intendant : [[Ben-Gever|Bèn-Gèvèř]].
+La bataille : [[ʾAḥʾav|ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]], [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. L'huile : [[ʾElishaʿ|ʾĔlīshāʿ]], [[Yehuʾ|Yéhūʾ]]. Le blessé : [[Yoram-fils-de-ʾAḥʾav|Yōřām]], et [[Ḥazaʾel|ḤăzāʾÉl]]. L'intendant : [[Ben-Gever|Bèn-Gèvèř]].
 
 ## D'où nous le savons
 

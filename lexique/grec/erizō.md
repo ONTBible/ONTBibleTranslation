@@ -10,7 +10,7 @@
 
 Se quereller, tenir tête à quelqu'un : c'est (*erizō* / ἐρίζω). Le verbe vient d'*eris*, la dispute.
 
-Il paraît une seule fois, et pour dire ce qui n'arrivera pas. *Matthieu* applique à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] des paroles de [[Yeshaʿyahu|Yəshaʿyāhū]] sur le serviteur d'**ʾĔlohīm** : « *Il ne* erisei *pas et ne criera pas, et personne n'entendra sa voix dans les rues* » (*Matthieu* 12:19).
+Il paraît une seule fois, et pour dire ce qui n'arrivera pas. *Matthieu* applique à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] des paroles de [[Yeshaʿyahu|YəshaʿYāhū]] sur le serviteur d'**ʾĔlohīm** : « *Il ne* erisei *pas et ne criera pas, et personne n'entendra sa voix dans les rues* » (*Matthieu* 12:19).
 
 L'hébreu du passage ne parle pas de querelle, et la Septante, sa traduction grecque, non plus. L'hébreu dit que le serviteur ne criera pas, n'élèvera pas la voix et ne la fera pas entendre au-dehors (*Ésaïe* 42:2). D'où vient la querelle dans le grec de *Matthieu*, on ne le sait pas.
 

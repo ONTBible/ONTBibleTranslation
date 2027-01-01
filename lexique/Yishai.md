@@ -14,7 +14,7 @@
 
 Il est de [[Beit-Leḥem|Béth Lèḥèm]], fils d'[[ʿŌvéd]], petit-fils de [[Boʿaz]] et de [[Rut|Řūth]], venue de [[Mōʾāv]] (*Ruth* 4:17, 22). Il est le père de [[Dāwid]].
 
-[[Shemuʾel|Shəmūʾél]] vient chez lui pour oindre l'un de ses fils. Sept passent devant lui, et aucun n'est le bon. « *Est-ce là tous les garçons ?* » — « *Il reste encore le plus petit ; il fait paître le troupeau* » (*1 Samuel* 16:11). Le père ==ne l'avait pas appelé==. Le plus jeune est dehors, **řoʿèh**, avec les bêtes.
+[[Shemuʾel|ShəmūʾÉl]] vient chez lui pour oindre l'un de ses fils. Sept passent devant lui, et aucun n'est le bon. « *Est-ce là tous les garçons ?* » — « *Il reste encore le plus petit ; il fait paître le troupeau* » (*1 Samuel* 16:11). Le père ==ne l'avait pas appelé==. Le plus jeune est dehors, **řoʿèh**, avec les bêtes.
 
 C'est Yishay qui l'envoie, chaque fois. À [[Shaʾul-fils-de-Qish|Shāʾūl]], avec un âne chargé de pain, une outre de vin et un chevreau (*1 Samuel* 16:20). Puis au camp, avec du grain grillé et dix pains pour ses frères, et dix fromages pour l'officier : « *et tu visiteras tes frères pour le **shālōm*** » (*1 Samuel* 17:17-18). Un père envoie son fils voir si rien ne manque à ses aînés — et c'est ainsi que [[Dawid|Dāwid]] arrive dans la vallée où se tient [[Golyat|Golyāth]].
 
@@ -22,7 +22,7 @@ Quand [[Shaʾul-fils-de-Qish|Shāʾūl]] pourchasse [[Dawid|Dāwid]], [[Dawid|D�
 
 Puis son nom devient, dans la bouche des adversaires, ==une manière de rabaisser son fils==. Quand sa colère monte, [[Shaʾul-fils-de-Qish|Shāʾūl]] dit « *le fils de Yishay* » (*1 Samuel* 20:27, 30-31 ; 22:7-8). [[Naval|Nāvāl]] répond aux messagers : « *Qui est [[Dawid|Dāwid]], qui est le fils de Yishay ?* » (*1 Samuel* 25:10). Et le cri de la révolte est : « *Nous n'avons pas de part dans le fils de Yishay* » (*2 Samuel* 20:1), le même qui brisera le royaume (*1 Rois* 12:16). La tournure n'est pas une insulte par elle-même : « [[Dawid|Dāwid]]*, fils de Yishay* » ouvre ses dernières paroles (*2 Samuel* 23:1). Ce qui blesse, c'est d'ôter « [[Dawid|Dāwid]] » et de ne garder que le père.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] reprend ce nom-là. « *Un rameau sortira de la souche de Yishay* » (*Ésaïe* 11:1) : la *gèzaʿ*, ce qui reste d'un arbre abattu. Le **nāvīʾ** ne dit pas « la souche de [[Dawid|Dāwid]] ». Il remonte ==jusqu'à l'homme de [[Beit-Leḥem|Béth Lèḥèm]]==, celui d'avant la royauté, et c'est de là qu'il fait repartir la pousse. Plus loin, « *la racine de Yishay* » se dresse comme un étendard pour les peuples (*Ésaïe* 11:10) — un verset que *Romains* 15:12 cite.
+[[Yeshaʿyahu|YəshaʿYāhū]] reprend ce nom-là. « *Un rameau sortira de la souche de Yishay* » (*Ésaïe* 11:1) : la *gèzaʿ*, ce qui reste d'un arbre abattu. Le **nāvīʾ** ne dit pas « la souche de [[Dawid|Dāwid]] ». Il remonte ==jusqu'à l'homme de [[Beit-Leḥem|Béth Lèḥèm]]==, celui d'avant la royauté, et c'est de là qu'il fait repartir la pousse. Plus loin, « *la racine de Yishay* » se dresse comme un étendard pour les peuples (*Ésaïe* 11:10) — un verset que *Romains* 15:12 cite.
 
 ## En grec
 
@@ -34,7 +34,7 @@ La fin, *-ay*, s'entend encore. Le nom n'a pas de terminaison grecque : il garde
 
 ## Voir aussi
 
-Son fils : [[Dāwid]]. Sa lignée : [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. Sa ville : [[Beit-Leḥem|Béth Lèḥèm]]. Celui qui vient chez lui : [[Shemuʾel|Shəmūʾél]]. Le **nāvīʾ** de la souche : [[Yeshaʿyahu|Yəshaʿyāhū]].
+Son fils : [[Dāwid]]. Sa lignée : [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. Sa ville : [[Beit-Leḥem|Béth Lèḥèm]]. Celui qui vient chez lui : [[Shemuʾel|ShəmūʾÉl]]. Le **nāvīʾ** de la souche : [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## D'où nous le savons
 

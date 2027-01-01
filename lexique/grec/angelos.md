@@ -30,7 +30,7 @@ Le mot ne tranche donc pas entre un homme et un être d'en haut. Il dit seulemen
 
 ### Là où le grec a déplacé quelque chose
 
-Il y a quatre endroits où *angeloi* traduit un tout autre mot : *bəné*, ==les fils==. Trois fois dans *ʾIyyōv*, pour les fils d'**ʾĔlohīm** qui se présentent devant **YHWH** (*Job* 1:6 ; 2:1) et qui crient de joie à la fondation de l'**ʾèřèts** (*Job* 38:7). La quatrième est en *Deutéronome* 32:8. Le texte hébreu que nous lisons porte *bəné Yisřāʾél*, « les fils de Yisřāʾél », et le grec dit « *les* angeloi *de* theos ». ==Un fragment hébreu trouvé à Qumrân donne raison au grec== : il porte « les fils d'**ʾĔlohīm** ». Le traducteur avait donc sans doute un autre texte sous les yeux.
+Il y a quatre endroits où *angeloi* traduit un tout autre mot : *bəné*, ==les fils==. Trois fois dans *ʾIyyōv*, pour les fils d'**ʾĔlohīm** qui se présentent devant **YHWH** (*Job* 1:6 ; 2:1) et qui crient de joie à la fondation de l'**ʾèřèts** (*Job* 38:7). La quatrième est en *Deutéronome* 32:8. Le texte hébreu que nous lisons porte *bəné YisřāʾÉl*, « les fils de YisřāʾÉl », et le grec dit « *les* angeloi *de* theos ». ==Un fragment hébreu trouvé à Qumrân donne raison au grec== : il porte « les fils d'**ʾĔlohīm** ». Le traducteur avait donc sans doute un autre texte sous les yeux.
 
 L'hébreu tenait là deux choses distinctes : des envoyés, définis par une mission, et des fils, définis par une appartenance. Le grec les a rangés sous un seul mot. Et quand le français a reçu « ange », il en a fait ==une espèce d'êtres==, une nature céleste, là où l'hébreu disait une fonction.
 

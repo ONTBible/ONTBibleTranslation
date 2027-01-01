@@ -16,7 +16,7 @@
 
 Bəʾéřī est le père de [[Hosheaʿ|Hōshéaʿ]]. On ne le rencontre qu'à la première ligne du livre de son fils : « *Parole de YHWH qui fut à [[Hosheaʿ|Hōshéaʿ]], fils de Bəʾéřī* » (*Osée* 1:1).
 
-Le verset donne ensuite l'époque. Quatre **məlākhīm**, quatre rois, se suivent en [[Yehudah|Yəhūdāh]], et [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] fils de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] règne en [[Yisraʾel|Yisřāʾél]]. Le texte ne dit ni la ville de Bəʾéřī, ni son métier.
+Le verset donne ensuite l'époque. Quatre **məlākhīm**, quatre rois, se suivent en [[Yehudah|Yəhūdāh]], et [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] fils de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] règne en [[Yisraʾel|YisřāʾÉl]]. Le texte ne dit ni la ville de Bəʾéřī, ni son métier.
 
 ## Voir aussi
 

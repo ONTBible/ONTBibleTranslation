@@ -20,7 +20,7 @@ Avant la fête, les **kohănīm** et les [[Lewi|Ləwiyyim]] se sont préparés. 
 
 Six autres personnes le portent.
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī de la famille de Yədaʿyāh]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī de la famille de YədaʿYāh]]
 - [[ʿUzzi-fils-de-Buqqi|ʿUzzī, fils de Buqqī]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī, fils de Bèlaʿ]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī, fils de Bānī]]

@@ -22,7 +22,7 @@ On propose aussi : ==quand il mourra, cela viendra==, en entendant *mūth*, mour
 
 Neuf cent soixante-neuf ans (*Genèse* 5:27). Aucun des âges que donne la Bible hébraïque n'est plus grand.
 
-Et cette durée n'est pas une curiosité : elle est ==une place dans un compte==. Il naît de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], dont le texte ne dit pas « *et il mourut* » : « *il ne fut plus, car **ʾĔlohīm** l'avait pris* » (*Genèse* 5:24). Seul [[ʾEliyyahu|ʾÉliyyāhū]], bien plus tard, partira comme lui, emporté vivant (*2 Rois* 2:11). Le père est pris sans mourir ; le fils est celui qui vit le plus longtemps avant de mourir.
+Et cette durée n'est pas une curiosité : elle est ==une place dans un compte==. Il naît de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], dont le texte ne dit pas « *et il mourut* » : « *il ne fut plus, car **ʾĔlohīm** l'avait pris* » (*Genèse* 5:24). Seul [[ʾEliyyahu|ʾÉliYYāhū]], bien plus tard, partira comme lui, emporté vivant (*2 Rois* 2:11). Le père est pris sans mourir ; le fils est celui qui vit le plus longtemps avant de mourir.
 
 Il engendre [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], qui engendre [[Noaḥ]]. Compte les années : 187 ans jusqu'à [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], 182 de plus jusqu'à [[Noaḥ]], 600 de plus jusqu'aux eaux (*Genèse* 5:25, 5:28 et 7:6). Cela fait 969. Il meurt ==l'année même du **mabbūl**==. Le texte ne le souligne pas ; il donne les nombres et laisse compter.
 
@@ -40,7 +40,7 @@ Aucune terminaison n'est ajoutée. Notre « Mathusalem » a gardé le début d
 
 Sa maison : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] son père, [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] son fils, [[Noaḥ]] son petit-fils.
 
-Le **shém** voisin qu'il ne faut pas confondre : [[Metoushaʾel|Məthūshāʾél]], de la ligne de [[Qayin]] — un nom proche, une autre lignée.
+Le **shém** voisin qu'il ne faut pas confondre : [[Metoushaʾel|MəthūshāʾÉl]], de la ligne de [[Qayin]] — un nom proche, une autre lignée.
 
 Ce que son **shém** touche : le **mabbūl** dont le chapitre laisse calculer la date, et la mort à laquelle son père a échappé.
 

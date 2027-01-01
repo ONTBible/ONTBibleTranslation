@@ -24,7 +24,7 @@ Son fils : [[ʾAḥinadav|ʾĂḥīnādāv]].
 
 Deux autres personnes le portent.
 
-- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ, grand-père du nāvīʾ Zəkhařyāh]]
+- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ, grand-père du nāvīʾ ZəkhařYāh]]
 - [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ, revenu avec Zəřubbāvèl]]
 
 ## D'où nous le savons

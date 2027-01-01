@@ -13,7 +13,7 @@ La main passe sur une surface et y étale quelque chose : de l'huile parfumée s
 
 La Bible hébraïque a donné au mot un autre poids. Dans la Septante, la traduction grecque de la Bible hébraïque, 35 emplois sur 40 rendent (*māshaḥ* / מָשַׁח | *khriō* / χρίω), « oindre ». On verse l'huile sur un **mèlèkh**, un **kohén** ou un **nāvīʾ** pour l'établir dans sa charge. *Khristos*, « l'Oint », vient de là.
 
-À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit dans le rouleau de [[Yeshaʿyahu|Yəshaʿyāhū]] : « *La* **Řūaḥ** *de* **YHWH** *est sur moi, parce qu'il m'a* ekhrisen » (*Luc* 4:18). Aucune huile n'est nommée. [[Kefaʾ|Kéfāʾ]] le dit autrement : **ʾĔlohīm** l'a oint « *de* **Řūaḥ ha-Qodèsh** *et de puissance* » (*Actes* 10:38).
+À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit dans le rouleau de [[Yeshaʿyahu|YəshaʿYāhū]] : « *La* **Řūaḥ** *de* **YHWH** *est sur moi, parce qu'il m'a* ekhrisen » (*Luc* 4:18). Aucune huile n'est nommée. [[Kefaʾ|Kéfāʾ]] le dit autrement : **ʾĔlohīm** l'a oint « *de* **Řūaḥ ha-Qodèsh** *et de puissance* » (*Actes* 10:38).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] élargit le geste à d'autres : **ʾĔlohīm** « *nous affermit avec vous en l'Oint et nous a* khrisas » (*2 Corinthiens* 1:21).
 

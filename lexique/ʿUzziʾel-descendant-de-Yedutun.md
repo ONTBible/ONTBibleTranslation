@@ -1,4 +1,4 @@
-# ʿUzzīʾél, descendant de Yədūthūn
+# ʿUzzīʾÉl, descendant de Yədūthūn
 
 ## Prononciation
 
@@ -11,27 +11,27 @@
 
 ## Le **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל) veut dire « ma force est **ʾÉl** ». **ʾÉl** est un nom de Dieu.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל) veut dire « ma force est **ʾÉl** ». **ʾÉl** est un nom de Dieu.
 
 ## Le quatorzième nom
 
-La liste s'arrête avec lui. ʿUzzīʾél descend de [[Yedutun|Yədūthūn]], un maître de chant du temps de [[Dawid|Dāwid]] (*2 Chroniques* 29:14). Les quatorze hommes ne travaillent pas seuls : chacun va d'abord chercher ses frères (*2 Chroniques* 29:15). Ils rapportent aussi les objets que [[ʾAḥaz|ʾĀḥāz]] avait mis au rebut. Ils les remettent en état et les posent devant l'autel de **YHWH** (*2 Chroniques* 29:19).
+La liste s'arrête avec lui. ʿUzzīʾÉl descend de [[Yedutun|Yədūthūn]], un maître de chant du temps de [[Dawid|Dāwid]] (*2 Chroniques* 29:14). Les quatorze hommes ne travaillent pas seuls : chacun va d'abord chercher ses frères (*2 Chroniques* 29:15). Ils rapportent aussi les objets que [[ʾAḥaz|ʾĀḥāz]] avait mis au rebut. Ils les remettent en état et les posent devant l'autel de **YHWH** (*2 Chroniques* 29:19).
 
 ## Voir aussi
 
 Sa maison : [[Yedutun|Yədūthūn]] son père.
 
-Son frère : [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh]].
+Son frère : [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh]].
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél, fils de Bèlaʿ]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél, fils de Hémān]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, fils de Qəhāth]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél, fils de Yishʿī]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél, fils de Ḥařhăyāh]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl, fils de Bèlaʿ]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl, fils de Hémān]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, fils de Qəhāth]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl, fils de Yishʿī]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl, fils de ḤařhăYāh]]
 
 ## D'où nous le savons
 

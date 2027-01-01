@@ -13,11 +13,11 @@
 
 ## Là où les deux listes se séparent
 
-Yōʿéd est le grand-père de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], un habitant de [[Yerushalayim|Yəřūshālayim]], de la tribu de [[Binyamin|Binyāmin]] (*Néhémie* 11:7). Le livre des *Chroniques* donne aussi un [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], fils de [[Meshullam-fils-de-Hodawyah|Məshullām]], dans une liste semblable. Mais là, le grand-père s'appelle [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] (*1 Chroniques* 9:7). Est-ce le même [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], avec un ancêtre choisi autrement, ou un autre homme ? Le texte ne l'explique pas. Yōʿéd n'est nommé nulle part ailleurs.
+Yōʿéd est le grand-père de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], un habitant de [[Yerushalayim|Yəřūshālayim]], de la tribu de [[Binyamin|Binyāmin]] (*Néhémie* 11:7). Le livre des *Chroniques* donne aussi un [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], fils de [[Meshullam-fils-de-Hodawyah|Məshullām]], dans une liste semblable. Mais là, le grand-père s'appelle [[Hodawyah-pere-de-Meshullam|HōdawYāh]] (*1 Chroniques* 9:7). Est-ce le même [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], avec un ancêtre choisi autrement, ou un autre homme ? Le texte ne l'explique pas. Yōʿéd n'est nommé nulle part ailleurs.
 
 ## Voir aussi
 
-Sa maison : [[Pedayah-fils-de-Qolayah|Pədāyāh]] son père.
+Sa maison : [[Pedayah-fils-de-Qolayah|PədāYāh]] son père.
 
 Son fils : [[Meshullam-fils-de-Yoʿed|Məshullām]].
 

@@ -20,9 +20,9 @@ Puis vient le portrait. Ses yeux sont « *comme les paupières de l'aurore* »
 
 ## Un vieux récit, raconté autrement
 
-Les voisins de [[Yisraʾel|Yisřāʾél]] connaissaient ce monstre. À Ougarit, sur la côte, on racontait comment le dieu [[Baʿal]] avait battu Lôtān, un monstre au service du dieu de la mer. ==C'est presque le même nom.==
+Les voisins de [[Yisraʾel|YisřāʾÉl]] connaissaient ce monstre. À Ougarit, sur la côte, on racontait comment le dieu [[Baʿal]] avait battu Lôtān, un monstre au service du dieu de la mer. ==C'est presque le même nom.==
 
-Les poètes hébreux reprennent l'image. Dans un psaume, **ʾĔlohīm** a écrasé « *les têtes de Liwyāthān* » (*Psaumes* 74:14). [[Yeshaʿyahu|Yəshaʿyāhū]] annonce le jour où **YHWH** frappera « *Liwyāthān, serpent fuyard, et Liwyāthān, serpent tortueux* » (*Ésaïe* 27:1).
+Les poètes hébreux reprennent l'image. Dans un psaume, **ʾĔlohīm** a écrasé « *les têtes de Liwyāthān* » (*Psaumes* 74:14). [[Yeshaʿyahu|YəshaʿYāhū]] annonce le jour où **YHWH** frappera « *Liwyāthān, serpent fuyard, et Liwyāthān, serpent tortueux* » (*Ésaïe* 27:1).
 
 Un autre psaume regarde la mer, large, pleine de bateaux, et n'a plus peur : « *Liwyāthān, que tu as façonné pour jouer avec lui* » (*Psaumes* 104:26). Ici le monstre est une créature parmi les autres. L'hébreu laisse aussi lire « pour qu'il y joue », dans la mer.
 

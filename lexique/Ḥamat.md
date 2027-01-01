@@ -15,7 +15,7 @@
 
 Ḥămāth est une ville de Syrie, au bord du fleuve Oronte. Elle existe toujours : c'est Hama, connue pour ses grandes roues qui montent l'eau du fleuve.
 
-Pour les gens de [[Yisraʾel|Yisřāʾél]], c'était loin. « *L'entrée de Ḥămāth* » est le bout du pays, au septentrion (*Nombres* 34:8). En hébreu, c'est [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]]. On vient de là jusqu'à [[Yerushalayim|Yəřūshālayim]] pour la grande fête de [[Shelomoh|Shəlomoh]] (*1 Rois* 8:65). Plus tard, [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] ramène la frontière à cet endroit (*2 Rois* 14:25).
+Pour les gens de [[Yisraʾel|YisřāʾÉl]], c'était loin. « *L'entrée de Ḥămāth* » est le bout du pays, au septentrion (*Nombres* 34:8). En hébreu, c'est [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]]. On vient de là jusqu'à [[Yerushalayim|Yəřūshālayim]] pour la grande fête de [[Shelomoh|Shəlomoh]] (*1 Rois* 8:65). Plus tard, [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] ramène la frontière à cet endroit (*2 Rois* 14:25).
 
 ## Un voisin reconnaissant
 
@@ -31,7 +31,7 @@ Des gens de Ḥămāth sont déplacés dans les villes de [[Shomron|Shoməřōn]
 
 [[Rivlah|Řivlāh]] est « *au pays de Ḥămāth* ». Deux fois, on y juge [[Yehudah|Yəhūdāh]]. [[Nekho|Pařʿoh Nəkhō]] y enchaîne le **mèlèkh** [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] (*2 Rois* 23:33). Puis [[Nevuzarʾadan|Nəvūzařʾădān]] y amène les chefs de [[Yerushalayim|Yəřūshālayim]], et on les met à mort (*2 Rois* 25:20-21).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] la nomme aussi parmi les lieux d'où **YHWH** ramènera les siens (*Ésaïe* 11:11).
+[[Yeshaʿyahu|YəshaʿYāhū]] la nomme aussi parmi les lieux d'où **YHWH** ramènera les siens (*Ésaïe* 11:11).
 
 ## Voir aussi
 

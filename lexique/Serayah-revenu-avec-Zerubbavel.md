@@ -1,4 +1,4 @@
-# Səřāyāh, revenu avec Zəřubbāvèl
+# SəřāYāh, revenu avec Zəřubbāvèl
 
 ## Prononciation
 
@@ -10,28 +10,28 @@
 
 ## Le **Shém**
 
-(*Səřāyāh* / שְׂרָיָה) veut dire « Yāh tient bon ». Yāh est une forme courte de **YHWH**.
+(*SəřāYāh* / שְׂרָיָה) veut dire « Yāh tient bon ». Yāh est une forme courte de **YHWH**.
 
 ## Parmi les premiers
 
-Səřāyāh est le quatrième des onze hommes qui conduisent le premier retour de [[Bavel|Bāvèl]] (*Esdras* 2:2). Dans la copie de *Néhémie*, un autre nom tient cette place : [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]] (*Néhémie* 7:7). On ne sait pas si c'est un second nom du même homme ou une erreur.
+SəřāYāh est le quatrième des onze hommes qui conduisent le premier retour de [[Bavel|Bāvèl]] (*Esdras* 2:2). Dans la copie de *Néhémie*, un autre nom tient cette place : [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh]] (*Néhémie* 7:7). On ne sait pas si c'est un second nom du même homme ou une erreur.
 
 ## Une famille de kohănīm
 
-Un Səřāyāh ouvre aussi la liste des **kohănīm**, ceux qui servent au sanctuaire, montés avec [[Zerubbavel|Zəřubbāvèl]] (*Néhémie* 12:1). C'est peut-être le même homme. À la génération suivante, sa famille porte son nom, et [[Merayah|Məřāyāh]] en est le chef (*Néhémie* 12:12).
+Un SəřāYāh ouvre aussi la liste des **kohănīm**, ceux qui servent au sanctuaire, montés avec [[Zerubbavel|Zəřubbāvèl]] (*Néhémie* 12:1). C'est peut-être le même homme. À la génération suivante, sa famille porte son nom, et [[Merayah|Məřāyāh]] en est le chef (*Néhémie* 12:12).
 
-Plus tard encore, au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] le gouverneur, le peuple s'engage par écrit. Les chefs y mettent leur sceau. Parmi les **kohănīm**, le premier nom est Səřāyāh (*Néhémie* 10:3 (10:2)). Il s'est passé beaucoup d'années depuis le retour. Le sceau est sans doute celui de la famille, et non celui de l'homme revenu de [[Bavel|Bāvèl]].
+Plus tard encore, au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] le gouverneur, le peuple s'engage par écrit. Les chefs y mettent leur sceau. Parmi les **kohănīm**, le premier nom est SəřāYāh (*Néhémie* 10:3 (10:2)). Il s'est passé beaucoup d'années depuis le retour. Le sceau est sans doute celui de la famille, et non celui de l'homme revenu de [[Bavel|Bāvèl]].
 
 ## Le même nom
 
 Six autres personnes le portent.
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh, fils d'ʿĂzařyāh]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh, fils de Néřiyyāh]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh, fils de Qənaz]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh, fils de Tanḥumèth]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh, fils de ʿĂsīʾél]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh, le secrétaire de Dāwid]]
+- [[Serayah-fils-d-ʿAzaryah|SəřāYāh, fils d'ʿĂzařYāh]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh, fils de NéřiYYāh]]
+- [[Serayah-fils-de-Qenaz|SəřāYāh, fils de Qənaz]]
+- [[Serayah-fils-de-Tanḥumet|SəřāYāh, fils de Tanḥumèth]]
+- [[Serayah-fils-de-ʿAsiʾel|SəřāYāh, fils de ʿĂsīʾÉl]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh, le secrétaire de Dāwid]]
 
 ## D'où nous le savons
 

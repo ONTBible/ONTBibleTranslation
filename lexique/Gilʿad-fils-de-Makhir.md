@@ -30,13 +30,13 @@ Ses parents : [[Makhir-fils-de-Menashsheh|Mākhīř]] son père et [[Maʿakhah-�
 
 Ses frères et sœurs : [[Peresh|Pèřèsh]], [[Sharesh|Shāřèsh]] et [[ha-Molekhet|ha-Molèkhèth]].
 
-Ses enfants : [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]], [[Shemidaʿ|Shəmīdāʿ]] et [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
+Ses enfants : [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]], [[Shemidaʿ|Shəmīdāʿ]] et [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād, fils de Mīkhāʾél]]
+- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād, fils de MīkhāʾÉl]]
 - [[Gilʿad-pere-de-Yiftaḥ|Gilʿād, père de Yiftāḥ]]
 
 ## D'où nous le savons

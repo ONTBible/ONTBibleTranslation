@@ -13,7 +13,7 @@
 
 Le mot vit surtout dans des listes. [[ʾAvram|ʾAvřām]] reçoit « *des serviteurs et des* shəfāḥōth *et des ânesses et des chameaux* » (*Genèse* 12:16). Quinze fois sur vingt, les *shəfāḥōth* (*shəfāḥōth* / שְׁפָחוֹת) sont nommées avec les *ʿăvādīm*, les serviteurs.
 
-La plus dure de ces listes est une menace faite à Yisřāʾél. **YHWH** le ramènera en [[Mitsrayim|Mitsřayim]], sur des bateaux : « *là, vous vous mettrez en vente à vos ennemis comme* ʿăvādīm *et comme* shəfāḥōth, *et personne n'achètera* » (*Deutéronome* 28:68).
+La plus dure de ces listes est une menace faite à YisřāʾÉl. **YHWH** le ramènera en [[Mitsrayim|Mitsřayim]], sur des bateaux : « *là, vous vous mettrez en vente à vos ennemis comme* ʿăvādīm *et comme* shəfāḥōth, *et personne n'achètera* » (*Deutéronome* 28:68).
 
 Quatre fois, elles sont deux, et l'on sait qui elles sont : Bilhāh et Zilpāh, les *shəfāḥōth* de la maison de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Genèse* 32:23 (32:22) ; 33:1-6).
 

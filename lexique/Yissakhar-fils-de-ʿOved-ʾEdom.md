@@ -14,13 +14,13 @@
 
 ## Le nom d'une tribu, porté par un portier
 
-Le premier Yissākhāř a donné son nom à une des tribus de [[Yisraʾel|Yisřāʾél]]. Celui-ci n'est pas de cette tribu. Il est compté avec les gens de [[Lewi|Léwī]], qui servent au sanctuaire. Septième fils de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], il garde les portes avec son père et ses sept frères (*1 Chroniques* 26:5).
+Le premier Yissākhāř a donné son nom à une des tribus de [[Yisraʾel|YisřāʾÉl]]. Celui-ci n'est pas de cette tribu. Il est compté avec les gens de [[Lewi|Léwī]], qui servent au sanctuaire. Septième fils de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], il garde les portes avec son père et ses sept frères (*1 Chroniques* 26:5).
 
 ## Voir aussi
 
 Sa maison : [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] son père.
 
-Ses frères : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]] et [[Peʿulletay|Pəʿulləthay]].
+Ses frères : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]] et [[Peʿulletay|Pəʿulləthay]].
 
 ## Le même nom
 

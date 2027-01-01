@@ -27,7 +27,7 @@ Rien n'est ajouté entre les deux surfaces, ni corde ni clou. Elles tiennent l'u
 
 Le premier verset parle d'un couple, le second d'un peuple et de **YHWH**. Le français a deux langages pour cela, celui du mariage et celui de la foi. ==L'hébreu prend un seul verbe, et c'est un verbe de tous les jours.==
 
-L'image de la ceinture fait le lien. **YHWH** dit à [[Yirmeyahu|Yiřməyāhū]] : « *Comme la ceinture* **dāvaq** *aux reins d'un homme, ainsi j'avais fait* **dāvaq** *à moi toute la maison de [[Yisraʾel|Yisřāʾél]]* » (Jérémie 13:11).
+L'image de la ceinture fait le lien. **YHWH** dit à [[Yirmeyahu|YiřməYāhū]] : « *Comme la ceinture* **dāvaq** *aux reins d'un homme, ainsi j'avais fait* **dāvaq** *à moi toute la maison de [[Yisraʾel|YisřāʾÉl]]* » (Jérémie 13:11).
 
 ## Aimer, et ne pas s'éloigner
 
@@ -38,7 +38,7 @@ Mais **dāvaq** ajoute quelque chose à l'amour : on reste. Quand [[Naʿomi|Noʿ
 Le livre des Rois juge deux rois avec la même phrase.
 
 - [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] **dāvaq** aux fautes de [[Yarovʿam|Yāřovʿām]] : « *il ne s'en écarta pas* » (*loʾ sāř mimmènnāh* / לֹא סָר מִמֶּנָּה), 2 Rois 3:3.
-- [[Ḥizqiyyahu|Ḥizqiyyāhū]] **dāvaq** à **YHWH** : « *il ne s'écarta pas de derrière lui* » (*loʾ sāř mé-ʾaḥăřāw* / לֹא סָר מֵאַחֲרָיו), 2 Rois 18:6.
+- [[Ḥizqiyyahu|ḤizqiYYāhū]] **dāvaq** à **YHWH** : « *il ne s'écarta pas de derrière lui* » (*loʾ sāř mé-ʾaḥăřāw* / לֹא סָר מֵאַחֲרָיו), 2 Rois 18:6.
 
 On peut coller au meilleur comme au pire. ==Le mot dit la prise, et le reste de la phrase dit à quoi.==
 
@@ -46,7 +46,7 @@ On peut coller au meilleur comme au pire. ==Le mot dit la prise, et le reste de 
 
 [[Lot|Lōt]] doit fuir vers la montagne, et il a peur de ne pas y arriver : « *de peur que le* **řaʿ** *ne me* **dāvaq** *et que je meure* » (*pèn tidbāqanī hā-řāʿāh* / פֶּן תִּדְבָּקַנִי הָרָעָה), Genèse 19:19. Le malheur court derrière lui.
 
-[[Yirmeyahu|Yiřməyāhū]] emploie la même image pour ceux qui veulent se réfugier en [[Mitsrayim|Mitsřayim]] : la famine « **dāvaq** *derrière vous* », jusque là-bas (Jérémie 42:16).
+[[Yirmeyahu|YiřməYāhū]] emploie la même image pour ceux qui veulent se réfugier en [[Mitsrayim|Mitsřayim]] : la famine « **dāvaq** *derrière vous* », jusque là-bas (Jérémie 42:16).
 
 De là vient un autre sens. À une forme du verbe qui veut dire « faire coller », **dāvaq** devient ==rattraper==. [[Lavan|Lāvān]] poursuit [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sept jours, et il le rattrape à la montagne de [[Gilʿad|Gilʿād]] (*wa-yadbéq ʾothō* / וַיַּדְבֵּק אֹתוֹ), Genèse 31:23.
 

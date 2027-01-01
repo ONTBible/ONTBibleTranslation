@@ -2,7 +2,7 @@
 
 ## Parler à son cœur
 
-C'est un homme de la tribu de [[Lewi|Léwī]], installé au fond de la montagne d'[[ʾEfrayim|ʾÈfřayim]]. Il n'y a pas encore de roi en [[Yisraʾel|Yisřāʾél]]. Ce chapitre ne donne le nom de personne, pas même le sien.
+C'est un homme de la tribu de [[Lewi|Léwī]], installé au fond de la montagne d'[[ʾEfrayim|ʾÈfřayim]]. Il n'y a pas encore de roi en [[Yisraʾel|YisřāʾÉl]]. Ce chapitre ne donne le nom de personne, pas même le sien.
 
 Il a pris [[La-femme-du-Lewi|une femme de second rang]], de [[Beit-Leḥem|Béth Lèḥèm]]. Elle l'a quitté pour retourner chez son père. Quatre mois plus tard, il part la chercher, « *pour parler à son **lév*** » (*Juges* 19:3). Le **lév**, le cœur, c'est l'endroit où l'on décide. Il veut la convaincre de revenir.
 
@@ -18,7 +18,7 @@ Là, personne ne les fait entrer. [[Le-vieil-homme-de-Givʿah|Un vieil homme]] l
 
 Au matin, il ouvre la porte « *pour aller son chemin* » (*Juges* 19:27). Elle est tombée là, les mains sur le seuil. Il lui dit : « *Lève-toi, et partons* » (*Juges* 19:28). Personne ne répond. Il la charge sur l'âne.
 
-Chez lui, il prend le couteau. Il découpe son corps en douze morceaux et les envoie dans tout le pays d'[[Yisraʾel|Yisřāʾél]]. Tous ceux qui voient cela disent qu'une chose pareille n'est jamais arrivée.
+Chez lui, il prend le couteau. Il découpe son corps en douze morceaux et les envoie dans tout le pays d'[[Yisraʾel|YisřāʾÉl]]. Tous ceux qui voient cela disent qu'une chose pareille n'est jamais arrivée.
 
 ## Ce qu'il raconte, ce qu'il tait
 

@@ -28,7 +28,7 @@ Le grec de la *Bəřīth Ḥădāshāh* garde quelque chose de cette manière. Q
 
 ### Le mot hébreu le plus proche arrive tard
 
-L'hébreu a bien un mot qui ressemble à *khronos* : (*zəmān* / זְמָן), le temps fixé. Il ne paraît que quatre fois, et toujours dans des livres d'après l'exil — *Qohèlèth*, *ʾÈstéř*, *Nəḥèmyāh*. Il a sans doute été reçu de l'araméen, qui le tenait de l'akkadien *simānu*, la date fixée. La langue plus ancienne disait les jours.
+L'hébreu a bien un mot qui ressemble à *khronos* : (*zəmān* / זְמָן), le temps fixé. Il ne paraît que quatre fois, et toujours dans des livres d'après l'exil — *Qohèlèth*, *ʾÈstéř*, *NəḥèmYāh*. Il a sans doute été reçu de l'araméen, qui le tenait de l'akkadien *simānu*, la date fixée. La langue plus ancienne disait les jours.
 
 Et c'est lui que la Septante choisit pour *khronos* dans le verset qui ouvre le poème des temps : « *la-kol zəmān wə-ʿéth lə-khol ḥéfèts taḥath ha-shāmāyim* », « *à tout, un temps ; et un moment pour toute chose voulue sous les* **shāmayim** » (*Ecclésiaste* 3:1). *Zəmān* devient *khronos*, et *ʿéth* devient *kairos*.
 

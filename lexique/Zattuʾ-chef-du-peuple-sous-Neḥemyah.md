@@ -1,4 +1,4 @@
-# Zattūʾ, chef du peuple sous Nəḥèmyāh
+# Zattūʾ, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 

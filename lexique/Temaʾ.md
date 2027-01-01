@@ -12,15 +12,15 @@
 
 ## De l'eau pour celui qui a soif
 
-Témāʾ est le neuvième fils de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 25:15). Ses descendants vivent sur la route des caravanes. [[ʾIyyov|ʾIyyōv]] parle de voyageurs de Témāʾ qui cherchent des yeux un torrent, et le trouvent à sec (*Job* 6:19).
+Témāʾ est le neuvième fils de [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genèse* 25:15). Ses descendants vivent sur la route des caravanes. [[ʾIyyov|ʾIyyōv]] parle de voyageurs de Témāʾ qui cherchent des yeux un torrent, et le trouvent à sec (*Job* 6:19).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]], lui, s'adresse aux « *habitants du pays de Témāʾ* ». Des gens fuient devant l'épée. Ils ont soif, et Témāʾ vient à leur rencontre avec de l'eau et du pain (*Ésaïe* 21:14-15).
+[[Yeshaʿyahu|YəshaʿYāhū]], lui, s'adresse aux « *habitants du pays de Témāʾ* ». Des gens fuient devant l'épée. Ils ont soif, et Témāʾ vient à leur rencontre avec de l'eau et du pain (*Ésaïe* 21:14-15).
 
 ## Voir aussi
 
-Sa maison : [[Yishmaʿeʾl|Yishmāʿéʾl]] son père.
+Sa maison : [[Yishmaʿeʾl|YishmāʿÉʾl]] son père.
 
-Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## D'où nous le savons
 

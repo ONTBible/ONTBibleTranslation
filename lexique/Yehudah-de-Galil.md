@@ -16,7 +16,7 @@
 
 Les Romains comptent les habitants du pays. C'est à ce moment que Yəhūdāh, un homme de [[Galil|Gālīl]], se lève et entraîne du monde derrière lui (*Actes* 5:37).
 
-C'est [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], un maître de la *tōřāh*, qui le raconte devant le grand conseil de [[Yerushalayim|Yəřūshālayim]]. Il l'ajoute à un premier exemple, celui de [[Teudas|Theudas]]. Yəhūdāh aussi a péri, et tous ceux qui le suivaient ont été dispersés. Le texte ne dit pas comment il est mort.
+C'est [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], un maître de la *tōřāh*, qui le raconte devant le grand conseil de [[Yerushalayim|Yəřūshālayim]]. Il l'ajoute à un premier exemple, celui de [[Teudas|Theudas]]. Yəhūdāh aussi a péri, et tous ceux qui le suivaient ont été dispersés. Le texte ne dit pas comment il est mort.
 
 ## En grec
 

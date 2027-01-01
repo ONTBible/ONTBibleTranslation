@@ -25,7 +25,7 @@ Le mot ferme la porte, et une petite phrase la rouvre parfois. À celui qui l'ap
 
 ### Un homme, et pas
 
-La Septante, la traduction grecque de la Bible hébraïque, offre 109 emplois comparés, et l'hébreu y varie. Le mot hébreu le plus fréquent, 24 fois, est **ʾīsh**, « un homme », dans une phrase qui nie. Puis vient *məʾūmāh*, « quelque chose », 18 fois. Le peuple dit ainsi à [[Shemuʾel|Shəmūʾél]] qu'il n'a pris « *de la main d'un* **ʾīsh** *quoi que ce soit* » (*1 Samuel* 12:4). L'hébreu nomme l'homme et la chose, puis les nie. Le grec dit « de personne » et « rien ».
+La Septante, la traduction grecque de la Bible hébraïque, offre 109 emplois comparés, et l'hébreu y varie. Le mot hébreu le plus fréquent, 24 fois, est **ʾīsh**, « un homme », dans une phrase qui nie. Puis vient *məʾūmāh*, « quelque chose », 18 fois. Le peuple dit ainsi à [[Shemuʾel|ShəmūʾÉl]] qu'il n'a pris « *de la main d'un* **ʾīsh** *quoi que ce soit* » (*1 Samuel* 12:4). L'hébreu nomme l'homme et la chose, puis les nie. Le grec dit « de personne » et « rien ».
 
 ### N'être rien
 

@@ -1,4 +1,4 @@
-# ʿAzgād, chef du peuple sous Nəḥèmyāh
+# ʿAzgād, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 

@@ -16,15 +16,15 @@
 
 ## Un deuil resté célèbre
 
-[[Zekharyah-le-naviʾ|Zəkhařyāh]] annonce un jour où tout [[Yerushalayim|Yəřūshālayim]] pleurera. Il cherche une comparaison que chacun connaît : « *comme le deuil de Hădad-Řimmōn, dans la plaine de* [[Megiddo|Məgiddōn]] » (*Zacharie* 12:11). Il ne l'explique pas. Aujourd'hui, ==nous ne savons plus de quel deuil il parlait==.
+[[Zekharyah-le-naviʾ|ZəkhařYāh]] annonce un jour où tout [[Yerushalayim|Yəřūshālayim]] pleurera. Il cherche une comparaison que chacun connaît : « *comme le deuil de Hădad-Řimmōn, dans la plaine de* [[Megiddo|Məgiddōn]] » (*Zacharie* 12:11). Il ne l'explique pas. Aujourd'hui, ==nous ne savons plus de quel deuil il parlait==.
 
-- C'est peut-être un lieu. Le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] a été tué près de [[Megiddo|Məgiddō]], et on l'a longtemps pleuré.
+- C'est peut-être un lieu. Le **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] a été tué près de [[Megiddo|Məgiddō]], et on l'a longtemps pleuré.
 - C'est peut-être un rite, des pleurs pour un dieu.
-- Une vieille traduction en araméen y voit un homme, celui qui aurait tué le **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]]. Elle compte alors deux deuils : celui d'[[ʾAḥʾav|ʾAḥʾāv]], et celui de [[Yoʾshiyyahu|Yoʾshiyyāhū]] dans la plaine.
+- Une vieille traduction en araméen y voit un homme, celui qui aurait tué le **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]]. Elle compte alors deux deuils : celui d'[[ʾAḥʾav|ʾAḥʾāv]], et celui de [[Yoʾshiyyahu|YoʾshiYYāhū]] dans la plaine.
 
 ## Voir aussi
 
-La plaine : [[Megiddo|Məgiddō]]. Celui qu'on y pleure peut-être : [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+La plaine : [[Megiddo|Məgiddō]]. Celui qu'on y pleure peut-être : [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 ## D'où nous le savons
 

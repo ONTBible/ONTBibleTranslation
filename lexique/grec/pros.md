@@ -13,7 +13,7 @@
 
 Un messager part vers quelqu'un, une lettre s'adresse à quelqu'un, un visage se tourne. (*Pros* / πρός) est la petite préposition de cette direction. « *Tout le pays de* [[Yehudah|Yəhūdāh]] *sortait* pros *lui* » (*Marc* 1:5) : les gens vont vers [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], qui immerge dans le [[Yarden|Yařdén]].
 
-La parole prend le même chemin. « *Le* **malʾākh** *dit* pros *lui : N'aie pas peur,* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] » (*Luc* 1:13). Le français dit « il lui dit ». Le grec garde ==l'élan de la voix vers celui qui écoute==.
+La parole prend le même chemin. « *Le* **malʾākh** *dit* pros *lui : N'aie pas peur,* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] » (*Luc* 1:13). Le français dit « il lui dit ». Le grec garde ==l'élan de la voix vers celui qui écoute==.
 
 ### L'hébreu ʾèl
 

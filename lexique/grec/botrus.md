@@ -14,7 +14,7 @@ La grappe entière, telle qu'on la coupe sur la vigne : (*botrus* / βότρυς
 
 Un **malʾākh** crie à celui qui tient la faucille : « *vendange les* botruas *de la vigne de la* **ʾèřèts**, *car ses raisins sont mûrs* » (*Apocalypse* 14:18).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend (*ʾèshkōl* / אֶשְׁכּוֹל | *botrus* / βότρυς), « grappe », 7 fois sur 12. Une grappe coupée par les envoyés d'[[Yisraʾel|Yisřāʾél]] était portée à deux sur une perche (*Nombres* 13:23).
+Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend (*ʾèshkōl* / אֶשְׁכּוֹל | *botrus* / βότρυς), « grappe », 7 fois sur 12. Une grappe coupée par les envoyés d'[[Yisraʾel|YisřāʾÉl]] était portée à deux sur une perche (*Nombres* 13:23).
 
 ## D'où nous le savons
 

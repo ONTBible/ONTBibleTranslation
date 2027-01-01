@@ -22,7 +22,7 @@ Chez [[Shimʿon-le-Farisaios|Shimʿōn]], une femme se tient en pleurs derrière
 
 ### Celles qu'on essuie
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 16 emplois sur les 18 comparés rendent (*dimʿāh* / דִּמְעָה | *dakruon* / δάκρυον), les larmes. [[Yeshaʿyahu|Yəshaʿyāhū]] annonce que **ʾĂdonāy** **YHWH** effacera la *dimʿāh* de tous les visages (*Ésaïe* 25:8).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 16 emplois sur les 18 comparés rendent (*dimʿāh* / דִּמְעָה | *dakruon* / δάκρυον), les larmes. [[Yeshaʿyahu|YəshaʿYāhū]] annonce que **ʾĂdonāy** **YHWH** effacera la *dimʿāh* de tous les visages (*Ésaïe* 25:8).
 
 L'*Apocalypse* reprend l'image deux fois : « *et* **ʾĔlohīm** *essuiera tout* dakruon *de leurs yeux* » (*Apocalypse* 7:17, et de même 21:4). Le mot y est au singulier : tout *dakruon*, chacune.
 

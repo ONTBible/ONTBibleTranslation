@@ -1,4 +1,4 @@
-# Səgūv, fils de Ḥīʾél
+# Səgūv, fils de ḤīʾÉl
 
 ## Prononciation
 
@@ -14,13 +14,13 @@
 
 ## Le jour des portes
 
-Səgūv est le plus jeune fils de [[Ḥiʾel|Ḥīʾél]], l'homme qui rebâtit [[Yeriḥo|Yəřīḥoh]]. Son frère aîné est mort quand on a posé les fondations. Lui meurt à la fin, quand le père dresse les portes de la ville (*1 Rois* 16:34).
+Səgūv est le plus jeune fils de [[Ḥiʾel|ḤīʾÉl]], l'homme qui rebâtit [[Yeriḥo|Yəřīḥoh]]. Son frère aîné est mort quand on a posé les fondations. Lui meurt à la fin, quand le père dresse les portes de la ville (*1 Rois* 16:34).
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] l'avait annoncé bien longtemps avant (*Josué* 6:26). Entre les deux morts, le chantier a continué. Le récit ne donne aucune explication.
 
 ## Voir aussi
 
-Sa maison : [[Ḥiʾel|Ḥīʾél]] son père.
+Sa maison : [[Ḥiʾel|ḤīʾÉl]] son père.
 
 Son frère : [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]].
 

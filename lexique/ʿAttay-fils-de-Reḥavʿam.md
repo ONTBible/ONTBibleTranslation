@@ -13,13 +13,13 @@
 
 ## Frère du prochain roi
 
-ʿAttay a la même mère que [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], le futur **mèlèkh** de [[Yehudah|Yəhūdāh]]. C'est [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], l'épouse que [[Reḥavʿam|Řəḥavʿām]] aime le plus. Elle a quatre enfants : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], ʿAttay, [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] et [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]] (*2 Chroniques* 11:20). Le roi choisit le premier pour régner. ʿAttay, le deuxième, n'est plus jamais nommé. Un combattant de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], venu rejoindre [[Dawid|Dāwid]], avait porté ce nom avant lui (*1 Chroniques* 12:12 (12:11)).
+ʿAttay a la même mère que [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], le futur **mèlèkh** de [[Yehudah|Yəhūdāh]]. C'est [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], l'épouse que [[Reḥavʿam|Řəḥavʿām]] aime le plus. Elle a quatre enfants : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], ʿAttay, [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] et [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]] (*2 Chroniques* 11:20). Le roi choisit le premier pour régner. ʿAttay, le deuxième, n'est plus jamais nommé. Un combattant de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], venu rejoindre [[Dawid|Dāwid]], avait porté ce nom avant lui (*1 Chroniques* 12:12 (12:11)).
 
 ## Voir aussi
 
 Ses parents : [[Reḥavʿam|Řəḥavʿām]] son père et [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] sa mère.
 
-Ses frères et sœurs : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] et [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Ses frères et sœurs : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] et [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## Le même nom
 

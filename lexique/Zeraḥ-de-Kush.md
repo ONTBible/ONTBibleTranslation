@@ -21,7 +21,7 @@ Cinq autres personnes le portent.
 
 - [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ, fils de Shimʿōn]]
 - [[Zeraḥ-fils-de-Yehudah|Zèřaḥ, fils de Yəhūdāh]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, fils de Řəʿūʾél]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, fils de ŘəʿūʾÉl]]
 - [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ, fils de ʿIddō]]
 - [[Zeraḥ-pere-de-Yovav|Zèřaḥ, père de Yōvāv]]
 

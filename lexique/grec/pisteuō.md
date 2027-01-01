@@ -22,7 +22,7 @@ On le voit avec [[ʾAvraham|ʾAvřāhām]], à qui **YHWH** promet une descendan
 
 ### Croire quelqu'un, croire vers quelqu'un
 
-Le grec construit ce verbe de plusieurs façons. On croit une personne : on tient pour vrai ce qu'elle dit. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] devient muet « *parce que tu* n'episteusas *pas mes paroles* », lui dit le **malʾākh** (*Luc* 1:20).
+Le grec construit ce verbe de plusieurs façons. On croit une personne : on tient pour vrai ce qu'elle dit. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] devient muet « *parce que tu* n'episteusas *pas mes paroles* », lui dit le **malʾākh** (*Luc* 1:20).
 
 On croit aussi « vers » quelqu'un, avec le petit mot *eis*. Cette tournure se lit entre autres chez [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], où se trouvent 98 des 241 emplois du verbe : « *beaucoup* episteusan *en lui* » (*Jean* 8:30).
 

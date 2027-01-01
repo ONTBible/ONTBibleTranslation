@@ -16,11 +16,11 @@
 
 Il paraît ==une seule fois==, dans un seul verset. [[ʾAḥʾāv]] prend pour femme [[ʾĪzèvèl]], ==fille d'ʾÈthbaʿal, roi des gens de [[Tsīdon]]== — et il se met à servir [[Baʿal]] (*1 Rois* 16:31). Le texte ne dit rien d'autre de lui. Mais les deux choses se suivent dans la même phrase : ==la fille d'ʾÈthbaʿal, puis le service de [[Baʿal]]==.
 
-Et le récit qui suit va chez lui. Pendant la sécheresse, **YHWH** envoie [[ʾÉliyyāhū]] à [[Tsarefat|Tsāřəfath]], ==qui est à [[Tsidon|Tsīdon]]== (*1 Rois* 17:9), chez une veuve qui n'a plus qu'une poignée de farine (17:12). Le **nāvīʾ** de **YHWH** se cache dans le royaume du père d'[[ʾIzevel|ʾĪzèvèl]], et c'est une femme de ce pays qui le nourrit. Les *Bəsōřōth* s'en souviennent : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le rappelle à [[Natsrat|Nātsəřath]] (*Luc* 4:25-26).
+Et le récit qui suit va chez lui. Pendant la sécheresse, **YHWH** envoie [[ʾÉliYYāhū]] à [[Tsarefat|Tsāřəfath]], ==qui est à [[Tsidon|Tsīdon]]== (*1 Rois* 17:9), chez une veuve qui n'a plus qu'une poignée de farine (17:12). Le **nāvīʾ** de **YHWH** se cache dans le royaume du père d'[[ʾIzevel|ʾĪzèvèl]], et c'est une femme de ce pays qui le nourrit. Les *Bəsōřōth* s'en souviennent : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le rappelle à [[Natsrat|Nātsəřath]] (*Luc* 4:25-26).
 
 ## Ce que les voisins disent de lui
 
-Josèphe, au premier siècle, cite un historien de Tyr, Ménandre d'Éphèse, qui nomme *Ithōbalos* : ==prêtre d'[[ʿAshtoret|ʿAshtořèth]]== avant d'être roi, il prend le trône en tuant son prédécesseur, et règne trente-deux ans. Ménandre rapporte aussi, sous son règne, ==une année entière sans pluie==, qui prit fin quand le roi eut supplié. Josèphe y voit la sécheresse du temps d'[[ʾEliyyahu|ʾÉliyyāhū]], vue de l'autre côté de la frontière. Le texte hébreu, lui, parle de plusieurs années (*1 Rois* 18:1), et il ne connaît pas ce récit.
+Josèphe, au premier siècle, cite un historien de Tyr, Ménandre d'Éphèse, qui nomme *Ithōbalos* : ==prêtre d'[[ʿAshtoret|ʿAshtořèth]]== avant d'être roi, il prend le trône en tuant son prédécesseur, et règne trente-deux ans. Ménandre rapporte aussi, sous son règne, ==une année entière sans pluie==, qui prit fin quand le roi eut supplié. Josèphe y voit la sécheresse du temps d'[[ʾEliyyahu|ʾÉliYYāhū]], vue de l'autre côté de la frontière. Le texte hébreu, lui, parle de plusieurs années (*1 Rois* 18:1), et il ne connaît pas ce récit.
 
 ## Voir aussi
 

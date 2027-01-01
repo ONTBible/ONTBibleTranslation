@@ -22,7 +22,7 @@ Le pays est ravagé, et les gens fuient vers [[Tsoʿar|Tsoʿař]]. « *Sur le c
 
 ## Le roi qui la reprend
 
-[[Meshaʿ-roi-de-Moʾav|Méshaʿ]], roi de [[Moʾav|Mōʾāv]], a fait graver ses victoires sur une pierre, au temps des rois de [[Yisraʾel|Yisřāʾél]]. À la fin du texte, son dieu [[Kemosh|Kəmōsh]] lui dit de descendre combattre contre une ville au nom presque pareil. C'est sans doute celle-ci.
+[[Meshaʿ-roi-de-Moʾav|Méshaʿ]], roi de [[Moʾav|Mōʾāv]], a fait graver ses victoires sur une pierre, au temps des rois de [[Yisraʾel|YisřāʾÉl]]. À la fin du texte, son dieu [[Kemosh|Kəmōsh]] lui dit de descendre combattre contre une ville au nom presque pareil. C'est sans doute celle-ci.
 
 On ne sait pas où elle était. On la cherche dans le midi de [[Moʾav|Mōʾāv]], du côté de Kérak.
 

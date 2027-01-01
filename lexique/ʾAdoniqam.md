@@ -18,7 +18,7 @@ Les fils d'ʾĂdonīqām sont l'une des familles rentrées de [[Bavel|Bāvèl]] 
 
 ## « Les derniers »
 
-Bien des années après, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] part à son tour de [[Bavel|Bāvèl]]. Il note les hommes qui le suivent, famille par famille. Pour presque toutes, il donne un seul chef. Pour les fils d'ʾĂdonīqām, il en donne trois : [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]], [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]] et [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]], avec soixante hommes. Il ajoute un mot : ce sont « *les derniers* » (*Esdras* 8:13). On peut comprendre que toute la famille était alors partie, et qu'il ne restait plus personne d'elle à [[Bavel|Bāvèl]]. On peut aussi comprendre qu'ils sont arrivés après les autres. Le texte ne précise pas.
+Bien des années après, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] part à son tour de [[Bavel|Bāvèl]]. Il note les hommes qui le suivent, famille par famille. Pour presque toutes, il donne un seul chef. Pour les fils d'ʾĂdonīqām, il en donne trois : [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]], [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl]] et [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh]], avec soixante hommes. Il ajoute un mot : ce sont « *les derniers* » (*Esdras* 8:13). On peut comprendre que toute la famille était alors partie, et qu'il ne restait plus personne d'elle à [[Bavel|Bāvèl]]. On peut aussi comprendre qu'ils sont arrivés après les autres. Le texte ne précise pas.
 
 ## D'où nous le savons
 

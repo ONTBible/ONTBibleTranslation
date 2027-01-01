@@ -14,7 +14,7 @@
 
 ## Le fleuve des déportés
 
-L'an neuf de [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], le roi d'[[ʾAssur|ʾAshshūř]] prend [[Shomron|Shoməřōn]]. Il emmène [[Yisraʾel|Yisřāʾél]] loin de chez lui et l'installe « *à [[Ḥalaḥ|Ḥălaḥ]], et sur le Ḥāvōř, le fleuve de [[Gozan|Gōzān]], et dans les villes de [[Madai|Māday]]* » (*2 Rois* 17:6). La même phrase revient au chapitre suivant (18:11).
+L'an neuf de [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], le roi d'[[ʾAssur|ʾAshshūř]] prend [[Shomron|Shoməřōn]]. Il emmène [[Yisraʾel|YisřāʾÉl]] loin de chez lui et l'installe « *à [[Ḥalaḥ|Ḥălaḥ]], et sur le Ḥāvōř, le fleuve de [[Gozan|Gōzān]], et dans les villes de [[Madai|Māday]]* » (*2 Rois* 17:6). La même phrase revient au chapitre suivant (18:11).
 
 D'autres y étaient déjà. Un roi d'avant, [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], avait pris les tribus de l'autre côté du [[Yarden|Yařdén]], [[Reʾuven|Řəʾūvén]], [[Gad-fils-de-Yaʿaqov|Gād]] et la moitié de [[Menashsheh|Mənashshèh]]. Il les avait menées au même fleuve (*1 Chroniques* 5:26). ==Ils y sont « *jusqu'à ce jour* »==, dit le livre.
 

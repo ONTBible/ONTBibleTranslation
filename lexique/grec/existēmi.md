@@ -20,7 +20,7 @@ C'est l'emploi le plus fréquent ici. Un paralysé prend son lit et sort devant 
 
 ### Trembler
 
-La Septante, la traduction grecque de la Bible hébraïque, le met 9 fois sur 27 pour (*ḥāřad* / חָרַד | *existēmi* / ἐξίστημι), « trembler ». Les invités d'[[ʾAdoniyyah|ʾĂdoniyyāh]] tremblent, se lèvent et s'en vont chacun de son côté (*1 Rois* 1:49). L'hébreu voit le corps qui frémit ; le grec, l'homme sorti de lui-même.
+La Septante, la traduction grecque de la Bible hébraïque, le met 9 fois sur 27 pour (*ḥāřad* / חָרַד | *existēmi* / ἐξίστημι), « trembler ». Les invités d'[[ʾAdoniyyah|ʾĂdoniYYāh]] tremblent, se lèvent et s'en vont chacun de son côté (*1 Rois* 1:49). L'hébreu voit le corps qui frémit ; le grec, l'homme sorti de lui-même.
 
 ### Fou ?
 

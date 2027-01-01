@@ -15,7 +15,7 @@
 
 Onze hommes de [[Gad-fils-de-Yaʿaqov|Gād]] viennent trouver [[Dawid|Dāwid]] au désert. ʿÉzèř marche en tête : « *ʿÉzèř, le chef* » (*1 Chroniques* 12:10 (12:9)). Les dix autres sont comptés après lui, du deuxième au onzième.
 
-Son nom tombe juste. [[Dawid|Dāwid]] est traqué, il a besoin d'aide, et le premier qui entre dans son refuge s'appelle « Aide ». Avec lui viennent des soldats entraînés, qui savent tenir le bouclier et la lance. Son second s'appelle [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh]].
+Son nom tombe juste. [[Dawid|Dāwid]] est traqué, il a besoin d'aide, et le premier qui entre dans son refuge s'appelle « Aide ». Avec lui viennent des soldats entraînés, qui savent tenir le bouclier et la lance. Son second s'appelle [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh]].
 
 ## Le même nom
 

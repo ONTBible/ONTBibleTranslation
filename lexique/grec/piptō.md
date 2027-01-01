@@ -22,15 +22,15 @@ Le français dit « se jeter aux pieds » ou « se prosterner ». Le grec ga
 
 La Septante, la traduction grecque de la Bible hébraïque, met *piptō* surtout pour (*nāfal* / נָפַל | *piptō* / πίπτω), « tomber » : 183 fois sur 207 emplois comparés. L'hébreu dit de même la chute, la mort au combat, et le lot qui échoit.
 
-Quand on tire au sort celui qui prendra la place laissée vide parmi les Douze, « *le sort* epesen *sur* [[Mattityah-choisi-par-le-sort|Mattithyāh]] » (*Actes* 1:26).
+Quand on tire au sort celui qui prendra la place laissée vide parmi les Douze, « *le sort* epesen *sur* [[Mattityah-choisi-par-le-sort|MattithYāh]] » (*Actes* 1:26).
 
-Une ville tombe aussi. [[Yeshaʿyahu|Yəshaʿyāhū]] entend crier : « *Elle est tombée, elle est tombée,* [[Bavel|Bāvèl]] » (*Ésaïe* 21:9), et l'hébreu répète *nāfəlāh*. L'*Apocalypse* reprend le cri, deux fois lui aussi : « Epesen, epesen [[Bavel|Bāvèl]] *la grande* » (*Apocalypse* 18:2).
+Une ville tombe aussi. [[Yeshaʿyahu|YəshaʿYāhū]] entend crier : « *Elle est tombée, elle est tombée,* [[Bavel|Bāvèl]] » (*Ésaïe* 21:9), et l'hébreu répète *nāfəlāh*. L'*Apocalypse* reprend le cri, deux fois lui aussi : « Epesen, epesen [[Bavel|Bāvèl]] *la grande* » (*Apocalypse* 18:2).
 
 ### Le contraire de rester debout
 
 « *Que celui qui croit se tenir debout prenne garde de ne pas* pesē » (*1 Corinthiens* 10:12). [[Shaʾul-de-Tarsos|Shāʾūl]] vient de rappeler les morts du désert, « *vingt-trois mille* » en un jour (*1 Corinthiens* 10:8).
 
-Il distingue pourtant trébucher et tomber. Une partie d'[[Yisraʾel|Yisřāʾél]] s'est endurcie, et il demande : « *ont-ils trébuché pour qu'ils* pesōsin *? Que cela n'advienne pas !* » (*Romains* 11:11).
+Il distingue pourtant trébucher et tomber. Une partie d'[[Yisraʾel|YisřāʾÉl]] s'est endurcie, et il demande : « *ont-ils trébuché pour qu'ils* pesōsin *? Que cela n'advienne pas !* » (*Romains* 11:11).
 
 Et il écrit d'une seule chose qu'elle « *ne* piptei *jamais* » : l'amour (*1 Corinthiens* 13:8).
 

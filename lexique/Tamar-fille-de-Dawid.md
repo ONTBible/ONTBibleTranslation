@@ -18,7 +18,7 @@ Tāmāř est la fille de [[Dawid|Dāwid]] et la sœur d'[[ʾAvshalom|ʾAvshālō
 
 ## Ce qu'elle dit
 
-Elle refuse, et elle parle clairement. « *Non, mon frère, ne me fais pas violence, car on n'agit pas ainsi en [[Yisraʾel|Yisřāʾél]]* » (*2 Samuel* 13:12). Elle demande où elle porterait sa honte. Elle lui dit de s'adresser à leur père, le **mèlèkh**. [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] ne veut pas l'écouter. ==Il est plus fort qu'elle, et il la viole== (*2 Samuel* 13:14).
+Elle refuse, et elle parle clairement. « *Non, mon frère, ne me fais pas violence, car on n'agit pas ainsi en [[Yisraʾel|YisřāʾÉl]]* » (*2 Samuel* 13:12). Elle demande où elle porterait sa honte. Elle lui dit de s'adresser à leur père, le **mèlèkh**. [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] ne veut pas l'écouter. ==Il est plus fort qu'elle, et il la viole== (*2 Samuel* 13:14).
 
 Aussitôt après, il se met à la haïr. Il lui ordonne de partir. Elle proteste encore : la chasser serait pire que ce qu'il vient de faire (*2 Samuel* 13:16). Il la fait jeter dehors, et un serviteur verrouille la porte.
 
@@ -38,7 +38,7 @@ On ne la revoit plus. [[ʾAvshalom|ʾAvshālōm]] aura une fille, qui s'appeller
 
 Sa maison : [[Dawid|Dāwid]] son père.
 
-Ses frères : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] et [[ʾElishuaʿ|ʾĔlīshūaʿ]], et d'autres.
+Ses frères : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] et [[ʾElishuaʿ|ʾĔlīshūaʿ]], et d'autres.
 
 ## Le même nom
 

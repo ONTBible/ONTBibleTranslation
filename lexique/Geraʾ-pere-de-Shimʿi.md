@@ -20,7 +20,7 @@ La famille est de [[Baḥurim|Baḥūřīm]], près de [[Yerushalayim|Yəřūsh�
 
 ## Un nom de famille ?
 
-Géřāʾ est un nom courant dans la tribu de [[Binyamin|Binyāmin]]. L'ancêtre de la tribu a déjà [[Geraʾ-fils-de-Binyamin|un fils appelé ainsi]] (*Genèse* 46:21). Bien avant [[Dawid|Dāwid]], [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], qui délivra [[Yisraʾel|Yisřāʾél]] de [[Moʾav|Mōʾāv]], est lui aussi « *fils de Géřāʾ* » (*Juges* 3:15).
+Géřāʾ est un nom courant dans la tribu de [[Binyamin|Binyāmin]]. L'ancêtre de la tribu a déjà [[Geraʾ-fils-de-Binyamin|un fils appelé ainsi]] (*Genèse* 46:21). Bien avant [[Dawid|Dāwid]], [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], qui délivra [[Yisraʾel|YisřāʾÉl]] de [[Moʾav|Mōʾāv]], est lui aussi « *fils de Géřāʾ* » (*Juges* 3:15).
 
 En hébreu, « fils de » peut vouloir dire « descendant de ». Géřāʾ est donc peut-être le père de [[Shimʿi-fils-de-Geraʾ|Shimʿī]], peut-être seulement l'ancêtre de son clan. Le texte ne le précise pas.
 

@@ -25,7 +25,7 @@ Trois formes se rencontrent dès la *Genèse* :
 
 D'où vient-elle ? Quatre chapitres plus tôt, [[Pařʿoh]] avait comblé [[ʾAvřām]] de bêtes, de serviteurs et de **shəfāḥōth** (*Genèse* 12:16). Elle était peut-être du nombre. Le texte ne le dit pas, il laisse le lecteur s'en souvenir.
 
-Écoute aussi le verbe. [[Sarai|Sāřay]] la courbe, **ʿānāh** (*Genèse* 16:6). Un chapitre plus haut, le même verbe annonçait ce que la descendance d'[[ʾAvřām]] subirait dans un pays étranger (*Genèse* 15:13). Et il reviendra quand [[Mitsřayim]] courbera [[Yisraʾel|Yisřāʾél]] (*Exode* 1:11-12). ==La première courbée est une [[Mitsrayim|Mitsřīth]], dans la tente d'[[ʾAvřām]].==
+Écoute aussi le verbe. [[Sarai|Sāřay]] la courbe, **ʿānāh** (*Genèse* 16:6). Un chapitre plus haut, le même verbe annonçait ce que la descendance d'[[ʾAvřām]] subirait dans un pays étranger (*Genèse* 15:13). Et il reviendra quand [[Mitsřayim]] courbera [[Yisraʾel|YisřāʾÉl]] (*Exode* 1:11-12). ==La première courbée est une [[Mitsrayim|Mitsřīth]], dans la tente d'[[ʾAvřām]].==
 
 ## Quand le pays veut dire les gens
 

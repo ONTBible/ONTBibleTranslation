@@ -8,7 +8,7 @@
 
 Prêter l'oreille : le français a presque la même image. Dans (*enōtizomai* / ἐνωτίζομαι), il y a *en*, « dans », et *ous*, « l'oreille ». C'est faire entrer dans son oreille.
 
-[[Kefaʾ|Kéfāʾ]] se lève et parle à la foule de [[Yerushalayim|Yəřūshālayim]] : « *que ceci vous soit connu, et* enōtisasthe *mes paroles* » (*Actes* 2:14). Un **nāvīʾ** avait commencé de la même façon : *Joël* 1:2 dit en hébreu « écoutez » puis « prêtez l'oreille ». La Septante, la traduction grecque de la Bible hébraïque, y met ce verbe. Quelques phrases plus loin, [[Kefaʾ|Kéfāʾ]] cite justement [[Yoʾel|Yōʾél]].
+[[Kefaʾ|Kéfāʾ]] se lève et parle à la foule de [[Yerushalayim|Yəřūshālayim]] : « *que ceci vous soit connu, et* enōtisasthe *mes paroles* » (*Actes* 2:14). Un **nāvīʾ** avait commencé de la même façon : *Joël* 1:2 dit en hébreu « écoutez » puis « prêtez l'oreille ». La Septante, la traduction grecque de la Bible hébraïque, y met ce verbe. Quelques phrases plus loin, [[Kefaʾ|Kéfāʾ]] cite justement [[Yoʾel|YōʾÉl]].
 
 ## D'où nous le savons
 

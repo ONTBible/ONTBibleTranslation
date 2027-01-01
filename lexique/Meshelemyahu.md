@@ -1,4 +1,4 @@
-# Məshèlèmyāhū
+# MəshèlèmYāhū
 
 ## Prononciation
 
@@ -12,21 +12,21 @@
 
 ## Le **Shém**
 
-(*Məshèlèmyāhū* / מְשֶׁלֶמְיָהוּ). On y reconnaît *Yāhū*, une forme courte de **YHWH**, et un verbe qui veut dire « rendre », « compléter ». Le sens exact n'est pas sûr. Le nom s'écrit aussi Məshèlèmyāh.
+(*MəshèlèmYāhū* / מְשֶׁלֶמְיָהוּ). On y reconnaît *Yāhū*, une forme courte de **YHWH**, et un verbe qui veut dire « rendre », « compléter ». Le sens exact n'est pas sûr. Le nom s'écrit aussi MəshèlèmYāh.
 
 ## Dix-huit hommes pour une porte
 
-Au temps de [[Dawid|Dāwid]], on organise les portiers du sanctuaire. Məshèlèmyāhū ouvre la liste. Il est fils de [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]], de la famille de [[Qoraḥ|Qořaḥ]] (*1 Chroniques* 26:1). Il a sept fils. Avec ses frères, cela fait dix-huit hommes « *de force* » (*1 Chroniques* 26:9). Il en faut, pour tenir une porte et arrêter une foule.
+Au temps de [[Dawid|Dāwid]], on organise les portiers du sanctuaire. MəshèlèmYāhū ouvre la liste. Il est fils de [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]], de la famille de [[Qoraḥ|Qořaḥ]] (*1 Chroniques* 26:1). Il a sept fils. Avec ses frères, cela fait dix-huit hommes « *de force* » (*1 Chroniques* 26:9). Il en faut, pour tenir une porte et arrêter une foule.
 
 ## Le tirage au sort
 
-On ne choisit pas les postes, on les tire au sort. « *Le sort tomba à l'orient pour Shèlèmyāhū* » (*1 Chroniques* 26:14). C'est encore lui, avec un nom raccourci. L'orient est le côté du soleil levant. Six [[Lewi|Ləwiyyim]] y montent la garde, contre quatre par jour au septentrion et au midi (*1 Chroniques* 26:17).
+On ne choisit pas les postes, on les tire au sort. « *Le sort tomba à l'orient pour ShèlèmYāhū* » (*1 Chroniques* 26:14). C'est encore lui, avec un nom raccourci. L'orient est le côté du soleil levant. Six [[Lewi|Ləwiyyim]] y montent la garde, contre quatre par jour au septentrion et au midi (*1 Chroniques* 26:17).
 
-Son fils aîné, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], garde déjà l'entrée de la tente (*1 Chroniques* 9:21). Il reçoit la porte du septentrion.
+Son fils aîné, [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], garde déjà l'entrée de la tente (*1 Chroniques* 9:21). Il reçoit la porte du septentrion.
 
 ## Voir aussi
 
-Ses enfants : [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] et [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Ses enfants : [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] et [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## D'où nous le savons
 

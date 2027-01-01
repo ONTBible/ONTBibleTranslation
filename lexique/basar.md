@@ -15,7 +15,7 @@ Le ==bāsāř== (*bāsāř* / בָּשָׂר) hébreu est plus simple et plus la
 
 ## Toi, en tant que tu passes
 
-Le texte oppose bien le ==bāsāř== à quelque chose, mais ce n'est pas à ton âme. C'est à la force de ce qui ne meurt pas. [[Yeshaʿyahu|Yəshaʿyāhū]] dit des armées de [[Mitsrayim|Mitsřayim]] : « *leurs chevaux sont* bāsāř *et non* **řūaḥ** » (Ésaïe 31:3). Il ne parle pas d'une faute des chevaux. Il dit qu'ils sont ==fragiles==, et qu'on ne s'appuie pas là-dessus.
+Le texte oppose bien le ==bāsāř== à quelque chose, mais ce n'est pas à ton âme. C'est à la force de ce qui ne meurt pas. [[Yeshaʿyahu|YəshaʿYāhū]] dit des armées de [[Mitsrayim|Mitsřayim]] : « *leurs chevaux sont* bāsāř *et non* **řūaḥ** » (Ésaïe 31:3). Il ne parle pas d'une faute des chevaux. Il dit qu'ils sont ==fragiles==, et qu'on ne s'appuie pas là-dessus.
 
 Un autre verset le dit de nous : **YHWH** « *se souvint qu'ils étaient* bāsāř, *un souffle qui s'en va et ne revient pas* » (Psaumes 78:39).
 

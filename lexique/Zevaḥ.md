@@ -27,7 +27,7 @@ Zèvaḥ est **mèlèkh** de [[Midyan|Midyān]], avec [[Tsalmunnaʿ|Tsalmunnāʿ
 
 Il ordonne à son fils aîné de les tuer. Le garçon a peur. Les deux prisonniers demandent que [[Gidʿon|Gidʿōn]] le fasse lui-même, et il le fait (*Juges* 8:21).
 
-Le butin montre leur richesse : des anneaux d'or, des pendants, des vêtements de pourpre (*Juges* 8:26). Un psaume se souvient d'eux et souhaite leur sort aux ennemis de [[Yisraʾel|Yisřāʾél]] (*Psaumes* 83:12 (83:11)).
+Le butin montre leur richesse : des anneaux d'or, des pendants, des vêtements de pourpre (*Juges* 8:26). Un psaume se souvient d'eux et souhaite leur sort aux ennemis de [[Yisraʾel|YisřāʾÉl]] (*Psaumes* 83:12 (83:11)).
 
 ## D'où nous le savons
 

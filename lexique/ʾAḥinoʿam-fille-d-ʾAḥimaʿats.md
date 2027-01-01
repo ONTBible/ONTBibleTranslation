@@ -15,9 +15,9 @@
 
 ## La première femme de mèlèkh
 
-ʾĂḥīnoʿam est la **ʾishshāh** de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*1 Samuel* 14:50). Le verset qui précède cite trois fils et deux filles de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Elle est nommée aussitôt après eux. On la tient donc pour leur mère, même si le texte ne l'écrit pas en toutes lettres.
+ʾĂḥīnoʿam est la **ʾishshāh** de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** de [[Yisraʾel|YisřāʾÉl]] (*1 Samuel* 14:50). Le verset qui précède cite trois fils et deux filles de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Elle est nommée aussitôt après eux. On la tient donc pour leur mère, même si le texte ne l'écrit pas en toutes lettres.
 
-On ne la voit jamais agir. Une autre [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], venue de Yizřəʿèʾl, sera la **ʾishshāh** de [[Dawid|Dāwid]].
+On ne la voit jamais agir. Une autre [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], venue de YizřəʿÈʾl, sera la **ʾishshāh** de [[Dawid|Dāwid]].
 
 ## Voir aussi
 
@@ -31,7 +31,7 @@ Ses enfants : [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvī
 
 Une autre personne le porte.
 
-- [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam de Yizřəʿèʾl]]
+- [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam de YizřəʿÈʾl]]
 
 ## D'où nous le savons
 

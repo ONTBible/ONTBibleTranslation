@@ -1,4 +1,4 @@
-# Yōyāřīv, fils de Zəkhařyāh
+# Yōyāřīv, fils de ZəkhařYāh
 
 ## Prononciation
 
@@ -13,13 +13,13 @@
 
 ## Deux Yōyāřīv, deux tribus
 
-Ce Yōyāřīv est de la tribu de [[Yehudah|Yəhūdāh]]. Son descendant [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]] est un des chefs qui vivent à [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:5). Cinq versets plus loin, le même nom revient chez les **kohănīm**, ceux qui servent au sanctuaire (*Néhémie* 11:10). [[Yoyariv-chef-de-famille-de-kohanim|Celui-là]] est à la tête d'une famille connue. De celui-ci, on ne sait que le nom de son père et celui de son fils.
+Ce Yōyāřīv est de la tribu de [[Yehudah|Yəhūdāh]]. Son descendant [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]] est un des chefs qui vivent à [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:5). Cinq versets plus loin, le même nom revient chez les **kohănīm**, ceux qui servent au sanctuaire (*Néhémie* 11:10). [[Yoyariv-chef-de-famille-de-kohanim|Celui-là]] est à la tête d'une famille connue. De celui-ci, on ne sait que le nom de son père et celui de son fils.
 
 ## Voir aussi
 
-Sa maison : [[Zekharyah-fils-du-Shiloni|Zəkhařyāh]] son père.
+Sa maison : [[Zekharyah-fils-du-Shiloni|ZəkhařYāh]] son père.
 
-Son fils : [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh]].
+Son fils : [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh]].
 
 ## Le même nom
 

@@ -10,7 +10,7 @@
 
 « Maître de loi » : (*nomodidaskalos* / νομοδιδάσκαλος) colle ensemble *nomos*, la loi, et *didaskalos*, celui qui enseigne. D'après Abbott-Smith, on ne trouve ce mot que dans la *Bəřīth Ḥădāshāh* et chez les auteurs chrétiens. Ailleurs, le grec a des composés voisins.
 
-Un jour que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigne, « *il y avait, assis là, des* [[Farisaioi|Pəřūshīm]] *et des* nomodidaskaloi *venus de tout village* » (*Luc* 5:17). La loi qu'ils enseignent est la *Tōřāh*. Un seul est nommé : [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], « nomodidaskalos *honoré de tout le peuple* » (*Actes* 5:34). Il se lève dans le conseil et fait sortir un moment les hommes qu'on juge, avant de parler.
+Un jour que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigne, « *il y avait, assis là, des* [[Farisaioi|Pəřūshīm]] *et des* nomodidaskaloi *venus de tout village* » (*Luc* 5:17). La loi qu'ils enseignent est la *Tōřāh*. Un seul est nommé : [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], « nomodidaskalos *honoré de tout le peuple* » (*Actes* 5:34). Il se lève dans le conseil et fait sortir un moment les hommes qu'on juge, avant de parler.
 
 Le troisième emploi est un reproche. Des gens veulent être *nomodidaskaloi* « *sans saisir ni ce qu'ils disent, ni ce qu'ils affirment* » (*1 Timothée* 1:7).
 

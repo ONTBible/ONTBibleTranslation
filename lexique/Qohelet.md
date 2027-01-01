@@ -26,7 +26,7 @@ Il rassemble des gens : « *Qohèlèth a encore enseigné la* **daʿath** *au p
 
 ## Ce qu'il dit de lui-même
 
-« *Paroles de Qohèlèth, fils de [[Dāwid]], roi à [[Yerushalayim|Yəřūshālayim]]* » (*Ecclésiaste* 1:1). Puis : « *moi, Qohèlèth, j'ai été roi sur [[Yisraʾel|Yisřāʾél]] à [[Yerushalayim|Yəřūshālayim]], et j'ai appliqué mon* **lév** *à chercher et à explorer par la* **ḥokhmāh** » (*Ecclésiaste* 1:12-13). Le texte s'arrête là. La tradition y a reconnu [[Shelomoh|Shəlomoh]] ; ==le livre ne prononce jamais ce nom==.
+« *Paroles de Qohèlèth, fils de [[Dāwid]], roi à [[Yerushalayim|Yəřūshālayim]]* » (*Ecclésiaste* 1:1). Puis : « *moi, Qohèlèth, j'ai été roi sur [[Yisraʾel|YisřāʾÉl]] à [[Yerushalayim|Yəřūshālayim]], et j'ai appliqué mon* **lév** *à chercher et à explorer par la* **ḥokhmāh** » (*Ecclésiaste* 1:12-13). Le texte s'arrête là. La tradition y a reconnu [[Shelomoh|Shəlomoh]] ; ==le livre ne prononce jamais ce nom==.
 
 ## Le mot qui encadre tout
 

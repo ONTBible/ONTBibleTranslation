@@ -13,7 +13,7 @@
 
 ## Le deuxième des douze
 
-[[Yishmaʿeʾl|Yishmāʿéʾl]] a douze fils. Qédāř naît le deuxième, après [[Nevayot|Nəvāyōth]] (*Genèse* 25:13). Chacun des douze devient le chef d'un peuple, avec ses villages et ses campements (*Genèse* 25:16).
+[[Yishmaʿeʾl|YishmāʿÉʾl]] a douze fils. Qédāř naît le deuxième, après [[Nevayot|Nəvāyōth]] (*Genèse* 25:13). Chacun des douze devient le chef d'un peuple, avec ses villages et ses campements (*Genèse* 25:16).
 
 De l'homme lui-même, on ne sait rien d'autre. Partout ailleurs, Qédāř est le nom de ses descendants, des nomades du désert d'Arabie. Aucun de ses frères n'est cité aussi souvent.
 
@@ -27,19 +27,19 @@ Dans un psaume, un homme se plaint de vivre en étranger, « *près des tentes 
 
 Qédāř élève du petit bétail. Ses chefs font du commerce avec [[Tsor|Tsoř]], le grand port : ils lui vendent des agneaux, des béliers et des boucs (*Ézéchiel* 27:21).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] imagine ces troupeaux en route vers [[Yerushalayim|Yəřūshālayim]] : « *Tout le petit bétail de Qédāř se rassemblera chez toi* » (*Ésaïe* 60:7). Ailleurs, il invite les villages de Qédāř à élever la voix, avec le désert entier (*Ésaïe* 42:11).
+[[Yeshaʿyahu|YəshaʿYāhū]] imagine ces troupeaux en route vers [[Yerushalayim|Yəřūshālayim]] : « *Tout le petit bétail de Qédāř se rassemblera chez toi* » (*Ésaïe* 60:7). Ailleurs, il invite les villages de Qédāř à élever la voix, avec le désert entier (*Ésaïe* 42:11).
 
 ## La fin annoncée
 
-Qédāř a aussi des archers, des **gibbōřīm**, des combattants redoutés. [[Yeshaʿyahu|Yəshaʿyāhū]] annonce pourtant que dans un an, compté au jour près, « *toute la **kāvōd** de Qédāř finira* » : tout ce qui fait son poids et sa force. Des archers, il en restera peu (*Ésaïe* 21:16-17).
+Qédāř a aussi des archers, des **gibbōřīm**, des combattants redoutés. [[Yeshaʿyahu|YəshaʿYāhū]] annonce pourtant que dans un an, compté au jour près, « *toute la **kāvōd** de Qédāř finira* » : tout ce qui fait son poids et sa force. Des archers, il en restera peu (*Ésaïe* 21:16-17).
 
-[[Yirmeyahu|Yiřməyāhū]] parle du coup que leur porte [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** de [[Bavel|Bāvèl]]. L'ordre est donné de prendre leurs tentes, leurs troupeaux et leurs chameaux (*Jérémie* 49:28-29). ==C'est un peuple qui vit tranquille, dit le texte, sans portes ni verrous== (*Jérémie* 49:31).
+[[Yirmeyahu|YiřməYāhū]] parle du coup que leur porte [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** de [[Bavel|Bāvèl]]. L'ordre est donné de prendre leurs tentes, leurs troupeaux et leurs chameaux (*Jérémie* 49:28-29). ==C'est un peuple qui vit tranquille, dit le texte, sans portes ni verrous== (*Jérémie* 49:31).
 
 ## Voir aussi
 
-Sa maison : [[Yishmaʿeʾl|Yishmāʿéʾl]] son père.
+Sa maison : [[Yishmaʿeʾl|YishmāʿÉʾl]] son père.
 
-Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## D'où nous le savons
 

@@ -12,7 +12,7 @@ Quand on a eu le dessous, il reste un résultat : une défaite, une perte. C'est
 
 Des membres du **qāhāl** de [[Korinthos]] se traînent devant les juges. [[Shaʾul-de-Tarsos|Shāʾūl]] leur écrit : « *C'est déjà tout à fait un* hēttēma *pour vous que d'avoir des procès les uns avec les autres* » (*1 Corinthiens* 6:7). Il demande aussitôt : « *Pourquoi ne pas plutôt vous laisser faire du tort ?* »
 
-Aux Romains, il parle de ceux d'[[Yisraʾel|Yisřāʾél]] qui ont trébuché : « *si leur faux pas est la richesse du monde, et leur* hēttēma *la richesse des* **gōyim** » (*Romains* 11:12). « *Combien plus* », continue-t-il, leur *plērōma*, leur plénitude. À cause de ce mot, certains entendent ici « diminution », d'autres gardent « défaite ».
+Aux Romains, il parle de ceux d'[[Yisraʾel|YisřāʾÉl]] qui ont trébuché : « *si leur faux pas est la richesse du monde, et leur* hēttēma *la richesse des* **gōyim** » (*Romains* 11:12). « *Combien plus* », continue-t-il, leur *plērōma*, leur plénitude. À cause de ce mot, certains entendent ici « diminution », d'autres gardent « défaite ».
 
 ## D'où nous le savons
 

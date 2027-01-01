@@ -1,4 +1,4 @@
-# Yəʿīʾél de la famille d'ʾĂdonīqām
+# YəʿīʾÉl de la famille d'ʾĂdonīqām
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, un nom de Dieu.
+(*YəʿīʾÉl* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, un nom de Dieu.
 
 ## Trois chefs pour soixante hommes
 
-D'ordinaire, la liste de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] donne un seul chef par famille. Celle d'[[ʾAdoniqam|ʾĂdonīqām]] en a trois, et le texte prend soin de l'annoncer : « *voici leurs noms* » (*Esdras* 8:13). Yəʿīʾél est nommé au milieu, entre [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] et [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
+D'ordinaire, la liste de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] donne un seul chef par famille. Celle d'[[ʾAdoniqam|ʾĂdonīqām]] en a trois, et le texte prend soin de l'annoncer : « *voici leurs noms* » (*Esdras* 8:13). YəʿīʾÉl est nommé au milieu, entre [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] et [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh]].
 
 Leur groupe est petit : soixante hommes. Aucun père n'est indiqué pour ces trois-là.
 
@@ -22,14 +22,14 @@ Leur groupe est petit : soixante hommes. Aucun père n'est indiqué pour ces tro
 
 Huit autres personnes le portent.
 
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél de la famille de Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, chef dans la tribu de Řəʾūvén]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, chef des Ləwiyyim sous Yoʾshiyyāhū]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, descendant d'ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, fils de Mattanyāh]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, fils de Ḥōthām]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, portier et joueur de lyre]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, scribe de ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl de la famille de Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, chef dans la tribu de Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl, chef des Ləwiyyim sous YoʾshiYYāhū]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, descendant d'ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, fils de MattanYāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, fils de Ḥōthām]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl, portier et joueur de lyre]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, scribe de ʿUzziYYāhū]]
 
 ## D'où nous le savons
 

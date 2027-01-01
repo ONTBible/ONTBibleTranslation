@@ -1,4 +1,4 @@
-# Məshézavʾél, chef du peuple sous Nəḥèmyāh
+# MəshézavʾÉl, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -11,20 +11,20 @@
 
 ## Le **Shém**
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל) veut dire « **ʾÉl** délivre ». **ʾÉl** est le nom de Dieu au singulier.
+(*MəshézavʾÉl* / מְשֵׁיזַבְאֵל) veut dire « **ʾÉl** délivre ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Trois fois en quelques pages
 
-Le nom ne se lit que dans le livre de *Néhémie*. [[Meshezavʾel-grand-pere-de-Meshullam|Un Məshézavʾél]] est le grand-père d'un bâtisseur de la muraille (*Néhémie* 3:4). [[Meshezavʾel-pere-de-Petaḥyah|Un autre]] est le père de [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], qui s'occupe des affaires du peuple auprès du **mèlèkh** de [[Paras|Pāřas]] (*Néhémie* 11:24).
+Le nom ne se lit que dans le livre de *Néhémie*. [[Meshezavʾel-grand-pere-de-Meshullam|Un MəshézavʾÉl]] est le grand-père d'un bâtisseur de la muraille (*Néhémie* 3:4). [[Meshezavʾel-pere-de-Petaḥyah|Un autre]] est le père de [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]], qui s'occupe des affaires du peuple auprès du **mèlèkh** de [[Paras|Pāřas]] (*Néhémie* 11:24).
 
-Celui-ci est le vingt-quatrième des chefs qui scellent l'engagement, devant [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] (*Néhémie* 10:22 (10:21)). Il pourrait être le père de [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]. Le texte ne le précise pas.
+Celui-ci est le vingt-quatrième des chefs qui scellent l'engagement, devant [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] (*Néhémie* 10:22 (10:21)). Il pourrait être le père de [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]]. Le texte ne le précise pas.
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél, grand-père de Məshullām]]
-- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél, père de Pəthaḥyāh]]
+- [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl, grand-père de Məshullām]]
+- [[Meshezavʾel-pere-de-Petaḥyah|MəshézavʾÉl, père de PəthaḥYāh]]
 
 ## D'où nous le savons
 

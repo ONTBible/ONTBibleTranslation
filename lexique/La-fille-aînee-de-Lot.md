@@ -24,7 +24,7 @@ Le narrateur raconte cela sans un mot de jugement. Il dit seulement le but de l'
 
 ## Son fils
 
-Elle met au monde un garçon et lui donne son nom, [[Moʾav|Mōʾāv]]. À l'oreille, ce nom ressemble aux mots hébreux pour « venu du père ». Le peuple de [[Moʾav|Mōʾāv]], voisin de [[Yisraʾel|Yisřāʾél]], fait remonter son origine à lui (*Genèse* 19:37).
+Elle met au monde un garçon et lui donne son nom, [[Moʾav|Mōʾāv]]. À l'oreille, ce nom ressemble aux mots hébreux pour « venu du père ». Le peuple de [[Moʾav|Mōʾāv]], voisin de [[Yisraʾel|YisřāʾÉl]], fait remonter son origine à lui (*Genèse* 19:37).
 
 ## D'où nous le savons
 

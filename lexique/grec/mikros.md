@@ -17,7 +17,7 @@ L'adjectif mesure tout : la taille, la quantité, l'importance. Il mesure aussi 
 
 ### Le petit de la famille
 
-La Septante, la traduction grecque de la Bible hébraïque, place ce mot sous *qātān* et sa forme voisine *qāton* 32 fois sur 46 : (*qātān* / קָטָן | *mikros* / μικρός). L'hébreu dit par là le petit, et aussi ==le plus jeune==. Quand [[Shemuʾel|Shəmūʾél]] demande à [[Yishai|Yishay]] si tous ses fils sont là, le père répond : « *Il reste encore le* qātān, *et voici, il fait paître le troupeau* » (*1 Samuel* 16:11). C'est [[Dawid|Dāwid]].
+La Septante, la traduction grecque de la Bible hébraïque, place ce mot sous *qātān* et sa forme voisine *qāton* 32 fois sur 46 : (*qātān* / קָטָן | *mikros* / μικρός). L'hébreu dit par là le petit, et aussi ==le plus jeune==. Quand [[Shemuʾel|ShəmūʾÉl]] demande à [[Yishai|Yishay]] si tous ses fils sont là, le père répond : « *Il reste encore le* qātān, *et voici, il fait paître le troupeau* » (*1 Samuel* 16:11). C'est [[Dawid|Dāwid]].
 
 ### Ces petits-là
 

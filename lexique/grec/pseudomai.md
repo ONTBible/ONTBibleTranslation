@@ -12,7 +12,7 @@
 
 ### Mentir à quelqu'un
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] a vendu un terrain et gardé une part du prix. [[Kefaʾ|Kéfāʾ]] lui demande pourquoi **ha-sātān** a rempli son **lév**, « *pour que tu* pseusasthai *la* **Řūaḥ ha-Qodèsh** » (*Actes* 5:3). Le grec met ici la **Řūaḥ** en complément direct : tromper quelqu'un, l'abuser par un mensonge. Au verset suivant, la tournure change : « *Ce n'est pas à des hommes que tu as* epseusō, *mais à* **ʾĔlohīm** » (*Actes* 5:4). Le terrain était à lui, l'argent aussi, dit [[Kefaʾ|Kéfāʾ]]. ==Le reproche finit sur le mensonge.==
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] a vendu un terrain et gardé une part du prix. [[Kefaʾ|Kéfāʾ]] lui demande pourquoi **ha-sātān** a rempli son **lév**, « *pour que tu* pseusasthai *la* **Řūaḥ ha-Qodèsh** » (*Actes* 5:3). Le grec met ici la **Řūaḥ** en complément direct : tromper quelqu'un, l'abuser par un mensonge. Au verset suivant, la tournure change : « *Ce n'est pas à des hommes que tu as* epseusō, *mais à* **ʾĔlohīm** » (*Actes* 5:4). Le terrain était à lui, l'argent aussi, dit [[Kefaʾ|Kéfāʾ]]. ==Le reproche finit sur le mensonge.==
 
 ### Entre soi, et contre la vérité
 

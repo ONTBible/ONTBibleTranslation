@@ -1,4 +1,4 @@
-# Yəkholyāhū
+# YəkholYāhū
 
 ## Prononciation
 
@@ -11,19 +11,19 @@
 
 ## Le **Shém**
 
-(*Yəkholyāhū* / יְכָלְיָהוּ). Le nom veut dire « Yāhū a pu », il en a été capable. *Yāhū* est une forme courte de **YHWH**.
+(*YəkholYāhū* / יְכָלְיָהוּ). Le nom veut dire « Yāhū a pu », il en a été capable. *Yāhū* est une forme courte de **YHWH**.
 
 ## Une femme de Yəřūshālayim
 
-Yəkholyāhū est née à [[Yerushalayim|Yəřūshālayim]]. Elle a épousé le **mèlèkh** [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]]. Leur fils, [[ʿUzziyyahu|ʿUzziyyāhū]], est aussi appelé [[ʿUzziyyahu|ʿĂzařyāhū]].
+YəkholYāhū est née à [[Yerushalayim|Yəřūshālayim]]. Elle a épousé le **mèlèkh** [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]]. Leur fils, [[ʿUzziyyahu|ʿUzziYYāhū]], est aussi appelé [[ʿUzziyyahu|ʿĂzařYāhū]].
 
-Des hommes de la ville tuent [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], et le peuple prend ce fils, âgé de seize ans, pour le faire **mèlèkh**. Il règne cinquante-deux ans (*2 Rois* 15:2). C'est au début de ce long règne que sa mère est nommée, ici et en *2 Chroniques* 26:3. Le texte ne raconte rien d'elle.
+Des hommes de la ville tuent [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]], et le peuple prend ce fils, âgé de seize ans, pour le faire **mèlèkh**. Il règne cinquante-deux ans (*2 Rois* 15:2). C'est au début de ce long règne que sa mère est nommée, ici et en *2 Chroniques* 26:3. Le texte ne raconte rien d'elle.
 
 ## Voir aussi
 
-Son **ʾīsh** : [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]].
+Son **ʾīsh** : [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]].
 
-Son fils : [[ʿUzziyyahu|ʿUzziyyāhū]].
+Son fils : [[ʿUzziyyahu|ʿUzziYYāhū]].
 
 ## D'où nous le savons
 

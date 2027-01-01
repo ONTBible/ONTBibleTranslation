@@ -1,4 +1,4 @@
-# Yéshūaʿ, fils d'ʾĂzanyāh
+# Yéshūaʿ, fils d'ʾĂzanYāh
 
 ## Prononciation
 
@@ -15,13 +15,13 @@
 
 ## Sur le chantier du temple
 
-Yéshūaʿ est un [[Lewi|Léwī]], de ceux qui aident au service du sanctuaire. Son nom est aussi celui de sa famille, rentrée de [[Bavel|Bāvèl]] avec le premier convoi (*Esdras* 2:40). La deuxième année, on commence à rebâtir la maison de Dieu. Yéshūaʿ, ses fils et ses frères se tiennent debout avec [[Qadmiʾel|Qadmīʾél]], « *comme un seul* », pour diriger les ouvriers (*Esdras* 3:9).
+Yéshūaʿ est un [[Lewi|Léwī]], de ceux qui aident au service du sanctuaire. Son nom est aussi celui de sa famille, rentrée de [[Bavel|Bāvèl]] avec le premier convoi (*Esdras* 2:40). La deuxième année, on commence à rebâtir la maison de Dieu. Yéshūaʿ, ses fils et ses frères se tiennent debout avec [[Qadmiʾel|QadmīʾÉl]], « *comme un seul* », pour diriger les ouvriers (*Esdras* 3:9).
 
 ## Expliquer le livre
 
 Des dizaines d'années plus tard, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ouvre le livre de la loi devant le peuple, et tous se lèvent. Treize hommes passent parmi eux pour faire comprendre ce qui est lu. Yéshūaʿ est le premier nommé (*Néhémie* 8:7). Le même mois, le peuple jeûne, de la terre sur la tête. Yéshūaʿ monte avec d'autres sur l'estrade des [[Lewi|Ləwiyyim]], et ils crient vers **YHWH** « *d'une voix forte* » (*Néhémie* 9:4). Puis ils disent au peuple de se lever.
 
-Le peuple signe enfin un engagement. Parmi les [[Lewi|Ləwiyyim]], le premier sceau est celui de Yéshūaʿ, fils d'[[ʾAzanyah|ʾĂzanyāh]] (*Néhémie* 10:10 (10:9)).
+Le peuple signe enfin un engagement. Parmi les [[Lewi|Ləwiyyim]], le premier sceau est celui de Yéshūaʿ, fils d'[[ʾAzanyah|ʾĂzanYāh]] (*Néhémie* 10:10 (10:9)).
 
 ## Un homme ou plusieurs ?
 
@@ -29,7 +29,7 @@ Le chantier et la lecture du livre sont très éloignés dans le temps. Un seul 
 
 ## Voir aussi
 
-Sa maison : [[ʾAzanyah|ʾĂzanyāh]] son père.
+Sa maison : [[ʾAzanyah|ʾĂzanYāh]] son père.
 
 ## Le même nom
 
@@ -39,7 +39,7 @@ Huit autres personnes le portent.
 - [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ du neuvième groupe de kohănīm]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ, distributeur dans les villes des kohănīm]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ, fils d'ʾĔlīʿèzèř]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, fils de Qadmīʾél]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, fils de QadmīʾÉl]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ, père de Yōzāvād]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ, père de ʿÉzèř]]
 - [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, fils de Yəhōtsādāq]]

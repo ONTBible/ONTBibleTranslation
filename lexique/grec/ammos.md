@@ -12,7 +12,7 @@ Deux hommes bâtissent. L'un choisit le rocher, l'autre pose sa maison « *sur 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il répond toujours à (*ḥōl* / חוֹל | *ammos* / ἄμμος) : 18 emplois comparés, 18 fois. Et ce sable-là sert surtout à ==dire ce qu'on ne peut pas compter==. **YHWH** promet à [[ʾAvraham|ʾAvřāhām]] un **zèřaʿ** « *comme le sable qui est au bord de la mer* » (*Genèse* 22:17).
 
-L'image revient en grec. La lettre aux Hébreux la reprend pour les enfants nés d'un seul homme (*Hébreux* 11:12). [[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]], qui la retourne : même si [[Yisraʾel|Yisřāʾél]] est nombreux « *comme l'*ammos *de la mer* », c'est un reste qui sera sauvé (*Romains* 9:27). Et dans l'Apocalypse, c'est une armée ennemie qui a ce nombre (*Apocalypse* 20:8).
+L'image revient en grec. La lettre aux Hébreux la reprend pour les enfants nés d'un seul homme (*Hébreux* 11:12). [[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|YəshaʿYāhū]], qui la retourne : même si [[Yisraʾel|YisřāʾÉl]] est nombreux « *comme l'*ammos *de la mer* », c'est un reste qui sera sauvé (*Romains* 9:27). Et dans l'Apocalypse, c'est une armée ennemie qui a ce nombre (*Apocalypse* 20:8).
 
 ## D'où nous le savons
 

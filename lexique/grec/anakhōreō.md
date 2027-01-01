@@ -15,7 +15,7 @@ Un soldat sort de la mêlée et recule vers les siens. Dans les vieux récits gr
 
 ### Quand le danger approche
 
-[[Mattityahu|Mattithyāhū]] a dix des quatorze emplois, et chez lui le verbe suit souvent une menace. Les mages se retirent par un autre chemin (*Matthieu* 2:12). [[Yosef-epoux-de-Miryam|Yōséf]] se lève de nuit et se retire en [[Mitsrayim|Mitsřayim]] avec l'enfant et sa mère (*Matthieu* 2:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] apprend qu'on veut sa perte, et « *il se retira de là* » (*Matthieu* 12:15).
+[[Mattityahu|MattithYāhū]] a dix des quatorze emplois, et chez lui le verbe suit souvent une menace. Les mages se retirent par un autre chemin (*Matthieu* 2:12). [[Yosef-epoux-de-Miryam|Yōséf]] se lève de nuit et se retire en [[Mitsrayim|Mitsřayim]] avec l'enfant et sa mère (*Matthieu* 2:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] apprend qu'on veut sa perte, et « *il se retira de là* » (*Matthieu* 12:15).
 
 La Septante, la traduction grecque de la Bible hébraïque, offre peu de cas : huit comparés, dont cinq pour des verbes qui veulent dire « fuir ». [[Mosheh|Moshèh]] s'éloigne ainsi quand le **mèlèkh** de [[Mitsrayim|Mitsřayim]] veut le tuer (*Exode* 2:15).
 

@@ -11,7 +11,7 @@
 
 Un enfant a huit jours. Le grec peut le dire en un mot, (*oktaēmeros* / ὀκταήμερος), fait d'*oktō*, « huit », et d'*hēmera*, « jour ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] énumère ses titres, et celui-ci vient en tête : « *pour la* **mīlāh**, oktaēmeros, *de la race* d'[[Yisraʾel|Yisřāʾél]], *de la tribu de* [[Binyamin|Binyāmin]] » (*Philippiens* 3:5).
+[[Shaʾul-de-Tarsos|Shāʾūl]] énumère ses titres, et celui-ci vient en tête : « *pour la* **mīlāh**, oktaēmeros, *de la race* d'[[Yisraʾel|YisřāʾÉl]], *de la tribu de* [[Binyamin|Binyāmin]] » (*Philippiens* 3:5).
 
 C'est l'âge que **ʾĔlohīm** fixe à [[ʾAvraham|ʾAvřāhām]] pour la **mīlāh** (*Genèse* 17:12). L'hébreu dit là « un fils de huit jours ». [[Shaʾul-de-Tarsos|Shāʾūl]] l'a donc reçue bébé, au jour prescrit.
 

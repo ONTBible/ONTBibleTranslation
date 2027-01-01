@@ -18,7 +18,7 @@ La lettre aux Hébreux a la moitié des emplois. Elle parle de la tente du dése
 
 ### Des tentes d'hommes
 
-[[ʾAvraham|ʾAvřāhām]] habite sous des *skēnais* dans le pays promis (*Hébreux* 11:9). Sur la montagne, [[Kefaʾ|Kéfāʾ]] propose à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de faire « *trois* skēnas, *une pour toi, une pour* [[Mosheh|Moshèh]], *une pour* [[ʾEliyyahu|ʾÉliyyāhū]] » (*Marc* 9:5).
+[[ʾAvraham|ʾAvřāhām]] habite sous des *skēnais* dans le pays promis (*Hébreux* 11:9). Sur la montagne, [[Kefaʾ|Kéfāʾ]] propose à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de faire « *trois* skēnas, *une pour toi, une pour* [[Mosheh|Moshèh]], *une pour* [[ʾEliyyahu|ʾÉliYYāhū]] » (*Marc* 9:5).
 
 ### La dernière
 

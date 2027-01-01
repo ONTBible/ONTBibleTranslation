@@ -1,4 +1,4 @@
-# ʿAzmāwèth, fils de ʿĂdīʾél
+# ʿAzmāwèth, fils de ʿĂdīʾÉl
 
 ## Prononciation
 
@@ -14,11 +14,11 @@
 
 ## La clé des trésors
 
-ʿAzmāwèth, fils de [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]], est le premier des douze hommes qui gèrent les biens de [[Dawid|Dāwid]]. Il a la charge des « *trésors du **mèlèkh*** » (*1 Chroniques* 27:25). Un second gardien, [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]], s'occupe des réserves qui sont hors de la capitale, dans les champs, les villes, les villages et les tours. ʿAzmāwèth garde donc sans doute celles de [[Yerushalayim|Yəřūshālayim]].
+ʿAzmāwèth, fils de [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl]], est le premier des douze hommes qui gèrent les biens de [[Dawid|Dāwid]]. Il a la charge des « *trésors du **mèlèkh*** » (*1 Chroniques* 27:25). Un second gardien, [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]], s'occupe des réserves qui sont hors de la capitale, dans les champs, les villes, les villages et les tours. ʿAzmāwèth garde donc sans doute celles de [[Yerushalayim|Yəřūshālayim]].
 
 ## Voir aussi
 
-Sa maison : [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]] son père.
+Sa maison : [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl]] son père.
 
 ## Le même nom
 
@@ -26,7 +26,7 @@ Trois autres personnes le portent.
 
 - [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth de Baḥūřīm]]
 - [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth, fils de Yəhōʿaddāh]]
-- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, père de Yəzīʾél]]
+- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, père de YəzīʾÉl]]
 
 ## D'où nous le savons
 

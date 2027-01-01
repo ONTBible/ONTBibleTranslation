@@ -32,7 +32,7 @@ Leur nom rend la faute plus lourde. ==Ceux qui ne devaient jamais fermer les yeu
 
 D'eux naissent les **gibbarayaʾ**, dont parle le *Sefar Gibbaraya*. Un vieux texte hébreu, l'Écrit de Damas, résume l'affaire en une ligne : parce qu'ils marchaient dans l'obstination de leur cœur, les éveillés du ciel tombèrent.
 
-Tous n'ont pas failli. Le même livre d'Hénoch nomme sept saints **malʾākhīm** qui veillent, dont [[Rafaʾel|Řāfāʾél]] et [[Mikhaʾel|Mīkhāʾél]].
+Tous n'ont pas failli. Le même livre d'Hénoch nomme sept saints **malʾākhīm** qui veillent, dont [[Rafaʾel|ŘāfāʾÉl]] et [[Mikhaʾel|MīkhāʾÉl]].
 
 ## D'où nous le savons
 

@@ -8,13 +8,13 @@
 
 ## Il ne répond pas
 
-Dans *Matthieu*, elle crie derrière eux : « *Aie pitié de moi, Seigneur, fils de [[Dawid|Dāwid]] !* » (*Matthieu* 15:22). Il ne lui répond pas un mot. Les disciples veulent qu'il la renvoie, parce qu'elle crie. Il dit alors qu'il n'a été envoyé qu'aux brebis perdues de la maison de [[Yisraʾel|Yisřāʾél]].
+Dans *Matthieu*, elle crie derrière eux : « *Aie pitié de moi, Seigneur, fils de [[Dawid|Dāwid]] !* » (*Matthieu* 15:22). Il ne lui répond pas un mot. Les disciples veulent qu'il la renvoie, parce qu'elle crie. Il dit alors qu'il n'a été envoyé qu'aux brebis perdues de la maison de [[Yisraʾel|YisřāʾÉl]].
 
 Elle s'approche et dit : « *Seigneur, aide-moi* » (*Matthieu* 15:25).
 
 ## Le pain et les petits chiens
 
-La réponse est dure : « *Laisse d'abord les enfants se rassasier. Il n'est pas bien de prendre le pain des enfants et de le jeter aux petits chiens* » (*Marc* 7:27). Les enfants, ce sont ceux de [[Yisraʾel|Yisřāʾél]]. Les petits chiens, ce sont les autres, et donc sa fille.
+La réponse est dure : « *Laisse d'abord les enfants se rassasier. Il n'est pas bien de prendre le pain des enfants et de le jeter aux petits chiens* » (*Marc* 7:27). Les enfants, ce sont ceux de [[Yisraʾel|YisřāʾÉl]]. Les petits chiens, ce sont les autres, et donc sa fille.
 
 Elle ne proteste pas contre l'image. Elle s'en sert : « *Seigneur, même les petits chiens, sous la table, mangent les miettes des enfants* » (*Marc* 7:28). Elle ne demande pas la place des enfants. Elle demande les miettes, et elle les demande tout de suite.
 

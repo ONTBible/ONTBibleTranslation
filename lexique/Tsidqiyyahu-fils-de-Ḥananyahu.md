@@ -1,4 +1,4 @@
-# Tsidqiyyāhū, fils de Ḥănanyāhū
+# TsidqiYYāhū, fils de ḤănanYāhū
 
 ## Prononciation
 
@@ -12,25 +12,25 @@
 
 ## Le **Shém**
 
-(*Tsidqiyyāhū* / צִדְקִיָּהוּ) veut dire « ma justice est **YHWH** ».
+(*TsidqiYYāhū* / צִדְקִיָּהוּ) veut dire « ma justice est **YHWH** ».
 
 ## Il était là
 
-Un jour de jeûne, Tsidqiyyāhū siège au palais avec les autres **sāřīm**, les hauts responsables. [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] entre et leur répète ce que [[Barukh|Bāřūkh]] vient de lire (*Jérémie* 36:12).
+Un jour de jeûne, TsidqiYYāhū siège au palais avec les autres **sāřīm**, les hauts responsables. [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] entre et leur répète ce que [[Barukh|Bāřūkh]] vient de lire (*Jérémie* 36:12).
 
-Ils font venir le lecteur et son rouleau, et ils prennent peur. Ensuite, trois d'entre eux supplient le **mèlèkh** de ne pas le brûler. Le nom de Tsidqiyyāhū n'est pas dans cette liste. Le futur **mèlèkh** de [[Yehudah|Yəhūdāh]] portera le même nom, mais c'est un autre homme.
+Ils font venir le lecteur et son rouleau, et ils prennent peur. Ensuite, trois d'entre eux supplient le **mèlèkh** de ne pas le brûler. Le nom de TsidqiYYāhū n'est pas dans cette liste. Le futur **mèlèkh** de [[Yehudah|Yəhūdāh]] portera le même nom, mais c'est un autre homme.
 
 ## Voir aussi
 
-Sa maison : [[Ḥananyahu-pere-de-Tsidqiyyahu|Ḥănanyāhū]] son père.
+Sa maison : [[Ḥananyahu-pere-de-Tsidqiyyahu|ḤănanYāhū]] son père.
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū, fils de Kənaʿănāh]]
-- [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū, fils de Maʿăséyāh]]
-- [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū, fils de Yoʾshiyyāhū]]
+- [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū, fils de Kənaʿănāh]]
+- [[Tsidqiyyahu-fils-de-Maʿaseyah|TsidqiYYāhū, fils de MaʿăséYāh]]
+- [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū, fils de YoʾshiYYāhū]]
 
 ## D'où nous le savons
 

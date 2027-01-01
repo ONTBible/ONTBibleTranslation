@@ -15,7 +15,7 @@ Ajoutez une syllabe à *ou*, « ne pas », et vous avez (*oukhi* / οὐχί),
 
 ### Non, mais
 
-Seul, le mot coupe court. Au huitième jour, les voisins et les parents veulent appeler l'enfant [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], comme son père. Sa mère, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], répond : « Oukhi ! *Mais il sera appelé* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] » (*Luc* 1:60).
+Seul, le mot coupe court. Au huitième jour, les voisins et les parents veulent appeler l'enfant [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], comme son père. Sa mère, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], répond : « Oukhi ! *Mais il sera appelé* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] » (*Luc* 1:60).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'en sert pour renverser ce que l'on croit : « *Pensez-vous que je sois venu donner le* **shālōm** *sur* l'**ʾèřèts** *?* Oukhi, *je vous le dis, mais plutôt la division* » (*Luc* 12:51).
 

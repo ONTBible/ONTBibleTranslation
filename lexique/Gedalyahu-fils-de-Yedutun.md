@@ -1,4 +1,4 @@
-# Gədalyāhū, fils de Yədūthūn
+# GədalYāhū, fils de Yədūthūn
 
 ## Prononciation
 
@@ -11,24 +11,24 @@
 
 ## Le **Shém**
 
-(*Gədalyāhū* / גְּדַלְיָהוּ) veut dire « Yāhū est grand ». *Yāhū* est une forme courte de **YHWH**.
+(*GədalYāhū* / גְּדַלְיָהוּ) veut dire « Yāhū est grand ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Le deuxième tour
 
-Son père [[Yedutun|Yədūthūn]] joue de la lyre pour remercier et pour louer **YHWH**. Six fils jouent sous sa direction, et Gədalyāhū est nommé en premier (*1 Chroniques* 25:3). Quand on tire au sort l'ordre des chanteurs, il sort le deuxième, juste après [[Yosef-fils-d-ʾAsaf|Yōséf]], de la famille d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. Le texte précise : « *lui, ses frères et ses fils, douze* » (*1 Chroniques* 25:9). C'est la première fois que ce nombre paraît. Il sera le même pour tous les groupes suivants.
+Son père [[Yedutun|Yədūthūn]] joue de la lyre pour remercier et pour louer **YHWH**. Six fils jouent sous sa direction, et GədalYāhū est nommé en premier (*1 Chroniques* 25:3). Quand on tire au sort l'ordre des chanteurs, il sort le deuxième, juste après [[Yosef-fils-d-ʾAsaf|Yōséf]], de la famille d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. Le texte précise : « *lui, ses frères et ses fils, douze* » (*1 Chroniques* 25:9). C'est la première fois que ce nombre paraît. Il sera le même pour tous les groupes suivants.
 
 ## Voir aussi
 
 Sa maison : [[Yedutun|Yədūthūn]] son père.
 
-Ses frères : [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]], [[Tseri|Tsəřī]], [[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]] et [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]].
+Ses frères : [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]], [[Tseri|Tsəřī]], [[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū]] et [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū, fils d'ʾĂḥīqām]]
-- [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū, fils de Pashḥūř]]
+- [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū, fils d'ʾĂḥīqām]]
+- [[Gedalyahu-fils-de-Pashḥur|GədalYāhū, fils de Pashḥūř]]
 
 ## D'où nous le savons
 

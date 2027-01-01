@@ -26,7 +26,7 @@ Le coffre de **YHWH** est à [[Yerushalayim|Yəřūshālayim]], mais sa maison n
 
 ## Voir aussi
 
-Ses enfants : [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]], [[Tevalyahu|Təvalyāhū]] et [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]].
+Ses enfants : [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]], [[Tevalyahu|TəvalYāhū]] et [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]].
 
 ## D'où nous le savons
 

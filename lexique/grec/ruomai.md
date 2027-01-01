@@ -19,7 +19,7 @@ Dans la Septante, *ruomai* rend surtout le verbe (*nātsal* / נָצַל | *ruom
 
 On l'entend devant la croix. Des chefs des **kohănīm** se moquent de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Il s'est fié à* **ʾĔlohīm** *; qu'il le délivre maintenant, s'il veut de lui* » (*Matthieu* 27:43). Leurs mots ressemblent à ceux d'un psaume, où des moqueurs disent d'un homme souffrant : « *qu'il le délivre, car il a plaisir en lui* » (*Psaumes* 22:9 (22:8)). L'hébreu y emploie *nātsal*, et la Septante a déjà *ruomai* dans ce verset.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite aussi [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Il viendra de* [[Tsiyyon|Tsiyyōn]]*, celui qui délivre* » (*Romains* 11:26). L'hébreu a là un autre mot, *goʾél*, le parent qui rachète (*Ésaïe* 59:20).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite aussi [[Yeshaʿyahu|YəshaʿYāhū]] : « *Il viendra de* [[Tsiyyon|Tsiyyōn]]*, celui qui délivre* » (*Romains* 11:26). L'hébreu a là un autre mot, *goʾél*, le parent qui rachète (*Ésaïe* 59:20).
 
 ### Demander et raconter
 

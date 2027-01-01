@@ -22,11 +22,11 @@ Quand **YHWH** promet le pays à [[ʾAvřām]], il nomme dix peuples qui l'habit
 
 ## Des voisins fidèles
 
-On les retrouve toujours tout près de [[Yisraʾel|Yisřāʾél]], et presque jamais mêlés à lui :
+On les retrouve toujours tout près de [[Yisraʾel|YisřāʾÉl]], et presque jamais mêlés à lui :
 
 - la famille du beau-père de [[Mosheh|Moshèh]] est appelée *Qénī* (*Juges* 1:16) ;
 - [[Yaʿel|Yāʿél]], l'**ʾishshāh** de [[Ḥever-le-Qeni|Ḥèvèř]] le Qénī, reçoit sous sa tente un chef ennemi en fuite, et le tue avec un piquet (*Juges* 4:17-21) ;
-- [[Shaʾul-fils-de-Qish|Shāʾūl]], avant d'attaquer leurs voisins, leur dit de s'éloigner : « *tu as agi avec **ḥèsèd** envers tous les fils de [[Yisraʾel|Yisřāʾél]], quand ils montaient de [[Mitsřayim]]* » (*1 Samuel* 15:6).
+- [[Shaʾul-fils-de-Qish|Shāʾūl]], avant d'attaquer leurs voisins, leur dit de s'éloigner : « *tu as agi avec **ḥèsèd** envers tous les fils de [[Yisraʾel|YisřāʾÉl]], quand ils montaient de [[Mitsřayim]]* » (*1 Samuel* 15:6).
 
 Un peuple de la liste, et pourtant un ami. ==On se souvient de ce qu'ils ont fait sur la route.==
 

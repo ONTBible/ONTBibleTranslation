@@ -1,4 +1,4 @@
-# ʾĂmatsyāh, fils de Ḥilqiyyāh
+# ʾĂmatsYāh, fils de ḤilqiYYāh
 
 ## Prononciation
 
@@ -10,26 +10,26 @@
 
 ## Le **Shém**
 
-(*ʾĂmatsyāh* / אֲמַצְיָה). Le nom veut dire « Yāh a été puissant ». Yāh est une forme courte de **YHWH**.
+(*ʾĂmatsYāh* / אֲמַצְיָה). Le nom veut dire « Yāh a été puissant ». Yāh est une forme courte de **YHWH**.
 
 ## Le même verbe, deux fois dans la famille
 
-Cet ʾĂmatsyāh est un ancêtre du chanteur [[ʾEtan-fils-de-Qishi|ʾÉthān]], dans la tribu de [[Lewi|Léwī]] (*1 Chroniques* 6:30 (6:45)). Son père est [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]], et son grand-père s'appelle [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1 Chroniques* 6:31 (6:46)).
+Cet ʾĂmatsYāh est un ancêtre du chanteur [[ʾEtan-fils-de-Qishi|ʾÉthān]], dans la tribu de [[Lewi|Léwī]] (*1 Chroniques* 6:30 (6:45)). Son père est [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]], et son grand-père s'appelle [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1 Chroniques* 6:31 (6:46)).
 
-ʾAmtsī et ʾĂmatsyāh viennent du même verbe, *ʾāmats*, « être fort ». Le petit-fils porte donc presque le nom de son grand-père, avec Yāh en plus.
+ʾAmtsī et ʾĂmatsYāh viennent du même verbe, *ʾāmats*, « être fort ». Le petit-fils porte donc presque le nom de son grand-père, avec Yāh en plus.
 
 ## Voir aussi
 
-Sa maison : [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]] son père.
+Sa maison : [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]] son père.
 
-Son fils : [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh]].
+Son fils : [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh, kohén de Béth-ʾÉl]]
-- [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh, père de Yōshāh]]
+- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsYāh, kohén de Béth-ʾÉl]]
+- [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsYāh, père de Yōshāh]]
 
 ## D'où nous le savons
 

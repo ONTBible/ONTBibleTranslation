@@ -1,4 +1,4 @@
-# Yədaʿyāh, qui donne pour les couronnes
+# YədaʿYāh, qui donne pour les couronnes
 
 ## Prononciation
 
@@ -10,21 +10,21 @@
 
 ## Le **Shém**
 
-(*Yədaʿyāh* / יְדַעְיָה). Le nom vient de *yādaʿ*, connaître. Il veut dire « Yāh a connu ». *Yāh* est une forme courte de **YHWH**.
+(*YədaʿYāh* / יְדַעְיָה). Le nom vient de *yādaʿ*, connaître. Il veut dire « Yāh a connu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Des couronnes gardées au temple
 
-Yədaʿyāh revient de [[Bavel|Bāvèl]]. Avec [[Ḥelday|Ḥèlday]] et [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]], il apporte une part de l'argent et de l'or dont on fera les couronnes de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] (*Zacharie* 6:10-11).
+YədaʿYāh revient de [[Bavel|Bāvèl]]. Avec [[Ḥelday|Ḥèlday]] et [[Toviyyah-venu-de-Bavel-avec-Ḥelday|TōviYYāh]], il apporte une part de l'argent et de l'or dont on fera les couronnes de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] (*Zacharie* 6:10-11).
 
-Ces couronnes ne resteront pas sur sa tête. On les déposera au temple de **YHWH**, pour qu'on se souvienne de ceux qui ont donné : quatre noms, dont celui de Yədaʿyāh (*Zacharie* 6:14). Un groupe de **kohănīm** porte le même nom. Le texte ne dit pas s'il en faisait partie.
+Ces couronnes ne resteront pas sur sa tête. On les déposera au temple de **YHWH**, pour qu'on se souvienne de ceux qui ont donné : quatre noms, dont celui de YədaʿYāh (*Zacharie* 6:14). Un groupe de **kohănīm** porte le même nom. Le texte ne dit pas s'il en faisait partie.
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh, dernier des vingt-deux chefs]]
-- [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh, fils de Yōyāřīv]]
-- [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh, kohén du deuxième tour]]
+- [[Yedaʿyah-dernier-des-vingt-deux-chefs|YədaʿYāh, dernier des vingt-deux chefs]]
+- [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh, fils de Yōyāřīv]]
+- [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh, kohén du deuxième tour]]
 
 ## D'où nous le savons
 

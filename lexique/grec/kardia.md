@@ -24,7 +24,7 @@ Ce **lév** n'est pas surtout le lieu des sentiments. C'est là qu'on réfléchi
 
 Des scribes sont assis, « *raisonnant dans leurs* kardiais » (*Marc* 2:6). Ils viennent d'entendre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] remettre des manquements, et ils se demandent qui peut le faire, sinon **ʾĔlohīm** (*Marc* 2:7). C'est un débat, mené au-dedans.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]], cité par [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], joint les yeux qui voient et la *kardia* qui comprend (*Jean* 12:40). Chez [[Shaʾul-de-Tarsos|Shāʾūl]], elle peut manquer d'intelligence : « *leur* kardia *sans intelligence s'est obscurcie* » (*Romains* 1:21).
+[[Yeshaʿyahu|YəshaʿYāhū]], cité par [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], joint les yeux qui voient et la *kardia* qui comprend (*Jean* 12:40). Chez [[Shaʾul-de-Tarsos|Shāʾūl]], elle peut manquer d'intelligence : « *leur* kardia *sans intelligence s'est obscurcie* » (*Romains* 1:21).
 
 ### On y garde, on s'y réjouit
 

@@ -13,7 +13,7 @@
 
 ## Deux rois en même temps
 
-Il est roi de [[Yisřāʾél]], à [[Shomron|Shoməřōn]] : fils d'[[ʾAḥʾāv]], frère d'[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], à qui il succède parce que celui-ci n'a pas de fils (*2 Rois* 1:17). Il règne douze ans. Et ==pendant ce temps, un autre [[Yoram-fils-de-Yehoshafat|Yōřām]] règne à [[Yerushalayim|Yəřūshālayim]]== : [[Yoram-fils-de-Yehoshafat|Yōřām]], roi de [[Yehudah|Yəhūdāh]], marié à une fille de la maison d'[[ʾAḥʾav|ʾAḥʾāv]]. Le texte les nomme ==dans le même verset== : la cinquième année de Yōřām fils d'[[ʾAḥʾav|ʾAḥʾāv]], roi de [[Yisraʾel|Yisřāʾél]], [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] fils de [[Yehoshafat|Yəhōshāfāt]] devient roi de [[Yehudah|Yəhūdāh]] (*2 Rois* 8:16). Le lecteur n'a que les pères pour les tenir séparés.
+Il est roi de [[YisřāʾÉl]], à [[Shomron|Shoməřōn]] : fils d'[[ʾAḥʾāv]], frère d'[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], à qui il succède parce que celui-ci n'a pas de fils (*2 Rois* 1:17). Il règne douze ans. Et ==pendant ce temps, un autre [[Yoram-fils-de-Yehoshafat|Yōřām]] règne à [[Yerushalayim|Yəřūshālayim]]== : [[Yoram-fils-de-Yehoshafat|Yōřām]], roi de [[Yehudah|Yəhūdāh]], marié à une fille de la maison d'[[ʾAḥʾav|ʾAḥʾāv]]. Le texte les nomme ==dans le même verset== : la cinquième année de Yōřām fils d'[[ʾAḥʾav|ʾAḥʾāv]], roi de [[Yisraʾel|YisřāʾÉl]], [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] fils de [[Yehoshafat|Yəhōshāfāt]] devient roi de [[Yehudah|Yəhūdāh]] (*2 Rois* 8:16). Le lecteur n'a que les pères pour les tenir séparés.
 
 ## Le roi de Shoməřōn
 
@@ -23,17 +23,17 @@ Il marche avec [[Yehoshafat|Yəhōshāfāt]] contre [[Mōʾāv]]. Dans le déser
 
 ## Est-ce le shālōm ?
 
-Blessé par les Araméens, il revient se soigner à [[Yizreʿeʾl|Yizřəʿèʾl]], et son neveu [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], roi de [[Yehudah|Yəhūdāh]], descend le voir. C'est là que [[Yéhūʾ]] arrive. Il fait atteler, sort au-devant de lui, et le rencontre ==dans le champ de [[Navot|Nāvōth]]==. Il lui pose la question qu'on pose à qui revient : « *est-ce le* **shālōm**, [[Yehuʾ|Yéhūʾ]] *?* » Et [[Yehuʾ|Yéhūʾ]] répond : « *quel* **shālōm**, *tant que durent les prostitutions d'[[ʾĪzèvèl]] ta mère, et ses sortilèges sans nombre ?* » (*2 Rois* 9:22).
+Blessé par les Araméens, il revient se soigner à [[Yizreʿeʾl|YizřəʿÈʾl]], et son neveu [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], roi de [[Yehudah|Yəhūdāh]], descend le voir. C'est là que [[Yéhūʾ]] arrive. Il fait atteler, sort au-devant de lui, et le rencontre ==dans le champ de [[Navot|Nāvōth]]==. Il lui pose la question qu'on pose à qui revient : « *est-ce le* **shālōm**, [[Yehuʾ|Yéhūʾ]] *?* » Et [[Yehuʾ|Yéhūʾ]] répond : « *quel* **shālōm**, *tant que durent les prostitutions d'[[ʾĪzèvèl]] ta mère, et ses sortilèges sans nombre ?* » (*2 Rois* 9:22).
 
-Il tourne bride en criant à [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] : *trahison !* La flèche de [[Yehuʾ|Yéhūʾ]] le frappe entre les bras et sort ==par son **lév**== (9:24). Et [[Yehuʾ|Yéhūʾ]] fait jeter son corps dans le champ de [[Navot|Nāvōth]], ==selon le **dāvāř** de **YHWH**== : le sang de [[Navot|Nāvōth]] et de ses fils lui est rendu sur cette parcelle même (9:25-26). Le verbe de ce « rendre » est *shillém*, ==de la racine de **shālōm**==. Il demandait si tout était entier ; on lui règle le compte de sa maison.
+Il tourne bride en criant à [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]] : *trahison !* La flèche de [[Yehuʾ|Yéhūʾ]] le frappe entre les bras et sort ==par son **lév**== (9:24). Et [[Yehuʾ|Yéhūʾ]] fait jeter son corps dans le champ de [[Navot|Nāvōth]], ==selon le **dāvāř** de **YHWH**== : le sang de [[Navot|Nāvōth]] et de ses fils lui est rendu sur cette parcelle même (9:25-26). Le verbe de ce « rendre » est *shillém*, ==de la racine de **shālōm**==. Il demandait si tout était entier ; on lui règle le compte de sa maison.
 
 ## Une pierre qui le nomme peut-être
 
-À [[Dan|Dān]], on a trouvé en 1993 et 1994 les morceaux d'une stèle en araméen. Un roi s'y vante d'avoir tué un roi de [[Yisraʾel|Yisřāʾél]], « *…řam, fils de…* », et un roi de la maison de [[Dāwid]]. Le début du premier nom et celui du père sont perdus. Beaucoup complètent : « [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]*, fils d'[[ʾAḥʾav|ʾAḥʾāv]]* ». Si c'est juste, la stèle dit autre chose que *2 Rois* : sur la stèle, c'est le roi d'[[ʾAram|ʾĂřām]] qui l'a tué ; dans *2 Rois*, c'est [[Yehuʾ|Yéhūʾ]].
+À [[Dan|Dān]], on a trouvé en 1993 et 1994 les morceaux d'une stèle en araméen. Un roi s'y vante d'avoir tué un roi de [[Yisraʾel|YisřāʾÉl]], « *…řam, fils de…* », et un roi de la maison de [[Dāwid]]. Le début du premier nom et celui du père sont perdus. Beaucoup complètent : « [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]*, fils d'[[ʾAḥʾav|ʾAḥʾāv]]* ». Si c'est juste, la stèle dit autre chose que *2 Rois* : sur la stèle, c'est le roi d'[[ʾAram|ʾĂřām]] qui l'a tué ; dans *2 Rois*, c'est [[Yehuʾ|Yéhūʾ]].
 
 ## Voir aussi
 
-Sa maison : [[ʾAḥʾāv]] son père, [[ʾĪzèvèl]] sa mère, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]] son frère. Celui qui l'abat : [[Yéhūʾ]]. Le champ où il tombe : [[Navot|Nāvōth]]. Le **nāvīʾ** qui ne le regarde pas : [[ʾĔlīshāʿ]].
+Sa maison : [[ʾAḥʾāv]] son père, [[ʾĪzèvèl]] sa mère, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]] son frère. Celui qui l'abat : [[Yéhūʾ]]. Le champ où il tombe : [[Navot|Nāvōth]]. Le **nāvīʾ** qui ne le regarde pas : [[ʾĔlīshāʿ]].
 
 Le même **shém**, porté par un autre, et dans les mêmes années : [[Yoram-fils-de-Yehoshafat|Yōřām]], roi de [[Yehudah|Yəhūdāh]].
 

@@ -20,7 +20,7 @@ L'aîné porte dans son nom le souvenir de l'exil. Le second porte celui de la f
 
 ## Un seul fils, une foule de descendants
 
-ʾĔlīʿèzèř n'a qu'un fils, [[Reḥavyah|Řəḥavyāh]]. Mais « *les fils de [[Reḥavyah|Řəḥavyāh]] furent très nombreux* » (*1 Chroniques* 23:17).
+ʾĔlīʿèzèř n'a qu'un fils, [[Reḥavyah|ŘəḥavYāh]]. Mais « *les fils de [[Reḥavyah|ŘəḥavYāh]] furent très nombreux* » (*1 Chroniques* 23:17).
 
 Au temps de [[Dawid|Dāwid]], l'un d'eux, [[Shelomot-fils-de-Zikhri|Shəlomōth]], garde avec ses frères un trésor particulier. Ce sont les prises de guerre que [[Dawid|Dāwid]] et ses chefs ont réservées pour la maison de **YHWH** (*1 Chroniques* 26:25-27).
 
@@ -30,7 +30,7 @@ Ses parents : [[Mosheh|Moshèh]] son père et [[Tsipporah|Tsippořāh]] sa mère
 
 Son frère : [[Gereshom-fils-de-Mosheh|Géřəshom]].
 
-Son fils : [[Reḥavyah|Řəḥavyāh]].
+Son fils : [[Reḥavyah|ŘəḥavYāh]].
 
 ## Le même nom
 

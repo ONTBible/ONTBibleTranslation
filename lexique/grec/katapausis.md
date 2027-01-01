@@ -12,7 +12,7 @@ On peut nommer ainsi l'arrêt lui-même, ou l'endroit où l'on s'arrête : (*kat
 
 ### Un repos où l'on entre
 
-Dans la lettre aux Hébreux, on « entre » dans la *katapausis*. L'auteur part d'un psaume où **YHWH** parle de la génération du désert : « *ils n'entreront pas dans ma* katapausis » (*Hébreux* 3:11). L'hébreu de *Psaumes* 95:11 dit (*mənūḥāh* / מְנוּחָה | *katapausis* / κατάπαυσις), le repos. *Deutéronome* 12:9 emploie ce mot pour le pays où [[Yisraʾel|Yisřāʾél]] n'est pas encore arrivé.
+Dans la lettre aux Hébreux, on « entre » dans la *katapausis*. L'auteur part d'un psaume où **YHWH** parle de la génération du désert : « *ils n'entreront pas dans ma* katapausis » (*Hébreux* 3:11). L'hébreu de *Psaumes* 95:11 dit (*mənūḥāh* / מְנוּחָה | *katapausis* / κατάπαυσις), le repos. *Deutéronome* 12:9 emploie ce mot pour le pays où [[Yisraʾel|YisřāʾÉl]] n'est pas encore arrivé.
 
 La lettre en tire que la promesse d'y entrer tient encore (*Hébreux* 4:1).
 

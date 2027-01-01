@@ -14,7 +14,7 @@
 
 ## Connu par son fils
 
-[[Shelomoh|Shəlomoh]] partage [[Yisraʾel|Yisřāʾél]] entre douze intendants. Chacun doit nourrir la maison du **mèlèkh** pendant un mois de l'année (*1 Rois* 4:7).
+[[Shelomoh|Shəlomoh]] partage [[Yisraʾel|YisřāʾÉl]] entre douze intendants. Chacun doit nourrir la maison du **mèlèkh** pendant un mois de l'année (*1 Rois* 4:7).
 
 Le premier de la liste s'occupe de la montagne d'[[ʾEfrayim|ʾÈfřayim]]. Le verset l'appelle seulement [[Ben-Ḥur-intendant-de-la-montagne-d-ʾEfrayim|Bèn-Ḥūř]], « *fils de Ḥūř* », sans donner d'autre nom (*1 Rois* 4:8). C'est ainsi que le nom du père a été gardé. On ne sait rien de plus sur cet homme.
 
@@ -28,7 +28,7 @@ Trois autres personnes le portent.
 
 - [[Ḥur-de-Yehudah|Ḥūř de Yəhūdāh]]
 - [[Ḥur-melekh-de-Midyan|Ḥūř, mèlèkh de Midyān]]
-- [[Ḥur-pere-de-Refayah|Ḥūř, père de Řəfāyāh]]
+- [[Ḥur-pere-de-Refayah|Ḥūř, père de ŘəfāYāh]]
 
 ## D'où nous le savons
 

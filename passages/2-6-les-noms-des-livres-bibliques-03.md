@@ -1,6 +1,6 @@
 # 2.6 Les noms des livres bibliques
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 3. Empreinte de la section : `59b82d49be42e901`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 3. Empreinte de la section : `6c27ac1729ef36df`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Répertoire des noms hébraïques — Ketouvim (Écrits) :**
 | Nom français | Translittération | Hébreu |
@@ -12,11 +12,11 @@
 | Ruth | *Řūth* | רוּת |
 | Ecclésiaste | *Qohèlèth* | קֹהֶלֶת |
 | Esther | *ʾÈstéř* | אֶסְתֵּר |
-| Daniel | *Dāniyyéʾl* | דָּנִיֵּאל |
+| Daniel | *DāniyyÉʾl* | דָּנִיֵּאל |
 | Esdras | *ʿÈzřāʾ* | עֶזְרָא |
-| Néhémie | *Nəḥèmyāh* | נְחֶמְיָה |
+| Néhémie | *NəḥèmYāh* | נְחֶמְיָה |
 | Chroniques (1-2) | *Divřé ha-Yāmīm* | דִּבְרֵי הַיָּמִים |
-| Esdras-Néhémie | *ʿÈzřāʾ-Nəḥèmyāh* | עֶזְרָא נְחֶמְיָה |
+| Esdras-Néhémie | *ʿÈzřāʾ-NəḥèmYāh* | עֶזְרָא נְחֶמְיָה |
 | Jubilés | *Yōvəlīm* | יוֹבְלִים |
 | Hénoch | *Ḥănōkh* | חֲנוֹךְ |
 | Testament de Lévi | *Tsawwāʾath Léwī* | צַוָּאַת לֵוִי |
@@ -27,7 +27,7 @@
 | Nom français | Translittération ONT | Hébreu | Notes |
 |---|---|---|---|
 | Marc | *Mařqūs* | מַרְקוּס | Première *besorah* rédigée — dans les *Eduyot*. Nom complet : *Yohanan Marqus* (יוֹחָנָן מַרְקוּס — *Gevurot* 12:12) |
-| Matthieu | *Mattithyāhū* | מַתִּתְיָהוּ | "don de YHWH" — dans les *Eduyot* |
+| Matthieu | *MattithYāhū* | מַתִּתְיָהוּ | "don de YHWH" — dans les *Eduyot* |
 | Luc | *Lūqās* | לוּקָס | Nom grec translittéré — dans les *Eduyot* |
 | Jean | *Bə-řéʾshīth ha-Yōḥānān* | בְּרֵאשִׁית הַיּוֹחָנָן | *Bereshit* de Yohanan — *besorah* cosmique-inaugurale, écho de *Genèse* 1:1, séparée des *Eduyot* |
 

@@ -19,7 +19,7 @@ Quatre portiers sont nommés à [[Yerushalayim|Yəřūshālayim]], après le ret
 
 ## Un métier de famille
 
-Shallūm descend de [[Qoraḥ|Qořaḥ]]. Lui et ses frères gardent les seuils de la tente. Leurs pères déjà gardaient l'entrée du camp de **YHWH** (*1 Chroniques* 9:19). ==Garder la porte est leur héritage.== Son fils aîné, [[Mattityah-fils-de-Shallum|Mattithyāh]], a un autre travail : il s'occupe des galettes cuites à la plaque (*1 Chroniques* 9:31).
+Shallūm descend de [[Qoraḥ|Qořaḥ]]. Lui et ses frères gardent les seuils de la tente. Leurs pères déjà gardaient l'entrée du camp de **YHWH** (*1 Chroniques* 9:19). ==Garder la porte est leur héritage.== Son fils aîné, [[Mattityah-fils-de-Shallum|MattithYāh]], a un autre travail : il s'occupe des galettes cuites à la plaque (*1 Chroniques* 9:31).
 
 ## Une famille qui rentre
 
@@ -27,7 +27,7 @@ Shallūm descend de [[Qoraḥ|Qořaḥ]]. Lui et ses frères gardent les seuils 
 
 ## Voir aussi
 
-Son fils : [[Mattityah-fils-de-Shallum|Mattithyāh]].
+Son fils : [[Mattityah-fils-de-Shallum|MattithYāh]].
 
 ## Le même nom
 
@@ -35,15 +35,15 @@ Douze autres personnes le portent.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, fils de Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, fils de Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, oncle de Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, oncle de YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, portier marié à une étrangère]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, père de Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, père de Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, père de MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, père de YəḥizqiYYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm de la seconde famille de Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, fils de Hallōḥésh]]
 - [[Shallum-fils-de-Sismay|Shallūm, fils de Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, fils de Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, fils de Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, fils de YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, fils de Yāvésh]]
 
 ## D'où nous le savons

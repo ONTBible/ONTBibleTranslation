@@ -1,4 +1,4 @@
-# Zəkhařyāhū, père de Yiddō
+# ZəkhařYāhū, père de Yiddō
 
 ## Prononciation
 
@@ -12,11 +12,11 @@
 
 ## Le **Shém**
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu », de *zākhař*, se souvenir. *Yāhū* est une forme courte de **YHWH**.
+(*ZəkhařYāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu », de *zākhař*, se souvenir. *Yāhū* est une forme courte de **YHWH**.
 
 ## Un homme de Gilʿād
 
-Ce Zəkhařyāhū est de la tribu de [[Menashsheh|Mənashshèh]], dans la moitié qui vit en [[Gilʿad|Gilʿād]], à l'orient du [[Yarden|Yařdén]]. Son fils [[Yiddo-fils-de-Zekharyahu|Yiddō]] en est le chef (*1 Chroniques* 27:21). Près de trente hommes portent ce nom dans la Bible. Beaucoup sont des gens de [[Lewi|Léwī]] ou des **kohănīm**, qui servent au sanctuaire. Celui-ci n'est ni l'un ni l'autre.
+Ce ZəkhařYāhū est de la tribu de [[Menashsheh|Mənashshèh]], dans la moitié qui vit en [[Gilʿad|Gilʿād]], à l'orient du [[Yarden|Yařdén]]. Son fils [[Yiddo-fils-de-Zekharyahu|Yiddō]] en est le chef (*1 Chroniques* 27:21). Près de trente hommes portent ce nom dans la Bible. Beaucoup sont des gens de [[Lewi|Léwī]] ou des **kohănīm**, qui servent au sanctuaire. Celui-ci n'est ni l'un ni l'autre.
 
 ## Voir aussi
 
@@ -26,16 +26,16 @@ Son fils : [[Yiddo-fils-de-Zekharyahu|Yiddō]].
 
 Dix autres personnes le portent.
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū de la tribu de Řəʾūvén]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū, au temps de ʿUzziyyāhū]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū, chef du Temple sous Yoʾshiyyāhū]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū, descendant d'ʾĀsāf]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū, fils de Bənāyāh]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū, fils de Məshèlèmyāhū]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū, fils de Yishshiyyāh]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū, fils de Yəhōshāfāt]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū, fils de Yəvèřèkhyāhū]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū, fils de Ḥosāh]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū de la tribu de Řəʾūvén]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|ZəkhařYāhū, au temps de ʿUzziYYāhū]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū, chef du Temple sous YoʾshiYYāhū]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū, descendant d'ʾĀsāf]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū, fils de BənāYāh]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū, fils de MəshèlèmYāhū]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū, fils de YishshiYYāh]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū, fils de Yəhōshāfāt]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū, fils de YəvèřèkhYāhū]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū, fils de Ḥosāh]]
 
 ## D'où nous le savons
 

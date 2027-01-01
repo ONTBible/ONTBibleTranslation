@@ -14,14 +14,14 @@
 
 ## Deux nombres pour une famille
 
-La famille de ʾĀřaḥ est la troisième de la liste du retour de [[Bavel|Bāvèl]]. *Esdras* compte 775 hommes (*Esdras* 2:5). *Néhémie* recopie la même liste et n'en trouve que 652 (*Néhémie* 7:10). Il manque 123 hommes, et aucun des deux livres n'explique pourquoi. Plus tard, une fille de [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]], fils d'[[ʾAraḥ-pere-de-Shekhanyah|un ʾĀřaḥ]], est mariée à [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], l'adversaire de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Néhémie* 6:18). Elle était peut-être de cette famille.
+La famille de ʾĀřaḥ est la troisième de la liste du retour de [[Bavel|Bāvèl]]. *Esdras* compte 775 hommes (*Esdras* 2:5). *Néhémie* recopie la même liste et n'en trouve que 652 (*Néhémie* 7:10). Il manque 123 hommes, et aucun des deux livres n'explique pourquoi. Plus tard, une fille de [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]], fils d'[[ʾAraḥ-pere-de-Shekhanyah|un ʾĀřaḥ]], est mariée à [[Toviyyah-l-ʿAmmoni|TōviYYāh]], l'adversaire de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Néhémie* 6:18). Elle était peut-être de cette famille.
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
 - [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, fils de ʿUllāʾ]]
-- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ, père de Shəkhanyāh]]
+- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ, père de ShəkhanYāh]]
 
 ## D'où nous le savons
 

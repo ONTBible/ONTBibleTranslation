@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*ʿÉlī* / עֵלִי | *Hēli* / Ἡλί). Le grec écrit ici un nom hébreu. On ne sait pas ce qu'il veut dire. Il ressemble au verbe *ʿālāh*, monter. Le [[ʿEli-kohen-à-Shiloh|kohén]] qui éleva le petit [[Shemuʾel|Shəmūʾél]] s'appelait de même.
+(*ʿÉlī* / עֵלִי | *Hēli* / Ἡλί). Le grec écrit ici un nom hébreu. On ne sait pas ce qu'il veut dire. Il ressemble au verbe *ʿālāh*, monter. Le [[ʿEli-kohen-à-Shiloh|kohén]] qui éleva le petit [[Shemuʾel|ShəmūʾÉl]] s'appelait de même.
 
 ## Le grand-père, selon Luc
 

@@ -1,4 +1,4 @@
-# ʿĂsāyāh, serviteur de Yoʾshiyyāhū
+# ʿĂsāYāh, serviteur de YoʾshiYYāhū
 
 ## Prononciation
 
@@ -10,28 +10,28 @@
 
 ## Le **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). Le nom veut dire « Yāh a fait ». *Yāh* est une forme courte de **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). Le nom veut dire « Yāh a fait ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le serviteur du mèlèkh
 
-ʿĂsāyāh n'a pas de père dans le texte. Il a un titre : « *serviteur du **mèlèkh*** » (*2 Rois* 22:12). Ce n'est pas forcément un domestique. Ce titre désigne aussi un homme de confiance, proche du roi.
+ʿĂsāYāh n'a pas de père dans le texte. Il a un titre : « *serviteur du **mèlèkh*** » (*2 Rois* 22:12). Ce n'est pas forcément un domestique. Ce titre désigne aussi un homme de confiance, proche du roi.
 
-Il est le dernier des cinq hommes que [[Yoʾshiyyahu|Yoʾshiyyāhū]] envoie après la lecture du livre retrouvé. Les autres sont un **kohén**, un scribe, et deux hommes présentés par le nom de leur père.
+Il est le dernier des cinq hommes que [[Yoʾshiyyahu|YoʾshiYYāhū]] envoie après la lecture du livre retrouvé. Les autres sont un **kohén**, un scribe, et deux hommes présentés par le nom de leur père.
 
 ## Dans le second quartier
 
 Les cinq vont trouver [[Ḥuldah|Ḥuldāh]] chez elle, dans le second quartier de [[Yerushalayim|Yəřūshālayim]], et lui parlent (*2 Rois* 22:14). Elle leur donne la réponse de **YHWH**, et ils la portent au **mèlèkh**.
 
-*2 Chroniques* 34:20 donne la même liste, avec ʿĂsāyāh à la même place. Il n'est pas nommé après ce jour.
+*2 Chroniques* 34:20 donne la même liste, avec ʿĂsāYāh à la même place. Il n'est pas nommé après ce jour.
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh de la tribu de Shimʿōn]]
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, aîné des Shīlōnī]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, chef des fils de Məřāřī]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh, fils de Ḥaggiyyāh]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh de la tribu de Shimʿōn]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, aîné des Shīlōnī]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, chef des fils de Məřāřī]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh, fils de ḤaggiYYāh]]
 
 ## D'où nous le savons
 

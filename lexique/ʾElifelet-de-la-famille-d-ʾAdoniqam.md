@@ -15,7 +15,7 @@
 
 Pour la famille d'[[ʾAdoniqam|ʾĂdonīqām]], la liste ajoute un mot : ceux-ci sont « *les derniers* » (*Esdras* 8:13). Les autres, 666 hommes, étaient partis de [[Bavel|Bāvèl]] au premier retour. Il restait ce groupe.
 
-ʾĔlīfèlèt est le premier de ses trois chefs. Il conduit soixante hommes avec [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]] et [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
+ʾĔlīfèlèt est le premier de ses trois chefs. Il conduit soixante hommes avec [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl]] et [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh]].
 
 ## Le même nom
 

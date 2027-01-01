@@ -15,13 +15,13 @@
 
 [[Yerushalayim|Yəřūshālayim]] n'a pas de port au midi. Pour aller chercher l'or et les parfums des pays lointains, il faut traverser le désert jusqu'à la pointe de la mer Rouge. ʾÉlath est là, dans le pays d'[[ʾEdom|ʾĔdōm]], à côté d'[[ʿEtsyon-Gever|ʿÈtsyōn Gèvèř]].
 
-[[Yisraʾel|Yisřāʾél]] y est passé une première fois à pied, en venant du désert (*Deutéronome* 2:8). [[Shelomoh|Shəlomoh]] y vient en roi, et des bateaux partent de cette côte (*1 Rois* 9:26).
+[[Yisraʾel|YisřāʾÉl]] y est passé une première fois à pied, en venant du désert (*Deutéronome* 2:8). [[Shelomoh|Shəlomoh]] y vient en roi, et des bateaux partent de cette côte (*1 Rois* 9:26).
 
 ## Prise et reprise
 
 Celui qui tient ʾÉlath tient la route. Alors on se la dispute.
 
-[[ʿUzziyyahu|ʿUzziyyāhū]] la rebâtit et la rend à [[Yehudah|Yəhūdāh]] (*2 Rois* 14:22).
+[[ʿUzziyyahu|ʿUzziYYāhū]] la rebâtit et la rend à [[Yehudah|Yəhūdāh]] (*2 Rois* 14:22).
 
 Au temps de son petit-fils [[ʾAḥaz|ʾĀḥāz]], [[Retsin-roi-d-ʾAram|Řətsīn]], le roi d'[[ʾAram|ʾĂřām]], la reprend et en chasse les gens de [[Yehudah|Yəhūdāh]]. D'autres viennent y vivre : des gens d'[[ʾEdom|ʾĔdōm]] ou des gens d'[[ʾAram|ʾĂřām]], car le mot est écrit d'une façon et lu d'une autre. Ils y restent « *jusqu'à ce jour* » (*2 Rois* 16:6). ==Le royaume de [[Yehudah|Yəhūdāh]] n'a plus de port sur cette mer.==
 
@@ -29,7 +29,7 @@ La ville était à la pointe du golfe d'Aqaba. L'Eilat d'aujourd'hui a reçu ce 
 
 ## Voir aussi
 
-Le port voisin : [[ʿEtsyon-Gever|ʿÈtsyōn Gèvèř]]. Celui qui la rebâtit : [[ʿUzziyyahu|ʿUzziyyāhū]]. Celui qui la prend : [[Retsin-roi-d-ʾAram|Řətsīn]].
+Le port voisin : [[ʿEtsyon-Gever|ʿÈtsyōn Gèvèř]]. Celui qui la rebâtit : [[ʿUzziyyahu|ʿUzziYYāhū]]. Celui qui la prend : [[Retsin-roi-d-ʾAram|Řətsīn]].
 
 ## D'où nous le savons
 

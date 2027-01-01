@@ -22,7 +22,7 @@ Plus loin, il écrit : « *Que chacun demeure dans la* klēsis *où il a été 
 
 ### Un appel qui tient
 
-À propos d'[[Yisraʾel|Yisřāʾél]], [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : les dons et la *klēsis* d'**ʾĔlohīm** sont « *sans regret* » (*Romains* 11:29). La lettre aux Éphésiens tire de l'appel une manière de vivre : « *marcher d'une façon digne de la* klēsis *dont vous avez été appelés* » (*Éphésiens* 4:1). Et [[Shaʾul-de-Tarsos|Shāʾūl]] court « *vers le prix de la* klēsis *d'en haut* » (*Philippiens* 3:14).
+À propos d'[[Yisraʾel|YisřāʾÉl]], [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : les dons et la *klēsis* d'**ʾĔlohīm** sont « *sans regret* » (*Romains* 11:29). La lettre aux Éphésiens tire de l'appel une manière de vivre : « *marcher d'une façon digne de la* klēsis *dont vous avez été appelés* » (*Éphésiens* 4:1). Et [[Shaʾul-de-Tarsos|Shāʾūl]] court « *vers le prix de la* klēsis *d'en haut* » (*Philippiens* 3:14).
 
 ## D'où nous le savons
 

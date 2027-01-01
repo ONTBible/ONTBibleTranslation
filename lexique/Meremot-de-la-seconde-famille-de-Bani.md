@@ -20,7 +20,7 @@ Au même moment vit un [[Meremot-fils-d-ʾUriyyah|Məřémōth]] plus connu, un 
 
 Une autre personne le porte.
 
-- [[Meremot-fils-d-ʾUriyyah|Məřémōth, fils d'ʾŪřiyyāh]]
+- [[Meremot-fils-d-ʾUriyyah|Məřémōth, fils d'ʾŪřiYYāh]]
 
 ## D'où nous le savons
 

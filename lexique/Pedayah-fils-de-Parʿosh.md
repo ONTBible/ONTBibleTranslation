@@ -1,4 +1,4 @@
-# Pədāyāh, fils de Pařʿosh
+# PədāYāh, fils de Pařʿosh
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Pədāyāh* / פְּדָיָה) veut dire « Yāh a racheté », libéré en payant le prix. Yāh est une forme courte de **YHWH**.
+(*PədāYāh* / פְּדָיָה) veut dire « Yāh a racheté », libéré en payant le prix. Yāh est une forme courte de **YHWH**.
 
 ## Une phrase sans verbe
 
-Le texte dit seulement : « *après lui, Pədāyāh, fils de [[Parʿosh-pere-de-Pedayah|Pařʿosh]]* » (*Néhémie* 3:25). Il ne précise pas quel morceau il répare. Le verset suivant parle du [[ʿOfel|ʿOfèl]], la pente où logent les serviteurs du Temple, jusqu'à la porte des Eaux. Sa part allait peut-être jusque-là. Il travaille après [[Palal-fils-de-ʾUzay|Pālāl]], près de l'ancienne maison du roi. Le jour où [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lit la Tōřāh, un [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh]] se tient à sa gauche (*Néhémie* 8:4). On ignore si c'est lui.
+Le texte dit seulement : « *après lui, PədāYāh, fils de [[Parʿosh-pere-de-Pedayah|Pařʿosh]]* » (*Néhémie* 3:25). Il ne précise pas quel morceau il répare. Le verset suivant parle du [[ʿOfel|ʿOfèl]], la pente où logent les serviteurs du Temple, jusqu'à la porte des Eaux. Sa part allait peut-être jusque-là. Il travaille après [[Palal-fils-de-ʾUzay|Pālāl]], près de l'ancienne maison du roi. Le jour où [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lit la Tōřāh, un [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh]] se tient à sa gauche (*Néhémie* 8:4). On ignore si c'est lui.
 
 ## Voir aussi
 
@@ -23,11 +23,11 @@ Sa maison : [[Parʿosh-pere-de-Pedayah|Pařʿosh]] son père.
 
 Cinq autres personnes le portent.
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh, Léwī gardien des réserves]]
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh, debout à gauche de ʿÈzřāʾ]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh, fils de Qōlāyāh]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh, père de Zəvūdāh]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh, père de Zəřubbāvèl]]
+- [[Pedayah-Lewi-gardien-des-reserves|PədāYāh, Léwī gardien des réserves]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh, debout à gauche de ʿÈzřāʾ]]
+- [[Pedayah-fils-de-Qolayah|PədāYāh, fils de QōlāYāh]]
+- [[Pedayah-pere-de-Zevudah|PədāYāh, père de Zəvūdāh]]
+- [[Pedayah-pere-de-Zerubbavel|PədāYāh, père de Zəřubbāvèl]]
 
 ## D'où nous le savons
 

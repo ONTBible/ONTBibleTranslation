@@ -13,7 +13,7 @@
 
 ## Le nom d'un clan
 
-Řām n'apparaît que dans la présentation d'[[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], fils de [[Barakhʾel|Bařakhʾél]], « *de la famille de Řām* » (*Job* 32:2). C'est donc l'ancêtre dont le clan porte le nom. Il a dû vivre bien avant [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]].
+Řām n'apparaît que dans la présentation d'[[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], fils de [[Barakhʾel|BařakhʾÉl]], « *de la famille de Řām* » (*Job* 32:2). C'est donc l'ancêtre dont le clan porte le nom. Il a dû vivre bien avant [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]].
 
 Un autre [[Ram-fils-de-Ḥetsron|Řām]] est un ancêtre de [[Dawid|Dāwid]], dans la tribu de [[Yehudah|Yəhūdāh]]. Rien ne relie les deux. Le livre de *Job* se passe au pays de [[ʿOuts|ʿŪts]], loin de cette tribu, et il n'explique pas qui était son Řām.
 
@@ -21,7 +21,7 @@ Un autre [[Ram-fils-de-Ḥetsron|Řām]] est un ancêtre de [[Dawid|Dāwid]], da
 
 Deux autres personnes le portent.
 
-- [[Ram-fils-de-Yeraḥmeʾel|Řām, fils de Yəřaḥməʾél]]
+- [[Ram-fils-de-Yeraḥmeʾel|Řām, fils de YəřaḥməʾÉl]]
 - [[Ram-fils-de-Ḥetsron|Řām, fils de Ḥètsřōn]]
 
 ## D'où nous le savons

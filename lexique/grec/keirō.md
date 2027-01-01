@@ -10,7 +10,7 @@
 
 La laine tombe sous la lame, la chevelure aussi : (*keirō* / κείρω), c'est tondre, couper court. Chez les Grecs, on se coupait les cheveux en signe de deuil.
 
-Un homme lit sur son char un passage de [[Yeshaʿyahu|Yəshaʿyāhū]] : « *comme un agneau muet devant celui qui le* keirantos, *ainsi il n'ouvre pas la bouche* » (*Actes* 8:32). L'hébreu a là *gāzaz*, « tondre », et la bête est une brebis (*Ésaïe* 53:7).
+Un homme lit sur son char un passage de [[Yeshaʿyahu|YəshaʿYāhū]] : « *comme un agneau muet devant celui qui le* keirantos, *ainsi il n'ouvre pas la bouche* » (*Actes* 8:32). L'hébreu a là *gāzaz*, « tondre », et la bête est une brebis (*Ésaïe* 53:7).
 
 À [[Kenkhreai]], quelqu'un s'est fait couper les cheveux, « *car il avait un vœu* » (*Actes* 18:18). [[Shaʾul-de-Tarsos|Shāʾūl]] est le sujet de la phrase, mais [[Akulas]] est nommé juste avant. On peut lire l'un ou l'autre.
 

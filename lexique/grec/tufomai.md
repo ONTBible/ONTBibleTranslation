@@ -10,7 +10,7 @@
 
 Plus de flamme, mais un filet de fumée. Le grec dit (*tufomai* / τύφομαι) : fumer, se consumer lentement. On l'a dit d'une ville qui brûle encore, et des abeilles qu'on enfume.
 
-*Matthieu* cite [[Yeshaʿyahu|Yəshaʿyāhū]], qui parle du serviteur : « *Il ne brisera pas un roseau froissé et il n'éteindra pas un lin* tufomenon » (*Matthieu* 12:20). L'hébreu dit que ce lin est « *faible* » (*Ésaïe* 42:3) ; la Septante, la traduction grecque de la Bible hébraïque, le fait fumer, avec un autre verbe.
+*Matthieu* cite [[Yeshaʿyahu|YəshaʿYāhū]], qui parle du serviteur : « *Il ne brisera pas un roseau froissé et il n'éteindra pas un lin* tufomenon » (*Matthieu* 12:20). L'hébreu dit que ce lin est « *faible* » (*Ésaïe* 42:3) ; la Septante, la traduction grecque de la Bible hébraïque, le fait fumer, avec un autre verbe.
 
 ## D'où nous le savons
 

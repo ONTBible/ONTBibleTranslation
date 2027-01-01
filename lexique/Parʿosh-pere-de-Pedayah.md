@@ -1,4 +1,4 @@
-# Pařʿosh, père de Pədāyāh
+# Pařʿosh, père de PədāYāh
 
 ## Prononciation
 
@@ -14,19 +14,19 @@
 
 ## Une petite bête, une grande famille
 
-[[Pedayah-fils-de-Parʿosh|Pədāyāh]], un des bâtisseurs de la muraille, est « *fils de Pařʿosh* » (*Néhémie* 3:25). C'est peut-être son père. C'est peut-être aussi l'ancêtre de sa famille : [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|les fils de Pařʿosh]] sont les premiers sur la liste des gens revenus de [[Bavel|Bāvèl]], et ils sont deux mille cent soixante-douze (*Esdras* 2:3). Le nom du plus petit des insectes était donc porté par une des plus grandes familles.
+[[Pedayah-fils-de-Parʿosh|PədāYāh]], un des bâtisseurs de la muraille, est « *fils de Pařʿosh* » (*Néhémie* 3:25). C'est peut-être son père. C'est peut-être aussi l'ancêtre de sa famille : [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|les fils de Pařʿosh]] sont les premiers sur la liste des gens revenus de [[Bavel|Bāvèl]], et ils sont deux mille cent soixante-douze (*Esdras* 2:3). Le nom du plus petit des insectes était donc porté par une des plus grandes familles.
 
 ## Voir aussi
 
-Son fils : [[Pedayah-fils-de-Parʿosh|Pədāyāh]].
+Son fils : [[Pedayah-fils-de-Parʿosh|PədāYāh]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh, ancêtre d'une famille du premier retour]]
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, ancêtre de Zəkhařyāh]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, chef du peuple sous Nəḥèmyāh]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, ancêtre de ZəkhařYāh]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, chef du peuple sous NəḥèmYāh]]
 
 ## D'où nous le savons
 

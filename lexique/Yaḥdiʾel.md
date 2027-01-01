@@ -1,4 +1,4 @@
-# Yaḥdīʾél
+# YaḥdīʾÉl
 
 ## Prononciation
 
@@ -9,13 +9,13 @@
 
 ## Le **Shém**
 
-(*Yaḥdīʾél* / יַחְדִּיאֵל). Le nom veut dire « **ʾÉl** donne de la joie ». **ʾÉl** est le nom de Dieu au singulier.
+(*YaḥdīʾÉl* / יַחְדִּיאֵל). Le nom veut dire « **ʾÉl** donne de la joie ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Le dernier des sept chefs
 
-Yaḥdīʾél ferme la liste des chefs de la demi-tribu de [[Menashsheh|Mənashshèh]] qui vit à l'orient du [[Yarden|Yařdén]] (*1 Chroniques* 5:24). Aussitôt après son nom viennent les compliments, pour tous les sept : des hommes forts et connus.
+YaḥdīʾÉl ferme la liste des chefs de la demi-tribu de [[Menashsheh|Mənashshèh]] qui vit à l'orient du [[Yarden|Yařdén]] (*1 Chroniques* 5:24). Aussitôt après son nom viennent les compliments, pour tous les sept : des hommes forts et connus.
 
-La suite est moins joyeuse que son nom. La demi-tribu est emmenée en exil par [[ʾAssur|ʾAshshūř]], jusqu'au fleuve de [[Gozan|Gōzān]] (*1 Chroniques* 5:26). Personne d'autre ne s'appelle Yaḥdīʾél dans la Bible.
+La suite est moins joyeuse que son nom. La demi-tribu est emmenée en exil par [[ʾAssur|ʾAshshūř]], jusqu'au fleuve de [[Gozan|Gōzān]] (*1 Chroniques* 5:26). Personne d'autre ne s'appelle YaḥdīʾÉl dans la Bible.
 
 ## D'où nous le savons
 

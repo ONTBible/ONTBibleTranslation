@@ -1,4 +1,4 @@
-# Yəḥizqiyyāhū
+# YəḥizqiYYāhū
 
 ## Prononciation
 
@@ -13,11 +13,11 @@
 
 ## Le **Shém**
 
-(*Yəḥizqiyyāhū* / יְחִזְקִיָּהוּ) veut dire « **YHWH** rend fort ».
+(*YəḥizqiYYāhū* / יְחִזְקִיָּהוּ) veut dire « **YHWH** rend fort ».
 
 ## Le même nom que le futur roi
 
-Au même moment, à Yəřūshālayim, un fils du **mèlèkh** ʾĀḥāz porte ce nom : [[Ḥizqiyyahu|Ḥizqiyyāhū]], que le livre écrit souvent Yəḥizqiyyāhū. L'homme dont on parle ici vit dans l'autre royaume, celui du septentrion. Il est chef en ʾÈfřayim. Quand l'armée revient de Yəhūdāh avec des femmes et des enfants captifs, il se lève avec trois autres chefs pour les faire libérer (*2 Chroniques* 28:12). Il est nommé le troisième.
+Au même moment, à Yəřūshālayim, un fils du **mèlèkh** ʾĀḥāz porte ce nom : [[Ḥizqiyyahu|ḤizqiYYāhū]], que le livre écrit souvent YəḥizqiYYāhū. L'homme dont on parle ici vit dans l'autre royaume, celui du septentrion. Il est chef en ʾÈfřayim. Quand l'armée revient de Yəhūdāh avec des femmes et des enfants captifs, il se lève avec trois autres chefs pour les faire libérer (*2 Chroniques* 28:12). Il est nommé le troisième.
 
 ## Voir aussi
 

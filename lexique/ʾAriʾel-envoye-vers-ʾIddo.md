@@ -1,4 +1,4 @@
-# ʾĂřīʾél, envoyé vers ʾIddō
+# ʾĂřīʾÉl, envoyé vers ʾIddō
 
 ## Prononciation
 
@@ -9,13 +9,13 @@
 
 ## Le **Shém**
 
-(*ʾĂřīʾél* / אֲרִיאֵל) veut dire « lion de **ʾÉl** ». **ʾÉl** est un nom de Dieu. Le livre d'*Ésaïe* donne aussi ce nom à [[Yerushalayim|Yəřūshālayim]] (*Ésaïe* 29:1).
+(*ʾĂřīʾÉl* / אֲרִיאֵל) veut dire « lion de **ʾÉl** ». **ʾÉl** est un nom de Dieu. Le livre d'*Ésaïe* donne aussi ce nom à [[Yerushalayim|Yəřūshālayim]] (*Ésaïe* 29:1).
 
 ## Une mission au départ
 
 Ceux qui reviennent de [[Bavel|Bāvèl]] campent au bord d'une rivière. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] passe les gens en revue. Il trouve des **kohănīm**, mais pas un seul homme de la tribu de [[Lewi|Léwī]] pour les aider au sanctuaire.
 
-Il envoie donc onze hommes en chercher, chez un certain [[ʾIddo|ʾIddō]]. ʾĂřīʾél est le deuxième nommé, juste après [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]]. Il fait partie des neuf que le texte appelle des chefs (*Esdras* 8:16).
+Il envoie donc onze hommes en chercher, chez un certain [[ʾIddo|ʾIddō]]. ʾĂřīʾÉl est le deuxième nommé, juste après [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]]. Il fait partie des neuf que le texte appelle des chefs (*Esdras* 8:16).
 
 ## D'où nous le savons
 

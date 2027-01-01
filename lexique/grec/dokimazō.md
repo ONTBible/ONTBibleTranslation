@@ -16,7 +16,7 @@ Le verbe a deux temps, et le grec les tient ensemble : ==mettre à l'essai, puis
 
 La Septante, la traduction grecque de la Bible hébraïque, le prend onze fois sur treize pour (*bāḥan* / בָּחַן | *dokimazō* / δοκιμάζω), éprouver. L'image du métal y est déjà : « *Tu nous as éprouvés,* **ʾĔlohīm**, *tu nous as fondus comme on fond l'argent* » (*Psaumes* 66:10).
 
-Chez [[Yirmeyahu|Yiřməyāhū]], c'est **YHWH** qui éprouve, et ce qu'il éprouve, ce sont les reins et le **lév** (*Jérémie* 11:20). [[Shaʾul-de-Tarsos|Shāʾūl]] parle pareillement d'**ʾĔlohīm** « *qui* dokimazonti *nos* **lév** » (*1 Thessaloniciens* 2:4). Au début de la même phrase, il dit avoir été lui-même éprouvé, donc jugé digne de recevoir la bonne nouvelle.
+Chez [[Yirmeyahu|YiřməYāhū]], c'est **YHWH** qui éprouve, et ce qu'il éprouve, ce sont les reins et le **lév** (*Jérémie* 11:20). [[Shaʾul-de-Tarsos|Shāʾūl]] parle pareillement d'**ʾĔlohīm** « *qui* dokimazonti *nos* **lév** » (*1 Thessaloniciens* 2:4). Au début de la même phrase, il dit avoir été lui-même éprouvé, donc jugé digne de recevoir la bonne nouvelle.
 
 ### À chacun de le faire
 

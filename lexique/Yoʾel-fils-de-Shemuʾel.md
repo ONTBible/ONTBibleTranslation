@@ -1,4 +1,4 @@
-# Yōʾél, fils de Shəmūʾél
+# YōʾÉl, fils de ShəmūʾÉl
 
 ## Prononciation
 
@@ -8,27 +8,27 @@
 
 ## Le **Shém**
 
-(*Yōʾél* / יוֹאֵל). Le nom veut dire « **YHWH** est **ʾÉl** », **YHWH** est Dieu. *Yō* est une forme courte de **YHWH**.
+(*YōʾÉl* / יוֹאֵל). Le nom veut dire « **YHWH** est **ʾÉl** », **YHWH** est Dieu. *Yō* est une forme courte de **YHWH**.
 
 ## Le fils aîné
 
-[[Shemuʾel|Shəmūʾél]] a passé sa vie à aller de ville en ville pour rendre la justice. Vieilli, il confie cette charge à ses fils. Yōʾél est l'aîné. Avec [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]], il juge à [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]].
+[[Shemuʾel|ShəmūʾÉl]] a passé sa vie à aller de ville en ville pour rendre la justice. Vieilli, il confie cette charge à ses fils. YōʾÉl est l'aîné. Avec [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh]], il juge à [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]].
 
 Tous deux acceptent de l'argent pour fausser leurs décisions (*1 Samuel* 8:3). Les anciens s'en plaignent à leur père et réclament un **mèlèkh**.
 
 ## Le père d'un chanteur
 
-Les *Chroniques* donnent de lui une autre image. Son fils [[Heman-le-chanteur|Hémān]] est un chanteur que [[Dawid|Dāwid]] établit pour le service de la maison de **YHWH** : « [[Heman-le-chanteur|Hémān]] *le chanteur, fils de Yōʾél, fils de [[Shemuʾel|Shəmūʾél]]* » (*1 Chroniques* 6:18 (6:33)). Le petit-fils de [[Shemuʾel|Shəmūʾél]] chante là où le coffre de **YHWH** a trouvé sa place.
+Les *Chroniques* donnent de lui une autre image. Son fils [[Heman-le-chanteur|Hémān]] est un chanteur que [[Dawid|Dāwid]] établit pour le service de la maison de **YHWH** : « [[Heman-le-chanteur|Hémān]] *le chanteur, fils de YōʾÉl, fils de [[Shemuʾel|ShəmūʾÉl]]* » (*1 Chroniques* 6:18 (6:33)). Le petit-fils de [[Shemuʾel|ShəmūʾÉl]] chante là où le coffre de **YHWH** a trouvé sa place.
 
 ## Un nom tombé du texte
 
-Un verset pose une difficulté. La liste des fils de [[Shemuʾel|Shəmūʾél]] dit en hébreu : « *le premier-né Washnī, et [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]]* » (*1 Chroniques* 6:13 (6:28)). Or *washnī* ressemble fort au mot qui veut dire « et le second ». Le nom de Yōʾél a sans doute été perdu en recopiant. On lisait d'abord : le premier-né Yōʾél, et le second [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]].
+Un verset pose une difficulté. La liste des fils de [[Shemuʾel|ShəmūʾÉl]] dit en hébreu : « *le premier-né Washnī, et [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh]]* » (*1 Chroniques* 6:13 (6:28)). Or *washnī* ressemble fort au mot qui veut dire « et le second ». Le nom de YōʾÉl a sans doute été perdu en recopiant. On lisait d'abord : le premier-né YōʾÉl, et le second [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh]].
 
 ## Voir aussi
 
-Sa maison : [[Shemuʾel|Shəmūʾél]] son père.
+Sa maison : [[Shemuʾel|ShəmūʾÉl]] son père.
 
-Son frère : [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]].
+Son frère : [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh]].
 
 Son fils : [[Heman-le-chanteur|Hémān]].
 
@@ -36,19 +36,19 @@ Son fils : [[Heman-le-chanteur|Hémān]].
 
 Treize autres personnes le portent.
 
-- [[Yoʾel-de-la-famille-de-Nevo|Yōʾél de la famille de Nəvō]]
-- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél, chef dans la tribu de Gād]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél, chef dans la tribu de Shimʿōn]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél, chef des fils de Géřəshōm]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél, fils de Pədāyāhū]]
-- [[Yoʾel|Yōʾél, fils de Pəthūʾél]]
-- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél, fils de Yizřaḥyāh]]
-- [[Yoʾel-fils-de-Zikhri|Yōʾél, fils de Zikhřī]]
-- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél, fils de ʿĂzařyāhū]]
-- [[Yoʾel-frere-de-Natan|Yōʾél, frère de Nāthān]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél, gardien des trésors avec Zéthām]]
-- [[Yoʾel-pere-de-Shemaʿ|Yōʾél, père de Shèmaʿ]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél, père de Shəmaʿyāh]]
+- [[Yoʾel-de-la-famille-de-Nevo|YōʾÉl de la famille de Nəvō]]
+- [[Yoʾel-chef-dans-la-tribu-de-Gad|YōʾÉl, chef dans la tribu de Gād]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|YōʾÉl, chef dans la tribu de Shimʿōn]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl, chef des fils de Géřəshōm]]
+- [[Yoʾel-fils-de-Pedayahu|YōʾÉl, fils de PədāYāhū]]
+- [[Yoʾel|YōʾÉl, fils de PəthūʾÉl]]
+- [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl, fils de YizřaḥYāh]]
+- [[Yoʾel-fils-de-Zikhri|YōʾÉl, fils de Zikhřī]]
+- [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl, fils de ʿĂzařYāhū]]
+- [[Yoʾel-frere-de-Natan|YōʾÉl, frère de Nāthān]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl, gardien des trésors avec Zéthām]]
+- [[Yoʾel-pere-de-Shemaʿ|YōʾÉl, père de Shèmaʿ]]
+- [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl, père de ShəmaʿYāh]]
 
 ## D'où nous le savons
 

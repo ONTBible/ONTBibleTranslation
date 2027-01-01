@@ -17,7 +17,7 @@ C'est ==le haut plateau qui s'étend à l'orient du lac de Kinneret== et du haut
 
 ## Le royaume d'ʿŌg
 
-Quand [[Yisraʾel|Yisřāʾél]] arrive, le Bāshān est le royaume de [[ʿŌg]], ==le dernier des **řəfāʾīm**== (*Deutéronome* 3:11), qui règne depuis [[ʿAshtarot|ʿAshtāřōth]] et [[ʾÈdřèʿī]]. Soixante villes, aux hauts remparts, dans la région d'[[ʾArgov|ʾAřgov]] (*Deutéronome* 3:4-5). Et le texte donne au pays le nom de ceux qui l'habitaient : « *tout ce Bāshān-là s'appelait pays des* **řəfāʾīm** » (*Deutéronome* 3:13). *Genèse* 14:5 plaçait déjà des **řəfāʾīm** dans la même contrée, à [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]].
+Quand [[Yisraʾel|YisřāʾÉl]] arrive, le Bāshān est le royaume de [[ʿŌg]], ==le dernier des **řəfāʾīm**== (*Deutéronome* 3:11), qui règne depuis [[ʿAshtarot|ʿAshtāřōth]] et [[ʾÈdřèʿī]]. Soixante villes, aux hauts remparts, dans la région d'[[ʾArgov|ʾAřgov]] (*Deutéronome* 3:4-5). Et le texte donne au pays le nom de ceux qui l'habitaient : « *tout ce Bāshān-là s'appelait pays des* **řəfāʾīm** » (*Deutéronome* 3:13). *Genèse* 14:5 plaçait déjà des **řəfāʾīm** dans la même contrée, à [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]].
 
 Le pays pris, [[Mosheh|Moshèh]] le donne à la moitié de la tribu de [[Menashsheh|Mənashshèh]] (*Nombres* 32:33 ; *Deutéronome* 3:13). Golan, dans le Bāshān, devient une des villes de refuge (*Deutéronome* 4:43 ; *Josué* 20:8).
 

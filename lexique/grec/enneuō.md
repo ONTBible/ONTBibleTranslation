@@ -8,7 +8,7 @@
 
 Un signe de la tête, et l'autre comprend. Le verbe (*enneuō* / ἐννεύω) ajoute *en* à *neuō*, « incliner la tête ». Il se dit de tout signe que l'on fait à quelqu'un sans parler.
 
-L'enfant d'[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] a huit jours. Elle veut l'appeler [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], et la famille s'étonne. Alors « *ils* eneneuon *à son père, pour savoir comment il voudrait qu'on l'appelle* » (*Luc* 1:62). Le père, [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], ne peut plus parler. Il demande une tablette et répond par écrit.
+L'enfant d'[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] a huit jours. Elle veut l'appeler [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], et la famille s'étonne. Alors « *ils* eneneuon *à son père, pour savoir comment il voudrait qu'on l'appelle* » (*Luc* 1:62). Le père, [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], ne peut plus parler. Il demande une tablette et répond par écrit.
 
 ## D'où nous le savons
 

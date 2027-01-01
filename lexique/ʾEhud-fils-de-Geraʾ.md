@@ -17,7 +17,7 @@
 
 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] veut dire « fils de la main droite ». ʾÉhūd est de cette tribu, et sa main droite est liée, dit le texte : il se sert de la gauche (*Juges* 3:15).
 
-[[Yisraʾel|Yisřāʾél]] paie un tribut à [[ʿEglon|ʿÈglōn]], le roi de [[Moʾav|Mōʾāv]], depuis dix-huit ans. C'est ʾÉhūd qu'on charge de le porter. Il se fabrique une épée courte, à deux tranchants, et la cache sous son vêtement, sur la cuisse droite. Un droitier porte la sienne de l'autre côté.
+[[Yisraʾel|YisřāʾÉl]] paie un tribut à [[ʿEglon|ʿÈglōn]], le roi de [[Moʾav|Mōʾāv]], depuis dix-huit ans. C'est ʾÉhūd qu'on charge de le porter. Il se fabrique une épée courte, à deux tranchants, et la cache sous son vêtement, sur la cuisse droite. Un droitier porte la sienne de l'autre côté.
 
 ## « J'ai une parole secrète »
 
@@ -33,7 +33,7 @@ Dans la montagne d'[[ʾEfrayim|ʾÈfřayim]], il sonne du shofar. Les hommes des
 
 Sa maison : [[Geraʾ-fils-de-Binyamin|Géřāʾ]], son père ou son ancêtre.
 
-Peut-être ses enfants : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] et [[ʾAḥiḥud|ʾĂḥīḥud]].
+Peut-être ses enfants : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] et [[ʾAḥiḥud|ʾĂḥīḥud]].
 
 ## Le même nom
 

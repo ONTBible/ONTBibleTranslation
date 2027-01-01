@@ -10,7 +10,7 @@
 
 On épluche un oignon, on casse un œuf, on gratte un poisson : ce qui se détache est une (*lepis* / λεπίς). Le mot vient de *lepō*, « peler ». Le grec le dit même des éclats qui sautent du cuivre sous le marteau.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] ne voyait plus depuis trois jours. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] pose les mains sur lui, « *et aussitôt tombèrent de ses yeux comme des* lepides, *et il retrouva la vue* » (*Actes* 9:18). Le récit dit « comme » : il compare, il ne décrit pas une matière.
+[[Shaʾul-de-Tarsos|Shāʾūl]] ne voyait plus depuis trois jours. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] pose les mains sur lui, « *et aussitôt tombèrent de ses yeux comme des* lepides, *et il retrouva la vue* » (*Actes* 9:18). Le récit dit « comme » : il compare, il ne décrit pas une matière.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot traduit cinq fois sur cinq (*qasqèsèth* / קַשְׂקֶשֶׂת | *lepis* / λεπίς), l'écaille. C'est elle qui, avec la nageoire, fait qu'un animal des eaux peut être mangé (*Lévitique* 11:9).
 

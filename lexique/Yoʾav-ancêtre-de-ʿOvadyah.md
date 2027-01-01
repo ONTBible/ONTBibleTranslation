@@ -1,4 +1,4 @@
-# Yōʾāv, ancêtre de ʿOvadyāh
+# Yōʾāv, ancêtre de ʿOvadYāh
 
 ## Prononciation
 
@@ -13,7 +13,7 @@
 
 ## Une famille comptée à part
 
-Yōʾāv est l'ancêtre qui donne son nom à une famille. Deux cent dix-huit de ses hommes reviennent de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], sous la conduite de [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] (*Esdras* 8:9). C'est le deuxième groupe du voyage par le nombre.
+Yōʾāv est l'ancêtre qui donne son nom à une famille. Deux cent dix-huit de ses hommes reviennent de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], sous la conduite de [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh]] (*Esdras* 8:9). C'est le deuxième groupe du voyage par le nombre.
 
 Au premier retour, une famille [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]] était comptée avec une plus grande, celle de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Esdras* 2:6). C'est sans doute la même. Cette fois, elle a sa propre ligne.
 
@@ -22,7 +22,7 @@ Au premier retour, une famille [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv
 Trois autres personnes le portent.
 
 - [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv de la famille de Paḥath Mōʾāv]]
-- [[Yoʾav-fils-de-Serayah|Yōʾāv, fils de Səřāyāh]]
+- [[Yoʾav-fils-de-Serayah|Yōʾāv, fils de SəřāYāh]]
 - [[Yoʾav|Yōʾāv, fils de Tsəřūyāh]]
 
 ## D'où nous le savons

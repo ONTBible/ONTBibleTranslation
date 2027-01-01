@@ -16,7 +16,7 @@ Il sert pour une simple séparation. Le **malʾākh** qui a fait sortir [[Kefaʾ
 
 ### Entraîner derrière soi
 
-À une autre forme, le verbe veut dire faire bouger les autres, les soulever. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] rappelle ainsi [[Yehudah-de-Galil|Yəhūdāh de Gālīl]], qui « *souleva du peuple derrière lui* » (*Actes* 5:37). L'histoire finit mal pour lui.
+À une autre forme, le verbe veut dire faire bouger les autres, les soulever. [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] rappelle ainsi [[Yehudah-de-Galil|Yəhūdāh de Gālīl]], qui « *souleva du peuple derrière lui* » (*Actes* 5:37). L'histoire finit mal pour lui.
 
 ### S'écarter de quelqu'un
 

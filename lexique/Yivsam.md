@@ -19,7 +19,7 @@ Yivsām est le cinquième des six fils de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]],
 
 Sa maison : [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]] son père.
 
-Ses frères : [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|Řəfāyāh]], [[Yeriʾel|Yəřīʾél]], [[Yaḥmay]] et [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]].
+Ses frères : [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|ŘəfāYāh]], [[Yeriʾel|YəřīʾÉl]], [[Yaḥmay]] et [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]].
 
 ## D'où nous le savons
 

@@ -18,7 +18,7 @@ Une chose *menei* quand elle dure. L'ouvrage qu'on a bâti résiste, ou non, à 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 14 emplois comparés sur 33 rendent (*ʿāmad* / עָמַד | *menō* / μένω), « se tenir debout ». Huit autres rendent *qūm*, « se lever, se dresser ». ==Là où le grec reste, l'hébreu est souvent debout.==
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] écrit que l'herbe sèche, et que le **dāvāř** de notre **ʾĔlohīm** *yāqūm*, se dresse, pour toujours (*Ésaïe* 40:8). La première lettre de [[Kefaʾ|Kéfāʾ]] reprend ce verset en grec : « *la parole du Seigneur* menei » (*1 Pierre* 1:25).
+[[Yeshaʿyahu|YəshaʿYāhū]] écrit que l'herbe sèche, et que le **dāvāř** de notre **ʾĔlohīm** *yāqūm*, se dresse, pour toujours (*Ésaïe* 40:8). La première lettre de [[Kefaʾ|Kéfāʾ]] reprend ce verset en grec : « *la parole du Seigneur* menei » (*1 Pierre* 1:25).
 
 ### Rester en quelqu'un
 

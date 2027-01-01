@@ -1,4 +1,4 @@
-# Tsādōq, chef du peuple sous Nəḥèmyāh
+# Tsādōq, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -13,9 +13,9 @@
 
 ## À la même place que sur la muraille ?
 
-Tsādōq est le vingt-cinquième des chefs du peuple. Son voisin est [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] (*Néhémie* 10:22 (10:21)).
+Tsādōq est le vingt-cinquième des chefs du peuple. Son voisin est [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl]] (*Néhémie* 10:22 (10:21)).
 
-Sur la muraille, un [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], fils de [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], travaillait juste à côté du petit-fils d'un [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]] (*Néhémie* 3:4). Les deux familles étaient donc peut-être voisines, et ce serait le même Tsādōq. Mais un autre a réparé le mur devant sa maison, et un troisième est scribe (*Néhémie* 3:29 et 13:13). On ne peut pas trancher.
+Sur la muraille, un [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], fils de [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], travaillait juste à côté du petit-fils d'un [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]] (*Néhémie* 3:4). Les deux familles étaient donc peut-être voisines, et ce serait le même Tsādōq. Mais un autre a réparé le mur devant sa maison, et un troisième est scribe (*Néhémie* 3:29 et 13:13). On ne peut pas trancher.
 
 ## Le même nom
 

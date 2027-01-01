@@ -10,7 +10,7 @@
 
 ### Demander parce qu'il manque
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] et sa femme n'ont pas d'enfant. Un **malʾākh** lui dit : « *N'aie pas peur* […] *: ta* deēsis *a été entendue, et ta femme* […] *t'enfantera un fils* » (*Luc* 1:13). La (*deēsis* / δέησις) est la demande de celui à qui quelque chose manque. Le nom vient de *deomai*, « avoir besoin », puis « prier quelqu'un de ». Chez les Grecs, il veut dire à la fois le besoin et la requête, même écrite.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] et sa femme n'ont pas d'enfant. Un **malʾākh** lui dit : « *N'aie pas peur* […] *: ta* deēsis *a été entendue, et ta femme* […] *t'enfantera un fils* » (*Luc* 1:13). La (*deēsis* / δέησις) est la demande de celui à qui quelque chose manque. Le nom vient de *deomai*, « avoir besoin », puis « prier quelqu'un de ». Chez les Grecs, il veut dire à la fois le besoin et la requête, même écrite.
 
 « Prière » le traduit sans le trahir, mais le grec a un autre mot plus large, *proseukhē*, réservé à celle qu'on adresse à **ʾĔlohīm**. La *deēsis* ==garde le creux d'où elle part==. Une lettre met les deux ensemble : « *Par toute* proseukhēs *et* deēseōs, *priant en tout temps en* **Řūaḥ** » (*Éphésiens* 6:18).
 
@@ -20,7 +20,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu plac�
 
 ### Pour un autre
 
-On la fait aussi pour autrui. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit des siens, [[Yisraʾel|Yisřāʾél]] : « *le désir de mon* **lév** *et ma* deēsis *à* **ʾĔlohīm** *pour eux visent la délivrance* » (*Romains* 10:1). Et il compte sur celle des gens de [[Korinthos]], qui l'aident ainsi (*2 Corinthiens* 1:11).
+On la fait aussi pour autrui. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit des siens, [[Yisraʾel|YisřāʾÉl]] : « *le désir de mon* **lév** *et ma* deēsis *à* **ʾĔlohīm** *pour eux visent la délivrance* » (*Romains* 10:1). Et il compte sur celle des gens de [[Korinthos]], qui l'aident ainsi (*2 Corinthiens* 1:11).
 
 ## D'où nous le savons
 

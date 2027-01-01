@@ -30,7 +30,7 @@ Dans la Septante, on ne trouve *analusis* en face d'aucun mot hébreu. Et le ré
 
 Le grec voit celui qui part et défait ce qui le retenait. L'hébreu voit ceux qui l'attendent, et le mouvement qui le joint à eux. Les deux images ne se contredisent pas, et Shāʾūl les tient ensemble dans une autre lettre, avec le verbe de la même famille : il désire « *partir, et être avec* Khristos » (*eis to analusai kai sun Khristō einai* / εἰς τὸ ἀναλῦσαι καὶ σὺν Χριστῷ εἶναι), *Philippiens* 1:23. ==Une seule phrase dit le départ et l'arrivée.==
 
-L'hébreu connaît pourtant l'image de la tente qu'on lève. [[Ḥizqiyyahu|Ḥizqiyyāhū]], malade, dit de sa vie : « *dōřī nissaʿ wə-niglāh minnī kə-ʾohèl řoʿī* », « *ma demeure est arrachée, emportée loin de moi comme une tente de berger* » (*Ésaïe* 38:12).
+L'hébreu connaît pourtant l'image de la tente qu'on lève. [[Ḥizqiyyahu|ḤizqiYYāhū]], malade, dit de sa vie : « *dōřī nissaʿ wə-niglāh minnī kə-ʾohèl řoʿī* », « *ma demeure est arrachée, emportée loin de moi comme une tente de berger* » (*Ésaïe* 38:12).
 
 ## D'où nous le savons
 

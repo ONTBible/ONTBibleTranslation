@@ -15,7 +15,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout po
 
 Dans le Nouveau Testament, des jours s'achèvent ainsi. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe quarante jours au désert sans manger : « *quand ils furent* suntelestheisōn, *il eut faim* » (*Luc* 4:2). Quatre disciples demandent le signe « *quand tout cela sera sur le point de* sunteleisthai » (*Marc* 13:4).
 
-La lettre aux Hébreux cite [[Yirmeyahu|Yiřməyāhū]] : « *je* suntelesō […] *une* **bəřīth** *nouvelle* » (*Hébreux* 8:8). En *Jérémie* 31:31, l'hébreu dit *kārath*, « couper », qui se dit aussi pour conclure une **bəřīth**. La Septante, à cet endroit, a encore un autre verbe.
+La lettre aux Hébreux cite [[Yirmeyahu|YiřməYāhū]] : « *je* suntelesō […] *une* **bəřīth** *nouvelle* » (*Hébreux* 8:8). En *Jérémie* 31:31, l'hébreu dit *kārath*, « couper », qui se dit aussi pour conclure une **bəřīth**. La Septante, à cet endroit, a encore un autre verbe.
 
 ## D'où nous le savons
 

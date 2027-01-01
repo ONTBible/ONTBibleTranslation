@@ -27,7 +27,7 @@ Sa maison : [[Binʿaʾ|Binʿāʾ]] son père.
 
 Ses frères : [[Rafah-fils-de-Binʿaʾ|Řāfāh]] et [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]].
 
-Ses enfants : [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]], [[Sheʿaryah|Shəʿařyāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]] et [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
+Ses enfants : [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]], [[Sheʿaryah|ShəʿařYāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]] et [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
 
 ## D'où nous le savons
 

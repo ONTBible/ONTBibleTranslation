@@ -1,4 +1,4 @@
-# ʾĂmařyāh, fils de Ḥizqiyyāh
+# ʾĂmařYāh, fils de ḤizqiYYāh
 
 ## Prononciation
 
@@ -10,30 +10,30 @@
 
 ## Le **Shém**
 
-(*ʾĂmařyāh* / אֲמַרְיָה). Le nom veut dire « Yāh a promis ». *Yāh* est une forme courte de **YHWH**.
+(*ʾĂmařYāh* / אֲמַרְיָה). Le nom veut dire « Yāh a promis ». *Yāh* est une forme courte de **YHWH**.
 
 ## Au milieu de quatre pères
 
-Le livre de [[Tsefanyah|Tsəfanyāh]] commence par une longue série de pères : [[Kushi-fils-de-Gedalyah|Kūshī]], [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]], ʾĂmařyāh, [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]] (*Sophonie* 1:1). ʾĂmařyāh est l'arrière-grand-père. D'ordinaire, un livre de ce genre nomme le père et s'arrête là.
+Le livre de [[Tsefanyah|TsəfanYāh]] commence par une longue série de pères : [[Kushi-fils-de-Gedalyah|Kūshī]], [[Gedalyah-fils-d-ʾAmaryah|GədalYāh]], ʾĂmařYāh, [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]] (*Sophonie* 1:1). ʾĂmařYāh est l'arrière-grand-père. D'ordinaire, un livre de ce genre nomme le père et s'arrête là.
 
-Si son propre père, [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]], est le **mèlèkh** qui portait ce nom, alors ʾĂmařyāh était fils de roi. Le texte ne le dit pas. Aucun autre livre ne donne à ce roi un fils de ce nom.
+Si son propre père, [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]], est le **mèlèkh** qui portait ce nom, alors ʾĂmařYāh était fils de roi. Le texte ne le dit pas. Aucun autre livre ne donne à ce roi un fils de ce nom.
 
 ## Voir aussi
 
-Sa maison : [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]] son père.
+Sa maison : [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]] son père.
 
-Son fils : [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]].
+Son fils : [[Gedalyah-fils-d-ʾAmaryah|GədalYāh]].
 
 ## Le même nom
 
 Six autres personnes le portent.
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh de la seconde famille de Bānī]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh, fils de Məřāyōth]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh, fils de Shəfatyāh]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh, fils de ʿĂzařyāh]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh, fils de Ḥèvřōn]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh, kohén chef de famille]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh de la seconde famille de Bānī]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh, fils de Məřāyōth]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh, fils de ShəfatYāh]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh, fils de ʿĂzařYāh]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh, fils de Ḥèvřōn]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh, kohén chef de famille]]
 
 ## D'où nous le savons
 

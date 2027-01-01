@@ -23,21 +23,21 @@ Puis le jour qui ne finit pas. Cinq **məlākhīm** des [[ʾĔmořī]] attaquent
 
 Chez les voisins, le soleil et la lune étaient des dieux : Shamash à [[Bāvèl]], Yarikh à Ougarit. Ici, le soleil et la lune sont ==apostrophés comme des serviteurs==, et ils obéissent. Le verbe *dōm* veut dire se taire, s'arrêter, se tenir immobile : le soleil cesse-t-il d'avancer, ou de brûler ? ==L'hébreu laisse les deux==. Le texte renvoie au *Səfāř ha-Yāshāř* (*Josué* 10:13) — le même livre perdu qui gardait la complainte de [[Dāwid]] sur [[Shaʾul-fils-de-Qish|Shāʾūl]] et [[Yehonatan|Yəhōnāthān]] (*2 Samuel* 1:18).
 
-Ensuite, l'étang. Au bord de l'étang de Givʿōn, les hommes d'[[ʾAvner|ʾAvnéř]] et ceux de [[Yōʾāv]] s'assoient face à face. Douze contre douze se lèvent, chacun saisit la tête de l'autre, et ils tombent ensemble (*2 Samuel* 2:12-16). La bataille suit, et [[ʿĂsāhʾél]] y meurt. Plus tard, ==près de la grande pierre de Givʿōn==, [[Yoʾav|Yōʾāv]] tue [[ʿĂmāsāʾ]] (*2 Samuel* 20:8-10).
+Ensuite, l'étang. Au bord de l'étang de Givʿōn, les hommes d'[[ʾAvner|ʾAvnéř]] et ceux de [[Yōʾāv]] s'assoient face à face. Douze contre douze se lèvent, chacun saisit la tête de l'autre, et ils tombent ensemble (*2 Samuel* 2:12-16). La bataille suit, et [[ʿĂsāhʾÉl]] y meurt. Plus tard, ==près de la grande pierre de Givʿōn==, [[Yoʾav|Yōʾāv]] tue [[ʿĂmāsāʾ]] (*2 Samuel* 20:8-10).
 
-Puis le serment rompu. Sous [[Dawid|Dāwid]], trois ans de famine. **YHWH** dit pourquoi : [[Shaʾul-fils-de-Qish|Shāʾūl]], dans son zèle, a fait mourir des Givʿonīm — ceux à qui [[Yisraʾel|Yisřāʾél]] avait juré (*2 Samuel* 21:1-2). Les Givʿonīm demandent sept descendants de [[Shaʾul-fils-de-Qish|Shāʾūl]]. [[Dawid|Dāwid]] épargne [[Mefivoshet|Məfīvoshèth]], ==à cause du serment de **YHWH** entre lui et [[Yehonatan|Yəhōnāthān]]==. Il livre les autres.
+Puis le serment rompu. Sous [[Dawid|Dāwid]], trois ans de famine. **YHWH** dit pourquoi : [[Shaʾul-fils-de-Qish|Shāʾūl]], dans son zèle, a fait mourir des Givʿonīm — ceux à qui [[Yisraʾel|YisřāʾÉl]] avait juré (*2 Samuel* 21:1-2). Les Givʿonīm demandent sept descendants de [[Shaʾul-fils-de-Qish|Shāʾūl]]. [[Dawid|Dāwid]] épargne [[Mefivoshet|Məfīvoshèth]], ==à cause du serment de **YHWH** entre lui et [[Yehonatan|Yəhōnāthān]]==. Il livre les autres.
 
 [[Ritspah|Řitspāh]], la mère de deux d'entre eux, étend un sac sur le rocher. Du début de la moisson jusqu'à la pluie, elle empêche les oiseaux du ciel de se poser sur les corps le jour, et les bêtes des champs la nuit (*2 Samuel* 21:10). Alors seulement on ensevelit [[Shaʾul-fils-de-Qish|Shāʾūl]] et [[Yehonatan|Yəhōnāthān]] dans le tombeau de [[Qīsh]], « *et **ʾĔlohīm** se laissa fléchir envers le pays* » (*2 Samuel* 21:14).
 
 Enfin, le haut lieu. Le *mishkān* de **YHWH**, sa demeure, se trouve ==sur la hauteur de Givʿōn== (*1 Chroniques* 16:39). [[Shelomoh|Shəlomoh]] y monte offrir mille **ʿoloth**, et la nuit, **YHWH** lui apparaît en songe : « *Demande ce que je dois te donner* », dit **ʾĔlohīm** (*1 Rois* 3:4-5).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] se souviendra de ce lieu pour dire que **YHWH** se lèvera encore, « *comme dans la vallée de Givʿōn* », pour faire son œuvre — et il ajoute que cette fois ==l'œuvre est étrange== (*Ésaïe* 28:21). Dans le contexte, elle se tournera contre ceux de [[Yerushalayim|Yəřūshālayim]].
+[[Yeshaʿyahu|YəshaʿYāhū]] se souviendra de ce lieu pour dire que **YHWH** se lèvera encore, « *comme dans la vallée de Givʿōn* », pour faire son œuvre — et il ajoute que cette fois ==l'œuvre est étrange== (*Ésaïe* 28:21). Dans le contexte, elle se tournera contre ceux de [[Yerushalayim|Yəřūshālayim]].
 
 Un détail reste ouvert : *Josué* 9:7 fait des Givʿonīm des [[Ḥiwwī]], *2 Samuel* 21:2 un reste des [[ʾĔmořī]]. Le texte garde les deux noms.
 
 ## Voir aussi
 
-Ses habitants : [[Ḥiwwī]]. La vallée au-dessous : [[ʾAyyālōn]]. Celui qui leur jure, puis les défend : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Ceux qui y meurent : [[ʿĂsāhʾél]], [[ʿĂmāsāʾ]]. Celui que le serment épargne : [[Mefivoshet|Məfīvoshèth]].
+Ses habitants : [[Ḥiwwī]]. La vallée au-dessous : [[ʾAyyālōn]]. Celui qui leur jure, puis les défend : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Ceux qui y meurent : [[ʿĂsāhʾÉl]], [[ʿĂmāsāʾ]]. Celui que le serment épargne : [[Mefivoshet|Məfīvoshèth]].
 
 ## D'où nous le savons
 

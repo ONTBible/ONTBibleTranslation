@@ -19,11 +19,11 @@
 
 Ḥăvatstsinyāh appartient au clan des [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]. Ils descendent de [[Rekhav-pere-de-Yehonadav|Řékhāv]], et leur ancêtre [[Yehonadav|Yōnādāv]] leur a laissé une règle : pas de vin, pas de maisons, pas de champs ni de vignes. Ils habitent des tentes.
 
-L'armée de [[Bavel|Bāvèl]] les a poussés à se réfugier à [[Yerushalayim|Yəřūshālayim]]. Son petit-fils [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]] est alors l'homme que [[Yirmeyahu|Yiřməyāhū]] va chercher, avec toute la famille (*Jérémie* 35:3).
+L'armée de [[Bavel|Bāvèl]] les a poussés à se réfugier à [[Yerushalayim|Yəřūshālayim]]. Son petit-fils [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]] est alors l'homme que [[Yirmeyahu|YiřməYāhū]] va chercher, avec toute la famille (*Jérémie* 35:3).
 
 ## Voir aussi
 
-Son fils : [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]].
+Son fils : [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū]].
 
 ## D'où nous le savons
 

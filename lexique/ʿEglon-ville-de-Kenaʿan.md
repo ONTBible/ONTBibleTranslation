@@ -13,7 +13,7 @@
 
 ## Prise en un jour
 
-ʿÈglōn est une ville des collines, entre la montagne de [[Yehudah|Yəhūdāh]] et la mer. Son roi s'appelle [[Devir-melekh-de-ʿEglon|Dəvīř]]. Il se joint à quatre autres rois pour punir [[Givʿon|Givʿōn]], qui a fait la paix avec [[Yisraʾel|Yisřāʾél]] (*Josué* 10:3-5).
+ʿÈglōn est une ville des collines, entre la montagne de [[Yehudah|Yəhūdāh]] et la mer. Son roi s'appelle [[Devir-melekh-de-ʿEglon|Dəvīř]]. Il se joint à quatre autres rois pour punir [[Givʿon|Givʿōn]], qui a fait la paix avec [[Yisraʾel|YisřāʾÉl]] (*Josué* 10:3-5).
 
 Les cinq rois sont battus. Ils se cachent dans une grotte, à [[Maqqedah|Maqqédāh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] les en fait sortir et les met à mort (*Josué* 10:16-26).
 

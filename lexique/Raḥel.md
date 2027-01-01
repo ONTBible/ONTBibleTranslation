@@ -25,13 +25,13 @@
 
 ### Le tombeau, situé deux fois
 
-Le texte le place sur la route d'[[ʾEfratah|ʾÈfřāth]], « *qui est [[Beit-Leḥem|Béth Lèḥèm]]* » (*Genèse* 35:19 ; 48:7). *1 Samuel* 10:2 le place « *dans le territoire de [[Binyāmin]]* », à [[Tseltsaḥ|Tsèltsaḥ]]. ==Le texte donne les deux==, et chacun a son appui. Pour le midi, il y a ces deux versets de la *Genèse*, qui nomment la ville. Pour le septentrion, il y a [[Yirmeyahu|Yiřməyāhū]], qui entend Řāḥél pleurer à [[Ramah|Řāmāh]] (*Jérémie* 31:15) ; or [[Ramah|Řāmāh]] est une ville de [[Binyamin|Binyāmin]] (*Josué* 18:25).
+Le texte le place sur la route d'[[ʾEfratah|ʾÈfřāth]], « *qui est [[Beit-Leḥem|Béth Lèḥèm]]* » (*Genèse* 35:19 ; 48:7). *1 Samuel* 10:2 le place « *dans le territoire de [[Binyāmin]]* », à [[Tseltsaḥ|Tsèltsaḥ]]. ==Le texte donne les deux==, et chacun a son appui. Pour le midi, il y a ces deux versets de la *Genèse*, qui nomment la ville. Pour le septentrion, il y a [[Yirmeyahu|YiřməYāhū]], qui entend Řāḥél pleurer à [[Ramah|Řāmāh]] (*Jérémie* 31:15) ; or [[Ramah|Řāmāh]] est une ville de [[Binyamin|Binyāmin]] (*Josué* 18:25).
 
 ## Celle qui pleure ses fils
 
-Des siècles plus tard, quand les fils sont emmenés en exil, [[Yirmeyahu|Yiřməyāhū]] l'entend encore : « *une voix s'entend à [[Ramah|Řāmāh]] ... Řāḥél pleure sur ses fils, elle refuse d'être consolée, car ils ne sont plus* » (*Jérémie* 31:15). *Matthieu* 2:18 reprend le verset à [[Beit-Leḥem|Béth Lèḥèm]].
+Des siècles plus tard, quand les fils sont emmenés en exil, [[Yirmeyahu|YiřməYāhū]] l'entend encore : « *une voix s'entend à [[Ramah|Řāmāh]] ... Řāḥél pleure sur ses fils, elle refuse d'être consolée, car ils ne sont plus* » (*Jérémie* 31:15). *Matthieu* 2:18 reprend le verset à [[Beit-Leḥem|Béth Lèḥèm]].
 
-Et quand, à la porte de [[Beit-Leḥem|Béth Lèḥèm]], les anciens forment leur vœu pour la maison de [[Boʿaz]] et de [[Rut|Řūth]], ils nomment les deux sœurs ensemble : « *comme Řāḥél et comme [[Leʾah|Léʾāh]], qui toutes deux ont bâti la maison de [[Yisřāʾél]]* » (*Ruth* 4:11).
+Et quand, à la porte de [[Beit-Leḥem|Béth Lèḥèm]], les anciens forment leur vœu pour la maison de [[Boʿaz]] et de [[Rut|Řūth]], ils nomment les deux sœurs ensemble : « *comme Řāḥél et comme [[Leʾah|Léʾāh]], qui toutes deux ont bâti la maison de [[YisřāʾÉl]]* » (*Ruth* 4:11).
 
 ## En grec
 

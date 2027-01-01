@@ -13,9 +13,9 @@
 
 (*Yəřoḥām* / יְרֹחָם). Le nom est un souhait : « qu'on ait pitié de lui », qu'il trouve de la tendresse.
 
-## Le grand-père de Shəmūʾél
+## Le grand-père de ShəmūʾÉl
 
-Yəřoḥām est le père d'[[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]]. Le premier verset du livre le nomme pour situer cette famille de la montagne d'[[ʾEfrayim|ʾÈfřayim]] (*1 Samuel* 1:1). Il a donc pour petit-fils [[Shemuʾel|Shəmūʾél]], l'homme qui versera l'huile sur la tête des deux premiers rois de [[Yisraʾel|Yisřāʾél]]. Le récit ne dit pas s'il a vécu assez longtemps pour le connaître.
+Yəřoḥām est le père d'[[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]]. Le premier verset du livre le nomme pour situer cette famille de la montagne d'[[ʾEfrayim|ʾÈfřayim]] (*1 Samuel* 1:1). Il a donc pour petit-fils [[Shemuʾel|ShəmūʾÉl]], l'homme qui versera l'huile sur la tête des deux premiers rois de [[Yisraʾel|YisřāʾÉl]]. Le récit ne dit pas s'il a vécu assez longtemps pour le connaître.
 
 ## Le seul nom qui ne bouge pas
 
@@ -35,10 +35,10 @@ Six autres personnes le portent.
 
 - [[Yeroḥam-de-Gedor|Yəřoḥām de Gədōř]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām de la tribu de Dān]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, fils de Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, fils de PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, père de Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, père de Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, père de ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, père de YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 

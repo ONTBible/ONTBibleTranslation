@@ -22,7 +22,7 @@ On l'entend dans une manière de raconter. L'hébreu aime dire « va et fais �
 
 ### Marcher, c'est vivre
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] et [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] sont **tsaddīqīm**, « poreuomenoi *dans tous les commandements et les règles du Seigneur* » (*Luc* 1:6). Ils ne voyagent pas. La conduite d'une vie se dit ici comme une marche. La *Tōřāh* parle déjà ainsi : garder les commandements, c'est « *marcher dans ses chemins* » (*Deutéronome* 8:6).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] et [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] sont **tsaddīqīm**, « poreuomenoi *dans tous les commandements et les règles du Seigneur* » (*Luc* 1:6). Ils ne voyagent pas. La conduite d'une vie se dit ici comme une marche. La *Tōřāh* parle déjà ainsi : garder les commandements, c'est « *marcher dans ses chemins* » (*Deutéronome* 8:6).
 
 La marche peut prendre un autre chemin. Autrefois **ʾĔlohīm** a laissé tous les **gōyim** « poreuesthai *dans leurs voies* » (*Actes* 14:16).
 

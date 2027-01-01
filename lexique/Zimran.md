@@ -16,13 +16,13 @@
 
 [[ʾAvraham|ʾAvřāhām]] est déjà très vieux quand il prend [[Qeturah|Qətūřāh]] pour **ʾishshāh**. Zimřān est le premier enfant qu'elle lui donne (*Genèse* 25:2).
 
-Il n'est pas pour autant l'aîné de son père : [[Yishmaʿeʾl|Yishmāʿéʾl]] et [[Yitsḥaq|Yitsḥāq]] sont nés bien avant lui. *1 Chroniques* 1:32 recopie son nom, toujours en tête des six. La Bible n'ajoute rien, pas même le nom d'un enfant.
+Il n'est pas pour autant l'aîné de son père : [[Yishmaʿeʾl|YishmāʿÉʾl]] et [[Yitsḥaq|Yitsḥāq]] sont nés bien avant lui. *1 Chroniques* 1:32 recopie son nom, toujours en tête des six. La Bible n'ajoute rien, pas même le nom d'un enfant.
 
 ## Voir aussi
 
 Ses parents : [[ʾAvraham|ʾAvřāhām]] son père et [[Qeturah|Qətūřāh]] sa mère.
 
-Ses frères : [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] et [[Shuaḥ|Shūaḥ]].
+Ses frères : [[Yishmaʿeʾl|YishmāʿÉʾl]], [[Yitsḥaq|Yitsḥāq]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] et [[Shuaḥ|Shūaḥ]].
 
 ## D'où nous le savons
 

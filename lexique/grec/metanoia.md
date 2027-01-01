@@ -20,7 +20,7 @@ On pense alors à la **təshūvāh**, le retour vers **ʾĔlohīm**, qui est un 
 
 ### Conduit, et reçu
 
-On n'y vient pas toujours seul. « *La bonté* d'**ʾĔlohīm** *te conduit à la* metanoia » (*Romains* 2:4). Ailleurs, elle est donnée à [[Yisraʾel|Yisřāʾél]] (*Actes* 5:31).
+On n'y vient pas toujours seul. « *La bonté* d'**ʾĔlohīm** *te conduit à la* metanoia » (*Romains* 2:4). Ailleurs, elle est donnée à [[Yisraʾel|YisřāʾÉl]] (*Actes* 5:31).
 
 ## D'où nous le savons
 

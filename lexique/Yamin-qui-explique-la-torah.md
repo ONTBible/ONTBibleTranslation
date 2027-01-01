@@ -12,7 +12,7 @@
 
 ## Le premier après les trois connus
 
-La liste de ceux qui expliquent la *tōřāh* s'ouvre par trois [[Lewi|Ləwiyyim]] qu'on retrouve souvent dans le livre : [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]], [[Bani-qui-explique-la-torah|Bānī]] et [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]. Yāmīn vient quatrième (*Néhémie* 8:7). Lui ne reparaît plus.
+La liste de ceux qui expliquent la *tōřāh* s'ouvre par trois [[Lewi|Ləwiyyim]] qu'on retrouve souvent dans le livre : [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]], [[Bani-qui-explique-la-torah|Bānī]] et [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]]. Yāmīn vient quatrième (*Néhémie* 8:7). Lui ne reparaît plus.
 
 Trois versets plus haut, le même mot, *yāmīn*, disait de quel côté d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se tenaient six hommes : à sa droite (*Néhémie* 8:4). Yāmīn, lui, est dans l'autre groupe, celui qui explique.
 

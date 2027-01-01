@@ -11,7 +11,7 @@
 
 ## Ceux qui reviennent
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] parle de ceux qui auront survécu. Ils ne s'appuieront plus sur celui qui les frappe, mais sur **YHWH** (*Ésaïe* 10:20). Et il dit : « *Un reste reviendra, le reste de* [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], *vers* ʾÉl Gibbōř » (*ʾÉl Gibbōř* / אֵל גִּבּוֹר), 10:21.
+[[Yeshaʿyahu|YəshaʿYāhū]] parle de ceux qui auront survécu. Ils ne s'appuieront plus sur celui qui les frappe, mais sur **YHWH** (*Ésaïe* 10:20). Et il dit : « *Un reste reviendra, le reste de* [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], *vers* ʾÉl Gibbōř » (*ʾÉl Gibbōř* / אֵל גִּבּוֹר), 10:21.
 
 **ʾEl|ʾÉl**, puis **gibbōř**, celui qui l'emporte. ==Ici, c'est **YHWH**==, que le verset d'avant vient de nommer.
 
@@ -21,7 +21,7 @@ Un chapitre plus tôt, les mêmes mots sont dans un **shém** : « *Car un* **y
 
 « *Il a appelé* » : le verset ne dit pas qui. On le lit donc de deux façons.
 
-- ==Tous ces noms sont ceux de l'enfant.== Ibn Ezra le comprend ainsi : l'enfant est [[Ḥizqiyyahu|Ḥizqiyyāhū]], nommé *ʾÉl Gibbōř* parce qu'il fut puissant. D'autres lisent **ʾEl|ʾÉl** au sens fort : la Vulgate traduit *Deus, Fortis*, « Dieu, Fort ».
+- ==Tous ces noms sont ceux de l'enfant.== Ibn Ezra le comprend ainsi : l'enfant est [[Ḥizqiyyahu|ḤizqiYYāhū]], nommé *ʾÉl Gibbōř* parce qu'il fut puissant. D'autres lisent **ʾEl|ʾÉl** au sens fort : la Vulgate traduit *Deus, Fortis*, « Dieu, Fort ».
 - ==*ʾÉl Gibbōř* est celui qui donne le nom.== Pour Rashi et Radaq, celui qui est *ʾÉl Gibbōř* appelle l'enfant **sař** **shālōm**.
 
 La Septante remplace toute la liste par un seul titre : « *messager du grand conseil* ». ==L'hébreu laisse la question ouverte.==

@@ -13,7 +13,7 @@ Le feu baisse, puis il n'y en a plus. Le verbe (*sbennumi* / σβέννυμι) d
 
 ### La mèche qui fume
 
-*Matthieu* 12:20 reprend une parole de [[Yeshaʿyahu|Yəshaʿyāhū]] : « *il ne brisera pas un roseau froissé, et il ne* sbesei *pas une mèche qui fume* ». L'hébreu a ici le verbe *kāvāh* (*Ésaïe* 42:3). C'est encore *kāvāh* qui est derrière « *le feu ne* sbennutai *pas* » (*Marc* 9:48), pris à la dernière phrase du même livre (*Ésaïe* 66:24).
+*Matthieu* 12:20 reprend une parole de [[Yeshaʿyahu|YəshaʿYāhū]] : « *il ne brisera pas un roseau froissé, et il ne* sbesei *pas une mèche qui fume* ». L'hébreu a ici le verbe *kāvāh* (*Ésaïe* 42:3). C'est encore *kāvāh* qui est derrière « *le feu ne* sbennutai *pas* » (*Marc* 9:48), pris à la dernière phrase du même livre (*Ésaïe* 66:24).
 
 Des jeunes femmes qui manquent d'huile le disent de leurs lampes : « *nos lampes* sbennuntai » (*Matthieu* 25:8). Le bouclier de la confiance permet de *sbesai* toutes les flèches enflammées du mauvais (*Éphésiens* 6:16).
 

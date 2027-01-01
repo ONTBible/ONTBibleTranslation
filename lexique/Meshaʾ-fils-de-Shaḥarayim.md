@@ -15,7 +15,7 @@
 
 Méshāʾ est le troisième des sept fils que [[Shaḥarayim|Shaḥăřayim]] a de [[Ḥodesh|Ḥodèsh]], dans la campagne de [[Moʾav|Mōʾāv]] (*1 Chroniques* 8:9).
 
-Ce pays a eu un **mèlèkh**, un roi, appelé [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]. Il élevait des moutons et devait en livrer cent mille au roi de [[Yisraʾel|Yisřāʾél]] (*2 Rois* 3:4). Les deux noms se ressemblent à l'oreille, mais ils ne finissent pas par la même lettre. La Bible ne fait aucun lien entre les deux hommes.
+Ce pays a eu un **mèlèkh**, un roi, appelé [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]. Il élevait des moutons et devait en livrer cent mille au roi de [[Yisraʾel|YisřāʾÉl]] (*2 Rois* 3:4). Les deux noms se ressemblent à l'oreille, mais ils ne finissent pas par la même lettre. La Bible ne fait aucun lien entre les deux hommes.
 
 ## Voir aussi
 

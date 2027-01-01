@@ -24,7 +24,7 @@ Un certain [[Shamhut|Shamhūth]] commande la troupe du cinquième mois (*1 Chron
 
 Deux autres personnes le portent.
 
-- [[Shammah-fils-de-Reʿuʾel|Shammāh, fils de Řəʿūʾél]]
+- [[Shammah-fils-de-Reʿuʾel|Shammāh, fils de ŘəʿūʾÉl]]
 - [[Shammah-le-Harari|Shammāh, le Hăřāřī]]
 
 ## D'où nous le savons

@@ -18,7 +18,7 @@ Son contraire est bâtir. [[Shaʾul-de-Tarsos|Shāʾūl]] les oppose : « *si j
 
 Le verbe se dit aussi d'une loi à laquelle on ôte sa force. « *Ne pensez pas que je sois venu* katalusai *la* Tōřāh *ou les* **nəvīʾīm** » (*Matthieu* 5:17). La même phrase dit en face : remplir.
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] applique le verbe à l'œuvre des disciples. Si elle vient des hommes, dit-il, elle sera défaite. Si elle vient d'**ʾĔlohīm**, « *vous ne pourrez pas les* katalusai » (*Actes* 5:38-39).
+[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] applique le verbe à l'œuvre des disciples. Si elle vient des hommes, dit-il, elle sera défaite. Si elle vient d'**ʾĔlohīm**, « *vous ne pourrez pas les* katalusai » (*Actes* 5:38-39).
 
 ### Défaire l'attelage
 

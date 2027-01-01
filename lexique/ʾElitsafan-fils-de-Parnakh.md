@@ -28,7 +28,7 @@ Sa maison : [[Parnakh|Pařnākh]] son père.
 
 Une autre personne le porte.
 
-- [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān, fils de ʿUzzīʾél]]
+- [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān, fils de ʿUzzīʾÉl]]
 
 ## D'où nous le savons
 

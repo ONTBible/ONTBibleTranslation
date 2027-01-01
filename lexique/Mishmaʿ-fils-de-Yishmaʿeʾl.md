@@ -1,4 +1,4 @@
-# Mishmāʿ, fils de Yishmāʿéʾl
+# Mishmāʿ, fils de YishmāʿÉʾl
 
 ## Prononciation
 
@@ -13,15 +13,15 @@
 
 ## Le même verbe que son père
 
-On entend *shāmaʿ* dans le nom du fils, et aussi dans celui du père : [[Yishmaʿeʾl|Yishmāʿéʾl]] veut dire « **ʾÉl** entend » (*Genèse* 16:11).
+On entend *shāmaʿ* dans le nom du fils, et aussi dans celui du père : [[Yishmaʿeʾl|YishmāʿÉʾl]] veut dire « **ʾÉl** entend » (*Genèse* 16:11).
 
 Mishmāʿ est le cinquième des douze frères. Il ouvre un verset fait de trois noms seulement : « *Mishmāʿ, [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]* » (*Genèse* 25:14). Un autre [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] vit plus tard dans la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:25).
 
 ## Voir aussi
 
-Sa maison : [[Yishmaʿeʾl|Yishmāʿéʾl]] son père.
+Sa maison : [[Yishmaʿeʾl|YishmāʿÉʾl]] son père.
 
-Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## Le même nom
 

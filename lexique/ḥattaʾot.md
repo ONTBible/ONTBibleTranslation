@@ -11,7 +11,7 @@
 
 ## Ce que le pluriel dit
 
-Dans les livres des *Rois*, une phrase suit Yisřāʾél d'un **mèlèkh** à l'autre : « *il ne s'écarta pas des* ḥattoʾth *de* Yāřovʿām, *fils de* Nəvāt, *qui avait fait manquer* Yisřāʾél » (*2 Rois* 15:9). Ce sont les siennes, et les autres y restent.
+Dans les livres des *Rois*, une phrase suit YisřāʾÉl d'un **mèlèkh** à l'autre : « *il ne s'écarta pas des* ḥattoʾth *de* Yāřovʿām, *fils de* Nəvāt, *qui avait fait manquer* YisřāʾÉl » (*2 Rois* 15:9). Ce sont les siennes, et les autres y restent.
 
 Seul, le mot se dit *ḥattāʾōth* (*ḥattāʾōth* / חַטָּאוֹת). Attaché à quelqu'un, il devient *ḥattoʾth*.
 

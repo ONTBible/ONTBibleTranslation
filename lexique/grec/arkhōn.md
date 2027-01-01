@@ -22,13 +22,13 @@ Le verbe *arkhō* veut dire à la fois ==commencer== et ==commander==. Le grec n
 
 Dans la Septante, ce mot répond 514 fois à un mot hébreu, et il en recouvre surtout trois : **sař** 231 fois, *řoʾsh* 93 fois, *nāsīʾ* 90 fois. Le **sař** est ==celui qu'on a posé== sur d'autres, une charge. Le *řoʾsh* est ==la tête==, la place en haut d'une maison ou d'un clan. Le *nāsīʾ* (נָשִׂיא) vient de *nāsāʾ*, porter, lever : ==celui qu'on a élevé==.
 
-Le recensement du désert met les trois façons côte à côte. « *Les* nəsiʾīm *de* [[Yisraʾel|Yisřāʾél]] *s'approchèrent, les têtes de leurs maisons de pères — ce sont eux les* nəsiʾīm *des tribus* » (*nəsīʾé Yisřāʾél řāʾshé béth ʾăvothām hém nəsīʾé ha-mattoth* / נְשִׂיאֵי יִשְׂרָאֵל רָאשֵׁי בֵּית אֲבֹתָם הֵם נְשִׂיאֵי הַמַּטֹּת), *Nombres* 7:2. L'hébreu dit comment chacun est en haut. Le grec écrit *arkhontes* pour les trois, et la différence s'efface.
+Le recensement du désert met les trois façons côte à côte. « *Les* nəsiʾīm *de* [[Yisraʾel|YisřāʾÉl]] *s'approchèrent, les têtes de leurs maisons de pères — ce sont eux les* nəsiʾīm *des tribus* » (*nəsīʾé YisřāʾÉl řāʾshé béth ʾăvothām hém nəsīʾé ha-mattoth* / נְשִׂיאֵי יִשְׂרָאֵל רָאשֵׁי בֵּית אֲבֹתָם הֵם נְשִׂיאֵי הַמַּטֹּת), *Nombres* 7:2. L'hébreu dit comment chacun est en haut. Le grec écrit *arkhontes* pour les trois, et la différence s'efface.
 
-### Les sāřīm de Dāniyyéʾl
+### Les sāřīm de DāniyyÉʾl
 
-Au chapitre 10 de [[Daniyyeʾl|Dāniyyéʾl]], le mot **sař** désigne des puissances. « *Le* **sař** *de la* **malkhūth** *de* [[Paras|Pāřas]] *s'est tenu devant moi vingt et un jours, et voici* [[Mikhaʾel|Mīkhāʾél]], *l'un des premiers* **sāřīm**, *est venu m'aider* » (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13. Et au verset 21 : *Mīkhāʾél sařkhèm*, « [[Mikhaʾel|Mīkhāʾél]], votre **sař** ».
+Au chapitre 10 de [[Daniyyeʾl|DāniyyÉʾl]], le mot **sař** désigne des puissances. « *Le* **sař** *de la* **malkhūth** *de* [[Paras|Pāřas]] *s'est tenu devant moi vingt et un jours, et voici* [[Mikhaʾel|MīkhāʾÉl]], *l'un des premiers* **sāřīm**, *est venu m'aider* » (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13. Et au verset 21 : *MīkhāʾÉl sařkhèm*, « [[Mikhaʾel|MīkhāʾÉl]], votre **sař** ».
 
-L'hébreu emploie un seul mot pour l'adversaire et pour [[Mikhaʾel|Mīkhāʾél]]. La plus ancienne version grecque du livre le coupe : *stratēgos*, le général, pour le **sař** de [[Paras|Pāřas]], *arkhontes* pour les premiers **sāřīm**, et *angelos*, l'envoyé, au verset 21. L'autre version grecque, attribuée à Théodotion, écrit *arkhōn* d'un bout à l'autre.
+L'hébreu emploie un seul mot pour l'adversaire et pour [[Mikhaʾel|MīkhāʾÉl]]. La plus ancienne version grecque du livre le coupe : *stratēgos*, le général, pour le **sař** de [[Paras|Pāřas]], *arkhontes* pour les premiers **sāřīm**, et *angelos*, l'envoyé, au verset 21. L'autre version grecque, attribuée à Théodotion, écrit *arkhōn* d'un bout à l'autre.
 
 ### Du village au kosmos
 

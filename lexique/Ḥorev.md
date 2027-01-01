@@ -26,23 +26,23 @@ Ce qui est sûr, c'est que le texte l'appelle déjà ==la montagne de l'**ʾĔlo
 
 Plus tard, le peuple a soif. **YHWH** dit à [[Mosheh|Moshèh]] : « *je me tiendrai devant toi, là, sur le rocher, à Ḥořév* » ; frappe le rocher, et l'eau sortira (*Exode* 17:6). ==La sèche donne à boire.==
 
-Puis vient le jour que le *Deutéronome* appelle ==le jour du **qāhāl**== : le peuple se tient au pied de la montagne, et **YHWH** parle du milieu du feu. « *Vous entendiez une voix de paroles, et de forme, vous n'en voyiez aucune : seulement une voix* » (*Deutéronome* 4:12). La **bəřīth** y est conclue (5:2). C'est là aussi qu'on fait le veau, et qu'au retour de la faute les fils de [[Yisraʾel|Yisřāʾél]] se dépouillent de leurs parures, « *depuis la montagne de Ḥořév* » (*Exode* 33:6). Les tables de pierre qu'on y reçoit sont, des siècles plus tard, ==la seule chose== que contient le coffre de la **bəřīth** (*1 Rois* 8:9).
+Puis vient le jour que le *Deutéronome* appelle ==le jour du **qāhāl**== : le peuple se tient au pied de la montagne, et **YHWH** parle du milieu du feu. « *Vous entendiez une voix de paroles, et de forme, vous n'en voyiez aucune : seulement une voix* » (*Deutéronome* 4:12). La **bəřīth** y est conclue (5:2). C'est là aussi qu'on fait le veau, et qu'au retour de la faute les fils de [[Yisraʾel|YisřāʾÉl]] se dépouillent de leurs parures, « *depuis la montagne de Ḥořév* » (*Exode* 33:6). Les tables de pierre qu'on y reçoit sont, des siècles plus tard, ==la seule chose== que contient le coffre de la **bəřīth** (*1 Rois* 8:9).
 
 ### L'homme qui y revient
 
-Des siècles après [[Mosheh|Moshèh]], [[ʾÉliyyāhū]] fuit [[ʾĪzèvèl]]. Il marche ==quarante jours et quarante nuits== jusqu'à Ḥořév, la montagne de l'**ʾĔlohīm** — le compte des jours de [[Mosheh|Moshèh]] sur la montagne. Il entre dans ==la== grotte : le texte met l'article, comme si on la connaissait, et ne dit pas laquelle.
+Des siècles après [[Mosheh|Moshèh]], [[ʾÉliYYāhū]] fuit [[ʾĪzèvèl]]. Il marche ==quarante jours et quarante nuits== jusqu'à Ḥořév, la montagne de l'**ʾĔlohīm** — le compte des jours de [[Mosheh|Moshèh]] sur la montagne. Il entre dans ==la== grotte : le texte met l'article, comme si on la connaissait, et ne dit pas laquelle.
 
-« *Que fais-tu ici, [[ʾEliyyahu|ʾÉliyyāhū]] ?* » Il répond. **YHWH** passe — le verbe même de *Exode* 33:22, où sa **kāvōd** passe devant le creux du rocher qui abrite [[Mosheh|Moshèh]]. Un grand vent fend les montagnes : l'hébreu dit **řūaḥ**, ==et **YHWH** n'est pas dans la **řūaḥ**==. Un tremblement de terre : **YHWH** n'y est pas. Un feu : ==**YHWH** n'est pas dans le feu==.
+« *Que fais-tu ici, [[ʾEliyyahu|ʾÉliYYāhū]] ?* » Il répond. **YHWH** passe — le verbe même de *Exode* 33:22, où sa **kāvōd** passe devant le creux du rocher qui abrite [[Mosheh|Moshèh]]. Un grand vent fend les montagnes : l'hébreu dit **řūaḥ**, ==et **YHWH** n'est pas dans la **řūaḥ**==. Un tremblement de terre : **YHWH** n'y est pas. Un feu : ==**YHWH** n'est pas dans le feu==.
 
 Au même lieu, le peuple avait entendu **YHWH** parler du milieu du feu. ==Ici, le feu passe, et il est vide.==
 
-Puis *qōl dəmāmāh daqqāh* — mot à mot, ==une voix de silence fin==. Les trois mots s'assemblent mal, et les traductions choisissent : un murmure, un silence, ou, dans la Septante, « *la voix d'une brise légère* ». L'ONT laisse les trois ensemble. [[ʾEliyyahu|ʾÉliyyāhū]] se couvre le visage de son manteau, sort se tenir à l'entrée de la grotte, et la même question revient, mot pour mot.
+Puis *qōl dəmāmāh daqqāh* — mot à mot, ==une voix de silence fin==. Les trois mots s'assemblent mal, et les traductions choisissent : un murmure, un silence, ou, dans la Septante, « *la voix d'une brise légère* ». L'ONT laisse les trois ensemble. [[ʾEliyyahu|ʾÉliYYāhū]] se couvre le visage de son manteau, sort se tenir à l'entrée de la grotte, et la même question revient, mot pour mot.
 
-Le livre de [[Malʾākhī]] se referme sur ce lieu : « *souvenez-vous de la tōřāh de [[Mosheh|Moshèh]], mon serviteur, que je lui ai prescrite à Ḥořév* », et voici que je vous envoie ʾÉliyyāh, le **nāvīʾ** (*Malachie* 3:22-23 (4:4-5)). Les deux hommes de la montagne, côte à côte, ==dans ses derniers versets==.
+Le livre de [[Malʾākhī]] se referme sur ce lieu : « *souvenez-vous de la tōřāh de [[Mosheh|Moshèh]], mon serviteur, que je lui ai prescrite à Ḥořév* », et voici que je vous envoie ʾÉliYYāh, le **nāvīʾ** (*Malachie* 3:22-23 (4:4-5)). Les deux hommes de la montagne, côte à côte, ==dans ses derniers versets==.
 
 ## Voir aussi
 
-L'autre nom de la montagne : [[Sinai|Sīnay]]. Ceux qui y montent : [[Moshèh]], [[ʾÉliyyāhū]]. La route qui en part : onze jours jusqu'à [[Qadesh|Qādésh-Bařnéaʿ]], par la montagne de [[Séʿīř]] (*Deutéronome* 1:2).
+L'autre nom de la montagne : [[Sinai|Sīnay]]. Ceux qui y montent : [[Moshèh]], [[ʾÉliYYāhū]]. La route qui en part : onze jours jusqu'à [[Qadesh|Qādésh-Bařnéaʿ]], par la montagne de [[Séʿīř]] (*Deutéronome* 1:2).
 
 Le mot du jour qui s'y tient : **qāhāl**. Ce qu'on y conclut : **bəřīth**.
 

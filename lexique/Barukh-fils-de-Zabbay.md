@@ -27,7 +27,7 @@ Sa maison : [[Zabbay-pere-de-Barukh|Zabbay]] son père.
 Trois autres personnes le portent.
 
 - [[Barukh-fils-de-Kol-Ḥozeh|Bāřūkh, fils de Kol-Ḥozèh]]
-- [[Barukh|Bāřūkh, fils de Néřiyyāhū]]
+- [[Barukh|Bāřūkh, fils de NéřiYYāhū]]
 - [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh, kohén qui scelle l'engagement]]
 
 ## D'où nous le savons

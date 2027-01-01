@@ -16,11 +16,11 @@
 
 Ḥōthām est l'homme de [[ʿAroʿer|ʿĂřoʿéř]]. Une ville de ce nom se tient tout au bord du ravin de l'[[ʾArnon|ʾAřnōn]], à l'orient de la mer Morte (*Deutéronome* 2:36). Il y en a d'autres du même nom, et le verset ne précise pas.
 
-Deux de ses fils, [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] et [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]], se battent aux côtés de [[Dawid|Dāwid]] (*1 Chroniques* 11:44). Le père n'est nommé que pour eux, comme un sceau au bas de leur nom.
+Deux de ses fils, [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] et [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl]], se battent aux côtés de [[Dawid|Dāwid]] (*1 Chroniques* 11:44). Le père n'est nommé que pour eux, comme un sceau au bas de leur nom.
 
 ## Voir aussi
 
-Ses enfants : [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] et [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]].
+Ses enfants : [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] et [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl]].
 
 ## Le même nom
 

@@ -21,7 +21,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, il rend huit fo
 
 ### Nommé quatre fois
 
-Le mot paraît treize fois, toutes dans l'Apocalypse. Après le combat contre [[Mikhaʾel|Mīkhāʾél]] et ses **malʾākhīm**, le texte dit qui il est : « *Et il fut jeté, le grand* drakōn, *le serpent ancien, celui qu'on appelle* diabolos *et* **ha-sātān**, *celui qui égare la terre habitée tout entière* » (*Apocalypse* 12:9).
+Le mot paraît treize fois, toutes dans l'Apocalypse. Après le combat contre [[Mikhaʾel|MīkhāʾÉl]] et ses **malʾākhīm**, le texte dit qui il est : « *Et il fut jeté, le grand* drakōn, *le serpent ancien, celui qu'on appelle* diabolos *et* **ha-sātān**, *celui qui égare la terre habitée tout entière* » (*Apocalypse* 12:9).
 
 ## D'où nous le savons
 

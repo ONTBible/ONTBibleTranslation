@@ -1,4 +1,4 @@
-# Yahōʾél
+# YahōʾÉl
 
 ## Prononciation
 
@@ -11,7 +11,7 @@ Dans le chant, le plus ancien manuscrit écrit ==і҃аоилъ== (*iaoilŭ*).
 
 ## Le **Shém**
 
-(*Yahōʾél* / יַהוֹאֵל). Deux noms divins posés l'un contre l'autre : ==Yaho==, une forme courte de **YHWH**, et ==**ʾÉl**==.
+(*YahōʾÉl* / יַהוֹאֵל). Deux noms divins posés l'un contre l'autre : ==Yaho==, une forme courte de **YHWH**, et ==**ʾÉl**==.
 
 Le livre qui le raconte n'existe plus qu'en slavon, la vieille langue d'église des Slaves, et les copistes ne comprenaient plus ce nom. Le plus ancien manuscrit l'écrit de trois façons : наоилъ (*naoilŭ*), илоилъ (*iloilŭ*), et dans le chant і҃аоилъ (*iaoilŭ*). C'est d'après la troisième que les savants remettent le nom en hébreu.
 
@@ -19,7 +19,7 @@ Le livre qui le raconte n'existe plus qu'en slavon, la vieille langue d'église 
 
 [[ʾAvřāhām]] vient d'entendre une voix, et il n'y a personne. Ses forces le quittent. « *Je devins comme une pierre, et je tombai à terre.* »
 
-Alors la voix parle à quelqu'un d'autre : va, Yahōʾél, et fortifie cet homme. Celui qui vient ressemble à un homme. ==Il le prend par la main droite et le remet debout.==
+Alors la voix parle à quelqu'un d'autre : va, YahōʾÉl, et fortifie cet homme. Celui qui vient ressemble à un homme. ==Il le prend par la main droite et le remet debout.==
 
 Sa première parole est pour le rassurer : « *Lève-toi,* [[ʾAvřāhām]]*, ami de Dieu qui t'aime.* » Puis il marche avec lui quarante jours et quarante nuits. [[ʾAvřāhām]] ne mange pas et ne boit pas : le voir lui tient lieu de pain, et l'entendre lui tient lieu d'eau.
 
@@ -29,17 +29,17 @@ Il dit lui-même d'où il tient ce qu'il peut faire. Il est « *une puissance*�
 
 *Shəmōth* avait déjà dit quelque chose de proche. **YHWH** y annonce au peuple un **malʾākh** qui marchera devant lui, et il avertit : « *mon **shém** est en lui* » (*Exode* 23:21).
 
-Mais voici le plus étonnant. Un peu plus loin, [[ʾAvřāhām]] chante, et dans son chant il appelle ==Dieu lui-même== : **ʾÉl**, **ʾÉl**, **ʾÉl**, **ʾÉl**, Yahōʾél. ==Le même nom sert à l'envoyé et à celui qui l'envoie.== Le livre ne l'explique pas, et l'ONT ne tranche pas à sa place.
+Mais voici le plus étonnant. Un peu plus loin, [[ʾAvřāhām]] chante, et dans son chant il appelle ==Dieu lui-même== : **ʾÉl**, **ʾÉl**, **ʾÉl**, **ʾÉl**, YahōʾÉl. ==Le même nom sert à l'envoyé et à celui qui l'envoie.== Le livre ne l'explique pas, et l'ONT ne tranche pas à sa place.
 
 ## Son visage et sa charge
 
 Il a le corps couleur de saphir et le visage comme une pierre jaune qui brille. Ses cheveux sont blancs comme la neige. Il porte un turban aux couleurs de l'arc-en-ciel et tient un bâton d'or.
 
-Sa charge est de ==tenir en paix ce qui se heurterait==. Il apaise les vivants qui portent le trône, il leur apprend le chant de la nuit, il retient les grands monstres des eaux. Et il annonce que [[Mīkhāʾél]] est avec lui pour bénir [[ʾAvřāhām]].
+Sa charge est de ==tenir en paix ce qui se heurterait==. Il apaise les vivants qui portent le trône, il leur apprend le chant de la nuit, il retient les grands monstres des eaux. Et il annonce que [[MīkhāʾÉl]] est avec lui pour bénir [[ʾAvřāhām]].
 
 ## Voir aussi
 
-Les autres envoyés nommés : [[Mīkhāʾél]], [[Řāfāʾél]], [[Gavřīʾél]].
+Les autres envoyés nommés : [[MīkhāʾÉl]], [[ŘāfāʾÉl]], [[GavřīʾÉl]].
 
 Ce qu'il est : un **malʾākh**, un envoyé. Et le **shém**, pour ce que porter un nom veut dire.
 

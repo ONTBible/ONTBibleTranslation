@@ -32,7 +32,7 @@ Ces gestes-là se font souvent en secret, contre quelqu'un qui ne peut pas se d�
 
 ## Béni, maudit : qui décide ?
 
-Un roi paie un devin pour maudire [[Yisraʾel|Yisřāʾél]] : « *Celui que tu maudis est maudit* » (Nombres 22:6). Il compte sur la force du mot. **ʾĔlohīm** répond au devin : « *Tu ne maudiras pas ce peuple, car il est béni* » (22:12).
+Un roi paie un devin pour maudire [[Yisraʾel|YisřāʾÉl]] : « *Celui que tu maudis est maudit* » (Nombres 22:6). Il compte sur la force du mot. **ʾĔlohīm** répond au devin : « *Tu ne maudiras pas ce peuple, car il est béni* » (22:12).
 
 La promesse faite à [[ʾAvřām]] le disait déjà : « *Je bénirai ceux qui te bénissent ; celui qui te rabaisse, je le maudirai* » (Genèse 12:3). Dans ce verset, il y a deux verbes. *Qallél*, qu'on traduit aussi par « maudire », c'est traiter quelqu'un de léger, le rabaisser. *ʾĀřař*, c'est la réponse de **YHWH**.
 

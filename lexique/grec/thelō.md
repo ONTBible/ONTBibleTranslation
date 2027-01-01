@@ -28,7 +28,7 @@ Ailleurs, deux vouloirs se croisent. À [[Yerushalayim|Yəřūshālayim]], [[Yes
 
 ### Dans la parole de tous les jours
 
-Le verbe sert aussi à de petites choses. On demande par signes à [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] comment il voudrait, *theloi*, qu'on appelle l'enfant (*Luc* 1:62). Devant un fait étrange, on demande : « *Que* thelei *être ceci ?* » (*Actes* 2:12), autrement dit : qu'est-ce que cela veut dire ? Le français passe lui aussi par « vouloir ».
+Le verbe sert aussi à de petites choses. On demande par signes à [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] comment il voudrait, *theloi*, qu'on appelle l'enfant (*Luc* 1:62). Devant un fait étrange, on demande : « *Que* thelei *être ceci ?* » (*Actes* 2:12), autrement dit : qu'est-ce que cela veut dire ? Le français passe lui aussi par « vouloir ».
 
 ## D'où nous le savons
 

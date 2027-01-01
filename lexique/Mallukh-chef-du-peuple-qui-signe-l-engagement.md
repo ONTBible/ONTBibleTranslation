@@ -22,7 +22,7 @@ Quatre autres personnes le portent.
 
 - [[Mallukh-de-la-famille-de-Bani|Mallūkh de la famille de Bānī]]
 - [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh de la famille de Ḥāřim]]
-- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, fils de Ḥăshavyāh]]
+- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, fils de ḤăshavYāh]]
 - [[Mallukh-kohen-chef-de-famille|Mallūkh, kohén chef de famille]]
 
 ## D'où nous le savons

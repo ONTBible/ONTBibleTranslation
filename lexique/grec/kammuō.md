@@ -10,7 +10,7 @@
 
 Fermer les yeux se dit en un seul verbe, (*kammuō* / καμμύω). C'est la forme raccourcie de *katamuō*.
 
-Il paraît deux fois, dans la même parole de [[Yeshaʿyahu|Yəshaʿyāhū]] : « *leurs yeux, ils les ont* fermés, *de peur qu'ils ne voient de leurs yeux* » (*Matthieu* 13:15). [[Shaʾul-de-Tarsos|Shāʾūl]] la cite de nouveau à [[Rome|Rōmē]] (*Actes* 28:27).
+Il paraît deux fois, dans la même parole de [[Yeshaʿyahu|YəshaʿYāhū]] : « *leurs yeux, ils les ont* fermés, *de peur qu'ils ne voient de leurs yeux* » (*Matthieu* 13:15). [[Shaʾul-de-Tarsos|Shāʾūl]] la cite de nouveau à [[Rome|Rōmē]] (*Actes* 28:27).
 
 L'hébreu disait autre chose. **YHWH** y donne un ordre au **nāvīʾ** : « *ses yeux, englue-les* » (*Ésaïe* 6:10). Le verbe hébreu parle d'enduire, de coller les paupières. ==En grec, l'ordre a disparu : ce sont les gens eux-mêmes qui ferment les yeux.== La Septante, la traduction grecque de la Bible hébraïque, avait déjà choisi ce verbe, et les deux livres la suivent.
 

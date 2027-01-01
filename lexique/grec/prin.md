@@ -19,9 +19,9 @@ La borne peut aussi être très ancienne : « prin qu'[[ʾAvraham|ʾAvřāhām]
 
 ### Le pas-encore de l'hébreu
 
-La Septante, la traduction grecque de la Bible hébraïque, permet de comparer vingt-quatre emplois de *prin*. La moitié répond à (*tèřèm* / טֶרֶם | *prin* / πρίν), « avant ». Ce petit mot hébreu peut dire qu'une chose n'a pas encore eu lieu. C'est le mot employé pour [[Shemuʾel|Shəmūʾél]], au début de son histoire : il ne connaissait pas encore **YHWH** (*1 Samuel* 3:7).
+La Septante, la traduction grecque de la Bible hébraïque, permet de comparer vingt-quatre emplois de *prin*. La moitié répond à (*tèřèm* / טֶרֶם | *prin* / πρίν), « avant ». Ce petit mot hébreu peut dire qu'une chose n'a pas encore eu lieu. C'est le mot employé pour [[Shemuʾel|ShəmūʾÉl]], au début de son histoire : il ne connaissait pas encore **YHWH** (*1 Samuel* 3:7).
 
-Quand [[Kefaʾ|Kéfāʾ]] cite le **nāvīʾ** [[Yoʾel|Yōʾél]], le grec porte « prin *que vienne le jour de* **YHWH** » (*Actes* 2:20). L'hébreu dit là autre chose, *lifné*, « devant la face de » (*Joël* 3:4 (2:31)).
+Quand [[Kefaʾ|Kéfāʾ]] cite le **nāvīʾ** [[Yoʾel|YōʾÉl]], le grec porte « prin *que vienne le jour de* **YHWH** » (*Actes* 2:20). L'hébreu dit là autre chose, *lifné*, « devant la face de » (*Joël* 3:4 (2:31)).
 
 ## D'où nous le savons
 

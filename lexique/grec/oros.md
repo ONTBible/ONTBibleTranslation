@@ -29,7 +29,7 @@ D'autres fois, aucun nom n'est donné. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *m
 
 Une montagne est ce qu'on ne déplace pas. C'est pourquoi l'image sert pour l'impossible. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Si j'ai toute la confiance, au point de déplacer des* orē, *mais que je n'ai pas l'amour, je ne suis rien* » (*1 Corinthiens* 13:2).
 
-Chez [[Yeshaʿyahu|Yəshaʿyāhū]], ce sont les montagnes qui s'inclinent. [[Loukas|Lūqās]] le cite à propos de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *tout* oros *et toute colline seront abaissés* » (*Luc* 3:5), pour ouvrir un chemin à **YHWH**.
+Chez [[Yeshaʿyahu|YəshaʿYāhū]], ce sont les montagnes qui s'inclinent. [[Loukas|Lūqās]] le cite à propos de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *tout* oros *et toute colline seront abaissés* » (*Luc* 3:5), pour ouvrir un chemin à **YHWH**.
 
 ## D'où nous le savons
 

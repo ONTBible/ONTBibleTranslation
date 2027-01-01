@@ -15,7 +15,7 @@ C'est cela, *yādaʿ*, le verbe d'où vient la **daʿath** (*daʿath* / דַּע
 
 ## Un savoir qui touche
 
-La **daʿath** n'est pas toujours si intime. On peut tuer quelqu'un « *sans* **daʿath** », sans l'avoir voulu, et la loi ouvre alors une ville où s'enfuir (Deutéronome 4:42). Elle est aussi ==un savoir des mains==. [[Betsalʾel|Bətsalʾél]] en est rempli pour travailler l'or, le bois et la pierre du sanctuaire (Exode 31:3).
+La **daʿath** n'est pas toujours si intime. On peut tuer quelqu'un « *sans* **daʿath** », sans l'avoir voulu, et la loi ouvre alors une ville où s'enfuir (Deutéronome 4:42). Elle est aussi ==un savoir des mains==. [[Betsalʾel|BətsalʾÉl]] en est rempli pour travailler l'or, le bois et la pierre du sanctuaire (Exode 31:3).
 
 Mais elle change toujours celui qui l'a. Le mot dit rarement une information qu'on garde pour soi. Il dit ==ce qu'on a rencontré, éprouvé, appris à faire==.
 

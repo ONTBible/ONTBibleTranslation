@@ -22,7 +22,7 @@ Le quartier est celui des **kohănīm**, tout près de la maison du **kohén gā
 
 Trois autres personnes le portent.
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, chef du peuple sous Nəḥèmyāh]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, chef du peuple sous NəḥèmYāh]]
 - [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv, fils de Paḥath Mōʾāv]]
 - [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv, fils de ʿAzřīqām]]
 

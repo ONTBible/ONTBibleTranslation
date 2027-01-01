@@ -22,7 +22,7 @@ La Septante rend *zāqén* par *presbuteros* ==quatre-vingt-dix fois sur cent di
 
 *Zāqén* vient de *zāqān*, ==la barbe==. L'ancien est d'abord celui dont le visage dit les années. À la porte de [[Beit-Leḥem|Béth Lèḥèm]], [[Boʿaz]] « *prit dix **ʾănāshīm** parmi les anciens de la ville, et dit : asseyez-vous ici ; et ils s'assirent* » (*wa-yiqqaḥ ʿăsāřāh ʾănāshīm mi-ziqné hā-ʿīř wa-yoʾmèř shəvū foh wa-yéshévū* / וַיִּקַּח עֲשָׂרָה אֲנָשִׁים מִזִּקְנֵי הָעִיר וַיֹּאמֶר שְׁבוּ פֹה וַיֵּשֵׁבוּ), *Ruth* 4:2. ==Leur présence assise suffit à rendre l'acte valide.==
 
-C'est à eux que [[Mosheh|Moshèh]] doit aller d'abord : « *va, rassemble les anciens de [[Yisraʾel|Yisřāʾél]]* » (*lékh wə-ʾāsaftā ʾèth ziqné Yisřāʾél* / לֵךְ וְאָסַפְתָּ אֶת זִקְנֵי יִשְׂרָאֵל), *Exode* 3:16. Et c'est devant eux, « *à la porte de son lieu* », que des parents amènent le fils qui ne les écoute plus (*Deutéronome* 21:19).
+C'est à eux que [[Mosheh|Moshèh]] doit aller d'abord : « *va, rassemble les anciens de [[Yisraʾel|YisřāʾÉl]]* » (*lékh wə-ʾāsaftā ʾèth ziqné YisřāʾÉl* / לֵךְ וְאָסַפְתָּ אֶת זִקְנֵי יִשְׂרָאֵל), *Exode* 3:16. Et c'est devant eux, « *à la porte de son lieu* », que des parents amènent le fils qui ne les écoute plus (*Deutéronome* 21:19).
 
 ### Ce que le grec déplace
 

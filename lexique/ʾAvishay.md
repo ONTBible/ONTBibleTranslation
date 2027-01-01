@@ -20,7 +20,7 @@ Ils arrivent jusqu'à [[Shaʾul-fils-de-Qish|Shāʾūl]], qui dort. Sa lance est
 
 ## Trois frères
 
-ʾĂvīshay a deux frères, [[Yoʾav|Yōʾāv]] et [[ʿAsahʾel|ʿĂsāhʾél]]. À la bataille de [[Givʿon|Givʿōn]], [[ʾAvner|ʾAvnéř]] tue [[ʿAsahʾel|ʿĂsāhʾél]]. ʾĂvīshay et [[Yoʾav|Yōʾāv]] le poursuivent jusqu'au coucher du soleil. Plus tard, [[Yoʾav|Yōʾāv]] l'attire à l'écart et le tue. Le récit met ce meurtre sur le compte des deux frères (*2 Samuel* 3:30).
+ʾĂvīshay a deux frères, [[Yoʾav|Yōʾāv]] et [[ʿAsahʾel|ʿĂsāhʾÉl]]. À la bataille de [[Givʿon|Givʿōn]], [[ʾAvner|ʾAvnéř]] tue [[ʿAsahʾel|ʿĂsāhʾÉl]]. ʾĂvīshay et [[Yoʾav|Yōʾāv]] le poursuivent jusqu'au coucher du soleil. Plus tard, [[Yoʾav|Yōʾāv]] l'attire à l'écart et le tue. Le récit met ce meurtre sur le compte des deux frères (*2 Samuel* 3:30).
 
 Contre les [[ʿAmmon|ʿAmmōn]], les deux hommes se partagent l'armée. Chacun promet de secourir l'autre si l'ennemi est trop fort. Ce jour-là, les [[ʿAmmon|ʿAmmōn]] s'enfuient devant ʾĂvīshay (*2 Samuel* 10:14).
 
@@ -28,7 +28,7 @@ Contre les [[ʿAmmon|ʿAmmōn]], les deux hommes se partagent l'armée. Chacun p
 
 Chassé par son fils [[ʾAvshalom|ʾAvshālōm]], [[Dawid|Dāwid]] quitte [[Yerushalayim|Yəřūshālayim]]. Un homme de la famille de [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Shimʿi-fils-de-Geraʾ|Shimʿī]], le suit en lui jetant des pierres et des insultes. ʾĂvīshay s'indigne : « *Pourquoi ce chien mort maudirait-il mon maître, le **mèlèkh** ? Laisse-moi passer, que je lui coupe la tête* » (*2 Samuel* 16:9). [[Dawid|Dāwid]] le retient.
 
-Au retour, [[Shimʿi-fils-de-Geraʾ|Shimʿī]] vient demander pardon. ʾĂvīshay veut encore sa mort. [[Dawid|Dāwid]] refuse une seconde fois : on ne tuera personne aujourd'hui en [[Yisraʾel|Yisřāʾél]] (*2 Samuel* 19:22-23 (19:21-22)).
+Au retour, [[Shimʿi-fils-de-Geraʾ|Shimʿī]] vient demander pardon. ʾĂvīshay veut encore sa mort. [[Dawid|Dāwid]] refuse une seconde fois : on ne tuera personne aujourd'hui en [[Yisraʾel|YisřāʾÉl]] (*2 Samuel* 19:22-23 (19:21-22)).
 
 Dans la bataille contre [[ʾAvshalom|ʾAvshālōm]], il commande un tiers de l'armée. Il reçoit comme les autres chefs l'ordre d'épargner le jeune homme. C'est [[Yoʾav|Yōʾāv]] qui désobéit.
 
@@ -42,7 +42,7 @@ La liste des **gibbōřīm**, les combattants d'élite, garde un autre exploit :
 
 Sa maison : [[Tseruyah|Tsəřūyāh]] sa mère.
 
-Ses frères : [[Yoʾav|Yōʾāv]] et [[ʿAsahʾel|ʿĂsāhʾél]].
+Ses frères : [[Yoʾav|Yōʾāv]] et [[ʿAsahʾel|ʿĂsāhʾÉl]].
 
 ## D'où nous le savons
 

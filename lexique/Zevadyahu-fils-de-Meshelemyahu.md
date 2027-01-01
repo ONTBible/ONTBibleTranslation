@@ -1,4 +1,4 @@
-# Zəvadyāhū, fils de Məshèlèmyāhū
+# ZəvadYāhū, fils de MəshèlèmYāhū
 
 ## Prononciation
 
@@ -11,24 +11,24 @@
 
 ## Le **Shém**
 
-(*Zəvadyāhū* / זְבַדְיָהוּ) veut dire « Yāhū a fait un don ». *Yāhū* est une forme courte de **YHWH**.
+(*ZəvadYāhū* / זְבַדְיָהוּ) veut dire « Yāhū a fait un don ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Garder une porte
 
-Un portier du sanctuaire dort tout près, la nuit. Il a la clé. Il ouvre chaque matin (*1 Chroniques* 9:27). C'est le métier de la famille de [[Qoraḥ|Qořaḥ]], où Zəvadyāhū est né. Il est le troisième des sept fils de [[Meshelemyahu|Məshèlèmyāhū]] (*1 Chroniques* 26:2). Sa maison garde le côté de l'orient, là où le soleil se lève.
+Un portier du sanctuaire dort tout près, la nuit. Il a la clé. Il ouvre chaque matin (*1 Chroniques* 9:27). C'est le métier de la famille de [[Qoraḥ|Qořaḥ]], où ZəvadYāhū est né. Il est le troisième des sept fils de [[Meshelemyahu|MəshèlèmYāhū]] (*1 Chroniques* 26:2). Sa maison garde le côté de l'orient, là où le soleil se lève.
 
 ## Voir aussi
 
-Sa maison : [[Meshelemyahu|Məshèlèmyāhū]] son père.
+Sa maison : [[Meshelemyahu|MəshèlèmYāhū]] son père.
 
-Ses frères : [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] et [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Ses frères : [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] et [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū, Léwī envoyé par Yəhōshāfāt]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū, fils de Yishmāʿéʾl]]
+- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|ZəvadYāhū, Léwī envoyé par Yəhōshāfāt]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū, fils de YishmāʿÉʾl]]
 
 ## D'où nous le savons
 

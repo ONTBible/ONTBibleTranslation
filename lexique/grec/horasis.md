@@ -14,7 +14,7 @@ Ce qu'on voit peut être devant les yeux de tous, ou seulement devant les yeux d
 
 L'aspect : celui qui est assis sur le trône est « *semblable, d'*horasei, *à une pierre de jaspe et de sardoine* » (*Apocalypse* 4:3).
 
-La vision : « *vos jeunes gens verront des* horaseis » (*Actes* 2:17). [[Kefaʾ|Kéfāʾ]] cite là [[Yoʾel|Yōʾél]].
+La vision : « *vos jeunes gens verront des* horaseis » (*Actes* 2:17). [[Kefaʾ|Kéfāʾ]] cite là [[Yoʾel|YōʾÉl]].
 
 La Septante, la traduction grecque de la Bible hébraïque, partage le mot de la même façon. Sur 40 emplois comparés, 13 rendent (*ḥāzōn* / חָזוֹן | *horasis* / ὅρασις), la vision, et 12 rendent *mařʾèh* (מַרְאֶה), l'apparence. ==Deux mots hébreux se rejoignent dans un seul mot grec.==
 

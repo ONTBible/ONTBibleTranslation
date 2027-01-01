@@ -1,4 +1,4 @@
-# ʿĂnanyāh
+# ʿĂnanYāh
 
 ## Prononciation
 
@@ -10,15 +10,15 @@
 
 ## Le **Shém**
 
-(*ʿĂnanyāh* / עֲנַנְיָה) veut peut-être dire « Yāh couvre », comme un nuage : *ʿānān* est le mot pour le nuage. Yāh est une forme courte de **YHWH**.
+(*ʿĂnanYāh* / עֲנַנְיָה) veut peut-être dire « Yāh couvre », comme un nuage : *ʿānān* est le mot pour le nuage. Yāh est une forme courte de **YHWH**.
 
 ## Un grand-père, et une ville
 
-[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] répare la muraille à côté de sa maison. Le verset nomme son père, [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]], puis son grand-père, ʿĂnanyāh (*Néhémie* 3:23). ʿĂnanyāh est aussi le nom d'une ville où s'installent des gens de [[Binyamin|Binyāmin]], non loin de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:32). L'homme et la ville ont peut-être un lien. Le livre ne le dit pas.
+[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh]] répare la muraille à côté de sa maison. Le verset nomme son père, [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh]], puis son grand-père, ʿĂnanYāh (*Néhémie* 3:23). ʿĂnanYāh est aussi le nom d'une ville où s'installent des gens de [[Binyamin|Binyāmin]], non loin de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:32). L'homme et la ville ont peut-être un lien. Le livre ne le dit pas.
 
 ## Voir aussi
 
-Son fils : [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]].
+Son fils : [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh]].
 
 ## D'où nous le savons
 

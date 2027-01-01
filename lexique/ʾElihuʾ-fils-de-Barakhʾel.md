@@ -1,4 +1,4 @@
-# ʾĔlīhūʾ, fils de Bařakhʾél
+# ʾĔlīhūʾ, fils de BařakhʾÉl
 
 ## Prononciation
 
@@ -28,7 +28,7 @@ Il parle pendant six chapitres, en reprenant plusieurs fois son souffle (*Job* 3
 
 ## Voir aussi
 
-Sa maison : [[Barakhʾel|Bařakhʾél]] son père.
+Sa maison : [[Barakhʾel|BařakhʾÉl]] son père.
 
 ## Le même nom
 

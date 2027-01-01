@@ -28,7 +28,7 @@ Son fils : [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]].
 
 Six autres personnes le portent.
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī de la famille de Yədaʿyāh]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī de la famille de YədaʿYāh]]
 - [[ʿUzzi-fils-de-Buqqi|ʿUzzī, fils de Buqqī]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī, fils de Bèlaʿ]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī, fils de Bānī]]

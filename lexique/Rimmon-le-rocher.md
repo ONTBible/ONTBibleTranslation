@@ -14,7 +14,7 @@
 
 ## Six cents hommes et quatre mois
 
-Une guerre éclate en [[Yisraʾel|Yisřāʾél]]. Toutes les tribus se lèvent contre une seule, [[Binyamin|Binyāmin]]. Des gens de [[Givʿah-de-Binyamin|Givʿāh]], une de ses villes, avaient tué une femme, et [[Binyamin|Binyāmin]] a refusé de les livrer.
+Une guerre éclate en [[Yisraʾel|YisřāʾÉl]]. Toutes les tribus se lèvent contre une seule, [[Binyamin|Binyāmin]]. Des gens de [[Givʿah-de-Binyamin|Givʿāh]], une de ses villes, avaient tué une femme, et [[Binyamin|Binyāmin]] a refusé de les livrer.
 
 La tribu est presque détruite. « *Et ils se tournèrent, et s'enfuirent au désert, vers le rocher de Řimmōn, six cents hommes, et ils restèrent au rocher de Řimmōn quatre mois* » (*Juges* 20:47).
 

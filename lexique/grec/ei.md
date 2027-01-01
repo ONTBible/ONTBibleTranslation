@@ -18,7 +18,7 @@ Avec *mē*, « ne pas », il veut dire « sinon », « excepté ». Des sc
 
 ### Demander
 
-*Ei* ouvre aussi une question rapportée : « voir si », « demander si ». Mais on le trouve en tête d'une question directe, là où le français ne mettrait rien. Les disciples interrogent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Seigneur,* ei *en ce temps-ci tu rétablis le règne pour* [[Yisraʾel|Yisřāʾél]] *?* » (*Actes* 1:6).
+*Ei* ouvre aussi une question rapportée : « voir si », « demander si ». Mais on le trouve en tête d'une question directe, là où le français ne mettrait rien. Les disciples interrogent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Seigneur,* ei *en ce temps-ci tu rétablis le règne pour* [[Yisraʾel|YisřāʾÉl]] *?* » (*Actes* 1:6).
 
 L'hébreu a un petit signe pour ouvrir une question, *hă*, collé au premier mot. Dans la Septante, la traduction grecque de la Bible hébraïque, c'est *ei* qui le rend 155 fois, sur 483 emplois comparés. ==Derrière ce « si » étrange, on peut entendre une question hébraïque.==
 

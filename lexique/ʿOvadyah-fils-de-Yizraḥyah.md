@@ -1,4 +1,4 @@
-# ʿOvadyāh, fils de Yizřaḥyāh
+# ʿOvadYāh, fils de YizřaḥYāh
 
 ## Prononciation
 
@@ -10,32 +10,32 @@
 
 ## Le **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה). Le nom veut dire « serviteur de Yāh ». Yāh est une forme courte de **YHWH**.
+(*ʿOvadYāh* / עֹבַדְיָה). Le nom veut dire « serviteur de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Une génération, quatre noms tournés vers Dieu
 
-ʿOvadyāh est le deuxième fils de [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], dans la tribu de [[Yissakhar|Yissākhāř]] (*1 Chroniques* 7:3). Lui et ses trois frères ont tous un nom où l'on entend **YHWH** ou **ʾÉl**, Dieu. Leur père aussi.
+ʿOvadYāh est le deuxième fils de [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]], dans la tribu de [[Yissakhar|Yissākhāř]] (*1 Chroniques* 7:3). Lui et ses trois frères ont tous un nom où l'on entend **YHWH** ou **ʾÉl**, Dieu. Leur père aussi.
 
 Ces frères sont des chefs. Leur tribu entière compte 87 000 combattants inscrits (*1 Chroniques* 7:5).
 
 ## Voir aussi
 
-Sa maison : [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] son père.
+Sa maison : [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]] son père.
 
-Ses frères : [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]], [[Yoʾel-fils-de-Yizraḥyah|Yōʾél]] et [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh]].
+Ses frères : [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl]], [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl]] et [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh]].
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh, chef sous Yəhōshāfāt]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, descendant de Zəřubbāvèl]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh, deuxième des chefs de Gād]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh, fils d'ʾĀtsél]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh, fils de Shəmaʿyāh]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh, fils de Yəḥīʾél]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh, kohén qui scelle l'engagement]]
-- [[ʿOvadyah|ʿOvadyāh, le nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh, chef sous Yəhōshāfāt]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, descendant de Zəřubbāvèl]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh, deuxième des chefs de Gād]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh, fils d'ʾĀtsél]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh, fils de ShəmaʿYāh]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh, fils de YəḥīʾÉl]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh, kohén qui scelle l'engagement]]
+- [[ʿOvadyah|ʿOvadYāh, le nāvīʾ]]
 
 ## D'où nous le savons
 

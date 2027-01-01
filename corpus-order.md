@@ -38,33 +38,33 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 |---|---|---|
 | 07 | *Yəhōshuaʿ* (Josué) | Yəhōshuaʿ |
 | 08 | *Shofətīm* (Juges) | Shofətīm |
-| 09 | *Shəmūʾél* (Samuel) | Shəmūʾél |
+| 09 | *ShəmūʾÉl* (Samuel) | ShəmūʾÉl |
 | 10 | *Məlākhīm* (Rois) | Məlākhīm |
 
 **Nəvīʾīm Aharonim** (arc émotionnel : destruction → vision → consolation) :
 
 | # | Livre | Court | Note |
 |---|---|---|---|
-| 11 | *Yiřməyāhū* (Jérémie) | Yiřməyāhū | |
-| 12 | *ʾÉkhāh* (Lamentations) | ʾÉkhāh | Attaché à Yiřməyāhū — lien historique direct |
-| 13 | *Yəḥèzqéʾl* (Ézéchiel) | Yəḥèzqéʾl | |
-| 14 | *Yəshaʿyāhū* (Ésaïe) | Yəshaʿyāhū | En dernier : clôture sur la consolation |
+| 11 | *YiřməYāhū* (Jérémie) | YiřməYāhū | |
+| 12 | *ʾÉkhāh* (Lamentations) | ʾÉkhāh | Attaché à YiřməYāhū — lien historique direct |
+| 13 | *YəḥèzqÉʾl* (Ézéchiel) | YəḥèzqÉʾl | |
+| 14 | *YəshaʿYāhū* (Ésaïe) | YəshaʿYāhū | En dernier : clôture sur la consolation |
 
 **Trei Asar** (les Douze — arc de la crise assyrienne à la clôture prophétique) :
 
 | # | Livre | Court |
 |---|---|---|
 | 15 | *Hōshéaʿ* (Osée) | Hōshéaʿ |
-| 16 | *Yōʾél* (Joël) | Yōʾél |
+| 16 | *YōʾÉl* (Joël) | YōʾÉl |
 | 17 | *ʿĀmōs* (Amos) | ʿĀmōs |
-| 18 | *ʿOvadyāh* (Abdias) | ʿOvadyāh |
+| 18 | *ʿOvadYāh* (Abdias) | ʿOvadYāh |
 | 19 | *Yōnāh* (Jonas) | Yōnāh |
 | 20 | *Mīkhāh* (Michée) | Mīkhāh |
 | 21 | *Naḥūm* (Nahoum) | Naḥūm |
 | 22 | *Ḥăvaqqūq* (Habacuc) | Ḥăvaqqūq |
-| 23 | *Tsəfanyāh* (Sophonie) | Tsəfanyāh |
+| 23 | *TsəfanYāh* (Sophonie) | TsəfanYāh |
 | 24 | *Ḥaggay* (Aggée) | Ḥaggay |
-| 25 | *Zəkhařyāh* (Zacharie) | Zəkhařyāh |
+| 25 | *ZəkhařYāh* (Zacharie) | ZəkhařYāh |
 | 26 | *Malʾākhī* (Malachie) | Malʾākhī |
 
 ### Kənèsèth — Kəthūvīm (27-37)
@@ -86,13 +86,13 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 | 32 | *Qohèlèth* (Ecclésiaste) | Qohèlèth | Soukkot |
 | 33 | *ʾÈstéř* (Esther) | ʾÈstéř | Pourim |
 
-*Note : ʾÉkhāh (Lamentations) est placé en Nəvīʾīm après Yiřməyāhū — le regroupement des Megillot est rabbinique post-70 EC, pas Second Temple.*
+*Note : ʾÉkhāh (Lamentations) est placé en Nəvīʾīm après YiřməYāhū — le regroupement des Megillot est rabbinique post-70 EC, pas Second Temple.*
 
 **Récits historiques tardifs :**
 
 | # | Livre | Court | Note |
 |---|---|---|---|
-| 34 | *ʿÈzřāʾ-Nəḥèmyāh* | ʿÈzřāʾ-Nəḥèmyāh | |
+| 34 | *ʿÈzřāʾ-NəḥèmYāh* | ʿÈzřāʾ-NəḥèmYāh | |
 | 35 | *Divřé ha-Yāmīm* (Chroniques) | Divřé ha-Yāmīm | En dernier : son dernier verset ouvre sur le retour |
 
 **Corpus étendu :**
@@ -111,7 +111,7 @@ L'IDE trie alphabétiquement — les préfixes numériques forcent l'ordre fonct
 | 38 | *Ḥănōkh* (Hénoch) | Ḥănōkh | Antédiluvien — 7e génération d'Adam | Architecture céleste, calendrier cosmique, Fils de l'Homme |
 | 39 | *Ḥăzōn ʾAvřāhām* (Apocalypse d'Abraham) | ʾAvřāhām | Patriarcal (~2000 av. EC) | Ascension et vision du Conseil divin |
 | 40 | *Tsawwāʾath Léwī* (Testament de Lévi araméen de Qumrân) | Léwī | Patriarcal — fils de Yaʿaqov | **Placement provisoire** — voir note ci-dessous |
-| 41 | *Dāniyyéʾl* (Daniel) | Dāniyyéʾl | Exil babylonien (~600-535 av. EC) | Porte narrative (ch. 1-6) puis visions (ch. 7-12) |
+| 41 | *DāniyyÉʾl* (Daniel) | DāniyyÉʾl | Exil babylonien (~600-535 av. EC) | Porte narrative (ch. 1-6) puis visions (ch. 7-12) |
 | 42 | *Ḥăzōn ʿÈzřāʾ* (2 Ezra) | Ḥăzōn ʿÈzřāʾ | Post-destruction | Ch. 3-14 uniquement — lamentation et questionnement |
 | 43 | *Ḥăzōn Bāřūkh* (Apocalypse de Baruch syriaque) | Bāřūkh | Post-destruction | Consolation et restauration eschatologique — **mot final des Nistāřōth** |
 
@@ -126,7 +126,7 @@ Conteneur : `44. eduyot` (numéro de son premier livre).
 | # | Livre | Court | Groupe | Note |
 |---|---|---|---|---|
 | 44 | *Mařqūs* | Mařqūs | Eduyot | Première *besorah* rédigée |
-| 45 | *Mattithyāhū* | Mattithyāhū | Eduyot | |
+| 45 | *MattithYāhū* | MattithYāhū | Eduyot | |
 | 46 | *Lūqās* | Lūqās | Eduyot | |
 | 47 | *Bə-řéʾshīth ha-Yōḥānān* | Bə-řéʾshīth ha-Yōḥānān | Séparée | *Besorah* cosmique-inaugurale — écho de *Bə-řéʾshīth* 1 |
 

@@ -8,7 +8,7 @@
 
 Quelqu'un meurt, et les siens s'occupent de lui. Ce soin donné au mort, et les funérailles, c'est la (*kēdeia* / κηδεία). Le même nom se dit aussi du deuil. Il a un autre emploi, plus surprenant : ==le lien qu'un mariage crée entre deux familles==.
 
-[[ʾadam|ʾĀdām]] est mort. [[Mikhaʾel|Mīkhāʾél]] prie **ʾĔlohīm** « *au sujet de la* kēdeia *de la dépouille* » (*Apocalypse de Moïse*, chapitre 38). **ʾĔlohīm** ordonne alors que tous les **malʾākhīm** se rassemblent, chacun à son rang. Les uns ont des encensoirs, les autres des trompettes, et ils vont chercher le corps.
+[[ʾadam|ʾĀdām]] est mort. [[Mikhaʾel|MīkhāʾÉl]] prie **ʾĔlohīm** « *au sujet de la* kēdeia *de la dépouille* » (*Apocalypse de Moïse*, chapitre 38). **ʾĔlohīm** ordonne alors que tous les **malʾākhīm** se rassemblent, chacun à son rang. Les uns ont des encensoirs, les autres des trompettes, et ils vont chercher le corps.
 
 ## D'où nous le savons
 

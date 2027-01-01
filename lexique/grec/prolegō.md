@@ -23,7 +23,7 @@ Parfois, « avant » veut seulement dire « plus haut », ou « déjà ».
 
 ### L'Écriture
 
-L'Écriture aussi a parlé d'avance. [[Kefaʾ|Kéfāʾ]] cite ce que « *la* **Řūaḥ ha-Qodèsh** proeipe *par la bouche de* [[Dawid|Dāwid]] » (*Actes* 1:16). [[Shaʾul-de-Tarsos|Shāʾūl]] dit de même : « *comme l'a* proeirēken [[Yeshaʿyahu|Yəshaʿyāhū]] » (*Romains* 9:29).
+L'Écriture aussi a parlé d'avance. [[Kefaʾ|Kéfāʾ]] cite ce que « *la* **Řūaḥ ha-Qodèsh** proeipe *par la bouche de* [[Dawid|Dāwid]] » (*Actes* 1:16). [[Shaʾul-de-Tarsos|Shāʾūl]] dit de même : « *comme l'a* proeirēken [[Yeshaʿyahu|YəshaʿYāhū]] » (*Romains* 9:29).
 
 ## D'où nous le savons
 

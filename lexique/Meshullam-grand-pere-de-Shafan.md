@@ -16,13 +16,13 @@
 
 ## Le premier nom d'une famille de scribes
 
-Məshullām est cité une seule fois, au bout de la présentation de son petit-fils : « [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*, fils d'[[ʾAtsalyahu|ʾĂtsalyāhū]], fils de Məshullām, le scribe* » (*2 Rois* 22:3). C'est [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] le scribe, l'homme qui écrit et lit pour le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Məshullām est cité une seule fois, au bout de la présentation de son petit-fils : « [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*, fils d'[[ʾAtsalyahu|ʾĂtsalYāhū]], fils de Məshullām, le scribe* » (*2 Rois* 22:3). C'est [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] le scribe, l'homme qui écrit et lit pour le **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 Dire le père et le grand-père, c'est montrer d'où vient un homme. Le texte ne précise pas si Məshullām était déjà scribe.
 
 ## Voir aussi
 
-Son fils : [[ʾAtsalyahu|ʾĂtsalyāhū]].
+Son fils : [[ʾAtsalyahu|ʾĂtsalYāhū]].
 
 ## Le même nom
 
@@ -31,16 +31,16 @@ Son fils : [[ʾAtsalyahu|ʾĂtsalyāhū]].
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām de la famille d'ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām de la famille de Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām de la famille de Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, debout à gauche de ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, envoyé vers ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, fils d'ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, fils d'ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, fils de Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, fils de Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, fils de Zəřubbāvèl]]
 - [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām, kohén qui scelle l'engagement]]

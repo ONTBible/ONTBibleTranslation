@@ -1,4 +1,4 @@
-# Mattanyāh, arrière-grand-père d'ʿUzzī
+# MattanYāh, arrière-grand-père d'ʿUzzī
 
 ## Prononciation
 
@@ -10,31 +10,31 @@
 
 ## Le **Shém**
 
-(*Mattanyāh* / מַתַּנְיָה) veut dire « don de Yāh ». *Yāh* est une forme courte de **YHWH**.
+(*MattanYāh* / מַתַּנְיָה) veut dire « don de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Deux branches de musiciens
 
-Mattanyāh est un descendant d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur. On le retrouve au départ de deux branches. D'un côté, il y a [[ʿUzzi-fils-de-Bani|ʿUzzī]], qui dirige les [[Lewi|Ləwiyyim]] de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:22). De l'autre, [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], qui souffle dans une trompette le jour où l'on fête le mur réparé (*Néhémie* 12:35).
+MattanYāh est un descendant d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur. On le retrouve au départ de deux branches. D'un côté, il y a [[ʿUzzi-fils-de-Bani|ʿUzzī]], qui dirige les [[Lewi|Ləwiyyim]] de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:22). De l'autre, [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], qui souffle dans une trompette le jour où l'on fête le mur réparé (*Néhémie* 12:35).
 
-Un [[Mattanyah-qui-entonne-la-louange|Mattanyāh fils de Mīkhāʾ]] entonne la louange au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Néhémie* 11:17). Le père a le même nom, et l'ancêtre aussi. Un seul homme, ou deux ? Rien ne permet de l'affirmer.
+Un [[Mattanyah-qui-entonne-la-louange|MattanYāh fils de Mīkhāʾ]] entonne la louange au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Néhémie* 11:17). Le père a le même nom, et l'ancêtre aussi. Un seul homme, ou deux ? Rien ne permet de l'affirmer.
 
 ## Voir aussi
 
 Sa maison : [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāʾ]] son père.
 
-Ses enfants : [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh]] et [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]].
+Ses enfants : [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh]] et [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]].
 
 ## Le même nom
 
 Sept autres personnes le portent.
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh de la famille de Paḥath Mōʾāv]]
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh de la famille de Zattūʾ]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh de la famille de ʿÉlām]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh de la seconde famille de Bānī]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh, grand-père de Ḥānān]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh, père de Yəʿīʾél]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh, qui entonne la louange]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|MattanYāh de la famille de Paḥath Mōʾāv]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|MattanYāh de la famille de Zattūʾ]]
+- [[Mattanyah-de-la-famille-de-ʿElam|MattanYāh de la famille de ʿÉlām]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|MattanYāh de la seconde famille de Bānī]]
+- [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh, grand-père de Ḥānān]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh, père de YəʿīʾÉl]]
+- [[Mattanyah-qui-entonne-la-louange|MattanYāh, qui entonne la louange]]
 
 ## D'où nous le savons
 

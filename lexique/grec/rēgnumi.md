@@ -14,7 +14,7 @@ Une outre est un sac de peau. On y verse un vin jeune, la peau est vieille, et �
 
 Il veut dire aussi déchirer. Il ne faut pas jeter ses perles devant les porcs, de peur qu'ils ne se retournent et « *ne vous déchirent* » (*Matthieu* 7:6).
 
-La voix aussi peut éclater. [[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]], qui parle à une femme sans enfant : « *éclate et crie, toi qui n'es pas en travail* » (*Galates* 4:27). L'hébreu y porte un verbe voisin, *pātsaḥ*, « éclater », suivi du mot « cri » (*Ésaïe* 54:1).
+La voix aussi peut éclater. [[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|YəshaʿYāhū]], qui parle à une femme sans enfant : « *éclate et crie, toi qui n'es pas en travail* » (*Galates* 4:27). L'hébreu y porte un verbe voisin, *pātsaḥ*, « éclater », suivi du mot « cri » (*Ésaïe* 54:1).
 
 Reste l'enfant qu'un père amène, et qu'une **řūaḥ** jette à terre (*Marc* 9:18). La forme est presque la même. Abbott-Smith y voit un autre emploi, égal à celui d'un verbe voisin qui veut dire « renverser, projeter ».
 

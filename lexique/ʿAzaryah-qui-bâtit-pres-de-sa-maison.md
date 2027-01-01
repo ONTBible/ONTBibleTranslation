@@ -1,4 +1,4 @@
-# ʿĂzařyāh, qui bâtit près de sa maison
+# ʿĂzařYāh, qui bâtit près de sa maison
 
 ## Prononciation
 
@@ -10,30 +10,30 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה) veut dire « Yāh a aidé ». Yāh est une forme courte de **YHWH**.
+(*ʿĂzařYāh* / עֲזַרְיָה) veut dire « Yāh a aidé ». Yāh est une forme courte de **YHWH**.
 
 ## Une maison qui sert de repère
 
-ʿĂzařyāh est fils de [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]]. Il répare la muraille « *à côté de sa maison* » (*Néhémie* 3:23). Le bâtisseur suivant, [[Binnuy-fils-de-Ḥenadad|Binnūy]], commence justement là : « *depuis la maison de ʿĂzařyāh jusqu'à l'angle et jusqu'au coin* » (*Néhémie* 3:24). Dans cette partie de la liste, on ne nomme plus de portes. On se repère aux maisons, comme on le ferait entre voisins.
+ʿĂzařYāh est fils de [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh]]. Il répare la muraille « *à côté de sa maison* » (*Néhémie* 3:23). Le bâtisseur suivant, [[Binnuy-fils-de-Ḥenadad|Binnūy]], commence justement là : « *depuis la maison de ʿĂzařYāh jusqu'à l'angle et jusqu'au coin* » (*Néhémie* 3:24). Dans cette partie de la liste, on ne nomme plus de portes. On se repère aux maisons, comme on le ferait entre voisins.
 
 ## Voir aussi
 
-Sa maison : [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]] son père.
+Sa maison : [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh]] son père.
 
 ## Le même nom
 
 Dix autres personnes le portent.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, compagnon de Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, fils d'ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, fils d'ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, fils de Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, fils de Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, fils de Yəhōshāfāt cité en premier]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, fils de Yəhōshāfāt cité en quatrième]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, fils de Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, qui explique la tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, qui revient avec Zəřubbāvèl]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, compagnon de DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, fils d'ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, fils d'ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, fils de Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, fils de Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, fils de Yəhōshāfāt cité en premier]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, fils de Yəhōshāfāt cité en quatrième]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, fils de ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, qui explique la tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, qui revient avec Zəřubbāvèl]]
 
 ## D'où nous le savons
 

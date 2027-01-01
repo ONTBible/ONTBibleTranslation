@@ -17,7 +17,7 @@
 
 ## La maison de Yiftāḥ
 
-Bien plus tard, ceux de [[ʿAmmon|ʿAmmōn]] envahissent [[Gilʿad|Gilʿād]]. [[Yisraʾel|Yisřāʾél]] campe à Mitspāh et cherche un chef (*Juges* 10:17). On va chercher [[Yiftaḥ|Yiftāḥ]], que ses frères avaient chassé. À Mitspāh, il redit toutes ses paroles devant **YHWH** (*Juges* 11:11).
+Bien plus tard, ceux de [[ʿAmmon|ʿAmmōn]] envahissent [[Gilʿad|Gilʿād]]. [[Yisraʾel|YisřāʾÉl]] campe à Mitspāh et cherche un chef (*Juges* 10:17). On va chercher [[Yiftaḥ|Yiftāḥ]], que ses frères avaient chassé. À Mitspāh, il redit toutes ses paroles devant **YHWH** (*Juges* 11:11).
 
 C'est là qu'est sa maison. Avant la guerre, il a promis d'offrir ce qui sortirait de sa porte à son retour. Il gagne, il rentre, et [[La-fille-de-Yiftaḥ|sa fille]] sort en dansant, avec des tambourins. C'est son seul enfant (*Juges* 11:34).
 

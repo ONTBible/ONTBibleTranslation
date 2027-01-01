@@ -16,7 +16,7 @@ En grec ancien, le (*khoiros* / χοῖρος) est le jeune porc, celui qu'on of
 
 ### Hors du permis
 
-Pour [[Yisraʾel|Yisřāʾél]], le *ḥăzīř*, le porc, a bien le sabot fendu, mais il ne rumine pas : « *il est impur pour vous* » (*Lévitique* 11:7). Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rencontre un grand troupeau « *de* khoirōn » qui paît près de la montagne (*Marc* 5:11), on est donc chez des gens qui en élèvent.
+Pour [[Yisraʾel|YisřāʾÉl]], le *ḥăzīř*, le porc, a bien le sabot fendu, mais il ne rumine pas : « *il est impur pour vous* » (*Lévitique* 11:7). Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rencontre un grand troupeau « *de* khoirōn » qui paît près de la montagne (*Marc* 5:11), on est donc chez des gens qui en élèvent.
 
 Les **řūaḥ** impures demandent à y entrer. Il le permet, et le troupeau se jette dans la mer, « *environ deux mille* » bêtes (*Marc* 5:13).
 

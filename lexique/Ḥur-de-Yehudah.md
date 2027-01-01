@@ -17,11 +17,11 @@
 
 ## Un récit, et des généalogies
 
-Le texte nomme Ḥūř dans deux sortes de textes. ==Un récit==, où il monte sur la colline avec [[Moshèh]] et [[ʾAhăřon]]. ==Des généalogies==, où il est le grand-père de [[Betsalʾel|Bətsalʾél]], de la tribu de [[Yehudah|Yəhūdāh]]. ==Le texte ne dit pas s'il s'agit d'un seul homme.== Les deux portraits sont donc donnés l'un après l'autre.
+Le texte nomme Ḥūř dans deux sortes de textes. ==Un récit==, où il monte sur la colline avec [[Moshèh]] et [[ʾAhăřon]]. ==Des généalogies==, où il est le grand-père de [[Betsalʾel|BətsalʾÉl]], de la tribu de [[Yehudah|Yəhūdāh]]. ==Le texte ne dit pas s'il s'agit d'un seul homme.== Les deux portraits sont donc donnés l'un après l'autre.
 
 ### Celui qui tient les mains
 
-Au désert, [[ʿĂmāléq]] attaque. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] descend combattre dans la plaine. [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] et Ḥūř montent au sommet de la colline (*Exode* 17:10). Tant que [[Mosheh|Moshèh]] tient les mains levées, [[Yisraʾel|Yisřāʾél]] l'emporte ; quand il les baisse, [[ʿAmaleq|ʿĂmāléq]] l'emporte. Et ses mains deviennent ==lourdes== — *kəvédīm*, de la racine de la **kāvōd**.
+Au désert, [[ʿĂmāléq]] attaque. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] descend combattre dans la plaine. [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] et Ḥūř montent au sommet de la colline (*Exode* 17:10). Tant que [[Mosheh|Moshèh]] tient les mains levées, [[Yisraʾel|YisřāʾÉl]] l'emporte ; quand il les baisse, [[ʿAmaleq|ʿĂmāléq]] l'emporte. Et ses mains deviennent ==lourdes== — *kəvédīm*, de la racine de la **kāvōd**.
 
 On prend une pierre, on la met sous lui, il s'assoit. « *Et [[ʾAharon|ʾAhăřon]] et Ḥūř soutenaient ses mains, l'un d'un côté, l'autre de l'autre ; et ses mains furent* **ʾĕmūnāh** *jusqu'au coucher du soleil* » (*wa-yəhī yādāw ʾĕmūnāh ʿad boʾ ha-shāmèsh* / וַיְהִי יָדָיו אֱמוּנָה עַד בֹּא הַשָּׁמֶשׁ), *Exode* 17:12.
 
@@ -35,13 +35,13 @@ Quand [[Mosheh|Moshèh]] monte sur la montagne avec [[Yehoshuaʿ-fils-de-Nun|Yə
 
 ### Le grand-père du bâtisseur
 
-Quand **YHWH** désigne le bâtisseur du *Mishkān*, il l'appelle par son **shém**, et remonte jusqu'à son grand-père : « *vois, j'ai appelé par le* **shém** [[Betsalʾel|Bətsalʾél]]*, fils d'[[ʾUri-fils-de-Ḥur|ʾŪřī]], fils de Ḥūř, de la tribu de [[Yehudah|Yəhūdāh]]* » (*Exode* 31:2). La formule revient deux fois encore (35:30 ; 38:22), et *2 Chroniques* 1:5 la reprend pour l'autel de bronze. Son fils est [[ʾUri-fils-de-Ḥur|ʾŪřī]].
+Quand **YHWH** désigne le bâtisseur du *Mishkān*, il l'appelle par son **shém**, et remonte jusqu'à son grand-père : « *vois, j'ai appelé par le* **shém** [[Betsalʾel|BətsalʾÉl]]*, fils d'[[ʾUri-fils-de-Ḥur|ʾŪřī]], fils de Ḥūř, de la tribu de [[Yehudah|Yəhūdāh]]* » (*Exode* 31:2). La formule revient deux fois encore (35:30 ; 38:22), et *2 Chroniques* 1:5 la reprend pour l'autel de bronze. Son fils est [[ʾUri-fils-de-Ḥur|ʾŪřī]].
 
 Les *Chroniques* lui donnent une ascendance. *1 Chroniques* 2:19-20 le fait naître d'un [[Kalev-fils-de-Ḥetsron|Kālév]], fils de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], et d'[[ʾEfratah|ʾÈfřāth]] — on ne sait pas si ce [[Kālév]] est aussi le fils de [[Yefunneh-pere-de-Kalev|Yəfunnèh]], l'un des douze envoyés. *1 Chroniques* 4:1 le compte parmi les fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Et les fils de ce Ḥūř, ==premier-né d'[[ʾEfratah|ʾÈfřāthāh]]==, sont les pères de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] et de [[Beit-Leḥem|Béth Lèḥèm]] (*1 Chroniques* 2:50-51 ; 4:4).
 
 ### La question qui reste ouverte
 
-Est-ce le même homme que celui de la colline ? ==Le texte ne le dit pas.== Il ne donne au Ḥūř d'*Exode* 17 et 24 ni père ni tribu, et il ne fait faire aucun geste au grand-père de [[Betsalʾel|Bətsalʾél]].
+Est-ce le même homme que celui de la colline ? ==Le texte ne le dit pas.== Il ne donne au Ḥūř d'*Exode* 17 et 24 ni père ni tribu, et il ne fait faire aucun geste au grand-père de [[Betsalʾel|BətsalʾÉl]].
 
 Flavius Josèphe, à la fin du premier siècle, fait de Ḥūř le mari de [[Miryam-sœur-de-Mosheh|Miřyām]]. Le Midrash et Rachi en font son fils : ils disent qu'[[ʾEfratah|ʾÈfřāth]], la femme de [[Kalev-fils-de-Ḥetsron|Kālév]], est un autre nom de [[Miryam-sœur-de-Mosheh|Miřyām]]. ==Ce sont des traditions, et le texte n'en porte aucune.==
 
@@ -49,9 +49,9 @@ Flavius Josèphe, à la fin du premier siècle, fait de Ḥūř le mari de [[Mir
 
 Ceux de la colline : [[Moshèh]], [[ʾAhăřon]], et [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] dans la plaine. L'adversaire : [[ʿĂmāléq]].
 
-Sa lignée, selon *Exode* 31:2 : [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Betsalʾel|Bətsalʾél]]. Selon les *Chroniques* : [[Kālév]].
+Sa lignée, selon *Exode* 31:2 : [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Betsalʾel|BətsalʾÉl]]. Selon les *Chroniques* : [[Kālév]].
 
-Le même **shém** : [[Ḥur-melekh-de-Midyan|Ḥūř]], l'un des cinq **məlākhīm** de [[Midyan|Midyān]]. Un autre [[Ḥur-pere-de-Refayah|Ḥūř]] encore est le père de [[Refayah-fils-de-Ḥur|Řəfāyāh]], chef d'un demi-district de [[Yerushalayim|Yəřūshālayim]] au retour d'exil (*Néhémie* 3:9).
+Le même **shém** : [[Ḥur-melekh-de-Midyan|Ḥūř]], l'un des cinq **məlākhīm** de [[Midyan|Midyān]]. Un autre [[Ḥur-pere-de-Refayah|Ḥūř]] encore est le père de [[Refayah-fils-de-Ḥur|ŘəfāYāh]], chef d'un demi-district de [[Yerushalayim|Yəřūshālayim]] au retour d'exil (*Néhémie* 3:9).
 
 **ʾĕmūnāh**, pour les mains qui tiennent. **kāvōd**, pour leur poids.
 
@@ -61,7 +61,7 @@ Trois autres personnes le portent.
 
 - [[Ḥur-melekh-de-Midyan|Ḥūř, mèlèkh de Midyān]]
 - [[Ḥur-pere-de-l-intendant|Ḥūř, père de l'intendant]]
-- [[Ḥur-pere-de-Refayah|Ḥūř, père de Řəfāyāh]]
+- [[Ḥur-pere-de-Refayah|Ḥūř, père de ŘəfāYāh]]
 
 ## D'où nous le savons
 

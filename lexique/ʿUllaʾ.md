@@ -15,7 +15,7 @@
 
 ## Un père qui arrive sans prévenir
 
-La liste de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] avance de père en fils. Tout à coup elle dit : « *et les fils de ʿUllāʾ : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] et [[Ritsyaʾ|Řitsyāʾ]]* » (*1 Chroniques* 7:39). Or personne n'a encore parlé de ʿUllāʾ.
+La liste de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] avance de père en fils. Tout à coup elle dit : « *et les fils de ʿUllāʾ : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]] et [[Ritsyaʾ|Řitsyāʾ]]* » (*1 Chroniques* 7:39). Or personne n'a encore parlé de ʿUllāʾ.
 
 Peut-être son nom est-il tombé plus haut, quand on recopiait. Peut-être aussi est-ce une autre façon d'écrire un nom déjà donné, par exemple [[Shuʿal|Shūʿāl]] (*1 Chroniques* 7:36). Le texte ne permet pas de choisir.
 
@@ -23,7 +23,7 @@ Le verset suivant parle de tous ces hommes ensemble : des chefs de famille, fort
 
 ## Voir aussi
 
-Ses fils : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] et [[Ritsyaʾ|Řitsyāʾ]].
+Ses fils : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]] et [[Ritsyaʾ|Řitsyāʾ]].
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 L'(*odunē* / ὀδύνη) est la douleur, celle du corps ou celle du chagrin. Un auteur grec prévient que d'une petite *odunē* peut sortir une grande souffrance.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour lui-même : « *j'ai une grande tristesse, et une* odunē *incessante dans mon* **lév** » (*Romains* 9:2). Il pense à ses frères de naissance, le peuple d'[[Yisraʾel|Yisřāʾél]].
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour lui-même : « *j'ai une grande tristesse, et une* odunē *incessante dans mon* **lév** » (*Romains* 9:2). Il pense à ses frères de naissance, le peuple d'[[Yisraʾel|YisřāʾÉl]].
 
 L'autre emploi y joint l'image d'une pointe. Certains, pris par l'amour de l'argent, se sont égarés, « *et ils se sont transpercés eux-mêmes de beaucoup* d'odunai » (*1 Timothée* 6:10). ==La blessure, ici, on se la fait soi-même.==
 

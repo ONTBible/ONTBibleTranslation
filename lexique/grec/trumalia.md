@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un trou usé dans la matière : (*trumalia* / τρυμαλιά), d'un verbe qui veut dire « user ». Les Grecs l'ont dit de la maille d'un filet et du trou de l'aiguille. La Septante, la traduction grecque de la Bible hébraïque, s'en sert pour une fente de rocher, là où [[Yirmeyahu|Yiřməyāhū]] doit cacher une ceinture (*Jérémie* 13:4).
+Un trou usé dans la matière : (*trumalia* / τρυμαλιά), d'un verbe qui veut dire « user ». Les Grecs l'ont dit de la maille d'un filet et du trou de l'aiguille. La Septante, la traduction grecque de la Bible hébraïque, s'en sert pour une fente de rocher, là où [[Yirmeyahu|YiřməYāhū]] doit cacher une ceinture (*Jérémie* 13:4).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à ses disciples : « *Il est plus facile à un chameau de passer par la* trumalias *de l'aiguille qu'à un riche d'entrer dans le règne* d'**ʾĔlohīm** » (*Marc* 10:25). ==Le même mot va d'un creux de rocher à un trou d'aiguille.==
 

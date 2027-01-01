@@ -13,7 +13,7 @@ Un marin qui connaît la mer, un artisan qui connaît son métier : le grec l'ap
 
 Il ne paraît qu'une fois, dans une question : « *Qui est sage et* epistēmōn *parmi vous ? Qu'il montre, par sa belle conduite, ses œuvres dans la douceur de la sagesse* » (*Jacques* 3:13). Celui qui s'y connaît est prié de le faire voir.
 
-L'hébreu joint déjà ces deux qualités dans *Deutéronome* 4:6 : les peuples diront d'[[Yisraʾel|Yisřāʾél]] que c'est un peuple « *sage et qui discerne* ». La Septante, la traduction grecque, y emploie *epistēmōn*.
+L'hébreu joint déjà ces deux qualités dans *Deutéronome* 4:6 : les peuples diront d'[[Yisraʾel|YisřāʾÉl]] que c'est un peuple « *sage et qui discerne* ». La Septante, la traduction grecque, y emploie *epistēmōn*.
 
 ## D'où nous le savons
 

@@ -15,7 +15,7 @@
 
 ## Un portier et lui
 
-Deux Shallūm sont relevés pour avoir épousé des étrangères. [[Shallum-portier-marie-à-une-etrangere|L'un]] garde les portes du Temple (*Esdras* 10:24). L'autre est celui-ci, vingt-cinquième de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). Le nom est un des plus courants de la Bible : treize hommes le portent, dont [[Shallum-fils-de-Yavesh|Shallūm]], un **mèlèkh** de [[Yisraʾel|Yisřāʾél]], un roi qui n'a régné qu'un mois (*2 Rois* 15:13).
+Deux Shallūm sont relevés pour avoir épousé des étrangères. [[Shallum-portier-marie-à-une-etrangere|L'un]] garde les portes du Temple (*Esdras* 10:24). L'autre est celui-ci, vingt-cinquième de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). Le nom est un des plus courants de la Bible : treize hommes le portent, dont [[Shallum-fils-de-Yavesh|Shallūm]], un **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], un roi qui n'a régné qu'un mois (*2 Rois* 15:13).
 
 ## Le même nom
 
@@ -23,15 +23,15 @@ Douze autres personnes le portent.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, fils de Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, fils de Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, oncle de Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, oncle de YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, portier marié à une étrangère]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, père de Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, père de Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, père de MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, père de YəḥizqiYYāhū]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, fils de Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, fils de Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, fils de Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, fils de Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, fils de Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, fils de YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, fils de Yāvésh]]
 
 ## D'où nous le savons

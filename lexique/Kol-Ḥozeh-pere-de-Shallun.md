@@ -23,7 +23,7 @@ Son fils : [[Shallun|Shallūn]].
 
 Une autre personne le porte.
 
-- [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh, fils de Ḥăzāyāh]]
+- [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh, fils de ḤăzāYāh]]
 
 ## D'où nous le savons
 

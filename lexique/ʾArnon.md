@@ -20,13 +20,13 @@ Une telle entaille fait une bonne frontière : « *l'ʾAřnōn est la limite de
 
 ## Le jour où l'on passe
 
-[[Yisraʾel|Yisřāʾél]] a contourné [[Moʾav|Mōʾāv]]. Devant lui, au-delà de la gorge, règne [[Siḥon|Sīḥōn]]. **YHWH** dit : « *Levez-vous, partez, passez le torrent de l'ʾAřnōn* » (*Deutéronome* 2:24). [[Siḥon|Sīḥōn]] est battu, et son pays est pris, de l'ʾAřnōn jusqu'au [[Yabboq]], un autre torrent plus au septentrion (*Nombres* 21:24).
+[[Yisraʾel|YisřāʾÉl]] a contourné [[Moʾav|Mōʾāv]]. Devant lui, au-delà de la gorge, règne [[Siḥon|Sīḥōn]]. **YHWH** dit : « *Levez-vous, partez, passez le torrent de l'ʾAřnōn* » (*Deutéronome* 2:24). [[Siḥon|Sīḥōn]] est battu, et son pays est pris, de l'ʾAřnōn jusqu'au [[Yabboq]], un autre torrent plus au septentrion (*Nombres* 21:24).
 
 C'est aussi là que [[Balaq|Bālāq]], inquiet, vient au-devant de [[Bilʿam|Bilʿām]] (*Nombres* 22:36).
 
 ## Trois cents ans après
 
-Le roi d'[[ʿAmmon|ʿAmmōn]] réclame cette terre. [[Yiftaḥ|Yiftāḥ]] lui répond que [[Yisraʾel|Yisřāʾél]] habite les villes au bord de l'ʾAřnōn depuis trois cents ans : « *pourquoi ne les avez-vous pas reprises pendant ce temps-là ?* » (*Juges* 11:26).
+Le roi d'[[ʿAmmon|ʿAmmōn]] réclame cette terre. [[Yiftaḥ|Yiftāḥ]] lui répond que [[Yisraʾel|YisřāʾÉl]] habite les villes au bord de l'ʾAřnōn depuis trois cents ans : « *pourquoi ne les avez-vous pas reprises pendant ce temps-là ?* » (*Juges* 11:26).
 
 La terre changera encore de mains. Le roi [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], de [[Moʾav|Mōʾāv]], a fait graver sur une pierre : « j'ai fait la route de l'ʾAřnōn ». Cette pierre est aujourd'hui à Paris, au musée du Louvre.
 

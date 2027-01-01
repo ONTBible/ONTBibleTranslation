@@ -15,7 +15,7 @@ Ici, les deux emplois parlent du même voyage. À la mort de [[Yeshuaʿ-de-Natsr
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle ce voyage dans un discours. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], relevé d'entre les morts, « *s'est fait voir pendant de nombreux jours à ceux qui étaient* sunanabasin *avec lui du* [[Galil|Gālīl]] *à* [[Yerushalayim|Yəřūshālayim]], *ceux qui sont maintenant ses témoins auprès du peuple* » (*Actes* 13:31). ==Les témoins sont ceux qui ont fait la montée.==
 
-La Septante, la traduction grecque de la Bible hébraïque, a le même verbe à la sortie de [[Mitsrayim|Mitsřayim]], pour la foule mêlée qui monte avec les fils d'[[Yisraʾel|Yisřāʾél]] (*Exode* 12:38).
+La Septante, la traduction grecque de la Bible hébraïque, a le même verbe à la sortie de [[Mitsrayim|Mitsřayim]], pour la foule mêlée qui monte avec les fils d'[[Yisraʾel|YisřāʾÉl]] (*Exode* 12:38).
 
 ## D'où nous le savons
 

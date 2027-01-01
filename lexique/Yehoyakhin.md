@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Yəhōyākhīn* / יְהוֹיָכִין). Le nom veut dire « **YHWH** établit, rend solide ». On l'appelle aussi Yəkhonyāh, ou Konyāhū. Ce sont les mêmes éléments, dans un autre ordre.
+(*Yəhōyākhīn* / יְהוֹיָכִין). Le nom veut dire « **YHWH** établit, rend solide ». On l'appelle aussi YəkhonYāh, ou KonYāhū. Ce sont les mêmes éléments, dans un autre ordre.
 
 ## Il sort de la ville
 
@@ -23,13 +23,13 @@ La ville n'est pas brûlée cette fois-là. Mais le vainqueur prend les trésors
 
 ## L'anneau arraché
 
-[[Yirmeyahu|Yiřməyāhū]], le **nāvīʾ**, avait dit cette fin. Un roi porte à la main un anneau gravé qui lui sert de signature. **YHWH** déclare : même si Konyāhū était « *un sceau à ma main droite* », je t'arracherais de là (*Jérémie* 22:24). Il mourra dans un pays où il n'est pas né.
+[[Yirmeyahu|YiřməYāhū]], le **nāvīʾ**, avait dit cette fin. Un roi porte à la main un anneau gravé qui lui sert de signature. **YHWH** déclare : même si KonYāhū était « *un sceau à ma main droite* », je t'arracherais de là (*Jérémie* 22:24). Il mourra dans un pays où il n'est pas né.
 
-À [[Yerushalayim|Yəřūshālayim]], certains espèrent encore. Un homme du nom de [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] promet son retour avant deux ans (*Jérémie* 28:3-4). [[Yirmeyahu|Yiřməyāhū]] dit que c'est faux. Yəhōyākhīn ne revient pas.
+À [[Yerushalayim|Yəřūshālayim]], certains espèrent encore. Un homme du nom de [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] promet son retour avant deux ans (*Jérémie* 28:3-4). [[Yirmeyahu|YiřməYāhū]] dit que c'est faux. Yəhōyākhīn ne revient pas.
 
 ## On compte les années d'après lui
 
-Les gens de [[Yehudah|Yəhūdāh]] emmenés à [[Bavel|Bāvèl]] prennent son départ comme point de repère. [[Yeḥezqeʾl|Yəḥèzqéʾl]] date sa première vision de « *la cinquième année de l'exil du **mèlèkh** Yōyākhīn* » (*Ézéchiel* 1:2). Dans *Esther* 2:6, on se souvient encore de ceux qui sont partis avec lui.
+Les gens de [[Yehudah|Yəhūdāh]] emmenés à [[Bavel|Bāvèl]] prennent son départ comme point de repère. [[Yeḥezqeʾl|YəḥèzqÉʾl]] date sa première vision de « *la cinquième année de l'exil du **mèlèkh** Yōyākhīn* » (*Ézéchiel* 1:2). Dans *Esther* 2:6, on se souvient encore de ceux qui sont partis avec lui.
 
 ## La porte s'ouvre
 
@@ -39,15 +39,15 @@ Trente-sept ans après son départ, un nouveau **mèlèkh** règne à [[Bavel|B�
 
 ## Sa descendance
 
-Son fils [[Sheʾaltiʾel|Shəʾaltīʾél]] est né dans cette famille en exil (*1 Chroniques* 3:17). Plus tard, [[Zerubbavel|Zəřubbāvèl]], fils de [[Sheʾaltiʾel|Shəʾaltīʾél]], gouverne [[Yehudah|Yəhūdāh]] au retour. **YHWH** lui dit : « *Je ferai de toi comme un sceau* » (*Aggée* 2:23). C'est le mot même qui avait été dit contre Yəhōyākhīn.
+Son fils [[Sheʾaltiʾel|ShəʾaltīʾÉl]] est né dans cette famille en exil (*1 Chroniques* 3:17). Plus tard, [[Zerubbavel|Zəřubbāvèl]], fils de [[Sheʾaltiʾel|ShəʾaltīʾÉl]], gouverne [[Yehudah|Yəhūdāh]] au retour. **YHWH** lui dit : « *Je ferai de toi comme un sceau* » (*Aggée* 2:23). C'est le mot même qui avait été dit contre Yəhōyākhīn.
 
-L'Évangile de *Matthieu* nomme Yəkhonyāh parmi les ancêtres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 1:11-12).
+L'Évangile de *Matthieu* nomme YəkhonYāh parmi les ancêtres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 1:11-12).
 
 ## En grec
 
 *i-é-kho-NI-as* — on appuie sur *NI*.
 
-*Matthieu* l'appelle (*Iekhonias* / Ἰεχονίας). Ce n'est pas *Yəhōyākhīn* qu'on y reconnaît, mais son autre nom, *Yəkhonyāh*. Les sons y sont dans le même ordre : *Ie-khon-ia*.
+*Matthieu* l'appelle (*Iekhonias* / Ἰεχονίας). Ce n'est pas *Yəhōyākhīn* qu'on y reconnaît, mais son autre nom, *YəkhonYāh*. Les sons y sont dans le même ordre : *Ie-khon-ia*.
 
 Le *h* de la fin n'est pas écrit. Un *s* termine le nom et permet de le décliner : *Iekhonian* en *Matthieu* 1:11, *Iekhonias* au verset suivant.
 
@@ -55,7 +55,7 @@ Le *h* de la fin n'est pas écrit. Un *s* termine le nom et permet de le déclin
 
 Ses parents : [[Yehoyaqim|Yəhōyāqīm]] son père et [[Neḥushtaʾ|Nəḥushtāʾ]] sa mère.
 
-Ses enfants : [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh]] et [[Sheʾaltiʾel|Shəʾaltīʾél]].
+Ses enfants : [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|TsidqiYYāh]] et [[Sheʾaltiʾel|ShəʾaltīʾÉl]].
 
 ## D'où nous le savons
 

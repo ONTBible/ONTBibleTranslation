@@ -11,7 +11,7 @@
 
 Une voiture tirée par des chevaux : l'(*harma* / ἅρμα) est le char, surtout celui de la guerre, mais aussi celui de la course et celui du voyage.
 
-C'est en voyage qu'on le rencontre : [[Le-ministre-venu-de-Kush|le ministre venu de Kūsh]] rentre de [[Yerushalayim|Yəřūshālayim]], « *assis sur son* harmatos, *et il lisait le* **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] » (*Actes* 8:28). La **Řūaḥ** envoie [[Filippos-un-des-Sept|Filippos]] rejoindre ce char. Il y monte, et plus loin le char s'arrête près de l'eau.
+C'est en voyage qu'on le rencontre : [[Le-ministre-venu-de-Kush|le ministre venu de Kūsh]] rentre de [[Yerushalayim|Yəřūshālayim]], « *assis sur son* harmatos, *et il lisait le* **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] » (*Actes* 8:28). La **Řūaḥ** envoie [[Filippos-un-des-Sept|Filippos]] rejoindre ce char. Il y monte, et plus loin le char s'arrête près de l'eau.
 
 L'autre char fait la guerre, et on ne fait que l'entendre : les ailes des sauterelles font un bruit « *comme un bruit* d'harmatōn *à nombreux chevaux courant au combat* » (*Apocalypse* 9:9).
 

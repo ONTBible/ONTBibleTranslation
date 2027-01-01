@@ -22,13 +22,13 @@ Dans la Septante, la vieille traduction grecque, *ekballō* est ==le verbe ordin
 
 *Gāřash* dit qu'on est mis hors d'un lieu ==auquel on appartenait==. [[Qayin]] : « *voici, tu m'as chassé aujourd'hui* » (*hén géřashtā ʾothī ha-yōm* / הֵן גֵּרַשְׁתָּ אֹתִי הַיּוֹם), *Genèse* 4:14. [[Sarah|Sāřāh]] : « *chasse cette servante et son fils* » (*gāřésh hā-ʾāmāh ha-zoʾth wə-ʾèth bənāh* / גָּרֵשׁ הָאָמָה הַזֹּאת וְאֶת בְּנָהּ), *Genèse* 21:10 — que *Galates* 4:30 cite avec le même verbe grec. Et la femme répudiée s'appelle « *une **ʾishshāh** chassée de son **ʾīsh*** » (*ʾishshāh gəřūshāh mé-ʾīshāh* / אִשָּׁה גְּרוּשָׁה מֵאִישָׁהּ), *Lévitique* 21:7.
 
-Le même verbe fait sortir [[Yisraʾel|Yisřāʾél]] de [[Mitsrayim|Mitsřayim]] : « *chasser, il vous chassera d'ici* » (*gāřésh yəgāřésh ʾèthkhèm mi-zèh* / גָּרֵשׁ יְגָרֵשׁ אֶתְכֶם מִזֶּה), *Exode* 11:1. Le verbe redoublé dit la certitude. ==Il ne dit pas si l'on perd sa place ou si l'on est libéré : il dit qu'on est mis dehors.==
+Le même verbe fait sortir [[Yisraʾel|YisřāʾÉl]] de [[Mitsrayim|Mitsřayim]] : « *chasser, il vous chassera d'ici* » (*gāřésh yəgāřésh ʾèthkhèm mi-zèh* / גָּרֵשׁ יְגָרֵשׁ אֶתְכֶם מִזֶּה), *Exode* 11:1. Le verbe redoublé dit la certitude. ==Il ne dit pas si l'on perd sa place ou si l'on est libéré : il dit qu'on est mis dehors.==
 
 ### Le pneuma qui jette au désert
 
 Marc emploie le verbe pour les *daimonia* qu'on chasse (*Marc* 1:34). Et quelques versets plus haut, pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui-même : « *et aussitôt le* pneuma *le jette au désert* » (*kai euthus to pneuma auton ekballei eis tēn erēmon* / καὶ εὐθὺς τὸ πνεῦμα αὐτὸν ἐκβάλλει εἰς τὴν ἔρημον), *Marc* 1:12.
 
-Matthieu et Luc racontent la même scène avec des verbes plus doux : il fut « *conduit* » au désert (*Matthieu* 4:1), il y était « *mené* » (*Luc* 4:1). Marc garde le verbe rude, celui que la Septante emploie quand Yisřāʾél est *chassé* de Mitsřayim (*Exode* 12:39) — et ce jour-là aussi, ==celui qu'on met dehors se retrouve au désert==. Marc ne fait pas le rapprochement lui-même. Il ne dit pas non plus si c'est une contrainte ou un envoi, et l'ONT ne tranche pas.
+Matthieu et Luc racontent la même scène avec des verbes plus doux : il fut « *conduit* » au désert (*Matthieu* 4:1), il y était « *mené* » (*Luc* 4:1). Marc garde le verbe rude, celui que la Septante emploie quand YisřāʾÉl est *chassé* de Mitsřayim (*Exode* 12:39) — et ce jour-là aussi, ==celui qu'on met dehors se retrouve au désert==. Marc ne fait pas le rapprochement lui-même. Il ne dit pas non plus si c'est une contrainte ou un envoi, et l'ONT ne tranche pas.
 
 ## D'où nous le savons
 

@@ -1,4 +1,4 @@
-# ʿĂzařyāh, fils de Yəhōshāfāt cité en premier
+# ʿĂzařYāh, fils de Yəhōshāfāt cité en premier
 
 ## Prononciation
 
@@ -10,34 +10,34 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה) veut dire « **YHWH** a aidé ».
+(*ʿĂzařYāh* / עֲזַרְיָה) veut dire « **YHWH** a aidé ».
 
 ## Des cadeaux et des villes
 
-Le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] a sept fils. L'aîné, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], reçoit le royaume. Les six autres reçoivent de l'argent, de l'or, des objets précieux et des villes fortifiées en [[Yehudah|Yəhūdāh]]. ʿĂzařyāh est le premier nommé des six (*2 Chroniques* 21:2-3).
+Le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] a sept fils. L'aîné, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], reçoit le royaume. Les six autres reçoivent de l'argent, de l'or, des objets précieux et des villes fortifiées en [[Yehudah|Yəhūdāh]]. ʿĂzařYāh est le premier nommé des six (*2 Chroniques* 21:2-3).
 
-Leur père meurt. ==Dès que [[Yoram-fils-de-Yehoshafat|Yəhōřām]] est bien installé, il tue tous ses frères par l'épée== (*2 Chroniques* 21:4). Le texte ne dit pas pourquoi. On n'a aucun autre détail sur la mort de ʿĂzařyāh.
+Leur père meurt. ==Dès que [[Yoram-fils-de-Yehoshafat|Yəhōřām]] est bien installé, il tue tous ses frères par l'épée== (*2 Chroniques* 21:4). Le texte ne dit pas pourquoi. On n'a aucun autre détail sur la mort de ʿĂzařYāh.
 
 ## Voir aussi
 
 Sa maison : [[Yehoshafat|Yəhōshāfāt]] son père.
 
-Ses frères : [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]], [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]], [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]] et [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū]].
+Ses frères : [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl]], [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh]], [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl]] et [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū]].
 
 ## Le même nom
 
 Dix autres personnes le portent.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, compagnon de Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, fils d'ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, fils d'ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, fils de Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, fils de Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, fils de Yəhōshāfāt cité en quatrième]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, fils de Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, qui bâtit près de sa maison]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, qui explique la tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, qui revient avec Zəřubbāvèl]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, compagnon de DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, fils d'ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, fils d'ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, fils de Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, fils de Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, fils de Yəhōshāfāt cité en quatrième]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, fils de ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, qui bâtit près de sa maison]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, qui explique la tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, qui revient avec Zəřubbāvèl]]
 
 ## D'où nous le savons
 

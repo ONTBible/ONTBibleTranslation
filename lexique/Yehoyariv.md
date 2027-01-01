@@ -15,7 +15,7 @@
 
 ## Le premier nom tiré
 
-Vingt-quatre familles de **kohănīm** attendent. Elles serviront toutes dans la maison de **YHWH**, mais il faut un ordre. Pour que personne ne soit favorisé, on tire au sort. « *Le premier sort sortit pour Yəhōyāřīv* » (*1 Chroniques* 24:7). [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] l'écrit en haut de sa liste. Après le retour de [[Bavel|Bāvèl]], le même nom, un peu raccourci en [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]], est encore porté par une famille de **kohănīm** (*Néhémie* 12:19).
+Vingt-quatre familles de **kohănīm** attendent. Elles serviront toutes dans la maison de **YHWH**, mais il faut un ordre. Pour que personne ne soit favorisé, on tire au sort. « *Le premier sort sortit pour Yəhōyāřīv* » (*1 Chroniques* 24:7). [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh]] l'écrit en haut de sa liste. Après le retour de [[Bavel|Bāvèl]], le même nom, un peu raccourci en [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]], est encore porté par une famille de **kohănīm** (*Néhémie* 12:19).
 
 ## D'où nous le savons
 

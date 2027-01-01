@@ -11,7 +11,7 @@
 
 ## Après la bataille
 
-[[ʿAmaleq|ʿĂmāléq]] est venu attaquer [[Yisraʾel|Yisřāʾél]] à [[Refidim|Řəfīdīm]]. Tout le jour, [[Mosheh|Moshèh]] s'est tenu en haut de la colline, le bâton d'**ʾĔlohīm** à la main. Le soir, la bataille est gagnée.
+[[ʿAmaleq|ʿĂmāléq]] est venu attaquer [[Yisraʾel|YisřāʾÉl]] à [[Refidim|Řəfīdīm]]. Tout le jour, [[Mosheh|Moshèh]] s'est tenu en haut de la colline, le bâton d'**ʾĔlohīm** à la main. Le soir, la bataille est gagnée.
 
 « [[Mosheh|Moshèh]] *bâtit un autel, et il appela son* **shém** *YHWH Nissī* » (*YHWH Nissī* / יְהוָה נִסִּי), *Exode* 17:15.
 

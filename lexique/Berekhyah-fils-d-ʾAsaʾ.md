@@ -1,4 +1,4 @@
-# Bèřèkhyāh, fils d'ʾĀsāʾ
+# BèřèkhYāh, fils d'ʾĀsāʾ
 
 ## Prononciation
 
@@ -10,13 +10,13 @@
 
 ## Le **Shém**
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה) veut dire « Yāh bénit ». *Yāh* est une forme courte de **YHWH**.
+(*BèřèkhYāh* / בֶּרֶכְיָה) veut dire « Yāh bénit ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le village des chanteurs
 
-Bèřèkhyāh ferme la liste des [[Lewi|Ləwiyyim]], avant celle des portiers. Le verset finit par ces mots : « *qui habite dans les villages de [[Netofah|Nətofāthī]]* » (*1 Chroniques* 9:16). Ils peuvent parler de lui, ou de son grand-père [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
+BèřèkhYāh ferme la liste des [[Lewi|Ləwiyyim]], avant celle des portiers. Le verset finit par ces mots : « *qui habite dans les villages de [[Netofah|Nətofāthī]]* » (*1 Chroniques* 9:16). Ils peuvent parler de lui, ou de son grand-père [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
 
-Des chanteurs habitaient ces villages. Le jour où l'on fête la muraille de [[Yerushalayim|Yəřūshālayim]] enfin rebâtie, on va les chercher jusque-là (*Néhémie* 12:28). Le verset ne dit pas si Bèřèkhyāh chantait.
+Des chanteurs habitaient ces villages. Le jour où l'on fête la muraille de [[Yerushalayim|Yəřūshālayim]] enfin rebâtie, on va les chercher jusque-là (*Néhémie* 12:28). Le verset ne dit pas si BèřèkhYāh chantait.
 
 ## Voir aussi
 
@@ -26,9 +26,9 @@ Sa maison : [[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]] son père.
 
 Trois autres personnes le portent.
 
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh, fils de Məshézavʾél]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh, fils de Zəřubbāvèl]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh, fils de ʿIddōʾ]]
+- [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh, fils de MəshézavʾÉl]]
+- [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh, fils de Zəřubbāvèl]]
+- [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh, fils de ʿIddōʾ]]
 
 ## D'où nous le savons
 

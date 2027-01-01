@@ -6,9 +6,9 @@
 
 ## Ce que le mot dit
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] est de service au Temple. Il fait son office de **kohén** « *au tour de son groupe*, enanti d'**ʾĔlohīm** » (*Luc* 1:8). Le mot (*enanti* / ἔναντι) veut dire « devant », « en présence de ».
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] est de service au Temple. Il fait son office de **kohén** « *au tour de son groupe*, enanti d'**ʾĔlohīm** » (*Luc* 1:8). Le mot (*enanti* / ἔναντι) veut dire « devant », « en présence de ».
 
-La Septante, la traduction grecque de la Bible hébraïque, l'écrit surtout là où l'hébreu dit la face : (*pānīm* / פָּנִים | *enanti* / ἔναντι), 151 fois sur 189 emplois comparés. Le service de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] se fait donc, comme dirait l'hébreu, à la face d'**ʾĔlohīm**.
+La Septante, la traduction grecque de la Bible hébraïque, l'écrit surtout là où l'hébreu dit la face : (*pānīm* / פָּנִים | *enanti* / ἔναντι), 151 fois sur 189 emplois comparés. Le service de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] se fait donc, comme dirait l'hébreu, à la face d'**ʾĔlohīm**.
 
 L'autre emploi regarde à l'intérieur. [[Shimʿon-le-magicien|Shimʿōn]], le magicien, a offert de l'argent pour pouvoir donner la **Řūaḥ**. [[Kefaʾ|Kéfāʾ]] lui répond : « *ton* **lév** *n'est pas droit* enanti d'**ʾĔlohīm** » (*Actes* 8:21).
 

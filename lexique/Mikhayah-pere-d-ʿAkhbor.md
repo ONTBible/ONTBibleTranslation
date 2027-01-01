@@ -1,4 +1,4 @@
-# Mīkhāyāh, père d'ʿAkhbōř
+# MīkhāYāh, père d'ʿAkhbōř
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Mīkhāyāh* / מִיכָיָה). Le nom est une question : « Qui est comme Yāh ? » *Yāh* est une forme courte de **YHWH**.
+(*MīkhāYāh* / מִיכָיָה). Le nom est une question : « Qui est comme Yāh ? » *Yāh* est une forme courte de **YHWH**.
 
 ## Un nom, deux orthographes
 
-Mīkhāyāh paraît derrière son fils [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], l'un des cinq hommes envoyés chez [[Ḥuldah|Ḥuldāh]] par [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Rois* 22:12).
+MīkhāYāh paraît derrière son fils [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], l'un des cinq hommes envoyés chez [[Ḥuldah|Ḥuldāh]] par [[Yoʾshiyyahu|YoʾshiYYāhū]] (*2 Rois* 22:12).
 
 Le livre des *Chroniques* raccourcit son nom en Mīkhāh, et il appelle son fils [[ʿAkhbor-fils-de-Mikhayah|ʿAvdōn]] (*2 Chroniques* 34:20). Mīkhāh est la même question, sans le nom de **YHWH** écrit à la fin. Du père, on ne sait rien de plus : ni sa ville, ni son métier.
 
@@ -25,7 +25,7 @@ Son fils : [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]].
 
 Une autre personne le porte.
 
-- [[Mikhayah-joueur-de-trompette-à-la-fête|Mīkhāyāh, joueur de trompette à la fête]]
+- [[Mikhayah-joueur-de-trompette-à-la-fête|MīkhāYāh, joueur de trompette à la fête]]
 
 ## D'où nous le savons
 

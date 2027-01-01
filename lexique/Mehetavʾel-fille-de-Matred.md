@@ -1,4 +1,4 @@
-# Məhétavʾél, fille de Matřéd
+# MəhétavʾÉl, fille de Matřéd
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Məhétavʾél* / מְהֵיטַבְאֵל). Le nom veut dire « **ʾÉl** fait du bien ». On y reconnaît la famille du mot **tōv**.
+(*MəhétavʾÉl* / מְהֵיטַבְאֵל). Le nom veut dire « **ʾÉl** fait du bien ». On y reconnaît la famille du mot **tōv**.
 
 ## La seule épouse de la liste
 
-Huit rois d'[[ʾEdom|ʾĔdōm]] se suivent dans *Genèse* 36. Pour sept d'entre eux, aucune femme n'est nommée. Le huitième, [[Hadad-mari-de-Mehetavʾel|Hădad]], habite la ville de [[Paʿu|Pāʿū]], et le texte ajoute : « *le **shém** de sa **ʾishshāh** était Məhétavʾél* » (*Genèse* 36:39).
+Huit rois d'[[ʾEdom|ʾĔdōm]] se suivent dans *Genèse* 36. Pour sept d'entre eux, aucune femme n'est nommée. Le huitième, [[Hadad-mari-de-Mehetavʾel|Hădad]], habite la ville de [[Paʿu|Pāʿū]], et le texte ajoute : « *le **shém** de sa **ʾishshāh** était MəhétavʾÉl* » (*Genèse* 36:39).
 
 Il donne ensuite sa mère, [[Matred|Matřéd]], puis [[Me-Zahav|Mé Zāhāv]]. *1 Chroniques* 1:50 garde ces trois noms. On ne lui connaît pas d'enfant.
 
@@ -29,7 +29,7 @@ Son **ʾīsh** : [[Hadad-mari-de-Mehetavʾel|Hădad]].
 
 Une autre personne le porte.
 
-- [[Mehetavʾel-pere-de-Delayah|Məhétavʾél, père de Dəlāyāh]]
+- [[Mehetavʾel-pere-de-Delayah|MəhétavʾÉl, père de DəlāYāh]]
 
 ## D'où nous le savons
 

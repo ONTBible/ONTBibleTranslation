@@ -28,7 +28,7 @@ Sept fois sur dix, quand la Septante écrit *ferō*, le mot hébreu est (*bōʾ*
 
 ### La řūaḥ qui soulève
 
-L'hébreu connaît l'image de 2 Pierre, et c'est *nāsāʾ* qui la porte. [[Yeḥezqeʾl|Yəḥèzqéʾl]] raconte : « *wa-tissāʾénī řūaḥ* », « *et une* **řūaḥ** *me souleva* » (*Ézéchiel* 3:12), et encore « *wə-řūaḥ nəsāʾathnī* » deux versets plus loin. Le grec y écrit un autre verbe, *analambanō*, « reprendre, enlever ».
+L'hébreu connaît l'image de 2 Pierre, et c'est *nāsāʾ* qui la porte. [[Yeḥezqeʾl|YəḥèzqÉʾl]] raconte : « *wa-tissāʾénī řūaḥ* », « *et une* **řūaḥ** *me souleva* » (*Ézéchiel* 3:12), et encore « *wə-řūaḥ nəsāʾathnī* » deux versets plus loin. Le grec y écrit un autre verbe, *analambanō*, « reprendre, enlever ».
 
 La lettre et le **nāvīʾ** ne disent donc pas la même chose avec les mêmes mots. Mais ils disent la même scène : ==un homme qui ne se déplace pas de lui-même==, et un souffle qui le prend.
 

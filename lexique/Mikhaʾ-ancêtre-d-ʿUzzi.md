@@ -9,15 +9,15 @@
 
 ## Le **Shém**
 
-(*Mīkhāʾ* / מִיכָא) est une forme courte de *Mīkhāyāh*, qui est une question : « Qui est comme Yāh ? » *Yāh* est une forme courte de **YHWH**.
+(*Mīkhāʾ* / מִיכָא) est une forme courte de *MīkhāYāh*, qui est une question : « Qui est comme Yāh ? » *Yāh* est une forme courte de **YHWH**.
 
 ## Un nom écrit de deux façons
 
-Le premier texte l'appelle Mīkhāʾ, dans la famille d'[[ʿUzzi-fils-de-Bani|ʿUzzī]], le responsable des [[Lewi|Ləwiyyim]] (*Néhémie* 11:22). Le second l'appelle Mīkhāyāh, dans la famille de [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], le joueur de trompette. Ce second texte ajoute le nom de son père, [[Zakkur-fils-d-ʾAsaf|Zakkūř]], fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*Néhémie* 12:35). Or [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] chantait au temps de [[Dawid|Dāwid]], bien des siècles avant. La liste saute donc sans doute des générations.
+Le premier texte l'appelle Mīkhāʾ, dans la famille d'[[ʿUzzi-fils-de-Bani|ʿUzzī]], le responsable des [[Lewi|Ləwiyyim]] (*Néhémie* 11:22). Le second l'appelle MīkhāYāh, dans la famille de [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], le joueur de trompette. Ce second texte ajoute le nom de son père, [[Zakkur-fils-d-ʾAsaf|Zakkūř]], fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*Néhémie* 12:35). Or [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] chantait au temps de [[Dawid|Dāwid]], bien des siècles avant. La liste saute donc sans doute des générations.
 
 ## Voir aussi
 
-Son fils : [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]].
+Son fils : [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]].
 
 ## Le même nom
 

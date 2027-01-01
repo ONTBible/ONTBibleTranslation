@@ -14,7 +14,7 @@ Le texte ne donne pas de total. La tradition juive en compte soixante-dix, et la
 
 D'où vient le mot, on ne le sait pas. Certains l'ont rapproché de *géw*, le corps : un peuple serait « un corps ». D'autres n'y croient pas.
 
-## Yisřāʾél aussi est un gōy
+## YisřāʾÉl aussi est un gōy
 
 La promesse dit à [[ʾAvřām]] : « *je ferai de toi un grand* **gōy** » (Genèse 12:2). Au Sinaï, elle dit à tout un peuple : « *vous serez pour moi un royaume de* **kohănīm** *et un* **gōy** *mis à part* » (Exode 19:6). ==Être un **gōy**, c'est la façon ordinaire d'exister à plusieurs==, avec une descendance, une terre et un nom.
 
@@ -22,11 +22,11 @@ La promesse dit à [[ʾAvřām]] : « *je ferai de toi un grand* **gōy** » (
 
 ## Mais le mot vise surtout les autres
 
-Il ne faut pas en conclure que le mot serait neutre partout. ==Le plus souvent, les **gōyim** sont les peuples d'autour.== [[Yisraʾel|Yisřāʾél]] se dit plutôt *ʿam*, le peuple de **YHWH**.
+Il ne faut pas en conclure que le mot serait neutre partout. ==Le plus souvent, les **gōyim** sont les peuples d'autour.== [[Yisraʾel|YisřāʾÉl]] se dit plutôt *ʿam*, le peuple de **YHWH**.
 
 Ces peuples sont parfois des ennemis, et parfois ceux dont il ne faut pas suivre les usages : « *ne vous souillez par rien de tout cela, car c'est par tout cela que se sont souillés les* **gōyim** » (Lévitique 18:24). La frontière qu'on y trace est celle de ce qu'on fait et de qui l'on sert.
 
-Le mot peut même se retourner. Quand [[Yisraʾel|Yisřāʾél]] s'égare, *Yəshaʿyāhū* l'appelle « *malheur,* **gōy** *qui manque sa cible* » (Ésaïe 1:4).
+Le mot peut même se retourner. Quand [[Yisraʾel|YisřāʾÉl]] s'égare, *YəshaʿYāhū* l'appelle « *malheur,* **gōy** *qui manque sa cible* » (Ésaïe 1:4).
 
 ## Pourquoi l'ONT garde le mot
 
@@ -45,7 +45,7 @@ Au pluriel : **gōyim**.
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 561 fois.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גּוֹי. Ils relèvent qu'il vise d'ordinaire des peuples non hébreux, souvent idolâtres ou hostiles, et assez rarement Yisřāʾél.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גּוֹי. Ils relèvent qu'il vise d'ordinaire des peuples non hébreux, souvent idolâtres ou hostiles, et assez rarement YisřāʾÉl.
 - ==Klein==, dictionnaire étymologique de l'hébreu, et ==Ben-Yehuda==, *Thesaurus*, à la même entrée. Le premier admet le lien avec *géw*, le corps ; le second en doute.
 - [Mishna, *Sota* 7:5](https://www.sefaria.org/Mishnah_Sotah.7.5), pour les soixante-dix langues. ==Jastrow==, dans son dictionnaire de l'hébreu des rabbins, donne **gōy** au sens de « non-juif ».
 - [CNRTL, étymologie de *gentil*](https://www.cnrtl.fr/etymologie/gentils), pour l'histoire du mot français.

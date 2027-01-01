@@ -1,4 +1,4 @@
-# Zəřaḥyāh, fils de ʿUzzī
+# ZəřaḥYāh, fils de ʿUzzī
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*Zəřaḥyāh* / זְרַחְיָה). Le nom veut dire « Yāh s'est levé », comme le soleil se lève et brille. *Yāh* est une forme courte de **YHWH**.
+(*ZəřaḥYāh* / זְרַחְיָה). Le nom veut dire « Yāh s'est levé », comme le soleil se lève et brille. *Yāh* est une forme courte de **YHWH**.
 
 ## Le septième
 
-Zəřaḥyāh est de la famille des **kohănīm**, ceux qui servent au sanctuaire. En comptant depuis [[ʾAharon|ʾAhăřon]], il est le septième. Son père est [[ʿUzzi-fils-de-Buqqi|ʿUzzī]], son fils [[Merayot|Məřāyōth]] (*1 Chroniques* 5:32 (6:6)).
+ZəřaḥYāh est de la famille des **kohănīm**, ceux qui servent au sanctuaire. En comptant depuis [[ʾAharon|ʾAhăřon]], il est le septième. Son père est [[ʿUzzi-fils-de-Buqqi|ʿUzzī]], son fils [[Merayot|Məřāyōth]] (*1 Chroniques* 5:32 (6:6)).
 
 La liste est redonnée au chapitre suivant, juste après une phrase sur le travail de la famille : [[ʾAharon|ʾAhăřon]] et ses fils font fumer les offrandes sur l'autel de la **ʿolāh** et sur celui du parfum (*1 Chroniques* 6:34-36 (6:49-51)). On sait donc quel était son métier, sans rien savoir de sa vie.
 
 ## Dans la famille de ʿÈzřāʾ
 
-Le livre d'*Esdras* le cite parmi les ancêtres de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 7:4). Au chapitre d'après, on rencontre un second [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]]. Celui-là n'est pas nommé parmi les **kohănīm**. Son fils ramène deux cents hommes de [[Bavel|Bāvèl]] (*Esdras* 8:4).
+Le livre d'*Esdras* le cite parmi les ancêtres de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 7:4). Au chapitre d'après, on rencontre un second [[Zeraḥyah-pere-d-ʾElyehoʿenay|ZəřaḥYāh]]. Celui-là n'est pas nommé parmi les **kohănīm**. Son fils ramène deux cents hommes de [[Bavel|Bāvèl]] (*Esdras* 8:4).
 
 ## Voir aussi
 
@@ -33,7 +33,7 @@ Son fils : [[Merayot|Məřāyōth]].
 
 Une autre personne le porte.
 
-- [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh, père d'ʾÈlyəhōʿénay]]
+- [[Zeraḥyah-pere-d-ʾElyehoʿenay|ZəřaḥYāh, père d'ʾÈlYəhōʿénay]]
 
 ## D'où nous le savons
 

@@ -21,7 +21,7 @@
 
 À [[Yafo|Yāfō]], une grande toile descend du **shāmayim**, pleine de bêtes, et une voix dit à [[Kefaʾ|Kéfāʾ]] de manger. « *Cela arriva jusqu'à* tris » (*Actes* 10:16).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, les cinq emplois comparés répondent à (*paʿam* / פַּעַם | *tris* / τρίς), le coup, le battement. C'est ainsi que l'hébreu compte les fois. [[ʾEliyyahu|ʾÉliyyāhū]] s'étend trois *pəʿāmīm* sur l'enfant mort et appelle **YHWH** (*1 Rois* 17:21).
+Dans la Septante, la traduction grecque de la Bible hébraïque, les cinq emplois comparés répondent à (*paʿam* / פַּעַם | *tris* / τρίς), le coup, le battement. C'est ainsi que l'hébreu compte les fois. [[ʾEliyyahu|ʾÉliYYāhū]] s'étend trois *pəʿāmīm* sur l'enfant mort et appelle **YHWH** (*1 Rois* 17:21).
 
 ## D'où nous le savons
 

@@ -13,7 +13,7 @@
 
 ## Le tout dernier sceau
 
-La liste de ceux qui signent commence par [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le gouverneur. Puis viennent les **kohănīm**, les [[Lewi|Ləwiyyim]] et quarante-quatre chefs du peuple. Baʿănāh ferme la liste (*Néhémie* 10:28 (10:27)). Après lui, le texte ne donne plus de noms : le reste du peuple, avec les femmes, les fils et les filles, s'engage à son tour. Un [[Baʿanah-revenu-avec-Zerubbavel|Baʿănāh]] était aussi le dernier des chefs revenus de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]] (*Néhémie* 7:7). Rien ne dit que les deux soient liés.
+La liste de ceux qui signent commence par [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], le gouverneur. Puis viennent les **kohănīm**, les [[Lewi|Ləwiyyim]] et quarante-quatre chefs du peuple. Baʿănāh ferme la liste (*Néhémie* 10:28 (10:27)). Après lui, le texte ne donne plus de noms : le reste du peuple, avec les femmes, les fils et les filles, s'engage à son tour. Un [[Baʿanah-revenu-avec-Zerubbavel|Baʿănāh]] était aussi le dernier des chefs revenus de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]] (*Néhémie* 7:7). Rien ne dit que les deux soient liés.
 
 ## Le même nom
 

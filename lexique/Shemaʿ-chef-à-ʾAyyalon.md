@@ -21,14 +21,14 @@ Les fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] sont nommés aussitôt ap
 
 Sa maison : [[ʾElpaʿal|ʾÈlpaʿal]] son père.
 
-Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
 - [[Shemaʿ-debout-à-droite-de-ʿEzraʾ|Shèmaʿ, debout à droite de ʿÈzřāʾ]]
-- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, fils de Yōʾél]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, fils de YōʾÉl]]
 - [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ, fils de Ḥèvřōn]]
 
 ## D'où nous le savons

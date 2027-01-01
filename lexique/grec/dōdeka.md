@@ -14,13 +14,13 @@ C'est d'abord un nombre ordinaire. Une femme perd son sang depuis douze ans (*Ma
 
 ### Les fils de Yaʿăqov
 
-Dans la *Tōřāh*, douze est ==le compte des tribus==. « *Tous ceux-là sont les tribus* d'[[Yisraʾel|Yisřāʾél]], *douze* » (*Genèse* 49:28). Au pied de la montagne, [[Mosheh|Moshèh]] dresse douze pierres pour ces douze tribus (*Exode* 24:4).
+Dans la *Tōřāh*, douze est ==le compte des tribus==. « *Tous ceux-là sont les tribus* d'[[Yisraʾel|YisřāʾÉl]], *douze* » (*Genèse* 49:28). Au pied de la montagne, [[Mosheh|Moshèh]] dresse douze pierres pour ces douze tribus (*Exode* 24:4).
 
 Des siècles plus tard, [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] adresse encore sa lettre « *aux* dōdeka *tribus qui sont dans la dispersion* » (*Jacques* 1:1).
 
 ### Les Douze
 
-Sur une montagne, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle ceux qu'il veut. « *Et il en fit* dōdeka, *pour qu'ils soient avec lui et pour les envoyer proclamer* » (*Marc* 3:14). Le rapport avec les tribus est dit ailleurs : ils siégeront « *sur* dōdeka *trônes, jugeant les* dōdeka *tribus* d'[[Yisraʾel|Yisřāʾél]] » (*Matthieu* 19:28).
+Sur une montagne, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle ceux qu'il veut. « *Et il en fit* dōdeka, *pour qu'ils soient avec lui et pour les envoyer proclamer* » (*Marc* 3:14). Le rapport avec les tribus est dit ailleurs : ils siégeront « *sur* dōdeka *trônes, jugeant les* dōdeka *tribus* d'[[Yisraʾel|YisřāʾÉl]] » (*Matthieu* 19:28).
 
 Le nombre devient alors un nom. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] est « *l'un des* dōdeka » au moment même où il va livrer son maître (*Marc* 14:10). Quand [[Shaʾul-de-Tarsos|Shāʾūl]] énumère ceux qui ont vu l'Oint relevé, il écrit : « *il a été vu de* [[Kefaʾ|Kéfāʾ]], *puis des* dōdeka » (*1 Corinthiens* 15:5).
 

@@ -1,4 +1,4 @@
-# Qōlāyāh, père d'ʾAḥʾāv
+# QōlāYāh, père d'ʾAḥʾāv
 
 ## Prononciation
 
@@ -9,13 +9,13 @@
 
 ## Le **Shém**
 
-(*Qōlāyāh* / קוֹלָיָה) veut dire « voix de Yāh ». *Yāh* est une forme courte de **YHWH**.
+(*QōlāYāh* / קוֹלָיָה) veut dire « voix de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## La voix et le mensonge
 
-Son fils [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]] est à [[Bavel|Bāvèl]] et parle aux exilés au nom de **YHWH**. [[Yirmeyahu|Yiřməyāhū]] l'accuse de mentir (*Jérémie* 29:21). Le père s'appelle « voix de Yāh », et le fils prête à **YHWH** des paroles qu'il n'a pas dites.
+Son fils [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]] est à [[Bavel|Bāvèl]] et parle aux exilés au nom de **YHWH**. [[Yirmeyahu|YiřməYāhū]] l'accuse de mentir (*Jérémie* 29:21). Le père s'appelle « voix de Yāh », et le fils prête à **YHWH** des paroles qu'il n'a pas dites.
 
-Le texte ne souligne pas ce contraste. Il ne dit pas non plus si Qōlāyāh était à [[Bavel|Bāvèl]] avec son fils.
+Le texte ne souligne pas ce contraste. Il ne dit pas non plus si QōlāYāh était à [[Bavel|Bāvèl]] avec son fils.
 
 ## Voir aussi
 
@@ -25,7 +25,7 @@ Son fils : [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]].
 
 Une autre personne le porte.
 
-- [[Qolayah-fils-de-Maʿaseyah|Qōlāyāh, fils de Maʿăséyāh]]
+- [[Qolayah-fils-de-Maʿaseyah|QōlāYāh, fils de MaʿăséYāh]]
 
 ## D'où nous le savons
 

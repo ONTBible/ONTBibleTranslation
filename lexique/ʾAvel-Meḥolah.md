@@ -20,7 +20,7 @@ C'est la nuit. Les trois cents hommes de [[Gidʿon|Gidʿōn]] sonnent du *shōf�
 
 ## La ville d'ʾĔlīshāʿ
 
-**YHWH** envoie [[ʾEliyyahu|ʾÉliyyāhū]] oindre un **nāvīʾ** à sa place : « [[ʾElishaʿ|ʾĔlīshāʿ]], *fils de [[Shafat-pere-d-ʾElishaʿ|Shāfāt]], d'ʾĀvél Məḥōlāh* » (*1 Rois* 19:16). ==[[ʾElishaʿ|ʾĔlīshāʿ]] vient de là.== Quand [[ʾEliyyahu|ʾÉliyyāhū]] le trouve, il laboure, avec douze paires de bœufs (19:19).
+**YHWH** envoie [[ʾEliyyahu|ʾÉliYYāhū]] oindre un **nāvīʾ** à sa place : « [[ʾElishaʿ|ʾĔlīshāʿ]], *fils de [[Shafat-pere-d-ʾElishaʿ|Shāfāt]], d'ʾĀvél Məḥōlāh* » (*1 Rois* 19:16). ==[[ʾElishaʿ|ʾĔlīshāʿ]] vient de là.== Quand [[ʾEliyyahu|ʾÉliYYāhū]] le trouve, il laboure, avec douze paires de bœufs (19:19).
 
 Sous [[Shelomoh|Shəlomoh]], la ville marque un bout du district de [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]], avec [[Megiddo|Məgiddō]] et [[Bet-Sheʾan|Béth Shəʾān]] (*1 Rois* 4:12).
 
@@ -30,13 +30,13 @@ Dans la vallée du [[Yarden|Yařdén]], au midi de [[Bet-Sheʾan|Béth Shəʾān
 
 ## Voir aussi
 
-Un homme appelé « le Məḥolāthī », sans doute d'ici : [[ʿAdriʾel|ʿAdřīʾél]], à qui [[Shaʾul-fils-de-Qish|Shāʾūl]] donna sa fille.
+Un homme appelé « le Məḥolāthī », sans doute d'ici : [[ʿAdriʾel|ʿAdřīʾÉl]], à qui [[Shaʾul-fils-de-Qish|Shāʾūl]] donna sa fille.
 
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y est écrit trois fois, et les trois versets ont été relus.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָבֵל : « prairie de la danse ».
-- [« Abel-meholah », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/abel-meholah.html) : la distance donnée par Eusèbe et Jérôme, et le lien probable avec ʿAdřīʾél.
+- [« Abel-meholah », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/abel-meholah.html) : la distance donnée par Eusèbe et Jérôme, et le lien probable avec ʿAdřīʾÉl.
 - [« Abel-meholah », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Abel-meholah) : Tell Abu Sus, et le fait que l'endroit n'est pas certain.
 
 ## Source

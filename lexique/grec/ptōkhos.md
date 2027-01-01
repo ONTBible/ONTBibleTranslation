@@ -19,7 +19,7 @@ Le grec a un autre mot, *penēs*, pour celui qui travaille et vit de peu. ==Le *
 
 La Septante, la traduction grecque de la Bible hébraïque, a pris ce mot pour plusieurs mots hébreux. Le premier est (*ʿānī* / עָנִי | *ptōkhos* / πτωχός), l'affligé, 26 fois sur 66 emplois comparés. Viennent ensuite *dal*, le pauvre, 16 fois, et *ʾèvyōn*, celui qui est dans le besoin, 10 fois. L'hébreu a donc des nuances que le grec réunit.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit dans le rouleau de [[Yeshaʿyahu|Yəshaʿyāhū]]. Celui qui parle y a reçu l'onction pour « *annoncer une bonne nouvelle aux* ptōkhois » (*Luc* 4:18). L'hébreu a là le pluriel de **ʿānāw** (*Ésaïe* 61:1).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit dans le rouleau de [[Yeshaʿyahu|YəshaʿYāhū]]. Celui qui parle y a reçu l'onction pour « *annoncer une bonne nouvelle aux* ptōkhois » (*Luc* 4:18). L'hébreu a là le pluriel de **ʿānāw** (*Ésaïe* 61:1).
 
 ### Pauvres par la řūaḥ
 

@@ -34,7 +34,7 @@ Le grec n'ajoute pas de terminaison. « Celui qui console » ne s'entend plus.
 
 La racine de son nom : **nāḥam**, et [[Noaḥ]].
 
-Le même **shém**, porté par un autre : [[Menaḥem-fils-de-Gadi|Mənaḥém]], roi de [[Yisraʾel|Yisřāʾél]] à [[Shomron|Shoməřōn]].
+Le même **shém**, porté par un autre : [[Menaḥem-fils-de-Gadi|Mənaḥém]], roi de [[Yisraʾel|YisřāʾÉl]] à [[Shomron|Shoməřōn]].
 
 ## Le même nom
 

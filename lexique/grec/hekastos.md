@@ -19,7 +19,7 @@ Le grec aime laisser le verbe au pluriel et poser *hekastos* à côté, au singu
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, l'accord est très net : 215 fois sur 228 emplois comparés, l'hébreu a (**ʾīsh** / אִישׁ | *hekastos* / ἕκαστος). L'hébreu dit **ʾīsh**, « un homme », là où nous disons « chacun ». Quand [[Naʿomi|Noʿŏmī]] renvoie ses deux belles-filles, elle leur dit de retourner, **ʾishshāh**, « *à la maison de sa mère* » (*Ruth* 1:8) : une femme, c'est-à-dire chacune.
 
-Cette façon de parler passe dans le grec des lettres. « *Dites la vérité,* hekastos *avec son prochain* » (*Éphésiens* 4:25) reprend une parole de [[Zekharyah-le-naviʾ|Zəkhařyāh]], où l'hébreu porte « **ʾīsh** *avec son prochain* » (*Zacharie* 8:16).
+Cette façon de parler passe dans le grec des lettres. « *Dites la vérité,* hekastos *avec son prochain* » (*Éphésiens* 4:25) reprend une parole de [[Zekharyah-le-naviʾ|ZəkhařYāh]], où l'hébreu porte « **ʾīsh** *avec son prochain* » (*Zacharie* 8:16).
 
 ### À chacun sa part
 

@@ -8,7 +8,7 @@
 
 La trace que laisse un coup de fouet, la peau gonflée et bleuie : c'est un (*mōlōps* / μώλωψ). Le mot nomme la marque, non le coup.
 
-La première lettre de [[Kefaʾ|Kéfāʾ]] s'adresse là à des serviteurs, dont certains reçoivent des coups sans les avoir mérités. Elle leur parle de l'Oint : « *par son* mōlōpi *vous avez été guéris* » (*1 Pierre* 2:24). La phrase vient d'[[Yeshaʿyahu|Yəshaʿyāhū]], où l'hébreu dit *ḥăvuřāthō*, sa meurtrissure (*Ésaïe* 53:5). Le même mot, *ḥabbūřāh*, est dans la règle « *meurtrissure pour meurtrissure* » (*Exode* 21:25), que la Septante, la traduction grecque, rend aussi par *mōlōps*. L'hébreu disait « nous » ; la lettre dit « vous ».
+La première lettre de [[Kefaʾ|Kéfāʾ]] s'adresse là à des serviteurs, dont certains reçoivent des coups sans les avoir mérités. Elle leur parle de l'Oint : « *par son* mōlōpi *vous avez été guéris* » (*1 Pierre* 2:24). La phrase vient d'[[Yeshaʿyahu|YəshaʿYāhū]], où l'hébreu dit *ḥăvuřāthō*, sa meurtrissure (*Ésaïe* 53:5). Le même mot, *ḥabbūřāh*, est dans la règle « *meurtrissure pour meurtrissure* » (*Exode* 21:25), que la Septante, la traduction grecque, rend aussi par *mōlōps*. L'hébreu disait « nous » ; la lettre dit « vous ».
 
 ## D'où nous le savons
 

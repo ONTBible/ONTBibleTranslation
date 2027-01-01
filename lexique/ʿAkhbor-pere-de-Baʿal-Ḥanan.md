@@ -20,7 +20,7 @@ La liste dit d'où venaient tous les autres rois. Pour ʿAkhbōř et son fils, e
 
 ## Un autre ʿAkhbōř
 
-*1 Chroniques* 1:49 le nomme une dernière fois. Des siècles après, un [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] servira le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] à [[Yerushalayim|Yəřūshālayim]] (*2 Rois* 22:12). Il est de [[Yehudah|Yəhūdāh]] et n'a rien à voir avec le père de [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
+*1 Chroniques* 1:49 le nomme une dernière fois. Des siècles après, un [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] servira le **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] à [[Yerushalayim|Yəřūshālayim]] (*2 Rois* 22:12). Il est de [[Yehudah|Yəhūdāh]] et n'a rien à voir avec le père de [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
 
 ## Voir aussi
 
@@ -30,7 +30,7 @@ Son fils : [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
 
 Une autre personne le porte.
 
-- [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř, fils de Mīkhāyāh]]
+- [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř, fils de MīkhāYāh]]
 
 ## D'où nous le savons
 

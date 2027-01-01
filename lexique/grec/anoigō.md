@@ -14,13 +14,13 @@ Le verrou recule et la porte cède. De nuit, un **malʾākh** du Seigneur « *o
 
 L'*Apocalypse* en a le plus grand nombre, 27 emplois sur 77. On y ouvre des sceaux et des livres, et une question arrête la scène : « *Qui est digne d'ouvrir le rouleau ?* » (*Apocalypse* 5:2).
 
-Le **shāmayim** s'ouvre lui aussi. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] et aux autres : « *vous verrez le* **shāmayim** *ouvert et les* **malʾākhīm** d'**ʾĔlohīm** *monter et descendre* » (*Jean* 1:51). La forme grecque dit qu'il est ouvert et le reste.
+Le **shāmayim** s'ouvre lui aussi. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] et aux autres : « *vous verrez le* **shāmayim** *ouvert et les* **malʾākhīm** d'**ʾĔlohīm** *monter et descendre* » (*Jean* 1:51). La forme grecque dit qu'il est ouvert et le reste.
 
 ### Ouvrir la bouche
 
 La Septante, la traduction grecque de la Bible hébraïque, met *anoigō* presque toujours au même endroit : 73 fois sur 93 emplois comparés, l'hébreu a (*pātaḥ* / פָּתַח | *anoigō* / ἀνοίγω). Les deux verbes se recouvrent bien, et le grec a pris avec l'hébreu une de ses tournures : ==ouvrir la bouche, c'est commencer à parler==. « *Après cela,* [[ʾIyyov|ʾIyyōv]] *ouvrit la bouche* » (*Job* 3:1), et son discours suit.
 
-Chez [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], resté muet des mois, l'expression redevient toute concrète : « *sa bouche fut ouverte à l'instant, et sa langue, et il parlait en bénissant* **ʾĔlohīm** » (*Luc* 1:64).
+Chez [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], resté muet des mois, l'expression redevient toute concrète : « *sa bouche fut ouverte à l'instant, et sa langue, et il parlait en bénissant* **ʾĔlohīm** » (*Luc* 1:64).
 
 Une bouche ouverte n'est pas toujours bonne à entendre. [[Shaʾul-de-Tarsos|Shāʾūl]] reprend un psaume : « *leur gosier est un tombeau ouvert* » (*Romains* 3:13). L'hébreu y a le même *pātaḥ*, au participe : *qèvèř pātūaḥ* (*Psaumes* 5:10).
 

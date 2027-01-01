@@ -14,7 +14,7 @@ Ici, c'est surtout ==le verbe de celui qui commande==. [[Yosef-de-Harimataia|Yō
 
 ### Le livre des ordres
 
-Sur 25 emplois, 17 sont dans les *Actes*. On y commande devant le conseil, à la caserne, sur un bateau. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] se lève dans le conseil et « ekeleusen *de faire sortir un moment les hommes* » (*Actes* 5:34). Au naufrage, le centurion « ekeleusen » à ceux qui savent nager de se jeter à l'eau les premiers (*Actes* 27:43).
+Sur 25 emplois, 17 sont dans les *Actes*. On y commande devant le conseil, à la caserne, sur un bateau. [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] se lève dans le conseil et « ekeleusen *de faire sortir un moment les hommes* » (*Actes* 5:34). Au naufrage, le centurion « ekeleusen » à ceux qui savent nager de se jeter à l'eau les premiers (*Actes* 27:43).
 
 ### Des ordres simples
 

@@ -14,13 +14,13 @@
 
 ## Au verset douze
 
-Gəmallī est de la tribu de [[Dan|Dān]]. La Bible le nomme une seule fois, au moment où [[Mosheh|Moshèh]] choisit douze hommes pour explorer [[Kenaʿan|Kənaʿan]]. Son fils [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél]] est l'un d'eux (*Nombres* 13:12).
+Gəmallī est de la tribu de [[Dan|Dān]]. La Bible le nomme une seule fois, au moment où [[Mosheh|Moshèh]] choisit douze hommes pour explorer [[Kenaʿan|Kənaʿan]]. Son fils [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾÉl]] est l'un d'eux (*Nombres* 13:12).
 
 [[Dan|Dān]] est alors la tribu la plus nombreuse après celle de [[Yehudah|Yəhūdāh]]. Être le père de l'homme qu'elle envoie, c'est appartenir à l'une de ses familles importantes : chacun des douze devait être un chef (*Nombres* 13:2).
 
 ## Voir aussi
 
-Son fils : [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél]].
+Son fils : [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾÉl]].
 
 ## D'où nous le savons
 

@@ -23,7 +23,7 @@ Le livre de *Jean* l'emploie cinq fois : une pour un serpent, quatre pour le fil
 
 ### Les verbes hébreux
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 74 emplois ont pu être comparés : 30 fois l'hébreu a (*řūm* / רוּם | *hupsoō* / ὑψόω), s'élever, et 14 fois *gāvah*, être haut. [[Yeshaʿyahu|Yəshaʿyāhū]] emploie ces deux verbes côte à côte, avec un troisième, pour le serviteur de **YHWH** (*Ésaïe* 52:13).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 74 emplois ont pu être comparés : 30 fois l'hébreu a (*řūm* / רוּם | *hupsoō* / ὑψόω), s'élever, et 14 fois *gāvah*, être haut. [[Yeshaʿyahu|YəshaʿYāhū]] emploie ces deux verbes côte à côte, avec un troisième, pour le serviteur de **YHWH** (*Ésaïe* 52:13).
 
 ## D'où nous le savons
 

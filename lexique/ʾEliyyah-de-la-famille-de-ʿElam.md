@@ -1,4 +1,4 @@
-# ʾÉliyyāh de la famille de ʿÉlām
+# ʾÉliYYāh de la famille de ʿÉlām
 
 ## Prononciation
 
@@ -10,18 +10,18 @@
 
 ## Le **Shém**
 
-(*ʾÉliyyāh* / אֵלִיָּה) veut dire « Yāh est Dieu ». Yāh est une forme courte de **YHWH**.
+(*ʾÉliYYāh* / אֵלִיָּה) veut dire « Yāh est Dieu ». Yāh est une forme courte de **YHWH**.
 
 ## Le même nom que le nāvīʾ
 
-Des siècles plus tôt vivait ʾÉliyyāhū, dont le nom est une forme longue du même nom. C'était un **nāvīʾ** : il portait la parole de **YHWH**. Des corbeaux l'ont nourri près d'un torrent (*1 Rois* 17:6). Celui-ci vit après le retour de Bāvèl. Il est de la famille de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], et il a épousé une étrangère. Son nom ferme la ligne de sa famille, en sixième place (*Esdras* 10:26). Un **kohén** nommé lui aussi [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]] est pris dans la même enquête (*Esdras* 10:21).
+Des siècles plus tôt vivait ʾÉliYYāhū, dont le nom est une forme longue du même nom. C'était un **nāvīʾ** : il portait la parole de **YHWH**. Des corbeaux l'ont nourri près d'un torrent (*1 Rois* 17:6). Celui-ci vit après le retour de Bāvèl. Il est de la famille de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], et il a épousé une étrangère. Son nom ferme la ligne de sa famille, en sixième place (*Esdras* 10:26). Un **kohén** nommé lui aussi [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh]] est pris dans la même enquête (*Esdras* 10:21).
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh, fils de Yəřoḥām]]
-- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh, kohén de la famille de Ḥāřim]]
+- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh, fils de Yəřoḥām]]
+- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh, kohén de la famille de Ḥāřim]]
 
 ## D'où nous le savons
 

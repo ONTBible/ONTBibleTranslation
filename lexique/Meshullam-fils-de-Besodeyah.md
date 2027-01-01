@@ -1,4 +1,4 @@
-# Məshullām, fils de Bəsōdəyāh
+# Məshullām, fils de BəsōdəYāh
 
 ## Prononciation
 
@@ -16,11 +16,11 @@
 
 ## Deux Məshullām sur la même muraille
 
-Un [[Meshullam-fils-de-Berekhyah|Məshullām]], fils de [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], travaille près de la porte des Poissons (*Néhémie* 3:4). Deux versets plus loin, en voici un autre, à la porte de la Yəshānāh. Le nom du père évite de les confondre. Celui-ci fait équipe avec [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]. À eux deux, ils refont toute la porte, des poutres jusqu'aux barres qui la ferment (*Néhémie* 3:6).
+Un [[Meshullam-fils-de-Berekhyah|Məshullām]], fils de [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh]], travaille près de la porte des Poissons (*Néhémie* 3:4). Deux versets plus loin, en voici un autre, à la porte de la Yəshānāh. Le nom du père évite de les confondre. Celui-ci fait équipe avec [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]. À eux deux, ils refont toute la porte, des poutres jusqu'aux barres qui la ferment (*Néhémie* 3:6).
 
 ## Voir aussi
 
-Sa maison : [[Besodeyah|Bəsōdəyāh]] son père.
+Sa maison : [[Besodeyah|BəsōdəYāh]] son père.
 
 ## Le même nom
 
@@ -29,15 +29,15 @@ Sa maison : [[Besodeyah|Bəsōdəyāh]] son père.
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām de la famille d'ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām de la famille de Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām de la famille de Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, debout à gauche de ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, envoyé vers ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, fils d'ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, fils d'ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de Bèřèkhyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de BèřèkhYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, fils de Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, fils de Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, fils de Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grand-père de Shāfān]]

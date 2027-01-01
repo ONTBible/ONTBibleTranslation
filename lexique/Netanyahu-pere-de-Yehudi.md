@@ -1,4 +1,4 @@
-# Nəthanyāhū, père de Yəhūdī
+# NəthanYāhū, père de Yəhūdī
 
 ## Prononciation
 
@@ -12,17 +12,17 @@
 
 ## Le **Shém**
 
-(*Nəthanyāhū* / נְתַנְיָהוּ) veut dire « Yāhū a donné ». *Yāhū* est une forme courte de **YHWH**.
+(*NəthanYāhū* / נְתַנְיָהוּ) veut dire « Yāhū a donné ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Le père du lecteur
 
-Nəthanyāhū est le père de [[Yehudi|Yəhūdī]], l'homme que l'on envoie chercher le rouleau de [[Yirmeyahu|Yiřməyāhū]], et qui le lira devant le **mèlèkh** pendant qu'on le brûle.
+NəthanYāhū est le père de [[Yehudi|Yəhūdī]], l'homme que l'on envoie chercher le rouleau de [[Yirmeyahu|YiřməYāhū]], et qui le lira devant le **mèlèkh** pendant qu'on le brûle.
 
-Le texte donne aussi le nom de son propre père, [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], et celui de son grand-père, [[Kushi-ancêtre-de-Yehudi|Kūshī]] (*Jérémie* 36:14). La famille devait être connue au palais. On n'en sait pas davantage.
+Le texte donne aussi le nom de son propre père, [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū]], et celui de son grand-père, [[Kushi-ancêtre-de-Yehudi|Kūshī]] (*Jérémie* 36:14). La famille devait être connue au palais. On n'en sait pas davantage.
 
 ## Voir aussi
 
-Sa maison : [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]] son père.
+Sa maison : [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū]] son père.
 
 Son fils : [[Yehudi|Yəhūdī]].
 
@@ -30,7 +30,7 @@ Son fils : [[Yehudi|Yəhūdī]].
 
 Une autre personne le porte.
 
-- [[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū de la tribu de Léwī]]
+- [[Netanyahu-de-la-tribu-de-Lewi|NəthanYāhū de la tribu de Léwī]]
 
 ## D'où nous le savons
 

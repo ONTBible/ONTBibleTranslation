@@ -14,13 +14,13 @@
 
 ## L'autre femme
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] avait déjà des fils quand le texte ajoute : « *Il eut une autre **ʾishshāh**, du nom de ʿĂtāřāh ; elle est la mère d'[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]* » (*1 Chroniques* 2:26).
+[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] avait déjà des fils quand le texte ajoute : « *Il eut une autre **ʾishshāh**, du nom de ʿĂtāřāh ; elle est la mère d'[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]* » (*1 Chroniques* 2:26).
 
 Elle n'a qu'un fils nommé, [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]. Mais la liste suit la famille de ce fils bien plus loin que celle des autres. C'est par lui que le nom d'ʿĂtāřāh est resté, alors que la première femme n'est pas nommée clairement.
 
 ## Voir aussi
 
-Son **ʾīsh** : [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]].
+Son **ʾīsh** : [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]].
 
 Son fils : [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 

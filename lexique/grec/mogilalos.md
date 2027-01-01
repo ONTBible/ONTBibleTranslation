@@ -11,7 +11,7 @@
 
 On amène à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *un sourd et* mogilalon », et on le supplie de poser la main sur lui (*Marc* 7:32). Le mot (*mogilalos* / μογιλάλος) réunit *mogis*, « avec peine », et l'idée de parler. L'homme a de la parole, mais ==elle sort mal==. La suite va dans ce sens : une fois guéri, « *il parlait correctement* » (*Marc* 7:35).
 
-La Septante, la traduction grecque de la Bible hébraïque, n'a ce mot qu'une fois, là où [[Yeshaʿyahu|Yəshaʿyāhū]] annonce que la langue du muet criera de joie (*Ésaïe* 35:6). Marc y pense peut-être.
+La Septante, la traduction grecque de la Bible hébraïque, n'a ce mot qu'une fois, là où [[Yeshaʿyahu|YəshaʿYāhū]] annonce que la langue du muet criera de joie (*Ésaïe* 35:6). Marc y pense peut-être.
 
 ## D'où nous le savons
 

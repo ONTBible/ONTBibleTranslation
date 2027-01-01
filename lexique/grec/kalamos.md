@@ -20,9 +20,9 @@ On le voit ici. Des soldats mettent un *kalamos* dans la main droite de [[Yeshua
 
 ### Le qānèh
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie 8 fois sur 10 emplois comparés pour (*qānèh* / קָנֶה | *kalamos* / κάλαμος). Ce mot hébreu a la même souplesse : la tige, et la perche de l'arpenteur. [[Yeḥezqeʾl|Yəḥèzqéʾl]] voit un homme debout dans la porte, « *le roseau à mesurer* » en main (*Ézéchiel* 40:3).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie 8 fois sur 10 emplois comparés pour (*qānèh* / קָנֶה | *kalamos* / κάλαμος). Ce mot hébreu a la même souplesse : la tige, et la perche de l'arpenteur. [[Yeḥezqeʾl|YəḥèzqÉʾl]] voit un homme debout dans la porte, « *le roseau à mesurer* » en main (*Ézéchiel* 40:3).
 
-C'est aussi le roseau d'[[Yeshaʿyahu|Yəshaʿyāhū]], que cite *Matthieu* : « *Il ne brisera pas un* kalamon *froissé* » (*Matthieu* 12:20).
+C'est aussi le roseau d'[[Yeshaʿyahu|YəshaʿYāhū]], que cite *Matthieu* : « *Il ne brisera pas un* kalamon *froissé* » (*Matthieu* 12:20).
 
 ## D'où nous le savons
 

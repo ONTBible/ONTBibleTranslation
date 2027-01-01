@@ -14,7 +14,7 @@ Les disciples posent aussi la question : « *Dis-nous* pote *cela arrivera* »
 
 ### Jusqu'à quand
 
-Avec *heōs*, « jusqu'à », la question devient une plainte. Dans la Septante, la traduction grecque de la Bible hébraïque, *pote* a le plus souvent dessous (*mātay* / מָתַי | *pote* / πότε), 28 fois sur 39 emplois comparés. L'hébreu a la même tournure : *ʿad mātay*, « jusqu'à quand ». [[ʾEliyyahu|ʾÉliyyāhū]] la lance au peuple qui boite entre deux partis (*1 Rois* 18:21).
+Avec *heōs*, « jusqu'à », la question devient une plainte. Dans la Septante, la traduction grecque de la Bible hébraïque, *pote* a le plus souvent dessous (*mātay* / מָתַי | *pote* / πότε), 28 fois sur 39 emplois comparés. L'hébreu a la même tournure : *ʿad mātay*, « jusqu'à quand ». [[ʾEliyyahu|ʾÉliYYāhū]] la lance au peuple qui boite entre deux partis (*1 Rois* 18:21).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à son tour : « *Ô génération sans confiance,* heōs pote *serai-je auprès de vous ?* » (*Marc* 9:19). Et ceux qu'on a égorgés crient : « Heōs pote, *Maître* **qādōsh** *et vrai, ne juges-tu pas* […] *?* » (*Apocalypse* 6:10).
 

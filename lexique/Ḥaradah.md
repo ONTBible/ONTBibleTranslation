@@ -14,7 +14,7 @@
 
 ## Un camp nommé d'après la peur
 
-[[Yisraʾel|Yisřāʾél]] campe dans le désert, d'étape en étape. *Nombres* 33 en garde la liste. Le peuple quitte une montagne, puis : « *Ils campèrent à Ḥăřādāh* » (33:24). Au verset suivant : « *Ils partirent de Ḥăřādāh et campèrent à* [[Maqhelot|Maqhéloth]] » (33:25).
+[[Yisraʾel|YisřāʾÉl]] campe dans le désert, d'étape en étape. *Nombres* 33 en garde la liste. Le peuple quitte une montagne, puis : « *Ils campèrent à Ḥăřādāh* » (33:24). Au verset suivant : « *Ils partirent de Ḥăřādāh et campèrent à* [[Maqhelot|Maqhéloth]] » (33:25).
 
 ==Qui a tremblé, et devant quoi ?== Le texte ne le dit pas. L'étape suivante s'appelle « les rassemblements ».
 

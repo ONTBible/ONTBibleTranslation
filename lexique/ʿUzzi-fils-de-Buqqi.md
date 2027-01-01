@@ -14,9 +14,9 @@
 
 ## Une famille qu'on ne voit pas
 
-ʿUzzī est de la famille des **kohănīm**, ceux qui servent au sanctuaire. Il est fils de [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] et père de [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] (*1 Chroniques* 5:31-32 (6:5-6)). Il vient à la sixième place, si l'on compte [[ʾAharon|ʾAhăřon]] comme le premier.
+ʿUzzī est de la famille des **kohănīm**, ceux qui servent au sanctuaire. Il est fils de [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] et père de [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]] (*1 Chroniques* 5:31-32 (6:5-6)). Il vient à la sixième place, si l'on compte [[ʾAharon|ʾAhăřon]] comme le premier.
 
-Au temps de l'enfance de [[Shemuʾel|Shəmūʾél]], le sanctuaire est à [[Shiloh]]. Le **kohén** s'appelle [[ʿEli-kohen-à-Shiloh|ʿÉlī]] (*1 Samuel* 1:9). ==Or [[ʿEli-kohen-à-Shiloh|ʿÉlī]] n'est pas dans la liste de ʿUzzī.== Une autre branche servait donc à [[Shiloh]]. Que faisait la famille de ʿUzzī pendant ce temps ? Le texte ne le dit pas.
+Au temps de l'enfance de [[Shemuʾel|ShəmūʾÉl]], le sanctuaire est à [[Shiloh]]. Le **kohén** s'appelle [[ʿEli-kohen-à-Shiloh|ʿÉlī]] (*1 Samuel* 1:9). ==Or [[ʿEli-kohen-à-Shiloh|ʿÉlī]] n'est pas dans la liste de ʿUzzī.== Une autre branche servait donc à [[Shiloh]]. Que faisait la famille de ʿUzzī pendant ce temps ? Le texte ne le dit pas.
 
 ## Gardé dans les registres
 
@@ -26,13 +26,13 @@ Son nom n'a pourtant pas été perdu. Il est écrit une deuxième fois dans les 
 
 Sa maison : [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] son père.
 
-Son fils : [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]].
+Son fils : [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]].
 
 ## Le même nom
 
 Six autres personnes le portent.
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī de la famille de Yədaʿyāh]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī de la famille de YədaʿYāh]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī, fils de Bèlaʿ]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī, fils de Bānī]]
 - [[ʿUzzi-fils-de-Mikhri|ʿUzzī, fils de Mikhřī]]

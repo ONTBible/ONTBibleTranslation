@@ -22,7 +22,7 @@ Elle sert à dire l'âge d'une autre ville : « [[Ḥevron|Ḥèvřōn]] *fut b
 
 Un psaume y place les prodiges de la sortie de [[Mitsrayim|Mitsřayim]]. **YHWH** les a faits « *au pays de [[Mitsrayim|Mitsřayim]], au champ de Tsoʿan* » (*Psaumes* 78:12).
 
-Pour *Ésaïe*, c'est la ville des mauvais conseils : « *Les **sāřīm** de Tsoʿan ne sont que des sots* » (*Ésaïe* 19:11). Les **sāřīm** sont les hommes en charge. [[Yeḥezqeʾl|Yəḥèzqéʾl]] annonce qu'elle brûlera (*Ézéchiel* 30:14).
+Pour *Ésaïe*, c'est la ville des mauvais conseils : « *Les **sāřīm** de Tsoʿan ne sont que des sots* » (*Ésaïe* 19:11). Les **sāřīm** sont les hommes en charge. [[Yeḥezqeʾl|YəḥèzqÉʾl]] annonce qu'elle brûlera (*Ézéchiel* 30:14).
 
 ## Voir aussi
 

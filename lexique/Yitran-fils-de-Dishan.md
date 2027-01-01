@@ -16,7 +16,7 @@
 
 Les [[Ḥorim|Ḥořī]] étaient un peuple de la montagne, réparti en sept clans. [[Dishan-pere-de-Ḥemdan|Dīshān]] menait l'un d'eux. Yithřān est le troisième de ses quatre fils (*Genèse* 36:26 ; *1 Chroniques* 1:41).
 
-Un autre [[Yitran-fils-de-Tsofaḥ|Yithřān]] se trouve en [[Yisraʾel|Yisřāʾél]], dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chroniques* 7:37). Les deux hommes n'ont en commun que le nom.
+Un autre [[Yitran-fils-de-Tsofaḥ|Yithřān]] se trouve en [[Yisraʾel|YisřāʾÉl]], dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chroniques* 7:37). Les deux hommes n'ont en commun que le nom.
 
 ## Voir aussi
 

@@ -16,13 +16,13 @@
 
 Un bassin ==au pied de la ville==, au bout de la colline de [[Dāwid]] qui descend vers le midi, au point le plus bas. Il ne naît pas là : ==son eau vient d'ailleurs==.
 
-Elle vient de la source [[Giḥon|Gīḥōn]], la grande eau vive de la ville, qui jaillit sur l'autre flanc de la colline, dans le ravin du [[Qidron|Qidřōn]], à l'orient. [[Ḥizqiyyāhū]], quand le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] s'avance contre la ville, ==bouche la source et fait descendre ses eaux à l'occident de la ville de [[Dāwid]]== (*2 Chroniques* 32:30). On connaît ce tunnel : plus de cinq cents mètres, taillés dans le roc à partir des deux bouts.
+Elle vient de la source [[Giḥon|Gīḥōn]], la grande eau vive de la ville, qui jaillit sur l'autre flanc de la colline, dans le ravin du [[Qidron|Qidřōn]], à l'orient. [[ḤizqiYYāhū]], quand le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] s'avance contre la ville, ==bouche la source et fait descendre ses eaux à l'occident de la ville de [[Dāwid]]== (*2 Chroniques* 32:30). On connaît ce tunnel : plus de cinq cents mètres, taillés dans le roc à partir des deux bouts.
 
 En 1880, on y a retrouvé, gravé dans la paroi, un récit en hébreu. Il restait trois coudées à percer quand on entendit ==la voix d'un homme qui appelait l'autre== à travers la pierre. Puis les deux équipes se rejoignirent, pic contre pic, et les eaux coulèrent de la source au bassin.
 
 ### L'eau qui coule doucement
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] en fait une image, au temps d'[[ʾAḥaz|ʾĀḥāz]], le père de [[Ḥizqiyyāhū]]. Ces eaux coulaient donc déjà avant le grand tunnel. Le peuple ==a rejeté « les eaux du Shiloaḥ, qui vont doucement »==, et il met sa joie dans les rois d'à côté, celui de [[ʾĂřām]] et celui du septentrion. Alors **YHWH** fera monter sur lui ==les eaux du fleuve, puissantes et nombreuses== — le roi d'[[ʾAssur|ʾAshshūř]] (*Ésaïe* 8:6-7).
+[[Yeshaʿyahu|YəshaʿYāhū]] en fait une image, au temps d'[[ʾAḥaz|ʾĀḥāz]], le père de [[ḤizqiYYāhū]]. Ces eaux coulaient donc déjà avant le grand tunnel. Le peuple ==a rejeté « les eaux du Shiloaḥ, qui vont doucement »==, et il met sa joie dans les rois d'à côté, celui de [[ʾĂřām]] et celui du septentrion. Alors **YHWH** fera monter sur lui ==les eaux du fleuve, puissantes et nombreuses== — le roi d'[[ʾAssur|ʾAshshūř]] (*Ésaïe* 8:6-7).
 
 D'un côté, un filet d'eau qui ne fait pas de bruit, au pied de la ville. De l'autre, le [[Prat|Pəřāth]] en crue. Le **nāvīʾ** ne cache pas lequel est le plus fort. ==Il dit lequel on a refusé.==
 
@@ -52,14 +52,14 @@ Le mot « envoyer », que l'hébreu fait entendre, est perdu. *Jean* 9:7 doit 
 
 ## Voir aussi
 
-La ville : [[Yerushalayim|Yəřūshālayim]]. Le roi qui creusa : [[Ḥizqiyyāhū]]. Le fleuve du Jardin dont la source porte le **shém** : [[Gīḥōn]].
+La ville : [[Yerushalayim|Yəřūshālayim]]. Le roi qui creusa : [[ḤizqiYYāhū]]. Le fleuve du Jardin dont la source porte le **shém** : [[Gīḥōn]].
 
 L'autre eau de la ville où l'on attend une guérison : [[Beit-Ḥesda|Béth-Ḥèsdāʾ]].
 
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom n'y est écrit qu'une fois, en *Ésaïe* 8:6. Le tunnel est raconté en *2 Rois* 20:20 et *2 Chroniques* 32:30.
-- [Christopher Rollston, « The Siloam Inscription and Hezekiah's Tunnel »](https://www.bibleodyssey.org/articles/the-siloam-inscription-and-hezekiahs-tunnel/), *Bible Odyssey*, 2017. Il traduit les six lignes gravées, donne la longueur du tunnel, et dit que la plupart des savants le datent de Ḥizqiyyāhū, mais pas tous. La pierre est au musée d'Istanbul.
+- [Christopher Rollston, « The Siloam Inscription and Hezekiah's Tunnel »](https://www.bibleodyssey.org/articles/the-siloam-inscription-and-hezekiahs-tunnel/), *Bible Odyssey*, 2017. Il traduit les six lignes gravées, donne la longueur du tunnel, et dit que la plupart des savants le datent de ḤizqiYYāhū, mais pas tous. La pierre est au musée d'Istanbul.
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans [l'édition de la SBL](https://sblgnt.com/), 2010. *Jean* 9:1-41 et *Luc* 13:4.
 - [*Mishnah*, *Soukkah* 4:9](https://www.sefaria.org/Mishnah_Sukkah.4.9), mise par écrit vers l'an 200 : la cruche d'or remplie au Shiloaḥ, et la montée jusqu'à l'autel.
 

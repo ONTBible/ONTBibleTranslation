@@ -10,7 +10,7 @@
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le lien est ferme : 38 emplois comparés sur 41 rendent (*dəvash* / דְּבַשׁ | *meli* / μέλι). C'est le miel du pays promis, « *une* **ʾèřèts** *ruisselant de lait et de* dəvash » (*Deutéronome* 6:3).
 
-L'*Apocalypse* fait manger un petit livre : « *il fut dans ma bouche doux comme du* meli », et ensuite amer dans le ventre (*Apocalypse* 10:10). [[Yeḥezqeʾl|Yəḥèzqéʾl]] avait mangé un rouleau, lui aussi, et il l'avait trouvé doux « *comme du* dəvash » (*Ézéchiel* 3:3).
+L'*Apocalypse* fait manger un petit livre : « *il fut dans ma bouche doux comme du* meli », et ensuite amer dans le ventre (*Apocalypse* 10:10). [[Yeḥezqeʾl|YəḥèzqÉʾl]] avait mangé un rouleau, lui aussi, et il l'avait trouvé doux « *comme du* dəvash » (*Ézéchiel* 3:3).
 
 ## D'où nous le savons
 

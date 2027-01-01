@@ -25,8 +25,8 @@ Son frère : [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]].
 
 Trois autres personnes le portent.
 
-- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv, ancêtre de ʿOvadyāh]]
-- [[Yoʾav-fils-de-Serayah|Yōʾāv, fils de Səřāyāh]]
+- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv, ancêtre de ʿOvadYāh]]
+- [[Yoʾav-fils-de-Serayah|Yōʾāv, fils de SəřāYāh]]
 - [[Yoʾav|Yōʾāv, fils de Tsəřūyāh]]
 
 ## D'où nous le savons

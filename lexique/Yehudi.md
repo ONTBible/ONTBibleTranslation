@@ -14,7 +14,7 @@
 
 ## Va chercher le rouleau
 
-Au palais, les hauts responsables apprennent que [[Barukh|Bāřūkh]] vient de lire au peuple un rouleau de [[Yirmeyahu|Yiřməyāhū]]. Ils envoient Yəhūdī lui dire de venir avec le rouleau (*Jérémie* 36:14).
+Au palais, les hauts responsables apprennent que [[Barukh|Bāřūkh]] vient de lire au peuple un rouleau de [[Yirmeyahu|YiřməYāhū]]. Ils envoient Yəhūdī lui dire de venir avec le rouleau (*Jérémie* 36:14).
 
 [[Barukh|Bāřūkh]] vient et lit. Puis les responsables parlent au **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Celui-ci envoie à son tour Yəhūdī, cette fois dans la salle du scribe [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ]], où l'on a laissé le rouleau.
 
@@ -28,7 +28,7 @@ Qui tient le canif ? L'hébreu dit seulement « *il le déchirait* ». Ce peut
 
 ## Voir aussi
 
-Sa maison : [[Netanyahu-pere-de-Yehudi|Nəthanyāhū]] son père.
+Sa maison : [[Netanyahu-pere-de-Yehudi|NəthanYāhū]] son père.
 
 ## D'où nous le savons
 

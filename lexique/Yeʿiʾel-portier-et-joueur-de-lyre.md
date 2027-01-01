@@ -1,4 +1,4 @@
-# Yəʿīʾél, portier et joueur de lyre
+# YəʿīʾÉl, portier et joueur de lyre
 
 ## Prononciation
 
@@ -10,32 +10,32 @@
 
 ## Le **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Il se termine par **ʾÉl**, un nom de Dieu.
+(*YəʿīʾÉl* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Il se termine par **ʾÉl**, un nom de Dieu.
 
 ## Garder et jouer
 
-Yəʿīʾél ferme la liste des musiciens choisis pour accompagner le coffre de **YHWH**. Le verset se termine par « *les portiers* » (*1 Chroniques* 15:18). Ce mot vise au moins les deux derniers nommés, Yəʿīʾél et [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]].
+YəʿīʾÉl ferme la liste des musiciens choisis pour accompagner le coffre de **YHWH**. Le verset se termine par « *les portiers* » (*1 Chroniques* 15:18). Ce mot vise au moins les deux derniers nommés, YəʿīʾÉl et [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]].
 
 Mais il a aussi une lyre, avec cinq autres hommes (*1 Chroniques* 15:21). Le même homme garde donc l'entrée et joue pour **YHWH**.
 
 ## Un compagnon fidèle
 
-Où l'on trouve [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], Yəʿīʾél n'est pas loin. Dans le cortège, deux portiers veillent sur le coffre : [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] et un certain Yəḥiyyāh (*1 Chroniques* 15:24). C'est peut-être le même homme, avec un nom un peu différent. Le texte ne le dit pas.
+Où l'on trouve [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], YəʿīʾÉl n'est pas loin. Dans le cortège, deux portiers veillent sur le coffre : [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] et un certain YəḥiYYāh (*1 Chroniques* 15:24). C'est peut-être le même homme, avec un nom un peu différent. Le texte ne le dit pas.
 
-Quand le coffre est dans sa tente, les deux noms sont encore côte à côte, à la fin de la liste des musiciens (*1 Chroniques* 16:5). Un autre Yəʿīʾél est cité au début du même verset. Il s'agit sans doute de [[Yaʿaziʾel|Yaʿăzīʾél]], dont le nom aurait été mal copié.
+Quand le coffre est dans sa tente, les deux noms sont encore côte à côte, à la fin de la liste des musiciens (*1 Chroniques* 16:5). Un autre YəʿīʾÉl est cité au début du même verset. Il s'agit sans doute de [[Yaʿaziʾel|YaʿăzīʾÉl]], dont le nom aurait été mal copié.
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél de la famille d'ʾĂdonīqām]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél de la famille de Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, chef dans la tribu de Řəʾūvén]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, chef des Ləwiyyim sous Yoʾshiyyāhū]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, descendant d'ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, fils de Mattanyāh]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, fils de Ḥōthām]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, scribe de ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl de la famille d'ʾĂdonīqām]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl de la famille de Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, chef dans la tribu de Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl, chef des Ləwiyyim sous YoʾshiYYāhū]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, descendant d'ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, fils de MattanYāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, fils de Ḥōthām]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, scribe de ʿUzziYYāhū]]
 
 ## D'où nous le savons
 

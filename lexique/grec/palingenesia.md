@@ -22,7 +22,7 @@ La Septante ==ne l'emploie jamais==. Le mot ne vient donc pas du passage de l'h�
 
 ### Un trône et douze tribus
 
-La première est chez *Mattithyāhū*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ceux qui l'ont suivi que « *dans la* palingenesia » (*en tē palingenesia* / ἐν τῇ παλιγγενεσίᾳ), quand le fils de l'homme siégera sur le trône de sa **kāvōd**, ils siégeront eux aussi sur douze trônes, jugeant les douze tribus de [[Yisraʾel|Yisřāʾél]], *Matthieu* 19:28.
+La première est chez *MattithYāhū*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ceux qui l'ont suivi que « *dans la* palingenesia » (*en tē palingenesia* / ἐν τῇ παλιγγενεσίᾳ), quand le fils de l'homme siégera sur le trône de sa **kāvōd**, ils siégeront eux aussi sur douze trônes, jugeant les douze tribus de [[Yisraʾel|YisřāʾÉl]], *Matthieu* 19:28.
 
 Le verset attache le mot à un trône, à un jugement et aux tribus d'un peuple. ==Rien n'y parle d'un cycle.== On ne sait pas quel mot hébreu ou araméen se tient derrière ce grec.
 

@@ -13,7 +13,7 @@
 
 ## Un char poursuivi
 
-[[Yehuʾ|Yéhūʾ]] vient de tuer d'une flèche [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], le roi d'[[Yisraʾel|Yisřāʾél]]. Un autre roi était avec lui : [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], roi de [[Yehudah|Yəhūdāh]]. Il voit cela et s'enfuit sur son char.
+[[Yehuʾ|Yéhūʾ]] vient de tuer d'une flèche [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], le roi d'[[Yisraʾel|YisřāʾÉl]]. Un autre roi était avec lui : [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], roi de [[Yehudah|Yəhūdāh]]. Il voit cela et s'enfuit sur son char.
 
 [[Yehuʾ|Yéhūʾ]] le poursuit et crie : « *Lui aussi, frappez-le !* » C'est « *à la montée de [[Gur|Gūř]], qui est près de* [[Bilʿam-ville-de-Menashsheh|Yivləʿām]] » (*2 Rois* 9:27). L'hébreu garde l'ordre, et ne raconte pas le coup. Mais la suite le fait comprendre : le roi fuit encore jusqu'à [[Megiddo|Məgiddō]], et ==il y meurt==.
 
@@ -25,7 +25,7 @@ Près de [[Bilʿam-ville-de-Menashsheh|Yivləʿām]], que l'on situe à moins d'
 
 ## Voir aussi
 
-Celui qui fuit : [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]. Celui qui le poursuit : [[Yehuʾ|Yéhūʾ]]. La ville voisine : [[Bilʿam-ville-de-Menashsheh|Yivləʿām]]. Un fleuve porte le même nom dans le *Ḥăzōn ʾAvřāhām* : [[Gur|le Gūř]].
+Celui qui fuit : [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]]. Celui qui le poursuit : [[Yehuʾ|Yéhūʾ]]. La ville voisine : [[Bilʿam-ville-de-Menashsheh|Yivləʿām]]. Un fleuve porte le même nom dans le *Ḥăzōn ʾAvřāhām* : [[Gur|le Gūř]].
 
 ## D'où nous le savons
 

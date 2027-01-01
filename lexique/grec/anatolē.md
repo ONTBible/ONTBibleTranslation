@@ -18,7 +18,7 @@ Des mages arrivent « *des levers* », donc d'orient (*Matthieu* 2:1). Ils dis
 
 ### Un lever venu d'en haut
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], à la naissance de son fils, chante la compassion d'**ʾĔlohīm**, par laquelle « *nous visitera une* anatolē *d'en haut* » (*Luc* 1:78). L'image est étrange, car un astre monte d'en bas. La suite parle d'éclairer ceux qui sont assis dans les ténèbres : c'est une lumière. Le verbe *anatellō* se dit aussi d'une plante qui pousse, et la Septante met *anatolē* ailleurs pour *tsèmaḥ*, « le germe » : « *voici un homme,* anatolē *est son* **shém** » (*Zacharie* 6:12). Cette seconde image peut rester derrière la première.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], à la naissance de son fils, chante la compassion d'**ʾĔlohīm**, par laquelle « *nous visitera une* anatolē *d'en haut* » (*Luc* 1:78). L'image est étrange, car un astre monte d'en bas. La suite parle d'éclairer ceux qui sont assis dans les ténèbres : c'est une lumière. Le verbe *anatellō* se dit aussi d'une plante qui pousse, et la Septante met *anatolē* ailleurs pour *tsèmaḥ*, « le germe » : « *voici un homme,* anatolē *est son* **shém** » (*Zacharie* 6:12). Cette seconde image peut rester derrière la première.
 
 ## D'où nous le savons
 

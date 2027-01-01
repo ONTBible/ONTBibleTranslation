@@ -20,8 +20,8 @@
 Quand un **mèlèkh** meurt, le livre dit souvent où lire la suite de son histoire. Trois fois, il renvoie à ʿIddō :
 
 - pour la fin de [[Shelomoh|Shəlomoh]], à ses visions « *sur [[Yarovʿam|Yāřovʿām]], fils de [[Nevat|Nəvāt]]* » (*2 Chroniques* 9:29) ;
-- pour [[Reḥavʿam|Řəḥavʿām]], à un écrit où il est cité avec le **nāvīʾ** [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh]] (*2 Chroniques* 12:15) ;
-- pour [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], à son *midřāsh*, un récit qui cherche et qui explique (*2 Chroniques* 13:22).
+- pour [[Reḥavʿam|Řəḥavʿām]], à un écrit où il est cité avec le **nāvīʾ** [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh]] (*2 Chroniques* 12:15) ;
+- pour [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], à son *midřāsh*, un récit qui cherche et qui explique (*2 Chroniques* 13:22).
 
 Aucun de ces textes ne nous est parvenu.
 

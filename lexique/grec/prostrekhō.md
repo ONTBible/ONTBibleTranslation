@@ -14,7 +14,7 @@ Un homme arrive en courant sur la route et tombe à genoux devant [[Yeshuaʿ-de-
 
 Un peu plus tôt, une foule entière l'avait fait. En le voyant, tous furent saisis, « *et*, prostrekhontes, *ils le saluaient* » (*Marc* 9:15).
 
-La troisième course se fait le long d'un char. La **Řūaḥ** a dit à [[Filippos-un-des-Sept|Filippos]] de le rejoindre. « Prosdramōn, [[Filippos-un-des-Sept|Filippos]] *l'entendit lire le* **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], *et il dit : Comprends-tu donc ce que tu lis ?* » (*Actes* 8:30). L'homme lisait donc à voix haute.
+La troisième course se fait le long d'un char. La **Řūaḥ** a dit à [[Filippos-un-des-Sept|Filippos]] de le rejoindre. « Prosdramōn, [[Filippos-un-des-Sept|Filippos]] *l'entendit lire le* **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]], *et il dit : Comprends-tu donc ce que tu lis ?* » (*Actes* 8:30). L'homme lisait donc à voix haute.
 
 ## D'où nous le savons
 

@@ -30,7 +30,7 @@ De là, [[Dawid|Dāwid]] attaque des peuples du désert, du côté de [[Mitsrayi
 
 ## Le renvoi avant la bataille
 
-Les [[Pelishtim|Pəlishtīm]] se rassemblent contre [[Yisraʾel|Yisřāʾél]]. ʾĀkhīsh veut emmener [[Dawid|Dāwid]] et promet d'en faire le gardien de sa tête, c'est-à-dire son garde personnel (*1 Samuel* 28:2). Les deux hommes marchent à l'arrière de l'armée.
+Les [[Pelishtim|Pəlishtīm]] se rassemblent contre [[Yisraʾel|YisřāʾÉl]]. ʾĀkhīsh veut emmener [[Dawid|Dāwid]] et promet d'en faire le gardien de sa tête, c'est-à-dire son garde personnel (*1 Samuel* 28:2). Les deux hommes marchent à l'arrière de l'armée.
 
 Les **sāřīm** des [[Pelishtim|Pəlishtīm]], leurs chefs, refusent. Ils craignent que [[Dawid|Dāwid]] se retourne contre eux en plein combat. ʾĀkhīsh le défend, puis cède. Il jure par **YHWH** qu'il n'a rien trouvé de mauvais en lui. Il lui dit même : « *Tu es **tōv** à mes yeux comme un **malʾākh** de **ʾĔlohīm*** » (*1 Samuel* 29:9). Un **malʾākh** est un envoyé. Le lendemain, à l'aube, [[Dawid|Dāwid]] s'en va.
 

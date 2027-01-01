@@ -11,7 +11,7 @@
 
 Couper court : (*suntemnō* / συντέμνω) unit *sun* et *temnō*, « couper ». Les Grecs raccourcissent ainsi la proue d'un navire, un honneur, des dépenses. Ils taillent aussi des tuniques.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] en grec : « *car, menant à terme et* suntemnōn *une parole,* **YHWH** *l'accomplira sur la* **ʾèřèts** » (*Romains* 9:28). On hésite entre « abréger » et « trancher ». L'hébreu d'*Ésaïe* 10:23 parle d'une fin décidée, avec le verbe *ḥārats*, « décider ». Quand la Septante, la traduction grecque de la Bible hébraïque, emploie *suntemnō*, c'est surtout pour ce verbe-là.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|YəshaʿYāhū]] en grec : « *car, menant à terme et* suntemnōn *une parole,* **YHWH** *l'accomplira sur la* **ʾèřèts** » (*Romains* 9:28). On hésite entre « abréger » et « trancher ». L'hébreu d'*Ésaïe* 10:23 parle d'une fin décidée, avec le verbe *ḥārats*, « décider ». Quand la Septante, la traduction grecque de la Bible hébraïque, emploie *suntemnō*, c'est surtout pour ce verbe-là.
 
 ## D'où nous le savons
 

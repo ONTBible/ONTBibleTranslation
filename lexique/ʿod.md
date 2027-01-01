@@ -19,7 +19,7 @@ Ce qu'il faut voir, c'est ce qui se passe quand on lui met une négation.
 
 Les grandes promesses se bâtissent avec ces deux petits mots. Après les eaux, **ʾĔlohīm** dit à [[Noaḥ]] : « *toute chair ne sera plus retranchée par les eaux du **mabbūl**, et il n'y aura plus de **mabbūl** pour détruire l'**ʾèřèts*** » (*wə-loʾ yihyèh ʿōd mabbūl* / וְלֹא יִהְיֶה עוֹד מַבּוּל, *Genèse* 9:11). ==Deux fois *loʾ… ʿōd* dans un seul verset==, et une troisième quatre versets plus loin.
 
-Le même tour change un nom : « *on n'appellera plus ton **shém** [[ʾAvřām]], ton **shém** sera [[ʾAvřāhām]]* » (17:5). Et [[Yeshaʿyahu|Yəshaʿyāhū]] s'en sert pour les armes : « *un **gōy** ne lèvera plus l'épée contre un **gōy**, et ils n'apprendront plus la guerre* » (*Ésaïe* 2:4).
+Le même tour change un nom : « *on n'appellera plus ton **shém** [[ʾAvřām]], ton **shém** sera [[ʾAvřāhām]]* » (17:5). Et [[Yeshaʿyahu|YəshaʿYāhū]] s'en sert pour les armes : « *un **gōy** ne lèvera plus l'épée contre un **gōy**, et ils n'apprendront plus la guerre* » (*Ésaïe* 2:4).
 
 ## Sans négation, ce qui dure
 

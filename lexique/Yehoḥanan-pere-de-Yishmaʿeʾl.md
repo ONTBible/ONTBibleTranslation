@@ -1,4 +1,4 @@
-# Yəhōḥānān, père de Yishmāʿéʾl
+# Yəhōḥānān, père de YishmāʿÉʾl
 
 ## Prononciation
 
@@ -15,26 +15,26 @@
 
 ## Un nom dans la liste des officiers
 
-Yəhōḥānān est le père de [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]], un des cinq chefs de cent hommes qui aident le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] à rendre le royaume au jeune [[Yoʾash|Yōʾāsh]] (*2 Chroniques* 23:1).
+Yəhōḥānān est le père de [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl]], un des cinq chefs de cent hommes qui aident le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] à rendre le royaume au jeune [[Yoʾash|Yōʾāsh]] (*2 Chroniques* 23:1).
 
 Un [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān]] commandait déjà une grande troupe sous le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], une génération plus tôt environ (*2 Chroniques* 17:15). Un fils d'officier devenu officier, ce serait possible. Le texte ne dit pas s'il s'agit du même homme.
 
 ## Voir aussi
 
-Son fils : [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]].
+Son fils : [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl]].
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la famille de Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, chef d'armée de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, fils d'ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, fils de Məshèlèmyāhū]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, fils de Tōviyyāh]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, fils de MəshèlèmYāhū]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, fils de TōviYYāh]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, présent à la fête du mur]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, père de ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 

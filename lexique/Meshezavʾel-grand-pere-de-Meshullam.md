@@ -1,4 +1,4 @@
-# Məshézavʾél, grand-père de Məshullām
+# MəshézavʾÉl, grand-père de Məshullām
 
 ## Prononciation
 
@@ -11,22 +11,22 @@
 
 ## Le **Shém**
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל) veut dire « **ʾÉl** délivre ». **ʾÉl** veut dire Dieu. La première partie du nom vient d'un verbe araméen, la langue parlée à [[Bavel|Bāvèl]].
+(*MəshézavʾÉl* / מְשֵׁיזַבְאֵל) veut dire « **ʾÉl** délivre ». **ʾÉl** veut dire Dieu. La première partie du nom vient d'un verbe araméen, la langue parlée à [[Bavel|Bāvèl]].
 
 ## Trois générations sur une ligne
 
-Le livre présente ainsi un homme qui répare la muraille : « *[[Meshullam-fils-de-Berekhyah|Məshullām]], fils de [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], fils de Məshézavʾél* » (*Néhémie* 3:4). Məshézavʾél ne paraît qu'ici. Il a peut-être vécu à [[Bavel|Bāvèl]], comme son nom le fait penser, mais le texte ne le dit pas. Un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] signe plus tard l'engagement du peuple à suivre la Tōřāh (*Néhémie* 10:22 (10:21)).
+Le livre présente ainsi un homme qui répare la muraille : « *[[Meshullam-fils-de-Berekhyah|Məshullām]], fils de [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh]], fils de MəshézavʾÉl* » (*Néhémie* 3:4). MəshézavʾÉl ne paraît qu'ici. Il a peut-être vécu à [[Bavel|Bāvèl]], comme son nom le fait penser, mais le texte ne le dit pas. Un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl]] signe plus tard l'engagement du peuple à suivre la Tōřāh (*Néhémie* 10:22 (10:21)).
 
 ## Voir aussi
 
-Son fils : [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]].
+Son fils : [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél, chef du peuple sous Nəḥèmyāh]]
-- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél, père de Pəthaḥyāh]]
+- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl, chef du peuple sous NəḥèmYāh]]
+- [[Meshezavʾel-pere-de-Petaḥyah|MəshézavʾÉl, père de PəthaḥYāh]]
 
 ## D'où nous le savons
 

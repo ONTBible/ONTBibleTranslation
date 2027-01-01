@@ -14,7 +14,7 @@
 
 ## La peur à Yəřūshālayim
 
-ʾĂdonī-Tsèdèq est le **mèlèkh**, le roi, de [[Yerushalayim|Yəřūshālayim]]. Il apprend que [[Yeriḥo|Yəřīḥō]] et [[ʿAi|ʿAy]] sont tombées. Pire : [[Givʿon|Givʿōn]], une grande ville de guerriers, vient de faire la paix avec [[Yisraʾel|Yisřāʾél]] (*Josué* 10:1-2).
+ʾĂdonī-Tsèdèq est le **mèlèkh**, le roi, de [[Yerushalayim|Yəřūshālayim]]. Il apprend que [[Yeriḥo|Yəřīḥō]] et [[ʿAi|ʿAy]] sont tombées. Pire : [[Givʿon|Givʿōn]], une grande ville de guerriers, vient de faire la paix avec [[Yisraʾel|YisřāʾÉl]] (*Josué* 10:1-2).
 
 Il appelle quatre autres rois : « *Montez vers moi et aidez-moi, frappons [[Givʿon|Givʿōn]]* » (*Josué* 10:4).
 

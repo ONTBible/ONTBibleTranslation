@@ -1,4 +1,4 @@
-# Bānī, chef du peuple sous Nəḥèmyāh
+# Bānī, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -22,7 +22,7 @@ Dix autres personnes le portent.
 - [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī, ancêtre d'une famille du premier retour]]
 - [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī, ancêtre de la famille de Maʿăday]]
 - [[Bani-fils-de-Shemer|Bānī, fils de Shèmèř]]
-- [[Bani-fils-de-Ḥashavyah|Bānī, fils de Ḥăshavyāh]]
+- [[Bani-fils-de-Ḥashavyah|Bānī, fils de ḤăshavYāh]]
 - [[Bani-le-Gadi|Bānī, le Gādī]]
 - [[Bani-pere-d-ʾImri|Bānī, père d'ʾImřī]]
 - [[Bani-pere-de-Reḥum|Bānī, père de Řəḥūm]]

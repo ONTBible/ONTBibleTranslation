@@ -1,4 +1,4 @@
-# ʿĂdāyāh de la seconde famille de Bānī
+# ʿĂdāYāh de la seconde famille de Bānī
 
 ## Prononciation
 
@@ -9,21 +9,21 @@
 
 ## Le **Shém**
 
-(*ʿĂdāyāh* / עֲדָיָה) veut dire « **YHWH** s'est paré », comme on met une parure.
+(*ʿĂdāYāh* / עֲדָיָה) veut dire « **YHWH** s'est paré », comme on met une parure.
 
 ## Le dix-huitième
 
-ʿĂdāyāh vient après [[Natan-de-la-seconde-famille-de-Bani|Nāthān]], dans la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:39). Dix-sept hommes de cette famille sont nommés avant lui, neuf le sont après. Tous ont épousé des femmes d'autres peuples. Un autre [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh]] a déjà été relevé pour la même raison, lui aussi chez des fils de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Esdras* 10:29). Le livre les compte séparément.
+ʿĂdāYāh vient après [[Natan-de-la-seconde-famille-de-Bani|Nāthān]], dans la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:39). Dix-sept hommes de cette famille sont nommés avant lui, neuf le sont après. Tous ont épousé des femmes d'autres peuples. Un autre [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāYāh]] a déjà été relevé pour la même raison, lui aussi chez des fils de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Esdras* 10:29). Le livre les compte séparément.
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh de la première famille de Bānī]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh, fils de Shimʿī]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh, fils de Yōyāřīv]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh, fils de Yəřoḥām]]
-- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh, père de Yədīdāh]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāYāh de la première famille de Bānī]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh, fils de Shimʿī]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh, fils de Yōyāřīv]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh, fils de Yəřoḥām]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh, père de Yədīdāh]]
 
 ## D'où nous le savons
 

@@ -15,7 +15,7 @@
 
 ## Une promesse pour lui seul
 
-Shimʿōn vit à [[Yerushalayim|Yəřūshālayim]]. *Luc* ne donne ni son père, ni son métier, ni son âge. Il dit qu'il est juste, et attentif à **ʾĔlohīm**. Il attend « *la consolation* » de son peuple, [[Yisraʾel|Yisřāʾél]] (*Luc* 2:25) : le jour où il sera relevé.
+Shimʿōn vit à [[Yerushalayim|Yəřūshālayim]]. *Luc* ne donne ni son père, ni son métier, ni son âge. Il dit qu'il est juste, et attentif à **ʾĔlohīm**. Il attend « *la consolation* » de son peuple, [[Yisraʾel|YisřāʾÉl]] (*Luc* 2:25) : le jour où il sera relevé.
 
 La **Řūaḥ ha-Qodèsh**, le souffle d'**ʾĔlohīm**, repose sur lui. Elle lui a fait savoir une chose : il ne verra pas la mort avant d'avoir vu l'Oint de **YHWH**, en grec le *Khristos* (*Luc* 2:26). Un oint, c'est un homme choisi, sur qui on a versé de l'huile.
 

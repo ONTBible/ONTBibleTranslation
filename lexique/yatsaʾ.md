@@ -30,7 +30,7 @@ Le verbe revient ==neuf fois== dans le seul chapitre 19 de la Genèse. La foule 
 Une forme du verbe mérite qu'on s'y arrête : *hōtséʾthīkhā* (הוֹצֵאתִיךָ), « ==je t'ai fait sortir== ». Elle ne paraît que trois fois dans toute la Bible, et chaque fois **YHWH** se présente :
 
 - à [[ʾAvram|ʾAvřām]] : « *je suis **YHWH**, qui t'ai fait sortir d'[[ʾUr Kasdim|ʾŪř]] des [[Kasdim|Kasdīm]]* » (Genèse 15:7) ;
-- à [[Yisraʾel|Yisřāʾél]], au Sinaï : « *je suis **YHWH** ton **ʾĔlohīm**, qui t'ai fait sortir du pays de* [[Mitsrayim|Mitsřayim]] » (Exode 20:2) ;
+- à [[Yisraʾel|YisřāʾÉl]], au Sinaï : « *je suis **YHWH** ton **ʾĔlohīm**, qui t'ai fait sortir du pays de* [[Mitsrayim|Mitsřayim]] » (Exode 20:2) ;
 - dans le rappel de [[Mosheh|Moshèh]], avec les mêmes mots (Deutéronome 5:6).
 
 ==Un homme seul, puis un peuple entier, et le même mot.== Avant de demander quoi que ce soit, **YHWH** rappelle ce qu'il a fait. Il s'est fait connaître en ouvrant une porte.

@@ -1,4 +1,4 @@
-# Zəřaḥyāh, père d'ʾÈlyəhōʿénay
+# ZəřaḥYāh, père d'ʾÈlYəhōʿénay
 
 ## Prononciation
 
@@ -11,23 +11,23 @@
 
 ## Le **Shém**
 
-(*Zəřaḥyāh* / זְרַחְיָה) veut dire « Yāh s'est levé », comme se lève le soleil. Yāh est une forme courte de **YHWH**.
+(*ZəřaḥYāh* / זְרַחְיָה) veut dire « Yāh s'est levé », comme se lève le soleil. Yāh est une forme courte de **YHWH**.
 
 ## Connu par son fils
 
-Zəřaḥyāh est de la famille de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], exilée à [[Bavel|Bāvèl]]. Son fils [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] en ramène deux cents hommes vers [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:4). De lui-même, on ne sait pas s'il a fait le voyage.
+ZəřaḥYāh est de la famille de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], exilée à [[Bavel|Bāvèl]]. Son fils [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]] en ramène deux cents hommes vers [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:4). De lui-même, on ne sait pas s'il a fait le voyage.
 
-Un [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] plus ancien est un ancêtre de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], le **kohén** qui dirige ce retour (*Esdras* 7:4).
+Un [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]] plus ancien est un ancêtre de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], le **kohén** qui dirige ce retour (*Esdras* 7:4).
 
 ## Voir aussi
 
-Son fils : [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]].
+Son fils : [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh, fils de ʿUzzī]]
+- [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh, fils de ʿUzzī]]
 
 ## D'où nous le savons
 

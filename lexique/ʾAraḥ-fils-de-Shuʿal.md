@@ -22,14 +22,14 @@ Une grande famille porte aussi ce nom, celle d'un [[ʾAraḥ-ancêtre-d-une-fami
 
 Sa maison : [[ʿUllaʾ|ʿUllāʾ]] son père, peut-être [[Shuʿal|Shūʿāl]].
 
-Ses frères : [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] et [[Ritsyaʾ|Řitsyāʾ]].
+Ses frères : [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]] et [[Ritsyaʾ|Řitsyāʾ]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
 - [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ, ancêtre d'une famille du premier retour]]
-- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ, père de Shəkhanyāh]]
+- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ, père de ShəkhanYāh]]
 
 ## D'où nous le savons
 

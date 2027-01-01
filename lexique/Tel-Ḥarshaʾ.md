@@ -15,7 +15,7 @@
 
 ## Le point de départ
 
-Des exilés quittent [[Bavel|Bāvèl]] pour rentrer à [[Yerushalayim|Yəřūshālayim]]. On les compte, famille par famille. Un groupe arrive de cinq endroits, dont [[Tel-Melaḥ|Tél Mèlaḥ]] et Tél Ḥařshāʾ. Et ceux-là ont un problème : « *ils ne purent pas dire la maison de leurs pères* » (*Esdras* 2:59). Rien ne prouve qu'ils sont de [[Yisraʾel|Yisřāʾél]].
+Des exilés quittent [[Bavel|Bāvèl]] pour rentrer à [[Yerushalayim|Yəřūshālayim]]. On les compte, famille par famille. Un groupe arrive de cinq endroits, dont [[Tel-Melaḥ|Tél Mèlaḥ]] et Tél Ḥařshāʾ. Et ceux-là ont un problème : « *ils ne purent pas dire la maison de leurs pères* » (*Esdras* 2:59). Rien ne prouve qu'ils sont de [[Yisraʾel|YisřāʾÉl]].
 
 ==On les inscrit quand même.== Ils sont six cent cinquante-deux (*Esdras* 2:60). *Néhémie* 7:61-62 recopie la liste et en compte six cent quarante-deux.
 
@@ -23,7 +23,7 @@ Le lieu est en Babylonie. On ne l'a pas retrouvé.
 
 ## Voir aussi
 
-L'autre butte : [[Tel-Melaḥ|Tél Mèlaḥ]]. Les familles : [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]], [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]], [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Un homme du même nom : [[Ḥarshaʾ|Ḥařshāʾ]].
+L'autre butte : [[Tel-Melaḥ|Tél Mèlaḥ]]. Les familles : [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh]], [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]], [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Un homme du même nom : [[Ḥarshaʾ|Ḥařshāʾ]].
 
 ## D'où nous le savons
 

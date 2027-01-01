@@ -26,7 +26,7 @@ Ici, les deux noms se suivent encore : ʿĀmōs, fils de [[Naḥum-fils-d-Esli|N
 
 Sa maison : [[Naḥum-fils-d-Esli|Naḥūm]] son père.
 
-Son fils : [[Mattityah-fils-de-ʿAmos|Mattithyāh]].
+Son fils : [[Mattityah-fils-de-ʿAmos|MattithYāh]].
 
 ## Le même nom
 

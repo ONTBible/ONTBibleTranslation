@@ -22,7 +22,7 @@ Sa maison : [[Divlayim]] son père.
 
 Son **ʾīsh** : [[Hosheaʿ|Hōshéaʿ]].
 
-Ses enfants : [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] et [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]].
+Ses enfants : [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] et [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]].
 
 ## Le même nom
 

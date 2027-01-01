@@ -16,7 +16,7 @@
 
 ## Le dernier des chefs
 
-Məshullām ferme la liste des neuf chefs que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envoie chercher des [[Lewi|Ləwiyyim]], les hommes de [[Lewi|Léwī]] (*Esdras* 8:16). Il vient après [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]].
+Məshullām ferme la liste des neuf chefs que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envoie chercher des [[Lewi|Ləwiyyim]], les hommes de [[Lewi|Léwī]] (*Esdras* 8:16). Il vient après [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh]].
 
 Quelques mois plus tard, à [[Yerushalayim|Yəřūshālayim]], un [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] intervient dans l'affaire des mariages avec des étrangères (*Esdras* 10:15). Est-ce le même homme ? L'époque et la ville conviennent, mais le nom est trop courant pour en être sûr.
 
@@ -27,15 +27,15 @@ Quelques mois plus tard, à [[Yerushalayim|Yəřūshālayim]], un [[Meshullam-m�
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām de la famille d'ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām de la famille de Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām de la famille de Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, debout à gauche de ʿÈzřāʾ]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, fils d'ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, fils d'ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, fils de Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, fils de Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, fils de Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grand-père de Shāfān]]

@@ -13,19 +13,19 @@
 
 ## Mille coudées de mur
 
-Le mur de [[Yerushalayim|Yəřūshālayim]] est en ruine depuis plus d'un siècle. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] arrive de l'orient, où il servait le roi de [[Paras|Pāřas]], et partage le travail : à chacun son morceau. [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]] et les habitants de Zānōaḥ prennent la porte de la Vallée. Ils la bâtissent, posent les battants, les verrous et les barres. Puis ils réparent mille coudées de mur, près de cinq cents mètres (*Néhémie* 3:13).
+Le mur de [[Yerushalayim|Yəřūshālayim]] est en ruine depuis plus d'un siècle. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] arrive de l'orient, où il servait le roi de [[Paras|Pāřas]], et partage le travail : à chacun son morceau. [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]] et les habitants de Zānōaḥ prennent la porte de la Vallée. Ils la bâtissent, posent les battants, les verrous et les barres. Puis ils réparent mille coudées de mur, près de cinq cents mètres (*Néhémie* 3:13).
 
 Ces gens n'habitent pas [[Yerushalayim|Yəřūshālayim]]. Leur village est plus bas, dans les collines basses, à l'occident (*Josué* 15:34 ; *Néhémie* 11:30). On le place à Khirbet Zanu', près de [[Bet-Shemesh|Béth Shèmèsh]], où le nom s'est gardé.
 
 ## Une seconde Zānōaḥ
 
-*Josué* 15:56 en nomme une autre, dans les montagnes de [[Yehudah|Yəhūdāh]], au midi de [[Ḥevron|Ḥèvřōn]]. *1 Chroniques* 4:18 appelle [[Yequtiʾel|Yəqūthīʾél]] « *père de Zānōaḥ* », c'est-à-dire son fondateur. Le verset ne dit pas laquelle des deux.
+*Josué* 15:56 en nomme une autre, dans les montagnes de [[Yehudah|Yəhūdāh]], au midi de [[Ḥevron|Ḥèvřōn]]. *1 Chroniques* 4:18 appelle [[Yequtiʾel|YəqūthīʾÉl]] « *père de Zānōaḥ* », c'est-à-dire son fondateur. Le verset ne dit pas laquelle des deux.
 
 ## Voir aussi
 
 Celui qui mène ses habitants au mur : [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]].
 
-Son fondateur, ou celui de l'autre : [[Yequtiʾel|Yəqūthīʾél]].
+Son fondateur, ou celui de l'autre : [[Yequtiʾel|YəqūthīʾÉl]].
 
 Des villages voisins : [[Tsorʿah|Tsořʿāh]] et [[Yarmut|Yařmūth]].
 

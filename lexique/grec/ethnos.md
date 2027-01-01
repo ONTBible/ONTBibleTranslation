@@ -19,7 +19,7 @@ Des abeilles, des oiseaux, des mouches : dans la vieille poésie grecque, une fo
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu est le plus souvent (**gōy** / גּוֹי | *ethnos* / ἔθνος) : 491 fois sur 644. Le lien est très serré, car **gōy** devient *ethnos* 96 fois sur cent.
 
-**Gōy** n'est pas une injure, et il n'exclut pas [[Yisraʾel|Yisřāʾél]]. **YHWH** promet à [[ʾAvraham|ʾAvřāhām]] : « *je ferai de toi un grand* **gōy** » (*Genèse* 12:2). Au désert, il dit au peuple : « *vous serez pour moi un royaume de* **kohănīm** *et un* **gōy** **qādōsh** » (*Exode* 19:6). La première lettre de [[Kefaʾ|Kéfāʾ]] reprend ces mots : « ethnos **qādōsh** » (*1 Pierre* 2:9).
+**Gōy** n'est pas une injure, et il n'exclut pas [[Yisraʾel|YisřāʾÉl]]. **YHWH** promet à [[ʾAvraham|ʾAvřāhām]] : « *je ferai de toi un grand* **gōy** » (*Genèse* 12:2). Au désert, il dit au peuple : « *vous serez pour moi un royaume de* **kohănīm** *et un* **gōy** **qādōsh** » (*Exode* 19:6). La première lettre de [[Kefaʾ|Kéfāʾ]] reprend ces mots : « ethnos **qādōsh** » (*1 Pierre* 2:9).
 
 ### Les autres
 

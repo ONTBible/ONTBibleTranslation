@@ -11,7 +11,7 @@
 
 La vigne porte des grappes, et ce qu'on y mange, ce sont les raisins mûrs : (*stafulē* / σταφυλή). Le grec a d'autres mots pour le raisin vert et pour le raisin sec. Les médecins donnent aussi ce nom à la luette, quand elle gonfle et pend comme un grain.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, six emplois sur sept rendent (*ʿénāv* / עֵנָב | *stafulē* / σταφυλή), le raisin. Chez [[Hosheaʿ|Hōshéaʿ]], **YHWH** se souvient : « *Comme des* ʿănāvīm *dans le désert, j'ai trouvé* [[Yisraʾel|Yisřāʾél]] » (*Osée* 9:10).
+Dans la Septante, la traduction grecque de la Bible hébraïque, six emplois sur sept rendent (*ʿénāv* / עֵנָב | *stafulē* / σταφυλή), le raisin. Chez [[Hosheaʿ|Hōshéaʿ]], **YHWH** se souvient : « *Comme des* ʿănāvīm *dans le désert, j'ai trouvé* [[Yisraʾel|YisřāʾÉl]] » (*Osée* 9:10).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de ceux qu'on reconnaît à leurs fruits : « *Cueille-t-on des* stafulas *sur des épines, ou des figues sur des chardons ?* » (*Matthieu* 7:16).
 

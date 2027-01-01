@@ -15,7 +15,7 @@ Ce qui est *prokheiros* est sous la main, prêt à servir. De là vient (*prokhe
 
 ### Trois fois dans les Actes
 
-Deux fois, l'homme choisi est [[Shaʾul-de-Tarsos|Shāʾūl]]. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] lui dit : « L'**ʾĔlohīm** *de nos pères t'a* proekheirisato *pour connaître sa volonté* » (*Actes* 22:14). Le Seigneur lui-même lui parle ainsi : « *je te suis apparu pour te* prokheirisasthai *serviteur et témoin* » (*Actes* 26:16).
+Deux fois, l'homme choisi est [[Shaʾul-de-Tarsos|Shāʾūl]]. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] lui dit : « L'**ʾĔlohīm** *de nos pères t'a* proekheirisato *pour connaître sa volonté* » (*Actes* 22:14). Le Seigneur lui-même lui parle ainsi : « *je te suis apparu pour te* prokheirisasthai *serviteur et témoin* » (*Actes* 26:16).
 
 La troisième fois, c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *l'Oint* prokekheirismenon *pour vous* » (*Actes* 3:20). ==Il est déjà désigné== ; le verset attend qu'il soit envoyé.
 

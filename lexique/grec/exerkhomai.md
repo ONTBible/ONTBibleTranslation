@@ -19,7 +19,7 @@ Les Grecs le disaient aussi d'un acteur qui paraît sur la scène, d'une armée 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, un seul verbe se tient presque partout dessous : (*yātsāʾ* / יָצָא | *exerkhomai* / ἐξέρχομαι), 446 fois sur 481. C'est le verbe de la sortie de [[Mitsrayim|Mitsřayim]] : en ce jour-là, toutes les armées de **YHWH** « sortirent » du pays (*Exode* 12:41).
 
-*Yātsāʾ* dit aussi l'origine. De [[Beit-Leḥem|Béth Lèḥèm]] « sortira » celui qui gouvernera [[Yisraʾel|Yisřāʾél]] (*Michée* 5:1), et *Matthieu* 2:6 le redit avec *exerkhomai*. La lettre aux Hébreux parle de même des descendants : ils sont « exelēluthotas *des reins* d'[[ʾAvraham|ʾAvřāhām]] » (*Hébreux* 7:5).
+*Yātsāʾ* dit aussi l'origine. De [[Beit-Leḥem|Béth Lèḥèm]] « sortira » celui qui gouvernera [[Yisraʾel|YisřāʾÉl]] (*Michée* 5:1), et *Matthieu* 2:6 le redit avec *exerkhomai*. La lettre aux Hébreux parle de même des descendants : ils sont « exelēluthotas *des reins* d'[[ʾAvraham|ʾAvřāhām]] » (*Hébreux* 7:5).
 
 ### Ce qui sort sans avoir de pieds
 

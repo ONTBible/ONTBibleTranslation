@@ -1,4 +1,4 @@
-# ʿĂsāyāh, chef des fils de Məřāřī
+# ʿĂsāYāh, chef des fils de Məřāřī
 
 ## Prononciation
 
@@ -10,20 +10,20 @@
 
 ## Le **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה) veut dire « Yāh a fait ». Yāh est une forme courte de **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה) veut dire « Yāh a fait ». Yāh est une forme courte de **YHWH**.
 
 ## La troupe la plus nombreuse
 
-Six chefs de [[Lewi|Ləwiyyim]] viennent avec leurs hommes pour porter le coffre de **YHWH** à [[Yerushalayim|Yəřūshālayim]]. ʿĂsāyāh amène deux cent vingt hommes, plus que tous les autres (*1 Chroniques* 15:6). Ce sont les fils de [[Merari|Məřāřī]]. Leurs ancêtres avaient au désert la charge la plus lourde : les planches, les colonnes et les socles de la tente de **YHWH** (*Nombres* 4:31-32). [[Dawid|Dāwid]] appelle ʿĂsāyāh par son nom, avec les cinq autres chefs (*1 Chroniques* 15:11).
+Six chefs de [[Lewi|Ləwiyyim]] viennent avec leurs hommes pour porter le coffre de **YHWH** à [[Yerushalayim|Yəřūshālayim]]. ʿĂsāYāh amène deux cent vingt hommes, plus que tous les autres (*1 Chroniques* 15:6). Ce sont les fils de [[Merari|Məřāřī]]. Leurs ancêtres avaient au désert la charge la plus lourde : les planches, les colonnes et les socles de la tente de **YHWH** (*Nombres* 4:31-32). [[Dawid|Dāwid]] appelle ʿĂsāYāh par son nom, avec les cinq autres chefs (*1 Chroniques* 15:11).
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh de la tribu de Shimʿōn]]
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, aîné des Shīlōnī]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh, fils de Ḥaggiyyāh]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh, serviteur de Yoʾshiyyāhū]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh de la tribu de Shimʿōn]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, aîné des Shīlōnī]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh, fils de ḤaggiYYāh]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh, serviteur de YoʾshiYYāhū]]
 
 ## D'où nous le savons
 

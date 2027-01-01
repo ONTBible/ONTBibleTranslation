@@ -24,7 +24,7 @@ Quatorze emplois dans la *Bəřīth Ḥădāshāh*, et douze chez le même auteu
 
 ### Le visage qu'on ne pouvait pas fixer
 
-Les deux derniers emplois regardent vers le [[Sinai|Sīnay]]. Les fils d'[[Yisraʾel|Yisřāʾél]], écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « *ne pouvaient fixer le visage de* [[Mosheh|Moshèh]] *à cause de la* **kāvōd** *de son visage* » (*mē dunasthai atenisai* / μὴ δύνασθαι ἀτενίσαι), *2 Corinthiens* 3:7.
+Les deux derniers emplois regardent vers le [[Sinai|Sīnay]]. Les fils d'[[Yisraʾel|YisřāʾÉl]], écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « *ne pouvaient fixer le visage de* [[Mosheh|Moshèh]] *à cause de la* **kāvōd** *de son visage* » (*mē dunasthai atenisai* / μὴ δύνασθαι ἀτενίσαι), *2 Corinthiens* 3:7.
 
 L'hébreu raconte la scène autrement. [[Mosheh|Moshèh]] descend de la montagne « *et ne savait pas que la peau de son visage rayonnait* » (*kī qāřan ʿōř pānāw* / כִּי קָרַן עוֹר פָּנָיו), *Exode* 34:29. [[ʾAharon|ʾAhăřon]] et tout le peuple le voient, « *et ils craignirent de s'approcher de lui* » (*wa-yīřəʾū mi-gèshèth ʾélāw* / וַיִּירְאוּ מִגֶּשֶׁת אֵלָיו), verset 30. Le texte ne dit pas qu'ils ne pouvaient pas regarder : il dit qu'ils ==n'osaient pas avancer==. [[Shaʾul-de-Tarsos|Shāʾūl]] dit autre chose : un regard qui ne tient pas. Il n'est pas seul à raconter ainsi : Philon, un Juif d'Alexandrie du même siècle, écrit que les yeux ne pouvaient soutenir l'éclat qui jaillissait de lui comme les rayons du soleil. Et l'hébreu garde un signe qui va dans ce sens : Moshèh finit par ==mettre un voile sur son visage== (*maswèh* / מַסְוֶה), *Exode* 34:33.
 

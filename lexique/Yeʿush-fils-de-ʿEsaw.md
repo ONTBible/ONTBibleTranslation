@@ -21,7 +21,7 @@ Puis la famille s'en va. [[ʿEsaw|ʿÉsāw]] et son frère [[Yaʿaqov-fils-de-Yi
 
 ## Chef, sans attendre ses fils
 
-Chez ses demi-frères [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] et [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], le titre d'*ʾallūf*, chef de clan, revient aux enfants. Chez les fils d'[[ʾOholivamah|ʾOhŏlīvāmāh]], ce sont eux-mêmes qui le portent : « *l'ʾallūf Yəʿūsh, l'ʾallūf [[Yaʿlam|Yaʿlām]], l'ʾallūf [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]* » (*Genèse* 36:18).
+Chez ses demi-frères [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] et [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], le titre d'*ʾallūf*, chef de clan, revient aux enfants. Chez les fils d'[[ʾOholivamah|ʾOhŏlīvāmāh]], ce sont eux-mêmes qui le portent : « *l'ʾallūf Yəʿūsh, l'ʾallūf [[Yaʿlam|Yaʿlām]], l'ʾallūf [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]* » (*Genèse* 36:18).
 
 ## Un nom écrit de deux façons
 
@@ -31,7 +31,7 @@ Deux fois, le texte hébreu écrit ce nom avec les lettres de [[Yeʿush-fils-de-
 
 Ses parents : [[ʿEsaw|ʿÉsāw]] son père et [[ʾOholivamah|ʾOhŏlīvāmāh]] sa mère.
 
-Ses frères : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yaʿlam|Yaʿlām]] et [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
+Ses frères : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], [[Yaʿlam|Yaʿlām]] et [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
 
 ## Le même nom
 

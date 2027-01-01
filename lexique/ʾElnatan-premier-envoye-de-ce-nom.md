@@ -14,7 +14,7 @@
 
 ## Trois fois dans le même verset
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envoie onze hommes chercher des [[Lewi|Ləwiyyim]], ceux qui aident les **kohănīm** au sanctuaire. ==Dans la liste, le nom d'ʾÈlnāthān revient trois fois== (*Esdras* 8:16). Celui-ci est le premier, à la quatrième place, entre [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh]] et [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. C'est un chef.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envoie onze hommes chercher des [[Lewi|Ləwiyyim]], ceux qui aident les **kohănīm** au sanctuaire. ==Dans la liste, le nom d'ʾÈlnāthān revient trois fois== (*Esdras* 8:16). Celui-ci est le premier, à la quatrième place, entre [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh]] et [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. C'est un chef.
 
 Trois hommes du même nom dans un si petit groupe, c'est possible. Il se peut aussi qu'un copiste ait répété le nom. On ne peut pas le savoir.
 

@@ -30,7 +30,7 @@ Le grec ancien avait un autre mot, *poi*, pour la direction : vers où ? Ici, *p
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, *pou* rend surtout une famille de petits mots qui demandent tous « où ? ». Le premier est (*ʾayyéh* / אַיֵּה | *pou* / ποῦ) : 42 emplois sur 87. Quand l'hébreu a ce mot, le grec met presque toujours *pou*.
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] le lance au bord du [[Yarden|Yařdén]], le manteau de son maître à la main : « *Où est* **YHWH**, l'**ʾĔlohīm** d'[[ʾEliyyahu|ʾÉliyyāhū]] […] *?* » (*2 Rois* 2:14). Il frappe les eaux, et elles se partagent.
+[[ʾElishaʿ|ʾĔlīshāʿ]] le lance au bord du [[Yarden|Yařdén]], le manteau de son maître à la main : « *Où est* **YHWH**, l'**ʾĔlohīm** d'[[ʾEliyyahu|ʾÉliYYāhū]] […] *?* » (*2 Rois* 2:14). Il frappe les eaux, et elles se partagent.
 
 ## D'où nous le savons
 

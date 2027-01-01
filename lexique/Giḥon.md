@@ -22,9 +22,9 @@ Cette lecture pose un problème. Le Nil ne sort pas du même endroit que le Tigr
 
 ## La source de Yəřūshālayim
 
-Un autre Gīḥōn, tout petit, compte beaucoup dans l'histoire de [[Yisraʾel|Yisřāʾél]]. C'est ==une source tout près de [[Yerushalayim|Yəřūshālayim]]==, dans la vallée.
+Un autre Gīḥōn, tout petit, compte beaucoup dans l'histoire de [[Yisraʾel|YisřāʾÉl]]. C'est ==une source tout près de [[Yerushalayim|Yəřūshālayim]]==, dans la vallée.
 
-Le roi [[Dawid|Dāwid]] est vieux. Il fait monter son fils [[Shelomoh|Shəlomoh]] sur sa propre mule et dit : « *faites-le descendre à Gīḥōn* » (*1 Rois* 1:33). C'est là que [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] le **kohén** l'oint comme roi, et que le peuple crie sa joie. Plus tard, le roi [[Ḥizqiyyahu|Yəḥizqiyyāhū]] bouche la sortie des eaux du Gīḥōn et les conduit vers la ville (*2 Chroniques* 32:30).
+Le roi [[Dawid|Dāwid]] est vieux. Il fait monter son fils [[Shelomoh|Shəlomoh]] sur sa propre mule et dit : « *faites-le descendre à Gīḥōn* » (*1 Rois* 1:33). C'est là que [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] le **kohén** l'oint comme roi, et que le peuple crie sa joie. Plus tard, le roi [[Ḥizqiyyahu|YəḥizqiYYāhū]] bouche la sortie des eaux du Gīḥōn et les conduit vers la ville (*2 Chroniques* 32:30).
 
 Le fleuve du jardin et la source de la ville portent le même nom. Le texte ne les relie pas. Le verbe « jaillir » suffit à expliquer les deux.
 

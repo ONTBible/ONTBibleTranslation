@@ -16,7 +16,7 @@ Un bateau longe la côte. [[Shaʾul-de-Tarsos|Shāʾūl]] a choisi de faire l'é
 
 Au passif, quelqu'un est pris, et emporté en haut. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est ainsi « *enlevé d'auprès de vous vers le* **shāmayim** » (*Actes* 1:11). ==La forme du verbe dit qu'on le prend.== La fin du même verset dit aussi qu'on l'a vu « *aller* ». L'un n'efface pas l'autre.
 
-La Septante, la traduction grecque de la Bible hébraïque, avait déjà ce verbe pour [[ʾEliyyahu|ʾÉliyyāhū]], emporté dans la tempête. L'hébreu y dit simplement « pris » (*2 Rois* 2:10), du verbe *lāqaḥ*.
+La Septante, la traduction grecque de la Bible hébraïque, avait déjà ce verbe pour [[ʾEliyyahu|ʾÉliYYāhū]], emporté dans la tempête. L'hébreu y dit simplement « pris » (*2 Rois* 2:10), du verbe *lāqaḥ*.
 
 ### L'hébreu soulève et porte
 

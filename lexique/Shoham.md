@@ -14,11 +14,11 @@
 
 ## Un Léwī au nom de pierre
 
-Deux pierres de *shoham* étaient fixées aux épaules du grand **kohén**. On y avait gravé les noms des douze fils de [[Yisraʾel|Yisřāʾél]] (*Exode* 28:9-12). Un [[Lewi|Léwī]] nommé Shoham, ce n'est donc pas un nom quelconque : la pierre appartient au monde du sanctuaire. Lui est de la famille de [[Merari|Məřāřī]], dans la maison de [[Yaʿaziyyahu|Yaʿăziyyāhū]] (*1 Chroniques* 24:27). Il est inscrit pour le tirage au sort du service. La Bible n'en dit pas plus.
+Deux pierres de *shoham* étaient fixées aux épaules du grand **kohén**. On y avait gravé les noms des douze fils de [[Yisraʾel|YisřāʾÉl]] (*Exode* 28:9-12). Un [[Lewi|Léwī]] nommé Shoham, ce n'est donc pas un nom quelconque : la pierre appartient au monde du sanctuaire. Lui est de la famille de [[Merari|Məřāřī]], dans la maison de [[Yaʿaziyyahu|YaʿăziYYāhū]] (*1 Chroniques* 24:27). Il est inscrit pour le tirage au sort du service. La Bible n'en dit pas plus.
 
 ## Voir aussi
 
-Sa maison : [[Yaʿaziyyahu|Yaʿăziyyāhū]] son père.
+Sa maison : [[Yaʿaziyyahu|YaʿăziYYāhū]] son père.
 
 Ses frères : [[Beno|Bənō]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] et [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]].
 

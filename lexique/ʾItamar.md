@@ -40,7 +40,7 @@ Au temps de [[Dawid|Dāwid]], on les range en groupes pour servir à tour de rô
 
 Le chef de cette branche, sous [[Dawid|Dāwid]], est [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]], fils d'[[ʾEvyatar|ʾÈvyāthāř]]. Quand [[Shelomoh|Shəlomoh]] devient **mèlèkh**, il chasse [[ʾEvyatar|ʾÈvyāthāř]], qui avait soutenu un autre prétendant (*1 Rois* 2:27). L'autre branche garde alors la première place.
 
-La famille ne disparaît pas. Des siècles plus tard, quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ramène un groupe de [[Bavel|Bāvèl]], un certain [[Daniyyeʾl-de-la-famille-d-ʾItamar|Dāniyyéʾl]] fait la route avec lui. Il est inscrit parmi « *les fils d'ʾĪthāmāř* » (*Esdras* 8:2).
+La famille ne disparaît pas. Des siècles plus tard, quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ramène un groupe de [[Bavel|Bāvèl]], un certain [[Daniyyeʾl-de-la-famille-d-ʾItamar|DāniyyÉʾl]] fait la route avec lui. Il est inscrit parmi « *les fils d'ʾĪthāmāř* » (*Esdras* 8:2).
 
 ## Voir aussi
 

@@ -14,7 +14,7 @@
 
 ## Un bâton de bouvier
 
-Toute son histoire tient dans un verset. Shamgař bat six cents [[Pelishtim|Pəlishtīm]] avec un aiguillon à bœufs, le long bâton pointu dont on pousse les bêtes. « *Lui aussi sauva [[Yisraʾel|Yisřāʾél]]* » (*Juges* 3:31).
+Toute son histoire tient dans un verset. Shamgař bat six cents [[Pelishtim|Pəlishtīm]] avec un aiguillon à bœufs, le long bâton pointu dont on pousse les bêtes. « *Lui aussi sauva [[Yisraʾel|YisřāʾÉl]]* » (*Juges* 3:31).
 
 ## Des routes vides
 

@@ -22,7 +22,7 @@ Près de [[Sukhar]], en [[Shomron|Shoməřōn]], il y a « *le* khōriou *que* 
 
 Sept des dix emplois sont dans les *Actes*, et l'argent y est souvent proche. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], qui a livré [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *acquit un* khōrion *avec le salaire de l'injustice* » (*Actes* 1:18). Il tombe, son corps éclate, et les habitants de [[Yerushalayim|Yəřūshālayim]] appellent l'endroit « Khōrion *du Sang* » (*Actes* 1:19).
 
-Plus loin, ceux qui possèdent des *khōria* les vendent et apportent l'argent pour ceux qui manquent (*Actes* 4:34). [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] vend aussi, mais garde une part de l'argent. [[Kefaʾ|Kéfāʾ]] lui demande pourquoi il a « *détourné une part du prix du* khōriou » (*Actes* 5:3).
+Plus loin, ceux qui possèdent des *khōria* les vendent et apportent l'argent pour ceux qui manquent (*Actes* 4:34). [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] vend aussi, mais garde une part de l'argent. [[Kefaʾ|Kéfāʾ]] lui demande pourquoi il a « *détourné une part du prix du* khōriou » (*Actes* 5:3).
 
 ## D'où nous le savons
 

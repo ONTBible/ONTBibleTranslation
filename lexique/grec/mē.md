@@ -10,7 +10,7 @@
 
 Des marchands de colombes sont dans le Temple. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur dit : « mē *faites pas de la maison de mon Père une maison de commerce* » (*Jean* 2:16). Le petit mot (*mē* / μή) veut dire « ne… pas ». C'est lui que l'on emploie pour défendre, pour supplier, pour avertir.
 
-Avec un ordre au présent, il demande d'ordinaire de cesser ce qui est déjà commencé. Un **malʾākh** dit ainsi à [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], que la peur a saisi : « mē *crains pas* » (*Luc* 1:13).
+Avec un ordre au présent, il demande d'ordinaire de cesser ce qui est déjà commencé. Un **malʾākh** dit ainsi à [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], que la peur a saisi : « mē *crains pas* » (*Luc* 1:13).
 
 ### Deux façons de dire non
 

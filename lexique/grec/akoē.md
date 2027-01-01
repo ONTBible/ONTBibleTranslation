@@ -14,7 +14,7 @@
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 33 emplois sur 36 comparés rendent des mots de la famille d'« entendre » : *shāmaʿ*, le verbe, *shémaʿ*, le bruit qui court, et (*shəmūʿāh* / שְׁמוּעָה | *akoē* / ἀκοή), la nouvelle.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] demande : « *Qui s'est fié à notre* shəmūʿāh *?* » (*Ésaïe* 53:1). La phrase est reprise deux fois en grec avec *akoē* (*Jean* 12:38, *Romains* 10:16). Est-ce la nouvelle que nous avons reçue, ou celle que nous portons ? « Notre » laisse les deux.
+[[Yeshaʿyahu|YəshaʿYāhū]] demande : « *Qui s'est fié à notre* shəmūʿāh *?* » (*Ésaïe* 53:1). La phrase est reprise deux fois en grec avec *akoē* (*Jean* 12:38, *Romains* 10:16). Est-ce la nouvelle que nous avons reçue, ou celle que nous portons ? « Notre » laisse les deux.
 
 ### Ce qui naît d'entendre
 

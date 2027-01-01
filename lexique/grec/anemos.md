@@ -20,7 +20,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, *anemos* a pres
 
 ### Les quatre vents
 
-Les vents servent aussi à dire les côtés du monde. Les élus seront rassemblés « *des quatre* anemoi, *d'un bout des* **shāmayim** *à l'autre* » (*Matthieu* 24:31). L'hébreu compte de la même façon : [[Zekharyah-le-naviʾ|Zəkhařyāh]] parle des quatre *řūḥōth* des **shāmayim** (*Zacharie* 2:10 (2:6)).
+Les vents servent aussi à dire les côtés du monde. Les élus seront rassemblés « *des quatre* anemoi, *d'un bout des* **shāmayim** *à l'autre* » (*Matthieu* 24:31). L'hébreu compte de la même façon : [[Zekharyah-le-naviʾ|ZəkhařYāh]] parle des quatre *řūḥōth* des **shāmayim** (*Zacharie* 2:10 (2:6)).
 
 ## D'où nous le savons
 

@@ -15,13 +15,13 @@
 
 « *Et ʿÉzèř, père de [[Ḥushah|Ḥūshāh]]* » : le verset n'en dit pas plus (*1 Chroniques* 4:4). [[Ḥushah|Ḥūshāh]] est un lieu de [[Yehudah|Yəhūdāh]]. « Père » veut donc sans doute dire ici celui qui a fondé le village, ou l'ancêtre de ceux qui y vivent.
 
-ʿÉzèř est rangé parmi les fils de [[Ḥur-de-Yehudah|Ḥūř]], qui se rattachent tous à la région de [[Beit-Leḥem|Béth Lèḥèm]]. Son frère [[Penuʾel-pere-de-Gedor|Pənūʾél]] est présenté de la même façon, comme père de [[Gedor-ville-de-Yehudah|Gədoř]].
+ʿÉzèř est rangé parmi les fils de [[Ḥur-de-Yehudah|Ḥūř]], qui se rattachent tous à la région de [[Beit-Leḥem|Béth Lèḥèm]]. Son frère [[Penuʾel-pere-de-Gedor|PənūʾÉl]] est présenté de la même façon, comme père de [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## Voir aussi
 
 Sa maison : [[Ḥur-de-Yehudah|Ḥūř]] son père.
 
-Ses frères et sœurs : [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]] et [[Penuʾel-pere-de-Gedor|Pənūʾél]].
+Ses frères et sœurs : [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]] et [[Penuʾel-pere-de-Gedor|PənūʾÉl]].
 
 Son fils : [[Ḥushah|Ḥūshāh]].
 

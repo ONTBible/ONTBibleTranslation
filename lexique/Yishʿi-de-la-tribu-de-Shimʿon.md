@@ -13,13 +13,13 @@
 
 ## Quatre fils à la tête de cinq cents hommes
 
-Cinq cents hommes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] partent en guerre vers les montagnes de [[Seʿir|Séʿīř]]. Quatre frères marchent devant : « [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]*, [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]], [[Refayah-fils-de-Yishʿi|Řəfāyāh]] et [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]], fils de Yishʿī* » (*1 Chroniques* 4:42).
+Cinq cents hommes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] partent en guerre vers les montagnes de [[Seʿir|Séʿīř]]. Quatre frères marchent devant : « [[Pelatyah-fils-de-Yishʿi|PəlatYāh]]*, [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]], [[Refayah-fils-de-Yishʿi|ŘəfāYāh]] et [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]], fils de Yishʿī* » (*1 Chroniques* 4:42).
 
 Yishʿī n'est pas dit présent. Le texte le nomme parce que ses quatre fils commandent ensemble. Ils battent ce qui restait du peuple de [[ʿAmaleq|ʿĂmāléq]] et s'installent dans la montagne.
 
 ## Voir aussi
 
-Ses enfants : [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]], [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]], [[Refayah-fils-de-Yishʿi|Řəfāyāh]] et [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]].
+Ses enfants : [[Pelatyah-fils-de-Yishʿi|PəlatYāh]], [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]], [[Refayah-fils-de-Yishʿi|ŘəfāYāh]] et [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]].
 
 ## Le même nom
 

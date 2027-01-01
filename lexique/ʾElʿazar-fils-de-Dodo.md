@@ -14,7 +14,7 @@
 
 ## La main collée à l'épée
 
-ʾÈlʿāzāř, fils de [[Dodo-pere-d-ʾElʿazar|Dōdō]], est l'un des trois plus grands combattants de [[Dawid|Dāwid]]. Un jour, face aux [[Pelishtim|Pəlishtīm]], les hommes de [[Yisraʾel|Yisřāʾél]] reculent. Lui reste. Il frappe « *jusqu'à ce que sa main soit lasse, et sa main resta collée à l'épée* » (*2 Samuel* 23:10).
+ʾÈlʿāzāř, fils de [[Dodo-pere-d-ʾElʿazar|Dōdō]], est l'un des trois plus grands combattants de [[Dawid|Dāwid]]. Un jour, face aux [[Pelishtim|Pəlishtīm]], les hommes de [[Yisraʾel|YisřāʾÉl]] reculent. Lui reste. Il frappe « *jusqu'à ce que sa main soit lasse, et sa main resta collée à l'épée* » (*2 Samuel* 23:10).
 
 **YHWH** donna ce jour-là une grande victoire, dit le récit. La troupe revint derrière lui, seulement pour ramasser le butin.
 

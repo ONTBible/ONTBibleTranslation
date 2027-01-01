@@ -17,7 +17,7 @@ C'est à la porte que se rend le **mishpāt** (*mishpāt* / מִשְׁפָּט) 
 
 Notre mot « justice » est une idée qu'on discute. Le **mishpāt**, lui, ==se rend==, dans une affaire précise, par quelqu'un qui a regardé.
 
-Deux femmes se disputent un enfant devant le roi [[Shelomoh|Shəlomoh]]. Il écoute, il éprouve, il dit : « *donnez-lui l'enfant vivant, c'est elle sa mère* ». Et le récit conclut : « *tout [[Yisraʾel|Yisřāʾél]] entendit le **mishpāt** que le roi avait rendu* » (*1 Rois* 3:27-28). Le **mishpāt**, c'est cette phrase-là.
+Deux femmes se disputent un enfant devant le roi [[Shelomoh|Shəlomoh]]. Il écoute, il éprouve, il dit : « *donnez-lui l'enfant vivant, c'est elle sa mère* ». Et le récit conclut : « *tout [[Yisraʾel|YisřāʾÉl]] entendit le **mishpāt** que le roi avait rendu* » (*1 Rois* 3:27-28). Le **mishpāt**, c'est cette phrase-là.
 
 De là, le mot s'étend, et il faut le savoir en lisant :
 

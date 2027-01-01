@@ -13,7 +13,7 @@ De *mař* (מַר) — ==amer==. *Māřāh* : ==l'amère==. Le texte dit lui-mê
 
 ## Trois jours sans eau
 
-On vient de passer la mer. On a chanté de l'autre côté. Et [[Mosheh|Moshèh]] fait partir [[Yisraʾel|Yisřāʾél]] vers le désert de [[Shūř]]. « *Ils marchèrent trois jours dans le désert, et ils ne trouvèrent pas d'eau* » (*Exode* 15:22).
+On vient de passer la mer. On a chanté de l'autre côté. Et [[Mosheh|Moshèh]] fait partir [[Yisraʾel|YisřāʾÉl]] vers le désert de [[Shūř]]. « *Ils marchèrent trois jours dans le désert, et ils ne trouvèrent pas d'eau* » (*Exode* 15:22).
 
 Trois jours de marche avec des enfants et des troupeaux, et les outres se vident. Et voici une source. On se penche, on boit — et on ne peut pas boire.
 

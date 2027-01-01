@@ -13,7 +13,7 @@
 
 ## Le cinquième des sept
 
-Sept chefs de [[Menashsheh|Mənashshèh]] rejoignent [[Dawid|Dāwid]] sur la route de [[Tsiqlag|Tsīqəlag]]. Ce Yōzāvād est le cinquième, entre [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél]] et [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]] (*1 Chroniques* 12:21 (12:20)). Le [[Yozavad-premier-du-nom-chez-Menashsheh|premier Yōzāvād]] a déjà été nommé en deuxième place. On pourrait croire à une erreur de copiste, qui aurait écrit le nom deux fois. Mais le texte hébreu les compte bien tous les deux, et il les appelle tous « *têtes de milliers* » : chacun a mille hommes sous ses ordres.
+Sept chefs de [[Menashsheh|Mənashshèh]] rejoignent [[Dawid|Dāwid]] sur la route de [[Tsiqlag|Tsīqəlag]]. Ce Yōzāvād est le cinquième, entre [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl]] et [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]] (*1 Chroniques* 12:21 (12:20)). Le [[Yozavad-premier-du-nom-chez-Menashsheh|premier Yōzāvād]] a déjà été nommé en deuxième place. On pourrait croire à une erreur de copiste, qui aurait écrit le nom deux fois. Mais le texte hébreu les compte bien tous les deux, et il les appelle tous « *têtes de milliers* » : chacun a mille hommes sous ses ordres.
 
 ## Le même nom
 
@@ -22,13 +22,13 @@ Dix autres personnes le portent.
 - [[Yozavad-de-Gederah|Yōzāvād de Gədéřāh]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād, Léwī marié à une étrangère]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād, chargé des travaux du dehors]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, chef des Ləwiyyim sous Yoʾshiyyāhū]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, chef des Ləwiyyim sous YoʾshiYYāhū]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād, fils de Shimʿāth]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād, fils de Yéshūaʿ]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād, kohén de la famille de Pashḥūř]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād, premier du nom chez Mənashshèh]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād, qui explique la tōřāh]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, surveillant sous Ḥizqiyyāhū]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 

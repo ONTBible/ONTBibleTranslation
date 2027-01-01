@@ -10,7 +10,7 @@
 
 ## Ce que le pluriel dit
 
-Shəmūʾél est vieux. Il établit ses deux fils comme *shofətīm* (*shofətīm* / שֹׁפְטִים) pour Yisřāʾél. Ils doivent juger, et ils se vendent : « *ils prirent le* shoḥad, *et ils firent dévier le* **mishpāt** » (*1 Samuel* 8:1-3). Le *shoḥad* est le cadeau qui achète une décision.
+ShəmūʾÉl est vieux. Il établit ses deux fils comme *shofətīm* (*shofətīm* / שֹׁפְטִים) pour YisřāʾÉl. Ils doivent juger, et ils se vendent : « *ils prirent le* shoḥad, *et ils firent dévier le* **mishpāt** » (*1 Samuel* 8:1-3). Le *shoḥad* est le cadeau qui achète une décision.
 
 La loi voulait des *shofətīm* partout : « *tu t'en donneras dans toutes tes portes* » (*Deutéronome* 16:18). Le roi Yəhōshāfāt en place « *ville par ville* », et il les prévient : « *ce n'est pas pour* l'**ʾādām** *que vous jugez, mais pour* **YHWH** » (*2 Chroniques* 19:5-6).
 

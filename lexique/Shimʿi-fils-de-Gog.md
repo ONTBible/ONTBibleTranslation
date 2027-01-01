@@ -14,9 +14,9 @@
 
 ## Au milieu d'une lignée de chefs
 
-Shimʿī est de la tribu de [[Reʾuven|Řəʾūvén]]. Son arrière-grand-père [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]] ouvre une liste de huit hommes, chacun fils du précédent. Il y est le quatrième (*1 Chroniques* 5:4).
+Shimʿī est de la tribu de [[Reʾuven|Řəʾūvén]]. Son arrière-grand-père [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl]] ouvre une liste de huit hommes, chacun fils du précédent. Il y est le quatrième (*1 Chroniques* 5:4).
 
-Son grand-père s'appelait [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh]], « Yāh a entendu ». Le même verbe se retrouve donc dans les deux noms, à deux générations d'écart. Une quinzaine d'autres Shimʿī paraissent dans la Bible.
+Son grand-père s'appelait [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh]], « Yāh a entendu ». Le même verbe se retrouve donc dans les deux noms, à deux générations d'écart. Une quinzaine d'autres Shimʿī paraissent dans la Bible.
 
 ## Voir aussi
 
@@ -39,9 +39,9 @@ Son fils : [[Mikhah-fils-de-Shimʿi|Mīkhāh]].
 - [[Shimʿi-fils-de-Gereshon|Shimʿī, fils de Géřəshōn]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, fils de Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, fils de Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, fils de Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, fils de PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, fils de Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, frère de Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, frère de KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, gardien des vignes de Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, grand-père de Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, père de Yāqīm]]

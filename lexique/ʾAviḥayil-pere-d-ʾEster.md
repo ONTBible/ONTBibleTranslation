@@ -29,7 +29,7 @@ Quatre autres personnes le portent.
 - [[ʾAviḥayil-femme-d-ʾAvishur|ʾĂvīḥayil, femme d'ʾĂvīshūř]]
 - [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil, fille d'ʾĔlīʾāv]]
 - [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil, fils de Ḥūřī]]
-- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil, père de Tsūřīʾél]]
+- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil, père de TsūřīʾÉl]]
 
 ## D'où nous le savons
 

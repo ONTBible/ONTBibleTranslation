@@ -14,7 +14,7 @@
 
 ## La coupe qu'on fait passer
 
-**YHWH** tend à [[Yirmeyahu|Yiřməyāhū]] une coupe de vin : c'est sa colère. Toutes les nations doivent en boire. Elles tituberont, à cause de l'épée qui vient (*Jérémie* 25:15-16).
+**YHWH** tend à [[Yirmeyahu|YiřməYāhū]] une coupe de vin : c'est sa colère. Toutes les nations doivent en boire. Elles tituberont, à cause de l'épée qui vient (*Jérémie* 25:15-16).
 
 [[Yerushalayim|Yəřūshālayim]] boit la première. Aussitôt après vient « *Pařʿoh, **mèlèkh** de [[Mitsrayim|Mitsřayim]], ses serviteurs, ses **sāřīm** et tout son peuple* » (*Jérémie* 25:19). Les **sāřīm** sont ses hauts responsables. Le texte ne donne pas le nom de ce roi.
 
@@ -26,10 +26,10 @@ Huit autres personnes le portent.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, au temps d'ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, au temps de Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, au temps de Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, au temps de Ḥizqiyyāhū]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, père de Bithyāh]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, au temps de ḤizqiYYāhū]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, père de BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, qui jette les garçons au fleuve]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ au temps de Tsidqiyyāhū]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ au temps de TsidqiYYāhū]]
 
 ## D'où nous le savons
 

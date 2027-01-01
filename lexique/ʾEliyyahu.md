@@ -1,4 +1,4 @@
-# ʾÉliyyāhū
+# ʾÉliYYāhū
 
 ## Prononciation
 
@@ -11,7 +11,7 @@
 
 ## Un nom qui est une phrase
 
-(*ʾÉliyyāhū* / אֵלִיָּהוּ) — **ʾÉl**, puis *ī*, « mon », puis *Yāhū*, la forme courte de **YHWH**. ==Mon **ʾÉl**, c'est **YHWH**.==
+(*ʾÉliYYāhū* / אֵלִיָּהוּ) — **ʾÉl**, puis *ī*, « mon », puis *Yāhū*, la forme courte de **YHWH**. ==Mon **ʾÉl**, c'est **YHWH**.==
 
 Il vit dans un royaume où le roi sert le [[Baʿal]]. ==Il lui suffit de dire son nom pour dire de quel côté il est.==
 
@@ -29,7 +29,7 @@ Alors la reine jure de le tuer. Il fuit dans le désert, il s'assoit sous un bui
 
 Il marche jusqu'à la montagne de [[Ḥorev|Ḥořév]]. Un grand vent déchire les rochers : **YHWH** n'est pas dans le vent. La terre tremble, et il n'est pas dans le tremblement. Un feu passe, et il n'est pas dans le feu.
 
-Après le feu, il y a *qōl dəmāmāh daqqāh*, ==« une voix de silence, fine »== (19:12). ʾÉliyyāhū se couvre le visage de son manteau.
+Après le feu, il y a *qōl dəmāmāh daqqāh*, ==« une voix de silence, fine »== (19:12). ʾÉliYYāhū se couvre le visage de son manteau.
 
 ## Sa řūaḥ passe à un autre
 
@@ -37,7 +37,7 @@ Le jour où il doit être enlevé, il traverse le [[Yařdén]] avec [[ʾElishaʿ
 
 La double part, c'est ce que la loi donne au ==fils aîné== (*Deutéronome* 21:17). [[ʾElishaʿ|ʾĔlīshāʿ]] demande à être l'héritier.
 
-Un char de feu et des chevaux de feu les séparent, et ʾÉliyyāhū monte dans la tempête. Le manteau est resté par terre. Quand [[ʾElishaʿ|ʾĔlīshāʿ]] revient, les autres disent en le voyant : « *la **řūaḥ** d'ʾÉliyyāhū s'est posée sur [[ʾElishaʿ|ʾĔlīshāʿ]]* » (2:15).
+Un char de feu et des chevaux de feu les séparent, et ʾÉliYYāhū monte dans la tempête. Le manteau est resté par terre. Quand [[ʾElishaʿ|ʾĔlīshāʿ]] revient, les autres disent en le voyant : « *la **řūaḥ** d'ʾÉliYYāhū s'est posée sur [[ʾElishaʿ|ʾĔlīshāʿ]]* » (2:15).
 
 On apprend là quelque chose sur la **řūaḥ**. ==Elle est à quelqu'un, elle vient de lui, et elle peut pourtant se poser sur un autre.==
 

@@ -23,7 +23,7 @@ Qui est donc le père d'ʾĂḥīḥud ? [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], si 
 
 Sa maison : [[ʾEḥud|ʾÉḥūd]], peut-être son père.
 
-Ses frères : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] et [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]].
+Ses frères : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] et [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]].
 
 ## D'où nous le savons
 

@@ -16,7 +16,7 @@
 
 [[Dawid|Dāwid]] place trois chefs pour chanter dans la maison de **YHWH**. [[Heman-le-chanteur|Hémān]] est au milieu. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] est à sa droite. ʾÉthān, de la famille de [[Merari|Məřāřī]], est à gauche (*1 Chroniques* 6:29 (6:44)).
 
-Le jour où le coffre monte à [[Yerushalayim|Yəřūshālayim]], ils sont devant tous les trois, avec des cymbales de bronze (*1 Chroniques* 15:19). Là, son père est appelé [[Qishi|Qūshāyāhū]] au lieu de [[Qishi|Qīshī]] : c'est le même nom, plus long.
+Le jour où le coffre monte à [[Yerushalayim|Yəřūshālayim]], ils sont devant tous les trois, avec des cymbales de bronze (*1 Chroniques* 15:19). Là, son père est appelé [[Qishi|QūshāYāhū]] au lieu de [[Qishi|Qīshī]] : c'est le même nom, plus long.
 
 ## Un nom qui en cache un autre ?
 

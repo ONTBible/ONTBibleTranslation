@@ -10,11 +10,11 @@
 
 ## Ce que le pluriel dit
 
-Une lettre de menace est arrivée à Yəřūshālayim. Elle énumère les pays déjà tombés. Ḥizqiyyāhū monte à la maison de **YHWH** et la déplie devant lui. Il prie : « *Toi seul, tu es* l'**ʾĔlohīm** *de toutes les* mamləkhōth *de* l'**ʾèřèts** » (*2 Rois* 19:15).
+Une lettre de menace est arrivée à Yəřūshālayim. Elle énumère les pays déjà tombés. ḤizqiYYāhū monte à la maison de **YHWH** et la déplie devant lui. Il prie : « *Toi seul, tu es* l'**ʾĔlohīm** *de toutes les* mamləkhōth *de* l'**ʾèřèts** » (*2 Rois* 19:15).
 
 Les *mamlākhōth* (*mamlākhōth* / מַמְלָכוֹת) sont les royaumes. Au pluriel, le mot désigne très souvent ==tous les royaumes à la fois== : 18 fois sur 49, ce sont « les *mamləkhōth* de l'**ʾèřèts** » ou « des pays ».
 
-[[Bavel|Bāvèl]] en a tenu beaucoup. Yəshaʿyāhū lui annonce la fin : « *on ne t'appellera plus* **gəvèřèth** *des* mamlākhōth » (*Ésaïe* 47:5).
+[[Bavel|Bāvèl]] en a tenu beaucoup. YəshaʿYāhū lui annonce la fin : « *on ne t'appellera plus* **gəvèřèth** *des* mamlākhōth » (*Ésaïe* 47:5).
 
 ## Le singulier
 

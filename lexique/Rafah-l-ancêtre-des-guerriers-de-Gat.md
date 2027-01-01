@@ -15,7 +15,7 @@
 
 Řāfāh n'agit jamais. On parle seulement de ceux qui « *étaient nés de Řāfāh, à [[Gat|Gath]]* » (*2 Samuel* 21:22). Ce sont des guerriers des [[Pelishtim|Pəlishtīm]], et [[Dawid|Dāwid]] les trouve devant lui à la fin de ses guerres.
 
-L'un porte une lance dont la pointe pèse trois cents poids de bronze. [[Saf|Un autre]] tombe sous les coups de [[Sibbekhay|Sibbəkhay]]. Un troisième, très grand, a six doigts à chaque main et à chaque pied, « *vingt-quatre en tout* » (*2 Samuel* 21:20). Il se moque de [[Yisraʾel|Yisřāʾél]], et un neveu de [[Dawid|Dāwid]] le tue.
+L'un porte une lance dont la pointe pèse trois cents poids de bronze. [[Saf|Un autre]] tombe sous les coups de [[Sibbekhay|Sibbəkhay]]. Un troisième, très grand, a six doigts à chaque main et à chaque pied, « *vingt-quatre en tout* » (*2 Samuel* 21:20). Il se moque de [[Yisraʾel|YisřāʾÉl]], et un neveu de [[Dawid|Dāwid]] le tue.
 
 Le récit fait le compte : quatre hommes, tous tombés par la main de [[Dawid|Dāwid]] et de ses serviteurs.
 

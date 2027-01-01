@@ -19,7 +19,7 @@ La distance peut être mesurée. Sorti de prison derrière le **malʾākh**, [[K
 
 Le verbe dit aussi qu'on précède. Une foule court à pied et arrive avant la barque : « proēlthon *avant eux* » (*Marc* 6:33). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] *marche devant* ceux qui viennent arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luc* 22:47).
 
-Un **malʾākh** annonce à [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ce que fera son fils : « *il* proeleusetai *devant lui, avec la* **řūaḥ** *et la puissance* d'[[ʾEliyyahu|ʾÉliyyāhū]] » (*Luc* 1:17). Ici, celui qui marche devant prépare.
+Un **malʾākh** annonce à [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ce que fera son fils : « *il* proeleusetai *devant lui, avec la* **řūaḥ** *et la puissance* d'[[ʾEliyyahu|ʾÉliYYāhū]] » (*Luc* 1:17). Ici, celui qui marche devant prépare.
 
 ## D'où nous le savons
 

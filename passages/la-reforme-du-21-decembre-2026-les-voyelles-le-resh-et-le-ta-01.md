@@ -1,6 +1,6 @@
 # La réforme du 21 décembre 2026 — les voyelles, le resh et le tav
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 21 décembre 2026 — les voyelles, le resh et le tav », partie 1. Empreinte de la section : `20de872fb2227e78`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « La réforme du 21 décembre 2026 — les voyelles, le resh et le tav », partie 1. Empreinte de la section : `6d26c826fd6e5b72`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Décisions de l'auteur du 21 décembre 2026**, d'abord dans une note
 (« Update 1 »), puis au sélecteur. Il apprend à lire l'hébreu depuis le
@@ -26,9 +26,9 @@ anciennes clés redirigent, et la recherche replie `ř` sur `r` et ôte les
 marques : taper *ruah* trouve *Řūaḥ*.
 
 **L'alef muet s'écrit, à sa place : après la voyelle qui le précède.** Rappelé par
-l'auteur le 21 décembre 2026 : דָּנִיֵּאל s'écrit *Dāniyyéʾl*, בְּרֵאשִׁית *bə-řéʾshīth*, רֹאשׁ *řoʾsh*, בָּרָא *bāřāʾ*. Quand
+l'auteur le 21 décembre 2026 : דָּנִיֵּאל s'écrit *DāniyyÉʾl*, בְּרֵאשִׁית *bə-řéʾshīth*, רֹאשׁ *řoʾsh*, בָּרָא *bāřāʾ*. Quand
 l'alef porte lui-même une voyelle, il s'écrit avant elle, et il s'entend : מִיכָאֵל
-*Mīkhāʾél*, שְׁאַלְתִּיאֵל *Shəʾaltīʾél*. ==La place du demi-anneau dit donc si l'alef
+*MīkhāʾÉl*, שְׁאַלְתִּיאֵל *ShəʾaltīʾÉl*. ==La place du demi-anneau dit donc si l'alef
 se prononce== : *-yéʾl* est muet, *-āʾél* ne l'est pas.
 
 **Le shva après une voyelle longue se prononce d'ordinaire, pas toujours.** Il est

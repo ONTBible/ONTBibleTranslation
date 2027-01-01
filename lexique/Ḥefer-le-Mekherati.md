@@ -15,7 +15,7 @@
 
 Le surnom de Ḥéfèř, « [[Mekherati|le Məkhéřāthī]] », devait dire tout de suite d'où il venait (*1 Chroniques* 11:36). Aujourd'hui, il ne nous dit plus rien : aucun lieu de ce nom n'est connu.
 
-Il reste ceci : cet homme a mis sa force au service de [[Dawid|Dāwid]]. Dans la liste des combattants, il est placé juste avant [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh]]. La liste semblable de *2 Samuel* 23 n'a pas son nom.
+Il reste ceci : cet homme a mis sa force au service de [[Dawid|Dāwid]]. Dans la liste des combattants, il est placé juste avant [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh]]. La liste semblable de *2 Samuel* 23 n'a pas son nom.
 
 ## Le même nom
 

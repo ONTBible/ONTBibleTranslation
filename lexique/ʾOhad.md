@@ -22,7 +22,7 @@ Après, plus rien. Au bord du [[Yarden|Yařdén]], chaque fils de [[Shimʿon-fil
 
 Sa maison : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] son père.
 
-Ses frères : [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[Yakhin-fils-de-Shimʿon|Yākhīn]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] et [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
+Ses frères : [[Yemuʾel|YəmūʾÉl]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[Yakhin-fils-de-Shimʿon|Yākhīn]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] et [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
 
 ## D'où nous le savons
 

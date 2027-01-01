@@ -26,7 +26,7 @@ Son fils : [[Yonatan-le-Harari|Yōnāthān]].
 
 Deux autres personnes le portent.
 
-- [[Shammah-fils-de-Reʿuʾel|Shammāh, fils de Řəʿūʾél]]
+- [[Shammah-fils-de-Reʿuʾel|Shammāh, fils de ŘəʿūʾÉl]]
 - [[Shammah-le-Ḥarodi|Shammāh, le Ḥăřodī]]
 
 ## D'où nous le savons

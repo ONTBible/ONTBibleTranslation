@@ -11,9 +11,9 @@
 
 (*Zāvād* / זָבָד) veut dire « il a donné », ou bien « un don ».
 
-## Mattithyāh, puis Zāvād
+## MattithYāh, puis Zāvād
 
-Chez les hommes de [[Nevo|Nəvō]], deux noms qui parlent de don se suivent : [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]], « don de Yāh », puis Zāvād (*Esdras* 10:43). Zāvād est le troisième des sept hommes de [[Nevo|Nəvō]] qui ont pris des femmes dans d'autres peuples. Les deux autres Zāvād de la liste viennent de familles plus nombreuses, [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] et [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]. Celui-ci vient d'un petit groupe : 52 hommes au premier retour de [[Bavel|Bāvèl]] (*Esdras* 2:29).
+Chez les hommes de [[Nevo|Nəvō]], deux noms qui parlent de don se suivent : [[Mattityah-de-la-famille-de-Nevo|MattithYāh]], « don de Yāh », puis Zāvād (*Esdras* 10:43). Zāvād est le troisième des sept hommes de [[Nevo|Nəvō]] qui ont pris des femmes dans d'autres peuples. Les deux autres Zāvād de la liste viennent de familles plus nombreuses, [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] et [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]. Celui-ci vient d'un petit groupe : 52 hommes au premier retour de [[Bavel|Bāvèl]] (*Esdras* 2:29).
 
 ## Le même nom
 

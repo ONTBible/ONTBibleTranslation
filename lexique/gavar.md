@@ -21,9 +21,9 @@ Le texte ne le souligne pas. Mais les rabbins du Talmud l'écoutaient de cette o
 
 Une bataille dans le désert. [[Moshèh]] est sur la colline, le bâton à la main.
 
-> « *Quand [[Moshèh]] levait sa main, [[Yisraʾel|Yisřāʾél]] l'emportait ; et quand il reposait sa main, [[ʿAmaleq|ʿĂmāléq]] l'emportait.* »
+> « *Quand [[Moshèh]] levait sa main, [[Yisraʾel|YisřāʾÉl]] l'emportait ; et quand il reposait sa main, [[ʿAmaleq|ʿĂmāléq]] l'emportait.* »
 
-C'est *Exode* 17:11, et le verbe est le même pour les deux camps (*wə-gāvař [[Yisraʾel|Yisřāʾél]] … wə-gāvař [[ʿAmaleq|ʿĂmāléq]]*). ==Il dit qui a le dessus à cet instant==, comme on regarde un plateau descendre et l'autre monter.
+C'est *Exode* 17:11, et le verbe est le même pour les deux camps (*wə-gāvař [[Yisraʾel|YisřāʾÉl]] … wə-gāvař [[ʿAmaleq|ʿĂmāléq]]*). ==Il dit qui a le dessus à cet instant==, comme on regarde un plateau descendre et l'autre monter.
 
 Alors les mains de [[Moshèh]] deviennent lourdes. On glisse une pierre sous lui, deux hommes lui soutiennent les bras, un de chaque côté, jusqu'au coucher du soleil. Ce jour-là, l'emporter a tenu à des bras fatigués que d'autres ont portés.
 

@@ -11,13 +11,13 @@
 
 Un homme se tient à la porte d'une ville et annonce ce qui va arriver. C'est l'image que nous avons du prophète, et elle est incomplète.
 
-Regarde ce que font les **nəvīʾīm**, page après page. Ils regardent ==ce qui est==. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] voit les marchands qui faussent leurs balances (Amos 8:5). [[Yirmeyahu|Yiřməyāhū]] voit un roi bâtir son palais avec un travail qu'il ne paie pas (Jérémie 22:13). [[Yeshaʿyahu|Yəshaʿyāhū]] voit la veuve dépouillée, pendant que le culte suit son cours sans une faute (Ésaïe 1:13-17 et 10:2).
+Regarde ce que font les **nəvīʾīm**, page après page. Ils regardent ==ce qui est==. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] voit les marchands qui faussent leurs balances (Amos 8:5). [[Yirmeyahu|YiřməYāhū]] voit un roi bâtir son palais avec un travail qu'il ne paie pas (Jérémie 22:13). [[Yeshaʿyahu|YəshaʿYāhū]] voit la veuve dépouillée, pendant que le culte suit son cours sans une faute (Ésaïe 1:13-17 et 10:2).
 
 Puis ils prononcent le **mishpāt** sur ce qu'ils voient : ils disent où la **bəřīth** est tenue, et où elle est trahie.
 
 ## Et l'avenir ?
 
-Ils l'annoncent aussi, et souvent. Mais il vient ==comme une conséquence==. **YHWH** le dit à [[Yirmeyahu|Yiřməyāhū]] : s'il a parlé de détruire un **gōy** et que ce **gōy** revient de son mal, alors il revient, lui aussi, sur ce qu'il avait dit (Jérémie 18:7-8). C'est ce qui arrive à [[Ninweh|Nīnəwéh]] (Jonas 3:10).
+Ils l'annoncent aussi, et souvent. Mais il vient ==comme une conséquence==. **YHWH** le dit à [[Yirmeyahu|YiřməYāhū]] : s'il a parlé de détruire un **gōy** et que ce **gōy** revient de son mal, alors il revient, lui aussi, sur ce qu'il avait dit (Jérémie 18:7-8). C'est ce qui arrive à [[Ninweh|Nīnəwéh]] (Jonas 3:10).
 
 Le ==nāvīʾ== (*nāvīʾ* / נָבִיא) dit donc où mène le chemin sur lequel on marche. Il le dit ==pour qu'on en change==.
 
@@ -55,7 +55,7 @@ Au pluriel : **nəvīʾīm**.
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 316 fois, dont 95 chez Yiřməyāhū ; *nəvīʾāh*, 6 fois.
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 316 fois, dont 95 chez YiřməYāhū ; *nəvīʾāh*, 6 fois.
 - [T. Jonathan Stökl, « נָבִיא/נְבִיאָה »](https://sahd-online.com/words/nabi2/), *Semantics of Ancient Hebrew Database*, 2010, revu en 2024. Il expose le débat entre « celui qui appelle » (Fleming) et « celui qu'on appelle » (Huehnergard). Il ajoute que le mot n'a pas gardé un sens unique d'un livre à l'autre.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נָבִיא. Ils traduisent d'abord par ==porte-parole==.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume N/1, pages 31 et 32, aux entrées *nabû* : appeler, nommer à une charge, proclamer. L'inscription de Ḥammurapi y est citée.

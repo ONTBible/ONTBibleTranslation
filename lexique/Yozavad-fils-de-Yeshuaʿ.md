@@ -13,7 +13,7 @@
 
 ## Près de la balance
 
-L'or et l'argent de [[Bavel|Bāvèl]] ont été confiés, au départ, à des **kohănīm** et à des [[Lewi|Ləwiyyim]]. À l'arrivée, c'est pareil. Le **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] et [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]] reçoivent la charge, et deux [[Lewi|Ləwiyyim]] sont avec eux : Yōzāvād, fils de [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], et [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]] (*Esdras* 8:33).
+L'or et l'argent de [[Bavel|Bāvèl]] ont été confiés, au départ, à des **kohănīm** et à des [[Lewi|Ləwiyyim]]. À l'arrivée, c'est pareil. Le **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] et [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]] reçoivent la charge, et deux [[Lewi|Ləwiyyim]] sont avec eux : Yōzāvād, fils de [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], et [[Noʿadyah-fils-de-Binnuy|NōʿadYāh]] (*Esdras* 8:33).
 
 Un [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] de [[Lewi|Léwī]] est nommé peu après parmi les hommes mariés à des étrangères (*Esdras* 10:23). C'est peut-être le même.
 
@@ -28,13 +28,13 @@ Dix autres personnes le portent.
 - [[Yozavad-de-Gederah|Yōzāvād de Gədéřāh]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād, Léwī marié à une étrangère]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād, chargé des travaux du dehors]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, chef des Ləwiyyim sous Yoʾshiyyāhū]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, chef des Ləwiyyim sous YoʾshiYYāhū]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād, fils de Shimʿāth]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād, kohén de la famille de Pashḥūř]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād, premier du nom chez Mənashshèh]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād, qui explique la tōřāh]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād, second du nom chez Mənashshèh]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, surveillant sous Ḥizqiyyāhū]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 

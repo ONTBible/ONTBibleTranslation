@@ -19,7 +19,7 @@
 - les **shāmayim** et l'**ʾèřèts** (2:4) ;
 - [[Noaḥ]] (6:9), puis ses fils (10:1) ;
 - [[Shem-fils-de-Noaḥ|Shém]] (11:10), puis [[Tèřaḥ]] (11:27) ;
-- [[Yishmaʿeʾl|Yishmāʿéʾl]] (25:12), puis [[Yitsḥāq]] (25:19) ;
+- [[Yishmaʿeʾl|YishmāʿÉʾl]] (25:12), puis [[Yitsḥāq]] (25:19) ;
 - [[ʿEsaw|ʿÉsāw]], deux fois (36:1 et 36:9) ;
 - [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (37:2).
 

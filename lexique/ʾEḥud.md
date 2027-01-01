@@ -17,7 +17,7 @@
 
 ʾÉḥūd est de la tribu de [[Binyamin|Binyāmin]]. Ses fils sont les chefs des familles qui habitent [[Gevaʿ|Gèvaʿ]], au septentrion de [[Yerushalayim|Yəřūshālayim]]. On les emmène à [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]] (*1 Chroniques* 8:6). Le texte ne dit pas pourquoi.
 
-Il nomme [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]] et [[Geraʾ-fils-d-ʾEhud|Géřāʾ]]. C'est ce dernier, semble-t-il, qui conduit le déplacement (*1 Chroniques* 8:7).
+Il nomme [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]] et [[Geraʾ-fils-d-ʾEhud|Géřāʾ]]. C'est ce dernier, semble-t-il, qui conduit le déplacement (*1 Chroniques* 8:7).
 
 ## Est-ce le gaucher ?
 
@@ -27,7 +27,7 @@ En hébreu, une seule lettre change : un *ḥ* pour l'un, un *h* pour l'autre. C
 
 ## Voir aussi
 
-Ses fils : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]] et [[Geraʾ-fils-d-ʾEhud|Géřāʾ]].
+Ses fils : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]] et [[Geraʾ-fils-d-ʾEhud|Géřāʾ]].
 
 ## D'où nous le savons
 

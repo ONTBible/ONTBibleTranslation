@@ -8,7 +8,7 @@
 
 Une peau de mouton, rude, avec sa laine : c'est la (*mēlōtē* / μηλωτή), de *mēlon*, le mouton ou la chèvre. La lettre aux Hébreux rappelle ceux d'autrefois qui « *allaient çà et là en* mēlōtais, *en peaux de chèvre, privés de tout* » (*Hébreux* 11:37).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le mot n'a que cinq emplois. ==Tous désignent le manteau d'[[ʾEliyyahu|ʾÉliyyāhū]]==, en hébreu (*ʾaddèřèth* / אַדֶּרֶת | *mēlōtē* / μηλωτή). [[ʾElishaʿ|ʾĔlīshāʿ]] le ramasse quand il tombe, et il en frappe les eaux (*2 Rois* 2:13-14).
+Dans la Septante, la traduction grecque de la Bible hébraïque, le mot n'a que cinq emplois. ==Tous désignent le manteau d'[[ʾEliyyahu|ʾÉliYYāhū]]==, en hébreu (*ʾaddèřèth* / אַדֶּרֶת | *mēlōtē* / μηλωτή). [[ʾElishaʿ|ʾĔlīshāʿ]] le ramasse quand il tombe, et il en frappe les eaux (*2 Rois* 2:13-14).
 
 ## D'où nous le savons
 

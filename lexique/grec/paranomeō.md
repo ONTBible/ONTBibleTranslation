@@ -10,7 +10,7 @@
 
 Agir contre la loi, c'est (*paranomeō* / παρανομέω) : *para*, à côté, et *nomos*, la loi. On passe à côté de ce qu'elle demande. Les Grecs le disent d'un crime comme d'un acte illégal dans les affaires publiques.
 
-Le verbe ne vient ici qu'une fois, dans un interrogatoire. Le **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] fait frapper [[Shaʾul-de-Tarsos|Shāʾūl]] sur la bouche. [[Shaʾul-de-Tarsos|Shāʾūl]] répond : « *Toi, tu sièges pour me juger selon la* Tōřāh, *et,* paranomōn, *tu ordonnes qu'on me frappe ?* » (*Actes* 23:3). ==La loi s'entend deux fois dans la phrase==, dans *nomos* et dans *paranomōn*.
+Le verbe ne vient ici qu'une fois, dans un interrogatoire. Le **kohén gādōl** [[Ḥananyah-le-kohen-gadol|ḤănanYāh]] fait frapper [[Shaʾul-de-Tarsos|Shāʾūl]] sur la bouche. [[Shaʾul-de-Tarsos|Shāʾūl]] répond : « *Toi, tu sièges pour me juger selon la* Tōřāh, *et,* paranomōn, *tu ordonnes qu'on me frappe ?* » (*Actes* 23:3). ==La loi s'entend deux fois dans la phrase==, dans *nomos* et dans *paranomōn*.
 
 ## D'où nous le savons
 

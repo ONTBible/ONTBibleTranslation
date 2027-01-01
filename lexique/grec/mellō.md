@@ -20,7 +20,7 @@ Ailleurs, la chose semble arrêtée. Sur la route de [[Yerushalayim|Yəřūshāl
 
 ### Tarder
 
-À force d'être sur le point d'agir, on peut ne rien faire. Le verbe prend alors le sens d'attendre, de tarder. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] demande à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *Et maintenant, que* melleis *? Lève-toi* » (*Actes* 22:16).
+À force d'être sur le point d'agir, on peut ne rien faire. Le verbe prend alors le sens d'attendre, de tarder. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] demande à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *Et maintenant, que* melleis *? Lève-toi* » (*Actes* 22:16).
 
 ### Ce qui vient
 

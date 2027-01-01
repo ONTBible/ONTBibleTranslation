@@ -22,7 +22,7 @@ Avec d'autres voyelles, on pourrait lire « [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřī
 
 Sa maison : [[ʾAtsel|ʾĀtsél]] son père.
 
-Ses frères : [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]], [[Sheʿaryah|Shəʿařyāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]] et [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
+Ses frères : [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]], [[Sheʿaryah|ShəʿařYāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]] et [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
 
 ## D'où nous le savons
 

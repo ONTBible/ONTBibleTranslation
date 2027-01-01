@@ -1,4 +1,4 @@
-# Mattanyāh, grand-père de Ḥānān
+# MattanYāh, grand-père de Ḥānān
 
 ## Prononciation
 
@@ -10,13 +10,13 @@
 
 ## Le **Shém**
 
-(*Mattanyāh* / מַתַּנְיָה) veut dire « don de Yāh ». *Yāh* est une forme courte de **YHWH**.
+(*MattanYāh* / מַתַּנְיָה) veut dire « don de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un nom qui fait bien dans la liste
 
-Mattanyāh est le grand-père de [[Ḥanan-fils-de-Zakkur|Ḥānān]], l'homme choisi pour aider à partager les réserves entre les [[Lewi|Ləwiyyim]] (*Néhémie* 13:13). Son nom parle d'un don, et son petit-fils passe ses journées à distribuer.
+MattanYāh est le grand-père de [[Ḥanan-fils-de-Zakkur|Ḥānān]], l'homme choisi pour aider à partager les réserves entre les [[Lewi|Ləwiyyim]] (*Néhémie* 13:13). Son nom parle d'un don, et son petit-fils passe ses journées à distribuer.
 
-On pourrait penser à [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], qui dirigeait la louange au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Mais le texte n'établit aucun lien entre eux. Du père de [[Ḥanan-fils-de-Zakkur|Ḥānān]], [[Zakkur-fils-de-Mattanyah|Zakkūř]], il ne donne que le nom.
+On pourrait penser à [[Mattanyah-qui-entonne-la-louange|MattanYāh]], qui dirigeait la louange au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Mais le texte n'établit aucun lien entre eux. Du père de [[Ḥanan-fils-de-Zakkur|Ḥānān]], [[Zakkur-fils-de-Mattanyah|Zakkūř]], il ne donne que le nom.
 
 ## Voir aussi
 
@@ -26,13 +26,13 @@ Son fils : [[Zakkur-fils-de-Mattanyah|Zakkūř]].
 
 Sept autres personnes le portent.
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh de la famille de Paḥath Mōʾāv]]
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh de la famille de Zattūʾ]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh de la famille de ʿÉlām]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh de la seconde famille de Bānī]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh, arrière-grand-père d'ʿUzzī]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh, père de Yəʿīʾél]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh, qui entonne la louange]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|MattanYāh de la famille de Paḥath Mōʾāv]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|MattanYāh de la famille de Zattūʾ]]
+- [[Mattanyah-de-la-famille-de-ʿElam|MattanYāh de la famille de ʿÉlām]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|MattanYāh de la seconde famille de Bānī]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh, arrière-grand-père d'ʿUzzī]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh, père de YəʿīʾÉl]]
+- [[Mattanyah-qui-entonne-la-louange|MattanYāh, qui entonne la louange]]
 
 ## D'où nous le savons
 

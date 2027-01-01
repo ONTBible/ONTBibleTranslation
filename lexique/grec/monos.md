@@ -28,7 +28,7 @@ Avec une négation, la limite saute : « non seulement… mais encore ». Selo
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, cinquante-trois emplois sur soixante-six rendent (*ləvad* / לְבַד | *monos* / μόνος), à part, seul. ==L'hébreu y attache la personne== : *ləvaddī*, « moi seul », *ləvaddō*, « lui seul ».
 
-[[ʾEliyyahu|ʾÉliyyāhū]] le dit à **YHWH** : on a tué tes **nəvīʾīm**, et je suis resté *ləvaddī* (*1 Rois* 19:10). [[Shaʾul-de-Tarsos|Shāʾūl]] reprend sa plainte en grec, « *et moi, je suis resté* monos » (*Romains* 11:3). La réponse suit : **ʾĔlohīm** s'est gardé sept mille hommes.
+[[ʾEliyyahu|ʾÉliYYāhū]] le dit à **YHWH** : on a tué tes **nəvīʾīm**, et je suis resté *ləvaddī* (*1 Rois* 19:10). [[Shaʾul-de-Tarsos|Shāʾūl]] reprend sa plainte en grec, « *et moi, je suis resté* monos » (*Romains* 11:3). La réponse suit : **ʾĔlohīm** s'est gardé sept mille hommes.
 
 C'est encore *ləvaddō* qui se trouve dans la phrase sur la manne du désert. En grec : « *Ce n'est pas de pain* monō *que vivra* l'**ʾādām**, *mais de toute parole qui sort de la bouche* d'**ʾĔlohīm** » (*Matthieu* 4:4, d'après *Deutéronome* 8:3).
 

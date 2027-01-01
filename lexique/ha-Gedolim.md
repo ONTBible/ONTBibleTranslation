@@ -15,11 +15,11 @@
 
 ## Un homme, ou les grands ?
 
-[[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]] dirige 128 **kohănīm** à [[Yerushalayim|Yəřūshālayim]]. Le verset l'appelle « *fils de ha-Gədōlīm* » (*Néhémie* 11:14). On peut y voir le nom de son père. On peut aussi traduire « fils des grands » : un homme né dans une famille importante. L'hébreu s'écrit de la même façon dans les deux cas, et le texte ne donne aucun autre détail.
+[[Zavdiʾel-fils-de-ha-Gedolim|ZavdīʾÉl]] dirige 128 **kohănīm** à [[Yerushalayim|Yəřūshālayim]]. Le verset l'appelle « *fils de ha-Gədōlīm* » (*Néhémie* 11:14). On peut y voir le nom de son père. On peut aussi traduire « fils des grands » : un homme né dans une famille importante. L'hébreu s'écrit de la même façon dans les deux cas, et le texte ne donne aucun autre détail.
 
 ## Voir aussi
 
-Son fils : [[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]].
+Son fils : [[Zavdiʾel-fils-de-ha-Gedolim|ZavdīʾÉl]].
 
 ## D'où nous le savons
 

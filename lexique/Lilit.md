@@ -12,7 +12,7 @@
 
 ## Une place dans les ruines
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] décrit le pays d'[[ʾEdom|ʾĔdōm]] après sa ruine. Les palais sont pleins d'épines. Des bêtes sauvages s'y installent. Le **sāʿīř**, le velu, appelle son compagnon. Et parmi eux : « *là aussi Līlīth s'est posée, elle a trouvé pour elle un lieu de repos* » (*Ésaïe* 34:14).
+[[Yeshaʿyahu|YəshaʿYāhū]] décrit le pays d'[[ʾEdom|ʾĔdōm]] après sa ruine. Les palais sont pleins d'épines. Des bêtes sauvages s'y installent. Le **sāʿīř**, le velu, appelle son compagnon. Et parmi eux : « *là aussi Līlīth s'est posée, elle a trouvé pour elle un lieu de repos* » (*Ésaïe* 34:14).
 
 ==C'est tout ce que la Bible en dit.== Pas de description, pas d'histoire.
 
@@ -24,7 +24,7 @@
 
 Un très vieux rouleau trouvé près de la mer de Sel écrit le mot au pluriel : des *līliyyōth*. Ce n'était donc pas forcément le nom d'une seule.
 
-On raconte parfois que Līlīth fut la première femme d'**ʾĀdām**. ==Cette histoire n'est pas dans la Bible.== Elle a été écrite plus de mille ans après [[Yeshaʿyahu|Yəshaʿyāhū]].
+On raconte parfois que Līlīth fut la première femme d'**ʾĀdām**. ==Cette histoire n'est pas dans la Bible.== Elle a été écrite plus de mille ans après [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## Voir aussi
 

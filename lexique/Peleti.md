@@ -13,7 +13,7 @@
 
 ## La garde du roi
 
-Les Pəléthī ne sont jamais nommés seuls. On dit toujours « *les [[Kereti|Kəřéthī]] et les Pəléthī* ». Ce sont les soldats attachés à la personne de [[Dawid|Dāwid]]. [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] les commande (*2 Samuel* 8:18).
+Les Pəléthī ne sont jamais nommés seuls. On dit toujours « *les [[Kereti|Kəřéthī]] et les Pəléthī* ». Ce sont les soldats attachés à la personne de [[Dawid|Dāwid]]. [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] les commande (*2 Samuel* 8:18).
 
 Beaucoup de rois anciens confiaient leur garde à des étrangers : ces hommes-là ne dépendent d'aucune tribu, seulement du roi. C'est sans doute le cas ici.
 
@@ -27,7 +27,7 @@ Et quand [[Dawid|Dāwid]], très vieux, choisit son successeur, ce sont eux qui 
 
 ## Voir aussi
 
-Leur chef : [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. Leur roi : [[Dawid|Dāwid]].
+Leur chef : [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]. Leur roi : [[Dawid|Dāwid]].
 
 ## D'où nous le savons
 

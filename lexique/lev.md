@@ -52,7 +52,7 @@ Le mot a deux formes, une courte, **lév**, et une longue, **lévāv** (לֵבָ
 - Exode 14:5, « *le* **lévāv** *de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] se retourna* » ;
 - Exode 14:8, « **YHWH** *raidit le* **lév** *de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]* ».
 
-C'est la forme longue que l'on récite dans le *Shəmaʿ* : aimer **YHWH** « *de tout ton* **lévāv** » (Deutéronome 6:5). Et c'est elle quand **YHWH** écarte un grand gaillard que [[Shemuʾel|Shəmūʾél]] prenait pour le futur roi : « *l'homme regarde aux yeux, et* **YHWH** *regarde au* **lévāv** » (1 Samuel 16:7).
+C'est la forme longue que l'on récite dans le *Shəmaʿ* : aimer **YHWH** « *de tout ton* **lévāv** » (Deutéronome 6:5). Et c'est elle quand **YHWH** écarte un grand gaillard que [[Shemuʾel|ShəmūʾÉl]] prenait pour le futur roi : « *l'homme regarde aux yeux, et* **YHWH** *regarde au* **lévāv** » (1 Samuel 16:7).
 
 ## Deux faux amis
 

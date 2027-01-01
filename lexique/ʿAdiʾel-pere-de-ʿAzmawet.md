@@ -1,4 +1,4 @@
-# ʿĂdīʾél, père de ʿAzmāwèth
+# ʿĂdīʾÉl, père de ʿAzmāwèth
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*ʿĂdīʾél* / עֲדִיאֵל) veut dire « **ʾÉl** est une parure », un beau bijou que l'on porte. **ʾÉl** est le nom de Dieu au singulier.
+(*ʿĂdīʾÉl* / עֲדִיאֵל) veut dire « **ʾÉl** est une parure », un beau bijou que l'on porte. **ʾÉl** est le nom de Dieu au singulier.
 
 ## Le père du trésorier
 
-Son fils [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] garde les trésors du **mèlèkh** [[Dawid|Dāwid]] (*1 Chroniques* 27:25). ʿĂdīʾél n'est nommé que pour dire de qui ce trésorier est le fils. On ne sait pas de quelle tribu il était. La liste où il paraît est celle des hommes qui s'occupent des biens de [[Dawid|Dāwid]] : l'or, les champs, les vignes, les oliviers, les bêtes.
+Son fils [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] garde les trésors du **mèlèkh** [[Dawid|Dāwid]] (*1 Chroniques* 27:25). ʿĂdīʾÉl n'est nommé que pour dire de qui ce trésorier est le fils. On ne sait pas de quelle tribu il était. La liste où il paraît est celle des hommes qui s'occupent des biens de [[Dawid|Dāwid]] : l'or, les champs, les vignes, les oliviers, les bêtes.
 
 ## Voir aussi
 
@@ -23,8 +23,8 @@ Son fils : [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]].
 
 Deux autres personnes le portent.
 
-- [[ʿAdiʾel-de-la-tribu-de-Shimʿon|ʿĂdīʾél de la tribu de Shimʿōn]]
-- [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél, fils de Yaḥzéřāh]]
+- [[ʿAdiʾel-de-la-tribu-de-Shimʿon|ʿĂdīʾÉl de la tribu de Shimʿōn]]
+- [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl, fils de Yaḥzéřāh]]
 
 ## D'où nous le savons
 

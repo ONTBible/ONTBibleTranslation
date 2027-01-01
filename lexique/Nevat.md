@@ -16,13 +16,13 @@
 
 Nəvāt est un homme d'[[ʾEfrayim|ʾÈfřayim]]. Il est de la ville de [[Tseredah|Tsəřédāh]], ou du moins son fils en vient. Quand le récit le nomme pour la première fois, sa femme [[Tseruʿah|Tsəřūʿāh]] est veuve (*1 Rois* 11:26). Il est donc déjà mort. La Bible ne raconte rien de lui : ni un geste, ni une parole.
 
-Son fils, [[Yarovʿam|Yāřovʿām]], travaille sur les chantiers de [[Shelomoh|Shəlomoh]]. Il se dresse contre lui, puis il devient **mèlèkh** de dix tribus de [[Yisraʾel|Yisřāʾél]].
+Son fils, [[Yarovʿam|Yāřovʿām]], travaille sur les chantiers de [[Shelomoh|Shəlomoh]]. Il se dresse contre lui, puis il devient **mèlèkh** de dix tribus de [[Yisraʾel|YisřāʾÉl]].
 
 ## Un nom dans une phrase qui revient
 
 ==Nəvāt est nommé dans vingt-cinq versets, et toujours de la même façon : « [[Yarovʿam|Yāřovʿām]]*, fils de Nəvāt* ».==
 
-Son fils a fait dresser deux veaux d'or, à [[Bet-ʾEl|Béth ʾÉl]] et à [[Dan|Dān]], pour que le peuple n'aille plus à [[Yerushalayim|Yəřūshālayim]]. Le récit y voit une déviation dont le pays ne sortira plus. Il en fait une phrase toute prête : « [[Yarovʿam|Yāřovʿām]]*, fils de Nəvāt, qui a fait **ḥātāʾ** [[Yisraʾel|Yisřāʾél]]* », qui lui a fait manquer son but (*1 Rois* 22:53 (22:52)).
+Son fils a fait dresser deux veaux d'or, à [[Bet-ʾEl|Béth ʾÉl]] et à [[Dan|Dān]], pour que le peuple n'aille plus à [[Yerushalayim|Yəřūshālayim]]. Le récit y voit une déviation dont le pays ne sortira plus. Il en fait une phrase toute prête : « [[Yarovʿam|Yāřovʿām]]*, fils de Nəvāt, qui a fait **ḥātāʾ** [[Yisraʾel|YisřāʾÉl]]* », qui lui a fait manquer son but (*1 Rois* 22:53 (22:52)).
 
 On la relit règne après règne. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] suit ce chemin (*1 Rois* 16:26). [[ʾAḥʾav|ʾAḥʾāv]] le trouve encore trop court (*1 Rois* 16:31). Même [[Yehuʾ|Yéhūʾ]], qui détruit le culte de [[Baʿal]], garde les veaux d'or (*2 Rois* 10:29).
 
@@ -32,7 +32,7 @@ C'était l'usage : on appelait un homme par son nom et celui de son père. Ici, 
 
 ## Jusqu'à la fin
 
-Quand le pays tombe, le récit remonte à la cause. Il nomme encore le fils de Nəvāt (*2 Rois* 17:21). Un siècle après, [[Yoʾshiyyahu|Yoʾshiyyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], casse l'autel que [[Yarovʿam|Yāřovʿām]] avait fait à [[Bet-ʾEl|Béth ʾÉl]]. Le nom de Nəvāt est écrit là aussi (*2 Rois* 23:15).
+Quand le pays tombe, le récit remonte à la cause. Il nomme encore le fils de Nəvāt (*2 Rois* 17:21). Un siècle après, [[Yoʾshiyyahu|YoʾshiYYāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], casse l'autel que [[Yarovʿam|Yāřovʿām]] avait fait à [[Bet-ʾEl|Béth ʾÉl]]. Le nom de Nəvāt est écrit là aussi (*2 Rois* 23:15).
 
 ## Voir aussi
 

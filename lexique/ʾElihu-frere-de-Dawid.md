@@ -24,7 +24,7 @@ Son frère : [[Dawid|Dāwid]].
 
 Une autre personne le porte.
 
-- [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū, fils de Shəmaʿyāh]]
+- [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū, fils de ShəmaʿYāh]]
 
 ## D'où nous le savons
 

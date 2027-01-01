@@ -1,4 +1,4 @@
-# Yéhūʾ, fils de Yōshivyāh
+# Yéhūʾ, fils de YōshivYāh
 
 ## Prononciation
 
@@ -14,13 +14,13 @@
 
 ## Un chef de bergers
 
-[[Yehuʾ|Le Yéhūʾ]] le plus connu est un roi, monté sur le trône par les armes. Celui-ci conduit une famille et ses troupeaux. Il est de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], fils de [[Yoshivyah|Yōshivyāh]] (*1 Chroniques* 4:35).
+[[Yehuʾ|Le Yéhūʾ]] le plus connu est un roi, monté sur le trône par les armes. Celui-ci conduit une famille et ses troupeaux. Il est de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], fils de [[Yoshivyah|YōshivYāh]] (*1 Chroniques* 4:35).
 
-Il fait partie des chefs qui ont quitté leurs terres trop étroites, au temps du roi [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Ils ont chassé les habitants d'une vallée riche en herbe et y sont restés (*1 Chroniques* 4:39-41).
+Il fait partie des chefs qui ont quitté leurs terres trop étroites, au temps du roi [[Ḥizqiyyahu|ḤizqiYYāhū]]. Ils ont chassé les habitants d'une vallée riche en herbe et y sont restés (*1 Chroniques* 4:39-41).
 
 ## Voir aussi
 
-Sa maison : [[Yoshivyah|Yōshivyāh]] son père.
+Sa maison : [[Yoshivyah|YōshivYāh]] son père.
 
 ## Le même nom
 

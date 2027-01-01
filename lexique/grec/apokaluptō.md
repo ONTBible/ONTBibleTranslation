@@ -14,7 +14,7 @@ On découvre sa tête. Le Nil se retire et laisse la terre à nu, prête à êtr
 
 ### La nudité, l'oreille, la parole
 
-Dans la Septante, 57 des 66 emplois comparés rendent (*gālāh* / גָּלָה | *apokaluptō* / ἀποκαλύπτω), découvrir. L'hébreu garde le geste du corps. La *Tōřāh* défend de découvrir la nudité d'un proche (*Lévitique* 18:7). [[Yehonatan|Yəhōnāthān]] est sûr que son père ne fera rien sans « découvrir son oreille », c'est-à-dire sans le lui dire (*1 Samuel* 20:2). Et du jeune [[Shemuʾel|Shəmūʾél]], il est écrit que « *le* **dāvāř** *de* **YHWH** *ne lui était pas encore découvert* » (*1 Samuel* 3:7).
+Dans la Septante, 57 des 66 emplois comparés rendent (*gālāh* / גָּלָה | *apokaluptō* / ἀποκαλύπτω), découvrir. L'hébreu garde le geste du corps. La *Tōřāh* défend de découvrir la nudité d'un proche (*Lévitique* 18:7). [[Yehonatan|Yəhōnāthān]] est sûr que son père ne fera rien sans « découvrir son oreille », c'est-à-dire sans le lui dire (*1 Samuel* 20:2). Et du jeune [[Shemuʾel|ShəmūʾÉl]], il est écrit que « *le* **dāvāř** *de* **YHWH** *ne lui était pas encore découvert* » (*1 Samuel* 3:7).
 
 ==Un même verbe pour un vêtement qu'on ôte et pour une parole que **YHWH** donne.==
 

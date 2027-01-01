@@ -21,7 +21,7 @@ Il est le deuxième fils d'[[ʾAhăřon]] et d'[[ʾElishevaʿ-fille-d-ʿAmminada
 
 ## Ce qu'il a vu
 
-Ils montent ensemble avec [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] et soixante-dix anciens, et le texte dit ce qu'ils voient : sous les pieds de l'**ʾĔlohīm** de [[Yisraʾel|Yisřāʾél]], ==comme un ouvrage de dalles de saphir==, comme le **shāmayim** pour la clarté. **ʾĔlohīm** n'étend pas la main sur eux. « *Ils contemplèrent* **ʾĔlohīm** *et ils mangèrent, et ils burent* » (*Exode* 24:9-11).
+Ils montent ensemble avec [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] et soixante-dix anciens, et le texte dit ce qu'ils voient : sous les pieds de l'**ʾĔlohīm** de [[Yisraʾel|YisřāʾÉl]], ==comme un ouvrage de dalles de saphir==, comme le **shāmayim** pour la clarté. **ʾĔlohīm** n'étend pas la main sur eux. « *Ils contemplèrent* **ʾĔlohīm** *et ils mangèrent, et ils burent* » (*Exode* 24:9-11).
 
 Un fils qui s'appelle *Lui est mon père* est de ceux qui ==ont vu== — et qui sont redescendus.
 

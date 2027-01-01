@@ -1,4 +1,4 @@
-# Shəkhanyāh, fils de Yəḥīʾél
+# ShəkhanYāh, fils de YəḥīʾÉl
 
 ## Prononciation
 
@@ -12,30 +12,30 @@
 
 ## Le **Shém**
 
-(*Shəkhanyāh* / שְׁכַנְיָה) veut dire « Yāh a établi sa demeure ». Yāh est une forme courte de **YHWH**.
+(*ShəkhanYāh* / שְׁכַנְיָה) veut dire « Yāh a établi sa demeure ». Yāh est une forme courte de **YHWH**.
 
 ## Celui qui prend la parole
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] est par terre devant la maison de Dieu. Il pleure : des hommes du peuple ont épousé des femmes étrangères, malgré les instructions de [[Mosheh|Moshèh]]. Une grande foule pleure avec lui.
 
-Alors Shəkhanyāh, fils de [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]], parle. « *Maintenant, il y a un espoir pour [[Yisraʾel|Yisřāʾél]]* », dit-il (*Esdras* 10:2). Il propose de s'engager devant Dieu à renvoyer ces femmes et leurs enfants. Puis il presse [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] : « *Lève-toi, car l'affaire te revient* » (*Esdras* 10:4). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se lève.
+Alors ShəkhanYāh, fils de [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl]], parle. « *Maintenant, il y a un espoir pour [[Yisraʾel|YisřāʾÉl]]* », dit-il (*Esdras* 10:2). Il propose de s'engager devant Dieu à renvoyer ces femmes et leurs enfants. Puis il presse [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] : « *Lève-toi, car l'affaire te revient* » (*Esdras* 10:4). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se lève.
 
-Plus tard, un fils de Shəkhanyāh, [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], gardien de la porte de l'Orient, répare la muraille (*Néhémie* 3:29). On ne sait pas si c'est du même Shəkhanyāh qu'il s'agit.
+Plus tard, un fils de ShəkhanYāh, [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh]], gardien de la porte de l'Orient, répare la muraille (*Néhémie* 3:29). On ne sait pas si c'est du même ShəkhanYāh qu'il s'agit.
 
 ## Voir aussi
 
-Sa maison : [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]] son père.
+Sa maison : [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl]] son père.
 
-Son fils : [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]].
+Son fils : [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh]].
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh, descendant de Zəřubbāvèl]]
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh, fils d'ʾĀřaḥ]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh, fils de Yaḥăzīʾél]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh, nommé avec Pařʿosh]]
+- [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh, descendant de Zəřubbāvèl]]
+- [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh, fils d'ʾĀřaḥ]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh, fils de YaḥăzīʾÉl]]
+- [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh, nommé avec Pařʿosh]]
 
 ## D'où nous le savons
 

@@ -16,7 +16,7 @@ Elle est loin de la mer, sur un haut plateau, au cœur de la Turquie d'aujourd'h
 
 ## Deux sabbats
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] montent de [[Perge|Pergē]]. Le sabbat, ils s'asseyent dans la synagogue. On les invite à parler. [[Shaʾul-de-Tarsos|Shāʾūl]] se lève et raconte l'histoire de [[Yisraʾel|Yisřāʾél]], jusqu'à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Actes* 13:14-41). On leur demande d'en reparler le sabbat suivant (*Actes* 13:42).
+[[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] montent de [[Perge|Pergē]]. Le sabbat, ils s'asseyent dans la synagogue. On les invite à parler. [[Shaʾul-de-Tarsos|Shāʾūl]] se lève et raconte l'histoire de [[Yisraʾel|YisřāʾÉl]], jusqu'à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Actes* 13:14-41). On leur demande d'en reparler le sabbat suivant (*Actes* 13:42).
 
 ==Ce jour-là, presque toute la ville vient écouter== (*Actes* 13:44). Cette foule rend jaloux une partie des [[Ioudaioi|Yəhūdīm]]. Ils contredisent [[Shaʾul-de-Tarsos|Shāʾūl]]. Il répond qu'il se tourne vers les **gōyim**, les autres peuples. Ses adversaires montent contre lui des femmes et des hommes importants de la ville, et on le chasse avec [[Barnabas]]. Les deux hommes secouent la poussière de leurs pieds et partent (*Actes* 13:50-51).
 

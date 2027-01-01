@@ -1,4 +1,4 @@
-# Ḥăshavyāhū de la famille de Ḥèvřōn
+# ḤăshavYāhū de la famille de Ḥèvřōn
 
 ## Prononciation
 
@@ -12,18 +12,18 @@
 
 ## Le **Shém**
 
-(*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) veut dire « Yāhū a tenu compte ». *Yāhū* est une forme courte de **YHWH**.
+(*ḤăshavYāhū* / חֲשַׁבְיָהוּ) veut dire « Yāhū a tenu compte ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Mille sept cents hommes
 
-Tous les gens de [[Lewi|Léwī]] ne travaillent pas au sanctuaire. Ḥăshavyāhū, de la famille de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], est à la tête de 1 700 hommes de valeur. Avec eux, il surveille le pays de [[Yisraʾel|Yisřāʾél]] à l'occident du fleuve [[Yarden|Yařdén]]. Ils s'occupent là de deux choses à la fois : « *tout le travail de **YHWH** et le service du **mèlèkh*** » (*1 Chroniques* 26:30). De l'autre côté du fleuve, la même tâche revient à [[Yeriyyah|Yəřiyyāh]].
+Tous les gens de [[Lewi|Léwī]] ne travaillent pas au sanctuaire. ḤăshavYāhū, de la famille de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], est à la tête de 1 700 hommes de valeur. Avec eux, il surveille le pays de [[Yisraʾel|YisřāʾÉl]] à l'occident du fleuve [[Yarden|Yařdén]]. Ils s'occupent là de deux choses à la fois : « *tout le travail de **YHWH** et le service du **mèlèkh*** » (*1 Chroniques* 26:30). De l'autre côté du fleuve, la même tâche revient à [[Yeriyyah|YəřiYYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Ḥăshavyāhū, chef des Ləwiyyim sous Yoʾshiyyāhū]]
-- [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū, fils de Yədūthūn]]
+- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|ḤăshavYāhū, chef des Ləwiyyim sous YoʾshiYYāhū]]
+- [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū, fils de Yədūthūn]]
 
 ## D'où nous le savons
 

@@ -1,4 +1,4 @@
-# Ḥăsadyāh
+# ḤăsadYāh
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*Ḥăsadyāh* / חֲסַדְיָה). Le nom veut dire « Yāh est bon et fidèle ». On y entend le mot **ḥèsèd**, la bonté qui tient parole. *Yāh* est une forme courte de **YHWH**.
+(*ḤăsadYāh* / חֲסַדְיָה). Le nom veut dire « Yāh est bon et fidèle ». On y entend le mot **ḥèsèd**, la bonté qui tient parole. *Yāh* est une forme courte de **YHWH**.
 
 ## Deux frères, le même mot
 
-Ḥăsadyāh est un fils de [[Zerubbavel|Zəřubbāvèl]], le chef qui a ramené des captifs de [[Bavel|Bāvèl]]. Il est le quatrième des cinq fils nommés ensemble (*1 Chroniques* 3:20). Le cinquième, juste après lui, s'appelle [[Yushav-Ḥesed|Yūshav Ḥèsèd]]. Le père a donc mis le mot **ḥèsèd** dans le nom de deux garçons. Personne d'autre dans la Bible ne s'appelle Ḥăsadyāh.
+ḤăsadYāh est un fils de [[Zerubbavel|Zəřubbāvèl]], le chef qui a ramené des captifs de [[Bavel|Bāvèl]]. Il est le quatrième des cinq fils nommés ensemble (*1 Chroniques* 3:20). Le cinquième, juste après lui, s'appelle [[Yushav-Ḥesed|Yūshav Ḥèsèd]]. Le père a donc mis le mot **ḥèsèd** dans le nom de deux garçons. Personne d'autre dans la Bible ne s'appelle ḤăsadYāh.
 
 ## Voir aussi
 
 Sa maison : [[Zerubbavel|Zəřubbāvèl]] son père.
 
-Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## D'où nous le savons
 

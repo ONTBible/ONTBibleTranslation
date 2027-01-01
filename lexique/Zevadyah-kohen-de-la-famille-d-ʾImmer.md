@@ -1,4 +1,4 @@
-# Zəvadyāh, kohén de la famille d'ʾImméř
+# ZəvadYāh, kohén de la famille d'ʾImméř
 
 ## Prononciation
 
@@ -10,23 +10,23 @@
 
 ## Le **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) veut dire « Yāh a fait un cadeau ». Yāh est une forme courte de **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) veut dire « Yāh a fait un cadeau ». Yāh est une forme courte de **YHWH**.
 
 ## La ligne la plus courte
 
-Chez les **kohănīm**, la liste des hommes mariés à des étrangères va famille par famille. Celle d'[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] tient en une ligne. Elle ne porte que deux noms, [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] et Zəvadyāh (*Esdras* 10:20).
+Chez les **kohănīm**, la liste des hommes mariés à des étrangères va famille par famille. Celle d'[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] tient en une ligne. Elle ne porte que deux noms, [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] et ZəvadYāh (*Esdras* 10:20).
 
-Zəvadyāh n'est pas le [[Zevadyah-fils-de-Mikhaʾel|chef]] du même nom revenu de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Celui-là appartient à une autre famille, qui n'est pas une famille de **kohănīm**.
+ZəvadYāh n'est pas le [[Zevadyah-fils-de-Mikhaʾel|chef]] du même nom revenu de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Celui-là appartient à une autre famille, qui n'est pas une famille de **kohănīm**.
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, fils d'ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, fils de Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, fils de Mīkhāʾél]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, fils de Yəřoḥām]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, fils de ʿĂsāhʾél]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, fils d'ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, fils de Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, fils de MīkhāʾÉl]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, fils de Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, fils de ʿĂsāhʾÉl]]
 
 ## D'où nous le savons
 

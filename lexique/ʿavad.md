@@ -34,7 +34,7 @@ Pour [[Qayin]], c'est plus dur encore : « *quand tu ==serviras== l'**ʾădām�
 
 ## Changer de maître
 
-Le livre de l'*Exode* tourne tout entier autour de ce mot. [[Mitsřayim]] fait servir les fils de [[Yisraʾel|Yisřāʾél]] « *avec dureté* » (1:13). Et ce que [[Mosheh|Moshèh]] vient demander à [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], encore et encore, tient en une phrase : « *laisse partir mon peuple, et qu'ils me ==servent== au désert* » (7:16).
+Le livre de l'*Exode* tourne tout entier autour de ce mot. [[Mitsřayim]] fait servir les fils de [[Yisraʾel|YisřāʾÉl]] « *avec dureté* » (1:13). Et ce que [[Mosheh|Moshèh]] vient demander à [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], encore et encore, tient en une phrase : « *laisse partir mon peuple, et qu'ils me ==servent== au désert* » (7:16).
 
 Au bord de la mer, le peuple a peur et le dit crûment : « *laisse-nous, que nous ==servions== [[Mitsřayim]]* » (14:12). Il ne s'agit donc pas de passer du service à l'absence de service. ==Il s'agit de savoir qui l'on sert.== **YHWH** l'avait annoncé au buisson : « *vous ==servirez== l'**ʾĔlohīm** sur cette montagne* » (3:12).
 

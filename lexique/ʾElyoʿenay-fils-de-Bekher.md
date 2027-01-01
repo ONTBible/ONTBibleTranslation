@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay, fils de Bèkhèř
+# ʾÈlYōʿénay, fils de Bèkhèř
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי) veut dire « vers **YHWH** sont mes yeux ».
+(*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי) veut dire « vers **YHWH** sont mes yeux ».
 
 ## Un regard dans un nom
 
-ʾÈlyōʿénay est le quatrième fils de [[Bekher-fils-de-Binyamin|Bèkhèř]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 7:8). Son nom est une petite phrase entière : on y entend *ʿénay*, « mes yeux ». Les psaumes disent la même chose avec les mêmes mots : « *Mes yeux sont toujours vers **YHWH*** » (*Psaumes* 25:15).
+ʾÈlYōʿénay est le quatrième fils de [[Bekher-fils-de-Binyamin|Bèkhèř]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 7:8). Son nom est une petite phrase entière : on y entend *ʿénay*, « mes yeux ». Les psaumes disent la même chose avec les mêmes mots : « *Mes yeux sont toujours vers **YHWH*** » (*Psaumes* 25:15).
 
 Cinq autres hommes portent ce nom. La plupart vivent bien plus tard, vers le retour de [[Bavel|Bāvèl]].
 
@@ -21,17 +21,17 @@ Cinq autres hommes portent ce nom. La plupart vivent bien plus tard, vers le ret
 
 Sa maison : [[Bekher-fils-de-Binyamin|Bèkhèř]] son père.
 
-Ses frères : [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] et [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Ses frères : [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] et [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay de la famille de Zattūʾ]]
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlyōʿénay de la tribu de Shimʿōn]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay, fils de Nəʿařyāh]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay, joueur de trompette à la fête]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay, kohén de la famille de Pashḥūř]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay de la famille de Zattūʾ]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlYōʿénay de la tribu de Shimʿōn]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay, fils de NəʿařYāh]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlYōʿénay, joueur de trompette à la fête]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay, kohén de la famille de Pashḥūř]]
 
 ## D'où nous le savons
 

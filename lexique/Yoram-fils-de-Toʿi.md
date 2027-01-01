@@ -25,7 +25,7 @@ Sa maison : [[Toʿi|Toʿī]] son père.
 
 Une autre personne le porte.
 
-- [[Yoram-fils-de-Yeshaʿyahu|Yořām, fils de Yəshaʿyāhū]]
+- [[Yoram-fils-de-Yeshaʿyahu|Yořām, fils de YəshaʿYāhū]]
 
 ## D'où nous le savons
 

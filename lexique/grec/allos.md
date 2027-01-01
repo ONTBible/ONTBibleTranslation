@@ -20,7 +20,7 @@ Le grec répète volontiers le mot, là où le français dit « l'un… l'autre
 
 ### L'hébreu : « un autre », ou « un » et « un »
 
-La Septante, la traduction grecque de la Bible hébraïque, offre 34 emplois comparés. La moitié rend (*ʾaḥér* / אַחֵר | *allos* / ἄλλος), « un autre ». [[Shemuʾel|Shəmūʾél]] annonce à [[Shaʾul-fils-de-Qish|Shāʾūl]] que la **Řūaḥ** de **YHWH** le saisira, et qu'il sera changé « *en un* **ʾīsh** ʾaḥér » (*1 Samuel* 10:6).
+La Septante, la traduction grecque de la Bible hébraïque, offre 34 emplois comparés. La moitié rend (*ʾaḥér* / אַחֵר | *allos* / ἄλλος), « un autre ». [[Shemuʾel|ShəmūʾÉl]] annonce à [[Shaʾul-fils-de-Qish|Shāʾūl]] que la **Řūaḥ** de **YHWH** le saisira, et qu'il sera changé « *en un* **ʾīsh** ʾaḥér » (*1 Samuel* 10:6).
 
 Neuf fois, l'hébreu a (**ʾèḥād** / אֶחָד | *allos* / ἄλλος), « un ». ==Pour dire « l'un et l'autre », l'hébreu peut dire « un » et encore « un ».== Devant deux taureaux, il écrit deux fois « *le taureau, le* **ʾèḥād** » (*1 Rois* 18:23).
 

@@ -1,4 +1,4 @@
-# Řamyāh
+# ŘamYāh
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Řamyāh* / רַמְיָה) veut peut-être dire « **YHWH** a délié ». Ce sens n'est pas sûr.
+(*ŘamYāh* / רַמְיָה) veut peut-être dire « **YHWH** a délié ». Ce sens n'est pas sûr.
 
 ## Le premier nom du peuple
 
-La liste des hommes mariés à des étrangères suit un ordre. Elle commence par les **kohănīm**, qui servent au sanctuaire. Puis viennent les [[Lewi|Ləwiyyim]], qui les aident, les chanteurs et les portiers. Alors seulement on lit : « *et de [[Yisraʾel|Yisřāʾél]]* » (*Esdras* 10:25). C'est le reste du peuple. Řamyāh, de la famille de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], est le premier nommé. La Bible ne parle de lui qu'ici.
+La liste des hommes mariés à des étrangères suit un ordre. Elle commence par les **kohănīm**, qui servent au sanctuaire. Puis viennent les [[Lewi|Ləwiyyim]], qui les aident, les chanteurs et les portiers. Alors seulement on lit : « *et de [[Yisraʾel|YisřāʾÉl]]* » (*Esdras* 10:25). C'est le reste du peuple. ŘamYāh, de la famille de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], est le premier nommé. La Bible ne parle de lui qu'ici.
 
 ## D'où nous le savons
 

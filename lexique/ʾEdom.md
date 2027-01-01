@@ -21,9 +21,9 @@ Le nom est ancien. Un papyrus de [[Mitsrayim|Mitsřayim]], à la fin du XIIIe si
 
 ## Ce que le corpus en fait
 
-==Un frère qui a des rois avant l'autre.== *Genèse* 36 donne la liste des rois qui ont régné en ʾĔdōm « *avant qu'aucun roi ne règne sur les fils de [[Yisřāʾél]]* » (36:31). Le livre ne les maudit pas : il les compte.
+==Un frère qui a des rois avant l'autre.== *Genèse* 36 donne la liste des rois qui ont régné en ʾĔdōm « *avant qu'aucun roi ne règne sur les fils de [[YisřāʾÉl]]* » (36:31). Le livre ne les maudit pas : il les compte.
 
-==La route refusée.== Au désert, [[Moshèh]] envoie des messagers (*malʾākhīm*) de [[Qādésh]] au roi d'ʾĔdōm : « *ainsi parle ton frère [[Yisřāʾél]]* » (*Nombres* 20:14). Il demande seulement de passer par la route du roi, sans toucher aux puits. ʾĔdōm refuse, et sort à sa rencontre en armes ; [[Yisřāʾél]] fait le détour.
+==La route refusée.== Au désert, [[Moshèh]] envoie des messagers (*malʾākhīm*) de [[Qādésh]] au roi d'ʾĔdōm : « *ainsi parle ton frère [[YisřāʾÉl]]* » (*Nombres* 20:14). Il demande seulement de passer par la route du roi, sans toucher aux puits. ʾĔdōm refuse, et sort à sa rencontre en armes ; [[YisřāʾÉl]] fait le détour.
 
 ==La loi garde le lien.== « *Tu n'auras pas en horreur l'ʾĂdomī, car c'est ton frère* » (*Deutéronome* 23:8 (23:7)).
 
@@ -47,7 +47,7 @@ L'homme dont il porte le nom : [[ʿÉsāw]].
 
 Sa montagne : [[Séʿīř]]. Ses maisons : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] et [[ʿĂmāléq]].
 
-Le frère en face : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yisřāʾél]].
+Le frère en face : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[YisřāʾÉl]].
 
 ## D'où nous le savons
 

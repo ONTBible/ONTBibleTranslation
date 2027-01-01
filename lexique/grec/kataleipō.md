@@ -16,7 +16,7 @@ Le collecteur d'impôts, appelé par [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], se lèv
 
 L'hébreu a deux verbes là où le grec peut n'en mettre qu'un. Dans la Septante, la traduction grecque de la Bible hébraïque, 66 emplois ont été comparés. Le plus souvent, 28 fois, c'est (*shāʾař* / שָׁאַר | *kataleipō* / καταλείπω), « rester ». Et 17 fois, c'est (*ʿāzav* / עָזַב), « quitter, délaisser ».
 
-Le Nouveau Testament cite les deux. « *L'homme* kataleipsei *son père et sa mère* » (*Marc* 10:7) vient de *Genèse* 2:24, où l'hébreu a *ʿāzav*. « *Je me suis* katelipon *sept mille* **ʾănāshīm** » (*Romains* 11:4) vient de *1 Rois* 19:18, où il a *shāʾař*. [[ʾEliyyahu|ʾÉliyyāhū]] se croyait seul. Il apprend ==ce qui reste==.
+Le Nouveau Testament cite les deux. « *L'homme* kataleipsei *son père et sa mère* » (*Marc* 10:7) vient de *Genèse* 2:24, où l'hébreu a *ʿāzav*. « *Je me suis* katelipon *sept mille* **ʾănāshīm** » (*Romains* 11:4) vient de *1 Rois* 19:18, où il a *shāʾař*. [[ʾEliyyahu|ʾÉliYYāhū]] se croyait seul. Il apprend ==ce qui reste==.
 
 ## D'où nous le savons
 

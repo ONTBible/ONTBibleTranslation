@@ -1,4 +1,4 @@
-# Hōshéaʿ, fils de ʿĂzazyāhū
+# Hōshéaʿ, fils de ʿĂzazYāhū
 
 ## Prononciation
 
@@ -19,13 +19,13 @@ Hōshéaʿ dirige la tribu d'[[ʾEfrayim|ʾÈfřayim]] au temps de [[Dawid|Dāwi
 
 ## Voir aussi
 
-Sa maison : [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū]] son père.
+Sa maison : [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū]] son père.
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, chef du peuple sous Nəḥèmyāh]]
+- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, chef du peuple sous NəḥèmYāh]]
 - [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ, fils d'ʾÉlāh]]
 - [[Hosheaʿ|Hōshéaʿ, fils de Bəʾéřī]]
 

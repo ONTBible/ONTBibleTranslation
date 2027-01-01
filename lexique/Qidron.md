@@ -29,12 +29,12 @@ Plus tard, [[Shelomoh|Shəlomoh]] permet à [[Shimʿi-fils-de-Geraʾ|Shimʿī]] 
 Trois rois de [[Yehudah|Yəhūdāh]] vident la maison de **YHWH** de ce qui n'aurait pas dû y être. Chaque fois, les restes finissent ici.
 
 - [[ʾAsaʾ|ʾĀsāʾ]] y brûle l'objet que [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] avait fait pour [[ʾAsherah|ʾĂshéřāh]] (*1 Rois* 15:13).
-- Sous [[Ḥizqiyyahu|Ḥizqiyyāhū]], les [[Lewi|Ləwiyyim]] y portent ce qu'ils ont sorti de la maison (*2 Chroniques* 29:16).
-- [[Yoʾshiyyahu|Yoʾshiyyāhū]] y brûle l'[[ʾAsherah|ʾĂshéřāh]], la réduit en poussière, et jette la poussière sur les tombes des gens du peuple (*2 Rois* 23:6).
+- Sous [[Ḥizqiyyahu|ḤizqiYYāhū]], les [[Lewi|Ləwiyyim]] y portent ce qu'ils ont sorti de la maison (*2 Chroniques* 29:16).
+- [[Yoʾshiyyahu|YoʾshiYYāhū]] y brûle l'[[ʾAsherah|ʾĂshéřāh]], la réduit en poussière, et jette la poussière sur les tombes des gens du peuple (*2 Rois* 23:6).
 
 On enterrait donc les morts par là. Des tombes taillées dans la roche se voient encore dans la pente, à Silwan. Elles datent des rois de [[Yehudah|Yəhūdāh]].
 
-[[Yirmeyahu|Yiřməyāhū]] voit pourtant un jour où toute cette vallée, avec ses cadavres et ses cendres, jusqu'au torrent du Qidřōn, sera **qodèsh** pour **YHWH** (*Jérémie* 31:40).
+[[Yirmeyahu|YiřməYāhū]] voit pourtant un jour où toute cette vallée, avec ses cadavres et ses cendres, jusqu'au torrent du Qidřōn, sera **qodèsh** pour **YHWH** (*Jérémie* 31:40).
 
 ## Une nuit
 

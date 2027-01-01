@@ -1,4 +1,4 @@
-# ʾĂmařyāh, fils de ʿĂzařyāh
+# ʾĂmařYāh, fils de ʿĂzařYāh
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*ʾĂmařyāh* / אֲמַרְיָה). Le nom veut dire « Yāh a promis », du verbe *ʾāmař*, dire. *Yāh* est une forme courte de **YHWH**.
+(*ʾĂmařYāh* / אֲמַרְיָה). Le nom veut dire « Yāh a promis », du verbe *ʾāmař*, dire. *Yāh* est une forme courte de **YHWH**.
 
 ## Peut-être le chef des juges
 
-ʾĂmařyāh est fils de [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]], dans la famille des **kohănīm** (*1 Chroniques* 5:37 (6:11)). Il est aussi un ancêtre de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 7:3).
+ʾĂmařYāh est fils de [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]], dans la famille des **kohănīm** (*1 Chroniques* 5:37 (6:11)). Il est aussi un ancêtre de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 7:3).
 
-Le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] installe des juges à [[Yerushalayim|Yəřūshālayim]]. Il met au-dessus d'eux un « [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]]*, **kohén** de tête* », pour toutes les affaires de **YHWH** (*2 Chroniques* 19:11). L'époque peut convenir. Mais ce verset ne donne pas le nom de son père, et l'on ne peut pas être sûr que ce soit lui.
+Le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] installe des juges à [[Yerushalayim|Yəřūshālayim]]. Il met au-dessus d'eux un « [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařYāhū]]*, **kohén** de tête* », pour toutes les affaires de **YHWH** (*2 Chroniques* 19:11). L'époque peut convenir. Mais ce verset ne donne pas le nom de son père, et l'on ne peut pas être sûr que ce soit lui.
 
 ## Voir aussi
 
-Sa maison : [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]] son père.
+Sa maison : [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]] son père.
 
 Son fils : [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]].
 
@@ -28,12 +28,12 @@ Son fils : [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]].
 
 Six autres personnes le portent.
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh de la seconde famille de Bānī]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh, fils de Məřāyōth]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh, fils de Shəfatyāh]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh, fils de Ḥizqiyyāh]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh, fils de Ḥèvřōn]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh, kohén chef de famille]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh de la seconde famille de Bānī]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh, fils de Məřāyōth]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh, fils de ShəfatYāh]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh, fils de ḤizqiYYāh]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh, fils de Ḥèvřōn]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh, kohén chef de famille]]
 
 ## D'où nous le savons
 

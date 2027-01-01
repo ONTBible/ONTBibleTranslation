@@ -14,7 +14,7 @@
 
 ## Une parole contre Baʿshāʾ
 
-[[Baʿshaʾ|Baʿshāʾ]] règne sur [[Yisraʾel|Yisřāʾél]]. Il a pris le trône en tuant toute la maison du **mèlèkh** d'avant. Yéhūʾ reçoit une parole de **YHWH** pour lui : tu étais dans la poussière, je t'ai relevé, et tu as suivi le même chemin que [[Yarovʿam|Yāřovʿām]]. Ta maison sera balayée comme la sienne (*1 Rois* 16:1-4).
+[[Baʿshaʾ|Baʿshāʾ]] règne sur [[Yisraʾel|YisřāʾÉl]]. Il a pris le trône en tuant toute la maison du **mèlèkh** d'avant. Yéhūʾ reçoit une parole de **YHWH** pour lui : tu étais dans la poussière, je t'ai relevé, et tu as suivi le même chemin que [[Yarovʿam|Yāřovʿām]]. Ta maison sera balayée comme la sienne (*1 Rois* 16:1-4).
 
 La suite lui donne raison. Quelques années plus tard, [[Zimri-melekh-pendant-sept-jours|Zimřī]] fait mourir toute cette famille, « *selon la parole de **YHWH**, qu'il avait dite à [[Baʿshaʾ|Baʿshāʾ]] par Yéhūʾ le **nāvīʾ*** » (*1 Rois* 16:12).
 
@@ -40,7 +40,7 @@ Quatre autres personnes le portent.
 
 - [[Yehuʾ-de-ʿAnatot|Yéhūʾ de ʿĂnāthōth]]
 - [[Yehuʾ-fils-d-ʿOved|Yéhūʾ, fils d'ʿŌvéd]]
-- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, fils de Yōshivyāh]]
+- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, fils de YōshivYāh]]
 - [[Yehuʾ|Yéhūʾ, fils de Yəhōshāfāt]]
 
 ## D'où nous le savons

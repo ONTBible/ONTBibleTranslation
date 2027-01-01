@@ -1,4 +1,4 @@
-# Zəkhařyāhū, fils de Yishshiyyāh
+# ZəkhařYāhū, fils de YishshiYYāh
 
 ## Prononciation
 
@@ -12,30 +12,30 @@
 
 ## Le **Shém**
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu ». Yāhū est une forme courte de **YHWH**.
+(*ZəkhařYāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu ». Yāhū est une forme courte de **YHWH**.
 
 ## Deux cousins à la suite
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] a dans sa descendance deux frères, [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] et [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]. Chacun a une maison. La première est représentée par [[Shamir|Shāmīř]], la seconde par Zəkhařyāhū (*1 Chroniques* 24:25). Ils tirent au sort avec les autres [[Lewi|Ləwiyyim]], devant [[Dawid|Dāwid]]. Zəkhařyāhū est l'un des noms les plus fréquents de la Bible. Plusieurs autres [[Lewi|Ləwiyyim]] le portent à la même époque, dont un musicien et un portier.
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]] a dans sa descendance deux frères, [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] et [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]]. Chacun a une maison. La première est représentée par [[Shamir|Shāmīř]], la seconde par ZəkhařYāhū (*1 Chroniques* 24:25). Ils tirent au sort avec les autres [[Lewi|Ləwiyyim]], devant [[Dawid|Dāwid]]. ZəkhařYāhū est l'un des noms les plus fréquents de la Bible. Plusieurs autres [[Lewi|Ləwiyyim]] le portent à la même époque, dont un musicien et un portier.
 
 ## Voir aussi
 
-Sa maison : [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]] son père.
+Sa maison : [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]] son père.
 
 ## Le même nom
 
 Dix autres personnes le portent.
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū de la tribu de Řəʾūvén]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū, au temps de ʿUzziyyāhū]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū, chef du Temple sous Yoʾshiyyāhū]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū, descendant d'ʾĀsāf]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū, fils de Bənāyāh]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū, fils de Məshèlèmyāhū]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū, fils de Yəhōshāfāt]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū, fils de Yəvèřèkhyāhū]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū, fils de Ḥosāh]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū, père de Yiddō]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū de la tribu de Řəʾūvén]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|ZəkhařYāhū, au temps de ʿUzziYYāhū]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū, chef du Temple sous YoʾshiYYāhū]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū, descendant d'ʾĀsāf]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū, fils de BənāYāh]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū, fils de MəshèlèmYāhū]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū, fils de Yəhōshāfāt]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū, fils de YəvèřèkhYāhū]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū, fils de Ḥosāh]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū, père de Yiddō]]
 
 ## D'où nous le savons
 

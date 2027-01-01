@@ -24,7 +24,7 @@ Du convaincu à celui qui suit, il n'y a qu'un pas, et le grec garde le même mo
 
 Une troisième forme, *pepoitha*, dit l'état où l'on est ensuite : on compte sur quelqu'un, ou sur quelque chose. Un homme fort garde sa cour. Un plus fort arrive, le bat, et lui prend « *l'armure sur laquelle il* epepoithei » (*Luc* 11:22).
 
-C'est là que l'hébreu se fait entendre. Dans la Septante, la traduction grecque de la Bible hébraïque, 60 cas comparés sur 85 ont le verbe (*bātaḥ* / בָּטַח | *peithō* / πείθω), « se fier », ou le nom de la même famille, *bètaḥ*, la sécurité. Un envoyé du roi d'[[ʾAssur|ʾAshshūř]] fait ainsi demander au roi [[Ḥizqiyyahu|Ḥizqiyyāhū]] : « *Quelle est cette assurance à laquelle tu te fies ?* » (*2 Rois* 18:19).
+C'est là que l'hébreu se fait entendre. Dans la Septante, la traduction grecque de la Bible hébraïque, 60 cas comparés sur 85 ont le verbe (*bātaḥ* / בָּטַח | *peithō* / πείθω), « se fier », ou le nom de la même famille, *bètaḥ*, la sécurité. Un envoyé du roi d'[[ʾAssur|ʾAshshūř]] fait ainsi demander au roi [[Ḥizqiyyahu|ḤizqiYYāhū]] : « *Quelle est cette assurance à laquelle tu te fies ?* » (*2 Rois* 18:19).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] raconte une détresse si lourde qu'il ne comptait plus vivre. Il en dit le but : « *pour que nous ne soyons pas* pepoithotes *en nous-mêmes, mais en* l'**ʾĔlohīm** *qui relève les morts* » (*2 Corinthiens* 1:9).
 

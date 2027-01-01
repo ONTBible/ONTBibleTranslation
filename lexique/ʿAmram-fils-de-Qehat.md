@@ -30,13 +30,13 @@ Plus tard, les paroles reçues par [[Mosheh|Moshèh]] interdiront à un homme de
 
 Ses descendants forment une des quatre familles de [[Qehat|Qəhāth]] (*Nombres* 3:27). Au désert, ces familles portent sur l'épaule ce qu'il y a de plus précieux : le coffre de **YHWH**, la table, le chandelier.
 
-[[ʾAharon|ʾAhăřon]] et ses fils sont mis à part pour brûler l'encens devant **YHWH** et bénir en son nom (*1 Chroniques* 23:13). Les fils de [[Mosheh|Moshèh]], eux, n'ont pas ce rôle : on les compte avec le reste de la tribu de [[Lewi|Léwī]]. L'un de leurs descendants, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], garde les trésors au temps de [[Dawid|Dāwid]] (*1 Chroniques* 26:24).
+[[ʾAharon|ʾAhăřon]] et ses fils sont mis à part pour brûler l'encens devant **YHWH** et bénir en son nom (*1 Chroniques* 23:13). Les fils de [[Mosheh|Moshèh]], eux, n'ont pas ce rôle : on les compte avec le reste de la tribu de [[Lewi|Léwī]]. L'un de leurs descendants, [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], garde les trésors au temps de [[Dawid|Dāwid]] (*1 Chroniques* 26:24).
 
 ## Voir aussi
 
 Sa maison : [[Qehat|Qəhāth]] son père.
 
-Ses frères : [[Yitshar|Yitshāř]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] et [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]].
+Ses frères : [[Yitshar|Yitshāř]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] et [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]].
 
 Sa **ʾishshāh** : [[Yokheved|Yōkhèvèd]].
 

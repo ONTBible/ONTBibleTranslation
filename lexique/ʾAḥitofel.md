@@ -38,7 +38,7 @@ Mais [[ʾAvshalom|ʾAvshālōm]] veut aussi entendre [[Ḥushay|Ḥūshay]]. Cel
 
 Le texte n'explique pas son geste. Peut-être avait-il compris que la révolte était perdue et que [[Dawid|Dāwid]] reviendrait. Son fils [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]] est compté parmi les combattants d'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:34).
 
-Auprès du **mèlèkh**, d'autres prennent la place du conseiller : [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]], fils de [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], et [[ʾEvyatar|ʾÈvyāthāř]] (*1 Chroniques* 27:34).
+Auprès du **mèlèkh**, d'autres prennent la place du conseiller : [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]], fils de [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū]], et [[ʾEvyatar|ʾÈvyāthāř]] (*1 Chroniques* 27:34).
 
 ## Voir aussi
 

@@ -1,4 +1,4 @@
-# ʾĂḥī, fils de ʿAvdīʾél
+# ʾĂḥī, fils de ʿAvdīʾÉl
 
 ## Prononciation
 
@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*ʾĂḥī* / אֲחִי). Le nom vient de *ʾāḥ*, « frère ». C'est peut-être une forme courte de ʾĂḥiyyāh, « frère de Yāh ». *Yāh* est une forme courte de **YHWH**.
+(*ʾĂḥī* / אֲחִי). Le nom vient de *ʾāḥ*, « frère ». C'est peut-être une forme courte de ʾĂḥiYYāh, « frère de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Chef de famille
 
@@ -19,7 +19,7 @@ Il conduit donc une grande famille. On ne sait pas si c'est celle d'[[ʾAviḥay
 
 ## Voir aussi
 
-Sa maison : [[ʿAvdiʾel|ʿAvdīʾél]] son père.
+Sa maison : [[ʿAvdiʾel|ʿAvdīʾÉl]] son père.
 
 ## Le même nom
 

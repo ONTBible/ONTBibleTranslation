@@ -1,4 +1,4 @@
-# Tsūř Yisřāʾél
+# Tsūř YisřāʾÉl
 
 ## Prononciation
 
@@ -11,21 +11,21 @@
 
 ## Les dernières paroles de Dāwid
 
-Le texte les annonce ainsi : « *Voici les dernières paroles de* [[Dawid|Dāwid]] » (*2 Samuel* 23:1). Le vieux **melekh|mèlèkh** dit d'où elles lui viennent : « L'**ʾĔlohīm** *de* [[Yisraʾel|Yisřāʾél]] *a dit, à moi a parlé* Tsūř Yisřāʾél » (*Tsūř Yisřāʾél* / צוּר יִשְׂרָאֵל), 23:3. Suit le portrait de l'homme **tsaddīq** qui gouverne dans la **yiřʾāh** d'**ʾĔlohīm**.
+Le texte les annonce ainsi : « *Voici les dernières paroles de* [[Dawid|Dāwid]] » (*2 Samuel* 23:1). Le vieux **melekh|mèlèkh** dit d'où elles lui viennent : « L'**ʾĔlohīm** *de* [[Yisraʾel|YisřāʾÉl]] *a dit, à moi a parlé* Tsūř YisřāʾÉl » (*Tsūř YisřāʾÉl* / צוּר יִשְׂרָאֵל), 23:3. Suit le portrait de l'homme **tsaddīq** qui gouverne dans la **yiřʾāh** d'**ʾĔlohīm**.
 
 Un *tsūř* est une paroi de roche, ce qui ne se déplace pas. ==Ici, le rocher parle.==
 
 ## Une marche de nuit
 
-L'autre emploi est un chant. [[Yeshaʿyahu|Yəshaʿyāhū]] promet : « *Vous aurez un chant, comme la nuit où l'on consacre une fête, et la joie du* **lévāv**, *comme celui qui marche au son de la flûte pour venir à la montagne de* **YHWH**, *vers* Tsūř Yisřāʾél » (*Ésaïe* 30:29).
+L'autre emploi est un chant. [[Yeshaʿyahu|YəshaʿYāhū]] promet : « *Vous aurez un chant, comme la nuit où l'on consacre une fête, et la joie du* **lévāv**, *comme celui qui marche au son de la flûte pour venir à la montagne de* **YHWH**, *vers* Tsūř YisřāʾÉl » (*Ésaïe* 30:29).
 
 La montagne est un lieu. Le rocher est quelqu'un.
 
 ## Un titre rare
 
-Ces deux versets sont les seuls. Le texte ne dit pas « son **shém** est Tsūř Yisřāʾél » : c'est ==un titre, dit en poésie==. Mais **YHWH** est appelé *tsūř* plus de trente fois, surtout dans les chants : « mon rocher », « notre rocher ».
+Ces deux versets sont les seuls. Le texte ne dit pas « son **shém** est Tsūř YisřāʾÉl » : c'est ==un titre, dit en poésie==. Mais **YHWH** est appelé *tsūř* plus de trente fois, surtout dans les chants : « mon rocher », « notre rocher ».
 
-La Septante n'a gardé l'image dans aucun des deux. En *Ésaïe*, elle écrit « *le* Theos *de* [[Yisraʾel|Yisřāʾél]] ». Dans *2 Samuel*, elle écrit « *un gardien* ». ==Le lecteur grec n'a plus de rocher.==
+La Septante n'a gardé l'image dans aucun des deux. En *Ésaïe*, elle écrit « *le* Theos *de* [[Yisraʾel|YisřāʾÉl]] ». Dans *2 Samuel*, elle écrit « *un gardien* ». ==Le lecteur grec n'a plus de rocher.==
 
 ## D'où nous le savons
 

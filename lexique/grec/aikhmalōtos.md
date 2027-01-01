@@ -11,7 +11,7 @@
 
 ==« Pris à la lance » : le mot raconte le combat.== L'(*aikhmalōtos* / αἰχμάλωτος) réunit *aikhmē*, la pointe de la lance, et un verbe qui veut dire « être pris ». C'est le prisonnier de guerre, homme ou femme, qu'on emmène.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ouvre le rouleau de [[Yeshaʿyahu|Yəshaʿyāhū]] et lit : « *il m'a envoyé proclamer aux* aikhmalōtoi *la libération* » (*Luc* 4:18). L'hébreu a ici (*li-shvūyim* / לִשְׁבוּיִם | *aikhmalōtois* / αἰχμαλώτοις), « à ceux qu'on a faits captifs » (*Ésaïe* 61:1). Ce ne sont pas des condamnés : ce sont des vaincus, loin de chez eux.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ouvre le rouleau de [[Yeshaʿyahu|YəshaʿYāhū]] et lit : « *il m'a envoyé proclamer aux* aikhmalōtoi *la libération* » (*Luc* 4:18). L'hébreu a ici (*li-shvūyim* / לִשְׁבוּיִם | *aikhmalōtois* / αἰχμαλώτοις), « à ceux qu'on a faits captifs » (*Ésaïe* 61:1). Ce ne sont pas des condamnés : ce sont des vaincus, loin de chez eux.
 
 ## D'où nous le savons
 

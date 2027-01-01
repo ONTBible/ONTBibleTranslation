@@ -26,7 +26,7 @@ Le [[Qoraḥ|Qořaḥ]] le plus connu viendra plus tard. C'est un homme de [[Lew
 
 Ses parents : [[ʿEsaw|ʿÉsāw]] son père et [[ʾOholivamah|ʾOhŏlīvāmāh]] sa mère.
 
-Ses frères : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] et [[Yaʿlam|Yaʿlām]].
+Ses frères : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] et [[Yaʿlam|Yaʿlām]].
 
 ## Le même nom
 

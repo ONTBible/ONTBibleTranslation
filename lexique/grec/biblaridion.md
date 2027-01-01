@@ -13,7 +13,7 @@ Un petit rouleau, qu'un homme va manger : c'est le (*biblaridion* / βιβλαρ
 
 Un **malʾākh** puissant descend du **shāmayim**. Il a un pied sur la mer, l'autre sur l'**ʾèřèts**, et « *dans sa main un* biblaridion *ouvert* » (*Apocalypse* 10:2). Celui qui raconte la vision le lui demande. Le **malʾākh** répond : « *Prends, et dévore-le. Il sera amer à ton ventre, mais dans ta bouche il sera doux comme du miel* » (*Apocalypse* 10:9). Il le mange, et cela se passe ainsi.
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] avait reçu un ordre semblable : manger une *məgillāh* (מְגִלָּה), un rouleau, avant de parler à la maison d'[[Yisraʾel|Yisřāʾél]]. Dans sa bouche aussi, elle fut douce comme du miel (*Ézéchiel* 3:3). Ce verset ne parle pas d'amertume.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] avait reçu un ordre semblable : manger une *məgillāh* (מְגִלָּה), un rouleau, avant de parler à la maison d'[[Yisraʾel|YisřāʾÉl]]. Dans sa bouche aussi, elle fut douce comme du miel (*Ézéchiel* 3:3). Ce verset ne parle pas d'amertume.
 
 ## D'où nous le savons
 

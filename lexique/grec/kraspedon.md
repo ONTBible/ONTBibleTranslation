@@ -18,11 +18,11 @@ Un manteau grec, une pièce d'étoffe qu'on drape autour du corps. Son bord, la 
 
 La Septante, la traduction grecque ancienne, a posé *kraspedon* sur deux mots hébreux. Le premier est la *tsītsith*, la frange. **YHWH** dit à [[Mosheh|Moshèh]] : « *wə-ʿāsū lāhèm tsītsith ʿal kanfé vigdéhèm* », « *qu'ils se fassent une* tsītsith *aux coins de leurs vêtements* » (*Nombres* 15:38), avec un fil de *təkhélèth*, le bleu-violet, pour qu'en la voyant ils se souviennent de toutes les *mitswoth* de **YHWH** (15:39).
 
-Le second est la (*kānāf* / כָּנָף), le coin du vêtement, qui est aussi ==l'aile== de l'oiseau. Chez [[Zekharyah-le-naviʾ|Zəkhařyāh]], dix hommes de toutes les langues des **gōyim** saisiront « *bi-khnaf ʾīsh Yəhūdī* », la *kānāf* d'un homme de [[Yehudah|Yəhūdāh]], en disant : « *nous irons avec vous, car nous avons entendu que* **ʾĔlohīm** *est avec vous* » (*Zacharie* 8:23).
+Le second est la (*kānāf* / כָּנָף), le coin du vêtement, qui est aussi ==l'aile== de l'oiseau. Chez [[Zekharyah-le-naviʾ|ZəkhařYāh]], dix hommes de toutes les langues des **gōyim** saisiront « *bi-khnaf ʾīsh Yəhūdī* », la *kānāf* d'un homme de [[Yehudah|Yəhūdāh]], en disant : « *nous irons avec vous, car nous avons entendu que* **ʾĔlohīm** *est avec vous* » (*Zacharie* 8:23).
 
 ### Saisir le bord
 
-Le geste est ancien. [[Shemuʾel|Shəmūʾél]] se détourne pour partir, [[Shaʾul-fils-de-Qish|Shāʾūl]] saisit « *bi-khnaf məʿīlō* », la *kānāf* de son manteau, et elle se déchire (*1 Samuel* 15:27). [[Dawid|Dāwid]], dans la grotte, coupe en secret la *kānāf* du manteau de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 24:5 (24:4)). Le bord déchiré dit plus qu'un accroc : [[Shemuʾel|Shəmūʾél]] y lit la royauté arrachée à [[Shaʾul-fils-de-Qish|Shāʾūl]] « *ha-yōm* », ce jour même (*1 Samuel* 15:28).
+Le geste est ancien. [[Shemuʾel|ShəmūʾÉl]] se détourne pour partir, [[Shaʾul-fils-de-Qish|Shāʾūl]] saisit « *bi-khnaf məʿīlō* », la *kānāf* de son manteau, et elle se déchire (*1 Samuel* 15:27). [[Dawid|Dāwid]], dans la grotte, coupe en secret la *kānāf* du manteau de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 24:5 (24:4)). Le bord déchiré dit plus qu'un accroc : [[Shemuʾel|ShəmūʾÉl]] y lit la royauté arrachée à [[Shaʾul-fils-de-Qish|Shāʾūl]] « *ha-yōm* », ce jour même (*1 Samuel* 15:28).
 
 ==Le bord du vêtement tient à celui qui le porte==, et les voisins le savaient aussi. En Mésopotamie, l'akkadien *sissiktu* dit cette frange. Dans un contrat de mariage, on la noue ; dans un divorce, on la coupe. À Mari, on envoie au roi la frange et une mèche de cheveux d'une femme qui a parlé au nom d'un dieu, pour qu'on interroge les présages à son sujet.
 

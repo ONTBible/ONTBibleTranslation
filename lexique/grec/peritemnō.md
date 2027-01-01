@@ -14,7 +14,7 @@ Un vigneron taille ses ceps, un orfèvre rogne son métal : les Grecs disent (*p
 
 ### Le geste de la **bəřīth**
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, huit emplois comparés sur dix rendent (*mūl* / מוּל | *peritemnō* / περιτέμνω), le verbe de la **mīlāh**. Le geste porte alors un engagement : « *Voici ma* **bəřīth** *que vous garderez* […] *: que tout mâle parmi vous soit circoncis* » (*Genèse* 17:10). [[ʾAvraham|ʾAvřāhām]] l'accomplit sur [[Yitsḥaq|Yitsḥāq]] « *au huitième jour* » (*Actes* 7:8). Au huitième jour aussi, on vient *peritemein* le fils de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] (*Luc* 1:59).
+Dans la Septante, la traduction grecque de la Bible hébraïque, huit emplois comparés sur dix rendent (*mūl* / מוּל | *peritemnō* / περιτέμνω), le verbe de la **mīlāh**. Le geste porte alors un engagement : « *Voici ma* **bəřīth** *que vous garderez* […] *: que tout mâle parmi vous soit circoncis* » (*Genèse* 17:10). [[ʾAvraham|ʾAvřāhām]] l'accomplit sur [[Yitsḥaq|Yitsḥāq]] « *au huitième jour* » (*Actes* 7:8). Au huitième jour aussi, on vient *peritemein* le fils de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] (*Luc* 1:59).
 
 ### La question des **gōyim**
 

@@ -15,7 +15,7 @@ Restitution (récit sous le **shém** de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥ
 
 *Restitution*. Le livre parle sous le **shém** de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], et il n'est évidemment pas de sa main — il voit des choses que sept générations n'auraient pas su écrire.
 
-Ce que ce régime déclare est précis : ==cette vision appartient à celui qui a traversé sans mourir==. Le nom marque la provenance et l'autorité d'une vérité, non le scribe physique. Et le choix n'a rien d'arbitraire : dans la liste de *Genèse* 5, il est le seul à qui la formule de mort n'est pas appliquée : il chemina avec **ʾĔlohīm**, et **ʾĔlohīm** le prit. Un seul autre homme sera pris ainsi, [[Ḥanokh-qui-marche-avec-ʾElohim|ʾÉliyyāhū]] (*2 Rois* 2:11). Écrire sous son **shém**, c'est dire que ce qu'on transmet relève du ==savoir de celui-là==, le seul témoin de l'ère d'avant le **mabbūl** à n'avoir pas eu à revenir.
+Ce que ce régime déclare est précis : ==cette vision appartient à celui qui a traversé sans mourir==. Le nom marque la provenance et l'autorité d'une vérité, non le scribe physique. Et le choix n'a rien d'arbitraire : dans la liste de *Genèse* 5, il est le seul à qui la formule de mort n'est pas appliquée : il chemina avec **ʾĔlohīm**, et **ʾĔlohīm** le prit. Un seul autre homme sera pris ainsi, [[Ḥanokh-qui-marche-avec-ʾElohim|ʾÉliYYāhū]] (*2 Rois* 2:11). Écrire sous son **shém**, c'est dire que ce qu'on transmet relève du ==savoir de celui-là==, le seul témoin de l'ère d'avant le **mabbūl** à n'avoir pas eu à revenir.
 
 ## Thème
 
@@ -99,7 +99,7 @@ Il faut lire dans le bon sens ce que ça produit. La lettre cite un texte de ce 
 
 ③ Le livre des luminaires *(ch. 72-82)* — le compte des jours, les portes du soleil, le calendrier de trois cent soixante-quatre jours. Le mode y change : ce n'est plus une vision, c'est un relevé.
 
-④ Le livre des songes *(ch. 83-90)* — deux visions, dont l'histoire de [[Yisřāʾél]] déroulée sous la figure d'un troupeau.
+④ Le livre des songes *(ch. 83-90)* — deux visions, dont l'histoire de [[YisřāʾÉl]] déroulée sous la figure d'un troupeau.
 
 ⑤ L'épître *(ch. 91-108)* — l'adresse aux générations à venir, les malheurs, et la fin. Les derniers chapitres (106-108) sont des morceaux ajoutés.
 

@@ -1,4 +1,4 @@
-# Řəfāyāh, fils de Ḥūř
+# ŘəfāYāh, fils de Ḥūř
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Řəfāyāh* / רְפָיָה) veut dire « Yāh a guéri », du verbe *řāfāʾ*, guérir. Yāh est une forme courte de **YHWH**.
+(*ŘəfāYāh* / רְפָיָה) veut dire « Yāh a guéri », du verbe *řāfāʾ*, guérir. Yāh est une forme courte de **YHWH**.
 
 ## Un sař sur le chantier
 
-Řəfāyāh est le **sař**, le chef, de la moitié du district de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 3:9). L'autre moitié a pour chef [[Shallum-fils-de-Halloḥesh|Shallūm]], fils de [[Halloḥesh|Hallōḥésh]]. Les deux sont sur la muraille, à trois versets l'un de l'autre, et tous deux réparent leur part (*Néhémie* 3:12). Řəfāyāh vient après l'orfèvre et le parfumeur. Son nom ne revient plus ensuite dans le livre.
+ŘəfāYāh est le **sař**, le chef, de la moitié du district de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 3:9). L'autre moitié a pour chef [[Shallum-fils-de-Halloḥesh|Shallūm]], fils de [[Halloḥesh|Hallōḥésh]]. Les deux sont sur la muraille, à trois versets l'un de l'autre, et tous deux réparent leur part (*Néhémie* 3:12). ŘəfāYāh vient après l'orfèvre et le parfumeur. Son nom ne revient plus ensuite dans le livre.
 
 ## Voir aussi
 
@@ -24,9 +24,9 @@ Sa maison : [[Ḥur-pere-de-Refayah|Ḥūř]] son père.
 
 Trois autres personnes le portent.
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh, descendant de Zəřubbāvèl]]
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh, fils de Tōlāʿ]]
-- [[Refayah-fils-de-Yishʿi|Řəfāyāh, fils de Yishʿī]]
+- [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh, descendant de Zəřubbāvèl]]
+- [[Refayah-fils-de-Tolaʿ|ŘəfāYāh, fils de Tōlāʿ]]
+- [[Refayah-fils-de-Yishʿi|ŘəfāYāh, fils de Yishʿī]]
 
 ## D'où nous le savons
 

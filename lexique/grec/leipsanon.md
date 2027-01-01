@@ -10,7 +10,7 @@
 
 Ce qui est laissé : (*leipsanon* / λείψανον) vient de *leipō*, « laisser ». Un morceau de navire, un bout de terre, la trace d'un sourire peuvent porter ce nom. Pour un mort, le grec fait comme le français, qui parle des « restes ».
 
-[[ʾadam|ʾĀdām]] a été relevé et porté dans le Jardin. Son corps est encore là où il est mort. [[Mikhaʾel|Mīkhāʾél]], le chef des **malʾākhīm**, prie alors « *au sujet des funérailles du* leipsanon » (*Apocalypse de Moïse*, chapitre 38). **ʾĔlohīm** ordonne à tous les **malʾākhīm** de se rassembler, et ils vont prendre le corps.
+[[ʾadam|ʾĀdām]] a été relevé et porté dans le Jardin. Son corps est encore là où il est mort. [[Mikhaʾel|MīkhāʾÉl]], le chef des **malʾākhīm**, prie alors « *au sujet des funérailles du* leipsanon » (*Apocalypse de Moïse*, chapitre 38). **ʾĔlohīm** ordonne à tous les **malʾākhīm** de se rassembler, et ils vont prendre le corps.
 
 ## D'où nous le savons
 

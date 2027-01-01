@@ -10,7 +10,7 @@
 
 ## Deux Gālāl en deux versets
 
-Ce Gālāl est un [[Lewi|Léwī]] installé à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Il est cité entre [[Ḥeresh|Ḥèřèsh]] et [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], sans père et sans fonction (*1 Chroniques* 9:15). Au verset suivant, un autre [[Galal-fils-de-Yedutun|Gālāl]] apparaît : celui-là est fils de [[Yedutun-pere-de-Galal|Yədūthūn]], et il est nommé comme ancêtre. Aucun autre homme ne porte ce nom dans la Bible, et les deux sont ainsi presque voisins sur la page.
+Ce Gālāl est un [[Lewi|Léwī]] installé à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Il est cité entre [[Ḥeresh|Ḥèřèsh]] et [[Mattanyah-qui-entonne-la-louange|MattanYāh]], sans père et sans fonction (*1 Chroniques* 9:15). Au verset suivant, un autre [[Galal-fils-de-Yedutun|Gālāl]] apparaît : celui-là est fils de [[Yedutun-pere-de-Galal|Yədūthūn]], et il est nommé comme ancêtre. Aucun autre homme ne porte ce nom dans la Bible, et les deux sont ainsi presque voisins sur la page.
 
 ## Le même nom
 

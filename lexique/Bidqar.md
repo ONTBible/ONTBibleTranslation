@@ -13,7 +13,7 @@
 
 ## Un souvenir de deux soldats
 
-Bidqař est officier de [[Yehuʾ|Yéhūʾ]]. Celui-ci vient de tuer d'une flèche [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], dans son char. Il demande à Bidqař de prendre le corps et de le jeter dans le champ de [[Navot|Nāvōth]], l'homme qu'on avait tué pour lui prendre sa vigne.
+Bidqař est officier de [[Yehuʾ|Yéhūʾ]]. Celui-ci vient de tuer d'une flèche [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], dans son char. Il demande à Bidqař de prendre le corps et de le jeter dans le champ de [[Navot|Nāvōth]], l'homme qu'on avait tué pour lui prendre sa vigne.
 
 Puis il lui rappelle leur passé : « *Souviens-toi : moi et toi, nous étions montés côte à côte derrière [[ʾAḥʾav|ʾAḥʾāv]], son père* » (*2 Rois* 9:25). Ce jour-là, **YHWH** avait annoncé que le sang de [[Navot|Nāvōth]] serait payé dans ce champ même. Le texte ne rapporte aucune réponse de Bidqař.
 

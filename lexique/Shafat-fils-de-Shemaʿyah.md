@@ -1,4 +1,4 @@
-# Shāfāt, fils de Shəmaʿyāh
+# Shāfāt, fils de ShəmaʿYāh
 
 ## Prononciation
 
@@ -13,13 +13,13 @@
 
 ## Cinq noms pour six
 
-Shāfāt ferme la liste des fils de [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], dans la maison de [[Dawid|Dāwid]]. Juste après lui, le verset fait le compte : « *six* » (*1 Chroniques* 3:22). Mais si l'on recompte, on trouve cinq noms : [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] et Shāfāt. Un nom a peut-être été perdu en recopiant. Ou bien le nombre compte aussi leur père, [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]. Le plus connu des Shāfāt est [[Shafat-pere-d-ʾElishaʿ|le père]] du **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]] (*1 Rois* 19:16).
+Shāfāt ferme la liste des fils de [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], dans la maison de [[Dawid|Dāwid]]. Juste après lui, le verset fait le compte : « *six* » (*1 Chroniques* 3:22). Mais si l'on recompte, on trouve cinq noms : [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] et Shāfāt. Un nom a peut-être été perdu en recopiant. Ou bien le nombre compte aussi leur père, [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]]. Le plus connu des Shāfāt est [[Shafat-pere-d-ʾElishaʿ|le père]] du **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]] (*1 Rois* 19:16).
 
 ## Voir aussi
 
-Sa maison : [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] son père.
+Sa maison : [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]] son père.
 
-Ses frères : [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]] et [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]].
+Ses frères : [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]] et [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]].
 
 ## Le même nom
 

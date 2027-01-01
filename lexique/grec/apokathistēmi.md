@@ -13,7 +13,7 @@ Un homme a une main desséchée. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit de l
 
 Dans la Septante, 18 des 27 emplois comparés rendent (*shūv* / שׁוּב | *apokathistēmi* / ἀποκαθίστημι), revenir. Là aussi il y a une main : celle de [[Mosheh|Moshèh]], malade, « *comme la neige* », remise contre sa poitrine, et qui « *était revenue comme son* **bāsāř** » (*Exode* 4:7). Le grec y emploie *apokathistēmi*. ==Pour l'hébreu, guérir peut être un retour.==
 
-Un peuple aussi peut attendre cela. Les disciples demandent : « *Seigneur, est-ce en ce temps-ci que tu* apokathistaneis *le règne à* [[Yisraʾel|Yisřāʾél]] *?* » (*Actes* 1:6).
+Un peuple aussi peut attendre cela. Les disciples demandent : « *Seigneur, est-ce en ce temps-ci que tu* apokathistaneis *le règne à* [[Yisraʾel|YisřāʾÉl]] *?* » (*Actes* 1:6).
 
 ## D'où nous le savons
 

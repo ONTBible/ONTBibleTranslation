@@ -10,7 +10,7 @@
 
 Devant une troupe, quelqu'un ouvre la marche. C'est (*proporeuomai* / προπορεύομαι), de *pro*, « devant », et *poreuomai*, « aller ». Chez les Grecs, « ceux qui vont devant » désigne l'avant-garde.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] parle à son fils qui vient de naître : « *car* proporeusē *devant le Seigneur, pour préparer ses chemins* » (*Luc* 1:76). L'enfant est [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] parle à son fils qui vient de naître : « *car* proporeusē *devant le Seigneur, pour préparer ses chemins* » (*Luc* 1:76). L'enfant est [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
 
 L'autre emploi est une demande faite à [[ʾAharon|ʾAhăřon]] au désert, pendant que [[Mosheh|Moshèh]] tarde : « *Fais-nous des* **ʾĕlohīm** *qui nous* proporeusontai » (*Actes* 7:40). Dans *Exode* 32:1, l'hébreu dit « *qui iront devant nous* » : *devant nous* se dit (*ləfānénū* / לְפָנֵינוּ), un mot bâti sur celui du visage. La raison suit : « *ce* [[Mosheh|Moshèh]] […], *nous ne savons pas ce qui lui est arrivé* ».
 

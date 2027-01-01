@@ -27,7 +27,7 @@ Son fils : [[Yiftaḥ|Yiftāḥ]].
 Deux autres personnes le portent.
 
 - [[Gilʿad-fils-de-Makhir|Gilʿād, fils de Mākhīř]]
-- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād, fils de Mīkhāʾél]]
+- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād, fils de MīkhāʾÉl]]
 
 ## D'où nous le savons
 

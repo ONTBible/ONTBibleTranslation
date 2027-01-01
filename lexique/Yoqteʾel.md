@@ -1,4 +1,4 @@
-# Yoqthəʾél
+# YoqthəʾÉl
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Yoqthəʾél* / יָקְתְאֵל). La fin du nom est **ʾÉl**, un nom de Dieu. Le début n'est pas expliqué avec certitude.
+(*YoqthəʾÉl* / יָקְתְאֵל). La fin du nom est **ʾÉl**, un nom de Dieu. Le début n'est pas expliqué avec certitude.
 
 ## La Roche qui change de nom
 
-[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]], **mèlèkh** de [[Yehudah|Yəhūdāh]], bat [[ʾEdom|ʾĔdōm]] dans la vallée du Sel : dix mille morts. Puis il prend une forteresse, *ha-Sèlaʿ*, « la Roche ». Il lui donne un nom neuf : « *Il l'appela Yoqthəʾél, jusqu'à ce jour* » (*2 Rois* 14:7).
+[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]], **mèlèkh** de [[Yehudah|Yəhūdāh]], bat [[ʾEdom|ʾĔdōm]] dans la vallée du Sel : dix mille morts. Puis il prend une forteresse, *ha-Sèlaʿ*, « la Roche ». Il lui donne un nom neuf : « *Il l'appela YoqthəʾÉl, jusqu'à ce jour* » (*2 Rois* 14:7).
 
 On a longtemps pensé à Pétra, la ville taillée dans la roche. Beaucoup préfèrent aujourd'hui es-Sela, un rocher plus au septentrion, en Jordanie, qui a gardé le nom.
 
@@ -27,11 +27,11 @@ Est-ce la même Roche ? Le texte ne le dit pas : le mot désigne aussi n'importe
 
 ## Une autre ville
 
-Une Yoqthəʾél est aussi dans les collines basses de [[Yehudah|Yəhūdāh]], citée à côté de [[Lakhish|Lākhīsh]] (*Josué* 15:38). On ne sait rien d'elle.
+Une YoqthəʾÉl est aussi dans les collines basses de [[Yehudah|Yəhūdāh]], citée à côté de [[Lakhish|Lākhīsh]] (*Josué* 15:38). On ne sait rien d'elle.
 
 ## Voir aussi
 
-Celui qui la nomme : [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]]. Le pays pris : [[ʾEdom|ʾĔdōm]].
+Celui qui la nomme : [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]]. Le pays pris : [[ʾEdom|ʾĔdōm]].
 
 ## D'où nous le savons
 

@@ -11,9 +11,9 @@
 
 Avant d'écrire, le verbe égratigne : (*epigrafō* / ἐπιγράφω) a d'abord dit la pointe qui marque une surface. Puis il a servi pour l'inscription d'un tombeau, l'adresse d'une lettre, la signature. *Epi* veut dire « sur » : on écrit sur quelque chose qui existait déjà.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], en parcourant [[Athenai|Athēnai]], trouve un autel où « epegegrapto : *À un* **ʾĕlohīm** *inconnu* » (*Actes* 17:23). Dans l'*Apocalypse* 21:12, ce sont les noms des douze tribus de [[Yisraʾel|Yisřāʾél]] sur les portes de la ville.
+[[Shaʾul-de-Tarsos|Shāʾūl]], en parcourant [[Athenai|Athēnai]], trouve un autel où « epegegrapto : *À un* **ʾĕlohīm** *inconnu* » (*Actes* 17:23). Dans l'*Apocalypse* 21:12, ce sont les noms des douze tribus de [[Yisraʾel|YisřāʾÉl]] sur les portes de la ville.
 
-La lettre aux Hébreux change de support. Elle cite [[Yirmeyahu|Yiřməyāhū]] : « *en donnant mes lois dans leur pensée, et sur leurs* **lév** *je les* epigrapsō » (*Hébreux* 8:10). L'hébreu a là *kāthav*, « écrire », et parle de la *Tōřāh*, au singulier (*Jérémie* 31:33). La lettre reprend cette phrase plus loin (10:16).
+La lettre aux Hébreux change de support. Elle cite [[Yirmeyahu|YiřməYāhū]] : « *en donnant mes lois dans leur pensée, et sur leurs* **lév** *je les* epigrapsō » (*Hébreux* 8:10). L'hébreu a là *kāthav*, « écrire », et parle de la *Tōřāh*, au singulier (*Jérémie* 31:33). La lettre reprend cette phrase plus loin (10:16).
 
 ## D'où nous le savons
 

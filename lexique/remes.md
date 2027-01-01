@@ -30,7 +30,7 @@ Après les eaux, le mot couvre tous les animaux. **ʾĔlohīm** dit à [[Noaḥ]
 
 ## Sur un mur, dans la nuit
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] est emmené en vision dans le temple. On lui fait percer un mur. Derrière, il fait sombre, et des anciens brûlent de l'encens. Tout autour, gravées sur la paroi, « *toutes sortes d'images de* řèmès *et de bêtes* » (*Ézéchiel* 8:10-12).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] est emmené en vision dans le temple. On lui fait percer un mur. Derrière, il fait sombre, et des anciens brûlent de l'encens. Tout autour, gravées sur la paroi, « *toutes sortes d'images de* řèmès *et de bêtes* » (*Ézéchiel* 8:10-12).
 
 Ce ne sont pas les bêtes qui font horreur. ==C'est qu'on se cache pour les adorer.==
 

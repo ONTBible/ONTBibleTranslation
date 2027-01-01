@@ -17,13 +17,13 @@
 
 [[Menashsheh-fils-de-Yosef|Mənashshèh]] est le fils aîné de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Il a une concubine, une épouse de second rang. Elle vient d'[[ʾAram|ʾĂřām]], au septentrion.
 
-Elle met au monde [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]], puis « [[Makhir-fils-de-Menashsheh|Mākhīř]]*, père de [[Gilʿad-fils-de-Makhir|Gilʿād]]* » (*1 Chroniques* 7:14). ==Les gens de [[Gilʿad|Gilʿād]] descendent donc d'une étrangère dont on ignore le nom.== C'est à [[Makhir-fils-de-Menashsheh|Mākhīř]] que [[Mosheh|Moshèh]] donne cette région, de l'autre côté du [[Yarden|Yařdén]] (*Nombres* 32:40).
+Elle met au monde [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]], puis « [[Makhir-fils-de-Menashsheh|Mākhīř]]*, père de [[Gilʿad-fils-de-Makhir|Gilʿād]]* » (*1 Chroniques* 7:14). ==Les gens de [[Gilʿad|Gilʿād]] descendent donc d'une étrangère dont on ignore le nom.== C'est à [[Makhir-fils-de-Menashsheh|Mākhīř]] que [[Mosheh|Moshèh]] donne cette région, de l'autre côté du [[Yarden|Yařdén]] (*Nombres* 32:40).
 
 ## Voir aussi
 
 Son **ʾīsh** : [[Menashsheh-fils-de-Yosef|Mənashshèh]].
 
-Ses enfants : [[Makhir-fils-de-Menashsheh|Mākhīř]] et [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]].
+Ses enfants : [[Makhir-fils-de-Menashsheh|Mākhīř]] et [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]].
 
 ## D'où nous le savons
 

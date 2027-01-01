@@ -20,7 +20,7 @@ Il monte. **YHWH** lui montre tout le pays, de [[Gilʿad|Gilʿād]] jusqu'à [[D
 
 ## Un autre regard, plus tôt
 
-Avant lui, un autre homme a regardé depuis ce sommet. Le roi [[Balaq|Bālāq]] y a mené [[Bilʿam|Bilʿām]], au « champ des guetteurs ». Il voulait qu'il maudisse [[Yisraʾel|Yisřāʾél]], campé en bas. [[Balaq|Bālāq]] y bâtit sept autels (*Nombres* 23:14). Mais [[Bilʿam|Bilʿām]] répond qu'il a reçu l'ordre contraire : dire à ce peuple des paroles qui lui donnent force et vie. Il n'y changera rien (*Nombres* 23:20).
+Avant lui, un autre homme a regardé depuis ce sommet. Le roi [[Balaq|Bālāq]] y a mené [[Bilʿam|Bilʿām]], au « champ des guetteurs ». Il voulait qu'il maudisse [[Yisraʾel|YisřāʾÉl]], campé en bas. [[Balaq|Bālāq]] y bâtit sept autels (*Nombres* 23:14). Mais [[Bilʿam|Bilʿām]] répond qu'il a reçu l'ordre contraire : dire à ce peuple des paroles qui lui donnent force et vie. Il n'y changera rien (*Nombres* 23:20).
 
 ## Le Pisgāh et le Nəvō
 

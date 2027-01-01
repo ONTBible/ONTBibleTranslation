@@ -28,7 +28,7 @@ On entend tout le monde dans cette histoire, sauf elle. La Bible ne rapporte pas
 
 ## Voir aussi
 
-Ses parents : [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] son père et [[Leʾah|Léʾāh]] sa mère.
+Ses parents : [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]] son père et [[Leʾah|Léʾāh]] sa mère.
 
 Ses frères : [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] et [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 

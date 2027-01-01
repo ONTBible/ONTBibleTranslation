@@ -1,4 +1,4 @@
-# Yifdəyāh
+# YifdəYāh
 
 ## Prononciation
 
@@ -9,19 +9,19 @@
 
 ## Le **Shém**
 
-(*Yifdəyāh* / יִפְדְּיָה). Le nom veut dire « Yāh libère ». *Yāh* est une forme courte de **YHWH**.
+(*YifdəYāh* / יִפְדְּיָה). Le nom veut dire « Yāh libère ». *Yāh* est une forme courte de **YHWH**.
 
 ## Payer pour rendre libre
 
-Le verbe de ce nom, *pādāh*, se dit souvent quand on paie pour qu'un être soit libre. La Bible l'emploie aussi pour la sortie de [[Mitsrayim|Mitsřayim]], où [[Yisraʾel|Yisřāʾél]] était esclave (*Deutéronome* 7:8).
+Le verbe de ce nom, *pādāh*, se dit souvent quand on paie pour qu'un être soit libre. La Bible l'emploie aussi pour la sortie de [[Mitsrayim|Mitsřayim]], où [[Yisraʾel|YisřāʾÉl]] était esclave (*Deutéronome* 7:8).
 
-Yifdəyāh est l'avant-dernier des onze fils de [[Shashaq|Shāshāq]], juste avant [[Penuʾel-fils-de-Shashaq|Pənūʾél]] (*1 Chroniques* 8:25). Personne d'autre ne s'appelle ainsi dans la Bible.
+YifdəYāh est l'avant-dernier des onze fils de [[Shashaq|Shāshāq]], juste avant [[Penuʾel-fils-de-Shashaq|PənūʾÉl]] (*1 Chroniques* 8:25). Personne d'autre ne s'appelle ainsi dans la Bible.
 
 ## Voir aussi
 
 Sa maison : [[Shashaq|Shāshāq]] son père.
 
-Ses frères : [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]] et [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Ses frères : [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]] et [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## D'où nous le savons
 

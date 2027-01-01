@@ -21,7 +21,7 @@ Il règle la vie. À [[Kefar-Naḥum|Kəfař-Naḥūm]], le soir venu, l'*hēlio
 
 ### Quand il s'éteint
 
-La Septante, la traduction grecque de la Bible hébraïque, le met sur (*shèmèsh* / שֶׁמֶשׁ | *hēlios* / ἥλιος), dans 124 emplois comparés sur 133. C'est ce mot qu'on trouve chez [[Yoʾel|Yōʾél]], que [[Kefaʾ|Kéfāʾ]] cite : « l'hēlios *se changera en ténèbre et la lune en sang* » (*Actes* 2:20 ; *Joël* 3:4 (2:31)).
+La Septante, la traduction grecque de la Bible hébraïque, le met sur (*shèmèsh* / שֶׁמֶשׁ | *hēlios* / ἥλιος), dans 124 emplois comparés sur 133. C'est ce mot qu'on trouve chez [[Yoʾel|YōʾÉl]], que [[Kefaʾ|Kéfāʾ]] cite : « l'hēlios *se changera en ténèbre et la lune en sang* » (*Actes* 2:20 ; *Joël* 3:4 (2:31)).
 
 L'*Apocalypse*, qui l'emploie treize fois, finit par une ville où il ne sert plus. Elle « *n'a pas besoin de* l'hēliou *ni de la lune pour l'éclairer, car la* **Kāvōd** d'**ʾĔlohīm** *l'a illuminée* » (*Apocalypse* 21:23).
 

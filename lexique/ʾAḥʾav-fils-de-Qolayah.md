@@ -1,4 +1,4 @@
-# ʾAḥʾāv, fils de Qōlāyāh
+# ʾAḥʾāv, fils de QōlāYāh
 
 ## Prononciation
 
@@ -14,19 +14,19 @@
 
 ## Un porteur de fausses paroles
 
-ʾAḥʾāv vit à [[Bavel|Bāvèl]], parmi les gens de [[Yehudah|Yəhūdāh]] emmenés en exil. Il leur parle au nom de **YHWH**, avec un autre homme, [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]].
+ʾAḥʾāv vit à [[Bavel|Bāvèl]], parmi les gens de [[Yehudah|Yəhūdāh]] emmenés en exil. Il leur parle au nom de **YHWH**, avec un autre homme, [[Tsidqiyyahu-fils-de-Maʿaseyah|TsidqiYYāhū]].
 
-De [[Yerushalayim|Yəřūshālayim]], [[Yirmeyahu|Yiřməyāhū]] écrit que ces paroles sont fausses, et que **YHWH** ne les a pas envoyées. Il ajoute que les deux hommes ont couché avec les femmes de leurs voisins (*Jérémie* 29:23).
+De [[Yerushalayim|Yəřūshālayim]], [[Yirmeyahu|YiřməYāhū]] écrit que ces paroles sont fausses, et que **YHWH** ne les a pas envoyées. Il ajoute que les deux hommes ont couché avec les femmes de leurs voisins (*Jérémie* 29:23).
 
 ## Une malédiction à son nom
 
-**YHWH** les livrera au **mèlèkh** de [[Bavel|Bāvèl]], qui les fera mourir sous les yeux des exilés. Leur nom servira ensuite à maudire quelqu'un : « *Que **YHWH** te traite comme [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]] et comme ʾAḥʾāv, que le **mèlèkh** de [[Bavel|Bāvèl]] a rôtis au feu* » (*Jérémie* 29:22).
+**YHWH** les livrera au **mèlèkh** de [[Bavel|Bāvèl]], qui les fera mourir sous les yeux des exilés. Leur nom servira ensuite à maudire quelqu'un : « *Que **YHWH** te traite comme [[Tsidqiyyahu-fils-de-Maʿaseyah|TsidqiYYāhū]] et comme ʾAḥʾāv, que le **mèlèkh** de [[Bavel|Bāvèl]] a rôtis au feu* » (*Jérémie* 29:22).
 
-L'hébreu joue avec les sons : [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh]], le père, *qəlālāh*, « malédiction », et *qālām*, « il les a rôtis ». Un **mèlèkh** de [[Yisraʾel|Yisřāʾél]], bien plus ancien, s'appelait aussi [[ʾAḥʾav|ʾAḥʾāv]].
+L'hébreu joue avec les sons : [[Qolayah-pere-d-ʾAḥʾav|QōlāYāh]], le père, *qəlālāh*, « malédiction », et *qālām*, « il les a rôtis ». Un **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], bien plus ancien, s'appelait aussi [[ʾAḥʾav|ʾAḥʾāv]].
 
 ## Voir aussi
 
-Sa maison : [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh]] son père.
+Sa maison : [[Qolayah-pere-d-ʾAḥʾav|QōlāYāh]] son père.
 
 ## Le même nom
 

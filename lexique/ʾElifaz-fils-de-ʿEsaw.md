@@ -14,7 +14,7 @@ Le texte le nomme par son père, et par son rang : *ʾĔlīfaz bén [[ʿEsaw|ʿ�
 
 ## Le fils aîné
 
-Il naît d'[[ʿAdah-fille-d-ʾElon|ʿĀdāh]], fille d'[[ʾElon-le-Ḥitti|ʾÉlōn le Ḥittī]], l'une des **nāshīm** que [[ʿÉsāw]] a prises parmi les filles de [[Kenaʿan|Kənaʿan]] (*Genèse* 36:2, 4). Son frère [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] naît de Basmat, la fille de [[Yishmāʿéʾl]] (36:3-4). Ses fils s'appellent [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿtam|Gaʿtām]] et [[Qenaz-fils-d-ʾElifaz|Qənaz]] (36:11). Et de [[Timnaʿ|Timnāʿ]], une concubine — une *pīlègèsh* —, naît [[ʿĂmāléq]] (36:12).
+Il naît d'[[ʿAdah-fille-d-ʾElon|ʿĀdāh]], fille d'[[ʾElon-le-Ḥitti|ʾÉlōn le Ḥittī]], l'une des **nāshīm** que [[ʿÉsāw]] a prises parmi les filles de [[Kenaʿan|Kənaʿan]] (*Genèse* 36:2, 4). Son frère [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] naît de Basmat, la fille de [[YishmāʿÉʾl]] (36:3-4). Ses fils s'appellent [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿtam|Gaʿtām]] et [[Qenaz-fils-d-ʾElifaz|Qənaz]] (36:11). Et de [[Timnaʿ|Timnāʿ]], une concubine — une *pīlègèsh* —, naît [[ʿĂmāléq]] (36:12).
 
 ==C'est tout ce que le texte dit de lui== : un nom, une mère, des fils. Aucune parole ne lui est prêtée, aucun acte, aucune fin.
 
@@ -24,7 +24,7 @@ Quelques versets plus loin, la même liste revient sous un autre titre. Ce ne so
 
 ==Le nom d'un fils est devenu le nom d'une maison.== Et la liste des chefs compte un nom que celle des fils n'avait pas, [[Qoraḥ-fils-d-ʾElifaz|Qořaḥ]]. Le même nom est ailleurs celui d'un fils d'[[ʿEsaw|ʿÉsāw]] et d'[[ʾOholivamah|ʾOhŏlīvāmāh]] (36:5, 14, 18) ; le texte ne l'explique pas. Les *Chroniques* reprennent la généalogie, écrivent [[Tsefo|Tsəfī]] pour [[Tsefo|Tsəfō]], et rangent [[Timnaʿ|Timnāʿ]] elle-même parmi les fils (*1 Chroniques* 1:36).
 
-[[Teman|Témān]], l'aîné, donne aussi son nom à une contrée d'[[ʾEdom|ʾĔdōm]]. [[Yirmeyahu|Yiřməyāhū]] la nomme pour sa réputation : « *N'y a-t-il plus de **ḥokhmāh** en [[Teman|Témān]] ?* » (*Jérémie* 49:7).
+[[Teman|Témān]], l'aîné, donne aussi son nom à une contrée d'[[ʾEdom|ʾĔdōm]]. [[Yirmeyahu|YiřməYāhū]] la nomme pour sa réputation : « *N'y a-t-il plus de **ḥokhmāh** en [[Teman|Témān]] ?* » (*Jérémie* 49:7).
 
 ## Voir aussi
 

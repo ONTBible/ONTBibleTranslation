@@ -10,7 +10,7 @@
 
 ## Ce que le pluriel dit
 
-L'armée de Pařʿoh est dans la mer : « *les* təhōmōth *les recouvrent ; ils sont descendus au fond comme une pierre* » (*Exode* 15:5). Un psaume regarde Yisřāʾél au même endroit : « *il les fit marcher dans les* təhōmōth *comme dans le désert* » (*Psaumes* 106:9).
+L'armée de Pařʿoh est dans la mer : « *les* təhōmōth *les recouvrent ; ils sont descendus au fond comme une pierre* » (*Exode* 15:5). Un psaume regarde YisřāʾÉl au même endroit : « *il les fit marcher dans les* təhōmōth *comme dans le désert* » (*Psaumes* 106:9).
 
 La *Genèse* ne connaît que le singulier. Au pluriel, les *təhōmōth* (*təhōmōth* / תְּהוֹמוֹת) sont ==les eaux profondes, en bien des lieux==. Elles peuvent être bonnes : le pays promis a « *des sources et des* təhōmōth *qui sortent dans la vallée et dans la montagne* » (*Deutéronome* 8:7).
 

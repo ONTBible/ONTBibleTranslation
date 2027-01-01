@@ -12,7 +12,7 @@
 
 Au départ, un coup : (*kopos* / κόπος) vient de *koptō*, frapper. Puis c'est l'état de celui que le travail a battu, la fatigue, et enfin le travail lui-même. Des mots voisins disent l'effort ou la dureté de la tâche ; *kopos* regarde surtout la lassitude.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, dix emplois sur vingt et un rendent (*ʿāmāl* / עָמָל | *kopos* / κόπος), la peine. ==Ce mot ne suppose pas toujours un ouvrage.== [[Yirmeyahu|Yiřməyāhū]] demande pourquoi il est sorti du ventre « pour voir *ʿāmāl* et chagrin » (*Jérémie* 20:18).
+Dans la Septante, la traduction grecque de la Bible hébraïque, dix emplois sur vingt et un rendent (*ʿāmāl* / עָמָל | *kopos* / κόπος), la peine. ==Ce mot ne suppose pas toujours un ouvrage.== [[Yirmeyahu|YiřməYāhū]] demande pourquoi il est sorti du ventre « pour voir *ʿāmāl* et chagrin » (*Jérémie* 20:18).
 
 ### Donner du mal
 

@@ -19,7 +19,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, les neuf emploi
 
 *Luc* ouvre son récit de la même façon : un couple âgé, sans enfant, « *parce* qu'[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] *était* steira » (*Luc* 1:7). Puis un **malʾākh** annonce à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] que sa parente en est à son sixième mois, « *elle qu'on appelle* steira » (*Luc* 1:36).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Réjouis-toi,* steira, *toi qui n'enfantes pas* » (*Galates* 4:27).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|YəshaʿYāhū]] : « *Réjouis-toi,* steira, *toi qui n'enfantes pas* » (*Galates* 4:27).
 
 ## D'où nous le savons
 

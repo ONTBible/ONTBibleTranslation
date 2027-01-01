@@ -1,4 +1,4 @@
-# Mīshāʾél, fils de ʿUzzīʾél
+# MīshāʾÉl, fils de ʿUzzīʾÉl
 
 ## Prononciation
 
@@ -9,26 +9,26 @@
 
 ## Le **Shém**
 
-(*Mīshāʾél* / מִישָׁאֵל). Le nom est une question : « Qui est ce qu'est **ʾÉl** ? »
+(*MīshāʾÉl* / מִישָׁאֵל). Le nom est une question : « Qui est ce qu'est **ʾÉl** ? »
 
 ## Porter les morts dehors
 
-Mīshāʾél est un cousin d'[[ʾAharon|ʾAhăřon]] et de [[Mosheh|Moshèh]]. Deux fils d'[[ʾAharon|ʾAhăřon]], [[Nadav|Nādāv]] et [[ʾAvihuʾ|ʾĂvīhūʾ]], viennent de mourir devant **YHWH**, tués par un feu.
+MīshāʾÉl est un cousin d'[[ʾAharon|ʾAhăřon]] et de [[Mosheh|Moshèh]]. Deux fils d'[[ʾAharon|ʾAhăřon]], [[Nadav|Nādāv]] et [[ʾAvihuʾ|ʾĂvīhūʾ]], viennent de mourir devant **YHWH**, tués par un feu.
 
-[[Mosheh|Moshèh]] appelle Mīshāʾél et son frère [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] : « *Approchez, emportez vos frères loin du sanctuaire, hors du camp* » (*Lévitique* 10:4). Ils s'approchent et les emportent, encore vêtus de leurs tuniques. [[ʾAharon|ʾAhăřon]] et ses deux autres fils, eux, n'ont pas le droit de sortir de la tente.
+[[Mosheh|Moshèh]] appelle MīshāʾÉl et son frère [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] : « *Approchez, emportez vos frères loin du sanctuaire, hors du camp* » (*Lévitique* 10:4). Ils s'approchent et les emportent, encore vêtus de leurs tuniques. [[ʾAharon|ʾAhăřon]] et ses deux autres fils, eux, n'ont pas le droit de sortir de la tente.
 
 ## Voir aussi
 
-Sa maison : [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] son père.
+Sa maison : [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]] son père.
 
-Ses frères : [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Sitri|Sithřī]], [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] et [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]].
+Ses frères : [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Sitri|Sithřī]], [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] et [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél, compagnon de Dāniyyéʾl]]
-- [[Mishaʾel-debout-à-gauche-de-ʿEzraʾ|Mīshāʾél, debout à gauche de ʿÈzřāʾ]]
+- [[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl, compagnon de DāniyyÉʾl]]
+- [[Mishaʾel-debout-à-gauche-de-ʿEzraʾ|MīshāʾÉl, debout à gauche de ʿÈzřāʾ]]
 
 ## D'où nous le savons
 

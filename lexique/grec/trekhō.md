@@ -13,7 +13,7 @@
 
 Un fils rentre, encore loin sur la route. Son père le voit, « *et*, dramōn, *il se jeta à son cou* » (*Luc* 15:20). Courir se dit (*trekhō* / τρέχω). Au passé, le grec prend une autre racine, *dram-*, comme le français passe de « je vais » à « j'irai ».
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le verbe rend 26 fois sur 29 (*řūts* / רוּץ | *trekhō* / τρέχω), « courir ». Chez [[Yirmeyahu|Yiřməyāhū]], **YHWH** le dit des **nəvīʾīm** qui se sont mis en route tout seuls : « *Je n'ai pas envoyé les* **nəvīʾīm**, *et eux ont couru* » (*Jérémie* 23:21).
+Dans la Septante, la traduction grecque de la Bible hébraïque, le verbe rend 26 fois sur 29 (*řūts* / רוּץ | *trekhō* / τρέχω), « courir ». Chez [[Yirmeyahu|YiřməYāhū]], **YHWH** le dit des **nəvīʾīm** qui se sont mis en route tout seuls : « *Je n'ai pas envoyé les* **nəvīʾīm**, *et eux ont couru* » (*Jérémie* 23:21).
 
 ### Le stade
 

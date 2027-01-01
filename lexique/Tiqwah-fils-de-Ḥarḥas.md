@@ -28,7 +28,7 @@ Son fils : [[Shallum-fils-de-Tiqwah|Shallum]].
 
 Une autre personne le porte.
 
-- [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh, père de Yaḥzəyāh]]
+- [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh, père de YaḥzəYāh]]
 
 ## D'où nous le savons
 

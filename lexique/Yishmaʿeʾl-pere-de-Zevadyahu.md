@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, père de Zəvadyāhū
+# YishmāʿÉʾl, père de ZəvadYāhū
 
 ## Prononciation
 
@@ -10,27 +10,27 @@
 
 ## Le **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) veut dire « **ʾÉl** entend ». **ʾÉl** est le nom de Dieu au singulier.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) veut dire « **ʾÉl** entend ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Le père d'un haut responsable
 
-Son nom sert à présenter son fils, [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]. Le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] vient d'installer un tribunal à [[Yerushalayim|Yəřūshālayim]]. Il confie à [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]], « *fils de Yishmāʿéʾl* », les affaires qui touchent le **mèlèkh** (*2 Chroniques* 19:11).
+Son nom sert à présenter son fils, [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]]. Le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] vient d'installer un tribunal à [[Yerushalayim|Yəřūshālayim]]. Il confie à [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]], « *fils de YishmāʿÉʾl* », les affaires qui touchent le **mèlèkh** (*2 Chroniques* 19:11).
 
 La famille compte donc à [[Yehudah|Yəhūdāh]]. Mais on ne sait rien d'autre de ce père. Il porte le même nom que le premier fils d'[[ʾAvraham|ʾAvřāhām]], celui que [[Hagar|Hāgāř]] a mis au monde (*Genèse* 16:15).
 
 ## Voir aussi
 
-Son fils : [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]].
+Son fils : [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]].
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, fils d'ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl, fils d'ʾĀtsél]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, fils de Nəthanyāh]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, fils de Yəhōḥānān]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl, kohén de la famille de Pashḥūř]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, fils d'ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl, fils d'ʾĀtsél]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, fils de NəthanYāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl, fils de Yəhōḥānān]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl, kohén de la famille de Pashḥūř]]
 
 ## D'où nous le savons
 

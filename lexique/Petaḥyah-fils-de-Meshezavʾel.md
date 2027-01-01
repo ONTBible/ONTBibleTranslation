@@ -1,4 +1,4 @@
-# Pəthaḥyāh, fils de Məshézavʾél
+# PəthaḥYāh, fils de MəshézavʾÉl
 
 ## Prononciation
 
@@ -11,25 +11,25 @@
 
 ## Le **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) veut dire « Yāh a ouvert ». *Yāh* est une forme courte de **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) veut dire « Yāh a ouvert ». *Yāh* est une forme courte de **YHWH**.
 
 ## La voix du peuple auprès du roi
 
-Après le retour de [[Bavel|Bāvèl]], il n'y a plus de roi à [[Yerushalayim|Yəřūshālayim]]. Le pays obéit au **mèlèkh** de [[Paras|Pāřas]], qui vit très loin. Pəthaḥyāh fait le lien. Il est « *à la main du **mèlèkh**, pour toute affaire du peuple* » (*Néhémie* 11:24). « À la main », en hébreu, veut dire à ses côtés, à son service. Le texte ne dit pas s'il vivait à la cour ou à [[Yerushalayim|Yəřūshālayim]].
+Après le retour de [[Bavel|Bāvèl]], il n'y a plus de roi à [[Yerushalayim|Yəřūshālayim]]. Le pays obéit au **mèlèkh** de [[Paras|Pāřas]], qui vit très loin. PəthaḥYāh fait le lien. Il est « *à la main du **mèlèkh**, pour toute affaire du peuple* » (*Néhémie* 11:24). « À la main », en hébreu, veut dire à ses côtés, à son service. Le texte ne dit pas s'il vivait à la cour ou à [[Yerushalayim|Yəřūshālayim]].
 
 Il est de la tribu de [[Yehudah|Yəhūdāh]], par [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 
 ## Voir aussi
 
-Sa maison : [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél]] son père.
+Sa maison : [[Meshezavʾel-pere-de-Petaḥyah|MəshézavʾÉl]] son père.
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh, Léwī marié à une étrangère]]
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh, Léwī qui appelle à bénir]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh, kohén du dix-neuvième tour]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh, Léwī marié à une étrangère]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh, Léwī qui appelle à bénir]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh, kohén du dix-neuvième tour]]
 
 ## D'où nous le savons
 

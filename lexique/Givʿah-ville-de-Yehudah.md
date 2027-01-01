@@ -17,7 +17,7 @@
 
 Le livre de *Josué* range Givʿāh parmi dix villes de la montagne de [[Yehudah|Yəhūdāh]], avec [[Maʿon-fils-de-Shammay|Māʿōn]], [[Karmel|Kařmèl]], [[Zif|Zīf]] et [[Timnah|Timnāh]] (*Josué* 15:55-57). Il n'en raconte rien.
 
-[[Shewaʾ|Shəwāʾ]] est dit « *père de* [[Givʿaʾ|Givʿāʾ]] » (*1 Chroniques* 2:49) : c'est peut-être cette ville, avec une autre lettre à la fin. La **malkāh** mère du **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] est fille d'[[ʾUriʾel-de-Givʿah|ʾŪřīʾél de Givʿāh]] (*2 Chroniques* 13:2). On ne sait pas de quelle Givʿāh il s'agit.
+[[Shewaʾ|Shəwāʾ]] est dit « *père de* [[Givʿaʾ|Givʿāʾ]] » (*1 Chroniques* 2:49) : c'est peut-être cette ville, avec une autre lettre à la fin. La **malkāh** mère du **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] est fille d'[[ʾUriʾel-de-Givʿah|ʾŪřīʾÉl de Givʿāh]] (*2 Chroniques* 13:2). On ne sait pas de quelle Givʿāh il s'agit.
 
 L'emplacement n'est pas connu.
 

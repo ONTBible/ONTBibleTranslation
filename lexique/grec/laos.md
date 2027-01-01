@@ -18,7 +18,7 @@ Il sert aussi à distinguer les gens de ceux qui les dirigent. Des chefs veulent
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, *laos* rend presque toujours (*ʿam* / עַם | *laos* / λαός), le peuple : 1495 fois sur 1548. **Gōy** n'y devient *laos* que douze fois. Le grec a donc deux tiroirs : *laos* pour *ʿam*, *ethnos* pour **gōy**.
 
-L'usage a chargé la différence. Le *laos*, c'est d'ordinaire [[Yisraʾel|Yisřāʾél]] ; les *ethnē*, ce sont les autres. [[Shimʿon-qui-attend-au-Temple|Shimʿōn]], l'enfant dans les bras, parle d'une lumière « *pour le dévoilement des* **gōyim**, *et* **kāvōd** *de ton* laou [[Yisraʾel|Yisřāʾél]] » (*Luc* 2:32). La frontière reste souple : le verset d'avant dit « *tous les* laōn », au pluriel (*Luc* 2:31).
+L'usage a chargé la différence. Le *laos*, c'est d'ordinaire [[Yisraʾel|YisřāʾÉl]] ; les *ethnē*, ce sont les autres. [[Shimʿon-qui-attend-au-Temple|Shimʿōn]], l'enfant dans les bras, parle d'une lumière « *pour le dévoilement des* **gōyim**, *et* **kāvōd** *de ton* laou [[Yisraʾel|YisřāʾÉl]] » (*Luc* 2:32). La frontière reste souple : le verset d'avant dit « *tous les* laōn », au pluriel (*Luc* 2:31).
 
 ### « Mon peuple »
 

@@ -12,11 +12,11 @@
 
 ## Un berceau dans les joncs
 
-Le mot paraît d'abord sans la mer. Une mère de [[Yisraʾel|Yisřāʾél]] ne peut plus cacher son fils. Elle le met dans un coffret et le pose « *dans les joncs* », *ba-sūf*, au bord du Nil (*Exode* 2:3). L'enfant, c'est [[Mosheh|Moshèh]]. ==Plus tard, il mènera tout un peuple à travers la mer qui porte le même mot.==
+Le mot paraît d'abord sans la mer. Une mère de [[Yisraʾel|YisřāʾÉl]] ne peut plus cacher son fils. Elle le met dans un coffret et le pose « *dans les joncs* », *ba-sūf*, au bord du Nil (*Exode* 2:3). L'enfant, c'est [[Mosheh|Moshèh]]. ==Plus tard, il mènera tout un peuple à travers la mer qui porte le même mot.==
 
 ## La mer qui s'ouvre
 
-[[Yisraʾel|Yisřāʾél]] quitte [[Mitsrayim|Mitsřayim]], et **ʾĔlohīm** le fait passer « *par le chemin du désert, vers la mer de Sūf* » (*Exode* 13:18). Les chars de [[Parʿoh|Pařʿoh]] le rattrapent. Le peuple est pris entre eux et l'eau.
+[[Yisraʾel|YisřāʾÉl]] quitte [[Mitsrayim|Mitsřayim]], et **ʾĔlohīm** le fait passer « *par le chemin du désert, vers la mer de Sūf* » (*Exode* 13:18). Les chars de [[Parʿoh|Pařʿoh]] le rattrapent. Le peuple est pris entre eux et l'eau.
 
 [[Mosheh|Moshèh]] étend la main. **YHWH** repousse la mer par un fort vent d'orient, toute la nuit, et la met à sec. On passe entre deux murs d'eau (*Exode* 14:21-22). Au matin, l'eau revient sur les chars (*Exode* 14:27-28). Alors on chante : « *l'élite de ses officiers a sombré dans la mer de Sūf* » (*Exode* 15:4).
 

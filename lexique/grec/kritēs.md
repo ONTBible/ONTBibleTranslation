@@ -17,7 +17,7 @@ On peut refuser la place. À un homme qui se plaint de son frère pour un hérit
 
 ### Le shofét
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 29 emplois comparés sur 38 rendent (**shofét** / שֹׁפֵט | *kritēs* / κριτής). Or un **shofét** fait plus que rendre des sentences. Au temps des Juges, **YHWH** en fait lever, « *et ils les délivrèrent de la main de ceux qui les pillaient* » (*Juges* 2:16). [[Shaʾul-de-Tarsos|Shāʾūl]] parle d'eux quand il dit qu'**ʾĔlohīm** « *donna des* kritas *jusqu'à* [[Shemuʾel|Shəmūʾél]] *le* **nāvīʾ** » (*Actes* 13:20).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 29 emplois comparés sur 38 rendent (**shofét** / שֹׁפֵט | *kritēs* / κριτής). Or un **shofét** fait plus que rendre des sentences. Au temps des Juges, **YHWH** en fait lever, « *et ils les délivrèrent de la main de ceux qui les pillaient* » (*Juges* 2:16). [[Shaʾul-de-Tarsos|Shāʾūl]] parle d'eux quand il dit qu'**ʾĔlohīm** « *donna des* kritas *jusqu'à* [[Shemuʾel|ShəmūʾÉl]] *le* **nāvīʾ** » (*Actes* 13:20).
 
 ### Bons et mauvais juges
 

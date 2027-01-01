@@ -16,7 +16,7 @@ En français, « se vanter » sonne comme un défaut. Le verbe grec ne juge pa
 
 ### L'hébreu dit aussi « louer »
 
-La Septante, la traduction grecque de la Bible hébraïque, n'offre que 13 emplois comparés. Dans 8 d'entre eux, l'hébreu a (*hālal* / הָלַל | *kaukhaomai* / καυχάομαι), un verbe qui dit aussi la louange. Chez [[Yirmeyahu|Yiřməyāhū]], le sage ne doit pas se vanter de sa sagesse, ni le riche de sa richesse, mais de connaître **YHWH** (*Jérémie* 9:22-23 (9:23-24)). [[Shaʾul-de-Tarsos|Shāʾūl]] le résume : « *que le* kaukhōmenos kaukhasthō *en* **YHWH** » (*1 Corinthiens* 1:31), que celui qui se vante le fasse en lui.
+La Septante, la traduction grecque de la Bible hébraïque, n'offre que 13 emplois comparés. Dans 8 d'entre eux, l'hébreu a (*hālal* / הָלַל | *kaukhaomai* / καυχάομαι), un verbe qui dit aussi la louange. Chez [[Yirmeyahu|YiřməYāhū]], le sage ne doit pas se vanter de sa sagesse, ni le riche de sa richesse, mais de connaître **YHWH** (*Jérémie* 9:22-23 (9:23-24)). [[Shaʾul-de-Tarsos|Shāʾūl]] le résume : « *que le* kaukhōmenos kaukhasthō *en* **YHWH** » (*1 Corinthiens* 1:31), que celui qui se vante le fasse en lui.
 
 ### Un verbe de lettres
 

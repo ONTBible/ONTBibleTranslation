@@ -10,7 +10,7 @@
 
 « De quel pays viens-tu ? » C'est ce que demandait l'ancienne forme de ce mot, *podapos*. Plus tard, (*potapos* / ποταπός) a demandé autre chose : « de quelle sorte ? ». ==L'origine est devenue la qualité.==
 
-Le mot vient volontiers avec la surprise. Le vent est tombé, la mer s'est calmée, et les hommes disent : « Potapos *est-il, celui-ci, pour que même les vents et la mer lui obéissent ?* » (*Matthieu* 8:27). Un disciple montre le Temple : « *Maître, regarde,* potapoi *pierres et* potapai *constructions !* » (*Marc* 13:1). [[Miryam-mère-de-Yeshuaʿ|Miřyām]], saluée par [[Gavriʾel|Gavřīʾél]], est troublée et se demande « potapos *pouvait être cette salutation* » (*Luc* 1:29).
+Le mot vient volontiers avec la surprise. Le vent est tombé, la mer s'est calmée, et les hommes disent : « Potapos *est-il, celui-ci, pour que même les vents et la mer lui obéissent ?* » (*Matthieu* 8:27). Un disciple montre le Temple : « *Maître, regarde,* potapoi *pierres et* potapai *constructions !* » (*Marc* 13:1). [[Miryam-mère-de-Yeshuaʿ|Miřyām]], saluée par [[Gavriʾel|GavřīʾÉl]], est troublée et se demande « potapos *pouvait être cette salutation* » (*Luc* 1:29).
 
 Une lettre s'en sert pour demander une conduite : puisque tout cela doit se défaire, « potapous *vous faut-il être* » (*2 Pierre* 3:11).
 

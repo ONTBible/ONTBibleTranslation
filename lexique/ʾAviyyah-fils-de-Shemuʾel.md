@@ -1,4 +1,4 @@
-# ʾĂviyyāh, fils de Shəmūʾél
+# ʾĂviYYāh, fils de ShəmūʾÉl
 
 ## Prononciation
 
@@ -11,36 +11,36 @@
 
 ## Le **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה). Le nom veut dire « *Yāh* est mon père ». *Yāh* est une forme courte de **YHWH**.
+(*ʾĂviYYāh* / אֲבִיָּה). Le nom veut dire « *Yāh* est mon père ». *Yāh* est une forme courte de **YHWH**.
 
 ## Juge à Bəʾéř Shèvaʿ
 
-[[Shemuʾel|Shəmūʾél]] a vieilli. Il nomme ses deux fils juges en [[Yisraʾel|Yisřāʾél]]. ʾĂviyyāh est le second, après [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]. Ils siègent à [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], tout au midi du pays (*1 Samuel* 8:2).
+[[Shemuʾel|ShəmūʾÉl]] a vieilli. Il nomme ses deux fils juges en [[Yisraʾel|YisřāʾÉl]]. ʾĂviYYāh est le second, après [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]]. Ils siègent à [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], tout au midi du pays (*1 Samuel* 8:2).
 
 Ils ne vivent pas comme leur père. Ils courent après le gain, « *ils prirent des cadeaux et tordirent le **mishpāt*** », le jugement droit (*1 Samuel* 8:3).
 
 ## La demande des anciens
 
-Les anciens de [[Yisraʾel|Yisřāʾél]] viennent trouver [[Shemuʾel|Shəmūʾél]]. ==Tu es vieux, disent-ils, et tes fils ne suivent pas tes chemins : donne-nous un **mèlèkh**== (*1 Samuel* 8:5). C'est ainsi que [[Yisraʾel|Yisřāʾél]] aura son premier roi, [[Shaʾul-fils-de-Qish|Shāʾūl]].
+Les anciens de [[Yisraʾel|YisřāʾÉl]] viennent trouver [[Shemuʾel|ShəmūʾÉl]]. ==Tu es vieux, disent-ils, et tes fils ne suivent pas tes chemins : donne-nous un **mèlèkh**== (*1 Samuel* 8:5). C'est ainsi que [[Yisraʾel|YisřāʾÉl]] aura son premier roi, [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-ʾĂviyyāh reparaît dans la liste des fils de [[Shemuʾel|Shəmūʾél]] (*1 Chroniques* 6:13 (6:28)). On n'y parle pas de cette affaire.
+ʾĂviYYāh reparaît dans la liste des fils de [[Shemuʾel|ShəmūʾÉl]] (*1 Chroniques* 6:13 (6:28)). On n'y parle pas de cette affaire.
 
 ## Voir aussi
 
-Sa maison : [[Shemuʾel|Shəmūʾél]] son père.
+Sa maison : [[Shemuʾel|ShəmūʾÉl]] son père.
 
-Son frère : [[Yoʾel-fils-de-Shemuʾel|Yōʾél]].
+Son frère : [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]].
 
 ## Le même nom
 
 Six autres personnes le portent.
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh, femme de Ḥètsřōn]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh, fils de Bèkhèř]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh, fils de Yāřovʿām]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh, fils de Řəḥavʿām]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh, kohén du huitième tour]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh, kohén revenu de Bāvèl]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh, femme de Ḥètsřōn]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh, fils de Bèkhèř]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh, fils de Yāřovʿām]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh, fils de Řəḥavʿām]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh, kohén du huitième tour]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh, kohén revenu de Bāvèl]]
 
 ## D'où nous le savons
 

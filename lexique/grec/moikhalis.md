@@ -13,7 +13,7 @@
 
 ### Toute une génération
 
-Des scribes et des [[Farisaioi|Pəřūshīm]] demandent un signe. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *Une génération mauvaise et* moikhalis *réclame un signe* » (*Matthieu* 12:39). Il ne parle pas de leurs ménages. Chez les **nəvīʾīm**, le peuple est lié à **YHWH** ==comme une femme à son mari==, et courir après d'autres **ʾĕlohīm**, c'est le tromper. [[Hosheaʿ|Hōshéaʿ]] reçoit l'ordre d'aimer une femme adultère, « *comme* **YHWH** *aime les fils de* [[Yisraʾel|Yisřāʾél]], *alors qu'ils se tournent vers d'autres* **ʾĕlohīm** » (*Osée* 3:1).
+Des scribes et des [[Farisaioi|Pəřūshīm]] demandent un signe. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *Une génération mauvaise et* moikhalis *réclame un signe* » (*Matthieu* 12:39). Il ne parle pas de leurs ménages. Chez les **nəvīʾīm**, le peuple est lié à **YHWH** ==comme une femme à son mari==, et courir après d'autres **ʾĕlohīm**, c'est le tromper. [[Hosheaʿ|Hōshéaʿ]] reçoit l'ordre d'aimer une femme adultère, « *comme* **YHWH** *aime les fils de* [[Yisraʾel|YisřāʾÉl]], *alors qu'ils se tournent vers d'autres* **ʾĕlohīm** » (*Osée* 3:1).
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] parle la même langue. « Moikhalides, *ne savez-vous pas que l'amitié du monde est hostilité envers* **ʾĔlohīm** *?* » (*Jacques* 4:4). Le féminin surprend, car la lettre parle à toute la communauté ; l'image de l'épouse infidèle l'explique.
 

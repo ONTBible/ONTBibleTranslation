@@ -1,4 +1,4 @@
-# Ḥănanyāh, compagnon de Dāniyyéʾl
+# ḤănanYāh, compagnon de DāniyyÉʾl
 
 ## Prononciation
 
@@ -10,23 +10,23 @@
 
 ## Le **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה) — *ḥānan* (חָנַן), ==se pencher vers==, le verbe du *ḥén*, et *Yāh*. ==**YHWH** s'est penché.==
+(*ḤănanYāh* / חֲנַנְיָה) — *ḥānan* (חָנַן), ==se pencher vers==, le verbe du *ḥén*, et *Yāh*. ==**YHWH** s'est penché.==
 
-==On le lui retire.== Le chef des eunuques de [[Nevukhadnettsar|Nəvūkhadnètstsař]] pose sur les quatre jeunes gens de [[Yehudah|Yəhūdāh]] d'autres **shémōth** — le verbe est *sām*, poser à un poste : à Ḥănanyāh, *Shadřakh* (*Shadřakh* / שַׁדְרַךְ) (*Daniel* 1:7). Le nom qu'on lui pose ne porte plus *Yāh*. Le texte ne dit pas ce qu'il veut dire. On a proposé l'akkadien *Shudur-Aku*, « ordre d'Aku » ; rien n'est sûr.
+==On le lui retire.== Le chef des eunuques de [[Nevukhadnettsar|Nəvūkhadnètstsař]] pose sur les quatre jeunes gens de [[Yehudah|Yəhūdāh]] d'autres **shémōth** — le verbe est *sām*, poser à un poste : à ḤănanYāh, *Shadřakh* (*Shadřakh* / שַׁדְרַךְ) (*Daniel* 1:7). Le nom qu'on lui pose ne porte plus *Yāh*. Le texte ne dit pas ce qu'il veut dire. On a proposé l'akkadien *Shudur-Aku*, « ordre d'Aku » ; rien n'est sûr.
 
-Dès lors, le récit l'appelle Shadřakh. Le nom de Ḥănanyāh ne paraît plus qu'une fois après le premier chapitre, ==dans la bouche de [[Daniyyeʾl|Dāniyyéʾl]], chez lui, entre compagnons== (*Daniel* 2:17).
+Dès lors, le récit l'appelle Shadřakh. Le nom de ḤănanYāh ne paraît plus qu'une fois après le premier chapitre, ==dans la bouche de [[Daniyyeʾl|DāniyyÉʾl]], chez lui, entre compagnons== (*Daniel* 2:17).
 
 ## Les quatre de Yəhūdāh
 
 *Daniel* 1 les compte : quatre jeunes gens de [[Yehudah|Yəhūdāh]], ==de la semence de la **məlūkhāh**== ou des grandes maisons, ==sans défaut, beaux à voir, instruits en toute **ḥokhmāh**, connaissant la **daʿath**==, discernant le savoir — *məvīné maddāʿ*, de la racine de la **bīnāh** — et capables de se tenir dans le palais du roi (*Daniel* 1:3-6).
 
-On veut les nourrir de la table du roi. [[Dāniyyéʾl]] demande, pour eux quatre, dix jours de légumes et d'eau ; au bout des dix jours, leur visage est plus beau, ==et leur **bāsāř** plus gras== que celui des jeunes gens qui mangent la table du roi (1:11-15).
+On veut les nourrir de la table du roi. [[DāniyyÉʾl]] demande, pour eux quatre, dix jours de légumes et d'eau ; au bout des dix jours, leur visage est plus beau, ==et leur **bāsāř** plus gras== que celui des jeunes gens qui mangent la table du roi (1:11-15).
 
-Au terme, le roi leur parle, ==et il ne se trouve personne parmi eux tous comme [[Daniyyeʾl|Dāniyyéʾl]], Ḥănanyāh, [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] et [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]]== (1:19). Pour toute question de **ḥokhmāh** et de **bīnāh**, il les trouve ==dix fois au-dessus== des devins de tout son royaume (1:20).
+Au terme, le roi leur parle, ==et il ne se trouve personne parmi eux tous comme [[Daniyyeʾl|DāniyyÉʾl]], ḤănanYāh, [[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]] et [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh]]== (1:19). Pour toute question de **ḥokhmāh** et de **bīnāh**, il les trouve ==dix fois au-dessus== des devins de tout son royaume (1:20).
 
 ## Ses compagnons
 
-Quand le roi a rêvé et veut faire périr tous les sages de [[Bāvèl]], [[Daniyyeʾl|Dāniyyéʾl]] rentre chez lui ==et fait connaître la chose à Ḥănanyāh, [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] et [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]], ses compagnons== — *ḥavřōhī*, dit l'araméen (*Daniel* 2:17). Il leur demande d'implorer la compassion de l'ʾĔlāh des *shəmayyāʾ*, pour qu'ils ne périssent pas avec les autres sages (2:18).
+Quand le roi a rêvé et veut faire périr tous les sages de [[Bāvèl]], [[Daniyyeʾl|DāniyyÉʾl]] rentre chez lui ==et fait connaître la chose à ḤănanYāh, [[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]] et [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh]], ses compagnons== — *ḥavřōhī*, dit l'araméen (*Daniel* 2:17). Il leur demande d'implorer la compassion de l'ʾĔlāh des *shəmayyāʾ*, pour qu'ils ne périssent pas avec les autres sages (2:18).
 
 ## Et sinon
 
@@ -44,11 +44,11 @@ Puis le texte se tait sur lui. ==On ne sait pas ce qu'il devient.==
 
 ## Voir aussi
 
-Le même **shém**, porté par d'autres : [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, fils de ʿAzzūř]], le **nāvīʾ** de [[Givʿōn]] qui brise le joug de [[Yirmeyahu|Yiřməyāhū]] à [[Yerushalayim|Yəřūshālayim]], sept ans avant la chute de la ville ; [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]], dans les *Gəvūřōth ha-Nəvīʾīm*.
+Le même **shém**, porté par d'autres : [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, fils de ʿAzzūř]], le **nāvīʾ** de [[Givʿōn]] qui brise le joug de [[Yirmeyahu|YiřməYāhū]] à [[Yerushalayim|Yəřūshālayim]], sept ans avant la chute de la ville ; [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh de Shappīřāʾ]], dans les *Gəvūřōth ha-Nəvīʾīm*.
 
-Ses compagnons : [[Dāniyyéʾl]], [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] et [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]], renommés avec lui — [[Daniyyeʾl|Bélətshaʾttsař]], Méshakh et [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĀvèd Nəgō]]. Le roi : [[Nevukhadnettsar|Nəvūkhadnètstsař]]. La ville : [[Bāvèl]].
+Ses compagnons : [[DāniyyÉʾl]], [[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]] et [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh]], renommés avec lui — [[Daniyyeʾl|Bélətshaʾttsař]], Méshakh et [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĀvèd Nəgō]]. Le roi : [[Nevukhadnettsar|Nəvūkhadnètstsař]]. La ville : [[Bāvèl]].
 
-Un autre nom posé par [[Bavel|Bāvèl]] : celui de [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. À l'un, [[Bavel|Bāvèl]] donne un nom qui dit *Yāh* ; à l'autre, elle en retire un. Le texte ne rapproche pas les deux.
+Un autre nom posé par [[Bavel|Bāvèl]] : celui de [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. À l'un, [[Bavel|Bāvèl]] donne un nom qui dit *Yāh* ; à l'autre, elle en retire un. Le texte ne rapproche pas les deux.
 
 Ce qu'on reconnaît aux quatre : **ḥokhmāh**, **bīnāh**, **daʿath**.
 
@@ -56,21 +56,21 @@ Ce qu'on reconnaît aux quatre : **ḥokhmāh**, **bīnāh**, **daʿath**.
 
 Quinze autres personnes le portent.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammèsèq]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh de la famille de Bévay]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la famille de Yiřməyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, chef du peuple sous Nəḥèmyāh]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, fils de Hémān]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, fils de Shèlèmyāh]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, fils de Shāshāq]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, fils de Zəřubbāvèl]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, fils de ʿAzzūř]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, grand-père de Yiřʾiyyāyh]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, joueur de trompette à la fête]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh, le kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, le parfumeur]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař de la forteresse]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]]
+- [[Ḥananyah-de-Dammaseq|ḤănanYāh de Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh de la famille de Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh de la famille de YiřməYāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh, chef du peuple sous NəḥèmYāh]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh, fils de Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh, fils de ShèlèmYāh]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh, fils de Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh, fils de Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, fils de ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh, grand-père de Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh, joueur de trompette à la fête]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh, le kohén gādōl]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, le parfumeur]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař de la forteresse]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh de Shappīřāʾ]]
 
 ## D'où nous le savons
 
@@ -83,6 +83,6 @@ Quinze autres personnes le portent.
 
 Plusieurs personnes portent ce nom ; le numéro 2608 est le leur à toutes.
 
-Les dictionnaires donnent cette lettre à l'unique emploi araméen du nom, en *Daniel* 2:17, et c'est lui. Ses quatre emplois hébreux (*Daniel* 1:6, 7, 11, 19) sont rangés sous 2608 a, le numéro de Ḥănanyāh fils de ʿAzzūř.
+Les dictionnaires donnent cette lettre à l'unique emploi araméen du nom, en *Daniel* 2:17, et c'est lui. Ses quatre emplois hébreux (*Daniel* 1:6, 7, 11, 19) sont rangés sous 2608 a, le numéro de ḤănanYāh fils de ʿAzzūř.
 
 Nature : personne

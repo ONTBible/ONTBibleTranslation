@@ -12,7 +12,7 @@ Quelqu'un voit donner à un autre ce qu'il croyait à lui, et il brûle. Provoqu
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le prend dans le chant de [[Mosheh|Moshèh]] : « *Moi, je vous* parazēlōsō *par ce qui n'est pas un* **gōy** » (*Romains* 10:19). L'hébreu a là *qānāʾ*, être jaloux (*Deutéronome* 32:21). Le chant y répond coup pour coup : ils m'ont rendu jaloux avec ce qui n'est pas un dieu, je les rendrai jaloux avec ce qui n'est pas un peuple.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] y met ensuite une espérance. La délivrance est venue aux **gōyim** « *pour les* parazēlōsai » (*Romains* 11:11), eux, [[Yisraʾel|Yisřāʾél]]. Il voudrait rendre jaloux ceux de son **bāsāř**, « *et en sauver quelques-uns* » (*Romains* 11:14).
+[[Shaʾul-de-Tarsos|Shāʾūl]] y met ensuite une espérance. La délivrance est venue aux **gōyim** « *pour les* parazēlōsai » (*Romains* 11:11), eux, [[Yisraʾel|YisřāʾÉl]]. Il voudrait rendre jaloux ceux de son **bāsāř**, « *et en sauver quelques-uns* » (*Romains* 11:14).
 
 Le verbe peut aussi viser plus haut. À ceux qui mangent à deux tables, il demande : « *Ou bien* parazēloumen *le Seigneur ? Sommes-nous plus forts que lui ?* » (*1 Corinthiens* 10:22).
 

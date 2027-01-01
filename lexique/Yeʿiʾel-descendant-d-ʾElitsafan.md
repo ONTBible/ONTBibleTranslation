@@ -1,4 +1,4 @@
-# Yəʿīʾél, descendant d'ʾĔlītsāfān
+# YəʿīʾÉl, descendant d'ʾĔlītsāfān
 
 ## Prononciation
 
@@ -10,24 +10,24 @@
 
 ## Le **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Dans ce verset, les lettres du texte se lisent plutôt *Yəʿūʾél*.
+(*YəʿīʾÉl* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Dans ce verset, les lettres du texte se lisent plutôt *YəʿūʾÉl*.
 
 ## Les fils d'ʾĔlītsāfān
 
-Yəʿīʾél descend d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], un chef des [[Lewi|Ləwiyyim]] de [[Qehat|Qəhāth]] au temps du désert. Sa famille devait alors garder le grand coffre du sanctuaire, la table et le porte-lampes (*Nombres* 3:30-31). Des siècles après, elle envoie encore deux hommes pour nettoyer le Temple : [[Shimri-descendant-d-ʾElitsafan|Shimřī]] et Yəʿīʾél (*2 Chroniques* 29:13).
+YəʿīʾÉl descend d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], un chef des [[Lewi|Ləwiyyim]] de [[Qehat|Qəhāth]] au temps du désert. Sa famille devait alors garder le grand coffre du sanctuaire, la table et le porte-lampes (*Nombres* 3:30-31). Des siècles après, elle envoie encore deux hommes pour nettoyer le Temple : [[Shimri-descendant-d-ʾElitsafan|Shimřī]] et YəʿīʾÉl (*2 Chroniques* 29:13).
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél de la famille d'ʾĂdonīqām]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél de la famille de Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, chef dans la tribu de Řəʾūvén]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, chef des Ləwiyyim sous Yoʾshiyyāhū]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, fils de Mattanyāh]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, fils de Ḥōthām]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, portier et joueur de lyre]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, scribe de ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl de la famille d'ʾĂdonīqām]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl de la famille de Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, chef dans la tribu de Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl, chef des Ləwiyyim sous YoʾshiYYāhū]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, fils de MattanYāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, fils de Ḥōthām]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl, portier et joueur de lyre]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, scribe de ʿUzziYYāhū]]
 
 ## D'où nous le savons
 

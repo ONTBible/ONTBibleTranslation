@@ -30,7 +30,7 @@ Et s'il ne rend pas : *mōth tāmūth*, ==mourir, tu mourras==.
 
 ʾĂvīmèlèkh se lève tôt, rend [[Sāřāh]], et ==demande des comptes== à [[ʾAvřāhām]] : « *qu'as-tu vu, pour faire cette chose ?* » C'est le **gōy** qui reproche, et l'homme de la promesse qui s'explique.
 
-Alors [[ʾAvřāhām]] prie, et **ʾĔlohīm** ==guérit== ʾĂvīmèlèkh, sa **ʾishshāh** et ses servantes — le verbe est *řāfāʾ*, celui qu'on entend dans le **shém** de [[Řāfāʾél]]. Car **YHWH** avait fermé tout sein dans sa maison.
+Alors [[ʾAvřāhām]] prie, et **ʾĔlohīm** ==guérit== ʾĂvīmèlèkh, sa **ʾishshāh** et ses servantes — le verbe est *řāfāʾ*, celui qu'on entend dans le **shém** de [[ŘāfāʾÉl]]. Car **YHWH** avait fermé tout sein dans sa maison.
 
 ## Ce qui suit
 
@@ -38,7 +38,7 @@ Plus tard, ʾĂvīmèlèkh revient avec [[Pikhol|Pīkhol]], le chef de son armé
 
 ## L'autre ʾĂvīmèlèkh
 
-Le **shém** revient dans le livre des Juges, porté par ==un fils de [[Gidʿōn]]==. Son père, qui avait refusé de régner sur [[Yisraʾel|Yisřāʾél]] (Juges 8:23), lui a pourtant donné ce nom : « mon père est **mèlèkh** » (Juges 8:31). Il tue ses soixante-dix frères sur une seule pierre et se fait roi à [[Shekhem|Shəkhèm]]. Il meurt après qu'une **ʾishshāh** lui a jeté une meule du haut d'une tour (Juges 9). Ce n'est pas le même homme.
+Le **shém** revient dans le livre des Juges, porté par ==un fils de [[Gidʿōn]]==. Son père, qui avait refusé de régner sur [[Yisraʾel|YisřāʾÉl]] (Juges 8:23), lui a pourtant donné ce nom : « mon père est **mèlèkh** » (Juges 8:31). Il tue ses soixante-dix frères sur une seule pierre et se fait roi à [[Shekhem|Shəkhèm]]. Il meurt après qu'une **ʾishshāh** lui a jeté une meule du haut d'une tour (Juges 9). Ce n'est pas le même homme.
 
 ## Voir aussi
 

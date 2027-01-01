@@ -1,4 +1,4 @@
-# Yōthām, fils de ʿUzziyyāhū
+# Yōthām, fils de ʿUzziYYāhū
 
 ## Prononciation
 
@@ -13,13 +13,13 @@
 
 ## Le fils qui remplace son père
 
-Le père de Yōthām, [[ʿUzziyyahu|ʿUzziyyāhū]], est un **mèlèkh** puissant. Un jour, il entre dans la maison de **YHWH** pour brûler lui-même de l'encens. Ce geste est réservé aux **kohănīm**. Une maladie de peau apparaît sur son front (*2 Chroniques* 26:19).
+Le père de Yōthām, [[ʿUzziyyahu|ʿUzziYYāhū]], est un **mèlèkh** puissant. Un jour, il entre dans la maison de **YHWH** pour brûler lui-même de l'encens. Ce geste est réservé aux **kohănīm**. Une maladie de peau apparaît sur son front (*2 Chroniques* 26:19).
 
 Il doit vivre à l'écart, dans une maison séparée, jusqu'à sa mort. ==Yōthām dirige alors le palais et rend la justice à sa place== (*2 Rois* 15:5). Son père est toujours **mèlèkh**, mais c'est le fils qu'on vient trouver.
 
 ## Un bâtisseur
 
-À la mort de [[ʿUzziyyahu|ʿUzziyyāhū]], il a vingt-cinq ans. Il règne seize ans à [[Yerushalayim|Yəřūshālayim]]. Sa mère s'appelle [[Yerushaʾ|Yəřūshāʾ]].
+À la mort de [[ʿUzziyyahu|ʿUzziYYāhū]], il a vingt-cinq ans. Il règne seize ans à [[Yerushalayim|Yəřūshālayim]]. Sa mère s'appelle [[Yerushaʾ|Yəřūshāʾ]].
 
 Yōthām construit beaucoup. Il refait la porte haute de la maison de **YHWH**. Il travaille à la muraille de l'[[ʿOfel|ʿOfèl]], une hauteur de [[Yerushalayim|Yəřūshālayim]]. Il bâtit des villes dans la montagne de [[Yehudah|Yəhūdāh]], et dans les bois des forteresses et des tours (*2 Chroniques* 27:3-4).
 
@@ -33,11 +33,11 @@ Le peuple, lui, ne change pas. Il continue d'offrir et de brûler de l'encens su
 
 ## La menace arrive
 
-Sous son règne, deux voisins commencent à attaquer [[Yehudah|Yəhūdāh]] : [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** d'[[ʾAram|ʾĂřām]], et [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*2 Rois* 15:37). C'est son fils [[ʾAḥaz|ʾĀḥāz]] qui devra leur faire face.
+Sous son règne, deux voisins commencent à attaquer [[Yehudah|Yəhūdāh]] : [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** d'[[ʾAram|ʾĂřām]], et [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]] (*2 Rois* 15:37). C'est son fils [[ʾAḥaz|ʾĀḥāz]] qui devra leur faire face.
 
 Yōthām est enterré dans la ville de [[Dawid|Dāwid]]. *2 Rois* 15:30 parle d'une vingtième année de Yōthām, alors que son règne en compte seize. On a peut-être ajouté les années où il remplaçait son père.
 
-Trois **nəvīʾīm** parlent de son vivant : [[Yeshaʿyahu|Yəshaʿyāhū]], [[Hosheaʿ|Hōshéaʿ]] et [[Mikhah|Mīkhāh]]. Et son nom figure dans la liste des ancêtres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 1:9).
+Trois **nəvīʾīm** parlent de son vivant : [[Yeshaʿyahu|YəshaʿYāhū]], [[Hosheaʿ|Hōshéaʿ]] et [[Mikhah|Mīkhāh]]. Et son nom figure dans la liste des ancêtres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 1:9).
 
 ## En grec
 
@@ -47,7 +47,7 @@ Trois **nəvīʾīm** parlent de son vivant : [[Yeshaʿyahu|Yəshaʿyāhū]], [[
 
 ## Voir aussi
 
-Ses parents : [[ʿUzziyyahu|ʿUzziyyāhū]] son père et [[Yerushaʾ|Yəřūshāʾ]] sa mère.
+Ses parents : [[ʿUzziyyahu|ʿUzziYYāhū]] son père et [[Yerushaʾ|Yəřūshāʾ]] sa mère.
 
 Son fils : [[ʾAḥaz|ʾĀḥāz]].
 

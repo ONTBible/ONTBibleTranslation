@@ -14,7 +14,7 @@
 
 ## Un nom attaché à sa fille
 
-ʾAyyāh n'est connu que par sa fille, [[Ritspah|Řitspāh]]. Elle vit auprès de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** de [[Yisraʾel|Yisřāʾél]], comme sa concubine : une compagne de rang inférieur à celui d'une épouse. Le texte la présente ainsi : « *son nom était [[Ritspah|Řitspāh]], fille d'ʾAyyāh* » (*2 Samuel* 3:7).
+ʾAyyāh n'est connu que par sa fille, [[Ritspah|Řitspāh]]. Elle vit auprès de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], comme sa concubine : une compagne de rang inférieur à celui d'une épouse. Le texte la présente ainsi : « *son nom était [[Ritspah|Řitspāh]], fille d'ʾAyyāh* » (*2 Samuel* 3:7).
 
 ## Nommé jusque dans le deuil
 

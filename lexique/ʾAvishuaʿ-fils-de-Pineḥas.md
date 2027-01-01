@@ -25,7 +25,7 @@
 
 Son nom est écrit dans trois listes de **kohănīm**. Deux descendent de père en fils, depuis [[ʾAharon|ʾAhăřon]] (*1 Chroniques* 5:30-31 (6:4-5) ; *1 Chroniques* 6:35 (6:50)). La troisième remonte dans l'autre sens, pour présenter [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], revenu de [[Bavel|Bāvèl]] bien plus tard (*Esdras* 7:5).
 
-Aucune ne dit ce qu'ʾĂvīshūaʿ a fait. Il a dû vivre au temps des juges, quand [[Yisraʾel|Yisřāʾél]] n'avait pas encore de roi.
+Aucune ne dit ce qu'ʾĂvīshūaʿ a fait. Il a dû vivre au temps des juges, quand [[Yisraʾel|YisřāʾÉl]] n'avait pas encore de roi.
 
 ## Voir aussi
 

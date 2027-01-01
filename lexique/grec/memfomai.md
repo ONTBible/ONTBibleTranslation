@@ -10,7 +10,7 @@ On se plaint d'un cadeau, on reproche à un autre ce qu'il a fait : les Grecs di
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] prête le mot à quelqu'un qui discute. Si **ʾĔlohīm** endurcit qui il veut, « *pourquoi donc* memfetai-*t-il encore ? Car qui a résisté à son dessein ?* » (*Romains* 9:19).
 
-Dans la lettre aux Hébreux, le reproche ouvre une citation de [[Yirmeyahu|Yiřməyāhū]] : « *Car, les* memfomenos, *il dit : Voici, des jours viennent, dit* **YHWH** » (*Hébreux* 8:8). À qui va le reproche ? Le texte suivi ici a « les » : ce sont des hommes que le reproche vise. D'autres éditions ont « à eux », et la phrase peut alors se couper autrement : il fait un reproche, et il leur dit. La première **bəřīth** serait dans ce cas ce qu'il critique.
+Dans la lettre aux Hébreux, le reproche ouvre une citation de [[Yirmeyahu|YiřməYāhū]] : « *Car, les* memfomenos, *il dit : Voici, des jours viennent, dit* **YHWH** » (*Hébreux* 8:8). À qui va le reproche ? Le texte suivi ici a « les » : ce sont des hommes que le reproche vise. D'autres éditions ont « à eux », et la phrase peut alors se couper autrement : il fait un reproche, et il leur dit. La première **bəřīth** serait dans ce cas ce qu'il critique.
 
 ## D'où nous le savons
 

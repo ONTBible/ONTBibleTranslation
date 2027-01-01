@@ -32,7 +32,7 @@ Des siècles plus tard, une famille de **kohănīm** porte son nom. [[Barzillay-
 Deux autres personnes le portent.
 
 - [[Barzillay-le-kohen|Bařzillay, le kohén]]
-- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, père de ʿAdřīʾél]]
+- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, père de ʿAdřīʾÉl]]
 
 ## D'où nous le savons
 

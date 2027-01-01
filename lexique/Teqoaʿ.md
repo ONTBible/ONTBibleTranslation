@@ -19,7 +19,7 @@ Dans les montagnes de [[Yehudah|Yəhūdāh]], à environ huit kilomètres au mid
 
 ## Ce que le texte en fait
 
-==C'est le village d'[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]].== Le livre s'ouvre ainsi : *paroles d'[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], qui était parmi les noqədīm de Təqōaʿ* (*Amos* 1:1). Le mot *noqéd* ne paraît que deux fois dans la Bible hébraïque : ici, et pour [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], roi de [[Mōʾāv]], qui payait au roi de [[Yisraʾel|Yisřāʾél]] cent mille agneaux (*2 Rois* 3:4). Il dit l'éleveur, peut-être le maître de troupeaux ; le texte ne précise pas. L'akkadien a le même mot, *nāqidu* : le berger qui garde le bétail d'un propriétaire, et qu'on trouve aussi, à Ougarit, dans une liste de métiers.
+==C'est le village d'[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]].== Le livre s'ouvre ainsi : *paroles d'[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], qui était parmi les noqədīm de Təqōaʿ* (*Amos* 1:1). Le mot *noqéd* ne paraît que deux fois dans la Bible hébraïque : ici, et pour [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], roi de [[Mōʾāv]], qui payait au roi de [[Yisraʾel|YisřāʾÉl]] cent mille agneaux (*2 Rois* 3:4). Il dit l'éleveur, peut-être le maître de troupeaux ; le texte ne précise pas. L'akkadien a le même mot, *nāqidu* : le berger qui garde le bétail d'un propriétaire, et qu'on trouve aussi, à Ougarit, dans une liste de métiers.
 
 Quand on chasse [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] de [[Bet-ʾEl|Béth-ʾÉl]], c'est vers ce pays-là qu'on le renvoie, et c'est de là qu'il dit avoir été pris : ==**YHWH** m'a pris de derrière le troupeau== (*Amos* 7:15).
 
@@ -35,13 +35,13 @@ Le roi promet sa protection. Alors elle retourne l'histoire vers lui : ==pourquo
 
 ### L'appui au désert
 
-Une coalition monte contre [[Yehoshafat|Yəhōshāfāt]]. Au matin, l'armée sort vers ==le désert de Təqōaʿ==, et le roi se tient debout : *haʾămīnū ba-YHWH ... wə-théʾāménū* — ==appuyez-vous sur **YHWH**, et vous serez tenus fermes== (*2 Chroniques* 20:20). C'est le jeu de mots que [[Yeshaʿyahu|Yəshaʿyāhū]] avait adressé à [[ʾĀḥāz]], de la racine de **ʾĕmūnāh**. Puis il place des chantres en tête de l'armée, qui disent : ==célébrez **YHWH**, car son **ḥèsèd** est pour l'**ʿōlām**== (20:21).
+Une coalition monte contre [[Yehoshafat|Yəhōshāfāt]]. Au matin, l'armée sort vers ==le désert de Təqōaʿ==, et le roi se tient debout : *haʾămīnū ba-YHWH ... wə-théʾāménū* — ==appuyez-vous sur **YHWH**, et vous serez tenus fermes== (*2 Chroniques* 20:20). C'est le jeu de mots que [[Yeshaʿyahu|YəshaʿYāhū]] avait adressé à [[ʾĀḥāz]], de la racine de **ʾĕmūnāh**. Puis il place des chantres en tête de l'armée, qui disent : ==célébrez **YHWH**, car son **ḥèsèd** est pour l'**ʿōlām**== (20:21).
 
 ## Voir aussi
 
 Ceux qui en viennent : [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], et la femme de *2 Samuel* 14. Ceux qui y passent : [[Yōʾāv]], [[Yehoshafat|Yəhōshāfāt]].
 
-Les lieux voisins : [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]] où [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] est chassé par [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]].
+Les lieux voisins : [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]] où [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] est chassé par [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsYāh]].
 
 Le même geste, *tāqaʿ* : le piquet d'[[ʾÈlyāqīm]].
 
