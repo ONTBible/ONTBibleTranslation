@@ -20,7 +20,7 @@ Le plus souvent, le mot sert à nommer un lieu, le [[Mont-des-Oliviers|mont des 
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] parle à quelqu'un des **gōyim** comme à un rameau sauvage, greffé parmi les branches : il a maintenant part « *à la racine, à la graisse de l'*elaia » (*Romains* 11:17). Les branches naturelles sont celles d'[[Yisraʾel|YisřāʾÉl]]. ==Ce n'est pas lui qui porte la racine, c'est la racine qui le porte== (*Romains* 11:18).
 
-Dans l'*Apocalypse*, deux témoins sont appelés « *les deux* elaiai *et les deux porte-lampes* » qui se tiennent devant le Seigneur de l'**ʾèřèts** (*Apocalypse* 11:4). [[Zekharyah-le-naviʾ|ZəkhařYāh]] avait vu deux oliviers de part et d'autre d'un porte-lampes d'or (*Zacharie* 4:3).
+Dans l'*Apocalypse*, [[Les-deux-temoins-de-la-vision|deux témoins]] sont appelés « *les deux* elaiai *et les deux porte-lampes* » qui se tiennent devant le Seigneur de l'**ʾèřèts** (*Apocalypse* 11:4). [[Zekharyah-le-naviʾ|ZəkhařYāh]] avait vu deux oliviers de part et d'autre d'un porte-lampes d'or (*Zacharie* 4:3).
 
 ## D'où nous le savons
 

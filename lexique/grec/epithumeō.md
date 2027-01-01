@@ -11,7 +11,7 @@
 
 ### Désirer, tout simplement
 
-Un fils parti au loin garde des porcs, et il a faim : « *il* epethumei *se remplir le ventre des caroubes que mangeaient les porcs, et personne ne lui en donnait* » (*Luc* 15:16). C'est (*epithumeō* / ἐπιθυμέω) : avoir fortement envie de quelque chose.
+[[Le-fils-qui-part-au-loin|Un fils]] parti au loin garde des porcs, et il a faim : « *il* epethumei *se remplir le ventre des caroubes que mangeaient les porcs, et personne ne lui en donnait* » (*Luc* 15:16). C'est (*epithumeō* / ἐπιθυμέω) : avoir fortement envie de quelque chose.
 
 Le mot ne dit pas si l'objet est bon ou mauvais. Des **nəvīʾīm** et des **tsaddīqīm** « epethumēsan *voir ce que vous voyez* » (*Matthieu* 13:17). Même des **malʾākhīm** désirent se pencher sur ce qui est annoncé (*1 Pierre* 1:12).
 

@@ -13,7 +13,7 @@
 
 C'est un linge, une serviette, un mouchoir. Le grec (*soudarion* / σουδάριον) est un mot emprunté au latin, *sudarium*. Le français en a fait « suaire », et n'a gardé que le linge des morts. L'objet, lui, servait à bien d'autres choses.
 
-Dans une parabole, un serviteur rend à son maître l'argent reçu : « *voici ta mine, que je gardais de côté dans un* soudariō » (*Luc* 19:20). À [[Efesos]], on emporte des linges qui ont touché la peau de [[Shaʾul-de-Tarsos|Shāʾūl]], « soudaria *ou tabliers* », pour les poser sur les malades (*Actes* 19:12).
+Dans une parabole, [[Le-serviteur-a-la-mine-dans-un-linge|un serviteur]] rend à [[L-homme-bien-ne-qui-va-chercher-un-royaume|son maître]] l'argent reçu : « *voici ta mine, que je gardais de côté dans un* soudariō » (*Luc* 19:20). À [[Efesos]], on emporte des linges qui ont touché la peau de [[Shaʾul-de-Tarsos|Shāʾūl]], « soudaria *ou tabliers* », pour les poser sur les malades (*Actes* 19:12).
 
 ### Autour du visage
 

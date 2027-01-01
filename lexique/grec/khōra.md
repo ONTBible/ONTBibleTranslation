@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un homme riche a de bonnes terres. « *La* khōra *d'un homme riche avait bien rapporté* » (*Luc* 12:16), et il ne sait plus où ranger sa récolte. Ici, la (*khōra* / χώρα) est un domaine, des champs. Ailleurs, le même mot désigne tout un pays.
+[[Le-riche-aux-greniers|Un homme riche]] a de bonnes terres. « *La* khōra *d'un homme riche avait bien rapporté* » (*Luc* 12:16), et il ne sait plus où ranger sa récolte. Ici, la (*khōra* / χώρα) est un domaine, des champs. Ailleurs, le même mot désigne tout un pays.
 
 ### Un espace occupé
 

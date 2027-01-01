@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Un intendant va perdre sa place. Il compte ce qui lui reste : « *Bêcher, je n'en ai pas la force ; mendier,* aiskhunomai » (*Luc* 16:3). Le verbe (*aiskhunomai* / αἰσχύνομαι) l'arrête avant d'agir : la honte est ici un frein.
+[[L-intendant-habile|Un intendant]] va perdre sa place. Il compte ce qui lui reste : « *Bêcher, je n'en ai pas la force ; mendier,* aiskhunomai » (*Luc* 16:3). Le verbe (*aiskhunomai* / αἰσχύνομαι) l'arrête avant d'agir : la honte est ici un frein.
 
 Chez Homère, la forme active voulait dire enlaidir, abîmer un visage ou une chevelure. Puis ce fut déshonorer. À la forme qu'on a ici, on est déshonoré, ou bien l'on a honte.
 

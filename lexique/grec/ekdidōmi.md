@@ -8,7 +8,7 @@
 
 Donner, mais en laissant sortir la chose de chez soi : c'est (*ekdidōmi* / ἐκδίδωμι), de *ek*, « hors de », et *didōmi*, « donner ». Les Grecs l'emploient pour un fugitif que l'on livre, pour une fille que l'on donne en mariage. Ils l'emploient aussi pour un bien que l'on met en location.
 
-C'est ce dernier sens qu'on trouve ici, et les quatre emplois racontent la même histoire. Un homme plante une vigne, l'entoure d'une clôture, bâtit une tour, puis « *il l'*exedeto *à des cultivateurs et partit en voyage* » (*Marc* 12:1). Le moment venu, il envoie chercher sa part des fruits. ==La vigne a changé de mains, elle n'a pas changé de maître.==
+C'est ce dernier sens qu'on trouve ici, et les quatre emplois racontent la même histoire. [[Le-maitre-de-la-vigne-louee|Un homme]] plante une vigne, l'entoure d'une clôture, bâtit une tour, puis « *il l'*exedeto *à des cultivateurs et partit en voyage* » (*Marc* 12:1). Le moment venu, il envoie chercher sa part des fruits. ==La vigne a changé de mains, elle n'a pas changé de maître.==
 
 Dans *Matthieu*, les auditeurs trouvent eux-mêmes la fin de l'histoire : le maître « ekdōsetai *la vigne à d'autres cultivateurs, qui lui remettront les fruits en leur temps* » (*Matthieu* 21:41).
 

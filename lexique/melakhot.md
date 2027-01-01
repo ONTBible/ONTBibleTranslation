@@ -10,7 +10,7 @@
 
 ## Ce que le pluriel dit
 
-Un homme compte les femmes d'une cour : « *Soixante sont les* məlākhōth, *et quatre-vingts les concubines, et des jeunes filles sans nombre* » (*məlākhōth* / מְלָכוֹת), *Cantique* 6:8.
+[[Le-bien-aime-du-Cantique|Un homme]] compte les femmes d'une cour : « *Soixante sont les* məlākhōth, *et quatre-vingts les concubines, et des jeunes filles sans nombre* » (*məlākhōth* / מְלָכוֹת), *Cantique* 6:8.
 
 Puis il cesse de compter : « *Une seule est ma colombe* ». Et celles qu'il vient de dénombrer regardent celle-là : « *Les* **bānōth** *l'ont vue et l'ont dite heureuse,* məlākhōth *et concubines l'ont louée* » (6:9).
 

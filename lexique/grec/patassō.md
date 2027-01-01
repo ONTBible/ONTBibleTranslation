@@ -18,7 +18,7 @@ C'est (*patassō* / πατάσσω), frapper. Il ne dit pas avec quelle force ; 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il est très courant. Il rend presque toujours (*nākhāh* / נָכָה | *patassō* / πατάσσω), « frapper » : 248 fois sur 267 emplois comparés. *Nākhāh* est, en hébreu, le verbe de [[Mosheh|Moshèh]] qui frappe l'homme de [[Mitsrayim|Mitsřayim]] (*Exode* 2:12), et [[Stefanos|Stefanos]] raconte la scène avec *patassō* (*Actes* 7:24).
 
-C'est aussi celui de **YHWH** qui menace de frapper l'**ʾèřèts** (*Malachie* 3:24, ou 4:6 dans les Bibles françaises). L'*Apocalypse* donne ce pouvoir à deux témoins : « pataxai *la* **ʾèřèts** *de toute plaie* » (*Apocalypse* 11:6).
+C'est aussi celui de **YHWH** qui menace de frapper l'**ʾèřèts** (*Malachie* 3:24, ou 4:6 dans les Bibles françaises). L'*Apocalypse* donne ce pouvoir à [[Les-deux-temoins-de-la-vision|deux témoins]] : « pataxai *la* **ʾèřèts** *de toute plaie* » (*Apocalypse* 11:6).
 
 ### Le berger
 

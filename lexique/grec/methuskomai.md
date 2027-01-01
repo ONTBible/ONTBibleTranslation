@@ -12,7 +12,7 @@
 
 « *Les* methuskomenoi, *c'est de nuit qu'ils sont ivres* » (*1 Thessaloniciens* 5:7). La phrase grecque a deux verbes. L'un, *methuō*, dit qu'on est ivre. L'autre, (*methuskomai* / μεθύσκομαι), dit qu'on le devient : s'enivrer. À la voix active, c'est enivrer quelqu'un d'autre.
 
-Un serviteur le fait en l'absence de son maître. Il se dit que celui-ci tarde, se met à battre les autres, « *à manger, à boire et à* methuskesthai » (*Luc* 12:45).
+[[Le-serviteur-sage-ou-mauvais|Un serviteur]] le fait en l'absence de son maître. Il se dit que celui-ci tarde, se met à battre les autres, « *à manger, à boire et à* methuskesthai » (*Luc* 12:45).
 
 Les Grecs disaient aussi *methuskomai* de celui qui se remplit de nourriture. La lettre aux Éphésiens oppose justement deux façons d'être rempli : « *et ne vous* methuskesthe *pas de vin, où il y a de la débauche, mais soyez remplis en* **Řūaḥ** » (*Éphésiens* 5:18).
 

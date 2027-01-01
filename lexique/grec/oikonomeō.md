@@ -8,7 +8,7 @@
 
 Tenir la maison d'un autre, régler ce qui entre et ce qui sort : c'est (*oikonomeō* / οἰκονομέω). Le verbe s'est élargi en grec. On le dit de ceux qui administrent une cité, et même d'un poète qui conduit bien son sujet.
 
-On accuse un gérant, devant l'homme riche qui l'emploie, de gaspiller ses biens. Le maître l'appelle : « *Rends le compte de ta gérance, car tu ne peux plus* oikonomein » (*Luc* 16:2). Le verbe n'a pas de complément. Il dit la fonction entière, que l'homme est en train de perdre.
+On accuse [[L-intendant-habile|un gérant]], devant [[Le-riche-a-l-intendant|l'homme riche]] qui l'emploie, de gaspiller ses biens. Le maître l'appelle : « *Rends le compte de ta gérance, car tu ne peux plus* oikonomein » (*Luc* 16:2). Le verbe n'a pas de complément. Il dit la fonction entière, que l'homme est en train de perdre.
 
 ## D'où nous le savons
 

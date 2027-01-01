@@ -10,7 +10,7 @@
 
 Dans (*empaizō* / ἐμπαίζω), on entend *paizō*, « jouer », le verbe de l'enfant qui s'amuse. Le grec dit même *empaizō* de celui qui s'ébat dans une danse. Mais quand le jeu a quelqu'un pour objet, c'est se moquer de lui.
 
-Il y a la moquerie des passants. Un homme pose les fondations d'une tour et ne peut pas finir. Tous ceux qui regardent « *se mettent à* empaizein » : cet homme a commencé à bâtir, et il n'a pas pu achever (*Luc* 14:29-30).
+Il y a la moquerie des passants. [[L-homme-qui-batit-une-tour|Un homme]] pose les fondations d'une tour et ne peut pas finir. Tous ceux qui regardent « *se mettent à* empaizein » : cet homme a commencé à bâtir, et il n'a pas pu achever (*Luc* 14:29-30).
 
 ### Se faire jouer
 

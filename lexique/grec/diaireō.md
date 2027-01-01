@@ -12,7 +12,7 @@ Une seule chose, et il en faut plusieurs parts. Le verbe (*diaireō* / διαι�
 
 La Septante le met 8 fois sur 25 pour (*ḥālaq* / חָלַק | *diaireō* / διαιρέω), « partager », et 7 fois pour *ḥātsāh*, « diviser ». Ainsi [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], pris de peur, divise en deux camps les gens qui sont avec lui (*Genèse* 32:8).
 
-Un fils réclame sa part, et le père « dieilen *entre eux la vie* » (*Luc* 15:12). Le grec dit bien *bios*, « la vie » : ==les biens dont on vit==.
+[[Le-fils-qui-part-au-loin|Un fils]] réclame sa part, et [[Le-pere-des-deux-fils|le père]] « dieilen *entre eux la vie* » (*Luc* 15:12). Le grec dit bien *bios*, « la vie » : ==les biens dont on vit==.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] emploie le verbe pour les dons : une seule **Řūaḥ** les met tous en œuvre, « diairoun *à chacun en particulier comme elle veut* » (*1 Corinthiens* 12:11).
 

@@ -12,7 +12,7 @@
 
 ### Sans ouvrage
 
-Vers la onzième heure, le maître d'une vigne trouve encore des hommes debout, à attendre : « *Pourquoi êtes-vous restés ici toute la journée* argoi *?* » Ils répondent : « *Parce que personne ne nous a embauchés* » (*Matthieu* 20:6-7). (*argos* / ἀργός) se compose de *a-*, « sans », et d'*ergon*, « ouvrage ». « Paresseux » serait injuste pour eux : ils n'ont pas de travail. Le reproche existe pourtant ailleurs, pour les gens de [[Krete|Krētē]], traités de « *ventres* argai » (*Tite* 1:12).
+Vers la onzième heure, [[Le-maitre-de-la-vigne-aux-ouvriers|le maître d'une vigne]] trouve encore des hommes debout, à attendre : « *Pourquoi êtes-vous restés ici toute la journée* argoi *?* » Ils répondent : « *Parce que personne ne nous a embauchés* » (*Matthieu* 20:6-7). (*argos* / ἀργός) se compose de *a-*, « sans », et d'*ergon*, « ouvrage ». « Paresseux » serait injuste pour eux : ils n'ont pas de travail. Le reproche existe pourtant ailleurs, pour les gens de [[Krete|Krētē]], traités de « *ventres* argai » (*Tite* 1:12).
 
 ### Des choses qui ne travaillent pas
 

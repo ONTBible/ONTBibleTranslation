@@ -18,7 +18,7 @@ L'huile tout court se dit *elaion*. Le (*muron* / μύρον) est l'huile parfum
 
 ### Le prix
 
-À [[Beit-Anyah|Béth-ʿAnyāh]], quelques-uns s'indignent et font le calcul : « *Ce* muron *pouvait être vendu plus de trois cents deniers et donné aux pauvres* » (*Marc* 14:5). Dans l'Apocalypse, il figure, parmi les aromates, sur la liste des marchandises que plus personne n'achète quand tombe la grande ville (*Apocalypse* 18:13).
+À [[Beit-Anyah|Béth-ʿAnyāh]], quelques-uns s'indignent et font le calcul : « *Ce* muron *pouvait être vendu plus de trois cents deniers et donné aux pauvres* » (*Marc* 14:5). Dans l'Apocalypse, il figure, parmi les aromates, sur la liste des marchandises que plus personne n'achète quand tombe [[La-grande-prostituee|la grande ville]] (*Apocalypse* 18:13).
 
 ### Pour les morts
 

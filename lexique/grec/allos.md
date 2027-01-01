@@ -10,7 +10,7 @@
 
 ### Un de plus
 
-Un semeur jette son grain. Une part tombe le long du chemin. Puis « allo *tomba sur le sol pierreux* » (*Marc* 4:5). C'est encore du grain, le même : simplement, une part de plus. Voilà le travail ordinaire d'(*allos* / ἄλλος), « autre » : on a nommé une chose, on en compte une nouvelle.
+[[Le-semeur|Un semeur]] jette son grain. Une part tombe le long du chemin. Puis « allo *tomba sur le sol pierreux* » (*Marc* 4:5). C'est encore du grain, le même : simplement, une part de plus. Voilà le travail ordinaire d'(*allos* / ἄλλος), « autre » : on a nommé une chose, on en compte une nouvelle.
 
 Il s'emploie avec un nom ou tout seul. Les visiteurs venus de l'orient repartent « *par un* allē *chemin* » (*Matthieu* 2:12). Un malade, au bord du bassin, explique qu'il n'a personne : « *pendant que j'arrive, un* allos *descend avant moi* » (*Jean* 5:7). Avec l'article, « l'autre » ferme la liste : si l'on te frappe la joue droite, « *tourne aussi* tēn allēn » (*Matthieu* 5:39).
 

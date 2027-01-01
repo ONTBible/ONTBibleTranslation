@@ -33,7 +33,7 @@ Puis le roi d'[[ʾAssur|ʾAshshūř]] monte, assiège la ville trois ans et la p
 
 Le mot a changé de lieu : il nomme la région, et un peuple que les gens de [[Yehudah|Yəhūdāh]] n'approchent pas. « Comment toi, ==qui es de [[Yehudah|Yəhūdāh]]==, me demandes-tu à boire, à moi, ==une femme de Shoməřōn== ? » demande une femme au puits de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Jean* 4:9). Et elle désigne la montagne voisine : ==nos pères ont adoré sur cette montagne==.
 
-Les *Bəsōřōth* font de cet étranger proche celui qui agit. L'homme de Shoməřōn s'arrête près du blessé que d'autres ont contourné (*Luc* 10:33). Sur dix hommes rendus **tāhōř**, un seul revient tomber aux pieds de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — ==et il était de Shoməřōn== (*Luc* 17:16).
+Les *Bəsōřōth* font de cet étranger proche celui qui agit. [[Le-Samaritain-qui-s-arrete|L'homme de Shoməřōn]] s'arrête près du [[L-homme-blesse-sur-la-route-de-Yeriḥo|blessé]] que d'autres ont contourné (*Luc* 10:33). Sur dix hommes rendus **tāhōř**, un seul revient tomber aux pieds de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — ==et il était de Shoməřōn== (*Luc* 17:16).
 
 Puis les *Gəvūřōth* la mettent sur la route : à [[Yerushalayim|Yəřūshālayim]], dans toute la [[Yehudah|Yəhūdāh]] ==et en Shoməřōn==, jusqu'au bout de la terre (*Actes des apôtres* 1:8). La parole y est reçue, et [[Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] y descendent (*Actes des apôtres* 8:14).
 

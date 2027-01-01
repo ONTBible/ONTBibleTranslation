@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un homme de [[Shomron|Shoməřōn]] s'approche d'un blessé : « *il banda ses* traumata, *en y versant de l'huile et du vin* » (*Luc* 10:34). Le (*trauma* / τραῦμα) est la plaie, la blessure faite au corps. Ici elle se voit, elle se soigne et elle se panse.
+[[Le-Samaritain-qui-s-arrete|Un homme]] de [[Shomron|Shoməřōn]] s'approche d'[[L-homme-blesse-sur-la-route-de-Yeriḥo|un blessé]] : « *il banda ses* traumata, *en y versant de l'huile et du vin* » (*Luc* 10:34). Le (*trauma* / τραῦμα) est la plaie, la blessure faite au corps. Ici elle se voit, elle se soigne et elle se panse.
 
 Le grec étend le mot à d'autres dégâts : l'avarie d'un navire, ou le coup dur d'une défaite à la guerre. Notre « traumatisme » appartient à la même famille.
 

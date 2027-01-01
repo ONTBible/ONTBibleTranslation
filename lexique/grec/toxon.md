@@ -10,7 +10,7 @@
 
 Une corde tendue, un bois qui plie : le (*toxon* / τόξον) est l'arc. Au pluriel, les Grecs y mettaient aussi les flèches.
 
-L'agneau ouvre le premier sceau, et un cheval blanc paraît, « *et celui qui le montait avait un* toxon, *et une couronne lui fut donnée* » (*Apocalypse* 6:2). Il sort pour vaincre. Aucune flèche n'est nommée, et le cavalier n'a pas de nom.
+L'agneau ouvre le premier sceau, et un cheval blanc paraît, « *et celui qui le montait avait un* toxon, *et une couronne lui fut donnée* » (*Apocalypse* 6:2). Il sort pour vaincre. Aucune flèche n'est nommée, et [[Le-cavalier-au-cheval-blanc|le cavalier]] n'a pas de nom.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend presque toujours (*qèshèth* / קֶשֶׁת | *toxon* / τόξον), 40 fois sur 44. L'hébreu dit aussi *qèshèth* pour l'arc posé dans la nuée après le **mabbūl** (*Genèse* 9:13).
 

@@ -10,7 +10,7 @@
 
 Mettre du levain dans une pâte et la faire lever : c'est ce que dit ce verbe (*zumoō* / ζυμόω), tiré de *zumē*, « levain ». Le grec l'a dit aussi d'un ventre en fermentation.
 
-Le verbe n'a que quatre emplois dans le Nouveau Testament, et ==les quatre disent « tout »==. Dans la parabole de la femme et des trois mesures de farine, racontée deux fois, le levain reste caché « *jusqu'à ce que le tout* ezumōthē » (*Matthieu* 13:33, *Luc* 13:21) : jusqu'à ce que tout ait levé.
+Le verbe n'a que quatre emplois dans le Nouveau Testament, et ==les quatre disent « tout »==. Dans la parabole de [[La-femme-au-levain|la femme]] et des trois mesures de farine, racontée deux fois, le levain reste caché « *jusqu'à ce que le tout* ezumōthē » (*Matthieu* 13:33, *Luc* 13:21) : jusqu'à ce que tout ait levé.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] écrit deux fois la même phrase : « *Un peu de levain* zumoi *toute la pâte* ». Aux Corinthiens, il blâme leur fierté, alors qu'un homme parmi eux devrait être écarté (*1 Corinthiens* 5:6). Aux Galates, il vient de demander qui leur a barré la route, alors qu'ils couraient bien (*Galates* 5:9).
 

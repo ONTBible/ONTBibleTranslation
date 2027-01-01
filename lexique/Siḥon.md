@@ -39,7 +39,7 @@ Trois cents ans plus tard, le **mèlèkh** de [[ʿAmmon|ʿAmmōn]] la réclame. 
 
 ## Un nom que l'on n'oublie pas
 
-On le cite presque toujours avec [[ʿOg|ʿŌg]], le **mèlèkh** du [[Bashan|Bāshān]], battu juste après lui. La nouvelle de leur défaite va loin. À [[Yeriḥo|Yəřīḥō]], [[Raḥav|Řāḥāv]] en parle aux deux espions qu'elle cache (*Josué* 2:10).
+On le cite presque toujours avec [[ʿOg|ʿŌg]], le **mèlèkh** du [[Bashan|Bāshān]], battu juste après lui. La nouvelle de leur défaite va loin. À [[Yeriḥo|Yəřīḥō]], [[Raḥav|Řāḥāv]] en parle aux [[Les-deux-espions-de-Yeriḥo|deux espions]] qu'elle cache (*Josué* 2:10).
 
 Un psaume chante aussi cette victoire. Chaque ligne y finit par le même refrain : le **ḥèsèd** de **YHWH**, sa fidélité, dure toujours (*Psaumes* 136:19).
 

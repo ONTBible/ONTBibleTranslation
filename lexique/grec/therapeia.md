@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Quel est l'intendant digne de confiance, que le maître établira « *sur sa* therapeias, *pour donner la ration de blé au bon moment* » (*Luc* 12:42) ? La (*therapeia* / θεραπεία) désigne là les serviteurs de la maison, tous ensemble.
+Quel est [[Le-serviteur-sage-ou-mauvais|l'intendant digne de confiance]], que le maître établira « *sur sa* therapeias, *pour donner la ration de blé au bon moment* » (*Luc* 12:42) ? La (*therapeia* / θεραπεία) désigne là les serviteurs de la maison, tous ensemble.
 
 C'est d'abord le service, les soins qu'on donne. Les Grecs le disaient des dieux, des parents, des enfants, des bêtes et même des plantes. Le soin du malade n'en est qu'un cas, d'où notre « thérapie ».
 

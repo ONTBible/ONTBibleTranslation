@@ -8,7 +8,7 @@
 
 ### Puisque, vraiment
 
-Un homme va chez son ami au milieu de la nuit et demande trois pains, « epeidē *un ami à moi est arrivé de voyage chez moi, et je n'ai rien à lui servir* » (*Luc* 11:6). Le fait est là, et la demande en découle.
+[[L-ami-qui-demande-trois-pains|Un homme]] va chez [[L-ami-deja-couche|son ami]] au milieu de la nuit et demande trois pains, « epeidē *un ami à moi est arrivé de voyage chez moi, et je n'ai rien à lui servir* » (*Luc* 11:6). Le fait est là, et la demande en découle.
 
 (*epeidē* / ἐπειδή) est le mot *epei*, « puisque », avec *dē*, une petite particule qui appuie. Les deux sont si proches que les éditions du texte hésitent parfois entre eux. *Epei* est le plus courant : 26 emplois contre 10.
 

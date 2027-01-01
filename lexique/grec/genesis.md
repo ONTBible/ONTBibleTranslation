@@ -13,7 +13,7 @@ D'où vient une chose, comment elle est entrée dans l'existence : c'est sa (*ge
 
 *Matthieu* commence ainsi : « *Livre de la* geneseōs *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint, fils de* [[Dawid|Dāwid]], *fils* d'[[ʾAvraham|ʾAvřāhām]] » (*Matthieu* 1:1). La Septante, la traduction grecque de la Bible hébraïque, avait déjà écrit « livre de la *genesis* » en *Genèse* 5:1, là où l'hébreu a « *séfèř tōlədoth ʾādām* », le livre des engendrements d'**ʾādām**. ==Le livre s'ouvre sur la formule des vieilles lignées.== Plus loin, le même mot raconte la naissance elle-même (*Matthieu* 1:18).
 
-La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] en fait deux images. Un homme regarde dans un miroir « *le visage de sa* geneseōs » (*Jacques* 1:23), celui avec lequel il est né. Et la langue enflamme « *la roue de la* geneseōs » (*Jacques* 3:6) : le cours de la vie, ou celui de tout ce qui naît.
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] en fait deux images. [[L-homme-au-miroir|Un homme]] regarde dans un miroir « *le visage de sa* geneseōs » (*Jacques* 1:23), celui avec lequel il est né. Et la langue enflamme « *la roue de la* geneseōs » (*Jacques* 3:6) : le cours de la vie, ou celui de tout ce qui naît.
 
 ## D'où nous le savons
 

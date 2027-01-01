@@ -34,7 +34,7 @@ Avant de mourir, [[Dawid|Dāwid]] parle à son fils [[Shelomoh|Shəlomoh]] de ce
 
 ## Deux esclaves en fuite
 
-Au bout de trois ans, deux de ses esclaves se sauvent à [[Gat|Gath]], chez [[ʾAkhish|ʾĀkhīsh]], le roi de la ville. On lui dit où ils sont. Shimʿī selle son âne, va les chercher et les ramène (*1 Rois* 2:40).
+Au bout de trois ans, [[Les-deux-esclaves-de-Shimʿi|deux de ses esclaves]] se sauvent à [[Gat|Gath]], chez [[ʾAkhish|ʾĀkhīsh]], le roi de la ville. On lui dit où ils sont. Shimʿī selle son âne, va les chercher et les ramène (*1 Rois* 2:40).
 
 [[Shelomoh|Shəlomoh]] l'apprend. Il le fait venir et lui rappelle le serment prêté par **YHWH**, puis tout le **řaʿ**, le mal, qu'il a fait à son père. ==Il donne l'ordre, et Shimʿī est frappé à mort.== Le récit conclut que la royauté est alors solide dans la main de [[Shelomoh|Shəlomoh]] (*1 Rois* 2:46).
 

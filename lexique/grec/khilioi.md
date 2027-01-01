@@ -10,7 +10,7 @@
 
 ### Le nombre
 
-Mille drachmes, mille cavaliers, mille jours : (*khilioi* / χίλιοι) est le nombre, et il s'accorde avec ce qu'il compte. Dans l'Apocalypse, une voix annonce que ses deux témoins parleront en **nəvīʾīm** pendant « khilias *deux cent soixante jours* » (*Apocalypse* 11:3).
+Mille drachmes, mille cavaliers, mille jours : (*khilioi* / χίλιοι) est le nombre, et il s'accorde avec ce qu'il compte. Dans l'Apocalypse, une voix annonce que [[Les-deux-temoins-de-la-vision|ses deux témoins]] parleront en **nəvīʾīm** pendant « khilias *deux cent soixante jours* » (*Apocalypse* 11:3).
 
 Sous ce mot, la Septante, la traduction grecque de la Bible hébraïque, a presque toujours (*ʾèlèf* / אֶלֶף | *khilioi* / χίλιοι) : 159 emplois comparés sur 166.
 

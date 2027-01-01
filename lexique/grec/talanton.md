@@ -18,9 +18,9 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, *talanton* rend
 
 ### Une dette et un dépôt
 
-Les quatorze emplois de ces livres sont tous dans *Matthieu*, dans deux paraboles. Dans la première, on amène à un roi un serviteur « *débiteur de dix mille* talantōn » (*Matthieu* 18:24). Le roi lui remet la dette. L'homme sort et saisit à la gorge un compagnon qui lui doit cent deniers.
+Les quatorze emplois de ces livres sont tous dans *Matthieu*, dans deux paraboles. Dans la première, on amène à [[Le-roi-qui-regle-ses-comptes|un roi]] [[Le-serviteur-sans-pitie|un serviteur]] « *débiteur de dix mille* talantōn » (*Matthieu* 18:24). Le roi lui remet la dette. L'homme sort et saisit à la gorge [[Le-compagnon-qui-doit-cent-deniers|un compagnon]] qui lui doit cent deniers.
 
-Dans la seconde, un homme part en voyage et confie ses biens à ses serviteurs. « *À l'un il donna cinq* talanta, *à un autre deux, à un autre un, à chacun selon sa propre capacité* » (*Matthieu* 25:15). Notre mot « talent » vient de ce mot, mais il désigne aujourd'hui un don naturel. Dans la phrase, la capacité et les *talanta* sont ==deux choses distinctes== : l'une est au serviteur, les autres sont au maître. Le troisième serviteur le dit en rendant le sien, qu'il avait caché dans la terre : « *vois, tu as ce qui est à toi* » (25:25).
+Dans la seconde, [[Le-maitre-des-talents|un homme]] part en voyage et confie ses biens à ses serviteurs. « *À l'un il donna cinq* talanta, *à un autre deux, à un autre un, à chacun selon sa propre capacité* » (*Matthieu* 25:15). Notre mot « talent » vient de ce mot, mais il désigne aujourd'hui un don naturel. Dans la phrase, la capacité et les *talanta* sont ==deux choses distinctes== : l'une est au serviteur, les autres sont au maître. [[Le-serviteur-qui-enterre-son-talent|Le troisième serviteur]] le dit en rendant le sien, qu'il avait caché dans la terre : « *vois, tu as ce qui est à toi* » (25:25).
 
 ## D'où nous le savons
 

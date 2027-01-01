@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Une veuve vient trouver le juge, encore et encore : « Ekdikēson-*moi de mon adversaire* » (*Luc* 18:3). Elle veut qu'on prenne sa cause en main et qu'on lui fasse droit. Le verbe (*ekdikeō* / ἐκδικέω) est bâti sur *dikē*, « la justice, le procès ».
+[[La-veuve-qui-insiste|Une veuve]] vient trouver [[Le-juge-sans-crainte|le juge]], encore et encore : « Ekdikēson-*moi de* [[L-adversaire-de-la-veuve|mon adversaire]] » (*Luc* 18:3). Elle veut qu'on prenne sa cause en main et qu'on lui fasse droit. Le verbe (*ekdikeō* / ἐκδικέω) est bâti sur *dikē*, « la justice, le procès ».
 
 Il a une autre face, plus dure : punir le tort lui-même. Ceux qu'on a égorgés crient vers le Maître : « *Jusques à quand* […] *ne juges-tu pas et n'*ekdikeis-*tu pas notre sang ?* » (*Apocalypse* 6:10). « Venger » ne garde que cette face-là.
 

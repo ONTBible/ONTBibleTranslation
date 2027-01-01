@@ -2,7 +2,7 @@
 
 ## Une vie demandée, une vie promise
 
-La nuit, sur le toit de sa maison, [[Raḥav|Řāḥāv]] parle aux deux hommes d'[[Yisraʾel|YisřāʾÉl]] qu'elle a cachés. Elle demande la vie de son [[Le-pere-de-Raḥav|père]], puis celle de sa mère, de ses frères et de ses sœurs : « *et vous arracherez nos* **nèfèsh** *à la mort* » (*Josué* 2:13). La **nèfèsh**, c'est la vie de quelqu'un.
+La nuit, sur le toit de sa maison, [[Raḥav|Řāḥāv]] parle aux [[Les-deux-espions-de-Yeriḥo|deux hommes]] d'[[Yisraʾel|YisřāʾÉl]] qu'elle a cachés. Elle demande la vie de son [[Le-pere-de-Raḥav|père]], puis celle de sa mère, de ses frères et de ses sœurs : « *et vous arracherez nos* **nèfèsh** *à la mort* » (*Josué* 2:13). La **nèfèsh**, c'est la vie de quelqu'un.
 
 Les deux hommes promettent. Avant de partir, ils nomment à leur tour ceux qu'elle doit réunir chez elle : « *ton père, ta mère, tes frères et toute la maison de ton père* » (*Josué* 2:18). [[Raḥav|Řāḥāv]] attache à la fenêtre le cordon écarlate, comme ils l'ont demandé (*Josué* 2:21).
 

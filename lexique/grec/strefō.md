@@ -19,7 +19,7 @@ Le plus souvent, c'est quelqu'un qui se retourne. Chez *Luc*, les sept emplois d
 
 ### Changer
 
-Ce qui tourne peut devenir autre chose. La Septante, la traduction grecque de la Bible hébraïque, prend *strefō* neuf fois sur seize pour (*hāfakh* / הָפַךְ | *strefō* / στρέφω), « renverser ». C'est le verbe hébreu pour l'eau du fleuve changée en sang (*Exode* 7:17). L'*Apocalypse* reprend l'image pour deux témoins, qui ont pouvoir sur les eaux « *pour les* changer *en sang* » (*Apocalypse* 11:6).
+Ce qui tourne peut devenir autre chose. La Septante, la traduction grecque de la Bible hébraïque, prend *strefō* neuf fois sur seize pour (*hāfakh* / הָפַךְ | *strefō* / στρέφω), « renverser ». C'est le verbe hébreu pour l'eau du fleuve changée en sang (*Exode* 7:17). L'*Apocalypse* reprend l'image pour [[Les-deux-temoins-de-la-vision|deux témoins]], qui ont pouvoir sur les eaux « *pour les* changer *en sang* » (*Apocalypse* 11:6).
 
 On peut se retourner aussi au-dedans. Les pères, au désert, « *se* retournèrent *dans leurs* **lév** *vers* [[Mitsrayim|Mitsřayim]] » (*Actes* 7:39). Et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit aux disciples : « *si vous ne vous* retournez *pas et ne devenez pas comme les petits enfants, vous n'entrerez pas dans le règne des* **shāmayim** » (*Matthieu* 18:3).
 

@@ -31,7 +31,7 @@ Regarde [[Noaḥ]]. Le verset écrit qu'il a trouvé du ḥén. Le verset suivan
 
 ## Le ḥén qui se voit
 
-Le mot a un second visage : ==le charme==, ce qui attire le regard. Une « *pierre de ḥén* » est une pierre précieuse (Proverbes 17:8). Et le poème qui ferme les Proverbes avertit : « *le ḥén est mensonge et la beauté est buée ; la **ʾishshāh** qui a la **yiřʾāh** de **YHWH**, c'est elle qu'on louera* » (Proverbes 31:30).
+Le mot a un second visage : ==le charme==, ce qui attire le regard. Une « *pierre de ḥén* » est une pierre précieuse (Proverbes 17:8). Et le poème qui ferme les Proverbes avertit : « *le ḥén est mensonge et la beauté est buée ;* [[La-ʾeshet-ḥayil|la]] **ʾishshāh** *qui a la **yiřʾāh** de **YHWH**, c'est elle qu'on louera* » (Proverbes 31:30).
 
 Les deux sens se touchent. Dans un cas comme dans l'autre, tout se joue dans l'œil de celui qui regarde.
 

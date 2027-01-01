@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-L'(*ofeilē* / ὀφειλή) est la dette, et plus largement ce qui revient à quelqu'un. Un maître rappelle à son serviteur ce qu'il a effacé : « *Toute cette* ofeilē, *je te l'ai remise, parce que tu m'as supplié* » (*Matthieu* 18:32). Là, c'est une somme.
+L'(*ofeilē* / ὀφειλή) est la dette, et plus largement ce qui revient à quelqu'un. [[Le-roi-qui-regle-ses-comptes|Un maître]] rappelle à [[Le-serviteur-sans-pitie|son serviteur]] ce qu'il a effacé : « *Toute cette* ofeilē, *je te l'ai remise, parce que tu m'as supplié* » (*Matthieu* 18:32). Là, c'est une somme.
 
 Au pluriel, [[Shaʾul-de-Tarsos|Shāʾūl]] élargit : « *Rendez à tous les* ofeilas *: à qui l'impôt, l'impôt ; à qui la taxe, la taxe ; à qui la crainte, la crainte ; à qui l'honneur, l'honneur* » (*Romains* 13:7). La liste commence par l'argent et finit par l'honneur, sous le même mot.
 

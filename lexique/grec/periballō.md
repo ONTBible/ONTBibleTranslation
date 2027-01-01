@@ -20,7 +20,7 @@ On peut s'habiller soi-même, on peut habiller quelqu'un. « *J'étais nu, et v
 
 ### Ce que l'on porte sur soi
 
-Douze emplois sur vingt-trois sont dans l'*Apocalypse*. On y voit une foule en robes blanches (*Apocalypse* 7:9), une femme « peribeblēmenē *du soleil* » (*Apocalypse* 12:1).
+Douze emplois sur vingt-trois sont dans l'*Apocalypse*. On y voit une foule en robes blanches (*Apocalypse* 7:9), [[La-femme-vetue-du-soleil|une femme]] « peribeblēmenē *du soleil* » (*Apocalypse* 12:1).
 
 ### Couvrir
 

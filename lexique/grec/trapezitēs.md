@@ -11,7 +11,7 @@
 
 En grec, le banquier porte le nom de son meuble. *Trapeza*, c'est la table, et aussi celle où l'on change la monnaie. L'homme qui la tient est le (*trapezitēs* / τραπεζίτης) : il change, il garde l'argent, il le fait fructifier.
 
-Dans la parabole, un esclave a enterré l'argent qu'on lui avait confié. Son maître lui répond : « *Il te fallait donc jeter mon argent aux* trapezitais, *et à mon retour j'aurais récupéré ce qui est à moi avec un intérêt* » (*Matthieu* 25:27).
+Dans la parabole, [[Le-serviteur-qui-enterre-son-talent|un esclave]] a enterré l'argent qu'on lui avait confié. [[Le-maitre-des-talents|Son maître]] lui répond : « *Il te fallait donc jeter mon argent aux* trapezitais, *et à mon retour j'aurais récupéré ce qui est à moi avec un intérêt* » (*Matthieu* 25:27).
 
 ## D'où nous le savons
 

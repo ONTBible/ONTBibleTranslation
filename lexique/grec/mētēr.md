@@ -32,7 +32,7 @@ Sur la croix, il dit au disciple qu'il aime : « *Voici ta* mētēr. » Le dis
 
 Les Grecs disaient « mère » de la terre, et souvent de leur patrie. [[Shaʾul-de-Tarsos|Shāʾūl]] parle ainsi d'une ville : « *La* [[Yerushalayim|Yəřūshālayim]] *d'en haut est libre, elle qui est notre* mētēr » (*Galates* 4:26). Il l'oppose à la ville de son temps, qu'il dit esclave « *avec ses enfants* ».
 
-L'*Apocalypse* retourne l'image. Sur le front d'une femme est écrit : « [[Bavel|Bāvèl]] *la grande, la* mētēr *des prostituées et des abominations de* l'**ʾèřèts** » (*Apocalypse* 17:5).
+L'*Apocalypse* retourne l'image. Sur le front d'[[La-grande-prostituee|une femme]] est écrit : « [[Bavel|Bāvèl]] *la grande, la* mētēr *des prostituées et des abominations de* l'**ʾèřèts** » (*Apocalypse* 17:5).
 
 ## D'où nous le savons
 

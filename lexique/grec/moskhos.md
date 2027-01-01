@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Une jeune pousse, d'abord : (*moskhos* / μόσχος) a pu se dire d'un rejeton de plante. Puis d'un petit, enfant ou animal, et surtout du veau. « *Amenez le* moskhon *gras, tuez-le, mangeons et faisons la fête* » (*Luc* 15:23) : un père donne cet ordre parce que son fils est rentré.
+Une jeune pousse, d'abord : (*moskhos* / μόσχος) a pu se dire d'un rejeton de plante. Puis d'un petit, enfant ou animal, et surtout du veau. « *Amenez le* moskhon *gras, tuez-le, mangeons et faisons la fête* » (*Luc* 15:23) : [[Le-pere-des-deux-fils|un père]] donne cet ordre parce que [[Le-fils-qui-part-au-loin|son fils]] est rentré.
 
 ### Plus grand qu'un veau
 

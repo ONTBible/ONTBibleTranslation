@@ -8,7 +8,7 @@
 
 La hache s'appelle *pelekus*. Le verbe qu'on en tire, (*pelekizō* / πελεκίζω), dit ce qu'elle fait : trancher. Les Grecs l'employaient surtout pour ==une tête qu'on coupe==. « Décapiter » dit le résultat ; le verbe grec laisse voir l'outil.
 
-Dans une vision, des trônes sont dressés. L'homme qui la raconte voit aussi « *les* **nèfèsh** *de ceux qui avaient été* pepelekismenōn *à cause du témoignage de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *et à cause du* **dāvāř** d'**ʾĔlohīm** » (*Apocalypse* 20:4). Le verset parle aussi de ceux qui n'ont pas adoré la bête. Ils vécurent, dit-il, et régnèrent avec l'Oint mille ans.
+Dans une vision, des trônes sont dressés. L'homme qui la raconte voit aussi « *les* **nèfèsh** *de ceux qui avaient été* pepelekismenōn *à cause du témoignage de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *et à cause du* **dāvāř** d'**ʾĔlohīm** » (*Apocalypse* 20:4). Le verset parle aussi de ceux qui n'ont pas adoré [[Le-huitieme-roi-de-la-vision|la bête]]. Ils vécurent, dit-il, et régnèrent avec l'Oint mille ans.
 
 ## D'où nous le savons
 

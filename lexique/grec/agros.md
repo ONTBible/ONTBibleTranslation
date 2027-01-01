@@ -26,7 +26,7 @@ Le *sādèh* n'attend pas la charrue. Au début, il a déjà son nom quand « *
 
 ### Ce qu'on cache dans un champ
 
-Un homme trouve un trésor enfoui dans un *agros*. Il le recache, vend tout ce qu'il a « *et achète cet* agros-*là* » (*Matthieu* 13:44). Dans une autre parabole, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] donne lui-même la clé : « l'agros, *c'est le monde* » (*Matthieu* 13:38).
+[[L-homme-au-tresor-cache|Un homme]] trouve un trésor enfoui dans un *agros*. Il le recache, vend tout ce qu'il a « *et achète cet* agros-*là* » (*Matthieu* 13:44). Dans une autre parabole, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] donne lui-même la clé : « l'agros, *c'est le monde* » (*Matthieu* 13:38).
 
 ## D'où nous le savons
 

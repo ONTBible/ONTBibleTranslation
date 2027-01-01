@@ -34,7 +34,7 @@ Ailleurs, il l'applique à lui-même : « *ce n'est plus moi qui* zō, *mais l'
 
 ### Revenir
 
-Un père fait la fête, et il explique pourquoi à l'aîné : « *ton frère que voici était mort, et* ezēsen » (*Luc* 15:32). Le fils n'avait pas cessé de respirer. ==Il était perdu, et on l'a retrouvé.==
+[[Le-pere-des-deux-fils|Un père]] fait la fête, et il explique pourquoi à [[Le-fils-aine-qui-ne-veut-pas-entrer|l'aîné]] : « *ton frère que voici était mort, et* ezēsen » (*Luc* 15:32). [[Le-fils-qui-part-au-loin|Le fils]] n'avait pas cessé de respirer. ==Il était perdu, et on l'a retrouvé.==
 
 ## D'où nous le savons
 

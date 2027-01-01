@@ -14,7 +14,7 @@
 
 Le (*lukhnos* / λύχνος) est la lampe à huile, celle qu'on prend à la main et qu'on pose sur son support. Les Grecs disaient « à l'heure d'allumer les *lukhnoi* » pour dire que la nuit tombait.
 
-Elle sert à chercher. Quelle femme, demande [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], si elle perd une pièce, « *n'allume pas un* lukhnon, *ne balaie pas la maison et ne cherche pas avec soin ?* » (*Luc* 15:8). Elle sert aussi à attendre le matin : la parole des **nəvīʾīm** est « *comme un* lukhnō *qui brille dans un lieu obscur, jusqu'à ce que le jour paraisse* » (*2 Pierre* 1:19). ==La lampe vaut pour le temps de la nuit.==
+Elle sert à chercher. [[La-femme-aux-dix-drachmes|Quelle femme]], demande [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], si elle perd une pièce, « *n'allume pas un* lukhnon, *ne balaie pas la maison et ne cherche pas avec soin ?* » (*Luc* 15:8). Elle sert aussi à attendre le matin : la parole des **nəvīʾīm** est « *comme un* lukhnō *qui brille dans un lieu obscur, jusqu'à ce que le jour paraisse* » (*2 Pierre* 1:19). ==La lampe vaut pour le temps de la nuit.==
 
 ### *Néř*
 

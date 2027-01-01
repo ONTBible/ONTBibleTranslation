@@ -23,7 +23,7 @@ Il le dit aussi de lui-même, devant des gens restés trois jours avec lui : «�
 
 ### Trois hommes dans des histoires
 
-Les trois autres emplois sont dans des paraboles. Un maître remet sa dette à un serviteur (*Matthieu* 18:27). Un homme de [[Shomron|Shoməřōn]] voit un blessé, et il s'approche (*Luc* 10:33). Un père aperçoit son fils qui revient : « *comme il était encore loin, son père le vit et* esplankhnisthē, *et courant, il se jeta à son cou* » (*Luc* 15:20).
+Les trois autres emplois sont dans des paraboles. [[Le-roi-qui-regle-ses-comptes|Un maître]] remet sa dette à [[Le-serviteur-sans-pitie|un serviteur]] (*Matthieu* 18:27). [[Le-Samaritain-qui-s-arrete|Un homme]] de [[Shomron|Shoməřōn]] voit [[L-homme-blesse-sur-la-route-de-Yeriḥo|un blessé]], et il s'approche (*Luc* 10:33). [[Le-pere-des-deux-fils|Un père]] aperçoit [[Le-fils-qui-part-au-loin|son fils]] qui revient : « *comme il était encore loin, son père le vit et* esplankhnisthē, *et courant, il se jeta à son cou* » (*Luc* 15:20).
 
 ## D'où nous le savons
 

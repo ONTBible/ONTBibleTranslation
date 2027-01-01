@@ -8,7 +8,7 @@
 
 Le verbe est fait de « à travers » et de « jeter ». On jette une chose de l'autre côté. Puis on jette quelqu'un contre un autre : (*diaballō* / διαβάλλω), c'est brouiller deux personnes, perdre quelqu'un de réputation, l'accuser. De la même famille vient *diabolos*, l'accusateur.
 
-Dans une parabole, un homme riche a un gérant, « *et celui-ci* dieblēthē *auprès de lui comme dilapidant ses biens* » (*Luc* 16:1). Abbott-Smith entend dans ce verbe une accusation fausse ou malveillante. Le récit, lui, ne dit pas qui a parlé, ni si c'était vrai.
+Dans une parabole, [[Le-riche-a-l-intendant|un homme riche]] a [[L-intendant-habile|un gérant]], « *et celui-ci* dieblēthē *auprès de lui comme dilapidant ses biens* » (*Luc* 16:1). Abbott-Smith entend dans ce verbe une accusation fausse ou malveillante. Le récit, lui, ne dit pas qui a parlé, ni si c'était vrai.
 
 ## D'où nous le savons
 

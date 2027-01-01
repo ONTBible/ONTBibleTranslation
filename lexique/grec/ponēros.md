@@ -13,7 +13,7 @@
 
 « *L'arbre gâté fait des fruits* ponērous » (*Matthieu* 7:17). Personne ne reproche une faute à un fruit. Il est mauvais parce qu'==il ne vaut rien== comme fruit. Le mot (*ponēros* / πονηρός) vient de la peine, *ponos*. Les Grecs l'ont dit d'abord de celui que les travaux accablent, puis de ce qui est en piteux état : un chien, un petit cheval, une nourriture malsaine. La méchanceté est venue ensuite.
 
-L'œil aussi peut être *ponēros*. Alors tout le corps est dans le noir (*Matthieu* 6:23). Dans la parabole des ouvriers, le maître a payé autant les derniers venus que les premiers. À l'un de ceux qui grognent, il demande : « *Ton œil est-il* ponēros *parce que moi, je suis* **tōv** *?* » (*Matthieu* 20:15).
+L'œil aussi peut être *ponēros*. Alors tout le corps est dans le noir (*Matthieu* 6:23). Dans la parabole des ouvriers, [[Le-maitre-de-la-vigne-aux-ouvriers|le maître]] a payé autant les derniers venus que les premiers. À [[L-ouvrier-qui-murmure|l'un de ceux qui grognent]], il demande : « *Ton œil est-il* ponēros *parce que moi, je suis* **tōv** *?* » (*Matthieu* 20:15).
 
 ### Le mot hébreu
 
@@ -21,7 +21,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie 198 fois s
 
 ### Le mauvais, ou le mal ?
 
-Avec l'article, le mot peut désigner quelqu'un : *ho ponēros*, le mauvais. Dans l'explication du semeur, il vient et arrache ce qui a été semé dans le **lév** (*Matthieu* 13:19). Là, aucun doute, c'est quelqu'un qui agit.
+Avec l'article, le mot peut désigner quelqu'un : *ho ponēros*, le mauvais. Dans l'explication du [[Le-semeur|semeur]], il vient et arrache ce qui a été semé dans le **lév** (*Matthieu* 13:19). Là, aucun doute, c'est quelqu'un qui agit.
 
 La prière est moins claire : « *délivre-nous du* ponērou » (*Matthieu* 6:13). À cette forme, le grec écrit pareil « le mauvais » et « le mal ». On en discute, et ==la phrase ne tranche pas==. Il en va de même pour ce qui, dans une parole, dépasse le oui et le non, et qui vient « *du* ponērou » (*Matthieu* 5:37).
 

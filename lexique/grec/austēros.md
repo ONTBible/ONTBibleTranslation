@@ -13,7 +13,7 @@ Une gorgée de vin sec, et la bouche se resserre. Le Grec appelle ce vin (*aust�
 
 Notre « austère » en vient, mais il fait penser à une vie sans plaisirs. Ici, il s'agit de comptes à rendre.
 
-Dans une parabole, un serviteur rapporte à son maître l'argent reçu, qu'il a gardé dans un linge. Il s'explique : « *Je te craignais, car tu es un homme* austēros *: tu prends ce que tu n'as pas déposé et tu moissonnes ce que tu n'as pas semé* » (*Luc* 19:21).
+Dans une parabole, [[Le-serviteur-a-la-mine-dans-un-linge|un serviteur]] rapporte à [[L-homme-bien-ne-qui-va-chercher-un-royaume|son maître]] l'argent reçu, qu'il a gardé dans un linge. Il s'explique : « *Je te craignais, car tu es un homme* austēros *: tu prends ce que tu n'as pas déposé et tu moissonnes ce que tu n'as pas semé* » (*Luc* 19:21).
 
 Le maître reprend le mot tel quel : « *Tu savais que moi, je suis un homme* austēros » (*Luc* 19:22). Il juge le serviteur sur ses propres paroles, et lui demande pourquoi l'argent n'a pas été placé.
 

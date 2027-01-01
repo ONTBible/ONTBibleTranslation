@@ -14,7 +14,7 @@ On partage une chose en deux parts égales : chacune est la moitié, (*hēmisus*
 
 Deux hommes promettent une moitié. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] jure à une jeune fille qui vient de danser : « *Tout ce que tu me demanderas, je te le donnerai, jusqu'à* hēmisous *de mon royaume* » (*Marc* 6:23). [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]], lui, donne : « *Voici* ta hēmisia *de mes biens, Seigneur, je les donne aux pauvres* » (*Luc* 19:8).
 
-Dans l'Apocalypse, le mot coupe le temps. Deux morts restent sans tombeau « *trois jours et* hēmisu » (*Apocalypse* 11:9).
+Dans l'Apocalypse, le mot coupe le temps. [[Les-deux-temoins-de-la-vision|Deux morts]] restent sans tombeau « *trois jours et* hēmisu » (*Apocalypse* 11:9).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour (*ḥătsī* / חֲצִי | *hēmisus* / ἥμισυς), « la moitié », dans 77 cas sur 90. Les treize autres rendent *maḥătsīth*, un mot de même sens.
 

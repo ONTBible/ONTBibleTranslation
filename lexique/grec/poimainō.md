@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un serviteur rentre du champ. Il labourait, ou bien il gardait les bêtes : *poimainonta* (*Luc* 17:7). (*poimainō* / ποιμαίνω), c'est faire tout le travail du berger, le *poimēn* : mener les bêtes et veiller sur elles. Son voisin *boskō* ne dit que la nourriture. Une question rappelle que le berger en vit : « *Qui* poimainei *un troupeau et ne mange pas du lait du troupeau ?* » (*1 Corinthiens* 9:7).
+[[Le-serviteur-revenu-des-champs|Un serviteur]] rentre du champ. Il labourait, ou bien il gardait les bêtes : *poimainonta* (*Luc* 17:7). (*poimainō* / ποιμαίνω), c'est faire tout le travail du berger, le *poimēn* : mener les bêtes et veiller sur elles. Son voisin *boskō* ne dit que la nourriture. Une question rappelle que le berger en vit : « *Qui* poimainei *un troupeau et ne mange pas du lait du troupeau ?* » (*1 Corinthiens* 9:7).
 
 ### Gouverner
 

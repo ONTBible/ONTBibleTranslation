@@ -13,7 +13,7 @@ En grec ancien, c'est un élan : la charge des soldats, le battement des ailes, 
 
 Ici, il n'y a que des rues. À [[Dammeseq|Dammèsèq]], le Seigneur envoie [[Ḥananyah-de-Dammaseq|ḤănanYāh]] dans « *la* rumē *appelée Droite* » (*Actes* 9:11). Quand la porte de fer s'ouvre devant [[Kefaʾ|Kéfāʾ]], le **malʾākh** et lui avancent d'une seule *rumē*, et le **malʾākh** le quitte (*Actes* 12:10).
 
-Dans une parabole, un maître dont les invités ne viennent pas dit à son serviteur : « *Sors vite dans les places et les* rumas *de la ville* » (*Luc* 14:21). Après les places, viennent donc les passages étroits. Le serviteur doit en ramener les pauvres, les estropiés, les aveugles et les boiteux.
+Dans une parabole, [[L-homme-au-grand-repas|un maître]] dont les invités ne viennent pas dit à [[Le-serviteur-du-grand-repas|son serviteur]] : « *Sors vite dans les places et les* rumas *de la ville* » (*Luc* 14:21). Après les places, viennent donc les passages étroits. Le serviteur doit en ramener les pauvres, les estropiés, les aveugles et les boiteux.
 
 ## D'où nous le savons
 

@@ -11,7 +11,7 @@
 
 ### Toi, fais pareil
 
-La parabole est finie. Lequel des trois a été le prochain de l'homme tombé aux mains des bandits ? « *Celui qui a eu pitié de lui* », répond le spécialiste de la *Tōřāh* qui l'interrogeait. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit alors : « *Va, et toi aussi, fais* homoiōs » (*Luc* 10:37).
+La parabole est finie. Lequel des trois a été le prochain de [[L-homme-blesse-sur-la-route-de-Yeriḥo|l'homme tombé aux mains des bandits]] ? « *Celui qui a eu pitié de lui* », répond le spécialiste de la *Tōřāh* qui l'interrogeait. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit alors : « *Va, et toi aussi, fais* homoiōs » (*Luc* 10:37).
 
 L'adverbe (*homoiōs* / ὁμοίως) vient de *homoios*, « pareil » : de la même façon, également. *Luc* l'emploie le plus, 11 fois sur 31, et plusieurs fois avec le verbe « faire ». [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] veut que celui qui a deux tuniques partage avec celui qui n'en a pas, et « *que celui qui a de quoi manger fasse* homoiōs » (*Luc* 3:11). Ou encore : « *Comme vous voulez que les hommes fassent pour vous, faites pour eux* homoiōs » (*Luc* 6:31).
 

@@ -17,13 +17,13 @@ Dans la Septante, trois emplois seulement ont pu être comparés. Deux fois, l'h
 
 ### Le roi et ses invités
 
-*Matthieu* a 9 des 16 emplois. Dans une parabole, un roi « *fit des* gamous *pour son fils* » (*Matthieu* 22:2). Les invités refusent. Le roi fait venir ceux qu'on trouve sur les routes, et la salle se remplit. On attend pourtant d'eux « *un vêtement de* gamou » : un homme qui n'en porte pas est interrogé, et reste muet (*Matthieu* 22:11-12).
+*Matthieu* a 9 des 16 emplois. Dans une parabole, [[Le-roi-des-noces|un roi]] « *fit des* gamous *pour son fils* » (*Matthieu* 22:2). Les invités refusent. Le roi fait venir ceux qu'on trouve sur les routes, et la salle se remplit. On attend pourtant d'eux « *un vêtement de* gamou » : [[L-homme-sans-habit-de-noces|un homme qui n'en porte pas]] est interrogé, et reste muet (*Matthieu* 22:11-12).
 
 ### Le mariage lui-même
 
 Une fois, le mot parle de la vie commune après la fête : « *Que le* gamos *soit honoré de tous* » (*Hébreux* 13:4). La phrase grecque n'a pas de verbe, et l'on peut lire aussi : « est honoré ».
 
-L'*Apocalypse* annonce une autre noce : « *il est venu, le* gamos *de l'agneau, et sa femme s'est préparée* » (*Apocalypse* 19:7).
+L'*Apocalypse* annonce une autre noce : « *il est venu, le* gamos *de l'agneau, et* [[L-epouse-de-l-agneau|sa femme]] *s'est préparée* » (*Apocalypse* 19:7).
 
 ## D'où nous le savons
 

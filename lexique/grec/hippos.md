@@ -15,7 +15,7 @@
 
 ### Quatre couleurs
 
-Quatre sceaux s'ouvrent, quatre chevaux sortent. Le premier est blanc, et son cavalier tient un arc (*Apocalypse* 6:2). Le deuxième est rouge comme le feu, et il lui est donné d'ôter le **shālōm** de l'**ʾèřèts** (*Apocalypse* 6:4). Le troisième est noir ; son cavalier a une balance à la main (*Apocalypse* 6:5). Le dernier est *khlōros*, vert pâle, et celui qui le monte s'appelle la Mort (*Apocalypse* 6:8).
+Quatre sceaux s'ouvrent, quatre chevaux sortent. Le premier est blanc, et [[Le-cavalier-au-cheval-blanc|son cavalier]] tient un arc (*Apocalypse* 6:2). Le deuxième est rouge comme le feu, et il [[Le-cavalier-au-cheval-roux|lui]] est donné d'ôter le **shālōm** de l'**ʾèřèts** (*Apocalypse* 6:4). Le troisième est noir ; [[Le-cavalier-au-cheval-noir|son cavalier]] a une balance à la main (*Apocalypse* 6:5). Le dernier est *khlōros*, vert pâle, et [[Le-cavalier-au-cheval-verdatre|celui qui le monte]] s'appelle la Mort (*Apocalypse* 6:8).
 
 Plus loin, un autre cheval blanc paraît dans le **shāmayim** ouvert. Son cavalier « *juge et combat avec* **tsədāqāh** » (*Apocalypse* 19:11).
 

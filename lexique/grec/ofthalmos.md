@@ -23,7 +23,7 @@ Il a gardé en revanche des tournures. En hébreu, on « lève les yeux » ava
 
 Parmi ce qui sort de l'homme, une liste met, entre la débauche et l'injure, un « ofthalmos *mauvais* » (*Marc* 7:22). Ce n'est pas un œil malade. Les Proverbes parlent de l'homme « **řaʿ** *d'œil* », qui court après la richesse (*Proverbes* 28:22). C'est ==l'œil qui regarde de travers ce que l'autre reçoit==.
 
-Un maître vient de payer autant les derniers ouvriers que les premiers. Il demande à l'un de ceux qui protestent : « *ton* ofthalmos *est-il mauvais parce que moi, je suis bon ?* » (*Matthieu* 20:15).
+[[Le-maitre-de-la-vigne-aux-ouvriers|Un maître]] vient de payer autant les derniers ouvriers que les premiers. Il demande à [[L-ouvrier-qui-murmure|l'un de ceux qui protestent]] : « *ton* ofthalmos *est-il mauvais parce que moi, je suis bon ?* » (*Matthieu* 20:15).
 
 ### Voir de ses yeux
 

@@ -14,7 +14,7 @@ Le sens propre reste dans une loi sur le bœuf qui foule le grain : « *Tu ne* 
 
 Partout ailleurs, on muselle autre chose qu'un animal. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à une **řūaḥ** impure : « Fimōthēti, *et sors de lui* » (*Marc* 1:25). Il parle de même à la mer démontée : « *Tais-toi,* pefimōso » (*Marc* 4:39). ==« Sois muselée » : l'ordre traite la mer comme une bête.==
 
-Dans une parabole, un homme est entré aux noces sans l'habit de fête. Le roi lui demande comment, « *et lui* efimōthē » (*Matthieu* 22:12). Il resta sans un mot.
+Dans une parabole, [[L-homme-sans-habit-de-noces|un homme]] est entré aux noces sans l'habit de fête. [[Le-roi-des-noces|Le roi]] lui demande comment, « *et lui* efimōthē » (*Matthieu* 22:12). Il resta sans un mot.
 
 ## D'où nous le savons
 

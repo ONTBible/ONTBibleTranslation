@@ -11,7 +11,7 @@
 
 ### Faire venir près de soi
 
-Un maître fait venir son serviteur, et le serviteur doit répondre de ce qu'il a fait (*Matthieu* 18:32). Appeler quelqu'un à soi, c'est (*proskaleomai* / προσκαλέομαι), de *pros*, « vers », et *kaleō*, « appeler ». La forme du verbe indique que celui qui appelle le fait pour lui-même. Chez les Grecs, on appelle ainsi quelqu'un à l'aide, et un accusateur cite son adversaire devant le tribunal.
+[[Le-roi-qui-regle-ses-comptes|Un maître]] fait venir [[Le-serviteur-sans-pitie|son serviteur]], et le serviteur doit répondre de ce qu'il a fait (*Matthieu* 18:32). Appeler quelqu'un à soi, c'est (*proskaleomai* / προσκαλέομαι), de *pros*, « vers », et *kaleō*, « appeler ». La forme du verbe indique que celui qui appelle le fait pour lui-même. Chez les Grecs, on appelle ainsi quelqu'un à l'aide, et un accusateur cite son adversaire devant le tribunal.
 
 ### Les Douze, la foule, les anciens
 

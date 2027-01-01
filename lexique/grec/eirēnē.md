@@ -10,7 +10,7 @@
 
 ### La paix qu'on signe
 
-Un roi voit venir une armée deux fois plus forte que la sienne. Il envoie des messagers, de loin encore, « *demander ce qui mène à* l'eirēnēn » (*Luc* 14:32). Voilà l'(*eirēnē* / εἰρήνη) des Grecs : ==le contraire de la guerre==. On la conclut, on la garde, on la rompt. Le mot nomme aussi le traité. Une déesse porte ce nom, Eirēnē, fille de [[Zeus]] et de Thémis.
+[[Le-roi-qui-compte-ses-soldats|Un roi]] voit venir une armée deux fois plus forte que la sienne. Il envoie des messagers, de loin encore, « *demander ce qui mène à* l'eirēnēn » (*Luc* 14:32). Voilà l'(*eirēnē* / εἰρήνη) des Grecs : ==le contraire de la guerre==. On la conclut, on la garde, on la rompt. Le mot nomme aussi le traité. Une déesse porte ce nom, Eirēnē, fille de [[Zeus]] et de Thémis.
 
 ### Le *shālōm* sous le mot
 

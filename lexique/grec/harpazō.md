@@ -12,7 +12,7 @@ La faute probable est de taire le *h*, comme en français : *ar-pa-zo*. Le grec 
 
 ### Le verbe du loup
 
-Un enclos à flanc de colline, le soir. Le berger payé voit venir le loup, laisse les brebis et s'enfuit — « *et le loup les saisit* » (*kai ho lukos harpazei auta* / καὶ ὁ λύκος ἁρπάζει αὐτὰ), *Jean* 10:12. Le verbe dit ==une prise brusque et par force==. Les Harpies, dans le récit grec, sont celles qui arrachent.
+Un enclos à flanc de colline, le soir. [[Le-mercenaire-qui-fuit-le-loup|Le berger payé]] voit venir le loup, laisse les brebis et s'enfuit — « *et le loup les saisit* » (*kai ho lukos harpazei auta* / καὶ ὁ λύκος ἁρπάζει αὐτὰ), *Jean* 10:12. Le verbe dit ==une prise brusque et par force==. Les Harpies, dans le récit grec, sont celles qui arrachent.
 
 Dans la Septante, il répond surtout à trois verbes hébreux : *tāřaf*, déchirer une proie (10 fois), *gāzal*, dépouiller (9 fois), *ḥātaf*, happer (3 fois). Devant la tunique tachée de sang, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dit : « *déchirer, Yōséf a été déchiré* » (*tāřof tořaf Yōséf* / טָרֹף טֹרַף יוֹסֵף), *Genèse* 37:33. Un psaume montre l'homme qui guette comme un lion « *pour happer le **ʿānī*** » (*yèʾĕřov la-ḥătōf ʿānī* / יֶאֱרֹב לַחֲטוֹף עָנִי), *Psaumes* 10:9. Le premier des trois donne la paire (*tāřaf* / טָרַף | *harpazō* / ἁρπάζω). ==Dans la Septante, c'est un verbe de prédateur.==
 

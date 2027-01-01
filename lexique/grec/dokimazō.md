@@ -8,7 +8,7 @@
 
 ### Le métal au feu
 
-On chauffe l'or pour savoir s'il est bon. (*dokimazō* / δοκιμάζω), c'est cet essai. On essaie de même une teinture de pourpre, un médecin, un candidat à une charge. Dans une parabole, un invité s'excuse : il vient d'acheter cinq paires de bœufs, et il va les *dokimasai* (*Luc* 14:19).
+On chauffe l'or pour savoir s'il est bon. (*dokimazō* / δοκιμάζω), c'est cet essai. On essaie de même une teinture de pourpre, un médecin, un candidat à une charge. Dans une parabole, [[L-invite-qui-a-achete-des-boeufs|un invité]] s'excuse : il vient d'acheter cinq paires de bœufs, et il va les *dokimasai* (*Luc* 14:19).
 
 Le verbe a deux temps, et le grec les tient ensemble : ==mettre à l'essai, puis juger bon==. Le français doit choisir. Des hommes « *n'ont pas* edokimasan » de garder **ʾĔlohīm** dans leur connaissance (*Romains* 1:28) : on traduit qu'ils ne l'ont pas jugé bon.
 

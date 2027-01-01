@@ -20,7 +20,7 @@ La Septante l'emploie pour l'hébreu du lointain : 20 fois sur 30 pour (*řāḥ
 
 On a arrêté [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Kefaʾ|Kéfāʾ]] le suit « *de* makrothen, *jusqu'à la cour du* **kohén gādōl** » (*Matthieu* 26:58). Plus tard, des **nāshīm** venues du [[Galil|Gālīl]] regardent, elles aussi, « *de* makrothen » (*Matthieu* 27:55).
 
-Dans une parabole, un collecteur de taxes se tient *makrothen* et ne veut pas même lever les yeux (*Luc* 18:13). Et quand [[Bavel|Bāvèl]] brûle, les rois restent « *debout de* makrothen, *par crainte de son tourment* » (*Apocalypse* 18:10).
+Dans une parabole, [[Le-collecteur-d-impots-qui-prie-au-Temple|un collecteur de taxes]] se tient *makrothen* et ne veut pas même lever les yeux (*Luc* 18:13). Et quand [[Bavel|Bāvèl]] brûle, les rois restent « *debout de* makrothen, *par crainte de son tourment* » (*Apocalypse* 18:10).
 
 ### Celui qui accourt
 

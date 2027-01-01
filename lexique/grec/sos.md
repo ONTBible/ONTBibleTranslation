@@ -16,7 +16,7 @@
 
 ### Le tien, les tiens
 
-Sans nom derrière lui, le mot tient tout seul. *To son*, c'est ton bien : « *prends* to son *et va-t'en* », dit le maître de la vigne (*Matthieu* 20:14). *Hoi soi*, ce sont tes proches, ceux de ta maison (*Marc* 5:19).
+Sans nom derrière lui, le mot tient tout seul. *To son*, c'est ton bien : « *prends* to son *et va-t'en* », dit [[Le-maitre-de-la-vigne-aux-ouvriers|le maître de la vigne]] (*Matthieu* 20:14). *Hoi soi*, ce sont tes proches, ceux de ta maison (*Marc* 5:19).
 
 ### À moi, à toi
 

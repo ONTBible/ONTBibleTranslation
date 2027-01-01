@@ -23,7 +23,7 @@ Quand il a fallu mettre en grec le domaine où descendent les morts, les traduct
 
 On y descend. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à [[Kefar-Naḥum|Kəfař-Naḥūm]] : « *jusqu'au* hadou *tu descendras* » (*Matthieu* 11:23), à l'opposé du **shāmayim**. Il a des portes (*Matthieu* 16:18) et des clés, que tient celui qui a été mort et qui vit (*Apocalypse* 1:18).
 
-Un récit y montre un riche dans les tourments, qui voit [[ʾAvraham|ʾAvřāhām]] de loin (*Luc* 16:23). L'*Apocalypse* en refait presque un personnage : il suit la mort (6:8), rend ses morts, puis il est jeté avec elle dans l'étang de feu (20:13-14).
+Un récit y montre [[Le-riche-a-la-porte-d-ʾElʿazar|un riche]] dans les tourments, qui voit [[ʾAvraham|ʾAvřāhām]] de loin (*Luc* 16:23). L'*Apocalypse* en refait presque un personnage : il suit [[Le-cavalier-au-cheval-verdatre|la mort]] (6:8), rend ses morts, puis il est jeté avec elle dans l'étang de feu (20:13-14).
 
 ## D'où nous le savons
 

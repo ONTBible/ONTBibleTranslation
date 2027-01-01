@@ -11,7 +11,7 @@
 
 Devant une tâche, l'un se lance, l'autre recule. Le second est (*oknēros* / ὀκνηρός), de la famille du verbe *okneō*, « hésiter ». Le mot va de la timidité à la paresse, et il n'est pas toujours facile de dire où l'on se trouve.
 
-Un esclave a caché en terre l'argent reçu. Son maître l'appelle « *esclave mauvais et* oknēre » (*Matthieu* 25:26). « Paresseux », traduit-on. Mais l'homme vient de dire qu'il a eu peur : ==les deux sens se touchent==.
+[[Le-serviteur-qui-enterre-son-talent|Un esclave]] a caché en terre l'argent reçu. [[Le-maitre-des-talents|Son maître]] l'appelle « *esclave mauvais et* oknēre » (*Matthieu* 25:26). « Paresseux », traduit-on. Mais l'homme vient de dire qu'il a eu peur : ==les deux sens se touchent==.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] demande à ceux de [[Rome|Rōmē]] d'être « *pour l'empressement, non pas* oknēroi » (*Romains* 12:11).
 

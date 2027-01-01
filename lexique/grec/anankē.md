@@ -8,7 +8,7 @@
 
 ### Ce qui ne laisse pas le choix
 
-Un homme s'excuse de ne pas venir au festin : « *J'ai acheté un champ, et j'ai* anankē *de sortir le voir* » (*Luc* 14:18). L'(*anankē* / ἀνάγκη) est la force qui oblige. Ici l'homme l'invoque un peu vite. Ailleurs, elle pèse pour de bon : « *une* anankē *est posée sur moi* », dit [[Shaʾul-de-Tarsos|Shāʾūl]] de l'annonce qu'il porte (*1 Corinthiens* 9:16).
+[[L-invite-qui-a-achete-un-champ|Un homme]] s'excuse de ne pas venir au festin : « *J'ai acheté un champ, et j'ai* anankē *de sortir le voir* » (*Luc* 14:18). L'(*anankē* / ἀνάγκη) est la force qui oblige. Ici l'homme l'invoque un peu vite. Ailleurs, elle pèse pour de bon : « *une* anankē *est posée sur moi* », dit [[Shaʾul-de-Tarsos|Shāʾūl]] de l'annonce qu'il porte (*1 Corinthiens* 9:16).
 
 Chez les Grecs, le mot va loin. Il nomme les lois de la nature, le destin, et les poètes en font un personnage. Il désigne aussi la contrainte exercée par un maître, jusqu'à la torture.
 

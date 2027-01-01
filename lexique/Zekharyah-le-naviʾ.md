@@ -21,7 +21,7 @@ La Bible hébraïque donne ce **shém** à ==beaucoup d'hommes== : des portiers,
 
 Il parle ==la deuxième année de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]==, au huitième mois, deux mois après [[Ḥaggai|Ḥaggay]], pour que la maison de **YHWH** soit rebâtie (*Zacharie* 1:1 ; *Esdras* 5:1). Les deux sont nommés ensemble, et le chantier avance ==par la parole de [[Ḥaggai|Ḥaggay]] et de ZəkhařYāh== (*Esdras* 6:14).
 
-Ses premières paroles appellent au retour : « *revenez vers moi, et je reviendrai vers vous* » (*Zacharie* 1:3). Puis viennent ==des visions de nuit== : « *j'ai vu cette nuit* » — un homme à cheval entre les myrtes, des cornes, des forgerons, un homme au cordeau qui veut mesurer [[Yerushalayim|Yəřūshālayim]] (*Zacharie* 1-2). Et à chaque fois quelqu'un les lui explique : ==le **malʾākh** qui parle en moi== (*Zacharie* 1:9).
+Ses premières paroles appellent au retour : « *revenez vers moi, et je reviendrai vers vous* » (*Zacharie* 1:3). Puis viennent ==des visions de nuit== : « *j'ai vu cette nuit* » — un homme à cheval entre les myrtes, des cornes, des forgerons, [[L-homme-au-cordeau|un homme au cordeau]] qui veut mesurer [[Yerushalayim|Yəřūshālayim]] (*Zacharie* 1-2). Et à chaque fois quelqu'un les lui explique : ==le **malʾākh** qui parle en moi== (*Zacharie* 1:9).
 
 Il voit le **kohén gādōl** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] debout devant le **malʾākh** de **YHWH**, avec des vêtements souillés, ==et **ha-sātān** debout à sa droite pour l'accuser== (*Zacharie* 3:1). On lui ôte ses vêtements, on lui en donne de propres.
 

@@ -12,7 +12,7 @@ Ouvrir la terre avec une charrue : (*arotriaō* / ἀροτριάω), labourer. 
 
 La Septante, la traduction grecque de la Bible hébraïque, l'a mis dans la règle qui interdit de labourer avec un bœuf et un âne ensemble (*Deutéronome* 22:10). L'hébreu y a *ḥāřash*. On n'a que cinq emplois à comparer, dont quatre pour ce verbe.
 
-Dans le Nouveau Testament, c'est le travail d'un esclave, qui rentre du champ et ne se met pas à table le premier (*Luc* 17:7). [[Shaʾul-de-Tarsos|Shāʾūl]], lui, vient de citer la *Tōřāh* sur le bœuf qui bat le grain, qu'on ne doit pas museler. Il y lit une parole pour ceux qui annoncent : « *c'est dans l'espérance que celui qui laboure doit* arotrian » (*1 Corinthiens* 9:10). Celui qui bat le grain, ajoute-t-il, espère en avoir sa part.
+Dans le Nouveau Testament, c'est le travail d'[[Le-serviteur-revenu-des-champs|un esclave]], qui rentre du champ et ne se met pas à table le premier (*Luc* 17:7). [[Shaʾul-de-Tarsos|Shāʾūl]], lui, vient de citer la *Tōřāh* sur le bœuf qui bat le grain, qu'on ne doit pas museler. Il y lit une parole pour ceux qui annoncent : « *c'est dans l'espérance que celui qui laboure doit* arotrian » (*1 Corinthiens* 9:10). Celui qui bat le grain, ajoute-t-il, espère en avoir sa part.
 
 ## D'où nous le savons
 

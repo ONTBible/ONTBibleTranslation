@@ -1,6 +1,6 @@
 # Une fiche par personne — décision de l'auteur, rappelée le 16 décembre 2026
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Une fiche par personne — décision de l'auteur, rappelée le 16 décembre 2026 », partie 1. Empreinte de la section : `9f7d02427d236d15`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « Une fiche par personne — décision de l'auteur, rappelée le 16 décembre 2026 », partie 1. Empreinte de la section : `78b7e4dc7f8cabdb`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Ses mots :** *« c'est une fiche par personne, c'est déjà une question qu'on a
 eu l'occasion d'aborder à Ḥanokh »*. Le précédent date de l'ouverture de la

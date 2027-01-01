@@ -12,7 +12,7 @@
 
 [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] envoie les mages à [[Beit-Leḥem|Béth Lèḥèm]] chercher l'enfant : « epan *vous l'aurez trouvé, annoncez-le-moi* » (*Matthieu* 2:8). Il faut d'abord trouver, puis prévenir.
 
-Les deux autres emplois sont dans le même chapitre de *Luc*. À chaque fois, un premier « quand », *hotan*, pose une situation, et *epan* amène son contraire. Quand un homme fort garde sa cour, ses biens sont en paix ; « epan *un plus fort que lui survient et le vainc* », il lui prend ses armes (*Luc* 11:22). Quand l'œil est simple, le corps est dans la lumière ; « epan *il est mauvais, ton corps aussi est dans les ténèbres* » (*Luc* 11:34).
+Les deux autres emplois sont dans le même chapitre de *Luc*. À chaque fois, un premier « quand », *hotan*, pose une situation, et *epan* amène son contraire. Quand [[L-homme-fort-que-l-on-lie|un homme fort]] garde sa cour, ses biens sont en paix ; « epan *un plus fort que lui survient et le vainc* », il lui prend ses armes (*Luc* 11:22). Quand l'œil est simple, le corps est dans la lumière ; « epan *il est mauvais, ton corps aussi est dans les ténèbres* » (*Luc* 11:34).
 
 ## D'où nous le savons
 

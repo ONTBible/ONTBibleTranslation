@@ -15,7 +15,7 @@ La Septante, la traduction grecque de la Bible hébraïque, le met sur deux verb
 
 *Apocalypse* 18 annonce la chute d'une autre ville, [[Bavel|Bāvèl]], et quatre des cinq emplois sont là. « *Les* emporoi *de la* **ʾèřèts** *pleurent et sont en deuil sur elle, parce que leur cargaison, personne ne l'achète plus* » (*Apocalypse* 18:11).
 
-Le cinquième est seul et cherche « *de belles perles* » (*Matthieu* 13:45). Il en trouve une, et il vend tout ce qu'il a pour l'acheter.
+[[Le-marchand-de-perles|Le cinquième]] est seul et cherche « *de belles perles* » (*Matthieu* 13:45). Il en trouve une, et il vend tout ce qu'il a pour l'acheter.
 
 ## D'où nous le savons
 

@@ -12,7 +12,7 @@
 
 *Oude*, « pas même » ; *pote*, « un jour », « une fois ». Ensemble, (*oudepote* / οὐδέποτε) dit « jamais ».
 
-Il peut regarder toute une vie en arrière. À [[Lustra]], un homme boiteux de naissance « oudepote *n'avait marché* » (*Actes* 14:8). Le fils aîné de la parabole fait ses comptes avec son père : « oudepote *je n'ai transgressé un ordre de toi, et à moi* oudepote *tu n'as donné un chevreau* » (*Luc* 15:29).
+Il peut regarder toute une vie en arrière. À [[Lustra]], un homme boiteux de naissance « oudepote *n'avait marché* » (*Actes* 14:8). [[Le-fils-aine-qui-ne-veut-pas-entrer|Le fils aîné]] de la parabole fait ses comptes avec [[Le-pere-des-deux-fils|son père]] : « oudepote *je n'ai transgressé un ordre de toi, et à moi* oudepote *tu n'as donné un chevreau* » (*Luc* 15:29).
 
 Il peut aussi s'avancer sur l'avenir. « *Moi,* oudepote *je ne trébucherai* », dit [[Kefaʾ|Kéfāʾ]] (*Matthieu* 26:33). Dans la phrase suivante, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui annonce que cette nuit même, avant que le coq chante, il le reniera trois fois.
 

@@ -20,7 +20,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 63 emplois comp
 
 ### Trois verbes
 
-Un riche meurt « *et* etafē » (*Luc* 16:22). Pour le pauvre du même récit, aucun enterrement n'est raconté : il est emporté par des **malʾākhīm**.
+[[Le-riche-a-la-porte-d-ʾElʿazar|Un riche]] meurt « *et* etafē » (*Luc* 16:22). Pour le pauvre du même récit, aucun enterrement n'est raconté : il est emporté par des **malʾākhīm**.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] transmet ce qu'il a lui-même reçu sur l'Oint : il est mort, « *et* etafē, *et il a été relevé le troisième jour* » (*1 Corinthiens* 15:4). ==L'enterrement a sa place dans la liste.==
 

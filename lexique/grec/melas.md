@@ -12,7 +12,7 @@ Un cheveu blanc ne redevient pas noir parce qu'on le veut. [[Yeshuaʿ-de-Natsrat
 
 Le mot (*melas* / μέλας) dit le noir, et plus largement ==le sombre==. Les Grecs l'emploient pour le vin, le sang, une vague, une peau hâlée, le soir. Au figuré, il passe à la mort, à la douleur, au malheur.
 
-Les deux autres emplois sont dans l'*Apocalypse*. Au troisième sceau paraît « *un cheval* melas », et son cavalier tient une balance (6:5). Une voix annonce alors le prix du blé et de l'orge. Au sixième sceau, « *le soleil devint* melas *comme un sac de crin* » (*Apocalypse* 6:12). La lune, elle, devient comme du sang.
+Les deux autres emplois sont dans l'*Apocalypse*. Au troisième sceau paraît « *un cheval* melas », et [[Le-cavalier-au-cheval-noir|son cavalier]] tient une balance (6:5). Une voix annonce alors le prix du blé et de l'orge. Au sixième sceau, « *le soleil devint* melas *comme un sac de crin* » (*Apocalypse* 6:12). La lune, elle, devient comme du sang.
 
 ## D'où nous le savons
 

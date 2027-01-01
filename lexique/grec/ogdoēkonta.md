@@ -14,7 +14,7 @@
 
 La Septante, la traduction grecque de la Bible hébraïque, rend ainsi (*shəmonīm* / שְׁמֹנִים | *ogdoēkonta* / ὀγδοήκοντα) dans ses 28 emplois comparés. C'est l'âge de [[Mosheh|Moshèh]] quand il parle à [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Exode* 7:7).
 
-L'autre emploi est dans une parabole. Un intendant réduit les dettes de ceux qui doivent à son maître. À un homme qui doit cent mesures de blé, il dit : « *Prends ton billet et écris* ogdoēkonta » (*Luc* 16:7). Celui qui devait de l'huile, juste avant, était descendu de cent à cinquante. Le texte n'explique pas la différence.
+L'autre emploi est dans une parabole. [[L-intendant-habile|Un intendant]] réduit les dettes de ceux qui doivent à [[Le-riche-a-l-intendant|son maître]]. À [[Le-debiteur-de-ble|un homme]] qui doit cent mesures de blé, il dit : « *Prends ton billet et écris* ogdoēkonta » (*Luc* 16:7). [[Le-debiteur-d-huile|Celui]] qui devait de l'huile, juste avant, était descendu de cent à cinquante. Le texte n'explique pas la différence.
 
 ## D'où nous le savons
 

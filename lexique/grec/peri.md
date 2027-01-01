@@ -10,7 +10,7 @@
 
 ### Autour
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] porte « *une ceinture de cuir* peri *ses reins* » (*Marc* 1:6). Un vigneron veut creuser *peri* un figuier (*Luc* 13:8). Le petit mot (*peri* / περί) fait le tour d'une chose. On l'entend encore dans « périmètre » et « périphérie ».
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] porte « *une ceinture de cuir* peri *ses reins* » (*Marc* 1:6). [[Le-vigneron-du-figuier|Un vigneron]] veut creuser *peri* un figuier (*Luc* 13:8). Le petit mot (*peri* / περί) fait le tour d'une chose. On l'entend encore dans « périmètre » et « périphérie ».
 
 Il fait aussi le tour d'un homme. « *Ceux qui étaient* peri *lui* » (*Marc* 4:10), ce sont les compagnons de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], son entourage. Et il fait le tour d'une heure : « peri *la troisième heure* » (*Matthieu* 20:3), c'est-à-dire vers cette heure-là, sans plus de précision.
 

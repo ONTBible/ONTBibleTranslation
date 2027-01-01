@@ -27,7 +27,7 @@ Un soir de tempête, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui parle comme à quelq
 
 ### La mer de verre
 
-L'*Apocalypse* emploie le mot plus que tout autre livre, vingt-six fois. Une bête en monte (13:1). Elle rend ses morts (20:13). Devant le trône s'étend « *comme une* thalassa *de verre* » (*Apocalypse* 4:6), pareille à du cristal. Dans la maison que bâtit [[Shelomoh|Shəlomoh]], l'hébreu appelle *yām* la grande cuve de métal (*1 Rois* 7:23), et l'on peut y penser ici.
+L'*Apocalypse* emploie le mot plus que tout autre livre, vingt-six fois. [[Le-huitieme-roi-de-la-vision|Une bête]] en monte (13:1). Elle rend ses morts (20:13). Devant le trône s'étend « *comme une* thalassa *de verre* » (*Apocalypse* 4:6), pareille à du cristal. Dans la maison que bâtit [[Shelomoh|Shəlomoh]], l'hébreu appelle *yām* la grande cuve de métal (*1 Rois* 7:23), et l'on peut y penser ici.
 
 Puis viennent un **shāmayim** nouveau et une **ʾèřèts** nouvelle, « *et la* thalassa *n'est plus* » (*Apocalypse* 21:1). Le texte ne dit pas pourquoi.
 

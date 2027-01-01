@@ -12,7 +12,7 @@
 
 On écrase le raisin dans le pressoir, et le jus coule plus bas. La cuve qui le reçoit est l'(*hupolēnion* / ὑπολήνιον) : *hupo*, « sous », et *lēnos*, « le pressoir ». Elle sert aussi pour l'huile.
 
-Un homme plante une vigne, « *il l'entoura d'une clôture, creusa un* hupolēnion *et bâtit une tour* » (*Marc* 12:1). Cette cuve-là est donc un trou qu'on creuse.
+[[Le-maitre-de-la-vigne-louee|Un homme]] plante une vigne, « *il l'entoura d'une clôture, creusa un* hupolēnion *et bâtit une tour* » (*Marc* 12:1). Cette cuve-là est donc un trou qu'on creuse.
 
 [[Yeshaʿyahu|YəshaʿYāhū]] chantait déjà une vigne avec sa tour et son *yèqèv*, la cuve, taillé dedans (*Ésaïe* 5:2).
 

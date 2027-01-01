@@ -19,7 +19,7 @@ Le français a deux mots, « long » et « loin ». Le grec se contente ici 
 
 ### Un pays lointain
 
-Deux paraboles mesurent la distance. Le plus jeune fils part « *pour un pays* makran » (*Luc* 15:13). Un homme de haute naissance s'en va lui aussi « *dans un pays* makran », pour recevoir un règne et revenir (*Luc* 19:12).
+Deux paraboles mesurent la distance. [[Le-fils-qui-part-au-loin|Le plus jeune fils]] part « *pour un pays* makran » (*Luc* 15:13). [[L-homme-bien-ne-qui-va-chercher-un-royaume|Un homme de haute naissance]] s'en va lui aussi « *dans un pays* makran », pour recevoir un règne et revenir (*Luc* 19:12).
 
 Cette forme, *makran*, s'est figée. Employée seule, elle est devenue un petit mot à part, qui veut dire « loin ».
 

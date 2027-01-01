@@ -12,7 +12,7 @@
 
 ### Le travail et la chose faite
 
-Un homme part en voyage. Il laisse sa maison à ses serviteurs et donne « *à chacun son* ergon » (*Marc* 13:34) : sa tâche. L'(*ergon* / ἔργον), c'est le travail à faire. C'est aussi l'acte accompli, et c'est encore l'objet qui en sort. Les Grecs appellent *erga* les champs labourés, le tissage des femmes, une statue, un mur.
+[[L-homme-parti-en-voyage|Un homme]] part en voyage. Il laisse sa maison à ses serviteurs et donne « *à chacun son* ergon » (*Marc* 13:34) : sa tâche. L'(*ergon* / ἔργον), c'est le travail à faire. C'est aussi l'acte accompli, et c'est encore l'objet qui en sort. Les Grecs appellent *erga* les champs labourés, le tissage des femmes, une statue, un mur.
 
 Le français partage tout cela entre « travail », « action », « ouvrage » et « œuvre ». Quand les traductions disent « les œuvres », on pense vite à des mérites, ou à la charité. ==Le mot grec est plus simple : ce qu'on fait, et ce qui en reste.==
 

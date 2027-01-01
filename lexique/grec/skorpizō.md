@@ -11,7 +11,7 @@
 
 Un troupeau tenait ensemble. Le loup arrive, et les bêtes partent de tous côtés : c'est (*skorpizō* / σκορπίζω), éparpiller. Le verbe vient du parler ionien, une des formes du grec, puis il est passé dans la langue de tous les jours.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] oppose le berger au salarié. Le salarié voit venir le loup et s'enfuit, « *et le loup les emporte et les* skorpizei » (*Jean* 10:12). Plus loin, il annonce aux siens la même chose : l'heure vient « *pour que vous* skorpisthēte, *chacun chez soi* » (*Jean* 16:32).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] oppose le berger au [[Le-mercenaire-qui-fuit-le-loup|salarié]]. Le salarié voit venir le loup et s'enfuit, « *et le loup les emporte et les* skorpizei » (*Jean* 10:12). Plus loin, il annonce aux siens la même chose : l'heure vient « *pour que vous* skorpisthēte, *chacun chez soi* » (*Jean* 16:32).
 
 Le contraire est *sunagō*, rassembler : « *celui qui ne rassemble pas avec moi* skorpizei » (*Matthieu* 12:30).
 

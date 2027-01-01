@@ -8,9 +8,9 @@
 
 ## La dernière braise
 
-Elle tombe face contre terre : « *Au secours, ô roi !* » Elle est veuve, dit-elle. Ses deux fils se sont battus dans un champ, sans personne pour les séparer, et l'un a tué l'autre. La famille réclame le survivant pour le mettre à mort.
+Elle tombe face contre terre : « *Au secours, ô roi !* » Elle est veuve, dit-elle. Ses deux fils se sont battus dans un champ, sans personne pour les séparer, et [[Le-fils-meurtrier-dans-le-recit-de-la-femme-de-Teqoaʿ|l'un]] a tué [[Le-fils-tue-dans-le-recit-de-la-femme-de-Teqoaʿ|l'autre]]. La famille réclame le survivant pour le mettre à mort.
 
-« *Ils éteindraient la braise qui me reste* » (*2 Samuel* 14:7). Son mari n'aurait plus ni **shém** ni descendance sur la terre. Le **shém**, c'est le nom, ce qui reste de quelqu'un parmi les vivants.
+« *Ils éteindraient la braise qui me reste* » (*2 Samuel* 14:7). [[Le-mari-dans-le-recit-de-la-femme-de-Teqoaʿ|Son mari]] n'aurait plus ni **shém** ni descendance sur la terre. Le **shém**, c'est le nom, ce qui reste de quelqu'un parmi les vivants.
 
 Le roi veut la renvoyer avec une promesse vague. Elle ne part pas. Elle parle encore, deux fois, jusqu'à ce qu'il jure par **YHWH** : « *Pas un cheveu de ton fils ne tombera à terre* » (*2 Samuel* 14:11).
 

@@ -16,7 +16,7 @@ Une lettre demande que les hommes prient en tout lieu, « *en levant des mains 
 
 ### Lever les yeux
 
-Sept emplois sur dix-neuf parlent des yeux. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ses disciples : « *levez vos yeux et regardez les champs : ils sont blancs pour la moisson* » (*Jean* 4:35). Le collecteur de taxes, lui, « *ne voulait même pas lever les yeux vers le* **shāmayim** » (*Luc* 18:13).
+Sept emplois sur dix-neuf parlent des yeux. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ses disciples : « *levez vos yeux et regardez les champs : ils sont blancs pour la moisson* » (*Jean* 4:35). [[Le-collecteur-d-impots-qui-prie-au-Temple|Le collecteur de taxes]], lui, « *ne voulait même pas lever les yeux vers le* **shāmayim** » (*Luc* 18:13).
 
 L'hébreu a la même façon de dire. [[Lot|Lōt]] « *leva ses yeux et vit* » la plaine (*Genèse* 13:10). Son verbe est (*nāsāʾ* / נָשָׂא | *epairō* / ἐπαίρω), et c'est lui que la Septante, la traduction grecque de la Bible hébraïque, rend le plus souvent ainsi : 17 fois sur 27 emplois comparés.
 

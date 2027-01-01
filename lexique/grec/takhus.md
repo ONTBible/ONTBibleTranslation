@@ -16,7 +16,7 @@ La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] met les deux contraires d
 
 ### Vite, au plus vite
 
-Le neutre de l'adjectif, *takhu*, sert d'adverbe et presse les gens. Quand un fils perdu revient, son père dit à ses esclaves : « Takhu, *apportez la première robe et habillez-le* » (*Luc* 15:22). Et [[Silas]] et [[Timoteos|Timotheos]] sont attendus par [[Shaʾul-de-Tarsos|Shāʾūl]] à [[Athenai|Athēnai]] « hōs takhista », le plus vite possible (*Actes* 17:15).
+Le neutre de l'adjectif, *takhu*, sert d'adverbe et presse les gens. Quand [[Le-fils-qui-part-au-loin|un fils perdu]] revient, [[Le-pere-des-deux-fils|son père]] dit à ses esclaves : « Takhu, *apportez la première robe et habillez-le* » (*Luc* 15:22). Et [[Silas]] et [[Timoteos|Timotheos]] sont attendus par [[Shaʾul-de-Tarsos|Shāʾūl]] à [[Athenai|Athēnai]] « hōs takhista », le plus vite possible (*Actes* 17:15).
 
 ## D'où nous le savons
 

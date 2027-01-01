@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un homme de haute naissance part au loin recevoir un royaume. Avant de s'en aller, il confie à dix serviteurs dix (*mna* / μνᾶ), et leur dit : « *Faites des affaires pendant que je viens* » (*Luc* 19:13).
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Un homme de haute naissance]] part au loin recevoir un royaume. Avant de s'en aller, il confie à dix serviteurs dix (*mna* / μνᾶ), et leur dit : « *Faites des affaires pendant que je viens* » (*Luc* 19:13).
 
 La *mna*, la mine, est un poids, et aussi ==une somme d'argent : cent drachmes==, chez les Grecs d'[[Athenai|Athēnai]].
 
@@ -16,7 +16,7 @@ Les Grecs n'ont pas inventé ce nom, ils l'ont reçu du monde sémitique. L'héb
 
 ### Dans un linge
 
-Au retour du maître, une *mna* en a rapporté dix, une autre cinq. Le troisième serviteur rend la sienne telle quelle : « *voici ta* mna, *que je gardais de côté dans un linge* » (*Luc* 19:20).
+Au retour du maître, une *mna* en a rapporté dix, une autre cinq. [[Le-serviteur-a-la-mine-dans-un-linge|Le troisième serviteur]] rend la sienne telle quelle : « *voici ta* mna, *que je gardais de côté dans un linge* » (*Luc* 19:20).
 
 ## D'où nous le savons
 

@@ -19,7 +19,7 @@ Selon Josèphe, ils tiennent pour obligatoire ce qui est écrit dans la *tōřā
 
 ## Une femme et sept frères
 
-Ils disent qu'il n'y a pas de résurrection (*Marc* 12:18). Un jour, au Temple, ils posent une question à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Une femme a eu sept maris, sept frères, morts l'un après l'autre. « *À la résurrection donc, duquel des sept sera-t-elle la femme ?* » (*Matthieu* 22:28).
+Ils disent qu'il n'y a pas de résurrection (*Marc* 12:18). Un jour, au Temple, ils posent une question à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[La-femme-aux-sept-freres|Une femme]] a eu sept maris, [[Les-sept-freres|sept frères]], morts l'un après l'autre. « *À la résurrection donc, duquel des sept sera-t-elle la femme ?* » (*Matthieu* 22:28).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur répond par la *tōřāh*, qu'ils reconnaissent. **ʾĔlohīm** y dit : je suis l'**ʾĔlohīm** d'[[ʾAvraham|ʾAvřāhām]], de [[Yitsḥaq|Yitsḥāq]] et de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. ==« *Il n'est pas* **ʾĔlohīm** *des morts, mais des vivants* »== (*Matthieu* 22:32).
 

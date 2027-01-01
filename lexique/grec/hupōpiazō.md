@@ -13,7 +13,7 @@ Un coup de poing sous l'œil, et la marque reste. Le verbe (*hupōpiazō* / ὑ�
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] garde l'image du combat. Il vient de dire qu'il boxe, et pas en frappant l'air. Il continue : « *Mais je* hupōpiazō *mon corps et je le mène en esclave* » (*1 Corinthiens* 9:27). Le coup est pour lui-même.
 
-Dans une parabole, une veuve revient sans cesse demander justice. Le juge finit par céder, « *pour qu'elle ne vienne pas sans fin me* hupōpiazē » (*Luc* 18:5). On comprend d'ordinaire : m'épuiser. Le sens premier reste audible, et le juge parle alors comme s'il craignait les coups de la veuve.
+Dans une parabole, [[La-veuve-qui-insiste|une veuve]] revient sans cesse demander justice. [[Le-juge-sans-crainte|Le juge]] finit par céder, « *pour qu'elle ne vienne pas sans fin me* hupōpiazē » (*Luc* 18:5). On comprend d'ordinaire : m'épuiser. Le sens premier reste audible, et le juge parle alors comme s'il craignait les coups de la veuve.
 
 ## D'où nous le savons
 

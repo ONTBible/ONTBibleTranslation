@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-« *Lui, il faut qu'il croisse, et moi, que je diminue* » (*Jean* 3:30). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] vient de se comparer à l'ami du marié, heureux d'entendre sa voix. Le verbe (*elattoō* / ἐλαττόω) veut dire « rendre moindre » : baisser une quantité, une force, un rang.
+« *Lui, il faut qu'il croisse, et moi, que je diminue* » (*Jean* 3:30). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] vient de se comparer à [[L-ami-de-l-epoux|l'ami du marié]], heureux d'entendre sa voix. Le verbe (*elattoō* / ἐλαττόω) veut dire « rendre moindre » : baisser une quantité, une force, un rang.
 
 La lettre aux Hébreux cite un psaume sur l'homme : « *Tu l'as* ēlattōsas *un peu, par rapport aux* **malʾākhīm** » (*Hébreux* 2:7). L'hébreu dit : « *tu l'as fait manquer de peu, par rapport à* **ʾĔlohīm** » (*Psaumes* 8:6 (8:5)), avec le verbe *ḥāsar*, « manquer ». La lettre reconnaît cet homme en [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], abaissé, puis couronné de **kāvōd** (*Hébreux* 2:9).
 

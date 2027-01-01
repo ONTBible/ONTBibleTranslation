@@ -14,7 +14,7 @@ Cinq emplois sur six sont des traversées en bateau. Quatre se font sur la mer d
 
 ### Le passage impossible
 
-Le sixième emploi n'a pas de barque. [[ʾAvraham|ʾAvřāhām]] parle au riche tourmenté : un grand gouffre est fixé, « *afin que ceux qui veulent passer d'ici vers vous ne le puissent pas, et que de là-bas on ne* diaperōsin *pas vers nous* » (*Luc* 16:26).
+Le sixième emploi n'a pas de barque. [[ʾAvraham|ʾAvřāhām]] parle au [[Le-riche-a-la-porte-d-ʾElʿazar|riche tourmenté]] : un grand gouffre est fixé, « *afin que ceux qui veulent passer d'ici vers vous ne le puissent pas, et que de là-bas on ne* diaperōsin *pas vers nous* » (*Luc* 16:26).
 
 ## D'où nous le savons
 

@@ -17,7 +17,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, les sept emploi
 
 ### Devant le loup
 
-« *Le* misthōtos, *qui n'est pas* **řoʿèh**, *à qui les brebis n'appartiennent pas, voit venir le loup, laisse les brebis et s'enfuit* » (*Jean* 10:12). Le verset suivant donne la raison : il est payé, et il ne se soucie pas d'elles.
+« *Le* misthōtos, *qui n'est pas* **řoʿèh**, *à qui les brebis n'appartiennent pas, voit venir le loup, laisse les brebis et s'enfuit* » (*Jean* 10:12). Le verset suivant donne la raison : [[Le-mercenaire-qui-fuit-le-loup|il est payé]], et il ne se soucie pas d'elles.
 
 ## D'où nous le savons
 

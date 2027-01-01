@@ -10,7 +10,7 @@
 
 ### Être en état de
 
-Un homme s'est marié : il décline l'invitation au repas, « *et à cause de cela je ne peux pas venir* » (*Luc* 14:20). Un autre est au lit, la porte fermée, ses enfants avec lui : « *je ne peux pas me lever pour te donner* » (*Luc* 11:7). Dans les deux phrases, le verbe est (*dunamai* / δύναμαι), « pouvoir ».
+[[L-invite-qui-vient-de-se-marier|Un homme]] s'est marié : il décline l'invitation au repas, « *et à cause de cela je ne peux pas venir* » (*Luc* 14:20). [[L-ami-deja-couche|Un autre]] est au lit, la porte fermée, ses enfants avec lui : « *je ne peux pas me lever pour te donner* » (*Luc* 11:7). Dans les deux phrases, le verbe est (*dunamai* / δύναμαι), « pouvoir ».
 
 Le grec y met ce que le français met dans le sien : la force du corps, l'occasion, le droit, et même le courage de faire une chose. C'est la phrase qui décide. Le mot « dynamique » appartient à sa famille.
 

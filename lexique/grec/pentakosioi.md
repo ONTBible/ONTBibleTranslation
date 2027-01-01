@@ -10,7 +10,7 @@
 
 À [[Athenai|Athēnai]], *hoi pentakosioi*, « les Cinq Cents », étaient un conseil. Le nombre suffisait à le nommer. (*pentakosioi* / πεντακόσιοι) veut dire cinq cents, en un seul mot. L'hébreu en met deux, « cinq » et « centaines » : ainsi *ḥămésh méʾōth* pour des hommes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:42).
 
-Le mot sert deux fois ici. La première est ==une dette==. Un prêteur a deux débiteurs : « *l'un devait* pentakosia *deniers, l'autre cinquante* » (*Luc* 7:41). Aucun ne peut payer, et il remet la somme aux deux. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande lequel l'aimera le plus.
+Le mot sert deux fois ici. La première est ==une dette==. [[Le-preteur-aux-deux-debiteurs|Un prêteur]] a deux débiteurs : « *l'un devait* pentakosia *deniers, l'autre cinquante* » (*Luc* 7:41). Aucun ne peut payer, et il remet la somme aux deux. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande lequel l'aimera le plus.
 
 La seconde est ==une foule de témoins==. L'Oint relevé s'est montré « *à plus de* pentakosiois *frères à la fois, dont la plupart demeurent jusqu'à présent, mais quelques-uns se sont endormis* » (*1 Corinthiens* 15:6). [[Shaʾul-de-Tarsos|Shāʾūl]] écrit donc quand la plupart vivent encore.
 

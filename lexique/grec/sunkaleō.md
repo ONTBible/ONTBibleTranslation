@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un berger rentre avec la bête qu'il avait perdue. « *Il* appelle ensemble *les amis et les voisins, en leur disant : Réjouissez-vous avec moi* » (*Luc* 15:6). Une femme retrouve sa pièce de monnaie, et elle fait de même avec ses amies et ses voisines (*Luc* 15:9). Le verbe est (*sunkaleō* / συγκαλέω), « convoquer, réunir en appelant ». Les Grecs l'emploient pour un conseil, et aussi pour des invités à un festin.
+[[Le-berger-aux-cent-brebis|Un berger]] rentre avec la bête qu'il avait perdue. « *Il* appelle ensemble *les amis et les voisins, en leur disant : Réjouissez-vous avec moi* » (*Luc* 15:6). [[La-femme-aux-dix-drachmes|Une femme]] retrouve sa pièce de monnaie, et elle fait de même avec ses amies et ses voisines (*Luc* 15:9). Le verbe est (*sunkaleō* / συγκαλέω), « convoquer, réunir en appelant ». Les Grecs l'emploient pour un conseil, et aussi pour des invités à un festin.
 
 Celui qui appelle peut avoir du pouvoir. Le **kohén gādōl** et les siens convoquent le conseil (*Actes* 5:21). Des soldats emmènent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans la cour et réunissent « *toute la cohorte* » (*Marc* 15:16).
 

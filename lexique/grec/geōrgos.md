@@ -10,11 +10,11 @@
 
 ## Ce que le mot dit
 
-Un homme plante une vigne, l'entoure d'une clôture, creuse une cuve, bâtit une tour. Puis il la loue à des *geōrgoi* et part au loin (*Marc* 12:1). Le (*geōrgos* / γεωργός) est celui qui travaille la terre. Le mot réunit *gē*, la terre, et *ergon*, le travail.
+[[Le-maitre-de-la-vigne-louee|Un homme]] plante une vigne, l'entoure d'une clôture, creuse une cuve, bâtit une tour. Puis il la loue à des *geōrgoi* et part au loin (*Marc* 12:1). Le (*geōrgos* / γεωργός) est celui qui travaille la terre. Le mot réunit *gē*, la terre, et *ergon*, le travail.
 
 ### Il cultive, il ne possède pas toujours
 
-Le français hésite entre « laboureur » et « vigneron ». Le mot grec vaut pour le champ, la vigne et le jardin. Il peut aussi opposer le *geōrgos* au maître du domaine. C'est le ressort de la parabole : les *geōrgoi* voient venir le fils et se disent : « *Celui-ci est l'héritier. Venez, tuons-le et ayons son héritage* » (*Matthieu* 21:38).
+Le français hésite entre « laboureur » et « vigneron ». Le mot grec vaut pour le champ, la vigne et le jardin. Il peut aussi opposer le *geōrgos* au maître du domaine. C'est le ressort de la parabole : les *geōrgoi* voient venir [[Le-fils-du-maitre-de-la-vigne|le fils]] et se disent : « *Celui-ci est l'héritier. Venez, tuons-le et ayons son héritage* » (*Matthieu* 21:38).
 
 Ailleurs, le titre revient à **ʾĔlohīm** lui-même : « *Moi, je suis la vigne, la vraie, et mon père est le* geōrgos », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 15:1). Au verset suivant, ce *geōrgos* enlève les sarments sans fruit et nettoie les autres.
 

@@ -12,7 +12,7 @@ Au bord du lac, des pêcheurs sont descendus de leurs bateaux, et « *ils* eplu
 
 Au pied du [[Sinai|Sīnay]], le peuple lave ses vêtements avant la rencontre (*Exode* 19:14). La Septante, la traduction grecque de la Bible hébraïque, y emploie ce verbe.
 
-L'*Apocalypse* parle elle aussi de vêtements. Un ancien explique à [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] qui sont les gens en blanc : « *ils* eplunan *leurs robes et les ont blanchies dans le sang de l'agneau* » (*Apocalypse* 7:14). ==Le sang tache, et ici il blanchit.== À la fin du livre, « *heureux ceux qui* plunontes *leurs robes* » : ils auront droit à l'arbre de la vie (22:14). L'édition byzantine a un autre texte à cet endroit : « *ceux qui font ses commandements* ».
+L'*Apocalypse* parle elle aussi de vêtements. [[L-ancien-qui-explique-la-vision|Un ancien]] explique à [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] qui sont les gens en blanc : « *ils* eplunan *leurs robes et les ont blanchies dans le sang de l'agneau* » (*Apocalypse* 7:14). ==Le sang tache, et ici il blanchit.== À la fin du livre, « *heureux ceux qui* plunontes *leurs robes* » : ils auront droit à l'arbre de la vie (22:14). L'édition byzantine a un autre texte à cet endroit : « *ceux qui font ses commandements* ».
 
 ## D'où nous le savons
 

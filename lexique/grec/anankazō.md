@@ -8,7 +8,7 @@
 
 La foule vient de manger. « *Aussitôt il* ēnankasen *les disciples à monter dans la barque* » (*Matthieu* 14:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les y oblige, et le récit ne dit pas pourquoi. (*anankazō* / ἀναγκάζω), c'est ne pas laisser le choix.
 
-==Le moyen peut être la force, ou seulement l'insistance.== Les Grecs le disent de la torture, et aussi d'un argument auquel on ne peut rien répondre. Dans la parabole du festin, le maître envoie son serviteur vers les gens des chemins : « anankason *d'entrer, pour que ma maison soit remplie* » (*Luc* 14:23). Un serviteur seul ne traîne pas une foule. On entend plutôt une invitation qui ne lâche pas.
+==Le moyen peut être la force, ou seulement l'insistance.== Les Grecs le disent de la torture, et aussi d'un argument auquel on ne peut rien répondre. Dans la parabole du festin, [[L-homme-au-grand-repas|le maître]] envoie [[Le-serviteur-du-grand-repas|son serviteur]] vers les gens des chemins : « anankason *d'entrer, pour que ma maison soit remplie* » (*Luc* 14:23). Un serviteur seul ne traîne pas une foule. On entend plutôt une invitation qui ne lâche pas.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], lui, a connu la version dure. Il punissait les disciples dans les synagogues et les « *contraignait à blasphémer* » (*Actes* 26:11). Le temps du verbe peut dire qu'il le faisait souvent, ou qu'il essayait. Rien n'indique s'ils ont cédé.
 

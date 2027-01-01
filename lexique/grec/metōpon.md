@@ -10,7 +10,7 @@
 
 Le mot (*metōpon* / μέτωπον) désigne le front, celui de l'homme et celui du cheval. À la lettre, c'est l'espace entre les yeux. Les Grecs parlaient aussi du *metōpon* d'un mur, ou d'une armée en ligne.
 
-Ses huit emplois sont dans l'*Apocalypse*, où les fronts portent un sceau, une marque ou un nom. Les serviteurs d'**ʾĔlohīm** y reçoivent un sceau (*Apocalypse* 7:3). Une bête fait mettre à tous une marque « *sur leur main droite ou sur leur* metōpon » (*Apocalypse* 13:16). À la fin, « *son nom sera sur leurs* metōpōn » (*Apocalypse* 22:4). ==Le front dit à qui l'on appartient.==
+Ses huit emplois sont dans l'*Apocalypse*, où les fronts portent un sceau, une marque ou un nom. Les serviteurs d'**ʾĔlohīm** y reçoivent un sceau (*Apocalypse* 7:3). [[Le-faux-prophete-de-la-bete|Une bête]] fait mettre à tous une marque « *sur leur main droite ou sur leur* metōpon » (*Apocalypse* 13:16). À la fin, « *son nom sera sur leurs* metōpōn » (*Apocalypse* 22:4). ==Le front dit à qui l'on appartient.==
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie huit fois, chaque fois pour l'hébreu *métsaḥ*. On y trouve le front de [[Golyat|Golyāth]], où la pierre s'enfonce (*1 Samuel* 17:49), et celui d'[[ʾAharon|ʾAhăřon]], quand il se présente devant **YHWH** (*Exode* 28:38).
 

@@ -12,7 +12,7 @@
 
 Le témoin s'avance, et il ment : c'est le (*pseudomartus* / ψευδόμαρτυς), de *pseudēs*, « faux », et *martus*, « témoin ».
 
-Au procès de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], les juges cherchent un faux témoignage. « *Et ils ne trouvèrent pas, bien que beaucoup de* pseudomartures *se soient avancés* » (*Matthieu* 26:60). Deux hommes s'avancent enfin et rapportent une parole sur le Temple (*Matthieu* 26:61).
+Au procès de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], les juges cherchent un faux témoignage. « *Et ils ne trouvèrent pas, bien que beaucoup de* pseudomartures *se soient avancés* » (*Matthieu* 26:60). [[Les-deux-faux-temoins-contre-Yeshuaʿ|Deux hommes]] s'avancent enfin et rapportent une parole sur le Temple (*Matthieu* 26:61).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] prend le mot pour lui, dans un raisonnement. Supposons que les morts ne se relèvent pas. Alors l'Oint ne s'est pas relevé, et « *nous sommes trouvés* pseudomartures d'**ʾĔlohīm**, *parce que nous avons témoigné contre* **ʾĔlohīm** *qu'il a relevé l'Oint* » (*1 Corinthiens* 15:15). « Faux témoins d'**ʾĔlohīm** » se comprend ici par la suite : ils auraient dit faux à son sujet, en lui prêtant un acte qu'il n'a pas fait.
 

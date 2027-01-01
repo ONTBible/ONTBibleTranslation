@@ -11,7 +11,7 @@
 
 ### Un seul, sur beaucoup
 
-Une femme a dix drachmes et en perd « mian ». Elle allume une lampe, balaie la maison et cherche avec soin jusqu'à ce qu'elle la trouve (*Luc* 15:8). Le nombre « un » se dit (*heis* / εἷς) au masculin, *mia* au féminin, *hen* pour une chose. Les trois formes se ressemblent peu, mais c'est le même mot.
+[[La-femme-aux-dix-drachmes|Une femme]] a dix drachmes et en perd « mian ». Elle allume une lampe, balaie la maison et cherche avec soin jusqu'à ce qu'elle la trouve (*Luc* 15:8). Le nombre « un » se dit (*heis* / εἷς) au masculin, *mia* au féminin, *hen* pour une chose. Les trois formes se ressemblent peu, mais c'est le même mot.
 
 Il compte, et il isole. « hen *iota ou* mia *corne de lettre ne passera pas de la* Tōřāh » (*Matthieu* 5:18). Avec une négation, il ferme toute issue : « *Il n'y a pas de* **tsaddīq**, *pas même* heis » (*Romains* 3:10).
 

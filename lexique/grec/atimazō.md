@@ -8,7 +8,7 @@
 
 ### Traiter quelqu'un comme rien
 
-Le maître d'une vigne envoie un second esclave aux vignerons, pour avoir sa part du fruit. Ils « *le frappèrent à la tête et* l'ētimasan » (*Marc* 12:4). (*Atimazō* / ἀτιμάζω), c'est refuser à quelqu'un la *timē*, l'honneur, le prix qu'il a.
+[[Le-maitre-de-la-vigne-louee|Le maître d'une vigne]] envoie [[Le-deuxieme-serviteur-envoye-aux-vignerons|un second esclave]] aux vignerons, pour avoir sa part du fruit. Ils « *le frappèrent à la tête et* l'ētimasan » (*Marc* 12:4). (*Atimazō* / ἀτιμάζω), c'est refuser à quelqu'un la *timē*, l'honneur, le prix qu'il a.
 
 Cela peut se faire par des coups. Cela se fait aussi par un siège : dans la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], on installe bien le riche et on laisse le pauvre debout. « *Mais vous, vous* ētimasate *le pauvre* » (*Jacques* 2:6).
 

@@ -14,7 +14,7 @@
 
 Le *doulos* appartient à un maître. Le (*sundoulos* / σύνδουλος) est l'autre *doulos* de la même maison. Un grammairien ancien précise la nuance : ==il a le même maître==. Pour deux hommes qui ont seulement en commun d'être esclaves, il donne un autre mot, *homodoulos*.
 
-Une parabole tient à ce lien. Un serviteur vient de se voir remettre une dette immense. Il sort, et trouve « *un de ses* sundoulōn *qui lui devait cent deniers* » (*Matthieu* 18:28). Il le prend à la gorge. D'autres *sundouloi* voient la scène et vont tout raconter au maître, qui le fait rappeler : « *Ne fallait-il pas que toi aussi tu aies pitié de ton* sundoulon, *comme moi j'ai eu pitié de toi ?* » (*Matthieu* 18:33).
+Une parabole tient à ce lien. [[Le-serviteur-sans-pitie|Un serviteur]] vient de se voir remettre une dette immense. Il sort, et trouve « *un de ses* sundoulōn *qui lui devait cent deniers* » (*Matthieu* 18:28). Il le prend à la gorge. D'autres *sundouloi* voient la scène et vont tout raconter au [[Le-roi-qui-regle-ses-comptes|maître]], qui le fait rappeler : « *Ne fallait-il pas que toi aussi tu aies pitié de ton* sundoulon, *comme moi j'ai eu pitié de toi ?* » (*Matthieu* 18:33).
 
 ### Le même Seigneur
 

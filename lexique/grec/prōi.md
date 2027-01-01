@@ -20,7 +20,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, le lien est pre
 
 ### Une journée entière
 
-Dans une parabole, le maître d'une vigne sort « *en même temps que* prōi » pour embaucher (*Matthieu* 20:1). À [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] parle à ses visiteurs du règne d'**ʾĔlohīm** « *depuis* prōi *jusqu'au soir* » (*Actes* 28:23).
+Dans une parabole, [[Le-maitre-de-la-vigne-aux-ouvriers|le maître d'une vigne]] sort « *en même temps que* prōi » pour embaucher (*Matthieu* 20:1). À [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] parle à ses visiteurs du règne d'**ʾĔlohīm** « *depuis* prōi *jusqu'au soir* » (*Actes* 28:23).
 
 ## D'où nous le savons
 

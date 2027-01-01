@@ -12,7 +12,7 @@ De la fumée monte d'un puits, comme d'une grande fournaise, « *et le soleil e
 
 Les Grecs s'en servaient aussi pour l'œil et la tête : être aveuglé, étourdi, pris de vertige.
 
-Plus loin dans l'*Apocalypse*, une coupe est versée sur le trône de la bête, « *et son règne devint* eskotōmenē » (*Apocalypse* 16:10). Ici, ce n'est plus le ciel qui perd sa lumière, c'est un pouvoir.
+Plus loin dans l'*Apocalypse*, une coupe est versée sur le trône de [[Le-huitieme-roi-de-la-vision|la bête]], « *et son règne devint* eskotōmenē » (*Apocalypse* 16:10). Ici, ce n'est plus le ciel qui perd sa lumière, c'est un pouvoir.
 
 La lettre aux Éphésiens le dit de la pensée. Les **gōyim** marchent « eskotōmenoi *dans leur intelligence, étrangers à la vie* d'**ʾĔlohīm** » (*Éphésiens* 4:18). La forme du verbe indique un état installé : l'obscurité est venue, et elle est restée.
 

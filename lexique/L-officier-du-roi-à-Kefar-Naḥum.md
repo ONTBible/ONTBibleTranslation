@@ -1,6 +1,6 @@
 # L'officier du roi, à Kəfař-Naḥūm
 
-## Un père monte à Kana
+## Un père monte à Qānāh
 
 Il est au service du roi, dit le grec. Ce roi est sans doute [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], qui gouverne le [[Galil|Gālīl]]. [[Le-fils-de-l-officier-du-roi|Son fils]] est en train de mourir à [[Kefar-Naḥum|Kəfař-Naḥūm]], au bord du lac. Le père apprend que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est à [[Qanah-de-Galil|Qānāh]], dans les hauteurs. Il laisse l'enfant et va le chercher lui-même (*Jean* 4:47). Son nom n'est pas donné.
 

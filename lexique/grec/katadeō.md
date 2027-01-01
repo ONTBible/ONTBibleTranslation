@@ -8,7 +8,7 @@
 
 Une bande qu'on enroule et qu'on serre autour d'une plaie : (*katadeō* / καταδέω). *Deō*, c'est lier ; *kata* dit que le lien tient bien. Le grec prend le même verbe pour une amarre, pour des yeux bandés, pour un homme mis aux fers, et même pour celui qu'un sort est censé attacher.
 
-Ici, le lien soigne. Un voyageur de [[Shomron|Shoməřōn]] trouve sur la route un homme laissé à demi mort. « *S'étant approché, il* katedēsen *ses blessures, en y versant de l'huile et du vin* » (*Luc* 10:34). Puis il le hisse sur sa propre bête et le mène à l'auberge.
+Ici, le lien soigne. [[Le-Samaritain-qui-s-arrete|Un voyageur]] de [[Shomron|Shoməřōn]] trouve sur la route [[L-homme-blesse-sur-la-route-de-Yeriḥo|un homme laissé à demi mort]]. « *S'étant approché, il* katedēsen *ses blessures, en y versant de l'huile et du vin* » (*Luc* 10:34). Puis il le hisse sur sa propre bête et le mène à l'auberge.
 
 ## D'où nous le savons
 

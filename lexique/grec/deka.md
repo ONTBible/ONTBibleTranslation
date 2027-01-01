@@ -8,7 +8,7 @@
 
 ### Dix, et il en manque
 
-Une femme a dix pièces d'argent et en perd une. Elle allume une lampe, balaie la maison et cherche jusqu'à ce qu'elle trouve (*Luc* 15:8). Dix, c'est (*deka* / δέκα). Le mot ne change jamais de forme, quel que soit ce que l'on compte.
+[[La-femme-aux-dix-drachmes|Une femme]] a dix pièces d'argent et en perd une. Elle allume une lampe, balaie la maison et cherche jusqu'à ce qu'elle trouve (*Luc* 15:8). Dix, c'est (*deka* / δέκα). Le mot ne change jamais de forme, quel que soit ce que l'on compte.
 
 C'est chez *Luc* qu'on trouve ce nombre le plus souvent : 11 emplois sur 25. Dix lépreux sont purifiés, et un seul revient. « *Les* deka *n'ont-ils pas été purifiés ? Et les neuf, où sont-ils ?* » (*Luc* 17:17). Le compte rond sert à ==faire voir celui qui manque==, ou celui qui reste.
 

@@ -8,7 +8,7 @@
 
 Une foule s'assoit dans l'herbe, « *carré par carré, par cent et par* pentēkonta » (*Marc* 6:40). C'est le nombre cinquante : (*pentēkonta* / πεντήκοντα), bâti sur *pente*, « cinq ».
 
-Il compte aussi l'argent et l'huile. Dans une parabole, un homme doit cinq cents deniers, « *l'autre* pentēkonta » (*Luc* 7:41). Dans une autre, un débiteur doit cent mesures d'huile. L'intendant lui dit : « *Prends ton reçu, assieds-toi vite, écris* pentēkonta » (*Luc* 16:6).
+Il compte aussi l'argent et l'huile. Dans une parabole, [[Le-debiteur-de-cinq-cents-deniers|un homme]] doit cinq cents deniers, « *l'autre* pentēkonta » (*Luc* 7:41). Dans une autre, [[Le-debiteur-d-huile|un débiteur]] doit cent mesures d'huile. [[L-intendant-habile|L'intendant]] lui dit : « *Prends ton reçu, assieds-toi vite, écris* pentēkonta » (*Luc* 16:6).
 
 Il compte enfin les années. On répond à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Tu n'as pas encore* pentēkonta *ans, et tu as vu* [[ʾAvraham|ʾAvřāhām]] *?* » (*Jean* 8:57). Le chiffre paraît rond.
 

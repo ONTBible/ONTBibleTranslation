@@ -24,7 +24,7 @@ Giflé pour une réponse, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Si j'ai 
 
 ### Un jeu de mots
 
-Des vignerons ont tué le fils du maître. Que fera celui-ci ? « Kakous kakōs *il les fera périr* » (*Matthieu* 21:41). Ces mauvais, il les fera mal finir. Les Grecs aimaient cette formule, où l'adjectif et l'adverbe se cognent.
+Des vignerons ont tué [[Le-fils-du-maitre-de-la-vigne|le fils]] du [[Le-maitre-de-la-vigne-louee|maître]]. Que fera celui-ci ? « Kakous kakōs *il les fera périr* » (*Matthieu* 21:41). Ces mauvais, il les fera mal finir. Les Grecs aimaient cette formule, où l'adjectif et l'adverbe se cognent.
 
 ## D'où nous le savons
 

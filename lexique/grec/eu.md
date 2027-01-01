@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un serviteur rend ses comptes. Il avait reçu cinq talents, il en rapporte dix. Son maître répond d'un mot : « Eu, *serviteur bon et digne de confiance* » (*Matthieu* 25:21). Tout seul, (*eu* / εὖ) est une approbation : « bien ! »
+[[Le-serviteur-aux-cinq-talents|Un serviteur]] rend ses comptes. Il avait reçu cinq talents, il en rapporte dix. [[Le-maitre-des-talents|Son maître]] répond d'un mot : « Eu, *serviteur bon et digne de confiance* » (*Matthieu* 25:21). Tout seul, (*eu* / εὖ) est une approbation : « bien ! »
 
 ### Bien faire, bien aller
 

@@ -10,7 +10,7 @@
 
 Une somme qu'on a reçue et qu'il faudra rendre : (*daneion* / δάνειον), le prêt.
 
-Dans la parabole, un serviteur doit dix mille talents à son roi. Il se jette à ses pieds et demande du temps. Il obtient tout autre chose : le maître, saisi de compassion, « *le relâcha et lui remit le* daneion » (*Matthieu* 18:27).
+Dans la parabole, [[Le-serviteur-sans-pitie|un serviteur]] doit dix mille talents à [[Le-roi-qui-regle-ses-comptes|son roi]]. Il se jette à ses pieds et demande du temps. Il obtient tout autre chose : le maître, saisi de compassion, « *le relâcha et lui remit le* daneion » (*Matthieu* 18:27).
 
 On traduit d'ordinaire par « dette », et cela convient. Le grec ajoute une nuance : ==cet argent avait été prêté==. Plus loin, quand le maître rappelle ce qu'il a remis, il emploie un autre mot, *ofeilē*, ce que l'on doit (*Matthieu* 18:32).
 

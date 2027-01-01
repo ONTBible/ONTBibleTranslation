@@ -15,7 +15,7 @@ De deux choses, celle qui est derrière, ou celle qui vient en second : (*huster
 
 Une seule fois, il accompagne un nom : « *dans des temps* husterois, *certains s'éloigneront de la confiance* » (*1 Timothée* 4:1). Le grec dit « des temps qui viennent après ». Il ne dit pas forcément « les derniers ».
 
-Figé au neutre, *husteron*, il devient un adverbe, « ensuite ». Il peut marquer un retournement : un fils refuse d'aller à la vigne, « *mais* husteron, *pris de regret, il y alla* » (*Matthieu* 21:29). Il ferme aussi une série : les sept maris meurent l'un après l'autre, « *et* husteron *de tous, la femme mourut* » (*Matthieu* 22:27).
+Figé au neutre, *husteron*, il devient un adverbe, « ensuite ». Il peut marquer un retournement : [[Le-premier-fils-envoye-a-la-vigne|un fils]] refuse d'aller à la vigne, « *mais* husteron, *pris de regret, il y alla* » (*Matthieu* 21:29). Il ferme aussi une série : [[Les-sept-freres|les sept maris]] meurent l'un après l'autre, « *et* husteron *de tous, la femme mourut* » (*Matthieu* 22:27).
 
 ## D'où nous le savons
 

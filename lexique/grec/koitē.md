@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-« *Mes petits enfants sont avec moi à la* koitēn ; *je ne peux pas me lever* » (*Luc* 11:7). Il est minuit, la porte est fermée, et l'ami qui demande trois pains reste dehors.
+« *Mes petits enfants sont avec moi à la* koitēn ; *je ne peux pas me lever* » (*Luc* 11:7). Il est minuit, la porte est fermée, et [[L-ami-qui-demande-trois-pains|l'ami qui demande trois pains]] reste dehors.
 
 La (*koitē* / κοίτη) est l'endroit où l'on se couche : le lit, mais aussi le gîte d'une bête ou le nid d'un oiseau. Dans la Septante, la traduction grecque de la Bible hébraïque, elle rend surtout (*mishkāv* / מִשְׁכָּב | *koitē* / κοίτη), le lit, 21 fois sur 33.
 

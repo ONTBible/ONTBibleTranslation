@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Le fils aîné rentre des champs. Il approche de la maison, et « *il entendit* sumfōnias *et des danses* » (*Luc* 15:25). Il appelle un serviteur et demande ce que c'est. Son frère est revenu.
+[[Le-fils-aine-qui-ne-veut-pas-entrer|Le fils aîné]] rentre des champs. Il approche de la maison, et « *il entendit* sumfōnias *et des danses* » (*Luc* 15:25). Il appelle [[Le-serviteur-qui-parle-au-fils-aine|un serviteur]] et demande ce que c'est. Son frère est revenu.
 
 La (*sumfōnia* / συμφωνία) réunit *sun*, « ensemble », et *fōnē*, le son, la voix : des sons qui s'accordent. Les Grecs le disaient de deux notes justes l'une avec l'autre, puis d'un groupe de musiciens. Dans ce verset, l'un des dictionnaires pense plutôt à un instrument.
 

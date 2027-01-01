@@ -8,7 +8,7 @@ Il est à table chez [[Le-chef-des-Farisaioi-qui-recoit-le-Shabbat|un chef des P
 
 ## L'histoire qu'il reçoit en réponse
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui raconte une histoire. Un homme prépare un grand repas et invite beaucoup de monde. Quand tout est prêt, chacun s'excuse. L'un a acheté un champ, l'autre cinq paires de bœufs, le troisième vient de se marier. Le maître, en colère, fait venir les pauvres, les estropiés, les aveugles et les boiteux. Il reste de la place. Il envoie alors chercher des gens sur les routes.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui raconte une histoire. [[L-homme-au-grand-repas|Un homme]] prépare un grand repas et invite beaucoup de monde. Quand tout est prêt, chacun s'excuse. [[L-invite-qui-a-achete-un-champ|L'un]] a acheté un champ, [[L-invite-qui-a-achete-des-boeufs|l'autre]] cinq paires de bœufs, [[L-invite-qui-vient-de-se-marier|le troisième]] vient de se marier. Le maître, en colère, fait venir les pauvres, les estropiés, les aveugles et les boiteux. Il reste de la place. Il envoie alors chercher des gens sur les routes.
 
 L'histoire finit ainsi : « *Aucun de ces hommes qui avaient été invités ne goûtera de mon repas* » (*Luc* 14:24). Le convive parlait de ceux qui mangeront. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui a répondu en parlant de ceux qui ne sont pas venus. *Luc* ne dit pas ce qu'il a compris.
 

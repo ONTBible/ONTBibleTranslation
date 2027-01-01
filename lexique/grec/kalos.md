@@ -30,7 +30,7 @@ C'est ce second mot qu'on lit au commencement. « **ʾĔlohīm** *vit la lumiè
 
 Une femme verse un parfum de grand prix, et on la gronde. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *Laissez-la* […] *C'est une* kalon *œuvre qu'elle a accomplie envers moi* » (*Marc* 14:6). « Bonne œuvre » est juste, mais le français y perd la beauté du geste.
 
-Il dit aussi de lui-même : « *Moi, je suis le berger* kalos » (*Jean* 10:11). La suite explique le mot : ce berger dépose sa **nèfèsh** pour les brebis, et le salarié s'enfuit quand le loup arrive.
+Il dit aussi de lui-même : « *Moi, je suis le berger* kalos » (*Jean* 10:11). La suite explique le mot : ce berger dépose sa **nèfèsh** pour les brebis, et [[Le-mercenaire-qui-fuit-le-loup|le salarié]] s'enfuit quand le loup arrive.
 
 Enfin, *kalon estin*, « il est bon », sert à juger une situation. [[Kefaʾ|Kéfāʾ]] s'écrie sur la montagne : « *Rabbi, il est* kalon *que nous soyons ici* » (*Marc* 9:5).
 

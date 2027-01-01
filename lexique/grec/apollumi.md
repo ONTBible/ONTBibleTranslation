@@ -10,7 +10,7 @@
 
 ### Un mouton, une pièce
 
-Un homme a cent moutons et il en perd un. Une femme perd une pièce d'argent, la retrouve et appelle ses voisines : « *réjouissez-vous avec moi, car j'ai trouvé la drachme que j'avais* apōlesa » (*Luc* 15:9). Le verbe est (*apollumi* / ἀπόλλυμι).
+Un homme a cent moutons et il en perd un. [[La-femme-aux-dix-drachmes|Une femme]] perd une pièce d'argent, la retrouve et appelle ses voisines : « *réjouissez-vous avec moi, car j'ai trouvé la drachme que j'avais* apōlesa » (*Luc* 15:9). Le verbe est (*apollumi* / ἀπόλλυμι).
 
 Il veut dire perdre. Il veut dire aussi ==détruire, faire périr==. Et quand le sujet subit l'action, il veut dire se perdre, être perdu, périr. En français, il faut plusieurs verbes pour rendre celui-là.
 
@@ -18,7 +18,7 @@ Il veut dire perdre. Il veut dire aussi ==détruire, faire périr==. Et quand le
 
 Des disciples, dans une barque qui se remplit, réveillent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Maître, cela ne te fait rien que nous* apollumetha *?* » (*Marc* 4:38). De vieilles outres où l'on verse du vin nouveau éclatent, et elles aussi périssent (*Luc* 5:37). [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] va chercher l'enfant pour le faire périr, et c'est encore ce verbe (*Matthieu* 2:13).
 
-La parabole du fils parti au loin joue sur les deux sens. Loin de chez lui, il dit : « *moi, ici,* j'apollumai *de faim* » (*Luc* 15:17). À son retour, le père dit : « *il était* apolōlōs, *et il a été trouvé* » (*Luc* 15:24). Le fils parlait de mourir, le père parle d'un fils perdu.
+La parabole du [[Le-fils-qui-part-au-loin|fils parti au loin]] joue sur les deux sens. Loin de chez lui, il dit : « *moi, ici,* j'apollumai *de faim* » (*Luc* 15:17). À son retour, [[Le-pere-des-deux-fils|le père]] dit : « *il était* apolōlōs, *et il a été trouvé* » (*Luc* 15:24). Le fils parlait de mourir, le père parle d'un fils perdu.
 
 ### L'hébreu avait déjà ce mot double
 

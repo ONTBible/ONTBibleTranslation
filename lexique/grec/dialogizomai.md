@@ -10,7 +10,7 @@
 
 ### L'homme qui parle tout seul
 
-La terre d'un riche a beaucoup rapporté. « *Et il* dielogizeto *en lui-même, disant : Que ferai-je, car je n'ai pas où rassembler mes fruits ?* » (*Luc* 12:17). Le verbe (*dialogizomai* / διαλογίζομαι) dit d'abord qu'on règle des comptes, puis qu'on calcule, qu'on retourne une question dans sa tête.
+La terre d'[[Le-riche-aux-greniers|un riche]] a beaucoup rapporté. « *Et il* dielogizeto *en lui-même, disant : Que ferai-je, car je n'ai pas où rassembler mes fruits ?* » (*Luc* 12:17). Le verbe (*dialogizomai* / διαλογίζομαι) dit d'abord qu'on règle des comptes, puis qu'on calcule, qu'on retourne une question dans sa tête.
 
 ### Compter et penser
 

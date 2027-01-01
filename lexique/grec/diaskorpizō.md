@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-On vanne : le grain battu est jeté en l'air et s'éparpille. C'est un des gestes du verbe (*diaskorpizō* / διασκορπίζω). Un esclave dit à son maître : tu ramasses « *là où tu n'as pas* dieskorpisas » (*Matthieu* 25:24). On peut disperser aussi une fortune : le fils cadet, au loin, « dieskorpisen *son bien* » (*Luc* 15:13).
+On vanne : le grain battu est jeté en l'air et s'éparpille. C'est un des gestes du verbe (*diaskorpizō* / διασκορπίζω). [[Le-serviteur-qui-enterre-son-talent|Un esclave]] dit à [[Le-maitre-des-talents|son maître]] : tu ramasses « *là où tu n'as pas* dieskorpisas » (*Matthieu* 25:24). On peut disperser aussi une fortune : [[Le-fils-qui-part-au-loin|le fils cadet]], au loin, « dieskorpisen *son bien* » (*Luc* 15:13).
 
 ### Le troupeau
 

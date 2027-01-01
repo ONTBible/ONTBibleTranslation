@@ -10,7 +10,7 @@
 
 ### De ma main à la tienne
 
-Un homme part en voyage. Il appelle ses serviteurs « *et leur* paredōken *ses biens* » (*Matthieu* 25:14). Le verbe (*paradidōmi* / παραδίδωμι) est fait de *didōmi*, « donner », et de *para*, « auprès ». Ce que je tenais passe chez un autre, et c'est lui qui le tient. Les Grecs le disent d'une lettre remise à son destinataire, d'un achat remis à l'acheteur, d'une ville rendue à l'ennemi.
+[[Le-maitre-des-talents|Un homme]] part en voyage. Il appelle ses serviteurs « *et leur* paredōken *ses biens* » (*Matthieu* 25:14). Le verbe (*paradidōmi* / παραδίδωμι) est fait de *didōmi*, « donner », et de *para*, « auprès ». Ce que je tenais passe chez un autre, et c'est lui qui le tient. Les Grecs le disent d'une lettre remise à son destinataire, d'un achat remis à l'acheteur, d'une ville rendue à l'ennemi.
 
 ### Livrer quelqu'un
 

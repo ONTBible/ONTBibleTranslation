@@ -14,7 +14,7 @@
 
 À Delphes, des cités grecques avaient leur (*thēsauros* / θησαυρός) : un bâtiment pour leurs richesses. Le mot nomme aussi un grenier, une chambre forte, un coffret, et enfin ce qui s'y trouve. Notre « trésor » en vient, mais il a surtout gardé le contenu.
 
-Dans *Matthieu*, les deux se rencontrent. Les visiteurs venus d'Orient ouvrent « *leurs* thēsaurous » et en tirent de l'or, de l'encens et de la myrrhe (*Matthieu* 2:11) : ce sont des coffrets. Un maître de maison tire « *de son* thēsaurou *du neuf et de l'ancien* » (*Matthieu* 13:52) : c'est sa réserve. Et celui qu'un homme trouve caché dans un champ est bien un trésor (*Matthieu* 13:44).
+Dans *Matthieu*, les deux se rencontrent. Les visiteurs venus d'Orient ouvrent « *leurs* thēsaurous » et en tirent de l'or, de l'encens et de la myrrhe (*Matthieu* 2:11) : ce sont des coffrets. [[Le-maitre-de-maison-au-tresor|Un maître de maison]] tire « *de son* thēsaurou *du neuf et de l'ancien* » (*Matthieu* 13:52) : c'est sa réserve. Et celui qu'[[L-homme-au-tresor-cache|un homme]] trouve caché dans un champ est bien un trésor (*Matthieu* 13:44).
 
 ### La réserve de la pluie
 

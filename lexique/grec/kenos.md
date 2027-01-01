@@ -10,7 +10,7 @@
 
 ### Les mains vides
 
-Un maître envoie un esclave chercher sa part de la vigne. Les vignerons le prennent, le battent, « *et le renvoyèrent* kenon » (*Marc* 12:3). Il repart sans rien. C'est le premier sens de (*kenos* / κενός) : vide, comme un pot, une fosse ou une main. Dans le chant de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], ce sont les riches qui sont renvoyés ainsi (*Luc* 1:53).
+[[Le-maitre-de-la-vigne-louee|Un maître]] envoie [[Le-premier-serviteur-envoye-aux-vignerons|un esclave]] chercher sa part de la vigne. Les vignerons le prennent, le battent, « *et le renvoyèrent* kenon » (*Marc* 12:3). Il repart sans rien. C'est le premier sens de (*kenos* / κενός) : vide, comme un pot, une fosse ou une main. Dans le chant de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], ce sont les riches qui sont renvoyés ainsi (*Luc* 1:53).
 
 ### Ce que l'hébreu disait
 

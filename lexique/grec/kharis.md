@@ -30,7 +30,7 @@ Elle peut se voir dans un acte. Des gens de [[Makedonia]] demandent comme une *k
 
 ### Dire merci
 
-Celui qui reçoit rend quelque chose, et le grec garde le même mot : *kharis* est aussi la reconnaissance. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande à propos d'un maître : « *A-t-il de la* kharin *pour l'esclave, parce qu'il a fait ce qui était ordonné ?* » (*Luc* 17:9).
+Celui qui reçoit rend quelque chose, et le grec garde le même mot : *kharis* est aussi la reconnaissance. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande à propos d'un maître : « *A-t-il de la* kharin *pour* [[Le-serviteur-revenu-des-champs|l'esclave]], *parce qu'il a fait ce qui était ordonné ?* » (*Luc* 17:9).
 
 Plusieurs lettres s'ouvrent ainsi : « Kharis *à vous et* **shālōm** » (*1 Corinthiens* 1:3). On traduit d'habitude « grâce », et le français garde bien les trois sens : un geste a de la grâce, on accorde une grâce, on rend grâce.
 

@@ -19,7 +19,7 @@ La toute première fois, c'est une caisse qui va flotter. « *Trois cents coudé
 
 **Qōmāh** (*qōmāh* / קוֹמָה) vient de **qūm**, se lever, se tenir debout. **Māqōm**, le lieu, en vient aussi. La **qōmāh** se prend depuis le sol, vers le haut : ==c'est la taille de ce qui est debout==.
 
-Elle se dit donc aussi des vivants. Un homme regarde celle qu'il aime : « *ta **qōmāh** ressemble au palmier* » (*Cantique* 7:8 (7:7)).
+Elle se dit donc aussi des vivants. [[Le-bien-aime-du-Cantique|Un homme]] regarde [[La-Shulammit|celle qu'il aime]] : « *ta **qōmāh** ressemble au palmier* » (*Cantique* 7:8 (7:7)).
 
 ## Le plus grand de la famille
 

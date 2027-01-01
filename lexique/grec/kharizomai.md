@@ -15,7 +15,7 @@ Rendre service à quelqu'un, lui accorder ce qu'il aime, donner sans faire payer
 
 ### Remettre une dette
 
-Deux hommes doivent de l'argent au même prêteur, l'un dix fois plus que l'autre. « *Comme ils n'avaient pas de quoi rendre, il* ekharisato *à tous les deux* » (*Luc* 7:42). ==La dette devient un cadeau.== De là, le verbe prend le sens de pardonner, dans la moitié environ de ses 23 emplois. À propos d'un homme qui a causé de la tristesse, [[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Corinthiens de « kharisasthai *et d'encourager, de peur que cet homme ne soit englouti par une tristesse excessive* » (*2 Corinthiens* 2:7).
+Deux hommes doivent de l'argent au [[Le-preteur-aux-deux-debiteurs|même prêteur]], [[Le-debiteur-de-cinq-cents-deniers|l'un]] dix fois plus que [[Le-debiteur-de-cinquante-deniers|l'autre]]. « *Comme ils n'avaient pas de quoi rendre, il* ekharisato *à tous les deux* » (*Luc* 7:42). ==La dette devient un cadeau.== De là, le verbe prend le sens de pardonner, dans la moitié environ de ses 23 emplois. À propos d'un homme qui a causé de la tristesse, [[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Corinthiens de « kharisasthai *et d'encourager, de peur que cet homme ne soit englouti par une tristesse excessive* » (*2 Corinthiens* 2:7).
 
 ### Livrer un homme
 

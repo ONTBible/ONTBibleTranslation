@@ -8,7 +8,7 @@
 
 ### Au-dessus
 
-Des mages suivent une étoile. Elle avance devant eux, puis s'arrête « epanō *de l'endroit où était l'enfant* » (*Matthieu* 2:9). (*epanō* / ἐπάνω) joint *epi*, « sur », et *anō*, « en haut ». Il se dit de ce qui est au-dessus, que les choses se touchent ou non : une ville posée sur une montagne (*Matthieu* 5:14), un cavalier sur son cheval (*Apocalypse* 6:8).
+Des mages suivent une étoile. Elle avance devant eux, puis s'arrête « epanō *de l'endroit où était l'enfant* » (*Matthieu* 2:9). (*epanō* / ἐπάνω) joint *epi*, « sur », et *anō*, « en haut ». Il se dit de ce qui est au-dessus, que les choses se touchent ou non : une ville posée sur une montagne (*Matthieu* 5:14), [[Le-cavalier-au-cheval-verdatre|un cavalier]] sur son cheval (*Apocalypse* 6:8).
 
 On peut même être au-dessus sans le savoir. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compare des gens à des tombes qu'on ne voit pas : « *les hommes qui marchent* epanō *ne le savent pas* » (*Luc* 11:44).
 
@@ -20,7 +20,7 @@ Avec un nombre, le mot veut dire « plus de ». Un parfum aurait pu se vendre 
 
 ### Qui a autorité
 
-Être au-dessus, c'est aussi commander. Dans une parabole, un serviteur fidèle reçoit autorité « epanō *dix villes* » (*Luc* 19:17). Et *Jean* 3:31 passe du lieu au rang : « *Celui qui vient d'en haut est* epanō *de tous* ».
+Être au-dessus, c'est aussi commander. Dans une parabole, [[Le-serviteur-aux-dix-mines|un serviteur fidèle]] reçoit autorité « epanō *dix villes* » (*Luc* 19:17). Et *Jean* 3:31 passe du lieu au rang : « *Celui qui vient d'en haut est* epanō *de tous* ».
 
 ## D'où nous le savons
 

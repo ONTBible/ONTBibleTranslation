@@ -14,7 +14,7 @@ L'hébreu fait comme le grec. (*Kallāh* / כַּלָּה | *numfē* / νύμφ�
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] emploie le mot dans ce sens-là : il est venu dresser « *une* numfē *contre sa belle-mère* » (*Matthieu* 10:35).
 
-L'*Apocalypse* garde l'autre. La ville nouvelle descend, « *préparée comme une* numfē *parée pour son mari* » (*Apocalypse* 21:2). Plus loin, elle parle : avec la **Řūaḥ**, elle dit « *Viens* » (*Apocalypse* 22:17).
+L'*Apocalypse* garde l'autre. [[L-epouse-de-l-agneau|La ville nouvelle]] descend, « *préparée comme une* numfē *parée pour son mari* » (*Apocalypse* 21:2). Plus loin, elle parle : avec la **Řūaḥ**, elle dit « *Viens* » (*Apocalypse* 22:17).
 
 ## D'où nous le savons
 

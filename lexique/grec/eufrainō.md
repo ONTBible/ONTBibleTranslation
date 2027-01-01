@@ -10,9 +10,9 @@
 
 ### La joie à table
 
-Un père fait tuer le veau gras : « *mangeons et* eufranthōmen » (*Luc* 15:23). Le verbe (*eufrainō* / εὐφραίνω) veut dire réjouir et, au passif, se réjouir, être à la fête. Il va bien avec un repas. Un riche se le promet à lui-même : « *repose-toi, mange, bois*, eufrainou » (*Luc* 12:19). Un autre le fait chaque jour, avec éclat, en habits de pourpre (*Luc* 16:19).
+[[Le-pere-des-deux-fils|Un père]] fait tuer le veau gras : « *mangeons et* eufranthōmen » (*Luc* 15:23). Le verbe (*eufrainō* / εὐφραίνω) veut dire réjouir et, au passif, se réjouir, être à la fête. Il va bien avec un repas. [[Le-riche-aux-greniers|Un riche]] se le promet à lui-même : « *repose-toi, mange, bois*, eufrainou » (*Luc* 12:19). [[Le-riche-a-la-porte-d-ʾElʿazar|Un autre]] le fait chaque jour, avec éclat, en habits de pourpre (*Luc* 16:19).
 
-Le fils aîné, lui, n'a jamais eu un chevreau pour *eufranthō* avec ses amis (*Luc* 15:29). Le père répond : « *il fallait* eufranthēnai *et se réjouir* » (*Luc* 15:32).
+[[Le-fils-aine-qui-ne-veut-pas-entrer|Le fils aîné]], lui, n'a jamais eu un chevreau pour *eufranthō* avec ses amis (*Luc* 15:29). Le père répond : « *il fallait* eufranthēnai *et se réjouir* » (*Luc* 15:32).
 
 ### Sāmaḥ
 
@@ -24,7 +24,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, ce verbe est su
 
 Une seule fois, le verbe est actif. [[Shaʾul-de-Tarsos|Shāʾūl]] a décidé de ne pas retourner chez les Corinthiens dans la tristesse. S'il les attriste, demande-t-il, « *qui est* l'eufrainōn *pour moi, sinon celui que j'attriste ?* » (*2 Corinthiens* 2:2).
 
-On se réjouit aussi d'une mort. Dans l'Apocalypse, deux **nəvīʾīm** ont été tués, et les habitants de l'**ʾèřèts** « eufrainontai *et s'enverront des cadeaux* » (*Apocalypse* 11:10).
+On se réjouit aussi d'une mort. Dans l'Apocalypse, [[Les-deux-temoins-de-la-vision|deux]] **nəvīʾīm** ont été tués, et les habitants de l'**ʾèřèts** « eufrainontai *et s'enverront des cadeaux* » (*Apocalypse* 11:10).
 
 ## D'où nous le savons
 

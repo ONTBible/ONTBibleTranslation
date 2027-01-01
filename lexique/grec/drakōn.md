@@ -11,7 +11,7 @@
 
 ### Une bête rouge
 
-« *Et voici un grand* drakōn *rouge feu, ayant sept têtes et dix cornes* » (*Apocalypse* 12:3). Sa queue entraîne le tiers des étoiles. Il se tient devant une femme qui va accoucher, pour dévorer l'enfant.
+« *Et voici un grand* drakōn *rouge feu, ayant sept têtes et dix cornes* » (*Apocalypse* 12:3). Sa queue entraîne le tiers des étoiles. Il se tient devant [[La-femme-vetue-du-soleil|une femme]] qui va accoucher, pour dévorer [[Le-fils-de-la-femme-vetue-du-soleil|l'enfant]].
 
 Notre « dragon » vient de là, avec des ailes et des flammes que ce récit ne lui donne pas. Ce qui sort de sa gueule, c'est un fleuve (*Apocalypse* 12:16). En grec, le (*drakōn* / δράκων) est d'abord un serpent. Son nom vient sans doute d'un verbe qui veut dire regarder.
 

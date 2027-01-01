@@ -8,7 +8,7 @@
 
 ### Se laisser toucher, et agir
 
-Un homme riche, dans les tourments, voit [[ʾAvraham|ʾAvřāhām]] de loin et crie : « *Père* [[ʾAvraham|ʾAvřāhām]], eleēson *moi, et envoie* [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] » (*Luc* 16:24). Il demande de la pitié, et tout de suite un geste : un doigt trempé dans l'eau. Le verbe (*eleaō* / ἐλεάω), qui s'écrit plus souvent *eleeō*, unit les deux. ==La compassion y va jusqu'à l'aide.==
+[[Le-riche-a-la-porte-d-ʾElʿazar|Un homme riche]], dans les tourments, voit [[ʾAvraham|ʾAvřāhām]] de loin et crie : « *Père* [[ʾAvraham|ʾAvřāhām]], eleēson *moi, et envoie* [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] » (*Luc* 16:24). Il demande de la pitié, et tout de suite un geste : un doigt trempé dans l'eau. Le verbe (*eleaō* / ἐλεάω), qui s'écrit plus souvent *eleeō*, unit les deux. ==La compassion y va jusqu'à l'aide.==
 
 ### Ce que l'hébreu mettait dessous
 

@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Un fils cadet a réuni tout ce qu'il a, il est parti dans un pays lointain, « *et là il dispersa son bien en vivant* asōtōs » (*Luc* 15:13). (*Asōtōs* / ἀσώτως) dit comment il vit : en dépensier, sans rien garder.
+[[Le-fils-qui-part-au-loin|Un fils cadet]] a réuni tout ce qu'il a, il est parti dans un pays lointain, « *et là il dispersa son bien en vivant* asōtōs » (*Luc* 15:13). (*Asōtōs* / ἀσώτως) dit comment il vit : en dépensier, sans rien garder.
 
 Le même mot, chez les Grecs, se dit aussi de celui qui est perdu, dont on n'espère plus qu'il s'en tire.
 
-On traduit parfois par « dans la débauche ». Le verset ne va pas jusque-là : il parle du bien dispersé. C'est le frère aîné qui, plus tard, accusera le cadet d'avoir tout mangé avec des prostituées (*Luc* 15:30).
+On traduit parfois par « dans la débauche ». Le verset ne va pas jusque-là : il parle du bien dispersé. C'est [[Le-fils-aine-qui-ne-veut-pas-entrer|le frère aîné]] qui, plus tard, accusera le cadet d'avoir tout mangé avec des prostituées (*Luc* 15:30).
 
 ## D'où nous le savons
 

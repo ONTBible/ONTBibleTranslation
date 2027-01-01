@@ -11,7 +11,7 @@
 
 Le champ est déjà semé. Quelqu'un passe et sème encore, par-dessus : c'est (*epispeirō* / ἐπισπείρω), de *epi*, « sur », et *speirō*, « semer ». Un paysan grec peut le faire pour son bien, quand il ressème avec du grain frais.
 
-Dans la parabole, c'est un mauvais coup. Un homme a semé de la bonne semence dans son champ. « *Pendant que les gens dormaient, son ennemi vint, et il* epespeiren *des* zizania *au milieu du blé, et il s'en alla* » (*Matthieu* 13:25). Les *zizania* sont une mauvaise herbe ; notre mot « zizanie » en vient. Elles paraissent plus tard, quand le blé a poussé et porte son fruit.
+Dans la parabole, c'est un mauvais coup. [[Le-maitre-du-champ-aux-ivraies|Un homme]] a semé de la bonne semence dans son champ. « *Pendant que les gens dormaient, son ennemi vint, et il* epespeiren *des* zizania *au milieu du blé, et il s'en alla* » (*Matthieu* 13:25). Les *zizania* sont une mauvaise herbe ; notre mot « zizanie » en vient. Elles paraissent plus tard, quand le blé a poussé et porte son fruit.
 
 ## D'où nous le savons
 

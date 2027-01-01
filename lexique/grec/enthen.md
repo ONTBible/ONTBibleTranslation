@@ -11,7 +11,7 @@
 
 « *Vous direz à cette montagne : Passe* enthen *là-bas, et elle passera* » (*Matthieu* 17:20). L'adverbe (*enthen* / ἔνθεν) veut dire « d'ici ». Il est de la même famille qu'*enteuthen*, qui a le même sens et paraît plus souvent.
 
-Il faut un autre lieu en face. Ici, c'est *ekei*, « là-bas ». Dans l'autre emploi, c'est *ekeithen*, « de là-bas ». [[ʾAvraham|ʾAvřāhām]] parle à un riche mort, qui l'appelle depuis les tourments : un grand gouffre a été établi, « *afin que ceux qui veulent traverser* enthen *vers vous ne le puissent pas, et que de là-bas on ne passe pas non plus vers nous* » (*Luc* 16:26). ==Le mot place celui qui parle sur un bord.==
+Il faut un autre lieu en face. Ici, c'est *ekei*, « là-bas ». Dans l'autre emploi, c'est *ekeithen*, « de là-bas ». [[ʾAvraham|ʾAvřāhām]] parle à [[Le-riche-a-la-porte-d-ʾElʿazar|un riche]] mort, qui l'appelle depuis les tourments : un grand gouffre a été établi, « *afin que ceux qui veulent traverser* enthen *vers vous ne le puissent pas, et que de là-bas on ne passe pas non plus vers nous* » (*Luc* 16:26). ==Le mot place celui qui parle sur un bord.==
 
 Les Grecs l'employaient aussi pour le temps, « à partir de là », et pour la descendance : de qui l'on est né.
 

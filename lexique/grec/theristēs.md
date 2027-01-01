@@ -12,7 +12,7 @@
 
 Celui qui coupe le blé mûr, c'est le (*theristēs* / θεριστής), le moissonneur. Son nom vient du verbe *therizō*, moissonner.
 
-On ne le rencontre que dans une parabole de *Matthieu* et dans son explication. De la mauvaise herbe a poussé au milieu du blé. Le maître refuse qu'on l'arrache tout de suite : on déracinerait le blé avec elle. Il faut laisser grandir les deux ensemble.
+On ne le rencontre que dans une parabole de *Matthieu* et dans son explication. De la mauvaise herbe a poussé au milieu du blé. [[Le-maitre-du-champ-aux-ivraies|Le maître]] refuse qu'on l'arrache tout de suite : on déracinerait le blé avec elle. Il faut laisser grandir les deux ensemble.
 
 C'est au moment de la moisson qu'il donnera ses ordres : « *je dirai aux* theristais *: ramassez d'abord la mauvaise herbe, et liez-la en bottes pour la brûler ; quant au blé, rassemblez-le dans mon grenier* » (*Matthieu* 13:30). ==Le tri leur revient==, le moment venu.
 

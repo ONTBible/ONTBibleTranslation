@@ -16,7 +16,7 @@ Une main, un bâton, un fouet s'abat : (*tuptō* / τύπτω), frapper, battre.
 
 ### Se frapper soi-même
 
-Un collecteur de taxes se tient à distance et ne veut même pas lever les yeux vers les **shāmayim**. « *Il* etupte *sa poitrine en disant :* **ʾĔlohīm**, *sois-moi favorable* » (*Luc* 18:13). Les foules font le même geste en quittant le lieu où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de mourir (*Luc* 23:48).
+[[Le-collecteur-d-impots-qui-prie-au-Temple|Un collecteur de taxes]] se tient à distance et ne veut même pas lever les yeux vers les **shāmayim**. « *Il* etupte *sa poitrine en disant :* **ʾĔlohīm**, *sois-moi favorable* » (*Luc* 18:13). Les foules font le même geste en quittant le lieu où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de mourir (*Luc* 23:48).
 
 ### Sans la main
 

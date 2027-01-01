@@ -13,7 +13,7 @@ On descend une voile, on ôte un fardeau de ses épaules, on ferme les yeux d'un
 
 ### Descendre un corps, abattre un grenier
 
-C'est le verbe employé pour le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Yosef-de-Harimataia|Yōséf]] achète un drap, descend le corps et l'y enveloppe (*Marc* 15:46). Ailleurs, un riche parle de ses greniers : « kathelō *mes greniers et j'en bâtirai de plus grands* » (*Luc* 12:18). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] chante celui qui « katheilen *des puissants de leurs trônes* » (*Luc* 1:52).
+C'est le verbe employé pour le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Yosef-de-Harimataia|Yōséf]] achète un drap, descend le corps et l'y enveloppe (*Marc* 15:46). Ailleurs, [[Le-riche-aux-greniers|un riche]] parle de ses greniers : « kathelō *mes greniers et j'en bâtirai de plus grands* » (*Luc* 12:18). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] chante celui qui « katheilen *des puissants de leurs trônes* » (*Luc* 1:52).
 
 La Septante, la traduction grecque de la Bible hébraïque, montre les deux mêmes côtés. Sur 19 emplois comparés, sept rendent *nāthats*, « démolir », et cinq *yāřad*, « descendre ».
 

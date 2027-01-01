@@ -13,7 +13,7 @@ Qui met-on sur la liste des invités ? D'ordinaire ses amis, ses frères, ses ri
 
 L'(*anapēros* / ἀνάπηρος) est la personne mutilée, estropiée, celle qui a perdu un membre ou son usage. Le mot vient de *pēros*, qui dit déjà la mutilation. Les manuscrits de [[Loukas|Lūqās]] l'écrivent aussi *anapeiros*, simple différence d'orthographe.
 
-==La liste revient presque telle quelle dans la parabole qui suit.== Les premiers invités se sont excusés. Le maître envoie son serviteur dans les places et les ruelles chercher « *les pauvres, les* anapeirous, *les aveugles et les boiteux* » (*Luc* 14:21). Ceux-là n'ont rien à rendre.
+==La liste revient presque telle quelle dans la parabole qui suit.== Les premiers invités se sont excusés. [[L-homme-au-grand-repas|Le maître]] envoie [[Le-serviteur-du-grand-repas|son serviteur]] dans les places et les ruelles chercher « *les pauvres, les* anapeirous, *les aveugles et les boiteux* » (*Luc* 14:21). Ceux-là n'ont rien à rendre.
 
 ## D'où nous le savons
 

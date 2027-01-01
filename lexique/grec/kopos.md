@@ -16,7 +16,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, dix emplois sur
 
 ### Donner du mal
 
-« *Ne me cause pas de* kopous », répond l'homme déjà couché à l'ami qui frappe (*Luc* 11:7). La tournure est courante pour dire : ne m'ennuie pas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] défend ainsi la femme au parfum : « *pourquoi causez-vous des* kopous *à cette femme ?* » (*Matthieu* 26:10).
+« *Ne me cause pas de* kopous », répond [[L-ami-deja-couche|l'homme déjà couché]] à [[L-ami-qui-demande-trois-pains|l'ami qui frappe]] (*Luc* 11:7). La tournure est courante pour dire : ne m'ennuie pas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] défend ainsi la femme au parfum : « *pourquoi causez-vous des* kopous *à cette femme ?* » (*Matthieu* 26:10).
 
 ### La peine des autres
 

@@ -11,7 +11,7 @@
 
 ### Sans rien entre les deux
 
-[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] parle d'un homme qui regarde son visage dans un miroir. « *Il s'est observé, il est parti, et* eutheōs *il a oublié comment il était* » (*Jacques* 1:24). À peine parti, il ne sait plus.
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] parle d'[[L-homme-au-miroir|un homme]] qui regarde son visage dans un miroir. « *Il s'est observé, il est parti, et* eutheōs *il a oublié comment il était* » (*Jacques* 1:24). À peine parti, il ne sait plus.
 
 C'est le travail de (*eutheōs* / εὐθέως) : ==« aussitôt »==. Il est tiré de *euthus*, « droit ». Une ligne droite ne fait pas de détour ; un geste *eutheōs* non plus.
 

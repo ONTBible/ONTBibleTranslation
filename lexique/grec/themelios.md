@@ -17,7 +17,7 @@ Le (*themelios* / θεμέλιος) est la fondation, ou la pierre qu'on met des
 
 ### Ce qui se pose en premier
 
-Celui qui pose le *themelios* d'une tour et ne peut achever s'expose aux moqueries de tous ceux qui regardent (*Luc* 14:29).
+[[L-homme-qui-batit-une-tour|Celui]] qui pose le *themelios* d'une tour et ne peut achever s'expose aux moqueries de tous ceux qui regardent (*Luc* 14:29).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] en tire une image de son travail : « *comme un sage architecte, j'ai posé un* themelion, *et un autre bâtit dessus* » (*1 Corinthiens* 3:10). Il précise que ce *themelios* est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'Oint, et qu'on ne peut en poser d'autre (*1 Corinthiens* 3:11).
 

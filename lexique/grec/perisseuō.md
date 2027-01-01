@@ -17,7 +17,7 @@ Une veuve met deux pièces dans le tronc. Les autres, dit [[Yeshuaʿ-de-Natsrat|
 
 ### Quelqu'un qui abonde
 
-Le sujet peut être une personne. Un fils parti loin meurt de faim et se souvient que chez son père les ouvriers « perisseuontai *de pain* » (*Luc* 15:17). [[Shaʾul-de-Tarsos|Shāʾūl]] a connu les deux états : « *je sais être abaissé, je sais aussi* perisseuein » (*Philippiens* 4:12).
+Le sujet peut être une personne. [[Le-fils-qui-part-au-loin|Un fils]] parti loin meurt de faim et se souvient que chez son père les ouvriers « perisseuontai *de pain* » (*Luc* 15:17). [[Shaʾul-de-Tarsos|Shāʾūl]] a connu les deux états : « *je sais être abaissé, je sais aussi* perisseuein » (*Philippiens* 4:12).
 
 Cela peut vouloir dire dépasser les autres : « *si votre* **tsədāqāh** *ne* perisseusē *pas plus que celle des scribes et des* [[Farisaioi|Pəřūshīm]] » (*Matthieu* 5:20).
 

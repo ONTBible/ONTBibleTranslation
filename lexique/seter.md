@@ -55,7 +55,7 @@ Deux scènes pour finir, et elles se répondent.
 
 Un **nāvīʾ** debout devant un roi : « *ʾattāh ʿāsīthā va-sāthèř* » (אַתָּה עָשִׂיתָ בַסָּתֶר) — « *toi, tu as fait cela ==à couvert==* » — et moi, dit **YHWH**, je ferai cette chose devant tout le peuple et *nègèd ha-shāmèsh* (וְנֶגֶד הַשָּׁמֶשׁ), ==devant le soleil== (*2 Samuel* 12:12). Le **séthèř** n'est pas puni : il est ==retourné==. Ce qui fut fait sans témoin sera refait avec le plus grand témoin qu'il y ait.
 
-Et la table de la femme insensée : « *wə-lèḥèm səthāřīm yinʿām* » (וְלֶחֶם סְתָרִים יִנְעָם), « *et le pain des couverts est doux* » (*Proverbes* 9:17). C'est le pain qu'on mange sans témoin, et la phrase le met à côté des « *eaux volées* ». ==Le goût vient de l'endroit, pas du pain.==
+Et la table de [[La-femme-Folie|la femme insensée]] : « *wə-lèḥèm səthāřīm yinʿām* » (וְלֶחֶם סְתָרִים יִנְעָם), « *et le pain des couverts est doux* » (*Proverbes* 9:17). C'est le pain qu'on mange sans témoin, et la phrase le met à côté des « *eaux volées* ». ==Le goût vient de l'endroit, pas du pain.==
 
 ## Le mot grec, et ce qu'il est devenu
 

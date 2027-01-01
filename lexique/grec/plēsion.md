@@ -21,7 +21,7 @@ Dans le *Cantique*, c'est même un mot d'amoureux. Neuf fois, *plēsion* y tradu
 
 ### La question retournée
 
-Un homme versé dans la *Tōřāh* demande à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Et qui est mon* plēsion ? » (*Luc* 10:29). Il cherche à qui s'applique le commandement. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte l'histoire du blessé que deux passants évitent et qu'un troisième soigne, puis il demande : « *Lequel de ces trois te semble être devenu le* plēsion *de celui qui était tombé aux mains des brigands ?* » (10:36). ==Le mot est passé du blessé à celui qui s'arrête.==
+Un homme versé dans la *Tōřāh* demande à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Et qui est mon* plēsion ? » (*Luc* 10:29). Il cherche à qui s'applique le commandement. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte l'histoire du [[L-homme-blesse-sur-la-route-de-Yeriḥo|blessé]] que deux passants évitent et qu'[[Le-Samaritain-qui-s-arrete|un troisième]] soigne, puis il demande : « *Lequel de ces trois te semble être devenu le* plēsion *de celui qui était tombé aux mains des brigands ?* » (10:36). ==Le mot est passé du blessé à celui qui s'arrête.==
 
 ## D'où nous le savons
 

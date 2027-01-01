@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un homme riche « *s'habillait de pourpre et de lin fin, et festoyait chaque jour* lamprōs » (*Luc* 16:19). Ainsi commence le récit du riche et de [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], couché à sa porte.
+[[Le-riche-a-la-porte-d-ʾElʿazar|Un homme riche]] « *s'habillait de pourpre et de lin fin, et festoyait chaque jour* lamprōs » (*Luc* 16:19). Ainsi commence le récit du riche et de [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], couché à sa porte.
 
 Le mot (*lamprōs* / λαμπρῶς) vient de *lampros*, « brillant ». C'est la manière : avec éclat. Pour un repas, il parle de luxe, d'une table somptueuse. « Magnifiquement » le rend assez bien ; il perd seulement la lumière qu'on entend dans le grec.
 

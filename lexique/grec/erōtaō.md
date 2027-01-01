@@ -16,7 +16,7 @@ Des **kohănīm** et des [[Lewi|Ləwiyyim]] arrivent de [[Yerushalayim|Yəřūsh
 
 ### Demander un service
 
-Un invité ne veut plus venir au repas. Il a acheté un champ, il doit aller le voir : « erōtō *se, tiens-moi pour excusé* » (*Luc* 14:18). Là, il ne pose aucune question. Il prie qu'on lui accorde quelque chose.
+[[L-invite-qui-a-achete-un-champ|Un invité]] ne veut plus venir au repas. Il a acheté un champ, il doit aller le voir : « erōtō *se, tiens-moi pour excusé* » (*Luc* 14:18). Là, il ne pose aucune question. Il prie qu'on lui accorde quelque chose.
 
 Ce second emploi est plus tardif en grec. Le verbe y rejoint *aiteō*, « demander pour obtenir ». Le français « demander » réunit lui aussi ces deux gestes : demander l'heure, demander de l'aide.
 
@@ -24,7 +24,7 @@ Ce second emploi est plus tardif en grec. Le verbe y rejoint *aiteō*, « deman
 
 La Septante, la traduction grecque de la Bible hébraïque, met *erōtaō* sur (*shāʾal* / שָׁאַל | *erōtaō* / ἐρωτάω) 45 fois sur 46. Or ==*shāʾal* dit déjà les deux : interroger et réclamer.== On s'est donc demandé si le second sens venait de l'hébreu. Abbott-Smith pense que non : le grec de cette époque y arrivait seul.
 
-« *Demandez le* **shālōm** *de* [[Yerushalayim|Yəřūshālayim]] », dit le psaume avec *shāʾal* (*Psaumes* 122:6). La Septante y met *erōtaō*. Une tournure proche se lit dans la parabole du roi trop faible pour se battre : il envoie des messagers et « erōta *ce qui mène au* **shālōm** » (*Luc* 14:32).
+« *Demandez le* **shālōm** *de* [[Yerushalayim|Yəřūshālayim]] », dit le psaume avec *shāʾal* (*Psaumes* 122:6). La Septante y met *erōtaō*. Une tournure proche se lit dans la parabole du [[Le-roi-qui-compte-ses-soldats|roi trop faible]] pour se battre : il envoie des messagers et « erōta *ce qui mène au* **shālōm** » (*Luc* 14:32).
 
 ### Quand les deux verbes se croisent
 

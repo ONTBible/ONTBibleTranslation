@@ -16,7 +16,7 @@ Chez *Luc*, les cinq emplois parlent du même lac. [[Yeshuaʿ-de-Natsrat|Yéshū
 
 ### L'étang de feu
 
-Les six autres emplois sont dans l'*Apocalypse*, et cette *limnē* brûle. La bête et le faux **nāvīʾ** y sont jetés vivants, dans « *la* limnēn *de feu qui brûle avec du soufre* » (*Apocalypse* 19:20). Le *diabolos* les y rejoint (*Apocalypse* 20:10).
+Les six autres emplois sont dans l'*Apocalypse*, et cette *limnē* brûle. [[Le-huitieme-roi-de-la-vision|La bête]] et le [[Le-faux-prophete-de-la-bete|faux]] **nāvīʾ** y sont jetés vivants, dans « *la* limnēn *de feu qui brûle avec du soufre* » (*Apocalypse* 19:20). Le *diabolos* les y rejoint (*Apocalypse* 20:10).
 
 Quelques versets plus loin : « *Et la mort et le* hadēs *furent jetés dans la* limnēn *de feu. Ceci est la deuxième mort, la* limnē *de feu* » (*Apocalypse* 20:14). ==La mort elle-même y est jetée.== Le *hadēs* est le lieu où sont les morts. Le livre distingue donc deux lieux, que le mot « enfer » a souvent fondus en français.
 

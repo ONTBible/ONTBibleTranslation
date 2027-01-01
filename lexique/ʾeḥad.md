@@ -10,7 +10,7 @@
 
 ## Un
 
-C'est le nombre un. L'hébreu l'emploie 970 fois, et le plus souvent sans mystère : un jour, un homme, une ville. La loi demande deux ou trois témoins, et non « *la bouche d'un* ʾèḥād *témoin* » (Deutéronome 17:6). Un pauvre n'a « *qu'une* ʾaḥath *petite brebis* » (2 Samuel 12:3 ; *ʾaḥath* est le féminin).
+C'est le nombre un. L'hébreu l'emploie 970 fois, et le plus souvent sans mystère : un jour, un homme, une ville. La loi demande deux ou trois témoins, et non « *la bouche d'un* ʾèḥād *témoin* » (Deutéronome 17:6). [[Le-pauvre-de-Natan|Un pauvre]] n'a « *qu'une* ʾaḥath *petite brebis* » (2 Samuel 12:3 ; *ʾaḥath* est le féminin).
 
 Le mot peut donc dire « un seul ». Mais il a aussi un emploi plus étonnant, et c'est pour lui que l'ONT le garde en hébreu.
 

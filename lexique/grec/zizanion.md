@@ -10,7 +10,7 @@
 
 Le blé lève, et une autre herbe lève avec lui. C'est le (*zizanion* / ζιζάνιον), probablement l'ivraie, une plante qui ressemble au blé. L'origine du mot est incertaine. Le Talmud a un mot proche, *zūnīn*, et l'on a aussi pensé au nom sumérien du blé.
 
-Les huit emplois sont dans une seule parabole et son explication, au chapitre 13 de *Matthieu*. Pendant que les gens dorment, un ennemi « *sema par-dessus des* zizania *au milieu du blé, et s'en alla* » (*Matthieu* 13:25). Les serviteurs ne les voient que lorsque le blé fait son fruit. Ils proposent de les ramasser. Le maître refuse, « *de peur qu'en ramassant les* zizania, *vous ne déraciniez en même temps le blé* » (*Matthieu* 13:29). Le tri attendra la moisson.
+Les huit emplois sont dans une seule parabole et son explication, au chapitre 13 de *Matthieu*. Pendant que les gens dorment, [[L-ennemi-qui-seme-l-ivraie|un ennemi]] « *sema par-dessus des* zizania *au milieu du blé, et s'en alla* » (*Matthieu* 13:25). Les serviteurs ne les voient que lorsque le blé fait son fruit. Ils proposent de les ramasser. [[Le-maitre-du-champ-aux-ivraies|Le maître]] refuse, « *de peur qu'en ramassant les* zizania, *vous ne déraciniez en même temps le blé* » (*Matthieu* 13:29). Le tri attendra la moisson.
 
 Notre mot « zizanie » sort de cette page. Semer la zizanie, c'est aujourd'hui brouiller des gens entre eux. Ici, le mot nomme la plante, et l'explication y voit des gens : « *les* zizania *sont les fils du mauvais* » (*Matthieu* 13:38).
 

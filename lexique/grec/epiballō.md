@@ -20,7 +20,7 @@ Le verbe peut se passer d'objet. Alors la chose se jette elle-même : « *les v
 
 ### Ce qui revient à chacun
 
-Un fils réclame « *la part de la fortune* epiballon » (*Luc* 15:12), la part qui lui tombe, qui lui revient. C'était une formule consacrée, fréquente dans les papyrus grecs.
+[[Le-fils-qui-part-au-loin|Un fils]] réclame « *la part de la fortune* epiballon » (*Luc* 15:12), la part qui lui tombe, qui lui revient. C'était une formule consacrée, fréquente dans les papyrus grecs.
 
 ### Un mot obscur
 

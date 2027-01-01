@@ -11,7 +11,7 @@
 
 ### Sans traîner
 
-Un maître de maison voit ses invités se dérober. En colère, il dit à son esclave : « *Sors* takheōs *dans les places et les rues de la ville* » (*Luc* 14:21). Le mot (*takheōs* / ταχέως) est l'adverbe tiré de *takhus*, « rapide » : vite, sans perdre de temps.
+[[L-homme-au-grand-repas|Un maître de maison]] voit ses invités se dérober. En colère, il dit à [[Le-serviteur-du-grand-repas|son esclave]] : « *Sors* takheōs *dans les places et les rues de la ville* » (*Luc* 14:21). Le mot (*takheōs* / ταχέως) est l'adverbe tiré de *takhus*, « rapide » : vite, sans perdre de temps.
 
 [[Miryam-de-Beit-Anyah|Miřyām]], la sœur de [[Martaʾ|Māřthāʾ]], se lève *takheōs* et sort, et ceux qui la consolaient la suivent (*Jean* 11:31). Dans les lettres, c'est le mot des visites promises : « *je viendrai* takheōs *chez vous, si le Seigneur le veut* » (*1 Corinthiens* 4:19).
 

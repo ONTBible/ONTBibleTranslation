@@ -16,7 +16,7 @@ Le mot vient d'*akē*, la pointe. Les Grecs appellent (*akantha* / ἄκανθα
 
 ### Le champ et le sol
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le mot hébreu le plus fréquent dessous est (*qōts* / קוֹץ | *akantha* / ἄκανθα), l'épine : 7 emplois sur 16. *Qōts* est ce que l'**ʾădāmāh** fait pousser devant l'**ʾādām** après le Jardin (*Genèse* 3:18). Le paysan de la parabole connaît ce sol : « *les* akanthai *montèrent et étouffèrent* » le grain (*Matthieu* 13:7).
+Dans la Septante, la traduction grecque de la Bible hébraïque, le mot hébreu le plus fréquent dessous est (*qōts* / קוֹץ | *akantha* / ἄκανθα), l'épine : 7 emplois sur 16. *Qōts* est ce que l'**ʾădāmāh** fait pousser devant l'**ʾādām** après le Jardin (*Genèse* 3:18). [[Le-semeur|Le paysan de la parabole]] connaît ce sol : « *les* akanthai *montèrent et étouffèrent* » le grain (*Matthieu* 13:7).
 
 ### Sur la tête du roi
 

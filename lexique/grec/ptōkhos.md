@@ -11,7 +11,7 @@
 
 ### Celui qui tend la main
 
-Un homme couvert de plaies est étendu devant le portail d'un riche. Il s'appelle [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]], et le récit le présente ainsi : « *un* ptōkhos » (*Luc* 16:20). Le (*ptōkhos* / πτωχός) est le mendiant. Abbott-Smith rattache le mot à un verbe qui veut dire se blottir, se faire petit.
+Un homme couvert de plaies est étendu devant le portail d'[[Le-riche-a-la-porte-d-ʾElʿazar|un riche]]. Il s'appelle [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]], et le récit le présente ainsi : « *un* ptōkhos » (*Luc* 16:20). Le (*ptōkhos* / πτωχός) est le mendiant. Abbott-Smith rattache le mot à un verbe qui veut dire se blottir, se faire petit.
 
 Le grec a un autre mot, *penēs*, pour celui qui travaille et vit de peu. ==Le *ptōkhos*, lui, dépend de ce qu'on lui donne.== Dans nos textes, le mot s'élargit à tous ceux qui manquent.
 

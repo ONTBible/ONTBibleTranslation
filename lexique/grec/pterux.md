@@ -15,7 +15,7 @@ Un oiseau rassemble ses petits et les couvre. Ce qui les couvre, c'est la (*pter
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend 47 fois sur 52 emplois comparés (*kānāf* / כָּנָף | *pterux* / πτέρυξ), l'aile. Un psaume dit de **YHWH** : « *sous ses ailes tu chercheras refuge* » (*Psaumes* 91:4).
 
-Trois autres emplois sont dans l'*Apocalypse*. Quatre vivants ont chacun six ailes (4:8). Des sauterelles en ont, dont le bruit est « *comme un bruit de chars* » (9:9). Et une femme reçoit « *les deux* pteruges *du grand aigle* » pour s'envoler au désert (*Apocalypse* 12:14).
+Trois autres emplois sont dans l'*Apocalypse*. Quatre vivants ont chacun six ailes (4:8). Des sauterelles en ont, dont le bruit est « *comme un bruit de chars* » (9:9). Et [[La-femme-vetue-du-soleil|une femme]] reçoit « *les deux* pteruges *du grand aigle* » pour s'envoler au désert (*Apocalypse* 12:14).
 
 ## D'où nous le savons
 

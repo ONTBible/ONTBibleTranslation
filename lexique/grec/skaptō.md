@@ -10,9 +10,9 @@
 
 Un homme bâtit sa maison. Il ne la pose pas sur le sol : il « eskapsen, *alla profond et posa une fondation sur le roc* » (*Luc* 6:48). (*skaptō* / σκάπτω), c'est creuser, bêcher, avec un outil, pour un fossé ou pour une culture.
 
-On le dit aussi d'une plante dont on remue la terre au pied. C'est ce que propose le vigneron pour un figuier sans fruit depuis trois ans. Son maître veut l'abattre. « *Laisse-le encore cette année, le temps que je* skapsō *autour et que j'y mette du fumier* » (*Luc* 13:8).
+On le dit aussi d'une plante dont on remue la terre au pied. C'est ce que propose [[Le-vigneron-du-figuier|le vigneron]] pour un figuier sans fruit depuis trois ans. [[Le-proprietaire-du-figuier|Son maître]] veut l'abattre. « *Laisse-le encore cette année, le temps que je* skapsō *autour et que j'y mette du fumier* » (*Luc* 13:8).
 
-Le troisième emploi est dans la bouche d'un intendant. Il va perdre sa place et se demande que faire : « Skaptein, *je n'en ai pas la force ; mendier, j'en ai honte* » (*Luc* 16:3).
+Le troisième emploi est dans la bouche d'[[L-intendant-habile|un intendant]]. Il va perdre sa place et se demande que faire : « Skaptein, *je n'en ai pas la force ; mendier, j'en ai honte* » (*Luc* 16:3).
 
 ## D'où nous le savons
 

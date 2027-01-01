@@ -24,7 +24,7 @@ Depuis le **Shəʾōl** — le grec dit *hadēs*, le mot par lequel la Septante 
 
 ## Ce que le récit fait du nom
 
-==De tous les personnages que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] invente dans ses paraboles, lui seul porte un nom.== [[ʾAvraham|ʾAvřāhām]] est nommé aussi, mais les auditeurs le connaissaient déjà. Le riche n'en a pas : le texte l'appelle seulement *plousios*, le riche. Le pauvre a le sien, et c'est celui-là — ==**ʾÉl** a secouru==. Il ne dit pas un mot de tout le récit. Le récit ne commente pas son nom : il le donne, et ne le donne qu'à lui.
+==De tous les personnages que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] invente dans ses paraboles, lui seul porte un nom.== [[ʾAvraham|ʾAvřāhām]] est nommé aussi, mais les auditeurs le connaissaient déjà. [[Le-riche-a-la-porte-d-ʾElʿazar|Le riche]] n'en a pas dans la plupart des manuscrits : le texte l'appelle seulement *plousios*, le riche. Le pauvre a le sien, et c'est celui-là — ==**ʾÉl** a secouru==. Il ne dit pas un mot de tout le récit. Le récit ne commente pas son nom : il le donne, et ne le donne qu'à lui.
 
 ## En grec
 

@@ -12,7 +12,7 @@
 
 (*Enatos* / ἔνατος) veut dire « neuvième ». Sur dix emplois, neuf parlent d'une heure. Ce n'est pas neuf heures du matin : on compte les heures du jour, et la neuvième tombe vers ==trois heures de l'après-midi==.
 
-Un maître de vigne sort plusieurs fois dans la journée pour embaucher. Il ressort « *vers la sixième* et l'enatēn *heure* » (*Matthieu* 20:5) : vers midi, puis au milieu de l'après-midi.
+[[Le-maitre-de-la-vigne-aux-ouvriers|Un maître de vigne]] sort plusieurs fois dans la journée pour embaucher. Il ressort « *vers la sixième* et l'enatēn *heure* » (*Matthieu* 20:5) : vers midi, puis au milieu de l'après-midi.
 
 ### L'heure de la prière
 

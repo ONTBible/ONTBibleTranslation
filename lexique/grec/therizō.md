@@ -17,7 +17,7 @@ Le verbe peut avoir la terre entière pour champ. Celui qui est assis sur la nu�
 
 ### Après les semailles
 
-Le mot va le plus souvent avec « semer ». Les oiseaux « *ne sèment pas, ne moissonnent pas* » (*Matthieu* 6:26). Un serviteur reproche à son maître : « *tu moissonnes ce que tu n'as pas semé* » (*Luc* 19:21).
+Le mot va le plus souvent avec « semer ». Les oiseaux « *ne sèment pas, ne moissonnent pas* » (*Matthieu* 6:26). [[Le-serviteur-a-la-mine-dans-un-linge|Un serviteur]] reproche à [[L-homme-bien-ne-qui-va-chercher-un-royaume|son maître]] : « *tu moissonnes ce que tu n'as pas semé* » (*Luc* 19:21).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] en fait une règle : « *ce qu'un homme sème, c'est cela aussi qu'il moissonnera* » (*Galates* 6:7). Il s'en sert même pour une question d'argent. Ceux qui ont semé chez les Corinthiens les choses de la **řūaḥ** peuvent bien moissonner chez eux de quoi vivre (*1 Corinthiens* 9:11).
 

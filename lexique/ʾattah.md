@@ -10,7 +10,7 @@
 
 ## « Toi, tu es cet homme »
 
-Un roi écoute une histoire. Un riche a pris la seule brebis d'un pauvre. Le roi s'enflamme : cet homme mérite la mort !
+Un roi écoute une histoire. [[Le-riche-de-Natan|Un riche]] a pris la seule brebis d'[[Le-pauvre-de-Natan|un pauvre]]. Le roi s'enflamme : cet homme mérite la mort !
 
 [[Natan-le-naviʾ|Nāthān]] répond : *ʾattāh hā-ʾīsh*.
 

@@ -11,7 +11,7 @@
 
 Un cuisinier met son tablier, un serviteur serre son vêtement à la taille : il va travailler. (*perizōnnumi* / περιζώννυμι) se compose de *peri*, « autour », et *zōnnumi*, « ceindre ».
 
-Un maître dit à son esclave rentré des champs : « *prépare-moi de quoi dîner, et,* perizōsamenos, *sers-moi* » (*Luc* 17:8). C'est l'ordre habituel. Ailleurs, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte l'inverse. Des esclaves ont veillé jusqu'au retour de leur maître. ==C'est lui qui « *se* perizōsetai »==, les fait mettre à table et les sert (*Luc* 12:37).
+Un maître dit à [[Le-serviteur-revenu-des-champs|son esclave]] rentré des champs : « *prépare-moi de quoi dîner, et,* perizōsamenos, *sers-moi* » (*Luc* 17:8). C'est l'ordre habituel. Ailleurs, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte l'inverse. Des esclaves ont veillé jusqu'au retour de leur maître. ==C'est lui qui « *se* perizōsetai »==, les fait mettre à table et les sert (*Luc* 12:37).
 
 La ceinture prépare aussi au combat. « *Tenez donc,* perizōsamenoi *vos reins de vérité* », dit la lettre aux Éphésiens, avant de nommer la cuirasse (*Éphésiens* 6:14).
 

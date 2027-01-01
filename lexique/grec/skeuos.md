@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une jarre, une charrue, une selle, un bagage : le grec a un seul mot pour tout objet qui sert, (*skeuos* / σκεῦος). Au pluriel, ce sont les affaires d'une maison. Pour les piller, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], il faut d'abord lier l'homme fort à qui elles sont (*Marc* 3:27).
+Une jarre, une charrue, une selle, un bagage : le grec a un seul mot pour tout objet qui sert, (*skeuos* / σκεῦος). Au pluriel, ce sont les affaires d'une maison. Pour les piller, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], il faut d'abord lier [[L-homme-fort-que-l-on-lie|l'homme fort]] à qui elles sont (*Marc* 3:27).
 
 « Vase » est donc souvent trop étroit. Le *skeuos* plein de vinaigre, près de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crucifié, est bien un récipient (*Jean* 19:29). Mais [[Kefaʾ|Kéfāʾ]] voit aussi descendre du **shāmayim** « *un* skeuos *comme une grande toile* » (*Actes* 10:11).
 

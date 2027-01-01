@@ -10,9 +10,9 @@
 
 On nourrit un veau pour qu'il prenne du poids. Il est alors (*siteutos* / σιτευτός), engraissé. Le mot sort de *sitos*, le blé, la nourriture.
 
-Les trois emplois désignent la même bête, dans l'histoire du fils qui revient (*Luc* 15). Trois personnes en parlent. Le père commande : « *amenez le veau* siteuton, *tuez-le, et en mangeant réjouissons-nous* » (*Luc* 15:23). Un serviteur donne la nouvelle, avec sa raison : le père « *l'a retrouvé en bonne santé* » (*Luc* 15:27).
+Les trois emplois désignent la même bête, dans l'histoire du [[Le-fils-qui-part-au-loin|fils qui revient]] (*Luc* 15). Trois personnes en parlent. [[Le-pere-des-deux-fils|Le père]] commande : « *amenez le veau* siteuton, *tuez-le, et en mangeant réjouissons-nous* » (*Luc* 15:23). [[Le-serviteur-qui-parle-au-fils-aine|Un serviteur]] donne la nouvelle, avec sa raison : le père « *l'a retrouvé en bonne santé* » (*Luc* 15:27).
 
-Le frère aîné fait le compte. Lui n'a jamais reçu un chevreau pour se réjouir avec ses amis. Quand l'autre est venu, « *tu as tué pour lui le veau* siteuton » (*Luc* 15:30).
+[[Le-fils-aine-qui-ne-veut-pas-entrer|Le frère aîné]] fait le compte. Lui n'a jamais reçu un chevreau pour se réjouir avec ses amis. Quand l'autre est venu, « *tu as tué pour lui le veau* siteuton » (*Luc* 15:30).
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@
 
 ### Faire tort
 
-Des ouvriers ont travaillé tout le jour, d'autres une heure, et tous reçoivent la même pièce. Les premiers protestent. Le maître répond à l'un d'eux : « *Compagnon, je ne te fais pas tort ; n'étais-tu pas d'accord avec moi pour un denier ?* » (*Matthieu* 20:13).
+Des ouvriers ont travaillé tout le jour, d'autres une heure, et tous reçoivent la même pièce. Les premiers protestent. [[Le-maitre-de-la-vigne-aux-ouvriers|Le maître]] répond à [[L-ouvrier-qui-murmure|l'un d'eux]] : « *Compagnon, je ne te fais pas tort ; n'étais-tu pas d'accord avec moi pour un denier ?* » (*Matthieu* 20:13).
 
 Ce « faire tort », c'est (*adikeō* / ἀδικέω). Le mot est bâti sur *dikē*, le droit, avec un *a-* qui nie. Il est chez lui au tribunal, où il dit l'infraction. Il sert aussi pour celui qui triche au jeu.
 

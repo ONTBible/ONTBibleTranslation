@@ -11,7 +11,7 @@
 
 ### Le fils qu'on voit venir
 
-Des vignerons ont frappé les serviteurs du propriétaire. Il envoie son fils. Ils se disent alors : « *Celui-ci est le* klēronomos *; tuons-le, pour que l'héritage soit à nous* » (*Luc* 20:14). Le (*klēronomos* / κληρονόμος) est l'héritier. Le mot réunit *klēros*, la part, et un verbe qui veut dire « posséder ». Chez les Grecs, c'est souvent celui qui a déjà le bien en main. Ici, c'est celui qui l'aura.
+Des vignerons ont frappé les serviteurs du [[Le-maitre-de-la-vigne-louee|propriétaire]]. Il envoie [[Le-fils-du-maitre-de-la-vigne|son fils]]. Ils se disent alors : « *Celui-ci est le* klēronomos *; tuons-le, pour que l'héritage soit à nous* » (*Luc* 20:14). Le (*klēronomos* / κληρονόμος) est l'héritier. Le mot réunit *klēros*, la part, et un verbe qui veut dire « posséder ». Chez les Grecs, c'est souvent celui qui a déjà le bien en main. Ici, c'est celui qui l'aura.
 
 ### Maître de tout, et traité en serviteur
 

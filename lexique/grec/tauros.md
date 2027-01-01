@@ -11,7 +11,7 @@
 
 Le (*tauros* / ταῦρος) est le taureau. Le latin *taurus* est de la même famille. Chez les Grecs, c'est une bête qu'on offre à Poséidon, une figure de proue, et un signe du zodiaque.
 
-Les quatre emplois de ces livres parlent de bêtes tuées ou qu'on va tuer. Un roi prépare des noces : « *mes* tauroi *et mes bêtes grasses sont abattus, et tout est prêt* » (*Matthieu* 22:4).
+Les quatre emplois de ces livres parlent de bêtes tuées ou qu'on va tuer. [[Le-roi-des-noces|Un roi]] prépare des noces : « *mes* tauroi *et mes bêtes grasses sont abattus, et tout est prêt* » (*Matthieu* 22:4).
 
 À [[Lustra]], la foule prend [[Barnabas]] pour [[Zeus]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour [[Hermes-dieu-des-Grecs|Hermēs]]. Le **kohén** de [[Zeus]] amène aux portes « *des* taurous *et des couronnes* » pour les leur offrir (*Actes* 14:13).
 

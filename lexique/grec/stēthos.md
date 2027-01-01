@@ -11,7 +11,7 @@
 
 Le devant du corps, entre le cou et le ventre : la poitrine d'un homme, d'une femme ou d'une bête. Le (*stēthos* / στῆθος) est aussi, chez les poètes grecs, l'endroit où l'on sent et où l'on pense, là où nous dirions « le cœur ».
 
-Deux fois, on le frappe. Le collecteur de taxes se tient à distance, ne veut pas même lever les yeux, et « *il frappait son* stēthos » en demandant à **ʾĔlohīm** d'être clément (*Luc* 18:13). Après la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], ceux qui étaient venus voir « *s'en retournaient en se frappant la poitrine* » (*Luc* 23:48).
+Deux fois, on le frappe. [[Le-collecteur-d-impots-qui-prie-au-Temple|Le collecteur de taxes]] se tient à distance, ne veut pas même lever les yeux, et « *il frappait son* stēthos » en demandant à **ʾĔlohīm** d'être clément (*Luc* 18:13). Après la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], ceux qui étaient venus voir « *s'en retournaient en se frappant la poitrine* » (*Luc* 23:48).
 
 Deux fois, quelqu'un s'y penche. À table, le disciple que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aimait est allongé tout près de lui. Il se penche « *sur le* stēthos *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » et demande : « *Seigneur, qui est-ce ?* » (*Jean* 13:25). L'autre passage rappelle ce même repas (*Jean* 21:20).
 

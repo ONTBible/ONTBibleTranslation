@@ -8,9 +8,9 @@
 
 Pour compter, on déplace de petits cailloux. Le caillou s'appelle *psēfos*, et compter ainsi se dit (*psēfizō* / ψηφίζω). Le même verbe, à une autre forme, veut dire « voter » : on votait en déposant un caillou. Ici, il ne s'agit que de calcul.
 
-« *Lequel de vous, s'il veut bâtir une tour, ne s'assied pas d'abord et ne* psēfizei *pas la dépense, pour voir s'il a de quoi finir ?* » (*Luc* 14:28). Sinon, il pose les fondations, s'arrête, et l'on se moque de lui.
+« [[L-homme-qui-batit-une-tour|Lequel de vous]], *s'il veut bâtir une tour, ne s'assied pas d'abord et ne* psēfizei *pas la dépense, pour voir s'il a de quoi finir ?* » (*Luc* 14:28). Sinon, il pose les fondations, s'arrête, et l'on se moque de lui.
 
-L'autre compte porte sur un nom. En grec, les lettres servaient de chiffres, et l'on pouvait compter un mot en additionnant les siennes. « *Que celui qui a de l'intelligence* psēfisatō *le nombre de la bête, car c'est un nombre d'homme, et son nombre est six cent soixante-six* » (*Apocalypse* 13:18). Le verset ne donne pas le nom.
+L'autre compte porte sur un nom. En grec, les lettres servaient de chiffres, et l'on pouvait compter un mot en additionnant les siennes. « *Que celui qui a de l'intelligence* psēfisatō *le nombre de* [[Le-huitieme-roi-de-la-vision|la bête]], *car c'est un nombre d'homme, et son nombre est six cent soixante-six* » (*Apocalypse* 13:18). Le verset ne donne pas le nom.
 
 ## D'où nous le savons
 
