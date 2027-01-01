@@ -10125,6 +10125,185 @@
    ],
    "verifie": "Vu et corrigé aussitôt.",
    "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0440",
+   "genre": "manuscrit",
+   "titre": "Le codex 024 ne peut pas témoigner pour « fils de Dieu » en Marc 1:1",
+   "aliases": [
+    "encre rouge",
+    "024"
+   ],
+   "texte": "Les trois premières lignes de chaque colonne de Marc étaient à l'encre rouge, comme au début de Luc. Le rouge n'a pas tenu quand on a gratté le parchemin : ces lignes ont disparu. « Commencement de l'annonce de Yéshūaʿ Māshīaḥ, fils de Dieu » est donc une restitution de Tischendorf, entre crochets. Qui compterait les manuscrits en machine ferait parler un témoin muet. Un crochet se lit avant de se compter.",
+   "appuis": [
+    "Marc 1:1",
+    "sources/grc-manuscripts/editions/024-tischendorf-1869-notes.tsv",
+    "Tischendorf, Monumenta sacra inedita, Nova collectio VI, 1869, p. XVI-XVII"
+   ],
+   "verifie": "Commentaire latin lu ; crochets vus sur l'image, p. 271.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0441",
+   "genre": "manuscrit",
+   "titre": "Sous « enfants », le scribe avait écrit « semence »",
+   "aliases": [
+    "σπέρμα",
+    "zèřaʿ",
+    "lévirat"
+   ],
+   "texte": "En Luc 20:31, l'histoire des sept frères et de la femme, le codex 024 porte τεκνα, « enfants ». Tischendorf voit dessous σπερμα, « semence », que le scribe semble avoir changé lui-même. Or c'est le mot de Marc 12:22 dans le même récit, et celui de Genèse 38:8, zèřaʿ, où Yəhūdāh envoie ʾŌnān vers la femme de son frère mort. Sa main avait peut-être en tête l'autre Évangile. Aucun de nos autres manuscrits ne porte « semence » en Luc.",
+   "appuis": [
+    "Luc 20:31",
+    "Marc 12:22",
+    "Genèse 38:8",
+    "sources/grc-manuscripts/editions/024-tischendorf-1869-notes.tsv"
+   ],
+   "verifie": "La note de l'éditeur est lue ; le compte est fait sur les huit manuscrits transcrits qui ont ce verset. L'idée que Marc l'a influencé est une hypothèse.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0442",
+   "genre": "manuscrit",
+   "titre": "Deux lapsus du scribe du 024 : la « crainte » à l'envers et le frère sans son cœur",
+   "aliases": [
+    "βοφος",
+    "αδοσφος"
+   ],
+   "texte": "En Luc 1:12, il écrit βοφος pour φοβος, « crainte » : les deux consonnes ont échangé leur place. En Luc 15:27, αδοσφος pour αδελφος, « frère », que Tischendorf appelle une faute étonnante. Personne ne les a corrigés. Un scribe qui laisse cela a copié des lettres, pas relu des phrases ; sur un mot surprenant de ce codex, l'erreur est donc à envisager d'abord.",
+   "appuis": [
+    "Luc 1:12",
+    "Luc 15:27",
+    "sources/grc-manuscripts/editions/024-tischendorf-1869-notes.tsv"
+   ],
+   "verifie": "Vu sur l'image, lu pareil par les deux lecteurs, confirmé par l'éditeur.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0443",
+   "genre": "texte",
+   "titre": "Marc 15:28 : le verset qui cite Ésaïe n'est pas dans les plus anciens",
+   "aliases": [
+    "compté parmi les sans-loi",
+    "Ésaïe 53:12"
+   ],
+   "texte": "« Et fut accomplie l'Écriture qui dit : il a été compté parmi les sans-loi. » Onze de nos manuscrits transcrits le portent ; les plus vieux, dont le 024, sont du VIe siècle. Le Vaticanus ne l'a pas. Luc 22:37 cite la même parole d'Ésaïe, dans la bouche de Yéshūaʿ, avant l'arrestation. Traduire Marc demandera de dire au lecteur d'où vient ce verset.",
+   "appuis": [
+    "Marc 15:28",
+    "Luc 22:37",
+    "Ésaïe 53:12"
+   ],
+   "verifie": "Compté sur les transcriptions du dépôt ; tous les manuscrits n'y sont pas.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0444",
+   "genre": "texte",
+   "titre": "« C'est moi, n'ayez pas peur » en Luc 24:36 n'est que dans deux de nos manuscrits",
+   "aliases": [
+    "Luc 24:36"
+   ],
+   "texte": "Quand Yéshūaʿ se tient au milieu d'eux, le codex 024 ajoute après « shālōm à vous » : « c'est moi, n'ayez pas peur ». Le codex de Washington (032, Ve siècle) a les mêmes mots, mais avant le salut. Une phrase qui change de place d'un manuscrit à l'autre est souvent une phrase ajoutée : elle rappelle Jean 6:20, sur les eaux.",
+   "appuis": [
+    "Luc 24:36",
+    "Jean 6:20"
+   ],
+   "verifie": "Comparé aux dix manuscrits transcrits qui ont ce verset. Que la phrase soit ajoutée est une déduction.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0445",
+   "genre": "texte",
+   "titre": "Une prière du Maître plus longue au fil des copies",
+   "aliases": [
+    "Notre Père",
+    "Luc 11:2"
+   ],
+   "texte": "En Luc 11:2, le Vaticanus (IVe siècle) a la forme courte : « Père, que ton shém soit mis à part, que ta royauté vienne ». Le Sinaïticus y ajoute déjà « que ta volonté se fasse », sans « notre » ni « qui es dans les cieux ». Le 024 et cinq autres ont la forme entière, celle de Matthieu 6. Une prière qu'on dit chaque jour se copie de mémoire.",
+   "appuis": [
+    "Luc 11:2",
+    "Matthieu 6:9-10"
+   ],
+   "verifie": "Les onze manuscrits transcrits qui ont ce verset sont comparés. La dernière phrase est une interprétation.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0446",
+   "genre": "manuscrit",
+   "titre": "Deux savants remplissent le même trou avec deux mots différents",
+   "aliases": [
+    "crochets",
+    "restitution"
+   ],
+   "texte": "En Matthieu 1:11, il reste à la fin d'une ligne du 024 la place d'un petit mot. Tischendorf y restitue εως, « jusqu'à », et Münster επι, « au temps de ». Aucun des deux n'est dans le parchemin. C'est la preuve la plus simple qu'un crochet dit ce que pense l'éditeur, et non ce que porte le manuscrit.",
+   "appuis": [
+    "Matthieu 1:11",
+    "sources/grc-manuscripts/024.jsonl"
+   ],
+   "verifie": "Les deux lectures relues, celle de Tischendorf sur l'image.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0447",
+   "genre": "histoire",
+   "titre": "Un seul livre d'Isidore de Séville cachait trois Bibles",
+   "aliases": [
+    "Wolfenbüttel",
+    "Ulfila",
+    "gotique",
+    "palimpseste"
+   ],
+   "texte": "Sous un manuscrit d'Isidore de Séville, conservé à Wolfenbüttel, dorment deux Évangiles grecs, le 024 et le 026, et des morceaux de Romains en gotique, dans la traduction d'Ulfila. Le parchemin coûtait cher : on grattait les vieux livres pour en faire un neuf. Knittel les a publiés en 1762, avec beaucoup de fautes. En 1842 encore, Lachmann jugeait qu'il y restait à peine quelques doutes ; Tischendorf a relu les feuilles et en donne la liste.",
+   "appuis": [
+    "Tischendorf, Monumenta sacra inedita, Nova collectio VI, 1869, p. XII-XIV"
+   ],
+   "verifie": "Introduction latine lue sur l'image.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0448",
+   "genre": "manuscrit",
+   "titre": "Pourquoi les sections d'Ammonius ont perdu leurs canons",
+   "aliases": [
+    "Eusèbe",
+    "canons",
+    "encre rouge"
+   ],
+   "texte": "Dans la marge du 024 et du 026, chaque passage porte son numéro de section, mais jamais le numéro du canon d'Eusèbe qui dit dans quels autres Évangiles chercher le parallèle. Tischendorf propose une raison simple : Eusèbe demandait d'écrire ce second numéro en rouge, et le rouge s'efface au grattage. L'absence vient peut-être de l'encre, et non du scribe.",
+   "appuis": [
+    "Tischendorf, Monumenta sacra inedita, Nova collectio VI, 1869, p. XIII"
+   ],
+   "verifie": "Introduction lue ; Tischendorf ajoute qu'on connaît d'autres manuscrits sans canons.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0449",
+   "genre": "methode",
+   "titre": "Un livre « impossible à télécharger » s'ouvrait dans un navigateur ordinaire",
+   "aliases": [
+    "Google Books",
+    "Cra"
+   ],
+   "texte": "Le livre de Tischendorf n'était que sur Google Books, qui refusait l'accès automatique. Ouvert comme une page normale dans le navigateur, il donnait son PDF sans rien demander. Et il portait Marc en plus de Luc, que nous ne savions pas manquant. Avant d'écrire qu'une source est hors d'atteinte, on essaie de l'ouvrir comme le ferait un lecteur ; si un code anti-robot s'affiche, on s'arrête.",
+   "appuis": [
+    "https://books.google.com/books?id=XUNAAAAAYAAJ"
+   ],
+   "verifie": "Fait le jour même.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0450",
+   "genre": "erreur",
+   "titre": "Un verset vide est passé à côté de tous les contrôles",
+   "aliases": [
+    "Luc 20:30"
+   ],
+   "texte": "Le programme qui découpe le texte en versets a donné un Luc 20:30 vide : il s'attendait aux trois mots du SBLGNT, et le manuscrit a toute une phrase, rangée à tort dans le verset d'avant. Aucun contrôle ne regardait si un verset avait du texte. Un contrôle le refuse maintenant. Le nombre de versets était juste, et c'est ce qui trompait.",
+   "appuis": [
+    "Luc 20:30"
+   ],
+   "verifie": "Vu en affichant le verset à côté de ses voisins ; corrigé.",
+   "date": "2027-01-01"
   }
  ]
 }

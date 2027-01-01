@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 5. Empreinte de la section : `c296a4235a695701`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 5. Empreinte de la section : `1c3c81f482ba3c90`. Régénérer : `python3 knowledge/decouper.py`.*
 
 Le codex Claromontanus (06, « D », VIe siècle) porte toutes les lettres de *Shaʾul* en grec et en latin,
 face à face, une unité de sens par ligne. Birmingham nous en donnait *Romains*, *Galates* et *Éphésiens*.
