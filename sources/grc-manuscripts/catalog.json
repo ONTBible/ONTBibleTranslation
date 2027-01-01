@@ -1,0 +1,3059 @@
+{
+ "oeuvre": "New Testament Virtual Manuscript Room, transcriptions",
+ "attribution": "Institut für Neutestamentliche Textforschung, Münster (INTF), CC BY 4.0. Converti du TEI par l'ONT : le texte n'est pas changé, sa notation l'est.",
+ "licence": "CC BY 4.0",
+ "url": "https://creativecommons.org/licenses/by/4.0/",
+ "depot_amont": "https://ntvmr.uni-muenster.de/community/vmr/api/transcript/get/",
+ "manuscrits": {
+  "P1": {
+   "intf": 10001,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 19,
+   "omis": 0
+  },
+  "P2": {
+   "intf": 10002,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "P3": {
+   "intf": 10003,
+   "nom": null,
+   "date": "VI/VII",
+   "siecle": 6,
+   "livres": [
+    "Lk"
+   ],
+   "versets": 15,
+   "omis": 0
+  },
+  "P4": {
+   "intf": 10004,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Lk"
+   ],
+   "versets": 95,
+   "omis": 0
+  },
+  "P5": {
+   "intf": 10005,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 47,
+   "omis": 0
+  },
+  "P6": {
+   "intf": 10006,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 23,
+   "omis": 0
+  },
+  "P7": {
+   "intf": 10007,
+   "nom": null,
+   "date": "III/IV (?)",
+   "siecle": 3,
+   "livres": [
+    "Lk"
+   ],
+   "versets": 2,
+   "omis": 0
+  },
+  "P8": {
+   "intf": 10008,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 29,
+   "omis": 0
+  },
+  "P9": {
+   "intf": 10009,
+   "nom": null,
+   "date": "E III - A IV",
+   "siecle": 3,
+   "livres": [
+    "1Jn"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "P10": {
+   "intf": 10010,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Ro"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "P11": {
+   "intf": 10011,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "1Co"
+   ],
+   "versets": 71,
+   "omis": 0
+  },
+  "P12": {
+   "intf": 10012,
+   "nom": null,
+   "date": "E III",
+   "siecle": 3,
+   "livres": [
+    "Heb"
+   ],
+   "versets": 1,
+   "omis": 0
+  },
+  "P13": {
+   "intf": 10013,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "Heb"
+   ],
+   "versets": 101,
+   "omis": 13
+  },
+  "P15": {
+   "intf": 10015,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "1Co"
+   ],
+   "versets": 27,
+   "omis": 0
+  },
+  "P16": {
+   "intf": 10016,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Php"
+   ],
+   "versets": 15,
+   "omis": 0
+  },
+  "P17": {
+   "intf": 10017,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Heb"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "P18": {
+   "intf": 10018,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "Re"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "P19": {
+   "intf": 10019,
+   "nom": null,
+   "date": "IV/V",
+   "siecle": 4,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 15,
+   "omis": 0
+  },
+  "P20": {
+   "intf": 10020,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Jas"
+   ],
+   "versets": 17,
+   "omis": 0
+  },
+  "P21": {
+   "intf": 10021,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 5,
+   "omis": 0
+  },
+  "P22": {
+   "intf": 10022,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 17,
+   "omis": 0
+  },
+  "P23": {
+   "intf": 10023,
+   "nom": null,
+   "date": "III (A)",
+   "siecle": 3,
+   "livres": [
+    "Jas"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "P24": {
+   "intf": 10024,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Re"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "P25": {
+   "intf": 10025,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 11,
+   "omis": 0
+  },
+  "P26": {
+   "intf": 10026,
+   "nom": null,
+   "date": "VII (A)",
+   "siecle": 7,
+   "livres": [
+    "Ro"
+   ],
+   "versets": 16,
+   "omis": 0
+  },
+  "P27": {
+   "intf": 10027,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Ro"
+   ],
+   "versets": 30,
+   "omis": 0
+  },
+  "P28": {
+   "intf": 10028,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 11,
+   "omis": 0
+  },
+  "P29": {
+   "intf": 10029,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 3,
+   "omis": 0
+  },
+  "P30": {
+   "intf": 10030,
+   "nom": null,
+   "date": "E II - A III",
+   "siecle": 2,
+   "livres": [
+    "1Th",
+    "2Th"
+   ],
+   "versets": 22,
+   "omis": 0
+  },
+  "P31": {
+   "intf": 10031,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Ro"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "P32": {
+   "intf": 10032,
+   "nom": null,
+   "date": "III (A)",
+   "siecle": 3,
+   "livres": [
+    "Tit"
+   ],
+   "versets": 11,
+   "omis": 0
+  },
+  "P33": {
+   "intf": 10033,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 22,
+   "omis": 0
+  },
+  "P34": {
+   "intf": 10034,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "1Co",
+    "2Co"
+   ],
+   "versets": 16,
+   "omis": 0
+  },
+  "P35": {
+   "intf": 10035,
+   "nom": null,
+   "date": "E V",
+   "siecle": 5,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "P36": {
+   "intf": 10036,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 10,
+   "omis": 0
+  },
+  "P37": {
+   "intf": 10037,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 34,
+   "omis": 0
+  },
+  "P38": {
+   "intf": 10038,
+   "nom": null,
+   "date": "IV (A)",
+   "siecle": 4,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 13,
+   "omis": 0
+  },
+  "P39": {
+   "intf": 10039,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 9,
+   "omis": 0
+  },
+  "P40": {
+   "intf": 10040,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Ro"
+   ],
+   "versets": 34,
+   "omis": 0
+  },
+  "P41": {
+   "intf": 10041,
+   "nom": null,
+   "date": "VIII",
+   "siecle": 8,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 63,
+   "omis": 0
+  },
+  "P42": {
+   "intf": 10042,
+   "nom": null,
+   "date": "VII/VIII",
+   "siecle": 7,
+   "livres": [
+    "Lk"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "P43": {
+   "intf": 10043,
+   "nom": null,
+   "date": "VI/VII",
+   "siecle": 6,
+   "livres": [
+    "Re"
+   ],
+   "versets": 5,
+   "omis": 0
+  },
+  "P44": {
+   "intf": 10044,
+   "nom": null,
+   "date": "VI/ VII",
+   "siecle": 6,
+   "livres": [
+    "Mt",
+    "Jn"
+   ],
+   "versets": 19,
+   "omis": 0
+  },
+  "P45": {
+   "intf": 10045,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Mt",
+    "Mk",
+    "Lk",
+    "Jn",
+    "Ac"
+   ],
+   "versets": 829,
+   "omis": 2
+  },
+  "P46": {
+   "intf": 10046,
+   "nom": null,
+   "date": "III (A)",
+   "siecle": 3,
+   "livres": [
+    "Ro",
+    "1Co",
+    "2Co",
+    "Ga",
+    "Eph",
+    "Php",
+    "Col",
+    "1Th",
+    "Heb"
+   ],
+   "versets": 1712,
+   "omis": 1
+  },
+  "P47": {
+   "intf": 10047,
+   "nom": null,
+   "date": "E III",
+   "siecle": 3,
+   "livres": [
+    "Re"
+   ],
+   "versets": 127,
+   "omis": 0
+  },
+  "P48": {
+   "intf": 10048,
+   "nom": null,
+   "date": "E III",
+   "siecle": 3,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 12,
+   "omis": 0
+  },
+  "P49": {
+   "intf": 10049,
+   "nom": null,
+   "date": "III (E)",
+   "siecle": 3,
+   "livres": [
+    "Eph"
+   ],
+   "versets": 29,
+   "omis": 0
+  },
+  "P50": {
+   "intf": 10050,
+   "nom": null,
+   "date": "IV/V",
+   "siecle": 4,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 13,
+   "omis": 0
+  },
+  "P51": {
+   "intf": 10051,
+   "nom": null,
+   "date": "V (A)",
+   "siecle": 5,
+   "livres": [
+    "Ga"
+   ],
+   "versets": 14,
+   "omis": 0
+  },
+  "P52": {
+   "intf": 10052,
+   "nom": null,
+   "date": "II (M)",
+   "siecle": 2,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 5,
+   "omis": 0
+  },
+  "P53": {
+   "intf": 10053,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "Mt",
+    "Ac"
+   ],
+   "versets": 23,
+   "omis": 0
+  },
+  "P54": {
+   "intf": 10054,
+   "nom": null,
+   "date": "V/VI",
+   "siecle": 5,
+   "livres": [
+    "Jas"
+   ],
+   "versets": 10,
+   "omis": 0
+  },
+  "P55": {
+   "intf": 10055,
+   "nom": null,
+   "date": "VI/VII",
+   "siecle": 6,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "P56": {
+   "intf": 10056,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 10,
+   "omis": 0
+  },
+  "P57": {
+   "intf": 10057,
+   "nom": null,
+   "date": "IV/V",
+   "siecle": 4,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "P59": {
+   "intf": 10059,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 40,
+   "omis": 0
+  },
+  "P60": {
+   "intf": 10060,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 78,
+   "omis": 0
+  },
+  "P61": {
+   "intf": 10061,
+   "nom": null,
+   "date": "VIII (A)",
+   "siecle": 8,
+   "livres": [
+    "Ro",
+    "1Co",
+    "Php",
+    "Col",
+    "1Th",
+    "Tit",
+    "Phm"
+   ],
+   "versets": 57,
+   "omis": 0
+  },
+  "P62": {
+   "intf": 10062,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "P63": {
+   "intf": 10063,
+   "nom": null,
+   "date": "VI (A)",
+   "siecle": 6,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "P64": {
+   "intf": 10064,
+   "nom": null,
+   "date": "III (A)",
+   "siecle": 3,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 19,
+   "omis": 0
+  },
+  "P65": {
+   "intf": 10065,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "1Th"
+   ],
+   "versets": 17,
+   "omis": 0
+  },
+  "P66": {
+   "intf": 10066,
+   "nom": null,
+   "date": "III (A)",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 816,
+   "omis": 14
+  },
+  "P68": {
+   "intf": 10068,
+   "nom": null,
+   "date": "VII (?)",
+   "siecle": 7,
+   "livres": [
+    "1Co"
+   ],
+   "versets": 12,
+   "omis": 0
+  },
+  "P69": {
+   "intf": 10069,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Lk"
+   ],
+   "versets": 9,
+   "omis": 0
+  },
+  "P70": {
+   "intf": 10070,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 19,
+   "omis": 0
+  },
+  "P71": {
+   "intf": 10071,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "P72": {
+   "intf": 10072,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "1Pe",
+    "2Pe",
+    "Jud"
+   ],
+   "versets": 191,
+   "omis": 0
+  },
+  "P73": {
+   "intf": 10073,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 3,
+   "omis": 0
+  },
+  "P74": {
+   "intf": 10074,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Ac",
+    "Jas",
+    "1Pe",
+    "2Pe",
+    "1Jn",
+    "2Jn",
+    "3Jn",
+    "Jud"
+   ],
+   "versets": 1118,
+   "omis": 2
+  },
+  "P75": {
+   "intf": 10075,
+   "nom": null,
+   "date": "III (A)",
+   "siecle": 3,
+   "livres": [
+    "Lk",
+    "Jn"
+   ],
+   "versets": 1363,
+   "omis": 18
+  },
+  "P76": {
+   "intf": 10076,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 2,
+   "omis": 0
+  },
+  "P77": {
+   "intf": 10077,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 10,
+   "omis": 0
+  },
+  "P78": {
+   "intf": 10078,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "Jud"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "P79": {
+   "intf": 10079,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Heb"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "P80": {
+   "intf": 10080,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 1,
+   "omis": 0
+  },
+  "P81": {
+   "intf": 10081,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "1Pe"
+   ],
+   "versets": 16,
+   "omis": 0
+  },
+  "P82": {
+   "intf": 10082,
+   "nom": null,
+   "date": "IV/V",
+   "siecle": 4,
+   "livres": [
+    "Lk"
+   ],
+   "versets": 5,
+   "omis": 0
+  },
+  "P83": {
+   "intf": 10083,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "P84": {
+   "intf": 10084,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mk",
+    "Jn"
+   ],
+   "versets": 18,
+   "omis": 0
+  },
+  "P85": {
+   "intf": 10085,
+   "nom": null,
+   "date": "IV/V",
+   "siecle": 4,
+   "livres": [
+    "Re"
+   ],
+   "versets": 10,
+   "omis": 0
+  },
+  "P86": {
+   "intf": 10086,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "P87": {
+   "intf": 10087,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Phm"
+   ],
+   "versets": 5,
+   "omis": 0
+  },
+  "P88": {
+   "intf": 10088,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 26,
+   "omis": 0
+  },
+  "P89": {
+   "intf": 10089,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Heb"
+   ],
+   "versets": 5,
+   "omis": 0
+  },
+  "P90": {
+   "intf": 10090,
+   "nom": null,
+   "date": "II",
+   "siecle": 2,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 12,
+   "omis": 0
+  },
+  "P91": {
+   "intf": 10091,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 12,
+   "omis": 0
+  },
+  "P92": {
+   "intf": 10092,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "Eph",
+    "2Th"
+   ],
+   "versets": 10,
+   "omis": 0
+  },
+  "P93": {
+   "intf": 10093,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 3,
+   "omis": 0
+  },
+  "P94": {
+   "intf": 10094,
+   "nom": null,
+   "date": "V/VI",
+   "siecle": 5,
+   "livres": [
+    "Ro"
+   ],
+   "versets": 9,
+   "omis": 0
+  },
+  "P95": {
+   "intf": 10095,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "P96": {
+   "intf": 10096,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 3,
+   "omis": 0
+  },
+  "P97": {
+   "intf": 10097,
+   "nom": null,
+   "date": "VI/VII",
+   "siecle": 6,
+   "livres": [
+    "Lk"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "P98": {
+   "intf": 10098,
+   "nom": null,
+   "date": "II (?)",
+   "siecle": 2,
+   "livres": [
+    "Re"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "P100": {
+   "intf": 10100,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "Jas"
+   ],
+   "versets": 20,
+   "omis": 0
+  },
+  "P101": {
+   "intf": 10101,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "P102": {
+   "intf": 10102,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "P103": {
+   "intf": 10103,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 5,
+   "omis": 0
+  },
+  "P104": {
+   "intf": 10104,
+   "nom": null,
+   "date": "II",
+   "siecle": 2,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 6,
+   "omis": 1
+  },
+  "P105": {
+   "intf": 10105,
+   "nom": null,
+   "date": "V/VI",
+   "siecle": 5,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "P106": {
+   "intf": 10106,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 14,
+   "omis": 0
+  },
+  "P107": {
+   "intf": 10107,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 3,
+   "omis": 0
+  },
+  "P108": {
+   "intf": 10108,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "P109": {
+   "intf": 10109,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "P110": {
+   "intf": 10110,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 5,
+   "omis": 0
+  },
+  "P111": {
+   "intf": 10111,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Lk"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "P112": {
+   "intf": 10112,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "P113": {
+   "intf": 10113,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Ro"
+   ],
+   "versets": 3,
+   "omis": 0
+  },
+  "P114": {
+   "intf": 10114,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Heb"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "P115": {
+   "intf": 10115,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "Re"
+   ],
+   "versets": 113,
+   "omis": 0
+  },
+  "P116": {
+   "intf": 10116,
+   "nom": null,
+   "date": "VI/VII",
+   "siecle": 6,
+   "livres": [
+    "Heb"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "P117": {
+   "intf": 10117,
+   "nom": null,
+   "date": "IV/V",
+   "siecle": 4,
+   "livres": [
+    "2Co"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "P118": {
+   "intf": 10118,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Ro"
+   ],
+   "versets": 11,
+   "omis": 0
+  },
+  "P119": {
+   "intf": 10119,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 15,
+   "omis": 0
+  },
+  "P120": {
+   "intf": 10120,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 13,
+   "omis": 0
+  },
+  "P121": {
+   "intf": 10121,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "P122": {
+   "intf": 10122,
+   "nom": null,
+   "date": "IV/V",
+   "siecle": 4,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "P123": {
+   "intf": 10123,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "1Co"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "P124": {
+   "intf": 10124,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "2Co"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "P125": {
+   "intf": 10125,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "1Pe"
+   ],
+   "versets": 14,
+   "omis": 0
+  },
+  "P126": {
+   "intf": 10126,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Heb"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "P127": {
+   "intf": 10127,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 74,
+   "omis": 0
+  },
+  "P128": {
+   "intf": 10128,
+   "nom": null,
+   "date": "VI/ VII",
+   "siecle": 6,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 5,
+   "omis": 0
+  },
+  "P129": {
+   "intf": 10129,
+   "nom": null,
+   "date": "II",
+   "siecle": 2,
+   "livres": [
+    "1Co"
+   ],
+   "versets": 28,
+   "omis": 0
+  },
+  "P130": {
+   "intf": 10130,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "Heb"
+   ],
+   "versets": 9,
+   "omis": 0
+  },
+  "P131": {
+   "intf": 10131,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Ro"
+   ],
+   "versets": 6,
+   "omis": 1
+  },
+  "P132": {
+   "intf": 10132,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "Eph"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "P133": {
+   "intf": 10133,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "1Ti"
+   ],
+   "versets": 12,
+   "omis": 0
+  },
+  "P134": {
+   "intf": 10134,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "P136": {
+   "intf": 10136,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 10,
+   "omis": 0
+  },
+  "P137": {
+   "intf": 10137,
+   "nom": null,
+   "date": "II/III",
+   "siecle": 2,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "P138": {
+   "intf": 10138,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Lk"
+   ],
+   "versets": 11,
+   "omis": 0
+  },
+  "P139": {
+   "intf": 10139,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Phm"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "P140": {
+   "intf": 10140,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "P141": {
+   "intf": 10141,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Lk"
+   ],
+   "versets": 22,
+   "omis": 0
+  },
+  "01": {
+   "intf": 20001,
+   "nom": "Sinaiticus",
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Mt",
+    "Mk",
+    "Lk",
+    "Jn",
+    "Ac",
+    "Ro",
+    "1Co",
+    "2Co",
+    "Ga",
+    "Eph",
+    "Php",
+    "Col",
+    "1Th",
+    "2Th",
+    "1Ti",
+    "2Ti",
+    "Tit",
+    "Phm",
+    "Heb",
+    "Jas",
+    "1Pe",
+    "2Pe",
+    "1Jn",
+    "2Jn",
+    "Jud",
+    "Re"
+   ],
+   "versets": 7903,
+   "omis": 15
+  },
+  "02": {
+   "intf": 20002,
+   "nom": "Alexandrinus",
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Mt",
+    "Mk",
+    "Lk",
+    "Jn",
+    "Ac",
+    "Ro",
+    "1Co",
+    "2Co",
+    "Ga",
+    "Eph",
+    "Php",
+    "Col",
+    "1Th",
+    "2Th",
+    "1Ti",
+    "2Ti",
+    "Tit",
+    "Phm",
+    "Heb",
+    "Jas",
+    "1Pe",
+    "2Pe",
+    "1Jn",
+    "2Jn",
+    "Jud",
+    "Re"
+   ],
+   "versets": 6760,
+   "omis": 12
+  },
+  "03": {
+   "intf": 20003,
+   "nom": "Vaticanus",
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Mt",
+    "Mk",
+    "Lk",
+    "Jn",
+    "Ac",
+    "Ro",
+    "1Co",
+    "2Co",
+    "Ga",
+    "Eph",
+    "Php",
+    "Col",
+    "1Th",
+    "2Th",
+    "Heb",
+    "Jas",
+    "1Pe",
+    "2Pe",
+    "1Jn",
+    "2Jn",
+    "3Jn",
+    "Jud"
+   ],
+   "versets": 7093,
+   "omis": 23
+  },
+  "04": {
+   "intf": 20004,
+   "nom": "Ephræmi rescriptus",
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Mt",
+    "Mk",
+    "Lk",
+    "Jn",
+    "Ac",
+    "Ro",
+    "1Co",
+    "2Co",
+    "Ga",
+    "Eph",
+    "Php",
+    "Col",
+    "1Th",
+    "1Ti",
+    "2Ti",
+    "Tit",
+    "Phm",
+    "Heb",
+    "Jas",
+    "1Pe",
+    "2Pe",
+    "1Jn",
+    "3Jn",
+    "Jud",
+    "Re"
+   ],
+   "versets": 4953,
+   "omis": 1
+  },
+  "05": {
+   "intf": 20005,
+   "nom": "Bezæ",
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Mt",
+    "Mk",
+    "Lk",
+    "Jn",
+    "Ac"
+   ],
+   "versets": 4283,
+   "omis": 8
+  },
+  "07": {
+   "intf": 20007,
+   "nom": null,
+   "date": "VIII",
+   "siecle": 8,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "08": {
+   "intf": 20008,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 932,
+   "omis": 0
+  },
+  "011": {
+   "intf": 20011,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 668,
+   "omis": 0
+  },
+  "014": {
+   "intf": 20014,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 839,
+   "omis": 3
+  },
+  "017": {
+   "intf": 20017,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Mt",
+    "Mk"
+   ],
+   "versets": 1749,
+   "omis": 0
+  },
+  "018": {
+   "intf": 20018,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "1Jn",
+    "2Jn",
+    "3Jn",
+    "Jud"
+   ],
+   "versets": 158,
+   "omis": 0
+  },
+  "019": {
+   "intf": 20019,
+   "nom": null,
+   "date": "VIII",
+   "siecle": 8,
+   "livres": [
+    "Mt",
+    "Mk",
+    "Lk",
+    "Jn"
+   ],
+   "versets": 2813,
+   "omis": 3
+  },
+  "020": {
+   "intf": 20020,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Ac",
+    "1Jn",
+    "2Jn",
+    "3Jn",
+    "Jud"
+   ],
+   "versets": 899,
+   "omis": 2
+  },
+  "022": {
+   "intf": 20022,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 354,
+   "omis": 0
+  },
+  "024": {
+   "intf": 20024,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mt",
+    "Jn"
+   ],
+   "versets": 143,
+   "omis": 0
+  },
+  "025": {
+   "intf": 20025,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Ac",
+    "1Jn",
+    "Jud",
+    "Re"
+   ],
+   "versets": 322,
+   "omis": 0
+  },
+  "032": {
+   "intf": 20032,
+   "nom": "Washingtonianus",
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Mt",
+    "Mk",
+    "Lk"
+   ],
+   "versets": 2842,
+   "omis": 4
+  },
+  "033": {
+   "intf": 20033,
+   "nom": null,
+   "date": "X",
+   "siecle": 10,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 573,
+   "omis": 1
+  },
+  "035": {
+   "intf": 20035,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 305,
+   "omis": 1
+  },
+  "036": {
+   "intf": 20036,
+   "nom": null,
+   "date": "X",
+   "siecle": 10,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 847,
+   "omis": 0
+  },
+  "037": {
+   "intf": 20037,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Mk",
+    "Jn"
+   ],
+   "versets": 835,
+   "omis": 2
+  },
+  "038": {
+   "intf": 20038,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Mt",
+    "Mk",
+    "Lk",
+    "Jn"
+   ],
+   "versets": 3673,
+   "omis": 2
+  },
+  "041": {
+   "intf": 20041,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Mt",
+    "Mk"
+   ],
+   "versets": 1708,
+   "omis": 0
+  },
+  "042": {
+   "intf": 20042,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mt",
+    "Mk"
+   ],
+   "versets": 1743,
+   "omis": 0
+  },
+  "043": {
+   "intf": 20043,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mt",
+    "Mk"
+   ],
+   "versets": 1502,
+   "omis": 0
+  },
+  "044": {
+   "intf": 20044,
+   "nom": null,
+   "date": "IX/X",
+   "siecle": 9,
+   "livres": [
+    "Mk",
+    "Ac",
+    "1Jn",
+    "2Jn",
+    "3Jn",
+    "Jud"
+   ],
+   "versets": 1507,
+   "omis": 6
+  },
+  "048": {
+   "intf": 20048,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Ac",
+    "Ro",
+    "1Jn",
+    "2Jn",
+    "3Jn"
+   ],
+   "versets": 165,
+   "omis": 1
+  },
+  "049": {
+   "intf": 20049,
+   "nom": null,
+   "date": "X",
+   "siecle": 10,
+   "livres": [
+    "Ac",
+    "Jud"
+   ],
+   "versets": 1027,
+   "omis": 4
+  },
+  "050": {
+   "intf": 20050,
+   "nom": null,
+   "date": "IX ",
+   "siecle": 9,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 40,
+   "omis": 0
+  },
+  "055": {
+   "intf": 20055,
+   "nom": null,
+   "date": "XI",
+   "siecle": 11,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 356,
+   "omis": 0
+  },
+  "057": {
+   "intf": 20057,
+   "nom": null,
+   "date": "IV/ V",
+   "siecle": 4,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 5,
+   "omis": 0
+  },
+  "064": {
+   "intf": 20064,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 72,
+   "omis": 0
+  },
+  "066": {
+   "intf": 20066,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 10,
+   "omis": 0
+  },
+  "067": {
+   "intf": 20067,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 21,
+   "omis": 0
+  },
+  "071": {
+   "intf": 20071,
+   "nom": null,
+   "date": "V/VI",
+   "siecle": 5,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "072": {
+   "intf": 20072,
+   "nom": null,
+   "date": "V/VI",
+   "siecle": 5,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 9,
+   "omis": 0
+  },
+  "073": {
+   "intf": 20073,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 24,
+   "omis": 0
+  },
+  "076": {
+   "intf": 20076,
+   "nom": null,
+   "date": "V/ VI",
+   "siecle": 5,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 12,
+   "omis": 0
+  },
+  "077": {
+   "intf": 20077,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "079": {
+   "intf": 20079,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Lk"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "083": {
+   "intf": 20083,
+   "nom": null,
+   "date": "VI/VII",
+   "siecle": 6,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 62,
+   "omis": 0
+  },
+  "085": {
+   "intf": 20085,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 44,
+   "omis": 0
+  },
+  "093": {
+   "intf": 20093,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "095": {
+   "intf": 20095,
+   "nom": null,
+   "date": "VIII",
+   "siecle": 8,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 18,
+   "omis": 0
+  },
+  "096": {
+   "intf": 20096,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 24,
+   "omis": 0
+  },
+  "097": {
+   "intf": 20097,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "098": {
+   "intf": 20098,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "2Co"
+   ],
+   "versets": 11,
+   "omis": 0
+  },
+  "099": {
+   "intf": 20099,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 13,
+   "omis": 0
+  },
+  "0102": {
+   "intf": 20102,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Lk"
+   ],
+   "versets": 9,
+   "omis": 0
+  },
+  "0103": {
+   "intf": 20103,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 25,
+   "omis": 0
+  },
+  "0104": {
+   "intf": 20104,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 42,
+   "omis": 0
+  },
+  "0120": {
+   "intf": 20120,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 61,
+   "omis": 0
+  },
+  "0130": {
+   "intf": 20130,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 30,
+   "omis": 0
+  },
+  "0131": {
+   "intf": 20131,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 33,
+   "omis": 0
+  },
+  "0136": {
+   "intf": 20136,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 30,
+   "omis": 0
+  },
+  "0140": {
+   "intf": 20140,
+   "nom": null,
+   "date": "X",
+   "siecle": 10,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 5,
+   "omis": 0
+  },
+  "0142": {
+   "intf": 20142,
+   "nom": null,
+   "date": "X",
+   "siecle": 10,
+   "livres": [
+    "Ac",
+    "Jud"
+   ],
+   "versets": 1029,
+   "omis": 2
+  },
+  "0162": {
+   "intf": 20162,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 12,
+   "omis": 0
+  },
+  "0165": {
+   "intf": 20165,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 20,
+   "omis": 0
+  },
+  "0166": {
+   "intf": 20166,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 2,
+   "omis": 0
+  },
+  "0167": {
+   "intf": 20167,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 21,
+   "omis": 0
+  },
+  "0169": {
+   "intf": 20169,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Re"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "0170": {
+   "intf": 20170,
+   "nom": null,
+   "date": "V/VI",
+   "siecle": 5,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 9,
+   "omis": 0
+  },
+  "0171": {
+   "intf": 20171,
+   "nom": null,
+   "date": "um 200",
+   "siecle": null,
+   "livres": [
+    "Mt",
+    "Lk"
+   ],
+   "versets": 28,
+   "omis": 0
+  },
+  "0175": {
+   "intf": 20175,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "0184": {
+   "intf": 20184,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "0187": {
+   "intf": 20187,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 11,
+   "omis": 0
+  },
+  "0188": {
+   "intf": 20188,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "0189": {
+   "intf": 20189,
+   "nom": null,
+   "date": "III/IV",
+   "siecle": 3,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 19,
+   "omis": 0
+  },
+  "0201": {
+   "intf": 20201,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "1Co"
+   ],
+   "versets": 19,
+   "omis": 0
+  },
+  "0204": {
+   "intf": 20204,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 9,
+   "omis": 0
+  },
+  "0206": {
+   "intf": 20206,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "1Pe"
+   ],
+   "versets": 9,
+   "omis": 0
+  },
+  "0207": {
+   "intf": 20207,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Re"
+   ],
+   "versets": 14,
+   "omis": 0
+  },
+  "0209": {
+   "intf": 20209,
+   "nom": null,
+   "date": "VII",
+   "siecle": 7,
+   "livres": [
+    "Ro",
+    "2Co",
+    "2Pe"
+   ],
+   "versets": 73,
+   "omis": 0
+  },
+  "0211": {
+   "intf": 20211,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 678,
+   "omis": 0
+  },
+  "0213": {
+   "intf": 20213,
+   "nom": null,
+   "date": "V/VI",
+   "siecle": 5,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 3,
+   "omis": 0
+  },
+  "0214": {
+   "intf": 20214,
+   "nom": null,
+   "date": "IV/V",
+   "siecle": 4,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 5,
+   "omis": 0
+  },
+  "0219": {
+   "intf": 20219,
+   "nom": null,
+   "date": "IV/V",
+   "siecle": 4,
+   "livres": [
+    "Ro"
+   ],
+   "versets": 3,
+   "omis": 0
+  },
+  "0220": {
+   "intf": 20220,
+   "nom": null,
+   "date": "III",
+   "siecle": 3,
+   "livres": [
+    "Ro"
+   ],
+   "versets": 12,
+   "omis": 0
+  },
+  "0223": {
+   "intf": 20223,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "2Co"
+   ],
+   "versets": 9,
+   "omis": 0
+  },
+  "0225": {
+   "intf": 20225,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "2Co"
+   ],
+   "versets": 20,
+   "omis": 0
+  },
+  "0226": {
+   "intf": 20226,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "1Th"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "0227": {
+   "intf": 20227,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Heb"
+   ],
+   "versets": 3,
+   "omis": 0
+  },
+  "0228": {
+   "intf": 20228,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Heb"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "0231": {
+   "intf": 20231,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "0232": {
+   "intf": 20232,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "2Jn"
+   ],
+   "versets": 9,
+   "omis": 0
+  },
+  "0233": {
+   "intf": 20233,
+   "nom": null,
+   "date": "VIII",
+   "siecle": 8,
+   "livres": [
+    "Mt",
+    "Mk"
+   ],
+   "versets": 579,
+   "omis": 0
+  },
+  "0236": {
+   "intf": 20236,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "0244": {
+   "intf": 20244,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "0245": {
+   "intf": 20245,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "1Jn"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "0250": {
+   "intf": 20250,
+   "nom": null,
+   "date": "VIII",
+   "siecle": 8,
+   "livres": [
+    "Mt",
+    "Mk"
+   ],
+   "versets": 125,
+   "omis": 0
+  },
+  "0251": {
+   "intf": 20251,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "3Jn",
+    "Jud"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "0272": {
+   "intf": 20272,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Lk"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "0274": {
+   "intf": 20274,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 62,
+   "omis": 1
+  },
+  "0281": {
+   "intf": 20281,
+   "nom": null,
+   "date": "VII/VIII",
+   "siecle": 7,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 330,
+   "omis": 1
+  },
+  "0292": {
+   "intf": 20292,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mk"
+   ],
+   "versets": 7,
+   "omis": 0
+  },
+  "0294": {
+   "intf": 20294,
+   "nom": null,
+   "date": "VI/VII ",
+   "siecle": 6,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 12,
+   "omis": 0
+  },
+  "0296": {
+   "intf": 20296,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "1Jn"
+   ],
+   "versets": 11,
+   "omis": 0
+  },
+  "0301": {
+   "intf": 20301,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "0304": {
+   "intf": 20304,
+   "nom": null,
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Ac"
+   ],
+   "versets": 23,
+   "omis": 0
+  },
+  "0308": {
+   "intf": 20308,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Re"
+   ],
+   "versets": 4,
+   "omis": 0
+  },
+  "0309": {
+   "intf": 20309,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Jn"
+   ],
+   "versets": 6,
+   "omis": 0
+  },
+  "0316": {
+   "intf": 20316,
+   "nom": null,
+   "date": "VII-X",
+   "siecle": 7,
+   "livres": [
+    "Jud"
+   ],
+   "versets": 8,
+   "omis": 0
+  },
+  "0324": {
+   "intf": 20324,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Mt"
+   ],
+   "versets": 8,
+   "omis": 0
+  }
+ },
+ "sans_transcription": [
+  "P14",
+  "P58",
+  "P67",
+  "P99",
+  "P135",
+  "P142",
+  "06",
+  "09",
+  "010",
+  "012",
+  "013",
+  "015",
+  "016",
+  "021",
+  "023",
+  "026",
+  "027",
+  "028",
+  "029",
+  "030",
+  "031",
+  "034",
+  "039",
+  "040",
+  "045",
+  "046",
+  "047",
+  "051",
+  "052",
+  "053",
+  "054",
+  "056",
+  "058",
+  "059",
+  "060",
+  "061",
+  "062",
+  "063",
+  "065",
+  "068",
+  "069",
+  "070",
+  "074",
+  "075",
+  "078",
+  "080",
+  "081",
+  "082",
+  "084",
+  "086",
+  "087",
+  "088",
+  "089",
+  "090",
+  "091",
+  "092",
+  "094",
+  "0100",
+  "0101",
+  "0105",
+  "0106",
+  "0107",
+  "0108",
+  "0109",
+  "0110",
+  "0111",
+  "0112",
+  "0113",
+  "0114",
+  "0115",
+  "0116",
+  "0117",
+  "0118",
+  "0119",
+  "0121",
+  "0122",
+  "0123",
+  "0124",
+  "0125",
+  "0126",
+  "0127",
+  "0128",
+  "0129",
+  "0132",
+  "0133",
+  "0134",
+  "0135",
+  "0137",
+  "0138",
+  "0139",
+  "0141",
+  "0143",
+  "0144",
+  "0145",
+  "0146",
+  "0147",
+  "0148",
+  "0149",
+  "0150",
+  "0151",
+  "0152",
+  "0153",
+  "0154",
+  "0155",
+  "0156",
+  "0157",
+  "0158",
+  "0159",
+  "0160",
+  "0161",
+  "0163",
+  "0164",
+  "0168",
+  "0172",
+  "0173",
+  "0174",
+  "0176",
+  "0177",
+  "0178",
+  "0179",
+  "0180",
+  "0181",
+  "0182",
+  "0183",
+  "0185",
+  "0186",
+  "0190",
+  "0191",
+  "0192",
+  "0193",
+  "0194",
+  "0195",
+  "0196",
+  "0197",
+  "0198",
+  "0199",
+  "0200",
+  "0202",
+  "0203",
+  "0205",
+  "0208",
+  "0210",
+  "0212",
+  "0215",
+  "0216",
+  "0217",
+  "0218",
+  "0221",
+  "0222",
+  "0224",
+  "0229",
+  "0230",
+  "0234",
+  "0235",
+  "0237",
+  "0238",
+  "0239",
+  "0240",
+  "0241",
+  "0242",
+  "0243",
+  "0246",
+  "0247",
+  "0248",
+  "0249",
+  "0252",
+  "0253",
+  "0254",
+  "0255",
+  "0256",
+  "0257",
+  "0258",
+  "0259",
+  "0260",
+  "0261",
+  "0262",
+  "0263",
+  "0264",
+  "0265",
+  "0266",
+  "0267",
+  "0268",
+  "0269",
+  "0270",
+  "0271",
+  "0273",
+  "0275",
+  "0276",
+  "0277",
+  "0278",
+  "0279",
+  "0280",
+  "0282",
+  "0283",
+  "0284",
+  "0285",
+  "0286",
+  "0287",
+  "0288",
+  "0289",
+  "0290",
+  "0291",
+  "0293",
+  "0295",
+  "0297",
+  "0298",
+  "0299",
+  "0300",
+  "0302",
+  "0303",
+  "0305",
+  "0306",
+  "0307",
+  "0310",
+  "0311",
+  "0312",
+  "0313",
+  "0314",
+  "0315",
+  "0317",
+  "0318",
+  "0319",
+  "0320",
+  "0321",
+  "0322",
+  "0323",
+  "0325",
+  "0326",
+  "0121b",
+  "0121a",
+  "092b",
+  "092a",
+  "Dabs2",
+  "Dabs1"
+ ]
+}

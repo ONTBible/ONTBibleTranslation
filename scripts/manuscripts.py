@@ -24,12 +24,13 @@ import json
 import os
 import re
 import sys
-import unicodedata
 import urllib.parse
 import urllib.request
-import xml.etree.ElementTree as ElementTree
 from functools import cached_property
 from pathlib import Path
+
+from greek_transcriptions import BOOKS as GREEK_BOOKS
+from greek_transcriptions import OSIS_BOOKS, TRANSCRIPTIONS, century, siglum
 
 REPOSITORY = Path(__file__).resolve().parent.parent
 CATALOG = json.loads((REPOSITORY / "sources/manuscripts/catalog.json").read_text("utf-8"))["manuscripts"]
@@ -43,16 +44,6 @@ HEBREW_BOOKS = {
     "חגי": "Hag", "זכריה": "Zech", "מלאכי": "Mal", 'דה"א': "1Chr", 'דה"ב': "2Chr", "תהלים": "Ps",
     "איוב": "Job", "משלי": "Prov", "רות": "Ruth", "שיר השירים": "Song", "שה״ש": "Song", 'שה"ש': "Song",
     "קהלת": "Eccl", "קֹהלת": "Eccl", "איכה": "Lam", "אסתר": "Esth", "דניאל": "Dan", "עזרא": "Ezra", "נחמיה": "Neh",
-}
-GREEK_BOOKS = {
-    "Mt": "Matt", "Mk": "Mark", "Lk": "Luke", "Jn": "John", "Ac": "Acts", "Ro": "Rom", "1Co": "1Cor", "2Co": "2Cor",
-    "Ga": "Gal", "Eph": "Eph", "Php": "Phil", "Col": "Col", "1Th": "1Thess", "2Th": "2Thess", "1Ti": "1Tim",
-    "2Ti": "2Tim", "Tit": "Titus", "Phm": "Phlm", "Heb": "Heb", "Jas": "Jas", "1Pe": "1Pet", "2Pe": "2Pet",
-    "1Jn": "1John", "2Jn": "2John", "3Jn": "3John", "Jud": "Jude", "Re": "Rev",
-}
-GREAT_CODICES = {
-    20001: "Sinaiticus", 20002: "Alexandrinus", 20003: "Vaticanus", 20004: "Ephræmi rescriptus",
-    20005: "Bezæ", 20006: "Claromontanus", 20032: "Washingtonianus",
 }
 QUMRAN_BOOKS = {"Exod": "Ex", "Isa": "Is"}
 ALEPPO_BOOKS = {"1Sam": "1 Sam", "2Sam": "2 Sam", "1Kgs": "1 Kgs", "2Kgs": "2 Kgs", "1Chr": "1 Chron", "2Chr": "2 Chron"}
@@ -183,112 +174,83 @@ def as_list(value) -> list:
 
 
 class GreekManuscripts:
-    """Le catalogue et les transcriptions de l'INTF, à Münster : papyrus et codex à majuscules."""
+    """Le texte vient de sources/grc-manuscripts/ ; le service de Münster ne donne que l'adresse des photos."""
 
     # L'INTF numérote les papyrus à partir de 10001, les majuscules de 20001, les minuscules de 30001.
     FIRST_MINUSCULE = 30000
     PAGE_SIZE = 120
 
-    def __init__(self, book: str, verse: tuple[int, int]):
-        self.book, self.verse = GREEK_BOOKS[book], verse
-        self.reference = f"{self.book}.{verse[0]}.{verse[1]}"
+    def __init__(self, book: str, verse: tuple[int, int], last_century: int):
+        self.book, (self.chapter, self.number), self.last_century = book, verse, last_century
+        catalog = json.loads((TRANSCRIPTIONS / "catalog.json").read_text("utf-8"))
+        self.manuscripts = {
+            name: entry for name, entry in catalog["manuscrits"].items()
+            if book in entry["livres"] and (entry["siecle"] or 0) <= last_century
+        }
+
+    def readings(self) -> dict[str, str]:
+        here, before, after = (f"{self.book}.{self.chapter}.{self.number + step}" for step in (0, -1, 1))
+        found = {}
+        for name in self.manuscripts:
+            rows = {row["ref"]: row for row in self._rows(name)}
+            row = rows.get(here, {})
+            if "t" in row:
+                found[name] = row["t"]
+            elif "omis" in row:
+                found[name] = "OMET ce verset, selon l'INTF"
+            elif neighbour := next((ref for ref in (before, after) if "t" in rows.get(ref, {})), None):
+                found[name] = f"aucun texte, alors que {neighbour} est transcrit : omis, ou perdu à cet endroit"
+        return found
 
     @staticmethod
-    def _get(service: str, reference: str, cached: str, **parameters) -> bytes:
-        url = CATALOG["greek"][service] + "?" + urllib.parse.urlencode(parameters)
-        return fetch(url, LIBRARY / "grec" / reference / cached).read_bytes()
+    def _rows(name: str) -> list[dict]:
+        return [json.loads(line) for line in (TRANSCRIPTIONS / f"{name}.jsonl").read_text("utf-8").splitlines()]
 
-    def witnesses(self, last_century: int) -> list[dict]:
-        """Ceux qui portent le verset, et ceux qui s'arrêtent juste avant : une omission n'est pas au catalogue."""
-        chapter, number = self.verse
-        found = {witness["docID"]: witness for witness in self._listed(self.reference, last_century)}
-        if number > 1:
-            for witness in self._listed(f"{self.book}.{chapter}.{number - 1}", last_century):
-                found.setdefault(witness["docID"], witness)
-        return [found[document] for document in sorted(found)]
-
-    def _listed(self, reference: str, last_century: int) -> list[dict]:
-        found, last_id = [], 0
+    def photographs(self) -> dict[int, tuple[str, str, list[str]]]:
+        """Numéro INTF → nom, date, adresses. Vide sans réseau : le texte, lui, reste lisible."""
+        osis = {book: name for name, book in OSIS_BOOKS.items()}[self.book]
+        found, last_id = {}, 0
         while last_id < self.FIRST_MINUSCULE:
-            answer = self._get(
-                "search", reference, f"temoins-{last_id}.json", biblicalContent=reference,
-                detail="page", limit=self.PAGE_SIZE, format="json", afterDocID=last_id,
-            )
-            batch = as_list(json.loads(answer)["data"]["manuscripts"].get("manuscript"))
+            query = urllib.parse.urlencode({
+                "biblicalContent": f"{osis}.{self.chapter}.{self.number}", "detail": "page",
+                "limit": self.PAGE_SIZE, "format": "json", "afterDocID": last_id,
+            })
+            cached = LIBRARY / f"grec/photos/{osis}.{self.chapter}.{self.number}-{last_id}.json"
+            try:
+                answer = fetch(CATALOG["greek"]["search"] + "?" + query, cached)
+            except OSError as error:
+                print(f"  photos introuvables : {error}", file=sys.stderr)
+                break
+            batch = as_list(json.loads(answer.read_text("utf-8"))["data"]["manuscripts"].get("manuscript"))
             if not batch:
                 break
-            found += batch
+            for witness in batch:
+                dating = str((witness.get("originYear") or {}).get("content", ""))
+                if witness["docID"] < self.FIRST_MINUSCULE and (century(dating) or 0) <= self.last_century:
+                    pages = as_list((witness.get("pages") or {}).get("page"))
+                    images = [as_list((page.get("images") or {}).get("image"))[:1] for page in pages]
+                    addresses = [image["viewURL"] for first in images for image in first]
+                    found[witness["docID"]] = (siglum({"gaNum": witness["primaryName"]}), dating, addresses)
             last_id = batch[-1]["docID"]
-        return [
-            witness for witness in found
-            if witness["docID"] < self.FIRST_MINUSCULE
-            and (witness.get("originYear") or {}).get("early", 0) < last_century * 100
-        ]
-
-    def text(self, document: int, reference: str | None = None) -> str:
-        reference = reference or self.reference
-        answer = self._get(
-            "transcript", reference, f"{document}.xml", docID=document, indexContent=reference, format="teiraw",
-        )
-        tei = "{http://www.tei-c.org/ns/1.0}"
-        verses = ElementTree.fromstring(answer).iter(f"{tei}ab")
-        text = " ".join(re.sub(r"\s+", " ", self._read(verse)).replace("][", "").strip() for verse in verses)
-        return text if any(letter.isalpha() for letter in text) else ""
-
-    def silence(self, document: int) -> str:
-        """Un verset sans texte est omis, perdu, ou pas transcrit : les versets voisins départagent."""
-        chapter, number = self.verse
-        for neighbour in (number - 1, number + 1):
-            if neighbour and self.text(document, f"{self.book}.{chapter}.{neighbour}"):
-                return f"AUCUN TEXTE, alors que {chapter}:{neighbour} est transcrit : verset omis, ou perdu à cet endroit"
-        return "aucun texte, ni aux versets voisins : page perdue, ou pas transcrite"
-
-    def _read(self, element) -> str:
-        tag = element.tag.rpartition("}")[2]
-        inside = (element.text or "") + "".join(self._read(child) + (child.tail or "") for child in element)
-        match tag:
-            case "supplied":
-                return f"[{inside}]"
-            case "unclear":
-                return self._marked(inside, "\u0323")
-            case "hi" if element.get("rend") == "overline":
-                return self._marked(inside, "\u0305")
-            case "gap":
-                return " [… perdu …] "
-            case "space":
-                return " ▢▢▢ "
-            case "lb":
-                return "|" if element.get("break") == "no" else " | "
-            case "note" | "fw":
-                return ""
-            case "rdg":
-                hand = "1re main" if element.get("type") == "orig" else element.get("hand", "").replace("corrector", "correcteur ").strip()
-                return f" {hand} : {inside.strip() or 'rien'} ;"
-            case "app":
-                return f" ⟨{inside.strip().rstrip(';').strip()}⟩ "
-        return inside
-
-    @staticmethod
-    def _marked(text: str, mark: str) -> str:
-        return "".join(letter + mark if unicodedata.category(letter).startswith("L") else letter for letter in text)
+        return found
 
 
 def show_greek(book: str, verse: tuple[int, int], last_century: int) -> None:
     print(f"\nMANUSCRITS GRECS, jusqu'au {last_century}e siècle — transcriptions de l'INTF, Münster, CC BY 4.0")
-    print("θ̅ς̅ nom sacré abrégé   [ ] lettre restituée, non vue   α̣ lettre incertaine   | fin de ligne   ⟨ ⟩ texte corrigé")
-    manuscripts = GreekManuscripts(book, verse)
-    witnesses = manuscripts.witnesses(last_century)
-    for witness in witnesses:
-        document, siglum = witness["docID"], str(witness["primaryName"])
-        name = siglum if siglum.startswith("P") else f"0{siglum}"
-        title = f"{name} {GREAT_CODICES[document]}" if document in GREAT_CODICES else name
-        print(f"\n  {title} — siècle : {witness['originYear']['content']}")
-        print(f"    {manuscripts.text(document) or manuscripts.silence(document)}")
-        for page in as_list((witness.get("pages") or {}).get("page")):
-            for image in as_list((page.get("images") or {}).get("image"))[:1]:
-                print(f"    photo : {image['viewURL']}")
-    if not witnesses:
-        print("  aucun témoin au catalogue pour ce verset")
+    print("θ̅ς̅ nom sacré abrégé   [ ] lettre restituée, non vue   α̣ lettre incertaine   | fin de ligne   ‖ fin de page   ⟨ ⟩ texte corrigé")
+    greek = GreekManuscripts(book, verse, last_century)
+    readings, photographs = greek.readings(), greek.photographs()
+    for name, reading in readings.items():
+        entry = greek.manuscripts[name]
+        print(f"\n  {name} {entry['nom'] or ''} — siècle : {entry['date']}\n    {reading}".replace("  —", " —"))
+        for address in photographs.get(entry["intf"], ("", "", []))[2]:
+            print(f"    photo : {address}")
+    for name, dating, addresses in photographs.values():
+        if name not in readings:
+            print(f"\n  {name} — siècle : {dating}\n    au catalogue, mais pas de texte transcrit")
+            print("\n".join(f"    photo : {address}" for address in addresses))
+    if not (readings or photographs):
+        print("  aucun témoin pour ce verset")
 
 
 def on_black(source: Path, target: Path, box: tuple[int, int, int, int] | None = None, width: int = 2600) -> Path:

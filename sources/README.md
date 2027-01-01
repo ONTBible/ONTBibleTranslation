@@ -471,7 +471,7 @@ dépôt==, pour deux raisons : leur poids, et leurs droits.
 | grand rouleau d'*Ésaïe* (1QIsaᵃ) | les 54 colonnes, repérées une à une | domaine public |
 | rouleaux du désert de Juda | la transcription de Martin Abegg, lettre à lettre | CC BY-NC 4.0 : on consulte |
 | codex d'Alep, vers 930 | l'adresse de la page | on consulte |
-| papyrus et codex grecs à majuscules | la transcription, et l'adresse de la photo | transcriptions : CC BY 4.0, INTF, Münster ; photos : droits des bibliothèques, on ne télécharge pas |
+| papyrus et codex grecs à majuscules | l'adresse de la photo ; le texte est dans `grc-manuscripts/` | photos : droits des bibliothèques, on ne télécharge pas |
 
 L'index des pages de Leningrad vient du Wikisource hébreu ; il couvre les 23 213
 versets du témoin. ==Une fiche peut citer ce qu'on a vu== et donner le lien ; montrer
@@ -482,14 +482,48 @@ Dans la sortie, `▢▢▢` est un blanc du scribe et `[ ]` une lettre que perso
 vue : l'éditeur la restitue. Un passage entre crochets ne prouve rien. La
 transcription ne note pas tous les blancs ; l'image tranche.
 
-Pour la *Berit Hadashah*, `Jn 1:18` donne les papyrus et les grands codex jusqu'au
-VIe siècle, lettre à lettre : les noms sacrés abrégés (`θ̅ς̅`), les fins de ligne
-(`|`), ce que la première main avait écrit et ce qu'un correcteur a changé (`⟨ ⟩`).
-Le service est celui de l'INTF, à Münster. ==Un manuscrit sans texte n'est pas
-toujours un manuscrit sans verset== : l'outil regarde les versets voisins, et dit si
-le passage est omis ou perdu à cet endroit, ou si la page entière manque. Il montre
-aussi les manuscrits qui s'arrêtent juste avant, comme le Sinaiticus et le Vaticanus
-en *Marc* 16:8. Pour affirmer une omission, on regarde la photo.
+Pour la *Berit Hadashah*, le texte vient du dossier voisin, `grc-manuscripts/`, et
+l'outil ajoute l'adresse des photos.
+
+## `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
+
+Décision de l'auteur du 1er janvier 2027. Ce dossier porte le texte de tous les papyrus
+et codex à majuscules de la *Berit Hadashah* que l'INTF, à Münster, a transcrits :
+un fichier par manuscrit, une ligne par verset, et `catalog.json` pour les dates et les
+livres. `scripts/greek_transcriptions.py` l'écrit ; on ne le corrige pas à la main.
+
+    {"ref":"Jn.1.18","c":1,"v":18,"t":"θ̅ν̅ ουδεις εωρακεν πωποται· μο̣|νογενης θ̅ς̅ …"}
+
+| signe | ce qu'il dit |
+|---|---|
+| `θ̅ς̅` | un nom sacré abrégé, avec la barre du scribe |
+| `[ου]` | des lettres que personne n'a vues : l'éditeur les restitue |
+| `ο̣` | une lettre abîmée, lue sans certitude |
+| `\|` | une fin de ligne ; `‖`, une fin de page au milieu du verset |
+| `▢▢▢` | un blanc |
+| `[… perdu …]` | un trou, ou une page perdue |
+| `⟨1re main : ος ; correcteur 3 : θεος⟩` | ce que le scribe avait écrit, puis ce qu'une autre main a mis |
+| `"omis":true` | le manuscrit saute ce verset, selon l'INTF |
+| `Jn.titre`, `Jn.fin` | le titre que le manuscrit donne au livre |
+
+==Licence : CC BY 4.0==, Institut für Neutestamentliche Textforschung. L'attribution est
+due partout où ce texte paraît. Nous avons changé la notation, du TEI à celle-ci, pas le
+texte, sauf quelques fautes de saisie : des lettres tapées au clavier latin, et six versets
+de P41 et de 0209 rangés sous un faux numéro. ==Le dossier n'est pas au `MANIFEST.json`== : le lecteur ne le voit pas encore.
+
+**Un manuscrit absent d'un verset ne prouve rien à lui seul** : la page peut être perdue,
+ou pas encore transcrite (`sans_transcription` dans le catalogue). Une omission se
+confirme sur la photo.
+
+Le 1er janvier 2027 : 240 manuscrits, 69 024 versets. Chaque verset de plus de 25 lettres a
+été confronté au même verset du SBLGNT et du texte byzantin ; quatre seulement ne leur
+ressemblent pas, et ce sont des variantes ou un autre découpage.
+
+**Libre, on la prend ; protégée, on fait la nôtre** — décision de l'auteur du même jour.
+Le texte d'un scribe n'appartient à personne, mais la transcription d'un savant peut
+être sous licence, surtout ce qu'il restitue. Quand elle l'est, on lit la photo et on
+transcrit soi-même, sans recopier ses lettres entre crochets. Le premier cas est Qumrân :
+la transcription d'Abegg est en CC BY-NC.
 
 ## `pont-septante/` — un outil de travail, jamais un témoin
 

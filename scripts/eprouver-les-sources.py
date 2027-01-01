@@ -22,6 +22,7 @@ comprise. On la tient parce qu'une machine la mesure.
 """
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -35,7 +36,10 @@ SOURCES = RACINE / "sources"
 # ce n'est pas un témoin.
 # `vis-a-vis` : pour un témoin sans versets, quel verset ONT fait face à quel
 # bloc. C'est une table du vault, éprouvée plus bas contre le témoin qu'elle vise.
-OUTILS = {"pont-septante", "translitterations", "vis-a-vis", "personnes", "fiches-grecques"}
+# `manuscripts` : où sont les photos des manuscrits. `grc-manuscripts` : leur texte
+# grec, rangé par manuscrit et non par livre ; éprouvé plus bas contre son catalogue.
+OUTILS = {"pont-septante", "translitterations", "vis-a-vis", "personnes", "fiches-grecques",
+          "manuscripts", "grc-manuscripts"}
 
 # Ce qu'un mot a le droit de porter, par source. Un champ inattendu est une
 # fuite : soit une donnée amont non déclarée, soit de la couche ONT qui
@@ -61,6 +65,31 @@ CHAMPS = {
 
 FORMES_DE_LETTRE = {"grande", "petite", "suspendue"}
 SIGNES_APRES = {"maqqef", "paseq"}
+
+
+def greek_manuscript_complaints(folder: Path) -> list[str]:
+    """Chaque fichier dit ce que son catalogue annonce, dans la notation décrite au README."""
+    catalog = json.loads((folder / "catalog.json").read_text(encoding="utf-8"))
+    announced, present = catalog["manuscrits"], {path.stem for path in folder.glob("*.jsonl")}
+    complaints = [f"grc-manuscripts : {name} est au catalogue ou sur le disque, pas aux deux"
+                  for name in sorted(announced.keys() ^ present)]
+    if catalog.get("licence") != "CC BY 4.0" or "INTF" not in catalog.get("attribution", ""):
+        complaints.append("grc-manuscripts : licence ou attribution absente du catalogue")
+    books = {path.stem for path in (folder.parent / "grc-sblgnt").glob("*.jsonl") if "apparat" not in path.stem}
+    for name in sorted(announced.keys() & present):
+        rows = [json.loads(line) for line in (folder / f"{name}.jsonl").read_text(encoding="utf-8").splitlines()]
+        references = [row["ref"] for row in rows]
+        transcribed = sum("t" in row and "v" in row for row in rows)
+        if len(references) != len(set(references)):
+            complaints.append(f"grc-manuscripts/{name} : un verset paraît deux fois")
+        if transcribed != announced[name]["versets"]:
+            complaints.append(f"grc-manuscripts/{name} : {transcribed} versets, {announced[name]['versets']} au catalogue")
+        for row in rows:
+            if row["ref"].split(".")[0] not in books or ("t" in row) == ("omis" in row):
+                complaints.append(f"grc-manuscripts/{name} : ligne mal formée — {row['ref']}")
+            elif re.search(r"[<>&]|[a-zA-Z]", re.sub(r"correcteur( \w+)?|la même main|1re main|perdu|rien|ou,", "", row.get("t", ""))):
+                complaints.append(f"grc-manuscripts/{name} : reste de balise — {row['ref']} {row['t'][:80]}")
+    return complaints
 
 
 def main() -> int:
@@ -261,6 +290,8 @@ def main() -> int:
                                            or int(valeur) not in blocs):
                     plainte(f"vis-a-vis/{cle}/{table.name} : {unite} ⁽{rang}⁾ → "
                             f"{valeur!r}, qui ne désigne aucun bloc du témoin")
+
+    plaintes += greek_manuscript_complaints(SOURCES / "grc-manuscripts")
 
     for p in plaintes[:40]:
         print(p, file=sys.stderr)
