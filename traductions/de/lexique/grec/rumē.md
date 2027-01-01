@@ -13,7 +13,7 @@ Im alten Griechisch ist das ein Schwung: der Ansturm der Soldaten, der Schlag de
 
 Hier sind es nur Straßen. In [[Dammeseq|Dammèsèq]] schickt der Herr [[Ḥananyah-de-Dammaseq|ḤănanYāh]] in „*die* rumē, *die man die Gerade nennt*“ (*Apostelgeschichte* 9:11). Als sich das eiserne Tor vor [[Kefaʾ|Kéfāʾ]] öffnet, gehen der **malʾākh** und er eine einzige *rumē* weiter, und der **malʾākh** verlässt ihn (*Apostelgeschichte* 12:10).
 
-In einem Gleichnis kommen die Eingeladenen nicht, und der Hausherr sagt zu seinem Knecht: „*Geh schnell hinaus auf die Plätze und in die* rumas *der Stadt*“ (*Lukas* 14:21). Nach den Plätzen kommen also die engen Durchgänge. Von dort soll er die Armen, die Verkrüppelten, die Blinden und die Lahmen hereinbringen.
+In einem Gleichnis kommen die Eingeladenen nicht, und [[L-homme-au-grand-repas|der Hausherr]] sagt zu [[Le-serviteur-du-grand-repas|seinem Knecht]]: „*Geh schnell hinaus auf die Plätze und in die* rumas *der Stadt*“ (*Lukas* 14:21). Nach den Plätzen kommen also die engen Durchgänge. Von dort soll er die Armen, die Verkrüppelten, die Blinden und die Lahmen hereinbringen.
 
 ## Woher wir das wissen
 

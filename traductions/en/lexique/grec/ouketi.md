@@ -10,7 +10,7 @@
 
 ### Before, and now
 
-“Ouketi *am I worthy to be called your son*” (*Luke* 15:19). The son who has gone far away prepares this sentence before he goes home. He has carried that name; he no longer thinks he is worthy of it. (*Ouketi* / οὐκέτι) joins *ouk*, “not”, and *eti*, “still”.
+“Ouketi *am I worthy to be called your son*” (*Luke* 15:19). [[Le-fils-qui-part-au-loin|The son who has gone far away]] prepares this sentence before he goes home. He has carried that name; he no longer thinks he is worthy of it. (*Ouketi* / οὐκέτι) joins *ouk*, “not”, and *eti*, “still”.
 
 ==The word tells of two times at once==: the one when the thing was, and the one when it stopped. The Greeks set it against *oupō*, “not yet”.
 

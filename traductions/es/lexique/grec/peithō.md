@@ -22,7 +22,7 @@ Del que está convencido al que sigue no hay más que un paso, y el griego conse
 
 ### Apoyarse
 
-Una tercera forma, *pepoitha*, dice el estado en que uno queda después: se cuenta con alguien, o con algo. Un hombre fuerte guarda su patio. Llega otro más fuerte, lo vence y le quita «*la armadura en la que* epepoithei» (*Lucas* 11:22).
+Una tercera forma, *pepoitha*, dice el estado en que uno queda después: se cuenta con alguien, o con algo. [[L-homme-fort-que-l-on-lie|Un hombre fuerte]] guarda su patio. Llega otro más fuerte, lo vence y le quita «*la armadura en la que* epepoithei» (*Lucas* 11:22).
 
 Ahí es donde se oye el hebreo. En la Septuaginta, la traducción griega de la Biblia hebrea, 60 de los 85 casos comparados tienen el verbo (*bātaḥ* / בָּטַח | *peithō* / πείθω), «fiarse», o el nombre de la misma familia, *bètaḥ*, la seguridad. Un enviado del rey de [[ʾAssur|ʾAshshūř]] manda preguntarle así al rey [[Ḥizqiyyahu|ḤizqiYYāhū]]: «*¿Qué seguridad es esa de la que te fías?*» (*2 Reyes* 18:19).
 

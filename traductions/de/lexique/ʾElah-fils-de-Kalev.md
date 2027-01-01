@@ -15,7 +15,7 @@
 
 Sein Vater [[Kalev|Kālév]] war einer der zwölf Männer, die das Land erkunden sollten. Fast alle hatten Angst, hineinzugehen. [[Kalev|Kālév]] brachte das Volk zum Schweigen: „*Ziehen wir hinauf!*“ (*Numeri* 13:30).
 
-ʾÉlāh ist der zweite seiner drei Söhne (*1. Chronik* 4:15). In [[Yehudah|Yəhūdāh]] trägt ein Tal denselben Namen, das Tal der Terebinthe. Dort wird [[Dawid|Dāwid]] [[Golyat|Golyāth]] gegenüberstehen (*1. Samuel* 17:2). Nichts sagt, dass das Tal seinen Namen von diesem Mann hat.
+ʾÉlāh ist der zweite seiner drei Söhne (*1. Chronik* 4:15). In [[Yehudah|Yəhūdāh]] trägt ein Tal denselben Namen, [[ʿEmeq-ha-ʾElah|das Tal der Terebinthe]]. Dort wird [[Dawid|Dāwid]] [[Golyat|Golyāth]] gegenüberstehen (*1. Samuel* 17:2). Nichts sagt, dass das Tal seinen Namen von diesem Mann hat.
 
 ## Siehe auch
 

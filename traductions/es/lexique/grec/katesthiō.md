@@ -21,7 +21,7 @@ Un salmo lo dice de un ardor. Los discípulos se acuerdan de él ante las mesas 
 
 ### Comerse a la gente
 
-Unos escribas «*devoran las casas de las viudas*» (*Marcos* 12:40). Un hijo devoró los bienes de su padre, dice su hermano (*Lucas* 15:30). Y [[Shaʾul-de-Tarsos|Shāʾūl]] advierte a los gálatas: «*si se muerden y se devoran unos a otros, tengan cuidado de no ser consumidos los unos por los otros*» (*Gálatas* 5:15).
+Unos escribas «*devoran las casas de las viudas*» (*Marcos* 12:40). [[Le-fils-qui-part-au-loin|Un hijo]] devoró los bienes de [[Le-pere-des-deux-fils|su padre]], dice [[Le-fils-aine-qui-ne-veut-pas-entrer|su hermano]] (*Lucas* 15:30). Y [[Shaʾul-de-Tarsos|Shāʾūl]] advierte a los gálatas: «*si se muerden y se devoran unos a otros, tengan cuidado de no ser consumidos los unos por los otros*» (*Gálatas* 5:15).
 
 ### El librito
 

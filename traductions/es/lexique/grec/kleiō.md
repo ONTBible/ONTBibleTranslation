@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-Una puerta que se empuja, una tranca que se echa: (*kleiō* / κλείω) es cerrar. Es medianoche, un hombre pide pan, y su amigo responde desde dentro: «*la puerta ya* kekleistai» (*Lucas* 11:7).
+Una puerta que se empuja, una tranca que se echa: (*kleiō* / κλείω) es cerrar. Es medianoche, [[L-ami-qui-demande-trois-pains|un hombre]] pide pan, y [[L-ami-deja-couche|su amigo]] responde desde dentro: «*la puerta ya* kekleistai» (*Lucas* 11:7).
 
 ### La puerta
 

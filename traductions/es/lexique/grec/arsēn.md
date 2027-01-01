@@ -16,7 +16,7 @@ El hebreo hace la misma diferencia entre **ʾīsh** y (*zākhāř* / זָכָר 
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita esa línea cuando le preguntan por el repudio de una esposa (*Mateo* 19:4). Y [[Shaʾul-de-Tarsos|Shāʾūl]] parece tenerla en el oído. Escribe que no hay «*ni* [[Ioudaioi|Yəhūdī]] *ni* [[Hellenes|Hellēn]]», «*ni esclavo ni hombre libre*». Entonces cambia el giro: «*no hay* arsen *y hembra*» (*Gálatas* 3:28).
 
-En el Apocalipsis, el niño que el dragón acecha es «*un hijo, un* arsen» (*Apocalipsis* 12:5).
+En el Apocalipsis, [[Le-fils-de-la-femme-vetue-du-soleil|el niño]] que el dragón acecha es «*un hijo, un* arsen» (*Apocalipsis* 12:5).
 
 ## Cómo lo sabemos
 

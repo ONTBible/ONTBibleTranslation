@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Una higuera no da nada desde hace tres años, y su dueño quiere cortarla. El viñador pide un año más: «*hasta que yo cave a su alrededor y le ponga* kopria» (*Lucas* 13:8). Habla de abono.
+Una higuera no da nada desde hace tres años, y [[Le-proprietaire-du-figuier|su dueño]] quiere cortarla. [[Le-vigneron-du-figuier|El viñador]] pide un año más: «*hasta que yo cave a su alrededor y le ponga* kopria» (*Lucas* 13:8). Habla de abono.
 
 (*koprion* / κόπριον) está aquí en plural, como en la Septuaginta, la traducción griega de la Biblia hebrea. Significa lo mismo que *kopros*, el estiércol. Su pariente cercana *kopria* nombra también el montón; aquí es lo que se echa al pie del árbol.
 

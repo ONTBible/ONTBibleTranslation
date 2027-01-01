@@ -10,7 +10,7 @@
 
 Ein Getreidemaß, ungefähr ein Liter: die (*khoinix* / χοῖνιξ). Bei den Griechen ist eine *khoinix* Weizen ==die Ration eines Menschen für einen Tag==, das, was man einem Sklaven gibt. Wer „an die *khoinix*“ eines anderen rührt, der isst dessen Brot.
 
-Als das dritte Siegel geöffnet wird, erscheint ein schwarzes Pferd, und sein Reiter hält eine Waage. Eine Stimme nennt Preise: „*Eine* khoinix *Weizen für einen Denar, und drei* khoinikes *Gerste für einen Denar*“ (*Offenbarung* 6:6). Ein Denar aber ist in einem Gleichnis der Lohn, den man mit einem Arbeiter für seinen Tag vereinbart (*Matthäus* 20:2). Zu diesem Preis reicht ein Tag Arbeit beim Weizen für die Ration eines einzigen Menschen. Bei der Gerste reicht er für drei Maß.
+Als das dritte Siegel geöffnet wird, erscheint ein schwarzes Pferd, und [[Le-cavalier-au-cheval-noir|sein Reiter]] hält eine Waage. Eine Stimme nennt Preise: „*Eine* khoinix *Weizen für einen Denar, und drei* khoinikes *Gerste für einen Denar*“ (*Offenbarung* 6:6). Ein Denar aber ist in einem Gleichnis der Lohn, den man mit einem Arbeiter für seinen Tag vereinbart (*Matthäus* 20:2). Zu diesem Preis reicht ein Tag Arbeit beim Weizen für die Ration eines einzigen Menschen. Bei der Gerste reicht er für drei Maß.
 
 ## Woher wir das wissen
 

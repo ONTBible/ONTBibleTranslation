@@ -14,7 +14,7 @@
 
 The *doulos* belongs to a master. The (*sundoulos* / σύνδουλος) is the other *doulos* of the same house. An ancient grammarian spells out the difference: ==he has the same master==. For two men who only have in common that they are slaves, he gives another word, *homodoulos*.
 
-One parable hangs on this bond. A servant has just been let off an immense debt. He goes out, and finds “*one of his* sundoulōn *who owed him a hundred denarii*” (*Matthew* 18:28). He takes him by the throat. Other *sundouloi* see the scene and go and tell everything to the master, who has him called back: “*Should you not also have had pity on your* sundoulon, *as I had pity on you?*” (*Matthew* 18:33).
+One parable hangs on this bond. [[Le-serviteur-sans-pitie|A servant]] has just been let off an immense debt. He goes out, and finds “*one of his* sundoulōn *who owed him a hundred denarii*” (*Matthew* 18:28). He takes him by the throat. Other *sundouloi* see the scene and go and tell everything to the [[Le-roi-qui-regle-ses-comptes|master]], who has him called back: “*Should you not also have had pity on your* sundoulon, *as I had pity on you?*” (*Matthew* 18:33).
 
 ### The same Lord
 

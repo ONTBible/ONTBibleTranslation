@@ -21,7 +21,7 @@ A sole under the foot, straps to hold it on: that is the (*hupodēma* / ὑπό�
 
 At the bush, **YHWH** says to [[Mosheh|Moshèh]]: “*Untie the* hupodēma *from your feet, for the place on which you are standing is* **qādōsh** **ʾèřèts**” (*Acts of the Apostles* 7:33). The verse takes up *Exodus* 3:5, where the Hebrew has (*naʿal* / נַעַל | *hupodēma* / ὑπόδημα). This is also the Hebrew word that comes back most often under *hupodēma* in the Septuagint, the Greek translation of the Hebrew Bible: four times out of seven uses compared, which is still not many.
 
-The son who comes home to his father is given something to put on his feet instead: a robe, a ring on his hand “*and* hupodēmata *on his feet*” (*Luke* 15:22).
+[[Le-fils-qui-part-au-loin|The son]] who comes home to [[Le-pere-des-deux-fils|his father]] is given something to put on his feet instead: a robe, a ring on his hand “*and* hupodēmata *on his feet*” (*Luke* 15:22).
 
 And the disciples who are sent out on the roads leave without *hupodēmata* (*Luke* 10:4). Later, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks them whether they lacked anything. “*Nothing*”, they say (*Luke* 22:35).
 

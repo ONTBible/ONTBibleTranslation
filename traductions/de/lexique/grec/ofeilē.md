@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Die (*ofeilē* / ὀφειλή) ist die Schuld im Sinn von Schulden und, weiter gefasst, das, was jemandem zusteht. Ein Herr erinnert seinen Knecht an das, was er gestrichen hat: „*Diese ganze* ofeilē *habe ich dir erlassen, weil du mich angefleht hast*“ (*Matthäus* 18:32). Da ist es ein Geldbetrag.
+Die (*ofeilē* / ὀφειλή) ist die Schuld im Sinn von Schulden und, weiter gefasst, das, was jemandem zusteht. [[Le-roi-qui-regle-ses-comptes|Ein Herr]] erinnert [[Le-serviteur-sans-pitie|seinen Knecht]] an das, was er gestrichen hat: „*Diese ganze* ofeilē *habe ich dir erlassen, weil du mich angefleht hast*“ (*Matthäus* 18:32). Da ist es ein Geldbetrag.
 
 In der Mehrzahl fasst [[Shaʾul-de-Tarsos|Shāʾūl]] es weiter: „*Gebt allen die* ofeilas *zurück: die Steuer, wem die Steuer, den Zoll, wem der Zoll, die Furcht, wem die Furcht, die Ehre, wem die Ehre zusteht*“ (*Römer* 13:7). Die Liste beginnt beim Geld und endet bei der Ehre, alles unter demselben Wort.
 

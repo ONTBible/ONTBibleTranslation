@@ -17,7 +17,7 @@ An army turns up a day after the agreed date. Another arrives too late to save t
 
 ### There is none left
 
-At the wedding in [[Qanah-de-Galil|Qānāh]], the wine “husterēsantos”: it runs out (*John* 2:3). The son who has gone far away has spent everything, a famine comes, “*and he himself began to* hustereisthai” (*Luke* 15:14).
+At the wedding in [[Qanah-de-Galil|Qānāh]], the wine “husterēsantos”: it runs out (*John* 2:3). [[Le-fils-qui-part-au-loin|The son who has gone far away]] has spent everything, a famine comes, “*and he himself began to* hustereisthai” (*Luke* 15:14).
 
 The young man who has kept all the commandments asks: “*in what do I still* husterō?” (*Matthew* 19:20). In another account, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells a rich man: “*One thing* husterei *you*” (*Mark* 10:21).
 

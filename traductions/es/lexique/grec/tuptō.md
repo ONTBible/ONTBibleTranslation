@@ -16,7 +16,7 @@ En [[Korinthos]] agarran a [[Sostenes|Sōsthenēs]], el jefe de la sinagoga, y l
 
 ### Golpearse a uno mismo
 
-Un recaudador de impuestos se queda a distancia y no quiere ni levantar los ojos hacia los **shāmayim**. «*Se* etupte *el pecho diciendo:* **ʾĔlohīm**, *seme favorable*» (*Lucas* 18:13). Las multitudes hacen el mismo gesto al dejar el lugar donde [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] acaba de morir (*Lucas* 23:48).
+[[Le-collecteur-d-impots-qui-prie-au-Temple|Un recaudador de impuestos]] se queda a distancia y no quiere ni levantar los ojos hacia los **shāmayim**. «*Se* etupte *el pecho diciendo:* **ʾĔlohīm**, *seme favorable*» (*Lucas* 18:13). Las multitudes hacen el mismo gesto al dejar el lugar donde [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] acaba de morir (*Lucas* 23:48).
 
 ### Sin la mano
 

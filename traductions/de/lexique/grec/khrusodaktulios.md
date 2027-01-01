@@ -11,9 +11,9 @@
 
 ## Was das Wort sagt
 
-Ein Mann kommt herein, einen goldenen Ring am Finger. Das Griechische sagt das alles mit einem einzigen Adjektiv, (*khrusodaktulios* / χρυσοδακτύλιος), gebildet aus *khrusos*, dem Gold, und *daktulios*, dem Ring.
+[[L-homme-a-l-anneau-d-or|Ein Mann]] kommt herein, einen goldenen Ring am Finger. Das Griechische sagt das alles mit einem einzigen Adjektiv, (*khrusodaktulios* / χρυσοδακτύλιος), gebildet aus *khrusos*, dem Gold, und *daktulios*, dem Ring.
 
-Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] stellt diesen Mann in eine *sunagōgē*, eine Versammlung: „*ein Mann,* khrusodaktulios, *in glänzendem Gewand*“ (*Jakobus* 2:2). Auch ein Armer kommt herein, in schmutziger Kleidung. Dem Ersten bietet man einen guten Platz an. Dem Zweiten sagt man, er soll stehen bleiben oder sich unten an den Fußschemel setzen (*Jakobus* 2:3).
+Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] stellt diesen Mann in eine *sunagōgē*, eine Versammlung: „*ein Mann,* khrusodaktulios, *in glänzendem Gewand*“ (*Jakobus* 2:2). Auch [[Le-pauvre-qu-on-laisse-debout|ein Armer]] kommt herein, in schmutziger Kleidung. Dem Ersten bietet man einen guten Platz an. Dem Zweiten sagt man, er soll stehen bleiben oder sich unten an den Fußschemel setzen (*Jakobus* 2:3).
 
 Der Vers sagt nicht „reich“: Er zeigt den Ring und das Gewand.
 

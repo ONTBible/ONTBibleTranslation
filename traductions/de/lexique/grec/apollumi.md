@@ -10,7 +10,7 @@
 
 ### Ein Schaf, eine Münze
 
-Ein Mann hat hundert Schafe, und eines verliert er. Eine Frau verliert eine Silbermünze, findet sie wieder und ruft ihre Nachbarinnen: „*Freut euch mit mir, denn ich habe die Drachme gefunden, die ich* apōlesa“ (*Lukas* 15:9). Das Verb ist (*apollumi* / ἀπόλλυμι).
+[[Le-berger-aux-cent-brebis|Ein Mann]] hat hundert Schafe, und eines verliert er. [[La-femme-aux-dix-drachmes|Eine Frau]] verliert eine Silbermünze, findet sie wieder und ruft ihre Nachbarinnen: „*Freut euch mit mir, denn ich habe die Drachme gefunden, die ich* apōlesa“ (*Lukas* 15:9). Das Verb ist (*apollumi* / ἀπόλλυμι).
 
 Es bedeutet verlieren. Es bedeutet auch ==zerstören, umkommen lassen==. Und wenn es dem Subjekt selbst geschieht, bedeutet es verloren gehen, verloren sein, umkommen. Im Deutschen braucht man mehrere Verben für dieses eine.
 
@@ -18,7 +18,7 @@ Es bedeutet verlieren. Es bedeutet auch ==zerstören, umkommen lassen==. Und wen
 
 In einem Boot, das voll Wasser läuft, wecken Jünger [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Lehrer, macht es dir nichts aus, dass wir* apollumetha?“ (*Markus* 4:38). Alte Weinschläuche, in die man neuen Wein gießt, platzen, und auch sie gehen zugrunde (*Lukas* 5:37). [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] wird das Kind suchen, um es umzubringen, und wieder ist es dieses Verb (*Matthäus* 2:13).
 
-Das Gleichnis vom Sohn, der in die Ferne zog, spielt mit beiden Bedeutungen. Weit weg von zu Hause sagt er: „*Ich aber* apollumai *hier vor Hunger*“ (*Lukas* 15:17). Als er heimkommt, sagt der Vater: „*Er war* apolōlōs, *und er ist gefunden worden*“ (*Lukas* 15:24). Der Sohn sprach vom Sterben, der Vater spricht von einem verlorenen Sohn.
+Das Gleichnis vom [[Le-fils-qui-part-au-loin|Sohn, der in die Ferne zog]], spielt mit beiden Bedeutungen. Weit weg von zu Hause sagt er: „*Ich aber* apollumai *hier vor Hunger*“ (*Lukas* 15:17). Als er heimkommt, sagt [[Le-pere-des-deux-fils|der Vater]]: „*Er war* apolōlōs, *und er ist gefunden worden*“ (*Lukas* 15:24). Der Sohn sprach vom Sterben, der Vater spricht von einem verlorenen Sohn.
 
 ### Das Hebräische hatte dieses doppelte Wort schon
 

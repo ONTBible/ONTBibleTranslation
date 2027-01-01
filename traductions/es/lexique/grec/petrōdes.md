@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Una capa delgada de tierra, y la roca justo debajo. Ese es el terreno que la parábola del sembrador llama (*petrōdes* / πετρῶδες), «rocoso», de *petra*, la roca. En griego, el adjetivo se dice de un suelo, e incluso de una tumba excavada en la piedra.
+Una capa delgada de tierra, y la roca justo debajo. Ese es el terreno que la parábola del [[Le-semeur|sembrador]] llama (*petrōdes* / πετρῶδες), «rocoso», de *petra*, la roca. En griego, el adjetivo se dice de un suelo, e incluso de una tumba excavada en la piedra.
 
 «Pedregal» haría imaginar un campo sembrado de piedras. El texto habla de otra cosa: el grano cae «*sobre lo* petrōdes, *donde no tenía mucha tierra, y enseguida brotó, porque no tenía profundidad de tierra*» (*Marcos* 4:5). ==La planta sale rápido porque el suelo es delgado.== Sale el sol, ella no tiene raíz, y se seca (*Mateo* 13:6).
 

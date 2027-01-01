@@ -11,7 +11,7 @@
 
 ### El pie que avanza
 
-El (*pous* / πούς) es el pie, el de las personas y el de los animales. La bestia que sube del mar tiene pies de oso (*Apocalipsis* 13:2). En el uso griego, la palabra puede abarcar la pierna con el pie.
+El (*pous* / πούς) es el pie, el de las personas y el de los animales. [[Le-huitieme-roi-de-la-vision|La bestia que sube del mar]] tiene pies de oso (*Apocalipsis* 13:2). En el uso griego, la palabra puede abarcar la pierna con el pie.
 
 El pie es también ==alguien que llega==. «*Mira, los* podes *de los que han enterrado a tu marido están a la puerta*», dice [[Kefaʾ|Kéfāʾ]] (*Hechos de los Apóstoles* 5:9). [[Shaʾul-de-Tarsos|Shāʾūl]] cita la Escritura: «*¡Qué hermosos son los* podes *de los que anuncian cosas buenas!*» (*Romanos* 10:15). En hebreo son los pies de un solo mensajero, el **məvasséř**, sobre las montañas (*Isaías* 52:7).
 

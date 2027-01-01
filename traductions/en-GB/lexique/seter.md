@@ -61,7 +61,7 @@ Two scenes to finish.
 
 A **nāvīʾ** stands before a king: “*ʾattāh ʿāsīthā va-sāthèř*” (אַתָּה עָשִׂיתָ בַסָּתֶר) — “*you, you did this ==under cover==*”. And I, says **YHWH**, will do this thing before all the people and *nègèd ha-shāmèsh* (וְנֶגֶד הַשָּׁמֶשׁ), ==before the sun== (*2 Samuel* 12:12). The **séthèř** is ==turned inside out==. What was done with no one watching will be done again in front of the greatest witness there is.
 
-Then the table of the foolish woman: “*wə-lèḥèm səthāřīm yinʿām*” (וְלֶחֶם סְתָרִים יִנְעָם), “*and the bread of covers is sweet*” (*Proverbs* 9:17). It is bread eaten where no one sees, and the sentence sets it beside “*stolen waters*”. ==The sweetness comes from the place, not from the bread.==
+Then the table of [[La-femme-Folie|the foolish woman]]: “*wə-lèḥèm səthāřīm yinʿām*” (וְלֶחֶם סְתָרִים יִנְעָם), “*and the bread of covers is sweet*” (*Proverbs* 9:17). It is bread eaten where no one sees, and the sentence sets it beside “*stolen waters*”. ==The sweetness comes from the place, not from the bread.==
 
 ## How a hiding place became a doubtful story
 

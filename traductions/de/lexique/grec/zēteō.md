@@ -8,7 +8,7 @@
 
 ### Es fehlt, und man sucht es
 
-Ein zwölfjähriger Junge ist auf dem Rückweg nicht in der Reisegruppe. Seine Eltern finden ihn im Tempel wieder, und seine Mutter sagt zu ihm: „*Dein Vater und ich* ezētoumen *dich, von Sorge gequält*“ (*Lukas* 2:48). (*Zēteō* / ζητέω) heißt suchen: einen Menschen, einen Gegenstand, eine Frucht am Feigenbaum. Ein Händler *zēteō* schöne Perlen (*Matthäus* 13:45).
+Ein zwölfjähriger Junge ist auf dem Rückweg nicht in der Reisegruppe. Seine Eltern finden ihn im Tempel wieder, und seine Mutter sagt zu ihm: „*Dein Vater und ich* ezētoumen *dich, von Sorge gequält*“ (*Lukas* 2:48). (*Zēteō* / ζητέω) heißt suchen: einen Menschen, einen Gegenstand, eine Frucht am Feigenbaum. [[Le-marchand-de-perles|Ein Händler]] *zēteō* schöne Perlen (*Matthäus* 13:45).
 
 Die Griechen gebrauchen es auch für den Jäger, der einem Hasen folgt, für den Richter, der ermittelt, für den Philosophen, der eine Frage untersucht.
 

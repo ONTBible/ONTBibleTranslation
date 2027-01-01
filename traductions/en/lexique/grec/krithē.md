@@ -11,7 +11,7 @@
 
 Barley, the grain. For (*krithē* / κριθή), Greek ordinarily uses the plural, *krithai*. Hebrew has *səʿořāh* (שְׂעֹרָה), and the Septuagint, the Greek translation of the Hebrew Bible, uses the word for it in all 16 uses compared.
 
-The word comes only once here. A black horse has come out, and its rider is holding a pair of scales. A voice calls out prices: “*one measure of wheat for a denarius, and three measures of* krithōn *for a denarius*” (*Revelation* 6:6). The same coin buys three times as much barley as wheat.
+The word comes only once here. A black horse has come out, and [[Le-cavalier-au-cheval-noir|its rider]] is holding a pair of scales. A voice calls out prices: “*one measure of wheat for a denarius, and three measures of* krithōn *for a denarius*” (*Revelation* 6:6). The same coin buys three times as much barley as wheat.
 
 ## How we know this
 

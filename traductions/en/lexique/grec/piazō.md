@@ -14,7 +14,7 @@ At the gate of the Temple, [[Kefaʾ|Kéfāʾ]] speaks to a man who cannot walk. 
 
 *John* has eight of the twelve uses, and six of them speak of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. “*So they were trying to* piasai *him, and no one laid a hand on him, because his hour had not yet come*” (*John* 7:30). Guards are sent, orders are given, he still escapes (*John* 10:39).
 
-Others are caught. [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] has [[Kefaʾ|Kéfāʾ]] seized and puts him in prison (*Acts of the Apostles* 12:4). In [[Dammeseq|Dammèsèq]], the city is guarded in order to seize [[Shaʾul-de-Tarsos|Shāʾūl]], who escapes through the wall, in a basket (*2 Corinthians* 11:32-33). In *Revelation*, it is the beast that “epiasthē” (*Revelation* 19:20).
+Others are caught. [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] has [[Kefaʾ|Kéfāʾ]] seized and puts him in prison (*Acts of the Apostles* 12:4). In [[Dammeseq|Dammèsèq]], the city is guarded in order to seize [[Shaʾul-de-Tarsos|Shāʾūl]], who escapes through the wall, in a basket (*2 Corinthians* 11:32-33). In *Revelation*, it is [[Le-huitieme-roi-de-la-vision|the beast]] that “epiasthē” (*Revelation* 19:20).
 
 ### And the fish
 

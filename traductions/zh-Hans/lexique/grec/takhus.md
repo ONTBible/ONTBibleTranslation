@@ -16,7 +16,7 @@
 
 ### 快，赶快
 
-这个形容词的中性形式 *takhu*（塔呼）用作副词，用来催人。一个走失的儿子回来了，父亲对奴隶说：“Takhu（塔呼），*把最好的袍子拿来给他穿上*”（*路加福音* 15:22）。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）在 [[Athenai|Athēnai]]（娅协¯纳怡）等 [[Silas]]（西拉斯）和 [[Timoteos|Timotheos]]（提摩协˘欧斯），要他们“hōs（荷¯斯） takhista”，越快越好（*使徒行传* 17:15）。
+这个形容词的中性形式 *takhu*用作副词，用来催人。[[Le-fils-qui-part-au-loin|一个走失的儿子]]回来了，[[Le-pere-des-deux-fils|父亲]]对奴隶说：“Takhu，*把最好的袍子拿来给他穿上*”（*路加福音* 15:22）。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）在 [[Athenai|Athēnai]]（娅协¯纳怡）等 [[Silas]]（西拉斯）和 [[Timoteos|Timotheos]]（提摩协˘欧斯），要他们“hōs takhista”，越快越好（*使徒行传* 17:15）。
 
 ## 我们从哪里知道
 

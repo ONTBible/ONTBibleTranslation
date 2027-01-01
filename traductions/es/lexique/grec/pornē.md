@@ -12,7 +12,7 @@
 
 La (*pornē* / πόρνη) es la prostituta. Los diccionarios relacionan su nombre con la idea de vender: entre los griegos, esas mujeres eran por lo común ==esclavas compradas==.
 
-La palabra sirve de reproche en boca de un hijo mayor. Su hermano, le dice a su padre, «*devoró tus bienes con* pornai» (*Lucas* 15:30). El relato, en cambio, solo había hablado de una vida desordenada (*Lucas* 15:13).
+La palabra sirve de reproche en boca de [[Le-fils-aine-qui-ne-veut-pas-entrer|un hijo mayor]]. [[Le-fils-qui-part-au-loin|Su hermano]], le dice a su padre, «*devoró tus bienes con* pornai» (*Lucas* 15:30). El relato, en cambio, solo había hablado de una vida desordenada (*Lucas* 15:13).
 
 ### Las que pasan delante
 
@@ -22,7 +22,7 @@ En la Septuaginta, 25 de los 29 usos comparados tienen una palabra de la familia
 
 ### La ciudad
 
-En una visión, «*la gran* pornē» está sentada sobre muchas aguas (*Apocalipsis* 17:1). Su frente lleva el nombre de [[Bavel|Bāvèl]], y el capítulo termina diciendo qué es: «*la gran ciudad*» que reina sobre los reyes de la **ʾèřèts** (*Apocalipsis* 17:18).
+En una visión, «*la gran* pornē» está sentada sobre muchas aguas (*Apocalipsis* 17:1). Su frente lleva el nombre de [[Bavel|Bāvèl]], y el capítulo termina diciendo qué es [[La-grande-prostituee|ella]]: «*la gran ciudad*» que reina sobre los reyes de la **ʾèřèts** (*Apocalipsis* 17:18).
 
 ## Cómo lo sabemos
 

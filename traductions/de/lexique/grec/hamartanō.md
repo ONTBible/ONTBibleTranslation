@@ -21,7 +21,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt e
 
 ### Sich gegen jemanden verfehlen
 
-Das Verb kann sagen, gegen wen. Der verlorene Sohn legt sich seinen Satz zurecht: „*Vater,* hēmarton *gegen den* **shāmayim** *und vor dir*“ (*Lukas* 15:18). Es kann ein Bruder sein, „*wenn dein Bruder* hamartēsē *gegen dich*“ (*Matthäus* 18:15). [[Shaʾul-de-Tarsos|Shāʾūl]] verteidigt sich: „*Weder gegen die* Tōřāh *der* [[Ioudaioi|Yəhūdīm]] *noch gegen den Tempel noch gegen* Kaisar *habe ich irgendwie* hēmarton“ (*Apostelgeschichte* 25:8). *Kaisar*, das ist der Kaiser.
+Das Verb kann sagen, gegen wen. [[Le-fils-qui-part-au-loin|Der verlorene Sohn]] legt sich seinen Satz zurecht: „*Vater,* hēmarton *gegen den* **shāmayim** *und vor dir*“ (*Lukas* 15:18). Es kann ein Bruder sein, „*wenn dein Bruder* hamartēsē *gegen dich*“ (*Matthäus* 18:15). [[Shaʾul-de-Tarsos|Shāʾūl]] verteidigt sich: „*Weder gegen die* Tōřāh *der* [[Ioudaioi|Yəhūdīm]] *noch gegen den Tempel noch gegen* Kaisar *habe ich irgendwie* hēmarton“ (*Apostelgeschichte* 25:8). *Kaisar*, das ist der Kaiser.
 
 Der erste Brief von [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] verwendet es zehnmal, öfter als jedes andere Buch. Er schreibt: Wer sagt „*wir haben nicht* hēmartēkamen“, macht **ʾĔlohīm** zum Lügner (*1. Johannes* 1:10). Er schreibt auch, wer aus **ʾĔlohīm** geboren ist, „*kann nicht* hamartanein“ (*1. Johannes* 3:9). Die beiden Sätze bleiben nebeneinander stehen.
 

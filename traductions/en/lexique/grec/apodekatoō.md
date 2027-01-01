@@ -10,7 +10,7 @@ The harvest is counted, and one part in ten is set aside: that is the tithe, *de
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is speaking to scribes and [[Farisaioi|Pəřūshīm]] who give it even on herbs: “*you* apodekatoute *mint, dill and cumin, and you have left aside what weighs most in the* Tōřāh, *judgment, mercy and* **ʾĕmūnāh**” (*Matthew* 23:23). What follows does not condemn the tithe: they should have done the one without leaving the other.
 
-In a parable, one of the [[Farisaioi|Pəřūshīm]] says as he prays: “*I fast twice a week, I* apodekatō *everything I acquire*” (*Luke* 18:12).
+In a parable, [[Le-Farisaios-qui-prie-au-Temple|one]] of the [[Farisaioi|Pəřūshīm]] says as he prays: “*I fast twice a week, I* apodekatō *everything I acquire*” (*Luke* 18:12).
 
 In the other direction, the sons of [[Lewi-fils-de-Yaʿaqov|Léwī]] who become **kohănīm** are under orders to *apodekatoun* the people (*Hebrews* 7:5). They are the ones who receive it.
 

@@ -15,7 +15,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, lo pone para dos verb
 
 *Apocalipsis* 18 anuncia la caída de otra ciudad, [[Bavel|Bāvèl]], y allí están cuatro de los cinco usos. «*Los* emporoi *de la* **ʾèřèts** *lloran y hacen duelo por ella, porque su cargamento ya nadie lo compra*» (*Apocalipsis* 18:11).
 
-El quinto está solo y busca «*perlas hermosas*» (*Mateo* 13:45). Encuentra una, y vende todo lo que tiene para comprarla.
+[[Le-marchand-de-perles|El quinto]] está solo y busca «*perlas hermosas*» (*Mateo* 13:45). Encuentra una, y vende todo lo que tiene para comprarla.
 
 ## Cómo lo sabemos
 

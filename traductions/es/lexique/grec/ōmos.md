@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-El pastor ha encontrado a su oveja perdida. «*Al encontrarla, se la pone sobre los* ōmous, *muy contento*» (*Lucas* 15:5). El (*ōmos* / ὦμος) es el hombro, con la parte alta del brazo.
+[[Le-berger-aux-cent-brebis|El pastor]] ha encontrado a su oveja perdida. «*Al encontrarla, se la pone sobre los* ōmous, *muy contento*» (*Lucas* 15:5). El (*ōmos* / ὦμος) es el hombro, con la parte alta del brazo.
 
 Ahí es donde se carga. El otro uso también lo muestra: unos escribas y unos [[Farisaioi|Pəřūshīm]] atan fardos pesados «*y los ponen sobre los* ōmous *de los hombres, pero ellos mismos no quieren moverlos ni con el dedo*» (*Mateo* 23:4).
 

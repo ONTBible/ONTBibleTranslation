@@ -11,13 +11,13 @@
 
 ### El gesto
 
-«*Escuchen. Miren, el* speirōn *salió a* speirai» (*Marcos* 4:3). Un hombre echa grano. (*Speirō* / σπείρω) es sembrar. Una parte cae al borde del camino, la pisan, los pájaros se la comen (*Lucas* 8:5). El verbo significa también esparcir, dispersar: los griegos lo decían del oro que se tira alrededor, de un rumor, de gente repartida por un país.
+«*Escuchen. Miren, el* speirōn *salió a* speirai» (*Marcos* 4:3). [[Le-semeur|Un hombre]] echa grano. (*Speirō* / σπείρω) es sembrar. Una parte cae al borde del camino, la pisan, los pájaros se la comen (*Lucas* 8:5). El verbo significa también esparcir, dispersar: los griegos lo decían del oro que se tira alrededor, de un rumor, de gente repartida por un país.
 
 Más de la mitad de los usos, 35 de 52, están en *Mateo*, *Marcos* y *Lucas*.
 
 ### Lo que se siembra
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mismo les explica la historia a sus discípulos: «*El* speirōn speirei *la palabra*» (*Marcos* 4:14). En *Mateo*, otra parábola tiene otro grano. El que siembra es el hijo del hombre, y la buena semilla son «*los hijos del reinado*» (*Mateo* 13:37-38). ==La misma imagen sirve dos veces, y no designa lo mismo.==
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mismo les explica la historia a sus discípulos: «*El* speirōn speirei *la palabra*» (*Marcos* 4:14). En *Mateo*, otra parábola tiene otro grano. [[Le-maitre-du-champ-aux-ivraies|El que siembra]] es el hijo del hombre, y la buena semilla son «*los hijos del reinado*» (*Mateo* 13:37-38). ==La misma imagen sirve dos veces, y no designa lo mismo.==
 
 ### Sembrar y cosechar
 

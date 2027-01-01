@@ -23,7 +23,7 @@ Heere lagern in dieser Ebene: [[Midyan|Midyān]] zur Zeit von [[Gidʿon|Gidʿōn
 
 [[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], hat dort einen Palast. An einem Regentag, nach Jahren der Dürre, läuft [[ʾEliyyahu|ʾÉliYYāhū]] vor seinem Wagen her bis zum Eingang der Stadt (*1. Könige* 18:45-46).
 
-Neben dem Palast liegt der Weinberg von [[Navot|Nāvōth]]. Der König will ihn haben. [[Navot|Nāvōth]] weigert sich, das Land seiner Väter herzugeben. Die **malkāh** [[ʾIzevel|ʾĪzèvèl]], die Königin, lässt ihn von falschen Zeugen anklagen, und man steinigt ihn (*1. Könige* 21).
+Neben dem Palast liegt der Weinberg von [[Navot|Nāvōth]]. Der König will ihn haben. [[Navot|Nāvōth]] weigert sich, das Land seiner Väter herzugeben. Die **malkāh** [[ʾIzevel|ʾĪzèvèl]], die Königin, lässt ihn von [[Les-deux-temoins-contre-Navot|falschen Zeugen]] anklagen, und man steinigt ihn (*1. Könige* 21).
 
 ## Der Wächter auf dem Turm
 

@@ -11,7 +11,7 @@
 
 Im Griechischen heißt der Bankier nach seinem Möbelstück. *Trapeza* ist der Tisch, auch der, auf dem man Geld wechselt. Der Mann an diesem Tisch ist der (*trapezitēs* / τραπεζίτης): Er wechselt, er verwahrt das Geld, er lässt es arbeiten.
 
-Im Gleichnis hat ein Sklave das Geld vergraben, das man ihm anvertraut hatte. Sein Herr antwortet ihm: „*Du hättest also mein Geld den* trapezitais *hinwerfen sollen, und bei meiner Rückkehr hätte ich das Meine mit Zinsen zurückbekommen*“ (*Matthäus* 25:27).
+Im Gleichnis hat [[Le-serviteur-qui-enterre-son-talent|ein Sklave]] das Geld vergraben, das man ihm anvertraut hatte. [[Le-maitre-des-talents|Sein Herr]] antwortet ihm: „*Du hättest also mein Geld den* trapezitais *hinwerfen sollen, und bei meiner Rückkehr hätte ich das Meine mit Zinsen zurückbekommen*“ (*Matthäus* 25:27).
 
 ## Woher wir das wissen
 

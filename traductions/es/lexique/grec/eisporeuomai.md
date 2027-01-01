@@ -19,7 +19,7 @@ El verbo sirve también para una redada. [[Shaʾul-de-Tarsos|Shāʾūl]] asolaba
 
 ### Lo que entra en el hombre
 
-También entran cosas. La comida no «eisporeuetai *en su* **lév**, *sino en su vientre*» (*Marcos* 7:19). En la parábola del sembrador son las preocupaciones, el engaño de la riqueza y los demás deseos los que, «eisporeuomenai, *ahogan la palabra*» (*Marcos* 4:19).
+También entran cosas. La comida no «eisporeuetai *en su* **lév**, *sino en su vientre*» (*Marcos* 7:19). En la parábola del [[Le-semeur|sembrador]] son las preocupaciones, el engaño de la riqueza y los demás deseos los que, «eisporeuomenai, *ahogan la palabra*» (*Marcos* 4:19).
 
 ### El hebreo no tiene más que un verbo
 

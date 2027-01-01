@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann will einen Turm bauen. Er setzt sich zuerst hin und rechnet die Kosten aus, um zu sehen, „*ob er genug hat bis zum* apartismon“ (*Lukas* 14:28). Der (*apartismos* / ἀπαρτισμός), das ist ==die Fertigstellung==, das Werk, das bis zum Ende geführt ist. Die Griechen hatten das Wort auch in einer Wendung, die „ganz genau“ bedeutet.
+[[L-homme-qui-batit-une-tour|Ein Mann]] will einen Turm bauen. Er setzt sich zuerst hin und rechnet die Kosten aus, um zu sehen, „*ob er genug hat bis zum* apartismon“ (*Lukas* 14:28). Der (*apartismos* / ἀπαρτισμός), das ist ==die Fertigstellung==, das Werk, das bis zum Ende geführt ist. Die Griechen hatten das Wort auch in einer Wendung, die „ganz genau“ bedeutet.
 
 Danach zeigt die Geschichte das Gegenteil: Das Fundament steht, der Mann konnte nicht fertig bauen, und alle, die es sehen, lachen über ihn.
 

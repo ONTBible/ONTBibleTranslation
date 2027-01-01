@@ -13,7 +13,7 @@
 
 Er hackt, er schneidet, er düngt den Boden: Der (*ampelourgos* / ἀμπελουργός) ist der Arbeiter im Weinberg. Das Wort verbindet *ampelos*, den Weinstock, und *ergon*, die Arbeit.
 
-In einem Gleichnis zeigt ihm der Besitzer eines Weinbergs einen Feigenbaum: „*Seit drei Jahren komme ich nun und suche Frucht an diesem Feigenbaum und finde keine. Hau ihn um*“ (*Lukas* 13:7). Der Arbeiter bittet um ein weiteres Jahr. Er will um den Baum herum graben und Mist hineingeben (*Lukas* 13:8).
+In einem Gleichnis zeigt ihm [[Le-proprietaire-du-figuier|der Besitzer eines Weinbergs]] einen Feigenbaum: „*Seit drei Jahren komme ich nun und suche Frucht an diesem Feigenbaum und finde keine. Hau ihn um*“ (*Lukas* 13:7). [[Le-vigneron-du-figuier|Der Arbeiter]] bittet um ein weiteres Jahr. Er will um den Baum herum graben und Mist hineingeben (*Lukas* 13:8).
 
 Der Besitzer kommt und sieht nach, ob Frucht da ist. Der *ampelourgos* hat die Hände in der Erde, und er ist es, der für den Baum spricht.
 

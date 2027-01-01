@@ -8,7 +8,7 @@
 
 ### Diez, y falta una
 
-Una mujer tiene diez monedas de plata y pierde una. Enciende una lámpara, barre la casa y busca hasta que la encuentra (*Lucas* 15:8). Diez se dice (*deka* / δέκα). La palabra nunca cambia de forma, se cuente lo que se cuente.
+[[La-femme-aux-dix-drachmes|Una mujer]] tiene diez monedas de plata y pierde una. Enciende una lámpara, barre la casa y busca hasta que la encuentra (*Lucas* 15:8). Diez se dice (*deka* / δέκα). La palabra nunca cambia de forma, se cuente lo que se cuente.
 
 Donde más aparece este número es en *Lucas*: 11 usos de 25. Diez leprosos quedan purificados, y solo uno vuelve. «*¿No quedaron purificados los* deka*? Y los nueve, ¿dónde están?*» (*Lucas* 17:17). La cuenta redonda sirve para ==hacer ver al que falta==, o al que queda.
 

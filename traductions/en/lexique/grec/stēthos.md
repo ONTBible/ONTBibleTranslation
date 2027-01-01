@@ -11,7 +11,7 @@
 
 The front of the body, between the neck and the belly: the chest of a man, of a woman or of an animal. In the Greek poets, the (*stēthos* / στῆθος) is also the place where people feel and think, where we would say “the heart”.
 
-Twice, it is struck. The tax collector stands at a distance, will not even raise his eyes, and “*he was beating his* stēthos” as he asked **ʾĔlohīm** to be merciful (*Luke* 18:13). After the death of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], those who had come to see “*were going home beating their chests*” (*Luke* 23:48).
+Twice, it is struck. [[Le-collecteur-d-impots-qui-prie-au-Temple|The tax collector]] stands at a distance, will not even raise his eyes, and “*he was beating his* stēthos” as he asked **ʾĔlohīm** to be merciful (*Luke* 18:13). After the death of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], those who had come to see “*were going home beating their chests*” (*Luke* 23:48).
 
 Twice, someone leans on it. At the table, the disciple whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] loved is lying right beside him. He leans back “*on the* stēthos *of* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]” and asks: “*Lord, who is it?*” (*John* 13:25). The other passage recalls this same meal (*John* 21:20).
 

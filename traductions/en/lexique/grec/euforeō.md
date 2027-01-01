@@ -10,7 +10,7 @@
 
 Land that yields a great deal, a vine loaded with clusters: they (*euforeō* / εὐφορέω), “bear well”. The Greeks also said it of a ship making good headway.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] begins a parable this way: “*A certain rich man's land* euforēsen” (*Luke* 12:16). ==The subject of the verb is the land, not the man.== He, for his part, wonders where to put so much fruit, and he plans to pull down his barns and build bigger ones.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] begins a parable this way: “*A certain rich man's land* euforēsen” (*Luke* 12:16). ==The subject of the verb is the land, not [[Le-riche-aux-greniers|the man]].== He, for his part, wonders where to put so much fruit, and he plans to pull down his barns and build bigger ones.
 
 ## How we know this
 

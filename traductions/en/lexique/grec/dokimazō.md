@@ -8,7 +8,7 @@
 
 ### Metal in the fire
 
-You heat gold to find out if it is good. That test is (*dokimazō* / δοκιμάζω). In the same way you test a purple dye, a doctor, a candidate for an office. In a parable, a guest makes his excuses: he has just bought five pairs of oxen, and he is going to *dokimasai* them (*Luke* 14:19).
+You heat gold to find out if it is good. That test is (*dokimazō* / δοκιμάζω). In the same way you test a purple dye, a doctor, a candidate for an office. In a parable, [[L-invite-qui-a-achete-des-boeufs|a guest]] makes his excuses: he has just bought five pairs of oxen, and he is going to *dokimasai* them (*Luke* 14:19).
 
 The verb has two moments, and Greek holds them together: ==to put to the test, then to judge good==. English has to choose. Some men “*did not* edokimasan” to keep **ʾĔlohīm** in their knowledge (*Romans* 1:28): translators write that they did not see fit to do so.
 

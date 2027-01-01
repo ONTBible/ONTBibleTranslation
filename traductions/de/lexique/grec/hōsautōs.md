@@ -11,9 +11,9 @@
 
 ### Noch einmal dasselbe
 
-Der Besitzer eines Weinbergs geht am Morgen hinaus, um Arbeiter zu suchen, und dann noch mehrere Male. Um die sechste und um die neunte Stunde „*machte er es* hōsautōs“ (*Matthäus* 20:5). Das Wort (*hōsautōs* / ὡσαύτως) verbindet *hōs*, „wie“, mit dem Adverb zu *autos*, „derselbe“: auf dieselbe Weise.
+[[Le-maitre-de-la-vigne-aux-ouvriers|Der Besitzer eines Weinbergs]] geht am Morgen hinaus, um Arbeiter zu suchen, und dann noch mehrere Male. Um die sechste und um die neunte Stunde „*machte er es* hōsautōs“ (*Matthäus* 20:5). Das Wort (*hōsautōs* / ὡσαύτως) verbindet *hōs*, „wie“, mit dem Adverb zu *autos*, „derselbe“: auf dieselbe Weise.
 
-Es erspart die Wiederholung. In einer Geschichte, die man [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt, heiraten sieben Brüder nacheinander dieselbe Frau und sterben kinderlos; beim dritten sagt die Erzählung nur noch „*und der dritte* hōsautōs“ (*Markus* 12:21). Oft fehlt das Verb, und der Satz davor muss es liefern. So beim Becher des Mahls: „hōsautōs *auch den Becher, nach dem Essen*“ (*1. Korinther* 11:25).
+Es erspart die Wiederholung. In einer Geschichte, die man [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt, heiraten [[Les-sept-freres|sieben Brüder]] nacheinander [[La-femme-aux-sept-freres|dieselbe Frau]] und sterben kinderlos; beim dritten sagt die Erzählung nur noch „*und der dritte* hōsautōs“ (*Markus* 12:21). Oft fehlt das Verb, und der Satz davor muss es liefern. So beim Becher des Mahls: „hōsautōs *auch den Becher, nach dem Essen*“ (*1. Korinther* 11:25).
 
 ### Fast gleichbedeutend
 

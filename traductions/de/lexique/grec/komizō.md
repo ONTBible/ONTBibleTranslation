@@ -14,7 +14,7 @@ Ein einziger Vers behält diese Geste. Eine Frau aus der Stadt erfährt, dass [[
 
 ### Bekommen, was einem zusteht
 
-Überall sonst hat das Verb die Form, in der man für sich selbst handelt: für sich mitnehmen, das Seine erhalten. Der Herr im Gleichnis hätte sein Geld gern angelegt gesehen, „*und ich hätte bei meiner Rückkehr das Meine* ekomisamēn, *mit Zinsen*“ (*Matthäus* 25:27).
+Überall sonst hat das Verb die Form, in der man für sich selbst handelt: für sich mitnehmen, das Seine erhalten. [[Le-maitre-des-talents|Der Herr im Gleichnis]] hätte sein Geld gern angelegt gesehen, „*und ich hätte bei meiner Rückkehr das Meine* ekomisamēn, *mit Zinsen*“ (*Matthäus* 25:27).
 
 Die Briefe verwenden es für das, was jeder getan hat. Alle müssen vor dem Richterstuhl des Gesalbten erscheinen, „*damit jeder* komisētai, *was durch den Körper geschehen ist, je nachdem, was er getan hat, sei es* **tōv**, *sei es schlecht*“ (*2. Korinther* 5:10). ==Der Lohn kann das Unrecht selbst sein==: „*Wer Unrecht tut,* komisetai *das Unrecht, das er getan hat*“ (*Kolosser* 3:25).
 

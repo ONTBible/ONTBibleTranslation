@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Einige [[Saddoukaioi]] fragen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: Eine Frau hat sieben Männer gehabt, wessen Frau wird sie beim Aufstehen der Toten sein? Er antwortet, dass man dort nicht heiratet. Dann nennt er den Grund: „*Sie können nicht mehr sterben, denn sie sind* isangeloi, *und sie sind Söhne von* **ʾĔlohīm**“ (*Lukas* 20:36).
+Einige [[Saddoukaioi]] fragen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: [[La-femme-aux-sept-freres|Eine Frau]] hat sieben Männer gehabt, wessen Frau wird sie beim Aufstehen der Toten sein? Er antwortet, dass man dort nicht heiratet. Dann nennt er den Grund: „*Sie können nicht mehr sterben, denn sie sind* isangeloi, *und sie sind Söhne von* **ʾĔlohīm**“ (*Lukas* 20:36).
 
 (*Isangelos* / ἰσάγγελος) verbindet *isos*, „gleich“, mit *angelos*, dem Gesandten, dem **malʾākh**. Man versteht „den **malʾākhīm** ähnlich“ oder „ihnen gleich“. Der Satz nennt nur eine Gemeinsamkeit: Der Tod hat keine Macht mehr über sie. Er sagt nicht, dass sie zu **malʾākhīm** werden.
 

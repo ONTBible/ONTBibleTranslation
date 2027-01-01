@@ -9,11 +9,11 @@
 
 ## What the word says
 
-A merchant finds a pearl of great price. “*He went off,* pepraken *everything he had and bought it*” (*Matthew* 13:46). To sell, (*pipraskō* / πιπράσκω), is here to part with everything for a single thing.
+[[Le-marchand-de-perles|A merchant]] finds a pearl of great price. “*He went off,* pepraken *everything he had and bought it*” (*Matthew* 13:46). To sell, (*pipraskō* / πιπράσκω), is here to part with everything for a single thing.
 
 Some perfume could have been “prathēnai *for more than three hundred denarii*” and the money gone to the poor (*Mark* 14:5). And the first disciples sold their goods to share them “*according to what each one needed*” (*Acts of the Apostles* 2:45).
 
-People were sold too. In a parable, a slave cannot pay back what he owes. His master orders that he be sold, himself “*and the wife and the children and everything he has*” (*Matthew* 18:25).
+People were sold too. In a parable, [[Le-serviteur-sans-pitie|a slave]] cannot pay back what he owes. [[Le-roi-qui-regle-ses-comptes|His master]] orders that he be sold, himself “*and* [[La-femme-du-serviteur-sans-pitie|the wife]] *and the children and everything he has*” (*Matthew* 18:25).
 
 This kind of sale gives [[Shaʾul-de-Tarsos|Shāʾūl]] his image: “*as for me, I am of* **bāsāř**, pepramenos *under the* **ḥattāʾth**” (*Romans* 7:14). ==In that sentence, it stands where a master would.==
 

@@ -9,7 +9,7 @@
 
 ## What the word says
 
-The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagines two men coming into an assembly. One wears a gold ring and bright clothes, the other dirty clothes. The first is offered a good seat. The second is told: stay standing. The scene (*James* 2:2-3) comes right after the name of the fault: the (*prosōpolēmpsia* / προσωπολημψία).
+The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagines two men coming into an assembly. [[L-homme-a-l-anneau-d-or|One]] wears a gold ring and bright clothes, [[Le-pauvre-qu-on-laisse-debout|the other]] dirty clothes. The first is offered a good seat. The second is told: stay standing. The scene (*James* 2:2-3) comes right after the name of the fault: the (*prosōpolēmpsia* / προσωπολημψία).
 
 The word is made of *prosōpon*, the face, and *lambanō*, to take. ==You “take the face” of someone when you judge him by what he shows==: his rank, his purse, his clothes. The image comes from Hebrew, which says “to lift the face”: “*You will not lift the face of the poor*” (*Leviticus* 19:15). The verse is aimed at the judge, and it goes on at once to the case of the great.
 

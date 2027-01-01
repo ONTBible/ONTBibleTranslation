@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein reicher Mann hat gutes Land. „*Die* khōra *eines reichen Mannes hatte gut getragen*“ (*Lukas* 12:16), und er weiß nicht mehr, wohin mit seiner Ernte. Hier ist die (*khōra* / χώρα) ein Gut, sind es Felder. Anderswo meint dasselbe Wort ein ganzes Land.
+[[Le-riche-aux-greniers|Ein reicher Mann]] hat gutes Land. „*Die* khōra *eines reichen Mannes hatte gut getragen*“ (*Lukas* 12:16), und er weiß nicht mehr, wohin mit seiner Ernte. Hier ist die (*khōra* / χώρα) ein Gut, sind es Felder. Anderswo meint dasselbe Wort ein ganzes Land.
 
 ### Ein Raum, der besetzt ist
 

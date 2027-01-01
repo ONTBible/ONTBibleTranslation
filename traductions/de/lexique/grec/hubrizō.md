@@ -12,7 +12,7 @@
 
 Ein zu gut gefütterter Esel fängt an zu schreien und auszuschlagen. Eine Pflanze wuchert in alle Richtungen. Ein Fluss reißt ein Pferd mit. Von alldem sagt das Griechische (*hubrizō* / ὑβρίζω): Eine Kraft tritt über die Ufer und kennt ihre Grenze nicht mehr.
 
-Trifft diese Kraft einen Menschen, dann bedeutet das Verb, ihn zu demütigen, ihn zu misshandeln. In „beleidigen“ bleiben davon nur die Worte. ==Hier gehören auch die Hände dazu.== In einem Gleichnis packen die zur Hochzeit Eingeladenen die Diener des Königs, „hubrisan *und töteten sie*“ (*Matthäus* 22:6). [[Shaʾul-de-Tarsos|Shāʾūl]] erinnert an das, was er in [[Filippoi|Filippoi]] erlitten hat: „*nachdem wir zuvor gelitten hatten und* hubristhentes“ (*1. Thessalonicher* 2:2). Die *Apostelgeschichte* erzählt von den heruntergerissenen Kleidern, den Schlägen und dem Gefängnis (*Apostelgeschichte* 16:22-23).
+Trifft diese Kraft einen Menschen, dann bedeutet das Verb, ihn zu demütigen, ihn zu misshandeln. In „beleidigen“ bleiben davon nur die Worte. ==Hier gehören auch die Hände dazu.== In einem Gleichnis packen die zur Hochzeit Eingeladenen die Diener [[Le-roi-des-noces|des Königs]], „hubrisan *und töteten sie*“ (*Matthäus* 22:6). [[Shaʾul-de-Tarsos|Shāʾūl]] erinnert an das, was er in [[Filippoi|Filippoi]] erlitten hat: „*nachdem wir zuvor gelitten hatten und* hubristhentes“ (*1. Thessalonicher* 2:2). Die *Apostelgeschichte* erzählt von den heruntergerissenen Kleidern, den Schlägen und dem Gefängnis (*Apostelgeschichte* 16:22-23).
 
 Das Verb kann sich auch auf Worte beschränken. Ein Kenner der *Tōřāh* beschwert sich bei [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Lehrer, wenn du das sagst,* hubrizeis *du auch uns*“ (*Lukas* 11:45).
 

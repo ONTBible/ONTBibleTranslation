@@ -17,7 +17,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet 
 
 ### Eine Frau, eine Stadt
 
-Die *Offenbarung* hat das Verb zweimal, mit fast denselben Worten. Zuerst für eine Frau, die auf einem Tier sitzt: Sie ist in Purpur und Scharlach gekleidet, „kekhrusōmenē *mit Gold, Edelstein und Perlen*“ (*Offenbarung* 17:4). Dann für die große Stadt: Die Händler, die um sie weinen, geben ihr denselben Schmuck (*Offenbarung* 18:16). ==Die Frau und die Stadt sind ein und dieselbe==: Das hat der Text dazwischen gesagt (*Offenbarung* 17:18).
+Die *Offenbarung* hat das Verb zweimal, mit fast denselben Worten. Zuerst für [[La-grande-prostituee|eine Frau]], die auf einem Tier sitzt: Sie ist in Purpur und Scharlach gekleidet, „kekhrusōmenē *mit Gold, Edelstein und Perlen*“ (*Offenbarung* 17:4). Dann für die große Stadt: Die Händler, die um sie weinen, geben ihr denselben Schmuck (*Offenbarung* 18:16). ==Die Frau und die Stadt sind ein und dieselbe==: Das hat der Text dazwischen gesagt (*Offenbarung* 17:18).
 
 Wörtlich ist sie „vergoldet mit Gold“. Das Griechische lässt die Wiederholung stehen und dehnt sie auf Steine und Perlen aus.
 

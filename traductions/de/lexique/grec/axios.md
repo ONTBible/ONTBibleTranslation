@@ -20,7 +20,7 @@ Zwei Schalen, eine Waage. Was so viel wiegt wie das andere, was ihm an Wert glei
 
 ### Wer ist es?
 
-Ein Sohn kommt nach Hause zu seinem Vater, mit einem Satz, den er sich zurechtgelegt hat: „*Ich bin nicht mehr* axios, *dein Sohn genannt zu werden*“ (*Lukas* 15:19).
+[[Le-fils-qui-part-au-loin|Ein Sohn]] kommt nach Hause zu [[Le-pere-des-deux-fils|seinem Vater]], mit einem Satz, den er sich zurechtgelegt hat: „*Ich bin nicht mehr* axios, *dein Sohn genannt zu werden*“ (*Lukas* 15:19).
 
 Und in der Vision ruft ein **malʾākh** vor einer versiegelten Schriftrolle: „*Wer ist* axios, *das Buch zu öffnen und seine Siegel zu lösen?*“ (*Offenbarung* 5:2). Niemand kann es. Dann wird vor dem Lamm gesungen: „*Du bist* axios, *das Buch zu nehmen*“ (*Offenbarung* 5:9).
 

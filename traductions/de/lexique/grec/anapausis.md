@@ -16,9 +16,9 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, benutzt es
 
 ### Keine haben
 
-Eine **řūaḥ**, aus einem Menschen vertrieben, irrt durch wasserlose Orte. Sie sucht eine *anapausis* und findet keine (*Matthäus* 12:43).
+Eine **řūaḥ**, aus [[L-homme-ou-l-esprit-revient|einem Menschen]] vertrieben, irrt durch wasserlose Orte. Sie sucht eine *anapausis* und findet keine (*Matthäus* 12:43).
 
-Die Offenbarung schreibt zweimal fast denselben Satz: „*Sie haben keine* anapausis *Tag und Nacht*“. Zuerst geht es um die vier Lebewesen, die vor dem Thron ohne Unterlass „**qādōsh**“ rufen (*Offenbarung* 4:8). Dann geht es um die, die das Tier anbeten (*Offenbarung* 14:11). Die Worte sind dieselben; auf der einen Seite ein Lobpreis, auf der anderen eine Qual.
+Die Offenbarung schreibt zweimal fast denselben Satz: „*Sie haben keine* anapausis *Tag und Nacht*“. Zuerst geht es um die vier Lebewesen, die vor dem Thron ohne Unterlass „**qādōsh**“ rufen (*Offenbarung* 4:8). Dann geht es um die, die [[Le-huitieme-roi-de-la-vision|das Tier]] anbeten (*Offenbarung* 14:11). Die Worte sind dieselben; auf der einen Seite ein Lobpreis, auf der anderen eine Qual.
 
 ## Woher wir das wissen
 

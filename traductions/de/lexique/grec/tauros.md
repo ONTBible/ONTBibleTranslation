@@ -11,7 +11,7 @@
 
 Der (*tauros* / ταῦρος) ist der Stier. Das lateinische *taurus* gehört zur selben Familie. Bei den Griechen opfert man ihn Poseidon, er schmückt den Bug von Schiffen, und er ist ein Zeichen des Tierkreises.
 
-An den vier Stellen in diesen Büchern geht es um Tiere, die geschlachtet sind oder geschlachtet werden sollen. Ein König bereitet eine Hochzeit vor: „*Meine* tauroi *und mein Mastvieh sind geschlachtet, und alles ist bereit*“ (*Matthäus* 22:4).
+An den vier Stellen in diesen Büchern geht es um Tiere, die geschlachtet sind oder geschlachtet werden sollen. [[Le-roi-des-noces|Ein König]] bereitet eine Hochzeit vor: „*Meine* tauroi *und mein Mastvieh sind geschlachtet, und alles ist bereit*“ (*Matthäus* 22:4).
 
 In [[Lustra]] hält die Menge [[Barnabas]] für [[Zeus]] und [[Shaʾul-de-Tarsos|Shāʾūl]] für [[Hermes-dieu-des-Grecs|Hermēs]]. Der **kohén** von [[Zeus]] bringt „taurous *und Kränze*“ an die Tore, um sie ihnen darzubringen (*Apostelgeschichte* 14:13).
 

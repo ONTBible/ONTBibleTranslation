@@ -10,7 +10,7 @@ Flügel breiten sich aus, und man hebt vom Boden ab: (*petomai* / πέτομαι
 
 Eines der vier Lebewesen rings um den Thron ist „*einem* petomenō *Adler ähnlich*“ (*Offenbarung* 4:7). Weiter hinten zieht ein Adler „petomenou *mitten am Himmel*“ vorüber und ruft dreimal Wehe (*Offenbarung* 8:13). Auch ein **malʾākh** fliegt dort, der eine gute Nachricht trägt, die *aiōnios* ist (*Offenbarung* 14:6).
 
-Nur eine fliegt, die nicht dafür gemacht ist: eine Frau, die der Drache verfolgt. Man gibt ihr „*die beiden Flügel des großen Adlers, damit sie in die Wüste* petētai, *an ihren Ort*“ (*Offenbarung* 12:14).
+Nur eine fliegt, die nicht dafür gemacht ist: [[La-femme-vetue-du-soleil|eine Frau]], die der Drache verfolgt. Man gibt ihr „*die beiden Flügel des großen Adlers, damit sie in die Wüste* petētai, *an ihren Ort*“ (*Offenbarung* 12:14).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bietet nur fünf verglichene Stellen. Drei geben *ʿūf*, „fliegen“, wieder. Das ist wenig.
 

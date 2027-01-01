@@ -21,7 +21,7 @@ La muerte puede ir igual de rápido. [[Shappiraʾ|Shappīřāʾ]] cae *parakhrē
 
 ### Lo que no vendrá tan pronto
 
-Una vez, la palabra dice una espera engañada. Se acercan a [[Yerushalayim|Yəřūshālayim]], y la gente piensa «*que el reinado* de **ʾĔlohīm** *va a aparecer* parakhrēma» (*Lucas* 19:11). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les cuenta entonces la historia de un hombre que se va a un país lejano, y que ha de volver.
+Una vez, la palabra dice una espera engañada. Se acercan a [[Yerushalayim|Yəřūshālayim]], y la gente piensa «*que el reinado* de **ʾĔlohīm** *va a aparecer* parakhrēma» (*Lucas* 19:11). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les cuenta entonces la historia de [[L-homme-bien-ne-qui-va-chercher-un-royaume|un hombre]] que se va a un país lejano, y que ha de volver.
 
 ## Cómo lo sabemos
 

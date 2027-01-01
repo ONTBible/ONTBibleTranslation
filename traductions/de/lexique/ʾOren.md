@@ -14,7 +14,7 @@
 
 ## Ein Baum in der Liste
 
-Man liest das Wort noch ein anderes Mal in der Bibel, für den Baum selbst. Ein Mann will Holz, um sich einen Gott zu machen: „*Er pflanzt einen ʾořèn, und der Regen lässt ihn wachsen*“ (*Jesaja* 44:14).
+Man liest das Wort noch ein anderes Mal in der Bibel, für den Baum selbst. [[Le-menuisier-qui-fait-son-dieu|Ein Mann]] will Holz, um sich einen Gott zu machen: „*Er pflanzt einen ʾořèn, und der Regen lässt ihn wachsen*“ (*Jesaja* 44:14).
 
 Der Mann, der diesen Namen trägt, ist der dritte Sohn von [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], im Stamm [[Yehudah|Yəhūdāh]] (*1. Chronik* 2:25). Über sein Leben weiß man nichts.
 

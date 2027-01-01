@@ -12,7 +12,7 @@
 
 ### El acto, el tiempo, el grano
 
-Cuando el trigo está maduro, el hombre «*manda enseguida la hoz, porque el* therismos *ha llegado*» (*Marcos* 4:29). (*therismos* / θερισμός) viene de *therizō*, «cosechar». Dice el trabajo del segador, la temporada en que se hace, y el grano mismo que se recoge. La palabra española «cosecha» tiene también los tres sentidos.
+Cuando el trigo está maduro, [[L-homme-qui-seme-et-qui-dort|el hombre]] «*manda enseguida la hoz, porque el* therismos *ha llegado*» (*Marcos* 4:29). (*therismos* / θερισμός) viene de *therizō*, «cosechar». Dice el trabajo del segador, la temporada en que se hace, y el grano mismo que se recoge. La palabra española «cosecha» tiene también los tres sentidos.
 
 La Septuaginta, la traducción griega de la Biblia hebrea, es casi unánime: veinticinco de las veintisiete veces, el hebreo tiene (*qātsīř* / קָצִיר | *therismos* / θερισμός), «cosecha».
 

@@ -10,7 +10,7 @@ Se levanta para poner a prueba a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Maestro,
 
 Quiere mostrar que tiene razón. Pregunta: «*¿Y quién es mi prójimo?*» (*Lucas* 10:29).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cuenta. En el camino de [[Yerushalayim|Yəřūshālayim]] a [[Yeriḥo|Yəřīḥō]], unos bandidos dejan a un hombre medio muerto. Pasa un **kohén**, luego un hombre de [[Lewi|Léwī]]. Lo ven y siguen adelante. Un hombre de [[Shomron|Shoməřōn]] se detiene, lo cura y paga por él. Ahora bien, la gente de allí y los [[Ioudaioi|Yəhūdīm]] no se trataban (*Juan* 4:9).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cuenta. En el camino de [[Yerushalayim|Yəřūshālayim]] a [[Yeriḥo|Yəřīḥō]], unos bandidos dejan a [[L-homme-blesse-sur-la-route-de-Yeriḥo|un hombre]] medio muerto. Pasa [[Le-kohen-qui-passe-de-l-autre-cote|un]] **kohén**, luego [[Le-Lewi-qui-passe-de-l-autre-cote|un hombre]] de [[Lewi|Léwī]]. Lo ven y siguen adelante. [[Le-Samaritain-qui-s-arrete|Un hombre]] de [[Shomron|Shoməřōn]] se detiene, lo cura y paga por él. Ahora bien, la gente de allí y los [[Ioudaioi|Yəhūdīm]] no se trataban (*Juan* 4:9).
 
 ## Responde él mismo
 

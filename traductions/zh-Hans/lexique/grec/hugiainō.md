@@ -12,7 +12,7 @@
 
 ### 身体好
 
-一个出了远门的儿子回来了。仆人告诉他哥哥：父亲宰了肥牛犊，“*因为他又得回了儿子，而且* hugiainonta”（*路加福音* 15:27）。动词（*hugiainō* / ὑγιαίνω）（胡吉娅怡诺¯）的意思是身体健康，平平安安。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）有一句大家熟悉的话，用的就是它：“*需要医生的不是* hugiainontes，*是有病的人*”（*路加福音* 5:31）。
+[[Le-fils-qui-part-au-loin|一个出了远门的儿子]]回来了。[[Le-serviteur-qui-parle-au-fils-aine|仆人]]告诉[[Le-fils-aine-qui-ne-veut-pas-entrer|他哥哥]]：[[Le-pere-des-deux-fils|父亲]]宰了肥牛犊，“*因为他又得回了儿子，而且* hugiainonta”（*路加福音* 15:27）。动词（*hugiainō* / ὑγιαίνω）（胡吉娅怡诺¯）的意思是身体健康，平平安安。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）有一句大家熟悉的话，用的就是它：“*需要医生的不是* hugiainontes，*是有病的人*”（*路加福音* 5:31）。
 
 希腊人还拿它来打招呼。*Hugiaine*，“保重”，分手的时候就这么说。有人把它刻在墓碑上。
 

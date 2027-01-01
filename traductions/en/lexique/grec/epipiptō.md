@@ -8,7 +8,7 @@
 
 ### Throwing yourself on someone
 
-From far away, a father sees his son coming back. He runs and “epepesen *on his neck*” (*Luke* 15:20), then he kisses him. The verb (*epipiptō* / ἐπιπίπτω) joins *epi*, “on”, and *piptō*, “to fall”. The sick do the same with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: he had healed many of them, and all who were suffering threw themselves on him to touch him (*Mark* 3:10).
+From far away, [[Le-pere-des-deux-fils|a father]] sees [[Le-fils-qui-part-au-loin|his son]] coming back. He runs and “epepesen *on his neck*” (*Luke* 15:20), then he kisses him. The verb (*epipiptō* / ἐπιπίπτω) joins *epi*, “on”, and *piptō*, “to fall”. The sick do the same with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: he had healed many of them, and all who were suffering threw themselves on him to touch him (*Mark* 3:10).
 
 In Greek authors, it is also the verb for an attack, a storm, an illness and grief.
 

@@ -23,9 +23,9 @@ Im Griechischen kann das Wort auch den Schwiegersohn meinen. Das hebräische *�
 
 Man fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], warum seine Jünger nicht fasten. Er antwortet mit einer Hochzeit: Man fastet nicht, solange der *numfios* da ist. „*Es werden aber Tage kommen, da wird ihnen der* numfios *weggenommen*“ (*Markus* 2:20). Er sagt nicht offen, von wem er spricht.
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] dagegen gibt sich einen anderen Platz: Er ist der Freund des *numfios*, der dabeisteht, ihm zuhört und sich über seine Stimme freut (*Johannes* 3:29).
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] dagegen gibt sich einen anderen Platz: Er ist [[L-ami-de-l-epoux|der Freund]] des *numfios*, der dabeisteht, ihm zuhört und sich über seine Stimme freut (*Johannes* 3:29).
 
-Im Gleichnis von den zehn jungen Frauen lässt er auf sich warten, und alle schlafen ein. Mitten in der Nacht kommt der Ruf: „*Da ist der* numfios, *geht hinaus, ihm entgegen*“ (*Matthäus* 25:6).
+Im Gleichnis von den zehn jungen Frauen lässt [[L-epoux-des-dix-jeunes-filles|er]] auf sich warten, und alle schlafen ein. Mitten in der Nacht kommt der Ruf: „*Da ist der* numfios, *geht hinaus, ihm entgegen*“ (*Matthäus* 25:6).
 
 ## Woher wir das wissen
 

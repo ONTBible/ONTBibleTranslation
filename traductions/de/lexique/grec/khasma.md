@@ -11,7 +11,7 @@
 
 Ein weit aufgerissenes Löwenmaul, eine Spalte im Fels: Das Griechische sieht darin dasselbe, einen (*khasma* / χάσμα). Der Name kommt von einem Verb, das gähnen bedeutet, sich weit öffnen. Die Griechen nannten so den Tartaros, ihren Abgrund unter der Erde.
 
-[[ʾAvraham|ʾAvřāhām]] spricht davon in einer Geschichte, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt. Ein reicher Mann ist tot und leidet in der Flamme. Er bittet, dass [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] kommt und ihm die Zunge kühlt. Als Antwort hört er: „*Zwischen uns und euch wurde ein großer* khasma *festgesetzt*“ (*Lukas* 16:26). Wer hinüberwill, kann es nicht, weder in die eine Richtung noch in die andere.
+[[ʾAvraham|ʾAvřāhām]] spricht davon in einer Geschichte, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt. [[Le-riche-a-la-porte-d-ʾElʿazar|Ein reicher Mann]] ist tot und leidet in der Flamme. Er bittet, dass [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] kommt und ihm die Zunge kühlt. Als Antwort hört er: „*Zwischen uns und euch wurde ein großer* khasma *festgesetzt*“ (*Lukas* 16:26). Wer hinüberwill, kann es nicht, weder in die eine Richtung noch in die andere.
 
 ## Woher wir das wissen
 

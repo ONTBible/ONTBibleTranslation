@@ -10,9 +10,9 @@
 
 Ein Mann baut sein Haus. Er stellt es nicht einfach auf den Boden: Er „eskapsen, *ging in die Tiefe und legte ein Fundament auf den Fels*“ (*Lukas* 6:48). (*skaptō* / σκάπτω) heißt graben, umgraben, mit einem Werkzeug, für einen Graben oder für ein Feld.
 
-Man sagt es auch bei einer Pflanze, wenn man die Erde um sie herum auflockert. Das schlägt der Winzer für einen Feigenbaum vor, der seit drei Jahren keine Frucht trägt. Sein Herr will ihn umhauen lassen. „*Lass ihn noch dieses Jahr, bis ich um ihn herum* skapsō *und Mist dazugebe*“ (*Lukas* 13:8).
+Man sagt es auch bei einer Pflanze, wenn man die Erde um sie herum auflockert. Das schlägt [[Le-vigneron-du-figuier|der Winzer]] für einen Feigenbaum vor, der seit drei Jahren keine Frucht trägt. [[Le-proprietaire-du-figuier|Sein Herr]] will ihn umhauen lassen. „*Lass ihn noch dieses Jahr, bis ich um ihn herum* skapsō *und Mist dazugebe*“ (*Lukas* 13:8).
 
-Die dritte Stelle ist einem Verwalter in den Mund gelegt. Er wird seinen Posten verlieren und fragt sich, was er tun soll: „Skaptein, *dazu fehlt mir die Kraft; zu betteln, schäme ich mich*“ (*Lukas* 16:3).
+Die dritte Stelle ist [[L-intendant-habile|einem Verwalter]] in den Mund gelegt. Er wird seinen Posten verlieren und fragt sich, was er tun soll: „Skaptein, *dazu fehlt mir die Kraft; zu betteln, schäme ich mich*“ (*Lukas* 16:3).
 
 ## Woher wir das wissen
 

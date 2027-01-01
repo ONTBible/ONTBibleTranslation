@@ -13,7 +13,7 @@
 
 Es ist ein Leinentuch, ein Handtuch, ein Taschentuch. Das griechische (*soudarion* / σουδάριον) ist aus dem Lateinischen entlehnt, von *sudarium*. In vielen deutschen Bibeln steht „Schweißtuch“. Der Gegenstand selbst diente aber zu vielem mehr.
 
-In einem Gleichnis gibt ein Knecht seinem Herrn das anvertraute Geld zurück: „*Hier ist deine Mine, ich habe sie in einem* soudariō *aufbewahrt*“ (*Lukas* 19:20). In [[Efesos]] nimmt man Tücher mit, die die Haut von [[Shaʾul-de-Tarsos|Shāʾūl]] berührt haben, „soudaria *oder Schürzen*“, um sie den Kranken aufzulegen (*Apostelgeschichte* 19:12).
+In einem Gleichnis gibt [[Le-serviteur-a-la-mine-dans-un-linge|ein Knecht]] [[L-homme-bien-ne-qui-va-chercher-un-royaume|seinem Herrn]] das anvertraute Geld zurück: „*Hier ist deine Mine, ich habe sie in einem* soudariō *aufbewahrt*“ (*Lukas* 19:20). In [[Efesos]] nimmt man Tücher mit, die die Haut von [[Shaʾul-de-Tarsos|Shāʾūl]] berührt haben, „soudaria *oder Schürzen*“, um sie den Kranken aufzulegen (*Apostelgeschichte* 19:12).
 
 ### Um das Gesicht
 

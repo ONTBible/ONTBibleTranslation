@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un pastor vuelve con el animal que había perdido. «Llama a reunirse *a los amigos y a los vecinos, y les dice: Alégrense conmigo*» (*Lucas* 15:6). Una mujer encuentra su moneda, y hace lo mismo con sus amigas y vecinas (*Lucas* 15:9). El verbo es (*sunkaleō* / συγκαλέω), «convocar, reunir llamando». Los griegos lo emplean para un consejo, y también para los invitados a un banquete.
+[[Le-berger-aux-cent-brebis|Un pastor]] vuelve con el animal que había perdido. «Llama a reunirse *a los amigos y a los vecinos, y les dice: Alégrense conmigo*» (*Lucas* 15:6). [[La-femme-aux-dix-drachmes|Una mujer]] encuentra su moneda, y hace lo mismo con sus amigas y vecinas (*Lucas* 15:9). El verbo es (*sunkaleō* / συγκαλέω), «convocar, reunir llamando». Los griegos lo emplean para un consejo, y también para los invitados a un banquete.
 
 El que llama puede tener poder. El **kohén gādōl** y los suyos convocan el consejo (*Hechos de los Apóstoles* 5:21). Unos soldados llevan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] al patio y reúnen a «*toda la cohorte*» (*Marcos* 15:16).
 

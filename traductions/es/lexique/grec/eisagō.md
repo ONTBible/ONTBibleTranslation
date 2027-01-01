@@ -21,7 +21,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, lo usa 97 de las 105 
 
 ### Los que son llevados
 
-Varias veces, aquel al que se hace entrar necesita que lo lleven. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] es un niño pequeño cuando sus padres lo introducen en el Templo (*Lucas* 2:27). [[Shaʾul-de-Tarsos|Shāʾūl]] ya no ve nada, y sus compañeros, «*llevándolo de la mano,* eisēgagon *en* [[Dammeseq|Dammèsèq]]» (*Hechos de los Apóstoles* 9:8). En una parábola, el dueño de la casa manda buscar a los pobres, a los lisiados, a los ciegos y a los cojos: «eisagage *aquí*» (*Lucas* 14:21).
+Varias veces, aquel al que se hace entrar necesita que lo lleven. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] es un niño pequeño cuando sus padres lo introducen en el Templo (*Lucas* 2:27). [[Shaʾul-de-Tarsos|Shāʾūl]] ya no ve nada, y sus compañeros, «*llevándolo de la mano,* eisēgagon *en* [[Dammeseq|Dammèsèq]]» (*Hechos de los Apóstoles* 9:8). En una parábola, [[L-homme-au-grand-repas|el dueño de la casa]] manda buscar a los pobres, a los lisiados, a los ciegos y a los cojos: «eisagage *aquí*» (*Lucas* 14:21).
 
 ## Cómo lo sabemos
 

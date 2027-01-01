@@ -11,7 +11,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann hat sein Schaf wiedergefunden. Er kommt nach Hause, ruft seine Freunde und Nachbarn und sagt zu ihnen: „Sunkharēte *mit mir, denn ich habe mein Schaf gefunden, das verloren war*“ (*Lukas* 15:6). Eine Frau sagt dasselbe wegen einer Silbermünze (*Lukas* 15:9). Das Verb (*sunkhairō* / συγχαίρω) verbindet *sun*, „mit“, und *khairō*, „sich freuen“.
+[[Le-berger-aux-cent-brebis|Ein Mann]] hat sein Schaf wiedergefunden. Er kommt nach Hause, ruft seine Freunde und Nachbarn und sagt zu ihnen: „Sunkharēte *mit mir, denn ich habe mein Schaf gefunden, das verloren war*“ (*Lukas* 15:6). [[La-femme-aux-dix-drachmes|Eine Frau]] sagt dasselbe wegen einer Silbermünze (*Lukas* 15:9). Das Verb (*sunkhairō* / συγχαίρω) verbindet *sun*, „mit“, und *khairō*, „sich freuen“.
 
 Die Griechen gebrauchen es auch, um jemandem zu gratulieren. Beides ist möglich, wenn [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt: „*Ich freue mich und* sunkhairō *mit euch allen*“ (*Philipper* 2:17).
 

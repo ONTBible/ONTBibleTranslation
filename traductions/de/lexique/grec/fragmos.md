@@ -12,9 +12,9 @@
 
 Um einen Weinberg braucht es etwas, das aufhält: eine Hecke, einen Pfahlzaun, eine Mauer. Das Griechische sagt für all das (*fragmos* / φραγμός), sogar für das Geländer einer Brücke. Das Wort kommt von *frassō*, verstopfen, verschließen. Es sagt, was das Hindernis tut, nicht, woraus es gebaut ist.
 
-Ein Mann „*pflanzte einen Weinberg, umgab ihn mit einem* fragmos, *grub darin eine Kelter und baute einen Turm*“ (*Matthäus* 21:33). Das Gleichnis greift das Lied vom Weinberg aus *Jesaja* 5 auf, wo die Septuaginta dieses Wort schon verwendet. Dort kündigt der Herr des Weinbergs an, dass er die Hecke wegnehmen wird (*Jesaja* 5:5).
+[[Le-maitre-de-la-vigne-louee|Ein Mann]] „*pflanzte einen Weinberg, umgab ihn mit einem* fragmos, *grub darin eine Kelter und baute einen Turm*“ (*Matthäus* 21:33). Das Gleichnis greift das Lied vom Weinberg aus *Jesaja* 5 auf, wo die Septuaginta dieses Wort schon verwendet. Dort kündigt der Herr des Weinbergs an, dass er die Hecke wegnehmen wird (*Jesaja* 5:5).
 
-In einem anderen Gleichnis soll ein Sklave Gäste suchen, „*an den Wegen und den* fragmoi“ (*Lukas* 14:23). Durch die Straßen der Stadt war er schon gegangen.
+In einem anderen Gleichnis soll [[Le-serviteur-du-grand-repas|ein Sklave]] Gäste suchen, „*an den Wegen und den* fragmoi“ (*Lukas* 14:23). Durch die Straßen der Stadt war er schon gegangen.
 
 Der Brief an die Epheser macht daraus ein Bild. Der Gesalbte hat aus beiden eins gemacht, er hat „*die Mauer in der Mitte, die des* fragmos“, niedergerissen (*Epheser* 2:14). ==Der Zaun trennt dort Menschen.==
 

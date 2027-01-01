@@ -14,7 +14,7 @@ Unas alas grandes dan vueltas sobre un cuerpo muerto. «*Donde esté el cadáver
 
 El hebreo no hace la diferencia. En la Septuaginta, la traducción griega de la Biblia hebrea, *aetos* traduce siempre (*nèshèř* / נֶשֶׁר | *aetos* / ἀετός), en 22 de los 22 usos comparados. ==La misma ave lleva y devora.== **YHWH** llevó a su pueblo «*sobre alas de* nəshāřīm» (*Éxodo* 19:4). Pero en *Job* 39 se lee de ella: «*donde están los caídos, allí está*» (*Job* 39:30).
 
-El Apocalipsis conserva el ave que lleva: una mujer perseguida recibe «*las dos alas del gran* aetos» para huir al desierto (*Apocalipsis* 12:14).
+El Apocalipsis conserva el ave que lleva: [[La-femme-vetue-du-soleil|una mujer]] perseguida recibe «*las dos alas del gran* aetos» para huir al desierto (*Apocalipsis* 12:14).
 
 ## Cómo lo sabemos
 

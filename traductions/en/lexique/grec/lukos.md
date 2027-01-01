@@ -11,7 +11,7 @@
 
 The (*lukos* / λύκος) is the wolf, the wolf of shepherds and of proverbs. To “live a wolf's life”, among the Greeks, was to live by plunder.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sends out his disciples “*like lambs in the midst of* lukōn” (*Luke* 10:3): ==the lambs are the ones who go to the wolves.== He also speaks of the hired man who keeps sheep that are not his own: “*he sees the* lukon *coming, leaves the sheep and runs away*” (*John* 10:12).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sends out his disciples “*like lambs in the midst of* lukōn” (*Luke* 10:3): ==the lambs are the ones who go to the wolves.== He also speaks of the [[Le-mercenaire-qui-fuit-le-loup|hired man]] who keeps sheep that are not his own: “*he sees the* lukon *coming, leaves the sheep and runs away*” (*John* 10:12).
 
 ### Wolves on two feet
 

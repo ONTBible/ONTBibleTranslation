@@ -16,7 +16,7 @@ Se lee un centenar de veces, casi cuarenta de ellas en *Lucas* y en *Hechos de l
 
 Un carcelero pregunta: «*¿Qué* dei *que haga para ser salvado?*» (*Hechos de los Apóstoles* 16:30). [[Kefaʾ|Kéfāʾ]] y los **shəlīḥīm** les responden a los que los juzgan: «Dei *obedecer a* **ʾĔlohīm** *antes que a los hombres*» (*Hechos de los Apóstoles* 5:29).
 
-En pasado, la palabra puede ser un reproche. Un señor le perdonó toda su deuda a un servidor, y este no le perdonó nada a su compañero: «*¿No* edei *que también tú tuvieras compasión de tu compañero […]?*» (*Mateo* 18:33). Pero un padre se sirve de ella para defender su alegría ante su hijo mayor: «edei *hacer fiesta y alegrarse*» (*Lucas* 15:32).
+En pasado, la palabra puede ser un reproche. [[Le-roi-qui-regle-ses-comptes|Un señor]] le perdonó toda su deuda a [[Le-serviteur-sans-pitie|un servidor]], y este no le perdonó nada a [[Le-compagnon-qui-doit-cent-deniers|su compañero]]: «*¿No* edei *que también tú tuvieras compasión de tu compañero […]?*» (*Mateo* 18:33). Pero [[Le-pere-des-deux-fils|un padre]] se sirve de ella para defender su alegría ante [[Le-fils-aine-qui-ne-veut-pas-entrer|su hijo mayor]]: «edei *hacer fiesta y alegrarse*» (*Lucas* 15:32).
 
 ### Lo que tiene que suceder
 

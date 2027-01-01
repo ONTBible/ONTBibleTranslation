@@ -17,7 +17,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, puts this word above 
 
 ### In the visions
 
-Three of the four uses are in *Revelation*. The elders fall down before the lamb, “*each one having a* kithara” (*Revelation* 5:8), and a new song begins. Farther on, those who have overcome the beast stand on a sea of glass with “kitharas *of* **ʾĔlohīm**” (*Revelation* 15:2).
+Three of the four uses are in *Revelation*. The elders fall down before the lamb, “*each one having a* kithara” (*Revelation* 5:8), and a new song begins. Farther on, those who have overcome [[Le-huitieme-roi-de-la-vision|the beast]] stand on a sea of glass with “kitharas *of* **ʾĔlohīm**” (*Revelation* 15:2).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] takes the instrument as an example: if its notes are not distinct, no one recognizes the tune (*1 Corinthians* 14:7).
 

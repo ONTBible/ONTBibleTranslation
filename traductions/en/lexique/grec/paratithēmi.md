@@ -11,7 +11,7 @@
 
 ### Setting in front of someone
 
-A friend arrives from a journey in the middle of the night, and the man who takes him in has no bread left: “*I have nothing that I* parathēsō” (*Luke* 11:6), nothing to serve him. The verb (*paratithēmi* / παρατίθημι) is made of *para*, beside, and *tithēmi*, to put. It is the word of the meal: the dishes are set within reach.
+[[L-ami-arrive-de-voyage|A friend]] arrives from a journey in the middle of the night, and [[L-ami-qui-demande-trois-pains|the man who takes him in]] has no bread left: “*I have nothing that I* parathēsō” (*Luke* 11:6), nothing to serve him. The verb (*paratithēmi* / παρατίθημι) is made of *para*, beside, and *tithēmi*, to put. It is the word of the meal: the dishes are set within reach.
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly for (*sīm* / שִׂים | *paratithēmi* / παρατίθημι), the Hebrew verb that means to put, to place: 11 of the 16 uses compared. This is what [[La-femme-de-ʿEn-Dor|the woman of ʿÉn-Dōř]] offers [[Shaʾul-fils-de-Qish|Shāʾūl]], to set a piece of bread in front of him (*1 Samuel* 28:22).
 

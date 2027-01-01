@@ -17,7 +17,7 @@ In English, you can meet someone by chance, or go out to meet him on purpose. ==
 
 ### As a friend or in arms
 
-The meeting can be a battle. A king wonders whether he is able, “*with ten thousand men, to* hupantēsai *the one who is coming against him with twenty thousand*” (*Luke* 14:31).
+The meeting can be a battle. [[Le-roi-qui-compte-ses-soldats|A king]] wonders whether he is able, “*with ten thousand men, to* hupantēsai *the one who is coming against him with twenty thousand*” (*Luke* 14:31).
 
 It can also be sudden. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has barely stepped out of the boat when “*there* hupēntēsen *him, coming from the tombs, a man with an unclean* **řūaḥ**” (*Mark* 5:2).
 

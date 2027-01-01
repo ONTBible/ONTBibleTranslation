@@ -20,7 +20,7 @@ Someone sews a new patch on an old cloak. The patch pulls, “*and the tear beco
 
 ### The end compared with the beginning
 
-The word sometimes sets a first state beside a last one. A man rid of an unclean **řūaḥ** sees it come back with seven others, “*and the last things of that man become* kheirona *than the first*” (*Luke* 11:26).
+The word sometimes sets a first state beside a last one. [[L-homme-ou-l-esprit-revient|A man]] rid of an unclean **řūaḥ** sees it come back with seven others, “*and the last things of that man become* kheirona *than the first*” (*Luke* 11:26).
 
 To a man he has put back on his feet, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “*Look, you have become well. Do not miss the mark anymore, so that something* kheiron *does not happen to you*” (*John* 5:14). He does not say what.
 

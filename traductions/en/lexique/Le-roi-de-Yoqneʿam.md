@@ -2,7 +2,7 @@
 
 ## A king of the Kařmèl
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] and the sons of [[Yisraʾel|YisřāʾÉl]] defeated the kings of the land, west of the [[Yarden|Yařdén]]. The book counts them one by one. For this one, it says where the city is: “*the* **mèlèkh** *of Yoqnŏʿām, on the* [[Karmel|Kařmèl]], *one*” (*Joshua* 12:22).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] and the sons of [[Yisraʾel|YisřāʾÉl]] defeated the kings of the land, west of the [[Yarden|Yařdén]]. The book counts them one by one. For this one, it says where the city is: “*the* **mèlèkh** *of* [[Yoqneʿam|Yoqnŏʿām]], *on the* [[Karmel|Kařmèl]], *one*” (*Joshua* 12:22).
 
 That is all we know of him. The text says neither his name, nor where he fought, nor how he died.
 

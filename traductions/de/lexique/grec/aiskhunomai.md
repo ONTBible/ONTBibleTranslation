@@ -10,7 +10,7 @@
 
 ## Was das Wort sagt
 
-Ein Verwalter wird seine Stelle verlieren. Er überlegt, was ihm noch bleibt: „*Graben, dazu fehlt mir die Kraft; betteln,* aiskhunomai“ (*Lukas* 16:3). Das Verb (*aiskhunomai* / αἰσχύνομαι) hält ihn auf, bevor er handelt: Die Scham ist hier eine Bremse.
+[[L-intendant-habile|Ein Verwalter]] wird seine Stelle verlieren. Er überlegt, was ihm noch bleibt: „*Graben, dazu fehlt mir die Kraft; betteln,* aiskhunomai“ (*Lukas* 16:3). Das Verb (*aiskhunomai* / αἰσχύνομαι) hält ihn auf, bevor er handelt: Die Scham ist hier eine Bremse.
 
 Bei Homer bedeutete die aktive Form entstellen, ein Gesicht oder das Haar verunstalten. Später hieß es entehren. In der Form, die wir hier haben, ist man entehrt, oder man schämt sich.
 

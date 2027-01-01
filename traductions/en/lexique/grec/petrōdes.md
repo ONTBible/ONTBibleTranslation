@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A thin layer of soil, and the rock right underneath. This is the ground that the parable of the sower calls (*petrōdes* / πετρῶδες), “rocky”, from *petra*, rock. In Greek, the adjective is said of soil, and even of a tomb cut into the stone.
+A thin layer of soil, and the rock right underneath. This is the ground that the parable of the [[Le-semeur|sower]] calls (*petrōdes* / πετρῶδες), “rocky”, from *petra*, rock. In Greek, the adjective is said of soil, and even of a tomb cut into the stone.
 
 “Stony places” would make you picture a field strewn with pebbles. The text speaks of something else: the grain falls “*on the* petrōdes, *where it did not have much soil, and it came up at once, because it had no depth of soil*” (*Mark* 4:5). ==The plant comes up fast because the soil is thin.== The sun rises, the plant has no root, it dries up (*Matthew* 13:6).
 

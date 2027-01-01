@@ -13,7 +13,7 @@
 
 Alguien guarda la *thura*, la puerta. Es el (*thurōros* / θυρωρός). La palabra une la puerta y un viejo nombre del guardián. Es la misma para un hombre y para una mujer.
 
-En una parábola, un amo se va de viaje. Le da a cada uno de sus esclavos su trabajo, «*y al* thurōrō *le mandó velar*» (*Marcos* 13:34). En otra, el guardián del corral le abre al pastor de las ovejas (*Juan* 10:3).
+En una parábola, [[L-homme-parti-en-voyage|un amo]] se va de viaje. Le da a cada uno de sus esclavos su trabajo, «*y al* thurōrō *le mandó velar*» (*Marcos* 13:34). En otra, [[Le-portier-de-l-enclos|el guardián del corral]] le abre al pastor de las ovejas (*Juan* 10:3).
 
 En casa del **kohén gādōl**, es una mujer. [[Kefaʾ|Kéfāʾ]] se quedó afuera, junto a la puerta. Otro discípulo, conocido del **kohén gādōl**, «*habló con la* thurōrō *e hizo entrar a* [[Kefaʾ|Kéfāʾ]]» (*Juan* 18:16). Es ella quien le pregunta enseguida si no es él también de los discípulos de ese hombre. Él responde: «*No lo soy*» (*Juan* 18:17).
 

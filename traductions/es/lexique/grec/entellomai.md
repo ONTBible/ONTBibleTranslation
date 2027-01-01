@@ -8,7 +8,7 @@
 
 ### Decirle a alguien lo que le toca hacer
 
-Un hombre se va de viaje. Deja su casa a sus servidores, a cada uno su trabajo, «*y al portero le* eneteilato *que velara*» (*Marcos* 13:34). El verbo (*entellomai* / ἐντέλλομαι) dice eso: encargarle a alguien una tarea. Un griego lo empleaba en su testamento, para lo que les pedía a sus amigos. También podía decir que se le da a alguien el poder de actuar.
+[[L-homme-parti-en-voyage|Un hombre]] se va de viaje. Deja su casa a sus servidores, a cada uno su trabajo, «*y al portero le* eneteilato *que velara*» (*Marcos* 13:34). El verbo (*entellomai* / ἐντέλλομαι) dice eso: encargarle a alguien una tarea. Un griego lo empleaba en su testamento, para lo que les pedía a sus amigos. También podía decir que se le da a alguien el poder de actuar.
 
 El griego tiene otros verbos para mandar. *Keleuō* es la orden en general, dada de viva voz; *parangellō*, la consigna que se hace pasar. *Entellomai* llama más bien la atención sobre ==el contenido de lo que se pide==.
 

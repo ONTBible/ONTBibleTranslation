@@ -8,7 +8,7 @@
 
 You have started something good, and you slacken. You let it drag, you let it drop. A Greek author uses (*enkakeō* / ἐγκακέω) for people who, through their own fault, neglected to send something.
 
-The New Testament writes it six times, and ==each time in order to rule it out==. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells the story of a widow and a judge to say “*that they must always pray and not* enkakein” (*Luke* 18:1). The widow, in the story, keeps coming.
+The New Testament writes it six times, and ==each time in order to rule it out==. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells the story of [[La-veuve-qui-insiste|a widow]] and [[Le-juge-sans-crainte|a judge]] to say “*that they must always pray and not* enkakein” (*Luke* 18:1). The widow, in the story, keeps coming.
 
 “Lose heart”, a common translation, speaks above all of a feeling. The verb also looks at what you do, or at what you no longer do. The letter to the Galatians sets it beside work in the fields: “*In doing good,* let us not enkakōmen, *for at the right time we will reap, if we do not slacken*” (*Galatians* 6:9).
 

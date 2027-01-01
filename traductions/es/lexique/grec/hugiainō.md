@@ -12,7 +12,7 @@
 
 ### Estar bien
 
-Un hijo que se había ido lejos vuelve a casa. Un sirviente se lo anuncia a su hermano: el padre ha matado el ternero cebado, «*porque lo ha recobrado* hugiainonta» (*Lucas* 15:27). El verbo (*hugiainō* / ὑγιαίνω) significa tener buena salud, estar bien. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo usa en una frase conocida: «*No son los* hugiainontes *los que necesitan un médico, sino los que están mal*» (*Lucas* 5:31).
+[[Le-fils-qui-part-au-loin|Un hijo]] que se había ido lejos vuelve a casa. [[Le-serviteur-qui-parle-au-fils-aine|Un sirviente]] se lo anuncia a [[Le-fils-aine-qui-ne-veut-pas-entrer|su hermano]]: [[Le-pere-des-deux-fils|el padre]] ha matado el ternero cebado, «*porque lo ha recobrado* hugiainonta» (*Lucas* 15:27). El verbo (*hugiainō* / ὑγιαίνω) significa tener buena salud, estar bien. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo usa en una frase conocida: «*No son los* hugiainontes *los que necesitan un médico, sino los que están mal*» (*Lucas* 5:31).
 
 Los griegos hacían de él también un saludo. *Hugiaine*, «que estés bien», se decía al despedirse. Se grabó en algunas tumbas.
 

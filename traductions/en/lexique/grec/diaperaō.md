@@ -14,7 +14,7 @@ Five uses out of six are crossings by boat. Four take place on the sea of [[Gali
 
 ### The crossing that cannot be made
 
-The sixth use has no boat. [[ʾAvraham|ʾAvřāhām]] speaks to the rich man in torment: a great chasm has been fixed, “*so that those who want to pass from here to you cannot, and so that from over there no one may* diaperōsin *to us*” (*Luke* 16:26).
+The sixth use has no boat. [[ʾAvraham|ʾAvřāhām]] speaks to the [[Le-riche-a-la-porte-d-ʾElʿazar|rich man in torment]]: a great chasm has been fixed, “*so that those who want to pass from here to you cannot, and so that from over there no one may* diaperōsin *to us*” (*Luke* 16:26).
 
 ## How we know this
 

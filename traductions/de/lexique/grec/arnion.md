@@ -17,7 +17,7 @@ Der (*arnion* / ἀρνίον) ist ein Lamm. Das Wort ist eine Verkleinerungsfor
 
 ### Das Wort der Offenbarung
 
-Von dreißig Stellen stehen neunundzwanzig in diesem Buch. Alle meinen dieses eine Lamm, bis auf eine: Ein Tier, das aus der Erde aufsteigt, hat zwei Hörner, „*ähnlich einem* arniō“, und es redet wie ein Drache (*Offenbarung* 13:11).
+Von dreißig Stellen stehen neunundzwanzig in diesem Buch. Alle meinen dieses eine Lamm, bis auf eine: [[Le-faux-prophete-de-la-bete|Ein Tier]], das aus der Erde aufsteigt, hat zwei Hörner, „*ähnlich einem* arniō“, und es redet wie ein Drache (*Offenbarung* 13:11).
 
 ==Dieses Lamm handelt.== Es öffnet die Siegel (*Offenbarung* 6:1). Es führt sogar eine Herde: „*Der* arnion, *der mitten im Thron ist, wird sie weiden*“ (*Offenbarung* 7:17).
 

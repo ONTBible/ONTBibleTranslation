@@ -13,7 +13,7 @@ Man holt ein Segel ein, man nimmt sich eine Last von den Schultern, man schließ
 
 ### Einen Leichnam abnehmen, eine Scheune abreißen
 
-Dieses Verb steht da, als es um den Leichnam von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] geht. [[Yosef-de-Harimataia|Yōséf]] kauft ein Leinentuch, nimmt den Leichnam herunter und wickelt ihn darin ein (*Markus* 15:46). An anderer Stelle spricht ein Reicher von seinen Scheunen: „Kathelō *meine Scheunen, und ich werde größere bauen*“ (*Lukas* 12:18). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] besingt den, der „katheilen *Mächtige von ihren Thronen*“ (*Lukas* 1:52).
+Dieses Verb steht da, als es um den Leichnam von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] geht. [[Yosef-de-Harimataia|Yōséf]] kauft ein Leinentuch, nimmt den Leichnam herunter und wickelt ihn darin ein (*Markus* 15:46). An anderer Stelle spricht [[Le-riche-aux-greniers|ein Reicher]] von seinen Scheunen: „Kathelō *meine Scheunen, und ich werde größere bauen*“ (*Lukas* 12:18). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] besingt den, der „katheilen *Mächtige von ihren Thronen*“ (*Lukas* 1:52).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, zeigt dieselben zwei Seiten. Von 19 verglichenen Stellen geben sieben *nāthats* wieder, „niederreißen“, und fünf *yāřad*, „hinabsteigen“.
 

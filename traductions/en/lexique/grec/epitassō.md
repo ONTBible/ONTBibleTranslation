@@ -12,7 +12,7 @@
 
 An officer places his cavalry behind the infantry. A master imposes a piece of work. The same verb serves for both: (*epitassō* / ἐπιτάσσω), from *epi*, “on”, and *tassō*, “to arrange, to put in its place”. The order given assigns a place and a task.
 
-Here, only the commanding remains. The master of a house sends his servant, who comes back to say: “*what you* epetaxas *is done*” (*Luke* 14:22). King [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] orders that a head be brought to him (*Mark* 6:27).
+Here, only the commanding remains. [[L-homme-au-grand-repas|The master of a house]] sends [[Le-serviteur-du-grand-repas|his servant]], who comes back to say: “*what you* epetaxas *is done*” (*Luke* 14:22). King [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] orders that a head be brought to him (*Mark* 6:27).
 
 ### Those who obey
 

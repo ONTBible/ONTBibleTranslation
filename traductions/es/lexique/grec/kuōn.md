@@ -13,7 +13,7 @@
 
 El perro de los pastores, el que guarda la puerta, el de la caza: a todos los llama el griego (*kuōn* / κύων). Los griegos lo emplean también como insulto, para decir la desvergüenza.
 
-[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], un pobre cubierto de úlceras, está tendido delante de la puerta de un rico. Quisiera comer lo que cae de la mesa. «*Y hasta los* kunes *venían a lamerle las llagas*» (*Lucas* 16:21).
+[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], un pobre cubierto de úlceras, está tendido delante de la puerta de [[Le-riche-a-la-porte-d-ʾElʿazar|un rico]]. Quisiera comer lo que cae de la mesa. «*Y hasta los* kunes *venían a lamerle las llagas*» (*Lucas* 16:21).
 
 ### El insulto
 

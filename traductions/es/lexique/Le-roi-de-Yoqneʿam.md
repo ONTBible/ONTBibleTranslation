@@ -2,7 +2,7 @@
 
 ## Un rey del Kařmèl
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] y los hijos de [[Yisraʾel|YisřāʾÉl]] derrotaron a los reyes del país, al occidente del [[Yarden|Yařdén]]. El libro los cuenta uno por uno. Para este, precisa dónde está la ciudad: «*el* **mèlèkh** *de Yoqnŏʿām, en el* [[Karmel|Kařmèl]], *uno*» (*Josué* 12:22).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] y los hijos de [[Yisraʾel|YisřāʾÉl]] derrotaron a los reyes del país, al occidente del [[Yarden|Yařdén]]. El libro los cuenta uno por uno. Para este, precisa dónde está la ciudad: «*el* **mèlèkh** *de* [[Yoqneʿam|Yoqnŏʿām]], *en el* [[Karmel|Kařmèl]], *uno*» (*Josué* 12:22).
 
 Es todo lo que se sabe de él. El texto no dice ni su nombre, ni dónde luchó, ni cómo murió.
 

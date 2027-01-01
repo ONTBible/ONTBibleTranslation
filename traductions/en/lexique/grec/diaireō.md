@@ -12,7 +12,7 @@ There is one thing, and several shares are needed. The verb (*diaireō* / δια
 
 The Septuagint uses it 8 times out of 25 for (*ḥālaq* / חָלַק | *diaireō* / διαιρέω), “to share out”, and 7 times for *ḥātsāh*, “to divide”. So [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], seized with fear, divides the people who are with him into two camps (*Genesis* 32:8).
 
-A son claims his share, and the father “dieilen *the life between them*” (*Luke* 15:12). The Greek does say *bios*, “life”: ==the goods a person lives on==.
+[[Le-fils-qui-part-au-loin|A son]] claims his share, and [[Le-pere-des-deux-fils|the father]] “dieilen *the life between them*” (*Luke* 15:12). The Greek does say *bios*, “life”: ==the goods a person lives on==.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] uses the verb for gifts: a single **Řūaḥ** is at work in them all, “diairoun *to each one individually as it wills*” (*1 Corinthians* 12:11).
 

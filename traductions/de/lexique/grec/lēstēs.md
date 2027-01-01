@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann geht von [[Yerushalayim|Yəřūshālayim]] nach [[Yeriḥo|Yəřīḥō]] hinunter „*und fiel* lēstais *in die Hände*“. Sie ziehen ihn aus, schlagen auf ihn ein und lassen ihn halb tot liegen (*Lukas* 10:30). Der (*lēstēs* / λῃστής) ist der Räuber. Sein Name kommt von einem alten Wort für die Beute, und die Griechen nannten auch den Seeräuber so.
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Ein Mann]] geht von [[Yerushalayim|Yəřūshālayim]] nach [[Yeriḥo|Yəřīḥō]] hinunter „*und fiel* lēstais *in die Hände*“. Sie ziehen ihn aus, schlagen auf ihn ein und lassen ihn halb tot liegen (*Lukas* 10:30). Der (*lēstēs* / λῃστής) ist der Räuber. Sein Name kommt von einem alten Wort für die Beute, und die Griechen nannten auch den Seeräuber so.
 
 ### Dieb oder Räuber
 

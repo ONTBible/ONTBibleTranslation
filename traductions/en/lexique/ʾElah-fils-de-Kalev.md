@@ -15,7 +15,7 @@
 
 His father [[Kalev|Kālév]] was one of the twelve sent to explore the land. Almost all of them were afraid to enter it. [[Kalev|Kālév]] silenced the people: “*let us go up!*” (*Numbers* 13:30).
 
-ʾÉlāh is the second of his three sons (*1 Chronicles* 4:15). In [[Yehudah|Yəhūdāh]], a valley has the same name, the valley of the Terebinth. It is there that [[Dawid|Dāwid]] will face [[Golyat|Golyāth]] (*1 Samuel* 17:2). Nothing says that the valley gets its name from this man.
+ʾÉlāh is the second of his three sons (*1 Chronicles* 4:15). In [[Yehudah|Yəhūdāh]], a valley has the same name, [[ʿEmeq-ha-ʾElah|the valley of the Terebinth]]. It is there that [[Dawid|Dāwid]] will face [[Golyat|Golyāth]] (*1 Samuel* 17:2). Nothing says that the valley gets its name from this man.
 
 ## See also
 

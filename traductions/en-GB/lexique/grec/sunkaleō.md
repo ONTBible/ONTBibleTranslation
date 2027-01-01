@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A shepherd comes home with the animal he had lost. “*He* calls together *the friends and the neighbours, saying to them: Rejoice with me*” (*Luke* 15:6). A woman finds her coin again, and she does the same with her friends and neighbours, all of them women (*Luke* 15:9). The verb is (*sunkaleō* / συγκαλέω), “to summon, to gather by calling”. The Greeks use it for a council, and also for guests at a feast.
+[[Le-berger-aux-cent-brebis|A shepherd]] comes home with the animal he had lost. “*He* calls together *the friends and the neighbours, saying to them: Rejoice with me*” (*Luke* 15:6). [[La-femme-aux-dix-drachmes|A woman]] finds her coin again, and she does the same with her friends and neighbours, all of them women (*Luke* 15:9). The verb is (*sunkaleō* / συγκαλέω), “to summon, to gather by calling”. The Greeks use it for a council, and also for guests at a feast.
 
 The one who calls may have power. The **kohén gādōl** and those with him summon the council (*Acts of the Apostles* 5:21). Soldiers lead [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] into the courtyard and gather “*the whole cohort*” (*Mark* 15:16).
 

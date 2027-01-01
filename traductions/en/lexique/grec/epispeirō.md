@@ -11,7 +11,7 @@
 
 The field is already sown. Someone comes by and sows again, over the top: that is (*epispeirō* / ἐπισπείρω), from *epi*, “on”, and *speirō*, “to sow”. A Greek farmer may do it for his own good, when he sows again with fresh grain.
 
-In the parable, it is a dirty trick. A man has sown good seed in his field. “*While the people were sleeping, his enemy came, and he* epespeiren zizania *in the middle of the wheat, and he went away*” (*Matthew* 13:25). The *zizania* are a weed; the King James Version calls them “tares”. They show up later, when the wheat has grown and is bearing its grain.
+In the parable, it is a dirty trick. [[Le-maitre-du-champ-aux-ivraies|A man]] has sown good seed in his field. “*While the people were sleeping, his enemy came, and he* epespeiren zizania *in the middle of the wheat, and he went away*” (*Matthew* 13:25). The *zizania* are a weed; the King James Version calls them “tares”. They show up later, when the wheat has grown and is bearing its grain.
 
 ## How we know this
 

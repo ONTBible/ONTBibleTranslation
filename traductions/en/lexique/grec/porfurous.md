@@ -15,7 +15,7 @@ Greek poets give the name (*porfurous* / πορφυροῦς) to the swelling se
 
 Here it is only a matter of clothes. Soldiers put on [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] “*a* porfuroun *cloak*” (*John* 19:2). He is still wearing it when he appears outside, and the words are heard: “*Here is the man*” (*John* 19:5).
 
-The two other uses clothe a woman in a vision. She is “*dressed in* porfuroun *and scarlet*” (*Revelation* 17:4): the adjective, used alone, is enough to name the garment. Further on, merchants weep over “*the great city, dressed in fine linen, in* porfuroun *and scarlet*” (*Revelation* 18:16).
+The two other uses clothe [[La-grande-prostituee|a woman]] in a vision. She is “*dressed in* porfuroun *and scarlet*” (*Revelation* 17:4): the adjective, used alone, is enough to name the garment. Further on, merchants weep over “*the great city, dressed in fine linen, in* porfuroun *and scarlet*” (*Revelation* 18:16).
 
 ## How we know this
 

@@ -16,7 +16,7 @@
 
 ### Lo tuyo, los tuyos
 
-Sin nombre detrás, la palabra se sostiene sola. *To son* es lo que te pertenece: «*toma* to son *y vete*», dice el dueño de la viña (*Mateo* 20:14). *Hoi soi* son los tuyos, los de tu casa (*Marcos* 5:19).
+Sin nombre detrás, la palabra se sostiene sola. *To son* es lo que te pertenece: «*toma* to son *y vete*», dice [[Le-maitre-de-la-vigne-aux-ouvriers|el dueño de la viña]] (*Mateo* 20:14). *Hoi soi* son los tuyos, los de tu casa (*Marcos* 5:19).
 
 ### Lo mío, lo tuyo
 

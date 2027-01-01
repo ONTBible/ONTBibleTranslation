@@ -10,7 +10,7 @@
 
 ### The one you brought into the world
 
-“*And they had no* teknon, *because* [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] *was barren*” (*Luke* 1:7). The (*teknon* / τέκνον) is the child, girl or boy. The word comes from the verb *tiktō*, “to bring into the world”. ==It looks at the child from the parents' side==, and it does not tell the child's age. The two sons whom a father sends to work in his vineyard are his *tekna* (*Matthew* 21:28).
+“*And they had no* teknon, *because* [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] *was barren*” (*Luke* 1:7). The (*teknon* / τέκνον) is the child, girl or boy. The word comes from the verb *tiktō*, “to bring into the world”. ==It looks at the child from the parents' side==, and it does not tell the child's age. The two sons whom [[Le-pere-qui-envoie-ses-deux-fils-a-la-vigne|a father]] sends to work in his vineyard are his *tekna* (*Matthew* 21:28).
 
 The Greek poets liked it above all for speaking of the mother. They also said that flowers are the *tekna* of the earth.
 

@@ -23,7 +23,7 @@ Man belauert [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], um zu sehen, „*ob er ihn am* 
 
 ### Die Wunde des Tieres
 
-Auch eine Verletzung kann sich schließen. Die *Offenbarung* zeigt ein Tier, bei dem ein Kopf wie zu Tode getroffen aussah, „*und seine Todeswunde* etherapeuthē“ (*Offenbarung* 13:3).
+Auch eine Verletzung kann sich schließen. Die *Offenbarung* zeigt [[Le-huitieme-roi-de-la-vision|ein Tier]], bei dem ein Kopf wie zu Tode getroffen aussah, „*und seine Todeswunde* etherapeuthē“ (*Offenbarung* 13:3).
 
 ## Woher wir das wissen
 

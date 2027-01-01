@@ -13,11 +13,11 @@ Money, gold, goods piled up: that is (*ploutos* / πλοῦτος), wealth. The 
 
 ### Under the word, two kinds of Hebrew wealth
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 26 of the 46 uses compared stand for (*ʿoshèř* / עֹשֶׁר | *ploutos* / πλοῦτος), wealth. Nine times, the Hebrew has *ḥayil*, a word that speaks first of strength: that of an army, then the strength that possessions give.
+In the Septuagint, the Greek translation of the Hebrew Bible, 26 of the 46 uses compared stand for (*ʿoshèř* / עֹשֶׁר | *ploutos* / πλοῦτος), wealth. Nine times, the Hebrew has **ḥayil**, a word that speaks first of strength: that of an army, then the strength that possessions give.
 
 ### The thorns
 
-In the explanation of the parable of the sower, some of the grain falls among the thorns. What chokes the word is the worries “*and the deceit of* ploutos” (*Matthew* 13:22). The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] says to the rich: “*your* ploutos *has rotted*” (*James* 5:2).
+In the explanation of the parable of the [[Le-semeur|sower]], some of the grain falls among the thorns. What chokes the word is the worries “*and the deceit of* ploutos” (*Matthew* 13:22). The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] says to the rich: “*your* ploutos *has rotted*” (*James* 5:2).
 
 ### A depth
 

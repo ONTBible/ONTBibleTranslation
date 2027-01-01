@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-«*Y me asombré, al verla, con un gran* thauma» (*Apocalipsis* 17:6). El que habla ve a una mujer ebria de la sangre de los **qədōshīm**. El **malʾākh** le pregunta enseguida por qué se asombra.
+«*Y me asombré, al verla, con un gran* thauma» (*Apocalipsis* 17:6). El que habla ve a [[La-grande-prostituee|una mujer]] ebria de la sangre de los **qədōshīm**. El **malʾākh** le pregunta enseguida por qué se asombra.
 
 (*thauma* / θαῦμα) tiene dos caras: la cosa que asombra, y el asombro que causa. Los griegos lo decían de un gigante o de un héroe. En plural, eran también las marionetas y los trucos de los saltimbanquis.
 

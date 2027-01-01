@@ -23,7 +23,7 @@ Armies camp in this plain: [[Midyan|Midyān]] in the time of [[Gidʿon|Gidʿōn]
 
 [[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]], has a palace there. One rainy day, after years of drought, [[ʾEliyyahu|ʾÉliYYāhū]] runs ahead of his chariot all the way to the entrance of the town (*1 Kings* 18:45-46).
 
-Beside the palace is the vineyard of [[Navot|Nāvōth]]. The king wants it. [[Navot|Nāvōth]] refuses to give up the land of his fathers. The **malkāh** [[ʾIzevel|ʾĪzèvèl]], the queen, has him accused by false witnesses, and he is stoned to death (*1 Kings* 21).
+Beside the palace is the vineyard of [[Navot|Nāvōth]]. The king wants it. [[Navot|Nāvōth]] refuses to give up the land of his fathers. The **malkāh** [[ʾIzevel|ʾĪzèvèl]], the queen, has him accused by [[Les-deux-temoins-contre-Navot|false witnesses]], and he is stoned to death (*1 Kings* 21).
 
 ## The lookout on the tower
 

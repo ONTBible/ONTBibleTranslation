@@ -14,7 +14,7 @@
 
 She is the younger of the two daughters of [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 14:49). The story holds her ==between her father and her husband==, and it places her twice at a window.
 
-“*Mīkhal, daughter of [[Shaʾul-fils-de-Qish|Shāʾūl]], loved [[Dawid|Dāwid]]*” (*1 Samuel* 18:20). In the stories of the Hebrew Bible, she is ==the only woman of whom it is said that she loves a man who is not her son==. Only the beloved woman of the *Song of Songs* says it too, in a poem. [[Shaʾul-fils-de-Qish|Shāʾūl]] makes use of it: as the bride-price, he asks for a hundred **ʿořlāh** of the [[Pelishtim|Pəlishtīm]], hoping that [[Dāwid]] will fall. [[Dawid|Dāwid]] brings back two hundred, and receives her (*1 Samuel* 18:25-27).
+“*Mīkhal, daughter of [[Shaʾul-fils-de-Qish|Shāʾūl]], loved [[Dawid|Dāwid]]*” (*1 Samuel* 18:20). In the stories of the Hebrew Bible, she is ==the only woman of whom it is said that she loves a man who is not her son==. Only [[La-Shulammit|the beloved woman]] of the *Song of Songs* says it too, in a poem. [[Shaʾul-fils-de-Qish|Shāʾūl]] makes use of it: as the bride-price, he asks for a hundred **ʿořlāh** of the [[Pelishtim|Pəlishtīm]], hoping that [[Dāwid]] will fall. [[Dawid|Dāwid]] brings back two hundred, and receives her (*1 Samuel* 18:25-27).
 
 The first window. The men of [[Shaʾul-fils-de-Qish|Shāʾūl]] are guarding the house to kill [[Dawid|Dāwid]] in the morning. Mīkhal lets him down through the window, and he flees. Then she lays the *təřāfīm* in the bed, puts at the head something made of goat hair — the Hebrew word is not certain —, and covers it all with a garment (*1 Samuel* 19:12-13). In front of her father, she lies to cover for her husband.
 

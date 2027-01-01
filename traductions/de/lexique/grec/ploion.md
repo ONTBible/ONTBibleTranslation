@@ -28,7 +28,7 @@ Die meisten Stellen hat die *Apostelgeschichte*, 19 von 67. Dort ist der *ploion
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 16 von 20 verglichenen Stellen (*ʾŏniyyāh* / אֳנִיָּה | *ploion* / πλοῖον) wieder. Es ist das Wort von [[Yonah|Yōnāh]] auf der Flucht: Er geht nach [[Yafo|Yāfō]] hinab, findet eine *ʾŏniyyāh*, die nach [[Tarshish|Tařshīsh]] fährt, zahlt den Preis und steigt hinein (*Jona* 1:3).
 
-Die *Offenbarung* denkt an die Besitzer. Vor der großen Stadt, die brennt, beweint man die, „*an der alle reich geworden sind, die die* ploia *auf dem Meer hatten*“ (*Offenbarung* 18:19).
+Die *Offenbarung* denkt an die Besitzer. Vor [[La-grande-prostituee|der großen Stadt]], die brennt, beweint man die, „*an der alle reich geworden sind, die die* ploia *auf dem Meer hatten*“ (*Offenbarung* 18:19).
 
 ## Woher wir das wissen
 

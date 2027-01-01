@@ -10,7 +10,7 @@
 
 ## What the plural says
 
-A man counts the women of a court: “*Sixty are the* məlākhōth, *and eighty the concubines, and young women without number*” (*məlākhōth* / מְלָכוֹת), *Song of Songs* 6:8.
+[[Le-bien-aime-du-Cantique|A man]] counts the women of a court: “*Sixty are the* məlākhōth, *and eighty the concubines, and young women without number*” (*məlākhōth* / מְלָכוֹת), *Song of Songs* 6:8.
 
 Then he stops counting: “*My dove is the only one*”. And the women he has just numbered look at that one: “*The* **bānōth** *saw her and called her happy,* məlākhōth *and concubines praised her*” (6:9).
 

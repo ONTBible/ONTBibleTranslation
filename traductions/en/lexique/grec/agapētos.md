@@ -21,7 +21,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, knows both meanings. 
 
 To these we must add the story of [[Yitsḥaq|Yitsḥāq]] bound on the wood. Three times the Hebrew says to [[ʾAvraham|ʾAvřāhām]] “*your son, your only one*” (*Genesis* 22:2, 22:12, 22:16). Each time the Greek puts *agapētos*.
 
-Does the voice above the water recall that son? Many think so. The text does not say. One parable, in any case, joins the two meanings. The owner of a vineyard has sent his servants, and they have been beaten or killed. “*He still had one, a son* agapētos. *He sent him last*” (*Mark* 12:6).
+Does the voice above the water recall that son? Many think so. The text does not say. One parable, in any case, joins the two meanings. [[Le-maitre-de-la-vigne-louee|The owner of a vineyard]] has sent his servants, and they have been beaten or killed. “*He still had one, a son* agapētos. *He sent him last*” (*Mark* 12:6).
 
 ### The name they give one another
 

@@ -20,7 +20,7 @@ It is a saying that goes around: “*Is* [[Shaʾul-fils-de-Qish|Shāʾūl]] *too
 
 ### From the short phrase to the story
 
-You find this same breadth in the stories that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells. “*Physician, heal yourself*” is a *parabolē* (*Luke* 4:23): three words in Greek, a proverb. The patched cloak is another (*Luke* 5:36), and so is the sower who goes out to sow (*Matthew* 13:3).
+You find this same breadth in the stories that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells. “*Physician, heal yourself*” is a *parabolē* (*Luke* 4:23): three words in Greek, a proverb. The patched cloak is another (*Luke* 5:36), and so is [[Le-semeur|the sower]] who goes out to sow (*Matthew* 13:3).
 
 The word appears 48 times in *Matthew*, *Mark* and *Luke*. *John* does not use it.
 

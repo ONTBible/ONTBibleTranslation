@@ -13,7 +13,7 @@
 
 ### Gehasst und hassend
 
-Während die Leute schlafen, sät ein Mann Unkraut auf das Feld eines anderen. Der Hausherr sagt zu seinen Knechten: „*Ein* ekhthros *Mensch hat das getan*“ (*Matthäus* 13:28).
+Während die Leute schlafen, sät [[L-ennemi-qui-seme-l-ivraie|ein Mann]] Unkraut auf das Feld [[Le-maitre-du-champ-aux-ivraies|eines anderen]]. Der Hausherr sagt zu seinen Knechten: „*Ein* ekhthros *Mensch hat das getan*“ (*Matthäus* 13:28).
 
 (*ekhthros* / ἐχθρός) kommt von *ekhthos*, dem Hass. Das Wort geht in beide Richtungen: der, den man hasst, und der, der hasst. Die Griechen unterschieden ihn vom *polemios*, dem Gegner im Krieg. Der *ekhthros* konnte ==ein früherer Freund== sein, von dem man sich entfernt hat.
 

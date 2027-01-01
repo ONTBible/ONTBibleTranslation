@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Sohn kommt zurück. „*Als er noch* makran *war, sah ihn sein Vater*“ (*Lukas* 15:20). Und der Vater ist es, der läuft.
+[[Le-fils-qui-part-au-loin|Ein Sohn]] kommt zurück. „*Als er noch* makran *war, sah ihn sein Vater*“ (*Lukas* 15:20). Und [[Le-pere-des-deux-fils|der Vater]] ist es, der läuft.
 
 Das Wort (*makran* / μακράν) bedeutet „weit weg“. Es ist das Adjektiv *makros*, „lang“, erstarrt in einer Form, bei der man „Weg“ mitdenkt: ==ein langer Weg==. Die Entfernung ist die Strecke, die noch zu gehen ist.
 

@@ -10,13 +10,13 @@
 
 ### Er ist da
 
-„*Dein Bruder* hēkei“, sagt ein Diener zum älteren Sohn, der vom Feld heimkommt (*Lukas* 15:27). Der Bruder ist nicht unterwegs: Er ist angekommen, er ist zu Hause. (*hēkō* / ἥκω) hat die Form einer Gegenwart und die Bedeutung von etwas, das schon geschehen ist. ==Es heißt: „Ich bin gekommen, und hier bin ich.“==
+„*Dein Bruder* hēkei“, sagt [[Le-serviteur-qui-parle-au-fils-aine|ein Diener]] zum [[Le-fils-aine-qui-ne-veut-pas-entrer|älteren Sohn]], der vom Feld heimkommt (*Lukas* 15:27). Der Bruder ist nicht unterwegs: Er ist angekommen, er ist zu Hause. (*hēkō* / ἥκω) hat die Form einer Gegenwart und die Bedeutung von etwas, das schon geschehen ist. ==Es heißt: „Ich bin gekommen, und hier bin ich.“==
 
 Im Deutschen braucht man dafür zwei Verben, „kommen“ und „da sein“. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt von einer Menge, die nichts mehr zu essen hat: „*Einige von ihnen* hēkasin *von weit her*“ (*Markus* 8:3). Sie haben den Weg hinter sich, und sie sind da.
 
 ### Auch die Stunde
 
-Auch ein Augenblick kann *hēkein*. Seiner Mutter antwortet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Meine Stunde* hēkei *noch nicht*“ (*Johannes* 2:4). In der Zukunftsform kündigt das Verb an, was eines Tages da sein wird. „*Viele* hēxousin *von Osten und Westen*“, um sich mit [[ʾAvraham|ʾAvřāhām]] zu Tisch zu legen (*Matthäus* 8:11). Der Herr des Knechtes „hēxei *an einem Tag, an dem er es nicht erwartet*“ (*Lukas* 12:46).
+Auch ein Augenblick kann *hēkein*. Seiner Mutter antwortet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Meine Stunde* hēkei *noch nicht*“ (*Johannes* 2:4). In der Zukunftsform kündigt das Verb an, was eines Tages da sein wird. „*Viele* hēxousin *von Osten und Westen*“, um sich mit [[ʾAvraham|ʾAvřāhām]] zu Tisch zu legen (*Matthäus* 8:11). Der Herr [[Le-serviteur-sage-ou-mauvais|des Knechtes]] „hēxei *an einem Tag, an dem er es nicht erwartet*“ (*Lukas* 12:46).
 
 ### Das Hebräische darunter
 

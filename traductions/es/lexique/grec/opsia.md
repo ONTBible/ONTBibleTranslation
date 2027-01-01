@@ -10,7 +10,7 @@ El anochecer. (*opsia* / ὀψία) era primero un adjetivo, «tardía»; se sob
 
 ### «Llegado el anochecer»
 
-La palabra sirve para fechar una escena, en doce de sus catorce usos con una fórmula breve: *opsias genomenēs*, «llegado el anochecer». En ese momento, le llevan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mucha gente atormentada por *daimonia* (*Mateo* 8:16). En una parábola, el dueño de la viña manda pagar a sus trabajadores (*Mateo* 20:8). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] está a la mesa con los Doce (*Mateo* 26:20).
+La palabra sirve para fechar una escena, en doce de sus catorce usos con una fórmula breve: *opsias genomenēs*, «llegado el anochecer». En ese momento, le llevan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mucha gente atormentada por *daimonia* (*Mateo* 8:16). En una parábola, [[Le-maitre-de-la-vigne-aux-ouvriers|el dueño de la viña]] manda pagar a sus trabajadores (*Mateo* 20:8). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] está a la mesa con los Doce (*Mateo* 26:20).
 
 ### Un anochecer que dura
 

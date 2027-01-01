@@ -13,7 +13,7 @@ Who goes on the guest list? Usually your friends, your brothers, your rich neigh
 
 (*anapēros* / ἀνάπηρος) is a person who is maimed or crippled, who has lost a limb or the use of it. The word comes from *pēros*, which already speaks of maiming. The manuscripts of [[Loukas|Lūqās]] also write it *anapeiros*, a simple difference in spelling.
 
-==The list comes back almost unchanged in the parable that follows.== The first guests have made their excuses. The master sends his servant into the squares and the alleys to look for “*the poor, the* anapeirous, *the blind and the lame*” (*Luke* 14:21). These people have nothing to give back.
+==The list comes back almost unchanged in the parable that follows.== The first guests have made their excuses. [[L-homme-au-grand-repas|The master]] sends [[Le-serviteur-du-grand-repas|his servant]] into the squares and the alleys to look for “*the poor, the* anapeirous, *the blind and the lame*” (*Luke* 14:21). These people have nothing to give back.
 
 ## How we know this
 

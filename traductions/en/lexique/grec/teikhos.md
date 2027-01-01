@@ -17,7 +17,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, it has almost a si
 
 In [[Dammeseq|Dammèsèq]], the gates are being watched so that [[Shaʾul-de-Tarsos|Shāʾūl]] can be killed. He gets out another way. He tells it himself: “*through a window, in a basket, I was let down through the* teikhous” (*2 Corinthians* 11:33).
 
-The six uses in *Revelation* all describe the city that comes down from the **shāmayim**: “*it had a* teikhos *great and high, it had twelve gates*” (*Revelation* 21:12).
+The six uses in *Revelation* all describe [[L-epouse-de-l-agneau|the city that comes down]] from the **shāmayim**: “*it had a* teikhos *great and high, it had twelve gates*” (*Revelation* 21:12).
 
 ## How we know this
 

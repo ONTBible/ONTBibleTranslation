@@ -12,7 +12,7 @@ A white hair does not turn black again because you want it to. [[Yeshuaʿ-de-Nat
 
 The word (*melas* / μέλας) means black, and more broadly ==dark==. The Greeks use it for wine, blood, a wave, tanned skin, the evening. Used figuratively, it extends to death, pain and misfortune.
 
-The other two uses are in Revelation. At the third seal appears “*a* melas *horse*”, and its rider is holding a pair of scales (6:5). A voice then calls out the price of wheat and of barley. At the sixth seal, “*the sun became* melas *like sackcloth made of hair*” (*Revelation* 6:12). As for the moon, it becomes like blood.
+The other two uses are in Revelation. At the third seal appears “*a* melas *horse*”, and [[Le-cavalier-au-cheval-noir|its rider]] is holding a pair of scales (6:5). A voice then calls out the price of wheat and of barley. At the sixth seal, “*the sun became* melas *like sackcloth made of hair*” (*Revelation* 6:12). As for the moon, it becomes like blood.
 
 ## How we know this
 

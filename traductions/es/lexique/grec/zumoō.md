@@ -10,7 +10,7 @@
 
 Poner levadura en una masa y hacerla subir: eso dice este verbo (*zumoō* / ζυμόω), sacado de *zumē*, «levadura». El griego lo dijo también de un vientre en fermentación.
 
-El verbo solo tiene cuatro usos en el Nuevo Testamento, y ==los cuatro dicen «todo»==. En la parábola de la mujer y las tres medidas de harina, contada dos veces, la levadura queda escondida «*hasta que todo* ezumōthē» (*Mateo* 13:33, *Lucas* 13:21): hasta que todo ha subido.
+El verbo solo tiene cuatro usos en el Nuevo Testamento, y ==los cuatro dicen «todo»==. En la parábola de [[La-femme-au-levain|la mujer]] y las tres medidas de harina, contada dos veces, la levadura queda escondida «*hasta que todo* ezumōthē» (*Mateo* 13:33, *Lucas* 13:21): hasta que todo ha subido.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] escribe dos veces la misma frase: «*Un poco de levadura* zumoi *toda la masa*». A los corintios les reprocha su orgullo, cuando a un hombre de entre ellos habría que apartarlo (*1 Corintios* 5:6). A los gálatas acaba de preguntarles quién les cerró el paso, cuando iban corriendo bien (*Gálatas* 5:9).
 

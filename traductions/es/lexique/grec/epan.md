@@ -12,7 +12,7 @@
 
 [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] envía a los magos a [[Beit-Leḥem|Béth Lèḥèm]] a buscar al niño: «epan *lo hayan encontrado, avísenme*» (*Mateo* 2:8). Primero hay que encontrar, después avisar.
 
-Los otros dos usos están en el mismo capítulo de *Lucas*. Las dos veces, un primer «cuando», *hotan*, plantea una situación, y *epan* trae lo contrario. Cuando un hombre fuerte guarda su patio, sus bienes están en paz; «epan *uno más fuerte que él llega y lo vence*», le quita las armas (*Lucas* 11:22). Cuando el ojo es sencillo, el cuerpo está en la luz; «epan *es malo, también tu cuerpo está en las tinieblas*» (*Lucas* 11:34).
+Los otros dos usos están en el mismo capítulo de *Lucas*. Las dos veces, un primer «cuando», *hotan*, plantea una situación, y *epan* trae lo contrario. Cuando [[L-homme-fort-que-l-on-lie|un hombre fuerte]] guarda su patio, sus bienes están en paz; «epan *uno más fuerte que él llega y lo vence*», le quita las armas (*Lucas* 11:22). Cuando el ojo es sencillo, el cuerpo está en la luz; «epan *es malo, también tu cuerpo está en las tinieblas*» (*Lucas* 11:34).
 
 ## Cómo lo sabemos
 

@@ -13,7 +13,7 @@
 
 ### Odiado, y que odia
 
-Mientras la gente duerme, un hombre siembra mala hierba en el campo de otro. El dueño dice a sus servidores: «*Un hombre* ekhthros *hizo esto*» (*Mateo* 13:28).
+Mientras la gente duerme, [[L-ennemi-qui-seme-l-ivraie|un hombre]] siembra mala hierba en el campo de [[Le-maitre-du-champ-aux-ivraies|otro]]. El dueño dice a sus servidores: «*Un hombre* ekhthros *hizo esto*» (*Mateo* 13:28).
 
 (*ekhthros* / ἐχθρός) viene de *ekhthos*, el odio. La palabra funciona en los dos sentidos: aquel a quien se odia, y aquel que odia. Los griegos lo distinguían del *polemios*, el adversario en la guerra. El *ekhthros* podía ser ==un antiguo amigo== del que uno se ha alejado.
 

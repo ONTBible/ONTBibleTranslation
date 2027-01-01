@@ -11,7 +11,7 @@
 
 ## The **Shém**
 
-(*Tappuaḥ* / תַּפֻּחַ). The name means “apple”, or “apple tree”. It is the tree of which a woman says, in the *Song of Songs*, that its fruit is sweet to her taste (*Song of Songs* 2:3).
+(*Tappuaḥ* / תַּפֻּחַ). The name means “apple”, or “apple tree”. It is the tree of which [[La-Shulammit|a woman]] says, in the *Song of Songs*, that its fruit is sweet to her taste (*Song of Songs* 2:3).
 
 ## The house of apples
 

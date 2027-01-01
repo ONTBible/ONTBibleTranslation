@@ -12,7 +12,7 @@
 
 «*Los* methuskomenoi, *de noche es cuando están borrachos*» (*1 Tesalonicenses* 5:7). La frase griega tiene dos verbos. Uno, *methuō*, dice que alguien está borracho. El otro, (*methuskomai* / μεθύσκομαι), dice que se pone así: emborracharse. En voz activa, es emborrachar a otro.
 
-Un servidor lo hace en ausencia de su amo. Piensa para sí que el amo tarda, empieza a golpear a los demás, «*a comer, a beber y a* methuskesthai» (*Lucas* 12:45).
+[[Le-serviteur-sage-ou-mauvais|Un servidor]] lo hace en ausencia de su amo. Piensa para sí que el amo tarda, empieza a golpear a los demás, «*a comer, a beber y a* methuskesthai» (*Lucas* 12:45).
 
 Los griegos decían también *methuskomai* del que se llena de comida. La carta a los Efesios opone justamente dos maneras de estar lleno: «*y no* methuskesthe *de vino, donde hay desenfreno, sino llénense de* **Řūaḥ**» (*Efesios* 5:18).
 

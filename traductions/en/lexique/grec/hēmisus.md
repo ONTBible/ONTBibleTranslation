@@ -14,7 +14,7 @@ Something is divided into two equal parts: each one is the half, (*hēmisus* / �
 
 Two men promise a half. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] swears to a girl who has just danced: “*Whatever you ask me, I will give it to you, up to* hēmisous *of my kingdom*” (*Mark* 6:23). [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]], for his part, gives: “*Look*, ta hēmisia *of my goods, Lord, I give to the poor*” (*Luke* 19:8).
 
-In Revelation, the word cuts time. Two dead men are left without a tomb for “*three days and* hēmisu” (*Revelation* 11:9).
+In Revelation, the word cuts time. [[Les-deux-temoins-de-la-vision|Two dead men]] are left without a tomb for “*three days and* hēmisu” (*Revelation* 11:9).
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*ḥătsī* / חֲצִי | *hēmisus* / ἥμισυς), “the half”, in 77 cases out of 90. The other thirteen stand for *maḥătsīth*, a word with the same meaning.
 

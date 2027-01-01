@@ -13,7 +13,7 @@ El combate terminó. Al vencido se le quitan las armas: son los (*skula* / σκ�
 
 La Septuaginta, la traducción griega de la Biblia hebrea, usa la palabra sobre todo, en 24 de los 33 usos comparados, para (*shālāl* / שָׁלָל | *skula* / σκῦλα), el botín.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de un hombre fuerte que guarda su patio, bien armado. Llega uno más fuerte, lo vence, «*le quita la armadura en la que confiaba y reparte sus* skula» (*Lucas* 11:22). Justo antes decía que él expulsa a los *daimonia*.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de [[L-homme-fort-que-l-on-lie|un hombre fuerte]] que guarda su patio, bien armado. Llega uno más fuerte, lo vence, «*le quita la armadura en la que confiaba y reparte sus* skula» (*Lucas* 11:22). Justo antes decía que él expulsa a los *daimonia*.
 
 ## Cómo lo sabemos
 

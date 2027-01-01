@@ -10,7 +10,7 @@
 
 In (*empaizō* / ἐμπαίζω) hört man *paizō*, „spielen“, das Verb für das Kind, das sich vergnügt. Das Griechische sagt *empaizō* sogar von jemandem, der sich im Tanz austobt. Wenn aber ein Mensch das Spielzeug ist, dann heißt es: ihn verspotten.
 
-Da ist der Spott der Leute, die vorbeikommen. Ein Mann legt das Fundament für einen Turm und kann nicht fertig bauen. Alle, die es sehen, „*fangen an zu* empaizein“: Dieser Mensch hat angefangen zu bauen und konnte es nicht zu Ende bringen (*Lukas* 14:29-30).
+Da ist der Spott der Leute, die vorbeikommen. [[L-homme-qui-batit-une-tour|Ein Mann]] legt das Fundament für einen Turm und kann nicht fertig bauen. Alle, die es sehen, „*fangen an zu* empaizein“: Dieser Mensch hat angefangen zu bauen und konnte es nicht zu Ende bringen (*Lukas* 14:29-30).
 
 ### Hereingelegt werden
 

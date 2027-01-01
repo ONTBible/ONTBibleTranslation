@@ -10,7 +10,7 @@
 
 Before clocks, the night is counted by ear. The (*alektorofōnia* / ἀλεκτοροφωνία) is the crowing of the cock: *alektōr*, “the cock”, and *fōnē*, “the voice”. The word means ==a time of night==, the third watch, between midnight and morning.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lists the four watches: the master of the house may come “*in the evening, or in the middle of the night, or at the* alektorofōnia, *or in the morning*” (*Mark* 13:35). So the doorkeeper has to stay awake from one end of the night to the other. No cock crows in this verse: it is telling the time.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lists the four watches: [[L-homme-parti-en-voyage|the master of the house]] may come “*in the evening, or in the middle of the night, or at the* alektorofōnia, *or in the morning*” (*Mark* 13:35). So [[Le-portier-qui-doit-veiller|the doorkeeper]] has to stay awake from one end of the night to the other. No cock crows in this verse: it is telling the time.
 
 ## How we know this
 

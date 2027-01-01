@@ -13,9 +13,9 @@ Aus feinem Leinen, gewebt aus der Faser, die *bussos* heißt: Das bedeutet (*bus
 
 ### Die beiden, die ihn tragen
 
-Alle fünf Stellen sind in der *Offenbarung*, und ==zwei Frauen sind damit bekleidet==. Die erste ist [[Bavel|Bāvèl]], „*die große Stadt, die in* bussinon *gekleidet war, in Purpur und Scharlach*“ (*Offenbarung* 18:16). Der Stoff gehört auch zu der Ladung, die ihre Händler nicht mehr verkaufen (*Offenbarung* 18:12).
+Alle fünf Stellen sind in der *Offenbarung*, und ==zwei Frauen sind damit bekleidet==. [[La-grande-prostituee|Die erste]] ist [[Bavel|Bāvèl]], „*die große Stadt, die in* bussinon *gekleidet war, in Purpur und Scharlach*“ (*Offenbarung* 18:16). Der Stoff gehört auch zu der Ladung, die ihre Händler nicht mehr verkaufen (*Offenbarung* 18:12).
 
-Die zweite ist die Frau des Lammes: „*Es wurde ihr gegeben, sich in* bussinon *zu kleiden, leuchtend und rein*“ (*Offenbarung* 19:8). Der Vers sagt, was dieser Stoff ist: die gerechten Taten der **qədōshīm**. Auch die Heere des **shāmayim** tragen ihn, weiß, auf weißen Pferden (*Offenbarung* 19:14).
+[[L-epouse-de-l-agneau|Die zweite]] ist die Frau des Lammes: „*Es wurde ihr gegeben, sich in* bussinon *zu kleiden, leuchtend und rein*“ (*Offenbarung* 19:8). Der Vers sagt, was dieser Stoff ist: die gerechten Taten der **qədōshīm**. Auch die Heere des **shāmayim** tragen ihn, weiß, auf weißen Pferden (*Offenbarung* 19:14).
 
 ## Woher wir das wissen
 

@@ -8,7 +8,7 @@
 
 What a thing costs, the money that will have to go into it: (*dapanē* / δαπάνη). The Greeks spoke of it in connection with horses, and the word sometimes went as far as extravagance.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is speaking to those who want to follow him: “*Which of you, if he wants to build a tower, does not first sit down to work out the* dapanēn, *to see if he has enough to finish?*” (*Luke* 14:28). ==Sit down, then count.== The man who has laid only the foundations makes those who see it laugh (*Luke* 14:29).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is speaking to those who want to follow him: “*Which of you, if he wants to build a tower, does not first sit down to work out the* dapanēn, *to see if he has enough to finish?*” (*Luke* 14:28). ==Sit down, then count.== [[L-homme-qui-batit-une-tour|The man who has laid only the foundations]] makes those who see it laugh (*Luke* 14:29).
 
 ## How we know this
 

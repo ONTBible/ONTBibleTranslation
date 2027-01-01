@@ -11,7 +11,7 @@
 
 “*Friend*, khrēson *me three loaves of bread*” (*Luke* 11:5). You ask for something you need, and that you will give back: this is (*kikhrēmi* / κίχρημι), to lend. The verb is probably related to *khraomai*, “to make use of”.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells the scene to his disciples. It is midnight. A man goes to his friend's house, because another friend has just arrived from a journey and he has nothing to set before him (*Luke* 11:6). The one who is in bed refuses at first to get up. But the other keeps asking, without shame, and he will get “*everything he needs*” (*Luke* 11:8).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells the scene to his disciples. It is midnight. [[L-ami-qui-demande-trois-pains|A man]] goes to [[L-ami-deja-couche|his friend]]'s house, because [[L-ami-arrive-de-voyage|another friend]] has just arrived from a journey and he has nothing to set before him (*Luke* 11:6). The one who is in bed refuses at first to get up. But the other keeps asking, without shame, and he will get “*everything he needs*” (*Luke* 11:8).
 
 ## How we know this
 

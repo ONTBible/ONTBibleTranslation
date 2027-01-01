@@ -14,7 +14,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt für
 
 Auch [[Kandake|Kandakē]], *basilissa* von [[Koush|Kūsh]], herrscht: Einer ihrer hohen Beamten verwaltet ihren ganzen Schatz (*Apostelgeschichte* 8:27).
 
-Die letzte spricht mit sich selbst, in ihrem **lév**. Es ist [[Bavel|Bāvèl]]: „*Ich throne,* basilissa, *ich bin keine Witwe, und Trauer werde ich nicht sehen*“ (*Offenbarung* 18:7).
+[[La-grande-prostituee|Die letzte]] spricht mit sich selbst, in ihrem **lév**. Es ist [[Bavel|Bāvèl]]: „*Ich throne,* basilissa, *ich bin keine Witwe, und Trauer werde ich nicht sehen*“ (*Offenbarung* 18:7).
 
 ## Woher wir das wissen
 

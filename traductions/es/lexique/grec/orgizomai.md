@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-El dueño de una casa ha preparado un banquete, y los invitados se excusan uno tras otro. El esclavo vuelve a contárselo. «*Entonces*, orgistheis, *el dueño de la casa le dijo a su esclavo: Sal enseguida*» (*Lucas* 14:21). Enfurecerse es (*orgizomai* / ὀργίζομαι).
+[[L-homme-au-grand-repas|El dueño de una casa]] ha preparado un banquete, y los invitados se excusan uno tras otro. [[Le-serviteur-du-grand-repas|El esclavo]] vuelve a contárselo. «*Entonces*, orgistheis, *el dueño de la casa le dijo a su esclavo: Sal enseguida*» (*Lucas* 14:21). Enfurecerse es (*orgizomai* / ὀργίζομαι).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo emplea sobre todo para (*ḥāřāh* / חָרָה | *orgizomai* / ὀργίζομαι), encenderse de ira, en 19 de los 32 usos comparados.
 

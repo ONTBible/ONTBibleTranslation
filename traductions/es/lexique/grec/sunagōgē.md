@@ -30,7 +30,7 @@ Allí se lee. En [[Antiokheia-de-Pisidia|Antiokheia de Pisidia]], después de la
 
 El primer sentido no ha desaparecido. Cuando «*la* sunagōgēs *se disolvió*», muchos siguieron a [[Shaʾul-de-Tarsos|Shāʾūl]] y a [[Barnabas]] (*Hechos de los Apóstoles* 13:43): son personas que se separan.
 
-La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] les dice «*la* sunagōgēn *de ustedes*» a unos discípulos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. En ella entra un hombre con anillo de oro, y un pobre con ropa sucia (*Santiago* 2:2). Reunión o sala, las dos cosas se entienden.
+La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] les dice «*la* sunagōgēn *de ustedes*» a unos discípulos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. En ella entra [[L-homme-a-l-anneau-d-or|un hombre con anillo de oro]], y [[Le-pauvre-qu-on-laisse-debout|un pobre]] con ropa sucia (*Santiago* 2:2). Reunión o sala, las dos cosas se entienden.
 
 El *Apocalipsis* se sirve de ella para una acusación. Unas personas «*se llaman* [[Ioudaioi|Yəhūdīm]] *y no lo son*»: las nombra «sunagōgē *de* **ha-sātān**» (*Apocalipsis* 2:9). Apunta a esas personas, en [[Smurna]], y no a las sinagogas en general. La carta a otra ciudad, [[Filadelfeia]], repite la misma expresión (*Apocalipsis* 3:9).
 

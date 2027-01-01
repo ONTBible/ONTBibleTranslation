@@ -24,7 +24,7 @@ From the **Shəʾōl** — the Greek says *hadēs*, the word by which the Septua
 
 ## What the story does with the name
 
-==Of all the characters that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] invents in his parables, he alone has a name.== [[ʾAvraham|ʾAvřāhām]] is named too, but the listeners already knew him. The rich man has none: the text calls him only *plousios*, the rich man. The poor man has his own, and it is this one — ==**ʾÉl** has helped==. He does not say a word in the whole story. The story does not comment on his name: it gives it, and gives it only to him.
+==Of all the characters that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] invents in his parables, he alone has a name.== [[ʾAvraham|ʾAvřāhām]] is named too, but the listeners already knew him. [[Le-riche-a-la-porte-d-ʾElʿazar|The rich man]] has none in most manuscripts: the text calls him only *plousios*, the rich man. The poor man has his own, and it is this one — ==**ʾÉl** has helped==. He does not say a word in the whole story. The story does not comment on his name: it gives it, and gives it only to him.
 
 ## In Greek
 

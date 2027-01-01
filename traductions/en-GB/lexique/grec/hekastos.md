@@ -23,7 +23,7 @@ This way of speaking passes into the Greek of the letters. “*Speak the truth,*
 
 ### To each his share
 
-The word is good for sharing out. A man who is leaving on a journey shares out the work among his servants, “*to* hekastō *his work*” (*Mark* 13:34). With a crowd to feed, [[Filippos-l-un-des-Douze|Filippos]] reckons that two hundred denarii of bread are not enough “*for* hekastos *to receive a little*” (*John* 6:7). And when tongues as of fire divide up, one comes to rest “*on* hena hekaston *of them*” (*Acts of the Apostles* 2:3). *Hena*, “a single one”, strengthens the word: on each one, without exception.
+The word is good for sharing out. [[L-homme-parti-en-voyage|A man who is leaving on a journey]] shares out the work among his servants, “*to* hekastō *his work*” (*Mark* 13:34). With a crowd to feed, [[Filippos-l-un-des-Douze|Filippos]] reckons that two hundred denarii of bread are not enough “*for* hekastos *to receive a little*” (*John* 6:7). And when tongues as of fire divide up, one comes to rest “*on* hena hekaston *of them*” (*Acts of the Apostles* 2:3). *Hena*, “a single one”, strengthens the word: on each one, without exception.
 
 The first letter to the Corinthians uses it twenty-two times, more than any other book. In it [[Shaʾul-de-Tarsos|Shāʾūl]] first reproaches the community for having split up: “hekastos *of you says, I belong to* [[Shaʾul-de-Tarsos|Shāʾūl]], *I* to [[Apollos|Apollōs]]” (*1 Corinthians* 1:12). Farther on, he uses it for a gift: “*to* hekastō *is given the manifestation of the* **Řūaḥ**, *with a view to what is useful*” (*1 Corinthians* 12:7).
 

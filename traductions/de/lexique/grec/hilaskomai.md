@@ -13,7 +13,7 @@ Ein Grieche fürchtet, dass ein Gott zornig ist. Er gießt Wein aus, opfert ein 
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, dreht das Verb um. Oft wird **YHWH** sein Subjekt: Er selbst zeigt sich wohlgesinnt. Das Wort gibt mehrmals das hebräische *sālaḥ* wieder, „verzeihen“, wie in *Psalmen* 25:11, und manchmal *kippèř*, das Verb der Sühne.
 
-In einem Gleichnis bleibt ein Steuereintreiber in einiger Entfernung stehen, schlägt sich an die Brust und sagt: „**ʾĔlohīm**, hilasthēti *mir, dem, der das Ziel verfehlt*“ (*Lukas* 18:13).
+In einem Gleichnis bleibt [[Le-collecteur-d-impots-qui-prie-au-Temple|ein Steuereintreiber]] in einiger Entfernung stehen, schlägt sich an die Brust und sagt: „**ʾĔlohīm**, hilasthēti *mir, dem, der das Ziel verfehlt*“ (*Lukas* 18:13).
 
 Im Brief an die Hebräer stehen die Verfehlungen selbst hinter dem Verb: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] musste seinen Brüdern in allem ähnlich werden, um ein zuverlässiger **kohén gādōl** zu sein und „*die* **ḥattāʾth** *des Volkes zu* hilaskesthai“ (*Hebräer* 2:17). Die einen verstehen „sie auslöschen“, die anderen „**ʾĔlohīm** ihretwegen günstig stimmen“. Der Vers entscheidet es nicht.
 

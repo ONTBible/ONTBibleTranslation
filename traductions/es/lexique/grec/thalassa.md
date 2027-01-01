@@ -27,7 +27,7 @@ Una noche de tempestad, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le habla como a una p
 
 ### El mar de vidrio
 
-El *Apocalipsis* usa la palabra más que ningún otro libro, veintiséis veces. Del mar sube una bestia (13:1). El mar devuelve a sus muertos (20:13). Delante del trono se extiende «*como una* thalassa *de vidrio*» (*Apocalipsis* 4:6), semejante al cristal. En la casa que construye [[Shelomoh|Shəlomoh]], el hebreo llama *yām* a la gran pila de metal (*1 Reyes* 7:23), y aquí se puede pensar en ella.
+El *Apocalipsis* usa la palabra más que ningún otro libro, veintiséis veces. Del mar sube [[Le-huitieme-roi-de-la-vision|una bestia]] (13:1). El mar devuelve a sus muertos (20:13). Delante del trono se extiende «*como una* thalassa *de vidrio*» (*Apocalipsis* 4:6), semejante al cristal. En la casa que construye [[Shelomoh|Shəlomoh]], el hebreo llama *yām* a la gran pila de metal (*1 Reyes* 7:23), y aquí se puede pensar en ella.
 
 Después vienen un **shāmayim** nuevo y una **ʾèřèts** nueva, «*y la* thalassa *ya no existe*» (*Apocalipsis* 21:1). El texto no dice por qué.
 

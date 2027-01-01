@@ -32,7 +32,7 @@ In den deutschen Bibeln heißt er „der Satan“. Der Artikel ist also da, und 
 
 Im Hebräischen wiegt der Artikel mehr. Von 27 Stellen tragen ihn 17: *ha-*, „der“. Sie stehen alle in zwei Texten, *Ijob* 1 und 2, und *Sacharja* 3. Vor einem Eigennamen steht im Hebräischen gewöhnlich kein Artikel. Hier steht einer, also ist es ==eine Aufgabe und kein Name==: „==der== Gegner“, so wie man „der Ankläger“ oder „der Gerichtsschreiber“ sagt. Gemeint ist der, der diese Rolle gerade hat.
 
-*Sacharja* 3:1 zeigt sie bei der Arbeit. Der **kohén** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] steht vor dem **malʾākh** von **YHWH**, und *ha-sātān* steht zu seiner Rechten, „*um ihn anzuklagen*“ (*lə-sitnō*). Auch in einem Psalm steht ein *sātān* an dieser Stelle, rechts neben einem Mann (*Psalmen* 109:6). ==So geht es bei einem Gericht zu.==
+*Sacharja* 3:1 zeigt sie bei der Arbeit. Der **kohén** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] steht vor dem **malʾākh** von **YHWH**, und *ha-sātān* steht zu seiner Rechten, „*um ihn anzuklagen*“ (*lə-sitnō*). Auch in einem Psalm steht ein *sātān* an dieser Stelle, rechts neben [[L-accuse-du-psaume-109|einem Mann]] (*Psalmen* 109:6). ==So geht es bei einem Gericht zu.==
 
 ## Wenn das Wort zum Namen wird
 

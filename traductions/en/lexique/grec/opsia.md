@@ -10,7 +10,7 @@ Evening. (*opsia* / ὀψία) was at first an adjective, “late”; the word *
 
 ### “When evening had come”
 
-The word serves to give a scene its time, twelve times out of fourteen in a short formula: *opsias genomenēs*, “when evening had come”. That is when many people tormented by *daimonia* are brought to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 8:16). In a parable, the owner of the vineyard has his workers paid (*Matthew* 20:8). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is at table with the Twelve (*Matthew* 26:20).
+The word serves to give a scene its time, twelve times out of fourteen in a short formula: *opsias genomenēs*, “when evening had come”. That is when many people tormented by *daimonia* are brought to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 8:16). In a parable, [[Le-maitre-de-la-vigne-aux-ouvriers|the owner of the vineyard]] has his workers paid (*Matthew* 20:8). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is at table with the Twelve (*Matthew* 26:20).
 
 ### An evening that lasts
 

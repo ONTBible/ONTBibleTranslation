@@ -16,9 +16,9 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it 8 times out o
 
 ### Not having any
 
-A **řūaḥ** driven out of a man wanders through waterless places. It looks for *anapausis* and does not find any (*Matthew* 12:43).
+A **řūaḥ** driven out of [[L-homme-ou-l-esprit-revient|a man]] wanders through waterless places. It looks for *anapausis* and does not find any (*Matthew* 12:43).
 
-Revelation twice writes almost the same sentence: “*they have no* anapausis *day or night*”. The first time, it is about the four living beings, who repeat “**qādōsh**” without stopping before the throne (*Revelation* 4:8). The second time, it is about those who worship the beast (*Revelation* 14:11). The words are the same; on one side is praise, on the other torment.
+Revelation twice writes almost the same sentence: “*they have no* anapausis *day or night*”. The first time, it is about the four living beings, who repeat “**qādōsh**” without stopping before the throne (*Revelation* 4:8). The second time, it is about those who worship [[Le-huitieme-roi-de-la-vision|the beast]] (*Revelation* 14:11). The words are the same; on one side is praise, on the other torment.
 
 ## How we know this
 

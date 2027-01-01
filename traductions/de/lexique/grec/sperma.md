@@ -11,7 +11,7 @@
 
 ### Das Korn und die Kinder
 
-Ein Mann sät „*guten* sperma *auf sein Feld*“ (*Matthäus* 13:24). Der (*sperma* / σπέρμα) ist das, was man sät, vom Verb *speirō*. Im Griechischen heißt so das Saatkorn, der Samen des Mannes und auch, wer daraus geboren wird: die Nachkommen.
+[[Le-maitre-du-champ-aux-ivraies|Ein Mann]] sät „*guten* sperma *auf sein Feld*“ (*Matthäus* 13:24). Der (*sperma* / σπέρμα) ist das, was man sät, vom Verb *speirō*. Im Griechischen heißt so das Saatkorn, der Samen des Mannes und auch, wer daraus geboren wird: die Nachkommen.
 
 ### Das Wort des Versprechens
 

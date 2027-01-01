@@ -11,7 +11,7 @@
 
 ### Zu sich kommen lassen
 
-Ein Herr lässt seinen Knecht kommen, und der Knecht muss sich für das verantworten, was er getan hat (*Matthäus* 18:32). Jemanden zu sich rufen, das ist (*proskaleomai* / προσκαλέομαι), aus *pros*, „zu … hin“, und *kaleō*, „rufen“. Die Form des Verbs zeigt, dass der Rufende es für sich selbst tut. Bei den Griechen ruft man so jemanden zu Hilfe, und ein Ankläger lädt so seinen Gegner vor Gericht.
+[[Le-roi-qui-regle-ses-comptes|Ein Herr]] lässt [[Le-serviteur-sans-pitie|seinen Knecht]] kommen, und der Knecht muss sich für das verantworten, was er getan hat (*Matthäus* 18:32). Jemanden zu sich rufen, das ist (*proskaleomai* / προσκαλέομαι), aus *pros*, „zu … hin“, und *kaleō*, „rufen“. Die Form des Verbs zeigt, dass der Rufende es für sich selbst tut. Bei den Griechen ruft man so jemanden zu Hilfe, und ein Ankläger lädt so seinen Gegner vor Gericht.
 
 ### Die Zwölf, die Menge, die Ältesten
 

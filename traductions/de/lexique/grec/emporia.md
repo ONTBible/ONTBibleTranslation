@@ -10,7 +10,7 @@
 
 Beladene Schiffe, Einkäufe in der Ferne: Die (*emporia* / ἐμπορία) ist der Handel, bei vielen griechischen Autoren zuerst der Handel über das Meer. Das Wort steht auch für ein einzelnes Geschäft und für die Ware selbst.
 
-Im Gleichnis von der Hochzeit ist alles bereit, und der König lässt seine Gäste rufen. Sie kümmern sich nicht darum und gehen weg, „*der eine auf seinen eigenen Acker, der andere zu seiner* emporia“ (*Matthäus* 22:5). Eine andere Entschuldigung nennt der Satz nicht.
+Im Gleichnis von der Hochzeit ist alles bereit, und [[Le-roi-des-noces|der König]] lässt seine Gäste rufen. Sie kümmern sich nicht darum und gehen weg, „*der eine auf seinen eigenen Acker, der andere zu seiner* emporia“ (*Matthäus* 22:5). Eine andere Entschuldigung nennt der Satz nicht.
 
 ## Woher wir das wissen
 

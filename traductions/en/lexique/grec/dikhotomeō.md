@@ -10,7 +10,7 @@
 
 Greek geometers use (*dikhotomeō* / διχοτομέω) for a line that is cut in two. *Dikha*, “in two”, and *temnō*, “to cut”: our word “dichotomy” belongs to the same family.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] puts it in a story about a servant. The man is in charge of the house. His master is slow to return, so he beats the others, he eats and he gets drunk. The master comes back on a day the servant does not expect, “*and he will* dikhotomēsei *him, and will put his share with those who do not trust*” (*Luke* 12:46). *Matthew* 24:51 says the same thing, with “*the hypocrites*” at the end.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] puts it in a story about a servant. [[Le-serviteur-sage-ou-mauvais|The man]] is in charge of the house. His master is slow to return, so he beats the others, he eats and he gets drunk. The master comes back on a day the servant does not expect, “*and he will* dikhotomēsei *him, and will put his share with those who do not trust*” (*Luke* 12:46). *Matthew* 24:51 says the same thing, with “*the hypocrites*” at the end.
 
 Should we picture a body cut in two? Greek also knows a broader meaning, to punish with the utmost severity, and some have thought of a terrible whipping. The verse does not decide. In *Luke*, the next sentence does speak of blows: the servant who knew and did nothing will receive many of them (*Luke* 12:47).
 

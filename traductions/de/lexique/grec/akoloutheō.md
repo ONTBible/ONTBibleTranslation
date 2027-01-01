@@ -29,7 +29,7 @@ Eine dieser fünf Stellen erinnert stark an die Szene mit den Netzen. [[ʾElisha
 
 ### Was ohne Beine folgt
 
-Das Verb gilt auch für das, was keine Schritte macht. Der Reiter namens Tod rückt vor, „*und der* **shəʾōl** *folgte ihm*“ (*Offenbarung* 6:8). Die sterben, ruhen sich aus von ihren Mühen, „*denn ihre Werke folgen ihnen*“ (*Offenbarung* 14:13). [[Shaʾul-de-Tarsos|Shāʾūl]] spricht sogar von einem Felsen, der dem Volk in der Wüste „*folgte*“ und ihm zu trinken gab (*1. Korinther* 10:4).
+Das Verb gilt auch für das, was keine Schritte macht. [[Le-cavalier-au-cheval-verdatre|Der Reiter namens Tod]] rückt vor, „*und der* **shəʾōl** *folgte ihm*“ (*Offenbarung* 6:8). Die sterben, ruhen sich aus von ihren Mühen, „*denn ihre Werke folgen ihnen*“ (*Offenbarung* 14:13). [[Shaʾul-de-Tarsos|Shāʾūl]] spricht sogar von einem Felsen, der dem Volk in der Wüste „*folgte*“ und ihm zu trinken gab (*1. Korinther* 10:4).
 
 ## Woher wir das wissen
 

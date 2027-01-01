@@ -20,7 +20,7 @@ La mayoría de las veces, la palabra sirve para nombrar un lugar, el [[Mont-des-
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le habla a alguien de los **gōyim** como a una rama silvestre, injertada entre las demás: ahora tiene parte «*en la raíz, en la grasa de la* elaia» (*Romanos* 11:17). Las ramas naturales son las de [[Yisraʾel|YisřāʾÉl]]. ==No es él quien sostiene la raíz: es la raíz la que lo sostiene a él== (*Romanos* 11:18).
 
-En el *Apocalipsis*, dos testigos reciben el nombre de «*las dos* elaiai *y los dos candelabros*» que están de pie ante el Señor de la **ʾèřèts** (*Apocalipsis* 11:4). [[Zekharyah-le-naviʾ|ZəkhařYāh]] había visto dos olivos, uno a cada lado de un candelabro de oro (*Zacarías* 4:3).
+En el *Apocalipsis*, [[Les-deux-temoins-de-la-vision|dos testigos]] reciben el nombre de «*las dos* elaiai *y los dos candelabros*» que están de pie ante el Señor de la **ʾèřèts** (*Apocalipsis* 11:4). [[Zekharyah-le-naviʾ|ZəkhařYāh]] había visto dos olivos, uno a cada lado de un candelabro de oro (*Zacarías* 4:3).
 
 ## Cómo lo sabemos
 

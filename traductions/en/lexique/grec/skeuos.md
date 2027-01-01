@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A jar, a plow, a saddle, a piece of baggage: Greek has a single word for any object that serves a purpose, (*skeuos* / σκεῦος). In the plural, it means the belongings of a house. To plunder them, says [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], you must first tie up the strong man who owns them (*Mark* 3:27).
+A jar, a plow, a saddle, a piece of baggage: Greek has a single word for any object that serves a purpose, (*skeuos* / σκεῦος). In the plural, it means the belongings of a house. To plunder them, says [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], you must first tie up [[L-homme-fort-que-l-on-lie|the strong man]] who owns them (*Mark* 3:27).
 
 “Vessel” is therefore often too narrow. The *skeuos* full of vinegar, near [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] on the cross, is indeed a container (*John* 19:29). But [[Kefaʾ|Kéfāʾ]] also sees coming down from the **shāmayim** “*a* skeuos *like a great sheet*” (*Acts of the Apostles* 10:11).
 

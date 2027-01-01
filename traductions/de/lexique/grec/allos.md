@@ -10,7 +10,7 @@
 
 ### Noch einer
 
-Ein Sämann streut seine Körner aus. Ein Teil fällt an den Weg. Dann „*fiel* allo *auf den steinigen Boden*“ (*Markus* 4:5). Es sind wieder Körner, die gleichen, nur eben ein weiterer Teil. Das ist die gewöhnliche Arbeit von (*allos* / ἄλλος), „anderer“: Eines hat man genannt, nun zählt man ein neues dazu.
+[[Le-semeur|Ein Sämann]] streut seine Körner aus. Ein Teil fällt an den Weg. Dann „*fiel* allo *auf den steinigen Boden*“ (*Markus* 4:5). Es sind wieder Körner, die gleichen, nur eben ein weiterer Teil. Das ist die gewöhnliche Arbeit von (*allos* / ἄλλος), „anderer“: Eines hat man genannt, nun zählt man ein neues dazu.
 
 Es steht bei einem Nomen oder allein. Die Besucher aus dem Osten kehren „*auf einem* allē *Weg*“ zurück (*Matthäus* 2:12). Ein Kranker am Rand des Beckens erklärt, dass er niemanden hat: „*Während ich hingehe, steigt ein* allos *vor mir hinab*“ (*Johannes* 5:7). Mit dem Artikel schließt „der andere“ die Reihe ab: Schlägt dich jemand auf die rechte Wange, „*dann halte ihm auch* tēn allēn *hin*“ (*Matthäus* 5:39).
 

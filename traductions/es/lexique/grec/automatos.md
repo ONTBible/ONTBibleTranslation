@@ -14,7 +14,7 @@ En los viejos poemas griegos, las puertas del Olimpo se abren solas, y los tríp
 
 [[Kefaʾ|Kéfāʾ]] sale de la cárcel detrás de un **malʾākh**. Llegan a la puerta de hierro que da a la ciudad, «*y se les abrió,* automatē» (*Hechos de los Apóstoles* 12:10).
 
-El otro uso es más tranquilo. Un hombre echó la semilla. Duerme, se levanta, y no sabe cómo brota. «Automatē, *la tierra da fruto: primero la hierba, luego la espiga, luego el trigo lleno en la espiga*» (*Marcos* 4:28). «Automático» haría pensar en una máquina. ==Aquí, la que trabaja es la tierra.==
+El otro uso es más tranquilo. [[L-homme-qui-seme-et-qui-dort|Un hombre]] echó la semilla. Duerme, se levanta, y no sabe cómo brota. «Automatē, *la tierra da fruto: primero la hierba, luego la espiga, luego el trigo lleno en la espiga*» (*Marcos* 4:28). «Automático» haría pensar en una máquina. ==Aquí, la que trabaja es la tierra.==
 
 La Septuaginta, la traducción griega de la Biblia hebrea, emplea poco esta palabra: solo se han podido comparar dos usos. En los dos, el hebreo tiene (*sāfīaḥ* / סָפִיחַ), lo que vuelve a brotar solo después de la cosecha (*Levítico* 25:11; *2 Reyes* 19:29).
 

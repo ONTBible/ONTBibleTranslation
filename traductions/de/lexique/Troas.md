@@ -15,7 +15,7 @@
 
 Trōas ist ein Hafen an der Westküste von Kleinasien, der heutigen Türkei. Gegenüber, auf der anderen Seite des Meeres, beginnt [[Makedonia]].
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] kommt dort an und weiß nicht, wohin er danach gehen soll. In der Nacht sieht er einen Mann aus [[Makedonia]], der dasteht und ihn anfleht: „*Komm herüber nach [[Makedonia]], komm uns zu Hilfe*“ (*Apostelgeschichte* 16:9). Sofort nehmen sie ein Schiff.
+[[Shaʾul-de-Tarsos|Shāʾūl]] kommt dort an und weiß nicht, wohin er danach gehen soll. In der Nacht sieht er [[Le-Makedon-vu-en-vision|einen Mann]] aus [[Makedonia]], der dasteht und ihn anfleht: „*Komm herüber nach [[Makedonia]], komm uns zu Hilfe*“ (*Apostelgeschichte* 16:9). Sofort nehmen sie ein Schiff.
 
 ## Das Fenster im dritten Stock
 

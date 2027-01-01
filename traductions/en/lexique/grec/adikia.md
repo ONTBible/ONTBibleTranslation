@@ -8,7 +8,7 @@
 
 ### What is not right
 
-A judge cares about no one and keeps a widow waiting. *Luke* calls him “*the judge of* adikia” (*Luke* 18:6). A steward has rigged the accounts: he is “*the steward of* adikia” (*Luke* 16:8). The word (*adikia* / ἀδικία) names what goes against the right, *dikē*. At the races, the Greeks used it for a foul.
+[[Le-juge-sans-crainte|A judge]] cares about no one and keeps [[La-veuve-qui-insiste|a widow]] waiting. *Luke* calls him “*the judge of* adikia” (*Luke* 18:6). [[L-intendant-habile|A steward]] has rigged the accounts: he is “*the steward of* adikia” (*Luke* 16:8). The word (*adikia* / ἀδικία) names what goes against the right, *dikē*. At the races, the Greeks used it for a foul.
 
 ### Under the Greek, a weight
 

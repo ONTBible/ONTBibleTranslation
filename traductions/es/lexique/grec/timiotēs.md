@@ -10,7 +10,7 @@
 
 Un cargamento de oro, de perlas, de púrpura y de madera rara vale mucho. Ese valor es la (*timiotēs* / τιμιότης), de *timios*, «precioso». En griego, la palabra puede nombrar tanto la dignidad de alguien como el precio de una cosa.
 
-Aquí, es el precio. La gran ciudad arde, y los marineros se quedan a lo lejos. Lanzan ayes sobre ella, «*en la que se enriquecieron todos los que tienen barcos en el mar, gracias a su* timiotētos» (*Apocalipsis* 18:19). Se puede traducir «opulencia». Justo antes, la lista de lo que ella compraba va del oro al ganado, y termina con vidas humanas (*Apocalipsis* 18:12-13).
+Aquí, es el precio. [[La-grande-prostituee|La gran ciudad]] arde, y los marineros se quedan a lo lejos. Lanzan ayes sobre ella, «*en la que se enriquecieron todos los que tienen barcos en el mar, gracias a su* timiotētos» (*Apocalipsis* 18:19). Se puede traducir «opulencia». Justo antes, la lista de lo que ella compraba va del oro al ganado, y termina con vidas humanas (*Apocalipsis* 18:12-13).
 
 ## Cómo lo sabemos
 

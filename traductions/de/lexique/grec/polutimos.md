@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Kaufmann sucht schöne Perlen. Er findet eine, eine einzige, (*polutimos* / πολύτιμος). Er geht hin, verkauft „*alles, was er hatte*“, und kauft sie (*Matthäus* 13:46).
+[[Le-marchand-de-perles|Ein Kaufmann]] sucht schöne Perlen. Er findet eine, eine einzige, (*polutimos* / πολύτιμος). Er geht hin, verkauft „*alles, was er hatte*“, und kauft sie (*Matthäus* 13:46).
 
 In diesem Wort steckt *timē*, und das heißt ==Preis und Ehre==. Die Griechen nennen *polutimoi* ihre Götter, „hochgeehrt“, und auch das, was teuer ist. Das verwandte *polutelēs* spricht vom Aufwand; dieses Wort behält den Gedanken der Wertschätzung.
 

@@ -25,7 +25,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, eligió esta palabra 
 
 En griego como en hebreo, la palabra puede designar también a alguien, a una persona. «*Aflicción y angustia sobre toda* psukhēn *de hombre que hace el mal*» (*Romanos* 2:9), es decir, sobre cada uno.
 
-La *psukhē* es también lo que desea, se turba o se alegra. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] dice: «*Mi* psukhē *proclama grande al Señor*» (*Lucas* 1:46). Un rico le habla a la suya y la invita al descanso: «*come, bebe, alégrate*» (*Lucas* 12:19). Esa misma noche se la reclaman. Así, en dos versículos, la palabra pasa del apetito a la vida.
+La *psukhē* es también lo que desea, se turba o se alegra. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] dice: «*Mi* psukhē *proclama grande al Señor*» (*Lucas* 1:46). [[Le-riche-aux-greniers|Un rico]] le habla a la suya y la invita al descanso: «*come, bebe, alégrate*» (*Lucas* 12:19). Esa misma noche se la reclaman. Así, en dos versículos, la palabra pasa del apetito a la vida.
 
 ### Ponerla
 

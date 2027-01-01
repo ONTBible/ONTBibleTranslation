@@ -51,7 +51,7 @@ The Bible says this word for the first time in the mouth of a man who is boastin
 [[Lamekh-fils-de-Metoushael|Lèmèkh]] calls his two **nāshīm**, [[ʿĀdāh]] and [[Tsillāh]], and tells them to listen (*Genesis* 4:23). His song is built the way Hebrew poems are: the same sentence twice, and the second time ==it goes up a step==.
 
 > “*I have killed* [[L-homme-tue-par-Lamekh|an]] **ʾīsh** *for my wound,*
-> *and a* yèlèd *for my bruise.*”
+> *and a* [[Le-jeune-homme-tue-par-Lamekh|yèlèd]] *for my bruise.*”
 
 The second line has to go further, and it does so with this word. The injury seems ==smaller==, a bruise and not a wound, and the one he killed for it is ==younger==. ==The disproportion is in the words before it is in the story==, and he is the one who puts it there.
 

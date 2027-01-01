@@ -13,11 +13,11 @@ Dinero, oro, bienes amontonados: es el (*ploutos* / πλοῦτος), la riqueza
 
 ### Bajo la palabra, dos riquezas hebreas
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, 26 de los 46 usos comparados traducen (*ʿoshèř* / עֹשֶׁר | *ploutos* / πλοῦτος), la riqueza. Nueve veces, el hebreo tiene *ḥayil*, una palabra que dice primero la fuerza: la de un ejército, y luego la que dan los bienes.
+En la Septuaginta, la traducción griega de la Biblia hebrea, 26 de los 46 usos comparados traducen (*ʿoshèř* / עֹשֶׁר | *ploutos* / πλοῦτος), la riqueza. Nueve veces, el hebreo tiene **ḥayil**, una palabra que dice primero la fuerza: la de un ejército, y luego la que dan los bienes.
 
 ### Las zarzas
 
-En la explicación de la parábola del sembrador, una parte del grano cae entre los espinos. Lo que ahoga la palabra son las preocupaciones «*y el engaño del* ploutos» (*Mateo* 13:22). La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] les dice a los ricos: «*su* ploutos *se ha podrido*» (*Santiago* 5:2).
+En la explicación de la parábola del [[Le-semeur|sembrador]], una parte del grano cae entre los espinos. Lo que ahoga la palabra son las preocupaciones «*y el engaño del* ploutos» (*Mateo* 13:22). La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] les dice a los ricos: «*su* ploutos *se ha podrido*» (*Santiago* 5:2).
 
 ### Una profundidad
 

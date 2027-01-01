@@ -8,7 +8,7 @@
 
 La multitud acaba de comer. «*Enseguida* ēnankasen *a los discípulos a subir a la barca*» (*Mateo* 14:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] los obliga, y el relato no dice por qué. (*anankazō* / ἀναγκάζω) es no dejar elección.
 
-==El medio puede ser la fuerza, o solo la insistencia.== Los griegos lo dicen de la tortura, y también de un argumento al que no se puede responder nada. En la parábola del banquete, el amo envía a su servidor a buscar a la gente de los caminos: «anankason *a entrar, para que mi casa se llene*» (*Lucas* 14:23). Un solo servidor no arrastra a una multitud. Se oye más bien una invitación que no afloja.
+==El medio puede ser la fuerza, o solo la insistencia.== Los griegos lo dicen de la tortura, y también de un argumento al que no se puede responder nada. En la parábola del banquete, [[L-homme-au-grand-repas|el amo]] envía a [[Le-serviteur-du-grand-repas|su servidor]] a buscar a la gente de los caminos: «anankason *a entrar, para que mi casa se llene*» (*Lucas* 14:23). Un solo servidor no arrastra a una multitud. Se oye más bien una invitación que no afloja.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], en cambio, conoció la versión dura. Castigaba a los discípulos en las sinagogas y los «*obligaba a blasfemar*» (*Hechos de los Apóstoles* 26:11). El tiempo del verbo puede decir que lo hacía a menudo, o que lo intentaba. Nada indica si cedieron.
 

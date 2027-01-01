@@ -16,7 +16,7 @@ So *men* and *de* go in pairs. They are often explained as “on the one hand…
 
 ### Dividing up a crowd
 
-The pair serves to sort people out. About [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], opinions are divided: “*some,* men, *said: He is good. Others said: No, he is leading the crowd astray*” (*John* 7:12). In [[Korinthos]], each one lines up behind a name: “*I,* men, *belong to* [[Shaʾul-de-Tarsos|Shāʾūl]]; *I, to* [[Apollos|Apollōs]]; *I, to* [[Kefaʾ|Kéfāʾ]]; *I, to the Anointed One*” (*1 Corinthians* 1:12). The first has *men*, all the ones that follow have *de*. In the parable of the sower, the grain yields “*one,* men, *a hundred, another sixty, another thirty*” (*Matthew* 13:8).
+The pair serves to sort people out. About [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], opinions are divided: “*some,* men, *said: He is good. Others said: No, he is leading the crowd astray*” (*John* 7:12). In [[Korinthos]], each one lines up behind a name: “*I,* men, *belong to* [[Shaʾul-de-Tarsos|Shāʾūl]]; *I, to* [[Apollos|Apollōs]]; *I, to* [[Kefaʾ|Kéfāʾ]]; *I, to the Anointed One*” (*1 Corinthians* 1:12). The first has *men*, all the ones that follow have *de*. In the parable of the [[Le-semeur|sower]], the grain yields “*one,* men, *a hundred, another sixty, another thirty*” (*Matthew* 13:8).
 
 ### When the rest does not come
 

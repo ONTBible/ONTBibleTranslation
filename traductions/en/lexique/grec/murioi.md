@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A servant owes his king “muriōn *talents*” (*Matthew* 18:24). He promises to pay it all back, and the king cancels his debt. Outside, he grabs by the throat a companion who owes him a hundred denarii (18:28).
+[[Le-serviteur-sans-pitie|A servant]] owes [[Le-roi-qui-regle-ses-comptes|his king]] “muriōn *talents*” (*Matthew* 18:24). He promises to pay it all back, and the king cancels his debt. Outside, he grabs by the throat [[Le-compagnon-qui-doit-cent-deniers|a companion]] who owes him a hundred denarii (18:28).
 
 In the plural, (*murioi* / μύριοι) is the number ten thousand. In the singular, the adjective means “countless”. The two meanings touch: the number is round, and very large.
 

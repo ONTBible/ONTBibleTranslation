@@ -8,7 +8,7 @@
 
 A ship moves forward, and an island comes up over the horizon. The Greek of *Acts of the Apostles* then says that the travelers “made it appear”. That is (*anafainō* / ἀναφαίνω), “to bring to light”, the verb that is also used for making wood blaze up. The companion of [[Shaʾul-de-Tarsos|Shāʾūl]] tells of the crossing in these words: “*having made* [[Kupros]] *appear and having left it on our left, we were sailing toward Syria*” (*Acts of the Apostles* 21:3). We would say: having come within sight of the island.
 
-The other use is in the passive, “to be made visible”. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is coming near [[Yerushalayim|Yəřūshālayim]], and those who are listening to him think “*that the reign of* **ʾĔlohīm** *is going to appear at any moment*” (*Luke* 19:11). They are watching for it, as you watch for a coast. He answers them with a parable in which a man goes far away before he comes back as king.
+The other use is in the passive, “to be made visible”. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is coming near [[Yerushalayim|Yəřūshālayim]], and those who are listening to him think “*that the reign of* **ʾĔlohīm** *is going to appear at any moment*” (*Luke* 19:11). They are watching for it, as you watch for a coast. He answers them with a parable in which [[L-homme-bien-ne-qui-va-chercher-un-royaume|a man]] goes far away before he comes back as king.
 
 ## How we know this
 

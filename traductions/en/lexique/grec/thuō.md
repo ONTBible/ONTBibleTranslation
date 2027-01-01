@@ -21,7 +21,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, it mostly stands f
 
 ### For a son, for ʾĕlohīm
 
-A father gets his lost son back: “*Bring the fattened calf*, thusate, *let us eat and be glad*” (*Luke* 15:23). There is no altar in the story. In the same way, a voice says to [[Kefaʾ|Kéfāʾ]], in front of all sorts of animals: “thuson *and eat*” (*Acts of the Apostles* 10:13).
+[[Le-pere-des-deux-fils|A father]] gets [[Le-fils-qui-part-au-loin|his lost son]] back: “*Bring the fattened calf*, thusate, *let us eat and be glad*” (*Luke* 15:23). There is no altar in the story. In the same way, a voice says to [[Kefaʾ|Kéfāʾ]], in front of all sorts of animals: “thuson *and eat*” (*Acts of the Apostles* 10:13).
 
 In [[Lustra]], it is the other meaning. The crowd takes [[Barnabas]] and [[Shaʾul-de-Tarsos|Shāʾūl]] for **ʾĕlohīm** who have come down among human beings, and bulls are brought in order to *thuein* (*Acts of the Apostles* 14:13). The two men have a hard time stopping it (*Acts of the Apostles* 14:18).
 

@@ -14,7 +14,7 @@ In the Septuagint, it stands for two related words in the 24 uses compared: ten 
 
 Six of the seven uses add “of fire”. In the wilderness of [[Sinai|Sīnay]], a **malʾākh** lets himself be seen by [[Mosheh|Moshèh]] “*in the* flogi *of fire of a bush*” (*Acts of the Apostles* 7:30). Three times, *Revelation* describes a gaze this way: “*his eyes, like a* flox *of fire*” (*Revelation* 1:14).
 
-The only *flox* without these words is in a parable. A rich man, now dead, asks for a finger dipped in water to come and cool his tongue, “*for I am suffering in this* flogi” (*Luke* 16:24).
+The only *flox* without these words is in a parable. [[Le-riche-a-la-porte-d-ʾElʿazar|A rich man]], now dead, asks for a finger dipped in water to come and cool his tongue, “*for I am suffering in this* flogi” (*Luke* 16:24).
 
 ## How we know this
 

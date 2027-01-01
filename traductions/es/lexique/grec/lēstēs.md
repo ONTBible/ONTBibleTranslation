@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre baja de [[Yerushalayim|Yəřūshālayim]] a [[Yeriḥo|Yəřīḥō]] «*y cayó en manos de* lēstais». Lo despojan, lo muelen a golpes y lo dejan medio muerto (*Lucas* 10:30). El (*lēstēs* / λῃστής) es el bandido. Su nombre viene de una vieja palabra para el botín, y el griego lo daba también al pirata.
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Un hombre]] baja de [[Yerushalayim|Yəřūshālayim]] a [[Yeriḥo|Yəřīḥō]] «*y cayó en manos de* lēstais». Lo despojan, lo muelen a golpes y lo dejan medio muerto (*Lucas* 10:30). El (*lēstēs* / λῃστής) es el bandido. Su nombre viene de una vieja palabra para el botín, y el griego lo daba también al pirata.
 
 ### Ladrón o bandido
 

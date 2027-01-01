@@ -11,7 +11,7 @@
 
 ### Poner delante de alguien
 
-Un amigo llega de viaje en plena noche, y al que lo recibe ya no le queda pan: «*no tengo nada que* parathēsō» (*Lucas* 11:6), nada que servirle. El verbo (*paratithēmi* / παρατίθημι) está hecho de *para*, al lado, y de *tithēmi*, poner. Es la palabra de la comida: se ponen los platos al alcance de la mano.
+[[L-ami-arrive-de-voyage|Un amigo]] llega de viaje en plena noche, y al [[L-ami-qui-demande-trois-pains|que lo recibe]] ya no le queda pan: «*no tengo nada que* parathēsō» (*Lucas* 11:6), nada que servirle. El verbo (*paratithēmi* / παρατίθημι) está hecho de *para*, al lado, y de *tithēmi*, poner. Es la palabra de la comida: se ponen los platos al alcance de la mano.
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo usa sobre todo para (*sīm* / שִׂים | *paratithēmi* / παρατίθημι), el verbo hebreo que dice poner, colocar: 11 de los 16 usos comparados. Es lo que [[La-femme-de-ʿEn-Dor|la mujer de ʿÉn-Dōř]] le propone a [[Shaʾul-fils-de-Qish|Shāʾūl]]: ponerle delante un pedazo de pan (*1 Samuel* 28:22).
 

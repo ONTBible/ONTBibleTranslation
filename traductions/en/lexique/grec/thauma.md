@@ -8,7 +8,7 @@
 
 ## What the word says
 
-“*And when I saw her, I was amazed with a great* thauma” (*Revelation* 17:6). The speaker is looking at a woman drunk with the blood of the **qədōshīm**. The **malʾākh** asks him at once why he is amazed.
+“*And when I saw her, I was amazed with a great* thauma” (*Revelation* 17:6). The speaker is looking at [[La-grande-prostituee|a woman]] drunk with the blood of the **qədōshīm**. The **malʾākh** asks him at once why he is amazed.
 
 (*thauma* / θαῦμα) has two faces: the thing that amazes, and the amazement it causes. The Greeks said it of a giant or a hero. In the plural, it could also mean puppets, and the tricks of street performers.
 

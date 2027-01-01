@@ -10,7 +10,7 @@
 
 Un hombre come garbanzos y se atraganta. Otro se ahoga en el agua. Una planta sofoca a su vecina. El griego dice las tres cosas con (*apopnigō* / ἀποπνίγω): ==el aire ya no pasa==, por la garganta, por el agua o por falta de espacio.
 
-*Lucas* usa el verbo dos veces. En la parábola del sembrador, una parte del grano cae en medio de los espinos, «*y los espinos, que crecieron con él, lo* apepnixan» (*Lucas* 8:7).
+*Lucas* usa el verbo dos veces. En la parábola del [[Le-semeur|sembrador]], una parte del grano cae en medio de los espinos, «*y los espinos, que crecieron con él, lo* apepnixan» (*Lucas* 8:7).
 
 Un poco más adelante, unos *daimonia* salen de un hombre y entran en unos cerdos. «*La piara se lanzó cuesta abajo al lago y se* apepnigē» (*Lucas* 8:33). El español también puede decirlo todo con un verbo: ahogar, ahogarse.
 

@@ -8,7 +8,7 @@
 
 ### Jemandem Unrecht tun
 
-Arbeiter haben den ganzen Tag gearbeitet, andere eine Stunde, und alle bekommen dieselbe Münze. Die ersten beschweren sich. Der Gutsherr antwortet einem von ihnen: „*Freund, ich tue dir kein Unrecht; warst du nicht mit mir über einen Denar einig?*“ (*Matthäus* 20:13).
+Arbeiter haben den ganzen Tag gearbeitet, andere eine Stunde, und alle bekommen dieselbe Münze. Die ersten beschweren sich. [[Le-maitre-de-la-vigne-aux-ouvriers|Der Gutsherr]] antwortet [[L-ouvrier-qui-murmure|einem von ihnen]]: „*Freund, ich tue dir kein Unrecht; warst du nicht mit mir über einen Denar einig?*“ (*Matthäus* 20:13).
 
 Dieses „Unrecht tun“ ist (*adikeō* / ἀδικέω). Das Wort baut auf *dikē* auf, dem Recht, mit einem verneinenden *a-*. Zu Hause ist es vor Gericht, wo es den Rechtsbruch meint. Man sagt es auch von einem, der beim Spiel betrügt.
 

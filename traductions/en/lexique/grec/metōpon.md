@@ -10,7 +10,7 @@
 
 The word (*metōpon* / μέτωπον) is the forehead, a man's or a horse's. Literally, it is the space between the eyes. The Greeks also spoke of the *metōpon* of a wall, or of an army drawn up in line.
 
-Its eight uses are in *Revelation*, where foreheads carry a seal, a mark or a name. There the servants of **ʾĔlohīm** receive a seal (*Revelation* 7:3). A beast has a mark put on everyone “*on their right hand or on their* metōpon” (*Revelation* 13:16). At the end, “*his name will be on their* metōpōn” (*Revelation* 22:4). ==The forehead says whose you are.==
+Its eight uses are in *Revelation*, where foreheads carry a seal, a mark or a name. There the servants of **ʾĔlohīm** receive a seal (*Revelation* 7:3). [[Le-faux-prophete-de-la-bete|A beast]] has a mark put on everyone “*on their right hand or on their* metōpon” (*Revelation* 13:16). At the end, “*his name will be on their* metōpōn” (*Revelation* 22:4). ==The forehead says whose you are.==
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it eight times, each time for the Hebrew *métsaḥ*. Among them are the forehead of [[Golyat|Golyāth]], where the stone sinks in (*1 Samuel* 17:49), and that of [[ʾAharon|ʾAhăřon]], when he comes before **YHWH** (*Exodus* 28:38).
 

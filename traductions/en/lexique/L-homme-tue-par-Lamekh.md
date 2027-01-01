@@ -2,7 +2,7 @@
 
 ## A dead man in a song
 
-We do not see him die. We learn of it from the one who killed him. [[Lamekh-fils-de-Metoushael|Lèmèkh]] speaks to his two wives, [[ʿAdah|ʿĀdāh]] and [[Tsillah|Tsillāh]]: “*For I have killed an* **ʾīsh** *for my wound, and a young man for my bruise*” (*Genesis* 4:23).
+We do not see him die. We learn of it from the one who killed him. [[Lamekh-fils-de-Metoushael|Lèmèkh]] speaks to his two wives, [[ʿAdah|ʿĀdāh]] and [[Tsillah|Tsillāh]]: “*For I have killed an* **ʾīsh** *for my wound, and* [[Le-jeune-homme-tue-par-Lamekh|a young man]] *for my bruise*” (*Genesis* 4:23).
 
 “*For my wound*”: [[Lamekh-fils-de-Metoushael|Lèmèkh]] suggests that this man had wounded him. The rest is missing: who he was, where he came from, what set them against each other.
 

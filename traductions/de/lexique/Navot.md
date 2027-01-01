@@ -21,7 +21,7 @@ Nāvōth antwortet mit einem Schwur: „**YHWH** bewahre mich davor, ==dir das E
 
 Das ist kein Starrsinn. Die *Tōřāh* sagt dasselbe wie er. Das Land darf nicht für immer verkauft werden, sagt **YHWH**, ==denn mir gehört das Land== (*Levitikus* 25:23). Und jeder Sohn von [[Yisraʾel|YisřāʾÉl]] ==bleibt fest verbunden== mit dem Erbe des Stammes seiner Väter — das Verb ist **dāvaq**, das Anhaften, das man nicht löst (*Numeri* 36:7). Ein Weinberg der Familie ist kein Besitz, den man tauscht: Er ist ==der Anteil, den ein Haus bekommen hat==.
 
-Da schreibt [[ʾĪzèvèl]] Briefe im Namen des Königs. Man ruft ein Fasten aus, man setzt Nāvōth ==an die Spitze des Volkes==, und zwei nichtsnutzige Männer sagen gegen ihn aus. Man führt ihn aus der Stadt hinaus und steinigt ihn. Drei Verse später geht der König zum Weinberg hinab, ==um ihn in Besitz zu nehmen== (*1. Könige* 21:13-16).
+Da schreibt [[ʾĪzèvèl]] Briefe im Namen des Königs. Man ruft ein Fasten aus, man setzt Nāvōth ==an die Spitze des Volkes==, und [[Les-deux-temoins-contre-Navot|zwei nichtsnutzige Männer]] sagen gegen ihn aus. Man führt ihn aus der Stadt hinaus und steinigt ihn. Drei Verse später geht der König zum Weinberg hinab, ==um ihn in Besitz zu nehmen== (*1. Könige* 21:13-16).
 
 Die Erzählung vom Weinberg schweigt über seine Söhne. Es ist [[Yéhūʾ]], der sie nennt, Jahre danach: **YHWH** hat ==das Blut von Nāvōth und das Blut seiner Söhne== gesehen (*2. Könige* 9:26). Mit ihnen starben die, die den Weinberg hätten zurückfordern können. Der Text sagt es nicht; er nennt nur ihr Blut.
 

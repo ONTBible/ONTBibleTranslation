@@ -8,7 +8,7 @@
 
 Das Fundament ist gelegt, und dabei bleibt es auf der Baustelle. (*ekteleō* / ἐκτελέω) heißt zu Ende bringen, vollenden. *Telos* ist das Ende, das Ziel; *ek* betont es noch: bis zum letzten Stück. Die Griechen sagen es von einem großen Bauwerk, von einem Versprechen, das man hält, von Monaten und Tagen, die zu Ende gehen.
 
-Die beiden Stellen stehen im selben Gleichnis, und beide Male bleibt der Bau liegen. Wer einen Turm bauen will, setzt sich zuerst hin und rechnet die Kosten aus. Legt er das Fundament und hat dann nicht die Kraft zu *ektelesai*, machen sich alle, die zuschauen, über ihn lustig (*Lukas* 14:29): „*Dieser Mensch hat angefangen zu bauen, und er hatte nicht die Kraft zu* ektelesai“ (*Lukas* 14:30).
+Die beiden Stellen stehen im selben Gleichnis, und beide Male bleibt der Bau liegen. [[L-homme-qui-batit-une-tour|Wer einen Turm bauen will]], setzt sich zuerst hin und rechnet die Kosten aus. Legt er das Fundament und hat dann nicht die Kraft zu *ektelesai*, machen sich alle, die zuschauen, über ihn lustig (*Lukas* 14:29): „*Dieser Mensch hat angefangen zu bauen, und er hatte nicht die Kraft zu* ektelesai“ (*Lukas* 14:30).
 
 ## Woher wir das wissen
 

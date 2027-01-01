@@ -11,7 +11,7 @@
 
 ### El monte y la región
 
-Una altura que se levanta por encima de la tierra que la rodea: (*oros* / ὄρος). El griego no precisa el tamaño. La palabra vale para una gran cumbre como para una altura junto a un lago. En plural, o con un simple artículo, puede decir toda una región: las tierras altas, frente a las bajas. Un hombre tiene cien ovejas, una se extravía, y él deja las otras «*en los* orē» (*Mateo* 18:12).
+Una altura que se levanta por encima de la tierra que la rodea: (*oros* / ὄρος). El griego no precisa el tamaño. La palabra vale para una gran cumbre como para una altura junto a un lago. En plural, o con un simple artículo, puede decir toda una región: las tierras altas, frente a las bajas. [[Le-berger-aux-cent-brebis|Un hombre]] tiene cien ovejas, una se extravía, y él deja las otras «*en los* orē» (*Mateo* 18:12).
 
 ### La palabra del hebreo
 

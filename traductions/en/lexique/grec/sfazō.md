@@ -22,7 +22,7 @@ The first letter of [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] chooses this verb 
 
 Revelation has eight of the ten uses. In it, [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] sees “*a lamb standing, as if* esfagmenon” (*Revelation* 5:6). A slaughtered animal falls; this one stands upright. A song says to it: “esfagēs, *and you bought for* **ʾĔlohīm**, *with your blood*”, people from every tribe (*Revelation* 5:9). *Esfagēs*: you were slaughtered.
 
-Further on, a beast comes up out of the sea. One of its heads is “*as if* esfagmenēn *to death*”, and its wound is healed (*Revelation* 13:3). The Greek repeats the words used for the lamb, “as if slaughtered”.
+Further on, [[Le-huitieme-roi-de-la-vision|a beast]] comes up out of the sea. One of its heads is “*as if* esfagmenēn *to death*”, and its wound is healed (*Revelation* 13:3). The Greek repeats the words used for the lamb, “as if slaughtered”.
 
 Last, the verb is used for people who are killed: under the altar, the **nèfèsh** “*of those* esfagmenōn *because of the word* of **ʾĔlohīm**” (*Revelation* 6:9).
 

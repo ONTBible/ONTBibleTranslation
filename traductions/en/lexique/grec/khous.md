@@ -14,7 +14,7 @@
 
 The word comes from *kheō*, “to pour, to spill”. *Khous* is ==earth that has been dug up and thrown in a heap==: the dirt from a ditch, the bank of a rampart, the dust left on your feet after the road. It is not the ground in its place. It is earth that has been moved, loose, that flies up and settles.
 
-The New Testament uses it only twice. The envoys must shake off “*the* khous *that is under your feet*” when they leave a town that does not receive them, *Mark* 6:11. And before the great fallen city, the people of the sea “*threw* khous *on their heads*”, *Revelation* 18:19.
+The New Testament uses it only twice. The envoys must shake off “*the* khous *that is under your feet*” when they leave a town that does not receive them, *Mark* 6:11. And before [[La-grande-prostituee|the great fallen city]], the people of the sea “*threw* khous *on their heads*”, *Revelation* 18:19.
 
 ### Always ʿāfāř
 

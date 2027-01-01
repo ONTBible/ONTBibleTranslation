@@ -12,7 +12,7 @@
 
 Un burro demasiado bien alimentado se pone a rebuznar y a dar coces. Una planta crece hacia todos lados. Un río se lleva un caballo. El griego dice de todo eso (*hubrizō* / ὑβρίζω): una fuerza se desborda y ya no conoce su límite.
 
-Cuando esa fuerza se ejerce sobre alguien, el verbo significa ultrajarlo, maltratarlo. «Insultar» se queda solo con las palabras. ==El ultraje pasa aquí también por las manos.== En una parábola, los invitados a la boda se apoderan de los servidores del rey, «hubrisan *y mataron*» (*Mateo* 22:6). [[Shaʾul-de-Tarsos|Shāʾūl]] recuerda lo que sufrió en [[Filippoi|Filippoi]]: «*habiendo antes sufrido y* hubristhentes» (*1 Tesalonicenses* 2:2). *Hechos de los Apóstoles* cuenta la ropa arrancada, los golpes y la cárcel (*Hechos de los Apóstoles* 16:22-23).
+Cuando esa fuerza se ejerce sobre alguien, el verbo significa ultrajarlo, maltratarlo. «Insultar» se queda solo con las palabras. ==El ultraje pasa aquí también por las manos.== En una parábola, los invitados a la boda se apoderan de los servidores del [[Le-roi-des-noces|rey]], «hubrisan *y mataron*» (*Mateo* 22:6). [[Shaʾul-de-Tarsos|Shāʾūl]] recuerda lo que sufrió en [[Filippoi|Filippoi]]: «*habiendo antes sufrido y* hubristhentes» (*1 Tesalonicenses* 2:2). *Hechos de los Apóstoles* cuenta la ropa arrancada, los golpes y la cárcel (*Hechos de los Apóstoles* 16:22-23).
 
 El verbo puede también limitarse a la palabra. Un especialista de la *Tōřāh* se le queja a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Maestro, al decir eso, también a nosotros nos* hubrizeis» (*Lucas* 11:45).
 

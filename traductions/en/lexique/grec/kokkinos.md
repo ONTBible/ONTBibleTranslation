@@ -18,7 +18,7 @@ An oak carries grains that people took for berries. A dye is drawn from them. Th
 
 The soldiers strip [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and “*put a* kokkinēn *cloak on him*” (*Matthew* 27:28), before hailing him as king, in mockery.
 
-In *Revelation*, a woman “*was wrapped in purple and* kokkinon, *and gilded with gold*” (*Revelation* 17:4). She is sitting on a beast of the same color. Farther on, scarlet is part of the cargo that the merchants no longer sell (18:12).
+In *Revelation*, [[La-grande-prostituee|a woman]] “*was wrapped in purple and* kokkinon, *and gilded with gold*” (*Revelation* 17:4). She is sitting on a beast of the same color. Farther on, scarlet is part of the cargo that the merchants no longer sell (18:12).
 
 ## How we know this
 

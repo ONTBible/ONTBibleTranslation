@@ -12,7 +12,7 @@ You rub gold on a dark stone, and the streak it leaves tells you whether it is p
 
 ### A pain that does not let go
 
-This last meaning is the one we find here. A commander of a hundred speaks of his boy, a child or a servant, who is lying at home, paralyzed, “*terribly* basanizomenos” (*Matthew* 8:6). A woman cries out in labor, *basanizomenē* to bring her child into the world (*Revelation* 12:2). Two men tormented by *daimonia* shout at [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*Have you come here before the time to* basanisai *us?*” (*Matthew* 8:29).
+This last meaning is the one we find here. A commander of a hundred speaks of his boy, a child or a servant, who is lying at home, paralyzed, “*terribly* basanizomenos” (*Matthew* 8:6). [[La-femme-vetue-du-soleil|A woman]] cries out in labor, *basanizomenē* to bring her child into the world (*Revelation* 12:2). Two men tormented by *daimonia* shout at [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*Have you come here before the time to* basanisai *us?*” (*Matthew* 8:29).
 
 ### The boat and the rowers
 

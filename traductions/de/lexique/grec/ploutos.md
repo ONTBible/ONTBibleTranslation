@@ -13,11 +13,11 @@ Geld, Gold, angehäufte Güter: Das ist der (*ploutos* / πλοῦτος), der R
 
 ### Hinter dem Wort zwei hebräische Reichtümer
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 26 von 46 verglichenen Stellen (*ʿoshèř* / עֹשֶׁר | *ploutos* / πλοῦτος) wieder, den Reichtum. Neunmal steht im Hebräischen *ḥayil*, ein Wort, das zuerst die Kraft meint: die eines Heeres und dann die, die der Besitz verleiht.
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 26 von 46 verglichenen Stellen (*ʿoshèř* / עֹשֶׁר | *ploutos* / πλοῦτος) wieder, den Reichtum. Neunmal steht im Hebräischen **ḥayil**, ein Wort, das zuerst die Kraft meint: die eines Heeres und dann die, die der Besitz verleiht.
 
 ### Die Dornen
 
-In der Erklärung des Gleichnisses vom Sämann fällt ein Teil der Körner unter die Dornen. Was das Wort erstickt, sind die Sorgen „*und die Täuschung des* ploutos“ (*Matthäus* 13:22). Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] sagt zu den Reichen: „*Euer* ploutos *ist verfault*“ (*Jakobus* 5:2).
+In der Erklärung des Gleichnisses vom [[Le-semeur|Sämann]] fällt ein Teil der Körner unter die Dornen. Was das Wort erstickt, sind die Sorgen „*und die Täuschung des* ploutos“ (*Matthäus* 13:22). Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] sagt zu den Reichen: „*Euer* ploutos *ist verfault*“ (*Jakobus* 5:2).
 
 ### Eine Tiefe
 

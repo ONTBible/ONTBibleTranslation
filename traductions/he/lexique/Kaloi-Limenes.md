@@ -12,7 +12,7 @@
 
 ## להישאר או לצאת
 
-האונייה שלוקחת את [[Shaʾul-de-Tarsos|שאול]] האסיר שטה בקושי לאורך [[Krete|כרתים]]. היא עוצרת בנמלים הטובים, ליד העיר [[Lasaia|לסיאה]] (*גבורות הנביאים* 27:8).
+האונייה שלוקחת את [[Shaʾul-de-Tarsos|שאול]] האסיר שטה בקושי לאורך [[Krete|כרתים]]. היא עוצרת בנמלים הטובים, ליד העיר [[Lasaia|לסיאה]] (*מעשי השליחים* 27:8).
 
 הזמן עובר. "*הצום כבר עבר*" (27:9): כנראה הצום של יום הכיפורים, בסתיו. הים נעשה מסוכן. [[Shaʾul-de-Tarsos|שאול]] מזהיר: אם יפליגו שוב, יהיו אבדות גדולות. הוא מזכיר את המטען, את האונייה, וגם את חיי כולם (27:10).
 
@@ -28,9 +28,9 @@
 
 ## מניין אנחנו יודעים
 
-- ==הנוסח היווני==, במהדורת [SBLGNT](https://sblgnt.com/), 2010. השם מופיע בו פעם אחת: *גבורות הנביאים* 27:8.
+- ==הנוסח היווני==, במהדורת [SBLGNT](https://sblgnt.com/), 2010. השם מופיע בו פעם אחת: *מעשי השליחים* 27:8.
 - [הערך "Fair Havens", *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/F/fair-havens.html), 1939: המפרץ, האיים שלו והרוחות.
-- [הערך "Atonement, Day of", *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/atonement-day-of.html), 1939: הצום של *גבורות הנביאים* 27:9.
+- [הערך "Atonement, Day of", *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/atonement-day-of.html), 1939: הצום של *מעשי השליחים* 27:9.
 - [הערך "Kaloi Limenes", ויקיפדיה באנגלית](https://en.wikipedia.org/wiki/Kaloi_Limenes): משמעות השם והכפר של היום.
 
 ## Source

@@ -11,7 +11,7 @@
 
 Ein „kleines Horn“: (*keration* / κεράτιον) ist die Verkleinerungsform von *keras*. In der Mehrzahl ist es die Frucht des Johannisbrotbaums, eine Schote. Das Wort bezeichnete auch ein winziges Gewicht, und Liddell, Scott und Jones übersetzen es dann mit „Karat“.
 
-In einem Gleichnis hat ein Sohn sein ganzes Vermögen ausgegeben, und eine Hungersnot kommt. Man schickt ihn Schweine hüten: „*Er hätte sich gern den Bauch gefüllt mit den* keratiōn, *die die Schweine fraßen, und niemand gab ihm welche*“ (*Lukas* 15:16). Bei seinem Vater, sagt er danach, haben die Arbeiter Brot im Überfluss.
+In einem Gleichnis hat [[Le-fils-qui-part-au-loin|ein Sohn]] sein ganzes Vermögen ausgegeben, und eine Hungersnot kommt. Man schickt ihn Schweine hüten: „*Er hätte sich gern den Bauch gefüllt mit den* keratiōn, *die die Schweine fraßen, und niemand gab ihm welche*“ (*Lukas* 15:16). Bei seinem Vater, sagt er danach, haben die Arbeiter Brot im Überfluss.
 
 ## Woher wir das wissen
 

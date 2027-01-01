@@ -12,7 +12,7 @@
 
 You look for your face in it: the (*esoptron* / ἔσοπτρον) is the mirror. The noun is built on “towards” and on a root that means “see”.
 
-Two letters make use of it, and each looks at something different. In [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], the one who hears the word without putting it into practice is like a man “*who observes the face he was born with in an* esoptrō” (*James* 1:23). He goes away, and at once he has forgotten what he was like.
+Two letters make use of it, and each looks at something different. In [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], the one who hears the word without putting it into practice is like [[L-homme-au-miroir|a man]] “*who observes the face he was born with in an* esoptrō” (*James* 1:23). He goes away, and at once he has forgotten what he was like.
 
 In [[Shaʾul-de-Tarsos|Shāʾūl]], it is sight itself that is limited: “*For now we see through an* esoptrou, *in a riddle; but then, face to face*” (*1 Corinthians* 13:12). He adds: “*now, I know in part*”.
 

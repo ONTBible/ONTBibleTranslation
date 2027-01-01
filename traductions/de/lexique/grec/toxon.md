@@ -10,7 +10,7 @@
 
 Eine gespannte Sehne, ein Holz, das sich biegt: Der (*toxon* / τόξον) ist der Bogen. In der Mehrzahl meinten die Griechen damit auch die Pfeile.
 
-Das Lamm öffnet das erste Siegel, und ein weißes Pferd erscheint, „*und der darauf ritt, hatte einen* toxon, *und ihm wurde ein Kranz gegeben*“ (*Offenbarung* 6:2). Er zieht aus, um zu siegen. Kein Pfeil wird erwähnt, und der Reiter hat keinen Namen.
+Das Lamm öffnet das erste Siegel, und ein weißes Pferd erscheint, „*und der darauf ritt, hatte einen* toxon, *und ihm wurde ein Kranz gegeben*“ (*Offenbarung* 6:2). Er zieht aus, um zu siegen. Kein Pfeil wird erwähnt, und [[Le-cavalier-au-cheval-blanc|der Reiter]] hat keinen Namen.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort fast immer (*qèshèth* / קֶשֶׁת | *toxon* / τόξον) wieder, an 40 von 44 verglichenen Stellen. *Qèshèth* heißt im Hebräischen auch der Bogen, der nach dem **mabbūl** in die Wolken gesetzt wird (*Genesis* 9:13).
 

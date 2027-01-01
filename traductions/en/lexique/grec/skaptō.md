@@ -10,9 +10,9 @@
 
 A man is building his house. He does not set it on the surface of the ground: he “eskapsen, *went deep and laid a foundation on the rock*” (*Luke* 6:48). (*skaptō* / σκάπτω) means to dig, to turn the soil with a tool, for a ditch or for a crop.
 
-It is also used of a plant, when you loosen the earth around its foot. That is what the vine grower offers to do for a fig tree that has borne no fruit for three years. His master wants to cut it down. “*Leave it one more year, long enough for me to* skapsō *around it and put manure on it*” (*Luke* 13:8).
+It is also used of a plant, when you loosen the earth around its foot. That is what [[Le-vigneron-du-figuier|the vine grower]] offers to do for a fig tree that has borne no fruit for three years. [[Le-proprietaire-du-figuier|His master]] wants to cut it down. “*Leave it one more year, long enough for me to* skapsō *around it and put manure on it*” (*Luke* 13:8).
 
-The third use is in the mouth of a steward. He is about to lose his position and wonders what to do: “Skaptein, *I do not have the strength for it; as for begging, I am ashamed of it*” (*Luke* 16:3).
+The third use is in the mouth of [[L-intendant-habile|a steward]]. He is about to lose his position and wonders what to do: “Skaptein, *I do not have the strength for it; as for begging, I am ashamed of it*” (*Luke* 16:3).
 
 ## How we know this
 

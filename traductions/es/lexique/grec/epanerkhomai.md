@@ -9,9 +9,9 @@
 
 ## Lo que dice la palabra
 
-Un hombre de [[Shomron|Shoməřōn]] ha llevado a un herido a la posada. Al día siguiente le da dos denarios al posadero y le promete: «*lo que gastes de más, yo, a mi vuelta, te lo pagaré*» (*Lucas* 10:35). «A mi vuelta» se dice con el verbo (*epanerkhomai* / ἐπανέρχομαι): volver sobre los propios pasos, regresar al lugar de donde se salió.
+[[Le-Samaritain-qui-s-arrete|Un hombre]] de [[Shomron|Shoməřōn]] ha llevado a [[L-homme-blesse-sur-la-route-de-Yeriḥo|un herido]] a la posada. Al día siguiente le da dos denarios al [[L-aubergiste|posadero]] y le promete: «*lo que gastes de más, yo, a mi vuelta, te lo pagaré*» (*Lucas* 10:35). «A mi vuelta» se dice con el verbo (*epanerkhomai* / ἐπανέρχομαι): volver sobre los propios pasos, regresar al lugar de donde se salió.
 
-El otro uso está también en una parábola. Un hombre de alta cuna se ha ido lejos a recibir la realeza. «*A su vuelta, después de recibir la realeza*», manda llamar a los servidores a quienes había dejado dinero, para saber qué han sacado de él (*Lucas* 19:15).
+El otro uso está también en una parábola. [[L-homme-bien-ne-qui-va-chercher-un-royaume|Un hombre de alta cuna]] se ha ido lejos a recibir la realeza. «*A su vuelta, después de recibir la realeza*», manda llamar a los servidores a quienes había dejado dinero, para saber qué han sacado de él (*Lucas* 19:15).
 
 En los dos relatos, ==el que vuelve hace cuentas==.
 

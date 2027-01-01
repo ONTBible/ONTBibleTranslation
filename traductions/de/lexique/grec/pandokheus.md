@@ -11,7 +11,7 @@
 
 Der Wirt trägt denselben Namen wie seine Herberge: (*pandokheus* / πανδοχεύς), „der, der alle aufnimmt“. Manche Griechen haben sogar die Zahl Zehn so genannt, weil sie alles enthält.
 
-In der Erzählung ist der Verletzte gerade in der Herberge angekommen. Am nächsten Tag holt der Mann aus [[Shomron|Shoməřōn]] zwei Denare hervor und gibt sie dem *pandokheus*: „*Sorge für ihn, und was du darüber hinaus ausgibst, werde ich dir zurückzahlen, wenn ich wiederkomme*“ (*Lukas* 10:35). Der Wirt sagt nichts. Mit diesem Versprechen hört die Erzählung auf.
+In der Erzählung ist [[L-homme-blesse-sur-la-route-de-Yeriḥo|der Verletzte]] gerade in der Herberge angekommen. Am nächsten Tag holt [[Le-Samaritain-qui-s-arrete|der Mann]] aus [[Shomron|Shoməřōn]] zwei Denare hervor und gibt sie dem *pandokheus*: „*Sorge für ihn, und was du darüber hinaus ausgibst, werde ich dir zurückzahlen, wenn ich wiederkomme*“ (*Lukas* 10:35). [[L-aubergiste|Der Wirt]] sagt nichts. Mit diesem Versprechen hört die Erzählung auf.
 
 ## Woher wir das wissen
 

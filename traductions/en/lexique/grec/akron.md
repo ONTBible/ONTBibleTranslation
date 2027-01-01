@@ -11,7 +11,7 @@
 
 The tip of a finger, the top of a mountain, the point of a cape, the border of a country: Greek says (*akron* / ἄκρον) for whatever is at the end, high up or far away.
 
-A rich man tormented by fire asks that [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] “*dip the* akron *of his finger in water*” (*Luke* 16:24). Elsewhere, the word takes in the whole width of the world: the chosen are gathered “*from the* akron *of the* **ʾèřèts** *to the* akron *of the* **shāmayim**” (*Mark* 13:27).
+[[Le-riche-a-la-porte-d-ʾElʿazar|A rich man]] tormented by fire asks that [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] “*dip the* akron *of his finger in water*” (*Luke* 16:24). Elsewhere, the word takes in the whole width of the world: the chosen are gathered “*from the* akron *of the* **ʾèřèts** *to the* akron *of the* **shāmayim**” (*Mark* 13:27).
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it in the same way. There it most often stands for (*qātsèh* / קָצֶה | *akron* / ἄκρον), “the end”, in 14 of the 44 uses compared; and 10 times the thumb or the big toe, *bohèn*, the tips of the body.
 

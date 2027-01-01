@@ -8,7 +8,7 @@
 
 ## What the word says
 
-He breaks through the wall of the house, he comes at an hour the master does not know (*Matthew* 24:43). The (*kleptēs* / κλέπτης) is the thief, the one who acts ==in secret==. The robber who attacks in the open has another name, *lēstēs*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] puts the two together: whoever climbs over instead of going in by the door of the fold, “*that one is a* kleptēs *and a robber*” (*John* 10:1).
+He breaks through the wall of the house, he comes at an hour [[Le-maitre-de-maison-et-le-voleur|the master]] does not know (*Matthew* 24:43). The (*kleptēs* / κλέπτης) is the thief, the one who acts ==in secret==. The robber who attacks in the open has another name, *lēstēs*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] puts the two together: whoever climbs over instead of going in by the door of the fold, “*that one is a* kleptēs *and a robber*” (*John* 10:1).
 
 The Septuagint, the Greek translation of the Hebrew Bible, almost always puts this word for the (*gannāv* / גַּנָּב | *kleptēs* / κλέπτης), in 13 of the 14 uses compared.
 

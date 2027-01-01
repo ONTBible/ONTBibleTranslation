@@ -11,7 +11,7 @@
 
 ## El **Shém**
 
-(*Tappuaḥ* / תַּפֻּחַ). El nombre significa «manzana», o «manzano». Es el árbol del que una mujer dice, en el *Cantar*, que su fruto es dulce a su paladar (*Cantar de los Cantares* 2:3).
+(*Tappuaḥ* / תַּפֻּחַ). El nombre significa «manzana», o «manzano». Es el árbol del que [[La-Shulammit|una mujer]] dice, en el *Cantar*, que su fruto es dulce a su paladar (*Cantar de los Cantares* 2:3).
 
 ## La casa de las manzanas
 

@@ -21,7 +21,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, traduce (**ḥāt�
 
 ### Faltarle a alguien
 
-El verbo puede decir a quién. El hijo perdido prepara su frase: «*Padre,* hēmarton *contra el* **shāmayim** *y ante ti*» (*Lucas* 15:18). Puede ser a un hermano, «*si tu hermano* hamartēsē *contra ti*» (*Mateo* 18:15). [[Shaʾul-de-Tarsos|Shāʾūl]] se defiende: «*ni contra la* Tōřāh *de los* [[Ioudaioi|Yəhūdīm]], *ni contra el Templo, ni contra* Kaisar *he* hēmarton *en nada*» (*Hechos de los Apóstoles* 25:8). *Kaisar* es el emperador.
+El verbo puede decir a quién. [[Le-fils-qui-part-au-loin|El hijo perdido]] prepara su frase: «*Padre,* hēmarton *contra el* **shāmayim** *y ante ti*» (*Lucas* 15:18). Puede ser a un hermano, «*si tu hermano* hamartēsē *contra ti*» (*Mateo* 18:15). [[Shaʾul-de-Tarsos|Shāʾūl]] se defiende: «*ni contra la* Tōřāh *de los* [[Ioudaioi|Yəhūdīm]], *ni contra el Templo, ni contra* Kaisar *he* hēmarton *en nada*» (*Hechos de los Apóstoles* 25:8). *Kaisar* es el emperador.
 
 La primera carta de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] lo usa diez veces, más que ningún otro libro. Escribe que decir «*nosotros no* hēmartēkamen» es hacer de **ʾĔlohīm** un mentiroso (*1 Juan* 1:10). Escribe también que el que ha nacido de **ʾĔlohīm** «*no puede* hamartanein» (*1 Juan* 3:9). Las dos frases quedan una al lado de la otra.
 

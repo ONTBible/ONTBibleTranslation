@@ -14,7 +14,7 @@ Hinter diesem Wort steht in der Septuaginta, der griechischen Übersetzung der h
 
 ### Was man in Fünfern zählt
 
-Die fünf Brote kehren in allen vier Erzählungen von dem Essen wieder. Sonst dient die Zahl für ganz verschiedene Dinge. Man verkauft „pente *Spatzen für zwei kleine Münzen*“ (*Lukas* 12:6). Ein Mann hat fünf Paar Ochsen gekauft und will sie ausprobieren (*Lukas* 14:19). Fünf junge Mädchen sind töricht und fünf klug (*Matthäus* 25:2).
+Die fünf Brote kehren in allen vier Erzählungen von dem Essen wieder. Sonst dient die Zahl für ganz verschiedene Dinge. Man verkauft „pente *Spatzen für zwei kleine Münzen*“ (*Lukas* 12:6). [[L-invite-qui-a-achete-des-boeufs|Ein Mann]] hat fünf Paar Ochsen gekauft und will sie ausprobieren (*Lukas* 14:19). Fünf junge Mädchen sind töricht und fünf klug (*Matthäus* 25:2).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu einer Frau aus [[Shomron|Shoməřōn]]: „pente **ʾănāshīm** *hast du gehabt, und der, den du jetzt hast, ist nicht dein* **ʾīsh**“ (*Johannes* 4:18).
 

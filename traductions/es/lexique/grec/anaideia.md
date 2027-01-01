@@ -6,11 +6,11 @@
 
 ## Lo que dice la palabra
 
-Es medianoche. Un hombre llama a la puerta de su amigo y pide tres panes. La puerta está cerrada, los niños están acostados. «*Si no se levanta a dárselos por ser su amigo, al menos por su* anaideia *se despertará y le dará todo lo que necesita*» (*Lucas* 11:8).
+Es medianoche. [[L-ami-qui-demande-trois-pains|Un hombre]] va a casa de [[L-ami-deja-couche|su amigo]] y pide tres panes. La puerta está cerrada, los niños están acostados. «*Si no se levanta a dárselos por ser su amigo, al menos por su* anaideia *se despertará y le dará todo lo que necesita*» (*Lucas* 11:8).
 
 La (*anaideia* / ἀναίδεια) es ==la falta de vergüenza==. La palabra niega el *aidōs*, el pudor que impide ir demasiado lejos. En griego, es un reproche. Muchas traducciones la suavizan y ponen «insistencia».
 
-La frase dice «su» sin precisar de quién. Se suele pensar en el que llama y se atreve. La gramática, sin embargo, deja un lugar al que duerme.
+La frase dice «su» sin precisar de quién. Se suele pensar en el que viene y se atreve. La gramática, sin embargo, deja un lugar al que duerme.
 
 ## Cómo lo sabemos
 

@@ -26,7 +26,7 @@ Ein Rat tritt zusammen, beunruhigt über das, was [[Yeshuaʿ-de-Natsrat|Yéshūa
 
 *Johannes* fügt sofort eine Bemerkung hinzu, und sie macht Qayafa zu einem besonderen Fall: ==Er hat es nicht von sich aus gesagt==. Weil er in jenem Jahr **kohén gādōl** war, hat er angekündigt, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] für die Nation sterben werde (*Johannes* 11:51). Der Text bindet das Wort an das Amt, nicht an den Mann. „*In jenem Jahr*“ kann keine Amtszeit von einem Jahr meinen, denn er blieb viel länger im Amt: Es ist das Jahr, von dem die Erzählung spricht.
 
-In seinem Hof versammeln sich die Hohen **kohănīm** und die Ältesten (*Matthäus* 26:3), und zu ihm schickt [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], mit gebundenen Händen (*Johannes* 18:24). Und in den *Gəvūřōth ha-Nəvīʾīm* ist er noch unter denen, die [[Kéfāʾ]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] verhören (*Apostelgeschichte* 4:6).
+In seinem Hof versammeln sich die Oberhäupter der **kohănīm** und die Ältesten (*Matthäus* 26:3), und zu ihm schickt [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], mit gebundenen Händen (*Johannes* 18:24). Und in den *Gəvūřōth ha-Nəvīʾīm* ist er noch unter denen, die [[Kéfāʾ]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] verhören (*Apostelgeschichte* 4:6).
 
 ## Siehe auch
 

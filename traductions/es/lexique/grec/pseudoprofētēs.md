@@ -21,7 +21,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, la usa sobre todo en 
 
 «*¡Ay cuando todos los hombres hablen bien de ustedes! Así trataban sus padres a los* pseudoprofētai» (*Lucas* 6:26). En [[Pafos]], la palabra tiene un rostro: [[Bar-Yeshuaʿ|Bař-Yéshūaʿ]], un mago, [[Ioudaioi|Yəhūdī]], del entorno del procónsul (*Hechos de los Apóstoles* 13:6). La primera carta de *Juan* pide poner a prueba las **řūaḥ**, «*porque muchos* pseudoprofētai *han salido al mundo*» (*1 Juan* 4:1).
 
-En el *Apocalipsis* ya solo hay uno, «*el* pseudoprofētēs», apresado con la bestia, «*él, que había hecho las señales delante de ella*» (*Apocalipsis* 19:20).
+En el *Apocalipsis* ya solo hay [[Le-faux-prophete-de-la-bete|uno]], «*el* pseudoprofētēs», apresado con [[Le-huitieme-roi-de-la-vision|la bestia]], «*él, que había hecho las señales delante de ella*» (*Apocalipsis* 19:20).
 
 ## Cómo lo sabemos
 

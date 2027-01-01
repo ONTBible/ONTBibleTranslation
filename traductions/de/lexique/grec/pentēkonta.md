@@ -8,7 +8,7 @@
 
 Eine Menge setzt sich ins Gras, „*Gruppe neben Gruppe, wie Beete, zu hundert und zu* pentēkonta“ (*Markus* 6:40). Das ist die Zahl fünfzig: (*pentēkonta* / πεντήκοντα), gebildet aus *pente*, „fünf“.
 
-Sie zählt auch Geld und Öl. In einem Gleichnis schuldet ein Mann fünfhundert Denare, „*der andere* pentēkonta“ (*Lukas* 7:41). In einem anderen schuldet einer hundert Maß Öl. Der Verwalter sagt zu ihm: „*Nimm deinen Schuldschein, setz dich schnell hin und schreib* pentēkonta“ (*Lukas* 16:6).
+Sie zählt auch Geld und Öl. In einem Gleichnis schuldet [[Le-debiteur-de-cinq-cents-deniers|ein Mann]] fünfhundert Denare, „*der andere* pentēkonta“ (*Lukas* 7:41). In einem anderen schuldet [[Le-debiteur-d-huile|einer]] hundert Maß Öl. [[L-intendant-habile|Der Verwalter]] sagt zu ihm: „*Nimm deinen Schuldschein, setz dich schnell hin und schreib* pentēkonta“ (*Lukas* 16:6).
 
 Und sie zählt die Jahre. Man entgegnet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Du bist noch keine* pentēkonta *Jahre alt und hast* [[ʾAvraham|ʾAvřāhām]] *gesehen?*“ (*Johannes* 8:57). Die Zahl scheint gerundet.
 

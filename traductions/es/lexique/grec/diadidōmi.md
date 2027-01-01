@@ -12,7 +12,7 @@ Los cuatro usos hablan de reparto. Primero, pan: [[Yeshuaʿ-de-Natsrat|Yéshūa�
 
 Después, bienes. A un hombre rico le dice: «*Todo lo que tienes, véndelo y* diados *a unos pobres*» (*Lucas* 18:22). Los primeros discípulos dejaban el precio de sus tierras a los pies de los **shəlīḥīm**, «*y se* diedideto *a cada uno según lo que necesitaba*» (*Hechos de los Apóstoles* 4:35).
 
-Y por último, botín, en una imagen: uno más fuerte vence al hombre fuerte, le quita las armas «*y* diadidōsin *sus despojos*» (*Lucas* 11:22).
+Y por último, botín, en una imagen: uno más fuerte vence al [[L-homme-fort-que-l-on-lie|hombre fuerte]], le quita las armas «*y* diadidōsin *sus despojos*» (*Lucas* 11:22).
 
 ## Cómo lo sabemos
 

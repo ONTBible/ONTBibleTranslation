@@ -20,7 +20,7 @@ Im Neuen Testament heißt es fast überall „hinzufügen“. Die **shəlīḥī
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bindet es eng an ein einziges Verb: An 105 von 125 verglichenen Stellen gibt es (*yāsaf* / יָסַף | *prostithēmi* / προστίθημι) wieder, „hinzufügen“. Nun sagt das Hebräische mit diesem Verb auch „noch einmal“. Die Taube von [[Noaḥ]] „*fügte nicht mehr hinzu, zu ihm zurückzukehren*“ (*Genesis* 8:12): Sie kam nicht wieder.
 
-*Lukas* schreibt manchmal ein Griechisch, das so klingt. Der Herr des Weinbergs „prosetheto, *einen anderen Knecht zu schicken*“ (*Lukas* 20:11): Er schickte noch einen. Ebenso der König [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], der gerade [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] getötet hat: Er „prosetheto, *auch* [[Kefaʾ|Kéfāʾ]] *zu verhaften*“ (*Apostelgeschichte* 12:3).
+*Lukas* schreibt manchmal ein Griechisch, das so klingt. [[Le-maitre-de-la-vigne-louee|Der Herr des Weinbergs]] „prosetheto, *einen anderen Knecht zu schicken*“ (*Lukas* 20:11): Er schickte noch einen. Ebenso der König [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], der gerade [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] getötet hat: Er „prosetheto, *auch* [[Kefaʾ|Kéfāʾ]] *zu verhaften*“ (*Apostelgeschichte* 12:3).
 
 ### Das Gesetz, das dazukam
 

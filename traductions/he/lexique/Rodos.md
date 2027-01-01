@@ -13,7 +13,7 @@
 
 ## תחנה בדרך
 
-[[Shaʾul-de-Tarsos|שאול]] בדרכו ל[[Yerushalayim|ירושלים]], בים. מ[[Kos|קוס]] מגיעה הספינה שלו למחרת לרודוס, ומשם ל[[Patara|פטרה]] (*גבורות הנביאים* 21:1). זה כל מה שהכתוב אומר עליה.
+[[Shaʾul-de-Tarsos|שאול]] בדרכו ל[[Yerushalayim|ירושלים]], בים. מ[[Kos|קוס]] מגיעה הספינה שלו למחרת לרודוס, ומשם ל[[Patara|פטרה]] (*מעשי השליחים* 21:1). זה כל מה שהכתוב אומר עליה.
 
 ## הענק השוכב
 
@@ -31,7 +31,7 @@
 
 ## מניין אנחנו יודעים
 
-- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/). האי נזכר בו פעם אחת: *גבורות הנביאים* 21:1.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/). האי נזכר בו פעם אחת: *מעשי השליחים* 21:1.
 - האנציקלופדיה [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/R/rhodes.html), 1939, בערך *Rhodes*: האי, העיר, הפסל ו*1 Maccabées* 15:23.
 - [הערך "Rhodes", ויקיפדיה באנגלית](https://en.wikipedia.org/wiki/Rhodes): שני ההסברים לשם.
 - [הערך "Colossus of Rhodes", ויקיפדיה באנגלית](https://en.wikipedia.org/wiki/Colossus_of_Rhodes): הגובה, התאריכים, הוויכוח על המקום, המבקרים ודבריו של פליניוס.

@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Er bricht durch die Wand ins Haus ein, zu einer Stunde, die der Hausherr nicht kennt (*Matthäus* 24:43). Der (*kleptēs* / κλέπτης) ist der Dieb, der ==heimlich== vorgeht. Der Räuber, der offen angreift, heißt anders, *lēstēs*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nennt beide zusammen: Wer hinüberklettert, statt durch die Tür in den Schafhof zu gehen, „*der ist ein* kleptēs *und ein Räuber*“ (*Johannes* 10:1).
+Er bricht durch die Wand ins Haus ein, zu einer Stunde, die [[Le-maitre-de-maison-et-le-voleur|der Hausherr]] nicht kennt (*Matthäus* 24:43). Der (*kleptēs* / κλέπτης) ist der Dieb, der ==heimlich== vorgeht. Der Räuber, der offen angreift, heißt anders, *lēstēs*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nennt beide zusammen: Wer hinüberklettert, statt durch die Tür in den Schafhof zu gehen, „*der ist ein* kleptēs *und ein Räuber*“ (*Johannes* 10:1).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt dieses Wort fast immer für den (*gannāv* / גַּנָּב | *kleptēs* / κλέπτης), an 13 von 14 verglichenen Stellen.
 

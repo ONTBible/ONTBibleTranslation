@@ -8,7 +8,7 @@
 
 A shield, a helmet, a breastplate, greaves, a sword, a spear: the complete equipment of the Greek foot soldier is called (*panoplia* / πανοπλία). The word puts together *pas*, “all”, and *hoplon*, “the weapon”. Our “panoply” comes from it, but a panoply can be nothing more than an impressive display. ==The *panoplia* is worn on the body, and nothing is missing from it.==
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells of a strong, armed man who guards his courtyard. A stronger man arrives, defeats him, “*takes away his* panoplian, *on which he was relying*”, and divides the spoils (*Luke* 11:22).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells of [[L-homme-fort-que-l-on-lie|a strong, armed man]] who guards his courtyard. A stronger man arrives, defeats him, “*takes away his* panoplian, *on which he was relying*”, and divides the spoils (*Luke* 11:22).
 
 The letter to the Ephesians says twice to take “*the* panoplian” of **ʾĔlohīm** (*Ephesians* 6:11 and 6:13). Then it names the pieces: the belt, the breastplate, the shoes, the shield, the helmet, the sword. The spear is not on the list. And the purpose is told with a simple verb, repeated: to stand.
 

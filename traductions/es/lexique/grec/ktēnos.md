@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Un viajero de [[Shomron|Shoməřōn]] encuentra a un hombre herido. Le venda las heridas, lo monta «*en su propio* ktēnos» y lo lleva a la posada (*Lucas* 10:34). El relato no dice si es un burro, una mula o un caballo.
+[[Le-Samaritain-qui-s-arrete|Un viajero]] de [[Shomron|Shoməřōn]] encuentra a [[L-homme-blesse-sur-la-route-de-Yeriḥo|un hombre herido]]. Le venda las heridas, lo monta «*en su propio* ktēnos» y lo lleva a la posada (*Lucas* 10:34). El relato no dice si es un burro, una mula o un caballo.
 
 El (*ktēnos* / κτῆνος) es el animal que le pertenece a alguien. El nombre viene, como *ktēma*, «la posesión», del verbo «adquirir». ==El animal es primero una riqueza==, el rebaño que uno posee. El griego lo opone al animal salvaje. En la lengua tardía, es sobre todo la bestia de carga o la montura: dos centuriones deben preparar algunas para llevar a [[Shaʾul-de-Tarsos|Shāʾūl]] hasta el gobernador [[Felix|Fēlix]] (*Hechos de los Apóstoles* 23:24).
 

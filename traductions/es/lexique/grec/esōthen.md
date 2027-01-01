@@ -12,7 +12,7 @@
 
 ### Una voz detrás de la puerta
 
-En mitad de la noche, un hombre viene a pedir prestados tres panes. Su amigo responde «esōthen»: «*No me molestes; la puerta ya está cerrada*» (*Lucas* 11:7).
+En mitad de la noche, [[L-ami-qui-demande-trois-pains|un hombre]] viene a pedir prestados tres panes. [[L-ami-deja-couche|Su amigo]] responde «esōthen»: «*No me molestes; la puerta ya está cerrada*» (*Lucas* 11:7).
 
 (*esōthen* / ἔσωθεν) le añade a *esō*, «dentro», una terminación que marca el punto de partida: ==desde dentro==. La voz viene del interior. Pero la palabra dice también, sin movimiento, «por dentro».
 

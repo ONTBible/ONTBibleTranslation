@@ -12,7 +12,7 @@
 
 ### Bis er es findet
 
-Ein Mann hat hundert Schafe. Er verliert eines, lässt die anderen zurück und geht ihm nach, „*bis er es* heurē“ (*Lukas* 15:4). Dann legt er es sich voller Freude auf die Schultern. Finden, das heißt (*heuriskō* / εὑρίσκω). Unser „Heureka“ kommt daher: „Ich habe es gefunden“.
+[[Le-berger-aux-cent-brebis|Ein Mann]] hat hundert Schafe. Er verliert eines, lässt die anderen zurück und geht ihm nach, „*bis er es* heurē“ (*Lukas* 15:4). Dann legt er es sich voller Freude auf die Schultern. Finden, das heißt (*heuriskō* / εὑρίσκω). Unser „Heureka“ kommt daher: „Ich habe es gefunden“.
 
 Zuerst antwortet das Verb auf eine Suche. „*Sucht, und ihr* heurēsete“ (*Matthäus* 7:7). Aber man kann auch finden, ohne gesucht zu haben, und dasselbe Wort genügt. [[Shaʾul-de-Tarsos|Shāʾūl]] lässt **YHWH** so sprechen, nach [[Yeshaʿyahu|YəshaʿYāhū]]: „Heurethēn *unter denen, die mich nicht suchten*“, das heißt „ich wurde gefunden“ (*Römer* 10:20).
 

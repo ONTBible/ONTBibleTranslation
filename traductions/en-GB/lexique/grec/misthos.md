@@ -11,7 +11,7 @@
 
 ### What you owe to someone who works
 
-Evening comes. The owner of the vineyard says to his steward: “*Call the workers and give them their* misthon” (*Matthew* 20:8). The (*misthos* / μισθός) is the pay. In Greece, the word serves for the worker, for the doctor, for the juror, and for the price of a donkey or a boat you hire.
+Evening comes. [[Le-maitre-de-la-vigne-aux-ouvriers|The owner of the vineyard]] says to [[L-intendant-de-la-vigne|his steward]]: “*Call the workers and give them their* misthon” (*Matthew* 20:8). The (*misthos* / μισθός) is the pay. In Greece, the word serves for the worker, for the doctor, for the juror, and for the price of a donkey or a boat you hire.
 
 The Septuagint, the Greek translation of the Hebrew Bible, puts it for a Hebrew word that is just as concrete: (*sākhāř* / שָׂכָר | *misthos* / μισθός), wages, 21 of the 28 uses compared.
 

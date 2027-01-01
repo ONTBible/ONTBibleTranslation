@@ -11,7 +11,7 @@
 
 ### A fig tree taking up space
 
-For three years, a landowner has been looking for figs and finding none. He says to the man who tends the vineyard: “*Cut it down. Why should it also* katargei *the soil?*” (*Luke* 13:7). The tree does not destroy the ground. It takes it up, and the soil yields nothing.
+For three years, [[Le-proprietaire-du-figuier|a landowner]] has been looking for figs and finding none. He says to [[Le-vigneron-du-figuier|the man who tends the vineyard]]: “*Cut it down. Why should it also* katargei *the soil?*” (*Luke* 13:7). The tree does not destroy the ground. It takes it up, and the soil yields nothing.
 
 (*katargeō* / καταργέω) is built on *argos*, “without work”. ==It means putting a thing out of work: it no longer acts.== Hands, a field, a rule can all be in this state.
 

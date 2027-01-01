@@ -11,7 +11,7 @@
 
 Das Korn ist aufgegangen, der Halm steht da, und die Ähre bleibt leer. Die Pflanze ist (*akarpos* / ἄκαρπος): *a-*, „ohne“, und *karpos*, „die Frucht“.
 
-In der Erklärung zum Sämann sind die Dornen die Sorgen und der Reichtum. Sie „*ersticken das Wort, und es wird* akarpos“ (*Matthäus* 13:22): ==Es bringt nichts hervor.== Man kann es auch so verstehen, dass der Mensch ohne Frucht bleibt; der griechische Satz lässt beides zu.
+In der Erklärung zum [[Le-semeur|Sämann]] sind die Dornen die Sorgen und der Reichtum. Sie „*ersticken das Wort, und es wird* akarpos“ (*Matthäus* 13:22): ==Es bringt nichts hervor.== Man kann es auch so verstehen, dass der Mensch ohne Frucht bleibt; der griechische Satz lässt beides zu.
 
 Das Neue Testament verwendet das Wort nur als Bild. Wenn ich „*in einer Zunge*“ bete, schreibt [[Shaʾul-de-Tarsos|Shāʾūl]], dann betet meine **řūaḥ**, aber mein Verstand ist *akarpos* (*1. Korinther* 14:14). Der Brief an die Epheser spricht von den „*Werken der Finsternis, die* akarpoi *sind*“ (*Epheser* 5:11): Man müht sich mit ihnen ab, und nichts kommt dabei heraus. Der Brief von [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] vergleicht Menschen mit Bäumen im Spätherbst, die keine Frucht tragen (*Judas* 1:12).
 

@@ -20,7 +20,7 @@ Das hebräische Wort darunter ist fast immer dasselbe. In der Septuaginta, der g
 
 ### Der Tisch des Geldes
 
-Auch der Geldwechsler arbeitet an einem Tisch. Im Tempel schüttete [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Münzen der Wechsler aus und „*stieß die* trapezas *um*“ (*Johannes* 2:15). Daher bedeutet *trapeza* auch „Bank“. Ein Herr wirft seinem Knecht vor: „*Warum hast du mein Geld nicht auf die* trapezan *gebracht?*“ (*Lukas* 19:23).
+Auch der Geldwechsler arbeitet an einem Tisch. Im Tempel schüttete [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Münzen der Wechsler aus und „*stieß die* trapezas *um*“ (*Johannes* 2:15). Daher bedeutet *trapeza* auch „Bank“. [[L-homme-bien-ne-qui-va-chercher-un-royaume|Ein Herr]] wirft [[Le-serviteur-a-la-mine-dans-un-linge|seinem Knecht]] vor: „*Warum hast du mein Geld nicht auf die* trapezan *gebracht?*“ (*Lukas* 19:23).
 
 Wenn die Zwölf den **dāvāř** von **ʾĔlohīm** nicht liegen lassen wollen, um „*an den* trapezais *zu dienen*“ (*Apostelgeschichte* 6:2), denkt man an die Mahlzeiten der Witwen. Manche haben darin die Abrechnungen gesehen.
 

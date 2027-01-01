@@ -14,7 +14,7 @@
 
 ## Ein Nachbar von Baqbaqqař
 
-Als [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] zwei Männer schickt, um [[Yeriḥo|Yəřīḥō]] auszukundschaften, schickt er sie *ḥèřèsh*, heimlich (*Josua* 2:1). Als Personenname dient das Wort nur einmal. Ḥèřèsh ist ein Mann aus [[Lewi|Léwī]], dem Stamm, der im Heiligtum dient. Er wohnt nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]]. Er wird gleich nach [[Baqbaqqar|Baqbaqqař]] genannt (*1. Chronik* 9:15). Der Vers nennt weder seinen Vater noch seine Arbeit.
+Als [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] [[Les-deux-espions-de-Yeriḥo|zwei Männer]] schickt, um [[Yeriḥo|Yəřīḥō]] auszukundschaften, schickt er sie *ḥèřèsh*, heimlich (*Josua* 2:1). Als Personenname dient das Wort nur einmal. Ḥèřèsh ist ein Mann aus [[Lewi|Léwī]], dem Stamm, der im Heiligtum dient. Er wohnt nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]]. Er wird gleich nach [[Baqbaqqar|Baqbaqqař]] genannt (*1. Chronik* 9:15). Der Vers nennt weder seinen Vater noch seine Arbeit.
 
 ## Woher wir das wissen
 

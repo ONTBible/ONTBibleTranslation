@@ -11,7 +11,7 @@
 
 Das Wort kommt von *gē*, die Erde, das Land. Der (*geitōn* / γείτων) ist der, dessen Land an deines grenzt: der Nachbar oder die Nachbarin, denn das Wort hat für beide dieselbe Form. Das Griechische sagte es auch von einer Stadt oder einem Meer in der Nähe.
 
-*Lukas* stellt es neben die Freunde. Der Hirte, der sein Schaf wiedergefunden hat, „*ruft die Freunde und die* geitonas *zusammen*“, um sich mit ihnen zu freuen (*Lukas* 15:6). Die Frau, die ihre Münze wiedergefunden hat, macht es ebenso mit ihren Freundinnen und Nachbarinnen (*Lukas* 15:9). Für ein Essen aber rät [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], keine „*reichen* geitonas“ einzuladen, denn die würden die Einladung erwidern (*Lukas* 14:12).
+*Lukas* stellt es neben die Freunde. [[Le-berger-aux-cent-brebis|Der Hirte, der sein Schaf wiedergefunden hat]], „*ruft die Freunde und die* geitonas *zusammen*“, um sich mit ihnen zu freuen (*Lukas* 15:6). [[La-femme-aux-dix-drachmes|Die Frau]], die ihre Münze wiedergefunden hat, macht es ebenso mit ihren Freundinnen und Nachbarinnen (*Lukas* 15:9). Für ein Essen aber rät [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], keine „*reichen* geitonas“ einzuladen, denn die würden die Einladung erwidern (*Lukas* 14:12).
 
 Ein Mann, der von Geburt an blind war, kommt zurück, und er sieht. Die *geitones* und die, die ihn früher betteln sahen, fragen: „*Ist das nicht der, der dasaß und bettelte?*“ (*Johannes* 9:8). Die Meinungen gehen auseinander.
 

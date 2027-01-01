@@ -11,7 +11,7 @@
 
 ### Without delay
 
-The master of a house sees his guests back out. In anger, he says to his slave: “*Go out* takheōs *into the squares and the streets of the town*” (*Luke* 14:21). The word (*takheōs* / ταχέως) is the adverb drawn from *takhus*, “fast”: quickly, without losing time.
+[[L-homme-au-grand-repas|The master of a house]] sees his guests back out. In anger, he says to [[Le-serviteur-du-grand-repas|his slave]]: “*Go out* takheōs *into the squares and the streets of the town*” (*Luke* 14:21). The word (*takheōs* / ταχέως) is the adverb drawn from *takhus*, “fast”: quickly, without losing time.
 
 [[Miryam-de-Beit-Anyah|Miřyām]], the sister of [[Martaʾ|Māřthāʾ]], gets up *takheōs* and goes out, and those who were consoling her follow her (*John* 11:31). In the letters, it is the word for promised visits: “*I will come* takheōs *to you, if the Lord wills*” (*1 Corinthians* 4:19).
 

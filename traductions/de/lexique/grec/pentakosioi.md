@@ -10,7 +10,7 @@
 
 In [[Athenai|Athēnai]] waren *hoi pentakosioi*, „die Fünfhundert“, ein Rat. Die Zahl reichte als Name. (*pentakosioi* / πεντακόσιοι) bedeutet fünfhundert, in einem einzigen Wort. Das Hebräische braucht zwei, „fünf“ und „Hunderte“: so *ḥămésh méʾōth* für Männer von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1. Chronik* 4:42).
 
-Das Wort kommt hier zweimal vor. Beim ersten Mal geht es um ==eine Schuld==. Ein Geldverleiher hat zwei Schuldner: „*Der eine schuldete* pentakosia *Denare, der andere fünfzig*“ (*Lukas* 7:41). Keiner von beiden kann zahlen, und er erlässt beiden die Summe. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fragt, welcher ihn mehr lieben wird.
+Das Wort kommt hier zweimal vor. Beim ersten Mal geht es um ==eine Schuld==. [[Le-preteur-aux-deux-debiteurs|Ein Geldverleiher]] hat zwei Schuldner: „*Der eine schuldete* pentakosia *Denare, der andere fünfzig*“ (*Lukas* 7:41). Keiner von beiden kann zahlen, und er erlässt beiden die Summe. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fragt, welcher ihn mehr lieben wird.
 
 Beim zweiten Mal geht es um ==eine Menge von Zeugen==. Der aufgerichtete Gesalbte hat sich „*mehr als* pentakosiois *Brüdern auf einmal*“ gezeigt, „*von denen die meisten bis jetzt da sind, einige aber entschlafen sind*“ (*1. Korinther* 15:6). Als [[Shaʾul-de-Tarsos|Shāʾūl]] das schreibt, leben also die meisten noch.
 

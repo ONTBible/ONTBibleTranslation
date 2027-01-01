@@ -10,7 +10,7 @@
 
 ### Sending away
 
-A master sends a servant to collect his share of the harvest. The vine growers beat him and “exapesteilan *him empty-handed*” (*Luke* 20:10). In this verse, the master “sends”, *apostellō*, while the vine growers send away: (*exapostellō* / ἐξαποστέλλω), with an added *ex*, “out of”.
+[[Le-maitre-de-la-vigne-louee|A master]] sends [[Le-premier-serviteur-envoye-aux-vignerons|a servant]] to collect his share of the harvest. The vine growers beat him and “exapesteilan *him empty-handed*” (*Luke* 20:10). In this verse, the master “sends”, *apostellō*, while the vine growers send away: (*exapostellō* / ἐξαποστέλλω), with an added *ex*, “out of”.
 
 The Greeks say it of a prisoner who is released, of a wife who is divorced, of an ambassador who is sent on his way. A song in *Luke* says of **ʾĔlohīm**: “*the rich he* exapesteilen *empty*” (*Luke* 1:53).
 

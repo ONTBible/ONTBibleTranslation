@@ -38,7 +38,7 @@ Mit [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] verteilt er das Land (*Josua* 14:1).
 
 ## Siehe auch
 
-Derselbe **shém**, von anderen getragen: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř von Béth-ʿAnyāh]], den [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus dem Grab ruft; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, der Arme]], der an der Tür des Reichen liegt (*Lukas* 16:20); [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, der Exorzist]], den *Yōséf bén MattithYāhū* (Josephus) beschreibt.
+Derselbe **shém**, von anderen getragen: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř von Béth-ʿAnyāh]], den [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus dem Grab ruft; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, der Arme]], der an der Tür [[Le-riche-a-la-porte-d-ʾElʿazar|des Reichen]] liegt (*Lukas* 16:20); [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, der Exorzist]], den *Yōséf bén MattithYāhū* (Josephus) beschreibt.
 
 Die Bücher *ShəmūʾÉl* geben ihn auch dem Sohn von [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], der abgesondert wird, um in [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] die Lade von **YHWH** zu hüten (*1. Samuel* 7:1), und einem der drei **gibbořīm** von [[Dāwid]], dessen müde Hand ==am Schwert klebt== — das ist das Verb **dāvaq** (*2. Samuel* 23:10).
 

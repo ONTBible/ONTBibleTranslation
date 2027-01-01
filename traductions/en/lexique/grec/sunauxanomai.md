@@ -9,7 +9,7 @@
 
 ## What the word says
 
-The wheat and the weeds come up in the same field. The servants would like to pull out the weeds, and the master refuses: the wheat would be uprooted with them. “*Let both* sunauxanesthai *until the harvest*” (*Matthew* 13:30).
+The wheat and the weeds come up in the same field. The servants would like to pull out the weeds, and [[Le-maitre-du-champ-aux-ivraies|the master]] refuses: the wheat would be uprooted with them. “*Let both* sunauxanesthai *until the harvest*” (*Matthew* 13:30).
 
 *Auxanō* means “to make grow”; (*sunauxanomai* / συναυξάνομαι), ==to grow together==, in step. The Greeks use it of the mind that grows with the body.
 

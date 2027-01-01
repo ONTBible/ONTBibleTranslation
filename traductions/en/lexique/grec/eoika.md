@@ -8,7 +8,7 @@
 
 A wave that the wind lifts and throws back: whoever asks while hesitating “eoiken *a wave of the sea*” (*James* 1:6). The verb (*eoika* / ἔοικα) means “to be like”. It has the form of a past tense, but it speaks of the present: the likeness is there, before your eyes.
 
-The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] is the only one to use it, twice, and each time ==to make us see a flaw through an image==. The second is a mirror. Whoever listens to the word without doing it “eoiken *a man who studies in a mirror the face he was born with*” (*James* 1:23). He looked at himself, he went away, “*and at once he forgot what he was like*” (*James* 1:24).
+The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] is the only one to use it, twice, and each time ==to make us see a flaw through an image==. The second is a mirror. Whoever listens to the word without doing it “eoiken [[L-homme-au-miroir|a man]] *who studies in a mirror the face he was born with*” (*James* 1:23). He looked at himself, he went away, “*and at once he forgot what he was like*” (*James* 1:24).
 
 ## How we know this
 

@@ -19,7 +19,7 @@ Del hombre mismo no se sabe nada más. En todas las demás partes, Qédāř es e
 
 ## Tiendas negras
 
-Esta gente vive en tiendas oscuras. Una joven tostada por el sol se sirve de ellas para describirse: «*Soy negra y hermosa, hijas de [[Yerushalayim|Yəřūshālayim]], como las tiendas de Qédāř*» (*Cantar de los Cantares* 1:5).
+Esta gente vive en tiendas oscuras. [[La-Shulammit|Una joven]] tostada por el sol se sirve de ellas para describirse: «*Soy negra y hermosa, hijas de [[Yerushalayim|Yəřūshālayim]], como las tiendas de Qédāř*» (*Cantar de los Cantares* 1:5).
 
 En un salmo, un hombre se queja de vivir como extranjero, «*cerca de las tiendas de Qédāř*» (*Salmos* 120:5). Él habla de **shālōm**, de paz, dice, y a su alrededor quieren la guerra.
 

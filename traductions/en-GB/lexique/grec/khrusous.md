@@ -24,7 +24,7 @@ The letter to the Hebrews keeps this setting. It describes the tent in the wilde
 
 Fifteen of the uses are in *Revelation*. A golden belt is fastened around the chest of the one who is “*like a son of man*” (*Revelation* 1:13). Twenty-four elders wear golden crowns (*Revelation* 4:4). The altar is of gold (*Revelation* 9:13), and so is the reed that measures the city (*Revelation* 21:15).
 
-The same adjective serves the other side too. Among the idols that people go on worshipping, some are of gold (*Revelation* 9:20), and the woman sitting on the beast holds “*a* khrusoun *cup in her hand, full of abominations*” (*Revelation* 17:4).
+The same adjective serves the other side too. Among the idols that people go on worshipping, some are of gold (*Revelation* 9:20), and [[La-grande-prostituee|the woman sitting on the beast]] holds “*a* khrusoun *cup in her hand, full of abominations*” (*Revelation* 17:4).
 
 ## How we know this
 

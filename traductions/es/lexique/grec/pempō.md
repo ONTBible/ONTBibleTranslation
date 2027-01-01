@@ -8,7 +8,7 @@
 
 ### Hacer salir
 
-Un hijo se lo ha gastado todo. Entra al servicio de un hombre del país, «*y este lo* epempsen *a sus campos a cuidar cerdos*» (*Lucas* 15:15). (*pempō* / πέμπω) es enviar. Los griegos lo dicen de un mensajero, de un soldado, de un niño al que mandan a la escuela, de una carta. Hasta el sueño, las visiones de la noche y los presagios se envían.
+[[Le-fils-qui-part-au-loin|Un hijo]] se lo ha gastado todo. Entra al servicio de [[Le-citoyen-du-pays-lointain|un hombre del país]], «*y este lo* epempsen *a sus campos a cuidar cerdos*» (*Lucas* 15:15). (*pempō* / πέμπω) es enviar. Los griegos lo dicen de un mensajero, de un soldado, de un niño al que mandan a la escuela, de una carta. Hasta el sueño, las visiones de la noche y los presagios se envían.
 
 Aquí también, todo puede salir. Los filipenses le hicieron llegar ayuda a [[Shaʾul-de-Tarsos|Shāʾūl]]: «*ya en* [[Thessalonike|Thessalonikē]], *una vez y hasta dos, me* epempsate *con qué atender a mi necesidad*» (*Filipenses* 4:16). Un **malʾākh** le grita al que está sentado en la nube: «Pempson *tu hoz y siega*» (*Apocalipsis* 14:15).
 

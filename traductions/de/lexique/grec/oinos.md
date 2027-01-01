@@ -10,7 +10,7 @@
 
 ### Im Schlauch, auf dem Tisch, auf der Wunde
 
-(*oinos* / οἶνος) ist der Wein. Jungen füllt man in neue Schläuche, sonst „*platzen die Schläuche, und der* oinos *läuft aus*“ (*Matthäus* 9:17). Auf einer Hochzeit geht er aus, und die Mutter von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt es ihm: „*Sie haben keinen* oinon“ (*Johannes* 2:3). Unterwegs gießt ein Mann aus [[Shomron|Shoməřōn]] ihn zusammen mit Öl auf die Wunden eines Unbekannten (*Lukas* 10:34).
+(*oinos* / οἶνος) ist der Wein. Jungen füllt man in neue Schläuche, sonst „*platzen die Schläuche, und der* oinos *läuft aus*“ (*Matthäus* 9:17). Auf einer Hochzeit geht er aus, und die Mutter von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt es ihm: „*Sie haben keinen* oinon“ (*Johannes* 2:3). Unterwegs gießt [[Le-Samaritain-qui-s-arrete|ein Mann]] aus [[Shomron|Shoməřōn]] ihn zusammen mit Öl auf die Wunden [[L-homme-blesse-sur-la-route-de-Yeriḥo|eines Unbekannten]] (*Lukas* 10:34).
 
 *Oinos* nennen die Griechen auch andere vergorene Getränke, aus Gerste oder aus Palmen.
 
@@ -22,7 +22,7 @@ Das Hebräische unterscheidet *yayin*, den Wein, und *tīrōsh*, den neuen Wein.
 
 Über den Wein gibt es nicht nur ein einziges Urteil. „*Betrinkt euch nicht mit* oinō“, sagt ein Brief (*Epheser* 5:18). Ein anderer rät [[Timoteos|Timotheos]], für seinen Magen ein wenig davon zu nehmen (*1. Timotheus* 5:23).
 
-In der *Offenbarung* wird er zum Bild des Zorns. Wer sich vor dem Tier niederwirft, wird „*vom* oinou *der Wut von* **ʾĔlohīm** *trinken, der unverdünnt in den Becher seines Zorns gegossen ist*“ (*Offenbarung* 14:10).
+In der *Offenbarung* wird er zum Bild des Zorns. Wer sich vor [[Le-huitieme-roi-de-la-vision|dem Tier]] niederwirft, wird „*vom* oinou *der Wut von* **ʾĔlohīm** *trinken, der unverdünnt in den Becher seines Zorns gegossen ist*“ (*Offenbarung* 14:10).
 
 ## Woher wir das wissen
 

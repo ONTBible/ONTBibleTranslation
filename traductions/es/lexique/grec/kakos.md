@@ -18,7 +18,7 @@ Un cochero, un piloto, un arquero que no valen nada en su oficio: el griego anti
 
 Está el mal cometido. [[Pilatos]] le pregunta a la multitud, a propósito de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*¿Pues qué* kakon *ha hecho?*» (*Mateo* 27:23).
 
-Y está el mal sufrido. Un carcelero va a matarse; [[Shaʾul-de-Tarsos|Shāʾūl]] le grita: «*No te hagas ningún* kakon» (*Hechos de los Apóstoles* 16:28). Más tarde, un animal se prende de la mano de [[Shaʾul-de-Tarsos|Shāʾūl]]. Él lo sacude en el fuego y «*no sufrió ningún* kakon» (*Hechos de los Apóstoles* 28:5). En un relato de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un pobre cubierto de llagas recibió «*los* kaka» durante su vida, y un rico los bienes (*Lucas* 16:25). Ahí se habla de desgracias, no de faltas.
+Y está el mal sufrido. Un carcelero va a matarse; [[Shaʾul-de-Tarsos|Shāʾūl]] le grita: «*No te hagas ningún* kakon» (*Hechos de los Apóstoles* 16:28). Más tarde, un animal se prende de la mano de [[Shaʾul-de-Tarsos|Shāʾūl]]. Él lo sacude en el fuego y «*no sufrió ningún* kakon» (*Hechos de los Apóstoles* 28:5). En un relato de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un pobre cubierto de llagas recibió «*los* kaka» durante su vida, y [[Le-riche-a-la-porte-d-ʾElʿazar|un rico]] los bienes (*Lucas* 16:25). Ahí se habla de desgracias, no de faltas.
 
 ### El **řaʿ** detrás
 

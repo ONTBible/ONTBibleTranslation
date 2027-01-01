@@ -17,7 +17,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, hat er
 
 In [[Dammeseq|Dammèsèq]] werden die Tore bewacht, weil man [[Shaʾul-de-Tarsos|Shāʾūl]] töten will. Er kommt anders hinaus. Er erzählt es selbst: „*Durch ein Fenster wurde ich in einem Korb hinabgelassen, durch den* teikhous“ (*2. Korinther* 11:33).
 
-Alle sechs Stellen in der *Offenbarung* beschreiben die Stadt, die vom **shāmayim** herabkommt: „*Sie hatte einen großen und hohen* teikhos, *sie hatte zwölf Tore*“ (*Offenbarung* 21:12).
+Alle sechs Stellen in der *Offenbarung* beschreiben [[L-epouse-de-l-agneau|die Stadt]], die vom **shāmayim** herabkommt: „*Sie hatte einen großen und hohen* teikhos, *sie hatte zwölf Tore*“ (*Offenbarung* 21:12).
 
 ## Woher wir das wissen
 

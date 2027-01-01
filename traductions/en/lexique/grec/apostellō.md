@@ -10,7 +10,7 @@
 
 ### Someone leaves on behalf of another
 
-A man is giving a great dinner. When the time comes, he “apesteilen *his servant to say to the guests: Come, it is ready now*” (*Luke* 14:17). The servant does not speak in his own name. He carries someone else's sentence.
+[[L-homme-au-grand-repas|A man]] is giving a great dinner. When the time comes, he “apesteilen *his servant to say to the guests: Come, it is ready now*” (*Luke* 14:17). [[Le-serviteur-du-grand-repas|The servant]] does not speak in his own name. He carries someone else's sentence.
 
 That is what (*apostellō* / ἀποστέλλω) says: ==to send off with a charge==. The Greeks use it for messengers and for troops. Another verb, *pempō*, tells of sending in general.
 
@@ -30,7 +30,7 @@ From this verb comes *apostolos*, the **shālīaḥ**, the one who is sent. [[Sh
 
 ### When the one sent is not a person, or is not named
 
-Once, it is a tool that goes out. When the grain is ripe, the man “apostellei *the sickle, because the harvest is here*” (*Mark* 4:29). And [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], who has the children of [[Beit-Leḥem|Béth Lèḥèm]] killed, “aposteilas” (*Matthew* 2:16): having sent. The verse does not say whom.
+Once, it is a tool that goes out. When the grain is ripe, [[L-homme-qui-seme-et-qui-dort|the man]] “apostellei *the sickle, because the harvest is here*” (*Mark* 4:29). And [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], who has the children of [[Beit-Leḥem|Béth Lèḥèm]] killed, “aposteilas” (*Matthew* 2:16): having sent. The verse does not say whom.
 
 ## How we know this
 

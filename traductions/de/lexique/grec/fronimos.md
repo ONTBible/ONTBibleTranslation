@@ -13,7 +13,7 @@
 
 Zehn junge Frauen gehen mit ihren Lampen hinaus. Fünf haben Öl als Vorrat mitgenommen. Von ihnen sagt die Erzählung (*fronimos* / φρόνιμος), in der Mehrzahl *fronimoi*. Die fünf anderen sind *mōrai*, töricht (*Matthäus* 25:2). Wer seine Geistesgegenwart behält und danach handelt, ist *fronimos*. Im Deutschen sagt man „klug“ oder „umsichtig“.
 
-Der Mann, der sein Haus auf den Fels baut, ist *fronimos* (*Matthäus* 7:24). Der Verwalter, dem man einen ganzen Haushalt anvertraut, muss es auch sein (*Lukas* 12:42).
+Der Mann, der sein Haus auf den Fels baut, ist *fronimos* (*Matthäus* 7:24). [[Le-serviteur-sage-ou-mauvais|Der Verwalter, dem man einen ganzen Haushalt anvertraut]], muss es auch sein (*Lukas* 12:42).
 
 ### Wie die Schlangen
 

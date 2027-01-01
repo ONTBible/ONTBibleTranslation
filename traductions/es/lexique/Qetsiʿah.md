@@ -16,7 +16,7 @@
 
 ## Una parte de la herencia
 
-Un salmo de bodas habla de esta corteza: los vestidos del rey huelen a mirra, a áloe y a casia (*Salmos* 45:9, es decir, 45:8 en muchas Biblias en español). [[ʾIyyov|ʾIyyōv]] hace de ella el nombre de su segunda hija (*Job* 42:14).
+Un salmo de bodas habla de esta corteza: los vestidos del [[Le-roi-du-psaume-45|rey]] huelen a mirra, a áloe y a casia (*Salmos* 45:9, es decir, 45:8 en muchas Biblias en español). [[ʾIyyov|ʾIyyōv]] hace de ella el nombre de su segunda hija (*Job* 42:14).
 
 Hace también por ella y por sus hermanas una cosa poco común. «*Su padre les dio una herencia en medio de sus hermanos*» (*Job* 42:15). Por lo general, una hija solo hereda si no hay hijos varones (*Números* 27:8). Qətsīʿāh tiene siete hermanos, y recibe su parte.
 

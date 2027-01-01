@@ -17,7 +17,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, all seven uses com
 
 ### Facing the wolf
 
-“*The* misthōtos, *who is not a* **řoʿèh**, *whose own the sheep are not, sees the wolf coming, leaves the sheep and runs away*” (*John* 10:12). The next verse gives the reason: he is paid, and he does not care about them.
+“*The* misthōtos, *who is not a* **řoʿèh**, *whose own the sheep are not, sees the wolf coming, leaves the sheep and runs away*” (*John* 10:12). The next verse gives the reason: [[Le-mercenaire-qui-fuit-le-loup|he is paid]], and he does not care about them.
 
 ## How we know this
 

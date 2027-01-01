@@ -11,7 +11,7 @@
 
 ### Ein Einziger unter vielen
 
-Eine Frau hat zehn Drachmen und verliert „mian“. Sie zündet eine Lampe an, fegt das Haus und sucht sorgfältig, bis sie sie findet (*Lukas* 15:8). Die Zahl „eins“ heißt (*heis* / εἷς) in der männlichen Form, *mia* in der weiblichen, *hen* für eine Sache. Die drei Formen sehen sich kaum ähnlich, aber es ist dasselbe Wort.
+[[La-femme-aux-dix-drachmes|Eine Frau]] hat zehn Drachmen und verliert „mian“. Sie zündet eine Lampe an, fegt das Haus und sucht sorgfältig, bis sie sie findet (*Lukas* 15:8). Die Zahl „eins“ heißt (*heis* / εἷς) in der männlichen Form, *mia* in der weiblichen, *hen* für eine Sache. Die drei Formen sehen sich kaum ähnlich, aber es ist dasselbe Wort.
 
 Es zählt, und es sondert aus. „*Kein* hen *Jota und keine* mia *Buchstabenspitze wird von der* Tōřāh *vergehen*“ (*Matthäus* 5:18). Mit einer Verneinung lässt es keinen Ausweg: „*Es gibt keinen* **tsaddīq**, *auch nicht* heis“ (*Römer* 3:10).
 

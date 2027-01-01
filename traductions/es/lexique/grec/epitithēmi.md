@@ -10,9 +10,9 @@
 
 ### Poner encima
 
-El pastor encuentra su oveja y «epitithēsin *sobre sus hombros, muy contento*» (*Lucas* 15:5). Eso es (*epitithēmi* / ἐπιτίθημι), de *epi*, «sobre», y *tithēmi*, «poner». Así ponen los griegos la ofrenda en el altar, los platos en la mesa, la tapa en la aljaba.
+[[Le-berger-aux-cent-brebis|El pastor]] encuentra su oveja y «epitithēsin *sobre sus hombros, muy contento*» (*Lucas* 15:5). Eso es (*epitithēmi* / ἐπιτίθημι), de *epi*, «sobre», y *tithēmi*, «poner». Así ponen los griegos la ofrenda en el altar, los platos en la mesa, la tapa en la aljaba.
 
-Lo que se pone puede pesar. Otros hombros, en *Mateo*, reciben cargas pesadas (*Mateo* 23:4). También los golpes se ponen, los de unos bandidos sobre un viajero (*Lucas* 10:30). Y también un nombre se pone: «epethēken *a* [[Kefaʾ|Shimʿōn]] *el nombre de* [[Kefaʾ|Kéfāʾ]]» (*Marcos* 3:16).
+Lo que se pone puede pesar. Otros hombros, en *Mateo*, reciben cargas pesadas (*Mateo* 23:4). También los golpes se ponen, los de unos bandidos sobre [[L-homme-blesse-sur-la-route-de-Yeriḥo|un viajero]] (*Lucas* 10:30). Y también un nombre se pone: «epethēken *a* [[Kefaʾ|Shimʿōn]] *el nombre de* [[Kefaʾ|Kéfāʾ]]» (*Marcos* 3:16).
 
 ### Poner las manos
 

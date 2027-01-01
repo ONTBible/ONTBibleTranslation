@@ -14,7 +14,7 @@ Ein Land, in dem man keine Quelle findet, ist (*anudros* / ἄνυδρος), „
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, wurden 18 Stellen verglichen. Zehnmal hat das Hebräische (*tsiyyāh* / צִיָּה | *anudros* / ἄνυδρος), die Trockenheit. So nennt *Jeremia* das Land der Wüste, durch das niemand zieht und in dem kein **ʾādām** wohnt (*Jeremia* 2:6).
 
-Eine unreine **řūaḥ**, die aus einem Menschen ausgefahren ist, „*zieht durch* anudrōn *Gegenden, sucht Ruhe und findet keine*“ (*Matthäus* 12:43). Bei *Lukas* steht dasselbe Wort (*Lukas* 11:24).
+Eine unreine **řūaḥ**, die aus [[L-homme-ou-l-esprit-revient|einem Menschen]] ausgefahren ist, „*zieht durch* anudrōn *Gegenden, sucht Ruhe und findet keine*“ (*Matthäus* 12:43). Bei *Lukas* steht dasselbe Wort (*Lukas* 11:24).
 
 Zwei Briefe sprechen damit von bestimmten Menschen. Der eine sagt „anudroi *Quellen*“ (*2. Petrus* 2:17), der andere „anudroi *Wolken, von den Winden fortgetrieben*“ (*Judas* 1:12).
 

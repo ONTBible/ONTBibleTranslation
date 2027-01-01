@@ -16,7 +16,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, diez de los veinti
 
 ### Dar molestias
 
-«*No me causes* kopous», responde el hombre ya acostado al amigo que llama a su puerta (*Lucas* 11:7). Es una manera corriente de decir: no me molestes. Así defiende [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a la mujer del perfume: «*¿por qué le causan* kopous *a esta mujer?*» (*Mateo* 26:10).
+«*No me causes* kopous», responde [[L-ami-deja-couche|el hombre ya acostado]] al [[L-ami-qui-demande-trois-pains|amigo que llama a su puerta]] (*Lucas* 11:7). Es una manera corriente de decir: no me molestes. Así defiende [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a la mujer del perfume: «*¿por qué le causan* kopous *a esta mujer?*» (*Mateo* 26:10).
 
 ### El trabajo de otros
 

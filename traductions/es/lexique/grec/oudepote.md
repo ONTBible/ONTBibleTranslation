@@ -12,7 +12,7 @@
 
 *Oude*, «ni siquiera»; *pote*, «un día», «una vez». Juntos, (*oudepote* / οὐδέποτε) dice «nunca».
 
-Puede mirar hacia atrás una vida entera. En [[Lustra]], un hombre cojo de nacimiento «oudepote *había caminado*» (*Hechos de los Apóstoles* 14:8). El hijo mayor de la parábola echa cuentas con su padre: «oudepote *he desobedecido una orden tuya, y a mí* oudepote *me diste un cabrito*» (*Lucas* 15:29).
+Puede mirar hacia atrás una vida entera. En [[Lustra]], un hombre cojo de nacimiento «oudepote *había caminado*» (*Hechos de los Apóstoles* 14:8). [[Le-fils-aine-qui-ne-veut-pas-entrer|El hijo mayor]] de la parábola echa cuentas con [[Le-pere-des-deux-fils|su padre]]: «oudepote *he desobedecido una orden tuya, y a mí* oudepote *me diste un cabrito*» (*Lucas* 15:29).
 
 También puede adentrarse en el futuro. «*Yo* oudepote *tropezaré*», dice [[Kefaʾ|Kéfāʾ]] (*Mateo* 26:33). En la frase siguiente, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le anuncia que esa misma noche, antes de que cante el gallo, lo negará tres veces.
 

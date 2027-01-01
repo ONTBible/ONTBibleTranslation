@@ -8,7 +8,7 @@
 
 The ax is called *pelekus*. The verb drawn from it, (*pelekizō* / πελεκίζω), says what it does: it chops. The Greeks used it above all for ==a head being cut off==. “Behead” gives the result; the Greek verb lets you see the tool.
 
-In a vision, thrones are set up. The man who tells it also sees “*the* **nèfèsh** *of those who had been* pepelekismenōn *because of the testimony of* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *and because of the* **dāvāř** of **ʾĔlohīm**” (*Revelation* 20:4). The verse also speaks of those who did not worship the beast. They lived, it says, and reigned with the Anointed One for a thousand years.
+In a vision, thrones are set up. The man who tells it also sees “*the* **nèfèsh** *of those who had been* pepelekismenōn *because of the testimony of* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *and because of the* **dāvāř** of **ʾĔlohīm**” (*Revelation* 20:4). The verse also speaks of those who did not worship [[Le-huitieme-roi-de-la-vision|the beast]]. They lived, it says, and reigned with the Anointed One for a thousand years.
 
 ## How we know this
 

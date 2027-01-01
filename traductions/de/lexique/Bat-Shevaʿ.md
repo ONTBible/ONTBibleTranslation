@@ -23,7 +23,7 @@ Es ist Abend. [[Dāwid]] ist in [[Yerushalayim|Yəřūshālayim]] geblieben, wä
 
 Ihr Mann, [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] der [[Ḥittī]], weigert sich, nach Hause zu gehen, solange die Lade von **YHWH** und [[Yisraʾel|YisřāʾÉl]] in Hütten lagern (2. Samuel 11:11). Er selbst bringt [[Yoʾav|Yōʾāv]] den Brief, der seinen Tod befiehlt. Sie beweint ihn, dann lässt [[Dawid|Dāwid]] sie in sein Haus kommen.
 
-Da erzählt [[Natan-le-naviʾ|Nāthān]] dem **mèlèkh** die Geschichte eines Armen, der nur ein kleines Schaf hatte. Es aß von seinem Brot, trank aus seinem Becher, schlief an seiner Seite, „*und es war für ihn wie eine Tochter*“ — *kə-vath* (2. Samuel 12:3). Das Gleichnis nennt sie nicht. Es sagt nur ==die erste Hälfte ihres Namens==.
+Da erzählt [[Natan-le-naviʾ|Nāthān]] dem **mèlèkh** die Geschichte [[Le-pauvre-de-Natan|eines Armen]], der nur ein kleines Schaf hatte. Es aß von seinem Brot, trank aus seinem Becher, schlief an seiner Seite, „*und es war für ihn wie eine Tochter*“ — *kə-vath* (2. Samuel 12:3). Das Gleichnis nennt sie nicht. Es sagt nur ==die erste Hälfte ihres Namens==.
 
 [[Le-premier-fils-de-Bat-Shevaʿ|Das Kind]] stirbt. Da schreibt der Text zum ersten Mal „*Bath-Shèvaʿ, seine Frau*“: [[Dawid|Dāwid]] tröstet sie — das Verb ist **nāḥam** —, und sie bringt [[Shelomoh|Shəlomoh]] zur Welt. **YHWH** liebt ihn, und [[Natan-le-naviʾ|Nāthān]] gibt ihm einen zweiten Namen, [[Shelomoh|YədīdəYāh]] (2. Samuel 12:24-25).
 

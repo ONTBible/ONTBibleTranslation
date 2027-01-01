@@ -11,7 +11,7 @@
 
 A speaker talks, and people sit in front of him. Each of them is an (*akroatēs* / ἀκροατής), a hearer. The word also serves for the student who follows a teacher. There is nothing to blame in that: listening is a serious occupation.
 
-The reproach comes from the word set opposite. The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] contrasts the hearer with the *poiētēs*, the one who does: “*Become people who do the word, and not only* akroatai” (*James* 1:22). It compares the person who stops there to a man who looks at his face in a mirror, goes away, and at once forgets what he looks like. The one who acts has not become “*an* akroatēs *of forgetting*” (*James* 1:25).
+The reproach comes from the word set opposite. The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] contrasts the hearer with the *poiētēs*, the one who does: “*Become people who do the word, and not only* akroatai” (*James* 1:22). It compares the person who stops there to [[L-homme-au-miroir|a man]] who looks at his face in a mirror, goes away, and at once forgets what he looks like. The one who acts has not become “*an* akroatēs *of forgetting*” (*James* 1:25).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] sets up the same pair about the *Tōřāh*: “*it is not the* akroatai *of the* Tōřāh *who are* **tsaddīq** *before* **ʾĔlohīm**” (*Romans* 2:13).
 

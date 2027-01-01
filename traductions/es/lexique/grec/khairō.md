@@ -11,7 +11,7 @@
 
 ### La alegría ante algo
 
-Un hombre encuentra la oveja que había perdido y se la pone sobre los hombros, *khairōn*, «lleno de alegría» (*Lucas* 15:5). (*Khairō* / χαίρω) es alegrarse. La alegría puede venir de una cosa precisa: unos hombres ven la estrella y «ekharēsan *con una alegría muy grande*» (*Mateo* 2:10).
+[[Le-berger-aux-cent-brebis|Un hombre]] encuentra la oveja que había perdido y se la pone sobre los hombros, *khairōn*, «lleno de alegría» (*Lucas* 15:5). (*Khairō* / χαίρω) es alegrarse. La alegría puede venir de una cosa precisa: unos hombres ven la estrella y «ekharēsan *con una alegría muy grande*» (*Mateo* 2:10).
 
 La cosa puede ser mala. Cuando [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] se ofrece a entregar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], los jefes de los **kohănīm** «ekharēsan» también (*Marcos* 14:11).
 

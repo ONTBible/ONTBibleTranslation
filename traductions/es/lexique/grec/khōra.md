@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre rico tiene buenas tierras. «*La* khōra *de un hombre rico había dado mucho fruto*» (*Lucas* 12:16), y él ya no sabe dónde guardar la cosecha. Aquí, la (*khōra* / χώρα) es una finca, unos campos. En otros lugares, la misma palabra designa todo un país.
+[[Le-riche-aux-greniers|Un hombre rico]] tiene buenas tierras. «*La* khōra *de un hombre rico había dado mucho fruto*» (*Lucas* 12:16), y él ya no sabe dónde guardar la cosecha. Aquí, la (*khōra* / χώρα) es una finca, unos campos. En otros lugares, la misma palabra designa todo un país.
 
 ### Un espacio ocupado
 

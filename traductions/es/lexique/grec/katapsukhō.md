@@ -11,7 +11,7 @@
 
 Un soplo de aire, un poco de agua, y el calor baja. (*katapsukhō* / καταψύχω) significa refrescar, enfriar. Los griegos lo usan para un cuerpo, y hasta para un impulso que no se deja enfriar.
 
-En un relato de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un rico ha muerto y sufre. Divisa de lejos a [[ʾAvraham|ʾAvřāhām]], y junto a él a [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]]. Pide que se lo envíen «*para que moje en agua la punta del dedo y* katapsuxē *mi lengua*» (*Lucas* 16:24).
+En un relato de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Le-riche-a-la-porte-d-ʾElʿazar|un rico]] ha muerto y sufre. Divisa de lejos a [[ʾAvraham|ʾAvřāhām]], y junto a él a [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]]. Pide que se lo envíen «*para que moje en agua la punta del dedo y* katapsuxē *mi lengua*» (*Lucas* 16:24).
 
 ## Cómo lo sabemos
 

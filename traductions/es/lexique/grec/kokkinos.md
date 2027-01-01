@@ -18,7 +18,7 @@ Una encina lleva unos granos que se tomaban por bayas. De ellos se saca un tinte
 
 Los soldados desnudan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y «*le pusieron encima un manto* kokkinēn» (*Mateo* 27:28), antes de saludarlo como rey, para burlarse.
 
-En el *Apocalipsis*, una mujer «*estaba envuelta en púrpura y en* kokkinon, *y dorada de oro*» (*Apocalipsis* 17:4). Está sentada sobre una bestia del mismo color. Más adelante, la escarlata figura en el cargamento que los mercaderes ya no venden (18:12).
+En el *Apocalipsis*, [[La-grande-prostituee|una mujer]] «*estaba envuelta en púrpura y en* kokkinon, *y dorada de oro*» (*Apocalipsis* 17:4). Está sentada sobre una bestia del mismo color. Más adelante, la escarlata figura en el cargamento que los mercaderes ya no venden (18:12).
 
 ## Cómo lo sabemos
 

@@ -15,7 +15,7 @@ A bird gathers her young and covers them. What covers them is the (*pterux* / π
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the word stands for (*kānāf* / כָּנָף | *pterux* / πτέρυξ), the wing, in 47 of the 52 uses compared. A psalm says of **YHWH**: “*under his wings you will seek shelter*” (*Psalms* 91:4).
 
-Three other uses are in *Revelation*. Four living beings have six wings each (4:8). Locusts have wings too, and their noise is “*like a noise of chariots*” (9:9). And a woman receives “*the two* pteruges *of the great eagle*” to fly away into the wilderness (*Revelation* 12:14).
+Three other uses are in *Revelation*. Four living beings have six wings each (4:8). Locusts have wings too, and their noise is “*like a noise of chariots*” (9:9). And [[La-femme-vetue-du-soleil|a woman]] receives “*the two* pteruges *of the great eagle*” to fly away into the wilderness (*Revelation* 12:14).
 
 ## How we know this
 

@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein Sohn hat weit weg von zu Hause alles ausgegeben. „*Es kam ein schwerer* limos *in jenes Land, und er selbst fing an, Mangel zu leiden*“ (*Lukas* 15:14). Drei Verse weiter sagt er sich: „*Und ich sterbe hier vor* limō“ (*Lukas* 15:17).
+[[Le-fils-qui-part-au-loin|Ein Sohn]] hat weit weg von zu Hause alles ausgegeben. „*Es kam ein schwerer* limos *in jenes Land, und er selbst fing an, Mangel zu leiden*“ (*Lukas* 15:14). Drei Verse weiter sagt er sich: „*Und ich sterbe hier vor* limō“ (*Lukas* 15:17).
 
 Das Deutsche braucht zwei Wörter, erst „Hungersnot“, dann „Hunger“. ==Das Griechische bleibt bei einem==: (*limos* / λιμός) ist der Mangel an Brot, in einem Land oder in einem Bauch.
 

@@ -30,7 +30,7 @@ When [[Dawid|Dāwid]] says “*I saw* **YHWH** enōpion *me always*” (*Acts of
 
 To be seen is also to be weighed. Some women tell the **shəlīḥīm** about the empty tomb, and their words “*seemed* enōpion *them like raving*” (*Luke* 24:11). “In their eyes”, we would say in English, which has kept the same image.
 
-The son who comes home to his father says to him: “*I have missed the mark against the* **shāmayim** *and* enōpion *you*” (*Luke* 15:21). And [[Shaʾul-de-Tarsos|Shāʾūl]] calls **ʾĔlohīm** as his witness: “*what I am writing to you, look,* enōpion **ʾĔlohīm**, *I am not lying*” (*Galatians* 1:20).
+[[Le-fils-qui-part-au-loin|The son]] who comes home to [[Le-pere-des-deux-fils|his father]] says to him: “*I have missed the mark against the* **shāmayim** *and* enōpion *you*” (*Luke* 15:21). And [[Shaʾul-de-Tarsos|Shāʾūl]] calls **ʾĔlohīm** as his witness: “*what I am writing to you, look,* enōpion **ʾĔlohīm**, *I am not lying*” (*Galatians* 1:20).
 
 ## How we know this
 

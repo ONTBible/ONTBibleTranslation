@@ -10,7 +10,7 @@
 
 El grano está en la tierra, sale un brote. Eso es (*blastanō* / βλαστάνω): brotar, germinar. Los poetas griegos lo dijeron también de un niño que nace, y de la isla de [[Rodos]] salida del mar.
 
-En una parábola, un hombre ha echado la semilla. Duerme, se levanta, noche y día, «*y la semilla* blasta *y se alarga, sin que él mismo sepa cómo*» (*Marcos* 4:27).
+En una parábola, [[L-homme-qui-seme-et-qui-dort|un hombre]] ha echado la semilla. Duerme, se levanta, noche y día, «*y la semilla* blasta *y se alarga, sin que él mismo sepa cómo*» (*Marcos* 4:27).
 
 El verbo tiene también un sentido activo, más tardío: hacer brotar. Después de la oración de [[ʾEliyyahu|ʾÉliYYāhū]], «*el* **shāmayim** *dio lluvia y la* **ʾèřèts** eblastēsen *su fruto*» (*Santiago* 5:18). Esta vez, es la tierra la que produce.
 

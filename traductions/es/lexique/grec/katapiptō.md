@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-Se cae hasta abajo: (*katapiptō* / καταπίπτω) añade a *piptō*, caer, la idea de bajar. Lo hace un grano en la parábola del sembrador: «*otro* katepesen *sobre la piedra*»; brotó, y después se secó por falta de humedad (*Lucas* 8:6).
+Se cae hasta abajo: (*katapiptō* / καταπίπτω) añade a *piptō*, caer, la idea de bajar. Lo hace un grano en la parábola del [[Le-semeur|sembrador]]: «*otro* katepesen *sobre la piedra*»; brotó, y después se secó por falta de humedad (*Lucas* 8:6).
 
 También caen hombres. En pleno mediodía, en el camino, una luz envuelve a [[Shaʾul-de-Tarsos|Shāʾūl]] y a los que van con él. «*Cuando todos nosotros* katapesontōn *a tierra, oí una voz*» (*Hechos de los Apóstoles* 26:14).
 

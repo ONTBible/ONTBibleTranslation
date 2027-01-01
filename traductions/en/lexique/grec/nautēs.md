@@ -12,7 +12,7 @@ The fourteenth night adrift. “*Toward the middle of the night, the* nautai *su
 
 These sailors are trying to escape from the ship. They lower the boat into the sea, “*on the pretext*” of going to lay out anchors from the bow (*Acts of the Apostles* 27:30). [[Shaʾul-de-Tarsos|Shāʾūl]] warns the soldiers and their commander of a hundred that they will not be saved if these men leave the ship. The soldiers cut the ropes of the boat.
 
-In Revelation, the *nautai* watch the great city burn. With the pilots and all those who live from the sea, they “*stood at a distance*” (*Revelation* 18:17).
+In Revelation, the *nautai* watch [[La-grande-prostituee|the great city]] burn. With the pilots and all those who live from the sea, they “*stood at a distance*” (*Revelation* 18:17).
 
 ## How we know this
 

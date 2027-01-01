@@ -13,7 +13,7 @@
 
 Ein großes Schiff, von heftigen Winden getrieben, wird „*von einem* elakhistou *Ruder*“ gelenkt (*Jakobus* 3:4). Das Wort (*elakhistos* / ἐλάχιστος) ist ein Superlativ: ==der kleinste, der geringste==. In dieser Zeit bedeutet es oft einfach „ganz klein“.
 
-Es misst eine Größe, eine Menge, einen Rang. Der Knecht, der „*in* elakhistō“ zuverlässig war, bekommt zehn Städte (*Lukas* 19:17). Dass die Korinther über ihn urteilen, ist für [[Shaʾul-de-Tarsos|Shāʾūl]] ein *elakhiston*, also so gut wie nichts (*1. Korinther* 4:3).
+Es misst eine Größe, eine Menge, einen Rang. [[Le-serviteur-aux-dix-mines|Der Knecht]], der „*in* elakhistō“ zuverlässig war, bekommt zehn Städte (*Lukas* 19:17). Dass die Korinther über ihn urteilen, ist für [[Shaʾul-de-Tarsos|Shāʾūl]] ein *elakhiston*, also so gut wie nichts (*1. Korinther* 4:3).
 
 ### Die Kleinen, die zählen
 

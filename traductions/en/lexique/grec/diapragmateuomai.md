@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A man of high rank goes off to a distant place. He leaves ten slaves a sum of money, with an order: *pragmateusasthe*, “do business”. When he returns, he calls them “*to find out what they had* diepragmateusanto” (*Luke* 19:15).
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|A man of high rank]] goes off to a distant place. He leaves ten slaves a sum of money, with an order: *pragmateusasthe*, “do business”. When he returns, he calls them “*to find out what they had* diepragmateusanto” (*Luke* 19:15).
 
 It is almost the same verb, with *dia* in front: (*diapragmateuomai* / διαπραγματεύομαι). This small addition ==carries the action through to the end==. The first verb told them to trade; the second asks what the trading has brought in. The first slave answers with a figure: one mina has made ten more.
 

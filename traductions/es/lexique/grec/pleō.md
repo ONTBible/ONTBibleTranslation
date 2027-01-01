@@ -10,7 +10,7 @@
 
 Los demás usos son en el mar. En *Hechos de los Apóstoles*, [[Shaʾul-de-Tarsos|Shāʾūl]] va prisionero en un barco sorprendido por la tempestad. Un **malʾākh** le habló durante la noche: «*mira,* **ʾĔlohīm** *te ha regalado a todos los que* pleontas *contigo*» (*Hechos de los Apóstoles* 27:24).
 
-Cuando cae la gran ciudad del *Apocalipsis*, los que viven del mar se detienen a lo lejos: pilotos, marineros, y «*todo el que* pleōn *hacia un lugar*» (*Apocalipsis* 18:17). La expresión es inusual; probablemente se refiere a la gente que viaja por mar.
+Cuando cae [[La-grande-prostituee|la gran ciudad]] del *Apocalipsis*, los que viven del mar se detienen a lo lejos: pilotos, marineros, y «*todo el que* pleōn *hacia un lugar*» (*Apocalipsis* 18:17). La expresión es inusual; probablemente se refiere a la gente que viaja por mar.
 
 ## Cómo lo sabemos
 

@@ -21,7 +21,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt e
 
 ### Für einen Sohn, für ʾĕlohīm
 
-Ein Vater hat seinen verlorenen Sohn wieder: „*Holt das gemästete Kalb*, thusate, *lasst uns essen und uns freuen*“ (*Lukas* 15:23). Von einem Altar ist in der Geschichte keine Rede. Ebenso sagt eine Stimme zu [[Kefaʾ|Kéfāʾ]], der allerlei Tiere vor sich sieht: „thuson *und iss*“ (*Apostelgeschichte* 10:13).
+[[Le-pere-des-deux-fils|Ein Vater]] hat [[Le-fils-qui-part-au-loin|seinen verlorenen Sohn]] wieder: „*Holt das gemästete Kalb*, thusate, *lasst uns essen und uns freuen*“ (*Lukas* 15:23). Von einem Altar ist in der Geschichte keine Rede. Ebenso sagt eine Stimme zu [[Kefaʾ|Kéfāʾ]], der allerlei Tiere vor sich sieht: „thuson *und iss*“ (*Apostelgeschichte* 10:13).
 
 In [[Lustra]] ist es die andere Bedeutung. Die Menge hält [[Barnabas]] und [[Shaʾul-de-Tarsos|Shāʾūl]] für **ʾĕlohīm**, die zu den Menschen herabgestiegen sind, und man führt Stiere herbei, um zu *thuein* (*Apostelgeschichte* 14:13). Die beiden Männer können sie nur mit Mühe davon abhalten (*Apostelgeschichte* 14:18).
 

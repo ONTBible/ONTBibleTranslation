@@ -16,7 +16,7 @@ Lo debido puede ser amargo. Uno de los dos hombres crucificados junto a [[Yeshua
 
 ### Recobrar
 
-También se puede recibir de nuevo lo que se había perdido. Los griegos lo dicen de una ciudad reconquistada. En la parábola, un servidor le explica al hermano mayor por qué han matado el ternero gordo: el padre «*lo* apelaben *sano y salvo*» (*Lucas* 15:27). «Lo» es el hijo que se había ido lejos.
+También se puede recibir de nuevo lo que se había perdido. Los griegos lo dicen de una ciudad reconquistada. En la parábola, [[Le-serviteur-qui-parle-au-fils-aine|un servidor]] le explica al [[Le-fils-aine-qui-ne-veut-pas-entrer|hermano mayor]] por qué han matado el ternero gordo: [[Le-pere-des-deux-fils|el padre]] «*lo* apelaben *sano y salvo*» (*Lucas* 15:27). «Lo» es [[Le-fils-qui-part-au-loin|el hijo que se había ido lejos]].
 
 ### Llevar aparte
 

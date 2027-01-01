@@ -11,7 +11,7 @@
 
 A rock whose crystals sparkle in the sun: that is what (*marmaros* / μάρμαρος) is at first. The word is close to *marmairō*, “to shine”. Later, it settled on the stone we still call “marble”.
 
-It appears once, in the cargo that the merchants of the earth can no longer sell, because the great city has fallen. The list goes from gold to pearls, from fabrics to rare woods, then to objects “*of bronze, of iron and of* marmarou” (*Revelation* 18:12). Marble comes in here as the material of luxury goods, not as a block from the quarry.
+It appears once, in the cargo that the merchants of the earth can no longer sell, because [[La-grande-prostituee|the great city]] has fallen. The list goes from gold to pearls, from fabrics to rare woods, then to objects “*of bronze, of iron and of* marmarou” (*Revelation* 18:12). Marble comes in here as the material of luxury goods, not as a block from the quarry.
 
 ## How we know this
 

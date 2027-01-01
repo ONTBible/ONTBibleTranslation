@@ -15,7 +15,7 @@ Ein Edelstein von goldenem Grün. Sein Name, (*khrusoprasos* / χρυσόπρα�
 
 Das Deutsche hat das Wort behalten: „Chrysopras“. Ob der Stein, der heute so heißt, genau der Stein der Alten ist, dafür gibt es keine Gewähr.
 
-Er steht nur in einem Vers, in der Liste der Grundsteine der neuen Stadt: „*der zehnte* khrusoprasos“ (*Offenbarung* 21:20). Dort kommt er nach dem Topas und vor dem Hyazinth.
+Er steht nur in einem Vers, in der Liste der Grundsteine [[L-epouse-de-l-agneau|der neuen Stadt]]: „*der zehnte* khrusoprasos“ (*Offenbarung* 21:20). Dort kommt er nach dem Topas und vor dem Hyazinth.
 
 ## Woher wir das wissen
 

@@ -12,9 +12,9 @@
 
 Wer sich etwas geliehen und es noch nicht zurückgegeben hat, ist ein (*khreofeiletēs* / χρεοφειλέτης). Das Wort nennt die Schuld gleich zweimal: *khreos*, die Schuld, und *ofeiletēs*, der, der schuldet.
 
-Es steht in zwei Gleichnissen von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], und beide Male wird diesen Leuten ein Teil der Schuld erlassen oder die ganze. Im ersten hatte „*ein Geldverleiher zwei* khreofeiletai“ (*Lukas* 7:41). Der eine schuldet fünfhundert Denare, der andere fünfzig. Keiner von beiden kann zahlen, und der Geldverleiher schenkt ihnen alles.
+Es steht in zwei Gleichnissen von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], und beide Male wird diesen Leuten ein Teil der Schuld erlassen oder die ganze. Im ersten hatte „*ein Geldverleiher zwei* khreofeiletai“ (*Lukas* 7:41). [[Le-debiteur-de-cinq-cents-deniers|Der eine]] schuldet fünfhundert Denare, [[Le-debiteur-de-cinquante-deniers|der andere]] fünfzig. Keiner von beiden kann zahlen, und [[Le-preteur-aux-deux-debiteurs|der Geldverleiher]] schenkt ihnen alles.
 
-Im zweiten wird ein Verwalter seine Stelle verlieren. Er ruft „*die* khreofeiletōn *seines Herrn*“ einen nach dem anderen zu sich (*Lukas* 16:5). Sie schulden Öl und Weizen, und zwar viel. Er lässt sie ihren Schuldschein neu schreiben: Aus hundert Maß Öl werden fünfzig, aus hundert Maß Weizen achtzig. Er hofft, dass sie ihn danach bei sich aufnehmen.
+Im zweiten wird [[L-intendant-habile|ein Verwalter]] seine Stelle verlieren. Er ruft „*die* khreofeiletōn *seines Herrn*“ einen nach dem anderen zu sich (*Lukas* 16:5). Sie schulden Öl und Weizen, und zwar viel. Er lässt sie ihren Schuldschein neu schreiben: Aus hundert Maß Öl werden fünfzig, aus hundert Maß Weizen achtzig. Er hofft, dass sie ihn danach bei sich aufnehmen.
 
 ## Woher wir das wissen
 

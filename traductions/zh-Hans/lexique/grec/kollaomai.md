@@ -20,7 +20,7 @@
 
 ### 粘到谁身上
 
-一个败光了家产的儿子“ekollēthē *那地方的一个居民*”，那人打发他去放猪（*路加福音* 15:15）。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）到了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），想要 *kollasthai* 门徒们，可是大家都怕他（*使徒行传* 9:26）。他给罗马人写道：“kollōmenoi *那好的*”（*罗马书* 12:9）。
+[[Le-fils-qui-part-au-loin|一个败光了家产的儿子]]“ekollēthē *那地方的*[[Le-citoyen-du-pays-lointain|一个居民]]”，那人打发他去放猪（*路加福音* 15:15）。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）到了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），想要 *kollasthai* 门徒们，可是大家都怕他（*使徒行传* 9:26）。他给罗马人写道：“kollōmenoi *那好的*”（*罗马书* 12:9）。
 
 ## 我们从哪里知道
 

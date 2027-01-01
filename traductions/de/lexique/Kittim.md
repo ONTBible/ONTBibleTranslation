@@ -15,7 +15,7 @@
 
 An seinen acht Stellen blickt der Name fast immer aufs offene Meer. Das Holz der Schiffe von [[Tsor|Tsoř]] kommt von dort, mit Elfenbein verziert (*Ezechiel* 27:6). Dorthin flieht man, als [[Tsidon|Tsīdon]] fällt (*Jesaja* 23:12). Und wenn *Jeremia* sagen will: „Geht und seht am Ende der Welt nach“, dann sagt er: „*Fahrt hinüber zu den Inseln der Kittiyyīm und seht*“ (*Jeremia* 2:10).
 
-Aber was fern ist, kann kommen. [[Bilʿam|Bilʿām]] kündigt es an: „*Schiffe, von der Seite von Kittīm*“ (*Numeri* 24:24). Das Wort sagt nicht, wer an Bord ist; es sagt, ==woher sie kommen==. *Daniel* 11:30 nimmt es wieder auf: „*Schiffe von Kittīm werden gegen ihn kommen*“; „ihn“, das ist der König des Nordens. Die lateinische Übersetzung schreibt hier ==„die Römer“==.
+Aber was fern ist, kann kommen. [[Bilʿam|Bilʿām]] kündigt es an: „*Schiffe, von der Seite von Kittīm*“ (*Numeri* 24:24). Das Wort sagt nicht, wer an Bord ist; es sagt, ==woher sie kommen==. *Daniel* 11:30 nimmt es wieder auf: „*Schiffe von Kittīm werden gegen ihn kommen*“; „ihn“, das ist [[Le-roi-meprise|der König des Nordens]]. Die lateinische Übersetzung schreibt hier ==„die Römer“==.
 
 Die Rollen, die beim Toten Meer gefunden wurden, tun dasselbe. Im Kommentar zu *Habakuk* sind die Kittīm ==die Römer==, die gerade in die Geschichte des Landes eingetreten sind; in der Kriegsrolle marschieren sie mit den Söhnen der Finsternis. Der Name einer Insel bezeichnet am Ende ==die Macht, die vom Meer kommt==, welche es auch sein mag, wenn man schreibt.
 

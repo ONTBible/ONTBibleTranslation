@@ -8,11 +8,11 @@
 
 ## Was das Wort sagt
 
-Reich sein oder es werden: (*plouteō* / πλουτέω) kann beides, je nach der Zeitform des Verbs. Die Händler, die um die große Stadt in Flammen weinen, sind „*die, die durch sie reich geworden sind*“ (*Offenbarung* 18:15).
+Reich sein oder es werden: (*plouteō* / πλουτέω) kann beides, je nach der Zeitform des Verbs. Die Händler, die um [[La-grande-prostituee|die große Stadt]] in Flammen weinen, sind „*die, die durch sie reich geworden sind*“ (*Offenbarung* 18:15).
 
 ### Es sein wollen
 
-„*Die, die* ploutein *wollen, geraten in eine Prüfung und in eine Falle*“ (*1. Timotheus* 6:9). Der Satz zielt auf das Verlangen. Ein paar Zeilen weiter verlangt derselbe Brief von den Reichen, „*an schönen Werken zu* ploutein“ (*1. Timotheus* 6:18). In einem Gleichnis ist der Mann, der für sich selbst Schätze sammelt, nicht reich „*für* **ʾĔlohīm**“ (*Lukas* 12:21).
+„*Die, die* ploutein *wollen, geraten in eine Prüfung und in eine Falle*“ (*1. Timotheus* 6:9). Der Satz zielt auf das Verlangen. Ein paar Zeilen weiter verlangt derselbe Brief von den Reichen, „*an schönen Werken zu* ploutein“ (*1. Timotheus* 6:18). In einem Gleichnis ist [[Le-riche-aux-greniers|der Mann, der für sich selbst Schätze sammelt]], nicht reich „*für* **ʾĔlohīm**“ (*Lukas* 12:21).
 
 ### Glauben, man sei es
 

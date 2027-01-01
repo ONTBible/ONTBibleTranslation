@@ -10,7 +10,7 @@
 
 ## Der **Shém**
 
-(*Tiřtsāh* / תִּרְצָה). Der Name bedeutet „Gefallen“ oder „Schönheit“. Auch eine Stadt in [[Kenaʿan|Kənaʿan]] trägt ihn. Ein Liebeslied nennt sie: „*Du bist schön, meine Freundin, wie [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]*“ (*Hoheslied* 6:4).
+(*Tiřtsāh* / תִּרְצָה). Der Name bedeutet „Gefallen“ oder „Schönheit“. Auch eine Stadt in [[Kenaʿan|Kənaʿan]] trägt ihn. Ein Liebeslied nennt sie: „*Du bist schön,* [[La-Shulammit|meine Freundin]], *wie [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]*“ (*Hoheslied* 6:4).
 
 ## Die Fünfte, dann die Zweite
 

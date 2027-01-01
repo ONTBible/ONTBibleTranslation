@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Un rey casa a su hijo, y los invitados no vienen. Les manda decir que todo está listo: «*mis toros y los* sitista *ya están sacrificados*» (*Mateo* 22:4).
+[[Le-roi-des-noces|Un rey]] casa a [[Le-fils-du-roi-des-noces|su hijo]], y los invitados no vienen. Les manda decir que todo está listo: «*mis toros y los* sitista *ya están sacrificados*» (*Mateo* 22:4).
 
 El adjetivo (*sitistos* / σιτιστός) quiere decir «cebado». Esos *sitista* son, pues, animales alimentados a propósito para la mesa. La palabra viene de un verbo sacado de *sitos*, el trigo. Tiene el mismo sentido que *siteutos*, la palabra del ternero cebado en [[Loukas|Lūqās]]. En esta frase está empleada sola, sin decir de qué animales se habla.
 

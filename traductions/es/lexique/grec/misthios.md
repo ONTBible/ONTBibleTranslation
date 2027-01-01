@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un hijo pasa hambre en un país lejano. Piensa en los hombres a sueldo que trabajan en casa de su padre: «*¡Cuántos* misthioi *de mi padre tienen pan de sobra, y yo aquí me muero de hambre!*» (*Lucas* 15:17). El (*misthios* / μίσθιος) es un jornalero. No es de la familia; se le debe un salario.
+[[Le-fils-qui-part-au-loin|Un hijo]] pasa hambre en un país lejano. Piensa en los hombres a sueldo que trabajan en casa de [[Le-pere-des-deux-fils|su padre]]: «*¡Cuántos* misthioi *de mi padre tienen pan de sobra, y yo aquí me muero de hambre!*» (*Lucas* 15:17). El (*misthios* / μίσθιος) es un jornalero. No es de la familia; se le debe un salario.
 
 ### La frase preparada
 

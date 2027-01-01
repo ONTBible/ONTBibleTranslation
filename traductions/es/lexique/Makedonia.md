@@ -14,7 +14,7 @@ Se extiende al septentrión de Grecia. De allí salió Alejandro Magno, el rey q
 
 ## Un hombre de pie en la noche
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] está en [[Troas|Trōas]], a la orilla del mar. Ya dos veces se le ha cerrado el camino que quería tomar. De noche ve a un hombre de Makedonia, de pie, que le suplica: «*Pasa a Makedonia, ven en nuestra ayuda*» (*Hechos de los Apóstoles* 16:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] está en [[Troas|Trōas]], a la orilla del mar. Ya dos veces se le ha cerrado el camino que quería tomar. De noche ve a [[Le-Makedon-vu-en-vision|un hombre]] de Makedonia, de pie, que le suplica: «*Pasa a Makedonia, ven en nuestra ayuda*» (*Hechos de los Apóstoles* 16:9).
 
 «*Enseguida buscamos la manera de partir*» (*Hechos de los Apóstoles* 16:10). ==Es aquí donde el relato empieza a decir «nosotros».== El que cuenta va, pues, en el viaje.
 

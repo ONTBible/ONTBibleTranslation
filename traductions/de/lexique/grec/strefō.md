@@ -19,7 +19,7 @@ Meistens dreht sich jemand um. Bei *Lukas* zeigen alle sieben Stellen diese eine
 
 ### Verwandeln
 
-Was sich dreht, kann etwas anderes werden. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, nimmt *strefō* an neun von sechzehn Stellen für (*hāfakh* / הָפַךְ | *strefō* / στρέφω), „umstürzen“. Das ist das hebräische Verb für das Wasser des Flusses, das zu Blut wird (*Exodus* 7:17). Die *Offenbarung* greift das Bild für zwei Zeugen auf, die Macht über die Wasser haben, „*um sie in Blut zu* verwandeln“ (*Offenbarung* 11:6).
+Was sich dreht, kann etwas anderes werden. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, nimmt *strefō* an neun von sechzehn Stellen für (*hāfakh* / הָפַךְ | *strefō* / στρέφω), „umstürzen“. Das ist das hebräische Verb für das Wasser des Flusses, das zu Blut wird (*Exodus* 7:17). Die *Offenbarung* greift das Bild für [[Les-deux-temoins-de-la-vision|zwei Zeugen]] auf, die Macht über die Wasser haben, „*um sie in Blut zu* verwandeln“ (*Offenbarung* 11:6).
 
 Auch im Innern kann man sich umwenden. Die Väter in der Wüste „wandten *sich in ihrem* **lév** *nach* [[Mitsrayim|Mitsřayim]] *zurück*“ (*Apostelgeschichte* 7:39). Und [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu den Jüngern: „*Wenn ihr euch nicht* umwendet *und wie die kleinen Kinder werdet, kommt ihr nicht in die Königsherrschaft der* **shāmayim** *hinein*“ (*Matthäus* 18:3).
 

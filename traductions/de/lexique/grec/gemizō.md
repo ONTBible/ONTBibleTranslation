@@ -12,7 +12,7 @@ Man belädt ein Schiff, bis es voll ist: Das ist die erste Verwendung von (*gemi
 
 Mit der Zeit konnte man alles Mögliche *gemizō*. In [[Qanah-de-Galil|Qānāh]] sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu den Dienern: „Gemisate *die Krüge mit Wasser*“, und sie füllen sie bis oben hin (*Johannes* 2:7). Jemand füllt einen Schwamm mit Essig (*Markus* 15:36). Die Jünger füllen zwölf Körbe mit den Resten von fünf Broten (*Johannes* 6:13).
 
-In einem Gleichnis geht es um Menschen. Gäste sind nicht gekommen, es ist noch Platz, und der Hausherr schickt seinen Knecht auf die Wege, „*damit mein Haus* gemisthē“ (*Lukas* 14:23).
+In einem Gleichnis geht es um Menschen. Gäste sind nicht gekommen, es ist noch Platz, und [[L-homme-au-grand-repas|der Hausherr]] schickt [[Le-serviteur-du-grand-repas|seinen Knecht]] auf die Wege, „*damit mein Haus* gemisthē“ (*Lukas* 14:23).
 
 Die *Offenbarung* verwendet es für ein Räuchergefäß: Der **malʾākh** „egemisen *es mit Feuer vom Altar und warf es auf* die **ʾèřèts**“ (*Offenbarung* 8:5).
 

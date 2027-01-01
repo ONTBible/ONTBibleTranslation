@@ -18,7 +18,7 @@
 
 ## אדם שחשבו לזאוס
 
-בעיר [[Lustra|ליסטרה]] מקים [[Shaʾul-de-Tarsos|שאול]] על רגליו אדם שלא הלך מעולם. ההמון צועק ש־**ʾĕlohīm** ירדו בדמות בני אדם. הוא קורא ל[[Barnabas|בר נבא]] זאוס, ול[[Shaʾul-de-Tarsos|שאול]] [[Hermes-dieu-des-Grecs|הרמס]], "*כי הוא זה שהוביל את הדיבור*" (*גבורות הנביאים* 14:12).
+בעיר [[Lustra|ליסטרה]] מקים [[Shaʾul-de-Tarsos|שאול]] על רגליו אדם שלא הלך מעולם. ההמון צועק ש־**ʾĕlohīm** ירדו בדמות בני אדם. הוא קורא ל[[Barnabas|בר נבא]] זאוס, ול[[Shaʾul-de-Tarsos|שאול]] [[Hermes-dieu-des-Grecs|הרמס]], "*כי הוא זה שהוביל את הדיבור*" (*מעשי השליחים* 14:12).
 
 הכתוב מסביר למה בחרו ב[[Hermes-dieu-des-Grecs|הרמס]]. הוא לא מסביר למה בחרו בזאוס.
 
@@ -40,7 +40,7 @@
 
 ## מניין אנחנו יודעים
 
-- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/). זאוס נזכר בו פעמיים: *גבורות הנביאים* 14:12 ו־14:13.
+- ==הנוסח היווני== של הברית החדשה, ב[מהדורת Society of Biblical Literature](https://www.sblgnt.com/). זאוס נזכר בו פעמיים: *מעשי השליחים* 14:12 ו־14:13.
 - האנציקלופדיה [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/Z/zeus.html), בערך *Zeus*: מלך האלים, "מגן הנוכרים", אנטיוכוס והמקדש.
 - האנציקלופדיה [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/J/jupiter.html), בערך *Jupiter*: האלים המקומיים שנקראו זאוס באסיה הקטנה.
 - [הערך "Zeus", ויקיפדיה באנגלית](https://en.wikipedia.org/wiki/Zeus): פירוש השם, השמיים והברק, שתי הכתובות מ־1909.

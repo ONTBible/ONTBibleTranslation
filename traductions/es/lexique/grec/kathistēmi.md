@@ -15,7 +15,7 @@ Se deja una vasija en el suelo, se lleva un barco a la orilla, se apostan guardi
 
 ### Dar un cargo
 
-Lo más frecuente es que el lugar sea un cargo. Un amo pone a un esclavo al frente de su casa «*para darles la comida a su tiempo*» (*Mateo* 24:45). [[Titos]] debe establecer ancianos, ciudad por ciudad, en [[Krete|Krētē]] (*Tito* 1:5).
+Lo más frecuente es que el lugar sea un cargo. Un amo pone a [[Le-serviteur-sage-ou-mauvais|un esclavo]] al frente de su casa «*para darles la comida a su tiempo*» (*Mateo* 24:45). [[Titos]] debe establecer ancianos, ciudad por ciudad, en [[Krete|Krētē]] (*Tito* 1:5).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo usa 13 de las 44 veces para *pāqad*, «contar, encargar una tarea», y 11 veces para *sīm*, «colocar». Es *sīm* lo que se oye cuando uno de sus hermanos rechaza a [[Mosheh|Moshèh]]: «*¿quién te* katestēsen *jefe y juez sobre nosotros?*» (*Hechos de los Apóstoles* 7:27, según *Éxodo* 2:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde casi con las mismas palabras a un hombre que le pide que resuelva una herencia (*Lucas* 12:14).
 

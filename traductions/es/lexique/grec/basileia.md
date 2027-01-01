@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre de noble cuna se va a un país lejano «*a recibir para sí una* basileian, *y volver*» (*Lucas* 19:12). No va a conquistar un país: va a buscar el derecho de reinar sobre el suyo. Eso es ante todo la (*basileia* / βασιλεία): ==el poder de un rey, el hecho de que reina==. El país y el pueblo vienen después.
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Un hombre de noble cuna]] se va a un país lejano «*a recibir para sí una* basileian, *y volver*» (*Lucas* 19:12). No va a conquistar un país: va a buscar el derecho de reinar sobre el suyo. Eso es ante todo la (*basileia* / βασιλεία): ==el poder de un rey, el hecho de que reina==. El país y el pueblo vienen después.
 
 ### Reinado o reino
 

@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A fig tree has given nothing for three years, and its owner wants to cut it down. The vine grower asks for one more year: “*until I dig around it and put* kopria *on it*” (*Luke* 13:8). He is talking about fertilizer.
+A fig tree has given nothing for three years, and [[Le-proprietaire-du-figuier|its owner]] wants to cut it down. [[Le-vigneron-du-figuier|The vine grower]] asks for one more year: “*until I dig around it and put* kopria *on it*” (*Luke* 13:8). He is talking about fertilizer.
 
 (*koprion* / κόπριον) is in the plural here, as in the Septuagint, the Greek translation of the Hebrew Bible. It means the same thing as *kopros*, dung. Its close relative *kopria* also names the heap; here, it is the stuff that is put at the foot of the tree.
 

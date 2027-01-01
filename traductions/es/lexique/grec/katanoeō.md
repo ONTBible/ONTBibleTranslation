@@ -20,7 +20,7 @@ Un hombre ve una paja en el ojo de su hermano. No nota la viga que está en el s
 
 ### El espejo
 
-También se puede mirar bien y no guardar nada. La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] habla de un hombre que *katanoei* su cara en un espejo: «*se observó, se fue, y enseguida olvidó cómo era*» (*Santiago* 1:24).
+También se puede mirar bien y no guardar nada. La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] habla de [[L-homme-au-miroir|un hombre]] que *katanoei* su cara en un espejo: «*se observó, se fue, y enseguida olvidó cómo era*» (*Santiago* 1:24).
 
 Y la mirada puede volverse hacia los demás: «katanoōmen *los unos a los otros, para incitarnos al amor y a las obras hermosas*» (*Hebreos* 10:24).
 

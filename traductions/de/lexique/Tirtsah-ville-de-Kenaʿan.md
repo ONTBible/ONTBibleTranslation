@@ -26,7 +26,7 @@ Zuerst schlägt [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] [[Le-roi-de-Tirtsah|den 
 
 ## Schön wie eine Stadt
 
-Ein Liebeslied bewahrt die Erinnerung an ihre Schönheit: „*Du bist schön, meine Freundin, wie Tiřtsāh, anmutig wie [[Yerushalayim|Yəřūshālayim]]*“ (*Hoheslied* 6:4).
+Ein Liebeslied bewahrt die Erinnerung an ihre Schönheit: „*Du bist schön,* [[La-Shulammit|meine Freundin]], *wie Tiřtsāh, anmutig wie [[Yerushalayim|Yəřūshālayim]]*“ (*Hoheslied* 6:4).
 
 ## Wo sie lag
 

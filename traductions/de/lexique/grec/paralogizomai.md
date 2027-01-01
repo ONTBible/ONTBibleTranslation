@@ -13,7 +13,7 @@ Jemand führt die Bücher und sorgt dafür, dass die Summe nicht stimmt. Das ist
 
 Genau das befürchtet der Brief an die Kolosser: „*Das sage ich, damit niemand euch* paralogizētai *mit überredenden Worten*“ (*Kolosser* 2:4).
 
-Bei [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] sind der, der täuscht, und der, der getäuscht wird, dieselbe Person: „*Werdet Leute, die das Wort tun, und nicht nur Hörer, die sich selbst* paralogizomenoi“ (*Jakobus* 1:22). Danach wird dieser Hörer mit einem Mann verglichen, der sein Gesicht im Spiegel betrachtet, dann weggeht und vergisst, wie er ausgesehen hat.
+Bei [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] sind der, der täuscht, und der, der getäuscht wird, dieselbe Person: „*Werdet Leute, die das Wort tun, und nicht nur Hörer, die sich selbst* paralogizomenoi“ (*Jakobus* 1:22). Danach wird dieser Hörer mit [[L-homme-au-miroir|einem Mann]] verglichen, der sein Gesicht im Spiegel betrachtet, dann weggeht und vergisst, wie er ausgesehen hat.
 
 ## Woher wir das wissen
 

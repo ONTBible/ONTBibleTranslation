@@ -8,7 +8,7 @@
 
 La (*oiketeia* / οἰκετεία) es el conjunto de los servidores de una casa. En español se decía «la servidumbre». La palabra viene de *oiketēs*, el servidor que pertenece a la casa.
 
-Solo tiene un uso. Un amo escoge a uno de sus servidores y lo pone «*al frente de su* oiketeias, *para darles la comida a su tiempo*» (*Mateo* 24:45). El que manda a los demás es, pues, uno de ellos, y su cargo es darles de comer. El texto bizantino no tiene aquí esta palabra.
+Solo tiene un uso. Un amo escoge a [[Le-serviteur-sage-ou-mauvais|uno de sus servidores]] y lo pone «*al frente de su* oiketeias, *para darles la comida a su tiempo*» (*Mateo* 24:45). El que manda a los demás es, pues, uno de ellos, y su cargo es darles de comer. El texto bizantino no tiene aquí esta palabra.
 
 ## Cómo lo sabemos
 

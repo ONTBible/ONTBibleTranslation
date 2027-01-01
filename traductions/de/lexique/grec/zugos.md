@@ -14,7 +14,7 @@ Ein Holzbalken hält zwei Tiere nebeneinander, und sie ziehen denselben Pflug: D
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, kennt beide Gegenstände. Von 19 verglichenen Stellen geben neun die Waage wieder (*moʾzənayim* / מֹאזְנַיִם | *zugos* / ζυγός) und sieben das Joch (*ʿol* / עֹל | *zugos* / ζυγός). ==Das Griechische sagt mit einem Wort, was das Hebräische trennt.==
 
-Im Neuen Testament kommt die Waage nur einmal vor, in der Hand des Reiters auf dem schwarzen Pferd (*Offenbarung* 6:5). Gleich darauf ruft etwas wie eine Stimme den Preis für Weizen und Gerste aus.
+Im Neuen Testament kommt die Waage nur einmal vor, in der Hand [[Le-cavalier-au-cheval-noir|des Reiters auf dem schwarzen Pferd]] (*Offenbarung* 6:5). Gleich darauf ruft etwas wie eine Stimme den Preis für Weizen und Gerste aus.
 
 Sonst ist es das Joch, und es liegt auf Menschen. Die Galater sollen sich nicht wieder „*unter einen* zugō *der Sklaverei*“ bringen lassen (*Galater* 5:1). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dagegen ruft die, die sich abmühen: „*Nehmt meinen* zugon *auf euch*“ (*Matthäus* 11:29).
 

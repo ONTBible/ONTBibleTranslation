@@ -10,7 +10,7 @@
 
 A man dies and leaves no child. He is (*ateknos* / ἄτεκνος): *a-*, “without”, and *teknon*, “child”. The word is also said of a woman, of an animal, of a fish.
 
-It comes twice in a question put to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] by some [[Saddoukaioi]], who say that the dead do not rise again. They recall the rule written by [[Mosheh|Moshèh]]: if a married man dies *ateknos*, his brother takes the widow and “*raises up descendants for his brother*” (*Luke* 20:28). Then they tell the story of seven brothers. “*The first took an* **ʾishshāh** *and died* ateknos” (*Luke* 20:29).
+It comes twice in a question put to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] by some [[Saddoukaioi]], who say that the dead do not rise again. They recall the rule written by [[Mosheh|Moshèh]]: if a married man dies *ateknos*, his brother takes the widow and “*raises up descendants for his brother*” (*Luke* 20:28). Then they tell the story of [[Les-sept-freres|seven brothers]]. “*The first took an* **ʾishshāh** *and died* ateknos” (*Luke* 20:29).
 
 The Septuagint, the Greek translation of the Hebrew Bible, has only five uses compared. Three have the Hebrew *ʿăřīřī*. This is the word in the complaint of [[ʾAvraham|ʾAvřām]]: “*I am going away* ʿăřīřī” (*Genesis* 15:2).
 

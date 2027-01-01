@@ -17,7 +17,7 @@ Our word “vision” leans toward what goes on inside the head. The Greek leave
 
 ### A man in the night
 
-The other eleven uses are all in *Acts of the Apostles*. One night, a man from [[Makedonia]] stands before [[Shaʾul-de-Tarsos|Shāʾūl]] and calls to him for help. “*When he had seen the* horama, *at once we tried to leave*” (*Acts of the Apostles* 16:10).
+The other eleven uses are all in *Acts of the Apostles*. One night, [[Le-Makedon-vu-en-vision|a man]] from [[Makedonia]] stands before [[Shaʾul-de-Tarsos|Shāʾūl]] and calls to him for help. “*When he had seen the* horama, *at once we tried to leave*” (*Acts of the Apostles* 16:10).
 
 ### The Hebrew behind it
 

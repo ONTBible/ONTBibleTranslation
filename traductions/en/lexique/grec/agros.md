@@ -26,7 +26,7 @@ The *sādèh* does not wait for the plow. In the beginning, it already has its n
 
 ### What people hide in a field
 
-A man finds a treasure buried in an *agros*. He hides it again, sells everything he has “*and buys that* agros” (*Matthew* 13:44). In another parable, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gives the key himself: “*the* agros *is the world*” (*Matthew* 13:38).
+[[L-homme-au-tresor-cache|A man]] finds a treasure buried in an *agros*. He hides it again, sells everything he has “*and buys that* agros” (*Matthew* 13:44). In another parable, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gives the key himself: “*the* agros *is the world*” (*Matthew* 13:38).
 
 ## How we know this
 

@@ -13,7 +13,7 @@ Un puñetazo debajo del ojo, y queda la marca. El verbo (*hupōpiazō* / ὑπω
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] conserva la imagen del combate. Acaba de decir que boxea, y no dando golpes al aire. Sigue: «*Sino que* hupōpiazō *mi cuerpo y lo trato como a un esclavo*» (*1 Corintios* 9:27). El golpe es para él mismo.
 
-En una parábola, una viuda vuelve sin cesar a pedir justicia. El juez acaba por ceder, «*para que no venga sin fin y me* hupōpiazē» (*Lucas* 18:5). De ordinario se entiende: y me agote. El sentido primero sigue oyéndose, y el juez habla entonces como si temiera los golpes de la viuda.
+En una parábola, [[La-veuve-qui-insiste|una viuda]] vuelve sin cesar a pedir justicia. [[Le-juge-sans-crainte|El juez]] acaba por ceder, «*para que no venga sin fin y me* hupōpiazē» (*Lucas* 18:5). De ordinario se entiende: y me agote. El sentido primero sigue oyéndose, y el juez habla entonces como si temiera los golpes de la viuda.
 
 ## Cómo lo sabemos
 

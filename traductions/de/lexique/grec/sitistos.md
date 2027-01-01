@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein König richtet die Hochzeit seines Sohnes aus, und die Gäste kommen nicht. Er lässt ihnen sagen, dass alles bereit ist: „*Meine Stiere und die* sitista *sind geschlachtet*“ (*Matthäus* 22:4).
+[[Le-roi-des-noces|Ein König]] richtet die Hochzeit [[Le-fils-du-roi-des-noces|seines Sohnes]] aus, und die Gäste kommen nicht. Er lässt ihnen sagen, dass alles bereit ist: „*Meine Stiere und die* sitista *sind geschlachtet*“ (*Matthäus* 22:4).
 
 Das Adjektiv (*sitistos* / σιτιστός) bedeutet „gemästet“. Diese *sitista* sind also Tiere, die man eigens für die Tafel gefüttert hat. Das Wort kommt von einem Verb aus *sitos*, dem Weizen. Es hat dieselbe Bedeutung wie *siteutos*, das Wort für das gemästete Kalb bei [[Loukas|Lūqās]]. In diesem Satz steht es allein und sagt nicht, um welche Tiere es geht.
 

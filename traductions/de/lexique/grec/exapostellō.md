@@ -10,7 +10,7 @@
 
 ### Wegschicken
 
-Ein Herr schickt einen Knecht, der seinen Anteil an der Ernte holen soll. Die Winzer schlagen ihn und „exapesteilan *ihn mit leeren Händen*“ (*Lukas* 20:10). In diesem Vers „schickt“ der Herr, *apostellō*; die Winzer dagegen schicken weg: (*exapostellō* / ἐξαποστέλλω), mit *ex*, „aus … heraus“, dazu.
+[[Le-maitre-de-la-vigne-louee|Ein Herr]] schickt [[Le-premier-serviteur-envoye-aux-vignerons|einen Knecht]], der seinen Anteil an der Ernte holen soll. Die Winzer schlagen ihn und „exapesteilan *ihn mit leeren Händen*“ (*Lukas* 20:10). In diesem Vers „schickt“ der Herr, *apostellō*; die Winzer dagegen schicken weg: (*exapostellō* / ἐξαποστέλλω), mit *ex*, „aus … heraus“, dazu.
 
 Die Griechen sagen es von einem Gefangenen, den man gehen lässt, von einer Frau, die man verstößt, von einem Gesandten, den man auf den Weg schickt. In einem Lied bei *Lukas* heißt es von **ʾĔlohīm**: „*Die Reichen* exapesteilen *er leer*“ (*Lukas* 1:53).
 

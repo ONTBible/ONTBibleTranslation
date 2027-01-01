@@ -10,13 +10,13 @@
 
 Im Krieg, bei den Spielen, vor Gericht, bei einer Abstimmung: (*nikaō* / νικάω) sagt, dass jemand gewinnt. Ein Athlet in Olympia „besiegt“ einen Lauf, und in einer Versammlung „siegt“ eine Meinung.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wählt das härteste Bild. Ein starker, bewaffneter Mann bewacht seinen Hof; ein stärkerer kommt dazu, besiegt ihn und nimmt ihm die Waffen ab (*Lukas* 11:22). [[Shaʾul-de-Tarsos|Shāʾūl]] dagegen zitiert einen Psalm und denkt an den Prozess: „*und damit du* gewinnst, *wenn über dich geurteilt wird*“ (*Römer* 3:4). Der Psalm spricht zu **ʾĔlohīm**.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wählt das härteste Bild. [[L-homme-fort-que-l-on-lie|Ein starker, bewaffneter Mann]] bewacht seinen Hof; ein stärkerer kommt dazu, besiegt ihn und nimmt ihm die Waffen ab (*Lukas* 11:22). [[Shaʾul-de-Tarsos|Shāʾūl]] dagegen zitiert einen Psalm und denkt an den Prozess: „*und damit du* gewinnst, *wenn über dich geurteilt wird*“ (*Römer* 3:4). Der Psalm spricht zu **ʾĔlohīm**.
 
 ### Wer siegt
 
 Siebzehn der achtundzwanzig Stellen sind in der Offenbarung. Ein Versprechen kehrt dort von Brief zu Brief wieder: „*Dem* Sieger *werde ich vom Baum des Lebens zu essen geben*“ (*Offenbarung* 2:7). Genauer sagt das Griechische „dem, der siegt“, in der Gegenwart.
 
-Dann verkündet ein Ältester, dass ein Löwe „gesiegt hat“ (*Offenbarung* 5:5). Der Erzähler schaut hin und sieht ein Lamm, wie geschlachtet. Später ist es das Tier, dem gegeben wird, die **qədōshīm** zu besiegen (*Offenbarung* 13:7). ==Dasselbe Verb dient beiden Lagern.==
+Dann verkündet [[L-ancien-qui-explique-la-vision|ein Ältester]], dass ein Löwe „gesiegt hat“ (*Offenbarung* 5:5). Der Erzähler schaut hin und sieht ein Lamm, wie geschlachtet. Später ist es das Tier, dem gegeben wird, die **qədōshīm** zu besiegen (*Offenbarung* 13:7). ==Dasselbe Verb dient beiden Lagern.==
 
 ### Es ist schon geschehen
 

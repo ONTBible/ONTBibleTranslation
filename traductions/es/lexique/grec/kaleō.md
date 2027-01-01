@@ -14,13 +14,13 @@ Entre los griegos se llama así a un consejo para que se reúna, a un testigo, a
 
 ### Llamar a la mesa
 
-Es también la palabra corriente para ==la invitación==. Los invitados son los *keklēmenoi*, «los que han sido llamados». Un rey envía a sus servidores a «kalesai *a los* keklēmenous *a la boda, y no querían venir*» (*Mateo* 22:3). Con «invitar» se pierde el eco: llamar a los llamados.
+Es también la palabra corriente para ==la invitación==. Los invitados son los *keklēmenoi*, «los que han sido llamados». [[Le-roi-des-noces|Un rey]] envía a sus servidores a «kalesai *a los* keklēmenous *a la boda, y no querían venir*» (*Mateo* 22:3). Con «invitar» se pierde el eco: llamar a los llamados.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] emplea el verbo para una invitación a comer (*1 Corintios* 10:27), y también para lo que hace **ʾĔlohīm**: «*Es fiel* **ʾĔlohīm**, *por quien ustedes fueron llamados a la comunión de su hijo*» (*1 Corintios* 1:9). De ahí se suele hablar de una «vocación». El griego tiene la misma palabra que para una comida.
 
 ### Dar un **shém**
 
-«*Tú* kaleseis *su* **shém** [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]» (*Lucas* 1:13). Llamar es también poner nombre. En pasiva, el verbo dice el título que uno lleva. El hijo que se fue lejos prepara su frase: «*Ya no soy digno de* klēthēnai *hijo tuyo*» (*Lucas* 15:19).
+«*Tú* kaleseis *su* **shém** [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]» (*Lucas* 1:13). Llamar es también poner nombre. En pasiva, el verbo dice el título que uno lleva. [[Le-fils-qui-part-au-loin|El hijo que se fue lejos]] prepara su frase: «*Ya no soy digno de* klēthēnai *hijo tuyo*» (*Lucas* 15:19).
 
 ### Un solo verbo también en hebreo
 

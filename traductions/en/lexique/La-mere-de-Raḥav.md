@@ -2,7 +2,7 @@
 
 ## A life asked for, a life promised
 
-At night, on the roof of her house, [[Raḥav|Řāḥāv]] speaks to the two men of [[Yisraʾel|YisřāʾÉl]] she has hidden. She asks for the life of her [[Le-pere-de-Raḥav|father]], then that of her mother, her brothers and her sisters: “*and you will snatch our* **nèfèsh** *from death*” (*Joshua* 2:13). The **nèfèsh** is a person's life.
+At night, on the roof of her house, [[Raḥav|Řāḥāv]] speaks to the [[Les-deux-espions-de-Yeriḥo|two men]] of [[Yisraʾel|YisřāʾÉl]] she has hidden. She asks for the life of her [[Le-pere-de-Raḥav|father]], then that of her mother, her brothers and her sisters: “*and you will snatch our* **nèfèsh** *from death*” (*Joshua* 2:13). The **nèfèsh** is a person's life.
 
 The two men promise. Before leaving, they name in their turn those she must gather in her home: “*your father, your mother, your brothers and all your father's house*” (*Joshua* 2:18). [[Raḥav|Řāḥāv]] ties the scarlet cord to the window, as they asked (*Joshua* 2:21).
 

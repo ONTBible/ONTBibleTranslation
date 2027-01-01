@@ -15,7 +15,7 @@ Der Feigenbaum ist die (*sukē* / συκῆ), und die Feige ist der *sukon*. Das
 
 ### Man sucht Früchte daran
 
-Ein Mann hatte eine *sukē* in seinem Weinberg stehen. Er „*kam und suchte Frucht daran und fand keine*“ (*Lukas* 13:6). Das geht seit drei Jahren so, und er will sie umhauen lassen. Der Winzer bittet um ein weiteres Jahr, um ringsum aufzugraben und Mist zu geben.
+[[Le-proprietaire-du-figuier|Ein Mann]] hatte eine *sukē* in seinem Weinberg stehen. Er „*kam und suchte Frucht daran und fand keine*“ (*Lukas* 13:6). Das geht seit drei Jahren so, und er will sie umhauen lassen. [[Le-vigneron-du-figuier|Der Winzer]] bittet um ein weiteres Jahr, um ringsum aufzugraben und Mist zu geben.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat Hunger und sieht von Weitem eine *sukē* mit Blättern. Etwas anderes findet er nicht daran, „*denn es war nicht die Zeit der Feigen*“ (*Markus* 11:13). Er verflucht sie. Als man eines Morgens wieder vorbeikommt, ist sie von den Wurzeln an verdorrt (*Markus* 11:20).
 

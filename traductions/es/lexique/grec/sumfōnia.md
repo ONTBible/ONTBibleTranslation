@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-El hijo mayor vuelve del campo. Se acerca a la casa, y «*oyó* sumfōnias *y danzas*» (*Lucas* 15:25). Llama a un servidor y pregunta qué es eso. Su hermano ha vuelto.
+[[Le-fils-aine-qui-ne-veut-pas-entrer|El hijo mayor]] vuelve del campo. Se acerca a la casa, y «*oyó* sumfōnias *y danzas*» (*Lucas* 15:25). Llama a [[Le-serviteur-qui-parle-au-fils-aine|un servidor]] y pregunta qué es eso. Su hermano ha vuelto.
 
 La (*sumfōnia* / συμφωνία) reúne *sun*, «junto», y *fōnē*, el sonido, la voz: unos sonidos que concuerdan. Los griegos lo decían de dos notas afinadas entre sí, y después de un grupo de músicos. En este versículo, uno de los diccionarios piensa más bien en un instrumento.
 

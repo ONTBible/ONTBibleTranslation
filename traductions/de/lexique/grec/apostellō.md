@@ -10,7 +10,7 @@
 
 ### Jemand geht für einen anderen
 
-Ein Mann gibt ein großes Essen. Als es so weit ist, „apesteilen *er seinen Knecht, um den Eingeladenen zu sagen: Kommt, es ist schon bereit*“ (*Lukas* 14:17). Der Knecht spricht nicht in eigenem Namen. Er überbringt den Satz eines anderen.
+[[L-homme-au-grand-repas|Ein Mann]] gibt ein großes Essen. Als es so weit ist, „apesteilen *er seinen Knecht, um den Eingeladenen zu sagen: Kommt, es ist schon bereit*“ (*Lukas* 14:17). [[Le-serviteur-du-grand-repas|Der Knecht]] spricht nicht in eigenem Namen. Er überbringt den Satz eines anderen.
 
 Das meint (*apostellō* / ἀποστέλλω): ==jemanden mit einem Auftrag losschicken==. Die Griechen verwenden es für Boten und für Truppen. Ein anderes Verb, *pempō*, steht für das Schicken im Allgemeinen.
 
@@ -30,7 +30,7 @@ Von diesem Verb kommt *apostolos*, der **shālīaḥ**, derjenige, den man schic
 
 ### Wenn der Geschickte kein Mensch ist oder nicht genannt wird
 
-Einmal ist es ein Werkzeug, das losgeschickt wird. Wenn das Korn reif ist, „apostellei *der Mann die Sichel, denn die Ernte ist da*“ (*Markus* 4:29). Und [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], der die Kinder von [[Beit-Leḥem|Béth Lèḥèm]] töten lässt, tut es „aposteilas“ (*Matthäus* 2:16), indem er schickt. Wen, sagt der Vers nicht.
+Einmal ist es ein Werkzeug, das losgeschickt wird. Wenn das Korn reif ist, „apostellei [[L-homme-qui-seme-et-qui-dort|der Mann]] *die Sichel, denn die Ernte ist da*“ (*Markus* 4:29). Und [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], der die Kinder von [[Beit-Leḥem|Béth Lèḥèm]] töten lässt, tut es „aposteilas“ (*Matthäus* 2:16), indem er schickt. Wen, sagt der Vers nicht.
 
 ## Woher wir das wissen
 

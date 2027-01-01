@@ -13,7 +13,7 @@ It is first of all a shellfish. The (*porfura* / πορφύρα) is the Greek na
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the 23 uses compared all have the same Hebrew word: (*ʾařgāmān* / אַרְגָּמָן | *porfura* / πορφύρα), “purple”. It is one of the colors of the hangings of the Dwelling (*Exodus* 26:1).
 
-A rich man “*dressed in* porfura *and fine linen*” (*Luke* 16:19). The soldiers put it on [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], with a crown of thorns, and greet him as king. Then, “*when they had mocked him, they took the* porfura *off him and put his own clothes on him*” (*Mark* 15:20).
+[[Le-riche-a-la-porte-d-ʾElʿazar|A rich man]] “*dressed in* porfura *and fine linen*” (*Luke* 16:19). The soldiers put it on [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], with a crown of thorns, and greet him as king. Then, “*when they had mocked him, they took the* porfura *off him and put his own clothes on him*” (*Mark* 15:20).
 
 ## How we know this
 

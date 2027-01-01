@@ -10,7 +10,7 @@
 
 ## Lo que dice la palabra
 
-A un hombre lo han despojado y molido a golpes, y lo dejan medio muerto. Bajaba de [[Yerushalayim|Yəřūshālayim]] a [[Yeriḥo|Yəřīḥō]]. «*Por* sunkurian, *un* **kohén** *bajaba por aquel camino; lo vio y pasó de largo por el otro lado*» (*Lucas* 10:31). La (*sunkuria* / συγκυρία) es el encuentro de dos cosas que nadie ha preparado: la coincidencia, la casualidad. El nombre viene de un verbo que significa «suceder por azar».
+A [[L-homme-blesse-sur-la-route-de-Yeriḥo|un hombre]] lo han despojado y molido a golpes, y lo dejan medio muerto. Bajaba de [[Yerushalayim|Yəřūshālayim]] a [[Yeriḥo|Yəřīḥō]]. «*Por* sunkurian, *un* **kohén** *bajaba por aquel camino; lo vio y pasó de largo por el otro lado*» (*Lucas* 10:31). La (*sunkuria* / συγκυρία) es el encuentro de dos cosas que nadie ha preparado: la coincidencia, la casualidad. El nombre viene de un verbo que significa «suceder por azar».
 
 La palabra es poco frecuente, en griego y también aquí. Es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quien cuenta, y solo dice «por casualidad» del primer caminante. Después llega un hombre de la tribu de [[Lewi|Léwī]], y también pasa de largo. El tercero, un hombre de [[Shomron|Shoməřōn]], se detiene.
 

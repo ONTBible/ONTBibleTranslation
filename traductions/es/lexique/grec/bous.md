@@ -11,7 +11,7 @@
 
 El animal grande del establo: (*bous* / βοῦς). La palabra vale para el buey, el toro o la vaca. Lo precisa el contexto, o una palabra añadida.
 
-Los versículos lo muestran en el trabajo y en el mercado. Lo desatan del pesebre para llevarlo a beber, incluso el día del *shabbāth* (*Lucas* 13:15). Un invitado se disculpa: acaba de comprar cinco yuntas y va a probarlas (*Lucas* 14:19). En el Templo los venden, junto con ovejas y palomas (*Juan* 2:14).
+Los versículos lo muestran en el trabajo y en el mercado. Lo desatan del pesebre para llevarlo a beber, incluso el día del *shabbāth* (*Lucas* 13:15). [[L-invite-qui-a-achete-des-boeufs|Un invitado]] se disculpa: acaba de comprar cinco yuntas y va a probarlas (*Lucas* 14:19). En el Templo los venden, junto con ovejas y palomas (*Juan* 2:14).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] cita la *Tōřāh* de [[Mosheh|Moshèh]]: «*No le pondrás bozal a un* boun *que trilla el grano*» (*1 Corintios* 9:9). El hebreo de *Deuteronomio* 25:4 dice *shōř*, otro nombre del ganado. Pero en la Septuaginta, la traducción griega de la Biblia hebrea, *bous* traduce sobre todo (*bāqāř* / בָּקָר | *bous* / βοῦς), el ganado mayor: 81 de las 112 veces.
 

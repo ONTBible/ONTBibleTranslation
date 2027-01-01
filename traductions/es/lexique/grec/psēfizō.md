@@ -8,9 +8,9 @@
 
 Para contar, se mueven piedrecitas. La piedrecita se llama *psēfos*, y contar así se dice (*psēfizō* / ψηφίζω). El mismo verbo, en otra forma, significa «votar»: se votaba depositando una piedrecita. Aquí solo se habla de cuentas.
 
-«*¿Quién de ustedes, si quiere construir una torre, no se sienta primero y* psēfizei *el gasto, para ver si tiene con qué terminar?*» (*Lucas* 14:28). Si no, pone los cimientos, se detiene, y la gente se burla de él.
+«¿[[L-homme-qui-batit-une-tour|Quién de ustedes]], *si quiere construir una torre, no se sienta primero y* psēfizei *el gasto, para ver si tiene con qué terminar?*» (*Lucas* 14:28). Si no, pone los cimientos, se detiene, y la gente se burla de él.
 
-La otra cuenta es la de un nombre. En griego, las letras servían de cifras, y se podía contar una palabra sumando las suyas. «*El que tenga inteligencia, que* psēfisatō *el número de la bestia, porque es un número de hombre, y su número es seiscientos sesenta y seis*» (*Apocalipsis* 13:18). El versículo no da el nombre.
+La otra cuenta es la de un nombre. En griego, las letras servían de cifras, y se podía contar una palabra sumando las suyas. «*El que tenga inteligencia, que* psēfisatō *el número de* [[Le-huitieme-roi-de-la-vision|la bestia]], *porque es un número de hombre, y su número es seiscientos sesenta y seis*» (*Apocalipsis* 13:18). El versículo no da el nombre.
 
 ## Cómo lo sabemos
 

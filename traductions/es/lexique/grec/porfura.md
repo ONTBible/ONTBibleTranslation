@@ -13,7 +13,7 @@ Primero es un caracol de mar. La (*porfura* / πορφύρα) es el nombre grieg
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, los 23 usos comparados tienen todos la misma palabra hebrea: (*ʾařgāmān* / אַרְגָּמָן | *porfura* / πορφύρα), «púrpura». Es uno de los colores de las cortinas de la Morada (*Éxodo* 26:1).
 
-Un hombre rico «*se vestía de* porfura *y de lino fino*» (*Lucas* 16:19). Los soldados, en cambio, visten con ella a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], con una corona de espinas, y lo saludan como rey. Luego, «*después de burlarse de él, le quitaron la* porfura *y le pusieron su propia ropa*» (*Marcos* 15:20).
+[[Le-riche-a-la-porte-d-ʾElʿazar|Un hombre rico]] «*se vestía de* porfura *y de lino fino*» (*Lucas* 16:19). Los soldados, en cambio, visten con ella a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], con una corona de espinas, y lo saludan como rey. Luego, «*después de burlarse de él, le quitaron la* porfura *y le pusieron su propia ropa*» (*Marcos* 15:20).
 
 ## Cómo lo sabemos
 

@@ -12,7 +12,7 @@ A wind pushes a ship off its course. An illness carries someone off. A sick man 
 
 What is carried away can be a thing. [[Shaʾul-de-Tarsos|Shāʾūl]] will send chosen men “*to* apenenkein *your favour to* [[Yerushalayim|Yəřūshālayim]]” (*1 Corinthians* 16:3); that favour is the money set aside.
 
-It can be a person. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], bound, is led away and handed over to [[Pilatos]] (*Mark* 15:1). In a story told by [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], a poor man dies, and he is “*carried away by the* **malʾākhīm** *to the bosom of* [[ʾAvraham|ʾAvřāhām]]” (*Luke* 16:22). Of the rich man, the same sentence says only that he died and was buried.
+It can be a person. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], bound, is led away and handed over to [[Pilatos]] (*Mark* 15:1). In a story told by [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], a poor man dies, and he is “*carried away by the* **malʾākhīm** *to the bosom of* [[ʾAvraham|ʾAvřāhām]]” (*Luke* 16:22). Of the [[Le-riche-a-la-porte-d-ʾElʿazar|rich man]], the same sentence says only that he died and was buried.
 
 In *Revelation*, a **malʾākh** carries off in this way the one who sees, “*in* **řūaḥ**”, once to a wilderness (17:3), once onto a great, high mountain (21:10).
 

@@ -14,7 +14,7 @@ Sie spricht kein einziges Wort, weder in diesem Augenblick noch danach.
 
 ## Was Shimʿōn denkt
 
-[[Shimʿon-le-Farisaios|Shimʿōn]] sagt sich, dass dieser Mann, wenn er ein **nāvīʾ** wäre, wüsste, wer ihn berührt. Er sagt es nicht laut. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet ihm trotzdem, mit einer Frage. Zwei Männer schulden demselben Geldverleiher Geld: der eine fünfhundert Denare, der andere fünfzig. Keiner kann zahlen, und der Geldverleiher erlässt beide Schulden. Wer wird ihn mehr lieben? „*Der, nehme ich an, dem er mehr erlassen hat*“, sagt [[Shimʿon-le-Farisaios|Shimʿōn]] (*Lukas* 7:43).
+[[Shimʿon-le-Farisaios|Shimʿōn]] sagt sich, dass dieser Mann, wenn er ein **nāvīʾ** wäre, wüsste, wer ihn berührt. Er sagt es nicht laut. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet ihm trotzdem, mit einer Frage. Zwei Männer schulden [[Le-preteur-aux-deux-debiteurs|demselben Geldverleiher]] Geld: [[Le-debiteur-de-cinq-cents-deniers|der eine]] fünfhundert Denare, [[Le-debiteur-de-cinquante-deniers|der andere]] fünfzig. Keiner kann zahlen, und der Geldverleiher erlässt beide Schulden. Wer wird ihn mehr lieben? „*Der, nehme ich an, dem er mehr erlassen hat*“, sagt [[Shimʿon-le-Farisaios|Shimʿōn]] (*Lukas* 7:43).
 
 Da wendet sich [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] der Frau zu, während er mit seinem Gastgeber spricht: „*Siehst du diese Frau?*“ (*Lukas* 7:44). Und er zählt auf. [[Shimʿon-le-Farisaios|Shimʿōn]] hat kein Wasser für die Füße gegeben: Sie hat ihre Tränen gegeben. Er hat keinen Kuss gegeben: Sie hat nicht aufgehört zu küssen. Er hat kein Öl auf den Kopf gegossen: Sie hat Duftöl auf die Füße gegossen.
 

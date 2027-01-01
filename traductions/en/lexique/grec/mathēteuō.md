@@ -12,7 +12,7 @@
 
 The verb started out more simply: “to be someone's student”. [[Yosef-de-Harimataia|Yōséf of Harimathaia]], a rich man, “emathēteuthē *to* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]” (*Matthew* 27:57): he had become his disciple.
 
-You can also be the disciple of a reign. A scribe “mathēteutheis *to the reign of the* **shāmayim**” is like the master of a house who brings out of his treasure “*new things and old*” (*Matthew* 13:52).
+You can also be the disciple of a reign. A scribe “mathēteutheis *to the reign of the* **shāmayim**” is like [[Le-maitre-de-maison-au-tresor|the master of a house]] who brings out of his treasure “*new things and old*” (*Matthew* 13:52).
 
 In [[Derbe|Derbē]], [[Shaʾul-de-Tarsos|Shāʾūl]] and [[Barnabas]] announce the good news and make “*a good number*” of disciples (*Acts of the Apostles* 14:21).
 

@@ -10,7 +10,7 @@
 
 ### Tun und nicht nur fühlen
 
-Ein Verletzter lag an der Straße, und drei Männer haben ihn gesehen. Wer von ihnen ist sein Nächster geworden? „*Der, der den* eleos *mit ihm getan hat*“ (*Lukas* 10:37). Im Griechischen ist der (*eleos* / ἔλεος) zuerst das Mitleid, das einen packt, wenn man das Unglück eines anderen sieht. In [[Athenai|Athēnai]] wurde er sogar wie eine Person kultisch verehrt. Hier aber wird der *eleos* ==getan==, und zwar „mit“ jemandem. Das Hebräische kennt dieselbe Wendung: mit jemandem **ḥèsèd** tun (*Genesis* 21:23).
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Ein Verletzter]] lag an der Straße, und drei Männer haben ihn gesehen. Wer von ihnen ist sein Nächster geworden? „*Der, der den* eleos *mit ihm getan hat*“ (*Lukas* 10:37). Im Griechischen ist der (*eleos* / ἔλεος) zuerst das Mitleid, das einen packt, wenn man das Unglück eines anderen sieht. In [[Athenai|Athēnai]] wurde er sogar wie eine Person kultisch verehrt. Hier aber wird der *eleos* ==getan==, und zwar „mit“ jemandem. Das Hebräische kennt dieselbe Wendung: mit jemandem **ḥèsèd** tun (*Genesis* 21:23).
 
 ### Unter dem Wort der ḥèsèd
 

@@ -9,7 +9,7 @@
 
 ## What the word says
 
-The elder son does not go in to the feast. He counts up his years of service and says to his father: “*to me, you have never given an* erifon *so that I could celebrate with my friends*” (*Luke* 15:29). For his brother, they have killed the fattened calf. The (*erifos* / ἔριφος) is the kid, the young of the goat: a much humbler animal.
+[[Le-fils-aine-qui-ne-veut-pas-entrer|The elder son]] does not go in to the feast. He counts up his years of service and says to [[Le-pere-des-deux-fils|his father]]: “*to me, you have never given an* erifon *so that I could celebrate with my friends*” (*Luke* 15:29). For [[Le-fils-qui-part-au-loin|his brother]], they have killed the fattened calf. The (*erifos* / ἔριφος) is the kid, the young of the goat: a much humbler animal.
 
 In the Septuagint, the Greek translation of the Hebrew Bible, 22 uses have been compared. Nine times the Hebrew has (*gədī* / גְּדִי | *erifos* / ἔριφος), the kid, and nine times *ʿéz* (עֵז), the goat. So the Greek sometimes serves for the whole species.
 

@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Das Korn in der Ähre ist reif. Der Mann, der gesät hat, „*schickt sofort die* drepanon, *denn die Ernte ist da*“ (*Markus* 4:29).
+Das Korn in der Ähre ist reif. [[L-homme-qui-seme-et-qui-dort|Der Mann, der gesät hat]], „*schickt sofort die* drepanon, *denn die Ernte ist da*“ (*Markus* 4:29).
 
 Die (*drepanon* / δρέπανον) ist eine gebogene Klinge, zum Pflücken gemacht: Ihr Name kommt von *drepō*, „pflücken“. Das Griechische nennt so die Sichel, das Messer des Winzers, die Sense und sogar einen krummen Säbel. Das Deutsche muss sich entscheiden; das Griechische behält ==ein einziges Werkzeug für die Ähre und für die Traube==.
 

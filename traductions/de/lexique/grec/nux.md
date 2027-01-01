@@ -14,7 +14,7 @@ Hirten verbringen die (*nux* / νύξ) im Freien, „*sie hielten in der* nux *W
 
 ### Drei Arten, es zu sagen
 
-Die Form des Wortes ändert sich, je nachdem, was man sagen will. *Nuktos*, „nachts“, gibt den Rahmen an: [[Yosef-epoux-de-Miryam|Yōséf]] nimmt das Kind und seine Mutter *nuktos* und bricht nach [[Mitsrayim|Mitsřayim]] auf (*Matthäus* 2:14). *Nukti* meint eine bestimmte Nacht: „*die* nux, *in der er ausgeliefert wurde*“ (*1. Korinther* 11:23). *Nukta* nennt die Dauer: In einem Gleichnis schläft der Sämann und steht auf, „nukta *und Tag*“, und die Saat wächst, ohne dass er weiß, wie (*Markus* 4:27).
+Die Form des Wortes ändert sich, je nachdem, was man sagen will. *Nuktos*, „nachts“, gibt den Rahmen an: [[Yosef-epoux-de-Miryam|Yōséf]] nimmt das Kind und seine Mutter *nuktos* und bricht nach [[Mitsrayim|Mitsřayim]] auf (*Matthäus* 2:14). *Nukti* meint eine bestimmte Nacht: „*die* nux, *in der er ausgeliefert wurde*“ (*1. Korinther* 11:23). *Nukta* nennt die Dauer: In einem Gleichnis schläft [[L-homme-qui-seme-et-qui-dort|der Sämann]] und steht auf, „nukta *und Tag*“, und die Saat wächst, ohne dass er weiß, wie (*Markus* 4:27).
 
 ### Das Hebräische dahinter
 

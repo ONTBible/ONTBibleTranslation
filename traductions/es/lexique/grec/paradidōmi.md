@@ -10,7 +10,7 @@
 
 ### De mi mano a la tuya
 
-Un hombre se va de viaje. Llama a sus esclavos «*y les* paredōken *sus bienes*» (*Mateo* 25:14). El verbo (*paradidōmi* / παραδίδωμι) está hecho de *didōmi*, «dar», y de *para*, «junto a». Lo que yo tenía pasa a otro, y ahora es él quien lo tiene. Los griegos lo dicen de una carta entregada a su destinatario, de una compra entregada al comprador, de una ciudad rendida al enemigo.
+[[Le-maitre-des-talents|Un hombre]] se va de viaje. Llama a sus esclavos «*y les* paredōken *sus bienes*» (*Mateo* 25:14). El verbo (*paradidōmi* / παραδίδωμι) está hecho de *didōmi*, «dar», y de *para*, «junto a». Lo que yo tenía pasa a otro, y ahora es él quien lo tiene. Los griegos lo dicen de una carta entregada a su destinatario, de una compra entregada al comprador, de una ciudad rendida al enemigo.
 
 ### Entregar a alguien
 

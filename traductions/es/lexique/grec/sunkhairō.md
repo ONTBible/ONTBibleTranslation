@@ -11,7 +11,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre ha encontrado su oveja. Vuelve a casa, llama a sus amigos y vecinos y les dice: «Sunkharēte *conmigo, porque encontré mi oveja, la que estaba perdida*» (*Lucas* 15:6). Una mujer dice lo mismo por una moneda de plata (*Lucas* 15:9). El verbo (*sunkhairō* / συγχαίρω) reúne *sun*, «con», y *khairō*, «alegrarse».
+[[Le-berger-aux-cent-brebis|Un hombre]] ha encontrado su oveja. Vuelve a casa, llama a sus amigos y vecinos y les dice: «Sunkharēte *conmigo, porque encontré mi oveja, la que estaba perdida*» (*Lucas* 15:6). [[La-femme-aux-dix-drachmes|Una mujer]] dice lo mismo por una moneda de plata (*Lucas* 15:9). El verbo (*sunkhairō* / συγχαίρω) reúne *sun*, «con», y *khairō*, «alegrarse».
 
 Los griegos se sirven de él también para felicitar a alguien. Los dos sentidos son posibles cuando [[Shaʾul-de-Tarsos|Shāʾūl]] escribe: «*me alegro y* sunkhairō *con todos ustedes*» (*Filipenses* 2:17).
 

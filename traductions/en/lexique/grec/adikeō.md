@@ -8,7 +8,7 @@
 
 ### To wrong someone
 
-Some workers have labored all day, others one hour, and all receive the same coin. The first ones protest. The master answers one of them: “*Friend, I am not wronging you; did you not agree with me on one denarius?*” (*Matthew* 20:13).
+Some workers have labored all day, others one hour, and all receive the same coin. The first ones protest. [[Le-maitre-de-la-vigne-aux-ouvriers|The master]] answers [[L-ouvrier-qui-murmure|one of them]]: “*Friend, I am not wronging you; did you not agree with me on one denarius?*” (*Matthew* 20:13).
 
 This “wronging” is (*adikeō* / ἀδικέω). The word is built on *dikē*, what is right in law, with an *a-* that here means “not”. It is at home in the courtroom, where it names the offense. It also serves for someone who cheats at a game.
 

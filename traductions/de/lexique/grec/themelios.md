@@ -17,7 +17,7 @@ Der (*themelios* / θεμέλιος) ist das Fundament oder der Stein, den man d
 
 ### Was zuerst gelegt wird
 
-Wer den *themelios* für einen Turm legt und nicht fertig bauen kann, muss mit dem Spott aller rechnen, die zusehen (*Lukas* 14:29).
+[[L-homme-qui-batit-une-tour|Wer]] den *themelios* für einen Turm legt und nicht fertig bauen kann, muss mit dem Spott aller rechnen, die zusehen (*Lukas* 14:29).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] macht daraus ein Bild für seine Arbeit: „*Wie ein weiser Baumeister habe ich einen* themelion *gelegt, und ein anderer baut darauf*“ (*1. Korinther* 3:10). Er stellt klar, dass dieser *themelios* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] der Gesalbte ist und dass man keinen anderen legen kann (*1. Korinther* 3:11).
 

@@ -11,7 +11,7 @@
 
 ### Simply wanting
 
-A son who has gone far away is tending pigs, and he is hungry: “*he* epethumei *to fill his belly with the carob pods that the pigs were eating, and no one gave him any*” (*Luke* 15:16). This is (*epithumeō* / ἐπιθυμέω): to want something badly.
+[[Le-fils-qui-part-au-loin|A son]] who has gone far away is tending pigs, and he is hungry: “*he* epethumei *to fill his belly with the carob pods that the pigs were eating, and no one gave him any*” (*Luke* 15:16). This is (*epithumeō* / ἐπιθυμέω): to want something badly.
 
 The word does not say whether the thing wanted is good or bad. Some **nəvīʾīm** and **tsaddīqīm** “epethumēsan *to see what you see*” (*Matthew* 13:17). Even **malʾākhīm** long to bend down and look into what is announced (*1 Peter* 1:12).
 

@@ -24,7 +24,7 @@ Der Brief an die Hebräer behält diese Ausstattung bei. Er beschreibt das Zelt 
 
 Fünfzehn Stellen sind in der *Offenbarung*. Ein goldener Gürtel liegt um die Brust dessen, der „*einem Menschensohn gleich*“ ist (*Offenbarung* 1:13). Vierundzwanzig Älteste tragen goldene Kränze (*Offenbarung* 4:4). Der Altar ist aus Gold (*Offenbarung* 9:13), und auch das Rohr, mit dem die Stadt gemessen wird (*Offenbarung* 21:15).
 
-Dasselbe Adjektiv dient auch der Gegenseite. Unter den Götzenbildern, die die Menschen weiter anbeten, sind goldene (*Offenbarung* 9:20), und die Frau, die auf dem Tier sitzt, hält „*einen* khrusoun *Becher in der Hand, voll von Abscheulichkeiten*“ (*Offenbarung* 17:4).
+Dasselbe Adjektiv dient auch der Gegenseite. Unter den Götzenbildern, die die Menschen weiter anbeten, sind goldene (*Offenbarung* 9:20), und [[La-grande-prostituee|die Frau, die auf dem Tier sitzt]], hält „*einen* khrusoun *Becher in der Hand, voll von Abscheulichkeiten*“ (*Offenbarung* 17:4).
 
 ## Woher wir das wissen
 

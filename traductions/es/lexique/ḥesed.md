@@ -24,7 +24,7 @@ En español, uno *cumple con* los suyos. El hebreo habla parecido. Pocas veces d
 
 Solo que uno puede cumplir por compromiso, para que no digan. ==El ḥèsèd busca el bien del otro.==
 
-Y del que lo ha recibido se espera que responda. [[Raḥav|Řāḥāv]] escondió a los dos enviados en su azotea, y enseguida les pide que juren: «*he hecho con ustedes ḥèsèd; ustedes también, háganlo con la casa de* [[Le-pere-de-Raḥav|mi padre]]» (Josué 2:12).
+Y del que lo ha recibido se espera que responda. [[Raḥav|Řāḥāv]] escondió a [[Les-deux-espions-de-Yeriḥo|los dos enviados]] en su azotea, y enseguida les pide que juren: «*he hecho con ustedes ḥèsèd; ustedes también, háganlo con la casa de* [[Le-pere-de-Raḥav|mi padre]]» (Josué 2:12).
 
 ## Por qué nuestras palabras se quedan cortas
 

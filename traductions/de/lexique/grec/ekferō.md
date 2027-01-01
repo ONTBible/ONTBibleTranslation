@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-„*Schnell,* exenenkate *das schönste Gewand und zieht es ihm an*“ (*Lukas* 15:22). Der Sohn ist zurück, und der Vater spricht zu seinen Knechten. (*ekferō* / ἐκφέρω) heißt hinaustragen, von *ek*, „aus … heraus“, und *ferō*, „tragen“.
+„*Schnell,* exenenkate *das schönste Gewand und zieht es ihm an*“ (*Lukas* 15:22). [[Le-fils-qui-part-au-loin|Der Sohn]] ist zurück, und [[Le-pere-des-deux-fils|der Vater]] spricht zu seinen Knechten. (*ekferō* / ἐκφέρω) heißt hinaustragen, von *ek*, „aus … heraus“, und *ferō*, „tragen“.
 
 Auch einen Menschen kann man hinausbringen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nimmt einen Blinden bei der Hand und führt ihn aus dem Dorf (*Markus* 8:23). Und man trägt die Toten hinaus: Es ist das griechische Wort für den Weg zum Grab. Die jungen Männer hüllen [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] ein, „*und* exenenkantes *begruben sie ihn*“, „nachdem sie ihn hinausgetragen hatten“ (*Apostelgeschichte* 5:6).
 

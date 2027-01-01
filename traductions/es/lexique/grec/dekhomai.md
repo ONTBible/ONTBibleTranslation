@@ -10,7 +10,7 @@
 
 ### Tomar lo que te tienden
 
-Un administrador le dice al que debe aceite: «Dexai *tu pagaré, siéntate pronto y escribe cincuenta*» (*Lucas* 16:6). El verbo (*dekhomai* / δέχομαι) significa tomar, pero ==tomar lo que a uno le presentan==. Se dice también de un líquido que se recoge en una vasija.
+[[L-intendant-habile|Un administrador]] le dice al [[Le-debiteur-d-huile|que debe aceite]]: «Dexai *tu pagaré, siéntate pronto y escribe cincuenta*» (*Lucas* 16:6). El verbo (*dekhomai* / δέχομαι) significa tomar, pero ==tomar lo que a uno le presentan==. Se dice también de un líquido que se recoge en una vasija.
 
 En el Templo, [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] está allí cuando los padres entran con el niño pequeño, «*y él mismo lo* edexato *en sus brazos*» (*Lucas* 2:28).
 

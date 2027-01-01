@@ -20,7 +20,7 @@ Die Septuaginta gebraucht es für das hebräische Wort der Ferne: an 20 von 30 S
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist verhaftet worden. [[Kefaʾ|Kéfāʾ]] folgt ihm „*von* makrothen *bis zum Hof des* **kohén gādōl**“ (*Matthäus* 26:58). Später sehen **nāshīm**, die aus dem [[Galil|Gālīl]] gekommen sind, ebenfalls „*von* makrothen“ zu (*Matthäus* 27:55).
 
-In einem Gleichnis bleibt ein Steuereintreiber *makrothen* stehen und will nicht einmal die Augen heben (*Lukas* 18:13). Und als [[Bavel|Bāvèl]] brennt, stehen die Könige „*von* makrothen *da, aus Furcht vor ihrer Qual*“ (*Offenbarung* 18:10).
+In einem Gleichnis bleibt [[Le-collecteur-d-impots-qui-prie-au-Temple|ein Steuereintreiber]] *makrothen* stehen und will nicht einmal die Augen heben (*Lukas* 18:13). Und als [[Bavel|Bāvèl]] brennt, stehen die Könige „*von* makrothen *da, aus Furcht vor ihrer Qual*“ (*Offenbarung* 18:10).
 
 ### Der, der herbeiläuft
 

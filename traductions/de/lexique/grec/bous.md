@@ -11,7 +11,7 @@
 
 Das große Tier im Stall: (*bous* / βοῦς). Das Wort gilt für den Ochsen, den Stier und die Kuh. Was gemeint ist, zeigt der Zusammenhang oder ein zusätzliches Wort.
 
-In den Versen sieht man das Tier bei der Arbeit und auf dem Markt. Man bindet es von der Krippe los und führt es zur Tränke, sogar am *shabbāth* (*Lukas* 13:15). Ein Eingeladener entschuldigt sich: Er hat gerade fünf Gespanne gekauft und will sie ausprobieren (*Lukas* 14:19). Im Tempel werden Rinder verkauft, dazu Schafe und Tauben (*Johannes* 2:14).
+In den Versen sieht man das Tier bei der Arbeit und auf dem Markt. Man bindet es von der Krippe los und führt es zur Tränke, sogar am *shabbāth* (*Lukas* 13:15). [[L-invite-qui-a-achete-des-boeufs|Ein Eingeladener]] entschuldigt sich: Er hat gerade fünf Gespanne gekauft und will sie ausprobieren (*Lukas* 14:19). Im Tempel werden Rinder verkauft, dazu Schafe und Tauben (*Johannes* 2:14).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert die *Tōřāh* von [[Mosheh|Moshèh]]: „*Du sollst einem* boun, *der das Korn drischt, nicht das Maul verbinden*“ (*1. Korinther* 9:9). Im Hebräischen von *Deuteronomium* 25:4 steht *shōř*, ein anderer Name für das Rind. Aber in der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *bous* vor allem (*bāqāř* / בָּקָר | *bous* / βοῦς) wieder, die Rinder: an 81 von 112 Stellen.
 

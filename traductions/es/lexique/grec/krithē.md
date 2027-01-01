@@ -11,7 +11,7 @@
 
 La cebada, el cereal. El griego suele usar el plural, *krithai*, para (*krithē* / κριθή). El hebreo tiene *səʿořāh* (שְׂעֹרָה), y la Septuaginta, la traducción griega de la Biblia hebrea, lo traduce así en los 16 usos comparados.
 
-La palabra aparece una sola vez aquí. Ha salido un caballo negro, y su jinete tiene una balanza en la mano. Una voz anuncia precios: «*una medida de trigo por un denario, y tres medidas de* krithōn *por un denario*» (*Apocalipsis* 6:6). Por la misma moneda, te dan tres veces más cebada que trigo.
+La palabra aparece una sola vez aquí. Ha salido un caballo negro, y [[Le-cavalier-au-cheval-noir|su jinete]] tiene una balanza en la mano. Una voz anuncia precios: «*una medida de trigo por un denario, y tres medidas de* krithōn *por un denario*» (*Apocalipsis* 6:6). Por la misma moneda, te dan tres veces más cebada que trigo.
 
 ## Cómo lo sabemos
 

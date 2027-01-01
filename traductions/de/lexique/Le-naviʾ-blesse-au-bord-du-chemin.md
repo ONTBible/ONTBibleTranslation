@@ -10,7 +10,7 @@ Er bittet [[L-homme-qui-frappe-le-naviʾ|einen zweiten Mann]] um dasselbe. Der s
 
 Er stellt sich an den Weg des **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], [[ʾAḥʾav|ʾAḥʾāv]], mit einer Binde über den Augen, damit man ihn nicht erkennt. Der König kommt aus dem Krieg zurück. Er hat [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] geschlagen, den König von [[ʾAram|ʾĂřām]], und ihn frei ziehen lassen.
 
-Der Verwundete ruft ihn an. Man habe ihm einen Gefangenen anvertraut, erzählt er, und wenn der Mann verschwinde, müsse er mit seinem Leben zahlen oder mit einem großen Gewicht Silber. „*Dein Knecht war hier und dort beschäftigt, und er war nicht mehr da*“ (*1. Könige* 20:40). Der König antwortet, ohne zu zögern: „*Das ist dein **mishpāt**. Du selbst hast ihn entschieden*“. Der **mishpāt** ist die Entscheidung des Richters.
+Der Verwundete ruft ihn an. Man habe ihm [[Le-prisonnier-echappe|einen Gefangenen]] anvertraut, erzählt er, und wenn der Mann verschwinde, müsse er mit seinem Leben zahlen oder mit einem großen Gewicht Silber. „*Dein Knecht war hier und dort beschäftigt, und er war nicht mehr da*“ (*1. Könige* 20:40). Der König antwortet, ohne zu zögern: „*Das ist dein **mishpāt**. Du selbst hast ihn entschieden*“. Der **mishpāt** ist die Entscheidung des Richters.
 
 ## Die Binde wird abgenommen
 

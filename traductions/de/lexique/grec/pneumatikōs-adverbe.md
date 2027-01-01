@@ -12,7 +12,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] spricht vom *psukhikos* Menschen, den allein seine **nèfèsh** leitet. Was von der **Řūaḥ** von **ʾĔlohīm** kommt, erscheint ihm als Torheit, „*und er kann es nicht erkennen, denn es wird* pneumatikōs *beurteilt*“ (*1. Korinther* 2:14). Prüfen kann man es nur mit der Hilfe der **Řūaḥ**.
 
-Die *Offenbarung* verwendet es für einen Namen. Zwei Zeugen sind in der großen Stadt getötet worden, „*die* pneumatikōs [[Sedom|Sədom]] *und* [[Mitsrayim|Mitsřayim]] *heißt*“ (*Offenbarung* 11:8). Auf einer Landkarte heißt sie nicht so: Gleich danach wird sie als die Stadt beschrieben, in der ihr Herr gekreuzigt wurde.
+Die *Offenbarung* verwendet es für einen Namen. [[Les-deux-temoins-de-la-vision|Zwei Zeugen]] sind in der großen Stadt getötet worden, „*die* pneumatikōs [[Sedom|Sədom]] *und* [[Mitsrayim|Mitsřayim]] *heißt*“ (*Offenbarung* 11:8). Auf einer Landkarte heißt sie nicht so: Gleich danach wird sie als die Stadt beschrieben, in der ihr Herr gekreuzigt wurde.
 
 ## Woher wir das wissen
 

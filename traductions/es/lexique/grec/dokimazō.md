@@ -8,7 +8,7 @@
 
 ### El metal en el fuego
 
-Se calienta el oro para saber si es bueno. (*dokimazō* / δοκιμάζω) es esa prueba. Del mismo modo se prueba un tinte de púrpura, a un médico, a un candidato a un cargo. En una parábola, un invitado se disculpa: acaba de comprar cinco yuntas de bueyes, y va a *dokimasai* los animales (*Lucas* 14:19).
+Se calienta el oro para saber si es bueno. (*dokimazō* / δοκιμάζω) es esa prueba. Del mismo modo se prueba un tinte de púrpura, a un médico, a un candidato a un cargo. En una parábola, [[L-invite-qui-a-achete-des-boeufs|un invitado]] se disculpa: acaba de comprar cinco yuntas de bueyes, y va a *dokimasai* los animales (*Lucas* 14:19).
 
 El verbo tiene dos tiempos, y el griego los mantiene juntos: ==poner a prueba, y luego juzgar bueno==. El español tiene que escoger. Unos hombres «*no* edokimasan» conservar a **ʾĔlohīm** en su conocimiento (*Romanos* 1:28): se traduce que no lo juzgaron bueno.
 

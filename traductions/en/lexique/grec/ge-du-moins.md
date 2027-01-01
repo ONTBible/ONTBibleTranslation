@@ -12,7 +12,7 @@
 
 (*ge* / γέ) is a tiny word that attaches itself to the one before it and makes it stand out. In English, we would do this with the voice, or by putting the word in italics. When it is translated, it becomes “at least”, “at any rate”, “really”. Often it is not translated at all.
 
-A man goes to ask his friend for bread in the middle of the night. The friend may not get up out of friendship, but he will do it “*because,* ge, *of his shamelessness*” (*Luke* 11:8). ==The little word pushes the other reason aside and holds on to this one.== [[Shaʾul-de-Tarsos|Shāʾūl]] writes in the same way: “*If for others I am not a* **shālīaḥ**, *yet* ge *for you I am*” (*1 Corinthians* 9:2).
+[[L-ami-qui-demande-trois-pains|A man]] goes to ask [[L-ami-deja-couche|his friend]] for bread in the middle of the night. The friend may not get up out of friendship, but he will do it “*because,* ge, *of his shamelessness*” (*Luke* 11:8). ==The little word pushes the other reason aside and holds on to this one.== [[Shaʾul-de-Tarsos|Shāʾūl]] writes in the same way: “*If for others I am not a* **shālīaḥ**, *yet* ge *for you I am*” (*1 Corinthians* 9:2).
 
 ### In company
 

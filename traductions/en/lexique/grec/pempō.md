@@ -8,7 +8,7 @@
 
 ### Making someone go
 
-A son has spent everything. He goes to work for a man of that country, “*and he* epempsen *him into his fields to look after pigs*” (*Luke* 15:15). (*pempō* / πέμπω) is to send. The Greeks say it of a messenger, a soldier, a child put in school, a letter. Even sleep, dreams and omens are sent.
+[[Le-fils-qui-part-au-loin|A son]] has spent everything. He goes to work for [[Le-citoyen-du-pays-lointain|a man of that country]], “*and he* epempsen *him into his fields to look after pigs*” (*Luke* 15:15). (*pempō* / πέμπω) is to send. The Greeks say it of a messenger, a soldier, a child put in school, a letter. Even sleep, dreams and omens are sent.
 
 Here too, anything can be sent off. The Philippians got help to [[Shaʾul-de-Tarsos|Shāʾūl]]: “*in* [[Thessalonike|Thessalonikē]] *already, once and even twice, you* epempsate *me something to meet my need*” (*Philippians* 4:16). A **malʾākh** cries to the one seated on the cloud: “Pempson *your sickle and reap*” (*Revelation* 14:15).
 

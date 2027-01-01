@@ -22,7 +22,7 @@ Vom Überzeugten zu dem, der folgt, ist es nur ein Schritt, und das Griechische 
 
 ### Sich stützen
 
-Eine dritte Form, *pepoitha*, meint den Zustand danach: Man verlässt sich auf jemanden oder auf etwas. Ein starker Mann bewacht seinen Hof. Ein stärkerer kommt, besiegt ihn und nimmt ihm „*die Rüstung, auf die er* epepoithei“ (*Lukas* 11:22).
+Eine dritte Form, *pepoitha*, meint den Zustand danach: Man verlässt sich auf jemanden oder auf etwas. [[L-homme-fort-que-l-on-lie|Ein starker Mann]] bewacht seinen Hof. Ein stärkerer kommt, besiegt ihn und nimmt ihm „*die Rüstung, auf die er* epepoithei“ (*Lukas* 11:22).
 
 Hier wird das Hebräische hörbar. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht an 60 von 85 verglichenen Stellen das Verb (*bātaḥ* / בָּטַח | *peithō* / πείθω), „sich verlassen“, oder das Nomen aus derselben Familie, *bètaḥ*, die Sicherheit. So lässt ein Gesandter des Königs von [[ʾAssur|ʾAshshūř]] den König [[Ḥizqiyyahu|ḤizqiYYāhū]] fragen: „*Was ist das für eine Sicherheit, auf die du dich verlässt?*“ (*2. Könige* 18:19).
 

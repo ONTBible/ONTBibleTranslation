@@ -10,7 +10,7 @@
 
 ### What rises from the fire
 
-Smoke, (*kapnos* / καπνός), is a word of *Revelation*: 12 uses out of 13 are there. In that book it comes most often from a place to be feared. It comes out of the pit of the abyss and blackens the sun (*Revelation* 9:2). It comes, with fire and sulfur, out of the mouths of the horses (*Revelation* 9:17). It rises from the great city as it burns, before the eyes of the kings (*Revelation* 18:9).
+Smoke, (*kapnos* / καπνός), is a word of *Revelation*: 12 uses out of 13 are there. In that book it comes most often from a place to be feared. It comes out of the pit of the abyss and blackens the sun (*Revelation* 9:2). It comes, with fire and sulfur, out of the mouths of the horses (*Revelation* 9:17). It rises from [[La-grande-prostituee|the great city]] as it burns, before the eyes of the kings (*Revelation* 18:9).
 
 ### The mountain and the House
 

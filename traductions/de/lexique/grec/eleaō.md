@@ -8,7 +8,7 @@
 
 ### Sich berühren lassen und handeln
 
-Ein reicher Mann, der Qualen leidet, sieht [[ʾAvraham|ʾAvřāhām]] von weitem und ruft: „*Vater* [[ʾAvraham|ʾAvřāhām]], eleēson *mit mir, und schick* [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]]“ (*Lukas* 16:24). Er bittet um Erbarmen und gleich darauf um eine Geste: einen Finger, in Wasser getaucht. Das Verb (*eleaō* / ἐλεάω), häufiger *eleeō* geschrieben, verbindet beides. ==Das Mitgefühl geht hier bis zur Hilfe.==
+[[Le-riche-a-la-porte-d-ʾElʿazar|Ein reicher Mann]], der Qualen leidet, sieht [[ʾAvraham|ʾAvřāhām]] von weitem und ruft: „*Vater* [[ʾAvraham|ʾAvřāhām]], eleēson *mit mir, und schick* [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]]“ (*Lukas* 16:24). Er bittet um Erbarmen und gleich darauf um eine Geste: einen Finger, in Wasser getaucht. Das Verb (*eleaō* / ἐλεάω), häufiger *eleeō* geschrieben, verbindet beides. ==Das Mitgefühl geht hier bis zur Hilfe.==
 
 ### Was im Hebräischen darunterliegt
 

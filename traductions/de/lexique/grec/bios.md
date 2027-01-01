@@ -12,7 +12,7 @@
 
 Eine arme Witwe wirft zwei kleine Münzen in den Opferkasten des Tempels. Die anderen haben von ihrem Überfluss gegeben. Sie aber „*hat aus ihrem Mangel alles hineingeworfen, was sie hatte, ihren ganzen* bion“ (*Markus* 12:44). Der (*bios* / βίος) ist beides, das Leben und das, wovon man lebt.
 
-Im Deutschen liegt beides noch in „Lebensunterhalt“ beieinander. Ein Vater teilt „*den* bion“ unter seine beiden Söhne auf (*Lukas* 15:12): Es geht um seinen Besitz. Eine Frau, die seit zwölf Jahren krank war, hatte „*ihren ganzen* bion“ für Ärzte ausgegeben (*Lukas* 8:43).
+Im Deutschen liegt beides noch in „Lebensunterhalt“ beieinander. [[Le-pere-des-deux-fils|Ein Vater]] teilt „*den* bion“ unter seine beiden Söhne auf (*Lukas* 15:12): Es geht um seinen Besitz. Eine Frau, die seit zwölf Jahren krank war, hatte „*ihren ganzen* bion“ für Ärzte ausgegeben (*Lukas* 8:43).
 
 ### Es ist nicht *zōē*
 

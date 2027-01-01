@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein Armer voller Geschwüre liegt vor dem Tor eines Reichen. Er würde gern essen, was vom Tisch fällt. „*Und sogar die Hunde kamen und* epeleikhon *seine Geschwüre*“ (*Lukas* 16:21).
+Ein Armer voller Geschwüre liegt vor dem Tor [[Le-riche-a-la-porte-d-ʾElʿazar|eines Reichen]]. Er würde gern essen, was vom Tisch fällt. „*Und sogar die Hunde kamen und* epeleikhon *seine Geschwüre*“ (*Lukas* 16:21).
 
 Das Verb (*epileikhō* / ἐπιλείχω) bedeutet „lecken“, mit *epi*, „auf“, davor: Die Zunge fährt über die Oberfläche. Es steht hier in einer Vergangenheit, die andauert oder sich wiederholt. Die Hunde kamen immer wieder.
 

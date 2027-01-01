@@ -23,9 +23,9 @@ In Greek, the word can also mean the son-in-law. The Hebrew *ḥāthān* has the
 
 People ask [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] why his disciples do not fast. He answers with a wedding: no one fasts while the *numfios* is there. “*But days will come when the* numfios *will be taken away from them*” (*Mark* 2:20). He does not say plainly whom he is talking about.
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], for his part, gives himself another place: the friend of the *numfios*, who stands there, listens to him and is glad at his voice (*John* 3:29).
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], for his part, gives himself another place: [[L-ami-de-l-epoux|the friend]] of the *numfios*, who stands there, listens to him and is glad at his voice (*John* 3:29).
 
-In the parable of the ten young women, he is late, and they fall asleep. The cry comes in the middle of the night: “*Look, the* numfios, *go out to meet him*” (*Matthew* 25:6).
+In the parable of the ten young women, [[L-epoux-des-dix-jeunes-filles|he]] is late, and they fall asleep. The cry comes in the middle of the night: “*Look, the* numfios, *go out to meet him*” (*Matthew* 25:6).
 
 ## How we know this
 

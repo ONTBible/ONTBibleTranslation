@@ -19,7 +19,7 @@ El camino que va de [[Yeriḥo|Yəřīḥō]] a [[Yerushalayim|Yəřūshālayim]
 
 El texto la usa como un mojón. El límite entre [[Yehudah|Yəhūdāh]] y [[Binyamin|Binyāmin]] pasa delante de ella, cerca de la piedra de [[Bohan|Bohan]] (*Josué* 15:6-7; 18:17).
 
-En el siglo IV se mostraba allí una aldea vacía, con una guarnición para proteger a los viajeros. El nombre se explicaba entonces por la sangre de los viajeros asaltados, que corría allí tan a menudo. Es entre esas dos ciudades donde ocurre la historia del hombre al que dejan medio muerto al borde del camino (*Lucas* 10:30).
+En el siglo IV se mostraba allí una aldea vacía, con una guarnición para proteger a los viajeros. El nombre se explicaba entonces por la sangre de los viajeros asaltados, que corría allí tan a menudo. Es entre esas dos ciudades donde ocurre la historia del [[L-homme-blesse-sur-la-route-de-Yeriḥo|hombre al que dejan medio muerto]] al borde del camino (*Lucas* 10:30).
 
 ## Ver también
 

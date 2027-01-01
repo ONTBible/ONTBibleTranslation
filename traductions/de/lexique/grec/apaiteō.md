@@ -10,7 +10,7 @@ Bitten heißt *aiteō*. Mit *apo*, das hier das Zurück ausdrückt, bedeutet (*a
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] setzt beide Verben in denselben Satz: „*Gib jedem, der dich bittet; und von dem, der dir das Deine nimmt,* apaitei *es nicht*“ (*Lukas* 6:30). Das erste Verb ist eine einfache Bitte. Das zweite fordert, was einem gehört.
 
-Die andere Stelle steht in einem Gleichnis. Ein reicher Mann hat sich gerade Jahre der Ruhe versprochen. **ʾĔlohīm** sagt zu ihm: „*Du Narr, noch in dieser Nacht* apaitousin *man deine* **nèfèsh** *von dir*“ (*Lukas* 12:20). Es ist das Verb für ein Darlehen, das man zurückverlangt. Das Griechische sagt „sie fordern zurück“, ohne zu sagen, wer.
+Die andere Stelle steht in einem Gleichnis. [[Le-riche-aux-greniers|Ein reicher Mann]] hat sich gerade Jahre der Ruhe versprochen. **ʾĔlohīm** sagt zu ihm: „*Du Narr, noch in dieser Nacht* apaitousin *man deine* **nèfèsh** *von dir*“ (*Lukas* 12:20). Es ist das Verb für ein Darlehen, das man zurückverlangt. Das Griechische sagt „sie fordern zurück“, ohne zu sagen, wer.
 
 Die Septuaginta nimmt das Wort für Schulden: Im siebten Jahr soll der Gläubiger seinen Nächsten nicht drängen (*Deuteronomium* 15:2).
 

@@ -57,7 +57,7 @@ Quedan dos escenas, y una responde a la otra.
 
 Un **nāvīʾ** está de pie ante un rey: «*ʾattāh ʿāsīthā va-sāthèř*» (אַתָּה עָשִׂיתָ בַסָּתֶר), «*tú lo hiciste ==a escondidas==*». Y yo, dice **YHWH**, lo haré ante todo el pueblo y *nègèd ha-shāmèsh* (וְנֶגֶד הַשָּׁמֶשׁ), ==a la vista del sol== (*2 Samuel* 12:12). El **séthèř** queda ==vuelto del revés==. Lo que se hizo sin testigos se hará delante del mayor testigo que existe.
 
-La otra es la mesa de la mujer insensata: «*wə-lèḥèm səthāřīm yinʿām*» (וְלֶחֶם סְתָרִים יִנְעָם), «*y el pan comido a escondidas es dulce*» (*Proverbios* 9:17). La frase lo pone al lado de las «*aguas robadas*». ==El sabor viene del sitio, no del pan.==
+La otra es la mesa de [[La-femme-Folie|la mujer insensata]]: «*wə-lèḥèm səthāřīm yinʿām*» (וְלֶחֶם סְתָרִים יִנְעָם), «*y el pan comido a escondidas es dulce*» (*Proverbios* 9:17). La frase lo pone al lado de las «*aguas robadas*». ==El sabor viene del sitio, no del pan.==
 
 ## La palabra griega, y en qué se convirtió
 

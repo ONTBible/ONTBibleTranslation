@@ -14,7 +14,7 @@ Und doch sieht [[Mosheh|Moshèh]] gerade dort das Feuer. Ein **malʾākh** ersch
 
 ==Der Dornstrauch diente sogar als Stellenangabe.== Um auf diesen Abschnitt im Buch von [[Mosheh|Moshèh]] zu verweisen, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] einfach „*bei der* batou“ (*Markus* 12:26).
 
-Ein anderes Wort schreibt sich genauso: ein Maß für Flüssigkeiten. Ein Schuldner schuldet „*hundert* batous *Öl*“ (*Lukas* 16:6).
+Ein anderes Wort schreibt sich genauso: ein Maß für Flüssigkeiten. [[Le-debiteur-d-huile|Ein Schuldner]] schuldet „*hundert* batous *Öl*“ (*Lukas* 16:6).
 
 ## Woher wir das wissen
 

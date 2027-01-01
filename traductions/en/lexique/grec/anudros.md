@@ -14,7 +14,7 @@ A country where no spring is to be found is (*anudros* / ἄνυδρος), “wi
 
 In the Septuagint, the Greek translation of the Hebrew Bible, 18 uses have been compared. Ten times, the Hebrew has (*tsiyyāh* / צִיָּה | *anudros* / ἄνυδρος), dryness. That is what *Jeremiah* calls the land of the wilderness, where no one passes through and where no **ʾādām** lives (*Jeremiah* 2:6).
 
-An unclean **řūaḥ**, gone out of a man, “*goes through* anudrōn *places looking for rest, and does not find any*” (*Matthew* 12:43). *Luke* has the same saying (*Luke* 11:24).
+An unclean **řūaḥ**, gone out of [[L-homme-ou-l-esprit-revient|a man]], “*goes through* anudrōn *places looking for rest, and does not find any*” (*Matthew* 12:43). *Luke* has the same saying (*Luke* 11:24).
 
 Two letters take the word to speak of certain men. One says “anudroi *springs*” (*2 Peter* 2:17). The other says “anudroi *clouds, carried off by the winds*” (*Jude* 1:12).
 

@@ -11,7 +11,7 @@
 
 ### Der Berg und das Bergland
 
-Eine Höhe, die sich über das Land erhebt: (*oros* / ὄρος). Wie groß sie ist, sagt das Griechische nicht. Das Wort gilt für einen hohen Gipfel ebenso wie für eine Anhöhe über einem See. In der Mehrzahl oder mit einem bloßen Artikel kann es eine ganze Gegend meinen: die Höhen, im Gegensatz zum Tiefland. Ein Mann hat hundert Schafe, eines verirrt sich, und er lässt die anderen „*auf den* orē“ (*Matthäus* 18:12).
+Eine Höhe, die sich über das Land erhebt: (*oros* / ὄρος). Wie groß sie ist, sagt das Griechische nicht. Das Wort gilt für einen hohen Gipfel ebenso wie für eine Anhöhe über einem See. In der Mehrzahl oder mit einem bloßen Artikel kann es eine ganze Gegend meinen: die Höhen, im Gegensatz zum Tiefland. [[Le-berger-aux-cent-brebis|Ein Mann]] hat hundert Schafe, eines verirrt sich, und er lässt die anderen „*auf den* orē“ (*Matthäus* 18:12).
 
 ### Das Wort des Hebräischen
 

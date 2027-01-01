@@ -16,7 +16,7 @@ Hebrew makes the same distinction between **ʾīsh** and (*zākhāř* / זָכָ
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes this line when he is asked about sending a wife away (*Matthew* 19:4). And [[Shaʾul-de-Tarsos|Shāʾūl]] seems to have it in his ear. He writes that there is “*neither* [[Ioudaioi|Yəhūdī]] *nor* [[Hellenes|Hellēn]]”, “*neither slave nor free*”. Then the phrasing changes: “*there is not* arsen *and female*” (*Galatians* 3:28).
 
-In Revelation, the child the dragon is lying in wait for is “*a son, an* arsen” (*Revelation* 12:5).
+In Revelation, [[Le-fils-de-la-femme-vetue-du-soleil|the child]] the dragon is lying in wait for is “*a son, an* arsen” (*Revelation* 12:5).
 
 ## How we know this
 

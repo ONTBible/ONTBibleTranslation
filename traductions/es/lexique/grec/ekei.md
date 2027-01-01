@@ -10,7 +10,7 @@
 
 Un **malʾākh** le habla en sueños a [[Yosef-epoux-de-Miryam|Yōséf]]: «*Huye a* [[Mitsrayim|Mitsřayim]], *y quédate* ekei *hasta que yo te hable*» (*Mateo* 2:13). La palabra (*ekei* / ἐκεῖ) señala un lugar donde no está el que habla: «allí», «allá». Como en español, se opone claramente a «aquí».
 
-*Santiago* imagina a dos hombres que entran en una asamblea. Al rico le dicen: «*Siéntate aquí, en el buen sitio.*» Al pobre: «*Quédate de pie, o siéntate* ekei, *al pie de mi escabel*» (*Santiago* 2:3).
+*Santiago* imagina a dos hombres que entran en una asamblea. Al [[L-homme-a-l-anneau-d-or|rico]] le dicen: «*Siéntate aquí, en el buen sitio.*» Al [[Le-pauvre-qu-on-laisse-debout|pobre]]: «*Quédate de pie, o siéntate* ekei, *al pie de mi escabel*» (*Santiago* 2:3).
 
 ### Con un verbo que se mueve
 
@@ -20,7 +20,7 @@ El griego tiene otra palabra, *ekeise*, para decir «hacia allá». Pero *ekei* 
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, 546 de los 596 usos comparados traducen (*shām* / שָׁם | *ekei* / ἐκεῖ). ==Las dos lenguas se corresponden aquí casi palabra por palabra.==
 
-El hebreo tiene, sin embargo, un giro propio. Dice «el lugar donde… allí», nombrando dos veces el sitio. Se oye en el *Apocalipsis*, cuando la mujer huye al desierto, «*donde tiene* ekei *un lugar preparado por* **ʾĔlohīm**» (*Apocalipsis* 12:6). En español, ese segundo «allí» sobra. En hebreo, no.
+El hebreo tiene, sin embargo, un giro propio. Dice «el lugar donde… allí», nombrando dos veces el sitio. Se oye en el *Apocalipsis*, cuando [[La-femme-vetue-du-soleil|la mujer]] huye al desierto, «*donde tiene* ekei *un lugar preparado por* **ʾĔlohīm**» (*Apocalipsis* 12:6). En español, ese segundo «allí» sobra. En hebreo, no.
 
 ### Donde… allí
 

@@ -11,7 +11,7 @@
 
 ### Sin entretenerse
 
-Un dueño de casa ve que sus invitados se escabullen. Enojado, le dice a su esclavo: «*Sal* takheōs *a las plazas y a las calles de la ciudad*» (*Lucas* 14:21). La palabra (*takheōs* / ταχέως) es el adverbio sacado de *takhus*, «rápido»: deprisa, sin perder tiempo.
+[[L-homme-au-grand-repas|Un dueño de casa]] ve que sus invitados se escabullen. Enojado, le dice a [[Le-serviteur-du-grand-repas|su esclavo]]: «*Sal* takheōs *a las plazas y a las calles de la ciudad*» (*Lucas* 14:21). La palabra (*takheōs* / ταχέως) es el adverbio sacado de *takhus*, «rápido»: deprisa, sin perder tiempo.
 
 [[Miryam-de-Beit-Anyah|Miřyām]], la hermana de [[Martaʾ|Māřthāʾ]], se levanta *takheōs* y sale, y los que la consolaban la siguen (*Juan* 11:31). En las cartas es la palabra de las visitas prometidas: «*iré* takheōs *a verlos, si el Señor quiere*» (*1 Corintios* 4:19).
 

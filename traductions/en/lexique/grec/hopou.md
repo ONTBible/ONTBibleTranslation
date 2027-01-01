@@ -25,7 +25,7 @@ Followed by a small word that widens it, *an* or *ean*, it becomes “wherever�
 
 Hebrew often builds a place in two steps: (*ʾăshèř* / אֲשֶׁר), “that”, then *shām*, “there”. *Genesis* 13:3 speaks in this way of the **māqōm** where [[ʾAvraham|ʾAvřām]] had camped, word for word: “*that his tent was there*”. The Septuagint, the Greek translation of the Hebrew Bible, offers only six uses of *hopou* to compare, but five of them stand for this *ʾăshèř*.
 
-*Revelation* keeps the whole turn of phrase, which is strange in Greek: the woman flees into the wilderness, “hopou *she has, there, a place prepared*” (*Revelation* 12:6).
+*Revelation* keeps the whole turn of phrase, which is strange in Greek: [[La-femme-vetue-du-soleil|the woman]] flees into the wilderness, “hopou *she has, there, a place prepared*” (*Revelation* 12:6).
 
 ### A place that is not a place
 

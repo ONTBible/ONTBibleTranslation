@@ -8,9 +8,9 @@
 
 To count, you move little pebbles around. The pebble is called *psēfos*, and counting this way is (*psēfizō* / ψηφίζω). The same verb, in another form, means “to vote”: people voted by dropping a pebble. Here it is only a matter of calculation.
 
-“*Which of you, if he wants to build a tower, does not first sit down and* psēfizei *the cost, to see whether he has enough to finish?*” (*Luke* 14:28). Otherwise he lays the foundations, stops, and people laugh at him.
+“[[L-homme-qui-batit-une-tour|Which of you]], *if he wants to build a tower, does not first sit down and* psēfizei *the cost, to see whether he has enough to finish?*” (*Luke* 14:28). Otherwise he lays the foundations, stops, and people laugh at him.
 
-The other count is about a name. In Greek, letters served as numerals, and you could count a word by adding up its letters. “*Let the one who has understanding* psēfisatō *the number of the beast, for it is a number of a man, and its number is six hundred and sixty-six*” (*Revelation* 13:18). The verse does not give the name.
+The other count is about a name. In Greek, letters served as numerals, and you could count a word by adding up its letters. “*Let the one who has understanding* psēfisatō *the number of* [[Le-huitieme-roi-de-la-vision|the beast]], *for it is a number of a man, and its number is six hundred and sixty-six*” (*Revelation* 13:18). The verse does not give the name.
 
 ## How we know this
 

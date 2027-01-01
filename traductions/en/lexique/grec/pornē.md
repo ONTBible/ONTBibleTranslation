@@ -12,7 +12,7 @@
 
 The (*pornē* / πόρνη) is the prostitute. Dictionaries connect her name with the idea of selling: among the Greeks, these women were commonly ==slaves who had been bought==.
 
-An elder son uses the word as a reproach. His brother, he tells their father, “*has devoured your goods with* pornai” (*Luke* 15:30). The story itself had only spoken of a disorderly life (*Luke* 15:13).
+[[Le-fils-aine-qui-ne-veut-pas-entrer|An elder son]] uses the word as a reproach. [[Le-fils-qui-part-au-loin|His brother]], he tells their father, “*has devoured your goods with* pornai” (*Luke* 15:30). The story itself had only spoken of a disorderly life (*Luke* 15:13).
 
 ### Those who go in first
 
@@ -22,7 +22,7 @@ In the Septuagint, 25 of the 29 uses compared have a word from the family of (*z
 
 ### The city
 
-In a vision, “*the great* pornē” is sitting on many waters (*Revelation* 17:1). Her forehead bears the name of [[Bavel|Bāvèl]], and the chapter ends by saying what she is: “*the great city*” that reigns over the kings of the **ʾèřèts** (*Revelation* 17:18).
+In a vision, “*the great* pornē” is sitting on many waters (*Revelation* 17:1). Her forehead bears the name of [[Bavel|Bāvèl]], and the chapter ends by saying what [[La-grande-prostituee|she]] is: “*the great city*” that reigns over the kings of the **ʾèřèts** (*Revelation* 17:18).
 
 ## How we know this
 

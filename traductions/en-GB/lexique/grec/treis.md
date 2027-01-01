@@ -11,7 +11,7 @@
 
 ### Three loaves in the middle of the night
 
-“*Friend, lend me* treis *loaves*” (*Luke* 11:5). A traveller has just arrived at the speaker's house, and he has nothing to serve him. Three is (*treis* / τρεῖς), and *tria* before neuter nouns, a third kind of noun beside the masculine and the feminine.
+“*Friend, lend me* treis *loaves*” (*Luke* 11:5). [[L-ami-arrive-de-voyage|A traveller]] has just arrived at [[L-ami-qui-demande-trois-pains|the speaker]]'s house, and he has nothing to serve him. Three is (*treis* / τρεῖς), and *tria* before neuter nouns, a third kind of noun beside the masculine and the feminine.
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the word stands for (*shālosh* / שָׁלֹשׁ | *treis* / τρεῖς), “three”, in 246 of the 263 uses compared.
 

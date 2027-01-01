@@ -21,7 +21,7 @@ Das Griechische hat das Wort der [[Ioudaioi|Yəhūdīm]] übernommen: (*shabbāt
 
 ### Eine ganze Woche
 
-Der Tag hat allen sieben seinen Namen gegeben. Ein Mann betet und sagt: „*Ich faste zweimal im* sabbaton“ (*Lukas* 18:12), das heißt in der Woche. „*Der erste der* sabbata“ ist der Tag nach dem *shabbāth*, an dem [[Miryam-de-Migdal|Miřyām]] zum Grab kommt, „*als es noch dunkel ist*“ (*Johannes* 20:1).
+Der Tag hat allen sieben seinen Namen gegeben. [[Le-Farisaios-qui-prie-au-Temple|Ein Mann]] betet und sagt: „*Ich faste zweimal im* sabbaton“ (*Lukas* 18:12), das heißt in der Woche. „*Der erste der* sabbata“ ist der Tag nach dem *shabbāth*, an dem [[Miryam-de-Migdal|Miřyām]] zum Grab kommt, „*als es noch dunkel ist*“ (*Johannes* 20:1).
 
 Sogar eine Entfernung misst man so. Der [[Mont-des-Oliviers|Ölberg]] liegt nahe bei [[Yerushalayim|Yəřūshālayim]], „*einen Weg des* sabbaton“ entfernt (*Apostelgeschichte* 1:12).
 

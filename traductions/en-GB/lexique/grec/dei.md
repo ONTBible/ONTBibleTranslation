@@ -16,7 +16,7 @@ You find it about a hundred times, nearly forty of them in *Luke* and *Acts of t
 
 A jailer asks: “*What* dei *that I do to be saved?*” (*Acts of the Apostles* 16:30). [[Kefaʾ|Kéfāʾ]] and the **shəlīḥīm** answer those who are judging them: “Dei *to obey* **ʾĔlohīm** *rather than men*” (*Acts of the Apostles* 5:29).
 
-In the past, the word can be a reproach. A master has cancelled the whole debt of a servant, who has cancelled nothing for his companion: “*And* edei *not that you too have pity on your companion […]?*” (*Matthew* 18:33). But a father uses it to defend his joy in front of his elder son: “edei *to feast and rejoice*” (*Luke* 15:32).
+In the past, the word can be a reproach. [[Le-roi-qui-regle-ses-comptes|A master]] has cancelled the whole debt of [[Le-serviteur-sans-pitie|a servant]], who has cancelled nothing for [[Le-compagnon-qui-doit-cent-deniers|his companion]]: “*And* edei *not that you too have pity on your companion […]?*” (*Matthew* 18:33). But [[Le-pere-des-deux-fils|a father]] uses it to defend his joy in front of [[Le-fils-aine-qui-ne-veut-pas-entrer|his elder son]]: “edei *to feast and rejoice*” (*Luke* 15:32).
 
 ### What must happen
 

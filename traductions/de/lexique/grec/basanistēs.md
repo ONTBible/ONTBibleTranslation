@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein König hat seinem Knecht eine riesige Schuld erlassen. Danach weigert sich dieser Knecht, einem Gefährten Aufschub zu geben, der ihm nur wenig schuldet. Der Herr war voller Zorn „*und übergab ihn den* basanistais, *bis er alles zurückgezahlt hätte, was er schuldig war*“ (*Matthäus* 18:34).
+[[Le-roi-qui-regle-ses-comptes|Ein König]] hat [[Le-serviteur-sans-pitie|seinem Knecht]] eine riesige Schuld erlassen. Danach weigert sich dieser Knecht, [[Le-compagnon-qui-doit-cent-deniers|einem Gefährten]] Aufschub zu geben, der ihm nur wenig schuldet. Der Herr war voller Zorn „*und übergab ihn den* basanistais, *bis er alles zurückgezahlt hätte, was er schuldig war*“ (*Matthäus* 18:34).
 
 Bei den Griechen ist der (*basanistēs* / βασανιστής) der Mann, der unter Folter verhört. Für diese Stelle geben die Wörterbücher „Kerkermeister“ an. Aber dieses Wort verdeckt ==den Schmerz, der im griechischen Wort steckt==.
 

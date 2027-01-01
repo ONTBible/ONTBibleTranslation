@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann betrachtet sich im Spiegel, geht weg, „*und sofort hat er vergessen,* hopoios *er war*“ (*Jakobus* 1:24). Wer er ist, hat er nicht vergessen. Er hat vergessen, wie er aussah. Das Wort (*hopoios* / ὁποῖος) fragt nach der Beschaffenheit: „von welcher Art“, „so wie“.
+[[L-homme-au-miroir|Ein Mann]] betrachtet sich im Spiegel, geht weg, „*und sofort hat er vergessen,* hopoios *er war*“ (*Jakobus* 1:24). Wer er ist, hat er nicht vergessen. Er hat vergessen, wie er aussah. Das Wort (*hopoios* / ὁποῖος) fragt nach der Beschaffenheit: „von welcher Art“, „so wie“.
 
 Meistens leitet es eine Frage ein, die in einem Satz steckt. Das Werk eines jeden, „hopoion *es ist, das wird das Feuer prüfen*“ (*1. Korinther* 3:13): Gold, Holz oder Stroh, es wird sich zeigen. Über Leute, die als wichtig gelten, sagt [[Shaʾul-de-Tarsos|Shāʾūl]] nur knapp: „hopoioi *sie einmal waren, ist mir gleich*“ (*Galater* 2:6).
 

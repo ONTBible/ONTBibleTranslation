@@ -11,7 +11,7 @@
 
 ### Asking in order to know
 
-A man comes home from the fields. He hears music and dancing. He calls a servant “*and was asking him what this could be*” (*Luke* 15:26). The verb is (*punthanomai* / πυνθάνομαι).
+[[Le-fils-aine-qui-ne-veut-pas-entrer|A man]] comes home from the fields. He hears music and dancing. He calls [[Le-serviteur-qui-parle-au-fils-aine|a servant]] “*and was asking him what this could be*” (*Luke* 15:26). The verb is (*punthanomai* / πυνθάνομαι).
 
 In Greek, it covers two moments that English keeps apart: ==asking the question, and getting the answer==. You can translate it “to inquire” or “to learn”.
 

@@ -8,7 +8,7 @@
 
 Los cimientos están puestos, y la obra se para ahí. (*ekteleō* / ἐκτελέω) es llevar a cabo, terminar. *Telos* es el término, la meta; *ek* insiste: hasta el último trozo. Los griegos lo dicen de una gran obra, de una promesa que se cumple, de los meses y los días que llegan a su fin.
 
-Los dos usos están en la misma parábola, y las dos veces la obra se queda a medias. Quien quiere construir una torre se sienta primero y calcula el gasto. Si pone los cimientos y no tiene fuerza para *ektelesai*, todos los que miran se burlan de él (*Lucas* 14:29): «*Este hombre empezó a construir, y no tuvo fuerza para* ektelesai» (*Lucas* 14:30).
+Los dos usos están en la misma parábola, y las dos veces la obra se queda a medias. [[L-homme-qui-batit-une-tour|Quien quiere construir una torre]] se sienta primero y calcula el gasto. Si pone los cimientos y no tiene fuerza para *ektelesai*, todos los que miran se burlan de él (*Lucas* 14:29): «*Este hombre empezó a construir, y no tuvo fuerza para* ektelesai» (*Lucas* 14:30).
 
 ## Cómo lo sabemos
 

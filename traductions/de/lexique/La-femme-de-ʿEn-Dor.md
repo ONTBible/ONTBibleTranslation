@@ -8,7 +8,7 @@ Doch der König hat Angst. Das Heer der [[Pelishtim|Pəlishtīm]] ist da, und **
 
 ## Der Besuch in der Nacht
 
-Er wechselt die Kleider und kommt nachts, mit zwei Männern. Sie ist misstrauisch: „*Du weißt, was [[Shaʾul-fils-de-Qish|Shāʾūl]] getan hat. Warum stellst du meiner **nèfèsh** eine Falle, damit ich sterbe?*“ (*1. Samuel* 28:9). Die **nèfèsh**, das ist ihr Leben selbst. Er schwört ihr bei **YHWH**, dass ihr nichts geschehen wird.
+Er wechselt die Kleider und kommt nachts, mit [[Les-deux-compagnons-de-Shaʾul-a-ʿEn-Dor|zwei Männern]]. Sie ist misstrauisch: „*Du weißt, was [[Shaʾul-fils-de-Qish|Shāʾūl]] getan hat. Warum stellst du meiner **nèfèsh** eine Falle, damit ich sterbe?*“ (*1. Samuel* 28:9). Die **nèfèsh**, das ist ihr Leben selbst. Er schwört ihr bei **YHWH**, dass ihr nichts geschehen wird.
 
 „*Wen soll ich dir heraufsteigen lassen?*“ Er antwortet: [[Shemuʾel|ShəmūʾÉl]]. Sie sieht ihn, und sie schreit: „*Warum hast du mich getäuscht? Du bist [[Shaʾul-fils-de-Qish|Shāʾūl]]!*“ (*1. Samuel* 28:12). Der Text erklärt nicht, woran sie es in diesem Augenblick erkennt.
 

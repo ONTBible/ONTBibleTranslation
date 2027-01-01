@@ -16,7 +16,7 @@ La palabra viene de *akē*, la punta. Los griegos llaman (*akantha* / ἄκαν�
 
 ### El campo y el suelo
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra hebrea que más a menudo hay debajo es (*qōts* / קוֹץ | *akantha* / ἄκανθα), la espina: 7 de los 16 usos. *Qōts* es lo que la **ʾădāmāh** hace brotar ante el **ʾādām** después del Jardín (*Génesis* 3:18). El campesino de la parábola conoce ese suelo: «*las* akanthai *crecieron y ahogaron*» el grano (*Mateo* 13:7).
+En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra hebrea que más a menudo hay debajo es (*qōts* / קוֹץ | *akantha* / ἄκανθα), la espina: 7 de los 16 usos. *Qōts* es lo que la **ʾădāmāh** hace brotar ante el **ʾādām** después del Jardín (*Génesis* 3:18). [[Le-semeur|El campesino de la parábola]] conoce ese suelo: «*las* akanthai *crecieron y ahogaron*» el grano (*Mateo* 13:7).
 
 ### En la cabeza del rey
 

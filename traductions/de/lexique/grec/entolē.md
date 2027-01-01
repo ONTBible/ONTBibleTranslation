@@ -10,7 +10,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] ist in [[Athenai|Athēnai]]. Die Leute, die ihn begleitet haben, reisen zurück, „*mit einer* entolēn *an* [[Silas]] *und* [[Timoteos|Timotheos]]: *Sie sollen so schnell wie möglich zu ihm kommen*“ (*Apostelgeschichte* 17:15). Die (*entolē* / ἐντολή) ist das, was jemand einem anderen zu tun aufträgt. Das Wort kommt vom Verb *entellomai*, „beauftragen“.
 
-Sie kann von einem Vater kommen. Der ältere Sohn im Gleichnis beklagt sich: „*Nie habe ich eine* entolēn *von dir übergangen*“ (*Lukas* 15:29). Sie kann von Oberhäuptern kommen, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] festnehmen lassen wollen (*Johannes* 11:57). Bei den Griechen war sie auch die Verordnung eines Königs.
+Sie kann von einem Vater kommen. [[Le-fils-aine-qui-ne-veut-pas-entrer|Der ältere Sohn]] im Gleichnis beklagt sich: „*Nie habe ich eine* entolēn *von dir übergangen*“ (*Lukas* 15:29). Sie kann von Oberhäuptern kommen, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] festnehmen lassen wollen (*Johannes* 11:57). Bei den Griechen war sie auch die Verordnung eines Königs.
 
 ### Die mitswāh
 

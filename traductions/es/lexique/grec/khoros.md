@@ -14,7 +14,7 @@ Sale música de una casa, y se baila en grupo. El (*khoros* / χορός) es ese
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, ocho de los doce usos comparados corresponden a dos palabras vecinas, *māḥōl* y (*məḥolāh* / מְחֹלָה | *khoros* / χορός), «el baile». Así, después de cruzar el mar, todas las mujeres salen detrás de [[Miryam-sœur-de-Mosheh|Miřyām]], con panderos y bailes (*Éxodo* 15:20).
 
-En la parábola, el hijo mayor vuelve del campo. Cerca de la casa, «*oyó música y* khorōn» (*Lucas* 15:25). Llama a un sirviente y pregunta qué es eso.
+En la parábola, [[Le-fils-aine-qui-ne-veut-pas-entrer|el hijo mayor]] vuelve del campo. Cerca de la casa, «*oyó música y* khorōn» (*Lucas* 15:25). Llama a [[Le-serviteur-qui-parle-au-fils-aine|un sirviente]] y pregunta qué es eso.
 
 ## Cómo lo sabemos
 

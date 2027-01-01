@@ -23,9 +23,9 @@ En griego, la palabra también puede designar al yerno. El hebreo *ḥāthān* t
 
 Le preguntan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] por qué sus discípulos no ayunan. Responde con una boda: nadie ayuna mientras el *numfios* está allí. «*Pero vendrán días en que el* numfios *les será quitado*» (*Marcos* 2:20). No dice claramente de quién habla.
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], por su parte, se da otro lugar: el del amigo del *numfios*, que está allí, lo escucha y se alegra de oír su voz (*Juan* 3:29).
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], por su parte, se da otro lugar: el del [[L-ami-de-l-epoux|amigo]] del *numfios*, que está allí, lo escucha y se alegra de oír su voz (*Juan* 3:29).
 
-En la parábola de las diez muchachas, el novio se demora, y ellas se duermen. El grito llega en plena noche: «*¡Ahí está el* numfios, *salgan a su encuentro!*» (*Mateo* 25:6).
+En la parábola de las diez muchachas, [[L-epoux-des-dix-jeunes-filles|el novio]] se demora, y ellas se duermen. El grito llega en plena noche: «*¡Ahí está el* numfios, *salgan a su encuentro!*» (*Mateo* 25:6).
 
 ## Cómo lo sabemos
 

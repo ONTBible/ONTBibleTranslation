@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Man fällt bis ganz nach unten: (*katapiptō* / καταπίπτω) gibt *piptō*, fallen, noch die Richtung nach unten mit. Einem Korn geht es so im Gleichnis vom Sämann: „*ein anderes* katepesen *auf den Stein*“; es ging auf, dann verdorrte es, weil die Feuchtigkeit fehlte (*Lukas* 8:6).
+Man fällt bis ganz nach unten: (*katapiptō* / καταπίπτω) gibt *piptō*, fallen, noch die Richtung nach unten mit. Einem Korn geht es so im Gleichnis vom [[Le-semeur|Sämann]]: „*ein anderes* katepesen *auf den Stein*“; es ging auf, dann verdorrte es, weil die Feuchtigkeit fehlte (*Lukas* 8:6).
 
 Auch Menschen fallen. Mitten am Tag, unterwegs, umgibt ein Licht [[Shaʾul-de-Tarsos|Shāʾūl]] und die, die mit ihm gehen. „*Als wir alle zu Boden* katapesontōn, *hörte ich eine Stimme*“ (*Apostelgeschichte* 26:14).
 

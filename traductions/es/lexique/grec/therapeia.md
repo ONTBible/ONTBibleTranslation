@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-¿Quién es el administrador digno de confianza, al que el amo pondrá «*al frente de su* therapeias, *para dar la ración de trigo a su tiempo*» (*Lucas* 12:42)? La (*therapeia* / θεραπεία) designa ahí a los servidores de la casa, todos juntos.
+¿Quién es [[Le-serviteur-sage-ou-mauvais|el administrador digno de confianza]], al que el amo pondrá «*al frente de su* therapeias, *para dar la ración de trigo a su tiempo*» (*Lucas* 12:42)? La (*therapeia* / θεραπεία) designa ahí a los servidores de la casa, todos juntos.
 
 Es ante todo el servicio, los cuidados que se dan. Los griegos lo decían de los dioses, de los padres, de los hijos, de los animales y hasta de las plantas. El cuidado del enfermo es solo un caso, y de ahí viene nuestra «terapia».
 

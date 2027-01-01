@@ -10,7 +10,7 @@ Er sieht nicht und spricht nicht. Ein *daimonion* hält ihn fest, eine Macht, di
 
 Die Leute sind außer sich: „*Ist er es etwa, der Sohn von [[Dawid|Dāwid]]?*“ (*Matthäus* 12:23). Die [[Farisaioi|Pəřūshīm]] erklären es anders: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] treibe die *daimonia* durch ihren Anführer aus, [[Baʿal-Zevul|Baʿal-Zəvūl]].
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet, dass eine Herrschaft, die in sich gespalten ist, zugrunde geht. Dann sagt er: „*Wenn ich durch die **Řūaḥ** von **ʾĔlohīm** die* daimonia *austreibe, dann ist die Herrschaft von **ʾĔlohīm** bis zu euch gekommen*“ (*Matthäus* 12:28). ==Es ist die Heilung dieses Mannes, die er ihnen so erklärt.== Der Mann selbst wird nicht mehr erwähnt.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet, dass eine Herrschaft, die in sich gespalten ist, zugrunde geht. Dann sagt er: „*Wenn ich durch die **Řūaḥ** von **ʾĔlohīm** die* daimonia *austreibe, dann ist das Reich von **ʾĔlohīm** bis zu euch gekommen*“ (*Matthäus* 12:28). ==Es ist die Heilung dieses Mannes, die er ihnen so erklärt.== Der Mann selbst wird nicht mehr erwähnt.
 
 ## Woher wir das wissen
 

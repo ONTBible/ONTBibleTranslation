@@ -10,7 +10,7 @@
 
 La palabra (*metōpon* / μέτωπον) designa la frente, la del hombre y la del caballo. Al pie de la letra, es el espacio entre los ojos. Los griegos hablaban también del *metōpon* de un muro, o de un ejército en línea.
 
-Sus ocho usos están en el *Apocalipsis*, donde las frentes llevan un sello, una marca o un nombre. Los siervos de **ʾĔlohīm** reciben allí un sello (*Apocalipsis* 7:3). Una bestia hace que a todos les pongan una marca «*en la mano derecha o en el* metōpon» (*Apocalipsis* 13:16). Al final, «*su nombre estará en sus* metōpōn» (*Apocalipsis* 22:4). ==La frente dice a quién se pertenece.==
+Sus ocho usos están en el *Apocalipsis*, donde las frentes llevan un sello, una marca o un nombre. Los siervos de **ʾĔlohīm** reciben allí un sello (*Apocalipsis* 7:3). [[Le-faux-prophete-de-la-bete|Una bestia]] hace que a todos les pongan una marca «*en la mano derecha o en el* metōpon» (*Apocalipsis* 13:16). Al final, «*su nombre estará en sus* metōpōn» (*Apocalipsis* 22:4). ==La frente dice a quién se pertenece.==
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la emplea ocho veces, siempre para el hebreo *métsaḥ*. Ahí está la frente de [[Golyat|Golyāth]], donde se hunde la piedra (*1 Samuel* 17:49), y la de [[ʾAharon|ʾAhăřon]], cuando se presenta ante **YHWH** (*Éxodo* 28:38).
 

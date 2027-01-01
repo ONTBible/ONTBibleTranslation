@@ -8,7 +8,7 @@
 
 Eine Binde, die man um eine Wunde wickelt und festzieht: (*katadeō* / καταδέω). *Deō* heißt binden; *kata* sagt, dass der Verband gut hält. Das Griechische nimmt dasselbe Verb für ein Schiffstau, für verbundene Augen, für einen Mann in Fesseln und sogar für einen, den ein Zauber binden soll.
 
-Hier heilt das Binden. Ein Reisender aus [[Shomron|Shoməřōn]] findet auf der Straße einen Mann, den man halb tot liegen gelassen hat. „*Er trat heran,* katedēsen *seine Wunden und goss Öl und Wein darauf*“ (*Lukas* 10:34). Dann hebt er ihn auf sein eigenes Tier und bringt ihn in die Herberge.
+Hier heilt das Binden. [[Le-Samaritain-qui-s-arrete|Ein Reisender]] aus [[Shomron|Shoməřōn]] findet auf der Straße [[L-homme-blesse-sur-la-route-de-Yeriḥo|einen Mann, den man halb tot liegen gelassen hat]]. „*Er trat heran,* katedēsen *seine Wunden und goss Öl und Wein darauf*“ (*Lukas* 10:34). Dann hebt er ihn auf sein eigenes Tier und bringt ihn in die Herberge.
 
 ## Woher wir das wissen
 

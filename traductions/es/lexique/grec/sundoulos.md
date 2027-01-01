@@ -14,7 +14,7 @@
 
 El *doulos* pertenece a un amo. El (*sundoulos* / σύνδουλος) es el otro *doulos* de la misma casa. Un gramático antiguo precisa el matiz: ==tiene el mismo amo==. Para dos hombres que solo tienen en común ser esclavos, da otra palabra, *homodoulos*.
 
-Una parábola depende de ese lazo. A un servidor acaban de perdonarle una deuda inmensa. Sale, y encuentra a «*uno de sus* sundoulōn *que le debía cien denarios*» (*Mateo* 18:28). Lo agarra por el cuello. Otros *sundouloi* ven la escena y van a contárselo todo al amo, que lo manda llamar de nuevo: «*¿No debías tú también tener piedad de tu* sundoulon, *como yo tuve piedad de ti?*» (*Mateo* 18:33).
+Una parábola depende de ese lazo. A [[Le-serviteur-sans-pitie|un servidor]] acaban de perdonarle una deuda inmensa. Sale, y encuentra a «*uno de sus* sundoulōn *que le debía cien denarios*» (*Mateo* 18:28). Lo agarra por el cuello. Otros *sundouloi* ven la escena y van a contárselo todo al [[Le-roi-qui-regle-ses-comptes|amo]], que lo manda llamar de nuevo: «*¿No debías tú también tener piedad de tu* sundoulon, *como yo tuve piedad de ti?*» (*Mateo* 18:33).
 
 ### El mismo Señor
 

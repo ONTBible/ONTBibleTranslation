@@ -10,7 +10,7 @@
 
 En (*empaizō* / ἐμπαίζω) se oye *paizō*, «jugar», el verbo del niño que se divierte. El griego dice incluso *empaizō* de quien retoza en un baile. Pero cuando el juego tiene a alguien por objeto, es burlarse de él.
 
-Está la burla de los que pasan. Un hombre pone los cimientos de una torre y no puede acabarla. Todos los que miran «*se ponen a* empaizein»: ese hombre empezó a construir, y no pudo terminar (*Lucas* 14:29-30).
+Está la burla de los que pasan. [[L-homme-qui-batit-une-tour|Un hombre]] pone los cimientos de una torre y no puede acabarla. Todos los que miran «*se ponen a* empaizein»: ese hombre empezó a construir, y no pudo terminar (*Lucas* 14:29-30).
 
 ### Quedar burlado
 

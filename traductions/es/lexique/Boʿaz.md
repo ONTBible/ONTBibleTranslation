@@ -12,7 +12,7 @@
 
 ## Lo que el corpus hace con él
 
-El texto lo presenta con una fórmula plena: *ʾīsh gibbōř ḥayil* — un **ʾīsh**, un **gibbōř** de fuerza, ==de la familia de [[ʾĔlīmèlèkh]]==, en [[Beit-Leḥem|Béth Lèḥèm]]. Tiene campos, segadores, [[Le-serviteur-de-Boʿaz-a-la-tete-des-moissonneurs|un administrador]].
+El texto lo presenta con una fórmula plena: **ʾīsh** **gibbōř** **ḥayil** — un **ʾīsh**, un **gibbōř** de fuerza, ==de la familia de [[ʾĔlīmèlèkh]]==, en [[Beit-Leḥem|Béth Lèḥèm]]. Tiene campos, segadores, [[Le-serviteur-de-Boʿaz-a-la-tete-des-moissonneurs|un administrador]].
 
 Llega de la ciudad y saluda a sus segadores: «**YHWH** sea con ustedes». Ellos responden: «que **YHWH** te bendiga». La primera palabra que se oye de él ==nombra a **YHWH**==.
 

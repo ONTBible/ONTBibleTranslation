@@ -12,7 +12,7 @@ Sube humo de un pozo, como de un gran horno, «*y el sol y el aire* eskotōthē 
 
 Los griegos lo usaban también para el ojo y la cabeza: estar cegado, aturdido, mareado.
 
-Más adelante en el *Apocalipsis*, se derrama una copa sobre el trono de la bestia, «*y su reino quedó* eskotōmenē» (*Apocalipsis* 16:10). Aquí ya no es el cielo el que pierde la luz, es un poder.
+Más adelante en el *Apocalipsis*, se derrama una copa sobre el trono de [[Le-huitieme-roi-de-la-vision|la bestia]], «*y su reino quedó* eskotōmenē» (*Apocalipsis* 16:10). Aquí ya no es el cielo el que pierde la luz, es un poder.
 
 La carta a los Efesios lo dice del pensamiento. Los **gōyim** caminan «eskotōmenoi *en su inteligencia, ajenos a la vida* de **ʾĔlohīm**» (*Efesios* 4:18). La forma del verbo indica un estado instalado: la oscuridad vino, y se quedó.
 

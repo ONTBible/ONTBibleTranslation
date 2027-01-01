@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre se mira la cara en un espejo. Se va, «*y enseguida se olvidó de cómo era*» (*Santiago* 1:24). La palabra (*epilēsmonē* / ἐπιλησμονή) nombra ese olvido. Es de la misma familia que el verbo «olvidar» de ese versículo.
+[[L-homme-au-miroir|Un hombre]] se mira la cara en un espejo. Se va, «*y enseguida se olvidó de cómo era*» (*Santiago* 1:24). La palabra (*epilēsmonē* / ἐπιλησμονή) nombra ese olvido. Es de la misma familia que el verbo «olvidar» de ese versículo.
 
 La frase siguiente habla del hombre contrario. Se ha inclinado sobre la ley de la libertad y se ha quedado en ella. Ha llegado a ser «*no un oyente* de epilēsmonēs, *sino un hacedor de obra*» (*Santiago* 1:25). «Un oyente de olvido»: el griego pone un nombre donde el español pondría un adjetivo, «olvidadizo».
 

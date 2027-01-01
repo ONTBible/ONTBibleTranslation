@@ -25,7 +25,7 @@ La palabra viene de **gāvař**, prevalecer. El **gibbōř** es el hombre que pr
 
 Cuando un reinado termina, el libro de los Reyes remite a unos archivos. De diez reyes nombra la **gəvūřāh**, sus hazañas, y a veces precisa: «*cómo hizo la guerra*» (*2 Reyes* 14:28). De [[Ḥizqiyyahu|ḤizqiYYāhū]] cuenta otra cosa: «*toda su **gəvūřāh**, y cómo hizo el estanque y el canal, y llevó las aguas a la ciudad*» (*2 Reyes* 20:20).
 
-Un sabio vio el límite de esta fuerza. Una ciudad pequeña, pocos hombres dentro; un gran rey la asedia. Un pobre la salva con su **ḥokhmāh**, y nadie se acuerda de él. «*Más vale la **ḥokhmāh** que la **gəvūřāh***», concluye, y añade que la **ḥokhmāh** del pobre es despreciada (*Eclesiastés* 9:14-16).
+Un sabio vio el límite de esta fuerza. Una ciudad pequeña, pocos hombres dentro; [[Le-grand-roi-qui-assiege-la-petite-ville|un gran rey]] la asedia. [[Le-pauvre-sage-de-la-petite-ville|Un pobre]] la salva con su **ḥokhmāh**, y nadie se acuerda de él. «*Más vale la **ḥokhmāh** que la **gəvūřāh***», concluye, y añade que la **ḥokhmāh** del pobre es despreciada (*Eclesiastés* 9:14-16).
 
 ## La decisión, y la fuerza de sostenerla
 

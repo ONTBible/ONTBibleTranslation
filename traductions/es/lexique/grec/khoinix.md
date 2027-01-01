@@ -10,7 +10,7 @@
 
 Una medida de grano, de un litro más o menos: la (*khoinix* / χοῖνιξ). Entre los griegos, una *khoinix* de trigo es ==la ración de un hombre para un día==, la que se le da al esclavo. «Tocar la *khoinix*» de alguien es comerse su pan.
 
-Cuando se abre el tercer sello, aparece un caballo negro, y su jinete tiene una balanza. Una voz dice precios: «*Una* khoinix *de trigo por un denario, y tres* khoinikes *de cebada por un denario*» (*Apocalipsis* 6:6). Ahora bien, un denario, en una parábola, es lo que se acuerda pagarle a un obrero por su jornada (*Mateo* 20:2). A ese precio, un día de trabajo paga en trigo la ración de un solo hombre. En cebada, paga tres medidas.
+Cuando se abre el tercer sello, aparece un caballo negro, y [[Le-cavalier-au-cheval-noir|su jinete]] tiene una balanza. Una voz dice precios: «*Una* khoinix *de trigo por un denario, y tres* khoinikes *de cebada por un denario*» (*Apocalipsis* 6:6). Ahora bien, un denario, en una parábola, es lo que se acuerda pagarle a un obrero por su jornada (*Mateo* 20:2). A ese precio, un día de trabajo paga en trigo la ración de un solo hombre. En cebada, paga tres medidas.
 
 ## Cómo lo sabemos
 

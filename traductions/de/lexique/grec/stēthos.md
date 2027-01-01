@@ -11,7 +11,7 @@
 
 Die Vorderseite des Körpers zwischen Hals und Bauch: die Brust eines Mannes, einer Frau oder eines Tieres. Der (*stēthos* / στῆθος) ist bei den griechischen Dichtern auch der Ort, an dem man fühlt und denkt, dort, wo wir „das Herz“ sagen würden.
 
-Zweimal schlägt man darauf. Der Steuereintreiber steht weit weg, will nicht einmal die Augen heben, und „*er schlug sich an den* stēthos“ und bat **ʾĔlohīm**, milde mit ihm zu sein (*Lukas* 18:13). Nach dem Tod von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gingen die, die zum Zuschauen gekommen waren, zurück „*und schlugen sich an die Brust*“ (*Lukas* 23:48).
+Zweimal schlägt man darauf. [[Le-collecteur-d-impots-qui-prie-au-Temple|Der Steuereintreiber]] steht weit weg, will nicht einmal die Augen heben, und „*er schlug sich an den* stēthos“ und bat **ʾĔlohīm**, milde mit ihm zu sein (*Lukas* 18:13). Nach dem Tod von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gingen die, die zum Zuschauen gekommen waren, zurück „*und schlugen sich an die Brust*“ (*Lukas* 23:48).
 
 Zweimal lehnt sich jemand daran. Bei Tisch liegt der Jünger, den [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] liebte, ganz nah bei ihm. Er lehnt sich „*an den* stēthos *von* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]“ und fragt: „*Herr, wer ist es?*“ (*Johannes* 13:25). Die andere Stelle erinnert an dasselbe Mahl (*Johannes* 21:20).
 

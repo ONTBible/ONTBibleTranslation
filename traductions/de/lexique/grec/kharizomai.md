@@ -15,7 +15,7 @@ Jemandem einen Gefallen tun, ihm geben, was er gern hat, schenken, ohne Geld zu 
 
 ### Eine Schuld erlassen
 
-Zwei Männer schulden demselben Geldverleiher Geld, der eine zehnmal so viel wie der andere. „*Da sie nichts hatten, um es zurückzuzahlen,* ekharisato *er es beiden*“ (*Lukas* 7:42). ==Die Schuld wird zum Geschenk.== Von dort nimmt das Verb die Bedeutung „verzeihen“ an, ungefähr an der Hälfte seiner 23 Stellen. Ein Mann hat Traurigkeit verursacht, und [[Shaʾul-de-Tarsos|Shāʾūl]] bittet die Korinther, ihm zu „kharisasthai *und ihn zu ermutigen, damit dieser Mann nicht von übermäßiger Traurigkeit verschlungen wird*“ (*2. Korinther* 2:7).
+Zwei Männer schulden [[Le-preteur-aux-deux-debiteurs|demselben Geldverleiher]] Geld, [[Le-debiteur-de-cinq-cents-deniers|der eine]] zehnmal so viel wie [[Le-debiteur-de-cinquante-deniers|der andere]]. „*Da sie nichts hatten, um es zurückzuzahlen,* ekharisato *er es beiden*“ (*Lukas* 7:42). ==Die Schuld wird zum Geschenk.== Von dort nimmt das Verb die Bedeutung „verzeihen“ an, ungefähr an der Hälfte seiner 23 Stellen. Ein Mann hat Traurigkeit verursacht, und [[Shaʾul-de-Tarsos|Shāʾūl]] bittet die Korinther, ihm zu „kharisasthai *und ihn zu ermutigen, damit dieser Mann nicht von übermäßiger Traurigkeit verschlungen wird*“ (*2. Korinther* 2:7).
 
 ### Einen Menschen ausliefern
 

@@ -8,11 +8,11 @@
 
 ## Lo que dice la palabra
 
-Ser rico, o hacerse rico: (*plouteō* / πλουτέω) dice las dos cosas, según el tiempo del verbo. Los mercaderes que lloran la gran ciudad en llamas son «*los que se hicieron ricos gracias a ella*» (*Apocalipsis* 18:15).
+Ser rico, o hacerse rico: (*plouteō* / πλουτέω) dice las dos cosas, según el tiempo del verbo. Los mercaderes que lloran [[La-grande-prostituee|la gran ciudad]] en llamas son «*los que se hicieron ricos gracias a ella*» (*Apocalipsis* 18:15).
 
 ### Querer serlo
 
-«*Los que quieren* ploutein *caen en una prueba y en una trampa*» (*1 Timoteo* 6:9). La frase apunta al deseo. Unas líneas más abajo, la misma carta pide a los ricos «ploutein *en bellas obras*» (*1 Timoteo* 6:18). En una parábola, el hombre que amontona para sí mismo no es rico «*para* **ʾĔlohīm**» (*Lucas* 12:21).
+«*Los que quieren* ploutein *caen en una prueba y en una trampa*» (*1 Timoteo* 6:9). La frase apunta al deseo. Unas líneas más abajo, la misma carta pide a los ricos «ploutein *en bellas obras*» (*1 Timoteo* 6:18). En una parábola, [[Le-riche-aux-greniers|el hombre que amontona para sí mismo]] no es rico «*para* **ʾĔlohīm**» (*Lucas* 12:21).
 
 ### Creer que uno lo es
 

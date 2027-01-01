@@ -17,7 +17,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt d
 
 ### In den Visionen
 
-Drei der vier Stellen stehen in der *Offenbarung*. Die Ältesten fallen vor dem Lamm nieder, „*jeder mit einer* kithara“ (*Offenbarung* 5:8), und ein neues Lied beginnt. Später stehen die, die das Tier besiegt haben, auf einem Meer aus Glas, mit „kitharas *von* **ʾĔlohīm**“ (*Offenbarung* 15:2).
+Drei der vier Stellen stehen in der *Offenbarung*. Die Ältesten fallen vor dem Lamm nieder, „*jeder mit einer* kithara“ (*Offenbarung* 5:8), und ein neues Lied beginnt. Später stehen die, die [[Le-huitieme-roi-de-la-vision|das Tier]] besiegt haben, auf einem Meer aus Glas, mit „kitharas *von* **ʾĔlohīm**“ (*Offenbarung* 15:2).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] nimmt das Instrument als Beispiel: Wenn seine Töne sich nicht unterscheiden, erkennt niemand die Melodie (*1. Korinther* 14:7).
 

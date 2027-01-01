@@ -10,7 +10,7 @@ Wings open and you leave the ground: (*petomai* / πέτομαι), to fly. In th
 
 One of the four living beings around the throne is “*like a* petomenō *eagle*” (*Revelation* 4:7). Further on, an eagle passes “petomenou *in the middle of the sky*” and cries woe three times (*Revelation* 8:13). A **malʾākh** flies there too, bearer of a good news that is *aiōnios* (*Revelation* 14:6).
 
-The only one who flies without being made for it is a woman whom the dragon is chasing. She is given “*the two wings of the great eagle, so that she may* petētai *to the wilderness, to her place*” (*Revelation* 12:14).
+The only one who flies without being made for it is [[La-femme-vetue-du-soleil|a woman]] whom the dragon is chasing. She is given “*the two wings of the great eagle, so that she may* petētai *to the wilderness, to her place*” (*Revelation* 12:14).
 
 The Septuagint, the Greek translation of the Hebrew Bible, offers only five uses compared. Three stand for *ʿūf*, “to fly”. That is not much.
 

@@ -13,7 +13,7 @@ The ring gets its name from the finger: *daktulos* is the finger, (*daktulios* /
 
 In the Septuagint, the Greek translation of the Hebrew Bible, 19 of the 24 uses compared stand for (*tabbaʿath* / טַבַּעַת | *daktulios* / δακτύλιος), “ring”. It is a *tabbaʿath* that [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] takes off his hand and puts on the hand of [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Genesis* 41:42).
 
-In the parable, the father says to his servants: “*put a* daktulion *on his hand*” (*Luke* 15:22). ==The son had just said that he was not worthy to be called his son.==
+In the parable, [[Le-pere-des-deux-fils|the father]] says to his servants: “*put a* daktulion *on his hand*” (*Luke* 15:22). ==[[Le-fils-qui-part-au-loin|The son]] had just said that he was not worthy to be called his son.==
 
 ## How we know this
 

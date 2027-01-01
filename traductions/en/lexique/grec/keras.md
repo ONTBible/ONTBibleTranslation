@@ -19,7 +19,7 @@ Hebrew does the same. In the Septuagint, the Greek translation of the Hebrew Bib
 
 The ten other uses are in that book. The dragon has ten horns, and so does the beast from the sea. About one beast, the text gives the key: “*the ten* kerata *that you saw are ten kings*” (*Revelation* 17:12). In *Daniel* 7:24, ten horns are already ten kings.
 
-The lamb has seven (*Revelation* 5:6). Another beast has two, “*like a lamb*”, and it speaks like a dragon (*Revelation* 13:11).
+The lamb has seven (*Revelation* 5:6). [[Le-faux-prophete-de-la-bete|Another beast]] has two, “*like a lamb*”, and it speaks like a dragon (*Revelation* 13:11).
 
 ### At the corners of the altar
 

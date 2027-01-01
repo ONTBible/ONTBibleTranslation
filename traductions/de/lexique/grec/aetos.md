@@ -14,7 +14,7 @@ Große Flügel kreisen über einem toten Körper. „*Wo das Aas ist, da werden 
 
 Das Hebräische macht keinen Unterschied. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *aetos* immer (*nèshèř* / נֶשֶׁר | *aetos* / ἀετός) wieder, an allen 22 verglichenen Stellen. ==Derselbe Vogel trägt und frisst.== **YHWH** hat sein Volk „*auf Flügeln von* nəshāřīm“ getragen (*Exodus* 19:4). Aber in *Ijob* 39 liest man über ihn: „*Wo Erschlagene sind, da ist er*“ (*Ijob* 39:30).
 
-In der Offenbarung ist es der Vogel, der trägt: Eine verfolgte Frau bekommt „*die beiden Flügel des großen* aetos“, um in die Wüste zu fliehen (*Offenbarung* 12:14).
+In der Offenbarung ist es der Vogel, der trägt: [[La-femme-vetue-du-soleil|Eine verfolgte Frau]] bekommt „*die beiden Flügel des großen* aetos“, um in die Wüste zu fliehen (*Offenbarung* 12:14).
 
 ## Woher wir das wissen
 

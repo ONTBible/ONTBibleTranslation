@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Ein Vater sagt zu seinem Sohn, er soll im Weinberg arbeiten gehen. „*Ich will nicht*“, antwortet der; „*aber später,* metamelētheis, *ging er hin*“ (*Matthäus* 21:29). Das Verb (*metamelomai* / μεταμέλομαι) meint ==das Bedauern, das hinterher kommt==, und manchmal auch, dass man danach anders handelt. Es besteht aus *meta*, „nach“, und einem Verb, das „sich kümmern“ bedeutet.
+[[Le-pere-qui-envoie-ses-deux-fils-a-la-vigne|Ein Vater]] sagt zu [[Le-premier-fils-envoye-a-la-vigne|seinem Sohn]], er soll im Weinberg arbeiten gehen. „*Ich will nicht*“, antwortet der; „*aber später,* metamelētheis, *ging er hin*“ (*Matthäus* 21:29). Das Verb (*metamelomai* / μεταμέλομαι) meint ==das Bedauern, das hinterher kommt==, und manchmal auch, dass man danach anders handelt. Es besteht aus *meta*, „nach“, und einem Verb, das „sich kümmern“ bedeutet.
 
 Als [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] sieht, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verurteilt ist, bringt er, *metamelētheis*, die dreißig Silberstücke zurück (*Matthäus* 27:3). [[Shaʾul-de-Tarsos|Shāʾūl]] hat die Korinther mit einem Brief betrübt: „*Ich* metamelomai *es nicht*“ (*2. Korinther* 7:8).
 

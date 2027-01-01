@@ -23,7 +23,7 @@ Desde la cárcel, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] manda a preguntar
 
 ### El día
 
-En una parábola, el amo del mal servidor vendrá «*un día en que no* prosdoka» (*Mateo* 24:50). La segunda carta de [[Kefaʾ|Kéfāʾ]] describe la actitud contraria: «prosdokōntas *y apresurando la venida del día de* **ʾĔlohīm**» (*2 Pedro* 3:12).
+En una parábola, el amo del [[Le-serviteur-sage-ou-mauvais|mal servidor]] vendrá «*un día en que no* prosdoka» (*Mateo* 24:50). La segunda carta de [[Kefaʾ|Kéfāʾ]] describe la actitud contraria: «prosdokōntas *y apresurando la venida del día de* **ʾĔlohīm**» (*2 Pedro* 3:12).
 
 ## Cómo lo sabemos
 

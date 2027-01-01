@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Über dem Weinberg wird es Abend. Der Herr zahlt den Lohn nicht selbst aus, er wendet sich an seinen (*epitropos* / ἐπίτροπος). „*Ruf die Arbeiter und gib ihnen den Lohn*“ (*Matthäus* 20:8). Dem *epitropos* hat man anvertraut, was ihm nicht gehört: ein Gut, eine Kasse, manchmal eine Provinz. [[Khouzas]] ist es für [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], und seine Frau [[Yoḥanah|Yōḥānāh]] gehört zu denen, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und die Zwölf mit dem unterstützen, was sie besitzen (*Lukas* 8:3).
+Über dem Weinberg wird es Abend. [[Le-maitre-de-la-vigne-aux-ouvriers|Der Herr]] zahlt den Lohn nicht selbst aus, er wendet sich an seinen (*epitropos* / ἐπίτροπος). „*Ruf die Arbeiter und gib ihnen den Lohn*“ (*Matthäus* 20:8). Dem *epitropos* hat man anvertraut, was ihm nicht gehört: ein Gut, eine Kasse, manchmal eine Provinz. [[Khouzas]] ist es für [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], und seine Frau [[Yoḥanah|Yōḥānāh]] gehört zu denen, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und die Zwölf mit dem unterstützen, was sie besitzen (*Lukas* 8:3).
 
 Man kann ihm auch einen Menschen anvertrauen. Dann bezeichnet das Wort den Vormund eines Kindes. [[Shaʾul-de-Tarsos|Shāʾūl]] macht daraus ein Bild: Solange der Erbe klein ist, unterscheidet er sich in nichts von einem Sklaven, obwohl er Herr über alles ist. „*Er steht unter* epitropous *und Verwaltern bis zu dem Zeitpunkt, den der Vater festgesetzt hat*“ (*Galater* 4:2).
 

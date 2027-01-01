@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein Reisender aus [[Shomron|Shoməřōn]] trifft auf einen verletzten Mann. Er verbindet seine Wunden, setzt ihn „*auf seinen eigenen* ktēnos“ und bringt ihn zur Herberge (*Lukas* 10:34). Die Erzählung sagt nicht, ob das ein Esel, ein Maultier oder ein Pferd ist.
+[[Le-Samaritain-qui-s-arrete|Ein Reisender]] aus [[Shomron|Shoməřōn]] trifft auf [[L-homme-blesse-sur-la-route-de-Yeriḥo|einen verletzten Mann]]. Er verbindet seine Wunden, setzt ihn „*auf seinen eigenen* ktēnos“ und bringt ihn zur Herberge (*Lukas* 10:34). Die Erzählung sagt nicht, ob das ein Esel, ein Maultier oder ein Pferd ist.
 
 Der (*ktēnos* / κτῆνος) ist das Tier, das jemandem gehört. Das Wort kommt wie *ktēma*, „der Besitz“, vom Verb „erwerben“. ==Das Tier ist zuerst ein Vermögen==, die Herde, die man besitzt. Das Griechische stellt es dem wilden Tier gegenüber. In der späteren Sprache ist es vor allem das Last- oder Reittier: Zwei Zenturionen sollen welche bereitstellen, um [[Shaʾul-de-Tarsos|Shāʾūl]] zum Statthalter [[Felix|Fēlix]] zu bringen (*Apostelgeschichte* 23:24).
 

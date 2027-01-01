@@ -16,7 +16,7 @@ Nuestra palabra «déspota» viene de *despotēs*, con una dureza que el griego 
 
 ### Un hombre de parábola
 
-La palabra aparece doce veces, todas en los relatos sobre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y las más de las veces en una comparación. El hombre sale al amanecer a contratar obreros para su viña (*Mateo* 20:1). Sus servidores se extrañan de encontrar cizaña en su campo (*Mateo* 13:27). Cuando sus invitados se excusan, manda a buscar a los pobres y a los lisiados (*Lucas* 14:21).
+La palabra aparece doce veces, todas en los relatos sobre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y las más de las veces en una comparación. [[Le-maitre-de-la-vigne-aux-ouvriers|Un hombre]] sale al amanecer a contratar obreros para su viña (*Mateo* 20:1). En otra historia, los servidores de [[Le-maitre-du-champ-aux-ivraies|un dueño]] se extrañan de encontrar cizaña en su campo (*Mateo* 13:27). En una tercera, los invitados de [[L-homme-au-grand-repas|un hombre]] se excusan, y él manda a buscar a los pobres y a los lisiados (*Lucas* 14:21).
 
 ### La puerta
 

@@ -11,7 +11,7 @@
 
 ### Ohne zu trödeln
 
-Ein Hausherr erlebt, wie seine Gäste sich drücken. Zornig sagt er zu seinem Sklaven: „*Geh* takheōs *hinaus auf die Plätze und Straßen der Stadt*“ (*Lukas* 14:21). Das Wort (*takheōs* / ταχέως) ist das Adverb zu *takhus*, „schnell“: rasch, ohne Zeit zu verlieren.
+[[L-homme-au-grand-repas|Ein Hausherr]] erlebt, wie seine Gäste sich drücken. Zornig sagt er zu [[Le-serviteur-du-grand-repas|seinem Sklaven]]: „*Geh* takheōs *hinaus auf die Plätze und Straßen der Stadt*“ (*Lukas* 14:21). Das Wort (*takheōs* / ταχέως) ist das Adverb zu *takhus*, „schnell“: rasch, ohne Zeit zu verlieren.
 
 [[Miryam-de-Beit-Anyah|Miřyām]], die Schwester von [[Martaʾ|Māřthāʾ]], steht *takheōs* auf und geht hinaus, und die, die sie trösteten, folgen ihr (*Johannes* 11:31). In den Briefen ist es das Wort der versprochenen Besuche: „*Ich werde* takheōs *zu euch kommen, wenn der Herr will*“ (*1. Korinther* 4:19).
 

@@ -14,7 +14,7 @@ This is the first meal, taken early in the day. The noun (*ariston* / ἄρισ�
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sets it apart from the evening meal when he speaks to the man who has invited him: “*When you give an* ariston *or a dinner, do not call your friends […]*” (*Luke* 14:12). They could return the invitation. He tells him to call the poor instead.
 
-A meal of this name can be sumptuous. In a parable, a king has this message taken to the guests of the wedding: “*Look, I have prepared my* ariston; *my bulls and my fattened animals have been killed, everything is ready*” (*Matthew* 22:4). The reason is that, in later Greek, the word also covers the great meal, which until then had been called *deipnon*.
+A meal of this name can be sumptuous. In a parable, [[Le-roi-des-noces|a king]] has this message taken to the guests of the wedding: “*Look, I have prepared my* ariston; *my bulls and my fattened animals have been killed, everything is ready*” (*Matthew* 22:4). The reason is that, in later Greek, the word also covers the great meal, which until then had been called *deipnon*.
 
 ## How we know this
 

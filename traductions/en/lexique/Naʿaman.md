@@ -13,7 +13,7 @@
 
 ## What the text does with it
 
-The first verse sets him up like a statue. Commander of the army of the [[Le-roi-d-ʾAram-maitre-de-Naʿaman|king]] of [[ʾĂřām]], ==great before his master==, held in high honor; and the text adds something you cannot read without stopping: ==it was through him that **YHWH** had given deliverance to [[ʾAram|ʾĂřām]]==. The word is *təshūʿāh* — the very root of the name of [[ʾĔlīshāʿ]]. Then the sentence ends on a single word, which overturns all that came before: *gibbōř ḥayil, mətsořāʿ* — a man of worth, ==struck with *tsāřaʿath*==, the disease of the skin that makes a person **loʾ tāhōř**.
+The first verse sets him up like a statue. Commander of the army of the [[Le-roi-d-ʾAram-maitre-de-Naʿaman|king]] of [[ʾĂřām]], ==great before his master==, held in high honor; and the text adds something you cannot read without stopping: ==it was through him that **YHWH** had given deliverance to [[ʾAram|ʾĂřām]]==. The word is *təshūʿāh* — the very root of the name of [[ʾĔlīshāʿ]]. Then the sentence ends on a single word, which overturns all that came before: **gibbōř** **ḥayil**, *mətsořāʿ* — a man of worth, ==struck with *tsāřaʿath*==, the disease of the skin that makes a person **loʾ tāhōř**.
 
 The remedy comes from below. An Aramean raid has brought back from [[YisřāʾÉl]] a ==little girl==, who serves [[La-femme-de-Naʿaman|Naʿămān's wife]]. It is she who speaks: “If my master were before the **nāvīʾ** who is in [[Shomron|Shoməřōn]]…”
 

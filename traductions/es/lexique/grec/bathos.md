@@ -11,7 +11,7 @@
 
 «*Avanza hacia el* bathos, *y echen sus redes*», le dice [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a [[Kefaʾ|Shimʿōn]] (*Lucas* 5:4). El (*bathos* / βάθος) es la profundidad, y aquí el agua honda, frente a la de la orilla.
 
-En la parábola del sembrador, es la tierra la que no lo tiene. La semilla caída sobre la piedra brota enseguida, «*porque no tenía* bathos *de tierra*» (*Mateo* 13:5).
+En la parábola del [[Le-semeur|sembrador]], es la tierra la que no lo tiene. La semilla caída sobre la piedra brota enseguida, «*porque no tenía* bathos *de tierra*» (*Mateo* 13:5).
 
 La palabra mide también lo que no se puede ver hasta el fondo. «*¡Oh* bathos *de riqueza, de* **ḥokhmāh** *y de conocimiento de* **ʾĔlohīm**!» (*Romanos* 11:33). La **Řūaḥ**, en cambio, lo sondea todo, «*hasta las* bathē *de* **ʾĔlohīm**» (*1 Corintios* 2:10). En [[Makedonia]], unos discípulos son pobres «*hasta el* bathous» (*2 Corintios* 8:2).
 

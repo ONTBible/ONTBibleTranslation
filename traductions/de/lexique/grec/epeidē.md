@@ -8,7 +8,7 @@
 
 ### Weil es nun einmal so ist
 
-Ein Mann geht mitten in der Nacht zu seinem Freund und bittet um drei Brote, „epeidē *ein Freund von mir auf der Reise zu mir gekommen ist und ich ihm nichts vorzusetzen habe*“ (*Lukas* 11:6). Die Tatsache steht fest, und die Bitte folgt daraus.
+[[L-ami-qui-demande-trois-pains|Ein Mann]] geht mitten in der Nacht zu [[L-ami-deja-couche|seinem Freund]] und bittet um drei Brote, „epeidē *ein Freund von mir auf der Reise zu mir gekommen ist und ich ihm nichts vorzusetzen habe*“ (*Lukas* 11:6). Die Tatsache steht fest, und die Bitte folgt daraus.
 
 (*epeidē* / ἐπειδή) ist das Wort *epei*, „da ja“, mit *dē*, einem kleinen Wörtchen, das Nachdruck gibt. Die beiden sind sich so nah, dass die Ausgaben des Textes manchmal zwischen ihnen schwanken. *Epei* ist häufiger: 26 Stellen gegen 10.
 

@@ -10,7 +10,7 @@
 
 ### Gewinn machen
 
-Kaufleute reden über ihre Pläne: „*Heute oder morgen gehen wir in die und die Stadt, wir bleiben dort ein Jahr, wir treiben Handel, und wir* kerdēsomen“ (*Jakobus* 4:13). (*Kerdainō* / κερδαίνω) heißt gewinnen, so wie ein Geschäft Gewinn macht. Der Sklave, der fünf Talente bekommen hat, „ekerdēsen *fünf weitere*“ (*Matthäus* 25:16).
+Kaufleute reden über ihre Pläne: „*Heute oder morgen gehen wir in die und die Stadt, wir bleiben dort ein Jahr, wir treiben Handel, und wir* kerdēsomen“ (*Jakobus* 4:13). (*Kerdainō* / κερδαίνω) heißt gewinnen, so wie ein Geschäft Gewinn macht. [[Le-serviteur-aux-cinq-talents|Der Sklave, der fünf Talente bekommen hat]], „ekerdēsen *fünf weitere*“ (*Matthäus* 25:16).
 
 Das Gegenteil ist *zēmioō*, einen Verlust erleiden. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] stellt die beiden Spalten nebeneinander: Was nützt es einem Menschen, die ganze Welt zu *kerdēsai*, wenn er seine **nèfèsh** verliert (*Markus* 8:36)?
 

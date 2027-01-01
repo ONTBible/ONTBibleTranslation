@@ -10,9 +10,9 @@
 
 ### Darauflegen
 
-Der Hirte findet sein Schaf wieder und „epitithēsin *es voller Freude auf seine Schultern*“ (*Lukas* 15:5). Das ist (*epitithēmi* / ἐπιτίθημι), aus *epi*, „auf“, und *tithēmi*, „legen“. So legen die Griechen die Gabe auf den Altar, stellen die Speisen auf den Tisch und setzen den Deckel auf den Köcher.
+[[Le-berger-aux-cent-brebis|Der Hirte]] findet sein Schaf wieder und „epitithēsin *es voller Freude auf seine Schultern*“ (*Lukas* 15:5). Das ist (*epitithēmi* / ἐπιτίθημι), aus *epi*, „auf“, und *tithēmi*, „legen“. So legen die Griechen die Gabe auf den Altar, stellen die Speisen auf den Tisch und setzen den Deckel auf den Köcher.
 
-Was man auflegt, kann schwer sein. Bei *Matthäus* bekommen andere Schultern drückende Lasten (*Matthäus* 23:4). Auch Schläge „legt“ man auf, so die Räuber einem Reisenden (*Lukas* 10:30). Und sogar einen Namen: „*Er* epethēken [[Kefaʾ|Shimʿōn]] *den Namen* [[Kefaʾ|Kéfāʾ]]“ (*Markus* 3:16).
+Was man auflegt, kann schwer sein. Bei *Matthäus* bekommen andere Schultern drückende Lasten (*Matthäus* 23:4). Auch Schläge „legt“ man auf, so die Räuber [[L-homme-blesse-sur-la-route-de-Yeriḥo|einem Reisenden]] (*Lukas* 10:30). Und sogar einen Namen: „*Er* epethēken [[Kefaʾ|Shimʿōn]] *den Namen* [[Kefaʾ|Kéfāʾ]]“ (*Markus* 3:16).
 
 ### Die Hände auflegen
 

@@ -16,7 +16,7 @@
 
 ### What is yours, who is yours
 
-With no noun behind it, the word stands on its own. *To son* is what belongs to you: “*take* to son *and go*”, says the master of the vineyard (*Matthew* 20:14). *Hoi soi* are the people close to you, those of your house (*Mark* 5:19).
+With no noun behind it, the word stands on its own. *To son* is what belongs to you: “*take* to son *and go*”, says [[Le-maitre-de-la-vigne-aux-ouvriers|the master of the vineyard]] (*Matthew* 20:14). *Hoi soi* are the people close to you, those of your house (*Mark* 5:19).
 
 ### Mine and yours
 

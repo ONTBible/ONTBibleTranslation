@@ -14,7 +14,7 @@
 
 Ein Stein, gelb wie Gold, wenn man seinem Namen glaubt: (*khrusolithos* / χρυσόλιθος) ist gebildet aus *khrusos*, dem Gold, und *lithos*, dem Stein.
 
-In der Vision der neuen Stadt sind die zwölf Grundsteine der Mauer mit Edelsteinen geschmückt. Der siebte ist ein *khrusolithos* (*Offenbarung* 21:20).
+In der Vision [[L-epouse-de-l-agneau|der neuen Stadt]] sind die zwölf Grundsteine der Mauer mit Edelsteinen geschmückt. Der siebte ist ein *khrusolithos* (*Offenbarung* 21:20).
 
 Welcher Stein das war, weiß man nicht genau. Ein Wörterbuch nennt den Topas; aber dieselbe Liste führt den Topas eigens auf, an neunter Stelle. Ein anderes schreibt „Chrysolith“ und warnt, dass die Zuordnung umstritten ist. Im Buch *Exodus* setzt die Septuaginta, die griechische Übersetzung der hebräischen Bibel, dieses Wort für *tařshīsh*, einen Stein am Gewand des **kohén** (*Exodus* 28:20). Das sind zu wenige Stellen, um es zu entscheiden.
 

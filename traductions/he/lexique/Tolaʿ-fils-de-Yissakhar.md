@@ -26,7 +26,7 @@
 
 הבית: האב [[Yissakhar-fils-de-Yaʿaqov|יששכר]].
 
-האחים: [[Puwwah|פוה]], [[Yashuv-fils-de-Yissakhar|ישוב]] ו־[[Shimron|שמרון]].
+האחים: [[Puwwah|פוה]], [[Yashuv-fils-de-Yissakhar|ישוב]] ו־[[Shimron|שומרון]].
 
 הילדים: [[ʿUzzi-fils-de-Tolaʿ|עזי]], [[Refayah-fils-de-Tolaʿ|רפיה]], [[Yeriʾel|יריאל]], [[Yaḥmay]], [[Yivsam|יבשם]] ו־[[Shemuʾel-fils-de-Tolaʿ|שמואל]].
 

@@ -21,7 +21,7 @@ Shimʿōn no dice nada en voz alta. Piensa: «*Si este hombre fuera un **nāvī�
 
 ## Una pregunta sobre dos deudas
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde a lo que él no ha dicho. «*Shimʿōn, tengo algo que decirte*» (*Lucas* 7:40). Un hombre tenía dos deudores. Uno debía quinientas monedas de plata, el otro cincuenta. Ninguno podía pagar, y les borró la deuda a los dos. ¿Cuál lo amará más? «*Supongo que aquel a quien le borró más*», dice Shimʿōn (*Lucas* 7:43). Es la respuesta correcta.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde a lo que él no ha dicho. «*Shimʿōn, tengo algo que decirte*» (*Lucas* 7:40). [[Le-preteur-aux-deux-debiteurs|Un hombre]] tenía dos deudores. [[Le-debiteur-de-cinq-cents-deniers|Uno]] debía quinientas monedas de plata, [[Le-debiteur-de-cinquante-deniers|el otro]] cincuenta. Ninguno podía pagar, y les borró la deuda a los dos. ¿Cuál lo amará más? «*Supongo que aquel a quien le borró más*», dice Shimʿōn (*Lucas* 7:43). Es la respuesta correcta.
 
 Luego [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compara. Shimʿōn no le dio agua para los pies, ella se los mojó con sus lágrimas. Él no lo besó, ella no ha dejado de hacerlo. Él no le derramó aceite en la cabeza, ella le puso perfume en los pies (*Lucas* 7:44-46). No nos enteramos de lo que Shimʿōn pensó de eso.
 

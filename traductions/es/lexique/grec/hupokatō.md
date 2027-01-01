@@ -17,7 +17,7 @@ Las dos palabras se pueden intercambiar. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vio 
 
 ### Bajo los pies
 
-En cinco de los once usos, lo que está encima son unos pies. Se sacude el polvo que hay debajo (*Marcos* 6:11). Una mujer tiene la luna bajo los suyos (*Apocalipsis* 12:1). Y la carta a los Hebreos cita un salmo: «*todo lo sometiste* hupokatō *de sus pies*» (*Hebreos* 2:8). Estar bajo los pies de alguien es estarle sometido.
+En cinco de los once usos, lo que está encima son unos pies. Se sacude el polvo que hay debajo (*Marcos* 6:11). [[La-femme-vetue-du-soleil|Una mujer]] tiene la luna bajo los suyos (*Apocalipsis* 12:1). Y la carta a los Hebreos cita un salmo: «*todo lo sometiste* hupokatō *de sus pies*» (*Hebreos* 2:8). Estar bajo los pies de alguien es estarle sometido.
 
 ### El hebreo y los pisos del mundo
 

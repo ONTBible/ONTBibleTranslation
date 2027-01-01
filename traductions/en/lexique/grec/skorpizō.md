@@ -11,7 +11,7 @@
 
 A flock was holding together. The wolf comes, and the animals run off in every direction: that is (*skorpizō* / σκορπίζω), to scatter. The verb comes from Ionic, one of the forms of Greek, and then passed into everyday language.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] contrasts the shepherd with the hired man. The hired man sees the wolf coming and runs away, “*and the wolf carries them off and* skorpizei *them*” (*John* 10:12). Further on, he announces the same thing to his own people: the hour is coming “*for you to* skorpisthēte, *each to his own home*” (*John* 16:32).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] contrasts the shepherd with the [[Le-mercenaire-qui-fuit-le-loup|hired man]]. The hired man sees the wolf coming and runs away, “*and the wolf carries them off and* skorpizei *them*” (*John* 10:12). Further on, he announces the same thing to his own people: the hour is coming “*for you to* skorpisthēte, *each to his own home*” (*John* 16:32).
 
 The opposite is *sunagō*, to gather: “*whoever does not gather with me* skorpizei” (*Matthew* 12:30).
 

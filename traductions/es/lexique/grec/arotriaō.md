@@ -12,7 +12,7 @@ Abrir la tierra con un arado: (*arotriaō* / ἀροτριάω), arar. El verbo 
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo puso en la regla que prohíbe arar con un buey y un asno juntos (*Deuteronomio* 22:10). El hebreo tiene ahí *ḥāřash*. Solo hay cinco usos que comparar, cuatro de ellos para ese verbo.
 
-En el Nuevo Testamento es el trabajo de un esclavo, que vuelve del campo y no se sienta a la mesa el primero (*Lucas* 17:7). [[Shaʾul-de-Tarsos|Shāʾūl]], por su parte, acaba de citar la *Tōřāh* sobre el buey que trilla el grano, al que no se le debe poner bozal. Lee ahí una palabra para los que anuncian: «*con esperanza debe* arotrian *el que ara*» (*1 Corintios* 9:10). El que trilla el grano, añade, espera recibir su parte.
+En el Nuevo Testamento es el trabajo de [[Le-serviteur-revenu-des-champs|un esclavo]], que vuelve del campo y no se sienta a la mesa el primero (*Lucas* 17:7). [[Shaʾul-de-Tarsos|Shāʾūl]], por su parte, acaba de citar la *Tōřāh* sobre el buey que trilla el grano, al que no se le debe poner bozal. Lee ahí una palabra para los que anuncian: «*con esperanza debe* arotrian *el que ara*» (*1 Corintios* 9:10). El que trilla el grano, añade, espera recibir su parte.
 
 ## Cómo lo sabemos
 

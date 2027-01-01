@@ -27,7 +27,7 @@ No todo el mundo daba eso por cierto. En [[Korinthos]], algunos dicen «*que no 
 
 ### Muerto sin estarlo
 
-Un hombre que respira puede estar *nekros*. «*Este hijo mío estaba* nekros, *y ha vuelto a la vida*», dice el padre (*Lucas* 15:24); el hijo se había ido lejos. A un discípulo que quiere enterrar primero a su padre, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le responde: «*Deja que los* nekrous *entierren a sus* nekrous» (*Mateo* 8:22). La misma palabra sirve dos veces, y probablemente no en el mismo sentido.
+Un hombre que respira puede estar *nekros*. «*Este hijo mío estaba* nekros, *y ha vuelto a la vida*», dice [[Le-pere-des-deux-fils|el padre]] (*Lucas* 15:24); [[Le-fils-qui-part-au-loin|el hijo]] se había ido lejos. A un discípulo que quiere enterrar primero a su padre, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le responde: «*Deja que los* nekrous *entierren a sus* nekrous» (*Mateo* 8:22). La misma palabra sirve dos veces, y probablemente no en el mismo sentido.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le da la vuelta a la imagen: estar «nekrous *para la* **ḥattāʾth**, *pero vivos para* **ʾĔlohīm**» (*Romanos* 6:11). También una cosa puede estarlo, cuando ya no hace nada: «*Como el cuerpo sin* **řūaḥ** *está* nekron, *así la confianza sin actos está* nekra» (*Santiago* 2:26).
 

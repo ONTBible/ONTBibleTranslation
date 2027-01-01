@@ -2,7 +2,7 @@
 
 ## Seine Tochter spricht für ihn
 
-Zwei Männer, von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] geschickt, sind auf dem Dach von [[Raḥav|Řāḥāv]] versteckt, in [[Yeriḥo|Yəřīḥō]]. Sie verlangt von ihnen, bei **YHWH** zu schwören: „*tut auch ihr* **ḥèsèd** *am Haus meines Vaters*“ (*Josua* 2:12). Der **ḥèsèd** ist die Treue zu denen, mit denen man verbunden ist.
+[[Les-deux-espions-de-Yeriḥo|Zwei Männer]], von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] geschickt, sind auf dem Dach von [[Raḥav|Řāḥāv]] versteckt, in [[Yeriḥo|Yəřīḥō]]. Sie verlangt von ihnen, bei **YHWH** zu schwören: „*tut auch ihr* **ḥèsèd** *am Haus meines Vaters*“ (*Josua* 2:12). Der **ḥèsèd** ist die Treue zu denen, mit denen man verbunden ist.
 
 Dann sagt sie, wer verschont werden soll: „*Ihr sollt meinen Vater, meine Mutter, meine Brüder, meine Schwestern und alle die Ihren leben lassen*“ (*Josua* 2:13). Ihr Vater kommt zuerst. Die Erzählung sagt nicht, wo er in jener Nacht ist, und auch nicht, ob er weiß, was seine Tochter tut.
 

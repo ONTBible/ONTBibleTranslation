@@ -11,7 +11,7 @@
 
 ### Der Torhüter
 
-Ein Mann geht auf Reisen. Er verlässt sein Haus, gibt jedem seiner Knechte seine Arbeit, „*und dem Torhüter hat er befohlen, dass er* grēgorē“ (*Markus* 13:34): dass er nicht schläft. Das ist (*grēgoreō* / γρηγορέω), wach sein, wach bleiben.
+[[L-homme-parti-en-voyage|Ein Mann]] geht auf Reisen. Er verlässt sein Haus, gibt jedem seiner Knechte seine Arbeit, „*und dem Torhüter hat er befohlen, dass er* grēgorē“ (*Markus* 13:34): dass er nicht schläft. Das ist (*grēgoreō* / γρηγορέω), wach sein, wach bleiben.
 
 Das Verb ist spät entstanden. Es ist aus einer Zeitform des Verbs *egeirō*, „wecken“, gebildet, und zwar aus der, die den Zustand nach dem Aufwachen meint. „Wachen“ gibt es gut wieder, wenn man dabei zuerst an offene Augen denkt.
 

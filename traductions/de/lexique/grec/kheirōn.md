@@ -20,7 +20,7 @@ Jemand näht einen neuen Flicken auf einen alten Mantel. Der Flicken zieht, „*
 
 ### Das Ende neben dem Anfang
 
-Manchmal stellt das Wort einen ersten und einen letzten Zustand nebeneinander. Ein Mann ist eine unreine **řūaḥ** losgeworden und sieht sie mit sieben anderen zurückkommen, „*und die letzten Dinge dieses Menschen werden* kheirona *als die ersten*“ (*Lukas* 11:26).
+Manchmal stellt das Wort einen ersten und einen letzten Zustand nebeneinander. [[L-homme-ou-l-esprit-revient|Ein Mann]] ist eine unreine **řūaḥ** losgeworden und sieht sie mit sieben anderen zurückkommen, „*und die letzten Dinge dieses Menschen werden* kheirona *als die ersten*“ (*Lukas* 11:26).
 
 Zu einem Mann, den er wieder auf die Beine gestellt hat, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Sieh, du bist gesund geworden. Verfehle das Ziel nicht mehr, damit dir nicht etwas* kheiron *geschieht*“ (*Johannes* 5:14). Was, das sagt er nicht.
 

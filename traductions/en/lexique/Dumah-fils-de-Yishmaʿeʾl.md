@@ -15,7 +15,7 @@
 
 Dūmāh is the sixth son of [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:14). He is the leader of a people of Arabia, about which we learn nothing.
 
-The name comes back in [[Yeshaʿyahu|YəshaʿYāhū]], at the head of a short and obscure word. Someone calls out from [[Seʿir|Séʿīř]]: “*Watchman, how far on is the night?*” (*Isaiah* 21:11). [[Seʿir|Séʿīř]] is the land of [[ʾEdom|ʾĔdōm]]. Is it the land of this son of [[Yishmaʿeʾl|YishmāʿÉʾl]], or another name given to [[ʾEdom|ʾĔdōm]], “Silence”? The text does not decide.
+The name comes back in [[Yeshaʿyahu|YəshaʿYāhū]], at the head of a short and obscure word. Someone calls out from [[Seʿir|Séʿīř]]: “[[Le-guetteur-que-l-on-appelle-de-Seʿir|Watchman]], *how far on is the night?*” (*Isaiah* 21:11). [[Seʿir|Séʿīř]] is the land of [[ʾEdom|ʾĔdōm]]. Is it the land of this son of [[Yishmaʿeʾl|YishmāʿÉʾl]], or another name given to [[ʾEdom|ʾĔdōm]], “Silence”? The text does not decide.
 
 ## See also
 

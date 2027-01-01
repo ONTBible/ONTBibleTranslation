@@ -8,7 +8,7 @@
 
 ### Das Metall im Feuer
 
-Man erhitzt Gold, um zu sehen, ob es gut ist. (*dokimazō* / δοκιμάζω) ist diese Probe. Genauso prüft man eine Purpurfarbe, einen Arzt, einen Bewerber für ein Amt. In einem Gleichnis entschuldigt sich ein Gast: Er hat gerade fünf Paar Ochsen gekauft, und er geht sie *dokimasai* (*Lukas* 14:19).
+Man erhitzt Gold, um zu sehen, ob es gut ist. (*dokimazō* / δοκιμάζω) ist diese Probe. Genauso prüft man eine Purpurfarbe, einen Arzt, einen Bewerber für ein Amt. In einem Gleichnis entschuldigt sich [[L-invite-qui-a-achete-des-boeufs|ein Gast]]: Er hat gerade fünf Paar Ochsen gekauft, und er geht sie *dokimasai* (*Lukas* 14:19).
 
 Das Verb hat zwei Schritte, und das Griechische hält sie zusammen: ==auf die Probe stellen, dann für gut befinden==. Das Deutsche muss sich entscheiden. Menschen haben es „*nicht* edokimasan“, **ʾĔlohīm** in ihrer Erkenntnis zu behalten (*Römer* 1:28): Man übersetzt, dass sie es nicht für gut befunden haben.
 

@@ -8,9 +8,9 @@
 
 ## Die letzte Glut
 
-Sie fällt mit dem Gesicht zur Erde: „*Hilfe, o König!*“ Sie ist Witwe, sagt sie. Ihre beiden Söhne haben auf einem Feld miteinander gekämpft, niemand war da, um sie zu trennen, und der eine hat den anderen getötet. Die Sippe fordert den Überlebenden, um ihn zu töten.
+Sie fällt mit dem Gesicht zur Erde: „*Hilfe, o König!*“ Sie ist Witwe, sagt sie. Ihre beiden Söhne haben auf einem Feld miteinander gekämpft, niemand war da, um sie zu trennen, und [[Le-fils-meurtrier-dans-le-recit-de-la-femme-de-Teqoaʿ|der eine]] hat [[Le-fils-tue-dans-le-recit-de-la-femme-de-Teqoaʿ|den anderen]] getötet. Die Sippe fordert den Überlebenden, um ihn zu töten.
 
-„*Sie würden die Glut auslöschen, die mir bleibt*“ (*2. Samuel* 14:7). Ihr Mann hätte dann weder **shém** noch Nachkommen auf der Erde. Der **shém**, das ist der Name, das, was von jemandem unter den Lebenden bleibt.
+„*Sie würden die Glut auslöschen, die mir bleibt*“ (*2. Samuel* 14:7). [[Le-mari-dans-le-recit-de-la-femme-de-Teqoaʿ|Ihr Mann]] hätte dann weder **shém** noch Nachkommen auf der Erde. Der **shém**, das ist der Name, das, was von jemandem unter den Lebenden bleibt.
 
 Der König will sie mit einem vagen Versprechen wegschicken. Sie geht nicht. Sie spricht weiter, noch zweimal, bis er bei **YHWH** schwört: „*Kein Haar deines Sohnes wird zur Erde fallen*“ (*2. Samuel* 14:11).
 

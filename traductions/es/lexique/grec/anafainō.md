@@ -8,7 +8,7 @@
 
 Un barco avanza, y una isla sale del horizonte. El griego de *Hechos de los Apóstoles* dice entonces que la «hicieron aparecer». Es (*anafainō* / ἀναφαίνω), «sacar a la luz», el verbo que sirve también para hacer arder la leña. El compañero de [[Shaʾul-de-Tarsos|Shāʾūl]] cuenta así la travesía: «*habiendo hecho aparecer* [[Kupros]] *y dejándola a la izquierda, navegábamos hacia Siria*» (*Hechos de los Apóstoles* 21:3). Nosotros diríamos: al avistar la isla.
 
-El otro uso está en pasiva, «hacerse visible». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se acerca a [[Yerushalayim|Yəřūshālayim]], y los que lo escuchan piensan «*que el reinado* de **ʾĔlohīm** *va a aparecer de un momento a otro*» (*Lucas* 19:11). Están al acecho, como quien busca la costa. Él les responde con una parábola en la que un hombre se va lejos antes de volver hecho rey.
+El otro uso está en pasiva, «hacerse visible». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se acerca a [[Yerushalayim|Yəřūshālayim]], y los que lo escuchan piensan «*que el reinado* de **ʾĔlohīm** *va a aparecer de un momento a otro*» (*Lucas* 19:11). Están al acecho, como quien busca la costa. Él les responde con una parábola en la que [[L-homme-bien-ne-qui-va-chercher-un-royaume|un hombre]] se va lejos antes de volver hecho rey.
 
 ## Cómo lo sabemos
 

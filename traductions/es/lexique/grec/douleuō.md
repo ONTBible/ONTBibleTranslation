@@ -10,7 +10,7 @@
 
 ### Ser de alguien
 
-«*Hace tantos años que te* douleuō, *y nunca pasé por alto un mandamiento tuyo*» (*Lucas* 15:29). El hijo mayor le habla a su padre, y escoge el verbo del esclavo. (*douleuō* / δουλεύω) viene de *doulos*. No describe una tarea, sino ==una pertenencia==: uno es de un amo, hace lo que él quiere.
+«*Hace tantos años que te* douleuō, *y nunca pasé por alto un mandamiento tuyo*» (*Lucas* 15:29). [[Le-fils-aine-qui-ne-veut-pas-entrer|El hijo mayor]] le habla a [[Le-pere-des-deux-fils|su padre]], y escoge el verbo del esclavo. (*douleuō* / δουλεύω) viene de *doulos*. No describe una tarea, sino ==una pertenencia==: uno es de un amo, hace lo que él quiere.
 
 De ahí viene lo imposible que plantea [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Nadie puede* douleuein *a dos amos* […]. *Ustedes no pueden* douleuein *a* **ʾĔlohīm** *y a* mamōna», el dinero (*Mateo* 6:24).
 

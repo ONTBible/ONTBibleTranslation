@@ -15,7 +15,7 @@
 
 In its eight uses, the name almost always looks out to sea. The wood of the ships of [[Tsor|Tsoř]] comes from there, inlaid with ivory (*Ezekiel* 27:6). People flee there when [[Tsidon|Tsīdon]] falls (*Isaiah* 23:12). And when *Jeremiah* wants to say “go and look at the end of the world”, it says: “*cross over to the islands of the Kittiyyīm, and see*” (*Jeremiah* 2:10).
 
-But what is far away can come. [[Bilʿam|Bilʿām]] announces it: “*ships, from the side of Kittīm*” (*Numbers* 24:24). The words do not say who is on board; they say ==where the ships come from==. *Daniel* 11:30 takes them up again: “*ships of Kittīm will come against him*”; “him” is the king of the north. The Latin translation writes here ==“the Romans”==.
+But what is far away can come. [[Bilʿam|Bilʿām]] announces it: “*ships, from the side of Kittīm*” (*Numbers* 24:24). The words do not say who is on board; they say ==where the ships come from==. *Daniel* 11:30 takes them up again: “*ships of Kittīm will come against him*”; “him” is [[Le-roi-meprise|the king of the north]]. The Latin translation writes here ==“the Romans”==.
 
 The scrolls found near the Dead Sea do the same. In the commentary on *Habakkuk*, the Kittīm are ==the Romans==, who have just entered the history of the land; in the War Scroll, they march with the sons of darkness. The name of an island ends up meaning ==the power that comes from the sea==, whatever that power is at the time of writing.
 

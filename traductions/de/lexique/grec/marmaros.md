@@ -11,7 +11,7 @@
 
 Ein Gestein, dessen Kristalle in der Sonne funkeln: Das ist zuerst der (*marmaros* / μάρμαρος). Das Wort steht *marmairō* nahe, „glänzen“. Später blieb es an dem Stein haften, den wir noch heute „Marmor“ nennen.
 
-Es kommt einmal vor, in der Fracht, die die Händler der Erde nicht mehr verkaufen, weil die große Stadt gefallen ist. Die Liste geht vom Gold zu den Perlen, von den Stoffen zu den seltenen Hölzern und dann zu den Gegenständen „*aus Bronze, aus Eisen und aus* marmarou“ (*Offenbarung* 18:12). Der Marmor steht hier als Material für Luxusdinge, nicht als Block aus dem Steinbruch.
+Es kommt einmal vor, in der Fracht, die die Händler der Erde nicht mehr verkaufen, weil [[La-grande-prostituee|die große Stadt]] gefallen ist. Die Liste geht vom Gold zu den Perlen, von den Stoffen zu den seltenen Hölzern und dann zu den Gegenständen „*aus Bronze, aus Eisen und aus* marmarou“ (*Offenbarung* 18:12). Der Marmor steht hier als Material für Luxusdinge, nicht als Block aus dem Steinbruch.
 
 ## Woher wir das wissen
 

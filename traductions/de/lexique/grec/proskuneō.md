@@ -12,7 +12,7 @@
 
 ### Der Körper am Boden
 
-Ein Knecht schuldet eine Summe, die er nicht zurückzahlen kann. Er fällt vor seinem Herrn nieder und „prosekunei“, während er um Aufschub bittet (*Matthäus* 18:26). Das Verb (*proskuneō* / προσκυνέω) meint diese Geste: ==sich vor jemandem niederwerfen, der größer ist als man selbst==.
+[[Le-serviteur-sans-pitie|Ein Knecht]] schuldet eine Summe, die er nicht zurückzahlen kann. Er fällt vor [[Le-roi-qui-regle-ses-comptes|seinem Herrn]] nieder und „prosekunei“, während er um Aufschub bittet (*Matthäus* 18:26). Das Verb (*proskuneō* / προσκυνέω) meint diese Geste: ==sich vor jemandem niederwerfen, der größer ist als man selbst==.
 
 Es enthält *kuneō*, „küssen“. Vielleicht warf man dem Gott zuerst eine Kusshand zu, aber sicher ist das nicht. Die Griechen gebrauchen es für ihre Götter, für heilige Orte und für den Brauch im Osten, sich vor einem König auf den Boden zu werfen. Ein Autor erzählt, dass man es sogar den Elefanten beibrachte.
 
@@ -26,7 +26,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, ist hier s
 
 Manchmal wird diese Geste zurückgewiesen. [[Kornelios|Kornēlios]] fällt [[Kefaʾ|Kéfāʾ]] zu Füßen, und der richtet ihn auf: „*Steh auf, auch ich bin ein* **ʾādām**“ (*Apostelgeschichte* 10:26). In der *Offenbarung* will der, der die Vision erzählt, sich vor einem **malʾākh** niederwerfen, und der lehnt ab: „*vor* **ʾĔlohīm** proskunēson“ (*Offenbarung* 22:9).
 
-In diesem Buch stehen 24 der 60 Stellen. Die vierundzwanzig Ältesten werfen sich dort vor dem nieder, der auf dem Thron sitzt (*Offenbarung* 4:10). Andere werfen sich vor dem Tier nieder (*Offenbarung* 13:4).
+In diesem Buch stehen 24 der 60 Stellen. Die vierundzwanzig Ältesten werfen sich dort vor dem nieder, der auf dem Thron sitzt (*Offenbarung* 4:10). Andere werfen sich vor [[Le-huitieme-roi-de-la-vision|dem Tier]] nieder (*Offenbarung* 13:4).
 
 ### An welchem Ort?
 

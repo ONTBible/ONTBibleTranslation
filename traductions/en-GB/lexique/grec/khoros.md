@@ -14,7 +14,7 @@ Music comes out of a house, and people are dancing together. The (*khoros* / χ�
 
 In the Septuagint, the Greek translation of the Hebrew Bible, eight of the twelve uses compared stand for two neighbouring words, *māḥōl* and (*məḥolāh* / מְחֹלָה | *khoros* / χορός), “dance”. So, after the crossing of the sea, all the women go out behind [[Miryam-sœur-de-Mosheh|Miřyām]], with tambourines and dances (*Exodus* 15:20).
 
-In the parable, the elder son is coming back from the fields. Near the house, “*he heard music and* khorōn” (*Luke* 15:25). He calls a servant and asks what it is.
+In the parable, [[Le-fils-aine-qui-ne-veut-pas-entrer|the elder son]] is coming back from the fields. Near the house, “*he heard music and* khorōn” (*Luke* 15:25). He calls [[Le-serviteur-qui-parle-au-fils-aine|a servant]] and asks what it is.
 
 ## How we know this
 

@@ -28,7 +28,7 @@ La barca se convierte también en asiento. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] su
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, 16 de los 20 usos comparados traducen (*ʾŏniyyāh* / אֳנִיָּה | *ploion* / πλοῖον). Es la palabra de [[Yonah|Yōnāh]] en fuga: baja a [[Yafo|Yāfō]], encuentra una *ʾŏniyyāh* que va a [[Tarshish|Tařshīsh]], paga el pasaje y baja a ella (*Jonás* 1:3).
 
-El *Apocalipsis* piensa en los dueños. Ante la gran ciudad que arde, lloran a aquella «*donde se enriquecieron todos los que tenían los* ploia *en el mar*» (*Apocalipsis* 18:19).
+El *Apocalipsis* piensa en los dueños. Ante [[La-grande-prostituee|la gran ciudad]] que arde, lloran a aquella «*donde se enriquecieron todos los que tenían los* ploia *en el mar*» (*Apocalipsis* 18:19).
 
 ## Cómo lo sabemos
 

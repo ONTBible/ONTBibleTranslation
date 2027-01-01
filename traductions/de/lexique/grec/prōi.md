@@ -20,7 +20,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ist di
 
 ### Ein ganzer Tag
 
-In einem Gleichnis geht der Herr eines Weinbergs „*zugleich mit* prōi“ hinaus, um Arbeiter anzuwerben (*Matthäus* 20:1). In [[Rome|Rōmē]] spricht [[Shaʾul-de-Tarsos|Shāʾūl]] mit seinen Besuchern über die Königsherrschaft von **ʾĔlohīm**, „*von* prōi *bis zum Abend*“ (*Apostelgeschichte* 28:23).
+In einem Gleichnis geht [[Le-maitre-de-la-vigne-aux-ouvriers|der Herr eines Weinbergs]] „*zugleich mit* prōi“ hinaus, um Arbeiter anzuwerben (*Matthäus* 20:1). In [[Rome|Rōmē]] spricht [[Shaʾul-de-Tarsos|Shāʾūl]] mit seinen Besuchern über die Königsherrschaft von **ʾĔlohīm**, „*von* prōi *bis zum Abend*“ (*Apostelgeschichte* 28:23).
 
 ## Woher wir das wissen
 

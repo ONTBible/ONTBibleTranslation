@@ -12,7 +12,7 @@ That he not give his strength to **nashim|nāshīm**. That he leave wine and str
 
 ## Is what follows hers?
 
-A poem comes right after, about an **ʾishshāh** of worth (*Proverbs* 31:10-31). Its twenty-two verses follow the twenty-two letters of the alphabet. “Of worth” translates *ḥayil*, the word the mother has just used for her son's strength (*Proverbs* 31:3). Is she still the one speaking? The text does not say.
+A poem comes right after, about [[La-ʾeshet-ḥayil|an]] **ʾishshāh** of worth (*Proverbs* 31:10-31). Its twenty-two verses follow the twenty-two letters of the alphabet. “Of worth” translates **ḥayil**, the word the mother has just used for her son's strength (*Proverbs* 31:3). Is she still the one speaking? The text does not say.
 
 ## How we know this
 

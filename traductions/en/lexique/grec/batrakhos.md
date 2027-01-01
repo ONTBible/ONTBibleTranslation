@@ -10,7 +10,7 @@
 
 ## What the word says
 
-The (*batrakhos* / βάτραχος) is the frog, and “batrachian”, a learned English name for frogs and toads, comes from it. Only one vision brings frogs in here. From the mouth of the dragon, from the mouth of the beast and from the mouth of the false **nāvīʾ** come “*three unclean* **řūaḥ**, *like* batrakhoi” (*Revelation* 16:13).
+The (*batrakhos* / βάτραχος) is the frog, and “batrachian”, a learned English name for frogs and toads, comes from it. Only one vision brings frogs in here. From the mouth of the dragon, from the mouth of [[Le-huitieme-roi-de-la-vision|the beast]] and from the mouth of the [[Le-faux-prophete-de-la-bete|false]] **nāvīʾ** come “*three unclean* **řūaḥ**, *like* batrakhoi” (*Revelation* 16:13).
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the word is always (*tsəfařdéaʿ* / צְפַרְדֵּעַ | *batrakhos* / βάτραχος), twelve times out of twelve. These are the frogs of [[Mitsrayim|Mitsřayim]]: [[ʾAharon|ʾAhăřon]] stretches out his hand over the waters, they come up and cover the **ʾèřèts** (*Exodus* 8:2 (8:6)).
 

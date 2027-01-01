@@ -17,7 +17,7 @@
 
 ### 没有了
 
-在 [[Qanah-de-Galil|Qānāh]]（喀¯纳¯°）的婚宴上，酒“husterēsantos”：不够了（*约翰福音* 2:3）。那个出远门的儿子把什么都花光了，又来了饥荒，“*他自己也开始* hustereisthai”（*路加福音* 15:14）。
+在 [[Qanah-de-Galil|Qānāh]]（喀¯纳¯°）的婚宴上，酒“husterēsantos”：不够了（*约翰福音* 2:3）。[[Le-fils-qui-part-au-loin|那个出远门的儿子]]把什么都花光了，又来了饥荒，“*他自己也开始* hustereisthai”（*路加福音* 15:14）。
 
 那个样样都守住了的年轻人问：“*我还* husterō *什么呢？*”（*马太福音* 19:20）在另一处故事里，[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）对一个有钱人说：“*你还* husterei *一样*”（*马可福音* 10:21）。
 

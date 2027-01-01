@@ -11,13 +11,13 @@
 
 ### Ein Schrei in der Nacht
 
-Zehn junge Frauen warten auf einen Bräutigam, der sich verspätet, und alle sind eingeschlafen. „*Mitten in der Nacht gab es eine* kraugē: *Da ist der Bräutigam, geht hinaus, ihm entgegen*“ (*Matthäus* 25:6). Die (*kraugē* / κραυγή) ist der Schrei, der losbricht, von einem allein oder von vielen.
+Zehn junge Frauen warten auf [[L-epoux-des-dix-jeunes-filles|einen Bräutigam]], der sich verspätet, und alle sind eingeschlafen. „*Mitten in der Nacht gab es eine* kraugē: *Da ist der Bräutigam, geht hinaus, ihm entgegen*“ (*Matthäus* 25:6). Die (*kraugē* / κραυγή) ist der Schrei, der losbricht, von einem allein oder von vielen.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt sie an 16 von 29 verglichenen Stellen *zəʿāqāh* (זְעָקָה) oder *tsəʿāqāh* (צְעָקָה) wieder, den Notschrei. So schreit [[Mitsrayim|Mitsřayim]] auf, in der Nacht, in der es kein Haus ohne einen Toten gibt (*Exodus* 12:30).
 
 Einen Freudenschrei nennt das Griechische selten so. Und doch segnet [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], erfüllt von **Řūaḥ ha-Qodèsh**, [[Miryam-mère-de-Yeshuaʿ|Miřyām]] „*mit einer großen* kraugē“ (*Lukas* 1:42).
 
-Die Epheser werden aufgefordert, die *kraugē* abzulegen, zusammen mit dem Zorn und der Bitterkeit (*Epheser* 4:31). Und in der Stadt, die vom **shāmayim** herabkommt, „*wird weder Trauer noch* kraugē *noch Mühsal mehr sein*“ (*Offenbarung* 21:4).
+Die Epheser werden aufgefordert, die *kraugē* abzulegen, zusammen mit dem Zorn und der Bitterkeit (*Epheser* 4:31). Und in [[L-epouse-de-l-agneau|der Stadt]], die vom **shāmayim** herabkommt, „*wird weder Trauer noch* kraugē *noch Mühsal mehr sein*“ (*Offenbarung* 21:4).
 
 ## Woher wir das wissen
 

@@ -10,9 +10,9 @@
 
 A calf is fed so that it will put on weight. It is then (*siteutos* / σιτευτός), fattened. The word comes from *sitos*, wheat, food.
 
-The three uses refer to the same animal, in the story of the son who comes back (*Luke* 15). Three people talk about it. The father gives the order: “*bring the* siteuton *calf, kill it, and let us eat and rejoice*” (*Luke* 15:23). A servant passes on the news, with the reason for it: the father “*has got him back in good health*” (*Luke* 15:27).
+The three uses refer to the same animal, in the story of the [[Le-fils-qui-part-au-loin|son who comes back]] (*Luke* 15). Three people talk about it. [[Le-pere-des-deux-fils|The father]] gives the order: “*bring the* siteuton *calf, kill it, and let us eat and rejoice*” (*Luke* 15:23). [[Le-serviteur-qui-parle-au-fils-aine|A servant]] passes on the news, with the reason for it: the father “*has got him back in good health*” (*Luke* 15:27).
 
-The older brother does the accounts. He himself was never given so much as a young goat to rejoice with his friends. When the other one came, “*you killed the* siteuton *calf for him*” (*Luke* 15:30).
+[[Le-fils-aine-qui-ne-veut-pas-entrer|The older brother]] does the accounts. He himself was never given so much as a young goat to rejoice with his friends. When the other one came, “*you killed the* siteuton *calf for him*” (*Luke* 15:30).
 
 ## How we know this
 

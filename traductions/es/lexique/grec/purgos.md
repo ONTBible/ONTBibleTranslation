@@ -11,11 +11,11 @@
 
 ## Lo que dice la palabra
 
-Un hombre planta una viña. La rodea con una cerca, cava un lagar y edifica una (*purgos* / πύργος), una torre (*Mateo* 21:33). En otros textos, la misma palabra designa las torres de una muralla, la que se acerca rodando a una ciudad sitiada o un edificio de granja.
+[[Le-maitre-de-la-vigne-louee|Un hombre]] planta una viña. La rodea con una cerca, cava un lagar y edifica una (*purgos* / πύργος), una torre (*Mateo* 21:33). En otros textos, la misma palabra designa las torres de una muralla, la que se acerca rodando a una ciudad sitiada o un edificio de granja.
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la usa trece veces en los pasajes comparados, y las trece veces el hebreo tiene (*migdāl* / מִגְדָּל | *purgos* / πύργος). Es la palabra de la torre de [[Bavel|Bāvèl]] (*Génesis* 11:4). Es también la de la viña de *Isaías* 5:2, donde el dueño planta, edifica un *migdāl* y cava un lagar; la Septuaginta escribe ahí *purgos*. La parábola repite los mismos gestos.
 
-Una torre cuesta cara: «*¿Quién de ustedes, si quiere edificar una* purgon, *no se sienta primero a calcular el gasto […]?*» (*Lucas* 14:28). Una torre también se cae. La de [[Shiloaḥ]] había matado a dieciocho personas (*Lucas* 13:4). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se niega a concluir de ahí que debieran más que los demás habitantes de [[Yerushalayim|Yəřūshālayim]].
+Una torre cuesta cara: «¿[[L-homme-qui-batit-une-tour|Quién de ustedes]], *si quiere edificar una* purgon, *no se sienta primero a calcular el gasto […]?*» (*Lucas* 14:28). Una torre también se cae. La de [[Shiloaḥ]] había matado a dieciocho personas (*Lucas* 13:4). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se niega a concluir de ahí que debieran más que los demás habitantes de [[Yerushalayim|Yəřūshālayim]].
 
 ## Cómo lo sabemos
 

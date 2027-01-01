@@ -8,7 +8,7 @@
 
 Ein Schmied taucht eine glühende Axt in kaltes Wasser: So verwenden die Griechen unter anderem (*baptō* / βάπτω). ==Der Gegenstand kommt in eine Flüssigkeit und geht gezeichnet wieder daraus hervor.== Das Eisen kommt gehärtet heraus, der Stoff gefärbt: Das Verb bedeutet auch „färben“.
 
-Während eines Essens zeigt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], wer ihn ausliefern wird: „*Der ist es, für den ich den Bissen* bapsō *und dem ich ihn geben werde*“ (*Johannes* 13:26). In einem Gleichnis bittet ein Reicher, der in der Flamme leidet, nur um eine in Wasser getauchte Fingerspitze, die ihm die Zunge kühlt (*Lukas* 16:24).
+Während eines Essens zeigt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], wer ihn ausliefern wird: „*Der ist es, für den ich den Bissen* bapsō *und dem ich ihn geben werde*“ (*Johannes* 13:26). In einem Gleichnis bittet [[Le-riche-a-la-porte-d-ʾElʿazar|ein Reicher]], der in der Flamme leidet, nur um eine in Wasser getauchte Fingerspitze, die ihm die Zunge kühlt (*Lukas* 16:24).
 
 Der Reiter in der *Offenbarung* trägt einen Mantel, „bebammenon *mit Blut*“ (*Offenbarung* 19:13). Getränkt oder gefärbt: Das Verb erlaubt beides. Andere Handschriften haben hier ein Verb, das „besprengt“ bedeutet.
 

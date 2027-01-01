@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Zuerst ein junger Trieb: (*moskhos* / μόσχος) konnte den Schössling einer Pflanze meinen. Dann ein Junges, Kind oder Tier, und vor allem das Kalb. „*Bringt den gemästeten* moskhon, *schlachtet ihn, lasst uns essen und feiern*“ (*Lukas* 15:23): Das befiehlt ein Vater, weil sein Sohn heimgekommen ist.
+Zuerst ein junger Trieb: (*moskhos* / μόσχος) konnte den Schössling einer Pflanze meinen. Dann ein Junges, Kind oder Tier, und vor allem das Kalb. „*Bringt den gemästeten* moskhon, *schlachtet ihn, lasst uns essen und feiern*“ (*Lukas* 15:23): Das befiehlt [[Le-pere-des-deux-fils|ein Vater]], weil [[Le-fils-qui-part-au-loin|sein Sohn]] heimgekommen ist.
 
 ### Größer als ein Kalb
 

@@ -13,7 +13,7 @@
 
 Hay gente que oye cada palabra, y en su cabeza nada se une. Le falta lo que dice (*suniēmi* / συνίημι): primero «juntar», luego comprender.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explica así sus parábolas: «*viendo no ven, y oyendo no oyen ni* comprenden» (*Mateo* 13:13). En la parábola del sembrador, la tierra buena es «*el que oye la palabra y la* comprende» (*Mateo* 13:23).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explica así sus parábolas: «*viendo no ven, y oyendo no oyen ni* comprenden» (*Mateo* 13:13). En la parábola del [[Le-semeur|sembrador]], la tierra buena es «*el que oye la palabra y la* comprende» (*Mateo* 13:23).
 
 ### Dos verbos hebreos
 

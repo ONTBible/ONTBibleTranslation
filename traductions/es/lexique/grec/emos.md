@@ -12,7 +12,7 @@
 
 El griego tiene dos maneras de decir «mi». La más ligera es *mou*, «de mí», una palabrita que se pone al lado del nombre. La otra es (*emos* / ἐμός), un adjetivo: concuerda con la cosa poseída, y pesa más. El español tiene algo parecido: no suena igual «mi casa» que «la casa mía». A veces, para traducirlo, hay que decir «el mío», «mío».
 
-Se oye en el orden de las palabras. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] se compara con el amigo del novio, que se alegra de oír su voz: «*Esta alegría*, *la* emē, *está, pues, colmada*» (*Juan* 3:29). El griego dice, palabra por palabra: la alegría, la mía.
+Se oye en el orden de las palabras. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] se compara con [[L-ami-de-l-epoux|el amigo del novio]], que se alegra de oír su voz: «*Esta alegría*, *la* emē, *está, pues, colmada*» (*Juan* 3:29). El griego dice, palabra por palabra: la alegría, la mía.
 
 ### La palabra de *Juan*
 
@@ -22,7 +22,7 @@ Más adelante se dirige al Padre: «*todo lo que es* ema *es tuyo, y lo que es t
 
 ### Sin nombre al lado
 
-Sola, con el artículo, la palabra designa lo que uno posee. En una parábola, un padre le dice a su hijo mayor: «*todo lo que es* ema *es tuyo*» (*Lucas* 15:31). También puede designar a seres vivos. El pastor dice de sus ovejas: «*conozco a las* ema, *y las* ema *me conocen*» (*Juan* 10:14).
+Sola, con el artículo, la palabra designa lo que uno posee. En una parábola, [[Le-pere-des-deux-fils|un padre]] le dice a [[Le-fils-aine-qui-ne-veut-pas-entrer|su hijo mayor]]: «*todo lo que es* ema *es tuyo*» (*Lucas* 15:31). También puede designar a seres vivos. El pastor dice de sus ovejas: «*conozco a las* ema, *y las* ema *me conocen*» (*Juan* 10:14).
 
 ### De mí, o hacia mí
 

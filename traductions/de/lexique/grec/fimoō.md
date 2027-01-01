@@ -14,7 +14,7 @@ Der wörtliche Sinn steht noch in einem Gesetz über den Ochsen, der das Korn dr
 
 Überall sonst bekommt kein Tier den Maulkorb, sondern etwas anderes. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu einer unreinen **řūaḥ**: „Fimōthēti, *und fahr aus ihm aus*“ (*Markus* 1:25). Genauso redet er mit dem aufgewühlten See: „*Schweig,* pefimōso“ (*Markus* 4:39). ==„Lass dir den Maulkorb anlegen“: Der Befehl behandelt den See wie ein Tier.==
 
-In einem Gleichnis ist ein Mann ohne Festgewand zur Hochzeit gekommen. Der König fragt ihn, wie er so hereingekommen ist, „*und er* efimōthē“ (*Matthäus* 22:12). Er brachte kein Wort heraus.
+In einem Gleichnis ist [[L-homme-sans-habit-de-noces|ein Mann]] ohne Festgewand zur Hochzeit gekommen. [[Le-roi-des-noces|Der König]] fragt ihn, wie er so hereingekommen ist, „*und er* efimōthē“ (*Matthäus* 22:12). Er brachte kein Wort heraus.
 
 ## Woher wir das wissen
 

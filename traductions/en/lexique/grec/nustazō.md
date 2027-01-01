@@ -11,7 +11,7 @@
 
 The head drops, comes back up, drops again. The verb (*nustazō* / νυστάζω) names ==that moment when you nod off==, before sleep.
 
-Ten young women are waiting for a bridegroom who is late. Matthew separates the two stages: “*they all* enustaxan, *and they were sleeping*” (*Matthew* 25:5). All of them: those who brought oil as well as the others.
+Ten young women are waiting for [[L-epoux-des-dix-jeunes-filles|a bridegroom]] who is late. Matthew separates the two stages: “*they all* enustaxan, *and they were sleeping*” (*Matthew* 25:5). All of them: those who brought oil as well as the others.
 
 The other use is a threat. Some men deceive the believers with made-up words, and “*their ruin does not* nustazei” (*2 Peter* 2:3).
 

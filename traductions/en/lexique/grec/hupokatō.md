@@ -17,7 +17,7 @@ The two words can trade places. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] saw [[Netanʾ
 
 ### Under the feet
 
-Five times out of eleven, what is above is a pair of feet. People shake off the dust that is under them (*Mark* 6:11). A woman has the moon under hers (*Revelation* 12:1). And the letter to the Hebrews quotes a psalm: “*you have put everything in subjection* hupokatō *his feet*” (*Hebrews* 2:8). To be under someone's feet is to be subject to him.
+Five times out of eleven, what is above is a pair of feet. People shake off the dust that is under them (*Mark* 6:11). [[La-femme-vetue-du-soleil|A woman]] has the moon under hers (*Revelation* 12:1). And the letter to the Hebrews quotes a psalm: “*you have put everything in subjection* hupokatō *his feet*” (*Hebrews* 2:8). To be under someone's feet is to be subject to him.
 
 ### The Hebrew, and the levels of the world
 

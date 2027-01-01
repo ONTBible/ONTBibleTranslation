@@ -23,7 +23,7 @@ Cuando hubo que poner en griego el dominio adonde bajan los muertos, los traduct
 
 A él se baja. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice a [[Kefar-Naḥum|Kəfař-Naḥūm]]: «*hasta el* hadou *bajarás*» (*Mateo* 11:23), en el extremo opuesto del **shāmayim**. Tiene puertas (*Mateo* 16:18) y llaves, que están en manos del que estuvo muerto y vive (*Apocalipsis* 1:18).
 
-Un relato muestra allí a un rico en tormentos, que ve a [[ʾAvraham|ʾAvřāhām]] de lejos (*Lucas* 16:23). El *Apocalipsis* vuelve a hacer de él casi un personaje: sigue a la muerte (6:8), devuelve sus muertos y luego es arrojado con ella al estanque de fuego (20:13-14).
+Un relato muestra allí a [[Le-riche-a-la-porte-d-ʾElʿazar|un rico]] en tormentos, que ve a [[ʾAvraham|ʾAvřāhām]] de lejos (*Lucas* 16:23). El *Apocalipsis* vuelve a hacer de él casi un personaje: sigue a [[Le-cavalier-au-cheval-verdatre|la muerte]] (6:8), devuelve sus muertos y luego es arrojado con ella al estanque de fuego (20:13-14).
 
 ## Cómo lo sabemos
 

@@ -12,7 +12,7 @@ Man reibt Gold an einem dunklen Stein, und die Spur verrät, ob es rein ist. Die
 
 ### Ein Schmerz, der nicht loslässt
 
-Diese letzte Bedeutung findest du hier. Ein Zenturio spricht von seinem Jungen, einem Kind oder einem Diener, der gelähmt zu Hause liegt, „*schrecklich* basanizomenos“ (*Matthäus* 8:6). Eine Frau schreit in den Wehen, *basanizomenē* von der Geburt (*Offenbarung* 12:2). Zwei Männer, die von *daimonia* gequält werden, schreien [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] an: „*Bist du vor der Zeit hergekommen, um uns zu* basanisai?“ (*Matthäus* 8:29).
+Diese letzte Bedeutung findest du hier. Ein Zenturio spricht von seinem Jungen, einem Kind oder einem Diener, der gelähmt zu Hause liegt, „*schrecklich* basanizomenos“ (*Matthäus* 8:6). [[La-femme-vetue-du-soleil|Eine Frau]] schreit in den Wehen, *basanizomenē* von der Geburt (*Offenbarung* 12:2). Zwei Männer, die von *daimonia* gequält werden, schreien [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] an: „*Bist du vor der Zeit hergekommen, um uns zu* basanisai?“ (*Matthäus* 8:29).
 
 ### Das Boot und die Ruderer
 

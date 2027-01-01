@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Una mujer tiene diez dracmas y pierde una. «*¿No enciende una lámpara, no barre la casa y no busca* epimelōs *hasta que la encuentra?*» (*Lucas* 15:8).
+[[La-femme-aux-dix-drachmes|Una mujer]] tiene diez dracmas y pierde una. «*¿No enciende una lámpara, no barre la casa y no busca* epimelōs *hasta que la encuentra?*» (*Lucas* 15:8).
 
 El adverbio (*epimelōs* / ἐπιμελῶς) dice la manera: con cuidado, con atención. Viene de un adjetivo que describe a la persona a la que algo le importa, y a veces a la cosa misma, aquella de la que uno se preocupa. La lámpara y la escoba muestran qué quiere decir ese cuidado, y el versículo le pone un solo límite: encontrar.
 

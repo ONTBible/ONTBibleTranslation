@@ -21,7 +21,7 @@ Death can move just as fast. [[Shappiraʾ|Shappīřāʾ]] falls *parakhrēma* at
 
 ### What will not come so fast
 
-Once, the word tells of an expectation that was mistaken. They are getting near [[Yerushalayim|Yəřūshālayim]], and the people think “*that the reign* of **ʾĔlohīm** *is going to appear* parakhrēma” (*Luke* 19:11). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] then tells them the story of a man who leaves for a distant country, and who is to come back.
+Once, the word tells of an expectation that was mistaken. They are getting near [[Yerushalayim|Yəřūshālayim]], and the people think “*that the reign* of **ʾĔlohīm** *is going to appear* parakhrēma” (*Luke* 19:11). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] then tells them the story of [[L-homme-bien-ne-qui-va-chercher-un-royaume|a man]] who leaves for a distant country, and who is to come back.
 
 ## How we know this
 

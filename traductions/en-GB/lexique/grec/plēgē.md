@@ -18,7 +18,7 @@ The Greeks already spoke of a blow that came from [[Zeus]]. The Septuagint, the 
 
 ### The plagues
 
-*Revelation* alone has 16 of the 22 uses. There the fire, the smoke and the sulphur are three *plēgai*, and a third of mankind dies of them (*Revelation* 9:18). Translators then write “plague”, a word that comes from a Latin word for a blow; but today it makes us think of a disease, and ==the blow is no longer heard==. Yet the same book says *plēgē* for the sword wound that the beast survived (13:14).
+*Revelation* alone has 16 of the 22 uses. There the fire, the smoke and the sulphur are three *plēgai*, and a third of mankind dies of them (*Revelation* 9:18). Translators then write “plague”, a word that comes from a Latin word for a blow; but today it makes us think of a disease, and ==the blow is no longer heard==. Yet the same book says *plēgē* for the sword wound that [[Le-huitieme-roi-de-la-vision|the beast]] survived (13:14).
 
 ## How we know this
 

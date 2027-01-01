@@ -15,7 +15,7 @@
 
 Dūmāh ist der sechste Sohn von [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:14). Er ist das Oberhaupt eines Volkes in Arabien, über das man nichts erfährt.
 
-Der Name kommt bei [[Yeshaʿyahu|YəshaʿYāhū]] wieder vor, am Anfang eines kurzen und dunklen Wortes. Jemand ruft aus [[Seʿir|Séʿīř]]: „*Wächter, wie weit ist die Nacht?*“ (*Jesaja* 21:11). [[Seʿir|Séʿīř]] ist das Land von [[ʾEdom|ʾĔdōm]]. Ist es das Land dieses Sohnes von [[Yishmaʿeʾl|YishmāʿÉʾl]] oder ein anderer Name für [[ʾEdom|ʾĔdōm]], „Stille“? Der Text entscheidet es nicht.
+Der Name kommt bei [[Yeshaʿyahu|YəshaʿYāhū]] wieder vor, am Anfang eines kurzen und dunklen Wortes. Jemand ruft aus [[Seʿir|Séʿīř]]: „[[Le-guetteur-que-l-on-appelle-de-Seʿir|Wächter]], *wie weit ist die Nacht?*“ (*Jesaja* 21:11). [[Seʿir|Séʿīř]] ist das Land von [[ʾEdom|ʾĔdōm]]. Ist es das Land dieses Sohnes von [[Yishmaʿeʾl|YishmāʿÉʾl]] oder ein anderer Name für [[ʾEdom|ʾĔdōm]], „Stille“? Der Text entscheidet es nicht.
 
 ## Siehe auch
 

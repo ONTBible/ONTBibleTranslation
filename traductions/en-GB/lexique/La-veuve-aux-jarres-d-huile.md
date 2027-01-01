@@ -2,7 +2,7 @@
 
 ## Two children for a debt
 
-[[Le-mari-mort-de-la-veuve-aux-jarres|Her husband]] was part of the group of the **nəvīʾīm**, the men who carry the word of **YHWH**. He has died. She cries out to [[ʾElishaʿ|ʾĔlīshāʿ]]: “[[Le-creancier-de-la-veuve-aux-jarres|The creditor]] *has come to take my two children and make them his slaves*” (*2 Kings* 4:1). The text gives neither her name nor her husband's.
+[[Le-mari-mort-de-la-veuve-aux-jarres|Her husband]] was part of the group of the **nəvīʾīm**, the men who carry the word of **YHWH**. He has died. She cries out to [[ʾElishaʿ|ʾĔlīshāʿ]]: “[[Le-creancier-de-la-veuve-aux-jarres|The creditor]] *has come to take* [[Les-deux-fils-de-la-veuve-aux-jarres|my two children]] *and make them his slaves*” (*2 Kings* 4:1). The text gives neither her name nor her husband's.
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] asks her what she has at home. “*Your servant has nothing at all in the house, except a pot of oil*” (*2 Kings* 4:2).
 

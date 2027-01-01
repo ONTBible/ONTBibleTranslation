@@ -11,7 +11,7 @@
 
 Der (*lukos* / λύκος) ist der Wolf, wie ihn die Hirten und die Sprichwörter kennen. „Ein Wolfsleben führen“ hieß bei den Griechen, von Raub zu leben.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] schickt seine Jünger los „*wie Lämmer mitten unter* lukōn“ (*Lukas* 10:3): ==Hier gehen die Lämmer zu den Wölfen.== Er spricht auch von dem Lohnarbeiter, der Schafe hütet, die ihm nicht gehören: „*Er sieht den* lukon *kommen, lässt die Schafe im Stich und flieht*“ (*Johannes* 10:12).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] schickt seine Jünger los „*wie Lämmer mitten unter* lukōn“ (*Lukas* 10:3): ==Hier gehen die Lämmer zu den Wölfen.== Er spricht auch von [[Le-mercenaire-qui-fuit-le-loup|dem Lohnarbeiter]], der Schafe hütet, die ihm nicht gehören: „*Er sieht den* lukon *kommen, lässt die Schafe im Stich und flieht*“ (*Johannes* 10:12).
 
 ### Wölfe auf zwei Beinen
 

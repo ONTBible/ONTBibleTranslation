@@ -18,7 +18,7 @@ A charioteer, a pilot, an archer who are no good at their trade: ancient Greek c
 
 There is the evil that is done. [[Pilatos]] asks the crowd about [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*What* kakon *has he done, then?*” (*Matthew* 27:23).
 
-And there is the evil that is suffered. A jailer is about to kill himself; [[Shaʾul-de-Tarsos|Shāʾūl]] shouts to him: “*Do yourself no* kakon” (*Acts of the Apostles* 16:28). Later, a creature fastens onto the hand of [[Shaʾul-de-Tarsos|Shāʾūl]]. He shakes it off into the fire and “*suffers no* kakon” (*Acts of the Apostles* 28:5). In a story told by [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], a poor man covered with sores received “*the* kaka” during his life, and a rich man the good things (*Luke* 16:25). These are misfortunes, not faults.
+And there is the evil that is suffered. A jailer is about to kill himself; [[Shaʾul-de-Tarsos|Shāʾūl]] shouts to him: “*Do yourself no* kakon” (*Acts of the Apostles* 16:28). Later, a creature fastens onto the hand of [[Shaʾul-de-Tarsos|Shāʾūl]]. He shakes it off into the fire and “*suffers no* kakon” (*Acts of the Apostles* 28:5). In a story told by [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], a poor man covered with sores received “*the* kaka” during his life, and [[Le-riche-a-la-porte-d-ʾElʿazar|a rich man]] the good things (*Luke* 16:25). These are misfortunes, not faults.
 
 ### The **řaʿ** behind it
 

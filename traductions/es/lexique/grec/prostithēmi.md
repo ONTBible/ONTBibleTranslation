@@ -20,7 +20,7 @@ En el Nuevo Testamento es casi siempre «añadir». Los **shəlīḥīm** piden:
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo une con fuerza a un verbo: 105 de los 125 usos comparados traducen (*yāsaf* / יָסַף | *prostithēmi* / προστίθημι), «añadir». Ahora bien, el hebreo se sirve de este verbo para decir «otra vez». La paloma de [[Noaḥ]] «*no añadió ya volver a él*» (*Génesis* 8:12): no volvió más.
 
-*Lucas* escribe a veces un griego que tiene ese aire. El dueño de la viña «prosetheto *enviar a otro servidor*» (*Lucas* 20:11): envió todavía a uno más. Del mismo modo, el rey [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], que acaba de matar a [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]], «prosetheto *arrestar también a* [[Kefaʾ|Kéfāʾ]]» (*Hechos de los Apóstoles* 12:3).
+*Lucas* escribe a veces un griego que tiene ese aire. [[Le-maitre-de-la-vigne-louee|El dueño de la viña]] «prosetheto *enviar a otro servidor*» (*Lucas* 20:11): envió todavía a uno más. Del mismo modo, el rey [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], que acaba de matar a [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]], «prosetheto *arrestar también a* [[Kefaʾ|Kéfāʾ]]» (*Hechos de los Apóstoles* 12:3).
 
 ### La ley que vino de más
 

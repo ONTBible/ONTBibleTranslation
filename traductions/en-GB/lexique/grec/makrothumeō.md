@@ -12,11 +12,11 @@
 
 ### A long time coming
 
-A man owes an enormous sum. He falls to his knees: “Makrothumēson *with me, and I will pay you back everything*” (*Matthew* 18:26). He is asking for time.
+[[Le-serviteur-sans-pitie|A man]] owes an enormous sum. He falls to his knees: “Makrothumēson *with me, and I will pay you back everything*” (*Matthew* 18:26). He is asking for time.
 
 The verb (*makrothumeō* / μακροθυμέω) is built on *makros*, “long”, and *thumos*, passion, anger. It speaks of ==someone whose anger takes a long time to come==. “To be patient” keeps only the length of time.
 
-In the parable, the master lets this man go. Another servant then makes him the same plea, almost word for word. And this man refuses (*Matthew* 18:29-30).
+In the parable, [[Le-roi-qui-regle-ses-comptes|the master]] lets this man go. [[Le-compagnon-qui-doit-cent-deniers|Another servant]] then makes him the same plea, almost word for word. And this man refuses (*Matthew* 18:29-30).
 
 ### Waiting for the rain
 

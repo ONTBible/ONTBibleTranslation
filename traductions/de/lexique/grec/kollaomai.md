@@ -20,7 +20,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, zeigt es d
 
 ### An wen man sich hängt
 
-Ein ruinierter Sohn „ekollēthē *an einen der Bürger jenes Landes*“, und der schickt ihn die Schweine hüten (*Lukas* 15:15). [[Shaʾul-de-Tarsos|Shāʾūl]] kommt nach [[Yerushalayim|Yəřūshālayim]] und versucht, sich den Jüngern anzuschließen, *kollasthai*, und alle haben Angst vor ihm (*Apostelgeschichte* 9:26). An die Römer schreibt er: „kollōmenoi *an das Gute*“ (*Römer* 12:9).
+[[Le-fils-qui-part-au-loin|Ein ruinierter Sohn]] „ekollēthē *an* [[Le-citoyen-du-pays-lointain|einen der Bürger]] *jenes Landes*“, und der schickt ihn die Schweine hüten (*Lukas* 15:15). [[Shaʾul-de-Tarsos|Shāʾūl]] kommt nach [[Yerushalayim|Yəřūshālayim]] und versucht, sich den Jüngern anzuschließen, *kollasthai*, und alle haben Angst vor ihm (*Apostelgeschichte* 9:26). An die Römer schreibt er: „kollōmenoi *an das Gute*“ (*Römer* 12:9).
 
 ## Woher wir das wissen
 

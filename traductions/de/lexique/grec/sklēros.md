@@ -13,7 +13,7 @@ Trockene Erde, Holz, das unter der Hand nicht nachgibt, ein herber Wein, ein hef
 
 An sieben von dreizehn verglichenen Stellen steht es in der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, für (*qāshèh* / קָשֶׁה | *sklēros* / σκληρός). Das Hebräische sagt es von [[Naval|Nāvāl]], einem **ʾīsh**, der hart ist und böse in dem, was er tut (*1. Samuel* 25:3).
 
-In einem Gleichnis sagt ein Sklave zu seinem Herrn: „*Ich wusste, dass du ein* sklēros **ʾādām** *bist, du erntest, wo du nicht gesät hast*“ (*Matthäus* 25:24). Jünger von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] finden seine Worte *sklēros*: „*Wer kann sie hören?*“ (*Johannes* 6:60). Sie sind schwer anzunehmen.
+In einem Gleichnis sagt [[Le-serviteur-qui-enterre-son-talent|ein Sklave]] zu [[Le-maitre-des-talents|seinem Herrn]]: „*Ich wusste, dass du ein* sklēros **ʾādām** *bist, du erntest, wo du nicht gesät hast*“ (*Matthäus* 25:24). Jünger von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] finden seine Worte *sklēros*: „*Wer kann sie hören?*“ (*Johannes* 6:60). Sie sind schwer anzunehmen.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] berichtet von der Stimme, die er unterwegs hörte und die auf Hebräisch zu ihm sprach: „*Es ist* sklēron *für dich, gegen Stacheln auszuschlagen*“ (*Apostelgeschichte* 26:14). Gemeint ist der spitze Stock, mit dem man ein Tier sticht, damit es weitergeht.
 

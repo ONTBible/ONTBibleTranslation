@@ -10,7 +10,7 @@
 
 ## Was das Wort sagt
 
-Der (*batrakhos* / βάτραχος) ist der Frosch; das alte Fachwort „Batrachier“ für die Froschlurche kommt von ihm. Hier tritt er nur in einer einzigen Vision auf. Aus dem Maul des Drachen, aus dem des Tieres und aus dem Mund des falschen **nāvīʾ** kommen „*drei unreine* **řūaḥ** *wie* batrakhoi“ (*Offenbarung* 16:13).
+Der (*batrakhos* / βάτραχος) ist der Frosch; das alte Fachwort „Batrachier“ für die Froschlurche kommt von ihm. Hier tritt er nur in einer einzigen Vision auf. Aus dem Maul des Drachen, aus dem [[Le-huitieme-roi-de-la-vision|des Tieres]] und aus dem Mund [[Le-faux-prophete-de-la-bete|des falschen]] **nāvīʾ** kommen „*drei unreine* **řūaḥ** *wie* batrakhoi“ (*Offenbarung* 16:13).
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht dahinter immer (*tsəfařdéaʿ* / צְפַרְדֵּעַ | *batrakhos* / βάτραχος), an allen zwölf Stellen. Es sind die Frösche von [[Mitsrayim|Mitsřayim]]: [[ʾAharon|ʾAhăřon]] streckt die Hand über das Wasser aus, sie steigen herauf und bedecken die **ʾèřèts** (*Exodus* 8:2 (8:6)).
 

@@ -23,7 +23,7 @@ Aus dem Gefängnis lässt [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] [[Yeshua�
 
 ### Der Tag
 
-In einem Gleichnis kommt der Herr des schlechten Knechts „*an einem Tag, an dem er es nicht* prosdoka“ (*Matthäus* 24:50). Der zweite Brief von [[Kefaʾ|Kéfāʾ]] beschreibt die umgekehrte Haltung: „*das Kommen des Tages von* **ʾĔlohīm** prosdokōntas *und beschleunigend*“ (*2. Petrus* 3:12).
+In einem Gleichnis kommt der Herr [[Le-serviteur-sage-ou-mauvais|des schlechten Knechts]] „*an einem Tag, an dem er es nicht* prosdoka“ (*Matthäus* 24:50). Der zweite Brief von [[Kefaʾ|Kéfāʾ]] beschreibt die umgekehrte Haltung: „*das Kommen des Tages von* **ʾĔlohīm** prosdokōntas *und beschleunigend*“ (*2. Petrus* 3:12).
 
 ## Woher wir das wissen
 

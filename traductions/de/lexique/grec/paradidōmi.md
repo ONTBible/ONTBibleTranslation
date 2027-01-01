@@ -10,7 +10,7 @@
 
 ### Aus meiner Hand in deine
 
-Ein Mann geht auf Reisen. Er ruft seine Knechte „*und* paredōken *ihnen seinen Besitz*“ (*Matthäus* 25:14). Das Verb (*paradidōmi* / παραδίδωμι) besteht aus *didōmi*, „geben“, und *para*, „bei“. Was ich in der Hand hatte, geht zu einem anderen über, und jetzt hält er es. So reden die Griechen von einem Brief, der dem Empfänger übergeben wird, von einer Ware, die der Käufer bekommt, von einer Stadt, die dem Feind überlassen wird.
+[[Le-maitre-des-talents|Ein Mann]] geht auf Reisen. Er ruft seine Knechte „*und* paredōken *ihnen seinen Besitz*“ (*Matthäus* 25:14). Das Verb (*paradidōmi* / παραδίδωμι) besteht aus *didōmi*, „geben“, und *para*, „bei“. Was ich in der Hand hatte, geht zu einem anderen über, und jetzt hält er es. So reden die Griechen von einem Brief, der dem Empfänger übergeben wird, von einer Ware, die der Käufer bekommt, von einer Stadt, die dem Feind überlassen wird.
 
 ### Jemanden ausliefern
 

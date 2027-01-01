@@ -18,7 +18,7 @@ Es el primero de quien el texto dice que toma ==dos **nāshīm**== (*Génesis* 4
 
 Y lo que sigue habla. El primer canto del corpus, el **ʾĀdām** lo había dicho ante su **ʾishshāh**: hueso de mis huesos (*Génesis* 2:23). Este también se dirige a unas **nāshīm**, y esto es lo que canta (*Génesis* 4:23-24):
 
-> «*Porque maté a* [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *por mi herida, y a un joven por mi magulladura.*»
+> «*Porque maté a* [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *por mi herida, y a* [[Le-jeune-homme-tue-par-Lamekh|un joven]] *por mi magulladura.*»
 > «*Porque [[Qayin]] será vengado siete veces, y ==Lèmèkh== setenta y siete veces.*»
 
 Hay que medir lo que hace ahí. **YHWH** había puesto una señal sobre su antepasado — una ==protección==, para que quien lo encontrara no lo golpeara, y la venganza séptuple era su garantía (*Génesis* 4:15). Era un acto de **YHWH**, recibido por un desterrado que no había pedido nada.

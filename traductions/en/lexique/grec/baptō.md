@@ -8,7 +8,7 @@
 
 A blacksmith plunges a burning ax into cold water: that is one of the Greek uses of (*baptō* / βάπτω). ==The object goes into a liquid, then comes out marked by it.== The iron comes out hardened, the cloth comes out dyed: the verb also means “to dye”.
 
-During a meal, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] points out the one who is going to hand him over: “*It is the one for whom I* bapsō *the piece of bread, and to whom I will give it*” (*John* 13:26). In a parable, a rich man who is suffering in the flame asks only for the tip of a finger dipped in water, to cool his tongue (*Luke* 16:24).
+During a meal, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] points out the one who is going to hand him over: “*It is the one for whom I* bapsō *the piece of bread, and to whom I will give it*” (*John* 13:26). In a parable, [[Le-riche-a-la-porte-d-ʾElʿazar|a rich man]] who is suffering in the flame asks only for the tip of a finger dipped in water, to cool his tongue (*Luke* 16:24).
 
 The rider in *Revelation* wears a cloak “bebammenon *with blood*” (*Revelation* 19:13). Dipped, or dyed: the verb allows both. Other manuscripts have here a verb that says “sprinkled”.
 

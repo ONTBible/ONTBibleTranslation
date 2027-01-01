@@ -30,7 +30,7 @@ Puede verse en un acto. Unas gentes de [[Makedonia]] piden como una *kharis* tom
 
 ### Dar las gracias
 
-El que recibe devuelve algo, y el griego conserva la misma palabra: *kharis* es también el agradecimiento. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pregunta a propósito de un amo: «*¿Le tiene acaso* kharin *al esclavo, porque hizo lo que se le había ordenado?*» (*Lucas* 17:9).
+El que recibe devuelve algo, y el griego conserva la misma palabra: *kharis* es también el agradecimiento. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pregunta a propósito de un amo: «*¿Le tiene acaso* kharin *al* [[Le-serviteur-revenu-des-champs|esclavo]], *porque hizo lo que se le había ordenado?*» (*Lucas* 17:9).
 
 Varias cartas se abren así: «Kharis *a ustedes y* **shālōm**» (*1 Corintios* 1:3). Se suele traducir «gracia», y el español conserva bien los tres sentidos: un gesto tiene gracia, se concede una gracia, se dan las gracias.
 

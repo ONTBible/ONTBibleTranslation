@@ -18,7 +18,7 @@
 
 Der Text nennt sie von Anfang an *ʾishshāh zōnāh* (*zōnāh* / זוֹנָה) — ==die, die sich gegen Bezahlung hingibt==. Er mildert es nicht ab. Das aramäische Targum wird später *pundəqīthā* schreiben, eine Gastwirtin.
 
-Ihr Haus steht ==in der Mauer selbst== von [[Yeriḥo|Yəřīḥō]]: Sie wohnt im Mauerring. Zwei Männer, von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] geschickt, gehen dort hinein. Der König erfährt es und lässt sie suchen. Sie versteckt sie auf dem Dach, unter Flachsstängeln, die dort trocknen, und schickt die Leute des Königs auf eine falsche Spur.
+Ihr Haus steht ==in der Mauer selbst== von [[Yeriḥo|Yəřīḥō]]: Sie wohnt im Mauerring. [[Les-deux-espions-de-Yeriḥo|Zwei Männer]], von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] geschickt, gehen dort hinein. Der König erfährt es und lässt sie suchen. Sie versteckt sie auf dem Dach, unter Flachsstängeln, die dort trocknen, und schickt die Leute des Königs auf eine falsche Spur.
 
 ### Was sie sagt
 

@@ -10,7 +10,7 @@ What has fallen. The (*ptōma* / πτῶμα) comes from the verb *piptō*, “t
 
 The disciples of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] come to get his, after his head has been cut off. They “*took away his* ptōma *and laid it in a tomb*” (*Mark* 6:29).
 
-*Revelation* shows the opposite. Two witnesses are killed in the great city, and the people who look at them “*do not let their* ptōmata *be laid in a tomb*” (*Revelation* 11:9).
+*Revelation* shows the opposite. [[Les-deux-temoins-de-la-vision|Two witnesses]] are killed in the great city, and the people who look at them “*do not let their* ptōmata *be laid in a tomb*” (*Revelation* 11:9).
 
 One sentence of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sounds like a proverb: “*Wherever the* ptōma *is, there the eagles will gather*” (*Matthew* 24:28).
 

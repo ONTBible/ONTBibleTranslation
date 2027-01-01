@@ -16,7 +16,7 @@ This first meaning is the one at work when the young women get up in the middle 
 
 ### To adorn
 
-From order, the verb moves on to adornment. People adorn the tombs of the **tsaddīqīm** (*Matthew* 23:29). The Temple is adorned with beautiful stones and offerings (*Luke* 21:5). The new city comes down from the **shāmayim**, “*made ready like a bride* kekosmēmenēn *for her* **ʾīsh**” (*Revelation* 21:2).
+From order, the verb moves on to adornment. People adorn the tombs of the **tsaddīqīm** (*Matthew* 23:29). The Temple is adorned with beautiful stones and offerings (*Luke* 21:5). [[L-epouse-de-l-agneau|The new city]] comes down from the **shāmayim**, “*made ready like a bride* kekosmēmenēn *for her* **ʾīsh**” (*Revelation* 21:2).
 
 ### To adorn in another way
 

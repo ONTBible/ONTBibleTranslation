@@ -33,7 +33,7 @@ Geschrieben wird es hier *khén*, mit einem weicheren Laut, weil das Wort davor 
 
 „So ist es“, sagst du und meinst: Ja. Diesen Weg ist auch *kén* gegangen.
 
-Das biblische Hebräisch hat kein geläufiges Wort für „ja“. *Kén* kommt ihm manchmal nahe. Eine Frau aus [[Yeriḥo|Yəřīḥō]] wird gefragt, wo die Männer sind, und sie antwortet: „kén, *diese Männer sind zu mir gekommen*“ (Josua 2:4).
+Das biblische Hebräisch hat kein geläufiges Wort für „ja“. *Kén* kommt ihm manchmal nahe. Eine Frau aus [[Yeriḥo|Yəřīḥō]] wird gefragt, wo [[Les-deux-espions-de-Yeriḥo|die Männer]] sind, und sie antwortet: „kén, *diese Männer sind zu mir gekommen*“ (Josua 2:4).
 
 Das Wörterbuch von Brown, Driver und Briggs hält das für ein anderes Wort, das nur gleich aussieht: *kén*, „recht, gerade, genau“. Mit ihm verteidigen sich die Brüder von [[Yosef-fils-de-Yaʿaqov|Yōséf]]: „*Wir sind* kénīm, *aufrechte Leute*“ (Genesis 42:11).
 

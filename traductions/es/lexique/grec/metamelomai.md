@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-Un padre le dice a su hijo que vaya a trabajar a la viña. «*No quiero*», responde él; «*pero más tarde,* metamelētheis, *fue*» (*Mateo* 21:29). El verbo (*metamelomai* / μεταμέλομαι) dice ==el pesar que llega después==, y a veces el cambio de conducta que lo sigue. Está hecho de *meta*, «después», y de un verbo que quiere decir «preocuparse».
+[[Le-pere-qui-envoie-ses-deux-fils-a-la-vigne|Un padre]] le dice a [[Le-premier-fils-envoye-a-la-vigne|su hijo]] que vaya a trabajar a la viña. «*No quiero*», responde él; «*pero más tarde,* metamelētheis, *fue*» (*Mateo* 21:29). El verbo (*metamelomai* / μεταμέλομαι) dice ==el pesar que llega después==, y a veces el cambio de conducta que lo sigue. Está hecho de *meta*, «después», y de un verbo que quiere decir «preocuparse».
 
 [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], al ver condenado a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *metamelētheis*, devuelve las treinta monedas de plata (*Mateo* 27:3). [[Shaʾul-de-Tarsos|Shāʾūl]] entristeció a los corintios con una carta: «*no lo* metamelomai» (*2 Corintios* 7:8).
 

@@ -11,7 +11,7 @@
 
 “*You will say to this mountain: Move* enthen *to over there, and it will move*” (*Matthew* 17:20). The adverb (*enthen* / ἔνθεν) means “from here”. It belongs to the same family as *enteuthen*, which has the same meaning and appears more often.
 
-It needs another place across from it. Here that is *ekei*, “over there”. In the other use, it is *ekeithen*, “from over there”. [[ʾAvraham|ʾAvřāhām]] is speaking to a rich man who has died and who calls to him from his torments: a great chasm has been set in place, “*so that those who want to cross* enthen *to you cannot, and so that no one passes from over there to us either*” (*Luke* 16:26). ==The word stands the speaker on one edge.==
+It needs another place across from it. Here that is *ekei*, “over there”. In the other use, it is *ekeithen*, “from over there”. [[ʾAvraham|ʾAvřāhām]] is speaking to [[Le-riche-a-la-porte-d-ʾElʿazar|a rich man]] who has died and who calls to him from his torments: a great chasm has been set in place, “*so that those who want to cross* enthen *to you cannot, and so that no one passes from over there to us either*” (*Luke* 16:26). ==The word stands the speaker on one edge.==
 
 The Greeks also used it for time, “from then on”, and for descent: the person you were born from.
 

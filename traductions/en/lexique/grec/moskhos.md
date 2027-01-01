@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A young shoot, to begin with: (*moskhos* / μόσχος) could be said of the offshoot of a plant. Then of a young one, child or animal, and above all of the calf. “*Bring the fattened* moskhon, *kill it, let us eat and celebrate*” (*Luke* 15:23): a father gives this order because his son has come home.
+A young shoot, to begin with: (*moskhos* / μόσχος) could be said of the offshoot of a plant. Then of a young one, child or animal, and above all of the calf. “*Bring the fattened* moskhon, *kill it, let us eat and celebrate*” (*Luke* 15:23): [[Le-pere-des-deux-fils|a father]] gives this order because [[Le-fils-qui-part-au-loin|his son]] has come home.
 
 ### Bigger than a calf
 

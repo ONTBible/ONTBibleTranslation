@@ -14,7 +14,7 @@ Es ist die erste Mahlzeit, früh am Tag. Das Nomen (*ariston* / ἄριστον)
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] unterscheidet es vom Abendessen, als er zu seinem Gastgeber spricht: „*Wenn du einen* ariston *oder ein Abendessen gibst, dann ruf nicht deine Freunde […]*“ (*Lukas* 14:12). Sie könnten die Einladung erwidern. Er sagt ihm, er soll lieber die Armen rufen.
 
-Eine Mahlzeit mit diesem Namen kann prächtig sein. In einem Gleichnis lässt ein König den Hochzeitsgästen sagen: „*Seht, ich habe meinen* ariston *vorbereitet; meine Stiere und mein Mastvieh sind geschlachtet, alles ist bereit*“ (*Matthäus* 22:4). Denn im späten Griechisch steht das Wort auch für das große Mahl, das bis dahin *deipnon* hieß.
+Eine Mahlzeit mit diesem Namen kann prächtig sein. In einem Gleichnis lässt [[Le-roi-des-noces|ein König]] den Hochzeitsgästen sagen: „*Seht, ich habe meinen* ariston *vorbereitet; meine Stiere und mein Mastvieh sind geschlachtet, alles ist bereit*“ (*Matthäus* 22:4). Denn im späten Griechisch steht das Wort auch für das große Mahl, das bis dahin *deipnon* hieß.
 
 ## Woher wir das wissen
 

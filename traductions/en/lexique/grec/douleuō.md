@@ -10,7 +10,7 @@
 
 ### Belonging to someone
 
-“*For so many years now I* douleuō *you, and never have I gone past your command*” (*Luke* 15:29). The elder son is speaking to his father, and he chooses the slave's verb. (*douleuō* / δουλεύω) comes from *doulos*. It does not describe a task, but ==a belonging==: you are a master's, and you do what he wants.
+“*For so many years now I* douleuō *you, and never have I gone past your command*” (*Luke* 15:29). [[Le-fils-aine-qui-ne-veut-pas-entrer|The elder son]] is speaking to [[Le-pere-des-deux-fils|his father]], and he chooses the slave's verb. (*douleuō* / δουλεύω) comes from *doulos*. It does not describe a task, but ==a belonging==: you are a master's, and you do what he wants.
 
 That is why [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls it impossible: “*No one can* douleuein *two masters* […]. *You cannot* douleuein **ʾĔlohīm** *and* mamōna”, money (*Matthew* 6:24).
 

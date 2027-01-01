@@ -13,7 +13,7 @@
 
 El (*anapēros* / ἀνάπηρος) es la persona mutilada, lisiada, la que ha perdido un miembro o su uso. La palabra viene de *pēros*, que ya dice la mutilación. Los manuscritos de [[Loukas|Lūqās]] la escriben también *anapeiros*, simple diferencia de ortografía.
 
-==La lista vuelve casi igual en la parábola que sigue.== Los primeros invitados se han disculpado. El amo envía a su servidor por las plazas y las callejuelas a buscar «*a los pobres, a los* anapeirous, *a los ciegos y a los cojos*» (*Lucas* 14:21). Esos no tienen nada con que corresponder.
+==La lista vuelve casi igual en la parábola que sigue.== Los primeros invitados se han disculpado. [[L-homme-au-grand-repas|El amo]] envía a [[Le-serviteur-du-grand-repas|su servidor]] por las plazas y las callejuelas a buscar «*a los pobres, a los* anapeirous, *a los ciegos y a los cojos*» (*Lucas* 14:21). Esos no tienen nada con que corresponder.
 
 ## Cómo lo sabemos
 

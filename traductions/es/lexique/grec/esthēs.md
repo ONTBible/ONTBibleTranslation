@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Imagina, dice la carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], que un hombre entra en tu sinagoga, con un anillo de oro en el dedo, «*con* esthēti *resplandeciente*». Entra también un pobre, «*con* esthēti *sucio*» (*Santiago* 2:2). Al primero se le ofrece un buen asiento. Al segundo se le dice que se quede de pie, o que se siente en el suelo, junto al escabel.
+Imagina, dice la carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], que [[L-homme-a-l-anneau-d-or|un hombre]] entra en tu sinagoga, con un anillo de oro en el dedo, «*con* esthēti *resplandeciente*». Entra también [[Le-pauvre-qu-on-laisse-debout|un pobre]], «*con* esthēti *sucio*» (*Santiago* 2:2). Al primero se le ofrece un buen asiento. Al segundo se le dice que se quede de pie, o que se siente en el suelo, junto al escabel.
 
 El (*esthēs* / ἐσθής) es el vestido, aquello que uno lleva puesto. La palabra viene de un viejo verbo, «vestir». Puede designar toda la ropa junta, y entonces se precisa de qué clase es.
 

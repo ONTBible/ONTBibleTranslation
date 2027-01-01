@@ -10,7 +10,7 @@
 
 «*El hacha ya está puesta a la raíz de los árboles*» (*Mateo* 3:10). El árbol sin buen fruto *ekkoptetai*, «es cortado», y se echa al fuego. El que habla es [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. (*ekkoptō* / ἐκκόπτω) es cortar para quitar: *koptō*, «golpear, cortar», con *ek*, «fuera de». El griego lo dice del árbol que se tala, de la inscripción que se borra, de lo que extirpa un cirujano.
 
-En una parábola, un hombre quiere talar una higuera: lleva tres años buscándole fruto. «¡Ekkopson*la! ¿Por qué hace además inútil la tierra?*» (*Lucas* 13:7). El viñador pide un año más.
+En una parábola, [[Le-proprietaire-du-figuier|un hombre]] quiere talar una higuera: lleva tres años buscándole fruto. «¡Ekkopson*la! ¿Por qué hace además inútil la tierra?*» (*Lucas* 13:7). [[Le-vigneron-du-figuier|El viñador]] pide un año más.
 
 ### La mano, la rama, el pretexto
 

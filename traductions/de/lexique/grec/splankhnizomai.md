@@ -23,7 +23,7 @@ Er sagt es auch von sich selbst, vor Menschen, die drei Tage bei ihm geblieben s
 
 ### Drei Männer in Geschichten
 
-Die drei übrigen Stellen stehen in Gleichnissen. Ein Herr erlässt einem Knecht seine Schuld (*Matthäus* 18:27). Ein Mann aus [[Shomron|Shoməřōn]] sieht einen Verletzten und geht zu ihm hin (*Lukas* 10:33). Ein Vater erblickt seinen Sohn, der zurückkommt: „*Als er noch weit weg war, sah ihn sein Vater und* esplankhnisthē, *und er lief und fiel ihm um den Hals*“ (*Lukas* 15:20).
+Die drei übrigen Stellen stehen in Gleichnissen. [[Le-roi-qui-regle-ses-comptes|Ein Herr]] erlässt [[Le-serviteur-sans-pitie|einem Knecht]] seine Schuld (*Matthäus* 18:27). [[Le-Samaritain-qui-s-arrete|Ein Mann]] aus [[Shomron|Shoməřōn]] sieht [[L-homme-blesse-sur-la-route-de-Yeriḥo|einen Verletzten]] und geht zu ihm hin (*Lukas* 10:33). [[Le-pere-des-deux-fils|Ein Vater]] erblickt [[Le-fils-qui-part-au-loin|seinen Sohn]], der zurückkommt: „*Als er noch weit weg war, sah ihn sein Vater und* esplankhnisthē, *und er lief und fiel ihm um den Hals*“ (*Lukas* 15:20).
 
 ## Woher wir das wissen
 

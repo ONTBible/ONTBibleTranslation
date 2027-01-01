@@ -13,7 +13,7 @@
 
 ## Das Gold, das als Maßstab dient
 
-Wenn ein Dichter das Kostbarste sucht, das es gibt, sagt er ʾŌfīř. In *Ijob* 28:16 heißt es, die **ḥokhmāh** „*wird nicht mit dem Gold von ʾŌfīř aufgewogen*“. In *Psalm* 45:10 (45:9) steht eine Königin zur Rechten des Königs, in dieses Gold gekleidet.
+Wenn ein Dichter das Kostbarste sucht, das es gibt, sagt er ʾŌfīř. In *Ijob* 28:16 heißt es, die **ḥokhmāh** „*wird nicht mit dem Gold von ʾŌfīř aufgewogen*“. In *Psalm* 45:10 (45:9) steht [[La-reine-du-psaume-45|eine Königin]] zur Rechten [[Le-roi-du-psaume-45|des Königs]], in dieses Gold gekleidet.
 
 Das war nicht nur ein Bild. In Tell Qasile, im heutigen Tel Aviv, hat man eine Tonscherbe gefunden. Ein Schreiber hat darauf notiert, um das Jahr 700 vor unserer Zeitrechnung: ==„*Gold von ʾŌfīř, für [[Bet-Ḥoron|Béth-Ḥōřōn]], 30 Schekel*“==. Das Gold von ʾŌfīř ging also von Hand zu Hand, und man trug es in die Abrechnungen ein.
 

@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Eine Frau hat zehn Drachmen und verliert eine. „*Zündet sie nicht eine Lampe an, fegt das Haus und sucht* epimelōs, *bis sie sie findet?*“ (*Lukas* 15:8).
+[[La-femme-aux-dix-drachmes|Eine Frau]] hat zehn Drachmen und verliert eine. „*Zündet sie nicht eine Lampe an, fegt das Haus und sucht* epimelōs, *bis sie sie findet?*“ (*Lukas* 15:8).
 
 Das Adverb (*epimelōs* / ἐπιμελῶς) nennt die Art und Weise: sorgfältig, aufmerksam. Es kommt von einem Adjektiv für einen Menschen, dem etwas am Herzen liegt, und manchmal für die Sache selbst, um die man sich sorgt. Lampe und Besen zeigen, was diese Sorgfalt bedeutet, und der Vers setzt ihr nur eine Grenze: das Finden.
 

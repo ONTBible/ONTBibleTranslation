@@ -9,7 +9,7 @@
 
 ## What the word says
 
-Someone is winnowing: the threshed grain is tossed into the air and scatters. That is one of the actions the verb names (*diaskorpizō* / διασκορπίζω). A slave tells his master: you gather “*where you did not* dieskorpisas” (*Matthew* 25:24). A fortune can be scattered too: the younger son, far from home, “dieskorpisen *his property*” (*Luke* 15:13).
+Someone is winnowing: the threshed grain is tossed into the air and scatters. That is one of the actions the verb names (*diaskorpizō* / διασκορπίζω). [[Le-serviteur-qui-enterre-son-talent|A slave]] tells [[Le-maitre-des-talents|his master]]: you gather “*where you did not* dieskorpisas” (*Matthew* 25:24). A fortune can be scattered too: [[Le-fils-qui-part-au-loin|the younger son]], far from home, “dieskorpisen *his property*” (*Luke* 15:13).
 
 ### The flock
 

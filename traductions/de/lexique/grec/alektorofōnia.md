@@ -10,7 +10,7 @@
 
 Bevor es Uhren gab, zählte man die Nacht mit dem Ohr. Die (*alektorofōnia* / ἀλεκτοροφωνία) ist der Hahnenschrei: *alektōr*, „der Hahn“, und *fōnē*, „die Stimme“. Das Wort bezeichnet ==eine Zeit==, die dritte Nachtwache, zwischen Mitternacht und Morgen.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zählt die vier Nachtwachen auf: Der Herr des Hauses kann kommen „*am Abend oder um Mitternacht oder zur* alektorofōnia *oder am Morgen*“ (*Markus* 13:35). Der Torhüter muss also die ganze Nacht wach bleiben. In diesem Vers kräht kein Hahn: Es wird nur die Zeit angegeben.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zählt die vier Nachtwachen auf: [[L-homme-parti-en-voyage|Der Herr des Hauses]] kann kommen „*am Abend oder um Mitternacht oder zur* alektorofōnia *oder am Morgen*“ (*Markus* 13:35). [[Le-portier-qui-doit-veiller|Der Torhüter]] muss also die ganze Nacht wach bleiben. In diesem Vers kräht kein Hahn: Es wird nur die Zeit angegeben.
 
 ## Woher wir das wissen
 

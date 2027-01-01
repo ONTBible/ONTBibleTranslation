@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Der Herr eines Weinbergs geht „*früh am Morgen*“ aus dem Haus, „misthōsasthai *Arbeiter*“ (*Matthäus* 20:1). Er stellt sie gegen Lohn ein. Das Verb ist (*misthoomai* / μισθόομαι).
+[[Le-maitre-de-la-vigne-aux-ouvriers|Der Herr eines Weinbergs]] geht „*früh am Morgen*“ aus dem Haus, „misthōsasthai *Arbeiter*“ (*Matthäus* 20:1). Er stellt sie gegen Lohn ein. Das Verb ist (*misthoomai* / μισθόομαι).
 
 Im Griechischen hat dieses Verb zwei Seiten. In der aktiven Form, *misthoō*, vermietet man etwas: seinen Besitz oder die eigene Arbeitskraft. In der Form, die hier steht, nimmt man jemanden in Dienst oder etwas in Miete. So stellt man einen Mann oder Soldaten ein, mietet ein Schiff, schließt sogar einen Vertrag, um einen Tempel bauen zu lassen.
 

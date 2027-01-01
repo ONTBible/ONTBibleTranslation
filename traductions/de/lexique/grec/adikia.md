@@ -8,7 +8,7 @@
 
 ### Was nicht recht ist
 
-Ein Richter schert sich um niemanden und lässt eine Witwe warten. *Lukas* nennt ihn „*den Richter der* adikia“ (*Lukas* 18:6). Ein Verwalter hat die Abrechnungen gefälscht: Er ist „*der Verwalter der* adikia“ (*Lukas* 16:8). Das Wort (*adikia* / ἀδικία) nennt, was gegen das Recht ist, gegen *dikē*. Bei den Wettrennen meinten die Griechen damit einen Regelverstoß.
+[[Le-juge-sans-crainte|Ein Richter]] schert sich um niemanden und lässt [[La-veuve-qui-insiste|eine Witwe]] warten. *Lukas* nennt ihn „*den Richter der* adikia“ (*Lukas* 18:6). [[L-intendant-habile|Ein Verwalter]] hat die Abrechnungen gefälscht: Er ist „*der Verwalter der* adikia“ (*Lukas* 16:8). Das Wort (*adikia* / ἀδικία) nennt, was gegen das Recht ist, gegen *dikē*. Bei den Wettrennen meinten die Griechen damit einen Regelverstoß.
 
 ### Unter dem Griechischen eine Last
 

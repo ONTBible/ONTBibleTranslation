@@ -10,7 +10,7 @@
 
 ### Alrededor
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] lleva «*un cinturón de cuero* peri *la cintura*» (*Marcos* 1:6). Un viñador quiere cavar *peri* una higuera (*Lucas* 13:8). La palabrita (*peri* / περί) le da la vuelta a una cosa. Todavía se la oye en «perímetro» y «periferia».
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] lleva «*un cinturón de cuero* peri *la cintura*» (*Marcos* 1:6). [[Le-vigneron-du-figuier|Un viñador]] quiere cavar *peri* una higuera (*Lucas* 13:8). La palabrita (*peri* / περί) le da la vuelta a una cosa. Todavía se la oye en «perímetro» y «periferia».
 
 También le da la vuelta a un hombre. «*Los que estaban* peri *él*» (*Marcos* 4:10) son los compañeros de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], su entorno. Y le da la vuelta a una hora: «peri *la hora tercera*» (*Mateo* 20:3), es decir, hacia esa hora, sin más precisión.
 

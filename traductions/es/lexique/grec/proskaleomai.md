@@ -11,7 +11,7 @@
 
 ### Hacer venir a alguien junto a uno
 
-Un amo hace venir a su servidor, y el servidor tiene que responder de lo que ha hecho (*Mateo* 18:32). Llamar a alguien para que venga es (*proskaleomai* / προσκαλέομαι), de *pros*, «hacia», y *kaleō*, «llamar». La forma del verbo indica que quien llama lo hace para sí. Entre los griegos, así llama uno a alguien en su ayuda, y así cita un acusador a su adversario ante el tribunal.
+[[Le-roi-qui-regle-ses-comptes|Un amo]] hace venir a [[Le-serviteur-sans-pitie|su servidor]], y el servidor tiene que responder de lo que ha hecho (*Mateo* 18:32). Llamar a alguien para que venga es (*proskaleomai* / προσκαλέομαι), de *pros*, «hacia», y *kaleō*, «llamar». La forma del verbo indica que quien llama lo hace para sí. Entre los griegos, así llama uno a alguien en su ayuda, y así cita un acusador a su adversario ante el tribunal.
 
 ### Los Doce, la multitud, los ancianos
 

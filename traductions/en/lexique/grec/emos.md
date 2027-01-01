@@ -12,7 +12,7 @@
 
 Greek has two ways of saying “my”. The lighter one is *mou*, “of me”, a little word placed next to the noun. The other is (*emos* / ἐμός), an adjective: it agrees with the thing owned, and it weighs more. English “my” does not show the difference. Sometimes you have to say “mine”, or “my own”.
 
-You can hear it in the order of the words. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] compares himself to the bridegroom's friend, who rejoices to hear his voice: “*This joy*, *the* emē, *is now complete*” (*John* 3:29). Word for word, the Greek says: the joy, mine.
+You can hear it in the order of the words. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] compares himself to [[L-ami-de-l-epoux|the bridegroom's friend]], who rejoices to hear his voice: “*This joy*, *the* emē, *is now complete*” (*John* 3:29). Word for word, the Greek says: the joy, mine.
 
 ### A word of *John*
 
@@ -22,7 +22,7 @@ Further on, he speaks to the Father: “*all that is* ema *is yours, and what is
 
 ### With no noun beside it
 
-Alone, with the article, the word means what a person owns. In a parable, a father says to his elder son: “*all that is* ema *is yours*” (*Luke* 15:31). It can also mean living beings. The shepherd says of his sheep: “*I know the* ema, *and the* ema *know me*” (*John* 10:14).
+Alone, with the article, the word means what a person owns. In a parable, [[Le-pere-des-deux-fils|a father]] says to [[Le-fils-aine-qui-ne-veut-pas-entrer|his elder son]]: “*all that is* ema *is yours*” (*Luke* 15:31). It can also mean living beings. The shepherd says of his sheep: “*I know the* ema, *and the* ema *know me*” (*John* 10:14).
 
 ### Mine, or about me
 

@@ -10,7 +10,7 @@
 
 ### Las manos vacías
 
-Un amo envía a un esclavo a buscar su parte de la viña. Los viñadores lo agarran, lo golpean, «*y lo despacharon* kenon» (*Marcos* 12:3). Se vuelve sin nada. Es el primer sentido de (*kenos* / κενός): vacío, como una olla, una fosa o una mano. En el canto de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], son los ricos los que se van despedidos así (*Lucas* 1:53).
+[[Le-maitre-de-la-vigne-louee|Un amo]] envía a [[Le-premier-serviteur-envoye-aux-vignerons|un esclavo]] a buscar su parte de la viña. Los viñadores lo agarran, lo golpean, «*y lo despacharon* kenon» (*Marcos* 12:3). Se vuelve sin nada. Es el primer sentido de (*kenos* / κενός): vacío, como una olla, una fosa o una mano. En el canto de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], son los ricos los que se van despedidos así (*Lucas* 1:53).
 
 ### Lo que decía el hebreo
 

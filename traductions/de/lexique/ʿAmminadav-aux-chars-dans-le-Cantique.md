@@ -14,7 +14,7 @@
 
 ## Vielleicht niemand
 
-Die Frau des *Hohelieds* geht in den Nussgarten hinunter, um zu sehen, ob der Weinstock geblüht hat. Plötzlich sagt sie: „*Ich wusste es nicht; mein Verlangen hat mich gesetzt … die Wagen von ʿammī nādīv*“ (*Hoheslied* 6:12). Der Satz ist schwierig. Niemand ist sicher, ihn zu verstehen.
+[[La-Shulammit|Die Frau]] des *Hohelieds* geht in den Nussgarten hinunter, um zu sehen, ob der Weinstock geblüht hat. Plötzlich sagt sie: „*Ich wusste es nicht; mein Verlangen hat mich gesetzt … die Wagen von ʿammī nādīv*“ (*Hoheslied* 6:12). Der Satz ist schwierig. Niemand ist sicher, ihn zu verstehen.
 
 Manche lesen den Namen eines Mannes: die Wagen von ʿAmmīnādāv, einem Unbekannten, der für seine Gespanne berühmt war. Andere lesen zwei gewöhnliche Wörter: die Wagen meines Volkes, eines edlen Volkes. Der Text erlaubt beides. Falls es sich um einen Mann handelt, weiß man sonst nichts über ihn.
 

@@ -12,7 +12,7 @@
 
 (*Enatos* / ἔνατος) means “ninth”. Out of ten uses, nine speak of an hour. It is not nine in the morning: the hours of daylight are counted, and the ninth falls at about ==three in the afternoon==.
 
-The owner of a vineyard goes out several times in the day to hire workers. He goes out again “*at about the sixth* and the enatēn *hour*” (*Matthew* 20:5): around noon, then in the middle of the afternoon.
+[[Le-maitre-de-la-vigne-aux-ouvriers|The owner of a vineyard]] goes out several times in the day to hire workers. He goes out again “*at about the sixth* and the enatēn *hour*” (*Matthew* 20:5): around noon, then in the middle of the afternoon.
 
 ### The hour of prayer
 

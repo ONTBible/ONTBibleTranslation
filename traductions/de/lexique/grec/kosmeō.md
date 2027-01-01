@@ -16,7 +16,7 @@ Diesen ersten Sinn hat es, als die jungen Frauen mitten in der Nacht aufstehen: 
 
 ### Schmücken
 
-Von der Ordnung geht das Verb zum Schmuck über. Man schmückt die Gräber der **tsaddīqīm** (*Matthäus* 23:29). Der Tempel ist mit schönen Steinen und Weihgaben geschmückt (*Lukas* 21:5). Die neue Stadt kommt vom **shāmayim** herab, „*bereit wie eine Braut,* kekosmēmenēn *für ihren* **ʾīsh**“ (*Offenbarung* 21:2).
+Von der Ordnung geht das Verb zum Schmuck über. Man schmückt die Gräber der **tsaddīqīm** (*Matthäus* 23:29). Der Tempel ist mit schönen Steinen und Weihgaben geschmückt (*Lukas* 21:5). [[L-epouse-de-l-agneau|Die neue Stadt]] kommt vom **shāmayim** herab, „*bereit wie eine Braut,* kekosmēmenēn *für ihren* **ʾīsh**“ (*Offenbarung* 21:2).
 
 ### Anders schmücken
 

@@ -12,7 +12,7 @@ Shepherds are listening to a **malʾākh**, “*and* exaifnēs *there was with t
 
 *Eutheōs*, “at once”, ties an event to the one before. *Exaifnēs* cuts it loose. So it is with the light on the road to [[Dammeseq|Dammèsèq]]: it surrounds [[Shaʾul-de-Tarsos|Shāʾūl]] *exaifnēs*, in the story (*Acts of the Apostles* 9:3) and when he tells it himself (*Acts of the Apostles* 22:6). A father also says that a **řūaḥ** seizes his son, and that “exaifnēs” a cry is heard (*Luke* 9:39): the Greek does not say whether it comes from the **řūaḥ** or from the child.
 
-In the parable of the gatekeeper, the servants must stay awake, for the master of the house will come at an unknown hour: “*let him not come* exaifnēs *and find you asleep*” (*Mark* 13:36).
+In the parable of the [[Le-portier-qui-doit-veiller|gatekeeper]], the servants must stay awake, for [[L-homme-parti-en-voyage|the master of the house]] will come at an unknown hour: “*let him not come* exaifnēs *and find you asleep*” (*Mark* 13:36).
 
 ## How we know this
 

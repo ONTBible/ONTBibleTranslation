@@ -13,7 +13,7 @@ Kitharaspieler spielen zusammen, und es klingt rein. (*Sumfōneō* / συμφω�
 
 Vom Ohr geht das Verb auf alles über, was zueinander passt. Ein neues Stück Stoff „sumfōnēsei *nicht*“ mit dem alten Kleid, auf das man es setzt (*Lukas* 5:36). Die Worte der **nəvīʾīm**, sagt [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], „sumfōnousin“ mit dem, was [[Kefaʾ|Kéfāʾ]] gerade erzählt hat (*Apostelgeschichte* 15:15).
 
-Man wird sich auch über einen Preis einig. Der Herr des Weinbergs stellt Leute ein, „sumfōnēsas *mit den Arbeitern über einen Denar für den Tag*“ (*Matthäus* 20:2).
+Man wird sich auch über einen Preis einig. [[Le-maitre-de-la-vigne-aux-ouvriers|Der Herr des Weinbergs]] stellt Leute ein, „sumfōnēsas *mit den Arbeitern über einen Denar für den Tag*“ (*Matthäus* 20:2).
 
 Einigkeit kann gut oder schlecht sein. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verspricht: Wenn zwei von ihnen „sumfōnēsōsin *auf der Erde über irgendeine Sache, um die sie bitten*“, dann wird sie ihnen von seinem Vater zuteil (*Matthäus* 18:19). [[Kefaʾ|Kéfāʾ]] dagegen fragt [[Shappiraʾ|Shappīřāʾ]], die Frau von [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]]: „*Warum* sunefōnēthē *unter euch, die* **Řūaḥ** *des Herrn auf die Probe zu stellen?*“ (*Apostelgeschichte* 5:9).
 

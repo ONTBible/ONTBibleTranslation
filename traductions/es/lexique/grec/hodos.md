@@ -11,7 +11,7 @@
 
 ### El camino
 
-Un sembrador lanza el grano. Una parte cae «*a lo largo* del hodon», y los pájaros se la comen (*Mateo* 13:4). El (*hodos* / ὁδός) es ante todo eso: el camino, la ruta por donde se pasa. [[Bar-Timai|Bař-Tīmay]], un mendigo ciego, está sentado a la orilla (*Marcos* 10:46).
+[[Le-semeur|Un sembrador]] lanza el grano. Una parte cae «*a lo largo* del hodon», y los pájaros se la comen (*Mateo* 13:4). El (*hodos* / ὁδός) es ante todo eso: el camino, la ruta por donde se pasa. [[Bar-Timai|Bař-Tīmay]], un mendigo ciego, está sentado a la orilla (*Marcos* 10:46).
 
 La palabra dice también el trayecto. Los Doce no deben llevar nada «*para* el hodon», salvo un bastón (*Marcos* 6:8). Y con ella se cuentan las distancias: el [[Mont-des-Oliviers|monte de los Olivos]] está cerca de [[Yerushalayim|Yəřūshālayim]], «*a un* hodon *de shabbāth*» (*Hechos de los Apóstoles* 1:12).
 

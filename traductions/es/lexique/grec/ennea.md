@@ -8,7 +8,7 @@
 
 Diez leprosos quedaron curados, uno solo vuelve. «*¿No fueron purificados los diez? Y los* ennea, *¿dónde están?*», pregunta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Lucas* 17:17). La palabra (*ennea* / ἐννέα) es el número nueve. Nunca cambia de forma. El latín *novem*, de donde viene nuestro «nueve», es su primo.
 
-Los otros cuatro usos están en «noventa y nueve». Un pastor tiene cien animales y se le pierde uno: ¿«*no deja los noventa y* ennea *en el desierto*» para ir a buscarlo (*Lucas* 15:4)? ==Cada vez, uno solo queda frente a todos los demás.==
+Los otros cuatro usos están en «noventa y nueve». [[Le-berger-aux-cent-brebis|Un pastor]] tiene cien animales y se le pierde uno: ¿«*no deja los noventa y* ennea *en el desierto*» para ir a buscarlo (*Lucas* 15:4)? ==Cada vez, uno solo queda frente a todos los demás.==
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, 25 de los 28 usos comparados traducen (*téshaʿ* / תֵּשַׁע | *ennea* / ἐννέα), el mismo número. Un poeta griego escribe también «tres veces nueve» para decir mucho.
 

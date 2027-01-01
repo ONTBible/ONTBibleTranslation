@@ -12,7 +12,7 @@ One sentence sets a condition. The next one looks at the opposite case. To go fr
 
 Those who are sent greet a house: “*If a son of* **shālōm** *is there, your* **shālōm** *will rest on him; ei de* mēge, *it will come back to you*” (*Luke* 10:6).
 
-A vine grower asks for one more year for a fig tree that bears no fruit. “*And if it bears fruit in the future…*” The sentence is left hanging. Then comes: “*ei de* mēge, *you will cut it down*” (*Luke* 13:9).
+[[Le-vigneron-du-figuier|A vine grower]] asks for one more year for a fig tree that bears no fruit. “*And if it bears fruit in the future…*” The sentence is left hanging. Then comes: “*ei de* mēge, *you will cut it down*” (*Luke* 13:9).
 
 After a ban, the phrase announces what happens if you ignore it. No one puts new wine into old wineskins; “*ei de* mēge, *the new wine will burst the wineskins*” (*Luke* 5:37).
 

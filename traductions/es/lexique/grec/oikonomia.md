@@ -8,7 +8,7 @@
 
 ### El oficio del encargado
 
-Un encargado va a perder su puesto. «¿*Qué voy a hacer, si mi señor me quita la* oikonomian?» (*Lucas* 16:3). La (*oikonomia* / οἰκονομία) es ante todo eso: ==el manejo de una casa==, confiado a alguien que tendrá que rendir cuentas. Los griegos extendieron la palabra a la administración de una ciudad, y luego a todo arreglo bien ordenado. De ahí viene nuestra «economía».
+[[L-intendant-habile|Un encargado]] va a perder su puesto. «¿*Qué voy a hacer, si mi señor me quita la* oikonomian?» (*Lucas* 16:3). La (*oikonomia* / οἰκονομία) es ante todo eso: ==el manejo de una casa==, confiado a alguien que tendrá que rendir cuentas. Los griegos extendieron la palabra a la administración de una ciudad, y luego a todo arreglo bien ordenado. De ahí viene nuestra «economía».
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] se ve en esa posición. Si anuncia la buena noticia sin haberlo elegido, dice, «*es una* oikonomian *que me ha sido confiada*» (*1 Corintios* 9:17).
 

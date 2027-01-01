@@ -19,7 +19,7 @@ En otra escena sirve dos veces en la misma frase: «*¿De dónde sacaríamos, en
 
 Un precio: [[Kefaʾ|Kéfāʾ]] le pregunta a [[Shappiraʾ|Shappīřāʾ]] si el campo se vendió por «tosoutou», «tanto», y ella responde: «*Sí,* tosoutou» (*Hechos de los Apóstoles* 5:8). La suma no está escrita.
 
-Un tiempo: «¿Tosoutō *tiempo llevo con ustedes, y no me conoces,* [[Filippos-l-un-des-Douze|Filippos]]?» (*Juan* 14:9). El hijo mayor hace la misma cuenta ante su padre: «*hace* tosauta *años que te sirvo*» (*Lucas* 15:29).
+Un tiempo: «¿Tosoutō *tiempo llevo con ustedes, y no me conoces,* [[Filippos-l-un-des-Douze|Filippos]]?» (*Juan* 14:9). [[Le-fils-aine-qui-ne-veut-pas-entrer|El hijo mayor]] hace la misma cuenta ante [[Le-pere-des-deux-fils|su padre]]: «*hace* tosauta *años que te sirvo*» (*Lucas* 15:29).
 
 Una confianza: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se asombra de un centurión. «*En nadie en* [[Yisraʾel|YisřāʾÉl]] *he encontrado* tosautēn *confianza*» (*Mateo* 8:10).
 

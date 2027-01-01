@@ -16,7 +16,7 @@
 Er kommt ==nur ein einziges Mal== vor, und nicht wie jemand: wie ein Titel von [[Devorah|Dəvōřāh]]. *ʾishshāh nəvīʾāh, ʾéshèth Lappīdōth* — eine **ʾishshāh**, die **nāvīʾ** ist, *ʾéshèth Lappīdōth*. Und dieser Ausdruck ==lässt sich auf zwei Arten lesen==, die das Hebräische beide offenlässt:
 
 - *ʾéshèth* ist die verbundene Form von **ʾishshāh**, und *ʾéshèth X* bedeutet gewöhnlich ==die **ʾishshāh** von X== — so heißt es im selben Kapitel von [[Yaʿel|Yāʿél]], *ʾéshèth [[Ḥever-le-Qeni|Ḥèvèř]]*. Lappīdōth ist dann ==ihr **ʾīsh**==, und der Text sagt nichts weiter über ihn;
-- aber *ʾéshèth* bedeutet auch ==eine **ʾishshāh** von== einer bestimmten Eigenschaft — *ʾéshèth ḥayil*, die **ʾishshāh** der Kraft. *ʾéshèth Lappīdōth* wäre dann ==eine **ʾishshāh** der Fackeln==, eine **ʾishshāh** der Flamme.
+- aber *ʾéshèth* bedeutet auch ==eine **ʾishshāh** von== einer bestimmten Eigenschaft — **ʾéshèth** **ḥayil**, die **ʾishshāh** der Kraft. *ʾéshèth Lappīdōth* wäre dann ==eine **ʾishshāh** der Fackeln==, eine **ʾishshāh** der Flamme.
 
 Eine rabbinische Überlieferung hat einen dritten Weg gefunden: Sie macht aus Lappīdōth ==einen anderen Namen von [[Baraq|Bāřāq]]==, dessen **shém** *der Blitz* bedeutet — Fackeln und Blitz, das Feuer von unten und das Feuer von oben. ==Der Text stellt diese Verbindung nicht her==, und die ONT tut es nicht an seiner Stelle.
 

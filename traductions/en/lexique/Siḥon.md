@@ -39,7 +39,7 @@ Three hundred years later, the **mèlèkh** of [[ʿAmmon|ʿAmmōn]] claims it ba
 
 ## A name that is not forgotten
 
-He is almost always mentioned with [[ʿOg|ʿŌg]], the **mèlèkh** of the [[Bashan|Bāshān]], beaten just after him. The news of their defeat travels far. In [[Yeriḥo|Yəřīḥō]], [[Raḥav|Řāḥāv]] speaks of it to the two spies she is hiding (*Joshua* 2:10).
+He is almost always mentioned with [[ʿOg|ʿŌg]], the **mèlèkh** of the [[Bashan|Bāshān]], beaten just after him. The news of their defeat travels far. In [[Yeriḥo|Yəřīḥō]], [[Raḥav|Řāḥāv]] speaks of it to the [[Les-deux-espions-de-Yeriḥo|two spies]] she is hiding (*Joshua* 2:10).
 
 A psalm also sings of this victory. Every line in it ends with the same refrain: the **ḥèsèd** of **YHWH**, his faithfulness, lasts always (*Psalms* 136:19).
 

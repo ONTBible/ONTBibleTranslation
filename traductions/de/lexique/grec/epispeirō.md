@@ -11,7 +11,7 @@
 
 Das Feld ist schon besät. Jemand kommt vorbei und sät noch einmal, obendrauf: Das ist (*epispeirō* / ἐπισπείρω), aus *epi*, „auf“, und *speirō*, „säen“. Ein griechischer Bauer kann es zu seinem eigenen Nutzen tun, wenn er mit frischem Korn nachsät.
 
-Im Gleichnis ist es ein böser Streich. Ein Mann hat guten Samen auf sein Feld gesät. „*Während die Leute schliefen, kam sein Feind, und er* epespeiren zizania *mitten unter den Weizen, und er ging davon*“ (*Matthäus* 13:25). Die *zizania* sind ein Unkraut. Man sieht sie erst später, als der Weizen gewachsen ist und Frucht trägt.
+Im Gleichnis ist es ein böser Streich. [[Le-maitre-du-champ-aux-ivraies|Ein Mann]] hat guten Samen auf sein Feld gesät. „*Während die Leute schliefen, kam sein Feind, und er* epespeiren zizania *mitten unter den Weizen, und er ging davon*“ (*Matthäus* 13:25). Die *zizania* sind ein Unkraut. Man sieht sie erst später, als der Weizen gewachsen ist und Frucht trägt.
 
 ## Woher wir das wissen
 

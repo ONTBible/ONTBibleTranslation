@@ -12,7 +12,7 @@
 
 ### Die Arbeit und das, was dabei herauskommt
 
-Ein Mann geht auf Reisen. Er überlässt sein Haus seinen Knechten und gibt „*jedem sein* ergon“ (*Markus* 13:34): seine Aufgabe. Der (*ergon* / ἔργον) ist die Arbeit, die zu tun ist. Er ist auch die Tat, die getan ist, und sogar der Gegenstand, der dabei entsteht. Die Griechen nennen *erga* die bestellten Felder, das Gewebe der Frauen, eine Statue, eine Mauer.
+[[L-homme-parti-en-voyage|Ein Mann]] geht auf Reisen. Er überlässt sein Haus seinen Knechten und gibt „*jedem sein* ergon“ (*Markus* 13:34): seine Aufgabe. Der (*ergon* / ἔργον) ist die Arbeit, die zu tun ist. Er ist auch die Tat, die getan ist, und sogar der Gegenstand, der dabei entsteht. Die Griechen nennen *erga* die bestellten Felder, das Gewebe der Frauen, eine Statue, eine Mauer.
 
 Das Deutsche verteilt das alles auf „Arbeit“, „Tat“ und „Werk“. Wenn in den Übersetzungen „die Werke“ steht, denkt man schnell an Verdienste oder an Wohltätigkeit. ==Das griechische Wort ist einfacher: was man tut, und was davon bleibt.==
 

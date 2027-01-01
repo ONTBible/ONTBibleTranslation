@@ -11,7 +11,7 @@
 
 Ante una tarea, uno se lanza y otro se echa atrás. El segundo es (*oknēros* / ὀκνηρός), de la familia del verbo *okneō*, «vacilar». La palabra va de la timidez a la pereza, y no siempre es fácil decir en qué punto está uno.
 
-Un esclavo ha escondido en la tierra el dinero recibido. Su amo lo llama «*esclavo malo y* oknēre» (*Mateo* 25:26). «Perezoso», se traduce. Pero el hombre acaba de decir que tuvo miedo: ==los dos sentidos se tocan==.
+[[Le-serviteur-qui-enterre-son-talent|Un esclavo]] ha escondido en la tierra el dinero recibido. [[Le-maitre-des-talents|Su amo]] lo llama «*esclavo malo y* oknēre» (*Mateo* 25:26). «Perezoso», se traduce. Pero el hombre acaba de decir que tuvo miedo: ==los dos sentidos se tocan==.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] les pide a los de [[Rome|Rōmē]] que sean «*en el empeño, no* oknēroi» (*Romanos* 12:11).
 

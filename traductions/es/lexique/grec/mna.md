@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre de alta cuna se va lejos a recibir un reino. Antes de irse, les confía a diez servidores diez (*mna* / μνᾶ), y les dice: «*Hagan negocios mientras vuelvo*» (*Lucas* 19:13).
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Un hombre de alta cuna]] se va lejos a recibir un reino. Antes de irse, les confía a diez servidores diez (*mna* / μνᾶ), y les dice: «*Hagan negocios mientras vuelvo*» (*Lucas* 19:13).
 
 La *mna*, la mina, es un peso, y también ==una suma de dinero: cien dracmas==, entre los griegos de [[Athenai|Athēnai]].
 
@@ -16,7 +16,7 @@ Los griegos no inventaron este nombre, lo recibieron del mundo semítico. El heb
 
 ### En un paño
 
-Cuando vuelve el amo, una *mna* ha producido diez, otra cinco. El tercer servidor devuelve la suya tal cual: «*aquí está tu* mna, *que yo tenía guardada en un paño*» (*Lucas* 19:20).
+Cuando vuelve el amo, una *mna* ha producido diez, otra cinco. [[Le-serviteur-a-la-mine-dans-un-linge|El tercer servidor]] devuelve la suya tal cual: «*aquí está tu* mna, *que yo tenía guardada en un paño*» (*Lucas* 19:20).
 
 ## Cómo lo sabemos
 

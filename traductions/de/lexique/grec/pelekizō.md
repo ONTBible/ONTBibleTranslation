@@ -8,7 +8,7 @@
 
 Die Axt heißt *pelekus*. Das Verb, das man davon bildet, (*pelekizō* / πελεκίζω), sagt, was sie tut: Sie schlägt ab. Die Griechen verwendeten es vor allem für ==einen Kopf, der abgeschlagen wird==. „Enthaupten“ nennt das Ergebnis; das griechische Verb lässt das Werkzeug sehen.
 
-In einer Vision werden Throne aufgestellt. Der Mann, der sie erzählt, sieht auch „*die* **nèfèsh** *derer, die* pepelekismenōn *worden waren wegen des Zeugnisses von* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *und wegen des* **dāvāř** *von* **ʾĔlohīm**“ (*Offenbarung* 20:4). Der Vers spricht auch von denen, die das Tier nicht angebetet haben. Sie lebten, heißt es, und herrschten mit dem Gesalbten tausend Jahre lang.
+In einer Vision werden Throne aufgestellt. Der Mann, der sie erzählt, sieht auch „*die* **nèfèsh** *derer, die* pepelekismenōn *worden waren wegen des Zeugnisses von* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *und wegen des* **dāvāř** *von* **ʾĔlohīm**“ (*Offenbarung* 20:4). Der Vers spricht auch von denen, die [[Le-huitieme-roi-de-la-vision|das Tier]] nicht angebetet haben. Sie lebten, heißt es, und herrschten mit dem Gesalbten tausend Jahre lang.
 
 ## Woher wir das wissen
 

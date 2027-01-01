@@ -8,7 +8,7 @@
 
 El verbo está hecho de «a través» y de «lanzar». Se lanza una cosa al otro lado. Después se lanza a alguien contra otro: (*diaballō* / διαβάλλω) es enemistar a dos personas, arruinar la reputación de alguien, acusarlo. De la misma familia viene *diabolos*, el acusador.
 
-En una parábola, un hombre rico tiene un encargado, «*y a este lo* dieblēthē *ante él, como que malgastaba sus bienes*» (*Lucas* 16:1). Abbott-Smith oye en este verbo una acusación falsa o malintencionada. El relato no dice quién habló, ni si era verdad.
+En una parábola, [[Le-riche-a-l-intendant|un hombre rico]] tiene [[L-intendant-habile|un encargado]], «*y a este lo* dieblēthē *ante él, como que malgastaba sus bienes*» (*Lucas* 16:1). Abbott-Smith oye en este verbo una acusación falsa o malintencionada. El relato no dice quién habló, ni si era verdad.
 
 ## Cómo lo sabemos
 

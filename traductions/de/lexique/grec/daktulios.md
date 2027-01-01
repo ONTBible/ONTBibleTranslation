@@ -13,7 +13,7 @@ Der Ring hat seinen Namen vom Finger: *daktulos* ist der Finger, (*daktulios* / 
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt es an 19 von 24 verglichenen Stellen (*tabbaʿath* / טַבַּעַת | *daktulios* / δακτύλιος) wieder, „Ring“. Eine *tabbaʿath* zieht [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] von seiner Hand, um sie [[Yosef-fils-de-Yaʿaqov|Yōséf]] an die Hand zu stecken (*Genesis* 41:42).
 
-Im Gleichnis sagt der Vater zu seinen Dienern: „*Steckt ihm einen* daktulion *an die Hand*“ (*Lukas* 15:22). ==Eben hatte der Sohn gesagt, er sei nicht wert, sein Sohn zu heißen.==
+Im Gleichnis sagt [[Le-pere-des-deux-fils|der Vater]] zu seinen Dienern: „*Steckt ihm einen* daktulion *an die Hand*“ (*Lukas* 15:22). ==Eben hatte [[Le-fils-qui-part-au-loin|der Sohn]] gesagt, er sei nicht wert, sein Sohn zu heißen.==
 
 ## Woher wir das wissen
 

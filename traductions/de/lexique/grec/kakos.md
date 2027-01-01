@@ -18,7 +18,7 @@ Für „das Böse“ und „das Übel“ nimmt das Griechische dasselbe Adjektiv
 
 Da ist das Böse, das jemand getan hat. [[Pilatos]] fragt die Menge über [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Was hat er denn* kakon *getan?*“ (*Matthäus* 27:23).
 
-Und da ist das Übel, das man erleidet. Ein Gefängniswärter will sich töten; [[Shaʾul-de-Tarsos|Shāʾūl]] ruft ihm zu: „*Tu dir kein* kakon *an*“ (*Apostelgeschichte* 16:28). Später hängt sich ein Tier an die Hand von [[Shaʾul-de-Tarsos|Shāʾūl]]. Er schüttelt es ins Feuer und „*erlitt kein* kakon“ (*Apostelgeschichte* 28:5). In einer Erzählung von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat ein Armer voller Geschwüre in seinem Leben „*die* kaka“ bekommen und ein Reicher das Gute (*Lukas* 16:25). Da geht es um Unglück, nicht um Verfehlungen.
+Und da ist das Übel, das man erleidet. Ein Gefängniswärter will sich töten; [[Shaʾul-de-Tarsos|Shāʾūl]] ruft ihm zu: „*Tu dir kein* kakon *an*“ (*Apostelgeschichte* 16:28). Später hängt sich ein Tier an die Hand von [[Shaʾul-de-Tarsos|Shāʾūl]]. Er schüttelt es ins Feuer und „*erlitt kein* kakon“ (*Apostelgeschichte* 28:5). In einer Erzählung von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat ein Armer voller Geschwüre in seinem Leben „*die* kaka“ bekommen und [[Le-riche-a-la-porte-d-ʾElʿazar|ein Reicher]] das Gute (*Lukas* 16:25). Da geht es um Unglück, nicht um Verfehlungen.
 
 ### Der **řaʿ** dahinter
 

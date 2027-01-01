@@ -34,7 +34,7 @@ Anderswo wendet er das Verb auf sich selbst an: „*Nicht mehr ich* zō, *sonder
 
 ### Wiederkommen
 
-Ein Vater feiert ein Fest und erklärt dem älteren Sohn, warum: „*Dein Bruder hier war tot, und er* ezēsen“ (*Lukas* 15:32). Der Sohn hatte nie aufgehört zu atmen. ==Er war verloren, und man hat ihn wiedergefunden.==
+[[Le-pere-des-deux-fils|Ein Vater]] feiert ein Fest und erklärt [[Le-fils-aine-qui-ne-veut-pas-entrer|dem älteren Sohn]], warum: „*Dein Bruder hier war tot, und er* ezēsen“ (*Lukas* 15:32). [[Le-fils-qui-part-au-loin|Der Sohn]] hatte nie aufgehört zu atmen. ==Er war verloren, und man hat ihn wiedergefunden.==
 
 ## Woher wir das wissen
 

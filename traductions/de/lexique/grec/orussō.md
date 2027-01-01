@@ -12,9 +12,9 @@
 
 Man öffnet die Erde und macht ein Loch hinein, einen Graben, einen Kanal, einen Maulwurfsgang: (*orussō* / ὀρύσσω). Das Wort meint das Graben des Lochs ebenso wie das Ausgraben dessen, was im Boden steckt, eines Steins oder einer Pflanze.
 
-Zwei Gleichnisse verwenden es. Ein Mann pflanzt einen Weinberg, umgibt ihn mit einem Zaun, dann „ōruxen *er darin eine Kelter und baute einen Turm*“ (*Matthäus* 21:33). Bei [[Markos|Mařqūs]] gräbt er die Wanne aus, die unter der Kelter liegt (*Markus* 12:1).
+Zwei Gleichnisse verwenden es. [[Le-maitre-de-la-vigne-louee|Ein Mann]] pflanzt einen Weinberg, umgibt ihn mit einem Zaun, dann „ōruxen *er darin eine Kelter und baute einen Turm*“ (*Matthäus* 21:33). Bei [[Markos|Mařqūs]] gräbt er die Wanne aus, die unter der Kelter liegt (*Markus* 12:1).
 
-Im anderen Gleichnis hat ein Knecht nur ein einziges Talent bekommen. Er „*ging weg,* ōruxen *die Erde auf und versteckte das Geld seines Herrn*“ (*Matthäus* 25:18). Die beiden anderen haben ihres arbeiten lassen.
+Im anderen Gleichnis hat [[Le-serviteur-qui-enterre-son-talent|ein Knecht]] nur ein einziges Talent bekommen. Er „*ging weg,* ōruxen *die Erde auf und versteckte das Geld seines Herrn*“ (*Matthäus* 25:18). Die beiden anderen haben ihres arbeiten lassen.
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat nur fünf Stellen zum Vergleich. Drei geben *ḥāfař* wieder, das Verb für die Brunnen, die [[Yitsḥaq|Yitsḥāq]] nach seinem Vater wieder aufgräbt (*Genesis* 26:18).
 

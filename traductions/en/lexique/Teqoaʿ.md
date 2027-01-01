@@ -27,7 +27,7 @@ When [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] is driven out of [[Bet-ʾEl|Bét
 
 [[Yōʾāv]] wants [[Dāwid]] to call back his son [[ʾAvshālōm]], banished for killing his brother. He sends to Təqōaʿ for ==an **ʾishshāh** who has **ḥokhmāh**== (*2 Samuel* 14:2).
 
-She comes in mourning, without having put on scented oil, and tells the king a story: her two sons fought in the fields, one killed the other, and the clan now wants the survivor. ==They would put out the last ember I have left==, and would leave my **ʾīsh** neither **shém** nor remnant on the face of the **ʾădāmāh** (14:7).
+She comes in mourning, without having put on scented oil, and tells the king a story: her two sons fought in the fields, [[Le-fils-meurtrier-dans-le-recit-de-la-femme-de-Teqoaʿ|one]] killed [[Le-fils-tue-dans-le-recit-de-la-femme-de-Teqoaʿ|the other]], and the clan now wants the survivor. ==They would put out the last ember I have left==, and would leave [[Le-mari-dans-le-recit-de-la-femme-de-Teqoaʿ|my]] **ʾīsh** neither **shém** nor remnant on the face of the **ʾădāmāh** (14:7).
 
 The king promises his protection. Then she turns the story around toward him: ==why does the king not bring back the one he has banished?== (14:13). And she says a sentence about death: ==die, we will die==; we are like water spilled on the ground, which no one gathers up again. But **ʾĔlohīm** does not take away a **nèfèsh**: ==he forms thoughts so that the banished one does not stay banished far from him== (14:14).
 

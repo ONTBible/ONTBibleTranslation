@@ -10,7 +10,7 @@
 
 ### The number
 
-A thousand drachmas, a thousand horsemen, a thousand days: (*khilioi* / χίλιοι) is the number, and it agrees with whatever it counts. In the book of Revelation, a voice announces that its two witnesses will speak as **nəvīʾīm** for “khilias *two hundred and sixty days*” (*Revelation* 11:3).
+A thousand drachmas, a thousand horsemen, a thousand days: (*khilioi* / χίλιοι) is the number, and it agrees with whatever it counts. In the book of Revelation, a voice announces that [[Les-deux-temoins-de-la-vision|its two witnesses]] will speak as **nəvīʾīm** for “khilias *two hundred and sixty days*” (*Revelation* 11:3).
 
 Behind this word, the Septuagint, the Greek translation of the Hebrew Bible, nearly always has (*ʾèlèf* / אֶלֶף | *khilioi* / χίλιοι): 159 of the 166 uses compared.
 

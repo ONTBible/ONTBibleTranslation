@@ -12,7 +12,7 @@ Alle vier Stellen sprechen vom Teilen. Zuerst Brot: [[Yeshuaʿ-de-Natsrat|Yésh�
 
 Dann Besitz. Zu einem reichen Mann sagt er: „*Alles, was du hast, verkauf es und* diados *es an Arme*“ (*Lukas* 18:22). Die ersten Jünger legten den Erlös ihrer Äcker den **shəlīḥīm** zu Füßen, „*und man* diedideto *jedem so viel, wie er brauchte*“ (*Apostelgeschichte* 4:35).
 
-Schließlich Beute, in einem Bild: Ein Stärkerer besiegt den Starken, nimmt ihm die Waffen ab „*und* diadidōsin, *was er bei ihm erbeutet hat*“ (*Lukas* 11:22).
+Schließlich Beute, in einem Bild: Ein Stärkerer besiegt [[L-homme-fort-que-l-on-lie|den Starken]], nimmt ihm die Waffen ab „*und* diadidōsin, *was er bei ihm erbeutet hat*“ (*Lukas* 11:22).
 
 ## Woher wir das wissen
 

@@ -36,7 +36,7 @@ Los **sāřīm** de los [[Pelishtim|Pəlishtīm]], sus jefes, se niegan. Temen q
 
 ## Los dos esclavos de Shimʿī
 
-El nombre vuelve al principio del reinado de [[Shelomoh|Shəlomoh]]. Dos esclavos de un hombre llamado [[Shimʿi-fils-de-Geraʾ|Shimʿī]] huyen a [[Gat|Gath]], a casa de «ʾĀkhīsh, hijo de [[Maʿokh|Maʿăkhāh]]» (*1 Reyes* 2:39). [[Shimʿi-fils-de-Geraʾ|Shimʿī]] va a buscarlos. Había jurado no salir de [[Yerushalayim|Yəřūshālayim]], y ese viaje le cuesta la vida.
+El nombre vuelve al principio del reinado de [[Shelomoh|Shəlomoh]]. [[Les-deux-esclaves-de-Shimʿi|Dos esclavos]] de un hombre llamado [[Shimʿi-fils-de-Geraʾ|Shimʿī]] huyen a [[Gat|Gath]], a casa de «ʾĀkhīsh, hijo de [[Maʿokh|Maʿăkhāh]]» (*1 Reyes* 2:39). [[Shimʿi-fils-de-Geraʾ|Shimʿī]] va a buscarlos. Había jurado no salir de [[Yerushalayim|Yəřūshālayim]], y ese viaje le cuesta la vida.
 
 El ʾĀkhīsh de [[Dawid|Dāwid]] era «hijo de [[Maʿokh|Māʿōkh]]». Los dos nombres de padre se parecen, y todo el reinado de [[Dawid|Dāwid]] ha pasado entre los dos relatos. Es quizá el mismo hombre, ya viejo, u otro **mèlèkh** del mismo nombre. El texto no decide.
 

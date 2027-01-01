@@ -12,7 +12,7 @@ Un viajero se detiene y desata sus animales. El verbo *kataluō*, «desatar», d
 
 Dos veces es un cuarto dentro de una casa. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] manda preguntar al dueño del lugar: «*¿Dónde está el* kataluma *donde comeré la Pascua con mis discípulos?*» (*Lucas* 22:11). *Marcos* 14:14 trae la misma pregunta. En los dos relatos les mostrarán una habitación grande en el piso de arriba.
 
-La tercera vez es en el nacimiento. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] acuesta al niño en un pesebre, «*porque no había lugar para ellos en el* kataluma» (*Lucas* 2:7). Se suele traducir «posada» o «mesón». Es posible. Pero ==la palabra puede designar también el cuarto de huéspedes==, y para la posada del herido *Lucas* 10:34 usa otro nombre, *pandokheion*.
+La tercera vez es en el nacimiento. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] acuesta al niño en un pesebre, «*porque no había lugar para ellos en el* kataluma» (*Lucas* 2:7). Se suele traducir «posada» o «mesón». Es posible. Pero ==la palabra puede designar también el cuarto de huéspedes==, y para la posada del [[L-homme-blesse-sur-la-route-de-Yeriḥo|herido]] *Lucas* 10:34 usa otro nombre, *pandokheion*.
 
 ## Cómo lo sabemos
 

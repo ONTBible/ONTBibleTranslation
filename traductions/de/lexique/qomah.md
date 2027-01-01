@@ -19,7 +19,7 @@ Beim allerersten Mal geht es um einen Kasten, der schwimmen soll. „*Dreihunder
 
 **Qōmāh** (*qōmāh* / קוֹמָה) kommt von **qūm**, aufstehen, stehen. Auch **māqōm**, der Ort, kommt daher. Gemessen wird vom Boden nach oben: ==Die **qōmāh** ist die Größe dessen, was aufrecht steht==.
 
-Deshalb haben auch Menschen eine. Im *Hoheslied* sieht ein Mann die Frau an, die er liebt: „*Deine **qōmāh** gleicht der Palme*“ (*Hoheslied* 7:8 (7:7)).
+Deshalb haben auch Menschen eine. Im *Hoheslied* sieht [[Le-bien-aime-du-Cantique|ein Mann]] [[La-Shulammit|die Frau]] an, die er liebt: „*Deine **qōmāh** gleicht der Palme*“ (*Hoheslied* 7:8 (7:7)).
 
 ## Der Größte in der Familie
 

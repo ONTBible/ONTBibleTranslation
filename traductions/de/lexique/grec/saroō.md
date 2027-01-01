@@ -11,9 +11,9 @@
 
 Einmal durchfegen. Das Verb (*saroō* / σαρόω) ist die späte Form eines älteren Verbs, *sairō*. Es meint das Haus, das man sauber macht, und manchmal das, was der Besen wegträgt.
 
-Eine Frau hat zehn Drachmen und verliert eine. Was tut sie? Sie zündet eine Lampe an, „saroi *das Haus und sucht sorgfältig, bis sie sie findet*“ (*Lukas* 15:8).
+[[La-femme-aux-dix-drachmes|Eine Frau]] hat zehn Drachmen und verliert eine. Was tut sie? Sie zündet eine Lampe an, „saroi *das Haus und sucht sorgfältig, bis sie sie findet*“ (*Lukas* 15:8).
 
-Das andere gefegte Haus ist weniger beruhigend. Eine unreine **řūaḥ** ist aus einem Menschen herausgegangen. Sie findet keine Ruhe und beschließt, nach Hause zurückzukehren. Als sie wiederkommt, findet sie das Haus „*leer*, sesarōmenon *und aufgeräumt*“ (*Matthäus* 12:44). Sie holt sieben andere **řūaḥ**, schlimmer als sie selbst, und sie ziehen dort ein (*Matthäus* 12:45, wo das Verb nicht mehr steht).
+Das andere gefegte Haus ist weniger beruhigend. Eine unreine **řūaḥ** ist aus [[L-homme-ou-l-esprit-revient|einem Menschen]] herausgegangen. Sie findet keine Ruhe und beschließt, nach Hause zurückzukehren. Als sie wiederkommt, findet sie das Haus „*leer*, sesarōmenon *und aufgeräumt*“ (*Matthäus* 12:44). Sie holt sieben andere **řūaḥ**, schlimmer als sie selbst, und sie ziehen dort ein (*Matthäus* 12:45, wo das Verb nicht mehr steht).
 
 ## Woher wir das wissen
 

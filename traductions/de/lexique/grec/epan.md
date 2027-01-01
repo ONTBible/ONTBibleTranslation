@@ -12,7 +12,7 @@
 
 [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] schickt die Magier nach [[Beit-Leḥem|Béth Lèḥèm]], um das Kind zu suchen: „epan *ihr es gefunden habt, gebt mir Bescheid*“ (*Matthäus* 2:8). Erst müssen sie es finden, dann Bescheid geben.
 
-Die beiden anderen Stellen stehen im selben Kapitel bei *Lukas*. Jedes Mal stellt ein erstes „wenn“, *hotan*, eine Lage hin, und *epan* bringt ihr Gegenteil. Wenn ein starker Mann seinen Hof bewacht, ist sein Besitz in Frieden; „epan *ein Stärkerer über ihn kommt und ihn besiegt*“, nimmt er ihm seine Waffen weg (*Lukas* 11:22). Wenn das Auge einfach ist, ist der Körper im Licht; „epan *es schlecht ist, ist auch dein Körper in der Finsternis*“ (*Lukas* 11:34).
+Die beiden anderen Stellen stehen im selben Kapitel bei *Lukas*. Jedes Mal stellt ein erstes „wenn“, *hotan*, eine Lage hin, und *epan* bringt ihr Gegenteil. Wenn [[L-homme-fort-que-l-on-lie|ein starker Mann]] seinen Hof bewacht, ist sein Besitz in Frieden; „epan *ein Stärkerer über ihn kommt und ihn besiegt*“, nimmt er ihm seine Waffen weg (*Lukas* 11:22). Wenn das Auge einfach ist, ist der Körper im Licht; „epan *es schlecht ist, ist auch dein Körper in der Finsternis*“ (*Lukas* 11:34).
 
 ## Woher wir das wissen
 

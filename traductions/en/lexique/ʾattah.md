@@ -10,7 +10,7 @@
 
 ## “You, you are that man”
 
-A king is listening to a story. A rich man has taken a poor man's only ewe. The king flares up: that man deserves death!
+A king is listening to a story. [[Le-riche-de-Natan|A rich man]] has taken [[Le-pauvre-de-Natan|a poor man]]'s only ewe. The king flares up: that man deserves death!
 
 [[Natan-le-naviʾ|Nāthān]] answers: *ʾattāh hā-ʾīsh*.
 

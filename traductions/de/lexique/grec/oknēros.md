@@ -11,7 +11,7 @@
 
 Vor einer Aufgabe legt der eine los, der andere weicht zurück. Der zweite ist (*oknēros* / ὀκνηρός), verwandt mit dem Verb *okneō*, „zögern“. Das Wort reicht von der Schüchternheit bis zur Faulheit, und nicht immer lässt sich leicht sagen, wo man gerade ist.
 
-Ein Sklave hat das Geld, das er bekommen hatte, in der Erde versteckt. Sein Herr nennt ihn einen „*bösen und* oknēre *Sklaven*“ (*Matthäus* 25:26). „Faul“, übersetzt man. Aber der Mann hat gerade gesagt, dass er Angst hatte: ==Die beiden Bedeutungen berühren sich==.
+[[Le-serviteur-qui-enterre-son-talent|Ein Sklave]] hat das Geld, das er bekommen hatte, in der Erde versteckt. [[Le-maitre-des-talents|Sein Herr]] nennt ihn einen „*bösen und* oknēre *Sklaven*“ (*Matthäus* 25:26). „Faul“, übersetzt man. Aber der Mann hat gerade gesagt, dass er Angst hatte: ==Die beiden Bedeutungen berühren sich==.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] bittet die Leute in [[Rome|Rōmē]], „*im Eifer nicht* oknēroi“ zu sein (*Römer* 12:11).
 

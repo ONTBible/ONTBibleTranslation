@@ -10,7 +10,7 @@
 
 *Sfazō* heißt die Kehle durchschneiden. (*katasfazō* / κατασφάζω) setzt *kata* davor, und das führt die Tat bis zum Ende: niedermachen, abschlachten.
 
-Das Wort fällt am Schluss eines Gleichnisses. Ein Mann von hoher Geburt ist fortgegangen, um die Königswürde zu empfangen. Seine Mitbürger hassen ihn und haben ausrichten lassen, dass sie ihn nicht wollen. Er kommt als König zurück und befiehlt: „*Bringt sie her und* katasfaxate *sie vor meinen Augen*“ (*Lukas* 19:27). Mit diesem Befehl bricht die Erzählung ab. Ob er ausgeführt wurde, sagt sie nicht.
+Das Wort fällt am Schluss eines Gleichnisses. [[L-homme-bien-ne-qui-va-chercher-un-royaume|Ein Mann von hoher Geburt]] ist fortgegangen, um die Königswürde zu empfangen. Seine Mitbürger hassen ihn und haben ausrichten lassen, dass sie ihn nicht wollen. Er kommt als König zurück und befiehlt: „*Bringt sie her und* katasfaxate *sie vor meinen Augen*“ (*Lukas* 19:27). Mit diesem Befehl bricht die Erzählung ab. Ob er ausgeführt wurde, sagt sie nicht.
 
 ## Woher wir das wissen
 

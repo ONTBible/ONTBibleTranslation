@@ -10,7 +10,7 @@ To ask is *aiteō*. With *apo*, which here marks the return, (*apaiteō* / ἀπ
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] puts the two verbs in the same sentence: “*To whoever asks you, give; and from the one who takes what is yours, do not* apaitei” (*Luke* 6:30). The first verb is a simple request. The second demands what is one's own.
 
-The other use is in a parable. A rich man has just promised himself years of rest. **ʾĔlohīm** says to him: “*Fool, this very night, your* **nèfèsh**, *they* apaitousin *it from you*” (*Luke* 12:20). The verb is that of a loan being called in. The Greek says “they demand”, without saying who.
+The other use is in a parable. [[Le-riche-aux-greniers|A rich man]] has just promised himself years of rest. **ʾĔlohīm** says to him: “*Fool, this very night, your* **nèfèsh**, *they* apaitousin *it from you*” (*Luke* 12:20). The verb is that of a loan being called in. The Greek says “they demand”, without saying who.
 
 The Septuagint uses the word for debts: in the seventh year, the lender must not press his neighbour (*Deuteronomy* 15:2).
 

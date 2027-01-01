@@ -10,7 +10,7 @@
 
 Un cuero engrasado, un cuerpo que suda, un suelo que no está seco: los tres contienen la (*ikmas* / ἰκμάς), la humedad que la materia guarda dentro. Los griegos lo dijeron también del vino.
 
-La palabra solo aparece una vez, en la parábola del sembrador. Una parte del grano cae sobre la piedra. Brota igual, pero no aguanta: «*Después de brotar se secó, porque no tenía* ikmada» (*Lucas* 8:6).
+La palabra solo aparece una vez, en la parábola del [[Le-semeur|sembrador]]. Una parte del grano cae sobre la piedra. Brota igual, pero no aguanta: «*Después de brotar se secó, porque no tenía* ikmada» (*Lucas* 8:6).
 
 ## Cómo lo sabemos
 

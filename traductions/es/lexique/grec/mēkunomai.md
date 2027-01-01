@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-El grano está en la tierra. El hombre duerme, se levanta, de noche, de día, «*y la semilla germina y* mēkunētai, *sin que él mismo sepa cómo*» (*Marcos* 4:27).
+El grano está en la tierra. [[L-homme-qui-seme-et-qui-dort|El hombre]] duerme, se levanta, de noche, de día, «*y la semilla germina y* mēkunētai, *sin que él mismo sepa cómo*» (*Marcos* 4:27).
 
 El verbo (*mēkunomai* / μηκύνομαι) viene de *mēkos*, la longitud: «alargarse». Los griegos alargaban así un discurso, una vida o una sílaba. Aquí es el tallo el que se alarga. «Crecer» es exacto, pero el griego muestra en qué dirección.
 

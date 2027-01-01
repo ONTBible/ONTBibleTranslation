@@ -46,7 +46,7 @@ Der Mann ist in beiden Sätzen gleich stark. ==Anders ist nur, worauf er sich st
 
 ## „Ich, der gèvèř“
 
-In der Mitte der Klagelieder beginnt ein Mann zu sprechen: „*Ich, der* **gèvèř**, *der den* **ʿŏnī** *gesehen hat*“ (*ʾănī ha-gèvèř řāʾāh ʿŏnī* / אֲנִי הַגֶּבֶר רָאָה עֳנִי), Klagelieder 3:1. **ʿŎnī** ist das Gebeugtsein, die Last, unter der sich einer krümmt.
+In der Mitte der Klagelieder beginnt [[Le-gever-des-Lamentations|ein Mann]] zu sprechen: „*Ich, der* **gèvèř**, *der den* **ʿŏnī** *gesehen hat*“ (*ʾănī ha-gèvèř řāʾāh ʿŏnī* / אֲנִי הַגֶּבֶר רָאָה עֳנִי), Klagelieder 3:1. **ʿŎnī** ist das Gebeugtsein, die Last, unter der sich einer krümmt.
 
 Der Starke und das Gebeugtsein stehen im selben Satz. Das Gedicht, das damit beginnt, hat sechsundsechzig Verse, dreimal so viele wie jedes der vier anderen im Buch.
 

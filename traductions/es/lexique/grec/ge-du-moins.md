@@ -12,7 +12,7 @@
 
 (*ge* / γέ) es una palabra minúscula que se pega a la que la precede y la hace resaltar. En español lo haríamos con la voz, o escribiendo la palabra en cursiva. Cuando se traduce, es por «al menos», «por lo menos», «de verdad». Muchas veces no se traduce.
 
-Un hombre va a pedirle pan a su amigo en mitad de la noche. Este quizá no se levante por amistad, pero lo hará «*por,* ge, *su descaro*» (*Lucas* 11:8). ==La palabrita aparta la otra razón y se queda con esta.== [[Shaʾul-de-Tarsos|Shāʾūl]] escribe de igual manera: «*Si para otros no soy* **shālīaḥ**, *pero* ge *para ustedes lo soy*» (*1 Corintios* 9:2).
+[[L-ami-qui-demande-trois-pains|Un hombre]] va a pedirle pan a [[L-ami-deja-couche|su amigo]] en mitad de la noche. Este quizá no se levante por amistad, pero lo hará «*por,* ge, *su descaro*» (*Lucas* 11:8). ==La palabrita aparta la otra razón y se queda con esta.== [[Shaʾul-de-Tarsos|Shāʾūl]] escribe de igual manera: «*Si para otros no soy* **shālīaḥ**, *pero* ge *para ustedes lo soy*» (*1 Corintios* 9:2).
 
 ### En compañía
 

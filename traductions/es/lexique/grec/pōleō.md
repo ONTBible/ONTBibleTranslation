@@ -16,7 +16,7 @@ En griego, la palabra vale ya cuando se ofrece la mercancía. ==Ofrecer ya es *p
 
 ### Vender lo que se tiene
 
-La misma palabra vuelve cuando alguien se desprende de sus bienes. Un hombre descubre un tesoro escondido en un campo. De la alegría, «pōlei *todo lo que tiene y compra ese campo*» (*Mateo* 13:44).
+La misma palabra vuelve cuando alguien se desprende de sus bienes. [[L-homme-au-tresor-cache|Un hombre]] descubre un tesoro escondido en un campo. De la alegría, «pōlei *todo lo que tiene y compra ese campo*» (*Mateo* 13:44).
 
 A un hombre rico, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice: «pōlēson *todo lo que tienes y dáselo a los pobres*» (*Marcos* 10:21). En [[Yerushalayim|Yəřūshālayim]], los que tenían campos o casas los vendían y llevaban el precio (*Hechos de los Apóstoles* 4:34).
 

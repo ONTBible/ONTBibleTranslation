@@ -17,7 +17,7 @@ Im Griechischen ist das zuerst etwas Handfestes. Die (*thlipsis* / θλῖψις
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat diesem Nomen eine große Rolle gegeben. Von 91 verglichenen Stellen haben 48 (*tsāřāh* / צָרָה | *thlipsis* / θλῖψις), die Not. Sieben andere haben *tsař*, und dieses Wort meint ==die Enge und die Not zugleich==. Das griechische Wort für Druck traf genau.
 
-Auch im Neuen Testament spricht das Wort von Not. Als der Hunger [[Mitsrayim|Mitsřayim]] und [[Kenaʿan|Kənaʿan]] trifft, ist das eine „*große* thlipsis“ (*Apostelgeschichte* 7:11). Im Gleichnis vom Sämann nehmen manche das Wort auf, ohne Wurzeln zu haben: Kommt wegen dieses Wortes die *thlipsis*, dann fallen sie (*Markus* 4:17).
+Auch im Neuen Testament spricht das Wort von Not. Als der Hunger [[Mitsrayim|Mitsřayim]] und [[Kenaʿan|Kənaʿan]] trifft, ist das eine „*große* thlipsis“ (*Apostelgeschichte* 7:11). Im Gleichnis vom [[Le-semeur|Sämann]] nehmen manche das Wort auf, ohne Wurzeln zu haben: Kommt wegen dieses Wortes die *thlipsis*, dann fallen sie (*Markus* 4:17).
 
 ### Der Durchgang
 

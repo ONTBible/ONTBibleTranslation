@@ -14,7 +14,7 @@ It stretches across the north of Greece. It is from there that Alexander the Gre
 
 ## A man standing in the night
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] is at [[Troas|Trōas]], by the sea. Twice already, the road he wanted to take has closed. At night, he sees a man from Makedonia, standing, who begs him: “*Cross over into Makedonia, come to our help*” (*Acts of the Apostles* 16:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] is at [[Troas|Trōas]], by the sea. Twice already, the road he wanted to take has closed. At night, he sees [[Le-Makedon-vu-en-vision|a man]] from Makedonia, standing, who begs him: “*Cross over into Makedonia, come to our help*” (*Acts of the Apostles* 16:9).
 
 “*At once, we looked for a way to leave*” (*Acts of the Apostles* 16:10). ==It is here that the story begins to say “we”.== So the one who is telling it is on the journey.
 

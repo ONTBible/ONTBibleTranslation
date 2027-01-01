@@ -12,7 +12,7 @@
 
 Una viuda pobre echa dos moneditas en la caja de las ofrendas del Templo. Los demás han dado de lo que les sobra. Ella, «*de lo que le falta, echó todo lo que tenía, su* bion *entero*» (*Marcos* 12:44). El (*bios* / βίος) es a la vez la vida y con qué vivir.
 
-El español guarda este doble sentido en «ganarse la vida». Un padre reparte entre sus dos hijos «*el* bion» (*Lucas* 15:12): se trata de sus bienes. Una mujer enferma desde hacía doce años había gastado «*todo su* bion» en médicos (*Lucas* 8:43).
+El español guarda este doble sentido en «ganarse la vida». [[Le-pere-des-deux-fils|Un padre]] reparte entre sus dos hijos «*el* bion» (*Lucas* 15:12): se trata de sus bienes. Una mujer enferma desde hacía doce años había gastado «*todo su* bion» en médicos (*Lucas* 8:43).
 
 ### No es *zōē*
 

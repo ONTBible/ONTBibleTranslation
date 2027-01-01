@@ -8,7 +8,7 @@
 
 Un escudo, un casco, una coraza, unas grebas, una espada, una lanza: el equipo entero del soldado griego de a pie se llama (*panoplia* / πανοπλία). La palabra junta *pas*, «todo», y *hoplon*, «el arma». De ahí viene nuestra «panoplia», que puede ser solo una colección. ==La *panoplia* se lleva sobre el cuerpo, y no le falta nada.==
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de un hombre fuerte y armado que guarda su patio. Llega uno más fuerte, lo vence, «*le quita la* panoplian *en la que confiaba*» y reparte el botín (*Lucas* 11:22).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de [[L-homme-fort-que-l-on-lie|un hombre fuerte y armado]] que guarda su patio. Llega uno más fuerte, lo vence, «*le quita la* panoplian *en la que confiaba*» y reparte el botín (*Lucas* 11:22).
 
 La carta a los Efesios dice dos veces que hay que tomar «*la* panoplian» de **ʾĔlohīm** (*Efesios* 6:11 y 6:13). Después nombra las piezas: el cinturón, la coraza, el calzado, el escudo, el casco, la espada. La lanza no está en la lista. Y la meta se dice con un verbo sencillo, repetido: mantenerse en pie.
 

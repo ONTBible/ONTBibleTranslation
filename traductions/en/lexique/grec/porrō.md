@@ -8,7 +8,7 @@
 
 ## What the word says
 
-An army is coming, twice as large. The king who cannot face it does not wait until it arrives: “*while the other is still* porrō, *he sends a delegation*” (*Luke* 14:32). The word (*porrō* / πόρρω) means “far away”. It comes from *pro*, “in front”: among the Greeks, it first means “forward”, then “at a distance”.
+An army is coming, twice as large. [[Le-roi-qui-compte-ses-soldats|The king]] who cannot face it does not wait until it arrives: “*while the other is still* porrō, *he sends a delegation*” (*Luke* 14:32). The word (*porrō* / πόρρω) means “far away”. It comes from *pro*, “in front”: among the Greeks, it first means “forward”, then “at a distance”.
 
 The two other uses measure another kind of distance. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*This people honors me with the lips, but their* **lév** *stays* porrō, *far from me*” (*Mark* 7:6; likewise *Matthew* 15:8).
 

@@ -8,7 +8,7 @@
 
 Money leaves the purse, fire eats the wood: for Greek, it is a single verb, (*dapanaō* / δαπανάω). It speaks of spending, and also of ==what is consumed until nothing is left==.
 
-A woman who has been ill for twelve years has suffered a great deal at the hands of many doctors, “dapanēsasa *all that she had*”, having spent everything without getting better (*Mark* 5:26). A son who has gone far away has spent everything when a famine comes (*Luke* 15:14).
+A woman who has been ill for twelve years has suffered a great deal at the hands of many doctors, “dapanēsasa *all that she had*”, having spent everything without getting better (*Mark* 5:26). [[Le-fils-qui-part-au-loin|A son]] who has gone far away has spent everything when a famine comes (*Luke* 15:14).
 
 You can also spend for someone else. In [[Yerushalayim|Yəřūshālayim]], [[Shaʾul-de-Tarsos|Shāʾūl]] is asked to pay for four men bound by a vow, so that they can shave their heads (*Acts of the Apostles* 21:24). He himself pushes the verb as far as his own person. He writes to the people of [[Korinthos]]: “*As for me, very gladly I* dapanēsō, *and I will be spent to the very end*” (*2 Corinthians* 12:15).
 

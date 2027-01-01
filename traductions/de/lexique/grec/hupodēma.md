@@ -21,7 +21,7 @@ Eine Sohle unter dem Fuß und Riemen, die sie halten: Das ist der (*hupodēma* /
 
 Am Dornbusch sagt **YHWH** zu [[Mosheh|Moshèh]]: „*Löse den* hupodēma *von deinen Füßen, denn der Ort, auf dem du stehst, ist eine* **ʾèřèts** **qādōsh**“ (*Apostelgeschichte* 7:33). Der Vers greift *Exodus* 3:5 auf, wo im Hebräischen (*naʿal* / נַעַל | *hupodēma* / ὑπόδημα) steht. Dieses hebräische Wort findet sich auch in der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, am häufigsten unter *hupodēma*: an vier von sieben verglichenen Stellen, und das ist wenig.
 
-Der Sohn, der zu seinem Vater heimkehrt, bekommt dagegen etwas an die Füße: ein Gewand, einen Ring an die Hand „*und* hupodēmata *an die Füße*“ (*Lukas* 15:22).
+[[Le-fils-qui-part-au-loin|Der Sohn]], der zu [[Le-pere-des-deux-fils|seinem Vater]] heimkehrt, bekommt dagegen etwas an die Füße: ein Gewand, einen Ring an die Hand „*und* hupodēmata *an die Füße*“ (*Lukas* 15:22).
 
 Und die Jünger, die auf die Straßen geschickt werden, ziehen ohne *hupodēmata* los (*Lukas* 10:4). Später fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sie, ob ihnen etwas gefehlt hat. „*Nichts*“, sagen sie (*Lukas* 22:35).
 

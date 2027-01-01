@@ -20,7 +20,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, el lazo es casi ex
 
 ### Un día entero
 
-En una parábola, el dueño de una viña sale «*al mismo tiempo que* prōi» a contratar (*Mateo* 20:1). En [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] habla con sus visitantes del reinado de **ʾĔlohīm** «*desde* prōi *hasta la tarde*» (*Hechos de los Apóstoles* 28:23).
+En una parábola, [[Le-maitre-de-la-vigne-aux-ouvriers|el dueño de una viña]] sale «*al mismo tiempo que* prōi» a contratar (*Mateo* 20:1). En [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] habla con sus visitantes del reinado de **ʾĔlohīm** «*desde* prōi *hasta la tarde*» (*Hechos de los Apóstoles* 28:23).
 
 ## Cómo lo sabemos
 

@@ -21,7 +21,7 @@ Shimʿōn says nothing out loud. He thinks: “*If this man were a **nāvīʾ**,
 
 ## A question about two debts
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers what he has not said. “*Shimʿōn, I have something to say to you*” (*Luke* 7:40). A man had two debtors. One owed five hundred pieces of silver, the other fifty. Neither could pay, and he wiped out both debts. Which of them will love him more? “*The one, I suppose, for whom he wiped out more*”, says Shimʿōn (*Luke* 7:43). It is the right answer.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers what he has not said. “*Shimʿōn, I have something to say to you*” (*Luke* 7:40). [[Le-preteur-aux-deux-debiteurs|A man]] had two debtors. [[Le-debiteur-de-cinq-cents-deniers|One]] owed five hundred pieces of silver, [[Le-debiteur-de-cinquante-deniers|the other]] fifty. Neither could pay, and he wiped out both debts. Which of them will love him more? “*The one, I suppose, for whom he wiped out more*”, says Shimʿōn (*Luke* 7:43). It is the right answer.
 
 Then [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compares. Shimʿōn gave no water for his feet, she wet them with her tears. He did not kiss him, she has not stopped doing so. He did not pour oil on his head, she put perfume on his feet (*Luke* 7:44-46). We are not told what Shimʿōn thought of it.
 

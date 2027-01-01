@@ -24,7 +24,7 @@
 
 [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]（泽桦尔雅¯°）和 [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂）“*两个人在* **ʾĔlohīm**（艾˘罗熙¯姆）*面前都是* dikaioi”（*路加福音* 1:6）。[[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）也是，“*他是* dikaios（迪卡怡欧斯），*又不愿让她当众出丑*”：他想暗暗地和 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）分开（*马太福音* 1:19）。是因为他是 **tsaddīq**（察德迪¯刻）才这样做，还是尽管是这样的人也这样做？希腊文没有说。
 
-这个词也可以说一样合适的东西。有个葡萄园主答应工人：“*凡是* dikaion *的，我会给你们*”（*马太福音* 20:4）。
+这个词也可以说一样合适的东西。有个[[Le-maitre-de-la-vigne-aux-ouvriers|葡萄园主]]答应工人：“*凡是* dikaion *的，我会给你们*”（*马太福音* 20:4）。
 
 ### 要活下去的那一个
 

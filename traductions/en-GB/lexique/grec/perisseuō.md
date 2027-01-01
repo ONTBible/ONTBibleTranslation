@@ -17,7 +17,7 @@ A widow puts two coins in the collection box. The others, says [[Yeshuaʿ-de-Nat
 
 ### Someone who abounds
 
-The subject can be a person. A son who has gone far away is starving, and he remembers that at his father's house the workers “perisseuontai *in bread*” (*Luke* 15:17). [[Shaʾul-de-Tarsos|Shāʾūl]] has known both conditions: “*I know how to be brought low, I also know how to* perisseuein” (*Philippians* 4:12).
+The subject can be a person. [[Le-fils-qui-part-au-loin|A son]] who has gone far away is starving, and he remembers that at his father's house the workers “perisseuontai *in bread*” (*Luke* 15:17). [[Shaʾul-de-Tarsos|Shāʾūl]] has known both conditions: “*I know how to be brought low, I also know how to* perisseuein” (*Philippians* 4:12).
 
 It can mean going beyond others: “*if your* **tsədāqāh** *does not* perisseusē *more than that of the scribes and the* [[Farisaioi|Pəřūshīm]]” (*Matthew* 5:20).
 

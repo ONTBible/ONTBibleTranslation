@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-El hijo mayor no entra en la fiesta. Cuenta sus años de servicio y le dice a su padre: «*a mí nunca me diste un* erifon *para alegrarme con mis amigos*» (*Lucas* 15:29). Para su hermano mataron el ternero gordo. El (*erifos* / ἔριφος) es el cabrito, la cría de la cabra: un animal mucho más modesto.
+[[Le-fils-aine-qui-ne-veut-pas-entrer|El hijo mayor]] no entra en la fiesta. Cuenta sus años de servicio y le dice a [[Le-pere-des-deux-fils|su padre]]: «*a mí nunca me diste un* erifon *para alegrarme con mis amigos*» (*Lucas* 15:29). Para [[Le-fils-qui-part-au-loin|su hermano]] mataron el ternero gordo. El (*erifos* / ἔριφος) es el cabrito, la cría de la cabra: un animal mucho más modesto.
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, se han comparado 22 usos. Nueve veces el hebreo tiene (*gədī* / גְּדִי | *erifos* / ἔριφος), el cabrito, y nueve veces *ʿéz* (עֵז), la cabra. El griego sirve, pues, a veces para la especie entera.
 

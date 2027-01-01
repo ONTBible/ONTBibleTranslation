@@ -21,7 +21,7 @@ La Biblia hebrea da este **shém** a ==muchos hombres==: porteros, [[Lewi|Ləwiy
 
 Habla ==el segundo año de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]==, en el octavo mes, dos meses después de [[Ḥaggai|Ḥaggay]], para que la casa de **YHWH** sea reconstruida (*Zacarías* 1:1; *Esdras* 5:1). A los dos se los nombra juntos, y la obra avanza ==por la palabra de [[Ḥaggai|Ḥaggay]] y de ZəkhařYāh== (*Esdras* 6:14).
 
-Sus primeras palabras llaman a volver: «*vuelvan a mí, y yo volveré a ustedes*» (*Zacarías* 1:3). Luego vienen ==visiones de noche==: «*he visto esta noche*» — un hombre a caballo entre los mirtos, unos cuernos, unos herreros, un hombre con el cordel que quiere medir [[Yerushalayim|Yəřūshālayim]] (*Zacarías* 1-2). Y cada vez alguien se las explica: ==el **malʾākh** que habla en mí== (*Zacarías* 1:9).
+Sus primeras palabras llaman a volver: «*vuelvan a mí, y yo volveré a ustedes*» (*Zacarías* 1:3). Luego vienen ==visiones de noche==: «*he visto esta noche*» — un hombre a caballo entre los mirtos, unos cuernos, unos herreros, [[L-homme-au-cordeau|un hombre con el cordel]] que quiere medir [[Yerushalayim|Yəřūshālayim]] (*Zacarías* 1-2). Y cada vez alguien se las explica: ==el **malʾākh** que habla en mí== (*Zacarías* 1:9).
 
 Ve al **kohén gādōl** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] de pie delante del **malʾākh** de **YHWH**, con ropa sucia, ==y a **ha-sātān** de pie a su derecha para acusarlo== (*Zacarías* 3:1). Le quitan esa ropa y le dan otra limpia.
 

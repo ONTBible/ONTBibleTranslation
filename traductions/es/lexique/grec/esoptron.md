@@ -12,7 +12,7 @@
 
 Uno busca en él su cara: el (*esoptron* / ἔσοπτρον) es el espejo. El nombre está hecho con «hacia» y con una raíz que significa «ver».
 
-Dos cartas se sirven de él, y cada una mira otra cosa. En [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], el que escucha la palabra sin ponerla en práctica se parece a un hombre «*que observa el rostro con que nació en un* esoptrō» (*Santiago* 1:23). Se va, y enseguida se le olvida cómo era.
+Dos cartas se sirven de él, y cada una mira otra cosa. En [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], el que escucha la palabra sin ponerla en práctica se parece a [[L-homme-au-miroir|un hombre]] «*que observa el rostro con que nació en un* esoptrō» (*Santiago* 1:23). Se va, y enseguida se le olvida cómo era.
 
 En [[Shaʾul-de-Tarsos|Shāʾūl]], es la vista misma la que está limitada: «*Pues ahora vemos a través de un* esoptrou, *en enigma; pero entonces, cara a cara*» (*1 Corintios* 13:12). Añade: «*ahora conozco en parte*».
 

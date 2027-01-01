@@ -12,7 +12,7 @@
 
 ### What opens and shuts
 
-“*The* thura *is already shut, and my little children are in bed with me*”, answers a man who is disturbed at night (*Luke* 11:7). The (*thura* / θύρα) is the door of a house, a room, a prison, a tomb.
+“*The* thura *is already shut, and my little children are in bed with me*”, answers [[L-ami-deja-couche|a man who is disturbed at night]] (*Luke* 11:7). The (*thura* / θύρα) is the door of a house, a room, a prison, a tomb.
 
 ### The opening and the panel
 

@@ -10,7 +10,7 @@
 
 ### Taking a wife
 
-A guest sends his excuses: “*I have* egēma *a wife, and because of that I cannot come*” (*Luke* 14:20). In Greek, (*gameō* / γαμέω) was first said of the man: to take a wife into his home. For her, another form of the verb was used, “to give herself in marriage”. One Greek author has fun with this when he speaks of a husband ruled by his wife: he did not marry, he says, ==he got himself married==.
+[[L-invite-qui-vient-de-se-marier|A guest]] sends his excuses: “*I have* egēma *a wife, and because of that I cannot come*” (*Luke* 14:20). In Greek, (*gameō* / γαμέω) was first said of the man: to take a wife into his home. For her, another form of the verb was used, “to give herself in marriage”. One Greek author has fun with this when he speaks of a husband ruled by his wife: he did not marry, he says, ==he got himself married==.
 
 ### She does it too
 

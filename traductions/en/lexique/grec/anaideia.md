@@ -6,11 +6,11 @@
 
 ## What the word says
 
-It is midnight. A man knocks at his friend's house and asks for three loaves. The door is shut, the children are in bed. “*Even if he does not get up and give them to him because he is his friend, because of his* anaideia *at least he will wake up and give him everything he needs*” (*Luke* 11:8).
+It is midnight. [[L-ami-qui-demande-trois-pains|A man]] goes to [[L-ami-deja-couche|his friend]]'s house and asks for three loaves. The door is shut, the children are in bed. “*Even if he does not get up and give them to him because he is his friend, because of his* anaideia *at least he will wake up and give him everything he needs*” (*Luke* 11:8).
 
 (*Anaideia* / ἀναίδεια) is ==the absence of shame==. The word denies *aidōs*, the restraint that keeps you from going too far. In Greek, it is a reproach. Many translations soften it into “persistence”.
 
-The sentence says “his” without telling us whose. People usually think of the one who knocks and who dares. Yet the grammar leaves room for the sleeper.
+The sentence says “his” without telling us whose. People usually think of the one who comes and who dares. Yet the grammar leaves room for the sleeper.
 
 ## How we know this
 

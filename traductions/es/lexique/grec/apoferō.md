@@ -12,7 +12,7 @@ Un viento empuja un barco fuera de su ruta. Una enfermedad se lleva a alguien. A
 
 Lo que se lleva puede ser una cosa. [[Shaʾul-de-Tarsos|Shāʾūl]] enviará a unos hombres elegidos a «apenenkein *el favor de ustedes a* [[Yerushalayim|Yəřūshālayim]]» (*1 Corintios* 16:3); ese favor es el dinero puesto aparte.
 
-Puede ser una persona. A [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], atado, se lo llevan y lo entregan a [[Pilatos]] (*Marcos* 15:1). En un relato de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un pobre muere, y es «*llevado por los* **malʾākhīm** *al seno de* [[ʾAvraham|ʾAvřāhām]]» (*Lucas* 16:22). Del rico, la misma frase dice solo que murió y fue sepultado.
+Puede ser una persona. A [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], atado, se lo llevan y lo entregan a [[Pilatos]] (*Marcos* 15:1). En un relato de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un pobre muere, y es «*llevado por los* **malʾākhīm** *al seno de* [[ʾAvraham|ʾAvřāhām]]» (*Lucas* 16:22). Del [[Le-riche-a-la-porte-d-ʾElʿazar|rico]], la misma frase dice solo que murió y fue sepultado.
 
 En el *Apocalipsis*, un **malʾākh** se lleva así al que ve, «*en* **řūaḥ**», una vez hacia un desierto (17:3), otra a un monte grande y alto (21:10).
 

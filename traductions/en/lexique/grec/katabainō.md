@@ -30,7 +30,7 @@ In [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]
 
 At the cross, they dare him: “come down *from the cross*” (*Matthew* 27:40).
 
-At the end of *Revelation*, a whole city comes down, a new [[Yerushalayim|Yəřūshālayim]], “*made ready like a bride*” (*Revelation* 21:2).
+At the end of *Revelation*, [[L-epouse-de-l-agneau|a whole city]] comes down, a new [[Yerushalayim|Yəřūshālayim]], “*made ready like a bride*” (*Revelation* 21:2).
 
 ## How we know this
 

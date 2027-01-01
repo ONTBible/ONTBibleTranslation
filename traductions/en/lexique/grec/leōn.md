@@ -14,7 +14,7 @@ He roars, he prowls, he looks for someone to swallow. This is how the first lett
 
 ### The lion of Yəhūdāh
 
-An elder announces the victory of the “leōn *of the tribe of* [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]” (*Revelation* 5:5). The next verse shows a lamb, standing. The title recalls the words of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] to his son: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] is “*a lion's cub*” (*Genesis* 49:9).
+[[L-ancien-qui-explique-la-vision|An elder]] announces the victory of the “leōn *of the tribe of* [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]” (*Revelation* 5:5). The next verse shows a lamb, standing. The title recalls the words of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] to his son: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] is “*a lion's cub*” (*Genesis* 49:9).
 
 The Hebrew of that verse says (*ʾařyéh* / אַרְיֵה | *leōn* / λέων). The Septuagint, the Greek translation of the Hebrew Bible, has this word or its short form beneath *leōn* 59 times out of 77 uses compared. ==Hebrew has several names for the lion==: *kəfīř*, 13 times, receives the same Greek word.
 

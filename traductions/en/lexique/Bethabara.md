@@ -21,14 +21,14 @@ But the village known by this name, [[Beit-Anyah|Béth-ʿAnyāh]], is very close
 
 ## A place people were shown
 
-In the 4th century, Eusebius writes that the place is pointed out, and that brothers still come to plunge into the water there. Two centuries later, a mosaic map at Madaba has the name of Bēthabara near the river, on the west side.
+In the 4th century, Eusebius writes that the place is pointed out, and that brothers still come to plunge into the water there. Two centuries later, a mosaic map at [[Medevaʾ|Madaba]] has the name of Bēthabara near the river, on the west side.
 
 ## How we know this
 
 - [*SBL Greek New Testament*](https://sblgnt.com/), 2010, *John* 1:28 — the Greek text has *Bēthania*, Béth-ʿAnyāh.
 - [“Bethabara”, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/bethabara.html): the meaning of the name, the part played by Origen, and the old manuscripts that have Béth-ʿAnyāh.
 - Eusebius of Caesarea, [*Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), 4th century, under the name *Bēthaabara*: the place people were shown, and those who plunge into the water there.
-- [“Al-Maghtas”, English *Wikipedia*](https://en.wikipedia.org/wiki/Al-Maghtas): Origen's suggestion and the Madaba map.
+- [“Al-Maghtas”, English *Wikipedia*](https://en.wikipedia.org/wiki/Al-Maghtas): Origen's suggestion and the [[Medevaʾ|Madaba]] map.
 
 ## Source
 

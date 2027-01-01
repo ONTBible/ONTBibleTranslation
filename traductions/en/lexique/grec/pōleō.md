@@ -16,7 +16,7 @@ So “those who sell” are the merchants. In the Temple, [[Yeshuaʿ-de-Natsrat|
 
 ### Selling what you have
 
-The same word comes back when someone parts with what he owns. A man discovers a treasure hidden in a field. In his joy, he “pōlei *everything he has and buys that field*” (*Matthew* 13:44).
+The same word comes back when someone parts with what he owns. [[L-homme-au-tresor-cache|A man]] discovers a treasure hidden in a field. In his joy, he “pōlei *everything he has and buys that field*” (*Matthew* 13:44).
 
 To a rich man, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “*everything you have,* pōlēson *it and give to the poor*” (*Mark* 10:21). In [[Yerushalayim|Yəřūshālayim]], those who owned fields or houses sold them and brought the money from the sale (*Acts of the Apostles* 4:34).
 

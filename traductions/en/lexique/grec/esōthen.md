@@ -12,7 +12,7 @@
 
 ### A voice behind the door
 
-In the middle of the night, a man comes to borrow three loaves of bread. His friend answers “esōthen”: “*Do not bother me; the door is already shut*” (*Luke* 11:7).
+In the middle of the night, [[L-ami-qui-demande-trois-pains|a man]] comes to borrow three loaves of bread. [[L-ami-deja-couche|His friend]] answers “esōthen”: “*Do not bother me; the door is already shut*” (*Luke* 11:7).
 
 (*esōthen* / ἔσωθεν) adds to *esō*, “inside”, an ending that marks the starting point: ==from inside==. The voice comes from within. But the word also says, with no movement, “on the inside”.
 

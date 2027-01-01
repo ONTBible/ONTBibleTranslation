@@ -6,7 +6,7 @@
 
 ## What the word says
 
-A woman is giving birth, and she cries out. This is the scene in Revelation: “*she is pregnant, and she cries out,* ōdinousa *and in torment to give birth*” (*Revelation* 12:2). The verb (*ōdinō* / ὠδίνω) speaks of that painful labour. The Greeks extend it to any great distress, and to a thought that is trying to be born.
+[[La-femme-vetue-du-soleil|A woman]] is giving birth, and she cries out. This is the scene in Revelation: “*she is pregnant, and she cries out,* ōdinousa *and in torment to give birth*” (*Revelation* 12:2). The verb (*ōdinō* / ὠδίνω) speaks of that painful labour. The Greeks extend it to any great distress, and to a thought that is trying to be born.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] takes it for himself. He writes to the people of [[Galatia]]: “*my children, for whom once again I* ōdinō, *until the Anointed One is formed in you*” (*Galatians* 4:19). ==A man says that he is in labour==, and for the second time.
 

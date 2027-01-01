@@ -15,7 +15,7 @@ You set a vase on the ground, you bring a boat to shore, you post guards. The ve
 
 ### Giving a responsibility
 
-Most often, the place is a responsibility. A master puts a slave in charge of his household “*to give them their food at the right time*” (*Matthew* 24:45). [[Titos]] must appoint elders, town by town, in [[Krete|Krētē]] (*Titus* 1:5).
+Most often, the place is a responsibility. A master puts [[Le-serviteur-sage-ou-mauvais|a slave]] in charge of his household “*to give them their food at the right time*” (*Matthew* 24:45). [[Titos]] must appoint elders, town by town, in [[Krete|Krētē]] (*Titus* 1:5).
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it 13 times out of 44 for *pāqad*, “to count, to put someone in charge of a task”, and 11 times for *sīm*, “to place”. It is *sīm* that you hear when one of his brothers pushes [[Mosheh|Moshèh]] away: “*who* katestēsen *you leader and judge over us?*” (*Acts of the Apostles* 7:27, from *Exodus* 2:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers in almost the same words a man who asks him to settle an inheritance (*Luke* 12:14).
 

@@ -15,7 +15,7 @@
 
 ## Ein Tor in einem Liebeslied
 
-Ein Mann beschreibt die Frau, die er liebt. Er vergleicht sie mit Orten des Landes. Bei den Augen heißt es: „*Deine Augen sind Teiche in [[Ḥeshbon|Ḥèshbōn]], beim Tor von Bath-Řabbīm*“ (*Hoheslied* 7:5 (7:4)).
+[[Le-bien-aime-du-Cantique|Ein Mann]] beschreibt [[La-Shulammit|die Frau, die er liebt]]. Er vergleicht sie mit Orten des Landes. Bei den Augen heißt es: „*Deine Augen sind Teiche in [[Ḥeshbon|Ḥèshbōn]], beim Tor von Bath-Řabbīm*“ (*Hoheslied* 7:5 (7:4)).
 
 Durch das Tor einer Stadt kommen alle. Dort wird geredet, verkauft und Recht gesprochen. ==Neben all diesem Lärm liegt das stille Wasser der Teiche.==
 

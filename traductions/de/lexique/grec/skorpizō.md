@@ -11,7 +11,7 @@
 
 Eine Herde war beisammen. Der Wolf kommt, und die Tiere laufen nach allen Seiten davon: Das ist (*skorpizō* / σκορπίζω), auseinandertreiben, zerstreuen. Das Verb stammt aus dem Ionischen, einer der Formen des Griechischen, und ging dann in die Alltagssprache über.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] stellt den Hirten dem bezahlten Arbeiter gegenüber. Der sieht den Wolf kommen und läuft davon, „*und der Wolf reißt sie und* skorpizei *sie*“ (*Johannes* 10:12). Später kündigt er den Seinen dasselbe an: Die Stunde kommt, „*dass ihr* skorpisthēte, *jeder zu sich nach Hause*“ (*Johannes* 16:32).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] stellt den Hirten [[Le-mercenaire-qui-fuit-le-loup|dem bezahlten Arbeiter]] gegenüber. Der sieht den Wolf kommen und läuft davon, „*und der Wolf reißt sie und* skorpizei *sie*“ (*Johannes* 10:12). Später kündigt er den Seinen dasselbe an: Die Stunde kommt, „*dass ihr* skorpisthēte, *jeder zu sich nach Hause*“ (*Johannes* 16:32).
 
 Das Gegenteil ist *sunagō*, sammeln: „*Wer nicht mit mir sammelt, der* skorpizei“ (*Matthäus* 12:30).
 

@@ -10,7 +10,7 @@
 
 ## One
 
-It is the number one. Hebrew uses it 970 times, and most often without mystery: one day, one man, one town. The law requires two or three witnesses, and not “*the mouth of one witness*”, *ʾèḥād* (Deuteronomy 17:6). A poor man has “*only one little ewe*” (2 Samuel 12:3; here the word is *ʾaḥath*, the feminine).
+It is the number one. Hebrew uses it 970 times, and most often without mystery: one day, one man, one town. The law requires two or three witnesses, and not “*the mouth of one witness*”, *ʾèḥād* (Deuteronomy 17:6). [[Le-pauvre-de-Natan|A poor man]] has “*only one little ewe*” (2 Samuel 12:3; here the word is *ʾaḥath*, the feminine).
 
 So the word can mean “only one”. But it also has a more surprising use, and the ONT keeps it in Hebrew for this one.
 

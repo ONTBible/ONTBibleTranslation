@@ -15,7 +15,7 @@
 
 Muy lejos al septentrión, donde Siria toca hoy Turquía, una montaña se alza a orillas del mar. Las tormentas se juntan allí. La gente de Ugarit, una ciudad a unos treinta kilómetros, la llamaba Tsapunu. En sus relatos, el dios de la tormenta, [[Baʿal]], tenía allí su palacio.
 
-La Biblia conoce esa idea de una montaña de los dioses. *Isaías* hace hablar al **mèlèkh** de [[Bavel|Bāvèl]], un rey que se cree por encima de todo: «*Me sentaré en la montaña de la asamblea, en los confines del* tsāfōn» (*Isaías* 14:13). Un salmo da esas mismas palabras, «*los confines del* tsāfōn», a [[Tsiyyon|Tsiyyōn]], la colina de **YHWH** (*Salmos* 48:3 (48:2)).
+La Biblia conoce esa idea de una montaña de los dioses. *Isaías* hace hablar al **mèlèkh** de [[Bavel|Bāvèl]], [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|un rey]] que se cree por encima de todo: «*Me sentaré en la montaña de la asamblea, en los confines del* tsāfōn» (*Isaías* 14:13). Un salmo da esas mismas palabras, «*los confines del* tsāfōn», a [[Tsiyyon|Tsiyyōn]], la colina de **YHWH** (*Salmos* 48:3 (48:2)).
 
 ## La ciudad
 

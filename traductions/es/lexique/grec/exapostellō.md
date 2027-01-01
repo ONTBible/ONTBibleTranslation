@@ -10,7 +10,7 @@
 
 ### Despedir
 
-Un dueño manda a un servidor a buscar su parte de la cosecha. Los viñadores lo golpean y lo «exapesteilan *con las manos vacías*» (*Lucas* 20:10). En ese versículo, el dueño «envía», *apostellō*; los viñadores, en cambio, lo echan de vuelta: (*exapostellō* / ἐξαποστέλλω), con *ex*, «fuera de», añadido.
+[[Le-maitre-de-la-vigne-louee|Un dueño]] manda a [[Le-premier-serviteur-envoye-aux-vignerons|un servidor]] a buscar su parte de la cosecha. Los viñadores lo golpean y lo «exapesteilan *con las manos vacías*» (*Lucas* 20:10). En ese versículo, el dueño «envía», *apostellō*; los viñadores, en cambio, lo echan de vuelta: (*exapostellō* / ἐξαποστέλλω), con *ex*, «fuera de», añadido.
 
 Los griegos lo dicen de un preso al que sueltan, de una mujer a la que repudian, de un embajador al que hacen partir. Un canto de *Lucas* dice de **ʾĔlohīm**: «*a los ricos los* exapesteilen *vacíos*» (*Lucas* 1:53).
 

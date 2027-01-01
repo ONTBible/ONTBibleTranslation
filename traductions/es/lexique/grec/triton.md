@@ -9,9 +9,9 @@
 
 ## Lo que dice la palabra
 
-Dos esclavos ya han vuelto de la viña con las manos vacías, golpeados. El amo «*envió todavía a un* triton» (*Lucas* 20:12). La palabra (*triton* / τρίτον) es una forma de *tritos*, «tercero», usada sola, sin el nombre «esclavo».
+Dos esclavos ya han vuelto de la viña con las manos vacías, golpeados. [[Le-maitre-de-la-vigne-louee|El amo]] «*envió todavía a un* triton» (*Lucas* 20:12). La palabra (*triton* / τρίτον) es una forma de *tritos*, «tercero», usada sola, sin el nombre «esclavo».
 
-La misma forma puede significar «una tercera vez» (*Lucas* 23:22). Aquí lo decide lo que sigue: «*también a este*», los viñadores lo hieren y lo echan. Se habla, pues, de un hombre.
+La misma forma puede significar «una tercera vez» (*Lucas* 23:22). Aquí lo decide lo que sigue: «*también a este*», los viñadores lo hieren y lo echan. Se habla, pues, de [[Le-troisieme-serviteur-envoye-aux-vignerons|un hombre]].
 
 ## Cómo lo sabemos
 

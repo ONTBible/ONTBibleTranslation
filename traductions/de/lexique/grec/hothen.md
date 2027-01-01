@@ -12,7 +12,7 @@
 
 ### Von wo man kommt
 
-Eine unreine **řūaḥ** hat einen Menschen verlassen. Sie findet keine Ruhe und sagt sich: „*Ich kehre in mein Haus zurück,* hothen *ich weggegangen bin*“ (*Matthäus* 12:44). (*hothen* / ὅθεν) bedeutet „von wo“. Es besteht aus *hos*, „der“, und einer Endung, *-then*, die den Ausgangspunkt anzeigt.
+Eine unreine **řūaḥ** hat [[L-homme-ou-l-esprit-revient|einen Menschen]] verlassen. Sie findet keine Ruhe und sagt sich: „*Ich kehre in mein Haus zurück,* hothen *ich weggegangen bin*“ (*Matthäus* 12:44). (*hothen* / ὅθεν) bedeutet „von wo“. Es besteht aus *hos*, „der“, und einer Endung, *-then*, die den Ausgangspunkt anzeigt.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] und seine Gefährten sind auf dem Seeweg nach [[Rome|Rōmē]]. In einem Hafen bleiben sie drei Tage, „hothen […] *wir nach* [[Region|Rēgion]] *gelangten*“ (*Apostelgeschichte* 28:13).
 

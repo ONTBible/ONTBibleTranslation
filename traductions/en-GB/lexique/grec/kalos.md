@@ -30,7 +30,7 @@ This second word is the one you read at the beginning. “**ʾĔlohīm** *saw th
 
 A woman pours out a very costly perfume, and she is scolded. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers: “*Let her be* […] *It is a* kalon *work that she has done towards me*” (*Mark* 14:6). “A good work” is right, but the beauty of the gesture is lost.
 
-He also says of himself: “*I am the* kalos *shepherd*” (*John* 10:11). What follows explains the word: this shepherd lays down his **nèfèsh** for the sheep, and the hired man runs away when the wolf comes.
+He also says of himself: “*I am the* kalos *shepherd*” (*John* 10:11). What follows explains the word: this shepherd lays down his **nèfèsh** for the sheep, and [[Le-mercenaire-qui-fuit-le-loup|the hired man]] runs away when the wolf comes.
 
 Finally, *kalon estin*, “it is good”, is used to judge a situation. [[Kefaʾ|Kéfāʾ]] cries out on the mountain: “*Rabbi, it is* kalon *that we are here*” (*Mark* 9:5).
 

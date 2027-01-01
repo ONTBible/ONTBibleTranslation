@@ -14,7 +14,7 @@ She does not say a word, neither then nor afterward.
 
 ## What Shimʿōn thinks
 
-[[Shimʿon-le-Farisaios|Shimʿōn]] says to himself that if this man were a **nāvīʾ**, he would know who is touching him. He does not say it aloud. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers him all the same, with a question. Two men owe money to the same lender: one five hundred denarii, the other fifty. Neither can pay, and the lender cancels both debts. Which one will love him more? “*The one, I suppose, for whom he canceled the most*”, says [[Shimʿon-le-Farisaios|Shimʿōn]] (*Luke* 7:43).
+[[Shimʿon-le-Farisaios|Shimʿōn]] says to himself that if this man were a **nāvīʾ**, he would know who is touching him. He does not say it aloud. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers him all the same, with a question. Two men owe money to the [[Le-preteur-aux-deux-debiteurs|same lender]]: [[Le-debiteur-de-cinq-cents-deniers|one]] five hundred denarii, [[Le-debiteur-de-cinquante-deniers|the other]] fifty. Neither can pay, and the lender cancels both debts. Which one will love him more? “*The one, I suppose, for whom he canceled the most*”, says [[Shimʿon-le-Farisaios|Shimʿōn]] (*Luke* 7:43).
 
 Then [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] turns toward the woman, while speaking to his host: “*Do you see this woman?*” (*Luke* 7:44). And he counts. [[Shimʿon-le-Farisaios|Shimʿōn]] gave no water for the feet: she gave her tears. He gave no kiss: she has not stopped giving them. He poured no oil on the head: she poured perfume on the feet.
 

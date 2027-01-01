@@ -14,7 +14,7 @@
 
 ## A night at sea
 
-In [[Troas|Trōas]], during the night, [[Shaʾul-de-Tarsos|Shāʾūl]] saw a man of [[Makedonia]] calling to him for help (*Acts of the Apostles* 16:9). He and his companions at once look for a way to leave for [[Makedonia]]. The one telling the story is on the journey: he says “we”.
+In [[Troas|Trōas]], during the night, [[Shaʾul-de-Tarsos|Shāʾūl]] saw [[Le-Makedon-vu-en-vision|a man]] of [[Makedonia]] calling to him for help (*Acts of the Apostles* 16:9). He and his companions at once look for a way to leave for [[Makedonia]]. The one telling the story is on the journey: he says “we”.
 
 “*We sailed straight for Samothrakē*” (*Acts of the Apostles* 16:11). ==The next day, they are in [[Neapolis]]==, the port of [[Filippoi]]. The text says nothing else about the island. We do not know whether they went ashore.
 

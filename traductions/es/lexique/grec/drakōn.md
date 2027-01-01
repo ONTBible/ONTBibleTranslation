@@ -11,7 +11,7 @@
 
 ### Una bestia roja
 
-«*Y apareció un gran* drakōn *rojo fuego, con siete cabezas y diez cuernos*» (*Apocalipsis* 12:3). Su cola arrastra la tercera parte de las estrellas. Se planta delante de una mujer que va a dar a luz, para devorar al hijo.
+«*Y apareció un gran* drakōn *rojo fuego, con siete cabezas y diez cuernos*» (*Apocalipsis* 12:3). Su cola arrastra la tercera parte de las estrellas. Se planta delante de [[La-femme-vetue-du-soleil|una mujer]] que va a dar a luz, para devorar al [[Le-fils-de-la-femme-vetue-du-soleil|hijo]].
 
 Nuestro «dragón» viene de ahí, con unas alas y unas llamas que este relato no le da. Lo que sale de sus fauces es un río (*Apocalipsis* 12:16). En griego, el (*drakōn* / δράκων) es ante todo una serpiente. Su nombre viene probablemente de un verbo que significa mirar.
 

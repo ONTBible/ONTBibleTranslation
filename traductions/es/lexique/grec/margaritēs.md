@@ -10,13 +10,13 @@
 
 ## Lo que dice la palabra
 
-Un comerciante busca perlas hermosas. Encuentra una de gran precio, se va, vende todo lo que tiene y la compra (*Mateo* 13:45-46). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compara con ese hombre el reinado de los **shāmayim**. La palabra (*margaritēs* / μαργαρίτης) designa la perla.
+[[Le-marchand-de-perles|Un comerciante]] busca perlas hermosas. Encuentra una de gran precio, se va, vende todo lo que tiene y la compra (*Mateo* 13:45-46). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compara con ese hombre el reinado de los **shāmayim**. La palabra (*margaritēs* / μαργαρίτης) designa la perla.
 
 En otro lugar, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] advierte: «*no echen sus* margaritas *delante de los cerdos*» (*Mateo* 7:6). Las pisotearían.
 
-La perla es un adorno de rico. Una carta a [[Timoteos|Timotheos]] la cita con el oro y la ropa cara, entre las cosas con las que las **nāshīm** no tienen que adornarse (*1 Timoteo* 2:9). En el Apocalipsis, la mujer sentada sobre la bestia va adornada con ellas (*Apocalipsis* 17:4).
+La perla es un adorno de rico. Una carta a [[Timoteos|Timotheos]] la cita con el oro y la ropa cara, entre las cosas con las que las **nāshīm** no tienen que adornarse (*1 Timoteo* 2:9). En el Apocalipsis, [[La-grande-prostituee|la mujer sentada sobre la bestia]] va adornada con ellas (*Apocalipsis* 17:4).
 
-Sin embargo, el mismo libro hace de ellas las puertas de la ciudad nueva: «*las doce puertas eran doce* margaritai» (*Apocalipsis* 21:21), cada una de una sola perla.
+Sin embargo, el mismo libro hace de ellas las puertas de [[L-epouse-de-l-agneau|la ciudad nueva]]: «*las doce puertas eran doce* margaritai» (*Apocalipsis* 21:21), cada una de una sola perla.
 
 ## Cómo lo sabemos
 

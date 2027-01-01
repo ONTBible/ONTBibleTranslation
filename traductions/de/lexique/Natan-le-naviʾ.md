@@ -27,7 +27,7 @@ Nāthān geht zurück und sagt dem König alles. ==Der **nāvīʾ** hatte von si
 
 Die zweite Szene ist die bekannteste. [[Dāwid]] hat [[Bat-Shevaʿ|Bath-Shèvaʿ]] genommen, die **ʾishshāh** von [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], und [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] töten lassen. **YHWH** ==sendet== Nāthān — das Verb *shālaḥ*, das des **shālīaḥ** (*2. Samuel* 12:1).
 
-Nāthān beginnt nicht mit der Anklage. Er erzählt ==eine Geschichte von Tieren==: ein Reicher mit riesigen Herden, ein Armer, der nur ein kleines Lamm hatte, das er mit seinem Brot fütterte und das an ihn geschmiegt schlief. Ein Reisender kommt; der Reiche nimmt das Lamm des Armen.
+Nāthān beginnt nicht mit der Anklage. Er erzählt ==eine Geschichte von Tieren==: [[Le-riche-de-Natan|ein Reicher]] mit riesigen Herden, [[Le-pauvre-de-Natan|ein Armer]], der nur ein kleines Lamm hatte, das er mit seinem Brot fütterte und das an ihn geschmiegt schlief. [[Le-voyageur-de-Natan|Ein Reisender]] kommt; der Reiche nimmt das Lamm des Armen.
 
 [[Dāwid]] gerät in Zorn: Dieser Mann verdient den Tod. Nāthān sagt zwei Wörter: *ʾattāh hā-ʾīsh* — ==„du bist der **ʾīsh**“== (*2. Samuel* 12:7). Der König hat den **mishpāt** über sich selbst gesprochen, bevor er wusste, dass er es war.
 

@@ -34,7 +34,7 @@ Un día, [[Hadad-adversaire-de-Shelomoh|Hădad]] se entera de que [[Dawid|Dāwid
 
 El mismo título sirve cada vez, y el texto no dice si se trata siempre del mismo hombre. Al niño refugiado y la boda de [[Shelomoh|Shəlomoh]] los separan muchos años. Dos reyes pudieron sucederse.
 
-El *Cantar de los Cantares* habla también de los carros de Pařʿoh. Un hombre compara a la que ama con una yegua que tira de ellos (*Cantar de los Cantares* 1:9). Es una imagen de belleza, no un rey concreto.
+El *Cantar de los Cantares* habla también de los carros de Pařʿoh. [[Le-bien-aime-du-Cantique|Un hombre]] compara a [[La-Shulammit|la que ama]] con una yegua que tira de ellos (*Cantar de los Cantares* 1:9). Es una imagen de belleza, no un rey concreto.
 
 ## Ver también
 

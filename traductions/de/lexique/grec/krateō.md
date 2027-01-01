@@ -10,7 +10,7 @@
 
 ### Die Hand, die sich schließt
 
-Fieber hält eine Frau im Bett. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lässt sie aufstehen, „kratēsas *ihre Hand*“ (*Markus* 1:31). Ein Knecht, dem jemand Geld schuldet, packt seinen Mitknecht: „kratēsas *ihn und würgte ihn*“ (*Matthäus* 18:28). Ein und dasselbe Verb, (*krateō* / κρατέω), meint beide Gesten: ergreifen und festhalten. Es kommt von *kratos*, der Kraft. Bei den Griechen bedeutet es vor allem herrschen, die Oberhand haben.
+Fieber hält eine Frau im Bett. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lässt sie aufstehen, „kratēsas *ihre Hand*“ (*Markus* 1:31). [[Le-serviteur-sans-pitie|Ein Knecht, dem jemand Geld schuldet]], packt [[Le-compagnon-qui-doit-cent-deniers|seinen Mitknecht]]: „kratēsas *ihn und würgte ihn*“ (*Matthäus* 18:28). Ein und dasselbe Verb, (*krateō* / κρατέω), meint beide Gesten: ergreifen und festhalten. Es kommt von *kratos*, der Kraft. Bei den Griechen bedeutet es vor allem herrschen, die Oberhand haben.
 
 Es ist auch das Wort der Verhaftung. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] gibt sein Zeichen: „kratēsate *ihn*“ (*Matthäus* 26:48).
 

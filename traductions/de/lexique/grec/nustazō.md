@@ -11,7 +11,7 @@
 
 Der Kopf sinkt, geht wieder hoch, sinkt noch einmal. Das Verb (*nustazō* / νυστάζω) meint ==diesen Augenblick, in dem man einnickt==, noch vor dem Schlaf.
 
-Zehn junge Frauen warten auf einen Bräutigam, der auf sich warten lässt. Matthäus unterscheidet die beiden Schritte: „*Alle* enustaxan, *und sie schliefen*“ (*Matthäus* 25:5). Alle: auch die, die Öl mitgenommen haben.
+Zehn junge Frauen warten auf [[L-epoux-des-dix-jeunes-filles|einen Bräutigam]], der auf sich warten lässt. Matthäus unterscheidet die beiden Schritte: „*Alle* enustaxan, *und sie schliefen*“ (*Matthäus* 25:5). Alle: auch die, die Öl mitgenommen haben.
 
 Die andere Stelle ist eine Drohung. Männer täuschen die, die vertrauen, mit erfundenen Worten, und „*ihr Untergang* nustazei *nicht*“ (*2. Petrus* 2:3).
 

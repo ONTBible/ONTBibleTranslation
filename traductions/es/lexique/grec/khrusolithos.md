@@ -14,7 +14,7 @@
 
 Una piedra amarilla como el oro, según su nombre: (*khrusolithos* / χρυσόλιθος) está hecho de *khrusos*, el oro, y de *lithos*, la piedra.
 
-En la visión de la nueva ciudad, los doce cimientos de la muralla están adornados con piedras preciosas. El séptimo es un *khrusolithos* (*Apocalipsis* 21:20).
+En la visión de [[L-epouse-de-l-agneau|la nueva ciudad]], los doce cimientos de la muralla están adornados con piedras preciosas. El séptimo es un *khrusolithos* (*Apocalipsis* 21:20).
 
 No se sabe bien qué piedra era. Un diccionario dice que es el topacio; pero la misma lista nombra el topacio aparte, en noveno lugar. Otro escribe «crisólito» y avisa de que la identificación se discute. En el *Éxodo*, la Septuaginta, la traducción griega de la Biblia hebrea, pone esta palabra por *tařshīsh*, una piedra de la vestimenta del **kohén** (*Éxodo* 28:20). Son muy pocos usos para decidir.
 

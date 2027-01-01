@@ -13,7 +13,7 @@ Burning sulfur: the Greeks made smoke with it to disinfect and purify a place. T
 
 In Scripture, it falls from above. “*On the day when* [[Lot|Lōt]] *went out of* [[Sedom|Sədom]], *it rained fire and* theion *from the* **shāmayim**” (*Luke* 17:29). *Genesis* had already told of it, with (*gofřīth* / גָּפְרִית | *theion* / θεῖον), in *Genesis* 19:24. In the Septuagint, the Greek translation of the Hebrew Bible, all seven uses compared of this Hebrew word give *theion*.
 
-The other six uses are in *Revelation*. There sulfur always goes with fire: it comes out of the mouths of the horses (*Revelation* 9:17), and together with fire it torments whoever worships the beast (*Revelation* 14:10).
+The other six uses are in *Revelation*. There sulfur always goes with fire: it comes out of the mouths of the horses (*Revelation* 9:17), and together with fire it torments whoever worships [[Le-huitieme-roi-de-la-vision|the beast]] (*Revelation* 14:10).
 
 Another word is spelled the same way: *theion*, “what is divine”, drawn from *theos*. The dictionaries do not agree on whether the two are related.
 

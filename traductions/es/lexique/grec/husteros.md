@@ -15,7 +15,7 @@ De dos cosas, la que está detrás, o la que viene en segundo lugar: (*husteros*
 
 Una sola vez acompaña a un nombre: «*en tiempos* husterois, *algunos se alejarán de la confianza*» (*1 Timoteo* 4:1). El griego dice «tiempos que vienen después». No dice por fuerza «los últimos».
 
-Fijado en neutro, *husteron*, se convierte en un adverbio, «después». Puede marcar un cambio: un hijo se niega a ir a la viña, «*pero* husteron, *arrepentido, fue*» (*Mateo* 21:29). También cierra una serie: los siete maridos mueren uno tras otro, «*y* husteron *de todos murió la mujer*» (*Mateo* 22:27).
+Fijado en neutro, *husteron*, se convierte en un adverbio, «después». Puede marcar un cambio: [[Le-premier-fils-envoye-a-la-vigne|un hijo]] se niega a ir a la viña, «*pero* husteron, *arrepentido, fue*» (*Mateo* 21:29). También cierra una serie: [[Les-sept-freres|los siete maridos]] mueren uno tras otro, «*y* husteron *de todos murió la mujer*» (*Mateo* 22:27).
 
 ## Cómo lo sabemos
 

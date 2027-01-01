@@ -14,7 +14,7 @@
 
 Der (*lukhnos* / λύχνος) ist die Öllampe, die man in die Hand nimmt und auf ihren Ständer stellt. Die Griechen sagten „zur Stunde, da man die *lukhnoi* anzündet“, wenn sie meinten, dass es Nacht wurde.
 
-Man braucht sie zum Suchen. Welche Frau, fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], die eine Münze verliert, „*zündet nicht einen* lukhnon *an, fegt das Haus und sucht sorgfältig?*“ (*Lukas* 15:8). Man braucht sie auch, um auf den Morgen zu warten: Das Wort der **nəvīʾīm** ist „*wie ein* lukhnō, *der an einem dunklen Ort leuchtet, bis der Tag anbricht*“ (*2. Petrus* 1:19). ==Die Lampe ist für die Zeit der Nacht da.==
+Man braucht sie zum Suchen. [[La-femme-aux-dix-drachmes|Welche Frau]], fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], die eine Münze verliert, „*zündet nicht einen* lukhnon *an, fegt das Haus und sucht sorgfältig?*“ (*Lukas* 15:8). Man braucht sie auch, um auf den Morgen zu warten: Das Wort der **nəvīʾīm** ist „*wie ein* lukhnō, *der an einem dunklen Ort leuchtet, bis der Tag anbricht*“ (*2. Petrus* 1:19). ==Die Lampe ist für die Zeit der Nacht da.==
 
 ### *Néř*
 

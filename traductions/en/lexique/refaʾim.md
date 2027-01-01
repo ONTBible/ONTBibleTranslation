@@ -9,7 +9,7 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 ## Kings sitting under the earth
 
-The king of Babylon dies. A song goes down with him, and it is a song of mockery. Below, there is a stir to receive him: **Shəʾōl** “*wakes the **řəfāʾīm** for you, all the leaders of the earth, it makes all the kings of the* **gōyim** *rise from their thrones*” (*Isaiah* 14:9).
+[[Le-roi-de-Bavel-qui-descend-au-Sheʾol|The king of Babylon]] dies. A song goes down with him, and it is a song of mockery. Below, there is a stir to receive him: **Shəʾōl** “*wakes the **řəfāʾīm** for you, all the leaders of the earth, it makes all the kings of the* **gōyim** *rise from their thrones*” (*Isaiah* 14:9).
 
 They turn to him, and they say: “*You too, now you are without strength like us!*” (14:10)
 

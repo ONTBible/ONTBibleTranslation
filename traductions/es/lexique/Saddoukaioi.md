@@ -19,7 +19,7 @@ Según Josefo, tienen por obligatorio lo que está escrito en la *tōřāh*. No 
 
 ## Una mujer y siete hermanos
 
-Dicen que no hay levantamiento de los muertos (*Marcos* 12:18). Un día, en el Templo, le hacen una pregunta a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Una mujer tuvo siete maridos, siete hermanos, muertos uno tras otro. «*En el levantamiento de los muertos, entonces, ¿de cuál de los siete será mujer?*» (*Mateo* 22:28).
+Dicen que no hay levantamiento de los muertos (*Marcos* 12:18). Un día, en el Templo, le hacen una pregunta a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[La-femme-aux-sept-freres|Una mujer]] tuvo siete maridos, [[Les-sept-freres|siete hermanos]], muertos uno tras otro. «*En el levantamiento de los muertos, entonces, ¿de cuál de los siete será mujer?*» (*Mateo* 22:28).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les responde con la *tōřāh*, que ellos reconocen. **ʾĔlohīm** dice en ella: yo soy el **ʾĔlohīm** de [[ʾAvraham|ʾAvřāhām]], de [[Yitsḥaq|Yitsḥāq]] y de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. ==«*No es* **ʾĔlohīm** *de muertos, sino de vivos*»== (*Mateo* 22:32).
 

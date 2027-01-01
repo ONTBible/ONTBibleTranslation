@@ -12,11 +12,11 @@
 
 ### Tener el impulso largo
 
-Un hombre debe una suma enorme. Cae de rodillas: «Makrothumēson *conmigo, y te lo devolveré todo*» (*Mateo* 18:26). Pide tiempo.
+[[Le-serviteur-sans-pitie|Un hombre]] debe una suma enorme. Cae de rodillas: «Makrothumēson *conmigo, y te lo devolveré todo*» (*Mateo* 18:26). Pide tiempo.
 
 El verbo (*makrothumeō* / μακροθυμέω) se forma sobre *makros*, «largo», y *thumos*, el ardor, la cólera. Habla de ==alguien cuya cólera tarda mucho en llegar==. «Tener paciencia» solo conserva la duración.
 
-En la parábola, el amo deja ir a ese hombre. Otro servidor le dirige después el mismo ruego, casi palabra por palabra. Él se niega (*Mateo* 18:29-30).
+En la parábola, [[Le-roi-qui-regle-ses-comptes|el amo]] deja ir a ese hombre. [[Le-compagnon-qui-doit-cent-deniers|Otro servidor]] le dirige después el mismo ruego, casi palabra por palabra. Él se niega (*Mateo* 18:29-30).
 
 ### Esperar la lluvia
 

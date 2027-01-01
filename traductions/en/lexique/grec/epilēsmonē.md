@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A man looks at his face in a mirror. He goes away, “*and at once he has forgotten what he was like*” (*James* 1:24). The word (*epilēsmonē* / ἐπιλησμονή) names this forgetting. It belongs to the same family as the verb “to forget” in this verse.
+[[L-homme-au-miroir|A man]] looks at his face in a mirror. He goes away, “*and at once he has forgotten what he was like*” (*James* 1:24). The word (*epilēsmonē* / ἐπιλησμονή) names this forgetting. It belongs to the same family as the verb “to forget” in this verse.
 
 The next sentence speaks of the opposite man. He has bent over the law of freedom, and he has stayed there. He has become “*not a hearer of* epilēsmonēs, *but a doer of work*” (*James* 1:25). “A hearer of forgetting”: Greek puts a noun where English would put an adjective, “forgetful”.
 

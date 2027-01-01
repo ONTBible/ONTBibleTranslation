@@ -11,7 +11,7 @@
 
 „*Freund*, khrēson *mir drei Brote*“ (*Lukas* 11:5). Man bittet um etwas, das man braucht und zurückgeben wird: Das ist (*kikhrēmi* / κίχρημι), leihen. Das Verb ist wohl mit *khraomai* verwandt, „etwas benutzen“.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt die Szene seinen Jüngern. Es ist Mitternacht. Ein Mann geht zu seinem Freund, weil ein anderer Freund gerade von einer Reise angekommen ist und er ihm nichts vorsetzen kann (*Lukas* 11:6). Der Freund liegt schon im Bett und will zuerst nicht aufstehen. Aber der andere drängt ohne jede Scheu weiter, und er wird bekommen, „*was er braucht*“ (*Lukas* 11:8).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt die Szene seinen Jüngern. Es ist Mitternacht. [[L-ami-qui-demande-trois-pains|Ein Mann]] geht zu [[L-ami-deja-couche|seinem Freund]], weil [[L-ami-arrive-de-voyage|ein anderer Freund]] gerade von einer Reise angekommen ist und er ihm nichts vorsetzen kann (*Lukas* 11:6). Der Freund liegt schon im Bett und will zuerst nicht aufstehen. Aber der andere drängt ohne jede Scheu weiter, und er wird bekommen, „*was er braucht*“ (*Lukas* 11:8).
 
 ## Woher wir das wissen
 

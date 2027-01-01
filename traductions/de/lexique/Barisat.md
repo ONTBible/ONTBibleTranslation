@@ -31,7 +31,7 @@ Ein Gott, den man noch am selben Tag ersetzt und dessen Aufgabe es ist, ein Esse
 
 ## Dasselbe Holz
 
-[[Yeshaʿyahu|YəshaʿYāhū]] hatte dieselbe Szene erzählt, ohne dem Gott einen Namen zu geben. Ein Mann fällt einen Baum: „*Er nimmt davon und wärmt sich, er zündet davon an und backt Brot; er macht daraus auch einen **ʾÉl** und wirft sich nieder*“ (*Jesaja* 44:15). Derselbe Baum, derselbe Nachmittag. ==Die eine Hälfte wärmt die Suppe, die andere Hälfte empfängt das Gebet.==
+[[Yeshaʿyahu|YəshaʿYāhū]] hatte dieselbe Szene erzählt, ohne dem Gott einen Namen zu geben. [[Le-menuisier-qui-fait-son-dieu|Ein Mann]] fällt einen Baum: „*Er nimmt davon und wärmt sich, er zündet davon an und backt Brot; er macht daraus auch einen **ʾÉl** und wirft sich nieder*“ (*Jesaja* 44:15). Derselbe Baum, derselbe Nachmittag. ==Die eine Hälfte wärmt die Suppe, die andere Hälfte empfängt das Gebet.==
 
 ## Siehe auch
 

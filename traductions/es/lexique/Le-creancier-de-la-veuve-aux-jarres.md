@@ -2,7 +2,7 @@
 
 ## Viene por los niños
 
-[[Le-mari-mort-de-la-veuve-aux-jarres|Un hombre]] ha muerto dejando una deuda. [[La-veuve-aux-jarres-d-huile|Su viuda]] le dice a [[ʾElishaʿ|ʾĔlīshāʿ]]: «*El acreedor ha venido a tomar a mis dos hijos para hacerlos esclavos suyos*» (*2 Reyes* 4:1).
+[[Le-mari-mort-de-la-veuve-aux-jarres|Un hombre]] ha muerto dejando una deuda. [[La-veuve-aux-jarres-d-huile|Su viuda]] le dice a [[ʾElishaʿ|ʾĔlīshāʿ]]: «*El acreedor ha venido a tomar a* [[Les-deux-fils-de-la-veuve-aux-jarres|mis dos hijos]] *para hacerlos esclavos suyos*» (*2 Reyes* 4:1).
 
 Es todo lo que se sabe de él. No habla y no aparece en la escena. El texto no dice cuánto se le debe. [[ʾElishaʿ|ʾĔlīshāʿ]] no discute la deuda. Cuando el aceite ha llenado las tinajas, le dice a la mujer: «*Ve, vende el aceite, paga tu deuda*» (*2 Reyes* 4:7).
 

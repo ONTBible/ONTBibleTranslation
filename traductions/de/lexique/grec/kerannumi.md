@@ -15,7 +15,7 @@ Bevor sie tranken, gossen die Griechen Wasser in den Wein. Das heißt (*kerannum
 
 ### Der Becher des Zorns
 
-Alle drei Stellen stehen in der Offenbarung. Wer das Tier anbetet, wird vom Wein der Wut von **ʾĔlohīm** trinken, „kekerasmenou, *unvermischt, im Becher seines Zorns*“ (*Offenbarung* 14:10). Wörtlich ist dieser Wein „gemischt ungemischt“. Er ist eingeschenkt, fertig zum Trinken, und niemand hat Wasser dazugetan.
+Alle drei Stellen stehen in der Offenbarung. Wer [[Le-huitieme-roi-de-la-vision|das Tier]] anbetet, wird vom Wein der Wut von **ʾĔlohīm** trinken, „kekerasmenou, *unvermischt, im Becher seines Zorns*“ (*Offenbarung* 14:10). Wörtlich ist dieser Wein „gemischt ungemischt“. Er ist eingeschenkt, fertig zum Trinken, und niemand hat Wasser dazugetan.
 
 Dann spricht eine Stimme von der Stadt, die das Buch [[Bavel|Bāvèl]] nennt: „*In dem Becher, in dem sie* ekerasen, kerasate *ihr das Doppelte*“ (*Offenbarung* 18:6).
 

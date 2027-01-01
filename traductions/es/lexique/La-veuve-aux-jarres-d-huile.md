@@ -2,7 +2,7 @@
 
 ## Dos hijos a cambio de una deuda
 
-[[Le-mari-mort-de-la-veuve-aux-jarres|Su marido]] formaba parte del grupo de los **nəvīʾīm**, esos hombres que llevan la palabra de **YHWH**. Ha muerto. Ella clama a [[ʾElishaʿ|ʾĔlīshāʿ]]: «[[Le-creancier-de-la-veuve-aux-jarres|El acreedor]] *ha venido a llevarse a mis dos hijos para hacerlos esclavos suyos*» (*2 Reyes* 4:1). El texto no da ni su nombre, ni el de su marido.
+[[Le-mari-mort-de-la-veuve-aux-jarres|Su marido]] formaba parte del grupo de los **nəvīʾīm**, esos hombres que llevan la palabra de **YHWH**. Ha muerto. Ella clama a [[ʾElishaʿ|ʾĔlīshāʿ]]: «[[Le-creancier-de-la-veuve-aux-jarres|El acreedor]] *ha venido a llevarse a* [[Les-deux-fils-de-la-veuve-aux-jarres|mis dos hijos]] *para hacerlos esclavos suyos*» (*2 Reyes* 4:1). El texto no da ni su nombre, ni el de su marido.
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] le pregunta qué tiene en casa. «*Tu sirvienta no tiene nada en absoluto en la casa, salvo una vasija de aceite*» (*2 Reyes* 4:2).
 

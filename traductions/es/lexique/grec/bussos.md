@@ -13,7 +13,7 @@ El lino más fino, y la tela que se teje con él: (*bussos* / βύσσος). La 
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, 31 de los 32 usos comparados traducen, sin embargo, otra palabra: (*shésh* / שֵׁשׁ | *bussos* / βύσσος). Es ==el lino de la Morada==, el del velo donde se representan **kəřūv** (*Éxodo* 26:31).
 
-En una parábola, un hombre rico hace de él su ropa de diario: «*se vestía de púrpura y de* busson» (*Lucas* 16:19). Un pobre cubierto de llagas está tendido junto a su portal.
+En una parábola, [[Le-riche-a-la-porte-d-ʾElʿazar|un hombre rico]] hace de él su ropa de diario: «*se vestía de púrpura y de* busson» (*Lucas* 16:19). Un pobre cubierto de llagas está tendido junto a su portal.
 
 ## Cómo lo sabemos
 

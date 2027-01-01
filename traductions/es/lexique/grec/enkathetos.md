@@ -11,7 +11,7 @@
 
 Unos hombres se acercan con una pregunta cortés sobre el impuesto que se debe a *Kaisar*, el emperador. Alguien los envió. El griego llama (*enkathetos* / ἐγκάθετος) al que han puesto ahí en secreto, para hacer un papel que él no confiesa.
 
-Los escribas y los grandes **kohănīm** vigilan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. «*Enviaron unos* enkathetous *que fingían ser* **tsaddīqīm**, *para atraparlo en una palabra*» (*Lucas* 20:20). «Espía» dice el que mira a escondidas. Aquí el hombre da la cara y habla; ==lo que está escondido es su encargo==.
+Los escribas y los jefes de los **kohănīm** vigilan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. «*Enviaron unos* enkathetous *que fingían ser* **tsaddīqīm**, *para atraparlo en una palabra*» (*Lucas* 20:20). «Espía» dice el que mira a escondidas. Aquí el hombre da la cara y habla; ==lo que está escondido es su encargo==.
 
 ## Cómo lo sabemos
 

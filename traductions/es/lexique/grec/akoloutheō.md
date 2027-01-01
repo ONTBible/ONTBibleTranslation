@@ -29,7 +29,7 @@ Uno de esos cinco usos se parece mucho a la escena de las redes. [[ʾElishaʿ|ʾ
 
 ### Lo que sigue sin piernas
 
-El verbo vale también para lo que no da pasos. El jinete llamado Muerte avanza, «*y el* **shəʾōl** *lo seguía*» (*Apocalipsis* 6:8). Los que mueren descansan de sus fatigas, «*porque sus obras los siguen*» (*Apocalipsis* 14:13). [[Shaʾul-de-Tarsos|Shāʾūl]] habla incluso de una roca «*que seguía*» al pueblo en el desierto y le daba de beber (*1 Corintios* 10:4).
+El verbo vale también para lo que no da pasos. [[Le-cavalier-au-cheval-verdatre|El jinete llamado Muerte]] avanza, «*y el* **shəʾōl** *lo seguía*» (*Apocalipsis* 6:8). Los que mueren descansan de sus fatigas, «*porque sus obras los siguen*» (*Apocalipsis* 14:13). [[Shaʾul-de-Tarsos|Shāʾūl]] habla incluso de una roca «*que seguía*» al pueblo en el desierto y le daba de beber (*1 Corintios* 10:4).
 
 ## Cómo lo sabemos
 

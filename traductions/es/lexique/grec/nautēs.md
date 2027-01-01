@@ -12,7 +12,7 @@ Decimocuarta noche a la deriva. «*Hacia la mitad de la noche, los* nautai *sosp
 
 Esos marineros intentan huir de la nave. Bajan el bote al mar, «*con el pretexto*» de ir a tender anclas por la proa (*Hechos de los Apóstoles* 27:30). [[Shaʾul-de-Tarsos|Shāʾūl]] avisa al centurión y a los soldados de que no se salvarán si esos hombres dejan el barco. Los soldados cortan las cuerdas del bote.
 
-En el Apocalipsis, los *nautai* miran arder la gran ciudad. Con los pilotos y todos los que viven del mar, «*se quedaron a distancia*» (*Apocalipsis* 18:17).
+En el Apocalipsis, los *nautai* miran arder [[La-grande-prostituee|la gran ciudad]]. Con los pilotos y todos los que viven del mar, «*se quedaron a distancia*» (*Apocalipsis* 18:17).
 
 ## Cómo lo sabemos
 

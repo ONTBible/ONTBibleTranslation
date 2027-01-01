@@ -11,7 +11,7 @@
 
 La parte de delante del cuerpo, entre el cuello y el vientre: el pecho de un hombre, de una mujer o de un animal. El (*stēthos* / στῆθος) es también, en los poetas griegos, el lugar donde se siente y donde se piensa, allí donde nosotros diríamos «el corazón».
 
-Dos veces lo golpean. El recaudador de impuestos se queda a distancia, no quiere ni levantar los ojos, y «*se golpeaba el* stēthos» pidiéndole a **ʾĔlohīm** que fuera clemente (*Lucas* 18:13). Después de la muerte de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], los que habían venido a ver «*se volvían golpeándose el pecho*» (*Lucas* 23:48).
+Dos veces lo golpean. [[Le-collecteur-d-impots-qui-prie-au-Temple|El recaudador de impuestos]] se queda a distancia, no quiere ni levantar los ojos, y «*se golpeaba el* stēthos» pidiéndole a **ʾĔlohīm** que fuera clemente (*Lucas* 18:13). Después de la muerte de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], los que habían venido a ver «*se volvían golpeándose el pecho*» (*Lucas* 23:48).
 
 Dos veces alguien se inclina sobre él. En la mesa, el discípulo al que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] amaba está recostado muy cerca de él. Se inclina «*sobre el* stēthos *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]» y pregunta: «*Señor, ¿quién es?*» (*Juan* 13:25). El otro pasaje recuerda esa misma comida (*Juan* 21:20).
 

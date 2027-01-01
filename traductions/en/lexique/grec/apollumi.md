@@ -10,7 +10,7 @@
 
 ### A sheep, a coin
 
-A man has a hundred sheep and he loses one. A woman loses a silver coin, finds it again and calls her neighbors: “*rejoice with me, for I have found the drachma that I had* apōlesa” (*Luke* 15:9). The verb is (*apollumi* / ἀπόλλυμι).
+[[Le-berger-aux-cent-brebis|A man]] has a hundred sheep and he loses one. [[La-femme-aux-dix-drachmes|A woman]] loses a silver coin, finds it again and calls her neighbors: “*rejoice with me, for I have found the drachma that I had* apōlesa” (*Luke* 15:9). The verb is (*apollumi* / ἀπόλλυμι).
 
 It means to lose. It also means ==to destroy, to make perish==. And when the action falls on the subject, it means to get lost, to be lost, to perish. English needs several verbs to cover this one.
 
@@ -18,7 +18,7 @@ It means to lose. It also means ==to destroy, to make perish==. And when the act
 
 Some disciples, in a boat that is filling up, wake [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*Teacher, do you not care that we* apollumetha?” (*Mark* 4:38). Old wineskins burst when new wine is poured into them, and they too perish (*Luke* 5:37). [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] is going to look for the child to make him perish, and it is this verb again (*Matthew* 2:13).
 
-The parable of the son who went far away plays on both meanings. Far from home, he says: “*and I, here, I* apollumai *of hunger*” (*Luke* 15:17). When he returns, the father says: “*he was* apolōlōs*, and he has been found*” (*Luke* 15:24). The son was speaking of dying, the father speaks of a lost son.
+The parable of the [[Le-fils-qui-part-au-loin|son who went far away]] plays on both meanings. Far from home, he says: “*and I, here, I* apollumai *of hunger*” (*Luke* 15:17). When he returns, [[Le-pere-des-deux-fils|the father]] says: “*he was* apolōlōs*, and he has been found*” (*Luke* 15:24). The son was speaking of dying, the father speaks of a lost son.
 
 ### Hebrew already had this double word
 

@@ -12,7 +12,7 @@
 
 ### The older of the two
 
-A farm, on the evening of a feast. There is music and dancing, and someone is coming in from the fields: “*his son, the older one, was in the field*” (*ho huios autou ho presbuteros* / ὁ υἱὸς αὐτοῦ ὁ πρεσβύτερος), *Luke* 15:25. *Presbuteros* is ==a comparative==: “older than”. It comes from *presbus*, “old”, and it speaks first of how two people stand to each other.
+A farm, on the evening of a feast. There is music and dancing, and [[Le-fils-aine-qui-ne-veut-pas-entrer|someone]] is coming in from the fields: “*his son, the older one, was in the field*” (*ho huios autou ho presbuteros* / ὁ υἱὸς αὐτοῦ ὁ πρεσβύτερος), *Luke* 15:25. *Presbuteros* is ==a comparative==: “older than”. It comes from *presbus*, “old”, and it speaks first of how two people stand to each other.
 
 Then the word becomes a title. The Gospels name “*the elders*” of the people beside the chief **kohănīm**. And the first communities set up some of their own: “*they appointed elders for them in each community*” (*kat' ekklēsian presbuterous* / κατ’ ἐκκλησίαν πρεσβυτέρους), *Acts of the Apostles* 14:23.
 

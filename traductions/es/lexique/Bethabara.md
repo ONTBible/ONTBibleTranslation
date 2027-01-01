@@ -21,14 +21,14 @@ Pero la aldea conocida con ese nombre, [[Beit-Anyah|Béth-ʿAnyāh]], está muy 
 
 ## Un lugar que se mostraba
 
-En el siglo IV, Eusebio escribe que se muestra el lugar, y que unos hermanos todavía vienen a sumergirse allí. Dos siglos más tarde, un mapa de mosaico, en Madaba, lleva el nombre de Bēthabara cerca del río, del lado del occidente.
+En el siglo IV, Eusebio escribe que se muestra el lugar, y que unos hermanos todavía vienen a sumergirse allí. Dos siglos más tarde, un mapa de mosaico, en [[Medevaʾ|Madaba]], lleva el nombre de Bēthabara cerca del río, del lado del occidente.
 
 ## Cómo lo sabemos
 
 - [*SBL Greek New Testament*](https://sblgnt.com/), 2010, *Juan* 1:28 — el texto griego lleva *Bēthania*, Béth-ʿAnyāh.
 - [«Bethabara», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/bethabara.html): el sentido del nombre, el papel de Orígenes, y los manuscritos antiguos que tienen Béth-ʿAnyāh.
 - Eusebio de Cesarea, [*Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), siglo IV, en el nombre *Bēthaabara*: el lugar que se mostraba, y los que se sumergen en él.
-- [«Al-Maghtas», *Wikipedia* en inglés](https://en.wikipedia.org/wiki/Al-Maghtas): la propuesta de Orígenes y el mapa de Madaba.
+- [«Al-Maghtas», *Wikipedia* en inglés](https://en.wikipedia.org/wiki/Al-Maghtas): la propuesta de Orígenes y el mapa de [[Medevaʾ|Madaba]].
 
 ## Source
 

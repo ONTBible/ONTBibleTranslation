@@ -20,7 +20,7 @@ La Septuaginta la usa para el hebreo de lo lejano: 20 de las 30 veces para (*ř�
 
 Han arrestado a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Kefaʾ|Kéfāʾ]] lo sigue «*de* makrothen, *hasta el patio del* **kohén gādōl**» (*Mateo* 26:58). Más tarde, unas **nāshīm** venidas de [[Galil|Gālīl]] miran, también ellas, «*de* makrothen» (*Mateo* 27:55).
 
-En una parábola, un recaudador de impuestos se queda *makrothen* y ni siquiera quiere levantar los ojos (*Lucas* 18:13). Y cuando [[Bavel|Bāvèl]] arde, los reyes permanecen «*de pie de* makrothen, *por temor a su tormento*» (*Apocalipsis* 18:10).
+En una parábola, [[Le-collecteur-d-impots-qui-prie-au-Temple|un recaudador de impuestos]] se queda *makrothen* y ni siquiera quiere levantar los ojos (*Lucas* 18:13). Y cuando [[Bavel|Bāvèl]] arde, los reyes permanecen «*de pie de* makrothen, *por temor a su tormento*» (*Apocalipsis* 18:10).
 
 ### El que acude corriendo
 

@@ -12,7 +12,7 @@
 
 Das Verb hat einfacher angefangen: „jemandes Schüler sein“. [[Yosef-de-Harimataia|Yōséf von Harimathaia]], ein reicher Mann, „emathēteuthē *dem* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]“ (*Matthäus* 27:57): Er war sein Jünger geworden.
 
-Man kann es auch von einer Königsherrschaft sein. Ein Schreiber, „mathēteutheis *für die Königsherrschaft der* **shāmayim**“, gleicht einem Hausherrn, der aus seinem Schatz „*Neues und Altes*“ hervorholt (*Matthäus* 13:52).
+Man kann es auch von einer Königsherrschaft sein. Ein Schreiber, „mathēteutheis *für die Königsherrschaft der* **shāmayim**“, gleicht [[Le-maitre-de-maison-au-tresor|einem Hausherrn]], der aus seinem Schatz „*Neues und Altes*“ hervorholt (*Matthäus* 13:52).
 
 In [[Derbe|Derbē]] verkünden [[Shaʾul-de-Tarsos|Shāʾūl]] und [[Barnabas]] die gute Nachricht und gewinnen „*eine ganze Anzahl*“ Jünger (*Apostelgeschichte* 14:21).
 

@@ -55,7 +55,7 @@ Schon die ersten Übersetzer, die der griechischen Bibel, waren unsicher. In *Je
 
 Ein anderes Wort sieht fast genauso aus: *tsī* (צִי), ==das Schiff==. Es kommt viermal vor und stammt vermutlich aus dem Ägyptischen. „*Und Schiffe, von der Hand der [[Kittīm]]*“ (*wə-tsīm mi-yad Kittīm* / וְצִים מִיַּד כִּתִּים), *Numeri* 24:24.
 
-In *Daniel* 11:30 schreibt man seine Mehrzahl ==genau wie die unseres Wortes==, mit denselben Buchstaben und denselben Vokalen: „*Schiffe der [[Kittīm]] werden gegen ihn kommen*“ (*ū-vāʾū vō tsiyyīm Kittīm* / וּבָאוּ בוֹ צִיִּים כִּתִּים). An der Schrift erkennt man den Unterschied nicht, nur am Sinn.
+In *Daniel* 11:30 schreibt man seine Mehrzahl ==genau wie die unseres Wortes==, mit denselben Buchstaben und denselben Vokalen: „*Schiffe der [[Kittīm]] werden gegen* [[Le-roi-meprise|ihn]] *kommen*“ (*ū-vāʾū vō tsiyyīm Kittīm* / וּבָאוּ בוֹ צִיִּים כִּתִּים). An der Schrift erkennt man den Unterschied nicht, nur am Sinn.
 
 ## Die Mehrzahl
 

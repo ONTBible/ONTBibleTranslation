@@ -16,7 +16,7 @@
 
 ### Eine Menge aufteilen
 
-Mit dem Paar kann man verteilen. Über [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gehen die Meinungen auseinander: „*Die einen* men *sagten: Er ist gut. Andere sagten: Nein, er führt die Menge in die Irre*“ (*Johannes* 7:12). In [[Korinthos]] stellt sich jeder hinter einen Namen: „*Ich* men *gehöre zu* [[Shaʾul-de-Tarsos|Shāʾūl]]; *ich zu* [[Apollos|Apollōs]]; *ich zu* [[Kefaʾ|Kéfāʾ]]; *ich zum Gesalbten*“ (*1. Korinther* 1:12). Der Erste hat *men*, alle Folgenden haben *de*. Im Gleichnis vom Sämann bringt das Korn „*das eine* men *hundert, das andere sechzig, das andere dreißig*“ (*Matthäus* 13:8).
+Mit dem Paar kann man verteilen. Über [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gehen die Meinungen auseinander: „*Die einen* men *sagten: Er ist gut. Andere sagten: Nein, er führt die Menge in die Irre*“ (*Johannes* 7:12). In [[Korinthos]] stellt sich jeder hinter einen Namen: „*Ich* men *gehöre zu* [[Shaʾul-de-Tarsos|Shāʾūl]]; *ich zu* [[Apollos|Apollōs]]; *ich zu* [[Kefaʾ|Kéfāʾ]]; *ich zum Gesalbten*“ (*1. Korinther* 1:12). Der Erste hat *men*, alle Folgenden haben *de*. Im Gleichnis vom [[Le-semeur|Sämann]] bringt das Korn „*das eine* men *hundert, das andere sechzig, das andere dreißig*“ (*Matthäus* 13:8).
 
 ### Wenn die Fortsetzung ausbleibt
 

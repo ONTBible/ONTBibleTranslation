@@ -15,7 +15,7 @@
 
 ### Four colours
 
-Four seals open, four horses come out. The first is white, and its rider holds a bow (*Revelation* 6:2). The second is red as fire, and its rider is given the power to take **shālōm** away from the **ʾèřèts** (*Revelation* 6:4). The third is black; its rider has a pair of scales in his hand (*Revelation* 6:5). The last is *khlōros*, pale green, and the one who rides it is called Death (*Revelation* 6:8).
+Four seals open, four horses come out. The first is white, and [[Le-cavalier-au-cheval-blanc|its rider]] holds a bow (*Revelation* 6:2). The second is red as fire, and [[Le-cavalier-au-cheval-roux|its rider]] is given the power to take **shālōm** away from the **ʾèřèts** (*Revelation* 6:4). The third is black; [[Le-cavalier-au-cheval-noir|its rider]] has a pair of scales in his hand (*Revelation* 6:5). The last is *khlōros*, pale green, and [[Le-cavalier-au-cheval-verdatre|the one who rides it]] is called Death (*Revelation* 6:8).
 
 Further on, another white horse appears in the open **shāmayim**. Its rider “*judges and fights with* **tsədāqāh**” (*Revelation* 19:11).
 

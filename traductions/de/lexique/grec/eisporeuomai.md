@@ -19,7 +19,7 @@ Das Verb steht auch bei einer Razzia. [[Shaʾul-de-Tarsos|Shāʾūl]] verwüstet
 
 ### Was in den Menschen hineingeht
 
-Auch Dinge gehen hinein. Die Nahrung „eisporeuetai *nicht in seinen* **lév**, *sondern in seinen Bauch*“ (*Markus* 7:19). Im Gleichnis vom Sämann sind es die Sorgen, der Trug des Reichtums und die übrigen Begierden, die „eisporeuomenai *das Wort ersticken*“ (*Markus* 4:19).
+Auch Dinge gehen hinein. Die Nahrung „eisporeuetai *nicht in seinen* **lév**, *sondern in seinen Bauch*“ (*Markus* 7:19). Im Gleichnis vom [[Le-semeur|Sämann]] sind es die Sorgen, der Trug des Reichtums und die übrigen Begierden, die „eisporeuomenai *das Wort ersticken*“ (*Markus* 4:19).
 
 ### Das Hebräische hat nur ein Verb
 

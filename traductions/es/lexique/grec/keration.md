@@ -11,7 +11,7 @@
 
 Un «cuernito»: (*keration* / κεράτιον) es el diminutivo de *keras*. En plural, es el fruto del algarrobo, una vaina. La palabra nombró también un peso muy pequeño, y Liddell, Scott y Jones la traducen entonces por «quilate».
 
-En una parábola, un hijo ha gastado todo lo que tenía, y llega el hambre. Lo mandan a cuidar cerdos: «*deseaba llenarse el vientre de los* keratiōn *que comían los cerdos, y nadie le daba*» (*Lucas* 15:16). En casa de su padre, dice después, a los jornaleros les sobra el pan.
+En una parábola, [[Le-fils-qui-part-au-loin|un hijo]] ha gastado todo lo que tenía, y llega el hambre. Lo mandan a cuidar cerdos: «*deseaba llenarse el vientre de los* keratiōn *que comían los cerdos, y nadie le daba*» (*Lucas* 15:16). En casa de su padre, dice después, a los jornaleros les sobra el pan.
 
 ## Cómo lo sabemos
 

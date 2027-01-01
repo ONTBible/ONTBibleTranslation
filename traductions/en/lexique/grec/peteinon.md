@@ -18,7 +18,7 @@ Hebrew does the same. The Septuagint, the Greek translation of the Hebrew Bible,
 
 “*Look at the* peteina *of the* **shāmayim***: they do not sow, do not reap, do not gather into barns, and your father* […] *feeds them*” (*Matthew* 6:26). In another saying, they have somewhere to shelter, and the son of man has nowhere to lay his head (*Matthew* 8:20).
 
-They are not always welcome. When the sower goes by, some of the grain falls along the path, “*and the* peteina *came and ate it*” (*Mark* 4:4).
+They are not always welcome. When [[Le-semeur|the sower]] goes by, some of the grain falls along the path, “*and the* peteina *came and ate it*” (*Mark* 4:4).
 
 ### A part of the living world
 

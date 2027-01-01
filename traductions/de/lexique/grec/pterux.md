@@ -15,7 +15,7 @@ Ein Vogel sammelt seine Jungen und deckt sie zu. Womit er sie zudeckt, das ist d
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an 47 von 52 verglichenen Stellen (*kānāf* / כָּנָף | *pterux* / πτέρυξ) wieder, den Flügel. Ein Psalm sagt von **YHWH**: „*Unter seinen Flügeln wirst du Zuflucht suchen*“ (*Psalmen* 91:4).
 
-Drei weitere Stellen stehen in der *Offenbarung*. Vier lebendige Wesen haben je sechs Flügel (4:8). Heuschrecken haben welche, die klingen „*wie der Lärm von Streitwagen*“ (9:9). Und eine Frau bekommt „*die beiden* pteruges *des großen Adlers*“, um in die Wüste zu fliegen (*Offenbarung* 12:14).
+Drei weitere Stellen stehen in der *Offenbarung*. Vier lebendige Wesen haben je sechs Flügel (4:8). Heuschrecken haben welche, die klingen „*wie der Lärm von Streitwagen*“ (9:9). Und [[La-femme-vetue-du-soleil|eine Frau]] bekommt „*die beiden* pteruges *des großen Adlers*“, um in die Wüste zu fliegen (*Offenbarung* 12:14).
 
 ## Woher wir das wissen
 

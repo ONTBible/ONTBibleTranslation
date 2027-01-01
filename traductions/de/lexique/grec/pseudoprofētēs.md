@@ -21,7 +21,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet 
 
 „*Wehe, wenn alle Menschen gut von euch reden! Genauso haben es ihre Väter mit den* pseudoprofētai *gemacht*“ (*Lukas* 6:26). In [[Pafos]] bekommt das Wort ein Gesicht: [[Bar-Yeshuaʿ|Bař-Yéshūaʿ]], ein Magier, [[Ioudaioi|Yəhūdī]], in der Umgebung des Prokonsuls (*Apostelgeschichte* 13:6). Der erste Brief von *Johannes* verlangt, die **řūaḥ** zu prüfen, „*denn viele* pseudoprofētai *sind in die Welt hinausgegangen*“ (*1. Johannes* 4:1).
 
-In der *Offenbarung* gibt es nur noch einen, „*den* pseudoprofētēs“, der zusammen mit dem Tier gefasst wird, „*ihn, der vor dessen Augen die Zeichen getan hatte*“ (*Offenbarung* 19:20).
+In der *Offenbarung* gibt es nur noch [[Le-faux-prophete-de-la-bete|einen]], „*den* pseudoprofētēs“, der zusammen mit [[Le-huitieme-roi-de-la-vision|dem Tier]] gefasst wird, „*ihn, der vor dessen Augen die Zeichen getan hatte*“ (*Offenbarung* 19:20).
 
 ## Woher wir das wissen
 

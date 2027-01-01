@@ -24,7 +24,7 @@ En el siglo IX antes de nuestra era, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèl�
 
 ## Dónde se encuentra
 
-Se la reconoce en las ruinas de Maʿin, a unos seis kilómetros de Madaba, hacia el mediodía y el occidente. El pueblo ha conservado el nombre.
+Se la reconoce en las ruinas de Maʿin, a unos seis kilómetros de [[Medevaʾ|Madaba]], hacia el mediodía y el occidente. El pueblo ha conservado el nombre.
 
 ## Cómo lo sabemos
 

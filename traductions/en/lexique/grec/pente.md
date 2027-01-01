@@ -14,7 +14,7 @@ Beneath this word, the Septuagint, the Greek translation of the Hebrew Bible, ha
 
 ### What is counted in fives
 
-The five loaves come back in all four accounts of the meal. Elsewhere, the number serves for very different things. People sell “pente *sparrows for two pennies*” (*Luke* 12:6). A man has bought five yoke of oxen and wants to try them out (*Luke* 14:19). Five girls are foolish, and five are sensible (*Matthew* 25:2).
+The five loaves come back in all four accounts of the meal. Elsewhere, the number serves for very different things. People sell “pente *sparrows for two pennies*” (*Luke* 12:6). [[L-invite-qui-a-achete-des-boeufs|A man]] has bought five yoke of oxen and wants to try them out (*Luke* 14:19). Five girls are foolish, and five are sensible (*Matthew* 25:2).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to a woman of [[Shomron|Shoməřōn]]: “*you have had* pente **ʾănāshīm**, *and the one you have now is not your* **ʾīsh**” (*John* 4:18).
 

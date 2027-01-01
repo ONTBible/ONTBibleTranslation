@@ -21,7 +21,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, kennt beid
 
 Dazu kommt die Erzählung von [[Yitsḥaq|Yitsḥāq]], der gebunden auf dem Holz liegt. Im Hebräischen hört [[ʾAvraham|ʾAvřāhām]] dort dreimal: „*dein Sohn, dein einziger*“ (*Genesis* 22:2, 22:12, 22:16). Das Griechische setzt jedes Mal *agapētos*.
 
-Erinnert die Stimme über dem Wasser an diesen Sohn? Viele denken das. Der Text sagt es nicht. Ein Gleichnis bringt jedenfalls beide Bedeutungen zusammen. Der Herr eines Weinbergs hat seine Knechte geschickt, und man hat sie geschlagen oder getötet. „*Einen hatte er noch, einen Sohn,* agapētos. *Den schickte er als Letzten*“ (*Markus* 12:6).
+Erinnert die Stimme über dem Wasser an diesen Sohn? Viele denken das. Der Text sagt es nicht. Ein Gleichnis bringt jedenfalls beide Bedeutungen zusammen. [[Le-maitre-de-la-vigne-louee|Der Herr eines Weinbergs]] hat seine Knechte geschickt, und man hat sie geschlagen oder getötet. „*Einen hatte er noch, einen Sohn,* agapētos. *Den schickte er als Letzten*“ (*Markus* 12:6).
 
 ### Wie man einander nennt
 

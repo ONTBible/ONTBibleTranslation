@@ -10,7 +10,7 @@ Er fragt nicht nach einer Meinung. Er will, dass man [[Le-frere-de-l-homme-qui-r
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lehnt ab: „*Mensch, wer hat mich über euch gesetzt, um zu richten oder um zu teilen?*“ (*Lukas* 12:14). Einen fast gleichen Satz hatte man [[Mosheh|Moshèh]] hingeworfen, als er sich eines Tages in eine Schlägerei zwischen zwei Männern eingemischt hatte: „*Wer hat dich zum **sař** und zum **shofét** über uns gemacht?*“ (*Exodus* 2:14), zum Oberhaupt und zum Richter.
 
-Dann spricht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu allen. Er warnt sie vor der Gier, immer mehr zu haben, und erzählt die Geschichte von einem Reichen. Dieser Mann will größere Scheunen bauen. **ʾĔlohīm** sagt ihm, dass er noch in derselben Nacht sterben wird: „*Was du vorbereitet hast, wem wird es gehören?*“ (*Lukas* 12:20). Wieder geht es darum, an wen ein Besitz geht.
+Dann spricht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu allen. Er warnt sie vor der Gier, immer mehr zu haben, und erzählt die Geschichte von [[Le-riche-aux-greniers|einem Reichen]]. Dieser Mann will größere Scheunen bauen. **ʾĔlohīm** sagt ihm, dass er noch in derselben Nacht sterben wird: „*Was du vorbereitet hast, wem wird es gehören?*“ (*Lukas* 12:20). Wieder geht es darum, an wen ein Besitz geht.
 
 Der Mann aus der Menge antwortet nichts. Man weiß nicht, wie die Sache ausgegangen ist.
 

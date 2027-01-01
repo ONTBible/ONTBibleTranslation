@@ -10,7 +10,7 @@
 
 “*Already the ax is laid at the root of the trees*” (*Matthew* 3:10). The tree without good fruit *ekkoptetai*, “is cut down”, and thrown into the fire. It is [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] who is speaking. (*ekkoptō* / ἐκκόπτω) is to cut so as to remove: *koptō*, “to strike, to cut”, with *ek*, “out of”. Greek says it of the tree that is felled, of the inscription that is erased, of what a surgeon takes out.
 
-In a parable, a man wants to cut down a fig tree: for three years he has been looking for fruit on it. “Ekkopson *it! Why does it make even the soil useless?*” (*Luke* 13:7). The vine grower asks for one more year.
+In a parable, [[Le-proprietaire-du-figuier|a man]] wants to cut down a fig tree: for three years he has been looking for fruit on it. “Ekkopson *it! Why does it make even the soil useless?*” (*Luke* 13:7). [[Le-vigneron-du-figuier|The vine grower]] asks for one more year.
 
 ### The hand, the branch, the pretext
 

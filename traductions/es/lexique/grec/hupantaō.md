@@ -17,7 +17,7 @@ El español tiene que elegir entre «encontrarse con», que puede ocurrir por ca
 
 ### Como amigo o con armas
 
-El encuentro puede ser una batalla. Un rey se pregunta si es capaz, «*con diez mil, de* hupantēsai *al que viene contra él con veinte mil*» (*Lucas* 14:31).
+El encuentro puede ser una batalla. [[Le-roi-qui-compte-ses-soldats|Un rey]] se pregunta si es capaz, «*con diez mil, de* hupantēsai *al que viene contra él con veinte mil*» (*Lucas* 14:31).
 
 También puede ser repentino. Apenas baja [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de la barca, «hupēntēsen *a él, saliendo de las tumbas, un hombre con una* **řūaḥ** *impura*» (*Marcos* 5:2).
 

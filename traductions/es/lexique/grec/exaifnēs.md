@@ -12,7 +12,7 @@ Unos pastores escuchan a un **malʾākh**, «*y* exaifnēs *hubo con el* **malʾ
 
 *Eutheōs*, «enseguida», ata un hecho al anterior. *Exaifnēs* lo suelta. Así, la luz en el camino de [[Dammeseq|Dammèsèq]]: envuelve a [[Shaʾul-de-Tarsos|Shāʾūl]] *exaifnēs*, en el relato (*Hechos de los Apóstoles* 9:3) y cuando lo cuenta él mismo (*Hechos de los Apóstoles* 22:6). Un padre dice también que una **řūaḥ** se apodera de su hijo, y que «exaifnēs» se oyen gritos (*Lucas* 9:39): el griego no dice si grita la **řūaḥ** o el niño.
 
-En la parábola del portero, los servidores deben velar, porque el dueño de la casa vendrá a una hora desconocida: «*que al venir* exaifnēs *no los encuentre dormidos*» (*Marcos* 13:36).
+En la parábola del [[Le-portier-qui-doit-veiller|portero]], los servidores deben velar, porque [[L-homme-parti-en-voyage|el dueño de la casa]] vendrá a una hora desconocida: «*que al venir* exaifnēs *no los encuentre dormidos*» (*Marcos* 13:36).
 
 ## Cómo lo sabemos
 

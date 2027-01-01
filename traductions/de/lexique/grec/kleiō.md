@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Man drückt eine Tür zu, man legt einen Riegel vor: (*kleiō* / κλείω) heißt schließen. Es ist Mitternacht, ein Mann bittet um Brot, und sein Freund antwortet von drinnen: „*Die Tür ist schon* kekleistai“ (*Lukas* 11:7).
+Man drückt eine Tür zu, man legt einen Riegel vor: (*kleiō* / κλείω) heißt schließen. Es ist Mitternacht, [[L-ami-qui-demande-trois-pains|ein Mann]] bittet um Brot, und [[L-ami-deja-couche|sein Freund]] antwortet von drinnen: „*Die Tür ist schon* kekleistai“ (*Lukas* 11:7).
 
 ### Die Tür
 

@@ -12,11 +12,11 @@
 
 ### Einen langen Atem haben
 
-Ein Mann schuldet eine riesige Summe. Er fällt auf die Knie: „Makrothumēson *mit mir, und ich werde dir alles zurückzahlen*“ (*Matthäus* 18:26). Er bittet um Zeit.
+[[Le-serviteur-sans-pitie|Ein Mann]] schuldet eine riesige Summe. Er fällt auf die Knie: „Makrothumēson *mit mir, und ich werde dir alles zurückzahlen*“ (*Matthäus* 18:26). Er bittet um Zeit.
 
 Das Verb (*makrothumeō* / μακροθυμέω) ist gebaut aus *makros*, „lang“, und *thumos*, der Leidenschaft, dem Zorn. Es spricht von ==jemandem, dessen Zorn lange braucht, bis er kommt==. „Geduld haben“ behält davon nur die Dauer.
 
-Im Gleichnis lässt der Herr diesen Mann gehen. Danach richtet ein anderer Knecht dieselbe Bitte an ihn, fast Wort für Wort. Er aber weigert sich (*Matthäus* 18:29-30).
+Im Gleichnis lässt [[Le-roi-qui-regle-ses-comptes|der Herr]] diesen Mann gehen. Danach richtet [[Le-compagnon-qui-doit-cent-deniers|ein anderer Knecht]] dieselbe Bitte an ihn, fast Wort für Wort. Er aber weigert sich (*Matthäus* 18:29-30).
 
 ### Auf den Regen warten
 

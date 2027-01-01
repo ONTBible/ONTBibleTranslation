@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann pflanzt einen Weinberg. „*Er* periethēken *ihm einen Zaun*“ (*Matthäus* 21:33): Er setzt ihn ringsherum. Das Verb (*peritithēmi* / περιτίθημι) verbindet *peri*, „um … herum“, und *tithēmi*, „setzen, legen“.
+[[Le-maitre-de-la-vigne-louee|Ein Mann]] pflanzt einen Weinberg. „*Er* periethēken *ihm einen Zaun*“ (*Matthäus* 21:33): Er setzt ihn ringsherum. Das Verb (*peritithēmi* / περιτίθημι) verbindet *peri*, „um … herum“, und *tithēmi*, „setzen, legen“.
 
 Es steht für das, was man jemandem anlegt. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht es, als [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] eine goldene Kette um den Hals von [[Yosef-fils-de-Yaʿaqov|Yōséf]] legt (*Genesis* 41:42). Da wird ein Mann erhöht.
 

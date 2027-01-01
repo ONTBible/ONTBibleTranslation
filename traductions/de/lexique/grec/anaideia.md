@@ -6,11 +6,11 @@
 
 ## Was das Wort sagt
 
-Es ist Mitternacht. Ein Mann klopft bei seinem Freund an und bittet um drei Brote. Die Tür ist zu, die Kinder liegen im Bett. „*Wenn er auch nicht aufsteht und ihm etwas gibt, weil er sein Freund ist, wird er doch wegen seiner* anaideia *aufwachen und ihm alles geben, was er braucht*“ (*Lukas* 11:8).
+Es ist Mitternacht. [[L-ami-qui-demande-trois-pains|Ein Mann]] geht zu [[L-ami-deja-couche|seinem Freund]] und bittet um drei Brote. Die Tür ist zu, die Kinder liegen im Bett. „*Wenn er auch nicht aufsteht und ihm etwas gibt, weil er sein Freund ist, wird er doch wegen seiner* anaideia *aufwachen und ihm alles geben, was er braucht*“ (*Lukas* 11:8).
 
 Die (*anaideia* / ἀναίδεια) ist ==das Fehlen von Scham==. Das Wort verneint *aidōs*, die Zurückhaltung, die einen davon abhält, zu weit zu gehen. Im Griechischen ist das ein Vorwurf. Viele Übersetzungen machen etwas Milderes daraus, ein „Drängen“.
 
-Der Satz sagt „seiner“, ohne zu verraten, wer gemeint ist. Meist denkt man an den, der klopft und sich traut. Die Grammatik lässt aber auch Platz für den Schläfer.
+Der Satz sagt „seiner“, ohne zu verraten, wer gemeint ist. Meist denkt man an den, der kommt und sich traut. Die Grammatik lässt aber auch Platz für den Schläfer.
 
 ## Woher wir das wissen
 

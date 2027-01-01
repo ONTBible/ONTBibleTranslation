@@ -16,7 +16,7 @@ In [[Korinthos]], [[Sostenes|Sōsthenēs]], the leader of the synagogue, is seiz
 
 ### Striking oneself
 
-A tax collector stands at a distance and will not even raise his eyes towards the **shāmayim**. “*He* etupte *his chest, saying:* **ʾĔlohīm**, *be favourable to me*” (*Luke* 18:13). The crowds make the same gesture as they leave the place where [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has just died (*Luke* 23:48).
+[[Le-collecteur-d-impots-qui-prie-au-Temple|A tax collector]] stands at a distance and will not even raise his eyes towards the **shāmayim**. “*He* etupte *his chest, saying:* **ʾĔlohīm**, *be favourable to me*” (*Luke* 18:13). The crowds make the same gesture as they leave the place where [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has just died (*Luke* 23:48).
 
 ### Without the hand
 

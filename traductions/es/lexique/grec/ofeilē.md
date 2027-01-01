@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-La (*ofeilē* / ὀφειλή) es la deuda, y en un sentido más amplio lo que le corresponde a alguien. Un amo le recuerda a su servidor lo que le borró: «*Toda aquella* ofeilē *te la perdoné, porque me lo suplicaste*» (*Mateo* 18:32). Ahí es una suma.
+La (*ofeilē* / ὀφειλή) es la deuda, y en un sentido más amplio lo que le corresponde a alguien. [[Le-roi-qui-regle-ses-comptes|Un amo]] le recuerda a [[Le-serviteur-sans-pitie|su servidor]] lo que le borró: «*Toda aquella* ofeilē *te la perdoné, porque me lo suplicaste*» (*Mateo* 18:32). Ahí es una suma.
 
 En plural, [[Shaʾul-de-Tarsos|Shāʾūl]] amplía: «*Den a todos las* ofeilas: *a quien el impuesto, el impuesto; a quien la tasa, la tasa; a quien el temor, el temor; a quien el honor, el honor*» (*Romanos* 13:7). La lista empieza por el dinero y termina en el honor, bajo la misma palabra.
 

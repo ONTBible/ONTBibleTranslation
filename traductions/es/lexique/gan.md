@@ -12,7 +12,7 @@
 
 *Gan* (*gan* / גַּן) viene de *gānan*, ==cubrir, rodear, proteger==. [[Yeshaʿyahu|Isaías]] usa ese verbo para **YHWH** sobre [[Yerushalayim|Yəřūshālayim]]: la cubrirá «*como pájaros que vuelan*» (Isaías 31:5).
 
-Un *gan* no es, pues, «la naturaleza». Es ==un pedazo de tierra cercado y guardado==. Los hay de todos los tamaños: un huerto que se riega con el pie (Deuteronomio 11:10), el jardín del rey junto a la muralla (2 Reyes 25:4). El Cantar lo dice de la amada: es «*un* gan *cerrado*» (Cantar de los Cantares 4:12).
+Un *gan* no es, pues, «la naturaleza». Es ==un pedazo de tierra cercado y guardado==. Los hay de todos los tamaños: un huerto que se riega con el pie (Deuteronomio 11:10), el jardín del rey junto a la muralla (2 Reyes 25:4). El Cantar lo dice de [[La-Shulammit|la amada]]: es «*un* gan *cerrado*» (Cantar de los Cantares 4:12).
 
 ## El Jardín de ʿÉdèn
 

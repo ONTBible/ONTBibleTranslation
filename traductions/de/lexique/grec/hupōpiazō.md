@@ -13,7 +13,7 @@ Ein Faustschlag unter das Auge, und die Spur bleibt. Das Verb (*hupōpiazō* / �
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] bleibt beim Bild des Kampfes. Eben hat er gesagt, dass er boxt, und zwar nicht in die Luft. Er fährt fort: „*Nein, ich* hupōpiazō *meinen Körper und mache ihn zum Sklaven*“ (*1. Korinther* 9:27). Der Schlag gilt ihm selbst.
 
-In einem Gleichnis kommt eine Witwe immer wieder und verlangt ihr Recht. Schließlich gibt der Richter nach, „*damit sie nicht endlos kommt und mich* hupōpiazē“ (*Lukas* 18:5). Gewöhnlich versteht man: mich zermürbt. Die erste Bedeutung bleibt hörbar, und dann redet der Richter, als hätte er Angst vor den Schlägen der Witwe.
+In einem Gleichnis kommt [[La-veuve-qui-insiste|eine Witwe]] immer wieder und verlangt ihr Recht. Schließlich gibt [[Le-juge-sans-crainte|der Richter]] nach, „*damit sie nicht endlos kommt und mich* hupōpiazē“ (*Lukas* 18:5). Gewöhnlich versteht man: mich zermürbt. Die erste Bedeutung bleibt hörbar, und dann redet der Richter, als hätte er Angst vor den Schlägen der Witwe.
 
 ## Woher wir das wissen
 

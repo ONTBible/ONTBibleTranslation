@@ -10,7 +10,7 @@
 
 An open sore is a *helkos*. The verb (*helkoomai* / ἑλκόομαι) means to be covered with sores, to suffer from them. The Greeks also use it for a gash cut into a tree.
 
-At the gate of a rich man dressed in purple and fine linen lies a poor man named [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], “heilkōmenos” (*Luke* 16:20): covered with sores. The next verse picks up the simple word: “*the dogs would come and lick his* helkē” (16:21).
+At the gate of [[Le-riche-a-la-porte-d-ʾElʿazar|a rich man]] dressed in purple and fine linen lies a poor man named [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], “heilkōmenos” (*Luke* 16:20): covered with sores. The next verse picks up the simple word: “*the dogs would come and lick his* helkē” (16:21).
 
 ## How we know this
 

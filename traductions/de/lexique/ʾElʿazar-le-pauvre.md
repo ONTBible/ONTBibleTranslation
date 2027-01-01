@@ -24,7 +24,7 @@ Aus dem **Shəʾōl** — das Griechische sagt *hadēs*, das Wort, mit dem die S
 
 ## Was die Erzählung aus dem Namen macht
 
-==Von allen Figuren, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in seinen Gleichnissen erfindet, trägt nur er einen Namen.== Auch [[ʾAvraham|ʾAvřāhām]] wird genannt, aber ihn kannten die Zuhörer schon. Der Reiche hat keinen: Der Text nennt ihn nur *plousios*, den Reichen. Der Arme hat seinen, und es ist dieser — ==**ʾÉl** hat geholfen==. Er sagt in der ganzen Erzählung kein Wort. Die Erzählung kommentiert seinen Namen nicht: Sie gibt ihn, und sie gibt ihn nur ihm.
+==Von allen Figuren, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in seinen Gleichnissen erfindet, trägt nur er einen Namen.== Auch [[ʾAvraham|ʾAvřāhām]] wird genannt, aber ihn kannten die Zuhörer schon. [[Le-riche-a-la-porte-d-ʾElʿazar|Der Reiche]] hat in den meisten Handschriften keinen: Der Text nennt ihn nur *plousios*, den Reichen. Der Arme hat seinen, und es ist dieser — ==**ʾÉl** hat geholfen==. Er sagt in der ganzen Erzählung kein Wort. Die Erzählung kommentiert seinen Namen nicht: Sie gibt ihn, und sie gibt ihn nur ihm.
 
 ## Auf Griechisch
 

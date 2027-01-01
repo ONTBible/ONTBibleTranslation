@@ -14,7 +14,7 @@
 
 Sie ist die jüngere der beiden Töchter von [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1. Samuel* 14:49). Die Erzählung hält sie ==zwischen ihrem Vater und ihrem Mann==, und sie stellt sie zweimal an ein Fenster.
 
-„*Mīkhal, Tochter von [[Shaʾul-fils-de-Qish|Shāʾūl]], liebte [[Dawid|Dāwid]]*“ (*1. Samuel* 18:20). In den Erzählungen der hebräischen Bibel ist sie ==die einzige Frau, von der gesagt wird, dass sie einen Mann liebt, der nicht ihr Sohn ist==. Nur die Geliebte im *Hohelied* sagt es auch, in einem Gedicht. [[Shaʾul-fils-de-Qish|Shāʾūl]] macht es sich zunutze: Als Brautpreis verlangt er hundert **ʿořlāh** von [[Pelishtim|Pəlishtīm]] und hofft, dass [[Dāwid]] fällt. [[Dawid|Dāwid]] bringt zweihundert davon und bekommt sie (*1. Samuel* 18:25-27).
+„*Mīkhal, Tochter von [[Shaʾul-fils-de-Qish|Shāʾūl]], liebte [[Dawid|Dāwid]]*“ (*1. Samuel* 18:20). In den Erzählungen der hebräischen Bibel ist sie ==die einzige Frau, von der gesagt wird, dass sie einen Mann liebt, der nicht ihr Sohn ist==. Nur [[La-Shulammit|die Geliebte]] im *Hohelied* sagt es auch, in einem Gedicht. [[Shaʾul-fils-de-Qish|Shāʾūl]] macht es sich zunutze: Als Brautpreis verlangt er hundert **ʿořlāh** von [[Pelishtim|Pəlishtīm]] und hofft, dass [[Dāwid]] fällt. [[Dawid|Dāwid]] bringt zweihundert davon und bekommt sie (*1. Samuel* 18:25-27).
 
 Das erste Fenster. Die Männer von [[Shaʾul-fils-de-Qish|Shāʾūl]] bewachen das Haus, um [[Dawid|Dāwid]] am Morgen zu töten. Mīkhal lässt ihn durch das Fenster hinunter, und er flieht. Dann legt sie die *təřāfīm* ins Bett, legt ans Kopfende ein Geflecht aus Ziegenhaar — das hebräische Wort ist nicht sicher — und deckt alles mit einem Kleid zu (*1. Samuel* 19:12-13). Vor ihrem Vater lügt sie, um ihren Mann zu decken.
 

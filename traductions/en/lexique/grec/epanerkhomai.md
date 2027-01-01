@@ -9,9 +9,9 @@
 
 ## What the word says
 
-A man from [[Shomron|Shoməřōn]] has taken a wounded man to an inn. The next day, he gives the innkeeper two denarii and promises: “*whatever more you spend, I myself, on my return, will pay you back*” (*Luke* 10:35). “On my return” is said with the verb (*epanerkhomai* / ἐπανέρχομαι): to retrace your steps, to get back to the place you set out from.
+[[Le-Samaritain-qui-s-arrete|A man]] from [[Shomron|Shoməřōn]] has taken [[L-homme-blesse-sur-la-route-de-Yeriḥo|a wounded man]] to an inn. The next day, he gives [[L-aubergiste|the innkeeper]] two denarii and promises: “*whatever more you spend, I myself, on my return, will pay you back*” (*Luke* 10:35). “On my return” is said with the verb (*epanerkhomai* / ἐπανέρχομαι): to retrace your steps, to get back to the place you set out from.
 
-The other use is also in a parable. A man of high birth has gone far away to receive kingship. “*On his return, having received the kingship*”, he sends for the servants he had left money with, to find out what they have made of it (*Luke* 19:15).
+The other use is also in a parable. [[L-homme-bien-ne-qui-va-chercher-un-royaume|A man of high birth]] has gone far away to receive kingship. “*On his return, having received the kingship*”, he sends for the servants he had left money with, to find out what they have made of it (*Luke* 19:15).
 
 In both stories, ==the one who comes back settles the accounts==.
 

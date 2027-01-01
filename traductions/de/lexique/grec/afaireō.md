@@ -14,7 +14,7 @@ In der Nacht der Verhaftung zieht einer von denen, die bei [[Yeshuaʿ-de-Natsrat
 
 ### Was man verliert, wovon man befreit wird
 
-Der Verwalter muss erleben, dass sein Herr ihm das Amt wegnimmt (*Lukas* 16:3). [[Miryam-de-Beit-Anyah|Miřyām]] dagegen hat einen Anteil gewählt, „*der ihr nicht weggenommen wird*“ (*Lukas* 10:42). Und auch eine Last kann man wegnehmen. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], schwanger nach Jahren ohne Kind, sagt, der Herr habe „*meine Schande unter den Menschen wegnehmen*“ wollen (*Lukas* 1:25).
+[[L-intendant-habile|Der Verwalter]] muss erleben, dass [[Le-riche-a-l-intendant|sein Herr]] ihm das Amt wegnimmt (*Lukas* 16:3). [[Miryam-de-Beit-Anyah|Miřyām]] dagegen hat einen Anteil gewählt, „*der ihr nicht weggenommen wird*“ (*Lukas* 10:42). Und auch eine Last kann man wegnehmen. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], schwanger nach Jahren ohne Kind, sagt, der Herr habe „*meine Schande unter den Menschen wegnehmen*“ wollen (*Lukas* 1:25).
 
 ### Die Verfehlung entfernen
 

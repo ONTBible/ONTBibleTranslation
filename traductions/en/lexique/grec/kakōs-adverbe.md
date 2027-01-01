@@ -24,7 +24,7 @@ Slapped for an answer he gave, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “*If I
 
 ### A play on words
 
-Some vine growers have killed the owner's son. What will the owner do? “Kakous kakōs *he will destroy them*” (*Matthew* 21:41). They are bad, and he will bring them to a bad end. The Greeks liked this phrase, in which the adjective and the adverb knock together.
+Some vine growers have killed [[Le-maitre-de-la-vigne-louee|the owner]]'s [[Le-fils-du-maitre-de-la-vigne|son]]. What will the owner do? “Kakous kakōs *he will destroy them*” (*Matthew* 21:41). They are bad, and he will bring them to a bad end. The Greeks liked this phrase, in which the adjective and the adverb knock together.
 
 ## How we know this
 

@@ -33,7 +33,7 @@ In the Bible, answers often come in the morning.
 
 So people who are suffering begin to wait for it. “*In the evening, weeping comes to stay the night; and in the morning, a shout of joy*” (*Psalms* 30:6 (30:5)). Weeping is a guest here. It arrives late, and it has a bed for one night.
 
-In the destroyed city, a man who has lost everything says that the acts of **ḥèsèd** of **YHWH** are not finished: “*they are new every morning*” (*ḥădāshīm la-bəqāřīm*, *Lamentations* 3:23). ==Nothing has been repaired yet. But day has broken, one more time.==
+In the destroyed city, [[Le-gever-des-Lamentations|a man]] who has lost everything calls to mind the acts of **ḥèsèd** of **YHWH**. His compassions have not run out, he says: “*they are new every morning*” (*ḥădāshīm la-bəqāřīm*, *Lamentations* 3:23). ==Nothing has been repaired yet. But day has broken, one more time.==
 
 ## A shepherd counts his animals
 

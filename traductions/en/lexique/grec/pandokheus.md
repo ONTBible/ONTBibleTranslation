@@ -11,7 +11,7 @@
 
 The man who keeps the inn has the same name as his house: (*pandokheus* / πανδοχεύς), “the one who takes everyone in”. Some Greeks even gave this name to the number ten, because it contains everything.
 
-In the story, the wounded man has just arrived at the inn. The next day, the man from [[Shomron|Shoməřōn]] takes out two denarii and gives them to the *pandokheus*: “*Take care of him, and whatever more you spend, I will pay you back myself when I return*” (*Luke* 10:35). The innkeeper says nothing. The story stops on this promise.
+In the story, [[L-homme-blesse-sur-la-route-de-Yeriḥo|the wounded man]] has just arrived at the inn. The next day, [[Le-Samaritain-qui-s-arrete|the man]] from [[Shomron|Shoməřōn]] takes out two denarii and gives them to the *pandokheus*: “*Take care of him, and whatever more you spend, I will pay you back myself when I return*” (*Luke* 10:35). [[L-aubergiste|The innkeeper]] says nothing. The story stops on this promise.
 
 ## How we know this
 

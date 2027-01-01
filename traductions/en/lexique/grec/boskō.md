@@ -10,7 +10,7 @@
 
 A herd is grazing on a slope, with men in charge of it. (*Boskō* / βόσκω) means putting animals out to graze, feeding them. In the passive form, it is the animal itself that grazes.
 
-Of nine uses, seven speak of pigs. “*There was there, near the mountain, a large herd of pigs grazing*” (*Mark* 5:11). And the son who has spent everything is sent into the fields “*to* boskein *pigs*” (*Luke* 15:15).
+Of nine uses, seven speak of pigs. “*There was there, near the mountain, a large herd of pigs grazing*” (*Mark* 5:11). And [[Le-fils-qui-part-au-loin|the son]] who has spent everything is sent into the fields “*to* boskein *pigs*” (*Luke* 15:15).
 
 The two others are for [[Kefaʾ|Kéfāʾ]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to him: “Boske *my lambs*” (*John* 21:15), then “Boske *my sheep*” (*John* 21:17). Between the two, he uses *poimainō*, which is wider: to tend the flock, to watch over it. *Boskō* keeps to the feeding.
 

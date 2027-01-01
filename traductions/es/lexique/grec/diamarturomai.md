@@ -17,7 +17,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, 22 de los 30 usos 
 
 ### Advertir
 
-Un rico, en medio de los tormentos, piensa en sus cinco hermanos. Pide que alguien vaya a verlos «*para que les* diamarturētai, *y no vengan ellos también a este lugar de tormento*» (*Lucas* 16:28).
+[[Le-riche-a-la-porte-d-ʾElʿazar|Un rico]], en medio de los tormentos, piensa en sus cinco hermanos. Pide que alguien vaya a verlos «*para que les* diamarturētai, *y no vengan ellos también a este lugar de tormento*» (*Lucas* 16:28).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] recibe a su vez la advertencia: de ciudad en ciudad, la **Řūaḥ ha-Qodèsh** *diamarturetai* que lo esperan cadenas (*Hechos de los Apóstoles* 20:23).
 

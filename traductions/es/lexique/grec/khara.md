@@ -13,7 +13,7 @@
 
 Llaman a la puerta, de noche. La sirvienta [[Rode|Rodē]] va a ver y reconoce la voz de [[Kefaʾ|Kéfāʾ]], a quien todos creían en la cárcel: «*por su* kharas, *no abrió el portón, sino que entró corriendo*» (*Hechos de los Apóstoles* 12:14). La alegría, (*khara* / χαρά), la hizo correr y olvidar lo principal.
 
-El nombre viene de *khairō*, «alegrarse», que servía también para saludar. En una parábola, un hombre encuentra un tesoro en un campo. «*Por su* kharas, *va, vende todo lo que tiene y compra aquel campo*» (*Mateo* 13:44).
+El nombre viene de *khairō*, «alegrarse», que servía también para saludar. En una parábola, [[L-homme-au-tresor-cache|un hombre]] encuentra un tesoro en un campo. «*Por su* kharas, *va, vende todo lo que tiene y compra aquel campo*» (*Mateo* 13:44).
 
 ### Lo que oía el hebreo
 

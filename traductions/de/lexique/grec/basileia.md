@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann von vornehmer Herkunft reist in ein fernes Land, „*um für sich eine* basileian *zu empfangen und zurückzukehren*“ (*Lukas* 19:12). Er zieht nicht aus, um ein Land zu erobern: Er holt sich das Recht, über sein eigenes zu herrschen. Das ist die (*basileia* / βασιλεία) zuerst: ==die Macht eines Königs, die Tatsache, dass er herrscht==. Das Land und das Volk kommen danach.
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Ein Mann von vornehmer Herkunft]] reist in ein fernes Land, „*um für sich eine* basileian *zu empfangen und zurückzukehren*“ (*Lukas* 19:12). Er zieht nicht aus, um ein Land zu erobern: Er holt sich das Recht, über sein eigenes zu herrschen. Das ist die (*basileia* / βασιλεία) zuerst: ==die Macht eines Königs, die Tatsache, dass er herrscht==. Das Land und das Volk kommen danach.
 
 ### Königsherrschaft oder Königreich
 

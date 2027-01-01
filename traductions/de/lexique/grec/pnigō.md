@@ -8,11 +8,11 @@
 
 ## Was das Wort sagt
 
-Eine Hand drückt eine Kehle zu. In einem Gleichnis ist einem Knecht gerade eine riesige Schuld erlassen worden. Er geht hinaus, trifft einen anderen Knecht, der ihm hundert Denare schuldet, „*packte ihn,* epnigen *ihn und sagte: Gib zurück, was du schuldest*“ (*Matthäus* 18:28).
+Eine Hand drückt eine Kehle zu. In einem Gleichnis ist [[Le-serviteur-sans-pitie|einem Knecht]] gerade eine riesige Schuld erlassen worden. Er geht hinaus, trifft [[Le-compagnon-qui-doit-cent-deniers|einen anderen Knecht]], der ihm hundert Denare schuldet, „*packte ihn,* epnigen *ihn und sagte: Gib zurück, was du schuldest*“ (*Matthäus* 18:28).
 
 (*pnigō* / πνίγω) heißt: den Atem abschneiden. Hände können das, aber auch Wasser, Pflanzen oder Hitze. Bei drückendem Wetter sagten die Griechen *pnigei*, „es ist zum Ersticken“. Sie sagten es sogar von einer Sorge: „was mich am meisten würgt“.
 
-Das Deutsche wechselt je nach Ursache das Verb. Auf dem Feld des Sämanns „*wuchsen die Dornen auf und* epnixan *sie*“ (*Matthäus* 13:7): Sie ersticken das Korn. Im See „epnigonto“ etwa zweitausend Schweine (*Markus* 5:13): Sie ertrinken.
+Das Deutsche wechselt je nach Ursache das Verb. Auf dem Feld [[Le-semeur|des Sämanns]] „*wuchsen die Dornen auf und* epnixan *sie*“ (*Matthäus* 13:7): Sie ersticken das Korn. Im See „epnigonto“ etwa zweitausend Schweine (*Markus* 5:13): Sie ertrinken.
 
 ## Woher wir das wissen
 

@@ -20,7 +20,7 @@ Die **ʾèřèts** ist ==der Bereich==, das Land. Man wohnt darin, man bekommt e
 
 Die **ʾădāmāh** ist ==der Ackerboden==. Man bearbeitet sie, man ist aus ihr genommen, man kehrt zu ihr zurück. Sie kann auch so getroffen werden, dass sie nicht mehr gibt, was sie geben soll.
 
-Der **tévél** ist ==die bewohnte Weite==. Mit ihm macht man ==nichts==, und gerade daran erkennst du ihn. Mit den ersten beiden kann man umgehen. Das dritte Wort meint ==die Weite, weil und solange sie Lebende trägt==. Nimm die Lebenden weg, und es wird ein Vorwurf daraus: Der König von [[Bāvèl]] hat „*aus dem **tévél** eine Wüste gemacht und seine Städte niedergerissen*“ (*Jesaja* 14:17).
+Der **tévél** ist ==die bewohnte Weite==. Mit ihm macht man ==nichts==, und gerade daran erkennst du ihn. Mit den ersten beiden kann man umgehen. Das dritte Wort meint ==die Weite, weil und solange sie Lebende trägt==. Nimm die Lebenden weg, und es wird ein Vorwurf daraus: [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|Der König]] von [[Bāvèl]] hat „*aus dem **tévél** eine Wüste gemacht und seine Städte niedergerissen*“ (*Jesaja* 14:17).
 
 ## Drei Dinge, die der Text zeigt
 

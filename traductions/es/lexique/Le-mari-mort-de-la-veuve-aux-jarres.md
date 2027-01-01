@@ -4,7 +4,7 @@
 
 Solo lo conocemos por [[La-veuve-aux-jarres-d-huile|su viuda]]. Ella clama a [[ʾElishaʿ|ʾĔlīshāʿ]]: «*Tu servidor, mi* **ʾīsh**, *ha muerto. Y tú sabes que tu servidor temía a* **YHWH**» (*2 Reyes* 4:1).
 
-Formaba parte de los «*hijos de los* **nəvīʾīm**», esos hombres a los que se ve a menudo alrededor de [[ʾElishaʿ|ʾĔlīshāʿ]]. Tenía una mujer y dos hijos. [[ʾElishaʿ|ʾĔlīshāʿ]] lo conocía. Deja una deuda, y [[Le-creancier-de-la-veuve-aux-jarres|el acreedor]] viene a llevarse a los dos niños como esclavos. El texto no da su nombre. No dice ni de qué murió, ni por qué debía dinero.
+Formaba parte de los «*hijos de los* **nəvīʾīm**», esos hombres a los que se ve a menudo alrededor de [[ʾElishaʿ|ʾĔlīshāʿ]]. Tenía una mujer y [[Les-deux-fils-de-la-veuve-aux-jarres|dos hijos]]. [[ʾElishaʿ|ʾĔlīshāʿ]] lo conocía. Deja una deuda, y [[Le-creancier-de-la-veuve-aux-jarres|el acreedor]] viene a llevarse a los dos niños como esclavos. El texto no da su nombre. No dice ni de qué murió, ni por qué debía dinero.
 
 ## Un nombre que le dieron
 

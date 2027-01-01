@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre quiere construir una torre. Primero se sienta y calcula el gasto, para ver «*si tiene con qué llegar hasta el* apartismon» (*Lucas* 14:28). El (*apartismos* / ἀπαρτισμός) es ==la terminación==, la obra llevada hasta el final. Los griegos usaban también la palabra en un giro que quiere decir «con precisión».
+[[L-homme-qui-batit-une-tour|Un hombre]] quiere construir una torre. Primero se sienta y calcula el gasto, para ver «*si tiene con qué llegar hasta el* apartismon» (*Lucas* 14:28). El (*apartismos* / ἀπαρτισμός) es ==la terminación==, la obra llevada hasta el final. Los griegos usaban también la palabra en un giro que quiere decir «con precisión».
 
 Lo que sigue muestra lo contrario: los cimientos están ahí, el hombre no pudo acabar, y los que miran se burlan de él.
 

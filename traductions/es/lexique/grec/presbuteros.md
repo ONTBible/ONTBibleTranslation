@@ -12,7 +12,7 @@
 
 ### El mayor de los dos
 
-Una finca, una tarde de fiesta. Se oyen música y bailes, y alguien vuelve del campo: «*su hijo, el mayor, estaba en el campo*» (*ho huios autou ho presbuteros* / ὁ υἱὸς αὐτοῦ ὁ πρεσβύτερος), *Lucas* 15:25. *Presbuteros* es ==un comparativo==: «mayor que». Viene de *presbus*, «viejo», y dice ante todo una relación entre dos personas.
+Una finca, una tarde de fiesta. Se oyen música y bailes, y [[Le-fils-aine-qui-ne-veut-pas-entrer|alguien]] vuelve del campo: «*su hijo, el mayor, estaba en el campo*» (*ho huios autou ho presbuteros* / ὁ υἱὸς αὐτοῦ ὁ πρεσβύτερος), *Lucas* 15:25. *Presbuteros* es ==un comparativo==: «mayor que». Viene de *presbus*, «viejo», y dice ante todo una relación entre dos personas.
 
 Luego la palabra se vuelve un título. Los relatos de la buena noticia nombran a «*los ancianos*» del pueblo junto a los jefes de los **kohănīm**. Y las primeras comunidades los establecen: «*les designaron ancianos en cada comunidad*» (*kat' ekklēsian presbuterous* / κατ’ ἐκκλησίαν πρεσβυτέρους), *Hechos de los Apóstoles* 14:23.
 

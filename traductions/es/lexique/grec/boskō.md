@@ -10,7 +10,7 @@
 
 Un rebaño pasta en una ladera, unos hombres lo llevan. (*Boskō* / βόσκω) es apacentar, dar de comer a los animales. En la forma pasiva, es el animal mismo el que pasta.
 
-De nueve usos, siete hablan de cerdos. «*Había allí, cerca del monte, una gran piara de cerdos paciendo*» (*Marcos* 5:11). Y al hijo que se lo ha gastado todo lo mandan al campo a «boskein *cerdos*» (*Lucas* 15:15).
+De nueve usos, siete hablan de cerdos. «*Había allí, cerca del monte, una gran piara de cerdos paciendo*» (*Marcos* 5:11). Y al [[Le-fils-qui-part-au-loin|hijo]] que se lo ha gastado todo lo mandan al campo a «boskein *cerdos*» (*Lucas* 15:15).
 
 Los otros dos son para [[Kefaʾ|Kéfāʾ]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice: «Boske *mis corderos*» (*Juan* 21:15), y luego «Boske *mis ovejas*» (*Juan* 21:17). Entre los dos usa *poimainō*, más amplio: guardar el rebaño, velar por él. *Boskō* se limita al alimento.
 

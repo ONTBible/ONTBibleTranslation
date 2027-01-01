@@ -21,7 +21,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es a
 
 ### Wer geführt werden muss
 
-Mehrmals braucht der, den man hineinbringt, jemanden, der ihn führt. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist ein kleines Kind, als seine Eltern ihn in den Tempel bringen (*Lukas* 2:27). [[Shaʾul-de-Tarsos|Shāʾūl]] sieht nichts mehr, und seine Gefährten „*führten ihn an der Hand und* eisēgagon *ihn nach* [[Dammeseq|Dammèsèq]]“ (*Apostelgeschichte* 9:8). In einem Gleichnis lässt der Hausherr die Armen, die Verkrüppelten, die Blinden und die Lahmen holen: „eisagage *hierher*“ (*Lukas* 14:21).
+Mehrmals braucht der, den man hineinbringt, jemanden, der ihn führt. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist ein kleines Kind, als seine Eltern ihn in den Tempel bringen (*Lukas* 2:27). [[Shaʾul-de-Tarsos|Shāʾūl]] sieht nichts mehr, und seine Gefährten „*führten ihn an der Hand und* eisēgagon *ihn nach* [[Dammeseq|Dammèsèq]]“ (*Apostelgeschichte* 9:8). In einem Gleichnis lässt [[L-homme-au-grand-repas|der Hausherr]] die Armen, die Verkrüppelten, die Blinden und die Lahmen holen: „eisagage *hierher*“ (*Lukas* 14:21).
 
 ## Woher wir das wissen
 

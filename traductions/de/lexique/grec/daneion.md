@@ -10,7 +10,7 @@
 
 Eine Summe, die man bekommen hat und zurückgeben muss: (*daneion* / δάνειον), das Darlehen.
 
-Im Gleichnis schuldet ein Knecht seinem König zehntausend Talente. Er wirft sich ihm zu Füßen und bittet um Aufschub. Er bekommt etwas ganz anderes: Der Herr, von Mitgefühl ergriffen, „*ließ ihn gehen und erließ ihm den* daneion“ (*Matthäus* 18:27).
+Im Gleichnis schuldet [[Le-serviteur-sans-pitie|ein Knecht]] [[Le-roi-qui-regle-ses-comptes|seinem König]] zehntausend Talente. Er wirft sich ihm zu Füßen und bittet um Aufschub. Er bekommt etwas ganz anderes: Der Herr, von Mitgefühl ergriffen, „*ließ ihn gehen und erließ ihm den* daneion“ (*Matthäus* 18:27).
 
 Meist übersetzt man mit „Schuld“, und das passt auch. Das Griechische fügt eine Nuance hinzu: ==Dieses Geld war geliehen==. Als der Herr später an das erinnert, was er erlassen hat, gebraucht er ein anderes Wort, *ofeilē*, das, was man schuldet (*Matthäus* 18:32).
 

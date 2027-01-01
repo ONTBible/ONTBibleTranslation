@@ -10,7 +10,7 @@
 
 A **malʾākh** speaks in a dream to [[Yosef-epoux-de-Miryam|Yōséf]]: “*Flee to* [[Mitsrayim|Mitsřayim]], *and stay* ekei *until I speak to you*” (*Matthew* 2:13). The word (*ekei* / ἐκεῖ) points to a place where the speaker is not: “there”, “over there”. English “there” does the same work. *Ekei* stands in clear contrast to “here”.
 
-*James* imagines two men who come into an assembly. The rich man is told: “*Sit here, in the good place.*” The poor man: “*Stand, or sit* ekei, *at the foot of my footstool*” (*James* 2:3).
+*James* imagines two men who come into an assembly. The [[L-homme-a-l-anneau-d-or|rich man]] is told: “*Sit here, in the good place.*” The [[Le-pauvre-qu-on-laisse-debout|poor man]]: “*Stand, or sit* ekei, *at the foot of my footstool*” (*James* 2:3).
 
 ### With a verb that moves
 
@@ -20,7 +20,7 @@ Greek has another word, *ekeise*, to say “to that place”. But *ekei* readily
 
 In the Septuagint, the Greek translation of the Hebrew Bible, 546 of the 596 uses compared stand for (*shām* / שָׁם | *ekei* / ἐκεῖ). ==Here the two languages answer each other almost word for word.==
 
-Yet Hebrew has a turn of phrase all its own. It says “the place where… there”, naming the spot twice. You hear it in Revelation: the woman flees into the wilderness, “*where she has* ekei *a place prepared by* **ʾĔlohīm**” (*Revelation* 12:6). In English, that second “there” is one too many. In Hebrew it is not.
+Yet Hebrew has a turn of phrase all its own. It says “the place where… there”, naming the spot twice. You hear it in Revelation: [[La-femme-vetue-du-soleil|the woman]] flees into the wilderness, “*where she has* ekei *a place prepared by* **ʾĔlohīm**” (*Revelation* 12:6). In English, that second “there” is one too many. In Hebrew it is not.
 
 ### Where… there
 

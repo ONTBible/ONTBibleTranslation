@@ -2,7 +2,7 @@
 
 ## At Mitspéh of Mōʾāv
 
-[[Dawid|Dāwid]] is on the run, and [[Shaʾul-fils-de-Qish|Shāʾūl]] is looking for him. He arrives at Mitspéh, in the land of [[Moʾav|Mōʾāv]], and asks the **mèlèkh** to take in his father and [[La-mere-de-Dawid|his mother]], “*until I know what* **ʾĔlohīm** *will do with me*” (*1 Samuel* 22:3).
+[[Dawid|Dāwid]] is on the run, and [[Shaʾul-fils-de-Qish|Shāʾūl]] is looking for him. He arrives at [[Mitspeh-de-Moʾav|Mitspéh]], in the land of [[Moʾav|Mōʾāv]], and asks the **mèlèkh** to take in his father and [[La-mere-de-Dawid|his mother]], “*until I know what* **ʾĔlohīm** *will do with me*” (*1 Samuel* 22:3).
 
 The text does not report the king's answer. But the parents settle in: “*they stayed with him all the time that* [[Dawid|Dāwid]] *was in the stronghold*” (*1 Samuel* 22:4). The king's name is not given.
 

@@ -12,7 +12,7 @@
 
 ## Was das Korpus daraus macht
 
-Der Text stellt ihn mit einer vollen Wendung vor: *ʾīsh gibbōř ḥayil* — ein **ʾīsh**, ein **gibbōř** voller Kraft, ==aus der Familie von [[ʾĔlīmèlèkh]]==, in [[Beit-Leḥem|Béth Lèḥèm]]. Er hat Felder, Erntearbeiter, [[Le-serviteur-de-Boʿaz-a-la-tete-des-moissonneurs|einen Verwalter]].
+Der Text stellt ihn mit einer vollen Wendung vor: **ʾīsh** **gibbōř** **ḥayil** — ein **ʾīsh**, ein **gibbōř** voller Kraft, ==aus der Familie von [[ʾĔlīmèlèkh]]==, in [[Beit-Leḥem|Béth Lèḥèm]]. Er hat Felder, Erntearbeiter, [[Le-serviteur-de-Boʿaz-a-la-tete-des-moissonneurs|einen Verwalter]].
 
 Er kommt aus der Stadt und grüßt seine Erntearbeiter: „**YHWH** sei mit euch“. Sie antworten: „**YHWH** segne dich“. Das erste Wort, das man von ihm hört, ==nennt **YHWH**==.
 

@@ -8,7 +8,7 @@
 
 ### Someone is missing, and you look
 
-A twelve-year-old child is not in the group going home. His parents find him in the Temple, and his mother says to him: “*your father and I, in anguish*, ezētoumen *you*” (*Luke* 2:48). (*Zēteō* / ζητέω) is to look for: a person, an object, fruit on a fig tree. A merchant *zēteō* fine pearls (*Matthew* 13:45).
+A twelve-year-old child is not in the group going home. His parents find him in the Temple, and his mother says to him: “*your father and I, in anguish*, ezētoumen *you*” (*Luke* 2:48). (*Zēteō* / ζητέω) is to look for: a person, an object, fruit on a fig tree. [[Le-marchand-de-perles|A merchant]] *zēteō* fine pearls (*Matthew* 13:45).
 
 The Greeks also use it for the hunter tracking a hare, for the judge who investigates, for the philosopher who examines a question.
 

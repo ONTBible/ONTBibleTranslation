@@ -11,7 +11,7 @@
 
 ### Tú haz lo mismo
 
-La parábola ha terminado. ¿Cuál de los tres fue el prójimo del hombre que cayó en manos de los bandidos? «*El que tuvo compasión de él*», responde el experto en la *Tōřāh* que lo interrogaba. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice entonces: «*Ve, y tú también haz* homoiōs» (*Lucas* 10:37).
+La parábola ha terminado. ¿Cuál de los tres fue el prójimo del [[L-homme-blesse-sur-la-route-de-Yeriḥo|hombre que cayó en manos de los bandidos]]? «*El que tuvo compasión de él*», responde el experto en la *Tōřāh* que lo interrogaba. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice entonces: «*Ve, y tú también haz* homoiōs» (*Lucas* 10:37).
 
 El adverbio (*homoiōs* / ὁμοίως) viene de *homoios*, «parecido»: de la misma manera, igualmente. *Lucas* es quien más lo usa, 11 de las 31 veces, y varias veces con el verbo «hacer». [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] quiere que el que tiene dos túnicas comparta con el que no tiene, y «*que el que tiene qué comer haga* homoiōs» (*Lucas* 3:11). O también: «*Como quieren que los hombres hagan con ustedes, hagan con ellos* homoiōs» (*Lucas* 6:31).
 

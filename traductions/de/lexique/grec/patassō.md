@@ -18,7 +18,7 @@ Das ist (*patassō* / πατάσσω), schlagen. Es sagt nicht, wie fest; das ze
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ist es sehr häufig. Fast immer gibt es (*nākhāh* / נָכָה | *patassō* / πατάσσω) wieder, „schlagen“: an 248 von 267 verglichenen Stellen. *Nākhāh* ist im Hebräischen das Verb für [[Mosheh|Moshèh]], der den Mann aus [[Mitsrayim|Mitsřayim]] niederschlägt (*Exodus* 2:12), und [[Stefanos|Stefanos]] erzählt die Szene mit *patassō* (*Apostelgeschichte* 7:24).
 
-Es ist auch das Verb von **YHWH**, der droht, die **ʾèřèts** zu schlagen (*Maleachi* 3:24, in manchen Bibeln 4:6). Die *Offenbarung* gibt diese Macht zwei Zeugen: „pataxai *die* **ʾèřèts** *mit jeder Plage*“ (*Offenbarung* 11:6).
+Es ist auch das Verb von **YHWH**, der droht, die **ʾèřèts** zu schlagen (*Maleachi* 3:24, in manchen Bibeln 4:6). Die *Offenbarung* gibt diese Macht [[Les-deux-temoins-de-la-vision|zwei Zeugen]]: „pataxai *die* **ʾèřèts** *mit jeder Plage*“ (*Offenbarung* 11:6).
 
 ### Der Hirte
 

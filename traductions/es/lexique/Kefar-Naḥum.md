@@ -30,7 +30,7 @@ Luego la multitud es tanta que ya no se puede entrar: cuatro hombres abren el te
 
 Y es a esta aldea, la más favorecida, a la que se dirige la palabra más dura: «y tú, Kəfař-Naḥūm, ¿serás elevada hasta los **shāmayim**? ==Descenderás hasta el *Hadēs*.==» Y el versículo continúa: si los actos de poder hechos en ella se hubieran hecho en [[Sedom|Sədom]], ==[[Sedom|Sədom]] estaría todavía en pie== (*Mateo* 11:23).
 
-La frase no es nueva. Es la que [[Yeshaʿyahu|YəshaʿYāhū]] dirige al rey de [[Bāvèl]] que decía «subiré a los **shāmayim**»: «==es al **Shəʾōl** adonde desciendes==» (*Isaías* 14:13-15). El griego de las Bəsōřōth escribe *Hadēs*, la palabra con la que la Septuaginta traduce **Shəʾōl**. Las Bəsōřōth no nombran al rey: ==solo retoman su veredicto==.
+La frase no es nueva. Es la que [[Yeshaʿyahu|YəshaʿYāhū]] dirige al [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|rey]] de [[Bāvèl]] que decía «subiré a los **shāmayim**»: «==es al **Shəʾōl** adonde desciendes==» (*Isaías* 14:13-15). El griego de las Bəsōřōth escribe *Hadēs*, la palabra con la que la Septuaginta traduce **Shəʾōl**. Las Bəsōřōth no nombran al rey: ==solo retoman su veredicto==.
 
 ### El largo discurso sobre el pan
 

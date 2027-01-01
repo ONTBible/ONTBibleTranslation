@@ -17,7 +17,7 @@ En griego, es ante todo un término concreto. La (*thlipsis* / θλῖψις) es
 
 La Septuaginta, la traducción griega de la Biblia hebrea, le dio a este nombre un gran papel. De 91 usos comparados, 48 tienen (*tsāřāh* / צָרָה | *thlipsis* / θλῖψις), la angustia. Otros siete tienen *tsař*, que dice ==a la vez lo estrecho y la angustia==. El griego, con su idea de presión, acertaba de lleno.
 
-También en el Nuevo Testamento la palabra habla de angustia. Cuando el hambre golpea [[Mitsrayim|Mitsřayim]] y [[Kenaʿan|Kənaʿan]], es una «*gran* thlipsis» (*Hechos de los Apóstoles* 7:11). En la parábola del sembrador, algunos reciben la palabra sin tener raíz: basta que venga la *thlipsis* por causa de esa palabra, y caen (*Marcos* 4:17).
+También en el Nuevo Testamento la palabra habla de angustia. Cuando el hambre golpea [[Mitsrayim|Mitsřayim]] y [[Kenaʿan|Kənaʿan]], es una «*gran* thlipsis» (*Hechos de los Apóstoles* 7:11). En la parábola del [[Le-semeur|sembrador]], algunos reciben la palabra sin tener raíz: basta que venga la *thlipsis* por causa de esa palabra, y caen (*Marcos* 4:17).
 
 ### El paso
 

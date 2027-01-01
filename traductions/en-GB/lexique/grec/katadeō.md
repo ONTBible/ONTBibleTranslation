@@ -8,7 +8,7 @@
 
 A bandage wrapped around a wound and pulled tight: (*katadeō* / καταδέω). *Deō* is to tie; *kata* says that the tie holds well. Greek uses the same verb for a mooring line, for blindfolded eyes, for a man put in irons, and even for someone whom a spell is supposed to bind.
 
-Here, the binding heals. A traveller from [[Shomron|Shoməřōn]] finds on the road a man left half dead. “*He came up to him and* katedēsen *his wounds, pouring oil and wine on them*” (*Luke* 10:34). Then he lifts him onto his own animal and takes him to the inn.
+Here, the binding heals. [[Le-Samaritain-qui-s-arrete|A traveller]] from [[Shomron|Shoməřōn]] finds on the road [[L-homme-blesse-sur-la-route-de-Yeriḥo|a man left half dead]]. “*He came up to him and* katedēsen *his wounds, pouring oil and wine on them*” (*Luke* 10:34). Then he lifts him onto his own animal and takes him to the inn.
 
 ## How we know this
 

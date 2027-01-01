@@ -16,7 +16,7 @@ In *Luke*, all five uses speak of the same lake. [[Yeshuaʿ-de-Natsrat|Yéshūa�
 
 ### The lake of fire
 
-The six other uses are in *Revelation*, and this *limnē* burns. The beast and the false **nāvīʾ** are thrown into it alive, into “*the* limnēn *of fire that burns with sulfur*” (*Revelation* 19:20). The *diabolos* joins them there (*Revelation* 20:10).
+The six other uses are in *Revelation*, and this *limnē* burns. [[Le-huitieme-roi-de-la-vision|The beast]] and the [[Le-faux-prophete-de-la-bete|false]] **nāvīʾ** are thrown into it alive, into “*the* limnēn *of fire that burns with sulfur*” (*Revelation* 19:20). The *diabolos* joins them there (*Revelation* 20:10).
 
 A few verses later: “*And death and the* hadēs *were thrown into the* limnēn *of fire. This is the second death, the* limnē *of fire*” (*Revelation* 20:14). ==Death itself is thrown into it.== The *hadēs* is the place where the dead are. So the book distinguishes two places, which the word “hell” has often merged in English.
 

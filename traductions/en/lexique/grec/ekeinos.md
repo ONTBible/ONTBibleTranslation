@@ -10,7 +10,7 @@
 
 ### The one who is farther off
 
-Two men have gone up to the Temple to pray. The tax collector, who has just been spoken of, is “this one”; the other, named before him, is (*ekeinos* / ἐκεῖνος). “*This one went down to his house declared* **tsaddīq**, *rather than* ekeinon” (*Luke* 18:14). The word comes from *ekei*, “over there”. ==It points to what is far from the speaker==: in space, in time, or only in the sentence.
+Two men have gone up to the Temple to pray. [[Le-collecteur-d-impots-qui-prie-au-Temple|The tax collector]], who has just been spoken of, is “this one”; [[Le-Farisaios-qui-prie-au-Temple|the other]], named before him, is (*ekeinos* / ἐκεῖνος). “*This one went down to his house declared* **tsaddīq**, *rather than* ekeinon” (*Luke* 18:14). The word comes from *ekei*, “over there”. ==It points to what is far from the speaker==: in space, in time, or only in the sentence.
 
 ### Those days
 

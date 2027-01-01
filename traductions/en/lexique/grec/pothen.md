@@ -11,7 +11,7 @@
 
 ### Where does it come from?
 
-Weeds are growing in a field that was sown with good seed. The servants ask the master: “Pothen, *then, does it have weeds?*” (*Matthew* 13:27). (*pothen* / πόθεν) looks for the starting point: ==“from where?”==.
+Weeds are growing in a field that was sown with good seed. The servants ask the [[Le-maitre-du-champ-aux-ivraies|master]]: “Pothen, *then, does it have weeds?*” (*Matthew* 13:27). (*pothen* / πόθεν) looks for the starting point: ==“from where?”==.
 
 In the Septuagint, the Greek translation of the Hebrew Bible, 15 of the 29 uses compared have (*ʾayin* / אַיִן | *pothen* / πόθεν), “where?”. Hebrew puts the little word “from” in front of it: *mé-ʾayin*. This is how [[Yeshaʿyahu|YəshaʿYāhū]] questions the king about his visitors: “*and where do they come to you from?*” (*2 Kings* 20:14).
 

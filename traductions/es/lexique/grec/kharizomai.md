@@ -15,7 +15,7 @@ Hacerle un servicio a alguien, concederle lo que le gusta, dar sin cobrar: (*kha
 
 ### Perdonar una deuda
 
-Dos hombres le deben dinero al mismo prestamista, uno diez veces más que el otro. «*Como no tenían con qué pagar,* ekharisato *a los dos*» (*Lucas* 7:42). ==La deuda se vuelve un regalo.== De ahí, el verbo toma el sentido de perdonar, en cerca de la mitad de sus 23 usos. A propósito de un hombre que causó tristeza, [[Shaʾul-de-Tarsos|Shāʾūl]] les pide a los corintios «kharisasthai *y animar, no sea que a ese hombre se lo trague una tristeza excesiva*» (*2 Corintios* 2:7).
+Dos hombres le deben dinero al [[Le-preteur-aux-deux-debiteurs|mismo prestamista]], [[Le-debiteur-de-cinq-cents-deniers|uno]] diez veces más que [[Le-debiteur-de-cinquante-deniers|el otro]]. «*Como no tenían con qué pagar,* ekharisato *a los dos*» (*Lucas* 7:42). ==La deuda se vuelve un regalo.== De ahí, el verbo toma el sentido de perdonar, en cerca de la mitad de sus 23 usos. A propósito de un hombre que causó tristeza, [[Shaʾul-de-Tarsos|Shāʾūl]] les pide a los corintios «kharisasthai *y animar, no sea que a ese hombre se lo trague una tristeza excesiva*» (*2 Corintios* 2:7).
 
 ### Entregar a un hombre
 

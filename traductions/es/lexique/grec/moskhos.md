@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Primero, un brote joven: (*moskhos* / μόσχος) pudo decirse del retoño de una planta. Luego, de una cría, niño o animal, y sobre todo del becerro. «*Traigan el* moskhon *gordo, mátenlo, comamos y hagamos fiesta*» (*Lucas* 15:23): un padre da esa orden porque su hijo ha vuelto.
+Primero, un brote joven: (*moskhos* / μόσχος) pudo decirse del retoño de una planta. Luego, de una cría, niño o animal, y sobre todo del becerro. «*Traigan el* moskhon *gordo, mátenlo, comamos y hagamos fiesta*» (*Lucas* 15:23): [[Le-pere-des-deux-fils|un padre]] da esa orden porque [[Le-fils-qui-part-au-loin|su hijo]] ha vuelto.
 
 ### Más grande que un becerro
 

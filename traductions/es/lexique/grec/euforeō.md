@@ -10,7 +10,7 @@
 
 Una tierra que rinde mucho, una viña cargada de racimos: hacen (*euforeō* / εὐφορέω), «llevar bien». Los griegos lo decían también de un barco que navega bien.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] comienza así una parábola: «*De cierto hombre rico, la tierra* euforēsen» (*Lucas* 12:16). ==El sujeto del verbo es la tierra, no el hombre.== Él se pregunta dónde meter tantos frutos, y proyecta derribar sus graneros para construir otros más grandes.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] comienza así una parábola: «*De cierto hombre rico, la tierra* euforēsen» (*Lucas* 12:16). ==El sujeto del verbo es la tierra, no [[Le-riche-aux-greniers|el hombre]].== Él se pregunta dónde meter tantos frutos, y proyecta derribar sus graneros para construir otros más grandes.
 
 ## Cómo lo sabemos
 

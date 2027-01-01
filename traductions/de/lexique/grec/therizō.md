@@ -17,7 +17,7 @@ Das Verb kann die ganze Erde zum Feld haben. Der auf der Wolke sitzt, wirft sein
 
 ### Nach der Aussaat
 
-Meistens geht das Wort mit „säen“ zusammen. Die Vögel „*säen nicht, ernten nicht*“ (*Matthäus* 6:26). Ein Knecht wirft seinem Herrn vor: „*Du erntest, was du nicht gesät hast*“ (*Lukas* 19:21).
+Meistens geht das Wort mit „säen“ zusammen. Die Vögel „*säen nicht, ernten nicht*“ (*Matthäus* 6:26). [[Le-serviteur-a-la-mine-dans-un-linge|Ein Knecht]] wirft [[L-homme-bien-ne-qui-va-chercher-un-royaume|seinem Herrn]] vor: „*Du erntest, was du nicht gesät hast*“ (*Lukas* 19:21).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] macht eine Regel daraus: „*Was ein Mensch sät, das wird er auch ernten*“ (*Galater* 6:7). Er verwendet es sogar für eine Geldfrage. Die bei den Korinthern gesät haben, was zur **řūaḥ** gehört, dürfen bei ihnen wohl ernten, was sie zum Leben brauchen (*1. Korinther* 9:11).
 

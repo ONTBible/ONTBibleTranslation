@@ -14,7 +14,7 @@ The (*trakhēlos* / τράχηλος) is the whole neck, throat included. You ha
 
 Three verses tie a millstone to it. For anyone who makes one of these little ones fall, it would be better “*that a donkey's millstone be hung on his* trakhēlon” (*Matthew* 18:6). [[Kefaʾ|Kéfāʾ]] will not have a yoke laid on the disciples' necks that “*neither our fathers nor we*” were able to carry (*Acts of the Apostles* 15:10). As for [[Priskilla|Priska]] and [[Akulas]], they risked their own for [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romans* 16:4).
 
-The father who sees his son coming back “*ran, threw himself on his* trakhēlon *and kissed him*” (*Luke* 15:20). [[ʿEsaw|ʿÉsāw]] had made the same gestures for his brother [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: he runs, falls on his neck and kisses him (*Genesis* 33:4).
+[[Le-pere-des-deux-fils|The father]] who sees [[Le-fils-qui-part-au-loin|his son]] coming back “*ran, threw himself on his* trakhēlon *and kissed him*” (*Luke* 15:20). [[ʿEsaw|ʿÉsāw]] had made the same gestures for his brother [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: he runs, falls on his neck and kisses him (*Genesis* 33:4).
 
 There the Hebrew says (*tsawwāʾř* / צַוָּאר | *trakhēlos* / τράχηλος). In the Septuagint, the Greek translation of the Hebrew Bible, that is the case for 19 of the 31 uses compared. Eight others stand for *ʿořèf*, the neck that people stiffen (*Deuteronomy* 10:16).
 

@@ -13,7 +13,7 @@
 
 Es klopft, mitten in der Nacht. Die Dienerin [[Rode|Rodē]] geht nachsehen und erkennt die Stimme von [[Kefaʾ|Kéfāʾ]], den man im Gefängnis glaubte: „*Vor* kharas *öffnete sie das Tor nicht, sondern lief wieder hinein*“ (*Apostelgeschichte* 12:14). Die Freude, (*khara* / χαρά), hat sie laufen und das Wichtigste vergessen lassen.
 
-Der Name kommt von *khairō*, „sich freuen“, mit dem man auch grüßte. In einem Gleichnis findet ein Mann einen Schatz in einem Acker. „*In seiner* kharas *geht er hin, verkauft alles, was er hat, und kauft jenen Acker*“ (*Matthäus* 13:44).
+Der Name kommt von *khairō*, „sich freuen“, mit dem man auch grüßte. In einem Gleichnis findet [[L-homme-au-tresor-cache|ein Mann]] einen Schatz in einem Acker. „*In seiner* kharas *geht er hin, verkauft alles, was er hat, und kauft jenen Acker*“ (*Matthäus* 13:44).
 
 ### Was das Hebräische meinte
 

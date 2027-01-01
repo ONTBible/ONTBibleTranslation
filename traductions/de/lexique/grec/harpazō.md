@@ -11,7 +11,7 @@
 
 ### Das Verb des Wolfs
 
-Ein Pferch am Hang, am Abend. Der bezahlte Hirte sieht den Wolf kommen, lässt die Schafe im Stich und flieht — „*und der Wolf packt sie*“ (*kai ho lukos harpazei auta* / καὶ ὁ λύκος ἁρπάζει αὐτὰ), *Johannes* 10:12. Das Verb meint ==einen plötzlichen, gewaltsamen Griff==. Die Harpyien der griechischen Erzählungen sind die, die wegreißen.
+Ein Pferch am Hang, am Abend. [[Le-mercenaire-qui-fuit-le-loup|Der bezahlte Hirte]] sieht den Wolf kommen, lässt die Schafe im Stich und flieht — „*und der Wolf packt sie*“ (*kai ho lukos harpazei auta* / καὶ ὁ λύκος ἁρπάζει αὐτὰ), *Johannes* 10:12. Das Verb meint ==einen plötzlichen, gewaltsamen Griff==. Die Harpyien der griechischen Erzählungen sind die, die wegreißen.
 
 In der Septuaginta entspricht es vor allem drei hebräischen Verben: *tāřaf*, eine Beute zerreißen (zehnmal), *gāzal*, berauben (neunmal), *ḥātaf*, schnappen (dreimal). Vor dem blutbefleckten Gewand sagt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: „*Zerreißen, Yōséf ist zerrissen worden*“ (*tāřof tořaf Yōséf* / טָרֹף טֹרַף יוֹסֵף), *Genesis* 37:33. Ein Psalm zeigt den Mann, der lauert wie ein Löwe, „*um den **ʿānī** zu schnappen*“ (*yèʾĕřov la-ḥătōf ʿānī* / יֶאֱרֹב לַחֲטוֹף עָנִי), *Psalmen* 10:9. Das erste der drei ergibt das Paar (*tāřaf* / טָרַף | *harpazō* / ἁρπάζω). ==In der Septuaginta ist es das Verb eines Raubtiers.==
 

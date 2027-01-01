@@ -8,7 +8,7 @@ He sends word to [[Raḥav|Řāḥāv]]: “*Bring out the men who have come to 
 
 ## Deceived
 
-[[Raḥav|Řāḥāv]] has hidden the two men. She answers that they left at nightfall, when the city gate was about to be closed. She even advises running after them. The king's men leave for the crossings of the [[Yarden|Yařdén]] (*Joshua* 2:7). While they are searching far away, the two men are on [[Raḥav|Řāḥāv]]'s roof, under stalks of flax.
+[[Raḥav|Řāḥāv]] has hidden [[Les-deux-espions-de-Yeriḥo|the two men]]. She answers that they left at nightfall, when the city gate was about to be closed. She even advises running after them. The king's men leave for the crossings of the [[Yarden|Yařdén]] (*Joshua* 2:7). While they are searching far away, the two men are on [[Raḥav|Řāḥāv]]'s roof, under stalks of flax.
 
 ## His end
 

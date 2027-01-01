@@ -19,7 +19,7 @@ In einer anderen Szene dient es zweimal im selben Satz: „*Woher sollen wir in 
 
 Ein Preis: [[Kefaʾ|Kéfāʾ]] fragt [[Shappiraʾ|Shappīřāʾ]], ob das Feld „tosoutou“ verkauft wurde, „für so viel“, und sie antwortet: „*Ja,* tosoutou“ (*Apostelgeschichte* 5:8). Die Summe steht nicht da.
 
-Eine Zeit: „tosoutō *Zeit bin ich bei euch, und du kennst mich nicht,* [[Filippos-l-un-des-Douze|Filippos]]?“ (*Johannes* 14:9). Genauso rechnet der ältere Sohn seinem Vater vor: „*Sieh,* tosauta *Jahre diene ich dir*“ (*Lukas* 15:29).
+Eine Zeit: „tosoutō *Zeit bin ich bei euch, und du kennst mich nicht,* [[Filippos-l-un-des-Douze|Filippos]]?“ (*Johannes* 14:9). Genauso rechnet [[Le-fils-aine-qui-ne-veut-pas-entrer|der ältere Sohn]] [[Le-pere-des-deux-fils|seinem Vater]] vor: „*Sieh,* tosauta *Jahre diene ich dir*“ (*Lukas* 15:29).
 
 Ein Vertrauen: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] staunt über einen Zenturio. „*Bei niemandem in* [[Yisraʾel|YisřāʾÉl]] *habe ich* tosautēn *Vertrauen gefunden*“ (*Matthäus* 8:10).
 

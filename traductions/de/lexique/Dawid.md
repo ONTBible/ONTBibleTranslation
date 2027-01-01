@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Dāwid* / דָּוִד) — „David“ in den deutschen Bibeln. Seine drei Konsonanten sind die von *dōd* (*dōd* / דּוֹד), ==der Geliebte==. Es ist das Wort des Hohelieds: „*Mein Geliebter ist mein, und ich bin sein, er, der unter den Lilien weiden lässt*“ — *dōdī lī wa-ʾănī lō* (*Hoheslied* 2:16). Dasselbe Wort bedeutet auch, ganz schlicht, ==der Onkel==: Es ist der *dōd* von [[Shaʾul-fils-de-Qish|Shāʾūl]], der ihn fragt, wohin er gegangen ist (*1. Samuel* 10:14).
+(*Dāwid* / דָּוִד) — „David“ in den deutschen Bibeln. Seine drei Konsonanten sind die von *dōd* (*dōd* / דּוֹד), ==der Geliebte==. Es ist das Wort des Hohelieds: „[[Le-bien-aime-du-Cantique|Mein Geliebter]] *ist mein, und ich bin sein, er, der unter den Lilien weiden lässt*“ — *dōdī lī wa-ʾănī lō* (*Hoheslied* 2:16). Dasselbe Wort bedeutet auch, ganz schlicht, ==der Onkel==: Es ist der *dōd* von [[Shaʾul-fils-de-Qish|Shāʾūl]], der ihn fragt, wohin er gegangen ist (*1. Samuel* 10:14).
 
 ==Der Text erklärt diesen Namen nicht.== Er erzählt, warum man [[Moshèh]], [[Yitsḥāq]] oder [[Shelomoh|Shəlomoh]] so genannt hat; über diesen hier sagt er nichts. Man trifft ihn schon mit seinem Namen an, als letzten der Söhne, bei den Tieren. Die Verbindung mit *dōd* ist glaubhaft, und sie bleibt umstritten; der Text stellt sie nicht her.
 
@@ -45,7 +45,7 @@ Dann dreht er den Satz um. Nicht Dāwid wird **YHWH** ein Haus machen: ==**YHWH*
 
 ## Was aus dem Haus wird
 
-Der Hirte nimmt die **ʾishshāh** eines anderen, [[Bat-Shevaʿ|Bath-Shèvaʿ]], und lässt ihren Mann töten. [[Natan-le-naviʾ|Nāthān]] kommt und erzählt ihm ==eine Geschichte von Schafen==: Ein Armer hatte nur ein Lamm, es aß von seinem Brot und schlief an seiner Seite, und der Reiche hat es genommen (*2. Samuel* 12:3). Dāwid empört sich über den Reichen. [[Natan-le-naviʾ|Nāthān]] sagt zu ihm: „*Der **ʾīsh** bist du*“ (12:7).
+Der Hirte nimmt die **ʾishshāh** eines anderen, [[Bat-Shevaʿ|Bath-Shèvaʿ]], und lässt ihren Mann töten. [[Natan-le-naviʾ|Nāthān]] kommt und erzählt ihm ==eine Geschichte von Schafen==: [[Le-pauvre-de-Natan|Ein Armer]] hatte nur ein Lamm, es aß von seinem Brot und schlief an seiner Seite, und [[Le-riche-de-Natan|der Reiche]] hat es genommen (*2. Samuel* 12:3). Dāwid empört sich über den Reichen. [[Natan-le-naviʾ|Nāthān]] sagt zu ihm: „*Der **ʾīsh** bist du*“ (12:7).
 
 Er verteidigt sich nicht: *ḥātāʾthī la-YHWH* (*ḥātāʾthī la-YHWH* / חָטָאתִי לַיהוָה) — ==ich habe das Ziel verfehlt gegenüber **YHWH**==, das Verb **ḥātāʾ** (12:13). Der Rest des Buches ist die Geschichte seines Hauses, das zerreißt — [[ʾAvshālōm]], dann [[ʾĂdoniYYāh]]. Er stirbt alt und wird in der Stadt von Dāwid begraben (*1. Könige* 2:10). Sein Sohn [[Shelomoh|Shəlomoh]] wird das Haus bauen, das er nicht gebaut hat.
 

@@ -24,7 +24,7 @@ Abofeteado por una respuesta, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice: «*Si he 
 
 ### Un juego de palabras
 
-Unos viñadores han matado al hijo del dueño. ¿Qué hará este? «Kakous kakōs *los hará perecer*» (*Mateo* 21:41). A esos malos, los hará acabar mal. A los griegos les gustaba esta fórmula, en la que el adjetivo y el adverbio chocan entre sí.
+Unos viñadores han matado al [[Le-fils-du-maitre-de-la-vigne|hijo]] del [[Le-maitre-de-la-vigne-louee|dueño]]. ¿Qué hará este? «Kakous kakōs *los hará perecer*» (*Mateo* 21:41). A esos malos, los hará acabar mal. A los griegos les gustaba esta fórmula, en la que el adjetivo y el adverbio chocan entre sí.
 
 ## Cómo lo sabemos
 

@@ -12,7 +12,7 @@ Se forma una multitud. De cada ciudad, la gente se ha puesto en camino hacia [[Y
 
 En griego, el verbo sirve también para un ejército que atraviesa un país, o para el que se presenta ante una asamblea. Incluso se puede recorrer algo con el pensamiento o con la mirada.
 
-A esa gente venida de varias ciudades, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le cuenta la parábola de un hombre que también sale: el sembrador.
+A esa gente venida de varias ciudades, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le cuenta la parábola de un hombre que también sale: [[Le-semeur|el sembrador]].
 
 ## Cómo lo sabemos
 

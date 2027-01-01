@@ -8,7 +8,7 @@ Er sitzt bei [[Le-chef-des-Farisaioi-qui-recoit-le-Shabbat|einem Oberhaupt der P
 
 ## Die Geschichte, die er zur Antwort bekommt
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt ihm eine Geschichte. Ein Mann bereitet ein großes Essen vor und lädt viele Leute ein. Als alles fertig ist, entschuldigt sich jeder. Der eine hat ein Feld gekauft, der andere fünf Paar Rinder, der dritte hat gerade geheiratet. Der Hausherr wird zornig und lässt die Armen, die Verkrüppelten, die Blinden und die Lahmen kommen. Es ist noch Platz. Da lässt er Leute von den Straßen holen.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt ihm eine Geschichte. [[L-homme-au-grand-repas|Ein Mann]] bereitet ein großes Essen vor und lädt viele Leute ein. Als alles fertig ist, entschuldigt sich jeder. [[L-invite-qui-a-achete-un-champ|Der eine]] hat ein Feld gekauft, [[L-invite-qui-a-achete-des-boeufs|der andere]] fünf Paar Rinder, [[L-invite-qui-vient-de-se-marier|der dritte]] hat gerade geheiratet. Der Hausherr wird zornig und lässt die Armen, die Verkrüppelten, die Blinden und die Lahmen kommen. Es ist noch Platz. Da lässt er Leute von den Straßen holen.
 
 Die Geschichte endet so: „*Keiner von jenen Männern, die eingeladen waren, wird von meinem Essen kosten*“ (*Lukas* 14:24). Der Tischgast sprach von denen, die essen werden. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat ihm geantwortet, indem er von denen sprach, die nicht gekommen sind. *Lukas* sagt nicht, was er verstanden hat.
 

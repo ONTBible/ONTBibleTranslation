@@ -10,7 +10,7 @@
 
 Eine Dienerin gießt Wasser aus einem Krug über ausgestreckte Hände; man füllt einen Becher; man schüttet Erde auf einen Toten. Für all das haben die Griechen (*epikheō* / ἐπιχέω) gesagt, „daraufgießen“.
 
-In der Geschichte, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt, findet ein Mann aus [[Shomron|Shoməřōn]] einen Verletzten am Weg. „*Er ging zu ihm hin, verband seine Wunden und* epikheōn *Öl und Wein darauf*“ (*Lukas* 10:34). Beides geschieht zugleich, das Verbinden und das Gießen. Dann hebt er den Mann auf sein eigenes Reittier.
+In der Geschichte, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt, findet [[Le-Samaritain-qui-s-arrete|ein Mann]] aus [[Shomron|Shoməřōn]] [[L-homme-blesse-sur-la-route-de-Yeriḥo|einen Verletzten]] am Weg. „*Er ging zu ihm hin, verband seine Wunden und* epikheōn *Öl und Wein darauf*“ (*Lukas* 10:34). Beides geschieht zugleich, das Verbinden und das Gießen. Dann hebt er den Mann auf sein eigenes Reittier.
 
 ## Woher wir das wissen
 

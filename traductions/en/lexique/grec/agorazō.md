@@ -17,7 +17,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it seven times o
 
 ### Selling everything for a field
 
-A man finds a hidden treasure. “*In his joy he goes off, he sells everything he has and he* agorazei *that field*” (*Matthew* 13:44). Here the purchase says what the thing is worth to him.
+[[L-homme-au-tresor-cache|A man]] finds a hidden treasure. “*In his joy he goes off, he sells everything he has and he* agorazei *that field*” (*Matthew* 13:44). Here the purchase says what the thing is worth to him.
 
 ### People who are bought
 

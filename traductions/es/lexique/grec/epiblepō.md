@@ -12,7 +12,7 @@ Un padre grita desde en medio de la multitud: «*Maestro, te ruego* epiblepsai *
 
 En la Septuaginta, el hebreo que hay debajo es, 16 de las 32 veces, (*pānāh* / פָּנָה | *epiblepō* / ἐπιβλέπω), «volverse». Así le pide [[Shelomoh|Shəlomoh]] a **YHWH** que se vuelva hacia su oración (*1 Reyes* 8:28). El hebreo ve a alguien que se da la vuelta.
 
-Esa atención también puede irse con el más rico. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagina una asamblea que se deshace en atenciones con el que lleva la ropa resplandeciente, y que le dice al pobre: «*tú, quédate de pie*» (*Santiago* 2:3).
+Esa atención también puede irse con el más rico. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagina una asamblea que se deshace en atenciones con [[L-homme-a-l-anneau-d-or|el que lleva la ropa resplandeciente]], y que le dice al [[Le-pauvre-qu-on-laisse-debout|pobre]]: «*tú, quédate de pie*» (*Santiago* 2:3).
 
 ## Cómo lo sabemos
 

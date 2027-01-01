@@ -26,7 +26,7 @@
 
 ## Hermosa como una ciudad
 
-Un canto de amor guarda el recuerdo de su belleza: «*Eres hermosa, amiga mía, como Tiřtsāh, encantadora como [[Yerushalayim|Yəřūshālayim]]*» (*Cantar de los Cantares* 6:4).
+Un canto de amor guarda el recuerdo de su belleza: «*Eres hermosa,* [[La-Shulammit|amiga mía]], *como Tiřtsāh, encantadora como [[Yerushalayim|Yəřūshālayim]]*» (*Cantar de los Cantares* 6:4).
 
 ## Dónde estaba
 

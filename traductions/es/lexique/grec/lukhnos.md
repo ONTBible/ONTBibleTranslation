@@ -14,7 +14,7 @@
 
 El (*lukhnos* / λύχνος) es la lámpara de aceite, la que se toma en la mano y se pone sobre su soporte. Los griegos decían «a la hora de encender los *lukhnoi*» para decir que caía la noche.
 
-Sirve para buscar. ¿Qué mujer, pregunta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], si pierde una moneda, «*no enciende un* lukhnon, *no barre la casa y no busca con cuidado?*» (*Lucas* 15:8). Sirve también para esperar la mañana: la palabra de los **nəvīʾīm** es «*como un* lukhnō *que brilla en un lugar oscuro, hasta que despunte el día*» (*2 Pedro* 1:19). ==La lámpara vale para el tiempo de la noche.==
+Sirve para buscar. ¿[[La-femme-aux-dix-drachmes|Qué mujer]], pregunta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], si pierde una moneda, «*no enciende un* lukhnon, *no barre la casa y no busca con cuidado?*» (*Lucas* 15:8). Sirve también para esperar la mañana: la palabra de los **nəvīʾīm** es «*como un* lukhnō *que brilla en un lugar oscuro, hasta que despunte el día*» (*2 Pedro* 1:19). ==La lámpara vale para el tiempo de la noche.==
 
 ### *Néř*
 

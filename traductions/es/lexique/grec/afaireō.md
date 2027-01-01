@@ -14,7 +14,7 @@ La noche del arresto, uno de los que están con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ
 
 ### Lo que se pierde, y aquello de lo que uno queda libre
 
-El administrador ve que su amo le retira el cargo (*Lucas* 16:3). [[Miryam-de-Beit-Anyah|Miřyām]], en cambio, ha escogido una parte «*que no le será quitada*» (*Lucas* 10:42). Y también se puede quitar un peso. Encinta después de años de esterilidad, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] dice que el Señor ha querido «*quitar mi vergüenza entre los hombres*» (*Lucas* 1:25).
+[[L-intendant-habile|El administrador]] ve que [[Le-riche-a-l-intendant|su amo]] le retira el cargo (*Lucas* 16:3). [[Miryam-de-Beit-Anyah|Miřyām]], en cambio, ha escogido una parte «*que no le será quitada*» (*Lucas* 10:42). Y también se puede quitar un peso. Encinta después de años de esterilidad, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] dice que el Señor ha querido «*quitar mi vergüenza entre los hombres*» (*Lucas* 1:25).
 
 ### Apartar la falta
 

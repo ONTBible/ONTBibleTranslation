@@ -10,7 +10,7 @@
 
 A man is eating chickpeas and chokes. Another drowns. A plant smothers the one next to it. Greek says all three with (*apopnigō* / ἀποπνίγω): ==the breath no longer gets through==, because of the throat, the water or the lack of room.
 
-*Luke* uses the verb twice. In the parable of the sower, some of the grain falls among the thorns, “*and the thorns, having grown up with it,* apepnixan *it*” (*Luke* 8:7).
+*Luke* uses the verb twice. In the parable of the [[Le-semeur|sower]], some of the grain falls among the thorns, “*and the thorns, having grown up with it,* apepnixan *it*” (*Luke* 8:7).
 
 A little further on, some *daimonia* come out of a man and enter some pigs. “*The herd rushed from the top of the slope into the lake and* apepnigē” (*Luke* 8:33). English needs a second verb here: to drown.
 

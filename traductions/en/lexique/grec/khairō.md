@@ -11,7 +11,7 @@
 
 ### Joy at something
 
-A man finds the sheep he had lost and puts it on his shoulders, *khairōn*, “full of joy” (*Luke* 15:5). (*Khairō* / χαίρω) means to rejoice. The joy can come from one particular thing: some men see the star and “ekharēsan *with a very great joy*” (*Matthew* 2:10).
+[[Le-berger-aux-cent-brebis|A man]] finds the sheep he had lost and puts it on his shoulders, *khairōn*, “full of joy” (*Luke* 15:5). (*Khairō* / χαίρω) means to rejoice. The joy can come from one particular thing: some men see the star and “ekharēsan *with a very great joy*” (*Matthew* 2:10).
 
 The thing can be bad. When [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] offers to hand over [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], the chief **kohănīm** “ekharēsan” as well (*Mark* 14:11).
 

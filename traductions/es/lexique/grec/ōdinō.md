@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-Una mujer está dando a luz, y grita. Es la escena del Apocalipsis: «*está embarazada, y grita,* ōdinousa *y atormentada por dar a luz*» (*Apocalipsis* 12:2). El verbo (*ōdinō* / ὠδίνω) dice ese trabajo doloroso. Los griegos lo extienden a todo gran sufrimiento, y al pensamiento que busca nacer.
+[[La-femme-vetue-du-soleil|Una mujer]] está dando a luz, y grita. Es la escena del Apocalipsis: «*está embarazada, y grita,* ōdinousa *y atormentada por dar a luz*» (*Apocalipsis* 12:2). El verbo (*ōdinō* / ὠδίνω) dice ese trabajo doloroso. Los griegos lo extienden a todo gran sufrimiento, y al pensamiento que busca nacer.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] lo toma para sí mismo. Escribe a la gente de [[Galatia]]: «*hijos míos, por quienes de nuevo* ōdinō, *hasta que el Ungido tome forma en ustedes*» (*Gálatas* 4:19). ==Un hombre dice que está de parto==, y por segunda vez.
 

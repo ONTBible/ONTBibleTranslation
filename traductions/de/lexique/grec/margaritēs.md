@@ -10,13 +10,13 @@
 
 ## Was das Wort sagt
 
-Ein Händler sucht schöne Perlen. Er findet eine sehr kostbare, geht hin, verkauft alles, was er hat, und kauft sie (*Matthäus* 13:45-46). Mit diesem Mann vergleicht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Königsherrschaft der **shāmayim**. Das Wort (*margaritēs* / μαργαρίτης) bezeichnet die Perle.
+[[Le-marchand-de-perles|Ein Händler]] sucht schöne Perlen. Er findet eine sehr kostbare, geht hin, verkauft alles, was er hat, und kauft sie (*Matthäus* 13:45-46). Mit diesem Mann vergleicht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Königsherrschaft der **shāmayim**. Das Wort (*margaritēs* / μαργαρίτης) bezeichnet die Perle.
 
 An anderer Stelle warnt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Werft eure* margaritas *nicht vor die Schweine*“ (*Matthäus* 7:6). Sie würden sie zertrampeln.
 
-Die Perle ist ein Schmuck der Reichen. Ein Brief an [[Timoteos|Timotheos]] nennt sie neben dem Gold und den teuren Kleidern unter dem, womit die **nāshīm** sich nicht schmücken sollen (*1. Timotheus* 2:9). In der Offenbarung trägt sie die Frau, die auf dem Tier sitzt (*Offenbarung* 17:4).
+Die Perle ist ein Schmuck der Reichen. Ein Brief an [[Timoteos|Timotheos]] nennt sie neben dem Gold und den teuren Kleidern unter dem, womit die **nāshīm** sich nicht schmücken sollen (*1. Timotheus* 2:9). In der Offenbarung trägt sie [[La-grande-prostituee|die Frau, die auf dem Tier sitzt]] (*Offenbarung* 17:4).
 
-Und doch macht dasselbe Buch daraus die Tore der neuen Stadt: „*Die zwölf Tore waren zwölf* margaritai“ (*Offenbarung* 21:21), jedes aus einer einzigen Perle.
+Und doch macht dasselbe Buch daraus die Tore [[L-epouse-de-l-agneau|der neuen Stadt]]: „*Die zwölf Tore waren zwölf* margaritai“ (*Offenbarung* 21:21), jedes aus einer einzigen Perle.
 
 ## Woher wir das wissen
 

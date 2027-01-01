@@ -10,7 +10,7 @@
 
 Eine offene Wunde heißt *helkos*. Das Verb (*helkoomai* / ἑλκόομαι) bedeutet, davon bedeckt zu sein, daran zu leiden. Im Griechischen steht es auch für einen Schnitt in einen Baum.
 
-Vor dem Tor eines Reichen, der in Purpur und feines Leinen gekleidet ist, liegt ein Armer namens [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], „heilkōmenos“ (*Lukas* 16:20): mit Geschwüren bedeckt. Der nächste Vers nimmt das einfache Wort auf: „*Die Hunde kamen und leckten seine* helkē“ (16:21).
+Vor dem Tor [[Le-riche-a-la-porte-d-ʾElʿazar|eines Reichen]], der in Purpur und feines Leinen gekleidet ist, liegt ein Armer namens [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], „heilkōmenos“ (*Lukas* 16:20): mit Geschwüren bedeckt. Der nächste Vers nimmt das einfache Wort auf: „*Die Hunde kamen und leckten seine* helkē“ (16:21).
 
 ## Woher wir das wissen
 

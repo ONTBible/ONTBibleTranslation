@@ -10,7 +10,7 @@
 
 El verbo (*entrepō* / ἐντρέπω) significa primero volver, dar vuelta. De ahí vienen dos sentidos que parecen lejos uno del otro: avergonzar a alguien, y tenerle consideración. ==En los dos casos, alguien cambia de actitud ante otro.==
 
-El dueño de una viña envía a su hijo a unos viñadores que han golpeado y matado a sus servidores. «*A mi hijo lo* entrapēsontai», se dice (*Marcos* 12:6). Se traduce «lo respetarán». Lo matan. En otra parábola, un juez «*no temía a* **ʾĔlohīm** *ni* entrepomenos *a ningún hombre*» (*Lucas* 18:2). Una viuda le pide justicia, y durante mucho tiempo él se niega.
+[[Le-maitre-de-la-vigne-louee|El dueño de una viña]] envía a [[Le-fils-du-maitre-de-la-vigne|su hijo]] a unos viñadores que han golpeado y matado a sus servidores. «*A mi hijo lo* entrapēsontai», se dice (*Marcos* 12:6). Se traduce «lo respetarán». Lo matan. En otra parábola, [[Le-juge-sans-crainte|un juez]] «*no temía a* **ʾĔlohīm** *ni* entrepomenos *a ningún hombre*» (*Lucas* 18:2). [[La-veuve-qui-insiste|Una viuda]] le pide justicia, y durante mucho tiempo él se niega.
 
 La vergüenza aparece en las cartas. Una comunidad debe guardar distancia con el que no escucha, «*para que* entrapē» (*2 Tesalonicenses* 3:14), sin tratarlo como a un enemigo. Y [[Shaʾul-de-Tarsos|Shāʾūl]] les precisa a los corintios: «*No escribo esto para* entrepōn *a ustedes, sino para advertirles, como a mis hijos amados*» (*1 Corintios* 4:14).
 

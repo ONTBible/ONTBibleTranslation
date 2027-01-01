@@ -14,7 +14,7 @@ Sagt man auf Deutsch „du kümmerst dich nicht darum“, dann ist jemand der Ha
 
 ### Sich nicht kümmern
 
-Neun von zehn Malen ist das Verb hier verneint oder steht in einer Frage. Der bezahlte Hirte läuft vor dem Wolf davon, denn „ou melei autō *an den Schafen*“ (*Johannes* 10:13). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] tritt für die Armen ein, aber nicht, „*weil* autō *an den Armen* emelen“ (*Johannes* 12:6). Vor dem Richterstuhl schlägt man [[Sostenes|Sōsthenēs]], und nichts davon *emelen* den [[Gallion|Galliōn]] (*Apostelgeschichte* 18:17).
+Neun von zehn Malen ist das Verb hier verneint oder steht in einer Frage. [[Le-mercenaire-qui-fuit-le-loup|Der bezahlte Hirte]] läuft vor dem Wolf davon, denn „ou melei autō *an den Schafen*“ (*Johannes* 10:13). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] tritt für die Armen ein, aber nicht, „*weil* autō *an den Armen* emelen“ (*Johannes* 12:6). Vor dem Richterstuhl schlägt man [[Sostenes|Sōsthenēs]], und nichts davon *emelen* den [[Gallion|Galliōn]] (*Apostelgeschichte* 18:17).
 
 Sich nicht zu kümmern kann auch eine Freiheit sein. „*Bist du als Sklave gerufen worden? Das soll dich nicht* meletō“ (*1. Korinther* 7:21).
 

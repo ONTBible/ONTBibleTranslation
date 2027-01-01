@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein König rechnet mit seinen Knechten ab. Man bringt ihm „*einen* ofeiletēs *von zehntausend Talenten*“ (*Matthäus* 18:24). Der (*ofeiletēs* / ὀφειλέτης) ist der Schuldner, der Mann, der etwas schuldet.
+[[Le-roi-qui-regle-ses-comptes|Ein König]] rechnet mit seinen Knechten ab. Man bringt ihm „*einen* ofeiletēs *von zehntausend Talenten*“ (*Matthäus* 18:24). Der (*ofeiletēs* / ὀφειλέτης) ist der Schuldner, der Mann, der etwas schuldet.
 
 Die Schuld besteht nicht immer aus Geld. Man kann zu einer Aufgabe verpflichtet sein: „*Den* [[Hellenes|Hellēnes]] *und den Barbaren, den Weisen und den Unvernünftigen bin ich ein* ofeiletēs“, schreibt [[Shaʾul-de-Tarsos|Shāʾūl]] (*Römer* 1:14). Wer sich beschneiden lässt, sagt er an anderer Stelle, ist ein „ofeiletēs, *die ganze* Tōřāh *zu tun*“ (*Galater* 5:3).
 

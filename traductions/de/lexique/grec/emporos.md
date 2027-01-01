@@ -15,7 +15,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, nimmt das 
 
 *Offenbarung* 18 kündigt den Fall einer anderen Stadt an, [[Bavel|Bāvèl]], und dort stehen vier der fünf Stellen. „*Die* emporoi *der* **ʾèřèts** *weinen und trauern um sie, weil niemand mehr ihre Schiffsladung kauft*“ (*Offenbarung* 18:11).
 
-Der fünfte ist allein und sucht „*schöne Perlen*“ (*Matthäus* 13:45). Er findet eine und verkauft alles, was er hat, um sie zu kaufen.
+[[Le-marchand-de-perles|Der fünfte]] ist allein und sucht „*schöne Perlen*“ (*Matthäus* 13:45). Er findet eine und verkauft alles, was er hat, um sie zu kaufen.
 
 ## Woher wir das wissen
 

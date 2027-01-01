@@ -25,7 +25,7 @@ Und doch haben die Mächtigen Angst vor ihm. Sie wollen [[Yeshuaʿ-de-Natsrat|Y�
 
 ### In der Septuaginta ein seltenes Wort
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es wenig: achtzehn verglichene Stellen. An sechs davon hat das Hebräische (**qāhāl** / קָהָל | *okhlos* / ὄχλος), die Versammlung. Aber **qāhāl** wird selten zu *okhlos*: in sechs von hundert Fällen. An vier weiteren Stellen hat das Hebräische *ḥayil*, die Kraft, was man auch von Soldaten sagt.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es wenig: achtzehn verglichene Stellen. An sechs davon hat das Hebräische (**qāhāl** / קָהָל | *okhlos* / ὄχλος), die Versammlung. Aber **qāhāl** wird selten zu *okhlos*: in sechs von hundert Fällen. An vier weiteren Stellen hat das Hebräische **ḥayil**, die Kraft, was man auch von Soldaten sagt.
 
 ### Eine Menge, die niemand zählen kann
 

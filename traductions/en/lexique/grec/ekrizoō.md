@@ -10,7 +10,7 @@
 
 To pull on the plant until the root comes. *Rhiza* is the root, *ek* means “out of”: (*ekrizoō* / ἐκριζόω) is to uproot.
 
-In a field, weeds have grown up with the wheat. The servants want to pull them out. The master refuses: “*No, for fear that in gathering the weeds you* ekrizōsēte *the wheat with them*” (*Matthew* 13:29).
+In a field, weeds have grown up with the wheat. The servants want to pull them out. [[Le-maitre-du-champ-aux-ivraies|The master]] refuses: “*No, for fear that in gathering the weeds you* ekrizōsēte *the wheat with them*” (*Matthew* 13:29).
 
 Elsewhere, trust is enough to move a tree. Even trust the size of a mustard seed would let you say to this mulberry tree: “Ekrizōthēti *and be planted in the sea*” (*Luke* 17:6).
 

@@ -20,7 +20,7 @@ El verbo puede ir sin objeto. Entonces la cosa se echa ella misma: «*las olas* 
 
 ### Lo que le toca a cada uno
 
-Un hijo reclama «*la parte de los bienes* epiballon» (*Lucas* 15:12), la parte que le cae, la que le toca. Era una fórmula establecida, frecuente en los papiros griegos.
+[[Le-fils-qui-part-au-loin|Un hijo]] reclama «*la parte de los bienes* epiballon» (*Lucas* 15:12), la parte que le cae, la que le toca. Era una fórmula establecida, frecuente en los papiros griegos.
 
 ### Una palabra oscura
 

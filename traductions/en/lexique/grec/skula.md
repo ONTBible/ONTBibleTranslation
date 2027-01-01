@@ -13,7 +13,7 @@ The fight is over. The loser is stripped of his weapons: those are the (*skula* 
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly, in 24 of the 33 uses compared, for (*shālāl* / שָׁלָל | *skula* / σκῦλα), plunder.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks of a strong man, well armed, who guards his courtyard. A stronger one comes, defeats him, “*takes away the armor he was relying on, and hands out his* skula” (*Luke* 11:22). Just before that, he was saying that he drives out the *daimonia*.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks of [[L-homme-fort-que-l-on-lie|a strong man]], well armed, who guards his courtyard. A stronger one comes, defeats him, “*takes away the armor he was relying on, and hands out his* skula” (*Luke* 11:22). Just before that, he was saying that he drives out the *daimonia*.
 
 ## How we know this
 

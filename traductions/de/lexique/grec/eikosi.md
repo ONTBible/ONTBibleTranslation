@@ -16,7 +16,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es f
 
 ### Zählen und messen
 
-Ein König zieht in den Krieg. Zuerst setzt er sich hin und fragt sich, ob er mit zehntausend Mann dem entgegentreten kann, der „*mit* eikosi *tausend*“ gegen ihn anrückt (*Lukas* 14:31).
+[[Le-roi-qui-compte-ses-soldats|Ein König]] zieht in den Krieg. Zuerst setzt er sich hin und fragt sich, ob er mit zehntausend Mann [[L-autre-roi-aux-vingt-mille-hommes|dem]] entgegentreten kann, der „*mit* eikosi *tausend*“ gegen ihn anrückt (*Lukas* 14:31).
 
 Nachts auf dem Meer werfen Seeleute das Lot aus: „*Sie fanden* eikosi *Klafter*“. Ein Stück weiter sind es noch fünfzehn (*Apostelgeschichte* 27:28). Der Grund steigt an, und sie fürchten die Felsen.
 

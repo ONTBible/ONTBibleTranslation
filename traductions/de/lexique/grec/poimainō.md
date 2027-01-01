@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Ein Knecht kommt vom Feld nach Hause. Er hat gepflügt, oder er hat das Vieh gehütet: *poimainonta* (*Lukas* 17:7). (*poimainō* / ποιμαίνω) meint die ganze Arbeit des Hirten, des *poimēn*: die Tiere führen und auf sie achtgeben. Das benachbarte Verb *boskō* nennt nur das Füttern. Eine Frage erinnert daran, dass der Hirte davon lebt: „*Wer* poimainei *eine Herde und isst nicht von der Milch der Herde?*“ (*1. Korinther* 9:7).
+[[Le-serviteur-revenu-des-champs|Ein Knecht]] kommt vom Feld nach Hause. Er hat gepflügt, oder er hat das Vieh gehütet: *poimainonta* (*Lukas* 17:7). (*poimainō* / ποιμαίνω) meint die ganze Arbeit des Hirten, des *poimēn*: die Tiere führen und auf sie achtgeben. Das benachbarte Verb *boskō* nennt nur das Füttern. Eine Frage erinnert daran, dass der Hirte davon lebt: „*Wer* poimainei *eine Herde und isst nicht von der Milch der Herde?*“ (*1. Korinther* 9:7).
 
 ### Regieren
 

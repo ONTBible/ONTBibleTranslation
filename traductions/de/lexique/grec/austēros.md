@@ -13,7 +13,7 @@ Ein Schluck trockener Wein, und der Mund zieht sich zusammen. Diesen Wein nennen
 
 Auch im Deutschen kann ein Wein „herb“ sein, und ein Mensch ebenso. Hier aber geht es darum, dass jemand Rechenschaft verlangt.
 
-In einem Gleichnis bringt ein Knecht seinem Herrn das Geld zurück, das er bekommen und in einem Tuch aufbewahrt hat. Er erklärt sich: „*Ich hatte Angst vor dir, denn du bist ein* austēros *Mann: Du nimmst, was du nicht hingelegt hast, und erntest, was du nicht gesät hast*“ (*Lukas* 19:21).
+In einem Gleichnis bringt [[Le-serviteur-a-la-mine-dans-un-linge|ein Knecht]] [[L-homme-bien-ne-qui-va-chercher-un-royaume|seinem Herrn]] das Geld zurück, das er bekommen und in einem Tuch aufbewahrt hat. Er erklärt sich: „*Ich hatte Angst vor dir, denn du bist ein* austēros *Mann: Du nimmst, was du nicht hingelegt hast, und erntest, was du nicht gesät hast*“ (*Lukas* 19:21).
 
 Der Herr nimmt das Wort unverändert auf: „*Du wusstest, dass ich ein* austēros *Mann bin*“ (*Lukas* 19:22). Er richtet den Knecht nach dessen eigenen Worten und fragt ihn, warum das Geld nicht angelegt wurde.
 

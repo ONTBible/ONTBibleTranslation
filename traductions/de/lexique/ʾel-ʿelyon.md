@@ -22,7 +22,7 @@ Er sagt nicht, dass [[Malki-tsedeq|Malkī-Tsèdèq]] den falschen Gott hat. Er s
 
 ## Wo er wiederkehrt
 
-Die beiden Wörter zusammen stehen nur fünfmal da: viermal in dieser Szene, einmal in einem Psalm (Psalmen 78:35). **ʿÈlyōn** allein ist häufiger. Es kommt gern in Gedichten vor und an Orten, von denen der Blick weit hinunterreicht. **ʿÈlyōn** gibt den **gōyim** ihren Anteil (Deuteronomium 32:8). Und wie **ʿÈlyōn** möchte der König von [[Bavel|Bāvèl]] sein, vor seinem Sturz (Jesaja 14:14).
+Die beiden Wörter zusammen stehen nur fünfmal da: viermal in dieser Szene, einmal in einem Psalm (Psalmen 78:35). **ʿÈlyōn** allein ist häufiger. Es kommt gern in Gedichten vor und an Orten, von denen der Blick weit hinunterreicht. **ʿÈlyōn** gibt den **gōyim** ihren Anteil (Deuteronomium 32:8). Und wie **ʿÈlyōn** möchte [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|der König]] von [[Bavel|Bāvèl]] sein, vor seinem Sturz (Jesaja 14:14).
 
 In deutschen Bibeln heißt er „der Höchste“ oder „der höchste Gott“. Das ist richtig gesehen, denn die Höhe steckt darin. Aber es klingt nach einer Rangliste. In der Szene ist es ==ein Name, den zwei Männer aus zwei Ländern beide kennen==. Darum behält ihn die ONT auf Hebräisch.
 

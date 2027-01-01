@@ -11,7 +11,7 @@
 
 Two oxen under one yoke pull together: this is a (*zeugos* / ζεῦγος), a team. The word comes from the verb that means “to yoke”. It was extended to the cart that the animals pull, and then to any pair: two birds, the two leaves of a door, a married couple.
 
-In a parable, a guest makes his excuses for not coming to dinner: “*I have bought five* zeugē *of oxen, and I am going to try them out*” (*Luke* 14:19). That makes ten animals. In the Septuagint, the Greek translation of the Hebrew Bible, eight times out of nine the Hebrew under this word is (*tsèmèd* / צֶמֶד | *zeugos* / ζεῦγος), “the pair”. The oxen of [[ʾElishaʿ|ʾĔlīshāʿ]] are also counted in pairs, when he is ploughing (*1 Kings* 19:19).
+In a parable, [[L-invite-qui-a-achete-des-boeufs|a guest]] makes his excuses for not coming to dinner: “*I have bought five* zeugē *of oxen, and I am going to try them out*” (*Luke* 14:19). That makes ten animals. In the Septuagint, the Greek translation of the Hebrew Bible, eight times out of nine the Hebrew under this word is (*tsèmèd* / צֶמֶד | *zeugos* / ζεῦγος), “the pair”. The oxen of [[ʾElishaʿ|ʾĔlīshāʿ]] are also counted in pairs, when he is ploughing (*1 Kings* 19:19).
 
 The other *zeugos* is very small. The parents of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] go up to offer “*a* zeugos *of turtledoves or two young doves*” (*Luke* 2:24). The *Tōřāh* provides for these birds when a mother cannot afford a lamb (*Leviticus* 12:8).
 

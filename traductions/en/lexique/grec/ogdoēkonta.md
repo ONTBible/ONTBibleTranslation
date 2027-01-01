@@ -14,7 +14,7 @@
 
 In the Septuagint, the Greek translation of the Hebrew Bible, it stands for (*shəmonīm* / שְׁמֹנִים | *ogdoēkonta* / ὀγδοήκοντα) in all 28 of the uses compared. It is the age of [[Mosheh|Moshèh]] when he speaks to [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Exodus* 7:7).
 
-The other use is in a parable. A steward reduces the debts of the people who owe his master. To a man who owes a hundred measures of wheat, he says: “*Take your note and write* ogdoēkonta” (*Luke* 16:7). The one who owed oil, just before, had gone down from a hundred to fifty. The text does not explain the difference.
+The other use is in a parable. [[L-intendant-habile|A steward]] reduces the debts of the people who owe [[Le-riche-a-l-intendant|his master]]. To [[Le-debiteur-de-ble|a man]] who owes a hundred measures of wheat, he says: “*Take your note and write* ogdoēkonta” (*Luke* 16:7). [[Le-debiteur-d-huile|The one]] who owed oil, just before, had gone down from a hundred to fifty. The text does not explain the difference.
 
 ## How we know this
 

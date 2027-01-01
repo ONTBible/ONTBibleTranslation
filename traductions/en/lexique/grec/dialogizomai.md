@@ -10,7 +10,7 @@
 
 ### The man who talks to himself
 
-A rich man's land has produced a great deal. “*And he* dielogizeto *within himself, saying: What shall I do, for I have nowhere to gather my crops?*” (*Luke* 12:17). The verb (*dialogizomai* / διαλογίζομαι) means first to settle accounts, then to calculate, to turn a question over in your head.
+[[Le-riche-aux-greniers|A rich man]]'s land has produced a great deal. “*And he* dielogizeto *within himself, saying: What shall I do, for I have nowhere to gather my crops?*” (*Luke* 12:17). The verb (*dialogizomai* / διαλογίζομαι) means first to settle accounts, then to calculate, to turn a question over in your head.
 
 ### Counting and thinking
 

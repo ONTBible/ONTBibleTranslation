@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A steward is about to lose his place. He calls in his master's debtors and cuts down what they owe. One of them owes “*a hundred* korous *of wheat*”; he will write eighty (*Luke* 16:7).
+[[L-intendant-habile|A steward]] is about to lose his place. He calls in [[Le-riche-a-l-intendant|his master]]'s debtors and cuts down what they owe. [[Le-debiteur-de-ble|One of them]] owes “*a hundred* korous *of wheat*”; he will write eighty (*Luke* 16:7).
 
 The (*koros* / κόρος) is a measure for grain and dry goods. The name is Hebrew: (*koř* / כֹּר | *koros* / κόρος). The Septuagint, the Greek translation of the Hebrew Bible, already writes it in Greek letters, and also uses it for another measure, the *ḥomèř*. A true Greek word is spelled the same way and means “having had enough”; it has nothing to do with this wheat.
 

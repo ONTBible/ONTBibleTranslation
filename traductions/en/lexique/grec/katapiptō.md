@@ -6,7 +6,7 @@
 
 ## What the word says
 
-You fall all the way down: to *piptō*, to fall, (*katapiptō* / καταπίπτω) adds the idea of descending. A seed does this in the parable of the sower: “*another* katepesen *on the rock*”; it came up, then it dried out, for lack of moisture (*Luke* 8:6).
+You fall all the way down: to *piptō*, to fall, (*katapiptō* / καταπίπτω) adds the idea of descending. A seed does this in the parable of the [[Le-semeur|sower]]: “*another* katepesen *on the rock*”; it came up, then it dried out, for lack of moisture (*Luke* 8:6).
 
 Men fall too. At midday, on the road, a light surrounds [[Shaʾul-de-Tarsos|Shāʾūl]] and those walking with him. “*When we had all* katapesontōn *to the ground, I heard a voice*” (*Acts of the Apostles* 26:14).
 

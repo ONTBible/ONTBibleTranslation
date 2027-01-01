@@ -11,7 +11,7 @@
 
 ### Poner fuera de la vista
 
-Un hombre encuentra un tesoro en un campo, y lo vuelve a esconder (*Mateo* 13:44). Otro le tiene miedo a su amo: «ekrupsa *tu talento en la tierra*» (*Mateo* 25:25). El verbo es (*kruptō* / κρύπτω). Un verbo vecino, *kaluptō*, dice solo cubrir. *Kruptō* cubre para que no se encuentre.
+[[L-homme-au-tresor-cache|Un hombre]] encuentra un tesoro en un campo, y lo vuelve a esconder (*Mateo* 13:44). [[Le-serviteur-qui-enterre-son-talent|Otro]] le tiene miedo a [[Le-maitre-des-talents|su amo]]: «ekrupsa *tu talento en la tierra*» (*Mateo* 25:25). El verbo es (*kruptō* / κρύπτω). Un verbo vecino, *kaluptō*, dice solo cubrir. *Kruptō* cubre para que no se encuentre.
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, varios verbos hebreos se reparten sus 57 usos comparados, y ninguno domina. El más frecuente, *tāman*, aparece 14 veces.
 
@@ -21,7 +21,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, varios verbos hebr
 
 ### Lo que trabaja escondido
 
-Una mujer toma levadura. Uno esperaría que la mezclara; el griego dice que ella «ekrupsen» esa levadura en tres medidas de harina, «*hasta que todo fermentó*» (*Lucas* 13:21). Es una imagen del reinado de **ʾĔlohīm**.
+[[La-femme-au-levain|Una mujer]] toma levadura. Uno esperaría que la mezclara; el griego dice que ella «ekrupsen» esa levadura en tres medidas de harina, «*hasta que todo fermentó*» (*Lucas* 13:21). Es una imagen del reinado de **ʾĔlohīm**.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] les escribe a los colosenses: «*la vida de ustedes* kekruptai *con el Ungido en* **ʾĔlohīm**» (*Colosenses* 3:3). En el versículo siguiente, el Ungido es él mismo esa vida: cuando él aparezca, ellos aparecerán con él.
 

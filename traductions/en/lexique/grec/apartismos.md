@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A man wants to build a tower. He first sits down and counts the cost, to see “*if he has enough to go as far as the* apartismon” (*Luke* 14:28). The (*apartismos* / ἀπαρτισμός) is ==completion==, the work carried through to the end. The Greeks also used the word in an expression that means “with precision”.
+[[L-homme-qui-batit-une-tour|A man]] wants to build a tower. He first sits down and counts the cost, to see “*if he has enough to go as far as the* apartismon” (*Luke* 14:28). The (*apartismos* / ἀπαρτισμός) is ==completion==, the work carried through to the end. The Greeks also used the word in an expression that means “with precision”.
 
 What follows shows the opposite: the foundations are there, the man was not able to finish, and those who look on make fun of him.
 

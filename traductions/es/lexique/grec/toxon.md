@@ -10,7 +10,7 @@
 
 Una cuerda tensa, una madera que se dobla: el (*toxon* / τόξον) es el arco. En plural, los griegos incluían también las flechas.
 
-El cordero abre el primer sello, y aparece un caballo blanco, «*y el que lo montaba tenía un* toxon, *y le fue dada una corona*» (*Apocalipsis* 6:2). Sale a vencer. No se nombra ninguna flecha, y el jinete no tiene nombre.
+El cordero abre el primer sello, y aparece un caballo blanco, «*y el que lo montaba tenía un* toxon, *y le fue dada una corona*» (*Apocalipsis* 6:2). Sale a vencer. No se nombra ninguna flecha, y [[Le-cavalier-au-cheval-blanc|el jinete]] no tiene nombre.
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce casi siempre (*qèshèth* / קֶשֶׁת | *toxon* / τόξον), 40 de las 44 veces. El hebreo dice también *qèshèth* para el arco puesto en la nube después del **mabbūl** (*Génesis* 9:13).
 

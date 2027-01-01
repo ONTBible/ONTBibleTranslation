@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein vornehmer Mann reist in die Ferne. Er lässt zehn Sklaven eine Geldsumme da, mit einem Auftrag: *pragmateusasthe*, „macht Geschäfte“. Als er zurückkommt, ruft er sie, „*um zu erfahren, was sie* diepragmateusanto“ (*Lukas* 19:15).
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Ein vornehmer Mann]] reist in die Ferne. Er lässt zehn Sklaven eine Geldsumme da, mit einem Auftrag: *pragmateusasthe*, „macht Geschäfte“. Als er zurückkommt, ruft er sie, „*um zu erfahren, was sie* diepragmateusanto“ (*Lukas* 19:15).
 
 Es ist fast dasselbe Verb, nur mit *dia* davor: (*diapragmateuomai* / διαπραγματεύομαι). Dieser kleine Zusatz ==führt die Handlung bis zum Ende==. Das erste Verb verlangte, Handel zu treiben; das zweite fragt, was der Handel eingebracht hat. Der erste Sklave antwortet mit einer Zahl: Aus einer Mine, einer Geldeinheit, sind zehn geworden.
 

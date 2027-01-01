@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Ḥélon* / חֵלֹן). Man weiß nicht sicher, was dieser Name bedeutet. Man hat ihn mit *ḥayil* verglichen, der Kraft.
+(*Ḥélon* / חֵלֹן). Man weiß nicht sicher, was dieser Name bedeutet. Man hat ihn mit **ḥayil** verglichen, der Kraft.
 
 ## Fünfmal derselbe Name
 

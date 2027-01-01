@@ -11,7 +11,7 @@
 
 «Recibe-todo»: eso dice el nombre de la posada griega, (*pandokheion* / πανδοχεῖον), de *pas*, «todo», y de *dekhomai*, «recibir». La casa acoge a cualquiera que llegue por el camino.
 
-En la historia que cuenta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], a un hombre lo han despojado y lo han dejado medio muerto. Un viajero de [[Shomron|Shoməřōn]] le venda las heridas: «*lo montó en su propio animal, lo llevó a un* pandokheion *y cuidó de él*» (*Lucas* 10:34). Los dos que habían pasado antes siguieron su camino.
+En la historia que cuenta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], a [[L-homme-blesse-sur-la-route-de-Yeriḥo|un hombre]] lo han despojado y lo han dejado medio muerto. [[Le-Samaritain-qui-s-arrete|Un viajero]] de [[Shomron|Shoməřōn]] le venda las heridas: «*lo montó en su propio animal, lo llevó a un* pandokheion *y cuidó de él*» (*Lucas* 10:34). Los dos que habían pasado antes siguieron su camino.
 
 ## Cómo lo sabemos
 

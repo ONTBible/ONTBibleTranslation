@@ -12,7 +12,7 @@ El trigo está trillado, aventado, y hay que ponerlo a cubierto. El lugar donde 
 
 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] anuncia al que «*recogerá su trigo en la* apothēkēn» y quemará la paja (*Mateo* 3:12).
 
-Un rico ha cosechado de más. Se dice: «*Derribaré mis* apothēkas *y construiré otras más grandes*» (*Lucas* 12:18). Unas frases más adelante, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] señala a los cuervos: no tienen «*ni despensa ni* apothēkē, *y* **ʾĔlohīm** *los alimenta*» (*Lucas* 12:24).
+[[Le-riche-aux-greniers|Un rico]] ha cosechado de más. Se dice: «*Derribaré mis* apothēkas *y construiré otras más grandes*» (*Lucas* 12:18). Unas frases más adelante, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] señala a los cuervos: no tienen «*ni despensa ni* apothēkē, *y* **ʾĔlohīm** *los alimenta*» (*Lucas* 12:24).
 
 La Septuaginta solo ofrece seis usos comparados. Tres veces el hebreo tiene (*ʾōtsāř* / אוֹצָר | *apothēkē* / ἀποθήκη), el tesoro.
 

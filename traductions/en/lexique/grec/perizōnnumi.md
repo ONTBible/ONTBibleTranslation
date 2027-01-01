@@ -11,7 +11,7 @@
 
 A cook puts on his apron, a servant fastens his garment at the waist: he is about to work. (*perizōnnumi* / περιζώννυμι) is made up of *peri*, “around”, and *zōnnumi*, “to gird”.
 
-A master says to his slave, back from the fields: “*prepare something for my dinner, and,* perizōsamenos, *serve me*” (*Luke* 17:8). That is the usual order. Elsewhere, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells the reverse. Some slaves have stayed awake until their master came back. ==He is the one who “perizōsetai *himself*”==, has them sit down to eat and serves them (*Luke* 12:37).
+A master says to [[Le-serviteur-revenu-des-champs|his slave]], back from the fields: “*prepare something for my dinner, and,* perizōsamenos, *serve me*” (*Luke* 17:8). That is the usual order. Elsewhere, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells the reverse. Some slaves have stayed awake until their master came back. ==He is the one who “perizōsetai *himself*”==, has them sit down to eat and serves them (*Luke* 12:37).
 
 The belt also prepares for battle. “*So stand,* perizōsamenoi *your waist with truth*”, says the letter to the Ephesians, before naming the breastplate (*Ephesians* 6:14).
 

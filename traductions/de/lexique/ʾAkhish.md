@@ -36,7 +36,7 @@ Die **sāřīm** der [[Pelishtim|Pəlishtīm]], ihre Befehlshaber, weigern sich.
 
 ## Die beiden Sklaven von Shimʿī
 
-Der Name kehrt am Anfang der Herrschaft von [[Shelomoh|Shəlomoh]] wieder. Zwei Sklaven eines Mannes namens [[Shimʿi-fils-de-Geraʾ|Shimʿī]] fliehen nach [[Gat|Gath]], zu „ʾĀkhīsh, Sohn von [[Maʿokh|Maʿăkhāh]]“ (*1. Könige* 2:39). [[Shimʿi-fils-de-Geraʾ|Shimʿī]] geht sie holen. Er hatte geschworen, [[Yerushalayim|Yəřūshālayim]] nicht zu verlassen, und diese Reise kostet ihn das Leben.
+Der Name kehrt am Anfang der Herrschaft von [[Shelomoh|Shəlomoh]] wieder. [[Les-deux-esclaves-de-Shimʿi|Zwei Sklaven]] eines Mannes namens [[Shimʿi-fils-de-Geraʾ|Shimʿī]] fliehen nach [[Gat|Gath]], zu „ʾĀkhīsh, Sohn von [[Maʿokh|Maʿăkhāh]]“ (*1. Könige* 2:39). [[Shimʿi-fils-de-Geraʾ|Shimʿī]] geht sie holen. Er hatte geschworen, [[Yerushalayim|Yəřūshālayim]] nicht zu verlassen, und diese Reise kostet ihn das Leben.
 
 Der ʾĀkhīsh von [[Dawid|Dāwid]] war „Sohn von [[Maʿokh|Māʿōkh]]“. Die beiden Vaternamen ähneln sich, und die ganze Herrschaft von [[Dawid|Dāwid]] liegt zwischen den beiden Erzählungen. Vielleicht ist es derselbe Mann, alt geworden, oder ein anderer **mèlèkh** mit demselben Namen. Der Text entscheidet es nicht.
 

@@ -13,7 +13,7 @@
 
 Cava, poda, abona la tierra: el (*ampelourgos* / ἀμπελουργός) es el que trabaja la viña. La palabra reúne *ampelos*, la vid, y *ergon*, el trabajo.
 
-En una parábola, el dueño de una viña le señala una higuera: «*Llevo tres años viniendo a buscar fruto en esta higuera, y no lo encuentro. Córtala*» (*Lucas* 13:7). El trabajador pide un año más. Cavará alrededor y le echará estiércol (*Lucas* 13:8).
+En una parábola, [[Le-proprietaire-du-figuier|el dueño de una viña]] le señala una higuera: «*Llevo tres años viniendo a buscar fruto en esta higuera, y no lo encuentro. Córtala*» (*Lucas* 13:7). [[Le-vigneron-du-figuier|El trabajador]] pide un año más. Cavará alrededor y le echará estiércol (*Lucas* 13:8).
 
 El dueño viene a ver si hay fruto. El *ampelourgos* tiene las manos en la tierra, y es él quien habla por el árbol.
 

@@ -11,7 +11,7 @@
 
 More outside than outside: (*exōteros* / ἐξώτερος) is the comparative of *exō*, “outside”. It names what is on the outside in relation to something else.
 
-*Matthew* is the only one to use it, three times, and always for the same thing: “*the* exōteron *darkness*”. Twice, people are thrown into it from a meal. Many will come and recline at table with [[ʾAvraham|ʾAvřāhām]], while the sons of the reign “*will be thrown out, into the* exōteron *darkness*” (*Matthew* 8:12). A guest who has come without a wedding garment is put there, bound hand and foot (*Matthew* 22:13). The third is a servant who has earned nothing for his master (*Matthew* 25:30).
+*Matthew* is the only one to use it, three times, and always for the same thing: “*the* exōteron *darkness*”. Twice, people are thrown into it from a meal. Many will come and recline at table with [[ʾAvraham|ʾAvřāhām]], while the sons of the reign “*will be thrown out, into the* exōteron *darkness*” (*Matthew* 8:12). [[L-homme-sans-habit-de-noces|A guest who has come without a wedding garment]] is put there, bound hand and foot (*Matthew* 22:13). The third is [[Le-serviteur-qui-enterre-son-talent|a servant]] who has earned nothing for [[Le-maitre-des-talents|his master]] (*Matthew* 25:30).
 
 All the text says of it is the dark, the weeping and the grinding of teeth.
 

@@ -13,7 +13,7 @@
 
 Der Hund der Hirten, der Hund, der die Tür bewacht, der Jagdhund: Das Griechische nennt sie alle (*kuōn* / κύων). Die Griechen verwenden das Wort auch als Schimpfwort, wenn jemand unverschämt ist.
 
-[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], ein Armer voller Geschwüre, liegt vor der Tür eines Reichen. Er würde gern essen, was vom Tisch fällt. „*Und sogar die* kunes *kamen und leckten seine Wunden*“ (*Lukas* 16:21).
+[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], ein Armer voller Geschwüre, liegt vor der Tür [[Le-riche-a-la-porte-d-ʾElʿazar|eines Reichen]]. Er würde gern essen, was vom Tisch fällt. „*Und sogar die* kunes *kamen und leckten seine Wunden*“ (*Lukas* 16:21).
 
 ### Das Schimpfwort
 

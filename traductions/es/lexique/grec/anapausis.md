@@ -16,9 +16,9 @@ La Septuaginta, la traducción griega de la Biblia hebrea, la usa 8 de las 31 ve
 
 ### No tenerla
 
-Una **řūaḥ** expulsada de un hombre vaga por lugares sin agua. Busca una *anapausis* y no la encuentra (*Mateo* 12:43).
+Una **řūaḥ** expulsada de [[L-homme-ou-l-esprit-revient|un hombre]] vaga por lugares sin agua. Busca una *anapausis* y no la encuentra (*Mateo* 12:43).
 
-El Apocalipsis escribe dos veces casi la misma frase: «*no tienen* anapausis *ni de día ni de noche*». Primero se dice de los cuatro vivientes, que repiten «**qādōsh**» sin detenerse ante el trono (*Apocalipsis* 4:8). Después, de los que adoran a la bestia (*Apocalipsis* 14:11). Las palabras son las mismas; de un lado una alabanza, del otro un tormento.
+El Apocalipsis escribe dos veces casi la misma frase: «*no tienen* anapausis *ni de día ni de noche*». Primero se dice de los cuatro vivientes, que repiten «**qādōsh**» sin detenerse ante el trono (*Apocalipsis* 4:8). Después, de los que adoran a [[Le-huitieme-roi-de-la-vision|la bestia]] (*Apocalipsis* 14:11). Las palabras son las mismas; de un lado una alabanza, del otro un tormento.
 
 ## Cómo lo sabemos
 

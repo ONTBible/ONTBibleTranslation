@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A man of high birth is leaving for a distant country to receive the kingship. He calls ten slaves, gives them ten minas, a sum of money, and tells them: “Pragmateusasthe *while I am on my way*” (*Luke* 19:13).
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|A man of high birth]] is leaving for a distant country to receive the kingship. He calls ten slaves, gives them ten minas, a sum of money, and tells them: “Pragmateusasthe *while I am on my way*” (*Luke* 19:13).
 
 The verb (*pragmateuomai* / πραγματεύομαι) means to be busy, to take trouble over something. From there: to be in business, to trade. So the order is to put the money to work. When he returns, the master wants to know what they have made from it, and the story uses the same verb again, with a prefix added (*Luke* 19:15).
 

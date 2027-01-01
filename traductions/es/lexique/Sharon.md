@@ -20,7 +20,7 @@ Es un país de rebaños. [[Dawid|Dāwid]] hace pastar allí sus bueyes, y se los
 
 ## Una flor
 
-En el *Cantar*, la joven dice: «*Soy una flor del Shāřōn, un lirio de los valles*» (*Cantar de los Cantares* 2:1). La palabra hebrea es *ḥăvatstsèlèth*. Muchas Biblias en español han puesto «rosa». Es más bien una flor de bulbo, quizá el narciso, que cubre la llanura en su temporada.
+En el *Cantar*, [[La-Shulammit|la joven]] dice: «*Soy una flor del Shāřōn, un lirio de los valles*» (*Cantar de los Cantares* 2:1). La palabra hebrea es *ḥăvatstsèlèth*. Muchas Biblias en español han puesto «rosa». Es más bien una flor de bulbo, quizá el narciso, que cubre la llanura en su temporada.
 
 ## Cuando la llanura cambia
 

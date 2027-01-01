@@ -12,7 +12,7 @@ Hay una sola cosa, y hacen falta varias partes. El verbo (*diaireō* / διαι�
 
 La Septuaginta lo pone en 8 de los 25 usos comparados para (*ḥālaq* / חָלַק | *diaireō* / διαιρέω), «repartir», y en 7 para *ḥātsāh*, «dividir». Así [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], lleno de miedo, divide en dos campamentos a la gente que va con él (*Génesis* 32:8).
 
-Un hijo reclama su parte, y el padre «dieilen *entre ellos la vida*» (*Lucas* 15:12). El griego dice, en efecto, *bios*, «la vida»: ==los bienes de los que se vive==.
+[[Le-fils-qui-part-au-loin|Un hijo]] reclama su parte, y [[Le-pere-des-deux-fils|el padre]] «dieilen *entre ellos la vida*» (*Lucas* 15:12). El griego dice, en efecto, *bios*, «la vida»: ==los bienes de los que se vive==.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] emplea el verbo para los dones: una sola **Řūaḥ** los pone todos en acción, «diairoun *a cada uno en particular como ella quiere*» (*1 Corintios* 12:11).
 

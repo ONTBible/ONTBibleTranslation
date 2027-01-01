@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A rich man “*dressed in purple and fine linen, and feasted every day* lamprōs” (*Luke* 16:19). So begins the story of the rich man and [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], who lies at his gate.
+[[Le-riche-a-la-porte-d-ʾElʿazar|A rich man]] “*dressed in purple and fine linen, and feasted every day* lamprōs” (*Luke* 16:19). So begins the story of the rich man and [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], who lies at his gate.
 
 The word (*lamprōs* / λαμπρῶς) comes from *lampros*, “bright”. It tells the manner: with splendor. Of a meal, it speaks of luxury, of a lavish table. “Magnificently” renders it fairly well; all it loses is the light you hear in the Greek.
 

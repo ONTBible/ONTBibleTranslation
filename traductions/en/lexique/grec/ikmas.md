@@ -10,7 +10,7 @@
 
 Oiled leather, a sweating body, soil that is not dry: all three contain (*ikmas* / ἰκμάς), the moisture that a material keeps inside itself. The Greeks also said it of wine.
 
-The word appears only once, in the parable of the sower. Some of the grain falls on the rock. It comes up all the same, but it does not last: “*Once it had sprouted, it dried up, because it had no* ikmada” (*Luke* 8:6).
+The word appears only once, in the parable of the [[Le-semeur|sower]]. Some of the grain falls on the rock. It comes up all the same, but it does not last: “*Once it had sprouted, it dried up, because it had no* ikmada” (*Luke* 8:6).
 
 ## How we know this
 

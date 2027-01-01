@@ -9,11 +9,11 @@
 
 ## What the word says
 
-A man is lying on the road from [[Yerushalayim|Yəřūshālayim]] to [[Yeriḥo|Yəřīḥō]], half dead. A **kohén** is going down that way, “*and, when he saw him, he* antiparēlthen” (*Luke* 10:31).
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|A man]] is lying on the road from [[Yerushalayim|Yəřūshālayim]] to [[Yeriḥo|Yəřīḥō]], half dead. A **kohén** is going down that way, “*and, when he saw him, he* antiparēlthen” (*Luke* 10:31).
 
 The verb (*antiparerkhomai* / ἀντιπαρέρχομαι) stacks up three pieces: *anti*, “opposite”, *para*, “alongside”, *erkhomai*, “to go”. It means to pass by on the opposite side. ==The swerve is in the word==, and a plain “he walked on” loses it.
 
-A man of the tribe of [[Lewi|Léwī]] comes to the same place, sees, and the story takes up exactly the same verb (*Luke* 10:32). The third traveller sees too. For him, the verb changes: he is moved, and he comes near (*Luke* 10:33-34).
+[[Le-Lewi-qui-passe-de-l-autre-cote|A man of the tribe]] of [[Lewi|Léwī]] comes to the same place, sees, and the story takes up exactly the same verb (*Luke* 10:32). [[Le-Samaritain-qui-s-arrete|The third traveller]] sees too. For him, the verb changes: he is moved, and he comes near (*Luke* 10:33-34).
 
 The New Testament uses this word only there, in this parable.
 

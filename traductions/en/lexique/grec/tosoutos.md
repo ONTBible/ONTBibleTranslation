@@ -19,7 +19,7 @@ In another scene, it serves twice in the same sentence: “*Where would we get, 
 
 A price: [[Kefaʾ|Kéfāʾ]] asks [[Shappiraʾ|Shappīřāʾ]] whether the field was sold for “tosoutou”, “so much”, and she answers: “*Yes,* tosoutou” (*Acts of the Apostles* 5:8). The amount is not written.
 
-A time: “tosoutō *time I am with you, and you do not know me,* [[Filippos-l-un-des-Douze|Filippos]]?” (*John* 14:9). The older son counts in the same way before his father: “*look,* tosauta *years I have been serving you*” (*Luke* 15:29).
+A time: “tosoutō *time I am with you, and you do not know me,* [[Filippos-l-un-des-Douze|Filippos]]?” (*John* 14:9). [[Le-fils-aine-qui-ne-veut-pas-entrer|The older son]] counts in the same way before [[Le-pere-des-deux-fils|his father]]: “*look,* tosauta *years I have been serving you*” (*Luke* 15:29).
 
 A trust: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is amazed at a commander of a hundred. “*In no one in* [[Yisraʾel|YisřāʾÉl]] *have I found* tosautēn *trust*” (*Matthew* 8:10).
 

@@ -55,7 +55,7 @@ Vier Verse vorher heißt es noch: „*Du bist ein **ʾÉl**, der sich in Deckung
 
 Ein **nāvīʾ** steht vor einem König: „*ʾattāh ʿāsīthā va-sāthèř*“ (אַתָּה עָשִׂיתָ בַסָּתֶר) — „*du hast es ==in Deckung== getan*“. Ich aber, sagt **YHWH**, tue es vor dem ganzen Volk und *nègèd ha-shāmèsh* (וְנֶגֶד הַשָּׁמֶשׁ), ==vor der Sonne== (*2. Samuel* 12:12). Der **séthèř** wird ==umgestülpt==. Was ohne Zeugen geschah, geschieht noch einmal, und diesmal schaut der größte Zeuge zu, den es gibt.
 
-Und eine törichte Frau lädt an ihren Tisch: „*wə-lèḥèm səthāřīm yinʿām*“ (וְלֶחֶם סְתָרִים יִנְעָם), „*und das Brot der Verstecke schmeckt süß*“ (*Sprichwörter* 9:17). Dieses Brot isst man, wenn keiner zusieht. Gleich daneben nennt der Satz „*gestohlenes Wasser*“. ==Den Geschmack macht der Ort, nicht das Brot.==
+Und [[La-femme-Folie|eine törichte Frau]] lädt an ihren Tisch: „*wə-lèḥèm səthāřīm yinʿām*“ (וְלֶחֶם סְתָרִים יִנְעָם), „*und das Brot der Verstecke schmeckt süß*“ (*Sprichwörter* 9:17). Dieses Brot isst man, wenn keiner zusieht. Gleich daneben nennt der Satz „*gestohlenes Wasser*“. ==Den Geschmack macht der Ort, nicht das Brot.==
 
 ## Das griechische Wort, und was daraus geworden ist
 

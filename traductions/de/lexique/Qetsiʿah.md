@@ -16,7 +16,7 @@
 
 ## Ein Anteil am Erbe
 
-Ein Hochzeitspsalm spricht von dieser Rinde: Die Kleider des Königs duften nach Myrrhe, Aloe und Kassia (*Psalmen* 45:9, in manchen Bibeln 45:8). [[ʾIyyov|ʾIyyōv]] macht daraus den Namen seiner zweiten Tochter (*Ijob* 42:14).
+Ein Hochzeitspsalm spricht von dieser Rinde: Die Kleider [[Le-roi-du-psaume-45|des Königs]] duften nach Myrrhe, Aloe und Kassia (*Psalmen* 45:9, in manchen Bibeln 45:8). [[ʾIyyov|ʾIyyōv]] macht daraus den Namen seiner zweiten Tochter (*Ijob* 42:14).
 
 Er tut für sie und ihre Schwestern auch etwas Seltenes. „*Ihr Vater gab ihnen ein Erbe mitten unter ihren Brüdern*“ (*Ijob* 42:15). Gewöhnlich erbt eine Tochter nur, wenn es keinen Sohn gibt (*Numeri* 27:8). Qətsīʿāh hat sieben Brüder, und sie bekommt ihren Anteil.
 

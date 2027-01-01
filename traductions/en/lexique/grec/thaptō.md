@@ -20,7 +20,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, 63 of the 68 uses 
 
 ### Three verbs
 
-A rich man dies “*and* etafē” (*Luke* 16:22). For the poor man in the same story, no burial is told: he is carried away by **malʾākhīm**.
+[[Le-riche-a-la-porte-d-ʾElʿazar|A rich man]] dies “*and* etafē” (*Luke* 16:22). For the poor man in the same story, no burial is told: he is carried away by **malʾākhīm**.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] passes on what he himself received about the Anointed One: he died, “*and* etafē, *and he was raised on the third day*” (*1 Corinthians* 15:4). ==The burial has its place in the list.==
 

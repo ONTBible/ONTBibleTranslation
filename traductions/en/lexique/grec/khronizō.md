@@ -13,7 +13,7 @@ The people are waiting outside. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ha
 
 In the Septuagint, the Greek translation of the Hebrew Bible, nine uses out of eleven stand for (*ʾāḥař* / אָחַר | *khronizō* / χρονίζω), “to delay”.
 
-In all five uses, someone is being waited for. A bad servant says to himself: “*My master* khronizei” (*Matthew* 24:48), and he starts beating his fellow servants. Some young women are waiting for the bridegroom. “*As the bridegroom* khronizontos, *they all grew drowsy, and they were sleeping*” (*Matthew* 25:5).
+In all five uses, someone is being waited for. [[Le-serviteur-sage-ou-mauvais|A bad servant]] says to himself: “*My master* khronizei” (*Matthew* 24:48), and he starts beating his fellow servants. Some young women are waiting for [[L-epoux-des-dix-jeunes-filles|the bridegroom]]. “*As the bridegroom* khronizontos, *they all grew drowsy, and they were sleeping*” (*Matthew* 25:5).
 
 The letter to the Hebrews takes up words from [[Ḥavaqquq|Ḥăvaqqūq]]: “*the one who is coming will arrive, and he will not* khronisei” (*Hebrews* 10:37). In the Hebrew, it is first of all a vision, whose coming will not be delayed (*Habakkuk* 2:3).
 

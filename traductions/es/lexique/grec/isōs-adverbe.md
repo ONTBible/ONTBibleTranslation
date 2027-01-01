@@ -10,7 +10,7 @@
 
 (*Isōs* / ἴσως) viene de *isos*, «igual». Primero quiso decir «igualmente», «con equidad». Luego los griegos lo usaron para suavizar una afirmación: «probablemente», «quizá».
 
-Su único uso está en una parábola de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. El dueño de una viña ha enviado a tres servidores, y los viñadores los han maltratado a los tres. Se pregunta qué hacer: «*Enviaré a mi hijo amado;* isōs, *a ese lo respetarán*» (*Lucas* 20:13).
+Su único uso está en una parábola de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Le-maitre-de-la-vigne-louee|El dueño de una viña]] ha enviado a tres servidores, y los viñadores los han maltratado a los tres. Se pregunta qué hacer: «*Enviaré a mi hijo amado;* isōs, *a ese lo respetarán*» (*Lucas* 20:13).
 
 ## Cómo lo sabemos
 

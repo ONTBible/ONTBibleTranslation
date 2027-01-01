@@ -9,11 +9,11 @@
 
 ## Lo que dice la palabra
 
-Un rey marcha contra otro con diez mil hombres. El de enfrente tiene veinte mil. Si no puede resistir, «*cuando el otro está todavía lejos, envía una* presbeia *y pregunta por lo que lleva al* **shālōm**» (*Lucas* 14:32). La (*presbeia* / πρεσβεία) es ese grupo de hombres que parte a hablar en nombre de otro: una embajada.
+[[Le-roi-qui-compte-ses-soldats|Un rey]] marcha contra otro con diez mil hombres. [[L-autre-roi-aux-vingt-mille-hommes|El de enfrente]] tiene veinte mil. Si no puede resistir, «*cuando el otro está todavía lejos, envía una* presbeia *y pregunta por lo que lleva al* **shālōm**» (*Lucas* 14:32). La (*presbeia* / πρεσβεία) es ese grupo de hombres que parte a hablar en nombre de otro: una embajada.
 
 En griego, el mismo nombre dice también la edad, la antigüedad y el rango. Viene del verbo *presbeuō*, que significa a la vez ==ser el mayor e ir de embajador==.
 
-El otro uso está también en una parábola de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Un hombre de buena cuna parte a recibir la realeza. Sus conciudadanos lo odian y envían detrás de él una *presbeia* para decir: «*No queremos que este reine sobre nosotros*» (*Lucas* 19:14).
+El otro uso está también en una parábola de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[L-homme-bien-ne-qui-va-chercher-un-royaume|Un hombre de buena cuna]] parte a recibir la realeza. Sus conciudadanos lo odian y envían detrás de él una *presbeia* para decir: «*No queremos que este reine sobre nosotros*» (*Lucas* 19:14).
 
 ## Cómo lo sabemos
 

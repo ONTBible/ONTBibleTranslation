@@ -16,7 +16,7 @@
 
 ### Repartir una multitud
 
-La pareja sirve para repartir. Sobre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], las opiniones se dividen: «*unos,* men, *decían: Es bueno. Otros decían: No, extravía a la multitud*» (*Juan* 7:12). En [[Korinthos]], cada uno se pone detrás de un nombre: «*Yo,* men, *soy de* [[Shaʾul-de-Tarsos|Shāʾūl]]; *yo, de* [[Apollos|Apollōs]]; *yo, de* [[Kefaʾ|Kéfāʾ]]; *yo, del Ungido*» (*1 Corintios* 1:12). El primero lleva *men*, todos los siguientes llevan *de*. En la parábola del sembrador, el grano da «*uno,* men, *ciento, otro sesenta, otro treinta*» (*Mateo* 13:8).
+La pareja sirve para repartir. Sobre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], las opiniones se dividen: «*unos,* men, *decían: Es bueno. Otros decían: No, extravía a la multitud*» (*Juan* 7:12). En [[Korinthos]], cada uno se pone detrás de un nombre: «*Yo,* men, *soy de* [[Shaʾul-de-Tarsos|Shāʾūl]]; *yo, de* [[Apollos|Apollōs]]; *yo, de* [[Kefaʾ|Kéfāʾ]]; *yo, del Ungido*» (*1 Corintios* 1:12). El primero lleva *men*, todos los siguientes llevan *de*. En la parábola del [[Le-semeur|sembrador]], el grano da «*uno,* men, *ciento, otro sesenta, otro treinta*» (*Mateo* 13:8).
 
 ### Cuando la continuación no llega
 

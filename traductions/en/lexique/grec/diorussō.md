@@ -12,7 +12,7 @@
 
 A thief does not always force the door: he can go through the wall. (*Diorussō* / διορύσσω) means “to dig through”, from *dia*, “through”, and *orussō*, “to dig”. The Greeks say it of a ditch, and of a wall that burglars break through.
 
-All four uses in the New Testament are about thieves. Do not pile up treasures on the earth, says [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], “*where thieves* diorussousin *and steal*” (*Matthew* 6:19). In the **shāmayim**, in the next verse, they do not dig through. Elsewhere, the master of a house who knew the hour of the thief “*would not have let his house* diorukhthēnai” (*Luke* 12:39), be dug through.
+All four uses in the New Testament are about thieves. Do not pile up treasures on the earth, says [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], “*where thieves* diorussousin *and steal*” (*Matthew* 6:19). In the **shāmayim**, in the next verse, they do not dig through. Elsewhere, [[Le-maitre-de-maison-et-le-voleur|the master of a house]] who knew the hour of the thief “*would not have let his house* diorukhthēnai” (*Luke* 12:39), be dug through.
 
 “Break in” keeps the idea and loses the hole. *Job* 24:16 already speaks of the man who digs through houses in the dark.
 

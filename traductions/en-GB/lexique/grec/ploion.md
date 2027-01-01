@@ -28,7 +28,7 @@ The boat also becomes a seat. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gets into the o
 
 In the Septuagint, the Greek translation of the Hebrew Bible, 16 of the 20 uses compared stand for (*ʾŏniyyāh* / אֳנִיָּה | *ploion* / πλοῖον). It is the word in the story of [[Yonah|Yōnāh]] running away: he goes down to [[Yafo|Yāfō]], finds an *ʾŏniyyāh* bound for [[Tarshish|Tařshīsh]], pays the fare and goes down into it (*Jonah* 1:3).
 
-*Revelation* thinks of the owners. In front of the great city in flames, people weep for the one “*where all those who had the* ploia *on the sea grew rich*” (*Revelation* 18:19).
+*Revelation* thinks of the owners. In front of [[La-grande-prostituee|the great city]] in flames, people weep for the one “*where all those who had the* ploia *on the sea grew rich*” (*Revelation* 18:19).
 
 ## How we know this
 

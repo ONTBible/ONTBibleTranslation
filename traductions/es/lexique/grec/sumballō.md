@@ -13,7 +13,7 @@
 
 Una noche cerca de [[Beit-Leḥem|Béth Lèḥèm]]. Llegan unos pastores, cuentan lo que les han dicho del niño, y todos se asombran. «*Pero [[Miryam-mère-de-Yeshuaʿ|Miřyām]] guardaba todas estas palabras, echándolas juntas en su corazón*» (*sunetērei ta rhēmata tauta sumballousa en tē kardia autēs* / συνετήρει τὰ ῥήματα ταῦτα συμβάλλουσα ἐν τῇ καρδίᾳ αὐτῆς), *Lucas* 2:19. El verbo está hecho de *sun*, «junto», y de *ballō*, «echar».
 
-El griego lo emplea para ==dos cosas que se encuentran==. Unos hombres se reúnen en el camino (*Hechos de los Apóstoles* 20:14). Un rey que sale «*a chocar con otro rey*» se sienta primero a deliberar (*Lucas* 14:31). Un consejo delibera, «*se consultaban entre ellos*» (*suneballon pros allēlous* / συνέβαλλον πρὸς ἀλλήλους), *Hechos de los Apóstoles* 4:15. El *sumbolon*, de la misma familia, es un objeto partido en dos cuyas mitades se juntan para reconocerse.
+El griego lo emplea para ==dos cosas que se encuentran==. Unos hombres se reúnen en el camino (*Hechos de los Apóstoles* 20:14). [[Le-roi-qui-compte-ses-soldats|Un rey]] que sale «*a chocar con otro rey*» se sienta primero a deliberar (*Lucas* 14:31). Un consejo delibera, «*se consultaban entre ellos*» (*suneballon pros allēlous* / συνέβαλλον πρὸς ἀλλήλους), *Hechos de los Apóstoles* 4:15. El *sumbolon*, de la misma familia, es un objeto partido en dos cuyas mitades se juntan para reconocerse.
 
 ### Lo que Miřyām reúne
 

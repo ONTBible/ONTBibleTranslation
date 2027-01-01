@@ -15,7 +15,7 @@ Un ave reúne a sus crías y las cubre. Lo que las cubre es la (*pterux* / πτ�
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce en 47 de los 52 usos comparados (*kānāf* / כָּנָף | *pterux* / πτέρυξ), el ala. Un salmo dice de **YHWH**: «*bajo sus alas buscarás refugio*» (*Salmos* 91:4).
 
-Otros tres usos están en el *Apocalipsis*. Cuatro vivientes tienen seis alas cada uno (4:8). Unas langostas también las tienen, y su ruido es «*como un ruido de carros*» (9:9). Y una mujer recibe «*las dos* pteruges *de la gran águila*» para volar al desierto (*Apocalipsis* 12:14).
+Otros tres usos están en el *Apocalipsis*. Cuatro vivientes tienen seis alas cada uno (4:8). Unas langostas también las tienen, y su ruido es «*como un ruido de carros*» (9:9). Y [[La-femme-vetue-du-soleil|una mujer]] recibe «*las dos* pteruges *de la gran águila*» para volar al desierto (*Apocalipsis* 12:14).
 
 ## Cómo lo sabemos
 

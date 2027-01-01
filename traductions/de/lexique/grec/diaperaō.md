@@ -14,7 +14,7 @@ Fünf der sechs Stellen sind Überfahrten mit dem Boot. Vier davon führen über
 
 ### Wo niemand hinüberkommt
 
-An der sechsten Stelle gibt es kein Boot. [[ʾAvraham|ʾAvřāhām]] spricht zu dem Reichen, der Qualen leidet: Ein großer Abgrund liegt fest dazwischen, „*damit die, die von hier zu euch hinüberwollen, es nicht können, und damit man auch von dort nicht zu uns* diaperōsin“ (*Lukas* 16:26).
+An der sechsten Stelle gibt es kein Boot. [[ʾAvraham|ʾAvřāhām]] spricht zu [[Le-riche-a-la-porte-d-ʾElʿazar|dem Reichen, der Qualen leidet]]: Ein großer Abgrund liegt fest dazwischen, „*damit die, die von hier zu euch hinüberwollen, es nicht können, und damit man auch von dort nicht zu uns* diaperōsin“ (*Lukas* 16:26).
 
 ## Woher wir das wissen
 

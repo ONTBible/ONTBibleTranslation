@@ -34,7 +34,7 @@ One day, [[Hadad-adversaire-de-Shelomoh|Hădad]] learns that [[Dawid|Dāwid]] is
 
 The same title is used each time, and the text does not say whether it is always the same man. Many years separate the refugee child and the marriage of [[Shelomoh|Shəlomoh]]. Two kings may have followed one another.
 
-The *Song of Songs* also speaks of the chariots of Pařʿoh. A man compares the woman he loves to a mare that pulls them (*Song of Songs* 1:9). That is an image of beauty, and not a particular king.
+The *Song of Songs* also speaks of the chariots of Pařʿoh. [[Le-bien-aime-du-Cantique|A man]] compares [[La-Shulammit|the woman he loves]] to a mare that pulls them (*Song of Songs* 1:9). That is an image of beauty, and not a particular king.
 
 ## See also
 

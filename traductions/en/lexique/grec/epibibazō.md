@@ -8,7 +8,7 @@
 
 There are those who climb up on their own, and those who are helped up. (*epibibazō* / ἐπιβιβάζω) is to set someone on an animal. The action comes from another person.
 
-A man from [[Shomron|Shoməřōn]] finds a man left half dead by robbers. He bandages his wounds, “*then,* epibibasas *him on his own animal, he took him to an inn and cared for him*” (*Luke* 10:34).
+[[Le-Samaritain-qui-s-arrete|A man]] from [[Shomron|Shoməřōn]] finds [[L-homme-blesse-sur-la-route-de-Yeriḥo|a man]] left half dead by robbers. He bandages his wounds, “*then,* epibibasas *him on his own animal, he took him to an inn and cared for him*” (*Luke* 10:34).
 
 Some disciples throw their garments over a colt, “*and* epebibasan [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]” (*Luke* 19:35).
 

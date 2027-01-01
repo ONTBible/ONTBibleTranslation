@@ -57,7 +57,7 @@ Al español le pasó lo mismo. Abre una Biblia Reina-Valera de 1909 y sigue la p
 
 Otra palabra se escribe casi igual: *tsī* (צִי), ==el barco==. Aparece cuatro veces, y se cree que viene del egipcio. «*Y barcos, de la mano de [[Kittīm]]*» (*wə-tsīm mi-yad Kittīm* / וְצִים מִיַּד כִּתִּים), *Números* 24:24.
 
-En *Daniel* 11:30, su plural se escribe ==exactamente como el nuestro==, mismas letras y mismas vocales: «*barcos de [[Kittīm]] vendrán contra él*» (*ū-vāʾū vō tsiyyīm Kittīm* / וּבָאוּ בוֹ צִיִּים כִּתִּים). En la página, nada separa las dos palabras. Solo las separa el sentido.
+En *Daniel* 11:30, su plural se escribe ==exactamente como el nuestro==, mismas letras y mismas vocales: «*barcos de [[Kittīm]] vendrán contra* [[Le-roi-meprise|él]]» (*ū-vāʾū vō tsiyyīm Kittīm* / וּבָאוּ בוֹ צִיִּים כִּתִּים). En la página, nada separa las dos palabras. Solo las separa el sentido.
 
 ## El plural
 

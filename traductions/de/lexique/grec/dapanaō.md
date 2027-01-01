@@ -8,7 +8,7 @@
 
 Das Geld verschwindet aus dem Beutel, das Feuer verzehrt das Holz: Für das Griechische ist das ein einziges Verb, (*dapanaō* / δαπανάω). Es meint das Ausgeben und auch ==das, was sich aufbraucht, bis nichts mehr da ist==.
 
-Eine Frau, seit zwölf Jahren krank, hat unter den Händen vieler Ärzte viel gelitten, „dapanēsasa *alles, was sie hatte*“: Sie hatte alles ausgegeben, und es ging ihr nicht besser (*Markus* 5:26). Ein Sohn, der in die Ferne gezogen ist, hat alles ausgegeben, als eine Hungersnot kommt (*Lukas* 15:14).
+Eine Frau, seit zwölf Jahren krank, hat unter den Händen vieler Ärzte viel gelitten, „dapanēsasa *alles, was sie hatte*“: Sie hatte alles ausgegeben, und es ging ihr nicht besser (*Markus* 5:26). [[Le-fils-qui-part-au-loin|Ein Sohn]], der in die Ferne gezogen ist, hat alles ausgegeben, als eine Hungersnot kommt (*Lukas* 15:14).
 
 Man kann auch für jemanden etwas ausgeben. In [[Yerushalayim|Yəřūshālayim]] bittet man [[Shaʾul-de-Tarsos|Shāʾūl]], für vier Männer zu zahlen, die durch ein Gelübde gebunden sind, damit sie sich den Kopf scheren lassen können (*Apostelgeschichte* 21:24). Er selbst treibt das Verb bis zur eigenen Person. Den Leuten von [[Korinthos]] schreibt er: „*Ich aber* dapanēsō *sehr gern, und ich werde selbst ganz und gar ausgegeben werden*“ (*2. Korinther* 12:15).
 

@@ -10,7 +10,7 @@
 
 Antes de los relojes, la noche se mide de oído. La (*alektorofōnia* / ἀλεκτοροφωνία) es el canto del gallo: *alektōr*, «el gallo», y *fōnē*, «la voz». La palabra designa ==una hora==, la tercera vigilia, entre la medianoche y la mañana.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enumera las cuatro vigilias: el dueño de la casa puede venir «*al anochecer, o a medianoche, o a la* alektorofōnia, *o por la mañana*» (*Marcos* 13:35). El portero, por tanto, tiene que seguir despierto de principio a fin. En este versículo no canta ningún gallo: se da la hora.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enumera las cuatro vigilias: [[L-homme-parti-en-voyage|el dueño de la casa]] puede venir «*al anochecer, o a medianoche, o a la* alektorofōnia, *o por la mañana*» (*Marcos* 13:35). [[Le-portier-qui-doit-veiller|El portero]], por tanto, tiene que seguir despierto de principio a fin. En este versículo no canta ningún gallo: se da la hora.
 
 ## Cómo lo sabemos
 

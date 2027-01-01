@@ -4,7 +4,7 @@
 
 [[Ḥanun-fils-de-Naḥash|Ḥānūn]], el rey de los hijos de [[ʿAmmon|ʿAmmōn]], ha humillado a los enviados de [[Dawid|Dāwid]]. Se acerca la guerra. Los hijos de [[ʿAmmon|ʿAmmōn]] pagan soldados en los países vecinos, y entre ellos «*al* **mèlèkh** *de* [[Maʿakhah-royaume-arameen|Maʿăkhāh]], *mil hombres*» (*2 Samuel* 10:6). Las otras tropas son mucho más numerosas: veinte mil hombres unas, doce mil otra.
 
-El segundo relato dice que viene con su pueblo, y que acampan delante de Médəvāʾ (*1 Crónicas* 19:7). Ninguno de los dos da su nombre.
+El segundo relato dice que viene con su pueblo, y que acampan delante de [[Medevaʾ|Médəvāʾ]] (*1 Crónicas* 19:7). Ninguno de los dos da su nombre.
 
 ## Aparte, en el campo
 

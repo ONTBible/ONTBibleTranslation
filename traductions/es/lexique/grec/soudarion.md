@@ -13,7 +13,7 @@
 
 Es un paño, una toalla, un pañuelo. El griego (*soudarion* / σουδάριον) es una palabra tomada del latín, *sudarium*. De ahí viene nuestro «sudario», que hoy hace pensar sobre todo en el lienzo de los muertos. El objeto, en cambio, servía para muchas otras cosas.
 
-En una parábola, un servidor le devuelve a su amo el dinero recibido: «*aquí está tu mina, que yo tenía guardada en un* soudariō» (*Lucas* 19:20). En [[Efesos]], se llevan paños que han tocado la piel de [[Shaʾul-de-Tarsos|Shāʾūl]], «soudaria *o delantales*», para ponerlos sobre los enfermos (*Hechos de los Apóstoles* 19:12).
+En una parábola, [[Le-serviteur-a-la-mine-dans-un-linge|un servidor]] le devuelve a [[L-homme-bien-ne-qui-va-chercher-un-royaume|su amo]] el dinero recibido: «*aquí está tu mina, que yo tenía guardada en un* soudariō» (*Lucas* 19:20). En [[Efesos]], se llevan paños que han tocado la piel de [[Shaʾul-de-Tarsos|Shāʾūl]], «soudaria *o delantales*», para ponerlos sobre los enfermos (*Hechos de los Apóstoles* 19:12).
 
 ### Alrededor del rostro
 

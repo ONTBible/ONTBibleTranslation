@@ -8,7 +8,7 @@
 
 Das Verb besteht aus „hindurch“ und „werfen“. Man wirft etwas auf die andere Seite. Dann wirft man einen Menschen gegen einen anderen: (*diaballō* / διαβάλλω) heißt, zwei Menschen zu entzweien, jemanden um seinen Ruf zu bringen, ihn anzuklagen. Aus derselben Familie kommt *diabolos*, der Ankläger.
 
-In einem Gleichnis hat ein reicher Mann einen Geschäftsführer, „*und dieser* dieblēthē *bei ihm, er verschleudere seinen Besitz*“ (*Lukas* 16:1). Abbott-Smith hört in diesem Verb eine falsche oder böswillige Anklage. Die Erzählung selbst sagt nicht, wer geredet hat, und auch nicht, ob es stimmte.
+In einem Gleichnis hat [[Le-riche-a-l-intendant|ein reicher Mann]] [[L-intendant-habile|einen Geschäftsführer]], „*und dieser* dieblēthē *bei ihm, er verschleudere seinen Besitz*“ (*Lukas* 16:1). Abbott-Smith hört in diesem Verb eine falsche oder böswillige Anklage. Die Erzählung selbst sagt nicht, wer geredet hat, und auch nicht, ob es stimmte.
 
 ## Woher wir das wissen
 

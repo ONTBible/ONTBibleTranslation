@@ -8,7 +8,7 @@
 
 Die (*oiketeia* / οἰκετεία) umfasst alle Diener eines Hauses. Früher hätte man im Deutschen „das Gesinde“ gesagt. Das Wort kommt von *oiketēs*, dem Diener, der zum Haus gehört.
 
-Es steht nur an einer Stelle. Ein Herr wählt einen seiner Diener aus und setzt ihn „*über seine* oiketeias, *damit er ihnen zur rechten Zeit zu essen gibt*“ (*Matthäus* 24:45). Wer den anderen befiehlt, ist also einer von ihnen, und seine Aufgabe ist, sie zu ernähren. Der byzantinische Text hat dieses Wort hier nicht.
+Es steht nur an einer Stelle. Ein Herr wählt [[Le-serviteur-sage-ou-mauvais|einen seiner Diener]] aus und setzt ihn „*über seine* oiketeias, *damit er ihnen zur rechten Zeit zu essen gibt*“ (*Matthäus* 24:45). Wer den anderen befiehlt, ist also einer von ihnen, und seine Aufgabe ist, sie zu ernähren. Der byzantinische Text hat dieses Wort hier nicht.
 
 ## Woher wir das wissen
 

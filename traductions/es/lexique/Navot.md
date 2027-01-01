@@ -21,7 +21,7 @@ Nāvōth responde con un juramento: «¡Que **YHWH** me guarde ==de darte la her
 
 No es terquedad. La *Tōřāh* dice lo mismo que él. La tierra no se vende para siempre, dice **YHWH**, ==porque la tierra es mía== (*Levítico* 25:23). Y cada hijo de [[Yisraʾel|YisřāʾÉl]] ==queda unido== a la herencia de la tribu de sus padres — el verbo es **dāvaq**, la adherencia que no se deshace (*Números* 36:7). Una viña de familia no es un bien que se cambia: es ==la parte que una casa ha recibido==.
 
-Entonces [[ʾĪzèvèl]] escribe cartas en nombre del rey. Se proclama un ayuno, se hace sentar a Nāvōth ==a la cabeza del pueblo==, y dos hombres sin escrúpulos testifican contra él. Lo llevan fuera de la ciudad, y lo apedrean. Tres versículos después, el rey baja a la viña ==para tomar posesión de ella== (*1 Reyes* 21:13-16).
+Entonces [[ʾĪzèvèl]] escribe cartas en nombre del rey. Se proclama un ayuno, se hace sentar a Nāvōth ==a la cabeza del pueblo==, y [[Les-deux-temoins-contre-Navot|dos hombres sin escrúpulos]] testifican contra él. Lo llevan fuera de la ciudad, y lo apedrean. Tres versículos después, el rey baja a la viña ==para tomar posesión de ella== (*1 Reyes* 21:13-16).
 
 El relato de la viña calla sobre sus hijos. Es [[Yéhūʾ]] quien los nombra, años después: **YHWH** ha visto ==la sangre de Nāvōth y la sangre de sus hijos== (*2 Reyes* 9:26). Con ellos morían los que habrían podido reclamar la viña. El texto no lo dice; solo nombra su sangre.
 

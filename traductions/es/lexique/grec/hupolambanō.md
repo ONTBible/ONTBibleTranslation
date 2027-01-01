@@ -13,7 +13,7 @@ Un delfín pasa por debajo y levanta. Un autor griego lo dice con (*hupolambanō
 
 También se puede tomar a alguien a cargo. Unos hermanos salieron sin recibir nada de los **gōyim**: «*así que nosotros debemos* hupolambanein *a hombres como esos*» (*3 Juan* 1:8).
 
-Y se toma la palabra al vuelo. Un hombre pregunta: «*¿Y quién es mi prójimo?*» [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde, *hupolabōn*, con la historia del hombre que cayó en manos de los bandidos (*Lucas* 10:30). La Septuaginta, la traducción griega de la Biblia hebrea, la emplea casi siempre así, por (*ʿānāh* / עָנָה | *hupolambanō* / ὑπολαμβάνω), «responder»: 24 de los 26 usos comparados. *Job*, el libro de las largas respuestas, está lleno de ella.
+Y se toma la palabra al vuelo. Un hombre pregunta: «*¿Y quién es mi prójimo?*» [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde, *hupolabōn*, con la historia del [[L-homme-blesse-sur-la-route-de-Yeriḥo|hombre que cayó en manos de los bandidos]] (*Lucas* 10:30). La Septuaginta, la traducción griega de la Biblia hebrea, la emplea casi siempre así, por (*ʿānāh* / עָנָה | *hupolambanō* / ὑπολαμβάνω), «responder»: 24 de los 26 usos comparados. *Job*, el libro de las largas respuestas, está lleno de ella.
 
 Y tomar una idea por verdadera es suponer: «*estos no están borrachos, como ustedes* hupolambanete» (*Hechos de los Apóstoles* 2:15).
 

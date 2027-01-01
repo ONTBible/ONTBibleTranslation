@@ -8,7 +8,7 @@
 
 ### Ten, and one is missing
 
-A woman has ten silver coins and loses one. She lights a lamp, sweeps the house and searches until she finds it (*Luke* 15:8). Ten is (*deka* / δέκα). The word never changes its form, whatever is being counted.
+[[La-femme-aux-dix-drachmes|A woman]] has ten silver coins and loses one. She lights a lamp, sweeps the house and searches until she finds it (*Luke* 15:8). Ten is (*deka* / δέκα). The word never changes its form, whatever is being counted.
 
 This number is found most often in *Luke*: 11 uses out of 25. Ten people with leprosy are purified, and only one comes back. “*Were not the* deka *purified? And the nine, where are they?*” (*Luke* 17:17). The round number serves to ==make you see the one who is missing==, or the one who is left.
 

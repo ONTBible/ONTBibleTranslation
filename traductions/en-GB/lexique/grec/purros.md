@@ -12,7 +12,7 @@
 
 The yolk of an egg, the coat of a lion, a redhead's hair, a first beard: the Greeks saw one and the same colour there, (*purros* / πυρρός). The word comes from *pur*, fire. It runs from tawny to bright red. ==It is the red of flames==, warmer and yellower than our ordinary red.
 
-In Revelation, it colours two apparitions. At the second seal, out comes “*another horse,* purros” (*Revelation* 6:4). Its rider is allowed to take **shālōm** away from the **ʾèřèts**, and he is handed a great sword. Further on, there appears in the **shāmayim** “*a great dragon,* purros, *with seven heads and ten horns*” (*Revelation* 12:3).
+In Revelation, it colours two apparitions. At the second seal, out comes “*another horse,* purros” (*Revelation* 6:4). [[Le-cavalier-au-cheval-roux|Its rider]] is allowed to take **shālōm** away from the **ʾèřèts**, and he is handed a great sword. Further on, there appears in the **shāmayim** “*a great dragon,* purros, *with seven heads and ten horns*” (*Revelation* 12:3).
 
 The **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] had already seen, at night, a man on a red horse (*Zechariah* 1:8). The Hebrew there says *ʾādom*, and the Septuagint, the Greek translation of the Hebrew Bible, *purros*.
 

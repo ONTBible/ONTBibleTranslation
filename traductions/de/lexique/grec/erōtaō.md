@@ -16,7 +16,7 @@ Aus [[Yerushalayim|Yəřūshālayim]] kommen **kohănīm** und [[Lewi|Ləwiyyim]
 
 ### Um etwas bitten
 
-Ein Gast will nun doch nicht zum Essen kommen. Er hat ein Feld gekauft und muss es sich ansehen: „erōtō *dich, betrachte mich als entschuldigt*“ (*Lukas* 14:18). Da stellt er keine Frage. Er bittet darum, dass man ihm etwas gewährt.
+[[L-invite-qui-a-achete-un-champ|Ein Gast]] will nun doch nicht zum Essen kommen. Er hat ein Feld gekauft und muss es sich ansehen: „erōtō *dich, betrachte mich als entschuldigt*“ (*Lukas* 14:18). Da stellt er keine Frage. Er bittet darum, dass man ihm etwas gewährt.
 
 Diese zweite Verwendung kommt im Griechischen später. Das Verb trifft hier mit *aiteō* zusammen, „bitten, um zu bekommen“. Das Deutsche hält die beiden Gesten auseinander: Man fragt nach der Uhrzeit, und man bittet um Hilfe.
 
@@ -24,7 +24,7 @@ Diese zweite Verwendung kommt im Griechischen später. Das Verb trifft hier mit 
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt *erōtaō* an 45 von 46 Stellen für (*shāʾal* / שָׁאַל | *erōtaō* / ἐρωτάω). Und ==*shāʾal* sagt schon beides: fragen und verlangen.== Man hat deshalb überlegt, ob die zweite Bedeutung aus dem Hebräischen kommt. Abbott-Smith meint: nein, das Griechisch dieser Zeit kam von selbst dorthin.
 
-„*Bittet um den* **shālōm** *von* [[Yerushalayim|Yəřūshālayim]]“, sagt der Psalm mit *shāʾal* (*Psalmen* 122:6). Die Septuaginta setzt dort *erōtaō*. Eine ähnliche Wendung liest man im Gleichnis vom König, der zu schwach zum Kämpfen ist: Er schickt Boten und „erōta, *was zum* **shālōm** *führt*“ (*Lukas* 14:32).
+„*Bittet um den* **shālōm** *von* [[Yerushalayim|Yəřūshālayim]]“, sagt der Psalm mit *shāʾal* (*Psalmen* 122:6). Die Septuaginta setzt dort *erōtaō*. Eine ähnliche Wendung liest man im Gleichnis vom [[Le-roi-qui-compte-ses-soldats|König]], der zu schwach zum Kämpfen ist: Er schickt Boten und „erōta, *was zum* **shālōm** *führt*“ (*Lukas* 14:32).
 
 ### Wenn sich die beiden Verben kreuzen
 

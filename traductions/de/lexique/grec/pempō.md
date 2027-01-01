@@ -8,7 +8,7 @@
 
 ### Losschicken
 
-Ein Sohn hat alles ausgegeben. Er tritt in den Dienst eines Mannes aus dem Land, „*und der* epempsen *ihn auf seine Felder, Schweine hüten*“ (*Lukas* 15:15). (*pempō* / πέμπω) heißt schicken. Die Griechen sagen es von einem Boten, einem Soldaten, einem Kind, das zur Schule kommt, einem Brief. Sogar der Schlaf, die Träume und die Vorzeichen werden geschickt.
+[[Le-fils-qui-part-au-loin|Ein Sohn]] hat alles ausgegeben. Er tritt in den Dienst [[Le-citoyen-du-pays-lointain|eines Mannes aus dem Land]], „*und der* epempsen *ihn auf seine Felder, Schweine hüten*“ (*Lukas* 15:15). (*pempō* / πέμπω) heißt schicken. Die Griechen sagen es von einem Boten, einem Soldaten, einem Kind, das zur Schule kommt, einem Brief. Sogar der Schlaf, die Träume und die Vorzeichen werden geschickt.
 
 Auch hier kann alles auf den Weg gehen. Die Philipper haben [[Shaʾul-de-Tarsos|Shāʾūl]] Hilfe zukommen lassen: „*Schon in* [[Thessalonike|Thessalonikē]] epempsate *ihr mir einmal und sogar zweimal etwas für meinen Bedarf*“ (*Philipper* 4:16). Ein **malʾākh** ruft dem zu, der auf der Wolke sitzt: „Pempson *deine Sichel und ernte*“ (*Offenbarung* 14:15).
 

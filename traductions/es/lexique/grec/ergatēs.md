@@ -12,7 +12,7 @@
 
 ### El hombre al que se contrata
 
-Muy de mañana, el dueño de una hacienda sale «*a contratar* ergatas *para su viña*» (*Mateo* 20:1). El (*ergatēs* / ἐργάτης) es el que trabaja con sus brazos, y en primer lugar en el campo. El griego llama también *ergatēs* al buey de labor. En [[Efesos]], el orfebre [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] reúne a los artesanos, luego «*a los* ergatas *de esos oficios*» (*Hechos de los Apóstoles* 19:25): dos grupos, al parecer.
+Muy de mañana, [[Le-maitre-de-la-vigne-aux-ouvriers|el dueño de una hacienda]] sale «*a contratar* ergatas *para su viña*» (*Mateo* 20:1). El (*ergatēs* / ἐργάτης) es el que trabaja con sus brazos, y en primer lugar en el campo. El griego llama también *ergatēs* al buey de labor. En [[Efesos]], el orfebre [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] reúne a los artesanos, luego «*a los* ergatas *de esos oficios*» (*Hechos de los Apóstoles* 19:25): dos grupos, al parecer.
 
 Vive de su paga. Cuando los ricos la retienen, ese salario «*grita*», dice la carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Santiago* 5:4).
 

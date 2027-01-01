@@ -14,7 +14,7 @@
 
 ## A tree in the list
 
-The word is read one other time in the Bible, for the tree itself. A man wants wood to make himself a god: “*he plants an ʾořèn, and the rain makes it grow*” (*Isaiah* 44:14).
+The word is read one other time in the Bible, for the tree itself. [[Le-menuisier-qui-fait-son-dieu|A man]] wants wood to make himself a god: “*he plants an ʾořèn, and the rain makes it grow*” (*Isaiah* 44:14).
 
 The man who bears this name is the third son of [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], in the tribe of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 2:25). We know nothing of his life.
 

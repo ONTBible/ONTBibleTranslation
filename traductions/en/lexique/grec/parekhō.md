@@ -17,7 +17,7 @@ The gesture can be very simple. “*To the one who strikes you on the cheek,* pa
 
 ### Giving trouble
 
-What you give is not always a present. Five times here, the verb comes with *kopos*, weariness, trouble. In the middle of the night, a man answers his friend from behind the closed door: “*Do not* parekhe *me any trouble*” (*Luke* 11:7). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] defends a woman with the same words: “*Why do you* parekhete *the woman trouble?*” (*Matthew* 26:10). And [[Shaʾul-de-Tarsos|Shāʾūl]] ends a letter like this: “*let no one* parekhetō *me trouble*” (*Galatians* 6:17).
+What you give is not always a present. Five times here, the verb comes with *kopos*, weariness, trouble. In the middle of the night, [[L-ami-deja-couche|a man]] answers [[L-ami-qui-demande-trois-pains|his friend]] from behind the closed door: “*Do not* parekhe *me any trouble*” (*Luke* 11:7). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] defends a woman with the same words: “*Why do you* parekhete *the woman trouble?*” (*Matthew* 26:10). And [[Shaʾul-de-Tarsos|Shāʾūl]] ends a letter like this: “*let no one* parekhetō *me trouble*” (*Galatians* 6:17).
 
 ### What you draw from yourself
 

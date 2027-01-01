@@ -11,7 +11,7 @@
 
 The grain has come up, the stalk is there, and the ear stays empty. The plant is (*akarpos* / ἄκαρπος): *a-*, “without”, and *karpos*, “fruit”.
 
-In the explanation of the sower, the thorns are worries and riches. They “*choke the word, and it becomes* akarpos” (*Matthew* 13:22): ==it yields nothing==. It can also be understood that it is the man who remains without fruit; the Greek sentence allows both.
+In the explanation of the [[Le-semeur|sower]], the thorns are worries and riches. They “*choke the word, and it becomes* akarpos” (*Matthew* 13:22): ==it yields nothing==. It can also be understood that it is the man who remains without fruit; the Greek sentence allows both.
 
 The New Testament uses it only as an image. If I pray “*in a tongue*”, writes [[Shaʾul-de-Tarsos|Shāʾūl]], my **řūaḥ** prays, but my mind is *akarpos* (*1 Corinthians* 14:14). The letter to the Ephesians speaks of the “akarpoi *works of darkness*” (*Ephesians* 5:11): people are busy at them, and nothing comes out. The letter of [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] compares certain men to late autumn trees without fruit (*Jude* 1:12).
 

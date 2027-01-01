@@ -12,7 +12,7 @@
 
 A poor widow puts two small coins into the Temple collection box. The others have given from what they had to spare. She, “*out of her lack, put in everything she had, her whole* bion” (*Mark* 12:44). The (*bios* / βίος) is at once your life and what you live on.
 
-English has kept this double meaning in “to make a living”. A father divides between his two sons “*the* bion” (*Luke* 15:12): this means his property. A woman who had been sick for twelve years had spent “*her whole* bion” on physicians (*Luke* 8:43).
+English has kept this double meaning in “to make a living”. [[Le-pere-des-deux-fils|A father]] divides between his two sons “*the* bion” (*Luke* 15:12): this means his property. A woman who had been sick for twelve years had spent “*her whole* bion” on physicians (*Luke* 8:43).
 
 ### It is not *zōē*
 

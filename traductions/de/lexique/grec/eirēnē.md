@@ -10,7 +10,7 @@
 
 ### Der Frieden, den man schließt
 
-Ein König sieht ein Heer kommen, das doppelt so stark ist wie seines. Noch ist es weit weg, da schickt er Boten, um „*zu fragen, was zur* eirēnēn *führt*“ (*Lukas* 14:32). Das ist die (*eirēnē* / εἰρήνη) der Griechen: ==das Gegenteil von Krieg==. Man schließt sie, man hält sie, man bricht sie. Auch der Vertrag selbst heißt so. Eine Göttin trägt diesen Namen, Eirēnē, Tochter von [[Zeus]] und Themis.
+[[Le-roi-qui-compte-ses-soldats|Ein König]] sieht ein Heer kommen, das doppelt so stark ist wie seines. Noch ist es weit weg, da schickt er Boten, um „*zu fragen, was zur* eirēnēn *führt*“ (*Lukas* 14:32). Das ist die (*eirēnē* / εἰρήνη) der Griechen: ==das Gegenteil von Krieg==. Man schließt sie, man hält sie, man bricht sie. Auch der Vertrag selbst heißt so. Eine Göttin trägt diesen Namen, Eirēnē, Tochter von [[Zeus]] und Themis.
 
 ### Der *shālōm* unter dem Wort
 

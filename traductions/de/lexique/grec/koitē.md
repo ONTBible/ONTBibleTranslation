@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-„*Meine kleinen Kinder sind mit mir in der* koitēn; *ich kann nicht aufstehen*“ (*Lukas* 11:7). Es ist Mitternacht, die Tür ist zu, und der Freund, der um drei Brote bittet, bleibt draußen.
+„*Meine kleinen Kinder sind mit mir in der* koitēn; *ich kann nicht aufstehen*“ (*Lukas* 11:7). Es ist Mitternacht, die Tür ist zu, und [[L-ami-qui-demande-trois-pains|der Freund, der um drei Brote bittet]], bleibt draußen.
 
 Die (*koitē* / κοίτη) ist der Ort, an dem man sich hinlegt: das Bett, aber auch das Lager eines Tieres oder das Nest eines Vogels. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt sie vor allem (*mishkāv* / מִשְׁכָּב | *koitē* / κοίτη) wieder, das Bett, an 21 von 33 Stellen.
 

@@ -10,7 +10,7 @@
 
 ### Being able to
 
-A man has just married: he turns down the invitation to the meal, “*and because of that I cannot come*” (*Luke* 14:20). Another is in bed, the door shut, his children with him: “*I cannot get up to give you anything*” (*Luke* 11:7). In both sentences, the verb is (*dunamai* / δύναμαι), “can”, “to be able”.
+[[L-invite-qui-vient-de-se-marier|A man]] has just married: he turns down the invitation to the meal, “*and because of that I cannot come*” (*Luke* 14:20). [[L-ami-deja-couche|Another]] is in bed, the door shut, his children with him: “*I cannot get up to give you anything*” (*Luke* 11:7). In both sentences, the verb is (*dunamai* / δύναμαι), “can”, “to be able”.
 
 Greek puts into it what English puts into its “can”: the strength of the body, the opportunity, the right, and even the courage to do something. The sentence decides. The word “dynamic” belongs to its family.
 

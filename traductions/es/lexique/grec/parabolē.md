@@ -20,7 +20,7 @@ Es un dicho que corre de boca en boca: «*¿Acaso* [[Shaʾul-fils-de-Qish|Shāʾ
 
 ### De la frase corta al relato
 
-Esa amplitud se vuelve a encontrar en los relatos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. «*Médico, cúrate a ti mismo*» es una *parabolē* (*Lucas* 4:23): tres palabras en griego, un refrán. El manto remendado es otra (*Lucas* 5:36), y también el sembrador que sale a sembrar (*Mateo* 13:3).
+Esa amplitud se vuelve a encontrar en los relatos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. «*Médico, cúrate a ti mismo*» es una *parabolē* (*Lucas* 4:23): tres palabras en griego, un refrán. El manto remendado es otra (*Lucas* 5:36), y también [[Le-semeur|el sembrador]] que sale a sembrar (*Mateo* 13:3).
 
 La palabra aparece 48 veces en *Mateo*, *Marcos* y *Lucas*. *Juan* no la emplea.
 

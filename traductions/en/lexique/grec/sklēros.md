@@ -13,7 +13,7 @@ Dry ground, wood that resists the hand, a harsh wine, a violent wind: Greek call
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*qāshèh* / קָשֶׁה | *sklēros* / σκληρός) in seven of the thirteen uses compared. The Hebrew says it of [[Naval|Nāvāl]], an **ʾīsh** hard and bad in what he does (*1 Samuel* 25:3).
 
-In a parable, a slave says to his master: “*I knew that you are a* sklēros **ʾādām**, *reaping where you did not sow*” (*Matthew* 25:24). Some disciples of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] find his word *sklēros*: “*who can hear it?*” (*John* 6:60). It is hard to take in.
+In a parable, [[Le-serviteur-qui-enterre-son-talent|a slave]] says to [[Le-maitre-des-talents|his master]]: “*I knew that you are a* sklēros **ʾādām**, *reaping where you did not sow*” (*Matthew* 25:24). Some disciples of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] find his word *sklēros*: “*who can hear it?*” (*John* 6:60). It is hard to take in.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] reports the voice he heard on the road, which spoke to him in Hebrew: “*It is* sklēron *for you to kick against goads*” (*Acts of the Apostles* 26:14). A goad is the pointed stick used to prick an animal and make it move forward.
 

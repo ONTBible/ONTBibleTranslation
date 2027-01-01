@@ -10,7 +10,7 @@
 
 ### Atar, encender
 
-Se anuda una cuerda a una viga, se fija una cosa a otra: ese es el primer sentido de (*haptō* / ἅπτω), «atar». Prender una mecha es también atarle el fuego. Una mujer ha perdido una dracma: *haptei* una lámpara, barre la casa y busca (*Lucas* 15:8). Cuatro de los 39 usos tienen ese sentido, todos en *Lucas* y en *Hechos de los Apóstoles*.
+Se anuda una cuerda a una viga, se fija una cosa a otra: ese es el primer sentido de (*haptō* / ἅπτω), «atar». Prender una mecha es también atarle el fuego. [[La-femme-aux-dix-drachmes|Una mujer]] ha perdido una dracma: *haptei* una lámpara, barre la casa y busca (*Lucas* 15:8). Cuatro de los 39 usos tienen ese sentido, todos en *Lucas* y en *Hechos de los Apóstoles*.
 
 ### Agarrarse a, tocar
 

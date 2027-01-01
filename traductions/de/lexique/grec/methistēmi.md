@@ -11,7 +11,7 @@
 
 Ein Berg wechselt den Platz. Dieses Bild nimmt [[Shaʾul-de-Tarsos|Shāʾūl]]: „*Wenn ich alles Vertrauen habe, sodass ich Berge* methistanai *kann, aber keine Liebe habe, bin ich nichts*“ (*1. Korinther* 13:2). Das Verb (*methistēmi* / μεθίστημι) bedeutet „anderswohin stellen“, was bisher hier stand.
 
-Man gebraucht es für einen Mann, den man seines Amtes enthebt. Ein Verwalter bereitet sich auf den Tag vor, an dem er *metastathō*, entlassen wird (*Lukas* 16:4). Genauso setzt **ʾĔlohīm** [[Shaʾul-fils-de-Qish|Shāʾūl, Sohn von Qīsh]], ab, um [[Dawid|Dāwid]] einzusetzen (*Apostelgeschichte* 13:22). Nimmt er ihm den Thron oder das Leben? Das Griechische lässt beides zu.
+Man gebraucht es für einen Mann, den man seines Amtes enthebt. [[L-intendant-habile|Ein Verwalter]] bereitet sich auf den Tag vor, an dem er *metastathō*, entlassen wird (*Lukas* 16:4). Genauso setzt **ʾĔlohīm** [[Shaʾul-fils-de-Qish|Shāʾūl, Sohn von Qīsh]], ab, um [[Dawid|Dāwid]] einzusetzen (*Apostelgeschichte* 13:22). Nimmt er ihm den Thron oder das Leben? Das Griechische lässt beides zu.
 
 In [[Efesos]] beklagt sich ein Handwerker, dass [[Shaʾul-de-Tarsos|Shāʾūl]] mit seinen Worten „*eine beträchtliche Menge* metestēsen“ (*Apostelgeschichte* 19:26). Hier ist es das Denken der Leute, das von seinem Platz bewegt wird.
 

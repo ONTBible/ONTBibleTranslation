@@ -14,7 +14,7 @@ Delante de un trono, «*como un mar* hualinē, *semejante al cristal*» (*Apocal
 
 El texto dice «*como* un mar». Compara, y el cristal añade la transparencia.
 
-Un mar parecido vuelve más adelante, con otra cosa dentro: «*como un mar* hualinēn *mezclado con fuego*» (*Apocalipsis* 15:2). Los que han vencido a la bestia están allí de pie, con cítaras. ¿Están sobre el mar, o a la orilla? La pequeña preposición griega, *epi*, permite las dos cosas.
+Un mar parecido vuelve más adelante, con otra cosa dentro: «*como un mar* hualinēn *mezclado con fuego*» (*Apocalipsis* 15:2). Los que han vencido a [[Le-huitieme-roi-de-la-vision|la bestia]] están allí de pie, con cítaras. ¿Están sobre el mar, o a la orilla? La pequeña preposición griega, *epi*, permite las dos cosas.
 
 ## Cómo lo sabemos
 

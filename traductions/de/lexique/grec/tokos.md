@@ -10,7 +10,7 @@
 
 Verliehenes Geld, das Junge bekommt: Dieses Bild steckt in (*tokos* / τόκος). Das Wort kommt von *tiktō*, „zur Welt bringen“. Es meint zuerst die Geburt, dann das Kind oder den Wurf. Von dort haben die Griechen es auf das übertragen, ==was Geld einbringt==: den Zins.
 
-An beiden Stellen hier spricht ein Herr. Sein Knecht hat das Geld aufbewahrt und nichts damit gemacht. „*Du hättest mein Geld also zu den Bankleuten bringen müssen, und bei meiner Rückkehr hätte ich das Meine mit* tokō *zurückbekommen*“ (*Matthäus* 25:27). Fast gleich lautet der Vorwurf in *Lukas* 19:23.
+An beiden Stellen hier spricht ein Herr. [[Le-serviteur-qui-enterre-son-talent|Sein Knecht]] hat das Geld aufbewahrt und nichts damit gemacht. „*Du hättest mein Geld also zu den Bankleuten bringen müssen, und bei meiner Rückkehr hätte ich das Meine mit* tokō *zurückbekommen*“ (*Matthäus* 25:27). Fast gleich lautet der Vorwurf in *Lukas* 19:23.
 
 Die *Tōřāh* kennt diesen Zins und verbietet ihn gegenüber dem Bruder, der in Armut geraten ist: „*Dein Geld sollst du ihm nicht auf Zins geben*“ (*Levitikus* 25:37).
 

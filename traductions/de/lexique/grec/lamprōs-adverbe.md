@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein reicher Mann „*kleidete sich in Purpur und feines Leinen und feierte jeden Tag* lamprōs“ (*Lukas* 16:19). So beginnt die Erzählung vom Reichen und von [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], der vor seinem Tor liegt.
+[[Le-riche-a-la-porte-d-ʾElʿazar|Ein reicher Mann]] „*kleidete sich in Purpur und feines Leinen und feierte jeden Tag* lamprōs“ (*Lukas* 16:19). So beginnt die Erzählung vom Reichen und von [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], der vor seinem Tor liegt.
 
 Das Wort (*lamprōs* / λαμπρῶς) kommt von *lampros*, „leuchtend“. Es nennt die Art und Weise: mit Glanz. Bei einem Essen geht es um Luxus, um eine üppige Tafel. „Glänzend“ trifft es recht gut, denn wie im Griechischen hört man das Licht noch mit.
 

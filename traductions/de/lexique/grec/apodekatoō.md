@@ -10,7 +10,7 @@ Man zählt die Ernte, und einer von zehn Teilen kommt beiseite: Das ist der Zehn
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht zu Schreibern und [[Farisaioi|Pəřūshīm]], die ihn sogar von den Kräutern geben: „*Ihr* apodekatoute *Minze, Dill und Kümmel und habt liegen lassen, was in der* Tōřāh *am schwersten wiegt, das Urteil, das Erbarmen und die* **ʾĕmūnāh**“ (*Matthäus* 23:23). Was folgt, verurteilt den Zehnten nicht: Das eine hätte man tun müssen, ohne das andere zu lassen.
 
-In einem Gleichnis betet einer der [[Farisaioi|Pəřūshīm]]: „*Ich faste zweimal in der Woche, ich* apodekatō *alles, was ich erwerbe*“ (*Lukas* 18:12).
+In einem Gleichnis betet [[Le-Farisaios-qui-prie-au-Temple|einer]] der [[Farisaioi|Pəřūshīm]]: „*Ich faste zweimal in der Woche, ich* apodekatō *alles, was ich erwerbe*“ (*Lukas* 18:12).
 
 In der anderen Richtung haben die Söhne von [[Lewi-fils-de-Yaʿaqov|Léwī]], die **kohănīm** werden, den Auftrag, das Volk zu *apodekatoun* (*Hebräer* 7:5). Hier sind sie es, die ihn bekommen.
 

@@ -30,7 +30,7 @@ People read there. In [[Antiokheia-de-Pisidia|Antiokheia of Pisidia]], after the
 
 The first meaning has not disappeared. When “*the* sunagōgēs *was dispersed*”, many followed [[Shaʾul-de-Tarsos|Shāʾūl]] and [[Barnabas]] (*Acts of the Apostles* 13:43): these are people going their separate ways.
 
-The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] says “*your* sunagōgēn” to disciples of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. A man with a gold ring comes in, and a poor man in dirty clothes (*James* 2:2). Meeting or room, both make sense.
+The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] says “*your* sunagōgēn” to disciples of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[L-homme-a-l-anneau-d-or|A man with a gold ring]] comes in, and [[Le-pauvre-qu-on-laisse-debout|a poor man]] in dirty clothes (*James* 2:2). Meeting or room, both make sense.
 
 Revelation uses it for an accusation. Some people “*say they are* [[Ioudaioi|Yəhūdīm]] *and are not*”: it calls them “sunagōgē *of* **ha-sātān**” (*Revelation* 2:9). It is aimed at those people, in [[Smurna]], and not at synagogues in general. The letter to another city, [[Filadelfeia]], takes up the same expression (*Revelation* 3:9).
 

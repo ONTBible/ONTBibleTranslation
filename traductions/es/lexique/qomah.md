@@ -21,7 +21,7 @@ La primera vez de todas, es una caja que va a flotar. «*Trescientos codos la lo
 
 *Estatura* es, de hecho, la palabra que muchas Biblias en español emplean para las personas. Solo que en hebreo también la tienen una mesa y una columna.
 
-Y la tiene una mujer. Un hombre mira a la que ama: «*tu **qōmāh** se parece a la palmera*» (*Cantar de los Cantares* 7:8 (7:7)).
+Y la tiene una mujer. [[Le-bien-aime-du-Cantique|Un hombre]] mira a [[La-Shulammit|la que ama]]: «*tu **qōmāh** se parece a la palmera*» (*Cantar de los Cantares* 7:8 (7:7)).
 
 ## El más alto de la familia
 

@@ -6,7 +6,7 @@
 
 ## What the word says
 
-An owner has leased out his vineyard. He sends a servant to collect his share of the harvest: they beat him and send him away empty-handed. He sends another, and “*that one too, they* ekefaliōsan *and humiliated him*” (*Mark* 12:4).
+[[Le-maitre-de-la-vigne-louee|An owner]] has leased out his vineyard. He sends [[Le-premier-serviteur-envoye-aux-vignerons|a servant]] to collect his share of the harvest: they beat him and send him away empty-handed. He sends [[Le-deuxieme-serviteur-envoye-aux-vignerons|another]], and “*that one too, they* ekefaliōsan *and humiliated him*” (*Mark* 12:4).
 
 The verb (*kefalioō* / κεφαλιόω) comes from the noun for the head, *kefalē*. So it is understood as “to strike on the head”. Other manuscripts write it *kefalaioō*. That verb is known, but it usually means “to sum up”, which does not fit here. The meaning is guessed from the scene.
 

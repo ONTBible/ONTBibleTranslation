@@ -20,7 +20,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet 
 
 ### Ein Jahr mehr
 
-Im Singular ist das Wort selten. In einem Gleichnis sucht ein Herr seit drei Jahren Früchte an seinem Feigenbaum und will ihn umhauen. Der Winzer bittet um Aufschub: „*Lass ihn noch diesen* etos, *bis ich um ihn herum gegraben und Mist gestreut habe*“ (*Lukas* 13:8).
+Im Singular ist das Wort selten. In einem Gleichnis sucht [[Le-proprietaire-du-figuier|ein Herr]] seit drei Jahren Früchte an seinem Feigenbaum und will ihn umhauen. [[Le-vigneron-du-figuier|Der Winzer]] bittet um Aufschub: „*Lass ihn noch diesen* etos, *bis ich um ihn herum gegraben und Mist gestreut habe*“ (*Lukas* 13:8).
 
 Der zweite Brief von [[Kefaʾ|Kéfāʾ]] bringt die Rechnung durcheinander: „*Ein einziger Tag ist beim Herrn wie tausend* etē, *und tausend* etē *sind wie ein einziger Tag*“ (*2. Petrus* 3:8).
 

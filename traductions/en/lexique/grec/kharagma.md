@@ -14,7 +14,7 @@ The hot iron on the skin of a camel, the image struck on a coin, the bite of a s
 
 In [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] will not have people imagine that the divine is like “*gold, silver or stone,* kharagmati *of the art and imagination of a man*” (*Acts of the Apostles* 17:29). There the word means a carved work.
 
-The seven other uses are in *Revelation*, for the mark of the beast. People receive it on the right hand or on the forehead, and no one can “*buy or sell, except the one who has the* kharagma, *the name of the beast or the number of its name*” (*Revelation* 13:17). For a Greek, the word already brought to mind coins and stamped deeds. The text does not say how this mark is made.
+The seven other uses are in *Revelation*, for the mark of [[Le-huitieme-roi-de-la-vision|the beast]]. People receive it on the right hand or on the forehead, and no one can “*buy or sell, except the one who has the* kharagma, *the name of the beast or the number of its name*” (*Revelation* 13:17). For a Greek, the word already brought to mind coins and stamped deeds. The text does not say how this mark is made.
 
 ## How we know this
 

@@ -12,7 +12,7 @@ Eine einzige Sache, und es braucht mehrere Teile davon. Das Verb (*diaireō* / �
 
 In der Septuaginta steht es an 8 von 25 verglichenen Stellen für (*ḥālaq* / חָלַק | *diaireō* / διαιρέω), „teilen“, und an 7 für *ḥātsāh*, „aufspalten“. So teilt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] in seiner Angst die Leute, die bei ihm sind, in zwei Lager (*Genesis* 32:8).
 
-Ein Sohn verlangt seinen Anteil, und der Vater „dieilen *unter ihnen das Leben*“ (*Lukas* 15:12). Im Griechischen steht wirklich *bios*, „das Leben“: ==das Vermögen, von dem man lebt==.
+[[Le-fils-qui-part-au-loin|Ein Sohn]] verlangt seinen Anteil, und [[Le-pere-des-deux-fils|der Vater]] „dieilen *unter ihnen das Leben*“ (*Lukas* 15:12). Im Griechischen steht wirklich *bios*, „das Leben“: ==das Vermögen, von dem man lebt==.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] verwendet das Verb für die Gaben: Eine einzige **Řūaḥ** bewirkt sie alle, „diairoun *jedem einzeln, wie sie will*“ (*1. Korinther* 12:11).
 

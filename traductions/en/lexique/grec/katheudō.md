@@ -10,7 +10,7 @@
 
 ### Sleeping
 
-The storm is covering the boat with waves, “*and he* ekatheuden” (*Matthew* 8:24). To (*katheudō* / καθεύδω) is to lie down and sleep. In the parable of the seed, a man may well “*sleep and get up, night and day*”: the grain grows without his knowing how (*Mark* 4:27).
+The storm is covering the boat with waves, “*and he* ekatheuden” (*Matthew* 8:24). To (*katheudō* / καθεύδω) is to lie down and sleep. In the parable of the seed, [[L-homme-qui-seme-et-qui-dort|a man]] may well “*sleep and get up, night and day*”: the grain grows without his knowing how (*Mark* 4:27).
 
 ### Lying down, in Hebrew
 

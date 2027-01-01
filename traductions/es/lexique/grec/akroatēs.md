@@ -11,7 +11,7 @@
 
 Un orador habla, hay gente sentada delante de él. Cada uno de ellos es un (*akroatēs* / ἀκροατής), un oyente. La palabra sirve también para el alumno que sigue a un maestro. No hay en ello nada censurable: escuchar es una ocupación seria.
 
-El reproche viene de la palabra que se pone enfrente. La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] opone el oyente al *poiētēs*, el que hace: «*Sean gente que hace la palabra, y no solo* akroatai» (*Santiago* 1:22). Compara al que se queda ahí con un hombre que se mira la cara en un espejo, se va y olvida enseguida cómo es. El que actúa, en cambio, no ha sido «*un* akroatēs *de olvido*» (*Santiago* 1:25).
+El reproche viene de la palabra que se pone enfrente. La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] opone el oyente al *poiētēs*, el que hace: «*Sean gente que hace la palabra, y no solo* akroatai» (*Santiago* 1:22). Compara al que se queda ahí con [[L-homme-au-miroir|un hombre]] que se mira la cara en un espejo, se va y olvida enseguida cómo es. El que actúa, en cambio, no ha sido «*un* akroatēs *de olvido*» (*Santiago* 1:25).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] plantea la misma pareja a propósito de la *Tōřāh*: «*no son los* akroatai *de la* Tōřāh *los que son* **tsaddīq** *ante* **ʾĔlohīm**» (*Romanos* 2:13).
 

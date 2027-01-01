@@ -30,7 +30,7 @@ Cuando [[Dawid|Dāwid]] dice «*veía a* **YHWH** enōpion *de mí sin cesar*» 
 
 Ser visto es también ser evaluado. Unas mujeres les cuentan a los **shəlīḥīm** que el sepulcro está vacío, y sus palabras «*parecieron* enōpion *de ellos como un delirio*» (*Lucas* 24:11). «A sus ojos», diría el español, que conserva la misma imagen.
 
-El hijo que vuelve a casa de su padre le dice: «*erré el blanco contra el* **shāmayim** *y* enōpion *de ti*» (*Lucas* 15:21). Y [[Shaʾul-de-Tarsos|Shāʾūl]] pone a **ʾĔlohīm** por testigo: «*lo que les escribo, miren,* enōpion *de* **ʾĔlohīm**, *no miento*» (*Gálatas* 1:20).
+[[Le-fils-qui-part-au-loin|El hijo]] que vuelve a casa de [[Le-pere-des-deux-fils|su padre]] le dice: «*erré el blanco contra el* **shāmayim** *y* enōpion *de ti*» (*Lucas* 15:21). Y [[Shaʾul-de-Tarsos|Shāʾūl]] pone a **ʾĔlohīm** por testigo: «*lo que les escribo, miren,* enōpion *de* **ʾĔlohīm**, *no miento*» (*Gálatas* 1:20).
 
 ## Cómo lo sabemos
 

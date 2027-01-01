@@ -12,7 +12,7 @@
 
 The one who cuts the ripe wheat is the (*theristēs* / θεριστής), the reaper. The name comes from the verb *therizō*, to reap.
 
-We meet him only in a parable in *Matthew* and in its explanation. Weeds have come up among the wheat. The master will not have them pulled out straight away: the wheat would be uprooted with them. Both must be left to grow together.
+We meet him only in a parable in *Matthew* and in its explanation. Weeds have come up among the wheat. [[Le-maitre-du-champ-aux-ivraies|The master]] will not have them pulled out straight away: the wheat would be uprooted with them. Both must be left to grow together.
 
 It is at harvest time that he will give his orders: “*I will say to the* theristais*: gather the weeds first, and tie them in bundles to be burned; as for the wheat, bring it together into my barn*” (*Matthew* 13:30). ==The sorting falls to them==, when the time comes.
 

@@ -10,7 +10,7 @@ On the page it looks like an English word. Forget the tub of water: the two only
 
 ## One little ewe
 
-A poor man has only one little ewe. He bought her, and he feeds her. She grows up with his children. She eats his bread, she drinks from his cup, she sleeps against him.
+[[Le-pauvre-de-Natan|A poor man]] has only one little ewe. He bought her, and he feeds her. She grows up with his children. She eats his bread, she drinks from his cup, she sleeps against him.
 
 > “*And she was to him like a* bath.”
 

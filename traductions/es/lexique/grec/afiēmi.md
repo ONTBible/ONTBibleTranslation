@@ -22,7 +22,7 @@ En el momento de morir, grita con voz fuerte y «*dejó ir la* **řūaḥ**» (*
 
 ### La deuda que ya no se reclama
 
-Un amo tiene un servidor cubierto de deudas. Se compadece, lo suelta «*y la deuda, se la* afēken» (*Mateo* 18:27). Deja de tenerla contra él. De ahí viene el sentido que en español se dice «perdonar»: «Afes *nuestras deudas, como también nosotros las hemos dejado ir para los que nos deben*» (*Mateo* 6:12). A un paralítico se le dice del mismo modo que se le sueltan las **ḥattāʾth** (*Marcos* 2:5).
+[[Le-roi-qui-regle-ses-comptes|Un amo]] tiene [[Le-serviteur-sans-pitie|un servidor]] cubierto de deudas. Se compadece, lo suelta «*y la deuda, se la* afēken» (*Mateo* 18:27). Deja de tenerla contra él. De ahí viene el sentido que en español se dice «perdonar»: «Afes *nuestras deudas, como también nosotros las hemos dejado ir para los que nos deben*» (*Mateo* 6:12). A un paralítico se le dice del mismo modo que se le sueltan las **ḥattāʾth** (*Marcos* 2:5).
 
 En español también se perdona una deuda, pero «perdonar» hace pensar primero en lo que uno siente. El verbo griego describe lo que se hace con la deuda.
 

@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre fuerte guarda su patio, bien armado. Pero otro más fuerte «epelthōn *lo vence*» y le quita las armas (*Lucas* 11:22). (*eperkhomai* / ἐπέρχομαι) es venir, con *epi*, «sobre», delante: ==llegar sobre alguien==. Los griegos lo dicen del que ataca, de la desgracia, de lo que sobreviene de golpe.
+[[L-homme-fort-que-l-on-lie|Un hombre fuerte]] guarda su patio, bien armado. Pero otro más fuerte «epelthōn *lo vence*» y le quita las armas (*Lucas* 11:22). (*eperkhomai* / ἐπέρχομαι) es venir, con *epi*, «sobre», delante: ==llegar sobre alguien==. Los griegos lo dicen del que ataca, de la desgracia, de lo que sobreviene de golpe.
 
 Lo que llega así suele ser temido. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] les escribe a los ricos: «*lloren a gritos por sus desdichas* eperkhomenais» (*Santiago* 5:1).
 

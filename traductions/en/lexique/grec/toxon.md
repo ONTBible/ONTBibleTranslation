@@ -10,7 +10,7 @@
 
 A string pulled tight, a piece of wood that bends: the (*toxon* / τόξον) is the bow. In the plural, the Greeks used it for the arrows as well.
 
-The lamb opens the first seal, and a white horse appears, “*and the one who rode it had a* toxon, *and a crown was given to him*” (*Revelation* 6:2). He goes out to conquer. No arrow is mentioned, and the rider has no name.
+The lamb opens the first seal, and a white horse appears, “*and the one who rode it had a* toxon, *and a crown was given to him*” (*Revelation* 6:2). He goes out to conquer. No arrow is mentioned, and [[Le-cavalier-au-cheval-blanc|the rider]] has no name.
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the word almost always stands for (*qèshèth* / קֶשֶׁת | *toxon* / τόξον), in 40 of the 44 uses compared. Hebrew also says *qèshèth* for the bow set in the cloud after the **mabbūl** (*Genesis* 9:13).
 

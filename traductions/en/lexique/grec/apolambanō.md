@@ -16,7 +16,7 @@ What is due can be bitter. One of the two men put on a cross beside [[Yeshuaʿ-d
 
 ### Getting back
 
-You can also receive again what you had lost. The Greeks say it of a city retaken. In the parable, a servant explains to the elder brother why the fattened calf was killed: the father “apelaben *him in good health*” (*Luke* 15:27). “Him” is the son who had gone far away.
+You can also receive again what you had lost. The Greeks say it of a city retaken. In the parable, [[Le-serviteur-qui-parle-au-fils-aine|a servant]] explains to the [[Le-fils-aine-qui-ne-veut-pas-entrer|elder brother]] why the fattened calf was killed: [[Le-pere-des-deux-fils|the father]] “apelaben *him in good health*” (*Luke* 15:27). “Him” is [[Le-fils-qui-part-au-loin|the son who had gone far away]].
 
 ### Taking aside
 

@@ -30,7 +30,7 @@ It can be seen in an act. Some people of [[Makedonia]] ask, as a *kharis*, to ta
 
 ### Saying thank you
 
-The one who receives gives something back, and Greek keeps the same word: *kharis* is also gratitude. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks about a master: “*Does he have* kharin *for the slave, because he did what was ordered?*” (*Luke* 17:9).
+The one who receives gives something back, and Greek keeps the same word: *kharis* is also gratitude. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks about a master: “*Does he have* kharin *for* [[Le-serviteur-revenu-des-champs|the slave]], *because he did what was ordered?*” (*Luke* 17:9).
 
 Several letters open this way: “Kharis *to you and* **shālōm**” (*1 Corinthians* 1:3). The usual translation is “grace”, and English does keep the three meanings: a gesture has grace, a lender allows a few days of grace, people say grace before a meal.
 

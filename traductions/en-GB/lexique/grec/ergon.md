@@ -12,7 +12,7 @@
 
 ### The work and the thing made
 
-A man goes away on a journey. He leaves his house to his servants and gives “*to each one his* ergon” (*Mark* 13:34): his task. The (*ergon* / ἔργον) is the work to be done. It is also the deed once it is done, and it is the object that comes out of it too. The Greeks call *erga* the ploughed fields, the women's weaving, a statue, a wall.
+[[L-homme-parti-en-voyage|A man]] goes away on a journey. He leaves his house to his servants and gives “*to each one his* ergon” (*Mark* 13:34): his task. The (*ergon* / ἔργον) is the work to be done. It is also the deed once it is done, and it is the object that comes out of it too. The Greeks call *erga* the ploughed fields, the women's weaving, a statue, a wall.
 
 The English word “work” can do much the same: your work is what you have to do, and a work of art is what is left when it is done. But when translations say “works”, in the plural, people soon think of merit, or of charity. ==The Greek word is simpler: what you do, and what remains of it.==
 

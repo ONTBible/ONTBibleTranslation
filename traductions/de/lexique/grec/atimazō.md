@@ -8,7 +8,7 @@
 
 ### Jemanden wie nichts behandeln
 
-Der Besitzer eines Weinbergs schickt einen zweiten Sklaven zu den Winzern, um seinen Anteil an der Ernte zu bekommen. „*Den schlugen sie auf den Kopf und* ētimasan *ihn*“ (*Markus* 12:4). (*Atimazō* / ἀτιμάζω) heißt, jemandem die *timē* zu verweigern, die Ehre, den Wert, den er hat.
+[[Le-maitre-de-la-vigne-louee|Der Besitzer eines Weinbergs]] schickt [[Le-deuxieme-serviteur-envoye-aux-vignerons|einen zweiten Sklaven]] zu den Winzern, um seinen Anteil an der Ernte zu bekommen. „*Den schlugen sie auf den Kopf und* ētimasan *ihn*“ (*Markus* 12:4). (*Atimazō* / ἀτιμάζω) heißt, jemandem die *timē* zu verweigern, die Ehre, den Wert, den er hat.
 
 Das kann mit Schlägen geschehen. Es geschieht auch mit einem Sitzplatz: Im Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] bekommt der Reiche einen guten Platz, und den Armen lässt man stehen. „*Ihr aber, ihr* ētimasate *den Armen*“ (*Jakobus* 2:6).
 

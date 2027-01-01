@@ -13,7 +13,7 @@ Un griego teme a un dios enojado. Derrama vino, ofrece un animal, busca ponerlo 
 
 La Septuaginta, la traducción griega de la Biblia hebrea, le da otro giro al verbo. **YHWH** pasa a ser muchas veces el sujeto: es él quien se muestra favorable. La palabra traduce varias veces el hebreo *sālaḥ*, «perdonar», como en *Salmos* 25:11, y a veces *kippèř*, el verbo de la expiación.
 
-En una parábola, un recaudador de impuestos se queda a distancia, se golpea el pecho y dice: «**ʾĔlohīm**, hilasthēti *conmigo, el que yerra el blanco*» (*Lucas* 18:13).
+En una parábola, [[Le-collecteur-d-impots-qui-prie-au-Temple|un recaudador de impuestos]] se queda a distancia, se golpea el pecho y dice: «**ʾĔlohīm**, hilasthēti *conmigo, el que yerra el blanco*» (*Lucas* 18:13).
 
 La carta a los Hebreos pone detrás del verbo los yerros mismos: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tenía que parecerse en todo a sus hermanos, para ser un **kohén gādōl** digno de confianza e «hilaskesthai *las* **ḥattāʾth** *del pueblo*» (*Hebreos* 2:17). Unos entienden «borrarlas»; otros, «hacer que **ʾĔlohīm** sea favorable respecto de ellas». El versículo no decide.
 

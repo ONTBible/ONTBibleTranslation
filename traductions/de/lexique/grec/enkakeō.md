@@ -8,7 +8,7 @@
 
 Man hat etwas Gutes angefangen, und dann lässt man nach. Man schiebt es auf, man lässt es bleiben. Ein griechischer Autor gebraucht (*enkakeō* / ἐγκακέω) für Leute, die durch eigene Schuld versäumt haben, etwas abzuschicken.
 
-Im Neuen Testament steht es sechsmal, und ==jedes Mal wird es verneint==. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt die Geschichte von einer Witwe und einem Richter, um zu sagen, „*dass sie immer beten sollen und nicht* enkakein“ (*Lukas* 18:1). Die Witwe in der Geschichte kommt immer wieder.
+Im Neuen Testament steht es sechsmal, und ==jedes Mal wird es verneint==. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt die Geschichte von [[La-veuve-qui-insiste|einer Witwe]] und [[Le-juge-sans-crainte|einem Richter]], um zu sagen, „*dass sie immer beten sollen und nicht* enkakein“ (*Lukas* 18:1). Die Witwe in der Geschichte kommt immer wieder.
 
 „Den Mut verlieren“, wie man oft übersetzt, spricht vor allem von einem Gefühl. Das Verb hat auch im Blick, was man tut oder eben nicht mehr tut. Der Brief an die Galater stellt es neben die Arbeit auf dem Feld: „*Lasst uns das Gute tun und nicht* enkakōmen, *denn zur rechten Zeit werden wir ernten, wenn wir nicht nachlassen*“ (*Galater* 6:9).
 

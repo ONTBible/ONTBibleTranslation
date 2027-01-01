@@ -2,7 +2,7 @@
 
 ## 他来要孩子
 
-[[Le-mari-mort-de-la-veuve-aux-jarres|一个人]]死了，留下一笔债。[[La-veuve-aux-jarres-d-huile|他的寡妇]]对 [[ʾElishaʿ|ʾĔlīshāʿ]]（艾˘利¯沙¯鄂）说：“*债主来了，要带走我的两个孩子，给他作奴隶*”（*列王纪下* 4:1）。
+[[Le-mari-mort-de-la-veuve-aux-jarres|一个人]]死了，留下一笔债。[[La-veuve-aux-jarres-d-huile|他的寡妇]]对 [[ʾElishaʿ|ʾĔlīshāʿ]]（艾˘利¯沙¯鄂）说：“*债主来了，要带走*[[Les-deux-fils-de-la-veuve-aux-jarres|我的两个孩子]]，*给他作奴隶*”（*列王纪下* 4:1）。
 
 关于他，我们知道的就是这些。他没有说话，也没有在场景里出现。文本没有说欠他多少。[[ʾElishaʿ|ʾĔlīshāʿ]]（艾˘利¯沙¯鄂）没有争辩这笔债。油装满了罐子以后，他对那女人说：“*去，把油卖了，还你的债*”（*列王纪下* 4:7）。
 

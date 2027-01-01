@@ -19,7 +19,7 @@ Die Straße von [[Yeriḥo|Yəřīḥō]] nach [[Yerushalayim|Yəřūshālayim]]
 
 Der Text benutzt ihn als Grenzmarke. Die Grenze zwischen [[Yehudah|Yəhūdāh]] und [[Binyamin|Binyāmin]] verläuft an ihm vorbei, in der Nähe des Steins von [[Bohan|Bohan]] (*Josua* 15:6-7; 18:17).
 
-Im vierten Jahrhundert zeigte man dort ein leeres Dorf mit einer Garnison zum Schutz der Reisenden. Den Namen erklärte man damals mit dem Blut der überfallenen Reisenden, das dort so oft floss. Zwischen diesen beiden Städten spielt die Geschichte des Mannes, der halb tot am Straßenrand liegen blieb (*Lukas* 10:30).
+Im vierten Jahrhundert zeigte man dort ein leeres Dorf mit einer Garnison zum Schutz der Reisenden. Den Namen erklärte man damals mit dem Blut der überfallenen Reisenden, das dort so oft floss. Zwischen diesen beiden Städten spielt die Geschichte [[L-homme-blesse-sur-la-route-de-Yeriḥo|des Mannes]], der halb tot am Straßenrand liegen blieb (*Lukas* 10:30).
 
 ## Siehe auch
 

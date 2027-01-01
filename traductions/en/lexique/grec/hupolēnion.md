@@ -12,7 +12,7 @@
 
 The grapes are crushed in the winepress, and the juice runs down below. The vat that catches it is the (*hupolēnion* / ὑπολήνιον): *hupo*, “under”, and *lēnos*, “the winepress”. It is used for oil as well.
 
-A man plants a vineyard, “*he put a fence around it, dug a* hupolēnion *and built a tower*” (*Mark* 12:1). So this particular vat is a pit dug in the ground.
+[[Le-maitre-de-la-vigne-louee|A man]] plants a vineyard, “*he put a fence around it, dug a* hupolēnion *and built a tower*” (*Mark* 12:1). So this particular vat is a pit dug in the ground.
 
 [[Yeshaʿyahu|YəshaʿYāhū]] had already sung of a vineyard with its tower and its *yèqèv*, the vat, cut out in it (*Isaiah* 5:2).
 

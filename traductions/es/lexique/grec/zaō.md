@@ -34,7 +34,7 @@ En otro lugar se lo aplica a sí mismo: «*ya no soy yo quien* zō, *es el Ungid
 
 ### Volver
 
-Un padre hace fiesta, y le explica por qué al hijo mayor: «*este hermano tuyo estaba muerto, y* ezēsen» (*Lucas* 15:32). El hijo no había dejado de respirar. ==Estaba perdido, y lo encontraron.==
+[[Le-pere-des-deux-fils|Un padre]] hace fiesta, y le explica por qué al [[Le-fils-aine-qui-ne-veut-pas-entrer|hijo mayor]]: «*este hermano tuyo estaba muerto, y* ezēsen» (*Lucas* 15:32). [[Le-fils-qui-part-au-loin|El hijo]] no había dejado de respirar. ==Estaba perdido, y lo encontraron.==
 
 ## Cómo lo sabemos
 

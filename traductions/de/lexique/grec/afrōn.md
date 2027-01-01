@@ -11,7 +11,7 @@
 
 ### Er hatte an alles gedacht
 
-Ein reicher Mann hat seine Scheunen gefüllt. Er verspricht sich Jahre voller Ruhe und Festmähler. **ʾĔlohīm** sagt zu ihm: „Afrōn, *noch in dieser Nacht fordert man deine* **nèfèsh** *von dir zurück*“ (*Lukas* 12:20). Rechnen konnte er. Vergessen hatte er, was nicht von ihm abhing.
+[[Le-riche-aux-greniers|Ein reicher Mann]] hat seine Scheunen gefüllt. Er verspricht sich Jahre voller Ruhe und Festmähler. **ʾĔlohīm** sagt zu ihm: „Afrōn, *noch in dieser Nacht fordert man deine* **nèfèsh** *von dir zurück*“ (*Lukas* 12:20). Rechnen konnte er. Vergessen hatte er, was nicht von ihm abhing.
 
 Das ist der (*afrōn* / ἄφρων), Wort für Wort „ohne *frēn*“, ohne das, was in uns denkt und zurückhält. Die Griechen sagten es von einer Statue, die nichts spürt, oder von einem Mann, der außer sich ist.
 

@@ -15,7 +15,7 @@ Entre los griegos, la mirada puede ser rápida, un simple vistazo. Puede tambié
 
 En el sepulcro va de fuera hacia dentro. El discípulo que llegó primero, «parakupsas, *ve las vendas de lino puestas ahí; sin embargo, no entró*» (*Juan* 20:5). [[Miryam-de-Migdal|Miřyām de Migdāl]] hace el mismo gesto llorando (*Juan* 20:11).
 
-Dos cartas toman la imagen para otra clase de mirada. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] habla del que se ha inclinado hacia «*la ley perfecta, la de la libertad*» (*Santiago* 1:25). Lo opone al hombre que se ve en un espejo, se va y olvida. Y la primera carta de [[Kefaʾ|Kéfāʾ]] evoca unas cosas anunciadas «*a las que unos* **malʾākhīm** *desean* parakupsai» (*1 Pedro* 1:12).
+Dos cartas toman la imagen para otra clase de mirada. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] habla del que se ha inclinado hacia «*la ley perfecta, la de la libertad*» (*Santiago* 1:25). Lo opone al [[L-homme-au-miroir|hombre]] que se ve en un espejo, se va y olvida. Y la primera carta de [[Kefaʾ|Kéfāʾ]] evoca unas cosas anunciadas «*a las que unos* **malʾākhīm** *desean* parakupsai» (*1 Pedro* 1:12).
 
 ## Cómo lo sabemos
 

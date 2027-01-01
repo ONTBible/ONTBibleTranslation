@@ -13,7 +13,7 @@ A crowd is shouting, and its shout is not Greek. (*hallēlouia* / ἁλληλο�
 
 The Septuagint, the Greek translation of the Hebrew Bible, had already kept the shout without translating it, at the head of several psalms and at the end of the last one.
 
-Here, it is only in *Revelation*, four times in six verses. The great city has just fallen. A large crowd says it in the **shāmayim** (*Revelation* 19:1), says it again, then the twenty-four elders and the four living beings bow down, saying: “*Amen,* hallēlouia” (*Revelation* 19:4). The two words also stand side by side at the end of a psalm (*Psalms* 106:48).
+Here, it is only in *Revelation*, four times in six verses. [[La-grande-prostituee|The great city]] has just fallen. A large crowd says it in the **shāmayim** (*Revelation* 19:1), says it again, then the twenty-four elders and the four living beings bow down, saying: “*Amen,* hallēlouia” (*Revelation* 19:4). The two words also stand side by side at the end of a psalm (*Psalms* 106:48).
 
 ## How we know this
 

@@ -14,7 +14,7 @@
 
 ## Una noche en el mar
 
-En [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] vio, durante la noche, a un hombre de [[Makedonia]] que le pedía ayuda (*Hechos de los Apóstoles* 16:9). Él y sus compañeros buscan enseguida cómo salir para [[Makedonia]]. El que lo cuenta va en el viaje: dice «nosotros».
+En [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] vio, durante la noche, a [[Le-Makedon-vu-en-vision|un hombre]] de [[Makedonia]] que le pedía ayuda (*Hechos de los Apóstoles* 16:9). Él y sus compañeros buscan enseguida cómo salir para [[Makedonia]]. El que lo cuenta va en el viaje: dice «nosotros».
 
 «*Navegamos derecho hacia Samothrakē*» (*Hechos de los Apóstoles* 16:11). ==Al día siguiente están en [[Neapolis]]==, el puerto de [[Filippoi]]. El texto no dice nada más de la isla. No se sabe si bajaron a tierra.
 

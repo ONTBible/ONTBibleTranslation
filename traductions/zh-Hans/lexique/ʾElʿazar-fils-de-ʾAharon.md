@@ -38,7 +38,7 @@
 
 ## 另见
 
-同一个 **shém**（谢姆），还有别人叫：[[ʾElʿazar-de-Beit-Anyah|Béth-ʿAnyāh（贝思-亚恩雅¯°）的 ʾÈlʿāzāř（艾勒亚¯扎¯尔）]]，[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）把他从坟墓里叫了出来；[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř（艾勒亚¯扎¯尔），那个穷人]]，躺在财主的门口（*路加福音* 16:20）；[[ʾElʿazar-l-exorciste|ʾÈlʿāzāř（艾勒亚¯扎¯尔），赶鬼的人]]，*Yōséf（约¯塞夫） bén（贝恩） MattithYāhū*（玛特提思雅¯胡¯；约瑟夫斯）写过他。
+同一个 **shém**（谢姆），还有别人叫：[[ʾElʿazar-de-Beit-Anyah|Béth-ʿAnyāh（贝思-亚恩雅¯°）的 ʾÈlʿāzāř（艾勒亚¯扎¯尔）]]，[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）把他从坟墓里叫了出来；[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř（艾勒亚¯扎¯尔），那个穷人]]，躺在[[Le-riche-a-la-porte-d-ʾElʿazar|财主]]的门口（*路加福音* 16:20）；[[ʾElʿazar-l-exorciste|ʾÈlʿāzāř（艾勒亚¯扎¯尔），赶鬼的人]]，*Yōséf（约¯塞夫） bén（贝恩） MattithYāhū*（玛特提思雅¯胡¯；约瑟夫斯）写过他。
 
 *撒母耳记*里还有两个人叫这个名字：一个是 [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）的儿子，被分别出来，在 [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]（季尔雅思·耶亚¯哩¯姆）看守 **YHWH** 的约柜（*撒母耳记上* 7:1）；一个是 [[Dāwid]]（达¯威德）的三个 **gibbořīm**（吉卜博哩¯姆）之一，手都乏了，还==粘在剑上==——用的是动词 **dāvaq**（达¯瓦刻；*撒母耳记下* 23:10）。
 

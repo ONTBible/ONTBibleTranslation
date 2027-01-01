@@ -10,7 +10,7 @@
 
 ### From my hand to yours
 
-A man is leaving on a journey. He calls his servants “*and* paredōken *his goods to them*” (*Matthew* 25:14). The verb (*paradidōmi* / παραδίδωμι) is made of *didōmi*, “to give”, and *para*, “close to”. What I was holding passes to someone else, and now he is the one who holds it. The Greeks say it of a letter handed to the person it is addressed to, of a purchase handed to the buyer, of a city surrendered to the enemy.
+[[Le-maitre-des-talents|A man]] is leaving on a journey. He calls his servants “*and* paredōken *his goods to them*” (*Matthew* 25:14). The verb (*paradidōmi* / παραδίδωμι) is made of *didōmi*, “to give”, and *para*, “close to”. What I was holding passes to someone else, and now he is the one who holds it. The Greeks say it of a letter handed to the person it is addressed to, of a purchase handed to the buyer, of a city surrendered to the enemy.
 
 ### Handing someone over
 

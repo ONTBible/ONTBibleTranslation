@@ -8,7 +8,7 @@
 
 ## What the word says
 
-One king is going to war against another. “*Will he not first sit down and* bouleusetai *whether he is able, with ten thousand men, to face the one who is coming against him with twenty thousand?*” asks [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luke* 14:31). That is what the verb (*bouleuomai* / βουλεύομαι) says: ==to weigh a decision==, alone or with others.
+[[Le-roi-qui-compte-ses-soldats|One king]] is going to war against [[L-autre-roi-aux-vingt-mille-hommes|another]]. “*Will he not first sit down and* bouleusetai *whether he is able, with ten thousand men, to face the one who is coming against him with twenty thousand?*” asks [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luke* 14:31). That is what the verb (*bouleuomai* / βουλεύομαι) says: ==to weigh a decision==, alone or with others.
 
 It also covers the moment when the decision is made. About [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], his opponents “*decided to kill him*” (*John* 11:53). And [[Shaʾul-de-Tarsos|Shāʾūl]], who has changed his travel plans, denies that he did it lightly: “*what I* bouleuomai, *do I* bouleuomai *it according to the* **bāsāř**?” (*2 Corinthians* 1:17).
 

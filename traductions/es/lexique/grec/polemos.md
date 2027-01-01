@@ -10,7 +10,7 @@
 
 ### La guerra y la batalla
 
-Un rey tiene diez mil hombres. Otro viene contra él con veinte mil. Antes de ir al (*polemos* / πόλεμος), se sienta y se pregunta si es capaz (*Lucas* 14:31). Si no, manda a preguntar qué lleva al **shālōm**, mientras el otro está todavía lejos.
+[[Le-roi-qui-compte-ses-soldats|Un rey]] tiene diez mil hombres. [[L-autre-roi-aux-vingt-mille-hommes|Otro]] viene contra él con veinte mil. Antes de ir al (*polemos* / πόλεμος), se sienta y se pregunta si es capaz (*Lucas* 14:31). Si no, manda a preguntar qué lleva al **shālōm**, mientras el otro está todavía lejos.
 
 El español separa la guerra, que dura, y la batalla, que se libra en un día. El *polemos* griego cubre las dos. Se dice incluso de un combate de hombre a hombre. «*Si la trompeta da un sonido que no es claro, ¿quién se preparará para el* polemos?» (*1 Corintios* 14:8): aquí es el combate que ya está encima.
 

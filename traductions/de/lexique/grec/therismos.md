@@ -12,7 +12,7 @@
 
 ### Die Arbeit, die Zeit, das Korn
 
-Wenn das Korn reif ist, schickt der Mann „*sofort die Sichel, weil der* therismos *da ist*“ (*Markus* 4:29). (*therismos* / θερισμός) kommt von *therizō*, „ernten“. Es nennt die Arbeit des Schnitters, die Zeit, in der sie getan wird, und den Ertrag selbst. Auch das deutsche „Ernte“ meint die Arbeit und den Ertrag.
+Wenn das Korn reif ist, schickt [[L-homme-qui-seme-et-qui-dort|der Mann]] „*sofort die Sichel, weil der* therismos *da ist*“ (*Markus* 4:29). (*therismos* / θερισμός) kommt von *therizō*, „ernten“. Es nennt die Arbeit des Schnitters, die Zeit, in der sie getan wird, und den Ertrag selbst. Auch das deutsche „Ernte“ meint die Arbeit und den Ertrag.
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, ist sich fast einig: An fünfundzwanzig von siebenundzwanzig Stellen hat das Hebräische (*qātsīř* / קָצִיר | *therismos* / θερισμός), „Ernte“.
 

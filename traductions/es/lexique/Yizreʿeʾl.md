@@ -23,7 +23,7 @@ En esa llanura acampan ejércitos: [[Midyan|Midyān]] en tiempos de [[Gidʿon|Gi
 
 [[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], tiene allí un palacio. Un día de lluvia, después de años secos, [[ʾEliyyahu|ʾÉliYYāhū]] corre delante de su carro hasta la entrada de la ciudad (*1 Reyes* 18:45-46).
 
-Al lado del palacio está la viña de [[Navot|Nāvōth]]. El rey la quiere. [[Navot|Nāvōth]] se niega a ceder la tierra de sus padres. La **malkāh** [[ʾIzevel|ʾĪzèvèl]], la reina, hace que lo acusen falsos testigos, y lo matan a pedradas (*1 Reyes* 21).
+Al lado del palacio está la viña de [[Navot|Nāvōth]]. El rey la quiere. [[Navot|Nāvōth]] se niega a ceder la tierra de sus padres. La **malkāh** [[ʾIzevel|ʾĪzèvèl]], la reina, hace que lo acusen [[Les-deux-temoins-contre-Navot|falsos testigos]], y lo matan a pedradas (*1 Reyes* 21).
 
 ## El vigía en la torre
 

@@ -11,7 +11,7 @@
 
 „*Die Söhne dieses Zeitalters* gamousin *und* gamiskontai“ (*Lukas* 20:34). Zwei Verben für eine Heirat: Das erste bedeutet heiraten, das zweite, (*gamiskō* / γαμίσκω), zur Ehe gegeben werden. Es ist gleichbedeutend mit *gamizō*, das häufiger ist und das *Lukas* gleich im nächsten Vers verwendet.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet auf eine Frage nach einer Frau, die sieben Männer hatte: Wessen Frau wird sie beim Aufstehen der Toten sein? Er sagt zuerst, was in diesem Zeitalter geschieht. Dann stellt er ihm „*jenes Zeitalter*“ gegenüber, das des Aufstehens der Toten, in dem man nicht mehr heiratet (*Lukas* 20:35).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet auf eine Frage nach [[La-femme-aux-sept-freres|einer Frau, die sieben Männer hatte]]: Wessen Frau wird sie beim Aufstehen der Toten sein? Er sagt zuerst, was in diesem Zeitalter geschieht. Dann stellt er ihm „*jenes Zeitalter*“ gegenüber, das des Aufstehens der Toten, in dem man nicht mehr heiratet (*Lukas* 20:35).
 
 ## Woher wir das wissen
 

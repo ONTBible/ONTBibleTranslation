@@ -8,7 +8,7 @@
 
 ### In jedem Augenblick
 
-„*Kind, du bist* pantote *bei mir*“ (*Lukas* 15:31). Das sagt der Vater zu seinem älteren Sohn, der nicht zum Fest hineingehen will. (*pantote* / πάντοτε) ist von *pas* abgeleitet, „all“: ganz gleich, in welchem Augenblick. Es ist ein spätes Wort, das die klassischen Autoren fast nie gebrauchen.
+„*Kind, du bist* pantote *bei mir*“ (*Lukas* 15:31). Das sagt [[Le-pere-des-deux-fils|der Vater]] zu [[Le-fils-aine-qui-ne-veut-pas-entrer|seinem älteren Sohn]], der nicht zum Fest hineingehen will. (*pantote* / πάντοτε) ist von *pas* abgeleitet, „all“: ganz gleich, in welchem Augenblick. Es ist ein spätes Wort, das die klassischen Autoren fast nie gebrauchen.
 
 ### Ohne Ende oder jedes Mal
 

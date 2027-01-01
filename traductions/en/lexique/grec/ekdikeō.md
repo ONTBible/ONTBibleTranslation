@@ -6,7 +6,7 @@
 
 ## What the word says
 
-A widow comes to the judge, again and again: “Ekdikēson *me from my opponent*” (*Luke* 18:3). She wants someone to take up her cause and give her what is right. The verb (*ekdikeō* / ἐκδικέω) is built on *dikē*, “justice, a lawsuit”.
+[[La-veuve-qui-insiste|A widow]] comes to [[Le-juge-sans-crainte|the judge]], again and again: “Ekdikēson *me from* [[L-adversaire-de-la-veuve|my opponent]]” (*Luke* 18:3). She wants someone to take up her cause and give her what is right. The verb (*ekdikeō* / ἐκδικέω) is built on *dikē*, “justice, a lawsuit”.
 
 It has another face, a harder one: to punish the wrong itself. Those who have been slaughtered cry out to the Master: “*Until when* […] *do you not judge and* ekdikeis *our blood?*” (*Revelation* 6:10). “Avenge” keeps only that face.
 

@@ -16,7 +16,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, la pone casi siempre 
 
 ### Contar, medir
 
-Un rey sale a la guerra. Primero se sienta y se pregunta si puede, con diez mil hombres, hacer frente al que viene contra él «*con* eikosi *mil*» (*Lucas* 14:31).
+[[Le-roi-qui-compte-ses-soldats|Un rey]] sale a la guerra. Primero se sienta y se pregunta si puede, con diez mil hombres, hacer frente al [[L-autre-roi-aux-vingt-mille-hommes|que viene contra él]] «*con* eikosi *mil*» (*Lucas* 14:31).
 
 En el mar, de noche, unos marineros echan la sonda: «*encontraron* eikosi *brazas*». Un poco más allá encuentran quince (*Hechos de los Apóstoles* 27:28). El fondo va subiendo, y temen las rocas.
 

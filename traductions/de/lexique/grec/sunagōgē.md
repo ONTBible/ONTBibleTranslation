@@ -30,7 +30,7 @@ Dort wird vorgelesen. In [[Antiokheia-de-Pisidia|Antiokheia in Pisidien]] lädt 
 
 Die erste Bedeutung ist nicht verschwunden. Als „*die* sunagōgēs *sich aufgelöst hatte*“, folgten viele [[Shaʾul-de-Tarsos|Shāʾūl]] und [[Barnabas]] (*Apostelgeschichte* 13:43): Hier sind es Menschen, die auseinandergehen.
 
-Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] sagt „*eure* sunagōgēn“ zu Jüngern von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ein Mann mit goldenem Ring kommt herein, und ein Armer in schmutzigem Gewand (*Jakobus* 2:2). Zusammenkunft oder Raum, beides ergibt Sinn.
+Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] sagt „*eure* sunagōgēn“ zu Jüngern von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[L-homme-a-l-anneau-d-or|Ein Mann mit goldenem Ring]] kommt herein, und [[Le-pauvre-qu-on-laisse-debout|ein Armer]] in schmutzigem Gewand (*Jakobus* 2:2). Zusammenkunft oder Raum, beides ergibt Sinn.
 
 In der *Offenbarung* wird das Wort zum Vorwurf. Leute „*nennen sich* [[Ioudaioi|Yəhūdīm]] *und sind es nicht*“: Sie heißen dort „sunagōgē *von* **ha-sātān**“ (*Offenbarung* 2:9). Gemeint sind diese Leute in [[Smurna]] und nicht die Synagogen im Allgemeinen. Der Brief an eine andere Stadt, [[Filadelfeia]], verwendet denselben Ausdruck (*Offenbarung* 3:9).
 

@@ -11,7 +11,7 @@
 
 In Greek, the banker is named after his furniture. *Trapeza* is the table, and also the one where money is changed. The man who runs it is the (*trapezitēs* / τραπεζίτης): he changes money, he keeps it safe, he makes it grow.
 
-In the parable, a slave has buried the money entrusted to him. His master answers: “*So you should have thrown my money to the* trapezitais, *and on my return I would have gotten back what is mine with interest*” (*Matthew* 25:27).
+In the parable, [[Le-serviteur-qui-enterre-son-talent|a slave]] has buried the money entrusted to him. [[Le-maitre-des-talents|His master]] answers: “*So you should have thrown my money to the* trapezitais, *and on my return I would have gotten back what is mine with interest*” (*Matthew* 25:27).
 
 ## How we know this
 

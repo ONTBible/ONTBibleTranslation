@@ -11,7 +11,7 @@
 
 El (*tauros* / ταῦρος) es el toro. El latín *taurus* es de la misma familia. Entre los griegos es un animal que se ofrece a Poseidón, un mascarón de proa y un signo del zodíaco.
 
-Los cuatro usos de estos libros hablan de animales sacrificados o a punto de serlo. Un rey prepara unas bodas: «*mis* tauroi *y mis animales cebados ya están sacrificados, y todo está listo*» (*Mateo* 22:4).
+Los cuatro usos de estos libros hablan de animales sacrificados o a punto de serlo. [[Le-roi-des-noces|Un rey]] prepara unas bodas: «*mis* tauroi *y mis animales cebados ya están sacrificados, y todo está listo*» (*Mateo* 22:4).
 
 En [[Lustra]], la multitud toma a [[Barnabas]] por [[Zeus]] y a [[Shaʾul-de-Tarsos|Shāʾūl]] por [[Hermes-dieu-des-Grecs|Hermēs]]. El **kohén** de [[Zeus]] trae a las puertas «taurous *y coronas*» para ofrecérselos (*Hechos de los Apóstoles* 14:13).
 

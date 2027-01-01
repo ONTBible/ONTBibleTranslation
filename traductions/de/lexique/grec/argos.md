@@ -12,7 +12,7 @@
 
 ### Ohne Arbeit
 
-Um die elfte Stunde findet der Besitzer eines Weinbergs noch immer Männer, die dastehen und warten: „*Warum steht ihr hier den ganzen Tag* argoi?“ Sie antworten: „*Weil uns niemand eingestellt hat*“ (*Matthäus* 20:6-7). (*argos* / ἀργός) setzt sich zusammen aus *a-*, „ohne“, und *ergon*, „Arbeit, Werk“. „Faul“ wäre ihnen gegenüber ungerecht: Sie haben keine Arbeit. Den Vorwurf gibt es allerdings anderswo, gegen die Leute von [[Krete|Krētē]], die als „argai *Bäuche*“ beschimpft werden (*Titus* 1:12).
+Um die elfte Stunde findet [[Le-maitre-de-la-vigne-aux-ouvriers|der Besitzer eines Weinbergs]] noch immer Männer, die dastehen und warten: „*Warum steht ihr hier den ganzen Tag* argoi?“ Sie antworten: „*Weil uns niemand eingestellt hat*“ (*Matthäus* 20:6-7). (*argos* / ἀργός) setzt sich zusammen aus *a-*, „ohne“, und *ergon*, „Arbeit, Werk“. „Faul“ wäre ihnen gegenüber ungerecht: Sie haben keine Arbeit. Den Vorwurf gibt es allerdings anderswo, gegen die Leute von [[Krete|Krētē]], die als „argai *Bäuche*“ beschimpft werden (*Titus* 1:12).
 
 ### Dinge, die nicht arbeiten
 

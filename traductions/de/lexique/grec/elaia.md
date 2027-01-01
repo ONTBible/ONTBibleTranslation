@@ -20,7 +20,7 @@ Am häufigsten bezeichnet das Wort einen Ort, den [[Mont-des-Oliviers|Ölberg]] 
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] spricht zu jemandem aus den **gōyim** wie zu einem wilden Zweig, der zwischen die anderen Zweige eingepfropft wurde: Er hat jetzt Anteil „*an der Wurzel, am Fett der* elaia“ (*Römer* 11:17). Die natürlichen Zweige sind die von [[Yisraʾel|YisřāʾÉl]]. ==Nicht er trägt die Wurzel, die Wurzel trägt ihn== (*Römer* 11:18).
 
-In der *Offenbarung* heißen zwei Zeugen „*die zwei* elaiai *und die zwei Leuchter*“, die vor dem Herrn der **ʾèřèts** stehen (*Offenbarung* 11:4). [[Zekharyah-le-naviʾ|ZəkhařYāh]] hatte zwei Olivenbäume gesehen, rechts und links von einem goldenen Leuchter (*Sacharja* 4:3).
+In der *Offenbarung* heißen [[Les-deux-temoins-de-la-vision|zwei Zeugen]] „*die zwei* elaiai *und die zwei Leuchter*“, die vor dem Herrn der **ʾèřèts** stehen (*Offenbarung* 11:4). [[Zekharyah-le-naviʾ|ZəkhařYāh]] hatte zwei Olivenbäume gesehen, rechts und links von einem goldenen Leuchter (*Sacharja* 4:3).
 
 ## Woher wir das wissen
 

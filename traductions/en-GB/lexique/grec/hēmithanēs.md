@@ -10,7 +10,7 @@
 
 ## What the word says
 
-A man is going down from [[Yerushalayim|Yəřūshālayim]] to [[Yeriḥo|Yəřīḥō]] and falls into the hands of robbers. They strip him, beat him, “*and went away, leaving him* hēmithanē” (*Luke* 10:30).
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|A man]] is going down from [[Yerushalayim|Yəřūshālayim]] to [[Yeriḥo|Yəřīḥō]] and falls into the hands of robbers. They strip him, beat him, “*and went away, leaving him* hēmithanē” (*Luke* 10:30).
 
 (*hēmithanēs* / ἡμιθανής) joins *hēmi-*, “half”, and the root of *thnēskō*, “to die”. Our “half dead” renders it and loses nothing.
 

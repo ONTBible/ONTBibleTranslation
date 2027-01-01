@@ -10,7 +10,7 @@
 
 Ein Mann isst Kichererbsen und erstickt daran. Ein anderer ertrinkt. Eine Pflanze erstickt die neben ihr. Für alle drei hat das Griechische (*apopnigō* / ἀποπνίγω): ==Der Atem kommt nicht mehr durch==, wegen der Kehle, wegen des Wassers oder weil der Platz fehlt.
 
-*Lukas* verwendet das Verb zweimal. Im Gleichnis vom Sämann fällt ein Teil der Saat mitten in die Dornen, „*und die Dornen wuchsen mit auf und* apepnixan *sie*“ (*Lukas* 8:7).
+*Lukas* verwendet das Verb zweimal. Im Gleichnis vom [[Le-semeur|Sämann]] fällt ein Teil der Saat mitten in die Dornen, „*und die Dornen wuchsen mit auf und* apepnixan *sie*“ (*Lukas* 8:7).
 
 Etwas später fahren *daimonia* aus einem Mann aus und in Schweine hinein. „*Die Herde stürzte sich den Abhang hinunter in den See und* apepnigē“ (*Lukas* 8:33). Im Deutschen braucht man hier ein zweites Verb: ertrinken.
 

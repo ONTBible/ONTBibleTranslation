@@ -6,7 +6,7 @@
 
 ## What the word says
 
-A father sees his son come back, after going far away and losing everything. He has the fattened calf killed and says why: “*My son here was dead, and he has come back to life; he was lost, and he has been found*” (*Luke* 15:24). The verb (*anazaō* / ἀναζάω) is clear: *ana*, “again”, and *zaō*, “to live”. The boy had not stopped breathing. It was to the household that he was dead.
+[[Le-pere-des-deux-fils|A father]] sees [[Le-fils-qui-part-au-loin|his son]] come back, after going far away and losing everything. He has the fattened calf killed and says why: “*My son here was dead, and he has come back to life; he was lost, and he has been found*” (*Luke* 15:24). The verb (*anazaō* / ἀναζάω) is clear: *ana*, “again”, and *zaō*, “to live”. The boy had not stopped breathing. It was to the household that he was dead.
 
 The other use is darker. [[Shaʾul-de-Tarsos|Shāʾūl]] writes: “*I was once living without law. But the commandment came, and the* **ḥattāʾth** *came back to life*” (*Romans* 7:9). The **ḥattāʾth**, the missing of the mark, was said to be dead just before, as long as there was no law. The next sentence gives the consequence: “*and I died*”. ==One gets up, the other falls.== Who is this “I”? Himself alone, or every human being facing the commandment: the question is debated.
 

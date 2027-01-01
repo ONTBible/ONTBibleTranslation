@@ -12,7 +12,7 @@ Am Ufer des Sees sind Fischer aus ihren Booten gestiegen, und „*sie* eplunon *
 
 Am Fuß des [[Sinai|Sīnay]] wäscht das Volk vor der Begegnung seine Kleider (*Exodus* 19:14). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet dort dieses Verb.
 
-Auch die *Offenbarung* spricht von Kleidern. Ein Ältester erklärt [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], wer die Leute in Weiß sind: „*Sie* eplunan *ihre Gewänder und haben sie im Blut des Lammes weiß gemacht*“ (*Offenbarung* 7:14). ==Blut macht Flecken, und hier macht es weiß.== Am Ende des Buches heißt es: „*Glücklich die, die ihre Gewänder* plunontes“. Sie werden ein Recht auf den Baum des Lebens haben (22:14). Die byzantinische Ausgabe hat an dieser Stelle einen anderen Text: „*die, die seine Gebote tun*“.
+Auch die *Offenbarung* spricht von Kleidern. [[L-ancien-qui-explique-la-vision|Ein Ältester]] erklärt [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], wer die Leute in Weiß sind: „*Sie* eplunan *ihre Gewänder und haben sie im Blut des Lammes weiß gemacht*“ (*Offenbarung* 7:14). ==Blut macht Flecken, und hier macht es weiß.== Am Ende des Buches heißt es: „*Glücklich die, die ihre Gewänder* plunontes“. Sie werden ein Recht auf den Baum des Lebens haben (22:14). Die byzantinische Ausgabe hat an dieser Stelle einen anderen Text: „*die, die seine Gebote tun*“.
 
 ## Woher wir das wissen
 

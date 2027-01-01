@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Starker bewacht seinen Hof, gut bewaffnet. Aber ein Stärkerer „epelthōn *besiegt ihn*“ und nimmt ihm die Waffen weg (*Lukas* 11:22). (*eperkhomai* / ἐπέρχομαι) heißt kommen, mit *epi*, „über“, davor: ==über jemanden kommen==. Die Griechen sagen es vom Angreifer, vom Unglück, von allem, was plötzlich eintritt.
+[[L-homme-fort-que-l-on-lie|Ein Starker]] bewacht seinen Hof, gut bewaffnet. Aber ein Stärkerer „epelthōn *besiegt ihn*“ und nimmt ihm die Waffen weg (*Lukas* 11:22). (*eperkhomai* / ἐπέρχομαι) heißt kommen, mit *epi*, „über“, davor: ==über jemanden kommen==. Die Griechen sagen es vom Angreifer, vom Unglück, von allem, was plötzlich eintritt.
 
 Was so kommt, ist oft gefürchtet. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] schreibt den Reichen: „*Weint und schreit laut über euer Elend,* eperkhomenais“ (*Jakobus* 5:1).
 

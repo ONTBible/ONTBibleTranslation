@@ -13,7 +13,7 @@
 
 Someone knocks in the night. The servant girl [[Rode|Rodē]] goes to see and recognizes the voice of [[Kefaʾ|Kéfāʾ]], whom everyone thought was in prison: “*in her* kharas, *she did not open the gate, but ran back inside*” (*Acts of the Apostles* 12:14). Joy, (*khara* / χαρά), made her run, and made her forget the main thing.
 
-The noun comes from *khairō*, “to rejoice”, which also served to say hello. In a parable, a man finds a treasure in a field. “*In his* kharas, *he goes off, sells everything he has, and buys that field*” (*Matthew* 13:44).
+The noun comes from *khairō*, “to rejoice”, which also served to say hello. In a parable, [[L-homme-au-tresor-cache|a man]] finds a treasure in a field. “*In his* kharas, *he goes off, sells everything he has, and buys that field*” (*Matthew* 13:44).
 
 ### What the Hebrew heard
 

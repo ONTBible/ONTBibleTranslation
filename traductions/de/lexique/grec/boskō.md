@@ -10,7 +10,7 @@
 
 Eine Herde grast an einem Hang, Männer führen sie. (*Boskō* / βόσκω) heißt weiden lassen, den Tieren zu fressen geben. In der passiven Form ist es das Tier selbst, das grast.
 
-Sieben der neun Stellen handeln von Schweinen. „*Dort am Berg war eine große Schweineherde beim Weiden*“ (*Markus* 5:11). Und der Sohn, der alles ausgegeben hat, wird auf die Felder geschickt, „*um Schweine zu* boskein“ (*Lukas* 15:15).
+Sieben der neun Stellen handeln von Schweinen. „*Dort am Berg war eine große Schweineherde beim Weiden*“ (*Markus* 5:11). Und [[Le-fils-qui-part-au-loin|der Sohn]], der alles ausgegeben hat, wird auf die Felder geschickt, „*um Schweine zu* boskein“ (*Lukas* 15:15).
 
 Die beiden anderen gelten [[Kefaʾ|Kéfāʾ]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu ihm: „Boske *meine Lämmer*“ (*Johannes* 21:15), dann „Boske *meine Schafe*“ (*Johannes* 21:17). Dazwischen verwendet er *poimainō*, das weiter reicht: die Herde hüten, über sie wachen. *Boskō* bleibt beim Futter.
 

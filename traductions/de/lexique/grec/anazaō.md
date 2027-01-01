@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Ein Vater sieht seinen Sohn zurückkommen, der weit fortgegangen war und alles verloren hat. Er lässt das Mastkalb schlachten und sagt, warum: „*Dieser mein Sohn war tot und ist wieder lebendig geworden; er war verloren und ist gefunden worden*“ (*Lukas* 15:24). Das Verb (*anazaō* / ἀναζάω) ist klar: *ana*, „von Neuem“, und *zaō*, „leben“. Der Junge hatte nie aufgehört zu atmen. Für das Haus war er tot.
+[[Le-pere-des-deux-fils|Ein Vater]] sieht [[Le-fils-qui-part-au-loin|seinen Sohn]] zurückkommen, der weit fortgegangen war und alles verloren hat. Er lässt das Mastkalb schlachten und sagt, warum: „*Dieser mein Sohn war tot und ist wieder lebendig geworden; er war verloren und ist gefunden worden*“ (*Lukas* 15:24). Das Verb (*anazaō* / ἀναζάω) ist klar: *ana*, „von Neuem“, und *zaō*, „leben“. Der Junge hatte nie aufgehört zu atmen. Für das Haus war er tot.
 
 Die andere Stelle ist düsterer. [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt: „*Ich lebte einst ohne Gesetz. Als aber das Gebot kam, wurde die* **ḥattāʾth** *wieder lebendig*“ (*Römer* 7:9). Die **ḥattāʾth**, die Verfehlung, wurde unmittelbar vorher tot genannt, solange es kein Gesetz gab. Der folgende Satz nennt die Folge: „*und ich, ich bin gestorben*“. ==Die eine steht auf, der andere fällt.== Wer ist dieses „Ich“? Er allein oder jeder Mensch vor dem Gebot: Darüber wird gestritten.
 

@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Ḥélon* / חֵלֹן). We do not know for certain what this name means. It has been compared with *ḥayil*, strength.
+(*Ḥélon* / חֵלֹן). We do not know for certain what this name means. It has been compared with **ḥayil**, strength.
 
 ## Five times the same name
 

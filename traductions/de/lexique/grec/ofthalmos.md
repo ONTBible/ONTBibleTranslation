@@ -23,7 +23,7 @@ Behalten hat es dagegen Wendungen. Im Hebräischen „hebt man die Augen“, bev
 
 Eine Liste zählt auf, was aus dem Menschen herauskommt. Zwischen Ausschweifung und Beschimpfung steht darin ein „*böser* ofthalmos“ (*Markus* 7:22). Ein krankes Auge ist das nicht. Die Sprichwörter reden von dem Mann mit dem „**řaʿ** *Auge*“, der dem Reichtum nachjagt (*Sprichwörter* 28:22). Es ist ==das Auge, das scheel auf das blickt, was der andere bekommt==.
 
-Ein Herr hat gerade den letzten Arbeitern so viel gezahlt wie den ersten. Einen von denen, die sich beschweren, fragt er: „*Ist dein* ofthalmos *böse, weil ich gut bin?*“ (*Matthäus* 20:15).
+[[Le-maitre-de-la-vigne-aux-ouvriers|Ein Herr]] hat gerade den letzten Arbeitern so viel gezahlt wie den ersten. [[L-ouvrier-qui-murmure|Einen von denen, die sich beschweren]], fragt er: „*Ist dein* ofthalmos *böse, weil ich gut bin?*“ (*Matthäus* 20:15).
 
 ### Mit eigenen Augen sehen
 

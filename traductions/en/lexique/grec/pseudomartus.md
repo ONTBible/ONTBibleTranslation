@@ -12,7 +12,7 @@
 
 The witness steps forward, and he lies: he is the (*pseudomartus* / ψευδόμαρτυς), from *pseudēs*, “false”, and *martus*, “witness”.
 
-At the trial of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], the judges are looking for false testimony. “*And they did not find any, although many* pseudomartures *had come forward*” (*Matthew* 26:60). At last two men come forward and report a saying about the Temple (*Matthew* 26:61).
+At the trial of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], the judges are looking for false testimony. “*And they did not find any, although many* pseudomartures *had come forward*” (*Matthew* 26:60). At last [[Les-deux-faux-temoins-contre-Yeshuaʿ|two men]] come forward and report a saying about the Temple (*Matthew* 26:61).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] takes the word for himself, in an argument. Suppose the dead do not rise again. Then the Anointed One did not rise, and “*we are found to be* pseudomartures *of* **ʾĔlohīm**, *because we have testified against* **ʾĔlohīm** *that he raised the Anointed One*” (*1 Corinthians* 15:15). What follows explains “false witnesses of **ʾĔlohīm**”: they would have spoken falsely about him, crediting him with something he did not do.
 

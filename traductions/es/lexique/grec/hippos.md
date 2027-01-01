@@ -15,7 +15,7 @@
 
 ### Cuatro colores
 
-Se abren cuatro sellos, salen cuatro caballos. El primero es blanco, y su jinete tiene un arco (*Apocalipsis* 6:2). El segundo es rojo como el fuego, y se le concede quitar el **shālōm** de la **ʾèřèts** (*Apocalipsis* 6:4). El tercero es negro; su jinete lleva una balanza en la mano (*Apocalipsis* 6:5). El último es *khlōros*, verde pálido, y el que lo monta se llama la Muerte (*Apocalipsis* 6:8).
+Se abren cuatro sellos, salen cuatro caballos. El primero es blanco, y [[Le-cavalier-au-cheval-blanc|su jinete]] tiene un arco (*Apocalipsis* 6:2). El segundo es rojo como el fuego, y se [[Le-cavalier-au-cheval-roux|le]] concede quitar el **shālōm** de la **ʾèřèts** (*Apocalipsis* 6:4). El tercero es negro; [[Le-cavalier-au-cheval-noir|su jinete]] lleva una balanza en la mano (*Apocalipsis* 6:5). El último es *khlōros*, verde pálido, y [[Le-cavalier-au-cheval-verdatre|el que lo monta]] se llama la Muerte (*Apocalipsis* 6:8).
 
 Más adelante aparece otro caballo blanco en el **shāmayim** abierto. Su jinete «*juzga y combate con* **tsədāqāh**» (*Apocalipsis* 19:11).
 

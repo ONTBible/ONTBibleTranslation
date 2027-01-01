@@ -10,7 +10,7 @@
 
 (*Isōs* / ἴσως) kommt von *isos*, „gleich“. Zuerst bedeutete es „gleichermaßen“, „auf gerechte Weise“. Dann nahmen es die Griechen, um eine Behauptung abzuschwächen: „wohl“, „vielleicht“.
 
-Hier steht es nur ein einziges Mal, in einem Gleichnis von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Der Herr eines Weinbergs hat drei Knechte geschickt, und die Winzer haben alle drei misshandelt. Er fragt sich, was er tun soll: „*Ich werde meinen geliebten Sohn schicken;* isōs *werden sie vor diesem Respekt haben*“ (*Lukas* 20:13).
+Hier steht es nur ein einziges Mal, in einem Gleichnis von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Le-maitre-de-la-vigne-louee|Der Herr eines Weinbergs]] hat drei Knechte geschickt, und die Winzer haben alle drei misshandelt. Er fragt sich, was er tun soll: „*Ich werde meinen geliebten Sohn schicken;* isōs *werden sie vor diesem Respekt haben*“ (*Lukas* 20:13).
 
 ## Woher wir das wissen
 

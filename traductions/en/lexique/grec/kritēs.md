@@ -21,7 +21,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, 29 of the 38 uses 
 
 ### Good judges and bad ones
 
-A parable features a *kritēs* who does not fear **ʾĔlohīm** and respects no one (*Luke* 18:2). The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] is aimed at people who give the good seat to the rich man and leave the poor man standing. It asks them whether they have not become “kritai *with evil thoughts*” (*James* 2:4).
+A parable features [[Le-juge-sans-crainte|a]] *kritēs* who does not fear **ʾĔlohīm** and respects no one (*Luke* 18:2). The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] is aimed at people who give the good seat to [[L-homme-a-l-anneau-d-or|the rich man]] and leave [[Le-pauvre-qu-on-laisse-debout|the poor man]] standing. It asks them whether they have not become “kritai *with evil thoughts*” (*James* 2:4).
 
 At the other end, [[Shaʾul-de-Tarsos|Shāʾūl]] expects his crown from the Lord, “*the* **tsaddīq** kritēs” (*2 Timothy* 4:8).
 

@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A son is coming home. “*While he was still* makran, *his father saw him*” (*Luke* 15:20). And it is the father who runs.
+[[Le-fils-qui-part-au-loin|A son]] is coming home. “*While he was still* makran, *his father saw him*” (*Luke* 15:20). And it is [[Le-pere-des-deux-fils|the father]] who runs.
 
 The word (*makran* / μακράν) means “far”. It is the adjective *makros*, “long”, frozen in a form where “road” is understood: ==a long road==. The distance is what is still left to walk.
 

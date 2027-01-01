@@ -11,7 +11,7 @@
 
 ### Desear, sin más
 
-Un hijo que se fue lejos cuida cerdos, y tiene hambre: «epethumei *llenarse el vientre con las algarrobas que comían los cerdos, y nadie le daba*» (*Lucas* 15:16). Eso es (*epithumeō* / ἐπιθυμέω): tener muchas ganas de algo.
+[[Le-fils-qui-part-au-loin|Un hijo]] que se fue lejos cuida cerdos, y tiene hambre: «epethumei *llenarse el vientre con las algarrobas que comían los cerdos, y nadie le daba*» (*Lucas* 15:16). Eso es (*epithumeō* / ἐπιθυμέω): tener muchas ganas de algo.
 
 La palabra no dice si lo deseado es bueno o malo. Unos **nəvīʾīm** y unos **tsaddīqīm** «epethumēsan *ver lo que ustedes ven*» (*Mateo* 13:17). Hasta unos **malʾākhīm** desean asomarse a lo que se anuncia (*1 Pedro* 1:12).
 

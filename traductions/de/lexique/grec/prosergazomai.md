@@ -12,7 +12,7 @@
 
 Das Geld hat gearbeitet. (*Prosergazomai* / προσεργάζομαι) heißt, durch seine Arbeit etwas hinzuzugewinnen: *ergazomai*, „arbeiten“, und *pros*, „zusätzlich“.
 
-Ein Mann war aufgebrochen, um ein Königreich zu holen, und hatte zehn Knechten je eine Mine anvertraut, eine Geldsumme, mit dem Auftrag, sie zu vermehren. Er kommt zurück und ruft sie. Der erste tritt vor: „*Herr, deine Mine* prosērgasato *zehn Minen*“ (*Lukas* 19:16). ==Er sagt nicht „ich habe verdient“: Das Subjekt des Verbs ist die Mine.==
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Ein Mann]] war aufgebrochen, um ein Königreich zu holen, und hatte zehn Knechten je eine Mine anvertraut, eine Geldsumme, mit dem Auftrag, sie zu vermehren. Er kommt zurück und ruft sie. [[Le-serviteur-aux-dix-mines|Der erste]] tritt vor: „*Herr, deine Mine* prosērgasato *zehn Minen*“ (*Lukas* 19:16). ==Er sagt nicht „ich habe verdient“: Das Subjekt des Verbs ist die Mine.==
 
 ## Woher wir das wissen
 

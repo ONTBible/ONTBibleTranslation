@@ -25,7 +25,7 @@ And yet the powerful are afraid of it. They try to seize [[Yeshuaʿ-de-Natsrat|Y
 
 ### A rare word in the Septuagint
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it little: eighteen uses compared. Six times, the Hebrew has (**qāhāl** / קָהָל | *okhlos* / ὄχλος), the assembly. But **qāhāl** rarely becomes *okhlos*: six times out of a hundred. Four other times, the Hebrew has *ḥayil*, strength, which is also said of soldiers.
+The Septuagint, the Greek translation of the Hebrew Bible, uses it little: eighteen uses compared. Six times, the Hebrew has (**qāhāl** / קָהָל | *okhlos* / ὄχλος), the assembly. But **qāhāl** rarely becomes *okhlos*: six times out of a hundred. Four other times, the Hebrew has **ḥayil**, strength, which is also said of soldiers.
 
 ### A crowd no one can count
 

@@ -10,7 +10,7 @@
 
 ### Alguien sale por otro
 
-Un hombre da un gran banquete. A la hora señalada, «apesteilen *a su servidor a decir a los invitados: Vengan, ya está listo*» (*Lucas* 14:17). El servidor no habla en su propio nombre. Lleva la frase de otro.
+[[L-homme-au-grand-repas|Un hombre]] da un gran banquete. A la hora señalada, «apesteilen *a su servidor a decir a los invitados: Vengan, ya está listo*» (*Lucas* 14:17). [[Le-serviteur-du-grand-repas|El servidor]] no habla en su propio nombre. Lleva la frase de otro.
 
 Eso es lo que dice (*apostellō* / ἀποστέλλω): ==hacer salir con un encargo==. Los griegos lo usan para mensajeros y para tropas. Otro verbo, *pempō*, dice el envío en general.
 
@@ -30,7 +30,7 @@ De este verbo viene *apostolos*, el **shālīaḥ**, aquel a quien se envía. [[
 
 ### Cuando el enviado no es una persona, o no se nombra
 
-Una vez, lo que sale es una herramienta. Cuando el grano está maduro, el hombre «apostellei *la hoz, porque ha llegado la siega*» (*Marcos* 4:29). Y [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], que manda matar a los niños de [[Beit-Leḥem|Béth Lèḥèm]], «aposteilas» (*Mateo* 2:16): habiendo enviado. El versículo no dice a quién.
+Una vez, lo que sale es una herramienta. Cuando el grano está maduro, [[L-homme-qui-seme-et-qui-dort|el hombre]] «apostellei *la hoz, porque ha llegado la siega*» (*Marcos* 4:29). Y [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], que manda matar a los niños de [[Beit-Leḥem|Béth Lèḥèm]], «aposteilas» (*Mateo* 2:16): habiendo enviado. El versículo no dice a quién.
 
 ## Cómo lo sabemos
 

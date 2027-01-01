@@ -8,7 +8,7 @@
 
 ## 这个词说的是什么
 
-一个主人派人去收葡萄园里该得的果子。第一个奴隶挨了打。第二个挨了打，还受了羞辱。第三个，种葡萄的人把他打伤，扔了出去。（*traumatizō* / τραυματίζω）（特啦吾玛提佐¯）就在这里出现：“*他们把这一个也* traumatisantes，*扔了出去*”（*路加福音* 20:12）。一个比一个，身体受的伤害越来越重。
+[[Le-maitre-de-la-vigne-louee|一个主人]]派人去收葡萄园里该得的果子。[[Le-premier-serviteur-envoye-aux-vignerons|第一个奴隶]]挨了打。[[Le-deuxieme-serviteur-envoye-aux-vignerons|第二个]]挨了打，还受了羞辱。[[Le-troisieme-serviteur-envoye-aux-vignerons|第三个]]，种葡萄的人把他打伤，扔了出去。（*traumatizō* / τραυματίζω）（特啦吾玛提佐¯）就在这里出现：“*他们把这一个也* traumatisantes，*扔了出去*”（*路加福音* 20:12）。一个比一个，身体受的伤害越来越重。
 
 这个动词来自 *trauma*（特啦吾玛）“伤口”：它说的是把人打出伤口。它在别处只再出现一次，在一场打斗的结尾。[[Skeuas]]（斯凯˘吾娅斯）的七个儿子想奉 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的名赶出一个邪恶的 **řūaḥ**（噜¯娅合）。身上有它的那个人扑向他们，制服了他们，“*以致他们赤着身子*，tetraumatismenous，*从那房子里逃了出去*”（*使徒行传* 19:16）。
 

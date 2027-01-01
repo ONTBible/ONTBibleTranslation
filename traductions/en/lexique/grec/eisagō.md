@@ -21,7 +21,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it 97 times out 
 
 ### Those who are led
 
-Several times, the one who is brought in needs someone to lead him. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is a small child when his parents bring him into the Temple (*Luke* 2:27). [[Shaʾul-de-Tarsos|Shāʾūl]] can no longer see anything, and his companions, “*leading him by the hand,* eisēgagon *into* [[Dammeseq|Dammèsèq]]” (*Acts of the Apostles* 9:8). In a parable, the master of the house sends for the poor, the crippled, the blind and the lame: “eisagage *here*” (*Luke* 14:21).
+Several times, the one who is brought in needs someone to lead him. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is a small child when his parents bring him into the Temple (*Luke* 2:27). [[Shaʾul-de-Tarsos|Shāʾūl]] can no longer see anything, and his companions, “*leading him by the hand,* eisēgagon *into* [[Dammeseq|Dammèsèq]]” (*Acts of the Apostles* 9:8). In a parable, [[L-homme-au-grand-repas|the master of the house]] sends for the poor, the crippled, the blind and the lame: “eisagage *here*” (*Luke* 14:21).
 
 ## How we know this
 

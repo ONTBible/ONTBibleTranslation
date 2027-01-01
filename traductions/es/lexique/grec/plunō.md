@@ -12,7 +12,7 @@ A la orilla del lago, unos pescadores han bajado de sus barcas, y «eplunon *las
 
 Al pie del [[Sinai|Sīnay]], el pueblo lava su ropa antes del encuentro (*Éxodo* 19:14). La Septuaginta, la traducción griega de la Biblia hebrea, usa ahí este verbo.
 
-También el *Apocalipsis* habla de ropa. Un anciano le explica a [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] quiénes son los que van de blanco: «eplunan *sus túnicas y las blanquearon en la sangre del cordero*» (*Apocalipsis* 7:14). ==La sangre mancha, y aquí blanquea.== Al final del libro, «*dichosos los que* plunontes *sus túnicas*»: tendrán derecho al árbol de la vida (22:14). La edición bizantina tiene otro texto en ese lugar: «*los que cumplen sus mandamientos*».
+También el *Apocalipsis* habla de ropa. [[L-ancien-qui-explique-la-vision|Un anciano]] le explica a [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] quiénes son los que van de blanco: «eplunan *sus túnicas y las blanquearon en la sangre del cordero*» (*Apocalipsis* 7:14). ==La sangre mancha, y aquí blanquea.== Al final del libro, «*dichosos los que* plunontes *sus túnicas*»: tendrán derecho al árbol de la vida (22:14). La edición bizantina tiene otro texto en ese lugar: «*los que cumplen sus mandamientos*».
 
 ## Cómo lo sabemos
 

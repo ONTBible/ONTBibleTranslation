@@ -13,7 +13,7 @@ Der Kampf ist vorbei. Man nimmt dem Besiegten die Waffen ab: Das sind die (*skul
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht das Wort meistens, an 24 von 33 verglichenen Stellen, für (*shālāl* / שָׁלָל | *skula* / σκῦλα), die Beute.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht von einem starken Mann, der gut bewaffnet seinen Hof bewacht. Ein Stärkerer kommt, besiegt ihn, „*nimmt ihm die Rüstung weg, auf die er vertraute, und verteilt seine* skula“ (*Lukas* 11:22). Kurz davor sagte er, dass er die *daimonia* austreibt.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht von [[L-homme-fort-que-l-on-lie|einem starken Mann]], der gut bewaffnet seinen Hof bewacht. Ein Stärkerer kommt, besiegt ihn, „*nimmt ihm die Rüstung weg, auf die er vertraute, und verteilt seine* skula“ (*Lukas* 11:22). Kurz davor sagte er, dass er die *daimonia* austreibt.
 
 ## Woher wir das wissen
 

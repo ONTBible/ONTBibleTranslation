@@ -10,7 +10,7 @@
 
 ### Una oveja, una moneda
 
-Un hombre tiene cien ovejas y pierde una. Una mujer pierde una moneda de plata, la encuentra y llama a sus vecinas: «*alégrense conmigo, porque encontré la dracma que* apōlesa» (*Lucas* 15:9). El verbo es (*apollumi* / ἀπόλλυμι).
+[[Le-berger-aux-cent-brebis|Un hombre]] tiene cien ovejas y pierde una. [[La-femme-aux-dix-drachmes|Una mujer]] pierde una moneda de plata, la encuentra y llama a sus vecinas: «*alégrense conmigo, porque encontré la dracma que* apōlesa» (*Lucas* 15:9). El verbo es (*apollumi* / ἀπόλλυμι).
 
 Significa perder. Significa también ==destruir, hacer perecer==. Y cuando el sujeto sufre la acción, significa perderse, estar perdido, perecer. En español hacen falta varios verbos para traducir este solo.
 
@@ -18,7 +18,7 @@ Significa perder. Significa también ==destruir, hacer perecer==. Y cuando el su
 
 Unos discípulos, en una barca que se llena de agua, despiertan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Maestro,* ¿*no te importa que* apollumetha?» (*Marcos* 4:38). Unos odres viejos en los que se echa vino nuevo revientan, y también ellos perecen (*Lucas* 5:37). [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] va a buscar al niño para hacerlo perecer, y vuelve a ser este verbo (*Mateo* 2:13).
 
-La parábola del hijo que se fue lejos juega con los dos sentidos. Lejos de su casa, dice: «*yo aquí* apollumai *de hambre*» (*Lucas* 15:17). A su vuelta, el padre dice: «*estaba* apolōlōs, *y ha sido hallado*» (*Lucas* 15:24). El hijo hablaba de morir; el padre habla de un hijo perdido.
+La parábola del [[Le-fils-qui-part-au-loin|hijo que se fue lejos]] juega con los dos sentidos. Lejos de su casa, dice: «*yo aquí* apollumai *de hambre*» (*Lucas* 15:17). A su vuelta, [[Le-pere-des-deux-fils|el padre]] dice: «*estaba* apolōlōs, *y ha sido hallado*» (*Lucas* 15:24). El hijo hablaba de morir; el padre habla de un hijo perdido.
 
 ### El hebreo ya tenía esta palabra doble
 

@@ -16,9 +16,9 @@ También puede unir dos pensamientos. [[Felix|Fēlix]] despide a [[Shaʾul-de-Ta
 
 ### En el mismo movimiento
 
-El tiempo puede borrarse y dejar solo «juntos». Un amo prohíbe arrancar la cizaña, «*no sea* […] *que arranquen* hama *con ella el trigo*» (*Mateo* 13:29). Delante de *sun*, «con», las dos palabras se refuerzan: el Ungido murió «*para que* […] *vivamos* hama *con él*» (*1 Tesalonicenses* 5:10).
+El tiempo puede borrarse y dejar solo «juntos». [[Le-maitre-du-champ-aux-ivraies|Un amo]] prohíbe arrancar la cizaña, «*no sea* […] *que arranquen* hama *con ella el trigo*» (*Mateo* 13:29). Delante de *sun*, «con», las dos palabras se refuerzan: el Ungido murió «*para que* […] *vivamos* hama *con él*» (*1 Tesalonicenses* 5:10).
 
-Con la mañana, *hama* da una hora: el dueño de una casa sale «hama *de mañana*», apenas amanece, a contratar gente (*Mateo* 20:1).
+Con la mañana, *hama* da una hora: [[Le-maitre-de-la-vigne-aux-ouvriers|el dueño de una casa]] sale «hama *de mañana*», apenas amanece, a contratar gente (*Mateo* 20:1).
 
 ### El hebreo dice «juntos»
 

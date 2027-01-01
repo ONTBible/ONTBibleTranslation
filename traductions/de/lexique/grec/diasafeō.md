@@ -10,9 +10,9 @@
 
 *Safēs* heißt im Griechischen, was klar und deutlich ist. Das Verb (*diasafeō* / διασαφέω) macht die Sache für jemand anderen klar. Das geht auf zwei Arten, und *Matthäus* verwendet das Wort für jede einmal.
 
-Man erhellt ein dunkles Wort. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat die Menge verlassen und ist ins Haus gegangen. Seine Jünger kommen zu ihm: „Diasafēson *uns das Gleichnis vom Unkraut auf dem Feld*“ (*Matthäus* 13:36). Da geht er das Bild Punkt für Punkt durch: den Sämann, das Feld, den Samen.
+Man erhellt ein dunkles Wort. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat die Menge verlassen und ist ins Haus gegangen. Seine Jünger kommen zu ihm: „Diasafēson *uns das Gleichnis vom Unkraut auf dem Feld*“ (*Matthäus* 13:36). Da geht er das Bild Punkt für Punkt durch: [[Le-maitre-du-champ-aux-ivraies|den Sämann]], das Feld, den Samen.
 
-Man legt auch dar, was geschehen ist, wenn der andere es nicht weiß. Einem Sklaven wurde gerade eine riesige Schuld erlassen, und er lässt einen Mitsklaven, der ihm viel weniger schuldet, ins Gefängnis werfen. Die anderen haben es gesehen, es macht sie sehr traurig, und „*sie gingen hin und* diesafēsan *ihrem Herrn alles, was geschehen war*“ (*Matthäus* 18:31). Dunkel war diesmal nichts. Es musste nur jemand alles aussprechen.
+Man legt auch dar, was geschehen ist, wenn der andere es nicht weiß. [[Le-serviteur-sans-pitie|Einem Sklaven]] wurde gerade eine riesige Schuld erlassen, und er lässt [[Le-compagnon-qui-doit-cent-deniers|einen Mitsklaven]], der ihm viel weniger schuldet, ins Gefängnis werfen. Die anderen haben es gesehen, es macht sie sehr traurig, und „*sie gingen hin und* diesafēsan *ihrem Herrn alles, was geschehen war*“ (*Matthäus* 18:31). Dunkel war diesmal nichts. Es musste nur jemand alles aussprechen.
 
 ## Woher wir das wissen
 

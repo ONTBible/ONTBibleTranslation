@@ -19,7 +19,7 @@ Of the man himself, we know nothing else. Everywhere else, Qédāř is the name 
 
 ## Black tents
 
-These people live in dark tents. A young woman browned by the sun uses them to describe herself: “*I am black and beautiful, daughters of [[Yerushalayim|Yəřūshālayim]], like the tents of Qédāř*” (*Song of Songs* 1:5).
+These people live in dark tents. [[La-Shulammit|A young woman]] browned by the sun uses them to describe herself: “*I am black and beautiful, daughters of [[Yerushalayim|Yəřūshālayim]], like the tents of Qédāř*” (*Song of Songs* 1:5).
 
 In a psalm, a man complains of living as a stranger, “*near the tents of Qédāř*” (*Psalms* 120:5). He speaks of **shālōm**, of peace, he says, and around him people want war.
 

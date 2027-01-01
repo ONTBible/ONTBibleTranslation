@@ -14,7 +14,7 @@ Vor einem Thron ist „*etwas wie ein* hualinē *Meer, ähnlich wie Kristall*“
 
 Im Text steht „*wie* ein Meer“. Er vergleicht, und der Kristall fügt die Durchsichtigkeit hinzu.
 
-Später kehrt ein solches Meer wieder, und diesmal ist etwas anderes darin: „*etwas wie ein* hualinēn *Meer, mit Feuer vermischt*“ (*Offenbarung* 15:2). Die das Tier besiegt haben, stehen dort mit Leiern. Stehen sie auf dem Meer oder am Ufer? Das kleine griechische Verhältniswort *epi* lässt beides zu.
+Später kehrt ein solches Meer wieder, und diesmal ist etwas anderes darin: „*etwas wie ein* hualinēn *Meer, mit Feuer vermischt*“ (*Offenbarung* 15:2). Die [[Le-huitieme-roi-de-la-vision|das Tier]] besiegt haben, stehen dort mit Leiern. Stehen sie auf dem Meer oder am Ufer? Das kleine griechische Verhältniswort *epi* lässt beides zu.
 
 ## Woher wir das wissen
 

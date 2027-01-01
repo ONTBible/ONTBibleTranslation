@@ -32,7 +32,7 @@ En la cruz, le dice al discípulo al que ama: «*Ahí tienes a tu* mētēr». El
 
 Los griegos llamaban «madre» a la tierra, y a menudo a su patria. [[Shaʾul-de-Tarsos|Shāʾūl]] habla así de una ciudad: «*La* [[Yerushalayim|Yəřūshālayim]] *de arriba es libre, y ella es nuestra* mētēr» (*Gálatas* 4:26). La opone a la ciudad de su tiempo, de la que dice que es esclava «*con sus hijos*».
 
-El *Apocalipsis* da la vuelta a la imagen. En la frente de una mujer está escrito: «[[Bavel|Bāvèl]] *la grande, la* mētēr *de las prostitutas y de las abominaciones de la* **ʾèřèts**» (*Apocalipsis* 17:5).
+El *Apocalipsis* da la vuelta a la imagen. En la frente de [[La-grande-prostituee|una mujer]] está escrito: «[[Bavel|Bāvèl]] *la grande, la* mētēr *de las prostitutas y de las abominaciones de la* **ʾèřèts**» (*Apocalipsis* 17:5).
 
 ## Cómo lo sabemos
 

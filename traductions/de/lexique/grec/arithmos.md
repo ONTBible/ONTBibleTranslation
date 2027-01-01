@@ -22,7 +22,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt d
 
 ### Eine Zahl zum Ausrechnen
 
-Zehn der achtzehn Stellen stehen in der Offenbarung. Am meisten umstritten ist die Zahl des Tieres: „*Wer Verstand hat, soll die Zahl des Tieres ausrechnen, denn es ist die Zahl eines Menschen, und seine Zahl ist sechshundertsechsundsechzig*“ (*Offenbarung* 13:18). Der Vers davor nennt sie „*die Zahl seines Namens*“. Der Text verrät diesen Namen nicht.
+Zehn der achtzehn Stellen stehen in der Offenbarung. Am meisten umstritten ist die Zahl [[Le-huitieme-roi-de-la-vision|des Tieres]]: „*Wer Verstand hat, soll die Zahl des Tieres ausrechnen, denn es ist die Zahl eines Menschen, und seine Zahl ist sechshundertsechsundsechzig*“ (*Offenbarung* 13:18). Der Vers davor nennt sie „*die Zahl seines Namens*“. Der Text verrät diesen Namen nicht.
 
 ## Woher wir das wissen
 

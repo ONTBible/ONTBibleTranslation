@@ -10,13 +10,13 @@
 
 ### He is here
 
-“*Your brother* hēkei”, a servant says to the elder son, who is coming in from the fields (*Luke* 15:27). He is not on his way: he has arrived, he is in the house. (*hēkō* / ἥκω) has the form of a present and the meaning of something done. ==It is “I have come, and here I am”.==
+“*Your brother* hēkei”, [[Le-serviteur-qui-parle-au-fils-aine|a servant]] says to [[Le-fils-aine-qui-ne-veut-pas-entrer|the elder son]], who is coming in from the fields (*Luke* 15:27). He is not on his way: he has arrived, he is in the house. (*hēkō* / ἥκω) has the form of a present and the meaning of something done. ==It is “I have come, and here I am”.==
 
 English needs two verbs, “to come” and “to be here”. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says of a crowd that has nothing left to eat: “*some of them* hēkasin *from far away*” (*Mark* 8:3). They have made the journey, and they are here.
 
 ### The hour too
 
-A moment can *hēkein*. To his mother, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers: “*my hour does not* hēkei *yet*” (*John* 2:4). In the future tense, the verb announces what will be here one day. “*Many* hēxousin *from the east and the west*” to stretch out at table with [[ʾAvraham|ʾAvřāhām]] (*Matthew* 8:11). The servant's master “hēxei *on a day when he does not expect it*” (*Luke* 12:46).
+A moment can *hēkein*. To his mother, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers: “*my hour does not* hēkei *yet*” (*John* 2:4). In the future tense, the verb announces what will be here one day. “*Many* hēxousin *from the east and the west*” to stretch out at table with [[ʾAvraham|ʾAvřāhām]] (*Matthew* 8:11). [[Le-serviteur-sage-ou-mauvais|The servant]]'s master “hēxei *on a day when he does not expect it*” (*Luke* 12:46).
 
 ### The Hebrew underneath
 

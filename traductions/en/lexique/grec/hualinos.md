@@ -14,7 +14,7 @@ Before a throne, “*something like a sea* hualinē, *similar to crystal*” (*R
 
 The text says “*like* a sea”. It is comparing, and the crystal adds the transparency.
 
-A similar sea comes back later, with something else in it: “*something like a sea* hualinēn *mixed with fire*” (*Revelation* 15:2). Those who have defeated the beast stand there, with lyres. Are they on the sea or beside it? The little Greek preposition, *epi*, allows both.
+A similar sea comes back later, with something else in it: “*something like a sea* hualinēn *mixed with fire*” (*Revelation* 15:2). Those who have defeated [[Le-huitieme-roi-de-la-vision|the beast]] stand there, with lyres. Are they on the sea or beside it? The little Greek preposition, *epi*, allows both.
 
 ## How we know this
 

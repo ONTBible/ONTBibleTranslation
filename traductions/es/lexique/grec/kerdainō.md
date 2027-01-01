@@ -10,7 +10,7 @@
 
 ### Sacar provecho
 
-Unos comerciantes hablan de sus proyectos: «*Hoy o mañana iremos a tal ciudad, pasaremos allí un año, haremos negocios y* kerdēsomen» (*Santiago* 4:13). (*Kerdainō* / κερδαίνω) es ganar, como se gana en una tienda. El esclavo que recibió cinco talentos «ekerdēsen *otros cinco*» (*Mateo* 25:16).
+Unos comerciantes hablan de sus proyectos: «*Hoy o mañana iremos a tal ciudad, pasaremos allí un año, haremos negocios y* kerdēsomen» (*Santiago* 4:13). (*Kerdainō* / κερδαίνω) es ganar, como se gana en una tienda. [[Le-serviteur-aux-cinq-talents|El esclavo que recibió cinco talentos]] «ekerdēsen *otros cinco*» (*Mateo* 25:16).
 
 El contrario es *zēmioō*, sufrir una pérdida. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pone las dos columnas frente a frente: ¿de qué le sirve a un hombre *kerdēsai* el mundo entero, si pierde su **nèfèsh** (*Marcos* 8:36)?
 

@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A king has canceled an enormous debt that his servant owed him. That servant then refuses to give more time to a fellow servant who owes him very little. The master is angry, and “*handed him over to the* basanistais, *until he had paid back all that he owed*” (*Matthew* 18:34).
+[[Le-roi-qui-regle-ses-comptes|A king]] has canceled an enormous debt that [[Le-serviteur-sans-pitie|his servant]] owed him. That servant then refuses to give more time to [[Le-compagnon-qui-doit-cent-deniers|a fellow servant]] who owes him very little. The master is angry, and “*handed him over to the* basanistais, *until he had paid back all that he owed*” (*Matthew* 18:34).
 
 Among the Greeks, the (*basanistēs* / βασανιστής) is the man who questions people under torture. Here the dictionaries give the meaning “jailer”. But “jailer” wipes out ==the pain that the word contains==.
 

@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-La jornada de trabajo se acaba. El dueño de una viña sale una vez más y encuentra a unos hombres de pie, sin trabajo. Es «*hacia la* hendekatēn» (*Mateo* 20:6), la hora undécima: (*hendekatos* / ἑνδέκατος) significa «undécimo». La propia parábola mide el retraso: esos hombres solo trabajaron una hora (*Mateo* 20:12). Al atardecer, «*recibieron cada uno un denario*» (*Mateo* 20:9), lo mismo que los de la mañana.
+La jornada de trabajo se acaba. [[Le-maitre-de-la-vigne-aux-ouvriers|El dueño de una viña]] sale una vez más y encuentra a unos hombres de pie, sin trabajo. Es «*hacia la* hendekatēn» (*Mateo* 20:6), la hora undécima: (*hendekatos* / ἑνδέκατος) significa «undécimo». La propia parábola mide el retraso: esos hombres solo trabajaron una hora (*Mateo* 20:12). Al atardecer, «*recibieron cada uno un denario*» (*Mateo* 20:9), lo mismo que los de la mañana.
 
 De ahí le viene al francés una expresión para los que llegan al final: «los obreros de la hora undécima».
 

@@ -13,7 +13,7 @@ Draußen wartet das Volk. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ist ins 
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben neun von elf Stellen (*ʾāḥař* / אָחַר | *khronizō* / χρονίζω) wieder, „zögern, ausbleiben“.
 
-An allen fünf Stellen wird jemand erwartet. Ein schlechter Knecht sagt sich: „*Mein Herr* khronizei“ (*Matthäus* 24:48), und er fängt an, seine Mitknechte zu schlagen. Junge Frauen warten auf den Bräutigam. „*Als der Bräutigam* khronizontos, *nickten alle ein und schliefen*“ (*Matthäus* 25:5).
+An allen fünf Stellen wird jemand erwartet. [[Le-serviteur-sage-ou-mauvais|Ein schlechter Knecht]] sagt sich: „*Mein Herr* khronizei“ (*Matthäus* 24:48), und er fängt an, seine Mitknechte zu schlagen. Junge Frauen warten auf [[L-epoux-des-dix-jeunes-filles|den Bräutigam]]. „*Als der Bräutigam* khronizontos, *nickten alle ein und schliefen*“ (*Matthäus* 25:5).
 
 Der Brief an die Hebräer greift Worte von [[Ḥavaqquq|Ḥăvaqqūq]] auf: „*Der kommen soll, wird kommen, und er wird nicht* khronisei“ (*Hebräer* 10:37). Im Hebräischen geht es zunächst um eine Vision, die nicht auf sich warten lassen wird (*Habakuk* 2:3).
 

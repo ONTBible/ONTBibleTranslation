@@ -16,7 +16,7 @@ By the sea, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says it to two brothers who are c
 
 [[La-Samaritaine|The woman at the well]] says it to the people of her town: “Deute, *see a man who told me everything I have done*” (*John* 4:29).
 
-The word has nothing tender about it in itself. The tenants in the parable, seeing the heir arrive, say to each other: “deute, *let us kill him*” (*Mark* 12:7). And a **malʾākh** standing in the sun calls the birds this way to a feast (*Revelation* 19:17).
+The word has nothing tender about it in itself. The tenants in the parable, seeing [[Le-fils-du-maitre-de-la-vigne|the heir]] arrive, say to each other: “deute, *let us kill him*” (*Mark* 12:7). And a **malʾākh** standing in the sun calls the birds this way to a feast (*Revelation* 19:17).
 
 ### Hebrew says “go”
 

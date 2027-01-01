@@ -11,7 +11,7 @@
 
 ### A single one, out of many
 
-A woman has ten drachmas and loses “mian”. She lights a lamp, sweeps the house and searches carefully until she finds it (*Luke* 15:8). The number “one” is (*heis* / εἷς) in the masculine, *mia* in the feminine, *hen* for a thing. The three forms do not look much alike, but they are the same word.
+[[La-femme-aux-dix-drachmes|A woman]] has ten drachmas and loses “mian”. She lights a lamp, sweeps the house and searches carefully until she finds it (*Luke* 15:8). The number “one” is (*heis* / εἷς) in the masculine, *mia* in the feminine, *hen* for a thing. The three forms do not look much alike, but they are the same word.
 
 It counts, and it singles out. “hen *iota or* mia *stroke of a letter will not pass from the* Tōřāh” (*Matthew* 5:18). With a negative, it closes every way out: “*There is no* **tsaddīq**, *not even* heis” (*Romans* 3:10).
 

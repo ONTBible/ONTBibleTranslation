@@ -12,7 +12,7 @@
 
 Wool that is still greasy, wheat that has not been winnowed, a coin of bad metal: the Greeks call them (*ruparos* / ῥυπαρός). It is what is dirty, or mixed with something that ought to be taken out.
 
-The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagines two men coming into the assembly. One has gold rings and splendid clothing. The other is “*a poor man in* ruparos *clothing*” (*James* 2:2). The first is offered a good seat. The other is told: “*You, stand* […]” (2:3). ==The dirt is on the clothes, and it is the man who is judged.==
+The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagines two men coming into the assembly. [[L-homme-a-l-anneau-d-or|One]] has gold rings and splendid clothing. [[Le-pauvre-qu-on-laisse-debout|The other]] is “*a poor man in* ruparos *clothing*” (*James* 2:2). The first is offered a good seat. The other is told: “*You, stand* […]” (2:3). ==The dirt is on the clothes, and it is the man who is judged.==
 
 The Septuagint used this word for the dirty clothes of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], the **kohén gādōl**, which are ordered off him in a vision of [[Zekharyah-le-naviʾ|ZəkhařYāh]] (*Zechariah* 3:4).
 

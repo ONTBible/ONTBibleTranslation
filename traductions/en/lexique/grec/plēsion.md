@@ -21,7 +21,7 @@ In *Song of Songs*, it is even a lover's word. Nine times, *plēsion* stands the
 
 ### The question turned around
 
-A man who knows the *Tōřāh* well asks [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*And who is my* plēsion?” (*Luke* 10:29). He wants to know who the commandment applies to. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells the story of the wounded man whom two passersby avoid and a third takes care of, and then he asks: “*Which of these three seems to you to have become the* plēsion *of the man who had fallen into the hands of the robbers?*” (10:36). ==The word has moved from the wounded man to the one who stops.==
+A man who knows the *Tōřāh* well asks [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*And who is my* plēsion?” (*Luke* 10:29). He wants to know who the commandment applies to. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells the story of the [[L-homme-blesse-sur-la-route-de-Yeriḥo|wounded man]] whom two passersby avoid and [[Le-Samaritain-qui-s-arrete|a third]] takes care of, and then he asks: “*Which of these three seems to you to have become the* plēsion *of the man who had fallen into the hands of the robbers?*” (10:36). ==The word has moved from the wounded man to the one who stops.==
 
 ## How we know this
 

@@ -15,7 +15,7 @@ Bei den Griechen kann der Blick schnell sein, nur ein kurzes Hinschauen. Er kann
 
 Am Grab geht er von draußen nach drinnen. Der Jünger, der zuerst ankommt, „parakupsas, *sieht die Leinenbinden daliegen; doch er ging nicht hinein*“ (*Johannes* 20:5). [[Miryam-de-Migdal|Miřyām von Migdāl]] macht dieselbe Bewegung, während sie weint (*Johannes* 20:11).
 
-Zwei Briefe nehmen das Bild für eine andere Art zu schauen. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] spricht von dem, der sich über „*das vollkommene Gesetz, das der Freiheit*“ gebeugt hat (*Jakobus* 1:25). Er stellt ihn dem Mann gegenüber, der sich im Spiegel sieht, weggeht und vergisst. Und der erste Brief von [[Kefaʾ|Kéfāʾ]] erwähnt verkündete Dinge, „*in die* **malʾākhīm** parakupsai *möchten*“ (*1. Petrus* 1:12).
+Zwei Briefe nehmen das Bild für eine andere Art zu schauen. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] spricht von dem, der sich über „*das vollkommene Gesetz, das der Freiheit*“ gebeugt hat (*Jakobus* 1:25). Er stellt ihn [[L-homme-au-miroir|dem Mann]] gegenüber, der sich im Spiegel sieht, weggeht und vergisst. Und der erste Brief von [[Kefaʾ|Kéfāʾ]] erwähnt verkündete Dinge, „*in die* **malʾākhīm** parakupsai *möchten*“ (*1. Petrus* 1:12).
 
 ## Woher wir das wissen
 

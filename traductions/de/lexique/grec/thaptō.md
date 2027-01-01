@@ -20,7 +20,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 
 
 ### Drei Verben
 
-Ein Reicher stirbt „*und* etafē“ (*Lukas* 16:22). Von dem Armen in derselben Erzählung wird kein Begräbnis berichtet: Er wird von **malʾākhīm** fortgetragen.
+[[Le-riche-a-la-porte-d-ʾElʿazar|Ein Reicher]] stirbt „*und* etafē“ (*Lukas* 16:22). Von dem Armen in derselben Erzählung wird kein Begräbnis berichtet: Er wird von **malʾākhīm** fortgetragen.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] gibt weiter, was er selbst über den Gesalbten empfangen hat: Er ist gestorben, „*und* etafē, *und er ist am dritten Tag aufgerichtet worden*“ (*1. Korinther* 15:4). ==Das Begräbnis hat seinen Platz in der Aufzählung.==
 

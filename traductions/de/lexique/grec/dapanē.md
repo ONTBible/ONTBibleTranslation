@@ -8,7 +8,7 @@
 
 Was eine Sache kostet, das Geld, das man hineinstecken muss: (*dapanē* / δαπάνη). Die Griechen sprachen davon, wenn es um Pferde ging, und manchmal reichte das Wort bis zur Verschwendung.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht zu denen, die ihm folgen wollen: „*Wer von euch, der einen Turm bauen will, setzt sich nicht zuerst hin und berechnet die* dapanēn, *ob er genug hat, um ihn fertigzustellen?*“ (*Lukas* 14:28). ==Sich hinsetzen, dann rechnen.== Wer nur das Fundament gelegt hat, über den lachen alle, die es sehen (*Lukas* 14:29).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht zu denen, die ihm folgen wollen: „*Wer von euch, der einen Turm bauen will, setzt sich nicht zuerst hin und berechnet die* dapanēn, *ob er genug hat, um ihn fertigzustellen?*“ (*Lukas* 14:28). ==Sich hinsetzen, dann rechnen.== [[L-homme-qui-batit-une-tour|Wer nur das Fundament gelegt hat]], über den lachen alle, die es sehen (*Lukas* 14:29).
 
 ## Woher wir das wissen
 

@@ -12,7 +12,7 @@
 
 ### Lo que se abre y se cierra
 
-«*La* thura *ya está cerrada, y mis niños están en la cama conmigo*», responde un hombre al que molestan de noche (*Lucas* 11:7). La (*thura* / θύρα) es la puerta de una casa, de una habitación, de una cárcel, de una tumba.
+«*La* thura *ya está cerrada, y mis niños están en la cama conmigo*», responde [[L-ami-deja-couche|un hombre al que molestan de noche]] (*Lucas* 11:7). La (*thura* / θύρα) es la puerta de una casa, de una habitación, de una cárcel, de una tumba.
 
 ### El hueco y la hoja
 

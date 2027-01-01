@@ -11,7 +11,7 @@
 
 ### Seed and children
 
-A man sows “*good* sperma *in his field*” (*Matthew* 13:24). (*sperma* / σπέρμα) is what you sow, from the verb *speirō*. Greek uses it for grain, for a man's seed, and also for those who are born from it, the descendants.
+[[Le-maitre-du-champ-aux-ivraies|A man]] sows “*good* sperma *in his field*” (*Matthew* 13:24). (*sperma* / σπέρμα) is what you sow, from the verb *speirō*. Greek uses it for grain, for a man's seed, and also for those who are born from it, the descendants.
 
 ### The word of the promise
 

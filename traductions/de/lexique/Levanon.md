@@ -18,7 +18,7 @@ Auch [[Moshèh]] sieht ihn aus der Ferne. Am Ende seines Lebens fleht er, man m�
 
 ## Bäume, die gerade aufragen
 
-Der Ölbaum und der Feigenbaum geben Öl, Früchte, Schatten. Für einen langen Balken braucht man einen anderen Baum. An den Hängen des Ləvānōn können die Zedern vierzig Meter hoch werden. Ihr Holz ist fest, und es duftet: Der Geliebte im *Hohelied* sagt, dass die Kleider seiner Braut „*den Duft des Ləvānōn*“ haben (*Hoheslied* 4:11).
+Der Ölbaum und der Feigenbaum geben Öl, Früchte, Schatten. Für einen langen Balken braucht man einen anderen Baum. An den Hängen des Ləvānōn können die Zedern vierzig Meter hoch werden. Ihr Holz ist fest, und es duftet: [[Le-bien-aime-du-Cantique|Der Geliebte]] im *Hohelied* sagt, dass die Kleider [[La-Shulammit|seiner Braut]] „*den Duft des Ləvānōn*“ haben (*Hoheslied* 4:11).
 
 Der ganze Orient wollte sie haben. Schiffe brachten sie nach [[Mitsrayim|Mitsřayim]]. Könige von Assyrien erzählen, dass sie selbst hinaufgestiegen sind, um welche für ihre Tempel zu fällen.
 

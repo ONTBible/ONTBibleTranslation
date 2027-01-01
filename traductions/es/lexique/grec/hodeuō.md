@@ -10,7 +10,7 @@
 
 Ir de camino: (*hodeuō* / ὁδεύω) viene de *hodos*, el camino. El verbo dice que uno viaja.
 
-Aparece una sola vez. Un hombre yace medio muerto. Pasa un **kohén**, luego un hombre de [[Lewi|Léwī]]. «*Pero un hombre de* [[Shomron|Shoməřōn]], hodeuōn, *llegó cerca de él, lo vio, y se le conmovieron las entrañas*» (*Lucas* 10:33). El relato dice del **kohén** que bajaba por ese camino, y del segundo que llegó a ese lugar. ==Solo del hombre de [[Shomron|Shoməřōn]] dice este verbo: iba de viaje.==
+Aparece una sola vez. [[L-homme-blesse-sur-la-route-de-Yeriḥo|Un hombre]] yace medio muerto. Pasa un **kohén**, luego [[Le-Lewi-qui-passe-de-l-autre-cote|un hombre]] de [[Lewi|Léwī]]. «*Pero un hombre de* [[Shomron|Shoməřōn]], hodeuōn, *llegó cerca de él, lo vio, y se le conmovieron las entrañas*» (*Lucas* 10:33). El relato dice del **kohén** que bajaba por ese camino, y del segundo que llegó a ese lugar. ==Solo del [[Le-Samaritain-qui-s-arrete|hombre]] de [[Shomron|Shoməřōn]] dice este verbo: iba de viaje.==
 
 ## Cómo lo sabemos
 

@@ -23,7 +23,7 @@ Acechan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] para saber «*si lo* therapeusei *e
 
 ### La herida de la bestia
 
-Una herida también puede cerrarse. El *Apocalipsis* muestra una bestia con una cabeza que parecía herida de muerte, «*y la herida de su muerte* etherapeuthē» (*Apocalipsis* 13:3).
+Una herida también puede cerrarse. El *Apocalipsis* muestra [[Le-huitieme-roi-de-la-vision|una bestia]] con una cabeza que parecía herida de muerte, «*y la herida de su muerte* etherapeuthē» (*Apocalipsis* 13:3).
 
 ## Cómo lo sabemos
 

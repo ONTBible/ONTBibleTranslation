@@ -22,7 +22,7 @@ La primera carta de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] elige este verbo p
 
 El Apocalipsis tiene ocho de los diez usos. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] ve allí «*un cordero de pie, como* esfagmenon» (*Apocalipsis* 5:6). Un animal degollado cae; este se mantiene en pie. Un canto le dice: «esfagēs, *y compraste para* **ʾĔlohīm**, *con tu sangre*», a gente de toda tribu (*Apocalipsis* 5:9). *Esfagēs*: fuiste degollado.
 
-Más adelante, una bestia sube del mar. Una de sus cabezas está «*como* esfagmenēn *de muerte*», y su herida se cura (*Apocalipsis* 13:3). El griego retoma las palabras empleadas para el cordero, «como degollado».
+Más adelante, [[Le-huitieme-roi-de-la-vision|una bestia]] sube del mar. Una de sus cabezas está «*como* esfagmenēn *de muerte*», y su herida se cura (*Apocalipsis* 13:3). El griego retoma las palabras empleadas para el cordero, «como degollado».
 
 El verbo sirve por último para aquellos a quienes matan: bajo el altar, las **nèfèsh** «*de los* esfagmenōn *a causa de la palabra* de **ʾĔlohīm**» (*Apocalipsis* 6:9).
 

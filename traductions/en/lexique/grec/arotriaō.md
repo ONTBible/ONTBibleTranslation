@@ -12,7 +12,7 @@ To open the earth with a plow: (*arotriaō* / ἀροτριάω), to plow. The v
 
 The Septuagint, the Greek translation of the Hebrew Bible, put it into the rule that forbids plowing with an ox and a donkey together (*Deuteronomy* 22:10). The Hebrew there has *ḥāřash*. There are only five uses to compare, four of them for this verb.
 
-In the New Testament, it is the work of a slave, who comes in from the field and does not sit down to eat first (*Luke* 17:7). [[Shaʾul-de-Tarsos|Shāʾūl]], for his part, has just quoted the *Tōřāh* on the ox that treads out the grain, which must not be muzzled. He reads in it a word for those who bring the announcement: “*it is in hope that the one who plows ought to* arotrian” (*1 Corinthians* 9:10). The one who threshes the grain, he adds, hopes to have his share of it.
+In the New Testament, it is the work of [[Le-serviteur-revenu-des-champs|a slave]], who comes in from the field and does not sit down to eat first (*Luke* 17:7). [[Shaʾul-de-Tarsos|Shāʾūl]], for his part, has just quoted the *Tōřāh* on the ox that treads out the grain, which must not be muzzled. He reads in it a word for those who bring the announcement: “*it is in hope that the one who plows ought to* arotrian” (*1 Corinthians* 9:10). The one who threshes the grain, he adds, hopes to have his share of it.
 
 ## How we know this
 

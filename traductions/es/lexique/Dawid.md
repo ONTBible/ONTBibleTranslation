@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Dāwid* / דָּוִד) — «David» en las Biblias en español. Sus tres consonantes son las de *dōd* (*dōd* / דּוֹד), ==el amado==. Es la palabra del Cantar: «*mi amado es mío y yo soy suya, el que apacienta entre los lirios*» — *dōdī lī wa-ʾănī lō* (*Cantar de los Cantares* 2:16). La misma palabra dice también, más sencillamente, ==el tío==: es el *dōd* de [[Shaʾul-fils-de-Qish|Shāʾūl]] quien le pregunta adónde ha ido (*1 Samuel* 10:14).
+(*Dāwid* / דָּוִד) — «David» en las Biblias en español. Sus tres consonantes son las de *dōd* (*dōd* / דּוֹד), ==el amado==. Es la palabra del Cantar: «[[Le-bien-aime-du-Cantique|mi amado]] *es mío y yo soy suya, el que apacienta entre los lirios*» — *dōdī lī wa-ʾănī lō* (*Cantar de los Cantares* 2:16). La misma palabra dice también, más sencillamente, ==el tío==: es el *dōd* de [[Shaʾul-fils-de-Qish|Shāʾūl]] quien le pregunta adónde ha ido (*1 Samuel* 10:14).
 
 ==El texto no explica este nombre.== Cuenta por qué se llamó así a [[Moshèh]], [[Yitsḥāq]] o [[Shelomoh|Shəlomoh]]; de este, no dice nada. Cuando lo encontramos ya tiene nombre, el último de los hijos, con los animales. El vínculo con *dōd* es verosímil, y sigue siendo discutido; el texto no lo hace.
 
@@ -45,7 +45,7 @@ Luego le da la vuelta a la frase. No es Dāwid quien hará una casa a **YHWH**: 
 
 ## En qué se convierte la casa
 
-El pastor toma a la **ʾishshāh** de otro, [[Bat-Shevaʿ|Bath-Shèvaʿ]], y hace matar a su marido. [[Natan-le-naviʾ|Nāthān]] viene a contarle ==una historia de ovejas==: un pobre tenía una sola cordera, que comía de su pan y dormía contra él, y el rico se la quitó (*2 Samuel* 12:3). Dāwid se enfurece contra el rico. [[Natan-le-naviʾ|Nāthān]] le dice: «*El **ʾīsh** eres tú*» (12:7).
+El pastor toma a la **ʾishshāh** de otro, [[Bat-Shevaʿ|Bath-Shèvaʿ]], y hace matar a su marido. [[Natan-le-naviʾ|Nāthān]] viene a contarle ==una historia de ovejas==: [[Le-pauvre-de-Natan|un pobre]] tenía una sola cordera, que comía de su pan y dormía contra él, y [[Le-riche-de-Natan|el rico]] se la quitó (*2 Samuel* 12:3). Dāwid se enfurece contra el rico. [[Natan-le-naviʾ|Nāthān]] le dice: «*El **ʾīsh** eres tú*» (12:7).
 
 Él no se defiende: *ḥātāʾthī la-YHWH* (*ḥātāʾthī la-YHWH* / חָטָאתִי לַיהוָה) — ==he errado el blanco ante **YHWH**==, el verbo **ḥātāʾ** (12:13). El resto del libro es la historia de su casa que se desgarra — [[ʾAvshālōm]], después [[ʾĂdoniYYāh]]. Muere viejo, y es sepultado en la ciudad de Dāwid (*1 Reyes* 2:10). Su hijo [[Shelomoh|Shəlomoh]] construirá la casa que él no construyó.
 

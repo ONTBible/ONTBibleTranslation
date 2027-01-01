@@ -10,7 +10,7 @@
 
 ### La mano que se cierra
 
-La fiebre tiene a una mujer en cama. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la levanta, «kratēsas *su mano*» (*Marcos* 1:31). Un servidor al que le deben dinero atrapa a su compañero: «kratēsas *a él, lo estrangulaba*» (*Mateo* 18:28). El mismo verbo, (*krateō* / κρατέω), dice los dos gestos: agarrar y sujetar. Viene de *kratos*, la fuerza. Entre los griegos significa sobre todo dominar, imponerse.
+La fiebre tiene a una mujer en cama. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la levanta, «kratēsas *su mano*» (*Marcos* 1:31). [[Le-serviteur-sans-pitie|Un servidor al que le deben dinero]] atrapa a [[Le-compagnon-qui-doit-cent-deniers|su compañero]]: «kratēsas *a él, lo estrangulaba*» (*Mateo* 18:28). El mismo verbo, (*krateō* / κρατέω), dice los dos gestos: agarrar y sujetar. Viene de *kratos*, la fuerza. Entre los griegos significa sobre todo dominar, imponerse.
 
 Es también la palabra del arresto. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] da su señal: «kratēsate-*lo*» (*Mateo* 26:48).
 

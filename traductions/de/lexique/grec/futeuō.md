@@ -16,7 +16,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, nimmt es f
 
 ### Der Weinberg
 
-Ein Mann „efuteusen *einen Weinberg*“, umgab ihn mit einem Zaun, grub darin eine Kelter und baute einen Turm (*Markus* 12:1). [[Yeshaʿyahu|YəshaʿYāhū]] hatte einen Weinberg besungen, der genauso gepflanzt war, mit seinem Turm und seiner Kelter (*Jesaja* 5:2). Wer pflanzt, wartet auf Frucht: Ein anderer Mann sucht welche an seinem Feigenbaum, der in seinem Weinberg gepflanzt ist, und findet keine (*Lukas* 13:6).
+[[Le-maitre-de-la-vigne-louee|Ein Mann]] „efuteusen *einen Weinberg*“, umgab ihn mit einem Zaun, grub darin eine Kelter und baute einen Turm (*Markus* 12:1). [[Yeshaʿyahu|YəshaʿYāhū]] hatte einen Weinberg besungen, der genauso gepflanzt war, mit seinem Turm und seiner Kelter (*Jesaja* 5:2). Wer pflanzt, wartet auf Frucht: [[Le-proprietaire-du-figuier|Ein anderer Mann]] sucht welche an seinem Feigenbaum, der in seinem Weinberg gepflanzt ist, und findet keine (*Lukas* 13:6).
 
 ### Der eine pflanzt, der andere gießt
 

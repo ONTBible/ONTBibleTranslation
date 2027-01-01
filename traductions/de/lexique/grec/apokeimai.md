@@ -8,7 +8,7 @@
 
 Im Haus liegt Geld, für später. Es ist da, und niemand rührt es an. Das Griechische sagt, es ist (*apokeimai* / ἀπόκειμαι): beiseitegelegt, als Vorrat aufgehoben.
 
-Ein Sklave gibt seinem Herrn die Summe zurück, die er bekommen hat: „*Hier ist deine Mine, die ich* apokeimenēn *in einem Tuch aufbewahrt habe*“ (*Lukas* 19:20). Die Mine ist ein Geldbetrag, und er hat nichts damit gemacht.
+[[Le-serviteur-a-la-mine-dans-un-linge|Ein Sklave]] gibt [[L-homme-bien-ne-qui-va-chercher-un-royaume|seinem Herrn]] die Summe zurück, die er bekommen hat: „*Hier ist deine Mine, die ich* apokeimenēn *in einem Tuch aufbewahrt habe*“ (*Lukas* 19:20). Die Mine ist ein Geldbetrag, und er hat nichts damit gemacht.
 
 Was aufgehoben ist, kann jemandem versprochen sein. So die Hoffnung, „*die für euch* apokeimenēn *in den* **shāmayim**“ (*Kolosser* 1:5). Und so auch am Ende des Laufs: „*Von jetzt an* apokeitai *für mich der Kranz der* **tsədāqāh**“ (*2. Timotheus* 4:8).
 

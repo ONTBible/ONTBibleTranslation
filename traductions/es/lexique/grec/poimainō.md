@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-Un servidor vuelve del campo. Estaba arando, o bien cuidaba los animales: *poimainonta* (*Lucas* 17:7). (*poimainō* / ποιμαίνω) es hacer todo el trabajo del pastor, el *poimēn*: llevar a los animales y velar por ellos. Su vecino *boskō* solo habla de dar de comer. Una pregunta recuerda que el pastor vive de eso: «*¿Quién* poimainei *un rebaño y no se alimenta de la leche del rebaño?*» (*1 Corintios* 9:7).
+[[Le-serviteur-revenu-des-champs|Un servidor]] vuelve del campo. Estaba arando, o bien cuidaba los animales: *poimainonta* (*Lucas* 17:7). (*poimainō* / ποιμαίνω) es hacer todo el trabajo del pastor, el *poimēn*: llevar a los animales y velar por ellos. Su vecino *boskō* solo habla de dar de comer. Una pregunta recuerda que el pastor vive de eso: «*¿Quién* poimainei *un rebaño y no se alimenta de la leche del rebaño?*» (*1 Corintios* 9:7).
 
 ### Gobernar
 

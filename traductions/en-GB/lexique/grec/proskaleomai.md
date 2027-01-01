@@ -11,7 +11,7 @@
 
 ### To have someone come to you
 
-A master sends for his servant, and the servant has to answer for what he has done (*Matthew* 18:32). To call someone to you is (*proskaleomai* / προσκαλέομαι), from *pros*, “towards”, and *kaleō*, “to call”. The form of the verb shows that the one who calls does it for himself. Among the Greeks, you call someone to your aid this way, and an accuser summons his opponent before the court.
+[[Le-roi-qui-regle-ses-comptes|A master]] sends for [[Le-serviteur-sans-pitie|his servant]], and the servant has to answer for what he has done (*Matthew* 18:32). To call someone to you is (*proskaleomai* / προσκαλέομαι), from *pros*, “towards”, and *kaleō*, “to call”. The form of the verb shows that the one who calls does it for himself. Among the Greeks, you call someone to your aid this way, and an accuser summons his opponent before the court.
 
 ### The Twelve, the crowd, the elders
 

@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre de alto rango se va lejos. Les deja a diez esclavos una suma de dinero, con una orden: *pragmateusasthe*, «hagan negocios». A su regreso los llama «*para saber qué habían* diepragmateusanto» (*Lucas* 19:15).
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Un hombre de alto rango]] se va lejos. Les deja a diez esclavos una suma de dinero, con una orden: *pragmateusasthe*, «hagan negocios». A su regreso los llama «*para saber qué habían* diepragmateusanto» (*Lucas* 19:15).
 
 Es casi el mismo verbo, con *dia* delante: (*diapragmateuomai* / διαπραγματεύομαι). Ese pequeño añadido ==lleva la acción hasta el final==. El primer verbo decía que comerciaran; el segundo pregunta qué ha dado el comercio. El primer esclavo responde con una cifra: una mina, que es una suma de dinero, ha producido diez.
 

@@ -11,7 +11,7 @@
 
 ### Tres panes en plena noche
 
-«*Amigo, préstame* treis *panes*» (*Lucas* 11:5). Al hombre que habla acaba de llegarle un viajero a casa, y no tiene nada que servirle. Tres se dice (*treis* / τρεῖς), y *tria* ante los nombres neutros, una tercera clase de nombres además del masculino y el femenino.
+«*Amigo, préstame* treis *panes*» (*Lucas* 11:5). Al [[L-ami-qui-demande-trois-pains|hombre que habla]] acaba de llegarle [[L-ami-arrive-de-voyage|un viajero]] a casa, y no tiene nada que servirle. Tres se dice (*treis* / τρεῖς), y *tria* ante los nombres neutros, una tercera clase de nombres además del masculino y el femenino.
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra corresponde a (*shālosh* / שָׁלֹשׁ | *treis* / τρεῖς), «tres», 246 de las 263 veces.
 

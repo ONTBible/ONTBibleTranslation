@@ -23,7 +23,7 @@ In the plural, it can also mean “to one another”. Some women are walking tow
 
 ### To oneself, by oneself
 
-Some of its turns of phrase are close to ours. The son who went far away, starving, “*having come to* heauton” (*Luke* 15:17), thinks of the bread in his father's house. In [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] is allowed to stay “kath' heauton”, by himself, with a soldier guarding him (*Acts of the Apostles* 28:16).
+Some of its turns of phrase are close to ours. [[Le-fils-qui-part-au-loin|The son]] who went far away, starving, “*having come to* heauton” (*Luke* 15:17), thinks of the bread in his father's house. In [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] is allowed to stay “kath' heauton”, by himself, with a soldier guarding him (*Acts of the Apostles* 28:16).
 
 In front of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] on the cross, the chief **kohănīm** mock: “*He saved others,* heauton *he cannot save*” (*Mark* 15:31). The mockery hangs on this word, set opposite the “others”. The letter to the Philippians also puts it before the verb, about the Anointed One: “heauton *he emptied*” (*Philippians* 2:7).
 

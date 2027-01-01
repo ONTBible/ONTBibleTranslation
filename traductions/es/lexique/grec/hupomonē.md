@@ -23,7 +23,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, la emplea poco: solo 
 
 ### El tiempo del grano
 
-En la parábola del sembrador, la tierra buena son los que oyeron la palabra, la retienen «*y dan fruto en* hupomonē» (*Lucas* 8:15). En esa frase no se nombra ninguna prueba. Hay que aguantar el tiempo que tarde en venir el fruto.
+En la parábola del [[Le-semeur|sembrador]], la tierra buena son los que oyeron la palabra, la retienen «*y dan fruto en* hupomonē» (*Lucas* 8:15). En esa frase no se nombra ninguna prueba. Hay que aguantar el tiempo que tarde en venir el fruto.
 
 ## Cómo lo sabemos
 

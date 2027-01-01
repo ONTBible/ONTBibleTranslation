@@ -17,7 +17,7 @@ In hunting, the (*diōgmos* / διωγμός) is the chase: someone runs ahead, 
 
 ### Together with distress
 
-Four times out of ten, the word comes with *thlipsis*, distress, what presses in on you. In the parable of the sower, the man without roots holds out for a while. “*Let distress come, or a* diōgmou *because of the word, and at once he stumbles*” (*Matthew* 13:21).
+Four times out of ten, the word comes with *thlipsis*, distress, what presses in on you. In the parable of the [[Le-semeur|sower]], the man without roots holds out for a while. “*Let distress come, or a* diōgmou *because of the word, and at once he stumbles*” (*Matthew* 13:21).
 
 *Mark* 10:30 slips it into a promise. Whoever has left house, family or fields because of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and the good news will receive a hundred times more, starting now, “*with* diōgmōn”.
 

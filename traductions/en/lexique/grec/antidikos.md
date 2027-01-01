@@ -12,7 +12,7 @@ Two men are walking toward the judge. They are at law with each other. Each is t
 
 “*Come to terms quickly with your* antidikō, *while you are with him on the road*” (*Matthew* 5:25). After that, it will be the judge, the guard and prison. *Luke* has a very similar saying (*Luke* 12:58).
 
-In *Luke* again, a widow comes to a judge: “*Give me justice against my* antidikou” (*Luke* 18:3).
+In *Luke* again, [[La-veuve-qui-insiste|a widow]] comes to [[Le-juge-sans-crainte|a judge]]: “*Give me justice against my* antidikou” (*Luke* 18:3).
 
 The letter of [[Kefaʾ|Kéfāʾ]] may keep this flavor of the courtroom: “*your* antidikos, *the* diabolos, *prowls like a roaring lion, looking for someone to swallow*” (*1 Peter* 5:8). *Diabolos* means “the accuser”. But *antidikos* is also used of an opponent in general, and the lion is not a picture from a trial.
 

@@ -10,7 +10,7 @@
 
 To be on the road: (*hodeuō* / ὁδεύω) comes from *hodos*, the way. The verb says that someone is traveling.
 
-It appears only once. A man is lying there, half dead. A **kohén** passes, then a man of [[Lewi|Léwī]]. “*But a man of* [[Shomron|Shoməřōn]], hodeuōn, *came near him, saw him, and was moved to his very insides*” (*Luke* 10:33). The story says of the **kohén** that he was going down by that road, and of the second man that he came to that place. ==Only of the man of [[Shomron|Shoməřōn]] does it use this verb: he was on a journey.==
+It appears only once. [[L-homme-blesse-sur-la-route-de-Yeriḥo|A man]] is lying there, half dead. A **kohén** passes, then [[Le-Lewi-qui-passe-de-l-autre-cote|a man]] of [[Lewi|Léwī]]. “*But a man of* [[Shomron|Shoməřōn]], hodeuōn, *came near him, saw him, and was moved to his very insides*” (*Luke* 10:33). The story says of the **kohén** that he was going down by that road, and of the second man that he came to that place. ==Only of [[Le-Samaritain-qui-s-arrete|the man]] of [[Shomron|Shoməřōn]] does it use this verb: he was on a journey.==
 
 ## How we know this
 

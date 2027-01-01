@@ -10,7 +10,7 @@
 
 ### Die Zahl
 
-Tausend Drachmen, tausend Reiter, tausend Tage: (*khilioi* / χίλιοι) ist die Zahl, und sie richtet sich in der Form nach dem, was sie zählt. In der Offenbarung kündigt eine Stimme an, dass ihre zwei Zeugen als **nəvīʾīm** sprechen werden, „khilias *zweihundertsechzig Tage*“ lang (*Offenbarung* 11:3).
+Tausend Drachmen, tausend Reiter, tausend Tage: (*khilioi* / χίλιοι) ist die Zahl, und sie richtet sich in der Form nach dem, was sie zählt. In der Offenbarung kündigt eine Stimme an, dass [[Les-deux-temoins-de-la-vision|ihre zwei Zeugen]] als **nəvīʾīm** sprechen werden, „khilias *zweihundertsechzig Tage*“ lang (*Offenbarung* 11:3).
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht hinter diesem Wort fast immer (*ʾèlèf* / אֶלֶף | *khilioi* / χίλιοι): an 159 von 166 verglichenen Stellen.
 

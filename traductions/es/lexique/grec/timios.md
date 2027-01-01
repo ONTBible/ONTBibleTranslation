@@ -18,7 +18,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce
 
 ### Piedras y madera
 
-En el *Apocalipsis*, cinco usos de seis hablan de piedras. Adornan a la mujer vestida de púrpura (*Apocalipsis* 17:4). Adornan también los cimientos de la ciudad que baja del **shāmayim** (*Apocalipsis* 21:19). El sexto habla de una madera *timiōtatos*, «muy preciosa», en un cargamento de mercaderes (*Apocalipsis* 18:12).
+En el *Apocalipsis*, cinco usos de seis hablan de piedras. Adornan a [[La-grande-prostituee|la mujer vestida de púrpura]] (*Apocalipsis* 17:4). Adornan también los cimientos de [[L-epouse-de-l-agneau|la ciudad]] que baja del **shāmayim** (*Apocalipsis* 21:19). El sexto habla de una madera *timiōtatos*, «muy preciosa», en un cargamento de mercaderes (*Apocalipsis* 18:12).
 
 ### Un fruto, un hombre, una sangre
 

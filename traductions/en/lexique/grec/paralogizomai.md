@@ -13,7 +13,7 @@ Someone keeps the accounts and arranges for the total to be wrong. This is one o
 
 That is just what the letter to the Colossians fears: “*I say this so that no one may* paralogizētai *you with persuasive talk*” (*Colossians* 2:4).
 
-In [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], the one who deceives and the one who is deceived are the same person: “*Become people who do the word, and not only hearers* paralogizomenoi *yourselves*” (*James* 1:22). What follows compares this hearer to a man who looks at his face in a mirror, then goes away and forgets what he was like.
+In [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], the one who deceives and the one who is deceived are the same person: “*Become people who do the word, and not only hearers* paralogizomenoi *yourselves*” (*James* 1:22). What follows compares this hearer to [[L-homme-au-miroir|a man]] who looks at his face in a mirror, then goes away and forgets what he was like.
 
 ## How we know this
 

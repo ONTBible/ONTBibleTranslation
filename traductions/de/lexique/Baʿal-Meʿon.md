@@ -24,7 +24,7 @@ Im 9. Jahrhundert vor unserer Zeitrechnung erobert [[Meshaʿ-roi-de-Moʾav|Mésh
 
 ## Wo sie zu finden ist
 
-Man erkennt sie in den Ruinen von Maʿin wieder, etwa sechs Kilometer südwestlich von Madaba. Das Dorf hat den Namen bewahrt.
+Man erkennt sie in den Ruinen von Maʿin wieder, etwa sechs Kilometer südwestlich von [[Medevaʾ|Madaba]]. Das Dorf hat den Namen bewahrt.
 
 ## Woher wir das wissen
 

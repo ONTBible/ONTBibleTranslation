@@ -14,7 +14,7 @@
 
 En Delfos, unas ciudades griegas tenían su (*thēsauros* / θησαυρός): un edificio para sus riquezas. La palabra nombra también un granero, una cámara fuerte, un cofrecito, y por último lo que hay dentro. Nuestro «tesoro» viene de ahí, pero ha conservado sobre todo el contenido.
 
-En *Mateo*, los dos se encuentran. Los visitantes venidos de Oriente abren «*sus* thēsaurous» y sacan oro, incienso y mirra (*Mateo* 2:11): son cofrecitos. Un dueño de casa saca «*de su* thēsaurou *cosas nuevas y antiguas*» (*Mateo* 13:52): es su reserva. Y el que un hombre encuentra escondido en un campo es, claro está, un tesoro (*Mateo* 13:44).
+En *Mateo*, los dos se encuentran. Los visitantes venidos de Oriente abren «*sus* thēsaurous» y sacan oro, incienso y mirra (*Mateo* 2:11): son cofrecitos. [[Le-maitre-de-maison-au-tresor|Un dueño de casa]] saca «*de su* thēsaurou *cosas nuevas y antiguas*» (*Mateo* 13:52): es su reserva. Y el que [[L-homme-au-tresor-cache|un hombre]] encuentra escondido en un campo es, claro está, un tesoro (*Mateo* 13:44).
 
 ### La reserva de la lluvia
 

@@ -16,7 +16,7 @@ The word comes from *akē*, the point. The Greeks use (*akantha* / ἄκανθα
 
 ### The field and the soil
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the Hebrew word most often found underneath is (*qōts* / קוֹץ | *akantha* / ἄκανθα), the thorn: 7 uses out of 16. *Qōts* is what the **ʾădāmāh** makes grow before the **ʾādām** after the Garden (*Genesis* 3:18). The farmer in the parable knows this soil: “*the* akanthai *came up and choked*” the grain (*Matthew* 13:7).
+In the Septuagint, the Greek translation of the Hebrew Bible, the Hebrew word most often found underneath is (*qōts* / קוֹץ | *akantha* / ἄκανθα), the thorn: 7 uses out of 16. *Qōts* is what the **ʾădāmāh** makes grow before the **ʾādām** after the Garden (*Genesis* 3:18). [[Le-semeur|The farmer in the parable]] knows this soil: “*the* akanthai *came up and choked*” the grain (*Matthew* 13:7).
 
 ### On the king's head
 

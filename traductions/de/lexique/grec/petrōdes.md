@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Eine dünne Schicht Erde und gleich darunter der Fels. So ist der Boden, den das Gleichnis vom Sämann (*petrōdes* / πετρῶδες) nennt, „felsig“, von *petra*, der Fels. Im Griechischen sagt man das Adjektiv von einem Boden und sogar von einem Grab, das in den Stein gehauen ist.
+Eine dünne Schicht Erde und gleich darunter der Fels. So ist der Boden, den das Gleichnis vom [[Le-semeur|Sämann]] (*petrōdes* / πετρῶδες) nennt, „felsig“, von *petra*, der Fels. Im Griechischen sagt man das Adjektiv von einem Boden und sogar von einem Grab, das in den Stein gehauen ist.
 
 Bei „steinigem Boden“ stellt man sich leicht einen Acker voller Steine vor. Der Text meint etwas anderes: Die Körner fallen „*auf den* petrōdes, *wo es nicht viel Erde hatte, und sofort ging es auf, weil es keine tiefe Erde hatte*“ (*Markus* 4:5). ==Die Pflanze schießt hoch, weil der Boden dünn ist.== Die Sonne geht auf, die Pflanze hat keine Wurzel, sie vertrocknet (*Matthäus* 13:6).
 

@@ -11,7 +11,7 @@
 
 ### Lo tenía todo previsto
 
-Un hombre rico ha llenado sus graneros. Se promete años de descanso y de banquetes. **ʾĔlohīm** le dice: «Afrōn, *esta misma noche te reclaman tu* **nèfèsh**» (*Lucas* 12:20). Sabía contar. Se le había olvidado lo que no dependía de él.
+[[Le-riche-aux-greniers|Un hombre rico]] ha llenado sus graneros. Se promete años de descanso y de banquetes. **ʾĔlohīm** le dice: «Afrōn, *esta misma noche te reclaman tu* **nèfèsh**» (*Lucas* 12:20). Sabía contar. Se le había olvidado lo que no dependía de él.
 
 Es el (*afrōn* / ἄφρων), literalmente «sin *frēn*», sin lo que en nosotros piensa y frena. Los griegos lo decían de una estatua, que no siente nada, o de un hombre fuera de sí.
 

@@ -11,7 +11,7 @@
 
 ### The wolf's verb
 
-A sheepfold on a hillside, in the evening. The hired shepherd sees the wolf coming, leaves the sheep and runs away — “*and the wolf seizes them*” (*kai ho lukos harpazei auta* / καὶ ὁ λύκος ἁρπάζει αὐτὰ), *John* 10:12. The verb speaks of ==a sudden seizure, by force==. The Harpies, in the Greek story, are the ones who snatch.
+A sheepfold on a hillside, in the evening. [[Le-mercenaire-qui-fuit-le-loup|The hired shepherd]] sees the wolf coming, leaves the sheep and runs away — “*and the wolf seizes them*” (*kai ho lukos harpazei auta* / καὶ ὁ λύκος ἁρπάζει αὐτὰ), *John* 10:12. The verb speaks of ==a sudden seizure, by force==. The Harpies, in the Greek story, are the ones who snatch.
 
 In the Septuagint, it stands mostly for three Hebrew verbs: *tāřaf*, tear prey apart (10 times), *gāzal*, strip someone of what he has (9 times), *ḥātaf*, snatch (3 times). In front of the bloodstained tunic, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] says: “*to tear, Yōséf has been torn*” (*tāřof tořaf Yōséf* / טָרֹף טֹרַף יוֹסֵף), *Genesis* 37:33. A psalm shows the man who lies in wait like a lion “*to snatch the **ʿānī***” (*yèʾĕřov la-ḥătōf ʿānī* / יֶאֱרֹב לַחֲטוֹף עָנִי), *Psalms* 10:9. The first of the three gives the pair (*tāřaf* / טָרַף | *harpazō* / ἁρπάζω). ==In the Septuagint, it is a predator's verb.==
 

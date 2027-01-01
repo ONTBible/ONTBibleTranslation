@@ -10,7 +10,7 @@
 
 ### Wer einem lieb ist
 
-Das Wort ist zuerst ein Adjektiv: (*filos* / φίλος), „lieb“, „geliebt“. Daher kommt der Freund. Eine Frau findet ihre verlorene Münze wieder und ruft ihre *filas*, ihre Freundinnen, und ihre Nachbarinnen zusammen (*Lukas* 15:9). Ein Zenturio schickt Freunde, die für ihn sprechen sollen (*Lukas* 7:6).
+Das Wort ist zuerst ein Adjektiv: (*filos* / φίλος), „lieb“, „geliebt“. Daher kommt der Freund. [[La-femme-aux-dix-drachmes|Eine Frau]] findet ihre verlorene Münze wieder und ruft ihre *filas*, ihre Freundinnen, und ihre Nachbarinnen zusammen (*Lukas* 15:9). Ein Zenturio schickt Freunde, die für ihn sprechen sollen (*Lukas* 7:6).
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht es am häufigsten für (*řéaʿ* / רֵעַ | *filos* / φίλος), den Gefährten, den Nächsten: an zehn von vierzig verglichenen Stellen. Weitere acht Mal steht im Hebräischen *ʾohév*, „der liebt“. Die drei *řéaʿ* von [[ʾIyyov|ʾIyyōv]] kommen, jeder von seinem Ort, um mit ihm zu klagen (*Ijob* 2:11).
 

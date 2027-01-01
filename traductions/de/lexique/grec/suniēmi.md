@@ -13,7 +13,7 @@
 
 Leute hören jedes Wort, und in ihrem Kopf fügt sich nichts zusammen. Ihnen fehlt, was (*suniēmi* / συνίημι) meint: zuerst „zusammenbringen“, dann verstehen.
 
-So erklärt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] seine Gleichnisse: „*Sie sehen und sehen doch nicht, sie hören und hören doch nicht und* verstehen *nicht*“ (*Matthäus* 13:13). Beim Sämann ist der gute Boden „*der, der das Wort hört und* versteht“ (*Matthäus* 13:23).
+So erklärt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] seine Gleichnisse: „*Sie sehen und sehen doch nicht, sie hören und hören doch nicht und* verstehen *nicht*“ (*Matthäus* 13:13). Beim [[Le-semeur|Sämann]] ist der gute Boden „*der, der das Wort hört und* versteht“ (*Matthäus* 13:23).
 
 ### Zwei hebräische Verben
 

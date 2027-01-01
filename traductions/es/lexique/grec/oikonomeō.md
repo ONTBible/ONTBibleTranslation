@@ -8,7 +8,7 @@
 
 Llevar la casa de otro, ordenar lo que entra y lo que sale: eso es (*oikonomeō* / οἰκονομέω). El verbo se ensanchó en griego. Se dice de los que administran una ciudad, y hasta de un poeta que lleva bien su tema.
 
-A un encargado lo acusan, ante el hombre rico que lo emplea, de malgastar sus bienes. El amo lo llama: «*Rinde cuentas de tu gestión, porque ya no puedes* oikonomein» (*Lucas* 16:2). El verbo no lleva complemento. Dice la función entera, la que el hombre está perdiendo.
+A [[L-intendant-habile|un encargado]] lo acusan, ante [[Le-riche-a-l-intendant|el hombre rico]] que lo emplea, de malgastar sus bienes. El amo lo llama: «*Rinde cuentas de tu gestión, porque ya no puedes* oikonomein» (*Lucas* 16:2). El verbo no lleva complemento. Dice la función entera, la que el hombre está perdiendo.
 
 ## Cómo lo sabemos
 

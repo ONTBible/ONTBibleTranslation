@@ -10,7 +10,7 @@
 
 Ein Offizier hält [[Shaʾul-de-Tarsos|Shāʾūl]] für einen anderen, einen Aufrührer aus [[Mitsrayim|Mitsřayim]]. Er stellt sich vor: [[Ioudaioi|Yəhūdī]] aus [[Tarsos]] in [[Kilikia]], „politēs *einer Stadt, die nicht ohne Ansehen ist*“ (*Apostelgeschichte* 21:39).
 
-Der (*politēs* / πολίτης) ist der Mann der *polis*: der Bürger. Ist vom *politēs* eines anderen die Rede, dann ist es ==der Mitbürger==. Im Gleichnis von den Minen bricht ein Mann auf, um die Königswürde zu empfangen, und „*seine* politai *hassten ihn*“ (*Lukas* 19:14). Sie lassen ausrichten, dass sie ihn nicht als König wollen.
+Der (*politēs* / πολίτης) ist der Mann der *polis*: der Bürger. Ist vom *politēs* eines anderen die Rede, dann ist es ==der Mitbürger==. Im Gleichnis von den Minen bricht [[L-homme-bien-ne-qui-va-chercher-un-royaume|ein Mann]] auf, um die Königswürde zu empfangen, und „*seine* politai *hassten ihn*“ (*Lukas* 19:14). Sie lassen ausrichten, dass sie ihn nicht als König wollen.
 
 Der Brief an die Hebräer zitiert [[Yirmeyahu|YiřməYāhū]]: „*Keiner wird mehr seinen* politēn *lehren und keiner seinen Bruder*“ (*Hebräer* 8:11). Das Hebräische hat an dieser Stelle *réaʿ*, der Nächste (*Jeremia* 31:34). Das Griechische hat daraus einen Mann aus derselben Stadt gemacht.
 

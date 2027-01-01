@@ -14,7 +14,7 @@ English readily says “you do not care”, and makes a person the author of the
 
 ### Not caring
 
-Nine times out of ten, here, the verb is denied or put in question. The hired shepherd runs away from the wolf, because “ou melei autō *about the sheep*” (*John* 10:13). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] pleads for the poor, but it is not “*that the poor* emelen autō” (*John* 12:6). [[Sostenes|Sōsthenēs]] is beaten in front of the court, and none of this *emelen* to [[Gallion|Galliōn]] (*Acts of the Apostles* 18:17).
+Nine times out of ten, here, the verb is denied or put in question. [[Le-mercenaire-qui-fuit-le-loup|The hired shepherd]] runs away from the wolf, because “ou melei autō *about the sheep*” (*John* 10:13). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] pleads for the poor, but it is not “*that the poor* emelen autō” (*John* 12:6). [[Sostenes|Sōsthenēs]] is beaten in front of the court, and none of this *emelen* to [[Gallion|Galliōn]] (*Acts of the Apostles* 18:17).
 
 Not caring can also be a freedom. “*Were you called as a slave? Let it not* meletō *to you*” (*1 Corinthians* 7:21).
 

@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un administrador va a perder su puesto. Llama uno por uno a los que le deben a su amo y les rebaja la deuda, para que luego lo reciban en sus casas. El amo «*alabó al administrador de la injusticia por haber actuado* fronimōs» (*Lucas* 16:8).
+[[L-intendant-habile|Un administrador]] va a perder su puesto. Llama uno por uno a los que le deben a su amo y les rebaja la deuda, para que luego lo reciban en sus casas. [[Le-riche-a-l-intendant|El amo]] «*alabó al administrador de la injusticia por haber actuado* fronimōs» (*Lucas* 16:8).
 
 (*fronimōs* / φρονίμως) es el adverbio de *fronimos*, sensato: sin perder la cabeza. ==El elogio recae sobre eso==, y la frase conserva la palabra «injusticia». Lo que sigue en el versículo retoma el adjetivo: los hijos de esta era son, con los de su clase, «fronimōteroi *que los hijos de la luz*», más sensatos que ellos.
 

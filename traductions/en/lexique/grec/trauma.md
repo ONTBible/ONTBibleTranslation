@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A man from [[Shomron|Shoməřōn]] goes up to someone who has been hurt: “*he bandaged his* traumata, *pouring oil and wine on them*” (*Luke* 10:34). The (*trauma* / τραῦμα) is the wound, the injury done to the body. Here it can be seen, it is cared for, it is bandaged.
+[[Le-Samaritain-qui-s-arrete|A man]] from [[Shomron|Shoməřōn]] goes up to [[L-homme-blesse-sur-la-route-de-Yeriḥo|someone who has been hurt]]: “*he bandaged his* traumata, *pouring oil and wine on them*” (*Luke* 10:34). The (*trauma* / τραῦμα) is the wound, the injury done to the body. Here it can be seen, it is cared for, it is bandaged.
 
 Greek stretches the word to other kinds of damage: a ship that has been battered, or the heavy blow of a defeat in war. English took the word as it stands, “trauma”, and now uses it for the wounds of the mind as well.
 

@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein Krug, ein Pflug, ein Sattel, ein Gepäckstück: Das Griechische hat für jeden Gegenstand, der zu etwas dient, ein einziges Wort, (*skeuos* / σκεῦος). In der Mehrzahl sind es die Sachen in einem Haus. Wer sie rauben will, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], muss zuerst den starken Mann fesseln, dem sie gehören (*Markus* 3:27).
+Ein Krug, ein Pflug, ein Sattel, ein Gepäckstück: Das Griechische hat für jeden Gegenstand, der zu etwas dient, ein einziges Wort, (*skeuos* / σκεῦος). In der Mehrzahl sind es die Sachen in einem Haus. Wer sie rauben will, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], muss zuerst [[L-homme-fort-que-l-on-lie|den starken Mann]] fesseln, dem sie gehören (*Markus* 3:27).
 
 „Gefäß“ ist deshalb oft zu eng. Der *skeuos* voll Essig beim gekreuzigten [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist wirklich ein Behälter (*Johannes* 19:29). Aber [[Kefaʾ|Kéfāʾ]] sieht auch vom **shāmayim** „*einen* skeuos *wie ein großes Leinentuch*“ herabkommen (*Apostelgeschichte* 10:11).
 

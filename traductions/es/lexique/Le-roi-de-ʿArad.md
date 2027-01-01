@@ -6,7 +6,7 @@ Es [[Kenaʿani|Kənaʿănī]] y vive en el [[Négev|Nègèv]]. Oye decir que lle
 
 ## Sus ciudades
 
-[[Yisraʾel|YisřāʾÉl]] hace entonces un voto a **YHWH**: si entregas a este pueblo en mi mano, consagraré sus ciudades a la destrucción. **YHWH** escucha y entrega al [[Kenaʿani|Kənaʿănī]]. El pueblo es destruido (*wa-yaḥăřém* / וַיַּחֲרֵם), con sus ciudades, y el lugar recibe el nombre de Ḥořmāh: en él se oye el mismo verbo (*Números* 21:2-3).
+[[Yisraʾel|YisřāʾÉl]] hace entonces un voto a **YHWH**: si entregas a este pueblo en mi mano, consagraré sus ciudades a la destrucción. **YHWH** escucha y entrega al [[Kenaʿani|Kənaʿănī]]. El pueblo es destruido (*wa-yaḥăřém* / וַיַּחֲרֵם), con sus ciudades, y el lugar recibe el nombre de [[Ḥormah|Ḥořmāh]]: en él se oye el mismo verbo (*Números* 21:2-3).
 
 El texto no dice qué es del propio **mèlèkh**, ni de los cautivos. Cuando el libro repite la lista de las etapas, recuerda solamente que «*oyó*» llegar a [[Yisraʾel|YisřāʾÉl]] (*Números* 33:40). Un [[Le-roi-de-ʿArad-battu-par-Yehoshuaʿ|rey de ʿĂřād]] se cuenta también entre los que derrota [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 12:14). ¿Es el mismo hombre? Nada lo precisa.
 

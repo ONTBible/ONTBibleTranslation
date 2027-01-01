@@ -12,7 +12,7 @@
 
 In der *Odyssee* verbirgt eine Frau, wie aufgewühlt sie ist, und zwingt sich zu einem Lachen: Sie lacht *akhreion*, ohne Grund. Das Wort (*akhreios* / ἀχρεῖος) sagt man von einem Menschen, der zu nichts nütze ist, von einer Frucht, die man nicht essen kann, und vor allem von dem Teil eines Heeres, der nicht zum Kämpfen taugt.
 
-Ein Sklave hat das Geld, das sein Herr ihm anvertraut hatte, vergraben, statt es arbeiten zu lassen. Der Herr befiehlt: „*Den Sklaven, der* akhreios *ist, werft ihn hinaus in die Finsternis draußen*“ (*Matthäus* 25:30). Gestohlen hat er nichts, die Summe hat er zurückgegeben. Aber aus seinen Händen ist nichts hervorgegangen.
+[[Le-serviteur-qui-enterre-son-talent|Ein Sklave]] hat das Geld, das [[Le-maitre-des-talents|sein Herr]] ihm anvertraut hatte, vergraben, statt es arbeiten zu lassen. Der Herr befiehlt: „*Den Sklaven, der* akhreios *ist, werft ihn hinaus in die Finsternis draußen*“ (*Matthäus* 25:30). Gestohlen hat er nichts, die Summe hat er zurückgegeben. Aber aus seinen Händen ist nichts hervorgegangen.
 
 Die andere Stelle ist seltsamer. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht zu seinen Jüngern: Wenn sie alles getan haben, was ihnen befohlen ist, sollen sie sagen: „*Wir sind Sklaven,* akhreioi, *wir haben getan, was wir tun mussten*“ (*Lukas* 17:10). „Unnütz“ scheint falsch zu sein, denn die Arbeit ist getan. Man kann es so verstehen, dass diese Sklaven nicht mehr getan haben als ihre Pflicht und dass der Herr ihnen deshalb nichts schuldet. Man kann darin auch eine bescheidene Art hören, von sich selbst zu sprechen.
 

@@ -11,9 +11,9 @@
 
 Una pasada de escoba. El verbo (*saroō* / σαρόω) es la forma tardía de un verbo más antiguo, *sairō*. Dice la casa que se limpia, y a veces la cosa que la escoba se lleva.
 
-Una mujer tiene diez dracmas y se le pierde una. ¿Qué hace? Enciende una lámpara, «saroi *la casa y busca con cuidado hasta que la encuentra*» (*Lucas* 15:8).
+[[La-femme-aux-dix-drachmes|Una mujer]] tiene diez dracmas y se le pierde una. ¿Qué hace? Enciende una lámpara, «saroi *la casa y busca con cuidado hasta que la encuentra*» (*Lucas* 15:8).
 
-La otra casa barrida tranquiliza menos. Una **řūaḥ** impura ha salido de un hombre. No encuentra descanso y decide volver a su casa. Al regresar, la encuentra «*vacía*, sesarōmenon *y puesta en orden*» (*Mateo* 12:44). Va a buscar otras siete **řūaḥ** peores que ella, y se instalan allí (*Mateo* 12:45, donde el verbo ya no está).
+La otra casa barrida tranquiliza menos. Una **řūaḥ** impura ha salido de [[L-homme-ou-l-esprit-revient|un hombre]]. No encuentra descanso y decide volver a su casa. Al regresar, la encuentra «*vacía*, sesarōmenon *y puesta en orden*» (*Mateo* 12:44). Va a buscar otras siete **řūaḥ** peores que ella, y se instalan allí (*Mateo* 12:45, donde el verbo ya no está).
 
 ## Cómo lo sabemos
 

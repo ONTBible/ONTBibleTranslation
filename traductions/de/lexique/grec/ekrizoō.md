@@ -10,7 +10,7 @@
 
 An der Pflanze ziehen, bis die Wurzel mitkommt. *Rhiza* ist die Wurzel, *ek* bedeutet „aus … heraus“: (*ekrizoō* / ἐκριζόω) heißt entwurzeln.
 
-Auf einem Feld ist zwischen dem Weizen Unkraut gewachsen. Die Knechte wollen es ausreißen. Der Hausherr lehnt ab: „*Nein, damit ihr nicht, wenn ihr das Unkraut einsammelt, zugleich den Weizen* ekrizōsēte“ (*Matthäus* 13:29).
+Auf einem Feld ist zwischen dem Weizen Unkraut gewachsen. Die Knechte wollen es ausreißen. [[Le-maitre-du-champ-aux-ivraies|Der Hausherr]] lehnt ab: „*Nein, damit ihr nicht, wenn ihr das Unkraut einsammelt, zugleich den Weizen* ekrizōsēte“ (*Matthäus* 13:29).
 
 An anderer Stelle genügt Vertrauen, um einen Baum zu versetzen. Wäre es so groß wie ein Senfkorn, könnte man zu diesem Maulbeerbaum sagen: „Ekrizōthēti *und lass dich ins Meer pflanzen*“ (*Lukas* 17:6).
 

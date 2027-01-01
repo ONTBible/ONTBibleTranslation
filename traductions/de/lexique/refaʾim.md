@@ -11,7 +11,7 @@
 
 ## Könige, die unter der Erde sitzen
 
-Der König von Babylon stirbt. Ein Lied begleitet ihn, und es ist ein Spottlied. Unten gerät alles in Bewegung, um ihn zu empfangen: Der **Shəʾōl** „*weckt für dich die **řəfāʾīm**, alle Anführer der Erde, er lässt von ihren Thronen aufstehen alle Könige der* **gōyim**“ (*Jesaja* 14:9).
+[[Le-roi-de-Bavel-qui-descend-au-Sheʾol|Der König von Babylon]] stirbt. Ein Lied begleitet ihn, und es ist ein Spottlied. Unten gerät alles in Bewegung, um ihn zu empfangen: Der **Shəʾōl** „*weckt für dich die **řəfāʾīm**, alle Anführer der Erde, er lässt von ihren Thronen aufstehen alle Könige der* **gōyim**“ (*Jesaja* 14:9).
 
 Sie wenden sich ihm zu und sagen: „*Auch du bist nun ohne Kraft wie wir!*“ (14:10)
 

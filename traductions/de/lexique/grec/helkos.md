@@ -9,13 +9,13 @@
 
 ## Was das Wort sagt
 
-[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] liegt vor der Tür eines Reichen. Er ist mit Geschwüren bedeckt, „*und sogar die Hunde kamen und leckten seine* helkē“ (*Lukas* 16:21). Der (*helkos* / ἕλκος) ist eine offene Wunde. Im Griechischen hieß so zuerst eine Verletzung, dann vor allem die eiternde Wunde, die sich nicht schließt. Das lateinische *ulcus*, das die Medizin im Wort „Ulkus“ behalten hat, ist mit dem griechischen Wort verwandt.
+[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] liegt vor der Tür [[Le-riche-a-la-porte-d-ʾElʿazar|eines Reichen]]. Er ist mit Geschwüren bedeckt, „*und sogar die Hunde kamen und leckten seine* helkē“ (*Lukas* 16:21). Der (*helkos* / ἕλκος) ist eine offene Wunde. Im Griechischen hieß so zuerst eine Verletzung, dann vor allem die eiternde Wunde, die sich nicht schließt. Das lateinische *ulcus*, das die Medizin im Wort „Ulkus“ behalten hat, ist mit dem griechischen Wort verwandt.
 
 ### Das Geschwür in der *Exodus*
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, liegt allen sechs verglichenen Stellen dasselbe Wort zugrunde: (*shəḥīn* / שְׁחִין | *helkos* / ἕλκος), das Geschwür. Es bricht in [[Mitsrayim|Mitsřayim]] an Menschen und Tieren auf (*Exodus* 9:9). Es schlägt [[ʾIyyov|ʾIyyōv]] „*von der Fußsohle bis zum Scheitel*“ (*Ijob* 2:7).
 
-In der *Offenbarung* wird eine Schale über die **ʾèřèts** ausgegossen, und „*ein schlimmer und bösartiger* helkos“ kommt über die, die das Zeichen des Tieres tragen (*Offenbarung* 16:2). Eine der Plagen von [[Mitsrayim|Mitsřayim]] trug auf Griechisch schon diesen Namen.
+In der *Offenbarung* wird eine Schale über die **ʾèřèts** ausgegossen, und „*ein schlimmer und bösartiger* helkos“ kommt über die, die das Zeichen [[Le-huitieme-roi-de-la-vision|des Tieres]] tragen (*Offenbarung* 16:2). Eine der Plagen von [[Mitsrayim|Mitsřayim]] trug auf Griechisch schon diesen Namen.
 
 ## Woher wir das wissen
 

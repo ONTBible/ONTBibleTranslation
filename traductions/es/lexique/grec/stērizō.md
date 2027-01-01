@@ -13,7 +13,7 @@
 
 Una vid se sostiene en su estaca, un techo en sus columnas, una piedra en el suelo donde la clavaron. Apoyar, calzar, fijar: eso es (*stērizō* / στηρίζω). Se dice incluso de un enfermo al que se sostiene dándole de comer.
 
-Lo que se fija así ya no se mueve. En la historia del rico y de [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]], [[ʾAvraham|ʾAvřāhām]] habla de un gran abismo que «ha quedado fijado» entre los dos lados, y que nadie cruza (*Lucas* 16:26).
+Lo que se fija así ya no se mueve. En la historia del [[Le-riche-a-la-porte-d-ʾElʿazar|rico]] y de [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]], [[ʾAvraham|ʾAvřāhām]] habla de un gran abismo que «ha quedado fijado» entre los dos lados, y que nadie cruza (*Lucas* 16:26).
 
 ### Poner la cara
 

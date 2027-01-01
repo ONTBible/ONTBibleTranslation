@@ -10,7 +10,7 @@
 
 Money that is lent out and has little ones: that is the picture hidden in (*tokos* / τόκος). The word comes from *tiktō*, “to give birth”. It first means childbirth, then the child or the litter. From there, the Greeks gave it to ==what money brings in==: interest.
 
-The two uses here are in the mouth of a master. His servant kept the money and did nothing with it. “*Then you should have put my money with the bankers, and when I came back I would have recovered what is mine with* tokō” (*Matthew* 25:27). The reproach is almost the same in *Luke* 19:23.
+The two uses here are in the mouth of a master. [[Le-serviteur-qui-enterre-son-talent|His servant]] kept the money and did nothing with it. “*Then you should have put my money with the bankers, and when I came back I would have recovered what is mine with* tokō” (*Matthew* 25:27). The reproach is almost the same in *Luke* 19:23.
 
 The *Tōřāh* knows this interest and forbids it toward a brother who has fallen into poverty: “*Your money, you will not give it to him at interest*” (*Leviticus* 25:37).
 

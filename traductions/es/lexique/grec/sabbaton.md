@@ -21,7 +21,7 @@ El griego tomó la palabra de los [[Ioudaioi|Yəhūdīm]]: (*shabbāth* / שַׁ
 
 ### Una semana entera
 
-El día dio su nombre a los siete. Un hombre ora y dice: «*ayuno dos veces por* sabbaton» (*Lucas* 18:12), es decir, por semana. «*El primero de los* sabbata» es el día después del *shabbāth*, cuando [[Miryam-de-Migdal|Miřyām]] va al sepulcro, «*cuando todavía está oscuro*» (*Juan* 20:1).
+El día dio su nombre a los siete. [[Le-Farisaios-qui-prie-au-Temple|Un hombre]] ora y dice: «*ayuno dos veces por* sabbaton» (*Lucas* 18:12), es decir, por semana. «*El primero de los* sabbata» es el día después del *shabbāth*, cuando [[Miryam-de-Migdal|Miřyām]] va al sepulcro, «*cuando todavía está oscuro*» (*Juan* 20:1).
 
 Hasta una distancia se cuenta así. El [[Mont-des-Oliviers|monte de los Olivos]] está cerca de [[Yerushalayim|Yəřūshālayim]], a «*un camino de* sabbaton» (*Hechos de los Apóstoles* 1:12).
 

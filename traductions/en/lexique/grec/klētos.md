@@ -10,7 +10,7 @@
 
 ### The guest
 
-A king is marrying off his son, and his servants go to call the guests. (*klētos* / κλητός) is said of someone who has been called: the guest at a feast, the man summoned to court. The parable ends this way: “*Many are* klētoi, *but few are chosen*” (*Matthew* 22:14). ==Here, being called is not yet enough.== The first guests did not want to come (*Matthew* 22:3).
+[[Le-roi-des-noces|A king]] is marrying off [[Le-fils-du-roi-des-noces|his son]], and his servants go to call the guests. (*klētos* / κλητός) is said of someone who has been called: the guest at a feast, the man summoned to court. The parable ends this way: “*Many are* klētoi, *but few are chosen*” (*Matthew* 22:14). ==Here, being called is not yet enough.== The first guests did not want to come (*Matthew* 22:3).
 
 The Septuagint, the Greek translation of the Hebrew Bible, offers only three uses to compare. Two of them mean the table guests of [[ʾAdoniyyah|ʾĂdoniYYāhū]], who are finishing their meal when the horn sounds (*1 Kings* 1:41).
 

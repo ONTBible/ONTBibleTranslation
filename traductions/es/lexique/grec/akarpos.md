@@ -11,7 +11,7 @@
 
 El grano ha brotado, el tallo está ahí, y la espiga se queda vacía. La planta es (*akarpos* / ἄκαρπος): *a-*, «sin», y *karpos*, «el fruto».
 
-En la explicación del sembrador, las espinas son las preocupaciones y las riquezas. Estas «*ahogan la palabra, y se vuelve* akarpos» (*Mateo* 13:22): ==no da nada==. También se puede entender que es el hombre el que se queda sin fruto; la frase griega permite las dos lecturas.
+En la explicación del [[Le-semeur|sembrador]], las espinas son las preocupaciones y las riquezas. Estas «*ahogan la palabra, y se vuelve* akarpos» (*Mateo* 13:22): ==no da nada==. También se puede entender que es el hombre el que se queda sin fruto; la frase griega permite las dos lecturas.
 
 El Nuevo Testamento solo la emplea como imagen. Si oro «*en lengua*», escribe [[Shaʾul-de-Tarsos|Shāʾūl]], mi **řūaḥ** ora, pero mi inteligencia es *akarpos* (*1 Corintios* 14:14). La carta a los Efesios habla de las «*obras* akarpoi *de las tinieblas*» (*Efesios* 5:11): uno se afana en ellas, y no sale nada. La carta de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] compara a unos hombres con árboles de finales de otoño, sin fruto (*Judas* 1:12).
 

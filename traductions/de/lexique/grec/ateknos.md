@@ -10,7 +10,7 @@
 
 Ein Mann stirbt und hinterlässt kein Kind. Er ist (*ateknos* / ἄτεκνος): *a-*, „ohne“, und *teknon*, „Kind“. Das Wort sagt man auch von einer Frau, einem Tier, einem Fisch.
 
-Es steht zweimal in einer Frage, die [[Saddoukaioi]] an [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] richten; sie sagen, dass es kein Aufstehen der Toten gibt. Sie erinnern an die Regel, die [[Mosheh|Moshèh]] geschrieben hat: Wenn ein verheirateter Mann *ateknos* stirbt, nimmt sein Bruder die Witwe und „*lässt seinem Bruder Nachkommen aufstehen*“ (*Lukas* 20:28). Dann erzählen sie die Geschichte von sieben Brüdern. „*Der erste nahm eine* **ʾishshāh** *und starb* ateknos“ (*Lukas* 20:29).
+Es steht zweimal in einer Frage, die [[Saddoukaioi]] an [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] richten; sie sagen, dass es kein Aufstehen der Toten gibt. Sie erinnern an die Regel, die [[Mosheh|Moshèh]] geschrieben hat: Wenn ein verheirateter Mann *ateknos* stirbt, nimmt sein Bruder die Witwe und „*lässt seinem Bruder Nachkommen aufstehen*“ (*Lukas* 20:28). Dann erzählen sie die Geschichte von [[Les-sept-freres|sieben Brüdern]]. „*Der erste nahm eine* **ʾishshāh** *und starb* ateknos“ (*Lukas* 20:29).
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ließen sich nur fünf Stellen vergleichen. An dreien steht im Hebräischen *ʿăřīřī*. Mit diesem Wort klagt [[ʾAvraham|ʾAvřām]]: „*Ich gehe* ʿăřīřī *dahin*“ (*Genesis* 15:2).
 

@@ -14,7 +14,7 @@ El hebreo hace como el griego. (*Kallāh* / כַּלָּה | *numfē* / νύμφ
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] emplea la palabra en ese sentido: ha venido a poner «*a una* numfē *contra su suegra*» (*Mateo* 10:35).
 
-El *Apocalipsis* conserva el otro. La ciudad nueva baja, «*preparada como una* numfē *engalanada para su marido*» (*Apocalipsis* 21:2). Más adelante habla: junto con la **Řūaḥ**, dice «*Ven*» (*Apocalipsis* 22:17).
+El *Apocalipsis* conserva el otro. [[L-epouse-de-l-agneau|La ciudad nueva]] baja, «*preparada como una* numfē *engalanada para su marido*» (*Apocalipsis* 21:2). Más adelante habla: junto con la **Řūaḥ**, dice «*Ven*» (*Apocalipsis* 22:17).
 
 ## Cómo lo sabemos
 

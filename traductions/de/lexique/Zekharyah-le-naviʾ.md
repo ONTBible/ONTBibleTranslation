@@ -21,7 +21,7 @@ Die hebräische Bibel gibt diesen **shém** ==vielen Männern==: Torhütern, [[L
 
 Er spricht ==im zweiten Jahr von [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]==, im achten Monat, zwei Monate nach [[Ḥaggai|Ḥaggay]], damit das Haus von **YHWH** wieder aufgebaut wird (*Sacharja* 1:1; *Esra* 5:1). Die beiden werden zusammen genannt, und der Bau kommt voran ==durch das Wort von [[Ḥaggai|Ḥaggay]] und von ZəkhařYāh== (*Esra* 6:14).
 
-Seine ersten Worte rufen zur Umkehr: „*Kehrt um zu mir, und ich werde zu euch umkehren*“ (*Sacharja* 1:3). Dann kommen ==Visionen in der Nacht==: „*Ich habe in dieser Nacht gesehen*“ — ein Mann zu Pferd zwischen den Myrten, Hörner, Schmiede, ein Mann mit einer Messschnur, der [[Yerushalayim|Yəřūshālayim]] vermessen will (*Sacharja* 1-2). Und jedes Mal erklärt sie ihm jemand: ==der **malʾākh**, der in mir spricht== (*Sacharja* 1:9).
+Seine ersten Worte rufen zur Umkehr: „*Kehrt um zu mir, und ich werde zu euch umkehren*“ (*Sacharja* 1:3). Dann kommen ==Visionen in der Nacht==: „*Ich habe in dieser Nacht gesehen*“ — ein Mann zu Pferd zwischen den Myrten, Hörner, Schmiede, [[L-homme-au-cordeau|ein Mann mit einer Messschnur]], der [[Yerushalayim|Yəřūshālayim]] vermessen will (*Sacharja* 1-2). Und jedes Mal erklärt sie ihm jemand: ==der **malʾākh**, der in mir spricht== (*Sacharja* 1:9).
 
 Er sieht den **kohén gādōl** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] vor dem **malʾākh** von **YHWH** stehen, in schmutzigen Kleidern, ==und **ha-sātān** steht zu seiner Rechten, um ihn anzuklagen== (*Sacharja* 3:1). Man zieht ihm die Kleider aus, man gibt ihm saubere.
 

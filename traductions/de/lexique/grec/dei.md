@@ -16,7 +16,7 @@ Man liest es etwa hundertmal, davon fast vierzigmal bei *Lukas* und in der *Apos
 
 Ein Gefängniswärter fragt: „*Was* dei *ich tun, um gerettet zu werden?*“ (*Apostelgeschichte* 16:30). [[Kefaʾ|Kéfāʾ]] und die **shəlīḥīm** antworten denen, die über sie richten: „Dei *man* **ʾĔlohīm** *mehr gehorchen als den Menschen*“ (*Apostelgeschichte* 5:29).
 
-In der Vergangenheit kann das Wort ein Vorwurf sein. Ein Herr hat einem Knecht die ganze Schuld erlassen, und der hat seinem Mitknecht nichts erlassen: „edei *nicht auch du mit deinem Mitknecht Erbarmen haben* […]?“ (*Matthäus* 18:33). Aber ein Vater verteidigt damit seine Freude vor seinem älteren Sohn: „edei *man doch feiern und sich freuen*“ (*Lukas* 15:32).
+In der Vergangenheit kann das Wort ein Vorwurf sein. [[Le-roi-qui-regle-ses-comptes|Ein Herr]] hat [[Le-serviteur-sans-pitie|einem Knecht]] die ganze Schuld erlassen, und der hat [[Le-compagnon-qui-doit-cent-deniers|seinem Mitknecht]] nichts erlassen: „edei *nicht auch du mit deinem Mitknecht Erbarmen haben* […]?“ (*Matthäus* 18:33). Aber [[Le-pere-des-deux-fils|ein Vater]] verteidigt damit seine Freude vor [[Le-fils-aine-qui-ne-veut-pas-entrer|seinem älteren Sohn]]: „edei *man doch feiern und sich freuen*“ (*Lukas* 15:32).
 
 ### Was geschehen muss
 

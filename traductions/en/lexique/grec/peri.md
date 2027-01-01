@@ -10,7 +10,7 @@
 
 ### Around
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] wears “*a leather belt* peri *his waist*” (*Mark* 1:6). A vine grower wants to dig *peri* a fig tree (*Luke* 13:8). The little word (*peri* / περί) goes all the way around a thing. You can still hear it in “perimeter” and “periphery”.
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] wears “*a leather belt* peri *his waist*” (*Mark* 1:6). [[Le-vigneron-du-figuier|A vine grower]] wants to dig *peri* a fig tree (*Luke* 13:8). The little word (*peri* / περί) goes all the way around a thing. You can still hear it in “perimeter” and “periphery”.
 
 It also goes around a man. “*Those who were* peri *him*” (*Mark* 4:10) are the companions of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], the people around him. And it goes around an hour: “peri *the third hour*” (*Matthew* 20:3), that is, somewhere near that hour, with no more precision than that.
 

@@ -16,7 +16,7 @@ Am Ufer des Meeres sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] es zu zwei Brüdern, 
 
 [[La-Samaritaine|Die Frau am Brunnen]] sagt es zu den Leuten ihrer Stadt: „Deute, *seht einen Menschen, der mir alles gesagt hat, was ich getan habe*“ (*Johannes* 4:29).
 
-Zärtlich ist das Wort von sich aus nicht. Die Winzer im Gleichnis sehen den Erben kommen und sagen zueinander: „Deute, *töten wir ihn*“ (*Markus* 12:7). Und ein **malʾākh**, der in der Sonne steht, ruft so die Vögel zu einem Festmahl (*Offenbarung* 19:17).
+Zärtlich ist das Wort von sich aus nicht. Die Winzer im Gleichnis sehen [[Le-fils-du-maitre-de-la-vigne|den Erben]] kommen und sagen zueinander: „Deute, *töten wir ihn*“ (*Markus* 12:7). Und ein **malʾākh**, der in der Sonne steht, ruft so die Vögel zu einem Festmahl (*Offenbarung* 19:17).
 
 ### Das Hebräische sagt „geht“
 

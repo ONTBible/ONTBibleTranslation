@@ -17,7 +17,7 @@ Una viuda echa dos monedas en el arca de las ofrendas. Los demás, dice [[Yeshua
 
 ### Alguien que tiene de sobra
 
-El sujeto puede ser una persona. Un hijo que se fue lejos se muere de hambre y se acuerda de que en casa de su padre los jornaleros «perisseuontai *de pan*» (*Lucas* 15:17). [[Shaʾul-de-Tarsos|Shāʾūl]] ha conocido los dos estados: «*sé verme rebajado, sé también* perisseuein» (*Filipenses* 4:12).
+El sujeto puede ser una persona. [[Le-fils-qui-part-au-loin|Un hijo]] que se fue lejos se muere de hambre y se acuerda de que en casa de su padre los jornaleros «perisseuontai *de pan*» (*Lucas* 15:17). [[Shaʾul-de-Tarsos|Shāʾūl]] ha conocido los dos estados: «*sé verme rebajado, sé también* perisseuein» (*Filipenses* 4:12).
 
 Puede querer decir superar a los demás: «*si la* **tsədāqāh** *de ustedes no* perisseusē *más que la de los escribas y los* [[Farisaioi|Pəřūshīm]]» (*Mateo* 5:20).
 

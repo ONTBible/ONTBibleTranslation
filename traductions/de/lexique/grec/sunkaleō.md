@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Hirte kommt mit dem Tier nach Hause, das er verloren hatte. „*Er* ruft *die Freunde und die Nachbarn* zusammen *und sagt zu ihnen: Freut euch mit mir*“ (*Lukas* 15:6). Eine Frau findet ihre Münze wieder und macht es mit ihren Freundinnen und Nachbarinnen genauso (*Lukas* 15:9). Das Verb ist (*sunkaleō* / συγκαλέω), „einberufen, zusammenrufen“. Die Griechen verwenden es für eine Ratsversammlung und auch für Gäste bei einem Festmahl.
+[[Le-berger-aux-cent-brebis|Ein Hirte]] kommt mit dem Tier nach Hause, das er verloren hatte. „*Er* ruft *die Freunde und die Nachbarn* zusammen *und sagt zu ihnen: Freut euch mit mir*“ (*Lukas* 15:6). [[La-femme-aux-dix-drachmes|Eine Frau]] findet ihre Münze wieder und macht es mit ihren Freundinnen und Nachbarinnen genauso (*Lukas* 15:9). Das Verb ist (*sunkaleō* / συγκαλέω), „einberufen, zusammenrufen“. Die Griechen verwenden es für eine Ratsversammlung und auch für Gäste bei einem Festmahl.
 
 Wer da ruft, kann Macht haben. Der **kohén gādōl** und seine Leute berufen den Rat ein (*Apostelgeschichte* 5:21). Soldaten führen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in den Hof und rufen „*die ganze Kohorte*“ zusammen (*Markus* 15:16).
 

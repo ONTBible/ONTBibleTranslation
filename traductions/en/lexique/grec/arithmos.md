@@ -22,7 +22,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, the word stands fo
 
 ### A number to work out
 
-Ten of the eighteen uses are in Revelation. The most debated is that of the beast: “*Let whoever has understanding work out the number of the beast, for it is a man's number, and its number is six hundred sixty-six*” (*Revelation* 13:18). The verse before calls it “*the number of its name*”. The text does not give that name.
+Ten of the eighteen uses are in Revelation. The most debated is that of [[Le-huitieme-roi-de-la-vision|the beast]]: “*Let whoever has understanding work out the number of the beast, for it is a man's number, and its number is six hundred sixty-six*” (*Revelation* 13:18). The verse before calls it “*the number of its name*”. The text does not give that name.
 
 ## How we know this
 

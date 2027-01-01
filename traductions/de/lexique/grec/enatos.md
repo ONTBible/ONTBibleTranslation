@@ -12,7 +12,7 @@
 
 (*Enatos* / ἔνατος) heißt „neunter“. Neun von zehn Stellen sprechen von einer Stunde. Neun Uhr morgens ist das nicht: Man zählt die Stunden des Tages, und die neunte fällt ungefähr auf ==drei Uhr nachmittags==.
 
-Der Besitzer eines Weinbergs geht mehrmals am Tag hinaus, um Arbeiter zu holen. Er geht „*um die sechste und die* enatēn *Stunde*“ wieder hinaus (*Matthäus* 20:5): gegen Mittag und dann mitten am Nachmittag.
+[[Le-maitre-de-la-vigne-aux-ouvriers|Der Besitzer eines Weinbergs]] geht mehrmals am Tag hinaus, um Arbeiter zu holen. Er geht „*um die sechste und die* enatēn *Stunde*“ wieder hinaus (*Matthäus* 20:5): gegen Mittag und dann mitten am Nachmittag.
 
 ### Die Stunde des Gebets
 

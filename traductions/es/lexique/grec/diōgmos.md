@@ -17,7 +17,7 @@ Cuando se habla de creyentes, «persecución» ya no deja oír esa carrera. *Hec
 
 ### Junto a la angustia
 
-Cuatro de las diez veces, la palabra viene con *thlipsis*, la angustia, lo que aprieta. En la parábola del sembrador, el hombre sin raíz aguanta un momento. «*Que venga una angustia o un* diōgmou *a causa de la palabra, y enseguida tropieza*» (*Mateo* 13:21).
+Cuatro de las diez veces, la palabra viene con *thlipsis*, la angustia, lo que aprieta. En la parábola del [[Le-semeur|sembrador]], el hombre sin raíz aguanta un momento. «*Que venga una angustia o un* diōgmou *a causa de la palabra, y enseguida tropieza*» (*Mateo* 13:21).
 
 *Marcos* 10:30 la desliza en una promesa. Quien haya dejado casa, familia o campos a causa de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y de la buena noticia recibirá cien veces más, desde ahora, «*con* diōgmōn».
 

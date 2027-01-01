@@ -11,7 +11,7 @@
 
 ### The doorkeeper
 
-A man goes off on a journey. He leaves his house, gives each of his servants his work, “*and he ordered the doorkeeper to* grēgorē” (*Mark* 13:34): not to sleep. That is (*grēgoreō* / γρηγορέω), to be awake, to stay awake.
+[[L-homme-parti-en-voyage|A man]] goes off on a journey. He leaves his house, gives each of his servants his work, “*and he ordered the doorkeeper to* grēgorē” (*Mark* 13:34): not to sleep. That is (*grēgoreō* / γρηγορέω), to be awake, to stay awake.
 
 The verb is a late one. It was formed on a tense of the verb *egeirō*, “to wake”, the tense for the state you are in once you have been woken. “Keep watch” renders it well, if you hear in it first of all a pair of open eyes.
 

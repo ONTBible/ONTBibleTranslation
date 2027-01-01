@@ -10,7 +10,7 @@
 
 Unos tallos cortados, apretados juntos con una atadura: eso es una (*desmē* / δέσμη), una gavilla, un manojo. La palabra viene de *deō*, atar. Entre los médicos designa un puñado, lo que la mano puede sostener.
 
-Aparece una vez, en una parábola. La cizaña creció con el trigo, y el dueño del campo espera la cosecha para separarlos. Entonces les dirá a los segadores: «*Recojan primero la cizaña y átenla en* desmas *para quemarla; pero el trigo, júntenlo en mi granero*» (*Mateo* 13:30).
+Aparece una vez, en una parábola. La cizaña creció con el trigo, y [[Le-maitre-du-champ-aux-ivraies|el dueño del campo]] espera la cosecha para separarlos. Entonces les dirá a los segadores: «*Recojan primero la cizaña y átenla en* desmas *para quemarla; pero el trigo, júntenlo en mi granero*» (*Mateo* 13:30).
 
 ## Cómo lo sabemos
 

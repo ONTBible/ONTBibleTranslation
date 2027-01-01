@@ -14,7 +14,7 @@ Uno se agacha, recoge, junta. (*Sullegō* / συλλέγω) es el gesto de la ma
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, corresponde sobre todo a (*lāqat* / לָקַט | *sullegō* / συλλέγω), «recoger»: 8 de los 10 usos comparados. Es el verbo del maná, que cada uno recoge según lo que come (*Éxodo* 16:16-18).
 
-Siete de los ocho usos están en *Mateo*, y cinco pertenecen a la parábola de la cizaña. Los servidores proponen ir a recogerla enseguida. El amo se niega: «*No, no sea que, al* sullegontes *la cizaña, arranquen con ella el trigo*» (*Mateo* 13:29).
+Siete de los ocho usos están en *Mateo*, y cinco pertenecen a la parábola de la cizaña. Los servidores proponen ir a recogerla enseguida. [[Le-maitre-du-champ-aux-ivraies|El amo]] se niega: «*No, no sea que, al* sullegontes *la cizaña, arranquen con ella el trigo*» (*Mateo* 13:29).
 
 En la cosecha, la cizaña se recogerá primero. Para el trigo, la frase pasa a otro verbo, *sunagō*, «reunir» (*Mateo* 13:30).
 

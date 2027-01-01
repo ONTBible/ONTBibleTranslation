@@ -9,7 +9,7 @@
 
 ## What the word says
 
-The elder son is coming in from the fields. He gets near the house, and “*he heard* sumfōnias *and dancing*” (*Luke* 15:25). He calls a servant and asks what it is. His brother has come back.
+[[Le-fils-aine-qui-ne-veut-pas-entrer|The elder son]] is coming in from the fields. He gets near the house, and “*he heard* sumfōnias *and dancing*” (*Luke* 15:25). He calls [[Le-serviteur-qui-parle-au-fils-aine|a servant]] and asks what it is. His brother has come back.
 
 The (*sumfōnia* / συμφωνία) joins *sun*, “together”, and *fōnē*, the sound, the voice: sounds that agree. The Greeks said it of two notes in tune with each other, then of a group of musicians. In this verse, one of the dictionaries thinks rather of an instrument.
 

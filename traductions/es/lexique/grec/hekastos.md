@@ -23,7 +23,7 @@ Esta manera de hablar pasa al griego de las cartas. «*Digan la verdad,* hekasto
 
 ### A cada uno su parte
 
-La palabra sirve para repartir. Un hombre que sale de viaje les deja a sus servidores, «*a* hekastō, *su tarea*» (*Marcos* 13:34). Ante una multitud que hay que alimentar, [[Filippos-l-un-des-Douze|Filippos]] calcula que doscientos denarios de pan no bastan «*para que* hekastos *reciba un poco*» (*Juan* 6:7). Y cuando se reparten unas lenguas como de fuego, se posa una «*sobre* hena hekaston *de ellos*» (*Hechos de los Apóstoles* 2:3). *Hena*, «uno solo», refuerza la palabra: sobre cada uno, sin excepción.
+La palabra sirve para repartir. [[L-homme-parti-en-voyage|Un hombre que sale de viaje]] les deja a sus servidores, «*a* hekastō, *su tarea*» (*Marcos* 13:34). Ante una multitud que hay que alimentar, [[Filippos-l-un-des-Douze|Filippos]] calcula que doscientos denarios de pan no bastan «*para que* hekastos *reciba un poco*» (*Juan* 6:7). Y cuando se reparten unas lenguas como de fuego, se posa una «*sobre* hena hekaston *de ellos*» (*Hechos de los Apóstoles* 2:3). *Hena*, «uno solo», refuerza la palabra: sobre cada uno, sin excepción.
 
 La primera carta a los Corintios la usa veintidós veces, más que ningún otro libro. [[Shaʾul-de-Tarsos|Shāʾūl]] le reprocha primero a la comunidad que se haya dividido: «hekastos *de ustedes dice: yo soy de* [[Shaʾul-de-Tarsos|Shāʾūl]], *yo* de [[Apollos|Apollōs]]» (*1 Corintios* 1:12). Más adelante la usa para un don: «*a* hekastō *le es dada la manifestación de la* **Řūaḥ**, *con vistas a lo que es útil*» (*1 Corintios* 12:7).
 

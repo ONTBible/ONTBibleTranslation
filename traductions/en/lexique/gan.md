@@ -12,7 +12,7 @@ Think of a walled garden. It has an inside. Someone holds the gate, you can be l
 
 *Gan* (*gan* / גַּן) comes from *gānan*, ==to cover, to surround, to protect==. [[Yeshaʿyahu|Isaiah]] uses this verb for **YHWH** above [[Yerushalayim|Yəřūshālayim]]: he will cover it “*like birds flying*” (Isaiah 31:5).
 
-So a *gan* is not nature left to itself. It is ==a piece of land enclosed and guarded==. It can be any size: a vegetable garden watered by foot (Deuteronomy 11:10), or the king's garden near the city wall (2 Kings 25:4). In the Song of Songs, the beloved herself is “*a* gan *that is closed*” (Song of Songs 4:12).
+So a *gan* is not nature left to itself. It is ==a piece of land enclosed and guarded==. It can be any size: a vegetable garden watered by foot (Deuteronomy 11:10), or the king's garden near the city wall (2 Kings 25:4). In the Song of Songs, [[La-Shulammit|the beloved]] herself is “*a* gan *that is closed*” (Song of Songs 4:12).
 
 ## The Garden of ʿÉdèn
 

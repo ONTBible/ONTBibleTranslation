@@ -14,7 +14,7 @@
 
 Der *doulos* gehört einem Herrn. Der (*sundoulos* / σύνδουλος) ist der andere *doulos* im selben Haus. Ein alter Grammatiker erklärt den Unterschied: ==Er hat denselben Herrn.== Für zwei Männer, die nur gemeinsam haben, dass sie Sklaven sind, nennt er ein anderes Wort, *homodoulos*.
 
-Ein Gleichnis lebt von dieser Verbindung. Einem Knecht ist gerade eine riesige Schuld erlassen worden. Er geht hinaus und trifft „*einen seiner* sundoulōn, *der ihm hundert Denare schuldete*“ (*Matthäus* 18:28). Er packt ihn an der Kehle. Andere *sundouloi* sehen das und erzählen alles dem Herrn, der ihn wieder rufen lässt: „*Hättest nicht auch du mit deinem* sundoulon *Mitleid haben müssen, wie ich mit dir Mitleid hatte?*“ (*Matthäus* 18:33).
+Ein Gleichnis lebt von dieser Verbindung. [[Le-serviteur-sans-pitie|Einem Knecht]] ist gerade eine riesige Schuld erlassen worden. Er geht hinaus und trifft „*einen seiner* sundoulōn, *der ihm hundert Denare schuldete*“ (*Matthäus* 18:28). Er packt ihn an der Kehle. Andere *sundouloi* sehen das und erzählen alles [[Le-roi-qui-regle-ses-comptes|dem Herrn]], der ihn wieder rufen lässt: „*Hättest nicht auch du mit deinem* sundoulon *Mitleid haben müssen, wie ich mit dir Mitleid hatte?*“ (*Matthäus* 18:33).
 
 ### Derselbe Herr
 

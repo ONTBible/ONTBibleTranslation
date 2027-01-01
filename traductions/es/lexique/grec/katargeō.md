@@ -11,7 +11,7 @@
 
 ### Una higuera que ocupa el lugar
 
-Desde hace tres años, un propietario busca higos y no encuentra ninguno. Le dice al viñador: «*Córtala. ¿Para qué* katargei *además la tierra?*» (*Lucas* 13:7). El árbol no destruye el suelo. Lo ocupa, y la tierra no da nada.
+Desde hace tres años, [[Le-proprietaire-du-figuier|un propietario]] busca higos y no encuentra ninguno. Le dice al [[Le-vigneron-du-figuier|viñador]]: «*Córtala. ¿Para qué* katargei *además la tierra?*» (*Lucas* 13:7). El árbol no destruye el suelo. Lo ocupa, y la tierra no da nada.
 
 (*katargeō* / καταργέω) está formado sobre *argos*, «sin trabajo». ==Es poner una cosa en reposo forzado: ya no actúa.== Unas manos, una tierra, una regla pueden estar en ese caso.
 

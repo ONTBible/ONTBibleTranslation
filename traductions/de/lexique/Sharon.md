@@ -20,7 +20,7 @@ Es ist ein Land der Herden. [[Dawid|Dāwid]] lässt dort seine Rinder weiden, un
 
 ## Eine Blume
 
-Im *Hohelied* sagt die junge Frau: „*Ich bin eine Blume des Shāřōn, eine Lilie der Täler*“ (*Hoheslied* 2:1). Das hebräische Wort ist *ḥăvatstsèlèth*. Englische Bibeln haben oft „Rose“ daraus gemacht. Es ist eher eine Blume, die aus einer Zwiebel wächst, vielleicht die Narzisse, die zu ihrer Zeit die Ebene bedeckt.
+Im *Hohelied* sagt [[La-Shulammit|die junge Frau]]: „*Ich bin eine Blume des Shāřōn, eine Lilie der Täler*“ (*Hoheslied* 2:1). Das hebräische Wort ist *ḥăvatstsèlèth*. Englische Bibeln haben oft „Rose“ daraus gemacht. Es ist eher eine Blume, die aus einer Zwiebel wächst, vielleicht die Narzisse, die zu ihrer Zeit die Ebene bedeckt.
 
 ## Wenn die Ebene sich verändert
 

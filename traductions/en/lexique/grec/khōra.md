@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A rich man has good land. “*The* khōra *of a rich man had yielded well*” (*Luke* 12:16), and he no longer knows where to store his harvest. Here the (*khōra* / χώρα) is an estate, fields. Elsewhere, the same word means a whole country.
+[[Le-riche-aux-greniers|A rich man]] has good land. “*The* khōra *of a rich man had yielded well*” (*Luke* 12:16), and he no longer knows where to store his harvest. Here the (*khōra* / χώρα) is an estate, fields. Elsewhere, the same word means a whole country.
 
 ### An occupied space
 

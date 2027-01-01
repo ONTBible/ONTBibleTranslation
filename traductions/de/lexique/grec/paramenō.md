@@ -14,7 +14,7 @@ Ein Sklave könnte fliehen, und er bleibt. Ein Soldat hält seine Stellung. Ein 
 
 Das Leben ist es auch, das den **kohănīm** fehlt: Es waren viele, „*weil der Tod sie daran hinderte zu* paramenein“ (*Hebräer* 7:23).
 
-[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] verwendet es für den, der sich über das vollkommene Gesetz beugt und dabei bleibt (*Jakobus* 1:25). Der andere, der Mann am Spiegel, hatte sich angesehen und war dann weggegangen.
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] verwendet es für den, der sich über das vollkommene Gesetz beugt und dabei bleibt (*Jakobus* 1:25). Der andere, [[L-homme-au-miroir|der Mann am Spiegel]], hatte sich angesehen und war dann weggegangen.
 
 ## Woher wir das wissen
 

@@ -14,7 +14,7 @@ The first time, this torment has a limit. Some locusts are allowed, not to kill,
 
 Then the word passes to [[Bavel|Bāvèl]], the great city that calls herself a queen. “*As much as she gave herself* **kāvōd** *and lived in luxury, give her that much* basanismon *and mourning*” (*Revelation* 18:7). The kings of the earth, who lived in luxury with her, stand far off, “*for fear of her* basanismou” (*Revelation* 18:10).
 
-For those who bow down before the beast, the smoke of this torment rises “*to the ages of ages*” (*Revelation* 14:11).
+For those who bow down before [[Le-huitieme-roi-de-la-vision|the beast]], the smoke of this torment rises “*to the ages of ages*” (*Revelation* 14:11).
 
 ## How we know this
 

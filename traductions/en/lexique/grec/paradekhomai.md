@@ -11,7 +11,7 @@
 
 Something arrives from someone else, and you take it in. A magistrate receives objects to be listed in the inventory. A pupil receives the teacher's lesson. A city lets someone enter. Each time, Greek says (*paradekhomai* / παραδέχομαι), from *dekhomai*, “to receive”.
 
-So there is ==a door, and someone who agrees to open it==. In the parable of the sower, the good soil is those who “*hear the word,* paradekhontai *it and bear fruit*” (*Mark* 4:20). Others had heard it too, and the thorns choked it.
+So there is ==a door, and someone who agrees to open it==. In the parable of the [[Le-semeur|sower]], the good soil is those who “*hear the word,* paradekhontai *it and bear fruit*” (*Mark* 4:20). Others had heard it too, and the thorns choked it.
 
 The door can stay shut. “*Against an elder, do not* paradekhou *an accusation, except on the word of two or three witnesses*” (*1 Timothy* 5:19).
 

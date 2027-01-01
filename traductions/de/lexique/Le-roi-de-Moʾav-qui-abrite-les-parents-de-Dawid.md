@@ -2,7 +2,7 @@
 
 ## In Mitspéh von Mōʾāv
 
-[[Dawid|Dāwid]] ist auf der Flucht, und [[Shaʾul-fils-de-Qish|Shāʾūl]] sucht ihn. Er kommt nach Mitspéh, im Land [[Moʾav|Mōʾāv]], und bittet den **mèlèkh**, seinen Vater und [[La-mere-de-Dawid|seine Mutter]] bei sich aufzunehmen, „*bis ich weiß, was* **ʾĔlohīm** *mit mir tun wird*“ (*1. Samuel* 22:3).
+[[Dawid|Dāwid]] ist auf der Flucht, und [[Shaʾul-fils-de-Qish|Shāʾūl]] sucht ihn. Er kommt nach [[Mitspeh-de-Moʾav|Mitspéh]], im Land [[Moʾav|Mōʾāv]], und bittet den **mèlèkh**, seinen Vater und [[La-mere-de-Dawid|seine Mutter]] bei sich aufzunehmen, „*bis ich weiß, was* **ʾĔlohīm** *mit mir tun wird*“ (*1. Samuel* 22:3).
 
 Der Text sagt nicht, was der König antwortet. Aber die Eltern lassen sich dort nieder: „*Sie blieben bei ihm die ganze Zeit, die* [[Dawid|Dāwid]] *in der Festung war*“ (*1. Samuel* 22:4). Der Name des Königs wird nicht angegeben.
 

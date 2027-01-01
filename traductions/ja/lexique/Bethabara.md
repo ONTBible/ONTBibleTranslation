@@ -21,14 +21,14 @@
 
 ## 人に見せていた場所
 
-4世紀にエウセビオスは、その場所が人に見せられていて、兄弟たちが今もそこへ身を沈めに来る、と書いています。二世紀のちの、マダバにあるモザイクの地図には、川の近く、西側に、Bēthabara（ベーサ゚バラ′）の名があります。
+4世紀にエウセビオスは、その場所が人に見せられていて、兄弟たちが今もそこへ身を沈めに来る、と書いています。二世紀のちの、[[Medevaʾ|マダバ]]にあるモザイクの地図には、川の近く、西側に、Bēthabara（ベーサ゚バラ′）の名があります。
 
 ## どうして分かるのか
 
 - [*SBL Greek New Testament*](https://sblgnt.com/)、2010年、*ヨハネ福音書* 1:28：ギリシア語本文には*Bēthania*、Béth-ʿAnyāh（ベーㇲ゚＝ʿアンヤー）とあります。
 - [「Bethabara」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/bethabara.html)：名の意味、オリゲネスの役割、Béth-ʿAnyāh（ベーㇲ゚＝ʿアンヤー）と書く古い写本。
 - カイサリアのエウセビオス、[*Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm)、4世紀、*Bēthaabara*の名のところ：人に見せていた場所と、そこで身を沈める人々。
-- [「Al-Maghtas」、英語版*ウィキペディア*](https://en.wikipedia.org/wiki/Al-Maghtas)：オリゲネスの案と、マダバの地図。
+- [「Al-Maghtas」、英語版*ウィキペディア*](https://en.wikipedia.org/wiki/Al-Maghtas)：オリゲネスの案と、[[Medevaʾ|マダバ]]の地図。
 
 ## Source
 

@@ -16,7 +16,7 @@ In [[Korinthos]] packt man [[Sostenes|Sōsthenēs]], den Vorsteher der Synagoge,
 
 ### Sich selbst schlagen
 
-Ein Steuereintreiber bleibt weit weg stehen und will nicht einmal die Augen zu den **shāmayim** heben. „*Er* etupte *sich an die Brust und sagte:* **ʾĔlohīm**, *sei mir günstig*“ (*Lukas* 18:13). Dieselbe Geste machen die Menschen, als sie den Ort verlassen, an dem [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gerade gestorben ist (*Lukas* 23:48).
+[[Le-collecteur-d-impots-qui-prie-au-Temple|Ein Steuereintreiber]] bleibt weit weg stehen und will nicht einmal die Augen zu den **shāmayim** heben. „*Er* etupte *sich an die Brust und sagte:* **ʾĔlohīm**, *sei mir günstig*“ (*Lukas* 18:13). Dieselbe Geste machen die Menschen, als sie den Ort verlassen, an dem [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gerade gestorben ist (*Lukas* 23:48).
 
 ### Ohne die Hand
 

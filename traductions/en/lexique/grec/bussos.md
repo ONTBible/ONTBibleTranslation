@@ -13,7 +13,7 @@ The finest flax, and the linen woven from it: (*bussos* / βύσσος). The wor
 
 Yet in the Septuagint, the Greek translation of the Hebrew Bible, 31 of the 32 uses compared stand for another word: (*shésh* / שֵׁשׁ | *bussos* / βύσσος). This is ==the linen of the Dwelling==, the linen of the curtain on which **kəřūv** are pictured (*Exodus* 26:31).
 
-In a parable, a rich man makes it his everyday clothing: he “*dressed in purple and* busson” (*Luke* 16:19). A poor man covered with sores is lying at his gate.
+In a parable, [[Le-riche-a-la-porte-d-ʾElʿazar|a rich man]] makes it his everyday clothing: he “*dressed in purple and* busson” (*Luke* 16:19). A poor man covered with sores is lying at his gate.
 
 ## How we know this
 

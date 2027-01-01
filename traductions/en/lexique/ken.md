@@ -30,7 +30,7 @@ Here it is written *khén*, with a softer sound, because the word before it ends
 
 In English, “Is that so?” no longer asks about a manner. It asks whether something is true. *Kén* can go that way too, except that the dictionary of Brown, Driver and Briggs counts a second word there, with the same form: *kén*, “right, upright, exact”. [[Yosef-fils-de-Yaʿaqov|Yōséf]]'s brothers use it to defend themselves: “*we are* kénīm, *upright men*” (Genesis 42:11).
 
-From there it is a short step to “yes”. Biblical Hebrew has no everyday word for that, but *kén* sometimes comes close. A woman of [[Yeriḥo|Yəřīḥō]] is asked where the men are, and she answers “kén, *these men came to me*” (Joshua 2:4). That, says the dictionary, is this second word.
+From there it is a short step to “yes”. Biblical Hebrew has no everyday word for that, but *kén* sometimes comes close. A woman of [[Yeriḥo|Yəřīḥō]] is asked where [[Les-deux-espions-de-Yeriḥo|the men]] are, and she answers “kén, *these men came to me*” (Joshua 2:4). That, says the dictionary, is this second word.
 
 Perhaps you hear it again at the ford of the [[Yarden|Yařdén]]. Soldiers there make every fugitive say *shibbolèth*; one of them answers *sibbolèth*, “*and he could not manage to speak* kén” (Judges 12:6). He did not say it right, and it cost him his life. English took the word *shibboleth* from this story, for a small sign that gives an outsider away.
 

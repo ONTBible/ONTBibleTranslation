@@ -8,7 +8,7 @@ Manda decir a [[Raḥav|Řāḥāv]]: «*Haz salir a los hombres que han venido 
 
 ## Engañado
 
-[[Raḥav|Řāḥāv]] ha escondido a los dos hombres. Responde que se fueron al caer la noche, en el momento de cerrar la puerta de la ciudad. Hasta aconseja correr tras ellos. La gente del rey sale hacia los pasos del [[Yarden|Yařdén]] (*Josué* 2:7). Mientras buscan lejos, los dos hombres están en la azotea de [[Raḥav|Řāḥāv]], bajo unos tallos de lino.
+[[Raḥav|Řāḥāv]] ha escondido a [[Les-deux-espions-de-Yeriḥo|los dos hombres]]. Responde que se fueron al caer la noche, en el momento de cerrar la puerta de la ciudad. Hasta aconseja correr tras ellos. La gente del rey sale hacia los pasos del [[Yarden|Yařdén]] (*Josué* 2:7). Mientras buscan lejos, los dos hombres están en la azotea de [[Raḥav|Řāḥāv]], bajo unos tallos de lino.
 
 ## Su final
 

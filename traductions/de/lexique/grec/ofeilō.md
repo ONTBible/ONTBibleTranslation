@@ -8,7 +8,7 @@
 
 ### Gib zurück, was du schuldest
 
-Ein Knecht trifft einen anderen, „*der ihm hundert Denare* ōfeilen“. Er packt ihn, würgt ihn und sagt: „*Gib zurück, wenn du etwas* ofeileis“ (*Matthäus* 18:28). (*ofeilō* / ὀφείλω), das heißt schulden: bei sich haben, was einem anderen zusteht.
+[[Le-serviteur-sans-pitie|Ein Knecht]] trifft [[Le-compagnon-qui-doit-cent-deniers|einen anderen]], „*der ihm hundert Denare* ōfeilen“. Er packt ihn, würgt ihn und sagt: „*Gib zurück, wenn du etwas* ofeileis“ (*Matthäus* 18:28). (*ofeilō* / ὀφείλω), das heißt schulden: bei sich haben, was einem anderen zusteht.
 
 So schulden die Griechen Geld, eine Strafe, ein versprochenes Lied, einen Dank. Eine ihrer Redewendungen sagt sogar: „*Wir alle sind dem Tod geschuldet*“.
 

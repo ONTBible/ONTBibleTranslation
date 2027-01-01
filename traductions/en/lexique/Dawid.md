@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Dāwid* / דָּוִד) — “David” in English Bibles. Its three consonants are those of *dōd* (*dōd* / דּוֹד), ==the beloved==. It is the word of the Song of Songs: “*my beloved is mine and I am his, he who grazes his flock among the lilies*” — *dōdī lī wa-ʾănī lō* (*Song of Songs* 2:16). The same word also means, more simply, ==uncle==: it is the *dōd* of [[Shaʾul-fils-de-Qish|Shāʾūl]] who asks him where he went (*1 Samuel* 10:14).
+(*Dāwid* / דָּוִד) — “David” in English Bibles. Its three consonants are those of *dōd* (*dōd* / דּוֹד), ==the beloved==. It is the word of the Song of Songs: “[[Le-bien-aime-du-Cantique|my beloved]] *is mine and I am his, he who grazes his flock among the lilies*” — *dōdī lī wa-ʾănī lō* (*Song of Songs* 2:16). The same word also means, more simply, ==uncle==: it is the *dōd* of [[Shaʾul-fils-de-Qish|Shāʾūl]] who asks him where he went (*1 Samuel* 10:14).
 
 ==The text does not explain this name.== It tells why [[Moshèh]], [[Yitsḥāq]] or [[Shelomoh|Shəlomoh]] were called what they were; of this one, it says nothing. When we meet him he is already named, the last of the sons, out with the animals. The link with *dōd* is likely, and it is still debated; the text does not make it.
 
@@ -45,7 +45,7 @@ Then he turns the sentence around. It is not Dāwid who will make a house for **
 
 ## What becomes of the house
 
-The shepherd takes the **ʾishshāh** of another man, [[Bat-Shevaʿ|Bath-Shèvaʿ]], and has her husband killed. [[Natan-le-naviʾ|Nāthān]] comes and tells him ==a story about sheep==: a poor man had only one lamb, she ate his bread and slept against him, and the rich man took her (*2 Samuel* 12:3). Dāwid flares up against the rich man. [[Natan-le-naviʾ|Nāthān]] tells him: “*The **ʾīsh** is you*” (12:7).
+The shepherd takes the **ʾishshāh** of another man, [[Bat-Shevaʿ|Bath-Shèvaʿ]], and has her husband killed. [[Natan-le-naviʾ|Nāthān]] comes and tells him ==a story about sheep==: [[Le-pauvre-de-Natan|a poor man]] had only one lamb, she ate his bread and slept against him, and [[Le-riche-de-Natan|the rich man]] took her (*2 Samuel* 12:3). Dāwid flares up against the rich man. [[Natan-le-naviʾ|Nāthān]] tells him: “*The **ʾīsh** is you*” (12:7).
 
 He does not defend himself: *ḥātāʾthī la-YHWH* (*ḥātāʾthī la-YHWH* / חָטָאתִי לַיהוָה) — ==I have missed the mark toward **YHWH**==, the verb **ḥātāʾ** (12:13). The rest of the book is the story of his house tearing itself apart — [[ʾAvshālōm]], then [[ʾĂdoniYYāh]]. He dies old, and he is buried in the city of Dāwid (*1 Kings* 2:10). His son [[Shelomoh|Shəlomoh]] will build the house he did not build.
 

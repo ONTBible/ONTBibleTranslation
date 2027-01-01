@@ -12,7 +12,7 @@
 
 ### Eine Stimme hinter der Tür
 
-Mitten in der Nacht will sich ein Mann drei Brote leihen. Sein Freund antwortet „esōthen“: „*Mach mir keine Umstände, die Tür ist schon verschlossen*“ (*Lukas* 11:7).
+Mitten in der Nacht will sich [[L-ami-qui-demande-trois-pains|ein Mann]] drei Brote leihen. [[L-ami-deja-couche|Sein Freund]] antwortet „esōthen“: „*Mach mir keine Umstände, die Tür ist schon verschlossen*“ (*Lukas* 11:7).
 
 (*esōthen* / ἔσωθεν) hängt an *esō*, „drinnen“, eine Endung an, die den Ausgangspunkt angibt: ==von drinnen==. Die Stimme kommt aus dem Inneren. Das Wort kann aber auch, ohne jede Bewegung, „innen“ bedeuten.
 

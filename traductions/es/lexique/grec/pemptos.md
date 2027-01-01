@@ -12,7 +12,7 @@ Se cuentan cosas que van una tras otra, y se llega a la quinta. (*pemptos* / π�
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la usa las diez veces para (*ḥămīshī* / חֲמִישִׁי | *pemptos* / πέμπτος). Es el adjetivo del quinto día, en *Génesis* 1:23.
 
-Los cuatro usos de la palabra están en el Apocalipsis, y las cuatro veces hay una serie en curso. Cuando se abre el *pemptos* sello, aparecen bajo el altar las **nèfèsh** de los que fueron degollados (*Apocalipsis* 6:9). Cuando el *pemptos* **malʾākh** toca la trompeta, una estrella caída del **shāmayim** recibe la llave del pozo del abismo (*Apocalipsis* 9:1). Otro, *pemptos* también él, derrama su copa sobre el trono de la bestia (*Apocalipsis* 16:10). Y la *pemptos* piedra de cimiento de la muralla de la ciudad es una sardónica (*Apocalipsis* 21:20).
+Los cuatro usos de la palabra están en el Apocalipsis, y las cuatro veces hay una serie en curso. Cuando se abre el *pemptos* sello, aparecen bajo el altar las **nèfèsh** de los que fueron degollados (*Apocalipsis* 6:9). Cuando el *pemptos* **malʾākh** toca la trompeta, una estrella caída del **shāmayim** recibe la llave del pozo del abismo (*Apocalipsis* 9:1). Otro, *pemptos* también él, derrama su copa sobre el trono de [[Le-huitieme-roi-de-la-vision|la bestia]] (*Apocalipsis* 16:10). Y la *pemptos* piedra de cimiento de la muralla de la ciudad es una sardónica (*Apocalipsis* 21:20).
 
 ## Cómo lo sabemos
 

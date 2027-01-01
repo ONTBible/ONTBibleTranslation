@@ -20,7 +20,7 @@ Er ist eine Redensart, die umgeht: „*Ist* [[Shaʾul-fils-de-Qish|Shāʾūl]] *
 
 ### Vom kurzen Satz zur Erzählung
 
-Diese Weite findet sich in den Erzählungen von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wieder. „*Arzt, heile dich selbst*“ ist eine *parabolē* (*Lukas* 4:23): im Griechischen drei Wörter, ein Sprichwort. Der geflickte Mantel ist auch eine (*Lukas* 5:36), ebenso der Sämann, der hinausgeht, um zu säen (*Matthäus* 13:3).
+Diese Weite findet sich in den Erzählungen von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wieder. „*Arzt, heile dich selbst*“ ist eine *parabolē* (*Lukas* 4:23): im Griechischen drei Wörter, ein Sprichwort. Der geflickte Mantel ist auch eine (*Lukas* 5:36), ebenso [[Le-semeur|der Sämann]], der hinausgeht, um zu säen (*Matthäus* 13:3).
 
 Das Wort steht 48-mal bei *Matthäus*, *Markus* und *Lukas*. *Johannes* verwendet es nicht.
 

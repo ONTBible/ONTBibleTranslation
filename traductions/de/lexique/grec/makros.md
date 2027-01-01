@@ -19,7 +19,7 @@ Das Deutsche hat zwei Wörter, „lang“ und „fern“. Dem Griechischen reich
 
 ### Ein fernes Land
 
-Zwei Gleichnisse messen die Entfernung. Der jüngere Sohn zieht „*in ein* makran *Land*“ (*Lukas* 15:13). Auch ein Mann von hoher Geburt reist „*in ein* makran *Land*“, um dort die Königswürde zu empfangen und dann zurückzukommen (*Lukas* 19:12).
+Zwei Gleichnisse messen die Entfernung. [[Le-fils-qui-part-au-loin|Der jüngere Sohn]] zieht „*in ein* makran *Land*“ (*Lukas* 15:13). Auch [[L-homme-bien-ne-qui-va-chercher-un-royaume|ein Mann von hoher Geburt]] reist „*in ein* makran *Land*“, um dort die Königswürde zu empfangen und dann zurückzukommen (*Lukas* 19:12).
 
 Diese Form, *makran*, ist erstarrt. Allein gebraucht, wurde sie zu einem eigenen kleinen Wort, das „weit weg“ bedeutet.
 

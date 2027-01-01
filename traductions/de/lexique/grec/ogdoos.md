@@ -13,7 +13,7 @@
 
 Das Griechische hat auch eine Wendung, die im heutigen Deutsch verschwunden ist. „*Er bewahrte* [[Noaḥ]], ogdoon“ (*2. Petrus* 2:5) heißt nicht, dass er der Letzte in einer Reihe ist. Es heißt: ihn und sieben andere, ==acht im Ganzen==. Früher sagte man dafür „selbacht“.
 
-In der Offenbarung ist das Tier „*selbst ein* ogdoos, *und es gehört zu den sieben*“ (*Offenbarung* 17:11). Der Vers löst das Rätsel nicht.
+In der Offenbarung ist [[Le-huitieme-roi-de-la-vision|das Tier]] „*selbst ein* ogdoos, *und es gehört zu den sieben*“ (*Offenbarung* 17:11). Der Vers löst das Rätsel nicht.
 
 ## Woher wir das wissen
 

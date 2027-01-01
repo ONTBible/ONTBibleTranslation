@@ -11,7 +11,7 @@
 
 ### El portero
 
-Un hombre sale de viaje. Deja su casa, le da a cada uno de sus servidores su trabajo, «*y al portero le mandó que* grēgorē» (*Marcos* 13:34): no dormir. Eso es (*grēgoreō* / γρηγορέω), estar despierto, quedarse despierto.
+[[L-homme-parti-en-voyage|Un hombre]] sale de viaje. Deja su casa, le da a cada uno de sus servidores su trabajo, «*y al portero le mandó que* grēgorē» (*Marcos* 13:34): no dormir. Eso es (*grēgoreō* / γρηγορέω), estar despierto, quedarse despierto.
 
 El verbo es tardío. Se formó sobre un tiempo del verbo *egeirō*, «despertar», el que dice el estado en que uno se encuentra una vez despierto. «Velar» lo traduce bien, si en esa palabra oyes ante todo los ojos abiertos.
 

@@ -9,7 +9,7 @@
 
 ## What the word says
 
-Some [[Saddoukaioi]] question [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: a woman has had seven husbands; whose wife will she be at the rising of the dead? He answers that there, people do not marry. Then he gives the reason: “*They can no longer die, for they are* isangeloi, *and they are sons of* **ʾĔlohīm**” (*Luke* 20:36).
+Some [[Saddoukaioi]] question [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: [[La-femme-aux-sept-freres|a woman]] has had seven husbands; whose wife will she be at the rising of the dead? He answers that there, people do not marry. Then he gives the reason: “*They can no longer die, for they are* isangeloi, *and they are sons of* **ʾĔlohīm**” (*Luke* 20:36).
 
 (*Isangelos* / ἰσάγγελος) joins *isos*, “equal”, and *angelos*, the one who is sent, the **malʾākh**. It is understood as “like the **malʾākhīm**” or “equal to them”. The sentence names only one point in common: death no longer has a hold. It does not say that they become **malʾākhīm**.
 

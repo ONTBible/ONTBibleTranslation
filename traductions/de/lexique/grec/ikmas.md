@@ -10,7 +10,7 @@
 
 Geöltes Leder, ein schwitzender Körper, ein Boden, der nicht trocken ist: In allen dreien steckt (*ikmas* / ἰκμάς), die Feuchtigkeit, die ein Stoff in sich hält. Die Griechen haben es auch vom Wein gesagt.
 
-Das Wort steht nur ein einziges Mal da, im Gleichnis vom Sämann. Ein Teil des Korns fällt auf den Felsen. Es geht trotzdem auf, aber es hält nicht durch: „*Kaum gewachsen, verdorrte es, weil es keine* ikmada *hatte*“ (*Lukas* 8:6).
+Das Wort steht nur ein einziges Mal da, im Gleichnis vom [[Le-semeur|Sämann]]. Ein Teil des Korns fällt auf den Felsen. Es geht trotzdem auf, aber es hält nicht durch: „*Kaum gewachsen, verdorrte es, weil es keine* ikmada *hatte*“ (*Lukas* 8:6).
 
 ## Woher wir das wissen
 

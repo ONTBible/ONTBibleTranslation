@@ -18,7 +18,7 @@ Einfaches Öl heißt *elaion*. Der (*muron* / μύρον) ist das duftende Öl, 
 
 ### Der Preis
 
-In [[Beit-Anyah|Béth-ʿAnyāh]] empören sich einige und rechnen nach: „*Dieser* muron *hätte für mehr als dreihundert Denare verkauft und den Armen gegeben werden können*“ (*Markus* 14:5). In der Offenbarung steht er zwischen den Gewürzen auf der Liste der Waren, die niemand mehr kauft, wenn die große Stadt fällt (*Offenbarung* 18:13).
+In [[Beit-Anyah|Béth-ʿAnyāh]] empören sich einige und rechnen nach: „*Dieser* muron *hätte für mehr als dreihundert Denare verkauft und den Armen gegeben werden können*“ (*Markus* 14:5). In der Offenbarung steht er zwischen den Gewürzen auf der Liste der Waren, die niemand mehr kauft, wenn [[La-grande-prostituee|die große Stadt]] fällt (*Offenbarung* 18:13).
 
 ### Für die Toten
 

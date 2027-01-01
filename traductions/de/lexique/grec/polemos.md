@@ -10,7 +10,7 @@
 
 ### Der Krieg und die Schlacht
 
-Ein König hat zehntausend Mann. Ein anderer rückt mit zwanzigtausend gegen ihn an. Bevor er in den (*polemos* / πόλεμος) zieht, setzt er sich hin und überlegt, ob er dazu imstande ist (*Lukas* 14:31). Wenn nicht, schickt er Leute und lässt fragen, was zum **shālōm** führt, solange der andere noch weit weg ist.
+[[Le-roi-qui-compte-ses-soldats|Ein König]] hat zehntausend Mann. [[L-autre-roi-aux-vingt-mille-hommes|Ein anderer]] rückt mit zwanzigtausend gegen ihn an. Bevor er in den (*polemos* / πόλεμος) zieht, setzt er sich hin und überlegt, ob er dazu imstande ist (*Lukas* 14:31). Wenn nicht, schickt er Leute und lässt fragen, was zum **shālōm** führt, solange der andere noch weit weg ist.
 
 Das Deutsche trennt den Krieg, der dauert, von der Schlacht, die an einem Tag geschlagen wird. Der griechische *polemos* umfasst beides. Er kann sogar ein Kampf Mann gegen Mann sein. „*Wenn die Trompete einen undeutlichen Ton gibt, wer wird sich dann zum* polemos *bereit machen?*“ (*1. Korinther* 14:8): Hier ist es der Kampf, der unmittelbar bevorsteht.
 

@@ -11,13 +11,13 @@
 
 ### Die Handbewegung
 
-„*Hört zu. Seht, der* speirōn *ging hinaus, um zu* speirai“ (*Markus* 4:3). Ein Mann wirft Körner aus. (*Speirō* / σπείρω) heißt säen. Ein Teil fällt an den Wegrand, wird zertreten, und die Vögel fressen ihn (*Lukas* 8:5). Das Verb bedeutet auch ausstreuen, zerstreuen: Die Griechen sagten es von Gold, das man um sich wirft, von einem Gerücht, von Menschen, die über ein Land verteilt sind.
+„*Hört zu. Seht, der* speirōn *ging hinaus, um zu* speirai“ (*Markus* 4:3). [[Le-semeur|Ein Mann]] wirft Körner aus. (*Speirō* / σπείρω) heißt säen. Ein Teil fällt an den Wegrand, wird zertreten, und die Vögel fressen ihn (*Lukas* 8:5). Das Verb bedeutet auch ausstreuen, zerstreuen: Die Griechen sagten es von Gold, das man um sich wirft, von einem Gerücht, von Menschen, die über ein Land verteilt sind.
 
 Mehr als die Hälfte der Stellen, 35 von 52, steht bei *Matthäus*, *Markus* und *Lukas*.
 
 ### Was gesät wird
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erklärt seinen Jüngern die Geschichte selbst: „*Der* speirōn speirei *das Wort*“ (*Markus* 4:14). Bei *Matthäus* hat ein anderes Gleichnis eine andere Saat. Wer sät, ist der Menschensohn, und der gute Same, das sind „*die Söhne der Königsherrschaft*“ (*Matthäus* 13:37-38). ==Dasselbe Bild dient zweimal und meint nicht dasselbe.==
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erklärt seinen Jüngern die Geschichte selbst: „*Der* speirōn speirei *das Wort*“ (*Markus* 4:14). Bei *Matthäus* hat ein anderes Gleichnis eine andere Saat. [[Le-maitre-du-champ-aux-ivraies|Wer sät]], ist der Menschensohn, und der gute Same, das sind „*die Söhne der Königsherrschaft*“ (*Matthäus* 13:37-38). ==Dasselbe Bild dient zweimal und meint nicht dasselbe.==
 
 ### Säen und ernten
 

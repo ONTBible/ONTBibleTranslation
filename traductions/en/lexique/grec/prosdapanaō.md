@@ -11,7 +11,7 @@
 
 The bill at the inn may be longer than expected. (*Prosdapanaō* / προσδαπανάω) is to spend on top of what has already been paid: *dapanaō*, “to spend”, and *pros*, “in addition”.
 
-A man from [[Shomron|Shoməřōn]] has taken a wounded man to an inn and cared for him. The next day, he gives two denarii to the innkeeper: “*Take care of him, and whatever you* prosdapanēsēs, *I myself, when I come back, will repay you*” (*Luke* 10:35). The amount is left open.
+[[Le-Samaritain-qui-s-arrete|A man]] from [[Shomron|Shoməřōn]] has taken [[L-homme-blesse-sur-la-route-de-Yeriḥo|a wounded man]] to an inn and cared for him. The next day, he gives two denarii to [[L-aubergiste|the innkeeper]]: “*Take care of him, and whatever you* prosdapanēsēs, *I myself, when I come back, will repay you*” (*Luke* 10:35). The amount is left open.
 
 ## How we know this
 

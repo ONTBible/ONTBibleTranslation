@@ -20,7 +20,7 @@ La **ʾèřèts** es ==el dominio==, la de *mi tierra*: se habita, se recibe, y 
 
 La **ʾădāmāh** es ==el suelo==, la de las uñas: se trabaja, de ella sale uno y a ella vuelve. Puede quedar dañada, y entonces ya no da como antes.
 
-El **tévél** es ==la extensión habitada==, y con él no se hace ==nada==. Hay que detenerse aquí: las dos primeras palabras nombran cosas que se manejan; esta nombra ==la extensión en cuanto sostiene a los que viven==. Quítale los vivos, y la palabra se vuelve un reproche: el rey de [[Bāvèl]] es el que «*hizo del **tévél** un desierto, y arrasó sus ciudades*» (*Isaías* 14:17).
+El **tévél** es ==la extensión habitada==, y con él no se hace ==nada==. Hay que detenerse aquí: las dos primeras palabras nombran cosas que se manejan; esta nombra ==la extensión en cuanto sostiene a los que viven==. Quítale los vivos, y la palabra se vuelve un reproche: [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|el rey]] de [[Bāvèl]] es el que «*hizo del **tévél** un desierto, y arrasó sus ciudades*» (*Isaías* 14:17).
 
 ## Tres cosas que el texto muestra
 

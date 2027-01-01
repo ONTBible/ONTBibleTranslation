@@ -25,7 +25,7 @@ A *Juan* le gusta especialmente: 30 de los 81 usos. Varios hablan de un lugar al
 
 El hebreo construye a menudo un lugar en dos tiempos: (*ʾăshèř* / אֲשֶׁר), «que», y después *shām*, «allí». *Génesis* 13:3 habla así del **māqōm** donde [[ʾAvraham|ʾAvřām]] había acampado, palabra por palabra: «*que su tienda estaba allí*». La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece seis usos comparados de *hopou*, pero cinco corresponden a ese *ʾăshèř*.
 
-El *Apocalipsis* conserva el giro entero, extraño en griego: la mujer huye al desierto, «hopou *tiene, allí, un lugar preparado*» (*Apocalipsis* 12:6).
+El *Apocalipsis* conserva el giro entero, extraño en griego: [[La-femme-vetue-du-soleil|la mujer]] huye al desierto, «hopou *tiene, allí, un lugar preparado*» (*Apocalipsis* 12:6).
 
 ### Un lugar que no es un lugar
 

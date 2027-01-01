@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann aus [[Shomron|Shoməřōn]] findet einen Verletzten am Weg. Er verbindet seine Wunden, gießt Öl und Wein darauf, setzt ihn auf sein Tier und bringt ihn in eine Herberge, „*und er* epemelēthē *sich um ihn*“ (*Lukas* 10:34). Am nächsten Tag gibt er dem Wirt zwei Denare, mit demselben Verb: „Epimelēthēti *dich um ihn*“ (*Lukas* 10:35). ==Die Fürsorge geht von einer Hand in die andere.==
+[[Le-Samaritain-qui-s-arrete|Ein Mann]] aus [[Shomron|Shoməřōn]] findet [[L-homme-blesse-sur-la-route-de-Yeriḥo|einen Verletzten]] am Weg. Er verbindet seine Wunden, gießt Öl und Wein darauf, setzt ihn auf sein Tier und bringt ihn in eine Herberge, „*und er* epemelēthē *sich um ihn*“ (*Lukas* 10:34). Am nächsten Tag gibt er [[L-aubergiste|dem Wirt]] zwei Denare, mit demselben Verb: „Epimelēthēti *dich um ihn*“ (*Lukas* 10:35). ==Die Fürsorge geht von einer Hand in die andere.==
 
 Das Verb (*epimeleomai* / ἐπιμελέομαι) bedeutet „sich kümmern“ und auch „für etwas zuständig sein“. Die Griechen sagen es von einem militärischen Kommando. Im ersten Brief an [[Timoteos|Timotheos]] berühren sich beide Bedeutungen. Er spricht von dem, der über eine Versammlung wacht: „*Wenn jemand sein eigenes Haus nicht zu führen weiß, wie* epimelēsetai *er sich um einen* **qāhāl** *von* **ʾĔlohīm**?“ (*1. Timotheus* 3:5).
 

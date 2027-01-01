@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Abre un boquete en la casa, viene a una hora que el dueño no conoce (*Mateo* 24:43). El (*kleptēs* / κλέπτης) es el ladrón, el que actúa ==a escondidas==. El bandido que ataca a cara descubierta tiene otro nombre, *lēstēs*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pone juntos a los dos: el que trepa en vez de entrar por la puerta del corral, «*ese es un* kleptēs *y un bandido*» (*Juan* 10:1).
+Abre un boquete en la casa, viene a una hora que [[Le-maitre-de-maison-et-le-voleur|el dueño]] no conoce (*Mateo* 24:43). El (*kleptēs* / κλέπτης) es el ladrón, el que actúa ==a escondidas==. El bandido que ataca a cara descubierta tiene otro nombre, *lēstēs*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pone juntos a los dos: el que trepa en vez de entrar por la puerta del corral, «*ese es un* kleptēs *y un bandido*» (*Juan* 10:1).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, pone esta palabra casi siempre para el (*gannāv* / גַּנָּב | *kleptēs* / κλέπτης), en 13 de los 14 usos comparados.
 

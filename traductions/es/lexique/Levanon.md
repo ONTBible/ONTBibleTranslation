@@ -18,7 +18,7 @@ Quizá de sus acantilados claros. Quizá de su nieve: «*¿deja la nieve del Lə
 
 ## Árboles que suben rectos
 
-El olivo y la higuera dan aceite, frutos, sombra. Para una viga larga hace falta otro árbol. En las laderas del Ləvānōn, los cedros pueden subir hasta cuarenta metros. Su madera es sólida y huele bien: el amado del *Cantar de los Cantares* dice que los vestidos de su prometida tienen «*el olor del Ləvānōn*» (*Cantar de los Cantares* 4:11).
+El olivo y la higuera dan aceite, frutos, sombra. Para una viga larga hace falta otro árbol. En las laderas del Ləvānōn, los cedros pueden subir hasta cuarenta metros. Su madera es sólida y huele bien: [[Le-bien-aime-du-Cantique|el amado]] del *Cantar de los Cantares* dice que los vestidos de [[La-Shulammit|su prometida]] tienen «*el olor del Ləvānōn*» (*Cantar de los Cantares* 4:11).
 
 Todo el Oriente la quería. Los barcos la llevaban a [[Mitsrayim|Mitsřayim]]. Unos reyes de Asiria cuentan que subieron ellos mismos a cortarla para sus templos.
 

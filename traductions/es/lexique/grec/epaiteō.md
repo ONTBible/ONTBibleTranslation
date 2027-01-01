@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-Un administrador va a perder su puesto. Busca qué le queda: «*Cavar, no tengo fuerzas;* epaitein, *me da vergüenza*» (*Lucas* 16:3). El verbo (*epaiteō* / ἐπαιτέω) significa mendigar.
+[[L-intendant-habile|Un administrador]] va a perder su puesto. Busca qué le queda: «*Cavar, no tengo fuerzas;* epaitein, *me da vergüenza*» (*Lucas* 16:3). El verbo (*epaiteō* / ἐπαιτέω) significa mendigar.
 
 Está hecho de *aiteō*, «pedir», y de *epi*, que añade. Entre los griegos significó primero «pedir además», «reclamar todavía más». Después sirvió para el que tiende la mano cada día para vivir.
 

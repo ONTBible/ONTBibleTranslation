@@ -15,7 +15,7 @@
 
 Weit im Norden, wo Syrien heute an die Türkei grenzt, ragt ein Berg direkt am Meer auf. Dort sammeln sich die Gewitter. Die Leute von Ugarit, einer Stadt etwa dreißig Kilometer entfernt, nannten ihn Tsapunu. In ihren Erzählungen hatte der Gott des Gewitters, [[Baʿal]], dort seinen Palast.
 
-Die Bibel kennt diese Vorstellung von einem Berg der Götter. *Jesaja* lässt den **mèlèkh** von [[Bavel|Bāvèl]] sprechen, einen König, der sich über alles erhaben glaubt: „*Ich werde auf dem Berg der Versammlung thronen, am äußersten Ende des* tsāfōn“ (*Jesaja* 14:13). Ein Psalm gibt dieselben Worte, „*das äußerste Ende des* tsāfōn“, [[Tsiyyon|Tsiyyōn]], dem Hügel von **YHWH** (*Psalmen* 48:3 (48:2)).
+Die Bibel kennt diese Vorstellung von einem Berg der Götter. *Jesaja* lässt den **mèlèkh** von [[Bavel|Bāvèl]] sprechen, [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|einen König]], der sich über alles erhaben glaubt: „*Ich werde auf dem Berg der Versammlung thronen, am äußersten Ende des* tsāfōn“ (*Jesaja* 14:13). Ein Psalm gibt dieselben Worte, „*das äußerste Ende des* tsāfōn“, [[Tsiyyon|Tsiyyōn]], dem Hügel von **YHWH** (*Psalmen* 48:3 (48:2)).
 
 ## Die Stadt
 

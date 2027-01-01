@@ -23,7 +23,7 @@ Das Wort kommt von **gāvař**, die Oberhand gewinnen. Der **gibbōř** ist der 
 
 Wenn eine Herrschaft endet, verweist das Buch der Könige auf Archive. Bei zehn Königen nennt es ihre **gəvūřāh**, ihre großen Taten, und manchmal wird es genauer: „*wie er Krieg führte*“ (*2. Könige* 14:28). Bei [[Ḥizqiyyahu|ḤizqiYYāhū]] geht es um etwas anderes: „*seine ganze **gəvūřāh**, und wie er das Becken und den Kanal machte und das Wasser in die Stadt leitete*“ (*2. Könige* 20:20).
 
-Ein Weiser hat gesehen, wo diese Kraft endet. Eine kleine Stadt, wenige Männer darin; ein großer König belagert sie. Ein Armer rettet sie durch seine **ḥokhmāh**, und niemand erinnert sich an ihn. „*Besser die **ḥokhmāh** als die **gəvūřāh***“, folgert der Weise, und er fügt hinzu, dass die **ḥokhmāh** des Armen verachtet wird (*Kohelet* 9:14-16).
+Ein Weiser hat gesehen, wo diese Kraft endet. Eine kleine Stadt, wenige Männer darin; [[Le-grand-roi-qui-assiege-la-petite-ville|ein großer König]] belagert sie. [[Le-pauvre-sage-de-la-petite-ville|Ein Armer]] rettet sie durch seine **ḥokhmāh**, und niemand erinnert sich an ihn. „*Besser die **ḥokhmāh** als die **gəvūřāh***“, folgert der Weise, und er fügt hinzu, dass die **ḥokhmāh** des Armen verachtet wird (*Kohelet* 9:14-16).
 
 ## Fast wie „Rat und Tat“
 

@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann betrachtet sein Gesicht im Spiegel. Er geht weg, „*und sofort hat er vergessen, wie er aussah*“ (*Jakobus* 1:24). Das Wort (*epilēsmonē* / ἐπιλησμονή) nennt dieses Vergessen. Es gehört zur selben Familie wie das Verb „vergessen“ in diesem Vers.
+[[L-homme-au-miroir|Ein Mann]] betrachtet sein Gesicht im Spiegel. Er geht weg, „*und sofort hat er vergessen, wie er aussah*“ (*Jakobus* 1:24). Das Wort (*epilēsmonē* / ἐπιλησμονή) nennt dieses Vergessen. Es gehört zur selben Familie wie das Verb „vergessen“ in diesem Vers.
 
 Der nächste Satz spricht vom Gegenteil dieses Mannes. Er hat sich über das Gesetz der Freiheit gebeugt und ist dabei geblieben. Er ist „*kein Hörer der* epilēsmonēs *geworden, sondern ein Täter des Werks*“ (*Jakobus* 1:25). „Ein Hörer der Vergesslichkeit“: Das Griechische setzt ein Nomen, wo man im Deutschen eher ein Adjektiv nimmt, „ein vergesslicher Hörer“.
 

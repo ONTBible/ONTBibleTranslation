@@ -10,7 +10,7 @@
 
 Una sirvienta vierte el agua de un cántaro sobre unas manos tendidas; se llena una copa; se echa la tierra sobre un muerto. Para cada uno de esos gestos, los griegos dijeron (*epikheō* / ἐπιχέω), «verter sobre».
 
-En la historia que cuenta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un hombre de [[Shomron|Shoməřōn]] encuentra a un herido en el camino. «*Se acercó y le vendó las heridas,* epikheōn *aceite y vino*» (*Lucas* 10:34). Los dos gestos se hacen juntos, vendar y verter. Después sube al hombre a su propia montura.
+En la historia que cuenta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Le-Samaritain-qui-s-arrete|un hombre]] de [[Shomron|Shoməřōn]] encuentra a [[L-homme-blesse-sur-la-route-de-Yeriḥo|un herido]] en el camino. «*Se acercó y le vendó las heridas,* epikheōn *aceite y vino*» (*Lucas* 10:34). Los dos gestos se hacen juntos, vendar y verter. Después sube al hombre a su propia montura.
 
 ## Cómo lo sabemos
 

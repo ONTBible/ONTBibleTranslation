@@ -23,7 +23,7 @@ People are watching [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] to find out “*whether h
 
 ### The wound of the beast
 
-An injury can also close up. *Revelation* shows a beast with one head that seemed to have been struck dead, “*and its deadly wound* etherapeuthē” (*Revelation* 13:3).
+An injury can also close up. *Revelation* shows [[Le-huitieme-roi-de-la-vision|a beast]] with one head that seemed to have been struck dead, “*and its deadly wound* etherapeuthē” (*Revelation* 13:3).
 
 ## How we know this
 

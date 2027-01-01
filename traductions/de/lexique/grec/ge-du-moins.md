@@ -12,7 +12,7 @@
 
 (*ge* / γέ) ist ein winziges Wort, das sich an das vorige hängt und es hervorhebt. Im Deutschen würden wir das mit der Stimme machen oder das Wort kursiv schreiben. Wenn man es übersetzt, dann mit „jedenfalls“, „wenigstens“, „wirklich“. Oft bleibt es unübersetzt.
 
-Ein Mann geht mitten in der Nacht zu seinem Freund und bittet um Brot. Der wird vielleicht nicht aus Freundschaft aufstehen, aber er wird es tun, „*wegen,* ge, *seiner Unverschämtheit*“ (*Lukas* 11:8). ==Das kleine Wort schiebt den anderen Grund beiseite und behält diesen.== Ebenso schreibt [[Shaʾul-de-Tarsos|Shāʾūl]]: „*Wenn ich für andere kein* **shālīaḥ** *bin, für euch* ge *bin ich es*“ (*1. Korinther* 9:2).
+[[L-ami-qui-demande-trois-pains|Ein Mann]] geht mitten in der Nacht zu [[L-ami-deja-couche|seinem Freund]] und bittet um Brot. Der wird vielleicht nicht aus Freundschaft aufstehen, aber er wird es tun, „*wegen,* ge, *seiner Unverschämtheit*“ (*Lukas* 11:8). ==Das kleine Wort schiebt den anderen Grund beiseite und behält diesen.== Ebenso schreibt [[Shaʾul-de-Tarsos|Shāʾūl]]: „*Wenn ich für andere kein* **shālīaḥ** *bin, für euch* ge *bin ich es*“ (*1. Korinther* 9:2).
 
 ### In Gesellschaft
 

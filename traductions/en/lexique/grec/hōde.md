@@ -26,7 +26,7 @@ In the Septuagint, *hōde* most often stands for (*poh* / פֹּה | *hōde* / �
 
 “Here” is not always a place. It can be the point that has been reached. [[Shaʾul-de-Tarsos|Shāʾūl]] has just spoken of stewards, and he goes on: “hōde, *moreover, what is looked for in stewards is that a person be found worthy of trust*” (*1 Corinthians* 4:2).
 
-In the same way, Revelation stops its story to give a warning: “hōde *is the* **ḥokhmāh**”, then it invites the reader to calculate the number of the beast (*Revelation* 13:18).
+In the same way, Revelation stops its story to give a warning: “hōde *is the* **ḥokhmāh**”, then it invites the reader to calculate the number of [[Le-huitieme-roi-de-la-vision|the beast]] (*Revelation* 13:18).
 
 ### Not here
 

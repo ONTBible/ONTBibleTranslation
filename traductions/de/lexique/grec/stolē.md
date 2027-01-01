@@ -12,7 +12,7 @@ Ein Heer ausrüsten, jemanden ausrüsten: Die (*stolē* / στολή) ist zuerst
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an 37 von 53 Stellen (*bègèd* / בֶּגֶד | *stolē* / στολή) wieder, das gewöhnliche hebräische Wort für ein Kleidungsstück.
 
-Hier zeigt das Gewand den Rang. Schreiber „*gehen gern in* stolais *umher*“ und lassen sich gern auf den Plätzen grüßen (*Markus* 12:38). Für den heimgekehrten Sohn befiehlt der Vater: „*Schnell, bringt eine* stolēn, *die beste, und zieht sie ihm an*“ (*Lukas* 15:22).
+Hier zeigt das Gewand den Rang. Schreiber „*gehen gern in* stolais *umher*“ und lassen sich gern auf den Plätzen grüßen (*Markus* 12:38). Für [[Le-fils-qui-part-au-loin|den heimgekehrten Sohn]] befiehlt [[Le-pere-des-deux-fils|der Vater]]: „*Schnell, bringt eine* stolēn, *die beste, und zieht sie ihm an*“ (*Lukas* 15:22).
 
 Fünf von neun Stellen stehen in der *Offenbarung*, wo die *stolai* weiß sind oder gewaschen. Eine Menge, die niemand zählen kann, trägt sie. Diese Menschen haben sie „*im Blut des Lammes*“ weiß gemacht (*Offenbarung* 7:14).
 

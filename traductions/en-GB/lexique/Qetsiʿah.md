@@ -16,7 +16,7 @@
 
 ## A share of the inheritance
 
-A wedding psalm speaks of this bark: the king's clothes smell of myrrh, aloes and cassia (*Psalms* 45:9, which is 45:8 in English Bibles). [[ʾIyyov|ʾIyyōv]] makes it the name of his second daughter (*Job* 42:14).
+A wedding psalm speaks of this bark: [[Le-roi-du-psaume-45|the king]]'s clothes smell of myrrh, aloes and cassia (*Psalms* 45:9, which is 45:8 in English Bibles). [[ʾIyyov|ʾIyyōv]] makes it the name of his second daughter (*Job* 42:14).
 
 He also does something rare for her and her sisters. “*Their father gave them an inheritance among their brothers*” (*Job* 42:15). Usually, a daughter inherits only if there is no son (*Numbers* 27:8). Qətsīʿāh has seven brothers, and she receives her share.
 

@@ -12,7 +12,7 @@ A street leaves the city and becomes a road: that is where the (*diexodos* / δ�
 
 In the Septuagint, the Hebrew mostly has (*tōtsāʾōth* / תּוֹצָאוֹת | *diexodos* / διέξοδος), the ways out: fourteen times out of twenty-one. It is often the point where a border ends (*Joshua* 15:4).
 
-A king whose guests have refused to come sends out his servants: “*Go, then, to the* diexodous *of the roads, and invite to the wedding everyone you find*” (*Matthew* 22:9). One dictionary sees here the place where the roads part; another thinks of the main roads that lead out of the city.
+[[Le-roi-des-noces|A king]] whose guests have refused to come sends out his servants: “*Go, then, to the* diexodous *of the roads, and invite to the wedding everyone you find*” (*Matthew* 22:9). One dictionary sees here the place where the roads part; another thinks of the main roads that lead out of the city.
 
 ## How we know this
 

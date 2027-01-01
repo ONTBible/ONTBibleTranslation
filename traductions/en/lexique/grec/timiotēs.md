@@ -10,7 +10,7 @@
 
 A cargo of gold, pearls, purple cloth, and rare wood is worth a great deal. That value is the (*timiotēs* / τιμιότης), from *timios*, “precious”. In Greek, the word can name a person's dignity as well as the price of a thing.
 
-Here, it is the price. The great city is burning, and the sailors stand far off. They cry woe over her, the city “*in which all those who have ships on the sea grew rich, thanks to her* timiotētos” (*Revelation* 18:19). A translator may write “wealth”. Just before, the list of what she used to buy runs from gold to livestock, and ends with human lives (*Revelation* 18:12-13).
+Here, it is the price. [[La-grande-prostituee|The great city]] is burning, and the sailors stand far off. They cry woe over her, the city “*in which all those who have ships on the sea grew rich, thanks to her* timiotētos” (*Revelation* 18:19). A translator may write “wealth”. Just before, the list of what she used to buy runs from gold to livestock, and ends with human lives (*Revelation* 18:12-13).
 
 ## How we know this
 

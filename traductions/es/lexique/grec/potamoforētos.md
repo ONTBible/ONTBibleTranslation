@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Una serpiente escupe agua detrás de una mujer, «*como un río, para hacerla* potamoforētos» (*Apocalipsis* 12:15). La palabra (*potamoforētos* / ποταμοφόρητος) se lee en dos partes: *potamos*, el río, y un derivado del verbo «llevar». Es lo que ==se lleva la corriente==.
+Una serpiente escupe agua detrás de [[La-femme-vetue-du-soleil|una mujer]], «*como un río, para hacerla* potamoforētos» (*Apocalipsis* 12:15). La palabra (*potamoforētos* / ποταμοφόρητος) se lee en dos partes: *potamos*, el río, y un derivado del verbo «llevar». Es lo que ==se lleva la corriente==.
 
 Solo aparece ahí, y a la mujer no se la lleva el agua. En el versículo siguiente, la **ʾèřèts** acude en su ayuda: «*abrió la boca y se tragó el río*» (*Apocalipsis* 12:16).
 

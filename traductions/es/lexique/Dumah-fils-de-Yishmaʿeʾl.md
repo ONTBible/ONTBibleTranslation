@@ -15,7 +15,7 @@
 
 Dūmāh es el sexto hijo de [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Génesis* 25:14). Es el jefe de un pueblo de Arabia, del que no se cuenta nada.
 
-El nombre vuelve en [[Yeshaʿyahu|YəshaʿYāhū]], a la cabeza de una palabra breve y oscura. Alguien llama desde [[Seʿir|Séʿīř]]: «*Centinela, ¿qué hay de la noche?*» (*Isaías* 21:11). [[Seʿir|Séʿīř]] es el país de [[ʾEdom|ʾĔdōm]]. ¿Es la tierra de este hijo de [[Yishmaʿeʾl|YishmāʿÉʾl]], u otro nombre dado a [[ʾEdom|ʾĔdōm]], «Silencio»? El texto no decide.
+El nombre vuelve en [[Yeshaʿyahu|YəshaʿYāhū]], a la cabeza de una palabra breve y oscura. Alguien llama desde [[Seʿir|Séʿīř]]: «[[Le-guetteur-que-l-on-appelle-de-Seʿir|Centinela]], *¿qué hay de la noche?*» (*Isaías* 21:11). [[Seʿir|Séʿīř]] es el país de [[ʾEdom|ʾĔdōm]]. ¿Es la tierra de este hijo de [[Yishmaʿeʾl|YishmāʿÉʾl]], u otro nombre dado a [[ʾEdom|ʾĔdōm]], «Silencio»? El texto no decide.
 
 ## Ver también
 

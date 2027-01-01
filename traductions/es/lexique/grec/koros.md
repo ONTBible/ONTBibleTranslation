@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un administrador va a perder su puesto. Llama a los deudores de su amo y les rebaja la deuda. Uno de ellos debe «*cien* korous *de trigo*»; escribirá ochenta (*Lucas* 16:7).
+[[L-intendant-habile|Un administrador]] va a perder su puesto. Llama a los deudores de [[Le-riche-a-l-intendant|su amo]] y les rebaja la deuda. [[Le-debiteur-de-ble|Uno de ellos]] debe «*cien* korous *de trigo*»; escribirá ochenta (*Lucas* 16:7).
 
 El (*koros* / κόρος) es una medida para el grano y las cosas secas. El nombre es hebreo: (*koř* / כֹּר | *koros* / κόρος). La Septuaginta, la traducción griega de la Biblia hebrea, ya lo transcribe, y se sirve de él también para otra medida, el *ḥomèř*. Una palabra griega de verdad se escribe igual y significa «saciedad»; no tiene nada que ver con este trigo.
 

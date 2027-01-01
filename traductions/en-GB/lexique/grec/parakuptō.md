@@ -15,7 +15,7 @@ Among the Greeks, the look may be quick, a mere glance. It may also go from outs
 
 At the tomb, it goes from outside in. The disciple who arrived first, “parakupsas, *sees the strips of linen lying there; yet he did not go in*” (*John* 20:5). [[Miryam-de-Migdal|Miřyām of Migdāl]] makes the same movement as she weeps (*John* 20:11).
 
-Two letters take up the image for another kind of looking. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] speaks of the one who has leaned towards “*the perfect law, the law of freedom*” (*James* 1:25). He contrasts him with the man who sees himself in a mirror, goes away and forgets. And the first letter of [[Kefaʾ|Kéfāʾ]] speaks of things announced “*towards which* **malʾākhīm** *desire to* parakupsai” (*1 Peter* 1:12).
+Two letters take up the image for another kind of looking. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] speaks of the one who has leaned towards “*the perfect law, the law of freedom*” (*James* 1:25). He contrasts him with [[L-homme-au-miroir|the man]] who sees himself in a mirror, goes away and forgets. And the first letter of [[Kefaʾ|Kéfāʾ]] speaks of things announced “*towards which* **malʾākhīm** *desire to* parakupsai” (*1 Peter* 1:12).
 
 ## How we know this
 

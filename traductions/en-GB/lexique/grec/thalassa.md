@@ -27,7 +27,7 @@ On a stormy evening, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks to it as if to a 
 
 ### The sea of glass
 
-*Revelation* uses the word more than any other book, twenty-six times. A beast rises out of it (13:1). It gives back its dead (20:13). Before the throne spreads “*something like a* thalassa *of glass*” (*Revelation* 4:6), like crystal. In the house that [[Shelomoh|Shəlomoh]] builds, the Hebrew calls the great metal basin *yām* (*1 Kings* 7:23), and it may come to mind here.
+*Revelation* uses the word more than any other book, twenty-six times. [[Le-huitieme-roi-de-la-vision|A beast]] rises out of it (13:1). The sea gives back its dead (20:13). Before the throne spreads “*something like a* thalassa *of glass*” (*Revelation* 4:6), like crystal. In the house that [[Shelomoh|Shəlomoh]] builds, the Hebrew calls the great metal basin *yām* (*1 Kings* 7:23), and it may come to mind here.
 
 Then come a new **shāmayim** and a new **ʾèřèts**, “*and the* thalassa *is no more*” (*Revelation* 21:1). The text does not say why.
 

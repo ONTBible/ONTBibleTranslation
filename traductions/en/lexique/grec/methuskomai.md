@@ -12,7 +12,7 @@
 
 “*The* methuskomenoi *are drunk at night*” (*1 Thessalonians* 5:7). The Greek sentence has two verbs. One, *methuō*, says that you are drunk. The other, (*methuskomai* / μεθύσκομαι), says that you become so: to get drunk. In the active voice, it is to make someone else drunk.
 
-A servant does this while his master is away. He tells himself that the master is late, starts beating the others, “*eating, drinking and* methuskesthai” (*Luke* 12:45).
+[[Le-serviteur-sage-ou-mauvais|A servant]] does this while his master is away. He tells himself that the master is late, starts beating the others, “*eating, drinking and* methuskesthai” (*Luke* 12:45).
 
 The Greeks also said *methuskomai* of someone who fills himself with food. The letter to the Ephesians sets against each other two ways of being filled: “*and do not* methuskesthe *with wine, in which there is debauchery, but be filled in* **Řūaḥ**” (*Ephesians* 5:18).
 

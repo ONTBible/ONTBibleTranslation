@@ -10,7 +10,7 @@
 
 ### Der, dem man das Haus anvertraut
 
-Ein Herr setzt einen Sklaven über seine Leute, damit er ihnen zur rechten Zeit zu essen gibt. „*Wer ist nun der* pistos *und kluge Sklave?*“ (*Matthäus* 24:45). Man kann auf ihn zählen: Er ist (*pistos* / πιστός).
+Ein Herr setzt [[Le-serviteur-sage-ou-mauvais|einen Sklaven]] über seine Leute, damit er ihnen zur rechten Zeit zu essen gibt. „*Wer ist nun der* pistos *und kluge Sklave?*“ (*Matthäus* 24:45). Man kann auf ihn zählen: Er ist (*pistos* / πιστός).
 
 Das zeigt sich an den kleinen Dingen. „*Wer im Geringsten* pistos *ist, ist auch in vielem* pistos“ (*Lukas* 16:10).
 

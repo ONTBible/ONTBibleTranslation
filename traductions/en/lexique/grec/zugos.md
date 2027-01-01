@@ -14,7 +14,7 @@ A wooden bar holds two animals side by side, and they pull the same plow: this i
 
 The Septuagint, the Greek translation of the Hebrew Bible, knows both objects. Of the 19 uses compared, nine stand for the scales (*moʾzənayim* / מֹאזְנַיִם | *zugos* / ζυγός) and seven for the yoke (*ʿol* / עֹל | *zugos* / ζυγός). ==Greek says in one word what Hebrew keeps apart.==
 
-In the New Testament, the scales appear only once, in the hand of the rider on the black horse (*Revelation* 6:5). At once, something like a voice calls out the price of wheat and barley.
+In the New Testament, the scales appear only once, in the hand of the [[Le-cavalier-au-cheval-noir|rider on the black horse]] (*Revelation* 6:5). At once, something like a voice calls out the price of wheat and barley.
 
 Everywhere else it is the yoke, laid on people. The Galatians must not let themselves be caught again “*under a* zugō *of slavery*” (*Galatians* 5:1). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], for his part, calls those who labor: “*Take my* zugon *upon you*” (*Matthew* 11:29).
 

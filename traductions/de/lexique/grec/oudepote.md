@@ -12,7 +12,7 @@
 
 *Oude*, „nicht einmal“; *pote*, „eines Tages“, „einmal“. Zusammen bedeutet (*oudepote* / οὐδέποτε) „niemals“.
 
-Es kann auf ein ganzes Leben zurückschauen. In [[Lustra]] war ein von Geburt an lahmer Mann „oudepote *gegangen*“ (*Apostelgeschichte* 14:8). Der ältere Sohn im Gleichnis rechnet mit seinem Vater ab: „Oudepote *habe ich ein Gebot von dir übertreten, und mir hast du* oudepote *ein Böckchen gegeben*“ (*Lukas* 15:29).
+Es kann auf ein ganzes Leben zurückschauen. In [[Lustra]] war ein von Geburt an lahmer Mann „oudepote *gegangen*“ (*Apostelgeschichte* 14:8). [[Le-fils-aine-qui-ne-veut-pas-entrer|Der ältere Sohn]] im Gleichnis rechnet mit [[Le-pere-des-deux-fils|seinem Vater]] ab: „Oudepote *habe ich ein Gebot von dir übertreten, und mir hast du* oudepote *ein Böckchen gegeben*“ (*Lukas* 15:29).
 
 Es kann sich auch in die Zukunft vorwagen. „*Ich werde* oudepote *zu Fall kommen*“, sagt [[Kefaʾ|Kéfāʾ]] (*Matthäus* 26:33). Im nächsten Satz kündigt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihm an, dass er ihn noch in dieser Nacht, bevor der Hahn kräht, dreimal verleugnen wird.
 

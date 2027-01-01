@@ -15,7 +15,7 @@ In [[Yerushalayim|Yəřūshālayim]], a dispute around [[Shaʾul-de-Tarsos|Shā�
 
 Around [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], the plural means his soldiers. With them, he treats [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] with contempt and mocks him, before sending him back to [[Pilatos]] (*Luke* 23:11).
 
-Half of the uses are in *Revelation*. A cavalry there numbers “*two myriads of myriads*”, two hundred million (*Revelation* 9:16). Further on, two camps face each other: the armies of the beast and of the kings of the **ʾèřèts**, and that of the rider on the white horse (*Revelation* 19:19).
+Half of the uses are in *Revelation*. A cavalry there numbers “*two myriads of myriads*”, two hundred million (*Revelation* 9:16). Further on, two camps face each other: the armies of [[Le-huitieme-roi-de-la-vision|the beast]] and of the kings of the **ʾèřèts**, and that of the rider on the white horse (*Revelation* 19:19).
 
 ## How we know this
 

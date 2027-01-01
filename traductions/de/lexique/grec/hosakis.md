@@ -15,7 +15,7 @@ An seinen drei Stellen hier folgt darauf *ean*, das die Sache offen lässt: „j
 
 An zweien geht es um den Becher. „*Tut dies,* hosakis *ihr trinkt, zur Erinnerung an mich*“ (*1. Korinther* 11:25). Und dann: „hosakis *ihr dieses Brot esst und den Becher trinkt, verkündet ihr den Tod des Herrn, bis er kommt*“ (*1. Korinther* 11:26). Wie oft das sein soll, legen die beiden Sätze nicht fest.
 
-Die dritte Stelle handelt von zwei Zeugen. Sie haben die Macht, die **ʾèřèts** mit jeder Plage zu schlagen, „hosakis *sie es wollen*“ (*Offenbarung* 11:6).
+Die dritte Stelle handelt von [[Les-deux-temoins-de-la-vision|zwei Zeugen]]. Sie haben die Macht, die **ʾèřèts** mit jeder Plage zu schlagen, „hosakis *sie es wollen*“ (*Offenbarung* 11:6).
 
 ## Woher wir das wissen
 

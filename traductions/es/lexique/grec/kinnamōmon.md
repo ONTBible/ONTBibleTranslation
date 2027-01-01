@@ -12,7 +12,7 @@ Una especia perfumada: (*kinnamōmon* / κιννάμωμον), la canela. Un dic
 
 La Septuaginta, la traducción griega de la Biblia hebrea, pone *kinnamōmon* en el jardín del *Cantar de los Cantares* (*Cantar de los Cantares* 4:14).
 
-En el *Apocalipsis*, abre un tramo de una larga lista, el cargamento que ya nadie le compra a la gran ciudad: «*y* kinnamōmon, *y amomo, y perfumes, y mirra*» (*Apocalipsis* 18:13). La lista termina con **nèfèsh** humanas.
+En el *Apocalipsis*, abre un tramo de una larga lista, el cargamento que ya nadie le compra a [[La-grande-prostituee|la gran ciudad]]: «*y* kinnamōmon, *y amomo, y perfumes, y mirra*» (*Apocalipsis* 18:13). La lista termina con **nèfèsh** humanas.
 
 ## Cómo lo sabemos
 

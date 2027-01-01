@@ -10,7 +10,7 @@
 
 In [[Athenai|Athēnai]], *hoi pentakosioi*, “the Five Hundred”, were a council. The number was enough to name it. (*pentakosioi* / πεντακόσιοι) means five hundred, in a single word. Hebrew uses two, “five” and “hundreds”: so *ḥămésh méʾōth*, for men of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chronicles* 4:42).
 
-The word is used twice here. The first time, it is ==a debt==. A lender has two debtors: “*one owed* pentakosia *denarii, the other fifty*” (*Luke* 7:41). Neither can pay, and he cancels the debt for both. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks which of them will love him more.
+The word is used twice here. The first time, it is ==a debt==. [[Le-preteur-aux-deux-debiteurs|A lender]] has two debtors: “*one owed* pentakosia *denarii, the other fifty*” (*Luke* 7:41). Neither can pay, and he cancels the debt for both. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks which of them will love him more.
 
 The second time, it is ==a crowd of witnesses==. The Anointed One, risen, showed himself “*to more than* pentakosiois *brothers at one time, most of whom remain until now, but some have fallen asleep*” (*1 Corinthians* 15:6). So [[Shaʾul-de-Tarsos|Shāʾūl]] is writing while most of them are still alive.
 

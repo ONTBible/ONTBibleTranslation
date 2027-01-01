@@ -11,7 +11,7 @@
 
 ### Den Blicken entziehen
 
-Ein Mann findet einen Schatz in einem Acker und versteckt ihn wieder (*Matthäus* 13:44). Ein anderer hat Angst vor seinem Herrn: „Ekrupsa *dein Talent in der Erde*“ (*Matthäus* 25:25). Das Verb heißt (*kruptō* / κρύπτω). Ein benachbartes Verb, *kaluptō*, sagt nur, dass man etwas zudeckt. *Kruptō* deckt zu, damit man es nicht findet.
+[[L-homme-au-tresor-cache|Ein Mann]] findet einen Schatz in einem Acker und versteckt ihn wieder (*Matthäus* 13:44). [[Le-serviteur-qui-enterre-son-talent|Ein anderer]] hat Angst vor [[Le-maitre-des-talents|seinem Herrn]]: „Ekrupsa *dein Talent in der Erde*“ (*Matthäus* 25:25). Das Verb heißt (*kruptō* / κρύπτω). Ein benachbartes Verb, *kaluptō*, sagt nur, dass man etwas zudeckt. *Kruptō* deckt zu, damit man es nicht findet.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, teilen sich mehrere hebräische Verben die 57 verglichenen Stellen, und keines überwiegt. Das häufigste, *tāman*, kommt 14-mal vor.
 
@@ -21,7 +21,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, teilen
 
 ### Was im Verborgenen arbeitet
 
-Eine Frau nimmt Sauerteig. Man würde erwarten, dass sie ihn untermischt; im Griechischen heißt es, dass sie diesen Sauerteig in drei Maß Mehl „ekrupsen“, „*bis alles durchsäuert war*“ (*Lukas* 13:21). Das ist ein Bild für die Königsherrschaft von **ʾĔlohīm**.
+[[La-femme-au-levain|Eine Frau]] nimmt Sauerteig. Man würde erwarten, dass sie ihn untermischt; im Griechischen heißt es, dass sie diesen Sauerteig in drei Maß Mehl „ekrupsen“, „*bis alles durchsäuert war*“ (*Lukas* 13:21). Das ist ein Bild für die Königsherrschaft von **ʾĔlohīm**.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt den Kolossern: „*Euer Leben* kekruptai *mit dem Gesalbten in* **ʾĔlohīm**“ (*Kolosser* 3:3). Im nächsten Vers ist der Gesalbte selbst dieses Leben: Wenn er erscheint, werden sie mit ihm erscheinen.
 

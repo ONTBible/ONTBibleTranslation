@@ -8,7 +8,7 @@
 
 Decirle a alguien que hizo bien, eso es (*epaineō* / ἐπαινέω): aprobar, felicitar. El verbo *aineō*, más corto, solo sirve en el Nuevo Testamento para **ʾĔlohīm**; *epaineō* se dirige casi siempre a personas.
 
-En una parábola, el amo «epēnesen *al administrador deshonesto, porque había actuado como hombre sagaz*» (*Lucas* 16:8). La frase sorprende. Dice por qué lo felicita: por su habilidad.
+En una parábola, [[Le-riche-a-l-intendant|el amo]] «epēnesen *al administrador deshonesto, porque había actuado como hombre sagaz*» (*Lucas* 16:8). La frase sorprende. Dice por qué lo felicita: por su habilidad.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] mide esta palabra con los corintios. «*Los* epainō *porque en todo se acuerdan de mí*» (*1 Corintios* 11:2). Después llega a sus comidas, donde uno pasa hambre y otro está borracho: «*¿Los* epainesō? *En esto no* epainō» (*1 Corintios* 11:22).
 

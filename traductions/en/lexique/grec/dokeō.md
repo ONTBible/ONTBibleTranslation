@@ -14,7 +14,7 @@ The idea may be right or wrong; the verb does not say. What comes next decides. 
 
 ### “What do you think?”
 
-Turned another way, the verb asks for an opinion. This is how [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] opens the story of the lost sheep: “*What* dokei *to you?*” (*Matthew* 18:12). Word for word: how does it seem to you? At the end of the story of the man who fell into the hands of robbers, he asks in the same way which of the three, in your opinion, proved to be the neighbor (*Luke* 10:36).
+Turned another way, the verb asks for an opinion. This is how [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] opens the story of the lost sheep: “*What* dokei *to you?*” (*Matthew* 18:12). Word for word: how does it seem to you? At the end of the story of [[L-homme-blesse-sur-la-route-de-Yeriḥo|the man who fell into the hands of robbers]], he asks in the same way which of the three, in your opinion, proved to be the neighbor (*Luke* 10:36).
 
 ### It seemed good
 

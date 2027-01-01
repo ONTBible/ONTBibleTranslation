@@ -10,7 +10,7 @@
 
 Barcos cargados, compras en tierras lejanas: la (*emporia* / ἐμπορία) es el comercio y, en muchos autores griegos, ante todo el que va por mar. La palabra vale también para un negocio en particular, y para la mercancía misma.
 
-En la parábola de la boda, todo está listo y el rey manda llamar a sus invitados. Ellos no hacen caso y se van, «*uno a su propio campo, otro a su* emporia» (*Mateo* 22:5). La frase no da otra excusa.
+En la parábola de la boda, todo está listo y [[Le-roi-des-noces|el rey]] manda llamar a sus invitados. Ellos no hacen caso y se van, «*uno a su propio campo, otro a su* emporia» (*Mateo* 22:5). La frase no da otra excusa.
 
 ## Cómo lo sabemos
 

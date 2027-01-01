@@ -21,7 +21,7 @@ English has a way of saying this: a person “stands” so many feet tall. Heigh
 
 **Qōmāh** (*qōmāh* / קוֹמָה) is made the same way. It comes from **qūm**, to rise, to stand up. **Māqōm**, the place, comes from it too. The **qōmāh** is taken from the ground, upward: ==it is the height of what is standing==.
 
-So it is said of people as well as of boxes and altars. A man looks at the woman he loves: “*your **qōmāh** is like the palm tree*” (*Song of Songs* 7:8 (7:7)).
+So it is said of people as well as of boxes and altars. [[Le-bien-aime-du-Cantique|A man]] looks at [[La-Shulammit|the woman he loves]]: “*your **qōmāh** is like the palm tree*” (*Song of Songs* 7:8 (7:7)).
 
 ## The tallest of the family
 

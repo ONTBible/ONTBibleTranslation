@@ -13,7 +13,7 @@ It is nine o'clock in the morning, and some mockers think they are looking at me
 
 In [[Korinthos]], each one goes ahead with his own dinner, “*and one is hungry, another* methuei” (*1 Corinthians* 11:21).
 
-The Greeks stretched it to what is soaked, like a hide steeped in grease, and to a man dazed by blows. In this way *Revelation* shows a woman “methuousan *with the blood of the* **qədōshīm**” (*Revelation* 17:6).
+The Greeks stretched it to what is soaked, like a hide steeped in grease, and to a man dazed by blows. In this way *Revelation* shows [[La-grande-prostituee|a woman]] “methuousan *with the blood of the* **qədōshīm**” (*Revelation* 17:6).
 
 ## How we know this
 

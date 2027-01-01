@@ -18,7 +18,7 @@ En tres cartas, son animales. El **kohén gādōl** lleva al lugar **qādōsh** 
 
 Los otros veinte usos están en el *Apocalipsis*, y son siempre los mismos seres. En medio del trono y a su alrededor, «*cuatro* zōa *llenos de ojos por delante y por detrás*» (*Apocalipsis* 4:6). El primero se parece a un león, el segundo a un becerro, el tercero tiene como un rostro de hombre, el cuarto se parece a un águila que vuela.
 
-«Animales» los rebaja, y «bestias» engaña, porque la bestia que sube del mar lleva otro nombre, *thērion* (*Apocalipsis* 13:1). ==Es mejor decir: los cuatro vivientes.==
+«Animales» los rebaja, y «bestias» engaña, porque [[Le-huitieme-roi-de-la-vision|la bestia que sube del mar]] lleva otro nombre, *thērion* (*Apocalipsis* 13:1). ==Es mejor decir: los cuatro vivientes.==
 
 ### Los de [[Yeḥezqeʾl|YəḥèzqÉʾl]]
 

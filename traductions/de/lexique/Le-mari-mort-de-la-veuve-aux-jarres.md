@@ -4,7 +4,7 @@
 
 Man kennt ihn nur durch [[La-veuve-aux-jarres-d-huile|seine Witwe]]. Sie schreit zu [[ʾElishaʿ|ʾĔlīshāʿ]]: „*Dein Knecht, mein* **ʾīsh**, *ist tot. Und du, du weißt, dass dein Knecht* **YHWH** *fürchtete*“ (*2. Könige* 4:1).
 
-Er gehörte zu den „*Söhnen der* **nəvīʾīm**“, diesen Männern, die man oft um [[ʾElishaʿ|ʾĔlīshāʿ]] sieht. Er hatte eine Frau und zwei Kinder. [[ʾElishaʿ|ʾĔlīshāʿ]] kannte ihn. Er hinterlässt Schulden, und [[Le-creancier-de-la-veuve-aux-jarres|der Gläubiger]] kommt, um die beiden Kinder als Sklaven zu nehmen. Der Text nennt seinen Namen nicht. Er sagt weder, woran er gestorben ist, noch, warum er Geld schuldete.
+Er gehörte zu den „*Söhnen der* **nəvīʾīm**“, diesen Männern, die man oft um [[ʾElishaʿ|ʾĔlīshāʿ]] sieht. Er hatte eine Frau und [[Les-deux-fils-de-la-veuve-aux-jarres|zwei Kinder]]. [[ʾElishaʿ|ʾĔlīshāʿ]] kannte ihn. Er hinterlässt Schulden, und [[Le-creancier-de-la-veuve-aux-jarres|der Gläubiger]] kommt, um die beiden Kinder als Sklaven zu nehmen. Der Text nennt seinen Namen nicht. Er sagt weder, woran er gestorben ist, noch, warum er Geld schuldete.
 
 ## Ein Name, den man ihm gegeben hat
 

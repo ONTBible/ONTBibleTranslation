@@ -11,7 +11,7 @@
 
 ### The one who holds out his hand
 
-A man covered with sores is lying in front of a rich man's gateway. His name is [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, the poor man]], and the story introduces him this way: “*a* ptōkhos” (*Luke* 16:20). The (*ptōkhos* / πτωχός) is the beggar. Abbott-Smith connects the word with a verb that means to crouch, to make yourself small.
+A man covered with sores is lying in front of [[Le-riche-a-la-porte-d-ʾElʿazar|a rich man]]'s gateway. His name is [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, the poor man]], and the story introduces him this way: “*a* ptōkhos” (*Luke* 16:20). The (*ptōkhos* / πτωχός) is the beggar. Abbott-Smith connects the word with a verb that means to crouch, to make yourself small.
 
 Greek has another word, *penēs*, for someone who works and lives on little. ==The *ptōkhos* depends on what people give him.== In our texts, the word widens to all those who are in want.
 

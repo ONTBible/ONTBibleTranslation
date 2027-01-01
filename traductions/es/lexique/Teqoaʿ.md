@@ -27,7 +27,7 @@ Cuando expulsan a [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] de [[Bet-ʾEl|Béth
 
 [[Yōʾāv]] quiere que [[Dāwid]] haga volver a su hijo [[ʾAvshālōm]], desterrado por haber matado a su hermano. Manda buscar en Təqōaʿ a ==una **ʾishshāh** que tiene la **ḥokhmāh**== (*2 Samuel* 14:2).
 
-Ella viene de luto, sin haberse perfumado con aceite, y cuenta al rey una historia: sus dos hijos pelearon en el campo, uno mató al otro, y el clan quiere ahora al sobreviviente. ==Apagarían la última brasa que me queda==, y no dejarían a mi **ʾīsh** ni **shém** ni resto sobre la faz de la **ʾădāmāh** (14:7).
+Ella viene de luto, sin haberse perfumado con aceite, y cuenta al rey una historia: sus dos hijos pelearon en el campo, [[Le-fils-meurtrier-dans-le-recit-de-la-femme-de-Teqoaʿ|uno]] mató al [[Le-fils-tue-dans-le-recit-de-la-femme-de-Teqoaʿ|otro]], y el clan quiere ahora al sobreviviente. ==Apagarían la última brasa que me queda==, y no dejarían a [[Le-mari-dans-le-recit-de-la-femme-de-Teqoaʿ|mi]] **ʾīsh** ni **shém** ni resto sobre la faz de la **ʾădāmāh** (14:7).
 
 El rey promete su protección. Entonces ella vuelve la historia hacia él: ==¿por qué el rey no hace volver al que ha desterrado?== (14:13). Y dice una frase sobre la muerte: ==morir, moriremos==; somos como el agua derramada en el suelo, que ya no se recoge. Pero **ʾĔlohīm** no quita una **nèfèsh**: ==forma pensamientos para que el desterrado no quede desterrado lejos de él== (14:14).
 

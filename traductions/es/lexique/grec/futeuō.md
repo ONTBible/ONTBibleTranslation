@@ -16,7 +16,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, lo toma para (*nāta�
 
 ### La viña
 
-Un hombre «efuteusen *una viña*», la rodeó con una cerca, cavó en ella un lagar y construyó una torre (*Marcos* 12:1). [[Yeshaʿyahu|YəshaʿYāhū]] había cantado una viña plantada del mismo modo, con su torre y su lagar (*Isaías* 5:2). El que planta espera fruto: otro hombre viene a buscarlo en su higuera, plantada en su viña, y no lo encuentra (*Lucas* 13:6).
+[[Le-maitre-de-la-vigne-louee|Un hombre]] «efuteusen *una viña*», la rodeó con una cerca, cavó en ella un lagar y construyó una torre (*Marcos* 12:1). [[Yeshaʿyahu|YəshaʿYāhū]] había cantado una viña plantada del mismo modo, con su torre y su lagar (*Isaías* 5:2). El que planta espera fruto: [[Le-proprietaire-du-figuier|otro hombre]] viene a buscarlo en su higuera, plantada en su viña, y no lo encuentra (*Lucas* 13:6).
 
 ### El que planta y el que riega
 

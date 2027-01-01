@@ -10,7 +10,7 @@
 
 ## Was das Wort sagt
 
-Jemand geht zu seinem Freund und bittet ihn um drei Brote. Die Stunde ist schlecht gewählt: „mesonuktiou“ (*Lukas* 11:5), mitten in der Nacht. Das Wort (*mesonuktion* / μεσονύκτιον) verbindet *mesos*, „in der Mitte“, mit *nux*, „die Nacht“. Unser Wort „Mitternacht“ ist genauso gebaut.
+[[L-ami-qui-demande-trois-pains|Jemand]] geht zu [[L-ami-deja-couche|seinem Freund]] und bittet ihn um drei Brote. Die Stunde ist schlecht gewählt: „mesonuktiou“ (*Lukas* 11:5), mitten in der Nacht. Das Wort (*mesonuktion* / μεσονύκτιον) verbindet *mesos*, „in der Mitte“, mit *nux*, „die Nacht“. Unser Wort „Mitternacht“ ist genauso gebaut.
 
 Der Hausherr kann zu vier Zeiten zurückkommen, die [[Markos|Mařqūs]] aufzählt: „*am Abend oder* mesonuktion *oder beim Hahnenschrei oder am Morgen*“ (*Markus* 13:35). Der Auftrag heißt: wach bleiben.
 

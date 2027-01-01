@@ -10,7 +10,7 @@
 
 ### Der Schlag und was er zurücklässt
 
-Auf dem Weg nach [[Yeriḥo|Yəřīḥō]] ziehen Räuber einen Mann aus, bringen ihm *plēgas* bei und gehen weg; „*sie ließen ihn halb tot liegen*“ (*Lukas* 10:30). Die (*plēgē* / πληγή) ist der Schlag, den man bekommt. Sie ist auch die Spur, die bleibt: In [[Filippoi]] nimmt der Kerkermeister [[Shaʾul-de-Tarsos|Shāʾūl]] und [[Silas]] mit und wäscht ihnen „*die* plēgōn“ aus (*Apostelgeschichte* 16:33). Das Deutsche muss zwischen dem Schlag und der Wunde wählen. Das Griechische behält beides.
+Auf dem Weg nach [[Yeriḥo|Yəřīḥō]] ziehen Räuber [[L-homme-blesse-sur-la-route-de-Yeriḥo|einen Mann]] aus, bringen ihm *plēgas* bei und gehen weg; „*sie ließen ihn halb tot liegen*“ (*Lukas* 10:30). Die (*plēgē* / πληγή) ist der Schlag, den man bekommt. Sie ist auch die Spur, die bleibt: In [[Filippoi]] nimmt der Kerkermeister [[Shaʾul-de-Tarsos|Shāʾūl]] und [[Silas]] mit und wäscht ihnen „*die* plēgōn“ aus (*Apostelgeschichte* 16:33). Das Deutsche muss zwischen dem Schlag und der Wunde wählen. Das Griechische behält beides.
 
 ### Von einer höheren Hand geschlagen
 
@@ -18,7 +18,7 @@ Schon die Griechen sprachen von einem Schlag, der von [[Zeus]] kommt. Die Septua
 
 ### Die Plagen
 
-In der *Offenbarung* allein stehen 16 der 22 Stellen. Das Feuer, der Rauch und der Schwefel sind dort drei *plēgai*, und ein Drittel der Menschen stirbt daran (*Offenbarung* 9:18). Man übersetzt dann mit „Plage“, und ==den Schlag hört man nicht mehr==. Dabei nennt dasselbe Buch auch die Schwertwunde *plēgē*, die das Tier überlebt hat (13:14).
+In der *Offenbarung* allein stehen 16 der 22 Stellen. Das Feuer, der Rauch und der Schwefel sind dort drei *plēgai*, und ein Drittel der Menschen stirbt daran (*Offenbarung* 9:18). Man übersetzt dann mit „Plage“, und ==den Schlag hört man nicht mehr==. Dabei nennt dasselbe Buch auch die Schwertwunde *plēgē*, die [[Le-huitieme-roi-de-la-vision|das Tier]] überlebt hat (13:14).
 
 ## Woher wir das wissen
 

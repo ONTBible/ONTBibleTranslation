@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre planta una viña. «*Le* periethēken *una cerca*» (*Mateo* 21:33): la pone todo alrededor. El verbo (*peritithēmi* / περιτίθημι) reúne *peri*, «alrededor», y *tithēmi*, «poner».
+[[Le-maitre-de-la-vigne-louee|Un hombre]] planta una viña. «*Le* periethēken *una cerca*» (*Mateo* 21:33): la pone todo alrededor. El verbo (*peritithēmi* / περιτίθημι) reúne *peri*, «alrededor», y *tithēmi*, «poner».
 
 Sirve para lo que se le pone a alguien. La Septuaginta, la traducción griega de la Biblia hebrea, lo tiene cuando [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] pasa un collar de oro por el cuello de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Génesis* 41:42). Es un hombre al que se eleva.
 

@@ -11,7 +11,7 @@
 
 La punta del dedo, la cima de una montaña, el extremo de un cabo, la frontera de un país: el griego dice (*akron* / ἄκρον) para todo lo que está en la punta, en lo alto o a lo lejos.
 
-Un rico atormentado por el fuego pide que [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] «*moje el* akron *de su dedo en el agua*» (*Lucas* 16:24). En otro lugar, la palabra abarca todo el ancho del mundo: los escogidos son reunidos «*desde el* akron *de la* **ʾèřèts** *hasta el* akron *del* **shāmayim**» (*Marcos* 13:27).
+[[Le-riche-a-la-porte-d-ʾElʿazar|Un rico]] atormentado por el fuego pide que [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] «*moje el* akron *de su dedo en el agua*» (*Lucas* 16:24). En otro lugar, la palabra abarca todo el ancho del mundo: los escogidos son reunidos «*desde el* akron *de la* **ʾèřèts** *hasta el* akron *del* **shāmayim**» (*Marcos* 13:27).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la emplea del mismo modo. En ella traduce sobre todo (*qātsèh* / קָצֶה | *akron* / ἄκρον), «el extremo», 14 de los 44 usos comparados; y 10 veces el pulgar o el dedo gordo del pie, *bohèn*, los extremos del cuerpo.
 

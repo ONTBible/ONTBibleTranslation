@@ -21,7 +21,7 @@ Die Nacht war in Wachen eingeteilt. „*In der* tetartē *Nachtwache*“ kommt [
 
 ### Eine Reihe, die voranschreitet
 
-Sieben von zehn Stellen stehen in der Offenbarung, wo alles der Reihe nach kommt: Lebewesen, Siegel, Trompeten, Schalen. Das „tetarton *Lebewesen gleicht einem fliegenden Adler*“ (*Offenbarung* 4:7). Beim Siegel mit derselben Nummer erscheint ein fahlgrünes Pferd. Der darauf reitet, heißt Tod, und der Ort der Toten folgt ihm. Ihnen wird Macht gegeben „*über den* tetarton *der* **ʾèřèts**“ (*Offenbarung* 6:8). Diesmal bedeutet das Wort „das Viertel“.
+Sieben von zehn Stellen stehen in der Offenbarung, wo alles der Reihe nach kommt: Lebewesen, Siegel, Trompeten, Schalen. Das „tetarton *Lebewesen gleicht einem fliegenden Adler*“ (*Offenbarung* 4:7). Beim Siegel mit derselben Nummer erscheint ein fahlgrünes Pferd. [[Le-cavalier-au-cheval-verdatre|Der darauf reitet]], heißt Tod, und der Ort der Toten folgt ihm. Ihnen wird Macht gegeben „*über den* tetarton *der* **ʾèřèts**“ (*Offenbarung* 6:8). Diesmal bedeutet das Wort „das Viertel“.
 
 ## Woher wir das wissen
 

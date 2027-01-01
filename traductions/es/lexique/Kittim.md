@@ -15,7 +15,7 @@
 
 En sus ocho apariciones, el nombre mira casi siempre hacia mar abierto. De allí viene la madera de los barcos de [[Tsor|Tsoř]], adornada con marfil (*Ezequiel* 27:6). Allí se huye cuando cae [[Tsidon|Tsīdon]] (*Isaías* 23:12). Y cuando *Jeremías* quiere decir «vayan a ver al fin del mundo», dice: «*pasen a las islas de los Kittiyyīm, y vean*» (*Jeremías* 2:10).
 
-Pero lo que está lejos puede venir. [[Bilʿam|Bilʿām]] lo anuncia: «*barcos, del lado de Kittīm*» (*Números* 24:24). La palabra no dice quién va en ellos; dice ==de dónde vienen==. *Daniel* 11:30 la retoma: «*barcos de Kittīm vendrán contra él*»; «él» es el rey del septentrión. La traducción latina escribe allí ==«los romanos»==.
+Pero lo que está lejos puede venir. [[Bilʿam|Bilʿām]] lo anuncia: «*barcos, del lado de Kittīm*» (*Números* 24:24). La palabra no dice quién va en ellos; dice ==de dónde vienen==. *Daniel* 11:30 la retoma: «*barcos de Kittīm vendrán contra él*»; «él» es [[Le-roi-meprise|el rey del septentrión]]. La traducción latina escribe allí ==«los romanos»==.
 
 Los rollos encontrados cerca del mar Muerto hacen lo mismo. En el comentario de *Habacuc*, los Kittīm son ==los romanos==, que acaban de entrar en la historia del país; en el rollo de la Guerra, marchan con los hijos de las tinieblas. Un nombre de isla acaba designando ==la potencia que viene del mar==, sea cual sea en el momento en que se escribe.
 

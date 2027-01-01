@@ -13,7 +13,7 @@
 
 Diez muchachas salen con sus lámparas. Cinco han llevado aceite de reserva. De ellas el relato dice (*fronimos* / φρόνιμος), en plural *fronimoi*. Las otras cinco son *mōrai*, necias (*Mateo* 25:2). Es *fronimos* quien no ha perdido la cabeza y actúa en consecuencia. En español decimos «sensato» o «prudente».
 
-El hombre que construye su casa sobre la roca es *fronimos* (*Mateo* 7:24). El administrador al que se le confía toda la gente de una casa también tiene que serlo (*Lucas* 12:42).
+El hombre que construye su casa sobre la roca es *fronimos* (*Mateo* 7:24). [[Le-serviteur-sage-ou-mauvais|El administrador al que se le confía toda la gente de una casa]] también tiene que serlo (*Lucas* 12:42).
 
 ### Como las serpientes
 

@@ -24,7 +24,7 @@ Veinticuatro veces, el hebreo tiene **tsèdèq**, el orden justo. El comerciante
 
 [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] y [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] «*eran los dos* dikaioi *ante* **ʾĔlohīm**» (*Lucas* 1:6). [[Yosef-epoux-de-Miryam|Yōséf]] también lo es, «*siendo* dikaios *y no queriendo exponerla*»: quiere despedir a [[Miryam-mère-de-Yeshuaʿ|Miřyām]] en secreto (*Mateo* 1:19). El griego no dice si es porque es **tsaddīq**, o a pesar de que lo es.
 
-La palabra vale también para una cosa que corresponde. El dueño de una viña les promete a unos obreros: «*lo que sea* dikaion, *se lo daré a ustedes*» (*Mateo* 20:4).
+La palabra vale también para una cosa que corresponde. [[Le-maitre-de-la-vigne-aux-ouvriers|El dueño de una viña]] les promete a unos obreros: «*lo que sea* dikaion, *se lo daré a ustedes*» (*Mateo* 20:4).
 
 ### El que vivirá
 

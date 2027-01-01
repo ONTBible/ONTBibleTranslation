@@ -21,7 +21,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt d
 
 ### Gute und schlechte Richter
 
-In einem Gleichnis kommt ein *kritēs* vor, der **ʾĔlohīm** nicht fürchtet und vor niemandem Achtung hat (*Lukas* 18:2). Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] zielt auf Leute, die dem Reichen den guten Platz geben und den Armen stehen lassen. Er fragt sie, ob sie nicht zu „kritai *mit bösen Gedanken*“ geworden sind (*Jakobus* 2:4).
+In einem Gleichnis kommt [[Le-juge-sans-crainte|ein]] *kritēs* vor, der **ʾĔlohīm** nicht fürchtet und vor niemandem Achtung hat (*Lukas* 18:2). Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] zielt auf Leute, die [[L-homme-a-l-anneau-d-or|dem Reichen]] den guten Platz geben und [[Le-pauvre-qu-on-laisse-debout|den Armen]] stehen lassen. Er fragt sie, ob sie nicht zu „kritai *mit bösen Gedanken*“ geworden sind (*Jakobus* 2:4).
 
 Das Gegenbild: [[Shaʾul-de-Tarsos|Shāʾūl]] erwartet seinen Kranz vom Herrn, „*dem* **tsaddīq** kritēs“ (*2. Timotheus* 4:8).
 

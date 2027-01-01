@@ -12,7 +12,7 @@ Unos remos sin remeros, una ciudad sin hombres, un santuario despojado: cuando u
 
 Acusan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de expulsar a los *daimonia* por medio de su jefe. Él responde: «*Todo reino dividido contra sí mismo* erēmoutai» (*Mateo* 12:25). *Lucas* 11:17 recoge la misma palabra.
 
-Los otros tres usos apuntan a la gran ciudad del *Apocalipsis*, pintada como una mujer. La bestia y los diez cuernos la dejarán «ērēmōmenēn *y desnuda*» (*Apocalipsis* 17:16). Los mercaderes, que se quedan lejos, la lloran: «*en una sola hora* ērēmōthē *una riqueza tan grande*» (*Apocalipsis* 18:17).
+Los otros tres usos apuntan a [[La-grande-prostituee|la gran ciudad]] del *Apocalipsis*, pintada como una mujer. La bestia y los diez cuernos la dejarán «ērēmōmenēn *y desnuda*» (*Apocalipsis* 17:16). Los mercaderes, que se quedan lejos, la lloran: «*en una sola hora* ērēmōthē *una riqueza tan grande*» (*Apocalipsis* 18:17).
 
 ## Cómo lo sabemos
 

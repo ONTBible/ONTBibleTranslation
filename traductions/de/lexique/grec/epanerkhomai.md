@@ -9,9 +9,9 @@
 
 ## Was das Wort sagt
 
-Ein Mann aus [[Shomron|Shoməřōn]] hat einen Verletzten in die Herberge gebracht. Am nächsten Tag gibt er dem Wirt zwei Denare und verspricht: „*Was du darüber hinaus ausgibst, werde ich dir bezahlen, wenn ich zurückkomme*“ (*Lukas* 10:35). Für „wenn ich zurückkomme“ steht das Verb (*epanerkhomai* / ἐπανέρχομαι): den Weg zurückgehen, wieder dorthin kommen, wo man aufgebrochen ist.
+[[Le-Samaritain-qui-s-arrete|Ein Mann]] aus [[Shomron|Shoməřōn]] hat [[L-homme-blesse-sur-la-route-de-Yeriḥo|einen Verletzten]] in die Herberge gebracht. Am nächsten Tag gibt er [[L-aubergiste|dem Wirt]] zwei Denare und verspricht: „*Was du darüber hinaus ausgibst, werde ich dir bezahlen, wenn ich zurückkomme*“ (*Lukas* 10:35). Für „wenn ich zurückkomme“ steht das Verb (*epanerkhomai* / ἐπανέρχομαι): den Weg zurückgehen, wieder dorthin kommen, wo man aufgebrochen ist.
 
-Auch die andere Stelle steht in einem Gleichnis. Ein Mann aus vornehmem Haus ist in die Ferne gereist, um die Königswürde zu empfangen. „*Als er zurückkam und die Königswürde empfangen hatte*“, lässt er die Diener rufen, denen er Geld dagelassen hatte. Er will wissen, was sie damit verdient haben (*Lukas* 19:15).
+Auch die andere Stelle steht in einem Gleichnis. [[L-homme-bien-ne-qui-va-chercher-un-royaume|Ein Mann aus vornehmem Haus]] ist in die Ferne gereist, um die Königswürde zu empfangen. „*Als er zurückkam und die Königswürde empfangen hatte*“, lässt er die Diener rufen, denen er Geld dagelassen hatte. Er will wissen, was sie damit verdient haben (*Lukas* 19:15).
 
 In beiden Erzählungen gilt: ==Wer zurückkommt, rechnet ab.==
 

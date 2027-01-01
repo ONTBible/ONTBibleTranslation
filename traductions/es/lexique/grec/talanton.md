@@ -18,9 +18,9 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, *talanton* traduce
 
 ### Una deuda y un depósito
 
-Los catorce usos de estos libros están todos en *Mateo*, en dos parábolas. En la primera, le traen a un rey un servidor «*deudor de diez mil* talantōn» (*Mateo* 18:24). El rey le perdona la deuda. El hombre sale y agarra por el cuello a un compañero que le debe cien denarios.
+Los catorce usos de estos libros están todos en *Mateo*, en dos parábolas. En la primera, le traen a [[Le-roi-qui-regle-ses-comptes|un rey]] [[Le-serviteur-sans-pitie|un servidor]] «*deudor de diez mil* talantōn» (*Mateo* 18:24). El rey le perdona la deuda. El hombre sale y agarra por el cuello a [[Le-compagnon-qui-doit-cent-deniers|un compañero]] que le debe cien denarios.
 
-En la segunda, un hombre sale de viaje y confía sus bienes a sus servidores. «*A uno le dio cinco* talanta, *a otro dos, a otro uno, a cada cual según su propia capacidad*» (*Mateo* 25:15). Nuestra palabra «talento» viene de esta, pero hoy designa sobre todo un don natural. En la frase, la capacidad y los *talanta* son ==dos cosas distintas==: la una es del servidor, los otros son del amo. El tercer servidor lo dice al devolver el suyo, que había escondido en la tierra: «*mira, aquí tienes lo tuyo*» (25:25).
+En la segunda, [[Le-maitre-des-talents|un hombre]] sale de viaje y confía sus bienes a sus servidores. «*A uno le dio cinco* talanta, *a otro dos, a otro uno, a cada cual según su propia capacidad*» (*Mateo* 25:15). Nuestra palabra «talento» viene de esta, pero hoy designa sobre todo un don natural. En la frase, la capacidad y los *talanta* son ==dos cosas distintas==: la una es del servidor, los otros son del amo. [[Le-serviteur-qui-enterre-son-talent|El tercer servidor]] lo dice al devolver el suyo, que había escondido en la tierra: «*mira, aquí tienes lo tuyo*» (25:25).
 
 ## Cómo lo sabemos
 

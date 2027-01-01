@@ -8,7 +8,7 @@
 
 Jemandem sagen, dass er es gut gemacht hat, das ist (*epaineō* / ἐπαινέω): zustimmen, loben. Das kürzere Verb *aineō* gilt im Neuen Testament nur **ʾĔlohīm**; *epaineō* richtet sich fast immer an Menschen.
 
-In einem Gleichnis „epēnesen *der Herr den unehrlichen Verwalter, weil er klug gehandelt hatte*“ (*Lukas* 16:8). Der Satz überrascht. Er sagt, wofür der Mann gelobt wird: für sein Geschick.
+In einem Gleichnis „epēnesen [[Le-riche-a-l-intendant|der Herr]] *den unehrlichen Verwalter, weil er klug gehandelt hatte*“ (*Lukas* 16:8). Der Satz überrascht. Er sagt, wofür der Mann gelobt wird: für sein Geschick.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] geht bei den Korinthern sparsam mit diesem Wort um. „*Ich* epainō *euch dafür, dass ihr in allem an mich denkt*“ (*1. Korinther* 11:2). Dann kommt er auf ihre Mahlzeiten, bei denen der eine hungert und der andere betrunken ist: „Epainesō *ich euch? Darin* epainō *ich euch nicht*“ (*1. Korinther* 11:22).
 

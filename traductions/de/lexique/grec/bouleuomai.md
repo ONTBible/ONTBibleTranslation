@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein König zieht gegen einen anderen König in den Krieg. „*Setzt er sich nicht zuerst hin und* bouleusetai, *ob er imstande ist, mit zehntausend Mann dem entgegenzutreten, der mit zwanzigtausend gegen ihn anrückt?*“, fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Lukas* 14:31). Das meint das Verb (*bouleuomai* / βουλεύομαι): ==eine Entscheidung abwägen==, allein oder zu mehreren.
+[[Le-roi-qui-compte-ses-soldats|Ein König]] zieht gegen [[L-autre-roi-aux-vingt-mille-hommes|einen anderen König]] in den Krieg. „*Setzt er sich nicht zuerst hin und* bouleusetai, *ob er imstande ist, mit zehntausend Mann dem entgegenzutreten, der mit zwanzigtausend gegen ihn anrückt?*“, fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Lukas* 14:31). Das meint das Verb (*bouleuomai* / βουλεύομαι): ==eine Entscheidung abwägen==, allein oder zu mehreren.
 
 Es meint auch den Augenblick, in dem die Entscheidung fällt. Über [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] heißt es, seine Gegner „*beschlossen, ihn zu töten*“ (*Johannes* 11:53). Und [[Shaʾul-de-Tarsos|Shāʾūl]], der seine Reisepläne geändert hat, wehrt sich gegen den Vorwurf, leichtfertig zu sein: „*Was ich* bouleuomai, bouleuomai *ich das nach dem* **bāsāř**?“ (*2. Korinther* 1:17).
 

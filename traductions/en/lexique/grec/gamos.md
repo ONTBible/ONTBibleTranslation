@@ -17,13 +17,13 @@ In the Septuagint, only three uses could be compared. Twice, the Hebrew has *mis
 
 ### The king and his guests
 
-*Matthew* has 9 of the 16 uses. In a parable, a king “*made* gamous *for his son*” (*Matthew* 22:2). The guests refuse. The king brings in whoever is found on the roads, and the hall fills up. Yet they are expected to wear “*a garment of* gamou”: a man who does not have one on is questioned, and has nothing to say (*Matthew* 22:11-12).
+*Matthew* has 9 of the 16 uses. In a parable, [[Le-roi-des-noces|a king]] “*made* gamous *for his son*” (*Matthew* 22:2). The guests refuse. The king brings in whoever is found on the roads, and the hall fills up. Yet they are expected to wear “*a garment of* gamou”: [[L-homme-sans-habit-de-noces|a man who does not have one on]] is questioned, and has nothing to say (*Matthew* 22:11-12).
 
 ### Marriage itself
 
 Once, the word speaks of the shared life that follows the feast: “*Let* gamos *be honored by all*” (*Hebrews* 13:4). The Greek sentence has no verb, and it can also be read “is honored”.
 
-*Revelation* announces another wedding: “*it has come, the* gamos *of the lamb, and his wife has made herself ready*” (*Revelation* 19:7).
+*Revelation* announces another wedding: “*it has come, the* gamos *of the lamb, and* [[L-epouse-de-l-agneau|his wife]] *has made herself ready*” (*Revelation* 19:7).
 
 ## How we know this
 

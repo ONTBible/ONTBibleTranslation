@@ -8,11 +8,11 @@
 
 ## Was das Wort sagt
 
-Ein jüngerer Sohn hat alles zusammengepackt, was er hat, er ist in ein fernes Land gezogen, „*und dort verschleuderte er sein Vermögen, denn er lebte* asōtōs“ (*Lukas* 15:13). (*Asōtōs* / ἀσώτως) sagt, wie er lebt: als Verschwender, der nichts zurücklegt.
+[[Le-fils-qui-part-au-loin|Ein jüngerer Sohn]] hat alles zusammengepackt, was er hat, er ist in ein fernes Land gezogen, „*und dort verschleuderte er sein Vermögen, denn er lebte* asōtōs“ (*Lukas* 15:13). (*Asōtōs* / ἀσώτως) sagt, wie er lebt: als Verschwender, der nichts zurücklegt.
 
 Bei den Griechen sagt man dasselbe Wort auch von einem, der verloren ist und bei dem niemand mehr hofft, dass er davonkommt.
 
-Manche übersetzen „zügellos“ oder „ausschweifend“. So weit geht der Vers nicht: Er spricht vom verschleuderten Vermögen. Erst der ältere Bruder wirft dem jüngeren später vor, er habe alles mit Prostituierten durchgebracht (*Lukas* 15:30).
+Manche übersetzen „zügellos“ oder „ausschweifend“. So weit geht der Vers nicht: Er spricht vom verschleuderten Vermögen. Erst [[Le-fils-aine-qui-ne-veut-pas-entrer|der ältere Bruder]] wirft dem jüngeren später vor, er habe alles mit Prostituierten durchgebracht (*Lukas* 15:30).
 
 ## Woher wir das wissen
 

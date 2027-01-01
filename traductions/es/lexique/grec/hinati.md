@@ -10,7 +10,7 @@
 
 «¿Para que qué?» El griego pega dos palabras pequeñas, *hina*, «para que», y *ti*, «qué», y obtiene (*hinati* / ἱνατί): «¿por qué?». Tomada palabra por palabra, la pregunta apunta a la finalidad.
 
-Un hombre lleva tres años buscando fruto en su higuera y no lo encuentra. Le dice a su viñador: «*Córtala;* ¿hinati *deja además inútil la tierra*?» (*Lucas* 13:7).
+[[Le-proprietaire-du-figuier|Un hombre]] lleva tres años buscando fruto en su higuera y no lo encuentra. Le dice a [[Le-vigneron-du-figuier|su viñador]]: «*Córtala;* ¿hinati *deja además inútil la tierra*?» (*Lucas* 13:7).
 
 Dos veces, la palabra viene de un salmo. Los discípulos oran con el primero: «¿Hinati *rugieron los* **gōyim**?» (*Hechos de los Apóstoles* 4:25). El segundo está en el grito de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], que *Mateo* da en su lengua y luego en griego: «**ʾĔlohīm** *mío,* **ʾĔlohīm** *mío,* ¿hinati *me has abandonado*?» (*Mateo* 27:46).
 

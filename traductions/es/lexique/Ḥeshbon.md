@@ -26,7 +26,7 @@ Luego vuelve a ser una ciudad de [[Moʾav|Mōʾāv]]. [[Yeshaʿyahu|YəshaʿYāh
 
 ## Los estanques
 
-Un hombre enamorado piensa en ella: «*Tus ojos son estanques en Ḥèshbōn, junto a la puerta de [[Bat-Rabbim|Bath-Řabbīm]]*» (*Cantar de los Cantares* 7:5 (7:4)). Agua tranquila, al borde de la meseta.
+[[Le-bien-aime-du-Cantique|Un hombre enamorado]] piensa en ella: «*Tus ojos son estanques en Ḥèshbōn, junto a la puerta de [[Bat-Rabbim|Bath-Řabbīm]]*» (*Cantar de los Cantares* 7:5 (7:4)). Agua tranquila, al borde de la meseta.
 
 ## Dónde se encuentra
 

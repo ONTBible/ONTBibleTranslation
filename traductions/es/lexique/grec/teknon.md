@@ -10,7 +10,7 @@
 
 ### El que alguien trajo al mundo
 
-«*Y no tenían* teknon, *porque* [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] *era estéril*» (*Lucas* 1:7). El (*teknon* / τέκνον) es el hijo, niña o niño. La palabra viene del verbo *tiktō*, «traer al mundo». ==Mira al hijo desde sus padres==, y no dice su edad. Los dos hijos que un padre manda a trabajar a su viña son sus *tekna* (*Mateo* 21:28).
+«*Y no tenían* teknon, *porque* [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] *era estéril*» (*Lucas* 1:7). El (*teknon* / τέκνον) es el hijo, niña o niño. La palabra viene del verbo *tiktō*, «traer al mundo». ==Mira al hijo desde sus padres==, y no dice su edad. Los dos hijos que [[Le-pere-qui-envoie-ses-deux-fils-a-la-vigne|un padre]] manda a trabajar a su viña son sus *tekna* (*Mateo* 21:28).
 
 Los poetas griegos la usaban con gusto sobre todo para hablar de la madre. Decían también que las flores son los *tekna* de la tierra.
 

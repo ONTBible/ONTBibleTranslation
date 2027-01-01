@@ -16,7 +16,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, pone ahí por lo gene
 
 ### Arder, curar, recibir
 
-En una parábola, a cinco muchachas les falta aceite y se les apagan las lámparas (*Mateo* 25:8). En el camino, un hombre de [[Shomron|Shoməřōn]] echa «*aceite y vino*» en las heridas de un hombre golpeado (*Lucas* 10:34). Los discípulos «*ungían con* elaion *a muchos enfermos y los curaban*» (*Marcos* 6:13).
+En una parábola, a cinco muchachas les falta aceite y se les apagan las lámparas (*Mateo* 25:8). En el camino, [[Le-Samaritain-qui-s-arrete|un hombre]] de [[Shomron|Shoməřōn]] echa «*aceite y vino*» en las heridas de [[L-homme-blesse-sur-la-route-de-Yeriḥo|un hombre golpeado]] (*Lucas* 10:34). Los discípulos «*ungían con* elaion *a muchos enfermos y los curaban*» (*Marcos* 6:13).
 
 El aceite forma parte también de la acogida. Al anfitrión que lo sentó a su mesa, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice: «*Con aceite no me ungiste la cabeza; ella, en cambio, con perfume me ungió los pies*» (*Lucas* 7:46). El perfume, *muron*, lleva otro nombre.
 

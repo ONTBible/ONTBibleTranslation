@@ -17,7 +17,7 @@ Die Geste kann ganz einfach sein. „*Dem, der dich auf die Wange schlägt,* par
 
 ### Mühe machen
 
-Was man jemandem bereitet, ist nicht immer ein Geschenk. Fünfmal steht das Verb hier mit *kopos*, der Mühe, dem Ärger. Mitten in der Nacht antwortet ein Mann seinem Freund hinter der verschlossenen Tür: „parekhe *mir keinen Ärger*“ (*Lukas* 11:7). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nimmt eine Frau mit denselben Wörtern in Schutz: „*Warum* parekhete *ihr der Frau Mühe?*“ (*Matthäus* 26:10). Und [[Shaʾul-de-Tarsos|Shāʾūl]] schließt einen Brief so: „*Niemand* parekhetō *mir Mühe*“ (*Galater* 6:17).
+Was man jemandem bereitet, ist nicht immer ein Geschenk. Fünfmal steht das Verb hier mit *kopos*, der Mühe, dem Ärger. Mitten in der Nacht antwortet [[L-ami-deja-couche|ein Mann]] [[L-ami-qui-demande-trois-pains|seinem Freund]] hinter der verschlossenen Tür: „parekhe *mir keinen Ärger*“ (*Lukas* 11:7). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nimmt eine Frau mit denselben Wörtern in Schutz: „*Warum* parekhete *ihr der Frau Mühe?*“ (*Matthäus* 26:10). Und [[Shaʾul-de-Tarsos|Shāʾūl]] schließt einen Brief so: „*Niemand* parekhetō *mir Mühe*“ (*Galater* 6:17).
 
 ### Was man aus Eigenem gibt
 

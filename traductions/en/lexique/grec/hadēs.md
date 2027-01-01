@@ -23,7 +23,7 @@ When the realm where the dead go down had to be put into Greek, the translators 
 
 You go down to it. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to [[Kefar-Naḥum|Kəfař-Naḥūm]]: “*down to* hadou *you will go*” (*Matthew* 11:23), at the opposite end from the **shāmayim**. It has gates (*Matthew* 16:18) and keys, held by the one who was dead and who is alive (*Revelation* 1:18).
 
-One story shows a rich man there in torment, who sees [[ʾAvraham|ʾAvřāhām]] from far away (*Luke* 16:23). *Revelation* almost makes a character of it again: it follows death (6:8), gives up its dead, then is thrown with death into the lake of fire (20:13-14).
+One story shows [[Le-riche-a-la-porte-d-ʾElʿazar|a rich man]] there in torment, who sees [[ʾAvraham|ʾAvřāhām]] from far away (*Luke* 16:23). *Revelation* almost makes a character of it again: it follows [[Le-cavalier-au-cheval-verdatre|death]] (6:8), gives up its dead, then is thrown with death into the lake of fire (20:13-14).
 
 ## How we know this
 

@@ -13,7 +13,7 @@
 
 El griego tiene además un giro que el español no tiene. «*Guardó,* ogdoon, *a* [[Noaḥ]]» (*2 Pedro* 2:5) no quiere decir que sea el último de una fila. Quiere decir: él y otros siete, ==ocho en total==.
 
-En el Apocalipsis, la bestia «*es ella misma un* ogdoos, *y es de los siete*» (*Apocalipsis* 17:11). El versículo no resuelve el enigma.
+En el Apocalipsis, [[Le-huitieme-roi-de-la-vision|la bestia]] «*es ella misma un* ogdoos, *y es de los siete*» (*Apocalipsis* 17:11). El versículo no resuelve el enigma.
 
 ## Cómo lo sabemos
 

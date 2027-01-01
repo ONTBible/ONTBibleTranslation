@@ -15,7 +15,7 @@ To do someone a good turn, to grant him what he likes, to give without charging 
 
 ### Cancelling a debt
 
-Two men owe money to the same lender, one of them ten times more than the other. “*Since they had nothing to pay back with, he* ekharisato *both of them*” (*Luke* 7:42). ==The debt becomes a present.== From there, the verb takes on the meaning of forgiving, in about half of its 23 uses. Concerning a man who has caused sadness, [[Shaʾul-de-Tarsos|Shāʾūl]] asks the Corinthians to “kharisasthai *and encourage, for fear that this man may be swallowed up by too great a sadness*” (*2 Corinthians* 2:7).
+Two men owe money to the [[Le-preteur-aux-deux-debiteurs|same lender]], [[Le-debiteur-de-cinq-cents-deniers|one of them]] ten times more than [[Le-debiteur-de-cinquante-deniers|the other]]. “*Since they had nothing to pay back with, he* ekharisato *both of them*” (*Luke* 7:42). ==The debt becomes a present.== From there, the verb takes on the meaning of forgiving, in about half of its 23 uses. Concerning a man who has caused sadness, [[Shaʾul-de-Tarsos|Shāʾūl]] asks the Corinthians to “kharisasthai *and encourage, for fear that this man may be swallowed up by too great a sadness*” (*2 Corinthians* 2:7).
 
 ### Handing over a man
 

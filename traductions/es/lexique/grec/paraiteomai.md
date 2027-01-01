@@ -10,7 +10,7 @@
 
 ### Pedir, y luego pedir que no
 
-El dueño de una casa invita a cenar. Llegada la hora, «*todos, a una, se pusieron a* paraiteisthai» (*Lucas* 14:18). El primero ha comprado un campo, el segundo unos bueyes; uno y otro ruegan que los disculpen. El verbo (*paraiteomai* / παραιτέομαι) viene de *aiteomai*, «pedir para sí».
+[[L-homme-au-grand-repas|El dueño de una casa]] invita a cenar. Llegada la hora, «*todos, a una, se pusieron a* paraiteisthai» (*Lucas* 14:18). [[L-invite-qui-a-achete-un-champ|El primero]] ha comprado un campo, [[L-invite-qui-a-achete-des-boeufs|el segundo]] unos bueyes; uno y otro ruegan que los disculpen. El verbo (*paraiteomai* / παραιτέομαι) viene de *aiteomai*, «pedir para sí».
 
 Tiene dos vertientes. Se pide un favor: en la fiesta, se le soltaba a la multitud «*un preso, el que* parētounto» (*Marcos* 15:6). O bien ==se pide que una cosa no ocurra==. Al pie de la montaña en llamas, los que oían la voz «parētēsanto *que no se les dirigiera una palabra más*» (*Hebreos* 12:19). De ahí, el sentido de rehusar.
 

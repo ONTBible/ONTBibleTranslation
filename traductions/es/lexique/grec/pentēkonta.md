@@ -8,7 +8,7 @@
 
 Una multitud se sienta en la hierba, «*cuadro por cuadro, por cientos y por* pentēkonta» (*Marcos* 6:40). Es el número cincuenta: (*pentēkonta* / πεντήκοντα), construido sobre *pente*, «cinco».
 
-Cuenta también el dinero y el aceite. En una parábola, un hombre debe quinientos denarios, «*el otro* pentēkonta» (*Lucas* 7:41). En otra, un deudor debe cien medidas de aceite. El administrador le dice: «*Toma tu pagaré, siéntate rápido, escribe* pentēkonta» (*Lucas* 16:6).
+Cuenta también el dinero y el aceite. En una parábola, [[Le-debiteur-de-cinq-cents-deniers|un hombre]] debe quinientos denarios, «*el otro* pentēkonta» (*Lucas* 7:41). En otra, [[Le-debiteur-d-huile|un deudor]] debe cien medidas de aceite. [[L-intendant-habile|El administrador]] le dice: «*Toma tu pagaré, siéntate rápido, escribe* pentēkonta» (*Lucas* 16:6).
 
 Cuenta, por fin, los años. A [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le responden: «*¿Todavía no tienes* pentēkonta *años, y has visto a* [[ʾAvraham|ʾAvřāhām]]*?*» (*Juan* 8:57). La cifra parece redonda.
 

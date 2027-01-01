@@ -10,7 +10,7 @@
 
 ### Mit leeren Händen
 
-Ein Herr schickt einen Sklaven, um seinen Anteil am Weinberg zu holen. Die Winzer packen ihn, schlagen ihn „*und schickten ihn* kenon *zurück*“ (*Markus* 12:3). Er zieht mit nichts wieder ab. Das ist die erste Bedeutung von (*kenos* / κενός): leer, wie ein Topf, eine Grube oder eine Hand. Im Lied von [[Miryam-mère-de-Yeshuaʿ|Miřyām]] werden die Reichen so weggeschickt (*Lukas* 1:53).
+[[Le-maitre-de-la-vigne-louee|Ein Herr]] schickt [[Le-premier-serviteur-envoye-aux-vignerons|einen Sklaven]], um seinen Anteil am Weinberg zu holen. Die Winzer packen ihn, schlagen ihn „*und schickten ihn* kenon *zurück*“ (*Markus* 12:3). Er zieht mit nichts wieder ab. Das ist die erste Bedeutung von (*kenos* / κενός): leer, wie ein Topf, eine Grube oder eine Hand. Im Lied von [[Miryam-mère-de-Yeshuaʿ|Miřyām]] werden die Reichen so weggeschickt (*Lukas* 1:53).
 
 ### Was im Hebräischen stand
 

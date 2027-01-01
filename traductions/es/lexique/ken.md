@@ -30,7 +30,7 @@ Aquí se escribe *khén*, con un sonido más suave, porque la palabra anterior a
 
 ## Así es
 
-El hebreo bíblico no tiene una palabra corriente para «sí». *Kén* se acerca a veces. A una mujer de [[Yeriḥo|Yəřīḥō]] le preguntan dónde están los hombres, y ella responde «kén, *esos hombres vinieron a mi casa*» (Josué 2:4). *Así es*, diríamos nosotros, y es un sí.
+El hebreo bíblico no tiene una palabra corriente para «sí». *Kén* se acerca a veces. A una mujer de [[Yeriḥo|Yəřīḥō]] le preguntan dónde están [[Les-deux-espions-de-Yeriḥo|los hombres]], y ella responde «kén, *esos hombres vinieron a mi casa*» (Josué 2:4). *Así es*, diríamos nosotros, y es un sí.
 
 El diccionario de Brown, Driver y Briggs ve ahí otra palabra de la misma forma, *kén*, «justo, recto, exacto». Es la de los hermanos de [[Yosef-fils-de-Yaʿaqov|Yōséf]] cuando se defienden: «*somos* kénīm, *gente recta*» (Génesis 42:11).
 

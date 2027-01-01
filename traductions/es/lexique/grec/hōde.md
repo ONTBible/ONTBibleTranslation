@@ -26,7 +26,7 @@ En la Septuaginta, *hōde* traduce la mayoría de las veces (*poh* / פֹּה | 
 
 «Aquí» no siempre es un sitio. Puede ser el punto al que se ha llegado. [[Shaʾul-de-Tarsos|Shāʾūl]] acaba de hablar de administradores, y continúa: «hōde, *por lo demás, lo que se busca en los administradores es que cada uno resulte digno de confianza*» (*1 Corintios* 4:2).
 
-El Apocalipsis detiene igual su relato para avisar: «hōde *está la* **ḥokhmāh**», y luego invita a calcular el número de la bestia (*Apocalipsis* 13:18).
+El Apocalipsis detiene igual su relato para avisar: «hōde *está la* **ḥokhmāh**», y luego invita a calcular el número de [[Le-huitieme-roi-de-la-vision|la bestia]] (*Apocalipsis* 13:18).
 
 ### Aquí no
 

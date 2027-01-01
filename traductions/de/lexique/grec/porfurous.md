@@ -15,7 +15,7 @@
 
 Hier geht es nur um Kleider. Soldaten legen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] „*einen* porfuroun *Mantel*“ um (*Johannes* 19:2). Er trägt ihn noch, als er herauskommt und man hört: „*Da ist der Mensch*“ (*Johannes* 19:5).
 
-Die beiden anderen Stellen kleiden eine Frau in einer Vision. Sie ist „*in* porfuroun *und Scharlach gekleidet*“ (*Offenbarung* 17:4): Das Adjektiv allein genügt, um das Kleid zu nennen. Später weinen Händler um „*die große Stadt, die in feines Leinen, in* porfuroun *und Scharlach gekleidet war*“ (*Offenbarung* 18:16).
+Die beiden anderen Stellen kleiden [[La-grande-prostituee|eine Frau]] in einer Vision. Sie ist „*in* porfuroun *und Scharlach gekleidet*“ (*Offenbarung* 17:4): Das Adjektiv allein genügt, um das Kleid zu nennen. Später weinen Händler um „*die große Stadt, die in feines Leinen, in* porfuroun *und Scharlach gekleidet war*“ (*Offenbarung* 18:16).
 
 ## Woher wir das wissen
 

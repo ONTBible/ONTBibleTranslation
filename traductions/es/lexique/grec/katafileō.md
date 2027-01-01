@@ -8,7 +8,7 @@
 
 ### El beso dado
 
-Un hijo vuelve, todavía está lejos. Su padre lo ve, corre, «*se le echó al cuello y lo* katefilēsen» (*Lucas* 15:20). El verbo (*katafileō* / καταφιλέω) está hecho sobre *fileō*, «amar, dar un beso». A veces se entiende «besar con ternura». Una mujer que llora «*le* katefilei *los pies*» (*Lucas* 7:38), y los ancianos de [[Efesos]] hacen lo mismo, echados al cuello de [[Shaʾul-de-Tarsos|Shāʾūl]], que se separa de ellos (*Hechos de los Apóstoles* 20:37).
+[[Le-fils-qui-part-au-loin|Un hijo]] vuelve, todavía está lejos. [[Le-pere-des-deux-fils|Su padre]] lo ve, corre, «*se le echó al cuello y lo* katefilēsen» (*Lucas* 15:20). El verbo (*katafileō* / καταφιλέω) está hecho sobre *fileō*, «amar, dar un beso». A veces se entiende «besar con ternura». Una mujer que llora «*le* katefilei *los pies*» (*Lucas* 7:38), y los ancianos de [[Efesos]] hacen lo mismo, echados al cuello de [[Shaʾul-de-Tarsos|Shāʾūl]], que se separa de ellos (*Hechos de los Apóstoles* 20:37).
 
 Es también el beso de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]. Había anunciado: «*aquel a quien yo bese*», con *fileō*. Después «*lo* katefilēsen» (*Mateo* 26:49). ==La señal convenida lleva el verbo simple, el gesto lleva el verbo fuerte.==
 

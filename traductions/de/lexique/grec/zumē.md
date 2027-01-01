@@ -22,7 +22,7 @@ Von diesem Fest geht [[Shaʾul-de-Tarsos|Shāʾūl]] aus: „*Schafft die alte* 
 
 „*Hütet euch vor der* zumēs *der* [[Farisaioi|Pəřūshīm]] *und der* [[Saddoukaioi]]“, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthäus* 16:6). Die Jünger haben vergessen, Brote mitzunehmen, und glauben, er rede davon. Dann verstehen sie, dass er eine Lehre meinte (*Matthäus* 16:12). Bei [[Loukas|Lūqās]] sagt eine ähnliche Warnung, was diese *zumē* ist: die Heuchelei (*Lukas* 12:1).
 
-==Außerhalb des Gleichnisses von der Frau steht das Bild immer für etwas, wovor man sich hütet.== Im Gleichnis ist es die Königsherrschaft, die ihr gleicht.
+==Außerhalb des Gleichnisses von [[La-femme-au-levain|der Frau]] steht das Bild immer für etwas, wovor man sich hütet.== Im Gleichnis ist es die Königsherrschaft, die ihr gleicht.
 
 ## Woher wir das wissen
 

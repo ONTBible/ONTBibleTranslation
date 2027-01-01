@@ -14,7 +14,7 @@ Honey, egg yolk, a young shoot, the face of a frightened man: Greek calls them a
 
 Before the loaves are shared out, the crowd is made to sit down “*on the* khlōrō *grass*” (*Mark* 6:39). The grass is fresh, alive.
 
-Revelation keeps this green for plants: “*all the* khlōros *grass was burned up*” (*Revelation* 8:7). But it also gives the same colour to a horse: “*and look, a* khlōros *horse, and the one sitting on it had the name Death*” (*Revelation* 6:8). You can understand “pale” or “greenish”.
+Revelation keeps this green for plants: “*all the* khlōros *grass was burned up*” (*Revelation* 8:7). But it also gives the same colour to a horse: “*and look, a* khlōros *horse, and* [[Le-cavalier-au-cheval-verdatre|the one sitting on it]] *had the name Death*” (*Revelation* 6:8). You can understand “pale” or “greenish”.
 
 ## How we know this
 

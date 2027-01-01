@@ -48,7 +48,7 @@ En la Reina-Valera de 1909 suenan así: «*maldito el varón que confía en el h
 
 ## «Yo, el gèvèř»
 
-En medio de las Lamentaciones, un hombre toma la palabra: «*Yo, el* **gèvèř** *que ha visto el* **ʿŏnī**» (*ʾănī ha-gèvèř řāʾāh ʿŏnī* / אֲנִי הַגֶּבֶר רָאָה עֳנִי), Lamentaciones 3:1. **ʿŎnī** es el peso que te doblega, y también quedar doblegado.
+En medio de las Lamentaciones, [[Le-gever-des-Lamentations|un hombre]] toma la palabra: «*Yo, el* **gèvèř** *que ha visto el* **ʿŏnī**» (*ʾănī ha-gèvèř řāʾāh ʿŏnī* / אֲנִי הַגֶּבֶר רָאָה עֳנִי), Lamentaciones 3:1. **ʿŎnī** es el peso que te doblega, y también quedar doblegado.
 
 El hombre fuerte y lo que lo dobla caben en la misma frase. El poema que ahí empieza tiene sesenta y seis versículos, el triple que cada uno de los otros cuatro del libro.
 

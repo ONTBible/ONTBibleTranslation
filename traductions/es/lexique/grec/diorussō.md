@@ -12,7 +12,7 @@
 
 Un ladrón no siempre fuerza la puerta: puede abrir un hueco en la pared. (*Diorussō* / διορύσσω) significa «cavar a través», de *dia*, «a través», y *orussō*, «cavar». Los griegos lo dicen de una zanja, y de un muro que se perfora para robar.
 
-Los cuatro usos del Nuevo Testamento hablan de ladrones. No amontonen tesoros en la tierra, dice [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], «*donde unos ladrones* diorussousin *y roban*» (*Mateo* 6:19). En el **shāmayim**, en el versículo siguiente, no perforan nada. En otro lugar, un dueño de casa que supiera la hora del ladrón «*no habría dejado que su casa fuera* diorukhthēnai» (*Lucas* 12:39), que se la perforaran.
+Los cuatro usos del Nuevo Testamento hablan de ladrones. No amontonen tesoros en la tierra, dice [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], «*donde unos ladrones* diorussousin *y roban*» (*Mateo* 6:19). En el **shāmayim**, en el versículo siguiente, no perforan nada. En otro lugar, [[Le-maitre-de-maison-et-le-voleur|un dueño de casa]] que supiera la hora del ladrón «*no habría dejado que su casa fuera* diorukhthēnai» (*Lucas* 12:39), que se la perforaran.
 
 «Entrar a robar» conserva la idea y pierde el agujero. *Job* 24:16 ya habla del que perfora casas en las tinieblas.
 

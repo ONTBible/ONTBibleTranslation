@@ -12,7 +12,7 @@
 
 [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] sends the magi to [[Beit-Leḥem|Béth Lèḥèm]] to look for the child: “epan *you have found him, bring me word*” (*Matthew* 2:8). First they must find, then let him know.
 
-The two other uses are in the same chapter of *Luke*. Each time, a first “when”, *hotan*, sets up a situation, and *epan* brings in its opposite. When a strong man guards his courtyard, his goods are at peace; “epan *a man stronger than he is comes along and defeats him*”, the stronger one takes his weapons (*Luke* 11:22). When the eye is simple, the body is in the light; “epan *it is bad, your body too is in darkness*” (*Luke* 11:34).
+The two other uses are in the same chapter of *Luke*. Each time, a first “when”, *hotan*, sets up a situation, and *epan* brings in its opposite. When [[L-homme-fort-que-l-on-lie|a strong man]] guards his courtyard, his goods are at peace; “epan *a man stronger than he is comes along and defeats him*”, the stronger one takes his weapons (*Luke* 11:22). When the eye is simple, the body is in the light; “epan *it is bad, your body too is in darkness*” (*Luke* 11:34).
 
 ## How we know this
 

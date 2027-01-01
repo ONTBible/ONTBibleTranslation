@@ -8,7 +8,7 @@
 
 Keeping someone else's house, settling what comes in and what goes out: that is (*oikonomeō* / οἰκονομέω). The verb grew wider in Greek. It is said of those who administer a city, and even of a poet who handles his subject well.
 
-A manager is accused, before the rich man who employs him, of wasting his goods. The master calls him: “*Give the account of your management, for you can no longer* oikonomein” (*Luke* 16:2). The verb has no object. It names the whole position, the one the man is about to lose.
+[[L-intendant-habile|A manager]] is accused, before [[Le-riche-a-l-intendant|the rich man]] who employs him, of wasting his goods. The master calls him: “*Give the account of your management, for you can no longer* oikonomein” (*Luke* 16:2). The verb has no object. It names the whole position, the one the man is about to lose.
 
 ## How we know this
 

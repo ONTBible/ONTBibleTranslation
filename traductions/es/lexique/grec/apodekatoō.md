@@ -10,7 +10,7 @@ Se cuenta la cosecha, y una parte de cada diez se pone aparte: es el diezmo, *de
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla a unos escribas y a unos [[Farisaioi|Pəřūshīm]] que lo dan hasta de las hierbas: «*ustedes* apodekatoute *la menta, el eneldo y el comino, y han dejado lo que más pesa en la* Tōřāh, *el juicio, la compasión y la* **ʾĕmūnāh**» (*Mateo* 23:23). Lo que sigue no condena el diezmo: había que hacer esto sin dejar aquello.
 
-En una parábola, uno de los [[Farisaioi|Pəřūshīm]] dice al orar: «*ayuno dos veces por semana,* apodekatō *todo lo que adquiero*» (*Lucas* 18:12).
+En una parábola, [[Le-Farisaios-qui-prie-au-Temple|uno]] de los [[Farisaioi|Pəřūshīm]] dice al orar: «*ayuno dos veces por semana,* apodekatō *todo lo que adquiero*» (*Lucas* 18:12).
 
 En el otro sentido, los hijos de [[Lewi-fils-de-Yaʿaqov|Léwī]] que llegan a ser **kohănīm** tienen orden de *apodekatoun* al pueblo (*Hebreos* 7:5). Son ellos quienes lo reciben.
 

@@ -34,7 +34,7 @@ Elsewhere, he applies it to himself: “*it is no longer I who* zō, *but the An
 
 ### Coming back
 
-A father is celebrating, and he tells the elder son why: “*your brother here was dead, and* ezēsen” (*Luke* 15:32). The son had never stopped breathing. ==He was lost, and he has been found.==
+[[Le-pere-des-deux-fils|A father]] is celebrating, and he tells [[Le-fils-aine-qui-ne-veut-pas-entrer|the elder son]] why: “*your brother here was dead, and* ezēsen” (*Luke* 15:32). [[Le-fils-qui-part-au-loin|The son]] had never stopped breathing. ==He was lost, and he has been found.==
 
 ## How we know this
 

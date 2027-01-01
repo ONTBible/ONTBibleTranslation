@@ -17,7 +17,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, los siete usos com
 
 ### Ante el lobo
 
-«*El* misthōtos, *que no es* **řoʿèh**, *a quien no le pertenecen las ovejas, ve venir al lobo, deja las ovejas y huye*» (*Juan* 10:12). El versículo siguiente da la razón: le pagan, y las ovejas no le importan.
+«*El* misthōtos, *que no es* **řoʿèh**, *a quien no le pertenecen las ovejas, ve venir al lobo, deja las ovejas y huye*» (*Juan* 10:12). El versículo siguiente da la razón: [[Le-mercenaire-qui-fuit-le-loup|le pagan]], y las ovejas no le importan.
 
 ## Cómo lo sabemos
 

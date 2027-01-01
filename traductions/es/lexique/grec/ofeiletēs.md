@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Un rey hace cuentas con sus servidores. Le traen a «*un* ofeiletēs *de diez mil talentos*» (*Mateo* 18:24). El (*ofeiletēs* / ὀφειλέτης) es el deudor, el hombre que debe.
+[[Le-roi-qui-regle-ses-comptes|Un rey]] hace cuentas con sus servidores. Le traen a «*un* ofeiletēs *de diez mil talentos*» (*Mateo* 18:24). El (*ofeiletēs* / ὀφειλέτης) es el deudor, el hombre que debe.
 
 La deuda no siempre es de dinero. Uno puede estar obligado a una tarea: «*Con los* [[Hellenes|Hellēnes]] *y los bárbaros, con los sabios y los insensatos, soy* ofeiletēs», escribe [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romanos* 1:14). El que se hace circuncidar, dice en otra parte, es «ofeiletēs *de cumplir la* Tōřāh *entera*» (*Gálatas* 5:3).
 

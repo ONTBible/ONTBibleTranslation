@@ -10,7 +10,7 @@
 
 ### Fastening, lighting
 
-You tie a rope to a beam, you fix one thing to another: that is the first meaning of (*haptō* / ἅπτω), “fasten”. To set fire to a wick is to fasten the flame to it, too. A woman has lost a drachma: she *haptei* a lamp, sweeps the house and searches (*Luke* 15:8). Four uses out of 39 have this meaning, all in *Luke* and in *Acts of the Apostles*.
+You tie a rope to a beam, you fix one thing to another: that is the first meaning of (*haptō* / ἅπτω), “fasten”. To set fire to a wick is to fasten the flame to it, too. [[La-femme-aux-dix-drachmes|A woman]] has lost a drachma: she *haptei* a lamp, sweeps the house and searches (*Luke* 15:8). Four uses out of 39 have this meaning, all in *Luke* and in *Acts of the Apostles*.
 
 ### Fastening onto, touching
 

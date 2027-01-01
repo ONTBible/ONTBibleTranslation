@@ -27,7 +27,7 @@ You find it again a page later, at [[Bavel|Bāvèl]]: **YHWH** *scatters* the bu
 
 ## The merchant
 
-The word ended up meaning something else: ==a merchant==. The woman of *Proverbs* 31:24 weaves belts and sells them “*to the kənaʿănī*”. The people of the coast did so much trading that their name had become an occupation.
+The word ended up meaning something else: ==a merchant==. [[La-ʾeshet-ḥayil|The woman]] of *Proverbs* 31:24 weaves belts and sells them “*to the kənaʿănī*”. The people of the coast did so much trading that their name had become an occupation.
 
 ## In Greek
 

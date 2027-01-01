@@ -12,7 +12,7 @@
 
 ## Two days at sea
 
-At [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] sees in a vision at night a man who calls to him: “*Cross over to* [[Makedonia|Makedonia]]*, come and help us*” (*Acts of the Apostles* 16:9). He takes ship with his companions. The ship runs straight to the island of Samothrakē, “*and the next day to Neapolis*” (16:11).
+At [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] sees in a vision at night [[Le-Makedon-vu-en-vision|a man]] who calls to him: “*Cross over to* [[Makedonia|Makedonia]]*, come and help us*” (*Acts of the Apostles* 16:9). He takes ship with his companions. The ship runs straight to the island of Samothrakē, “*and the next day to Neapolis*” (16:11).
 
 ==Here [[Shaʾul-de-Tarsos|Shāʾūl]] sets foot in Europe, for the first time in this story.== The story tells nothing that happens there. [[Shaʾul-de-Tarsos|Shāʾūl]] takes the road to [[Filippoi|Filippoi]], some fifteen kilometres away, on the other side of a ridge.
 

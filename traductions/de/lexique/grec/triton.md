@@ -9,9 +9,9 @@
 
 ## Was das Wort sagt
 
-Zwei Sklaven sind schon mit leeren Händen vom Weinberg zurückgekommen, geschlagen. Der Herr „*schickte noch einen* triton“ (*Lukas* 20:12). Das Wort (*triton* / τρίτον) ist eine Form von *tritos*, „dritter“, und steht hier allein, ohne das Wort Sklave.
+Zwei Sklaven sind schon mit leeren Händen vom Weinberg zurückgekommen, geschlagen. [[Le-maitre-de-la-vigne-louee|Der Herr]] „*schickte noch einen* triton“ (*Lukas* 20:12). Das Wort (*triton* / τρίτον) ist eine Form von *tritos*, „dritter“, und steht hier allein, ohne das Wort Sklave.
 
-Dieselbe Form kann „ein drittes Mal“ bedeuten (*Lukas* 23:22). Hier macht die Fortsetzung es klar: „*auch diesen*“ verwunden die Winzer und jagen ihn fort. Gemeint ist also ein Mann.
+Dieselbe Form kann „ein drittes Mal“ bedeuten (*Lukas* 23:22). Hier macht die Fortsetzung es klar: „*auch diesen*“ verwunden die Winzer und jagen ihn fort. Gemeint ist also [[Le-troisieme-serviteur-envoye-aux-vignerons|ein Mann]].
 
 ## Woher wir das wissen
 

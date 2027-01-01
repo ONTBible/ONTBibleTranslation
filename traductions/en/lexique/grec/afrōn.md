@@ -11,7 +11,7 @@
 
 ### He had planned for everything
 
-A rich man has filled his barns. He promises himself years of rest and feasting. **ʾĔlohīm** says to him: “Afrōn, *this very night your* **nèfèsh** *is being asked back from you*” (*Luke* 12:20). He knew how to count. He had forgotten what did not depend on him.
+[[Le-riche-aux-greniers|A rich man]] has filled his barns. He promises himself years of rest and feasting. **ʾĔlohīm** says to him: “Afrōn, *this very night your* **nèfèsh** *is being asked back from you*” (*Luke* 12:20). He knew how to count. He had forgotten what did not depend on him.
 
 This is the (*afrōn* / ἄφρων), word for word “without *frēn*”, without the part of us that thinks and holds us back. The Greeks used it for a statue, which feels nothing, or for a man beside himself.
 

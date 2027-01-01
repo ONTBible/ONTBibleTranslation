@@ -14,7 +14,7 @@ A slave could run away, and he stays. A soldier holds his position. A wine keeps
 
 Life is also what the **kohănīm** lack: there have been many of them, “*because death kept them from* paramenein” (*Hebrews* 7:23).
 
-[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] uses it for the one who leans toward the perfect law and remains there (*James* 1:25). The other, the man at the mirror, had looked at himself and then left.
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] uses it for the one who leans toward the perfect law and remains there (*James* 1:25). The other, [[L-homme-au-miroir|the man at the mirror]], had looked at himself and then left.
 
 ## How we know this
 

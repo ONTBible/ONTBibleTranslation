@@ -10,7 +10,7 @@
 
 ## What the word says
 
-A man has been stripped, beaten and left half dead. He was going down from [[Yerushalayim|Yəřūshālayim]] to [[Yeriḥo|Yəřīḥō]]. “*By* sunkurian, *a* **kohén** *was going down that road; he saw him and passed by on the other side*” (*Luke* 10:31). The word (*sunkuria* / συγκυρία) names the meeting of two things that no one arranged: coincidence, chance. The noun comes from a verb that means “to happen by chance”.
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|A man]] has been stripped, beaten and left half dead. He was going down from [[Yerushalayim|Yəřūshālayim]] to [[Yeriḥo|Yəřīḥō]]. “*By* sunkurian, *a* **kohén** *was going down that road; he saw him and passed by on the other side*” (*Luke* 10:31). The word (*sunkuria* / συγκυρία) names the meeting of two things that no one arranged: coincidence, chance. The noun comes from a verb that means “to happen by chance”.
 
 The word is rare, in Greek generally as well as here. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is the one telling the story, and he says “by chance” only of the first passerby. A man of the tribe of [[Lewi|Léwī]] comes next, and he too passes by. The third, a man of [[Shomron|Shoməřōn]], stops.
 

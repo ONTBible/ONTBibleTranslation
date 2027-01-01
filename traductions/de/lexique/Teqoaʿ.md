@@ -27,7 +27,7 @@ Als man [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] aus [[Bet-ʾEl|Béth-ʾÉl]] 
 
 [[Yōʾāv]] will, dass [[Dāwid]] seinen Sohn [[ʾAvshālōm]] zurückruft, der verbannt ist, weil er seinen Bruder getötet hat. Er lässt aus Təqōaʿ ==eine **ʾishshāh** holen, die die **ḥokhmāh** hat== (*2. Samuel* 14:2).
 
-Sie kommt in Trauer, ohne sich mit Öl gesalbt zu haben, und erzählt dem König eine Geschichte: Ihre beiden Söhne haben auf dem Feld miteinander gekämpft, der eine hat den anderen getötet, und die Sippe will jetzt den Überlebenden. ==Sie würden die letzte Glut auslöschen, die mir bleibt==, und meinem **ʾīsh** weder **shém** noch Rest auf dem Angesicht der **ʾădāmāh** lassen (14:7).
+Sie kommt in Trauer, ohne sich mit Öl gesalbt zu haben, und erzählt dem König eine Geschichte: Ihre beiden Söhne haben auf dem Feld miteinander gekämpft, [[Le-fils-meurtrier-dans-le-recit-de-la-femme-de-Teqoaʿ|der eine]] hat [[Le-fils-tue-dans-le-recit-de-la-femme-de-Teqoaʿ|den anderen]] getötet, und die Sippe will jetzt den Überlebenden. ==Sie würden die letzte Glut auslöschen, die mir bleibt==, und [[Le-mari-dans-le-recit-de-la-femme-de-Teqoaʿ|meinem]] **ʾīsh** weder **shém** noch Rest auf dem Angesicht der **ʾădāmāh** lassen (14:7).
 
 Der König verspricht seinen Schutz. Da wendet sie die Geschichte gegen ihn: ==Warum lässt der König den nicht zurückkommen, den er verbannt hat?== (14:13). Und sie sagt einen Satz über den Tod: ==Sterben, wir werden sterben==; wir sind wie Wasser, das auf die Erde gegossen ist und das man nicht mehr aufsammelt. Aber **ʾĔlohīm** nimmt eine **nèfèsh** nicht weg: ==Er denkt sich Gedanken aus, damit der Verbannte nicht fern von ihm verbannt bleibt== (14:14).
 

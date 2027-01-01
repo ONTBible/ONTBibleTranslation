@@ -13,7 +13,7 @@
 
 ## Was der Text daraus macht
 
-Der erste Vers stellt ihn hin wie eine Statue. Befehlshaber des Heeres des [[Le-roi-d-ʾAram-maitre-de-Naʿaman|Königs]] von [[ʾĂřām]], ==groß vor seinem Herrn==, mit erhobenem Gesicht; und der Text fügt etwas hinzu, das man nicht liest, ohne innezuhalten: ==Durch ihn hatte **YHWH** [[ʾAram|ʾĂřām]] die Befreiung gegeben==. Das Wort ist *təshūʿāh* — genau die Wurzel des Namens von [[ʾĔlīshāʿ]]. Dann endet der Satz mit einem einzigen Wort, das alles Vorige umstürzt: *gibbōř ḥayil, mətsořāʿ* — ein tüchtiger Mann, ==befallen von *tsāřaʿath*==, jener Krankheit der Haut, die **loʾ tāhōř** macht.
+Der erste Vers stellt ihn hin wie eine Statue. Befehlshaber des Heeres des [[Le-roi-d-ʾAram-maitre-de-Naʿaman|Königs]] von [[ʾĂřām]], ==groß vor seinem Herrn==, mit erhobenem Gesicht; und der Text fügt etwas hinzu, das man nicht liest, ohne innezuhalten: ==Durch ihn hatte **YHWH** [[ʾAram|ʾĂřām]] die Befreiung gegeben==. Das Wort ist *təshūʿāh* — genau die Wurzel des Namens von [[ʾĔlīshāʿ]]. Dann endet der Satz mit einem einzigen Wort, das alles Vorige umstürzt: **gibbōř** **ḥayil**, *mətsořāʿ* — ein tüchtiger Mann, ==befallen von *tsāřaʿath*==, jener Krankheit der Haut, die **loʾ tāhōř** macht.
 
 Die Hilfe kommt von unten. Bei einem Raubzug haben Aramäer aus [[YisřāʾÉl]] ==ein kleines Mädchen== mitgebracht, das [[La-femme-de-Naʿaman|der Frau]] von Naʿămān dient. Sie ist es, die spricht: „Wenn mein Herr doch vor dem **nāvīʾ** wäre, der in [[Shomron|Shoməřōn]] ist…“
 

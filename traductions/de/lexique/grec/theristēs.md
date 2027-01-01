@@ -12,7 +12,7 @@
 
 Wer das reife Korn schneidet, ist der (*theristēs* / θεριστής), der Schnitter. Sein Name kommt vom Verb *therizō*, ernten.
 
-Man trifft ihn nur in einem Gleichnis bei *Matthäus* und in dessen Erklärung. Mitten im Weizen ist Unkraut gewachsen. Der Herr will nicht, dass man es sofort ausreißt: Man würde den Weizen mit herausziehen. Beides soll zusammen wachsen.
+Man trifft ihn nur in einem Gleichnis bei *Matthäus* und in dessen Erklärung. Mitten im Weizen ist Unkraut gewachsen. [[Le-maitre-du-champ-aux-ivraies|Der Herr]] will nicht, dass man es sofort ausreißt: Man würde den Weizen mit herausziehen. Beides soll zusammen wachsen.
 
 Erst zur Erntezeit wird er seine Anweisungen geben: „*Ich werde den* theristais *sagen: Sammelt zuerst das Unkraut ein und bindet es in Bündel, um es zu verbrennen; den Weizen aber bringt in meine Scheune*“ (*Matthäus* 13:30). ==Das Sortieren ist ihre Sache==, wenn die Zeit da ist.
 

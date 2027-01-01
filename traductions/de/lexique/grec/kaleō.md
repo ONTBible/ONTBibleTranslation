@@ -14,13 +14,13 @@ Bei den Griechen ruft man so einen Rat zusammen, einen Zeugen herbei, einen Gott
 
 ### An seinen Tisch rufen
 
-Es ist auch das gewöhnliche Wort für ==die Einladung==. Die Gäste sind die *keklēmenoi*, „die, die man gerufen hat“. Ein König schickt seine Knechte, „*um die* keklēmenous *zur Hochzeit zu* kalesai, *und sie wollten nicht kommen*“ (*Matthäus* 22:3). Im Griechischen hört man das Echo: die Gerufenen rufen.
+Es ist auch das gewöhnliche Wort für ==die Einladung==. Die Gäste sind die *keklēmenoi*, „die, die man gerufen hat“. [[Le-roi-des-noces|Ein König]] schickt seine Knechte, „*um die* keklēmenous *zur Hochzeit zu* kalesai, *und sie wollten nicht kommen*“ (*Matthäus* 22:3). Im Griechischen hört man das Echo: die Gerufenen rufen.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] verwendet das Verb für eine Einladung zum Essen (*1. Korinther* 10:27) und auch für das, was **ʾĔlohīm** tut: „*Zuverlässig ist* **ʾĔlohīm**, *durch den ihr in die Gemeinschaft mit seinem Sohn gerufen worden seid*“ (*1. Korinther* 1:9). Im Deutschen ist daraus eine „Berufung“ geworden. Das Griechische hat dasselbe Wort wie für ein Essen.
 
 ### Einen **shém** geben
 
-„*Du sollst seinen* **shém** [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] kaleseis“ (*Lukas* 1:13). Rufen heißt auch nennen. Im Passiv sagt das Verb, welchen Titel jemand trägt. Der Sohn, der in die Ferne gegangen ist, legt sich seinen Satz zurecht: „*Ich bin es nicht mehr wert, dein Sohn* klēthēnai“ (*Lukas* 15:19).
+„*Du sollst seinen* **shém** [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] kaleseis“ (*Lukas* 1:13). Rufen heißt auch nennen. Im Passiv sagt das Verb, welchen Titel jemand trägt. [[Le-fils-qui-part-au-loin|Der Sohn, der in die Ferne gegangen ist]], legt sich seinen Satz zurecht: „*Ich bin es nicht mehr wert, dein Sohn* klēthēnai“ (*Lukas* 15:19).
 
 ### Auch im Hebräischen ein einziges Verb
 

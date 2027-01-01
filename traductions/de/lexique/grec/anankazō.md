@@ -8,7 +8,7 @@
 
 Die Menge hat gerade gegessen. „*Und sofort* ēnankasen *er die Jünger, ins Boot zu steigen*“ (*Matthäus* 14:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zwingt sie dazu, und die Erzählung sagt nicht, warum. (*anankazō* / ἀναγκάζω) heißt, keine Wahl zu lassen.
 
-==Das Mittel kann Gewalt sein oder nur Drängen.== Die Griechen sagen es von der Folter und auch von einem Beweisgrund, auf den man nichts erwidern kann. Im Gleichnis vom Festmahl schickt der Herr seinen Knecht zu den Leuten an den Wegen: „anankason *sie hereinzukommen, damit mein Haus voll wird*“ (*Lukas* 14:23). Ein einzelner Knecht schleppt keine Menge mit sich. Man hört eher eine Einladung heraus, die nicht locker lässt.
+==Das Mittel kann Gewalt sein oder nur Drängen.== Die Griechen sagen es von der Folter und auch von einem Beweisgrund, auf den man nichts erwidern kann. Im Gleichnis vom Festmahl schickt [[L-homme-au-grand-repas|der Herr]] [[Le-serviteur-du-grand-repas|seinen Knecht]] zu den Leuten an den Wegen: „anankason *sie hereinzukommen, damit mein Haus voll wird*“ (*Lukas* 14:23). Ein einzelner Knecht schleppt keine Menge mit sich. Man hört eher eine Einladung heraus, die nicht locker lässt.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] selbst kannte die harte Variante. Er bestrafte die Jünger in den Synagogen und „*zwang sie zu lästern*“ (*Apostelgeschichte* 26:11). Die Zeitform des Verbs kann sagen, dass er es oft tat, oder dass er es versuchte. Nichts zeigt an, ob sie nachgegeben haben.
 

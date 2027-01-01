@@ -10,7 +10,7 @@
 
 *Sfazō* es degollar. (*katasfazō* / κατασφάζω) le añade *kata*, que lleva el gesto hasta el final: abatir, masacrar.
 
-La palabra cae al final de una parábola. Un hombre de alta cuna se fue a recibir la realeza. Sus conciudadanos lo odian, y mandaron decir que no lo querían. Vuelve hecho rey, y ordena: «*Tráiganlos aquí, y* katasfaxate *a esos delante de mí*» (*Lucas* 19:27). El relato se detiene en esa orden. No dice si se cumplió.
+La palabra cae al final de una parábola. [[L-homme-bien-ne-qui-va-chercher-un-royaume|Un hombre de alta cuna]] se fue a recibir la realeza. Sus conciudadanos lo odian, y mandaron decir que no lo querían. Vuelve hecho rey, y ordena: «*Tráiganlos aquí, y* katasfaxate *a esos delante de mí*» (*Lucas* 19:27). El relato se detiene en esa orden. No dice si se cumplió.
 
 ## Cómo lo sabemos
 

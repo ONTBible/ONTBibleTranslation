@@ -20,7 +20,7 @@ The Septuagint uses it for the Hebrew words for what is far off: 20 times out of
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has been arrested. [[Kefaʾ|Kéfāʾ]] follows him “*from* makrothen, *as far as the courtyard of the* **kohén gādōl**” (*Matthew* 26:58). Later, **nāshīm** who have come from the [[Galil|Gālīl]] are also watching “*from* makrothen” (*Matthew* 27:55).
 
-In a parable, a tax collector stands *makrothen* and will not even raise his eyes (*Luke* 18:13). And when [[Bavel|Bāvèl]] burns, the kings stay “*standing* makrothen, *for fear of her torment*” (*Revelation* 18:10).
+In a parable, [[Le-collecteur-d-impots-qui-prie-au-Temple|a tax collector]] stands *makrothen* and will not even raise his eyes (*Luke* 18:13). And when [[Bavel|Bāvèl]] burns, the kings stay “*standing* makrothen, *for fear of her torment*” (*Revelation* 18:10).
 
 ### The one who comes running
 

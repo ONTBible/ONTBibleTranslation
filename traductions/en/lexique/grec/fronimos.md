@@ -13,7 +13,7 @@
 
 Ten young women go out with their lamps. Five have taken extra oil. The story calls each of them (*fronimos* / φρόνιμος), in the plural *fronimoi*. The other five are *mōrai*, foolish (*Matthew* 25:2). You are *fronimos* when you keep your presence of mind and act accordingly. English might say “sensible” or “shrewd”.
 
-The man who builds his house on the rock is *fronimos* (*Matthew* 7:24). The steward who is entrusted with a whole household must be so too (*Luke* 12:42).
+The man who builds his house on the rock is *fronimos* (*Matthew* 7:24). [[Le-serviteur-sage-ou-mauvais|The steward who is entrusted with a whole household]] must be so too (*Luke* 12:42).
 
 ### Like the snakes
 

@@ -35,7 +35,7 @@ En la Biblia, la mañana es muchas veces la hora de las respuestas.
 
 Por eso los que sufren se ponen a esperarla. «*Al anochecer, el llanto viene a hospedarse; y por la mañana, un grito de alegría*» (*Salmos* 30:6 (30:5)).
 
-En la ciudad destruida, un hombre que lo ha perdido todo dice que los **ḥèsèd** de **YHWH** no se han acabado: «*son nuevos cada mañana*» (*ḥădāshīm la-bəqāřīm*, *Lamentaciones* 3:23). ==Nada está reparado todavía. Pero amaneció, una vez más.==
+En la ciudad destruida, [[Le-gever-des-Lamentations|un hombre]] que lo ha perdido todo recuerda los **ḥèsèd** de **YHWH**. Sus compasiones no se han agotado, dice: «*son nuevas cada mañana*» (*ḥădāshīm la-bəqāřīm*, *Lamentaciones* 3:23). ==Nada está reparado todavía. Pero amaneció, una vez más.==
 
 ## Un pastor cuenta sus animales
 

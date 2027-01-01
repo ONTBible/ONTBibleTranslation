@@ -12,7 +12,7 @@ Die vierzehnte Nacht treiben sie auf dem Meer. „*Gegen Mitternacht vermuteten 
 
 Diese Seeleute wollen vom Schiff fliehen. Sie lassen das Beiboot ins Meer hinab, „*unter dem Vorwand*“, vom Bug aus Anker auszubringen (*Apostelgeschichte* 27:30). [[Shaʾul-de-Tarsos|Shāʾūl]] warnt den Zenturio und die Soldaten: Sie werden nicht gerettet, wenn diese Männer von Bord gehen. Die Soldaten kappen die Taue des Beiboots.
 
-In der Offenbarung sehen die *nautai* zu, wie die große Stadt brennt. Mit den Steuerleuten und allen, die vom Meer leben, „*blieben sie in der Ferne stehen*“ (*Offenbarung* 18:17).
+In der Offenbarung sehen die *nautai* zu, wie [[La-grande-prostituee|die große Stadt]] brennt. Mit den Steuerleuten und allen, die vom Meer leben, „*blieben sie in der Ferne stehen*“ (*Offenbarung* 18:17).
 
 ## Woher wir das wissen
 

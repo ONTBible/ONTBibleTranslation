@@ -13,7 +13,7 @@ Se arría una vela, se quita una carga de los hombros, se le cierran los ojos a 
 
 ### Bajar un cuerpo, derribar un granero
 
-Es el verbo que se usa para el cuerpo de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Yosef-de-Harimataia|Yōséf]] compra una sábana, baja el cuerpo y lo envuelve en ella (*Marcos* 15:46). En otro lugar, un rico habla de sus graneros: «kathelō *mis graneros y edificaré otros más grandes*» (*Lucas* 12:18). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] canta al que «katheilen *a poderosos de sus tronos*» (*Lucas* 1:52).
+Es el verbo que se usa para el cuerpo de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Yosef-de-Harimataia|Yōséf]] compra una sábana, baja el cuerpo y lo envuelve en ella (*Marcos* 15:46). En otro lugar, [[Le-riche-aux-greniers|un rico]] habla de sus graneros: «kathelō *mis graneros y edificaré otros más grandes*» (*Lucas* 12:18). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] canta al que «katheilen *a poderosos de sus tronos*» (*Lucas* 1:52).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, muestra los mismos dos lados. De los 19 usos comparados, siete traducen *nāthats*, «demoler», y cinco *yāřad*, «bajar».
 

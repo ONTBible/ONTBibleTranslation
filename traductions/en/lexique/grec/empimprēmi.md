@@ -10,7 +10,7 @@
 
 To set fire to something: to ships, to a town. That is (*empimprēmi* / ἐμπίμπρημι). In the passive, Greek also says it of an inflamed body.
 
-In a parable, a king invites people to a wedding. Some of the guests kill his servants. He sends his troops, has the murderers put to death, “*and he* eneprēsen *their town*” (*Matthew* 22:7).
+In a parable, [[Le-roi-des-noces|a king]] invites people to a wedding. Some of the guests kill his servants. He sends his troops, has the murderers put to death, “*and he* eneprēsen *their town*” (*Matthew* 22:7).
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses this verb for (*sāřaf* / שָׂרַף | *empimprēmi* / ἐμπίμπρημι), to burn, nine times out of eleven uses compared. So it is used of the house of **YHWH** and the houses of [[Yerushalayim|Yəřūshālayim]] given over to the fire (*2 Kings* 25:9).
 

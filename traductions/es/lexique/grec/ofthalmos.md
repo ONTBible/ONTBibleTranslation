@@ -23,7 +23,7 @@ Sí guardó, en cambio, algunos giros. En hebreo uno «levanta los ojos» antes 
 
 Entre las cosas que salen del hombre, una lista pone, entre el desenfreno y la injuria, un «ofthalmos *malo*» (*Marcos* 7:22). No es un ojo enfermo. Los Proverbios hablan del hombre «**řaʿ** *de ojo*», que corre tras la riqueza (*Proverbios* 28:22). Es ==mirar con malos ojos lo que recibe el otro==.
 
-Un amo acaba de pagarles lo mismo a los últimos obreros que a los primeros. A uno de los que protestan le pregunta: «¿*es malo tu* ofthalmos *porque yo soy bueno*?» (*Mateo* 20:15).
+[[Le-maitre-de-la-vigne-aux-ouvriers|Un amo]] acaba de pagarles lo mismo a los últimos obreros que a los primeros. A [[L-ouvrier-qui-murmure|uno de los que protestan]] le pregunta: «¿*es malo tu* ofthalmos *porque yo soy bueno*?» (*Mateo* 20:15).
 
 ### Ver con los propios ojos
 

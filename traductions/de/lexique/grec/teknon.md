@@ -10,7 +10,7 @@
 
 ### Das Kind, das jemand zur Welt gebracht hat
 
-„*Und sie hatten kein* teknon, *weil* [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] *unfruchtbar war*“ (*Lukas* 1:7). Der (*teknon* / τέκνον) ist das Kind, Mädchen oder Junge. Das Wort kommt vom Verb *tiktō*, „zur Welt bringen“. ==Es sieht das Kind von den Eltern her==, und über sein Alter sagt es nichts. Die beiden Söhne, die ein Vater zur Arbeit in seinen Weinberg schickt, sind seine *tekna* (*Matthäus* 21:28).
+„*Und sie hatten kein* teknon, *weil* [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] *unfruchtbar war*“ (*Lukas* 1:7). Der (*teknon* / τέκνον) ist das Kind, Mädchen oder Junge. Das Wort kommt vom Verb *tiktō*, „zur Welt bringen“. ==Es sieht das Kind von den Eltern her==, und über sein Alter sagt es nichts. Die beiden Söhne, die [[Le-pere-qui-envoie-ses-deux-fils-a-la-vigne|ein Vater]] zur Arbeit in seinen Weinberg schickt, sind seine *tekna* (*Matthäus* 21:28).
 
 Die griechischen Dichter mochten es vor allem, wenn sie von der Mutter sprachen. Sie sagten auch, die Blumen seien die *tekna* der Erde.
 

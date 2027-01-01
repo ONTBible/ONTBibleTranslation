@@ -25,7 +25,7 @@ Y sin embargo los poderosos le tienen miedo. Buscan apresar a [[Yeshuaʿ-de-Nats
 
 ### Una palabra rara en la Septuaginta
 
-La Septuaginta, la traducción griega de la Biblia hebrea, la emplea poco: dieciocho usos comparados. Seis veces, el hebreo tiene (**qāhāl** / קָהָל | *okhlos* / ὄχλος), la asamblea. Pero **qāhāl** rara vez se vuelve *okhlos*: seis veces de cada cien. Otras cuatro veces, el hebreo tiene *ḥayil*, la fuerza, que se dice también de los soldados.
+La Septuaginta, la traducción griega de la Biblia hebrea, la emplea poco: dieciocho usos comparados. Seis veces, el hebreo tiene (**qāhāl** / קָהָל | *okhlos* / ὄχλος), la asamblea. Pero **qāhāl** rara vez se vuelve *okhlos*: seis veces de cada cien. Otras cuatro veces, el hebreo tiene **ḥayil**, la fuerza, que se dice también de los soldados.
 
 ### Una multitud que no se puede contar
 

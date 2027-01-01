@@ -12,7 +12,7 @@
 
 El verbo empezó de forma más sencilla: «ser alumno de alguien». [[Yosef-de-Harimataia|Yōséf de Harimathaia]], un hombre rico, «emathēteuthē *a* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]» (*Mateo* 27:57): se había hecho su discípulo.
 
-También se puede ser discípulo de un reinado. Un escriba «mathēteutheis *del reinado de los* **shāmayim**» se parece al dueño de una casa que saca de su tesoro «*cosas nuevas y viejas*» (*Mateo* 13:52).
+También se puede ser discípulo de un reinado. Un escriba «mathēteutheis *del reinado de los* **shāmayim**» se parece al [[Le-maitre-de-maison-au-tresor|dueño de una casa]] que saca de su tesoro «*cosas nuevas y viejas*» (*Mateo* 13:52).
 
 En [[Derbe|Derbē]], [[Shaʾul-de-Tarsos|Shāʾūl]] y [[Barnabas]] anuncian la buena noticia y hacen «*bastantes*» discípulos (*Hechos de los Apóstoles* 14:21).
 

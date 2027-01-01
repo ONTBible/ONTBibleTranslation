@@ -10,7 +10,7 @@
 
 ### Asking, then asking not to
 
-The master of a house invites people to dinner. When the time comes, “*they all began, with one accord, to* paraiteisthai” (*Luke* 14:18). The first has bought a field, the second some oxen; both ask to be excused. The verb (*paraiteomai* / παραιτέομαι) comes from *aiteomai*, “to ask for oneself”.
+[[L-homme-au-grand-repas|The master of a house]] invites people to dinner. When the time comes, “*they all began, with one accord, to* paraiteisthai” (*Luke* 14:18). [[L-invite-qui-a-achete-un-champ|The first]] has bought a field, [[L-invite-qui-a-achete-des-boeufs|the second]] some oxen; both ask to be excused. The verb (*paraiteomai* / παραιτέομαι) comes from *aiteomai*, “to ask for oneself”.
 
 It has two sides. You ask for a favor: at the feast, the crowd had a prisoner released to them, “*the one whom they* parētounto” (*Mark* 15:6). Or else ==you ask for a thing not to happen==. At the foot of the burning mountain, those who heard the voice “parētēsanto *that not one word more be spoken to them*” (*Hebrews* 12:19). From there comes the meaning of refusing.
 

@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre de alta cuna se va lejos para recibir la realeza. Llama a diez esclavos, les da diez minas, una suma de dinero, y les dice: «Pragmateusasthe *mientras vengo*» (*Lucas* 19:13).
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Un hombre de alta cuna]] se va lejos para recibir la realeza. Llama a diez esclavos, les da diez minas, una suma de dinero, y les dice: «Pragmateusasthe *mientras vengo*» (*Lucas* 19:13).
 
 El verbo (*pragmateuomai* / πραγματεύομαι) significa ponerse a la obra, esforzarse por una cosa. De ahí: andar en negocios, comerciar. La orden, pues, es hacer trabajar el dinero. A su regreso, el amo quiere saber qué le han sacado, y el relato retoma el mismo verbo, alargado con un prefijo (*Lucas* 19:15).
 

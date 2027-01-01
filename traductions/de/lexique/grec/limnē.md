@@ -16,7 +16,7 @@ Bei *Lukas* sprechen alle fünf Stellen vom selben See. [[Yeshuaʿ-de-Natsrat|Y�
 
 ### Der See aus Feuer
 
-Die sechs anderen Stellen stehen in der *Offenbarung*, und diese *limnē* brennt. Das Tier und der falsche **nāvīʾ** werden lebendig hineingeworfen, in „*die* limnēn *aus Feuer, die mit Schwefel brennt*“ (*Offenbarung* 19:20). Der *diabolos* kommt dort zu ihnen (*Offenbarung* 20:10).
+Die sechs anderen Stellen stehen in der *Offenbarung*, und diese *limnē* brennt. [[Le-huitieme-roi-de-la-vision|Das Tier]] und der [[Le-faux-prophete-de-la-bete|falsche]] **nāvīʾ** werden lebendig hineingeworfen, in „*die* limnēn *aus Feuer, die mit Schwefel brennt*“ (*Offenbarung* 19:20). Der *diabolos* kommt dort zu ihnen (*Offenbarung* 20:10).
 
 Einige Verse weiter: „*Und der Tod und der* hadēs *wurden in die* limnēn *aus Feuer geworfen. Das ist der zweite Tod, die* limnē *aus Feuer*“ (*Offenbarung* 20:14). ==Sogar der Tod selbst wird hineingeworfen.== Der *hadēs* ist der Ort, an dem die Toten sind. Das Buch unterscheidet also zwei Orte, die im Deutschen unter dem Wort „Hölle“ oft in eins gefallen sind.
 

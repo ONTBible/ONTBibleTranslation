@@ -55,7 +55,7 @@ The first translators, those of the Greek Bible, hesitated too. In *Isaiah* 13:2
 
 Another word is written almost the same: *tsī* (צִי), ==the ship==. It appears four times, and it is thought to be borrowed from Egyptian. “*And ships, from the hand of [[Kittīm]]*” (*wə-tsīm mi-yad Kittīm* / וְצִים מִיַּד כִּתִּים), *Numbers* 24:24.
 
-In *Daniel* 11:30, its plural is written ==exactly like ours==, same letters and same vowels: “*ships of [[Kittīm]] will come against him*” (*ū-vāʾū vō tsiyyīm Kittīm* / וּבָאוּ בוֹ צִיִּים כִּתִּים). Nothing in the letters separates the two words. Only the meaning does.
+In *Daniel* 11:30, its plural is written ==exactly like ours==, same letters and same vowels: “*ships of [[Kittīm]] will come against* [[Le-roi-meprise|him]]” (*ū-vāʾū vō tsiyyīm Kittīm* / וּבָאוּ בוֹ צִיִּים כִּתִּים). Nothing in the letters separates the two words. Only the meaning does.
 
 ## The plural
 

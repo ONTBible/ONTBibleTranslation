@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Cae la tarde sobre la viña. El dueño no paga él mismo: se dirige a su (*epitropos* / ἐπίτροπος). «*Llama a los obreros y dales el salario*» (*Mateo* 20:8). El *epitropos* es el hombre a quien se le ha confiado lo que no es suyo: una hacienda, una caja, a veces una provincia. [[Khouzas]] lo es de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], y su mujer [[Yoḥanah|Yōḥānāh]] es una de las que sirven con sus bienes a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y a los Doce (*Lucas* 8:3).
+Cae la tarde sobre la viña. [[Le-maitre-de-la-vigne-aux-ouvriers|El dueño]] no paga él mismo: se dirige a su (*epitropos* / ἐπίτροπος). «*Llama a los obreros y dales el salario*» (*Mateo* 20:8). El *epitropos* es el hombre a quien se le ha confiado lo que no es suyo: una hacienda, una caja, a veces una provincia. [[Khouzas]] lo es de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], y su mujer [[Yoḥanah|Yōḥānāh]] es una de las que sirven con sus bienes a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y a los Doce (*Lucas* 8:3).
 
 También se le puede confiar a alguien. La palabra designa entonces al tutor de un niño. [[Shaʾul-de-Tarsos|Shāʾūl]] se sirve de ella para una imagen: el heredero, mientras es pequeño, no se diferencia en nada de un esclavo, él que es dueño de todo. «*Está bajo unos* epitropous *y unos administradores hasta el plazo fijado por el padre*» (*Gálatas* 4:2).
 

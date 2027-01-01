@@ -8,7 +8,7 @@
 
 Un herrero hunde un hacha ardiente en el agua fría: es uno de los usos griegos de (*baptō* / βάπτω). ==El objeto entra en un líquido, y sale de él marcado.== El hierro sale endurecido, la tela sale teñida: el verbo significa también «teñir».
 
-Durante una cena, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] señala al que lo va a entregar: «*Es aquel para quien yo* bapsō *el bocado, y a quien se lo daré*» (*Juan* 13:26). En una parábola, un rico que sufre en la llama solo pide la punta de un dedo mojada en agua, para refrescarse la lengua (*Lucas* 16:24).
+Durante una cena, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] señala al que lo va a entregar: «*Es aquel para quien yo* bapsō *el bocado, y a quien se lo daré*» (*Juan* 13:26). En una parábola, [[Le-riche-a-la-porte-d-ʾElʿazar|un rico]] que sufre en la llama solo pide la punta de un dedo mojada en agua, para refrescarse la lengua (*Lucas* 16:24).
 
 El jinete del *Apocalipsis* lleva un manto «bebammenon *de sangre*» (*Apocalipsis* 19:13). Empapado, o teñido: el verbo permite las dos cosas. Otros manuscritos tienen aquí un verbo que dice «salpicado».
 

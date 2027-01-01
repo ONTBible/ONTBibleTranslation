@@ -10,7 +10,7 @@
 
 A measure for grain, about a litre: the (*khoinix* / χοῖνιξ). Among the Greeks, a *khoinix* of wheat is ==one man's ration for one day==, the amount given to a slave. “To touch someone's *khoinix*” is to eat his bread.
 
-When the third seal opens, a black horse appears, and its rider holds a pair of scales. A voice calls out prices: “*One* khoinix *of wheat for a denarius, and three* khoinikes *of barley for a denarius*” (*Revelation* 6:6). Now a denarius, in a parable, is what is agreed on as a worker's pay for his day (*Matthew* 20:2). At that price, a day's work buys one man's ration of wheat, and no more. In barley, it buys three measures.
+When the third seal opens, a black horse appears, and [[Le-cavalier-au-cheval-noir|its rider]] holds a pair of scales. A voice calls out prices: “*One* khoinix *of wheat for a denarius, and three* khoinikes *of barley for a denarius*” (*Revelation* 6:6). Now a denarius, in a parable, is what is agreed on as a worker's pay for his day (*Matthew* 20:2). At that price, a day's work buys one man's ration of wheat, and no more. In barley, it buys three measures.
 
 ## How we know this
 

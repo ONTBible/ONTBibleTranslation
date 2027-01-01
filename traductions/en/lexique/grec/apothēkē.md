@@ -12,7 +12,7 @@ The wheat has been threshed and winnowed, and it has to be put under cover. The 
 
 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] announces the one who “*will gather his wheat into the* apothēkēn” and will burn the straw (*Matthew* 3:12).
 
-A rich man has harvested too much. He says to himself: “*I will pull down my* apothēkas *and I will build bigger ones*” (*Luke* 12:18). A few sentences later, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] points to the ravens: they have “*neither storeroom nor* apothēkē*, and* **ʾĔlohīm** *feeds them*” (*Luke* 12:24).
+[[Le-riche-aux-greniers|A rich man]] has harvested too much. He says to himself: “*I will pull down my* apothēkas *and I will build bigger ones*” (*Luke* 12:18). A few sentences later, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] points to the ravens: they have “*neither storeroom nor* apothēkē*, and* **ʾĔlohīm** *feeds them*” (*Luke* 12:24).
 
 The Septuagint offers only six uses to compare. Three times the Hebrew has (*ʾōtsāř* / אוֹצָר | *apothēkē* / ἀποθήκη), the treasure.
 

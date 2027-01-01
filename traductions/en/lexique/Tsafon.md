@@ -15,7 +15,7 @@
 
 Far to the north, where Syria meets Turkey today, a mountain rises at the edge of the sea. Storms gather there. The people of Ugarit, a city about thirty kilometers away, called it Tsapunu. In their stories, the god of the storm, [[Baʿal]], had his palace there.
 
-The Bible knows this idea of a mountain of the gods. *Isaiah* gives voice to the **mèlèkh** of [[Bavel|Bāvèl]], a king who thinks he is above everything: “*I will sit on the mountain of the assembly, in the far reaches of the* tsāfōn” (*Isaiah* 14:13). A psalm gives these same words, “*the far reaches of the* tsāfōn”, to [[Tsiyyon|Tsiyyōn]], the hill of **YHWH** (*Psalms* 48:3 (48:2)).
+The Bible knows this idea of a mountain of the gods. *Isaiah* gives voice to the **mèlèkh** of [[Bavel|Bāvèl]], [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|a king]] who thinks he is above everything: “*I will sit on the mountain of the assembly, in the far reaches of the* tsāfōn” (*Isaiah* 14:13). A psalm gives these same words, “*the far reaches of the* tsāfōn”, to [[Tsiyyon|Tsiyyōn]], the hill of **YHWH** (*Psalms* 48:3 (48:2)).
 
 ## The town
 

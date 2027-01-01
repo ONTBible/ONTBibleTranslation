@@ -9,7 +9,7 @@
 
 ## What the word says
 
-Imagine, says the letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], that a man comes into your synagogue, a gold ring on his finger, “*in shining* esthēti”. A poor man comes in too, “*in dirty* esthēti” (*James* 2:2). The first is offered a good seat. The second is told to stand, or to sit down by the footstool.
+Imagine, says the letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], that [[L-homme-a-l-anneau-d-or|a man]] comes into your synagogue, a gold ring on his finger, “*in shining* esthēti”. [[Le-pauvre-qu-on-laisse-debout|A poor man]] comes in too, “*in dirty* esthēti” (*James* 2:2). The first is offered a good seat. The second is told to stand, or to sit down by the footstool.
 
 The (*esthēs* / ἐσθής) is clothing, what a person is dressed in. The word comes from an old verb, “to clothe”. It can mean all the clothes together, and then people add what kind they are.
 

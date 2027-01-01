@@ -32,7 +32,7 @@ Am Kreuz sagt er zu dem Jünger, den er liebt: „*Hier ist deine* mētēr.“ D
 
 Die Griechen nannten die Erde „Mutter“ und oft auch ihre Heimat. So spricht [[Shaʾul-de-Tarsos|Shāʾūl]] von einer Stadt: „*Das* [[Yerushalayim|Yəřūshālayim]] *oben ist frei, und das ist unsere* mētēr“ (*Galater* 4:26). Er stellt es der Stadt seiner Zeit gegenüber, die er versklavt nennt, „*samt ihren Kindern*“.
 
-Die *Offenbarung* kehrt das Bild um. Auf der Stirn einer Frau steht geschrieben: „[[Bavel|Bāvèl]] *die Große, die* mētēr *der Prostituierten und der Abscheulichkeiten der* **ʾèřèts**“ (*Offenbarung* 17:5).
+Die *Offenbarung* kehrt das Bild um. Auf der Stirn [[La-grande-prostituee|einer Frau]] steht geschrieben: „[[Bavel|Bāvèl]] *die Große, die* mētēr *der Prostituierten und der Abscheulichkeiten der* **ʾèřèts**“ (*Offenbarung* 17:5).
 
 ## Woher wir das wissen
 

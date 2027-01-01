@@ -12,7 +12,7 @@
 
 Una lana todavía grasienta, un trigo sin aventar, una moneda de mal metal: los griegos los llaman (*ruparos* / ῥυπαρός). Es lo que está sucio, o mezclado con lo que habría que quitar.
 
-La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagina a dos hombres que entran en la asamblea. Uno lleva anillos de oro y ropa resplandeciente. El otro es «*un pobre con ropa* ruparos» (*Santiago* 2:2). Al primero le ofrecen un buen sitio. Al otro le dicen: «*Tú, quédate de pie* […]» (2:3). ==La suciedad está en la ropa, y es al hombre a quien juzgan.==
+La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagina a dos hombres que entran en la asamblea. [[L-homme-a-l-anneau-d-or|Uno]] lleva anillos de oro y ropa resplandeciente. [[Le-pauvre-qu-on-laisse-debout|El otro]] es «*un pobre con ropa* ruparos» (*Santiago* 2:2). Al primero le ofrecen un buen sitio. Al otro le dicen: «*Tú, quédate de pie* […]» (2:3). ==La suciedad está en la ropa, y es al hombre a quien juzgan.==
 
 La Septuaginta empleó esta palabra para la ropa sucia de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], el **kohén gādōl**, que mandan quitarle en una visión de [[Zekharyah-le-naviʾ|ZəkhařYāh]] (*Zacarías* 3:4).
 

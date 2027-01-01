@@ -8,7 +8,7 @@
 
 ### Puesto que, de verdad
 
-Un hombre va a casa de su amigo en plena noche y le pide tres panes, «epeidē *un amigo mío ha llegado de viaje a mi casa, y no tengo nada que servirle*» (*Lucas* 11:6). El hecho está ahí, y de él sale la petición.
+[[L-ami-qui-demande-trois-pains|Un hombre]] va a casa de [[L-ami-deja-couche|su amigo]] en plena noche y le pide tres panes, «epeidē *un amigo mío ha llegado de viaje a mi casa, y no tengo nada que servirle*» (*Lucas* 11:6). El hecho está ahí, y de él sale la petición.
 
 (*epeidē* / ἐπειδή) es la palabra *epei*, «puesto que», con *dē*, una partícula pequeña que refuerza. Las dos son tan cercanas que las ediciones del texto dudan a veces entre una y otra. *Epei* es la más corriente: 26 usos contra 10.
 

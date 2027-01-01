@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A steward is about to lose his position. One by one, he calls in the people who are in debt to his master and has their debts lowered, so that they will welcome him into their homes afterward. The master “*praised the steward of injustice for having acted* fronimōs” (*Luke* 16:8).
+[[L-intendant-habile|A steward]] is about to lose his position. One by one, he calls in the people who are in debt to his master and has their debts lowered, so that they will welcome him into their homes afterward. [[Le-riche-a-l-intendant|The master]] “*praised the steward of injustice for having acted* fronimōs” (*Luke* 16:8).
 
 (*fronimōs* / φρονίμως) is the adverb of *fronimos*, shrewd: with presence of mind. ==The praise is for that==, and the sentence keeps the word “injustice”. The rest of the verse takes up the adjective: in dealing with their own kind, the sons of this age are “fronimōteroi *than the sons of the light*”, shrewder than they are.
 

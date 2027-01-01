@@ -13,7 +13,7 @@ El pueblo espera fuera. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ha entrado
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, nueve de los once usos traducen (*ʾāḥař* / אָחַר | *khronizō* / χρονίζω), «tardar».
 
-En los cinco usos, se espera a alguien. Un mal servidor se dice: «*Mi amo* khronizei» (*Mateo* 24:48), y se pone a golpear a sus compañeros. Unas muchachas esperan al esposo. «*Como el esposo* khronizontos, *a todas les entró sueño, y dormían*» (*Mateo* 25:5).
+En los cinco usos, se espera a alguien. [[Le-serviteur-sage-ou-mauvais|Un mal servidor]] se dice: «*Mi amo* khronizei» (*Mateo* 24:48), y se pone a golpear a sus compañeros. Unas muchachas esperan al [[L-epoux-des-dix-jeunes-filles|esposo]]. «*Como el esposo* khronizontos, *a todas les entró sueño, y dormían*» (*Mateo* 25:5).
 
 La carta a los Hebreos retoma palabras de [[Ḥavaqquq|Ḥăvaqqūq]]: «*el que viene llegará, y no* khronisei» (*Hebreos* 10:37). En el hebreo, se habla ante todo de una visión, cuya llegada no tardará (*Habacuc* 2:3).
 

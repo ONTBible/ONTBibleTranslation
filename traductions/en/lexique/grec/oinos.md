@@ -10,7 +10,7 @@
 
 ### In the wineskin, on the table, on the wound
 
-(*oinos* / οἶνος) is wine. New wine is put into new skins, otherwise “*the skins burst, and the* oinos *spills out*” (*Matthew* 9:17). At a wedding, it runs out, and the mother of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells him so: “*They have no* oinon” (*John* 2:3). On the road, a man of [[Shomron|Shoməřōn]] pours some, with oil, on the wounds of a stranger (*Luke* 10:34).
+(*oinos* / οἶνος) is wine. New wine is put into new skins, otherwise “*the skins burst, and the* oinos *spills out*” (*Matthew* 9:17). At a wedding, it runs out, and the mother of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells him so: “*They have no* oinon” (*John* 2:3). On the road, [[Le-Samaritain-qui-s-arrete|a man]] of [[Shomron|Shoməřōn]] pours some, with oil, on the wounds of [[L-homme-blesse-sur-la-route-de-Yeriḥo|a stranger]] (*Luke* 10:34).
 
 The Greeks also give the name *oinos* to other fermented drinks, made from barley or from the palm tree.
 
@@ -22,7 +22,7 @@ Hebrew distinguishes *yayin*, wine, and *tīrōsh*, new wine. The Septuagint, th
 
 Wine is not judged all in one piece. “*Do not get drunk on* oinō”, says one letter (*Ephesians* 5:18). Another advises [[Timoteos|Timotheos]] to take a little for his stomach (*1 Timothy* 5:23).
 
-*Revelation* makes it an image of anger. Whoever bows down before the beast will drink “*of the* oinou *of the fury of* **ʾĔlohīm**, *poured undiluted into the cup of his anger*” (*Revelation* 14:10).
+*Revelation* makes it an image of anger. Whoever bows down before [[Le-huitieme-roi-de-la-vision|the beast]] will drink “*of the* oinou *of the fury of* **ʾĔlohīm**, *poured undiluted into the cup of his anger*” (*Revelation* 14:10).
 
 ## How we know this
 

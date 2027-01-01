@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Se avienta el grano: ya trillado, se lanza al aire y se esparce. Es uno de los gestos del verbo (*diaskorpizō* / διασκορπίζω). Un esclavo le dice a su amo que recoge «*donde no* dieskorpisas» (*Mateo* 25:24). También se puede dispersar una fortuna: el hijo menor, lejos de casa, «dieskorpisen *sus bienes*» (*Lucas* 15:13).
+Se avienta el grano: ya trillado, se lanza al aire y se esparce. Es uno de los gestos del verbo (*diaskorpizō* / διασκορπίζω). [[Le-serviteur-qui-enterre-son-talent|Un esclavo]] le dice a [[Le-maitre-des-talents|su amo]] que recoge «*donde no* dieskorpisas» (*Mateo* 25:24). También se puede dispersar una fortuna: [[Le-fils-qui-part-au-loin|el hijo menor]], lejos de casa, «dieskorpisen *sus bienes*» (*Lucas* 15:13).
 
 ### El rebaño
 

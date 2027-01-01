@@ -10,7 +10,7 @@
 
 ### Doing, and not only feeling
 
-A wounded man was lying by the road, and three men saw him. Which of them was his neighbour? “*The one who did* eleos *with him*” (*Luke* 10:37). In Greek, (*eleos* / ἔλεος) is first of all pity, the pity that takes hold of you before someone else's misfortune. In [[Athenai|Athēnai]], people even worshipped it, like a person. But here, *eleos* ==is done==, and it is done “with” someone. Hebrew has the same turn of phrase: to do **ḥèsèd** with someone (*Genesis* 21:23).
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|A wounded man]] was lying by the road, and three men saw him. Which of them was his neighbour? “*The one who did* eleos *with him*” (*Luke* 10:37). In Greek, (*eleos* / ἔλεος) is first of all pity, the pity that takes hold of you before someone else's misfortune. In [[Athenai|Athēnai]], people even worshipped it, like a person. But here, *eleos* ==is done==, and it is done “with” someone. Hebrew has the same turn of phrase: to do **ḥèsèd** with someone (*Genesis* 21:23).
 
 ### Under the word, the ḥèsèd
 

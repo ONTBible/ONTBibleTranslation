@@ -13,7 +13,7 @@
 
 ## El oro que sirve de medida
 
-Cuando un poeta busca lo más precioso que hay, dice ʾŌfīř. En *Job* 28:16, la **ḥokhmāh** «*no se pesa con el oro de ʾŌfīř*». En el *Salmo* 45:10 (45:9), una reina está a la derecha del rey, vestida de ese oro.
+Cuando un poeta busca lo más precioso que hay, dice ʾŌfīř. En *Job* 28:16, la **ḥokhmāh** «*no se pesa con el oro de ʾŌfīř*». En el *Salmo* 45:10 (45:9), [[La-reine-du-psaume-45|una reina]] está a la derecha del [[Le-roi-du-psaume-45|rey]], vestida de ese oro.
 
 No era solo una imagen. En Tell Qasile, en la actual Tel Aviv, se encontró un fragmento de cerámica. Un escriba anotó en él, hacia el año 700 antes de nuestra era: ==«*oro de ʾŌfīř, para [[Bet-Ḥoron|Béth-Ḥōřōn]], 30 siclos*»==. El oro de ʾŌfīř pasaba, pues, de mano en mano, y se inscribía en las cuentas.
 

@@ -48,7 +48,7 @@ Then **YHWH** answers him out of the storm, and takes up the word: “*So put a 
 
 ## “I, the gèvèř”
 
-In the middle of Lamentations, a man begins to speak: “*I, the* **gèvèř** *who has seen the* **ʿŏnī**” (*ʾănī ha-gèvèř řāʾāh ʿŏnī* / אֲנִי הַגֶּבֶר רָאָה עֳנִי), Lamentations 3:1. **ʿŎnī** is the bending, the weight under which a person bows.
+In the middle of Lamentations, [[Le-gever-des-Lamentations|a man]] begins to speak: “*I, the* **gèvèř** *who has seen the* **ʿŏnī**” (*ʾănī ha-gèvèř řāʾāh ʿŏnī* / אֲנִי הַגֶּבֶר רָאָה עֳנִי), Lamentations 3:1. **ʿŎnī** is the bending, the weight under which a person bows.
 
 The strong man and the bending are in the same sentence. The poem they open has sixty-six verses, three times as many as any of the other four in the book.
 

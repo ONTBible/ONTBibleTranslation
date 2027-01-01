@@ -8,11 +8,11 @@
 
 ## Lo que dice la palabra
 
-Una mano aprieta una garganta. En una parábola, a un servidor acaban de perdonarle una deuda enorme. Sale, encuentra a un compañero que le debe cien denarios, «*y, agarrándolo, lo* epnigen *diciendo: Paga lo que debes*» (*Mateo* 18:28).
+Una mano aprieta una garganta. En una parábola, a [[Le-serviteur-sans-pitie|un servidor]] acaban de perdonarle una deuda enorme. Sale, encuentra a [[Le-compagnon-qui-doit-cent-deniers|un compañero]] que le debe cien denarios, «*y, agarrándolo, lo* epnigen *diciendo: Paga lo que debes*» (*Mateo* 18:28).
 
 (*pnigō* / πνίγω) es cortar la respiración. Lo hacen las manos, pero también el agua, las plantas o el calor: los griegos decían *pnigei*, «ahoga», de un tiempo demasiado pesado. Lo decían hasta de una preocupación: «lo que más me ahoga».
 
-El español «ahogar» llega casi igual de lejos. En el campo del sembrador, «*los espinos crecieron y los* epnixan» (*Mateo* 13:7): ahogan el grano. En el mar, unos dos mil cerdos «epnigonto» (*Marcos* 5:13): se ahogan.
+El español «ahogar» llega casi igual de lejos. En el campo del [[Le-semeur|sembrador]], «*los espinos crecieron y los* epnixan» (*Mateo* 13:7): ahogan el grano. En el mar, unos dos mil cerdos «epnigonto» (*Marcos* 5:13): se ahogan.
 
 ## Cómo lo sabemos
 

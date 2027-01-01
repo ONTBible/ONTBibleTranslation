@@ -20,7 +20,7 @@ Das ist ==ḥèsèd== (*ḥèsèd* / חֶסֶד): ==zu jemandem halten, ihm Gute
 
 Im Hebräischen geht es nicht zuerst darum, dass jemand ḥèsèd fühlt. Man ==tut== ihn. Und man tut ihn nicht *für* jemanden, sondern ==*mit*== ihm, auch wenn das auf Deutsch ungewohnt klingt. Denn zwischen den beiden besteht schon etwas: Familie, Freundschaft, Gastfreundschaft, ein Schwur, eine **bəřīth**.
 
-Wer ḥèsèd bekommen hat, soll ihn auch zurückgeben. [[Raḥav|Řāḥāv]] hat die beiden Gesandten auf ihrem Dach versteckt, und sofort lässt sie die Männer schwören: „*Ich habe mit euch ḥèsèd getan; tut auch ihr ihn mit dem Haus* [[Le-pere-de-Raḥav|meines Vaters]]“ (Josua 2:12).
+Wer ḥèsèd bekommen hat, soll ihn auch zurückgeben. [[Raḥav|Řāḥāv]] hat [[Les-deux-espions-de-Yeriḥo|die beiden Gesandten]] auf ihrem Dach versteckt, und sofort lässt sie die Männer schwören: „*Ich habe mit euch ḥèsèd getan; tut auch ihr ihn mit dem Haus* [[Le-pere-de-Raḥav|meines Vaters]]“ (Josua 2:12).
 
 ## Vier Bibeln, vier Wörter
 

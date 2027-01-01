@@ -8,7 +8,7 @@
 
 ## „Es war für ihn wie eine bath“
 
-Ein armer Mann hat nur ein einziges kleines Lamm. Er hat es gekauft und zieht es auf, zusammen mit seinen Kindern. Es isst von seinem Brot, es trinkt aus seinem Becher, es schläft an seiner Seite.
+[[Le-pauvre-de-Natan|Ein armer Mann]] hat nur ein einziges kleines Lamm. Er hat es gekauft und zieht es auf, zusammen mit seinen Kindern. Es isst von seinem Brot, es trinkt aus seinem Becher, es schläft an seiner Seite.
 
 > „*Und es war für ihn wie eine* bath.“
 

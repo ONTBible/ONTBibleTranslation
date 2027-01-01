@@ -10,7 +10,7 @@
 
 ## „Du bist dieser Mann“
 
-Ein König hört eine Geschichte. Ein Reicher hat einem Armen das einzige Schaf weggenommen. Der König gerät in Zorn: Dieser Mann verdient den Tod!
+Ein König hört eine Geschichte. [[Le-riche-de-Natan|Ein Reicher]] hat [[Le-pauvre-de-Natan|einem Armen]] das einzige Schaf weggenommen. Der König gerät in Zorn: Dieser Mann verdient den Tod!
 
 [[Natan-le-naviʾ|Nāthān]] antwortet: *ʾattāh hā-ʾīsh*.
 

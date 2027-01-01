@@ -10,7 +10,7 @@
 
 ## El **Shém**
 
-(*Tiřtsāh* / תִּרְצָה). El nombre significa «placer», o «belleza». Una ciudad de [[Kenaʿan|Kənaʿan]] lo lleva también. Un canto de amor la cita: «*Eres hermosa, amiga mía, como [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]*» (*Cantar de los Cantares* 6:4).
+(*Tiřtsāh* / תִּרְצָה). El nombre significa «placer», o «belleza». Una ciudad de [[Kenaʿan|Kənaʿan]] lo lleva también. Un canto de amor la cita: «*Eres hermosa,* [[La-Shulammit|amiga mía]], *como [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]*» (*Cantar de los Cantares* 6:4).
 
 ## La quinta, luego la segunda
 

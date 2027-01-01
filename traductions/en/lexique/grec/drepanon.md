@@ -9,7 +9,7 @@
 
 ## What the word says
 
-The grain is ripe in the ear. The man who sowed it “*sends in the* drepanon *at once, for the harvest is here*” (*Mark* 4:29).
+The grain is ripe in the ear. [[L-homme-qui-seme-et-qui-dort|The man who sowed it]] “*sends in the* drepanon *at once, for the harvest is here*” (*Mark* 4:29).
 
 The (*drepanon* / δρέπανον) is a curved blade, made for gathering: its name comes from *drepō*, “to pluck”. This is the Greek name for the sickle, the vine grower's pruning hook, the scythe, and even a curved saber. English has to choose; Greek keeps ==a single tool for the ear of grain and for the cluster of grapes==.
 

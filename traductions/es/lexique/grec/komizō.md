@@ -14,7 +14,7 @@ Un solo versículo conserva este gesto. Una mujer de la ciudad se entera de que 
 
 ### Recibir lo que a uno le toca
 
-En todos los demás casos, el verbo tiene la forma en que uno actúa para sí: llevarse para sí, cobrar lo suyo. El amo de la parábola habría querido su dinero colocado, «*y yo, al venir, habría* ekomisamēn *lo que es mío, con un interés*» (*Mateo* 25:27).
+En todos los demás casos, el verbo tiene la forma en que uno actúa para sí: llevarse para sí, cobrar lo suyo. [[Le-maitre-des-talents|El amo de la parábola]] habría querido su dinero colocado, «*y yo, al venir, habría* ekomisamēn *lo que es mío, con un interés*» (*Mateo* 25:27).
 
 Las cartas lo emplean para lo que cada uno ha hecho. Hay que comparecer ante el estrado del Ungido, «*para que cada uno* komisētai *lo que pasó por el cuerpo, según lo que hizo, sea* **tōv**, *sea malo*» (*2 Corintios* 5:10). ==La paga puede ser el propio daño==: «*el que comete la injusticia* komisetai *la injusticia que cometió*» (*Colosenses* 3:25).
 

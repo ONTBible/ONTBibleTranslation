@@ -12,7 +12,7 @@ You count things that follow one another, and you come to the fifth. (*pemptos* 
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it ten times out of ten for (*ḥămīshī* / חֲמִישִׁי | *pemptos* / πέμπτος). This is the adjective of the fifth day, in *Genesis* 1:23.
 
-The four uses of the word are in Revelation, and each time a series is under way. When the *pemptos* seal is opened, the **nèfèsh** of those who were slaughtered appear under the altar (*Revelation* 6:9). When the *pemptos* **malʾākh** sounds the trumpet, a star fallen from the **shāmayim** receives the key to the shaft of the abyss (*Revelation* 9:1). Another one, *pemptos* too, pours out his bowl on the throne of the beast (*Revelation* 16:10). And the *pemptos* foundation of the city wall is a sardonyx (*Revelation* 21:20).
+The four uses of the word are in Revelation, and each time a series is under way. When the *pemptos* seal is opened, the **nèfèsh** of those who were slaughtered appear under the altar (*Revelation* 6:9). When the *pemptos* **malʾākh** sounds the trumpet, a star fallen from the **shāmayim** receives the key to the shaft of the abyss (*Revelation* 9:1). Another one, *pemptos* too, pours out his bowl on the throne of [[Le-huitieme-roi-de-la-vision|the beast]] (*Revelation* 16:10). And the *pemptos* foundation of the city wall is a sardonyx (*Revelation* 21:20).
 
 ## How we know this
 

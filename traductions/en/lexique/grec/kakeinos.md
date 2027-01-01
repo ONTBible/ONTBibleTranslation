@@ -10,7 +10,7 @@
 
 ### And him
 
-The owner of a vineyard sends a servant: the servant is beaten. He sends another, “kakeinon *they struck on the head and insulted*” (*Mark* 12:4). Then another, “kakeinon *they killed*” (*Mark* 12:5). Each time, the word picks up the one who has just been sent.
+[[Le-maitre-de-la-vigne-louee|The owner of a vineyard]] sends [[Le-premier-serviteur-envoye-aux-vignerons|a servant]]: the servant is beaten. He sends [[Le-deuxieme-serviteur-envoye-aux-vignerons|another]], “kakeinon *they struck on the head and insulted*” (*Mark* 12:4). Then [[Le-troisieme-serviteur-envoye-aux-vignerons|another]], “kakeinon *they killed*” (*Mark* 12:5). Each time, the word picks up the one who has just been sent.
 
 (*kakeinos* / κἀκεῖνος) joins *kai*, “and, also”, and *ekeinos*, “that one”. *Ekeinos* points to someone at a distance: the one you were talking about, the one on the other side. The word changes form according to the person or thing it points to, and according to its role in the sentence.
 
@@ -22,7 +22,7 @@ When *kai* means “also”, the word puts two people on the same level. “*Who
 
 ### The person across from you
 
-In a parable, a man goes to a friend at midnight to borrow three loaves of bread. The story passes from one to the other with this single word: “kakeinos, *from inside, would answer: Do not bother me*” (*Luke* 11:7).
+In a parable, [[L-ami-qui-demande-trois-pains|a man]] goes to [[L-ami-deja-couche|a friend]] at midnight to borrow three loaves of bread. The story passes from one to the other with this single word: “kakeinos, *from inside, would answer: Do not bother me*” (*Luke* 11:7).
 
 ## How we know this
 

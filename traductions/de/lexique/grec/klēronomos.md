@@ -11,7 +11,7 @@
 
 ### Der Sohn, den man kommen sieht
 
-Winzer haben die Knechte des Besitzers geschlagen. Da schickt er seinen Sohn. Sie sagen zueinander: „*Das ist der* klēronomos; *töten wir ihn, damit das Erbe uns gehört*“ (*Lukas* 20:14). Der (*klēronomos* / κληρονόμος) ist der Erbe. Im Wort stecken *klēros*, der Anteil, und ein Verb, das „besitzen“ bedeutet. Bei den Griechen ist es oft einer, der den Besitz schon in der Hand hat. Hier ist es der, der ihn einmal haben wird.
+Winzer haben die Knechte [[Le-maitre-de-la-vigne-louee|des Besitzers]] geschlagen. Da schickt er [[Le-fils-du-maitre-de-la-vigne|seinen Sohn]]. Sie sagen zueinander: „*Das ist der* klēronomos; *töten wir ihn, damit das Erbe uns gehört*“ (*Lukas* 20:14). Der (*klēronomos* / κληρονόμος) ist der Erbe. Im Wort stecken *klēros*, der Anteil, und ein Verb, das „besitzen“ bedeutet. Bei den Griechen ist es oft einer, der den Besitz schon in der Hand hat. Hier ist es der, der ihn einmal haben wird.
 
 ### Herr über alles und behandelt wie ein Knecht
 

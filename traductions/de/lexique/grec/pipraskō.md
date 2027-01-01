@@ -9,11 +9,11 @@
 
 ## Was das Wort sagt
 
-Ein Händler findet eine Perle von großem Wert. „*Er ging hin,* pepraken *alles, was er hatte, und kaufte sie*“ (*Matthäus* 13:46). Verkaufen, (*pipraskō* / πιπράσκω), heißt hier, alles herzugeben für eine einzige Sache.
+[[Le-marchand-de-perles|Ein Händler]] findet eine Perle von großem Wert. „*Er ging hin,* pepraken *alles, was er hatte, und kaufte sie*“ (*Matthäus* 13:46). Verkaufen, (*pipraskō* / πιπράσκω), heißt hier, alles herzugeben für eine einzige Sache.
 
 Ein Duftöl hätte „*für mehr als dreihundert Denare* prathēnai“ können, und das Geld wäre an die Armen gegangen (*Markus* 14:5). Und die ersten Jünger verkauften ihren Besitz, um ihn zu verteilen, „*je nachdem, was einer brauchte*“ (*Apostelgeschichte* 2:45).
 
-Auch Menschen wurden verkauft. In einem Gleichnis kann ein Sklave seine Schulden nicht zurückzahlen. Sein Herr befiehlt, ihn zu verkaufen, ihn „*und die Frau und die Kinder und alles, was er hat*“ (*Matthäus* 18:25).
+Auch Menschen wurden verkauft. In einem Gleichnis kann [[Le-serviteur-sans-pitie|ein Sklave]] seine Schulden nicht zurückzahlen. [[Le-roi-qui-regle-ses-comptes|Sein Herr]] befiehlt, ihn zu verkaufen, ihn „*und* [[La-femme-du-serviteur-sans-pitie|die Frau]] *und die Kinder und alles, was er hat*“ (*Matthäus* 18:25).
 
 Von diesem Verkauf nimmt [[Shaʾul-de-Tarsos|Shāʾūl]] sein Bild: „*Ich aber bin aus* **bāsāř**, pepramenos *unter die* **ḥattāʾth**“ (*Römer* 7:14). ==Sie steht da an der Stelle eines Herrn.==
 

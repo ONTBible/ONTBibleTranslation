@@ -10,7 +10,7 @@
 
 Eine Mutter hat ihren Sohn gesucht. Sie findet ihn und sagt zu ihm: „*Dein Vater und ich, wir haben dich* odunōmenoi *gesucht*“ (*Lukas* 2:48). Es ist [[Miryam-mère-de-Yeshuaʿ|Miřyām]], die da spricht, im Tempel. Das Verb (*odunaomai* / ὀδυνάομαι) bedeutet ==Schmerzen leiden==, und es trennt den Körper nicht vom Rest.
 
-Die vier Stellen im Neuen Testament stehen alle bei Lukas, in seiner Erzählung und in der *Apostelgeschichte*. Zweimal ist es der Schmerz des Körpers. Ein Reicher, der gestorben ist, fleht [[ʾAvraham|ʾAvřāhām]] an: Er möchte einen Finger, in Wasser getaucht, „*denn ich* odunōmai *in dieser Flamme*“ (*Lukas* 16:24). Die Antwort nimmt sein Wort auf: Der Arme wird getröstet, „*du aber,* odunasai“ (*Lukas* 16:25).
+Die vier Stellen im Neuen Testament stehen alle bei Lukas, in seiner Erzählung und in der *Apostelgeschichte*. Zweimal ist es der Schmerz des Körpers. [[Le-riche-a-la-porte-d-ʾElʿazar|Ein Reicher]], der gestorben ist, fleht [[ʾAvraham|ʾAvřāhām]] an: Er möchte einen Finger, in Wasser getaucht, „*denn ich* odunōmai *in dieser Flamme*“ (*Lukas* 16:24). Die Antwort nimmt sein Wort auf: Der Arme wird getröstet, „*du aber,* odunasai“ (*Lukas* 16:25).
 
 Beim letzten Mal ist es ein Abschied. Die Ältesten aus [[Efesos|Efesos]] umarmen [[Shaʾul-de-Tarsos|Shāʾūl]], „odunōmenoi *vor allem über das Wort, das er gesagt hatte, dass sie sein Gesicht nicht mehr sehen würden*“ (*Apostelgeschichte* 20:38).
 

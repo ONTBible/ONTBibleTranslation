@@ -14,7 +14,7 @@ Honig, Eigelb, ein junger Trieb, das Gesicht eines Menschen, der Angst hat: Das 
 
 Bevor die Brote verteilt werden, soll sich die Menge „*ins* khlōrō *Gras*“ setzen (*Markus* 6:39). Das Gras ist frisch, es lebt.
 
-Die Offenbarung behält dieses Grün für die Pflanzen: „*Alles* khlōros *Gras verbrannte*“ (*Offenbarung* 8:7). Aber dieselbe Farbe gibt sie auch einem Pferd: „*Und sieh, ein* khlōros *Pferd, und der darauf saß, hieß der Tod*“ (*Offenbarung* 6:8). Man kann „fahl“ oder „grünlich“ verstehen.
+Die Offenbarung behält dieses Grün für die Pflanzen: „*Alles* khlōros *Gras verbrannte*“ (*Offenbarung* 8:7). Aber dieselbe Farbe gibt sie auch einem Pferd: „*Und sieh, ein* khlōros *Pferd, und* [[Le-cavalier-au-cheval-verdatre|der darauf saß]], *hieß der Tod*“ (*Offenbarung* 6:8). Man kann „fahl“ oder „grünlich“ verstehen.
 
 ## Woher wir das wissen
 

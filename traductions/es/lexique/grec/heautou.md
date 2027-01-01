@@ -23,7 +23,7 @@ En plural puede decir también «unos a otros». Unas mujeres caminan hacia la t
 
 ### En sí, por su cuenta
 
-Algunos giros se parecen mucho a los nuestros. El hijo que se fue lejos, hambriento, «*vuelto a* heauton» (*Lucas* 15:17), piensa en el pan de la casa de su padre: en español también se dice «volver en sí». En [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] consigue alojarse «kath' heauton», aparte, con un soldado que lo vigila (*Hechos de los Apóstoles* 28:16).
+Algunos giros se parecen mucho a los nuestros. [[Le-fils-qui-part-au-loin|El hijo]] que se fue lejos, hambriento, «*vuelto a* heauton» (*Lucas* 15:17), piensa en el pan de la casa de su padre: en español también se dice «volver en sí». En [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] consigue alojarse «kath' heauton», aparte, con un soldado que lo vigila (*Hechos de los Apóstoles* 28:16).
 
 Ante [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en la cruz, los jefes de los **kohănīm** se burlan: «*A otros salvó, a* heauton *no puede salvarlo*» (*Marcos* 15:31). La burla está entera en esa palabra, puesta frente a los «otros». La carta a los Filipenses la pone también antes del verbo, a propósito del Ungido: «*a* heauton *vació*» (*Filipenses* 2:7).
 

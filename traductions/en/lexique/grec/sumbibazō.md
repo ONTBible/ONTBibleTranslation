@@ -13,7 +13,7 @@ You bring two pieces together and make them hold. (*Sumbibazō* / συμβιβά
 
 The body first. It grows, “*fitted and* sumbibazomenon *by every joint*” (*Ephesians* 4:16). The Colossians too are to be “sumbibasthentes *in love*” (*Colossians* 2:2).
 
-Then the mind. ==You put the facts end to end, and a conclusion appears.== In the night, [[Shaʾul-de-Tarsos|Shāʾūl]] saw a man from [[Makedonia]] calling him; he and his companions set out, “sumbibazontes *that* **ʾĔlohīm** *had called us*” (*Acts of the Apostles* 16:10). In [[Dammeseq|Dammèsèq]], he confounds his opponents by “sumbibazōn”, by demonstrating, that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is the Anointed One (*Acts of the Apostles* 9:22).
+Then the mind. ==You put the facts end to end, and a conclusion appears.== In the night, [[Shaʾul-de-Tarsos|Shāʾūl]] saw [[Le-Makedon-vu-en-vision|a man]] from [[Makedonia]] calling him; he and his companions set out, “sumbibazontes *that* **ʾĔlohīm** *had called us*” (*Acts of the Apostles* 16:10). In [[Dammeseq|Dammèsèq]], he confounds his opponents by “sumbibazōn”, by demonstrating, that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is the Anointed One (*Acts of the Apostles* 9:22).
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the verb means “to instruct”. This is the meaning that [[Shaʾul-de-Tarsos|Shāʾūl]] keeps when he quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*Who has known the mind of* **YHWH**, *so as to* sumbibasei *him?*” (*1 Corinthians* 2:16).
 

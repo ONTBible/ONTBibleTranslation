@@ -17,7 +17,7 @@ El gesto puede ser muy sencillo. «*Al que te golpea en la mejilla,* parekhe *ta
 
 ### Dar trabajo
 
-Lo que se le da a alguien no siempre es un regalo. Cinco veces aquí, el verbo va con *kopos*, el cansancio, la molestia. En plena noche, un hombre le contesta a su amigo, detrás de la puerta cerrada: «*No me* parekhe *molestias*» (*Lucas* 11:7). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] defiende a una mujer con las mismas palabras: «*¿Por qué le* parekhete *molestias a la mujer?*» (*Mateo* 26:10). Y [[Shaʾul-de-Tarsos|Shāʾūl]] termina así una carta: «*que nadie me* parekhetō *molestias*» (*Gálatas* 6:17).
+Lo que se le da a alguien no siempre es un regalo. Cinco veces aquí, el verbo va con *kopos*, el cansancio, la molestia. En plena noche, [[L-ami-deja-couche|un hombre]] le contesta a [[L-ami-qui-demande-trois-pains|su amigo]], detrás de la puerta cerrada: «*No me* parekhe *molestias*» (*Lucas* 11:7). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] defiende a una mujer con las mismas palabras: «*¿Por qué le* parekhete *molestias a la mujer?*» (*Mateo* 26:10). Y [[Shaʾul-de-Tarsos|Shāʾūl]] termina así una carta: «*que nadie me* parekhetō *molestias*» (*Gálatas* 6:17).
 
 ### Lo que uno saca de sí
 

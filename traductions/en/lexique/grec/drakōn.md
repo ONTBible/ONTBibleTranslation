@@ -11,7 +11,7 @@
 
 ### A red beast
 
-“*And look, a great fire-red* drakōn, *with seven heads and ten horns*” (*Revelation* 12:3). Its tail drags along a third of the stars. It stands in front of a woman who is about to give birth, to devour the child.
+“*And look, a great fire-red* drakōn, *with seven heads and ten horns*” (*Revelation* 12:3). Its tail drags along a third of the stars. It stands in front of [[La-femme-vetue-du-soleil|a woman]] who is about to give birth, to devour [[Le-fils-de-la-femme-vetue-du-soleil|the child]].
 
 Our “dragon” comes from here, with wings and flames that this story does not give it. What comes out of its mouth is a river (*Revelation* 12:16). In Greek, the (*drakōn* / δράκων) is first of all a snake. Its name probably comes from a verb that means to look.
 

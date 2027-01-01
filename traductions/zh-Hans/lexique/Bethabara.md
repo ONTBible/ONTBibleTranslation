@@ -21,14 +21,14 @@
 
 ## 人们指给人看的地方
 
-公元四世纪，优西比乌写道，有人把那个地方指给人看，还有弟兄们来到那里浸入水中。两百年以后，Madaba 的一幅马赛克地图上，河边靠西的一侧，写着 Bēthabara（贝¯撒巴啦）这个名字。
+公元四世纪，优西比乌写道，有人把那个地方指给人看，还有弟兄们来到那里浸入水中。两百年以后，[[Medevaʾ|Madaba]] 的一幅马赛克地图上，河边靠西的一侧，写着 Bēthabara（贝¯撒巴啦）这个名字。
 
 ## 我们从哪里知道
 
 - [*SBL Greek New Testament*](https://sblgnt.com/)，2010 年，*约翰福音* 1:28：希腊文本写的是 *Bēthania*，Béth-ʿAnyāh（贝思-亚恩雅¯°）。
 - [“Bethabara”，*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/bethabara.html)：名字的意思、奥利金起的作用，以及写作 Béth-ʿAnyāh（贝思-亚恩雅¯°）的古抄本。
 - 凯撒利亚的优西比乌，[*Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm)，公元四世纪，见 *Bēthaabara* 条：指给人看的那个地方，以及在那里浸入水中的人。
-- [“Al-Maghtas”，英文*维基百科*](https://en.wikipedia.org/wiki/Al-Maghtas)：奥利金的提法和 Madaba 地图。
+- [“Al-Maghtas”，英文*维基百科*](https://en.wikipedia.org/wiki/Al-Maghtas)：奥利金的提法和 [[Medevaʾ|Madaba]] 地图。
 
 ## Source
 

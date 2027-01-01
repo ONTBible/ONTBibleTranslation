@@ -13,7 +13,7 @@ Alguien lleva las cuentas y se las arregla para que la suma salga mal. Es uno de
 
 Eso es lo que teme la carta a los Colosenses: «*Digo esto para que nadie los* paralogizētai *con un discurso persuasivo*» (*Colosenses* 2:4).
 
-En [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], el que engaña y el engañado son la misma persona: «*Háganse de los que ponen por obra la palabra, y no solo oyentes* paralogizomenoi *a ustedes mismos*» (*Santiago* 1:22). Lo que sigue compara a ese oyente con un hombre que se mira la cara en un espejo, luego se va y olvida cómo era.
+En [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], el que engaña y el engañado son la misma persona: «*Háganse de los que ponen por obra la palabra, y no solo oyentes* paralogizomenoi *a ustedes mismos*» (*Santiago* 1:22). Lo que sigue compara a ese oyente con [[L-homme-au-miroir|un hombre]] que se mira la cara en un espejo, luego se va y olvida cómo era.
 
 ## Cómo lo sabemos
 

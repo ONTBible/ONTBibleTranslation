@@ -21,7 +21,7 @@ The night was divided into watches. It is “*at the* tetartē *watch of the nig
 
 ### A series that moves forward
 
-Seven of the ten uses are in Revelation, where things come in order: living beings, seals, trumpets, bowls. The “tetarton *living being is like an eagle in flight*” (*Revelation* 4:7). At the seal of the same rank, a pale green horse appears. Its rider is called Death, and the abode of the dead follows him. Power is given to them “*over the* tetarton *of the* **ʾèřèts**” (*Revelation* 6:8). This time, the word means “the quarter”.
+Seven of the ten uses are in Revelation, where things come in order: living beings, seals, trumpets, bowls. The “tetarton *living being is like an eagle in flight*” (*Revelation* 4:7). At the seal of the same rank, a pale green horse appears. [[Le-cavalier-au-cheval-verdatre|Its rider]] is called Death, and the abode of the dead follows him. Power is given to them “*over the* tetarton *of the* **ʾèřèts**” (*Revelation* 6:8). This time, the word means “the quarter”.
 
 ## How we know this
 

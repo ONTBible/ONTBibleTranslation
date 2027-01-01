@@ -16,7 +16,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, ten uses out of tw
 
 ### Giving trouble
 
-“*Do not cause me* kopous”, answers the man already in bed to the friend who is knocking (*Luke* 11:7). It is a common way of saying: do not bother me. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] defends the woman with the perfume in the same way: “*why do you cause* kopous *to this woman?*” (*Matthew* 26:10).
+“*Do not cause me* kopous”, answers [[L-ami-deja-couche|the man already in bed]] to [[L-ami-qui-demande-trois-pains|the friend who is knocking]] (*Luke* 11:7). It is a common way of saying: do not bother me. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] defends the woman with the perfume in the same way: “*why do you cause* kopous *to this woman?*” (*Matthew* 26:10).
 
 ### The toil of others
 

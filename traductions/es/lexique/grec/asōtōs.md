@@ -8,11 +8,11 @@
 
 ## Lo que dice la palabra
 
-Un hijo menor juntó todo lo que tenía, se fue a un país lejano, «*y allí dispersó sus bienes viviendo* asōtōs» (*Lucas* 15:13). (*Asōtōs* / ἀσώτως) dice cómo vive: como un derrochador, sin guardar nada.
+[[Le-fils-qui-part-au-loin|Un hijo menor]] juntó todo lo que tenía, se fue a un país lejano, «*y allí dispersó sus bienes viviendo* asōtōs» (*Lucas* 15:13). (*Asōtōs* / ἀσώτως) dice cómo vive: como un derrochador, sin guardar nada.
 
 La misma palabra, entre los griegos, se dice también del que está perdido, del que ya no se espera que salga adelante.
 
-A veces se traduce «en el libertinaje». El versículo no llega a tanto: habla de los bienes dispersados. Es el hermano mayor quien, más tarde, acusará al menor de haberse comido todo con prostitutas (*Lucas* 15:30).
+A veces se traduce «en el libertinaje». El versículo no llega a tanto: habla de los bienes dispersados. Es [[Le-fils-aine-qui-ne-veut-pas-entrer|el hermano mayor]] quien, más tarde, acusará al menor de haberse comido todo con prostitutas (*Lucas* 15:30).
 
 ## Cómo lo sabemos
 

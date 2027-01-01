@@ -10,7 +10,7 @@
 
 A mother has been searching for her son. She finds him and says to him: “*Your father and I were looking for you* odunōmenoi” (*Luke* 2:48). It is [[Miryam-mère-de-Yeshuaʿ|Miřyām]] who is speaking, in the Temple. The verb (*odunaomai* / ὀδυνάομαι) means ==to be in pain==, and it does not separate the body from the rest.
 
-The four uses in the New Testament are all from Luke, in his account and in *Acts of the Apostles*. Twice, the pain is that of the body. A rich man who has died begs [[ʾAvraham|ʾAvřāhām]]: he would like a finger dipped in water, “*for I* odunōmai *in this flame*” (*Luke* 16:24). The answer takes up his word: the poor man is comforted, “*and you, you* odunasai” (*Luke* 16:25).
+The four uses in the New Testament are all from Luke, in his account and in *Acts of the Apostles*. Twice, the pain is that of the body. [[Le-riche-a-la-porte-d-ʾElʿazar|A rich man]] who has died begs [[ʾAvraham|ʾAvřāhām]]: he would like a finger dipped in water, “*for I* odunōmai *in this flame*” (*Luke* 16:24). The answer takes up his word: the poor man is comforted, “*and you, you* odunasai” (*Luke* 16:25).
 
 The last time, it is a farewell. The elders of [[Efesos|Efesos]] embrace [[Shaʾul-de-Tarsos|Shāʾūl]], “odunōmenoi *most of all at the word he had said, that they would no longer see his face*” (*Acts of the Apostles* 20:38).
 

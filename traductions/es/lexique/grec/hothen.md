@@ -12,7 +12,7 @@
 
 ### De donde se viene
 
-Una **řūaḥ** impura ha salido de un hombre. No encuentra descanso y se dice: «*volveré a mi casa,* hothen *salí*» (*Mateo* 12:44). (*hothen* / ὅθεν) significa «de donde». Está hecha de *hos*, «que», y de una terminación, *-then*, que marca el punto de partida.
+Una **řūaḥ** impura ha salido de [[L-homme-ou-l-esprit-revient|un hombre]]. No encuentra descanso y se dice: «*volveré a mi casa,* hothen *salí*» (*Mateo* 12:44). (*hothen* / ὅθεν) significa «de donde». Está hecha de *hos*, «que», y de una terminación, *-then*, que marca el punto de partida.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] y sus compañeros van hacia [[Rome|Rōmē]] por mar. Se detienen tres días en un puerto, «hothen […] *llegamos a* [[Region|Rēgion]]» (*Hechos de los Apóstoles* 28:13).
 

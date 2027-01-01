@@ -11,7 +11,7 @@
 
 El (*lukos* / λύκος) es el lobo, el de los pastores y los proverbios. «Vivir una vida de lobo», entre los griegos, era vivir de la rapiña.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envía a sus discípulos «*como corderos en medio de* lukōn» (*Lucas* 10:3): ==son los corderos los que van hacia los lobos.== Habla también del asalariado que cuida ovejas que no son suyas: «*ve venir al* lukon, *deja las ovejas y huye*» (*Juan* 10:12).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envía a sus discípulos «*como corderos en medio de* lukōn» (*Lucas* 10:3): ==son los corderos los que van hacia los lobos.== Habla también del [[Le-mercenaire-qui-fuit-le-loup|asalariado]] que cuida ovejas que no son suyas: «*ve venir al* lukon, *deja las ovejas y huye*» (*Juan* 10:12).
 
 ### Lobos de dos patas
 

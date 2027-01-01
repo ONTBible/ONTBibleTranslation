@@ -13,7 +13,7 @@
 
 People hear every word, and nothing connects in their minds. What they lack is what (*suniēmi* / συνίημι) says: first “to put together”, then to understand.
 
-That is how [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explains his parables: “*seeing, they do not see, and hearing, they do not hear and do not* understand” (*Matthew* 13:13). In the story of the sower, the good soil is “*the one who hears the word and* understands *it*” (*Matthew* 13:23).
+That is how [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explains his parables: “*seeing, they do not see, and hearing, they do not hear and do not* understand” (*Matthew* 13:13). In the story of the [[Le-semeur|sower]], the good soil is “*the one who hears the word and* understands *it*” (*Matthew* 13:23).
 
 ### Two Hebrew verbs
 

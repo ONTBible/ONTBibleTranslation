@@ -12,7 +12,7 @@
 
 „*Die* methuskomenoi *sind bei Nacht betrunken*“ (*1. Thessalonicher* 5:7). Der griechische Satz hat zwei Verben. Das eine, *methuō*, sagt, dass man betrunken ist. Das andere, (*methuskomai* / μεθύσκομαι), sagt, dass man es wird: sich betrinken. Im Aktiv heißt es, einen anderen betrunken zu machen.
 
-Ein Knecht tut es, während sein Herr fort ist. Er sagt sich, dass der noch lange ausbleibt, fängt an, die anderen zu schlagen, „*zu essen, zu trinken und* methuskesthai“ (*Lukas* 12:45).
+[[Le-serviteur-sage-ou-mauvais|Ein Knecht]] tut es, während sein Herr fort ist. Er sagt sich, dass der noch lange ausbleibt, fängt an, die anderen zu schlagen, „*zu essen, zu trinken und* methuskesthai“ (*Lukas* 12:45).
 
 Die Griechen sagten *methuskomai* auch von einem, der sich mit Essen vollstopft. Der Brief an die Epheser stellt gerade zwei Arten, voll zu werden, einander gegenüber: „*und* methuskesthe *nicht mit Wein, darin liegt Zügellosigkeit, sondern werdet voll in* **Řūaḥ**“ (*Epheser* 5:18).
 

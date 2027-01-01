@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un hijo vuelve. «*Cuando todavía estaba* makran, *su padre lo vio*» (*Lucas* 15:20). Y es el padre quien corre.
+[[Le-fils-qui-part-au-loin|Un hijo]] vuelve. «*Cuando todavía estaba* makran, *su padre lo vio*» (*Lucas* 15:20). Y es [[Le-pere-des-deux-fils|el padre]] quien corre.
 
 La palabra (*makran* / μακράν) significa «lejos». Es el adjetivo *makros*, «largo», fijado en una forma en la que se sobrentiende «camino»: ==un largo camino==. La distancia es la que queda por andar.
 

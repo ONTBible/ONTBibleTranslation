@@ -10,7 +10,7 @@
 
 Ein **malʾākh** spricht im Traum zu [[Yosef-epoux-de-Miryam|Yōséf]]: „*Flieh nach* [[Mitsrayim|Mitsřayim]] *und bleib* ekei, *bis ich mit dir spreche*“ (*Matthäus* 2:13). Das Wort (*ekei* / ἐκεῖ) zeigt auf einen Ort, an dem der Sprecher nicht ist: „dort“, „dort drüben“. Im Alltag sagen wir für fast alles „da“, auch für das, was ganz nah ist. *Ekei* ist das klare Gegenstück zu „hier“.
 
-*Jakobus* stellt sich zwei Männer vor, die in eine Versammlung kommen. Zum Reichen sagt man: „*Setz dich hierher, auf den guten Platz.*“ Zum Armen: „*Bleib stehen, oder setz dich* ekei, *unten an meinen Fußschemel*“ (*Jakobus* 2:3).
+*Jakobus* stellt sich zwei Männer vor, die in eine Versammlung kommen. Zum [[L-homme-a-l-anneau-d-or|Reichen]] sagt man: „*Setz dich hierher, auf den guten Platz.*“ Zum [[Le-pauvre-qu-on-laisse-debout|Armen]]: „*Bleib stehen, oder setz dich* ekei, *unten an meinen Fußschemel*“ (*Jakobus* 2:3).
 
 ### Mit einem Verb der Bewegung
 
@@ -20,7 +20,7 @@ Das Griechische hat ein anderes Wort, *ekeise*, für „dorthin“. Aber *ekei* 
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 546 von 596 verglichenen Stellen (*shām* / שָׁם | *ekei* / ἐκεῖ) wieder. ==Die beiden Sprachen entsprechen einander hier fast Wort für Wort.==
 
-Eine Wendung hat das Hebräische allerdings für sich. Es sagt „der Ort, wo … dort“ und nennt die Stelle damit zweimal. Man hört es in der *Offenbarung*: Die Frau flieht in die Wüste, „*wo sie* ekei *einen Ort hat, der von* **ʾĔlohīm** *vorbereitet ist*“ (*Offenbarung* 12:6). Auf Deutsch ist dieses zweite „dort“ zu viel. Auf Hebräisch ist es das nicht.
+Eine Wendung hat das Hebräische allerdings für sich. Es sagt „der Ort, wo … dort“ und nennt die Stelle damit zweimal. Man hört es in der *Offenbarung*: [[La-femme-vetue-du-soleil|Die Frau]] flieht in die Wüste, „*wo sie* ekei *einen Ort hat, der von* **ʾĔlohīm** *vorbereitet ist*“ (*Offenbarung* 12:6). Auf Deutsch ist dieses zweite „dort“ zu viel. Auf Hebräisch ist es das nicht.
 
 ### Wo … dort
 

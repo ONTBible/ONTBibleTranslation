@@ -24,7 +24,7 @@ Eine Plage trifft das Lager. Da bringt ein Mann eine Frau aus [[Midyan|Midyān]]
 
 ## Der Aufbruch
 
-Und doch zieht man von hier aus in das Land ein. Von Shittīm schickt [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] heimlich zwei Männer aus, die sich [[Yeriḥo|Yəřīḥō]] ansehen sollen. Sie übernachten bei [[Raḥav|Řāḥāv]] (*Josua* 2:1). Dann, eines Morgens, steht [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] früh auf, und das ganze Volk zieht von Shittīm ans Ufer des [[Yarden|Yařdén]] (*Josua* 3:1).
+Und doch zieht man von hier aus in das Land ein. Von Shittīm schickt [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] heimlich [[Les-deux-espions-de-Yeriḥo|zwei Männer]] aus, die sich [[Yeriḥo|Yəřīḥō]] ansehen sollen. Sie übernachten bei [[Raḥav|Řāḥāv]] (*Josua* 2:1). Dann, eines Morgens, steht [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] früh auf, und das ganze Volk zieht von Shittīm ans Ufer des [[Yarden|Yařdén]] (*Josua* 3:1).
 
 Der **nāvīʾ** [[Mikhah|Mīkhāh]] erinnert daran: „*von Shittīm bis* [[Gilgal|Gilgāl]]“ (*Micha* 6:5). Das sind die beiden Lager, vor und nach dem Fluss.
 

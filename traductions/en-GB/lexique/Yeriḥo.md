@@ -29,7 +29,7 @@ Where there is a spring, people come to live. At Tell es-Sultan, the mound of th
 
 The people arrive from the east, and the [[Yařdén]] is crossed at fords. On the other side stands Yəřīḥō, with its walls and its gate, which is shut in the evening.
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sends two men there in secret (*Joshua* 2:1). Then, for seven days, no one fights: ==they walk around the city==. At the sound of the horn, the people shout, and the wall falls (6:20).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sends [[Les-deux-espions-de-Yeriḥo|two men]] there in secret (*Joshua* 2:1). Then, for seven days, no one fights: ==they walk around the city==. At the sound of the horn, the people shout, and the wall falls (6:20).
 
 No one is to keep anything. The silver and the gold go to the treasury of **YHWH**, the rest is burned (6:24). One man takes something all the same and hides it. ==It is before the next city, [[ʿAi|ʿĀy]], that the whole people will pay for it== (7:1-5).
 

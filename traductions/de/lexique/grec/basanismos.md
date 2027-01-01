@@ -14,7 +14,7 @@ Beim ersten Mal hat die Qual ein Maß. Heuschrecken dürfen nicht töten, aber f
 
 Dann geht das Wort auf [[Bavel|Bāvèl]] über, die große Stadt, die sich Königin nennt. „*So viel* **kāvōd** *sie sich gegeben und so üppig sie gelebt hat, so viel* basanismon *und Trauer gebt ihr*“ (*Offenbarung* 18:7). Die Könige der Erde, die mit ihr im Luxus lebten, bleiben in der Ferne stehen, „*aus Angst vor ihrem* basanismou“ (*Offenbarung* 18:10).
 
-Bei denen, die sich vor dem Tier niederwerfen, steigt der Rauch dieser Qual „*für die Zeitalter der Zeitalter*“ auf (*Offenbarung* 14:11).
+Bei denen, die sich vor [[Le-huitieme-roi-de-la-vision|dem Tier]] niederwerfen, steigt der Rauch dieser Qual „*für die Zeitalter der Zeitalter*“ auf (*Offenbarung* 14:11).
 
 ## Woher wir das wissen
 

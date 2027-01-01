@@ -17,13 +17,13 @@ In der Septuaginta konnten nur drei Stellen verglichen werden. An zweien hat das
 
 ### Der König und seine Gäste
 
-Bei *Matthäus* stehen 9 der 16 Stellen. Ein Gleichnis erzählt von einem König, „*der* gamous *für seinen Sohn ausrichtete*“ (*Matthäus* 22:2). Die Eingeladenen lehnen ab. Der König lässt die Leute kommen, die man auf den Straßen findet, und der Saal füllt sich. Trotzdem erwartet man von ihnen „*ein Gewand des* gamou“: Ein Mann, der keines trägt, wird gefragt, warum, und bleibt stumm (*Matthäus* 22:11-12).
+Bei *Matthäus* stehen 9 der 16 Stellen. Ein Gleichnis erzählt von [[Le-roi-des-noces|einem König]], „*der* gamous *für seinen Sohn ausrichtete*“ (*Matthäus* 22:2). Die Eingeladenen lehnen ab. Der König lässt die Leute kommen, die man auf den Straßen findet, und der Saal füllt sich. Trotzdem erwartet man von ihnen „*ein Gewand des* gamou“: [[L-homme-sans-habit-de-noces|Ein Mann, der keines trägt]], wird gefragt, warum, und bleibt stumm (*Matthäus* 22:11-12).
 
 ### Die Ehe selbst
 
 Einmal spricht das Wort vom gemeinsamen Leben nach dem Fest: „*Der* gamos *sei bei allen geehrt*“ (*Hebräer* 13:4). Der griechische Satz hat kein Verb, und man kann auch lesen: „ist geehrt“.
 
-Die *Offenbarung* kündigt eine andere Hochzeit an: „*Gekommen ist der* gamos *des Lammes, und seine Frau hat sich bereit gemacht*“ (*Offenbarung* 19:7).
+Die *Offenbarung* kündigt eine andere Hochzeit an: „*Gekommen ist der* gamos *des Lammes, und* [[L-epouse-de-l-agneau|seine Frau]] *hat sich bereit gemacht*“ (*Offenbarung* 19:7).
 
 ## Woher wir das wissen
 

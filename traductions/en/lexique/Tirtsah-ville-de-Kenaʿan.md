@@ -26,7 +26,7 @@
 
 ## Beautiful as a city
 
-A love song keeps the memory of its beauty: “*You are beautiful, my friend, like Tiřtsāh, lovely like [[Yerushalayim|Yəřūshālayim]]*” (*Song of Songs* 6:4).
+A love song keeps the memory of its beauty: “*You are beautiful,* [[La-Shulammit|my friend]], *like Tiřtsāh, lovely like [[Yerushalayim|Yəřūshālayim]]*” (*Song of Songs* 6:4).
 
 ## Where it was
 

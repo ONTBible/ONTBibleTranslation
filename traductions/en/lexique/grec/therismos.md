@@ -12,7 +12,7 @@
 
 ### The work, the season, the grain
 
-When the wheat is ripe, the man “*sends in the sickle at once, because the* therismos *is here*” (*Mark* 4:29). (*therismos* / θερισμός) comes from *therizō*, “to reap”. It means the reaper's work, the season when it is done, and the crop itself. English “harvest” has all three meanings too.
+When the wheat is ripe, [[L-homme-qui-seme-et-qui-dort|the man]] “*sends in the sickle at once, because the* therismos *is here*” (*Mark* 4:29). (*therismos* / θερισμός) comes from *therizō*, “to reap”. It means the reaper's work, the season when it is done, and the crop itself. English “harvest” has all three meanings too.
 
 The Septuagint, the Greek translation of the Hebrew Bible, is almost unanimous: twenty-five times out of twenty-seven, the Hebrew has (*qātsīř* / קָצִיר | *therismos* / θερισμός), “harvest”.
 

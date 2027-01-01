@@ -16,7 +16,7 @@ Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] setzt beide Gegensätze 
 
 ### Schnell, so schnell wie möglich
 
-Das Neutrum des Adjektivs, *takhu*, dient als Adverb und treibt die Leute an. Als ein verlorener Sohn heimkommt, sagt sein Vater zu seinen Sklaven: „Takhu, *bringt das beste Gewand und zieht es ihm an*“ (*Lukas* 15:22). Und [[Silas]] und [[Timoteos|Timotheos]] werden von [[Shaʾul-de-Tarsos|Shāʾūl]] in [[Athenai|Athēnai]] „hōs takhista“ erwartet, so schnell wie möglich (*Apostelgeschichte* 17:15).
+Das Neutrum des Adjektivs, *takhu*, dient als Adverb und treibt die Leute an. Als [[Le-fils-qui-part-au-loin|ein verlorener Sohn]] heimkommt, sagt [[Le-pere-des-deux-fils|sein Vater]] zu seinen Sklaven: „Takhu, *bringt das beste Gewand und zieht es ihm an*“ (*Lukas* 15:22). Und [[Silas]] und [[Timoteos|Timotheos]] werden von [[Shaʾul-de-Tarsos|Shāʾūl]] in [[Athenai|Athēnai]] „hōs takhista“ erwartet, so schnell wie möglich (*Apostelgeschichte* 17:15).
 
 ## Woher wir das wissen
 

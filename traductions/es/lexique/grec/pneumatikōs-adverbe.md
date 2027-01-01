@@ -12,7 +12,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] habla del hombre *psukhikos*, aquel a quien guía solo su **nèfèsh**. Las cosas de la **Řūaḥ** de **ʾĔlohīm** le parecen una locura, «*y no puede conocerlas, porque es* pneumatikōs *como se las juzga*» (*1 Corintios* 2:14). Solo se examinan con la ayuda de la **Řūaḥ**.
 
-El *Apocalipsis* lo usa para un nombre. Han matado a dos testigos en la gran ciudad, «*que se llama* pneumatikōs [[Sedom|Sədom]] *y* [[Mitsrayim|Mitsřayim]]» (*Apocalipsis* 11:8). No son sus nombres en un mapa: lo que sigue la señala como la ciudad donde crucificaron al Señor de ellos.
+El *Apocalipsis* lo usa para un nombre. Han matado a [[Les-deux-temoins-de-la-vision|dos testigos]] en la gran ciudad, «*que se llama* pneumatikōs [[Sedom|Sədom]] *y* [[Mitsrayim|Mitsřayim]]» (*Apocalipsis* 11:8). No son sus nombres en un mapa: lo que sigue la señala como la ciudad donde crucificaron al Señor de ellos.
 
 ## Cómo lo sabemos
 

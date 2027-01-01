@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-«*Rápido,* exenenkate *la túnica más hermosa, y vístanlo*» (*Lucas* 15:22). El hijo ha vuelto, y el padre habla a sus servidores. (*ekferō* / ἐκφέρω) es llevar afuera, de *ek*, «fuera de», y *ferō*, «llevar».
+«*Rápido,* exenenkate *la túnica más hermosa, y vístanlo*» (*Lucas* 15:22). [[Le-fils-qui-part-au-loin|El hijo]] ha vuelto, y [[Le-pere-des-deux-fils|el padre]] habla a sus servidores. (*ekferō* / ἐκφέρω) es llevar afuera, de *ek*, «fuera de», y *ferō*, «llevar».
 
 También se saca a alguien. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] toma a un ciego de la mano y lo lleva fuera de la aldea (*Marcos* 8:23). Y se saca a los muertos: es la palabra griega de la salida hacia la tumba. Los jóvenes envuelven a [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], «*y,* exenenkantes, *lo sepultaron*», «habiéndolo llevado afuera» (*Hechos de los Apóstoles* 5:6).
 

@@ -10,7 +10,7 @@ He is not asking for advice. He wants an order to be given to [[Le-frere-de-l-ho
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] refuses: “*Man, who set me over you to judge or to divide the shares?*” (*Luke* 12:14). An almost identical sentence had been thrown at [[Mosheh|Moshèh]], one day when he had stepped into a fight between two men: “*Who made you a **sař** and a **shofét** over us?*” (*Exodus* 2:14), a leader and a judge.
 
-Then [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks to everyone. He warns them against the desire to have always more, and tells the story of a rich man. This man wants to build bigger barns. **ʾĔlohīm** tells him that he will die that very night: “*What you have prepared, whose will it be?*” (*Luke* 12:20). Once again the question is who will get someone's goods.
+Then [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks to everyone. He warns them against the desire to have always more, and tells the story of [[Le-riche-aux-greniers|a rich man]]. This man wants to build bigger barns. **ʾĔlohīm** tells him that he will die that very night: “*What you have prepared, whose will it be?*” (*Luke* 12:20). Once again the question is who will get someone's goods.
 
 The man in the crowd answers nothing. We do not know how the matter ended.
 

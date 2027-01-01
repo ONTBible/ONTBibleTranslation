@@ -9,11 +9,11 @@
 
 ## Was das Wort sagt
 
-Ein Mann liegt halb tot an der Straße von [[Yerushalayim|Yəřūshālayim]] nach [[Yeriḥo|Yəřīḥō]]. Ein **kohén** kommt diesen Weg herab, „*sah ihn und* antiparēlthen“ (*Lukas* 10:31).
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Ein Mann]] liegt halb tot an der Straße von [[Yerushalayim|Yəřūshālayim]] nach [[Yeriḥo|Yəřīḥō]]. Ein **kohén** kommt diesen Weg herab, „*sah ihn und* antiparēlthen“ (*Lukas* 10:31).
 
 Das Verb (*antiparerkhomai* / ἀντιπαρέρχομαι) setzt sich aus drei Teilen zusammen: *anti*, „gegenüber“, *para*, „entlang“, *erkhomai*, „gehen“. Man geht auf der anderen Seite vorbei. ==Der Bogen, den er macht, steckt im Wort==, und „vorübergehen“ verliert ihn.
 
-Ein Mann aus dem Stamm [[Lewi|Léwī]] kommt an dieselbe Stelle, sieht hin, und die Erzählung wiederholt genau dasselbe Verb (*Lukas* 10:32). Auch der dritte Reisende sieht hin. Bei ihm ändert sich das Verb: Es geht ihm nahe, und er tritt heran (*Lukas* 10:33-34).
+[[Le-Lewi-qui-passe-de-l-autre-cote|Ein Mann aus dem Stamm]] [[Lewi|Léwī]] kommt an dieselbe Stelle, sieht hin, und die Erzählung wiederholt genau dasselbe Verb (*Lukas* 10:32). Auch [[Le-Samaritain-qui-s-arrete|der dritte Reisende]] sieht hin. Bei ihm ändert sich das Verb: Es geht ihm nahe, und er tritt heran (*Lukas* 10:33-34).
 
 Das Neue Testament verwendet dieses Wort nur hier, in diesem Gleichnis.
 

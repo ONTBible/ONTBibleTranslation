@@ -12,7 +12,7 @@
 
 The money has been working. (*Prosergazomai* / προσεργάζομαι) is to produce something more by working: *ergazomai*, “to work”, and *pros*, “in addition”.
 
-A man who had gone off to obtain a kingdom had entrusted ten servants with one mina each, a sum of money, with orders to put it to use. He comes back and calls them. The first steps forward: “*Lord, your mina* prosērgasato *ten minas*” (*Luke* 19:16). ==He does not say “I earned”: the subject of the verb is the mina.==
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|A man]] who had gone off to obtain a kingdom had entrusted ten servants with one mina each, a sum of money, with orders to put it to use. He comes back and calls them. [[Le-serviteur-aux-dix-mines|The first]] steps forward: “*Lord, your mina* prosērgasato *ten minas*” (*Luke* 19:16). ==He does not say “I earned”: the subject of the verb is the mina.==
 
 ## How we know this
 

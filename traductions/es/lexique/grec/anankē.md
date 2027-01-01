@@ -8,7 +8,7 @@
 
 ### Lo que no deja elección
 
-Un hombre se disculpa por no ir al banquete: «*Compré un campo, y tengo* anankē *de salir a verlo*» (*Lucas* 14:18). La (*anankē* / ἀνάγκη) es la fuerza que obliga. Aquí el hombre la invoca un poco a la ligera. En otra parte pesa de verdad: «*una* anankē *está puesta sobre mí*», dice [[Shaʾul-de-Tarsos|Shāʾūl]] del anuncio que lleva (*1 Corintios* 9:16).
+[[L-invite-qui-a-achete-un-champ|Un hombre]] se disculpa por no ir al banquete: «*Compré un campo, y tengo* anankē *de salir a verlo*» (*Lucas* 14:18). La (*anankē* / ἀνάγκη) es la fuerza que obliga. Aquí el hombre la invoca un poco a la ligera. En otra parte pesa de verdad: «*una* anankē *está puesta sobre mí*», dice [[Shaʾul-de-Tarsos|Shāʾūl]] del anuncio que lleva (*1 Corintios* 9:16).
 
 Entre los griegos, la palabra llega lejos. Nombra las leyes de la naturaleza, el destino, y los poetas hacen de ella un personaje. Designa también la coacción que ejerce un amo, hasta la tortura.
 

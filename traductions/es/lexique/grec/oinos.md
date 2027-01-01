@@ -10,7 +10,7 @@
 
 ### En el odre, en la mesa, en la herida
 
-(*oinos* / οἶνος) es el vino. El nuevo se echa en odres nuevos; si no, «*los odres revientan, y el* oinos *se derrama*» (*Mateo* 9:17). En una boda llega a faltar, y la madre de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se lo dice: «*No tienen* oinon» (*Juan* 2:3). En el camino, un hombre de [[Shomron|Shoməřōn]] lo echa, con aceite, en las heridas de un desconocido (*Lucas* 10:34).
+(*oinos* / οἶνος) es el vino. El nuevo se echa en odres nuevos; si no, «*los odres revientan, y el* oinos *se derrama*» (*Mateo* 9:17). En una boda llega a faltar, y la madre de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se lo dice: «*No tienen* oinon» (*Juan* 2:3). En el camino, [[Le-Samaritain-qui-s-arrete|un hombre]] de [[Shomron|Shoməřōn]] lo echa, con aceite, en las heridas de [[L-homme-blesse-sur-la-route-de-Yeriḥo|un desconocido]] (*Lucas* 10:34).
 
 Los griegos llaman también *oinos* a otras bebidas fermentadas, sacadas de la cebada o de la palmera.
 
@@ -22,7 +22,7 @@ El hebreo distingue *yayin*, el vino, y *tīrōsh*, el vino nuevo. La Septuagint
 
 No hay un solo juicio sobre el vino. «*No se embriaguen con* oinō», dice una carta (*Efesios* 5:18). Otra le aconseja a [[Timoteos|Timotheos]] que tome un poco por su estómago (*1 Timoteo* 5:23).
 
-El *Apocalipsis* hace de él una imagen de ira. El que se postra ante la bestia beberá «*del* oinou *del furor de* **ʾĔlohīm**, *servido puro en la copa de su ira*» (*Apocalipsis* 14:10).
+El *Apocalipsis* hace de él una imagen de ira. El que se postra ante [[Le-huitieme-roi-de-la-vision|la bestia]] beberá «*del* oinou *del furor de* **ʾĔlohīm**, *servido puro en la copa de su ira*» (*Apocalipsis* 14:10).
 
 ## Cómo lo sabemos
 

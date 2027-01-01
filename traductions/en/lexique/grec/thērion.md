@@ -22,7 +22,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, laid it over a word t
 
 ### The one that comes up out of the sea
 
-Thirty-nine of the 46 uses are in *Revelation*. There the word mostly names beings seen in a vision. “*I saw coming up out of the sea a* thērion *that had ten horns and seven heads*” (*Revelation* 13:1). It has something of the leopard, the bear, and the lion (13:2). In the book of [[Daniyyeʾl|DāniyyÉʾl]], four great beasts were already coming up out of the sea (*Daniel* 7:3), and these three animals are found there. This one receives a throne and power. Its number, the text says, “*is a human number*” (*Revelation* 13:18). Another *thērion* then comes up out of the earth (13:11).
+Thirty-nine of the 46 uses are in *Revelation*. There the word mostly names beings seen in a vision. “*I saw coming up out of the sea a* thērion *that had ten horns and seven heads*” (*Revelation* 13:1). It has something of the leopard, the bear, and the lion (13:2). In the book of [[Daniyyeʾl|DāniyyÉʾl]], four great beasts were already coming up out of the sea (*Daniel* 7:3), and these three animals are found there. [[Le-huitieme-roi-de-la-vision|This one]] receives a throne and power. Its number, the text says, “*is a human number*” (*Revelation* 13:18). [[Le-faux-prophete-de-la-bete|Another]] *thērion* then comes up out of the earth (13:11).
 
 ## How we know this
 

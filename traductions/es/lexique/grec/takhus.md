@@ -16,7 +16,7 @@ La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] pone los dos contrarios en
 
 ### Rápido, lo más rápido posible
 
-El neutro del adjetivo, *takhu*, sirve de adverbio y mete prisa a la gente. Cuando vuelve un hijo perdido, su padre les dice a sus esclavos: «Takhu, *traigan la primera túnica y vístanlo*» (*Lucas* 15:22). Y a [[Silas]] y a [[Timoteos|Timotheos]] los espera [[Shaʾul-de-Tarsos|Shāʾūl]] en [[Athenai|Athēnai]] «hōs takhista», lo más rápido posible (*Hechos de los Apóstoles* 17:15).
+El neutro del adjetivo, *takhu*, sirve de adverbio y mete prisa a la gente. Cuando vuelve [[Le-fils-qui-part-au-loin|un hijo perdido]], [[Le-pere-des-deux-fils|su padre]] les dice a sus esclavos: «Takhu, *traigan la primera túnica y vístanlo*» (*Lucas* 15:22). Y a [[Silas]] y a [[Timoteos|Timotheos]] los espera [[Shaʾul-de-Tarsos|Shāʾūl]] en [[Athenai|Athēnai]] «hōs takhista», lo más rápido posible (*Hechos de los Apóstoles* 17:15).
 
 ## Cómo lo sabemos
 

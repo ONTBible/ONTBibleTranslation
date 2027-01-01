@@ -10,7 +10,7 @@
 
 Su oficio es prestar dinero: es el (*danistēs* / δανιστής). El nombre viene del verbo *daneizō*, «prestar».
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] está a la mesa en casa de [[Shimʿon-le-Farisaios|Shimʿōn]], y le plantea un pequeño problema: «*Un* danistē *tenía dos deudores; uno debía quinientos denarios, el otro cincuenta*» (*Lucas* 7:41). Ninguno de los dos puede devolverlos. ==El prestamista hace lo contrario de su oficio==: les perdona a los dos lo que deben. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pregunta entonces cuál de los dos lo querrá más (*Lucas* 7:42).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] está a la mesa en casa de [[Shimʿon-le-Farisaios|Shimʿōn]], y le plantea un pequeño problema: «*Un* danistē *tenía dos deudores; uno debía quinientos denarios, el otro cincuenta*» (*Lucas* 7:41). Ninguno de los dos puede devolverlos. ==[[Le-preteur-aux-deux-debiteurs|El prestamista]] hace lo contrario de su oficio==: les perdona a los dos lo que deben. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pregunta entonces cuál de los dos lo querrá más (*Lucas* 7:42).
 
 ## Cómo lo sabemos
 

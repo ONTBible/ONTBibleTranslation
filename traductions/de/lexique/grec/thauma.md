@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-„*Und ich staunte, als ich sie sah, mit einem großen* thauma“ (*Offenbarung* 17:6). Der hier spricht, sieht eine Frau, betrunken vom Blut der **qədōshīm**. Der **malʾākh** fragt ihn sofort, warum er staunt.
+„*Und ich staunte, als ich sie sah, mit einem großen* thauma“ (*Offenbarung* 17:6). Der hier spricht, sieht [[La-grande-prostituee|eine Frau]], betrunken vom Blut der **qədōshīm**. Der **malʾākh** fragt ihn sofort, warum er staunt.
 
 (*thauma* / θαῦμα) hat zwei Seiten: die Sache, die staunen lässt, und das Staunen, das sie auslöst. Die Griechen sagten es von einem Riesen oder einem Helden. In der Mehrzahl waren es auch die Marionetten und die Kunststücke der Gaukler.
 

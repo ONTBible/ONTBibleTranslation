@@ -10,7 +10,7 @@
 
 ### Dormir
 
-La tempestad cubre de olas la barca, «*y él* ekatheuden» (*Mateo* 8:24). (*katheudō* / καθεύδω) es acostarse y dormir. En la parábola de la semilla, un hombre bien puede «*dormir y levantarse, noche y día*»: el grano crece sin que él sepa cómo (*Marcos* 4:27).
+La tempestad cubre de olas la barca, «*y él* ekatheuden» (*Mateo* 8:24). (*katheudō* / καθεύδω) es acostarse y dormir. En la parábola de la semilla, [[L-homme-qui-seme-et-qui-dort|un hombre]] bien puede «*dormir y levantarse, noche y día*»: el grano crece sin que él sepa cómo (*Marcos* 4:27).
 
 ### Acostarse, en hebreo
 

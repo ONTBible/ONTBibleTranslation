@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A strong man guards his courtyard, well armed. But a stronger one “epelthōn *defeats him*” and takes his weapons (*Luke* 11:22). (*eperkhomai* / ἐπέρχομαι) is to come, with *epi*, “on”, in front: ==to come upon someone==. The Greeks say it of an attacker, of misfortune, of whatever happens all at once.
+[[L-homme-fort-que-l-on-lie|A strong man]] guards his courtyard, well armed. But a stronger one “epelthōn *defeats him*” and takes his weapons (*Luke* 11:22). (*eperkhomai* / ἐπέρχομαι) is to come, with *epi*, “on”, in front: ==to come upon someone==. The Greeks say it of an attacker, of misfortune, of whatever happens all at once.
 
 What arrives this way is often dreaded. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] writes to the rich: “*weep aloud over your miseries* eperkhomenais” (*James* 5:1).
 

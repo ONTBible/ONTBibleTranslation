@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Der Hirte hat sein verlorenes Tier wiedergefunden. „*Und wenn er es gefunden hat, legt er es voller Freude auf seine* ōmous“ (*Lukas* 15:5). Der (*ōmos* / ὦμος) ist die Schulter mit dem oberen Teil des Arms.
+[[Le-berger-aux-cent-brebis|Der Hirte]] hat sein verlorenes Tier wiedergefunden. „*Und wenn er es gefunden hat, legt er es voller Freude auf seine* ōmous“ (*Lukas* 15:5). Der (*ōmos* / ὦμος) ist die Schulter mit dem oberen Teil des Arms.
 
 Dort trägt man. Das zeigt auch die andere Stelle: Schreiber und [[Farisaioi|Pəřūshīm]] schnüren schwere Lasten „*und legen sie den Menschen auf die* ōmous, *sie selbst aber wollen sie nicht einmal mit dem Finger bewegen*“ (*Matthäus* 23:4).
 

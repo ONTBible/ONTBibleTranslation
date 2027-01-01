@@ -10,7 +10,7 @@
 
 The wheat comes up, and another plant comes up with it. This is the (*zizanion* / ζιζάνιον), probably darnel, a weed that looks like wheat. The origin of the word is uncertain. The Talmud has a similar word, *zūnīn*, and some have also thought of the Sumerian name for wheat.
 
-All eight uses are in a single parable and its explanation, in chapter 13 of *Matthew*. While people are asleep, an enemy “*sowed* zizania *on top, in the middle of the wheat, and went away*” (*Matthew* 13:25). The servants do not see them until the wheat bears its grain. They offer to gather them up. The master refuses, “*for fear that in gathering the* zizania, *you may uproot the wheat along with them*” (*Matthew* 13:29). The sorting will wait for the harvest.
+All eight uses are in a single parable and its explanation, in chapter 13 of *Matthew*. While people are asleep, [[L-ennemi-qui-seme-l-ivraie|an enemy]] “*sowed* zizania *on top, in the middle of the wheat, and went away*” (*Matthew* 13:25). The servants do not see them until the wheat bears its grain. They offer to gather them up. [[Le-maitre-du-champ-aux-ivraies|The master]] refuses, “*for fear that in gathering the* zizania, *you may uproot the wheat along with them*” (*Matthew* 13:29). The sorting will wait for the harvest.
 
 French took a word from this page: there, to sow *zizanie* is to set people against each other. Here, the word names the plant, and the explanation sees people in it: “*the* zizania *are the sons of the evil one*” (*Matthew* 13:38).
 

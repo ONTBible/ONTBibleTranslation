@@ -12,7 +12,7 @@ Du zählst Dinge, die aufeinander folgen, und kommst beim fünften an. (*pemptos
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es an allen zehn verglichenen Stellen für (*ḥămīshī* / חֲמִישִׁי | *pemptos* / πέμπτος). Das ist das Adjektiv des fünften Tages in *Genesis* 1:23.
 
-Die vier Stellen des Wortes stehen in der Offenbarung, und jedes Mal läuft gerade eine Aufzählung. Als das *pemptos* Siegel geöffnet wird, erscheinen unter dem Altar die **nèfèsh** der Hingeschlachteten (*Offenbarung* 6:9). Als der *pemptos* **malʾākh** die Posaune bläst, erhält ein Stern, der aus dem **shāmayim** gefallen ist, den Schlüssel zum Schacht des Abgrunds (*Offenbarung* 9:1). Ein anderer, auch er *pemptos*, gießt seine Schale auf den Thron des Tieres (*Offenbarung* 16:10). Und der *pemptos* Grundstein der Stadtmauer ist ein Sardonyx (*Offenbarung* 21:20).
+Die vier Stellen des Wortes stehen in der Offenbarung, und jedes Mal läuft gerade eine Aufzählung. Als das *pemptos* Siegel geöffnet wird, erscheinen unter dem Altar die **nèfèsh** der Hingeschlachteten (*Offenbarung* 6:9). Als der *pemptos* **malʾākh** die Posaune bläst, erhält ein Stern, der aus dem **shāmayim** gefallen ist, den Schlüssel zum Schacht des Abgrunds (*Offenbarung* 9:1). Ein anderer, auch er *pemptos*, gießt seine Schale auf den Thron [[Le-huitieme-roi-de-la-vision|des Tieres]] (*Offenbarung* 16:10). Und der *pemptos* Grundstein der Stadtmauer ist ein Sardonyx (*Offenbarung* 21:20).
 
 ## Woher wir das wissen
 

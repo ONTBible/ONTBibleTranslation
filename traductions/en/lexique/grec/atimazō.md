@@ -8,7 +8,7 @@
 
 ### Treating someone as nothing
 
-The owner of a vineyard sends a second slave to the vine growers, to get his share of the fruit. They “*struck him on the head and* ētimasan *him*” (*Mark* 12:4). (*Atimazō* / ἀτιμάζω) is to refuse someone his *timē*, his honor, what he is worth.
+[[Le-maitre-de-la-vigne-louee|The owner of a vineyard]] sends [[Le-deuxieme-serviteur-envoye-aux-vignerons|a second slave]] to the vine growers, to get his share of the fruit. They “*struck him on the head and* ētimasan *him*” (*Mark* 12:4). (*Atimazō* / ἀτιμάζω) is to refuse someone his *timē*, his honor, what he is worth.
 
 It can be done with blows. It can also be done with a seat: in the letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], the rich man is shown to a good place and the poor man is left standing. “*But you*, ētimasate *the poor man*” (*James* 2:6).
 

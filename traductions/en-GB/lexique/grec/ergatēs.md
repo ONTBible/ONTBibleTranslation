@@ -12,7 +12,7 @@
 
 ### The man you hire
 
-Early in the morning, the master of an estate goes out “*to hire* ergatas *for his vineyard*” (*Matthew* 20:1). The (*ergatēs* / ἐργάτης) is the one who works with his hands, and first of all in the fields. Greek also gives the name *ergatēs* to the plough ox. In [[Efesos]], the silversmith [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] gathers the craftsmen, then “*the* ergatas *of those trades*” (*Acts of the Apostles* 19:25): two groups, it seems.
+Early in the morning, [[Le-maitre-de-la-vigne-aux-ouvriers|the master of an estate]] goes out “*to hire* ergatas *for his vineyard*” (*Matthew* 20:1). The (*ergatēs* / ἐργάτης) is the one who works with his hands, and first of all in the fields. Greek also gives the name *ergatēs* to the plough ox. In [[Efesos]], the silversmith [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] gathers the craftsmen, then “*the* ergatas *of those trades*” (*Acts of the Apostles* 19:25): two groups, it seems.
 
 He lives on his pay. When the rich hold it back, those wages “*cry out*”, says the letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*James* 5:4).
 

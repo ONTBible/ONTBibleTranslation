@@ -10,7 +10,7 @@ Unas alas se abren y uno deja el suelo: (*petomai* / πέτομαι), volar. En 
 
 Uno de los cuatro seres vivientes que están alrededor del trono es «*semejante a un águila* petomenō» (*Apocalipsis* 4:7). Más adelante, un águila pasa «petomenou *en medio del cielo*» y grita tres veces «ay» (*Apocalipsis* 8:13). Un **malʾākh** vuela allí también, portador de una buena noticia *aiōnios* (*Apocalipsis* 14:6).
 
-La única que vuela sin estar hecha para ello es una mujer a la que persigue el dragón. Se le dan «*las dos alas de la gran águila, para que* petētai *hacia el desierto, hacia su lugar*» (*Apocalipsis* 12:14).
+La única que vuela sin estar hecha para ello es [[La-femme-vetue-du-soleil|una mujer]] a la que persigue el dragón. Se le dan «*las dos alas de la gran águila, para que* petētai *hacia el desierto, hacia su lugar*» (*Apocalipsis* 12:14).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece cinco usos comparados. Tres traducen *ʿūf*, «volar». Es poco.
 

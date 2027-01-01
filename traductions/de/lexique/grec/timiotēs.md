@@ -10,7 +10,7 @@
 
 Eine Ladung aus Gold, Perlen, Purpur und seltenem Holz ist viel wert. Dieser Wert ist die (*timiotēs* / τιμιότης), von *timios*, „kostbar“. Im Griechischen kann das Wort die Würde eines Menschen ebenso nennen wie den Preis einer Sache.
 
-Hier ist es der Preis. Die große Stadt brennt, und die Seeleute stehen weit weg. Sie rufen Wehe über sie, „*in der alle reich geworden sind, die Schiffe auf dem Meer haben, durch ihre* timiotētos“ (*Offenbarung* 18:19). Man übersetzt es mit „Wohlstand“. Kurz davor reicht die Liste dessen, was sie kaufte, vom Gold bis zum Vieh, und sie endet mit Menschenleben (*Offenbarung* 18:12-13).
+Hier ist es der Preis. [[La-grande-prostituee|Die große Stadt]] brennt, und die Seeleute stehen weit weg. Sie rufen Wehe über sie, „*in der alle reich geworden sind, die Schiffe auf dem Meer haben, durch ihre* timiotētos“ (*Offenbarung* 18:19). Man übersetzt es mit „Wohlstand“. Kurz davor reicht die Liste dessen, was sie kaufte, vom Gold bis zum Vieh, und sie endet mit Menschenleben (*Offenbarung* 18:12-13).
 
 ## Woher wir das wissen
 

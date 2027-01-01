@@ -10,7 +10,7 @@ Pide lo mismo a [[L-homme-qui-frappe-le-naviʾ|un segundo hombre]]. Este golpea,
 
 Se aposta en el camino del **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], [[ʾAḥʾav|ʾAḥʾāv]], con una venda sobre los ojos para que no lo reconozcan. El rey vuelve de la guerra. Ha vencido a [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], el rey de [[ʾAram|ʾĂřām]], y lo ha dejado irse libre.
 
-El herido grita hacia él. Le habían confiado un prisionero, cuenta, y debía pagar con su vida, o con un gran peso de plata, si el hombre desaparecía. «*Tu siervo estaba ocupado aquí y allá, y él ya no estaba*» (*1 Reyes* 20:40). El rey responde sin dudar: «*Es tu **mishpāt**. Tú mismo lo has decidido*». El **mishpāt** es la decisión del juez.
+El herido grita hacia él. Le habían confiado [[Le-prisonnier-echappe|un prisionero]], cuenta, y debía pagar con su vida, o con un gran peso de plata, si el hombre desaparecía. «*Tu siervo estaba ocupado aquí y allá, y él ya no estaba*» (*1 Reyes* 20:40). El rey responde sin dudar: «*Es tu **mishpāt**. Tú mismo lo has decidido*». El **mishpāt** es la decisión del juez.
 
 ## La venda quitada
 

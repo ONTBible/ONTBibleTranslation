@@ -8,7 +8,7 @@
 
 ### Lo que no es recto
 
-A un juez no le importa nadie, y hace esperar a una viuda. *Lucas* lo llama «*el juez de* la adikia» (*Lucas* 18:6). Un administrador ha amañado las cuentas: es «*el administrador de* la adikia» (*Lucas* 16:8). La palabra (*adikia* / ἀδικία) nombra lo que va contra el derecho, *dikē*. En las carreras, los griegos la decían de una maniobra irregular.
+A [[Le-juge-sans-crainte|un juez]] no le importa nadie, y hace esperar a [[La-veuve-qui-insiste|una viuda]]. *Lucas* lo llama «*el juez de* la adikia» (*Lucas* 18:6). [[L-intendant-habile|Un administrador]] ha amañado las cuentas: es «*el administrador de* la adikia» (*Lucas* 16:8). La palabra (*adikia* / ἀδικία) nombra lo que va contra el derecho, *dikē*. En las carreras, los griegos la decían de una maniobra irregular.
 
 ### Debajo del griego, un peso
 

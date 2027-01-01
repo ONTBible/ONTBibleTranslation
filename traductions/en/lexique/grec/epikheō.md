@@ -10,7 +10,7 @@
 
 A servant woman pours water from a jug over outstretched hands; someone fills a cup; someone throws earth on a dead man. For each of these gestures, the Greeks said (*epikheō* / ἐπιχέω), “to pour on”.
 
-In the story that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells, a man of [[Shomron|Shoməřōn]] finds a wounded man on the road. “*He came near and bandaged his wounds,* epikheōn *oil and wine*” (*Luke* 10:34). The two things are done together, the bandaging and the pouring. Then he lifts the man onto his own mount.
+In the story that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells, [[Le-Samaritain-qui-s-arrete|a man]] of [[Shomron|Shoməřōn]] finds [[L-homme-blesse-sur-la-route-de-Yeriḥo|a wounded man]] on the road. “*He came near and bandaged his wounds,* epikheōn *oil and wine*” (*Luke* 10:34). The two things are done together, the bandaging and the pouring. Then he lifts the man onto his own mount.
 
 ## How we know this
 

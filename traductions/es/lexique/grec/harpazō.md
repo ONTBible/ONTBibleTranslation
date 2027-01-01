@@ -11,7 +11,7 @@
 
 ### El verbo del lobo
 
-Un redil en la ladera, al atardecer. El pastor a sueldo ve venir al lobo, deja las ovejas y huye — «*y el lobo las arrebata*» (*kai ho lukos harpazei auta* / καὶ ὁ λύκος ἁρπάζει αὐτὰ), *Juan* 10:12. El verbo dice ==un agarrón brusco y por la fuerza==. Las Harpías, en el relato griego, son las que arrebatan.
+Un redil en la ladera, al atardecer. [[Le-mercenaire-qui-fuit-le-loup|El pastor a sueldo]] ve venir al lobo, deja las ovejas y huye — «*y el lobo las arrebata*» (*kai ho lukos harpazei auta* / καὶ ὁ λύκος ἁρπάζει αὐτὰ), *Juan* 10:12. El verbo dice ==un agarrón brusco y por la fuerza==. Las Harpías, en el relato griego, son las que arrebatan.
 
 En la Septuaginta corresponde sobre todo a tres verbos hebreos: *tāřaf*, desgarrar una presa (10 veces), *gāzal*, despojar (9 veces), *ḥātaf*, atrapar de golpe (3 veces). Ante la túnica manchada de sangre, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dice: «*desgarrar, Yōséf ha sido desgarrado*» (*tāřof tořaf Yōséf* / טָרֹף טֹרַף יוֹסֵף), *Génesis* 37:33. Un salmo muestra al hombre que acecha como un león «*para atrapar al **ʿānī***» (*yèʾĕřov la-ḥătōf ʿānī* / יֶאֱרֹב לַחֲטוֹף עָנִי), *Salmos* 10:9. El primero de los tres da la pareja (*tāřaf* / טָרַף | *harpazō* / ἁρπάζω). ==En la Septuaginta es un verbo de depredador.==
 

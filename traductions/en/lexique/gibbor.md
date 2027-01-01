@@ -24,7 +24,7 @@ After the waters, [[Nimřod]] “*began to be a* **gibbōř** *on the earth*” 
 
 ## But also the promised king, and YHWH himself
 
-So is it a bad word? No. [[Boʿaz]], the upright man who will set Ruth back on her feet, is an “*ʾīsh **gibbōř** ḥayil*”, a man who carries weight in his town (Ruth 2:1).
+So is it a bad word? No. [[Boʿaz]], the upright man who will set Ruth back on her feet, is an “**ʾīsh** **gibbōř** **ḥayil**”, a man who carries weight in his town (Ruth 2:1).
 
 The child promised in Isaiah receives among his names ==*ʾÉl gibbōř*==, “**ʾÉl** the powerful” (Isaiah 9:5 (9:6)). And **YHWH** is called “*the great, the* **gibbōř** *and the fearsome, who shows no favoritism and takes no gift*” (Deuteronomy 10:17). ==He uses his strength to judge rightly.== The next verse names the orphan, the widow and the stranger.
 

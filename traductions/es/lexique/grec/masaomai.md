@@ -10,7 +10,7 @@
 
 Masticar es el sentido más simple de (*masaomai* / μασάομαι). La palabra es familiar: se encuentra en el autor de comedias Aristófanes, no en la tragedia.
 
-Aparece aquí una sola vez. Se derrama una copa sobre el trono de la bestia, su reino cae en las tinieblas, «*y se* emasōnto *la lengua de dolor*» (*Apocalipsis* 16:10). La forma del verbo dice que esto duraba. El versículo siguiente añade que insultan al **ʾĔlohīm** de los **shāmayim**, y que no se apartan de sus obras.
+Aparece aquí una sola vez. Se derrama una copa sobre el trono de [[Le-huitieme-roi-de-la-vision|la bestia]], su reino cae en las tinieblas, «*y se* emasōnto *la lengua de dolor*» (*Apocalipsis* 16:10). La forma del verbo dice que esto duraba. El versículo siguiente añade que insultan al **ʾĔlohīm** de los **shāmayim**, y que no se apartan de sus obras.
 
 ## Cómo lo sabemos
 

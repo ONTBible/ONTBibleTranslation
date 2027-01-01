@@ -14,7 +14,7 @@
 
 ## A neighbor of Baqbaqqař
 
-When [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sends two men to spy on [[Yeriḥo|Yəřīḥō]], he sends them *ḥèřèsh*, in secret (*Joshua* 2:1). As a person's name, the word is used only once. Ḥèřèsh is a man of [[Lewi|Léwī]], of the tribe that serves in the sanctuary. He lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. He is mentioned right after [[Baqbaqqar|Baqbaqqař]] (*1 Chronicles* 9:15). The verse gives neither his father nor his work.
+When [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sends [[Les-deux-espions-de-Yeriḥo|two men]] to spy on [[Yeriḥo|Yəřīḥō]], he sends them *ḥèřèsh*, in secret (*Joshua* 2:1). As a person's name, the word is used only once. Ḥèřèsh is a man of [[Lewi|Léwī]], of the tribe that serves in the sanctuary. He lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. He is mentioned right after [[Baqbaqqar|Baqbaqqař]] (*1 Chronicles* 9:15). The verse gives neither his father nor his work.
 
 ## How we know this
 

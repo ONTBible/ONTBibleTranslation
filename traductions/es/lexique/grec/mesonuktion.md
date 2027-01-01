@@ -10,7 +10,7 @@
 
 ## Lo que dice la palabra
 
-Alguien va a casa de su amigo y le pide tres panes. La hora es mala: «mesonuktiou» (*Lucas* 11:5), en plena noche. La palabra (*mesonuktion* / μεσονύκτιον) junta *mesos*, «en medio», y *nux*, «la noche». Es nuestra «medianoche», formada de la misma manera.
+[[L-ami-qui-demande-trois-pains|Alguien]] va a casa de [[L-ami-deja-couche|su amigo]] y le pide tres panes. La hora es mala: «mesonuktiou» (*Lucas* 11:5), en plena noche. La palabra (*mesonuktion* / μεσονύκτιον) junta *mesos*, «en medio», y *nux*, «la noche». Es nuestra «medianoche», formada de la misma manera.
 
 El dueño de la casa puede volver en cuatro momentos, que [[Markos|Mařqūs]] enumera: «*al anochecer, o* mesonuktion, *o al canto del gallo, o por la mañana*» (*Marcos* 13:35). La consigna es velar.
 

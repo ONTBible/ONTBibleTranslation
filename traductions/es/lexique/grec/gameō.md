@@ -10,7 +10,7 @@
 
 ### Tomar mujer
 
-Un invitado se disculpa: «Egēma *con una mujer, y por eso no puedo ir*» (*Lucas* 14:20). En griego, (*gameō* / γαμέω) se decía primero del hombre: llevarse una mujer a casa. Para ella se usaba otra forma del verbo, «darse en matrimonio». Un autor griego bromea con eso a propósito de un marido al que manda la suya: él no se casó, dice, ==a él lo casaron==.
+[[L-invite-qui-vient-de-se-marier|Un invitado]] se disculpa: «Egēma *con una mujer, y por eso no puedo ir*» (*Lucas* 14:20). En griego, (*gameō* / γαμέω) se decía primero del hombre: llevarse una mujer a casa. Para ella se usaba otra forma del verbo, «darse en matrimonio». Un autor griego bromea con eso a propósito de un marido al que manda la suya: él no se casó, dice, ==a él lo casaron==.
 
 ### Ella también
 

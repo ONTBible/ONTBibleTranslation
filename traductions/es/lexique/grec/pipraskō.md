@@ -9,11 +9,11 @@
 
 ## Lo que dice la palabra
 
-Un mercader encuentra una perla de gran precio. «*Se fue,* pepraken *todo lo que tenía y la compró*» (*Mateo* 13:46). Vender, (*pipraskō* / πιπράσκω), es aquí deshacerse de todo por una sola cosa.
+[[Le-marchand-de-perles|Un mercader]] encuentra una perla de gran precio. «*Se fue,* pepraken *todo lo que tenía y la compró*» (*Mateo* 13:46). Vender, (*pipraskō* / πιπράσκω), es aquí deshacerse de todo por una sola cosa.
 
 Un perfume habría podido «prathēnai *por más de trescientos denarios*», y el dinero ir a los pobres (*Marcos* 14:5). Y los primeros discípulos vendían sus bienes para repartirlos «*según lo que cada uno necesitaba*» (*Hechos de los Apóstoles* 2:45).
 
-También se vendía a la gente. En una parábola, un esclavo no puede devolver lo que debe. Su amo ordena que lo vendan, a él, «*y a la mujer y a los hijos y todo lo que tiene*» (*Mateo* 18:25).
+También se vendía a la gente. En una parábola, [[Le-serviteur-sans-pitie|un esclavo]] no puede devolver lo que debe. [[Le-roi-qui-regle-ses-comptes|Su amo]] ordena que lo vendan, a él, «*y a* [[La-femme-du-serviteur-sans-pitie|la mujer]] *y a los hijos y todo lo que tiene*» (*Mateo* 18:25).
 
 Esa venta le da su imagen a [[Shaʾul-de-Tarsos|Shāʾūl]]: «*yo soy de* **bāsāř**, pepramenos *bajo la* **ḥattāʾth**» (*Romanos* 7:14). ==Ella ocupa ahí el lugar de un amo.==
 

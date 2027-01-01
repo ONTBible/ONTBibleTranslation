@@ -2,7 +2,7 @@
 
 ## Ein Toter in einem Lied
 
-Man ist bei seinem Tod nicht dabei. Man erfährt davon durch den, der ihn getötet hat. [[Lamekh-fils-de-Metoushael|Lèmèkh]] spricht zu seinen beiden Frauen, [[ʿAdah|ʿĀdāh]] und [[Tsillah|Tsillāh]]: „*Denn ich habe einen* **ʾīsh** *getötet für meine Wunde und einen jungen Mann für meine Strieme*“ (*Genesis* 4:23).
+Man ist bei seinem Tod nicht dabei. Man erfährt davon durch den, der ihn getötet hat. [[Lamekh-fils-de-Metoushael|Lèmèkh]] spricht zu seinen beiden Frauen, [[ʿAdah|ʿĀdāh]] und [[Tsillah|Tsillāh]]: „*Denn ich habe einen* **ʾīsh** *getötet für meine Wunde und* [[Le-jeune-homme-tue-par-Lamekh|einen jungen Mann]] *für meine Strieme*“ (*Genesis* 4:23).
 
 „*Für meine Wunde*“: [[Lamekh-fils-de-Metoushael|Lèmèkh]] gibt zu verstehen, dass dieser Mann ihn verwundet hatte. Das Übrige fehlt: wer er war, woher er kam, was die beiden entzweite.
 

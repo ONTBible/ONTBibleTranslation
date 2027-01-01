@@ -12,7 +12,7 @@ Se carga un barco hasta que está lleno: ese es el primer uso de (*gemizō* / γ
 
 Con el tiempo se pudo *gemizō* cualquier cosa. En [[Qanah-de-Galil|Qānāh]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice a los servidores: «Gemisate *de agua las tinajas*», y las llenan hasta arriba (*Juan* 2:7). Alguien llena de vinagre una esponja (*Marcos* 15:36). Los discípulos llenan doce canastas con las sobras de cinco panes (*Juan* 6:13).
 
-En una parábola se trata de gente. Unos invitados no han venido, queda sitio, y el amo manda a su servidor por los caminos «*para que* gemisthē *mi casa*» (*Lucas* 14:23).
+En una parábola se trata de gente. Unos invitados no han venido, queda sitio, y [[L-homme-au-grand-repas|el amo]] manda a [[Le-serviteur-du-grand-repas|su servidor]] por los caminos «*para que* gemisthē *mi casa*» (*Lucas* 14:23).
 
 El *Apocalipsis* lo usa para un incensario: el **malʾākh** «*lo* egemisen *del fuego del altar, y lo echó sobre la* **ʾèřèts**» (*Apocalipsis* 8:5).
 

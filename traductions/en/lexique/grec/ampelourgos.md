@@ -13,7 +13,7 @@
 
 He digs, he prunes, he spreads manure: the (*ampelourgos* / ἀμπελουργός) is the worker who tends the vines. The word joins *ampelos*, the vine, and *ergon*, work.
 
-In a parable, the owner of a vineyard shows him a fig tree: “*For three years now I have been coming to look for fruit on this fig tree, and I find none. Cut it down*” (*Luke* 13:7). The worker asks for one more year. He will dig around it and put down manure (*Luke* 13:8).
+In a parable, [[Le-proprietaire-du-figuier|the owner of a vineyard]] shows him a fig tree: “*For three years now I have been coming to look for fruit on this fig tree, and I find none. Cut it down*” (*Luke* 13:7). [[Le-vigneron-du-figuier|The worker]] asks for one more year. He will dig around it and put down manure (*Luke* 13:8).
 
 The owner comes to see whether there is any fruit. The *ampelourgos* has his hands in the soil, and he is the one who speaks up for the tree.
 

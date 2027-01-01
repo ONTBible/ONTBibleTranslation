@@ -8,7 +8,7 @@
 
 The foundations are laid, and the work stops there. (*ekteleō* / ἐκτελέω) is to carry through, to finish. *Telos* is the end, the goal; *ek* insists: down to the last piece. The Greeks say it of a great work, of a promise that is kept, of months and days that come to their end.
 
-Both uses are in the same parable, and both times the work is left unfinished. Whoever wants to build a tower sits down first and counts the cost. If he lays the foundations and does not have the strength to *ektelesai*, everyone who is watching makes fun of him (*Luke* 14:29): “*This man began to build, and he did not have the strength to* ektelesai” (*Luke* 14:30).
+Both uses are in the same parable, and both times the work is left unfinished. [[L-homme-qui-batit-une-tour|Whoever wants to build a tower]] sits down first and counts the cost. If he lays the foundations and does not have the strength to *ektelesai*, everyone who is watching makes fun of him (*Luke* 14:29): “*This man began to build, and he did not have the strength to* ektelesai” (*Luke* 14:30).
 
 ## How we know this
 

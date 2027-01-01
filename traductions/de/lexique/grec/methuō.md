@@ -13,7 +13,7 @@ Es ist neun Uhr morgens, und Spötter glauben, Männer zu sehen, die zu viel Wei
 
 In [[Korinthos]] nimmt jeder sein eigenes Abendessen vorweg, „*und der eine hat Hunger, der andere* methuei“ (*1. Korinther* 11:21).
 
-Die Griechen sagten es auch von Dingen, die durchtränkt sind, etwa von einer Tierhaut voller Fett, und von einem Mann, den Schläge benommen gemacht haben. So zeigt die *Offenbarung* eine Frau, „methuousan *vom Blut der* **qədōshīm**“ (*Offenbarung* 17:6).
+Die Griechen sagten es auch von Dingen, die durchtränkt sind, etwa von einer Tierhaut voller Fett, und von einem Mann, den Schläge benommen gemacht haben. So zeigt die *Offenbarung* [[La-grande-prostituee|eine Frau]], „methuousan *vom Blut der* **qədōshīm**“ (*Offenbarung* 17:6).
 
 ## Woher wir das wissen
 

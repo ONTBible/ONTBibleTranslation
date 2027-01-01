@@ -8,7 +8,7 @@
 
 Noventa se dice (*enenēkonta* / ἐνενήκοντα). La palabra nunca cambia de forma, sea lo que sea lo que se cuente. Los copistas la escribieron a menudo con doble *n*.
 
-En estos textos nunca está sola. Las cuatro veces la sigue *ennea*, «nueve». Un hombre tiene cien ovejas, y una se ha extraviado. «*¿No dejará las* enenēkonta *y nueve en las montañas, para ir a buscar la que se ha extraviado?*» (*Mateo* 18:12). *Lucas* cuenta lo mismo con un desierto en lugar de las montañas (*Lucas* 15:4).
+En estos textos nunca está sola. Las cuatro veces la sigue *ennea*, «nueve». [[Le-berger-aux-cent-brebis|Un hombre]] tiene cien ovejas, y una se ha extraviado. «*¿No dejará las* enenēkonta *y nueve en las montañas, para ir a buscar la que se ha extraviado?*» (*Mateo* 18:12). *Lucas* cuenta lo mismo con un desierto en lugar de las montañas (*Lucas* 15:4).
 
 El número vuelve cuando se pasa de las ovejas a la gente. Habrá alegría en el **shāmayim** «*por uno solo que yerra el blanco y hace* metanoia, *más que por* enenēkonta *y nueve* **tsaddīqīm** *que no necesitan* metanoia» (*Lucas* 15:7).
 

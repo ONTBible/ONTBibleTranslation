@@ -11,7 +11,7 @@
 
 ### What you have
 
-A younger son steps up to his father and says: “*give me the share of the* ousia *that falls to me*”. The father divides his property, and a few days later the son gathers everything together and leaves for a distant country, where he squanders his *ousia* (*Luke* 15:12-13).
+[[Le-fils-qui-part-au-loin|A younger son]] steps up to [[Le-pere-des-deux-fils|his father]] and says: “*give me the share of the* ousia *that falls to me*”. The father divides his property, and a few days later the son gathers everything together and leaves for a distant country, where he squanders his *ousia* (*Luke* 15:12-13).
 
 Here the *ousia* is ==the property of a house==: the land, the animals, what has been built up over the years. These are the only two uses of the word in the Bəřīth Ḥădāshāh, and both have this concrete meaning. It is also the first meaning that the dictionaries give, in Herodotus and in the poets of Athens.
 

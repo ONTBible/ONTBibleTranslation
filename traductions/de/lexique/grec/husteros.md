@@ -15,7 +15,7 @@ Von zwei Dingen das hintere oder das, was als zweites kommt: (*husteros* / ὕσ
 
 Ein einziges Mal begleitet es ein Nomen: „*In* husterois *Zeiten werden sich einige vom Vertrauen entfernen*“ (*1. Timotheus* 4:1). Das Griechische spricht von „Zeiten, die danach kommen“. Es meint nicht unbedingt „die letzten“.
 
-In der sächlichen Form erstarrt, *husteron*, wird es zum Adverb, „danach“. Es kann eine Wende anzeigen: Ein Sohn weigert sich, in den Weinberg zu gehen, „*aber* husteron *tat es ihm leid, und er ging hin*“ (*Matthäus* 21:29). Es schließt auch eine Reihe ab: Die sieben Ehemänner sterben einer nach dem anderen, „*und* husteron, *nach allen, starb die Frau*“ (*Matthäus* 22:27).
+In der sächlichen Form erstarrt, *husteron*, wird es zum Adverb, „danach“. Es kann eine Wende anzeigen: [[Le-premier-fils-envoye-a-la-vigne|Ein Sohn]] weigert sich, in den Weinberg zu gehen, „*aber* husteron *tat es ihm leid, und er ging hin*“ (*Matthäus* 21:29). Es schließt auch eine Reihe ab: [[Les-sept-freres|Die sieben Ehemänner]] sterben einer nach dem anderen, „*und* husteron, *nach allen, starb die Frau*“ (*Matthäus* 22:27).
 
 ## Woher wir das wissen
 

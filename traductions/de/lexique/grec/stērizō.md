@@ -13,7 +13,7 @@
 
 Ein Weinstock findet Halt an seinem Pfahl, ein Dach auf seinen Säulen, ein Stein in dem Boden, in den man ihn gesetzt hat. Stützen, festklemmen, befestigen: Das ist (*stērizō* / στηρίζω). Man sagt es sogar von einem Kranken, den man mit Nahrung bei Kräften hält.
 
-Was so befestigt ist, bewegt sich nicht mehr. In der Geschichte vom Reichen und von [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, dem Armen]], spricht [[ʾAvraham|ʾAvřāhām]] von einem großen Abgrund, der zwischen beiden Seiten „befestigt ist“ und den niemand überquert (*Lukas* 16:26).
+Was so befestigt ist, bewegt sich nicht mehr. In der Geschichte vom [[Le-riche-a-la-porte-d-ʾElʿazar|Reichen]] und von [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, dem Armen]], spricht [[ʾAvraham|ʾAvřāhām]] von einem großen Abgrund, der zwischen beiden Seiten „befestigt ist“ und den niemand überquert (*Lukas* 16:26).
 
 ### Sein Gesicht richten
 

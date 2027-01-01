@@ -12,7 +12,7 @@ Rauch steigt aus einem Schacht auf, wie aus einem großen Ofen, „*und die Sonn
 
 Die Griechen verwendeten es auch für das Auge und den Kopf: geblendet sein, benommen, von Schwindel gepackt.
 
-Später wird in der *Offenbarung* eine Schale über den Thron des Tieres ausgegossen, „*und sein Reich wurde* eskotōmenē“ (*Offenbarung* 16:10). Hier verliert nicht mehr der Himmel sein Licht, sondern eine Macht.
+Später wird in der *Offenbarung* eine Schale über den Thron [[Le-huitieme-roi-de-la-vision|des Tieres]] ausgegossen, „*und sein Reich wurde* eskotōmenē“ (*Offenbarung* 16:10). Hier verliert nicht mehr der Himmel sein Licht, sondern eine Macht.
 
 Der Brief an die Epheser sagt es vom Denken. Die **gōyim** gehen ihren Weg „eskotōmenoi *in ihrem Verstand, fremd dem Leben* von **ʾĔlohīm**“ (*Epheser* 4:18). Die Form des Verbs zeigt einen Zustand, der andauert: Die Dunkelheit ist gekommen, und sie ist geblieben.
 

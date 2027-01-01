@@ -8,7 +8,7 @@
 
 Some money has been put away in the house, for later. It is there, and no one touches it. Greek says that it is (*apokeimai* / ἀπόκειμαι): laid aside, in reserve.
 
-A servant gives back to his master the sum he received: “*here is your mina, which I was keeping* apokeimenēn *in a cloth*” (*Luke* 19:20). The mina is a sum of money, and he has done nothing with it.
+[[Le-serviteur-a-la-mine-dans-un-linge|A servant]] gives back to [[L-homme-bien-ne-qui-va-chercher-un-royaume|his master]] the sum he received: “*here is your mina, which I was keeping* apokeimenēn *in a cloth*” (*Luke* 19:20). The mina is a sum of money, and he has done nothing with it.
 
 What is in reserve may be promised to someone. It is the hope “apokeimenēn *for you in the* **shāmayim**” (*Colossians* 1:5). It is also, at the end of the race: “*from now on there* apokeitai *for me the crown of* **tsədāqāh**” (*2 Timothy* 4:8).
 

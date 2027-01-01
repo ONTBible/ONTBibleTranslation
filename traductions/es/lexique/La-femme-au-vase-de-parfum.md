@@ -14,7 +14,7 @@ No pronuncia una palabra, ni en ese momento, ni después.
 
 ## Lo que piensa Shimʿōn
 
-[[Shimʿon-le-Farisaios|Shimʿōn]] se dice que, si ese hombre fuera un **nāvīʾ**, sabría quién lo toca. No lo dice en voz alta. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le responde de todos modos, con una pregunta. Dos hombres deben dinero al mismo prestamista: uno quinientos denarios, el otro cincuenta. Ninguno puede pagar, y el prestamista borra las dos deudas. ¿Cuál lo amará más? «*Aquel, supongo, a quien le perdonó más*», dice [[Shimʿon-le-Farisaios|Shimʿōn]] (*Lucas* 7:43).
+[[Shimʿon-le-Farisaios|Shimʿōn]] se dice que, si ese hombre fuera un **nāvīʾ**, sabría quién lo toca. No lo dice en voz alta. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le responde de todos modos, con una pregunta. Dos hombres deben dinero al [[Le-preteur-aux-deux-debiteurs|mismo prestamista]]: [[Le-debiteur-de-cinq-cents-deniers|uno]] quinientos denarios, [[Le-debiteur-de-cinquante-deniers|el otro]] cincuenta. Ninguno puede pagar, y el prestamista borra las dos deudas. ¿Cuál lo amará más? «*Aquel, supongo, a quien le perdonó más*», dice [[Shimʿon-le-Farisaios|Shimʿōn]] (*Lucas* 7:43).
 
 Entonces [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se vuelve hacia la mujer, mientras le habla a su anfitrión: «*¿Ves a esta mujer?*» (*Lucas* 7:44). Y cuenta. [[Shimʿon-le-Farisaios|Shimʿōn]] no dio agua para los pies: ella ha dado sus lágrimas. No dio un beso: ella no ha dejado de darlos. No derramó aceite sobre la cabeza: ella ha derramado perfume sobre los pies.
 

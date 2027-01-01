@@ -12,7 +12,7 @@ Eine Straße führt aus der Stadt hinaus und wird zur Landstraße: Dort liegt di
 
 In der Septuaginta steht im Hebräischen vor allem (*tōtsāʾōth* / תּוֹצָאוֹת | *diexodos* / διέξοδος), die Ausgänge: an vierzehn von einundzwanzig Stellen. Oft ist es der Punkt, an dem eine Grenze endet (*Josua* 15:4).
 
-Ein König, dessen Gäste nicht kommen wollten, schickt seine Knechte los: „*Geht also zu den* diexodous *der Wege, und wen immer ihr findet, den ladet zur Hochzeit ein*“ (*Matthäus* 22:9). Ein Wörterbuch sieht darin die Stelle, an der sich die Straßen trennen, ein anderes denkt an die großen Straßen, die aus der Stadt hinausführen.
+[[Le-roi-des-noces|Ein König]], dessen Gäste nicht kommen wollten, schickt seine Knechte los: „*Geht also zu den* diexodous *der Wege, und wen immer ihr findet, den ladet zur Hochzeit ein*“ (*Matthäus* 22:9). Ein Wörterbuch sieht darin die Stelle, an der sich die Straßen trennen, ein anderes denkt an die großen Straßen, die aus der Stadt hinausführen.
 
 ## Woher wir das wissen
 

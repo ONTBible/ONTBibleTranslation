@@ -8,7 +8,7 @@
 
 Das Haus eines anderen führen, regeln, was hereinkommt und was hinausgeht: Das ist (*oikonomeō* / οἰκονομέω). Im Griechischen hat sich das Verb ausgeweitet. Man sagt es von denen, die eine Stadt verwalten, und sogar von einem Dichter, der seinen Stoff gut im Griff hat.
 
-Ein Geschäftsführer wird bei dem reichen Mann, für den er arbeitet, angeklagt: Er soll dessen Besitz verschleudern. Der Herr ruft ihn zu sich: „*Leg Rechenschaft ab über deine Geschäftsführung, denn du kannst nicht länger* oikonomein“ (*Lukas* 16:2). Das Verb hat kein Objekt. Es meint das ganze Amt, das der Mann gerade verliert.
+[[L-intendant-habile|Ein Geschäftsführer]] wird bei [[Le-riche-a-l-intendant|dem reichen Mann]], für den er arbeitet, angeklagt: Er soll dessen Besitz verschleudern. Der Herr ruft ihn zu sich: „*Leg Rechenschaft ab über deine Geschäftsführung, denn du kannst nicht länger* oikonomein“ (*Lukas* 16:2). Das Verb hat kein Objekt. Es meint das ganze Amt, das der Mann gerade verliert.
 
 ## Woher wir das wissen
 

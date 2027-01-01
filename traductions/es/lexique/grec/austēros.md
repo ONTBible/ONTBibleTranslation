@@ -13,7 +13,7 @@ Un trago de vino seco, y la boca se encoge. Los griegos llaman a ese vino (*aust
 
 Nuestro «austero» viene de ahí, pero hace pensar en una vida sin placeres. Aquí se habla de cuentas que hay que rendir.
 
-En una parábola, un servidor le devuelve a su señor el dinero recibido, que ha guardado en un paño. Se explica: «*Te tenía miedo, porque eres un hombre* austēros: *tomas lo que no depositaste y siegas lo que no sembraste*» (*Lucas* 19:21).
+En una parábola, [[Le-serviteur-a-la-mine-dans-un-linge|un servidor]] le devuelve a [[L-homme-bien-ne-qui-va-chercher-un-royaume|su señor]] el dinero recibido, que ha guardado en un paño. Se explica: «*Te tenía miedo, porque eres un hombre* austēros: *tomas lo que no depositaste y siegas lo que no sembraste*» (*Lucas* 19:21).
 
 El señor repite la palabra tal cual: «*Sabías que yo soy un hombre* austēros» (*Lucas* 19:22). Juzga al servidor por sus propias palabras, y le pregunta por qué no puso el dinero a rendir.
 

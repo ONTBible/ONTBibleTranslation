@@ -12,7 +12,7 @@
 
 Ein Dieb bricht nicht immer die Tür auf: Er kann auch durch die Wand kommen. (*Diorussō* / διορύσσω) bedeutet „hindurchgraben“, aus *dia*, „hindurch“, und *orussō*, „graben“. Die Griechen verwenden es für einen Graben, und für eine Wand, in die man ein Loch schlägt, um zu stehlen.
 
-Die vier Stellen im Neuen Testament sprechen von Dieben. Häuft keine Schätze auf der Erde an, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], „*wo Diebe* diorussousin *und stehlen*“ (*Matthäus* 6:19). Im **shāmayim**, einen Vers weiter, graben sie sich nicht durch. Anderswo heißt es: Wüsste ein Hausherr, zu welcher Stunde der Dieb kommt, „*er hätte sein Haus nicht* diorukhthēnai *lassen*“ (*Lukas* 12:39), nicht zugelassen, dass man ein Loch hineinschlägt.
+Die vier Stellen im Neuen Testament sprechen von Dieben. Häuft keine Schätze auf der Erde an, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], „*wo Diebe* diorussousin *und stehlen*“ (*Matthäus* 6:19). Im **shāmayim**, einen Vers weiter, graben sie sich nicht durch. Anderswo heißt es: Wüsste [[Le-maitre-de-maison-et-le-voleur|ein Hausherr]], zu welcher Stunde der Dieb kommt, „*er hätte sein Haus nicht* diorukhthēnai *lassen*“ (*Lukas* 12:39), nicht zugelassen, dass man ein Loch hineinschlägt.
 
 „Einbrechen“ trifft die Sache, aber das Loch in der Wand geht verloren. Schon *Ijob* 24:16 spricht von einem, der im Dunkeln in Häuser einbricht, durch die Wand.
 

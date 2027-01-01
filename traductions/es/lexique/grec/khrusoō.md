@@ -17,7 +17,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, lo emplea cuando se r
 
 ### Una mujer, una ciudad
 
-El *Apocalipsis* tiene el verbo dos veces, casi con las mismas palabras. Primero para una mujer sentada sobre una bestia: va vestida de púrpura y de escarlata, «kekhrusōmenē *con oro, con piedra preciosa y con perlas*» (*Apocalipsis* 17:4). Después para la gran ciudad: los comerciantes que la lloran le dan el mismo adorno (*Apocalipsis* 18:16). ==La mujer y la ciudad son una sola==: el texto lo ha dicho entre un pasaje y otro (*Apocalipsis* 17:18).
+El *Apocalipsis* tiene el verbo dos veces, casi con las mismas palabras. Primero para [[La-grande-prostituee|una mujer]] sentada sobre una bestia: va vestida de púrpura y de escarlata, «kekhrusōmenē *con oro, con piedra preciosa y con perlas*» (*Apocalipsis* 17:4). Después para la gran ciudad: los comerciantes que la lloran le dan el mismo adorno (*Apocalipsis* 18:16). ==La mujer y la ciudad son una sola==: el texto lo ha dicho entre un pasaje y otro (*Apocalipsis* 17:18).
 
 Palabra por palabra, está «dorada con oro». El griego guarda la repetición, y la extiende a las piedras y a las perlas.
 

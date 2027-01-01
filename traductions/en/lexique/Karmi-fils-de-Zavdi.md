@@ -8,7 +8,7 @@
 
 ## The **Shém**
 
-(*Kařmī* / כַּרְמִי). The name comes from *kèřèm*, the vineyard: “my vineyard”, or “vinedresser”.
+(*Kařmī* / כַּרְמִי). The name comes from *kèřèm*, the vineyard: “my vineyard”, or “vine grower”.
 
 ## His son took what he should not have
 

@@ -10,7 +10,7 @@
 
 ## «Ese hombre eres tú»
 
-Un rey escucha una historia. Un rico le quitó a un pobre la única oveja que tenía. El rey se enciende: ¡ese hombre merece la muerte!
+Un rey escucha una historia. [[Le-riche-de-Natan|Un rico]] le quitó a [[Le-pauvre-de-Natan|un pobre]] la única oveja que tenía. El rey se enciende: ¡ese hombre merece la muerte!
 
 [[Natan-le-naviʾ|Nāthān]] responde: *ʾattāh hā-ʾīsh*.
 

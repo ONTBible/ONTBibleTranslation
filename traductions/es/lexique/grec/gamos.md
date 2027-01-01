@@ -17,13 +17,13 @@ En la Septuaginta solo se han podido comparar tres usos. Dos veces, el hebreo ti
 
 ### El rey y sus invitados
 
-*Mateo* tiene 9 de los 16 usos. En una parábola, un rey «*hizo unos* gamous *para su hijo*» (*Mateo* 22:2). Los invitados se niegan. El rey hace venir a los que se encuentren por los caminos, y la sala se llena. De ellos, sin embargo, se espera «*un vestido de* gamou»: a un hombre que no lo lleva le preguntan, y se queda mudo (*Mateo* 22:11-12).
+*Mateo* tiene 9 de los 16 usos. En una parábola, [[Le-roi-des-noces|un rey]] «*hizo unos* gamous *para su hijo*» (*Mateo* 22:2). Los invitados se niegan. El rey hace venir a los que se encuentren por los caminos, y la sala se llena. De ellos, sin embargo, se espera «*un vestido de* gamou»: a [[L-homme-sans-habit-de-noces|un hombre que no lo lleva]] le preguntan, y se queda mudo (*Mateo* 22:11-12).
 
 ### El matrimonio mismo
 
 Una vez, la palabra habla de la vida en común después de la fiesta: «*Que el* gamos *sea honrado por todos*» (*Hebreos* 13:4). La frase griega no tiene verbo, y también se puede leer: «es honrado».
 
-El *Apocalipsis* anuncia otra boda: «*ha llegado el* gamos *del cordero, y su mujer se ha preparado*» (*Apocalipsis* 19:7).
+El *Apocalipsis* anuncia otra boda: «*ha llegado el* gamos *del cordero, y* [[L-epouse-de-l-agneau|su mujer]] *se ha preparado*» (*Apocalipsis* 19:7).
 
 ## Cómo lo sabemos
 

@@ -11,7 +11,7 @@
 
 Auf deinem Weg steht ein Rind, und weit und breit ist niemand, dem es gehört. Ein Fundbüro gibt es nicht. Wegschauen darfst du trotzdem nicht: „*So sollst du es mit allem Verlorenen deines Bruders machen, das du gefunden hast*“ (*Deuteronomium* 22:3).
 
-*Mātsāʾ* heißt „finden“. Man findet Eselinnen, die man seit drei Tagen sucht (*1. Samuel* 9:20). Man findet „*den, den ich liebe*“, am Ende einer Nacht in den Straßen (*Hoheslied* 3:4).
+*Mātsāʾ* heißt „finden“. Man findet Eselinnen, die man seit drei Tagen sucht (*1. Samuel* 9:20). Man findet „[[Le-bien-aime-du-Cantique|den, den ich liebe]]“, am Ende einer Nacht in den Straßen (*Hoheslied* 3:4).
 
 Bis hierher tut das Verb, was es im Deutschen auch tut. Achte aber darauf, ==wo es in der *Genesis* auftaucht==.
 

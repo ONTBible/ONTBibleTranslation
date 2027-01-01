@@ -39,7 +39,7 @@ Dreihundert Jahre später fordert der **mèlèkh** von [[ʿAmmon|ʿAmmōn]] es z
 
 ## Ein Name, den man nicht vergisst
 
-Man nennt ihn fast immer zusammen mit [[ʿOg|ʿŌg]], dem **mèlèkh** des [[Bashan|Bāshān]], der gleich nach ihm besiegt wurde. Die Nachricht von ihrer Niederlage kommt weit. In [[Yeriḥo|Yəřīḥō]] spricht [[Raḥav|Řāḥāv]] davon mit den beiden Kundschaftern, die sie versteckt (*Josua* 2:10).
+Man nennt ihn fast immer zusammen mit [[ʿOg|ʿŌg]], dem **mèlèkh** des [[Bashan|Bāshān]], der gleich nach ihm besiegt wurde. Die Nachricht von ihrer Niederlage kommt weit. In [[Yeriḥo|Yəřīḥō]] spricht [[Raḥav|Řāḥāv]] davon mit [[Les-deux-espions-de-Yeriḥo|den beiden Kundschaftern]], die sie versteckt (*Josua* 2:10).
 
 Auch ein Psalm besingt diesen Sieg. Jede Zeile endet dort mit demselben Kehrvers: Der **ḥèsèd** von **YHWH**, seine Treue, dauert immer (*Psalmen* 136:19).
 

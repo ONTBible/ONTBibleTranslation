@@ -20,7 +20,7 @@ In the New Testament, it is almost everywhere “to add”. The **shəlīḥīm*
 
 The Septuagint, the Greek translation of the Hebrew Bible, ties it strongly to one verb: 105 of the 125 uses compared stand for (*yāsaf* / יָסַף | *prostithēmi* / προστίθημι), “to add”. And Hebrew uses that verb to say “again”. The dove of [[Noaḥ]] “*did not add any more to come back to him*” (*Genesis* 8:12): she did not come back again.
 
-*Luke* sometimes writes a Greek that moves in this way. The master of the vineyard “prosetheto *to send another servant*” (*Luke* 20:11): he sent yet another one. In the same way, King [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], who has just killed [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]], “prosetheto *to arrest* [[Kefaʾ|Kéfāʾ]] *too*” (*Acts of the Apostles* 12:3).
+*Luke* sometimes writes a Greek that moves in this way. [[Le-maitre-de-la-vigne-louee|The master of the vineyard]] “prosetheto *to send another servant*” (*Luke* 20:11): he sent yet another one. In the same way, King [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], who has just killed [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]], “prosetheto *to arrest* [[Kefaʾ|Kéfāʾ]] *too*” (*Acts of the Apostles* 12:3).
 
 ### The law that came in addition
 

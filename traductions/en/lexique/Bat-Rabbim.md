@@ -15,7 +15,7 @@
 
 ## A gate, in a love song
 
-A man describes the woman he loves. He compares her to places in the land. For her eyes: “*Your eyes are pools at [[Ḥeshbon|Ḥèshbōn]], near the gate of Bath-Řabbīm*” (*Song of Songs* 7:5 (7:4)).
+[[Le-bien-aime-du-Cantique|A man]] describes [[La-Shulammit|the woman he loves]]. He compares her to places in the land. For her eyes: “*Your eyes are pools at [[Ḥeshbon|Ḥèshbōn]], near the gate of Bath-Řabbīm*” (*Song of Songs* 7:5 (7:4)).
 
 The gate of a city is the place where everyone passes. People talk there, they sell there, they judge there. ==Beside all that noise lies the still water of the pools.==
 

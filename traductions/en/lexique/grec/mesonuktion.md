@@ -10,7 +10,7 @@
 
 ## What the word says
 
-Someone goes to his friend's house and asks him for three loaves. It is a bad time to call: “mesonuktiou” (*Luke* 11:5), in the dead of night. The word (*mesonuktion* / μεσονύκτιον) joins *mesos*, “in the middle”, and *nux*, “night”. It is our “midnight”, built in the same way.
+[[L-ami-qui-demande-trois-pains|Someone]] goes to [[L-ami-deja-couche|his friend]]'s house and asks him for three loaves. It is a bad time to call: “mesonuktiou” (*Luke* 11:5), in the dead of night. The word (*mesonuktion* / μεσονύκτιον) joins *mesos*, “in the middle”, and *nux*, “night”. It is our “midnight”, built in the same way.
 
 The master of the house may come back at four moments, which [[Markos|Mařqūs]] lists: “*in the evening, or* mesonuktion, *or when the rooster crows, or in the morning*” (*Mark* 13:35). The instruction is to stay awake.
 

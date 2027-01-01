@@ -13,7 +13,7 @@ Ein Delfin taucht unter etwas hindurch und hebt es hoch. Ein griechischer Autor 
 
 Man kann sich auch eines Menschen annehmen. Brüder sind aufgebrochen, ohne etwas von den **gōyim** zu nehmen: „*Wir also sind es schuldig,* hupolambanein *solche Menschen*“ (*3. Johannes* 1:8).
 
-Und man kann das Wort aufgreifen. Ein Mann fragt: „*Und wer ist mein Nächster?*“ [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet, *hupolabōn*, mit der Geschichte von dem Mann, der Räubern in die Hände fiel (*Lukas* 10:30). In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht es fast immer so, für (*ʿānāh* / עָנָה | *hupolambanō* / ὑπολαμβάνω), „antworten“: an 24 von 26 verglichenen Stellen. *Ijob*, das Buch der langen Antworten, ist voll davon.
+Und man kann das Wort aufgreifen. Ein Mann fragt: „*Und wer ist mein Nächster?*“ [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet, *hupolabōn*, mit der Geschichte von [[L-homme-blesse-sur-la-route-de-Yeriḥo|dem Mann, der Räubern in die Hände fiel]] (*Lukas* 10:30). In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht es fast immer so, für (*ʿānāh* / עָנָה | *hupolambanō* / ὑπολαμβάνω), „antworten“: an 24 von 26 verglichenen Stellen. *Ijob*, das Buch der langen Antworten, ist voll davon.
 
 Wer schließlich einen Gedanken für wahr nimmt, der nimmt etwas an: „*Diese Leute sind nicht betrunken, wie ihr* hupolambanete“ (*Apostelgeschichte* 2:15).
 

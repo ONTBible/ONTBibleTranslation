@@ -11,7 +11,7 @@
 
 Dos bueyes bajo un mismo yugo tiran juntos: eso es un (*zeugos* / ζεῦγος), una yunta. La palabra viene del verbo que significa «uncir». Pasó al carro del que tiran los animales, y luego a cualquier par: dos pájaros, las dos hojas de una puerta, una pareja casada.
 
-En una parábola, un invitado se disculpa por no ir a cenar: «*Compré cinco* zeugē *de bueyes, y voy a probarlos*» (*Lucas* 14:19). Son diez animales. En la Septuaginta, la traducción griega de la Biblia hebrea, detrás de esta palabra está ocho de las nueve veces (*tsèmèd* / צֶמֶד | *zeugos* / ζεῦγος), «el par». También por pares se cuentan los bueyes de [[ʾElishaʿ|ʾĔlīshāʿ]] cuando está arando (*1 Reyes* 19:19).
+En una parábola, [[L-invite-qui-a-achete-des-boeufs|un invitado]] se disculpa por no ir a cenar: «*Compré cinco* zeugē *de bueyes, y voy a probarlos*» (*Lucas* 14:19). Son diez animales. En la Septuaginta, la traducción griega de la Biblia hebrea, detrás de esta palabra está ocho de las nueve veces (*tsèmèd* / צֶמֶד | *zeugos* / ζεῦγος), «el par». También por pares se cuentan los bueyes de [[ʾElishaʿ|ʾĔlīshāʿ]] cuando está arando (*1 Reyes* 19:19).
 
 El otro *zeugos* es muy pequeño. Los padres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] suben a ofrecer «*un* zeugos *de tórtolas o dos pichones de paloma*» (*Lucas* 2:24). La *Tōřāh* prevé esas aves para la madre a la que no le alcanza para un cordero (*Levítico* 12:8).
 

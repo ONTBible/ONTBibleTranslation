@@ -11,7 +11,7 @@
 
 ### Uno solo, entre muchos
 
-Una mujer tiene diez dracmas y pierde «mian». Enciende una lámpara, barre la casa y busca con cuidado hasta que la encuentra (*Lucas* 15:8). El número «uno» se dice (*heis* / εἷς) en masculino, *mia* en femenino, *hen* para una cosa. Las tres formas se parecen poco, pero son la misma palabra.
+[[La-femme-aux-dix-drachmes|Una mujer]] tiene diez dracmas y pierde «mian». Enciende una lámpara, barre la casa y busca con cuidado hasta que la encuentra (*Lucas* 15:8). El número «uno» se dice (*heis* / εἷς) en masculino, *mia* en femenino, *hen* para una cosa. Las tres formas se parecen poco, pero son la misma palabra.
 
 Cuenta, y aísla. «hen *iota o* mia *trazo de letra no pasará de la* Tōřāh» (*Mateo* 5:18). Con una negación, cierra toda salida: «*No hay* **tsaddīq**, *ni siquiera* heis» (*Romanos* 3:10).
 

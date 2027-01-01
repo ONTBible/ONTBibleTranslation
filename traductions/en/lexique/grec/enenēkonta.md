@@ -8,7 +8,7 @@
 
 Ninety is (*enenēkonta* / ἐνενήκοντα). The word never changes its form, whatever is being counted. Copyists often wrote it with a double *n*.
 
-In these texts, it is never alone. All four times, *ennea*, “nine”, comes after it. A man has a hundred sheep, and one has gone astray. “*Will he not leave the* enenēkonta-*nine on the mountains, and go and look for the one that has gone astray?*” (*Matthew* 18:12). *Luke* tells the same thing with the wilderness in place of the mountains (*Luke* 15:4).
+In these texts, it is never alone. All four times, *ennea*, “nine”, comes after it. [[Le-berger-aux-cent-brebis|A man]] has a hundred sheep, and one has gone astray. “*Will he not leave the* enenēkonta-*nine on the mountains, and go and look for the one that has gone astray?*” (*Matthew* 18:12). *Luke* tells the same thing with the wilderness in place of the mountains (*Luke* 15:4).
 
 The number comes back when the story moves from sheep to people. There will be joy in the **shāmayim** “*over a single one who misses the mark and does* metanoia, *more than over* enenēkonta-*nine* **tsaddīqīm** *who have no need of* metanoia” (*Luke* 15:7).
 

@@ -13,7 +13,7 @@
 
 ### Das Metall, die Summe, die Münze
 
-„*Er versteckte den* argurion *seines Herrn*“ (*Matthäus* 25:18): Hier ist es eine Summe, die einem Knecht anvertraut wurde. „*Ich habe weder* argurion *noch Gold*“, sagt [[Kefaʾ|Kéfāʾ]] zu dem Lahmen (*Apostelgeschichte* 3:6): Diesmal kann man das Metall hören oder die Münzen. Das Deutsche trennt Silber und Geld, (*argurion* / ἀργύριον) meint beides. Im Plural sind es Silbermünzen.
+„*Er versteckte den* argurion *seines Herrn*“ (*Matthäus* 25:18): Hier ist es eine Summe, die [[Le-serviteur-qui-enterre-son-talent|einem Knecht]] anvertraut wurde. „*Ich habe weder* argurion *noch Gold*“, sagt [[Kefaʾ|Kéfāʾ]] zu dem Lahmen (*Apostelgeschichte* 3:6): Diesmal kann man das Metall hören oder die Münzen. Das Deutsche trennt Silber und Geld, (*argurion* / ἀργύριον) meint beides. Im Plural sind es Silbermünzen.
 
 ### Der *kèsèf*, den man wiegt
 

@@ -8,7 +8,7 @@
 
 ### Darüber
 
-Magier folgen einem Stern. Er zieht vor ihnen her und bleibt dann stehen „epanō *dem Ort, wo das Kind war*“ (*Matthäus* 2:9). (*epanō* / ἐπάνω) verbindet *epi*, „auf“, mit *anō*, „oben“. Es gilt für alles, was darüber ist, ob sich die Dinge nun berühren oder nicht: eine Stadt, die auf einem Berg liegt (*Matthäus* 5:14), ein Reiter auf seinem Pferd (*Offenbarung* 6:8).
+Magier folgen einem Stern. Er zieht vor ihnen her und bleibt dann stehen „epanō *dem Ort, wo das Kind war*“ (*Matthäus* 2:9). (*epanō* / ἐπάνω) verbindet *epi*, „auf“, mit *anō*, „oben“. Es gilt für alles, was darüber ist, ob sich die Dinge nun berühren oder nicht: eine Stadt, die auf einem Berg liegt (*Matthäus* 5:14), [[Le-cavalier-au-cheval-verdatre|ein Reiter]] auf seinem Pferd (*Offenbarung* 6:8).
 
 Man kann sogar darüber sein, ohne es zu wissen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vergleicht Leute mit Gräbern, die man nicht sieht: „*Die Menschen, die* epanō *gehen, wissen es nicht*“ (*Lukas* 11:44).
 
@@ -20,7 +20,7 @@ Bei einer Zahl bedeutet das Wort „mehr als“. Ein Duftöl hätte man „*für
 
 ### Wer das Sagen hat
 
-Wer über etwas steht, der hat auch zu bestimmen. In einem Gleichnis bekommt ein treuer Knecht Vollmacht „epanō *zehn Städte*“ (*Lukas* 19:17). Und in *Johannes* 3:31 wird aus dem Ort ein Rang: „*Wer von oben kommt, ist* epanō *allen*“.
+Wer über etwas steht, der hat auch zu bestimmen. In einem Gleichnis bekommt [[Le-serviteur-aux-dix-mines|ein treuer Knecht]] Vollmacht „epanō *zehn Städte*“ (*Lukas* 19:17). Und in *Johannes* 3:31 wird aus dem Ort ein Rang: „*Wer von oben kommt, ist* epanō *allen*“.
 
 ## Woher wir das wissen
 

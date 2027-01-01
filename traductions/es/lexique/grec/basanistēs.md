@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Un rey le ha perdonado a su siervo una deuda enorme. Después, ese siervo se niega a esperar a un compañero que le debe poco. El señor, furioso, «*lo entregó a los* basanistais, *hasta que pagara todo lo que debía*» (*Mateo* 18:34).
+[[Le-roi-qui-regle-ses-comptes|Un rey]] le ha perdonado a [[Le-serviteur-sans-pitie|su siervo]] una deuda enorme. Después, ese siervo se niega a esperar a [[Le-compagnon-qui-doit-cent-deniers|un compañero]] que le debe poco. El señor, furioso, «*lo entregó a los* basanistais, *hasta que pagara todo lo que debía*» (*Mateo* 18:34).
 
 Entre los griegos, el (*basanistēs* / βασανιστής) es el que interroga bajo tortura. Los diccionarios le dan aquí el sentido de carcelero. Pero «carcelero» borra ==el dolor que hay dentro de la palabra==.
 

@@ -16,7 +16,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht 
 
 ### Jemandem Mühe machen
 
-„*Mach mir keine* kopous“, antwortet der Mann, der schon im Bett liegt, dem Freund, der anklopft (*Lukas* 11:7). Die Wendung ist geläufig und meint: Lass mich in Ruhe. So verteidigt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Frau mit dem Duftöl: „*Warum macht ihr dieser Frau* kopous?“ (*Matthäus* 26:10).
+„*Mach mir keine* kopous“, antwortet [[L-ami-deja-couche|der Mann, der schon im Bett liegt]], [[L-ami-qui-demande-trois-pains|dem Freund, der anklopft]] (*Lukas* 11:7). Die Wendung ist geläufig und meint: Lass mich in Ruhe. So verteidigt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Frau mit dem Duftöl: „*Warum macht ihr dieser Frau* kopous?“ (*Matthäus* 26:10).
 
 ### Die Mühe der anderen
 

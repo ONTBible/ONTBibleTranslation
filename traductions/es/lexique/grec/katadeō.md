@@ -8,7 +8,7 @@
 
 Una venda que se enrolla y se aprieta alrededor de una herida: (*katadeō* / καταδέω). *Deō* es atar; *kata* dice que la atadura queda bien sujeta. El griego usa el mismo verbo para una amarra, para unos ojos vendados, para un hombre encadenado, y hasta para aquel a quien se cree atar con un hechizo.
 
-Aquí la atadura cura. Un viajero de [[Shomron|Shoməřōn]] encuentra en el camino a un hombre que han dejado medio muerto. «*Se acercó y le* katedēsen *las heridas, echándoles aceite y vino*» (*Lucas* 10:34). Luego lo sube a su propio animal y lo lleva a la posada.
+Aquí la atadura cura. [[Le-Samaritain-qui-s-arrete|Un viajero]] de [[Shomron|Shoməřōn]] encuentra en el camino a [[L-homme-blesse-sur-la-route-de-Yeriḥo|un hombre que han dejado medio muerto]]. «*Se acercó y le* katedēsen *las heridas, echándoles aceite y vino*» (*Lucas* 10:34). Luego lo sube a su propio animal y lo lleva a la posada.
 
 ## Cómo lo sabemos
 

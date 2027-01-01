@@ -18,7 +18,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt d
 
 ### Steine und Holz
 
-In der *Offenbarung* sprechen fünf von sechs Stellen von Steinen. Sie schmücken die Frau im Purpurkleid (*Offenbarung* 17:4). Sie zieren auch die Fundamente der Stadt, die aus dem **shāmayim** herabkommt (*Offenbarung* 21:19). Die sechste spricht von einem Holz, das *timiōtatos* ist, „sehr kostbar“, in einer Ladung von Händlern (*Offenbarung* 18:12).
+In der *Offenbarung* sprechen fünf von sechs Stellen von Steinen. Sie schmücken [[La-grande-prostituee|die Frau im Purpurkleid]] (*Offenbarung* 17:4). Sie zieren auch die Fundamente [[L-epouse-de-l-agneau|der Stadt]], die aus dem **shāmayim** herabkommt (*Offenbarung* 21:19). Die sechste spricht von einem Holz, das *timiōtatos* ist, „sehr kostbar“, in einer Ladung von Händlern (*Offenbarung* 18:12).
 
 ### Eine Frucht, ein Mann, ein Blut
 

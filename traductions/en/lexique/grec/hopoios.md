@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A man looks at himself in a mirror, goes away, “*and at once he has forgotten* hopoios *he was*” (*James* 1:24). He has not forgotten who he is. He has forgotten what he looked like. The word (*hopoios* / ὁποῖος) is about quality: “of what kind”, “such as”.
+[[L-homme-au-miroir|A man]] looks at himself in a mirror, goes away, “*and at once he has forgotten* hopoios *he was*” (*James* 1:24). He has not forgotten who he is. He has forgotten what he looked like. The word (*hopoios* / ὁποῖος) is about quality: “of what kind”, “such as”.
 
 It is mostly used to put a question inside a sentence. Each person's work, “hopoion *it is, the fire will test*” (*1 Corinthians* 3:13): gold, wood or straw, it will be known. When it comes to people held to be important, [[Shaʾul-de-Tarsos|Shāʾūl]] cuts it short: “hopoioi *they once were does not matter to me*” (*Galatians* 2:6).
 

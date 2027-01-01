@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-Un padre ve volver a su hijo, que se había ido lejos y se había arruinado. Manda matar el ternero cebado y dice por qué: «*Este hijo mío estaba muerto, y ha vuelto a la vida; estaba perdido, y ha sido encontrado*» (*Lucas* 15:24). El verbo (*anazaō* / ἀναζάω) es claro: *ana*, «de nuevo», y *zaō*, «vivir». El muchacho no había dejado de respirar. Para la casa estaba muerto.
+[[Le-pere-des-deux-fils|Un padre]] ve volver a [[Le-fils-qui-part-au-loin|su hijo]], que se había ido lejos y se había arruinado. Manda matar el ternero cebado y dice por qué: «*Este hijo mío estaba muerto, y ha vuelto a la vida; estaba perdido, y ha sido encontrado*» (*Lucas* 15:24). El verbo (*anazaō* / ἀναζάω) es claro: *ana*, «de nuevo», y *zaō*, «vivir». El muchacho no había dejado de respirar. Para la casa estaba muerto.
 
 El otro uso es más sombrío. [[Shaʾul-de-Tarsos|Shāʾūl]] escribe: «*Yo vivía sin ley en otro tiempo. Pero vino el mandamiento, y la* **ḥattāʾth** *volvió a la vida*» (*Romanos* 7:9). De la **ḥattāʾth**, el yerro, se acababa de decir que estaba muerta mientras no había ley. La frase siguiente da la consecuencia: «*y yo morí*». ==Una se levanta, el otro cae.== ¿Quién es ese «yo»? ¿Solo él, o todo ser humano ante el mandamiento? Se discute.
 

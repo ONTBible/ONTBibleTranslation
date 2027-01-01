@@ -23,7 +23,7 @@ Diese Redeweise geht in das Griechisch der Briefe über. „*Redet die Wahrheit,
 
 ### Jedem sein Teil
 
-Das Wort dient dem Verteilen. Ein Mann, der auf Reisen geht, überlässt seinen Knechten „hekastō *seine Arbeit*“ (*Markus* 13:34). Vor einer Menge, die etwas zu essen braucht, rechnet [[Filippos-l-un-des-Douze|Filippos]] aus, dass Brot für zweihundert Denare nicht genügt, „*damit* hekastos *ein wenig davon bekommt*“ (*Johannes* 6:7). Und als sich Zungen wie von Feuer verteilen, setzt sich eine „*auf* hena hekaston *von ihnen*“ (*Apostelgeschichte* 2:3). *Hena*, „einen einzigen“, verstärkt das Wort: auf jeden, ohne Ausnahme.
+Das Wort dient dem Verteilen. [[L-homme-parti-en-voyage|Ein Mann, der auf Reisen geht]], überlässt seinen Knechten „hekastō *seine Arbeit*“ (*Markus* 13:34). Vor einer Menge, die etwas zu essen braucht, rechnet [[Filippos-l-un-des-Douze|Filippos]] aus, dass Brot für zweihundert Denare nicht genügt, „*damit* hekastos *ein wenig davon bekommt*“ (*Johannes* 6:7). Und als sich Zungen wie von Feuer verteilen, setzt sich eine „*auf* hena hekaston *von ihnen*“ (*Apostelgeschichte* 2:3). *Hena*, „einen einzigen“, verstärkt das Wort: auf jeden, ohne Ausnahme.
 
 Der erste Korintherbrief verwendet es zweiundzwanzigmal, öfter als jedes andere Buch. [[Shaʾul-de-Tarsos|Shāʾūl]] wirft der Gemeinschaft dort zuerst vor, dass sie sich gespalten hat: „hekastos *von euch sagt: Ich gehöre zu* [[Shaʾul-de-Tarsos|Shāʾūl]], *ich zu* [[Apollos|Apollōs]]“ (*1. Korinther* 1:12). Später verwendet er es für eine Gabe: „hekastō *wird das Sichtbarwerden der* **Řūaḥ** *gegeben, damit es nützt*“ (*1. Korinther* 12:7).
 

@@ -11,7 +11,7 @@
 
 ### Sin nada en medio
 
-[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] habla de un hombre que se mira la cara en un espejo. «*Se observó, se fue, y* eutheōs *olvidó cómo era*» (*Santiago* 1:24). Apenas se va, ya no lo sabe.
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] habla de [[L-homme-au-miroir|un hombre]] que se mira la cara en un espejo. «*Se observó, se fue, y* eutheōs *olvidó cómo era*» (*Santiago* 1:24). Apenas se va, ya no lo sabe.
 
 Ese es el trabajo de (*eutheōs* / εὐθέως): ==«enseguida»==. Sale de *euthus*, «recto». Una línea recta no da rodeos; un gesto *eutheōs*, tampoco.
 

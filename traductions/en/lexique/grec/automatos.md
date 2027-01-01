@@ -14,7 +14,7 @@ In the old Greek poems, the gates of Olympus open by themselves, and the tripods
 
 [[Kefaʾ|Kéfāʾ]] is walking out of prison behind a **malʾākh**. They come to the iron gate that leads to the city, “*and it opened for them*, automatē” (*Acts of the Apostles* 12:10).
 
-The other use is quieter. A man has thrown the seed. He sleeps, he gets up, and he does not know how it grows. “Automatē, *the earth bears fruit: first the grass, then the ear, then the full wheat in the ear*” (*Mark* 4:28). “Automatic” would make us think of a machine. ==Here, the earth is doing the work.==
+The other use is quieter. [[L-homme-qui-seme-et-qui-dort|A man]] has thrown the seed. He sleeps, he gets up, and he does not know how it grows. “Automatē, *the earth bears fruit: first the grass, then the ear, then the full wheat in the ear*” (*Mark* 4:28). “Automatic” would make us think of a machine. ==Here, the earth is doing the work.==
 
 The Septuagint, the Greek translation of the Hebrew Bible, rarely uses this word: only two uses could be compared. Both times, the Hebrew has (*sāfīaḥ* / סָפִיחַ), what grows back all by itself after the harvest (*Leviticus* 25:11; *2 Kings* 19:29).
 

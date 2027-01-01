@@ -16,7 +16,7 @@ In everyday speech, the Greeks also said it of a beating, a little as we talk of
 
 ### Who strikes, and who is struck
 
-Servants are beaten. In the parable of the vineyard, the tenants seize the men the master sends: “*one, they* edeiran, *another, they killed*” (*Matthew* 21:35).
+Servants are beaten. In the parable of the vineyard, the tenants seize the men [[Le-maitre-de-la-vigne-louee|the master]] sends: “*one, they* edeiran, *another, they killed*” (*Matthew* 21:35).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is beaten too. A guard has just slapped him in front of the **kohén gādōl**. He asks him: “*If I spoke wrongly, testify to what is wrong. But if I spoke well, why do you* dereis *me?*” (*John* 18:23).
 

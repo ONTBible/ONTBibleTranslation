@@ -10,7 +10,7 @@
 
 *Elefas* ist im Griechischen der Elefant und auch sein Stoßzahn. Das Adjektiv (*elefantinos* / ἐλεφάντινος) bedeutet „aus Elfenbein“. Die Griechen sagten es von Sesseln, von Häusern und von einer Stirn, weiß wie Elfenbein.
 
-Als die große Stadt fällt, weinen die Kaufleute um ihre Ladung, die niemand mehr kauft. Auf der Liste stehen Gold, Purpur „*und jeder* elefantinon *Gegenstand*“ (*Offenbarung* 18:12).
+Als [[La-grande-prostituee|die große Stadt]] fällt, weinen die Kaufleute um ihre Ladung, die niemand mehr kauft. Auf der Liste stehen Gold, Purpur „*und jeder* elefantinon *Gegenstand*“ (*Offenbarung* 18:12).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es für *shén*, ==den Zahn==, der auch das Elfenbein ist: viermal an den Stellen, die sich vergleichen ließen. Der Thron von [[Shelomoh|Shəlomoh]] war daraus gemacht (*1. Könige* 10:18).
 

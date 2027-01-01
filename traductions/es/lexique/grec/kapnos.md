@@ -10,7 +10,7 @@
 
 ### Lo que sube del fuego
 
-El humo, (*kapnos* / καπνός), es una palabra del *Apocalipsis*: 12 de los 13 usos están ahí. La mayoría de las veces viene de un lugar temible. Sale del pozo del abismo y oscurece el sol (*Apocalipsis* 9:2). Sale, con el fuego y el azufre, de la boca de los caballos (*Apocalipsis* 9:17). Sube de la gran ciudad que arde, a la vista de los reyes (*Apocalipsis* 18:9).
+El humo, (*kapnos* / καπνός), es una palabra del *Apocalipsis*: 12 de los 13 usos están ahí. La mayoría de las veces viene de un lugar temible. Sale del pozo del abismo y oscurece el sol (*Apocalipsis* 9:2). Sale, con el fuego y el azufre, de la boca de los caballos (*Apocalipsis* 9:17). Sube de [[La-grande-prostituee|la gran ciudad]] que arde, a la vista de los reyes (*Apocalipsis* 18:9).
 
 ### La montaña y la Casa
 

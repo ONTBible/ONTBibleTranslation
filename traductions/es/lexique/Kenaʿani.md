@@ -27,7 +27,7 @@ Lo vuelves a encontrar una página más adelante, en [[Bavel|Bāvèl]]: **YHWH**
 
 ## El comerciante
 
-La palabra acabó por significar otra cosa: ==un comerciante==. La mujer de *Proverbios* 31:24 teje cinturones y los vende «*al kənaʿănī*». La gente de la costa comerciaba tanto que su nombre se había convertido en un oficio.
+La palabra acabó por significar otra cosa: ==un comerciante==. [[La-ʾeshet-ḥayil|La mujer]] de *Proverbios* 31:24 teje cinturones y los vende «*al kənaʿănī*». La gente de la costa comerciaba tanto que su nombre se había convertido en un oficio.
 
 ## En griego
 

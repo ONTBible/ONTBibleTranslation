@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre rico «*se vestía de púrpura y de lino fino, y banqueteaba cada día* lamprōs» (*Lucas* 16:19). Así empieza el relato del rico y de [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], echado a su puerta.
+[[Le-riche-a-la-porte-d-ʾElʿazar|Un hombre rico]] «*se vestía de púrpura y de lino fino, y banqueteaba cada día* lamprōs» (*Lucas* 16:19). Así empieza el relato del rico y de [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], echado a su puerta.
 
 La palabra (*lamprōs* / λαμπρῶς) viene de *lampros*, «brillante». Dice la manera: con esplendor. Tratándose de una comida, habla de lujo, de una mesa suntuosa. «Espléndidamente» la traduce bastante bien, y hasta conserva algo de la luz que se oye en el griego: el «esplendor» es también resplandor.
 

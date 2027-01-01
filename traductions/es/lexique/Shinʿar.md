@@ -27,7 +27,7 @@ El arca recibe su reposo. Los hombres de la llanura fabrican el suyo.
 
 De allí parte la dispersión, y es allí donde [[Bavel|Bāvèl]] recibe su nombre del *bālal*, la confusión. La gente de la ciudad lo entendía de un modo muy distinto: *bāb-ili*, «la puerta del dios». El relato da la vuelta a su orgullo.
 
-El nombre vuelve después, y a menudo con una amenaza. Un rey de Shinʿāř marcha con la coalición de *Génesis* 14. En la toma de [[Yeriḥo|Yəřīḥō]], un hombre esconde bajo su tienda «*un hermoso manto de Shinʿāř*», y muere por ello (*Josué* 7:21). Luego viene el imperio: el rey de [[Bavel|Bāvèl]] se lleva los **kélīm** del Bayith «*al país de Shinʿāř*» (*Daniel* 1:2). *ZəkhařYāh*, por su parte, ve partir hacia Shinʿāř, encerrada en una medida de grano, a la que llaman *ha-řishʿāh*, «lo torcido», y allá le construyen una casa (*Zacarías* 5:8-11).
+El nombre vuelve después, y a menudo con una amenaza. Un rey de Shinʿāř marcha con la coalición de *Génesis* 14. En la toma de [[Yeriḥo|Yəřīḥō]], un hombre esconde bajo su tienda «*un hermoso manto de Shinʿāř*», y muere por ello (*Josué* 7:21). Luego viene el imperio: el rey de [[Bavel|Bāvèl]] se lleva los **kélīm** del Bayith «*al país de Shinʿāř*» (*Daniel* 1:2). *ZəkhařYāh*, por su parte, ve partir hacia Shinʿāř, encerrada en una medida de grano, a [[La-femme-dans-l-ʾefah|la]] que llaman *ha-řishʿāh*, «lo torcido», y allá le construyen una casa (*Zacarías* 5:8-11).
 
 ==La torre y esa casa se construyen en la misma llanura.== Pero *YəshaʿYāhū* cuenta también Shinʿāř entre los países de donde **YHWH** traerá de vuelta a su pueblo (*Isaías* 11:11).
 

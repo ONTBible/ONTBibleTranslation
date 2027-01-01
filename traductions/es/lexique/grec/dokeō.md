@@ -14,7 +14,7 @@ La idea puede ser acertada o falsa, el verbo no lo dice. Lo decide lo que viene 
 
 ### «¿Qué te parece?»
 
-Con otro giro, el verbo pide una opinión. Así abre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la historia de la oveja perdida: «¿*Qué les* dokei?» (*Mateo* 18:12). El español lo dice igual: ¿qué les parece? Al final de la historia del hombre que cayó en manos de los bandidos, pregunta del mismo modo cuál de los tres, según tú, se mostró prójimo (*Lucas* 10:36).
+Con otro giro, el verbo pide una opinión. Así abre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la historia de la oveja perdida: «¿*Qué les* dokei?» (*Mateo* 18:12). El español lo dice igual: ¿qué les parece? Al final de la historia del [[L-homme-blesse-sur-la-route-de-Yeriḥo|hombre que cayó en manos de los bandidos]], pregunta del mismo modo cuál de los tres, según tú, se mostró prójimo (*Lucas* 10:36).
 
 ### Pareció bien
 

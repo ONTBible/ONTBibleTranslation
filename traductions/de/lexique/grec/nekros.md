@@ -27,7 +27,7 @@ Nicht alle hielten das für möglich. In [[Korinthos]] sagen einige, „*es gebe
 
 ### Tot, ohne es zu sein
 
-Auch wer atmet, kann *nekros* sein. „*Mein Sohn hier war* nekros, *und er ist wieder lebendig geworden*“, sagt der Vater (*Lukas* 15:24); der Sohn war in die Ferne gezogen. Einem Jünger, der erst seinen Vater begraben will, antwortet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Lass die* nekrous *ihre* nekrous *begraben*“ (*Matthäus* 8:22). Dasselbe Wort steht zweimal da, und wohl nicht im selben Sinn.
+Auch wer atmet, kann *nekros* sein. „*Mein Sohn hier war* nekros, *und er ist wieder lebendig geworden*“, sagt [[Le-pere-des-deux-fils|der Vater]] (*Lukas* 15:24); [[Le-fils-qui-part-au-loin|der Sohn]] war in die Ferne gezogen. Einem Jünger, der erst seinen Vater begraben will, antwortet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Lass die* nekrous *ihre* nekrous *begraben*“ (*Matthäus* 8:22). Dasselbe Wort steht zweimal da, und wohl nicht im selben Sinn.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] dreht das Bild um: „nekrous *für die* **ḥattāʾth**, *aber lebendig für* **ʾĔlohīm**“ sein (*Römer* 6:11). Auch eine Sache kann es sein, wenn sie nichts mehr bewirkt: „*Wie der Körper ohne* **řūaḥ** nekron *ist, so ist das Vertrauen ohne Taten* nekra“ (*Jakobus* 2:26).
 

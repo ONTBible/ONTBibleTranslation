@@ -2,7 +2,7 @@
 
 ## Ein Leben erbeten, ein Leben versprochen
 
-In der Nacht, auf dem Dach ihres Hauses, spricht [[Raḥav|Řāḥāv]] mit den beiden Männern aus [[Yisraʾel|YisřāʾÉl]], die sie versteckt hat. Sie bittet um das Leben für ihren [[Le-pere-de-Raḥav|Vater]], dann für ihre Mutter, ihre Brüder und ihre Schwestern: „*und ihr werdet unsere* **nèfèsh** *dem Tod entreißen*“ (*Josua* 2:13). Die **nèfèsh** ist das Leben eines Menschen.
+In der Nacht, auf dem Dach ihres Hauses, spricht [[Raḥav|Řāḥāv]] mit [[Les-deux-espions-de-Yeriḥo|den beiden Männern]] aus [[Yisraʾel|YisřāʾÉl]], die sie versteckt hat. Sie bittet um das Leben für ihren [[Le-pere-de-Raḥav|Vater]], dann für ihre Mutter, ihre Brüder und ihre Schwestern: „*und ihr werdet unsere* **nèfèsh** *dem Tod entreißen*“ (*Josua* 2:13). Die **nèfèsh** ist das Leben eines Menschen.
 
 Die beiden Männer versprechen es. Bevor sie gehen, zählen auch sie auf, wen sie bei sich versammeln soll: „*deinen Vater, deine Mutter, deine Brüder und das ganze Haus deines Vaters*“ (*Josua* 2:18). [[Raḥav|Řāḥāv]] bindet die scharlachrote Schnur ans Fenster, wie sie es verlangt haben (*Josua* 2:21).
 

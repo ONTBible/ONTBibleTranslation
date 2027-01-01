@@ -16,7 +16,7 @@ En *Lucas*, los cinco usos hablan del mismo lago. [[Yeshuaʿ-de-Natsrat|Yéshūa
 
 ### El lago de fuego
 
-Los otros seis usos están en el *Apocalipsis*, y esa *limnē* arde. A la bestia y al falso **nāvīʾ** los arrojan vivos en ella, en «*la* limnēn *de fuego que arde con azufre*» (*Apocalipsis* 19:20). El *diabolos* se les une allí (*Apocalipsis* 20:10).
+Los otros seis usos están en el *Apocalipsis*, y esa *limnē* arde. A [[Le-huitieme-roi-de-la-vision|la bestia]] y al [[Le-faux-prophete-de-la-bete|falso]] **nāvīʾ** los arrojan vivos en ella, en «*la* limnēn *de fuego que arde con azufre*» (*Apocalipsis* 19:20). El *diabolos* se les une allí (*Apocalipsis* 20:10).
 
 Unos versículos más adelante: «*Y la muerte y el* hadēs *fueron arrojados a la* limnēn *de fuego. Esta es la segunda muerte, la* limnē *de fuego*» (*Apocalipsis* 20:14). ==La muerte misma es arrojada en ella.== El *hadēs* es el lugar donde están los muertos. El libro distingue, pues, dos lugares, que la palabra «infierno» ha confundido a menudo en uno solo.
 

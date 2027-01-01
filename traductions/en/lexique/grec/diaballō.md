@@ -8,7 +8,7 @@
 
 The verb is made of “across” and “throw”. You throw a thing to the other side. Then you throw someone against someone else: (*diaballō* / διαβάλλω) is setting two people at odds, ruining someone's name, accusing him. From the same family comes *diabolos*, the accuser.
 
-In a parable, a rich man has a manager, “*and this man* dieblēthē *to him as squandering his goods*” (*Luke* 16:1). Abbott-Smith hears in this verb a false or malicious accusation. The story itself does not say who spoke, or whether it was true.
+In a parable, [[Le-riche-a-l-intendant|a rich man]] has [[L-intendant-habile|a manager]], “*and this man* dieblēthē *to him as squandering his goods*” (*Luke* 16:1). Abbott-Smith hears in this verb a false or malicious accusation. The story itself does not say who spoke, or whether it was true.
 
 ## How we know this
 

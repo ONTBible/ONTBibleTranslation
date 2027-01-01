@@ -16,7 +16,7 @@ One letter asks that men pray in every place, “*lifting up pure hands*” (*1 
 
 ### Raising your eyes
 
-Seven uses out of nineteen are about the eyes. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to his disciples: “*raise your eyes and look at the fields: they are white for the harvest*” (*John* 4:35). The tax collector, for his part, “*would not even raise his eyes toward the* **shāmayim**” (*Luke* 18:13).
+Seven uses out of nineteen are about the eyes. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to his disciples: “*raise your eyes and look at the fields: they are white for the harvest*” (*John* 4:35). [[Le-collecteur-d-impots-qui-prie-au-Temple|The tax collector]], for his part, “*would not even raise his eyes toward the* **shāmayim**” (*Luke* 18:13).
 
 Hebrew has the same way of speaking. [[Lot|Lōt]] “*raised his eyes and saw*” the plain (*Genesis* 13:10). The Hebrew verb there is (*nāsāʾ* / נָשָׂא | *epairō* / ἐπαίρω), and it is the one the Greek verb most often stands for in the Septuagint, the Greek translation of the Hebrew Bible: 17 of the 27 uses compared.
 

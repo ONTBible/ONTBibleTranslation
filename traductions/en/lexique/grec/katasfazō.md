@@ -10,7 +10,7 @@
 
 *Sfazō* is to cut the throat. (*katasfazō* / κατασφάζω) adds *kata*, which pushes the act all the way: to slaughter, to massacre.
 
-The word falls at the end of a parable. A man of noble birth has gone away to receive the kingship. His fellow citizens hate him and have sent word that they did not want him. He comes back king, and he orders: “*Bring them here, and* katasfaxate *them in front of me*” (*Luke* 19:27). The story stops on this order. It does not say whether it was carried out.
+The word falls at the end of a parable. [[L-homme-bien-ne-qui-va-chercher-un-royaume|A man of noble birth]] has gone away to receive the kingship. His fellow citizens hate him and have sent word that they did not want him. He comes back king, and he orders: “*Bring them here, and* katasfaxate *them in front of me*” (*Luke* 19:27). The story stops on this order. It does not say whether it was carried out.
 
 ## How we know this
 

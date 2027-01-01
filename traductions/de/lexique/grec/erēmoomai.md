@@ -12,7 +12,7 @@ Ruder ohne Ruderer, eine Stadt ohne Menschen, ein geplündertes Heiligtum: Wenn 
 
 Man wirft [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vor, die *daimonia* mit Hilfe ihres Anführers auszutreiben. Er antwortet: „*Jedes Königreich, das gegen sich selbst gespalten ist,* erēmoutai“ (*Matthäus* 12:25). *Lukas* 11:17 überliefert denselben Ausspruch.
 
-An den drei anderen Stellen geht es um die große Stadt der *Offenbarung*, die als Frau dargestellt ist. Das Tier und die zehn Hörner werden sie „ērēmōmenēn *und nackt*“ machen (*Offenbarung* 17:16). Die Kaufleute halten Abstand und weinen um sie: „*In einer einzigen Stunde* ērēmōthē *ein so großer Reichtum*“ (*Offenbarung* 18:17).
+An den drei anderen Stellen geht es um [[La-grande-prostituee|die große Stadt]] der *Offenbarung*, die als Frau dargestellt ist. Das Tier und die zehn Hörner werden sie „ērēmōmenēn *und nackt*“ machen (*Offenbarung* 17:16). Die Kaufleute halten Abstand und weinen um sie: „*In einer einzigen Stunde* ērēmōthē *ein so großer Reichtum*“ (*Offenbarung* 18:17).
 
 ## Woher wir das wissen
 

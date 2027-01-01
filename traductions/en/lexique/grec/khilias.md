@@ -11,7 +11,7 @@
 
 ### A thousand in a block
 
-A king has ten thousand men, and the other king is coming with twenty thousand. Before anything else, the first king sits down and asks himself whether he can stand up to the other (*Luke* 14:31). Greek says “ten *khiliades*”: the (*khilias* / χιλιάς) is ==a bundle of a thousand==, a noun, just as “a dozen” is a bundle of twelve. The adjective *khilioi*, for its part, attaches to the thing being counted.
+[[Le-roi-qui-compte-ses-soldats|A king]] has ten thousand men, and [[L-autre-roi-aux-vingt-mille-hommes|the other king]] is coming with twenty thousand. Before anything else, the first king sits down and asks himself whether he can stand up to the other (*Luke* 14:31). Greek says “ten *khiliades*”: the (*khilias* / χιλιάς) is ==a bundle of a thousand==, a noun, just as “a dozen” is a bundle of twelve. The adjective *khilioi*, for its part, attaches to the thing being counted.
 
 ### The *ʾèlèf*, a number and a clan
 

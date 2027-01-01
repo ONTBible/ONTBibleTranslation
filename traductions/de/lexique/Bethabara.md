@@ -21,14 +21,14 @@ Aber das Dorf, das man unter diesem Namen kennt, [[Beit-Anyah|Béth-ʿAnyāh]], 
 
 ## Ein Ort, den man zeigte
 
-Im 4. Jahrhundert schreibt Eusebius, dass man die Stelle zeigt und dass Brüder noch immer dorthin kommen, um sich unterzutauchen. Zwei Jahrhunderte später verzeichnet eine Mosaikkarte in Madaba den Namen Bēthabara nahe am Fluss, auf der Westseite.
+Im 4. Jahrhundert schreibt Eusebius, dass man die Stelle zeigt und dass Brüder noch immer dorthin kommen, um sich unterzutauchen. Zwei Jahrhunderte später verzeichnet eine Mosaikkarte in [[Medevaʾ|Madaba]] den Namen Bēthabara nahe am Fluss, auf der Westseite.
 
 ## Woher wir das wissen
 
 - [*SBL Greek New Testament*](https://sblgnt.com/), 2010, *Johannes* 1:28 — der griechische Text hat *Bēthania*, Béth-ʿAnyāh.
 - [„Bethabara“, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/bethabara.html): die Bedeutung des Namens, die Rolle von Origenes und die alten Handschriften, die Béth-ʿAnyāh haben.
 - Eusebius von Caesarea, [*Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), 4. Jahrhundert, unter dem Namen *Bēthaabara*: die Stelle, die man zeigt, und die Menschen, die sich dort untertauchen.
-- [„Al-Maghtas“, englische *Wikipedia*](https://en.wikipedia.org/wiki/Al-Maghtas): der Vorschlag von Origenes und die Karte von Madaba.
+- [„Al-Maghtas“, englische *Wikipedia*](https://en.wikipedia.org/wiki/Al-Maghtas): der Vorschlag von Origenes und die Karte von [[Medevaʾ|Madaba]].
 
 ## Source
 

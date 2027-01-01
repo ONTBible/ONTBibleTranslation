@@ -11,7 +11,7 @@
 
 The big animal in the stable: (*bous* / βοῦς). The word serves for the ox, the bull or the cow. The context, or an added word, says which.
 
-The verses show it at work and at market. It is untied from the manger and taken to drink, even on the day of the *shabbāth* (*Luke* 13:15). A guest sends his excuses: he has just bought five pairs and is going to try them out (*Luke* 14:19). In the Temple they are sold, along with sheep and doves (*John* 2:14).
+The verses show it at work and at market. It is untied from the manger and taken to drink, even on the day of the *shabbāth* (*Luke* 13:15). [[L-invite-qui-a-achete-des-boeufs|A guest]] sends his excuses: he has just bought five pairs and is going to try them out (*Luke* 14:19). In the Temple they are sold, along with sheep and doves (*John* 2:14).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] quotes the *Tōřāh* of [[Mosheh|Moshèh]]: “*You shall not muzzle a* boun *that is treading out the grain*” (*1 Corinthians* 9:9). The Hebrew of *Deuteronomy* 25:4 says *shōř*, another name for cattle. But in the Septuagint, the Greek translation of the Hebrew Bible, *bous* mostly stands for (*bāqāř* / בָּקָר | *bous* / βοῦς), the herd of large cattle: 81 of the 112 uses compared.
 

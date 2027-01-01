@@ -10,9 +10,9 @@ Ein Graben, ein Fluss, ein Meeresarm: Man will auf die andere Seite. Das Verb (*
 
 Die Septuaginta verwendet es an 89 von 98 Stellen für (*ʿāvař* / עָבַר | *diabainō* / διαβαίνω), „hinübergehen“. Es ist das Verb für den Fluss, den man überquert: „*Trockenen Fußes ist* [[Yisraʾel|YisřāʾÉl]] *durch diesen* [[Yarden|Yařdén]] *gegangen*“ (*Josua* 4:22).
 
-Der Brief an die Hebräer behält dieses Verb für den anderen Durchzug: „*Durch Vertrauen* diebēsan *sie das Rote Meer wie trockenes Land*“ (*Hebräer* 11:29). In [[Troas|Trōas]] erscheint [[Shaʾul-de-Tarsos|Shāʾūl]] nachts ein Mann aus [[Makedonia]]: „Diabas *nach* [[Makedonia]] *und hilf uns*“ (*Apostelgeschichte* 16:9).
+Der Brief an die Hebräer behält dieses Verb für den anderen Durchzug: „*Durch Vertrauen* diebēsan *sie das Rote Meer wie trockenes Land*“ (*Hebräer* 11:29). In [[Troas|Trōas]] erscheint [[Shaʾul-de-Tarsos|Shāʾūl]] nachts [[Le-Makedon-vu-en-vision|ein Mann]] aus [[Makedonia]]: „Diabas *nach* [[Makedonia]] *und hilf uns*“ (*Apostelgeschichte* 16:9).
 
-Ein einziges Mal ist der Weg versperrt. [[ʾAvraham|ʾAvřāhām]] spricht zu dem toten Reichen von einer großen Kluft, die da ist, „*damit die, die von hier zu euch* diabēnai *wollen, es nicht können*“ (*Lukas* 16:26).
+Ein einziges Mal ist der Weg versperrt. [[ʾAvraham|ʾAvřāhām]] spricht zu [[Le-riche-a-la-porte-d-ʾElʿazar|dem toten Reichen]] von einer großen Kluft, die da ist, „*damit die, die von hier zu euch* diabēnai *wollen, es nicht können*“ (*Lukas* 16:26).
 
 ## Woher wir das wissen
 

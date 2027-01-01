@@ -14,7 +14,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt d
 
 ### Drei Gärten
 
-Bei *Lukas* wirft ein Mann ein Senfkorn „*in seinen* kēpon“ (*Lukas* 13:19), und daraus wird ein Baum.
+Bei *Lukas* wirft [[L-homme-au-grain-de-moutarde|ein Mann]] ein Senfkorn „*in seinen* kēpon“ (*Lukas* 13:19), und daraus wird ein Baum.
 
 Bei *Johannes* geht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mit seinen Jüngern über den Bach [[Qidron|Qidřōn]] und betritt einen *kēpos*. Dort nimmt man ihn fest (*Johannes* 18:1-3). Später heißt es: „*An dem Ort, wo er gekreuzigt worden war, war ein* kēpos, *und in dem* kēpō *ein neues Grab*“ (*Johannes* 19:41).
 

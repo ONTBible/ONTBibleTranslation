@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A snake spits water after a woman, “*like a river, to make her* potamoforētos” (*Revelation* 12:15). The word (*potamoforētos* / ποταμοφόρητος) reads in two pieces: *potamos*, the river, and something made from the verb “to carry”. It is what ==the current sweeps away==.
+A snake spits water after [[La-femme-vetue-du-soleil|a woman]], “*like a river, to make her* potamoforētos” (*Revelation* 12:15). The word (*potamoforētos* / ποταμοφόρητος) reads in two pieces: *potamos*, the river, and something made from the verb “to carry”. It is what ==the current sweeps away==.
 
 It appears only here, and the woman is not swept away. In the next verse, the **ʾèřèts** comes to her help: it “*opened its mouth and swallowed the river*” (*Revelation* 12:16).
 

@@ -11,7 +11,7 @@
 
 La cabeza se inclina, se endereza, vuelve a inclinarse. El verbo (*nustazō* / νυστάζω) dice ==ese momento en que uno da cabezadas==, antes de dormirse.
 
-Diez muchachas esperan a un novio que se demora. Mateo distingue los dos tiempos: «enustaxan *todas, y dormían*» (*Mateo* 25:5). Todas: tanto las que llevaron aceite como las otras.
+Diez muchachas esperan a [[L-epoux-des-dix-jeunes-filles|un novio]] que se demora. Mateo distingue los dos tiempos: «enustaxan *todas, y dormían*» (*Mateo* 25:5). Todas: tanto las que llevaron aceite como las otras.
 
 El otro uso es una amenaza. Unos hombres engañan con palabras inventadas a los que han dado su confianza, y «*su perdición no* nustazei» (*2 Pedro* 2:3).
 

@@ -8,7 +8,7 @@
 
 ### Lo que dura
 
-Un hijo vuelve a casa de su padre. «*Cuando estaba* eti *lejos, su padre lo vio*» (*Lucas* 15:20). (*eti* / ἔτι) significa «todavía», «aún»: una situación continúa en el momento en que ocurre otra cosa.
+[[Le-fils-qui-part-au-loin|Un hijo]] vuelve a casa de [[Le-pere-des-deux-fils|su padre]]. «*Cuando estaba* eti *lejos, su padre lo vio*» (*Lucas* 15:20). (*eti* / ἔτι) significa «todavía», «aún»: una situación continúa en el momento en que ocurre otra cosa.
 
 La palabra se presta a ese encuentro. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] está *eti* hablando cuando vienen a anunciarle a un padre que se le murió la hija (*Marcos* 5:35). Y [[Shaʾul-de-Tarsos|Shāʾūl]] escribe: «*éramos* eti *de los que yerran el blanco, cuando el Ungido murió por nosotros*» (*Romanos* 5:8).
 
@@ -22,7 +22,7 @@ El Apocalipsis es el libro que más emplea esta palabra, 22 de las 93 veces. As�
 
 «Aún» también puede sumar. Si tu hermano no te escucha, toma contigo «eti *a uno o a dos*» (*Mateo* 18:16). Es «además». Delante de «más», refuerza: que el amor de ustedes abunde «eti *más y más*» (*Filipenses* 1:9).
 
-Dice también lo que queda. Los pobres de la ciudad han entrado al banquete, y el servidor informa: «eti *hay lugar*» (*Lucas* 14:22).
+Dice también lo que queda. Los pobres de la ciudad han entrado al banquete, y [[Le-serviteur-du-grand-repas|el servidor]] informa: «eti *hay lugar*» (*Lucas* 14:22).
 
 ### El hebreo ʿōd
 

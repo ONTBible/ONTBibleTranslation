@@ -22,7 +22,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce
 
 ### Un número que hay que calcular
 
-Diez de los dieciocho usos están en el Apocalipsis. El más discutido es el de la bestia: «*El que tenga inteligencia, que calcule el número de la bestia, porque es un número de hombre, y su número es seiscientos sesenta y seis*» (*Apocalipsis* 13:18). El versículo anterior lo llama «*el número de su nombre*». El texto no da ese nombre.
+Diez de los dieciocho usos están en el Apocalipsis. El más discutido es el de [[Le-huitieme-roi-de-la-vision|la bestia]]: «*El que tenga inteligencia, que calcule el número de la bestia, porque es un número de hombre, y su número es seiscientos sesenta y seis*» (*Apocalipsis* 13:18). El versículo anterior lo llama «*el número de su nombre*». El texto no da ese nombre.
 
 ## Cómo lo sabemos
 

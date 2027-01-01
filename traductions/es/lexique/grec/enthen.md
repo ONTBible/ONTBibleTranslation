@@ -11,7 +11,7 @@
 
 «*Le dirán a esta montaña: Pasa* enthen *para allá, y pasará*» (*Mateo* 17:20). El adverbio (*enthen* / ἔνθεν) significa «de aquí». Es de la misma familia que *enteuthen*, que tiene el mismo sentido y aparece más a menudo.
 
-Hace falta otro lugar enfrente. Aquí es *ekei*, «allá». En el otro uso es *ekeithen*, «desde allá». [[ʾAvraham|ʾAvřāhām]] le habla a un rico muerto, que lo llama desde los tormentos: se ha establecido un gran abismo, «*para que los que quieran cruzar* enthen *hacia ustedes no puedan, y tampoco se pase desde allá hacia nosotros*» (*Lucas* 16:26). ==La palabra pone al que habla en una orilla.==
+Hace falta otro lugar enfrente. Aquí es *ekei*, «allá». En el otro uso es *ekeithen*, «desde allá». [[ʾAvraham|ʾAvřāhām]] le habla a [[Le-riche-a-la-porte-d-ʾElʿazar|un rico]] muerto, que lo llama desde los tormentos: se ha establecido un gran abismo, «*para que los que quieran cruzar* enthen *hacia ustedes no puedan, y tampoco se pase desde allá hacia nosotros*» (*Lucas* 16:26). ==La palabra pone al que habla en una orilla.==
 
 Los griegos lo empleaban también para el tiempo, «a partir de ahí», y para la descendencia: de quién ha nacido uno.
 

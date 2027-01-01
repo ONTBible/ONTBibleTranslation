@@ -13,7 +13,7 @@
 
 ### Hated, and hating
 
-While people are asleep, a man sows weeds in someone else's field. The master tells his servants: “*A man who is an* ekhthros *has done this*” (*Matthew* 13:28).
+While people are asleep, [[L-ennemi-qui-seme-l-ivraie|a man]] sows weeds in [[Le-maitre-du-champ-aux-ivraies|someone else]]'s field. The master tells his servants: “*A man who is an* ekhthros *has done this*” (*Matthew* 13:28).
 
 (*ekhthros* / ἐχθρός) comes from *ekhthos*, hatred. The word works both ways: the one who is hated, and the one who hates. The Greeks distinguished him from the *polemios*, the opponent in war. The *ekhthros* could be ==a former friend== from whom one had grown apart.
 

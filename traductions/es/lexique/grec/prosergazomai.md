@@ -12,7 +12,7 @@
 
 El dinero ha trabajado. (*Prosergazomai* / προσεργάζομαι) es producir algo más con el propio trabajo: *ergazomai*, «trabajar», y *pros*, «además».
 
-Un hombre que se fue en busca de un reino había confiado a diez servidores una mina a cada uno, una suma de dinero, con la orden de hacerla rendir. Vuelve y los llama. El primero se adelanta: «*Señor, tu mina* prosērgasato *diez minas*» (*Lucas* 19:16). ==No dice «yo gané»: el sujeto del verbo es la mina.==
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Un hombre]] que se fue en busca de un reino había confiado a diez servidores una mina a cada uno, una suma de dinero, con la orden de hacerla rendir. Vuelve y los llama. [[Le-serviteur-aux-dix-mines|El primero]] se adelanta: «*Señor, tu mina* prosērgasato *diez minas*» (*Lucas* 19:16). ==No dice «yo gané»: el sujeto del verbo es la mina.==
 
 ## Cómo lo sabemos
 

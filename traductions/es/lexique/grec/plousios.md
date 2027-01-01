@@ -13,7 +13,7 @@ Dos hombres en una misma ciudad, «*uno rico y otro pobre*»: así empieza la hi
 
 ### Gente con la que uno se cruza
 
-*Lucas* tiene once de los veintiocho usos. Está el hombre vestido de púrpura (*Lucas* 16:19), y [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]], jefe de los recaudadores de impuestos, «*y él era* plousios» (*Lucas* 19:2). Hay también una advertencia de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*¡ay de ustedes, los* plousioi, *porque ya tienen su consuelo!*» (*Lucas* 6:24).
+*Lucas* tiene once de los veintiocho usos. Está [[Le-riche-a-la-porte-d-ʾElʿazar|el hombre vestido de púrpura]] (*Lucas* 16:19), y [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]], jefe de los recaudadores de impuestos, «*y él era* plousios» (*Lucas* 19:2). Hay también una advertencia de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*¡ay de ustedes, los* plousioi, *porque ya tienen su consuelo!*» (*Lucas* 6:24).
 
 [[Yosef-de-Harimataia|Yōséf de Harimathaia]], también discípulo, es igualmente un «*hombre* plousios» (*Mateo* 27:57). La palabra describe una situación. Por sí sola no juzga.
 

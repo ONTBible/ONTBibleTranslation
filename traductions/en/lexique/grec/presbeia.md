@@ -9,11 +9,11 @@
 
 ## What the word says
 
-A king marches against another with ten thousand men. The one facing him has twenty thousand. If he cannot hold out, “*while the other is still far off, he sends a* presbeia *and asks for what leads to* **shālōm**” (*Luke* 14:32). The (*presbeia* / πρεσβεία) is this group of men who set out to speak in someone else's name: an embassy.
+[[Le-roi-qui-compte-ses-soldats|A king]] marches against another with ten thousand men. [[L-autre-roi-aux-vingt-mille-hommes|The one facing him]] has twenty thousand. If he cannot hold out, “*while the other is still far off, he sends a* presbeia *and asks for what leads to* **shālōm**” (*Luke* 14:32). The (*presbeia* / πρεσβεία) is this group of men who set out to speak in someone else's name: an embassy.
 
 In Greek, the same noun also says age, seniority, and rank. It comes from the verb *presbeuō*, which means both ==to be the eldest and to be on an embassy==.
 
-The other use is also in a parable of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. A man of good birth leaves to receive a kingship. His fellow citizens hate him and send a *presbeia* after him to say: “*We do not want this man to reign over us*” (*Luke* 19:14).
+The other use is also in a parable of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[L-homme-bien-ne-qui-va-chercher-un-royaume|A man of good birth]] leaves to receive a kingship. His fellow citizens hate him and send a *presbeia* after him to say: “*We do not want this man to reign over us*” (*Luke* 19:14).
 
 ## How we know this
 

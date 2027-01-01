@@ -10,7 +10,7 @@
 
 ### El hombre que habla solo
 
-La tierra de un rico ha dado mucho. «*Y* dielogizeto *consigo mismo, diciendo: ¿Qué haré, pues no tengo dónde recoger mis frutos?*» (*Lucas* 12:17). El verbo (*dialogizomai* / διαλογίζομαι) dice primero que uno hace cuentas, luego que calcula, que le da vueltas a una pregunta en la cabeza.
+La tierra de [[Le-riche-aux-greniers|un rico]] ha dado mucho. «*Y* dielogizeto *consigo mismo, diciendo: ¿Qué haré, pues no tengo dónde recoger mis frutos?*» (*Lucas* 12:17). El verbo (*dialogizomai* / διαλογίζομαι) dice primero que uno hace cuentas, luego que calcula, que le da vueltas a una pregunta en la cabeza.
 
 ### Contar y pensar
 

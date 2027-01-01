@@ -22,7 +22,7 @@ Las **řūaḥ** impuras piden entrar en ellos. Él lo permite, y la manada se l
 
 ### Al final del camino
 
-En una parábola, un hijo lo ha gastado todo, y llega el hambre. Un hombre del país lo manda «*al campo a cuidar* khoirous» (*Lucas* 15:15). Él quisiera llenarse el estómago con las vainas que comen los animales, «*y nadie le daba*» (15:16).
+En una parábola, [[Le-fils-qui-part-au-loin|un hijo]] lo ha gastado todo, y llega el hambre. [[Le-citoyen-du-pays-lointain|Un hombre del país]] lo manda «*al campo a cuidar* khoirous» (*Lucas* 15:15). Él quisiera llenarse el estómago con las vainas que comen los animales, «*y nadie le daba*» (15:16).
 
 Un dicho pone también a estos animales cerca de los perros: «*no echen sus perlas delante de los* khoirōn» (*Mateo* 7:6). Las pisotearían.
 

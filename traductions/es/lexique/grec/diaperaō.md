@@ -14,7 +14,7 @@ Cinco de los seis usos son travesías en barco. Cuatro se hacen en el mar de [[G
 
 ### El paso imposible
 
-El sexto uso no tiene barca. [[ʾAvraham|ʾAvřāhām]] le habla al rico atormentado: hay un gran abismo fijado, «*para que los que quieran pasar de aquí hacia ustedes no puedan, ni de allá* diaperōsin *hacia nosotros*» (*Lucas* 16:26).
+El sexto uso no tiene barca. [[ʾAvraham|ʾAvřāhām]] le habla al [[Le-riche-a-la-porte-d-ʾElʿazar|rico atormentado]]: hay un gran abismo fijado, «*para que los que quieran pasar de aquí hacia ustedes no puedan, ni de allá* diaperōsin *hacia nosotros*» (*Lucas* 16:26).
 
 ## Cómo lo sabemos
 

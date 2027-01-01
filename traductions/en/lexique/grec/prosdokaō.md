@@ -23,7 +23,7 @@ From his prison, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] has [[Yeshuaʿ-de-
 
 ### The day
 
-In a parable, the master of the bad servant will come “*on a day when he does not* prosdoka” (*Matthew* 24:50). The second letter of [[Kefaʾ|Kéfāʾ]] describes the opposite attitude: “prosdokōntas *and hastening the coming of the day* of **ʾĔlohīm**” (*2 Peter* 3:12).
+In a parable, the master of the [[Le-serviteur-sage-ou-mauvais|bad servant]] will come “*on a day when he does not* prosdoka” (*Matthew* 24:50). The second letter of [[Kefaʾ|Kéfāʾ]] describes the opposite attitude: “prosdokōntas *and hastening the coming of the day* of **ʾĔlohīm**” (*2 Peter* 3:12).
 
 ## How we know this
 

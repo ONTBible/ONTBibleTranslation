@@ -21,7 +21,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, conoce los dos sentid
 
 Hay que añadir el relato de [[Yitsḥaq|Yitsḥāq]] atado sobre la leña. El hebreo le repite allí tres veces a [[ʾAvraham|ʾAvřāhām]] «*tu hijo, tu único*» (*Génesis* 22:2, 22:12, 22:16). El griego pone cada vez *agapētos*.
 
-¿Recuerda a aquel hijo la voz que suena sobre el agua? Muchos lo piensan. El texto no lo dice. Una parábola, en todo caso, reúne los dos sentidos. El dueño de una viña mandó a sus servidores, y los golpearon o los mataron. «*Todavía le quedaba uno, un hijo* agapētos. *Lo envió el último*» (*Marcos* 12:6).
+¿Recuerda a aquel hijo la voz que suena sobre el agua? Muchos lo piensan. El texto no lo dice. Una parábola, en todo caso, reúne los dos sentidos. [[Le-maitre-de-la-vigne-louee|El dueño de una viña]] mandó a sus servidores, y los golpearon o los mataron. «*Todavía le quedaba uno, un hijo* agapētos. *Lo envió el último*» (*Marcos* 12:6).
 
 ### El nombre que se dan unos a otros
 

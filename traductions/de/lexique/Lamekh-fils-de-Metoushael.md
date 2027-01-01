@@ -18,7 +18,7 @@ Er ist der Erste, von dem der Text sagt, dass er ==zwei **nāshīm**== nimmt (*G
 
 Und das Folgende spricht. Das erste Lied des Korpus hatte der **ʾĀdām** vor seiner **ʾishshāh** gesagt: Knochen von meinen Knochen (*Genesis* 2:23). Auch dieser hier wendet sich an **nāshīm**, und das ist es, was er singt (*Genesis* 4:23-24):
 
-> „*Denn ich habe* [[L-homme-tue-par-Lamekh|einen]] **ʾīsh** *getötet für meine Wunde, und einen jungen Mann für meine Strieme.*“
+> „*Denn ich habe* [[L-homme-tue-par-Lamekh|einen]] **ʾīsh** *getötet für meine Wunde, und* [[Le-jeune-homme-tue-par-Lamekh|einen jungen Mann]] *für meine Strieme.*“
 > „*Denn [[Qayin]] wird siebenmal gerächt werden, und ==Lèmèkh== siebenundsiebzigmal.*“
 
 Man muss ermessen, was er da tut. **YHWH** hatte ein Zeichen auf seinen Vorfahren gesetzt — einen ==Schutz==, damit der, der ihn finden würde, ihn nicht erschlägt, und die siebenfache Rache war die Garantie dafür (*Genesis* 4:15). Das war eine Tat von **YHWH**, empfangen von einem Verbannten, der um nichts gebeten hatte.

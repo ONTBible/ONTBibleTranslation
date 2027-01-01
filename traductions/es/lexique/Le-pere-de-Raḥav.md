@@ -2,7 +2,7 @@
 
 ## Su hija habla por él
 
-Dos hombres enviados por [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] están escondidos en el techo de [[Raḥav|Řāḥāv]], en [[Yeriḥo|Yəřīḥō]]. Ella les pide que juren por **YHWH**: «*hagan, también ustedes,* **ḥèsèd** *con la casa de mi padre*» (*Josué* 2:12). El **ḥèsèd** es la fidelidad hacia aquellos con quienes se está vinculado.
+[[Les-deux-espions-de-Yeriḥo|Dos hombres]] enviados por [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] están escondidos en el techo de [[Raḥav|Řāḥāv]], en [[Yeriḥo|Yəřīḥō]]. Ella les pide que juren por **YHWH**: «*hagan, también ustedes,* **ḥèsèd** *con la casa de mi padre*» (*Josué* 2:12). El **ḥèsèd** es la fidelidad hacia aquellos con quienes se está vinculado.
 
 Luego dice a quién hay que perdonarle la vida: «*Dejarán vivir a mi padre, a mi madre, a mis hermanos, a mis hermanas y a todos los suyos*» (*Josué* 2:13). Su padre va primero. El relato no dice dónde se encuentra él esa noche, ni si sabe lo que hace su hija.
 

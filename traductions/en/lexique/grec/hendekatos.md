@@ -9,7 +9,7 @@
 
 ## What the word says
 
-The working day is almost over. The owner of a vineyard goes out one more time and finds men standing there with no work. It is “*around the* hendekatēn” (*Matthew* 20:6), the eleventh hour: (*hendekatos* / ἑνδέκατος) means “eleventh”. The parable itself tells you how late that is: these men worked for only one hour (*Matthew* 20:12). In the evening, “*they each received a denarius*” (*Matthew* 20:9), as much as the men who had started in the morning.
+The working day is almost over. [[Le-maitre-de-la-vigne-aux-ouvriers|The owner of a vineyard]] goes out one more time and finds men standing there with no work. It is “*around the* hendekatēn” (*Matthew* 20:6), the eleventh hour: (*hendekatos* / ἑνδέκατος) means “eleventh”. The parable itself tells you how late that is: these men worked for only one hour (*Matthew* 20:12). In the evening, “*they each received a denarius*” (*Matthew* 20:9), as much as the men who had started in the morning.
 
 This is where English gets “at the eleventh hour”, meaning at the last possible moment.
 

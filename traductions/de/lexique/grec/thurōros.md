@@ -13,7 +13,7 @@
 
 Jemand bewacht die *thura*, die Tür. Das ist der (*thurōros* / θυρωρός). Das Wort verbindet die Tür mit einem alten Namen für den Wächter. Für einen Mann und für eine Frau lautet es gleich.
 
-In einem Gleichnis geht ein Herr auf Reisen. Jedem seiner Sklaven gibt er seine Arbeit, „*und dem* thurōrō *befahl er, wach zu bleiben*“ (*Markus* 13:34). In einem anderen öffnet der Wächter des Geheges dem Hirten der Schafe (*Johannes* 10:3).
+In einem Gleichnis geht [[L-homme-parti-en-voyage|ein Herr]] auf Reisen. Jedem seiner Sklaven gibt er seine Arbeit, „*und dem* thurōrō *befahl er, wach zu bleiben*“ (*Markus* 13:34). In einem anderen öffnet [[Le-portier-de-l-enclos|der Wächter des Geheges]] dem Hirten der Schafe (*Johannes* 10:3).
 
 Beim **kohén gādōl** ist es eine Frau. [[Kefaʾ|Kéfāʾ]] ist draußen geblieben, nahe der Tür. Ein anderer Jünger, den der **kohén gādōl** kennt, „*sprach mit der* thurōrō *und führte* [[Kefaʾ|Kéfāʾ]] *hinein*“ (*Johannes* 18:16). Sie ist es auch, die ihn sofort fragt, ob nicht auch er zu den Jüngern dieses Mannes gehört. Er antwortet: „*Ich nicht*“ (*Johannes* 18:17).
 

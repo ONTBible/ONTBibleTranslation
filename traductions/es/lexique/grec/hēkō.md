@@ -10,13 +10,13 @@
 
 ### Ya está ahí
 
-«*Tu hermano* hēkei», le dice un servidor al hijo mayor, que vuelve del campo (*Lucas* 15:27). No viene de camino: ha llegado, está en casa. (*hēkō* / ἥκω) tiene forma de presente y sentido de cosa hecha. ==Es «he venido, y aquí estoy».==
+«*Tu hermano* hēkei», le dice [[Le-serviteur-qui-parle-au-fils-aine|un servidor]] al [[Le-fils-aine-qui-ne-veut-pas-entrer|hijo mayor]], que vuelve del campo (*Lucas* 15:27). No viene de camino: ha llegado, está en casa. (*hēkō* / ἥκω) tiene forma de presente y sentido de cosa hecha. ==Es «he venido, y aquí estoy».==
 
 Al español le hacen falta dos verbos, «venir» y «estar». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice de una multitud a la que ya no le queda nada que comer: «*algunos de ellos* hēkasin *de lejos*» (*Marcos* 8:3). Hicieron el camino, y ahí están.
 
 ### La hora también
 
-Un momento puede *hēkein*. A su madre, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le responde: «*todavía no* hēkei *mi hora*» (*Juan* 2:4). En futuro, el verbo anuncia lo que un día estará ahí. «*Muchos* hēxousin *del oriente y del occidente*» para recostarse a la mesa con [[ʾAvraham|ʾAvřāhām]] (*Mateo* 8:11). El amo del servidor «hēxei *un día en que no se lo espera*» (*Lucas* 12:46).
+Un momento puede *hēkein*. A su madre, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le responde: «*todavía no* hēkei *mi hora*» (*Juan* 2:4). En futuro, el verbo anuncia lo que un día estará ahí. «*Muchos* hēxousin *del oriente y del occidente*» para recostarse a la mesa con [[ʾAvraham|ʾAvřāhām]] (*Mateo* 8:11). El amo del [[Le-serviteur-sage-ou-mauvais|servidor]] «hēxei *un día en que no se lo espera*» (*Lucas* 12:46).
 
 ### El hebreo que hay debajo
 

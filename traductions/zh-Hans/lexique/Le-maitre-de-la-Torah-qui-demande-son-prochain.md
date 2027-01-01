@@ -10,7 +10,7 @@
 
 他想表明自己有理，就问：“*那么，谁是我的邻人？*”（*路加福音* 10:29）。
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）讲了一件事。从 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）到 [[Yeriḥo|Yəřīḥō]]（耶哩¯豁¯）的路上，强盗把一个人打得半死，丢下就走。一个 **kohén**（科亥恩）经过，然后是一个 [[Lewi|Léwī]]（莱威¯）族的人。他们看见了他，都继续往前走。一个 [[Shomron|Shoməřōn]]（硕默啰¯恩）人停下来，照料他，还替他付了钱。而那地方的人和 [[Ioudaioi|Yəhūdīm]]（耶胡¯迪¯姆）本来是不来往的（*约翰福音* 4:9）。
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）讲了一件事。从 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）到 [[Yeriḥo|Yəřīḥō]]（耶哩¯豁¯）的路上，强盗把[[L-homme-blesse-sur-la-route-de-Yeriḥo|一个人]]打得半死，丢下就走。一个 **kohén**（科亥恩）[[Le-kohen-qui-passe-de-l-autre-cote|经过]]，然后是[[Le-Lewi-qui-passe-de-l-autre-cote|一个]] [[Lewi|Léwī]]（莱威¯）族的人。他们看见了他，都继续往前走。[[Le-Samaritain-qui-s-arrete|一个]] [[Shomron|Shoməřōn]]（硕默啰¯恩）人停下来，照料他，还替他付了钱。而那地方的人和 [[Ioudaioi|Yəhūdīm]]（耶胡¯迪¯姆）本来是不来往的（*约翰福音* 4:9）。
 
 ## 他自己说出了答案
 

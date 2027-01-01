@@ -15,7 +15,7 @@
 
 ### Vier Farben
 
-Vier Siegel gehen auf, vier Pferde kommen heraus. Das erste ist weiß, und sein Reiter hält einen Bogen (*Offenbarung* 6:2). Das zweite ist rot wie Feuer, und ihm wird gegeben, der **ʾèřèts** den **shālōm** zu nehmen (*Offenbarung* 6:4). Das dritte ist schwarz; sein Reiter hat eine Waage in der Hand (*Offenbarung* 6:5). Das letzte ist *khlōros*, blassgrün, und der darauf sitzt, heißt der Tod (*Offenbarung* 6:8).
+Vier Siegel gehen auf, vier Pferde kommen heraus. Das erste ist weiß, und [[Le-cavalier-au-cheval-blanc|sein Reiter]] hält einen Bogen (*Offenbarung* 6:2). Das zweite ist rot wie Feuer, und [[Le-cavalier-au-cheval-roux|ihm]] wird gegeben, der **ʾèřèts** den **shālōm** zu nehmen (*Offenbarung* 6:4). Das dritte ist schwarz; [[Le-cavalier-au-cheval-noir|sein Reiter]] hat eine Waage in der Hand (*Offenbarung* 6:5). Das letzte ist *khlōros*, blassgrün, und [[Le-cavalier-au-cheval-verdatre|der darauf sitzt]], heißt der Tod (*Offenbarung* 6:8).
 
 Später erscheint im offenen **shāmayim** noch ein weißes Pferd. Sein Reiter „*richtet und kämpft mit* **tsədāqāh**“ (*Offenbarung* 19:11).
 

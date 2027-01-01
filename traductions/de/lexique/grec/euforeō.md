@@ -10,7 +10,7 @@
 
 Ein Boden, der viel hergibt, ein Weinstock voller Trauben: Für sie gibt es das Verb (*euforeō* / εὐφορέω), „gut tragen“. Die Griechen sagten es auch von einem Schiff, das gute Fahrt macht.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] beginnt so ein Gleichnis: „*Das Land eines reichen Menschen* euforēsen“ (*Lukas* 12:16). ==Das Subjekt des Verbs ist das Land, nicht der Mann.== Er selbst fragt sich, wohin mit so vielen Früchten, und er plant, seine Scheunen abzureißen und größere zu bauen.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] beginnt so ein Gleichnis: „*Das Land eines reichen Menschen* euforēsen“ (*Lukas* 12:16). ==Das Subjekt des Verbs ist das Land, nicht [[Le-riche-aux-greniers|der Mann]].== Er selbst fragt sich, wohin mit so vielen Früchten, und er plant, seine Scheunen abzureißen und größere zu bauen.
 
 ## Woher wir das wissen
 

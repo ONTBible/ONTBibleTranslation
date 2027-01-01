@@ -10,7 +10,7 @@
 
 Das Wort (*metōpon* / μέτωπον) meint die Stirn, beim Menschen wie beim Pferd. Wörtlich ist es der Raum zwischen den Augen. Die Griechen sprachen auch vom *metōpon* einer Mauer oder eines Heeres in Schlachtreihe.
 
-Alle acht Stellen stehen in der *Offenbarung*. Dort tragen die Stirnen ein Siegel, ein Zeichen oder einen Namen. Die Knechte von **ʾĔlohīm** bekommen ein Siegel darauf (*Offenbarung* 7:3). Ein Tier lässt allen ein Zeichen machen, „*auf ihre rechte Hand oder auf ihren* metōpon“ (*Offenbarung* 13:16). Am Ende „*wird sein Name auf ihren* metōpōn *sein*“ (*Offenbarung* 22:4). ==Die Stirn zeigt, zu wem jemand gehört.==
+Alle acht Stellen stehen in der *Offenbarung*. Dort tragen die Stirnen ein Siegel, ein Zeichen oder einen Namen. Die Knechte von **ʾĔlohīm** bekommen ein Siegel darauf (*Offenbarung* 7:3). [[Le-faux-prophete-de-la-bete|Ein Tier]] lässt allen ein Zeichen machen, „*auf ihre rechte Hand oder auf ihren* metōpon“ (*Offenbarung* 13:16). Am Ende „*wird sein Name auf ihren* metōpōn *sein*“ (*Offenbarung* 22:4). ==Die Stirn zeigt, zu wem jemand gehört.==
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet das Wort achtmal, jedes Mal für das hebräische *métsaḥ*. Da ist die Stirn von [[Golyat|Golyāth]], in die der Stein eindringt (*1. Samuel* 17:49), und die von [[ʾAharon|ʾAhăřon]], wenn er vor **YHWH** tritt (*Exodus* 28:38).
 

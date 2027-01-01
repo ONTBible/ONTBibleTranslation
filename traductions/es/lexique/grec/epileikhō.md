@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Un pobre cubierto de llagas está echado ante el portón de un rico. Querría comer lo que cae de la mesa. «*Y hasta los perros venían y le* epeleikhon *las llagas*» (*Lucas* 16:21).
+Un pobre cubierto de llagas está echado ante el portón de [[Le-riche-a-la-porte-d-ʾElʿazar|un rico]]. Querría comer lo que cae de la mesa. «*Y hasta los perros venían y le* epeleikhon *las llagas*» (*Lucas* 16:21).
 
 El verbo (*epileikhō* / ἐπιλείχω) significa «lamer», con *epi*, «sobre», delante: la lengua pasa por la superficie. Está aquí en un tiempo del pasado que dura o se repite. Los perros volvían.
 

@@ -21,7 +21,7 @@ Der Tod kann genauso schnell kommen. [[Shappiraʾ|Shappīřāʾ]] fällt [[Kefa�
 
 ### Was nicht so schnell kommen wird
 
-Einmal steht das Wort für eine Erwartung, die enttäuscht wird. [[Yerushalayim|Yəřūshālayim]] ist nahe, und die Leute meinen, „*die Königsherrschaft* von **ʾĔlohīm** *werde* parakhrēma *erscheinen*“ (*Lukas* 19:11). Da erzählt ihnen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Geschichte eines Mannes, der in ein fernes Land aufbricht und wiederkommen soll.
+Einmal steht das Wort für eine Erwartung, die enttäuscht wird. [[Yerushalayim|Yəřūshālayim]] ist nahe, und die Leute meinen, „*die Königsherrschaft* von **ʾĔlohīm** *werde* parakhrēma *erscheinen*“ (*Lukas* 19:11). Da erzählt ihnen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Geschichte [[L-homme-bien-ne-qui-va-chercher-un-royaume|eines Mannes]], der in ein fernes Land aufbricht und wiederkommen soll.
 
 ## Woher wir das wissen
 

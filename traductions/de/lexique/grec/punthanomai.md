@@ -11,7 +11,7 @@
 
 ### Fragen, um zu wissen
 
-Ein Mann kommt vom Feld nach Hause. Er hört Musik und Tanz. Er ruft einen Knecht „*und fragte ihn, was das wohl sei*“ (*Lukas* 15:26). Das Verb ist (*punthanomai* / πυνθάνομαι).
+[[Le-fils-aine-qui-ne-veut-pas-entrer|Ein Mann]] kommt vom Feld nach Hause. Er hört Musik und Tanz. Er ruft [[Le-serviteur-qui-parle-au-fils-aine|einen Knecht]] „*und fragte ihn, was das wohl sei*“ (*Lukas* 15:26). Das Verb ist (*punthanomai* / πυνθάνομαι).
 
 Im Griechischen umfasst es zwei Momente, für die das Deutsche meist zwei Verben nimmt: ==die Frage stellen und die Antwort bekommen==. Man kann es mit „sich erkundigen“ oder mit „erfahren“ übersetzen.
 

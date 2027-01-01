@@ -8,7 +8,7 @@
 
 ### The manager's charge
 
-A manager is about to lose his position. “*What shall I do, since my lord is taking the* oikonomian *away from me?*” (*Luke* 16:3). The (*oikonomia* / οἰκονομία) is first of all that: ==the running of a house==, entrusted to someone who will have to give an account. The Greeks stretched the word to the administration of a city, then to any well-ordered arrangement. Our “economy” comes from it.
+[[L-intendant-habile|A manager]] is about to lose his position. “*What shall I do, since my lord is taking the* oikonomian *away from me?*” (*Luke* 16:3). The (*oikonomia* / οἰκονομία) is first of all that: ==the running of a house==, entrusted to someone who will have to give an account. The Greeks stretched the word to the administration of a city, then to any well-ordered arrangement. Our “economy” comes from it.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] sees himself in this position. If he announces the good news without having chosen to, he says, “*it is an* oikonomian *that has been entrusted to me*” (*1 Corinthians* 9:17).
 

@@ -10,7 +10,7 @@ Er steht auf, um [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf die Probe zu stellen: �
 
 Er will zeigen, dass er im Recht ist. Er fragt: „*Und wer ist mein Nächster?*“ (*Lukas* 10:29).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt. Auf der Straße von [[Yerushalayim|Yəřūshālayim]] nach [[Yeriḥo|Yəřīḥō]] lassen Räuber einen Mann halb tot liegen. Ein **kohén** kommt vorbei, dann ein Mann aus [[Lewi|Léwī]]. Sie sehen ihn und gehen weiter. Ein Mann aus [[Shomron|Shoməřōn]] hält an, versorgt ihn und bezahlt für ihn. Dabei hatten die Leute von dort und die [[Ioudaioi|Yəhūdīm]] keinen Umgang miteinander (*Johannes* 4:9).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt. Auf der Straße von [[Yerushalayim|Yəřūshālayim]] nach [[Yeriḥo|Yəřīḥō]] lassen Räuber [[L-homme-blesse-sur-la-route-de-Yeriḥo|einen Mann]] halb tot liegen. Ein **kohén** [[Le-kohen-qui-passe-de-l-autre-cote|kommt vorbei]], dann [[Le-Lewi-qui-passe-de-l-autre-cote|ein Mann]] aus [[Lewi|Léwī]]. Sie sehen ihn und gehen weiter. [[Le-Samaritain-qui-s-arrete|Ein Mann]] aus [[Shomron|Shoməřōn]] hält an, versorgt ihn und bezahlt für ihn. Dabei hatten die Leute von dort und die [[Ioudaioi|Yəhūdīm]] keinen Umgang miteinander (*Johannes* 4:9).
 
 ## Er antwortet selbst
 

@@ -18,7 +18,7 @@ Das Hebräische macht es genauso. In der Septuaginta, der griechischen Übersetz
 
 „*Schaut auf die* peteina *des* **shāmayim**: *Sie säen nicht, sie ernten nicht, sie sammeln nicht in Scheunen, und euer Vater* […] *ernährt sie*“ (*Matthäus* 6:26). In einem anderen Wort haben sie einen Unterschlupf, und der Menschensohn hat nichts, wohin er den Kopf legen kann (*Matthäus* 8:20).
 
-Willkommen sind sie nicht immer. Als der Sämann vorübergeht, fällt ein Teil der Körner an den Wegrand, „*und die* peteina *kamen und fraßen ihn*“ (*Markus* 4:4).
+Willkommen sind sie nicht immer. Als [[Le-semeur|der Sämann]] vorübergeht, fällt ein Teil der Körner an den Wegrand, „*und die* peteina *kamen und fraßen ihn*“ (*Markus* 4:4).
 
 ### Ein Teil des Lebendigen
 

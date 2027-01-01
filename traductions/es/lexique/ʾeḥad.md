@@ -10,7 +10,7 @@
 
 ## Uno
 
-Es el número uno. El hebreo lo usa 970 veces, y casi siempre sin misterio: un día, un hombre, una ciudad. La ley pide dos o tres testigos, y no «*la boca de un* ʾèḥād *testigo*» (Deuteronomio 17:6). Un pobre no tiene más que «*una* ʾaḥath *ovejita*» (2 Samuel 12:3; *ʾaḥath* es el femenino).
+Es el número uno. El hebreo lo usa 970 veces, y casi siempre sin misterio: un día, un hombre, una ciudad. La ley pide dos o tres testigos, y no «*la boca de un* ʾèḥād *testigo*» (Deuteronomio 17:6). [[Le-pauvre-de-Natan|Un pobre]] no tiene más que «*una* ʾaḥath *ovejita*» (2 Samuel 12:3; *ʾaḥath* es el femenino).
 
 Así que la palabra puede decir «uno solo». Pero tiene también un uso más sorprendente, y por él la ONT la conserva en hebreo.
 

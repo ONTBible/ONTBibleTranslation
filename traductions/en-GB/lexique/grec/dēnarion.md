@@ -17,13 +17,13 @@ The one that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks to see bears a portrait and
 
 ### A day's work
 
-==A parable says what it could pay for.== The owner of a vineyard hires workers at dawn, “*having agreed with the workers on a* dēnarion *for the day*” (*Matthew* 20:2).
+==A parable says what it could pay for.== [[Le-maitre-de-la-vigne-aux-ouvriers|The owner of a vineyard]] hires workers at dawn, “*having agreed with the workers on a* dēnarion *for the day*” (*Matthew* 20:2).
 
-The other sums can be read from there. [[Filippos-l-un-des-Douze|Filippos]] works out that two hundred *dēnaria* of bread would not be enough for the crowd (*John* 6:7). The perfume poured on [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] would have sold for more than three hundred (*Mark* 14:5). One servant chokes another over a hundred *dēnaria*, when his own debt of ten thousand talents has just been wiped out (*Matthew* 18:28).
+The other sums can be read from there. [[Filippos-l-un-des-Douze|Filippos]] works out that two hundred *dēnaria* of bread would not be enough for the crowd (*John* 6:7). The perfume poured on [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] would have sold for more than three hundred (*Mark* 14:5). [[Le-serviteur-sans-pitie|One servant]] chokes [[Le-compagnon-qui-doit-cent-deniers|another]] over a hundred *dēnaria*, when his own debt of ten thousand talents has just been wiped out (*Matthew* 18:28).
 
 ### The price of wheat
 
-In *Revelation*, a rider on a black horse holds a pair of scales, and a voice announces: “*A measure of wheat for a* dēnarion, *and three measures of barley for a* dēnarion” (*Revelation* 6:6). The measure is a *khoinix*. In the parable of the vineyard, a *dēnarion* paid for the day.
+In *Revelation*, [[Le-cavalier-au-cheval-noir|a rider]] on a black horse holds a pair of scales, and a voice announces: “*A measure of wheat for a* dēnarion, *and three measures of barley for a* dēnarion” (*Revelation* 6:6). The measure is a *khoinix*. In the parable of the vineyard, a *dēnarion* paid for the day.
 
 ## How we know this
 

@@ -13,7 +13,7 @@ A dolphin swims underneath and lifts. A Greek author says it with (*hupolambanō
 
 You can also take someone into your care. Some brothers have set out without accepting anything from the **gōyim**: “*so we ourselves ought to* hupolambanein *such men*” (*3 John* 1:8).
 
-And you can take up what someone has just said. A man asks: “*And who is my neighbor?*” [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers, *hupolabōn*, with the story of the man who fell into the hands of robbers (*Luke* 10:30). The Septuagint, the Greek translation of the Hebrew Bible, nearly always uses it this way, for (*ʿānāh* / עָנָה | *hupolambanō* / ὑπολαμβάνω), “to answer”: 24 of the 26 uses compared. *Job*, the book of long answers, is full of it.
+And you can take up what someone has just said. A man asks: “*And who is my neighbor?*” [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers, *hupolabōn*, with the story of [[L-homme-blesse-sur-la-route-de-Yeriḥo|the man who fell into the hands of robbers]] (*Luke* 10:30). The Septuagint, the Greek translation of the Hebrew Bible, nearly always uses it this way, for (*ʿānāh* / עָנָה | *hupolambanō* / ὑπολαμβάνω), “to answer”: 24 of the 26 uses compared. *Job*, the book of long answers, is full of it.
 
 And to take an idea as true is to suppose: “*these people are not drunk, as you* hupolambanete” (*Acts of the Apostles* 2:15).
 

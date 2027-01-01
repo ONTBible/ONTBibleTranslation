@@ -8,7 +8,7 @@
 
 ### Was keine Wahl lässt
 
-Ein Mann entschuldigt sich, dass er nicht zum Festmahl kommt: „*Ich habe ein Feld gekauft und habe die* anankē, *hinauszugehen und es anzusehen*“ (*Lukas* 14:18). Die (*anankē* / ἀνάγκη) ist die Macht, die zwingt. Hier beruft sich der Mann etwas schnell auf sie. Anderswo drückt sie wirklich: „*Eine* anankē *ist mir auferlegt*“, sagt [[Shaʾul-de-Tarsos|Shāʾūl]] von der Botschaft, die er trägt (*1. Korinther* 9:16).
+[[L-invite-qui-a-achete-un-champ|Ein Mann]] entschuldigt sich, dass er nicht zum Festmahl kommt: „*Ich habe ein Feld gekauft und habe die* anankē, *hinauszugehen und es anzusehen*“ (*Lukas* 14:18). Die (*anankē* / ἀνάγκη) ist die Macht, die zwingt. Hier beruft sich der Mann etwas schnell auf sie. Anderswo drückt sie wirklich: „*Eine* anankē *ist mir auferlegt*“, sagt [[Shaʾul-de-Tarsos|Shāʾūl]] von der Botschaft, die er trägt (*1. Korinther* 9:16).
 
 Bei den Griechen reicht das Wort weit. Es benennt die Gesetze der Natur und das Schicksal, und die Dichter machen eine Gestalt daraus. Es bezeichnet auch den Zwang, den ein Herr ausübt, bis hin zur Folter.
 

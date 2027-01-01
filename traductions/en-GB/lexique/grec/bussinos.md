@@ -13,9 +13,9 @@ Made of fine linen, woven from the fibre called *bussos*: that is the meaning of
 
 ### The women who wear it
 
-The five uses are in *Revelation*, and ==two women are dressed in it==. The first is [[Bavel|Bāvèl]], “*the great city, she who was dressed in* bussinon, *in purple and scarlet*” (*Revelation* 18:16). The cloth is also in the cargo that her merchants no longer sell (*Revelation* 18:12).
+The five uses are in *Revelation*, and ==two women are dressed in it==. The [[La-grande-prostituee|first]] is [[Bavel|Bāvèl]], “*the great city, she who was dressed in* bussinon, *in purple and scarlet*” (*Revelation* 18:16). The cloth is also in the cargo that her merchants no longer sell (*Revelation* 18:12).
 
-The second is the lamb's wife: “*it was given to her to dress in* bussinon*, shining and pure*” (*Revelation* 19:8). The verse says what this cloth is: the just acts of the **qədōshīm**. The armies of the **shāmayim** wear it too, in white, on white horses (*Revelation* 19:14).
+The [[L-epouse-de-l-agneau|second]] is the lamb's wife: “*it was given to her to dress in* bussinon*, shining and pure*” (*Revelation* 19:8). The verse says what this cloth is: the just acts of the **qədōshīm**. The armies of the **shāmayim** wear it too, in white, on white horses (*Revelation* 19:14).
 
 ## How we know this
 

@@ -8,7 +8,7 @@
 
 ### Falta, y se le busca
 
-Un niño de doce años no está en la caravana de regreso. Sus padres lo encuentran en el Templo, y su madre le dice: «*tu padre y yo, angustiados, te* ezētoumen» (*Lucas* 2:48). (*Zēteō* / ζητέω) es buscar: a una persona, un objeto, un fruto en una higuera. Un mercader *zēteō* perlas hermosas (*Mateo* 13:45).
+Un niño de doce años no está en la caravana de regreso. Sus padres lo encuentran en el Templo, y su madre le dice: «*tu padre y yo, angustiados, te* ezētoumen» (*Lucas* 2:48). (*Zēteō* / ζητέω) es buscar: a una persona, un objeto, un fruto en una higuera. [[Le-marchand-de-perles|Un mercader]] *zēteō* perlas hermosas (*Mateo* 13:45).
 
 Los griegos lo emplean también para el cazador que sigue a una liebre, para el juez que investiga, para el filósofo que examina una cuestión.
 

@@ -13,7 +13,7 @@ A mouthful of dry wine, and your mouth puckers. The Greeks call this wine (*aust
 
 Our “austere” comes from it, but it makes us think of a life without pleasures. Here, it is about accounts to be settled.
 
-In a parable, a servant brings back to his master the money he was given, which he has kept in a cloth. He explains himself: “*I was afraid of you, for you are a man who is* austēros*: you take what you did not put down and you reap what you did not sow*” (*Luke* 19:21).
+In a parable, [[Le-serviteur-a-la-mine-dans-un-linge|a servant]] brings back to [[L-homme-bien-ne-qui-va-chercher-un-royaume|his master]] the money he was given, which he has kept in a cloth. He explains himself: “*I was afraid of you, for you are a man who is* austēros*: you take what you did not put down and you reap what you did not sow*” (*Luke* 19:21).
 
 The master takes up the word just as it is: “*You knew that I am a man who is* austēros” (*Luke* 19:22). He judges the servant on his own words, and asks him why the money was not put to work.
 

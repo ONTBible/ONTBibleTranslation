@@ -16,7 +16,7 @@ Very early on, the shepherd lent his name to the ruler. Homer calls King Agamemn
 
 ### The one the sheep belong to
 
-In front of the crowds, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is moved: they are “*like sheep that have no* poimena” (*Matthew* 9:36). Elsewhere he takes the name for himself: “*I am the good* poimēn. *The good* poimēn *gives his* **nèfèsh** *for the sheep*” (*John* 10:11). Across from him he sets the man who is paid to keep watch. The sheep are not his; he sees the wolf coming, and he runs away (10:12).
+In front of the crowds, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is moved: they are “*like sheep that have no* poimena” (*Matthew* 9:36). Elsewhere he takes the name for himself: “*I am the good* poimēn. *The good* poimēn *gives his* **nèfèsh** *for the sheep*” (*John* 10:11). Across from him he sets [[Le-mercenaire-qui-fuit-le-loup|the man who is paid to keep watch]]. The sheep are not his; he sees the wolf coming, and he runs away (10:12).
 
 ### A charge
 

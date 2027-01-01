@@ -24,7 +24,7 @@ In the 9th century BCE, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** of [[Mo
 
 ## Where it is found
 
-It is recognized in the ruins of Maʿin, about six kilometres southwest of Madaba. The village has kept the name.
+It is recognized in the ruins of Maʿin, about six kilometres southwest of [[Medevaʾ|Madaba]]. The village has kept the name.
 
 ## How we know this
 

@@ -12,7 +12,7 @@
 
 ## Zwei Tage auf See
 
-In [[Troas|Trōas]] sieht [[Shaʾul-de-Tarsos|Shāʾūl]] nachts in einer Vision einen Mann, der ihn ruft: „*Komm herüber nach* [[Makedonia|Makedonia]]*, komm uns zu Hilfe*“ (*Apostelgeschichte* 16:9). Er geht mit seinen Gefährten an Bord. Das Schiff fährt geradewegs zur Insel Samothrakē, „*und am nächsten Tag nach Neapolis*“ (16:11).
+In [[Troas|Trōas]] sieht [[Shaʾul-de-Tarsos|Shāʾūl]] nachts in einer Vision [[Le-Makedon-vu-en-vision|einen Mann]], der ihn ruft: „*Komm herüber nach* [[Makedonia|Makedonia]]*, komm uns zu Hilfe*“ (*Apostelgeschichte* 16:9). Er geht mit seinen Gefährten an Bord. Das Schiff fährt geradewegs zur Insel Samothrakē, „*und am nächsten Tag nach Neapolis*“ (16:11).
 
 ==Hier setzt [[Shaʾul-de-Tarsos|Shāʾūl]] den Fuß auf europäischen Boden, zum ersten Mal in dieser Erzählung.== Sonst berichtet die Erzählung von dort nichts. [[Shaʾul-de-Tarsos|Shāʾūl]] macht sich auf den Weg nach [[Filippoi|Filippoi]], etwa fünfzehn Kilometer entfernt, auf der anderen Seite eines Bergrückens.
 

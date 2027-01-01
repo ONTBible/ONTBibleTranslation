@@ -2,7 +2,7 @@
 
 ## Zwei Kinder gegen eine Schuld
 
-[[Le-mari-mort-de-la-veuve-aux-jarres|Ihr Mann]] gehörte zur Gruppe der **nəvīʾīm**, dieser Männer, die das Wort von **YHWH** tragen. Er ist tot. Sie schreit zu [[ʾElishaʿ|ʾĔlīshāʿ]]: „[[Le-creancier-de-la-veuve-aux-jarres|Der Gläubiger]] *ist gekommen, um meine beiden Kinder zu nehmen und sie zu seinen Sklaven zu machen*“ (*2. Könige* 4:1). Der Text gibt weder ihren Namen noch den ihres Mannes an.
+[[Le-mari-mort-de-la-veuve-aux-jarres|Ihr Mann]] gehörte zur Gruppe der **nəvīʾīm**, dieser Männer, die das Wort von **YHWH** tragen. Er ist tot. Sie schreit zu [[ʾElishaʿ|ʾĔlīshāʿ]]: „[[Le-creancier-de-la-veuve-aux-jarres|Der Gläubiger]] *ist gekommen, um* [[Les-deux-fils-de-la-veuve-aux-jarres|meine beiden Kinder]] *zu nehmen und sie zu seinen Sklaven zu machen*“ (*2. Könige* 4:1). Der Text gibt weder ihren Namen noch den ihres Mannes an.
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] fragt sie, was sie im Haus hat. „*Deine Dienerin hat gar nichts im Haus, nur einen Krug Öl*“ (*2. Könige* 4:2).
 

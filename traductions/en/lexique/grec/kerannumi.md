@@ -15,7 +15,7 @@ Before drinking, the Greeks poured water into the wine. The verb for this is (*k
 
 ### The cup of anger
 
-The three uses are in Revelation. Whoever worships the beast will drink the wine of the fury of **ʾĔlohīm**, “kekerasmenou *unmixed in the cup of his anger*” (*Revelation* 14:10). Word for word, this wine is “mixed unmixed”. It has been poured, it is ready to drink, and no one has put any water in it.
+The three uses are in Revelation. Whoever worships [[Le-huitieme-roi-de-la-vision|the beast]] will drink the wine of the fury of **ʾĔlohīm**, “kekerasmenou *unmixed in the cup of his anger*” (*Revelation* 14:10). Word for word, this wine is “mixed unmixed”. It has been poured, it is ready to drink, and no one has put any water in it.
 
 Then a voice speaks of the city that the book calls [[Bavel|Bāvèl]]: “*in the cup in which she* ekerasen, kerasate *double for her*” (*Revelation* 18:6).
 

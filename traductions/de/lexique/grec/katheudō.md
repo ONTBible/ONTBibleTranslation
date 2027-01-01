@@ -10,7 +10,7 @@
 
 ### Schlafen
 
-Im Sturm schlagen die Wellen über das Boot, „*er aber* ekatheuden“ (*Matthäus* 8:24). (*katheudō* / καθεύδω) heißt sich hinlegen und schlafen. Im Gleichnis von der Saat kann ein Mensch ruhig „*schlafen und aufstehen, Nacht und Tag*“: Das Korn wächst, und er weiß nicht, wie (*Markus* 4:27).
+Im Sturm schlagen die Wellen über das Boot, „*er aber* ekatheuden“ (*Matthäus* 8:24). (*katheudō* / καθεύδω) heißt sich hinlegen und schlafen. Im Gleichnis von der Saat kann [[L-homme-qui-seme-et-qui-dort|ein Mensch]] ruhig „*schlafen und aufstehen, Nacht und Tag*“: Das Korn wächst, und er weiß nicht, wie (*Markus* 4:27).
 
 ### Im Hebräischen: sich hinlegen
 

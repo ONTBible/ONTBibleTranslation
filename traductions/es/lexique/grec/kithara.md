@@ -17,7 +17,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, pone esta palabra sob
 
 ### En las visiones
 
-Tres de los cuatro usos están en el *Apocalipsis*. Los ancianos caen ante el cordero, «*cada uno con una* kithara» (*Apocalipsis* 5:8), y empieza un canto nuevo. Más adelante, los que vencieron a la bestia están de pie sobre un mar de vidrio con «kitharas *de* **ʾĔlohīm**» (*Apocalipsis* 15:2).
+Tres de los cuatro usos están en el *Apocalipsis*. Los ancianos caen ante el cordero, «*cada uno con una* kithara» (*Apocalipsis* 5:8), y empieza un canto nuevo. Más adelante, los que vencieron a [[Le-huitieme-roi-de-la-vision|la bestia]] están de pie sobre un mar de vidrio con «kitharas *de* **ʾĔlohīm**» (*Apocalipsis* 15:2).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], por su parte, pone el instrumento de ejemplo: si sus sonidos no se distinguen, nadie reconoce la melodía (*1 Corintios* 14:7).
 

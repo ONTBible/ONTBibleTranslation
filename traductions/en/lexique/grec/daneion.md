@@ -10,7 +10,7 @@
 
 A sum that you have received and will have to give back: (*daneion* / δάνειον), the loan.
 
-In the parable, a servant owes his king ten thousand talents. He throws himself at his feet and asks for time. What he gets is something else entirely: the master, moved with compassion, “*released him and canceled his* daneion” (*Matthew* 18:27).
+In the parable, [[Le-serviteur-sans-pitie|a servant]] owes [[Le-roi-qui-regle-ses-comptes|his king]] ten thousand talents. He throws himself at his feet and asks for time. What he gets is something else entirely: the master, moved with compassion, “*released him and canceled his* daneion” (*Matthew* 18:27).
 
 Translations usually say “debt”, and that works. The Greek adds a shade of meaning: ==this money had been lent==. Later, when the master recalls what he canceled, he uses another word, *ofeilē*, what is owed (*Matthew* 18:32).
 

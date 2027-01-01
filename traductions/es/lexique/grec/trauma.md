@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre de [[Shomron|Shoməřōn]] se acerca a un herido: «*le vendó los* traumata, *echándoles aceite y vino*» (*Lucas* 10:34). El (*trauma* / τραῦμα) es la llaga, la herida hecha en el cuerpo. Aquí se ve, se cura y se venda.
+[[Le-Samaritain-qui-s-arrete|Un hombre]] de [[Shomron|Shoməřōn]] se acerca a [[L-homme-blesse-sur-la-route-de-Yeriḥo|un herido]]: «*le vendó los* traumata, *echándoles aceite y vino*» (*Lucas* 10:34). El (*trauma* / τραῦμα) es la llaga, la herida hecha en el cuerpo. Aquí se ve, se cura y se venda.
 
 El griego extiende la palabra a otros daños: la avería de un barco, o el golpe duro de una derrota en la guerra. En español, «traumatismo» es de la misma familia. «Trauma» también, pero hoy hace pensar antes en una herida que no se ve.
 

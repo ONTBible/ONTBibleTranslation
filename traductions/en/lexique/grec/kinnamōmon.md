@@ -12,7 +12,7 @@ A fragrant spice: (*kinnamōmon* / κιννάμωμον), cinnamon. One dictiona
 
 The Septuagint, the Greek translation of the Hebrew Bible, puts *kinnamōmon* in the garden of *Song of Songs* (*Song of Songs* 4:14).
 
-In *Revelation*, it opens the next part of a long list, the cargo that no one buys from the great city anymore: “*and* kinnamōmon, *and amomum, and perfumes, and myrrh*” (*Revelation* 18:13). The list ends with human **nèfèsh**.
+In *Revelation*, it opens the next part of a long list, the cargo that no one buys from [[La-grande-prostituee|the great city]] anymore: “*and* kinnamōmon, *and amomum, and perfumes, and myrrh*” (*Revelation* 18:13). The list ends with human **nèfèsh**.
 
 ## How we know this
 

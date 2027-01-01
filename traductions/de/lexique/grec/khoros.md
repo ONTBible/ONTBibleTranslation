@@ -14,7 +14,7 @@ Aus einem Haus kommt Musik, und man tanzt in der Gruppe. Der (*khoros* / χορ�
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entsprechen acht von zwölf verglichenen Stellen zwei verwandten Wörtern, *māḥōl* und (*məḥolāh* / מְחֹלָה | *khoros* / χορός), „der Tanz“. So ziehen nach dem Durchzug durch das Meer alle Frauen hinter [[Miryam-sœur-de-Mosheh|Miřyām]] her, mit Handtrommeln und Tänzen (*Exodus* 15:20).
 
-Im Gleichnis kommt der ältere Sohn vom Feld zurück. Nahe beim Haus „*hörte er Musik und* khorōn“ (*Lukas* 15:25). Er ruft einen Diener und fragt, was das ist.
+Im Gleichnis kommt [[Le-fils-aine-qui-ne-veut-pas-entrer|der ältere Sohn]] vom Feld zurück. Nahe beim Haus „*hörte er Musik und* khorōn“ (*Lukas* 15:25). Er ruft [[Le-serviteur-qui-parle-au-fils-aine|einen Diener]] und fragt, was das ist.
 
 ## Woher wir das wissen
 

@@ -12,7 +12,7 @@
 
 Un banquito bajo, delante de un asiento, para apoyar los pies: el (*hupopodion* / ὑποπόδιον), de *hupo*, «bajo», y *pous*, «el pie».
 
-Un solo versículo habla del mueble. En la asamblea se le ofrece un buen sitio al hombre bien vestido, y al pobre se le dice: «*siéntate allí, bajo mi* hupopodion» (*Santiago* 2:3).
+Un solo versículo habla del mueble. En la asamblea se le ofrece un buen sitio al [[L-homme-a-l-anneau-d-or|hombre bien vestido]], y al [[Le-pauvre-qu-on-laisse-debout|pobre]] se le dice: «*siéntate allí, bajo mi* hupopodion» (*Santiago* 2:3).
 
 En todos los demás lugares es el de un trono, y la palabra viene de la Escritura. El hebreo dice ahí *hădom*, «escabel». Cuatro veces se cita o se retoma el salmo: «*hasta que ponga a tus enemigos como* hupopodion *de tus pies*» (*Lucas* 20:43, según *Salmos* 110:1). Dos veces es la palabra de **YHWH** en [[Yeshaʿyahu|YəshaʿYāhū]]: «*El* **shāmayim** *es mi trono, y la* **ʾèřèts** *el* hupopodion *de mis pies*» (*Hechos de los Apóstoles* 7:49, según *Isaías* 66:1).
 

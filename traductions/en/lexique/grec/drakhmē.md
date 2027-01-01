@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A woman has ten silver coins. If she loses one of them, says [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], she lights a lamp, sweeps the house and “*searches carefully until she finds*” (*Luke* 15:8). Then she calls her friends and neighbors: “*Be glad with me, for I have found the* drakhmēn *that I had lost*” (*Luke* 15:9).
+[[La-femme-aux-dix-drachmes|A woman]] has ten silver coins. If she loses one of them, says [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], she lights a lamp, sweeps the house and “*searches carefully until she finds*” (*Luke* 15:8). Then she calls her friends and neighbors: “*Be glad with me, for I have found the* drakhmēn *that I had lost*” (*Luke* 15:9).
 
 The (*drakhmē* / δραχμή) is the silver coin of the Greeks. It is worth six obols, roughly the denarius of the Romans. The word appears only in these two verses.
 

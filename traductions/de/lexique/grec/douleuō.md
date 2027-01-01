@@ -10,7 +10,7 @@
 
 ### Jemandem gehören
 
-„*So viele Jahre schon* douleuō *ich dir, und nie habe ich dein Gebot übertreten*“ (*Lukas* 15:29). Der ältere Sohn spricht mit seinem Vater, und er wählt das Verb des Sklaven. (*douleuō* / δουλεύω) kommt von *doulos*. Es beschreibt weniger eine Aufgabe als ==eine Zugehörigkeit==: Man gehört einem Herrn und tut, was er will.
+„*So viele Jahre schon* douleuō *ich dir, und nie habe ich dein Gebot übertreten*“ (*Lukas* 15:29). [[Le-fils-aine-qui-ne-veut-pas-entrer|Der ältere Sohn]] spricht mit [[Le-pere-des-deux-fils|seinem Vater]], und er wählt das Verb des Sklaven. (*douleuō* / δουλεύω) kommt von *doulos*. Es beschreibt weniger eine Aufgabe als ==eine Zugehörigkeit==: Man gehört einem Herrn und tut, was er will.
 
 Daraus folgt, was [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] für unmöglich erklärt: „*Niemand kann zwei Herren* douleuein […]. *Ihr könnt nicht* **ʾĔlohīm** douleuein *und dem* mamōna“, dem Geld (*Matthäus* 6:24).
 

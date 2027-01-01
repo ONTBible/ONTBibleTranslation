@@ -20,7 +20,7 @@ Ein Mann sieht einen Splitter im Auge seines Bruders. Den Balken in seinem eigen
 
 ### Der Spiegel
 
-Man kann auch genau hinsehen und nichts behalten. Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] spricht von einem Mann, der sein Gesicht in einem Spiegel *katanoei*: „*Er hat sich betrachtet, er ist weggegangen, und sofort hat er vergessen, wie er aussah*“ (*Jakobus* 1:24).
+Man kann auch genau hinsehen und nichts behalten. Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] spricht von [[L-homme-au-miroir|einem Mann]], der sein Gesicht in einem Spiegel *katanoei*: „*Er hat sich betrachtet, er ist weggegangen, und sofort hat er vergessen, wie er aussah*“ (*Jakobus* 1:24).
 
 Und der Blick kann sich auf die anderen richten: „katanoōmen *einander, um uns zur Liebe und zu schönen Werken anzuspornen*“ (*Hebräer* 10:24).
 

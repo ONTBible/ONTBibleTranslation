@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un siervo le debe a su rey «muriōn *talentos*» (*Mateo* 18:24). Promete devolverlo todo, y el rey le perdona la deuda. Afuera, agarra por el cuello a un compañero que le debe cien denarios (18:28).
+[[Le-serviteur-sans-pitie|Un siervo]] le debe a [[Le-roi-qui-regle-ses-comptes|su rey]] «muriōn *talentos*» (*Mateo* 18:24). Promete devolverlo todo, y el rey le perdona la deuda. Afuera, agarra por el cuello a [[Le-compagnon-qui-doit-cent-deniers|un compañero]] que le debe cien denarios (18:28).
 
 En plural, (*murioi* / μύριοι) es el número diez mil. En singular, el adjetivo significa «innumerable». Los dos sentidos se tocan: el número es redondo, y muy grande.
 

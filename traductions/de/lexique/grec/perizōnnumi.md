@@ -11,7 +11,7 @@
 
 Ein Koch bindet sich die Schürze um, ein Diener schnürt sein Gewand in der Taille fest: Gleich geht es an die Arbeit. (*perizōnnumi* / περιζώννυμι) setzt sich aus *peri*, „um … herum“, und *zōnnumi*, „gürten“, zusammen.
 
-Ein Herr sagt zu seinem Sklaven, der vom Feld kommt: „*Mach mir etwas zu essen, und,* perizōsamenos, *bediene mich*“ (*Lukas* 17:8). So ist es üblich. An anderer Stelle erzählt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] das Umgekehrte. Sklaven haben gewacht, bis ihr Herr zurückkam. ==Er ist es, der „*sich* perizōsetai“==, sie zu Tisch bittet und bedient (*Lukas* 12:37).
+Ein Herr sagt zu [[Le-serviteur-revenu-des-champs|seinem Sklaven]], der vom Feld kommt: „*Mach mir etwas zu essen, und,* perizōsamenos, *bediene mich*“ (*Lukas* 17:8). So ist es üblich. An anderer Stelle erzählt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] das Umgekehrte. Sklaven haben gewacht, bis ihr Herr zurückkam. ==Er ist es, der „*sich* perizōsetai“==, sie zu Tisch bittet und bedient (*Lukas* 12:37).
 
 Der Gürtel bereitet auch auf den Kampf vor. „*Steht also fest,* perizōsamenoi *um eure Hüften mit Wahrheit*“, sagt der Brief an die Epheser, bevor er den Panzer nennt (*Epheser* 6:14).
 

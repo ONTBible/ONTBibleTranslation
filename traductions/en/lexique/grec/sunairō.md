@@ -12,7 +12,7 @@
 
 A master sends for his servants, and what is owed gets settled. Greek then says (*sunairō* / συναίρω) *logon*: word for word, “to lift the account together”. *Airō* is to lift, and *sun*, “with”. The papyri use the same phrase for ==settling accounts== between two people.
 
-Only *Matthew* has this verb, three times, in two parables about money. “*The reign of the* **shāmayim** *has been compared to a king who wanted to* sunarai *the account with his servants*” (*Matthew* 18:23). He has hardly begun when a man is brought to him who owes ten thousand talents. In the other story, the master comes back “*after a long time*” and settles his accounts with those to whom he had entrusted his money (*Matthew* 25:19).
+Only *Matthew* has this verb, three times, in two parables about money. “*The reign of the* **shāmayim** *has been compared to a king who wanted to* sunarai *the account with his servants*” (*Matthew* 18:23). He has hardly begun when [[Le-serviteur-sans-pitie|a man]] is brought to him who owes ten thousand talents. In the other story, [[Le-maitre-des-talents|the master]] comes back “*after a long time*” and settles his accounts with those to whom he had entrusted his money (*Matthew* 25:19).
 
 The gesture of two people lifting is not lost elsewhere. The Septuagint, the Greek translation of the Hebrew Bible, takes this verb for an enemy's donkey, lying under its load, that you must help to its feet (*Exodus* 23:5).
 

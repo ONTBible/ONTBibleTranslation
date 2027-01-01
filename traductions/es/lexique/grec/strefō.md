@@ -19,7 +19,7 @@ La mayoría de las veces es alguien que se vuelve. En *Lucas*, los siete usos di
 
 ### Cambiar
 
-Lo que gira puede volverse otra cosa. La Septuaginta, la traducción griega de la Biblia hebrea, toma *strefō* nueve de las dieciséis veces para (*hāfakh* / הָפַךְ | *strefō* / στρέφω), «volcar». Es el verbo hebreo del agua del río convertida en sangre (*Éxodo* 7:17). El *Apocalipsis* retoma la imagen para dos testigos, que tienen poder sobre las aguas «*para* convertirlas *en sangre*» (*Apocalipsis* 11:6).
+Lo que gira puede volverse otra cosa. La Septuaginta, la traducción griega de la Biblia hebrea, toma *strefō* nueve de las dieciséis veces para (*hāfakh* / הָפַךְ | *strefō* / στρέφω), «volcar». Es el verbo hebreo del agua del río convertida en sangre (*Éxodo* 7:17). El *Apocalipsis* retoma la imagen para [[Les-deux-temoins-de-la-vision|dos testigos]], que tienen poder sobre las aguas «*para* convertirlas *en sangre*» (*Apocalipsis* 11:6).
 
 Uno puede volverse también por dentro. Los padres, en el desierto, «*se* volvieron *en sus* **lév** *hacia* [[Mitsrayim|Mitsřayim]]» (*Hechos de los Apóstoles* 7:39). Y [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les dice a los discípulos: «*si no se* vuelven *y no se hacen como los niños pequeños, no entrarán en el reinado de los* **shāmayim**» (*Mateo* 18:3).
 

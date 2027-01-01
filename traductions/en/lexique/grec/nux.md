@@ -14,7 +14,7 @@ Some shepherds spend the (*nux* / νύξ) outdoors, “*keeping the watches of t
 
 ### Three ways to say it
 
-The form of the word changes with what you want to say. *Nuktos*, “by night”, gives the setting: [[Yosef-epoux-de-Miryam|Yōséf]] takes the child and his mother *nuktos* and leaves for [[Mitsrayim|Mitsřayim]] (*Matthew* 2:14). *Nukti* points to one particular night: “*the* nux *when he was handed over*” (*1 Corinthians* 11:23). *Nukta* tells how long: in a parable, the sower sleeps and gets up “nukta *and day*”, and the seed grows without his knowing how (*Mark* 4:27).
+The form of the word changes with what you want to say. *Nuktos*, “by night”, gives the setting: [[Yosef-epoux-de-Miryam|Yōséf]] takes the child and his mother *nuktos* and leaves for [[Mitsrayim|Mitsřayim]] (*Matthew* 2:14). *Nukti* points to one particular night: “*the* nux *when he was handed over*” (*1 Corinthians* 11:23). *Nukta* tells how long: in a parable, [[L-homme-qui-seme-et-qui-dort|the sower]] sleeps and gets up “nukta *and day*”, and the seed grows without his knowing how (*Mark* 4:27).
 
 ### The Hebrew behind it
 

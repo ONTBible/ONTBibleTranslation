@@ -10,7 +10,7 @@
 
 ### The one who is dear
 
-The word is first of all an adjective: (*filos* / φίλος), “dear”, “loved”. From there comes the friend. A woman finds her lost coin and calls her *filas*, her women friends, and her neighbours (*Luke* 15:9). A commander of a hundred sends friends to speak for him (*Luke* 7:6).
+The word is first of all an adjective: (*filos* / φίλος), “dear”, “loved”. From there comes the friend. [[La-femme-aux-dix-drachmes|A woman]] finds her lost coin and calls her *filas*, her women friends, and her neighbours (*Luke* 15:9). A commander of a hundred sends friends to speak for him (*Luke* 7:6).
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it most often for (*řéaʿ* / רֵעַ | *filos* / φίλος), the companion, the neighbour: ten times out of forty. Eight other times, the Hebrew has *ʾohév*, “one who loves”. The three *řéaʿ* of [[ʾIyyov|ʾIyyōv]] each come from their own place to grieve with him (*Job* 2:11).
 

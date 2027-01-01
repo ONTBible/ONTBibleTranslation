@@ -17,7 +17,7 @@ Los filósofos le sacaron un sentido técnico. En Aristóteles, la *dunamis* es 
 
 ### Lo que la Septuaginta le hizo llevar
 
-En la Septuaginta, esta palabra corresponde 289 veces a una palabra hebrea, y la cuenta sorprende. Más de una vez de cada dos traduce *ḥayil* (חַיִל): el vigor, la tropa, la riqueza, el valor de un hombre. Casi una de cada tres, *tsāvāʾ* (צָבָא), el ejército formado. La **gəvūřāh** solo viene después, once veces.
+En la Septuaginta, esta palabra corresponde 289 veces a una palabra hebrea, y la cuenta sorprende. Más de una vez de cada dos traduce **ḥayil** (חַיִל): el vigor, la tropa, la riqueza, el valor de un hombre. Casi una de cada tres, *tsāvāʾ* (צָבָא), el ejército formado. La **gəvūřāh** solo viene después, once veces.
 
 El título divino lo muestra mejor que nada. *YHWH tsəvāʾōth* pasa al griego como *kurios tōn dunameōn*, *Salmos* 24:10 y 46:8. El griego tomó el sentido militar de su propia palabra, el de las tropas formadas. ==El hebreo no dice de qué ejército se trata==, y el griego tampoco lo dice: guarda la apertura, con otra palabra.
 
@@ -38,7 +38,7 @@ Una última cercanía se constata sin comentarla. Cuando [[Shaʾul-de-Tarsos|Sh�
 ## Cómo lo sabemos
 
 - ==El texto griego== de la *Bəřīth Ḥădāshāh*, leído en [la edición de la SBL](https://sblgnt.com/), 2010, y en el texto bizantino de Robinson y Pierpont. La palabra aparece 119 veces en la primera, 120 en el segundo; *Lucas* y *1 Corintios* son los que más la usan.
-- ==La Septuaginta==, la antigua traducción griega, según el alineamiento hebreo-griego del proyecto MACULA. *Dunamis* responde allí 147 veces a *ḥayil*, 88 a *tsāvāʾ*, once a **gəvūřāh**. Este alineamiento es automático: sirve para una cuenta de conjunto, no para un versículo solo. El versículo de *Qohèlèth* se lee en la edición de Brenton, [*Eclesiastés* 9:16](https://ebible.org/grcbrent/ECC09.htm).
+- ==La Septuaginta==, la antigua traducción griega, según el alineamiento hebreo-griego del proyecto MACULA. *Dunamis* responde allí 147 veces a **ḥayil**, 88 a *tsāvāʾ*, once a **gəvūřāh**. Este alineamiento es automático: sirve para una cuenta de conjunto, no para un versículo solo. El versículo de *Qohèlèth* se lee en la edición de Brenton, [*Eclesiastés* 9:16](https://ebible.org/grcbrent/ECC09.htm).
 - [Liddell, Scott y Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B4%CF%8D%CE%BD%CE%B1%CE%BC%CE%B9%CF%82), 1940, en la entrada δύναμις. La fuerza del cuerpo, el poder, las tropas, el valor de una moneda; y en Aristóteles la potencia, opuesta al acto.
 - [*Trésor de la langue française*, «miracle»](https://www.cnrtl.fr/etymologie/miracle), sobre la palabra francesa que quiere decir «milagro»: del latín *miraculum*, la cosa asombrosa.
 

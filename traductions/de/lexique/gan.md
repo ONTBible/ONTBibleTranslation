@@ -10,7 +10,7 @@ Denk an einen Kleingarten am Stadtrand: ringsum ein Zaun, ein Törchen, und jema
 
 *Gan* (*gan* / גַּן) kommt von *gānan*, ==bedecken, umgeben, schützen==. [[Yeshaʿyahu|Jesaja]] gebraucht dieses Verb für **YHWH** über [[Yerushalayim|Yəřūshālayim]]: Er wird es bedecken „*wie Vögel, die fliegen*“ (Jesaja 31:5).
 
-Ein *gan* ist also keine freie Natur. Er ist ==ein eingefasstes und behütetes Stück Land==. Es gibt ihn in allen Größen: als Gemüsegarten, den man mit dem Fuß bewässert (Deuteronomium 11:10), oder als Garten des Königs nahe der Stadtmauer (2. Könige 25:4). Im Hohelied genügt ein Bild: Die Geliebte ist „*ein verschlossener* gan“ (Hoheslied 4:12).
+Ein *gan* ist also keine freie Natur. Er ist ==ein eingefasstes und behütetes Stück Land==. Es gibt ihn in allen Größen: als Gemüsegarten, den man mit dem Fuß bewässert (Deuteronomium 11:10), oder als Garten des Königs nahe der Stadtmauer (2. Könige 25:4). Im Hohelied genügt ein Bild: [[La-Shulammit|Die Geliebte]] ist „*ein verschlossener* gan“ (Hoheslied 4:12).
 
 ## Der Garten von ʿÉdèn
 

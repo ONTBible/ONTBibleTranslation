@@ -11,7 +11,7 @@
 
 ### Tausend am Stück
 
-Ein König hat zehntausend Mann, und der andere König kommt mit zwanzigtausend. Der erste setzt sich vorher hin und fragt sich, ob er dem anderen standhalten kann (*Lukas* 14:31). Das Griechische sagt „zehn *khiliades*“: Die (*khilias* / χιλιάς) ist ==ein Paket von tausend==, ein Nomen, so wie bei uns „ein Dutzend“. Das Adjektiv *khilioi* dagegen hängt sich an das, was man zählt.
+[[Le-roi-qui-compte-ses-soldats|Ein König]] hat zehntausend Mann, und [[L-autre-roi-aux-vingt-mille-hommes|der andere König]] kommt mit zwanzigtausend. Der erste setzt sich vorher hin und fragt sich, ob er dem anderen standhalten kann (*Lukas* 14:31). Das Griechische sagt „zehn *khiliades*“: Die (*khilias* / χιλιάς) ist ==ein Paket von tausend==, ein Nomen, so wie bei uns „ein Dutzend“. Das Adjektiv *khilioi* dagegen hängt sich an das, was man zählt.
 
 ### Der *ʾèlèf*, eine Zahl und eine Sippe
 

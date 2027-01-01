@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A man plants a vineyard, puts a fence around it, “*and dug a* lēnon *in it*” (*Matthew* 21:33). The (*lēnos* / ληνός) is the vat where grapes are trodden. In Greek, it is first of all a shape: anything hollowed out like a trough: what cattle drink from, what dough is kneaded in, even a coffin.
+[[Le-maitre-de-la-vigne-louee|A man]] plants a vineyard, puts a fence around it, “*and dug a* lēnon *in it*” (*Matthew* 21:33). The (*lēnos* / ληνός) is the vat where grapes are trodden. In Greek, it is first of all a shape: anything hollowed out like a trough: what cattle drink from, what dough is kneaded in, even a coffin.
 
 The Septuagint, the Greek translation of the Hebrew Bible, offers only five uses that could be compared. Four times, the Hebrew has (*yèqèv* / יֶקֶב | *lēnos* / ληνός). That is not many, but it is also the word in the vineyard of *Isaiah* 5:2, where the vine grower hews out a *yèqèv*.
 

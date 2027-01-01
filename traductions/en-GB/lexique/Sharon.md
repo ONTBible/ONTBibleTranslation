@@ -20,7 +20,7 @@ It is a country of herds. [[Dawid|Dāwid]] has his oxen graze there, and he entr
 
 ## A flower
 
-In the *Song of Songs*, the young woman says: “*I am a flower of the Shāřōn, a lily of the valleys*” (*Song of Songs* 2:1). The Hebrew word is *ḥăvatstsèlèth*. Our Bibles have often put “rose”. It is more likely a flower that grows from a bulb, perhaps the narcissus, which covers the plain in its season.
+In the *Song of Songs*, [[La-Shulammit|the young woman]] says: “*I am a flower of the Shāřōn, a lily of the valleys*” (*Song of Songs* 2:1). The Hebrew word is *ḥăvatstsèlèth*. Our Bibles have often put “rose”. It is more likely a flower that grows from a bulb, perhaps the narcissus, which covers the plain in its season.
 
 ## When the plain changes
 

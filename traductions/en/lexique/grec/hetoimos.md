@@ -11,7 +11,7 @@
 
 ### The table is set
 
-The bulls have been slaughtered, the meal is waiting. A king sends for the guests invited to his son's wedding: “*everything is* hetoima, *come*” (*Matthew* 22:4). A thing is (*hetoimos* / ἕτοιμος) when it is there, within reach, and can be used at once. Greek says it of a meal, and also of ready money.
+The bulls have been slaughtered, the meal is waiting. [[Le-roi-des-noces|A king]] sends for the guests invited to [[Le-fils-du-roi-des-noces|his son]]'s wedding: “*everything is* hetoima, *come*” (*Matthew* 22:4). A thing is (*hetoimos* / ἕτοιμος) when it is there, within reach, and can be used at once. Greek says it of a meal, and also of ready money.
 
 A thing that is *hetoimos* is not necessarily finished. The upstairs room is “*large, furnished*, hetoimon” (*Mark* 14:15), and the disciples still have to prepare the *Pèsaḥ* in it.
 

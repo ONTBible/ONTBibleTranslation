@@ -12,7 +12,7 @@
 
 ### In Gesellschaft von
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] ist bei [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], und sie „*blieb etwa drei Monate* sun *ihr*“ (*Lukas* 1:56). (*sun* / σύν) bedeutet „mit“. Meistens steht es bei Menschen. Es kann auch Dinge verbinden: In einem Gleichnis sagt der Herr, er hätte sein Geld „sun *Zinsen*“ zurückbekommen (*Matthäus* 25:27).
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] ist bei [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], und sie „*blieb etwa drei Monate* sun *ihr*“ (*Lukas* 1:56). (*sun* / σύν) bedeutet „mit“. Meistens steht es bei Menschen. Es kann auch Dinge verbinden: In einem Gleichnis sagt [[Le-maitre-des-talents|der Herr]], er hätte sein Geld „sun *Zinsen*“ zurückbekommen (*Matthäus* 25:27).
 
 ### Auf derselben Seite
 

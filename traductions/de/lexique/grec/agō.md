@@ -10,7 +10,7 @@
 
 ### Ein Verletzter, den man mitnimmt
 
-Ein Mann aus [[Shomron|Shoməřōn]] findet am Straßenrand einen Verletzten. Er verbindet ihn, hebt ihn auf sein Tier, und „*er* ēgagen *ihn in ein Gasthaus*“ (*Lukas* 10:34). Das ist das Verb (*agō* / ἄγω): ==dafür sorgen, dass jemand mit einem mitgeht==. Man führt, man bringt her, man nimmt mit.
+[[Le-Samaritain-qui-s-arrete|Ein Mann]] aus [[Shomron|Shoməřōn]] findet am Straßenrand [[L-homme-blesse-sur-la-route-de-Yeriḥo|einen Verletzten]]. Er verbindet ihn, hebt ihn auf sein Tier, und „*er* ēgagen *ihn in ein Gasthaus*“ (*Lukas* 10:34). Das ist das Verb (*agō* / ἄγω): ==dafür sorgen, dass jemand mit einem mitgeht==. Man führt, man bringt her, man nimmt mit.
 
 Das Griechische hat ein anderes Verb, *ferō*, für das, was man trägt. Im Prinzip gehört *agō* zu den Lebewesen, die Füße haben, und *ferō* zu den Dingen. Im Deutschen „bringt“ man beide; wer den Unterschied hören will, sagt „führen“ und „tragen“.
 

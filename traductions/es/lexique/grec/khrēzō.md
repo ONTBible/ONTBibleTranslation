@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-En plena noche, un hombre va a casa de su amigo. Necesita tres panes, acaba de llegarle un viajero. El otro terminará por levantarse y «*le dará todo lo que* khrēzei» (*Lucas* 11:8). (*khrēzō* / χρῄζω) es que a uno le falte una cosa y la necesite. Entre los griegos, el que *khrēzei*, sin añadir nada más, es un pobre. El verbo puede significar también «desear».
+En plena noche, [[L-ami-qui-demande-trois-pains|un hombre]] va a casa de [[L-ami-deja-couche|su amigo]]. Necesita tres panes, acaba de llegarle [[L-ami-arrive-de-voyage|un viajero]]. El otro terminará por levantarse y «*le dará todo lo que* khrēzei» (*Lucas* 11:8). (*khrēzō* / χρῄζω) es que a uno le falte una cosa y la necesite. Entre los griegos, el que *khrēzei*, sin añadir nada más, es un pobre. El verbo puede significar también «desear».
 
 Comer, beber, vestirse: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pide que nadie se angustie por eso. «*El padre de ustedes que está en los* **shāmayim** *sabe que* khrēzete *todo eso*» (*Mateo* 6:32).
 

@@ -19,7 +19,7 @@ The road from [[Yeriḥo|Yəřīḥō]] to [[Yerushalayim|Yəřūshālayim]] sta
 
 The text uses it as a landmark. The boundary between [[Yehudah|Yəhūdāh]] and [[Binyamin|Binyāmin]] passes in front of it, near the stone of [[Bohan|Bohan]] (*Joshua* 15:6-7; 18:17).
 
-In the fourth century, visitors were shown an empty village there, with a garrison to protect travellers. At that time the name was explained by the blood of the travellers attacked there, which flowed so often. It is between these two cities that the story takes place of the man left half dead by the side of the road (*Luke* 10:30).
+In the fourth century, visitors were shown an empty village there, with a garrison to protect travellers. At that time the name was explained by the blood of the travellers attacked there, which flowed so often. It is between these two cities that the story takes place of [[L-homme-blesse-sur-la-route-de-Yeriḥo|the man left half dead]] by the side of the road (*Luke* 10:30).
 
 ## See also
 

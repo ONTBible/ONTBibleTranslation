@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-Un servidor rinde cuentas. Había recibido cinco talentos, trae diez. Su amo responde con una palabra: «Eu, *servidor bueno y digno de confianza*» (*Mateo* 25:21). Sola, (*eu* / εὖ) es una aprobación: «¡bien!».
+[[Le-serviteur-aux-cinq-talents|Un servidor]] rinde cuentas. Había recibido cinco talentos, trae diez. [[Le-maitre-des-talents|Su amo]] responde con una palabra: «Eu, *servidor bueno y digno de confianza*» (*Mateo* 25:21). Sola, (*eu* / εὖ) es una aprobación: «¡bien!».
 
 ### Hacer bien, irle bien a uno
 

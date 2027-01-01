@@ -25,7 +25,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat dieses
 
 Im Griechischen wie im Hebräischen kann das Wort auch jemanden meinen, eine Person. „*Bedrängnis und Angst über jede* psukhēn *eines Menschen, der das Böse tut*“ (*Römer* 2:9), also über jeden Einzelnen.
 
-Die *psukhē* ist auch das, was begehrt, erschrickt oder sich freut. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] sagt: „*Meine* psukhē *ruft aus, wie groß der Herr ist*“ (*Lukas* 1:46). Ein Reicher redet mit seiner eigenen und lädt sie ein, sich auszuruhen: „*Iss, trink, freu dich*“ (*Lukas* 12:19). Noch in derselben Nacht fordert man sie von ihm zurück. So wechselt das Wort innerhalb von zwei Versen vom Appetit zum Leben.
+Die *psukhē* ist auch das, was begehrt, erschrickt oder sich freut. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] sagt: „*Meine* psukhē *ruft aus, wie groß der Herr ist*“ (*Lukas* 1:46). [[Le-riche-aux-greniers|Ein Reicher]] redet mit seiner eigenen und lädt sie ein, sich auszuruhen: „*Iss, trink, freu dich*“ (*Lukas* 12:19). Noch in derselben Nacht fordert man sie von ihm zurück. So wechselt das Wort innerhalb von zwei Versen vom Appetit zum Leben.
 
 ### Sie hingeben
 

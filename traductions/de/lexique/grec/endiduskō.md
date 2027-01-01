@@ -11,7 +11,7 @@
 
 Zwei Männer werden in diesen Texten mit diesem Verb gekleidet, und beide tragen Purpur. (*endiduskō* / ἐνδιδύσκω) heißt, jemandem ein Kleidungsstück anziehen oder es selbst anziehen. Es ist eine längere Form von *enduō*, dem üblichen Verb.
 
-Der erste ist der Reiche im Gleichnis. Er „enedidusketo *in Purpur und feines Leinen und feierte jeden Tag glänzende Feste*“ (*Lukas* 16:19). Die Form des Verbs zeigt eine Gewohnheit, und dass er sich selbst kleidet.
+Der erste ist [[Le-riche-a-la-porte-d-ʾElʿazar|der Reiche im Gleichnis]]. Er „enedidusketo *in Purpur und feines Leinen und feierte jeden Tag glänzende Feste*“ (*Lukas* 16:19). Die Form des Verbs zeigt eine Gewohnheit, und dass er sich selbst kleidet.
 
 Der zweite bekommt den Purpur zum Spott. Die Soldaten haben [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in ihrer Gewalt: „*Sie* endiduskousin *ihn in Purpur und setzen ihm einen Dornenkranz auf, den sie geflochten haben*“ (*Markus* 15:17). Danach nehmen sie ihm den Purpur wieder ab und ziehen ihm seine eigenen Kleider an (*Markus* 15:20). Dort steht im Text das einfache Verb.
 

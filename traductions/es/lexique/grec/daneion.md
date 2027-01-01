@@ -10,7 +10,7 @@
 
 Una suma que uno ha recibido y que habrá que devolver: (*daneion* / δάνειον), el préstamo.
 
-En la parábola, un servidor le debe diez mil talentos a su rey. Se echa a sus pies y le pide tiempo. Obtiene otra cosa muy distinta: el señor, movido a compasión, «*lo soltó y le perdonó el* daneion» (*Mateo* 18:27).
+En la parábola, [[Le-serviteur-sans-pitie|un servidor]] le debe diez mil talentos a [[Le-roi-qui-regle-ses-comptes|su rey]]. Se echa a sus pies y le pide tiempo. Obtiene otra cosa muy distinta: el señor, movido a compasión, «*lo soltó y le perdonó el* daneion» (*Mateo* 18:27).
 
 Se suele traducir por «deuda», y está bien. El griego añade un matiz: ==ese dinero había sido prestado==. Más adelante, cuando el señor recuerda lo que perdonó, emplea otra palabra, *ofeilē*, lo que se debe (*Mateo* 18:32).
 

@@ -13,7 +13,7 @@ Una multitud grita, y su grito no es griego. (*hallēlouia* / ἁλληλουϊ�
 
 La Septuaginta, la traducción griega de la Biblia hebrea, ya había conservado el grito sin traducirlo, al comienzo de varios salmos y al final del último.
 
-Aquí solo está en el *Apocalipsis*, cuatro veces en seis versículos. La gran ciudad acaba de caer. Una multitud numerosa lo dice en el **shāmayim** (*Apocalipsis* 19:1), lo repite, y luego los veinticuatro ancianos y los cuatro vivientes se postran diciendo: «*Amén,* hallēlouia» (*Apocalipsis* 19:4). Las dos palabras van seguidas también al final de un salmo (*Salmos* 106:48).
+Aquí solo está en el *Apocalipsis*, cuatro veces en seis versículos. [[La-grande-prostituee|La gran ciudad]] acaba de caer. Una multitud numerosa lo dice en el **shāmayim** (*Apocalipsis* 19:1), lo repite, y luego los veinticuatro ancianos y los cuatro vivientes se postran diciendo: «*Amén,* hallēlouia» (*Apocalipsis* 19:4). Las dos palabras van seguidas también al final de un salmo (*Salmos* 106:48).
 
 ## Cómo lo sabemos
 

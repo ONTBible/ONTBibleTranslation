@@ -35,7 +35,7 @@ In der Bibel ist der Morgen oft die Stunde der Antworten.
 
 So lernt, wer leidet, auf ihn zu warten. „*Am Abend kehrt das Weinen ein; und am Morgen ein Freudenschrei*“ (*Psalmen* 30:6 (30:5)).
 
-In der zerstörten Stadt sagt ein Mann, der alles verloren hat, dass die **ḥèsèd** von **YHWH** nicht zu Ende ist: „*jeden Morgen neu*“ (*ḥădāshīm la-bəqāřīm*, *Klagelieder* 3:23). ==Noch ist nichts wieder aufgebaut. Aber es ist noch einmal hell geworden.==
+In der zerstörten Stadt erinnert sich [[Le-gever-des-Lamentations|ein Mann]], der alles verloren hat, an die **ḥèsèd** von **YHWH**. Sein Erbarmen ist nicht erschöpft, sagt er: „*jeden Morgen neu*“ (*ḥădāshīm la-bəqāřīm*, *Klagelieder* 3:23). ==Noch ist nichts wieder aufgebaut. Aber es ist noch einmal hell geworden.==
 
 ## Ein Hirte geht seine Tiere durch
 

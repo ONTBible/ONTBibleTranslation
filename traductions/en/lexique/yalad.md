@@ -22,7 +22,7 @@ The list does not tell of births. It follows a thread, from father to son, from 
 
 ## Born from this verb
 
-- *Yèlèd* (יֶלֶד), ==the child==, the one who has been born. Its first use is terrible: [[Lamekh-fils-de-Metoushael|Lèmèkh]] boasts of having killed “[[L-homme-tue-par-Lamekh|an]] **ʾīsh** *for my wound, and a yèlèd for my bruise*” (Genesis 4:23).
+- *Yèlèd* (יֶלֶד), ==the child==, the one who has been born. Its first use is terrible: [[Lamekh-fils-de-Metoushael|Lèmèkh]] boasts of having killed “[[L-homme-tue-par-Lamekh|an]] **ʾīsh** *for my wound, and* [[Le-jeune-homme-tue-par-Lamekh|a yèlèd]] *for my bruise*” (Genesis 4:23).
 - *Məyallèdèth*, ==the midwife==, the one who helps a child to be born. Two of them, in [[Mitsrayim|Mitsřayim]], disobey a king and let the boys live (Exodus 1:15-17).
 - *Tōlədōth* (תּוֹלְדוֹת), which many English Bibles call ==the generations==. It opens the great sections of Genesis. Even the heavens and the earth have theirs (Genesis 2:4). The sky has no grandchildren, of course: the word can mean what came of something.
 

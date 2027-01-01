@@ -6,7 +6,7 @@
 
 ## What the word says
 
-A steward is about to lose his position. He considers what is left to him: “*To dig, I do not have the strength;* epaitein, *I am ashamed to*” (*Luke* 16:3). The verb (*epaiteō* / ἐπαιτέω) is to beg.
+[[L-intendant-habile|A steward]] is about to lose his position. He considers what is left to him: “*To dig, I do not have the strength;* epaitein, *I am ashamed to*” (*Luke* 16:3). The verb (*epaiteō* / ἐπαιτέω) is to beg.
 
 It is made of *aiteō*, “to ask”, and *epi*, which adds. Among the Greeks, it first meant “to ask for something on top”, “to demand still more”. Then it was used for the person who holds out his hand every day in order to live.
 

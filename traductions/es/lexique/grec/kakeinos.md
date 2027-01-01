@@ -10,7 +10,7 @@
 
 ### Y a él
 
-El dueño de una viña envía a un servidor: lo golpean. Envía a otro, «kakeinon, *lo hirieron en la cabeza y lo ultrajaron*» (*Marcos* 12:4). Luego a otro, «kakeinon, *lo mataron*» (*Marcos* 12:5). La palabra retoma cada vez al que acaban de enviar.
+[[Le-maitre-de-la-vigne-louee|El dueño de una viña]] envía a [[Le-premier-serviteur-envoye-aux-vignerons|un servidor]]: lo golpean. Envía a [[Le-deuxieme-serviteur-envoye-aux-vignerons|otro]], «kakeinon, *lo hirieron en la cabeza y lo ultrajaron*» (*Marcos* 12:4). Luego a [[Le-troisieme-serviteur-envoye-aux-vignerons|otro]], «kakeinon, *lo mataron*» (*Marcos* 12:5). La palabra retoma cada vez al que acaban de enviar.
 
 (*kakeinos* / κἀκεῖνος) suelda *kai*, «y, también», y *ekeinos*, «aquel». *Ekeinos* señala a alguien a distancia: aquel de quien se hablaba, el que está al otro lado. La palabra cambia de forma según la persona o la cosa señalada, y según su papel en la frase.
 
@@ -22,7 +22,7 @@ Cuando *kai* quiere decir «también», la palabra pone a dos personas al mismo 
 
 ### La persona de enfrente
 
-En una parábola, un hombre va a casa de un amigo a medianoche a pedirle prestados tres panes. El relato pasa del uno al otro con esta sola palabra: «kakeinos, *desde dentro, respondería: No me causes molestias*» (*Lucas* 11:7).
+En una parábola, [[L-ami-qui-demande-trois-pains|un hombre]] va a casa de [[L-ami-deja-couche|un amigo]] a medianoche a pedirle prestados tres panes. El relato pasa del uno al otro con esta sola palabra: «kakeinos, *desde dentro, respondería: No me causes molestias*» (*Lucas* 11:7).
 
 ## Cómo lo sabemos
 

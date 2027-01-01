@@ -8,7 +8,7 @@
 
 ### Since, really
 
-A man goes to his friend's house in the middle of the night and asks for three loaves, “epeidē *a friend of mine has come to me from a journey, and I have nothing to serve him*” (*Luke* 11:6). The fact is there, and the request follows from it.
+[[L-ami-qui-demande-trois-pains|A man]] goes to [[L-ami-deja-couche|his friend]]'s house in the middle of the night and asks for three loaves, “epeidē *a friend of mine has come to me from a journey, and I have nothing to serve him*” (*Luke* 11:6). The fact is there, and the request follows from it.
 
 (*epeidē* / ἐπειδή) is the word *epei*, “since”, with *dē*, a small particle that adds emphasis. The two are so close that the editions of the text sometimes hesitate between them. *Epei* is the more common: 26 uses against 10.
 

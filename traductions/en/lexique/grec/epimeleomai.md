@@ -6,7 +6,7 @@
 
 ## What the word says
 
-A man of [[Shomron|Shoməřōn]] finds a wounded man on the road. He bandages his wounds, pours oil and wine on them, puts him on his own animal and brings him to an inn, “*and he* epemelēthē *of him*” (*Luke* 10:34). The next day, he gives the innkeeper two denarii with the same verb: “Epimelēthēti *of him*” (*Luke* 10:35). ==The care passes from one hand to another.==
+[[Le-Samaritain-qui-s-arrete|A man]] of [[Shomron|Shoməřōn]] finds [[L-homme-blesse-sur-la-route-de-Yeriḥo|a wounded man]] on the road. He bandages his wounds, pours oil and wine on them, puts him on his own animal and brings him to an inn, “*and he* epemelēthē *of him*” (*Luke* 10:34). The next day, he gives [[L-aubergiste|the innkeeper]] two denarii with the same verb: “Epimelēthēti *of him*” (*Luke* 10:35). ==The care passes from one hand to another.==
 
 The verb (*epimeleomai* / ἐπιμελέομαι) means “to take care”, and also “to be in charge”. The Greeks say it of a military command. The two meanings touch in the first letter to [[Timoteos|Timotheos]]. It speaks of the one who watches over a community: “*if someone does not know how to lead his own house, how* epimelēsetai *of a* **qāhāl** *of* **ʾĔlohīm**?” (*1 Timothy* 3:5).
 

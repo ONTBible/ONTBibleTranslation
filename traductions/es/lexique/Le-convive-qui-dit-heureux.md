@@ -8,7 +8,7 @@ Está a la mesa en casa de [[Le-chef-des-Farisaioi-qui-recoit-le-Shabbat|un jefe
 
 ## La historia que recibe como respuesta
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le cuenta una historia. Un hombre prepara una gran cena e invita a mucha gente. Cuando todo está listo, cada uno se excusa. Uno ha comprado un campo, otro cinco yuntas de bueyes, el tercero acaba de casarse. El dueño, enojado, hace venir a los pobres, a los lisiados, a los ciegos y a los cojos. Todavía queda sitio. Manda entonces a buscar gente por los caminos.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le cuenta una historia. [[L-homme-au-grand-repas|Un hombre]] prepara una gran cena e invita a mucha gente. Cuando todo está listo, cada uno se excusa. [[L-invite-qui-a-achete-un-champ|Uno]] ha comprado un campo, [[L-invite-qui-a-achete-des-boeufs|otro]] cinco yuntas de bueyes, [[L-invite-qui-vient-de-se-marier|el tercero]] acaba de casarse. El dueño, enojado, hace venir a los pobres, a los lisiados, a los ciegos y a los cojos. Todavía queda sitio. Manda entonces a buscar gente por los caminos.
 
 La historia termina así: «*Ninguno de esos hombres que habían sido invitados probará mi cena*» (*Lucas* 14:24). El comensal hablaba de los que comerán. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le respondió hablando de los que no vinieron. *Lucas* no dice qué entendió él.
 

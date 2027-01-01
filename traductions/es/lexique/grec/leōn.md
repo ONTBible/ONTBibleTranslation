@@ -14,7 +14,7 @@ Ruge, ronda, busca a quién devorar. Así pinta la primera carta de [[Kefaʾ|Ké
 
 ### El león de Yəhūdāh
 
-Un anciano anuncia la victoria del «leōn *de la tribu de* [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]» (*Apocalipsis* 5:5). El versículo siguiente muestra un cordero de pie. El título recuerda la palabra de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a su hijo: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] es «*un cachorro de león*» (*Génesis* 49:9).
+[[L-ancien-qui-explique-la-vision|Un anciano]] anuncia la victoria del «leōn *de la tribu de* [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]» (*Apocalipsis* 5:5). El versículo siguiente muestra un cordero de pie. El título recuerda la palabra de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a su hijo: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] es «*un cachorro de león*» (*Génesis* 49:9).
 
 El hebreo de ese versículo dice (*ʾařyéh* / אַרְיֵה | *leōn* / λέων). La Septuaginta, la traducción griega de la Biblia hebrea, tiene esa palabra o su forma corta bajo *leōn* en 59 de los 77 usos comparados. ==El hebreo tiene varios nombres para el león==: *kəfīř*, 13 veces, recibe la misma palabra griega.
 

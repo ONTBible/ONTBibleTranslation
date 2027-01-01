@@ -27,7 +27,7 @@ Not everyone believed it. In [[Korinthos]], some say “*that there is no rising
 
 ### Dead without being dead
 
-A man who is breathing can be *nekros*. “*My son here was* nekros, *and he has come back to life*”, says the father (*Luke* 15:24); the son had gone far away. To a disciple who wants to bury his father first, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers: “*Let the* nekrous *bury their* nekrous” (*Matthew* 8:22). The same word is used twice, and probably not in the same meaning.
+A man who is breathing can be *nekros*. “*My son here was* nekros, *and he has come back to life*”, says [[Le-pere-des-deux-fils|the father]] (*Luke* 15:24); [[Le-fils-qui-part-au-loin|the son]] had gone far away. To a disciple who wants to bury his father first, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers: “*Let the* nekrous *bury their* nekrous” (*Matthew* 8:22). The same word is used twice, and probably not in the same meaning.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] turns the image around: to be “nekrous *to the* **ḥattāʾth**, *but alive for* **ʾĔlohīm**” (*Romans* 6:11). A thing can be so too, when it no longer does anything: “*As the body without* **řūaḥ** *is* nekron, *so trust without acts is* nekra” (*James* 2:26).
 

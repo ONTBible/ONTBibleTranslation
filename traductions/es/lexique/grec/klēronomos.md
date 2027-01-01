@@ -11,7 +11,7 @@
 
 ### El hijo que ven venir
 
-Unos viñadores golpearon a los servidores del propietario. Él envía a su hijo. Entonces se dicen: «*Este es el* klēronomos*; matémoslo, para que la herencia sea nuestra*» (*Lucas* 20:14). El (*klēronomos* / κληρονόμος) es el heredero. La palabra reúne *klēros*, la parte, y un verbo que significa «poseer». Entre los griegos, suele ser el que ya tiene el bien en la mano. Aquí, es el que lo tendrá.
+Unos viñadores golpearon a los servidores del [[Le-maitre-de-la-vigne-louee|propietario]]. Él envía a [[Le-fils-du-maitre-de-la-vigne|su hijo]]. Entonces se dicen: «*Este es el* klēronomos*; matémoslo, para que la herencia sea nuestra*» (*Lucas* 20:14). El (*klēronomos* / κληρονόμος) es el heredero. La palabra reúne *klēros*, la parte, y un verbo que significa «poseer». Entre los griegos, suele ser el que ya tiene el bien en la mano. Aquí, es el que lo tendrá.
 
 ### Dueño de todo, y tratado como servidor
 

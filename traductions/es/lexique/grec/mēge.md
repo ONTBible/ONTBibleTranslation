@@ -12,7 +12,7 @@ Una frase pone una condición. La siguiente contempla lo contrario. Para pasar d
 
 Los enviados saludan a una casa: «*Si hay allí un hijo de* **shālōm**, *el* **shālōm** *de ustedes reposará sobre él; ei de* mēge, *volverá a ustedes*» (*Lucas* 10:6).
 
-Un viñador pide un año de plazo para una higuera sin fruto. «*Y si da fruto en adelante…*». La frase queda en el aire. Luego viene: «*ei de* mēge, *la cortarás*» (*Lucas* 13:9).
+[[Le-vigneron-du-figuier|Un viñador]] pide un año de plazo para una higuera sin fruto. «*Y si da fruto en adelante…*». La frase queda en el aire. Luego viene: «*ei de* mēge, *la cortarás*» (*Lucas* 13:9).
 
 Después de una prohibición, la fórmula anuncia lo que ocurre si no se le hace caso. Nadie echa vino nuevo en odres viejos; «*ei de* mēge, *el vino nuevo reventará los odres*» (*Lucas* 5:37).
 

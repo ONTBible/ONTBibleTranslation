@@ -8,7 +8,7 @@
 
 A crowd sits down in the grass, “*plot by plot, by hundreds and by* pentēkonta” (*Mark* 6:40). This is the number fifty: (*pentēkonta* / πεντήκοντα), built on *pente*, “five”.
 
-It also counts money and oil. In one parable, a man owes five hundred denarii, “*the other* pentēkonta” (*Luke* 7:41). In another, a debtor owes a hundred measures of oil. The steward tells him: “*Take your bill, sit down quickly, write* pentēkonta” (*Luke* 16:6).
+It also counts money and oil. In one parable, [[Le-debiteur-de-cinq-cents-deniers|a man]] owes five hundred denarii, “*the other* pentēkonta” (*Luke* 7:41). In another, [[Le-debiteur-d-huile|a debtor]] owes a hundred measures of oil. [[L-intendant-habile|The steward]] tells him: “*Take your bill, sit down quickly, write* pentēkonta” (*Luke* 16:6).
 
 Finally, it counts years. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is told: “*You are not yet* pentēkonta *years old, and you have seen* [[ʾAvraham|ʾAvřāhām]]?” (*John* 8:57). It looks like a round figure.
 

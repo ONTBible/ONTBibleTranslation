@@ -11,7 +11,7 @@
 
 «*Amigo*, khrēson *para mí tres panes*» (*Lucas* 11:5). Uno pide algo que necesita y que va a devolver: eso es (*kikhrēmi* / κίχρημι), prestar. El verbo es probablemente pariente de *khraomai*, «servirse de».
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les cuenta la escena a sus discípulos. Es medianoche. Un hombre va a casa de su amigo, porque otro amigo acaba de llegar de viaje y no tiene nada que servirle (*Lucas* 11:6). El que está acostado primero se niega a levantarse. Pero el otro insiste sin vergüenza, y conseguirá «*todo lo que necesita*» (*Lucas* 11:8).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les cuenta la escena a sus discípulos. Es medianoche. [[L-ami-qui-demande-trois-pains|Un hombre]] va a casa de [[L-ami-deja-couche|su amigo]], porque [[L-ami-arrive-de-voyage|otro amigo]] acaba de llegar de viaje y no tiene nada que servirle (*Lucas* 11:6). El que está acostado primero se niega a levantarse. Pero el otro insiste sin vergüenza, y conseguirá «*todo lo que necesita*» (*Lucas* 11:8).
 
 ## Cómo lo sabemos
 

@@ -11,7 +11,7 @@
 
 Zwei Ochsen unter einem Joch ziehen gemeinsam: Das ist ein (*zeugos* / ζεῦγος), ein Gespann. Das Wort kommt von dem Verb, das „anspannen“ bedeutet. Es ging auf den Wagen über, den die Tiere ziehen, und dann auf jedes Paar: zwei Vögel, die beiden Flügel einer Tür, ein Ehepaar.
 
-In einem Gleichnis entschuldigt sich ein Gast, dass er nicht zum Essen kommt: „*Ich habe fünf* zeugē *Ochsen gekauft und gehe jetzt, um sie auszuprobieren*“ (*Lukas* 14:19). Das sind zehn Tiere. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht hinter diesem Wort an acht von neun Stellen (*tsèmèd* / צֶמֶד | *zeugos* / ζεῦγος), „das Paar“. In Paaren zählt man auch die Ochsen von [[ʾElishaʿ|ʾĔlīshāʿ]], als er pflügt (*1. Könige* 19:19).
+In einem Gleichnis entschuldigt sich [[L-invite-qui-a-achete-des-boeufs|ein Gast]], dass er nicht zum Essen kommt: „*Ich habe fünf* zeugē *Ochsen gekauft und gehe jetzt, um sie auszuprobieren*“ (*Lukas* 14:19). Das sind zehn Tiere. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht hinter diesem Wort an acht von neun Stellen (*tsèmèd* / צֶמֶד | *zeugos* / ζεῦγος), „das Paar“. In Paaren zählt man auch die Ochsen von [[ʾElishaʿ|ʾĔlīshāʿ]], als er pflügt (*1. Könige* 19:19).
 
 Der andere *zeugos* ist winzig. Die Eltern von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gehen hinauf, um „*einen* zeugos *Turteltauben oder zwei junge Tauben*“ darzubringen (*Lukas* 2:24). Die *Tōřāh* sieht diese Vögel für die Mutter vor, die sich kein Lamm leisten kann (*Levitikus* 12:8).
 

@@ -21,7 +21,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, los 30 usos compar
 
 ### Siete, y luego dos
 
-Más de la mitad de los usos, 7 de 12, están en el *Apocalipsis*. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] se vuelve hacia una voz: «*vi siete* lukhnias *de oro*» (*Apocalipsis* 1:12). Aprende que son siete **qāhāl** (1:20). Al de [[Efesos]] se le advierte que la suya puede ser quitada de su lugar (2:5). Más adelante, a dos testigos se les llama «*los dos olivos y los dos* lukhniai», erguidos ante el Señor (*Apocalipsis* 11:4).
+Más de la mitad de los usos, 7 de 12, están en el *Apocalipsis*. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] se vuelve hacia una voz: «*vi siete* lukhnias *de oro*» (*Apocalipsis* 1:12). Aprende que son siete **qāhāl** (1:20). Al de [[Efesos]] se le advierte que la suya puede ser quitada de su lugar (2:5). Más adelante, a [[Les-deux-temoins-de-la-vision|dos testigos]] se les llama «*los dos olivos y los dos* lukhniai», erguidos ante el Señor (*Apocalipsis* 11:4).
 
 ## Cómo lo sabemos
 

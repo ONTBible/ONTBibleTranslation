@@ -30,7 +30,7 @@ Es esta segunda palabra la que se lee al comienzo. «**ʾĔlohīm** *vio la luz,
 
 Una mujer derrama un perfume muy caro, y la reprenden. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde: «*Déjenla* […] *Es una* kalon *obra la que ha hecho conmigo*» (*Marcos* 14:6). «Buena obra» es correcto, pero ahí se pierde la belleza del gesto.
 
-También dice de sí mismo: «*Yo soy el pastor* kalos» (*Juan* 10:11). Lo que sigue explica la palabra: ese pastor entrega su **nèfèsh** por las ovejas, y el asalariado huye cuando llega el lobo.
+También dice de sí mismo: «*Yo soy el pastor* kalos» (*Juan* 10:11). Lo que sigue explica la palabra: ese pastor entrega su **nèfèsh** por las ovejas, y [[Le-mercenaire-qui-fuit-le-loup|el asalariado]] huye cuando llega el lobo.
 
 Por último, *kalon estin*, «es bueno», sirve para juzgar una situación. [[Kefaʾ|Kéfāʾ]] exclama en la montaña: «*Rabbi, es* kalon *que estemos aquí*» (*Marcos* 9:5).
 

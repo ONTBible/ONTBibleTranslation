@@ -22,7 +22,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it for two words
 
 “*Beware of the* zumēs *of the* [[Farisaioi|Pəřūshīm]] *and the* [[Saddoukaioi]]”, says [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 16:6). The disciples have forgotten to bring bread, and they think that he is talking about that. Then they understand that he meant a teaching (*Matthew* 16:12). In [[Loukas|Lūqās]], a similar warning says what this *zumē* is: hypocrisy (*Luke* 12:1).
 
-==Outside the parable of the woman, the image is always that of something to beware of.== In the parable, it is the reign that is like it.
+==Outside the parable of [[La-femme-au-levain|the woman]], the image is always that of something to beware of.== In the parable, it is the reign that is like it.
 
 ## How we know this
 

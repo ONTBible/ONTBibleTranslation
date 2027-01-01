@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A man is going down to [[Yeriḥo|Yəřīḥō]]. He falls among robbers, “*who,* ekdusantes *this man and having beaten him, went off and left him half dead*” (*Luke* 10:30). The verb (*ekduō* / ἐκδύω) means to take someone's clothes off him. In another form, it says that you undress yourself.
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|A man]] is going down to [[Yeriḥo|Yəřīḥō]]. He falls among robbers, “*who,* ekdusantes *this man and having beaten him, went off and left him half dead*” (*Luke* 10:30). The verb (*ekduō* / ἐκδύω) means to take someone's clothes off him. In another form, it says that you undress yourself.
 
 Four times out of five, the one who is stripped did not want it. The soldiers do it twice to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: before putting the red cloak on him (*Matthew* 27:28), then to take it off him (*Matthew* 27:31). “*They* exedusan *him of the purple and put his own clothes back on him*”, says *Mark* 15:20.
 

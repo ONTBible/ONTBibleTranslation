@@ -8,7 +8,7 @@
 
 Hay dinero guardado en la casa, para más adelante. Está ahí, y no se toca. El griego dice que está (*apokeimai* / ἀπόκειμαι): puesto aparte, en reserva.
 
-Un servidor le devuelve a su amo la suma recibida: «*aquí está tu mina, que yo guardaba* apokeimenēn *en un paño*» (*Lucas* 19:20). La mina es una suma de dinero, y él no hizo nada con ella.
+[[Le-serviteur-a-la-mine-dans-un-linge|Un servidor]] le devuelve a [[L-homme-bien-ne-qui-va-chercher-un-royaume|su amo]] la suma recibida: «*aquí está tu mina, que yo guardaba* apokeimenēn *en un paño*» (*Lucas* 19:20). La mina es una suma de dinero, y él no hizo nada con ella.
 
 Lo que está en reserva puede estar prometido a alguien. Es la esperanza «apokeimenēn *para ustedes en los* **shāmayim**» (*Colosenses* 1:5). Es también, al final de la carrera: «*desde ahora* apokeitai *para mí la corona de la* **tsədāqāh**» (*2 Timoteo* 4:8).
 

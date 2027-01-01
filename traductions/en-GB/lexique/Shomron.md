@@ -33,7 +33,7 @@ Then the king of [[ʾAssur|ʾAshshūř]] comes up, besieges the city for three y
 
 The word has moved: it names the region, and a people whom those of [[Yehudah|Yəhūdāh]] do not go near. “How is it that you, ==who are from [[Yehudah|Yəhūdāh]]==, ask me for a drink, me, ==a woman of Shoməřōn==?” asks a woman at the well of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*John* 4:9). And she points to the mountain nearby: ==our fathers worshipped on this mountain==.
 
-The *Bəsōřōth* make this nearby stranger the one who acts. The man of Shoməřōn stops beside the wounded man whom others have walked around (*Luke* 10:33). Of ten men made **tāhōř**, only one comes back to fall at the feet of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — ==and he was from Shoməřōn== (*Luke* 17:16).
+The *Bəsōřōth* make this nearby stranger the one who acts. [[Le-Samaritain-qui-s-arrete|The man of Shoməřōn]] stops beside [[L-homme-blesse-sur-la-route-de-Yeriḥo|the wounded man]] whom others have walked around (*Luke* 10:33). Of ten men made **tāhōř**, only one comes back to fall at the feet of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — ==and he was from Shoməřōn== (*Luke* 17:16).
 
 Then the *Gəvūřōth* put it on the road: in [[Yerushalayim|Yəřūshālayim]], in all [[Yehudah|Yəhūdāh]] ==and in Shoməřōn==, to the end of the earth (*Acts of the Apostles* 1:8). The word is received there, and [[Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] go down to it (*Acts of the Apostles* 8:14).
 

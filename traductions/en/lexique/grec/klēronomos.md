@@ -11,7 +11,7 @@
 
 ### The son they see coming
 
-Some vine growers have beaten the owner's servants. He sends his son. Then they say to one another: “*This is the* klēronomos*; let us kill him, so that the inheritance may be ours*” (*Luke* 20:14). The (*klēronomos* / κληρονόμος) is the heir. The word joins *klēros*, the share, and a verb that means “to possess”. Among the Greeks, it is often the one who already has the property in hand. Here, it is the one who is going to have it.
+Some vine growers have beaten [[Le-maitre-de-la-vigne-louee|the owner]]'s servants. He sends [[Le-fils-du-maitre-de-la-vigne|his son]]. Then they say to one another: “*This is the* klēronomos*; let us kill him, so that the inheritance may be ours*” (*Luke* 20:14). The (*klēronomos* / κληρονόμος) is the heir. The word joins *klēros*, the share, and a verb that means “to possess”. Among the Greeks, it is often the one who already has the property in hand. Here, it is the one who is going to have it.
 
 ### Master of everything, and treated as a servant
 

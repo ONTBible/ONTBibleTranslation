@@ -8,7 +8,7 @@
 
 Lo que cuesta una cosa, el dinero que habrá que poner: (*dapanē* / δαπάνη). Los griegos hablaban de ella a propósito de los caballos, y la palabra llegaba a veces hasta el derroche.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les habla a los que quieren seguirlo: «*¿Quién de ustedes, si quiere construir una torre, no se sienta primero a calcular la* dapanēn, *a ver si tiene con qué terminarla?*» (*Lucas* 14:28). ==Sentarse, y después contar.== El que solo ha puesto los cimientos hace reír a los que lo ven (*Lucas* 14:29).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les habla a los que quieren seguirlo: «*¿Quién de ustedes, si quiere construir una torre, no se sienta primero a calcular la* dapanēn, *a ver si tiene con qué terminarla?*» (*Lucas* 14:28). ==Sentarse, y después contar.== [[L-homme-qui-batit-une-tour|El que solo ha puesto los cimientos]] hace reír a los que lo ven (*Lucas* 14:29).
 
 ## Cómo lo sabemos
 

@@ -15,7 +15,7 @@ Man stellt ein Gefäß auf den Boden, man bringt ein Schiff ans Ufer, man stellt
 
 ### Eine Aufgabe übertragen
 
-Meistens ist der Platz eine Aufgabe. Ein Herr setzt einen Sklaven über die Leute seines Hauses, „*um ihnen zur rechten Zeit das Essen zu geben*“ (*Matthäus* 24:45). [[Titos]] soll auf [[Krete|Krētē]] Stadt für Stadt Älteste einsetzen (*Titus* 1:5).
+Meistens ist der Platz eine Aufgabe. Ein Herr setzt [[Le-serviteur-sage-ou-mauvais|einen Sklaven]] über die Leute seines Hauses, „*um ihnen zur rechten Zeit das Essen zu geben*“ (*Matthäus* 24:45). [[Titos]] soll auf [[Krete|Krētē]] Stadt für Stadt Älteste einsetzen (*Titus* 1:5).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es an 13 von 44 verglichenen Stellen für *pāqad*, „zählen, mit einer Aufgabe betrauen“, und 11-mal für *sīm*, „hinstellen“. *Sīm* ist es, was man hört, als einer seiner Brüder [[Mosheh|Moshèh]] zurückstößt: „*Wer* katestēsen *dich zum Oberhaupt und Richter über uns?*“ (*Apostelgeschichte* 7:27, nach *Exodus* 2:14). Mit fast denselben Worten antwortet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] einem Mann, der ihn über ein Erbe entscheiden lassen will (*Lukas* 12:14).
 

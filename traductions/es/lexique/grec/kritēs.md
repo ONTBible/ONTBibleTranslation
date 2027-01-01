@@ -21,7 +21,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, 29 de los 38 usos 
 
 ### Buenos y malos jueces
 
-Una parábola pone en escena a un *kritēs* que no teme a **ʾĔlohīm** ni respeta a nadie (*Lucas* 18:2). La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] apunta a gente que le da el buen asiento al rico y deja al pobre de pie. Les pregunta si no se han vuelto unos «kritai *de malos pensamientos*» (*Santiago* 2:4).
+Una parábola pone en escena a [[Le-juge-sans-crainte|un]] *kritēs* que no teme a **ʾĔlohīm** ni respeta a nadie (*Lucas* 18:2). La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] apunta a gente que le da el buen asiento al [[L-homme-a-l-anneau-d-or|rico]] y deja al [[Le-pauvre-qu-on-laisse-debout|pobre]] de pie. Les pregunta si no se han vuelto unos «kritai *de malos pensamientos*» (*Santiago* 2:4).
 
 En el otro extremo, [[Shaʾul-de-Tarsos|Shāʾūl]] espera su corona del Señor, «*el* **tsaddīq** kritēs» (*2 Timoteo* 4:8).
 

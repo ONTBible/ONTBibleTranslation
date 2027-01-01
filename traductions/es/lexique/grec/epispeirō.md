@@ -11,7 +11,7 @@
 
 El campo ya está sembrado. Alguien pasa y vuelve a sembrar, encima: es (*epispeirō* / ἐπισπείρω), de *epi*, «sobre», y *speirō*, «sembrar». Un campesino griego puede hacerlo para bien, cuando resiembra con grano fresco.
 
-En la parábola, es una mala jugada. Un hombre sembró buena semilla en su campo. «*Mientras la gente dormía, vino su enemigo,* epespeiren zizania *en medio del trigo y se fue*» (*Mateo* 13:25). Las *zizania* son una mala hierba; de ahí viene nuestra palabra «cizaña». Aparecen más tarde, cuando el trigo ha crecido y da su fruto.
+En la parábola, es una mala jugada. [[Le-maitre-du-champ-aux-ivraies|Un hombre]] sembró buena semilla en su campo. «*Mientras la gente dormía, vino su enemigo,* epespeiren zizania *en medio del trigo y se fue*» (*Mateo* 13:25). Las *zizania* son una mala hierba; de ahí viene nuestra palabra «cizaña». Aparecen más tarde, cuando el trigo ha crecido y da su fruto.
 
 ## Cómo lo sabemos
 

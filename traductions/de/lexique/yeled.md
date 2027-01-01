@@ -47,7 +47,7 @@ Zum ersten Mal hören wir das Wort von einem Mann, der prahlt.
 [[Lamekh-fils-de-Metoushael|Lèmèkh]] ruft seine beiden **nāshīm**, [[ʿĀdāh]] und [[Tsillāh]], und sie sollen ihm zuhören (*Genesis* 4:23). Sein Lied ist gebaut wie die hebräischen Gedichte: Der Satz kommt zweimal, und beim zweiten Mal ==geht er eine Stufe höher==.
 
 > „*Ich habe* [[L-homme-tue-par-Lamekh|einen]] **ʾīsh** *getötet für meine Wunde*
-> *und einen* yèlèd *für meine Strieme.*“
+> *und einen* [[Le-jeune-homme-tue-par-Lamekh|yèlèd]] *für meine Strieme.*“
 
 Die zweite Zeile muss die erste übertreffen, und das tut sie mit diesem Wort. Die Verletzung scheint ==kleiner== zu sein, nur noch eine Strieme. Und der, den er dafür getötet hat, ist ==jünger==. ==Das Missverhältnis steckt schon in den Wörtern==, und [[Lamekh-fils-de-Metoushael|Lèmèkh]] legt es selbst hinein.
 

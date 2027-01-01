@@ -10,7 +10,7 @@
 
 ### Aquel a quien se confía la casa
 
-Un amo pone a un esclavo al frente de su gente, para que les dé la comida a su hora. «*¿Quién es, pues, el esclavo* pistos *y sensato?*» (*Mateo* 24:45). Se puede contar con él: es (*pistos* / πιστός).
+Un amo pone a [[Le-serviteur-sage-ou-mauvais|un esclavo]] al frente de su gente, para que les dé la comida a su hora. «*¿Quién es, pues, el esclavo* pistos *y sensato?*» (*Mateo* 24:45). Se puede contar con él: es (*pistos* / πιστός).
 
 Se nota en las cosas pequeñas. «*El que es* pistos *en muy poco es* pistos *también en mucho*» (*Lucas* 16:10).
 

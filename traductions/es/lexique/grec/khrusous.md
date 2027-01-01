@@ -24,7 +24,7 @@ La carta a los Hebreos guarda ese escenario. Describe la tienda del desierto y n
 
 Quince usos están en el *Apocalipsis*. Un cinturón de oro ciñe el pecho del que es «*semejante a un hijo de hombre*» (*Apocalipsis* 1:13). Veinticuatro ancianos llevan coronas de oro (*Apocalipsis* 4:4). El altar es de oro (*Apocalipsis* 9:13), y también la caña que mide la ciudad (*Apocalipsis* 21:15).
 
-El mismo adjetivo sirve en el lado opuesto. Entre los ídolos que los hombres siguen adorando, los hay de oro (*Apocalipsis* 9:20), y la mujer sentada sobre la bestia sostiene «*una copa* khrusoun *en la mano, llena de abominaciones*» (*Apocalipsis* 17:4).
+El mismo adjetivo sirve en el lado opuesto. Entre los ídolos que los hombres siguen adorando, los hay de oro (*Apocalipsis* 9:20), y [[La-grande-prostituee|la mujer sentada sobre la bestia]] sostiene «*una copa* khrusoun *en la mano, llena de abominaciones*» (*Apocalipsis* 17:4).
 
 ## Cómo lo sabemos
 

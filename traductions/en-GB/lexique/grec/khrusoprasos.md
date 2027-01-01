@@ -15,7 +15,7 @@ A precious stone of a golden green. Its name, (*khrusoprasos* / χρυσόπρα
 
 English has kept the word: “chrysoprase”. Nothing guarantees that the stone called by that name today is exactly the one the ancients meant.
 
-It appears in only one verse, the list of the foundations of the new city: “*the tenth*, khrusoprasos” (*Revelation* 21:20). There it comes after topaz and before jacinth.
+It appears in only one verse, the list of the foundations of [[L-epouse-de-l-agneau|the new city]]: “*the tenth*, khrusoprasos” (*Revelation* 21:20). There it comes after topaz and before jacinth.
 
 ## How we know this
 

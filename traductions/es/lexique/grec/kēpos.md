@@ -14,7 +14,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, 11 de los 15 usos 
 
 ### Tres jardines
 
-En *Lucas*, un hombre echa un grano de mostaza «*en su* kēpon» (*Lucas* 13:19), y se convierte en un árbol.
+En *Lucas*, [[L-homme-au-grain-de-moutarde|un hombre]] echa un grano de mostaza «*en su* kēpon» (*Lucas* 13:19), y se convierte en un árbol.
 
 En *Juan*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pasa el torrente del [[Qidron|Qidřōn]] con sus discípulos y entra en un *kēpos*. Ahí es donde vienen a detenerlo (*Juan* 18:1-3). Después, «*en el lugar donde lo habían crucificado había un* kēpos, *y en el* kēpō *una tumba nueva*» (*Juan* 19:41).
 

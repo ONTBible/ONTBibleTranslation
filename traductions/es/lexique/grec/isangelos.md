@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Unos [[Saddoukaioi]] interrogan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: una mujer tuvo siete maridos, ¿de cuál será esposa en el levantamiento de los muertos? Él responde que allí nadie se casa. Luego da la razón: «*Ya no pueden morir, porque son* isangeloi, *y son hijos de* **ʾĔlohīm**» (*Lucas* 20:36).
+Unos [[Saddoukaioi]] interrogan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: [[La-femme-aux-sept-freres|una mujer]] tuvo siete maridos, ¿de cuál será esposa en el levantamiento de los muertos? Él responde que allí nadie se casa. Luego da la razón: «*Ya no pueden morir, porque son* isangeloi, *y son hijos de* **ʾĔlohīm**» (*Lucas* 20:36).
 
 (*Isangelos* / ἰσάγγελος) reúne *isos*, «igual», y *angelos*, el enviado, el **malʾākh**. Se entiende «semejantes a los **malʾākhīm**» o «iguales a ellos». La frase solo nombra un punto en común, la muerte que ya no tiene poder sobre ellos. No dice que se conviertan en **malʾākhīm**.
 

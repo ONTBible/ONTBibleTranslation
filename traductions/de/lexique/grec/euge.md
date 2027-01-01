@@ -10,7 +10,7 @@
 
 Ein Wort genügt, um zuzustimmen: (*euge* / εὖγε), „Bravo!“, „Gut gesagt!“. Das ist *eu*, „gut“, verstärkt durch das Wörtchen *ge*. Die Griechen riefen es als Antwort, manchmal zweimal hintereinander.
 
-In einem Gleichnis von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] kommt ein Herr zurück, und sein Knecht hat mit einer einzigen Mine zehn dazugewonnen. „Euge, *du guter Knecht*“, sagt er, „*weil du im Allerkleinsten zuverlässig gewesen bist, sollst du Macht über zehn Städte bekommen*“ (*Lukas* 19:17). Einige Handschriften haben hier das einfache *eu*, wie im Gleichnis von den Talenten.
+In einem Gleichnis von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] kommt [[L-homme-bien-ne-qui-va-chercher-un-royaume|ein Herr]] zurück, und [[Le-serviteur-aux-dix-mines|sein Knecht]] hat mit einer einzigen Mine zehn dazugewonnen. „Euge, *du guter Knecht*“, sagt er, „*weil du im Allerkleinsten zuverlässig gewesen bist, sollst du Macht über zehn Städte bekommen*“ (*Lukas* 19:17). Einige Handschriften haben hier das einfache *eu*, wie im Gleichnis von den Talenten.
 
 ## Woher wir das wissen
 

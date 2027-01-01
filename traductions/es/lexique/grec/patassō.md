@@ -18,7 +18,7 @@ Es (*patassō* / πατάσσω), golpear. No dice con qué fuerza; lo que sigue
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, es muy corriente. Traduce casi siempre (*nākhāh* / נָכָה | *patassō* / πατάσσω), «golpear»: 248 de los 267 usos comparados. *Nākhāh* es, en hebreo, el verbo de [[Mosheh|Moshèh]] cuando golpea al hombre de [[Mitsrayim|Mitsřayim]] (*Éxodo* 2:12), y [[Stefanos|Stefanos]] cuenta la escena con *patassō* (*Hechos de los Apóstoles* 7:24).
 
-Es también el de **YHWH** cuando amenaza con golpear la **ʾèřèts** (*Malaquías* 3:24, o 4:6 en muchas Biblias en español). El *Apocalipsis* les da ese poder a dos testigos: «pataxai *la* **ʾèřèts** *con toda plaga*» (*Apocalipsis* 11:6).
+Es también el de **YHWH** cuando amenaza con golpear la **ʾèřèts** (*Malaquías* 3:24, o 4:6 en muchas Biblias en español). El *Apocalipsis* les da ese poder a [[Les-deux-temoins-de-la-vision|dos testigos]]: «pataxai *la* **ʾèřèts** *con toda plaga*» (*Apocalipsis* 11:6).
 
 ### El pastor
 

@@ -19,7 +19,7 @@
 
 价钱：[[Kefaʾ|Kéfāʾ]]（凯法¯′）问 [[Shappiraʾ|Shappīřāʾ]]（沙普皮¯喇¯′）那块地是不是卖了“tosoutou”，“这么多”，她回答：“*是的*，tosoutou”（*使徒行传* 5:8）。钱数没有写出来。
 
-时间：“*我同你们在一起有* tosoutō *时间了，你还不认识我吗，*[[Filippos-l-un-des-Douze|Filippos]]（菲利普波斯）？”（*约翰福音* 14:9）大儿子在父亲面前也这样算：“*你看，我服侍你* tosauta *年了*”（*路加福音* 15:29）。
+时间：“*我同你们在一起有* tosoutō *时间了，你还不认识我吗，*[[Filippos-l-un-des-Douze|Filippos]]（菲利普波斯）？”（*约翰福音* 14:9）[[Le-fils-aine-qui-ne-veut-pas-entrer|大儿子]]在[[Le-pere-des-deux-fils|父亲]]面前也这样算：“*你看，我服侍你* tosauta *年了*”（*路加福音* 15:29）。
 
 信任：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）对一个百夫长感到惊讶。“*在* [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒），*我没有在任何人身上见过* tosautēn *信任*”（*马太福音* 8:10）。
 

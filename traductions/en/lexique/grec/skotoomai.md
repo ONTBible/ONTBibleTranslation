@@ -12,7 +12,7 @@ Smoke rises from a pit, as from a great furnace, “*and the sun and the air* es
 
 The Greeks also used it for the eye and the head: to be blinded, dazed, seized with dizziness.
 
-Further on in *Revelation*, a bowl is poured out on the throne of the beast, “*and its reign became* eskotōmenē” (*Revelation* 16:10). Here it is no longer the sky that loses its light; it is a power.
+Further on in *Revelation*, a bowl is poured out on the throne of [[Le-huitieme-roi-de-la-vision|the beast]], “*and its reign became* eskotōmenē” (*Revelation* 16:10). Here it is no longer the sky that loses its light; it is a power.
 
 The letter to the Ephesians says it of the mind. The **gōyim** walk “eskotōmenoi *in their understanding, strangers to the life* of **ʾĔlohīm**” (*Ephesians* 4:18). The form of the verb points to a settled state: the darkness came, and it stayed.
 

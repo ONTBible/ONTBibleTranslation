@@ -10,7 +10,7 @@
 
 Kauen, das ist der ganz einfache Sinn von (*masaomai* / μασάομαι). Das Wort gehört zur Alltagssprache: Man findet es beim Komödiendichter Aristophanes, nicht in der Tragödie.
 
-Hier steht es nur ein einziges Mal. Eine Schale wird über dem Thron des Tieres ausgegossen, seine Königsherrschaft versinkt in Finsternis, „*und sie* emasōnto *sich die Zunge vor Schmerz*“ (*Offenbarung* 16:10). Die Form des Verbs sagt, dass es andauerte. Der nächste Vers fügt hinzu, dass sie den **ʾĔlohīm** der **shāmayim** beschimpfen und sich nicht von ihren Werken abwenden.
+Hier steht es nur ein einziges Mal. Eine Schale wird über dem Thron [[Le-huitieme-roi-de-la-vision|des Tieres]] ausgegossen, seine Königsherrschaft versinkt in Finsternis, „*und sie* emasōnto *sich die Zunge vor Schmerz*“ (*Offenbarung* 16:10). Die Form des Verbs sagt, dass es andauerte. Der nächste Vers fügt hinzu, dass sie den **ʾĔlohīm** der **shāmayim** beschimpfen und sich nicht von ihren Werken abwenden.
 
 ## Woher wir das wissen
 

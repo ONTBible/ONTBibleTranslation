@@ -23,7 +23,7 @@
 
 ### 故事里的三个人
 
-另外三处用例在比喻里。一个主人免去了仆人的债（*马太福音* 18:27）。一个 [[Shomron|Shoməřōn]]（硕默啰¯恩）人看见有人受了伤，就走上前去（*路加福音* 10:33）。一个父亲望见儿子回来：“*他还离得很远，父亲就看见他，* esplankhnisthē，*跑过去，扑在他的脖子上*”（*路加福音* 15:20）。
+另外三处用例在比喻里。[[Le-roi-qui-regle-ses-comptes|一个主人]]免去了[[Le-serviteur-sans-pitie|仆人]]的债（*马太福音* 18:27）。一个 [[Shomron|Shoməřōn]]（硕默啰¯恩）[[Le-Samaritain-qui-s-arrete|人]]看见[[L-homme-blesse-sur-la-route-de-Yeriḥo|有人]]受了伤，就走上前去（*路加福音* 10:33）。[[Le-pere-des-deux-fils|一个父亲]]望见[[Le-fils-qui-part-au-loin|儿子]]回来：“*他还离得很远，父亲就看见他，* esplankhnisthē，*跑过去，扑在他的脖子上*”（*路加福音* 15:20）。
 
 ## 我们从哪里知道
 

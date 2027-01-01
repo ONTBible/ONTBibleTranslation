@@ -34,7 +34,7 @@ Eines Tages erfährt [[Hadad-adversaire-de-Shelomoh|Hădad]], dass [[Dawid|Dāwi
 
 Jedes Mal steht derselbe Titel da, und der Text sagt nicht, ob es immer derselbe Mann ist. Zwischen dem geflohenen Kind und der Heirat von [[Shelomoh|Shəlomoh]] liegen viele Jahre. Es können zwei Könige nacheinander gewesen sein.
 
-Auch das *Hohelied* spricht von den Wagen von Pařʿoh. Ein Mann vergleicht die, die er liebt, mit einer Stute, die sie zieht (*Hoheslied* 1:9). Das ist ein Bild für Schönheit und kein bestimmter König.
+Auch das *Hohelied* spricht von den Wagen von Pařʿoh. [[Le-bien-aime-du-Cantique|Ein Mann]] vergleicht [[La-Shulammit|die, die er liebt]], mit einer Stute, die sie zieht (*Hoheslied* 1:9). Das ist ein Bild für Schönheit und kein bestimmter König.
 
 ## Siehe auch
 

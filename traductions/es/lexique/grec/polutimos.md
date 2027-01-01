@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un comerciante busca perlas finas. Encuentra una, una sola, (*polutimos* / πολύτιμος). Se va, vende «*todo lo que tenía*» y la compra (*Mateo* 13:46).
+[[Le-marchand-de-perles|Un comerciante]] busca perlas finas. Encuentra una, una sola, (*polutimos* / πολύτιμος). Se va, vende «*todo lo que tenía*» y la compra (*Mateo* 13:46).
 
 En esta palabra está *timē*, que significa ==el precio y el honor==. Los griegos llaman *polutimoi* a sus dioses, «muy honrados», y también a lo que cuesta caro. Su vecina *polutelēs* habla del gasto; esta conserva la idea de estima.
 

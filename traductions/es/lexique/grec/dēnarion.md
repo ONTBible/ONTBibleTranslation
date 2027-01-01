@@ -17,13 +17,13 @@ La que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pide ver lleva una imagen y una inscri
 
 ### Un día de trabajo
 
-==Una parábola dice lo que podía pagar.== El dueño de una viña contrata obreros al amanecer, «*después de ponerse de acuerdo con los obreros en un* dēnarion *por el día*» (*Mateo* 20:2).
+==Una parábola dice lo que podía pagar.== [[Le-maitre-de-la-vigne-aux-ouvriers|El dueño de una viña]] contrata obreros al amanecer, «*después de ponerse de acuerdo con los obreros en un* dēnarion *por el día*» (*Mateo* 20:2).
 
-Las demás sumas se leen a partir de ahí. [[Filippos-l-un-des-Douze|Filippos]] calcula que doscientos *dēnaria* de pan no le bastarían a la multitud (*Juan* 6:7). El perfume derramado sobre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se habría vendido por más de trescientos (*Marcos* 14:5). Un servidor estrangula a otro por cien *dēnaria*, cuando a él le acaban de perdonar una deuda de diez mil talentos (*Mateo* 18:28).
+Las demás sumas se leen a partir de ahí. [[Filippos-l-un-des-Douze|Filippos]] calcula que doscientos *dēnaria* de pan no le bastarían a la multitud (*Juan* 6:7). El perfume derramado sobre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se habría vendido por más de trescientos (*Marcos* 14:5). [[Le-serviteur-sans-pitie|Un servidor]] estrangula a [[Le-compagnon-qui-doit-cent-deniers|otro]] por cien *dēnaria*, cuando a él le acaban de perdonar una deuda de diez mil talentos (*Mateo* 18:28).
 
 ### El precio del trigo
 
-En el *Apocalipsis*, un jinete, sobre un caballo negro, sostiene una balanza, y una voz anuncia: «*Una medida de trigo por un* dēnarion, *y tres medidas de cebada por un* dēnarion» (*Apocalipsis* 6:6). La medida es un *khoinix*. En la parábola de la viña, un *dēnarion* pagaba el día.
+En el *Apocalipsis*, [[Le-cavalier-au-cheval-noir|un jinete]], sobre un caballo negro, sostiene una balanza, y una voz anuncia: «*Una medida de trigo por un* dēnarion, *y tres medidas de cebada por un* dēnarion» (*Apocalipsis* 6:6). La medida es un *khoinix*. En la parábola de la viña, un *dēnarion* pagaba el día.
 
 ## Cómo lo sabemos
 

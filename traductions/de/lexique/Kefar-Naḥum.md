@@ -30,7 +30,7 @@ Dann ist die Menge so groß, dass man nicht mehr hineinkommt: Vier Männer öffn
 
 Und gerade an dieses Dorf, das am meisten bekommen hat, richtet sich das härteste Wort: „Und du, Kəfař-Naḥūm, wirst du bis zu den **shāmayim** erhoben werden? ==Bis zum *Hadēs* wirst du hinabsteigen.==“ Und der Vers geht weiter: Wären die Machttaten, die bei ihm geschehen sind, in [[Sedom|Sədom]] geschehen, ==dann stünde [[Sedom|Sədom]] noch== (*Matthäus* 11:23).
 
-Der Satz ist nicht neu. Es ist der, den [[Yeshaʿyahu|YəshaʿYāhū]] an den König von [[Bāvèl]] richtet, der sagte „ich werde zu den **shāmayim** hinaufsteigen“: „==In den **Shəʾōl** steigst du hinab==“ (*Jesaja* 14:13-15). Das Griechisch der Bəsōřōth schreibt *Hadēs*, das Wort, mit dem die Septuaginta **Shəʾōl** wiedergibt. Die Bəsōřōth nennen den König nicht: ==Sie nehmen nur sein Urteil wieder auf==.
+Der Satz ist nicht neu. Es ist der, den [[Yeshaʿyahu|YəshaʿYāhū]] an [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|den König]] von [[Bāvèl]] richtet, der sagte „ich werde zu den **shāmayim** hinaufsteigen“: „==In den **Shəʾōl** steigst du hinab==“ (*Jesaja* 14:13-15). Das Griechisch der Bəsōřōth schreibt *Hadēs*, das Wort, mit dem die Septuaginta **Shəʾōl** wiedergibt. Die Bəsōřōth nennen den König nicht: ==Sie nehmen nur sein Urteil wieder auf==.
 
 ### Die lange Rede über das Brot
 

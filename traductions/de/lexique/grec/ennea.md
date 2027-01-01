@@ -8,7 +8,7 @@
 
 Zehn Aussätzige sind geheilt worden, ein Einziger kommt zurück. „*Sind nicht zehn rein geworden? Und die* ennea, *wo sind sie?*“, fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Lukas* 17:17). Das Wort (*ennea* / ἐννέα) ist die Zahl neun. Es ändert nie seine Form. Das deutsche „neun“ ist mit ihm verwandt.
 
-Die vier anderen Stellen stecken in „neunundneunzig“. Ein Hirte hat hundert Tiere und verliert eines: „*Lässt er nicht die neunzig und* ennea *in der Wüste zurück*“, um es zu suchen (*Lukas* 15:4)? ==Jedes Mal steht ein Einziger allen anderen gegenüber.==
+Die vier anderen Stellen stecken in „neunundneunzig“. [[Le-berger-aux-cent-brebis|Ein Hirte]] hat hundert Tiere und verliert eines: „*Lässt er nicht die neunzig und* ennea *in der Wüste zurück*“, um es zu suchen (*Lukas* 15:4)? ==Jedes Mal steht ein Einziger allen anderen gegenüber.==
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 25 von 28 verglichenen Stellen (*téshaʿ* / תֵּשַׁע | *ennea* / ἐννέα) wieder, dieselbe Zahl. Ein griechischer Dichter schreibt auch „dreimal neun“, wenn er viele meint.
 

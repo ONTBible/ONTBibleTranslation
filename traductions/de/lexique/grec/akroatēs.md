@@ -11,7 +11,7 @@
 
 Ein Redner spricht, vor ihm sitzen Leute. Jeder von ihnen ist ein (*akroatēs* / ἀκροατής), ein Zuhörer. Das Wort steht auch für den Schüler, der einem Lehrer folgt. Tadelnswert ist daran nichts: Zuhören ist eine ernsthafte Beschäftigung.
 
-Der Vorwurf kommt von dem Wort, das man gegenüberstellt. Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] stellt dem Zuhörer den *poiētēs* gegenüber, den, der tut: „*Werdet Leute, die das Wort tun, und nicht nur* akroatai“ (*Jakobus* 1:22). Wer es beim Zuhören belässt, gleicht für ihn einem Mann, der sein Gesicht im Spiegel betrachtet, weggeht und sofort vergisst, wie er aussieht. Wer dagegen handelt, ist nicht „*ein* akroatēs *des Vergessens*“ geworden (*Jakobus* 1:25).
+Der Vorwurf kommt von dem Wort, das man gegenüberstellt. Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] stellt dem Zuhörer den *poiētēs* gegenüber, den, der tut: „*Werdet Leute, die das Wort tun, und nicht nur* akroatai“ (*Jakobus* 1:22). Wer es beim Zuhören belässt, gleicht für ihn [[L-homme-au-miroir|einem Mann]], der sein Gesicht im Spiegel betrachtet, weggeht und sofort vergisst, wie er aussieht. Wer dagegen handelt, ist nicht „*ein* akroatēs *des Vergessens*“ geworden (*Jakobus* 1:25).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] stellt dieselben beiden einander gegenüber, wenn es um die *Tōřāh* geht: „*Nicht die* akroatai *der* Tōřāh *sind* **tsaddīq** *vor* **ʾĔlohīm**“ (*Römer* 2:13).
 

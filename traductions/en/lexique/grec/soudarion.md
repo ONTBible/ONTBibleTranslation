@@ -13,7 +13,7 @@
 
 It is a cloth, a towel, a handkerchief. The Greek (*soudarion* / σουδάριον) is a word borrowed from Latin, *sudarium*. French made its word for a shroud out of it, “suaire”, and kept only the cloth of the dead. The object itself was used for many other things.
 
-In a parable, a servant gives back to his master the money he received: “*here is your mina, which I was keeping put away in a* soudariō” (*Luke* 19:20). In [[Efesos]], people carry off cloths that have touched the skin of [[Shaʾul-de-Tarsos|Shāʾūl]], “soudaria *or aprons*”, to lay them on the sick (*Acts of the Apostles* 19:12).
+In a parable, [[Le-serviteur-a-la-mine-dans-un-linge|a servant]] gives back to [[L-homme-bien-ne-qui-va-chercher-un-royaume|his master]] the money he received: “*here is your mina, which I was keeping put away in a* soudariō” (*Luke* 19:20). In [[Efesos]], people carry off cloths that have touched the skin of [[Shaʾul-de-Tarsos|Shāʾūl]], “soudaria *or aprons*”, to lay them on the sick (*Acts of the Apostles* 19:12).
 
 ### Around the face
 

@@ -10,9 +10,9 @@
 
 ### La alegría en la mesa
 
-Un padre manda matar el ternero engordado: «*comamos y* eufranthōmen» (*Lucas* 15:23). El verbo (*eufrainō* / εὐφραίνω) significa alegrar y, en pasiva, alegrarse, estar de fiesta. Va bien con una comida. Un rico se lo promete a sí mismo: «*descansa, come, bebe*, eufrainou» (*Lucas* 12:19). Otro lo hace todos los días, a lo grande, vestido de púrpura (*Lucas* 16:19).
+[[Le-pere-des-deux-fils|Un padre]] manda matar el ternero engordado: «*comamos y* eufranthōmen» (*Lucas* 15:23). El verbo (*eufrainō* / εὐφραίνω) significa alegrar y, en pasiva, alegrarse, estar de fiesta. Va bien con una comida. [[Le-riche-aux-greniers|Un rico]] se lo promete a sí mismo: «*descansa, come, bebe*, eufrainou» (*Lucas* 12:19). [[Le-riche-a-la-porte-d-ʾElʿazar|Otro]] lo hace todos los días, a lo grande, vestido de púrpura (*Lucas* 16:19).
 
-El hijo mayor, en cambio, nunca tuvo un cabrito para *eufranthō* con sus amigos (*Lucas* 15:29). El padre responde: «*había que* eufranthēnai *y alegrarse*» (*Lucas* 15:32).
+[[Le-fils-aine-qui-ne-veut-pas-entrer|El hijo mayor]], en cambio, nunca tuvo un cabrito para *eufranthō* con sus amigos (*Lucas* 15:29). El padre responde: «*había que* eufranthēnai *y alegrarse*» (*Lucas* 15:32).
 
 ### Sāmaḥ
 
@@ -24,7 +24,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, este verbo es sobr
 
 Una sola vez, el verbo está en activa. [[Shaʾul-de-Tarsos|Shāʾūl]] ha decidido no volver a los corintios con tristeza. Si los entristece, pregunta, «*¿quién es para mí el* eufrainōn, *sino aquel a quien entristezco?*» (*2 Corintios* 2:2).
 
-También se alegra uno de una muerte. En el Apocalipsis, matan a dos **nəvīʾīm**, y los habitantes de la **ʾèřèts** «eufrainontai *y se mandarán regalos*» (*Apocalipsis* 11:10).
+También se alegra uno de una muerte. En el Apocalipsis, matan a [[Les-deux-temoins-de-la-vision|dos]] **nəvīʾīm**, y los habitantes de la **ʾèřèts** «eufrainontai *y se mandarán regalos*» (*Apocalipsis* 11:10).
 
 ## Cómo lo sabemos
 

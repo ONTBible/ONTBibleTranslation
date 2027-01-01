@@ -12,7 +12,7 @@ This is the verb that goes with *porneia*. To (*porneuō* / πορνεύω) is t
 
 The two meanings sometimes touch. [[Shaʾul-de-Tarsos|Shāʾūl]] recalls the fathers in the wilderness: “*let us not* porneuōmen, *as some of them* eporneusan” (*1 Corinthians* 10:8). The verse before was speaking of idols.
 
-In *Revelation*, the verb twice goes along with “*eating meat offered to idols*” (*Revelation* 2:14 and 2:20). Is it the act of the body, or unfaithfulness? The question is debated. Further on, the image takes over: a city is painted as a prostitute, “*with whom the kings of the* **ʾèřèts** eporneusan” (*Revelation* 17:2).
+In *Revelation*, the verb twice goes along with “*eating meat offered to idols*” (*Revelation* 2:14 and 2:20). Is it the act of the body, or unfaithfulness? The question is debated. Further on, the image takes over: [[La-grande-prostituee|a city]] is painted as a prostitute, “*with whom the kings of the* **ʾèřèts** eporneusan” (*Revelation* 17:2).
 
 ## How we know this
 

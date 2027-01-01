@@ -6,11 +6,11 @@
 
 ## Lo que dice la palabra
 
-Un hombre planta una viña, la rodea con una cerca, cava un lagar, construye una torre. Se la arrienda a unos viñadores, «*y* apedēmēsen» (*Marcos* 12:1). (*apodēmeō* / ἀποδημέω): se fue lejos de su *dēmos*, de su pueblo, de su país.
+[[Le-maitre-de-la-vigne-louee|Un hombre]] planta una viña, la rodea con una cerca, cava un lagar, construye una torre. Se la arrienda a unos viñadores, «*y* apedēmēsen» (*Marcos* 12:1). (*apodēmeō* / ἀποδημέω): se fue lejos de su *dēmos*, de su pueblo, de su país.
 
-Los seis usos están todos en parábolas, y el que se va deja casi siempre algo en manos de otros. Uno deja su viña. Otro, «apodēmōn, *llamó a sus propios esclavos y les entregó sus bienes*» (*Mateo* 25:14). ==La ausencia dura==: el amo de los esclavos vuelve «*después de mucho tiempo*» (*Mateo* 25:19).
+Los seis usos están todos en parábolas, y el que se va deja casi siempre algo en manos de otros. Uno deja su viña. [[Le-maitre-des-talents|Otro]], «apodēmōn, *llamó a sus propios esclavos y les entregó sus bienes*» (*Mateo* 25:14). ==La ausencia dura==: el amo de los esclavos vuelve «*después de mucho tiempo*» (*Mateo* 25:19).
 
-El hijo menor hace lo contrario. Recoge todo lo que tiene y no deja nada atrás: «apedēmēsen *hacia un país lejano, y allí desparramó sus bienes*» (*Lucas* 15:13).
+[[Le-fils-qui-part-au-loin|El hijo menor]] hace lo contrario. Recoge todo lo que tiene y no deja nada atrás: «apedēmēsen *hacia un país lejano, y allí desparramó sus bienes*» (*Lucas* 15:13).
 
 ## Cómo lo sabemos
 

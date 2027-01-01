@@ -26,7 +26,7 @@ The text says why this place matters: “**YHWH** *has chosen Tsiyyōn, he has d
 
 *Psalms* 48:3 (48:2) calls Tsiyyōn *yařkəthé tsāfōn*, “*the far ends of the north*”. Yet Tsiyyōn is not at the far ends of the north: it is a hill in [[Yehudah|Yəhūdāh]].
 
-At Ugarit, on the coast of Syria, [[Tsafon|Tsāfōn]] is the name of a mountain. That is where [[Baʿal]] has his seat. *Isaiah* 14:13 knows this meaning: a **mèlèkh** who wants to sit higher than the stars names there the mountain of the assembly, “*at the far ends of the* tsāfōn”. These are the words of the psalm.
+At Ugarit, on the coast of Syria, [[Tsafon|Tsāfōn]] is the name of a mountain. That is where [[Baʿal]] has his seat. *Isaiah* 14:13 knows this meaning: [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|a]] **mèlèkh** who wants to sit higher than the stars names there the mountain of the assembly, “*at the far ends of the* tsāfōn”. These are the words of the psalm.
 
 So the psalm takes ==the name of the neighboring god's mountain==, and gives it to the place where **YHWH** has his seat. It does not comment on it.
 

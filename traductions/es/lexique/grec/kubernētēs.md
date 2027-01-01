@@ -14,7 +14,7 @@ En un barco, lleva el timón: es el (*kubernētēs* / κυβερνήτης), el 
 
 Hechos muestra a los dos hombres juntos. [[Shaʾul-de-Tarsos|Shāʾūl]], prisionero a bordo, advierte que la travesía saldrá cara, en mercancías y en vidas. Pero «*el centurión se fiaba del* kubernētē *y del patrón más que de lo que decía* [[Shaʾul-de-Tarsos|Shāʾūl]]» (*Hechos de los Apóstoles* 27:11).
 
-El otro uso está en el Apocalipsis. Una gran ciudad comerciante arde, y los que vivían del mar se detienen a lo lejos: «*todo* kubernētēs, *todos los que navegan hacia un lugar, los marineros y todos los que trabajan en el mar*» (*Apocalipsis* 18:17).
+El otro uso está en el Apocalipsis. [[La-grande-prostituee|Una gran ciudad comerciante]] arde, y los que vivían del mar se detienen a lo lejos: «*todo* kubernētēs, *todos los que navegan hacia un lugar, los marineros y todos los que trabajan en el mar*» (*Apocalipsis* 18:17).
 
 ## Cómo lo sabemos
 

@@ -20,7 +20,7 @@ El hebreo que hay debajo es casi siempre el mismo. En la Septuaginta, la traducc
 
 ### La mesa del dinero
 
-También el cambista trabaja en una mesa. En el Templo, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] desparramó las monedas de los cambistas y «*volcó las* trapezas» (*Juan* 2:15). De ahí que *trapeza* signifique «banco», el del dinero. Un amo le reprocha a su servidor: «*¿por qué no pusiste mi dinero en la* trapezan?» (*Lucas* 19:23).
+También el cambista trabaja en una mesa. En el Templo, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] desparramó las monedas de los cambistas y «*volcó las* trapezas» (*Juan* 2:15). De ahí que *trapeza* signifique «banco», el del dinero. [[L-homme-bien-ne-qui-va-chercher-un-royaume|Un amo]] le reprocha a [[Le-serviteur-a-la-mine-dans-un-linge|su servidor]]: «*¿por qué no pusiste mi dinero en la* trapezan?» (*Lucas* 19:23).
 
 Cuando los Doce se niegan a dejar el **dāvāř** de **ʾĔlohīm** para «*servir a las* trapezais» (*Hechos de los Apóstoles* 6:2), se piensa en las comidas de las viudas. Algunos han visto ahí las cuentas.
 

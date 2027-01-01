@@ -17,7 +17,7 @@
 
 ### El hombre
 
-Sola, la palabra designa a una persona: el ladrón, el que extorsiona. Uno de los [[Farisaioi|Pəřūshīm]], orando, le da las gracias a **ʾĔlohīm** por no ser como los demás, «harpages, *injustos, adúlteros*» (*Lucas* 18:11). [[Shaʾul-de-Tarsos|Shāʾūl]] pone tres veces al *harpax* en una lista donde está también el hombre codicioso. Si alguien a quien llaman hermano vive así, pide «*ni siquiera comer con un hombre semejante*» (*1 Corintios* 5:11).
+Sola, la palabra designa a una persona: el ladrón, el que extorsiona. [[Le-Farisaios-qui-prie-au-Temple|Uno]] de los [[Farisaioi|Pəřūshīm]], orando, le da las gracias a **ʾĔlohīm** por no ser como los demás, «harpages, *injustos, adúlteros*» (*Lucas* 18:11). [[Shaʾul-de-Tarsos|Shāʾūl]] pone tres veces al *harpax* en una lista donde está también el hombre codicioso. Si alguien a quien llaman hermano vive así, pide «*ni siquiera comer con un hombre semejante*» (*1 Corintios* 5:11).
 
 ## Cómo lo sabemos
 

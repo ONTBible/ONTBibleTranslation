@@ -10,13 +10,13 @@
 
 In war, at the games, in court, in a vote: (*nikaō* / νικάω) says that someone wins. An athlete at Olympia “conquers” a race, and an opinion “conquers” in an assembly.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes the roughest image. A strong, armed man guards his courtyard; a stronger one comes along, conquers him and takes his weapons (*Luke* 11:22). But [[Shaʾul-de-Tarsos|Shāʾūl]], quoting a psalm, is thinking of a trial: “*and that you may* win *when you are judged*” (*Romans* 3:4). The psalm is speaking to **ʾĔlohīm**.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes the roughest image. [[L-homme-fort-que-l-on-lie|A strong, armed man]] guards his courtyard; a stronger one comes along, conquers him and takes his weapons (*Luke* 11:22). But [[Shaʾul-de-Tarsos|Shāʾūl]], quoting a psalm, is thinking of a trial: “*and that you may* win *when you are judged*” (*Romans* 3:4). The psalm is speaking to **ʾĔlohīm**.
 
 ### The one who conquers
 
 Seventeen of the twenty-eight uses are in Revelation. A promise comes back there from letter to letter: “*To the* conqueror *I will give to eat from the tree of life*” (*Revelation* 2:7). The Greek says more exactly “to the one who is conquering”, in the present.
 
-Then an elder announces that a lion “has conquered” (*Revelation* 5:5). The one telling the story looks, and he sees a lamb as if slaughtered. Farther on, it is the beast that is given the power to conquer the **qədōshīm** (*Revelation* 13:7). ==The same verb serves both camps.==
+Then [[L-ancien-qui-explique-la-vision|an elder]] announces that a lion “has conquered” (*Revelation* 5:5). The one telling the story looks, and he sees a lamb as if slaughtered. Farther on, it is the beast that is given the power to conquer the **qədōshīm** (*Revelation* 13:7). ==The same verb serves both camps.==
 
 ### It is already done
 

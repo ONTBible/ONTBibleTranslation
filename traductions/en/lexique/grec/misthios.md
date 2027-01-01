@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A son is hungry in a distant country. He thinks of the paid men who work at his father's house: “*How many of my father's* misthioi *have more than enough bread, and I am here dying of hunger!*” (*Luke* 15:17). The (*misthios* / μίσθιος) is a hired worker. He is not one of the family; he is owed wages.
+[[Le-fils-qui-part-au-loin|A son]] is hungry in a distant country. He thinks of the paid men who work at [[Le-pere-des-deux-fils|his father]]'s house: “*How many of my father's* misthioi *have more than enough bread, and I am here dying of hunger!*” (*Luke* 15:17). The (*misthios* / μίσθιος) is a hired worker. He is not one of the family; he is owed wages.
 
 ### The speech he prepares
 

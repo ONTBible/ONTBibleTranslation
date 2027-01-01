@@ -16,7 +16,7 @@ Im Griechischen gilt das Wort schon, wenn man die Ware anbietet. ==Anbieten ist 
 
 ### Verkaufen, was man hat
 
-Dasselbe Wort steht da, wenn sich jemand von seinem Besitz trennt. Ein Mann entdeckt einen Schatz, der in einem Acker versteckt ist. In seiner Freude „pōlei *er alles, was er hat, und kauft diesen Acker*“ (*Matthäus* 13:44).
+Dasselbe Wort steht da, wenn sich jemand von seinem Besitz trennt. [[L-homme-au-tresor-cache|Ein Mann]] entdeckt einen Schatz, der in einem Acker versteckt ist. In seiner Freude „pōlei *er alles, was er hat, und kauft diesen Acker*“ (*Matthäus* 13:44).
 
 Zu einem reichen Mann sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Alles, was du hast,* pōlēson *und gib es den Armen*“ (*Markus* 10:21). In [[Yerushalayim|Yəřūshālayim]] verkauften die, die Äcker oder Häuser besaßen, diese und brachten den Erlös (*Apostelgeschichte* 4:34).
 

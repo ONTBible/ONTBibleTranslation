@@ -13,7 +13,7 @@
 
 Greek also has a turn of phrase that English does not have. “*He kept,* ogdoon, [[Noaḥ]]” (*2 Peter* 2:5) does not mean that he is the last in a line. It means: him and seven others, ==eight in all==.
 
-In Revelation, the beast “*is itself an* ogdoos, *and it is of the seven*” (*Revelation* 17:11). The verse does not solve the riddle.
+In Revelation, [[Le-huitieme-roi-de-la-vision|the beast]] “*is itself an* ogdoos, *and it is of the seven*” (*Revelation* 17:11). The verse does not solve the riddle.
 
 ## How we know this
 

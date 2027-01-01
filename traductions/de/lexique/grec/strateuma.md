@@ -15,7 +15,7 @@ In [[Yerushalayim|Yəřūshālayim]] gerät ein Streit um [[Shaʾul-de-Tarsos|Sh
 
 Bei [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] meint die Mehrzahl seine Soldaten. Zusammen mit ihnen behandelt er [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mit Verachtung und verspottet ihn, bevor er ihn zu [[Pilatos]] zurückschickt (*Lukas* 23:11).
 
-Die Hälfte der Stellen steht in der *Offenbarung*. Eine Reiterei zählt dort „*zwei Myriaden von Myriaden*“, zweihundert Millionen (*Offenbarung* 9:16). Weiter hinten stehen sich zwei Lager gegenüber: die Heere des Tieres und der Könige der **ʾèřèts** und das Heer des Reiters auf dem weißen Pferd (*Offenbarung* 19:19).
+Die Hälfte der Stellen steht in der *Offenbarung*. Eine Reiterei zählt dort „*zwei Myriaden von Myriaden*“, zweihundert Millionen (*Offenbarung* 9:16). Weiter hinten stehen sich zwei Lager gegenüber: die Heere [[Le-huitieme-roi-de-la-vision|des Tieres]] und der Könige der **ʾèřèts** und das Heer des Reiters auf dem weißen Pferd (*Offenbarung* 19:19).
 
 ## Woher wir das wissen
 

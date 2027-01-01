@@ -14,7 +14,7 @@ Great wings are circling above a dead body. “*Where the corpse is, there the* 
 
 Hebrew does not make the distinction. In the Septuagint, the Greek translation of the Hebrew Bible, *aetos* always stands for (*nèshèř* / נֶשֶׁר | *aetos* / ἀετός), in 22 of the 22 uses compared. ==The same bird carries and devours.== **YHWH** carried his people “*on wings of* nəshāřīm” (*Exodus* 19:4). But in *Job* 39, we read about it: “*where the slain are, there it is*” (*Job* 39:30).
 
-Revelation keeps the bird that carries: a woman who is being hunted receives “*the two wings of the great* aetos” to flee into the wilderness (*Revelation* 12:14).
+Revelation keeps the bird that carries: [[La-femme-vetue-du-soleil|a woman]] who is being hunted receives “*the two wings of the great* aetos” to flee into the wilderness (*Revelation* 12:14).
 
 ## How we know this
 

@@ -13,7 +13,7 @@ A Greek is afraid of an angry god. He pours out wine, offers an animal, and trie
 
 The Septuagint, the Greek translation of the Hebrew Bible, turns the verb another way. **YHWH** often becomes its subject: he is the one who shows himself favorable. Several times the word stands for the Hebrew *sālaḥ*, “forgive”, as in *Psalms* 25:11, and sometimes *kippèř*, the verb of atonement.
 
-In a parable, a tax collector stands at a distance, beats his chest and says: “**ʾĔlohīm**, hilasthēti *to me, the one who misses the mark*” (*Luke* 18:13).
+In a parable, [[Le-collecteur-d-impots-qui-prie-au-Temple|a tax collector]] stands at a distance, beats his chest and says: “**ʾĔlohīm**, hilasthēti *to me, the one who misses the mark*” (*Luke* 18:13).
 
 The letter to the Hebrews puts the failings themselves after the verb: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] had to be like his brothers in everything, in order to be a trustworthy **kohén gādōl** and “hilaskesthai *the* **ḥattāʾth** *of the people*” (*Hebrews* 2:17). Some understand “to wipe them away”, others “to make **ʾĔlohīm** favorable with regard to them”. The verse does not decide.
 

@@ -33,7 +33,7 @@ Dann zieht der König von [[ʾAssur|ʾAshshūř]] herauf, belagert die Stadt dre
 
 Das Wort hat den Ort gewechselt: Es benennt die Gegend und ein Volk, dem die Leute von [[Yehudah|Yəhūdāh]] nicht nahekommen. „Wie kannst du, ==der du aus [[Yehudah|Yəhūdāh]] bist==, mich um etwas zu trinken bitten, mich, ==eine Frau aus Shoməřōn==?“, fragt eine Frau am Brunnen von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Johannes* 4:9). Und sie zeigt auf den Berg in der Nähe: ==Unsere Väter haben auf diesem Berg angebetet==.
 
-Die *Bəsōřōth* machen aus diesem nahen Fremden den, der handelt. Der Mann aus Shoməřōn bleibt bei dem Verwundeten stehen, um den andere einen Bogen gemacht haben (*Lukas* 10:33). Von zehn Männern, die **tāhōř** gemacht wurden, kommt nur einer zurück und fällt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu Füßen — ==und er war aus Shoməřōn== (*Lukas* 17:16).
+Die *Bəsōřōth* machen aus diesem nahen Fremden den, der handelt. [[Le-Samaritain-qui-s-arrete|Der Mann aus Shoməřōn]] bleibt bei [[L-homme-blesse-sur-la-route-de-Yeriḥo|dem Verwundeten]] stehen, um den andere einen Bogen gemacht haben (*Lukas* 10:33). Von zehn Männern, die **tāhōř** gemacht wurden, kommt nur einer zurück und fällt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu Füßen — ==und er war aus Shoməřōn== (*Lukas* 17:16).
 
 Dann stellen die *Gəvūřōth* sie auf den Weg: in [[Yerushalayim|Yəřūshālayim]], in ganz [[Yehudah|Yəhūdāh]] ==und in Shoməřōn==, bis ans Ende der Erde (*Apostelgeschichte* 1:8). Das Wort wird dort angenommen, und [[Kéfāʾ]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] ziehen dorthin hinab (*Apostelgeschichte* 8:14).
 

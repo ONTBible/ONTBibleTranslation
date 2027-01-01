@@ -10,7 +10,7 @@
 
 ### A wounded man is taken along
 
-A man from [[Shomron|Shoməřōn]] finds a wounded man by the side of the road. He bandages him, hoists him onto his animal, and “*he* ēgagen *him to the inn*” (*Luke* 10:34). This is the verb (*agō* / ἄγω): ==to make someone go along with you==. You lead, you bring, you take.
+[[Le-Samaritain-qui-s-arrete|A man]] from [[Shomron|Shoməřōn]] finds [[L-homme-blesse-sur-la-route-de-Yeriḥo|a wounded man]] by the side of the road. He bandages him, hoists him onto his animal, and “*he* ēgagen *him to the inn*” (*Luke* 10:34). This is the verb (*agō* / ἄγω): ==to make someone go along with you==. You lead, you bring, you take.
 
 Greek has another verb, *ferō*, for what you carry. In principle, *agō* is said of living beings, which have feet, and *ferō* of things. English lets “bring” do both: you bring a friend, and you bring a bottle.
 

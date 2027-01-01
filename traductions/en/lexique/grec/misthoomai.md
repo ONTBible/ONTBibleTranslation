@@ -9,7 +9,7 @@
 
 ## What the word says
 
-The owner of a vineyard goes out “*early in the morning* misthōsasthai *workers*” (*Matthew* 20:1). He takes them on for wages. The verb is (*misthoomai* / μισθόομαι).
+[[Le-maitre-de-la-vigne-aux-ouvriers|The owner of a vineyard]] goes out “*early in the morning* misthōsasthai *workers*” (*Matthew* 20:1). He takes them on for wages. The verb is (*misthoomai* / μισθόομαι).
 
 Greek has two faces of the same verb. In the active form, *misthoō*, you hire out: your property, or your own services. In the form used here, you hire. You take on a man or soldiers this way, you rent a boat, you even sign a contract to have a temple built.
 

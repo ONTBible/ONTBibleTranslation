@@ -10,7 +10,7 @@
 
 Das Korn liegt in der Erde, ein Trieb kommt heraus. Das ist (*blastanō* / βλαστάνω): sprießen, keimen. Die griechischen Dichter sagten es auch von einem Kind, das geboren wird, und von der Insel [[Rodos]], die aus dem Meer aufstieg.
 
-In einem Gleichnis hat ein Mann den Samen ausgeworfen. Er schläft, er steht auf, Nacht und Tag, „*und der Same* blasta *und wächst in die Höhe, er weiß selbst nicht, wie*“ (*Markus* 4:27).
+In einem Gleichnis hat [[L-homme-qui-seme-et-qui-dort|ein Mann]] den Samen ausgeworfen. Er schläft, er steht auf, Nacht und Tag, „*und der Same* blasta *und wächst in die Höhe, er weiß selbst nicht, wie*“ (*Markus* 4:27).
 
 Das Verb hat auch eine aktive, spätere Bedeutung: wachsen lassen. Nach dem Gebet von [[ʾEliyyahu|ʾÉliYYāhū]] „*gaben die* **shāmayim** *Regen, und die* **ʾèřèts** eblastēsen *ihre Frucht*“ (*Jakobus* 5:18). Diesmal bringt die Erde etwas hervor.
 

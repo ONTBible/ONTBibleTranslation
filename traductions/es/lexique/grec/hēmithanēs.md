@@ -10,7 +10,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre baja de [[Yerushalayim|Yəřūshālayim]] a [[Yeriḥo|Yəřīḥō]] y cae en manos de unos bandidos. Lo despojan, lo golpean, «*y se fueron, dejándolo* hēmithanē» (*Lucas* 10:30).
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Un hombre]] baja de [[Yerushalayim|Yəřūshālayim]] a [[Yeriḥo|Yəřīḥō]] y cae en manos de unos bandidos. Lo despojan, lo golpean, «*y se fueron, dejándolo* hēmithanē» (*Lucas* 10:30).
 
 (*hēmithanēs* / ἡμιθανής) reúne *hēmi-*, «a medias», y la raíz de *thnēskō*, «morir»: medio muerto. El español lo dice igual, sin perder nada.
 

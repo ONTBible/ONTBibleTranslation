@@ -16,7 +16,7 @@ Schon sehr früh hat der Hirte dem Herrscher seinen Namen geliehen. Homer nennt 
 
 ### Der, dem die Schafe gehören
 
-Als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Menge sieht, geht es ihm nah: Sie sind „*wie Schafe, die keinen* poimena *haben*“ (*Matthäus* 9:36). An anderer Stelle nimmt er den Namen für sich: „*Ich bin der gute* poimēn. *Der gute* poimēn *gibt seine* **nèfèsh** *für die Schafe*“ (*Johannes* 10:11). Ihm gegenüber stellt er den Mann, der fürs Hüten bezahlt wird. Ihm gehören die Schafe nicht; er sieht den Wolf kommen und läuft davon (10:12).
+Als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Menge sieht, geht es ihm nah: Sie sind „*wie Schafe, die keinen* poimena *haben*“ (*Matthäus* 9:36). An anderer Stelle nimmt er den Namen für sich: „*Ich bin der gute* poimēn. *Der gute* poimēn *gibt seine* **nèfèsh** *für die Schafe*“ (*Johannes* 10:11). Ihm gegenüber stellt er [[Le-mercenaire-qui-fuit-le-loup|den Mann, der fürs Hüten bezahlt wird]]. Ihm gehören die Schafe nicht; er sieht den Wolf kommen und läuft davon (10:12).
 
 ### Eine Aufgabe
 

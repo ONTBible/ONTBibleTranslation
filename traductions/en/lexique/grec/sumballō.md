@@ -13,7 +13,7 @@
 
 One night, near [[Beit-Leḥem|Béth Lèḥèm]]. Shepherds arrive, they tell what was said to them about the child, and everyone is amazed. “*But [[Miryam-mère-de-Yeshuaʿ|Miřyām]] was keeping all these words, throwing them together in her heart*” (*sunetērei ta rhēmata tauta sumballousa en tē kardia autēs* / συνετήρει τὰ ῥήματα ταῦτα συμβάλλουσα ἐν τῇ καρδίᾳ αὐτῆς), *Luke* 2:19. The verb is made of *sun*, “together”, and *ballō*, “to throw”.
 
-Greek uses it for ==two things that meet==. Men join up on the road (*Acts of the Apostles* 20:14). A king who sets out “*to clash with another king*” first sits down to deliberate (*Luke* 14:31). A council confers, “*they were consulting with one another*” (*suneballon pros allēlous* / συνέβαλλον πρὸς ἀλλήλους), *Acts of the Apostles* 4:15. The *sumbolon*, from the same family, is an object broken in two whose halves are brought together so that people can recognize each other.
+Greek uses it for ==two things that meet==. Men join up on the road (*Acts of the Apostles* 20:14). [[Le-roi-qui-compte-ses-soldats|A king]] who sets out “*to clash with another king*” first sits down to deliberate (*Luke* 14:31). A council confers, “*they were consulting with one another*” (*suneballon pros allēlous* / συνέβαλλον πρὸς ἀλλήλους), *Acts of the Apostles* 4:15. The *sumbolon*, from the same family, is an object broken in two whose halves are brought together so that people can recognize each other.
 
 ### What Miřyām gathers
 

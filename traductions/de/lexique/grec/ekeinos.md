@@ -10,7 +10,7 @@
 
 ### Der, der weiter weg ist
 
-Zwei Männer sind zum Tempel hinaufgegangen, um zu beten. Der Steuereintreiber, von dem eben die Rede war, ist „dieser“; der andere, vorher genannt, ist (*ekeinos* / ἐκεῖνος), „jener“. „*Dieser ging in sein Haus hinunter, für* **tsaddīq** *erklärt, eher als* ekeinon“ (*Lukas* 18:14). Das Wort kommt von *ekei*, „dort“. ==Es zeigt auf das, was vom Sprecher weit weg ist==: im Raum, in der Zeit oder nur im Satz.
+Zwei Männer sind zum Tempel hinaufgegangen, um zu beten. [[Le-collecteur-d-impots-qui-prie-au-Temple|Der Steuereintreiber]], von dem eben die Rede war, ist „dieser“; [[Le-Farisaios-qui-prie-au-Temple|der andere]], vorher genannt, ist (*ekeinos* / ἐκεῖνος), „jener“. „*Dieser ging in sein Haus hinunter, für* **tsaddīq** *erklärt, eher als* ekeinon“ (*Lukas* 18:14). Das Wort kommt von *ekei*, „dort“. ==Es zeigt auf das, was vom Sprecher weit weg ist==: im Raum, in der Zeit oder nur im Satz.
 
 ### In jenen Tagen
 

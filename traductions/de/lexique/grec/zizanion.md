@@ -10,7 +10,7 @@
 
 Der Weizen geht auf, und mit ihm geht ein anderes Gras auf. Das ist der (*zizanion* / ζιζάνιον), wahrscheinlich der Taumellolch, eine Pflanze, die dem Weizen ähnelt. Woher das Wort kommt, ist unsicher. Der Talmud hat ein ähnliches Wort, *zūnīn*, und man hat auch an den sumerischen Namen des Weizens gedacht.
 
-Alle acht Stellen stehen in einem einzigen Gleichnis und seiner Erklärung, bei *Matthäus*, in Kapitel 13. Während die Leute schlafen, kommt ein Feind, „*säte* zizania *darüber, mitten unter den Weizen und ging weg*“ (*Matthäus* 13:25). Die Knechte sehen sie erst, als der Weizen Frucht trägt. Sie bieten an, sie einzusammeln. Der Herr lehnt ab, „*damit ihr nicht, wenn ihr die* zizania *einsammelt, zugleich den Weizen mit ausreißt*“ (*Matthäus* 13:29). Sortiert wird erst bei der Ernte.
+Alle acht Stellen stehen in einem einzigen Gleichnis und seiner Erklärung, bei *Matthäus*, in Kapitel 13. Während die Leute schlafen, kommt [[L-ennemi-qui-seme-l-ivraie|ein Feind]], „*säte* zizania *darüber, mitten unter den Weizen und ging weg*“ (*Matthäus* 13:25). Die Knechte sehen sie erst, als der Weizen Frucht trägt. Sie bieten an, sie einzusammeln. [[Le-maitre-du-champ-aux-ivraies|Der Herr]] lehnt ab, „*damit ihr nicht, wenn ihr die* zizania *einsammelt, zugleich den Weizen mit ausreißt*“ (*Matthäus* 13:29). Sortiert wird erst bei der Ernte.
 
 Viele deutsche Bibeln schreiben „Unkraut“, und das kann jede Pflanze sein, die im Beet stört. Hier ist eine bestimmte gemeint, die man leicht mit dem Weizen verwechselt. Die Erklärung sieht in ihr Menschen: „*Die* zizania *sind die Söhne des Bösen*“ (*Matthäus* 13:38).
 

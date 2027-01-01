@@ -12,7 +12,7 @@
 
 ### Sin trabajo
 
-Hacia la hora undécima, el dueño de una viña encuentra todavía a unos hombres de pie, esperando: «¿*Por qué se han quedado aquí todo el día* argoi?». Ellos responden: «*Porque nadie nos ha contratado*» (*Mateo* 20:6-7). (*argos* / ἀργός) se compone de *a-*, «sin», y de *ergon*, «trabajo». «Perezoso» sería injusto con ellos: no tienen trabajo. El reproche existe, sin embargo, en otro lugar, para la gente de [[Krete|Krētē]], a la que se trata de «*vientres* argai» (*Tito* 1:12).
+Hacia la hora undécima, [[Le-maitre-de-la-vigne-aux-ouvriers|el dueño de una viña]] encuentra todavía a unos hombres de pie, esperando: «¿*Por qué se han quedado aquí todo el día* argoi?». Ellos responden: «*Porque nadie nos ha contratado*» (*Mateo* 20:6-7). (*argos* / ἀργός) se compone de *a-*, «sin», y de *ergon*, «trabajo». «Perezoso» sería injusto con ellos: no tienen trabajo. El reproche existe, sin embargo, en otro lugar, para la gente de [[Krete|Krētē]], a la que se trata de «*vientres* argai» (*Tito* 1:12).
 
 ### Cosas que no trabajan
 

@@ -12,7 +12,7 @@
 
 ### El trabajo y la cosa hecha
 
-Un hombre se va de viaje. Deja su casa a sus servidores y le da «*a cada uno su* ergon» (*Marcos* 13:34): su tarea. El (*ergon* / ἔργον) es el trabajo por hacer. Es también el acto cumplido, y es además el objeto que sale de él. Los griegos llaman *erga* a los campos labrados, al tejido de las mujeres, a una estatua, a un muro.
+[[L-homme-parti-en-voyage|Un hombre]] se va de viaje. Deja su casa a sus servidores y le da «*a cada uno su* ergon» (*Marcos* 13:34): su tarea. El (*ergon* / ἔργον) es el trabajo por hacer. Es también el acto cumplido, y es además el objeto que sale de él. Los griegos llaman *erga* a los campos labrados, al tejido de las mujeres, a una estatua, a un muro.
 
 El español reparte todo eso entre «trabajo», «acción», «labor» y «obra». Cuando las traducciones dicen «las obras», uno piensa enseguida en méritos, o en la caridad. ==La palabra griega es más sencilla: lo que uno hace, y lo que queda de ello.==
 

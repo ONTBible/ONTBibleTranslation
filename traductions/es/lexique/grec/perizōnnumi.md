@@ -11,7 +11,7 @@
 
 Un cocinero se pone el delantal, un servidor se aprieta la ropa a la cintura: va a trabajar. (*perizōnnumi* / περιζώννυμι) se compone de *peri*, «alrededor», y *zōnnumi*, «ceñir».
 
-Un amo le dice a su esclavo, que vuelve del campo: «*prepárame de cenar y,* perizōsamenos, *sírveme*» (*Lucas* 17:8). Es el orden habitual. En otro lugar, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cuenta lo contrario. Unos esclavos han velado hasta la vuelta de su amo. ==Es él quien «*se* perizōsetai»==, los hace sentarse a la mesa y les sirve (*Lucas* 12:37).
+Un amo le dice a [[Le-serviteur-revenu-des-champs|su esclavo]], que vuelve del campo: «*prepárame de cenar y,* perizōsamenos, *sírveme*» (*Lucas* 17:8). Es el orden habitual. En otro lugar, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cuenta lo contrario. Unos esclavos han velado hasta la vuelta de su amo. ==Es él quien «*se* perizōsetai»==, los hace sentarse a la mesa y les sirve (*Lucas* 12:37).
 
 El cinturón prepara también para el combate. «*Manténganse, pues, firmes,* perizōsamenoi *la cintura con verdad*», dice la carta a los Efesios, antes de nombrar la coraza (*Efesios* 6:14).
 

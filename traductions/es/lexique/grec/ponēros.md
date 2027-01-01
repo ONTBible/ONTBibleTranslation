@@ -13,7 +13,7 @@
 
 «*El árbol dañado da frutos* ponērous» (*Mateo* 7:17). Nadie le echa en cara una falta a un fruto. Es malo porque ==no sirve== como fruto. La palabra (*ponēros* / πονηρός) viene de *ponos*, la fatiga. Los griegos la dijeron primero del que está agobiado por los trabajos, y luego de lo que está en un estado lamentable: un perro, un caballito, una comida malsana. La maldad vino después.
 
-El ojo también puede ser *ponēros*. Entonces todo el cuerpo está a oscuras (*Mateo* 6:23). En la parábola de los trabajadores, el dueño pagó a los últimos en llegar lo mismo que a los primeros. A uno de los que protestan le pregunta: «*¿Es tu ojo* ponēros *porque yo soy* **tōv**?» (*Mateo* 20:15).
+El ojo también puede ser *ponēros*. Entonces todo el cuerpo está a oscuras (*Mateo* 6:23). En la parábola de los trabajadores, [[Le-maitre-de-la-vigne-aux-ouvriers|el dueño]] pagó a los últimos en llegar lo mismo que a los primeros. A [[L-ouvrier-qui-murmure|uno de los que protestan]] le pregunta: «*¿Es tu ojo* ponēros *porque yo soy* **tōv**?» (*Mateo* 20:15).
 
 ### La palabra hebrea
 
@@ -21,7 +21,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, la usa 198 de las 256
 
 ### ¿El malo, o el mal?
 
-Con el artículo, la palabra puede designar a alguien: *ho ponēros*, el malo. En la explicación del sembrador, viene y arranca lo que se sembró en el **lév** (*Mateo* 13:19). Ahí no hay duda: es alguien que actúa.
+Con el artículo, la palabra puede designar a alguien: *ho ponēros*, el malo. En la explicación del [[Le-semeur|sembrador]], viene y arranca lo que se sembró en el **lév** (*Mateo* 13:19). Ahí no hay duda: es alguien que actúa.
 
 La oración es menos clara: «*líbranos del* ponērou» (*Mateo* 6:13). En esta forma, el griego escribe igual «el malo» y «el mal». Se discute, y ==la frase no decide==. Lo mismo ocurre con lo que, en una palabra dada, va más allá del sí y del no, y que viene «*del* ponērou» (*Mateo* 5:37).
 

@@ -22,7 +22,7 @@ The unclean **řūaḥ** ask to go into them. He allows it, and the herd rushes 
 
 ### At the end of the road
 
-In a parable, a son has spent everything, and famine comes. A man of that country sends him “*into the fields to feed* khoirous” (*Luke* 15:15). He would gladly fill his belly with the pods the animals eat, “*and no one gave him anything*” (15:16).
+In a parable, [[Le-fils-qui-part-au-loin|a son]] has spent everything, and famine comes. [[Le-citoyen-du-pays-lointain|A man of that country]] sends him “*into the fields to feed* khoirous” (*Luke* 15:15). He would gladly fill his belly with the pods the animals eat, “*and no one gave him anything*” (15:16).
 
 One saying also puts these animals next to dogs: “*do not throw your pearls in front of the* khoirōn” (*Matthew* 7:6). They would trample them.
 

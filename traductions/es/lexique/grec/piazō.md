@@ -14,7 +14,7 @@ A la puerta del Templo, [[Kefaʾ|Kéfāʾ]] le habla a un hombre que no puede ca
 
 *Juan* tiene ocho de los doce usos, y seis de ellos hablan de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. «*Por eso lo querían* piasai, *y nadie le echó mano, porque todavía no había llegado su hora*» (*Juan* 7:30). Mandan guardias, dan órdenes, y él vuelve a escapar (*Juan* 10:39).
 
-A otros sí los prenden. [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] hace detener a [[Kefaʾ|Kéfāʾ]] y lo mete en la cárcel (*Hechos de los Apóstoles* 12:4). En [[Dammeseq|Dammèsèq]], vigilan la ciudad para prender a [[Shaʾul-de-Tarsos|Shāʾūl]], que huye por la muralla, en un canasto (*2 Corintios* 11:32-33). En el *Apocalipsis*, es la bestia la que «epiasthē» (*Apocalipsis* 19:20).
+A otros sí los prenden. [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] hace detener a [[Kefaʾ|Kéfāʾ]] y lo mete en la cárcel (*Hechos de los Apóstoles* 12:4). En [[Dammeseq|Dammèsèq]], vigilan la ciudad para prender a [[Shaʾul-de-Tarsos|Shāʾūl]], que huye por la muralla, en un canasto (*2 Corintios* 11:32-33). En el *Apocalipsis*, es [[Le-huitieme-roi-de-la-vision|la bestia]] la que «epiasthē» (*Apocalipsis* 19:20).
 
 ### Y el pescado
 

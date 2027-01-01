@@ -11,7 +11,7 @@
 
 ## Reyes sentados bajo la tierra
 
-Muere el rey de Babilonia. Lo acompaña un canto, y es un canto de burla. Abajo se agitan para recibirlo: el **Shəʾōl** «*despierta para ti a los **řəfāʾīm**, a todos los jefes de la tierra, hace levantarse de sus tronos a todos los reyes de los* **gōyim**» (*Isaías* 14:9).
+Muere [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|el rey de Babilonia]]. Lo acompaña un canto, y es un canto de burla. Abajo se agitan para recibirlo: el **Shəʾōl** «*despierta para ti a los **řəfāʾīm**, a todos los jefes de la tierra, hace levantarse de sus tronos a todos los reyes de los* **gōyim**» (*Isaías* 14:9).
 
 Se vuelven hacia él y le dicen: «*¡También tú, aquí estás, sin fuerza como nosotros!*» (14:10)
 

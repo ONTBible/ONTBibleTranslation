@@ -11,7 +11,7 @@
 
 A dos hombres, en estos textos, se los viste con este verbo, y los dos llevan púrpura. (*endiduskō* / ἐνδιδύσκω) quiere decir ponerle una prenda a alguien, o ponérsela uno mismo. Es una forma alargada de *enduō*, el verbo corriente.
 
-El primero es el rico de la parábola. Él «enedidusketo *de púrpura y de lino fino, y cada día hacía fiesta por todo lo alto*» (*Lucas* 16:19). La forma del verbo dice una costumbre, y que se viste él mismo.
+El primero es [[Le-riche-a-la-porte-d-ʾElʿazar|el rico de la parábola]]. Él «enedidusketo *de púrpura y de lino fino, y cada día hacía fiesta por todo lo alto*» (*Lucas* 16:19). La forma del verbo dice una costumbre, y que se viste él mismo.
 
 El segundo la recibe por burla. Los soldados tienen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en sus manos: «*Lo* endiduskousin *de púrpura y le ponen alrededor una corona de espinas que han trenzado*» (*Marcos* 15:17). Después se la quitan y le vuelven a poner su propia ropa (*Marcos* 15:20). Ahí el texto usa el verbo simple.
 

@@ -20,7 +20,7 @@ Man kann sich selbst anziehen, und man kann jemand anderen anziehen. „*Ich war
 
 ### Was man am Körper trägt
 
-Zwölf der dreiundzwanzig Stellen stehen in der *Offenbarung*. Dort sieht man eine Menge in weißen Gewändern (*Offenbarung* 7:9) und eine Frau, „peribeblēmenē *mit der Sonne*“ (*Offenbarung* 12:1).
+Zwölf der dreiundzwanzig Stellen stehen in der *Offenbarung*. Dort sieht man eine Menge in weißen Gewändern (*Offenbarung* 7:9) und [[La-femme-vetue-du-soleil|eine Frau]], „peribeblēmenē *mit der Sonne*“ (*Offenbarung* 12:1).
 
 ### Bedecken
 

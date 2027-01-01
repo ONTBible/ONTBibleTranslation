@@ -11,7 +11,7 @@
 
 ### La semilla y los hijos
 
-Un hombre siembra «*buen* sperma *en su campo*» (*Mateo* 13:24). El (*sperma* / σπέρμα) es lo que se siembra, del verbo *speirō*. El griego lo dice de la semilla, del semen del hombre, y también de los que nacen de él, los descendientes.
+[[Le-maitre-du-champ-aux-ivraies|Un hombre]] siembra «*buen* sperma *en su campo*» (*Mateo* 13:24). El (*sperma* / σπέρμα) es lo que se siembra, del verbo *speirō*. El griego lo dice de la semilla, del semen del hombre, y también de los que nacen de él, los descendientes.
 
 ### La palabra de la promesa
 

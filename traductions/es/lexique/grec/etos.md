@@ -20,7 +20,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, la emplea para (*shā
 
 ### Un año más
 
-En singular, la palabra es rara. En una parábola, un amo lleva tres años buscando fruto en su higuera y quiere cortarla. El viñador pide un plazo: «*déjala todavía este* etos, *mientras cavo alrededor y le echo estiércol*» (*Lucas* 13:8).
+En singular, la palabra es rara. En una parábola, [[Le-proprietaire-du-figuier|un amo]] lleva tres años buscando fruto en su higuera y quiere cortarla. [[Le-vigneron-du-figuier|El viñador]] pide un plazo: «*déjala todavía este* etos, *mientras cavo alrededor y le echo estiércol*» (*Lucas* 13:8).
 
 La segunda carta de [[Kefaʾ|Kéfāʾ]] revuelve la cuenta: «*un solo día, junto al Señor, es como mil* etē, *y mil* etē *como un solo día*» (*2 Pedro* 3:8).
 

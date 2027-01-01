@@ -8,7 +8,7 @@
 
 ### Echarse sobre alguien
 
-Un padre ve de lejos a su hijo que vuelve. Corre y «*se le* epepesen *al cuello*» (*Lucas* 15:20), y lo besa. El verbo (*epipiptō* / ἐπιπίπτω) une *epi*, «sobre», y *piptō*, «caer». Los enfermos hacen lo mismo con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: había curado a muchos, y todos los que sufrían se le echaban encima para tocarlo (*Marcos* 3:10).
+[[Le-pere-des-deux-fils|Un padre]] ve de lejos a [[Le-fils-qui-part-au-loin|su hijo]] que vuelve. Corre y «*se le* epepesen *al cuello*» (*Lucas* 15:20), y lo besa. El verbo (*epipiptō* / ἐπιπίπτω) une *epi*, «sobre», y *piptō*, «caer». Los enfermos hacen lo mismo con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: había curado a muchos, y todos los que sufrían se le echaban encima para tocarlo (*Marcos* 3:10).
 
 En los autores griegos, es también el verbo del ataque, de la tempestad, de la enfermedad y de la pena.
 

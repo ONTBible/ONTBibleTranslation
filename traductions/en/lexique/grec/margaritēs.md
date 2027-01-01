@@ -10,13 +10,13 @@
 
 ## What the word says
 
-A merchant is looking for fine pearls. He finds one of great price, goes off, sells everything he has, and buys it (*Matthew* 13:45-46). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compares the reign of the **shāmayim** to this man. The word (*margaritēs* / μαργαρίτης) means the pearl.
+[[Le-marchand-de-perles|A merchant]] is looking for fine pearls. He finds one of great price, goes off, sells everything he has, and buys it (*Matthew* 13:45-46). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compares the reign of the **shāmayim** to this man. The word (*margaritēs* / μαργαρίτης) means the pearl.
 
 Elsewhere, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] warns: “*do not throw your* margaritas *in front of pigs*” (*Matthew* 7:6). They would trample them.
 
-The pearl is a rich person's ornament. A letter to [[Timoteos|Timotheos]] mentions it along with gold and costly clothes, among the things the **nāshīm** are not to adorn themselves with (*1 Timothy* 2:9). In Revelation, the woman sitting on the beast is decked out in pearls (*Revelation* 17:4).
+The pearl is a rich person's ornament. A letter to [[Timoteos|Timotheos]] mentions it along with gold and costly clothes, among the things the **nāshīm** are not to adorn themselves with (*1 Timothy* 2:9). In Revelation, [[La-grande-prostituee|the woman sitting on the beast]] is decked out in pearls (*Revelation* 17:4).
 
-Yet the same book makes them the gates of the new city: “*the twelve gates were twelve* margaritai” (*Revelation* 21:21), each one a single pearl.
+Yet the same book makes them the gates of [[L-epouse-de-l-agneau|the new city]]: “*the twelve gates were twelve* margaritai” (*Revelation* 21:21), each one a single pearl.
 
 ## How we know this
 

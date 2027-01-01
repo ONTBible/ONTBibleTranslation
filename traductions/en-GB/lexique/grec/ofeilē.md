@@ -6,7 +6,7 @@
 
 ## What the word says
 
-The (*ofeilē* / ὀφειλή) is the debt, and more broadly what is due to someone. A master reminds his servant of what he has wiped out: “*All that* ofeilē, *I cancelled it for you, because you begged me*” (*Matthew* 18:32). There, it is a sum of money.
+The (*ofeilē* / ὀφειλή) is the debt, and more broadly what is due to someone. [[Le-roi-qui-regle-ses-comptes|A master]] reminds [[Le-serviteur-sans-pitie|his servant]] of what he has wiped out: “*All that* ofeilē, *I cancelled it for you, because you begged me*” (*Matthew* 18:32). There, it is a sum of money.
 
 In the plural, [[Shaʾul-de-Tarsos|Shāʾūl]] widens it: “*Pay everyone the* ofeilas: *tribute to whom tribute is due; tax to whom tax; fear to whom fear; honour to whom honour*” (*Romans* 13:7). The list begins with money and ends with honour, under the same word.
 

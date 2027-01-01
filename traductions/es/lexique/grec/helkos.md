@@ -9,13 +9,13 @@
 
 ## Lo que dice la palabra
 
-[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] está echado a la puerta de un rico. Está cubierto de llagas, «*y hasta los perros venían a lamerle las* helkē» (*Lucas* 16:21). La (*helkos* / ἕλκος) es una llaga abierta. Los griegos la dijeron de una herida, y después sobre todo de la llaga que supura, la que no se cierra. El latín *ulcus*, de donde viene nuestra «úlcera», es pariente suyo.
+[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] está echado a la puerta de [[Le-riche-a-la-porte-d-ʾElʿazar|un rico]]. Está cubierto de llagas, «*y hasta los perros venían a lamerle las* helkē» (*Lucas* 16:21). La (*helkos* / ἕλκος) es una llaga abierta. Los griegos la dijeron de una herida, y después sobre todo de la llaga que supura, la que no se cierra. El latín *ulcus*, de donde viene nuestra «úlcera», es pariente suyo.
 
 ### La úlcera del *Éxodo*
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, los seis usos comparados tienen todos la misma palabra debajo: (*shəḥīn* / שְׁחִין | *helkos* / ἕλκος), la úlcera. Es la que les brota a los hombres y a los animales en [[Mitsrayim|Mitsřayim]] (*Éxodo* 9:9). Es la que hiere a [[ʾIyyov|ʾIyyōv]] «*desde la planta del pie hasta la coronilla*» (*Job* 2:7).
 
-En el *Apocalipsis*, se derrama una copa sobre la **ʾèřèts**, y sale «*una* helkos *mala y maligna*» a los que llevan la marca de la bestia (*Apocalipsis* 16:2). Una de las plagas de [[Mitsrayim|Mitsřayim]] llevaba ya ese nombre en griego.
+En el *Apocalipsis*, se derrama una copa sobre la **ʾèřèts**, y sale «*una* helkos *mala y maligna*» a los que llevan la marca de [[Le-huitieme-roi-de-la-vision|la bestia]] (*Apocalipsis* 16:2). Una de las plagas de [[Mitsrayim|Mitsřayim]] llevaba ya ese nombre en griego.
 
 ## Cómo lo sabemos
 

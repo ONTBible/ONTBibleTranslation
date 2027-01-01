@@ -10,7 +10,7 @@
 
 His trade is lending money: he is the (*danistēs* / δανιστής). The noun comes from the verb *daneizō*, “to lend”.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is at table in the house of [[Shimʿon-le-Farisaios|Shimʿōn]], and he puts a small problem to him: “*A certain* danistē *had two debtors; one owed five hundred denarii, the other fifty*” (*Luke* 7:41). Neither of them can pay it back. ==The lender does the opposite of his trade==: he cancels what they owe, for both of them. Then [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks which of the two will love him more (*Luke* 7:42).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is at table in the house of [[Shimʿon-le-Farisaios|Shimʿōn]], and he puts a small problem to him: “*A certain* danistē *had two debtors; one owed five hundred denarii, the other fifty*” (*Luke* 7:41). Neither of them can pay it back. ==[[Le-preteur-aux-deux-debiteurs|The lender]] does the opposite of his trade==: he cancels what they owe, for both of them. Then [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks which of the two will love him more (*Luke* 7:42).
 
 ## How we know this
 

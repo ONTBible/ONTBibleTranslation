@@ -21,7 +21,7 @@
 
 ### 整整一个星期
 
-一天的名字，给了七天。有一个人祷告说：“*我每* sabbaton（萨卜巴托恩）*禁食两次*”（*路加福音* 18:12），就是每个星期。“sabbata *的第一天*”，是 *shabbāth* 的第二天，[[Miryam-de-Migdal|Miřyām]]（米尔雅¯姆）来到坟墓，“*天还黑着*”（*约翰福音* 20:1）。
+一天的名字，给了七天。[[Le-Farisaios-qui-prie-au-Temple|有一个人]]祷告说：“*我每* sabbaton*禁食两次*”（*路加福音* 18:12），就是每个星期。“sabbata *的第一天*”，是 *shabbāth*（沙卜巴¯思）的第二天，[[Miryam-de-Migdal|Miřyām]]（米尔雅¯姆）来到坟墓，“*天还黑着*”（*约翰福音* 20:1）。
 
 连路程也这样算。[[Mont-des-Oliviers|橄榄山]]离 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）不远，“sabbaton（萨卜巴托恩）*可以走的一段路*”（*使徒行传* 1:12）。
 

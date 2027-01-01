@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A man plants a vineyard. “*He* periethēken *a fence to it*” (*Matthew* 21:33): he sets it all around. The verb (*peritithēmi* / περιτίθημι) brings together *peri*, “around”, and *tithēmi*, “to set”.
+[[Le-maitre-de-la-vigne-louee|A man]] plants a vineyard. “*He* periethēken *a fence to it*” (*Matthew* 21:33): he sets it all around. The verb (*peritithēmi* / περιτίθημι) brings together *peri*, “around”, and *tithēmi*, “to set”.
 
 It serves for what is put on someone. The Septuagint, the Greek translation of the Hebrew Bible, has it when [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] puts a gold collar around the neck of [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Genesis* 41:42). A man is being raised up.
 

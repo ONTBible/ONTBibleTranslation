@@ -10,7 +10,7 @@
 
 ### Making a profit
 
-Some merchants are talking about their plans: “*Today or tomorrow we will go to such and such a town, we will spend a year there, we will do business and we* kerdēsomen” (*James* 4:13). (*Kerdainō* / κερδαίνω) means to gain, the way a shopkeeper does. The slave who was given five talents “ekerdēsen *five more*” (*Matthew* 25:16).
+Some merchants are talking about their plans: “*Today or tomorrow we will go to such and such a town, we will spend a year there, we will do business and we* kerdēsomen” (*James* 4:13). (*Kerdainō* / κερδαίνω) means to gain, the way a shopkeeper does. [[Le-serviteur-aux-cinq-talents|The slave who was given five talents]] “ekerdēsen *five more*” (*Matthew* 25:16).
 
 The opposite is *zēmioō*, to suffer a loss. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sets the two columns side by side: what good is it for a man to *kerdēsai* the whole world, if he loses his **nèfèsh** (*Mark* 8:36)?
 

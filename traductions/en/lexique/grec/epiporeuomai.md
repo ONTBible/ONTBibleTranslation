@@ -12,7 +12,7 @@ A crowd is forming. From every town, people have set out toward [[Yeshuaʿ-de-Na
 
 In Greek, the verb also serves for an army crossing a country, or for someone who comes before an assembly. You can even go through a thing in thought or with your eyes.
 
-To these people from several towns, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells the parable of a man who sets out too: the sower.
+To these people from several towns, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells the parable of a man who sets out too: [[Le-semeur|the sower]].
 
 ## How we know this
 

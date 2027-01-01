@@ -10,7 +10,7 @@ Lo que ha caído. El (*ptōma* / πτῶμα) viene del verbo *piptō*, «caer»
 
 Los discípulos de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] vienen a buscar el suyo, después de que le cortaran la cabeza. «*Se llevaron su* ptōma *y lo pusieron en una tumba*» (*Marcos* 6:29).
 
-El *Apocalipsis* muestra lo contrario. A dos testigos los matan en la gran ciudad, y los que los miran «*no dejan poner sus* ptōmata *en una tumba*» (*Apocalipsis* 11:9).
+El *Apocalipsis* muestra lo contrario. A [[Les-deux-temoins-de-la-vision|dos testigos]] los matan en la gran ciudad, y los que los miran «*no dejan poner sus* ptōmata *en una tumba*» (*Apocalipsis* 11:9).
 
 Una frase de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parece un proverbio: «*Dondequiera que esté el* ptōma, *allí se juntarán las águilas*» (*Mateo* 24:28).
 

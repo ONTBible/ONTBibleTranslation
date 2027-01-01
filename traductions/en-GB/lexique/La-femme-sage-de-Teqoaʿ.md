@@ -8,9 +8,9 @@
 
 ## The last ember
 
-She falls with her face to the ground: “*Help, O king!*” She is a widow, she says. Her two sons fought in a field, with no one to separate them, and one killed the other. The family is demanding the survivor in order to put him to death.
+She falls with her face to the ground: “*Help, O king!*” She is a widow, she says. Her two sons fought in a field, with no one to separate them, and [[Le-fils-meurtrier-dans-le-recit-de-la-femme-de-Teqoaʿ|one]] killed [[Le-fils-tue-dans-le-recit-de-la-femme-de-Teqoaʿ|the other]]. The family is demanding the survivor in order to put him to death.
 
-“*They would put out the ember that is left to me*” (*2 Samuel* 14:7). Her husband would no longer have either **shém** or descendants on the earth. The **shém** is the name, what remains of someone among the living.
+“*They would put out the ember that is left to me*” (*2 Samuel* 14:7). [[Le-mari-dans-le-recit-de-la-femme-de-Teqoaʿ|Her husband]] would no longer have either **shém** or descendants on the earth. The **shém** is the name, what remains of someone among the living.
 
 The king wants to send her away with a vague promise. She does not leave. She speaks again, twice, until he swears by **YHWH**: “*Not one hair of your son will fall to the ground*” (*2 Samuel* 14:11).
 

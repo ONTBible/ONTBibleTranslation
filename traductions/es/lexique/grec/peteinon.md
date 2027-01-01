@@ -18,7 +18,7 @@ El hebreo hace lo mismo. La Septuaginta, la traducción griega de la Biblia hebr
 
 «*Miren las* peteina *del* **shāmayim**: *no siembran, no cosechan, no acumulan en graneros, y su padre* […] *las alimenta*» (*Mateo* 6:26). En otro dicho, ellas tienen donde abrigarse, y el hijo del hombre no tiene donde apoyar la cabeza (*Mateo* 8:20).
 
-No siempre son bienvenidas. Cuando pasa el sembrador, una parte del grano cae al borde del camino, «*y las* peteina *vinieron y se lo comieron*» (*Marcos* 4:4).
+No siempre son bienvenidas. Cuando pasa [[Le-semeur|el sembrador]], una parte del grano cae al borde del camino, «*y las* peteina *vinieron y se lo comieron*» (*Marcos* 4:4).
 
 ### Una parte de lo vivo
 

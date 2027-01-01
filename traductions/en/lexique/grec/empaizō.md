@@ -10,7 +10,7 @@
 
 In (*empaizō* / ἐμπαίζω) you can hear *paizō*, “play”, the verb of a child having fun. Greek even says *empaizō* of someone frolicking in a dance. But when the game is aimed at someone, it means making fun of him.
 
-There is the mockery of passersby. A man lays the foundations of a tower and cannot finish. All those who are watching “*begin to* empaizein”: this man started building, and he was not able to finish (*Luke* 14:29-30).
+There is the mockery of passersby. [[L-homme-qui-batit-une-tour|A man]] lays the foundations of a tower and cannot finish. All those who are watching “*begin to* empaizein”: this man started building, and he was not able to finish (*Luke* 14:29-30).
 
 ### Being played
 

@@ -14,7 +14,7 @@
 
 At Delphi, Greek cities had their own (*thēsauros* / θησαυρός): a building for their riches. The word also names a granary, a strongroom, a small chest, and finally what is found inside. Our “treasure” comes from it, but it has kept mostly the contents.
 
-In *Matthew*, the two meet. The visitors from the East open “*their* thēsaurous” and take out gold, incense, and myrrh (*Matthew* 2:11): these are small chests. The master of a house brings “*out of his* thēsaurou *things new and old*” (*Matthew* 13:52): this is his storeroom. And the one that a man finds hidden in a field is indeed a treasure (*Matthew* 13:44).
+In *Matthew*, the two meet. The visitors from the East open “*their* thēsaurous” and take out gold, incense, and myrrh (*Matthew* 2:11): these are small chests. [[Le-maitre-de-maison-au-tresor|The master of a house]] brings “*out of his* thēsaurou *things new and old*” (*Matthew* 13:52): this is his storeroom. And the one that [[L-homme-au-tresor-cache|a man]] finds hidden in a field is indeed a treasure (*Matthew* 13:44).
 
 ### The storehouse of the rain
 

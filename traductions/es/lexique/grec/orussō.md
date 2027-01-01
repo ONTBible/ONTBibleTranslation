@@ -12,9 +12,9 @@
 
 Se abre la tierra para hacer en ella un hoyo, una zanja, un canal, una galería de topo: (*orussō* / ὀρύσσω). La palabra vale tanto para cavar el hoyo como para sacar del suelo lo que hay en él, una piedra o una planta.
 
-Dos parábolas la emplean. Un hombre planta una viña, la rodea con una cerca, y luego «ōruxen *en ella un lagar y construyó una torre*» (*Mateo* 21:33). En [[Markos|Mařqūs]], cava la pila que va debajo del lagar (*Marcos* 12:1).
+Dos parábolas la emplean. [[Le-maitre-de-la-vigne-louee|Un hombre]] planta una viña, la rodea con una cerca, y luego «ōruxen *en ella un lagar y construyó una torre*» (*Mateo* 21:33). En [[Markos|Mařqūs]], cava la pila que va debajo del lagar (*Marcos* 12:1).
 
-En la otra parábola, un esclavo ha recibido un solo talento. «*Se fue*, ōruxen *la tierra y escondió el dinero de su señor*» (*Mateo* 25:18). Los otros dos hicieron trabajar el suyo.
+En la otra parábola, [[Le-serviteur-qui-enterre-son-talent|un esclavo]] ha recibido un solo talento. «*Se fue*, ōruxen *la tierra y escondió el dinero de su señor*» (*Mateo* 25:18). Los otros dos hicieron trabajar el suyo.
 
 La Septuaginta, la traducción griega de la Biblia hebrea, solo tiene cinco usos comparados. Tres traducen *ḥāfař*, el verbo de los pozos que [[Yitsḥaq|Yitsḥāq]] vuelve a cavar después de su padre (*Génesis* 26:18).
 

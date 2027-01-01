@@ -10,7 +10,7 @@
 
 ### Rundherum
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] trägt „*einen Ledergürtel* peri *seine Hüften*“ (*Markus* 1:6). Ein Winzer will *peri* einen Feigenbaum graben (*Lukas* 13:8). Das kleine Wort (*peri* / περί) geht um eine Sache herum. Du hörst es noch in „Peripherie“ und „Periskop“.
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] trägt „*einen Ledergürtel* peri *seine Hüften*“ (*Markus* 1:6). [[Le-vigneron-du-figuier|Ein Winzer]] will *peri* einen Feigenbaum graben (*Lukas* 13:8). Das kleine Wort (*peri* / περί) geht um eine Sache herum. Du hörst es noch in „Peripherie“ und „Periskop“.
 
 Es geht auch um einen Menschen herum. „*Die* peri *ihn waren*“ (*Markus* 4:10), das sind die Gefährten von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], die Leute in seiner Umgebung. Und es geht um eine Stunde herum: „peri *die dritte Stunde*“ (*Matthäus* 20:3), also ungefähr um diese Zeit, genauer nicht.
 

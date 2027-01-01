@@ -14,7 +14,7 @@ You bend down, you pick up, you put together. (*Sullegō* / συλλέγω) is t
 
 In the Septuagint, the Greek translation of the Hebrew Bible, it stands mostly for (*lāqat* / לָקַט | *sullegō* / συλλέγω), “to gather up”: 8 of the 10 uses compared. It is the verb of the manna, which each one gathers according to what he eats (*Exodus* 16:16-18).
 
-Seven of the eight uses are in *Matthew*, and five belong to the parable of the weeds. The servants offer to go and gather them right away. The master refuses: “*No, for fear that while* sullegontes *the weeds, you uproot the wheat with them*” (*Matthew* 13:29).
+Seven of the eight uses are in *Matthew*, and five belong to the parable of the weeds. The servants offer to go and gather them right away. [[Le-maitre-du-champ-aux-ivraies|The master]] refuses: “*No, for fear that while* sullegontes *the weeds, you uproot the wheat with them*” (*Matthew* 13:29).
 
 At harvest time, the weeds will be gathered first. For the wheat, the sentence moves to another verb, *sunagō*, “to bring together” (*Matthew* 13:30).
 

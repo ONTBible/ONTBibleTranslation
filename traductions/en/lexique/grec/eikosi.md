@@ -16,7 +16,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, almost always uses it
 
 ### Counting, measuring
 
-A king is going to war. First he sits down and asks himself whether he can, with ten thousand men, face the one who is coming against him “*with* eikosi *thousand*” (*Luke* 14:31).
+[[Le-roi-qui-compte-ses-soldats|A king]] is going to war. First he sits down and asks himself whether he can, with ten thousand men, face [[L-autre-roi-aux-vingt-mille-hommes|the one who is coming against him]] “*with* eikosi *thousand*” (*Luke* 14:31).
 
 At sea, at night, sailors drop the sounding line: “*they found* eikosi *fathoms*”. A little farther on, they find fifteen (*Acts of the Apostles* 27:28). The bottom is rising, and they are afraid of the rocks.
 

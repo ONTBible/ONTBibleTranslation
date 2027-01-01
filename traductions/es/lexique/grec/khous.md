@@ -14,7 +14,7 @@
 
 La palabra viene de *kheō*, «verter, derramar». El *khous* es ==la tierra que se ha removido y echado en montón==: la que se saca de una zanja, el terraplén de una muralla, el polvo que queda en los pies después del camino. No es el suelo en su sitio: es la tierra movida, suelta, que vuela y se posa.
 
-El Nuevo Testamento solo lo emplea dos veces. Los enviados deben sacudirse «*el* khous *que está debajo de sus pies*» al salir de una ciudad que no los recibe, *Marcos* 6:11. Y ante la gran ciudad caída, la gente de mar «*se echó* khous *sobre la cabeza*», *Apocalipsis* 18:19.
+El Nuevo Testamento solo lo emplea dos veces. Los enviados deben sacudirse «*el* khous *que está debajo de sus pies*» al salir de una ciudad que no los recibe, *Marcos* 6:11. Y ante [[La-grande-prostituee|la gran ciudad]] caída, la gente de mar «*se echó* khous *sobre la cabeza*», *Apocalipsis* 18:19.
 
 ### Siempre el ʿāfāř
 

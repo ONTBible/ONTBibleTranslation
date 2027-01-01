@@ -8,7 +8,7 @@ El rey acepta. A ella no se la oye. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmY�
 
 ## Una palabra rara
 
-La palabra hebrea no es **malkāh**, la palabra corriente para una reina. Es (*shégal* / שֵׁגַל). Solo se encuentra dos veces en hebreo en la Biblia. La otra vez es en un canto para un rey: «*la reina está de pie a tu derecha, con el oro* de [[ʾOfir|ʾŌfīř]]» (*Salmos* 45:10 (45:9)).
+La palabra hebrea no es **malkāh**, la palabra corriente para una reina. Es (*shégal* / שֵׁגַל). Solo se encuentra dos veces en hebreo en la Biblia. La otra vez es en un canto para [[Le-roi-du-psaume-45|un rey]]: «[[La-reine-du-psaume-45|la reina]] *está de pie a tu derecha, con el oro* de [[ʾOfir|ʾŌfīř]]» (*Salmos* 45:10 (45:9)).
 
 El arameo de *Daniel* tiene la misma palabra en plural, para las mujeres que beben con el rey [[Belshaʾtstsar|Bélshaʾtstsař]] (*Daniel* 5:2). Puede, pues, designar a la reina, o a otra esposa del rey.
 

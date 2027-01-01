@@ -14,7 +14,7 @@ Se reparte una cosa en dos partes iguales: cada una es la mitad, (*hēmisus* / �
 
 Dos hombres prometen una mitad. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] le jura a una muchacha que acaba de bailar: «*Todo lo que me pidas te lo daré, hasta* hēmisous *de mi reino*» (*Marcos* 6:23). [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]], en cambio, da: «*Mira*, ta hēmisia *de mis bienes, Señor, se los doy a los pobres*» (*Lucas* 19:8).
 
-En el Apocalipsis, la palabra corta el tiempo. Dos muertos se quedan sin tumba «*tres días y* hēmisu» (*Apocalipsis* 11:9).
+En el Apocalipsis, la palabra corta el tiempo. [[Les-deux-temoins-de-la-vision|Dos muertos]] se quedan sin tumba «*tres días y* hēmisu» (*Apocalipsis* 11:9).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la emplea para (*ḥătsī* / חֲצִי | *hēmisus* / ἥμισυς), «la mitad», en 77 casos de 90. Los otros trece traducen *maḥătsīth*, una palabra del mismo sentido.
 

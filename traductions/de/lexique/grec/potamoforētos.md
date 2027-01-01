@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Eine Schlange speit Wasser hinter einer Frau her, „*wie einen Strom, um sie* potamoforētos *zu machen*“ (*Offenbarung* 12:15). Das Wort (*potamoforētos* / ποταμοφόρητος) besteht aus zwei Teilen: *potamos*, der Fluss, und eine Ableitung vom Verb „tragen“. Gemeint ist, ==was die Strömung mitreißt==.
+Eine Schlange speit Wasser hinter [[La-femme-vetue-du-soleil|einer Frau]] her, „*wie einen Strom, um sie* potamoforētos *zu machen*“ (*Offenbarung* 12:15). Das Wort (*potamoforētos* / ποταμοφόρητος) besteht aus zwei Teilen: *potamos*, der Fluss, und eine Ableitung vom Verb „tragen“. Gemeint ist, ==was die Strömung mitreißt==.
 
 Es steht nur hier, und die Frau wird nicht mitgerissen. Im nächsten Vers kommt ihr die **ʾèřèts** zu Hilfe: Sie „*öffnete ihren Mund und verschlang den Strom*“ (*Offenbarung* 12:16).
 

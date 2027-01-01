@@ -6,7 +6,7 @@
 
 ## What the word says
 
-A father tells his son to go and work in the vineyard. “*I do not want to*”, he answers; “*but later,* metamelētheis, *he went*” (*Matthew* 21:29). The verb (*metamelomai* / μεταμέλομαι) speaks of ==the regret that comes afterward==, and sometimes of the change of conduct that follows it. It is made of *meta*, “after”, and of a verb that means “to care, to be concerned”.
+[[Le-pere-qui-envoie-ses-deux-fils-a-la-vigne|A father]] tells [[Le-premier-fils-envoye-a-la-vigne|his son]] to go and work in the vineyard. “*I do not want to*”, he answers; “*but later,* metamelētheis, *he went*” (*Matthew* 21:29). The verb (*metamelomai* / μεταμέλομαι) speaks of ==the regret that comes afterward==, and sometimes of the change of conduct that follows it. It is made of *meta*, “after”, and of a verb that means “to care, to be concerned”.
 
 [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], seeing [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] condemned, *metamelētheis*, brings back the thirty pieces of silver (*Matthew* 27:3). [[Shaʾul-de-Tarsos|Shāʾūl]] has hurt the Corinthians with a letter: “*I do not* metamelomai *it*” (*2 Corinthians* 7:8).
 

@@ -12,7 +12,7 @@
 
 ### El cuerpo en tierra
 
-Un servidor debe una suma que no puede devolver. Cae delante de su amo y «prosekunei» mientras pide un plazo (*Mateo* 18:26). El verbo (*proskuneō* / προσκυνέω) dice ese gesto: ==postrarse ante alguien más grande que uno==.
+[[Le-serviteur-sans-pitie|Un servidor]] debe una suma que no puede devolver. Cae delante de [[Le-roi-qui-regle-ses-comptes|su amo]] y «prosekunei» mientras pide un plazo (*Mateo* 18:26). El verbo (*proskuneō* / προσκυνέω) dice ese gesto: ==postrarse ante alguien más grande que uno==.
 
 Contiene *kuneō*, «dar un beso». Quizá al principio se lanzaba un beso hacia el dios, pero no es seguro. Los griegos lo usan para sus dioses, para los lugares sagrados y para la costumbre oriental de echarse al suelo ante un rey. Un autor cuenta que se lo enseñaban hasta a los elefantes.
 
@@ -26,7 +26,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, es aquí de una gran 
 
 A veces alguien rechaza este gesto. [[Kornelios|Kornēlios]] cae a los pies de [[Kefaʾ|Kéfāʾ]], que lo levanta: «*Levántate; yo también soy un* **ʾādām**» (*Hechos de los Apóstoles* 10:26). En el *Apocalipsis*, el que cuenta la visión quiere postrarse ante un **malʾākh**, que no lo acepta: «*ante* **ʾĔlohīm** proskunēson» (*Apocalipsis* 22:9).
 
-Ese libro tiene 24 de los 60 usos. Los veinticuatro ancianos se postran allí ante el que está sentado en el trono (*Apocalipsis* 4:10). Otros se postran ante la bestia (*Apocalipsis* 13:4).
+Ese libro tiene 24 de los 60 usos. Los veinticuatro ancianos se postran allí ante el que está sentado en el trono (*Apocalipsis* 4:10). Otros se postran ante [[Le-huitieme-roi-de-la-vision|la bestia]] (*Apocalipsis* 13:4).
 
 ### ¿En qué lugar?
 

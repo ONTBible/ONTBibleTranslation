@@ -19,7 +19,7 @@ According to Josephus, they hold that what is written in the *tōřāh* is bindi
 
 ## A woman and seven brothers
 
-They say that there is no resurrection (*Mark* 12:18). One day, at the Temple, they put a question to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. A woman has had seven husbands, seven brothers, who died one after the other. “*At the resurrection, then, which of the seven will she be the wife of?*” (*Matthew* 22:28).
+They say that there is no resurrection (*Mark* 12:18). One day, at the Temple, they put a question to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[La-femme-aux-sept-freres|A woman]] has had seven husbands, [[Les-sept-freres|seven brothers]], who died one after the other. “*At the resurrection, then, which of the seven will she be the wife of?*” (*Matthew* 22:28).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers them from the *tōřāh*, which they accept. In it, **ʾĔlohīm** says: I am the **ʾĔlohīm** of [[ʾAvraham|ʾAvřāhām]], of [[Yitsḥaq|Yitsḥāq]] and of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. ==“*He is not* **ʾĔlohīm** *of the dead, but of the living*”== (*Matthew* 22:32).
 

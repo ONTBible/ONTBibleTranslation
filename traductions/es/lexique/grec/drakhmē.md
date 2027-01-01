@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Una mujer tiene diez monedas de plata. Si pierde una, dice [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], enciende una lámpara, barre la casa y «*busca con cuidado hasta que la encuentra*» (*Lucas* 15:8). Después llama a sus amigas y a sus vecinas: «*Alégrense conmigo, porque encontré la* drakhmēn *que había perdido*» (*Lucas* 15:9).
+[[La-femme-aux-dix-drachmes|Una mujer]] tiene diez monedas de plata. Si pierde una, dice [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], enciende una lámpara, barre la casa y «*busca con cuidado hasta que la encuentra*» (*Lucas* 15:8). Después llama a sus amigas y a sus vecinas: «*Alégrense conmigo, porque encontré la* drakhmēn *que había perdido*» (*Lucas* 15:9).
 
 La (*drakhmē* / δραχμή) es la moneda de plata de los griegos. Vale seis óbolos, más o menos el denario de los romanos. La palabra solo aparece en esos dos versículos.
 

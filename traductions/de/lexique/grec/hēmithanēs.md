@@ -10,7 +10,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann geht von [[Yerushalayim|Yəřūshālayim]] nach [[Yeriḥo|Yəřīḥō]] hinab und fällt Räubern in die Hände. Sie ziehen ihn aus, schlagen ihn, „*und sie gingen weg und ließen ihn* hēmithanē *liegen*“ (*Lukas* 10:30).
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Ein Mann]] geht von [[Yerushalayim|Yəřūshālayim]] nach [[Yeriḥo|Yəřīḥō]] hinab und fällt Räubern in die Hände. Sie ziehen ihn aus, schlagen ihn, „*und sie gingen weg und ließen ihn* hēmithanē *liegen*“ (*Lukas* 10:30).
 
 (*hēmithanēs* / ἡμιθανής) verbindet *hēmi-*, „halb“, mit der Wurzel von *thnēskō*, „sterben“: halb tot. Das Deutsche baut es genauso, und nichts geht dabei verloren.
 

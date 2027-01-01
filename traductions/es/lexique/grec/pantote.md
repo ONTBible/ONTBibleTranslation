@@ -8,7 +8,7 @@
 
 ### En todo momento
 
-«*Hijo, tú estás* pantote *conmigo*» (*Lucas* 15:31). El padre se lo dice al mayor de sus hijos, que se niega a entrar en la fiesta. (*pantote* / πάντοτε) está sacada de *pas*, «todo»: sea cual sea el momento. Es una palabra tardía, que los autores clásicos casi no usan.
+«*Hijo, tú estás* pantote *conmigo*» (*Lucas* 15:31). [[Le-pere-des-deux-fils|El padre]] se lo dice al [[Le-fils-aine-qui-ne-veut-pas-entrer|mayor de sus hijos]], que se niega a entrar en la fiesta. (*pantote* / πάντοτε) está sacada de *pas*, «todo»: sea cual sea el momento. Es una palabra tardía, que los autores clásicos casi no usan.
 
 ### Sin fin, o cada vez
 

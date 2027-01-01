@@ -10,7 +10,7 @@
 
 ### War and battle
 
-A king has ten thousand men. Another is coming at him with twenty thousand. Before going to the (*polemos* / πόλεμος), he sits down and asks himself whether he is able to do it (*Luke* 14:31). If not, he sends to ask what leads to **shālōm**, while the other is still far away.
+[[Le-roi-qui-compte-ses-soldats|A king]] has ten thousand men. [[L-autre-roi-aux-vingt-mille-hommes|Another]] is coming at him with twenty thousand. Before going to the (*polemos* / πόλεμος), he sits down and asks himself whether he is able to do it (*Luke* 14:31). If not, he sends to ask what leads to **shālōm**, while the other is still far away.
 
 English separates the war, which lasts, from the battle, which is fought in a day. The Greek *polemos* covers both. It is even said of a fight between two men. “*If the trumpet gives a sound that is not clear, who will get ready for the* polemos?” (*1 Corinthians* 14:8): here it is the fight close at hand.
 

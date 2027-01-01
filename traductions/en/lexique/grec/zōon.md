@@ -18,7 +18,7 @@ In three letters, these are animals. The **kohén gādōl** brings the blood of 
 
 The other twenty uses are in *Revelation*, and they are always the same beings. In the middle of the throne and around it, “*four* zōa *full of eyes in front and behind*” (*Revelation* 4:6). The first is like a lion, the second like a calf, the third has something like a man's face, the fourth is like an eagle in flight.
 
-“Animals” brings them down, and “beasts”, the word of the King James Version, is misleading, because the beast that comes up out of the sea has another name, *thērion* (*Revelation* 13:1). ==It is better to say: the four living beings.==
+“Animals” brings them down, and “beasts”, the word of the King James Version, is misleading, because [[Le-huitieme-roi-de-la-vision|the beast that comes up out of the sea]] has another name, *thērion* (*Revelation* 13:1). ==It is better to say: the four living beings.==
 
 ### Those of [[Yeḥezqeʾl|YəḥèzqÉʾl]]
 

@@ -14,7 +14,7 @@ Man bückt sich, man hebt auf, man legt zusammen. (*Sullegō* / συλλέγω) 
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht es vor allem (*lāqat* / לָקַט | *sullegō* / συλλέγω), „auflesen“: an 8 von 10 verglichenen Stellen. Das ist das Verb für das Manna, von dem jeder so viel aufliest, wie er isst (*Exodus* 16:16-18).
 
-Sieben der acht Stellen stehen bei *Matthäus*, und fünf davon gehören zum Gleichnis vom Unkraut. Die Sklaven schlagen vor, es sofort einzusammeln. Der Herr lehnt ab: „*Nein, damit ihr nicht, wenn ihr das Unkraut* sullegontes, *mit ihm den Weizen ausreißt*“ (*Matthäus* 13:29).
+Sieben der acht Stellen stehen bei *Matthäus*, und fünf davon gehören zum Gleichnis vom Unkraut. Die Sklaven schlagen vor, es sofort einzusammeln. [[Le-maitre-du-champ-aux-ivraies|Der Herr]] lehnt ab: „*Nein, damit ihr nicht, wenn ihr das Unkraut* sullegontes, *mit ihm den Weizen ausreißt*“ (*Matthäus* 13:29).
 
 Bei der Ernte wird das Unkraut zuerst eingesammelt. Für den Weizen wechselt der Satz zu einem anderen Verb, *sunagō*, „zusammenbringen“ (*Matthäus* 13:30).
 

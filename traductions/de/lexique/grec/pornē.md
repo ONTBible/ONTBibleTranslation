@@ -12,7 +12,7 @@
 
 Die (*pornē* / πόρνη) ist die Prostituierte. Die Wörterbücher bringen ihren Namen mit dem Gedanken des Verkaufens zusammen: Bei den Griechen waren diese Frauen häufig ==gekaufte Sklavinnen==.
 
-Im Mund eines älteren Sohnes ist das Wort ein Vorwurf. Sein Bruder, sagt er zu ihrem Vater, „*hat dein Vermögen mit* pornai *durchgebracht*“ (*Lukas* 15:30). Die Erzählung selbst hatte nur von einem ausschweifenden Leben gesprochen (*Lukas* 15:13).
+Im Mund [[Le-fils-aine-qui-ne-veut-pas-entrer|eines älteren Sohnes]] ist das Wort ein Vorwurf. [[Le-fils-qui-part-au-loin|Sein Bruder]], sagt er zu ihrem Vater, „*hat dein Vermögen mit* pornai *durchgebracht*“ (*Lukas* 15:30). Die Erzählung selbst hatte nur von einem ausschweifenden Leben gesprochen (*Lukas* 15:13).
 
 ### Die, die vorangehen
 
@@ -22,7 +22,7 @@ In der Septuaginta haben 25 von 29 verglichenen Stellen ein Wort aus der Familie
 
 ### Die Stadt
 
-In einer Vision sitzt „*die große* pornē“ an vielen Wassern (*Offenbarung* 17:1). Auf ihrer Stirn steht der Name von [[Bavel|Bāvèl]], und am Ende sagt das Kapitel, was sie ist: „*die große Stadt*“, die über die Könige der **ʾèřèts** herrscht (*Offenbarung* 17:18).
+In einer Vision sitzt „*die große* pornē“ an vielen Wassern (*Offenbarung* 17:1). Auf ihrer Stirn steht der Name von [[Bavel|Bāvèl]], und am Ende sagt das Kapitel, was [[La-grande-prostituee|sie]] ist: „*die große Stadt*“, die über die Könige der **ʾèřèts** herrscht (*Offenbarung* 17:18).
 
 ## Woher wir das wissen
 

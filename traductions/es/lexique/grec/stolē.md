@@ -12,7 +12,7 @@ Equipar un ejército, equipar a alguien: la (*stolē* / στολή) es primero e
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce en 37 de los 53 usos (*bègèd* / בֶּגֶד | *stolē* / στολή), la palabra hebrea corriente para una prenda.
 
-Aquí, la ropa dice el rango. Hay escribas que «*gustan de pasearse con* stolais» y de ser saludados en las plazas (*Marcos* 12:38). Para el hijo que ha vuelto, el padre ordena: «*Pronto, traigan una* stolēn, *la primera, y vístanlo*» (*Lucas* 15:22).
+Aquí, la ropa dice el rango. Hay escribas que «*gustan de pasearse con* stolais» y de ser saludados en las plazas (*Marcos* 12:38). Para [[Le-fils-qui-part-au-loin|el hijo que ha vuelto]], [[Le-pere-des-deux-fils|el padre]] ordena: «*Pronto, traigan una* stolēn, *la primera, y vístanlo*» (*Lucas* 15:22).
 
 Cinco usos de nueve están en el *Apocalipsis*, donde las *stolai* son blancas, o bien lavadas. Las lleva una multitud que nadie puede contar. Esas personas las han blanqueado «*en la sangre del cordero*» (*Apocalipsis* 7:14).
 

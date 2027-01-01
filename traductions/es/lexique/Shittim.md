@@ -24,7 +24,7 @@ Una plaga golpea el campamento. Un hombre trae entonces a una mujer de [[Midyan|
 
 ## La partida
 
-Y sin embargo es desde aquí desde donde se entra en el país. Desde Shittīm, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] envía a dos hombres a mirar [[Yeriḥo|Yəřīḥō]] en secreto. Duermen en casa de [[Raḥav|Řāḥāv]] (*Josué* 2:1). Luego, una mañana, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] se levanta temprano, y todo el pueblo deja Shittīm para ir a la orilla del [[Yarden|Yařdén]] (*Josué* 3:1).
+Y sin embargo es desde aquí desde donde se entra en el país. Desde Shittīm, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] envía a [[Les-deux-espions-de-Yeriḥo|dos hombres]] a mirar [[Yeriḥo|Yəřīḥō]] en secreto. Duermen en casa de [[Raḥav|Řāḥāv]] (*Josué* 2:1). Luego, una mañana, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] se levanta temprano, y todo el pueblo deja Shittīm para ir a la orilla del [[Yarden|Yařdén]] (*Josué* 3:1).
 
 El **nāvīʾ** [[Mikhah|Mīkhāh]] lo recuerda: «*desde Shittīm hasta* [[Gilgal|Gilgāl]]» (*Miqueas* 6:5). Son los dos campamentos, antes y después del río.
 

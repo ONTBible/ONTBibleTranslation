@@ -11,7 +11,7 @@
 
 El que tiene la posada lleva el mismo nombre que su casa: (*pandokheus* / πανδοχεύς), «el que recibe a todo el mundo». Algunos griegos llegaron a llamar así al número diez, porque lo contiene todo.
 
-En el relato, el herido acaba de llegar a la posada. Al día siguiente, el hombre de [[Shomron|Shoməřōn]] saca dos denarios y se los da al *pandokheus*: «*Cuida de él, y lo que gastes de más, yo te lo devolveré a mi regreso*» (*Lucas* 10:35). El posadero no dice nada. El relato se detiene en esa promesa.
+En el relato, [[L-homme-blesse-sur-la-route-de-Yeriḥo|el herido]] acaba de llegar a la posada. Al día siguiente, [[Le-Samaritain-qui-s-arrete|el hombre]] de [[Shomron|Shoməřōn]] saca dos denarios y se los da al *pandokheus*: «*Cuida de él, y lo que gastes de más, yo te lo devolveré a mi regreso*» (*Lucas* 10:35). [[L-aubergiste|El posadero]] no dice nada. El relato se detiene en esa promesa.
 
 ## Cómo lo sabemos
 

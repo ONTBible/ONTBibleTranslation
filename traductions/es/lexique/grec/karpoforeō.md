@@ -8,9 +8,9 @@
 
 ## Lo que dice la palabra
 
-«*Por sí sola la tierra* da fruto, *primero la hierba, luego la espiga, luego trigo que llena la espiga*» (*Marcos* 4:28). El sembrador duerme y se levanta, y no sabe cómo ocurre. El verbo (*karpoforeō* / καρποφορέω) lo dice en una palabra: *karpos*, el fruto, y *foreō*, llevar.
+«*Por sí sola la tierra* da fruto, *primero la hierba, luego la espiga, luego trigo que llena la espiga*» (*Marcos* 4:28). [[L-homme-qui-seme-et-qui-dort|El sembrador]] duerme y se levanta, y no sabe cómo ocurre. El verbo (*karpoforeō* / καρποφορέω) lo dice en una palabra: *karpos*, el fruto, y *foreō*, llevar.
 
-La misma imagen pasa a las personas. En la parábola del sembrador, el grano sembrado en la tierra buena es el que oye la palabra y la comprende, «*el que* da fruto *y produce, uno ciento, otro sesenta, otro treinta*» (*Mateo* 13:23).
+La misma imagen pasa a las personas. En la parábola del [[Le-semeur|sembrador]], el grano sembrado en la tierra buena es el que oye la palabra y la comprende, «*el que* da fruto *y produce, uno ciento, otro sesenta, otro treinta*» (*Mateo* 13:23).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] se sirve de ella para decir a quién le toca la cosecha. Escribe a los romanos: «*para que* demos fruto *para* **ʾĔlohīm**» (*Romanos* 7:4). Pero enseguida habla de un tiempo en que las pasiones actuaban en nosotros, «*para* dar fruto *para la muerte*» (*Romanos* 7:5). ==El verbo no dice si el fruto es bueno.==
 

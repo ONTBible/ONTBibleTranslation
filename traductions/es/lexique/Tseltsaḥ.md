@@ -15,7 +15,7 @@
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] busca las asnas de su padre. No las encuentra. En cambio, [[Shemuʾel|ShəmūʾÉl]] le derrama aceite sobre la cabeza: será jefe de [[Yisraʾel|YisřāʾÉl]].
 
-Para que lo crea, [[Shemuʾel|ShəmūʾÉl]] le anuncia lo que le va a pasar en el camino de vuelta. Primero, dos hombres, «*cerca de la tumba de [[Raḥel|Řāḥél]], en la frontera de [[Binyamin|Binyāmin]], en Tsèltsaḥ*». Le dirán que las asnas han aparecido y que ahora su padre se inquieta por él (*1 Samuel* 10:2).
+Para que lo crea, [[Shemuʾel|ShəmūʾÉl]] le anuncia lo que le va a pasar en el camino de vuelta. Primero, [[Les-deux-hommes-du-tombeau-de-Raḥel|dos hombres]], «*cerca de la tumba de [[Raḥel|Řāḥél]], en la frontera de [[Binyamin|Binyāmin]], en Tsèltsaḥ*». Le dirán que las asnas han aparecido y que ahora su padre se inquieta por él (*1 Samuel* 10:2).
 
 El lugar solo se nombra ahí. Nadie sabe situarlo. La vieja traducción griega no leyó en ello un nombre: habla de hombres que saltan.
 

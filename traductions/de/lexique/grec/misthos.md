@@ -11,7 +11,7 @@
 
 ### Was man dem schuldet, der arbeitet
 
-Es wird Abend. Der Herr des Weinbergs sagt zu seinem Verwalter: „*Ruf die Arbeiter und gib ihnen den* misthon“ (*Matthäus* 20:8). Der (*misthos* / μισθός) ist der Lohn. In Griechenland gilt das Wort für den Arbeiter, den Arzt und den Richter aus dem Volk, und auch für den Preis eines Esels oder eines Schiffs, das man mietet.
+Es wird Abend. [[Le-maitre-de-la-vigne-aux-ouvriers|Der Herr des Weinbergs]] sagt zu [[L-intendant-de-la-vigne|seinem Verwalter]]: „*Ruf die Arbeiter und gib ihnen den* misthon“ (*Matthäus* 20:8). Der (*misthos* / μισθός) ist der Lohn. In Griechenland gilt das Wort für den Arbeiter, den Arzt und den Richter aus dem Volk, und auch für den Preis eines Esels oder eines Schiffs, das man mietet.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht es für ein ebenso handfestes hebräisches Wort: (*sākhāř* / שָׂכָר | *misthos* / μισθός), der Lohn, an 21 von 28 verglichenen Stellen.
 

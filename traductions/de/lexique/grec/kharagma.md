@@ -14,7 +14,7 @@ Das glühende Eisen auf der Haut eines Kamels, das Bild, das man in eine Münze 
 
 In [[Athenai|Athēnai]] will [[Shaʾul-de-Tarsos|Shāʾūl]] nicht, dass man sich das Göttliche so vorstellt wie „*Gold, Silber oder Stein,* kharagmati *der Kunst und der Phantasie eines Menschen*“ (*Apostelgeschichte* 17:29). Das Wort meint dort ein bildhauerisches Werk.
 
-Die sieben anderen Stellen stehen in der *Offenbarung*, für das Zeichen des Tieres. Man bekommt es auf die rechte Hand oder auf die Stirn, und niemand kann „*kaufen oder verkaufen außer dem, der den* kharagma *hat, den Namen des Tieres oder die Zahl seines Namens*“ (*Offenbarung* 13:17). Ein Grieche dachte bei diesem Wort schon an Münzen und gestempelte Urkunden. Wie dieses Zeichen gemacht wird, sagt der Text nicht.
+Die sieben anderen Stellen stehen in der *Offenbarung*, für das Zeichen [[Le-huitieme-roi-de-la-vision|des Tieres]]. Man bekommt es auf die rechte Hand oder auf die Stirn, und niemand kann „*kaufen oder verkaufen außer dem, der den* kharagma *hat, den Namen des Tieres oder die Zahl seines Namens*“ (*Offenbarung* 13:17). Ein Grieche dachte bei diesem Wort schon an Münzen und gestempelte Urkunden. Wie dieses Zeichen gemacht wird, sagt der Text nicht.
 
 ## Woher wir das wissen
 

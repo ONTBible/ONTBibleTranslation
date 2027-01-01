@@ -11,7 +11,7 @@
 
 ### Der Fuß, der näher kommt
 
-Der (*pous* / πούς) ist der Fuß, bei Menschen wie bei Tieren. Das Tier, das aus dem Meer steigt, hat die Füße eines Bären (*Offenbarung* 13:2). Im Griechischen kann das Wort auch das Bein mit einschließen.
+Der (*pous* / πούς) ist der Fuß, bei Menschen wie bei Tieren. [[Le-huitieme-roi-de-la-vision|Das Tier, das aus dem Meer steigt]], hat die Füße eines Bären (*Offenbarung* 13:2). Im Griechischen kann das Wort auch das Bein mit einschließen.
 
 Der Fuß ist auch ==jemand, der kommt==. „*Sieh, die* podes *derer, die deinen Mann begraben haben, sind an der Tür*“, sagt [[Kefaʾ|Kéfāʾ]] (*Apostelgeschichte* 5:9). [[Shaʾul-de-Tarsos|Shāʾūl]] führt die Schrift an: „*Wie schön sind die* podes *derer, die Gutes verkünden!*“ (*Römer* 10:15). Im Hebräischen sind es die Füße eines einzigen Boten, des **məvasséř**, auf den Bergen (*Jesaja* 52:7).
 

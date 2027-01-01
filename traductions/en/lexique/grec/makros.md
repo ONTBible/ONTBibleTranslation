@@ -19,7 +19,7 @@ English has two words, “long” and “far”. Greek makes do here with only o
 
 ### A distant country
 
-Two parables measure distance. The younger son leaves “*for a* makran *country*” (*Luke* 15:13). A man of high birth also goes away “*to a* makran *country*”, to receive a kingdom and come back (*Luke* 19:12).
+Two parables measure distance. [[Le-fils-qui-part-au-loin|The younger son]] leaves “*for a* makran *country*” (*Luke* 15:13). [[L-homme-bien-ne-qui-va-chercher-un-royaume|A man of high birth]] also goes away “*to a* makran *country*”, to receive a kingdom and come back (*Luke* 19:12).
 
 This form, *makran*, became fixed. Used alone, it turned into a little word of its own, which means “far”.
 

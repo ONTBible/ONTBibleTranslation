@@ -10,7 +10,7 @@
 
 The other uses are at sea. In *Acts of the Apostles*, [[Shaʾul-de-Tarsos|Shāʾūl]] is a prisoner on a ship caught in a storm. A **malʾākh** has spoken to him during the night: “*look,* **ʾĔlohīm** *has made you a gift of all those who* pleontas *with you*” (*Acts of the Apostles* 27:24).
 
-When the great city of *Revelation* falls, those who live from the sea stop at a distance: pilots, sailors, and “*everyone* pleōn *to a place*” (*Revelation* 18:17). The expression is unusual; it probably means people who travel by sea.
+When [[La-grande-prostituee|the great city]] of *Revelation* falls, those who live from the sea stop at a distance: pilots, sailors, and “*everyone* pleōn *to a place*” (*Revelation* 18:17). The expression is unusual; it probably means people who travel by sea.
 
 ## How we know this
 

@@ -27,7 +27,7 @@ Du findest es eine Seite weiter wieder, in [[Bavel|Bāvèl]] — **YHWH** *zerst
 
 ## Der Händler
 
-Das Wort bedeutete am Ende etwas anderes: ==ein Händler==. Die Frau in *Sprichwörter* 31:24 webt Gürtel und verkauft sie „*dem kənaʿănī*“. Die Leute an der Küste trieben so viel Handel, dass ihr Name zu einem Beruf geworden war.
+Das Wort bedeutete am Ende etwas anderes: ==ein Händler==. [[La-ʾeshet-ḥayil|Die Frau]] in *Sprichwörter* 31:24 webt Gürtel und verkauft sie „*dem kənaʿănī*“. Die Leute an der Küste trieben so viel Handel, dass ihr Name zu einem Beruf geworden war.
 
 ## Auf Griechisch
 

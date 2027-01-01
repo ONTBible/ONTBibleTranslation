@@ -8,7 +8,7 @@
 
 The crowd has just eaten. “*At once he* ēnankasen *the disciples to get into the boat*” (*Matthew* 14:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] makes them do it, and the story does not say why. (*anankazō* / ἀναγκάζω) is to leave no choice.
 
-==The means can be force, or only insistence.== The Greeks say it of torture, and also of an argument that cannot be answered. In the parable of the feast, the master sends his servant out to the people on the roads: “anankason *them to come in, so that my house may be filled*” (*Luke* 14:23). A servant on his own does not drag in a crowd. It sounds more like an invitation that will not let go.
+==The means can be force, or only insistence.== The Greeks say it of torture, and also of an argument that cannot be answered. In the parable of the feast, [[L-homme-au-grand-repas|the master]] sends [[Le-serviteur-du-grand-repas|his servant]] out to the people on the roads: “anankason *them to come in, so that my house may be filled*” (*Luke* 14:23). A servant on his own does not drag in a crowd. It sounds more like an invitation that will not let go.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], for his part, knew the harsh version. He used to punish the disciples in the synagogues and “*force them to blaspheme*” (*Acts of the Apostles* 26:11). The tense of the verb can mean that he did it often, or that he was trying to. Nothing shows whether they gave in.
 

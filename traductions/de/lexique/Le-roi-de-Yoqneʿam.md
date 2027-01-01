@@ -2,7 +2,7 @@
 
 ## Ein König vom Kařmèl
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] und die Söhne von [[Yisraʾel|YisřāʾÉl]] haben die Könige des Landes besiegt, westlich des [[Yarden|Yařdén]]. Das Buch zählt sie einen nach dem anderen. Bei diesem gibt es an, wo die Stadt liegt: „*der* **mèlèkh** *von Yoqnŏʿām, am* [[Karmel|Kařmèl]], *einer*“ (*Josua* 12:22).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] und die Söhne von [[Yisraʾel|YisřāʾÉl]] haben die Könige des Landes besiegt, westlich des [[Yarden|Yařdén]]. Das Buch zählt sie einen nach dem anderen. Bei diesem gibt es an, wo die Stadt liegt: „*der* **mèlèkh** *von* [[Yoqneʿam|Yoqnŏʿām]], *am* [[Karmel|Kařmèl]], *einer*“ (*Josua* 12:22).
 
 Das ist alles, was man von ihm weiß. Der Text sagt weder seinen Namen noch, wo er gekämpft hat oder wie er gestorben ist.
 

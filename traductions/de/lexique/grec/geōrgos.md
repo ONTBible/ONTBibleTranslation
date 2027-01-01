@@ -10,11 +10,11 @@
 
 ## Was das Wort sagt
 
-Ein Mann pflanzt einen Weinberg, umgibt ihn mit einem Zaun, gräbt eine Kelter, baut einen Turm. Dann verpachtet er ihn an *geōrgoi* und reist weit weg (*Markus* 12:1). Der (*geōrgos* / γεωργός) ist der, der den Boden bearbeitet. Das Wort verbindet *gē*, die Erde, und *ergon*, die Arbeit.
+[[Le-maitre-de-la-vigne-louee|Ein Mann]] pflanzt einen Weinberg, umgibt ihn mit einem Zaun, gräbt eine Kelter, baut einen Turm. Dann verpachtet er ihn an *geōrgoi* und reist weit weg (*Markus* 12:1). Der (*geōrgos* / γεωργός) ist der, der den Boden bearbeitet. Das Wort verbindet *gē*, die Erde, und *ergon*, die Arbeit.
 
 ### Er bebaut das Land, es gehört ihm nicht immer
 
-Im Deutschen muss man zwischen „Bauer“ und „Winzer“ wählen. Das griechische Wort gilt für das Feld, den Weinberg und den Garten. Es kann den *geōrgos* auch dem Herrn des Gutes gegenüberstellen. Davon lebt das Gleichnis: Die *geōrgoi* sehen den Sohn kommen und sagen zueinander: „*Das ist der Erbe. Kommt, töten wir ihn und nehmen wir uns sein Erbe*“ (*Matthäus* 21:38).
+Im Deutschen muss man zwischen „Bauer“ und „Winzer“ wählen. Das griechische Wort gilt für das Feld, den Weinberg und den Garten. Es kann den *geōrgos* auch dem Herrn des Gutes gegenüberstellen. Davon lebt das Gleichnis: Die *geōrgoi* sehen [[Le-fils-du-maitre-de-la-vigne|den Sohn]] kommen und sagen zueinander: „*Das ist der Erbe. Kommt, töten wir ihn und nehmen wir uns sein Erbe*“ (*Matthäus* 21:38).
 
 Anderswo kommt der Titel **ʾĔlohīm** selbst zu: „*Ich bin der Weinstock, der wahre, und mein Vater ist der* geōrgos“, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Johannes* 15:1). Im nächsten Vers nimmt dieser *geōrgos* die Reben ohne Frucht weg und reinigt die anderen.
 

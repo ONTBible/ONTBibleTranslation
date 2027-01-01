@@ -20,7 +20,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, 63 de los 68 usos 
 
 ### Tres verbos
 
-Un rico muere «*y* etafē» (*Lucas* 16:22). Del pobre del mismo relato no se cuenta ningún entierro: se lo llevan unos **malʾākhīm**.
+[[Le-riche-a-la-porte-d-ʾElʿazar|Un rico]] muere «*y* etafē» (*Lucas* 16:22). Del pobre del mismo relato no se cuenta ningún entierro: se lo llevan unos **malʾākhīm**.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] transmite lo que él mismo recibió sobre el Ungido: murió, «*y* etafē, *y fue levantado de entre los muertos al tercer día*» (*1 Corintios* 15:4). ==El entierro tiene su lugar en la lista.==
 

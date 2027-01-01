@@ -10,7 +10,7 @@
 
 ## The **Shém**
 
-(*Tiřtsāh* / תִּרְצָה). The name means “pleasure”, or “beauty”. A city of [[Kenaʿan|Kənaʿan]] also bears it. A love song mentions it: “*You are beautiful, my friend, like [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]*” (*Song of Songs* 6:4).
+(*Tiřtsāh* / תִּרְצָה). The name means “pleasure”, or “beauty”. A city of [[Kenaʿan|Kənaʿan]] also bears it. A love song mentions it: “*You are beautiful,* [[La-Shulammit|my friend]], *like [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]*” (*Song of Songs* 6:4).
 
 ## The fifth, then the second
 

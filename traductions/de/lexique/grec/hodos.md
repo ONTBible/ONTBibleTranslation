@@ -11,7 +11,7 @@
 
 ### Die Straße
 
-Ein Sämann wirft seine Körner aus. Ein Teil fällt „*neben* den hodon“, und die Vögel fressen ihn (*Matthäus* 13:4). Der (*hodos* / ὁδός) ist zuerst genau das: der Weg, die Straße, auf der man geht. [[Bar-Timai|Bař-Tīmay]], ein blinder Bettler, sitzt am Rand (*Markus* 10:46).
+[[Le-semeur|Ein Sämann]] wirft seine Körner aus. Ein Teil fällt „*neben* den hodon“, und die Vögel fressen ihn (*Matthäus* 13:4). Der (*hodos* / ὁδός) ist zuerst genau das: der Weg, die Straße, auf der man geht. [[Bar-Timai|Bař-Tīmay]], ein blinder Bettler, sitzt am Rand (*Markus* 10:46).
 
 Das Wort meint auch die Strecke. Die Zwölf sollen nichts „*für* den hodon“ mitnehmen außer einem Stock (*Markus* 6:8). Und man misst damit Entfernungen: Der [[Mont-des-Oliviers|Ölberg]] liegt nahe bei [[Yerushalayim|Yəřūshālayim]], „*einen* hodon *des shabbāth weit*“ (*Apostelgeschichte* 1:12).
 

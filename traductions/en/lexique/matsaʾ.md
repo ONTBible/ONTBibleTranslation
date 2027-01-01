@@ -9,7 +9,7 @@
 
 ## An ordinary verb
 
-*Mātsāʾ* means “to find”. You find a stray ox, and the law will not let you look the other way: “*so shall you do with everything your brother has lost and you have found*” (*Deuteronomy* 22:3). You find some donkeys, after three days of looking (*1 Samuel* 9:20). You find “*the one I love*”, at the end of a night in the streets (*Song of Songs* 3:4).
+*Mātsāʾ* means “to find”. You find a stray ox, and the law will not let you look the other way: “*so shall you do with everything your brother has lost and you have found*” (*Deuteronomy* 22:3). You find some donkeys, after three days of looking (*1 Samuel* 9:20). You find “[[Le-bien-aime-du-Cantique|the one I love]]”, at the end of a night in the streets (*Song of Songs* 3:4).
 
 The Hebrew verb does what the English one does. What is worth watching is ==where it turns up== in *Genesis*.
 

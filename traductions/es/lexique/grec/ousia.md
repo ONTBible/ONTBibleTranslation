@@ -11,7 +11,7 @@
 
 ### Lo que se tiene
 
-Un hijo menor se presenta ante su padre y le dice: «*dame la parte de la* ousia *que me corresponde*». El padre reparte sus bienes, y el hijo, unos días después, lo junta todo y se va a un país lejano, donde malgasta su *ousia* (*Lucas* 15:12-13).
+[[Le-fils-qui-part-au-loin|Un hijo menor]] se presenta ante [[Le-pere-des-deux-fils|su padre]] y le dice: «*dame la parte de la* ousia *que me corresponde*». El padre reparte sus bienes, y el hijo, unos días después, lo junta todo y se va a un país lejano, donde malgasta su *ousia* (*Lucas* 15:12-13).
 
 La *ousia* es aquí ==la hacienda de una casa==: la tierra, los animales, lo que se ha ido juntando. Son los dos únicos usos de la palabra en la Bəřīth Ḥădāshāh, y los dos tienen ese sentido concreto. Es también el primer sentido que dan los diccionarios, en Heródoto y en los poetas de Atenas.
 

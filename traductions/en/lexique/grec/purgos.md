@@ -11,11 +11,11 @@
 
 ## What the word says
 
-A man plants a vineyard. He puts a fence around it, digs a winepress and builds a (*purgos* / πύργος), a tower (*Matthew* 21:33). Elsewhere, the same word names the towers of a city wall, the tower that is rolled up against a city under siege, or a farm building.
+[[Le-maitre-de-la-vigne-louee|A man]] plants a vineyard. He puts a fence around it, digs a winepress and builds a (*purgos* / πύργος), a tower (*Matthew* 21:33). Elsewhere, the same word names the towers of a city wall, the tower that is rolled up against a city under siege, or a farm building.
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it thirteen times in the passages compared, and thirteen times the Hebrew has (*migdāl* / מִגְדָּל | *purgos* / πύργος). This is the word for the tower of [[Bavel|Bāvèl]] (*Genesis* 11:4). It is also the one in the vineyard of *Isaiah* 5:2, where the owner plants, builds a *migdāl* and digs a winepress; the Septuagint writes *purgos* there. The parable goes through the same motions.
 
-A tower is expensive: “*Which of you, wanting to build a* purgon, *does not first sit down to work out the cost […]?*” (*Luke* 14:28). A tower can also fall. The one at [[Shiloaḥ]] had killed eighteen people (*Luke* 13:4). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] refuses to conclude that they owed more than the others who lived in [[Yerushalayim|Yəřūshālayim]].
+A tower is expensive: “[[L-homme-qui-batit-une-tour|Which of you]], *wanting to build a* purgon, *does not first sit down to work out the cost […]?*” (*Luke* 14:28). A tower can also fall. The one at [[Shiloaḥ]] had killed eighteen people (*Luke* 13:4). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] refuses to conclude that they owed more than the others who lived in [[Yerushalayim|Yəřūshālayim]].
 
 ## How we know this
 

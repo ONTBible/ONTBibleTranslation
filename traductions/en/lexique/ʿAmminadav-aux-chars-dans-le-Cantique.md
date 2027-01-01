@@ -14,7 +14,7 @@
 
 ## Perhaps no one
 
-The woman of the *Song of Songs* goes down to the garden of walnut trees to see if the vine has blossomed. Suddenly she says: “*I did not know; my desire set me… the chariots of ʿammī nādīv*” (*Song of Songs* 6:12). The sentence is difficult. No one is sure of understanding it.
+[[La-Shulammit|The woman]] of the *Song of Songs* goes down to the garden of walnut trees to see if the vine has blossomed. Suddenly she says: “*I did not know; my desire set me… the chariots of ʿammī nādīv*” (*Song of Songs* 6:12). The sentence is difficult. No one is sure of understanding it.
 
 Some read a man's name: the chariots of ʿAmmīnādāv, a stranger famous for his teams of horses. Others read two ordinary words: the chariots of my people, a noble people. The text allows both. If it is a man, we know nothing more about him.
 

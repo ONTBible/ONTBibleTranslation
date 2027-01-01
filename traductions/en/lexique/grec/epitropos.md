@@ -9,7 +9,7 @@
 
 ## What the word says
 
-Evening falls on the vineyard. The master does not do the paying himself: he turns to his (*epitropos* / ἐπίτροπος). “*Call the workers and give them their wages*” (*Matthew* 20:8). The *epitropos* is the man who has been entrusted with what is not his own: an estate, a treasury, sometimes a province. [[Khouzas]] is one for [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], and his wife [[Yoḥanah|Yōḥānāh]] is among the women who use what they own to serve [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and the Twelve (*Luke* 8:3).
+Evening falls on the vineyard. [[Le-maitre-de-la-vigne-aux-ouvriers|The master]] does not do the paying himself: he turns to his (*epitropos* / ἐπίτροπος). “*Call the workers and give them their wages*” (*Matthew* 20:8). The *epitropos* is the man who has been entrusted with what is not his own: an estate, a treasury, sometimes a province. [[Khouzas]] is one for [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], and his wife [[Yoḥanah|Yōḥānāh]] is among the women who use what they own to serve [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and the Twelve (*Luke* 8:3).
 
 He can also be entrusted with a person. The word then means the guardian of a child. [[Shaʾul-de-Tarsos|Shāʾūl]] makes an image of it: as long as the heir is small, he is no different from a slave, though he is master of everything. “*He is under* epitropous *and stewards until the time set by the father*” (*Galatians* 4:2).
 

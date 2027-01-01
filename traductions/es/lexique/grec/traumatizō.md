@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Un amo manda a buscar su parte del fruto de la viña. Al primer esclavo lo golpean. Al segundo lo golpean y lo humillan. Al tercero, los viñadores lo hieren y lo echan fuera. Ahí aparece (*traumatizō* / τραυματίζω): «*ellos,* traumatisantes *también a este, lo echaron fuera*» (*Lucas* 20:12). De uno a otro, el daño hecho al cuerpo se agrava.
+[[Le-maitre-de-la-vigne-louee|Un amo]] manda a buscar su parte del fruto de la viña. Al [[Le-premier-serviteur-envoye-aux-vignerons|primer esclavo]] lo golpean. Al [[Le-deuxieme-serviteur-envoye-aux-vignerons|segundo]] lo golpean y lo humillan. Al [[Le-troisieme-serviteur-envoye-aux-vignerons|tercero]], los viñadores lo hieren y lo echan fuera. Ahí aparece (*traumatizō* / τραυματίζω): «*ellos,* traumatisantes *también a este, lo echaron fuera*» (*Lucas* 20:12). De uno a otro, el daño hecho al cuerpo se agrava.
 
 El verbo sale de *trauma*, la herida: dice que se abre una. Solo vuelve una vez más, al final de una pelea. Los siete hijos de [[Skeuas]] quisieron expulsar a una **řūaḥ** mala en nombre de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. El hombre en quien ella está salta sobre ellos y los domina, «*hasta el punto de que huyeron de aquella casa desnudos y* tetraumatismenous» (*Hechos de los Apóstoles* 19:16).
 

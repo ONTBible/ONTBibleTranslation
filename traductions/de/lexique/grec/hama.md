@@ -16,9 +16,9 @@ Es kann auch zwei Gedanken verbinden. [[Felix|Fēlix]] schickt [[Shaʾul-de-Tars
 
 ### In derselben Bewegung
 
-Die Zeit kann zurücktreten, und übrig bleibt nur „zusammen“. Ein Hausherr verbietet, das Unkraut auszureißen, „*damit ihr nicht* […] hama *mit ihm den Weizen entwurzelt*“ (*Matthäus* 13:29). Vor *sun*, „mit“, verstärken sich die beiden Wörter: Der Gesalbte ist gestorben, „*damit wir* […] hama *mit ihm leben*“ (*1. Thessalonicher* 5:10).
+Die Zeit kann zurücktreten, und übrig bleibt nur „zusammen“. [[Le-maitre-du-champ-aux-ivraies|Ein Hausherr]] verbietet, das Unkraut auszureißen, „*damit ihr nicht* […] hama *mit ihm den Weizen entwurzelt*“ (*Matthäus* 13:29). Vor *sun*, „mit“, verstärken sich die beiden Wörter: Der Gesalbte ist gestorben, „*damit wir* […] hama *mit ihm leben*“ (*1. Thessalonicher* 5:10).
 
-Mit dem Morgen zusammen nennt *hama* eine Tageszeit: Ein Hausherr geht „hama *am Morgen*“ hinaus, beim ersten Licht, um Arbeiter anzuwerben (*Matthäus* 20:1).
+Mit dem Morgen zusammen nennt *hama* eine Tageszeit: [[Le-maitre-de-la-vigne-aux-ouvriers|Ein Hausherr]] geht „hama *am Morgen*“ hinaus, beim ersten Licht, um Arbeiter anzuwerben (*Matthäus* 20:1).
 
 ### Das Hebräische sagt „miteinander“
 

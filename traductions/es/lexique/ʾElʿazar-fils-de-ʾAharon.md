@@ -38,7 +38,7 @@ Con [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], reparte el país (*Josué* 14:1). M
 
 ## Ver también
 
-El mismo **shém**, llevado por otros: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], a quien [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] llama fuera de la tumba; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]] tendido a la puerta del rico (*Lucas* 16:20); [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, el exorcista]], a quien describe *Yōséf bén MattithYāhū* (Josefo).
+El mismo **shém**, llevado por otros: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], a quien [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] llama fuera de la tumba; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]] tendido a la puerta del [[Le-riche-a-la-porte-d-ʾElʿazar|rico]] (*Lucas* 16:20); [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, el exorcista]], a quien describe *Yōséf bén MattithYāhū* (Josefo).
 
 Los libros de *ShəmūʾÉl* se lo dan también al hijo de [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], puesto aparte para guardar el arca de **YHWH** en [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Samuel* 7:1), y a uno de los tres **gibbořīm** de [[Dāwid]], cuya mano, cansada, ==se pega a la espada== — es el verbo **dāvaq** (*2 Samuel* 23:10).
 

@@ -10,7 +10,7 @@
 
 Die anderen Stellen spielen auf dem Meer. In der *Apostelgeschichte* ist [[Shaʾul-de-Tarsos|Shāʾūl]] gefangen auf einem Schiff, das in den Sturm geraten ist. In der Nacht hat ein **malʾākh** zu ihm gesprochen: „*Siehe,* **ʾĔlohīm** *hat dir alle geschenkt, die mit dir* pleontas“ (*Apostelgeschichte* 27:24).
 
-Als die große Stadt der *Offenbarung* fällt, bleiben alle, die vom Meer leben, in der Ferne stehen: Steuerleute, Matrosen und „*jeder, der an einen Ort* pleōn“ (*Offenbarung* 18:17). Der Ausdruck ist ungewöhnlich; er meint wohl die Leute, die über das Meer reisen.
+Als [[La-grande-prostituee|die große Stadt]] der *Offenbarung* fällt, bleiben alle, die vom Meer leben, in der Ferne stehen: Steuerleute, Matrosen und „*jeder, der an einen Ort* pleōn“ (*Offenbarung* 18:17). Der Ausdruck ist ungewöhnlich; er meint wohl die Leute, die über das Meer reisen.
 
 ## Woher wir das wissen
 

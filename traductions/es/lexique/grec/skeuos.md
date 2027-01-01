@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Una tinaja, un arado, una silla de montar, un bulto de viaje: para todo objeto que sirve, el griego tiene una sola palabra, (*skeuos* / σκεῦος). En plural, son las cosas de una casa. Para saquearlas, dice [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], primero hay que atar al hombre fuerte que es su dueño (*Marcos* 3:27).
+Una tinaja, un arado, una silla de montar, un bulto de viaje: para todo objeto que sirve, el griego tiene una sola palabra, (*skeuos* / σκεῦος). En plural, son las cosas de una casa. Para saquearlas, dice [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], primero hay que atar al [[L-homme-fort-que-l-on-lie|hombre fuerte]] que es su dueño (*Marcos* 3:27).
 
 Por eso «vaso» se queda muchas veces corto. El *skeuos* lleno de vinagre, cerca de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crucificado, sí es un recipiente (*Juan* 19:29). Pero [[Kefaʾ|Kéfāʾ]] ve también bajar del **shāmayim** «*un* skeuos *como una gran tela*» (*Hechos de los Apóstoles* 10:11).
 

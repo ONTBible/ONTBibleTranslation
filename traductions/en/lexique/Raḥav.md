@@ -18,7 +18,7 @@
 
 The text calls her from the start *ʾishshāh zōnāh* (*zōnāh* / זוֹנָה) — ==one who gives herself for payment==. It does not soften this. The Aramaic Targum, later, will write *pundəqīthā*, an innkeeper.
 
-Her house is ==in the very wall== of [[Yeriḥo|Yəřīḥō]]: she lives in the rampart. Two men sent by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] go in there. The king learns of it and sends for them. She hides them on the roof, under stalks of flax that are drying, and sends the king's men off on a false trail.
+Her house is ==in the very wall== of [[Yeriḥo|Yəřīḥō]]: she lives in the rampart. [[Les-deux-espions-de-Yeriḥo|Two men]] sent by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] go in there. The king learns of it and sends for them. She hides them on the roof, under stalks of flax that are drying, and sends the king's men off on a false trail.
 
 ### What she says
 

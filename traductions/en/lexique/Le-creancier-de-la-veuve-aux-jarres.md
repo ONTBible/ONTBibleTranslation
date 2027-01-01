@@ -2,7 +2,7 @@
 
 ## He comes for the children
 
-[[Le-mari-mort-de-la-veuve-aux-jarres|A man]] has died leaving a debt. [[La-veuve-aux-jarres-d-huile|His widow]] says to [[ʾElishaʿ|ʾĔlīshāʿ]]: “*The creditor has come to take my two children and make them his slaves*” (*2 Kings* 4:1).
+[[Le-mari-mort-de-la-veuve-aux-jarres|A man]] has died leaving a debt. [[La-veuve-aux-jarres-d-huile|His widow]] says to [[ʾElishaʿ|ʾĔlīshāʿ]]: “*The creditor has come to take* [[Les-deux-fils-de-la-veuve-aux-jarres|my two children]] *and make them his slaves*” (*2 Kings* 4:1).
 
 That is all we know about him. He does not speak and does not appear in the scene. The text does not say how much he is owed. [[ʾElishaʿ|ʾĔlīshāʿ]] does not dispute the debt. When the oil has filled the jars, he says to the woman: “*Go, sell the oil, pay your debt*” (*2 Kings* 4:7).
 

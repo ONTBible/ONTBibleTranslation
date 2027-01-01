@@ -20,7 +20,7 @@ Das Verb kommt auch ohne Objekt aus. Dann wirft sich die Sache selbst: „*Die W
 
 ### Was jedem zusteht
 
-Ein Sohn verlangt „*den Teil des Vermögens,* epiballon“ (*Lukas* 15:12), den Teil, der ihm zufällt, der ihm zusteht. Das war eine feste Formel, häufig in den griechischen Papyri.
+[[Le-fils-qui-part-au-loin|Ein Sohn]] verlangt „*den Teil des Vermögens,* epiballon“ (*Lukas* 15:12), den Teil, der ihm zufällt, der ihm zusteht. Das war eine feste Formel, häufig in den griechischen Papyri.
 
 ### Ein dunkles Wort
 

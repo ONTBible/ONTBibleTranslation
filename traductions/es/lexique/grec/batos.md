@@ -14,7 +14,7 @@ Y sin embargo, es ahí donde [[Mosheh|Moshèh]] ve el fuego. Un **malʾākh** se
 
 ==La zarza sirvió incluso de dirección.== Para remitir a ese pasaje del libro de [[Mosheh|Moshèh]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice simplemente «*en la* batou» (*Marcos* 12:26).
 
-Otra palabra se escribe igual: una medida para líquidos. Un deudor debe «*cien* batous *de aceite*» (*Lucas* 16:6).
+Otra palabra se escribe igual: una medida para líquidos. [[Le-debiteur-d-huile|Un deudor]] debe «*cien* batous *de aceite*» (*Lucas* 16:6).
 
 ## Cómo lo sabemos
 

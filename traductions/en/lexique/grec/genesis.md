@@ -13,7 +13,7 @@ Where a thing comes from, how it came into existence: that is its (*genesis* / �
 
 *Matthew* begins like this: “*Book of the* geneseōs *of* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *the Anointed One, son of* [[Dawid|Dāwid]], *son* of [[ʾAvraham|ʾAvřāhām]]” (*Matthew* 1:1). The Septuagint, the Greek translation of the Hebrew Bible, had already written “book of the *genesis*” in *Genesis* 5:1, where the Hebrew has “*séfèř tōlədoth ʾādām*”, the book of the generations of **ʾādām**. ==The book opens with the formula of the old family lines.== Further on, the same word tells of the birth itself (*Matthew* 1:18).
 
-The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] makes two images of it. A man looks in a mirror at “*the face of his* geneseōs” (*James* 1:23), the one he was born with. And the tongue sets on fire “*the wheel of* geneseōs” (*James* 3:6): the course of life, or the course of everything that is born.
+The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] makes two images of it. [[L-homme-au-miroir|A man]] looks in a mirror at “*the face of his* geneseōs” (*James* 1:23), the one he was born with. And the tongue sets on fire “*the wheel of* geneseōs” (*James* 3:6): the course of life, or the course of everything that is born.
 
 ## How we know this
 

@@ -15,7 +15,7 @@ En [[Yerushalayim|Yəřūshālayim]], una disputa acaba mal en torno a [[Shaʾul
 
 En torno a [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], el plural designa a sus soldados. Con ellos, trata a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] con desprecio y se burla de él, antes de devolverlo a [[Pilatos]] (*Lucas* 23:11).
 
-La mitad de los usos está en el *Apocalipsis*. Allí una caballería cuenta «*dos miríadas de miríadas*», doscientos millones (*Apocalipsis* 9:16). Más adelante, dos bandos se enfrentan: los ejércitos de la bestia y de los reyes de la **ʾèřèts**, y el del jinete del caballo blanco (*Apocalipsis* 19:19).
+La mitad de los usos está en el *Apocalipsis*. Allí una caballería cuenta «*dos miríadas de miríadas*», doscientos millones (*Apocalipsis* 9:16). Más adelante, dos bandos se enfrentan: los ejércitos de [[Le-huitieme-roi-de-la-vision|la bestia]] y de los reyes de la **ʾèřèts**, y el del jinete del caballo blanco (*Apocalipsis* 19:19).
 
 ## Cómo lo sabemos
 

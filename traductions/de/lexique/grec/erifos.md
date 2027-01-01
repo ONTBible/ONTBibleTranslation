@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Der ältere Sohn geht nicht zum Fest hinein. Er rechnet seinem Vater die Jahre vor, die er gedient hat, und sagt: „*Mir hast du nie einen* erifon *gegeben, damit ich mit meinen Freunden feiern kann*“ (*Lukas* 15:29). Für seinen Bruder hat man das gemästete Kalb geschlachtet. Der (*erifos* / ἔριφος) ist das Zicklein, das Junge der Ziege: ein viel bescheideneres Tier.
+[[Le-fils-aine-qui-ne-veut-pas-entrer|Der ältere Sohn]] geht nicht zum Fest hinein. Er rechnet [[Le-pere-des-deux-fils|seinem Vater]] die Jahre vor, die er gedient hat, und sagt: „*Mir hast du nie einen* erifon *gegeben, damit ich mit meinen Freunden feiern kann*“ (*Lukas* 15:29). Für [[Le-fils-qui-part-au-loin|seinen Bruder]] hat man das gemästete Kalb geschlachtet. Der (*erifos* / ἔριφος) ist das Zicklein, das Junge der Ziege: ein viel bescheideneres Tier.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, wurden 22 Stellen verglichen. Neunmal steht im Hebräischen (*gədī* / גְּדִי | *erifos* / ἔριφος), das Zicklein, und neunmal *ʿéz* (עֵז), die Ziege. Das griechische Wort steht also manchmal für die ganze Tierart.
 

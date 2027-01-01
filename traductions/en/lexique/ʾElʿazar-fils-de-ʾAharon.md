@@ -38,7 +38,7 @@ With [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], he divides the land (*Joshua* 14:1
 
 ## See also
 
-The same **shém**, borne by others: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř of Béth-ʿAnyāh]], whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls out of the tomb; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, the poor man]] lying at the rich man's gate (*Luke* 16:20); [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, the exorcist]], whom *Yōséf bén MattithYāhū* (Josephus) describes.
+The same **shém**, borne by others: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř of Béth-ʿAnyāh]], whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls out of the tomb; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, the poor man]] lying at the [[Le-riche-a-la-porte-d-ʾElʿazar|rich man]]'s gate (*Luke* 16:20); [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, the exorcist]], whom *Yōséf bén MattithYāhū* (Josephus) describes.
 
 The books of *ShəmūʾÉl* also give it to the son of [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], set apart to guard the ark of **YHWH** at [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Samuel* 7:1), and to one of the three **gibbořīm** of [[Dāwid]], whose hand, tired, ==sticks to the sword== — it is the verb **dāvaq** (*2 Samuel* 23:10).
 

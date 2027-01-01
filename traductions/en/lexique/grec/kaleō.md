@@ -14,13 +14,13 @@ Among the Greeks, this is how you call a council to meet, a witness, a god you i
 
 ### Calling to your table
 
-It is also the ordinary word for ==an invitation==. The guests are the *keklēmenoi*, “those who have been called”. A king sends his servants “kalesai *the* keklēmenous *to the wedding, and they did not want to come*” (*Matthew* 22:3). “Invite the guests” loses the echo: to call the called.
+It is also the ordinary word for ==an invitation==. The guests are the *keklēmenoi*, “those who have been called”. [[Le-roi-des-noces|A king]] sends his servants “kalesai *the* keklēmenous *to the wedding, and they did not want to come*” (*Matthew* 22:3). “Invite the guests” loses the echo: to call the called.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] uses the verb for an invitation to dinner (*1 Corinthians* 10:27), and also for what **ʾĔlohīm** does: “*He is faithful,* **ʾĔlohīm**, *by whom you were called to the communion of his son*” (*1 Corinthians* 1:9). In English, that became a “calling”, a word set apart. Greek has the same word as for a meal.
 
 ### Giving a **shém**
 
-“*You* kaleseis *his* **shém** [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]” (*Luke* 1:13). To call is also to name. In the passive, the verb tells the title a person bears. The son who had gone far away prepares what he will say: “*I am no longer worthy to* klēthēnai *your son*” (*Luke* 15:19).
+“*You* kaleseis *his* **shém** [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]” (*Luke* 1:13). To call is also to name. In the passive, the verb tells the title a person bears. [[Le-fils-qui-part-au-loin|The son who had gone far away]] prepares what he will say: “*I am no longer worthy to* klēthēnai *your son*” (*Luke* 15:19).
 
 ### A single verb in Hebrew too
 

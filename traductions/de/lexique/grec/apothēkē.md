@@ -12,7 +12,7 @@ Der Weizen ist gedroschen und geworfelt, jetzt muss er ins Trockene. Der Ort, an
 
 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] kündigt den an, der „*seinen Weizen in die* apothēkēn *sammeln*“ und die Spreu verbrennen wird (*Matthäus* 3:12).
 
-Ein Reicher hat zu viel geerntet. Er sagt sich: „*Ich werde meine* apothēkas *abreißen und größere bauen*“ (*Lukas* 12:18). Ein paar Sätze weiter zeigt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf die Raben: Sie haben „*weder Vorratskammer noch* apothēkē, *und* **ʾĔlohīm** *ernährt sie*“ (*Lukas* 12:24).
+[[Le-riche-aux-greniers|Ein Reicher]] hat zu viel geerntet. Er sagt sich: „*Ich werde meine* apothēkas *abreißen und größere bauen*“ (*Lukas* 12:18). Ein paar Sätze weiter zeigt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf die Raben: Sie haben „*weder Vorratskammer noch* apothēkē, *und* **ʾĔlohīm** *ernährt sie*“ (*Lukas* 12:24).
 
 In der Septuaginta lassen sich nur sechs Stellen vergleichen. Dreimal steht im Hebräischen (*ʾōtsāř* / אוֹצָר | *apothēkē* / ἀποθήκη), der Schatz.
 

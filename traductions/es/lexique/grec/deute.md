@@ -16,7 +16,7 @@ A la orilla del mar, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se lo dice a dos hermano
 
 [[La-Samaritaine|La mujer del pozo]] se lo dice a la gente de su ciudad: «Deute, *vean a un hombre que me ha dicho todo lo que hice*» (*Juan* 4:29).
 
-La palabra no tiene nada de tierno por sí misma. Los viñadores de la parábola, al ver llegar al heredero, se dicen entre ellos: «deute, *matémoslo*» (*Marcos* 12:7). Y un **malʾākh** de pie en el sol llama así a las aves a un festín (*Apocalipsis* 19:17).
+La palabra no tiene nada de tierno por sí misma. Los viñadores de la parábola, al ver llegar al [[Le-fils-du-maitre-de-la-vigne|heredero]], se dicen entre ellos: «deute, *matémoslo*» (*Marcos* 12:7). Y un **malʾākh** de pie en el sol llama así a las aves a un festín (*Apocalipsis* 19:17).
 
 ### El hebreo dice «vayan»
 

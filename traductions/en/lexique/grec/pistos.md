@@ -10,7 +10,7 @@
 
 ### The one trusted with the house
 
-A master puts a slave in charge of his household, to give them their food at the right time. “*Who then is the* pistos *and sensible slave?*” (*Matthew* 24:45). You can count on him: he is (*pistos* / πιστός).
+A master puts [[Le-serviteur-sage-ou-mauvais|a slave]] in charge of his household, to give them their food at the right time. “*Who then is the* pistos *and sensible slave?*” (*Matthew* 24:45). You can count on him: he is (*pistos* / πιστός).
 
 It shows in small things. “*Whoever is* pistos *in very little is* pistos *in much as well*” (*Luke* 16:10).
 

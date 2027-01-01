@@ -14,7 +14,7 @@
 
 Das Wort kommt von *kheō*, „gießen, schütten“. Der *khous* ist ==die Erde, die man ausgehoben und auf einen Haufen geworfen hat==: der Aushub eines Grabens, die Aufschüttung eines Walls, der Staub, der nach dem Weg an den Füßen bleibt. Es ist nicht der Boden, der fest daliegt, sondern bewegte, lockere Erde, die auffliegt und sich wieder absetzt.
 
-Das Neue Testament hat es nur zweimal. Die Gesandten sollen „*den* khous *unter euren Füßen*“ abschütteln, wenn sie eine Stadt verlassen, die sie nicht aufnimmt, *Markus* 6:11. Und vor der großen, gefallenen Stadt „*warfen sich*“ die Seeleute „khous *auf den Kopf*“, *Offenbarung* 18:19.
+Das Neue Testament hat es nur zweimal. Die Gesandten sollen „*den* khous *unter euren Füßen*“ abschütteln, wenn sie eine Stadt verlassen, die sie nicht aufnimmt, *Markus* 6:11. Und vor [[La-grande-prostituee|der großen, gefallenen Stadt]] „*warfen sich*“ die Seeleute „khous *auf den Kopf*“, *Offenbarung* 18:19.
 
 ### Immer der ʿāfāř
 

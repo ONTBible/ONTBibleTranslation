@@ -17,7 +17,7 @@ On the night when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is being questioned, [[Kefa
 
 ### Outside, in front
 
-A poor man named [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] “*had been thrown down near his* pulōna, *covered with sores*” (*Luke* 16:20). The house belongs to a rich man who feasts every day.
+A poor man named [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] “*had been thrown down near his* pulōna, *covered with sores*” (*Luke* 16:20). The house belongs to [[Le-riche-a-la-porte-d-ʾElʿazar|a rich man]] who feasts every day.
 
 Elsewhere, [[Kefaʾ|Kéfāʾ]] knocks “*at the door of the* pulōnos”, and the servant girl [[Rode|Rodē]] comes to listen (*Acts of the Apostles* 12:13). She recognizes his voice. In her joy, she runs back in to announce it and leaves him outside.
 
@@ -25,7 +25,7 @@ Elsewhere, [[Kefaʾ|Kéfāʾ]] knocks “*at the door of the* pulōnos”, and t
 
 The Septuagint, the Greek translation of the Hebrew Bible, offers only seven uses to compare. In five of them, the Hebrew has (*shaʿař* / שַׁעַר | *pulōn* / πυλών), the gate. In *Ezekiel* 40, it is the gate of a sacred enclosure, with its vestibule.
 
-Eleven of the eighteen uses are in Revelation, for the city that comes down from the **shāmayim**. This city has twelve of them, three on each side. “*Its* pulōnes *will not be closed by day, for there will be no night there*” (*Revelation* 21:25).
+Eleven of the eighteen uses are in Revelation, for [[L-epouse-de-l-agneau|the city that comes down]] from the **shāmayim**. This city has twelve of them, three on each side. “*Its* pulōnes *will not be closed by day, for there will be no night there*” (*Revelation* 21:25).
 
 ## How we know this
 

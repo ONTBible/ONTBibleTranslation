@@ -18,7 +18,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es s
 
 ### Wer wohnt, und wo
 
-Manchmal sind die Bewohner unerwartet. Böse **řūaḥ** gehen in einen Menschen hinein, und „katoikei *dort*“ (*Lukas* 11:26). [[Shaʾul-de-Tarsos|Shāʾūl]] bittet darum, dass der Gesalbte kommt, um „*durch das Vertrauen in euren* **lév** *zu* katoikēsai“ (*Epheser* 3:17).
+Manchmal sind die Bewohner unerwartet. Böse **řūaḥ** gehen in [[L-homme-ou-l-esprit-revient|einen Menschen]] hinein, und „katoikei *dort*“ (*Lukas* 11:26). [[Shaʾul-de-Tarsos|Shāʾūl]] bittet darum, dass der Gesalbte kommt, um „*durch das Vertrauen in euren* **lév** *zu* katoikēsai“ (*Epheser* 3:17).
 
 Und [[Stefanos]] erinnert an eine Grenze, nachdem er von dem Haus gesprochen hat, das [[Shelomoh|Shəlomoh]] gebaut hat: „*Der Höchste* katoikei *nicht in dem, was Hände gemacht haben*“ (*Apostelgeschichte* 7:48).
 

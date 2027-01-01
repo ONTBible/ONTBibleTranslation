@@ -13,7 +13,7 @@ Two men in the same town, “*one rich and the other poor*”: that is how the s
 
 ### People you meet
 
-*Luke* has eleven of the twenty-eight uses. There is the man dressed in purple (*Luke* 16:19), and [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]], a chief tax collector, “*and he was* plousios” (*Luke* 19:2). There is also a warning from [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*woe to you, the* plousioi, *for you have your consolation*” (*Luke* 6:24).
+*Luke* has eleven of the twenty-eight uses. There is [[Le-riche-a-la-porte-d-ʾElʿazar|the man dressed in purple]] (*Luke* 16:19), and [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]], a chief tax collector, “*and he was* plousios” (*Luke* 19:2). There is also a warning from [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*woe to you, the* plousioi, *for you have your consolation*” (*Luke* 6:24).
 
 [[Yosef-de-Harimataia|Yōséf of Harimathaia]], a disciple too, is likewise a “plousios *man*” (*Matthew* 27:57). The word describes a situation. By itself, it does not judge.
 

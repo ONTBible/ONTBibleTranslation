@@ -8,7 +8,7 @@ Now the king is afraid. The army of the [[Pelishtim|Pəlishtīm]] is there, and 
 
 ## The visit by night
 
-He changes his clothes and comes by night, with two men. She is wary: “*You know what [[Shaʾul-fils-de-Qish|Shāʾūl]] has done. Why are you setting a trap for my **nèfèsh**, to have me killed?*” (*1 Samuel* 28:9). Her **nèfèsh** is her very life. He swears to her by **YHWH** that nothing will happen to her.
+He changes his clothes and comes by night, with [[Les-deux-compagnons-de-Shaʾul-a-ʿEn-Dor|two men]]. She is wary: “*You know what [[Shaʾul-fils-de-Qish|Shāʾūl]] has done. Why are you setting a trap for my **nèfèsh**, to have me killed?*” (*1 Samuel* 28:9). Her **nèfèsh** is her very life. He swears to her by **YHWH** that nothing will happen to her.
 
 “*Whom shall I bring up for you?*” He answers: [[Shemuʾel|ShəmūʾÉl]]. She sees him, and she cries out: “*Why have you deceived me? You are [[Shaʾul-fils-de-Qish|Shāʾūl]]!*” (*1 Samuel* 28:12). The text does not explain how she understands it at that moment.
 

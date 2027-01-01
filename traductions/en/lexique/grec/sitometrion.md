@@ -12,7 +12,7 @@
 
 *Sitos*, wheat; *metron*, measure. The (*sitometrion* / σιτομέτριον) is the share of food measured out for each person, the ration.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks who is the trustworthy steward, the one the master will put in charge of his household staff “*to give the* sitometrion *at the right time*” (*Luke* 12:42). The word belongs to later Greek. In [[Athenai|Athēnai]], in earlier days, people said it in two words: to measure the *sitos*.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks who is [[Le-serviteur-sage-ou-mauvais|the trustworthy steward]], the one the master will put in charge of his household staff “*to give the* sitometrion *at the right time*” (*Luke* 12:42). The word belongs to later Greek. In [[Athenai|Athēnai]], in earlier days, people said it in two words: to measure the *sitos*.
 
 The Septuagint, the Greek translation of the Hebrew Bible, has the verb of the same family when [[Yosef-fils-de-Yaʿaqov|Yōséf]] feeds his father's house (*Genesis* 47:12).
 

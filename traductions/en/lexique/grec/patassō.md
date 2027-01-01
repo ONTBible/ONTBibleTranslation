@@ -18,7 +18,7 @@ This is (*patassō* / πατάσσω), to strike. It does not say how hard; what
 
 In the Septuagint, the Greek translation of the Hebrew Bible, it is very common. It almost always stands for (*nākhāh* / נָכָה | *patassō* / πατάσσω), “to strike”, in 248 of the 267 uses compared. In Hebrew, *nākhāh* is the verb of [[Mosheh|Moshèh]] striking the man of [[Mitsrayim|Mitsřayim]] (*Exodus* 2:12), and [[Stefanos|Stefanos]] tells the scene with *patassō* (*Acts of the Apostles* 7:24).
 
-It is also the verb of **YHWH** when he threatens to strike the **ʾèřèts** (*Malachi* 3:24, or 4:6 in English Bibles). *Revelation* gives this power to two witnesses: “pataxai *the* **ʾèřèts** *with every plague*” (*Revelation* 11:6).
+It is also the verb of **YHWH** when he threatens to strike the **ʾèřèts** (*Malachi* 3:24, or 4:6 in English Bibles). *Revelation* gives this power to [[Les-deux-temoins-de-la-vision|two witnesses]]: “pataxai *the* **ʾèřèts** *with every plague*” (*Revelation* 11:6).
 
 ### The shepherd
 

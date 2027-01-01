@@ -10,7 +10,7 @@
 
 Se aprueba con una palabra: (*euge* / εὖγε), «¡bravo!», «¡bien dicho!». Es *eu*, «bien», reforzado por la pequeña partícula *ge*. Los griegos la lanzaban como respuesta, a veces dos veces seguidas.
 
-En una parábola de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un amo regresa, y su servidor ha ganado diez minas con una sola. «Euge, *buen servidor*», dice, «*porque fuiste digno de confianza en muy poca cosa, recibe poder sobre diez ciudades*» (*Lucas* 19:17). Algunos manuscritos tienen aquí el simple *eu*, como en la parábola de los talentos.
+En una parábola de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[L-homme-bien-ne-qui-va-chercher-un-royaume|un amo]] regresa, y [[Le-serviteur-aux-dix-mines|su servidor]] ha ganado diez minas con una sola. «Euge, *buen servidor*», dice, «*porque fuiste digno de confianza en muy poca cosa, recibe poder sobre diez ciudades*» (*Lucas* 19:17). Algunos manuscritos tienen aquí el simple *eu*, como en la parábola de los talentos.
 
 ## Cómo lo sabemos
 

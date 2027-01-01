@@ -6,7 +6,7 @@
 
 ## What the word says
 
-A servant is giving his accounts. He had been given five talents, and he brings back ten. His master answers with one word: “Eu, *good and trustworthy servant*” (*Matthew* 25:21). By itself, (*eu* / εὖ) is a word of approval: “well done!”
+[[Le-serviteur-aux-cinq-talents|A servant]] is giving his accounts. He had been given five talents, and he brings back ten. [[Le-maitre-des-talents|His master]] answers with one word: “Eu, *good and trustworthy servant*” (*Matthew* 25:21). By itself, (*eu* / εὖ) is a word of approval: “well done!”
 
 ### Doing well, going well
 

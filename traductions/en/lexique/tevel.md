@@ -30,7 +30,7 @@ The **ʾèřèts** is ==the domain==. English splits it in two, “earth” when
 
 The **ʾădāmāh** is ==the soil==. People work it, they are drawn from it, they return to it. It can be struck, so that it no longer gives as it should.
 
-The **tévél** is ==the inhabited expanse==, and people do ==nothing== with it. The first two are things you can handle. This one is ==the expanse because it carries living beings==. Take away the living, and the word becomes a reproach: the king of [[Bavel|Bāvèl]] is the one who “*made the **tévél** a desert, and razed its cities*” (*Isaiah* 14:17).
+The **tévél** is ==the inhabited expanse==, and people do ==nothing== with it. The first two are things you can handle. This one is ==the expanse because it carries living beings==. Take away the living, and the word becomes a reproach: [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|the king]] of [[Bavel|Bāvèl]] is the one who “*made the **tévél** a desert, and razed its cities*” (*Isaiah* 14:17).
 
 ## Three things the text shows
 

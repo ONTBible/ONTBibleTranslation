@@ -8,7 +8,7 @@
 
 Uno ha empezado algo bueno, y afloja. Lo va dejando para después, lo deja caer. Un autor griego usa (*enkakeō* / ἐγκακέω) para gente que descuidó, por culpa suya, hacer un envío.
 
-El Nuevo Testamento lo escribe seis veces, y ==siempre para negarlo==. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cuenta la historia de una viuda y de un juez para decir «*que tienen que orar siempre y no* enkakein» (*Lucas* 18:1). La viuda, en la historia, sigue viniendo.
+El Nuevo Testamento lo escribe seis veces, y ==siempre para negarlo==. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cuenta la historia de [[La-veuve-qui-insiste|una viuda]] y de [[Le-juge-sans-crainte|un juez]] para decir «*que tienen que orar siempre y no* enkakein» (*Lucas* 18:1). La viuda, en la historia, sigue viniendo.
 
 «Desanimarse», una traducción frecuente, habla sobre todo de un sentimiento. El verbo mira también lo que uno hace, o lo que ya no hace. La carta a los Gálatas lo pone junto al trabajo del campo: «*Al hacer el bien,* no enkakōmen, *porque a su tiempo cosecharemos, si no aflojamos*» (*Gálatas* 6:9).
 

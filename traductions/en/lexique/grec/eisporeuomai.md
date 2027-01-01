@@ -19,7 +19,7 @@ The verb also serves for a roundup. [[Shaʾul-de-Tarsos|Shāʾūl]] was ravaging
 
 ### What goes into a person
 
-Things go in as well. Food does not “eisporeuetai *into his* **lév**, *but into his belly*” (*Mark* 7:19). In the parable of the sower, it is the worries, the deception of wealth and the other desires that, “eisporeuomenai, *choke the word*” (*Mark* 4:19).
+Things go in as well. Food does not “eisporeuetai *into his* **lév**, *but into his belly*” (*Mark* 7:19). In the parable of the [[Le-semeur|sower]], it is the worries, the deception of wealth and the other desires that, “eisporeuomenai, *choke the word*” (*Mark* 4:19).
 
 ### Hebrew has only one verb
 

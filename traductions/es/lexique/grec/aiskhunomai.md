@@ -10,7 +10,7 @@
 
 ## Lo que dice la palabra
 
-Un administrador va a perder su puesto. Hace cuentas de lo que le queda: «*Cavar, no tengo fuerzas; mendigar,* aiskhunomai» (*Lucas* 16:3). El verbo (*aiskhunomai* / αἰσχύνομαι) lo detiene antes de actuar: la vergüenza es aquí un freno.
+[[L-intendant-habile|Un administrador]] va a perder su puesto. Hace cuentas de lo que le queda: «*Cavar, no tengo fuerzas; mendigar,* aiskhunomai» (*Lucas* 16:3). El verbo (*aiskhunomai* / αἰσχύνομαι) lo detiene antes de actuar: la vergüenza es aquí un freno.
 
 En Homero, la forma activa significaba afear, estropear una cara o una cabellera. Después fue deshonrar. En la forma que tenemos aquí, uno queda deshonrado, o bien siente vergüenza.
 

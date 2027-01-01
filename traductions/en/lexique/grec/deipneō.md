@@ -6,7 +6,7 @@
 
 ## What the word says
 
-A servant comes in from the fields. His master does not tell him to sit down to eat. He says: “*Prepare something for me to* deipnēsō, *put on your belt and serve me*” (*Luke* 17:8). The verb (*deipneō* / δειπνέω) means to have the *deipnon*, the main meal of the day. The servant will eat afterward.
+[[Le-serviteur-revenu-des-champs|A servant]] comes in from the fields. His master does not tell him to sit down to eat. He says: “*Prepare something for me to* deipnēsō, *put on your belt and serve me*” (*Luke* 17:8). The verb (*deipneō* / δειπνέω) means to have the *deipnon*, the main meal of the day. The servant will eat afterward.
 
 *Revelation* changes the places. The one who speaks is standing at the door and knocking. If someone opens to him, “*I will go in to him and I will* deipnēsō *with him, and he with me*” (*Revelation* 3:20). ==The sentence runs both ways.==
 

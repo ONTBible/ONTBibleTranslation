@@ -10,13 +10,13 @@
 
 En la guerra, en los juegos, en el tribunal, en una votación: (*nikaō* / νικάω) dice que uno gana. Un atleta de Olimpia «vence» una carrera, y una opinión «vence» en una asamblea.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] toma la imagen más ruda. Un hombre fuerte y armado guarda su patio; llega otro más fuerte, lo vence y le quita las armas (*Lucas* 11:22). Pero [[Shaʾul-de-Tarsos|Shāʾūl]], al citar un salmo, piensa en el juicio: «*y que tú* venzas *cuando seas juzgado*» (*Romanos* 3:4). El salmo le habla a **ʾĔlohīm**.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] toma la imagen más ruda. [[L-homme-fort-que-l-on-lie|Un hombre fuerte y armado]] guarda su patio; llega otro más fuerte, lo vence y le quita las armas (*Lucas* 11:22). Pero [[Shaʾul-de-Tarsos|Shāʾūl]], al citar un salmo, piensa en el juicio: «*y que tú* venzas *cuando seas juzgado*» (*Romanos* 3:4). El salmo le habla a **ʾĔlohīm**.
 
 ### El que vence
 
 Diecisiete de los veintiocho usos están en el Apocalipsis. Una promesa vuelve allí de carta en carta: «*Al* vencedor *le daré a comer del árbol de la vida*» (*Apocalipsis* 2:7). El griego dice más exactamente «al que vence», en presente.
 
-Luego un anciano anuncia que un león «ha vencido» (*Apocalipsis* 5:5). El que cuenta mira, y ve un cordero como degollado. Más adelante, es a la bestia a la que se le concede vencer a los **qədōshīm** (*Apocalipsis* 13:7). ==El mismo verbo sirve para los dos bandos.==
+Luego [[L-ancien-qui-explique-la-vision|un anciano]] anuncia que un león «ha vencido» (*Apocalipsis* 5:5). El que cuenta mira, y ve un cordero como degollado. Más adelante, es a la bestia a la que se le concede vencer a los **qədōshīm** (*Apocalipsis* 13:7). ==El mismo verbo sirve para los dos bandos.==
 
 ### Ya está hecho
 

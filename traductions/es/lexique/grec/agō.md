@@ -10,7 +10,7 @@
 
 ### Un herido que alguien se lleva
 
-Un hombre de [[Shomron|Shoməřōn]] encuentra a un herido al borde del camino. Lo venda, lo sube a su montura, y «*lo* ēgagen *a la posada*» (*Lucas* 10:34). Es el verbo (*agō* / ἄγω): ==hacer ir a alguien con uno==. Se lleva, se trae, se conduce.
+[[Le-Samaritain-qui-s-arrete|Un hombre]] de [[Shomron|Shoməřōn]] encuentra a [[L-homme-blesse-sur-la-route-de-Yeriḥo|un herido]] al borde del camino. Lo venda, lo sube a su montura, y «*lo* ēgagen *a la posada*» (*Lucas* 10:34). Es el verbo (*agō* / ἄγω): ==hacer ir a alguien con uno==. Se lleva, se trae, se conduce.
 
 El griego tiene otro verbo, *ferō*, para lo que se carga. En principio, *agō* se dice de los vivos, que tienen pies, y *ferō* de las cosas. El español no separa: se lleva a un niño y se lleva un saco.
 

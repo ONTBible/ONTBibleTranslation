@@ -10,7 +10,7 @@
 
 ### Der Eingeladene
 
-Ein König verheiratet seinen Sohn, und seine Diener gehen die Gäste rufen. (*klētos* / κλητός) nennt man den, der gerufen wurde: den Gast bei einem Fest, den Mann, der vor Gericht geladen ist. Das Gleichnis endet so: „*Viele sind* klētoi, *aber wenige sind ausgewählt*“ (*Matthäus* 22:14). ==Gerufen zu sein genügt hier noch nicht.== Die zuerst Eingeladenen wollten nicht kommen (*Matthäus* 22:3).
+[[Le-roi-des-noces|Ein König]] verheiratet [[Le-fils-du-roi-des-noces|seinen Sohn]], und seine Diener gehen die Gäste rufen. (*klētos* / κλητός) nennt man den, der gerufen wurde: den Gast bei einem Fest, den Mann, der vor Gericht geladen ist. Das Gleichnis endet so: „*Viele sind* klētoi, *aber wenige sind ausgewählt*“ (*Matthäus* 22:14). ==Gerufen zu sein genügt hier noch nicht.== Die zuerst Eingeladenen wollten nicht kommen (*Matthäus* 22:3).
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt es nur drei verglichene Stellen. Zwei meinen die Gäste von [[ʾAdoniyyah|ʾĂdoniYYāhū]], die gerade zu Ende essen, als das Horn ertönt (*1. Könige* 1:41).
 

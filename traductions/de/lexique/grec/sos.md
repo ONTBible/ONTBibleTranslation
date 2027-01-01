@@ -16,7 +16,7 @@
 
 ### Das Deine, die Deinen
 
-Auch ohne Nomen kann das Wort stehen. *To son* ist das, was dir gehört: „*Nimm* to son *und geh*“, sagt der Herr des Weinbergs (*Matthäus* 20:14). *Hoi soi* sind deine Angehörigen, die Leute aus deinem Haus (*Markus* 5:19).
+Auch ohne Nomen kann das Wort stehen. *To son* ist das, was dir gehört: „*Nimm* to son *und geh*“, sagt [[Le-maitre-de-la-vigne-aux-ouvriers|der Herr des Weinbergs]] (*Matthäus* 20:14). *Hoi soi* sind deine Angehörigen, die Leute aus deinem Haus (*Markus* 5:19).
 
 ### Mein und dein
 

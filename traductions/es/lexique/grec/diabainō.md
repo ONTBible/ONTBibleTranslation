@@ -10,9 +10,9 @@ Una zanja, un río, un brazo de mar: se quiere llegar al otro lado. El verbo (*d
 
 La Septuaginta lo emplea 89 de las 98 veces para (*ʿāvař* / עָבַר | *diabainō* / διαβαίνω), «pasar». Es el verbo del río cruzado: «*En seco pasó* [[Yisraʾel|YisřāʾÉl]] *este* [[Yarden|Yařdén]]» (*Josué* 4:22).
 
-La carta a los Hebreos guarda este verbo para la otra travesía: «*Por confianza* diebēsan *el mar Rojo como por tierra seca*» (*Hebreos* 11:29). En [[Troas|Trōas]], un hombre de [[Makedonia]] se le aparece de noche a [[Shaʾul-de-Tarsos|Shāʾūl]]: «Diabas *a* [[Makedonia]], *socórrenos*» (*Hechos de los Apóstoles* 16:9).
+La carta a los Hebreos guarda este verbo para la otra travesía: «*Por confianza* diebēsan *el mar Rojo como por tierra seca*» (*Hebreos* 11:29). En [[Troas|Trōas]], [[Le-Makedon-vu-en-vision|un hombre]] de [[Makedonia]] se le aparece de noche a [[Shaʾul-de-Tarsos|Shāʾūl]]: «Diabas *a* [[Makedonia]], *socórrenos*» (*Hechos de los Apóstoles* 16:9).
 
-Una sola vez, el paso está cerrado. [[ʾAvraham|ʾAvřāhām]] le habla al rico muerto de un gran abismo, puesto «*para que los que quieren* diabēnai *de aquí hacia ustedes no puedan*» (*Lucas* 16:26).
+Una sola vez, el paso está cerrado. [[ʾAvraham|ʾAvřāhām]] le habla al [[Le-riche-a-la-porte-d-ʾElʿazar|rico muerto]] de un gran abismo, puesto «*para que los que quieren* diabēnai *de aquí hacia ustedes no puedan*» (*Lucas* 16:26).
 
 ## Cómo lo sabemos
 

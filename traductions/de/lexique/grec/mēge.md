@@ -12,7 +12,7 @@ Ein Satz stellt eine Bedingung auf. Der nächste fasst das Gegenteil ins Auge. U
 
 Die Gesandten grüßen ein Haus: „*Wenn dort ein Sohn von* **shālōm** *ist, wird euer* **shālōm** *auf ihm ruhen; ei de* mēge, *wird er zu euch zurückkehren*“ (*Lukas* 10:6).
 
-Ein Winzer bittet um ein Jahr Aufschub für einen Feigenbaum ohne Früchte. „*Und wenn er künftig Frucht bringt …*“ Der Satz bleibt in der Luft hängen. Dann kommt: „*ei de* mēge, *wirst du ihn umhauen*“ (*Lukas* 13:9).
+[[Le-vigneron-du-figuier|Ein Winzer]] bittet um ein Jahr Aufschub für einen Feigenbaum ohne Früchte. „*Und wenn er künftig Frucht bringt …*“ Der Satz bleibt in der Luft hängen. Dann kommt: „*ei de* mēge, *wirst du ihn umhauen*“ (*Lukas* 13:9).
 
 Nach einem Verbot kündigt die Wendung an, was geschieht, wenn man sich darüber hinwegsetzt. Niemand füllt jungen Wein in alte Schläuche; „*ei de* mēge, *wird der junge Wein die Schläuche zerreißen*“ (*Lukas* 5:37).
 

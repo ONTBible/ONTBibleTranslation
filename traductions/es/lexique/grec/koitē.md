@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-«*Mis niños están conmigo en la* koitēn*; no puedo levantarme*» (*Lucas* 11:7). Es medianoche, la puerta está cerrada, y el amigo que pide tres panes se queda fuera.
+«*Mis niños están conmigo en la* koitēn*; no puedo levantarme*» (*Lucas* 11:7). Es medianoche, la puerta está cerrada, y [[L-ami-qui-demande-trois-pains|el amigo que pide tres panes]] se queda fuera.
 
 La (*koitē* / κοίτη) es el lugar donde uno se acuesta: la cama, pero también la guarida de un animal o el nido de un pájaro. En la Septuaginta, la traducción griega de la Biblia hebrea, traduce sobre todo (*mishkāv* / מִשְׁכָּב | *koitē* / κοίτη), la cama, en 21 de los 33 usos comparados.
 

@@ -13,7 +13,7 @@
 
 “*The rotten tree bears* ponērous *fruit*” (*Matthew* 7:17). No one accuses a fruit of doing wrong. It is bad because ==it is worth nothing== as fruit. The word (*ponēros* / πονηρός) comes from toil, *ponos*. The Greeks first said it of someone crushed by hard work, then of anything in a sorry state: a dog, a small horse, unhealthy food. Wickedness came afterwards.
 
-The eye too can be *ponēros*. Then the whole body is in the dark (*Matthew* 6:23). In the parable of the workers, the owner has paid the last to come as much as the first. He asks one of those who grumble: “*Is your eye* ponēros *because I am* **tōv**?” (*Matthew* 20:15).
+The eye too can be *ponēros*. Then the whole body is in the dark (*Matthew* 6:23). In the parable of the workers, [[Le-maitre-de-la-vigne-aux-ouvriers|the owner]] has paid the last to come as much as the first. He asks [[L-ouvrier-qui-murmure|one of those who grumble]]: “*Is your eye* ponēros *because I am* **tōv**?” (*Matthew* 20:15).
 
 ### The Hebrew word
 
@@ -21,7 +21,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it in 198 of the
 
 ### The evil one, or evil?
 
-With the article, the word can refer to someone: *ho ponēros*, the evil one. In the explanation of the sower, he comes and snatches away what was sown in the **lév** (*Matthew* 13:19). There, no doubt about it, someone is acting.
+With the article, the word can refer to someone: *ho ponēros*, the evil one. In the explanation of the [[Le-semeur|sower]], he comes and snatches away what was sown in the **lév** (*Matthew* 13:19). There, no doubt about it, someone is acting.
 
 The prayer is less clear: “*deliver us from the* ponērou” (*Matthew* 6:13). In this form, Greek writes “the evil one” and “evil” the same way. The question is debated, and ==the sentence does not decide==. The same goes for anything in what we say that goes beyond yes and no, and that comes “*from the* ponērou” (*Matthew* 5:37).
 

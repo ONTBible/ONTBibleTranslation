@@ -10,7 +10,7 @@
 
 Una llaga abierta se dice *helkos*. El verbo (*helkoomai* / ἑλκόομαι) significa estar cubierto de ellas, padecerlas. Los griegos lo emplean también para un corte hecho en un árbol.
 
-Ante el portal de un rico vestido de púrpura y de lino fino yace un pobre llamado [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], «heilkōmenos» (*Lucas* 16:20): cubierto de llagas. El versículo siguiente retoma la palabra simple: «*los perros venían a lamerle las* helkē» (16:21).
+Ante el portal de [[Le-riche-a-la-porte-d-ʾElʿazar|un rico]] vestido de púrpura y de lino fino yace un pobre llamado [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], «heilkōmenos» (*Lucas* 16:20): cubierto de llagas. El versículo siguiente retoma la palabra simple: «*los perros venían a lamerle las* helkē» (16:21).
 
 ## Cómo lo sabemos
 

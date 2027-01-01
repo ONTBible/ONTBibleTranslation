@@ -14,7 +14,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, 11 uses out of 15 
 
 ### Three gardens
 
-In *Luke*, a man throws a mustard seed “*into his* kēpon” (*Luke* 13:19), and it becomes a tree.
+In *Luke*, [[L-homme-au-grain-de-moutarde|a man]] throws a mustard seed “*into his* kēpon” (*Luke* 13:19), and it becomes a tree.
 
 In *John*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crosses the [[Qidron|Qidřōn]] stream with his disciples and goes into a *kēpos*. That is where they come to arrest him (*John* 18:1-3). Then, “*in the place where he had been crucified, there was a* kēpos*, and in the* kēpō *a new tomb*” (*John* 19:41).
 

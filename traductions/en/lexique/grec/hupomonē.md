@@ -23,7 +23,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, rarely uses it: only 
 
 ### The time the grain takes
 
-In the parable of the sower, the good soil is those who have heard the word, hold on to it “*and bear fruit in* hupomonē” (*Luke* 8:15). No hardship is named in this sentence. You have to hold on for as long as the fruit takes to come.
+In the parable of the [[Le-semeur|sower]], the good soil is those who have heard the word, hold on to it “*and bear fruit in* hupomonē” (*Luke* 8:15). No hardship is named in this sentence. You have to hold on for as long as the fruit takes to come.
 
 ## How we know this
 

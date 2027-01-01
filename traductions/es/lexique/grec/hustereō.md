@@ -17,7 +17,7 @@ Un ejército se presenta un día después de la fecha acordada. Otro llega demas
 
 ### Ya no queda
 
-En la boda de [[Qanah-de-Galil|Qānāh]], el vino «husterēsantos»: se acaba (*Juan* 2:3). El hijo que se fue lejos lo ha gastado todo, llega un hambre, «*y también él empezó a* hustereisthai» (*Lucas* 15:14).
+En la boda de [[Qanah-de-Galil|Qānāh]], el vino «husterēsantos»: se acaba (*Juan* 2:3). [[Le-fils-qui-part-au-loin|El hijo que se fue lejos]] lo ha gastado todo, llega un hambre, «*y también él empezó a* hustereisthai» (*Lucas* 15:14).
 
 El joven que lo ha guardado todo pregunta: «*¿en qué* husterō *todavía?*» (*Mateo* 19:20). En otro relato, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice a un hombre rico: «*Una cosa te* husterei» (*Marcos* 10:21).
 

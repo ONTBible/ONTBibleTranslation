@@ -30,7 +30,7 @@ En el libro de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], [[Yeshuaʿ-de-Natsrat|
 
 En la cruz, lo desafían: «baja *de la cruz*» (*Mateo* 27:40).
 
-Al final del *Apocalipsis* baja una ciudad entera, [[Yerushalayim|Yəřūshālayim]] nueva, «*preparada como una novia*» (*Apocalipsis* 21:2).
+Al final del *Apocalipsis* baja [[L-epouse-de-l-agneau|una ciudad entera]], [[Yerushalayim|Yəřūshālayim]] nueva, «*preparada como una novia*» (*Apocalipsis* 21:2).
 
 ## Cómo lo sabemos
 

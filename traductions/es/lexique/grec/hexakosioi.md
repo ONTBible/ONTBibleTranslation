@@ -11,7 +11,7 @@
 
 (*hexakosioi* / ἑξακόσιοι) es seiscientos, de *hex*, «seis», y de una palabra sacada de *hekaton*, «cien». Aquí solo está escrita dos veces, en el *Apocalipsis*.
 
-La primera es el número de la bestia: «hexakosioi *sesenta y seis*» (*Apocalipsis* 13:18). El texto invita al que tenga inteligencia a calcularlo, «*porque es un número de hombre*». Se puede entender: el número de un hombre preciso, o un número a la medida de los hombres. ==El versículo no da la solución.==
+La primera es el número de [[Le-huitieme-roi-de-la-vision|la bestia]]: «hexakosioi *sesenta y seis*» (*Apocalipsis* 13:18). El texto invita al que tenga inteligencia a calcularlo, «*porque es un número de hombre*». Se puede entender: el número de un hombre preciso, o un número a la medida de los hombres. ==El versículo no da la solución.==
 
 La segunda es una distancia. Del lagar pisado fuera de la ciudad sale sangre «*hasta los frenos de los caballos, por mil* hexakosiōn *estadios*» (*Apocalipsis* 14:20).
 

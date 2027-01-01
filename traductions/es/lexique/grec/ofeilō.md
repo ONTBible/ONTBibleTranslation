@@ -8,7 +8,7 @@
 
 ### Paga lo que debes
 
-Un servidor encuentra a un compañero «*que le* ōfeilen *cien denarios*». Lo agarra, lo estrangula y dice: «*Paga, si* ofeileis *algo*» (*Mateo* 18:28). (*ofeilō* / ὀφείλω) es deber: tener en casa lo que le corresponde a otro.
+[[Le-serviteur-sans-pitie|Un servidor]] encuentra a [[Le-compagnon-qui-doit-cent-deniers|un compañero]] «*que le* ōfeilen *cien denarios*». Lo agarra, lo estrangula y dice: «*Paga, si* ofeileis *algo*» (*Mateo* 18:28). (*ofeilō* / ὀφείλω) es deber: tener en casa lo que le corresponde a otro.
 
 Los griegos deben así dinero, una multa, un canto prometido, un agradecimiento. Una de sus fórmulas dice incluso: «*todos nos debemos a la muerte*».
 

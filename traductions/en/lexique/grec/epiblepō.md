@@ -12,7 +12,7 @@ A father cries out from the middle of the crowd: “*Teacher, I beg you to* epib
 
 In the Septuagint, the Hebrew beneath it is, 16 times out of 32, (*pānāh* / פָּנָה | *epiblepō* / ἐπιβλέπω), “to turn”. In this way [[Shelomoh|Shəlomoh]] asks **YHWH** to turn toward his prayer (*1 Kings* 8:28). Hebrew sees someone turning around.
 
-This attention can also go to the richest. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagines an assembly that pays special regard to the man in the splendid clothes, and says to the poor man: “*you, stay standing*” (*James* 2:3).
+This attention can also go to the richest. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagines an assembly that pays special regard to [[L-homme-a-l-anneau-d-or|the man in the splendid clothes]], and says to [[Le-pauvre-qu-on-laisse-debout|the poor man]]: “*you, stay standing*” (*James* 2:3).
 
 ## How we know this
 

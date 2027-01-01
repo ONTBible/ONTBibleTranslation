@@ -11,7 +11,7 @@
 
 ### Jemandem etwas vorsetzen
 
-Mitten in der Nacht kommt ein Freund von einer Reise, und wer ihn aufnimmt, hat kein Brot mehr: „*Ich habe nichts, was ich ihm* parathēsō“ (*Lukas* 11:6), nichts, was er ihm hinstellen könnte. Das Verb (*paratithēmi* / παρατίθημι) besteht aus *para*, neben, und *tithēmi*, legen, stellen. Das Wort gehört zur Mahlzeit: Man stellt die Speisen in Reichweite.
+Mitten in der Nacht kommt [[L-ami-arrive-de-voyage|ein Freund]] von einer Reise, und [[L-ami-qui-demande-trois-pains|wer ihn aufnimmt]], hat kein Brot mehr: „*Ich habe nichts, was ich ihm* parathēsō“ (*Lukas* 11:6), nichts, was er ihm hinstellen könnte. Das Verb (*paratithēmi* / παρατίθημι) besteht aus *para*, neben, und *tithēmi*, legen, stellen. Das Wort gehört zur Mahlzeit: Man stellt die Speisen in Reichweite.
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es vor allem für (*sīm* / שִׂים | *paratithēmi* / παρατίθημι), das hebräische Verb für legen und stellen: an 11 von 16 verglichenen Stellen. Genau das bietet [[La-femme-de-ʿEn-Dor|die Frau von ʿÉn-Dōř]] [[Shaʾul-fils-de-Qish|Shāʾūl]] an: Sie will ihm ein Stück Brot vorsetzen (*1. Samuel* 28:22).
 

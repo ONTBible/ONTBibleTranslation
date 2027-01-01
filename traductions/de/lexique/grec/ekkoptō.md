@@ -10,7 +10,7 @@
 
 „*Schon ist die Axt an die Wurzel der Bäume gelegt*“ (*Matthäus* 3:10). Der Baum ohne gute Frucht *ekkoptetai*, „wird umgehauen“, und man wirft ihn ins Feuer. Das sagt [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. (*ekkoptō* / ἐκκόπτω) heißt abhauen, damit etwas weg ist: *koptō*, „schlagen, hauen“, mit *ek*, „aus … heraus“. Das Griechische sagt es vom Baum, den man fällt, von der Inschrift, die man tilgt, von dem, was ein Chirurg entfernt.
 
-In einem Gleichnis will ein Mann einen Feigenbaum fällen: Seit drei Jahren sucht er Früchte an ihm. „Ekkopson *ihn! Wozu macht er auch noch den Boden unnütz?*“ (*Lukas* 13:7). Der Winzer bittet um noch ein Jahr.
+In einem Gleichnis will [[Le-proprietaire-du-figuier|ein Mann]] einen Feigenbaum fällen: Seit drei Jahren sucht er Früchte an ihm. „Ekkopson *ihn! Wozu macht er auch noch den Boden unnütz?*“ (*Lukas* 13:7). [[Le-vigneron-du-figuier|Der Winzer]] bittet um noch ein Jahr.
 
 ### Die Hand, der Zweig, der Vorwand
 

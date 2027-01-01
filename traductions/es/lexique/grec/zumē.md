@@ -22,7 +22,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, la pone por dos palab
 
 «*Cuídense de la* zumēs *de los* [[Farisaioi|Pəřūshīm]] *y de los* [[Saddoukaioi]]», dice [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 16:6). A los discípulos se les ha olvidado llevar panes, y creen que habla de eso. Después entienden que se refería a una enseñanza (*Mateo* 16:12). En [[Loukas|Lūqās]], una advertencia parecida dice qué es esa *zumē*: la hipocresía (*Lucas* 12:1).
 
-==Fuera de la parábola de la mujer, la imagen es siempre la de algo de lo que uno se cuida.== En la parábola, es el reinado el que se le parece.
+==Fuera de la parábola de [[La-femme-au-levain|la mujer]], la imagen es siempre la de algo de lo que uno se cuida.== En la parábola, es el reinado el que se le parece.
 
 ## Cómo lo sabemos
 

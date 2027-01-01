@@ -8,9 +8,9 @@
 
 ## Was das Wort sagt
 
-„*Von selbst* bringt *die Erde* Frucht, *zuerst den Halm, dann die Ähre, dann volles Korn in der Ähre*“ (*Markus* 4:28). Der Sämann schläft und steht auf, und wie es zugeht, weiß er nicht. Das Verb (*karpoforeō* / καρποφορέω) sagt das in einem Wort: *karpos*, die Frucht, und *foreō*, tragen.
+„*Von selbst* bringt *die Erde* Frucht, *zuerst den Halm, dann die Ähre, dann volles Korn in der Ähre*“ (*Markus* 4:28). [[L-homme-qui-seme-et-qui-dort|Der Sämann]] schläft und steht auf, und wie es zugeht, weiß er nicht. Das Verb (*karpoforeō* / καρποφορέω) sagt das in einem Wort: *karpos*, die Frucht, und *foreō*, tragen.
 
-Dasselbe Bild geht auf die Menschen über. Im Gleichnis vom Sämann ist das Korn in der guten Erde der, der das Wort hört und versteht, „*der* Frucht bringt *und trägt, der eine hundert, der andere sechzig, der andere dreißig*“ (*Matthäus* 13:23).
+Dasselbe Bild geht auf die Menschen über. Im Gleichnis vom [[Le-semeur|Sämann]] ist das Korn in der guten Erde der, der das Wort hört und versteht, „*der* Frucht bringt *und trägt, der eine hundert, der andere sechzig, der andere dreißig*“ (*Matthäus* 13:23).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] sagt damit, wem die Ernte zukommt. Er schreibt an die Römer: „*damit wir* Frucht bringen *für* **ʾĔlohīm**“ (*Römer* 7:4). Aber gleich danach spricht er von einer Zeit, in der die Leidenschaften in uns wirkten, „*um* Frucht zu bringen *für den Tod*“ (*Römer* 7:5). ==Ob die Frucht gut ist, sagt das Verb nicht.==
 

@@ -12,7 +12,7 @@
 
 ### Der Ältere von beiden
 
-Ein Hof, am Abend eines Festes. Man hört Musik und Tanz, und jemand kommt vom Feld zurück: „*Sein Sohn, der ältere, war auf dem Feld*“ (*ho huios autou ho presbuteros* / ὁ υἱὸς αὐτοῦ ὁ πρεσβύτερος), *Lukas* 15:25. *Presbuteros* ist ==ein Komparativ==: „älter als“. Es kommt von *presbus*, „alt“, und nennt zuerst ein Verhältnis zwischen zwei Menschen.
+Ein Hof, am Abend eines Festes. Man hört Musik und Tanz, und [[Le-fils-aine-qui-ne-veut-pas-entrer|jemand]] kommt vom Feld zurück: „*Sein Sohn, der ältere, war auf dem Feld*“ (*ho huios autou ho presbuteros* / ὁ υἱὸς αὐτοῦ ὁ πρεσβύτερος), *Lukas* 15:25. *Presbuteros* ist ==ein Komparativ==: „älter als“. Es kommt von *presbus*, „alt“, und nennt zuerst ein Verhältnis zwischen zwei Menschen.
 
 Dann wird aus dem Wort ein Titel. Die Evangelien nennen „*die Ältesten*“ des Volkes neben den Oberhäuptern der **kohănīm**. Und die ersten Versammlungen setzen welche ein: „*Sie bestimmten ihnen Älteste in jeder Versammlung*“ (*kat' ekklēsian presbuterous* / κατ’ ἐκκλησίαν πρεσβυτέρους), *Apostelgeschichte* 14:23.
 

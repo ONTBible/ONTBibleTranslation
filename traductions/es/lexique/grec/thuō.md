@@ -21,7 +21,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, traduce sobre todo
 
 ### Por un hijo, para unos ʾĕlohīm
 
-Un padre recupera a su hijo perdido: «*Traigan el ternero cebado*, thusate, *comamos y alegrémonos*» (*Lucas* 15:23). No hay ningún altar en la historia. Del mismo modo, una voz le dice a [[Kefaʾ|Kéfāʾ]], ante toda clase de animales: «thuson *y come*» (*Hechos de los Apóstoles* 10:13).
+[[Le-pere-des-deux-fils|Un padre]] recupera a [[Le-fils-qui-part-au-loin|su hijo perdido]]: «*Traigan el ternero cebado*, thusate, *comamos y alegrémonos*» (*Lucas* 15:23). No hay ningún altar en la historia. Del mismo modo, una voz le dice a [[Kefaʾ|Kéfāʾ]], ante toda clase de animales: «thuson *y come*» (*Hechos de los Apóstoles* 10:13).
 
 En [[Lustra]], es el otro sentido. La multitud toma a [[Barnabas]] y a [[Shaʾul-de-Tarsos|Shāʾūl]] por unos **ʾĕlohīm** bajados entre los hombres, y traen toros para *thuein* (*Hechos de los Apóstoles* 14:13). A los dos hombres les cuesta impedirlo (*Hechos de los Apóstoles* 14:18).
 

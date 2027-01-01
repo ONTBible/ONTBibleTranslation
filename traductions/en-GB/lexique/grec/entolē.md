@@ -10,7 +10,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] is in [[Athenai|Athēnai]]. The men who came with him set off again, “*having received an* entolēn *for* [[Silas]] *and* [[Timoteos|Timotheos]]*: that they should come to him as soon as possible*” (*Acts of the Apostles* 17:15). The (*entolē* / ἐντολή) is what one person charges another to do. The noun comes from the verb *entellomai*, “to charge someone with”.
 
-It can come from a father. The older son in the parable complains: “*I have never disregarded an* entolēn *of yours*” (*Luke* 15:29). It can come from leaders who want to have [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] arrested (*John* 11:57). Among the Greeks, it was also the decree of a king.
+It can come from a father. [[Le-fils-aine-qui-ne-veut-pas-entrer|The older son]] in the parable complains: “*I have never disregarded an* entolēn *of yours*” (*Luke* 15:29). It can come from leaders who want to have [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] arrested (*John* 11:57). Among the Greeks, it was also the decree of a king.
 
 ### The mitswāh
 

@@ -14,7 +14,7 @@
 
 The (*lukhnos* / λύχνος) is the oil lamp, the one you take in your hand and set on its stand. The Greeks said “at the hour for lighting the *lukhnoi*” to say that night was falling.
 
-It is used for searching. What woman, asks [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], if she loses a coin, “*does not light a* lukhnon, *sweep the house and search with care?*” (*Luke* 15:8). It is also used for waiting until morning: the word of the **nəvīʾīm** is “*like a* lukhnō *that shines in a dark place, until the day appears*” (*2 Peter* 1:19). ==The lamp is good for as long as the night lasts.==
+It is used for searching. [[La-femme-aux-dix-drachmes|What woman]], asks [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], if she loses a coin, “*does not light a* lukhnon, *sweep the house and search with care?*” (*Luke* 15:8). It is also used for waiting until morning: the word of the **nəvīʾīm** is “*like a* lukhnō *that shines in a dark place, until the day appears*” (*2 Peter* 1:19). ==The lamp is good for as long as the night lasts.==
 
 ### *Néř*
 

@@ -11,11 +11,11 @@
 
 ## Was das Wort sagt
 
-Ein Mann pflanzt einen Weinberg. Er zieht einen Zaun darum, gräbt eine Kelter und baut einen (*purgos* / πύργος), einen Turm (*Matthäus* 21:33). Anderswo meint dasselbe Wort die Türme einer Stadtmauer, den Turm, den man an eine belagerte Stadt heranrollt, oder ein Gebäude auf einem Bauernhof.
+[[Le-maitre-de-la-vigne-louee|Ein Mann]] pflanzt einen Weinberg. Er zieht einen Zaun darum, gräbt eine Kelter und baut einen (*purgos* / πύργος), einen Turm (*Matthäus* 21:33). Anderswo meint dasselbe Wort die Türme einer Stadtmauer, den Turm, den man an eine belagerte Stadt heranrollt, oder ein Gebäude auf einem Bauernhof.
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat es an dreizehn verglichenen Stellen, und an allen dreizehn steht im Hebräischen (*migdāl* / מִגְדָּל | *purgos* / πύργος). Es ist das Wort für den Turm von [[Bavel|Bāvèl]] (*Genesis* 11:4). Es ist auch das Wort des Weinbergs in *Jesaja* 5:2, wo der Besitzer pflanzt, einen *migdāl* baut und eine Kelter gräbt; die Septuaginta schreibt dort *purgos*. Das Gleichnis wiederholt dieselben Handgriffe.
 
-Ein Turm ist teuer: „*Wer von euch, der einen* purgon *bauen will, setzt sich nicht zuerst hin und rechnet die Kosten aus […]?*“ (*Lukas* 14:28). Ein Turm kann auch einstürzen. Der von [[Shiloaḥ]] hatte achtzehn Menschen erschlagen (*Lukas* 13:4). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] will daraus nicht schließen, dass sie mehr schuldig waren als die anderen Bewohner von [[Yerushalayim|Yəřūshālayim]].
+Ein Turm ist teuer: „[[L-homme-qui-batit-une-tour|Wer von euch]], *der einen* purgon *bauen will, setzt sich nicht zuerst hin und rechnet die Kosten aus […]?*“ (*Lukas* 14:28). Ein Turm kann auch einstürzen. Der von [[Shiloaḥ]] hatte achtzehn Menschen erschlagen (*Lukas* 13:4). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] will daraus nicht schließen, dass sie mehr schuldig waren als die anderen Bewohner von [[Yerushalayim|Yəřūshālayim]].
 
 ## Woher wir das wissen
 

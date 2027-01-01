@@ -18,7 +18,7 @@ El aceite a secas se dice *elaion*. El (*muron* / μύρον) es el aceite perfu
 
 ### El precio
 
-En [[Beit-Anyah|Béth-ʿAnyāh]], algunos se indignan y echan cuentas: «*Ese* muron *podía venderse por más de trescientos denarios y darse a los pobres*» (*Marcos* 14:5). En el Apocalipsis figura, entre las especias, en la lista de mercancías que ya nadie compra cuando cae la gran ciudad (*Apocalipsis* 18:13).
+En [[Beit-Anyah|Béth-ʿAnyāh]], algunos se indignan y echan cuentas: «*Ese* muron *podía venderse por más de trescientos denarios y darse a los pobres*» (*Marcos* 14:5). En el Apocalipsis figura, entre las especias, en la lista de mercancías que ya nadie compra cuando cae [[La-grande-prostituee|la gran ciudad]] (*Apocalipsis* 18:13).
 
 ### Para los muertos
 

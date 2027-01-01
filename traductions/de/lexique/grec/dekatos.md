@@ -10,7 +10,7 @@
 
 Zwei Männer sind [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gefolgt, um zu sehen, wo er wohnt. Sie bleiben an diesem Tag bei ihm, und die Erzählung hält die Uhrzeit fest: „*Es war ungefähr die* dekatē *Stunde*“ (*Johannes* 1:39). Das Adjektiv (*dekatos* / δέκατος) bedeutet „zehnter“. Es richtet sich nach seinem Nomen: *dekatos*, *dekatē*, *dekaton*.
 
-Im Neutrum wird es zu einem Bruchteil. Bei einem Erdbeben „*stürzte der* dekaton *der Stadt ein*“ (*Offenbarung* 11:13). Das ist ==ein Teil von zehn==, nicht der zehnte in einer Reihe. Bei der Mauer der neuen Stadt dagegen zählt man der Reihe nach: Ihr zehnter Grundstein ist ein Chrysopras (*Offenbarung* 21:20).
+Im Neutrum wird es zu einem Bruchteil. Bei einem Erdbeben „*stürzte der* dekaton *der Stadt ein*“ (*Offenbarung* 11:13). Das ist ==ein Teil von zehn==, nicht der zehnte in einer Reihe. Bei der Mauer [[L-epouse-de-l-agneau|der neuen Stadt]] dagegen zählt man der Reihe nach: Ihr zehnter Grundstein ist ein Chrysopras (*Offenbarung* 21:20).
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 13 von 28 verglichenen Stellen *ʿissāřōn* wieder, den zehnten Teil, zum Beispiel beim Mehl einer Gabe (*Numeri* 15:4). Und 11 geben (*ʿăsīřī* / עֲשִׂירִי | *dekatos* / δέκατος) wieder, „zehnter“, für einen Rang oder für einen Anteil.
 

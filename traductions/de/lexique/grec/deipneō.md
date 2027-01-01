@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Ein Knecht kommt vom Feld zurück. Sein Herr sagt nicht, er solle sich zu Tisch setzen, sondern: „*Mach etwas zurecht, damit ich* deipnēsō, *binde dir den Gürtel um und bediene mich*“ (*Lukas* 17:8). Das Verb (*deipneō* / δειπνέω) bedeutet, den *deipnon* einzunehmen, die Hauptmahlzeit des Tages. Der Knecht isst danach.
+[[Le-serviteur-revenu-des-champs|Ein Knecht]] kommt vom Feld zurück. Sein Herr sagt nicht, er solle sich zu Tisch setzen, sondern: „*Mach etwas zurecht, damit ich* deipnēsō, *binde dir den Gürtel um und bediene mich*“ (*Lukas* 17:8). Das Verb (*deipneō* / δειπνέω) bedeutet, den *deipnon* einzunehmen, die Hauptmahlzeit des Tages. Der Knecht isst danach.
 
 Die *Offenbarung* vertauscht die Plätze. Der, der spricht, steht vor der Tür und klopft an. Wenn man ihm öffnet, „*werde ich zu ihm hineingehen und mit ihm* deipnēsō, *und er mit mir*“ (*Offenbarung* 3:20). ==Der Satz gilt in beide Richtungen.==
 

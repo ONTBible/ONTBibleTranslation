@@ -8,7 +8,7 @@
 
 ### Zehn, und eines fehlt
 
-Eine Frau hat zehn Silberstücke und verliert eines. Sie zündet eine Lampe an, fegt das Haus und sucht, bis sie es findet (*Lukas* 15:8). Zehn heißt (*deka* / δέκα). Das Wort ändert seine Form nie, was auch immer man zählt.
+[[La-femme-aux-dix-drachmes|Eine Frau]] hat zehn Silberstücke und verliert eines. Sie zündet eine Lampe an, fegt das Haus und sucht, bis sie es findet (*Lukas* 15:8). Zehn heißt (*deka* / δέκα). Das Wort ändert seine Form nie, was auch immer man zählt.
 
 Bei *Lukas* findet man diese Zahl am häufigsten: an 11 von 25 Stellen. Zehn Aussätzige werden rein, und nur einer kommt zurück. „*Sind nicht die* deka *rein geworden? Und die neun, wo sind sie?*“ (*Lukas* 17:17). Die runde Zahl ==macht den sichtbar, der fehlt==, oder den, der bleibt.
 

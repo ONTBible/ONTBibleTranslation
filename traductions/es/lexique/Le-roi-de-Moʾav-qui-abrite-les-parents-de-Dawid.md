@@ -2,7 +2,7 @@
 
 ## En Mitspéh de Mōʾāv
 
-[[Dawid|Dāwid]] está huyendo, y [[Shaʾul-fils-de-Qish|Shāʾūl]] lo busca. Llega a Mitspéh, en el país de [[Moʾav|Mōʾāv]], y pide al **mèlèkh** que acoja en su casa a su padre y a [[La-mere-de-Dawid|su madre]], «*hasta que yo sepa lo que* **ʾĔlohīm** *hará de mí*» (*1 Samuel* 22:3).
+[[Dawid|Dāwid]] está huyendo, y [[Shaʾul-fils-de-Qish|Shāʾūl]] lo busca. Llega a [[Mitspeh-de-Moʾav|Mitspéh]], en el país de [[Moʾav|Mōʾāv]], y pide al **mèlèkh** que acoja en su casa a su padre y a [[La-mere-de-Dawid|su madre]], «*hasta que yo sepa lo que* **ʾĔlohīm** *hará de mí*» (*1 Samuel* 22:3).
 
 El texto no recoge la respuesta del rey. Pero los padres se instalan: «*se quedaron con él todo el tiempo que* [[Dawid|Dāwid]] *estuvo en la fortaleza*» (*1 Samuel* 22:4). No se da el nombre del rey.
 

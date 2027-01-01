@@ -15,7 +15,7 @@ Antes de beber, los griegos le echaban agua al vino. Ese gesto se dice (*kerannu
 
 ### La copa de la ira
 
-Los tres usos están en el Apocalipsis. El que adora a la bestia beberá del vino del furor de **ʾĔlohīm**, «kekerasmenou *sin mezcla en la copa de su ira*» (*Apocalipsis* 14:10). Palabra por palabra, ese vino está «mezclado sin mezclar». Está servido, listo para beber, y nadie le ha puesto agua.
+Los tres usos están en el Apocalipsis. El que adora a [[Le-huitieme-roi-de-la-vision|la bestia]] beberá del vino del furor de **ʾĔlohīm**, «kekerasmenou *sin mezcla en la copa de su ira*» (*Apocalipsis* 14:10). Palabra por palabra, ese vino está «mezclado sin mezclar». Está servido, listo para beber, y nadie le ha puesto agua.
 
 Después, una voz habla de la ciudad que el libro llama [[Bavel|Bāvèl]]: «*en la copa en que ella* ekerasen, kerasate *el doble para ella*» (*Apocalipsis* 18:6).
 

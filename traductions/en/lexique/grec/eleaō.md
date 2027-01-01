@@ -8,7 +8,7 @@
 
 ### Being moved, and acting
 
-A rich man, in torment, sees [[ʾAvraham|ʾAvřāhām]] far off and cries out: “*Father* [[ʾAvraham|ʾAvřāhām]], eleēson *me, and send* [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]]” (*Luke* 16:24). He asks for pity, and in the same breath for something to be done: a finger dipped in water. The verb (*eleaō* / ἐλεάω), more often written *eleeō*, holds the two together. ==Here compassion goes all the way to helping.==
+[[Le-riche-a-la-porte-d-ʾElʿazar|A rich man]], in torment, sees [[ʾAvraham|ʾAvřāhām]] far off and cries out: “*Father* [[ʾAvraham|ʾAvřāhām]], eleēson *me, and send* [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]]” (*Luke* 16:24). He asks for pity, and in the same breath for something to be done: a finger dipped in water. The verb (*eleaō* / ἐλεάω), more often written *eleeō*, holds the two together. ==Here compassion goes all the way to helping.==
 
 ### What the Hebrew had underneath
 

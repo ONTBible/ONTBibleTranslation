@@ -8,7 +8,7 @@
 
 Ten lepers have been healed, and only one comes back. “*Were not all ten made clean? And the* ennea, *where are they?*” asks [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luke* 17:17). The word (*ennea* / ἐννέα) is the number nine. It never changes its form. Our “nine” is its cousin, and so is the Latin *novem*.
 
-The four other uses are inside “ninety-nine”. A shepherd has a hundred animals and loses one: “*does he not leave the ninety-*ennea *in the wilderness*” to go and look for it (*Luke* 15:4)? ==Each time, a single one is set against all the others.==
+The four other uses are inside “ninety-nine”. [[Le-berger-aux-cent-brebis|A shepherd]] has a hundred animals and loses one: “*does he not leave the ninety-*ennea *in the wilderness*” to go and look for it (*Luke* 15:4)? ==Each time, a single one is set against all the others.==
 
 In the Septuagint, the Greek translation of the Hebrew Bible, 25 of the 28 uses compared stand for (*téshaʿ* / תֵּשַׁע | *ennea* / ἐννέα), the same number. A Greek poet also writes “three times nine” to say a great many.
 

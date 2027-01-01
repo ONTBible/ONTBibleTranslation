@@ -20,7 +20,7 @@ The verb can do without an object. Then the thing throws itself: “*the waves* 
 
 ### What falls to each one
 
-A son claims “*the share of the property* epiballon” (*Luke* 15:12), the share that falls to him, that is due to him. This was a set phrase, common in the Greek papyri.
+[[Le-fils-qui-part-au-loin|A son]] claims “*the share of the property* epiballon” (*Luke* 15:12), the share that falls to him, that is due to him. This was a set phrase, common in the Greek papyri.
 
 ### An obscure word
 

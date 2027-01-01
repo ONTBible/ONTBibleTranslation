@@ -23,7 +23,7 @@ Lo dice también de sí mismo, ante gente que se ha quedado tres días con él: 
 
 ### Tres hombres en unas historias
 
-Los otros tres usos están en parábolas. Un amo perdona su deuda a un servidor (*Mateo* 18:27). Un hombre de [[Shomron|Shoməřōn]] ve a un herido, y se acerca (*Lucas* 10:33). Un padre divisa a su hijo que vuelve: «*cuando todavía estaba lejos, su padre lo vio y* esplankhnisthē, *y corriendo, se echó a su cuello*» (*Lucas* 15:20).
+Los otros tres usos están en parábolas. [[Le-roi-qui-regle-ses-comptes|Un amo]] perdona su deuda a [[Le-serviteur-sans-pitie|un servidor]] (*Mateo* 18:27). [[Le-Samaritain-qui-s-arrete|Un hombre]] de [[Shomron|Shoməřōn]] ve a [[L-homme-blesse-sur-la-route-de-Yeriḥo|un herido]], y se acerca (*Lucas* 10:33). [[Le-pere-des-deux-fils|Un padre]] divisa a [[Le-fils-qui-part-au-loin|su hijo]] que vuelve: «*cuando todavía estaba lejos, su padre lo vio y* esplankhnisthē, *y corriendo, se echó a su cuello*» (*Lucas* 15:20).
 
 ## Cómo lo sabemos
 

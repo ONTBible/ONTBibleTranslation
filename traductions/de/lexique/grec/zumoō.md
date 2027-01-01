@@ -10,7 +10,7 @@
 
 Sauerteig in einen Teig geben und ihn aufgehen lassen: Das meint dieses Verb (*zumoō* / ζυμόω), abgeleitet von *zumē*, „Sauerteig“. Das Griechische hat es auch von einem Bauch gesagt, in dem es gärt.
 
-Das Verb steht im Neuen Testament nur viermal, und ==alle vier Stellen sagen „ganz“==. Im Gleichnis von der Frau und den drei Maß Mehl, das zweimal erzählt wird, bleibt der Sauerteig versteckt, „*bis das Ganze* ezumōthē“ (*Matthäus* 13:33, *Lukas* 13:21): bis alles aufgegangen ist.
+Das Verb steht im Neuen Testament nur viermal, und ==alle vier Stellen sagen „ganz“==. Im Gleichnis von [[La-femme-au-levain|der Frau]] und den drei Maß Mehl, das zweimal erzählt wird, bleibt der Sauerteig versteckt, „*bis das Ganze* ezumōthē“ (*Matthäus* 13:33, *Lukas* 13:21): bis alles aufgegangen ist.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt zweimal denselben Satz: „*Ein wenig Sauerteig* zumoi *den ganzen Teig*“. Bei den Korinthern tadelt er ihren Stolz, obwohl doch einer von ihnen ausgeschlossen werden müsste (*1. Korinther* 5:6). Die Galater hat er gerade gefragt, wer ihnen den Weg versperrt hat, wo sie doch gut liefen (*Galater* 5:9).
 

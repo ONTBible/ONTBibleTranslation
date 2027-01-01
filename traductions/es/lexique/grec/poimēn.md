@@ -16,7 +16,7 @@ Muy pronto, el pastor le prestó su nombre al jefe. Homero llama al rey Agamenó
 
 ### El dueño de las ovejas
 
-Ante la multitud, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se conmueve: son «*como ovejas que no tienen* poimena» (*Mateo* 9:36). En otro lugar toma el nombre para sí: «*Yo soy el buen* poimēn. *El buen* poimēn *da su* **nèfèsh** *por las ovejas*» (*Juan* 10:11). Enfrente pone al hombre al que le pagan por cuidar. Las ovejas no son suyas; ve venir al lobo, y huye (10:12).
+Ante la multitud, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se conmueve: son «*como ovejas que no tienen* poimena» (*Mateo* 9:36). En otro lugar toma el nombre para sí: «*Yo soy el buen* poimēn. *El buen* poimēn *da su* **nèfèsh** *por las ovejas*» (*Juan* 10:11). Enfrente pone al [[Le-mercenaire-qui-fuit-le-loup|hombre al que le pagan por cuidar]]. Las ovejas no son suyas; ve venir al lobo, y huye (10:12).
 
 ### Un encargo
 

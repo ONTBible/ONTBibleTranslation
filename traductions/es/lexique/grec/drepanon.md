@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-El grano está maduro en la espiga. El hombre que sembró «*envía enseguida el* drepanon, *porque la cosecha ha llegado*» (*Marcos* 4:29).
+El grano está maduro en la espiga. [[L-homme-qui-seme-et-qui-dort|El hombre que sembró]] «*envía enseguida el* drepanon, *porque la cosecha ha llegado*» (*Marcos* 4:29).
 
 El (*drepanon* / δρέπανον) es una hoja curva, hecha para cosechar: su nombre viene de *drepō*, «cosechar». El griego llama así a la hoz, a la podadera del viñador, a la guadaña, y hasta a un sable curvo. El español tiene que escoger; el griego conserva ==una sola herramienta para la espiga y para el racimo==.
 

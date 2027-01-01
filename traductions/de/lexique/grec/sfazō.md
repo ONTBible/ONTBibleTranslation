@@ -22,7 +22,7 @@ Der erste Brief von [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] wählt dieses Verb
 
 In der Offenbarung stehen acht der zehn Stellen. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] sieht dort „*ein Lamm stehen, wie* esfagmenon“ (*Offenbarung* 5:6). Ein geschlachtetes Tier fällt um; dieses hier steht aufrecht. Ein Lied sagt zu ihm: „Esfagēs *und hast für* **ʾĔlohīm** *mit deinem Blut*“ Menschen aus jedem Stamm „*gekauft*“ (*Offenbarung* 5:9). *Esfagēs*: Du wurdest geschlachtet.
 
-Weiter hinten steigt ein Tier aus dem Meer. Einer seiner Köpfe ist „*wie* esfagmenēn *zu Tode*“, und seine Wunde ist geheilt (*Offenbarung* 13:3). Das Griechische nimmt die Worte auf, die es für das Lamm verwendet hat, „wie geschlachtet“.
+Weiter hinten steigt [[Le-huitieme-roi-de-la-vision|ein Tier]] aus dem Meer. Einer seiner Köpfe ist „*wie* esfagmenēn *zu Tode*“, und seine Wunde ist geheilt (*Offenbarung* 13:3). Das Griechische nimmt die Worte auf, die es für das Lamm verwendet hat, „wie geschlachtet“.
 
 Schließlich steht das Verb auch für Menschen, die getötet werden: unter dem Altar die **nèfèsh** „*der* esfagmenōn *wegen des Wortes* von **ʾĔlohīm**“ (*Offenbarung* 6:9).
 

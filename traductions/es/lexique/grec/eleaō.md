@@ -8,7 +8,7 @@
 
 ### Conmoverse, y actuar
 
-Un hombre rico, en medio de tormentos, ve de lejos a [[ʾAvraham|ʾAvřāhām]] y grita: «*Padre* [[ʾAvraham|ʾAvřāhām]], eleēson *de mí, y envía a* [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]]» (*Lucas* 16:24). Pide piedad, y enseguida un gesto: un dedo mojado en agua. El verbo (*eleaō* / ἐλεάω), que se escribe más a menudo *eleeō*, une las dos cosas. ==En él, la compasión llega hasta la ayuda.==
+[[Le-riche-a-la-porte-d-ʾElʿazar|Un hombre rico]], en medio de tormentos, ve de lejos a [[ʾAvraham|ʾAvřāhām]] y grita: «*Padre* [[ʾAvraham|ʾAvřāhām]], eleēson *de mí, y envía a* [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]]» (*Lucas* 16:24). Pide piedad, y enseguida un gesto: un dedo mojado en agua. El verbo (*eleaō* / ἐλεάω), que se escribe más a menudo *eleeō*, une las dos cosas. ==En él, la compasión llega hasta la ayuda.==
 
 ### Lo que el hebreo ponía debajo
 

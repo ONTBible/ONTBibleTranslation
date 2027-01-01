@@ -11,7 +11,7 @@
 
 Un vestido blanco en el que da la luz, una estrella, un agua tan clara que se ve a través de ella: de cada uno el griego dice que es (*lampros* / λαμπρός), brillante. La palabra viene de *lampō*, «brillar». También puede decirse de una voz nítida o de un viento vivo.
 
-En seis usos de nueve, lo que brilla es un vestido. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] se burla de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y le pone «*un vestido* lampran» antes de devolvérselo a [[Pilatos]] (*Lucas* 23:11). La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagina a un hombre con anillos en los dedos, «*con vestido* lampra», que entra a la vez que un pobre de ropa sucia (*Santiago* 2:2). ==El mismo brillo sirve para honrar a un rico y para mofarse de un preso.==
+En seis usos de nueve, lo que brilla es un vestido. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] se burla de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y le pone «*un vestido* lampran» antes de devolvérselo a [[Pilatos]] (*Lucas* 23:11). La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagina a [[L-homme-a-l-anneau-d-or|un hombre]] con anillos en los dedos, «*con vestido* lampra», que entra a la vez que [[Le-pauvre-qu-on-laisse-debout|un pobre]] de ropa sucia (*Santiago* 2:2). ==El mismo brillo sirve para honrar a un rico y para mofarse de un preso.==
 
 El *Apocalipsis* viste así a unos **malʾākhīm** (*Apocalipsis* 15:6). Ve también un río de agua de la vida, «lampron *como cristal*» (*Apocalipsis* 22:1), y ahí [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se llama a sí mismo «*la estrella* lampros, *la de la mañana*» (*Apocalipsis* 22:16).
 

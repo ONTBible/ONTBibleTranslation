@@ -11,7 +11,7 @@
 
 ### The foot that moves forward
 
-The (*pous* / πούς) is the foot, of people and of animals alike. The beast that comes up from the sea has the feet of a bear (*Revelation* 13:2). In Greek usage, the word can take in the leg along with the foot.
+The (*pous* / πούς) is the foot, of people and of animals alike. [[Le-huitieme-roi-de-la-vision|The beast that comes up from the sea]] has the feet of a bear (*Revelation* 13:2). In Greek usage, the word can take in the leg along with the foot.
 
 The foot is also ==someone arriving==. “*Look, the* podes *of those who have buried your husband are at the door*”, says [[Kefaʾ|Kéfāʾ]] (*Acts of the Apostles* 5:9). [[Shaʾul-de-Tarsos|Shāʾūl]] quotes Scripture: “*How beautiful are the* podes *of those who announce good things!*” (*Romans* 10:15). In the Hebrew, they are the feet of a single messenger, the **məvasséř**, on the mountains (*Isaiah* 52:7).
 

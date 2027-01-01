@@ -8,7 +8,7 @@
 
 ### What leaves no choice
 
-A man excuses himself from coming to the feast: “*I have bought a field, and I have* anankē *to go out and see it*” (*Luke* 14:18). (*anankē* / ἀνάγκη) is the force that compels. Here the man appeals to it a little too quickly. Elsewhere, its weight is real: “*an* anankē *is laid on me*”, says [[Shaʾul-de-Tarsos|Shāʾūl]] of the announcement he carries (*1 Corinthians* 9:16).
+[[L-invite-qui-a-achete-un-champ|A man]] excuses himself from coming to the feast: “*I have bought a field, and I have* anankē *to go out and see it*” (*Luke* 14:18). (*anankē* / ἀνάγκη) is the force that compels. Here the man appeals to it a little too quickly. Elsewhere, its weight is real: “*an* anankē *is laid on me*”, says [[Shaʾul-de-Tarsos|Shāʾūl]] of the announcement he carries (*1 Corinthians* 9:16).
 
 Among the Greeks, the word goes far. It names the laws of nature, and fate, and the poets make it a character. It also refers to the constraint a master exerts, even to the point of torture.
 

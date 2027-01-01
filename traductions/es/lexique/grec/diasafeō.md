@@ -10,9 +10,9 @@
 
 *Safēs*, en griego, es lo que está claro, nítido. El verbo (*diasafeō* / διασαφέω) le aclara la cosa a otra persona. Eso se puede hacer de dos maneras, y *Mateo* emplea la palabra una vez para cada una.
 
-Se aclara una palabra oscura. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ha dejado a la multitud y ha vuelto a la casa. Sus discípulos se acercan: «Diasafēson *para nosotros la parábola de la cizaña del campo*» (*Mateo* 13:36). Él retoma entonces la imagen punto por punto: el sembrador, el campo, la semilla.
+Se aclara una palabra oscura. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ha dejado a la multitud y ha vuelto a la casa. Sus discípulos se acercan: «Diasafēson *para nosotros la parábola de la cizaña del campo*» (*Mateo* 13:36). Él retoma entonces la imagen punto por punto: [[Le-maitre-du-champ-aux-ivraies|el sembrador]], el campo, la semilla.
 
-También se exponen hechos que el otro ignora. Un esclavo al que acaban de perdonarle una deuda enorme hace meter en la cárcel a un compañero que le debía mucho menos. Los otros lo han visto, están muy entristecidos, y «*fueron a* diesafēsan *a su señor todo lo que había pasado*» (*Mateo* 18:31). Esta vez no había nada oscuro. Solo hacía falta que alguien lo dijera por entero.
+También se exponen hechos que el otro ignora. [[Le-serviteur-sans-pitie|Un esclavo]] al que acaban de perdonarle una deuda enorme hace meter en la cárcel a [[Le-compagnon-qui-doit-cent-deniers|un compañero]] que le debía mucho menos. Los otros lo han visto, están muy entristecidos, y «*fueron a* diesafēsan *a su señor todo lo que había pasado*» (*Mateo* 18:31). Esta vez no había nada oscuro. Solo hacía falta que alguien lo dijera por entero.
 
 ## Cómo lo sabemos
 

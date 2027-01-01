@@ -29,7 +29,7 @@ One of these five uses is very much like the scene of the nets. [[ʾElishaʿ|ʾ�
 
 ### What follows without legs
 
-The verb also works for things that take no steps. The rider named Death comes forward, “*and the* **shəʾōl** *was following him*” (*Revelation* 6:8). Those who die rest from their labours, “*for their works follow them*” (*Revelation* 14:13). [[Shaʾul-de-Tarsos|Shāʾūl]] even speaks of a rock “*that followed*” the people in the wilderness and gave them drink (*1 Corinthians* 10:4).
+The verb also works for things that take no steps. [[Le-cavalier-au-cheval-verdatre|The rider named Death]] comes forward, “*and the* **shəʾōl** *was following him*” (*Revelation* 6:8). Those who die rest from their labours, “*for their works follow them*” (*Revelation* 14:13). [[Shaʾul-de-Tarsos|Shāʾūl]] even speaks of a rock “*that followed*” the people in the wilderness and gave them drink (*1 Corinthians* 10:4).
 
 ## How we know this
 

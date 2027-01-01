@@ -14,7 +14,7 @@ Yet that is where [[Mosheh|Moshèh]] sees the fire. A **malʾākh** appears to h
 
 ==The bramble has even served as an address.== To point to this passage in the book of [[Mosheh|Moshèh]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] simply says “*at the* batou” (*Mark* 12:26).
 
-Another word is spelled the same way: a measure for liquids. A debtor owes “*a hundred* batous *of oil*” (*Luke* 16:6).
+Another word is spelled the same way: a measure for liquids. [[Le-debiteur-d-huile|A debtor]] owes “*a hundred* batous *of oil*” (*Luke* 16:6).
 
 ## How we know this
 

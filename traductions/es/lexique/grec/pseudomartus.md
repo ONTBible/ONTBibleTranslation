@@ -12,7 +12,7 @@
 
 El testigo se adelanta y miente: es el (*pseudomartus* / ψευδόμαρτυς), de *pseudēs*, «falso», y *martus*, «testigo».
 
-En el juicio de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], los jueces buscan un falso testimonio. «*Y no lo encontraron, aunque se adelantaron muchos* pseudomartures» (*Mateo* 26:60). Por fin se adelantan dos hombres y refieren una palabra sobre el Templo (*Mateo* 26:61).
+En el juicio de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], los jueces buscan un falso testimonio. «*Y no lo encontraron, aunque se adelantaron muchos* pseudomartures» (*Mateo* 26:60). Por fin se adelantan [[Les-deux-faux-temoins-contre-Yeshuaʿ|dos hombres]] y refieren una palabra sobre el Templo (*Mateo* 26:61).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] toma la palabra para sí mismo, en un razonamiento. Supongamos que los muertos no se levantan. Entonces el Ungido no se ha levantado, y «*resultamos ser* pseudomartures *de* **ʾĔlohīm**, *porque hemos dado testimonio contra* **ʾĔlohīm** *de que levantó al Ungido*» (*1 Corintios* 15:15). «Falsos testigos de **ʾĔlohīm**» se entiende aquí por lo que sigue: habrían dicho algo falso sobre él, atribuyéndole un acto que no hizo.
 

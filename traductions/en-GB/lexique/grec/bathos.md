@@ -11,7 +11,7 @@
 
 “*Head out to the* bathos, *and let down your nets*,” [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to [[Kefaʾ|Shimʿōn]] (*Luke* 5:4). The (*bathos* / βάθος) is depth, and here it is deep water, as opposed to the water near the shore.
 
-In the parable of the sower, it is the soil that lacks it. The seed that fell on the rock comes up at once, “*because it had no* bathos *of soil*” (*Matthew* 13:5).
+In the parable of the [[Le-semeur|sower]], it is the soil that lacks it. The seed that fell on the rock comes up at once, “*because it had no* bathos *of soil*” (*Matthew* 13:5).
 
 The word also measures what no one can see to the bottom of. “*O* bathos *of riches, of* **ḥokhmāh** *and of knowledge of* **ʾĔlohīm**!” (*Romans* 11:33). As for the **Řūaḥ**, it searches everything, “*even the* bathē *of* **ʾĔlohīm**” (*1 Corinthians* 2:10). In [[Makedonia]], some disciples are poor “*down to the* bathous” (*2 Corinthians* 8:2).
 

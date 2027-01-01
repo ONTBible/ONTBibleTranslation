@@ -11,7 +11,7 @@
 
 ### Drei Brote mitten in der Nacht
 
-„*Freund, leih mir* treis *Brote*“ (*Lukas* 11:5). Bei dem Mann, der hier spricht, ist gerade ein Reisender angekommen, und er hat ihm nichts vorzusetzen. Drei heißt (*treis* / τρεῖς), und *tria* vor sächlichen Nomen.
+„*Freund, leih mir* treis *Brote*“ (*Lukas* 11:5). Bei [[L-ami-qui-demande-trois-pains|dem Mann, der hier spricht]], ist gerade [[L-ami-arrive-de-voyage|ein Reisender]] angekommen, und er hat ihm nichts vorzusetzen. Drei heißt (*treis* / τρεῖς), und *tria* vor sächlichen Nomen.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht das Wort (*shālosh* / שָׁלֹשׁ | *treis* / τρεῖς), „drei“, an 246 von 263 verglichenen Stellen.
 

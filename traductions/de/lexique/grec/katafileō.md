@@ -8,7 +8,7 @@
 
 ### Der Kuss, den man gibt
 
-Ein Sohn kommt zurück, er ist noch weit weg. Sein Vater sieht ihn, läuft los, „*fiel ihm um den Hals und* katefilēsen *ihn*“ (*Lukas* 15:20). Das Verb (*katafileō* / καταφιλέω) ist aus *fileō* gebildet, „lieben, einen Kuss geben“. Manchmal versteht man es als „zärtlich küssen“. Eine weinende Frau „katefilei *ihm die Füße*“ (*Lukas* 7:38), und die Ältesten von [[Efesos]] fallen [[Shaʾul-de-Tarsos|Shāʾūl]], der sie verlässt, um den Hals und tun dasselbe (*Apostelgeschichte* 20:37).
+[[Le-fils-qui-part-au-loin|Ein Sohn]] kommt zurück, er ist noch weit weg. [[Le-pere-des-deux-fils|Sein Vater]] sieht ihn, läuft los, „*fiel ihm um den Hals und* katefilēsen *ihn*“ (*Lukas* 15:20). Das Verb (*katafileō* / καταφιλέω) ist aus *fileō* gebildet, „lieben, einen Kuss geben“. Manchmal versteht man es als „zärtlich küssen“. Eine weinende Frau „katefilei *ihm die Füße*“ (*Lukas* 7:38), und die Ältesten von [[Efesos]] fallen [[Shaʾul-de-Tarsos|Shāʾūl]], der sie verlässt, um den Hals und tun dasselbe (*Apostelgeschichte* 20:37).
 
 Es ist auch der Kuss von [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]. Er hatte angekündigt: „*der, den ich küssen werde*“, mit *fileō*. Dann „katefilēsen *er ihn*“ (*Matthäus* 26:49). ==Das vereinbarte Zeichen hat das einfache Verb, die Tat hat das starke.==
 

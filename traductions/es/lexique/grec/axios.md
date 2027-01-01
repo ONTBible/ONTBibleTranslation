@@ -20,7 +20,7 @@ Dos platillos, una balanza. Es (*axios* / ἄξιος) lo que pesa tanto como la
 
 ### ¿Quién lo es?
 
-Un hijo vuelve a casa de su padre con una frase ya preparada: «*ya no soy* axios *de que me llamen hijo tuyo*» (*Lucas* 15:19).
+[[Le-fils-qui-part-au-loin|Un hijo]] vuelve a casa de [[Le-pere-des-deux-fils|su padre]] con una frase ya preparada: «*ya no soy* axios *de que me llamen hijo tuyo*» (*Lucas* 15:19).
 
 Y en la visión, un **malʾākh** grita ante un rollo sellado: «*¿Quién es* axios *de abrir el libro y de soltar sus sellos?*» (*Apocalipsis* 5:2). Nadie puede. Luego se canta, ante el cordero: «*Eres* axios *de tomar el libro*» (*Apocalipsis* 5:9).
 

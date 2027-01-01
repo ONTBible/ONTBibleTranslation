@@ -10,7 +10,7 @@
 
 ## What the word says
 
-A steward is about to lose his position. He counts what he has left: “*To dig, I do not have the strength; to beg,* aiskhunomai” (*Luke* 16:3). The verb (*aiskhunomai* / αἰσχύνομαι) stops him before he acts: here, shame is a brake.
+[[L-intendant-habile|A steward]] is about to lose his position. He counts what he has left: “*To dig, I do not have the strength; to beg,* aiskhunomai” (*Luke* 16:3). The verb (*aiskhunomai* / αἰσχύνομαι) stops him before he acts: here, shame is a brake.
 
 In Homer, the active form meant to make ugly, to spoil a face or a head of hair. Then it came to mean to dishonor. In the form we have here, you are dishonored, or else you are ashamed.
 

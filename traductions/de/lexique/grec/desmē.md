@@ -10,7 +10,7 @@
 
 Abgeschnittene Halme, von einem Band zusammengehalten: Das ist eine (*desmē* / δέσμη), ein Bündel. Das Wort kommt von *deō*, binden. Bei den Ärzten bezeichnet es eine Handvoll, so viel, wie die Hand halten kann.
 
-Es steht nur ein einziges Mal, in einem Gleichnis. Das Unkraut ist mit dem Weizen aufgegangen, und der Herr des Feldes wartet mit dem Sortieren bis zur Ernte. Dann wird er zu den Erntearbeitern sagen: „*Sammelt zuerst das Unkraut ein und bindet es zu* desmas, *um es zu verbrennen; den Weizen aber bringt in meine Scheune*“ (*Matthäus* 13:30).
+Es steht nur ein einziges Mal, in einem Gleichnis. Das Unkraut ist mit dem Weizen aufgegangen, und [[Le-maitre-du-champ-aux-ivraies|der Herr des Feldes]] wartet mit dem Sortieren bis zur Ernte. Dann wird er zu den Erntearbeitern sagen: „*Sammelt zuerst das Unkraut ein und bindet es zu* desmas, *um es zu verbrennen; den Weizen aber bringt in meine Scheune*“ (*Matthäus* 13:30).
 
 ## Woher wir das wissen
 

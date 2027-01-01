@@ -6,7 +6,7 @@
 
 ## What the word says
 
-A man of high birth goes far away to receive a kingdom. Before leaving, he entrusts ten (*mna* / μνᾶ) to ten servants, and tells them: “*Do business while I am coming*” (*Luke* 19:13).
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|A man of high birth]] goes far away to receive a kingdom. Before leaving, he entrusts ten (*mna* / μνᾶ) to ten servants, and tells them: “*Do business while I am coming*” (*Luke* 19:13).
 
 The *mna*, the mina, is a weight, and also ==a sum of money: a hundred drachmas==, among the Greeks of [[Athenai|Athēnai]].
 
@@ -16,7 +16,7 @@ The Greeks did not invent this name; they received it from the Semitic world. He
 
 ### In a cloth
 
-When the master comes back, one *mna* has earned ten more, another five. The third servant gives his back just as it was: “*here is your* mna, *which I kept put away in a cloth*” (*Luke* 19:20).
+When the master comes back, one *mna* has earned ten more, another five. [[Le-serviteur-a-la-mine-dans-un-linge|The third servant]] gives his back just as it was: “*here is your* mna, *which I kept put away in a cloth*” (*Luke* 19:20).
 
 ## How we know this
 

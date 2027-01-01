@@ -10,7 +10,7 @@
 
 *Elefas*, en griego, es el elefante, y es también su colmillo. El adjetivo (*elefantinos* / ἐλεφάντινος) significa «de marfil». Los griegos lo decían de asientos, de casas y de una frente blanca como el marfil.
 
-Cuando cae la gran ciudad, los mercaderes lloran su cargamento, que ya nadie compra. La lista cuenta oro, púrpura, «*y todo objeto* elefantinon» (*Apocalipsis* 18:12).
+Cuando cae [[La-grande-prostituee|la gran ciudad]], los mercaderes lloran su cargamento, que ya nadie compra. La lista cuenta oro, púrpura, «*y todo objeto* elefantinon» (*Apocalipsis* 18:12).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo emplea para *shén*, ==el diente==, que es también el marfil: cuatro veces en lo que se ha podido comparar. De marfil estaba hecho el trono de [[Shelomoh|Shəlomoh]] (*1 Reyes* 10:18).
 

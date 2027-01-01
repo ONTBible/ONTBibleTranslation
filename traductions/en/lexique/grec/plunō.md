@@ -12,7 +12,7 @@ At the edge of the lake, some fishermen have climbed out of their boats, and “
 
 At the foot of [[Sinai|Sīnay]], the people wash their clothes before the meeting (*Exodus* 19:14). The Septuagint, the Greek translation of the Hebrew Bible, uses this verb there.
 
-*Revelation* speaks of clothes as well. An elder explains to [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] who the people in white are: “*they* eplunan *their robes and made them white in the blood of the lamb*” (*Revelation* 7:14). ==Blood stains, and here it makes white.== At the end of the book, “*happy are those who* plunontes *their robes*”: they will have a right to the tree of life (22:14). The Byzantine edition has a different text at this point: “*those who do his commandments*”.
+*Revelation* speaks of clothes as well. [[L-ancien-qui-explique-la-vision|An elder]] explains to [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] who the people in white are: “*they* eplunan *their robes and made them white in the blood of the lamb*” (*Revelation* 7:14). ==Blood stains, and here it makes white.== At the end of the book, “*happy are those who* plunontes *their robes*”: they will have a right to the tree of life (22:14). The Byzantine edition has a different text at this point: “*those who do his commandments*”.
 
 ## How we know this
 

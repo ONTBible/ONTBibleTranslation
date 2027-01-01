@@ -14,7 +14,7 @@ Auf einem Schiff steht er am Steuer: der (*kubernētēs* / κυβερνήτης)
 
 Die Apostelgeschichte zeigt die beiden Männer zusammen. [[Shaʾul-de-Tarsos|Shāʾūl]], als Gefangener an Bord, warnt, dass die Überfahrt teuer wird, an Waren und an Menschenleben. Aber „*der Zenturio verließ sich auf den* kubernētē *und den Schiffsherrn mehr als auf das, was* [[Shaʾul-de-Tarsos|Shāʾūl]] *sagte*“ (*Apostelgeschichte* 27:11).
 
-Die andere Stelle ist in der Offenbarung. Eine große Handelsstadt brennt, und die, die vom Meer lebten, bleiben in der Ferne stehen: „*jeder* kubernētēs, *alle, die irgendwohin segeln, die Seeleute und alle, die auf dem Meer arbeiten*“ (*Offenbarung* 18:17).
+Die andere Stelle ist in der Offenbarung. [[La-grande-prostituee|Eine große Handelsstadt]] brennt, und die, die vom Meer lebten, bleiben in der Ferne stehen: „*jeder* kubernētēs, *alle, die irgendwohin segeln, die Seeleute und alle, die auf dem Meer arbeiten*“ (*Offenbarung* 18:17).
 
 ## Woher wir das wissen
 

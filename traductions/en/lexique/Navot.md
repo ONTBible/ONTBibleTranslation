@@ -21,7 +21,7 @@ Nāvōth answers with an oath: “May **YHWH** keep me ==from giving you the inh
 
 This is not stubbornness. The *Tōřāh* says the same thing he does. The land is not to be sold forever, says **YHWH**, ==for the land is mine== (*Leviticus* 25:23). And every son of [[Yisraʾel|YisřāʾÉl]] ==stays attached== to the inheritance of the tribe of his fathers — the verb is **dāvaq**, the bond that cannot be undone (*Numbers* 36:7). A family vineyard is not a piece of property to be traded: it is ==the share a house has received==.
 
-Then [[ʾĪzèvèl]] writes letters in the king's name. A fast is proclaimed, Nāvōth is seated ==at the head of the people==, and two worthless men testify against him. He is taken out of the town, and he is stoned. Three verses later, the king goes down to the vineyard ==to take possession of it== (*1 Kings* 21:13-16).
+Then [[ʾĪzèvèl]] writes letters in the king's name. A fast is proclaimed, Nāvōth is seated ==at the head of the people==, and [[Les-deux-temoins-contre-Navot|two worthless men]] testify against him. He is taken out of the town, and he is stoned. Three verses later, the king goes down to the vineyard ==to take possession of it== (*1 Kings* 21:13-16).
 
 The story of the vineyard is silent about his sons. It is [[Yéhūʾ]] who mentions them, years later: **YHWH** has seen ==the blood of Nāvōth and the blood of his sons== (*2 Kings* 9:26). With them died those who could have claimed the vineyard. The text does not say this; it only names their blood.
 

@@ -14,7 +14,7 @@ Am Tor des Tempels spricht [[Kefaʾ|Kéfāʾ]] mit einem Mann, der nicht gehen k
 
 Acht der zwölf Stellen stehen bei *Johannes*, und sechs davon handeln von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. „*Sie suchten ihn also zu* piasai, *und niemand legte Hand an ihn, weil seine Stunde noch nicht gekommen war*“ (*Johannes* 7:30). Man schickt Wachen, man gibt Befehle, er entkommt wieder (*Johannes* 10:39).
 
-Andere werden gefasst. [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] lässt [[Kefaʾ|Kéfāʾ]] ergreifen und wirft ihn ins Gefängnis (*Apostelgeschichte* 12:4). In [[Dammeseq|Dammèsèq]] bewacht man die Stadt, um [[Shaʾul-de-Tarsos|Shāʾūl]] zu ergreifen, und er flieht durch die Mauer, in einem Korb (*2. Korinther* 11:32-33). In der *Offenbarung* ist es das Tier, das „epiasthē“ (*Offenbarung* 19:20).
+Andere werden gefasst. [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] lässt [[Kefaʾ|Kéfāʾ]] ergreifen und wirft ihn ins Gefängnis (*Apostelgeschichte* 12:4). In [[Dammeseq|Dammèsèq]] bewacht man die Stadt, um [[Shaʾul-de-Tarsos|Shāʾūl]] zu ergreifen, und er flieht durch die Mauer, in einem Korb (*2. Korinther* 11:32-33). In der *Offenbarung* ist es [[Le-huitieme-roi-de-la-vision|das Tier]], das „epiasthē“ (*Offenbarung* 19:20).
 
 ### Und der Fisch
 

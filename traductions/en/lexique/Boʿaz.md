@@ -12,7 +12,7 @@
 
 ## What the corpus does with it
 
-The text introduces him with a full title: *ʾīsh gibbōř ḥayil* — an **ʾīsh**, a **gibbōř** of strength, ==of the family of [[ʾĔlīmèlèkh]]==, in [[Beit-Leḥem|Béth Lèḥèm]]. He has fields, reapers, [[Le-serviteur-de-Boʿaz-a-la-tete-des-moissonneurs|a foreman]].
+The text introduces him with a full title: **ʾīsh** **gibbōř** **ḥayil** — an **ʾīsh**, a **gibbōř** of strength, ==of the family of [[ʾĔlīmèlèkh]]==, in [[Beit-Leḥem|Béth Lèḥèm]]. He has fields, reapers, [[Le-serviteur-de-Boʿaz-a-la-tete-des-moissonneurs|a foreman]].
 
 He comes from the town and greets his reapers: “**YHWH** be with you”. They answer: “may **YHWH** bless you”. The first word we hear from him ==names **YHWH**==.
 

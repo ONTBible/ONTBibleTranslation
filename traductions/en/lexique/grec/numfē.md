@@ -14,7 +14,7 @@ Hebrew does as Greek does. (*Kallāh* / כַּלָּה | *numfē* / νύμφη) 
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] uses the word with that meaning: he has come to set “*a* numfē *against her mother-in-law*” (*Matthew* 10:35).
 
-*Revelation* keeps the other one. The new city comes down, “*made ready like a* numfē *adorned for her husband*” (*Revelation* 21:2). Further on, she speaks: with the **Řūaḥ**, she says “*Come*” (*Revelation* 22:17).
+*Revelation* keeps the other one. [[L-epouse-de-l-agneau|The new city]] comes down, “*made ready like a* numfē *adorned for her husband*” (*Revelation* 21:2). Further on, she speaks: with the **Řūaḥ**, she says “*Come*” (*Revelation* 22:17).
 
 ## How we know this
 

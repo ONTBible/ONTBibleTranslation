@@ -2,7 +2,7 @@
 
 ## Un muerto en un canto
 
-No asistimos a su muerte. Nos enteramos por el que lo mató. [[Lamekh-fils-de-Metoushael|Lèmèkh]] habla a sus dos mujeres, [[ʿAdah|ʿĀdāh]] y [[Tsillah|Tsillāh]]: «*Porque maté a un* **ʾīsh** *por mi herida, y a un joven por mi magulladura*» (*Génesis* 4:23).
+No asistimos a su muerte. Nos enteramos por el que lo mató. [[Lamekh-fils-de-Metoushael|Lèmèkh]] habla a sus dos mujeres, [[ʿAdah|ʿĀdāh]] y [[Tsillah|Tsillāh]]: «*Porque maté a un* **ʾīsh** *por mi herida, y a* [[Le-jeune-homme-tue-par-Lamekh|un joven]] *por mi magulladura*» (*Génesis* 4:23).
 
 «*Por mi herida*»: [[Lamekh-fils-de-Metoushael|Lèmèkh]] da a entender que ese hombre lo había herido. El resto falta: quién era, de dónde venía, qué los enfrentaba.
 

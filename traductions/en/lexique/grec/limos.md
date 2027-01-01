@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A son has spent everything, far from home. “*There came a severe* limos *in that country, and he himself began to be in need*” (*Luke* 15:14). Three verses later, he says to himself: “*here I am dying of* limō” (*Luke* 15:17).
+[[Le-fils-qui-part-au-loin|A son]] has spent everything, far from home. “*There came a severe* limos *in that country, and he himself began to be in need*” (*Luke* 15:14). Three verses later, he says to himself: “*here I am dying of* limō” (*Luke* 15:17).
 
 English changes words, famine and then hunger. ==Greek keeps the same one==: (*limos* / λιμός) is the lack of bread, in a country or in a belly.
 

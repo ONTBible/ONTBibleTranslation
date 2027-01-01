@@ -29,7 +29,7 @@ Wo es eine Quelle gibt, kommen Menschen, um dort zu leben. Am Tell es-Sultan, de
 
 Das Volk kommt von Osten, und den [[Yařdén]] überquert man an Furten. Gegenüber liegt Yəřīḥō mit seinen Mauern und seinem Tor, das man am Abend schließt.
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] schickt heimlich zwei Männer dorthin (*Josua* 2:1). Dann kämpft man sieben Tage lang nicht: ==Man zieht um die Stadt herum==. Beim Klang des Horns schreit das Volk, und die Mauer fällt (6:20).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] schickt heimlich [[Les-deux-espions-de-Yeriḥo|zwei Männer]] dorthin (*Josua* 2:1). Dann kämpft man sieben Tage lang nicht: ==Man zieht um die Stadt herum==. Beim Klang des Horns schreit das Volk, und die Mauer fällt (6:20).
 
 Niemand darf etwas behalten. Das Silber und das Gold gehen in den Schatz von **YHWH**, der Rest wird verbrannt (6:24). Ein Mann nimmt trotzdem etwas und versteckt es. ==Vor der nächsten Stadt, [[ʿAi|ʿĀy]], wird das ganze Volk dafür bezahlen== (7:1-5).
 

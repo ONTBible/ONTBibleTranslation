@@ -10,7 +10,7 @@
 
 ## Eins
 
-Das ist die Zahl eins. Sie steht 970-mal in der hebräischen Bibel, und meistens ist nichts Geheimnisvolles daran: ein Tag, ein Mann, eine Stadt. Das Gesetz verlangt zwei oder drei Zeugen; „*der Mund eines einzigen Zeugen*“ (*ʾèḥād*) genügt nicht (Deuteronomium 17:6). Ein Armer hat nur „*ein einziges kleines Schaf*“ (2. Samuel 12:3); dort steht *ʾaḥath*, die weibliche Form.
+Das ist die Zahl eins. Sie steht 970-mal in der hebräischen Bibel, und meistens ist nichts Geheimnisvolles daran: ein Tag, ein Mann, eine Stadt. Das Gesetz verlangt zwei oder drei Zeugen; „*der Mund eines einzigen Zeugen*“ (*ʾèḥād*) genügt nicht (Deuteronomium 17:6). [[Le-pauvre-de-Natan|Ein Armer]] hat nur „*ein einziges kleines Schaf*“ (2. Samuel 12:3); dort steht *ʾaḥath*, die weibliche Form.
 
 Aber auch im Deutschen kann „eins“ mehr als eine Zahl sein. Zwei streiten lange, und am Ende sind sie sich eins. Zwei Hälften werden eins. Um diese zweite Art geht es, wenn die ONT das Wort auf Hebräisch stehen lässt.
 

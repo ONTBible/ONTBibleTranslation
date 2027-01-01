@@ -8,7 +8,7 @@
 
 ### Tratar a alguien como si no fuera nada
 
-El dueño de una viña envía un segundo esclavo a los viñadores, para recibir su parte del fruto. Ellos «*lo golpearon en la cabeza y lo* ētimasan» (*Marcos* 12:4). (*Atimazō* / ἀτιμάζω) es negarle a alguien la *timē*, la honra, el valor que tiene.
+[[Le-maitre-de-la-vigne-louee|El dueño de una viña]] envía [[Le-deuxieme-serviteur-envoye-aux-vignerons|un segundo esclavo]] a los viñadores, para recibir su parte del fruto. Ellos «*lo golpearon en la cabeza y lo* ētimasan» (*Marcos* 12:4). (*Atimazō* / ἀτιμάζω) es negarle a alguien la *timē*, la honra, el valor que tiene.
 
 Eso puede hacerse a golpes. También se hace con un asiento: en la carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], se acomoda bien al rico y se deja al pobre de pie. «*Pero ustedes* ētimasate *al pobre*» (*Santiago* 2:6).
 

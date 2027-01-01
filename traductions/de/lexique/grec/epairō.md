@@ -16,7 +16,7 @@ Ein Brief verlangt, dass die Männer an jedem Ort beten „*und dabei reine Hän
 
 ### Die Augen heben
 
-An sieben von neunzehn Stellen geht es um die Augen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu seinen Jüngern: „*Hebt eure Augen und seht euch die Felder an: Sie sind weiß zur Ernte*“ (*Johannes* 4:35). Der Steuereintreiber dagegen „*wollte nicht einmal die Augen zu den* **shāmayim** *heben*“ (*Lukas* 18:13).
+An sieben von neunzehn Stellen geht es um die Augen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu seinen Jüngern: „*Hebt eure Augen und seht euch die Felder an: Sie sind weiß zur Ernte*“ (*Johannes* 4:35). [[Le-collecteur-d-impots-qui-prie-au-Temple|Der Steuereintreiber]] dagegen „*wollte nicht einmal die Augen zu den* **shāmayim** *heben*“ (*Lukas* 18:13).
 
 Das Hebräische drückt es genauso aus. [[Lot|Lōt]] „*hob seine Augen und sah*“ die Ebene (*Genesis* 13:10). Das Verb dort ist (*nāsāʾ* / נָשָׂא | *epairō* / ἐπαίρω), und dieses gibt die Septuaginta, die griechische Übersetzung der hebräischen Bibel, am häufigsten so wieder: an 17 von 27 verglichenen Stellen.
 

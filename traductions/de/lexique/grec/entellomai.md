@@ -8,7 +8,7 @@
 
 ### Jemandem sagen, was er zu tun hat
 
-Ein Mann geht auf Reisen. Er überlässt sein Haus seinen Knechten, jedem seine Arbeit, „*und dem Torhüter* eneteilato *er, wach zu bleiben*“ (*Markus* 13:34). Genau das meint das Verb (*entellomai* / ἐντέλλομαι): jemanden mit einer Aufgabe betrauen. Ein Grieche verwendete es in seinem Testament für das, worum er seine Freunde bat. Es konnte auch bedeuten, dass man jemandem die Vollmacht zum Handeln gibt.
+[[L-homme-parti-en-voyage|Ein Mann]] geht auf Reisen. Er überlässt sein Haus seinen Knechten, jedem seine Arbeit, „*und dem Torhüter* eneteilato *er, wach zu bleiben*“ (*Markus* 13:34). Genau das meint das Verb (*entellomai* / ἐντέλλομαι): jemanden mit einer Aufgabe betrauen. Ein Grieche verwendete es in seinem Testament für das, worum er seine Freunde bat. Es konnte auch bedeuten, dass man jemandem die Vollmacht zum Handeln gibt.
 
 Das Griechische hat noch andere Verben für das Befehlen. *Keleuō* ist der Befehl im Allgemeinen, mündlich gegeben, *parangellō* die Anweisung, die man weitergibt. *Entellomai* lenkt den Blick eher auf ==den Inhalt dessen, was verlangt wird==.
 

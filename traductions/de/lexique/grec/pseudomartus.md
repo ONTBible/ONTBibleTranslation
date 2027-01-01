@@ -12,7 +12,7 @@
 
 Der Zeuge tritt vor, und er lügt: Das ist der (*pseudomartus* / ψευδόμαρτυς), von *pseudēs*, „falsch“, und *martus*, „Zeuge“.
 
-Im Prozess gegen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] suchen die Richter eine falsche Aussage. „*Und sie fanden keine, obwohl viele* pseudomartures *vortraten*“ (*Matthäus* 26:60). Schließlich treten zwei Männer vor und berichten einen Satz über den Tempel (*Matthäus* 26:61).
+Im Prozess gegen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] suchen die Richter eine falsche Aussage. „*Und sie fanden keine, obwohl viele* pseudomartures *vortraten*“ (*Matthäus* 26:60). Schließlich treten [[Les-deux-faux-temoins-contre-Yeshuaʿ|zwei Männer]] vor und berichten einen Satz über den Tempel (*Matthäus* 26:61).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] wendet das Wort in einer Überlegung auf sich selbst an. Angenommen, die Toten stehen nicht auf. Dann ist auch der Gesalbte nicht aufgestanden, und „*wir stehen da als* pseudomartures von **ʾĔlohīm**, *weil wir gegen* **ʾĔlohīm** *bezeugt haben, dass er den Gesalbten aufgerichtet hat*“ (*1. Korinther* 15:15). Was „falsche Zeugen von **ʾĔlohīm**“ meint, erklärt hier die Fortsetzung: Sie hätten Falsches über ihn gesagt und ihm eine Tat zugeschrieben, die er nicht getan hat.
 

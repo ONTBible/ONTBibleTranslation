@@ -16,7 +16,7 @@ Una carta pide que los hombres oren en todo lugar, «*levantando manos puras*» 
 
 ### Levantar los ojos
 
-Siete de los diecinueve usos hablan de los ojos. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les dice a sus discípulos: «*levanten los ojos y miren los campos: están blancos para la cosecha*» (*Juan* 4:35). El recaudador de impuestos, en cambio, «*no quería ni levantar los ojos hacia el* **shāmayim**» (*Lucas* 18:13).
+Siete de los diecinueve usos hablan de los ojos. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les dice a sus discípulos: «*levanten los ojos y miren los campos: están blancos para la cosecha*» (*Juan* 4:35). [[Le-collecteur-d-impots-qui-prie-au-Temple|El recaudador de impuestos]], en cambio, «*no quería ni levantar los ojos hacia el* **shāmayim**» (*Lucas* 18:13).
 
 El hebreo tiene la misma manera de decirlo. [[Lot|Lōt]] «*levantó los ojos y vio*» la llanura (*Génesis* 13:10). Su verbo es (*nāsāʾ* / נָשָׂא | *epairō* / ἐπαίρω), y es el que la Septuaginta, la traducción griega de la Biblia hebrea, traduce más a menudo así: 17 de los 27 usos comparados.
 

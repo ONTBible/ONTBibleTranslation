@@ -14,7 +14,7 @@ Unos pastores pasan la (*nux* / νύξ) al raso, «*montando las guardias de la*
 
 ### Tres maneras de decirlo
 
-La forma de la palabra cambia según lo que se quiera decir. *Nuktos*, «de noche», da el marco: [[Yosef-epoux-de-Miryam|Yōséf]] toma al niño y a su madre *nuktos* y sale para [[Mitsrayim|Mitsřayim]] (*Mateo* 2:14). *Nukti* designa una noche precisa: «*la* nux *en que era entregado*» (*1 Corintios* 11:23). *Nukta* dice la duración: en una parábola, el sembrador duerme y se levanta «nukta *y día*», y la semilla crece sin que él sepa cómo (*Marcos* 4:27).
+La forma de la palabra cambia según lo que se quiera decir. *Nuktos*, «de noche», da el marco: [[Yosef-epoux-de-Miryam|Yōséf]] toma al niño y a su madre *nuktos* y sale para [[Mitsrayim|Mitsřayim]] (*Mateo* 2:14). *Nukti* designa una noche precisa: «*la* nux *en que era entregado*» (*1 Corintios* 11:23). *Nukta* dice la duración: en una parábola, [[L-homme-qui-seme-et-qui-dort|el sembrador]] duerme y se levanta «nukta *y día*», y la semilla crece sin que él sepa cómo (*Marcos* 4:27).
 
 ### El hebreo que hay detrás
 

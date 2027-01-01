@@ -11,7 +11,7 @@
 
 ### Lo que se le debe al que trabaja
 
-Llega la tarde. El dueño de la viña le dice a su administrador: «*Llama a los obreros y entrégales el* misthon» (*Mateo* 20:8). El (*misthos* / μισθός) es la paga. En Grecia, la palabra vale para el obrero, para el médico, para el jurado, y para el precio de un asno o de un barco que se alquila.
+Llega la tarde. [[Le-maitre-de-la-vigne-aux-ouvriers|El dueño de la viña]] le dice a [[L-intendant-de-la-vigne|su administrador]]: «*Llama a los obreros y entrégales el* misthon» (*Mateo* 20:8). El (*misthos* / μισθός) es la paga. En Grecia, la palabra vale para el obrero, para el médico, para el jurado, y para el precio de un asno o de un barco que se alquila.
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la pone para un hebreo igual de concreto: (*sākhāř* / שָׂכָר | *misthos* / μισθός), el salario, 21 de los 28 usos comparados.
 

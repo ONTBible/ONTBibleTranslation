@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Verwalter wird seine Stelle verlieren. Er lässt die Schuldner seines Herrn kommen und setzt ihre Schuld herab. Einer von ihnen schuldet „*hundert* korous *Weizen*“; er soll achtzig schreiben (*Lukas* 16:7).
+[[L-intendant-habile|Ein Verwalter]] wird seine Stelle verlieren. Er lässt die Schuldner [[Le-riche-a-l-intendant|seines Herrn]] kommen und setzt ihre Schuld herab. [[Le-debiteur-de-ble|Einer von ihnen]] schuldet „*hundert* korous *Weizen*“; er soll achtzig schreiben (*Lukas* 16:7).
 
 Der (*koros* / κόρος) ist ein Maß für Getreide und andere trockene Ware. Der Name ist hebräisch: (*koř* / כֹּר | *koros* / κόρος). Schon die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt ihn in griechischen Buchstaben und benutzt ihn auch für ein anderes Maß, den *ḥomèř*. Ein echt griechisches Wort schreibt sich genauso und bedeutet „Sättigung“; mit diesem Weizen hat es nichts zu tun.
 

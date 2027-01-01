@@ -24,13 +24,13 @@ Pero **tōv** no siempre recibió *agathos*. Unas cuatro veces de cada diez, los
 
 ### Bueno con alguien
 
-*Agathos* se dice también de quien da sin llevar cuentas. El dueño de una viña les pagó un día entero a unos obreros de una hora. A los que refunfuñan les responde: «*¿Es malo tu ojo porque yo soy* agathos?» (*Mateo* 20:15). Lo contrario de la palabra, aquí, es la mirada que cuenta la parte de los demás.
+*Agathos* se dice también de quien da sin llevar cuentas. [[Le-maitre-de-la-vigne-aux-ouvriers|El dueño de una viña]] les pagó un día entero a unos obreros de una hora. A los que refunfuñan les responde: «*¿Es malo tu ojo porque yo soy* agathos?» (*Mateo* 20:15). Lo contrario de la palabra, aquí, es la mirada que cuenta la parte de los demás.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] siente una diferencia con *dikaios*, el **tsaddīq**: «*Difícilmente moriría alguien por un* **tsaddīq**; *por el hombre* agathos, *quizá alguno se atrevería*» (*Romanos* 5:7). Al primero se le respeta. Al segundo se le toma cariño.
 
 ### Los bienes
 
-En plural, *ta agatha* son los bienes, lo que llena un granero. Un rico dice: «*Reuniré allí todo mi trigo y mis* agatha» (*Lucas* 12:18). Esa misma noche le reclaman su **nèfèsh**. En el canto de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], los hambrientos quedan «*colmados de* agatha» (*Lucas* 1:53).
+En plural, *ta agatha* son los bienes, lo que llena un granero. [[Le-riche-aux-greniers|Un rico]] dice: «*Reuniré allí todo mi trigo y mis* agatha» (*Lucas* 12:18). Esa misma noche le reclaman su **nèfèsh**. En el canto de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], los hambrientos quedan «*colmados de* agatha» (*Lucas* 1:53).
 
 ### Quién lo es
 

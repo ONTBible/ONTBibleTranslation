@@ -8,7 +8,7 @@
 
 To give, but in such a way that the thing leaves your house: that is (*ekdidōmi* / ἐκδίδωμι), from *ek*, “out of”, and *didōmi*, “to give”. The Greeks use it for a fugitive who is handed over, for a daughter who is given in marriage. They also use it for a property that is rented out.
 
-That last meaning is the one found here, and the four uses tell the same story. A man plants a vineyard, puts a fence around it, builds a tower, then “*he* exedeto *it to farmers and went away on a journey*” (*Mark* 12:1). When the time comes, he sends for his share of the fruit. ==The vineyard has changed hands, it has not changed owners.==
+That last meaning is the one found here, and the four uses tell the same story. [[Le-maitre-de-la-vigne-louee|A man]] plants a vineyard, puts a fence around it, builds a tower, then “*he* exedeto *it to farmers and went away on a journey*” (*Mark* 12:1). When the time comes, he sends for his share of the fruit. ==The vineyard has changed hands, it has not changed owners.==
 
 In *Matthew*, the listeners find the end of the story themselves: the owner “ekdōsetai *the vineyard to other farmers, who will hand over the fruit to him in its season*” (*Matthew* 21:41).
 

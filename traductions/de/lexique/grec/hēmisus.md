@@ -14,7 +14,7 @@ Man teilt etwas in zwei gleiche Teile: Jeder davon ist die Hälfte, (*hēmisus* 
 
 Zwei Männer versprechen eine Hälfte. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] schwört einem Mädchen, das gerade getanzt hat: „*Alles, worum du mich bittest, werde ich dir geben, bis zu* hēmisous *meines Königreichs*“ (*Markus* 6:23). [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]] dagegen gibt: „*Siehe*, ta hēmisia *meines Besitzes, Herr, gebe ich den Armen*“ (*Lukas* 19:8).
 
-In der Offenbarung teilt das Wort die Zeit. Zwei Tote bleiben „*drei Tage und* hēmisu“ ohne Grab (*Offenbarung* 11:9).
+In der Offenbarung teilt das Wort die Zeit. [[Les-deux-temoins-de-la-vision|Zwei Tote]] bleiben „*drei Tage und* hēmisu“ ohne Grab (*Offenbarung* 11:9).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gebraucht es in 77 von 90 Fällen für (*ḥătsī* / חֲצִי | *hēmisus* / ἥμισυς), „die Hälfte“. Die dreizehn übrigen geben *maḥătsīth* wieder, ein Wort mit derselben Bedeutung.
 

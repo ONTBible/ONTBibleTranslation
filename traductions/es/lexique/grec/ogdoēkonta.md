@@ -14,7 +14,7 @@
 
 La Septuaginta, la traducción griega de la Biblia hebrea, traduce así (*shəmonīm* / שְׁמֹנִים | *ogdoēkonta* / ὀγδοήκοντα) en sus 28 usos comparados. Es la edad de [[Mosheh|Moshèh]] cuando le habla a [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Éxodo* 7:7).
 
-El otro uso está en una parábola. Un administrador rebaja las deudas de los que le deben a su amo. A un hombre que debe cien medidas de trigo le dice: «*Toma tu pagaré y escribe* ogdoēkonta» (*Lucas* 16:7). Al que debía aceite, justo antes, se lo había bajado de cien a cincuenta. El texto no explica la diferencia.
+El otro uso está en una parábola. [[L-intendant-habile|Un administrador]] rebaja las deudas de los que le deben a [[Le-riche-a-l-intendant|su amo]]. A [[Le-debiteur-de-ble|un hombre]] que debe cien medidas de trigo le dice: «*Toma tu pagaré y escribe* ogdoēkonta» (*Lucas* 16:7). Al [[Le-debiteur-d-huile|que debía aceite]], justo antes, se lo había bajado de cien a cincuenta. El texto no explica la diferencia.
 
 ## Cómo lo sabemos
 

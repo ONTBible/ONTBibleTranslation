@@ -15,7 +15,7 @@ Of two things, the one that is behind, or the one that comes second: (*husteros*
 
 Only once does it go with a noun: “*in* husterois *times, some will move away from trust*” (*1 Timothy* 4:1). The Greek says “times that come after”. It does not necessarily say “the last ones”.
 
-Fixed in the neuter, *husteron*, it becomes an adverb, “afterwards”. It can mark a turnaround: a son refuses to go to the vineyard, “*but* husteron, *seized with regret, he went*” (*Matthew* 21:29). It also closes a series: the seven husbands die one after another, “*and* husteron *of all, the woman died*” (*Matthew* 22:27).
+Fixed in the neuter, *husteron*, it becomes an adverb, “afterwards”. It can mark a turnaround: [[Le-premier-fils-envoye-a-la-vigne|a son]] refuses to go to the vineyard, “*but* husteron, *seized with regret, he went*” (*Matthew* 21:29). It also closes a series: [[Les-sept-freres|the seven husbands]] die one after another, “*and* husteron *of all, the woman died*” (*Matthew* 22:27).
 
 ## How we know this
 

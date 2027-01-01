@@ -21,7 +21,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly in the
 
 “*Woe when everyone speaks well of you! That is how their fathers treated the* pseudoprofētai” (*Luke* 6:26). In [[Pafos]], the word has a face: [[Bar-Yeshuaʿ|Bař-Yéshūaʿ]], a magician, a [[Ioudaioi|Yəhūdī]], in the circle of the proconsul (*Acts of the Apostles* 13:6). The first letter of *John* asks people to test the **řūaḥ**, “*because many* pseudoprofētai *have gone out into the world*” (*1 John* 4:1).
 
-In *Revelation*, there is only one left, “*the* pseudoprofētēs”, captured with the beast, “*the one who had done the signs before it*” (*Revelation* 19:20).
+In *Revelation*, there is only [[Le-faux-prophete-de-la-bete|one]] left, “*the* pseudoprofētēs”, captured with [[Le-huitieme-roi-de-la-vision|the beast]], “*the one who had done the signs before it*” (*Revelation* 19:20).
 
 ## How we know this
 

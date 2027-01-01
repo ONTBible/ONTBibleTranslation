@@ -12,7 +12,7 @@ Que no entregue su fuerza a las **nashim|nāshīm**. Que deje el vino y el licor
 
 ## ¿Es suyo lo que sigue?
 
-Justo después viene un poema, sobre una **ʾishshāh** de valía (*Proverbios* 31:10-31). Sus veintidós versículos siguen las veintidós letras del alfabeto. «De valía» traduce *ḥayil*, la palabra que la madre acaba de emplear para la fuerza de su hijo (*Proverbios* 31:3). ¿Sigue siendo ella la que habla? El texto no lo dice.
+Justo después viene un poema, sobre [[La-ʾeshet-ḥayil|una]] **ʾishshāh** de valía (*Proverbios* 31:10-31). Sus veintidós versículos siguen las veintidós letras del alfabeto. «De valía» traduce **ḥayil**, la palabra que la madre acaba de emplear para la fuerza de su hijo (*Proverbios* 31:3). ¿Sigue siendo ella la que habla? El texto no lo dice.
 
 ## Cómo lo sabemos
 

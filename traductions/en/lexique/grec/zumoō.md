@@ -10,7 +10,7 @@
 
 To put leaven in dough and make it rise: that is what this verb says (*zumoō* / ζυμόω), formed from *zumē*, “leaven”. Greek also used it of a stomach in ferment.
 
-The verb has only four uses in the New Testament, and ==all four say “all”==. In the parable of the woman and the three measures of flour, told twice, the leaven stays hidden “*until all of it* ezumōthē” (*Matthew* 13:33, *Luke* 13:21): until all of it has risen.
+The verb has only four uses in the New Testament, and ==all four say “all”==. In the parable of [[La-femme-au-levain|the woman]] and the three measures of flour, told twice, the leaven stays hidden “*until all of it* ezumōthē” (*Matthew* 13:33, *Luke* 13:21): until all of it has risen.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] writes the same sentence twice: “*A little leaven* zumoi *all the dough*”. With the Corinthians, he is blaming their pride, when a man among them ought to be removed (*1 Corinthians* 5:6). With the Galatians, he has just asked who blocked their way, when they were running well (*Galatians* 5:9).
 

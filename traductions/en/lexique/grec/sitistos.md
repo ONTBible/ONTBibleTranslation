@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A king is giving a wedding feast for his son, and the guests do not come. He sends word to them that everything is ready: “*my bulls and the* sitista *have been killed*” (*Matthew* 22:4).
+[[Le-roi-des-noces|A king]] is giving a wedding feast for [[Le-fils-du-roi-des-noces|his son]], and the guests do not come. He sends word to them that everything is ready: “*my bulls and the* sitista *have been killed*” (*Matthew* 22:4).
 
 The adjective (*sitistos* / σιτιστός) means “fattened”. So these *sitista* are animals fed on purpose for the table. The word comes from a verb made from *sitos*, wheat. It has the same meaning as *siteutos*, the word for the fattened calf in [[Loukas|Lūqās]]. In this sentence, it is used alone, without saying which animals they are.
 

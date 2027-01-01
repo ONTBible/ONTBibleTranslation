@@ -14,7 +14,7 @@ Un país donde no se encuentra una sola fuente es (*anudros* / ἄνυδρος),
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, se han comparado 18 usos. Diez veces, el hebreo tiene (*tsiyyāh* / צִיָּה | *anudros* / ἄνυδρος), la sequedad. Así nombra *Jeremías* la tierra del desierto, allí por donde nadie pasa y donde no vive ningún **ʾādām** (*Jeremías* 2:6).
 
-Una **řūaḥ** impura, salida de un hombre, «*atraviesa lugares* anudrōn *buscando descanso, y no lo encuentra*» (*Mateo* 12:43). *Lucas* trae las mismas palabras (*Lucas* 11:24).
+Una **řūaḥ** impura, salida de [[L-homme-ou-l-esprit-revient|un hombre]], «*atraviesa lugares* anudrōn *buscando descanso, y no lo encuentra*» (*Mateo* 12:43). *Lucas* trae las mismas palabras (*Lucas* 11:24).
 
 Dos cartas toman la palabra para hablar de ciertos hombres. Una dice «*fuentes* anudroi» (*2 Pedro* 2:17). La otra dice «*nubes* anudroi, *arrastradas por los vientos*» (*Judas* 1:12).
 

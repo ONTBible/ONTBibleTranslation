@@ -10,7 +10,7 @@
 
 ### One more
 
-A sower throws his grain. Some of it falls along the path. Then “allo *fell on the stony ground*” (*Mark* 4:5). It is still grain, the same grain: simply, one more part. That is the ordinary work of (*allos* / ἄλλος), “other”: one thing has been named, and a new one is counted.
+[[Le-semeur|A sower]] throws his grain. Some of it falls along the path. Then “allo *fell on the stony ground*” (*Mark* 4:5). It is still grain, the same grain: simply, one more part. That is the ordinary work of (*allos* / ἄλλος), “other”: one thing has been named, and a new one is counted.
 
 It is used with a noun or by itself. The visitors who came from the east leave “*by an* allē *road*” (*Matthew* 2:12). A sick man, beside the pool, explains that he has no one: “*while I am getting there, an* allos *goes down before me*” (*John* 5:7). With the article, “the other” closes the list: if someone strikes you on the right cheek, “*turn also* tēn allēn” (*Matthew* 5:39).
 

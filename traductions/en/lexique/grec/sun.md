@@ -12,7 +12,7 @@
 
 ### In the company of
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] is at the house of [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], and she “*stayed* sun *her about three months*” (*Luke* 1:56). (*sun* / σύν) means “with”. Most often it goes with people. It can also join things: in a parable, the master would have taken back his money “sun *interest*” (*Matthew* 25:27).
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] is at the house of [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], and she “*stayed* sun *her about three months*” (*Luke* 1:56). (*sun* / σύν) means “with”. Most often it goes with people. It can also join things: in a parable, [[Le-maitre-des-talents|the master]] would have taken back his money “sun *interest*” (*Matthew* 25:27).
 
 ### On the same side
 

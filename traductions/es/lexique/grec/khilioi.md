@@ -10,7 +10,7 @@
 
 ### El número
 
-Mil dracmas, mil jinetes, mil días: (*khilioi* / χίλιοι) es el número, y concuerda con lo que cuenta. En el Apocalipsis, una voz anuncia que sus dos testigos hablarán como **nəvīʾīm** durante «khilias *doscientos sesenta días*» (*Apocalipsis* 11:3).
+Mil dracmas, mil jinetes, mil días: (*khilioi* / χίλιοι) es el número, y concuerda con lo que cuenta. En el Apocalipsis, una voz anuncia que [[Les-deux-temoins-de-la-vision|sus dos testigos]] hablarán como **nəvīʾīm** durante «khilias *doscientos sesenta días*» (*Apocalipsis* 11:3).
 
 Debajo de esta palabra, la Septuaginta, la traducción griega de la Biblia hebrea, tiene casi siempre (*ʾèlèf* / אֶלֶף | *khilioi* / χίλιοι): 159 de los 166 usos comparados.
 

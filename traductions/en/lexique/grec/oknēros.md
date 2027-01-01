@@ -11,7 +11,7 @@
 
 In front of a task, one person plunges in, another pulls back. The second is (*oknēros* / ὀκνηρός), from the family of the verb *okneō*, “hesitate”. The word runs from timidity to laziness, and it is not always easy to say where along the way you are.
 
-A slave has hidden in the ground the money he received. His master calls him “*wicked and* oknēre *slave*” (*Matthew* 25:26). “Lazy”, many translations say. But the man has just said that he was afraid: ==the two meanings touch==.
+[[Le-serviteur-qui-enterre-son-talent|A slave]] has hidden in the ground the money he received. [[Le-maitre-des-talents|His master]] calls him “*wicked and* oknēre *slave*” (*Matthew* 25:26). “Lazy”, many translations say. But the man has just said that he was afraid: ==the two meanings touch==.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] asks the people of [[Rome|Rōmē]] to be, “*when it comes to eagerness, not* oknēroi” (*Romans* 12:11).
 

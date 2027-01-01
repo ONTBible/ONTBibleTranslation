@@ -11,13 +11,13 @@
 
 ### The gesture
 
-“*Listen. Look, the* speirōn *went out to* speirai” (*Mark* 4:3). A man is throwing grain. (*Speirō* / σπείρω) is to sow. Some of it falls beside the path, people trample it, the birds eat it (*Luke* 8:5). The verb also means to spread, to scatter: the Greeks said it of gold thrown around, of a rumor, of people dispersed through a country.
+“*Listen. Look, the* speirōn *went out to* speirai” (*Mark* 4:3). [[Le-semeur|A man]] is throwing grain. (*Speirō* / σπείρω) is to sow. Some of it falls beside the path, people trample it, the birds eat it (*Luke* 8:5). The verb also means to spread, to scatter: the Greeks said it of gold thrown around, of a rumor, of people dispersed through a country.
 
 More than half of the uses, 35 out of 52, are in *Matthew*, *Mark* and *Luke*.
 
 ### What is sown
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explains the story to his disciples himself: “*The* speirōn speirei *the word*” (*Mark* 4:14). In *Matthew*, another parable has another grain. The one who sows is the son of man, and the good seed is “*the sons of the reign*” (*Matthew* 13:37-38). ==The same picture is used twice, and does not stand for the same thing.==
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explains the story to his disciples himself: “*The* speirōn speirei *the word*” (*Mark* 4:14). In *Matthew*, another parable has another grain. [[Le-maitre-du-champ-aux-ivraies|The one who sows]] is the son of man, and the good seed is “*the sons of the reign*” (*Matthew* 13:37-38). ==The same picture is used twice, and does not stand for the same thing.==
 
 ### Sowing and reaping
 

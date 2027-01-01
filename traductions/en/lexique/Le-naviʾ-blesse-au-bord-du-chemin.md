@@ -10,7 +10,7 @@ He asks [[L-homme-qui-frappe-le-naviʾ|a second man]] for the same thing. This o
 
 He takes up his position on the road of the **mèlèkh** of [[Yisraʾel|YisřāʾÉl]], [[ʾAḥʾav|ʾAḥʾāv]], with a bandage over his eyes so as not to be recognized. The king is coming back from the war. He has beaten [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], the king of [[ʾAram|ʾĂřām]], and has let him go free.
 
-The wounded man cries out to him. He had been given a prisoner to guard, he says, and he was to pay with his life, or with a great weight of silver, if the man disappeared. “*Your servant was busy here and there, and he was gone*” (*1 Kings* 20:40). The king answers without hesitating: “*That is your **mishpāt**. You are the one who decided it*”. The **mishpāt** is the judge's decision.
+The wounded man cries out to him. He had been given [[Le-prisonnier-echappe|a prisoner]] to guard, he says, and he was to pay with his life, or with a great weight of silver, if the man disappeared. “*Your servant was busy here and there, and he was gone*” (*1 Kings* 20:40). The king answers without hesitating: “*That is your **mishpāt**. You are the one who decided it*”. The **mishpāt** is the judge's decision.
 
 ## The bandage removed
 

@@ -13,7 +13,7 @@ Some lyre players play together, and it sounds right. (*Sumfōneō* / συμφω
 
 From the ear, the verb passes to everything that goes together. A new patch “*will not* sumfōnēsei” with the old garment it is put on (*Luke* 5:36). The words of the **nəvīʾīm**, says [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], “sumfōnousin” with what [[Kefaʾ|Kéfāʾ]] has just told (*Acts of the Apostles* 15:15).
 
-People also agree on a price. The owner of the vineyard hires, “sumfōnēsas *with the workers for a denarius a day*” (*Matthew* 20:2).
+People also agree on a price. [[Le-maitre-de-la-vigne-aux-ouvriers|The owner of the vineyard]] hires, “sumfōnēsas *with the workers for a denarius a day*” (*Matthew* 20:2).
 
 The agreement can be good or bad. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promises that if two of them “sumfōnēsōsin *on earth about anything they ask for*”, it will come to them from his Father (*Matthew* 18:19). [[Kefaʾ|Kéfāʾ]], on the other hand, asks [[Shappiraʾ|Shappīřāʾ]], the wife of [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]]: “*Why was it* sunefōnēthē *between you to put the* **Řūaḥ** *of the Lord to the test?*” (*Acts of the Apostles* 5:9).
 

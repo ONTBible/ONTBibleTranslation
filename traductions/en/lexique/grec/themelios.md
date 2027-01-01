@@ -17,7 +17,7 @@ The (*themelios* / θεμέλιος) is the foundation, or the stone that is put
 
 ### What is laid first
 
-Whoever lays the *themelios* of a tower and cannot finish it will be laughed at by everyone who sees it (*Luke* 14:29).
+[[L-homme-qui-batit-une-tour|Whoever]] lays the *themelios* of a tower and cannot finish it will be laughed at by everyone who sees it (*Luke* 14:29).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] draws from this a picture of his own work: “*like a wise master builder, I laid a* themelion, *and another is building on it*” (*1 Corinthians* 3:10). He makes it clear that this *themelios* is [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] the Anointed One, and that no one can lay any other (*1 Corinthians* 3:11).
 

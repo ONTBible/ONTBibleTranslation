@@ -14,7 +14,7 @@ On a boat, he holds the helm: this is the (*kubernētēs* / κυβερνήτης
 
 Acts shows the two men together. [[Shaʾul-de-Tarsos|Shāʾūl]], a prisoner on board, warns that the crossing will be costly, in cargo and in lives. But “*the commander of a hundred trusted the* kubernētē *and the owner more than what* [[Shaʾul-de-Tarsos|Shāʾūl]] *was saying*” (*Acts of the Apostles* 27:11).
 
-The other use is in Revelation. A great trading city is burning, and those who made their living from the sea stop at a distance: “*every* kubernētēs*, all those who sail to a place, the sailors and all those who work at sea*” (*Revelation* 18:17).
+The other use is in Revelation. [[La-grande-prostituee|A great trading city]] is burning, and those who made their living from the sea stop at a distance: “*every* kubernētēs*, all those who sail to a place, the sailors and all those who work at sea*” (*Revelation* 18:17).
 
 ## How we know this
 

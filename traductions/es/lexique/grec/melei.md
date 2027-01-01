@@ -14,7 +14,7 @@ El español hace casi lo mismo cuando dice «¿no te importa?», y no pone a nad
 
 ### No preocuparse
 
-Nueve veces de cada diez, aquí, el verbo está negado o puesto en pregunta. El pastor a sueldo huye ante el lobo, porque «ou melei autō *por las ovejas*» (*Juan* 10:13). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] aboga por los pobres, pero no es «*que de los pobres* emelen autō» (*Juan* 12:6). Golpean a [[Sostenes|Sōsthenēs]] delante del tribunal, y nada de eso le *emelen* a [[Gallion|Galliōn]] (*Hechos de los Apóstoles* 18:17).
+Nueve veces de cada diez, aquí, el verbo está negado o puesto en pregunta. [[Le-mercenaire-qui-fuit-le-loup|El pastor a sueldo]] huye ante el lobo, porque «ou melei autō *por las ovejas*» (*Juan* 10:13). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] aboga por los pobres, pero no es «*que de los pobres* emelen autō» (*Juan* 12:6). Golpean a [[Sostenes|Sōsthenēs]] delante del tribunal, y nada de eso le *emelen* a [[Gallion|Galliōn]] (*Hechos de los Apóstoles* 18:17).
 
 No preocuparse puede ser también una libertad. «*¿Fuiste llamado siendo esclavo? Que eso no te* meletō» (*1 Corintios* 7:21).
 

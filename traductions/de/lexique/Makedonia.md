@@ -14,7 +14,7 @@ Es liegt im Norden Griechenlands. Von dort ist Alexander der Große aufgebrochen
 
 ## Ein Mann, der in der Nacht dasteht
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] ist in [[Troas|Trōas]], am Meer. Schon zweimal hat sich der Weg, den er nehmen wollte, verschlossen. In der Nacht sieht er einen Mann aus Makedonia, der dasteht und ihn anfleht: „*Komm herüber nach Makedonia, komm uns zu Hilfe*“ (*Apostelgeschichte* 16:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] ist in [[Troas|Trōas]], am Meer. Schon zweimal hat sich der Weg, den er nehmen wollte, verschlossen. In der Nacht sieht er [[Le-Makedon-vu-en-vision|einen Mann]] aus Makedonia, der dasteht und ihn anfleht: „*Komm herüber nach Makedonia, komm uns zu Hilfe*“ (*Apostelgeschichte* 16:9).
 
 „*Sofort versuchten wir aufzubrechen*“ (*Apostelgeschichte* 16:10). ==Hier beginnt die Erzählung, „wir“ zu sagen.== Der, der erzählt, ist also mit auf der Reise.
 

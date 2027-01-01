@@ -11,7 +11,7 @@
 
 ### Der Vater und die Boten
 
-Ein Sohn kommt nach Hause und ist noch weit weg auf der Straße. Sein Vater sieht ihn, „*und*, dramōn, *fiel er ihm um den Hals*“ (*Lukas* 15:20). Laufen heißt (*trekhō* / τρέχω). In der Vergangenheit nimmt das Griechische eine andere Wurzel, *dram-*, so wie das Deutsche von „ich bin“ zu „ich war“ wechselt.
+[[Le-fils-qui-part-au-loin|Ein Sohn]] kommt nach Hause und ist noch weit weg auf der Straße. [[Le-pere-des-deux-fils|Sein Vater]] sieht ihn, „*und*, dramōn, *fiel er ihm um den Hals*“ (*Lukas* 15:20). Laufen heißt (*trekhō* / τρέχω). In der Vergangenheit nimmt das Griechische eine andere Wurzel, *dram-*, so wie das Deutsche von „ich bin“ zu „ich war“ wechselt.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Verb an 26 von 29 verglichenen Stellen (*řūts* / רוּץ | *trekhō* / τρέχω) wieder, „laufen“. Bei [[Yirmeyahu|YiřməYāhū]] sagt **YHWH** es von den **nəvīʾīm**, die sich von sich aus auf den Weg gemacht haben: „*Ich habe die* **nəvīʾīm** *nicht gesandt, und doch sind sie gelaufen*“ (*Jeremia* 23:21).
 

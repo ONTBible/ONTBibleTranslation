@@ -11,7 +11,7 @@
 
 The (*tauros* / ταῦρος) is the bull. The Latin *taurus* belongs to the same family. Among the Greeks, it is an animal offered to Poseidon, a ship's figurehead, and a sign of the zodiac.
 
-The four uses in these books speak of animals that have been killed or are about to be. A king is preparing a wedding: “*my* tauroi *and my fattened animals are slaughtered, and everything is ready*” (*Matthew* 22:4).
+The four uses in these books speak of animals that have been killed or are about to be. [[Le-roi-des-noces|A king]] is preparing a wedding: “*my* tauroi *and my fattened animals are slaughtered, and everything is ready*” (*Matthew* 22:4).
 
 In [[Lustra]], the crowd takes [[Barnabas]] for [[Zeus]] and [[Shaʾul-de-Tarsos|Shāʾūl]] for [[Hermes-dieu-des-Grecs|Hermēs]]. The **kohén** of [[Zeus]] brings “taurous *and wreaths*” to the gates to offer them to the two men (*Acts of the Apostles* 14:13).
 

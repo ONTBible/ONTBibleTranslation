@@ -10,7 +10,7 @@
 
 „Damit was?“ Das Griechische klebt zwei kleine Wörter zusammen, *hina*, „damit“, und *ti*, „was“, und erhält (*hinati* / ἱνατί): „warum?“. Wort für Wort genommen, fragt es nach dem Zweck, wie unser „wozu“.
 
-Ein Mann sucht seit drei Jahren Früchte an seinem Feigenbaum und findet keine. Er sagt zu seinem Winzer: „*Hau ihn um;* hinati *macht er auch noch den Boden unbrauchbar?*“ (*Lukas* 13:7).
+[[Le-proprietaire-du-figuier|Ein Mann]] sucht seit drei Jahren Früchte an seinem Feigenbaum und findet keine. Er sagt zu [[Le-vigneron-du-figuier|seinem Winzer]]: „*Hau ihn um;* hinati *macht er auch noch den Boden unbrauchbar?*“ (*Lukas* 13:7).
 
 Zweimal kommt das Wort aus einem Psalm. Mit dem ersten beten die Jünger: „Hinati *haben die* **gōyim** *getobt?*“ (*Apostelgeschichte* 4:25). Der zweite steckt im Schrei von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], den *Matthäus* in seiner Sprache und dann auf Griechisch wiedergibt: „*Mein* **ʾĔlohīm**, *mein* **ʾĔlohīm**, hinati *hast du mich verlassen?*“ (*Matthäus* 27:46).
 

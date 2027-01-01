@@ -12,7 +12,7 @@
 
 *Oude*, “not even”; *pote*, “one day”, “once”. Together, (*oudepote* / οὐδέποτε) means “never”.
 
-It can look back over a whole life. In [[Lustra]], a man lame from birth “*had* oudepote *walked*” (*Acts of the Apostles* 14:8). The older son of the parable settles his accounts with his father: “oudepote *have I broken an order of yours, and to me you have* oudepote *given a young goat*” (*Luke* 15:29).
+It can look back over a whole life. In [[Lustra]], a man lame from birth “*had* oudepote *walked*” (*Acts of the Apostles* 14:8). [[Le-fils-aine-qui-ne-veut-pas-entrer|The older son]] of the parable settles his accounts with [[Le-pere-des-deux-fils|his father]]: “oudepote *have I broken an order of yours, and to me you have* oudepote *given a young goat*” (*Luke* 15:29).
 
 It can also reach out into the future. “*As for me, I will* oudepote *stumble*”, says [[Kefaʾ|Kéfāʾ]] (*Matthew* 26:33). In the next sentence, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells him that this very night, before the rooster crows, he will deny him three times.
 

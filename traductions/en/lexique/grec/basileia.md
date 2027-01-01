@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A man of high birth leaves for a distant country “*to receive a* basileian *for himself, and to come back*” (*Luke* 19:12). He is not setting out to conquer a country. He is going to get the right to rule over his own. That is what (*basileia* / βασιλεία) is first of all: ==the power of a king, the fact that he reigns==. The land and the people come second.
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|A man of high birth]] leaves for a distant country “*to receive a* basileian *for himself, and to come back*” (*Luke* 19:12). He is not setting out to conquer a country. He is going to get the right to rule over his own. That is what (*basileia* / βασιλεία) is first of all: ==the power of a king, the fact that he reigns==. The land and the people come second.
 
 ### Reign or kingdom
 

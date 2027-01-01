@@ -16,7 +16,7 @@
 
 Das Heer der [[Pelishtim|Pəlishtīm]] lagert bei [[Shunem|Shūném]], in der Ebene (*1. Samuel* 28:4). König [[Shaʾul-fils-de-Qish|Shāʾūl]] hat Angst, und **YHWH** antwortet ihm nicht mehr. Er verlangt, dass man ihm eine Frau sucht, die die Toten sprechen lässt. Seine Knechte wissen, wohin: „*Siehe, es gibt eine Frau in ʿÉn-Dōř*“ (*1. Samuel* 28:7).
 
-Er zieht andere Kleider an und geht in der Nacht los, mit zwei Männern. In diesem Haus lässt [[La-femme-de-ʿEn-Dor|die Frau]] [[Shemuʾel|ShəmūʾÉl]] heraufkommen, der tot ist. Der Tote kündigt dem König die Niederlage an. „*Morgen wirst du mit deinen Söhnen bei mir sein*“ (*1. Samuel* 28:19). ==Es ist die letzte Nacht von [[Shaʾul-fils-de-Qish|Shāʾūl]].==
+Er zieht andere Kleider an und geht in der Nacht los, mit [[Les-deux-compagnons-de-Shaʾul-a-ʿEn-Dor|zwei Männern]]. In diesem Haus lässt [[La-femme-de-ʿEn-Dor|die Frau]] [[Shemuʾel|ShəmūʾÉl]] heraufkommen, der tot ist. Der Tote kündigt dem König die Niederlage an. „*Morgen wirst du mit deinen Söhnen bei mir sein*“ (*1. Samuel* 28:19). ==Es ist die letzte Nacht von [[Shaʾul-fils-de-Qish|Shāʾūl]].==
 
 ## Eine Stadt, die nicht erobert wurde
 

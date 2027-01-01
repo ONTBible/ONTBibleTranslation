@@ -10,7 +10,7 @@
 
 ### Nehmen, was einem hingehalten wird
 
-Ein Verwalter sagt zu einem, der Öl schuldet: „Dexai *deinen Schuldschein, setz dich schnell hin und schreib fünfzig*“ (*Lukas* 16:6). Das Verb (*dekhomai* / δέχομαι) bedeutet nehmen, aber ==nehmen, was einem gereicht wird==. Man sagt es auch von einer Flüssigkeit, die man in einem Gefäß auffängt.
+[[L-intendant-habile|Ein Verwalter]] sagt zu [[Le-debiteur-d-huile|einem, der Öl schuldet]]: „Dexai *deinen Schuldschein, setz dich schnell hin und schreib fünfzig*“ (*Lukas* 16:6). Das Verb (*dekhomai* / δέχομαι) bedeutet nehmen, aber ==nehmen, was einem gereicht wird==. Man sagt es auch von einer Flüssigkeit, die man in einem Gefäß auffängt.
 
 Im Tempel ist [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] da, als die Eltern das kleine Kind hereinbringen, „*und er selbst* edexato *es in seine Arme*“ (*Lukas* 2:28).
 

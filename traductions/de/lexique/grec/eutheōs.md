@@ -11,7 +11,7 @@
 
 ### Nichts dazwischen
 
-[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] spricht von einem Mann, der sein Gesicht im Spiegel ansieht. „*Er hat sich betrachtet, ist weggegangen und hat* eutheōs *vergessen, wie er aussah*“ (*Jakobus* 1:24). Kaum ist er fort, weiß er es nicht mehr.
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] spricht von [[L-homme-au-miroir|einem Mann]], der sein Gesicht im Spiegel ansieht. „*Er hat sich betrachtet, ist weggegangen und hat* eutheōs *vergessen, wie er aussah*“ (*Jakobus* 1:24). Kaum ist er fort, weiß er es nicht mehr.
 
 Das leistet (*eutheōs* / εὐθέως): ==„sofort“==. Es ist von *euthus* gebildet, „gerade“. Eine gerade Linie macht keinen Umweg, und was *eutheōs* geschieht, auch nicht.
 

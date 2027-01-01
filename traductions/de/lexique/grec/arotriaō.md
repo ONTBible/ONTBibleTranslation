@@ -12,7 +12,7 @@ Die Erde mit einem Pflug aufbrechen: (*arotriaō* / ἀροτριάω), pflügen
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat es in die Regel gesetzt, die verbietet, mit einem Rind und einem Esel zusammen zu pflügen (*Deuteronomium* 22:10). Im Hebräischen steht dort *ḥāřash*. Vergleichen lassen sich nur fünf Stellen, vier davon mit diesem Verb.
 
-Im Neuen Testament ist es die Arbeit eines Sklaven, der vom Feld heimkommt und sich nicht als Erster an den Tisch setzt (*Lukas* 17:7). [[Shaʾul-de-Tarsos|Shāʾūl]] dagegen hat gerade die *Tōřāh* zitiert, die Stelle über das Rind, das das Korn drischt und dem man das Maul nicht zubinden soll. Er liest darin ein Wort für die, die verkünden: „*Der Pflüger soll auf Hoffnung hin* arotrian“ (*1. Korinther* 9:10). Und wer drischt, fügt er hinzu, hofft, seinen Anteil zu bekommen.
+Im Neuen Testament ist es die Arbeit [[Le-serviteur-revenu-des-champs|eines Sklaven]], der vom Feld heimkommt und sich nicht als Erster an den Tisch setzt (*Lukas* 17:7). [[Shaʾul-de-Tarsos|Shāʾūl]] dagegen hat gerade die *Tōřāh* zitiert, die Stelle über das Rind, das das Korn drischt und dem man das Maul nicht zubinden soll. Er liest darin ein Wort für die, die verkünden: „*Der Pflüger soll auf Hoffnung hin* arotrian“ (*1. Korinther* 9:10). Und wer drischt, fügt er hinzu, hofft, seinen Anteil zu bekommen.
 
 ## Woher wir das wissen
 

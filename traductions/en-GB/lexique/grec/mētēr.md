@@ -32,7 +32,7 @@ On the cross, he says to the disciple he loves: “*Here is your* mētēr.” Th
 
 The Greeks called the earth “mother”, and often their homeland. [[Shaʾul-de-Tarsos|Shāʾūl]] speaks of a city this way: “*The* [[Yerushalayim|Yəřūshālayim]] *above is free, and she is our* mētēr” (*Galatians* 4:26). He sets her against the city of his own time, which he says is a slave “*with her children*”.
 
-*Revelation* turns the image around. On a woman's forehead is written: “[[Bavel|Bāvèl]] *the great, the* mētēr *of the prostitutes and of the abominations of the* **ʾèřèts**” (*Revelation* 17:5).
+*Revelation* turns the image around. On [[La-grande-prostituee|a woman]]'s forehead is written: “[[Bavel|Bāvèl]] *the great, the* mētēr *of the prostitutes and of the abominations of the* **ʾèřèts**” (*Revelation* 17:5).
 
 ## How we know this
 

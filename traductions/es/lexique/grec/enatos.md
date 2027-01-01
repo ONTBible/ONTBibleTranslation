@@ -12,7 +12,7 @@
 
 (*Enatos* / ἔνατος) significa «noveno». De sus diez usos, nueve hablan de una hora. No son las nueve de la mañana: se cuentan las horas del día, y la novena cae hacia ==las tres de la tarde==.
 
-El dueño de una viña sale varias veces en el día a contratar gente. Vuelve a salir «*hacia la sexta* y la enatēn *hora*» (*Mateo* 20:5): hacia el mediodía, y luego a media tarde.
+[[Le-maitre-de-la-vigne-aux-ouvriers|El dueño de una viña]] sale varias veces en el día a contratar gente. Vuelve a salir «*hacia la sexta* y la enatēn *hora*» (*Mateo* 20:5): hacia el mediodía, y luego a media tarde.
 
 ### La hora de la oración
 

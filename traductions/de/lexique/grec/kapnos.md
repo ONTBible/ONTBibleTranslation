@@ -10,7 +10,7 @@
 
 ### Was vom Feuer aufsteigt
 
-Der Rauch, (*kapnos* / καπνός), ist ein Wort der *Offenbarung*: 12 von 13 Stellen stehen dort. Meistens kommt er von einem furchterregenden Ort. Er steigt aus dem Schacht des Abgrunds und verdunkelt die Sonne (*Offenbarung* 9:2). Er kommt mit Feuer und Schwefel aus dem Maul der Pferde (*Offenbarung* 9:17). Er steigt von der großen Stadt auf, die vor den Augen der Könige brennt (*Offenbarung* 18:9).
+Der Rauch, (*kapnos* / καπνός), ist ein Wort der *Offenbarung*: 12 von 13 Stellen stehen dort. Meistens kommt er von einem furchterregenden Ort. Er steigt aus dem Schacht des Abgrunds und verdunkelt die Sonne (*Offenbarung* 9:2). Er kommt mit Feuer und Schwefel aus dem Maul der Pferde (*Offenbarung* 9:17). Er steigt von [[La-grande-prostituee|der großen Stadt]] auf, die vor den Augen der Könige brennt (*Offenbarung* 18:9).
 
 ### Der Berg und das Haus
 

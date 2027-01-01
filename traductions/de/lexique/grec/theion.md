@@ -13,7 +13,7 @@ Brennender Schwefel: Die Griechen machten daraus Rauch, um etwas zu säubern und
 
 In der Schrift fällt er von oben. „*An dem Tag, als* [[Lot|Lōt]] *aus* [[Sedom|Sədom]] *hinausging, regnete es Feuer und* theion *vom* **shāmayim**“ (*Lukas* 17:29). Schon die *Genesis* erzählte es, mit (*gofřīth* / גָּפְרִית | *theion* / θεῖον), in *Genesis* 19:24. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, wird dieses hebräische Wort an allen sieben verglichenen Stellen zu *theion*.
 
-Die sechs anderen Stellen stehen in der *Offenbarung*. Dort kommt der Schwefel immer zusammen mit dem Feuer: Er quillt aus dem Maul der Pferde (*Offenbarung* 9:17), er quält mit dem Feuer den, der das Tier anbetet (*Offenbarung* 14:10).
+Die sechs anderen Stellen stehen in der *Offenbarung*. Dort kommt der Schwefel immer zusammen mit dem Feuer: Er quillt aus dem Maul der Pferde (*Offenbarung* 9:17), er quält mit dem Feuer den, der [[Le-huitieme-roi-de-la-vision|das Tier]] anbetet (*Offenbarung* 14:10).
 
 Ein anderes Wort schreibt sich genauso: *theion*, „das, was göttlich ist“, von *theos*. Ob die beiden verwandt sind, darüber sind sich die Wörterbücher nicht einig.
 

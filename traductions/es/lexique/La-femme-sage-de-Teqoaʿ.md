@@ -8,9 +8,9 @@
 
 ## La última brasa
 
-Ella cae rostro en tierra: «*¡Socorro, oh rey!*» Es viuda, dice. Sus dos hijos se pelearon en un campo, sin nadie que los separara, y uno mató al otro. La familia reclama al superviviente para darle muerte.
+Ella cae rostro en tierra: «*¡Socorro, oh rey!*» Es viuda, dice. Sus dos hijos se pelearon en un campo, sin nadie que los separara, y [[Le-fils-meurtrier-dans-le-recit-de-la-femme-de-Teqoaʿ|uno]] mató al [[Le-fils-tue-dans-le-recit-de-la-femme-de-Teqoaʿ|otro]]. La familia reclama al superviviente para darle muerte.
 
-«*Apagarían la brasa que me queda*» (*2 Samuel* 14:7). Su marido ya no tendría ni **shém** ni descendencia sobre la tierra. El **shém** es el nombre, lo que queda de alguien entre los vivos.
+«*Apagarían la brasa que me queda*» (*2 Samuel* 14:7). [[Le-mari-dans-le-recit-de-la-femme-de-Teqoaʿ|Su marido]] ya no tendría ni **shém** ni descendencia sobre la tierra. El **shém** es el nombre, lo que queda de alguien entre los vivos.
 
 El rey quiere despedirla con una promesa vaga. Ella no se va. Habla otra vez, y otra más, hasta que él jura por **YHWH**: «*Ni un cabello de tu hijo caerá a tierra*» (*2 Samuel* 14:11).
 

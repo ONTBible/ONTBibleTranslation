@@ -14,7 +14,7 @@
 
 ## Eine Nacht auf See
 
-In [[Troas|Trōas]] hat [[Shaʾul-de-Tarsos|Shāʾūl]] in der Nacht einen Mann aus [[Makedonia]] gesehen, der ihn um Hilfe rief (*Apostelgeschichte* 16:9). Er und seine Gefährten suchen sofort eine Gelegenheit, nach [[Makedonia]] aufzubrechen. Der Erzähler ist mit auf der Reise: Er sagt „wir“.
+In [[Troas|Trōas]] hat [[Shaʾul-de-Tarsos|Shāʾūl]] in der Nacht [[Le-Makedon-vu-en-vision|einen Mann]] aus [[Makedonia]] gesehen, der ihn um Hilfe rief (*Apostelgeschichte* 16:9). Er und seine Gefährten suchen sofort eine Gelegenheit, nach [[Makedonia]] aufzubrechen. Der Erzähler ist mit auf der Reise: Er sagt „wir“.
 
 „*Wir fuhren geradewegs nach Samothrakē*“ (*Apostelgeschichte* 16:11). ==Am nächsten Tag sind sie in [[Neapolis]]==, dem Hafen von [[Filippoi]]. Mehr sagt der Text nicht über die Insel. Man weiß nicht, ob sie an Land gegangen sind.
 

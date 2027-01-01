@@ -10,7 +10,7 @@
 
 Sein Beruf ist es, Geld zu verleihen: Das ist der (*danistēs* / δανιστής). Das Wort kommt vom Verb *daneizō*, „leihen“.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sitzt bei [[Shimʿon-le-Farisaios|Shimʿōn]] zu Tisch und stellt ihm eine kleine Aufgabe: „*Ein gewisser* danistē *hatte zwei Schuldner; der eine schuldete fünfhundert Denare, der andere fünfzig*“ (*Lukas* 7:41). Keiner von beiden kann zurückzahlen. ==Der Geldverleiher tut das Gegenteil von dem, wovon er lebt==: Er erlässt beiden, was sie schulden. Da fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], wer von den beiden ihn mehr lieben wird (*Lukas* 7:42).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sitzt bei [[Shimʿon-le-Farisaios|Shimʿōn]] zu Tisch und stellt ihm eine kleine Aufgabe: „*Ein gewisser* danistē *hatte zwei Schuldner; der eine schuldete fünfhundert Denare, der andere fünfzig*“ (*Lukas* 7:41). Keiner von beiden kann zurückzahlen. ==[[Le-preteur-aux-deux-debiteurs|Der Geldverleiher]] tut das Gegenteil von dem, wovon er lebt==: Er erlässt beiden, was sie schulden. Da fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], wer von den beiden ihn mehr lieben wird (*Lukas* 7:42).
 
 ## Woher wir das wissen
 

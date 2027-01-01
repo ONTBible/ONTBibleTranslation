@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Eine Witwe kommt zum Richter, wieder und wieder: „Ekdikēson *mich gegenüber meinem Gegner*“ (*Lukas* 18:3). Sie will, dass man sich ihrer Sache annimmt und ihr zu ihrem Recht verhilft. Das Verb (*ekdikeō* / ἐκδικέω) ist auf *dikē* gebaut, „das Recht, der Prozess“.
+[[La-veuve-qui-insiste|Eine Witwe]] kommt zum [[Le-juge-sans-crainte|Richter]], wieder und wieder: „Ekdikēson *mich gegenüber* [[L-adversaire-de-la-veuve|meinem Gegner]]“ (*Lukas* 18:3). Sie will, dass man sich ihrer Sache annimmt und ihr zu ihrem Recht verhilft. Das Verb (*ekdikeō* / ἐκδικέω) ist auf *dikē* gebaut, „das Recht, der Prozess“.
 
 Es hat eine andere, härtere Seite: das Unrecht selbst bestrafen. Menschen, die man abgeschlachtet hat, schreien zum Herrscher: „*Wie lange noch* […] *richtest du nicht und* ekdikeis *nicht unser Blut?*“ (*Offenbarung* 6:10). „Rächen“ behält nur diese Seite.
 

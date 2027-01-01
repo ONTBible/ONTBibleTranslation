@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Verwalter wird seine Stelle verlieren. Er ruft die Schuldner seines Herrn einen nach dem anderen zu sich und setzt ihre Schulden herab, damit sie ihn danach bei sich aufnehmen. Der Herr „*lobte den Verwalter der Ungerechtigkeit, weil er* fronimōs *gehandelt hatte*“ (*Lukas* 16:8).
+[[L-intendant-habile|Ein Verwalter]] wird seine Stelle verlieren. Er ruft die Schuldner seines Herrn einen nach dem anderen zu sich und setzt ihre Schulden herab, damit sie ihn danach bei sich aufnehmen. [[Le-riche-a-l-intendant|Der Herr]] „*lobte den Verwalter der Ungerechtigkeit, weil er* fronimōs *gehandelt hatte*“ (*Lukas* 16:8).
 
 (*fronimōs* / φρονίμως) ist das Adverb zu *fronimos*, klug: mit Geistesgegenwart. ==Diesem gilt das Lob==, und das Wort „Ungerechtigkeit“ bleibt im Satz stehen. Der Vers geht mit dem Adjektiv weiter: Die Söhne dieses Zeitalters sind im Umgang mit ihresgleichen „fronimōteroi *als die Söhne des Lichts*“, klüger als sie.
 

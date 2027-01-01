@@ -25,7 +25,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, chose this word for (
 
 In Greek as in Hebrew, the word can also mean someone, a person. “*Distress and anguish on every* psukhēn *of man that does evil*” (*Romans* 2:9): on each one.
 
-The *psukhē* is also what desires, is troubled or rejoices. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] says: “*My* psukhē *proclaims the Lord great*” (*Luke* 1:46). A rich man talks to his own and invites it to rest: “*eat, drink, enjoy yourself*” (*Luke* 12:19). That very night, it is asked back from him. So in two verses the word goes from appetite to life.
+The *psukhē* is also what desires, is troubled or rejoices. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] says: “*My* psukhē *proclaims the Lord great*” (*Luke* 1:46). [[Le-riche-aux-greniers|A rich man]] talks to his own and invites it to rest: “*eat, drink, enjoy yourself*” (*Luke* 12:19). That very night, it is asked back from him. So in two verses the word goes from appetite to life.
 
 ### Laying it down
 

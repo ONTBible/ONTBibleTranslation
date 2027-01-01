@@ -11,7 +11,7 @@
 
 (*hexakosioi* / ἑξακόσιοι) is six hundred, from *hex*, “six”, and a word drawn from *hekaton*, “a hundred”. It is written only twice here, in *Revelation*.
 
-The first is the number of the beast: “hexakosioi *sixty-six*” (*Revelation* 13:18). The text invites anyone who has understanding to work it out, “*for it is a number of a man*”. This can be taken two ways: the number of one particular man, or a number on a human scale. ==The verse does not give the solution.==
+The first is the number of [[Le-huitieme-roi-de-la-vision|the beast]]: “hexakosioi *sixty-six*” (*Revelation* 13:18). The text invites anyone who has understanding to work it out, “*for it is a number of a man*”. This can be taken two ways: the number of one particular man, or a number on a human scale. ==The verse does not give the solution.==
 
 The second is a distance. From the winepress trodden outside the city, blood comes out “*up to the bits of the horses, over a thousand* hexakosiōn *stadia*” (*Revelation* 14:20).
 

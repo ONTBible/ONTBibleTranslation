@@ -21,7 +21,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, it stands for (**�
 
 ### Failing someone
 
-The verb can say whom you have failed. The lost son prepares his speech: “*Father, I* hēmarton *against the* **shāmayim** *and before you*” (*Luke* 15:18). It can be a brother, “*if your brother* hamartēsē *against you*” (*Matthew* 18:15). [[Shaʾul-de-Tarsos|Shāʾūl]] defends himself: “*neither against the* Tōřāh *of the* [[Ioudaioi|Yəhūdīm]], *nor against the Temple, nor against* Kaisar *have I* hēmarton *in anything*” (*Acts of the Apostles* 25:8). *Kaisar* is the emperor.
+The verb can say whom you have failed. [[Le-fils-qui-part-au-loin|The lost son]] prepares his speech: “*Father, I* hēmarton *against the* **shāmayim** *and before you*” (*Luke* 15:18). It can be a brother, “*if your brother* hamartēsē *against you*” (*Matthew* 18:15). [[Shaʾul-de-Tarsos|Shāʾūl]] defends himself: “*neither against the* Tōřāh *of the* [[Ioudaioi|Yəhūdīm]], *nor against the Temple, nor against* Kaisar *have I* hēmarton *in anything*” (*Acts of the Apostles* 25:8). *Kaisar* is the emperor.
 
 The first letter of [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] uses it ten times, more than any other book. It writes that to say “*we have not* hēmartēkamen” is to make **ʾĔlohīm** a liar (*1 John* 1:10). It also writes that whoever is born of **ʾĔlohīm** “*cannot* hamartanein” (*1 John* 3:9). The two sentences stay side by side.
 

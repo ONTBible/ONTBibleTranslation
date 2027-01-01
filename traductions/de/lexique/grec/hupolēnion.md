@@ -12,7 +12,7 @@
 
 In der Kelter werden die Trauben zerstampft, und der Saft läuft nach unten. Das Becken, das ihn auffängt, ist der (*hupolēnion* / ὑπολήνιον): *hupo*, „unter“, und *lēnos*, „die Kelter“. Es dient auch für Öl.
 
-Ein Mann pflanzt einen Weinberg, „*er umgab ihn mit einem Zaun, hob einen* hupolēnion *aus und baute einen Turm*“ (*Markus* 12:1). Dieses Becken ist also eine Grube, die man aushebt.
+[[Le-maitre-de-la-vigne-louee|Ein Mann]] pflanzt einen Weinberg, „*er umgab ihn mit einem Zaun, hob einen* hupolēnion *aus und baute einen Turm*“ (*Markus* 12:1). Dieses Becken ist also eine Grube, die man aushebt.
 
 Schon [[Yeshaʿyahu|YəshaʿYāhū]] sang von einem Weinberg mit seinem Turm und seinem *yèqèv*, dem Becken, das darin ausgehauen ist (*Jesaja* 5:2).
 

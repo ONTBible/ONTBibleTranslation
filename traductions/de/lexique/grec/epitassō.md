@@ -12,7 +12,7 @@
 
 Ein Offizier stellt seine Reiter hinter dem Fußvolk auf. Ein Herr erlegt eine Arbeit auf. Für beides dient dasselbe Verb: (*epitassō* / ἐπιτάσσω), aus *epi*, „auf“, und *tassō*, „ordnen, an seinen Platz stellen“. Der Befehl weist einen Platz und eine Aufgabe zu.
 
-Hier bleibt nur das Befehlen. Ein Hausherr schickt seinen Knecht aus, und der kommt zurück und sagt: „*Was du* epetaxas, *ist geschehen*“ (*Lukas* 14:22). König [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] befiehlt, ihm einen Kopf zu bringen (*Markus* 6:27).
+Hier bleibt nur das Befehlen. [[L-homme-au-grand-repas|Ein Hausherr]] schickt [[Le-serviteur-du-grand-repas|seinen Knecht]] aus, und der kommt zurück und sagt: „*Was du* epetaxas, *ist geschehen*“ (*Lukas* 14:22). König [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] befiehlt, ihm einen Kopf zu bringen (*Markus* 6:27).
 
 ### Die, die gehorchen
 

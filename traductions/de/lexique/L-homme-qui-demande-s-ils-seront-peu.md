@@ -10,7 +10,7 @@
 
 Er hat die Frage allein gestellt, und [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet allen: „*Kämpft darum, durch die enge Tür hineinzukommen. Denn viele, sage ich euch, werden versuchen hineinzukommen und es nicht können*“ (*Lukas* 13:24).
 
-Der Mann hatte „wenige“ gesagt. Die Antwort sagt „viele“, aber von denen, die draußen bleiben werden. Dann kündigt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] an, dass Leute aus dem Osten und dem Westen, aus dem Norden und dem Süden kommen werden, um in der Herrschaft von **ʾĔlohīm** am Tisch Platz zu nehmen (*Lukas* 13:29). Er sagt nicht, wie viele. Der, der die Frage gestellt hat, spricht nicht mehr.
+Der Mann hatte „wenige“ gesagt. Die Antwort sagt „viele“, aber von denen, die draußen bleiben werden. Dann kündigt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] an, dass Leute aus dem Osten und dem Westen, aus dem Norden und dem Süden kommen werden, um im Reich von **ʾĔlohīm** am Tisch Platz zu nehmen (*Lukas* 13:29). Er sagt nicht, wie viele. Der, der die Frage gestellt hat, spricht nicht mehr.
 
 ## Woher wir das wissen
 

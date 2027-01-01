@@ -10,9 +10,9 @@
 
 ### Joy at the table
 
-A father has the fattened calf killed: “*let us eat and* eufranthōmen” (*Luke* 15:23). The verb (*eufrainō* / εὐφραίνω) means to gladden and, in the passive, to be glad, to celebrate. It goes well with a meal. A rich man promises it to himself: “*rest, eat, drink*, eufrainou” (*Luke* 12:19). Another does it every day, in splendour, dressed in purple (*Luke* 16:19).
+[[Le-pere-des-deux-fils|A father]] has the fattened calf killed: “*let us eat and* eufranthōmen” (*Luke* 15:23). The verb (*eufrainō* / εὐφραίνω) means to gladden and, in the passive, to be glad, to celebrate. It goes well with a meal. [[Le-riche-aux-greniers|A rich man]] promises it to himself: “*rest, eat, drink*, eufrainou” (*Luke* 12:19). [[Le-riche-a-la-porte-d-ʾElʿazar|Another]] does it every day, in splendour, dressed in purple (*Luke* 16:19).
 
-The older son has never had so much as a young goat to *eufranthō* with his friends (*Luke* 15:29). The father answers: “*it was necessary to* eufranthēnai *and to rejoice*” (*Luke* 15:32).
+[[Le-fils-aine-qui-ne-veut-pas-entrer|The older son]] has never had so much as a young goat to *eufranthō* with his friends (*Luke* 15:29). The father answers: “*it was necessary to* eufranthēnai *and to rejoice*” (*Luke* 15:32).
 
 ### Sāmaḥ
 
@@ -24,7 +24,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, this verb is mostl
 
 Only once is the verb active. [[Shaʾul-de-Tarsos|Shāʾūl]] has decided not to go back to the Corinthians in sorrow. If he makes them sad, he asks, “*who is the* eufrainōn *for me, except the one I am making sad?*” (*2 Corinthians* 2:2).
 
-People can also be glad about a death. In the book of Revelation, two **nəvīʾīm** have been killed, and those who live on the **ʾèřèts** “eufrainontai *and will send one another presents*” (*Revelation* 11:10).
+People can also be glad about a death. In the book of Revelation, [[Les-deux-temoins-de-la-vision|two]] **nəvīʾīm** have been killed, and those who live on the **ʾèřèts** “eufrainontai *and will send one another presents*” (*Revelation* 11:10).
 
 ## How we know this
 

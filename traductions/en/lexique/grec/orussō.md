@@ -12,9 +12,9 @@
 
 You open the ground to make a hole, a ditch, a canal, a mole's tunnel: (*orussō* / ὀρύσσω). The word means digging the hole, and just as well pulling out of the ground what is in it, a stone or a plant.
 
-Two parables use it. A man plants a vineyard, puts a fence around it, and then he “ōruxen *a winepress in it and built a tower*” (*Matthew* 21:33). In [[Markos|Mařqūs]], he digs the vat placed under the winepress (*Mark* 12:1).
+Two parables use it. [[Le-maitre-de-la-vigne-louee|A man]] plants a vineyard, puts a fence around it, and then he “ōruxen *a winepress in it and built a tower*” (*Matthew* 21:33). In [[Markos|Mařqūs]], he digs the vat placed under the winepress (*Mark* 12:1).
 
-In the other parable, a servant has been given a single talent. He “*went off*, ōruxen *the ground and hid his master's money*” (*Matthew* 25:18). The other two put theirs to work.
+In the other parable, [[Le-serviteur-qui-enterre-son-talent|a servant]] has been given a single talent. He “*went off*, ōruxen *the ground and hid his master's money*” (*Matthew* 25:18). The other two put theirs to work.
 
 The Septuagint, the Greek translation of the Hebrew Bible, has only five uses to compare. Three stand for *ḥāfař*, the verb of the wells that [[Yitsḥaq|Yitsḥāq]] digs again after his father (*Genesis* 26:18).
 

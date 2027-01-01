@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann aus [[Shomron|Shoməřōn]] geht auf einen Verletzten zu: „*Er verband seine* traumata *und goss Öl und Wein darauf*“ (*Lukas* 10:34). Der (*trauma* / τραῦμα) ist die Wunde, die Verletzung am Körper. Hier sieht man sie, man versorgt und verbindet sie.
+[[Le-Samaritain-qui-s-arrete|Ein Mann]] aus [[Shomron|Shoməřōn]] geht auf [[L-homme-blesse-sur-la-route-de-Yeriḥo|einen Verletzten]] zu: „*Er verband seine* traumata *und goss Öl und Wein darauf*“ (*Lukas* 10:34). Der (*trauma* / τραῦμα) ist die Wunde, die Verletzung am Körper. Hier sieht man sie, man versorgt und verbindet sie.
 
 Das Griechische dehnt das Wort auf andere Schäden aus: den Schaden an einem Schiff oder den schweren Schlag einer Niederlage im Krieg. Unser Wort „Trauma“ kommt daher.
 

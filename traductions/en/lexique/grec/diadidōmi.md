@@ -12,7 +12,7 @@ The four uses speak of sharing. Bread first: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 
 
 Goods next. To a rich man, he says: “*Everything you have, sell it and* diados *to the poor*” (*Luke* 18:22). The first disciples laid the price of their lands at the feet of the **shəlīḥīm**, “*and it was* diedideto *to each one according to his need*” (*Acts of the Apostles* 4:35).
 
-Spoils last, in an image: a stronger man beats the strong man, takes his weapons from him “*and* diadidōsin *his spoils*” (*Luke* 11:22).
+Spoils last, in an image: a stronger man beats [[L-homme-fort-que-l-on-lie|the strong man]], takes his weapons from him “*and* diadidōsin *his spoils*” (*Luke* 11:22).
 
 ## How we know this
 

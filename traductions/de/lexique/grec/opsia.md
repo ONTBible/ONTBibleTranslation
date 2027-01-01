@@ -10,7 +10,7 @@ Der Abend. (*opsia* / ὀψία) war zuerst ein Adjektiv, „spät“; mitgedach
 
 ### „Als es Abend geworden war“
 
-Mit dem Wort wird eine Szene zeitlich eingeordnet, an zwölf von vierzehn Stellen in einer kurzen Formel: *opsias genomenēs*, „als es Abend geworden war“. Um diese Zeit bringt man viele Menschen zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], die von *daimonia* gequält werden (*Matthäus* 8:16). In einem Gleichnis lässt der Herr des Weinbergs seine Arbeiter bezahlen (*Matthäus* 20:8). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] liegt mit den Zwölf zu Tisch (*Matthäus* 26:20).
+Mit dem Wort wird eine Szene zeitlich eingeordnet, an zwölf von vierzehn Stellen in einer kurzen Formel: *opsias genomenēs*, „als es Abend geworden war“. Um diese Zeit bringt man viele Menschen zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], die von *daimonia* gequält werden (*Matthäus* 8:16). In einem Gleichnis lässt [[Le-maitre-de-la-vigne-aux-ouvriers|der Herr des Weinbergs]] seine Arbeiter bezahlen (*Matthäus* 20:8). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] liegt mit den Zwölf zu Tisch (*Matthäus* 26:20).
 
 ### Ein Abend, der dauert
 

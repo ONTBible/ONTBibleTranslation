@@ -27,7 +27,7 @@ An einem stürmischen Abend spricht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zum Meer 
 
 ### Das Meer aus Glas
 
-In der *Offenbarung* steht das Wort öfter als in jedem anderen Buch, sechsundzwanzigmal. Ein Tier steigt aus dem Meer herauf (13:1). Das Meer gibt seine Toten zurück (20:13). Vor dem Thron liegt „*etwas wie eine* thalassa *aus Glas*“ (*Offenbarung* 4:6), wie Kristall. In dem Haus, das [[Shelomoh|Shəlomoh]] baut, heißt das große Metallbecken im Hebräischen *yām* (*1. Könige* 7:23), und daran kann man hier denken.
+In der *Offenbarung* steht das Wort öfter als in jedem anderen Buch, sechsundzwanzigmal. [[Le-huitieme-roi-de-la-vision|Ein Tier]] steigt aus dem Meer herauf (13:1). Das Meer gibt seine Toten zurück (20:13). Vor dem Thron liegt „*etwas wie eine* thalassa *aus Glas*“ (*Offenbarung* 4:6), wie Kristall. In dem Haus, das [[Shelomoh|Shəlomoh]] baut, heißt das große Metallbecken im Hebräischen *yām* (*1. Könige* 7:23), und daran kann man hier denken.
 
 Dann kommen ein neuer **shāmayim** und eine neue **ʾèřèts**, „*und die* thalassa *ist nicht mehr*“ (*Offenbarung* 21:1). Der Text sagt nicht, warum.
 

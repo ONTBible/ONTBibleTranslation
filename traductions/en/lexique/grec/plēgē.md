@@ -10,7 +10,7 @@
 
 ### The blow, and what it leaves
 
-On the road to [[Yeriḥo|Yəřīḥō]], robbers strip a man, load him with *plēgas* and go off, “*leaving him half dead*” (*Luke* 10:30). The (*plēgē* / πληγή) is the blow received. It is also the mark that stays: in [[Filippoi]], the jailer takes [[Shaʾul-de-Tarsos|Shāʾūl]] and [[Silas]] and washes them “*from the* plēgōn” (*Acts of the Apostles* 16:33). English has to choose between the blow and the wound. Greek keeps both.
+On the road to [[Yeriḥo|Yəřīḥō]], robbers strip [[L-homme-blesse-sur-la-route-de-Yeriḥo|a man]], load him with *plēgas* and go off, “*leaving him half dead*” (*Luke* 10:30). The (*plēgē* / πληγή) is the blow received. It is also the mark that stays: in [[Filippoi]], the jailer takes [[Shaʾul-de-Tarsos|Shāʾūl]] and [[Silas]] and washes them “*from the* plēgōn” (*Acts of the Apostles* 16:33). English has to choose between the blow and the wound. Greek keeps both.
 
 ### Struck by a higher hand
 
@@ -18,7 +18,7 @@ The Greeks already spoke of a blow that came from [[Zeus]]. The Septuagint, the 
 
 ### The plagues
 
-*Revelation* alone has 16 of the 22 uses. There the fire, the smoke and the sulfur are three *plēgai*, and a third of mankind dies of them (*Revelation* 9:18). Translators then write “plague”, a word that comes from a Latin word for a blow; but today it makes us think of a disease, and ==the blow is no longer heard==. Yet the same book says *plēgē* for the sword wound that the beast survived (13:14).
+*Revelation* alone has 16 of the 22 uses. There the fire, the smoke and the sulfur are three *plēgai*, and a third of mankind dies of them (*Revelation* 9:18). Translators then write “plague”, a word that comes from a Latin word for a blow; but today it makes us think of a disease, and ==the blow is no longer heard==. Yet the same book says *plēgē* for the sword wound that [[Le-huitieme-roi-de-la-vision|the beast]] survived (13:14).
 
 ## How we know this
 

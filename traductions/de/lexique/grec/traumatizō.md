@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein Herr lässt seinen Anteil an der Frucht des Weinbergs holen. Der erste Sklave wird geschlagen. Der zweite wird geschlagen und gedemütigt. Den dritten verwunden die Winzer und werfen ihn hinaus. Hier steht (*traumatizō* / τραυματίζω): „*Sie aber*, traumatisantes *auch diesen, warfen ihn hinaus*“ (*Lukas* 20:12). Von einem zum nächsten wird schlimmer, was man dem Körper antut.
+[[Le-maitre-de-la-vigne-louee|Ein Herr]] lässt seinen Anteil an der Frucht des Weinbergs holen. [[Le-premier-serviteur-envoye-aux-vignerons|Der erste Sklave]] wird geschlagen. [[Le-deuxieme-serviteur-envoye-aux-vignerons|Der zweite]] wird geschlagen und gedemütigt. [[Le-troisieme-serviteur-envoye-aux-vignerons|Den dritten]] verwunden die Winzer und werfen ihn hinaus. Hier steht (*traumatizō* / τραυματίζω): „*Sie aber*, traumatisantes *auch diesen, warfen ihn hinaus*“ (*Lukas* 20:12). Von einem zum nächsten wird schlimmer, was man dem Körper antut.
 
 Das Verb ist von *trauma* abgeleitet, der Wunde: Es sagt, dass man eine schlägt. Es kommt nur noch einmal vor, am Ende einer Schlägerei. Die sieben Söhne von [[Skeuas]] wollten eine böse **řūaḥ** im Namen von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] austreiben. Der Mann, in dem sie ist, springt auf sie los und überwältigt sie, „*sodass sie nackt und* tetraumatismenous *aus jenem Haus flohen*“ (*Apostelgeschichte* 19:16).
 

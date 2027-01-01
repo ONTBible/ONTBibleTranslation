@@ -13,7 +13,7 @@
 
 „*Der verdorbene Baum bringt* ponērous *Früchte*“ (*Matthäus* 7:17). Niemand wirft einer Frucht ein Vergehen vor. Sie ist schlecht, weil sie als Frucht ==nichts taugt==. Das Wort (*ponēros* / πονηρός) kommt von der Mühsal, *ponos*. Die Griechen sagten es zuerst von einem, den die Arbeit niederdrückt, dann von allem, was in erbärmlichem Zustand ist: ein Hund, ein kleines Pferd, ungesundes Essen. Die Bosheit kam erst später dazu.
 
-Auch das Auge kann *ponēros* sein. Dann liegt der ganze Körper im Dunkeln (*Matthäus* 6:23). Im Gleichnis von den Arbeitern hat der Hausherr den Letzten so viel bezahlt wie den Ersten. Einen von denen, die murren, fragt er: „*Ist dein Auge* ponēros, *weil ich* **tōv** *bin?*“ (*Matthäus* 20:15).
+Auch das Auge kann *ponēros* sein. Dann liegt der ganze Körper im Dunkeln (*Matthäus* 6:23). Im Gleichnis von den Arbeitern hat [[Le-maitre-de-la-vigne-aux-ouvriers|der Hausherr]] den Letzten so viel bezahlt wie den Ersten. [[L-ouvrier-qui-murmure|Einen von denen, die murren]], fragt er: „*Ist dein Auge* ponēros, *weil ich* **tōv** *bin?*“ (*Matthäus* 20:15).
 
 ### Das hebräische Wort
 
@@ -21,7 +21,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet 
 
 ### Der Böse oder das Böse?
 
-Mit dem Artikel kann das Wort jemanden meinen: *ho ponēros*, der Böse. In der Erklärung zum Sämann kommt er und reißt weg, was in den **lév** gesät worden ist (*Matthäus* 13:19). Hier gibt es keinen Zweifel, da handelt jemand.
+Mit dem Artikel kann das Wort jemanden meinen: *ho ponēros*, der Böse. In der Erklärung zum [[Le-semeur|Sämann]] kommt er und reißt weg, was in den **lév** gesät worden ist (*Matthäus* 13:19). Hier gibt es keinen Zweifel, da handelt jemand.
 
 Das Gebet ist weniger klar: „*Befreie uns vom* ponērou“ (*Matthäus* 6:13). In dieser Form schreibt das Griechische „der Böse“ und „das Böse“ gleich. Auch unser „vom Bösen“ lässt beides offen. Darüber wird diskutiert, und ==der Satz entscheidet es nicht==. Ebenso ist es mit dem, was in einer Rede über Ja und Nein hinausgeht und „*vom* ponērou“ kommt (*Matthäus* 5:37).
 

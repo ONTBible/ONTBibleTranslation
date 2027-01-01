@@ -24,13 +24,13 @@ But **tōv** was not always given *agathos*. About four times out of ten, the tr
 
 ### Good toward someone
 
-*Agathos* is also said of someone who gives without counting. The owner of a vineyard has paid a whole day's wages to men who worked one hour. He answers those who grumble: “*Is your eye bad because I am* agathos?” (*Matthew* 20:15). The opposite of the word, here, is the eye that counts what others receive.
+*Agathos* is also said of someone who gives without counting. [[Le-maitre-de-la-vigne-aux-ouvriers|The owner of a vineyard]] has paid a whole day's wages to men who worked one hour. He answers those who grumble: “*Is your eye bad because I am* agathos?” (*Matthew* 20:15). The opposite of the word, here, is the eye that counts what others receive.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] feels a difference from *dikaios*, the **tsaddīq**: “*One would hardly die for a* **tsaddīq**; *for the* agathos *man, perhaps someone would dare to*” (*Romans* 5:7). You respect the first. You grow attached to the second.
 
 ### Goods
 
-In the plural, *ta agatha* are goods, what fills a barn. A rich man says: “*I will gather there all my wheat and my* agatha” (*Luke* 12:18). That very night, his **nèfèsh** is asked back from him. In the song of [[Miryam-mère-de-Yeshuaʿ|Miřyām]], the hungry are “*filled with* agatha” (*Luke* 1:53).
+In the plural, *ta agatha* are goods, what fills a barn. [[Le-riche-aux-greniers|A rich man]] says: “*I will gather there all my wheat and my* agatha” (*Luke* 12:18). That very night, his **nèfèsh** is asked back from him. In the song of [[Miryam-mère-de-Yeshuaʿ|Miřyām]], the hungry are “*filled with* agatha” (*Luke* 1:53).
 
 ### Who is good
 

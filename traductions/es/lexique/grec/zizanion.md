@@ -10,7 +10,7 @@
 
 Brota el trigo, y otra hierba brota con él. Es el (*zizanion* / ζιζάνιον), probablemente la cizaña, una planta que se parece al trigo. El origen de la palabra es incierto. El Talmud tiene una palabra cercana, *zūnīn*, y también se ha pensado en el nombre sumerio del trigo.
 
-Los ocho usos están en una sola parábola y su explicación, en el capítulo 13 de *Mateo*. Mientras la gente duerme, un enemigo «*sembró encima* zizania *en medio del trigo, y se fue*» (*Mateo* 13:25). Los servidores solo las ven cuando el trigo da su fruto. Proponen recogerlas. El amo se niega, «*no sea que, al recoger las* zizania, *arranquen de raíz con ellas el trigo*» (*Mateo* 13:29). La separación esperará a la cosecha.
+Los ocho usos están en una sola parábola y su explicación, en el capítulo 13 de *Mateo*. Mientras la gente duerme, [[L-ennemi-qui-seme-l-ivraie|un enemigo]] «*sembró encima* zizania *en medio del trigo, y se fue*» (*Mateo* 13:25). Los servidores solo las ven cuando el trigo da su fruto. Proponen recogerlas. [[Le-maitre-du-champ-aux-ivraies|El amo]] se niega, «*no sea que, al recoger las* zizania, *arranquen de raíz con ellas el trigo*» (*Mateo* 13:29). La separación esperará a la cosecha.
 
 Nuestra palabra «cizaña» viene de este nombre griego, a través del latín. Sembrar cizaña es hoy enemistar a la gente. Aquí la palabra nombra la planta, y la explicación ve en ella a personas: «*las* zizania *son los hijos del malo*» (*Mateo* 13:38).
 

@@ -12,7 +12,7 @@ Es ist das Verb zur *porneia*. (*porneuō* / πορνεύω) heißt sich prostit
 
 Manchmal berühren sich die beiden Bedeutungen. [[Shaʾul-de-Tarsos|Shāʾūl]] erinnert an die Väter in der Wüste: „porneuōmen *wir nicht, wie einige von ihnen* eporneusan“ (*1. Korinther* 10:8). Der Vers davor sprach von den Götzen.
 
-In der *Offenbarung* geht das Verb zweimal zusammen mit „*Fleisch essen, das den Götzen geopfert wurde*“ (*Offenbarung* 2:14 und 2:20). Ist es die körperliche Tat oder die Untreue? Darüber wird diskutiert. Später überwiegt das Bild: Eine Stadt wird als Prostituierte dargestellt, „*mit der die Könige der* **ʾèřèts** eporneusan“ (*Offenbarung* 17:2).
+In der *Offenbarung* geht das Verb zweimal zusammen mit „*Fleisch essen, das den Götzen geopfert wurde*“ (*Offenbarung* 2:14 und 2:20). Ist es die körperliche Tat oder die Untreue? Darüber wird diskutiert. Später überwiegt das Bild: [[La-grande-prostituee|Eine Stadt]] wird als Prostituierte dargestellt, „*mit der die Könige der* **ʾèřèts** eporneusan“ (*Offenbarung* 17:2).
 
 ## Woher wir das wissen
 

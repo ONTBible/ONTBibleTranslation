@@ -11,7 +11,7 @@
 
 ### Der die Hand aufhält
 
-Ein Mann voller Geschwüre liegt vor dem Tor eines Reichen. Er heißt [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, der Arme]], und die Erzählung stellt ihn so vor: „*ein* ptōkhos“ (*Lukas* 16:20). Der (*ptōkhos* / πτωχός) ist der Bettler. Abbott-Smith verbindet das Wort mit einem Verb, das „sich ducken, sich klein machen“ bedeutet.
+Ein Mann voller Geschwüre liegt vor dem Tor [[Le-riche-a-la-porte-d-ʾElʿazar|eines Reichen]]. Er heißt [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, der Arme]], und die Erzählung stellt ihn so vor: „*ein* ptōkhos“ (*Lukas* 16:20). Der (*ptōkhos* / πτωχός) ist der Bettler. Abbott-Smith verbindet das Wort mit einem Verb, das „sich ducken, sich klein machen“ bedeutet.
 
 Das Griechische hat ein anderes Wort, *penēs*, für den, der arbeitet und von wenig lebt. ==Der *ptōkhos* aber ist auf das angewiesen, was man ihm gibt.== In unseren Texten wird das Wort weiter und meint alle, denen es am Nötigen fehlt.
 

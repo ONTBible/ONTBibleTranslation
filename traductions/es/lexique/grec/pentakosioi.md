@@ -10,7 +10,7 @@
 
 En [[Athenai|Athēnai]], *hoi pentakosioi*, «los Quinientos», eran un consejo. El número bastaba para nombrarlo. (*pentakosioi* / πεντακόσιοι) significa quinientos, en una sola palabra. El hebreo pone dos, «cinco» y «centenas»: así, *ḥămésh méʾōth* para unos hombres de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Crónicas* 4:42).
 
-La palabra sirve aquí dos veces. La primera es ==una deuda==. Un prestamista tiene dos deudores: «*uno debía* pentakosia *denarios, el otro cincuenta*» (*Lucas* 7:41). Ninguno puede pagar, y él les perdona la deuda a los dos. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pregunta cuál lo amará más.
+La palabra sirve aquí dos veces. La primera es ==una deuda==. [[Le-preteur-aux-deux-debiteurs|Un prestamista]] tiene dos deudores: «*uno debía* pentakosia *denarios, el otro cincuenta*» (*Lucas* 7:41). Ninguno puede pagar, y él les perdona la deuda a los dos. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pregunta cuál lo amará más.
 
 La segunda es ==una multitud de testigos==. El Ungido, levantado de entre los muertos, se mostró «*a más de* pentakosiois *hermanos a la vez, de los que la mayoría permanece hasta ahora, pero algunos se durmieron*» (*1 Corintios* 15:6). [[Shaʾul-de-Tarsos|Shāʾūl]] escribe, pues, cuando la mayoría vive todavía.
 

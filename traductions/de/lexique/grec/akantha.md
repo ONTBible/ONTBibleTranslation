@@ -16,7 +16,7 @@ Das Wort kommt von *akē*, der Spitze. (*akantha* / ἄκανθα) nennen die Gr
 
 ### Das Feld und der Boden
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht darunter am häufigsten das hebräische Wort (*qōts* / קוֹץ | *akantha* / ἄκανθα), der Dorn: an 7 von 16 Stellen. *Qōts* ist das, was die **ʾădāmāh** nach dem Garten vor dem **ʾādām** wachsen lässt (*Genesis* 3:18). Der Bauer im Gleichnis kennt diesen Boden: „*Die* akanthai *wuchsen auf und erstickten*“ das Korn (*Matthäus* 13:7).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht darunter am häufigsten das hebräische Wort (*qōts* / קוֹץ | *akantha* / ἄκανθα), der Dorn: an 7 von 16 Stellen. *Qōts* ist das, was die **ʾădāmāh** nach dem Garten vor dem **ʾādām** wachsen lässt (*Genesis* 3:18). [[Le-semeur|Der Bauer im Gleichnis]] kennt diesen Boden: „*Die* akanthai *wuchsen auf und erstickten*“ das Korn (*Matthäus* 13:7).
 
 ### Auf dem Kopf des Königs
 

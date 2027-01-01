@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A poor man covered with sores is lying at a rich man's gate. He would like to eat what falls from the table. “*And even the dogs came and* epeleikhon *his sores*” (*Luke* 16:21).
+A poor man covered with sores is lying at [[Le-riche-a-la-porte-d-ʾElʿazar|a rich man]]'s gate. He would like to eat what falls from the table. “*And even the dogs came and* epeleikhon *his sores*” (*Luke* 16:21).
 
 The verb (*epileikhō* / ἐπιλείχω) means “to lick”, with *epi*, “on”, in front: the tongue passes over the surface. Here it is in a past tense used for what goes on or is repeated. The dogs kept coming back.
 

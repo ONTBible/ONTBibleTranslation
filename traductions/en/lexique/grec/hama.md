@@ -16,9 +16,9 @@ It can also join two thoughts. [[Felix|Fēlix]] sends [[Shaʾul-de-Tarsos|Shāʾ
 
 ### In the same movement
 
-Time can fade out and leave only “together”. A master forbids pulling up the weeds, “*for fear* […] *that you uproot the wheat* hama *with them*” (*Matthew* 13:29). In front of *sun*, “with”, the two words strengthen each other: the Anointed One died “*so that* […] *we might live* hama *with him*” (*1 Thessalonians* 5:10).
+Time can fade out and leave only “together”. [[Le-maitre-du-champ-aux-ivraies|A master]] forbids pulling up the weeds, “*for fear* […] *that you uproot the wheat* hama *with them*” (*Matthew* 13:29). In front of *sun*, “with”, the two words strengthen each other: the Anointed One died “*so that* […] *we might live* hama *with him*” (*1 Thessalonians* 5:10).
 
-With the morning, *hama* gives a time of day: the master of a house goes out “hama *in the morning*”, at first light, to hire workers (*Matthew* 20:1).
+With the morning, *hama* gives a time of day: [[Le-maitre-de-la-vigne-aux-ouvriers|the master of a house]] goes out “hama *in the morning*”, at first light, to hire workers (*Matthew* 20:1).
 
 ### Hebrew says “together”
 

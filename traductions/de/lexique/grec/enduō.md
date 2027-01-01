@@ -10,7 +10,7 @@
 
 ### In sein Gewand steigen
 
-Das Verb (*enduō* / ἐνδύω) besteht aus *en*, „in“, und einem Verb, das eintauchen, einsinken bedeutet. Im Deutschen ziehst du ein Kleidungsstück an. Im Griechischen gehst du hinein. Dasselbe Wort gilt für das Untergewand und für die Rüstung, und man kann auch jemand anderen in sein Gewand „hineinstecken“: „*Bringt schnell das beste Gewand und* endusate *ihn*“, sagt ein Vater, dessen Sohn zurückgekommen ist (*Lukas* 15:22).
+Das Verb (*enduō* / ἐνδύω) besteht aus *en*, „in“, und einem Verb, das eintauchen, einsinken bedeutet. Im Deutschen ziehst du ein Kleidungsstück an. Im Griechischen gehst du hinein. Dasselbe Wort gilt für das Untergewand und für die Rüstung, und man kann auch jemand anderen in sein Gewand „hineinstecken“: „*Bringt schnell das beste Gewand und* endusate *ihn*“, sagt [[Le-pere-des-deux-fils|ein Vater]], dessen [[Le-fils-qui-part-au-loin|Sohn]] zurückgekommen ist (*Lukas* 15:22).
 
 Das Gewand kann zeigen, wie es um den steht, der es trägt. Ein König, [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], sitzt da, „endusamenos *ein königliches Gewand*“ (*Apostelgeschichte* 12:21). Von einem Mann in der Gewalt von *daimonia* heißt es: „*Seit langer Zeit* enedusato *er kein Kleid*“ (*Lukas* 8:27).
 

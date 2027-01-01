@@ -11,7 +11,7 @@
 
 A white garment that catches the light, a star, water so clear that you can see through it: Greek calls each of them (*lampros* / λαμπρός), bright. The word comes from *lampō*, “shine”. It can also be said of a clear voice or a brisk wind.
 
-In six of its nine uses, what shines is clothing. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] mocks [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and dresses him “*in a* lampran *garment*” before sending him back to [[Pilatos]] (*Luke* 23:11). The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagines a man with rings on his fingers, “*in* lampra *clothing*”, who comes in at the same time as a poor man in dirty clothes (*James* 2:2). ==The same brightness serves to honour a rich man and to ridicule a prisoner.==
+In six of its nine uses, what shines is clothing. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] mocks [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and dresses him “*in a* lampran *garment*” before sending him back to [[Pilatos]] (*Luke* 23:11). The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagines [[L-homme-a-l-anneau-d-or|a man]] with rings on his fingers, “*in* lampra *clothing*”, who comes in at the same time as [[Le-pauvre-qu-on-laisse-debout|a poor man]] in dirty clothes (*James* 2:2). ==The same brightness serves to honour a rich man and to ridicule a prisoner.==
 
 *Revelation* dresses **malʾākhīm** in it (*Revelation* 15:6). It also sees a river of the water of life, “lampron *as crystal*” (*Revelation* 22:1), and there [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls himself “*the* lampros *star, the one of the morning*” (*Revelation* 22:16).
 

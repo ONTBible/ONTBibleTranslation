@@ -14,7 +14,7 @@ En la Septuaginta corresponde a dos palabras vecinas, en 24 usos comparados: die
 
 Seis de los siete usos precisan «de fuego». En el desierto del [[Sinai|Sīnay]], un **malʾākh** se le deja ver a [[Mosheh|Moshèh]] «*en la* flogi *de fuego de una zarza*» (*Hechos de los Apóstoles* 7:30). Tres veces, el *Apocalipsis* describe así una mirada: «*sus ojos, como una* flox *de fuego*» (*Apocalipsis* 1:14).
 
-La única *flox* sin esa palabra es la de una parábola. Un rico, muerto, pide que un dedo mojado en agua venga a refrescarle la lengua, «*porque sufro en esta* flogi» (*Lucas* 16:24).
+La única *flox* sin esa palabra es la de una parábola. [[Le-riche-a-la-porte-d-ʾElʿazar|Un rico]], muerto, pide que un dedo mojado en agua venga a refrescarle la lengua, «*porque sufro en esta* flogi» (*Lucas* 16:24).
 
 ## Cómo lo sabemos
 

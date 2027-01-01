@@ -16,7 +16,7 @@ Was einem zusteht, kann bitter sein. Einer der beiden Männer, die neben [[Yeshu
 
 ### Wiederbekommen
 
-Man kann auch zurückbekommen, was man verloren hatte. Die Griechen sagen es von einer zurückeroberten Stadt. Im Gleichnis erklärt ein Knecht dem älteren Bruder, warum man das gemästete Kalb geschlachtet hat: Der Vater „apelaben *ihn gesund*“ (*Lukas* 15:27). „Ihn“, das ist der Sohn, der in die Ferne gezogen war.
+Man kann auch zurückbekommen, was man verloren hatte. Die Griechen sagen es von einer zurückeroberten Stadt. Im Gleichnis erklärt [[Le-serviteur-qui-parle-au-fils-aine|ein Knecht]] [[Le-fils-aine-qui-ne-veut-pas-entrer|dem älteren Bruder]], warum man das gemästete Kalb geschlachtet hat: [[Le-pere-des-deux-fils|Der Vater]] „apelaben *ihn gesund*“ (*Lukas* 15:27). „Ihn“, das ist [[Le-fils-qui-part-au-loin|der Sohn, der in die Ferne gezogen war]].
 
 ### Beiseitenehmen
 

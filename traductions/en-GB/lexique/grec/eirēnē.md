@@ -10,7 +10,7 @@
 
 ### The peace you sign
 
-A king sees an army coming that is twice as strong as his own. While it is still far off, he sends messengers “*to ask for what leads to* eirēnēn” (*Luke* 14:32). That is the (*eirēnē* / εἰρήνη) of the Greeks: ==the opposite of war==. You conclude it, you keep it, you break it. The word is also the name of the treaty. A goddess bears this name, Eirēnē, daughter of [[Zeus]] and Themis.
+[[Le-roi-qui-compte-ses-soldats|A king]] sees an army coming that is twice as strong as his own. While it is still far off, he sends messengers “*to ask for what leads to* eirēnēn” (*Luke* 14:32). That is the (*eirēnē* / εἰρήνη) of the Greeks: ==the opposite of war==. You conclude it, you keep it, you break it. The word is also the name of the treaty. A goddess bears this name, Eirēnē, daughter of [[Zeus]] and Themis.
 
 ### The *shālōm* under the word
 

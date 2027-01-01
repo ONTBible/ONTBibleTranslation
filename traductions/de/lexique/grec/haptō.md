@@ -10,7 +10,7 @@
 
 ### Anbinden, anzünden
 
-Man knüpft ein Seil an einen Balken, man macht eine Sache an einer anderen fest: Das ist die erste Bedeutung von (*haptō* / ἅπτω), „anbinden“. Feuer an einen Docht legen heißt, es dort festzumachen. Eine Frau hat eine Drachme verloren: Sie *haptei* eine Lampe, fegt das Haus und sucht (*Lukas* 15:8). Vier von 39 Stellen haben diese Bedeutung, alle bei *Lukas* und in der *Apostelgeschichte*.
+Man knüpft ein Seil an einen Balken, man macht eine Sache an einer anderen fest: Das ist die erste Bedeutung von (*haptō* / ἅπτω), „anbinden“. Feuer an einen Docht legen heißt, es dort festzumachen. [[La-femme-aux-dix-drachmes|Eine Frau]] hat eine Drachme verloren: Sie *haptei* eine Lampe, fegt das Haus und sucht (*Lukas* 15:8). Vier von 39 Stellen haben diese Bedeutung, alle bei *Lukas* und in der *Apostelgeschichte*.
 
 ### Sich festmachen an, berühren
 

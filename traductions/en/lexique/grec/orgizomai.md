@@ -9,7 +9,7 @@
 
 ## What the word says
 
-The master of a house has prepared a meal, and the guests excuse themselves one after another. The servant comes back to tell him. “*Then*, orgistheis, *the master of the house said to his servant: Go out quickly*” (*Luke* 14:21). To get angry is (*orgizomai* / ὀργίζομαι).
+[[L-homme-au-grand-repas|The master of a house]] has prepared a meal, and the guests excuse themselves one after another. [[Le-serviteur-du-grand-repas|The servant]] comes back to tell him. “*Then*, orgistheis, *the master of the house said to his servant: Go out quickly*” (*Luke* 14:21). To get angry is (*orgizomai* / ὀργίζομαι).
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly for (*ḥāřāh* / חָרָה | *orgizomai* / ὀργίζομαι), to burn with anger, in 19 of the 32 uses compared.
 

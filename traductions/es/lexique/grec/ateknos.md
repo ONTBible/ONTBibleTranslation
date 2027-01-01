@@ -10,7 +10,7 @@
 
 Un hombre muere y no deja hijos. Es (*ateknos* / ἄτεκνος): *a-*, «sin», y *teknon*, «hijo». La palabra se dice también de una mujer, de un animal, de un pez.
 
-Viene dos veces en una pregunta que le hacen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] unos [[Saddoukaioi]], que dicen que no hay levantamiento de los muertos. Recuerdan la regla escrita por [[Mosheh|Moshèh]]: si un hombre casado muere *ateknos*, su hermano toma a la viuda y «*le levanta una descendencia a su hermano*» (*Lucas* 20:28). Luego cuentan la historia de siete hermanos. «*El primero tomó una* **ʾishshāh** *y murió* ateknos» (*Lucas* 20:29).
+Viene dos veces en una pregunta que le hacen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] unos [[Saddoukaioi]], que dicen que no hay levantamiento de los muertos. Recuerdan la regla escrita por [[Mosheh|Moshèh]]: si un hombre casado muere *ateknos*, su hermano toma a la viuda y «*le levanta una descendencia a su hermano*» (*Lucas* 20:28). Luego cuentan la historia de [[Les-sept-freres|siete hermanos]]. «*El primero tomó una* **ʾishshāh** *y murió* ateknos» (*Lucas* 20:29).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, solo tiene cinco usos comparados. Tres llevan el hebreo *ʿăřīřī*. Es la palabra de la queja de [[ʾAvraham|ʾAvřām]]: «*me voy* ʿăřīřī» (*Génesis* 15:2).
 

@@ -11,9 +11,9 @@
 
 ## Lo que dice la palabra
 
-Entra un hombre con un anillo de oro en el dedo. El griego dice todo eso con un solo adjetivo, (*khrusodaktulios* / χρυσοδακτύλιος), hecho de *khrusos*, el oro, y de *daktulios*, el anillo.
+Entra [[L-homme-a-l-anneau-d-or|un hombre]] con un anillo de oro en el dedo. El griego dice todo eso con un solo adjetivo, (*khrusodaktulios* / χρυσοδακτύλιος), hecho de *khrusos*, el oro, y de *daktulios*, el anillo.
 
-La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] pone a ese hombre en una *sunagōgē*, una asamblea: «*un hombre* khrusodaktulios, *con ropa resplandeciente*» (*Santiago* 2:2). Entra también un pobre, con ropa sucia. Al primero le ofrecen un buen lugar. Al segundo le dicen que se quede de pie, o que se siente junto al escabel de los pies (*Santiago* 2:3).
+La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] pone a ese hombre en una *sunagōgē*, una asamblea: «*un hombre* khrusodaktulios, *con ropa resplandeciente*» (*Santiago* 2:2). Entra también [[Le-pauvre-qu-on-laisse-debout|un pobre]], con ropa sucia. Al primero le ofrecen un buen lugar. Al segundo le dicen que se quede de pie, o que se siente junto al escabel de los pies (*Santiago* 2:3).
 
 El versículo no dice «rico»: muestra el anillo y la ropa.
 

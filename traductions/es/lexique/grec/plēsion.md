@@ -21,7 +21,7 @@ En el *Cantar de los Cantares* es incluso una palabra de enamorados. Nueve veces
 
 ### La pregunta al revés
 
-Un hombre versado en la *Tōřāh* le pregunta a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «¿*Y quién es mi* plēsion?» (*Lucas* 10:29). Busca a quién se aplica el mandamiento. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cuenta la historia del herido al que dos caminantes esquivan y un tercero cura, y luego pregunta: «*¿Cuál de estos tres te parece que se hizo* plēsion *del que cayó en manos de los bandidos?*» (10:36). ==La palabra pasó del herido al que se detiene.==
+Un hombre versado en la *Tōřāh* le pregunta a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «¿*Y quién es mi* plēsion?» (*Lucas* 10:29). Busca a quién se aplica el mandamiento. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cuenta la historia del [[L-homme-blesse-sur-la-route-de-Yeriḥo|herido]] al que dos caminantes esquivan y [[Le-Samaritain-qui-s-arrete|un tercero]] cura, y luego pregunta: «*¿Cuál de estos tres te parece que se hizo* plēsion *del que cayó en manos de los bandidos?*» (10:36). ==La palabra pasó del herido al que se detiene.==
 
 ## Cómo lo sabemos
 

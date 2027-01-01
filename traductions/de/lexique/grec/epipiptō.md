@@ -8,7 +8,7 @@
 
 ### Sich auf jemanden stürzen
 
-Ein Vater sieht von weitem seinen Sohn zurückkommen. Er läuft los und „epepesen *ihm um den Hals*“ (*Lukas* 15:20), dann küsst er ihn. Das Verb (*epipiptō* / ἐπιπίπτω) verbindet *epi*, „auf“, und *piptō*, „fallen“. Die Kranken machen es mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ebenso: Er hatte viele geheilt, und alle, die litten, stürzten sich auf ihn, um ihn zu berühren (*Markus* 3:10).
+[[Le-pere-des-deux-fils|Ein Vater]] sieht von weitem [[Le-fils-qui-part-au-loin|seinen Sohn]] zurückkommen. Er läuft los und „epepesen *ihm um den Hals*“ (*Lukas* 15:20), dann küsst er ihn. Das Verb (*epipiptō* / ἐπιπίπτω) verbindet *epi*, „auf“, und *piptō*, „fallen“. Die Kranken machen es mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ebenso: Er hatte viele geheilt, und alle, die litten, stürzten sich auf ihn, um ihn zu berühren (*Markus* 3:10).
 
 Bei den griechischen Schriftstellern ist es auch das Verb für den Angriff, den Sturm, die Krankheit und den Kummer.
 

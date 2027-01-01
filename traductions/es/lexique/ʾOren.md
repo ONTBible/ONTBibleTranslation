@@ -14,7 +14,7 @@
 
 ## Un árbol en la lista
 
-La palabra se lee otra vez en la Biblia, para el árbol mismo. Un hombre quiere madera para fabricarse un dios: «*planta un ʾořèn, y la lluvia lo hace crecer*» (*Isaías* 44:14).
+La palabra se lee otra vez en la Biblia, para el árbol mismo. [[Le-menuisier-qui-fait-son-dieu|Un hombre]] quiere madera para fabricarse un dios: «*planta un ʾořèn, y la lluvia lo hace crecer*» (*Isaías* 44:14).
 
 El hombre que lleva este nombre es el tercer hijo de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], en la tribu de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:25). No se sabe nada de su vida.
 

@@ -14,7 +14,7 @@ Der (*trakhēlos* / τράχηλος) ist der ganze Hals, samt der Kehle. Man h�
 
 Drei Verse binden einen Mühlstein daran. Wer einen von diesen Kleinen zu Fall bringt, für den wäre es besser, „*dass ein Eselsmühlstein an seinen* trakhēlon *gehängt würde*“ (*Matthäus* 18:6). [[Kefaʾ|Kéfāʾ]] will nicht, dass man auf den der Jünger ein Joch legt, das „*weder unsere Väter noch wir*“ tragen konnten (*Apostelgeschichte* 15:10). [[Priskilla|Priska]] und [[Akulas]] dagegen haben den ihren für [[Shaʾul-de-Tarsos|Shāʾūl]] riskiert (*Römer* 16:4).
 
-Der Vater, der seinen Sohn zurückkommen sieht, „*lief, fiel ihm um den* trakhēlon *und küsste ihn*“ (*Lukas* 15:20). Dasselbe hatte [[ʿEsaw|ʿÉsāw]] bei seinem Bruder [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] getan: Er läuft, fällt ihm um den Hals und küsst ihn (*Genesis* 33:4).
+[[Le-pere-des-deux-fils|Der Vater]], der [[Le-fils-qui-part-au-loin|seinen Sohn]] zurückkommen sieht, „*lief, fiel ihm um den* trakhēlon *und küsste ihn*“ (*Lukas* 15:20). Dasselbe hatte [[ʿEsaw|ʿÉsāw]] bei seinem Bruder [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] getan: Er läuft, fällt ihm um den Hals und küsst ihn (*Genesis* 33:4).
 
 Das Hebräische sagt dort (*tsawwāʾř* / צַוָּאר | *trakhēlos* / τράχηλος). In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ist das an 19 von 31 verglichenen Stellen so. An acht weiteren gibt das Wort *ʿořèf* wieder, den Nacken, den man steif macht (*Deuteronomium* 10:16).
 

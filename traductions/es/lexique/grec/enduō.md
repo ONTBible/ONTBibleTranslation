@@ -10,7 +10,7 @@
 
 ### Meterse en la ropa
 
-El verbo (*enduō* / ἐνδύω) está hecho de *en*, «en», y de un verbo que quiere decir sumergirse, hundirse. En español, uno se pone la ropa encima. En griego, uno se mete dentro. La misma palabra sirve para la túnica y para la armadura, y también se puede «meter» a alguien en su ropa: «*Traigan pronto la mejor túnica y* endusate-*lo*», dice un padre al que le ha vuelto el hijo (*Lucas* 15:22).
+El verbo (*enduō* / ἐνδύω) está hecho de *en*, «en», y de un verbo que quiere decir sumergirse, hundirse. En español, uno se pone la ropa encima. En griego, uno se mete dentro. La misma palabra sirve para la túnica y para la armadura, y también se puede «meter» a alguien en su ropa: «*Traigan pronto la mejor túnica y* endusate-*lo*», dice [[Le-pere-des-deux-fils|un padre]] al que le ha vuelto [[Le-fils-qui-part-au-loin|el hijo]] (*Lucas* 15:22).
 
 La ropa puede decir el estado del que la lleva. Un rey, [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], está sentado «endusamenos *una vestidura real*» (*Hechos de los Apóstoles* 12:21). A un hombre poseído por *daimonia* se lo describe así: «*desde hacía mucho tiempo no* enedusato *ropa*» (*Lucas* 8:27).
 

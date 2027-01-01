@@ -11,7 +11,7 @@
 
 ## Der **Shém**
 
-(*Tappuaḥ* / תַּפֻּחַ). Der Name bedeutet „Apfel“ oder „Apfelbaum“. Das ist der Baum, von dem eine Frau im *Hohelied* sagt, dass seine Frucht ihrem Gaumen süß ist (*Hoheslied* 2:3).
+(*Tappuaḥ* / תַּפֻּחַ). Der Name bedeutet „Apfel“ oder „Apfelbaum“. Das ist der Baum, von dem [[La-Shulammit|eine Frau]] im *Hohelied* sagt, dass seine Frucht ihrem Gaumen süß ist (*Hoheslied* 2:3).
 
 ## Das Haus der Äpfel
 

@@ -10,7 +10,7 @@
 
 ### Getting into your clothes
 
-The verb (*enduō* / ἐνδύω) is made of *en*, “in”, and of a verb that means to plunge, to sink. In English you put a coat on, though you also get into your clothes. Greek starts from there: you go in. The same word serves for the tunic and for armour, and you can also “get” someone into his clothes: “*Quick, bring the finest robe and* endusate *him*”, says a father whose son has come back (*Luke* 15:22).
+The verb (*enduō* / ἐνδύω) is made of *en*, “in”, and of a verb that means to plunge, to sink. In English you put a coat on, though you also get into your clothes. Greek starts from there: you go in. The same word serves for the tunic and for armour, and you can also “get” someone into his clothes: “*Quick, bring the finest robe and* endusate *him*”, says [[Le-pere-des-deux-fils|a father]] whose [[Le-fils-qui-part-au-loin|son]] has come back (*Luke* 15:22).
 
 Clothing can tell the state of the one who wears it. A king, [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], sits “endusamenos *a royal robe*” (*Acts of the Apostles* 12:21). A man possessed by *daimonia* is described like this: “*for a long time he had not* enedusato *any clothing*” (*Luke* 8:27).
 

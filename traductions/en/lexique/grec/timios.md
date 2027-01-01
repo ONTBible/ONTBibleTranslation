@@ -18,7 +18,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, the word almost al
 
 ### Stones and wood
 
-In *Revelation*, five uses out of six speak of stones. They adorn the woman dressed in purple (*Revelation* 17:4). They also decorate the foundations of the city that comes down from the **shāmayim** (*Revelation* 21:19). The sixth speaks of a wood that is *timiōtatos*, “very precious”, in a merchants' cargo (*Revelation* 18:12).
+In *Revelation*, five uses out of six speak of stones. They adorn [[La-grande-prostituee|the woman dressed in purple]] (*Revelation* 17:4). They also decorate the foundations of [[L-epouse-de-l-agneau|the city]] that comes down from the **shāmayim** (*Revelation* 21:19). The sixth speaks of a wood that is *timiōtatos*, “very precious”, in a merchants' cargo (*Revelation* 18:12).
 
 ### A fruit, a man, a blood
 

@@ -11,7 +11,7 @@
 
 “*The sons of this age* gamousin *and* gamiskontai” (*Luke* 20:34). Two verbs for one marriage: the first means to marry, the second, (*gamiskō* / γαμίσκω), to be given in marriage. It is equivalent to *gamizō*, which is more frequent and which *Luke* uses in the very next verse.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is answering a question about a woman who has had seven husbands: whose wife will she be, at the resurrection? He begins by saying what people do in this age. Then he sets against it “*that age*”, the age of the resurrection, when people no longer marry (*Luke* 20:35).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is answering a question about [[La-femme-aux-sept-freres|a woman who has had seven husbands]]: whose wife will she be, at the resurrection? He begins by saying what people do in this age. Then he sets against it “*that age*”, the age of the resurrection, when people no longer marry (*Luke* 20:35).
 
 ## How we know this
 

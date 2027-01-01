@@ -20,7 +20,7 @@ Uno puede vestirse, y puede vestir a alguien. «*Estaba desnudo, y ustedes me* p
 
 ### Lo que uno lleva encima
 
-Doce de los veintitrés usos están en el *Apocalipsis*. Se ve allí una multitud con túnicas blancas (*Apocalipsis* 7:9), una mujer «peribeblēmenē *del sol*» (*Apocalipsis* 12:1).
+Doce de los veintitrés usos están en el *Apocalipsis*. Se ve allí una multitud con túnicas blancas (*Apocalipsis* 7:9), [[La-femme-vetue-du-soleil|una mujer]] «peribeblēmenē *del sol*» (*Apocalipsis* 12:1).
 
 ### Cubrir
 

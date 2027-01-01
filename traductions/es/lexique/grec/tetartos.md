@@ -21,7 +21,7 @@ La noche se dividía en turnos de guardia. Es «*en la* tetartē *guardia de la 
 
 ### Una serie que avanza
 
-Siete de los diez usos están en el Apocalipsis, donde las cosas vienen en orden: vivientes, sellos, trompetas, copas. El «tetarton *viviente es semejante a un águila que vuela*» (*Apocalipsis* 4:7). Con el sello del mismo número aparece un caballo verdoso. El que lo monta se llama la Muerte, y la morada de los muertos lo sigue. Se les da poder «*sobre el* tetarton *de la* **ʾèřèts**» (*Apocalipsis* 6:8). Esta vez, la palabra significa «la cuarta parte».
+Siete de los diez usos están en el Apocalipsis, donde las cosas vienen en orden: vivientes, sellos, trompetas, copas. El «tetarton *viviente es semejante a un águila que vuela*» (*Apocalipsis* 4:7). Con el sello del mismo número aparece un caballo verdoso. [[Le-cavalier-au-cheval-verdatre|El que lo monta]] se llama la Muerte, y la morada de los muertos lo sigue. Se les da poder «*sobre el* tetarton *de la* **ʾèřèts**» (*Apocalipsis* 6:8). Esta vez, la palabra significa «la cuarta parte».
 
 ## Cómo lo sabemos
 

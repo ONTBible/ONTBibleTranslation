@@ -21,7 +21,7 @@ Shimʿōn sagt nichts laut. Er denkt: „*Wenn dieser Mann ein **nāvīʾ** wär
 
 ## Eine Frage über zwei Schulden
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet auf das, was er nicht gesagt hat. „*Shimʿōn, ich habe dir etwas zu sagen*“ (*Lukas* 7:40). Zwei Menschen hatten bei einem Mann Schulden. Der eine schuldete fünfhundert Silberstücke, der andere fünfzig. Keiner konnte zahlen, und er hat beiden die Schuld erlassen. Wer wird ihn mehr lieben? „*Der, nehme ich an, dem er mehr erlassen hat*“, sagt Shimʿōn (*Lukas* 7:43). Das ist die richtige Antwort.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet auf das, was er nicht gesagt hat. „*Shimʿōn, ich habe dir etwas zu sagen*“ (*Lukas* 7:40). Zwei Menschen hatten bei [[Le-preteur-aux-deux-debiteurs|einem Mann]] Schulden. [[Le-debiteur-de-cinq-cents-deniers|Der eine]] schuldete fünfhundert Silberstücke, [[Le-debiteur-de-cinquante-deniers|der andere]] fünfzig. Keiner konnte zahlen, und er hat beiden die Schuld erlassen. Wer wird ihn mehr lieben? „*Der, nehme ich an, dem er mehr erlassen hat*“, sagt Shimʿōn (*Lukas* 7:43). Das ist die richtige Antwort.
 
 Dann vergleicht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Shimʿōn hat kein Wasser für seine Füße gegeben, sie hat sie mit ihren Tränen benetzt. Er hat ihn nicht geküsst, sie hat nicht aufgehört, es zu tun. Er hat ihm kein Öl auf den Kopf gegossen, sie hat Duftöl auf seine Füße gegeben (*Lukas* 7:44-46). Was Shimʿōn darüber dachte, erfährt man nicht.
 

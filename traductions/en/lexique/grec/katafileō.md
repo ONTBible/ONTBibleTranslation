@@ -8,7 +8,7 @@
 
 ### The kiss that is given
 
-A son is coming home, still far off. His father sees him, runs, “*threw himself on his neck and* katefilēsen *him*” (*Luke* 15:20). The verb (*katafileō* / καταφιλέω) is built on *fileō*, “to love, to give a kiss”. It is sometimes understood as “to kiss tenderly”. A woman in tears “katefilei *his feet*” (*Luke* 7:38), and the elders of [[Efesos]] do the same on the neck of [[Shaʾul-de-Tarsos|Shāʾūl]], who is leaving them (*Acts of the Apostles* 20:37).
+[[Le-fils-qui-part-au-loin|A son]] is coming home, still far off. [[Le-pere-des-deux-fils|His father]] sees him, runs, “*threw himself on his neck and* katefilēsen *him*” (*Luke* 15:20). The verb (*katafileō* / καταφιλέω) is built on *fileō*, “to love, to give a kiss”. It is sometimes understood as “to kiss tenderly”. A woman in tears “katefilei *his feet*” (*Luke* 7:38), and the elders of [[Efesos]] do the same on the neck of [[Shaʾul-de-Tarsos|Shāʾūl]], who is leaving them (*Acts of the Apostles* 20:37).
 
 It is also the kiss of [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]. He had announced: “*the one I kiss*”, with *fileō*. Then “*he* katefilēsen *him*” (*Matthew* 26:49). ==The agreed signal has the simple verb, the act has the strong one.==
 

@@ -21,7 +21,7 @@ The Hebrew Bible gives this **shém** to ==many men==: gatekeepers, [[Lewi|Ləwi
 
 He speaks ==in the second year of [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]==, in the eighth month, two months after [[Ḥaggai|Ḥaggay]], so that the house of **YHWH** may be rebuilt (*Zechariah* 1:1; *Ezra* 5:1). The two are named together, and the work moves forward ==by the word of [[Ḥaggai|Ḥaggay]] and ZəkhařYāh== (*Ezra* 6:14).
 
-His first words call for a return: “*come back to me, and I will come back to you*” (*Zechariah* 1:3). Then come ==visions of the night==: “*I saw this night*” — a man on horseback among the myrtles, horns, blacksmiths, a man with a measuring line who wants to measure [[Yerushalayim|Yəřūshālayim]] (*Zechariah* 1-2). And each time someone explains them to him: ==the **malʾākh** who speaks in me== (*Zechariah* 1:9).
+His first words call for a return: “*come back to me, and I will come back to you*” (*Zechariah* 1:3). Then come ==visions of the night==: “*I saw this night*” — a man on horseback among the myrtles, horns, blacksmiths, [[L-homme-au-cordeau|a man with a measuring line]] who wants to measure [[Yerushalayim|Yəřūshālayim]] (*Zechariah* 1-2). And each time someone explains them to him: ==the **malʾākh** who speaks in me== (*Zechariah* 1:9).
 
 He sees the **kohén gādōl** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] standing before the **malʾākh** of **YHWH**, with soiled clothes, ==and **ha-sātān** standing at his right to accuse him== (*Zechariah* 3:1). His clothes are taken off him, and he is given clean ones.
 

@@ -18,7 +18,7 @@ He is the first of whom the text says that he takes ==two **nāshīm**== (*Genes
 
 And what follows does speak. The first song of the corpus, the **ʾĀdām** had said it before his **ʾishshāh**: bone of my bones (*Genesis* 2:23). This one too is addressed to **nāshīm**, and here is what he sings (*Genesis* 4:23-24):
 
-> “*For I have killed* [[L-homme-tue-par-Lamekh|an]] **ʾīsh** *for my wound, and a young man for my bruise.*”
+> “*For I have killed* [[L-homme-tue-par-Lamekh|an]] **ʾīsh** *for my wound, and* [[Le-jeune-homme-tue-par-Lamekh|a young man]] *for my bruise.*”
 > “*For [[Qayin]] will be avenged seven times, and ==Lèmèkh== seventy-seven times.*”
 
 We have to measure what he is doing there. **YHWH** had placed a sign on his ancestor — a ==protection==, so that whoever found him would not strike him, and the sevenfold vengeance was its guarantee (*Genesis* 4:15). It was an act of **YHWH**, received by a banished man who had asked for nothing.

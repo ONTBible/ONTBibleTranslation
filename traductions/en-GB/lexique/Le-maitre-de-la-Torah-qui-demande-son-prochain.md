@@ -10,7 +10,7 @@ He stands up to put [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] to the test: “*Teacher,
 
 He wants to show that he is in the right. He asks: “*And who is my neighbour?*” (*Luke* 10:29).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells a story. On the road from [[Yerushalayim|Yəřūshālayim]] to [[Yeriḥo|Yəřīḥō]], robbers leave a man half dead. A **kohén** passes by, then a man of [[Lewi|Léwī]]. They see him and keep going. A man of [[Shomron|Shoməřōn]] stops, takes care of him and pays for him. Now, the people from there and the [[Ioudaioi|Yəhūdīm]] did not mix with each other (*John* 4:9).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells a story. On the road from [[Yerushalayim|Yəřūshālayim]] to [[Yeriḥo|Yəřīḥō]], robbers leave [[L-homme-blesse-sur-la-route-de-Yeriḥo|a man]] half dead. A **kohén** [[Le-kohen-qui-passe-de-l-autre-cote|passes by]], then [[Le-Lewi-qui-passe-de-l-autre-cote|a man]] of [[Lewi|Léwī]]. They see him and keep going. [[Le-Samaritain-qui-s-arrete|A man]] of [[Shomron|Shoməřōn]] stops, takes care of him and pays for him. Now, the people from there and the [[Ioudaioi|Yəhūdīm]] did not mix with each other (*John* 4:9).
 
 ## He gives the answer himself
 

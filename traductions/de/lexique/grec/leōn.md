@@ -14,7 +14,7 @@ Er brüllt, er streift umher, er sucht, wen er verschlingen kann. So malt der er
 
 ### Der Löwe von Yəhūdāh
 
-Ein Ältester verkündet den Sieg des „leōn *aus dem Stamm* [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]“ (*Offenbarung* 5:5). Der nächste Vers zeigt ein Lamm, das dasteht. Der Titel erinnert an das Wort von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] an seinen Sohn: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] ist „*ein Löwenjunges*“ (*Genesis* 49:9).
+[[L-ancien-qui-explique-la-vision|Ein Ältester]] verkündet den Sieg des „leōn *aus dem Stamm* [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]“ (*Offenbarung* 5:5). Der nächste Vers zeigt ein Lamm, das dasteht. Der Titel erinnert an das Wort von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] an seinen Sohn: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] ist „*ein Löwenjunges*“ (*Genesis* 49:9).
 
 Im Hebräischen steht in diesem Vers (*ʾařyéh* / אַרְיֵה | *leōn* / λέων). In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht dieses Wort oder seine Kurzform an 59 von 77 verglichenen Stellen hinter *leōn*. ==Das Hebräische hat mehrere Namen für den Löwen==: *kəfīř*, 13-mal, bekommt dasselbe griechische Wort.
 

@@ -9,11 +9,11 @@
 
 ## Was das Wort sagt
 
-Ein Mann wirft den (*sporos* / σπόρος) auf die Erde. Dann schläft er und steht auf, Nacht und Tag, „*und der* sporos *keimt und wächst in die Höhe, er weiß nicht wie*“ (*Markus* 4:27). So beschreibt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Königsherrschaft von **ʾĔlohīm**.
+[[L-homme-qui-seme-et-qui-dort|Ein Mann]] wirft den (*sporos* / σπόρος) auf die Erde. Dann schläft er und steht auf, Nacht und Tag, „*und der* sporos *keimt und wächst in die Höhe, er weiß nicht wie*“ (*Markus* 4:27). So beschreibt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Königsherrschaft von **ʾĔlohīm**.
 
 Das Wort kommt von *speirō*, „säen“. Zuerst meinte es die Aussaat, die Handbewegung und die Jahreszeit. Dann meinte es ==das, was man sät==: das Korn in der Hand. Diesen Sinn hat es hier.
 
-In der Geschichte vom Sämann passt die Erklärung in eine Zeile: „*Der* sporos *ist der* **dāvāř** von **ʾĔlohīm**“ (*Lukas* 8:11).
+In der Geschichte vom [[Le-semeur|Sämann]] passt die Erklärung in eine Zeile: „*Der* sporos *ist der* **dāvāř** von **ʾĔlohīm**“ (*Lukas* 8:11).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] gebraucht das Wort, als er von einer Sammlung spricht. Der, der „*dem Säenden* sporon *gibt und Brot zu essen*“, wird auch „*euren* sporon“ geben und vermehren (*2. Korinther* 9:10). Beim zweiten Mal ist das Korn das, was man den Armen gibt.
 

@@ -21,14 +21,14 @@
 
 ## מקום שהיו מראים
 
-במאה הרביעית כותב אוסביוס שמראים את המקום, ושאחים עדיין באים לטבול בו. מאתיים שנה אחר כך, מפת פסיפס במידבא נושאת את השם *Bēthabara* ליד הנהר, בצד המערבי.
+במאה הרביעית כותב אוסביוס שמראים את המקום, ושאחים עדיין באים לטבול בו. מאתיים שנה אחר כך, מפת פסיפס ב[[Medevaʾ|מידבא]] נושאת את השם *Bēthabara* ליד הנהר, בצד המערבי.
 
 ## מניין אנחנו יודעים
 
 - [המהדורה *SBL Greek New Testament*](https://sblgnt.com/), 2010, *יוחנן* 1:28 – בנוסח היווני כתוב *Bēthania*, בית עניה.
 - [הערך "Bethabara", *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/bethabara.html): פירוש השם, תפקידו של אוריגנס, וכתבי היד העתיקים שכתוב בהם בית עניה.
 - אוסביוס מקיסריה, [*Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), המאה הרביעית, בערך *Bēthaabara*: המקום שמראים, ומי שטובלים בו.
-- [הערך "Al-Maghtas", ויקיפדיה באנגלית](https://en.wikipedia.org/wiki/Al-Maghtas): ההצעה של אוריגנס ומפת מידבא.
+- [הערך "Al-Maghtas", ויקיפדיה באנגלית](https://en.wikipedia.org/wiki/Al-Maghtas): ההצעה של אוריגנס ומפת [[Medevaʾ|מידבא]].
 
 ## Source
 

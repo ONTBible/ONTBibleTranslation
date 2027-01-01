@@ -15,7 +15,7 @@
 
 Trōas is a port, on the west coast of Asia Minor, present-day Turkey. Across from it, on the other side of the sea, [[Makedonia]] begins.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] arrives there without knowing where to go next. At night, he sees a man from [[Makedonia]], standing, who pleads with him: “*Cross over to [[Makedonia]], come and help us*” (*Acts of the Apostles* 16:9). They take a boat at once.
+[[Shaʾul-de-Tarsos|Shāʾūl]] arrives there without knowing where to go next. At night, he sees [[Le-Makedon-vu-en-vision|a man]] from [[Makedonia]], standing, who pleads with him: “*Cross over to [[Makedonia]], come and help us*” (*Acts of the Apostles* 16:9). They take a boat at once.
 
 ## The third-story window
 

@@ -15,7 +15,7 @@
 
 [[Dawid|Dāwid]] cannot go on fleeing from [[Shaʾul-fils-de-Qish|Shāʾūl]]. With six hundred men, he goes over to the enemy and takes shelter in [[Gat|Gath]], a city of the [[Pelishtim|Pəlishtīm]]. Its **mèlèkh** is “[[ʾAkhish|ʾĀkhīsh]]*, son of Māʿōkh*” (*1 Samuel* 27:2).
 
-Years later, two slaves of [[Shimʿi-fils-de-Geraʾ|Shimʿī]] also run away to [[Gat|Gath]]. The text then speaks of [[ʾAkhish|ʾĀkhīsh]], “*son of Maʿăkhāh*” (*1 Kings* 2:39). The two names are alike. It is probably the same father, written differently, but nothing confirms it.
+Years later, [[Les-deux-esclaves-de-Shimʿi|two slaves]] of [[Shimʿi-fils-de-Geraʾ|Shimʿī]] also run away to [[Gat|Gath]]. The text then speaks of [[ʾAkhish|ʾĀkhīsh]], “*son of Maʿăkhāh*” (*1 Kings* 2:39). The two names are alike. It is probably the same father, written differently, but nothing confirms it.
 
 ## See also
 

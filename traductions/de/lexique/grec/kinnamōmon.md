@@ -12,7 +12,7 @@ Ein duftendes Gewürz: (*kinnamōmon* / κιννάμωμον), der Zimt. Ein Wö
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt *kinnamōmon* in den Garten des Hohelieds (*Hoheslied* 4:14).
 
-In der *Offenbarung* steht das Wort in einer langen Liste, der Fracht, die der großen Stadt niemand mehr abkauft, und eröffnet dort einen neuen Abschnitt: „*und* kinnamōmon *und Amomum und Räucherwerk und Myrrhe*“ (*Offenbarung* 18:13). Am Ende der Liste stehen menschliche **nèfèsh**.
+In der *Offenbarung* steht das Wort in einer langen Liste, der Fracht, die [[La-grande-prostituee|der großen Stadt]] niemand mehr abkauft, und eröffnet dort einen neuen Abschnitt: „*und* kinnamōmon *und Amomum und Räucherwerk und Myrrhe*“ (*Offenbarung* 18:13). Am Ende der Liste stehen menschliche **nèfèsh**.
 
 ## Woher wir das wissen
 

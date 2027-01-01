@@ -8,7 +8,7 @@
 
 Una ola que el viento levanta y abate: el que pide dudando «eoiken *a una ola del mar*» (*Santiago* 1:6). El verbo (*eoika* / ἔοικα) significa «parecerse a». Tiene la forma de un pasado, pero habla del presente: el parecido está ahí, a la vista.
 
-La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] es la única que lo emplea, dos veces, y las dos para ==hacer ver un defecto con una imagen==. La segunda es un espejo. El que escucha la palabra sin ponerla en práctica «eoiken *a un hombre que observa en un espejo el rostro de su nacimiento*» (*Santiago* 1:23). Se miró, se fue, «*y enseguida olvidó cómo era*» (*Santiago* 1:24).
+La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] es la única que lo emplea, dos veces, y las dos para ==hacer ver un defecto con una imagen==. La segunda es un espejo. El que escucha la palabra sin ponerla en práctica «eoiken *a* [[L-homme-au-miroir|un hombre]] *que observa en un espejo el rostro de su nacimiento*» (*Santiago* 1:23). Se miró, se fue, «*y enseguida olvidó cómo era*» (*Santiago* 1:24).
 
 ## Cómo lo sabemos
 

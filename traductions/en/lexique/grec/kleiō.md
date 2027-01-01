@@ -6,7 +6,7 @@
 
 ## What the word says
 
-A door pushed to, a bar put in place: (*kleiō* / κλείω) is to shut. It is midnight, a man is asking for bread, and his friend answers from inside: “*the door is already* kekleistai” (*Luke* 11:7).
+A door pushed to, a bar put in place: (*kleiō* / κλείω) is to shut. It is midnight, [[L-ami-qui-demande-trois-pains|a man]] is asking for bread, and [[L-ami-deja-couche|his friend]] answers from inside: “*the door is already* kekleistai” (*Luke* 11:7).
 
 ### The door
 

@@ -17,7 +17,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, 22 of the 30 uses 
 
 ### To warn
 
-A rich man, in torment, thinks of his five brothers. He asks for someone to go to them “*so that he may* diamarturētai *them, and they too will not come into this place of torment*” (*Luke* 16:28).
+[[Le-riche-a-la-porte-d-ʾElʿazar|A rich man]], in torment, thinks of his five brothers. He asks for someone to go to them “*so that he may* diamarturētai *them, and they too will not come into this place of torment*” (*Luke* 16:28).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] is warned in his turn: from town to town, the **Řūaḥ ha-Qodèsh** *diamarturetai* that chains are waiting for him (*Acts of the Apostles* 20:23).
 

@@ -15,7 +15,7 @@ En sus tres usos de aquí la sigue *ean*, que deja la cosa abierta: «todas las 
 
 Dos están en torno a la copa. «*Hagan esto,* hosakis *beban, en memoria de mí*» (*1 Corintios* 11:25). Y luego: «hosakis *comen este pan y beben la copa, proclaman la muerte del Señor, hasta que venga*» (*1 Corintios* 11:26). Ningún ritmo queda fijado en esas dos frases.
 
-El tercero habla de dos testigos. Tienen el poder de golpear la **ʾèřèts** con toda plaga «hosakis *quieran*» (*Apocalipsis* 11:6).
+El tercero habla de [[Les-deux-temoins-de-la-vision|dos testigos]]. Tienen el poder de golpear la **ʾèřèts** con toda plaga «hosakis *quieran*» (*Apocalipsis* 11:6).
 
 ## Cómo lo sabemos
 

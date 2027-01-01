@@ -10,7 +10,7 @@
 
 The grain is in the ground, a shoot comes out. That is (*blastanō* / βλαστάνω): to bud, to sprout. The Greek poets also said it of a child being born, and of the island of [[Rodos]] rising out of the sea.
 
-In a parable, a man has scattered seed. He sleeps, he gets up, night and day, “*and the seed* blasta *and grows tall, he himself does not know how*” (*Mark* 4:27).
+In a parable, [[L-homme-qui-seme-et-qui-dort|a man]] has scattered seed. He sleeps, he gets up, night and day, “*and the seed* blasta *and grows tall, he himself does not know how*” (*Mark* 4:27).
 
 The verb also has an active meaning, a later one: to make something grow. After the prayer of [[ʾEliyyahu|ʾÉliYYāhū]], “*the* **shāmayim** *gave rain and the* **ʾèřèts** eblastēsen *its fruit*” (*James* 5:18). This time, it is the earth that produces.
 

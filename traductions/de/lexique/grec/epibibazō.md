@@ -8,7 +8,7 @@
 
 Manche steigen allein auf, anderen hilft man hinauf. (*epibibazō* / ἐπιβιβάζω) heißt jemanden auf ein Tier setzen. Die Handlung kommt von einem anderen.
 
-Ein Mann aus [[Shomron|Shoməřōn]] findet einen Mann, den Räuber halb tot liegen gelassen haben. Er verbindet seine Wunden, „*dann* epibibasas *er ihn auf sein eigenes Tier, brachte ihn in eine Herberge und sorgte für ihn*“ (*Lukas* 10:34).
+[[Le-Samaritain-qui-s-arrete|Ein Mann]] aus [[Shomron|Shoməřōn]] findet [[L-homme-blesse-sur-la-route-de-Yeriḥo|einen Mann]], den Räuber halb tot liegen gelassen haben. Er verbindet seine Wunden, „*dann* epibibasas *er ihn auf sein eigenes Tier, brachte ihn in eine Herberge und sorgte für ihn*“ (*Lukas* 10:34).
 
 Jünger werfen ihre Kleider auf ein Eselsfohlen „*und* epebibasan [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *darauf*“ (*Lukas* 19:35).
 

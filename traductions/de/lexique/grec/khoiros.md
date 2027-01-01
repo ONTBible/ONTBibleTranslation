@@ -22,7 +22,7 @@ Die unreinen **řūaḥ** bitten darum, in sie hineinfahren zu dürfen. Er erlau
 
 ### Ganz unten
 
-In einem Gleichnis hat ein Sohn alles ausgegeben, und eine Hungersnot kommt. Ein Mann aus der Gegend schickt ihn „*auf seine Felder,* khoirous *zu hüten*“ (*Lukas* 15:15). Er würde sich gern den Bauch mit den Schoten füllen, die die Tiere fressen, „*und niemand gab ihm etwas*“ (15:16).
+In einem Gleichnis hat [[Le-fils-qui-part-au-loin|ein Sohn]] alles ausgegeben, und eine Hungersnot kommt. [[Le-citoyen-du-pays-lointain|Ein Mann aus der Gegend]] schickt ihn „*auf seine Felder,* khoirous *zu hüten*“ (*Lukas* 15:15). Er würde sich gern den Bauch mit den Schoten füllen, die die Tiere fressen, „*und niemand gab ihm etwas*“ (15:16).
 
 Ein Wort stellt diese Tiere auch neben die Hunde: „*Werft eure Perlen nicht vor die* khoirōn“ (*Matthäus* 7:6). Sie würden sie zertrampeln.
 

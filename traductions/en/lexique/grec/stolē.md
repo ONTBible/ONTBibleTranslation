@@ -12,7 +12,7 @@ You equip an army, you equip a person: the (*stolē* / στολή) is first of a
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the word stands for (*bègèd* / בֶּגֶד | *stolē* / στολή), the usual Hebrew word for a garment, in 37 of the 53 uses compared.
 
-Here, the garment tells a person's rank. Some scribes “*like to walk around in* stolais” and to be greeted in the public squares (*Mark* 12:38). For the son who has come back, the father gives the order: “*Quick, bring a* stolēn, *the first one, and dress him*” (*Luke* 15:22).
+Here, the garment tells a person's rank. Some scribes “*like to walk around in* stolais” and to be greeted in the public squares (*Mark* 12:38). For [[Le-fils-qui-part-au-loin|the son who has come back]], [[Le-pere-des-deux-fils|the father]] gives the order: “*Quick, bring a* stolēn, *the first one, and dress him*” (*Luke* 15:22).
 
 Five of the nine uses are in *Revelation*, where the *stolai* are white, or else washed. A crowd that no one can count is wearing them. These people have whitened them “*in the blood of the lamb*” (*Revelation* 7:14).
 

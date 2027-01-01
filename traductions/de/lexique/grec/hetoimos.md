@@ -11,7 +11,7 @@
 
 ### Der Tisch ist gedeckt
 
-Die Stiere sind geschlachtet, das Essen wartet. Ein König lässt seine Gäste zur Hochzeit seines Sohnes holen: „*Alles ist* hetoima, *kommt*“ (*Matthäus* 22:4). (*Hetoimos* / ἕτοιμος) ist, was da ist, griffbereit, und was man sofort benutzen kann. Im Griechischen heißt so ein Essen, aber auch Bargeld.
+Die Stiere sind geschlachtet, das Essen wartet. [[Le-roi-des-noces|Ein König]] lässt seine Gäste zur Hochzeit [[Le-fils-du-roi-des-noces|seines Sohnes]] holen: „*Alles ist* hetoima, *kommt*“ (*Matthäus* 22:4). (*Hetoimos* / ἕτοιμος) ist, was da ist, griffbereit, und was man sofort benutzen kann. Im Griechischen heißt so ein Essen, aber auch Bargeld.
 
 Etwas, das *hetoimos* ist, muss noch nicht fertig sein. Der obere Raum ist „*groß, ausgestattet*, hetoimon“ (*Markus* 14:15), und die Jünger müssen dort die *Pèsaḥ* erst noch vorbereiten.
 

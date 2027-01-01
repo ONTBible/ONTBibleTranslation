@@ -10,9 +10,9 @@
 
 *Safēs*, in Greek, is what is clear and distinct. The verb (*diasafeō* / διασαφέω) makes a thing clear for someone else. This can be done in two ways, and *Matthew* uses the word once for each.
 
-You can shed light on an obscure saying. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has left the crowd and gone back into the house. His disciples come up to him: “Diasafēson *for us the parable of the weeds in the field*” (*Matthew* 13:36). Then he goes back over the image point by point: the sower, the field, the seed.
+You can shed light on an obscure saying. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has left the crowd and gone back into the house. His disciples come up to him: “Diasafēson *for us the parable of the weeds in the field*” (*Matthew* 13:36). Then he goes back over the image point by point: [[Le-maitre-du-champ-aux-ivraies|the sower]], the field, the seed.
 
-You can also lay out facts that the other person does not know. A slave who has just been released from an enormous debt has a fellow slave, who owed him far less, thrown into prison. The others saw it, they are deeply saddened by it, and “*they came and* diesafēsan *to their lord everything that had happened*” (*Matthew* 18:31). Nothing was obscure this time. Someone simply had to tell it in full.
+You can also lay out facts that the other person does not know. [[Le-serviteur-sans-pitie|A slave]] who has just been released from an enormous debt has [[Le-compagnon-qui-doit-cent-deniers|a fellow slave]], who owed him far less, thrown into prison. The others saw it, they are deeply saddened by it, and “*they came and* diesafēsan *to their lord everything that had happened*” (*Matthew* 18:31). Nothing was obscure this time. Someone simply had to tell it in full.
 
 ## How we know this
 

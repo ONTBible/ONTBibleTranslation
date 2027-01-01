@@ -11,7 +11,7 @@
 
 ### Mil en bloque
 
-Un rey tiene diez mil hombres, y el otro rey viene con veinte mil. Primero se sienta, y se pregunta si puede hacerle frente (*Lucas* 14:31). El griego dice «diez *khiliades*»: la (*khilias* / χιλιάς) es ==un paquete de mil==, un sustantivo, como cuando decimos «un millar». El adjetivo *khilioi*, en cambio, se pega a la cosa contada.
+[[Le-roi-qui-compte-ses-soldats|Un rey]] tiene diez mil hombres, y [[L-autre-roi-aux-vingt-mille-hommes|el otro rey]] viene con veinte mil. Primero se sienta, y se pregunta si puede hacerle frente (*Lucas* 14:31). El griego dice «diez *khiliades*»: la (*khilias* / χιλιάς) es ==un paquete de mil==, un sustantivo, como cuando decimos «un millar». El adjetivo *khilioi*, en cambio, se pega a la cosa contada.
 
 ### El *ʾèlèf*, un número y un clan
 

@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann pflanzt einen Weinberg, zieht einen Zaun darum „*und hob darin eine* lēnon *aus*“ (*Matthäus* 21:33). Die (*lēnos* / ληνός) ist die Kelter, das Becken, in dem man die Trauben mit den Füßen stampft. Im Griechischen ist sie zuerst eine Form: alles, was hohl ist wie ein Trog, die Viehtränke, der Backtrog, sogar der Sarg.
+[[Le-maitre-de-la-vigne-louee|Ein Mann]] pflanzt einen Weinberg, zieht einen Zaun darum „*und hob darin eine* lēnon *aus*“ (*Matthäus* 21:33). Die (*lēnos* / ληνός) ist die Kelter, das Becken, in dem man die Trauben mit den Füßen stampft. Im Griechischen ist sie zuerst eine Form: alles, was hohl ist wie ein Trog, die Viehtränke, der Backtrog, sogar der Sarg.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ließen sich nur fünf Stellen vergleichen. Viermal steht im Hebräischen (*yèqèv* / יֶקֶב | *lēnos* / ληνός). Das ist wenig, aber es ist auch das Wort aus dem Weinberg von *Jesaja* 5:2, wo der Winzer einen *yèqèv* aushaut.
 

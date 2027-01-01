@@ -23,7 +23,7 @@ Im Plural kann es auch „einander“ bedeuten. Frauen gehen zum Grab und fragen
 
 ### In sich, für sich
 
-Manche Wendungen kennen wir noch. Der Sohn, der in die Ferne gezogen ist, hat Hunger, und als er „*zu* heauton *kam*“ (*Lukas* 15:17), denkt er an das Brot im Haus seines Vaters. In [[Rome|Rōmē]] darf [[Shaʾul-de-Tarsos|Shāʾūl]] „kath' heauton“ wohnen, für sich, mit einem Soldaten, der ihn bewacht (*Apostelgeschichte* 28:16).
+Manche Wendungen kennen wir noch. [[Le-fils-qui-part-au-loin|Der Sohn]], der in die Ferne gezogen ist, hat Hunger, und als er „*zu* heauton *kam*“ (*Lukas* 15:17), denkt er an das Brot im Haus seines Vaters. In [[Rome|Rōmē]] darf [[Shaʾul-de-Tarsos|Shāʾūl]] „kath' heauton“ wohnen, für sich, mit einem Soldaten, der ihn bewacht (*Apostelgeschichte* 28:16).
 
 Vor [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] am Kreuz spotten die Oberhäupter der **kohănīm**: „*Andere hat er gerettet,* heauton *kann er nicht retten*“ (*Markus* 15:31). Der Spott steckt in diesem Wort, das den „anderen“ gegenübersteht. Auch der Philipperbrief stellt es vor das Verb, wenn er vom Gesalbten spricht: „heauton *hat er leer gemacht*“ (*Philipper* 2:7).
 

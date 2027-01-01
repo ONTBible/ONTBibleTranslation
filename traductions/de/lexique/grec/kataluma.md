@@ -12,7 +12,7 @@ Ein Reisender hält an und bindet seine Tiere los. Vom Verb *kataluō*, „losbi
 
 Zweimal ist es ein Raum in einem Haus. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lässt den Hausherrn fragen: „*Wo ist der* kataluma, *in dem ich mit meinen Jüngern das Pessach essen werde?*“ (*Lukas* 22:11). In *Markus* 14:14 steht dieselbe Frage. In beiden Erzählungen wird man ihnen einen großen Raum im oberen Stock zeigen.
 
-Das dritte Mal geht es um die Geburt. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] legt das Kind in eine Futterkrippe, „*weil im* kataluma *kein Platz für sie war*“ (*Lukas* 2:7). Gewöhnlich übersetzt man „Herberge“. Das ist möglich. Aber ==das Wort kann auch den Raum für die Gäste meinen==, und für die Herberge des Verletzten nimmt *Lukas* 10:34 ein anderes Wort, *pandokheion*.
+Das dritte Mal geht es um die Geburt. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] legt das Kind in eine Futterkrippe, „*weil im* kataluma *kein Platz für sie war*“ (*Lukas* 2:7). Gewöhnlich übersetzt man „Herberge“. Das ist möglich. Aber ==das Wort kann auch den Raum für die Gäste meinen==, und für die Herberge [[L-homme-blesse-sur-la-route-de-Yeriḥo|des Verletzten]] nimmt *Lukas* 10:34 ein anderes Wort, *pandokheion*.
 
 ## Woher wir das wissen
 

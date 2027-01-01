@@ -16,7 +16,7 @@ Unos **kohănīm** y unos [[Lewi|Ləwiyyim]] llegan de [[Yerushalayim|Yəřūsh�
 
 ### Pedir un favor
 
-Un invitado ya no quiere ir al banquete. Ha comprado un campo, tiene que ir a verlo: «*te* erōtō, *dame por disculpado*» (*Lucas* 14:18). Ahí no hace ninguna pregunta. Ruega que le concedan algo.
+[[L-invite-qui-a-achete-un-champ|Un invitado]] ya no quiere ir al banquete. Ha comprado un campo, tiene que ir a verlo: «*te* erōtō, *dame por disculpado*» (*Lucas* 14:18). Ahí no hace ninguna pregunta. Ruega que le concedan algo.
 
 Este segundo uso es más tardío en griego. El verbo se junta ahí con *aiteō*, «pedir para obtener». El español separa los dos gestos: se pregunta la hora, se pide ayuda. El griego puede decirlos con un solo verbo.
 
@@ -24,7 +24,7 @@ Este segundo uso es más tardío en griego. El verbo se junta ahí con *aiteō*,
 
 La Septuaginta, la traducción griega de la Biblia hebrea, pone *erōtaō* para (*shāʾal* / שָׁאַל | *erōtaō* / ἐρωτάω) 45 de las 46 veces. Ahora bien, ==*shāʾal* ya dice las dos cosas: interrogar y reclamar.== Por eso se ha planteado si el segundo sentido venía del hebreo. Abbott-Smith piensa que no: el griego de esa época llegaba a él por sí solo.
 
-«*Pidan el* **shālōm** *de* [[Yerushalayim|Yəřūshālayim]]», dice el salmo con *shāʾal* (*Salmos* 122:6). La Septuaginta pone *erōtaō*. Un giro cercano se lee en la parábola del rey demasiado débil para combatir: envía mensajeros y «erōta *lo que lleva al* **shālōm**» (*Lucas* 14:32).
+«*Pidan el* **shālōm** *de* [[Yerushalayim|Yəřūshālayim]]», dice el salmo con *shāʾal* (*Salmos* 122:6). La Septuaginta pone *erōtaō*. Un giro cercano se lee en la parábola del [[Le-roi-qui-compte-ses-soldats|rey demasiado débil]] para combatir: envía mensajeros y «erōta *lo que lleva al* **shālōm**» (*Lucas* 14:32).
 
 ### Cuando los dos verbos se cruzan
 

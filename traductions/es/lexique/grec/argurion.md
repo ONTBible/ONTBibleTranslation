@@ -13,7 +13,7 @@
 
 ### El metal, la suma, la moneda
 
-«*Escondió el* argurion *de su señor*» (*Mateo* 25:18): aquí es una suma confiada a un servidor. «*No tengo ni* argurion *ni oro*», le dice [[Kefaʾ|Kéfāʾ]] al cojo (*Hechos de los Apóstoles* 3:6): esta vez se puede entender el metal o las monedas. (*argurion* / ἀργύριον) dice las dos cosas, como «plata» en buena parte de América. En plural, son monedas de plata.
+«*Escondió el* argurion *de su señor*» (*Mateo* 25:18): aquí es una suma confiada a [[Le-serviteur-qui-enterre-son-talent|un servidor]]. «*No tengo ni* argurion *ni oro*», le dice [[Kefaʾ|Kéfāʾ]] al cojo (*Hechos de los Apóstoles* 3:6): esta vez se puede entender el metal o las monedas. (*argurion* / ἀργύριον) dice las dos cosas, como «plata» en buena parte de América. En plural, son monedas de plata.
 
 ### El *kèsèf* que se pesa
 

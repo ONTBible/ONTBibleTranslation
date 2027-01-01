@@ -17,7 +17,7 @@ In der Nacht, in der man [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verhört, sitzt [[Ke
 
 ### Draußen, davor
 
-Ein Armer namens [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] „*war vor seinen* pulōna *hingeworfen worden, bedeckt mit Geschwüren*“ (*Lukas* 16:20). Das Haus gehört einem Reichen, der jeden Tag feiert.
+Ein Armer namens [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] „*war vor seinen* pulōna *hingeworfen worden, bedeckt mit Geschwüren*“ (*Lukas* 16:20). Das Haus gehört [[Le-riche-a-la-porte-d-ʾElʿazar|einem Reichen]], der jeden Tag feiert.
 
 An anderer Stelle klopft [[Kefaʾ|Kéfāʾ]] „*an die Tür des* pulōnos“, und die Dienerin [[Rode|Rodē]] kommt, um zu horchen (*Apostelgeschichte* 12:13). Sie erkennt seine Stimme. Vor Freude läuft sie wieder hinein, um es zu melden, und lässt ihn draußen stehen.
 
@@ -25,7 +25,7 @@ An anderer Stelle klopft [[Kefaʾ|Kéfāʾ]] „*an die Tür des* pulōnos“, u
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bietet nur sieben verglichene Stellen. An fünf davon hat das Hebräische (*shaʿař* / שַׁעַר | *pulōn* / πυλών), das Tor. In *Ezechiel* 40 ist es das Tor eines heiligen Bezirks mit seiner Vorhalle.
 
-Elf von achtzehn Stellen stehen in der Offenbarung, bei der Stadt, die vom **shāmayim** herabkommt. Diese Stadt hat zwölf, drei auf jeder Seite. „*Ihre* pulōnes *werden bei Tag nicht geschlossen, denn Nacht wird es dort nicht geben*“ (*Offenbarung* 21:25).
+Elf von achtzehn Stellen stehen in der Offenbarung, bei [[L-epouse-de-l-agneau|der Stadt]], die vom **shāmayim** herabkommt. Diese Stadt hat zwölf, drei auf jeder Seite. „*Ihre* pulōnes *werden bei Tag nicht geschlossen, denn Nacht wird es dort nicht geben*“ (*Offenbarung* 21:25).
 
 ## Woher wir das wissen
 

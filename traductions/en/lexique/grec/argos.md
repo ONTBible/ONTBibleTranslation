@@ -12,7 +12,7 @@
 
 ### Without work
 
-Around the eleventh hour, the owner of a vineyard finds still more men standing and waiting: “*Why have you stood here all day* argoi?” They answer: “*Because no one has hired us*” (*Matthew* 20:6-7). (*argos* / ἀργός) is made up of *a-*, “without”, and *ergon*, “work”. “Lazy” would be unfair to them: they have no work. The reproach does exist elsewhere, though, for the people of [[Krete|Krētē]], who are called “argai *bellies*” (*Titus* 1:12).
+Around the eleventh hour, [[Le-maitre-de-la-vigne-aux-ouvriers|the owner of a vineyard]] finds still more men standing and waiting: “*Why have you stood here all day* argoi?” They answer: “*Because no one has hired us*” (*Matthew* 20:6-7). (*argos* / ἀργός) is made up of *a-*, “without”, and *ergon*, “work”. “Lazy” would be unfair to them: they have no work. The reproach does exist elsewhere, though, for the people of [[Krete|Krētē]], who are called “argai *bellies*” (*Titus* 1:12).
 
 ### Things that do not work
 

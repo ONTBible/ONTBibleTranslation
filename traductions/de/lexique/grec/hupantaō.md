@@ -17,7 +17,7 @@ Das Deutsche muss sich entscheiden: „begegnen“ kann man jemandem auch zufäl
 
 ### Als Freund oder mit Waffen
 
-Die Begegnung kann eine Schlacht sein. Ein König fragt sich, ob er imstande ist, „*mit zehntausend Mann dem* hupantēsai, *der mit zwanzigtausend gegen ihn anrückt*“ (*Lukas* 14:31).
+Die Begegnung kann eine Schlacht sein. [[Le-roi-qui-compte-ses-soldats|Ein König]] fragt sich, ob er imstande ist, „*mit zehntausend Mann dem* hupantēsai, *der mit zwanzigtausend gegen ihn anrückt*“ (*Lukas* 14:31).
 
 Sie kann auch plötzlich kommen. Kaum ist [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus dem Boot gestiegen, „hupēntēsen *ihm aus den Gräbern ein Mann mit einer unreinen* **řūaḥ**“ (*Markus* 5:2).
 

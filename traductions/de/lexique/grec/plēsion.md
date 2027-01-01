@@ -21,7 +21,7 @@ Im *Hoheslied* ist es sogar ein Wort der Verliebten. Neunmal übersetzt *plēsio
 
 ### Die umgedrehte Frage
 
-Ein Mann, der sich in der *Tōřāh* auskennt, fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Und wer ist mein* plēsion?“ (*Lukas* 10:29). Er will wissen, für wen das Gebot gilt. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt die Geschichte von dem Verletzten, dem zwei Vorübergehende ausweichen und den ein dritter versorgt. Dann fragt er: „*Wer von diesen dreien, meinst du, ist der* plēsion *dessen geworden, der den Räubern in die Hände gefallen war?*“ (10:36). ==Das Wort ist vom Verletzten zu dem gewandert, der stehen bleibt.==
+Ein Mann, der sich in der *Tōřāh* auskennt, fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Und wer ist mein* plēsion?“ (*Lukas* 10:29). Er will wissen, für wen das Gebot gilt. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt die Geschichte von [[L-homme-blesse-sur-la-route-de-Yeriḥo|dem Verletzten]], dem zwei Vorübergehende ausweichen und den [[Le-Samaritain-qui-s-arrete|ein dritter]] versorgt. Dann fragt er: „*Wer von diesen dreien, meinst du, ist der* plēsion *dessen geworden, der den Räubern in die Hände gefallen war?*“ (10:36). ==Das Wort ist vom Verletzten zu dem gewandert, der stehen bleibt.==
 
 ## Woher wir das wissen
 

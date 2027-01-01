@@ -8,7 +8,7 @@
 
 ### Da ja
 
-Ein König erinnert seinen Knecht an das, was er für ihn getan hat: „*Diese ganze Schuld habe ich dir erlassen,* epei *du mich angefleht hattest*“ (*Matthäus* 18:32). (*epei* / ἐπεί) nennt hier einen Grund, den der andere schon kennt. „Da ja“ gibt es gut wieder.
+[[Le-roi-qui-regle-ses-comptes|Ein König]] erinnert [[Le-serviteur-sans-pitie|seinen Knecht]] an das, was er für ihn getan hat: „*Diese ganze Schuld habe ich dir erlassen,* epei *du mich angefleht hattest*“ (*Matthäus* 18:32). (*epei* / ἐπεί) nennt hier einen Grund, den der andere schon kennt. „Da ja“ gibt es gut wieder.
 
 [[Miryam-mère-de-Yeshuaʿ|Miřyām]] fragt den **malʾākh**: „*Wie soll das geschehen,* epei *ich keinen* **ʾīsh** *kenne?*“ (*Lukas* 1:34). Anderswo erklärt das Wort ein Missverständnis: Einige verstehen einen Satz von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] falsch, „epei [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] *die Kasse hatte*“ (*Johannes* 13:29).
 

@@ -12,7 +12,7 @@
 
 Man sucht darin sein Gesicht: Der (*esoptron* / ἔσοπτρον) ist der Spiegel. Das Nomen ist aus „hinein“ gebildet und aus einer Wurzel, die „sehen“ bedeutet.
 
-Zwei Briefe verwenden ihn, und jeder schaut auf etwas anderes. Bei [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] gleicht einer, der das Wort hört und es nicht tut, einem Mann, „*der das Gesicht, mit dem er geboren ist, in einem* esoptrō *betrachtet*“ (*Jakobus* 1:23). Er geht weg, und sofort hat er vergessen, wie er aussah.
+Zwei Briefe verwenden ihn, und jeder schaut auf etwas anderes. Bei [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] gleicht einer, der das Wort hört und es nicht tut, [[L-homme-au-miroir|einem Mann]], „*der das Gesicht, mit dem er geboren ist, in einem* esoptrō *betrachtet*“ (*Jakobus* 1:23). Er geht weg, und sofort hat er vergessen, wie er aussah.
 
 Bei [[Shaʾul-de-Tarsos|Shāʾūl]] ist es das Sehen selbst, das Grenzen hat: „*Denn jetzt sehen wir durch einen* esoptrou, *im Rätsel; dann aber von Angesicht zu Angesicht*“ (*1. Korinther* 13:12). Er fügt hinzu: „*Jetzt erkenne ich zum Teil*“.
 

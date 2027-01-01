@@ -35,7 +35,7 @@ Mira a [[Noaḥ]]. Un versículo cuenta que halló ḥén. El siguiente, que era
 
 *Tiene gracia*, decimos de alguien cuando se mueve o cuando habla. El ḥén también es eso: ==el encanto==, lo que se lleva las miradas. Una «*piedra de ḥén*» es una piedra preciosa (Proverbios 17:8).
 
-Y el poema que cierra los Proverbios avisa: «*el ḥén es mentira y la belleza es vaho; la **ʾishshāh** que tiene la **yiřʾāh** de **YHWH**, a ella la alabarán*» (Proverbios 31:30). La Reina-Valera pudo dejar la misma palabra en los dos sitios. Noé halla *gracia*, y aquí «engañosa es la *gracia*».
+Y el poema que cierra los Proverbios avisa: «*el ḥén es mentira y la belleza es vaho;* [[La-ʾeshet-ḥayil|la]] **ʾishshāh** *que tiene la **yiřʾāh** de **YHWH**, a ella la alabarán*» (Proverbios 31:30). La Reina-Valera pudo dejar la misma palabra en los dos sitios. Noé halla *gracia*, y aquí «engañosa es la *gracia*».
 
 Los dos sentidos se tocan. En uno y en otro, todo se decide en el ojo del que mira.
 

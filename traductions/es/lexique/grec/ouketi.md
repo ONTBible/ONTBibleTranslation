@@ -10,7 +10,7 @@
 
 ### Antes y ahora
 
-«Ouketi *soy digno de que me llamen hijo tuyo*» (*Lucas* 15:19). El hijo que se fue lejos prepara esta frase antes de volver. Llevó ese nombre; ya no se cree digno de él. (*Ouketi* / οὐκέτι) reúne *ouk*, «no», y *eti*, «todavía».
+«Ouketi *soy digno de que me llamen hijo tuyo*» (*Lucas* 15:19). [[Le-fils-qui-part-au-loin|El hijo que se fue lejos]] prepara esta frase antes de volver. Llevó ese nombre; ya no se cree digno de él. (*Ouketi* / οὐκέτι) reúne *ouk*, «no», y *eti*, «todavía».
 
 ==La palabra cuenta dos tiempos a la vez==: aquel en que la cosa era y aquel en que dejó de ser. Los griegos la oponen a *oupō*, «todavía no».
 

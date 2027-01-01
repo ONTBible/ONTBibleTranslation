@@ -10,7 +10,7 @@
 
 ## Was die Mehrzahl sagt
 
-Ein Mann zählt die Frauen eines Hofes: „*Sechzig sind die* məlākhōth, *und achtzig die Nebenfrauen, und junge Frauen ohne Zahl*“ (*məlākhōth* / מְלָכוֹת), *Hoheslied* 6:8.
+[[Le-bien-aime-du-Cantique|Ein Mann]] zählt die Frauen eines Hofes: „*Sechzig sind die* məlākhōth, *und achtzig die Nebenfrauen, und junge Frauen ohne Zahl*“ (*məlākhōth* / מְלָכוֹת), *Hoheslied* 6:8.
 
 Dann hört er auf zu zählen: „*Eine Einzige ist meine Taube*“. Und die, die er gerade gezählt hat, schauen auf diese eine: „*Die* **bānōth** *haben sie gesehen und glücklich genannt,* məlākhōth *und Nebenfrauen haben sie gepriesen*“ (6:9).
 

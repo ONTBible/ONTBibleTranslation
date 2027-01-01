@@ -4,7 +4,7 @@
 
 [[Ḥanun-fils-de-Naḥash|Ḥānūn]], der König der Söhne von [[ʿAmmon|ʿAmmōn]], hat die Gesandten von [[Dawid|Dāwid]] gedemütigt. Der Krieg rückt näher. Die Söhne von [[ʿAmmon|ʿAmmōn]] bezahlen Soldaten aus den Nachbarländern, darunter „*den* **mèlèkh** *von* [[Maʿakhah-royaume-arameen|Maʿăkhāh]], *tausend Mann*“ (*2. Samuel* 10:6). Die anderen Truppen sind viel größer: zwanzigtausend Mann die einen, zwölftausend eine andere.
 
-Die zweite Erzählung sagt, dass er mit seinem Volk kommt und dass man vor Médəvāʾ lagert (*1. Chronik* 19:7). Keine der beiden gibt seinen Namen an.
+Die zweite Erzählung sagt, dass er mit seinem Volk kommt und dass man vor [[Medevaʾ|Médəvāʾ]] lagert (*1. Chronik* 19:7). Keine der beiden gibt seinen Namen an.
 
 ## Abseits, auf dem freien Feld
 

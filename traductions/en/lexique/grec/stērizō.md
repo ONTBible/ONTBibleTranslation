@@ -13,7 +13,7 @@
 
 A vine is held by its stake, a roof by its columns, a stone by the ground where it was planted. To prop, to steady, to fix in place: that is (*stērizō* / στηρίζω). It is even said of a sick person who is kept going with food.
 
-What is fixed in this way no longer moves. In the story of the rich man and [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, the poor man]], [[ʾAvraham|ʾAvřāhām]] speaks of a great chasm that “has been fixed” between the two sides, and that no one crosses (*Luke* 16:26).
+What is fixed in this way no longer moves. In the story of the [[Le-riche-a-la-porte-d-ʾElʿazar|rich man]] and [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, the poor man]], [[ʾAvraham|ʾAvřāhām]] speaks of a great chasm that “has been fixed” between the two sides, and that no one crosses (*Luke* 16:26).
 
 ### To set one's face
 

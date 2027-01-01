@@ -23,7 +23,7 @@ It did keep some turns of phrase. In Hebrew, people “lift up their eyes” bef
 
 Among the things that come out of a person, a list puts, between debauchery and insult, an “*evil* ofthalmos” (*Mark* 7:22). This is not a diseased eye. Proverbs speaks of the man who is “**řaʿ** *of eye*”, who runs after wealth (*Proverbs* 28:22). It is ==the eye that looks sideways at what someone else receives==.
 
-A master has just paid the last workers as much as the first. He asks one of those who protest: “*is your* ofthalmos *evil because I am good?*” (*Matthew* 20:15).
+[[Le-maitre-de-la-vigne-aux-ouvriers|A master]] has just paid the last workers as much as the first. He asks [[L-ouvrier-qui-murmure|one of those who protest]]: “*is your* ofthalmos *evil because I am good?*” (*Matthew* 20:15).
 
 ### Seeing with your own eyes
 

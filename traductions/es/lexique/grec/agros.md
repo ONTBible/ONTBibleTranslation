@@ -26,7 +26,7 @@ El *sādèh* no espera al arado. Al principio ya tiene su nombre cuando «*ning�
 
 ### Lo que se esconde en un campo
 
-Un hombre encuentra un tesoro enterrado en un *agros*. Lo vuelve a esconder, vende todo lo que tiene «*y compra ese* agros» (*Mateo* 13:44). En otra parábola, el propio [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] da la clave: «*el* agros *es el mundo*» (*Mateo* 13:38).
+[[L-homme-au-tresor-cache|Un hombre]] encuentra un tesoro enterrado en un *agros*. Lo vuelve a esconder, vende todo lo que tiene «*y compra ese* agros» (*Mateo* 13:44). En otra parábola, el propio [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] da la clave: «*el* agros *es el mundo*» (*Mateo* 13:38).
 
 ## Cómo lo sabemos
 

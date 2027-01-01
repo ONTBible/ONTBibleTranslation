@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagina a dos hombres que entran en una asamblea. Uno lleva un anillo de oro y ropa brillante, el otro ropa sucia. Al primero le ofrecen un buen sitio. Al segundo le dicen: quédate de pie. La escena (*Santiago* 2:2-3) sigue de inmediato al nombre de la falta: la (*prosōpolēmpsia* / προσωπολημψία).
+La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagina a dos hombres que entran en una asamblea. [[L-homme-a-l-anneau-d-or|Uno]] lleva un anillo de oro y ropa brillante, [[Le-pauvre-qu-on-laisse-debout|el otro]] ropa sucia. Al primero le ofrecen un buen sitio. Al segundo le dicen: quédate de pie. La escena (*Santiago* 2:2-3) sigue de inmediato al nombre de la falta: la (*prosōpolēmpsia* / προσωπολημψία).
 
 La palabra está hecha de *prosōpon*, el rostro, y de *lambanō*, tomar. ==Se le «toma el rostro» a alguien cuando se lo juzga por lo que muestra==: su rango, su bolsa, su ropa. La imagen viene del hebreo, que dice «levantar el rostro»: «*No levantarás el rostro del pobre*» (*Levítico* 19:15). El versículo se dirige al juez, y añade enseguida el caso del grande.
 

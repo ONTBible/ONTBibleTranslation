@@ -14,7 +14,7 @@ Die Vorstellung kann stimmen oder falsch sein, das sagt das Verb nicht. Erst was
 
 ### „Was meint ihr?“
 
-Anders gewendet, fragt das Verb nach einer Meinung. So beginnt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Geschichte vom verirrten Schaf: „*Was* dokei *euch?*“ (*Matthäus* 18:12). Wörtlich: Was scheint euch? Und am Ende der Geschichte von dem Mann, der unter die Räuber fiel, fragt er ebenso: Wer von den dreien hat sich, was meinst du, als der Nächste erwiesen (*Lukas* 10:36)?
+Anders gewendet, fragt das Verb nach einer Meinung. So beginnt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Geschichte vom verirrten Schaf: „*Was* dokei *euch?*“ (*Matthäus* 18:12). Wörtlich: Was scheint euch? Und am Ende der Geschichte von [[L-homme-blesse-sur-la-route-de-Yeriḥo|dem Mann, der unter die Räuber fiel]], fragt er ebenso: Wer von den dreien hat sich, was meinst du, als der Nächste erwiesen (*Lukas* 10:36)?
 
 ### Es schien gut
 

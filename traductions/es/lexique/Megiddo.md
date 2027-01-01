@@ -36,7 +36,7 @@ El Targum pone aquí dos duelos: el del rey [[ʾAḥʾav|ʾAḥʾāv]], muerto a
 
 ### Har Məgiddō
 
-Luego, un último texto retoma el **shém**. *Apocalipsis* 16:16 reúne a los reyes de toda la tierra ==en el lugar llamado en hebreo== Ἁρμαγεδών — *Hař Məgiddōn*, ==la montaña de Məgiddōn==. La palabra plantea una pregunta que el texto no resuelve: Məgiddō es una loma al borde de una llanura, no una montaña. Por eso se han propuesto otras lecturas, entre ellas *hař mōʿéd*, ==la montaña de la asamblea== de *Isaías* 14:13, donde el rey de [[Bāvèl]] quiere sentarse por encima de las estrellas.
+Luego, un último texto retoma el **shém**. *Apocalipsis* 16:16 reúne a los reyes de toda la tierra ==en el lugar llamado en hebreo== Ἁρμαγεδών — *Hař Məgiddōn*, ==la montaña de Məgiddōn==. La palabra plantea una pregunta que el texto no resuelve: Məgiddō es una loma al borde de una llanura, no una montaña. Por eso se han propuesto otras lecturas, entre ellas *hař mōʿéd*, ==la montaña de la asamblea== de *Isaías* 14:13, donde [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|el rey]] de [[Bāvèl]] quiere sentarse por encima de las estrellas.
 
 La primera lectura tiene a su favor las letras: el griego escribe el nombre casi como *Zacarías*, con su *n*. La segunda tiene a su favor la montaña, y la *g* del griego puede representar aquí la ayin de *mōʿéd*, como lo hace en el nombre de [[ʿAzzah|ʿAzzāh]], Gaza. ==El texto dice que el nombre es hebreo, y no lo explica.==
 

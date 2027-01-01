@@ -16,7 +16,7 @@ Das Hebräische macht denselben Unterschied zwischen **ʾīsh** und (*zākhāř*
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zitiert diese Zeile, als man ihn fragt, ob ein Mann seine Frau wegschicken darf (*Matthäus* 19:4). Und [[Shaʾul-de-Tarsos|Shāʾūl]] scheint sie im Ohr zu haben. Er schreibt, es gebe „*weder* [[Ioudaioi|Yəhūdī]] *noch* [[Hellenes|Hellēn]]“, „*weder Sklave noch Freier*“. Dann ändert sich die Wendung: „*Es gibt nicht* arsen *und weiblich*“ (*Galater* 3:28).
 
-In der Offenbarung ist das Kind, dem der Drache auflauert, „*ein Sohn, ein* arsen“ (*Offenbarung* 12:5).
+In der Offenbarung ist [[Le-fils-de-la-femme-vetue-du-soleil|das Kind]], dem der Drache auflauert, „*ein Sohn, ein* arsen“ (*Offenbarung* 12:5).
 
 ## Woher wir das wissen
 

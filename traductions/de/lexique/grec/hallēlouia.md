@@ -13,7 +13,7 @@ Eine Menge ruft, und ihr Ruf ist nicht griechisch. (*hallēlouia* / ἁλληλ�
 
 Schon die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hatte den Ruf unübersetzt gelassen, am Anfang mehrerer Psalmen und am Ende des letzten.
 
-Hier steht er nur in der *Offenbarung*, viermal in sechs Versen. Die große Stadt ist gerade gefallen. Eine große Menge ruft es im **shāmayim** (*Offenbarung* 19:1) und wiederholt es, dann werfen sich die vierundzwanzig Ältesten und die vier Lebewesen nieder und sagen: „*Amen,* hallēlouia“ (*Offenbarung* 19:4). Die beiden Wörter folgen auch am Ende eines Psalms aufeinander (*Psalmen* 106:48).
+Hier steht er nur in der *Offenbarung*, viermal in sechs Versen. [[La-grande-prostituee|Die große Stadt]] ist gerade gefallen. Eine große Menge ruft es im **shāmayim** (*Offenbarung* 19:1) und wiederholt es, dann werfen sich die vierundzwanzig Ältesten und die vier Lebewesen nieder und sagen: „*Amen,* hallēlouia“ (*Offenbarung* 19:4). Die beiden Wörter folgen auch am Ende eines Psalms aufeinander (*Psalmen* 106:48).
 
 ## Woher wir das wissen
 

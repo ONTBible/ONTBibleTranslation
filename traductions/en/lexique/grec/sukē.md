@@ -15,7 +15,7 @@ The fig tree is the (*sukē* / συκῆ), and the fig is the *sukon*. Greek has
 
 ### People look for fruit on it
 
-A man had a *sukē* planted in his vineyard. He “*came looking for fruit on it and found none*” (*Luke* 13:6). This has been going on for three years, and he wants to cut it down. The vine grower asks for one more year, to dig around it and put down manure.
+[[Le-proprietaire-du-figuier|A man]] had a *sukē* planted in his vineyard. He “*came looking for fruit on it and found none*” (*Luke* 13:6). This has been going on for three years, and he wants to cut it down. [[Le-vigneron-du-figuier|The vine grower]] asks for one more year, to dig around it and put down manure.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is hungry and sees from far off a *sukē* in leaf. He finds nothing else on it, “*for it was not the season of figs*” (*Mark* 11:13). He curses it. One morning, as they pass by again, it is found withered from the roots up (*Mark* 11:20).
 

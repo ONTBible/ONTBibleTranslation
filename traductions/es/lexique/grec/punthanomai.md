@@ -11,7 +11,7 @@
 
 ### Preguntar para saber
 
-Un hombre vuelve del campo. Oye música y danzas. Llama a un sirviente «*y le preguntaba qué podía ser aquello*» (*Lucas* 15:26). El verbo es (*punthanomai* / πυνθάνομαι).
+[[Le-fils-aine-qui-ne-veut-pas-entrer|Un hombre]] vuelve del campo. Oye música y danzas. Llama a [[Le-serviteur-qui-parle-au-fils-aine|un sirviente]] «*y le preguntaba qué podía ser aquello*» (*Lucas* 15:26). El verbo es (*punthanomai* / πυνθάνομαι).
 
 En griego abarca dos momentos que el español separa: ==hacer la pregunta y recibir la respuesta==. Se puede traducir por «informarse» o por «enterarse».
 

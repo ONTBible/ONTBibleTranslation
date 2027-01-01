@@ -20,7 +20,7 @@ Se cose un remiendo nuevo en un manto viejo. El remiendo tira, «*y la rasgadura
 
 ### El final comparado con el principio
 
-La palabra pone a veces frente a frente un primer estado y un último. Un hombre librado de una **řūaḥ** impura la ve volver con otras siete, «*y las últimas cosas de ese hombre se vuelven* kheirona *que las primeras*» (*Lucas* 11:26).
+La palabra pone a veces frente a frente un primer estado y un último. [[L-homme-ou-l-esprit-revient|Un hombre]] librado de una **řūaḥ** impura la ve volver con otras siete, «*y las últimas cosas de ese hombre se vuelven* kheirona *que las primeras*» (*Lucas* 11:26).
 
 A un hombre al que ha puesto en pie, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice: «*Mira, has quedado sano. No yerres más el blanco, para que no te ocurra algo* kheiron» (*Juan* 5:14). No precisa qué.
 

@@ -14,7 +14,7 @@
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt so an allen 28 verglichenen Stellen (*shəmonīm* / שְׁמֹנִים | *ogdoēkonta* / ὀγδοήκοντα) wieder. So alt ist [[Mosheh|Moshèh]], als er mit [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] spricht (*Exodus* 7:7).
 
-Die andere Stelle steht in einem Gleichnis. Ein Verwalter senkt die Schulden derer, die seinem Herrn etwas schulden. Zu einem Mann, der hundert Maß Weizen schuldet, sagt er: „*Nimm deinen Schuldschein und schreib* ogdoēkonta“ (*Lukas* 16:7). Der Mann davor schuldete Öl, und bei ihm ging es von hundert auf fünfzig hinunter. Den Unterschied erklärt der Text nicht.
+Die andere Stelle steht in einem Gleichnis. [[L-intendant-habile|Ein Verwalter]] senkt die Schulden derer, die [[Le-riche-a-l-intendant|seinem Herrn]] etwas schulden. Zu [[Le-debiteur-de-ble|einem Mann]], der hundert Maß Weizen schuldet, sagt er: „*Nimm deinen Schuldschein und schreib* ogdoēkonta“ (*Lukas* 16:7). [[Le-debiteur-d-huile|Der Mann davor]] schuldete Öl, und bei ihm ging es von hundert auf fünfzig hinunter. Den Unterschied erklärt der Text nicht.
 
 ## Woher wir das wissen
 

@@ -10,7 +10,7 @@
 
 ### El que es querido
 
-La palabra es primero un adjetivo: (*filos* / φίλος), «querido», «amado». De ahí viene el amigo. Una mujer encuentra la moneda que había perdido y llama a sus *filas*, sus amigas, y a sus vecinas (*Lucas* 15:9). Un centurión manda a unos amigos a hablar por él (*Lucas* 7:6).
+La palabra es primero un adjetivo: (*filos* / φίλος), «querido», «amado». De ahí viene el amigo. [[La-femme-aux-dix-drachmes|Una mujer]] encuentra la moneda que había perdido y llama a sus *filas*, sus amigas, y a sus vecinas (*Lucas* 15:9). Un centurión manda a unos amigos a hablar por él (*Lucas* 7:6).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la usa sobre todo para (*řéaʿ* / רֵעַ | *filos* / φίλος), el compañero, el prójimo: diez de las cuarenta veces. Otras ocho veces, el hebreo tiene *ʾohév*, «el que ama». Los tres *řéaʿ* de [[ʾIyyov|ʾIyyōv]] vienen cada uno de su casa para compadecerlo (*Job* 2:11).
 

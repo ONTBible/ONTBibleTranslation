@@ -12,7 +12,7 @@ Dos hombres van de camino a ver al juez. Tienen un pleito el uno contra el otro.
 
 «*Ponte de acuerdo pronto con tu* antidikō, *mientras estás con él en el camino*» (*Mateo* 5:25). Después vendrán el juez, el guardia y la cárcel. *Lucas* trae unas palabras muy parecidas (*Lucas* 12:58).
 
-También en *Lucas*, una viuda va a ver a un juez: «*Hazme justicia contra mi* antidikou» (*Lucas* 18:3).
+También en *Lucas*, [[La-veuve-qui-insiste|una viuda]] va a ver a [[Le-juge-sans-crainte|un juez]]: «*Hazme justicia contra mi* antidikou» (*Lucas* 18:3).
 
 La carta de [[Kefaʾ|Kéfāʾ]] conserva quizá ese color de pleito: «*su* antidikos, *el* diabolos, *como un león que ruge, ronda buscando a quién tragarse*» (*1 Pedro* 5:8). *Diabolos* significa «el acusador». Pero *antidikos* se usa también para un adversario en general, y el león no es una imagen de juicio.
 

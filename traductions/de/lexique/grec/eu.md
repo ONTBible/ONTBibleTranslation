@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Ein Knecht legt Rechenschaft ab. Fünf Talente hatte er bekommen, zehn bringt er zurück. Sein Herr antwortet mit einem Wort: „Eu, *du guter und zuverlässiger Knecht*“ (*Matthäus* 25:21). Allein stehend ist (*eu* / εὖ) eine Zustimmung: „Gut!“
+[[Le-serviteur-aux-cinq-talents|Ein Knecht]] legt Rechenschaft ab. Fünf Talente hatte er bekommen, zehn bringt er zurück. [[Le-maitre-des-talents|Sein Herr]] antwortet mit einem Wort: „Eu, *du guter und zuverlässiger Knecht*“ (*Matthäus* 25:21). Allein stehend ist (*eu* / εὖ) eine Zustimmung: „Gut!“
 
 ### Gutes tun, gut gehen
 

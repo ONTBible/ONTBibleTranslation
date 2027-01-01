@@ -10,7 +10,7 @@
 
 ### Imstande sein
 
-Ein Mann hat geheiratet und sagt die Einladung zum Essen ab, „*und deshalb kann ich nicht kommen*“ (*Lukas* 14:20). Ein anderer liegt im Bett, die Tür ist zu, seine Kinder sind bei ihm: „*Ich kann nicht aufstehen und dir etwas geben*“ (*Lukas* 11:7). In beiden Sätzen steht das Verb (*dunamai* / δύναμαι), „können“.
+[[L-invite-qui-vient-de-se-marier|Ein Mann]] hat geheiratet und sagt die Einladung zum Essen ab, „*und deshalb kann ich nicht kommen*“ (*Lukas* 14:20). [[L-ami-deja-couche|Ein anderer]] liegt im Bett, die Tür ist zu, seine Kinder sind bei ihm: „*Ich kann nicht aufstehen und dir etwas geben*“ (*Lukas* 11:7). In beiden Sätzen steht das Verb (*dunamai* / δύναμαι), „können“.
 
 Das Griechische legt hinein, was auch in unserem „können“ steckt: die Kraft des Körpers, die Gelegenheit, das Recht und sogar den Mut, etwas zu tun. Der Satz entscheidet. Das Wort „dynamisch“ gehört zu seiner Familie.
 

@@ -6,11 +6,11 @@
 
 ## Was das Wort sagt
 
-Ein Mann pflanzt einen Weinberg, zieht einen Zaun darum, gräbt eine Kelter, baut einen Turm. Er verpachtet ihn an Winzer, „*und er* apedēmēsen“ (*Markus* 12:1). (*apodēmeō* / ἀποδημέω): Er ist weggegangen, fort von seinem *dēmos*, seinem Volk, seinem Land.
+[[Le-maitre-de-la-vigne-louee|Ein Mann]] pflanzt einen Weinberg, zieht einen Zaun darum, gräbt eine Kelter, baut einen Turm. Er verpachtet ihn an Winzer, „*und er* apedēmēsen“ (*Markus* 12:1). (*apodēmeō* / ἀποδημέω): Er ist weggegangen, fort von seinem *dēmos*, seinem Volk, seinem Land.
 
-Alle sechs Stellen stehen in Gleichnissen, und wer da fortgeht, überlässt fast immer etwas anderen. Der eine lässt seinen Weinberg zurück. Ein anderer, „apodēmōn, *rief seine eigenen Sklaven und übergab ihnen seinen Besitz*“ (*Matthäus* 25:14). ==Die Abwesenheit dauert==: Der Herr der Sklaven kommt „*nach langer Zeit*“ zurück (*Matthäus* 25:19).
+Alle sechs Stellen stehen in Gleichnissen, und wer da fortgeht, überlässt fast immer etwas anderen. Der eine lässt seinen Weinberg zurück. [[Le-maitre-des-talents|Ein anderer]], „apodēmōn, *rief seine eigenen Sklaven und übergab ihnen seinen Besitz*“ (*Matthäus* 25:14). ==Die Abwesenheit dauert==: Der Herr der Sklaven kommt „*nach langer Zeit*“ zurück (*Matthäus* 25:19).
 
-Der jüngere Sohn macht es umgekehrt. Er packt alles zusammen, was er hat, und lässt nichts zurück: „*Er* apedēmēsen *in ein fernes Land, und dort verschleuderte er sein Vermögen*“ (*Lukas* 15:13).
+[[Le-fils-qui-part-au-loin|Der jüngere Sohn]] macht es umgekehrt. Er packt alles zusammen, was er hat, und lässt nichts zurück: „*Er* apedēmēsen *in ein fernes Land, und dort verschleuderte er sein Vermögen*“ (*Lukas* 15:13).
 
 ## Woher wir das wissen
 

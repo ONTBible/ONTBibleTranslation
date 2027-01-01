@@ -24,7 +24,7 @@ Mindestens zehn der 38 Stellen gehören zu einem Essen. [[Yeshuaʿ-de-Natsrat|Y�
 
 Mehrere Briefe von [[Shaʾul-de-Tarsos|Shāʾūl]] fangen damit an: „*Zuerst* eukharistō *ich meinem* **ʾĔlohīm** *durch* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*, den Gesalbten, für euch alle*“ (*Römer* 1:8). Gewöhnlich dankt man **ʾĔlohīm**. Aber er dankt auch Freunden, die ihren Hals für ihn riskiert haben (*Römer* 16:4).
 
-In einem Gleichnis betet einer der [[Farisaioi|Pəřūshīm]]: „*Ich* eukharistō *dir, dass ich nicht bin wie die übrigen Menschen*“ (*Lukas* 18:11).
+In einem Gleichnis betet [[Le-Farisaios-qui-prie-au-Temple|einer]] der [[Farisaioi|Pəřūshīm]]: „*Ich* eukharistō *dir, dass ich nicht bin wie die übrigen Menschen*“ (*Lukas* 18:11).
 
 ## Woher wir das wissen
 

@@ -8,7 +8,7 @@
 
 ### Pay back what you owe
 
-A servant finds a fellow servant “*who* ōfeilen *him a hundred denarii*”. He grabs him, chokes him and says: “*Pay back, if you* ofeileis *anything*” (*Matthew* 18:28). (*ofeilō* / ὀφείλω) is to owe: to have in your keeping what belongs to someone else.
+[[Le-serviteur-sans-pitie|A servant]] finds [[Le-compagnon-qui-doit-cent-deniers|a fellow servant]] “*who* ōfeilen *him a hundred denarii*”. He grabs him, chokes him and says: “*Pay back, if you* ofeileis *anything*” (*Matthew* 18:28). (*ofeilō* / ὀφείλω) is to owe: to have in your keeping what belongs to someone else.
 
 In this way the Greeks owe money, a fine, a promised song, a word of thanks. One of their sayings even has it: “*we are all owed to death*”.
 

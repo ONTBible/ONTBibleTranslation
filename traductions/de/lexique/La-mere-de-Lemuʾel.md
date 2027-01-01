@@ -12,7 +12,7 @@ Er soll seine Kraft nicht den **nashim|nāshīm** geben. Er soll den Wein und da
 
 ## Ist die Fortsetzung von ihr?
 
-Gleich danach kommt ein Gedicht über eine tüchtige **ʾishshāh** (*Sprichwörter* 31:10-31). Seine zweiundzwanzig Verse folgen den zweiundzwanzig Buchstaben des Alphabets. „Tüchtig“ übersetzt *ḥayil*, das Wort, das die Mutter gerade für die Kraft ihres Sohnes verwendet hat (*Sprichwörter* 31:3). Spricht hier immer noch sie? Der Text sagt es nicht.
+Gleich danach kommt ein Gedicht über [[La-ʾeshet-ḥayil|eine tüchtige]] **ʾishshāh** (*Sprichwörter* 31:10-31). Seine zweiundzwanzig Verse folgen den zweiundzwanzig Buchstaben des Alphabets. „Tüchtig“ übersetzt **ḥayil**, das Wort, das die Mutter gerade für die Kraft ihres Sohnes verwendet hat (*Sprichwörter* 31:3). Spricht hier immer noch sie? Der Text sagt es nicht.
 
 ## Woher wir das wissen
 

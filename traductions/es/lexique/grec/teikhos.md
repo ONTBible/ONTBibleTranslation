@@ -17,7 +17,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, tiene casi un solo
 
 En [[Dammeseq|Dammèsèq]] vigilan las puertas para matar a [[Shaʾul-de-Tarsos|Shāʾūl]]. Él sale de otra manera. Lo cuenta él mismo: «*por una ventana, en un canasto, me bajaron a través del* teikhous» (*2 Corintios* 11:33).
 
-Los seis usos del *Apocalipsis* describen todos la ciudad que baja del **shāmayim**: «*tenía un* teikhos *grande y alto, tenía doce puertas*» (*Apocalipsis* 21:12).
+Los seis usos del *Apocalipsis* describen todos [[L-epouse-de-l-agneau|la ciudad que baja]] del **shāmayim**: «*tenía un* teikhos *grande y alto, tenía doce puertas*» (*Apocalipsis* 21:12).
 
 ## Cómo lo sabemos
 

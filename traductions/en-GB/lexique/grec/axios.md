@@ -20,7 +20,7 @@ Two pans, one balance. What weighs as much as the other thing, what is worth its
 
 ### Who is?
 
-A son goes home to his father with a sentence all ready: “*I am no longer* axios *to be called your son*” (*Luke* 15:19).
+[[Le-fils-qui-part-au-loin|A son]] goes home to [[Le-pere-des-deux-fils|his father]] with a sentence all ready: “*I am no longer* axios *to be called your son*” (*Luke* 15:19).
 
 And in the vision, a **malʾākh** cries out before a sealed scroll: “*Who is* axios *to open the book and undo its seals?*” (*Revelation* 5:2). No one can. Then they sing, before the lamb: “*You are* axios *to take the book*” (*Revelation* 5:9).
 

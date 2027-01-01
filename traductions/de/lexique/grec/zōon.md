@@ -18,7 +18,7 @@ In drei Briefen sind es Tiere. Der **kohén gādōl** bringt das Blut bestimmter
 
 Die übrigen zwanzig Stellen stehen in der *Offenbarung*, und es sind immer dieselben Wesen. In der Mitte des Thrones und um ihn herum sind „*vier* zōa, *vorn und hinten voller Augen*“ (*Offenbarung* 4:6). Das erste gleicht einem Löwen, das zweite einem Kalb, das dritte hat ein Gesicht wie ein Mensch, das vierte gleicht einem fliegenden Adler.
 
-„Tiere“ macht sie zu klein, und es führt auch in die Irre, denn das Tier, das aus dem Meer steigt, hat einen anderen Namen, *thērion* (*Offenbarung* 13:1). ==Besser sagt man: die vier Lebewesen.==
+„Tiere“ macht sie zu klein, und es führt auch in die Irre, denn [[Le-huitieme-roi-de-la-vision|das Tier, das aus dem Meer steigt]], hat einen anderen Namen, *thērion* (*Offenbarung* 13:1). ==Besser sagt man: die vier Lebewesen.==
 
 ### Die von [[Yeḥezqeʾl|YəḥèzqÉʾl]]
 

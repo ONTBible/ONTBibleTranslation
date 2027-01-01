@@ -4,7 +4,7 @@
 
 We know him only through [[La-veuve-aux-jarres-d-huile|his widow]]. She cries out to [[ʾElishaʿ|ʾĔlīshāʿ]]: “*Your servant, my* **ʾīsh**, *is dead. And you know that your servant feared* **YHWH**” (*2 Kings* 4:1).
 
-He was one of the “*sons of the* **nəvīʾīm**”, those men who are often seen around [[ʾElishaʿ|ʾĔlīshāʿ]]. He had a wife and two children. [[ʾElishaʿ|ʾĔlīshāʿ]] knew him. He leaves a debt, and [[Le-creancier-de-la-veuve-aux-jarres|the creditor]] comes to take the two children as slaves. The text does not give his name. It says neither what he died of, nor why he owed money.
+He was one of the “*sons of the* **nəvīʾīm**”, those men who are often seen around [[ʾElishaʿ|ʾĔlīshāʿ]]. He had a wife and [[Les-deux-fils-de-la-veuve-aux-jarres|two children]]. [[ʾElishaʿ|ʾĔlīshāʿ]] knew him. He leaves a debt, and [[Le-creancier-de-la-veuve-aux-jarres|the creditor]] comes to take the two children as slaves. The text does not give his name. It says neither what he died of, nor why he owed money.
 
 ## A name he was given
 

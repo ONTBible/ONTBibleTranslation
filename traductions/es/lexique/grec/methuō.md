@@ -13,7 +13,7 @@ Son las nueve de la mañana, y unos burlones creen ver a unos hombres tomados de
 
 En [[Korinthos]], cada uno se adelanta a tomar su propia cena, «*y uno tiene hambre, otro* methuei» (*1 Corintios* 11:21).
 
-Los griegos lo extendían a lo que está empapado, como una piel impregnada de grasa, y al hombre aturdido por los golpes. El *Apocalipsis* muestra así a una mujer «methuousan *de la sangre de los* **qədōshīm**» (*Apocalipsis* 17:6).
+Los griegos lo extendían a lo que está empapado, como una piel impregnada de grasa, y al hombre aturdido por los golpes. El *Apocalipsis* muestra así a [[La-grande-prostituee|una mujer]] «methuousan *de la sangre de los* **qədōshīm**» (*Apocalipsis* 17:6).
 
 ## Cómo lo sabemos
 

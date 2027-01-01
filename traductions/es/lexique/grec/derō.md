@@ -16,7 +16,7 @@ En la lengua familiar, los griegos lo dijeron también de los golpes, un poco co
 
 ### Quién golpea, y a quién golpean
 
-Se golpea a servidores. En la parábola de la viña, los viñadores agarran a los que envía el dueño: «*a uno lo* edeiran, *a otro lo mataron*» (*Mateo* 21:35).
+Se golpea a servidores. En la parábola de la viña, los viñadores agarran a los que envía [[Le-maitre-de-la-vigne-louee|el dueño]]: «*a uno lo* edeiran, *a otro lo mataron*» (*Mateo* 21:35).
 
 Se golpea también a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Un guardia acaba de darle una bofetada delante del **kohén gādōl**. Él le pregunta: «*Si hablé mal, da testimonio de lo que está mal. Pero si hablé bien, ¿por qué me* dereis*?*» (*Juan* 18:23).
 

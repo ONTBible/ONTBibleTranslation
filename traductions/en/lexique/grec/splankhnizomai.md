@@ -23,7 +23,7 @@ He also says it of himself, in front of people who have stayed three days with h
 
 ### Three men in stories
 
-The other three uses are in parables. A master cancels a servant's debt (*Matthew* 18:27). A man from [[Shomron|Shoməřōn]] sees someone wounded, and he goes up to him (*Luke* 10:33). A father catches sight of his son coming back: “*while he was still far off, his father saw him and* esplankhnisthē, *and he ran and threw himself on his neck*” (*Luke* 15:20).
+The other three uses are in parables. [[Le-roi-qui-regle-ses-comptes|A master]] cancels [[Le-serviteur-sans-pitie|a servant]]'s debt (*Matthew* 18:27). [[Le-Samaritain-qui-s-arrete|A man]] from [[Shomron|Shoməřōn]] sees [[L-homme-blesse-sur-la-route-de-Yeriḥo|someone wounded]], and he goes up to him (*Luke* 10:33). [[Le-pere-des-deux-fils|A father]] catches sight of [[Le-fils-qui-part-au-loin|his son]] coming back: “*while he was still far off, his father saw him and* esplankhnisthē, *and he ran and threw himself on his neck*” (*Luke* 15:20).
 
 ## How we know this
 

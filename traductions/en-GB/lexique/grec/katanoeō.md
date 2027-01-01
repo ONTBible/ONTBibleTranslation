@@ -20,7 +20,7 @@ A man sees a speck in his brother's eye. He does not notice the beam in his own.
 
 ### The mirror
 
-You can also look well and keep nothing. The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] speaks of a man who *katanoei* his face in a mirror: “*he observed himself, he went away, and at once he forgot what he was like*” (*James* 1:24).
+You can also look well and keep nothing. The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] speaks of [[L-homme-au-miroir|a man]] who *katanoei* his face in a mirror: “*he observed himself, he went away, and at once he forgot what he was like*” (*James* 1:24).
 
 And the look can turn towards others: “katanoōmen *one another, to stir each other up to love and to beautiful works*” (*Hebrews* 10:24).
 

@@ -12,7 +12,7 @@
 
 La yema del huevo, el pelaje del león, el cabello de un pelirrojo, la primera barba de un muchacho: los griegos veían ahí un mismo color, (*purros* / πυρρός). La palabra viene de *pur*, el fuego. Va del leonado al rojo vivo. ==Es el rojo de las llamas==, más cálido y más amarillo que nuestro rojo corriente.
 
-En el Apocalipsis, da color a dos apariciones. Con el segundo sello sale «*otro caballo,* purros» (*Apocalipsis* 6:4). A su jinete se le concede quitar el **shālōm** de la **ʾèřèts**, y le entregan una gran espada. Más adelante aparece en el **shāmayim** «*un gran dragón* purros, *con siete cabezas y diez cuernos*» (*Apocalipsis* 12:3).
+En el Apocalipsis, da color a dos apariciones. Con el segundo sello sale «*otro caballo,* purros» (*Apocalipsis* 6:4). A [[Le-cavalier-au-cheval-roux|su jinete]] se le concede quitar el **shālōm** de la **ʾèřèts**, y le entregan una gran espada. Más adelante aparece en el **shāmayim** «*un gran dragón* purros, *con siete cabezas y diez cuernos*» (*Apocalipsis* 12:3).
 
 El **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] ya había visto, de noche, a un hombre montado en un caballo rojo (*Zacarías* 1:8). El hebreo dice ahí *ʾādom*, y la Septuaginta, la traducción griega de la Biblia hebrea, *purros*.
 

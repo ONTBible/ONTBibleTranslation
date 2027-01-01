@@ -17,7 +17,7 @@ El (*themelios* / θεμέλιος) es el cimiento, o la piedra que se pone deba
 
 ### Lo que se pone primero
 
-El que pone el *themelios* de una torre y no puede terminarla se expone a las burlas de todos los que miran (*Lucas* 14:29).
+[[L-homme-qui-batit-une-tour|El que pone]] el *themelios* de una torre y no puede terminarla se expone a las burlas de todos los que miran (*Lucas* 14:29).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] saca de ahí una imagen de su trabajo: «*como un sabio arquitecto, puse un* themelion, *y otro construye encima*» (*1 Corintios* 3:10). Precisa que ese *themelios* es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] el Ungido, y que no se puede poner otro (*1 Corintios* 3:11).
 

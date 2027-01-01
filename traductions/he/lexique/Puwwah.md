@@ -27,7 +27,7 @@
 
 הבית: האב [[Yissakhar-fils-de-Yaʿaqov|יששכר]].
 
-האחים: [[Tolaʿ-fils-de-Yissakhar|תולע]], [[Yashuv-fils-de-Yissakhar|ישוב]] ו־[[Shimron|שמרון]].
+האחים: [[Tolaʿ-fils-de-Yissakhar|תולע]], [[Yashuv-fils-de-Yissakhar|ישוב]] ו־[[Shimron|שומרון]].
 
 ## מניין אנחנו יודעים
 

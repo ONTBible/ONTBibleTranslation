@@ -11,7 +11,7 @@
 
 A purebred horse, a good seedling, a son of a great house: all of them are (*eugenēs* / εὐγενής), “well born”. The word joins *eu*, “well”, and *genos*, the line of descent. It moved from birth to character, as our word “noble” did.
 
-The three uses keep both meanings. In a parable, “*a certain* eugenēs *man*” goes far away to receive kingship (*Luke* 19:12). [[Shaʾul-de-Tarsos|Shāʾūl]] reminds the Corinthians who they were when they were called: not many wise, not many powerful, “*not many* eugeneis” (*1 Corinthians* 1:26). There, it is about birth.
+The three uses keep both meanings. In a parable, “*a certain* eugenēs [[L-homme-bien-ne-qui-va-chercher-un-royaume|man]]” goes far away to receive kingship (*Luke* 19:12). [[Shaʾul-de-Tarsos|Shāʾūl]] reminds the Corinthians who they were when they were called: not many wise, not many powerful, “*not many* eugeneis” (*1 Corinthians* 1:26). There, it is about birth.
 
 In [[Beroia]], it is about conduct. The [[Ioudaioi|Yəhūdīm]] of the town “*were* eugenesteroi *than those of* [[Thessalonike|Thessalonikē]]” (*Acts of the Apostles* 17:11), nobler than they were. The verse says how you can tell: they welcome the word eagerly, and every day they examine the Scriptures to find out whether these things are so.
 

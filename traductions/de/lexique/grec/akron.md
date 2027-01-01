@@ -11,7 +11,7 @@
 
 Die Fingerspitze, der Gipfel eines Berges, das äußerste Ende eines Kaps, die Grenze eines Landes: (*akron* / ἄκρον) sagt das Griechische zu allem, was am Ende liegt, in der Höhe wie in der Ferne.
 
-Ein Reicher, den das Feuer quält, bittet, dass [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] „*den* akron *seines Fingers ins Wasser taucht*“ (*Lukas* 16:24). Anderswo nimmt das Wort die ganze Breite der Welt ein: Die Auserwählten werden gesammelt „*vom* akron *der* **ʾèřèts** *bis zum* akron *der* **shāmayim**“ (*Markus* 13:27).
+[[Le-riche-a-la-porte-d-ʾElʿazar|Ein Reicher]], den das Feuer quält, bittet, dass [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] „*den* akron *seines Fingers ins Wasser taucht*“ (*Lukas* 16:24). Anderswo nimmt das Wort die ganze Breite der Welt ein: Die Auserwählten werden gesammelt „*vom* akron *der* **ʾèřèts** *bis zum* akron *der* **shāmayim**“ (*Markus* 13:27).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es ebenso. Am häufigsten gibt es dort (*qātsèh* / קָצֶה | *akron* / ἄκρον) wieder, „das äußerste Ende“, an 14 von 44 verglichenen Stellen; und zehnmal den Daumen oder die große Zehe, *bohèn*, die Enden des Körpers.
 

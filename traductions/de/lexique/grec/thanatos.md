@@ -19,7 +19,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet 
 
 Aber dreißigmal steht im Hebräischen *dèvèř*, ==die Pest==. Das Griechische hat nicht den Namen einer Krankheit genommen. Es schreibt „der Tod“.
 
-Das wirft vielleicht Licht auf einen Reiter in der *Offenbarung*. Er heißt *Thanatos*, der *hadēs*, der Bereich der Toten, folgt ihm, und sie bekommen die Macht zu töten, „*durch das Schwert, durch den Hunger, durch* thanatō *und durch die Tiere*“ (*Offenbarung* 6:8). Durch den Tod töten, das ist seltsam. Nun gehören Schwert, Hunger und Pest bei [[Yirmeyahu|YiřməYāhū]] zusammen (*Jeremia* 14:12). Man kann hier also die Pest hören.
+Das wirft vielleicht Licht auf [[Le-cavalier-au-cheval-verdatre|einen Reiter]] in der *Offenbarung*. Er heißt *Thanatos*, der *hadēs*, der Bereich der Toten, folgt ihm, und sie bekommen die Macht zu töten, „*durch das Schwert, durch den Hunger, durch* thanatō *und durch die Tiere*“ (*Offenbarung* 6:8). Durch den Tod töten, das ist seltsam. Nun gehören Schwert, Hunger und Pest bei [[Yirmeyahu|YiřməYāhū]] zusammen (*Jeremia* 14:12). Man kann hier also die Pest hören.
 
 ### Ein Land, ein Herr
 

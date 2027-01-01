@@ -11,7 +11,7 @@
 
 ### The road
 
-A sower throws his seed. Some of it falls “*along the* hodon”, and the birds eat it (*Matthew* 13:4). The (*hodos* / ὁδός) is first of all that: the path, the road people travel on. [[Bar-Timai|Bař-Tīmay]], a blind beggar, is sitting at the side of it (*Mark* 10:46).
+[[Le-semeur|A sower]] throws his seed. Some of it falls “*along the* hodon”, and the birds eat it (*Matthew* 13:4). The (*hodos* / ὁδός) is first of all that: the path, the road people travel on. [[Bar-Timai|Bař-Tīmay]], a blind beggar, is sitting at the side of it (*Mark* 10:46).
 
 The word also means the journey. The Twelve must take nothing “*for the* hodon”, except a staff (*Mark* 6:8). And distances are counted with it: the [[Mont-des-Oliviers|Mount of Olives]] is near [[Yerushalayim|Yəřūshālayim]], “*a* hodon *of shabbāth away*” (*Acts of the Apostles* 1:12).
 

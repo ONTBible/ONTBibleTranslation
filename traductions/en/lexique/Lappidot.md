@@ -16,7 +16,7 @@
 It appears ==only once==, and not as someone: as a title of [[Devorah|Dəvōřāh]]. *ʾishshāh nəvīʾāh, ʾéshèth Lappīdōth* — an **ʾishshāh** who is a **nāvīʾ**, *ʾéshèth Lappīdōth*. And this expression ==can be read in two ways==, both of which the Hebrew leaves open:
 
 - *ʾéshèth* is the construct form of **ʾishshāh**, and *ʾéshèth X* ordinarily means ==the **ʾishshāh** of X== — it is the phrase used in the same chapter for [[Yaʿel|Yāʿél]], *ʾéshèth [[Ḥever-le-Qeni|Ḥèvèř]]*. Lappīdōth is then ==her **ʾīsh**==, and the text says nothing more about him;
-- but *ʾéshèth* also means ==an **ʾishshāh** of== such and such a quality — *ʾéshèth ḥayil*, the **ʾishshāh** of strength. *ʾéshèth Lappīdōth* would then be ==an **ʾishshāh** of torches==, an **ʾishshāh** of flame.
+- but *ʾéshèth* also means ==an **ʾishshāh** of== such and such a quality — **ʾéshèth** **ḥayil**, the **ʾishshāh** of strength. *ʾéshèth Lappīdōth* would then be ==an **ʾishshāh** of torches==, an **ʾishshāh** of flame.
 
 A rabbinic tradition found a third path: it makes Lappīdōth ==another name for [[Baraq|Bāřāq]]==, whose **shém** means *lightning* — torches and lightning, the fire from below and the fire from above. ==The text does not make this connection==, and the ONT does not make it in its place.
 

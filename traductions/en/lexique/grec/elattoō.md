@@ -6,7 +6,7 @@
 
 ## What the word says
 
-“*He must grow, and I must become less*” (*John* 3:30). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] has just compared himself to the bridegroom's friend, who is happy to hear his voice. The verb (*elattoō* / ἐλαττόω) means “make less”: lowering an amount, a strength, a rank.
+“*He must grow, and I must become less*” (*John* 3:30). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] has just compared himself to [[L-ami-de-l-epoux|the bridegroom's friend]], who is happy to hear his voice. The verb (*elattoō* / ἐλαττόω) means “make less”: lowering an amount, a strength, a rank.
 
 The letter to the Hebrews quotes a psalm about human beings: “*You* ēlattōsas *him a little, compared with the* **malʾākhīm**” (*Hebrews* 2:7). The Hebrew says: “*you made him lack a little, compared with* **ʾĔlohīm**” (*Psalms* 8:6 (8:5)), with the verb *ḥāsar*, “lack”. The letter recognizes this man in [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], brought low, then crowned with **kāvōd** (*Hebrews* 2:9).
 

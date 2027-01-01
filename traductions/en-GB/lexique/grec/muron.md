@@ -18,7 +18,7 @@ Plain oil is called *elaion*. (*Muron* / μύρον) is perfumed oil, the kind t
 
 ### The price
 
-In [[Beit-Anyah|Béth-ʿAnyāh]], some people are indignant and do the sums: “*This* muron *could have been sold for more than three hundred denarii and given to the poor*” (*Mark* 14:5). In Revelation, it stands among the spices, on the list of goods that no one buys any more when the great city falls (*Revelation* 18:13).
+In [[Beit-Anyah|Béth-ʿAnyāh]], some people are indignant and do the sums: “*This* muron *could have been sold for more than three hundred denarii and given to the poor*” (*Mark* 14:5). In Revelation, it stands among the spices, on the list of goods that no one buys any more when [[La-grande-prostituee|the great city]] falls (*Revelation* 18:13).
 
 ### For the dead
 

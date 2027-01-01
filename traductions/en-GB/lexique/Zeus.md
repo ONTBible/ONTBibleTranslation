@@ -32,7 +32,7 @@ In 1909, two ancient inscriptions were found near [[Lustra|Lustra]]. One speaks 
 
 ## His name in the Temple
 
-About two centuries earlier, a Greek king, Antiochos, had tried to impose Greek customs in Judea. The book of *Maccabees* tells that he had the Temple of [[Yerushalayim|Yəřūshālayim]] called by the name of Olympian Zeus (*2 Maccabees* 6:2).
+About two centuries earlier, a Greek king, Antiochus, had tried to impose Greek customs in Judea. The book of *Maccabees* tells that he had the Temple of [[Yerushalayim|Yəřūshālayim]] called by the name of Olympian Zeus (*2 Maccabees* 6:2).
 
 ## See also
 
@@ -41,7 +41,7 @@ The one named with him: [[Hermes-dieu-des-Grecs|Hermēs]]. His sons, on a ship: 
 ## How we know this
 
 - ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/). Zeus is named in it twice: *Acts of the Apostles* 14:12 and 14:13.
-- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/Z/zeus.html), article *Zeus*: the king of the gods, the “protector of strangers”, Antiochos and the Temple.
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/Z/zeus.html), article *Zeus*: the king of the gods, the “protector of strangers”, Antiochus and the Temple.
 - [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/J/jupiter.html), article *Jupiter*: the gods of the land called Zeus in Asia Minor.
 - [“Zeus”, English *Wikipedia*](https://en.wikipedia.org/wiki/Zeus): the meaning of the name, the sky and the lightning, the two inscriptions of 1909.
 

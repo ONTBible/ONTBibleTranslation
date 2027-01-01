@@ -10,7 +10,7 @@
 
 ### Taking what is held out
 
-A steward says to a man who owes oil: “Dexai *your bill, sit down quickly and write fifty*” (*Luke* 16:6). The verb (*dekhomai* / δέχομαι) means to take, but ==to take what is offered to you==. It is also said of a liquid that you catch in a vessel.
+[[L-intendant-habile|A steward]] says to [[Le-debiteur-d-huile|a man who owes oil]]: “Dexai *your bill, sit down quickly and write fifty*” (*Luke* 16:6). The verb (*dekhomai* / δέχομαι) means to take, but ==to take what is offered to you==. It is also said of a liquid that you catch in a vessel.
 
 In the Temple, [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] is there when the parents bring in the little child, “*and he himself* edexato *him in his arms*” (*Luke* 2:28).
 

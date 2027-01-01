@@ -17,7 +17,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspr
 
 ### Warnen
 
-Ein Reicher leidet Qualen und denkt an seine fünf Brüder. Er bittet darum, dass einer zu ihnen geht, „*damit er sie* diamarturētai *und nicht auch sie an diesen Ort der Qual kommen*“ (*Lukas* 16:28).
+[[Le-riche-a-la-porte-d-ʾElʿazar|Ein Reicher]] leidet Qualen und denkt an seine fünf Brüder. Er bittet darum, dass einer zu ihnen geht, „*damit er sie* diamarturētai *und nicht auch sie an diesen Ort der Qual kommen*“ (*Lukas* 16:28).
 
 Auch [[Shaʾul-de-Tarsos|Shāʾūl]] wird gewarnt: Von Stadt zu Stadt *diamarturetai* die **Řūaḥ ha-Qodèsh**, dass Fesseln auf ihn warten (*Apostelgeschichte* 20:23).
 

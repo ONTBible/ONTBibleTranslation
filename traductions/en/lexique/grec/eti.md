@@ -8,7 +8,7 @@
 
 ### What lasts
 
-A son is coming home to his father. “*While he was* eti *far off, his father saw him*” (*Luke* 15:20). (*eti* / ἔτι) means “still”: one situation is going on when something else happens.
+[[Le-fils-qui-part-au-loin|A son]] is coming home to [[Le-pere-des-deux-fils|his father]]. “*While he was* eti *far off, his father saw him*” (*Luke* 15:20). (*eti* / ἔτι) means “still”: one situation is going on when something else happens.
 
 The word likes this kind of meeting. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is *eti* speaking when people come to tell a father that his daughter is dead (*Mark* 5:35). And [[Shaʾul-de-Tarsos|Shāʾūl]] writes: “*we were* eti *among those who miss the mark, when the Anointed One died for us*” (*Romans* 5:8).
 
@@ -22,7 +22,7 @@ The book of Revelation uses this word more than any other book, 22 times out of 
 
 The word can also count. If your brother does not listen to you, take with you “eti *one or two*” (*Matthew* 18:16). Here it means “in addition”. In front of “more”, it adds force: may your love overflow “eti *more and more*” (*Philippians* 1:9).
 
-It also says what is left. The poor of the city have come in to the feast, and the servant reports: “eti *there is room*” (*Luke* 14:22).
+It also says what is left. The poor of the city have come in to the feast, and [[Le-serviteur-du-grand-repas|the servant]] reports: “eti *there is room*” (*Luke* 14:22).
 
 ### The Hebrew ʿōd
 

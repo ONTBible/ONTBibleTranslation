@@ -14,7 +14,7 @@ Es la primera comida, la que se toma temprano. El nombre (*ariston* / ἄρισ�
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la distingue de la comida de la noche cuando le habla al que lo ha invitado: «*Cuando hagas un* ariston *o una cena, no llames a tus amigos […]*» (*Lucas* 14:12). Ellos podrían devolver la invitación. Le dice que llame más bien a los pobres.
 
-Una comida con ese nombre puede ser un gran banquete. En una parábola, un rey manda decir a los invitados a la boda: «*Miren, he preparado mi* ariston; *ya se han matado mis toros y mis animales cebados, todo está listo*» (*Mateo* 22:4). Es que, en el griego tardío, la palabra vale también para la comida principal, la que hasta entonces se llamaba *deipnon*.
+Una comida con ese nombre puede ser un gran banquete. En una parábola, [[Le-roi-des-noces|un rey]] manda decir a los invitados a la boda: «*Miren, he preparado mi* ariston; *ya se han matado mis toros y mis animales cebados, todo está listo*» (*Mateo* 22:4). Es que, en el griego tardío, la palabra vale también para la comida principal, la que hasta entonces se llamaba *deipnon*.
 
 ## Cómo lo sabemos
 

@@ -21,7 +21,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, the 30 uses compar
 
 ### Seven, then two
 
-More than half of the uses, 7 out of 12, are in *Revelation*. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] turns towards a voice: “*I saw seven golden* lukhnias” (*Revelation* 1:12). He learns that they are seven **qāhāl** (1:20). The one in [[Efesos]] is warned that its own may be removed from its place (2:5). Further on, two witnesses are called “*the two olive trees and the two* lukhniai”, standing before the Lord (*Revelation* 11:4).
+More than half of the uses, 7 out of 12, are in *Revelation*. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] turns towards a voice: “*I saw seven golden* lukhnias” (*Revelation* 1:12). He learns that they are seven **qāhāl** (1:20). The one in [[Efesos]] is warned that its own may be removed from its place (2:5). Further on, [[Les-deux-temoins-de-la-vision|two witnesses]] are called “*the two olive trees and the two* lukhniai”, standing before the Lord (*Revelation* 11:4).
 
 ## How we know this
 

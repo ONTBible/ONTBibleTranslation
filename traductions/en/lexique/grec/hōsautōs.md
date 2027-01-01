@@ -11,9 +11,9 @@
 
 ### The same thing, again
 
-The owner of a vineyard goes out in the morning to look for workers, then goes out again several times. Around the sixth hour and around the ninth, “*he did* hōsautōs” (*Matthew* 20:5). The word (*hōsautōs* / ὡσαύτως) joins *hōs*, “as”, and the adverb of *autos*, “the same”: in the same way.
+[[Le-maitre-de-la-vigne-aux-ouvriers|The owner of a vineyard]] goes out in the morning to look for workers, then goes out again several times. Around the sixth hour and around the ninth, “*he did* hōsautōs” (*Matthew* 20:5). The word (*hōsautōs* / ὡσαύτως) joins *hōs*, “as”, and the adverb of *autos*, “the same”: in the same way.
 
-It saves repeating. In a story told to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], seven brothers marry the same woman one after another and die without children; at the third, the story says only “*and the third* hōsautōs” (*Mark* 12:21). Often the verb is missing, and the sentence before has to supply it. For the cup at the meal: “hōsautōs *also the cup, after the supper*” (*1 Corinthians* 11:25).
+It saves repeating. In a story told to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Les-sept-freres|seven brothers]] marry [[La-femme-aux-sept-freres|the same woman]] one after another and die without children; at the third, the story says only “*and the third* hōsautōs” (*Mark* 12:21). Often the verb is missing, and the sentence before has to supply it. For the cup at the meal: “hōsautōs *also the cup, after the supper*” (*1 Corinthians* 11:25).
 
 ### Almost a synonym
 

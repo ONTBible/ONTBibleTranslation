@@ -9,7 +9,7 @@
 
 ## What the word says
 
-Who is the trustworthy steward, whom the master will set “*over his* therapeias, *to give out the ration of wheat at the right time*” (*Luke* 12:42)? Here (*therapeia* / θεραπεία) means the servants of the house, all of them together.
+Who is [[Le-serviteur-sage-ou-mauvais|the trustworthy steward]], whom the master will set “*over his* therapeias, *to give out the ration of wheat at the right time*” (*Luke* 12:42)? Here (*therapeia* / θεραπεία) means the servants of the house, all of them together.
 
 It is first of all service, the care you give. The Greeks said it of the gods, of parents, of children, of animals and even of plants. Caring for the sick is only one case of it, and that is where our word “therapy” comes from.
 

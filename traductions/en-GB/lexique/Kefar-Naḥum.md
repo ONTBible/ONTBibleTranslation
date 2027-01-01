@@ -30,7 +30,7 @@ Then the crowd is so great that no one can get in any more: four men open up the
 
 And it is to this village, the most favoured one, that the hardest word is spoken: “and you, Kəfař-Naḥūm, will you be raised up to the **shāmayim**? ==You will go down to *Hadēs*.==” And the verse goes on: if the acts of power done in it had been done in [[Sedom|Sədom]], ==[[Sedom|Sədom]] would still be standing== (*Matthew* 11:23).
 
-The sentence is not new. It is the one that [[Yeshaʿyahu|YəshaʿYāhū]] addresses to the king of [[Bāvèl]], who was saying “I will go up to the **shāmayim**”: “==it is to **Shəʾōl** that you go down==” (*Isaiah* 14:13-15). The Greek of the Bəsōřōth writes *Hadēs*, the word by which the Septuagint translates **Shəʾōl**. The Bəsōřōth do not name the king: ==they only take up the verdict on him==.
+The sentence is not new. It is the one that [[Yeshaʿyahu|YəshaʿYāhū]] addresses to [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|the king]] of [[Bāvèl]], who was saying “I will go up to the **shāmayim**”: “==it is to **Shəʾōl** that you go down==” (*Isaiah* 14:13-15). The Greek of the Bəsōřōth writes *Hadēs*, the word by which the Septuagint translates **Shəʾōl**. The Bəsōřōth do not name the king: ==they only take up the verdict on him==.
 
 ### The long speech about bread
 

@@ -10,7 +10,7 @@
 
 ### La paz que se firma
 
-Un rey ve venir un ejército dos veces más fuerte que el suyo. Manda mensajeros cuando todavía está lejos, «*a preguntar qué lleva a la* eirēnēn» (*Lucas* 14:32). Esa es la (*eirēnē* / εἰρήνη) de los griegos: ==lo contrario de la guerra==. Se firma, se guarda, se rompe. La palabra nombra también el tratado. Una diosa lleva ese nombre, Eirēnē, hija de [[Zeus]] y de Temis.
+[[Le-roi-qui-compte-ses-soldats|Un rey]] ve venir un ejército dos veces más fuerte que el suyo. Manda mensajeros cuando todavía está lejos, «*a preguntar qué lleva a la* eirēnēn» (*Lucas* 14:32). Esa es la (*eirēnē* / εἰρήνη) de los griegos: ==lo contrario de la guerra==. Se firma, se guarda, se rompe. La palabra nombra también el tratado. Una diosa lleva ese nombre, Eirēnē, hija de [[Zeus]] y de Temis.
 
 ### El *shālōm* debajo de la palabra
 

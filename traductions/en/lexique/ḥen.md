@@ -35,7 +35,7 @@ Look at [[Noaḥ]]. One verse says that he found ḥén. The next one says that 
 
 ## The ḥén you can see
 
-The word has a second face: ==charm==, what draws the eye. A “*stone of ḥén*” is a precious stone (Proverbs 17:8). And the poem that closes Proverbs warns: “*ḥén is a lie and beauty is vapor; the **ʾishshāh** who has the **yiřʾāh** of **YHWH**, she is the one who will be praised*” (Proverbs 31:30).
+The word has a second face: ==charm==, what draws the eye. A “*stone of ḥén*” is a precious stone (Proverbs 17:8). And the poem that closes Proverbs warns: “*ḥén is a lie and beauty is vapor;* [[La-ʾeshet-ḥayil|the]] **ʾishshāh** *who has the **yiřʾāh** of **YHWH**, she is the one who will be praised*” (Proverbs 31:30).
 
 English “grace” can do this too: a dancer has it, and so does a kind host. In both languages the two meanings touch. In Hebrew you can see where they meet: ==in the eye of the one who is looking==.
 

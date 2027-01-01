@@ -24,7 +24,7 @@ No dice que [[Malki-tsedeq|Malkī-Tsèdèq]] se haya equivocado de dios. Dice qu
 
 ## Dónde vuelve
 
-Las dos palabras juntas aparecen solo cinco veces: cuatro en esta escena, una en un salmo (Salmos 78:35). **ʿÈlyōn** solo es más frecuente. Le gustan la poesía y los lugares desde donde se mira de lo alto. **ʿÈlyōn** les da su parte a los **gōyim** (Deuteronomio 32:8). Y a **ʿÈlyōn** sueña con parecerse el rey de [[Bavel|Bāvèl]], antes de su caída (Isaías 14:14).
+Las dos palabras juntas aparecen solo cinco veces: cuatro en esta escena, una en un salmo (Salmos 78:35). **ʿÈlyōn** solo es más frecuente. Le gustan la poesía y los lugares desde donde se mira de lo alto. **ʿÈlyōn** les da su parte a los **gōyim** (Deuteronomio 32:8). Y a **ʿÈlyōn** sueña con parecerse [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|el rey]] de [[Bavel|Bāvèl]], antes de su caída (Isaías 14:14).
 
 La ONT conserva el nombre en hebreo. «El Altísimo» suena a alabanza, a algo que se dice de rodillas. En la escena hay dos hombres de pie, de dos países, y ==un nombre que los dos reconocen==.
 

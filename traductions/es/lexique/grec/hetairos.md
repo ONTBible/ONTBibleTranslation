@@ -12,7 +12,7 @@
 
 Se come en la misma mesa, se sirve al mismo jefe, se sigue al mismo maestro: se es (*hetairos* / ἑταῖρος), compañero. Los griegos la dijeron de los compañeros de armas, de los alumnos de Sócrates, de los jinetes de los reyes de [[Makedonia]]. La palabra dice que se comparte algo.
 
-*Mateo* es el único que la emplea, tres veces, y siempre para dirigirse a alguien. Un patrón le responde al trabajador que se queja: «Hetaire, *no te hago ningún daño*» (*Mateo* 20:13). Un rey le habla a un invitado: «Hetaire, *¿cómo entraste aquí sin tener un vestido de boda?*» (*Mateo* 22:12).
+*Mateo* es el único que la emplea, tres veces, y siempre para dirigirse a alguien. [[Le-maitre-de-la-vigne-aux-ouvriers|Un patrón]] le responde al [[L-ouvrier-qui-murmure|trabajador que se queja]]: «Hetaire, *no te hago ningún daño*» (*Mateo* 20:13). [[Le-roi-des-noces|Un rey]] le habla a [[L-homme-sans-habit-de-noces|un invitado]]: «Hetaire, *¿cómo entraste aquí sin tener un vestido de boda?*» (*Mateo* 22:12).
 
 La tercera vez, [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] acaba de besar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], que le dice: «Hetaire, *aquello para lo que estás aquí*» (*Mateo* 26:50). La frase griega queda cortada. Se oye en ella una pregunta, «¿para qué estás aquí?», o una orden, «hazlo».
 

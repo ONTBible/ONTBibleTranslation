@@ -14,7 +14,7 @@ El sentido propio queda en una ley sobre el buey que trilla el grano: «*No* fim
 
 En todos los demás casos, el bozal se le pone a algo que no es un animal. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice a una **řūaḥ** impura: «Fimōthēti, *y sal de él*» (*Marcos* 1:25). Le habla igual al mar embravecido: «*Calla,* pefimōso» (*Marcos* 4:39). ==«Quédate con el bozal puesto»: la orden trata al mar como a un animal.==
 
-En una parábola, un hombre ha entrado en la boda sin el traje de fiesta. El rey le pregunta cómo, «*y él* efimōthē» (*Mateo* 22:12). Se quedó sin palabras.
+En una parábola, [[L-homme-sans-habit-de-noces|un hombre]] ha entrado en la boda sin el traje de fiesta. [[Le-roi-des-noces|El rey]] le pregunta cómo, «*y él* efimōthē» (*Mateo* 22:12). Se quedó sin palabras.
 
 ## Cómo lo sabemos
 

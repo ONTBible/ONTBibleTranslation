@@ -14,7 +14,7 @@ Un esclavo podría escaparse, y se queda. Un soldado mantiene su puesto. Un vino
 
 Es también la vida lo que les falta a los **kohănīm**: fueron muchos, «*porque la muerte les impedía* paramenein» (*Hebreos* 7:23).
 
-[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] lo emplea para el que se inclina hacia la ley perfecta y permanece en ella (*Santiago* 1:25). El otro, el hombre del espejo, se había mirado y luego se había ido.
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] lo emplea para el que se inclina hacia la ley perfecta y permanece en ella (*Santiago* 1:25). El otro, [[L-homme-au-miroir|el hombre del espejo]], se había mirado y luego se había ido.
 
 ## Cómo lo sabemos
 

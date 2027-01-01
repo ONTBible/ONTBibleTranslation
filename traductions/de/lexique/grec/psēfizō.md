@@ -8,9 +8,9 @@
 
 Zum Zählen verschiebt man kleine Kiesel. Der Kiesel heißt *psēfos*, und so zu rechnen heißt (*psēfizō* / ψηφίζω). In einer anderen Form bedeutet dasselbe Verb „abstimmen“: Man stimmte ab, indem man einen Kiesel hinlegte. Hier geht es nur ums Rechnen.
 
-„*Wer von euch, der einen Turm bauen will, setzt sich nicht zuerst hin und* psēfizei *die Kosten, um zu sehen, ob er genug hat, um fertig zu werden?*“ (*Lukas* 14:28). Sonst legt er das Fundament, muss aufhören, und man lacht über ihn.
+„[[L-homme-qui-batit-une-tour|Wer von euch]], *der einen Turm bauen will, setzt sich nicht zuerst hin und* psēfizei *die Kosten, um zu sehen, ob er genug hat, um fertig zu werden?*“ (*Lukas* 14:28). Sonst legt er das Fundament, muss aufhören, und man lacht über ihn.
 
-Die andere Rechnung betrifft einen Namen. Im Griechischen dienten die Buchstaben als Ziffern, und man konnte ein Wort berechnen, indem man seine Buchstaben zusammenzählte. „*Wer Verstand hat, soll die Zahl des Tieres* psēfisatō, *denn es ist die Zahl eines Menschen, und seine Zahl ist sechshundertsechsundsechzig*“ (*Offenbarung* 13:18). Den Namen nennt der Vers nicht.
+Die andere Rechnung betrifft einen Namen. Im Griechischen dienten die Buchstaben als Ziffern, und man konnte ein Wort berechnen, indem man seine Buchstaben zusammenzählte. „*Wer Verstand hat, soll die Zahl* [[Le-huitieme-roi-de-la-vision|des Tieres]] psēfisatō, *denn es ist die Zahl eines Menschen, und seine Zahl ist sechshundertsechsundsechzig*“ (*Offenbarung* 13:18). Den Namen nennt der Vers nicht.
 
 ## Woher wir das wissen
 

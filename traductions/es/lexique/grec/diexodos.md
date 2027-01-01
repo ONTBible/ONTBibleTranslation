@@ -12,7 +12,7 @@ Una calle sale de la ciudad y se vuelve camino: ahí está la (*diexodos* / δι
 
 En la Septuaginta, el hebreo tiene sobre todo (*tōtsāʾōth* / תּוֹצָאוֹת | *diexodos* / διέξοδος), las salidas: catorce de las veintiuna veces. Es a menudo el punto donde termina una frontera (*Josué* 15:4).
 
-Un rey, cuyos invitados no quisieron venir, envía a sus servidores: «*Vayan, pues, a las* diexodous *de los caminos, y a todos los que encuentren, invítenlos a la boda*» (*Mateo* 22:9). Un diccionario ve ahí el lugar donde los caminos se separan; otro piensa en las grandes vías que salen de la ciudad.
+[[Le-roi-des-noces|Un rey]], cuyos invitados no quisieron venir, envía a sus servidores: «*Vayan, pues, a las* diexodous *de los caminos, y a todos los que encuentren, invítenlos a la boda*» (*Mateo* 22:9). Un diccionario ve ahí el lugar donde los caminos se separan; otro piensa en las grandes vías que salen de la ciudad.
 
 ## Cómo lo sabemos
 

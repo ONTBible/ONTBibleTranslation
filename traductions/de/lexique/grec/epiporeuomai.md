@@ -12,7 +12,7 @@ Eine Menge sammelt sich. Aus jeder Stadt haben sich Leute zu [[Yeshuaʿ-de-Natsr
 
 Im Griechischen steht das Verb auch für ein Heer, das ein Land durchzieht, oder für jemanden, der vor eine Versammlung tritt. Man kann sogar eine Sache in Gedanken oder mit dem Blick durchgehen.
 
-Diesen Leuten aus mehreren Städten erzählt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] das Gleichnis von einem Mann, der sich ebenfalls auf den Weg macht: dem Sämann.
+Diesen Leuten aus mehreren Städten erzählt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] das Gleichnis von einem Mann, der sich ebenfalls auf den Weg macht: [[Le-semeur|dem Sämann]].
 
 ## Woher wir das wissen
 

@@ -16,7 +16,7 @@ Unser Wort „Despot“ kommt von *despotēs*, mit einer Härte, die das Griechi
 
 ### Ein Mann aus den Gleichnissen
 
-Das Wort steht zwölfmal, immer in den Erzählungen über [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und meistens in einem Vergleich. Der Mann geht früh am Morgen hinaus und heuert Arbeiter für seinen Weinberg an (*Matthäus* 20:1). Seine Knechte wundern sich über das Unkraut auf seinem Feld (*Matthäus* 13:27). Als seine Gäste absagen, lässt er die Armen und die Gebrechlichen holen (*Lukas* 14:21).
+Das Wort steht zwölfmal, immer in den Erzählungen über [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und meistens in einem Vergleich. [[Le-maitre-de-la-vigne-aux-ouvriers|Ein Mann]] geht früh am Morgen hinaus und heuert Arbeiter für seinen Weinberg an (*Matthäus* 20:1). In einer anderen Geschichte wundern sich die Knechte [[Le-maitre-du-champ-aux-ivraies|eines Herrn]] über das Unkraut auf seinem Feld (*Matthäus* 13:27). In einer dritten sagen die Gäste [[L-homme-au-grand-repas|eines Mannes]] ab, und er lässt die Armen und die Gebrechlichen holen (*Lukas* 14:21).
 
 ### Die Tür
 

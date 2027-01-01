@@ -22,7 +22,7 @@ Im Augenblick seines Todes ruft er mit lauter Stimme und „*ließ die* **řūa�
 
 ### Die Schuld, die man nicht mehr einfordert
 
-Ein Herr hat einen Knecht voller Schulden. Von Mitleid ergriffen, lässt er ihn frei, „*und die Schuld* afēken *er ihm*“ (*Matthäus* 18:27). Er hält sie ihm nicht länger vor. Daher kommt der Sinn, für den im Deutschen oft „vergeben“ steht: „Afes *uns unsere Schulden, wie auch wir sie denen erlassen haben, die uns etwas schulden*“ (*Matthäus* 6:12). Ebenso bekommt ein Gelähmter zu hören, dass seine **ḥattāʾth** losgelassen sind (*Markus* 2:5).
+[[Le-roi-qui-regle-ses-comptes|Ein Herr]] hat [[Le-serviteur-sans-pitie|einen Knecht]] voller Schulden. Von Mitleid ergriffen, lässt er ihn frei, „*und die Schuld* afēken *er ihm*“ (*Matthäus* 18:27). Er hält sie ihm nicht länger vor. Daher kommt der Sinn, für den im Deutschen oft „vergeben“ steht: „Afes *uns unsere Schulden, wie auch wir sie denen erlassen haben, die uns etwas schulden*“ (*Matthäus* 6:12). Ebenso bekommt ein Gelähmter zu hören, dass seine **ḥattāʾth** losgelassen sind (*Markus* 2:5).
 
 Bei „vergeben“ denkt man an das, was man fühlt. Das griechische Verb beschreibt, was man mit der Forderung macht.
 

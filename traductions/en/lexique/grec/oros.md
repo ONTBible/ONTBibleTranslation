@@ -11,7 +11,7 @@
 
 ### The mountain and the region
 
-A height that rises above the land: (*oros* / ὄρος). The Greek does not tell the size. The word serves for a great peak as well as for a rise above a lake. In the plural, or with a simple article, it can mean a whole region: the heights, as opposed to the lowlands. A man has a hundred sheep, one of them wanders off, and he leaves the others “*on the* orē” (*Matthew* 18:12).
+A height that rises above the land: (*oros* / ὄρος). The Greek does not tell the size. The word serves for a great peak as well as for a rise above a lake. In the plural, or with a simple article, it can mean a whole region: the heights, as opposed to the lowlands. [[Le-berger-aux-cent-brebis|A man]] has a hundred sheep, one of them wanders off, and he leaves the others “*on the* orē” (*Matthew* 18:12).
 
 ### The Hebrew word
 

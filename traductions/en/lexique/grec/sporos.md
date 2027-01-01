@@ -9,11 +9,11 @@
 
 ## What the word says
 
-A man throws the (*sporos* / σπόρος) on the ground. Then he sleeps, he gets up, night and day, “*and the* sporos *sprouts and grows tall, he does not know how*” (*Mark* 4:27). This is how [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] describes the reign of **ʾĔlohīm**.
+[[L-homme-qui-seme-et-qui-dort|A man]] throws the (*sporos* / σπόρος) on the ground. Then he sleeps, he gets up, night and day, “*and the* sporos *sprouts and grows tall, he does not know how*” (*Mark* 4:27). This is how [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] describes the reign of **ʾĔlohīm**.
 
 The word comes from *speirō*, “to sow”. At first it meant the sowing, the gesture and the season. Later it came to mean ==what is sown==: the grain in the hand. That is the meaning found here.
 
-In the story of the sower, the explanation fits on one line: “*The* sporos *is the* **dāvāř** of **ʾĔlohīm**” (*Luke* 8:11).
+In the story of the [[Le-semeur|sower]], the explanation fits on one line: “*The* sporos *is the* **dāvāř** of **ʾĔlohīm**” (*Luke* 8:11).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] uses it to speak of a collection. The one who supplies “*a* sporon *to the sower and bread to eat*” will supply and multiply “*your* sporon” (*2 Corinthians* 9:10). The second time, the grain is what they give to the poor.
 

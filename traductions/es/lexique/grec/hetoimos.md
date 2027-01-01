@@ -11,7 +11,7 @@
 
 ### La mesa está puesta
 
-Los toros están sacrificados, la comida espera. Un rey manda buscar a sus invitados para la boda de su hijo: «*todo está* hetoima, *vengan*» (*Mateo* 22:4). Está (*hetoimos* / ἕτοιμος) lo que está ahí, a mano, y se puede usar enseguida. El griego lo dice de una comida, y también del dinero en efectivo.
+Los toros están sacrificados, la comida espera. [[Le-roi-des-noces|Un rey]] manda buscar a sus invitados para la boda de [[Le-fils-du-roi-des-noces|su hijo]]: «*todo está* hetoima, *vengan*» (*Mateo* 22:4). Está (*hetoimos* / ἕτοιμος) lo que está ahí, a mano, y se puede usar enseguida. El griego lo dice de una comida, y también del dinero en efectivo.
 
 Una cosa *hetoimos* no está forzosamente terminada. La sala de arriba es «*grande, arreglada*, hetoimon» (*Marcos* 14:15), y los discípulos todavía deben preparar en ella la *Pèsaḥ*.
 

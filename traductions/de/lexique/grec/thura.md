@@ -12,7 +12,7 @@
 
 ### Was auf- und zugeht
 
-„*Die* thura *ist schon zu, und meine kleinen Kinder sind mit mir im Bett*“, antwortet ein Mann, den man in der Nacht stört (*Lukas* 11:7). Die (*thura* / θύρα) ist die Tür eines Hauses, eines Zimmers, eines Gefängnisses, eines Grabes.
+„*Die* thura *ist schon zu, und meine kleinen Kinder sind mit mir im Bett*“, antwortet [[L-ami-deja-couche|ein Mann, den man in der Nacht stört]] (*Lukas* 11:7). Die (*thura* / θύρα) ist die Tür eines Hauses, eines Zimmers, eines Gefängnisses, eines Grabes.
 
 ### Die Öffnung und das Türblatt
 

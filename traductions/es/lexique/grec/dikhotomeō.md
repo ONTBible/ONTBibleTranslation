@@ -10,7 +10,7 @@
 
 Los geómetras griegos emplean (*dikhotomeō* / διχοτομέω) para una línea que se corta en dos. *Dikha*, «en dos», y *temnō*, «cortar»: nuestra «dicotomía» es de la misma familia.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo pone en la historia de un servidor. El hombre tiene la casa a su cargo. Su amo tarda, y entonces él golpea a los demás, come y se emborracha. El amo vuelve un día en que él no lo espera, «*y lo* dikhotomēsei, *y pondrá su parte con los que no confían*» (*Lucas* 12:46). *Mateo* 24:51 dice lo mismo, con «*los hipócritas*» al final.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo pone en la historia de un servidor. [[Le-serviteur-sage-ou-mauvais|El hombre]] tiene la casa a su cargo. Su amo tarda, y entonces él golpea a los demás, come y se emborracha. El amo vuelve un día en que él no lo espera, «*y lo* dikhotomēsei, *y pondrá su parte con los que no confían*» (*Lucas* 12:46). *Mateo* 24:51 dice lo mismo, con «*los hipócritas*» al final.
 
 ¿Hay que entender un cuerpo partido en dos? El griego conoce también un sentido más amplio, castigar con el máximo rigor, y se ha pensado en unos latigazos terribles. El versículo no lo decide. En *Lucas*, la frase siguiente habla justamente de golpes: el servidor que sabía y no hizo nada recibirá muchos (*Lucas* 12:47).
 

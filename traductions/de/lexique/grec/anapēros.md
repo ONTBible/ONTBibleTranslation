@@ -13,7 +13,7 @@ Wen setzt man auf die Gästeliste? Gewöhnlich seine Freunde, seine Brüder, sei
 
 Der (*anapēros* / ἀνάπηρος) ist der verstümmelte, verkrüppelte Mensch, der ein Glied oder dessen Gebrauch verloren hat. Das Wort kommt von *pēros*, das schon die Verstümmelung sagt. Die Handschriften von [[Loukas|Lūqās]] schreiben es auch *anapeiros*, ein bloßer Unterschied der Rechtschreibung.
 
-==Die Liste kehrt im folgenden Gleichnis fast genauso wieder.== Die ersten Gäste haben sich entschuldigt. Der Herr schickt seinen Knecht auf die Plätze und in die Gassen, um zu holen „*die Armen, die* anapeirous, *die Blinden und die Lahmen*“ (*Lukas* 14:21). Diese haben nichts, was sie zurückgeben könnten.
+==Die Liste kehrt im folgenden Gleichnis fast genauso wieder.== Die ersten Gäste haben sich entschuldigt. [[L-homme-au-grand-repas|Der Herr]] schickt [[Le-serviteur-du-grand-repas|seinen Knecht]] auf die Plätze und in die Gassen, um zu holen „*die Armen, die* anapeirous, *die Blinden und die Lahmen*“ (*Lukas* 14:21). Diese haben nichts, was sie zurückgeben könnten.
 
 ## Woher wir das wissen
 

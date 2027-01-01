@@ -11,7 +11,7 @@
 
 A mountain moves to another place. This is the image [[Shaʾul-de-Tarsos|Shāʾūl]] takes: “*if I have all trust, so as to* methistanai *mountains, but do not have love, I am nothing*” (*1 Corinthians* 13:2). The verb (*methistēmi* / μεθίστημι) means “to make stand elsewhere” what was standing here.
 
-It is used for a man who is removed from his post. A steward prepares for the day when he will be *metastathō*, dismissed (*Luke* 16:4). In the same way, **ʾĔlohīm** removes [[Shaʾul-fils-de-Qish|Shāʾūl son of Qīsh]] to set up [[Dawid|Dāwid]] (*Acts of the Apostles* 13:22). Is it the throne that is taken from him, or his life? The Greek allows both.
+It is used for a man who is removed from his post. [[L-intendant-habile|A steward]] prepares for the day when he will be *metastathō*, dismissed (*Luke* 16:4). In the same way, **ʾĔlohīm** removes [[Shaʾul-fils-de-Qish|Shāʾūl son of Qīsh]] to set up [[Dawid|Dāwid]] (*Acts of the Apostles* 13:22). Is it the throne that is taken from him, or his life? The Greek allows both.
 
 In [[Efesos]], a craftsman complains that [[Shaʾul-de-Tarsos|Shāʾūl]], by his words, has “metestēsen *a considerable crowd*” (*Acts of the Apostles* 19:26). Here, it is minds that are moved.
 

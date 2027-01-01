@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Mitten in der Nacht geht ein Mann zu seinem Freund. Er braucht drei Brote, eben ist ein Reisender angekommen. Der andere wird schließlich aufstehen und „*ihm geben, was er* khrēzei“ (*Lukas* 11:8). (*khrēzō* / χρῄζω) heißt: etwas nicht haben und es brauchen. Bei den Griechen ist einer, der einfach *khrēzei*, ohne jeden Zusatz, ein Armer. Das Verb kann auch „wünschen“ bedeuten.
+Mitten in der Nacht geht [[L-ami-qui-demande-trois-pains|ein Mann]] zu [[L-ami-deja-couche|seinem Freund]]. Er braucht drei Brote, eben ist [[L-ami-arrive-de-voyage|ein Reisender]] angekommen. Der andere wird schließlich aufstehen und „*ihm geben, was er* khrēzei“ (*Lukas* 11:8). (*khrēzō* / χρῄζω) heißt: etwas nicht haben und es brauchen. Bei den Griechen ist einer, der einfach *khrēzei*, ohne jeden Zusatz, ein Armer. Das Verb kann auch „wünschen“ bedeuten.
 
 Essen, trinken, sich kleiden: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt, man soll sich darum keine Sorgen machen. „*Euer Vater in den* **shāmayim** *weiß, dass ihr das alles* khrēzete“ (*Matthäus* 6:32).
 

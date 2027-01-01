@@ -11,7 +11,7 @@
 
 Weiter draußen als draußen: (*exōteros* / ἐξώτερος) ist die Steigerung von *exō*, „draußen“. Es bezeichnet, was im Verhältnis zu etwas anderem außen liegt.
 
-Nur *Matthäus* verwendet es, dreimal und immer für dasselbe: „*die* exōteron *Finsternis*“. Zweimal wird man von einem Festmahl dorthin geworfen. Viele werden kommen und sich mit [[ʾAvraham|ʾAvřāhām]] zu Tisch legen, während die Söhne der Königsherrschaft „*in die* exōteron *Finsternis hinausgeworfen werden*“ (*Matthäus* 8:12). Ein Gast, der ohne Festgewand zur Hochzeit gekommen ist, wird an Füßen und Händen gebunden und dorthin geworfen (*Matthäus* 22:13). Der dritte ist ein Knecht, der seinem Herrn nichts eingebracht hat (*Matthäus* 25:30).
+Nur *Matthäus* verwendet es, dreimal und immer für dasselbe: „*die* exōteron *Finsternis*“. Zweimal wird man von einem Festmahl dorthin geworfen. Viele werden kommen und sich mit [[ʾAvraham|ʾAvřāhām]] zu Tisch legen, während die Söhne der Königsherrschaft „*in die* exōteron *Finsternis hinausgeworfen werden*“ (*Matthäus* 8:12). [[L-homme-sans-habit-de-noces|Ein Gast, der ohne Festgewand zur Hochzeit gekommen ist]], wird an Füßen und Händen gebunden und dorthin geworfen (*Matthäus* 22:13). Der dritte ist [[Le-serviteur-qui-enterre-son-talent|ein Knecht]], der [[Le-maitre-des-talents|seinem Herrn]] nichts eingebracht hat (*Matthäus* 25:30).
 
 Der Text nennt davon nur die Dunkelheit, das Weinen und das Knirschen der Zähne.
 

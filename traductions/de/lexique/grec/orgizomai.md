@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Hausherr hat ein Essen vorbereitet, und die Gäste entschuldigen sich einer nach dem anderen. Der Knecht kommt zurück und sagt es ihm. „*Da sagte der Hausherr*, orgistheis, *zu seinem Knecht: Geh schnell hinaus*“ (*Lukas* 14:21). Zornig werden, das ist (*orgizomai* / ὀργίζομαι).
+[[L-homme-au-grand-repas|Ein Hausherr]] hat ein Essen vorbereitet, und die Gäste entschuldigen sich einer nach dem anderen. [[Le-serviteur-du-grand-repas|Der Knecht]] kommt zurück und sagt es ihm. „*Da sagte der Hausherr*, orgistheis, *zu seinem Knecht: Geh schnell hinaus*“ (*Lukas* 14:21). Zornig werden, das ist (*orgizomai* / ὀργίζομαι).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es vor allem für (*ḥāřāh* / חָרָה | *orgizomai* / ὀργίζομαι), vor Zorn entbrennen, an 19 von 32 verglichenen Stellen.
 

@@ -17,7 +17,7 @@ El (*arnion* / ἀρνίον) es un cordero. La palabra es un diminutivo, sacado
 
 ### La palabra del Apocalipsis
 
-De treinta usos, veintinueve están en ese libro. Todos designan a ese cordero, menos uno: una bestia que sube de la tierra tiene dos cuernos «*parecidos a un* arniō», y habla como un dragón (*Apocalipsis* 13:11).
+De treinta usos, veintinueve están en ese libro. Todos designan a ese cordero, menos uno: [[Le-faux-prophete-de-la-bete|una bestia]] que sube de la tierra tiene dos cuernos «*parecidos a un* arniō», y habla como un dragón (*Apocalipsis* 13:11).
 
 ==Este cordero actúa.== Abre los sellos (*Apocalipsis* 6:1). Hasta guía un rebaño: «el arnion *que está en medio del trono los apacentará*» (*Apocalipsis* 7:17).
 

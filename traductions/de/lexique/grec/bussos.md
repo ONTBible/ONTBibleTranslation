@@ -13,7 +13,7 @@ Das feinste Leinen und der Stoff, den man daraus webt: (*bussos* / βύσσος)
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt es trotzdem an 31 von 32 verglichenen Stellen ein anderes Wort wieder: (*shésh* / שֵׁשׁ | *bussos* / βύσσος). Das ist ==das Leinen der Wohnung==, das des Vorhangs, auf dem **kəřūv** dargestellt sind (*Exodus* 26:31).
 
-In einem Gleichnis macht ein reicher Mann es zu seiner Alltagskleidung: Er „*kleidete sich in Purpur und* busson“ (*Lukas* 16:19). Vor seinem Tor liegt ein Armer, von Geschwüren bedeckt.
+In einem Gleichnis macht [[Le-riche-a-la-porte-d-ʾElʿazar|ein reicher Mann]] es zu seiner Alltagskleidung: Er „*kleidete sich in Purpur und* busson“ (*Lukas* 16:19). Vor seinem Tor liegt ein Armer, von Geschwüren bedeckt.
 
 ## Woher wir das wissen
 

@@ -10,7 +10,7 @@
 
 ### Uno más
 
-Un sembrador echa la semilla. Una parte cae al borde del camino. Después «allo *cayó en el suelo pedregoso*» (*Marcos* 4:5). Sigue siendo semilla, la misma: simplemente, una parte más. Ese es el trabajo ordinario de (*allos* / ἄλλος), «otro»: ya se nombró una cosa, y se cuenta una nueva.
+[[Le-semeur|Un sembrador]] echa la semilla. Una parte cae al borde del camino. Después «allo *cayó en el suelo pedregoso*» (*Marcos* 4:5). Sigue siendo semilla, la misma: simplemente, una parte más. Ese es el trabajo ordinario de (*allos* / ἄλλος), «otro»: ya se nombró una cosa, y se cuenta una nueva.
 
 Se usa con un nombre o solo. Los visitantes venidos de oriente se vuelven «*por un* allē *camino*» (*Mateo* 2:12). Un enfermo, al borde del estanque, explica que no tiene a nadie: «*mientras llego yo, un* allos *baja antes que yo*» (*Juan* 5:7). Con el artículo, «el otro» cierra la lista: si te golpean la mejilla derecha, «*vuelve también* tēn allēn» (*Mateo* 5:39).
 

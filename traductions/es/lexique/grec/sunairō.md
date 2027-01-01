@@ -12,7 +12,7 @@
 
 Un amo manda llamar a sus servidores, y se arregla lo que se debe. El griego dice entonces (*sunairō* / συναίρω) *logon*: palabra por palabra, «levantar juntos la cuenta». *Airō* es alzar, y *sun*, «con». Los papiros usan la misma fórmula para ==hacer cuentas== entre dos personas.
 
-Solo *Mateo* tiene este verbo, tres veces, en dos parábolas de dinero. «*El reinado de los* **shāmayim** *fue comparado con un rey que quiso* sunarai *la cuenta con sus servidores*» (*Mateo* 18:23). Apenas ha empezado cuando le traen a un hombre que debe diez mil talentos. En el otro relato, el amo vuelve «*después de mucho tiempo*» y hace cuentas con aquellos a quienes había confiado su dinero (*Mateo* 25:19).
+Solo *Mateo* tiene este verbo, tres veces, en dos parábolas de dinero. «*El reinado de los* **shāmayim** *fue comparado con un rey que quiso* sunarai *la cuenta con sus servidores*» (*Mateo* 18:23). Apenas ha empezado cuando le traen a [[Le-serviteur-sans-pitie|un hombre]] que debe diez mil talentos. En el otro relato, [[Le-maitre-des-talents|el amo]] vuelve «*después de mucho tiempo*» y hace cuentas con aquellos a quienes había confiado su dinero (*Mateo* 25:19).
 
 El gesto de alzar entre dos no se ha perdido en otros lugares. La Septuaginta, la traducción griega de la Biblia hebrea, emplea este verbo para el asno de un enemigo, echado bajo su carga, al que hay que ayudar a levantar (*Éxodo* 23:5).
 

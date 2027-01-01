@@ -12,7 +12,7 @@
 
 ### Es geht ihm gut
 
-Ein Sohn, der weit fortgegangen war, kommt heim. Ein Knecht erzählt es dem Bruder: Der Vater hat das Mastkalb geschlachtet, „*weil er ihn* hugiainonta *wiederhat*“ (*Lukas* 15:27). Das Verb (*hugiainō* / ὑγιαίνω) bedeutet gesund sein, wohlauf sein. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verwendet es in einem bekannten Satz: „*Nicht die* hugiainontes *brauchen einen Arzt, sondern die, denen es schlecht geht*“ (*Lukas* 5:31).
+[[Le-fils-qui-part-au-loin|Ein Sohn]], der weit fortgegangen war, kommt heim. [[Le-serviteur-qui-parle-au-fils-aine|Ein Knecht]] erzählt es [[Le-fils-aine-qui-ne-veut-pas-entrer|dem Bruder]]: [[Le-pere-des-deux-fils|Der Vater]] hat das Mastkalb geschlachtet, „*weil er ihn* hugiainonta *wiederhat*“ (*Lukas* 15:27). Das Verb (*hugiainō* / ὑγιαίνω) bedeutet gesund sein, wohlauf sein. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verwendet es in einem bekannten Satz: „*Nicht die* hugiainontes *brauchen einen Arzt, sondern die, denen es schlecht geht*“ (*Lukas* 5:31).
 
 Die Griechen machten daraus auch einen Gruß. *Hugiaine*, „bleib gesund“, sagte man beim Abschied. Man hat es in Grabsteine gemeißelt.
 

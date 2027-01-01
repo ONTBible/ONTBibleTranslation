@@ -12,7 +12,7 @@
 
 *Sitos*, der Weizen; *metron*, das Maß. Der (*sitometrion* / σιτομέτριον) ist die Nahrung, die jedem zugemessen wird, die Ration.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fragt, wer der zuverlässige Verwalter ist, den der Herr über seine Leute setzen wird, „*um zur rechten Zeit den* sitometrion *auszuteilen*“ (*Lukas* 12:42). Das Wort gehört zum späteren Griechisch. In [[Athenai|Athēnai]] sagte man es früher mit zwei Wörtern: den *sitos* zumessen.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fragt, wer [[Le-serviteur-sage-ou-mauvais|der zuverlässige Verwalter]] ist, den der Herr über seine Leute setzen wird, „*um zur rechten Zeit den* sitometrion *auszuteilen*“ (*Lukas* 12:42). Das Wort gehört zum späteren Griechisch. In [[Athenai|Athēnai]] sagte man es früher mit zwei Wörtern: den *sitos* zumessen.
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat das Verb derselben Familie dort, wo [[Yosef-fils-de-Yaʿaqov|Yōséf]] das Haus seines Vaters ernährt (*Genesis* 47:12).
 

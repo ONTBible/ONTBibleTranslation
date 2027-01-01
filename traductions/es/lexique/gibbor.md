@@ -24,7 +24,7 @@ Después de las aguas, [[Nimrod|Nimřod]] «*empezó a ser un* **gibbōř** *en 
 
 ## Pero también el rey prometido, y YHWH mismo
 
-De ahí no se sigue que la palabra sea mala. [[Boʿaz]], el hombre recto que sacará adelante a Ruth, es un «*ʾīsh **gibbōř** ḥayil*», un hombre de peso en su ciudad (Rut 2:1).
+De ahí no se sigue que la palabra sea mala. [[Boʿaz]], el hombre recto que sacará adelante a Ruth, es un «**ʾīsh** **gibbōř** **ḥayil**», un hombre de peso en su ciudad (Rut 2:1).
 
 El niño prometido de Isaías recibe entre sus nombres ==*ʾÉl gibbōř*==, «**ʾÉl** poderoso» (Isaías 9:5 (9:6)). Y a **YHWH** lo llaman «*el grande, el* **gibbōř** *y el temible, que no hace favores y no acepta regalos*» (Deuteronomio 10:17). ==En él, la fuerza sirve para juzgar con rectitud.== El versículo siguiente nombra al huérfano, a la viuda y al extranjero.
 

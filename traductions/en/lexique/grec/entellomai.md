@@ -8,7 +8,7 @@
 
 ### Telling someone what he will have to do
 
-A man leaves on a journey. He leaves his house to his servants, to each his work, “*and he* eneteilato *the gatekeeper to keep watch*” (*Mark* 13:34). That is what the verb (*entellomai* / ἐντέλλομαι) says: to charge someone with a task. A Greek used it in his will, for what he was asking of his friends. It could also mean giving someone the power to act.
+[[L-homme-parti-en-voyage|A man]] leaves on a journey. He leaves his house to his servants, to each his work, “*and he* eneteilato *the gatekeeper to keep watch*” (*Mark* 13:34). That is what the verb (*entellomai* / ἐντέλλομαι) says: to charge someone with a task. A Greek used it in his will, for what he was asking of his friends. It could also mean giving someone the power to act.
 
 Greek has other verbs for commanding. *Keleuō* is the order in general, given out loud; *parangellō* is the instruction that is passed along. *Entellomai* draws attention instead to ==the content of what is asked==.
 

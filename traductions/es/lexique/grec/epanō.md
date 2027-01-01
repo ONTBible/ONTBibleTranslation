@@ -8,7 +8,7 @@
 
 ### Por encima
 
-Unos magos siguen una estrella. Avanza delante de ellos y luego se detiene «epanō *del lugar donde estaba el niño*» (*Mateo* 2:9). (*epanō* / ἐπάνω) junta *epi*, «sobre», y *anō*, «arriba». Se dice de lo que está encima, se toquen las cosas o no: una ciudad puesta sobre un monte (*Mateo* 5:14), un jinete sobre su caballo (*Apocalipsis* 6:8).
+Unos magos siguen una estrella. Avanza delante de ellos y luego se detiene «epanō *del lugar donde estaba el niño*» (*Mateo* 2:9). (*epanō* / ἐπάνω) junta *epi*, «sobre», y *anō*, «arriba». Se dice de lo que está encima, se toquen las cosas o no: una ciudad puesta sobre un monte (*Mateo* 5:14), [[Le-cavalier-au-cheval-verdatre|un jinete]] sobre su caballo (*Apocalipsis* 6:8).
 
 Hasta se puede estar encima sin saberlo. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compara a cierta gente con tumbas que no se ven: «*los hombres que caminan* epanō *no lo saben*» (*Lucas* 11:44).
 
@@ -20,7 +20,7 @@ Con un número, la palabra significa «más de». Un perfume se habría podido v
 
 ### Quien tiene autoridad
 
-Estar por encima es también mandar. En una parábola, un servidor fiel recibe autoridad «epanō *diez ciudades*» (*Lucas* 19:17). Y *Juan* 3:31 pasa del lugar al rango: «*El que viene de arriba está* epanō *de todos*».
+Estar por encima es también mandar. En una parábola, [[Le-serviteur-aux-dix-mines|un servidor fiel]] recibe autoridad «epanō *diez ciudades*» (*Lucas* 19:17). Y *Juan* 3:31 pasa del lugar al rango: «*El que viene de arriba está* epanō *de todos*».
 
 ## Cómo lo sabemos
 

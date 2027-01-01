@@ -18,7 +18,7 @@ Perhaps with its pale cliffs. Perhaps with its snow: “*does the snow of the L�
 
 ## Trees that rise straight up
 
-The olive tree and the fig tree give oil, fruit, shade. For a long beam, another tree is needed. On the slopes of the Ləvānōn, cedars can rise to forty metres. Their wood is strong and it smells good: the beloved of the *Song of Songs* says that his bride's clothes have “*the scent of the Ləvānōn*” (*Song of Songs* 4:11).
+The olive tree and the fig tree give oil, fruit, shade. For a long beam, another tree is needed. On the slopes of the Ləvānōn, cedars can rise to forty metres. Their wood is strong and it smells good: [[Le-bien-aime-du-Cantique|the beloved]] of the *Song of Songs* says that [[La-Shulammit|his bride]]'s clothes have “*the scent of the Ləvānōn*” (*Song of Songs* 4:11).
 
 The whole East wanted it. Ships carried it to [[Mitsrayim|Mitsřayim]]. Kings of Assyria tell how they went up themselves to cut it for their temples.
 

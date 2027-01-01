@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Stellt euch vor, sagt der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], ein Mann kommt in eure Synagoge, einen goldenen Ring am Finger, „*in glänzender* esthēti“. Auch ein Armer kommt herein, „*in schmutziger* esthēti“ (*Jakobus* 2:2). Dem ersten bietet man einen guten Platz an. Dem zweiten sagt man, er soll stehen bleiben oder sich unten an den Fußschemel setzen.
+Stellt euch vor, sagt der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[L-homme-a-l-anneau-d-or|ein Mann]] kommt in eure Synagoge, einen goldenen Ring am Finger, „*in glänzender* esthēti“. Auch [[Le-pauvre-qu-on-laisse-debout|ein Armer]] kommt herein, „*in schmutziger* esthēti“ (*Jakobus* 2:2). Dem ersten bietet man einen guten Platz an. Dem zweiten sagt man, er soll stehen bleiben oder sich unten an den Fußschemel setzen.
 
 Die (*esthēs* / ἐσθής) ist die Kleidung, das, was man anhat. Das Wort kommt von einem alten Verb, „kleiden“. Es kann alle Kleidungsstücke zusammen meinen, und dann gibt man an, von welcher Art sie sind.
 

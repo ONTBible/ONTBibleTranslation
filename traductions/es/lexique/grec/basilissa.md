@@ -14,7 +14,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, suele poner *basiliss
 
 [[Kandake|Kandakē]], *basilissa* de [[Koush|Kūsh]], también reina: uno de sus altos funcionarios guarda todo su tesoro (*Hechos de los Apóstoles* 8:27).
 
-La última habla sola, en su **lév**. Es [[Bavel|Bāvèl]]: «*Estoy sentada,* basilissa, *no soy viuda, y no veré el duelo*» (*Apocalipsis* 18:7).
+La [[La-grande-prostituee|última]] habla sola, en su **lév**. Es [[Bavel|Bāvèl]]: «*Estoy sentada,* basilissa, *no soy viuda, y no veré el duelo*» (*Apocalipsis* 18:7).
 
 ## Cómo lo sabemos
 

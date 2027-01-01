@@ -17,7 +17,7 @@ The philosophers took a technical meaning from it. In Aristotle, the *dunamis* i
 
 ### What the Septuagint gave it to carry
 
-In the Septuagint, this word stands for a Hebrew word 289 times, and the count is surprising. More than half of the time, it stands for *ḥayil* (חַיִל): vigor, troops, wealth, the worth of a man. Nearly one time in three, it is *tsāvāʾ* (צָבָא), the army drawn up in ranks. Only after that comes **gəvūřāh**, eleven times.
+In the Septuagint, this word stands for a Hebrew word 289 times, and the count is surprising. More than half of the time, it stands for **ḥayil** (חַיִל): vigor, troops, wealth, the worth of a man. Nearly one time in three, it is *tsāvāʾ* (צָבָא), the army drawn up in ranks. Only after that comes **gəvūřāh**, eleven times.
 
 The divine title shows it best of all. *YHWH tsəvāʾōth* becomes in Greek *kurios tōn dunameōn*, *Psalms* 24:10 and 46:8. The Greek took the military meaning of its own word, the one about troops drawn up in ranks. ==The Hebrew does not say which army is meant==, and the Greek does not say it either: it keeps the question open, with another word.
 
@@ -38,7 +38,7 @@ One last parallel can be noticed without comment. When [[Shaʾul-de-Tarsos|Shā�
 ## How we know this
 
 - ==The Greek text== of the *Bəřīth Ḥădāshāh*, read in [the SBL edition](https://sblgnt.com/), 2010, and in the Byzantine text of Robinson and Pierpont. The word appears 119 times in the first, 120 in the second; *Luke* and *1 Corinthians* use it the most.
-- ==The Septuagint==, the ancient Greek translation, through the Hebrew-Greek alignment of the MACULA project. *Dunamis* answers *ḥayil* 147 times in it, *tsāvāʾ* 88 times, **gəvūřāh** eleven times. This alignment is automatic: you can trust it for an overall count, not for a single verse. The verse from *Qohèlèth* is read in the Brenton edition, [*Ecclesiastes* 9:16](https://ebible.org/grcbrent/ECC09.htm).
+- ==The Septuagint==, the ancient Greek translation, through the Hebrew-Greek alignment of the MACULA project. *Dunamis* answers **ḥayil** 147 times in it, *tsāvāʾ* 88 times, **gəvūřāh** eleven times. This alignment is automatic: you can trust it for an overall count, not for a single verse. The verse from *Qohèlèth* is read in the Brenton edition, [*Ecclesiastes* 9:16](https://ebible.org/grcbrent/ECC09.htm).
 - [Liddell, Scott and Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B4%CF%8D%CE%BD%CE%B1%CE%BC%CE%B9%CF%82), 1940, at the entry δύναμις. The strength of the body, power, troops, the value of a coin; and in Aristotle, potentiality, as opposed to actuality.
 - [*Trésor de la langue française*, “miracle”](https://www.cnrtl.fr/etymologie/miracle), for the French word, the same as in English: from Latin *miraculum*, an astonishing thing.
 

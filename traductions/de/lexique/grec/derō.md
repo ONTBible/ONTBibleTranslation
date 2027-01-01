@@ -16,7 +16,7 @@ In der Umgangssprache meinten die Griechen damit auch Schläge, ein wenig wie wi
 
 ### Wer schlägt, und wer geschlagen wird
 
-Man schlägt Knechte. Im Gleichnis vom Weinberg packen die Winzer die, die der Herr schickt: „*Den einen* edeiran *sie, den anderen töteten sie*“ (*Matthäus* 21:35).
+Man schlägt Knechte. Im Gleichnis vom Weinberg packen die Winzer die, die [[Le-maitre-de-la-vigne-louee|der Herr]] schickt: „*Den einen* edeiran *sie, den anderen töteten sie*“ (*Matthäus* 21:35).
 
 Man schlägt auch [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ein Wächter hat ihn eben vor dem **kohén gādōl** geohrfeigt. Er fragt zurück: „*Wenn ich falsch gesprochen habe, dann bezeuge, was falsch ist. Wenn ich aber recht gesprochen habe, warum* dereis *du mich?*“ (*Johannes* 18:23).
 

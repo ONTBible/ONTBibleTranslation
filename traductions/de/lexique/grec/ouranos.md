@@ -28,7 +28,7 @@ Das Hebräische nennt das Ganze auch bei seinen beiden Enden, wie im ersten Vers
 
 ### Ein Wort, um den Namen nicht auszusprechen
 
-Der Sohn, der zu seinem Vater heimkehrt, hat sich seinen Satz zurechtgelegt: „*Ich habe das Ziel verfehlt gegen den* ouranos *und vor dir*“ (*Lukas* 15:18). Gemeint ist: gegen **ʾĔlohīm**. Ebenso fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], ob das Untertauchen von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] „*vom* ouranos *oder von Menschen*“ kam (*Matthäus* 21:25).
+[[Le-fils-qui-part-au-loin|Der Sohn]], der zu [[Le-pere-des-deux-fils|seinem Vater]] heimkehrt, hat sich seinen Satz zurechtgelegt: „*Ich habe das Ziel verfehlt gegen den* ouranos *und vor dir*“ (*Lukas* 15:18). Gemeint ist: gegen **ʾĔlohīm**. Ebenso fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], ob das Untertauchen von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] „*vom* ouranos *oder von Menschen*“ kam (*Matthäus* 21:25).
 
 „*Die Königsherrschaft der* ouranōn *ist nahe gekommen*“ (*Matthäus* 3:2) wird oft genauso verstanden: die Königsherrschaft von **ʾĔlohīm**. Bei „Himmelreich“ denken viele an einen Ort, an den man einmal kommt. Der Satz selbst spricht von einer Königsherrschaft, die herankommt.
 

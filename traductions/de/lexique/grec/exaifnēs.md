@@ -12,7 +12,7 @@ Hirten hören einem **malʾākh** zu, „*und* exaifnēs *war bei dem* **malʾā
 
 *Eutheōs*, „sofort“, bindet ein Ereignis an das vorige. *Exaifnēs* löst es davon. So ist es mit dem Licht auf der Straße nach [[Dammeseq|Dammèsèq]]: Es umstrahlt [[Shaʾul-de-Tarsos|Shāʾūl]] *exaifnēs*, in der Erzählung (*Apostelgeschichte* 9:3) und auch, wenn er selbst davon berichtet (*Apostelgeschichte* 22:6). Ein Vater sagt, dass eine **řūaḥ** seinen Sohn packt und man „exaifnēs“ einen Schrei hört (*Lukas* 9:39): Ob die **řūaḥ** schreit oder das Kind, sagt das Griechische nicht.
 
-Im Gleichnis vom Türhüter sollen die Knechte wach bleiben, denn der Herr des Hauses kommt zu einer unbekannten Stunde: „*damit er nicht* exaifnēs *kommt und euch schlafend findet*“ (*Markus* 13:36).
+Im Gleichnis vom [[Le-portier-qui-doit-veiller|Türhüter]] sollen die Knechte wach bleiben, denn [[L-homme-parti-en-voyage|der Herr des Hauses]] kommt zu einer unbekannten Stunde: „*damit er nicht* exaifnēs *kommt und euch schlafend findet*“ (*Markus* 13:36).
 
 ## Woher wir das wissen
 

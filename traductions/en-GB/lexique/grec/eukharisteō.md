@@ -24,7 +24,7 @@ At least ten of the 38 uses are tied to a meal. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ
 
 Several letters of [[Shaʾul-de-Tarsos|Shāʾūl]] begin with it: “*First*, eukharistō *my* **ʾĔlohīm** *through* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *the Anointed One for all of you*” (*Romans* 1:8). Usually, the one who is thanked is **ʾĔlohīm**. But he also thanks friends who risked their necks for him (*Romans* 16:4).
 
-In a parable, one of the [[Farisaioi|Pəřūshīm]] prays: “*I* eukharistō *you that I am not like the rest of mankind*” (*Luke* 18:11).
+In a parable, [[Le-Farisaios-qui-prie-au-Temple|one]] of the [[Farisaioi|Pəřūshīm]] prays: “*I* eukharistō *you that I am not like the rest of mankind*” (*Luke* 18:11).
 
 ## How we know this
 

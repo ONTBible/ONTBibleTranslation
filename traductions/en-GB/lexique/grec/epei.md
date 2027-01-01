@@ -8,7 +8,7 @@
 
 ### Since
 
-A king reminds his servant of what he has done for him: “*all that debt, I cancelled for you,* epei *you had begged me*” (*Matthew* 18:32). Here (*epei* / ἐπεί) gives a reason that the other person already knows. “Since” renders it well.
+[[Le-roi-qui-regle-ses-comptes|A king]] reminds [[Le-serviteur-sans-pitie|his servant]] of what he has done for him: “*all that debt, I cancelled for you,* epei *you had begged me*” (*Matthew* 18:32). Here (*epei* / ἐπεί) gives a reason that the other person already knows. “Since” renders it well.
 
 [[Miryam-mère-de-Yeshuaʿ|Miřyām]] asks the **malʾākh**: “*How will this happen,* epei *I know no* **ʾīsh**?” (*Luke* 1:34). Elsewhere, the word explains a misunderstanding: some people are mistaken about something [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has said, “epei [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] *had the purse*” (*John* 13:29).
 

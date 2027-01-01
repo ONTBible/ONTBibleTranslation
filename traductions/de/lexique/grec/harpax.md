@@ -17,7 +17,7 @@
 
 ### Der Mensch
 
-Für sich allein bezeichnet das Wort eine Person: den Räuber, den, der andere erpresst. Einer der [[Farisaioi|Pəřūshīm]] dankt im Gebet **ʾĔlohīm** dafür, dass er nicht ist wie die anderen, „harpages, *Ungerechte, Ehebrecher*“ (*Lukas* 18:11). [[Shaʾul-de-Tarsos|Shāʾūl]] setzt den *harpax* dreimal in eine Liste, in der auch der Habgierige steht. Wenn einer, der Bruder heißt, so lebt, verlangt er, „*mit einem solchen Menschen nicht einmal zu essen*“ (*1. Korinther* 5:11).
+Für sich allein bezeichnet das Wort eine Person: den Räuber, den, der andere erpresst. [[Le-Farisaios-qui-prie-au-Temple|Einer]] der [[Farisaioi|Pəřūshīm]] dankt im Gebet **ʾĔlohīm** dafür, dass er nicht ist wie die anderen, „harpages, *Ungerechte, Ehebrecher*“ (*Lukas* 18:11). [[Shaʾul-de-Tarsos|Shāʾūl]] setzt den *harpax* dreimal in eine Liste, in der auch der Habgierige steht. Wenn einer, der Bruder heißt, so lebt, verlangt er, „*mit einem solchen Menschen nicht einmal zu essen*“ (*1. Korinther* 5:11).
 
 ## Woher wir das wissen
 

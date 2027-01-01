@@ -14,7 +14,7 @@
 
 A stone as yellow as gold, to judge by its name: (*khrusolithos* / χρυσόλιθος) is made from *khrusos*, gold, and *lithos*, stone.
 
-In the vision of the new city, the twelve foundations of the wall are adorned with precious stones. The seventh is a *khrusolithos* (*Revelation* 21:20).
+In the vision of [[L-epouse-de-l-agneau|the new city]], the twelve foundations of the wall are adorned with precious stones. The seventh is a *khrusolithos* (*Revelation* 21:20).
 
 We do not really know which stone it was. One dictionary says topaz; but the same list names topaz separately, in ninth place. Another writes “chrysolite” and warns that the identification is debated. In *Exodus*, the Septuagint, the Greek translation of the Hebrew Bible, puts this word for *tařshīsh*, a stone on the garment of the **kohén** (*Exodus* 28:20). That is too few uses to decide.
 

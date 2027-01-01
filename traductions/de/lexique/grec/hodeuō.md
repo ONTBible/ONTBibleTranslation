@@ -10,7 +10,7 @@
 
 Unterwegs sein: (*hodeuō* / ὁδεύω) kommt von *hodos*, dem Weg. Das Verb sagt, dass jemand reist.
 
-Es steht nur ein einziges Mal. Ein Mann liegt halb tot da. Ein **kohén** geht vorbei, dann ein Mann aus [[Lewi|Léwī]]. „*Aber ein Mann aus* [[Shomron|Shoməřōn]], hodeuōn, *kam in seine Nähe, sah ihn, und es ging ihm durch die Eingeweide*“ (*Lukas* 10:33). Vom **kohén** heißt es, dass er diesen Weg hinabging, vom Zweiten, dass er an diese Stelle kam. ==Nur bei dem Mann aus [[Shomron|Shoməřōn]] steht dieses Verb: Er war auf Reisen.==
+Es steht nur ein einziges Mal. [[L-homme-blesse-sur-la-route-de-Yeriḥo|Ein Mann]] liegt halb tot da. Ein **kohén** geht vorbei, dann [[Le-Lewi-qui-passe-de-l-autre-cote|ein Mann]] aus [[Lewi|Léwī]]. „*Aber ein Mann aus* [[Shomron|Shoməřōn]], hodeuōn, *kam in seine Nähe, sah ihn, und es ging ihm durch die Eingeweide*“ (*Lukas* 10:33). Vom **kohén** heißt es, dass er diesen Weg hinabging, vom Zweiten, dass er an diese Stelle kam. ==Nur bei [[Le-Samaritain-qui-s-arrete|dem Mann]] aus [[Shomron|Shoməřōn]] steht dieses Verb: Er war auf Reisen.==
 
 ## Woher wir das wissen
 

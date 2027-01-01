@@ -10,7 +10,7 @@
 
 Dinero prestado que tiene crías: es la imagen escondida en (*tokos* / τόκος). La palabra viene de *tiktō*, «dar a luz». Dice primero el parto, luego el hijo o la camada. De ahí, los griegos se la dieron a ==lo que el dinero rinde==: el interés.
 
-Los dos usos de aquí están en boca de un amo. Su servidor guardó el dinero sin hacer nada con él. «*Tenías, pues, que haber puesto mi dinero en manos de los banqueros, y a mi vuelta yo habría recuperado lo mío con* tokō» (*Mateo* 25:27). El reproche es casi el mismo en *Lucas* 19:23.
+Los dos usos de aquí están en boca de un amo. [[Le-serviteur-qui-enterre-son-talent|Su servidor]] guardó el dinero sin hacer nada con él. «*Tenías, pues, que haber puesto mi dinero en manos de los banqueros, y a mi vuelta yo habría recuperado lo mío con* tokō» (*Mateo* 25:27). El reproche es casi el mismo en *Lucas* 19:23.
 
 La *Tōřāh* conoce ese interés y lo prohíbe con el hermano que ha caído en la pobreza: «*Tu dinero no se lo darás a interés*» (*Levítico* 25:37).
 

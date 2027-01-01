@@ -11,9 +11,9 @@
 
 ## What the word says
 
-A man comes in with a gold ring on his finger. Greek says all that in a single adjective, (*khrusodaktulios* / χρυσοδακτύλιος), made from *khrusos*, gold, and *daktulios*, ring.
+[[L-homme-a-l-anneau-d-or|A man]] comes in with a gold ring on his finger. Greek says all that in a single adjective, (*khrusodaktulios* / χρυσοδακτύλιος), made from *khrusos*, gold, and *daktulios*, ring.
 
-The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] places this man in a *sunagōgē*, an assembly: “*a* khrusodaktulios *man, in shining clothes*” (*James* 2:2). A poor man comes in too, in dirty clothes. The first is offered a good seat. The second is told to stand, or to sit down by the footstool (*James* 2:3).
+The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] places this man in a *sunagōgē*, an assembly: “*a* khrusodaktulios *man, in shining clothes*” (*James* 2:2). [[Le-pauvre-qu-on-laisse-debout|A poor man]] comes in too, in dirty clothes. The first is offered a good seat. The second is told to stand, or to sit down by the footstool (*James* 2:3).
 
 The verse does not say “rich”: it shows the ring and the clothes.
 

@@ -12,7 +12,7 @@
 
 Un oficial coloca a sus jinetes detrás de la infantería. Un amo impone un trabajo. El mismo verbo sirve para los dos: (*epitassō* / ἐπιτάσσω), de *epi*, «sobre», y *tassō*, «ordenar, poner en su lugar». La orden dada asigna un lugar y una tarea.
 
-Aquí solo queda el mandato. Un dueño de casa envía a su esclavo, que regresa y le dice: «*lo que* epetaxas *está hecho*» (*Lucas* 14:22). El rey [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] ordena que le traigan una cabeza (*Marcos* 6:27).
+Aquí solo queda el mandato. [[L-homme-au-grand-repas|Un dueño de casa]] envía a [[Le-serviteur-du-grand-repas|su esclavo]], que regresa y le dice: «*lo que* epetaxas *está hecho*» (*Lucas* 14:22). El rey [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] ordena que le traigan una cabeza (*Marcos* 6:27).
 
 ### Los que obedecen
 

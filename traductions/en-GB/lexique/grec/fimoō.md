@@ -14,7 +14,7 @@ The literal meaning remains in a law about the ox that treads out the grain: “
 
 Everywhere else, what is muzzled is not an animal. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to an unclean **řūaḥ**: “Fimōthēti, *and come out of him*” (*Mark* 1:25). He speaks the same way to the raging sea: “*Be quiet,* pefimōso” (*Mark* 4:39). ==“Be muzzled”: the order treats the sea like an animal.==
 
-In a parable, a man has come into a wedding without festive clothes. The king asks him how, “*and he* efimōthē” (*Matthew* 22:12). He was left without a word.
+In a parable, [[L-homme-sans-habit-de-noces|a man]] has come into a wedding without festive clothes. [[Le-roi-des-noces|The king]] asks him how, “*and he* efimōthē” (*Matthew* 22:12). He was left without a word.
 
 ## How we know this
 

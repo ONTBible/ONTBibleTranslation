@@ -11,7 +11,7 @@
 
 ### Strong, able, possible
 
-A king has ten thousand men. Another king is marching against him with twenty thousand. Before going to war, the first one sits down and asks himself whether he is (*dunatos* / δυνατός) to stand up to him (*Luke* 14:31). The word speaks of strength, and of the ability to do one particular thing.
+[[Le-roi-qui-compte-ses-soldats|A king]] has ten thousand men. [[L-autre-roi-aux-vingt-mille-hommes|Another king]] is marching against him with twenty thousand. Before going to war, the first one sits down and asks himself whether he is (*dunatos* / δυνατός) to stand up to him (*Luke* 14:31). The word speaks of strength, and of the ability to do one particular thing.
 
 Applied to a thing, it changes sides: the thing is “possible”. ==Greek has one word for the person who can and for the thing that can be done.== “*For human beings it is impossible, but for* **ʾĔlohīm** *everything is* dunata” (*Matthew* 19:26).
 

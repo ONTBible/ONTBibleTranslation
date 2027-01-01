@@ -17,7 +17,7 @@ El verbo puede tener por campo la tierra entera. El que está sentado en la nube
 
 ### Después de la siembra
 
-La palabra va la mayoría de las veces con «sembrar». Los pájaros «*no siembran, no cosechan*» (*Mateo* 6:26). Un servidor le reprocha a su amo: «*cosechas lo que no sembraste*» (*Lucas* 19:21).
+La palabra va la mayoría de las veces con «sembrar». Los pájaros «*no siembran, no cosechan*» (*Mateo* 6:26). [[Le-serviteur-a-la-mine-dans-un-linge|Un servidor]] le reprocha a [[L-homme-bien-ne-qui-va-chercher-un-royaume|su amo]]: «*cosechas lo que no sembraste*» (*Lucas* 19:21).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] saca de ahí una regla: «*lo que uno siembra, eso mismo cosechará*» (*Gálatas* 6:7). Se sirve de ella incluso para una cuestión de dinero. Quienes sembraron entre los corintios las cosas de la **řūaḥ** bien pueden cosechar entre ellos con qué vivir (*1 Corintios* 9:11).
 

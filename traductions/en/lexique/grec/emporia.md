@@ -10,7 +10,7 @@
 
 Loaded ships, purchases far from home: the (*emporia* / ἐμπορία) is trade, and first of all, in many Greek authors, the trade that goes by sea. The word is also used for one particular piece of business, and for the merchandise itself.
 
-In the parable of the wedding, everything is ready and the king has his guests called. They pay no attention and go off, “*one to his own field, another to his* emporia” (*Matthew* 22:5). The sentence gives no other excuse.
+In the parable of the wedding, everything is ready and [[Le-roi-des-noces|the king]] has his guests called. They pay no attention and go off, “*one to his own field, another to his* emporia” (*Matthew* 22:5). The sentence gives no other excuse.
 
 ## How we know this
 

@@ -19,7 +19,7 @@ Nach Josephus gilt für sie als verpflichtend, was in der *tōřāh* geschrieben
 
 ## Eine Frau und sieben Brüder
 
-Sie sagen, dass die Toten nicht aufstehen (*Markus* 12:18). Eines Tages stellen sie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] im Tempel eine Frage. Eine Frau hatte sieben Männer, sieben Brüder, die einer nach dem anderen gestorben sind. „*Wenn die Toten aufstehen, von welchem der sieben wird sie dann die Frau sein?*“ (*Matthäus* 22:28).
+Sie sagen, dass die Toten nicht aufstehen (*Markus* 12:18). Eines Tages stellen sie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] im Tempel eine Frage. [[La-femme-aux-sept-freres|Eine Frau]] hatte sieben Männer, [[Les-sept-freres|sieben Brüder]], die einer nach dem anderen gestorben sind. „*Wenn die Toten aufstehen, von welchem der sieben wird sie dann die Frau sein?*“ (*Matthäus* 22:28).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet ihnen mit der *tōřāh*, die sie anerkennen. Dort sagt **ʾĔlohīm**: Ich bin der **ʾĔlohīm** von [[ʾAvraham|ʾAvřāhām]], von [[Yitsḥaq|Yitsḥāq]] und von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. ==„*Er ist nicht* **ʾĔlohīm** *der Toten, sondern der Lebenden*“== (*Matthäus* 22:32).
 

@@ -21,7 +21,7 @@ Greek took the word from the [[Ioudaioi|Yəhūdīm]]: (*shabbāth* / שַׁבָ�
 
 ### A whole week
 
-The day gave its name to all seven. A man prays and says: “*I fast twice per* sabbaton” (*Luke* 18:12), that is, per week. “*The first of the* sabbata” is the day after the *shabbāth*, when [[Miryam-de-Migdal|Miřyām]] comes to the tomb, “*while it is still dark*” (*John* 20:1).
+The day gave its name to all seven. [[Le-Farisaios-qui-prie-au-Temple|A man]] prays and says: “*I fast twice per* sabbaton” (*Luke* 18:12), that is, per week. “*The first of the* sabbata” is the day after the *shabbāth*, when [[Miryam-de-Migdal|Miřyām]] comes to the tomb, “*while it is still dark*” (*John* 20:1).
 
 Even a distance is counted this way. The [[Mont-des-Oliviers|Mount of Olives]] is near [[Yerushalayim|Yəřūshālayim]], “*a* sabbaton *journey*” away (*Acts of the Apostles* 1:12).
 

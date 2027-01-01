@@ -11,7 +11,7 @@
 
 ### Counting by the hundred
 
-A man has “hekaton” sheep, and he loses one. He leaves the other ninety-nine in the wilderness and goes looking for the missing one (*Luke* 15:4). (*Hekaton* / ἑκατόν) is the number “a hundred”. It never changes its form. LSJ relates it to the Latin *centum*, which gave English “century” and “per cent”.
+[[Le-berger-aux-cent-brebis|A man]] has “hekaton” sheep, and he loses one. He leaves the other ninety-nine in the wilderness and goes looking for the missing one (*Luke* 15:4). (*Hekaton* / ἑκατόν) is the number “a hundred”. It never changes its form. LSJ relates it to the Latin *centum*, which gave English “century” and “per cent”.
 
 On the grass, before the meal of the five loaves, the crowd sits down “*by* hekaton *and by fifty*” (*Mark* 6:40). The disciples who gather after [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has gone are “*about* hekaton *twenty*” (*Acts of the Apostles* 1:15).
 

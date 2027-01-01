@@ -33,7 +33,7 @@ In [[Beit-Anyah|Béth-ʿAnyāh]], sechs Tage vor dem Pèsaḥ, gießt [[Miryam-d
 
 ## Dreißig Silberstücke
 
-Er geht zu den Hohen **kohănīm**, um ihn an sie auszuliefern, und sie versprechen ihm Geld (Markus 14:10-11). Matthäus nennt den Betrag: „*Was wollt ihr mir geben?*“ — und sie ==wiegen== ihm dreißig Silberstücke ab (Matthäus 26:15).
+Er geht zu den Oberhäuptern der **kohănīm**, um ihn an sie auszuliefern, und sie versprechen ihm Geld (Markus 14:10-11). Matthäus nennt den Betrag: „*Was wollt ihr mir geben?*“ — und sie ==wiegen== ihm dreißig Silberstücke ab (Matthäus 26:15).
 
 Das ist der Preis, den [[Zekharyah-le-naviʾ|ZəkhařYāh]] nennt: „*Sie wogen meinen Lohn ab: dreißig Silberstücke*“ (*wa-yishqəlū ʾèth-səkhāřī shəloshīm kāsèf* / וַיִּשְׁקְלוּ אֶת־שְׂכָרִי שְׁלֹשִׁים כָּסֶף), Sacharja 11:12. Und der nächste Vers lässt sie ==in das Haus von **YHWH** werfen, dem Töpfer hin==.
 
@@ -53,7 +53,7 @@ Lukas stellt ihn mit einem Verb vor: Er ==wurde== zum Verräter (*hos egeneto pr
 
 Matthäus erzählt eines davon. Als er sieht, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verurteilt ist, packt ihn die Reue, er bringt die dreißig Stücke zurück und sagt: „*Ich habe* **ḥātāʾ**, *indem ich unschuldiges Blut ausgeliefert habe*“ — das Griechische sagt *hēmarton*, das Verb, mit dem die Septuaginta **ḥātāʾ** in den allermeisten Fällen wiedergibt. Man antwortet ihm: „*Was geht uns das an? Sieh du zu.*“
 
-Er wirft das Geld in das Heiligtum, geht fort und erhängt sich. Die Hohen **kohănīm** können es nicht in den Tempelschatz legen — das Griechische sagt *korbanas*, vom hebräischen *qořbān* —, da es ==der Preis für Blut== ist; sie kaufen davon den Acker des Töpfers, um dort die Fremden zu begraben, und man nennt ihn ==den Blutacker== (Matthäus 27:3-8). Matthäus schreibt das Wort [[Yirmeyahu|YiřməYāhū]] zu; die Worte, die er zitiert, sind im Wesentlichen die von Sacharja 11:12-13.
+Er wirft das Geld in das Heiligtum, geht fort und erhängt sich. Die Oberhäupter der **kohănīm** können es nicht in den Tempelschatz legen — das Griechische sagt *korbanas*, vom hebräischen *qořbān* —, da es ==der Preis für Blut== ist; sie kaufen davon den Acker des Töpfers, um dort die Fremden zu begraben, und man nennt ihn ==den Blutacker== (Matthäus 27:3-8). Matthäus schreibt das Wort [[Yirmeyahu|YiřməYāhū]] zu; die Worte, die er zitiert, sind im Wesentlichen die von Sacharja 11:12-13.
 
 Die *Gəvūřōth ha-Nəvīʾīm* erzählen ein anderes. Er selbst erwirbt mit dem Lohn des Unrechts einen Acker; er stürzt kopfüber, bricht in der Mitte auseinander, und seine Eingeweide quellen heraus. Die Bewohner von [[Yerushalayim|Yəřūshālayim]] nennen diesen Acker in ihrer Sprache Ἁκελδαμάχ, *Hakeldamakh* — ==den Blutacker== (Apostelgeschichte 1:18-19).
 

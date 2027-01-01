@@ -30,7 +30,7 @@ Dieses zweite Wort steht am Anfang. „**ʾĔlohīm** *sah das Licht, dass es* *
 
 Eine Frau gießt ein sehr teures Salböl aus, und man schimpft mit ihr. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet: „*Lasst sie* […] *Es ist ein* kalon *Werk, das sie an mir getan hat*“ (*Markus* 14:6). „Ein gutes Werk“ ist richtig, aber die Schönheit der Geste geht dabei verloren.
 
-Er sagt es auch von sich selbst: „*Ich bin der* kalos *Hirte*“ (*Johannes* 10:11). Was folgt, erklärt das Wort: Dieser Hirte gibt seine **nèfèsh** für die Schafe hin, und der Lohnarbeiter läuft weg, wenn der Wolf kommt.
+Er sagt es auch von sich selbst: „*Ich bin der* kalos *Hirte*“ (*Johannes* 10:11). Was folgt, erklärt das Wort: Dieser Hirte gibt seine **nèfèsh** für die Schafe hin, und [[Le-mercenaire-qui-fuit-le-loup|der Lohnarbeiter]] läuft weg, wenn der Wolf kommt.
 
 Schließlich beurteilt man mit *kalon estin*, „es ist gut“, eine Lage. [[Kefaʾ|Kéfāʾ]] ruft auf dem Berg: „*Rabbi, es ist* kalon, *dass wir hier sind*“ (*Markus* 9:5).
 

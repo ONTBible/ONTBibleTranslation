@@ -24,13 +24,13 @@ Aber **tōv** wurde nicht immer zu *agathos*. In ungefähr vier von zehn Fällen
 
 ### Gut zu jemandem
 
-*Agathos* heißt auch, wer gibt, ohne nachzurechnen. Der Herr eines Weinbergs hat Arbeitern, die nur eine Stunde da waren, einen ganzen Tag bezahlt. Denen, die murren, antwortet er: „*Ist dein Auge böse, weil ich* agathos *bin?*“ (*Matthäus* 20:15). Das Gegenteil des Wortes ist hier der Blick, der den Anteil der anderen nachzählt.
+*Agathos* heißt auch, wer gibt, ohne nachzurechnen. [[Le-maitre-de-la-vigne-aux-ouvriers|Der Herr eines Weinbergs]] hat Arbeitern, die nur eine Stunde da waren, einen ganzen Tag bezahlt. Denen, die murren, antwortet er: „*Ist dein Auge böse, weil ich* agathos *bin?*“ (*Matthäus* 20:15). Das Gegenteil des Wortes ist hier der Blick, der den Anteil der anderen nachzählt.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] spürt einen Unterschied zu *dikaios*, dem **tsaddīq**: „*Kaum würde jemand für einen* **tsaddīq** *sterben; für den Menschen, der* agathos *ist, würde es vielleicht jemand wagen*“ (*Römer* 5:7). Den ersten achtet man. Den zweiten hat man gern.
 
 ### Die Güter
 
-In der Mehrzahl sind *ta agatha* die Güter, das, was eine Scheune füllt. Ein reicher Mann sagt: „*Dort werde ich all meinen Weizen und meine* agatha *sammeln*“ (*Lukas* 12:18). Noch in derselben Nacht fordert man seine **nèfèsh** von ihm zurück. Im Lied von [[Miryam-mère-de-Yeshuaʿ|Miřyām]] werden die Hungrigen „*mit* agatha *überhäuft*“ (*Lukas* 1:53).
+In der Mehrzahl sind *ta agatha* die Güter, das, was eine Scheune füllt. [[Le-riche-aux-greniers|Ein reicher Mann]] sagt: „*Dort werde ich all meinen Weizen und meine* agatha *sammeln*“ (*Lukas* 12:18). Noch in derselben Nacht fordert man seine **nèfèsh** von ihm zurück. Im Lied von [[Miryam-mère-de-Yeshuaʿ|Miřyām]] werden die Hungrigen „*mit* agatha *überhäuft*“ (*Lukas* 1:53).
 
 ### Wer es ist
 

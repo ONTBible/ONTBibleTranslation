@@ -11,7 +11,7 @@
 
 ### Putting out of sight
 
-A man finds a treasure in a field, and he hides it again (*Matthew* 13:44). Another is afraid of his master: “ekrupsa *your talent in the ground*” (*Matthew* 25:25). The verb is (*kruptō* / κρύπτω). A neighbouring verb, *kaluptō*, says only to cover. *Kruptō* covers so that no one will find.
+[[L-homme-au-tresor-cache|A man]] finds a treasure in a field, and he hides it again (*Matthew* 13:44). [[Le-serviteur-qui-enterre-son-talent|Another]] is afraid of [[Le-maitre-des-talents|his master]]: “ekrupsa *your talent in the ground*” (*Matthew* 25:25). The verb is (*kruptō* / κρύπτω). A neighbouring verb, *kaluptō*, says only to cover. *Kruptō* covers so that no one will find.
 
 In the Septuagint, the Greek translation of the Hebrew Bible, several Hebrew verbs share the 57 uses compared, and none of them dominates. The most frequent, *tāman*, comes 14 times.
 
@@ -21,7 +21,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, several Hebrew ver
 
 ### What works while hidden
 
-A woman takes some yeast. You would expect her to mix it in; the Greek says that she “ekrupsen” this yeast in three measures of flour, “*until it had all risen*” (*Luke* 13:21). It is a picture of the reign of **ʾĔlohīm**.
+[[La-femme-au-levain|A woman]] takes some yeast. You would expect her to mix it in; the Greek says that she “ekrupsen” this yeast in three measures of flour, “*until it had all risen*” (*Luke* 13:21). It is a picture of the reign of **ʾĔlohīm**.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] writes to the Colossians: “*your life* kekruptai *with the Anointed One in* **ʾĔlohīm**” (*Colossians* 3:3). In the next verse, the Anointed One is himself that life: when he appears, they will appear with him.
 

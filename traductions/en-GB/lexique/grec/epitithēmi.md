@@ -10,9 +10,9 @@
 
 ### Laying on top
 
-The shepherd finds his sheep again and “epitithēsin *it on his shoulders, full of joy*” (*Luke* 15:5). This is (*epitithēmi* / ἐπιτίθημι), from *epi*, “on”, and *tithēmi*, “put”. In this way the Greeks lay the offering on the altar, the dishes on the table, the lid on the quiver.
+[[Le-berger-aux-cent-brebis|The shepherd]] finds his sheep again and “epitithēsin *it on his shoulders, full of joy*” (*Luke* 15:5). This is (*epitithēmi* / ἐπιτίθημι), from *epi*, “on”, and *tithēmi*, “put”. In this way the Greeks lay the offering on the altar, the dishes on the table, the lid on the quiver.
 
-What is laid on can weigh. Other shoulders, in *Matthew*, are given heavy loads (*Matthew* 23:4). Blows are laid on too, those of robbers on a traveller (*Luke* 10:30). So is a name: “*he* epethēken *on* [[Kefaʾ|Shimʿōn]] *the name* [[Kefaʾ|Kéfāʾ]]” (*Mark* 3:16).
+What is laid on can weigh. Other shoulders, in *Matthew*, are given heavy loads (*Matthew* 23:4). Blows are laid on too, those of robbers on [[L-homme-blesse-sur-la-route-de-Yeriḥo|a traveller]] (*Luke* 10:30). So is a name: “*he* epethēken *on* [[Kefaʾ|Shimʿōn]] *the name* [[Kefaʾ|Kéfāʾ]]” (*Mark* 3:16).
 
 ### Laying on hands
 

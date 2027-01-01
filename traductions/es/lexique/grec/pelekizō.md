@@ -8,7 +8,7 @@
 
 El hacha se llama *pelekus*. El verbo que sale de ella, (*pelekizō* / πελεκίζω), dice lo que hace: cortar de un tajo. Los griegos lo usaban sobre todo para ==una cabeza que se corta==. «Decapitar» dice el resultado; el verbo griego deja ver la herramienta.
 
-En una visión, hay unos tronos dispuestos. El hombre que la cuenta ve también «*las* **nèfèsh** *de los que habían sido* pepelekismenōn *a causa del testimonio de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *y a causa del* **dāvāř** de **ʾĔlohīm**» (*Apocalipsis* 20:4). El versículo habla también de los que no adoraron a la bestia. Vivieron, dice, y reinaron con el Ungido mil años.
+En una visión, hay unos tronos dispuestos. El hombre que la cuenta ve también «*las* **nèfèsh** *de los que habían sido* pepelekismenōn *a causa del testimonio de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *y a causa del* **dāvāř** de **ʾĔlohīm**» (*Apocalipsis* 20:4). El versículo habla también de los que no adoraron a [[Le-huitieme-roi-de-la-vision|la bestia]]. Vivieron, dice, y reinaron con el Ungido mil años.
 
 ## Cómo lo sabemos
 

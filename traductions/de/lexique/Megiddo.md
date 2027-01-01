@@ -36,7 +36,7 @@ Der Targum setzt hier zwei Trauerfälle ein: den um König [[ʾAḥʾav|ʾAḥʾ
 
 ### Har Məgiddō
 
-Dann greift ein letzter Text den **shém** wieder auf. *Offenbarung* 16:16 versammelt die Könige der ganzen Erde ==an dem Ort, der auf Hebräisch heißt== Ἁρμαγεδών — *Hař Məgiddōn*, ==der Berg von Məgiddōn==. Das Wort stellt eine Frage, die der Text nicht klärt: Məgiddō ist ein Hügel am Rand einer Ebene, kein Berg. Man hat deshalb andere Lesarten vorgeschlagen, darunter *hař mōʿéd*, ==der Berg der Versammlung== aus *Jesaja* 14:13, wo der König von [[Bāvèl]] sich über die Sterne setzen will.
+Dann greift ein letzter Text den **shém** wieder auf. *Offenbarung* 16:16 versammelt die Könige der ganzen Erde ==an dem Ort, der auf Hebräisch heißt== Ἁρμαγεδών — *Hař Məgiddōn*, ==der Berg von Məgiddōn==. Das Wort stellt eine Frage, die der Text nicht klärt: Məgiddō ist ein Hügel am Rand einer Ebene, kein Berg. Man hat deshalb andere Lesarten vorgeschlagen, darunter *hař mōʿéd*, ==der Berg der Versammlung== aus *Jesaja* 14:13, wo [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|der König]] von [[Bāvèl]] sich über die Sterne setzen will.
 
 Für die erste Lesart sprechen die Buchstaben: Das Griechische schreibt den Namen fast wie *Sacharja*, mit seinem *n*. Für die zweite spricht der Berg, und das *g* im Griechischen kann dort das Ajin von *mōʿéd* wiedergeben, wie es das im Namen von [[ʿAzzah|ʿAzzāh]], Gaza, tut. ==Der Text sagt, dass der Name hebräisch ist, und er erklärt ihn nicht.==
 

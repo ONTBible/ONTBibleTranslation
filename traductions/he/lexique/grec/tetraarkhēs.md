@@ -14,7 +14,7 @@
 
 בארבעת השימושים, הטטרארך הוא תמיד [[Herodes-le-tetrarque-de-Galil|הורדוס]], זה שמכונה אנטיפס. זה לא [[Herodes-melekh-quand-naît-Yeshuaʿ|הורדוס]] שמלך כשנולד [[Yeshuaʿ-de-Natsrat|ישוע]].
 
-הוא שומע תוכחות מ[[Yoḥanan-fils-de-Zekharyah|יוחנן]] "*בעניין* [[Herodias|הורודיה]]*, אשת אחיו*" (*לוקס* 3:19). מאוחר יותר, "[[Herodes-le-tetrarque-de-Galil|הורדוס]] *ה*־tetraarkhēs *שמע את כל מה שקרה, והיה נבוך*": יש שאמרו ש[[Yoḥanan-fils-de-Zekharyah|יוחנן]] קם מן המתים (*לוקס* 9:7). שמו חוזר בעניין אדם מן הקהילה של [[Antiokheia-de-Syrie|אנטיוכיה]], [[Menaḥem-nourri-avec-Hērōdēs|מנחם]], שגדל איתו (*גבורות הנביאים* 13:1).
+הוא שומע תוכחות מ[[Yoḥanan-fils-de-Zekharyah|יוחנן]] "*בעניין* [[Herodias|הורודיה]]*, אשת אחיו*" (*לוקס* 3:19). מאוחר יותר, "[[Herodes-le-tetrarque-de-Galil|הורדוס]] *ה*־tetraarkhēs *שמע את כל מה שקרה, והיה נבוך*": יש שאמרו ש[[Yoḥanan-fils-de-Zekharyah|יוחנן]] קם מן המתים (*לוקס* 9:7). שמו חוזר בעניין אדם מן הקהילה של [[Antiokheia-de-Syrie|אנטיוכיה]], [[Menaḥem-nourri-avec-Hērōdēs|מנחם]], שגדל איתו (*מעשי השליחים* 13:1).
 
 ## מניין אנחנו יודעים
 

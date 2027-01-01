@@ -13,7 +13,7 @@ Zwei Männer in derselben Stadt, „*der eine reich und der andere arm*“: So b
 
 ### Menschen, denen man begegnet
 
-Bei *Lukas* stehen elf der achtundzwanzig Stellen. Da ist der Mann in Purpur (*Lukas* 16:19) und [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]], Oberhaupt der Steuereintreiber, „*und er war* plousios“ (*Lukas* 19:2). Da ist auch eine Warnung von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Wehe euch, ihr* plousioi, *denn ihr habt euren Trost schon bekommen*“ (*Lukas* 6:24).
+Bei *Lukas* stehen elf der achtundzwanzig Stellen. Da ist [[Le-riche-a-la-porte-d-ʾElʿazar|der Mann in Purpur]] (*Lukas* 16:19) und [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]], Oberhaupt der Steuereintreiber, „*und er war* plousios“ (*Lukas* 19:2). Da ist auch eine Warnung von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Wehe euch, ihr* plousioi, *denn ihr habt euren Trost schon bekommen*“ (*Lukas* 6:24).
 
 [[Yosef-de-Harimataia|Yōséf von Harimathaia]], auch er ein Jünger, ist ebenfalls ein „plousios *Mann*“ (*Matthäus* 27:57). Das Wort beschreibt eine Lage. Allein spricht es noch kein Urteil.
 

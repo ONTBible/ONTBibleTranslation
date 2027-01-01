@@ -12,9 +12,9 @@
 
 Around a vineyard, you need something that stops people: a hedge, a fence, a wall. Greek says (*fragmos* / φραγμός) for all of these, and even for the railing of a bridge. The word comes from *frassō*, to block, to close. It says what the obstacle does, not what it is built of.
 
-A man “*planted a vineyard, put a* fragmos *around it, dug a winepress in it and built a tower*” (*Matthew* 21:33). The parable takes up the song of the vineyard in *Isaiah* 5, where the Septuagint already uses this word. There, the owner of the vineyard announces that he will take away its hedge (*Isaiah* 5:5).
+[[Le-maitre-de-la-vigne-louee|A man]] “*planted a vineyard, put a* fragmos *around it, dug a winepress in it and built a tower*” (*Matthew* 21:33). The parable takes up the song of the vineyard in *Isaiah* 5, where the Septuagint already uses this word. There, the owner of the vineyard announces that he will take away its hedge (*Isaiah* 5:5).
 
-In another parable, a servant has to go looking for guests “*toward the roads and the* fragmoi” (*Luke* 14:23). He had already been through the streets of the town.
+In another parable, [[Le-serviteur-du-grand-repas|a servant]] has to go looking for guests “*toward the roads and the* fragmoi” (*Luke* 14:23). He had already been through the streets of the town.
 
 The letter to the Ephesians makes an image of it. The Anointed One has made the two one, he has undone “*the wall in the middle, the wall of the* fragmos” (*Ephesians* 2:14). ==There, the fence keeps people apart.==
 

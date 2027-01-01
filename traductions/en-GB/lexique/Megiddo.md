@@ -36,7 +36,7 @@ The Targum puts two mournings there: that of king [[ʾAḥʾav|ʾAḥʾāv]], ki
 
 ### Har Məgiddō
 
-Then one last text takes up the **shém** again. *Revelation* 16:16 gathers the kings of the whole earth ==at the place called in Hebrew== Ἁρμαγεδών — *Hař Məgiddōn*, ==the mountain of Məgiddōn==. The word raises a question that the text does not settle: Məgiddō is a mound at the edge of a plain, not a mountain. So other readings have been proposed, among them *hař mōʿéd*, ==the mountain of the assembly== of *Isaiah* 14:13, where the king of [[Bāvèl]] wants to sit above the stars.
+Then one last text takes up the **shém** again. *Revelation* 16:16 gathers the kings of the whole earth ==at the place called in Hebrew== Ἁρμαγεδών — *Hař Məgiddōn*, ==the mountain of Məgiddōn==. The word raises a question that the text does not settle: Məgiddō is a mound at the edge of a plain, not a mountain. So other readings have been proposed, among them *hař mōʿéd*, ==the mountain of the assembly== of *Isaiah* 14:13, where [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|the king]] of [[Bāvèl]] wants to sit above the stars.
 
 The first reading has the letters on its side: the Greek writes the name almost as *Zechariah* does, with its *n*. The second has the mountain on its side, and the *g* of the Greek can stand there for the ayin of *mōʿéd*, as it does in the name of [[ʿAzzah|ʿAzzāh]], Gaza. ==The text says that the name is Hebrew, and it does not explain it.==
 

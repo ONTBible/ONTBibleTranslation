@@ -8,9 +8,9 @@
 
 ## What the word says
 
-“*All by itself the earth* bears fruit, *first the blade, then the ear, then the ear full of wheat*” (*Mark* 4:28). The sower sleeps and gets up, and he does not know how it happens. The verb (*karpoforeō* / καρποφορέω) says this in one word: *karpos*, fruit, and *foreō*, to bear.
+“*All by itself the earth* bears fruit, *first the blade, then the ear, then the ear full of wheat*” (*Mark* 4:28). [[L-homme-qui-seme-et-qui-dort|The sower]] sleeps and gets up, and he does not know how it happens. The verb (*karpoforeō* / καρποφορέω) says this in one word: *karpos*, fruit, and *foreō*, to bear.
 
-The same picture passes to people. In the parable of the sower, the grain sown in good soil is the one who hears the word and understands it, “*who* bears fruit *and yields, one a hundred, another sixty, another thirty*” (*Matthew* 13:23).
+The same picture passes to people. In the parable of the [[Le-semeur|sower]], the grain sown in good soil is the one who hears the word and understands it, “*who* bears fruit *and yields, one a hundred, another sixty, another thirty*” (*Matthew* 13:23).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] uses it to say who gets the harvest. He writes to the Romans: “*so that we may* bear fruit *for* **ʾĔlohīm**” (*Romans* 7:4). But right after that, he speaks of a time when the passions were at work in us, “*to* bear fruit *for death*” (*Romans* 7:5). ==The verb does not say whether the fruit is good.==
 

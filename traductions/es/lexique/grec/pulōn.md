@@ -17,7 +17,7 @@ La noche en que interrogan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Kefaʾ|Kéfā
 
 ### Fuera, delante
 
-A un pobre llamado [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] «*lo habían echado junto a su* pulōna, *cubierto de úlceras*» (*Lucas* 16:20). La casa es la de un rico que celebra banquetes cada día.
+A un pobre llamado [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] «*lo habían echado junto a su* pulōna, *cubierto de úlceras*» (*Lucas* 16:20). La casa es la de [[Le-riche-a-la-porte-d-ʾElʿazar|un rico]] que celebra banquetes cada día.
 
 En otro lugar, [[Kefaʾ|Kéfāʾ]] llama «*a la puerta del* pulōnos», y la sirvienta [[Rode|Rodē]] viene a escuchar (*Hechos de los Apóstoles* 12:13). Reconoce su voz. De alegría, entra corriendo a anunciarlo y lo deja fuera.
 
@@ -25,7 +25,7 @@ En otro lugar, [[Kefaʾ|Kéfāʾ]] llama «*a la puerta del* pulōnos», y la si
 
 La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece siete usos comparados. En cinco de ellos, el hebreo tiene (*shaʿař* / שַׁעַר | *pulōn* / πυλών), la puerta. En *Ezequiel* 40 es la de un recinto sagrado, con su vestíbulo.
 
-Once de los dieciocho usos están en el Apocalipsis, para la ciudad que baja del **shāmayim**. Esa ciudad tiene doce, tres a cada lado. «*Sus* pulōnes *no se cerrarán de día, porque allí no habrá noche*» (*Apocalipsis* 21:25).
+Once de los dieciocho usos están en el Apocalipsis, para [[L-epouse-de-l-agneau|la ciudad que baja]] del **shāmayim**. Esa ciudad tiene doce, tres a cada lado. «*Sus* pulōnes *no se cerrarán de día, porque allí no habrá noche*» (*Apocalipsis* 21:25).
 
 ## Cómo lo sabemos
 

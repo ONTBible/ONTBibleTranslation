@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Un rey sale a la guerra contra otro rey. «*¿No se sienta primero, y* bouleusetai *si es capaz, con diez mil hombres, de hacer frente al que viene contra él con veinte mil?*», pregunta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Lucas* 14:31). El verbo (*bouleuomai* / βουλεύομαι) dice eso: ==sopesar una decisión==, a solas o entre varios.
+[[Le-roi-qui-compte-ses-soldats|Un rey]] sale a la guerra contra [[L-autre-roi-aux-vingt-mille-hommes|otro rey]]. «*¿No se sienta primero, y* bouleusetai *si es capaz, con diez mil hombres, de hacer frente al que viene contra él con veinte mil?*», pregunta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Lucas* 14:31). El verbo (*bouleuomai* / βουλεύομαι) dice eso: ==sopesar una decisión==, a solas o entre varios.
 
 Dice también el momento en que la decisión queda tomada. A propósito de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], sus adversarios «*decidieron matarlo*» (*Juan* 11:53). Y [[Shaʾul-de-Tarsos|Shāʾūl]], que ha cambiado sus planes de viaje, se defiende de haber sido ligero: «*lo que* bouleuomai, ¿*es según el* **bāsāř** *como lo* bouleuomai?» (*2 Corintios* 1:17).
 

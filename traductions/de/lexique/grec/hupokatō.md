@@ -17,7 +17,7 @@ Die beiden Wörter lassen sich austauschen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] h
 
 ### Unter den Füßen
 
-An fünf von elf Stellen sind es Füße, die darüber sind. Man schüttelt den Staub ab, der darunter ist (*Markus* 6:11). Eine Frau hat den Mond unter den ihren (*Offenbarung* 12:1). Und der Brief an die Hebräer zitiert einen Psalm: „*Alles hast du unterworfen*, hupokatō *seinen Füßen*“ (*Hebräer* 2:8). Wer unter jemandes Füßen ist, der ist ihm unterworfen.
+An fünf von elf Stellen sind es Füße, die darüber sind. Man schüttelt den Staub ab, der darunter ist (*Markus* 6:11). [[La-femme-vetue-du-soleil|Eine Frau]] hat den Mond unter den ihren (*Offenbarung* 12:1). Und der Brief an die Hebräer zitiert einen Psalm: „*Alles hast du unterworfen*, hupokatō *seinen Füßen*“ (*Hebräer* 2:8). Wer unter jemandes Füßen ist, der ist ihm unterworfen.
 
 ### Das Hebräische und die Stockwerke der Welt
 

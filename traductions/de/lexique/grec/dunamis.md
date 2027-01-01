@@ -17,7 +17,7 @@ Die Philosophen haben daraus einen Fachbegriff gemacht. Bei Aristoteles ist die 
 
 ### Was die Septuaginta ihm aufgeladen hat
 
-In der Septuaginta steht dieses Wort 289-mal für ein hebräisches Wort, und die Zählung überrascht. In mehr als der Hälfte der Fälle gibt es *ḥayil* (חַיִל) wieder: die Kraft, die Truppe, den Reichtum, die Tüchtigkeit eines Mannes. In fast einem Drittel ist es *tsāvāʾ* (צָבָא), das aufgestellte Heer. Die **gəvūřāh** kommt erst danach, elfmal.
+In der Septuaginta steht dieses Wort 289-mal für ein hebräisches Wort, und die Zählung überrascht. In mehr als der Hälfte der Fälle gibt es **ḥayil** (חַיִל) wieder: die Kraft, die Truppe, den Reichtum, die Tüchtigkeit eines Mannes. In fast einem Drittel ist es *tsāvāʾ* (צָבָא), das aufgestellte Heer. Die **gəvūřāh** kommt erst danach, elfmal.
 
 Am besten zeigt es der göttliche Titel. *YHWH tsəvāʾōth* wird auf Griechisch zu *kurios tōn dunameōn*, *Psalmen* 24:10 und 46:8. Das Griechische hat die militärische Bedeutung seines eigenen Wortes genommen, die der aufgestellten Truppen. ==Das Hebräische sagt nicht, um welches Heer es geht==, und das Griechische sagt es ebenso wenig: Es lässt die Frage offen, mit einem anderen Wort.
 
@@ -38,7 +38,7 @@ Eine letzte Nähe lässt sich feststellen, ohne dass man sie deuten muss. Wenn [
 ## Woher wir das wissen
 
 - ==Der griechische Text== der *Bəřīth Ḥădāshāh*, gelesen in [der Ausgabe der SBL](https://sblgnt.com/), 2010, und im byzantinischen Text von Robinson und Pierpont. Das Wort steht in der ersten Ausgabe 119-mal, in der zweiten 120-mal; *Lukas* und *1. Korinther* verwenden es am häufigsten.
-- ==Die Septuaginta==, die alte griechische Übersetzung, über die hebräisch-griechische Zuordnung des Projekts MACULA. *Dunamis* entspricht dort 147-mal *ḥayil*, 88-mal *tsāvāʾ*, elfmal **gəvūřāh**. Die Zuordnung ist automatisch erstellt: Man verlässt sich auf sie für eine Gesamtzahl, nicht für einen einzelnen Vers. Den Vers aus *Qohèlèth* liest man in der Ausgabe von Brenton, [*Kohelet* 9:16](https://ebible.org/grcbrent/ECC09.htm).
+- ==Die Septuaginta==, die alte griechische Übersetzung, über die hebräisch-griechische Zuordnung des Projekts MACULA. *Dunamis* entspricht dort 147-mal **ḥayil**, 88-mal *tsāvāʾ*, elfmal **gəvūřāh**. Die Zuordnung ist automatisch erstellt: Man verlässt sich auf sie für eine Gesamtzahl, nicht für einen einzelnen Vers. Den Vers aus *Qohèlèth* liest man in der Ausgabe von Brenton, [*Kohelet* 9:16](https://ebible.org/grcbrent/ECC09.htm).
 - [Liddell, Scott und Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B4%CF%8D%CE%BD%CE%B1%CE%BC%CE%B9%CF%82), 1940, unter dem Stichwort δύναμις. Die Kraft des Körpers, die Macht, die Truppen, der Wert einer Münze; und bei Aristoteles die Möglichkeit, im Gegensatz zur Wirklichkeit.
 - [*Trésor de la langue française*, „miracle“](https://www.cnrtl.fr/etymologie/miracle): Das französische Wort kommt vom lateinischen *miraculum*, das, worüber man staunt.
 

@@ -12,7 +12,7 @@
 
 [[Kefaʾ|Kéfāʾ]] is walking out of prison behind a **malʾākh**. They pass one guard, then another, and come to “*the* sidēran *gate that leads to the city*”. It opens by itself (*Acts of the Apostles* 12:10). (*Sidērous* / σιδηροῦς): made of iron. In Greek, a person's character can be iron too, when nothing bends it.
 
-The four other uses are in Revelation. Three times, it is a staff. A son is born, “*who is to shepherd all the* **gōyim** *with a* sidēra *staff*” (*Revelation* 12:5). The image comes from *Psalms* 2:9, where the Hebrew says a staff of *bařzèl*. The Greek verb is the shepherd's verb, and what this shepherd holds is made of iron. The remaining use is for breastplates (*Revelation* 9:9).
+The four other uses are in Revelation. Three times, it is a staff. [[Le-fils-de-la-femme-vetue-du-soleil|A son]] is born, “*who is to shepherd all the* **gōyim** *with a* sidēra *staff*” (*Revelation* 12:5). The image comes from *Psalms* 2:9, where the Hebrew says a staff of *bařzèl*. The Greek verb is the shepherd's verb, and what this shepherd holds is made of iron. The remaining use is for breastplates (*Revelation* 9:9).
 
 The Septuagint, the Greek translation of the Hebrew Bible, has *sidērous* 24 times in the passages compared, always for (*bařzèl* / בַּרְזֶל | *sidērous* / σιδηροῦς). Hebrew says “of iron” with the name of the metal; Greek has an adjective.
 

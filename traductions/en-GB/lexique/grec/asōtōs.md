@@ -8,11 +8,11 @@
 
 ## What the word says
 
-A younger son gathered up everything he had and left for a distant country, “*and there he scattered his property, living* asōtōs” (*Luke* 15:13). (*Asōtōs* / ἀσώτως) tells how he lives: as a spendthrift, keeping nothing.
+[[Le-fils-qui-part-au-loin|A younger son]] gathered up everything he had and left for a distant country, “*and there he scattered his property, living* asōtōs” (*Luke* 15:13). (*Asōtōs* / ἀσώτως) tells how he lives: as a spendthrift, keeping nothing.
 
 Among the Greeks, the same word is also said of someone who is lost, whom no one expects to pull through any more.
 
-It is sometimes translated as “in debauchery”. The verse does not go that far: it speaks of the scattered property. It is the older brother who, later, will accuse the younger one of having eaten up everything with prostitutes (*Luke* 15:30).
+It is sometimes translated as “in debauchery”. The verse does not go that far: it speaks of the scattered property. It is [[Le-fils-aine-qui-ne-veut-pas-entrer|the older brother]] who, later, will accuse the younger one of having eaten up everything with prostitutes (*Luke* 15:30).
 
 ## How we know this
 

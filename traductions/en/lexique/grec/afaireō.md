@@ -14,7 +14,7 @@ On the night of the arrest, one of those who are with [[Yeshuaʿ-de-Natsrat|Yés
 
 ### What you lose, what you are freed from
 
-The steward sees his master take his post away from him (*Luke* 16:3). [[Miryam-de-Beit-Anyah|Miřyām]] has chosen a share “*that will not be taken away from her*” (*Luke* 10:42). And a weight can be taken away too. Pregnant after years without a child, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] says that the Lord wanted “*to take away my shame among people*” (*Luke* 1:25).
+[[L-intendant-habile|The steward]] sees [[Le-riche-a-l-intendant|his master]] take his post away from him (*Luke* 16:3). [[Miryam-de-Beit-Anyah|Miřyām]] has chosen a share “*that will not be taken away from her*” (*Luke* 10:42). And a weight can be taken away too. Pregnant after years without a child, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] says that the Lord wanted “*to take away my shame among people*” (*Luke* 1:25).
 
 ### Moving the wrong aside
 

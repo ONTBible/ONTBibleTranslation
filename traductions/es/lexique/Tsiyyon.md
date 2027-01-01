@@ -26,7 +26,7 @@ El texto dice por qué cuenta este lugar: «**YHWH** *ha elegido Tsiyyōn, la ha
 
 *Salmos* 48:3 (48:2) llama a Tsiyyōn *yařkəthé tsāfōn*, «*los confines del septentrión*». Pero Tsiyyōn no está en los confines del septentrión: es una colina de [[Yehudah|Yəhūdāh]].
 
-En Ugarit, en la costa de Siria, [[Tsafon|Tsāfōn]] es el nombre de una montaña. Es allí donde tiene su sede [[Baʿal]]. *Isaías* 14:13 conoce ese sentido: un **mèlèkh** que quiere sentarse más alto que las estrellas nombra allí la montaña de la asamblea, «*en los confines del* tsāfōn». Son las palabras del salmo.
+En Ugarit, en la costa de Siria, [[Tsafon|Tsāfōn]] es el nombre de una montaña. Es allí donde tiene su sede [[Baʿal]]. *Isaías* 14:13 conoce ese sentido: [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|un]] **mèlèkh** que quiere sentarse más alto que las estrellas nombra allí la montaña de la asamblea, «*en los confines del* tsāfōn». Son las palabras del salmo.
 
 El salmo toma, pues, ==el nombre de la montaña del dios vecino==, y se lo da al lugar donde tiene su sede **YHWH**. No lo comenta.
 

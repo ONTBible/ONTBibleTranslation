@@ -10,7 +10,7 @@
 
 Stalks that have been cut and tied tightly together: that is a (*desmē* / δέσμη), a bundle, a sheaf. The word comes from *deō*, to bind. In medical writers, it means a handful, what the hand can hold.
 
-It appears once, in a parable. The weeds have grown up with the wheat, and the owner of the field is waiting for the harvest to sort them. Then he will say to the harvesters: “*Collect the weeds first and tie them in* desmas *to burn them; but the wheat, gather it into my barn*” (*Matthew* 13:30).
+It appears once, in a parable. The weeds have grown up with the wheat, and [[Le-maitre-du-champ-aux-ivraies|the owner of the field]] is waiting for the harvest to sort them. Then he will say to the harvesters: “*Collect the weeds first and tie them in* desmas *to burn them; but the wheat, gather it into my barn*” (*Matthew* 13:30).
 
 ## How we know this
 

@@ -18,7 +18,7 @@ An einer Eiche sitzen Körner, die man für Beeren hielt. Aus ihnen gewinnt man 
 
 Die Soldaten ziehen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus und „*legten ihm einen* kokkinēn *Mantel um*“ (*Matthäus* 27:28), bevor sie ihn zum Spott als König grüßen.
 
-In der *Offenbarung* war eine Frau „*in Purpur und* kokkinon *gehüllt und mit Gold geschmückt*“ (*Offenbarung* 17:4). Sie sitzt auf einem Tier von derselben Farbe. Später steht der Scharlach in der Fracht, die die Händler nicht mehr verkaufen (18:12).
+In der *Offenbarung* war [[La-grande-prostituee|eine Frau]] „*in Purpur und* kokkinon *gehüllt und mit Gold geschmückt*“ (*Offenbarung* 17:4). Sie sitzt auf einem Tier von derselben Farbe. Später steht der Scharlach in der Fracht, die die Händler nicht mehr verkaufen (18:12).
 
 ## Woher wir das wissen
 

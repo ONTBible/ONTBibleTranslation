@@ -21,7 +21,7 @@ A psalm says it of a burning zeal. The disciples remember it in front of the ove
 
 ### Eating people
 
-Some scribes “*devour the houses of widows*” (*Mark* 12:40). A son has devoured his father's property, says his brother (*Luke* 15:30). And [[Shaʾul-de-Tarsos|Shāʾūl]] warns the Galatians: “*if you bite and devour one another, take care that you are not consumed by one another*” (*Galatians* 5:15).
+Some scribes “*devour the houses of widows*” (*Mark* 12:40). [[Le-fils-qui-part-au-loin|A son]] has devoured [[Le-pere-des-deux-fils|his father]]'s property, says [[Le-fils-aine-qui-ne-veut-pas-entrer|his brother]] (*Luke* 15:30). And [[Shaʾul-de-Tarsos|Shāʾūl]] warns the Galatians: “*if you bite and devour one another, take care that you are not consumed by one another*” (*Galatians* 5:15).
 
 ### The little book
 

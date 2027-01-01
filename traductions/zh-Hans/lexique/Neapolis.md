@@ -12,7 +12,7 @@
 
 ## 海上两天
 
-在 [[Troas|Trōas]]（特喽¯娅斯），[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）夜里看见异象，有一个人叫他：“*到* [[Makedonia|Makedonia]]（玛凯˘多尼娅）*来，帮帮我们*”（*使徒行传* 16:9）。他和同伴们上了船。船直奔 Samothrakē 岛，“*第二天就到了 Neapolis*（内˘娅波利斯）”（16:11）。
+在 [[Troas|Trōas]]（特喽¯娅斯），[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）夜里看见异象，有[[Le-Makedon-vu-en-vision|一个人]]叫他：“*到* [[Makedonia|Makedonia]]（玛凯˘多尼娅）*来，帮帮我们*”（*使徒行传* 16:9）。他和同伴们上了船。船直奔 Samothrakē（萨摩思啦凯¯）岛，“*第二天就到了 Neapolis*（内˘娅波利斯）”（16:11）。
 
 ==在这部书的故事里，[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）就是在这里第一次踏上欧洲的。==故事没有讲那里发生了什么。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）上路去 [[Filippoi|Filippoi]]（菲利普波怡），那座城在十五公里左右以外，山脊的另一边。
 

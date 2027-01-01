@@ -33,7 +33,7 @@ Luego el rey de [[ʾAssur|ʾAshshūř]] sube, asedia la ciudad tres años y la t
 
 La palabra ha cambiado de lugar: nombra la región, y un pueblo al que la gente de [[Yehudah|Yəhūdāh]] no se acerca. «¿Cómo tú, ==que eres de [[Yehudah|Yəhūdāh]]==, me pides de beber a mí, ==una mujer de Shoməřōn==?», pregunta una mujer en el pozo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Juan* 4:9). Y señala la montaña vecina: ==nuestros padres adoraron en esta montaña==.
 
-Las *Bəsōřōth* hacen de ese extranjero cercano el que actúa. El hombre de Shoməřōn se detiene junto al herido que otros han rodeado para no acercarse (*Lucas* 10:33). De diez hombres vueltos **tāhōř**, uno solo regresa a caer a los pies de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — ==y era de Shoməřōn== (*Lucas* 17:16).
+Las *Bəsōřōth* hacen de ese extranjero cercano el que actúa. [[Le-Samaritain-qui-s-arrete|El hombre de Shoməřōn]] se detiene junto al [[L-homme-blesse-sur-la-route-de-Yeriḥo|herido]] que otros han rodeado para no acercarse (*Lucas* 10:33). De diez hombres vueltos **tāhōř**, uno solo regresa a caer a los pies de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — ==y era de Shoməřōn== (*Lucas* 17:16).
 
 Luego las *Gəvūřōth* la ponen en el camino: en [[Yerushalayim|Yəřūshālayim]], en toda la [[Yehudah|Yəhūdāh]] ==y en Shoməřōn==, hasta el extremo de la tierra (*Hechos de los Apóstoles* 1:8). La palabra es recibida allí, y [[Kéfāʾ]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] bajan a ella (*Hechos de los Apóstoles* 8:14).
 

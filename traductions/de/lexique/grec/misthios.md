@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Sohn hungert in einem fernen Land. Er denkt an die bezahlten Männer, die bei seinem Vater arbeiten: „*Wie viele* misthioi *meines Vaters haben Brot im Überfluss, und ich sterbe hier vor Hunger!*“ (*Lukas* 15:17). Der (*misthios* / μίσθιος) ist ein Lohnarbeiter. Er gehört nicht zur Familie; man schuldet ihm einen Lohn.
+[[Le-fils-qui-part-au-loin|Ein Sohn]] hungert in einem fernen Land. Er denkt an die bezahlten Männer, die bei [[Le-pere-des-deux-fils|seinem Vater]] arbeiten: „*Wie viele* misthioi *meines Vaters haben Brot im Überfluss, und ich sterbe hier vor Hunger!*“ (*Lukas* 15:17). Der (*misthios* / μίσθιος) ist ein Lohnarbeiter. Er gehört nicht zur Familie; man schuldet ihm einen Lohn.
 
 ### Der vorbereitete Satz
 

@@ -15,7 +15,7 @@
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] sucht die Eselinnen seines Vaters. Er findet sie nicht. Stattdessen gießt [[Shemuʾel|ShəmūʾÉl]] ihm Öl auf den Kopf: Er wird Oberhaupt von [[Yisraʾel|YisřāʾÉl]] sein.
 
-Damit er es glaubt, kündigt [[Shemuʾel|ShəmūʾÉl]] ihm an, was ihm auf dem Heimweg begegnen wird. Zuerst zwei Männer, „*nahe beim Grab von [[Raḥel|Řāḥél]], an der Grenze von [[Binyamin|Binyāmin]], in Tsèltsaḥ*“. Sie werden ihm sagen, dass die Eselinnen gefunden sind und dass sein Vater sich jetzt um ihn Sorgen macht (*1. Samuel* 10:2).
+Damit er es glaubt, kündigt [[Shemuʾel|ShəmūʾÉl]] ihm an, was ihm auf dem Heimweg begegnen wird. Zuerst [[Les-deux-hommes-du-tombeau-de-Raḥel|zwei Männer]], „*nahe beim Grab von [[Raḥel|Řāḥél]], an der Grenze von [[Binyamin|Binyāmin]], in Tsèltsaḥ*“. Sie werden ihm sagen, dass die Eselinnen gefunden sind und dass sein Vater sich jetzt um ihn Sorgen macht (*1. Samuel* 10:2).
 
 Der Ort wird nur dort genannt. Niemand weiß, wo er lag. Die alte griechische Übersetzung hat hier keinen Namen gelesen: Sie spricht von Männern, die springen.
 

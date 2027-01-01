@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre de [[Shomron|Shoməřōn]] encuentra a un herido en el camino. Le venda las heridas, les echa aceite y vino, lo sube a su animal y lo lleva a una posada, «*y* epemelēthē *de él*» (*Lucas* 10:34). Al día siguiente, le da dos denarios al posadero con el mismo verbo: «Epimelēthēti *de él*» (*Lucas* 10:35). ==El cuidado pasa de una mano a otra.==
+[[Le-Samaritain-qui-s-arrete|Un hombre]] de [[Shomron|Shoməřōn]] encuentra a [[L-homme-blesse-sur-la-route-de-Yeriḥo|un herido]] en el camino. Le venda las heridas, les echa aceite y vino, lo sube a su animal y lo lleva a una posada, «*y* epemelēthē *de él*» (*Lucas* 10:34). Al día siguiente, le da dos denarios al [[L-aubergiste|posadero]] con el mismo verbo: «Epimelēthēti *de él*» (*Lucas* 10:35). ==El cuidado pasa de una mano a otra.==
 
 El verbo (*epimeleomai* / ἐπιμελέομαι) significa «cuidar», y también «estar a cargo». Los griegos lo dicen de un mando militar. Los dos sentidos se tocan en la primera carta a [[Timoteos|Timotheos]]. Habla del que vela por una comunidad: «*si alguien no sabe llevar su propia casa, ¿cómo* epimelēsetai *de un* **qāhāl** de **ʾĔlohīm**?» (*1 Timoteo* 3:5).
 

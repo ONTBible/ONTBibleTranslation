@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A merchant is looking for fine pearls. He finds one, just one, that is (*polutimos* / πολύτιμος). He goes off, sells “*everything he had*” and buys it (*Matthew* 13:46).
+[[Le-marchand-de-perles|A merchant]] is looking for fine pearls. He finds one, just one, that is (*polutimos* / πολύτιμος). He goes off, sells “*everything he had*” and buys it (*Matthew* 13:46).
 
 Inside this word is *timē*, which means ==both price and honor==. The Greeks call their gods *polutimoi*, “highly honored”, and use the same word for what costs a great deal. Its neighbor *polutelēs* speaks of the expense; this one keeps the idea of esteem.
 

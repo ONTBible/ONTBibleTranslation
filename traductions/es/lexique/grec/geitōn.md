@@ -11,7 +11,7 @@
 
 La palabra viene de *gē*, la tierra. El (*geitōn* / γείτων) es aquel cuya tierra linda con la tuya: el vecino, o la vecina, porque la palabra tiene la misma forma para los dos. El griego lo decía también de una ciudad o de un mar cercanos.
 
-*Lucas* lo pone al lado de los amigos. El pastor que ha encontrado su oveja «*reúne a los amigos y a los* geitonas» para alegrarse (*Lucas* 15:6). La mujer que ha encontrado su moneda hace lo mismo con sus amigas y sus vecinas (*Lucas* 15:9). Pero para una comida, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aconseja no invitar «*a* geitonas *ricos*», que devolverían la invitación (*Lucas* 14:12).
+*Lucas* lo pone al lado de los amigos. [[Le-berger-aux-cent-brebis|El pastor que ha encontrado su oveja]] «*reúne a los amigos y a los* geitonas» para alegrarse (*Lucas* 15:6). [[La-femme-aux-dix-drachmes|La mujer]] que ha encontrado su moneda hace lo mismo con sus amigas y sus vecinas (*Lucas* 15:9). Pero para una comida, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aconseja no invitar «*a* geitonas *ricos*», que devolverían la invitación (*Lucas* 14:12).
 
 Un ciego de nacimiento vuelve, y ve. Los *geitones*, y los que antes lo veían mendigar, preguntan: «*¿No es este el que estaba sentado y mendigaba?*» (*Juan* 9:8). Las opiniones se dividen.
 

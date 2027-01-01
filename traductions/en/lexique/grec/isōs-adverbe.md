@@ -10,7 +10,7 @@
 
 (*Isōs* / ἴσως) comes from *isos*, “equal”. At first it meant “equally”, “fairly”. Then the Greeks used it to soften a statement: “probably”, “perhaps”.
 
-Its only use is in a parable of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The owner of a vineyard has sent three servants, and the vine growers have mistreated all three. He wonders what to do: “*I will send my beloved son;* isōs *they will respect this one*” (*Luke* 20:13).
+Its only use is in a parable of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Le-maitre-de-la-vigne-louee|The owner of a vineyard]] has sent three servants, and the vine growers have mistreated all three. He wonders what to do: “*I will send my beloved son;* isōs *they will respect this one*” (*Luke* 20:13).
 
 ## How we know this
 

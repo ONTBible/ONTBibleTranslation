@@ -2,7 +2,7 @@
 
 ## Er kommt wegen der Kinder
 
-[[Le-mari-mort-de-la-veuve-aux-jarres|Ein Mann]] ist gestorben und hat eine Schuld hinterlassen. [[La-veuve-aux-jarres-d-huile|Seine Witwe]] sagt zu [[ʾElishaʿ|ʾĔlīshāʿ]]: „*Der Gläubiger ist gekommen, um meine beiden Kinder zu nehmen und sie zu seinen Sklaven zu machen*“ (*2. Könige* 4:1).
+[[Le-mari-mort-de-la-veuve-aux-jarres|Ein Mann]] ist gestorben und hat eine Schuld hinterlassen. [[La-veuve-aux-jarres-d-huile|Seine Witwe]] sagt zu [[ʾElishaʿ|ʾĔlīshāʿ]]: „*Der Gläubiger ist gekommen, um* [[Les-deux-fils-de-la-veuve-aux-jarres|meine beiden Kinder]] *zu nehmen und sie zu seinen Sklaven zu machen*“ (*2. Könige* 4:1).
 
 Das ist alles, was man von ihm weiß. Er spricht nicht und tritt in der Szene nicht auf. Der Text sagt nicht, wie viel man ihm schuldet. [[ʾElishaʿ|ʾĔlīshāʿ]] stellt die Schuld nicht in Frage. Als das Öl die Krüge gefüllt hat, sagt er zur Frau: „*Geh, verkauf das Öl, bezahl deine Schuld*“ (*2. Könige* 4:7).
 

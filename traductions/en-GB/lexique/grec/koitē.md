@@ -6,7 +6,7 @@
 
 ## What the word says
 
-“*My little children are with me in the* koitēn; *I cannot get up*” (*Luke* 11:7). It is midnight, the door is shut, and the friend who is asking for three loaves stays outside.
+“*My little children are with me in the* koitēn; *I cannot get up*” (*Luke* 11:7). It is midnight, the door is shut, and [[L-ami-qui-demande-trois-pains|the friend who is asking for three loaves]] stays outside.
 
 The (*koitē* / κοίτη) is the place where you lie down: the bed, but also the lair of an animal or the nest of a bird. In the Septuagint, the Greek translation of the Hebrew Bible, it stands above all for (*mishkāv* / מִשְׁכָּב | *koitē* / κοίτη), the bed, 21 times out of 33.
 

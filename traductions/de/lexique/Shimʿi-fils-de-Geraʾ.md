@@ -34,7 +34,7 @@ Bevor er stirbt, spricht [[Dawid|Dāwid]] mit seinem Sohn [[Shelomoh|Shəlomoh]]
 
 ## Zwei entlaufene Sklaven
 
-Nach drei Jahren laufen zwei seiner Sklaven nach [[Gat|Gath]] davon, zu [[ʾAkhish|ʾĀkhīsh]], dem König der Stadt. Man sagt ihm, wo sie sind. Shimʿī sattelt seinen Esel, geht sie holen und bringt sie zurück (*1. Könige* 2:40).
+Nach drei Jahren laufen [[Les-deux-esclaves-de-Shimʿi|zwei seiner Sklaven]] nach [[Gat|Gath]] davon, zu [[ʾAkhish|ʾĀkhīsh]], dem König der Stadt. Man sagt ihm, wo sie sind. Shimʿī sattelt seinen Esel, geht sie holen und bringt sie zurück (*1. Könige* 2:40).
 
 [[Shelomoh|Shəlomoh]] erfährt es. Er lässt ihn kommen und erinnert ihn an den Schwur, der bei **YHWH** geschworen wurde, dann an all den **řaʿ**, das Böse, das er seinem Vater angetan hat. ==Er gibt den Befehl, und Shimʿī wird erschlagen.== Die Erzählung schließt damit, dass das Königtum nun fest in der Hand von [[Shelomoh|Shəlomoh]] ist (*1. Könige* 2:46).
 

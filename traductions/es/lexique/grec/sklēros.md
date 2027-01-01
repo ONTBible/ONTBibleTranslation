@@ -13,7 +13,7 @@ Una tierra seca, una madera que resiste a la mano, un vino áspero, un viento vi
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la emplea en siete de los trece usos comparados para (*qāshèh* / קָשֶׁה | *sklēros* / σκληρός). El hebreo lo dice de [[Naval|Nāvāl]], un **ʾīsh** duro y malo en sus actos (*1 Samuel* 25:3).
 
-En una parábola, un esclavo le dice a su amo: «*yo sabía que eres un* **ʾādām** sklēros, *que cosechas donde no sembraste*» (*Mateo* 25:24). A unos discípulos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], su palabra les parece *sklēros*: «*¿quién puede oírla?*» (*Juan* 6:60). Es dura de aceptar.
+En una parábola, [[Le-serviteur-qui-enterre-son-talent|un esclavo]] le dice a [[Le-maitre-des-talents|su amo]]: «*yo sabía que eres un* **ʾādām** sklēros, *que cosechas donde no sembraste*» (*Mateo* 25:24). A unos discípulos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], su palabra les parece *sklēros*: «*¿quién puede oírla?*» (*Juan* 6:60). Es dura de aceptar.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] cuenta lo que le dijo, en hebreo, la voz que oyó en el camino: «*Es* sklēron *para ti dar coces contra aguijones*» (*Hechos de los Apóstoles* 26:14). El aguijón es la punta con que se pincha a un animal para que avance.
 

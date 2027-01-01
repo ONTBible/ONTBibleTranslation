@@ -24,7 +24,7 @@ Al menos diez de los 38 usos están ligados a una comida. [[Yeshuaʿ-de-Natsrat|
 
 Varias cartas de [[Shaʾul-de-Tarsos|Shāʾūl]] empiezan por ahí: «*Ante todo*, eukharistō *a mi* **ʾĔlohīm** *por* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *el Ungido por todos ustedes*» (*Romanos* 1:8). De ordinario, las gracias se le dan a **ʾĔlohīm**. Pero él se las da también a unos amigos que arriesgaron el cuello por él (*Romanos* 16:4).
 
-En una parábola, uno de los [[Farisaioi|Pəřūshīm]] ora: «*te* eukharistō *por no ser como los demás hombres*» (*Lucas* 18:11).
+En una parábola, [[Le-Farisaios-qui-prie-au-Temple|uno]] de los [[Farisaioi|Pəřūshīm]] ora: «*te* eukharistō *por no ser como los demás hombres*» (*Lucas* 18:11).
 
 ## Cómo lo sabemos
 

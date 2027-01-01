@@ -16,7 +16,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt damit
 
 ### Brennen, pflegen, empfangen
 
-In einem Gleichnis geht fünf jungen Frauen das Öl aus, und ihre Lampen erlöschen (*Matthäus* 25:8). Unterwegs gießt ein Mann aus [[Shomron|Shoməřōn]] „*Öl und Wein*“ auf die Wunden eines Verletzten (*Lukas* 10:34). Die Jünger „*salbten viele Kranke mit* elaion *und behandelten sie*“ (*Markus* 6:13).
+In einem Gleichnis geht fünf jungen Frauen das Öl aus, und ihre Lampen erlöschen (*Matthäus* 25:8). Unterwegs gießt [[Le-Samaritain-qui-s-arrete|ein Mann]] aus [[Shomron|Shoməřōn]] „*Öl und Wein*“ auf die Wunden [[L-homme-blesse-sur-la-route-de-Yeriḥo|eines Verletzten]] (*Lukas* 10:34). Die Jünger „*salbten viele Kranke mit* elaion *und behandelten sie*“ (*Markus* 6:13).
 
 Öl gehört auch dazu, wenn man einen Gast empfängt. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu dem Gastgeber, bei dem er zu Tisch ist: „*Mit Öl hast du meinen Kopf nicht gesalbt; sie aber hat mit Salböl meine Füße gesalbt*“ (*Lukas* 7:46). Das duftende Salböl, *muron*, hat einen anderen Namen.
 

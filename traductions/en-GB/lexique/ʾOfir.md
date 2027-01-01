@@ -13,7 +13,7 @@
 
 ## The gold used as a measure
 
-When a poet looks for the most precious thing there is, he says ʾŌfīř. In *Job* 28:16, **ḥokhmāh** “*is not weighed against the gold of ʾŌfīř*”. In *Psalm* 45:10 (45:9), a queen stands at the right hand of the king, dressed in this gold.
+When a poet looks for the most precious thing there is, he says ʾŌfīř. In *Job* 28:16, **ḥokhmāh** “*is not weighed against the gold of ʾŌfīř*”. In *Psalm* 45:10 (45:9), [[La-reine-du-psaume-45|a queen]] stands at the right hand of [[Le-roi-du-psaume-45|the king]], dressed in this gold.
 
 It was not only an image. At Tell Qasile, in present-day Tel Aviv, a broken piece of pottery was found. A scribe had noted on it, around the year 700 BCE: ==“*gold of ʾŌfīř, for [[Bet-Ḥoron|Béth-Ḥōřōn]], 30 shekels*”==. So the gold of ʾŌfīř passed from hand to hand, and it was entered in the accounts.
 

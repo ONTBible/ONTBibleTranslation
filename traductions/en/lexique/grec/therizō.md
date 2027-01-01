@@ -17,7 +17,7 @@ The verb can have the whole earth for its field. The one who sits on the cloud t
 
 ### After the sowing
 
-The word most often goes with “to sow”. The birds “*do not sow, do not reap*” (*Matthew* 6:26). A servant reproaches his master: “*you reap what you did not sow*” (*Luke* 19:21).
+The word most often goes with “to sow”. The birds “*do not sow, do not reap*” (*Matthew* 6:26). [[Le-serviteur-a-la-mine-dans-un-linge|A servant]] reproaches [[L-homme-bien-ne-qui-va-chercher-un-royaume|his master]]: “*you reap what you did not sow*” (*Luke* 19:21).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] makes a rule of it: “*what a man sows is also what he will reap*” (*Galatians* 6:7). He even uses it for a question of money. Those who have sown among the Corinthians the things of the **řūaḥ** may surely reap from them enough to live on (*1 Corinthians* 9:11).
 

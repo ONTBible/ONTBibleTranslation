@@ -14,7 +14,7 @@ La primera vez, ese tormento tiene una medida. A unas langostas se les concede n
 
 Luego la palabra pasa a [[Bavel|Bāvèl]], la gran ciudad que se dice reina. «*En la medida en que se dio* **kāvōd** *y vivió en el lujo, denle* basanismon *y duelo*» (*Apocalipsis* 18:7). Los reyes de la tierra, que vivían en el lujo con ella, se quedan lejos, «*por miedo a su* basanismou» (*Apocalipsis* 18:10).
 
-Para los que se postran ante la bestia, el humo de ese tormento sube «*por las eras de las eras*» (*Apocalipsis* 14:11).
+Para los que se postran ante [[Le-huitieme-roi-de-la-vision|la bestia]], el humo de ese tormento sube «*por las eras de las eras*» (*Apocalipsis* 14:11).
 
 ## Cómo lo sabemos
 

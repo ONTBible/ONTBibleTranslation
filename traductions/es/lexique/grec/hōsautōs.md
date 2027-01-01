@@ -11,9 +11,9 @@
 
 ### Lo mismo, otra vez
 
-El dueño de una viña sale por la mañana a buscar obreros, y vuelve a salir varias veces. Hacia la hora sexta y hacia la novena, «*hizo* hōsautōs» (*Mateo* 20:5). La palabra (*hōsautōs* / ὡσαύτως) reúne *hōs*, «como», y el adverbio de *autos*, «el mismo»: de la misma manera.
+[[Le-maitre-de-la-vigne-aux-ouvriers|El dueño de una viña]] sale por la mañana a buscar obreros, y vuelve a salir varias veces. Hacia la hora sexta y hacia la novena, «*hizo* hōsautōs» (*Mateo* 20:5). La palabra (*hōsautōs* / ὡσαύτως) reúne *hōs*, «como», y el adverbio de *autos*, «el mismo»: de la misma manera.
 
-Evita repetir. En una historia que le cuentan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], siete hermanos se casan uno tras otro con la misma mujer y mueren sin hijos; al llegar al tercero, el relato dice solo «*y el tercero* hōsautōs» (*Marcos* 12:21). Muchas veces falta el verbo, y le toca ponerlo a la frase anterior. Para la copa de la comida: «hōsautōs *también la copa, después de cenar*» (*1 Corintios* 11:25).
+Evita repetir. En una historia que le cuentan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Les-sept-freres|siete hermanos]] se casan uno tras otro con [[La-femme-aux-sept-freres|la misma mujer]] y mueren sin hijos; al llegar al tercero, el relato dice solo «*y el tercero* hōsautōs» (*Marcos* 12:21). Muchas veces falta el verbo, y le toca ponerlo a la frase anterior. Para la copa de la comida: «hōsautōs *también la copa, después de cenar*» (*1 Corintios* 11:25).
 
 ### Casi un sinónimo
 

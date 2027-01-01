@@ -11,7 +11,7 @@
 
 ### Nothing in between
 
-[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] speaks of a man looking at his face in a mirror. “*He observed himself, he went away, and* eutheōs *he forgot what he was like*” (*James* 1:24). He has barely left, and he no longer knows.
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] speaks of [[L-homme-au-miroir|a man]] looking at his face in a mirror. “*He observed himself, he went away, and* eutheōs *he forgot what he was like*” (*James* 1:24). He has barely left, and he no longer knows.
 
 This is the work of (*eutheōs* / εὐθέως): ==“at once”==. It is drawn from *euthus*, “straight”. A straight line makes no detour, and neither does an act done *eutheōs*.
 

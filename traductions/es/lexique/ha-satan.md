@@ -34,7 +34,7 @@ Mira qué hacen con él las Biblias en español. La Reina-Valera de 1960 y la Nu
 
 El hebreo está más cerca de lo segundo. *Ha-sātān* es «==el== adversario», como decimos *el fiscal* o *el secretario*. ==No es un nombre: es un puesto.==
 
-*Zacarías* muestra ese puesto en acción. El **kohén** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] está de pie ante el **malʾākh** de **YHWH**, y *ha-sātān* está de pie a su derecha «*para acusarlo*» (*lə-sitnō*, *Zacarías* 3:1). Un salmo coloca a un *sātān* en el mismo sitio, a la derecha de un hombre (*Salmos* 109:6). ==Es la escena de un juicio.==
+*Zacarías* muestra ese puesto en acción. El **kohén** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] está de pie ante el **malʾākh** de **YHWH**, y *ha-sātān* está de pie a su derecha «*para acusarlo*» (*lə-sitnō*, *Zacarías* 3:1). Un salmo coloca a un *sātān* en el mismo sitio, a la derecha de [[L-accuse-du-psaume-109|un hombre]] (*Salmos* 109:6). ==Es la escena de un juicio.==
 
 ## Cuando la palabra se vuelve un nombre
 

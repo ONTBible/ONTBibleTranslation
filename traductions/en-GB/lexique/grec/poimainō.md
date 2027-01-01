@@ -6,7 +6,7 @@
 
 ## What the word says
 
-A servant comes in from the field. He was ploughing, or else he was tending the animals: *poimainonta* (*Luke* 17:7). To (*poimainō* / ποιμαίνω) is to do all the work of the shepherd, the *poimēn*: to lead the animals and watch over them. Its neighbour *boskō* speaks only of feeding. One question recalls that the shepherd lives from this: “*Who* poimainei *a flock and does not take any of the flock's milk?*” (*1 Corinthians* 9:7).
+[[Le-serviteur-revenu-des-champs|A servant]] comes in from the field. He was ploughing, or else he was tending the animals: *poimainonta* (*Luke* 17:7). To (*poimainō* / ποιμαίνω) is to do all the work of the shepherd, the *poimēn*: to lead the animals and watch over them. Its neighbour *boskō* speaks only of feeding. One question recalls that the shepherd lives from this: “*Who* poimainei *a flock and does not take any of the flock's milk?*” (*1 Corinthians* 9:7).
 
 ### Governing
 

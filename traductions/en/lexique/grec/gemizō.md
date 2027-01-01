@@ -12,7 +12,7 @@ You load a ship until it is full: that is the first use of (*gemizō* / γεμί
 
 In time, it became possible to *gemizō* anything at all. At [[Qanah-de-Galil|Qānāh]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells the servants: “Gemisate *the jars with water*”, and they fill them to the brim (*John* 2:7). Someone fills a sponge with vinegar (*Mark* 15:36). The disciples fill twelve baskets with what is left of five loaves (*John* 6:13).
 
-In one parable, it is about people. Some guests have not come, there is still room, and the master sends his servant out onto the roads “*so that my house may* gemisthē” (*Luke* 14:23).
+In one parable, it is about people. Some guests have not come, there is still room, and [[L-homme-au-grand-repas|the master]] sends [[Le-serviteur-du-grand-repas|his servant]] out onto the roads “*so that my house may* gemisthē” (*Luke* 14:23).
 
 *Revelation* uses it for a censer: the **malʾākh** “egemisen *it with fire from the altar, and threw it onto* the **ʾèřèts**” (*Revelation* 8:5).
 

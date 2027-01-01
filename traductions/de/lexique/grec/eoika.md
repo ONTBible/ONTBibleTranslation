@@ -8,7 +8,7 @@
 
 Eine Welle, die der Wind aufwirft und niederdrückt: Wer zögernd bittet, „eoiken *einer Welle des Meeres*“ (*Jakobus* 1:6). Das Verb (*eoika* / ἔοικα) bedeutet „gleichen“. Es hat die Form einer Vergangenheit, spricht aber von der Gegenwart: Die Ähnlichkeit ist da, vor unseren Augen.
 
-Nur der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] verwendet es, zweimal, und jedes Mal ==macht er eine Schwäche durch ein Bild sichtbar==. Das zweite ist ein Spiegel. Wer das Wort hört, ohne es zu tun, „eoiken *einem Mann, der in einem Spiegel das Gesicht seiner Geburt betrachtet*“ (*Jakobus* 1:23). Er hat sich angesehen, er ist weggegangen, „*und sofort hat er vergessen, wie er aussah*“ (*Jakobus* 1:24).
+Nur der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] verwendet es, zweimal, und jedes Mal ==macht er eine Schwäche durch ein Bild sichtbar==. Das zweite ist ein Spiegel. Wer das Wort hört, ohne es zu tun, „eoiken [[L-homme-au-miroir|einem Mann]], *der in einem Spiegel das Gesicht seiner Geburt betrachtet*“ (*Jakobus* 1:23). Er hat sich angesehen, er ist weggegangen, „*und sofort hat er vergessen, wie er aussah*“ (*Jakobus* 1:24).
 
 ## Woher wir das wissen
 

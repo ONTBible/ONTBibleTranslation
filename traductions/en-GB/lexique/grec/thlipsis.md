@@ -17,7 +17,7 @@ In Greek, this is a concrete word to begin with. (*thlipsis* / θλῖψις) is
 
 The Septuagint, the Greek translation of the Hebrew Bible, gave this noun a large part to play. Out of 91 uses compared, 48 have (*tsāřāh* / צָרָה | *thlipsis* / θλῖψις), distress. Seven others have *tsař*, which means ==both what is narrow and distress==. The Greek word for pressure was just right.
 
-In the New Testament too, the word speaks of distress. When famine strikes [[Mitsrayim|Mitsřayim]] and [[Kenaʿan|Kənaʿan]], it is a “*great* thlipsis” (*Acts of the Apostles* 7:11). In the parable of the sower, some people receive the word but have no root: let *thlipsis* come because of that word, and they fall (*Mark* 4:17).
+In the New Testament too, the word speaks of distress. When famine strikes [[Mitsrayim|Mitsřayim]] and [[Kenaʿan|Kənaʿan]], it is a “*great* thlipsis” (*Acts of the Apostles* 7:11). In the parable of the [[Le-semeur|sower]], some people receive the word but have no root: let *thlipsis* come because of that word, and they fall (*Mark* 4:17).
 
 ### The way through
 

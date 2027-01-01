@@ -14,7 +14,7 @@
 
 ## Quizá nadie
 
-La mujer del *Cantar de los Cantares* baja al jardín de los nogales a ver si la viña ha florecido. De pronto dice: «*No lo sabía; mi deseo me puso… los carros de ʿammī nādīv*» (*Cantar de los Cantares* 6:12). La frase es difícil. Nadie está seguro de entenderla.
+[[La-Shulammit|La mujer]] del *Cantar de los Cantares* baja al jardín de los nogales a ver si la viña ha florecido. De pronto dice: «*No lo sabía; mi deseo me puso… los carros de ʿammī nādīv*» (*Cantar de los Cantares* 6:12). La frase es difícil. Nadie está seguro de entenderla.
 
 Algunos leen un nombre de hombre: los carros de ʿAmmīnādāv, un desconocido famoso por sus tiros de caballos. Otros leen dos palabras corrientes: los carros de mi pueblo, un pueblo noble. El texto permite las dos cosas. Si se trata de un hombre, no se sabe nada más de él.
 

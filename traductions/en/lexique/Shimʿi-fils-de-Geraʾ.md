@@ -34,7 +34,7 @@ Before he dies, [[Dawid|Dāwid]] speaks to his son [[Shelomoh|Shəlomoh]] about 
 
 ## Two runaway slaves
 
-After three years, two of his slaves run away to [[Gat|Gath]], to [[ʾAkhish|ʾĀkhīsh]], the king of the city. He is told where they are. Shimʿī saddles his donkey, goes to get them and brings them back (*1 Kings* 2:40).
+After three years, [[Les-deux-esclaves-de-Shimʿi|two of his slaves]] run away to [[Gat|Gath]], to [[ʾAkhish|ʾĀkhīsh]], the king of the city. He is told where they are. Shimʿī saddles his donkey, goes to get them and brings them back (*1 Kings* 2:40).
 
 [[Shelomoh|Shəlomoh]] learns of it. He sends for him and reminds him of the oath sworn by **YHWH**, then of all the **řaʿ**, the harm, that he did to his father. ==He gives the order, and Shimʿī is struck dead.== The story concludes that the kingship is then firm in [[Shelomoh|Shəlomoh]]'s hand (*1 Kings* 2:46).
 

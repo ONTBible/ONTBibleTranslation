@@ -14,7 +14,7 @@
 
 In Delphi hatten griechische Städte ihren (*thēsauros* / θησαυρός): ein Gebäude für ihre Reichtümer. Das Wort nennt auch einen Kornspeicher, eine Schatzkammer, ein Kästchen und schließlich das, was darin liegt. Das deutsche „Tresor“ kommt daher, hat aber nur den Behälter behalten.
 
-Bei *Matthäus* trifft sich beides. Die Besucher aus dem Osten öffnen „*ihre* thēsaurous“ und holen Gold, Weihrauch und Myrrhe heraus (*Matthäus* 2:11): Das sind Kästchen. Ein Hausherr holt „*aus seinem* thēsaurou *Neues und Altes*“ (*Matthäus* 13:52): Das ist seine Vorratskammer. Und der, den ein Mann in einem Acker versteckt findet, ist wirklich ein Schatz (*Matthäus* 13:44).
+Bei *Matthäus* trifft sich beides. Die Besucher aus dem Osten öffnen „*ihre* thēsaurous“ und holen Gold, Weihrauch und Myrrhe heraus (*Matthäus* 2:11): Das sind Kästchen. [[Le-maitre-de-maison-au-tresor|Ein Hausherr]] holt „*aus seinem* thēsaurou *Neues und Altes*“ (*Matthäus* 13:52): Das ist seine Vorratskammer. Und der, den [[L-homme-au-tresor-cache|ein Mann]] in einem Acker versteckt findet, ist wirklich ein Schatz (*Matthäus* 13:44).
 
 ### Die Kammer des Regens
 

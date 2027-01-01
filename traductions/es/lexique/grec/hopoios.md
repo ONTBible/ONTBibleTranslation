@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre se mira en un espejo, se va, «*y enseguida se olvidó de* hopoios *era*» (*Santiago* 1:24). No se olvidó de quién es. Se olvidó del aspecto que tenía. La palabra (*hopoios* / ὁποῖος) se fija en la cualidad: «de qué clase», «tal como».
+[[L-homme-au-miroir|Un hombre]] se mira en un espejo, se va, «*y enseguida se olvidó de* hopoios *era*» (*Santiago* 1:24). No se olvidó de quién es. Se olvidó del aspecto que tenía. La palabra (*hopoios* / ὁποῖος) se fija en la cualidad: «de qué clase», «tal como».
 
 Sirve sobre todo para plantear una pregunta dentro de una frase. La obra de cada uno, «hopoion *es, el fuego la pondrá a prueba*» (*1 Corintios* 3:13): oro, madera o paja, se sabrá. A propósito de gente con fama de importante, [[Shaʾul-de-Tarsos|Shāʾūl]] corta por lo sano: «hopoioi *fueran en otro tiempo, no me importa*» (*Gálatas* 2:6).
 

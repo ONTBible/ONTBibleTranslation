@@ -20,7 +20,7 @@ It is again *dāvaq* that stands in *Genesis* 2:24, which [[Yeshuaʿ-de-Natsrat|
 
 ### Whom you stick to
 
-A ruined son “ekollēthē *to one of the citizens of that country*”, who sends him to look after the pigs (*Luke* 15:15). [[Shaʾul-de-Tarsos|Shāʾūl]], when he reaches [[Yerushalayim|Yəřūshālayim]], tries to *kollasthai* to the disciples, and they are all afraid of him (*Acts of the Apostles* 9:26). He writes to the Romans: “kollōmenoi *to what is good*” (*Romans* 12:9).
+[[Le-fils-qui-part-au-loin|A ruined son]] “ekollēthē *to* [[Le-citoyen-du-pays-lointain|one of the citizens]] *of that country*”, who sends him to look after the pigs (*Luke* 15:15). [[Shaʾul-de-Tarsos|Shāʾūl]], when he reaches [[Yerushalayim|Yəřūshālayim]], tries to *kollasthai* to the disciples, and they are all afraid of him (*Acts of the Apostles* 9:26). He writes to the Romans: “kollōmenoi *to what is good*” (*Romans* 12:9).
 
 ## How we know this
 

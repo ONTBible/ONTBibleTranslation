@@ -10,7 +10,7 @@
 
 ### Bitten, dann bitten, dass nicht
 
-Ein Hausherr lädt zum Essen ein. Als es so weit ist, „*fingen sie an, einer wie der andere, zu* paraiteisthai“ (*Lukas* 14:18). Der erste hat einen Acker gekauft, der zweite Ochsen; beide bitten, dass man sie entschuldigt. Das Verb (*paraiteomai* / παραιτέομαι) kommt von *aiteomai*, „für sich erbitten“.
+[[L-homme-au-grand-repas|Ein Hausherr]] lädt zum Essen ein. Als es so weit ist, „*fingen sie an, einer wie der andere, zu* paraiteisthai“ (*Lukas* 14:18). [[L-invite-qui-a-achete-un-champ|Der erste]] hat einen Acker gekauft, [[L-invite-qui-a-achete-des-boeufs|der zweite]] Ochsen; beide bitten, dass man sie entschuldigt. Das Verb (*paraiteomai* / παραιτέομαι) kommt von *aiteomai*, „für sich erbitten“.
 
 Es hat zwei Seiten. Man bittet um einen Gefallen: Zum Fest ließ man der Menge „*einen Gefangenen*“ frei, „*den, den sie* parētounto“ (*Markus* 15:6). Oder ==man bittet darum, dass etwas nicht geschieht==. Am Fuß des brennenden Berges „parētēsanto“ die, die die Stimme hörten, „*dass kein weiteres Wort an sie gerichtet werde*“ (*Hebräer* 12:19). Daher kommt die Bedeutung „ablehnen“.
 

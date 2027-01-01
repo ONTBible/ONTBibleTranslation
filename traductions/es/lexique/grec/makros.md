@@ -19,7 +19,7 @@ El español tiene dos palabras, «largo» y «lejos». El griego se contenta aqu
 
 ### Un país lejano
 
-Dos parábolas miden la distancia. El hijo menor se va «*a un país* makran» (*Lucas* 15:13). Un hombre de noble nacimiento también se va «*a un país* makran», para recibir un reinado y volver (*Lucas* 19:12).
+Dos parábolas miden la distancia. [[Le-fils-qui-part-au-loin|El hijo menor]] se va «*a un país* makran» (*Lucas* 15:13). [[L-homme-bien-ne-qui-va-chercher-un-royaume|Un hombre de noble nacimiento]] también se va «*a un país* makran», para recibir un reinado y volver (*Lucas* 19:12).
 
 Esta forma, *makran*, se ha fijado. Usada sola, se ha vuelto una palabrita aparte, que significa «lejos».
 

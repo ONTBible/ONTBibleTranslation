@@ -35,7 +35,7 @@ Am nächsten kommt „Gunst“, wie es in der Elberfelder Bibel steht. Das Wort 
 
 ## Der ḥén, den man sieht
 
-Das Wort hat noch eine zweite Seite: ==die Anmut==, das, was den Blick anzieht. Ein „*Stein von ḥén*“ ist ein Edelstein (Sprichwörter 17:8). Und das Gedicht am Ende der Sprichwörter warnt: „*Der ḥén ist Lüge, und die Schönheit ist Dunst; die **ʾishshāh**, die die **yiřʾāh** von **YHWH** hat, sie wird man loben*“ (Sprichwörter 31:30).
+Das Wort hat noch eine zweite Seite: ==die Anmut==, das, was den Blick anzieht. Ein „*Stein von ḥén*“ ist ein Edelstein (Sprichwörter 17:8). Und das Gedicht am Ende der Sprichwörter warnt: „*Der ḥén ist Lüge, und die Schönheit ist Dunst;* [[La-ʾeshet-ḥayil|die]] **ʾishshāh**, *die die **yiřʾāh** von **YHWH** hat, sie wird man loben*“ (Sprichwörter 31:30).
 
 Beide Seiten gehören zusammen. Ob freundlicher Blick oder Anmut, ==alles entscheidet sich im Auge dessen, der hinsieht==.
 

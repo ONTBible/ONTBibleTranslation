@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A king is settling accounts with his servants. They bring him “*an* ofeiletēs *of ten thousand talents*” (*Matthew* 18:24). The (*ofeiletēs* / ὀφειλέτης) is the debtor, the man who owes.
+[[Le-roi-qui-regle-ses-comptes|A king]] is settling accounts with his servants. They bring him “*an* ofeiletēs *of ten thousand talents*” (*Matthew* 18:24). The (*ofeiletēs* / ὀφειλέτης) is the debtor, the man who owes.
 
 The debt is not always one of money. You can be bound to a task: “*To the* [[Hellenes|Hellēnes]] *and to the barbarians, to the wise and to the foolish, I am* ofeiletēs”, writes [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romans* 1:14). The man who has himself circumcised, he says elsewhere, is “ofeiletēs *to do the whole* Tōřāh” (*Galatians* 5:3).
 

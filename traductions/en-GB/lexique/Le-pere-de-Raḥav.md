@@ -2,7 +2,7 @@
 
 ## His daughter speaks for him
 
-Two men sent by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] are hidden on the roof of [[Raḥav|Řāḥāv]]'s house, in [[Yeriḥo|Yəřīḥō]]. She asks them to swear by **YHWH**: “*you too, do* **ḥèsèd** *with my father's house*” (*Joshua* 2:12). Faithfulness towards those to whom one is bound: that is **ḥèsèd**.
+[[Les-deux-espions-de-Yeriḥo|Two men]] sent by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] are hidden on the roof of [[Raḥav|Řāḥāv]]'s house, in [[Yeriḥo|Yəřīḥō]]. She asks them to swear by **YHWH**: “*you too, do* **ḥèsèd** *with my father's house*” (*Joshua* 2:12). Faithfulness towards those to whom one is bound: that is **ḥèsèd**.
 
 Then she says who must be spared: “*You will let my father live, and my mother, my brothers, my sisters and all who belong to them*” (*Joshua* 2:13). Her father comes first. The story does not say where he is that night, or whether he knows what his daughter is doing.
 

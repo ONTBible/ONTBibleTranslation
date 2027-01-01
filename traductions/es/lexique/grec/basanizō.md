@@ -12,7 +12,7 @@ El oro se frota sobre una piedra oscura, y la huella dice si es puro. Esa piedra
 
 ### Un dolor que no afloja
 
-Este último sentido es el que encontramos aquí. Un centurión habla de su muchacho, hijo o sirviente, que está acostado en su casa, paralizado, «*terriblemente* basanizomenos» (*Mateo* 8:6). Una mujer grita con los dolores del parto, *basanizomenē* por dar a luz (*Apocalipsis* 12:2). Dos hombres atormentados por *daimonia* le gritan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*¿Viniste aquí antes de tiempo para* basanisai *a nosotros?*» (*Mateo* 8:29).
+Este último sentido es el que encontramos aquí. Un centurión habla de su muchacho, hijo o sirviente, que está acostado en su casa, paralizado, «*terriblemente* basanizomenos» (*Mateo* 8:6). [[La-femme-vetue-du-soleil|Una mujer]] grita con los dolores del parto, *basanizomenē* por dar a luz (*Apocalipsis* 12:2). Dos hombres atormentados por *daimonia* le gritan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*¿Viniste aquí antes de tiempo para* basanisai *a nosotros?*» (*Mateo* 8:29).
 
 ### La barca y los remeros
 

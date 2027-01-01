@@ -8,7 +8,7 @@
 
 Dar, pero dejando que la cosa salga de casa: eso es (*ekdidōmi* / ἐκδίδωμι), de *ek*, «fuera de», y *didōmi*, «dar». Los griegos lo usan para un fugitivo que se entrega, para una hija que se da en matrimonio. Lo usan también para un bien que se pone en alquiler.
 
-Es este último sentido el que se encuentra aquí, y los cuatro usos cuentan la misma historia. Un hombre planta una viña, la rodea de una cerca, construye una torre, y luego «*la* exedeto *a unos viñadores y se fue de viaje*» (*Marcos* 12:1). Llegado el momento, manda a buscar su parte de los frutos. ==La viña ha cambiado de manos, no ha cambiado de dueño.==
+Es este último sentido el que se encuentra aquí, y los cuatro usos cuentan la misma historia. [[Le-maitre-de-la-vigne-louee|Un hombre]] planta una viña, la rodea de una cerca, construye una torre, y luego «*la* exedeto *a unos viñadores y se fue de viaje*» (*Marcos* 12:1). Llegado el momento, manda a buscar su parte de los frutos. ==La viña ha cambiado de manos, no ha cambiado de dueño.==
 
 En *Mateo*, los oyentes encuentran ellos mismos el final de la historia: el dueño «ekdōsetai *la viña a otros viñadores, que le entregarán los frutos a su tiempo*» (*Mateo* 21:41).
 

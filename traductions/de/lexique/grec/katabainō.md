@@ -30,7 +30,7 @@ Bei [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] sagt es [[Yeshuaʿ-de-Natsrat|Yés
 
 Am Kreuz fordert man ihn heraus: „Steig *vom Kreuz* herab“ (*Matthäus* 27:40).
 
-Am Ende der *Offenbarung* kommt eine ganze Stadt herab, das neue [[Yerushalayim|Yəřūshālayim]], „*bereitet wie eine Braut*“ (*Offenbarung* 21:2).
+Am Ende der *Offenbarung* kommt [[L-epouse-de-l-agneau|eine ganze Stadt]] herab, das neue [[Yerushalayim|Yəřūshālayim]], „*bereitet wie eine Braut*“ (*Offenbarung* 21:2).
 
 ## Woher wir das wissen
 

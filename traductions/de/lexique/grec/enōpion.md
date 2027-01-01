@@ -30,7 +30,7 @@ Wenn [[Dawid|Dāwid]] sagt: „*Ich sah* **YHWH** *immerzu* enōpion *mir*“ (*
 
 Wer gesehen wird, wird auch beurteilt. Frauen erzählen den **shəlīḥīm** vom leeren Grab, und ihre Worte „*erschienen* enōpion *ihnen wie wirres Gerede*“ (*Lukas* 24:11). „In ihren Augen“, würden wir sagen, denn das Deutsche kennt dasselbe Bild.
 
-Der Sohn, der zu seinem Vater heimkommt, sagt zu ihm: „*Ich habe das Ziel verfehlt gegen die* **shāmayim** *und* enōpion *dir*“ (*Lukas* 15:21). Und [[Shaʾul-de-Tarsos|Shāʾūl]] ruft **ʾĔlohīm** als Zeugen an: „*Was ich euch schreibe, seht,* enōpion **ʾĔlohīm**, *ich lüge nicht*“ (*Galater* 1:20).
+[[Le-fils-qui-part-au-loin|Der Sohn]], der zu [[Le-pere-des-deux-fils|seinem Vater]] heimkommt, sagt zu ihm: „*Ich habe das Ziel verfehlt gegen die* **shāmayim** *und* enōpion *dir*“ (*Lukas* 15:21). Und [[Shaʾul-de-Tarsos|Shāʾūl]] ruft **ʾĔlohīm** als Zeugen an: „*Was ich euch schreibe, seht,* enōpion **ʾĔlohīm**, *ich lüge nicht*“ (*Galater* 1:20).
 
 ## Woher wir das wissen
 

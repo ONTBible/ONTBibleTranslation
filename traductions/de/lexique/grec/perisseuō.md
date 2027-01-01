@@ -17,7 +17,7 @@ Eine Witwe legt zwei Münzen in den Opferkasten. Die anderen, sagt [[Yeshuaʿ-de
 
 ### Jemand, der im Überfluss lebt
 
-Das Subjekt kann auch ein Mensch sein. Ein Sohn ist weit fortgezogen, verhungert fast und erinnert sich, dass bei seinem Vater die Arbeiter „perisseuontai *an Brot*“ (*Lukas* 15:17). [[Shaʾul-de-Tarsos|Shāʾūl]] hat beides erlebt: „*Ich weiß, wie es ist, erniedrigt zu sein, ich weiß auch, wie es ist zu* perisseuein“ (*Philipper* 4:12).
+Das Subjekt kann auch ein Mensch sein. [[Le-fils-qui-part-au-loin|Ein Sohn]] ist weit fortgezogen, verhungert fast und erinnert sich, dass bei seinem Vater die Arbeiter „perisseuontai *an Brot*“ (*Lukas* 15:17). [[Shaʾul-de-Tarsos|Shāʾūl]] hat beides erlebt: „*Ich weiß, wie es ist, erniedrigt zu sein, ich weiß auch, wie es ist zu* perisseuein“ (*Philipper* 4:12).
 
 Es kann auch heißen, andere zu übertreffen: „*wenn eure* **tsədāqāh** *nicht* perisseusē, *mehr als die der Schreiber und der* [[Farisaioi|Pəřūshīm]]“ (*Matthäus* 5:20).
 

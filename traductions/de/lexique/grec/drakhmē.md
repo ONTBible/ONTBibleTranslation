@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Eine Frau hat zehn Silbermünzen. Wenn sie eine davon verliert, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], zündet sie eine Lampe an, fegt das Haus und „*sucht sorgfältig, bis sie sie findet*“ (*Lukas* 15:8). Dann ruft sie ihre Freundinnen und Nachbarinnen zusammen: „*Freut euch mit mir, denn ich habe die* drakhmēn *gefunden, die ich verloren hatte*“ (*Lukas* 15:9).
+[[La-femme-aux-dix-drachmes|Eine Frau]] hat zehn Silbermünzen. Wenn sie eine davon verliert, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], zündet sie eine Lampe an, fegt das Haus und „*sucht sorgfältig, bis sie sie findet*“ (*Lukas* 15:8). Dann ruft sie ihre Freundinnen und Nachbarinnen zusammen: „*Freut euch mit mir, denn ich habe die* drakhmēn *gefunden, die ich verloren hatte*“ (*Lukas* 15:9).
 
 Die (*drakhmē* / δραχμή) ist die Silbermünze der Griechen. Sie ist sechs Obolen wert, ungefähr so viel wie der Denar der Römer. Das Wort steht nur in diesen beiden Versen.
 

@@ -18,7 +18,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, lo usa sin cesar para
 
 ### Quién habita, y dónde
 
-Los habitantes son a veces inesperados. Unas **řūaḥ** malas entran en un hombre y «katoikei *allí*» (*Lucas* 11:26). [[Shaʾul-de-Tarsos|Shāʾūl]] pide que el Ungido venga a «katoikēsai *por la confianza en los* **lév** *de ustedes*» (*Efesios* 3:17).
+Los habitantes son a veces inesperados. Unas **řūaḥ** malas entran en [[L-homme-ou-l-esprit-revient|un hombre]] y «katoikei *allí*» (*Lucas* 11:26). [[Shaʾul-de-Tarsos|Shāʾūl]] pide que el Ungido venga a «katoikēsai *por la confianza en los* **lév** *de ustedes*» (*Efesios* 3:17).
 
 Y [[Stefanos]] recuerda un límite, después de haber hablado de la casa edificada por [[Shelomoh|Shəlomoh]]: «*el Altísimo no* katoikei *en lo que han hecho unas manos*» (*Hechos de los Apóstoles* 7:48).
 

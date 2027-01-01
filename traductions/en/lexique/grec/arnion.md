@@ -17,7 +17,7 @@ The (*arnion* / ἀρνίον) is a lamb. The word is a diminutive, taken from a
 
 ### The word of Revelation
 
-Out of thirty uses, twenty-nine are in this book. All of them mean that one lamb, except one: a beast that comes up out of the earth has two horns “*like those of an* arniō”, and it speaks like a dragon (*Revelation* 13:11).
+Out of thirty uses, twenty-nine are in this book. All of them mean that one lamb, except one: [[Le-faux-prophete-de-la-bete|a beast]] that comes up out of the earth has two horns “*like those of an* arniō”, and it speaks like a dragon (*Revelation* 13:11).
 
 ==This lamb acts.== He opens the seals (*Revelation* 6:1). He even leads a flock: “*the* arnion *who is in the middle of the throne will shepherd them*” (*Revelation* 7:17).
 

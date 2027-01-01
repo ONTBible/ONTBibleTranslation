@@ -17,7 +17,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es a
 
 ### Alles verkaufen für ein Feld
 
-Ein Mann findet einen verborgenen Schatz. „*In seiner Freude geht er hin, verkauft alles, was er hat, und* agorazei *dieses Feld*“ (*Matthäus* 13:44). Der Kauf zeigt hier, was die Sache ihm wert ist.
+[[L-homme-au-tresor-cache|Ein Mann]] findet einen verborgenen Schatz. „*In seiner Freude geht er hin, verkauft alles, was er hat, und* agorazei *dieses Feld*“ (*Matthäus* 13:44). Der Kauf zeigt hier, was die Sache ihm wert ist.
 
 ### Gekaufte Menschen
 

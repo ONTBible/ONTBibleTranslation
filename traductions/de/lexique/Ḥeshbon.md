@@ -26,7 +26,7 @@ Dann wird sie wieder eine Stadt von [[Moʾav|Mōʾāv]]. [[Yeshaʿyahu|YəshaʿY
 
 ## Die Teiche
 
-Ein verliebter Mann denkt an sie: „*Deine Augen sind Teiche in Ḥèshbōn, beim Tor von [[Bat-Rabbim|Bath-Řabbīm]]*“ (*Hoheslied* 7:5 (7:4)). Ruhiges Wasser, am Rand der Hochebene.
+[[Le-bien-aime-du-Cantique|Ein verliebter Mann]] denkt an sie: „*Deine Augen sind Teiche in Ḥèshbōn, beim Tor von [[Bat-Rabbim|Bath-Řabbīm]]*“ (*Hoheslied* 7:5 (7:4)). Ruhiges Wasser, am Rand der Hochebene.
 
 ## Wo sie zu finden ist
 

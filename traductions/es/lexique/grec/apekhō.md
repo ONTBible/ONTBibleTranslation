@@ -18,7 +18,7 @@ Esto ilumina la frase sobre los que hacen sonar la trompeta cuando dan a los pob
 
 ### Estar lejos
 
-El mismo verbo mide una distancia. El hijo vuelve, y «*cuando* apekhontos *todavía a lo lejos, su padre lo vio*» (*Lucas* 15:20). En un versículo de [[Yeshaʿyahu|YəshaʿYāhū]] que cita [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lo que está lejos es el **lév**: «*este pueblo me honra con los labios, pero su* **lév** apekhei *lejos de mí*» (*Marcos* 7:6). El hebreo tiene ahí el verbo alejarse (*Isaías* 29:13).
+El mismo verbo mide una distancia. [[Le-fils-qui-part-au-loin|El hijo]] vuelve, y «*cuando* apekhontos *todavía a lo lejos, su padre lo vio*» (*Lucas* 15:20). En un versículo de [[Yeshaʿyahu|YəshaʿYāhū]] que cita [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lo que está lejos es el **lév**: «*este pueblo me honra con los labios, pero su* **lév** apekhei *lejos de mí*» (*Marcos* 7:6). El hebreo tiene ahí el verbo alejarse (*Isaías* 29:13).
 
 ### Mantenerse aparte
 

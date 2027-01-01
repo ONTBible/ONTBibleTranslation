@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Der Weizen und das Unkraut gehen auf demselben Feld auf. Die Knechte möchten das Unkraut ausreißen, und der Herr lehnt ab: Man würde den Weizen mit herausreißen. „*Lasst beide* sunauxanesthai *bis zur Ernte*“ (*Matthäus* 13:30).
+Der Weizen und das Unkraut gehen auf demselben Feld auf. Die Knechte möchten das Unkraut ausreißen, und [[Le-maitre-du-champ-aux-ivraies|der Herr]] lehnt ab: Man würde den Weizen mit herausreißen. „*Lasst beide* sunauxanesthai *bis zur Ernte*“ (*Matthäus* 13:30).
 
 *Auxanō* bedeutet „wachsen lassen“; (*sunauxanomai* / συναυξάνομαι) bedeutet ==zusammen wachsen==, im gleichen Schritt. Die Griechen schreiben es vom Verstand, der mit dem Körper wächst.
 

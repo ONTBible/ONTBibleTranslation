@@ -2,7 +2,7 @@
 
 ## Brought by others
 
-Two blind men who have been healed have just gone out. A man who does not speak is brought to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. A *daimonion* holds him, says *Matthew* 9:32, a power that acts on him. He asks for nothing. We do not know who brought him, nor what he is called.
+[[Les-deux-aveugles-gueris-dans-la-maison|Two blind men who have been healed]] have just gone out. A man who does not speak is brought to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. A *daimonion* holds him, says *Matthew* 9:32, a power that acts on him. He asks for nothing. We do not know who brought him, nor what he is called.
 
 The Greek word is (*kōfos* / κωφός). It can mean mute, or deaf. Here, what follows decides: “*The* daimonion *was driven out, and the mute man spoke*” (*Matthew* 9:33). The text does not report what he said.
 

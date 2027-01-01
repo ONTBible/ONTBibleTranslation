@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Un hombre planta una viña, la rodea de un cerco, «*y cavó en ella una* lēnon» (*Mateo* 21:33). La (*lēnos* / ληνός) es el lagar donde se pisa la uva. En griego, es primero una forma: todo lo que es hueco como una artesa, el abrevadero del ganado, la amasadera, incluso el ataúd.
+[[Le-maitre-de-la-vigne-louee|Un hombre]] planta una viña, la rodea de un cerco, «*y cavó en ella una* lēnon» (*Mateo* 21:33). La (*lēnos* / ληνός) es el lagar donde se pisa la uva. En griego, es primero una forma: todo lo que es hueco como una artesa, el abrevadero del ganado, la amasadera, incluso el ataúd.
 
 La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece cinco usos comparados. Cuatro veces, el hebreo tiene (*yèqèv* / יֶקֶב | *lēnos* / ληνός). Es poco, pero es también la palabra de la viña de *Isaías* 5:2, donde el viñador talla un *yèqèv*.
 

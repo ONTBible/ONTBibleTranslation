@@ -11,7 +11,7 @@
 
 ### Was man hat
 
-Ein jüngerer Sohn tritt vor seinen Vater und sagt: „*Gib mir den Teil der* ousia, *der mir zusteht*“. Der Vater teilt seinen Besitz auf. Ein paar Tage später packt der Sohn alles zusammen und zieht in ein fernes Land. Dort bringt er seine *ousia* durch (*Lukas* 15:12-13).
+[[Le-fils-qui-part-au-loin|Ein jüngerer Sohn]] tritt vor [[Le-pere-des-deux-fils|seinen Vater]] und sagt: „*Gib mir den Teil der* ousia, *der mir zusteht*“. Der Vater teilt seinen Besitz auf. Ein paar Tage später packt der Sohn alles zusammen und zieht in ein fernes Land. Dort bringt er seine *ousia* durch (*Lukas* 15:12-13).
 
 Die *ousia* ist hier ==der Besitz eines Hauses==: das Land, die Tiere, alles, was sich angesammelt hat. In der Bəřīth Ḥădāshāh steht das Wort nur an diesen beiden Stellen, und beide Male in diesem handfesten Sinn. Es ist auch die erste Bedeutung, die die Wörterbücher nennen, bei Herodot und bei den Dichtern Athens.
 

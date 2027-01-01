@@ -10,7 +10,7 @@
 
 Das Verb (*entrepō* / ἐντρέπω) bedeutet zuerst wenden, umwenden. Daraus sind zwei Bedeutungen entstanden, die weit auseinanderzuliegen scheinen: jemanden beschämen und auf jemanden Rücksicht nehmen. ==In beiden Fällen ändert jemand vor einem anderen seine Haltung.==
 
-Der Besitzer eines Weinbergs schickt seinen Sohn zu Winzern, die seine Knechte geschlagen und getötet haben. „*Sie* entrapēsontai *meinen Sohn*“, sagt er sich (*Markus* 12:6). Man übersetzt: „Sie werden Achtung haben.“ Sie töten ihn. In einem anderen Gleichnis „*fürchtete*“ ein Richter „**ʾĔlohīm** *nicht und* entrepomenos *keinen Menschen*“ (*Lukas* 18:2). Eine Witwe verlangt von ihm ihr Recht, und lange weigert er sich.
+[[Le-maitre-de-la-vigne-louee|Der Besitzer eines Weinbergs]] schickt [[Le-fils-du-maitre-de-la-vigne|seinen Sohn]] zu Winzern, die seine Knechte geschlagen und getötet haben. „*Sie* entrapēsontai *meinen Sohn*“, sagt er sich (*Markus* 12:6). Man übersetzt: „Sie werden Achtung haben.“ Sie töten ihn. In einem anderen Gleichnis „*fürchtete*“ [[Le-juge-sans-crainte|ein Richter]] „**ʾĔlohīm** *nicht und* entrepomenos *keinen Menschen*“ (*Lukas* 18:2). [[La-veuve-qui-insiste|Eine Witwe]] verlangt von ihm ihr Recht, und lange weigert er sich.
 
 Die Scham kommt in den Briefen vor. Eine Gemeinschaft soll Abstand halten zu dem, der nicht hört, „*damit er* entrapē“ (*2. Thessalonicher* 3:14), ohne ihn als Feind zu behandeln. Und den Korinthern erklärt [[Shaʾul-de-Tarsos|Shāʾūl]]: „*Nicht um euch zu* entrepōn, *schreibe ich das, sondern um euch zu ermahnen wie meine geliebten Kinder*“ (*1. Korinther* 4:14).
 

@@ -12,7 +12,7 @@ Zwei Männer gehen zum Richter. Sie führen einen Prozess gegeneinander. Jeder i
 
 „*Einige dich schnell mit deinem* antidikō, *solange du noch mit ihm unterwegs bist*“ (*Matthäus* 5:25). Danach kommen der Richter, der Wächter und das Gefängnis. Bei *Lukas* steht ein ganz ähnliches Wort (*Lukas* 12:58).
 
-Ebenfalls bei *Lukas* kommt eine Witwe zu einem Richter: „*Verschaff mir Recht gegen meinen* antidikou“ (*Lukas* 18:3).
+Ebenfalls bei *Lukas* kommt [[La-veuve-qui-insiste|eine Witwe]] zu [[Le-juge-sans-crainte|einem Richter]]: „*Verschaff mir Recht gegen meinen* antidikou“ (*Lukas* 18:3).
 
 Der Brief von [[Kefaʾ|Kéfāʾ]] behält vielleicht etwas von diesem Klang des Gerichts: „*Euer* antidikos, *der* diabolos, *geht umher wie ein brüllender Löwe und sucht, wen er verschlingen kann*“ (*1. Petrus* 5:8). *Diabolos* bedeutet „der Ankläger“. Aber *antidikos* sagt man auch von einem Gegner überhaupt, und der Löwe ist kein Bild aus dem Gericht.
 

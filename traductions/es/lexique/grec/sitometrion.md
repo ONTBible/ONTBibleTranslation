@@ -12,7 +12,7 @@
 
 *Sitos*, el trigo; *metron*, la medida. El (*sitometrion* / σιτομέτριον) es la parte de alimento medida para cada uno, la ración.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pregunta quién es el administrador digno de confianza, al que el amo pondrá al frente de su gente «*para dar a su tiempo el* sitometrion» (*Lucas* 12:42). La palabra es del griego tardío. En [[Athenai|Athēnai]], en otro tiempo, la cosa se decía con dos palabras: medir el *sitos*.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pregunta quién es [[Le-serviteur-sage-ou-mauvais|el administrador digno de confianza]], al que el amo pondrá al frente de su gente «*para dar a su tiempo el* sitometrion» (*Lucas* 12:42). La palabra es del griego tardío. En [[Athenai|Athēnai]], en otro tiempo, la cosa se decía con dos palabras: medir el *sitos*.
 
 La Septuaginta, la traducción griega de la Biblia hebrea, tiene el verbo de la misma familia cuando [[Yosef-fils-de-Yaʿaqov|Yōséf]] alimenta a la casa de su padre (*Génesis* 47:12).
 

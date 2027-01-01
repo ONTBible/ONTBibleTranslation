@@ -9,11 +9,11 @@
 
 ## Lo que dice la palabra
 
-Un hombre echa el (*sporos* / σπόρος) en la tierra. Luego duerme, se levanta, de noche, de día, «*y el* sporos *brota y se alarga, él no sabe cómo*» (*Marcos* 4:27). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] describe así el reinado de **ʾĔlohīm**.
+[[L-homme-qui-seme-et-qui-dort|Un hombre]] echa el (*sporos* / σπόρος) en la tierra. Luego duerme, se levanta, de noche, de día, «*y el* sporos *brota y se alarga, él no sabe cómo*» (*Marcos* 4:27). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] describe así el reinado de **ʾĔlohīm**.
 
 La palabra viene de *speirō*, «sembrar». Primero dijo la siembra, el gesto y la temporada. Luego dijo ==lo que se siembra==: el grano en la mano. Ese es el sentido que se encuentra aquí.
 
-En la historia del sembrador, la explicación cabe en una línea: «*El* sporos *es el* **dāvāř** de **ʾĔlohīm**» (*Lucas* 8:11).
+En la historia del [[Le-semeur|sembrador]], la explicación cabe en una línea: «*El* sporos *es el* **dāvāř** de **ʾĔlohīm**» (*Lucas* 8:11).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] la usa para hablar de una colecta. Quien provee «*un* sporon *al sembrador y pan para comer*» proveerá y multiplicará «*su* sporon» (*2 Corintios* 9:10). La segunda vez, el grano es lo que se da a los pobres.
 

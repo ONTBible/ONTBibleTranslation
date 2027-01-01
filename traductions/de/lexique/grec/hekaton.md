@@ -11,7 +11,7 @@
 
 ### In Hunderten zählen
 
-Ein Mann hat „hekaton“ Schafe und verliert eines davon. Er lässt die neunundneunzig anderen in der Wüste und geht das fehlende suchen (*Lukas* 15:4). (*Hekaton* / ἑκατόν) ist die Zahl „hundert“. Ihre Form ändert sich nie. LSJ bringt sie mit dem lateinischen *centum* zusammen, das in unserem Wort „Prozent“ steckt.
+[[Le-berger-aux-cent-brebis|Ein Mann]] hat „hekaton“ Schafe und verliert eines davon. Er lässt die neunundneunzig anderen in der Wüste und geht das fehlende suchen (*Lukas* 15:4). (*Hekaton* / ἑκατόν) ist die Zahl „hundert“. Ihre Form ändert sich nie. LSJ bringt sie mit dem lateinischen *centum* zusammen, das in unserem Wort „Prozent“ steckt.
 
 Im Gras, vor dem Essen mit den fünf Broten, setzt sich die Menge „*zu* hekaton *und zu fünfzig*“ (*Markus* 6:40). Die Jünger, die sich nach dem Weggang von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] versammeln, sind „*etwa* hekaton *zwanzig*“ (*Apostelgeschichte* 1:15).
 

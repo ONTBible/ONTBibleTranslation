@@ -14,7 +14,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, usually puts *basilis
 
 [[Kandake|Kandakē]], *basilissa* of [[Koush|Kūsh]], reigns too: one of her high officials is in charge of her whole treasury (*Acts of the Apostles* 8:27).
 
-The last one is talking to herself, in her **lév**. She is [[Bavel|Bāvèl]]: “*I sit,* basilissa, *I am not a widow, and I will not see mourning*” (*Revelation* 18:7).
+The [[La-grande-prostituee|last one]] is talking to herself, in her **lév**. She is [[Bavel|Bāvèl]]: “*I sit,* basilissa, *I am not a widow, and I will not see mourning*” (*Revelation* 18:7).
 
 ## How we know this
 

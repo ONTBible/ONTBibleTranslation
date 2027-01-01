@@ -13,7 +13,7 @@
 
 Eine Nacht bei [[Beit-Leḥem|Béth Lèḥèm]]. Hirten kommen, erzählen, was man ihnen über das Kind gesagt hat, und alle staunen. „[[Miryam-mère-de-Yeshuaʿ|Miřyām]] *aber bewahrte alle diese Worte und warf sie in ihrem Herzen zusammen*“ (*sunetērei ta rhēmata tauta sumballousa en tē kardia autēs* / συνετήρει τὰ ῥήματα ταῦτα συμβάλλουσα ἐν τῇ καρδίᾳ αὐτῆς), *Lukas* 2:19. Das Verb besteht aus *sun*, „zusammen“, und *ballō*, „werfen“.
 
-Das Griechische verwendet es für ==zwei Dinge, die aufeinandertreffen==. Männer treffen sich unterwegs (*Apostelgeschichte* 20:14). Ein König, der auszieht, um „*mit einem anderen König zusammenzustoßen*“, setzt sich erst hin und überlegt (*Lukas* 14:31). Ein Rat bespricht sich, „*sie berieten sich untereinander*“ (*suneballon pros allēlous* / συνέβαλλον πρὸς ἀλλήλους), *Apostelgeschichte* 4:15. Der *sumbolon*, aus derselben Familie, ist ein entzweigebrochener Gegenstand, dessen Hälften man aneinanderhält, um sich zu erkennen.
+Das Griechische verwendet es für ==zwei Dinge, die aufeinandertreffen==. Männer treffen sich unterwegs (*Apostelgeschichte* 20:14). [[Le-roi-qui-compte-ses-soldats|Ein König]], der auszieht, um „*mit einem anderen König zusammenzustoßen*“, setzt sich erst hin und überlegt (*Lukas* 14:31). Ein Rat bespricht sich, „*sie berieten sich untereinander*“ (*suneballon pros allēlous* / συνέβαλλον πρὸς ἀλλήλους), *Apostelgeschichte* 4:15. Der *sumbolon*, aus derselben Familie, ist ein entzweigebrochener Gegenstand, dessen Hälften man aneinanderhält, um sich zu erkennen.
 
 ### Was Miřyām zusammenbringt
 

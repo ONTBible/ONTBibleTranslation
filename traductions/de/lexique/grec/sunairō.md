@@ -12,7 +12,7 @@
 
 Ein Herr lässt seine Knechte kommen, und man rechnet ab, wer was schuldet. Im Griechischen heißt das (*sunairō* / συναίρω) *logon*, wörtlich „die Rechnung zusammen hochheben“. *Airō* bedeutet hochheben und *sun* „mit“. In den Papyri steht dieselbe Formel, wenn zwei Personen ==miteinander abrechnen==.
 
-Nur bei *Matthäus* kommt dieses Verb vor, dreimal, in zwei Gleichnissen, in denen es um Geld geht. „*Die Königsherrschaft der* **shāmayim** *ist verglichen worden mit einem König, der mit seinen Knechten die Rechnung* sunarai *wollte*“ (*Matthäus* 18:23). Kaum hat er angefangen, bringt man ihm einen Mann, der zehntausend Talente schuldet. In der anderen Erzählung kommt der Herr „*nach langer Zeit*“ zurück und rechnet mit denen ab, denen er sein Geld anvertraut hatte (*Matthäus* 25:19).
+Nur bei *Matthäus* kommt dieses Verb vor, dreimal, in zwei Gleichnissen, in denen es um Geld geht. „*Die Königsherrschaft der* **shāmayim** *ist verglichen worden mit einem König, der mit seinen Knechten die Rechnung* sunarai *wollte*“ (*Matthäus* 18:23). Kaum hat er angefangen, bringt man ihm [[Le-serviteur-sans-pitie|einen Mann]], der zehntausend Talente schuldet. In der anderen Erzählung kommt [[Le-maitre-des-talents|der Herr]] „*nach langer Zeit*“ zurück und rechnet mit denen ab, denen er sein Geld anvertraut hatte (*Matthäus* 25:19).
 
 Anderswo ist die Bewegung noch zu sehen, das Hochheben zu zweit. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, nimmt dieses Verb für den Esel eines Feindes, der unter seiner Last liegt und dem man wieder aufhelfen soll (*Exodus* 23:5).
 

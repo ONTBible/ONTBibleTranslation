@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Das Korn liegt in der Erde. Der Mensch schläft und steht auf, Nacht und Tag, „*und die Saat keimt und* mēkunētai, *er weiß selbst nicht, wie*“ (*Markus* 4:27).
+Das Korn liegt in der Erde. [[L-homme-qui-seme-et-qui-dort|Der Mensch]] schläft und steht auf, Nacht und Tag, „*und die Saat keimt und* mēkunētai, *er weiß selbst nicht, wie*“ (*Markus* 4:27).
 
 Das Verb (*mēkunomai* / μηκύνομαι) kommt von *mēkos*, der Länge: „länger werden“. Die Griechen zogen so eine Rede in die Länge, ein Leben oder eine Silbe. Hier ist es der Halm, der an Länge gewinnt. „Wachsen“ ist richtig, aber das Griechische zeigt, in welche Richtung.
 

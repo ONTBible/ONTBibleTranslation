@@ -18,9 +18,9 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *
 
 ### Eine Schuld und ein anvertrautes Gut
 
-Die vierzehn Stellen dieser Bücher stehen alle bei *Matthäus*, in zwei Gleichnissen. Im ersten bringt man vor einen König einen Knecht, „*der zehntausend* talantōn *schuldig war*“ (*Matthäus* 18:24). Der König erlässt ihm die Schuld. Der Mann geht hinaus und packt einen Gefährten an der Kehle, der ihm hundert Denare schuldet.
+Die vierzehn Stellen dieser Bücher stehen alle bei *Matthäus*, in zwei Gleichnissen. Im ersten bringt man vor [[Le-roi-qui-regle-ses-comptes|einen König]] [[Le-serviteur-sans-pitie|einen Knecht]], „*der zehntausend* talantōn *schuldig war*“ (*Matthäus* 18:24). Der König erlässt ihm die Schuld. Der Mann geht hinaus und packt [[Le-compagnon-qui-doit-cent-deniers|einen Gefährten]] an der Kehle, der ihm hundert Denare schuldet.
 
-Im zweiten geht ein Mann auf Reisen und vertraut seinen Besitz seinen Knechten an. „*Dem einen gab er fünf* talanta, *einem anderen zwei, einem anderen einen, jedem nach seiner eigenen Fähigkeit*“ (*Matthäus* 25:15). Unser Wort „Talent“ kommt von diesem Wort, meint heute aber eine natürliche Begabung. Im Satz sind die Fähigkeit und die *talanta* ==zwei verschiedene Dinge==: Die eine gehört dem Knecht, die anderen gehören dem Herrn. Der dritte Knecht sagt es, als er den seinen zurückgibt, den er in der Erde versteckt hatte: „*Sieh, da hast du, was dir gehört*“ (25:25).
+Im zweiten geht [[Le-maitre-des-talents|ein Mann]] auf Reisen und vertraut seinen Besitz seinen Knechten an. „*Dem einen gab er fünf* talanta, *einem anderen zwei, einem anderen einen, jedem nach seiner eigenen Fähigkeit*“ (*Matthäus* 25:15). Unser Wort „Talent“ kommt von diesem Wort, meint heute aber eine natürliche Begabung. Im Satz sind die Fähigkeit und die *talanta* ==zwei verschiedene Dinge==: Die eine gehört dem Knecht, die anderen gehören dem Herrn. [[Le-serviteur-qui-enterre-son-talent|Der dritte Knecht]] sagt es, als er den seinen zurückgibt, den er in der Erde versteckt hatte: „*Sieh, da hast du, was dir gehört*“ (25:25).
 
 ## Woher wir das wissen
 

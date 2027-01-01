@@ -8,7 +8,7 @@
 
 ### At every moment
 
-“*Child, you are* pantote *with me*” (*Luke* 15:31). The father says this to the elder of his sons, who refuses to come in to the feast. (*pantote* / πάντοτε) is drawn from *pas*, “all”: whatever the moment. It is a late word, one that the classical authors hardly use.
+“*Child, you are* pantote *with me*” (*Luke* 15:31). [[Le-pere-des-deux-fils|The father]] says this to [[Le-fils-aine-qui-ne-veut-pas-entrer|the elder of his sons]], who refuses to come in to the feast. (*pantote* / πάντοτε) is drawn from *pas*, “all”: whatever the moment. It is a late word, one that the classical authors hardly use.
 
 ### Without end, or every time
 

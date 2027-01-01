@@ -10,7 +10,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] está en [[Athenai|Athēnai]]. Los que lo acompañaron se vuelven, «*habiendo recibido una* entolēn *para* [[Silas]] *y* [[Timoteos|Timotheos]]*: que vengan a él lo antes posible*» (*Hechos de los Apóstoles* 17:15). La (*entolē* / ἐντολή) es lo que una persona le encarga a otra que haga. El nombre viene del verbo *entellomai*, «encargar».
 
-Puede venir de un padre. El hijo mayor de la parábola se queja: «*nunca pasé por alto una* entolēn *tuya*» (*Lucas* 15:29). Puede venir de unos jefes que quieren hacer arrestar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Juan* 11:57). Entre los griegos era también la ordenanza de un rey.
+Puede venir de un padre. [[Le-fils-aine-qui-ne-veut-pas-entrer|El hijo mayor]] de la parábola se queja: «*nunca pasé por alto una* entolēn *tuya*» (*Lucas* 15:29). Puede venir de unos jefes que quieren hacer arrestar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Juan* 11:57). Entre los griegos era también la ordenanza de un rey.
 
 ### La mitswāh
 

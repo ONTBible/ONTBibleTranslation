@@ -13,7 +13,7 @@ Azufre que arde: los griegos hacían con él humo para sanear y purificar. Tambi
 
 En la Escritura, cae de lo alto. «*El día en que* [[Lot|Lōt]] *salió de* [[Sedom|Sədom]], *llovió fuego y* theion *desde el* **shāmayim**» (*Lucas* 17:29). El *Génesis* ya lo decía, con (*gofřīth* / גָּפְרִית | *theion* / θεῖον), en *Génesis* 19:24. En la Septuaginta, la traducción griega de la Biblia hebrea, los siete usos comparados de esa palabra hebrea dan todos *theion*.
 
-Los otros seis usos están en el *Apocalipsis*. Allí el azufre va siempre con el fuego: sale de la boca de los caballos (*Apocalipsis* 9:17), atormenta, junto con el fuego, al que adora a la bestia (*Apocalipsis* 14:10).
+Los otros seis usos están en el *Apocalipsis*. Allí el azufre va siempre con el fuego: sale de la boca de los caballos (*Apocalipsis* 9:17), atormenta, junto con el fuego, al que adora a [[Le-huitieme-roi-de-la-vision|la bestia]] (*Apocalipsis* 14:10).
 
 Otra palabra se escribe igual: *theion*, «lo divino», sacada de *theos*. Los diccionarios no se ponen de acuerdo sobre su parentesco.
 

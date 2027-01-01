@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-El dueño de una viña sale de casa «*temprano por la mañana a* misthōsasthai *obreros*» (*Mateo* 20:1). Los contrata por un salario. El verbo es (*misthoomai* / μισθόομαι).
+[[Le-maitre-de-la-vigne-aux-ouvriers|El dueño de una viña]] sale de casa «*temprano por la mañana a* misthōsasthai *obreros*» (*Mateo* 20:1). Los contrata por un salario. El verbo es (*misthoomai* / μισθόομαι).
 
 El griego tiene dos caras del mismo verbo. En la forma activa, *misthoō*, uno da en alquiler: sus bienes, o sus propios servicios. En la forma empleada aquí, uno toma a sueldo. Así se contrata a un hombre o a unos soldados, se alquila un barco, y hasta se firma un contrato para que construyan un templo.
 

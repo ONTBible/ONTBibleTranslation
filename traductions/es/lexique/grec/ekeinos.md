@@ -10,7 +10,7 @@
 
 ### El que está más lejos
 
-Dos hombres han subido al Templo a orar. El recaudador de impuestos, del que se acaba de hablar, es «este»; el otro, nombrado antes, es (*ekeinos* / ἐκεῖνος), «aquel». «*Este bajó a su casa declarado* **tsaddīq**, *más bien que* ekeinon» (*Lucas* 18:14). La palabra viene de *ekei*, «allá». ==Señala lo que está lejos del que habla==: en el espacio, en el tiempo, o solo en la frase.
+Dos hombres han subido al Templo a orar. [[Le-collecteur-d-impots-qui-prie-au-Temple|El recaudador de impuestos]], del que se acaba de hablar, es «este»; [[Le-Farisaios-qui-prie-au-Temple|el otro]], nombrado antes, es (*ekeinos* / ἐκεῖνος), «aquel». «*Este bajó a su casa declarado* **tsaddīq**, *más bien que* ekeinon» (*Lucas* 18:14). La palabra viene de *ekei*, «allá». ==Señala lo que está lejos del que habla==: en el espacio, en el tiempo, o solo en la frase.
 
 ### Aquellos días
 

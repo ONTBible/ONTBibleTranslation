@@ -23,7 +23,7 @@ Es la tarde. [[Dāwid]] se ha quedado en [[Yerushalayim|Yəřūshālayim]] mient
 
 Su marido, [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] el [[Ḥittī]], se niega a volver a su casa mientras el arca de **YHWH** y [[Yisraʾel|YisřāʾÉl]] acampen bajo cabañas (2 Samuel 11:11). Él mismo lleva a [[Yoʾav|Yōʾāv]] la carta que ordena su muerte. Ella lo llora, y luego [[Dawid|Dāwid]] la hace venir a su casa.
 
-Entonces [[Natan-le-naviʾ|Nāthān]] cuenta al **mèlèkh** la historia de un pobre que solo tenía una ovejita. Comía de su pan, bebía de su copa, dormía contra él, «*y era para él como una hija*» — *kə-vath* (2 Samuel 12:3). La parábola no nombra a la mujer. Dice solamente ==la primera mitad de su nombre==.
+Entonces [[Natan-le-naviʾ|Nāthān]] cuenta al **mèlèkh** la historia de [[Le-pauvre-de-Natan|un pobre]] que solo tenía una ovejita. Comía de su pan, bebía de su copa, dormía contra él, «*y era para él como una hija*» — *kə-vath* (2 Samuel 12:3). La parábola no nombra a la mujer. Dice solamente ==la primera mitad de su nombre==.
 
 [[Le-premier-fils-de-Bat-Shevaʿ|El niño]] muere. El texto escribe entonces, por primera vez, «*Bath-Shèvaʿ, su mujer*»: [[Dawid|Dāwid]] la consuela — el verbo es **nāḥam** —, y ella da a luz a [[Shelomoh|Shəlomoh]]. **YHWH** lo ama, y [[Natan-le-naviʾ|Nāthān]] le da un segundo nombre, [[Shelomoh|YədīdəYāh]] (2 Samuel 12:24-25).
 

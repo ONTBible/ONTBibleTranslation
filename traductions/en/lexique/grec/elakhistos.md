@@ -13,7 +13,7 @@
 
 A large ship, driven by violent winds, is steered “*by an* elakhistou *rudder*” (*James* 3:4). The word (*elakhistos* / ἐλάχιστος) is a superlative: ==the smallest, the least==. By this time, it often simply means “very small”.
 
-It measures a size, an amount, a rank. The servant who could be trusted “*in* elakhistō” is given ten cities (*Luke* 19:17). For [[Shaʾul-de-Tarsos|Shāʾūl]], being judged by the Corinthians amounts to an *elakhiston*, to very little (*1 Corinthians* 4:3).
+It measures a size, an amount, a rank. [[Le-serviteur-aux-dix-mines|The servant]] who could be trusted “*in* elakhistō” is given ten cities (*Luke* 19:17). For [[Shaʾul-de-Tarsos|Shāʾūl]], being judged by the Corinthians amounts to an *elakhiston*, to very little (*1 Corinthians* 4:3).
 
 ### The small ones who count
 

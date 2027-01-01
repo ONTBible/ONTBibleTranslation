@@ -15,7 +15,7 @@ Los poetas griegos llaman (*porfurous* / πορφυροῦς) al mar que se leva
 
 Aquí solo se habla de ropa. Unos soldados le ponen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] «*un manto* porfuroun» (*Juan* 19:2). Todavía lo lleva cuando sale afuera, y se oye: «*Aquí está el hombre*» (*Juan* 19:5).
 
-Los otros dos usos visten a una mujer en una visión. Está «*vestida de* porfuroun *y de escarlata*» (*Apocalipsis* 17:4): el adjetivo, usado solo, basta para nombrar la prenda. Más adelante, unos comerciantes lloran a «*la gran ciudad, vestida de lino fino, de* porfuroun *y de escarlata*» (*Apocalipsis* 18:16).
+Los otros dos usos visten a [[La-grande-prostituee|una mujer]] en una visión. Está «*vestida de* porfuroun *y de escarlata*» (*Apocalipsis* 17:4): el adjetivo, usado solo, basta para nombrar la prenda. Más adelante, unos comerciantes lloran a «*la gran ciudad, vestida de lino fino, de* porfuroun *y de escarlata*» (*Apocalipsis* 18:16).
 
 ## Cómo lo sabemos
 

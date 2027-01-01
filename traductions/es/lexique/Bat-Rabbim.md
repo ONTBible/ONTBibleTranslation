@@ -15,7 +15,7 @@
 
 ## Una puerta, en un canto de amor
 
-Un hombre describe a la que ama. La compara con lugares del país. Para los ojos: «*Tus ojos son estanques en [[Ḥeshbon|Ḥèshbōn]], junto a la puerta de Bath-Řabbīm*» (*Cantar de los Cantares* 7:5 (7:4)).
+[[Le-bien-aime-du-Cantique|Un hombre]] describe a [[La-Shulammit|la que ama]]. La compara con lugares del país. Para los ojos: «*Tus ojos son estanques en [[Ḥeshbon|Ḥèshbōn]], junto a la puerta de Bath-Řabbīm*» (*Cantar de los Cantares* 7:5 (7:4)).
 
 La puerta de una ciudad es el lugar por donde pasa todo el mundo. Allí se habla, se vende, se juzga. ==Al lado de todo ese ruido está el agua quieta de los estanques.==
 

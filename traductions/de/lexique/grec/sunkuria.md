@@ -10,7 +10,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann ist ausgeraubt und verprügelt worden und liegt halb tot da. Er war auf dem Weg von [[Yerushalayim|Yəřūshālayim]] hinunter nach [[Yeriḥo|Yəřīḥō]]. „*Durch* sunkurian *ging ein* **kohén** *jenen Weg hinab; er sah ihn und ging auf der anderen Seite vorbei*“ (*Lukas* 10:31). Die (*sunkuria* / συγκυρία) ist das Zusammentreffen zweier Dinge, das niemand herbeigeführt hat: der Zufall. Das Nomen kommt von einem Verb, das „sich zufällig ergeben“ bedeutet.
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Ein Mann]] ist ausgeraubt und verprügelt worden und liegt halb tot da. Er war auf dem Weg von [[Yerushalayim|Yəřūshālayim]] hinunter nach [[Yeriḥo|Yəřīḥō]]. „*Durch* sunkurian *ging ein* **kohén** *jenen Weg hinab; er sah ihn und ging auf der anderen Seite vorbei*“ (*Lukas* 10:31). Die (*sunkuria* / συγκυρία) ist das Zusammentreffen zweier Dinge, das niemand herbeigeführt hat: der Zufall. Das Nomen kommt von einem Verb, das „sich zufällig ergeben“ bedeutet.
 
 Das Wort ist selten, im Griechischen wie hier. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt die Geschichte, und „zufällig“ sagt er nur vom Ersten, der vorbeikommt. Danach kommt ein Mann aus dem Stamm [[Lewi|Léwī]] und geht ebenfalls vorbei. Der Dritte, ein Mann aus [[Shomron|Shoməřōn]], bleibt stehen.
 

@@ -8,11 +8,11 @@
 
 ## What the word says
 
-To be rich, or to become rich: (*plouteō* / πλουτέω) does both, depending on the tense of the verb. The merchants who weep for the great city in flames are “*those who became rich because of her*” (*Revelation* 18:15).
+To be rich, or to become rich: (*plouteō* / πλουτέω) does both, depending on the tense of the verb. The merchants who weep for [[La-grande-prostituee|the great city]] in flames are “*those who became rich because of her*” (*Revelation* 18:15).
 
 ### Wanting to be
 
-“*Those who want* ploutein *fall into a trial and a trap*” (*1 Timothy* 6:9). The sentence is aimed at the desire. A few lines further down, the same letter asks the rich to “ploutein *in beautiful works*” (*1 Timothy* 6:18). In a parable, the man who piles things up for himself is not rich “*towards* **ʾĔlohīm**” (*Luke* 12:21).
+“*Those who want* ploutein *fall into a trial and a trap*” (*1 Timothy* 6:9). The sentence is aimed at the desire. A few lines further down, the same letter asks the rich to “ploutein *in beautiful works*” (*1 Timothy* 6:18). In a parable, [[Le-riche-aux-greniers|the man who piles things up for himself]] is not rich “*towards* **ʾĔlohīm**” (*Luke* 12:21).
 
 ### Thinking you are
 

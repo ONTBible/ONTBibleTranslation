@@ -8,7 +8,7 @@
 
 ## What the word says
 
-The grain is in the ground. The man sleeps, gets up, night and day, “*and the seed sprouts and* mēkunētai, *he himself does not know how*” (*Mark* 4:27).
+The grain is in the ground. [[L-homme-qui-seme-et-qui-dort|The man]] sleeps, gets up, night and day, “*and the seed sprouts and* mēkunētai, *he himself does not know how*” (*Mark* 4:27).
 
 The verb (*mēkunomai* / μηκύνομαι) comes from *mēkos*, length: “to grow long”. The Greeks lengthened a speech, a life or a syllable this way. Here it is the stalk that gains length. “Grow” is right, but the Greek shows in which direction.
 

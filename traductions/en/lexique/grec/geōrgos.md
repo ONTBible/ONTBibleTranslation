@@ -10,11 +10,11 @@
 
 ## What the word says
 
-A man plants a vineyard, puts a fence around it, digs a vat, builds a tower. Then he rents it out to *geōrgoi* and goes far away (*Mark* 12:1). The (*geōrgos* / γεωργός) is the one who works the land. The word joins *gē*, land, and *ergon*, work.
+[[Le-maitre-de-la-vigne-louee|A man]] plants a vineyard, puts a fence around it, digs a vat, builds a tower. Then he rents it out to *geōrgoi* and goes far away (*Mark* 12:1). The (*geōrgos* / γεωργός) is the one who works the land. The word joins *gē*, land, and *ergon*, work.
 
 ### He farms it, he does not always own it
 
-English has to choose between “farmer” and “vine grower”. The Greek word covers the field, the vineyard and the garden. It can also set the *geōrgos* against the owner of the estate. The whole parable turns on this: the *geōrgoi* see the son coming and say to each other: “*This is the heir. Come, let us kill him and have his inheritance*” (*Matthew* 21:38).
+English has to choose between “farmer” and “vine grower”. The Greek word covers the field, the vineyard and the garden. It can also set the *geōrgos* against the owner of the estate. The whole parable turns on this: the *geōrgoi* see [[Le-fils-du-maitre-de-la-vigne|the son]] coming and say to each other: “*This is the heir. Come, let us kill him and have his inheritance*” (*Matthew* 21:38).
 
 Elsewhere, the title goes to **ʾĔlohīm** himself: “*I am the vine, the true one, and my father is the* geōrgos”, says [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*John* 15:1). In the next verse, this *geōrgos* takes away the branches that have no fruit and cleans the others.
 

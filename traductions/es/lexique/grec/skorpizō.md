@@ -11,7 +11,7 @@
 
 Un rebaño se mantenía junto. Llega el lobo, y los animales salen corriendo por todos lados: eso es (*skorpizō* / σκορπίζω), dispersar. El verbo viene del habla jonia, una de las formas del griego, y después pasó a la lengua de todos los días.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] opone el pastor al asalariado. El asalariado ve venir al lobo y huye, «*y el lobo las arrebata y las* skorpizei» (*Juan* 10:12). Más adelante les anuncia lo mismo a los suyos: llega la hora «*para que ustedes* skorpisthēte, *cada uno a su casa*» (*Juan* 16:32).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] opone el pastor al [[Le-mercenaire-qui-fuit-le-loup|asalariado]]. El asalariado ve venir al lobo y huye, «*y el lobo las arrebata y las* skorpizei» (*Juan* 10:12). Más adelante les anuncia lo mismo a los suyos: llega la hora «*para que ustedes* skorpisthēte, *cada uno a su casa*» (*Juan* 16:32).
 
 Lo contrario es *sunagō*, reunir: «*el que no reúne conmigo* skorpizei» (*Mateo* 12:30).
 

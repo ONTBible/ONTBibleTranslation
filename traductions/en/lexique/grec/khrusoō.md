@@ -17,7 +17,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it when the wood
 
 ### A woman, a city
 
-*Revelation* has the verb twice, with almost the same words. First for a woman sitting on a beast: she is dressed in purple and scarlet, “kekhrusōmenē *with gold, with precious stone and with pearls*” (*Revelation* 17:4). Then for the great city: the merchants who weep for her give her the same finery (*Revelation* 18:16). ==The woman and the city are one and the same==: the text has said so between the two (*Revelation* 17:18).
+*Revelation* has the verb twice, with almost the same words. First for [[La-grande-prostituee|a woman]] sitting on a beast: she is dressed in purple and scarlet, “kekhrusōmenē *with gold, with precious stone and with pearls*” (*Revelation* 17:4). Then for the great city: the merchants who weep for her give her the same finery (*Revelation* 18:16). ==The woman and the city are one and the same==: the text has said so between the two (*Revelation* 17:18).
 
 Word for word, she is “gilded with gold”. Greek keeps the repetition, and stretches it to the stones and the pearls.
 

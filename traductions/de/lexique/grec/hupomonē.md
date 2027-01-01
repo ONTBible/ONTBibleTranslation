@@ -23,7 +23,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ist da
 
 ### Die Zeit, die das Korn braucht
 
-Im Gleichnis vom Sämann ist die gute Erde ein Bild für die, die das Wort gehört haben, es festhalten „*und Frucht bringen in* hupomonē“ (*Lukas* 8:15). Von einer Prüfung ist in diesem Satz keine Rede. Man muss durchhalten, bis die Frucht kommt.
+Im Gleichnis vom [[Le-semeur|Sämann]] ist die gute Erde ein Bild für die, die das Wort gehört haben, es festhalten „*und Frucht bringen in* hupomonē“ (*Lukas* 8:15). Von einer Prüfung ist in diesem Satz keine Rede. Man muss durchhalten, bis die Frucht kommt.
 
 ## Woher wir das wissen
 

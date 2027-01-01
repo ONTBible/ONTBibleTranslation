@@ -10,9 +10,9 @@
 
 Un hombre construye su casa. No la apoya en la superficie: «eskapsen, *fue hondo y puso un cimiento sobre la roca*» (*Lucas* 6:48). (*skaptō* / σκάπτω) es cavar con una herramienta, para abrir una zanja o para cultivar.
 
-Se dice también de una planta a la que se le remueve la tierra al pie. Es lo que propone el viñador para una higuera que lleva tres años sin fruto. Su amo quiere cortarla. «*Déjala todavía este año, mientras yo* skapsō *alrededor y le echo estiércol*» (*Lucas* 13:8).
+Se dice también de una planta a la que se le remueve la tierra al pie. Es lo que propone [[Le-vigneron-du-figuier|el viñador]] para una higuera que lleva tres años sin fruto. [[Le-proprietaire-du-figuier|Su amo]] quiere cortarla. «*Déjala todavía este año, mientras yo* skapsō *alrededor y le echo estiércol*» (*Lucas* 13:8).
 
-El tercer uso está en boca de un administrador. Va a perder su puesto y se pregunta qué hacer: «Skaptein, *no tengo fuerzas; mendigar, me da vergüenza*» (*Lucas* 16:3).
+El tercer uso está en boca de [[L-intendant-habile|un administrador]]. Va a perder su puesto y se pregunta qué hacer: «Skaptein, *no tengo fuerzas; mendigar, me da vergüenza*» (*Lucas* 16:3).
 
 ## Cómo lo sabemos
 

@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-Una viuda va a ver al juez, una y otra vez: «Ekdikēson-*me de mi adversario*» (*Lucas* 18:3). Quiere que alguien tome su causa en las manos y le haga justicia. El verbo (*ekdikeō* / ἐκδικέω) está construido sobre *dikē*, «la justicia, el proceso».
+[[La-veuve-qui-insiste|Una viuda]] va a ver al [[Le-juge-sans-crainte|juez]], una y otra vez: «Ekdikēson-*me de* [[L-adversaire-de-la-veuve|mi adversario]]» (*Lucas* 18:3). Quiere que alguien tome su causa en las manos y le haga justicia. El verbo (*ekdikeō* / ἐκδικέω) está construido sobre *dikē*, «la justicia, el proceso».
 
 Tiene otra cara, más dura: castigar el daño mismo. Los que fueron degollados le gritan al Amo: «*¿Hasta cuándo* […] *no juzgas y no* ekdikeis *nuestra sangre?*» (*Apocalipsis* 6:10). «Vengar» solo conserva esa cara.
 

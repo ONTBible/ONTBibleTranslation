@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Ein Besitzer hat seinen Weinberg verpachtet. Er schickt einen Knecht, um seinen Anteil an der Ernte zu holen: Man schlägt ihn und schickt ihn mit leeren Händen fort. Er schickt einen anderen, und „*auch den* ekefaliōsan *sie und demütigten ihn*“ (*Markus* 12:4).
+[[Le-maitre-de-la-vigne-louee|Ein Besitzer]] hat seinen Weinberg verpachtet. Er schickt [[Le-premier-serviteur-envoye-aux-vignerons|einen Knecht]], um seinen Anteil an der Ernte zu holen: Man schlägt ihn und schickt ihn mit leeren Händen fort. Er schickt [[Le-deuxieme-serviteur-envoye-aux-vignerons|einen anderen]], und „*auch den* ekefaliōsan *sie und demütigten ihn*“ (*Markus* 12:4).
 
 Das Verb (*kefalioō* / κεφαλιόω) kommt vom Wort für den Kopf, *kefalē*. Man versteht also „auf den Kopf schlagen“. Andere Handschriften schreiben es *kefalaioō*. Dieses Verb kennt man, aber es bedeutet gewöhnlich „zusammenfassen“, und das passt hier nicht. Die Bedeutung errät man aus der Szene.
 

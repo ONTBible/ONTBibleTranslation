@@ -10,7 +10,7 @@
 
 ### Estar en condiciones de
 
-Un hombre se ha casado: rechaza la invitación a la cena, «*y por eso no puedo ir*» (*Lucas* 14:20). Otro está acostado, con la puerta cerrada y sus hijos con él: «*no puedo levantarme para darte*» (*Lucas* 11:7). En las dos frases, el verbo es (*dunamai* / δύναμαι), «poder».
+[[L-invite-qui-vient-de-se-marier|Un hombre]] se ha casado: rechaza la invitación a la cena, «*y por eso no puedo ir*» (*Lucas* 14:20). [[L-ami-deja-couche|Otro]] está acostado, con la puerta cerrada y sus hijos con él: «*no puedo levantarme para darte*» (*Lucas* 11:7). En las dos frases, el verbo es (*dunamai* / δύναμαι), «poder».
 
 El griego pone en él lo mismo que el español en el suyo: la fuerza del cuerpo, la ocasión, el derecho, y hasta el valor de hacer una cosa. Lo decide la frase. La palabra «dinámico» es de su familia.
 

@@ -10,7 +10,7 @@
 
 ### Hacer, y no solo sentir
 
-Un herido yacía en el camino, y tres hombres lo vieron. ¿Cuál de ellos fue su prójimo? «*El que hizo el* eleos *con él*» (*Lucas* 10:37). En griego, el (*eleos* / ἔλεος) es ante todo la piedad, la que se apodera de uno ante la desgracia de otro. En [[Athenai|Athēnai]] hasta se le rendía culto, como a una persona. Pero aquí el *eleos* ==se hace==, y se hace «con» alguien. El hebreo conoce el mismo giro: hacer el **ḥèsèd** con alguien (*Génesis* 21:23).
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Un herido]] yacía en el camino, y tres hombres lo vieron. ¿Cuál de ellos fue su prójimo? «*El que hizo el* eleos *con él*» (*Lucas* 10:37). En griego, el (*eleos* / ἔλεος) es ante todo la piedad, la que se apodera de uno ante la desgracia de otro. En [[Athenai|Athēnai]] hasta se le rendía culto, como a una persona. Pero aquí el *eleos* ==se hace==, y se hace «con» alguien. El hebreo conoce el mismo giro: hacer el **ḥèsèd** con alguien (*Génesis* 21:23).
 
 ### Debajo de la palabra, el ḥèsèd
 

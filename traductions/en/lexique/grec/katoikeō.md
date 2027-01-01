@@ -18,7 +18,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it all the time 
 
 ### Who dwells, and where
 
-The occupants are sometimes unexpected. Evil **řūaḥ** enter a man and “katoikei *there*” (*Luke* 11:26). [[Shaʾul-de-Tarsos|Shāʾūl]] asks that the Anointed One may come “katoikēsai *through trust in your* **lév**” (*Ephesians* 3:17).
+The occupants are sometimes unexpected. Evil **řūaḥ** enter [[L-homme-ou-l-esprit-revient|a man]] and “katoikei *there*” (*Luke* 11:26). [[Shaʾul-de-Tarsos|Shāʾūl]] asks that the Anointed One may come “katoikēsai *through trust in your* **lév**” (*Ephesians* 3:17).
 
 And [[Stefanos]] recalls a limit, after speaking of the house built by [[Shelomoh|Shəlomoh]]: “*the Most High does not* katoikei *in what hands have made*” (*Acts of the Apostles* 7:48).
 

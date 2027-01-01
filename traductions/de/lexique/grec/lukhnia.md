@@ -21,7 +21,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 
 
 ### Sieben, dann zwei
 
-Mehr als die Hälfte der Stellen, 7 von 12, steht in der *Offenbarung*. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] dreht sich nach einer Stimme um: „*Ich sah sieben goldene* lukhnias“ (*Offenbarung* 1:12). Er erfährt, dass es sieben **qāhāl** sind (1:20). Der von [[Efesos]] wird gewarnt, dass man ihm die seine von ihrem Platz wegnehmen kann (2:5). Weiter hinten heißen zwei Zeugen „*die zwei Ölbäume und die zwei* lukhniai“, die vor dem Herrn stehen (*Offenbarung* 11:4).
+Mehr als die Hälfte der Stellen, 7 von 12, steht in der *Offenbarung*. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] dreht sich nach einer Stimme um: „*Ich sah sieben goldene* lukhnias“ (*Offenbarung* 1:12). Er erfährt, dass es sieben **qāhāl** sind (1:20). Der von [[Efesos]] wird gewarnt, dass man ihm die seine von ihrem Platz wegnehmen kann (2:5). Weiter hinten heißen [[Les-deux-temoins-de-la-vision|zwei Zeugen]] „*die zwei Ölbäume und die zwei* lukhniai“, die vor dem Herrn stehen (*Offenbarung* 11:4).
 
 ## Woher wir das wissen
 

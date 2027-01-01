@@ -12,7 +12,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] is speaking of the *psukhikos* person, the one led by the **nèfèsh** alone. To that person the things of the **Řūaḥ** of **ʾĔlohīm** look like madness, “*and he cannot know them, because it is* pneumatikōs *that they are judged*” (*1 Corinthians* 2:14). You can examine them only with the help of the **Řūaḥ**.
 
-*Revelation* uses it for a name. Two witnesses have been killed in the great city, “*which is called* pneumatikōs [[Sedom|Sədom]] *and* [[Mitsrayim|Mitsřayim]]” (*Revelation* 11:8). Those are not its names on a map: what follows points to it as the city where their Lord was put on the cross.
+*Revelation* uses it for a name. [[Les-deux-temoins-de-la-vision|Two witnesses]] have been killed in the great city, “*which is called* pneumatikōs [[Sedom|Sədom]] *and* [[Mitsrayim|Mitsřayim]]” (*Revelation* 11:8). Those are not its names on a map: what follows points to it as the city where their Lord was put on the cross.
 
 ## How we know this
 

@@ -9,13 +9,13 @@
 
 ## What the word says
 
-[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] is lying at a rich man's gate. He is covered with sores, “*and even the dogs would come and lick his* helkē” (*Luke* 16:21). A (*helkos* / ἕλκος) is an open sore. The Greeks said it of a wound, and then above all of a festering sore, the kind that will not close. The Latin *ulcus*, which gave us “ulcer”, is its cousin.
+[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] is lying at [[Le-riche-a-la-porte-d-ʾElʿazar|a rich man]]'s gate. He is covered with sores, “*and even the dogs would come and lick his* helkē” (*Luke* 16:21). A (*helkos* / ἕλκος) is an open sore. The Greeks said it of a wound, and then above all of a festering sore, the kind that will not close. The Latin *ulcus*, which gave us “ulcer”, is its cousin.
 
 ### The sore in *Exodus*
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the six uses compared all have the same word underneath: (*shəḥīn* / שְׁחִין | *helkos* / ἕλκος), the festering sore. This is what breaks out on people and animals in [[Mitsrayim|Mitsřayim]] (*Exodus* 9:9). This is what strikes [[ʾIyyov|ʾIyyōv]] “*from the sole of his foot to the top of his head*” (*Job* 2:7).
 
-In *Revelation*, a bowl is poured out on the **ʾèřèts**, and “*a bad and harmful* helkos” comes upon those who carry the mark of the beast (*Revelation* 16:2). One of the plagues of [[Mitsrayim|Mitsřayim]] already had that name in Greek.
+In *Revelation*, a bowl is poured out on the **ʾèřèts**, and “*a bad and harmful* helkos” comes upon those who carry the mark of [[Le-huitieme-roi-de-la-vision|the beast]] (*Revelation* 16:2). One of the plagues of [[Mitsrayim|Mitsřayim]] already had that name in Greek.
 
 ## How we know this
 

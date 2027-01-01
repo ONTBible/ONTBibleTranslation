@@ -11,7 +11,7 @@
 
 Una roca cuyos cristales centellean al sol: eso es ante todo el (*marmaros* / μάρμαρος). La palabra está cerca de *marmairō*, «brillar». Más tarde se fijó en la piedra que todavía llamamos «mármol».
 
-Aparece una vez, en el cargamento que los comerciantes de la tierra ya no venden, porque la gran ciudad ha caído. La lista pasa del oro a las perlas, de las telas a las maderas raras, y luego a los objetos «*de bronce, de hierro y de* marmarou» (*Apocalipsis* 18:12). El mármol aparece ahí como material de objetos de lujo, no como bloque de cantera.
+Aparece una vez, en el cargamento que los comerciantes de la tierra ya no venden, porque [[La-grande-prostituee|la gran ciudad]] ha caído. La lista pasa del oro a las perlas, de las telas a las maderas raras, y luego a los objetos «*de bronce, de hierro y de* marmarou» (*Apocalipsis* 18:12). El mármol aparece ahí como material de objetos de lujo, no como bloque de cantera.
 
 ## Cómo lo sabemos
 

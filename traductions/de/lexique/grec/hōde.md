@@ -26,7 +26,7 @@ In der Septuaginta gibt *hōde* am häufigsten (*poh* / פֹּה | *hōde* / ὧ
 
 „Hier“ ist nicht immer ein Ort. Es kann auch der Punkt sein, an dem man gerade ist. [[Shaʾul-de-Tarsos|Shāʾūl]] hat eben von Verwaltern gesprochen und fährt fort: „hōde *sucht man im Übrigen bei den Verwaltern, dass einer als zuverlässig befunden wird*“ (*1. Korinther* 4:2).
 
-Ebenso hält die Offenbarung in ihrer Erzählung inne, um zu warnen: „hōde *ist die* **ḥokhmāh**“, und dann fordert sie auf, die Zahl des Tieres zu berechnen (*Offenbarung* 13:18).
+Ebenso hält die Offenbarung in ihrer Erzählung inne, um zu warnen: „hōde *ist die* **ḥokhmāh**“, und dann fordert sie auf, die Zahl [[Le-huitieme-roi-de-la-vision|des Tieres]] zu berechnen (*Offenbarung* 13:18).
 
 ### Nicht hier
 

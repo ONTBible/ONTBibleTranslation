@@ -19,7 +19,7 @@ El hebreo hace lo mismo. En la Septuaginta, la traducción griega de la Biblia h
 
 Los otros diez usos están en ese libro. El dragón tiene diez cuernos, la bestia del mar también. A propósito de una bestia, el texto da la clave: «*los diez* kerata *que has visto son diez reyes*» (*Apocalipsis* 17:12). En *Daniel* 7:24, diez cuernos ya son diez reyes.
 
-El cordero tiene siete (*Apocalipsis* 5:6). Otra bestia tiene dos, «*semejantes a un cordero*», y habla como un dragón (*Apocalipsis* 13:11).
+El cordero tiene siete (*Apocalipsis* 5:6). [[Le-faux-prophete-de-la-bete|Otra bestia]] tiene dos, «*semejantes a un cordero*», y habla como un dragón (*Apocalipsis* 13:11).
 
 ### En las esquinas del altar
 

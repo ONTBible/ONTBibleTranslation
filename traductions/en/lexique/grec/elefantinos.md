@@ -10,7 +10,7 @@
 
 In Greek, *elefas* is the elephant, and it is also its tusk. The adjective (*elefantinos* / ἐλεφάντινος) means “made of ivory”. The Greeks said it of chairs, of houses, and of a forehead as white as ivory.
 
-When the great city falls, the merchants weep over their cargo, which no one buys anymore. The list includes gold, purple cloth, “*and every* elefantinon *object*” (*Revelation* 18:12).
+When [[La-grande-prostituee|the great city]] falls, the merchants weep over their cargo, which no one buys anymore. The list includes gold, purple cloth, “*and every* elefantinon *object*” (*Revelation* 18:12).
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it for *shén*, ==the tooth==, which is also ivory: four times in what could be compared. The throne of [[Shelomoh|Shəlomoh]] was made of it (*1 Kings* 10:18).
 

@@ -10,7 +10,7 @@
 
 ## Lo que dice la palabra
 
-El (*batrakhos* / βάτραχος) es la rana, y de él viene nuestra palabra «batracio». Aquí solo la hace aparecer una visión. De la boca del dragón, de la boca de la bestia y de la boca del falso **nāvīʾ** salen «*tres* **řūaḥ** *impuras, como* batrakhoi» (*Apocalipsis* 16:13).
+El (*batrakhos* / βάτραχος) es la rana, y de él viene nuestra palabra «batracio». Aquí solo la hace aparecer una visión. De la boca del dragón, de la boca de [[Le-huitieme-roi-de-la-vision|la bestia]] y de la boca del [[Le-faux-prophete-de-la-bete|falso]] **nāvīʾ** salen «*tres* **řūaḥ** *impuras, como* batrakhoi» (*Apocalipsis* 16:13).
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra es siempre (*tsəfařdéaʿ* / צְפַרְדֵּעַ | *batrakhos* / βάτραχος), doce de las doce veces. Son las ranas de [[Mitsrayim|Mitsřayim]]: [[ʾAharon|ʾAhăřon]] extiende la mano sobre las aguas, y ellas suben y cubren la **ʾèřèts** (*Éxodo* 8:2 (8:6)).
 

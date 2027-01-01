@@ -18,7 +18,7 @@
 
 El texto la llama desde el principio *ʾishshāh zōnāh* (*zōnāh* / זוֹנָה) — ==la que se entrega por dinero==. No lo suaviza. El Targum arameo, más tarde, escribirá *pundəqīthā*, una posadera.
 
-Su casa está ==en la muralla misma== de [[Yeriḥo|Yəřīḥō]]: vive en el recinto. Dos hombres enviados por [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] entran en ella. El rey lo sabe y manda buscarlos. Ella los esconde en la azotea, bajo unos tallos de lino que se secan, y manda a la gente del rey tras una pista falsa.
+Su casa está ==en la muralla misma== de [[Yeriḥo|Yəřīḥō]]: vive en el recinto. [[Les-deux-espions-de-Yeriḥo|Dos hombres]] enviados por [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] entran en ella. El rey lo sabe y manda buscarlos. Ella los esconde en la azotea, bajo unos tallos de lino que se secan, y manda a la gente del rey tras una pista falsa.
 
 ### Lo que dice
 

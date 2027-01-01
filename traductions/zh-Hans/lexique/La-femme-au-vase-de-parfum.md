@@ -14,7 +14,7 @@
 
 ## Shimʿōn（席姆俄¯恩）在想什么
 
-[[Shimʿon-le-Farisaios|Shimʿōn]]（席姆俄¯恩）心里想，这人要是 **nāvīʾ**（纳¯维¯′），就该知道摸他的是谁。他没有说出声来，[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）却还是回答了他，用一个问题。有两个人欠同一个债主的钱：一个欠五百个银币，一个欠五十个。两个人都还不起，债主就把两笔债都免了。哪一个会更爱他？“*我想，是他免得多的那个*”，[[Shimʿon-le-Farisaios|Shimʿōn]]（席姆俄¯恩）说（*路加福音* 7:43）。
+[[Shimʿon-le-Farisaios|Shimʿōn]]（席姆俄¯恩）心里想，这人要是 **nāvīʾ**（纳¯维¯′），就该知道摸他的是谁。他没有说出声来，[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）却还是回答了他，用一个问题。有两个人欠[[Le-preteur-aux-deux-debiteurs|同一个债主]]的钱：[[Le-debiteur-de-cinq-cents-deniers|一个]]欠五百个银币，[[Le-debiteur-de-cinquante-deniers|一个]]欠五十个。两个人都还不起，债主就把两笔债都免了。哪一个会更爱他？“*我想，是他免得多的那个*”，[[Shimʿon-le-Farisaios|Shimʿōn]]（席姆俄¯恩）说（*路加福音* 7:43）。
 
 于是 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）转向那女人，话却是对主人说的：“*你看见这女人了吗？*”（*路加福音* 7:44）他一样一样地数。[[Shimʿon-le-Farisaios|Shimʿōn]]（席姆俄¯恩）没有给他水洗脚：她给了自己的眼泪。他没有亲他：她亲个不停。他没有往他头上倒油：她把香膏倒在他脚上。
 

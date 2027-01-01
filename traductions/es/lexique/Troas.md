@@ -15,7 +15,7 @@
 
 Trōas es un puerto, en la costa occidental de Asia Menor, la Turquía de hoy. Enfrente, al otro lado del mar, empieza [[Makedonia]].
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] llega allí sin saber adónde ir después. De noche, ve a un hombre de [[Makedonia]], de pie, que le suplica: «*Pasa a [[Makedonia]], ven a socorrernos*» (*Hechos de los Apóstoles* 16:9). Toman enseguida un barco.
+[[Shaʾul-de-Tarsos|Shāʾūl]] llega allí sin saber adónde ir después. De noche, ve a [[Le-Makedon-vu-en-vision|un hombre]] de [[Makedonia]], de pie, que le suplica: «*Pasa a [[Makedonia]], ven a socorrernos*» (*Hechos de los Apóstoles* 16:9). Toman enseguida un barco.
 
 ## La ventana del tercer piso
 

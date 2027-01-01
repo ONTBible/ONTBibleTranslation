@@ -23,7 +23,7 @@ It is evening. [[Dāwid]] has stayed at [[Yerushalayim|Yəřūshālayim]] while 
 
 Her husband, [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] the [[Ḥittī]], refuses to go home as long as the ark of **YHWH** and [[Yisraʾel|YisřāʾÉl]] are camped in huts (2 Samuel 11:11). He himself carries to [[Yoʾav|Yōʾāv]] the letter that orders his death. She mourns him, then [[Dawid|Dāwid]] has her brought into his house.
 
-Then [[Natan-le-naviʾ|Nāthān]] tells the **mèlèkh** the story of a poor man who had only one little ewe. She ate of his bread, drank from his cup, slept against him, “*and she was to him like a daughter*” — *kə-vath* (2 Samuel 12:3). The parable does not name her. It says only ==the first half of her name==.
+Then [[Natan-le-naviʾ|Nāthān]] tells the **mèlèkh** the story of [[Le-pauvre-de-Natan|a poor man]] who had only one little ewe. She ate of his bread, drank from his cup, slept against him, “*and she was to him like a daughter*” — *kə-vath* (2 Samuel 12:3). The parable does not name her. It says only ==the first half of her name==.
 
 [[Le-premier-fils-de-Bat-Shevaʿ|The child]] dies. The text then writes, for the first time, “*Bath-Shèvaʿ his wife*”: [[Dawid|Dāwid]] comforts her — the verb is **nāḥam** —, and she gives birth to [[Shelomoh|Shəlomoh]]. **YHWH** loves him, and [[Natan-le-naviʾ|Nāthān]] gives him a second name, [[Shelomoh|YədīdəYāh]] (2 Samuel 12:24-25).
 

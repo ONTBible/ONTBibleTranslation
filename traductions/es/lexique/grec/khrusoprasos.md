@@ -15,7 +15,7 @@ Una piedra preciosa de un verde dorado. Su nombre, (*khrusoprasos* / χρυσό�
 
 El español ha guardado la palabra: «crisoprasa». Nada garantiza que la piedra que hoy se llama así sea exactamente la de los antiguos.
 
-Solo aparece en un versículo, la lista de los cimientos de la nueva ciudad: «*el décimo*, khrusoprasos» (*Apocalipsis* 21:20). Allí va detrás del topacio y delante del jacinto.
+Solo aparece en un versículo, la lista de los cimientos de [[L-epouse-de-l-agneau|la nueva ciudad]]: «*el décimo*, khrusoprasos» (*Apocalipsis* 21:20). Allí va detrás del topacio y delante del jacinto.
 
 ## Cómo lo sabemos
 

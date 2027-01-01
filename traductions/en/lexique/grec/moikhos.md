@@ -11,7 +11,7 @@
 
 The lover of a married woman is a (*moikhos* / μοιχός). Caught in the act, among the Greeks, he could have his head shaved with a razor. One expression keeps the memory of it: to be cropped “*moikhos* style”.
 
-The three uses in the New Testament put him alongside other wrongdoers. In the Temple, one of the [[Farisaioi|Pəřūshīm]] stands and prays: “**ʾĔlohīm**, *I thank you that I am not like the rest of men, grasping, unjust,* moikhoi, *or even like this tax collector*” (*Luke* 18:11). He uses the word to count himself apart.
+The three uses in the New Testament put him alongside other wrongdoers. In the Temple, [[Le-Farisaios-qui-prie-au-Temple|one]] of the [[Farisaioi|Pəřūshīm]] stands and prays: “**ʾĔlohīm**, *I thank you that I am not like the rest of men, grasping, unjust,* moikhoi, *or even like* [[Le-collecteur-d-impots-qui-prie-au-Temple|this tax collector]]” (*Luke* 18:11). He uses the word to count himself apart.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] puts it among those who will not inherit the reign of **ʾĔlohīm** (*1 Corinthians* 6:9). The letter to the Hebrews tells two kinds of people apart: “*for the debauched and the* moikhous, **ʾĔlohīm** *will judge them*” (*Hebrews* 13:4). The *moikhos* presupposes a marriage that is being violated. The sentence has in fact just spoken of marriage and the bed.
 

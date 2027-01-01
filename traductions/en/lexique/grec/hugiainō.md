@@ -12,7 +12,7 @@
 
 ### Being well
 
-A son who had gone far away comes home. A servant tells his brother: the father has killed the fattened calf, “*because he has him back* hugiainonta” (*Luke* 15:27). The verb (*hugiainō* / ὑγιαίνω) means to be in good health, to be well. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] uses it in a well-known sentence: “*It is not the* hugiainontes *who need a doctor, but those who are unwell*” (*Luke* 5:31).
+[[Le-fils-qui-part-au-loin|A son]] who had gone far away comes home. [[Le-serviteur-qui-parle-au-fils-aine|A servant]] tells [[Le-fils-aine-qui-ne-veut-pas-entrer|his brother]]: [[Le-pere-des-deux-fils|the father]] has killed the fattened calf, “*because he has him back* hugiainonta” (*Luke* 15:27). The verb (*hugiainō* / ὑγιαίνω) means to be in good health, to be well. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] uses it in a well-known sentence: “*It is not the* hugiainontes *who need a doctor, but those who are unwell*” (*Luke* 5:31).
 
 The Greeks also made a greeting of it. *Hugiaine*, “be well”, is what people said as they parted. It was carved on tombs.
 

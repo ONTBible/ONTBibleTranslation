@@ -11,7 +11,7 @@
 
 Etwas kommt von einem anderen, und man nimmt es bei sich auf. Ein Beamter nimmt Gegenstände entgegen, die in das Verzeichnis eingetragen werden. Ein Schüler nimmt die Lehre des Meisters an. Eine Stadt lässt jemanden herein. Das Griechische sagt jedes Mal (*paradekhomai* / παραδέχομαι), von *dekhomai*, „empfangen“.
 
-Es gibt also ==eine Tür und jemanden, der bereit ist, sie zu öffnen==. Im Gleichnis vom Sämann sind die gute Erde diejenigen, die „*das Wort hören, es* paradekhontai *und Frucht bringen*“ (*Markus* 4:20). Andere hatten es auch gehört, und die Dornen haben es erstickt.
+Es gibt also ==eine Tür und jemanden, der bereit ist, sie zu öffnen==. Im Gleichnis vom [[Le-semeur|Sämann]] sind die gute Erde diejenigen, die „*das Wort hören, es* paradekhontai *und Frucht bringen*“ (*Markus* 4:20). Andere hatten es auch gehört, und die Dornen haben es erstickt.
 
 Die Tür kann geschlossen bleiben. „*Gegen einen Ältesten* paradekhou *keine Anklage, außer auf zwei oder drei Zeugen hin*“ (*1. Timotheus* 5:19).
 

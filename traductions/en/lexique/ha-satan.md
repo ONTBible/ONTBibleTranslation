@@ -20,7 +20,7 @@ In Hebrew as in English, a person's name does not take an article. *Ha-sātān* 
 
 Out of 27 uses of the word, 17 have this article. They are all in two texts, *Job* 1 and 2, and *Zechariah* 3.
 
-*Zechariah* shows the role at work. The **kohén** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] stands before the **malʾākh** of **YHWH**, and *ha-sātān* stands at his right “*to accuse him*” (*lə-sitnō*, *Zechariah* 3:1). A psalm puts a *sātān* in the same place, at a man's right (*Psalms* 109:6). ==We are in a courtroom.==
+*Zechariah* shows the role at work. The **kohén** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] stands before the **malʾākh** of **YHWH**, and *ha-sātān* stands at his right “*to accuse him*” (*lə-sitnō*, *Zechariah* 3:1). A psalm puts a *sātān* in the same place, at [[L-accuse-du-psaume-109|a man]]'s right (*Psalms* 109:6). ==We are in a courtroom.==
 ## Anyone can be a sātān
 *Sātān* means ==adversary==, the one who stands up against you. The word can be said of anyone:
 

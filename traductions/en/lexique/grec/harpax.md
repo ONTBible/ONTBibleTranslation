@@ -17,7 +17,7 @@
 
 ### The man
 
-On its own, the word means a person: the robber, the one who extorts. One of the [[Farisaioi|Pəřūshīm]], at prayer, thanks **ʾĔlohīm** that he is not like the others, “harpages, *unjust, adulterers*” (*Luke* 18:11). Three times [[Shaʾul-de-Tarsos|Shāʾūl]] puts the *harpax* in a list where the greedy man is found too. If a man who is called a brother lives like that, he asks them “*not even to eat with such a man*” (*1 Corinthians* 5:11).
+On its own, the word means a person: the robber, the one who extorts. [[Le-Farisaios-qui-prie-au-Temple|One]] of the [[Farisaioi|Pəřūshīm]], at prayer, thanks **ʾĔlohīm** that he is not like the others, “harpages, *unjust, adulterers*” (*Luke* 18:11). Three times [[Shaʾul-de-Tarsos|Shāʾūl]] puts the *harpax* in a list where the greedy man is found too. If a man who is called a brother lives like that, he asks them “*not even to eat with such a man*” (*1 Corinthians* 5:11).
 
 ## How we know this
 

@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Wer ist der zuverlässige Verwalter, den der Herr „*über seine* therapeias *setzt, damit er zur rechten Zeit die Kornration ausgibt*“ (*Lukas* 12:42)? Hier meint die (*therapeia* / θεραπεία) die Diener des Hauses, alle zusammen.
+Wer ist [[Le-serviteur-sage-ou-mauvais|der zuverlässige Verwalter]], den der Herr „*über seine* therapeias *setzt, damit er zur rechten Zeit die Kornration ausgibt*“ (*Lukas* 12:42)? Hier meint die (*therapeia* / θεραπεία) die Diener des Hauses, alle zusammen.
 
 Zuerst ist das Wort der Dienst, die Fürsorge für jemanden. Die Griechen sagten es von Göttern, Eltern, Kindern, Tieren und sogar Pflanzen. Die Pflege des Kranken ist nur ein Fall davon, und von ihr kommt unser Wort „Therapie“.
 

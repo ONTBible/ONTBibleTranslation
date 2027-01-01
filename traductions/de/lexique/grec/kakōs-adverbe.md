@@ -24,7 +24,7 @@ Es wird Abend, die Sonne ist untergegangen. Man bringt zu [[Yeshuaʿ-de-Natsrat|
 
 ### Ein Wortspiel
 
-Winzer haben den Sohn des Herrn getötet. Was wird dieser tun? „Kakous kakōs *wird er sie umbringen*“ (*Matthäus* 21:41). Diese Schlechten lässt er ein schlechtes Ende nehmen. Die Griechen mochten diese Formel, in der Adjektiv und Adverb aneinanderstoßen.
+Winzer haben [[Le-fils-du-maitre-de-la-vigne|den Sohn]] [[Le-maitre-de-la-vigne-louee|des Herrn]] getötet. Was wird dieser tun? „Kakous kakōs *wird er sie umbringen*“ (*Matthäus* 21:41). Diese Schlechten lässt er ein schlechtes Ende nehmen. Die Griechen mochten diese Formel, in der Adjektiv und Adverb aneinanderstoßen.
 
 ## Woher wir das wissen
 

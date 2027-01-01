@@ -8,7 +8,7 @@ Er lässt [[Raḥav|Řāḥāv]] sagen: „*Bring die Männer heraus, die zu dir
 
 ## Getäuscht
 
-[[Raḥav|Řāḥāv]] hat die beiden Männer versteckt. Sie antwortet, sie seien bei Einbruch der Nacht fortgegangen, als man das Stadttor schließen wollte. Sie rät sogar, ihnen nachzulaufen. Die Leute des Königs ziehen los zu den Furten des [[Yarden|Yařdén]] (*Josua* 2:7). Während sie in der Ferne suchen, liegen die beiden Männer auf dem Dach von [[Raḥav|Řāḥāv]], unter Flachsstängeln.
+[[Raḥav|Řāḥāv]] hat [[Les-deux-espions-de-Yeriḥo|die beiden Männer]] versteckt. Sie antwortet, sie seien bei Einbruch der Nacht fortgegangen, als man das Stadttor schließen wollte. Sie rät sogar, ihnen nachzulaufen. Die Leute des Königs ziehen los zu den Furten des [[Yarden|Yařdén]] (*Josua* 2:7). Während sie in der Ferne suchen, liegen die beiden Männer auf dem Dach von [[Raḥav|Řāḥāv]], unter Flachsstängeln.
 
 ## Sein Ende
 

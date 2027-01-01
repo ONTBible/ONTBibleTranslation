@@ -19,7 +19,7 @@ Das Hebräische macht es genauso. In der Septuaginta, der griechischen Übersetz
 
 Die zehn anderen Stellen stehen in diesem Buch. Der Drache hat zehn Hörner, das Tier aus dem Meer ebenso. Bei einem der Tiere liefert der Text den Schlüssel: „*Die zehn* kerata, *die du gesehen hast, sind zehn Könige*“ (*Offenbarung* 17:12). In *Daniel* 7:24 sind zehn Hörner schon zehn Könige.
 
-Das Lamm hat sieben (*Offenbarung* 5:6). Ein anderes Tier hat zwei, „*wie ein Lamm*“, und es redet wie ein Drache (*Offenbarung* 13:11).
+Das Lamm hat sieben (*Offenbarung* 5:6). [[Le-faux-prophete-de-la-bete|Ein anderes Tier]] hat zwei, „*wie ein Lamm*“, und es redet wie ein Drache (*Offenbarung* 13:11).
 
 ### An den Ecken des Altars
 

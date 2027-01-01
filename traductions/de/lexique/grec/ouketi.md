@@ -10,7 +10,7 @@
 
 ### Früher und jetzt
 
-„Ouketi *bin ich es wert, dein Sohn genannt zu werden*“ (*Lukas* 15:19). Der Sohn, der weit fortgegangen ist, legt sich diesen Satz zurecht, bevor er heimkehrt. Er hat diesen Namen getragen, und nun hält er sich seiner nicht mehr für wert. (*Ouketi* / οὐκέτι) verbindet *ouk*, „nicht“, und *eti*, „noch“.
+„Ouketi *bin ich es wert, dein Sohn genannt zu werden*“ (*Lukas* 15:19). [[Le-fils-qui-part-au-loin|Der Sohn, der weit fortgegangen ist]], legt sich diesen Satz zurecht, bevor er heimkehrt. Er hat diesen Namen getragen, und nun hält er sich seiner nicht mehr für wert. (*Ouketi* / οὐκέτι) verbindet *ouk*, „nicht“, und *eti*, „noch“.
 
 ==Das Wort erzählt von zwei Zeiten zugleich==: von der, in der es so war, und von der, in der es aufgehört hat. Die Griechen stellen ihm *oupō* gegenüber, „noch nicht“.
 

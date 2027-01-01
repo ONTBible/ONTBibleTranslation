@@ -8,7 +8,7 @@
 
 Ein Schiff fährt, und am Horizont taucht eine Insel auf. Im Griechisch der *Apostelgeschichte* heißt es dann, man habe sie „erscheinen lassen“. Das ist (*anafainō* / ἀναφαίνω), „ans Licht bringen“, dasselbe Verb wie für Holz, das man auflodern lässt. So erzählt der Gefährte von [[Shaʾul-de-Tarsos|Shāʾūl]] die Überfahrt: „*Wir ließen* [[Kupros]] *erscheinen, ließen es zur Linken zurück und fuhren nach Syrien*“ (*Apostelgeschichte* 21:3). Wir würden sagen: Die Insel kam in Sicht.
 
-Die andere Stelle steht im Passiv, „sichtbar gemacht werden“. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nähert sich [[Yerushalayim|Yəřūshālayim]], und die ihm zuhören, meinen, „*dass die Königsherrschaft* von **ʾĔlohīm** *im nächsten Augenblick erscheinen wird*“ (*Lukas* 19:11). Sie halten Ausschau, wie man nach einer Küste Ausschau hält. Er antwortet ihnen mit einem Gleichnis, in dem ein Mann in die Ferne zieht, bevor er als König zurückkommt.
+Die andere Stelle steht im Passiv, „sichtbar gemacht werden“. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nähert sich [[Yerushalayim|Yəřūshālayim]], und die ihm zuhören, meinen, „*dass die Königsherrschaft* von **ʾĔlohīm** *im nächsten Augenblick erscheinen wird*“ (*Lukas* 19:11). Sie halten Ausschau, wie man nach einer Küste Ausschau hält. Er antwortet ihnen mit einem Gleichnis, in dem [[L-homme-bien-ne-qui-va-chercher-un-royaume|ein Mann]] in die Ferne zieht, bevor er als König zurückkommt.
 
 ## Woher wir das wissen
 

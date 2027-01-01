@@ -13,7 +13,7 @@ You lower a sail, you take a load off your shoulders, you close the eyes of a de
 
 ### Taking down a body, pulling down a barn
 
-This is the verb used for the body of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Yosef-de-Harimataia|Yōséf]] buys a linen cloth, takes the body down, and wraps it in the cloth (*Mark* 15:46). Elsewhere, a rich man talks about his barns: “kathelō *my barns and I will build bigger ones*” (*Luke* 12:18). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] sings of the one who “katheilen *the powerful from their thrones*” (*Luke* 1:52).
+This is the verb used for the body of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Yosef-de-Harimataia|Yōséf]] buys a linen cloth, takes the body down, and wraps it in the cloth (*Mark* 15:46). Elsewhere, [[Le-riche-aux-greniers|a rich man]] talks about his barns: “kathelō *my barns and I will build bigger ones*” (*Luke* 12:18). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] sings of the one who “katheilen *the powerful from their thrones*” (*Luke* 1:52).
 
 The Septuagint, the Greek translation of the Hebrew Bible, shows the same two sides. Out of 19 uses compared, seven stand for *nāthats*, “to demolish”, and five *yāřad*, “to go down”.
 

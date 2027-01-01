@@ -11,7 +11,7 @@
 
 ### Ein rotes Tier
 
-„*Und siehe, ein großer* drakōn, *feuerrot, mit sieben Köpfen und zehn Hörnern*“ (*Offenbarung* 12:3). Sein Schwanz reißt ein Drittel der Sterne mit. Er steht vor einer Frau, die gleich gebären wird, um das Kind zu verschlingen.
+„*Und siehe, ein großer* drakōn, *feuerrot, mit sieben Köpfen und zehn Hörnern*“ (*Offenbarung* 12:3). Sein Schwanz reißt ein Drittel der Sterne mit. Er steht vor [[La-femme-vetue-du-soleil|einer Frau]], die gleich gebären wird, um [[Le-fils-de-la-femme-vetue-du-soleil|das Kind]] zu verschlingen.
 
 Unser „Drache“ kommt von diesem Wort, mit Flügeln und Flammen, die ihm diese Erzählung nicht gibt. Was aus seinem Maul kommt, ist ein Strom (*Offenbarung* 12:16). Im Griechischen ist der (*drakōn* / δράκων) zuerst eine Schlange. Sein Name kommt wohl von einem Verb, das blicken bedeutet.
 

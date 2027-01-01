@@ -24,7 +24,7 @@ A plague strikes the camp. Then a man brings in a woman of [[Midyan|Midyān]], i
 
 ## The departure
 
-And yet it is from here that they enter the land. From Shittīm, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sends two men to look at [[Yeriḥo|Yəřīḥō]] in secret. They sleep at the house of [[Raḥav|Řāḥāv]] (*Joshua* 2:1). Then, one morning, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] gets up early, and all the people leave Shittīm for the bank of the [[Yarden|Yařdén]] (*Joshua* 3:1).
+And yet it is from here that they enter the land. From Shittīm, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sends [[Les-deux-espions-de-Yeriḥo|two men]] to look at [[Yeriḥo|Yəřīḥō]] in secret. They sleep at the house of [[Raḥav|Řāḥāv]] (*Joshua* 2:1). Then, one morning, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] gets up early, and all the people leave Shittīm for the bank of the [[Yarden|Yařdén]] (*Joshua* 3:1).
 
 The **nāvīʾ** [[Mikhah|Mīkhāh]] remembers it: “*from Shittīm to* [[Gilgal|Gilgāl]]” (*Micah* 6:5). These are the two camps, before and after the river.
 

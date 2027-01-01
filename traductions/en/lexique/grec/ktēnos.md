@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A traveler from [[Shomron|Shoməřōn]] comes upon a wounded man. He bandages his wounds, sets him “*on his own* ktēnos” and takes him to the inn (*Luke* 10:34). The story does not say whether it is a donkey, a mule or a horse.
+[[Le-Samaritain-qui-s-arrete|A traveler]] from [[Shomron|Shoməřōn]] comes upon [[L-homme-blesse-sur-la-route-de-Yeriḥo|a wounded man]]. He bandages his wounds, sets him “*on his own* ktēnos” and takes him to the inn (*Luke* 10:34). The story does not say whether it is a donkey, a mule or a horse.
 
 The (*ktēnos* / κτῆνος) is the animal that belongs to someone. Like *ktēma*, “property”, the noun comes from the verb “to acquire”. ==The animal is first of all wealth==, the herd that a person owns. Greek sets it against the wild animal. In the later language, it is mostly the pack animal or the mount: two commanders of a hundred have to get some ready to take [[Shaʾul-de-Tarsos|Shāʾūl]] to the governor [[Felix|Fēlix]] (*Acts of the Apostles* 23:24).
 

@@ -17,7 +17,7 @@ En español, «visión» tira hacia lo que pasa dentro de la cabeza. El griego d
 
 ### Un hombre en la noche
 
-Los otros once usos están todos en *Hechos de los Apóstoles*. De noche, un hombre de [[Makedonia]] se presenta ante [[Shaʾul-de-Tarsos|Shāʾūl]] y le pide socorro. «*Cuando vio el* horama, *enseguida buscamos la manera de partir*» (*Hechos de los Apóstoles* 16:10).
+Los otros once usos están todos en *Hechos de los Apóstoles*. De noche, [[Le-Makedon-vu-en-vision|un hombre]] de [[Makedonia]] se presenta ante [[Shaʾul-de-Tarsos|Shāʾūl]] y le pide socorro. «*Cuando vio el* horama, *enseguida buscamos la manera de partir*» (*Hechos de los Apóstoles* 16:10).
 
 ### El hebreo que hay detrás
 

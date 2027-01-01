@@ -21,7 +21,7 @@ Una suela bajo el pie y unas correas para sujetarla: eso es el (*hupodēma* / �
 
 Junto a la zarza, **YHWH** le dice a [[Mosheh|Moshèh]]: «*Desata el* hupodēma *de tus pies, porque el lugar en que estás es una* **ʾèřèts** **qādōsh**» (*Hechos de los Apóstoles* 7:33). El versículo retoma *Éxodo* 3:5, donde el hebreo dice (*naʿal* / נַעַל | *hupodēma* / ὑπόδημα). Es también la palabra hebrea que más se repite bajo *hupodēma* en la Septuaginta, la traducción griega de la Biblia hebrea: cuatro de los siete usos comparados, que siguen siendo pocos.
 
-El hijo que vuelve a casa de su padre recibe, al contrario, con qué calzarse: una túnica, un anillo en la mano «*y* hupodēmata *en los pies*» (*Lucas* 15:22).
+[[Le-fils-qui-part-au-loin|El hijo]] que vuelve a casa de [[Le-pere-des-deux-fils|su padre]] recibe, al contrario, con qué calzarse: una túnica, un anillo en la mano «*y* hupodēmata *en los pies*» (*Lucas* 15:22).
 
 Y los discípulos enviados por los caminos salen sin *hupodēmata* (*Lucas* 10:4). Más tarde, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les pregunta si les faltó algo. «*Nada*», dicen (*Lucas* 22:35).
 

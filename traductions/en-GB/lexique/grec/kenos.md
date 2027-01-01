@@ -10,7 +10,7 @@
 
 ### Empty hands
 
-A master sends a slave to collect his share of the vineyard. The vine growers seize him, beat him, “*and sent him away* kenon” (*Mark* 12:3). He goes back with nothing. That is the first meaning of (*kenos* / κενός): empty, like a pot, a pit or a hand. In the song of [[Miryam-mère-de-Yeshuaʿ|Miřyām]], it is the rich who are sent away like this (*Luke* 1:53).
+[[Le-maitre-de-la-vigne-louee|A master]] sends [[Le-premier-serviteur-envoye-aux-vignerons|a slave]] to collect his share of the vineyard. The vine growers seize him, beat him, “*and sent him away* kenon” (*Mark* 12:3). He goes back with nothing. That is the first meaning of (*kenos* / κενός): empty, like a pot, a pit or a hand. In the song of [[Miryam-mère-de-Yeshuaʿ|Miřyām]], it is the rich who are sent away like this (*Luke* 1:53).
 
 ### What the Hebrew said
 

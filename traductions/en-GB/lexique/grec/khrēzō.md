@@ -9,7 +9,7 @@
 
 ## What the word says
 
-In the middle of the night, a man goes to his friend's house. He needs three loaves, because a traveller has just arrived. The other will end up getting out of bed and “*will give him everything he* khrēzei” (*Luke* 11:8). (*khrēzō* / χρῄζω) is to be without a thing and to need it. Among the Greeks, someone who *khrēzei*, with nothing added, is a poor man. The verb can also mean “to desire”.
+In the middle of the night, [[L-ami-qui-demande-trois-pains|a man]] goes to [[L-ami-deja-couche|his friend]]'s house. He needs three loaves, because [[L-ami-arrive-de-voyage|a traveller]] has just arrived. The other will end up getting out of bed and “*will give him everything he* khrēzei” (*Luke* 11:8). (*khrēzō* / χρῄζω) is to be without a thing and to need it. Among the Greeks, someone who *khrēzei*, with nothing added, is a poor man. The verb can also mean “to desire”.
 
 Food, drink, clothing: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks people not to worry about them. “*Your father who is in the* **shāmayim** *knows that you* khrēzete *all this*” (*Matthew* 6:32).
 

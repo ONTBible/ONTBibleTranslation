@@ -10,7 +10,7 @@
 
 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] “*had his* enduma *made of camel's hair, and a leather belt around his waist*” (*Matthew* 3:4). The (*enduma* / ἔνδυμα) is what you have got into: your clothes, from the verb *enduō*, to get dressed. The word says nothing of the cut or the cloth.
 
-*Matthew* has seven of its eight uses, and several times the clothes speak about the one who wears them. The false **nəvīʾīm** come “*in* endumasi *of sheep, but inside they are ravenous wolves*” (*Matthew* 7:15). At the king's meal, one man is there without the *enduma* for the wedding. He is asked how he got in, and he has nothing to say (*Matthew* 22:12). The **malʾākh** at the tomb has his, “*white as snow*” (*Matthew* 28:3).
+*Matthew* has seven of its eight uses, and several times the clothes speak about the one who wears them. The false **nəvīʾīm** come “*in* endumasi *of sheep, but inside they are ravenous wolves*” (*Matthew* 7:15). At [[Le-roi-des-noces|the king]]'s meal, [[L-homme-sans-habit-de-noces|one man]] is there without the *enduma* for the wedding. He is asked how he got in, and he has nothing to say (*Matthew* 22:12). The **malʾākh** at the tomb has his, “*white as snow*” (*Matthew* 28:3).
 
 Elsewhere, the word serves to put clothing back in its place: “*Is the* **nèfèsh** *not more than food, and the body more than* the enduma?” (*Matthew* 6:25).
 

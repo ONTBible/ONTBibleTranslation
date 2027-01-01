@@ -10,7 +10,7 @@
 
 One word of approval: (*euge* / εὖγε), “bravo!”, “well said!”. It is *eu*, “well”, strengthened by the little particle *ge*. The Greeks threw it in as an answer, sometimes twice in a row.
 
-In a parable of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], a master comes back, and his servant has earned ten minas with only one. “Euge, *good servant*”, he says, “*because you were trustworthy in a very small thing, receive power over ten cities*” (*Luke* 19:17). Some manuscripts have the simple *eu* here, as in the parable of the talents.
+In a parable of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[L-homme-bien-ne-qui-va-chercher-un-royaume|a master]] comes back, and [[Le-serviteur-aux-dix-mines|his servant]] has earned ten minas with only one. “Euge, *good servant*”, he says, “*because you were trustworthy in a very small thing, receive power over ten cities*” (*Luke* 19:17). Some manuscripts have the simple *eu* here, as in the parable of the talents.
 
 ## How we know this
 

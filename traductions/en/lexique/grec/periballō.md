@@ -20,7 +20,7 @@ You can dress yourself, you can dress someone. “*I was naked, and you* perieba
 
 ### What you wear
 
-Twelve of the twenty-three uses are in *Revelation*. There you see a crowd in white robes (*Revelation* 7:9), a woman “peribeblēmenē *with the sun*” (*Revelation* 12:1).
+Twelve of the twenty-three uses are in *Revelation*. There you see a crowd in white robes (*Revelation* 7:9), [[La-femme-vetue-du-soleil|a woman]] “peribeblēmenē *with the sun*” (*Revelation* 12:1).
 
 ### Covering
 

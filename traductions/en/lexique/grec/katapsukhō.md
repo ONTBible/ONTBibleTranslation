@@ -11,7 +11,7 @@
 
 A breath of air, a little water, and the heat drops. (*katapsukhō* / καταψύχω) means to cool, to refresh. The Greeks use it for a body, and even for an enthusiasm that must not be allowed to cool.
 
-In a story told by [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], a rich man has died and is in pain. Far off he sees [[ʾAvraham|ʾAvřāhām]], and near him [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, the poor man]]. He asks that this man be sent “*to dip the tip of his finger in water and* katapsuxē *my tongue*” (*Luke* 16:24).
+In a story told by [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Le-riche-a-la-porte-d-ʾElʿazar|a rich man]] has died and is in pain. Far off he sees [[ʾAvraham|ʾAvřāhām]], and near him [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, the poor man]]. He asks that this man be sent “*to dip the tip of his finger in water and* katapsuxē *my tongue*” (*Luke* 16:24).
 
 ## How we know this
 

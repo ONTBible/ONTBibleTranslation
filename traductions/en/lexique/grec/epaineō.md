@@ -8,7 +8,7 @@
 
 To tell someone that he has done well, that is (*epaineō* / ἐπαινέω): to approve, to commend. The verb *aineō*, which is shorter, is used in the New Testament only for **ʾĔlohīm**; *epaineō* is almost always addressed to people.
 
-In a parable, the master “epēnesen *the dishonest steward, because he had acted shrewdly*” (*Luke* 16:8). The sentence is surprising. It says what he is commended for: his cleverness.
+In a parable, [[Le-riche-a-l-intendant|the master]] “epēnesen *the dishonest steward, because he had acted shrewdly*” (*Luke* 16:8). The sentence is surprising. It says what he is commended for: his cleverness.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] measures out this word with the Corinthians. “*I* epainō *you because in everything you remember me*” (*1 Corinthians* 11:2). Then he comes to their meals, where one is hungry and another is drunk: “Epainesō *you? In this I do not* epainō” (*1 Corinthians* 11:22).
 

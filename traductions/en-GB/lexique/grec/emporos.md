@@ -15,7 +15,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it for two verbs
 
 *Revelation* 18 announces the fall of another city, [[Bavel|Bāvèl]], and four of the five uses are there. “*The* emporoi *of the* **ʾèřèts** *weep and mourn over her, because no one buys their cargo any more*” (*Revelation* 18:11).
 
-The fifth is alone and is looking for “*fine pearls*” (*Matthew* 13:45). He finds one, and he sells everything he has to buy it.
+[[Le-marchand-de-perles|The fifth]] is alone and is looking for “*fine pearls*” (*Matthew* 13:45). He finds one, and he sells everything he has to buy it.
 
 ## How we know this
 

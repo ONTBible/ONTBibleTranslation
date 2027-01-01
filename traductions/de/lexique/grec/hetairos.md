@@ -12,7 +12,7 @@
 
 Man isst am selben Tisch, dient demselben Anführer, folgt demselben Lehrer: Dann ist man (*hetairos* / ἑταῖρος), Gefährte. Im Griechischen hießen so die Waffengefährten, die Schüler von Sokrates, die Reiter der Könige von [[Makedonia]]. Das Wort meint, dass man etwas miteinander teilt.
 
-Nur *Matthäus* verwendet es, dreimal, und immer, um jemanden anzureden. Ein Herr antwortet dem Arbeiter, der sich beklagt: „Hetaire, *ich tue dir kein Unrecht*“ (*Matthäus* 20:13). Ein König wendet sich an einen Gast: „Hetaire, *wie bist du hier hereingekommen, ohne ein Hochzeitskleid zu haben?*“ (*Matthäus* 22:12).
+Nur *Matthäus* verwendet es, dreimal, und immer, um jemanden anzureden. [[Le-maitre-de-la-vigne-aux-ouvriers|Ein Herr]] antwortet [[L-ouvrier-qui-murmure|dem Arbeiter, der sich beklagt]]: „Hetaire, *ich tue dir kein Unrecht*“ (*Matthäus* 20:13). [[Le-roi-des-noces|Ein König]] wendet sich an [[L-homme-sans-habit-de-noces|einen Gast]]: „Hetaire, *wie bist du hier hereingekommen, ohne ein Hochzeitskleid zu haben?*“ (*Matthäus* 22:12).
 
 Beim dritten Mal hat [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] gerade [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] geküsst, und der sagt zu ihm: „Hetaire, *das, wofür du da bist*“ (*Matthäus* 26:50). Der griechische Satz bricht plötzlich ab. Man hört darin eine Frage, „Wozu bist du da?“, oder einen Befehl, „Tu es“.
 

@@ -13,7 +13,7 @@
 
 ## Lo que el texto hace con él
 
-El primer versículo lo levanta como una estatua. Comandante del ejército del [[Le-roi-d-ʾAram-maitre-de-Naʿaman|rey]] de [[ʾĂřām]], ==grande ante su señor==, con el rostro en alto; y el texto añade algo que no se lee sin detenerse: ==por él **YHWH** había dado la liberación a [[ʾAram|ʾĂřām]]==. La palabra es *təshūʿāh* — la raíz misma del nombre de [[ʾĔlīshāʿ]]. Luego la frase termina con una sola palabra, que da la vuelta a todo lo anterior: *gibbōř ḥayil, mətsořāʿ* — un hombre de valor, ==herido de *tsāřaʿath*==, ese mal de la piel que vuelve **loʾ tāhōř**.
+El primer versículo lo levanta como una estatua. Comandante del ejército del [[Le-roi-d-ʾAram-maitre-de-Naʿaman|rey]] de [[ʾĂřām]], ==grande ante su señor==, con el rostro en alto; y el texto añade algo que no se lee sin detenerse: ==por él **YHWH** había dado la liberación a [[ʾAram|ʾĂřām]]==. La palabra es *təshūʿāh* — la raíz misma del nombre de [[ʾĔlīshāʿ]]. Luego la frase termina con una sola palabra, que da la vuelta a todo lo anterior: **gibbōř** **ḥayil**, *mətsořāʿ* — un hombre de valor, ==herido de *tsāřaʿath*==, ese mal de la piel que vuelve **loʾ tāhōř**.
 
 El remedio viene de abajo. Una incursión aramea ha traído de [[YisřāʾÉl]] a una ==niña pequeña==, que sirve a [[La-femme-de-Naʿaman|la esposa]] de Naʿămān. Es ella quien habla: «Si mi señor estuviera ante el **nāvīʾ** que está en [[Shomron|Shoməřōn]]…»
 

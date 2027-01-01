@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann von hoher Geburt reist in die Ferne, um die Königswürde zu empfangen. Er ruft zehn Sklaven, gibt ihnen zehn Minen, eine Geldsumme, und sagt zu ihnen: „Pragmateusasthe, *während ich unterwegs bin*“ (*Lukas* 19:13).
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Ein Mann von hoher Geburt]] reist in die Ferne, um die Königswürde zu empfangen. Er ruft zehn Sklaven, gibt ihnen zehn Minen, eine Geldsumme, und sagt zu ihnen: „Pragmateusasthe, *während ich unterwegs bin*“ (*Lukas* 19:13).
 
 Das Verb (*pragmateuomai* / πραγματεύομαι) bedeutet tätig sein, sich um eine Sache bemühen. Daraus wird: Geschäfte machen, Handel treiben. Der Auftrag lautet also, das Geld arbeiten zu lassen. Bei seiner Rückkehr will der Herr wissen, was sie damit verdient haben, und die Erzählung nimmt dasselbe Verb wieder auf, um eine Vorsilbe verlängert (*Lukas* 19:15).
 

@@ -11,7 +11,7 @@
 
 ### Freude über etwas
 
-Ein Mann findet das Schaf wieder, das er verloren hatte, und legt es sich auf die Schultern, *khairōn*, „voller Freude“ (*Lukas* 15:5). (*Khairō* / χαίρω) heißt sich freuen. Die Freude kann einen bestimmten Anlass haben: Männer sehen den Stern und „ekharēsan *mit sehr großer Freude*“ (*Matthäus* 2:10).
+[[Le-berger-aux-cent-brebis|Ein Mann]] findet das Schaf wieder, das er verloren hatte, und legt es sich auf die Schultern, *khairōn*, „voller Freude“ (*Lukas* 15:5). (*Khairō* / χαίρω) heißt sich freuen. Die Freude kann einen bestimmten Anlass haben: Männer sehen den Stern und „ekharēsan *mit sehr großer Freude*“ (*Matthäus* 2:10).
 
 Der Anlass kann auch schlimm sein. Als [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] anbietet, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auszuliefern, „ekharēsan“ die Oberhäupter der **kohănīm** ebenfalls (*Markus* 14:11).
 

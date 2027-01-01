@@ -26,7 +26,7 @@ Some readers know a meeting like this from their own history. In Kenya, the firs
 
 ## Where it comes back
 
-The two words together appear only five times: four times in this scene, once in a psalm (Psalms 78:35). **ʿÈlyōn** alone is more frequent. It likes poetry, and high places from which you look down. **ʿÈlyōn** gives the **gōyim** their share (Deuteronomy 32:8). And **ʿÈlyōn** is the one whom the king of [[Bavel|Bāvèl]] dreams of resembling, before his fall (Isaiah 14:14).
+The two words together appear only five times: four times in this scene, once in a psalm (Psalms 78:35). **ʿÈlyōn** alone is more frequent. It likes poetry, and high places from which you look down. **ʿÈlyōn** gives the **gōyim** their share (Deuteronomy 32:8). And **ʿÈlyōn** is the one whom [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|the king]] of [[Bavel|Bāvèl]] dreams of resembling, before his fall (Isaiah 14:14).
 
 ## Why it stays in Hebrew
 

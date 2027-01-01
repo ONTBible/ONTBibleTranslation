@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Der ältere Sohn kommt vom Feld zurück. Er nähert sich dem Haus, und „*er hörte* sumfōnias *und Tänze*“ (*Lukas* 15:25). Er ruft einen Diener und fragt, was das ist. Sein Bruder ist wieder da.
+[[Le-fils-aine-qui-ne-veut-pas-entrer|Der ältere Sohn]] kommt vom Feld zurück. Er nähert sich dem Haus, und „*er hörte* sumfōnias *und Tänze*“ (*Lukas* 15:25). Er ruft [[Le-serviteur-qui-parle-au-fils-aine|einen Diener]] und fragt, was das ist. Sein Bruder ist wieder da.
 
 Die (*sumfōnia* / συμφωνία) verbindet *sun*, „zusammen“, und *fōnē*, den Klang, die Stimme: Klänge, die zueinander passen. Die Griechen sagten es von zwei Tönen, die rein zusammenklingen, dann von einer Gruppe von Musikern. In diesem Vers denkt eines der Wörterbücher eher an ein Instrument.
 

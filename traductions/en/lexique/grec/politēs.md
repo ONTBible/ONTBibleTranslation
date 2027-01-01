@@ -10,7 +10,7 @@
 
 An officer mistakes [[Shaʾul-de-Tarsos|Shāʾūl]] for someone else, an agitator from [[Mitsrayim|Mitsřayim]]. He says who he is: a [[Ioudaioi|Yəhūdī]], from [[Tarsos]] in [[Kilikia]], “politēs *of a city that is not without renown*” (*Acts of the Apostles* 21:39).
 
-The (*politēs* / πολίτης) is the man of the *polis*: the citizen. When people speak of someone's *politēs*, they mean ==the fellow citizen==. In the parable of the minas, a man goes away to receive kingship, and “*his* politai *hated him*” (*Luke* 19:14). They send word that they do not want him as king.
+The (*politēs* / πολίτης) is the man of the *polis*: the citizen. When people speak of someone's *politēs*, they mean ==the fellow citizen==. In the parable of the minas, [[L-homme-bien-ne-qui-va-chercher-un-royaume|a man]] goes away to receive kingship, and “*his* politai *hated him*” (*Luke* 19:14). They send word that they do not want him as king.
 
 The letter to the Hebrews quotes [[Yirmeyahu|YiřməYāhū]]: “*They will no longer teach, each one his* politēn *and each one his brother*” (*Hebrews* 8:11). At that place the Hebrew says *réaʿ*, the neighbor (*Jeremiah* 31:34). The Greek has turned him into a man of the same city.
 

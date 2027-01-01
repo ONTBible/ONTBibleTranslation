@@ -12,7 +12,7 @@
 
 ### The body on the ground
 
-A servant owes a sum he cannot pay back. He falls down before his master and “prosekunei”, asking for more time (*Matthew* 18:26). The verb (*proskuneō* / προσκυνέω) names this gesture: ==to bow down to the ground before someone greater than yourself==.
+[[Le-serviteur-sans-pitie|A servant]] owes a sum he cannot pay back. He falls down before [[Le-roi-qui-regle-ses-comptes|his master]] and “prosekunei”, asking for more time (*Matthew* 18:26). The verb (*proskuneō* / προσκυνέω) names this gesture: ==to bow down to the ground before someone greater than yourself==.
 
 It contains *kuneō*, “to kiss”. Perhaps people at first blew a kiss toward the god, but we are not sure. The Greeks use it for their gods, for sacred places, and for the Eastern custom of throwing yourself to the ground before a king. One author reports that even elephants were taught to do it.
 
@@ -26,7 +26,7 @@ So “worship” chooses too quickly. Magi are looking for a king who has just b
 
 Sometimes the gesture is refused. [[Kornelios|Kornēlios]] falls at the feet of [[Kefaʾ|Kéfāʾ]], who raises him up: “*Stand up; I too am an* **ʾādām**” (*Acts of the Apostles* 10:26). In *Revelation*, the one who tells the vision wants to bow down before a **malʾākh**, who refuses: “*before* **ʾĔlohīm** proskunēson” (*Revelation* 22:9).
 
-That book has 24 of the 60 uses. In it, the twenty-four elders bow down before the one who sits on the throne (*Revelation* 4:10). Others bow down before the beast (*Revelation* 13:4).
+That book has 24 of the 60 uses. In it, the twenty-four elders bow down before the one who sits on the throne (*Revelation* 4:10). Others bow down before [[Le-huitieme-roi-de-la-vision|the beast]] (*Revelation* 13:4).
 
 ### In what place?
 

@@ -8,7 +8,7 @@
 
 ## «Era para él como una bath»
 
-Un pobre no tiene más que una ovejita. La compró, la alimenta. Crece con sus hijos. Come de su pan, bebe de su copa, duerme pegada a él.
+[[Le-pauvre-de-Natan|Un pobre]] no tiene más que una ovejita. La compró, la alimenta. Crece con sus hijos. Come de su pan, bebe de su copa, duerme pegada a él.
 
 > «*Y era para él como una* bath.»
 

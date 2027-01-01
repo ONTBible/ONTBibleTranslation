@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann aus vornehmer Familie reist weit fort, um ein Königreich zu empfangen. Bevor er geht, vertraut er zehn Knechten zehn (*mna* / μνᾶ) an und sagt zu ihnen: „*Macht Geschäfte, während ich unterwegs bin*“ (*Lukas* 19:13).
+[[L-homme-bien-ne-qui-va-chercher-un-royaume|Ein Mann aus vornehmer Familie]] reist weit fort, um ein Königreich zu empfangen. Bevor er geht, vertraut er zehn Knechten zehn (*mna* / μνᾶ) an und sagt zu ihnen: „*Macht Geschäfte, während ich unterwegs bin*“ (*Lukas* 19:13).
 
 Die *mna*, auf Deutsch die Mine, ist ein Gewicht und auch ==eine Geldsumme: hundert Drachmen== bei den Griechen in [[Athenai|Athēnai]].
 
@@ -16,7 +16,7 @@ Die Griechen haben diesen Namen nicht erfunden, sie haben ihn aus der semitische
 
 ### In einem Tuch
 
-Als der Herr zurückkommt, hat eine *mna* zehn weitere eingebracht, eine andere fünf. Der dritte Knecht gibt seine so zurück, wie er sie bekommen hat: „*Siehe, deine* mna, *die ich in einem Tuch beiseitegelegt hatte*“ (*Lukas* 19:20).
+Als der Herr zurückkommt, hat eine *mna* zehn weitere eingebracht, eine andere fünf. [[Le-serviteur-a-la-mine-dans-un-linge|Der dritte Knecht]] gibt seine so zurück, wie er sie bekommen hat: „*Siehe, deine* mna, *die ich in einem Tuch beiseitegelegt hatte*“ (*Lukas* 19:20).
 
 ## Woher wir das wissen
 

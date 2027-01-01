@@ -11,7 +11,7 @@
 
 ### Ein Feigenbaum, der Platz wegnimmt
 
-Seit drei Jahren sucht ein Besitzer Feigen und findet keine. Er sagt zum Winzer: „*Hau ihn um. Warum* katargei *er auch noch die Erde?*“ (*Lukas* 13:7). Der Baum zerstört den Boden nicht. Er besetzt ihn, und die Erde bringt nichts hervor.
+Seit drei Jahren sucht [[Le-proprietaire-du-figuier|ein Besitzer]] Feigen und findet keine. Er sagt zum [[Le-vigneron-du-figuier|Winzer]]: „*Hau ihn um. Warum* katargei *er auch noch die Erde?*“ (*Lukas* 13:7). Der Baum zerstört den Boden nicht. Er besetzt ihn, und die Erde bringt nichts hervor.
 
 (*katargeō* / καταργέω) ist aus *argos* gebildet, „ohne Arbeit“. ==Es heißt, etwas zwangsweise stillzulegen: Es wirkt nicht mehr.== Hände, ein Stück Erde, eine Regel können in dieser Lage sein.
 

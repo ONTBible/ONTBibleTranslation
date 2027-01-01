@@ -26,7 +26,7 @@ Der *sādèh* wartet nicht auf den Pflug. Er hat seinen Namen schon am Anfang, a
 
 ### Was man in einem Feld versteckt
 
-Ein Mann findet einen Schatz, der in einem *agros* vergraben ist. Er versteckt ihn wieder, verkauft alles, was er hat, „*und kauft jenen* agros“ (*Matthäus* 13:44). In einem anderen Gleichnis gibt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] selbst den Schlüssel: „*Der* agros *ist die Welt*“ (*Matthäus* 13:38).
+[[L-homme-au-tresor-cache|Ein Mann]] findet einen Schatz, der in einem *agros* vergraben ist. Er versteckt ihn wieder, verkauft alles, was er hat, „*und kauft jenen* agros“ (*Matthäus* 13:44). In einem anderen Gleichnis gibt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] selbst den Schlüssel: „*Der* agros *ist die Welt*“ (*Matthäus* 13:38).
 
 ## Woher wir das wissen
 

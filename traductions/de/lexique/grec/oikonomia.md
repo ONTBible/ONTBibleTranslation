@@ -8,7 +8,7 @@
 
 ### Das Amt des Geschäftsführers
 
-Ein Geschäftsführer wird seine Stelle verlieren. „*Was soll ich tun, da mein Herr mir die* oikonomian *wegnimmt?*“ (*Lukas* 16:3). Die (*oikonomia* / οἰκονομία) ist zuerst genau das: ==die Führung eines Hauses==, jemandem anvertraut, der dafür Rechenschaft ablegen muss. Die Griechen haben das Wort auf die Verwaltung einer Stadt ausgedehnt und dann auf alles, was gut geordnet ist. Unser Wort „Ökonomie“ kommt daher.
+[[L-intendant-habile|Ein Geschäftsführer]] wird seine Stelle verlieren. „*Was soll ich tun, da mein Herr mir die* oikonomian *wegnimmt?*“ (*Lukas* 16:3). Die (*oikonomia* / οἰκονομία) ist zuerst genau das: ==die Führung eines Hauses==, jemandem anvertraut, der dafür Rechenschaft ablegen muss. Die Griechen haben das Wort auf die Verwaltung einer Stadt ausgedehnt und dann auf alles, was gut geordnet ist. Unser Wort „Ökonomie“ kommt daher.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] sieht sich in dieser Lage. Wenn er die gute Nachricht verkündet, ohne es sich ausgesucht zu haben, sagt er, dann „*ist mir eine* oikonomian *anvertraut*“ (*1. Korinther* 9:17).
 

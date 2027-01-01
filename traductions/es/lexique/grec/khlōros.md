@@ -14,7 +14,7 @@ La miel, la yema de huevo, el brote tierno, la cara de un hombre que tiene miedo
 
 Antes de repartir los panes, hacen sentar a la multitud «*sobre la hierba* khlōrō» (*Marcos* 6:39). La hierba está fresca, viva.
 
-El Apocalipsis guarda este verde para las plantas: «*toda hierba* khlōros *fue quemada*» (*Apocalipsis* 8:7). Pero también le da el mismo color a un caballo: «*y vi un caballo* khlōros, *y el que estaba sentado encima tenía por nombre la Muerte*» (*Apocalipsis* 6:8). Se puede entender «pálido» o «verdoso».
+El Apocalipsis guarda este verde para las plantas: «*toda hierba* khlōros *fue quemada*» (*Apocalipsis* 8:7). Pero también le da el mismo color a un caballo: «*y vi un caballo* khlōros, *y* [[Le-cavalier-au-cheval-verdatre|el que estaba sentado encima]] *tenía por nombre la Muerte*» (*Apocalipsis* 6:8). Se puede entender «pálido» o «verdoso».
 
 ## Cómo lo sabemos
 

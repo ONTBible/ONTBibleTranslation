@@ -13,7 +13,7 @@ A punch under the eye, and the mark stays. The verb (*hupōpiazō* / ὑπωπι
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] keeps the image of the fight. He has just said that he boxes, and not by beating the air. He goes on: “*But I* hupōpiazō *my body and lead it as a slave*” (*1 Corinthians* 9:27). The blow is for himself.
 
-In a parable, a widow keeps coming back to ask for justice. The judge gives in at last, “*so that she will not come endlessly and* hupōpiazē *me*” (*Luke* 18:5). It is usually understood as: wear me out. The first meaning can still be heard, and then the judge talks as if he were afraid of the widow's fists.
+In a parable, [[La-veuve-qui-insiste|a widow]] keeps coming back to ask for justice. [[Le-juge-sans-crainte|The judge]] gives in at last, “*so that she will not come endlessly and* hupōpiazē *me*” (*Luke* 18:5). It is usually understood as: wear me out. The first meaning can still be heard, and then the judge talks as if he were afraid of the widow's fists.
 
 ## How we know this
 

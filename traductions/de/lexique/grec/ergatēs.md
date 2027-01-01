@@ -12,7 +12,7 @@
 
 ### Der Mann, den man anheuert
 
-Früh am Morgen geht der Herr eines Gutes hinaus, „*um* ergatas *für seinen Weinberg anzuheuern*“ (*Matthäus* 20:1). Der (*ergatēs* / ἐργάτης) arbeitet mit seinen Händen, und zuerst auf dem Feld. Das Griechische nennt auch den Pflugochsen *ergatēs*. In [[Efesos]] ruft der Goldschmied [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] die Handwerker zusammen und dann „*die* ergatas *dieser Berufe*“ (*Apostelgeschichte* 19:25): zwei Gruppen, wie es scheint.
+Früh am Morgen geht [[Le-maitre-de-la-vigne-aux-ouvriers|der Herr eines Gutes]] hinaus, „*um* ergatas *für seinen Weinberg anzuheuern*“ (*Matthäus* 20:1). Der (*ergatēs* / ἐργάτης) arbeitet mit seinen Händen, und zuerst auf dem Feld. Das Griechische nennt auch den Pflugochsen *ergatēs*. In [[Efesos]] ruft der Goldschmied [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] die Handwerker zusammen und dann „*die* ergatas *dieser Berufe*“ (*Apostelgeschichte* 19:25): zwei Gruppen, wie es scheint.
 
 Er lebt von seinem Lohn. Wenn die Reichen ihn zurückhalten, dann „*schreit*“ dieser Lohn, sagt der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Jakobus* 5:4).
 

@@ -28,7 +28,7 @@ El hebreo nombra también el todo por sus dos extremos, como en el primer versí
 
 ### Una palabra para no decir el Nombre
 
-El hijo que vuelve a casa de su padre trae preparada la frase: «*erré el blanco para con el* ouranos *y delante de ti*» (*Lucas* 15:18). Para con **ʾĔlohīm**, se entiende. Del mismo modo, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pregunta si la inmersión de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] venía «*del* ouranos *o de los hombres*» (*Mateo* 21:25).
+[[Le-fils-qui-part-au-loin|El hijo]] que vuelve a casa de [[Le-pere-des-deux-fils|su padre]] trae preparada la frase: «*erré el blanco para con el* ouranos *y delante de ti*» (*Lucas* 15:18). Para con **ʾĔlohīm**, se entiende. Del mismo modo, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pregunta si la inmersión de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] venía «*del* ouranos *o de los hombres*» (*Mateo* 21:25).
 
 «*El reinado de los* ouranōn *se ha acercado*» (*Mateo* 3:2) se entiende a menudo así: el reinado de **ʾĔlohīm**. «Reino de los cielos» ha hecho pensar en un lugar al que uno iría. La frase habla de un reinado que viene.
 

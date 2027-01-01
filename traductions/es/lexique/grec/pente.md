@@ -14,7 +14,7 @@ Bajo esta palabra, la Septuaginta, la traducción griega de la Biblia hebrea, ti
 
 ### Lo que se cuenta de cinco en cinco
 
-Los cinco panes vuelven en los cuatro relatos de la comida. En otros lugares, el número sirve para cosas muy distintas. Se venden «pente *gorriones por dos monedas*» (*Lucas* 12:6). Un hombre ha comprado cinco yuntas de bueyes y quiere probarlas (*Lucas* 14:19). Cinco muchachas son necias, y cinco sensatas (*Mateo* 25:2).
+Los cinco panes vuelven en los cuatro relatos de la comida. En otros lugares, el número sirve para cosas muy distintas. Se venden «pente *gorriones por dos monedas*» (*Lucas* 12:6). [[L-invite-qui-a-achete-des-boeufs|Un hombre]] ha comprado cinco yuntas de bueyes y quiere probarlas (*Lucas* 14:19). Cinco muchachas son necias, y cinco sensatas (*Mateo* 25:2).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice a una mujer de [[Shomron|Shoməřōn]]: «*has tenido* pente **ʾănāshīm**, *y el que tienes ahora no es tu* **ʾīsh**» (*Juan* 4:18).
 

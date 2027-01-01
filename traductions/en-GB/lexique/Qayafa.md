@@ -26,7 +26,7 @@ A council meets, worried about what [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is doing 
 
 *John* at once adds a comment, and it is this comment that makes Qayafa a special case: ==he did not say it of himself==. Being **kohén gādōl** that year, he announced that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] was going to die for the nation (*John* 11:51). The text ties the word to the charge, not to the man. “*That year*” cannot mean a term of one year, since he stayed in charge much longer: it is the year the story is speaking of.
 
-It is in his courtyard that the leading **kohănīm** and the elders gather (*Matthew* 26:3), and it is to him that [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] sends [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], his hands bound (*John* 18:24). And in the *Gəvūřōth ha-Nəvīʾīm*, he is still among those who question [[Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Acts of the Apostles* 4:6).
+It is in his courtyard that the chief **kohănīm** and the elders gather (*Matthew* 26:3), and it is to him that [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] sends [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], his hands bound (*John* 18:24). And in the *Gəvūřōth ha-Nəvīʾīm*, he is still among those who question [[Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Acts of the Apostles* 4:6).
 
 ## See also
 

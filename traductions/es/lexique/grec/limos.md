@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Un hijo lo ha gastado todo lejos de su casa. «*Hubo un fuerte* limos *en aquel país, y él también empezó a pasar necesidad*» (*Lucas* 15:14). Tres versículos más adelante, se dice: «*y yo, aquí, me muero de* limō» (*Lucas* 15:17).
+[[Le-fils-qui-part-au-loin|Un hijo]] lo ha gastado todo lejos de su casa. «*Hubo un fuerte* limos *en aquel país, y él también empezó a pasar necesidad*» (*Lucas* 15:14). Tres versículos más adelante, se dice: «*y yo, aquí, me muero de* limō» (*Lucas* 15:17).
 
 En español, el hambre es la del vientre y puede ser también la de un país, aunque a esta la llamamos a veces hambruna. ==El griego tiene una sola palabra==: (*limos* / λιμός) es la falta de pan, en un país o en un vientre.
 

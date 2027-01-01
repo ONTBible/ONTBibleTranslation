@@ -23,7 +23,7 @@ Als der Bereich, in den die Toten hinabsteigen, auf Griechisch einen Namen brauc
 
 Man steigt hinab. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu [[Kefar-Naḥum|Kəfař-Naḥūm]]: „*Bis zum* hadou *wirst du hinabsteigen*“ (*Matthäus* 11:23), weit weg vom **shāmayim**, am anderen Ende. Er hat Tore (*Matthäus* 16:18) und Schlüssel, und die hält der, der tot war und lebt (*Offenbarung* 1:18).
 
-Eine Erzählung zeigt dort einen Reichen in Qualen, der [[ʾAvraham|ʾAvřāhām]] von weitem sieht (*Lukas* 16:23). In der *Offenbarung* wird er fast wieder zu einer Gestalt: Er folgt dem Tod (6:8), gibt seine Toten heraus und wird dann mit ihm in den Feuersee geworfen (20:13-14).
+Eine Erzählung zeigt dort [[Le-riche-a-la-porte-d-ʾElʿazar|einen Reichen]] in Qualen, der [[ʾAvraham|ʾAvřāhām]] von weitem sieht (*Lukas* 16:23). In der *Offenbarung* wird er fast wieder zu einer Gestalt: Er folgt [[Le-cavalier-au-cheval-verdatre|dem Tod]] (6:8), gibt seine Toten heraus und wird dann mit ihm in den Feuersee geworfen (20:13-14).
 
 ## Woher wir das wissen
 

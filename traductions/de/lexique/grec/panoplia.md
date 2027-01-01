@@ -8,7 +8,7 @@
 
 Ein Schild, ein Helm, ein Brustpanzer, Beinschienen, ein Schwert, eine Lanze: Die ganze Ausrüstung des griechischen Fußsoldaten heißt (*panoplia* / πανοπλία). Das Wort fügt *pas*, „ganz“, und *hoplon*, „die Waffe“, zusammen. Das Französische hat daraus „panoplie“ gemacht, doch das kann auch bloß eine Sammlung sein. ==Die *panoplia* trägt man am Körper, und nichts fehlt daran.==
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt von einem starken, bewaffneten Mann, der seinen Hof bewacht. Ein Stärkerer kommt, besiegt ihn, „*nimmt ihm seine* panoplian *weg, auf die er sich verlassen hatte*“, und verteilt die Beute (*Lukas* 11:22).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt von [[L-homme-fort-que-l-on-lie|einem starken, bewaffneten Mann]], der seinen Hof bewacht. Ein Stärkerer kommt, besiegt ihn, „*nimmt ihm seine* panoplian *weg, auf die er sich verlassen hatte*“, und verteilt die Beute (*Lukas* 11:22).
 
 Der Brief an die Epheser sagt zweimal, man solle „*die* panoplian“ von **ʾĔlohīm** nehmen (*Epheser* 6:11 und 6:13). Dann zählt er die Stücke auf: Gürtel, Brustpanzer, Schuhe, Schild, Helm, Schwert. Die Lanze steht nicht auf der Liste. Und wozu das alles dient, sagt ein einfaches Verb, das wiederkehrt: stehen bleiben.
 

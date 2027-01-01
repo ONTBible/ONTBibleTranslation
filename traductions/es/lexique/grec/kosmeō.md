@@ -16,7 +16,7 @@ Es ese primer sentido cuando las muchachas se levantan en plena noche: «ekosmē
 
 ### Adornar
 
-Del orden, el verbo pasa al adorno. Se adornan las tumbas de los **tsaddīqīm** (*Mateo* 23:29). El Templo está adornado con hermosas piedras y ofrendas (*Lucas* 21:5). La ciudad nueva baja del **shāmayim**, «*preparada como una esposa* kekosmēmenēn *para su* **ʾīsh**» (*Apocalipsis* 21:2).
+Del orden, el verbo pasa al adorno. Se adornan las tumbas de los **tsaddīqīm** (*Mateo* 23:29). El Templo está adornado con hermosas piedras y ofrendas (*Lucas* 21:5). [[L-epouse-de-l-agneau|La ciudad nueva]] baja del **shāmayim**, «*preparada como una esposa* kekosmēmenēn *para su* **ʾīsh**» (*Apocalipsis* 21:2).
 
 ### Adornar de otra manera
 

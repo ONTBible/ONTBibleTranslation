@@ -20,7 +20,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, the word is almost
 
 ### A whole day
 
-In a parable, the master of a vineyard goes out “*at the same time as* prōi” to hire workers (*Matthew* 20:1). In [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] speaks to his visitors about the reign of **ʾĔlohīm** “*from* prōi *until evening*” (*Acts of the Apostles* 28:23).
+In a parable, [[Le-maitre-de-la-vigne-aux-ouvriers|the master of a vineyard]] goes out “*at the same time as* prōi” to hire workers (*Matthew* 20:1). In [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] speaks to his visitors about the reign of **ʾĔlohīm** “*from* prōi *until evening*” (*Acts of the Apostles* 28:23).
 
 ## How we know this
 

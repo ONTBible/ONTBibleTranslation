@@ -10,7 +10,7 @@
 
 To chew: that is the plain meaning of (*masaomai* / μασάομαι). The word is an everyday one: you find it in the comic playwright Aristophanes, not in tragedy.
 
-It appears only once here. A bowl is poured out on the throne of the beast, its reign falls into darkness, “*and they* emasōnto *their tongues in pain*” (*Revelation* 16:10). The form of the verb says that it went on and on. The next verse adds that they insult the **ʾĔlohīm** of the **shāmayim**, and that they do not turn away from their works.
+It appears only once here. A bowl is poured out on the throne of [[Le-huitieme-roi-de-la-vision|the beast]], its reign falls into darkness, “*and they* emasōnto *their tongues in pain*” (*Revelation* 16:10). The form of the verb says that it went on and on. The next verse adds that they insult the **ʾĔlohīm** of the **shāmayim**, and that they do not turn away from their works.
 
 ## How we know this
 

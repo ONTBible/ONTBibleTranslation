@@ -11,7 +11,7 @@
 
 ### El que tiende la mano
 
-Un hombre cubierto de llagas está tendido ante el portal de un rico. Se llama [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]], y el relato lo presenta así: «*un* ptōkhos» (*Lucas* 16:20). El (*ptōkhos* / πτωχός) es el mendigo. Abbott-Smith relaciona la palabra con un verbo que significa acurrucarse, hacerse pequeño.
+Un hombre cubierto de llagas está tendido ante el portal de [[Le-riche-a-la-porte-d-ʾElʿazar|un rico]]. Se llama [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]], y el relato lo presenta así: «*un* ptōkhos» (*Lucas* 16:20). El (*ptōkhos* / πτωχός) es el mendigo. Abbott-Smith relaciona la palabra con un verbo que significa acurrucarse, hacerse pequeño.
 
 El griego tiene otra palabra, *penēs*, para el que trabaja y vive con poco. ==El *ptōkhos*, en cambio, depende de lo que le dan.== En nuestros textos, la palabra se amplía a todos los que carecen de algo.
 

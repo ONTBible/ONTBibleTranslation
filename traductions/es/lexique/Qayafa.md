@@ -26,7 +26,7 @@ Un consejo se reúne, inquieto por lo que hace [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]
 
 *Juan* añade enseguida un comentario, y es ese comentario el que hace de Qayafa un caso: ==no lo dijo por sí mismo==. Siendo **kohén gādōl** aquel año, anunció que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] iba a morir por la nación (*Juan* 11:51). El texto une la palabra al cargo, no al hombre. «*Aquel año*» no puede significar un mandato de un año, puesto que permaneció en el cargo mucho más tiempo: es el año del que habla el relato.
 
-Es en su patio donde los grandes **kohănīm** y los ancianos se reúnen (*Mateo* 26:3), y es a él a quien [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] envía a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], con las manos atadas (*Juan* 18:24). Y en las *Gəvūřōth ha-Nəvīʾīm*, está todavía entre los que interrogan a [[Kéfāʾ]] y a [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Hechos de los Apóstoles* 4:6).
+Es en su patio donde los jefes de los **kohănīm** y los ancianos se reúnen (*Mateo* 26:3), y es a él a quien [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] envía a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], con las manos atadas (*Juan* 18:24). Y en las *Gəvūřōth ha-Nəvīʾīm*, está todavía entre los que interrogan a [[Kéfāʾ]] y a [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Hechos de los Apóstoles* 4:6).
 
 ## Ver también
 

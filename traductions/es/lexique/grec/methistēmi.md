@@ -11,7 +11,7 @@
 
 Una montaña cambia de lugar. Es la imagen que toma [[Shaʾul-de-Tarsos|Shāʾūl]]: «*si tengo toda la confianza, hasta* methistanai *montañas, pero no tengo amor, no soy nada*» (*1 Corintios* 13:2). El verbo (*methistēmi* / μεθίστημι) quiere decir «hacer estar en otra parte» lo que estaba aquí.
 
-Se usa para un hombre al que se retira de su cargo. Un administrador prepara el día en que será *metastathō*, despedido (*Lucas* 16:4). **ʾĔlohīm** retira igualmente a [[Shaʾul-fils-de-Qish|Shāʾūl hijo de Qīsh]] para establecer a [[Dawid|Dāwid]] (*Hechos de los Apóstoles* 13:22). ¿Es el trono lo que le quita, o la vida? El griego permite las dos cosas.
+Se usa para un hombre al que se retira de su cargo. [[L-intendant-habile|Un administrador]] prepara el día en que será *metastathō*, despedido (*Lucas* 16:4). **ʾĔlohīm** retira igualmente a [[Shaʾul-fils-de-Qish|Shāʾūl hijo de Qīsh]] para establecer a [[Dawid|Dāwid]] (*Hechos de los Apóstoles* 13:22). ¿Es el trono lo que le quita, o la vida? El griego permite las dos cosas.
 
 En [[Efesos]], un artesano se queja de que [[Shaʾul-de-Tarsos|Shāʾūl]], con sus palabras, «metestēsen *a una multitud considerable*» (*Hechos de los Apóstoles* 19:26). Aquí lo que se mueve son las mentes.
 

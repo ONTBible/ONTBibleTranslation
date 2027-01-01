@@ -12,7 +12,7 @@
 
 Das Griechische kann „mein“ auf zwei Arten sagen. Die leichtere ist *mou*, „von mir“, ein kleines Wort, das man neben das Nomen stellt. Die andere ist (*emos* / ἐμός), ein Adjektiv: Es richtet sich nach dem, was man besitzt, und es hat mehr Gewicht. Unser „mein“ macht diesen Unterschied nicht. Manchmal muss man „das Meine“ sagen oder „es gehört mir“.
 
-Man hört es an der Wortstellung. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] vergleicht sich mit dem Freund des Bräutigams, der sich freut, dessen Stimme zu hören: „*Diese Freude*, *die* emē, *ist also erfüllt*“ (*Johannes* 3:29). Wörtlich sagt das Griechische: die Freude, die meine.
+Man hört es an der Wortstellung. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] vergleicht sich mit [[L-ami-de-l-epoux|dem Freund des Bräutigams]], der sich freut, dessen Stimme zu hören: „*Diese Freude*, *die* emē, *ist also erfüllt*“ (*Johannes* 3:29). Wörtlich sagt das Griechische: die Freude, die meine.
 
 ### Das Wort bei *Johannes*
 
@@ -22,7 +22,7 @@ Weiter hinten wendet er sich an den Vater: „*Alles, was* ema *ist, ist dein, u
 
 ### Ohne Nomen daneben
 
-Allein, mit dem Artikel, bezeichnet das Wort das, was man besitzt. In einem Gleichnis sagt ein Vater zu seinem ältesten Sohn: „*Alles, was* ema *ist, ist dein*“ (*Lukas* 15:31). Es kann auch Lebewesen meinen. Der Hirte sagt von seinen Schafen: „*Ich kenne die* ema, *und die* ema *kennen mich*“ (*Johannes* 10:14).
+Allein, mit dem Artikel, bezeichnet das Wort das, was man besitzt. In einem Gleichnis sagt [[Le-pere-des-deux-fils|ein Vater]] zu [[Le-fils-aine-qui-ne-veut-pas-entrer|seinem ältesten Sohn]]: „*Alles, was* ema *ist, ist dein*“ (*Lukas* 15:31). Es kann auch Lebewesen meinen. Der Hirte sagt von seinen Schafen: „*Ich kenne die* ema, *und die* ema *kennen mich*“ (*Johannes* 10:14).
 
 ### Von mir oder an mich
 

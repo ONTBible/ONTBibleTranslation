@@ -14,7 +14,7 @@ El (*trakhēlos* / τράχηλος) es el cuello entero, con la garganta. De é
 
 Tres versículos le atan una piedra de molino. A quien haga caer a uno de estos pequeños, más le valdría «*que le colgaran del* trakhēlon *una piedra de molino de asno*» (*Mateo* 18:6). [[Kefaʾ|Kéfāʾ]] no quiere que se ponga sobre el de los discípulos un yugo que «*ni nuestros padres ni nosotros*» hemos podido llevar (*Hechos de los Apóstoles* 15:10). [[Priskilla|Priska]] y [[Akulas]], en cambio, arriesgaron el suyo por [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romanos* 16:4).
 
-El padre que ve volver a su hijo «*corrió, se le echó al* trakhēlon *y lo besó*» (*Lucas* 15:20). [[ʿEsaw|ʿÉsāw]] había hecho esos mismos gestos con su hermano [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: corre, se le echa al cuello y lo besa (*Génesis* 33:4).
+[[Le-pere-des-deux-fils|El padre]] que ve volver a [[Le-fils-qui-part-au-loin|su hijo]] «*corrió, se le echó al* trakhēlon *y lo besó*» (*Lucas* 15:20). [[ʿEsaw|ʿÉsāw]] había hecho esos mismos gestos con su hermano [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: corre, se le echa al cuello y lo besa (*Génesis* 33:4).
 
 El hebreo dice allí (*tsawwāʾř* / צַוָּאר | *trakhēlos* / τράχηλος). En la Septuaginta, la traducción griega de la Biblia hebrea, es el caso de 19 usos de 31. Otros ocho traducen *ʿořèf*, el cuello que uno pone rígido (*Deuteronomio* 10:16).
 

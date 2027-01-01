@@ -25,7 +25,7 @@ Folgt darauf ein kleines Wort, das alles weiter macht, *an* oder *ean*, dann wir
 
 Das Hebräische sagt einen Ort oft in zwei Schritten: (*ʾăshèř* / אֲשֶׁר), das einfache Bindewort, und dann *shām*, „dort“. So spricht *Genesis* 13:3 von dem **māqōm**, an dem [[ʾAvraham|ʾAvřām]] gelagert hatte, wörtlich: „*dass sein Zelt dort war*“. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bietet nur sechs verglichene Stellen für *hopou*, aber fünf davon entsprechen diesem *ʾăshèř*.
 
-Die *Offenbarung* behält die ganze Wendung bei, obwohl sie im Griechischen fremd klingt: Die Frau flieht in die Wüste, „hopou *sie dort einen vorbereiteten Ort hat*“ (*Offenbarung* 12:6).
+Die *Offenbarung* behält die ganze Wendung bei, obwohl sie im Griechischen fremd klingt: [[La-femme-vetue-du-soleil|Die Frau]] flieht in die Wüste, „hopou *sie dort einen vorbereiteten Ort hat*“ (*Offenbarung* 12:6).
 
 ### Ein Ort, der keiner ist
 

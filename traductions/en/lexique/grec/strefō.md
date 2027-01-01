@@ -19,7 +19,7 @@ Most often, someone turns around. In *Luke*, all seven uses describe this same g
 
 ### To change
 
-What turns can become something else. The Septuagint, the Greek translation of the Hebrew Bible, takes *strefō* nine times out of sixteen for (*hāfakh* / הָפַךְ | *strefō* / στρέφω), “to overturn”. This is the Hebrew verb for the water of the river changed into blood (*Exodus* 7:17). *Revelation* takes up the image for two witnesses, who have power over the waters “*to* change *them into blood*” (*Revelation* 11:6).
+What turns can become something else. The Septuagint, the Greek translation of the Hebrew Bible, takes *strefō* nine times out of sixteen for (*hāfakh* / הָפַךְ | *strefō* / στρέφω), “to overturn”. This is the Hebrew verb for the water of the river changed into blood (*Exodus* 7:17). *Revelation* takes up the image for [[Les-deux-temoins-de-la-vision|two witnesses]], who have power over the waters “*to* change *them into blood*” (*Revelation* 11:6).
 
 People can also turn around inside. The fathers, in the wilderness, “turned back *in their* **lév** *to* [[Mitsrayim|Mitsřayim]]” (*Acts of the Apostles* 7:39). And [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to the disciples: “*if you do not* turn around *and become like little children, you will not enter the reign of the* **shāmayim**” (*Matthew* 18:3).
 

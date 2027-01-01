@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Beim Worfeln wirft man das gedroschene Korn in die Luft, und es fliegt auseinander. Das ist eine der Bewegungen dieses Verbs (*diaskorpizō* / διασκορπίζω). Ein Sklave sagt zu seinem Herrn: Du sammelst ein, „*wo du nicht* dieskorpisas“ (*Matthäus* 25:24). Auch ein Vermögen kann man zerstreuen: Der jüngere Sohn, weit weg von zu Hause, „dieskorpisen *seinen Besitz*“ (*Lukas* 15:13).
+Beim Worfeln wirft man das gedroschene Korn in die Luft, und es fliegt auseinander. Das ist eine der Bewegungen dieses Verbs (*diaskorpizō* / διασκορπίζω). [[Le-serviteur-qui-enterre-son-talent|Ein Sklave]] sagt zu [[Le-maitre-des-talents|seinem Herrn]]: Du sammelst ein, „*wo du nicht* dieskorpisas“ (*Matthäus* 25:24). Auch ein Vermögen kann man zerstreuen: [[Le-fils-qui-part-au-loin|Der jüngere Sohn]], weit weg von zu Hause, „dieskorpisen *seinen Besitz*“ (*Lukas* 15:13).
 
 ### Die Herde
 

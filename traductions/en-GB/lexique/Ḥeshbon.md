@@ -26,7 +26,7 @@ Then it becomes a city of [[Moʾav|Mōʾāv]] again. [[Yeshaʿyahu|YəshaʿYāh�
 
 ## The pools
 
-A man in love thinks of it: “*Your eyes are pools at Ḥèshbōn, near the gate of [[Bat-Rabbim|Bath-Řabbīm]]*” (*Song of Songs* 7:5 (7:4)). Still water, at the edge of the plateau.
+[[Le-bien-aime-du-Cantique|A man in love]] thinks of it: “*Your eyes are pools at Ḥèshbōn, near the gate of [[Bat-Rabbim|Bath-Řabbīm]]*” (*Song of Songs* 7:5 (7:4)). Still water, at the edge of the plateau.
 
 ## Where it is found
 

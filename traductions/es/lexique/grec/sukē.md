@@ -15,7 +15,7 @@ La higuera es la (*sukē* / συκῆ), y el higo es el *sukon*. El griego tiene
 
 ### Se buscan frutos en ella
 
-Un hombre tenía una *sukē* plantada en su viña. «*Vino a buscar fruto en ella y no lo encontró*» (*Lucas* 13:6). Así lleva ya tres años, y quiere cortarla. El viñador pide un año más, para cavar alrededor y echarle estiércol.
+[[Le-proprietaire-du-figuier|Un hombre]] tenía una *sukē* plantada en su viña. «*Vino a buscar fruto en ella y no lo encontró*» (*Lucas* 13:6). Así lleva ya tres años, y quiere cortarla. [[Le-vigneron-du-figuier|El viñador]] pide un año más, para cavar alrededor y echarle estiércol.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tiene hambre y ve de lejos una *sukē* con hojas. No encuentra en ella nada más, «*porque no era el tiempo de los higos*» (*Marcos* 11:13). La maldice. Una mañana, al volver a pasar, la encuentran seca desde las raíces (*Marcos* 11:20).
 

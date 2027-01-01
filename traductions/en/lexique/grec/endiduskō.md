@@ -11,7 +11,7 @@
 
 Two men, in these texts, are dressed with this verb, and both wear purple. (*endiduskō* / ἐνδιδύσκω) means to put a garment on someone, or to put it on yourself. It is a lengthened form of *enduō*, the everyday verb.
 
-The first is the rich man of the parable. He “enedidusketo *in purple and fine linen, feasting every day in splendor*” (*Luke* 16:19). The form of the verb says that it is a habit, and that he dresses himself.
+The first is [[Le-riche-a-la-porte-d-ʾElʿazar|the rich man of the parable]]. He “enedidusketo *in purple and fine linen, feasting every day in splendor*” (*Luke* 16:19). The form of the verb says that it is a habit, and that he dresses himself.
 
 The second is given it in mockery. The soldiers have [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in their hands: “*They* endiduskousin *him in purple and put around him a crown of thorns that they have braided*” (*Mark* 15:17). Then they take the purple off him, and put his own clothes back on him (*Mark* 15:20). There, the text uses the simple verb.
 

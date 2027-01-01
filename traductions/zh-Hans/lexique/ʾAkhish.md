@@ -36,7 +36,7 @@
 
 ## Shimʿī（席姆依¯）的两个奴仆
 
-[[Shelomoh|Shəlomoh]]（舍罗摩°）刚作王的时候，这个名字又出现了。有个人叫 [[Shimʿi-fils-de-Geraʾ|Shimʿī]]（席姆依¯），他的两个奴仆逃到 [[Gat|Gath]]（加思），投奔“[[Maʿokh|Maʿăkhāh]]（玛亚˘桦¯°）的儿子 ʾĀkhīsh（阿¯辉¯什）”（*列王纪上* 2:39）。[[Shimʿi-fils-de-Geraʾ|Shimʿī]]（席姆依¯）去把他们找回来。他曾起誓不离开 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），这一趟就要了他的命。
+[[Shelomoh|Shəlomoh]]（舍罗摩°）刚作王的时候，这个名字又出现了。有个人叫 [[Shimʿi-fils-de-Geraʾ|Shimʿī]]（席姆依¯），他的[[Les-deux-esclaves-de-Shimʿi|两个奴仆]]逃到 [[Gat|Gath]]（加思），投奔“[[Maʿokh|Maʿăkhāh]]（玛亚˘桦¯°）的儿子 ʾĀkhīsh（阿¯辉¯什）”（*列王纪上* 2:39）。[[Shimʿi-fils-de-Geraʾ|Shimʿī]]（席姆依¯）去把他们找回来。他曾起誓不离开 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），这一趟就要了他的命。
 
 [[Dawid|Dāwid]]（达¯威德）遇见的 ʾĀkhīsh（阿¯辉¯什），是“[[Maʿokh|Māʿōkh]]（玛¯俄¯赫）的儿子”。两个父亲的名字很像，而两段故事之间，隔着 [[Dawid|Dāwid]]（达¯威德）作王的全部年月。也许是同一个人，已经老了；也许是另一位同名的 **mèlèkh**（麦列赫）。文本不下定论。
 

@@ -11,7 +11,7 @@
 
 A “little horn”: (*keration* / κεράτιον) is the diminutive of *keras*. In the plural, it is the fruit of the carob tree, a pod. The word also named a very small weight, and Liddell, Scott and Jones then translate it as “carat”.
 
-In a parable, a son has spent everything he had, and a famine comes. He is sent out to look after pigs: “*he longed to fill his belly with the* keratiōn *that the pigs were eating, and no one gave him any*” (*Luke* 15:16). At his father's house, he says next, the hired men have more than enough bread.
+In a parable, [[Le-fils-qui-part-au-loin|a son]] has spent everything he had, and a famine comes. He is sent out to look after pigs: “*he longed to fill his belly with the* keratiōn *that the pigs were eating, and no one gave him any*” (*Luke* 15:16). At his father's house, he says next, the hired men have more than enough bread.
 
 ## How we know this
 

@@ -11,7 +11,7 @@
 
 „Nimmt alles auf“: Das besagt der Name der griechischen Herberge, (*pandokheion* / πανδοχεῖον), von *pas*, „alles“, und *dekhomai*, „aufnehmen“. Das Haus nimmt jeden auf, der auf der Straße daherkommt.
 
-In der Geschichte, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt, ist ein Mann ausgeraubt und halb tot liegen gelassen worden. Ein Reisender aus [[Shomron|Shoməřōn]] verbindet seine Wunden: „*Er hob ihn auf sein eigenes Reittier, brachte ihn in ein* pandokheion *und sorgte für ihn*“ (*Lukas* 10:34). Die beiden, die vor ihm vorbeigekommen waren, waren weitergegangen.
+In der Geschichte, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erzählt, ist [[L-homme-blesse-sur-la-route-de-Yeriḥo|ein Mann]] ausgeraubt und halb tot liegen gelassen worden. [[Le-Samaritain-qui-s-arrete|Ein Reisender]] aus [[Shomron|Shoməřōn]] verbindet seine Wunden: „*Er hob ihn auf sein eigenes Reittier, brachte ihn in ein* pandokheion *und sorgte für ihn*“ (*Lukas* 10:34). Die beiden, die vor ihm vorbeigekommen waren, waren weitergegangen.
 
 ## Woher wir das wissen
 

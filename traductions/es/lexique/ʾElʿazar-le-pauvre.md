@@ -24,7 +24,7 @@ Desde el **Shəʾōl** — el griego dice *hadēs*, la palabra con la que la Sep
 
 ## Lo que el relato hace con el nombre
 
-==De todos los personajes que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] inventa en sus parábolas, solo él lleva un nombre.== También se nombra a [[ʾAvraham|ʾAvřāhām]], pero los oyentes ya lo conocían. El rico no lo tiene: el texto lo llama solo *plousios*, el rico. El pobre tiene el suyo, y es ese — ==**ʾÉl** ha socorrido==. No dice una palabra en todo el relato. El relato no comenta su nombre: lo da, y solo se lo da a él.
+==De todos los personajes que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] inventa en sus parábolas, solo él lleva un nombre.== También se nombra a [[ʾAvraham|ʾAvřāhām]], pero los oyentes ya lo conocían. [[Le-riche-a-la-porte-d-ʾElʿazar|El rico]] no lo tiene en la mayoría de los manuscritos: el texto lo llama solo *plousios*, el rico. El pobre tiene el suyo, y es ese — ==**ʾÉl** ha socorrido==. No dice una palabra en todo el relato. El relato no comenta su nombre: lo da, y solo se lo da a él.
 
 ## En griego
 

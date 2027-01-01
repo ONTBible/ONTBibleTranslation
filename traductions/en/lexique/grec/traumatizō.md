@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A master sends for his share of the fruit of the vineyard. The first slave is beaten. The second is beaten and humiliated. The third, the vine growers wound and throw out. This is where (*traumatizō* / τραυματίζω) appears: “*but they*, traumatisantes *this one too, threw him out*” (*Luke* 20:12). From one to the next, the harm done to the body gets worse.
+[[Le-maitre-de-la-vigne-louee|A master]] sends for his share of the fruit of the vineyard. [[Le-premier-serviteur-envoye-aux-vignerons|The first slave]] is beaten. [[Le-deuxieme-serviteur-envoye-aux-vignerons|The second]] is beaten and humiliated. [[Le-troisieme-serviteur-envoye-aux-vignerons|The third]], the vine growers wound and throw out. This is where (*traumatizō* / τραυματίζω) appears: “*but they*, traumatisantes *this one too, threw him out*” (*Luke* 20:12). From one to the next, the harm done to the body gets worse.
 
 The verb is made from *trauma*, the wound: it means opening one. It comes back only once elsewhere, at the end of a brawl. The seven sons of [[Skeuas]] have tried to drive out an evil **řūaḥ** in the name of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The man it is in leaps on them and overpowers them, “*so that they fled from that house naked and* tetraumatismenous” (*Acts of the Apostles* 19:16).
 

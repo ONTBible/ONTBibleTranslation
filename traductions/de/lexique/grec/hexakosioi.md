@@ -11,7 +11,7 @@
 
 (*hexakosioi* / ἑξακόσιοι) heißt sechshundert, aus *hex*, „sechs“, und einem Wort, das von *hekaton* kommt, „hundert“. Es steht hier nur zweimal, in der *Offenbarung*.
 
-Beim ersten Mal ist es die Zahl des Tieres: „hexakosioi *sechsundsechzig*“ (*Offenbarung* 13:18). Der Text fordert den, der Verstand hat, auf, sie auszurechnen, „*denn es ist die Zahl eines Menschen*“. Man kann das so verstehen: die Zahl eines bestimmten Menschen, oder eine Zahl nach menschlichem Maß. ==Die Lösung verrät der Vers nicht.==
+Beim ersten Mal ist es die Zahl [[Le-huitieme-roi-de-la-vision|des Tieres]]: „hexakosioi *sechsundsechzig*“ (*Offenbarung* 13:18). Der Text fordert den, der Verstand hat, auf, sie auszurechnen, „*denn es ist die Zahl eines Menschen*“. Man kann das so verstehen: die Zahl eines bestimmten Menschen, oder eine Zahl nach menschlichem Maß. ==Die Lösung verrät der Vers nicht.==
 
 Beim zweiten Mal ist es eine Entfernung. Aus der Kelter, die vor der Stadt getreten wird, fließt Blut, „*bis an die Zäume der Pferde, tausend* hexakosiōn *Stadien weit*“ (*Offenbarung* 14:20).
 

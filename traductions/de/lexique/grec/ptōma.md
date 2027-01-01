@@ -10,7 +10,7 @@ Was gefallen ist. Der (*ptōma* / πτῶμα) kommt vom Verb *piptō*, „falle
 
 Die Jünger von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] kommen seinen holen, nachdem man ihm den Kopf abgeschlagen hat. Sie „*trugen seinen* ptōma *fort und legten ihn in ein Grab*“ (*Markus* 6:29).
 
-Die *Offenbarung* zeigt das Umgekehrte. Zwei Zeugen werden in der großen Stadt getötet, und die Zuschauer „*lassen nicht zu, dass man ihre* ptōmata *in ein Grab legt*“ (*Offenbarung* 11:9).
+Die *Offenbarung* zeigt das Umgekehrte. [[Les-deux-temoins-de-la-vision|Zwei Zeugen]] werden in der großen Stadt getötet, und die Zuschauer „*lassen nicht zu, dass man ihre* ptōmata *in ein Grab legt*“ (*Offenbarung* 11:9).
 
 Ein Satz von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] klingt wie ein Sprichwort: „*Wo auch immer der* ptōma *ist, dort werden sich die Adler sammeln*“ (*Matthäus* 24:28).
 

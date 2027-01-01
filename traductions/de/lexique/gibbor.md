@@ -24,7 +24,7 @@ Nach den Wassern „*begann* [[Nimrod|Nimřod]], *ein* **gibbōř** *auf der Erd
 
 ## Aber auch der verheißene König, und YHWH selbst
 
-Schlecht ist das Wort deshalb nicht. [[Boʿaz]], der aufrechte Mann, der Ruth aus der Not helfen wird, ist ein „*ʾīsh **gibbōř** ḥayil*“, ein Mann von Gewicht in seiner Stadt (Rut 2:1).
+Schlecht ist das Wort deshalb nicht. [[Boʿaz]], der aufrechte Mann, der Ruth aus der Not helfen wird, ist ein „**ʾīsh** **gibbōř** **ḥayil**“, ein Mann von Gewicht in seiner Stadt (Rut 2:1).
 
 Das verheißene Kind bei Jesaja bekommt mehrere Namen, und einer davon ist ==*ʾÉl gibbōř*==, „mächtiger **ʾÉl**“ (Jesaja 9:5 (9:6)). Und **YHWH** heißt „*der große, der* **gibbōř** *und der furchtbare, der niemanden bevorzugt und kein Geschenk annimmt*“ (Deuteronomium 10:17). ==Er braucht seine Kraft, um gerecht zu richten.== Gleich im nächsten Vers stehen die Waise, die Witwe und der Fremde.
 

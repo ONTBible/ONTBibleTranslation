@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-«*Él tiene que crecer, y yo, menguar*» (*Juan* 3:30). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] acaba de compararse con el amigo del novio, feliz de oír su voz. El verbo (*elattoō* / ἐλαττόω) significa «hacer menor»: rebajar una cantidad, una fuerza, un rango.
+«*Él tiene que crecer, y yo, menguar*» (*Juan* 3:30). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] acaba de compararse con [[L-ami-de-l-epoux|el amigo del novio]], feliz de oír su voz. El verbo (*elattoō* / ἐλαττόω) significa «hacer menor»: rebajar una cantidad, una fuerza, un rango.
 
 La carta a los Hebreos cita un salmo sobre el hombre: «*Lo* ēlattōsas *un poco, respecto de los* **malʾākhīm**» (*Hebreos* 2:7). El hebreo dice: «*lo hiciste carecer de poco, respecto de* **ʾĔlohīm**» (*Salmos* 8:6 (8:5)), con el verbo *ḥāsar*, «faltar». La carta reconoce a ese hombre en [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], rebajado y luego coronado de **kāvōd** (*Hebreos* 2:9).
 

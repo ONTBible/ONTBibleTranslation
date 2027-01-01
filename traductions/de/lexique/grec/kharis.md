@@ -30,7 +30,7 @@ Man kann sie an einer Tat sehen. Leute aus [[Makedonia]] bitten darum, sich an e
 
 ### Danke sagen
 
-Wer bekommt, gibt etwas zurück, und das Griechische bleibt beim selben Wort: *kharis* ist auch der Dank. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fragt über einen Herrn: „*Hat er etwa* kharin *für den Sklaven, weil der getan hat, was befohlen war?*“ (*Lukas* 17:9).
+Wer bekommt, gibt etwas zurück, und das Griechische bleibt beim selben Wort: *kharis* ist auch der Dank. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fragt über einen Herrn: „*Hat er etwa* kharin *für* [[Le-serviteur-revenu-des-champs|den Sklaven]], *weil der getan hat, was befohlen war?*“ (*Lukas* 17:9).
 
 Mehrere Briefe beginnen so: „Kharis *euch und* **shālōm**“ (*1. Korinther* 1:3). In vielen deutschen Bibeln steht hier „Gnade“. Vom Reiz und vom Dank hört man darin nichts mehr; das griechische Wort hat alle drei Bedeutungen.
 

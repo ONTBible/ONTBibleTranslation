@@ -9,7 +9,7 @@
 
 ## Un verbo de todos los días
 
-*Mātsāʾ* significa «encontrar», «hallar», «dar con». Te encuentras un buey perdido, y la ley no te deja mirar para otro lado: «*así harás con toda cosa que se le haya perdido a tu hermano y que tú hayas encontrado*» (*Deuteronomio* 22:3). Aparecen unas asnas que se buscaban desde hacía tres días (*1 Samuel* 9:20). Una mujer da por fin con «*el que amo*», al cabo de una noche por las calles (*Cantar de los Cantares* 3:4).
+*Mātsāʾ* significa «encontrar», «hallar», «dar con». Te encuentras un buey perdido, y la ley no te deja mirar para otro lado: «*así harás con toda cosa que se le haya perdido a tu hermano y que tú hayas encontrado*» (*Deuteronomio* 22:3). Aparecen unas asnas que se buscaban desde hacía tres días (*1 Samuel* 9:20). Una mujer da por fin con «[[Le-bien-aime-du-Cantique|el que amo]]», al cabo de una noche por las calles (*Cantar de los Cantares* 3:4).
 
 Hasta aquí, hace lo mismo que en español. Lo que vale la pena mirar es ==dónde cae== en el *Génesis*.
 

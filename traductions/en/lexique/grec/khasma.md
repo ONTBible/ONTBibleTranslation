@@ -11,7 +11,7 @@
 
 A lion's jaws wide open, a cleft in the rock: Greek sees the same thing in both, a (*khasma* / χάσμα). The noun comes from a verb that means to yawn, to open wide. The Greeks used it of Tartarus, their underground abyss.
 
-[[ʾAvraham|ʾAvřāhām]] speaks of it in a story told by [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. A rich man who has died, and is in the flame, asks for [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] to come and cool his tongue. This is the answer he hears: “*between us and you, a great* khasma *has been fixed*” (*Luke* 16:26). Those who would like to cross cannot, in either direction.
+[[ʾAvraham|ʾAvřāhām]] speaks of it in a story told by [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Le-riche-a-la-porte-d-ʾElʿazar|A rich man]] who has died, and is in the flame, asks for [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] to come and cool his tongue. This is the answer he hears: “*between us and you, a great* khasma *has been fixed*” (*Luke* 16:26). Those who would like to cross cannot, in either direction.
 
 ## How we know this
 

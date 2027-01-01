@@ -16,7 +16,7 @@ Some **kohănīm** and [[Lewi|Ləwiyyim]] arrive from [[Yerushalayim|Yəřūshā
 
 ### Asking a favor
 
-A guest no longer wants to come to the meal. He has bought a field, he has to go and see it: “*I* erōtō *you, consider me excused*” (*Luke* 14:18). Here he is not asking any question. He is begging to be granted something.
+[[L-invite-qui-a-achete-un-champ|A guest]] no longer wants to come to the meal. He has bought a field, he has to go and see it: “*I* erōtō *you, consider me excused*” (*Luke* 14:18). Here he is not asking any question. He is begging to be granted something.
 
 This second use comes later in Greek. There the verb meets *aiteō*, “to ask in order to get”. English “ask” also joins these two gestures: to ask the time, to ask for help.
 
@@ -24,7 +24,7 @@ This second use comes later in Greek. There the verb meets *aiteō*, “to ask i
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses *erōtaō* for (*shāʾal* / שָׁאַל | *erōtaō* / ἐρωτάω) 45 times out of 46. Now ==*shāʾal* already says both: to question and to request.== So people have wondered whether the second meaning came from Hebrew. Abbott-Smith thinks not: the Greek of that time was getting there by itself.
 
-“*Ask for the* **shālōm** *of* [[Yerushalayim|Yəřūshālayim]]”, says the psalm with *shāʾal* (*Psalms* 122:6). The Septuagint uses *erōtaō* there. You find a similar phrase in the parable of the king who is too weak to fight: he sends messengers and “erōta *what leads to* **shālōm**” (*Luke* 14:32).
+“*Ask for the* **shālōm** *of* [[Yerushalayim|Yəřūshālayim]]”, says the psalm with *shāʾal* (*Psalms* 122:6). The Septuagint uses *erōtaō* there. You find a similar phrase in the parable of the [[Le-roi-qui-compte-ses-soldats|king who is too weak]] to fight: he sends messengers and “erōta *what leads to* **shālōm**” (*Luke* 14:32).
 
 ### When the two verbs cross
 

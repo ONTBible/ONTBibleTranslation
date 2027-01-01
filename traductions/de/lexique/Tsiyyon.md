@@ -26,7 +26,7 @@ Der Text sagt, warum dieser Ort zählt: „**YHWH** *hat Tsiyyōn gewählt, er h
 
 *Psalmen* 48:3 (48:2) nennt Tsiyyōn *yařkəthé tsāfōn*, „*das äußerste Ende des Nordens*“. Aber Tsiyyōn liegt nicht am äußersten Ende des Nordens: Es ist ein Hügel in [[Yehudah|Yəhūdāh]].
 
-In Ugarit, an der Küste Syriens, ist [[Tsafon|Tsāfōn]] der Name eines Berges. Dort hat [[Baʿal]] seinen Sitz. *Jesaja* 14:13 kennt diese Bedeutung: Ein **mèlèkh**, der sich höher setzen will als die Sterne, nennt dort den Berg der Versammlung, „*am äußersten Ende des* tsāfōn“. Es sind die Worte des Psalms.
+In Ugarit, an der Küste Syriens, ist [[Tsafon|Tsāfōn]] der Name eines Berges. Dort hat [[Baʿal]] seinen Sitz. *Jesaja* 14:13 kennt diese Bedeutung: [[Le-roi-de-Bavel-qui-descend-au-Sheʾol|Ein]] **mèlèkh**, der sich höher setzen will als die Sterne, nennt dort den Berg der Versammlung, „*am äußersten Ende des* tsāfōn“. Es sind die Worte des Psalms.
 
 Der Psalm nimmt also ==den Namen des Berges des Nachbargottes== und gibt ihn dem Ort, an dem **YHWH** seinen Sitz hat. Er sagt nichts weiter dazu.
 

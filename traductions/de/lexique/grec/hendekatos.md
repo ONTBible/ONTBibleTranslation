@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Der Arbeitstag geht zu Ende. Der Herr eines Weinbergs geht noch einmal hinaus und findet Männer, die ohne Arbeit herumstehen. Es ist „*gegen die* hendekatēn“ (*Matthäus* 20:6), die elfte Stunde: (*hendekatos* / ἑνδέκατος) bedeutet „elfter“. Das Gleichnis sagt selbst, wie spät es ist: Diese Männer haben nur eine Stunde gearbeitet (*Matthäus* 20:12). Am Abend „*bekamen sie jeder einen Denar*“ (*Matthäus* 20:9), genauso viel wie die vom Morgen.
+Der Arbeitstag geht zu Ende. [[Le-maitre-de-la-vigne-aux-ouvriers|Der Herr eines Weinbergs]] geht noch einmal hinaus und findet Männer, die ohne Arbeit herumstehen. Es ist „*gegen die* hendekatēn“ (*Matthäus* 20:6), die elfte Stunde: (*hendekatos* / ἑνδέκατος) bedeutet „elfter“. Das Gleichnis sagt selbst, wie spät es ist: Diese Männer haben nur eine Stunde gearbeitet (*Matthäus* 20:12). Am Abend „*bekamen sie jeder einen Denar*“ (*Matthäus* 20:9), genauso viel wie die vom Morgen.
 
 Auch das Deutsche kennt die Wendung „in elfter Stunde“: im letzten Augenblick.
 

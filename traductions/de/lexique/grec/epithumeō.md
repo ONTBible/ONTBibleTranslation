@@ -11,7 +11,7 @@
 
 ### Einfach verlangen
 
-Ein Sohn ist weit weggegangen. Jetzt hütet er Schweine, und er hat Hunger: „*Er* epethumei, *sich den Bauch mit den Schoten zu füllen, die die Schweine fraßen, und niemand gab ihm davon*“ (*Lukas* 15:16). Das ist (*epithumeō* / ἐπιθυμέω): etwas unbedingt haben wollen.
+[[Le-fils-qui-part-au-loin|Ein Sohn]] ist weit weggegangen. Jetzt hütet er Schweine, und er hat Hunger: „*Er* epethumei, *sich den Bauch mit den Schoten zu füllen, die die Schweine fraßen, und niemand gab ihm davon*“ (*Lukas* 15:16). Das ist (*epithumeō* / ἐπιθυμέω): etwas unbedingt haben wollen.
 
 Ob das, was man will, gut oder schlecht ist, sagt das Wort nicht. Viele **nəvīʾīm** und **tsaddīqīm** „epethumēsan *zu sehen, was ihr seht*“ (*Matthäus* 13:17). Sogar **malʾākhīm** verlangen danach, sich über das zu beugen, was verkündet wird (*1. Petrus* 1:12).
 

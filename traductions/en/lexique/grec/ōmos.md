@@ -8,7 +8,7 @@
 
 ## What the word says
 
-The shepherd has found his lost animal. “*When he has found it, he puts it on his* ōmous, *full of joy*” (*Luke* 15:5). The (*ōmos* / ὦμος) is the shoulder, with the upper arm.
+[[Le-berger-aux-cent-brebis|The shepherd]] has found his lost animal. “*When he has found it, he puts it on his* ōmous, *full of joy*” (*Luke* 15:5). The (*ōmos* / ὦμος) is the shoulder, with the upper arm.
 
 This is where people carry things. The other use shows it too: scribes and [[Farisaioi|Pəřūshīm]] tie up heavy loads “*and put them on people's* ōmous, *but they themselves are not willing to move them with a finger*” (*Matthew* 23:4).
 

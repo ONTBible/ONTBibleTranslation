@@ -11,7 +11,7 @@
 
 ### Stark, fähig, möglich
 
-Ein König hat zehntausend Mann. Ein anderer König zieht mit zwanzigtausend gegen ihn. Bevor der erste in den Krieg aufbricht, setzt er sich hin und überlegt, ob er (*dunatos* / δυνατός) ist, ihm standzuhalten (*Lukas* 14:31). Das Wort meint die Stärke und die Fähigkeit, etwas Bestimmtes zu tun.
+[[Le-roi-qui-compte-ses-soldats|Ein König]] hat zehntausend Mann. [[L-autre-roi-aux-vingt-mille-hommes|Ein anderer König]] zieht mit zwanzigtausend gegen ihn. Bevor der erste in den Krieg aufbricht, setzt er sich hin und überlegt, ob er (*dunatos* / δυνατός) ist, ihm standzuhalten (*Lukas* 14:31). Das Wort meint die Stärke und die Fähigkeit, etwas Bestimmtes zu tun.
 
 Sagt man es von einer Sache, wechselt es die Seite: Sie ist „möglich“. ==Das Griechische hat ein einziges Wort für den Menschen, der etwas kann, und für das, was sich machen lässt.== „*Für Menschen ist das unmöglich, aber für* **ʾĔlohīm** *ist alles* dunata“ (*Matthäus* 19:26).
 

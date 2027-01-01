@@ -11,7 +11,7 @@
 
 Más afuera que fuera: (*exōteros* / ἐξώτερος) es el comparativo de *exō*, «fuera». Designa lo que está en el exterior con respecto a otra cosa.
 
-*Mateo* es el único que lo usa, tres veces, y siempre para lo mismo: «*las tinieblas* exōteron». Dos veces, a alguien lo echan allí desde un banquete. Muchos vendrán a recostarse a la mesa con [[ʾAvraham|ʾAvřāhām]], mientras que los hijos del reinado «*serán echados fuera, a las tinieblas* exōteron» (*Mateo* 8:12). A un invitado que vino sin traje de bodas lo ponen allí, atado de pies y manos (*Mateo* 22:13). El tercero es un servidor que no le hizo ganar nada a su amo (*Mateo* 25:30).
+*Mateo* es el único que lo usa, tres veces, y siempre para lo mismo: «*las tinieblas* exōteron». Dos veces, a alguien lo echan allí desde un banquete. Muchos vendrán a recostarse a la mesa con [[ʾAvraham|ʾAvřāhām]], mientras que los hijos del reinado «*serán echados fuera, a las tinieblas* exōteron» (*Mateo* 8:12). A [[L-homme-sans-habit-de-noces|un invitado que vino sin traje de bodas]] lo ponen allí, atado de pies y manos (*Mateo* 22:13). El tercero es [[Le-serviteur-qui-enterre-son-talent|un servidor]] que no le hizo ganar nada a [[Le-maitre-des-talents|su amo]] (*Mateo* 25:30).
 
 De ellas, el texto solo dice la oscuridad, el llanto y el rechinar de dientes.
 

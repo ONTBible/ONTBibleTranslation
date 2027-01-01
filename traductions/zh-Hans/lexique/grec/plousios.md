@@ -13,7 +13,7 @@
 
 ### 碰见的人
 
-二十八处用例里，*路加福音* 有十一处。有那个穿紫袍的人（*路加福音* 16:19），有收税人的头目 [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]]（扎克卡伊），“*他是个* plousios（普路西欧斯）”（*路加福音* 19:2）。还有 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的一句警告：“*你们这些* plousioi *有祸了，因为你们的安慰已经到手了*”（*路加福音* 6:24）。
+二十八处用例里，*路加福音* 有十一处。有[[Le-riche-a-la-porte-d-ʾElʿazar|那个穿紫袍的人]]（*路加福音* 16:19），有收税人的头目 [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]]（扎克卡伊），“*他是个* plousios”（*路加福音* 19:2）。还有 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的一句警告：“*你们这些* plousioi *有祸了，因为你们的安慰已经到手了*”（*路加福音* 6:24）。
 
 [[Yosef-de-Harimataia|Harimathaia（哈喱玛撒怡娅）的 Yōséf（约¯塞夫）]] 也是门徒，他也是一个“plousios（普路西欧斯）*的人*”（*马太福音* 27:57）。这个词说的是一种处境。单凭它自己，并不判断好坏。
 

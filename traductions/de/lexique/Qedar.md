@@ -19,7 +19,7 @@ Von dem Mann selbst weiß man sonst nichts. Überall sonst ist Qédāř der Name
 
 ## Schwarze Zelte
 
-Diese Leute leben in dunklen Zelten. Eine junge Frau, von der Sonne gebräunt, beschreibt sich mit ihnen: „*Schwarz bin ich und schön, Töchter von [[Yerushalayim|Yəřūshālayim]], wie die Zelte von Qédāř*“ (*Hoheslied* 1:5).
+Diese Leute leben in dunklen Zelten. [[La-Shulammit|Eine junge Frau]], von der Sonne gebräunt, beschreibt sich mit ihnen: „*Schwarz bin ich und schön, Töchter von [[Yerushalayim|Yəřūshālayim]], wie die Zelte von Qédāř*“ (*Hoheslied* 1:5).
 
 In einem Psalm klagt ein Mann, dass er als Fremder lebt, „*bei den Zelten von Qédāř*“ (*Psalmen* 120:5). Er spreche von **shālōm**, von Frieden, sagt er, und um ihn herum wolle man den Krieg.
 

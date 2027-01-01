@@ -16,7 +16,7 @@ Our word “despot” comes from *despotēs*, with a harshness that the Greek do
 
 ### A man in parables
 
-The word appears twelve times, always in the stories about [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and most often in a comparison. The man goes out at daybreak to hire workers for his vineyard (*Matthew* 20:1). His servants are surprised to find weeds in his field (*Matthew* 13:27). When his guests back out, he sends for the poor and the crippled (*Luke* 14:21).
+The word appears twelve times, always in the stories about [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and most often in a comparison. [[Le-maitre-de-la-vigne-aux-ouvriers|A man]] goes out at daybreak to hire workers for his vineyard (*Matthew* 20:1). In another story, the servants of [[Le-maitre-du-champ-aux-ivraies|a master]] are surprised to find weeds in his field (*Matthew* 13:27). In a third, [[L-homme-au-grand-repas|a man]] sees his guests back out, and he sends for the poor and the crippled (*Luke* 14:21).
 
 ### The door
 

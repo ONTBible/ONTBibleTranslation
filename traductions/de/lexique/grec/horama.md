@@ -17,7 +17,7 @@ Bei „Vision“ denken wir eher an etwas, das nur im Kopf geschieht. Das Griech
 
 ### Ein Mann in der Nacht
 
-Die elf anderen Stellen stehen alle in der *Apostelgeschichte*. In der Nacht steht ein Mann aus [[Makedonia]] vor [[Shaʾul-de-Tarsos|Shāʾūl]] und ruft ihn zu Hilfe. „*Als er* den horama *gesehen hatte, versuchten wir sofort aufzubrechen*“ (*Apostelgeschichte* 16:10).
+Die elf anderen Stellen stehen alle in der *Apostelgeschichte*. In der Nacht steht [[Le-Makedon-vu-en-vision|ein Mann]] aus [[Makedonia]] vor [[Shaʾul-de-Tarsos|Shāʾūl]] und ruft ihn zu Hilfe. „*Als er* den horama *gesehen hatte, versuchten wir sofort aufzubrechen*“ (*Apostelgeschichte* 16:10).
 
 ### Das Hebräische dahinter
 

@@ -13,7 +13,7 @@
 
 ### The metal, the sum, the coin
 
-“*He hid his master's* argurion” (*Matthew* 25:18): here, it is a sum entrusted to a servant. “*I have neither* argurion *nor gold*”, says [[Kefaʾ|Kéfāʾ]] to the lame man (*Acts of the Apostles* 3:6): this time you can hear the metal or the coins. (*argurion* / ἀργύριον) means both, silver and money. In the plural, it means silver coins.
+“*He hid his master's* argurion” (*Matthew* 25:18): here, it is a sum entrusted to [[Le-serviteur-qui-enterre-son-talent|a servant]]. “*I have neither* argurion *nor gold*”, says [[Kefaʾ|Kéfāʾ]] to the lame man (*Acts of the Apostles* 3:6): this time you can hear the metal or the coins. (*argurion* / ἀργύριον) means both, silver and money. In the plural, it means silver coins.
 
 ### The *kèsèf* that is weighed
 

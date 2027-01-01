@@ -14,7 +14,7 @@ In der Septuaginta entspricht sie zwei verwandten Wörtern, bei 24 verglichenen 
 
 An sechs der sieben Stellen steht „Feuer“ dabei. In der Wüste des [[Sinai|Sīnay]] zeigt sich ein **malʾākh** dem [[Mosheh|Moshèh]] „*in der* flogi *des Feuers eines Dornbuschs*“ (*Apostelgeschichte* 7:30). Dreimal beschreibt die *Offenbarung* so einen Blick: „*seine Augen, wie eine* flox *aus Feuer*“ (*Offenbarung* 1:14).
 
-Die einzige *flox* ohne dieses Wort steht in einem Gleichnis. Ein reicher Mann, der gestorben ist, bittet, dass ein in Wasser getauchter Finger ihm die Zunge kühlt, „*denn ich leide in dieser* flogi“ (*Lukas* 16:24).
+Die einzige *flox* ohne dieses Wort steht in einem Gleichnis. [[Le-riche-a-la-porte-d-ʾElʿazar|Ein reicher Mann]], der gestorben ist, bittet, dass ein in Wasser getauchter Finger ihm die Zunge kühlt, „*denn ich leide in dieser* flogi“ (*Lukas* 16:24).
 
 ## Woher wir das wissen
 

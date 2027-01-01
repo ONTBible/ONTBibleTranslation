@@ -11,7 +11,7 @@
 
 Ein Luftzug, ein wenig Wasser, und die Hitze lässt nach. (*katapsukhō* / καταψύχω) heißt kühlen, abkühlen. Die Griechen verwenden es für einen Körper und sogar für einen Schwung, den man nicht erkalten lässt.
 
-In einer Erzählung von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist ein Reicher gestorben und leidet. Von Weitem sieht er [[ʾAvraham|ʾAvřāhām]] und bei ihm [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, den Armen]]. Er bittet, man möge diesen schicken, „*damit er die Spitze seines Fingers ins Wasser taucht und meine Zunge* katapsuxē“ (*Lukas* 16:24).
+In einer Erzählung von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist [[Le-riche-a-la-porte-d-ʾElʿazar|ein Reicher]] gestorben und leidet. Von Weitem sieht er [[ʾAvraham|ʾAvřāhām]] und bei ihm [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, den Armen]]. Er bittet, man möge diesen schicken, „*damit er die Spitze seines Fingers ins Wasser taucht und meine Zunge* katapsuxē“ (*Lukas* 16:24).
 
 ## Woher wir das wissen
 

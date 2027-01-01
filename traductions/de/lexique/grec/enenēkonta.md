@@ -8,7 +8,7 @@
 
 Neunzig heißt (*enenēkonta* / ἐνενήκοντα). Das Wort behält immer dieselbe Form, ganz gleich, wen oder was man zählt. Abschreiber haben es oft mit doppeltem *n* geschrieben.
 
-In diesen Texten steht es nie allein. Alle vier Male folgt *ennea*, „neun“. Ein Mann hat hundert Schafe, und eines hat sich verirrt. „*Wird er nicht die* enenēkonta-*neun auf den Bergen lassen und losgehen, um das verirrte zu suchen?*“ (*Matthäus* 18:12). *Lukas* erzählt dasselbe mit einer Wüste statt der Berge (*Lukas* 15:4).
+In diesen Texten steht es nie allein. Alle vier Male folgt *ennea*, „neun“. [[Le-berger-aux-cent-brebis|Ein Mann]] hat hundert Schafe, und eines hat sich verirrt. „*Wird er nicht die* enenēkonta-*neun auf den Bergen lassen und losgehen, um das verirrte zu suchen?*“ (*Matthäus* 18:12). *Lukas* erzählt dasselbe mit einer Wüste statt der Berge (*Lukas* 15:4).
 
 Die Zahl kehrt wieder, wenn es von den Schafen zu den Menschen geht. Im **shāmayim** wird Freude sein „*über einen Einzigen, der das Ziel verfehlt und zur* metanoia *kommt, mehr als über* enenēkonta-*neun* **tsaddīqīm**, *die keine* metanoia *brauchen*“ (*Lukas* 15:7).
 

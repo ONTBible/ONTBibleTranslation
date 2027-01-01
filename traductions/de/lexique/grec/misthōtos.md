@@ -17,7 +17,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht 
 
 ### Wenn der Wolf kommt
 
-„*Der* misthōtos, *der kein* **řoʿèh** *ist und dem die Schafe nicht gehören, sieht den Wolf kommen, lässt die Schafe im Stich und flieht*“ (*Johannes* 10:12). Der nächste Vers nennt den Grund: Er wird bezahlt, und an den Schafen liegt ihm nichts.
+„*Der* misthōtos, *der kein* **řoʿèh** *ist und dem die Schafe nicht gehören, sieht den Wolf kommen, lässt die Schafe im Stich und flieht*“ (*Johannes* 10:12). Der nächste Vers nennt den Grund: [[Le-mercenaire-qui-fuit-le-loup|Er wird bezahlt]], und an den Schafen liegt ihm nichts.
 
 ## Woher wir das wissen
 

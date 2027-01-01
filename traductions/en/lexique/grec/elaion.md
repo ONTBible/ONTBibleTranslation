@@ -16,7 +16,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, usually has it for (*
 
 ### Burning, healing, welcoming
 
-In a parable, five young women run short of oil, and their lamps go out (*Matthew* 25:8). On the road, a man from [[Shomron|Shoməřōn]] pours “*oil and wine*” on the wounds of an injured man (*Luke* 10:34). The disciples “*anointed many sick people with* elaion *and healed them*” (*Mark* 6:13).
+In a parable, five young women run short of oil, and their lamps go out (*Matthew* 25:8). On the road, [[Le-Samaritain-qui-s-arrete|a man]] from [[Shomron|Shoməřōn]] pours “*oil and wine*” on the wounds of [[L-homme-blesse-sur-la-route-de-Yeriḥo|an injured man]] (*Luke* 10:34). The disciples “*anointed many sick people with* elaion *and healed them*” (*Mark* 6:13).
 
 Oil is also part of a welcome. To the host who has him at his table, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “*With oil you did not anoint my head; but she, with perfume, anointed my feet*” (*Luke* 7:46). The perfume, *muron*, has a different name.
 

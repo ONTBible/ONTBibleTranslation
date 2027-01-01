@@ -8,7 +8,7 @@
 
 ### Hacer un daño injusto
 
-Unos obreros han trabajado todo el día, otros una hora, y todos reciben la misma moneda. Los primeros protestan. El dueño le responde a uno de ellos: «*Compañero, no te hago ninguna injusticia; ¿no te pusiste de acuerdo conmigo en un denario?*» (*Mateo* 20:13).
+Unos obreros han trabajado todo el día, otros una hora, y todos reciben la misma moneda. Los primeros protestan. [[Le-maitre-de-la-vigne-aux-ouvriers|El dueño]] le responde a [[L-ouvrier-qui-murmure|uno de ellos]]: «*Compañero, no te hago ninguna injusticia; ¿no te pusiste de acuerdo conmigo en un denario?*» (*Mateo* 20:13).
 
 Ese «hacer una injusticia» es (*adikeō* / ἀδικέω). La palabra está hecha sobre *dikē*, el derecho, con una *a-* que niega. Su casa es el tribunal, donde dice la infracción. Sirve también para el que hace trampa en el juego.
 

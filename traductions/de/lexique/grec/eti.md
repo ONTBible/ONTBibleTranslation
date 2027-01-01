@@ -8,7 +8,7 @@
 
 ### Was andauert
 
-Ein Sohn kehrt zu seinem Vater zurück. „*Als er* eti *weit weg war, sah ihn sein Vater*“ (*Lukas* 15:20). (*eti* / ἔτι) bedeutet „noch“: Ein Zustand dauert an, während etwas anderes geschieht.
+[[Le-fils-qui-part-au-loin|Ein Sohn]] kehrt zu [[Le-pere-des-deux-fils|seinem Vater]] zurück. „*Als er* eti *weit weg war, sah ihn sein Vater*“ (*Lukas* 15:20). (*eti* / ἔτι) bedeutet „noch“: Ein Zustand dauert an, während etwas anderes geschieht.
 
 Für dieses Zusammentreffen wird das Wort gern gebraucht. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht *eti*, als man einem Vater meldet, dass seine Tochter gestorben ist (*Markus* 5:35). Und [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt: „*Wir gehörten* eti *zu denen, die das Ziel verfehlen, als der Gesalbte für uns starb*“ (*Römer* 5:8).
 
@@ -22,7 +22,7 @@ Kein Buch verwendet dieses Wort so oft wie die Offenbarung: 22 der 93 Stellen st
 
 „Noch“ kann auch zählen. Wenn dein Bruder nicht auf dich hört, nimm „eti *einen oder zwei*“ mit dir (*Matthäus* 18:16). Das heißt „dazu“. Vor „mehr“ verstärkt es: Eure Liebe soll „eti *mehr und mehr*“ überfließen (*Philipper* 1:9).
 
-Es nennt auch, was übrig bleibt. Die Armen der Stadt sind zum Festmahl hereingekommen, und der Knecht meldet: „Eti *ist Platz da*“ (*Lukas* 14:22).
+Es nennt auch, was übrig bleibt. Die Armen der Stadt sind zum Festmahl hereingekommen, und [[Le-serviteur-du-grand-repas|der Knecht]] meldet: „Eti *ist Platz da*“ (*Lukas* 14:22).
 
 ### Das hebräische ʿōd
 

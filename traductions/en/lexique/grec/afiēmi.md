@@ -22,7 +22,7 @@ At the moment of his death, he cries out in a loud voice and “*let the* **řū
 
 ### The debt no longer claimed
 
-A master has a servant who is deep in debt. Moved with pity, he releases him “*and the debt, he* afēken *it for him*” (*Matthew* 18:27). He stops holding it against him. From there comes the meaning that English renders as “forgive”: “Afes *our debts, as we too have let them go for those who owe us*” (*Matthew* 6:12). In the same way, a paralyzed man hears that his **ḥattāʾth** are let go (*Mark* 2:5).
+[[Le-roi-qui-regle-ses-comptes|A master]] has [[Le-serviteur-sans-pitie|a servant]] who is deep in debt. Moved with pity, he releases him “*and the debt, he* afēken *it for him*” (*Matthew* 18:27). He stops holding it against him. From there comes the meaning that English renders as “forgive”: “Afes *our debts, as we too have let them go for those who owe us*” (*Matthew* 6:12). In the same way, a paralyzed man hears that his **ḥattāʾth** are let go (*Mark* 2:5).
 
 “Forgive” makes us think of what a person feels. The Greek verb describes what a person does with what is owed.
 

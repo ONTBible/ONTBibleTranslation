@@ -18,9 +18,9 @@ In the Septuagint, the Greek translation of the Hebrew Bible, *talanton* nearly 
 
 ### A debt and a deposit
 
-The fourteen uses in these books are all in *Matthew*, in two parables. In the first, a servant is brought to a king, “*owing ten thousand* talantōn” (*Matthew* 18:24). The king cancels his debt. The man goes out and seizes by the throat a companion who owes him a hundred denarii.
+The fourteen uses in these books are all in *Matthew*, in two parables. In the first, [[Le-serviteur-sans-pitie|a servant]] is brought to [[Le-roi-qui-regle-ses-comptes|a king]], “*owing ten thousand* talantōn” (*Matthew* 18:24). The king cancels his debt. The man goes out and seizes by the throat [[Le-compagnon-qui-doit-cent-deniers|a companion]] who owes him a hundred denarii.
 
-In the second, a man goes on a journey and entrusts his goods to his servants. “*To one he gave five* talanta, *to another two, to another one, to each according to his own ability*” (*Matthew* 25:15). Our word “talent” comes from this word, but today it means a natural gift. In the sentence, the ability and the *talanta* are ==two separate things==: the one belongs to the servant, the others belong to the master. The third servant says so as he returns the one he was given, which he had hidden in the ground: “*see, you have what is yours*” (25:25).
+In the second, [[Le-maitre-des-talents|a man]] goes on a journey and entrusts his goods to his servants. “*To one he gave five* talanta, *to another two, to another one, to each according to his own ability*” (*Matthew* 25:15). Our word “talent” comes from this word, but today it means a natural gift. In the sentence, the ability and the *talanta* are ==two separate things==: the one belongs to the servant, the others belong to the master. [[Le-serviteur-qui-enterre-son-talent|The third servant]] says so as he returns the one he was given, which he had hidden in the ground: “*see, you have what is yours*” (25:25).
 
 ## How we know this
 

@@ -8,7 +8,7 @@
 
 ## What the word says
 
-A man is going down from [[Yerushalayim|Yəřūshālayim]] to [[Yeriḥo|Yəřīḥō]] “*and he fell among* lēstais”. They strip him, beat him and leave him half dead (*Luke* 10:30). The (*lēstēs* / λῃστής) is the robber. His name comes from an old word for plunder, and Greek gave it to the pirate as well.
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|A man]] is going down from [[Yerushalayim|Yəřūshālayim]] to [[Yeriḥo|Yəřīḥō]] “*and he fell among* lēstais”. They strip him, beat him and leave him half dead (*Luke* 10:30). The (*lēstēs* / λῃστής) is the robber. His name comes from an old word for plunder, and Greek gave it to the pirate as well.
 
 ### Thief or robber
 

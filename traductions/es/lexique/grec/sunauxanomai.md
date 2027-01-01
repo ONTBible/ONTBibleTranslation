@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-El trigo y la cizaña brotan en el mismo campo. Los servidores quisieran arrancar la mala hierba, y el amo se niega: se arrancaría el trigo con ella. «*Dejen que los dos* sunauxanesthai *hasta la siega*» (*Mateo* 13:30).
+El trigo y la cizaña brotan en el mismo campo. Los servidores quisieran arrancar la mala hierba, y [[Le-maitre-du-champ-aux-ivraies|el amo]] se niega: se arrancaría el trigo con ella. «*Dejen que los dos* sunauxanesthai *hasta la siega*» (*Mateo* 13:30).
 
 *Auxanō* significa «hacer crecer»; (*sunauxanomai* / συναυξάνομαι), ==crecer juntos==, al mismo paso. Los griegos lo escriben de la inteligencia que crece con el cuerpo.
 

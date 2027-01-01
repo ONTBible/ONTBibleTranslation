@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Knecht schuldet seinem König „muriōn *Talente*“ (*Matthäus* 18:24). Er verspricht, alles zurückzuzahlen, und der König erlässt ihm die Schuld. Draußen packt er einen Mitknecht an der Kehle, der ihm hundert Denare schuldet (18:28).
+[[Le-serviteur-sans-pitie|Ein Knecht]] schuldet [[Le-roi-qui-regle-ses-comptes|seinem König]] „muriōn *Talente*“ (*Matthäus* 18:24). Er verspricht, alles zurückzuzahlen, und der König erlässt ihm die Schuld. Draußen packt er [[Le-compagnon-qui-doit-cent-deniers|einen Mitknecht]] an der Kehle, der ihm hundert Denare schuldet (18:28).
 
 Im Plural ist (*murioi* / μύριοι) die Zahl zehntausend. Im Singular bedeutet das Adjektiv „unzählig“. Beides liegt nah beieinander: Die Zahl ist rund und sehr groß.
 

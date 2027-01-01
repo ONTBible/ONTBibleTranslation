@@ -10,7 +10,7 @@
 
 ### Der Mann, der mit sich selbst redet
 
-Das Land eines Reichen hat viel eingebracht. „*Und er* dielogizeto *bei sich und sagte: Was soll ich tun? Ich habe ja keinen Platz, wo ich meine Früchte sammeln kann*“ (*Lukas* 12:17). Das Verb (*dialogizomai* / διαλογίζομαι) sagt zuerst, dass man abrechnet, dann, dass man etwas durchrechnet und eine Frage im Kopf hin und her wendet.
+Das Land [[Le-riche-aux-greniers|eines Reichen]] hat viel eingebracht. „*Und er* dielogizeto *bei sich und sagte: Was soll ich tun? Ich habe ja keinen Platz, wo ich meine Früchte sammeln kann*“ (*Lukas* 12:17). Das Verb (*dialogizomai* / διαλογίζομαι) sagt zuerst, dass man abrechnet, dann, dass man etwas durchrechnet und eine Frage im Kopf hin und her wendet.
 
 ### Rechnen und denken
 

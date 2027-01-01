@@ -28,7 +28,7 @@ Hebrew also names the whole by its two ends, as in the first verse of *Genesis*:
 
 ### A word used so as not to say the Name
 
-The son who is going back to his father has prepared his sentence: “*I have missed the mark against the* ouranos *and before you*” (*Luke* 15:18). Against **ʾĔlohīm**, we understand. In the same way, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks whether the immersion of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] came “*from the* ouranos *or from men*” (*Matthew* 21:25).
+[[Le-fils-qui-part-au-loin|The son]] who is going back to [[Le-pere-des-deux-fils|his father]] has prepared his sentence: “*I have missed the mark against the* ouranos *and before you*” (*Luke* 15:18). Against **ʾĔlohīm**, we understand. In the same way, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks whether the immersion of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] came “*from the* ouranos *or from men*” (*Matthew* 21:25).
 
 “*The reign of the* ouranōn *has come near*” (*Matthew* 3:2) is often understood in this way: the reign of **ʾĔlohīm**. “Kingdom of heaven” has made people think of a place where you would go. The sentence itself speaks of a reign that is coming.
 

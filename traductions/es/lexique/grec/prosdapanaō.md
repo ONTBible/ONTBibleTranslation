@@ -11,7 +11,7 @@
 
 La cuenta de la posada será quizá más larga de lo previsto. (*Prosdapanaō* / προσδαπανάω) es gastar además de lo que ya está pagado: *dapanaō*, «gastar», y *pros*, «además».
 
-Un hombre de [[Shomron|Shoməřōn]] ha llevado a un herido a una posada y lo ha cuidado. Al día siguiente le da dos denarios al posadero: «*Cuida de él, y lo que* prosdapanēsēs, *yo, cuando vuelva, te lo pagaré*» (*Lucas* 10:35). La suma queda abierta.
+[[Le-Samaritain-qui-s-arrete|Un hombre]] de [[Shomron|Shoməřōn]] ha llevado a [[L-homme-blesse-sur-la-route-de-Yeriḥo|un herido]] a una posada y lo ha cuidado. Al día siguiente le da dos denarios al [[L-aubergiste|posadero]]: «*Cuida de él, y lo que* prosdapanēsēs, *yo, cuando vuelva, te lo pagaré*» (*Lucas* 10:35). La suma queda abierta.
 
 ## Cómo lo sabemos
 

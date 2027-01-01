@@ -14,7 +14,7 @@ Only one verse keeps this gesture. A woman of the town learns that [[Yeshuaʿ-de
 
 ### To receive what is due
 
-Everywhere else, the verb has a form that turns toward oneself: to carry off for oneself, to collect one's due. The master in the parable would have liked his money to be invested, “*and I, when I came, would have* ekomisamēn *what is mine, with interest*” (*Matthew* 25:27).
+Everywhere else, the verb has a form that turns toward oneself: to carry off for oneself, to collect one's due. [[Le-maitre-des-talents|The master in the parable]] would have liked his money to be invested, “*and I, when I came, would have* ekomisamēn *what is mine, with interest*” (*Matthew* 25:27).
 
 The letters use it for what each person has done. We must appear before the judge's platform of the Anointed One, “*so that each one may* komisētai *what has passed through the body, according to what he has done, whether* **tōv** *or bad*” (*2 Corinthians* 5:10). ==The wages can be the wrong itself==: “*the one who does injustice* komisetai *the injustice he has done*” (*Colossians* 3:25).
 

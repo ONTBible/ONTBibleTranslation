@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Eine Frau liegt in den Wehen, und sie schreit. Das ist die Szene in der Offenbarung: „*Sie ist schwanger und schreit,* ōdinousa *und leidet Qualen beim Gebären*“ (*Offenbarung* 12:2). Das Verb (*ōdinō* / ὠδίνω) meint diese schmerzhafte Anstrengung. Die Griechen dehnen es auf jede große Mühe aus und auf den Gedanken, der zur Welt kommen will.
+[[La-femme-vetue-du-soleil|Eine Frau]] liegt in den Wehen, und sie schreit. Das ist die Szene in der Offenbarung: „*Sie ist schwanger und schreit,* ōdinousa *und leidet Qualen beim Gebären*“ (*Offenbarung* 12:2). Das Verb (*ōdinō* / ὠδίνω) meint diese schmerzhafte Anstrengung. Die Griechen dehnen es auf jede große Mühe aus und auf den Gedanken, der zur Welt kommen will.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] nimmt es für sich selbst. Er schreibt an die Leute in [[Galatia]]: „*Meine Kinder, um die ich von Neuem* ōdinō, *bis der Gesalbte in euch Gestalt gewinnt*“ (*Galater* 4:19). ==Ein Mann sagt, er liege in den Wehen==, und das zum zweiten Mal.
 

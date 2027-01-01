@@ -10,7 +10,7 @@
 
 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] «*tenía su* enduma *hecho de pelo de camello, y un cinturón de cuero a la cintura*» (*Mateo* 3:4). El (*enduma* / ἔνδυμα) es aquello en lo que uno se ha metido: la ropa, del verbo *enduō*, vestirse. La palabra no dice ni el corte ni la tela.
 
-*Mateo* tiene siete de los ocho usos, y varias veces la ropa habla del que la lleva. Los falsos **nəvīʾīm** vienen «*con* endumasi *de ovejas, pero por dentro son lobos rapaces*» (*Mateo* 7:15). En el banquete del rey hay un hombre sin el *enduma* de boda. Le preguntan cómo ha entrado, y se queda mudo (*Mateo* 22:12). El **malʾākh** de la tumba tiene el suyo «*blanco como la nieve*» (*Mateo* 28:3).
+*Mateo* tiene siete de los ocho usos, y varias veces la ropa habla del que la lleva. Los falsos **nəvīʾīm** vienen «*con* endumasi *de ovejas, pero por dentro son lobos rapaces*» (*Mateo* 7:15). En el banquete del [[Le-roi-des-noces|rey]] hay [[L-homme-sans-habit-de-noces|un hombre]] sin el *enduma* de boda. Le preguntan cómo ha entrado, y se queda mudo (*Mateo* 22:12). El **malʾākh** de la tumba tiene el suyo «*blanco como la nieve*» (*Mateo* 28:3).
 
 En otro lugar, la palabra sirve para poner la ropa en su sitio: «¿*No es la* **nèfèsh** *más que el alimento, y el cuerpo más que* el enduma?» (*Mateo* 6:25).
 

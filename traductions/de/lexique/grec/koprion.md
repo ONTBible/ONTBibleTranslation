@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Feigenbaum trägt seit drei Jahren nichts, und sein Besitzer will ihn umhauen. Der Winzer bittet um ein weiteres Jahr: „*bis ich um ihn herum gegraben und* kopria *gestreut habe*“ (*Lukas* 13:8). Er meint Dünger.
+Ein Feigenbaum trägt seit drei Jahren nichts, und [[Le-proprietaire-du-figuier|sein Besitzer]] will ihn umhauen. [[Le-vigneron-du-figuier|Der Winzer]] bittet um ein weiteres Jahr: „*bis ich um ihn herum gegraben und* kopria *gestreut habe*“ (*Lukas* 13:8). Er meint Dünger.
 
 (*koprion* / κόπριον) steht hier in der Mehrzahl, wie in der Septuaginta, der griechischen Übersetzung der hebräischen Bibel. Es bedeutet dasselbe wie *kopros*, der Mist. Sein naher Verwandter *kopria* nennt auch den Haufen; hier ist es das, was man dem Baum an die Wurzeln gibt.
 

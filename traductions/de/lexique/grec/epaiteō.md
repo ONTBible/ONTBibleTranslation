@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Ein Verwalter wird seine Stelle verlieren. Er überlegt, was ihm noch bleibt: „*Graben, dazu fehlt mir die Kraft;* epaitein, *dafür schäme ich mich*“ (*Lukas* 16:3). Das Verb (*epaiteō* / ἐπαιτέω) bedeutet betteln.
+[[L-intendant-habile|Ein Verwalter]] wird seine Stelle verlieren. Er überlegt, was ihm noch bleibt: „*Graben, dazu fehlt mir die Kraft;* epaitein, *dafür schäme ich mich*“ (*Lukas* 16:3). Das Verb (*epaiteō* / ἐπαιτέω) bedeutet betteln.
 
 Es besteht aus *aiteō*, „bitten“, und *epi*, das etwas hinzufügt. Bei den Griechen bedeutete es zuerst „zusätzlich verlangen“, „noch mehr fordern“. Dann diente es für den, der jeden Tag die Hand ausstreckt, um zu leben.
 

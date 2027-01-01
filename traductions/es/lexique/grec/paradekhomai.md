@@ -11,7 +11,7 @@
 
 Algo llega de casa de otro, y uno lo toma en la suya. Un magistrado recibe objetos que se anotan en el inventario. Un alumno recibe la lección del maestro. Una ciudad deja entrar a alguien. El griego dice cada vez (*paradekhomai* / παραδέχομαι), de *dekhomai*, «recibir».
 
-Hay, pues, ==una puerta, y alguien que acepta abrirla==. En la parábola del sembrador, la tierra buena son los que «*oyen la palabra, la* paradekhontai *y dan fruto*» (*Marcos* 4:20). Otros también la habían oído, y los espinos la ahogaron.
+Hay, pues, ==una puerta, y alguien que acepta abrirla==. En la parábola del [[Le-semeur|sembrador]], la tierra buena son los que «*oyen la palabra, la* paradekhontai *y dan fruto*» (*Marcos* 4:20). Otros también la habían oído, y los espinos la ahogaron.
 
 La puerta puede quedarse cerrada. «*Contra un anciano, no* paradekhou *ninguna acusación, salvo con dos o tres testigos*» (*1 Timoteo* 5:19).
 

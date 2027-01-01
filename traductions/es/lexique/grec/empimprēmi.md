@@ -10,7 +10,7 @@
 
 Prender fuego: a unas naves, a una ciudad. Eso es (*empimprēmi* / ἐμπίμπρημι). En pasivo, el griego lo dice también de un cuerpo inflamado.
 
-En una parábola, un rey invita a una boda. Unos invitados matan a sus servidores. Él manda sus tropas, hace perecer a los asesinos «*y* eneprēsen *la ciudad de ellos*» (*Mateo* 22:7).
+En una parábola, [[Le-roi-des-noces|un rey]] invita a una boda. Unos invitados matan a sus servidores. Él manda sus tropas, hace perecer a los asesinos «*y* eneprēsen *la ciudad de ellos*» (*Mateo* 22:7).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, pone este verbo para (*sāřaf* / שָׂרַף | *empimprēmi* / ἐμπίμπρημι), quemar, en nueve de los once usos comparados. Sirve así para la casa de **YHWH** y las casas de [[Yerushalayim|Yəřūshālayim]] entregadas al fuego (*2 Reyes* 25:9).
 

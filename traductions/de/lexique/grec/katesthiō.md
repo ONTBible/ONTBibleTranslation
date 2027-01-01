@@ -21,7 +21,7 @@ Ein Psalm sagt es von einem Eifer. Vor den umgestoßenen Tischen erinnern sich d
 
 ### Menschen fressen
 
-Schreiber „*verschlingen die Häuser der Witwen*“ (*Markus* 12:40). Ein Sohn hat das Vermögen seines Vaters verschlungen, sagt sein Bruder (*Lukas* 15:30). Und [[Shaʾul-de-Tarsos|Shāʾūl]] warnt die Galater: „*Wenn ihr einander beißt und fresst, dann gebt acht, dass ihr nicht voneinander aufgezehrt werdet*“ (*Galater* 5:15).
+Schreiber „*verschlingen die Häuser der Witwen*“ (*Markus* 12:40). [[Le-fils-qui-part-au-loin|Ein Sohn]] hat das Vermögen [[Le-pere-des-deux-fils|seines Vaters]] verschlungen, sagt [[Le-fils-aine-qui-ne-veut-pas-entrer|sein Bruder]] (*Lukas* 15:30). Und [[Shaʾul-de-Tarsos|Shāʾūl]] warnt die Galater: „*Wenn ihr einander beißt und fresst, dann gebt acht, dass ihr nicht voneinander aufgezehrt werdet*“ (*Galater* 5:15).
 
 ### Das kleine Buch
 

@@ -13,7 +13,7 @@
 
 Someone keeps watch at the *thura*, the door. That is the (*thurōros* / θυρωρός). The word joins the door to an old name for a guardian. It is the same for a man and for a woman.
 
-In one parable, a master goes away on a journey. He gives each of his slaves their work, “*and he commanded the* thurōrō *to stay awake*” (*Mark* 13:34). In another, the keeper of the sheepfold opens to the shepherd (*John* 10:3).
+In one parable, [[L-homme-parti-en-voyage|a master]] goes away on a journey. He gives each of his slaves their work, “*and he commanded the* thurōrō *to stay awake*” (*Mark* 13:34). In another, [[Le-portier-de-l-enclos|the keeper of the sheepfold]] opens to the shepherd (*John* 10:3).
 
 At the house of the **kohén gādōl**, it is a woman. [[Kefaʾ|Kéfāʾ]] has stayed outside, near the door. Another disciple, known to the **kohén gādōl**, “*spoke to the* thurōrō *and brought* [[Kefaʾ|Kéfāʾ]] *in*” (*John* 18:16). She is the one who asks him at once whether he, too, is one of this man's disciples. He answers: “*I am not*” (*John* 18:17).
 

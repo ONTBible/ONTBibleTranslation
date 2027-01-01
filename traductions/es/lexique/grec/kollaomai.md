@@ -20,7 +20,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, lo muestra bien: sus 
 
 ### A quién se pega uno
 
-Un hijo arruinado «ekollēthē *a uno de los ciudadanos de aquel país*», que lo manda a cuidar cerdos (*Lucas* 15:15). [[Shaʾul-de-Tarsos|Shāʾūl]], recién llegado a [[Yerushalayim|Yəřūshālayim]], intenta *kollasthai* a los discípulos, y todos le tienen miedo (*Hechos de los Apóstoles* 9:26). A los romanos les escribe: «kollōmenoi *a lo que es bueno*» (*Romanos* 12:9).
+[[Le-fils-qui-part-au-loin|Un hijo arruinado]] «ekollēthē *a* [[Le-citoyen-du-pays-lointain|uno de los ciudadanos]] *de aquel país*», que lo manda a cuidar cerdos (*Lucas* 15:15). [[Shaʾul-de-Tarsos|Shāʾūl]], recién llegado a [[Yerushalayim|Yəřūshālayim]], intenta *kollasthai* a los discípulos, y todos le tienen miedo (*Hechos de los Apóstoles* 9:26). A los romanos les escribe: «kollōmenoi *a lo que es bueno*» (*Romanos* 12:9).
 
 ## Cómo lo sabemos
 

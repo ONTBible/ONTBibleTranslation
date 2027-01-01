@@ -13,7 +13,7 @@ El anillo toma su nombre del dedo: *daktulos* es el dedo, y (*daktulios* / δα�
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, 19 de los 24 usos comparados traducen (*tabbaʿath* / טַבַּעַת | *daktulios* / δακτύλιος), «anillo». Es una *tabbaʿath* lo que [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] se quita de la mano para ponérselo en la suya a [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Génesis* 41:42).
 
-En la parábola, el padre les dice a sus servidores: «*pónganle un* daktulion *en la mano*» (*Lucas* 15:22). ==El hijo acababa de decirse indigno de ser llamado hijo suyo.==
+En la parábola, [[Le-pere-des-deux-fils|el padre]] les dice a sus servidores: «*pónganle un* daktulion *en la mano*» (*Lucas* 15:22). ==[[Le-fils-qui-part-au-loin|El hijo]] acababa de decirse indigno de ser llamado hijo suyo.==
 
 ## Cómo lo sabemos
 

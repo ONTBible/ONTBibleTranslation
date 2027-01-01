@@ -17,7 +17,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, lo pone siete de las 
 
 ### Venderlo todo por un campo
 
-Un hombre encuentra un tesoro escondido. «*De la alegría va, vende todo lo que tiene y* agorazei *aquel campo*» (*Mateo* 13:44). La compra dice aquí lo que la cosa vale para él.
+[[L-homme-au-tresor-cache|Un hombre]] encuentra un tesoro escondido. «*De la alegría va, vende todo lo que tiene y* agorazei *aquel campo*» (*Mateo* 13:44). La compra dice aquí lo que la cosa vale para él.
 
 ### Gente comprada
 

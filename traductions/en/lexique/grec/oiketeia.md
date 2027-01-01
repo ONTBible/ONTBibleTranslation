@@ -8,7 +8,7 @@
 
 The (*oiketeia* / οἰκετεία) is all the servants of a house taken together. English might say “the household staff”. The word comes from *oiketēs*, the servant attached to the house.
 
-It has only one use. A master chooses one of his servants and sets him “*over his* oiketeias, *to give them their food at the right time*” (*Matthew* 24:45). So the one who gives orders to the others is one of them, and his task is to feed them. The Byzantine text does not have this word here.
+It has only one use. A master chooses [[Le-serviteur-sage-ou-mauvais|one of his servants]] and sets him “*over his* oiketeias, *to give them their food at the right time*” (*Matthew* 24:45). So the one who gives orders to the others is one of them, and his task is to feed them. The Byzantine text does not have this word here.
 
 ## How we know this
 

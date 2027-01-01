@@ -11,7 +11,7 @@
 
 Vielleicht wird die Rechnung im Gasthaus höher als gedacht. (*Prosdapanaō* / προσδαπανάω) heißt, mehr auszugeben, als schon bezahlt ist: *dapanaō*, „ausgeben“, und *pros*, „zusätzlich“.
 
-Ein Mann aus [[Shomron|Shoməřōn]] hat einen Verletzten in ein Gasthaus gebracht und gepflegt. Am nächsten Tag gibt er dem Wirt zwei Denare: „*Sorge für ihn, und was du* prosdapanēsēs, *das werde ich dir zurückgeben, wenn ich wiederkomme*“ (*Lukas* 10:35). Der Betrag bleibt offen.
+[[Le-Samaritain-qui-s-arrete|Ein Mann]] aus [[Shomron|Shoməřōn]] hat [[L-homme-blesse-sur-la-route-de-Yeriḥo|einen Verletzten]] in ein Gasthaus gebracht und gepflegt. Am nächsten Tag gibt er [[L-aubergiste|dem Wirt]] zwei Denare: „*Sorge für ihn, und was du* prosdapanēsēs, *das werde ich dir zurückgeben, wenn ich wiederkomme*“ (*Lukas* 10:35). Der Betrag bleibt offen.
 
 ## Woher wir das wissen
 

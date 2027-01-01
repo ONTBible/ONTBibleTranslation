@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Ein Mann geht nach [[Yeriḥo|Yəřīḥō]] hinunter. Er gerät unter Räuber, „*die ihn* ekdusantes *und zusammenschlugen, dann weggingen und ihn halb tot liegen ließen*“ (*Lukas* 10:30). Das Verb (*ekduō* / ἐκδύω) bedeutet, jemandem die Kleider auszuziehen. In einer anderen Form sagt es, dass man sich selbst auszieht.
+[[L-homme-blesse-sur-la-route-de-Yeriḥo|Ein Mann]] geht nach [[Yeriḥo|Yəřīḥō]] hinunter. Er gerät unter Räuber, „*die ihn* ekdusantes *und zusammenschlugen, dann weggingen und ihn halb tot liegen ließen*“ (*Lukas* 10:30). Das Verb (*ekduō* / ἐκδύω) bedeutet, jemandem die Kleider auszuziehen. In einer anderen Form sagt es, dass man sich selbst auszieht.
 
 In vier von fünf Fällen hat der, der ausgezogen wird, es nicht gewollt. Die Soldaten tun es zweimal mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: bevor sie ihm den roten Mantel umlegen (*Matthäus* 27:28) und dann, um ihm den Mantel wieder abzunehmen (*Matthäus* 27:31). „*Sie* exedusan *ihm den Purpur und zogen ihm seine eigenen Kleider wieder an*“, heißt es in *Markus* 15:20.
 

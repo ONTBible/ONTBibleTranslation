@@ -10,7 +10,7 @@
 
 Feuer legen, an Schiffe oder an eine Stadt: Das ist (*empimprēmi* / ἐμπίμπρημι). Im Passiv sagt es das Griechische auch von einem entzündeten Körper.
 
-In einem Gleichnis lädt ein König zu einer Hochzeit ein. Einige Gäste töten seine Knechte. Da schickt er seine Truppen, lässt die Mörder umbringen „*und* eneprēsen *ihre Stadt*“ (*Matthäus* 22:7).
+In einem Gleichnis lädt [[Le-roi-des-noces|ein König]] zu einer Hochzeit ein. Einige Gäste töten seine Knechte. Da schickt er seine Truppen, lässt die Mörder umbringen „*und* eneprēsen *ihre Stadt*“ (*Matthäus* 22:7).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt mit diesem Verb an neun von elf verglichenen Stellen (*sāřaf* / שָׂרַף | *empimprēmi* / ἐμπίμπρημι) wieder, verbrennen. So steht es auch da, wo das Haus von **YHWH** und die Häuser von [[Yerushalayim|Yəřūshālayim]] in Flammen aufgehen (*2. Könige* 25:9).
 

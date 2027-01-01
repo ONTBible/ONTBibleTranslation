@@ -11,7 +11,7 @@
 
 ### Mach du es genauso
 
-Das Gleichnis ist zu Ende. Wer von den dreien ist dem Mann, der den Räubern in die Hände gefallen war, der Nächste gewesen? „*Der, der Mitleid mit ihm hatte*“, antwortet der Kenner der *Tōřāh*, der ihn befragt hatte. Da sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu ihm: „*Geh, und auch du, mach es* homoiōs“ (*Lukas* 10:37).
+Das Gleichnis ist zu Ende. Wer von den dreien ist [[L-homme-blesse-sur-la-route-de-Yeriḥo|dem Mann, der den Räubern in die Hände gefallen war]], der Nächste gewesen? „*Der, der Mitleid mit ihm hatte*“, antwortet der Kenner der *Tōřāh*, der ihn befragt hatte. Da sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu ihm: „*Geh, und auch du, mach es* homoiōs“ (*Lukas* 10:37).
 
 Das Adverb (*homoiōs* / ὁμοίως) kommt von *homoios*, „gleich“: auf dieselbe Weise, ebenso. Am häufigsten steht es bei *Lukas*, an 11 von 31 Stellen, und mehrmals mit dem Verb „tun“. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] will, dass jemand, der zwei Untergewänder hat, mit dem teilt, der keines hat, und „*wer zu essen hat, soll es* homoiōs *machen*“ (*Lukas* 3:11). Oder auch: „*Wie ihr wollt, dass die Menschen euch tun, so tut ihnen* homoiōs“ (*Lukas* 6:31).
 

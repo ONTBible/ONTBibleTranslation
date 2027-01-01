@@ -12,7 +12,7 @@
 
 El que corta el trigo maduro es el (*theristēs* / θεριστής), el segador. Su nombre viene del verbo *therizō*, segar.
 
-Solo se lo encuentra en una parábola de *Mateo* y en su explicación. En medio del trigo ha crecido mala hierba. El amo no quiere que la arranquen enseguida: junto con ella se desarraigaría el trigo. Hay que dejar que las dos plantas crezcan juntas.
+Solo se lo encuentra en una parábola de *Mateo* y en su explicación. En medio del trigo ha crecido mala hierba. [[Le-maitre-du-champ-aux-ivraies|El amo]] no quiere que la arranquen enseguida: junto con ella se desarraigaría el trigo. Hay que dejar que las dos plantas crezcan juntas.
 
 En el momento de la cosecha dará sus órdenes: «*diré a los* theristais: *recojan primero la mala hierba, y átenla en gavillas para quemarla; en cuanto al trigo, júntenlo en mi granero*» (*Mateo* 13:30). ==A ellos les toca separar==, llegado el momento.
 

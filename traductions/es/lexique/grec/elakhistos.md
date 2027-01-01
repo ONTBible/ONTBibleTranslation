@@ -13,7 +13,7 @@
 
 Un barco grande, empujado por vientos violentos, se dirige «*con un* elakhistou *timón*» (*Santiago* 3:4). La palabra (*elakhistos* / ἐλάχιστος) es un superlativo: ==el más pequeño, el menor==. En esa época, muchas veces quiere decir simplemente «muy pequeño».
 
-Mide un tamaño, una cantidad, un rango. El servidor que fue digno de confianza «*en* elakhistō» recibe diez ciudades (*Lucas* 19:17). Que lo juzguen los corintios es, para [[Shaʾul-de-Tarsos|Shāʾūl]], un *elakhiston*, muy poca cosa (*1 Corintios* 4:3).
+Mide un tamaño, una cantidad, un rango. [[Le-serviteur-aux-dix-mines|El servidor]] que fue digno de confianza «*en* elakhistō» recibe diez ciudades (*Lucas* 19:17). Que lo juzguen los corintios es, para [[Shaʾul-de-Tarsos|Shāʾūl]], un *elakhiston*, muy poca cosa (*1 Corintios* 4:3).
 
 ### Los pequeños que cuentan
 

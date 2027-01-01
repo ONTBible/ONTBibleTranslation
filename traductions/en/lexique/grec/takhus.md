@@ -16,7 +16,7 @@ The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] puts the two opposites i
 
 ### Quickly, as quickly as possible
 
-The neuter of the adjective, *takhu*, serves as an adverb and hurries people along. When a lost son comes back, his father says to his slaves: “Takhu, *bring the first robe and put it on him*” (*Luke* 15:22). And [[Silas]] and [[Timoteos|Timotheos]] are expected by [[Shaʾul-de-Tarsos|Shāʾūl]] in [[Athenai|Athēnai]] “hōs takhista”, as quickly as possible (*Acts of the Apostles* 17:15).
+The neuter of the adjective, *takhu*, serves as an adverb and hurries people along. When [[Le-fils-qui-part-au-loin|a lost son]] comes back, [[Le-pere-des-deux-fils|his father]] says to his slaves: “Takhu, *bring the first robe and put it on him*” (*Luke* 15:22). And [[Silas]] and [[Timoteos|Timotheos]] are expected by [[Shaʾul-de-Tarsos|Shāʾūl]] in [[Athenai|Athēnai]] “hōs takhista”, as quickly as possible (*Acts of the Apostles* 17:15).
 
 ## How we know this
 

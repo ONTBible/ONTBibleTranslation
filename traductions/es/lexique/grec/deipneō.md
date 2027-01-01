@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-Un servidor vuelve del campo. Su amo no le dice que se siente a la mesa, sino: «*Prepárame algo que* deipnēsō, *cíñete y sírveme*» (*Lucas* 17:8). El verbo (*deipneō* / δειπνέω) significa tomar el *deipnon*, la comida principal del día. El servidor comerá después.
+[[Le-serviteur-revenu-des-champs|Un servidor]] vuelve del campo. Su amo no le dice que se siente a la mesa, sino: «*Prepárame algo que* deipnēsō, *cíñete y sírveme*» (*Lucas* 17:8). El verbo (*deipneō* / δειπνέω) significa tomar el *deipnon*, la comida principal del día. El servidor comerá después.
 
 El *Apocalipsis* cambia los puestos. El que habla está a la puerta y llama. Si le abren, «*entraré en su casa y* deipnēsō *con él, y él conmigo*» (*Apocalipsis* 3:20). ==La frase se dice en los dos sentidos.==
 

@@ -10,7 +10,7 @@
 
 ### The hand that closes
 
-A fever keeps a woman in bed. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] helps her up, “kratēsas *her hand*” (*Mark* 1:31). A servant who is owed money grabs his companion: “kratēsas *him, he was choking him*” (*Matthew* 18:28). The same verb, (*krateō* / κρατέω), says both gestures: to seize and to hold. It comes from *kratos*, strength. Among the Greeks, it mostly means to rule, to prevail.
+A fever keeps a woman in bed. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] helps her up, “kratēsas *her hand*” (*Mark* 1:31). [[Le-serviteur-sans-pitie|A servant who is owed money]] grabs [[Le-compagnon-qui-doit-cent-deniers|his companion]]: “kratēsas *him, he was choking him*” (*Matthew* 18:28). The same verb, (*krateō* / κρατέω), says both gestures: to seize and to hold. It comes from *kratos*, strength. Among the Greeks, it mostly means to rule, to prevail.
 
 It is also the word for an arrest. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] gives his signal: “kratēsate *him*” (*Matthew* 26:48).
 

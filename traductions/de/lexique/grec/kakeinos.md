@@ -10,7 +10,7 @@
 
 ### Und den
 
-Der Herr eines Weinbergs schickt einen Knecht: Man schlägt ihn. Er schickt einen anderen, „kakeinon *schlugen sie auf den Kopf und beschimpften ihn*“ (*Markus* 12:4). Dann noch einen, „kakeinon *töteten sie*“ (*Markus* 12:5). Jedes Mal greift das Wort den auf, der eben geschickt wurde.
+[[Le-maitre-de-la-vigne-louee|Der Herr eines Weinbergs]] schickt [[Le-premier-serviteur-envoye-aux-vignerons|einen Knecht]]: Man schlägt ihn. Er schickt [[Le-deuxieme-serviteur-envoye-aux-vignerons|einen anderen]], „kakeinon *schlugen sie auf den Kopf und beschimpften ihn*“ (*Markus* 12:4). Dann [[Le-troisieme-serviteur-envoye-aux-vignerons|noch einen]], „kakeinon *töteten sie*“ (*Markus* 12:5). Jedes Mal greift das Wort den auf, der eben geschickt wurde.
 
 (*kakeinos* / κἀκεῖνος) verschmilzt *kai*, „und, auch“, mit *ekeinos*, „jener“. *Ekeinos* zeigt aus der Entfernung auf jemanden: auf den, von dem die Rede war, auf den, der auf der anderen Seite steht. Das Wort ändert seine Form, je nachdem, wen oder was es bezeichnet und welche Rolle es im Satz spielt.
 
@@ -22,7 +22,7 @@ Wenn *kai* „auch“ bedeutet, stellt das Wort zwei Personen auf dieselbe Stufe
 
 ### Der auf der anderen Seite
 
-In einem Gleichnis geht ein Mann um Mitternacht zu einem Freund, um sich drei Brote zu leihen. Mit diesem einen Wort wechselt die Erzählung vom einen zum anderen: „kakeinos *würde von drinnen antworten: Mach mir keine Mühe*“ (*Lukas* 11:7).
+In einem Gleichnis geht [[L-ami-qui-demande-trois-pains|ein Mann]] um Mitternacht zu [[L-ami-deja-couche|einem Freund]], um sich drei Brote zu leihen. Mit diesem einen Wort wechselt die Erzählung vom einen zum anderen: „kakeinos *würde von drinnen antworten: Mach mir keine Mühe*“ (*Lukas* 11:7).
 
 ## Woher wir das wissen
 

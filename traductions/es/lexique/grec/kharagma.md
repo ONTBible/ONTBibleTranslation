@@ -14,7 +14,7 @@ El hierro candente en la piel de un camello, la efigie acuñada en una moneda, l
 
 En [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] no acepta que se imagine lo divino semejante «*a oro, a plata o a piedra,* kharagmati *del arte y de la imaginación de un hombre*» (*Hechos de los Apóstoles* 17:29). La palabra designa ahí una obra esculpida.
 
-Los otros siete usos están en el *Apocalipsis*, para la marca de la bestia. Se recibe en la mano derecha o en la frente, y nadie puede «*comprar o vender, sino el que tiene el* kharagma, *el nombre de la bestia o el número de su nombre*» (*Apocalipsis* 13:17). A un griego, la palabra ya le traía a la mente la moneda y los documentos sellados. El texto no dice cómo se hace esa marca.
+Los otros siete usos están en el *Apocalipsis*, para la marca de [[Le-huitieme-roi-de-la-vision|la bestia]]. Se recibe en la mano derecha o en la frente, y nadie puede «*comprar o vender, sino el que tiene el* kharagma, *el nombre de la bestia o el número de su nombre*» (*Apocalipsis* 13:17). A un griego, la palabra ya le traía a la mente la moneda y los documentos sellados. El texto no dice cómo se hace esa marca.
 
 ## Cómo lo sabemos
 

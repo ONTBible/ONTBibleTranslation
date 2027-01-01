@@ -12,7 +12,7 @@
 
 In the *Odyssey*, a woman hides that she is troubled and forces a laugh: she laughs *akhreion*, for no reason. The word (*akhreios* / ἀχρεῖος) is said of a man who is of no use, of a fruit you cannot eat, and above all of the part of an army that is not fit for battle.
 
-A slave has buried the money his master entrusted to him instead of putting it to work. The master orders: “*the* akhreios *slave, throw him into the darkness outside*” (*Matthew* 25:30). He has stolen nothing, he has given back the full amount. But nothing has come out of his hands.
+[[Le-serviteur-qui-enterre-son-talent|A slave]] has buried the money [[Le-maitre-des-talents|his master]] entrusted to him instead of putting it to work. The master orders: “*the* akhreios *slave, throw him into the darkness outside*” (*Matthew* 25:30). He has stolen nothing, he has given back the full amount. But nothing has come out of his hands.
 
 The other use is stranger. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is speaking to his disciples: when they have done everything they were ordered to do, let them say: “*We are* akhreioi *slaves, we have done what we had to do*” (*Luke* 17:10). “Useless” seems wrong, since the work is done. It can mean that these slaves have brought nothing beyond what they owed, and that the master therefore owes them nothing. It can also be heard as a modest way of speaking about oneself.
 

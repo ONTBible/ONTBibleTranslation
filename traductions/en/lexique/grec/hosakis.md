@@ -15,7 +15,7 @@ In its three uses here, it is followed by *ean*, which leaves the matter open: �
 
 Two are about the cup. “*Do this,* hosakis *you drink, in memory of me*” (*1 Corinthians* 11:25). Then: “hosakis *you eat this bread and drink the cup, you proclaim the death of the Lord, until he comes*” (*1 Corinthians* 11:26). No rhythm is fixed in these two sentences.
 
-The third speaks of two witnesses. They have the power to strike the **ʾèřèts** with every plague “hosakis *they wish*” (*Revelation* 11:6).
+The third speaks of [[Les-deux-temoins-de-la-vision|two witnesses]]. They have the power to strike the **ʾèřèts** with every plague “hosakis *they wish*” (*Revelation* 11:6).
 
 ## How we know this
 

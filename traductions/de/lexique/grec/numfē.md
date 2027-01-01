@@ -14,7 +14,7 @@ Das Hebräische macht es wie das Griechische. (*Kallāh* / כַּלָּה | *num
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verwendet das Wort in diesem Sinn: Er ist gekommen, um „*eine* numfē *gegen ihre Schwiegermutter*“ aufzubringen (*Matthäus* 10:35).
 
-Die *Offenbarung* behält den anderen. Die neue Stadt kommt herab, „*bereit wie eine* numfē, *die sich für ihren Mann geschmückt hat*“ (*Offenbarung* 21:2). Später spricht sie: Zusammen mit der **Řūaḥ** sagt sie „*Komm*“ (*Offenbarung* 22:17).
+Die *Offenbarung* behält den anderen. [[L-epouse-de-l-agneau|Die neue Stadt]] kommt herab, „*bereit wie eine* numfē, *die sich für ihren Mann geschmückt hat*“ (*Offenbarung* 21:2). Später spricht sie: Zusammen mit der **Řūaḥ** sagt sie „*Komm*“ (*Offenbarung* 22:17).
 
 ## Woher wir das wissen
 

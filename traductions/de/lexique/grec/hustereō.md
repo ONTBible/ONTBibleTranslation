@@ -17,7 +17,7 @@ Ein Heer trifft einen Tag nach dem vereinbarten Termin ein. Ein anderes kommt zu
 
 ### Es ist nichts mehr da
 
-Auf der Hochzeit in [[Qanah-de-Galil|Qānāh]] heißt es vom Wein „husterēsantos“: Er geht aus (*Johannes* 2:3). Der Sohn, der weit weggegangen ist, hat alles ausgegeben, eine Hungersnot kommt, „*und er selbst begann zu* hustereisthai“ (*Lukas* 15:14).
+Auf der Hochzeit in [[Qanah-de-Galil|Qānāh]] heißt es vom Wein „husterēsantos“: Er geht aus (*Johannes* 2:3). [[Le-fils-qui-part-au-loin|Der Sohn, der weit weggegangen ist]], hat alles ausgegeben, eine Hungersnot kommt, „*und er selbst begann zu* hustereisthai“ (*Lukas* 15:14).
 
 Der junge Mann, der alles gehalten hat, fragt: „*Worin bin ich noch* husterō?“ (*Matthäus* 19:20). In einer anderen Erzählung sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu einem reichen Mann: „*Eines* husterei *dir*“ (*Markus* 10:21).
 

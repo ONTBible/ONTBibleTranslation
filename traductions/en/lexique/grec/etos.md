@@ -20,7 +20,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*shānā
 
 ### One more year
 
-In the singular, the word is rare. In a parable, an owner has been looking for fruit on his fig tree for three years, and he wants to cut it down. The man who tends the vineyard asks for more time: “*leave it this* etos *too, long enough for me to dig around it and put down manure*” (*Luke* 13:8).
+In the singular, the word is rare. In a parable, [[Le-proprietaire-du-figuier|an owner]] has been looking for fruit on his fig tree for three years, and he wants to cut it down. [[Le-vigneron-du-figuier|The man who tends the vineyard]] asks for more time: “*leave it this* etos *too, long enough for me to dig around it and put down manure*” (*Luke* 13:8).
 
 The second letter of [[Kefaʾ|Kéfāʾ]] upsets the arithmetic: “*a single day, with the Lord, is like a thousand* etē, *and a thousand* etē *like a single day*” (*2 Peter* 3:8).
 

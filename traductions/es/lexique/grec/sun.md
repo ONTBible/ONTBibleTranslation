@@ -12,7 +12,7 @@
 
 ### En compañía de
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] está en casa de [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], y «*se quedó* sun *ella unos tres meses*» (*Lucas* 1:56). (*sun* / σύν) significa «con». La mayoría de las veces acompaña a personas. También puede unir cosas: en una parábola, el amo habría recuperado su dinero «sun *un interés*» (*Mateo* 25:27).
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] está en casa de [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], y «*se quedó* sun *ella unos tres meses*» (*Lucas* 1:56). (*sun* / σύν) significa «con». La mayoría de las veces acompaña a personas. También puede unir cosas: en una parábola, [[Le-maitre-des-talents|el amo]] habría recuperado su dinero «sun *un interés*» (*Mateo* 25:27).
 
 ### Del mismo lado
 

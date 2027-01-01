@@ -12,7 +12,7 @@ A dark stone is used to test metal. You rub gold on it, and if the gold is pure,
 
 ==From the testing of metal, the word passed to the testing of human beings.== In [[Athenai|Athēnai]], it was questioning under torture, the kind that slaves were put through to get their testimony. In the end it came to mean the pain itself, the pain of illness for example.
 
-This is the meaning we meet here. People bring to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] those who are “*seized by all kinds of diseases and* basanois” (*Matthew* 4:24). In a parable, a rich man who has died finds himself in *hadēs*, “*being in* basanois” (*Luke* 16:23). He asks for his five brothers to be warned, so that they will not come in their turn “*into this place of* basanou” (*Luke* 16:28).
+This is the meaning we meet here. People bring to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] those who are “*seized by all kinds of diseases and* basanois” (*Matthew* 4:24). In a parable, [[Le-riche-a-la-porte-d-ʾElʿazar|a rich man]] who has died finds himself in *hadēs*, “*being in* basanois” (*Luke* 16:23). He asks for his five brothers to be warned, so that they will not come in their turn “*into this place of* basanou” (*Luke* 16:28).
 
 In these three verses, nothing speaks of testing anyone anymore. Only the history of the word reminds us of it.
 

@@ -8,7 +8,7 @@
 
 ### Above
 
-Magi are following a star. It moves ahead of them, then stops “epanō *the place where the child was*” (*Matthew* 2:9). (*epanō* / ἐπάνω) joins *epi*, “on”, and *anō*, “up”. It is said of what is above, whether the things touch or not: a city set on a mountain (*Matthew* 5:14), a rider on his horse (*Revelation* 6:8).
+Magi are following a star. It moves ahead of them, then stops “epanō *the place where the child was*” (*Matthew* 2:9). (*epanō* / ἐπάνω) joins *epi*, “on”, and *anō*, “up”. It is said of what is above, whether the things touch or not: a city set on a mountain (*Matthew* 5:14), [[Le-cavalier-au-cheval-verdatre|a rider]] on his horse (*Revelation* 6:8).
 
 You can even be above something without knowing it. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compares some people to graves that cannot be seen: “*the people who walk* epanō *do not know it*” (*Luke* 11:44).
 
@@ -20,7 +20,7 @@ With a number, the word means “more than”. A perfume could have been sold fo
 
 ### Who has authority
 
-To be above is also to be in command. In a parable, a faithful servant receives authority “epanō *ten cities*” (*Luke* 19:17). And *John* 3:31 moves from place to rank: “*The one who comes from above is* epanō *all*”.
+To be above is also to be in command. In a parable, [[Le-serviteur-aux-dix-mines|a faithful servant]] receives authority “epanō *ten cities*” (*Luke* 19:17). And *John* 3:31 moves from place to rank: “*The one who comes from above is* epanō *all*”.
 
 ## How we know this
 

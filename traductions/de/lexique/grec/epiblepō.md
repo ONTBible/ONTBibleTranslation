@@ -12,7 +12,7 @@ Ein Vater ruft aus der Menge: „*Lehrer, ich bitte dich,* epiblepsai *auf meine
 
 In der Septuaginta steht dahinter an 16 von 32 Stellen das hebräische (*pānāh* / פָּנָה | *epiblepō* / ἐπιβλέπω), „sich umwenden“. So bittet [[Shelomoh|Shəlomoh]] **YHWH**, sich seinem Gebet zuzuwenden (*1. Könige* 8:28). Das Hebräische sieht jemanden, der sich umdreht.
 
-Diese Aufmerksamkeit kann auch dem Reicheren gelten. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] denkt sich eine Versammlung, die sich um den Mann im glänzenden Gewand bemüht und zum Armen sagt: „*Du, stell dich hin*“ (*Jakobus* 2:3).
+Diese Aufmerksamkeit kann auch dem Reicheren gelten. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] denkt sich eine Versammlung, die sich um [[L-homme-a-l-anneau-d-or|den Mann im glänzenden Gewand]] bemüht und zum [[Le-pauvre-qu-on-laisse-debout|Armen]] sagt: „*Du, stell dich hin*“ (*Jakobus* 2:3).
 
 ## Woher wir das wissen
 

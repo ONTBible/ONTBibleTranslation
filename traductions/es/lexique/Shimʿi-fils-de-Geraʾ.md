@@ -34,7 +34,7 @@ Antes de morir, [[Dawid|Dāwid]] habla a su hijo [[Shelomoh|Shəlomoh]] de aquel
 
 ## Dos esclavos en fuga
 
-Al cabo de tres años, dos de sus esclavos se escapan a [[Gat|Gath]], a casa de [[ʾAkhish|ʾĀkhīsh]], el rey de la ciudad. Le dicen dónde están. Shimʿī ensilla su asno, va a buscarlos y los trae de vuelta (*1 Reyes* 2:40).
+Al cabo de tres años, [[Les-deux-esclaves-de-Shimʿi|dos de sus esclavos]] se escapan a [[Gat|Gath]], a casa de [[ʾAkhish|ʾĀkhīsh]], el rey de la ciudad. Le dicen dónde están. Shimʿī ensilla su asno, va a buscarlos y los trae de vuelta (*1 Reyes* 2:40).
 
 [[Shelomoh|Shəlomoh]] se entera. Lo hace venir y le recuerda el juramento hecho por **YHWH**, y luego todo el **řaʿ**, el mal, que hizo a su padre. ==Da la orden, y Shimʿī es herido de muerte.== El relato concluye que la realeza está entonces firme en la mano de [[Shelomoh|Shəlomoh]] (*1 Reyes* 2:46).
 

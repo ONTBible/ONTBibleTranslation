@@ -10,7 +10,7 @@
 
 Tirar de la planta hasta que salga la raíz. *Rhiza* es la raíz, *ek* significa «fuera de»: (*ekrizoō* / ἐκριζόω) es arrancar de raíz.
 
-En un campo, la cizaña ha crecido con el trigo. Los servidores quieren arrancarla. El dueño se niega: «*No, no sea que al recoger la cizaña* ekrizōsēte *el trigo con ella*» (*Mateo* 13:29).
+En un campo, la cizaña ha crecido con el trigo. Los servidores quieren arrancarla. [[Le-maitre-du-champ-aux-ivraies|El dueño]] se niega: «*No, no sea que al recoger la cizaña* ekrizōsēte *el trigo con ella*» (*Mateo* 13:29).
 
 En otro lugar, basta la confianza para mover un árbol. Del tamaño de un grano de mostaza, permitiría decirle a esta morera: «Ekrizōthēti *y plántate en el mar*» (*Lucas* 17:6).
 

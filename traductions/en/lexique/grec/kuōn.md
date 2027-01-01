@@ -13,7 +13,7 @@
 
 The shepherds' dog, the one that guards the door, the one for hunting: Greek calls them all (*kuōn* / κύων). The Greeks also use it as an insult, for someone who has no shame.
 
-[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], a poor man covered with sores, is lying at a rich man's door. He longs to eat what falls from the table. “*And even the* kunes *came and licked his sores*” (*Luke* 16:21).
+[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], a poor man covered with sores, is lying at [[Le-riche-a-la-porte-d-ʾElʿazar|a rich man]]'s door. He longs to eat what falls from the table. “*And even the* kunes *came and licked his sores*” (*Luke* 16:21).
 
 ### The insult
 

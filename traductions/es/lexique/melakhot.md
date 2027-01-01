@@ -10,7 +10,7 @@
 
 ## Lo que dice el plural
 
-Un hombre cuenta las mujeres de una corte: «*Sesenta son las* məlākhōth, *y ochenta las concubinas, y muchachas sin número*» (*məlākhōth* / מְלָכוֹת), *Cantar de los Cantares* 6:8.
+[[Le-bien-aime-du-Cantique|Un hombre]] cuenta las mujeres de una corte: «*Sesenta son las* məlākhōth, *y ochenta las concubinas, y muchachas sin número*» (*məlākhōth* / מְלָכוֹת), *Cantar de los Cantares* 6:8.
 
 Luego deja de contar: «*Una sola es mi paloma*». Y las que acaba de enumerar miran a esa: «*Las* **bānōth** *la vieron y la llamaron dichosa,* məlākhōth *y concubinas la alabaron*» (6:9).
 

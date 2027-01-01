@@ -11,7 +11,7 @@
 
 ## What the word says
 
-A man has found his sheep. He comes home, calls his friends and neighbours, and says to them: “Sunkharēte *with me, for I have found my sheep, the one that was lost*” (*Luke* 15:6). A woman says the same thing about a silver coin (*Luke* 15:9). The verb (*sunkhairō* / συγχαίρω) joins *sun*, “with”, and *khairō*, “to rejoice”.
+[[Le-berger-aux-cent-brebis|A man]] has found his sheep. He comes home, calls his friends and neighbours, and says to them: “Sunkharēte *with me, for I have found my sheep, the one that was lost*” (*Luke* 15:6). [[La-femme-aux-dix-drachmes|A woman]] says the same thing about a silver coin (*Luke* 15:9). The verb (*sunkhairō* / συγχαίρω) joins *sun*, “with”, and *khairō*, “to rejoice”.
 
 The Greeks also use it to congratulate someone. Both meanings are possible when [[Shaʾul-de-Tarsos|Shāʾūl]] writes: “*I rejoice, and I* sunkhairō *with you all*” (*Philippians* 2:17).
 

@@ -14,7 +14,7 @@ In den alten griechischen Gedichten öffnen sich die Tore des Olymp von allein, 
 
 [[Kefaʾ|Kéfāʾ]] verlässt das Gefängnis hinter einem **malʾākh**. Sie kommen an das eiserne Tor, das in die Stadt führt, „*und es öffnete sich ihnen* automatē“ (*Apostelgeschichte* 12:10).
 
-Die andere Stelle ist ruhiger. Ein Mann hat die Saat ausgeworfen. Er schläft, er steht auf, und er weiß nicht, wie sie wächst. „Automatē *trägt die Erde Frucht: zuerst den Halm, dann die Ähre, dann das volle Korn in der Ähre*“ (*Markus* 4:28). „Automatisch“ ließe an eine Maschine denken. ==Hier arbeitet die Erde.==
+Die andere Stelle ist ruhiger. [[L-homme-qui-seme-et-qui-dort|Ein Mann]] hat die Saat ausgeworfen. Er schläft, er steht auf, und er weiß nicht, wie sie wächst. „Automatē *trägt die Erde Frucht: zuerst den Halm, dann die Ähre, dann das volle Korn in der Ähre*“ (*Markus* 4:28). „Automatisch“ ließe an eine Maschine denken. ==Hier arbeitet die Erde.==
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet dieses Wort selten: Nur zwei Stellen ließen sich vergleichen. Beide Male steht im Hebräischen (*sāfīaḥ* / סָפִיחַ), das, was nach der Ernte von allein nachwächst (*Levitikus* 25:11; *2. Könige* 19:29).
 

@@ -16,7 +16,7 @@
 
 El ejército de los [[Pelishtim|Pəlishtīm]] acampa en [[Shunem|Shūném]], en la llanura (*1 Samuel* 28:4). El rey [[Shaʾul-fils-de-Qish|Shāʾūl]] tiene miedo, y **YHWH** ya no le responde. Pide que le busquen a una mujer que haga hablar a los muertos. Sus servidores saben adónde ir: «*Mira, hay una mujer en ʿÉn-Dōř*» (*1 Samuel* 28:7).
 
-Se cambia de ropa y parte de noche con dos hombres. En esa casa, [[La-femme-de-ʿEn-Dor|la mujer]] hace subir a [[Shemuʾel|ShəmūʾÉl]], que está muerto. El muerto le anuncia al rey la derrota. «*Mañana, tú y tus hijos estarán conmigo*» (*1 Samuel* 28:19). ==Es la última noche de [[Shaʾul-fils-de-Qish|Shāʾūl]].==
+Se cambia de ropa y parte de noche con [[Les-deux-compagnons-de-Shaʾul-a-ʿEn-Dor|dos hombres]]. En esa casa, [[La-femme-de-ʿEn-Dor|la mujer]] hace subir a [[Shemuʾel|ShəmūʾÉl]], que está muerto. El muerto le anuncia al rey la derrota. «*Mañana, tú y tus hijos estarán conmigo*» (*1 Samuel* 28:19). ==Es la última noche de [[Shaʾul-fils-de-Qish|Shāʾūl]].==
 
 ## Una ciudad que no fue tomada
 

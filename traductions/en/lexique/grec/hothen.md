@@ -12,7 +12,7 @@
 
 ### Where you come from
 
-An unclean **řūaḥ** has gone out of a man. It finds no rest and says to itself: “*I will go back to my house,* hothen *I came out*” (*Matthew* 12:44). (*hothen* / ὅθεν) means “from where”. It is made of *hos*, “who”, and an ending, *-then*, that marks the starting point.
+An unclean **řūaḥ** has gone out of [[L-homme-ou-l-esprit-revient|a man]]. It finds no rest and says to itself: “*I will go back to my house,* hothen *I came out*” (*Matthew* 12:44). (*hothen* / ὅθεν) means “from where”. It is made of *hos*, “who”, and an ending, *-then*, that marks the starting point.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] and his companions are on their way to [[Rome|Rōmē]] by sea. They stop for three days in a port, “hothen […] *we arrived at* [[Region|Rēgion]]” (*Acts of the Apostles* 28:13).
 
