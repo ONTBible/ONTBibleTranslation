@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 11. Empreinte de la section : `c296a4235a695701`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 11. Empreinte de la section : `1c3c81f482ba3c90`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - ==un crochet ne dit pas la même chose partout==. D'ordinaire, il entoure une lettre perdue. Chez Gregory (094), il entoure une lettre
   mal vue : elle porte ici un point, comme chez Münster ;
@@ -8,21 +8,22 @@
 - 067 et 0321 étaient un seul numéro. Tischendorf les imprime ensemble ; Münster les sépare, et les pages n'ont pas le même nombre de lignes ;
 - 0321, 070 et 029 n'ont pas tous leurs feuillets ici : d'autres sont sans édition libre.
 
-**Un numéro retiré n'est pas un manuscrit de plus.** L'INTF garde dans sa liste les numéros qu'elle a fondus dans un autre : P14 est P11, P58 est P33.
-Ils sont à part dans le catalogue (`numeros_retires`), et non parmi les manuscrits sans transcription. Les compter ferait parler
-deux fois le même témoin.
+Le codex Guelferbytanus A (024, « P » pour les Évangiles, VIe siècle) est un palimpseste de Wolfenbüttel. Au Moyen Âge, on a gratté plusieurs vieux livres
+pour recopier dessus Isidore de Séville : celui-ci, le 026, et une lettre aux *Romains* en gotique, traduite par Ulfila. Münster nous en donnait
+*Matthieu* et *Jean* ; *Marc* et *Luc*, 374 versets, viennent de Tischendorf, *Monumenta sacra inedita*, *Nova collectio*, t. VI, 1869, dans le
+domaine public. 68 pages lues à l'œil par deux lecteurs qui ne se voyaient pas. Les contrôles :
 
-==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
-lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
-erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
+- 3 282 lignes lues deux fois : quatre diffèrent par une lettre, tranchées sur l'image ;
+- six pages de *Matthieu* et de *Jean*, que Münster a aussi transcrites : 34 versets communs, 29 identiques lettre à lettre. Dans les cinq autres,
+  Münster répète un mot (*Matthieu* 4:1), écrit en entier un nom abrégé (4:6), s'arrête au bas de la page (*Jean* 1:34, donné ici en entier), lit `ηνεωχθησαν` où
+  Tischendorf lit `ανεωχθησαν` (3:16), et remplit un trou autrement que lui (1:11) ;
+- le commentaire de Tischendorf, lu en entier : il confirme les graphies surprenantes que nos lecteurs avaient signalées.
 
-Le 1er janvier 2027 : 324 manuscrits, 97 174 versets ; 106 attendent encore une transcription. Chaque verset de plus de 25 lettres a
-été confronté au même verset du SBLGNT et du texte byzantin ; une vingtaine seulement ne leur
-ressemblent pas, et ce sont des variantes, des fragments trop courts ou un autre découpage.
+`024-tischendorf-1869.txt` garde la lecture ligne par ligne, et `024-tischendorf-1869-notes.tsv` les remarques de l'éditeur. À savoir :
 
-**Libre, on la prend ; protégée, on fait la nôtre** — décision de l'auteur du même jour.
-Le texte d'un scribe n'appartient à personne, mais la transcription d'un savant peut
-être sous licence, surtout ce qu'il restitue. Quand elle l'est, on lit la photo et on
-transcrit soi-même, sans recopier ses lettres entre crochets. Une clause non commerciale,
-comme celle d'Abegg pour Qumrân, passe tant que l'app et le site sont gratuits : c'est le
-cas de `arc-abegg/`.
+- ==le début de *Marc* et celui de *Luc* ont disparu== : les premières lignes étaient à l'encre rouge. « Fils de Dieu », en *Marc* 1:1, est
+  restitué par l'éditeur. Ne jamais citer ce codex pour ces mots ;
+- en *Luc* 20:31, le scribe avait d'abord écrit « semence », puis l'a remplacé par « enfants » ;
+- il garde *Marc* 15:28, « il a été compté parmi les sans-loi », que les plus anciens n'ont pas ;
+- *Luc* 20:30 a ici sa phrase entière, « et le deuxième prit la femme », que le SBLGNT réduit à trois mots ;
+- deux pages portent la table des chapitres de *Matthieu*. Elle n'est pas recopiée.

@@ -2229,16 +2229,26 @@
   },
   "024": {
    "intf": 20024,
-   "nom": null,
+   "nom": "Guelferbytanus A",
    "date": "VI",
    "siecle": 6,
    "livres": [
     "Mt",
+    "Mk",
+    "Lk",
     "Jn"
    ],
    "igntp": [],
-   "versets": 143,
-   "omis": 0
+   "versets": 517,
+   "omis": 0,
+   "edition": "Constantin Tischendorf, Monumenta sacra inedita. Nova collectio, t. VI, Leipzig, 1869",
+   "droits": "domaine public",
+   "adresse": "https://books.google.com/books?id=XUNAAAAAYAAJ",
+   "livres_de_l_edition": [
+    "Mk",
+    "Lk",
+    "Jn"
+   ]
   },
   "025": {
    "intf": 20025,

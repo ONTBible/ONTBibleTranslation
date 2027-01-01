@@ -30,7 +30,7 @@ TRANSCRIPTIONS = REPOSITORY / "sources/grc-manuscripts"
 # Les manuscrits que personne n'a transcrits librement, recopiés d'une édition ancienne.
 EDITIONS = TRANSCRIPTIONS / "editions"
 # La transcription de Münster s'arrête au bas d'une page, au milieu de ces versets ; l'édition les donne entiers.
-STOPS_SHORT = {"025": {"1Jn.1.6", "1Jn.2.2"}}
+STOPS_SHORT = {"024": {"Jn.1.34"}, "025": {"1Jn.1.6", "1Jn.2.2"}}
 LIBRARY = Path(os.environ.get("ONT_MANUSCRIPTS", Path.home() / "ONTBible/manuscrits")) / "grec/entiers"
 SERVICE = "https://ntvmr.uni-muenster.de/community/vmr/api/"
 # Le serveur de Birmingham ne répond pas toujours : on prend la copie des archives du web.

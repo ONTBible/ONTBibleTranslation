@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 10. Empreinte de la section : `c296a4235a695701`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 10. Empreinte de la section : `1c3c81f482ba3c90`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - ==le scribe saute d'une phrase à l'autre quand deux phrases finissent pareil== : *Romains* 2:13 et le début de 6:23, la fin de
   *1 Corinthiens* 15:44. Ce n'est pas une autre version du texte, c'est un œil qui a glissé ;
