@@ -67,7 +67,7 @@ CHAMPS = {
 FORMES_DE_LETTRE = {"grande", "petite", "suspendue"}
 SIGNES_APRES = {"maqqef", "paseq"}
 # Les mots français de la notation des manuscrits grecs (sources/README.md).
-EDITORIAL_WORDS = re.compile(r"correcteur( \w+)?|la même main|1re main|perdu|rien|ou,")
+EDITORIAL_WORDS = re.compile(r"correcteur( \w+)?|la même main|1re main|perdu|blanc|rien|ou,")
 
 
 def manuscript_complaints(folder: Path, licence: str, author: str, witness: str, foreign_sign: str) -> list[str]:

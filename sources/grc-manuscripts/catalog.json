@@ -1901,6 +1901,33 @@
    "versets": 475,
    "omis": 0
   },
+  "010": {
+   "intf": 20010,
+   "nom": "Augiensis",
+   "date": "IX",
+   "siecle": 9,
+   "livres": [
+    "Ro",
+    "1Co",
+    "2Co",
+    "Ga",
+    "Eph",
+    "Php",
+    "Col",
+    "1Th",
+    "2Th",
+    "1Ti",
+    "2Ti",
+    "Tit",
+    "Phm"
+   ],
+   "igntp": [],
+   "versets": 1923,
+   "omis": 0,
+   "edition": "Frederick H. Scrivener, An Exact Transcript of the Codex Augiensis, Cambridge, 1859",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/gtu_32400001627474"
+  },
   "011": {
    "intf": 20011,
    "nom": null,
@@ -4016,7 +4043,6 @@
   "P67",
   "P99",
   "P142",
-  "010",
   "027",
   "046",
   "051",
