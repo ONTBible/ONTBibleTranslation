@@ -17,7 +17,7 @@ Chez Homère, (*hadēs* / ᾅδης) est quelqu'un : le dieu qui règne sur les 
 
 Quand il a fallu mettre en grec le domaine où descendent les morts, les traducteurs de la Septante ont pris ce mot-là : (**shəʾōl** / שְׁאוֹל | *hadēs* / ᾅδης), 39 fois sur 55 emplois comparés. L'hébreu nomme un lieu, non un dieu. ==Le nom grec est resté, le personnage est tombé.==
 
-« Enfer » rend mal ce mot. Dans le psaume que [[Kefaʾ|Kéfāʾ]] cite, celui qui parle compte bien n'y être pas laissé : « *tu n'abandonneras pas mon* **nèfèsh** *au* hadēn » (*Actes* 2:27). L'hébreu y a bien **shəʾōl** (*Psaumes* 16:10).
+« Enfer » rend mal ce mot. Dans le psaume que [[Kefaʾ|Kéfāʾ]] cite, celui qui parle compte bien n'y être pas laissé : « *tu n'abandonneras pas ma* **nèfèsh** *au* hadēn » (*Actes* 2:27). L'hébreu y a bien **shəʾōl** (*Psaumes* 16:10).
 
 ### En bas, avec des portes
 

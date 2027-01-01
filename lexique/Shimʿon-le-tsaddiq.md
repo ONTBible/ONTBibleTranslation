@@ -23,7 +23,7 @@ Le Talmud garde de son service un signe : pendant les quarante ans où il fut **
 
 ## Lequel des deux
 
-Deux hommes nommés Shimʿōn, chacun fils d'un Ḥonyo, ont été **kohén gādōl** à environ un siècle d'écart, et la tradition hésite entre eux. *Yōséf bén MattithYāhū* (Josèphe) donne le surnom au premier : on l'appelait ainsi, écrit-il, pour sa piété envers **ʾĔlohīm** et sa bienveillance envers les siens (*Antiquités judaïques* XII, 2, 5). Ben Sira, lui, chante « Shimʿōn, fils de Ḥonyo, le **kohén gādōl** », qu'on prend souvent pour le second : sous lui la maison fut réparée et le Temple fortifié, et Ben Sira le montre sortant de la maison du voile ==« comme l'étoile du matin au milieu des nuées »== (*Siracide* 50:1-6).
+Deux hommes nommés Shimʿōn, chacun fils d'un Ḥonyo, ont été **kohén gādōl** à environ un siècle d'écart, et la tradition hésite entre eux. *Yōséf bén MattithYāhū* (Josèphe) donne le surnom au premier : on l'appelait ainsi, écrit-il, pour sa piété envers **ʾĔlohīm** et sa bienveillance envers les siens (*Antiquités juives* XII, 2, 5). Ben Sira, lui, chante « Shimʿōn, fils de Ḥonyo, le **kohén gādōl** », qu'on prend souvent pour le second : sous lui la maison fut réparée et le Temple fortifié, et Ben Sira le montre sortant de la maison du voile ==« comme l'étoile du matin au milieu des nuées »== (*Siracide* 50:1-6).
 
 ==On ne sait pas avec certitude lequel des deux la mémoire a gardé== ; la plupart des savants récents penchent pour le second.
 
@@ -53,7 +53,7 @@ Onze autres personnes le portent.
 
 - [*Mishnah*, *ʾĀvōth* 1:2-3](https://mechon-mamre.org/b/h/h49.htm), en hébreu : les trois choses sur quoi le monde tient, et ʾAntigonos de Sokho après lui.
 - [Talmud de Babylone, *Yōmāʾ* 39a](https://mechon-mamre.org/b/l/l2504.htm), en hébreu : les quarante ans de son service, et le sort qui montait à droite.
-- [Flavius Josèphe, *Antiquités judaïques*, XII, 2, 5](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : « *on l'appelait Simon le Juste* ».
+- [Flavius Josèphe, *Antiquités juives*, XII, 2, 5](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : « *on l'appelait Simon le Juste* ».
 - [*Siracide* 50](https://ebible.org/eng-web/SIR50.htm), dans la World English Bible : la maison réparée, le Temple fortifié, l'étoile du matin.
 - [« Simeon the Just », *Wikipedia*](https://en.wikipedia.org/wiki/Simeon_the_Just) : les deux hommes, et les savants qui tiennent pour l'un ou pour l'autre.
 

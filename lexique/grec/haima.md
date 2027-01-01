@@ -16,7 +16,7 @@ Les Grecs l'employaient encore pour la parenté, être du même sang, et pour le
 
 ### Le mot du *dam*
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, l'accord est presque parfait : (*dam* / דַּם | *haima* / αἷμα), 299 fois sur 315 emplois comparés. Et l'hébreu dit pourquoi ce liquide n'est pas comme un autre : « *le* **nèfèsh** *du* **bāsāř** *est dans le sang* » (*Lévitique* 17:11). ==Verser le sang, c'est verser la vie.== Dans le même verset, **YHWH** le donne pour l'autel.
+Dans la Septante, la traduction grecque de la Bible hébraïque, l'accord est presque parfait : (*dam* / דַּם | *haima* / αἷμα), 299 fois sur 315 emplois comparés. Et l'hébreu dit pourquoi ce liquide n'est pas comme un autre : « *la* **nèfèsh** *du* **bāsāř** *est dans le sang* » (*Lévitique* 17:11). ==Verser le sang, c'est verser la vie.== Dans le même verset, **YHWH** le donne pour l'autel.
 
 ### Le sang versé
 

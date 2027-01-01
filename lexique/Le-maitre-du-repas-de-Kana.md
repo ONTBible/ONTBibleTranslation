@@ -1,4 +1,4 @@
-# Le maître du repas de Kana
+# Le maître du repas de Qānāh
 
 ## Il goûte
 

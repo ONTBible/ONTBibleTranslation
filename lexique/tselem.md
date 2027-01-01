@@ -51,7 +51,7 @@ Un commentaire juif ancien de l'*Exode*, la *Mekhilta*, l'a raconté. Un roi ent
 
 ## Le pluriel
 
-Au pluriel : **tsalmé**.
+Au pluriel, devant un autre nom : **tsalmé**, « les images de ».
 
 ## D'où nous le savons
 

@@ -68,7 +68,7 @@ Trois autres personnes le portent.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quinze fois. En *Exode* 17:12, **ʾĕmūnāh** est le premier des quarante-neuf emplois du mot.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées חוּר : le nom, de sens « douteux », et l'étoffe blanche.
 - [*Encyclopaedia Judaica*, « Hur »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hur) : le nom « probablement » lié au dieu Horus, et les traditions sur Ḥūř.
-- [Flavius Josèphe, *Antiquités judaïques*](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston, livre III, 2, 4 : Ḥūř, mari de Miřyām.
+- [Flavius Josèphe, *Antiquités juives*](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston, livre III, 2, 4 : Ḥūř, mari de Miřyām.
 - [*Shəmōth Řabbāh* 41:7](https://www.sefaria.org/Shemot_Rabbah.41.7) et [Talmud de Babylone, *Sanhédřīn* 7a](https://www.sefaria.org/Sanhedrin.7a) : sa mort devant le veau. [Rachi, sur *Exode* 24:14](https://www.sefaria.org/Rashi_on_Exodus.24.14) : fils de Kālév et de Miřyām.
 
 ## Source

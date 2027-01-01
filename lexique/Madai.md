@@ -37,7 +37,7 @@ Les villes qu'il touche : [[Bavel|Bāvèl]] et [[Ninweh|Nīnəwéh]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom du peuple y paraît seize fois, et « le Mède » une fois, en *Daniel* 11:1.
 - [Jona Lendering, « Medes », *Livius*](https://www.livius.org/articles/people/medes/) : le pays, les clans, la première mention sous Salmanasar III (858-824), la défaite devant Cyrus en 550 ou 549. Il prévient que les sources sur leur royaume sont peu sûres.
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nineveh), 2e éd., 2007, à l'article « Nineveh » : la prise de la ville en 612.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : de Madai viennent ceux que les Grecs appellent Mèdes.
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : de Madai viennent ceux que les Grecs appellent Mèdes.
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Formes

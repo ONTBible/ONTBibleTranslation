@@ -29,7 +29,7 @@ Le nom voisin, dans une autre maison : [[Loud|Lūd]].
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît trois fois : *Genèse* 10:13, *1 Chroniques* 1:11 et *Jérémie* 46:9.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לוּד : un peuple d'Afrique du nord-orient, distinct de la Lydie.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : il avoue ne rien savoir d'eux, « *que leurs noms* ».
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : il avoue ne rien savoir d'eux, « *que leurs noms* ».
 
 ## Formes
 

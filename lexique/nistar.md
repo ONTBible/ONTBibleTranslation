@@ -60,7 +60,7 @@ Un chant, deux emplois : ce qui échappe au regard d'un homme sur lui-même, et 
 
 ## Le pluriel
 
-Au pluriel : **Nistāřōth**.
+Au pluriel : **nistāřōth**.
 
 ## D'où nous le savons
 

@@ -60,7 +60,7 @@ Quatre autres personnes le portent.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y désigne plusieurs hommes ; celui-ci est dans *Genèse* 10 et 11, et dans *1 Chroniques* 1.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées עֵבֶר et עִבְרִי : « l'autre côté » ; l'Hébreu comme « celui qui vient d'au-delà », de l'Euphrate selon la tradition hébraïque. À l'entrée חֲצַרְמָוֶת, le Hadramaout.
 - [==La Bible grecque des Septante==, *Genèse* 14](https://www.ellopos.net/elpenor/physis/septuagint-genesis/14.asp?pg=2), verset 13 : Ἄβραμ τῷ περάτῃ.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : c'est de Héber que l'on a d'abord appelé les Juifs « Hébreux ».
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : c'est de Héber que l'on a d'abord appelé les Juifs « Hébreux ».
 - [« Ḫabiru », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/habiru) : Moshe Greenberg y décrit ces gens, puis l'article résume le débat sur les Hébreux.
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 

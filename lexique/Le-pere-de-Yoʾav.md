@@ -15,7 +15,7 @@ Bien plus tard, l'historien juif Josèphe l'appelle Suri. Il ne dit pas d'où il
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ.
-- [Flavius Josèphe, *Antiquités judaïques*, VII, 1](https://www.gutenberg.org/ebooks/2848), dans la traduction anglaise de Whiston : « Joab, dont le père était Suri ».
+- [Flavius Josèphe, *Antiquités juives*, VII, 1](https://www.gutenberg.org/ebooks/2848), dans la traduction anglaise de Whiston : « Joab, dont le père était Suri ».
 
 ## Source
 

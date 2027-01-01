@@ -13,7 +13,7 @@ Un linge qu'on passe tout autour, et l'on ne voit plus rien. Le verbe (*perikalu
 
 Il sert à deux scènes très différentes. Dans la première, on se moque de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pendant la nuit de son arrestation. *Marc* dit qu'on lui couvre le visage (*Marc* 14:65). *Luc* écrit : « *l'ayant* perikalupsantes, *ils l'interrogeaient en disant : Parle en* **nāvīʾ**, *qui est celui qui t'a frappé ?* » (*Luc* 22:64). Le jeu suppose qu'il ne voit pas.
 
-Dans la seconde, c'est de l'or. L'arche de la **bəřīth** se trouve derrière le second voile, « perikekalummenēn *d'or de tous côtés* » (*Hébreux* 9:4). Le verbe ne dit donc pas à lui seul si l'on cache ou si l'on pare.
+Dans la seconde, c'est de l'or. Le coffre de la **bəřīth** se trouve derrière le second voile, « perikekalummenēn *d'or de tous côtés* » (*Hébreux* 9:4). Le verbe ne dit donc pas à lui seul si l'on cache ou si l'on pare.
 
 ## D'où nous le savons
 

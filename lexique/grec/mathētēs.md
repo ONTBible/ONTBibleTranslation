@@ -23,7 +23,7 @@
 
 « *Un* mathētēs *n'est pas au-dessus du maître* » (*Matthieu* 10:24). Mais il lui suffit de devenir comme lui, dit le verset d'après. ==L'élève cherche à ressembler à celui qui l'enseigne.==
 
-Le prix est haut. Celui qui vient à lui « *et ne hait pas son père et sa mère* […] *et jusqu'à son* **nèfèsh**, *ne peut pas être mon* mathētēs » (*Luc* 14:26). Tous ne restent pas : « *beaucoup de ses* mathētai *s'en retournèrent, et ils ne marchaient plus avec lui* » (*Jean* 6:66). Le mot est donc plus large que les Douze.
+Le prix est haut. Celui qui vient à lui « *et ne hait pas son père et sa mère* […] *et jusqu'à sa* **nèfèsh**, *ne peut pas être mon* mathētēs » (*Luc* 14:26). Tous ne restent pas : « *beaucoup de ses* mathētai *s'en retournèrent, et ils ne marchaient plus avec lui* » (*Jean* 6:66). Le mot est donc plus large que les Douze.
 
 Un signe les fera reconnaître : « *à ceci tous sauront que vous êtes mes* mathētai, *si vous avez de l'amour les uns pour les autres* » (*Jean* 13:35).
 

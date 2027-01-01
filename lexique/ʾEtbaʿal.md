@@ -31,7 +31,7 @@ Sa fille : [[ʾĪzèvèl]]. Son gendre : [[ʾAḥʾāv]]. Son pays : [[Tsīdon]]
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *1 Rois* 16:31, son unique emploi, et *1 Rois* 17:9-12.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אתבעל : « avec Baʿal, c'est-à-dire vivant sous sa faveur », et les formes grecques du nom.
 - [« Ethbaal », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ethbaal) : « *Baal is with him* », prononcé peut-être *Ittobaʿal*, et les autres rois du même nom.
-- [Flavius Josèphe, *Antiquités judaïques*, VIII, 13](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_VIII), traduction anglaise de William Whiston : l'année sans pluie, d'après Ménandre. [*Contre Apion*, I, 18](https://en.wikisource.org/wiki/Against_Apion/Book_I) : le prêtre d'ʿAshtořèth, le meurtre et les trente-deux ans.
+- [Flavius Josèphe, *Antiquités juives*, VIII, 13](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_VIII), traduction anglaise de William Whiston : l'année sans pluie, d'après Ménandre. [*Contre Apion*, I, 18](https://en.wikisource.org/wiki/Against_Apion/Book_I) : le prêtre d'ʿAshtořèth, le meurtre et les trente-deux ans.
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010. *Luc* 4:25-26.
 
 ## Source

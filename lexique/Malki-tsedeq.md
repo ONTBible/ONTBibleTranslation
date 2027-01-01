@@ -55,7 +55,7 @@ Sa ville : [[Shālém]].
 - ==Le texte hébreu== du codex de Leningrad, compté : son nom y paraît deux fois. Le mot **kohén** y paraît pour la première fois en *Genèse* 14:18.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 267-270 : les deux sens du nom, et la question du dixième.
 - [La Septante, *Genèse*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), la vieille traduction grecque, au verset 14:20 : « *Abram lui donna le dixième* ». [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rouleau araméen de Qumrân, traduction anglaise de John C. Reeves, colonne 22, dit de même.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 10](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : « *le roi juste* ».
+- [Flavius Josèphe, *Antiquités juives*, I, 10](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : « *le roi juste* ».
 - [*Encyclopaedia Judaica*, « Melchizedek »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/melchizedek) : la dispute sur le dixième, et les traditions sur son origine.
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 8 fois.
 

@@ -21,7 +21,7 @@ NəthanʾÉl est un des cinq **sāřīm**, les responsables que le **mèlèkh** 
 
 Dix autres personnes le portent.
 
-- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl de Kana en Gālīl]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl de Qānāh en Gālīl]]
 - [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl de la seconde famille de YədaʿYāh]]
 - [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, fils de Tsūʿāř]]
 - [[Netanʾel-fils-de-Yishay|NəthanʾÉl, fils de Yishay]]

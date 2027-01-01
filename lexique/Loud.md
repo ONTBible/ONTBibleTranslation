@@ -36,7 +36,7 @@ Le nom voisin, dans l'autre maison : [[Loudim|Lūdīm]].
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Lūd y paraît cinq fois, et les Lūdīm trois fois.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), premier siècle, dans la traduction anglaise de William Whiston : « *Laud fonda les Laudites, qu'on appelle maintenant les Lydiens* ».
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), premier siècle, dans la traduction anglaise de William Whiston : « *Laud fonda les Laudites, qu'on appelle maintenant les Lydiens* ».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 206 : la lecture habituelle, la difficulté de la carte, et l'hypothèse de *Lubdu* ; p. 212, pour les Lūdīm, un peuple d'Afrique qu'on ne sait pas situer.
 
 ## Formes

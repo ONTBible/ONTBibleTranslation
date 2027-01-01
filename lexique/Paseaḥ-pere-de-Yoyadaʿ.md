@@ -14,7 +14,7 @@
 
 ## Un surnom devenu un nom ?
 
-Le même verbe, boiter, sert à raconter l'accident de [[Mefivoshet|Məfīvoshèth]], le petit-fils de [[Shaʾul-fils-de-Qish|Shāʾūl]] : à cinq ans, il tombe des bras de [[La-nourrice-de-Mefivoshet|sa nourrice]] (*2 Samuel* 4:4). De Pāséaḥ, on ne sait pas s'il boitait. On connaît son fils, [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]], qui refait la porte de la Yəshānāh à [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 3:6). Une famille de serviteurs du Temple s'appelle aussi [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Esdras* 2:49).
+Le même verbe, boiter, sert à raconter l'accident de [[Mefivoshet|Məfīvoshèth]], le petit-fils de [[Shaʾul-fils-de-Qish|Shāʾūl]] : à cinq ans, il tombe pendant que [[La-nourrice-de-Mefivoshet|sa nourrice]] s'enfuit avec lui (*2 Samuel* 4:4). De Pāséaḥ, on ne sait pas s'il boitait. On connaît son fils, [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]], qui refait la porte de la Yəshānāh à [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 3:6). Une famille de serviteurs du Temple s'appelle aussi [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Esdras* 2:49).
 
 ## Voir aussi
 

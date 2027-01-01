@@ -43,7 +43,7 @@ Où la rencontre a lieu : la vallée de [[Shāwéh]].
 
 - ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît deux fois, en *Genèse* 14:18 et en *Psaumes* 76:3 (76:2).
 - [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rouleau araméen de Qumrân, traduction anglaise de John C. Reeves, colonne 22 : « *Salem, c'est-à-dire Jérusalem* ».
-- [Flavius Josèphe, *Antiquités judaïques*, I, 10](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : « *plus tard, on appela Salem Jérusalem* ».
+- [Flavius Josèphe, *Antiquités juives*, I, 10](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : « *plus tard, on appela Salem Jérusalem* ».
 - [La Septante, *Genèse*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), la vieille traduction grecque, au verset 33:18 : « *à Salem, ville de Sichem* ».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 268 : *Uru-salim*, le nom de Jérusalem dans les tablettes d'Amarna, et la forme courte, qu'on n'y trouve pas.
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.

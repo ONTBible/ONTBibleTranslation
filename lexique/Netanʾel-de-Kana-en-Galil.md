@@ -1,4 +1,4 @@
-# NəthanʾÉl de Kana en Gālīl
+# NəthanʾÉl de Qānāh en Gālīl
 
 ## Prononciation
 
@@ -17,7 +17,7 @@
 
 [[Filippos-l-un-des-Douze|Filippos]] vient de rencontrer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il court le dire à NəthanʾÉl : celui dont parlent [[Mosheh|Moshèh]] et les **nəvīʾīm**, ceux qui portaient la parole de **YHWH**, nous l'avons trouvé. Il vient de [[Natsrat|Nātsəřath]].
 
-NəthanʾÉl n'est pas convaincu : « *De [[Natsrat|Nātsəřath]], peut-il venir quelque chose de bon ?* » (*Jean* 1:46). Lui-même est de Kana, un village du même [[Galil|Gālīl]] (*Jean* 21:2). [[Filippos-l-un-des-Douze|Filippos]] ne discute pas : « *Viens et vois* ».
+NəthanʾÉl n'est pas convaincu : « *De [[Natsrat|Nātsəřath]], peut-il venir quelque chose de bon ?* » (*Jean* 1:46). Lui-même est de [[Qanah-de-Galil|Qānāh]], un village du même [[Galil|Gālīl]] (*Jean* 21:2). [[Filippos-l-un-des-Douze|Filippos]] ne discute pas : « *Viens et vois* ».
 
 ## Sous le figuier
 

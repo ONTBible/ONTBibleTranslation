@@ -48,7 +48,7 @@ Trois autres personnes le portent.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Deux versets le nomment : *Nombres* 31:8 et *Josué* 13:21.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חוּר : le sens du nom est « douteux » ; un roi de Midyān parmi les porteurs.
-- [Flavius Josèphe, *Antiquités judaïques*](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston, livre IV, 7, 1 : les cinq rois de Midyān.
+- [Flavius Josèphe, *Antiquités juives*](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston, livre IV, 7, 1 : les cinq rois de Midyān.
 
 ## Source
 
