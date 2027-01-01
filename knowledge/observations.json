@@ -9928,31 +9928,32 @@
   },
   {
    "id": "OBS-0427",
-   "genre": "question",
-   "titre": "Quel écrit venait avant Jacques dans le petit livre d'Oxyrhynque ?",
+   "genre": "histoire",
+   "titre": "Un petit livre d'Oxyrhynque commençait par la lettre de Jacques",
    "aliases": [
-    "0173"
+    "0173",
+    "PSI 5"
    ],
-   "texte": "Le feuillet 0173 porte les numéros 17 et 18, et il en est à Jacques 1:25-27. Il y avait donc avant lui un autre texte, court. On ne sait pas lequel. En comptant les lettres par page, on saurait combien de pages Jacques 1:1-25 occupait, et combien il en restait pour l'inconnu.",
+   "texte": "Le feuillet 0173 porte les numéros 17 et 18. Son éditeur en concluait que le livre contenait un autre écrit bref en plus de Jacques. Notre lecteur a traduit « avant Jacques », et c'était faux. Le calcul le montre : la page 17 porte 115 lettres, et Jacques en a 1 826 avant elle, soit 15,9 pages. Jacques remplissait donc les seize premières pages. S'il y avait un autre écrit, il venait après.",
    "appuis": [
     "sources/grc-manuscripts/0173.jsonl",
     "PSI I, n° 5"
    ],
-   "verifie": "Numéros lus dans l'édition. Le calcul n'est pas fait.",
+   "verifie": "Page de l'édition relue sur l'image ; lettres comptées dans le SBLGNT. Un titre ou une page plus serrée peut déplacer le compte d'une page.",
    "date": "2027-01-01"
   },
   {
    "id": "OBS-0428",
-   "genre": "question",
-   "titre": "La page 52 d'un codex perdu de Shāʾūl",
+   "genre": "histoire",
+   "titre": "La page 52 d'un codex perdu dit que Romains venait juste avant 1 Corinthiens",
    "aliases": [
     "0185"
    ],
-   "texte": "Le verso de 0185 porte le numéro 52, et il en est à 1 Corinthiens 2:13 à 3:2. Le même calcul dirait si la lettre aux Romains le précédait.",
+   "texte": "Le verso de 0185 porte le numéro 52. Sa page 51 tenait environ 742 lettres. Avant elle, 1 Corinthiens en occupe 3,6, et la lettre aux Romains 46 : en tout 49,6 pages, pour 50 à remplir. Ce livre du IVe siècle s'ouvrait donc, selon toute apparence, par Romains, suivie aussitôt de 1 Corinthiens. Le papyrus P46, plus ancien, met Hébreux entre les deux : ici, il n'y a pas la place.",
    "appuis": [
     "sources/grc-manuscripts/0185.jsonl"
    ],
-   "verifie": "Numéro donné par Wessely. Le calcul n'est pas fait.",
+   "verifie": "Numéro donné par Wessely ; lettres comptées dans le SBLGNT. La taille de page est une moyenne sur une seule page. Ordre de P46 lu dans la fiche de l'INTF, page par page.",
    "date": "2027-01-01"
   },
   {
