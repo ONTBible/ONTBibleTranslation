@@ -9627,6 +9627,122 @@
    ],
    "verifie": "compté dans les six relevés : 437",
    "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0410",
+   "genre": "manuscrit",
+   "titre": "Le Porphyrianus saute quand deux phrases finissent pareil",
+   "aliases": [
+    "Porphyrianus",
+    "025",
+    "saut du même au même",
+    "homéotéleute",
+    "omission",
+    "Romains 6:23"
+   ],
+   "texte": "Dans le codex 025, Romains 2:12 finit par « seront jugés » et le verset 13 par « seront rendus justes » : le verset 13 manque. En 6:22-23, l'œil passe d'une « vie sans fin » à l'autre, et « le salaire de la faute, c'est la mort » disparaît. En 1 Corinthiens 15:44, il passe d'un « corps du souffle » à l'autre. Un verset absent d'un manuscrit n'est donc pas d'abord une autre doctrine : on regarde comment finit la phrase d'avant.",
+   "appuis": [
+    "Romains 2:13",
+    "Romains 6:22-23",
+    "1 Corinthiens 15:44",
+    "sources/grc-manuscripts/025.jsonl"
+   ],
+   "verifie": "les trois passages relus dans notre transcription",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0411",
+   "genre": "manuscrit",
+   "titre": "La louange finale de Romains écrite deux fois dans le même livre",
+   "aliases": [
+    "doxologie",
+    "Romains 16:25-27",
+    "Romains 14",
+    "Porphyrianus",
+    "025"
+   ],
+   "texte": "Le codex 025 porte « À celui qui a la force de vous affermir… » après Romains 14:23, puis encore à la fin de la lettre. D'autres manuscrits la mettent à un seul des deux endroits. Le scribe, ou celui qu'il copiait, connaissait donc les deux places et n'a pas voulu choisir. Les deux copies ne sont pas identiques : « nous affermir » la première fois, « vous affermir » la seconde.",
+   "appuis": [
+    "Romains 14:24-26",
+    "Romains 16:25-27",
+    "sources/grc-manuscripts/025.jsonl"
+   ],
+   "verifie": "les deux textes lus lettre à lettre ; les autres manuscrits d'après leurs références dans sources/grc-manuscripts/",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0412",
+   "genre": "manuscrit",
+   "titre": "Le Porphyrianus était un livre pour lire devant l'assemblée",
+   "aliases": [
+    "lectionnaire",
+    "lecture publique",
+    "blanc",
+    "Porphyrianus",
+    "025",
+    "fêtes"
+   ],
+   "texte": "Le scribe du 025 a noté lui-même où commencent et où finissent les lectures, et en haut des pages les jours où on les lit : en face de 2 Pierre 1, « pour la transfiguration » ; en face de 1 Corinthiens 15, « pour ceux qui se sont endormis » ; en face de Galates 3, « pour la naissance du Christ ». Ses blancs dans la ligne servent donc d'abord à la voix. Un blanc de ce livre ne se lit pas comme un blanc du codex de Leningrad.",
+   "appuis": [
+    "Tischendorf, Monumenta sacra inedita, Nova collectio, t. V, Leipzig, 1865, p. XIV"
+   ],
+   "verifie": "page XIV lue sur l'image",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0413",
+   "genre": "manuscrit",
+   "titre": "1 Jean 5:7 dans le Porphyrianus : trois témoins, pas six",
+   "aliases": [
+    "comma johannique",
+    "1 Jean 5:7",
+    "trois témoins",
+    "Porphyrianus",
+    "025"
+   ],
+   "texte": "Au IXe siècle encore, le codex 025 écrit : « car ils sont trois qui témoignent, le souffle et l'eau et le sang ». Les mots sur le Père, la Parole et le Souffle « dans le ciel » n'y sont pas. Le passage suit sans trou, sur une page lisible.",
+   "appuis": [
+    "1 Jean 5:7-8",
+    "sources/grc-manuscripts/025.jsonl"
+   ],
+   "verifie": "passage relu dans notre transcription, page sans lacune",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0414",
+   "genre": "methode",
+   "titre": "La largeur d'une ligne dit si l'on a sauté une lettre",
+   "aliases": [
+    "largeur de ligne",
+    "contrôle",
+    "transcription",
+    "double lecture"
+   ],
+   "texte": "En copiant une page imprimée, on compare la largeur de chaque ligne sur l'image à la somme des largeurs de ses lettres. Un écart d'environ une lettre se relit. Ce contrôle ne demande ni reconnaissance automatique ni connaissance du texte. Il ne voit pas une lettre prise pour une autre de même largeur, ni un iota oublié.",
+   "appuis": [
+    "sources/README.md, notice du 025"
+   ],
+   "verifie": "employé par plusieurs lecteurs du 025 ; il a trouvé au moins trois fautes que l'œil avait laissées",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0415",
+   "genre": "erreur",
+   "titre": "Celui qui connaît le texte écrit ce qu'il attend, non ce qu'il voit",
+   "aliases": [
+    "mémoire",
+    "transcription",
+    "faute de lecture",
+    "graphie"
+   ],
+   "texte": "En lisant le 025, trois lecteurs ont d'abord écrit la forme correcte à la place de la forme gravée : deux lambdas dans « allégorie » là où l'édition n'en a qu'un, un seul dans « adultères » là où elle en a deux. Savoir le verset rend la lecture plus rapide et moins fidèle. C'est pourquoi deux personnes lisent sans se voir, et pourquoi une faute étrange se garde tant que l'image la montre.",
+   "appuis": [
+    "Galates 4:24",
+    "Jacques 4:4",
+    "sources/README.md, notice du 025"
+   ],
+   "verifie": "relevé par les lecteurs eux-mêmes, puis vérifié sur l'image agrandie",
+   "date": "2027-01-01"
   }
  ]
 }

@@ -752,11 +752,35 @@ Münster nous en donnait *Marc* ; *Luc* 1:20-32 et 1:64-79, 29 versets, viennent
 À savoir : en *Luc* 1:28, malgré le grattage, Tischendorf est sûr d'un point : « bénie es-tu entre les femmes », que d'autres
 manuscrits ajoutent là, ne peut pas y avoir été.
 
+Le codex Porphyrianus (025, « P », IXe siècle) est un palimpseste qui appartenait à Porphyre Ouspenski : sous un
+texte achevé en 1301, les *Actes*, les lettres catholiques, toutes les lettres de *Shaʾul*, *Hébreux* comprise, et l'*Apocalypse*.
+Münster nous en donnait *Actes*, *Apocalypse*, *Jude* et le début de *1 Jean*. Les dix-neuf autres lettres et la suite de *1 Jean*,
+2 588 versets, viennent de Tischendorf, *Monumenta sacra inedita*, *Nova collectio*, t. V, 1865, dans le domaine public.
+364 pages lues à l'œil par deux lecteurs qui ne se voyaient pas. Les contrôles :
+
+- 8 698 lignes lues deux fois : 22 diffèrent par des lettres, toutes tranchées sur l'image ;
+- *1 Jean* et *Jude*, comparées à Münster : 27 versets communs. 24 sont identiques lettre à lettre ; deux autres s'arrêtent chez
+  Münster au bas d'une page (*1 Jean* 1:6 et 2:2), et nous les donnons entiers ; en *Jude* 16, Münster a un `ο` de plus ;
+- les feuillets perdus que Tischendorf énumère dans sa préface tombent exactement là où notre découpage s'interrompt ;
+- son commentaire, lu en entier : il confirme les graphies surprenantes que nos lecteurs avaient signalées.
+
+`025-tischendorf-1865.txt` garde la lecture ligne par ligne, et `025-tischendorf-1865-notes.tsv` un choix de ses remarques : lettres
+grattées, corrections, pages difficiles. À savoir :
+
+- ==le scribe saute d'une phrase à l'autre quand deux phrases finissent pareil== : *Romains* 2:13 et le début de 6:23, la fin de
+  *1 Corinthiens* 15:44. Ce n'est pas une autre version du texte, c'est un œil qui a glissé ;
+- ==la louange finale de *Romains* y est deux fois== : après le chapitre 14 (`Ro.14.24` à `14.26`) et à la fin (`Ro.16.25` à `16.27`) ;
+- *Hébreux* vient après *2 Thessaloniciens*, avant *1 Timothée* ;
+- en *1 Jean* 5:7-8, trois témoins seulement : le souffle, l'eau et le sang ;
+- la barre d'un mot abrégé ne couvre souvent que son milieu : elle est placée ici comme l'édition l'imprime, à une lettre près ;
+- les titres étaient à l'encre rouge, que le produit de Tischendorf ne réveille pas : presque tous sont douteux, et plusieurs manquent ;
+- les espaces entre les mots sont de nous. Le scribe laissait un blanc là où commence une lecture publique.
+
 ==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
 lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
 erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
 
-Le 1er janvier 2027 : 306 manuscrits, 94 224 versets. Chaque verset de plus de 25 lettres a
+Le 1er janvier 2027 : 306 manuscrits, 96 812 versets. Chaque verset de plus de 25 lettres a
 été confronté au même verset du SBLGNT et du texte byzantin ; une vingtaine seulement ne leur
 ressemblent pas, et ce sont des variantes, des fragments trop courts ou un autre découpage.
 
