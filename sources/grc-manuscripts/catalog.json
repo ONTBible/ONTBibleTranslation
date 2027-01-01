@@ -3128,15 +3128,22 @@
   },
   "0130": {
    "intf": 20130,
-   "nom": null,
+   "nom": "Sangallensis (fragments)",
    "date": "IX",
    "siecle": 9,
    "livres": [
-    "Mk"
+    "Mk",
+    "Lk"
    ],
    "igntp": [],
-   "versets": 30,
-   "omis": 0
+   "versets": 59,
+   "omis": 0,
+   "edition": "Constantin Tischendorf, Monumenta sacra inedita. Nova collectio, t. III, Leipzig, 1860, p. 295 à 298",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/Tischendorf.iv.monumentaSacraInedita.newcollection.subscript.6vols.1857-1870",
+   "livres_de_l_edition": [
+    "Lk"
+   ]
   },
   "0131": {
    "intf": 20131,
