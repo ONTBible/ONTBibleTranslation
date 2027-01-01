@@ -1,0 +1,46 @@
+# Manuscrit 058, ligne par ligne, d'après Carl Wessely, Griechische und koptische Texte theologischen Inhalts, III, Leipzig, 1912, n° 189.
+# Le numéro est celui de la ligne du manuscrit, telle que l'édition la donne ; a est la colonne de gauche, b celle de droite.
+# Le sigma s'écrit toujours σ. Le scribe ne sépare pas les mots : cette lecture non plus.
+# @59  numéro du verset, imprimé par l'éditeur dans la marge
+# ‾  trait qui remplace un ν en fin de ligne
+# [ου]  lettres que l'éditeur restitue
+# {α}  lettre incertaine
+# barre : mot abrégé
+# page 1, Mt 18:18 à Mt 18:23
+a01 @18 ε[πιτησγησε]
+a02 σταιδ[εδεμε]
+a03 νεεντ[ωο̅υ̅ρα]
+a04 νω·καιοσα{ε}[αν]
+a05 λυσητεπιτησ
+a06 [γ]ησεσταιλελυ
+a07 [με]ναεντωου
+a08 ρανω:
+a09 @19 [π]αλιναμηνλε
+a10 [γ]ωυμινοτι
+a11 εανδυοεξυμω‾
+a12 συμφωνησω
+b01 @22 {ο}{υ}[λεγωεωσεπτα]
+b02 κισ{α}[λλεωσεβδο]
+b03 μηκοντα[κισε]
+b04 @23 πτα: διατ[ου]
+b05 τοομοιωθ[ηηβα]
+b06 σιλειατων[ ]
+# page 2, Mt 18:25 à Mt 18:29
+a01 @26 [ ]{ν}{α}ι
+a02 [πεσων]ουνοδου
+a03 [λοσ π]ροσεκυνει
+a04 [αυ]τωλεγωνκ̅ε̅
+a05 μακροθυμησο‾
+a06 {ε}{π}εμεκαιπαν
+b01 @28 [ ]ναυ
+b02 [τωρ̅δη]ναρια
+b03 [καικρ]ατησασ
+b04 [α]υτονεπνι
+b05 @29 γενλεγωνα
+b06 ποδοσειτι[ο]
+b07 φειλεισπεσ[ων]
+b08 ουνοσυνδο[υ]
+b09 λοσαυτου{π}{α}
+b10 ρεκαλειαυτ[ον]
+b11 λεγωνμακρ[ο]
+b12 θυμησονεπε

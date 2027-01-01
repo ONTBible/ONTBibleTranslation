@@ -1,0 +1,15 @@
+# Manuscrit 061, ligne par ligne, d'après Theodor Zahn, Forschungen zur Geschichte des neutestamentlichen Kanons, t. III, Erlangen, 1884, p. 277-278.
+# Le numéro est celui de la ligne du manuscrit, telle que l'édition la donne.
+# Le sigma s'écrit toujours σ.
+# ......  lettres perdues
+# {α}  lettre incertaine
+# page 1, 1Ti 3:15 à 1Ti 3:16
+01 θυ ζωντοσ στυλο{σ}
+02 και εδραιωμα τησ αλη
+03 θειασ και ομολογουμε
+04 νωσ μεγα εστιν το τ{η}.
+05 ευσεβειασ μυστηρ...
+06 ω εφανερωθη ε......
+07 και εδ....
+# page 2, 1Ti 6:2 à 1Ti 6:2
+01 ..λαμβανομενοι..διδασκε και παρακαλει

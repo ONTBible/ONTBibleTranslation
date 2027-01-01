@@ -23,6 +23,48 @@
   "droits": "domaine public",
   "adresse": "https://archive.org/details/newtestamentmanu09sand"
  },
+ "0163": {
+  "nom": null,
+  "edition": "Bernard P. Grenfell et Arthur S. Hunt, The Oxyrhynchus Papyri, t. VI, Londres, 1908, n° 848",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/oxyrhynchuspappt06grenuoft"
+ },
+ "0173": {
+  "nom": null,
+  "edition": "Papiri greci e latini, t. I, Florence, 1912, n° 5",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/papirigrecielati01sociuoft"
+ },
+ "0174": {
+  "nom": null,
+  "edition": "Papiri greci e latini, t. II, Florence, 1913, n° 118",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/papirigrecielati02soci"
+ },
+ "0181": {
+  "nom": null,
+  "edition": "Carl Wessely, Griechische und koptische Texte theologischen Inhalts, III, Leipzig, 1912, n° 185",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/studienzurpalaeo1112unse"
+ },
+ "0182": {
+  "nom": null,
+  "edition": "Carl Wessely, Griechische und koptische Texte theologischen Inhalts, III, Leipzig, 1912, n° 188",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/studienzurpalaeo1112unse"
+ },
+ "0185": {
+  "nom": null,
+  "edition": "Carl Wessely, Griechische und koptische Texte theologischen Inhalts, IV, Leipzig, 1914, n° 235",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/studienzurpalaeo15unse"
+ },
+ "0186": {
+  "nom": null,
+  "edition": "Carl Wessely, Griechische und koptische Texte theologischen Inhalts, IV, Leipzig, 1914, n° 256",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/studienzurpalaeo15unse"
+ },
  "022": {
   "nom": "Purpureus Petropolitanus",
   "edition": "H. S. Cronin, Codex Purpureus Petropolitanus, Texts and Studies V, 4, Cambridge, 1899",
@@ -34,6 +76,18 @@
   "edition": "Henri Omont, « Notice sur un très ancien manuscrit grec de l'Évangile de saint Matthieu », Notices et extraits des manuscrits de la Bibliothèque nationale, t. XXXVI, 1900, et le feuillet complémentaire de 1901",
   "droits": "domaine public",
   "adresse": "https://archive.org/details/noticesuruntrsan0000omon"
+ },
+ "0237": {
+  "nom": null,
+  "edition": "Carl Wessely, Ein faijumisch-griechisches Evangelienfragment, Wiener Zeitschrift für die Kunde des Morgenlandes, t. XXVI, 1912, p. 270-274",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/wienerzeitschri04oriegoog"
+ },
+ "0241": {
+  "nom": null,
+  "edition": "J. Vernon Bartlet, A New Fifth-Sixth Century Fragment of 1 Timothy, Journal of Theological Studies, t. XVIII, 1917, p. 309-311",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/journaloftheologicalstudies18"
  },
  "025": {
   "nom": "Porphyrianus",
@@ -53,10 +107,83 @@
   "droits": "domaine public",
   "adresse": "https://archive.org/details/Tischendorf.iv.monumentaSacraInedita.newcollection.subscript.6vols.1857-1870"
  },
+ "029": {
+  "nom": null,
+  "edition": "Émile Amélineau, Notice des manuscrits coptes de la Bibliothèque nationale renfermant des textes bilingues du Nouveau Testament, Paris, 1895, p. 39-46",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/noticedesmanuscr00amel"
+ },
+ "0293": {
+  "nom": null,
+  "edition": "J. Rendel Harris, Biblical Fragments from Mount Sinai, Londres, 1890, n° 11",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/biblicalfragment00harruoft"
+ },
+ "0321": {
+  "nom": null,
+  "edition": "Constantin Tischendorf, Monumenta sacra inedita. Nova collectio, t. I, Leipzig, 1855, p. 11-16",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/bub_gb_n1lF1rG9g1EC"
+ },
+ "058": {
+  "nom": null,
+  "edition": "Carl Wessely, Griechische und koptische Texte theologischen Inhalts, III, Leipzig, 1912, n° 189",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/studienzurpalaeo1112unse"
+ },
+ "059": {
+  "nom": null,
+  "edition": "Carl Wessely, Griechische und koptische Texte theologischen Inhalts, III, Leipzig, 1912, n° 186",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/studienzurpalaeo1112unse"
+ },
  "06": {
   "nom": "Claromontanus",
   "edition": "Constantin Tischendorf, Codex Claromontanus sive Epistulae Pauli omnes Graece et Latine, Leipzig, 1852",
   "droits": "domaine public",
   "adresse": "https://www.digitale-sammlungen.de/en/details/bsb11427613"
+ },
+ "061": {
+  "nom": null,
+  "edition": "Theodor Zahn, Forschungen zur Geschichte des neutestamentlichen Kanons, t. III, Erlangen, 1884, p. 277-278",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/forschungenzurge03zahn"
+ },
+ "067": {
+  "nom": null,
+  "edition": "Constantin Tischendorf, Monumenta sacra inedita. Nova collectio, t. I, Leipzig, 1855, p. 3-4 et 17-20",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/bub_gb_n1lF1rG9g1EC"
+ },
+ "069": {
+  "nom": null,
+  "edition": "Bernard P. Grenfell et Arthur S. Hunt, The Oxyrhynchus Papyri, t. I, Londres, 1898, n° 3",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/oxyrhynchuspapyr01grenuoft"
+ },
+ "070": {
+  "nom": null,
+  "edition": "Émile Amélineau, Notice des manuscrits coptes de la Bibliothèque nationale renfermant des textes bilingues du Nouveau Testament, Paris, 1895, p. 20-39",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/noticedesmanuscr00amel"
+ },
+ "088": {
+  "nom": null,
+  "edition": "Constantin Tischendorf, Monumenta sacra inedita. Nova collectio, t. I, Leipzig, 1855, p. 45-48",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/bub_gb_n1lF1rG9g1EC"
+ },
+ "092b": {
+  "nom": null,
+  "date": "VI",
+  "edition": "J. Rendel Harris, Biblical Fragments from Mount Sinai, Londres, 1890, n° 11",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/biblicalfragment00harruoft"
+ },
+ "094": {
+  "nom": null,
+  "edition": "Caspar René Gregory, Textkritik des Neuen Testamentes, t. III, Leipzig, 1909, p. 1063-1065",
+  "droits": "domaine public",
+  "adresse": "https://archive.org/details/TextkritikDesNeuenTestaments3"
  }
 }

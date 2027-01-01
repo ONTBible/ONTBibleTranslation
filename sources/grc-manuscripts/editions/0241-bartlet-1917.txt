@@ -1,0 +1,19 @@
+# Manuscrit 0241, ligne par ligne, d'après J. Vernon Bartlet, A New Fifth-Sixth Century Fragment of 1 Timothy, Journal of Theological Studies, t. XVIII, 1917, p. 309-311.
+# Le numéro est celui de la ligne du manuscrit, telle que l'édition la donne.
+# Le sigma s'écrit toujours σ.
+# [ου]  lettres que l'éditeur restitue
+# {α}  lettre incertaine
+# Deux mots que l'éditeur tient pour douteux ne sont pas repris : εν devant εθνεσιν, et και devant ανελημφθη.
+# page 1, 1Ti 3:16 à 1Ti 4:3
+01 [σαρκι εδ]{ικαιω}[θη εν πνευματι]
+02 [ωφθη αγγ]{ελοισ} [εκηρυχθη εθνε]
+03 [σιν επιστ]{ευ}θη [εν κοσμω ]
+04 [ανελημφ]θ{η} ε[ν δο]{ξη} το δε π[να]
+05 [ρητωσ λε]γει ο[τι ε]ν υστερο[ισ]
+06 [καιροισ α]ποσ[τησ]ονται τιν[εσ]
+07 [τησ πιστ]εωσ [προ]σεχον{τε}[σ]
+08 [πνσιν π]λαν[ησ κ]αι διδασκ[αλι]
+09 [αισ δαιμο]νιων [εν] υποκρισ[ει]
+10 [ψευδολο]γων {κ}[αι]{κ}αυτηρ[ιασ]
+11 [μενων την ι]διαν σ[υνε]ιδ{η}σ{ιν} {κ}[αι]
+12 [κωλυοντ]ων {γ}[αμειν]

@@ -1,0 +1,21 @@
+# Manuscrit 0163, ligne par ligne, d'après Bernard P. Grenfell et Arthur S. Hunt, The Oxyrhynchus Papyri, t. VI, Londres, 1908, n° 848.
+# Le numéro est celui de la ligne du manuscrit, telle que l'édition la donne.
+# Le sigma s'écrit toujours σ.
+# ‾  trait qui remplace un ν en fin de ligne
+# [ου]  lettres que l'éditeur restitue
+# {α}  lettre incertaine
+# barre : mot abrégé
+# page 1, Re 16:17 à Re 16:18
+01 [του ναο]υ απο του
+02 θρονου λεγουσα·
+03 γεγονεν και εγε
+04 νοντο αστραπαι
+05 και φωναι και βρο‾
+06 ται· κ[αι σ]εισμοσ ε{γ}[ε]
+# page 2, Re 16:19 à Re 16:19
+01 λη εμνη[σθη ενω]
+02 πιον του θ̅υ̅· δου
+03 ναι αυτη το ποτη
+04 ριον του οινου
+05 του θυμου τησ
+06 [ο]ργησ αυτ[ο]{υ} και

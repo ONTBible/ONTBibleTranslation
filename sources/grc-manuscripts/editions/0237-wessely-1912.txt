@@ -1,0 +1,47 @@
+# Manuscrit 0237, ligne par ligne, d'après Carl Wessely, Ein faijumisch-griechisches Evangelienfragment, Wiener Zeitschrift für die Kunde des Morgenlandes, t. XXVI, 1912, p. 270-274.
+# Le numéro est celui de la ligne du manuscrit, telle que l'édition la donne.
+# Le sigma s'écrit toujours σ. Le scribe ne sépare pas les mots : cette lecture non plus.
+# ‾  trait qui remplace un ν en fin de ligne
+# [ου]  lettres que l'éditeur restitue
+# {α}  lettre incertaine
+# barre : mot abrégé
+# page 1, Mt 15:12 à Mt 15:15
+01 [..εσκαν]δαλι[σθη]
+02 {σ}α{ν}
+03 [ο]δεαποκριθ[εισ]
+04 [ε]ιπενπ[α]σα
+05 φυτειαηνουκ
+06 εφυτευσεν
+07 οπ̅η̅ρ̅μουοου
+08 ρανιοσεκριζω
+09 θησεταιαφε
+10 τεαυτουστυ
+11 φλοιεισιν{ο}{δ}{η}
+12 γοι· τυφλοσ
+13 δετυφλονεα‾
+14 οδηγηαμφο
+15 τεροιπεσουν
+16 ταιεισβοθυνον
+17 αποκριθεισδε
+18 αυτωοπετροσ
+19 ειπενφρασον
+20 τηνπαρα[βολην]
+# page 2, Mt 15:17 à Mt 15:19
+01 [ ]
+02 [ ]
+03 [ειστη]νκοι[λι]
+04 [ανχωρ]{ε}ικαι{ε}{ι}σ
+05 [αφεδρ]ωναε
+06 [κβαλλετ]αιταδε
+07 [εκπορε]υομε
+08 [ναεκτο]υστο
+09 [ματ]{ο}{σ}εκ
+10 [τησ καρ]δι
+11 [ασ ]
+12 [ ]
+13 [ κα]ρ
+14 [ ]δι
+15 [αλογισ]μοι
+16 [ ]
+17 [ ]
+18 [ ]

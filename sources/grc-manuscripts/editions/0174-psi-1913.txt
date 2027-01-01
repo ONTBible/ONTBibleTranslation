@@ -1,0 +1,13 @@
+# Manuscrit 0174, ligne par ligne, d'après Papiri greci e latini, t. II, Florence, 1913, n° 118.
+# Le numéro est celui de la ligne du manuscrit, telle que l'édition la donne.
+# Le sigma s'écrit toujours σ.
+# [ου]  lettres que l'éditeur restitue
+# {α}  lettre incertaine
+# barre : mot abrégé
+# page 1, Ga 2:5 à Ga 2:6
+01 [δ]{ια}μιν{η} {π}ρ[οσ υμασ απο]
+02 [δε] των δοκουν[των]
+03 [ει]ναι τι ο{ποιοι} {ποτε}
+04 ησαν ουδεν μοι {δ}[ιαφερει]
+05 {ο} {θ̅}σ̅ ανθρωπου π[ροσωπον]
+06 ου λαμ[βα]{νε}[ι]

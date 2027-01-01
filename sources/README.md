@@ -776,11 +776,46 @@ grattées, corrections, pages difficiles. À savoir :
 - les titres étaient à l'encre rouge, que le produit de Tischendorf ne réveille pas : presque tous sont douteux, et plusieurs manquent ;
 - les espaces entre les mots sont de nous. Le scribe laissait un blanc là où commence une lecture publique.
 
+**Vingt et un petits fragments** (1er janvier 2027). Ce sont des feuillets isolés, souvent une page ou deux, que
+Münster a photographiés et n'a pas encore transcrits, ou qu'elle n'a transcrits qu'en partie. Chacun vient de
+son ancienne édition, dans le domaine public, nommée dans `editions/catalog.json` :
+
+| manuscrit | ce qu'il porte | édition |
+|---|---|---|
+| 070, 029 | leur *Luc* (nous n'avions que *Jean*) | Amélineau, 1895 |
+| 067, 0321, 088 | *Matthieu* 14 ; *Matthieu* 24-26 ; *1 Corinthiens* 15-16 et *Tite* 1 | Tischendorf, 1855 |
+| 0181, 059, 0182, 058, 0185, 0186, 0237 | *Luc* 9-10 et 19, *Marc* 15, *Matthieu* 15 et 18, *1* et *2 Corinthiens* | Wessely, 1912-1914 |
+| 0293, 092b | *Matthieu* 26, *Marc* 12 | Harris, 1890 |
+| 094 | *Matthieu* 24 | Gregory, 1909 |
+| 069, 0163 | *Marc* 10-11, *Apocalypse* 16 | Grenfell et Hunt, 1898 et 1908 |
+| 0173, 0174 | *Jacques* 1, *Galates* 2 | *Papiri greci e latini*, 1912-1913 |
+| 0241, 061 | *1 Timothée* 3-4 et 6 | Bartlet, 1917 ; Zahn, 1884 |
+
+Les contrôles :
+
+- 3 246 lignes lues par deux lecteurs qui ne se voyaient pas : six diffèrent par une lettre, tranchées sur l'image ;
+- cinq feuillets que Münster ou Birmingham ont aussi transcrits. Sur P11, nos dix versets portent les mêmes lettres que les leurs.
+  Sur le *Jean* de 070, 81 versets communs, 99 % des lettres ;
+- chaque verset de plus de 25 lettres, comparé au SBLGNT : quatre ne lui ressemblent pas, et ce sont des phrases en plus ou des mots
+  ajoutés par le scribe.
+
+Chaque manuscrit a son fichier ligne par ligne, et un fichier de notes quand l'édition dit quelque chose du parchemin. À savoir :
+
+- ==un crochet ne dit pas la même chose partout==. D'ordinaire, il entoure une lettre perdue. Chez Gregory (094), il entoure une lettre
+  mal vue : elle porte ici un point, comme chez Münster ;
+- la plupart de ces lignes sont à moitié restituées. ==On ne cite que ce qui est hors des crochets== ;
+- 067 et 0321 étaient un seul numéro. Tischendorf les imprime ensemble ; Münster les sépare, et les pages n'ont pas le même nombre de lignes ;
+- 0321, 070 et 029 n'ont pas tous leurs feuillets ici : d'autres sont sans édition libre.
+
+**Un numéro retiré n'est pas un manuscrit de plus.** L'INTF garde dans sa liste les numéros qu'elle a fondus dans un autre : P14 est P11, P58 est P33.
+Ils sont à part dans le catalogue (`numeros_retires`), et non parmi les manuscrits sans transcription. Les compter ferait parler
+deux fois le même témoin.
+
 ==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
 lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
 erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
 
-Le 1er janvier 2027 : 306 manuscrits, 96 812 versets. Chaque verset de plus de 25 lettres a
+Le 1er janvier 2027 : 324 manuscrits, 97 174 versets ; 106 attendent encore une transcription. Chaque verset de plus de 25 lettres a
 été confronté au même verset du SBLGNT et du texte byzantin ; une vingtaine seulement ne leur
 ressemblent pas, et ce sont des variantes, des fragments trop courts ou un autre découpage.
 

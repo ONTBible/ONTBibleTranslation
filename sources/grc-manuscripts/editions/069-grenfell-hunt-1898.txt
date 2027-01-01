@@ -1,0 +1,24 @@
+# Manuscrit 069, ligne par ligne, d'après Bernard P. Grenfell et Arthur S. Hunt, The Oxyrhynchus Papyri, t. I, Londres, 1898, n° 3.
+# Le numéro est celui de la ligne du manuscrit, telle que l'édition la donne.
+# Le sigma s'écrit toujours σ.
+# ‾  trait qui remplace un ν en fin de ligne
+# [ου]  lettres que l'éditeur restitue
+# {α}  lettre incertaine
+# barre : mot abrégé
+# page 1, Mk 10:50 à Mk 10:51
+01 [ιμ]ατιο‾
+02 [αυτου α]ναστασ ηλ
+03 θεν προσ τον ι̅ν̅·
+04 και αποκριθεισ λε
+05 γει αυτω ο ι̅σ̅ τι θ[ε]
+06 λεισ ποιησω σο[ι]
+07 ο δε τυφλοσ ε[ιπε‾]
+# page 2, Mk 11:11 à Mk 11:12
+01 {κ}[αι εισ το ιερον]
+02 και [περιβλεψαμε]
+03 νοσ πα[ντα οψι]
+04 ασ ηδη ουσησ τη[σ]
+05 ωρασ εξηλθεν
+06 εισ βηθανιαν με
+07 [τ]α των δωδεκα·
+08 [κ]αι τη επαυριον

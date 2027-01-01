@@ -2358,13 +2358,20 @@
    "date": "V",
    "siecle": 5,
    "livres": [
+    "Lk",
     "Jn"
    ],
    "igntp": [
     "Jn"
    ],
-   "versets": 133,
-   "omis": 0
+   "versets": 175,
+   "omis": 0,
+   "edition": "Émile Amélineau, Notice des manuscrits coptes de la Bibliothèque nationale renfermant des textes bilingues du Nouveau Testament, Paris, 1895, p. 39-46",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/noticedesmanuscr00amel",
+   "livres_de_l_edition": [
+    "Lk"
+   ]
   },
   "030": {
    "intf": 20030,
@@ -2689,6 +2696,42 @@
    "versets": 5,
    "omis": 0
   },
+  "058": {
+   "intf": 20058,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "Mt"
+   ],
+   "igntp": [],
+   "versets": 8,
+   "omis": 0,
+   "edition": "Carl Wessely, Griechische und koptische Texte theologischen Inhalts, III, Leipzig, 1912, n° 189",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/studienzurpalaeo1112unse",
+   "livres_de_l_edition": [
+    "Mt"
+   ]
+  },
+  "059": {
+   "intf": 20059,
+   "nom": null,
+   "date": "IV/V",
+   "siecle": 4,
+   "livres": [
+    "Mk"
+   ],
+   "igntp": [],
+   "versets": 10,
+   "omis": 0,
+   "edition": "Carl Wessely, Griechische und koptische Texte theologischen Inhalts, III, Leipzig, 1912, n° 186",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/studienzurpalaeo1112unse",
+   "livres_de_l_edition": [
+    "Mk"
+   ]
+  },
   "060": {
    "intf": 20060,
    "nom": null,
@@ -2702,6 +2745,24 @@
    ],
    "versets": 12,
    "omis": 0
+  },
+  "061": {
+   "intf": 20061,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "1Ti"
+   ],
+   "igntp": [],
+   "versets": 3,
+   "omis": 0,
+   "edition": "Theodor Zahn, Forschungen zur Geschichte des neutestamentlichen Kanons, t. III, Erlangen, 1884, p. 277-278",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/forschungenzurge03zahn",
+   "livres_de_l_edition": [
+    "1Ti"
+   ]
   },
   "062": {
    "intf": 20062,
@@ -2775,11 +2836,18 @@
    "date": "V",
    "siecle": 5,
    "livres": [
+    "Mt",
     "Mk"
    ],
    "igntp": [],
-   "versets": 21,
-   "omis": 0
+   "versets": 30,
+   "omis": 0,
+   "edition": "Constantin Tischendorf, Monumenta sacra inedita. Nova collectio, t. I, Leipzig, 1855, p. 3-4 et 17-20",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/bub_gb_n1lF1rG9g1EC",
+   "livres_de_l_edition": [
+    "Mt"
+   ]
   },
   "068": {
    "intf": 20068,
@@ -2795,19 +2863,44 @@
    "versets": 16,
    "omis": 0
   },
+  "069": {
+   "intf": 20069,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Mk"
+   ],
+   "igntp": [],
+   "versets": 4,
+   "omis": 0,
+   "edition": "Bernard P. Grenfell et Arthur S. Hunt, The Oxyrhynchus Papyri, t. I, Londres, 1898, n° 3",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/oxyrhynchuspapyr01grenuoft",
+   "livres_de_l_edition": [
+    "Mk"
+   ]
+  },
   "070": {
    "intf": 20070,
    "nom": null,
    "date": "VI",
    "siecle": 6,
    "livres": [
+    "Lk",
     "Jn"
    ],
    "igntp": [
     "Jn"
    ],
-   "versets": 121,
-   "omis": 0
+   "versets": 252,
+   "omis": 0,
+   "edition": "Émile Amélineau, Notice des manuscrits coptes de la Bibliothèque nationale renfermant des textes bilingues du Nouveau Testament, Paris, 1895, p. 20-39",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/noticedesmanuscr00amel",
+   "livres_de_l_edition": [
+    "Lk"
+   ]
   },
   "071": {
    "intf": 20071,
@@ -2980,6 +3073,26 @@
    "versets": 7,
    "omis": 0
   },
+  "088": {
+   "intf": 20088,
+   "nom": null,
+   "date": "V/ VI",
+   "siecle": 5,
+   "livres": [
+    "1Co",
+    "Tit"
+   ],
+   "igntp": [],
+   "versets": 28,
+   "omis": 0,
+   "edition": "Constantin Tischendorf, Monumenta sacra inedita. Nova collectio, t. I, Leipzig, 1855, p. 45-48",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/bub_gb_n1lF1rG9g1EC",
+   "livres_de_l_edition": [
+    "1Co",
+    "Tit"
+   ]
+  },
   "091": {
    "intf": 20091,
    "nom": null,
@@ -3005,6 +3118,24 @@
    "igntp": [],
    "versets": 6,
    "omis": 0
+  },
+  "094": {
+   "intf": 20094,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mt"
+   ],
+   "igntp": [],
+   "versets": 13,
+   "omis": 0,
+   "edition": "Caspar René Gregory, Textkritik des Neuen Testamentes, t. III, Leipzig, 1909, p. 1063-1065",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/TextkritikDesNeuenTestaments3",
+   "livres_de_l_edition": [
+    "Mt"
+   ]
   },
   "095": {
    "intf": 20095,
@@ -3308,6 +3439,24 @@
    "versets": 12,
    "omis": 0
   },
+  "0163": {
+   "intf": 20163,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Re"
+   ],
+   "igntp": [],
+   "versets": 3,
+   "omis": 0,
+   "edition": "Bernard P. Grenfell et Arthur S. Hunt, The Oxyrhynchus Papyri, t. VI, Londres, 1908, n° 848",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/oxyrhynchuspappt06grenuoft",
+   "livres_de_l_edition": [
+    "Re"
+   ]
+  },
   "0165": {
    "intf": 20165,
    "nom": null,
@@ -3395,6 +3544,42 @@
    "versets": 7,
    "omis": 0
   },
+  "0173": {
+   "intf": 20173,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Jas"
+   ],
+   "igntp": [],
+   "versets": 3,
+   "omis": 0,
+   "edition": "Papiri greci e latini, t. I, Florence, 1912, n° 5",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/papirigrecielati01sociuoft",
+   "livres_de_l_edition": [
+    "Jas"
+   ]
+  },
+  "0174": {
+   "intf": 20174,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Ga"
+   ],
+   "igntp": [],
+   "versets": 2,
+   "omis": 0,
+   "edition": "Papiri greci e latini, t. II, Florence, 1913, n° 118",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/papirigrecielati02soci",
+   "livres_de_l_edition": [
+    "Ga"
+   ]
+  },
   "0175": {
    "intf": 20175,
    "nom": null,
@@ -3421,6 +3606,42 @@
    "versets": 10,
    "omis": 0
   },
+  "0181": {
+   "intf": 20181,
+   "nom": null,
+   "date": "IV/V",
+   "siecle": 4,
+   "livres": [
+    "Lk"
+   ],
+   "igntp": [],
+   "versets": 18,
+   "omis": 0,
+   "edition": "Carl Wessely, Griechische und koptische Texte theologischen Inhalts, III, Leipzig, 1912, n° 185",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/studienzurpalaeo1112unse",
+   "livres_de_l_edition": [
+    "Lk"
+   ]
+  },
+  "0182": {
+   "intf": 20182,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Lk"
+   ],
+   "igntp": [],
+   "versets": 7,
+   "omis": 0,
+   "edition": "Carl Wessely, Griechische und koptische Texte theologischen Inhalts, III, Leipzig, 1912, n° 188",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/studienzurpalaeo1112unse",
+   "livres_de_l_edition": [
+    "Lk"
+   ]
+  },
   "0184": {
    "intf": 20184,
    "nom": null,
@@ -3432,6 +3653,42 @@
    "igntp": [],
    "versets": 4,
    "omis": 0
+  },
+  "0185": {
+   "intf": 20185,
+   "nom": null,
+   "date": "IV",
+   "siecle": 4,
+   "livres": [
+    "1Co"
+   ],
+   "igntp": [],
+   "versets": 6,
+   "omis": 0,
+   "edition": "Carl Wessely, Griechische und koptische Texte theologischen Inhalts, IV, Leipzig, 1914, n° 235",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/studienzurpalaeo15unse",
+   "livres_de_l_edition": [
+    "1Co"
+   ]
+  },
+  "0186": {
+   "intf": 20186,
+   "nom": null,
+   "date": "V/VI",
+   "siecle": 5,
+   "livres": [
+    "2Co"
+   ],
+   "igntp": [],
+   "versets": 6,
+   "omis": 0,
+   "edition": "Carl Wessely, Griechische und koptische Texte theologischen Inhalts, IV, Leipzig, 1914, n° 256",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/studienzurpalaeo15unse",
+   "livres_de_l_edition": [
+    "2Co"
+   ]
   },
   "0187": {
    "intf": 20187,
@@ -3804,6 +4061,24 @@
    "versets": 4,
    "omis": 0
   },
+  "0237": {
+   "intf": 20237,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mt"
+   ],
+   "igntp": [],
+   "versets": 7,
+   "omis": 0,
+   "edition": "Carl Wessely, Ein faijumisch-griechisches Evangelienfragment, Wiener Zeitschrift für die Kunde des Morgenlandes, t. XXVI, 1912, p. 270-274",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/wienerzeitschri04oriegoog",
+   "livres_de_l_edition": [
+    "Mt"
+   ]
+  },
   "0238": {
    "intf": 20238,
    "nom": null,
@@ -3817,6 +4092,24 @@
    ],
    "versets": 3,
    "omis": 0
+  },
+  "0241": {
+   "intf": 20241,
+   "nom": null,
+   "date": "V/VI",
+   "siecle": 5,
+   "livres": [
+    "1Ti"
+   ],
+   "igntp": [],
+   "versets": 4,
+   "omis": 0,
+   "edition": "J. Vernon Bartlet, A New Fifth-Sixth Century Fragment of 1 Timothy, Journal of Theological Studies, t. XVIII, 1917, p. 309-311",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/journaloftheologicalstudies18",
+   "livres_de_l_edition": [
+    "1Ti"
+   ]
   },
   "0244": {
    "intf": 20244,
@@ -4062,6 +4355,24 @@
    "versets": 7,
    "omis": 0
   },
+  "0293": {
+   "intf": 20293,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mt"
+   ],
+   "igntp": [],
+   "versets": 7,
+   "omis": 0,
+   "edition": "J. Rendel Harris, Biblical Fragments from Mount Sinai, Londres, 1890, n° 11",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/biblicalfragment00harruoft",
+   "livres_de_l_edition": [
+    "Mt"
+   ]
+  },
   "0294": {
    "intf": 20294,
    "nom": null,
@@ -4202,6 +4513,24 @@
    "versets": 8,
    "omis": 0
   },
+  "0321": {
+   "intf": 20321,
+   "nom": null,
+   "date": "V",
+   "siecle": 5,
+   "livres": [
+    "Mt"
+   ],
+   "igntp": [],
+   "versets": 45,
+   "omis": 0,
+   "edition": "Constantin Tischendorf, Monumenta sacra inedita. Nova collectio, t. I, Leipzig, 1855, p. 11-16",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/bub_gb_n1lF1rG9g1EC",
+   "livres_de_l_edition": [
+    "Mt"
+   ]
+  },
   "0324": {
    "intf": 20324,
    "nom": null,
@@ -4213,70 +4542,59 @@
    "igntp": [],
    "versets": 8,
    "omis": 0
+  },
+  "092b": {
+   "intf": 29996,
+   "nom": null,
+   "date": "VI",
+   "siecle": 6,
+   "livres": [
+    "Mk"
+   ],
+   "igntp": [],
+   "versets": 6,
+   "omis": 0,
+   "edition": "J. Rendel Harris, Biblical Fragments from Mount Sinai, Londres, 1890, n° 11",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/biblicalfragment00harruoft",
+   "livres_de_l_edition": [
+    "Mk"
+   ]
   }
  },
  "sans_transcription": [
-  "P14",
-  "P58",
-  "P67",
   "P99",
-  "P142",
   "046",
   "051",
   "052",
   "053",
   "056",
-  "058",
-  "059",
-  "061",
-  "069",
-  "074",
   "080",
-  "081",
   "084",
-  "088",
   "089",
   "090",
-  "092",
-  "094",
-  "0100",
   "0106",
   "0107",
   "0108",
   "0110",
   "0111",
-  "0112",
-  "0113",
-  "0114",
   "0115",
   "0116",
-  "0117",
   "0118",
-  "0119",
   "0121",
   "0122",
-  "0123",
-  "0124",
-  "0125",
   "0126",
   "0128",
-  "0129",
   "0132",
   "0133",
   "0134",
   "0135",
-  "0137",
-  "0138",
-  "0139",
   "0143",
   "0144",
   "0146",
   "0147",
   "0148",
-  "0149",
   "0151",
-  "0152",
-  "0153",
   "0154",
   "0155",
   "0156",
@@ -4284,26 +4602,10 @@
   "0158",
   "0160",
   "0161",
-  "0163",
   "0164",
   "0168",
-  "0173",
-  "0174",
   "0177",
-  "0178",
-  "0179",
-  "0180",
-  "0181",
-  "0182",
   "0183",
-  "0185",
-  "0186",
-  "0190",
-  "0191",
-  "0192",
-  "0193",
-  "0194",
-  "0195",
   "0196",
   "0197",
   "0198",
@@ -4311,18 +4613,12 @@
   "0200",
   "0202",
   "0203",
-  "0205",
   "0208",
   "0212",
-  "0215",
   "0222",
-  "0224",
   "0229",
-  "0235",
-  "0237",
   "0239",
   "0240",
-  "0241",
   "0242",
   "0243",
   "0246",
@@ -4346,7 +4642,6 @@
   "0271",
   "0273",
   "0275",
-  "0276",
   "0277",
   "0279",
   "0280",
@@ -4356,15 +4651,12 @@
   "0287",
   "0288",
   "0291",
-  "0293",
   "0295",
   "0297",
   "0298",
   "0300",
   "0303",
-  "0305",
   "0307",
-  "0310",
   "0312",
   "0313",
   "0314",
@@ -4373,14 +4665,53 @@
   "0318",
   "0319",
   "0320",
-  "0321",
   "0322",
   "0323",
   "0325",
-  "0326",
+  "0326"
+ ],
+ "numeros_retires": [
+  "P14",
+  "P58",
+  "P67",
+  "P142",
+  "074",
+  "081",
+  "092",
+  "0100",
+  "0112",
+  "0113",
+  "0114",
+  "0117",
+  "0119",
+  "0123",
+  "0124",
+  "0125",
+  "0129",
+  "0137",
+  "0138",
+  "0139",
+  "0149",
+  "0152",
+  "0153",
+  "0178",
+  "0179",
+  "0180",
+  "0190",
+  "0191",
+  "0192",
+  "0193",
+  "0194",
+  "0195",
+  "0205",
+  "0215",
+  "0224",
+  "0235",
+  "0276",
+  "0305",
+  "0310",
   "0121b",
   "0121a",
-  "092b",
   "092a",
   "Dabs2",
   "Dabs1"

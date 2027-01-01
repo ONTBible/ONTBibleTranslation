@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 10. Empreinte de la section : `6a56dc8446f7af46`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 10. Empreinte de la section : `c296a4235a695701`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - ==le scribe saute d'une phrase à l'autre quand deux phrases finissent pareil== : *Romains* 2:13 et le début de 6:23, la fin de
   *1 Corinthiens* 15:44. Ce n'est pas une autre version du texte, c'est un œil qui a glissé ;
@@ -11,17 +11,27 @@
 - les titres étaient à l'encre rouge, que le produit de Tischendorf ne réveille pas : presque tous sont douteux, et plusieurs manquent ;
 - les espaces entre les mots sont de nous. Le scribe laissait un blanc là où commence une lecture publique.
 
-==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
-lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
-erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
+**Vingt et un petits fragments** (1er janvier 2027). Ce sont des feuillets isolés, souvent une page ou deux, que
+Münster a photographiés et n'a pas encore transcrits, ou qu'elle n'a transcrits qu'en partie. Chacun vient de
+son ancienne édition, dans le domaine public, nommée dans `editions/catalog.json` :
 
-Le 1er janvier 2027 : 306 manuscrits, 96 812 versets. Chaque verset de plus de 25 lettres a
-été confronté au même verset du SBLGNT et du texte byzantin ; une vingtaine seulement ne leur
-ressemblent pas, et ce sont des variantes, des fragments trop courts ou un autre découpage.
+| manuscrit | ce qu'il porte | édition |
+|---|---|---|
+| 070, 029 | leur *Luc* (nous n'avions que *Jean*) | Amélineau, 1895 |
+| 067, 0321, 088 | *Matthieu* 14 ; *Matthieu* 24-26 ; *1 Corinthiens* 15-16 et *Tite* 1 | Tischendorf, 1855 |
+| 0181, 059, 0182, 058, 0185, 0186, 0237 | *Luc* 9-10 et 19, *Marc* 15, *Matthieu* 15 et 18, *1* et *2 Corinthiens* | Wessely, 1912-1914 |
+| 0293, 092b | *Matthieu* 26, *Marc* 12 | Harris, 1890 |
+| 094 | *Matthieu* 24 | Gregory, 1909 |
+| 069, 0163 | *Marc* 10-11, *Apocalypse* 16 | Grenfell et Hunt, 1898 et 1908 |
+| 0173, 0174 | *Jacques* 1, *Galates* 2 | *Papiri greci e latini*, 1912-1913 |
+| 0241, 061 | *1 Timothée* 3-4 et 6 | Bartlet, 1917 ; Zahn, 1884 |
 
-**Libre, on la prend ; protégée, on fait la nôtre** — décision de l'auteur du même jour.
-Le texte d'un scribe n'appartient à personne, mais la transcription d'un savant peut
-être sous licence, surtout ce qu'il restitue. Quand elle l'est, on lit la photo et on
-transcrit soi-même, sans recopier ses lettres entre crochets. Une clause non commerciale,
-comme celle d'Abegg pour Qumrân, passe tant que l'app et le site sont gratuits : c'est le
-cas de `arc-abegg/`.
+Les contrôles :
+
+- 3 246 lignes lues par deux lecteurs qui ne se voyaient pas : six diffèrent par une lettre, tranchées sur l'image ;
+- cinq feuillets que Münster ou Birmingham ont aussi transcrits. Sur P11, nos dix versets portent les mêmes lettres que les leurs.
+  Sur le *Jean* de 070, 81 versets communs, 99 % des lettres ;
+- chaque verset de plus de 25 lettres, comparé au SBLGNT : quatre ne lui ressemblent pas, et ce sont des phrases en plus ou des mots
+  ajoutés par le scribe.
+
+Chaque manuscrit a son fichier ligne par ligne, et un fichier de notes quand l'édition dit quelque chose du parchemin. À savoir :

@@ -9780,6 +9780,351 @@
    ],
    "verifie": "Recherche de ʾʾ dans les 39 tables : quatre résultats.",
    "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0418",
+   "genre": "manuscrit",
+   "titre": "Deux manuscrits disent que vingt hommes roulaient à peine la pierre du tombeau",
+   "aliases": [
+    "εικοσι",
+    "Luc 23:53"
+   ],
+   "texte": "Après « où personne n'avait encore été mis », le codex de Bèze (05) et le manuscrit 070, copié en Égypte avec du copte, ajoutent une pierre « que vingt hommes roulaient à peine ». Les huit autres témoins que nous avons pour ce verset ne l'ont pas. Deux copies nées si loin l'une de l'autre et qui s'accordent montrent que la phrase a circulé. Elle ne dit pas que Luc l'a écrite.",
+   "appuis": [
+    "sources/grc-manuscripts/070.jsonl Lk.23.53",
+    "sources/grc-manuscripts/05.jsonl Lk.23.53"
+   ],
+   "verifie": "Recherche de εικοσι dans les dix témoins du verset.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0419",
+   "genre": "manuscrit",
+   "titre": "Les mêmes deux manuscrits ajoutent la question des femmes : qui roulera la pierre ?",
+   "aliases": [
+    "Luc 24:1",
+    "ελογιζοντο"
+   ],
+   "texte": "En Luc 24:1, 05 et 070 écrivent qu'elles « se demandaient en elles-mêmes : qui donc roulera la pierre ? ». La question est celle de Marc 16:3. Un copiste qui connaît un récit complète l'autre. C'est le second accord de ces deux témoins en deux versets : ils partagent une source.",
+   "appuis": [
+    "sources/grc-manuscripts/070.jsonl Lk.24.1",
+    "sources/grc-manuscripts/05.jsonl Lk.24.1",
+    "OBS-0418"
+   ],
+   "verifie": "Dix témoins du verset ; deux seulement portent ελογιζοντο. « Ils partagent une source » est une déduction.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0420",
+   "genre": "manuscrit",
+   "titre": "Dans 070, c'est « le Seigneur » qui est baptisé",
+   "aliases": [
+    "Luc 3:21"
+   ],
+   "texte": "Là où les autres témoins de Luc 3:21 que nous pouvons lire écrivent le nom de Yéshūaʿ, souvent abrégé, 070 écrit κ̅υ̅, « du Seigneur ». Une lettre change, et le lecteur entend le titre à la place du nom. Nous n'avons pas d'autre témoin qui le fasse : on le signale, on ne bâtit rien dessus.",
+   "appuis": [
+    "sources/grc-manuscripts/070.jsonl Lk.3.21"
+   ],
+   "verifie": "Douze témoins du verset lus.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0421",
+   "genre": "erreur",
+   "titre": "Une faute de copiste qui fait sens : Pierre « chanta »",
+   "aliases": [
+    "υμνησεν",
+    "Luc 22:61"
+   ],
+   "texte": "Au chant du coq, Pierre « se souvint », ὑπεμνήσθη. Le scribe de 070 a écrit ὕμνησεν, « il chanta ». Le mot existe, la phrase se lit, et elle est fausse. Une faute qui donne un vrai mot est plus dangereuse qu'une lettre cassée : rien ne l'arrête à la relecture. C'est vrai des scribes, et de nous.",
+   "appuis": [
+    "sources/grc-manuscripts/070.jsonl Lk.22.61"
+   ],
+   "verifie": "Seul des douze témoins du verset.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0422",
+   "genre": "manuscrit",
+   "titre": "La ligne oubliée était « et ils le crucifièrent »",
+   "aliases": [
+    "Luc 24:20"
+   ],
+   "texte": "Le scribe de 070 a sauté une ligne en Luc 24:20, et l'a remise au bas de la page avec un signe de renvoi. Cette ligne est « et ils le crucifièrent ». Il y écrit le mot avec une croix à la place de quelques lettres. Le détail vient d'une note d'Amélineau ; nous n'avons pas vu la page.",
+   "appuis": [
+    "sources/grc-manuscripts/editions/070-amelineau-1895-notes.tsv"
+   ],
+   "verifie": "Note de l'édition lue par deux lecteurs.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0423",
+   "genre": "manuscrit",
+   "titre": "Un scribe donne les deux fins de Marc, et recopie le verset 8 devant chacune",
+   "aliases": [
+    "Marc 16",
+    "099",
+    "finale courte"
+   ],
+   "texte": "Dans 099, VIIe siècle, Marc 16:8 finit sur « car elles avaient peur ». Vient la finale courte. Puis le scribe recopie la fin du verset 8, et enchaîne la finale longue. Il ne choisit pas : il accroche chacune des deux fins à l'endroit où elle commence. C'est une façon honnête de transmettre un doute, la même que la nôtre quand nous gardons deux lectures.",
+   "appuis": [
+    "sources/grc-manuscripts/099.jsonl",
+    "Amélineau 1895, p. 42-44"
+   ],
+   "verifie": "Lu dans Amélineau et chez Münster.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0424",
+   "genre": "methode",
+   "titre": "Ce qui est entre crochets vient de l'éditeur : Béthanie ou Béthabara",
+   "aliases": [
+    "Jean 1:28",
+    "βηθαβαρα",
+    "Actes 15:22"
+   ],
+   "texte": "Sur le même feuillet de 029, Amélineau complète βηθα[…] en Béthanie. Birmingham lit βαρ à la ligne suivante : Béthabara. Et Wessely complète Actes 15:22, dans P33, par Barnabas, là où Münster met Barsabbas, le nom que le récit attend. Un éditeur remplit un trou avec ce qu'il connaît. Une lettre entre crochets ne compte jamais comme un témoin.",
+   "appuis": [
+    "sources/grc-manuscripts/029.jsonl Jn.1.28",
+    "sources/grc-manuscripts/P33.jsonl Ac.15.22"
+   ],
+   "verifie": "Les deux lectures comparées verset par verset.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0425",
+   "genre": "texte",
+   "titre": "1 Timothée 3:16 : 061 écrit ω, et ajoute un « et »",
+   "aliases": [
+    "061",
+    "ος",
+    "θεος"
+   ],
+   "texte": "Le fragment du Louvre, 061, Ve siècle, a ω avant « fut manifesté ». Zahn l'entend comme ὅ, « ce qui », car ο et ω se prononçaient alors de même. Le Claromontanus écrit ο. Ni l'un ni l'autre ne dit « Dieu ». 061 a aussi « et » avant « fut déclaré juste », que nos huit autres témoins n'ont pas. Le parchemin s'arrête là : on ne sait pas si l'hymne entier avait ses « et ».",
+   "appuis": [
+    "sources/grc-manuscripts/061.jsonl",
+    "sources/grc-manuscripts/06.jsonl 1Ti.3.16",
+    "OBS-0352"
+   ],
+   "verifie": "Neuf témoins du verset lus ; la lecture de ω est celle de Zahn.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0426",
+   "genre": "texte",
+   "titre": "Galates 2:6 : trois témoins mettent l'homme avant la face",
+   "aliases": [
+    "0174",
+    "προσωπον"
+   ],
+   "texte": "La plupart écrivent « la face de l'homme, Dieu ne la prend pas ». 0174, la première main du Claromontanus (06) et le Boernerianus (012) écrivent « Dieu, de l'homme la face ne prend pas ». L'éditeur de 0174, en 1913, croyait cet ordre inconnu. Derrière les deux, il y a l'hébreu nāsāʾ fānīm, « porter la face » : favoriser quelqu'un.",
+   "appuis": [
+    "sources/grc-manuscripts/0174.jsonl",
+    "sources/grc-manuscripts/06.jsonl Ga.2.6",
+    "sources/grc-manuscripts/012.jsonl Ga.2.6"
+   ],
+   "verifie": "Douze témoins du verset lus. Le rapprochement hébreu est courant ; il n'a pas été recherché ici.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0427",
+   "genre": "histoire",
+   "titre": "Un petit livre d'Oxyrhynque commençait par la lettre de Jacques",
+   "aliases": [
+    "0173",
+    "PSI 5"
+   ],
+   "texte": "Le feuillet 0173 porte les numéros 17 et 18. Son éditeur en concluait que le livre contenait un autre écrit bref en plus de Jacques. Notre lecteur a traduit « avant Jacques », et c'était faux. Le calcul le montre : la page 17 porte 115 lettres, et Jacques en a 1 826 avant elle, soit 15,9 pages. Jacques remplissait donc les seize premières pages. S'il y avait un autre écrit, il venait après.",
+   "appuis": [
+    "sources/grc-manuscripts/0173.jsonl",
+    "PSI I, n° 5"
+   ],
+   "verifie": "Page de l'édition relue sur l'image ; lettres comptées dans le SBLGNT. Un titre ou une page plus serrée peut déplacer le compte d'une page.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0428",
+   "genre": "histoire",
+   "titre": "La page 52 d'un codex perdu dit que Romains venait juste avant 1 Corinthiens",
+   "aliases": [
+    "0185"
+   ],
+   "texte": "Le verso de 0185 porte le numéro 52. Sa page 51 tenait environ 742 lettres. Avant elle, 1 Corinthiens en occupe 3,6, et la lettre aux Romains 46 : en tout 49,6 pages, pour 50 à remplir. Ce livre du IVe siècle s'ouvrait donc, selon toute apparence, par Romains, suivie aussitôt de 1 Corinthiens. Le papyrus P46, plus ancien, met Hébreux entre les deux : ici, il n'y a pas la place.",
+   "appuis": [
+    "sources/grc-manuscripts/0185.jsonl"
+   ],
+   "verifie": "Numéro donné par Wessely ; lettres comptées dans le SBLGNT. La taille de page est une moyenne sur une seule page. Ordre de P46 lu dans la fiche de l'INTF, page par page.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0429",
+   "genre": "methode",
+   "titre": "Un numéro retiré fait parler deux fois le même témoin",
+   "aliases": [
+    "P14",
+    "P11",
+    "P58",
+    "P33"
+   ],
+   "texte": "Nous allions publier P14 d'après Harris. Ses versets étaient déjà dans le dépôt, sous P11 : Münster a réuni les deux. Quarante-quatre numéros sont dans ce cas. Le signe était sous nos yeux : Münster leur laisse une date vide. Avant d'ajouter un témoin, on cherche son texte parmi ceux qu'on a déjà.",
+   "appuis": [
+    "sources/grc-manuscripts/catalog.json numeros_retires"
+   ],
+   "verifie": "Liste relue le 1er janvier 2027 ; pour les numéros autres que P14 et P58, seule la date vide le dit.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0430",
+   "genre": "methode",
+   "titre": "Une convention devinée, puis prouvée par hasard",
+   "aliases": [
+    "Harris",
+    "italiques"
+   ],
+   "texte": "Harris imprime P14 avec des lettres droites et des lettres penchées, sans dire pourquoi. Notre lecteur a supposé que les penchées étaient perdues, et l'a écrit comme une supposition. Münster met ses crochets exactement aux mêmes lettres, sur les dix versets. La supposition était juste, et nous le savons maintenant.",
+   "appuis": [
+    "sources/grc-manuscripts/P11.jsonl",
+    "OBS-0429"
+   ],
+   "verifie": "Dix versets comparés lettre à lettre.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0431",
+   "genre": "methode",
+   "titre": "Compter les lignes sépare deux manuscrits que l'œil confondait",
+   "aliases": [
+    "067",
+    "0321"
+   ],
+   "texte": "Tischendorf imprime d'un bloc des feuillets de Matthieu et de Marc, qu'il croit d'un même livre. Les uns ont 22 ou 24 lignes par colonne, les autres 27. Münster y voit deux manuscrits. Nous avions d'abord tout rangé sous 0321 ; c'est le nombre de lignes qui a fait naître le doute.",
+   "appuis": [
+    "sources/grc-manuscripts/editions/0321-tischendorf-1855.txt",
+    "sources/grc-manuscripts/editions/067-tischendorf-1855.txt"
+   ],
+   "verifie": "Fiches de l'INTF lues pour les deux numéros.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0432",
+   "genre": "methode",
+   "titre": "Un crochet change de sens d'un éditeur à l'autre",
+   "aliases": [
+    "094",
+    "Gregory"
+   ],
+   "texte": "Chez Wessely, [α] est une lettre perdue. Chez Gregory, c'est une lettre vue, mais mal. Amélineau annonce des crochets et imprime des parenthèses. Dans Bartlet, la parenthèse marque un mot dont il doute. Recopier le signe sans lire la page qui l'explique renverse ce qu'il dit.",
+   "appuis": [
+    "sources/grc-manuscripts/editions/094-gregory-1909.txt",
+    "sources/README.md"
+   ],
+   "verifie": "Avertissement de chaque éditeur lu.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0433",
+   "genre": "histoire",
+   "titre": "Gregory signe ses propres fautes",
+   "aliases": [
+    "094",
+    "προευχεσθε"
+   ],
+   "texte": "En recopiant 094 à Thessalonique en avril 1902, Gregory a écrit προευχεσθε. Dans son commentaire, il dit que la faute est la sienne, « sans aucun doute », et il soupçonne un second mot. Il n'a pas corrigé en silence. Nous gardons ses deux mots, avec sa note.",
+   "appuis": [
+    "sources/grc-manuscripts/editions/094-gregory-1909-notes.tsv"
+   ],
+   "verifie": "Commentaire de l'édition lu.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0434",
+   "genre": "erreur",
+   "titre": "Et deux fois, l'œil a lu « et » au lieu de κλι",
+   "aliases": [
+    "κλι",
+    "Amélineau"
+   ],
+   "texte": "Dans la vieille fonte d'Amélineau, Α et Λ ne diffèrent que par une petite boucle. Un lecteur a lu και à la place de κλι, deux fois, et sa relecture ne l'a pas vu. L'autre n'a trouvé sa propre faute qu'en mesurant la forme des lettres. « Et » est le mot qu'on attend partout : c'est lui qu'il faut soupçonner.",
+   "appuis": [
+    "Luc 23:45 et 24:5 dans 070"
+   ],
+   "verifie": "Tranché sur l'image agrandie.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0435",
+   "genre": "manuscrit",
+   "titre": "Un feuillet coupé en deux, publié à deux endroits",
+   "aliases": [
+    "029",
+    "Luc 21-22"
+   ],
+   "texte": "Amélineau imprime Luc 21:33-38 page 42 et Luc 21:36 à 22:3 page 46. Ce sont le haut et le bas d'un même feuillet de 029 : les lignes de l'un finissent où commencent celles de l'autre. Nous les avons réunis.",
+   "appuis": [
+    "sources/grc-manuscripts/editions/029-amelineau-1895.txt"
+   ],
+   "verifie": "Déduit de la suite du texte ; l'éditeur ne le dit pas.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0436",
+   "genre": "manuscrit",
+   "titre": "Matthieu 24:9 reçoit la fin du verset 13",
+   "aliases": [
+    "094",
+    "υπομεινας"
+   ],
+   "texte": "Après « à cause de mon nom », 094 ajoute en petites lettres « celui qui tient jusqu'à la fin, celui-là sera sauvé ». Ce sont les mots du verset 13. Dans l'Ephraemi (04) aussi, le verset a reçu cette phrase. Une parole aimée remonte vers l'endroit où l'on souffre.",
+   "appuis": [
+    "sources/grc-manuscripts/094.jsonl Mt.24.9",
+    "sources/grc-manuscripts/04.jsonl Mt.24.9"
+   ],
+   "verifie": "Treize témoins du verset cherchés ; deux ont le mot τελος.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0437",
+   "genre": "langue",
+   "titre": "Un trait sur une voyelle n'est pas toujours un ν",
+   "aliases": [
+    "copte"
+   ],
+   "texte": "Dans les manuscrits grecs copiés parmi les coptes, un trait se pose souvent sur la voyelle qui commence un mot. En fin de ligne, le même trait remplace un ν. Un lecteur pressé ajoute des ν partout. Dans l'édition d'Amélineau, le dessin du trait les distingue.",
+   "appuis": [
+    "sources/grc-manuscripts/editions/070-amelineau-1895.txt"
+   ],
+   "verifie": "Relevé par les deux lecteurs, page par page.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0438",
+   "genre": "manuscrit",
+   "titre": "Un même scribe, deux langues, une page",
+   "aliases": [
+    "0237",
+    "fayoumique"
+   ],
+   "texte": "0237 porte Matthieu 15 en grec à gauche, en copte du Fayoum à droite, de la même main. En face, deux communautés lisaient la même page. 070 et 029 sont aussi gréco-coptes. Une part de nos plus vieux témoins grecs vient de gens qui traduisaient.",
+   "appuis": [
+    "sources/grc-manuscripts/0237.jsonl",
+    "Wessely, WZKM XXVI, 1912"
+   ],
+   "verifie": "Dit par l'éditeur. « Deux communautés » est notre lecture.",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OBS-0439",
+   "genre": "erreur",
+   "titre": "Un point-virgule a poussé un travail dont le contrôle venait d'échouer",
+   "aliases": [
+    "descente"
+   ],
+   "texte": "En reportant des corrections d'un dépôt à l'autre, une commande de correction s'est arrêtée sur une erreur, et la suivante a poussé quand même : elles étaient séparées par un point-virgule. Deux guillemets faux et une phrase bancale sont partis, et ont été repris avant que personne ne les lise. Entre une vérification et une publication, on écrit &&, jamais ;.",
+   "appuis": [
+    "constaté en travaillant, 2027-01-01"
+   ],
+   "verifie": "Vu et corrigé aussitôt.",
+   "date": "2027-01-01"
   }
  ]
 }

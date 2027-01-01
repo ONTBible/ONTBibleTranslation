@@ -1,0 +1,35 @@
+# Manuscrit 0182, ligne par ligne, d'après Carl Wessely, Griechische und koptische Texte theologischen Inhalts, III, Leipzig, 1912, n° 188.
+# Le numéro est celui de la ligne du manuscrit, telle que l'édition la donne.
+# Le sigma s'écrit toujours σ. Le scribe ne sépare pas les mots : cette lecture non plus.
+# @59  numéro du verset, imprimé par l'éditeur dans la marge
+# [ου]  lettres que l'éditeur restitue
+# {α}  lettre incertaine
+# barre : mot abrégé
+# page 1, Lk 19:17 à Lk 19:20
+01 @14 [πολεωνκ]{α}{ι}
+02 [ηλθε]νοδ[ε]υ[τεροσ]
+03 [λεγω]νκ̅[ε̅][ημνα]
+04 [σουε]ποιησε
+05 [πεν]τεμνασει
+06 [πε]{ν}δεκαιτουτω
+07 [και]συγινουεπα
+08 νωπεντεπολε
+09 ων·καιετεροσ
+10 [ηλθ]ενλεγωνκ̅ε̅
+11 [ηνε]ιχοναποκει
+12 [μενην]ενσου
+# page 2, Lk 19:22 à Lk 19:24
+01 νηρεδ{ο}[υ]{λ}[εηι]
+02 @22 δεισοτ[ιεγωα̅ν̅ο̅σ̅]
+03 αυστηρο[σειμι]
+04 αιρωνο[ουκεθη]
+05 κα· καιθε{ρ}[ιζων]
+06 οουκεσπ[ειρα]
+07 @23 καιδιατιου[κεδω]
+08 κασμουτο{α}[ργ]υ
+09 {ρ}{ι}ονεπιτραπε
+10 {ζ}{α}{ν}[καιεγω]
+11 συνδτοκω[αν]
+12 αυτοεπρα[ξακαι]
+13 @24 τοισπαρε[στωσιν]
+14 ειπε[ ]
