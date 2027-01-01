@@ -1,0 +1,321 @@
+{
+ "about": "Manuscrits que l'on regarde avant de traduire. Les images ne sont pas dans le dépôt : scripts/manuscripts.py les télécharge dans ~/ONTBible/manuscrits/.",
+ "manuscripts": {
+  "leningrad": {
+   "name": "Codex de Leningrad (Firkovitch B 19 A)",
+   "date": "1008",
+   "covers": "toute la Bible hébraïque",
+   "image": "https://archive.org/download/Leningrad_Codex_Color_Images/page/n{leaf}_w4700.jpg",
+   "rights": "Le site dit « domaine public » ; la mire photographiée sur les pages dit « © Bruce E. Zuckerman ». On consulte, on ne redistribue pas.",
+   "index": {
+    "url": "https://raw.githubusercontent.com/bdenckla/MAM-basics/a73973af9ec0e57ad0c092d78b9c8118959061d7/in/mam-ws-intro/index-leningrad.mediawiki",
+    "from": "Wikisource hébreu, Miqra selon la Massorah, CC BY-SA ; non redistribué ici"
+   }
+  },
+  "1QIsaa": {
+   "name": "Le grand rouleau d'Ésaïe (1QIsaᵃ)",
+   "date": "plus de mille ans avant le codex de Leningrad",
+   "covers": "Ésaïe, en entier",
+   "rights": "domaine public (Wikimedia Commons, d'après le Musée d'Israël)",
+   "files": {
+    "1": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Isaiah_Scroll_1.jpg",
+     "sha1": "8f980c6247b4a0dae3c2fc70d7d9be063541438e"
+    },
+    "2": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Isaiah_Scroll_2.jpg",
+     "sha1": "8a74c5fbcee59996ee7959c3b9fda8b646790857"
+    }
+   },
+   "columns_about": "colonne : [fichier, x gauche, x droite], en pixels de l'image entière",
+   "columns": {
+    "1": [
+     2,
+     48268,
+     50552
+    ],
+    "2": [
+     2,
+     46428,
+     48268
+    ],
+    "3": [
+     2,
+     44592,
+     46428
+    ],
+    "4": [
+     2,
+     42620,
+     44592
+    ],
+    "5": [
+     2,
+     40652,
+     42620
+    ],
+    "6": [
+     2,
+     38724,
+     40652
+    ],
+    "7": [
+     2,
+     36760,
+     38724
+    ],
+    "8": [
+     2,
+     34648,
+     36760
+    ],
+    "9": [
+     2,
+     32760,
+     34648
+    ],
+    "10": [
+     2,
+     30260,
+     32760
+    ],
+    "11": [
+     2,
+     27776,
+     30260
+    ],
+    "12": [
+     2,
+     25512,
+     27776
+    ],
+    "13": [
+     2,
+     23596,
+     25512
+    ],
+    "14": [
+     2,
+     21784,
+     23596
+    ],
+    "15": [
+     2,
+     19664,
+     21784
+    ],
+    "16": [
+     2,
+     17740,
+     19664
+    ],
+    "17": [
+     2,
+     15808,
+     17740
+    ],
+    "18": [
+     2,
+     14000,
+     15808
+    ],
+    "19": [
+     2,
+     12048,
+     14000
+    ],
+    "20": [
+     2,
+     10140,
+     12048
+    ],
+    "21": [
+     2,
+     8436,
+     10140
+    ],
+    "22": [
+     2,
+     6496,
+     8436
+    ],
+    "23": [
+     2,
+     4088,
+     6496
+    ],
+    "24": [
+     2,
+     1948,
+     4088
+    ],
+    "25": [
+     2,
+     40,
+     1948
+    ],
+    "26": [
+     1,
+     63416,
+     65472
+    ],
+    "27": [
+     1,
+     61548,
+     63416
+    ],
+    "28": [
+     1,
+     58948,
+     61548
+    ],
+    "29": [
+     1,
+     56928,
+     58948
+    ],
+    "30": [
+     1,
+     54656,
+     56928
+    ],
+    "31": [
+     1,
+     52292,
+     54656
+    ],
+    "32": [
+     1,
+     50292,
+     52292
+    ],
+    "33": [
+     1,
+     48148,
+     50292
+    ],
+    "34": [
+     1,
+     45720,
+     48148
+    ],
+    "35": [
+     1,
+     43640,
+     45720
+    ],
+    "36": [
+     1,
+     41212,
+     43640
+    ],
+    "37": [
+     1,
+     38612,
+     41212
+    ],
+    "38": [
+     1,
+     36220,
+     38612
+    ],
+    "39": [
+     1,
+     33812,
+     36220
+    ],
+    "40": [
+     1,
+     31272,
+     33812
+    ],
+    "41": [
+     1,
+     28688,
+     31272
+    ],
+    "42": [
+     1,
+     26048,
+     28688
+    ],
+    "43": [
+     1,
+     24020,
+     26048
+    ],
+    "44": [
+     1,
+     21900,
+     24020
+    ],
+    "45": [
+     1,
+     20016,
+     21900
+    ],
+    "46": [
+     1,
+     17852,
+     20016
+    ],
+    "47": [
+     1,
+     15632,
+     17852
+    ],
+    "48": [
+     1,
+     13172,
+     15632
+    ],
+    "49": [
+     1,
+     10424,
+     13172
+    ],
+    "50": [
+     1,
+     8200,
+     10424
+    ],
+    "51": [
+     1,
+     5944,
+     8200
+    ],
+    "52": [
+     1,
+     4364,
+     5944
+    ],
+    "53": [
+     1,
+     2340,
+     4364
+    ],
+    "54": [
+     1,
+     136,
+     2340
+    ]
+   }
+  },
+  "qumran": {
+   "name": "Les rouleaux du désert de Juda, transcrits",
+   "date": "du IIIᵉ siècle avant notre ère au IIᵉ après",
+   "covers": "des fragments de presque tous les livres",
+   "rights": "Martin Abegg, James Bowley et Edward Cook ; ETCBC/dss, CC BY-NC 4.0. On consulte, on ne redistribue pas.",
+   "features": "https://raw.githubusercontent.com/ETCBC/dss/10eef762bdad862305947e17e8c34b29c0a86604/tf/1.9/{feature}.tf"
+  },
+  "aleppo": {
+   "name": "Codex d'Alep",
+   "date": "vers 930",
+   "covers": "de Deutéronome 28:17 au Cantique, avec des manques",
+   "rights": "photographies consultables sur barhama.com ; l'outil donne l'adresse de la page",
+   "index": {
+    "url": "https://raw.githubusercontent.com/bdenckla/MAM-basics/a73973af9ec0e57ad0c092d78b9c8118959061d7/aleppo/index-flat-annotated.json"
+   }
+  }
+ }
+}

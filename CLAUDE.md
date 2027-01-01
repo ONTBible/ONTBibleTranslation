@@ -3917,7 +3917,7 @@ flotte. L'ontologie hébraïque antique n'est pas un contrôle qu'on passe à la
 
 **Les quatre pas, pour chaque verset :**
 
-1. ==Le témoin d'abord==, mot à mot, dans sa langue : hébreu, araméen, grec, latin,
+1. ==Le témoin d'abord==, et ==sur le manuscrit== (§9, étape 2), mot à mot, dans sa langue : hébreu, araméen, grec, latin,
    slavon, guèze, syriaque. Quand un livre en a plusieurs, son introduction dit
    lequel commande.
 2. ==La tournure hébraïque== : comment la Bible hébraïque dit-elle cette chose ? On
@@ -4173,6 +4173,33 @@ Repérer dans le texte hébreu :
 - Est-ce que ce passage renvoie à une cosmologie voisine à démythologiser ?
 - Est-ce qu'un mot nouveau est porteur d'un concept fondamental ?
 - Y a-t-il un changement de verbe significatif (*bara* vs *asah* vs *yatsar*) ?
+- Que montre le manuscrit ?
+
+**On regarde le manuscrit avant de traduire.** Décision de l'auteur du 1er janvier 2027 :
+*« gardons les et ajoutons ce type de support du coup à nos futurs traductions »*. Une commande, avant d'écrire une unité hébraïque ou araméenne, puis
+pour chaque verset où quelque chose se joue :
+
+    uv run scripts/manuscripts.py Gen 20:1
+
+Elle donne la page du codex de Leningrad, en blanc sur noir, l'adresse de la page
+du codex d'Alep quand il l'a gardée, et tout ce que les rouleaux du désert de Juda
+portent de ce verset, avec ==les blancs du scribe== et ==les lettres qui ne sont que
+restituées==. Pour *Ésaïe*, elle ajoute la colonne du grand rouleau de Qumrân. Les
+images vivent dans `~/ONTBible/manuscrits/`, hors du dépôt (`sources/README.md`).
+
+Ce qu'on y cherche : les blancs, les mots que le scribe a écrits autrement, ce qu'il
+a corrigé, ce que les rouleaux anciens ne disent pas comme le codex. Ce qui change
+la lecture se dit dans la glose ou la fiche, avec le manuscrit nommé. ==Un blanc
+relevé dans le codex de Leningrad ne vaut que pour lui== : on a écrit « aucun blanc »
+en *Ésaïe* 9 sur sa seule foi, et le grand rouleau en a quatre.
+
+**Un passage se juge au bloc, jamais au numéro de verset** — remarque de l'auteur du
+même jour : dire qu'un témoin cite la lumière d'*Ésaïe* 9 « mais pas l'enfant »
+pose entre eux une cloison étanche que l'ontologie hébraïque antique ne connaît pas.
+Les numéros sont tardifs ; un texte se nomme par ses premiers mots. Pour dire ce
+qu'un témoin appelle en citant, on regarde le bloc entre deux blancs et ce qui
+enchaîne les phrases (*kī*, *lākhén*). On dit alors que la suite ==est appelée==,
+non que le témoin en a voulu chaque ligne.
 
 ### Étape 3 — Forger la traduction
 - La méthode ONT (§4.18) : partir du témoin, chercher la tournure hébraïque, écrire le français sur elle

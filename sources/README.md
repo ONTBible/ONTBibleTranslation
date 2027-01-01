@@ -458,6 +458,31 @@ travail. Il sert le découpage de la lecture en paragraphes, décision de
 l'auteur du 16 décembre 2026 : les blancs du scribe, plus des paragraphes de
 sens à l'intérieur des blocs trop longs.
 
+## `manuscripts/` — les manuscrits, qu'on regarde et qu'on ne copie pas ici
+
+`manuscripts/catalog.json` dit où sont les photographies et les transcriptions ;
+`scripts/manuscripts.py` les va chercher pour un verset et les range dans
+`~/ONTBible/manuscrits/` (ou `$ONT_MANUSCRIPTS`). ==Aucune image n'entre dans le
+dépôt==, pour deux raisons : leur poids, et leurs droits.
+
+| manuscrit | ce qu'on en a | droits |
+|---|---|---|
+| codex de Leningrad, 1008 | les 920 pages du texte, en couleur | le site dit « domaine public », la mire sur la page dit « © Bruce E. Zuckerman » : on consulte |
+| grand rouleau d'*Ésaïe* (1QIsaᵃ) | les 54 colonnes, repérées une à une | domaine public |
+| rouleaux du désert de Juda | la transcription de Martin Abegg, lettre à lettre | CC BY-NC 4.0 : on consulte |
+| codex d'Alep, vers 930 | l'adresse de la page | on consulte |
+
+L'index des pages de Leningrad vient du Wikisource hébreu ; il couvre les 23 213
+versets du témoin. ==Une fiche peut citer ce qu'on a vu== et donner le lien ; montrer
+une image à un lecteur demande d'abord de vérifier ses droits, et seul le rouleau
+d'*Ésaïe* est libre sans réserve.
+
+Dans la sortie, `▢▢▢` est un blanc du scribe et `[ ]` une lettre que personne n'a
+vue : l'éditeur la restitue. Un passage entre crochets ne prouve rien. La
+transcription ne note pas tous les blancs ; l'image tranche.
+
+Pour le grec de la *Berit Hadashah*, rien n'est encore branché.
+
 ## `pont-septante/` — un outil de travail, jamais un témoin
 
 Décision de l'auteur du 9 septembre 2026 : **le pont n'est pas déclaré au
