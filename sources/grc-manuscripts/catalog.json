@@ -2112,18 +2112,27 @@
   },
   "022": {
    "intf": 20022,
-   "nom": null,
+   "nom": "Purpureus Petropolitanus",
    "date": "VI",
    "siecle": 6,
    "livres": [
+    "Mt",
     "Mk",
+    "Lk",
     "Jn"
    ],
    "igntp": [
     "Jn"
    ],
-   "versets": 896,
-   "omis": 0
+   "versets": 1891,
+   "omis": 0,
+   "edition": "H. S. Cronin, Codex Purpureus Petropolitanus, Texts and Studies V, 4, Cambridge, 1899",
+   "droits": "domaine public",
+   "adresse": "https://archive.org/details/codexpurpureuspe00cron",
+   "livres_de_l_edition": [
+    "Mt",
+    "Lk"
+   ]
   },
   "023": {
    "intf": 20023,
