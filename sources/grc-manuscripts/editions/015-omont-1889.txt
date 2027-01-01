@@ -3,6 +3,7 @@
 # >  ligne en retrait : elle continue le stique de la ligne d'avant     »  chevron dans la marge : une citation, ou l'ornement d'un titre     < >  lettres sous un trait     ‾  trait de fin de ligne, pour un ν     ^  petite lettre écrite au-dessus
 # { }  ligature ou signe du manuscrit     [ ]  perdu, et rempli par Omont : ce n'est pas un témoignage du manuscrit     =====  ligne perdue
 # Les esprits et les accents, ajoutés par une main plus tardive, ne sont pas recopiés. Les points sont en partie de la même main.
+# Page 56 de l'édition : un feuillet perdu dont l'encre a déteint sur la page d'en face, lu à l'envers par Omont. Il est recopié à la fin.
 # Les pages de 1 Corinthiens et de Galates servent de contrôle : pour ces deux lettres, on lit Birmingham.
 # p. 13 haut
 # I Corinth., X, 22-27. — Coislin, 202, fol. 1 r°
@@ -1538,4 +1539,21 @@ marge 16 <ϛ>
 14 >μενον·νητηναληθεια‾·
 15 >ουδωσωσεπροχειρωσ
 16 >τινι·ουδαυφθονεσωτησ
+# p. 56, Coloss., III, 11-13 : décalque sur le feuillet de Saint-Pétersbourg (Porphyre)
+01 >καιιουδα[ιοσ]
+02 περιτομηκαιακροβυ[στια]
+03 βαρβαροσ·
+04 σκυθησ·
+05 δουλοσ·
+06 ελευθεροσ·
+07 αλλαπαντακαιενπασι<χσ>·
+08 ενδυσασθαιουνωσεκ
+09 >λεκτοιτου<θυ>αγιοι
+10 >καιηγαπημενοι
+11 σπλαγχναοικτιρμου·
+12 χρηστοτητα·
+13 ταπινοφροσυνην·
+14 πραυτητα·
+15 μακροθυμιαν·
+16 ανεχομενοιαλληλων
 # La page 53 en mots séparés par nous : εγραψα και εξεθεμην κα|τα δυναμιν στειχηρον· | τοδε το τευχος παυλου | του αποστολου προς εγ|γραμμον και ευκαταλημ|πτον αναγνωσιν· των κα|θ ημας αδελφων παρων | απαντων τολμης· συγ|γνωμην αιτω· ευχη τη | υπερ εμων· την συνπε|ριφοραν κομιζομενος· | αντεβληθη δε η βιβλος· | προς το εν καισαρια αντι|γραφο(ν)· της βιβλιοθηκης | του αγιου παμφιλου· χειρι ‖ γεγραμμενον· | προσφωνησις· | κορωνις ειμι δογμα|των θειων διδασκαλος· | αν τινι με χρησης· αντι|βιβλον λαμβανε οι γαρ· | αποδοται κακοι· | αντιφρασις· | θησαυρον εχων σε π̅ν̅ι̅|κων αγαθων· και πασιν | ανθρωποις ποθητον· | αρμονιαις τε και ποικι|λαις γραμμαις κεκοσμη|μενον· νη την αληθεια(ν)· | ου δωσω σε προχειρως | τινι· ουδ αυ φθονεσω της |

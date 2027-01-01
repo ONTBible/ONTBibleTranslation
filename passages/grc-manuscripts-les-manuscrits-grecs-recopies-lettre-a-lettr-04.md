@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 4. Empreinte de la section : `b0d57385ab1744d5`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 4. Empreinte de la section : `8a67ad87a57e459c`. Régénérer : `python3 knowledge/decouper.py`.*
 
 `026-tischendorf-1860.txt` garde la lecture ligne par ligne, *Jean* compris. À savoir en lisant :
 

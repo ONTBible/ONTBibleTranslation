@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 6. Empreinte de la section : `b0d57385ab1744d5`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 6. Empreinte de la section : `8a67ad87a57e459c`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - ==le texte est celui de la première main==. Les notes disent ce que les correcteurs ont changé : `D**`, un Grec
   du VIIe siècle environ ; `D***`, un autre du début du IXe ; `Dnov`, quelqu'un du XVIe. En *1 Timothée* 3:16, le scribe a écrit

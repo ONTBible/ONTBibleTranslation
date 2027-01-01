@@ -7,7 +7,7 @@
 Un fichier par manuscrit, une ligne par verset : {"ref":"Jn.1.18","c":1,"v":18,"t":"…"}.
 Un verset que le manuscrit saute porte "omis":true ; un titre, "ref":"Jn.titre" ou "Jn.fin".
 Münster (INTF) passe d'abord ; Birmingham (IGNTP) donne les livres que Münster n'a pas ;
-une édition du domaine public, recopiée dans `editions/`, donne les livres que ni l'un ni l'autre n'a.
+une édition du domaine public, recopiée dans `editions/`, donne les versets que ni l'un ni l'autre n'a.
 La notation de `t` est décrite dans sources/README.md. Les XML d'origine restent dans
 `~/ONTBible/manuscrits/grec/entiers/` (ou `$ONT_MANUSCRIPTS`).
 """
@@ -345,10 +345,14 @@ def write() -> None:
         transcribed, from_edition = books_of(found), []
         if name in editions:
             rows = [json.loads(line) for line in (EDITIONS / f"{name}.jsonl").read_text("utf-8").splitlines()]
-            rows = [row for row in rows if row["ref"].split(".")[0] not in transcribed]
+            known = {row["ref"] for row in found + named}
+            rows = [row for row in rows if row["ref"] not in known]
+            completed = {row["ref"].split(".")[0] for row in rows if "v" in row} & set(transcribed)
             named += [row for row in rows if "v" not in row]
             from_edition = books_of([row for row in rows if "v" in row])
             found = in_book_order(found + [row for row in rows if "v" in row]) if transcribed else [row for row in rows if "v" in row]
+            if completed:
+                found.sort(key=lambda row: (BOOKS.index(row["ref"].split(".")[0]), *((row["c"], row["v"]) if row["ref"].split(".")[0] in completed else (0, 0))))
         if not found:
             silent.append(name)
             continue
